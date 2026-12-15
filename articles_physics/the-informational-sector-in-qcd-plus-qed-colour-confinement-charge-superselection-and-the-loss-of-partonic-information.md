@@ -29,7 +29,7 @@ where the quark fractional charges combine with colour multiplicity so that ever
 $$
 \mathcal H_{\mathrm{phys}}\subset\mathcal H_{\mathrm{colour\ singlet}},
 \qquad
-Q_{\mathrm{colour},a}|\psi\rangle=0.
+Q_{\mathrm{colour},a}v_\psi=0.
 $$
 There is no observable coloured charge; a single quark cannot be prepared as an asymptotic state. This is stronger than ordinary superselection: it is a gauge restriction, not merely a lack of coherence. The colour charge operator generates gauge transformations and annihilates physical states (Gauss law); coloured states are not in the physical spectrum.
 

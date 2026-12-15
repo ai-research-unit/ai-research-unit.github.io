@@ -83,7 +83,7 @@ ordering: the Hamiltonian is normal-ordered, and the ordering is where the vacuu
 |---|---|---|---|
 | equations of motion | Maxwell, Dirac | the same, for operators | no |
 | algebra of observables | commutative c-numbers | the graded bracket | yes |
-| state space | the solution space | the Fock space on $\lvert 0\rangle$ | yes |
+| state space | the solution space | the Fock space on $v_0$ | yes |
 | vacuum energy | zero, or an arbitrary constant | the zero-point sum, subtracted | yes, by the subtraction |
 | ordering | irrelevant | normal ordering, a sign per fermion transposition | yes, new |
 | parameters and vertex | $2\pi e$, $m$ | the same | no |
@@ -141,7 +141,7 @@ Fock space has no positive-definite inner product. The covariant quantisation is
 condition
 
 $$
-\bigl(a_0(\vec k)-a_3(\vec k)\bigr)|\Psi\rangle=0
+\bigl(a_0(\vec k)-a_3(\vec k)\bigr)v_\Psi=0
 $$
 
 leaves the zero-norm combination $a_0^{\dagger}-a_3^{\dagger}$, which decouples. On the quotient by the zero-norm
@@ -203,7 +203,7 @@ one mode. The principle is an algebraic identity and not an extra rule.
 The vacuum is annihilated by every annihilation operator,
 
 $$
-a_r(\vec k)|0\rangle=0,\qquad b_r(\vec p)|0\rangle=0,
+a_r(\vec k)v_0=0,\qquad b_r(\vec p)v_0=0,
 $$
 
 and the states are built by the creation operators. Positivity makes the vacuum exist; irreducibility makes it
@@ -351,7 +351,7 @@ motion, the parameters and the vertex are unchanged.
 | $[\,,\,]_{\mathrm{gr}}$ | the graded bracket, $AB-(-1)^{\lvert A\rvert\lvert B\rvert}BA$ |
 | $\lvert A\rvert$ | Grassmann parity: $0$ Bose, $1$ Fermi |
 | $L$ | plate separation in the Casimir energy |
-| $\lvert0\rangle$ | the vacuum, annihilated by every $a_r$ and $b_r$ |
+| $v_0$ | the vacuum, annihilated by every $a_r$ and $b_r$ |
 | $\tilde\Xi_{\mathrm{fop}}$ | the promoted Dirac field |
 | $e$ | the coupling, appearing in the covariant derivative, the current and the local transformation |
 | $\nu_m$ | the mass frequency, the mass's single appearance in the equation |

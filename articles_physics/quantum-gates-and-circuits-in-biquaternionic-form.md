@@ -332,12 +332,12 @@ which is a sum of conjugations and not a single conjugation. This is the algebra
 
 ### CNOT, CZ, and SWAP
 
-With the control axis $\vec u_z$ — the $|0\rangle/|1\rangle$ basis of the control — the standard gates are:
+With the control axis $\vec u_z$, the control basis is the pair of complementary idempotents $\tilde\Pi_{\mathrm{id},\pm}(\vec u_z)$; the standard gates are:
 
 | Gate | Biquaternion representative in $\mathbb{B}\otimes\mathbb{B}$ | Matrix image |
 |---|---|---|
-| $\mathrm{CNOT}$ | $\tilde\Pi_{\mathrm{id},+}(\vec u_z)\otimes e_t + \tilde\Pi_{\mathrm{id},-}(\vec u_z)\otimes (i \vec e_x)$ | $\lvert 0\rangle\langle 0\rvert\otimes I_2 + \lvert 1\rangle\langle 1\rvert\otimes\sigma_1$ |
-| $\mathrm{CZ}$ | $\tilde\Pi_{\mathrm{id},+}(\vec u_z)\otimes e_t + \tilde\Pi_{\mathrm{id},-}(\vec u_z)\otimes (i \vec e_z)$ | $\lvert 0\rangle_{*}\langle 0\rvert\otimes I_2 + \lvert 1\rangle\langle 1\rvert\otimes\sigma_3$ |
+| $\mathrm{CNOT}$ | $\tilde\Pi_{\mathrm{id},+}(\vec u_z)\otimes e_t + \tilde\Pi_{\mathrm{id},-}(\vec u_z)\otimes (i \vec e_x)$ | $\widetilde\Pi_{\mathrm{id},+}(\vec u_z)\otimes I_2 + \widetilde\Pi_{\mathrm{id},-}(\vec u_z)\otimes\sigma_1$ |
+| $\mathrm{CZ}$ | $\tilde\Pi_{\mathrm{id},+}(\vec u_z)\otimes e_t + \tilde\Pi_{\mathrm{id},-}(\vec u_z)\otimes (i \vec e_z)$ | $\widetilde\Pi_{\mathrm{id},+}(\vec u_z)\otimes I_2 + \widetilde\Pi_{\mathrm{id},-}(\vec u_z)\otimes\sigma_3$ |
 | $\mathrm{SWAP}$ | $\dfrac{1}{2}\left(e_t\otimes e_t - \vec e_x\otimes \vec e_x - \vec e_y\otimes \vec e_y - \vec e_z\otimes \vec e_z\right)$ | $\tfrac{1}{2}\left(I_4 + \sum_{\imath\in\{x,y,z\}} \sigma_{\imath}\otimes\sigma_{\imath}\right)$ |
 
 All three were verified to be $*$-unitary, Hermitian, and involutive. The CNOT is the controlled-$X$; the CZ is the controlled-$Z$. The SWAP form follows from the standard identity $\mathrm{SWAP} = \tfrac{1}{2}(I\otimes I + \sum_{\imath\in\{x,y,z\}}\sigma_{\imath}\otimes\sigma_{\imath})$ together with $\vec e_{\imath}\otimes \vec e_{\imath} = -(i\vec e_{\imath})\otimes(i\vec e_{\imath}) = -\sigma_{\imath}\otimes\sigma_{\imath}$ under the isomorphism. The SWAP is not a controlled gate but a permutation of the two factors, and it satisfies the standard factor-exchange relation
@@ -366,7 +366,7 @@ $$
 \tilde{Ϛ}_{\Psi,0} = \tilde\Pi_{\mathrm{id},+}(\vec u_z)\otimes\tilde\Pi_{\mathrm{id},+}(\vec u_z) ,
 $$
 
-the biquaternion idempotent corresponding to $|00\rangle_{*}$. Apply the Hadamard to the first qubit and then the CNOT with the first qubit as control. As a circuit, the operation is the product
+the product-state idempotent corresponding to the computational basis vector $e_{00}$. Apply the Hadamard to the first qubit and then the CNOT with the first qubit as control. As a circuit, the operation is the product
 
 $$
 \tilde Q_{\mathrm{cir}} = \tilde{Q}_{\tilde Q_x}(\tilde Q_{\mathrm{Had}}\otimes e_t), \qquad \tilde{Q}_{\tilde Q_x} = \tilde\Pi_{\mathrm{id},+}(\vec u_z)\otimes e_t + \tilde\Pi_{\mathrm{id},-}(\vec u_z)\otimes (i \vec e_x),
@@ -386,7 +386,7 @@ $$
 \left(\tilde Q_{\mathrm{Had}}\otimes e_t\right)\tilde{Ϛ}_{\Psi,0}\left(\tilde Q_{\mathrm{Had}}\otimes e_t\right) = \tilde\Pi_{\mathrm{id},+}(\vec u_x)\otimes\tilde\Pi_{\mathrm{id},+}(\vec u_z),
 $$
 
-the product state $|{+}\rangle|0\rangle$.
+the product state $\tilde\Pi_{\mathrm{id},+}(\vec u_x)\otimes\tilde\Pi_{\mathrm{id},+}(\vec u_z)$.
 
 **Step two: the CNOT.** Write $\tilde\Pi_{\mathrm{id},\mathrm x} = \tilde\Pi_{\mathrm{id},+}(\vec u_x)$ for the control state and $\tilde\Pi_{\mathrm{id},\mathrm z} = \tilde\Pi_{\mathrm{id},+}(\vec u_z)$ for the target state, with $\tilde\Pi_{\mathrm{id},\pm} = \tilde\Pi_{\mathrm{id},\pm}(\vec u_z)$ the control idempotents; set $\tilde{Q}_{12} = \tilde{Q}_{\tilde Q_x}$. Since $\tilde{Q}_{12} = \tilde{Q}_{12}^{*}$ and $\tilde{Q}_{12}^2 = e_t\otimes e_t$, conjugation by $\tilde{Q}_{12}$ expands into four terms:
 
@@ -413,7 +413,7 @@ $$
 = \tfrac{1}{4}\left[e_t\otimes e_t - \vec e_x\otimes \vec e_x + \vec e_y\otimes \vec e_y - \vec e_z\otimes \vec e_z\right].
 $$
 
-The right-hand side is the **Bell idempotent** $\tilde\Pi_{\mathrm{id},\epsilon}$ of the Bell basis of [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), with sign pattern $\epsilon = (-1,+1,-1)$, which is the idempotent of $|Ξ_{+}\rangle$. The identification was verified independently by mapping both sides to $M_4(\mathbb{C})$: the biquaternion element equals $\tfrac{1}{2}(|00\rangle+|11\rangle)(\langle 00|+\langle 11|)$.
+The right-hand side is the **Bell idempotent** $\tilde\Pi_{\mathrm{id},\epsilon}$ of the Bell basis of [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), with sign pattern $\epsilon = (-1,+1,-1)$, which is the idempotent of the Bell module vector $v_{\Xi_+}=(e_{00}+e_{11})/\sqrt2$. The identification was verified independently by mapping both sides to $M_4(\mathbb{C})$: the biquaternion element equals the rank-one projector $v_{\Xi_+}v_{\Xi_+}^{*}$.
 
 The whole circuit is thus the single element $\tilde Q_{\mathrm{cir}} = \tilde{Q}_{\tilde Q_x}(\tilde Q_{\mathrm{Had}}\otimes e_t)$ of $\mathbb{B}\otimes\mathbb{B}$, and its output is
 

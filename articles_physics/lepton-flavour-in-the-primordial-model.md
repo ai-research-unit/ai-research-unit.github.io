@@ -99,7 +99,7 @@ The four powers are the part that does not depend on the assumption. The rate fa
 **The selection rule.** For a pseudoscalar meson only the axial part of the operator acts, because the vector matrix element vanishes by parity:
 
 $$
-\langle0\rvert i\bar dL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}s\lvert K_{0}\rangle=0 .
+\mathcal A_{\mathrm{ax}}(K_0\to \mathrm{vac})=0 .
 $$
 
 So the $K_L$ channel is the one that exists and the $K_S$ channel is suppressed by $|\epsilon_K|^{2}\sim10^{-20}$, which is a statement about the operator's Lorentz structure and not about its coefficient.

@@ -91,11 +91,11 @@ $$
 V_{0}=\lvert\lambda_{1}\rvert\,\xi^{4}\bigl(1-\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\bigr)\ge0,
 $$
 
-with equality exactly when $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}=1$, i.e. for the rank-one directions $\mathsf U_{\mathrm{dir}}=\lvert\tilde{Ξ}\rangle\langle\tilde{Ξ}\rvert$.
+with equality exactly when $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}=1$, i.e. for the rank-one directions $\mathsf U_{\mathrm{dir}}=\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})$.
 So the zero set is the product of the rank-one orbit with the scale:
 
 $$
-\mathcal M_{1}=\bigl\{\,c\,\lvert\tilde{Ξ}\rangle\langle\tilde{Ξ}\rvert\;:\;c\ge0,\ \lvert\tilde{Ξ}\rangle\in\mathbb C^{4}\,\bigr\},
+\mathcal M_{1}=\bigl\{\,c\,\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\;:\;c\ge0,\ v_{\tilde{Ξ}}\in\mathbb C^{4}\,\bigr\},
 \qquad
 \dim\mathcal M_{1}=1+\dim\mathbb{CP}^{3}=1+6=7,
 $$
@@ -276,7 +276,7 @@ one-loop potential exists to address.
 
 | symbol | meaning |
 | --- | --- |
-| $\mathcal M_{1}$, $\mathcal M_{E}$ | the flat manifolds on the cone's edges, $\{c\lvert\tilde{Ξ}\rangle\langle\tilde{Ξ}\rvert\}$ and $\{cUEU^{\dagger}\}$ |
+| $\mathcal M_{1}$, $\mathcal M_{E}$ | the flat manifolds on the cone's edges, $\{c\,\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\}$ and $\{cUEU^{\dagger}\}$ |
 | $t(\mathsf U_{\mathrm{dir}})$ | $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ on $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$ |
 | $7$, $9$ | $1+\dim(\text{orbit})$ at $D$ and at $E$ |
 

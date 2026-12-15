@@ -39,7 +39,7 @@ one basis vector for each binary string of length $n$. There are $2^{n}$ strings
 | $3$ | $8$ | $8$ | $64$ | $128$ |
 | $4$ | $16$ | $16$ | $256$ | $512$ |
 | $5$ | $32$ | $32$ | $1024$ | $2048$ |
-| $n$ | $2^{n}$ | $2^{n}$ | $4^{n}$ | $8^{n}$ |
+| $n$ | $2^{n}$ | $2^{n}$ | $4^{n}$ | $2\cdot4^{n}$ |
 
 **Reading the table.** The two middle columns are equal at every $n$: the module and the algebra have the same complex dimension, because the algebra is the full endomorphism algebra of the module. The right-hand column is twice the one before it, because the real dimension of $\mathbb{B}$ is twice its complex dimension and the tensor product multiplies that factor. At $n=2$ the algebra is $M_{4}(\mathbb{C})$ of real dimension thirty-two, which is the quotient $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}$ of [The Tensor Product of Two Biquaternion Algebras](the-tensor-product-of-two-biquaternion-algebras.html).
 

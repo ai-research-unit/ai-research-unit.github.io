@@ -17,7 +17,7 @@
 
 ## The Relativistic Qubit
 
-**The carrier.** An algebra isomorphic to $M_2(\mathbb{C})$ has exactly one simple left module, $S=\mathbb{C}^2$; the rank-one projectors on $S$ correspond exactly to the unit-weight idempotents of $\mathbb{B}_\Psi$. State vectors are elements of $S$; states in the statistical sense are positive elements of $\mathbb{B}_\Psi$; the Born weight is one scalar part. **The qubit is the algebra's module, not an extra postulate.**
+**The carrier.** An algebra isomorphic to $M_2(\mathbb{C})$ has exactly one simple left module, $S=\mathbb{C}^2$; the rank-one projectors on $S$ correspond exactly to the unit-weight idempotents of $\mathbb{B}_\Psi$. Module vectors are elements of $S$; states in the statistical sense are positive elements of $\mathbb{B}_\Psi$; the Born weight is one scalar part. **The qubit is the algebra's module, not an extra postulate.**
 
 **The action is not unitary, and that is a fact with consequences.** The left action of $SL(2,\mathbb{C})$ on $S$ preserves the biquaternion norm and not the Hilbert-space norm of a spinor. So:
 

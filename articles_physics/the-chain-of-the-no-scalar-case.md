@@ -117,7 +117,7 @@ logarithm $W=\ln Z$ contains the connected ones only, because $\ln(1+x)$ cancels
 bubbles exponentiate and divide out, and the linked-cluster theorem is the statement that they do.
 
 **The vacuum's normalisation.** $Z[0]$ is the sum of closed diagrams; dividing by it is the normalisation
-$\langle0|0\rangle=1$. The case's $Z[0]$ has the ghost's and the gauge's and the fermion's determinants in it and
+$v_0^{\dagger}v_0=1$. The case's $Z[0]$ has the ghost's and the gauge's and the fermion's determinants in it and
 no scalar determinant, so the vacuum energy's content is the three and not the four.
 
 **Why this matters for the amplitudes.** A cross section is a ratio of correlators, and the ratio is what makes

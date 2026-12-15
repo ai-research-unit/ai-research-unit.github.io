@@ -101,7 +101,7 @@ each Hermitian and of trace one, since $\operatorname{tr}(\vec e_{\imath}\otimes
 
 **The partial trace is blind to the sign.** Reducing $\tilde\Pi_\epsilon$ over either factor sends every one of the eight candidates — the four states and the four non-positive elements — to $\tfrac12e_t=\tfrac12\mathrm I_2$. The marginal sees the maximally mixed state and nothing else, so **no sign, no sector and no entanglement is visible in a marginal**: the reduction is exactly the operation that loses the information the joint state carries.
 
-**The concurrence is a determinant and not an expectation.** Write a two-qubit state vector as $\tilde\Xi=\sum_{jk}c_{jk}\,\vec e_j\otimes\vec e_k$ with $c$ a $2\times2$ complex matrix. Then
+**The concurrence is a determinant and not an expectation.** Write a two-qubit module vector as $\tilde\Xi=\sum_{jk}c_{jk}\,\vec e_j\otimes\vec e_k$ with $c$ a $2\times2$ complex matrix. Then
 
 $$
 \omega\otimes\omega\,(\tilde\Xi,\tilde\Xi)=2\det c ,
@@ -139,7 +139,7 @@ $$
 
 **The tensor square splits $3\oplus1$.** Under the swap, $\mathbb{C}^2\otimes\mathbb{C}^2=\operatorname{Sym}^2\oplus\Lambda^2$ with dimensions $3+1$. The symmetric part is where the metric and the norm live; the alternating part is one-dimensional and its generator is $\omega\otimes\omega$, up to a scalar. **The three tensor powers are three different instruments**: $H\otimes H$ is a metric, $B\otimes B$ is a norm, and $\omega\otimes\omega$ is the entanglement pairing of §*The Reduction*. Only the last has a two-dimensional invariance group in the sense that matters, and only under $SO_2\times SO_2$; under $SL_2\times SL_2$ it is invariant one-dimensionally, up to a determinant factor.
 
-**Bilinearity is the criterion.** A quantity that is to be read as a property of the *state vector* rather than of the state must be bilinear in the two factors. $\omega\otimes\omega(\tilde\Xi,\tilde\Xi)=2\det c$ is; an expectation is not bilinear and not conjugate-linear either, which is the second proof that the concurrence is not an observable (§*The Reduction* gives the phase argument).
+**Bilinearity is the criterion.** A quantity that is to be read as a property of the *module vector* rather than of the state must be bilinear in the two factors. $\omega\otimes\omega(\tilde\Xi,\tilde\Xi)=2\det c$ is; an expectation is not bilinear and not conjugate-linear either, which is the second proof that the concurrence is not an observable (§*The Reduction* gives the phase argument).
 
 **Charge conjugation is the same pairing.** $\mathcal{C}\otimes\mathcal{C}$ is the bilinear pairing on the two factors, so the operation that the corpus uses to relate a state to its conjugate is the same instrument as the one that measures entanglement. That is not a coincidence of notation: both are the alternating form, read once as a reality condition and once as a determinant.
 
@@ -171,8 +171,8 @@ $$
 
 | | $C_{AB}$ (each pair) | $4\det\rho_A$ | $\tau$ | $\operatorname{Hdet}$ |
 |---|---:|---:|---:|---:|
-| GHZ $\tfrac{1}{\sqrt2}(\lvert000\rangle+\lvert111\rangle)$ | $0$ | $1$ | $1$ | $\ne0$ |
-| W $\tfrac{1}{\sqrt3}(\lvert001\rangle+\lvert010\rangle+\lvert100\rangle)$ | $\tfrac23$ | $\tfrac89$ | $0$ | $0$ |
+| GHZ $\tfrac{1}{\sqrt2}(v_{000}+v_{111})$ | $0$ | $1$ | $1$ | $\ne0$ |
+| W $\tfrac{1}{\sqrt3}(v_{001}+v_{010}+v_{100})$ | $\tfrac23$ | $\tfrac89$ | $0$ | $0$ |
 
 **What a lost qubit leaves.** In GHZ the remaining pair is a classical mixture with no coherence: all of the entanglement was three-way. In W each remaining pair keeps concurrence $\tfrac23$: the entanglement was distributed. That is the operational content of the polynomial, and it is the reason the classification has exactly two genuine classes.
 
@@ -243,7 +243,7 @@ $$
 Z_n=2^{n}\,\mathrm{Sc}\Bigl[(\rho_{AB})^{\otimes n}\,\mathsf C_n\Bigr],
 $$
 
-with $\mathsf C_n$ the cyclic shift of the $n$ replicas. **The check.** On the two-qubit state $\rho_{AB}=\lvert\tilde\Xi_\theta\rangle\langle\tilde\Xi_\theta\rvert$ at $\theta=0.4$, both sides of the $n=2$ identity equal $0.7427001194$, which is $\cos^4\theta+\sin^4\theta$ to twelve digits; the purity is the swap expectation and $S_2=-\log Z_2$.
+with $\mathsf C_n$ the cyclic shift of the $n$ replicas. **The check.** On the two-qubit state $\rho_{AB}=\tilde\Pi_{\mathrm{id}}(\tilde\Xi_\theta)$ at $\theta=0.4$, both sides of the $n=2$ identity equal $0.7427001194$, which is $\cos^4\theta+\sin^4\theta$ to twelve digits; the purity is the swap expectation and $S_2=-\log Z_2$.
 
 **The one-parameter family is exact.** $Z_n=\cos^{2n}\theta+\sin^{2n}\theta$, and $S_A=h(\cos^2\theta)$: at $\theta=0.2$, $0.1662545197$; at $\theta=0.4$, $0.4255547593$; at $\theta=\pi/4$, $\log2=0.6931471806$, where every Rényi entropy coincides because the marginal is maximally mixed. The continuation was checked directly, $S_{1.001}=0.4253642$ and $S_{0.999}=0.4257455$ bracketing $S_1=0.4255548$. **The replica geometry is the tensor power and its shift**: the $n$-sheeted cover is replaced by $\mathbb{B}^{\otimes n}$ and the cyclic permutation, and every step is closed-form.
 

@@ -180,7 +180,7 @@
 
 #### [Geometry on Algebras](site_map/maths-geometry-on-algebras.html)
 
-#### [Synthesis of Geometry and Analysis](site_map/maths-synthesis-of-geometry-and-analysis.html)
+#### [Geometric Analysis](site_map/maths-geometric-analysis.html)
 
 #### [Arithmetic Tensor Geometry](site_map/maths-arithmetic-tensor-geometry.html)
 

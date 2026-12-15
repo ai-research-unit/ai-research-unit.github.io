@@ -13,7 +13,7 @@ The purpose of the article is threefold, and the three purposes are inseparable.
 
 First, to state the trap. It is natural to carry over the discrete-variable bound, to write "$2\sqrt{2}$" as *the* continuous-variable Bell bound, and to treat the two-mode squeezed state as a device that "approaches Tsirelson's bound". That is wrong in a specific and reportable way. There is no single Tsirelson bound for continuous variables. The boundary of the CHSH combination depends on which observables are measured and on how many outcomes they are resolved into, and it depends on the state in a way the two-qubit bound does not. The number $2\sqrt{2}$ is still meaningful, but only as an upper bound on the sub-family of *dichotomic* continuous-variable observables — that is, on a question that has already been reduced to the discrete case. A number quoted without saying what it is a bound on is not a result.
 
-Second, to verify the violation on an explicit state, with the quadrature signs checked. The natural state is the two-mode squeezed vacuum $|r\rangle$. With the **displaced-parity** observables — the standard continuous-variable pseudo-spin, with eigenvalues $\pm1$ — the CHSH combination built from $|r\rangle$ is computed below in closed form. The correlation function is
+Second, to verify the violation on an explicit state, with the quadrature signs checked. The natural state is the two-mode squeezed vacuum density operator $\rho_r$ (a positive rank-one Fock-space state, outside the finite biquaternion arena). With the **displaced-parity** observables — the standard continuous-variable pseudo-spin, with eigenvalues $\pm1$ — the CHSH combination built from $\rho_r$ is computed below in closed form. The correlation function is
 $$
 E(\alpha,\beta)=\exp\!\Bigl(-2\cosh(2r)\bigl(|\alpha|^2+|\beta|^2\bigr)+4\sinh(2r)\,\mathrm{Re}(\alpha\beta)\Bigr),
 $$
@@ -61,7 +61,7 @@ With this normalisation the vacuum has $\langle x^2\rangle=\langle p^2\rangle=\t
 $$
 \alpha=\frac{x+ip}{\sqrt2},\qquad |\alpha|^2=\frac{x^2+p^2}{2},
 $$
-so that a coherent state $|\alpha\rangle$ has $\langle x\rangle=\sqrt2\,\mathrm{Re}\,\alpha$ and $\langle p\rangle=\sqrt2\,\mathrm{Im}\,\alpha$. The factor of $\sqrt2$ and the sign of $i$ in $p$ are conventions, and the correlation function below is stated in this one; a different normalisation of $\alpha$ rescales the optimum but not the physics.
+so that the coherent-state density operator $\rho_\alpha$ has $\mathrm{Tr}(\rho_\alpha x)=\sqrt2\,\mathrm{Re}\,\alpha$ and $\mathrm{Tr}(\rho_\alpha p)=\sqrt2\,\mathrm{Im}\,\alpha$. The factor of $\sqrt2$ and the sign of $i$ in $p$ are conventions, and the correlation function below is stated in this one; a different normalisation of $\alpha$ rescales the optimum but not the physics.
 
 The **displacement operator** is $D(\alpha)=\exp(\alpha a_{\mathrm{fop}}^{\dagger}-\bar\alpha a_{\mathrm{fop}})$, and the **displaced parity**
 $$
@@ -73,24 +73,26 @@ Two facts about $\mathsf{P}(\alpha)$ are used below. First, its expectation is a
 $$
 \langle\mathsf{P}(\alpha)\rangle=\pi\,W(\alpha),
 $$
-where $W$ is the Wigner function in the standard $x$–$p$ normalisation, so that a single mode has $\int W\,d^2\alpha=\tfrac12$. (The factor is $\pi$ and not $\pi/2$; the elementary vacuum value settles it, since $\langle\mathsf{P}(\alpha)\rangle_{\mathrm{vac}}=\langle\alpha|(-1)^{\vec u}|\alpha\rangle=\exp(-2|\alpha|^2)$ and the vacuum Wigner in this convention is $\pi^{-1}\exp(-2|\alpha|^2)$.) Second, $\mathsf{P}(\alpha)^2=1$: the eigenvalues are $\pm1$, so the classical CHSH proof applies to any two settings per party on each mode.
+where $W$ is the Wigner function in the standard $x$–$p$ normalisation, so that a single mode has $\int W\,d^2\alpha=\tfrac12$. (The factor is $\pi$ and not $\pi/2$; the elementary vacuum value settles it, since $\mathrm{Tr}(\rho_\alpha(-1)^{\vec u})=\exp(-2|\alpha|^2)$ (the vacuum value is $\alpha=0$) and the vacuum Wigner in this convention is $\pi^{-1}\exp(-2|\alpha|^2)$.) Second, $\mathsf{P}(\alpha)^2=1$: the eigenvalues are $\pm1$, so the classical CHSH proof applies to any two settings per party on each mode.
 
 For a two-mode state the correlation of two displacements is
 $$
-E(\alpha,\beta)=\bigl\langle \mathsf{P}(\alpha)\otimes\mathsf{P}(\beta)\bigr\rangle .
+E(\alpha,\beta)=\mathrm{Tr}\bigl[\rho_r\bigl(\mathsf{P}(\alpha)\otimes\mathsf{P}(\beta)\bigr)\bigr] .
 $$
 
 ### The two-mode squeezed vacuum
 
-The **two-mode squeezed vacuum** (TMSV) with squeezing parameter $r\ge0$ is, in the two-mode Fock basis,
+The **two-mode squeezed vacuum** (TMSV) with squeezing parameter $r\ge0$ is the pure positive rank-one Fock-space density operator
 $$
-|r\rangle=\mathrm{sech}\,r\sum_{n=0}^{\infty}(\tanh r)^n\,|n\rangle_1|n\rangle_2 .
+\rho_r=\sum_{m,n=0}^{\infty}c_m c_n\,\Pi_{m,n}^{(12)},\qquad
+c_n=\mathrm{sech}\,r\,(\tanh r)^n,
 $$
-Its reduced state on one mode is thermal with mean occupation $\bar n=\sinh^2 r$:
+where $\Pi_{m,n}^{(12)}$ are the standard two-mode Fock matrix units relative to the number idempotents $\Pi_n^{(1)}\otimes\Pi_n^{(2)}$. Its reduced state on one mode is thermal with mean occupation $\bar n=\sinh^2 r$:
 $$
-\rho_1=\mathrm{Tr}_2|r\rangle\langle r|=\sum_n p_n|n\rangle\langle n|,\qquad
-p_n=\frac{1}{\cosh^2 r}\,(\tanh^2 r)^n .
+\rho_1=\mathrm{Tr}_2\rho_r=\sum_n p_n\Pi_n,\qquad
+p_n=\frac{1}{\cosh^2 r}\,(\tanh^2 r)^n ,
 $$
+with $\Pi_n$ the one-mode Fock number idempotents.
 The quadrature variances fix the correlation structure and the sign: with $x_{1}-x_{2}$ and $p_{1}+p_{2}$ as the squeezed combinations,
 $$
 \mathrm{Var}(x_1-x_2)=\exp(-2r),\qquad
@@ -135,9 +137,10 @@ Two independent evaluations were made.
 
 **From the Wigner function.** With $E=\exp(-2\cosh2r(|\alpha|^2+|\beta|^2)+4\sinh2r\,\mathrm{Re}(\alpha\beta))$, the one-mode marginals reproduce the thermal distribution $p_n=\mathrm{sech}^2r\,\tanh^{2n}r$ and the two-mode function is a normalised Gaussian whose covariance matrix has $\mathrm{Var}(x_1-x_2)=\mathrm{Var}(p_1+p_2)=\exp(-2r)$ and $\mathrm{Var}(x_1+x_2)=\mathrm{Var}(p_1-p_2)=\exp(2r)$, matching the EPR structure named in the previous section.
 
-From an explicit Fock computation. The displaced-parity operators $\mathsf{P}(\alpha)$, $\mathsf{P}(\beta)$ were built in a truncated Fock space from the matrix elements $\langle n_{\mathrm{fock}}|D(\alpha)|n\rangle$ of the displacement operator, and
+From an explicit Fock computation. The displaced-parity operators $\mathsf{P}(\alpha)$, $\mathsf{P}(\beta)$ were built in a truncated Fock space from the standard Fock-space matrix elements of the displacement operator, and
 $$
-E_{\mathrm{Fock}}=\sum_{n_{\mathrm{fock}},n}(\mathrm{sech}\,r)(\tanh r)^{n_{\mathrm{fock}}}\,(\mathrm{sech}\,r)(\tanh r)^n\,\langle n_{\mathrm{fock}}|\mathsf{P}(\alpha)|n\rangle\langle n_{\mathrm{fock}}|\mathsf{P}(\beta)|n\rangle
+E_{\mathrm{Fock}}=\sum_{n_{\mathrm{fock}},n}c_{n_{\mathrm{fock}}}c_n\,\bigl(\mathsf{P}(\alpha)\bigr)_{n_{\mathrm{fock}},n}\bigl(\mathsf{P}(\beta)\bigr)_{n_{\mathrm{fock}},n},
+\qquad c_n=\mathrm{sech}\,r\,(\tanh r)^n,
 $$
 was evaluated for complex displacements at several $r$. The agreement with the closed form above is exact to machine precision (residuals at the level of $10^{-16}$ for moderate truncation, growing only to $10^{-6}$ where the truncation is stressed). The same computation with $\mathrm{Re}(\alpha\bar\beta)$ in place of $\mathrm{Re}(\alpha\beta)$ disagrees by amounts up to order unity at the same points — the discrepancy is not marginal, it is qualitative. The sign is therefore settled by an independent route, not by the argument that produced the formula.
 
@@ -218,7 +221,7 @@ The obstruction is structural and is already proved in the corpus. It has two in
 
 The algebra cannot hold the mode. A quadrature $x$ has continuous spectrum, and every element of $\mathbb{B}\cong M_2(\mathbb{C})$ has a finite spectrum of at most two values. The parity $\mathsf{P}(\alpha)$, for all that its eigenvalues are $\pm1$, is built from $(-1)^{\vec u}$ and a displacement $D(\alpha)$; both are functions of the bosonic pair $(a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger})$, and one bosonic mode requires $[a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger}]=e_t$ on an infinite-dimensional module. The companion article *Fock Space and Creation/Annihilation Operators in Biquaternionic Form* shows that no such pair exists in $\mathbb{B}$: a commutator has vanishing scalar part, while $2\,\mathrm{Sc}(e_t)=2$, so the only central scalar a commutator can produce is $0$. The framework carries the **fermionic** canonical relation exactly for one mode — the truncated ladder $\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec e_x-\vec e_y)$ satisfies $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=e_t$ — and the bosonic relation not at all. There is therefore no $\mathsf{P}(\alpha)$ in $\mathbb{B}$, no $xe_t$, no quadrature, and no phase-space displacement as an element of the algebra.
 
-The algebra cannot hold the state or the arena. The two-mode squeezed vacuum is a vector in the symmetric algebra of a two-mode one-particle space, a state on $\ell^2(\mathbb{N})^{\otimes2}$; it is infinite-dimensional and is not an element of $\mathbb{B}\otimes\mathbb{B}$, which has complex dimension sixteen. Writing "$|r\rangle$" as an idempotent of the tensor-product algebra would reproduce neither its spectrum nor its marginal, and the reduced thermal state $\sum_n p_n|n\rangle\langle n|$ has no image in $\mathbb{B}_{\Psi}$, whose positive unit-weight elements are exactly the Bloch ball.
+The algebra cannot hold the state or the arena. The two-mode squeezed vacuum is a vector in the symmetric algebra of a two-mode one-particle space, a state on $\ell^2(\mathbb{N})^{\otimes2}$; it is infinite-dimensional and is not an element of $\mathbb{B}\otimes\mathbb{B}$, which has complex dimension sixteen. Writing $\rho_r$ as an idempotent of the tensor-product algebra would reproduce neither its spectrum nor its marginal, and the reduced thermal state $\sum_n p_n\Pi_n$ has no image in $\mathbb{B}_{\Psi}$, whose positive unit-weight elements are exactly the Bloch ball.
 
 The consequence is worth stating as plainly as the corpus states its other gaps. The biquaternion framework supplies no natural handle on the continuous-spectrum case. It can name the bound for dichotomic observables; it cannot represent the observables, the state, or the arena in which the bound is attained, and so it cannot supply the state-dependent boundary that is the actual content of the continuous-variable inequality. The gap is not one of effort or of missing notation. It is the finite dimension of $\mathbb{B}$ acting against the infinite dimension of a bosonic mode, and it does not close by refining an analogy. The honest thing to do with it is to leave it visible and labelled, and to decline to present the discrete result as if it covered the continuous case.
 
@@ -280,7 +283,8 @@ The quadrature sign was the trap within the trap. The exponent is $\mathrm{Re}(\
 | $D(\alpha)=\exp(\alpha a_{\mathrm{fop}}^{\dagger}-\bar\alpha a_{\mathrm{fop}})$ | Displacement operator |
 | $\mathsf{P}(\alpha)=D(\alpha)(-1)^{\vec u}D(\alpha)^\dagger$ | Displaced parity, spectrum $\{\pm1\}$, $\mathsf{P}(\alpha)^2=1$ |
 | $\langle\mathsf{P}(\alpha)\rangle=\pi W_1(\alpha)$ | Parity expectation from the Wigner function ($x$–$p$ normalisation, $\int W_1 d^2\alpha=\tfrac12$) |
-| $\lvert r\rangle=\mathrm{sech}\,r\sum_n(\tanh r)^n\rvert n\rangle_1\lvert n\rangle_2$ | Two-mode squeezed vacuum |
+| $\rho_r=\sum_{m,n}c_m c_n\Pi_{m,n}^{(12)}$, $c_n=\mathrm{sech}\,r(\tanh r)^n$ | Two-mode squeezed vacuum (positive Fock density operator) |
+| $\Pi_n$, $\Pi_{m,n}^{(12)}$ | Fock number idempotents and standard Fock matrix units |
 | $\bar n=\sinh^2 r$, $p_n=\mathrm{sech}^2r\,\tanh^{2n}r$ | Mean occupation and thermal marginal |
 | $\mathrm{Var}(x_1-x_2)=\mathrm{Var}(p_1+p_2)=\exp(-2r)$ | Squeezed (quiet) EPR combinations |
 | $E(\alpha,\beta)=\exp(-2\cosh2r(\lvert\alpha\rvert^2+\lvert\beta\rvert^2)+4\sinh2r\,\mathrm{Re}(\alpha\beta))$ | Parity correlator of the TMSV |

@@ -117,10 +117,10 @@ $$
 
 **Proposition (the matrix elements).** In the standard normalisation
 $$
-E\lvert j,m\rangle=\sqrt{(j-m)(j+m+1)}\lvert j,m+1\rangle,\qquad F\lvert j,m\rangle=\sqrt{(j+m)(j-m+1)}\lvert j,m-1\rangle .
+Ee_{j,m}=\sqrt{(j-m)(j+m+1)}\,e_{j,m+1},\qquad Fe_{j,m}=\sqrt{(j+m)(j-m+1)}\,e_{j,m-1} .
 $$
 
-*Proof.* The two operators are adjoint to each other for the invariant form, and the product $EF$ must act on $\lvert j,m\rangle$ by the value that makes $[E,F]=2H$ hold; the two square roots are the unique positive solution of that equation at each step, with the top state annihilated by $E$ and the bottom by $F$.
+*Proof.* The two operators are adjoint to each other for the invariant form, and the product $EF$ must act on $e_{j,m}$ by the value that makes $[E,F]=2H$ hold; the two square roots are the unique positive solution of that equation at each step, with the top state annihilated by $E$ and the bottom by $F$.
 
 **Corollary.** A finite string must end, so the label is a half-integer and the string has $2j+1$ members, and the sixteen dimensions of this article are the sums of four such strings.
 

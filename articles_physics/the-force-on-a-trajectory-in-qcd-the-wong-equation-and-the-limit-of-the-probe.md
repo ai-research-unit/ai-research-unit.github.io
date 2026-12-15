@@ -170,7 +170,7 @@ Poisson bracket used above. The correspondence is the standard one and the only 
 can point anywhere while the quantum charge takes three discrete values.
 
 **What the classical vector cannot represent.** A superposition of colours. A quark in a state
-$\alpha|r\rangle+\beta|g\rangle$ has an expectation value $\langle Q\rangle$ that is a vector, but the state is not a
+$\alpha v_r+\beta v_g$ has an expectation value $\langle Q\rangle$ that is a vector, but the state is not a
 mixture and the vector does not capture the interference. The classical equation is therefore an equation for
 expectation values and not for states.
 

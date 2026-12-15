@@ -184,7 +184,7 @@ This is the section in which thermality is derived rather than asserted.
 Let $\xi_{\mathrm{scl}}$ be the massless real scalar field and $W$ its Wightman function,
 
 $$
-W(r_x,r_{2x}) = \langle 0|\,\xi_{\mathrm{scl}}(r_x)\,\xi_{\mathrm{scl}}(r_{2x})\,|0\rangle
+W(r_x,r_{2x}) = \langle \xi_{\mathrm{scl}}(r_x)\,\xi_{\mathrm{scl}}(r_{2x})\rangle_{\mathrm{vac}}
 = \frac{1}{4\pi^2}\,\frac{1}{|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z)|^2-(r'_t-r'_{t,2}-i\epsilon)^2},
 $$
 

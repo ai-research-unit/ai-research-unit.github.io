@@ -1,0 +1,222 @@
+# __Biquaternion Information Theory: States, Entropy and Relative Entropy__
+
+## Introduction
+
+This is the lead article of the Biquaternion Information Theory sub-subcategory. It fixes the objects that every later article uses: the Hermitian slice of the biquaternion algebra, the positive cone, the normalised states, the von Neumann entropy, and the relative entropy. All definitions are given inside the biquaternion algebra, so no result of the general information-theory category is assumed.
+
+The convention of the algebra is that of *Introduction to the Algebra of Biquaternions* and *The Biquaternion Algebra as a JB-Algebra*. Thus
+$$
+\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H,\qquad
+\mathbb B_\Psi=\{Q\in\mathbb B:Q^*=Q\}
+   =\{t e_t+i\vec s:t\in\mathbb R,\ \vec s\in\mathbb R^3\},
+$$
+where $e_t$ is the identity and $i$ is the central scalar imaginary. An element lies in the informational sector $\mathbb B_\Psi$; its matrix image is tested by
+$$
+\operatorname{tr}\mathsf M_2(Q)=2\,\mathrm{Sc}(Q),
+$$
+and the star is the composite ${}^*=\overline{{}^{\natural}}$ of quaternion and coefficient conjugation. The trace symbol belongs to the named matrix image; at the element level the corpus uses $\mathrm{Sc}$.
+
+## States and the Positive Cone
+
+**Definition.** The **positive cone** of $\mathbb B_\Psi$ is
+$$
+C=\{Q\in\mathbb B_\Psi:Q\ge0\}
+ =\{Q\bullet Q:Q\in\mathbb B_\Psi\}
+ =\{t e_t+i\vec s:t\ge |\vec s|\}.
+$$
+The middle equality is the cone-of-squares identity of *The Biquaternion Algebra as a JB-Algebra*; the last display is the Lorentz cone.
+
+**Definition.** A **state** is an element $\tilde\rho\in C$ with
+$$
+2\,\mathrm{Sc}(\tilde\rho)=1.
+$$
+Equivalently, a state is
+$$
+\tilde\rho=\frac12\bigl(e_t+i\vec r\cdot\mathbf e\bigr),\qquad \vec r\in\mathbb R^3,\quad |\vec r|\le1.
+$$
+
+**Proposition (spectral form).** Every state has a spectral resolution
+$$
+\tilde\rho=p_+\widetilde\Pi_{\mathrm{id},+} +p_-\widetilde\Pi_{\mathrm{id},-},
+\qquad p_\pm=\frac{1\pm|\vec r|}{2}\ge0,\quad p_++p_-=1,
+$$
+where, for $\vec r\ne0$,
+$$
+\widetilde\Pi_{\mathrm{id},\pm}=\frac12\left(e_t\pm i\frac{\vec r}{|\vec r|}\cdot\mathbf e\right)
+$$
+are orthogonal rank-one Hermitian idempotents. The state is pure exactly when $|\vec r|=1$, in which case $\tilde\rho$ is a rank-one idempotent; it is maximally mixed exactly when $\vec r=0$, in which case $\tilde\rho=e_t/2$.
+
+**Carrier level.** The state $\tilde\rho$ is an element of the Hermitian slice $\mathbb B_\Psi$, not a vector in the spinor module $S=\mathbb C^2$. A module vector $v$ is an auxiliary amplitude representative; its rank-one image is $vv^{*}/(v^{*}v)$, and a central phase leaves that element unchanged. No ket or bra is used for the state.
+
+*Proof.* The Hermitian element $t e_t+i\vec s$ has eigenvalues $t\pm|\vec s|$ with the displayed rank-one idempotents. Setting $t=1/2$ and $\vec s=\vec r/2$ gives the result. $\square$
+
+**Proposition (purity and the determinant).** On normalised states,
+$$
+2\,\mathrm{Sc}(\tilde\rho^2)=1-2\det\tilde\rho=\frac{1+|\vec r|^2}{2},
+\qquad
+\det\tilde\rho=\frac{1-|\vec r|^2}{4}\ge0.
+$$
+The determinant vanishes exactly on the pure boundary.
+
+*Proof.* The characteristic polynomial of the matrix display is $\lambda^2-\lambda+\det\tilde\rho$. Evaluating $\tilde\rho^2-\tilde\rho=-\det\tilde\rho\,e_t$ at $e_t$ and applying $2\mathrm{Sc}$ gives $2\mathrm{Sc}(\tilde\rho^2)-1=-2\det\tilde\rho$; the displayed value of $\det\tilde\rho$ follows from the eigenvalues $p_\pm$. $\square$
+
+## Entropy
+
+**Definition.** The **von Neumann entropy** of a state is
+$$
+S(\tilde\rho)=-2\,\mathrm{Sc}(\tilde\rho\log\tilde\rho)
+     =-p_+\ln p_+-p_-\ln p_-,
+$$
+with the convention $0\ln0=0$. This is the natural-logarithm entropy, measured in **nats**. The base-2 entropy in **bits** is
+$$
+S_{\mathrm{bit}}(\tilde\rho)=\frac{S(\tilde\rho)}{\ln 2}
+     =-p_+\log_2p_+-p_-\log_2p_-.
+$$
+
+**Proposition (Bloch-vector formula).** For $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$,
+$$
+S(\tilde\rho)=h_{\mathrm{nat}}\!\left(\frac{1+|\vec r|}{2}\right),
+\qquad
+h_{\mathrm{nat}}(p)=-p\ln p-(1-p)\ln(1-p).
+$$
+
+*Proof.* Substitute $p_\pm=(1\pm|\vec r|)/2$ in the definition. $\square$
+
+**Theorem (normalisation, invariance, concavity).** For every state $\tilde\rho$,
+$$
+0\le S(\tilde\rho)\le \ln 2\quad\text{nats},
+\qquad
+0\le S_{\mathrm{bit}}(\tilde\rho)\le1\quad\text{bit}.
+$$
+The lower bound is attained at pure states, the upper bound at $e_t/2$. The entropy is invariant under every $*$-unitary conjugation $\tilde\rho\mapsto U\tilde\rho U^*$, and it is concave on the state set.
+
+*Proof.* The function $-x\ln x$ is strictly concave on $[0,1]$ and its maximum is $1/e$. The spectral definition therefore gives the bounds. A $*$-unitary conjugation preserves the spectrum. Concavity follows from the spectral functional calculus: for $\tilde\rho_t=(1-t)\tilde\rho_0+t\tilde\rho_1$,
+$$
+-S(\tilde\rho_t)=2\mathrm{Sc}(\tilde\rho_t\log\tilde\rho_t)
+ \le (1-t)2\mathrm{Sc}(\tilde\rho_0\log\tilde\rho_0)+t\,2\mathrm{Sc}(\tilde\rho_1\log\tilde\rho_1),
+$$
+by operator convexity of $x\mapsto x\log x$ on the positive cone; the resulting inequality says precisely that $S$ is concave. Equality in the strict case requires the two states to commute and have the same spectral projectors on the support. $\square$
+
+**Proposition (diagonal specialization).** If $\tilde\rho=p\widetilde\Pi_{\mathrm{id},+} +(1-p)\widetilde\Pi_{\mathrm{id},-}$ is diagonal in a Peirce basis, then
+$$
+S(\tilde\rho)=H_{\mathrm{nat}}(p,1-p)=h_{\mathrm{nat}}(p)
+$$
+in nats, equivalently $H_2(p,1-p)=h_2(p)$ in bits. Thus the classical Shannon entropy is the restriction of the biquaternion entropy to the diagonal Peirce states.
+
+## Relative Entropy
+
+**Definition.** For states $\tilde\rho,\sigma$ with supports satisfying the usual finite-dimensional convention, the **biquaternion relative entropy** is
+$$
+S(\tilde\rho\|\sigma)=2\,\mathrm{Sc}\bigl(\tilde\rho(\log\tilde\rho-\log\sigma)\bigr),
+$$
+where $\log$ is the natural logarithm. In bits divide by $\ln 2$.
+
+**Theorem (nonnegativity and equality).** For all states $\tilde\rho,\sigma$,
+$$
+S(\tilde\rho\|\sigma)\ge0,
+$$
+with equality if and only if $\tilde\rho=\sigma$. The quantity is not symmetric in its two arguments.
+
+*Proof.* Write the spectral resolutions $\tilde\rho=\sum_i p_iP_i$ and $\sigma=\sum_j q_jQ_j$ in a common basis. The function $x\mapsto-\ln x$ is convex, so Jensen's inequality gives
+$$
+2\,\mathrm{Sc}\bigl(\tilde\rho(\log\tilde\rho-\log\sigma)\bigr)
+ =\sum_i p_i\ln p_i-\sum_{i,j}p_i\ln q_j\,2\,\mathrm{Sc}(P_iQ_j)
+ \ge\sum_i p_i\ln p_i-\sum_i p_i\ln\!\Bigl(\sum_jq_j2\,\mathrm{Sc}(P_iQ_j)\Bigr).
+$$
+The inner sums are the diagonal weights of $\sigma$ in the eigenbasis of $\tilde\rho$, and ordinary relative entropy of probability vectors is nonnegative with equality iff the vectors agree. Equality in the full matrix inequality forces $P_i$ and $Q_j$ to commute on the support, hence $\tilde\rho=\sigma$. $\square$
+
+**Theorem (data processing).** Let $\mathcal E:\mathbb B\to\mathbb B$ be a CPTP map. Then for all states $\tilde\rho,\sigma$,
+$$
+S(\mathcal E(\tilde\rho)\|\mathcal E(\sigma))\le S(\tilde\rho\|\sigma).
+$$
+
+*Proof.* By the Kraus representation $\mathcal E(\tilde\rho)=\sum_lM_l\tilde\rho M_l^*$ with $\sum_lM_l^*M_l=e_t$, and by the variational identity
+$$
+S(\tilde\rho\|\sigma)=\sup_{H=H^*}\left\{2\,\mathrm{Sc}(\tilde\rho H)-\ln\left(2\,\mathrm{Sc}(e^H\sigma)\right)\right\}
+$$
+(valid for faithful $\sigma$; the general case follows by restriction to supports). For each $H$, apply the cyclic trace and the identity $\sum_lM_l^*M_l=e_t$; the supremum over $H$ is then bounded by the original variational expression for $\tilde\rho,\sigma$. The limiting case is obtained by continuity. A proof using the Stinespring dilation and the monotonicity of relative entropy under partial trace is equivalent and is stated in *Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy*. $\square$
+
+**Proposition (Bloch-vector form).** Let $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$ and let $\sigma$ have spectral weights $q_\pm=(1\pm|\vec s|)/2$ along the unit vector $\hat s$. Then
+$$
+S(\tilde\rho\|\sigma)=-S(\tilde\rho)-\frac{1+|\vec r|\cos\theta}{2}\ln q_+
+       -\frac{1-|\vec r|\cos\theta}{2}\ln q_-,
+\qquad \cos\theta=\hat s\cdot\frac{\vec r}{|\vec r|}.
+$$
+The formula is read continuously at $\vec r=0$ or $\vec s=0$.
+
+*Proof.* Apply $2\mathrm{Sc}(\tilde\rho\log\sigma)$ to the spectral resolution of $\sigma$. $\square$
+
+## Joint States and the Shannon Specialization
+
+**Definition.** For a state $\tilde\rho_{AB}$ on the two-factor register $\mathbb B^{\otimes_{\mathbb C}2}\cong M_4(\mathbb C)$ (constructed in *Biquaternion Registers: Tensor Products, Partial Trace and Entanglement*), the **joint entropy**, **conditional entropy**, and **mutual information** are
+$$
+S(A)=S(\tilde\rho_A),\quad S(B)=S(\tilde\rho_B),\quad S(AB)=S(\tilde\rho_{AB}),
+$$
+$$
+S(A|B)=S(AB)-S(B),\qquad
+I(A:B)=S(A)+S(B)-S(AB),
+$$
+where $\tilde\rho_A$ and $\tilde\rho_B$ are the two partial traces.
+
+**Proposition (diagonal reduction).** If $\tilde\rho_{AB}=\sum_{a,b}p(a,b)P_a\otimes Q_b$ is diagonal in a product Peirce basis, then all four quantities equal their classical Shannon counterparts based on $p(a,b)$.
+
+*Proof.* The spectral projectors are tensor products and the eigenvalues are $p(a,b)$; collecting terms by marginal sums gives the classical formulas. $\square$
+
+This is the sense in which the classical Shannon entropy is a specialization: it is the entropy of a commuting diagonal state, not a separate definition.
+
+## Base Convention and Worked Checks
+
+All algebra formulas in this subcategory use the natural logarithm $\log$; whenever a number is reported as bits it is divided by $\ln 2$. The conversion table is
+$$
+1\ \text{nat}=\frac{1}{\ln2}\ \text{bit}\approx1.442695\ \text{bit},
+\qquad
+1\ \text{bit}=\ln2\ \text{nats}\approx0.693147\ \text{nat}.
+$$
+
+**Checks.**
+
+1. **Pure state.** $|\vec r|=1$ gives $p_+=1,p_-=0$, hence $S=0$ in both nats and bits. The purity is $1$.
+2. **Maximally mixed qubit.** $\vec r=0$ gives $p_+=p_-=1/2$, hence
+   $$
+   S=\ln2\ \text{nats}=1\ \text{bit}.
+   $$
+   This is the qubit ceiling.
+3. **Diagonal mixed state.** For $p_+=3/4,p_-=1/4$ (so $|\vec r|=1/2$),
+   $$
+   S=h_{\mathrm{nat}}\!\left(\tfrac34\right)
+    \approx0.562335\ \text{nats}
+    \approx0.811278\ \text{bits}.
+   $$
+4. **Non-diagonal mixed state.** $\tilde\rho=\frac12(e_t+\frac12 i\vec e_z)$ is diagonal in the $e_z$ Peirce basis with the same weights $(3/4,1/4)$ and the same entropy $0.562335$ nats.
+5. **Relative entropy in two orders.** Let $\tilde\rho=\mathrm{diag}(3/4,1/4)$ and $\sigma=e_t/2=\mathrm{diag}(1/2,1/2)$. Then
+   $$
+   S(\tilde\rho\|\sigma)=\tfrac34\ln\tfrac32+\tfrac14\ln\tfrac12
+    \approx0.130812\ \text{nats},
+   $$
+   while
+   $$
+   S(\sigma\|\tilde\rho)=\tfrac12\ln\tfrac{2}{3}+\tfrac12\ln2
+    \approx0.143841\ \text{nats}.
+   $$
+   The two differ, so relative entropy is asymmetric.
+
+## Summary of Notation
+
+| symbol | meaning |
+| --- | --- |
+| $\mathbb B$ | $\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ |
+| $\mathbb B_\Psi$ | Hermitian slice $\{t e_t+i\vec s\}$ |
+| $\operatorname{tr}\mathsf M_2$ | $2\,\mathrm{Sc}$ on one factor; $2^n\,\mathrm{Sc}$ on $\mathbb B^{\otimes n}$ |
+| $\tilde\rho$ | state, $\tilde\rho\ge0$, $2\,\mathrm{Sc}\tilde\rho=1$ |
+| $\vec r$ | Bloch vector, $|\vec r|\le1$ |
+| $S(\tilde\rho)$ | $-2\,\mathrm{Sc}(\tilde\rho\log\tilde\rho)$ in nats |
+| $S_{\mathrm{bit}}$ | $S/\ln2$ |
+| $S(\tilde\rho\|\sigma)$ | $2\,\mathrm{Sc}(\tilde\rho(\log\tilde\rho-\log\sigma))$ |
+
+## Further Reading
+
+- [Introduction to the Algebra of Biquaternions](introduction-to-the-algebra-of-biquaternions.html). The algebra, its star and the basis.
+- [The Biquaternion Algebra as a JB-Algebra](the-biquaternion-algebra-as-a-jb-algebra.html). The positive cone, order unit and state space.
+- [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html). The spectral projectors used above.
+- [Gibbs States and the Modular Hamiltonian](gibbs-states-and-the-modular-hamiltonian.html). The same relative entropy in the general Part III setting.
+- [Information Theory: Entropy, Rate and Capacity](information-theory-entropy-rate-and-capacity.html). The general classical lead, in bits.

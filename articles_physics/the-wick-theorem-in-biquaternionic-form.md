@@ -39,10 +39,10 @@ T\big\{\xi_{\mathrm{fop},1}\xi_{\mathrm{fop},2}\cdots\xi_{\mathrm{fop},n}\big\}
 $$
 The terms are indexed by the number of **contractions**: a complete contraction of $n$ fields is a partition of the $n$ labels into $n/2$ unordered pairs, each pair replaced by its two-point function. Odd $n$ has no complete contraction, and the sum terminates at the largest even number. Taking the vacuum expectation value kills every normal-ordered term, since $:\!\cdots\!:$ is defined to have vanishing vacuum expectation, leaving
 $$
-\big\langle 0\big|T\big\{\xi_{\mathrm{fop},1}\cdots\xi_{\mathrm{fop},n}\big\}\big|0\big\rangle
+\big\langle T\big\{\xi_{\mathrm{fop},1}\cdots\xi_{\mathrm{fop},n}\big\}\rangle_{\mathrm{vac}}
 \;=\;
 \sum_{\text{complete pairings}}
-(\pm)\prod_{\text{pairs}}\big\langle 0\big|T\big\{\xi_{\mathrm{fop},i}\xi_{\mathrm{fop},j}\big\}\big|0\big\rangle .
+(\pm)\prod_{\text{pairs}}\big\langle T\big\{\xi_{\mathrm{fop},i}\xi_{\mathrm{fop},j}\big\}\rangle_{\mathrm{vac}} .
 $$
 The two-point function is the **Feynman propagator**, and the product over pairs is the product of propagators joining the points. This is the content of the theorem in the form in which perturbation theory uses it.
 
@@ -63,13 +63,13 @@ Two definitions make the theorem precise.
 
 **Contraction.** The contraction of two fields is their time-ordered vacuum expectation value,
 $$
-\mathcal{G}_{ij} \;\equiv\; \big\langle 0\big|T\,\xi_{\mathrm{fop},i}\xi_{\mathrm{fop},j}\big|0\big\rangle ,
+\mathcal{G}_{ij} \;\equiv\; \big\langle T\,\xi_{\mathrm{fop},i}\xi_{\mathrm{fop},j}\rangle_{\mathrm{vac}} ,
 $$
 the Feynman propagator from $x_i$ to $x_j$. For the biquaternion Dirac field on its spinor module this is the spinor propagator $S_F$, and for the scalar example it is $D_F$; both are constructed in *The Feynman Propagator in Biquaternionic Form*, and their biquaternion content is the wave biquaternion $\tilde P_{\Phi} = i(E)e_t+\vec p_\Phi$ with $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}$ on the mass shell. The article does not rebuild them.
 
 **Normal ordering.** The normal-ordered product $:\!\xi_{\mathrm{fop},1}\cdots\xi_{\mathrm{fop},n}\!:$ is defined by moving every creation operator to the left of every annihilation operator, with a minus sign for each transposition of two fermionic operators, and then subtracting the vacuum expectation value of the resulting product. Equivalently, and more usefully for the algebra, normal ordering is fixed by the two requirements
 $$
-\big\langle 0\big|:\!\xi_{\mathrm{fop},1}\cdots\xi_{\mathrm{fop},n}\!:\big|0\big\rangle = 0,
+\big\langle :\!\xi_{\mathrm{fop},1}\cdots\xi_{\mathrm{fop},n}\!:\rangle_{\mathrm{vac}} = 0,
 \qquad
 \xi_{\mathrm{fop},i}\xi_{\mathrm{fop},j} = \,:\!\xi_{\mathrm{fop},i}\xi_{\mathrm{fop},j}\!:\, + \, \mathcal{G}_{ij}\,e_t ,
 $$

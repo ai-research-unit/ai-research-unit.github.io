@@ -60,8 +60,8 @@ The colour piece is the standard straight Wilson line in the fundamental represe
 $$
 f_{q/H}(x,\mu)
 =\int\frac{\mathrm d\xi_{-}}{4\pi}e^{-ixP_{+}\xi_{-}}
-\langle H(P)|\bar q(\xi_{-})\Bigl(i\sum_\mu n_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}\Bigr)\,
-\mathcal W(\xi_{-},0)\,q(0)|H(P)\rangle,
+\Bigl\langle\bar q(\xi_{-})\Bigl(i\sum_\mu n_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}\Bigr)\,
+\mathcal W(\xi_{-},0)\,q(0)\Bigr\rangle_{H(P)},
 $$
 with $\mathcal W$ the colour (and, when the quark field carries electric charge, the electromagnetic) Wilson line; the renormalisation scale is $\mu$, and the $\overline{\mathrm{MS}}$ matching subtracts the collinear divergences. The gluon PDF is the analogous matrix element of $G_{a,\mu\nu}$ with a Wilson line in the adjoint representation; The photon can also be treated as a resolved parton with its own distribution in an electron or hadron, governed by QED splitting functions; in the hadron the photon distribution is induced by the quarks' electric charges at order $2\pi\alpha_u$ and is small. The Wilson line makes each definition gauge invariant and removes the dependence on the gauge choice for the light-like direction.
 

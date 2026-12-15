@@ -134,7 +134,7 @@ A naive reader expects $W(\Lambda_2\Lambda_1)=W(\Lambda_2)W(\Lambda_1)$, and it 
 The induced representation can be written
 
 $$
-U(\Lambda)|p,\sigma\rangle=\sum_{\sigma'}D_{\sigma\sigma'}\bigl(W(\Lambda,p)\bigr)|\Lambda p,\sigma'\rangle,
+U(\Lambda)v_{p,\sigma}=\sum_{\sigma'}D_{\sigma\sigma'}\bigl(W(\Lambda,p)\bigr)v_{\Lambda p,\sigma'},
 $$
 
 and the cocycle identity is exactly what makes $U(\Lambda_2\Lambda_1)=U(\Lambda_2)U(\Lambda_1)$. So the little group's representation $D$ and the cocycle $W$ are the two ingredients, and the group law of the big group holds because the cocycle's defect is absorbed by the fibre's transformation.

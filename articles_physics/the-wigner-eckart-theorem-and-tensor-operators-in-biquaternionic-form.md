@@ -114,19 +114,19 @@ The immediate consequence is a **ceiling inside the algebra**. The adjoint actio
 
 ## The Wigner–Eckart Theorem
 
-Let $T_{k,\imath}$ be an irreducible tensor operator of rank $k$, and let $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ be the angular-momentum multiplets of a rotation-invariant system. Then the **Wigner–Eckart theorem** states that
+Let $T_{k,\imath}$ be an irreducible tensor operator of rank $k$, and let $e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}$ be the angular-momentum module weight vectors of a rotation-invariant system. Then the **Wigner–Eckart theorem** states that
 
 $$
-\boxed{\;\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|T_{k,\imath}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle
-=\langle s_{\mathrm{tot}},s_{\mathrm{tot},z};k,\mu|s_{\mathrm{fin}},s_{\mathrm{fin},z}\rangle\;\langle s_{\mathrm{fin}}\,\|T^{(k)}\|\,s_{\mathrm{tot}}\rangle\;},
+\boxed{\;\langle e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}},T_{k,\imath}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\rangle_{*}
+=C^{s_{\mathrm{fin}},s_{\mathrm{fin},z}}_{s_{\mathrm{tot}},s_{\mathrm{tot},z};\,k,\mu}\;T^{(k)}_{\mathrm{red}}(s_{\mathrm{fin}},s_{\mathrm{tot}})\;},
 $$
 
-where the first factor is the Clebsch–Gordan coefficient of the coupling $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle\otimes|kq\rangle\to|s_{\mathrm{fin}},s_{\mathrm{fin},z}\rangle$ and the second is the **reduced matrix element**, a number that depends on $s_{\mathrm{tot}},s_{\mathrm{fin}},k$ and on the operator but not on $s_{\mathrm{tot},z},s_{\mathrm{fin},z},\mu$. The conventions are those of the companion problem of the coupling: the Clebsch–Gordan coefficients satisfy the Condon–Shortley phase convention, and the reduced matrix element is defined by the equation above.
+where the first factor is the Clebsch–Gordan coefficient of the coupling $e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\otimes e_{kq}\to e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}}$, written as the imported scalar coefficient $C$ (not a state-space bracket), and the second is the **reduced matrix element**, a number that depends on $s_{\mathrm{tot}},s_{\mathrm{fin}},k$ and on the operator but not on $s_{\mathrm{tot},z},s_{\mathrm{fin},z},\mu$. The conventions are those of the companion problem of the coupling: the Clebsch–Gordan coefficients satisfy the Condon–Shortley phase convention, and the reduced matrix element is defined by the equation above.
 
 The content of the theorem is the factorisation. The dependence on the magnetic quantum numbers is carried entirely by the Clebsch–Gordan coefficient, which is pure geometry; all the dynamics of the operator is compressed into one number per triple $(s_{\mathrm{fin}},k,s_{\mathrm{tot}})$. Equivalently: **for fixed $s_{\mathrm{fin}},k,s_{\mathrm{tot}}$ the ratios**
 
 $$
-\frac{\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|T_{k,\imath}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle}{\langle s_{\mathrm{tot}},s_{\mathrm{tot},z};k,\mu|s_{\mathrm{fin}},s_{\mathrm{fin},z}\rangle}
+\frac{\langle e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}},T_{k,\imath}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\rangle_{*}}{C^{s_{\mathrm{fin}},s_{\mathrm{fin},z}}_{s_{\mathrm{tot}},s_{\mathrm{tot},z};\,k,\mu}}
 \quad\text{(denominator nonzero)}
 $$
 
@@ -141,7 +141,7 @@ $$
 |s_{\mathrm{tot}}-k|\le s_{\mathrm{fin}}\le s_{\mathrm{tot}}+k\;},
 $$
 
-the first from the vanishing of the Clebsch–Gordan coefficient unless the magnetic quantum numbers add, the second from the multiplet range of the coupling. For a scalar operator, $k=\mu=0$ and $\langle s_{\mathrm{tot}},s_{\mathrm{tot},z};0,0|s_{\mathrm{fin}},s_{\mathrm{fin},z}\rangle=\delta_{s_{\mathrm{tot}} s_{\mathrm{fin}}}\delta_{m m_2}$, so the theorem reduces to the statement that a scalar operator is diagonal in the multiplets and has one reduced matrix element per $s_{\mathrm{tot}}$ — the content of Schur's lemma for the trivial representation. For a vector operator, $k=1$ and the selection rule is $\delta s_{\mathrm{tot}}\in\{-1,0,+1\}$ with $s_{\mathrm{fin},z}=s_{\mathrm{tot},z}+\mu$.
+the first from the vanishing of the Clebsch–Gordan coefficient unless the magnetic quantum numbers add, the second from the multiplet range of the coupling. For a scalar operator, $k=\mu=0$ and $C^{s_{\mathrm{fin}},s_{\mathrm{fin},z}}_{s_{\mathrm{tot}},s_{\mathrm{tot},z};\,0,0}=\delta_{s_{\mathrm{tot}} s_{\mathrm{fin}}}\delta_{m m_2}$, so the theorem reduces to the statement that a scalar operator is diagonal in the multiplets and has one reduced matrix element per $s_{\mathrm{tot}}$ — the content of Schur's lemma for the trivial representation. For a vector operator, $k=1$ and the selection rule is $\delta s_{\mathrm{tot}}\in\{-1,0,+1\}$ with $s_{\mathrm{fin},z}=s_{\mathrm{tot},z}+\mu$.
 
 ## Verification in the Coupled Two-Spin Space
 
@@ -165,12 +165,12 @@ Its spherical components are those of the previous section applied to the first 
 | $(0,1)$ | $m+\mu=0$ | $3$ | $-\sqrt3/2$ | $-\sqrt\frac{3\,h}{4\pi}$ |
 | $(1,0)$ | $\mu=s_{\mathrm{fin},z}$ | $3$ | $+1/2$ | $\frac{1}{4\pi}$ |
 
-In every row the ratio is independent of $(s_{\mathrm{tot},z},\mu,s_{\mathrm{fin},z})$, which is the theorem. The third row uses the trivial coupling coefficient $\langle 0,0;1,\mu|1,\mu\rangle=1$.
+In every row the ratio is independent of $(s_{\mathrm{tot},z},\mu,s_{\mathrm{fin},z})$, which is the theorem. The third row uses the trivial coupling coefficient $C^{1,\mu}_{0,0;\,1,\mu}=1$.
 
 The same computation for the **total** spin $T^{(1)}_{\imath}=\tilde S_{\Psi,\imath}$ gives a single reduced matrix element,
 
 $$
-\langle  1\,\|\tilde S_{\Psi}\|\,1\rangle=\sqrt2\,\frac{1}{2\pi},
+(\tilde S_{\Psi})_{\mathrm{red}}(1,1)=\sqrt2\,\frac{1}{2\pi},
 $$
 
 whose ratio to the one-particle value $\frac{1}{2\pi \sqrt2}$ is $2$: the total spin is twice the symmetric part of the one-particle spin, exactly as $\tilde S_{\Psi,\imath}=\tilde S_{\Psi,\imath}^{(1)}+\tilde S_{\Psi,\imath}^{(2)}$ and the two terms contribute equally in the symmetric sector. All three columns are consistent with the theorem and would be impossible if the Clebsch–Gordan factorisation failed.
@@ -195,10 +195,10 @@ $$
 that is, $\mathrm{ad}_{i\vec e_k}a=4\pi\tilde S_{\Psi,\mathrm{adj},k}$ as operators on $W$. The vector element $i\vec e_{\imath}$ is therefore a rank-$1$ tensor operator on $W$, proportional to the angular momentum, and the Wigner–Eckart theorem gives its reduced matrix element with no further input:
 
 $$
-\langle  1\|\,\mathrm{ad}_{ie}\,\|1\rangle=4\pi\,\langle  1\|\tilde S_{\Psi,\mathrm{adj}}\|1\rangle=4\pi\sqrt2 .
+(\mathrm{ad}_{ie})_{\mathrm{red}}(1,1)=4\pi\,(\tilde S_{\Psi,\mathrm{adj}})_{\mathrm{red}}(1,1)=4\pi\sqrt2 .
 $$
 
-A direct evaluation in the basis of eigenvectors of $\mathrm{ad}_{\tilde S_{\Psi,3}}$, with the spherical components $(\tilde U_{\mathrm{gen}})^{(1)}_{\imath}$ of the previous section and the $1\otimes1$ Clebsch–Gordan coefficients, confirms that the ratio of every matrix element to its Clebsch–Gordan coefficient takes the constant value $2\sqrt2$ in the Condon–Shortley $m$-basis of the adjoint multiplet; a different phase convention for the $|n_{\mathrm{mag}}\rangle$ would flip signs while leaving the modulus fixed. This is the framework's own worked example of the theorem: the operator and the multiplet lie inside the algebra and its adjoint action, and only the Clebsch–Gordan coefficients are imported.
+A direct evaluation in the basis of eigenvectors of $\mathrm{ad}_{\tilde S_{\Psi,3}}$, with the spherical components $(\tilde U_{\mathrm{gen}})^{(1)}_{\imath}$ of the previous section and the $1\otimes1$ Clebsch–Gordan coefficients, confirms that the ratio of every matrix element to its Clebsch–Gordan coefficient takes the constant value $2\sqrt2$ in the Condon–Shortley $m$-basis of the adjoint multiplet; a different phase convention for the weight module vector $e_{n_{\mathrm{mag}}}$ would flip signs while leaving the modulus fixed. This is the framework's own worked example of the theorem: the operator and the multiplet lie inside the algebra and its adjoint action, and only the Clebsch–Gordan coefficients are imported.
 
 ## Examples
 
@@ -209,20 +209,20 @@ The simplest vector operator in the framework is the spin itself. On the triplet
 A corollary of the theorem covers all vector operators at once. For $k=1$ and $s_{\mathrm{fin}}=s_{\mathrm{tot}}$, the matrix elements of any two vector operators are proportional to the same Clebsch–Gordan coefficients, so their matrix elements are proportional to one another:
 
 $$
-\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|\tilde U_{\mathrm{gen},\imath}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle
-=c_{s_{\mathrm{tot}}}\,\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|\tilde S_{\Psi,\mathrm{tot},\imath}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle,
+\langle e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}},\tilde U_{\mathrm{gen},\imath}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\rangle_{*}
+=c_{s_{\mathrm{tot}}}\,\langle e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}},\tilde S_{\Psi,\mathrm{tot},\imath}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\rangle_{*},
 \qquad
-c_{s_{\mathrm{tot}}}=\frac{\langle s_{\mathrm{tot}}\|\tilde U_{\mathrm{gen}}\|s_{\mathrm{tot}}\rangle}{\langle s_{\mathrm{tot}}\|\tilde S_{\Psi,\mathrm{tot}}\|s_{\mathrm{tot}}\rangle},
+c_{s_{\mathrm{tot}}}=\frac{(\tilde U_{\mathrm{gen}})_{\mathrm{red}}(s_{\mathrm{tot}},s_{\mathrm{tot}})}{(\tilde S_{\Psi,\mathrm{tot}})_{\mathrm{red}}(s_{\mathrm{tot}},s_{\mathrm{tot}})},
 $$
 
-with $c_{s_{\mathrm{tot}}}=\langle s_{\mathrm{tot}}\|\tilde U_{\mathrm{gen}}\|s_{\mathrm{tot}}\rangle/\langle s_{\mathrm{tot}}\|\tilde S_{\Psi,\mathrm{tot}}\|s_{\mathrm{tot}}\rangle$, where the reduced matrix element of the angular momentum is $\sqrt2\,\frac{1}{2\pi}$ on the triplet in the convention used here. This is the operator form of the vector model of the atom: within a multiplet, only the component of a vector operator along $\tilde S_{\Psi,\mathrm{tot}}$ is effective. For the two-spin system it gives the familiar statement that on the triplet the one-particle spin contributes half of the total, with the transverse components projecting onto $\tilde S_{\Psi}$.
+with $c_{s_{\mathrm{tot}}}=(\tilde U_{\mathrm{gen}})_{\mathrm{red}}(s_{\mathrm{tot}},s_{\mathrm{tot}})/(\tilde S_{\Psi,\mathrm{tot}})_{\mathrm{red}}(s_{\mathrm{tot}},s_{\mathrm{tot}})$, where the reduced matrix element of the angular momentum is $\sqrt2\,\frac{1}{2\pi}$ on the triplet in the convention used here. This is the operator form of the vector model of the atom: within a multiplet, only the component of a vector operator along $\tilde S_{\Psi,\mathrm{tot}}$ is effective. For the two-spin system it gives the familiar statement that on the triplet the one-particle spin contributes half of the total, with the transverse components projecting onto $\tilde S_{\Psi}$.
 
 ### Rank-two operators and the quadrupole
 
 Rank-$2$ tensor operators are built by coupling two rank-$1$ operators with the Clebsch–Gordan coefficients of the coupling $1\otimes1\to2$:
 
 $$
-T^{(2)}_{\imath}=\sum_{\imath_1+\imath_2=\imath}\langle 1,\mu_1;1,\mu_2|2,\mu\rangle\,\tilde A_{\Phi,\imath_1}\tilde Q_{1,\imath_2} .
+T^{(2)}_{\imath}=\sum_{\imath_1+\imath_2=\imath}C^{2,\mu}_{1,\mu_1;\,1,\mu_2}\,\tilde A_{\Phi,\imath_1}\tilde Q_{1,\imath_2} .
 $$
 
 Because the coupling coefficients satisfy the same recursions as the states, the resulting family satisfies the rank-$2$ commutation relations. This was checked explicitly: with $\tilde A_{\Phi}=\tilde S_{\Psi}^{(1)}$ (the one-particle spherical vector on the two-spin space) and with the $1\otimes1$ coefficients of the companion problem, the five operators $T^{(2)}_{\imath}$, $\mu=-2,\dots,2$, satisfy
@@ -242,7 +242,7 @@ $$
 using $\tilde S_{\Psi,+1}\tilde S_{\Psi,-1}+\tilde S_{\Psi,-1}\tilde S_{\Psi,+1}=-(\tilde S_{\Psi,1}^2+\tilde S_{\Psi,2}^2)$ and $\tilde S_{\Psi,1}^2+\tilde S_{\Psi,2}^2=\tilde S_{\Psi}^2-\tilde S_{\Psi,3}^2$, where $\tilde S_{\Psi,\imath}$ denotes the spherical component of order $\mu$ and $\tilde S_{\Psi,k}$ the Cartesian component along axis $k$. On a coherent state pointing at polar angle $\theta$ — an eigenstate of the adjoint rotation with $\langle\vec S\rangle=\vec u$ — its expectation is
 
 $$
-\langle \vec u|\,\tfrac{1}{\sqrt6}\left(3\tilde S_{\Psi,3}^2-\tilde S_{\Psi}^2\right)|\vec u\rangle
+2\,\mathrm{Sc}\!\left(\tilde\Pi_{\mathrm{id}}(\vec u)\,\tfrac{1}{\sqrt6}\left(3\tilde S_{\Psi,3}^2-\tilde S_{\Psi}^2\right)\right)
 =\tfrac{1}{\sqrt6}\,P_2(\cos\theta),\qquad
 P_2(x)=\tfrac12\left(3x^2-1\right),
 $$
@@ -259,7 +259,7 @@ $$
 2\,\mathrm{Sc}\left(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi\right),
 $$
 
-the pairing formula of the companion articles. A matrix element $\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|T_{k,\imath}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ is the trace of $T_{k,\imath}$ against the matrix unit $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|$, and the reduced matrix element is therefore a trace once a normalisation is chosen. The orthogonality and completeness of the Clebsch–Gordan coefficients used in the theorem are the trace-orthogonality of the coupled idempotents of the two-spin problem, written in components.
+the pairing formula of the companion articles. A matrix element $\langle e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}},T_{k,\imath}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\rangle_{*}$ is the trace of $T_{k,\imath}$ against the matrix unit $e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}}^{*}$, and the reduced matrix element is therefore a trace once a normalisation is chosen. The orthogonality and completeness of the Clebsch–Gordan coefficients used in the theorem are the trace-orthogonality of the coupled idempotents of the two-spin problem, written in components.
 
 The pairing has one practical consequence worth stating. Because the reduced matrix element is $m$-independent, it can be extracted from any single nonzero matrix element; the pairing formula then gives it as a trace, avoiding the need to fix a basis of the multiplet. In the framework this is the natural way to state the theorem, since the trace of the image and the scalar part carry the same invariant pairing, differing by the dimension, and it keeps the reduction on the algebraic side of the ledger. The price is that the Clebsch–Gordan coefficients remain imported: the trace gives the reduced element, but the geometric factor is still the rotation group's.
 
@@ -297,7 +297,7 @@ The article established the following.
 - **Tensor operators.** An irreducible tensor operator of rank $k$ is a family $T_{k,\imath}$, $\mu=-k,\dots,k$, with $[\tilde S_{\Psi,\mathrm{tot},3},T_{k,\imath}]=\frac{1}{2\pi}\,\mu\,T_{\imath}^{(k)}$ and $[\tilde S_{\Psi,\mathrm{tot},\pm},T_{k,\imath}]=\frac{1}{2\pi}\sqrt{(k\mp \mu)(k\pm \mu+1)}T_{k,\imath\pm1}$; a vector operator is the case $k=1$, with spherical components $T^{(1)}_0=T_3$, $T^{(1)}_{\pm1}=\mp\tfrac{1}{\sqrt2}(T_1\pm iT_2)$.
 - **The algebra's own tensor operator.** The adjoint action $x\mapsto[\tilde S_{\Psi,i},x]$ is a derivation; on the imaginary units $[\tilde S_{\Psi,i},i\vec e_{\imath}]=i^{2}\,\frac{1}{2\pi}\,\epsilon_{i\imath l}\,\vec e_{l}$, so $\tilde U_{\mathrm{gen},k}=i\vec e_{\imath}$ is a rank-$1$ tensor operator with $(\tilde U_{\mathrm{gen}})^{(1)}_{\pm1}=\mp2\pi \sqrt2\tilde S_{\Psi,\pm}$. A Hermitian element splits as $\tilde Q_\Psi=h_t\,e_t+iv_{\imath}\vec e_{\imath}$, a rank-$0$ plus a rank-$1$ piece, and $\mathbb{B}=\mathbb{C}e_t\oplus W$ with $W\cong V_1$ under the adjoint action.
 - **The ceiling.** A single factor of $\mathbb{B}$ carries only tensor operators of ranks $0$ and $1$; rank $k\ge2$ requires a product of $k$ vector operators, hence a tensor power of the algebra.
-- **The theorem.** $\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}|T_{k,\imath}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle_{*}=\langle s_{\mathrm{tot}},s_{\mathrm{tot},z};k,\mu|s_{\mathrm{fin}},s_{\mathrm{fin},z}\rangle\langle s_{\mathrm{fin}}\|T^{(k)}\|s_{\mathrm{tot}}\rangle$, with selection rules $s_{\mathrm{fin},z}=s_{\mathrm{tot},z}+\mu$ and $|s_{\mathrm{tot}}-k|\le s_{\mathrm{fin}}\le s_{\mathrm{tot}}+k$; for $k=0$ it reduces to Schur's lemma for the trivial representation.
+- **The theorem.** $\langle e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}},T_{k,\imath}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\rangle_{*}=C^{s_{\mathrm{fin}},s_{\mathrm{fin},z}}_{s_{\mathrm{tot}},s_{\mathrm{tot},z};\,k,\mu}T^{(k)}_{\mathrm{red}}(s_{\mathrm{fin}},s_{\mathrm{tot}})$, with selection rules $s_{\mathrm{fin},z}=s_{\mathrm{tot},z}+\mu$ and $|s_{\mathrm{tot}}-k|\le s_{\mathrm{fin}}\le s_{\mathrm{tot}}+k$; for $k=0$ it reduces to Schur's lemma for the trivial representation.
 - **Verification.** For the one-particle spin as a vector operator under the total spin, the ratios of matrix elements to Clebsch–Gordan coefficients are $+1/\sqrt2$, $-\sqrt3/2$ and $+1/2$ for $(s_{\mathrm{fin}},s_{\mathrm{tot}})=(1,1),(0,1),(1,0)$ in units of $\frac{1}{2\pi}$, independent of $(s_{\mathrm{tot},z},\mu,s_{\mathrm{fin},z})$ in each case; for the total spin on the triplet the reduced matrix element is $\sqrt2\,\frac{1}{2\pi}$. For the algebra's own vector operator $i\vec e_{\imath}$ acting on the adjoint multiplet $W$, $\mathrm{ad}_{i\vec e_k}a=4\pi\tilde S_{\Psi,\mathrm{adj},k}$ and the reduced matrix element is $2\sqrt2$ in units of $\frac{1}{2\pi}$.
 - **Examples.** Within a multiplet a vector operator is proportional to $\tilde S_{\Psi,\mathrm{tot}}$, with the constant fixed by the ratio of reduced matrix elements; coupling two vector operators by the $1\otimes1\to2$ coefficients produces a rank-$2$ tensor operator, whose $\mu=0$ member for the spin is the quadrupole $\tfrac{1}{\sqrt6}(3\tilde S_{\Psi,3}^2-\tilde S_{\Psi}^2)$, with coherent-state expectation $\tfrac{1}{\sqrt6}P_2(\cos\theta)$.
 
@@ -314,9 +314,9 @@ The article established the following.
 | $\mathrm{ad}_{\tilde S_{\Psi,i}}(x)=[\tilde S_{\Psi,i},x]$ | Adjoint action (a derivation) |
 | $\tilde U_{\mathrm{gen},k}=i\vec e_{\imath}$ | The algebra's rank-$1$ tensor operator |
 | $(\tilde U_{\mathrm{gen}})^{(1)}_{\pm1}=\mp2\pi \sqrt2\tilde S_{\Psi,\pm}$ | Its spherical components |
-| $\langle s_{\mathrm{fin}},s_{\mathrm{fin},z}\lvert T_{k,\imath}\rvert s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ | Matrix element |
-| $\langle s_{\mathrm{fin}}\|T^{(k)}\|s_{\mathrm{tot}}\rangle$ | Reduced matrix element |
-| $\langle s_{\mathrm{tot}},s_{\mathrm{tot},z};k,\mu\lvert s_{\mathrm{fin}},s_{\mathrm{fin},z}\rangle$ | Clebsch–Gordan coefficient (Condon–Shortley) |
+| $\langle e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}},T_{k,\imath}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\rangle_{*}$ | Matrix element as module-vector pairing |
+| $T^{(k)}_{\mathrm{red}}(s_{\mathrm{fin}},s_{\mathrm{tot}})$ | Reduced matrix element |
+| $C^{s_{\mathrm{fin}},s_{\mathrm{fin},z}}_{s_{\mathrm{tot}},s_{\mathrm{tot},z};\,k,\mu}$ | Imported scalar Clebsch–Gordan coefficient (Condon–Shortley), not a state-space bracket |
 | $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*})=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi)=2\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*})$ | Scalar-part reading at normalisation (Born rule) |
 
 ## Further Reading

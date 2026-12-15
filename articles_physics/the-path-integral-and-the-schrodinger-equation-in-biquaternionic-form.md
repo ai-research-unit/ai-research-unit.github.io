@@ -104,7 +104,7 @@ with $J$ a complex source and the sign of the exponent fixed by the same $i\epsi
 **The single-particle kernel is the two-point function read in the position representation.** With $H$ real the operator $A$ is real, its inverse is real, and the two-point function is a complex number:
 
 $$
-G_{\mathrm{prop}}(\vec r_f,r'_{t,f};\vec r_i,r'_{t,i})=\langle \vec r_f|\,\exp\bigl(-i(r'_{t,f}-r'_{t,i})H\bigr)\,|\vec r_i\rangle=K .
+G_{\mathrm{prop}}(\vec r_f,r'_{t,f};\vec r_i,r'_{t,i})=\langle v_{\vec r_f},\,\exp\bigl(-i(r'_{t,f}-r'_{t,i})H\bigr)v_{\vec r_i}\rangle=K .
 $$
 
 **The kernel is central because the operator is real, and here the reason is the shortest one.** A complex number is central in $\mathbb{B}$ by definition, so the kernel commutes with everything and the flow is multiplication by a number at each point. In the element-valued writing the same statement needed an argument about the Hamiltonian's being central and about the state module's factor being a spectator; with a scalar field there is no module factor and no argument.

@@ -10,7 +10,7 @@ Two orthonormal bases of a $d$-dimensional complex vector space are **mutually u
 In the biquaternion framework the bases of the defining module are the idempotent bases of the Hermitian subspace. A basis of rays is a complete family of orthogonal rank-one idempotents, $\{\tilde\Pi_{\mathrm{id},i}\}$ with $\tilde\Pi_{\mathrm{id},i}\tilde\Pi_{\mathrm{id},j} = \delta_{ij}\tilde\Pi_{\mathrm{id},i}$ and $\sum_{\imath}\tilde\Pi_{\mathrm{id},i} = e_t$, and the Hilbert-space overlap between two rays is the normalised Hermitian form of their idempotents, read as the scalar pairing,
 
 $$
-\bigl|\langle \tilde{Ξ}|\xi_{\mathrm{alt}}\rangle\bigr|^2 = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr).
+\bigl|\tilde{Ξ}^{\dagger}\xi_{\mathrm{alt}}\bigr|^2 = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr).
 $$
 
 The mutual-unbiasedness condition therefore reads, in the algebra,
@@ -56,7 +56,7 @@ $$
 using $2\,\mathrm{Sc}(e_t)=2$, $2\,\mathrm{Sc}(i\vec e_{\imath})=0$ and $2\,\mathrm{Sc}((i\vec e_{\imath})(i\vec e_{\jmath})) = 2\delta_{\imath\jmath}$. In Hilbert-space terms this is the squared overlap
 
 $$
-\bigl|\langle \tilde{Ξ}(\vec u)|\tilde{Ξ}(\vec u_{\jmath})\rangle\bigr|^2 = \tfrac{1}{2}\bigl(1-\vec u\cdot\vec v\bigr),
+\bigl|\tilde{Ξ}(\vec u)^{\dagger}\tilde{Ξ}(\vec u_{\jmath})\bigr|^2 = \tfrac{1}{2}\bigl(1-\vec u\cdot\vec v\bigr),
 $$
 
 which vanishes for antipodal directions and equals one for coincident directions. The normalised Hermitian form, read through the scalar part, is thus a measure of the distinguishability of two rays, and it is the object that the mutual-unbiasedness condition constrains.
@@ -101,7 +101,7 @@ $$
 independently of the signs. In the Hilbert-space language,
 
 $$
-\bigl|\langle \tilde{Ξ}_{s}(\vec u_j)|\tilde{Ξ}_{s_2}(\vec u_{\imath})\rangle\bigr|^2 = \tfrac{1}{2} = \frac{1}{d},
+\bigl|\tilde{Ξ}_{s}(\vec u_j)^{\dagger}\tilde{Ξ}_{s_2}(\vec u_{\imath})\bigr|^2 = \tfrac{1}{2} = \frac{1}{d},
 \qquad d=2 ,
 $$
 
@@ -179,7 +179,7 @@ The information content of the MUB structure is that the three bases are **maxim
 
 ### Entropic uncertainty
 
-Complementarity can be quantified. For two bases with maximum overlap $c = \max_{a,b}|\langle a|b\rangle_{*}|^2 = 1/2$, the Maassen–Uffink inequality bounds the sum of the Shannon entropies of the two outcome distributions:
+Complementarity can be quantified. For two bases with maximum overlap $c = \max_{a,b}|v_a^{\dagger}v_b|^2 = 1/2$, the Maassen–Uffink inequality bounds the sum of the Shannon entropies of the two outcome distributions:
 
 $$
 H(A) + H(B) \ \geq\ \log_2\frac{1}{c} = \log_2 2 = 1 \ \text{bit} .
@@ -223,7 +223,7 @@ $$
 4\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},\epsilon}\,\tilde\Pi_{\mathrm{id,prod}}\bigr) = \tfrac{1}{2},
 $$
 
-not $\tfrac14$. For example $|\langleΞ_{+}|\tilde{Ξ}\rangle\otimes|\tilde{Ξ}\rangle|^2 = \tfrac12$ for any product state. Hence **the Bell basis is not mutually unbiased with respect to the product basis**, and the two cannot belong to one complete set of MUBs. This is an instructive negative statement: the idempotent basis that the algebra singles out as maximally entangled is also the basis that is maximally *biased* with respect to the product bases. The two natural structures of $\mathbb{B}\otimes\mathbb{B}$ — maximal entanglement and mutual unbiasedness — do not coincide, and the framework exhibits both without identifying them.
+not $\tfrac14$. For example $\bigl|v_{\Xi_{+}}^{\dagger}\bigl(v_{\tilde{Ξ}}\otimes v_{\tilde{Ξ}}\bigr)\bigr|^2 = \tfrac12$ for any product state. Hence **the Bell basis is not mutually unbiased with respect to the product basis**, and the two cannot belong to one complete set of MUBs. This is an instructive negative statement: the idempotent basis that the algebra singles out as maximally entangled is also the basis that is maximally *biased* with respect to the product bases. The two natural structures of $\mathbb{B}\otimes\mathbb{B}$ — maximal entanglement and mutual unbiasedness — do not coincide, and the framework exhibits both without identifying them.
 
 ## What the Framework Does and Does Not Add
 

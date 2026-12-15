@@ -170,7 +170,7 @@ $\lambda_{1}+\lambda_{2}\ge0$. On its first edge ($\lambda_{1}>0$, $\lambda_{2}=
 potential is $\lambda_{1}\xi^{4}(\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}-\tfrac14)$ and vanishes on the even-split orbit; on
 its second ($\lambda_{1}<0$, $\lambda_{2}=\lvert\lambda_{1}\rvert$) it is
 $\lvert\lambda_{1}\rvert\xi^{4}(1-\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4})$ and vanishes on the rank-one directions, the
-orbit $\{c\lvert\tilde{Ξ}\rangle\langle\tilde{Ξ}\rvert\}$. Either way the zero set is a single orbit times a scale, and
+orbit $\{c\,\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\}$. Either way the zero set is a single orbit times a scale, and
 $A$ is constant on it by invariance. So the one-loop potential lifts the radial direction and *not* the orbit:
 at leading log the vacuum is the whole of that manifold at $\xi=\xi_{*}$. The orbit is lifted only by moving
 off the edge, where a single orbit is preferred, or by the two-loop and derivative terms, which are not computed

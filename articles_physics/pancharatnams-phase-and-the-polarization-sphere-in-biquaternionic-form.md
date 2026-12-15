@@ -55,13 +55,13 @@ $$
 
 $P=1$ for a fully polarized beam and $P=0$ for an unpolarized one. For a fully polarized beam the normalised Stokes vector $\vec u=\vec S/S_0$ is a unit vector, and the map $\vec J\mapsto\vec u$ sends rays to points of the unit sphere: the **Poincaré sphere**. Right and left circular polarizations are the poles, linear polarizations form the equator, and the antipode of a polarization is the orthogonal one.
 
-The quantity $\langle A|B\rangle=\vec J_A^\dagger\vec J_B$ is the overlap of two Jones vectors; its modulus is $\sqrt{S_{0,A}S_{0,B}}$ times the absolute value of the cosine of half the angle between the Poincaré points of the two beams, and it sets the visibility of the interference between them.
+The Hermitian pairing $\langle \vec J_A,\vec J_B\rangle:=\vec J_A^\dagger\vec J_B$ (comma notation, no bar) is the overlap of two Jones vectors; its modulus is $\sqrt{S_{0,A}S_{0,B}}$ times the absolute value of the cosine of half the angle between the Poincaré points of the two beams, and it sets the visibility of the interference between them.
 
 ## The Coherence Biquaternion and the Poincaré Sphere
 
 ### The Coherence Biquaternion
 
-The polarization of a beam is encoded in its **coherence matrix** $\rho=\vec J\vec J^\dagger/S_0$ for a fully polarized beam, or in the ensemble average for a partially polarized one. It is Hermitian, positive semidefinite, and of unit trace, so it is an element of the Hermitian sector $\mathbb{B}_{\Psi}$. Writing the two independent Hermitian combinations as the algebra basis, the coherence biquaternion is
+The polarization of a beam is encoded in its **coherence biquaternion**: the rank-one idempotent $\tilde\Pi_{\mathrm{id},\vec u}=\tfrac12(e_t+i\vec u)$ for a fully polarized beam, or the ensemble average for a partially polarized one. It is Hermitian, positive semidefinite, and of unit trace, so it is an element of the Hermitian sector $\mathbb{B}_{\Psi}$. Writing the two independent Hermitian combinations as the algebra basis, the coherence biquaternion is
 
 $$
 \tilde{Ϛ}_{\Psi}=\tfrac12\left(S_0e_t+i\,S_1\vec e_x+i\,S_2\vec e_y+i\,S_3\vec e_z\right)
@@ -160,27 +160,27 @@ acting by $\tilde{Ϛ}_{\Psi} \mapsto \tilde U\tilde{Ϛ}_{\Psi}\,\tilde U^{*}$ wi
 Two beams with Jones vectors $\vec J_A$ and $\vec J_B$ can interfere. The intensity of the sum is
 
 $$
-|\vec J_A+\vec J_B|^2=|\vec J_A|^2+|\vec J_B|^2+2\,\mathrm{Re}\,\langle A|B\rangle ,
+|\vec J_A+\vec J_B|^2=|\vec J_A|^2+|\vec J_B|^2+2\,\mathrm{Re}\,\langle \vec J_A,\vec J_B\rangle ,
 $$
 
-so the interference term is governed by the complex overlap $\langle A|B\rangle$. Pancharatnam's criterion defines the **phase difference** between two polarization states as
+so the interference term is governed by the complex overlap $\langle \vec J_A,\vec J_B\rangle$. Pancharatnam's criterion defines the **phase difference** between two polarization states as
 
 $$
-\arg\langle A|B\rangle=\arg\left(\vec J_A^\dagger\vec J_B\right),
+\arg\langle \vec J_A,\vec J_B\rangle=\arg\left(\vec J_A^\dagger\vec J_B\right),
 $$
 
-with the convention that states are **in phase** when $\langle A|B\rangle$ is real and positive. This is the natural definition because it is the phase that appears in the interference of the two beams: when $\langle A|B\rangle$ is real and positive the beams add constructively.
+with the convention that states are **in phase** when $\langle \vec J_A,\vec J_B\rangle$ is real and positive. This is the natural definition because it is the phase that appears in the interference of the two beams: when $\langle \vec J_A,\vec J_B\rangle$ is real and positive the beams add constructively.
 
 The criterion is not transitive, and that is the source of the geometric phase. If $A$ is in phase with $B$ and $B$ with $C$, then $A$ need not be in phase with $C$: the product
 
 $$
-\langle A|B\rangle\langle B|C\rangle\langle C|A\rangle
+\langle \vec J_A,\vec J_B\rangle\langle \vec J_B,\vec J_C\rangle\langle \vec J_C,\vec J_A\rangle
 $$
 
 is in general complex, and its argument is the **Pancharatnam phase** of the circuit $A\to B\to C\to A$,
 
 $$
-\gamma_{\mathrm{Panch}}=-\arg\Bigl(\langle A|B\rangle\langle B|C\rangle\langle C|A\rangle\Bigr).
+\gamma_{\mathrm{Panch}}=-\arg\Bigl(\langle \vec J_A,\vec J_B\rangle\langle \vec J_B,\vec J_C\rangle\langle \vec J_C,\vec J_A\rangle\Bigr).
 $$
 
 The phase is a property of the closed circuit of polarization states and not of the individual overlaps. It is the discrete version of the holonomy of a connection, and the next sections identify the connection.
@@ -198,15 +198,15 @@ $$
 normalised to $S_0=1$; the phase of the first component is a choice of representative, and the second is the relative phase. The circular basis is the one in which the axes of the parametrisation are the axes of the sphere: the polar component of the Stokes vector is the difference of the two intensities and the equatorial pair is carried by their relative phase, so that, with the two circular senses named in the sign convention of $S_3$, the amplitude above carries exactly the Stokes vector $\vec u=(\sin\theta\cos\theta_{\mathrm{azm}},\sin\theta\sin\theta_{\mathrm{azm}},\cos\theta)$. Differentiating,
 
 $$
-\langle J|\partial/\partial \theta J\rangle=0,\qquad
-\langle J|\partial/\partial \theta_{\mathrm{azm}} J\rangle=i\sin^2\tfrac{\theta}{2}.
+\langle \vec J,\partial\vec J/\partial \theta\rangle=0,\qquad
+\langle \vec J,\partial\vec J/\partial \theta_{\mathrm{azm}}\rangle=i\sin^2\tfrac{\theta}{2}.
 $$
 
 The **Pancharatnam connection** is the imaginary part of the overlap with the derivative. In the horizontal representative, the condition in which the amplitude accumulated along the azimuthal circles carries no phase beyond the connection, it is
 
 $$
-\boxed{\;\mathcal A=i\,\langle J|dJ\rangle
-=i\,\langle J|\partial/\partial \theta_{\mathrm{azm}} J\rangle\,d\theta_{\mathrm{azm}}
+\boxed{\;\mathcal A=i\,\langle \vec J,d\vec J\rangle
+=i\,\langle \vec J,\partial\vec J/\partial \theta_{\mathrm{azm}}\rangle\,d\theta_{\mathrm{azm}}
 =-\sin^2\tfrac{\theta}{2}\,d\theta_{\mathrm{azm}}
 =-\tfrac12\left(1-\cos\theta\right)d\theta_{\mathrm{azm}}\;}.
 $$
@@ -215,15 +215,15 @@ The connection is real, as it must be for a phase; it is the connection whose pa
 
 ### The Criterion and the Transport
 
-The in-phase criterion is itself a rule of transport. If the state at $r'_t+dr'_t$ is to be in phase with the state at $r'_t$, then the overlap $\langle J(r'_t)|J(r'_t+dr'_t)\rangle$ must be real and positive, that is
+The in-phase criterion is itself a rule of transport. If the state at $r'_t+dr'_t$ is to be in phase with the state at $r'_t$, then the overlap $\langle \vec J(r'_t),\vec J(r'_t+dr'_t)\rangle$ must be real and positive, that is
 
 $$
-\mathrm{Im}\,\langle J|dJ/dr'_t\rangle=0
+\mathrm{Im}\,\langle \vec J,d\vec J/dr'_t\rangle=0
 $$
 
-along the transport. A family of states satisfying this condition is **horizontal** for the connection: it is the family obtained by Pancharatnam transport, and the prescription is the optical analogue of parallel transport. The connection $\mathcal A=i\langle J|dJ\rangle$ is the one-form whose integral gives the residual phase when the states are compared in a fixed representative rather than along the horizontal transport.
+along the transport. A family of states satisfying this condition is **horizontal** for the connection: it is the family obtained by Pancharatnam transport, and the prescription is the optical analogue of parallel transport. The connection $\mathcal A=i\langle \vec J,d\vec J\rangle$ is the one-form whose integral gives the residual phase when the states are compared in a fixed representative rather than along the horizontal transport.
 
-The residual phase is a property of closed circuits only. If the representatives are changed by the real re-phasing angle $\theta_{\mathrm{pha},k}$, $|J_{\imath}\rangle\to \exp(i\theta_{\mathrm{pha},k})|J_{\imath}\rangle$, the overlaps change by $\exp(i(\xi_{k+1}-\xi_{\imath}))$, and the product around a closed sequence is unchanged because the phases telescope. Hence the Pancharatnam phase of a circuit is invariant, while the phase $\arg\langle A|B\rangle$ of a pair is not: the physical content of a pair of states is the interference visibility $|\langle A|B\rangle|$, and the physical content of a circuit is the closed-loop phase. This is the same distinction that the symplectic article draws between the potential and the symplectic form: the local object is representative-dependent, the loop integral is not.
+The residual phase is a property of closed circuits only. If the representatives are changed by the real re-phasing angle $\theta_{\mathrm{pha},k}$, $\vec J_{\imath}\mapsto \exp(i\theta_{\mathrm{pha},k})\vec J_{\imath}$, the overlaps change by $\exp(i(\xi_{k+1}-\xi_{\imath}))$, and the product around a closed sequence is unchanged because the phases telescope. Hence the Pancharatnam phase of a circuit is invariant, while the phase $\arg\langle \vec J_A,\vec J_B\rangle$ of a pair is not: the physical content of a pair of states is the interference visibility $|\langle \vec J_A,\vec J_B\rangle|$, and the physical content of a circuit is the closed-loop phase. This is the same distinction that the symplectic article draws between the potential and the symplectic form: the local object is representative-dependent, the loop integral is not.
 
 ### The Curvature and the Half-Solid-Angle Rule
 
@@ -257,12 +257,12 @@ $$
 =-\tfrac12\,\theta_{\mathrm{sol}} ,
 $$
 
-with $\theta_{\mathrm{sol}}=2\pi(1-\cos\theta_0)$ the solid angle of the cap. Numerically, accumulating the discrete overlaps $\langle J(\theta_0,\theta_{\mathrm{azm},k})|J(\theta_0,\theta_{\mathrm{azm},k+1})\rangle$ around the circle reproduces $\pm\theta_{\mathrm{sol}}/2$ precisely; the sign is the one fixed by the convention $\gamma_{\mathrm{Panch}}=-\arg\prod_{\imath}\langle J_{\imath}|J_{k+1}\rangle$.
+with $\theta_{\mathrm{sol}}=2\pi(1-\cos\theta_0)$ the solid angle of the cap. Numerically, accumulating the discrete overlaps $\langle \vec J(\theta_0,\theta_{\mathrm{azm},k}),\vec J(\theta_0,\theta_{\mathrm{azm},k+1})\rangle$ around the circle reproduces $\pm\theta_{\mathrm{sol}}/2$ precisely; the sign is the one fixed by the convention $\gamma_{\mathrm{Panch}}=-\arg\prod_{\imath}\langle \vec J_{\imath},\vec J_{k+1}\rangle$.
 
 **Spherical triangle.** For three states $A,B,C$, the discrete product
 
 $$
-\arg\Bigl(\langle A|B\rangle\langle B|C\rangle\langle C|A\rangle\Bigr)
+\arg\Bigl(\langle \vec J_A,\vec J_B\rangle\langle \vec J_B,\vec J_C\rangle\langle \vec J_C,\vec J_A\rangle\Bigr)
 $$
 
 equals $+\theta_{\mathrm{sol},ABC}/2$, where $\theta_{\mathrm{sol},ABC}$ is the signed solid angle of the triangle they define, positive for the orientation $A\to B\to C$; hence $\gamma_{\mathrm{Panch}}=-\theta_{\mathrm{sol},ABC}/2$. This is Pancharatnam's original three-polarizer result. Girard's theorem for a spherical triangle of angles $\theta_{\mathrm{stk}},\beta,\gamma$ gives
@@ -278,12 +278,12 @@ so the phase is read off the angles of the triangle on the Poincaré sphere, whi
 The experimental realisation is a sequence of three polarizers with axes $A$, $B$, $C$, followed by an analyser. The beam that passes is the projection of the input onto the three successive directions; the resulting complex amplitude is proportional to
 
 $$
-\langle A|B\rangle\langle B|C\rangle\langle C|A\rangle ,
+\langle \vec J_A,\vec J_B\rangle\langle \vec J_B,\vec J_C\rangle\langle \vec J_C,\vec J_A\rangle ,
 $$
 
 and its phase is the Pancharatnam phase. Rotating one polarizer around the sphere changes the enclosed solid angle and therefore the interference phase; the fringe shift measures the solid angle directly.
 
-Three cases of the rule are worth recording. For **three linear polarizers equally spaced** in azimuth (axes at $0^\circ,60^\circ,120^\circ$) all three states lie on the equator, the circuit is degenerate, and the enclosed region is a hemisphere; the product $\langle A|B\rangle\langle B|C\rangle\langle C|A\rangle$ is real and negative, so the Pancharatnam phase is $\pi$, that is, $-\frac12$ of the hemisphere's solid angle $2\pi$. For **three polarizers whose axes return to the start**, the circuit is traversed out and back, the enclosed area vanishes, and the phase returns to zero modulo $2\pi$. For a circuit whose enclosed region is a **hemisphere** — for instance a circuit that lies on a great circle, or any circuit that splits the sphere into two halves of equal area — the phase reaches $\pi$ in magnitude, which is the largest value the half-solid-angle rule gives when the enclosed solid angle is taken as the smaller of the two regions (at most $2\pi$); the sign distinguishes the two senses of encirclement. The effect is classical and its magnitude is a pure number times the solid angle.
+Three cases of the rule are worth recording. For **three linear polarizers equally spaced** in azimuth (axes at $0^\circ,60^\circ,120^\circ$) all three states lie on the equator, the circuit is degenerate, and the enclosed region is a hemisphere; the product $\langle \vec J_A,\vec J_B\rangle\langle \vec J_B,\vec J_C\rangle\langle \vec J_C,\vec J_A\rangle$ is real and negative, so the Pancharatnam phase is $\pi$, that is, $-\frac12$ of the hemisphere's solid angle $2\pi$. For **three polarizers whose axes return to the start**, the circuit is traversed out and back, the enclosed area vanishes, and the phase returns to zero modulo $2\pi$. For a circuit whose enclosed region is a **hemisphere** — for instance a circuit that lies on a great circle, or any circuit that splits the sphere into two halves of equal area — the phase reaches $\pi$ in magnitude, which is the largest value the half-solid-angle rule gives when the enclosed solid angle is taken as the smaller of the two regions (at most $2\pi$); the sign distinguishes the two senses of encirclement. The effect is classical and its magnitude is a pure number times the solid angle.
 
 ## The Biquaternion-Norm Reading of the Phase
 
@@ -325,8 +325,8 @@ Pancharatnam's phase is the classical optical geometric phase, and in the biquat
 
 - A beam's polarization is described by its coherence biquaternion $\tilde{Ϛ}_{\Psi}=\frac12(S_0e_t+i \sum_{\imath\in\{x,y,z\}} S_{\imath}\vec e_{\imath})\in\mathbb{B}_{\Psi}$, with $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}=\frac14(S_0^2-\vec S^2)$ and degree of polarization $P^2=1-4\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}/S_0^2$.
 - The fully polarized states are the cone $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}=0$, which is the Poincaré sphere after normalisation and the Hermitian idempotent sphere of $\mathbb{B}_{\Psi}$; the unpolarized state is the centre and the partially polarized states the interior.
-- Pancharatnam's in-phase criterion, $\arg\langle A|B\rangle_{*}$, defines the connection $\mathcal A=i\langle J|dJ\rangle=-\frac12(1-\cos\theta)d\theta_{\mathrm{azm}}$ on the ray space, in the horizontal representative of the amplitude written in the circular basis.
-- The curvature is $\mathcal F=-\frac12\sin\theta\,d\theta\wedge d\theta_{\mathrm{azm}}=-\frac12\,d\theta_{\mathrm{sol}}$, so the phase around a circuit is $-\frac12$ of the enclosed solid angle; the three-state rule is $\gamma_{\mathrm{Panch}}=-\arg(\langle A|B\rangle\langle B|C\rangle\langle C|A\rangle)=-\theta_{\mathrm{sol},ABC}/2$, and Girard's theorem gives $\theta_{\mathrm{sol},ABC}=\theta_{\mathrm{stk}}+\beta+\gamma-\pi$.
+- Pancharatnam's in-phase criterion, $\arg\langle \vec J_A,\vec J_B\rangle$, defines the connection $\mathcal A=i\langle \vec J,d\vec J\rangle=-\frac12(1-\cos\theta)d\theta_{\mathrm{azm}}$ on the ray space, in the horizontal representative of the amplitude written in the circular basis.
+- The curvature is $\mathcal F=-\frac12\sin\theta\,d\theta\wedge d\theta_{\mathrm{azm}}=-\frac12\,d\theta_{\mathrm{sol}}$, so the phase around a circuit is $-\frac12$ of the enclosed solid angle; the three-state rule is $\gamma_{\mathrm{Panch}}=-\arg(\langle \vec J_A,\vec J_B\rangle\langle \vec J_B,\vec J_C\rangle\langle \vec J_C,\vec J_A\rangle)=-\theta_{\mathrm{sol},ABC}/2$, and Girard's theorem gives $\theta_{\mathrm{sol},ABC}=\theta_{\mathrm{stk}}+\beta+\gamma-\pi$.
 - The dynamical counterpart (Hannay's angle) transports the Stokes vector rather than the amplitude and accumulates the full solid angle; the factor $\tfrac12$ is the double cover, the amplitude being the spinor of the Stokes vector.
 
 The phase is classical: it is measured by the shift of interference fringes of an ordinary light beam through ordinary polarizers, and it is computed from the geometry of the Poincaré sphere.
@@ -336,6 +336,7 @@ The phase is classical: it is measured by the shift of interference fringes of a
 | Symbol | Meaning |
 |---|---|
 | $\vec J=(E_x,E_y)$ | Jones vector of the beam |
+| $\langle \vec J_A,\vec J_B\rangle=\vec J_A^\dagger\vec J_B$ | Hermitian pairing of Jones vectors (comma notation, no bar) |
 | $S_0,\vec S=(S_1,S_2,S_3)$ | Stokes parameters |
 | $P=\sqrt{\vec S^2}/S_0$ | Degree of polarization |
 | $\tilde{Ϛ}_{\Psi}=\frac12(S_0e_t+i \sum_{\imath\in\{x,y,z\}} S_{\imath}\vec e_{\imath})\in\mathbb{B}_{\Psi}$ | Coherence biquaternion |

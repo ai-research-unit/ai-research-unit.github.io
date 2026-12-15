@@ -145,7 +145,7 @@ The map is linear, completely positive, trace-preserving and idempotent, but it 
 The map is **rank two**: it has a Kraus representation with two operators. In the pointer basis they are
 
 $$
-M_{\mathrm{kraus},1} = |0\rangle_{*}\langle 0|, \qquad M_{\mathrm{kraus},2} = |0\rangle\langle 1| ,
+M_{\mathrm{kraus},1} = \tilde\Pi_{\mathrm{id},0}, \qquad M_{\mathrm{kraus},2} = f_0 f_1^{*} ,
 $$
 
 where $M_{\mathrm{kraus},1}$ is $\tilde\Pi_{\mathrm{id},+}(\vec u)$ itself and $M_{\mathrm{kraus},2}$ is its raising companion, the off-diagonal element that carries the second logical state into the first. They satisfy $\sum_a K_a^\dagger K_a = e_t$ and $\sum_a K_a\,\tilde{Ϛ}_{\Psi}\,K_a^\dagger = \tilde\Pi_{\mathrm{id},+}(\vec u)\,2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$, which is $\tilde\Pi_{\mathrm{id},+}(\vec u)$ on every state. The completeness and the reset property are elementary matrix identities; they were checked explicitly in the $2\times2$ representation, where $\sum_a K_a^\dagger K_a = I$ and the image of an arbitrary state $\tilde{Ϛ}_{\Psi}$ is $\tilde\Pi_{\mathrm{id},+}$ independent of $\tilde{Ϛ}_{\Psi}$. The minimal Kraus rank of the reset channel is two.

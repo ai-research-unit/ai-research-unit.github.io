@@ -83,7 +83,7 @@ Each site contributes exactly one binary choice, so the image is a tensor produc
 
 **What the projector does, stated exactly.** The factor $N_i(2-N_i)$ is the additional statement "exactly one of the two modes at this site is occupied". It is not exclusion and it is not implied by exclusion; it is a constraint on the site, chosen because it is the one that makes each site carry a single binary value. Without it the image is $\Lambda W$, of dimension $4^{N}$.
 
-**The order of the two constraints, which is easy to invert.** Exclusion alone gives $\Lambda W$, of dimension $4^{N}$ — not the register. The projector alone, applied to a space with no antisymmetry, would give the ordinary tensor product $\bigotimes_iW_i^{\prime}$ of the two-dimensional site occupation spaces, of dimension $2^{N}$, with no signs. Applying both, the image is $\bigotimes_i\mathbb{C}^{2}$ of dimension $2^{N}$, but the two constructions are not the same object. The second row needs one symbol: $W_i^{\prime}$ is the two-dimensional space of site occupation labels, spanned by $\lvert0\rangle_i$ and $\lvert1\rangle_i$ — the label, not the mode.
+**The order of the two constraints, which is easy to invert.** Exclusion alone gives $\Lambda W$, of dimension $4^{N}$ — not the register. The projector alone, applied to a space with no antisymmetry, would give the ordinary tensor product $\bigotimes_iW_i^{\prime}$ of the two-dimensional site occupation spaces, of dimension $2^{N}$, with no signs. Applying both, the image is $\bigotimes_i\mathbb{C}^{2}$ of dimension $2^{N}$, but the two constructions are not the same object. The second row needs one symbol: $W_i^{\prime}$ is the two-dimensional space of site occupation labels, spanned by $v_{0,i}$ and $v_{1,i}$ — the label, not the mode.
 
 | construction | vector space | dimension | signs |
 | --- | --- | --- | --- |
@@ -153,7 +153,7 @@ The article does not quantise the field, does not choose a vacuum, and does not 
 | $\mathcal{B}=P\times_{\mathrm{SO}_{+}(1,3)}\mathbb{B}$ | the algebra bundle, one copy of $\mathbb{B}$ per point |
 | $W=\bigoplus_iW_i$ | the one-particle space, $N$ sites of two modes |
 | $\Lambda W$ | the antisymmetric algebra, dimension $4^{N}$ |
-| $W_i^{\prime}$ | the two-dimensional site occupation label space, spanned by $\lvert0\rangle_i,\lvert1\rangle_i$ |
+| $W_i^{\prime}$ | the two-dimensional site occupation label space, spanned by $v_{0,i},v_{1,i}$ |
 | $N_i=n_{i,0}+n_{i,1}$ | the occupation number of site $i$, eigenvalues $0,1,2$ |
 | $\Pi_{\mathrm{occ}}=\prod_iN_i(2-N_i)$ | the single-occupancy projector |
 | $\Pi_{\mathrm{occ}}\Lambda W\cong\bigotimes_i\mathbb{C}^{2}$ | the register, dimension $2^{N}$ |

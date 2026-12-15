@@ -152,7 +152,7 @@ The chain is worth stating in full, because it is the framework's contribution t
 1. The algebra is a Lie algebra realized by the commutator on a subspace of $\mathbb{B}$.
 2. The structure constants satisfy the Jacobi identity because the product of $\mathbb{B}$ is associative.
 3. The Jacobi identity is what makes the non-abelian BRST transformation nilpotent.
-4. Nilpotency is what makes the physical-state condition $\mathcal{Q}|\mathrm{phys}\rangle=0$ consistent and the physical subspace positive.
+4. Nilpotency is what makes the physical-state condition $\mathcal{Q}v_{\mathrm{phys}}=0$ consistent and the physical subspace positive.
 
 Therefore, to the extent that the algebra is realized inside the biquaternion algebra, the nilpotency of the BRST operator — and with it the consistency of the fixed-representative quantization — is inherited from the associativity of the algebra rather than imposed. This is a genuine algebraic statement, and it is the sharpest thing the framework says about BRST symmetry. What it does not do is select which algebra is realized, or fix the parameter; those remain inputs.
 
@@ -236,7 +236,7 @@ $$
 \mathcal{H}_{\mathrm{phys}} = \frac{\ker \mathcal{Q}}{\mathrm{im}\,\mathcal{Q}}\Big|_{\mathrm{gh}=0},
 $$
 
-the cohomology of the BRST charge at ghost number zero. Equivalently, physical states satisfy $\mathcal{Q}|\mathrm{phys}\rangle=0$, with two such states identified if they differ by $\mathcal{Q}|\xi\rangle$. This is a sharper characterization than the Gupta–Bleuler subsidiary condition: it states that the unphysical content is exactly the image of a nilpotent operator, so that it decouples from every physical amplitude, and it makes the positivity of the physical norm a theorem rather than a prescription, provided the cohomology is positive.
+the cohomology of the BRST charge at ghost number zero. Equivalently, physical states satisfy $\mathcal{Q}v_{\mathrm{phys}}=0$, with two such states identified if they differ by $\mathcal{Q}v_\xi$. This is a sharper characterization than the Gupta–Bleuler subsidiary condition: it states that the unphysical content is exactly the image of a nilpotent operator, so that it decouples from every physical amplitude, and it makes the positivity of the physical norm a theorem rather than a prescription, provided the cohomology is positive.
 
 The two transverse polarizations of the massless vector field are the ghost-number-zero cohomology of the abelian BRST charge: the timelike and longitudinal components of $\tilde{A}_{\Phi}$, together with the ghost and antighost, form the **quartet** of the Kugo–Ojima mechanism, a set of four states in two zero-norm pairs whose members are removed by the cohomology and which never appear in the physical subspace. In the biquaternion language the quartet is the non-transverse part of the material sector $\mathbb{B}_{\Phi}$ together with the odd envelope directions of the ghost pair: the algebra supplies the material quartet, and the envelope supplies the odd pair. The physical subspace is two-dimensional at each momentum, in agreement with the count reached by the Gupta–Bleuler route and by the constraint analysis.
 

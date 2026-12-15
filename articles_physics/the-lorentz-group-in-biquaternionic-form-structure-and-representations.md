@@ -413,9 +413,9 @@ $$
 $$
 (verified here, as is the Hermiticity of $i\vec e_z\,\varsigma_i$). The signs of the contraction are carried by $\delta^{(1,2)}_{\imath l}$, so the sum is written out; the vector maps are
 $$
-v_i=\langle z|\sigma_i|z\rangle\ \text{for }S^2,\qquad
-v_i=\tfrac12\,\langle z|\sigma_3\varsigma_i|z\rangle\ \text{for }H_{\pm},\qquad
-v_i=\langle z_2|\sigma_3\varsigma_i|z_1\rangle\ \text{for }H_{\mathrm{sl}},
+v_i=z^{\dagger}\sigma_i z\ \text{for }S^2,\qquad
+v_i=\tfrac12\,z^{\dagger}\sigma_3\varsigma_i z\ \text{for }H_{\pm},\qquad
+v_i=z_2^{\dagger}\sigma_3\varsigma_i z_1\ \text{for }H_{\mathrm{sl}},
 $$
 the first from one Weyl spinor with the definite pairing, the second from one Weyl spinor with the indefinite pairing, and the third from a **pair** of Majorana spinors with a real structure commuting with $SU(1,1)$ in place of the complex conjugation of the other two. The bilinears close, under a symplectic form on the spinor space, into the Poisson algebra of $\mathfrak{so}(1,2)\cong\mathfrak{su}(1,1)$, with the paper's form $\{v_i,v_j\}=-\sum_{\imath,l}\varepsilon_{\imath\jmath\ell}\delta_{\imath l}v_l$; the closure was recomputed here on generic elements.
 

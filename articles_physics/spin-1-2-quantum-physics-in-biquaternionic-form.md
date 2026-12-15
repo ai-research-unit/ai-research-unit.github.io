@@ -26,10 +26,10 @@ A **two-state quantum system** is a quantum system whose state space is a two-di
 
 ### States
 
-A pure state is a unit vector $\tilde{Ξ} \in \mathbb{C}^2$, up to a global phase. In the density matrix formalism, the pure state is represented by the rank-1 projector
+A pure state is a ray of the module $\mathbb{C}^2$, represented by a unit module vector $v_\Xi \in \mathbb{C}^2$ up to a global phase. In the density matrix formalism, the pure state is represented by the rank-1 idempotent
 
 $$
-\rho_{\mathrm{sp}} = |\tilde{Ξ}\rangle\langle\tilde{Ξ}|,
+\rho_{\mathrm{sp}} = \widetilde\Pi_{\mathrm{id}}(\tilde\Xi) = v_\Xi v_\Xi^{*},
 $$
 
 which satisfies $\rho_{\mathrm{sp}}^2 = \rho_{\mathrm{sp}}$ (idempotent), $\rho_{\mathrm{sp}}^\dagger = \rho_{\mathrm{sp}}$ (Hermitian), and $2\,\mathrm{Sc}(\rho_{\mathrm{sp}}) = 1$.
@@ -60,7 +60,7 @@ $$
 \langle A \rangle_\rho = \mathrm{Tr}(\rho A).
 $$
 
-For a pure state $\rho_{\mathrm{sp}} = |\tilde{Ξ}\rangle\langle\tilde{Ξ}|$ and an observable $A$, this reduces to $\langle \tilde{Ξ} | A | \tilde{Ξ} \rangle$.
+For a pure state $\rho_{\mathrm{sp}} = \widetilde\Pi_{\mathrm{id}}(\tilde\Xi)$ and an observable $A$, this reduces to $2\,\mathrm{Sc}(\rho_{\mathrm{sp}}A)$.
 
 ### Spin-1/2
 
@@ -181,7 +181,7 @@ $$
 \tilde\Pi_{\mathrm{id},\pm} \mapsto \frac{1}{2}\left(I_2 \pm u_x\sigma_1 \pm u_y\sigma_2 \pm u_z\sigma_3\right) = \frac{1}{2}\left(I_2 \pm \vec u\cdot\boldsymbol{\sigma}\right).
 $$
 
-This is exactly the spin projector $|\pm\vec u\rangle\langle\pm\vec u|$ onto the spin-up or spin-down state along the direction $\vec u$.
+This is exactly the spin projector $\tilde\Pi_{\mathrm{id},\pm,\vec u}$ onto the spin-up or spin-down state along the direction $\vec u$.
 
 So every spin-1/2 pure state corresponds to exactly one idempotent of $\mathbb{B}_{\Psi}$, and vice versa.
 
@@ -194,7 +194,7 @@ $$
 \boxed{\;\langle \tilde H_\Psi \rangle_{\tilde\Pi_{\mathrm{id}}} = \frac{\langle\tilde\Pi_{\mathrm{id}},\tilde H_\Psi\rangle_{*}}{\langle\tilde\Pi_{\mathrm{id}},e_t\rangle_{*}} = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})\;}
 $$
 
-isis real and is the Born-rule expectation value of $\tilde Q_\Psi$ in the state $\tilde\Pi_{\mathrm{id}}$; in the $2\times2$ image it reads $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*}) = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*})$.Proof. Under the isomorphism, $\tilde\Pi_{\mathrm{id}}$ maps to the projector $|\tilde{Ξ}\rangle\langle\tilde{Ξ}|$ and $\tilde H_\Psi$ maps to the Hermitian matrix $H$. T The Hermitian form $\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*})$ maps to $\mathrm{Sc}(|\tilde{Ξ}\rangle\langle\tilde{Ξ}| H) = \tfrac12\langle\tilde{Ξ}|H|\tilde{Ξ}\rangle$; dividing by $\langle\tilde\Pi_{\mathrm{id}},e_t\rangle_{*}=\tfrac12$ gives $\langle\tilde{Ξ}|H|\tilde{Ξ}\rangle$, which is the standard Born-rule expectation.he biquaternion expression $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$ is the same quantity, and the reduction formula is its $2\times2$ reading.
+isis real and is the Born-rule expectation value of $\tilde Q_\Psi$ in the state $\tilde\Pi_{\mathrm{id}}$; in the $2\times2$ image it reads $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*}) = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*})$.Proof. Under the isomorphism, $\tilde\Pi_{\mathrm{id}}$ maps to the projector $v_\Xi v_\Xi^{*}$ and $\tilde H_\Psi$ maps to the Hermitian matrix $H$. The Hermitian form $\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*})$ maps to $\mathrm{Sc}(v_\Xi v_\Xi^{*} H) = \tfrac12 v_\Xi^{*}Hv_\Xi$; dividing by $\langle\tilde\Pi_{\mathrm{id}},e_t\rangle_{*}=\tfrac12$ gives $v_\Xi^{*}Hv_\Xi$, which is the standard Born-rule expectation. The biquaternion expression $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$ is the same quantity, and the reduction formula is its $2\times2$ reading.
 
 ### Example
 
@@ -210,7 +210,7 @@ $$
 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+} \tilde H_\Psi^{*}) = 2 \cdot 0 = 0,
 $$
 
-which is the correct expectation $\langle \uparrow_z | S_x | \uparrow_z \rangle = 0$.
+which is the correct expectation $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}(\vec e_z)\tilde S_{\Psi,x}) = 0$.
 
 Take instead $\tilde Q_\Psi= i\vec e_z$ (the spin observable along the $z$ axis):
 
@@ -224,7 +224,7 @@ $$
 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+} \tilde H_\Psi^{*}) = 2 \cdot \tfrac{1}{2} = 1,
 $$
 
-which is the correct expectation $\langle \uparrow_z | S_z | \uparrow_z \rangle$ (up to the factor $\frac{1}{4\pi}$, which is absorbed in the normalization).
+which is the correct expectation $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}(\vec e_z)\tilde S_{\Psi,z}) = 1$ (up to the factor $\frac{1}{4\pi}$, which is absorbed in the normalization).
 
 So the normalised Hermitian form reproduces the standard spin-1/2 expectation values; its $2\times2$ reading is the reduction formula.
 

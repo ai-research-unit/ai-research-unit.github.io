@@ -27,30 +27,30 @@ The article's findings are stated here in advance, so that the reader can hold t
 
 ## The Adiabatic Setting and the Two Phases
 
-Let the Hamiltonian depend on a set of real parameters $R = (R_{1}, R_{2}, \dots)$ taking values in a parameter space $\mathcal{P}$, and let $\tilde H_\Psi(R) \in \mathbb{B}_{\Psi}$ be Hermitian with instantaneous eigenvalues $E_n(R)$ and eigenvectors $|n(R)\rangle$. The **adiabatic theorem** states that if the gap
+Let the Hamiltonian depend on a set of real parameters $R = (R_{1}, R_{2}, \dots)$ taking values in a parameter space $\mathcal{P}$, and let $\tilde H_\Psi(R) \in \mathbb{B}_{\Psi}$ be Hermitian with instantaneous eigenvalues $E_n(R)$ and eigen-spinors $\tilde{Ξ}_n(R)$ in the state module. The **adiabatic theorem** states that if the gap
 
 $$
 \mathcal{G}_{\mathrm{gap}}(R) = \min_{n_{\mathrm{band}} \neq n}\bigl|E_{n_{\mathrm{band}}}(R) - E_n(R)\bigr|
 $$
 
-is bounded below by a positive constant along the traversed path, and if the path is traversed slowly enough compared with that gap, then a system started in $|n(R(0))\rangle$ remains in the instantaneous eigenstate up to a phase:
+is bounded below by a positive constant along the traversed path, and if the path is traversed slowly enough compared with that gap, then a system started in $\tilde{Ξ}_n(R(0))$ remains in the instantaneous eigenstate up to a phase:
 
 $$
-|\tilde{Ξ}(r'_t)\rangle  = \exp(i\theta_{\mathrm{ber}})\,\exp(-i\theta_{\mathrm{dyn}})\,|n(R(r'_t))\rangle  .\qquad \theta_{\mathrm{ber}}=\gamma_n(r'_t),\quad \theta_{\mathrm{dyn}}=2\pi\int_0^{r'_{t}}E_n(R(r'_{t,2}))\,dr'_{t,2}
+\tilde{Ξ}(r'_t)  = \exp(i\theta_{\mathrm{ber}})\,\exp(-i\theta_{\mathrm{dyn}})\,\tilde{Ξ}_n(R(r'_t)) .\qquad \theta_{\mathrm{ber}}=\gamma_n(r'_t),\quad \theta_{\mathrm{dyn}}=2\pi\int_0^{r'_{t}}E_n(R(r'_{t,2}))\,dr'_{t,2}
 $$
 Both angles are real: the Berry angle because a geometric phase is real, the dynamical angle because $2\pi$ times an energy is real.
 
-Substituting into the Schrödinger equation $i\,\frac{1}{2\pi}\,c\partial/\partial r'_t|\tilde{Ξ}\rangle  = \tilde H_\Psi|\tilde{Ξ}\rangle$, the dynamical factor cancels, and what remains is
+Substituting into the Schrödinger equation $i\,\frac{1}{2\pi}\,c\partial/\partial r'_t\tilde{Ξ} = \tilde H_\Psi\tilde{Ξ}$, the dynamical factor cancels, and what remains is
 
 $$
-d\gamma_{n}/dr'_t = i\,\langle n(R(r'_t))|\frac{d}{dr'_t}|n(R(r'_t))\rangle ,
+d\gamma_{n}/dr'_t = i\,\langle \tilde{Ξ}_n(R(r'_t)),\frac{d}{dr'_t}\tilde{Ξ}_n(R(r'_t))\rangle_{*} ,
 \qquad\text{so}\qquad
-\gamma_n = i\int_{\mathcal{C}}\langle n|\nabla_R n\rangle\cdot dR .
+\gamma_n = i\int_{\mathcal{C}}\langle \tilde{Ξ}_n,\nabla_R \tilde{Ξ}_n\rangle_{*}\cdot dR .
 $$
 
 The right-hand side is a line integral of a one-form on parameter space; it does not refer to the rate at which the path is traversed. Replacing $R(r'_t)$ by a reparametrization of the same curve leaves $\gamma_n$ unchanged, while the dynamical phase $-2\pi\int  E_n\,dr'_t$ scales with the duration. This is the precise sense in which the second phase is **geometric** and the first is not; the speed-independence is checked explicitly on the example below.
 
-The eigenstate is defined only up to a phase, so the integrand is not an invariant object by itself. Writing $|n\rangle \mapsto \exp(i\theta_{\mathrm{cph}}(R))|n\rangle$ for a real function $\theta_{\mathrm{cph}}$ whose phase factor $\exp(i\theta_{\mathrm{cph}})$ is single-valued, the phase acquired around a **closed** loop shifts by
+The eigenstate is defined only up to a phase, so the integrand is not an invariant object by itself. Writing $\tilde{Ξ}_n \mapsto \exp(i\theta_{\mathrm{cph}}(R))\tilde{Ξ}_n$ for a real function $\theta_{\mathrm{cph}}$ whose phase factor $\exp(i\theta_{\mathrm{cph}})$ is single-valued, the phase acquired around a **closed** loop shifts by
 
 $$
 \oint \nabla_R\alpha\cdot dR = 2\pi k , \qquad k \in \mathbb{Z},
@@ -134,7 +134,7 @@ $$
 \;}
 $$
 
-This is the standard Berry connection, written through the scalar part. Under the isomorphism, the quotient is the column-vector inner product $\langle\tilde{Ξ}|\partial/\partial R_{\imath}\tilde{Ξ}\rangle$ divided by $\langle\tilde{Ξ}|\tilde{Ξ}\rangle$; in the algebra it is the same number, and the two factors of $2$ that a contraction of $\mathbb{B}$ carries cancel between numerator and denominator. The definition uses the pairing that gives the Born rule, which is a structural point and not a coincidence of notation: the connection and the Born rule are two interpretations of one bilinear form on the state module.
+This is the standard Berry connection, written through the scalar part. Under the isomorphism, the quotient is the module Hermitian pairing $\langle\tilde{Ξ},\partial/\partial R_{\imath}\tilde{Ξ}\rangle_{*}:=\mathrm{Sc}(\tilde{Ξ}^{\dagger}\partial/\partial R_{\imath}\tilde{Ξ})$ divided by $\langle\tilde{Ξ},\tilde{Ξ}\rangle_{*}$; in the algebra it is the same number, and the two factors of $2$ that a contraction of $\mathbb{B}$ carries cancel between numerator and denominator. The definition uses the pairing that gives the Born rule, which is a structural point and not a coincidence of notation: the connection and the Born rule are two interpretations of one bilinear form on the state module.
 
 **Reality.** For normalized $\tilde{Ξ}$, $2\,\mathrm{Sc}(\tilde{Ξ}^{\dagger}\tilde{Ξ}) = 1$ is constant, so differentiating gives
 
@@ -243,7 +243,7 @@ $$
 \mathcal{A}_{\theta_{\mathrm{azm}}} = -\sin^2\frac{\theta}{2} = -\frac{1-\cos\theta}{2} .
 $$
 
-The component $\mathcal{A}_\theta$ vanishes because $\tilde{Ξ}_{+}$ depends on $\theta$ only through the real factors $\cos(\theta/2)$ and $\sin(\theta/2)$, whose contributions to $\langle\tilde{Ξ}|\partial/\partial \theta\tilde{Ξ}\rangle$ cancel; the component $\mathcal{A}_{\theta_{\mathrm{azm}}}$ comes from the phase $\exp(i\theta_{\mathrm{azm}})$, giving $\langle\tilde{Ξ}|\partial/\partial \theta_{\mathrm{azm}}\tilde{Ξ}\rangle = i\sin^2(\theta/2)$ and hence $\mathcal{A}_{\theta_{\mathrm{azm}}} = -\sin^2(\theta/2)$. Written as a one-form,
+The component $\mathcal{A}_\theta$ vanishes because $\tilde{Ξ}_{+}$ depends on $\theta$ only through the real factors $\cos(\theta/2)$ and $\sin(\theta/2)$, whose contributions to $\langle\tilde{Ξ},\partial/\partial \theta\tilde{Ξ}\rangle_{*}$ cancel; the component $\mathcal{A}_{\theta_{\mathrm{azm}}}$ comes from the phase $\exp(i\theta_{\mathrm{azm}})$, giving $\langle\tilde{Ξ},\partial/\partial \theta_{\mathrm{azm}}\tilde{Ξ}\rangle_{*} = i\sin^2(\theta/2)$ and hence $\mathcal{A}_{\theta_{\mathrm{azm}}} = -\sin^2(\theta/2)$. Written as a one-form,
 
 $$
 \mathcal{A} = -\frac{1-\cos\theta}{2}\,d\theta_{\mathrm{azm}} ,
@@ -399,7 +399,7 @@ $$
 \mathcal{A}_{\imath} = i\,\frac{\mathrm{Sc}\!\left(\tilde{Ξ}^{\dagger}\partial/\partial R_{\imath}\tilde{Ξ}\right)}{\mathrm{Sc}\!\left(\tilde{Ξ}^{\dagger}\tilde{Ξ}\right)} ,
 $$
 
-and under the isomorphism this is the standard expression $i\langle\tilde{Ξ}|\partial/\partial R_{\imath}\tilde{Ξ}\rangle/\langle\tilde{Ξ}|\tilde{Ξ}\rangle$ on $\mathbb{C}^2$. No new field is introduced and no new phase is predicted: the biquaternion article and the standard article compute the same numbers, as the two-route check on the rotating field demonstrates. The framework's contribution to the *object* is notational.
+and under the isomorphism this is the standard expression $i\langle\tilde{Ξ},\partial/\partial R_{\imath}\tilde{Ξ}\rangle_{*}/\langle\tilde{Ξ},\tilde{Ξ}\rangle_{*}$ on $\mathbb{C}^2$. No new field is introduced and no new phase is predicted: the biquaternion article and the standard article compute the same numbers, as the two-route check on the rotating field demonstrates. The framework's contribution to the *object* is notational.
 
 The relation to the framework's own connection is an analogy. The abelian connection $\tilde{A}_{\Phi}$ of *The Minimal Coupling in Biquaternionic Form* is a biquaternion-valued field on spacetime, obtained from localizing the central phase symmetry of a field equation. The Berry connection is a real one-form on parameter space, obtained from the rephasing freedom of an instantaneous eigenstate. They are of the same *connection type* — same structure group $\mathrm{U}(1) = \mathrm{U}(\mathbb{B}_{C})$, same transformation law, same curvature definition — but they are different objects on different base spaces, and the framework does not identify them. Anyone who reads the shared $\mathrm{U}(1)$ as an identity has read more than is there.
 
@@ -407,8 +407,8 @@ What the framework does supply, beyond the rewriting, is a set of structural pla
 
 - The parameter space is the state space. For the two-level Hamiltonian the effective parameter space is the Bloch sphere $S^2$, which is the manifold of idempotents $\tilde\Pi_{\mathrm{id},+}(\vec{u})$ of $\mathbb{B}_{\Psi}$ — the pure states of the informational sector. The Berry connection is thus a connection on a bundle over the space of pure states, and the Chern number is a property of that space's topology. This is a genuine placement: the framework names both the state space and the parameter space as the same canonical object.
 - One pairing for the Born rule and the connection.  Both $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*})$ and $\mathcal{A}_{\imath}$ are built from the Hermitian form of the state module, read through the scalar part; the framework makes it visible that the Born rule and the Berry connection are two interpretations of one bilinear form.- The structure group is already in the algebra. The $\mathrm{U}(1)$ of the Berry phase is the $*$-unitary part of the centre $\mathbb{B}_{C}$ — the same group, in the same algebra, that the minimal coupling article attaches to electromagnetism. The framework does not have to be supplied with a phase group; it has one.
-- The connection requires the spinor, not the density matrix. The lemma $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\partial/\partial R_{\imath}\tilde\Pi_{\mathrm{id}}) = 0$ is the cleanest form of the statement that the geometric phase is a property of the state vector's phase, not of the Bloch-ball point. The framework forces the distinction between the spinor and the idempotent that the algebraic formulation otherwise leaves implicit.
-- The same scalar imaginary. The $i$ in $\mathcal{A} = i\langle\tilde{Ξ}|d\tilde{Ξ}\rangle$ is the central scalar imaginary that also appears in $i r'_t$, in the central phase $\exp(i\theta_{\mathrm{cph}})$, and as the complex structure of the state module. The minimal coupling article flagged the shared generator as possibly vacuous because the phase is central; the Berry connection adds a third appearance without resolving the question. It is recorded as an observation, not a result.
+- The connection requires the spinor, not the density matrix. The lemma $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\partial/\partial R_{\imath}\tilde\Pi_{\mathrm{id}}) = 0$ is the cleanest form of the statement that the geometric phase is a property of the module vector's phase, not of the Bloch-ball point. The framework forces the distinction between the spinor and the idempotent that the algebraic formulation otherwise leaves implicit.
+- The same scalar imaginary. The $i$ in $\mathcal{A} = i\langle\tilde{Ξ},d\tilde{Ξ}\rangle_{*}$ is the central scalar imaginary that also appears in $i r'_t$, in the central phase $\exp(i\theta_{\mathrm{cph}})$, and as the complex structure of the state module. The minimal coupling article flagged the shared generator as possibly vacuous because the phase is central; the Berry connection adds a third appearance without resolving the question. It is recorded as an observation, not a result.
 - The classical counterpart is the same holonomy. Hannay's angle is the classical counterpart of the Berry phase, and *Hannay's Angles and the Classical Geometric Phase in Biquaternionic Form* derives it on the coadjoint orbit of a classical spin, where the angle is the accumulated twist of the rotor about the direction and the loop is the cycle of the slowly varied parameters. The quantum statement here and the classical statement there are one geometric fact on two state spaces: the Bloch sphere of $\mathbb{B}_{\Psi}$ and the orbit of a pure quaternion. The factor $\tfrac12$ of the half-solid-angle rule appears in both, and for the same reason — the rotor covers the rotation twice.
 
 **What is only transcribed.** The adiabatic theorem, the Berry phase formula, the Stokes relation, and the Chern-number quantisation are standard results carried into the algebra. The framework supplies the $\frac{1}{2\pi}$ from outside, as the corpus notes: until the single-valuedness of a phase is imposed, the algebra is a classical complexified structure. The integer $C = \pm 1$ is a fact about the degree of a map of $S^2$, not a fact about $\mathbb{B}$. For a single qubit this article reports a reformulation and no new physics.
@@ -485,6 +485,7 @@ The level is non-degenerate throughout, so the phase is abelian; the non-abelian
 | $\tilde H_\Psi = h_t e_t + i\vec h_\Psi$ | Hermitian Hamiltonian, the energy; the general observable is $\tilde Q_\Psi$ |
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec{u}) = \tfrac12(e_t \pm i\vec{u})$ | Idempotent (pure state / eigen-idempotent) |
 | $\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ | Scalar part of the Hermitian pairing (Born rule and the connection) |
+| $\langle\tilde{Ξ}_1,\tilde{Ξ}_2\rangle_{*}=\mathrm{Sc}(\tilde{Ξ}_1^{\dagger}\tilde{Ξ}_2)$ | Module Hermitian pairing of spinors |
 | $\mathbb{B}\tilde\Pi_{\mathrm{id}}$ | Minimal left ideal; the state module of spinors $\tilde{Ξ}$ |
 | $\tilde{Ξ}_{\pm}$ | Normalized instantaneous eigen-spinor |
 | $\tilde{Ϛ}_{\Psi} = \tilde{Ξ}\tilde{Ξ}^{\dagger}/2\,\mathrm{Sc}(\tilde{Ξ}^{\dagger}\tilde{Ξ})$ | Density matrix associated to a spinor |

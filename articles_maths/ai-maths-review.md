@@ -38,7 +38,7 @@ Each of Parts I, II and III is organised by the **same five-slot spine**, in the
 | Rings and Fields | Rings and Fields | Topology on Rings and Fields | Analysis on Rings and Fields | Geometry on Rings and Fields |
 | Linear Spaces | Linear Spaces | Topology on Linear Spaces | Analysis on Linear Spaces | Geometry on Linear Spaces |
 | Algebras | Algebras | Topology on Algebras | Analysis on Algebras | Geometry on Algebras |
-| Further subjects | Symmetric and anti-symmetric algebras, linear spaces over algebras, sesqualgebras, algebras with a degree-2 form | Topology on algebras with a degree-2 form, algebraic topology, sheaves and cohomology, algebraic geometry, geometric topology | Convexity and order, manifolds and differential topology, differential equations, Lie groups, probability and ergodic theory, dynamical systems | Synthesis of geometry and analysis |
+| Further subjects | Symmetric and anti-symmetric algebras, linear spaces over algebras, sesqualgebras, algebras with a degree-2 form | Topology on algebras with a degree-2 form, algebraic topology, sheaves and cohomology, algebraic geometry, geometric topology | Convexity and order, manifolds and differential topology, differential equations, Lie groups, probability and ergodic theory, dynamical systems | Geometric analysis |
 
 Part IV is not a layer. Geometry adds no structure of its own, but a distance can be placed on the object of every rung, so geometry is **read** at every rung, and its categories follow the same slots in the same order, one category per slot, with the synthesis standing as its further subject. The naming is mechanical in both directions: a Part II category is named *Topology on X* and a Part III category *Analysis on X*, where X is the name of the slot in Part I.
 

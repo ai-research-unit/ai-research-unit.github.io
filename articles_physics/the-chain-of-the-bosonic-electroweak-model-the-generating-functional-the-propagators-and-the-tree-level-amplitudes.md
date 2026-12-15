@@ -59,7 +59,7 @@ No spin-half propagator appears and no colour factor multiplies any line.
 The $S$-matrix element for bosonic external states is obtained from the connected Green's function by amputation and LSZ reduction:
 
 $$
-\mathcal M(\{p_i\})=\text{amputated }\langle p_1\cdots p_n|T\cdots|0\rangle .
+\mathcal M(\{p_i\})=\text{amputated }\langle T\cdots\rangle_{p_1\cdots p_n} .
 $$
 
 The tree-level amplitudes are built from the propagators above and the vertices of [The Bosonic Electroweak Feynman Rules](the-bosonic-electroweak-feynman-rules-five-propagators-the-gauge-vertices-and-the-tree-amplitudes.html). The principal tree-level processes are:
@@ -136,7 +136,7 @@ The LSZ reduction formula for bosonic external states is
 $$
 \mathcal M(p_1,\ldots,p_n)
 =\left[\prod_i Z_i^{-1/2}\right]
-\langle p_1,\ldots,p_n|T\cdots|0\rangle_{\mathrm{amputated}},
+\langle T\cdots\rangle_{\mathrm{amputated};\,p_1,\ldots,p_n},
 $$
 
 where $Z_i$ is the wave-function renormalisation of the external field. At tree level $Z_i=1$ and the amplitude is the sum of tree Feynman diagrams with external propagators removed. The principal tree-level processes are:

@@ -38,7 +38,7 @@ Everything below is written for the one-sided pair, whose plane-wave solutions a
 This article is about the next object in that quantization: the **two-point function** of the quantized field, the Feynman propagator. It is an action on $\mathbb{B}$, read on a test element $\tilde Q$,
 
 $$
-\boxed{\;S_F(x-y):\ \tilde Q\ \longmapsto\ \big\langle 0\big|\,T\,\tilde{Ξ}(x)\,\big(\tilde{Ξ}^*(y)\,i\,\tilde Q\,\vec e_x\big)\,\big|0\big\rangle\;},
+\boxed{\;S_F(x-y):\ \tilde Q\ \longmapsto\ \big\langle T\,\tilde{Ξ}(x)\,\big(\tilde{Ξ}^*(y)\,i\,\tilde Q\,\vec e_x\big)\rangle_{\mathrm{vac}}\;},
 $$
 
 with $T$ the fermionic time-ordering operator. The adjoint of the field enters as the Hermitian conjugate $\tilde{Ξ}^*$, and the fixed pair $i\,\vec e_x$ that closes it on the test element is the timelike frame basis operator. The test element stands where the older display puts the object it multiplies; here it is an element of the algebra, and the propagator carries an element to an element.
@@ -362,7 +362,7 @@ At finite temperature the time-ordered two-point function is not given by a vacu
 The Feynman propagator of the biquaternion Dirac field is the time-ordered two-point action
 
 $$
-S_F(x-y):\ \tilde Q\longmapsto\big\langle 0\big|\,T\,\tilde{Ξ}(x)\,\big(\tilde{Ξ}^*(y)\,i\,\tilde Q\,\vec e_x\big)\,\big|0\big\rangle .
+S_F(x-y):\ \tilde Q\longmapsto\big\langle T\,\tilde{Ξ}(x)\,\big(\tilde{Ξ}^*(y)\,i\,\tilde Q\,\vec e_x\big)\rangle_{\mathrm{vac}} .
 $$
 
 Its content is the contour prescription, and the prescription is fixed by time ordering together with the fermionic anticommutation sign:

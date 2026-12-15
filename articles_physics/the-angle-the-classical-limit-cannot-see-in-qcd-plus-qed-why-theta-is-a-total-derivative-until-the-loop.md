@@ -59,7 +59,7 @@ S_I=\frac{8\pi^2}{g_s^2}.
 $$
 The theta term contributes a phase $e^{i\theta_{\mathrm{QCD}}Q_{\mathrm{top}}}$ to each topological sector:
 $$
-|\theta\rangle=\sum_{Q\in\mathbb Z}e^{i\theta Q}|Q\rangle.
+v_\theta=\sum_{Q\in\mathbb Z}e^{i\theta Q}v_Q.
 $$
 The partition function becomes
 $$
@@ -114,7 +114,7 @@ with $\int F\tilde F$ a surface term. For $\mathrm{U}(1)$ on $\mathbb R^4$, $\pi
 
 ## Summary
 
-The QCD theta term $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ is a total derivative $\theta_{\mathrm{QCD}}\partial_\mu K_{\mu}$ and integrates to $\theta_{\mathrm{QCD}}Q_{\mathrm{top}}$: the classical equations and perturbative amplitudes in the trivial sector are independent of it. At the quantum level it becomes physical through instantons (action $8\pi^2/g_s^2$, theta vacuum $|\theta\rangle=\sum_Qe^{i\theta Q}|Q\rangle$) and through the one-loop axial anomaly, which shifts $\theta_{\mathrm{QCD}}$ under chiral rotations and makes $\bar\theta=\theta_{\mathrm{QCD}}+\arg\det M_q$ the invariant CP-odd parameter. There is no electromagnetic theta angle because $\mathrm{U}(1)$ has no instantons and $F\tilde F$ has trivial topology; there is no weak CKM phase to share CP violation, so $\bar\theta$ is the only strong CP-odd parameter. The anomaly also drives $\pi_{0}\to\gamma\gamma$ and the $\eta'$ mass, and its matching requires the Wess–Zumino–Witten term.
+The QCD theta term $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ is a total derivative $\theta_{\mathrm{QCD}}\partial_\mu K_{\mu}$ and integrates to $\theta_{\mathrm{QCD}}Q_{\mathrm{top}}$: the classical equations and perturbative amplitudes in the trivial sector are independent of it. At the quantum level it becomes physical through instantons (action $8\pi^2/g_s^2$, theta vacuum $v_\theta=\sum_Qe^{i\theta Q}v_Q$) and through the one-loop axial anomaly, which shifts $\theta_{\mathrm{QCD}}$ under chiral rotations and makes $\bar\theta=\theta_{\mathrm{QCD}}+\arg\det M_q$ the invariant CP-odd parameter. There is no electromagnetic theta angle because $\mathrm{U}(1)$ has no instantons and $F\tilde F$ has trivial topology; there is no weak CKM phase to share CP violation, so $\bar\theta$ is the only strong CP-odd parameter. The anomaly also drives $\pi_{0}\to\gamma\gamma$ and the $\eta'$ mass, and its matching requires the Wess–Zumino–Witten term.
 
 ## Extended Review: Derivation, Limits, and Consistency
 

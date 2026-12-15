@@ -45,7 +45,7 @@ So $\tilde R$ has content exactly when something fails to rotate with it. Two ca
 
 ### A rotation that varies over a discarded label
 
-Take one spin, two branches, unequal weights, and a different rotation on each branch. The state is $\sqrt{w}\,\lvert\uparrow\rangle\lvert p_a\rangle+\sqrt{1-w}\,\lvert\uparrow\rangle\lvert p_b\rangle$ with $w=0.7$, the branch $a$ is left alone, and branch $b$ is rotated by $\omicron_{\mathrm{ang}}$ about $\vec u_x$; the label is then traced out.
+Take one spin, two branches, unequal weights, and a different rotation on each branch. The state is $\sqrt{w}\,v_{\uparrow}\otimes v_{p_a}+\sqrt{1-w}\,v_{\uparrow}\otimes v_{p_b}$ with $w=0.7$, the branch $a$ is left alone, and branch $b$ is rotated by $\omicron_{\mathrm{ang}}$ about $\vec u_x$; the label is then traced out.
 
 | $\omicron_{\mathrm{ang}}$ | $\lvert\vec s\rvert$ | $N$ |
 | --- | --- | --- |
@@ -73,7 +73,7 @@ So a Wigner rotation applied to one spin, or to both with the same angle, does n
 
 ### The pair that does change
 
-Distribute the rotation over a label and discard the label. The state is $\bigl(\lvert\digamma_{\mathrm{st}}\rangle\lvert p_a\rangle+\lvert\digamma_{\mathrm{st}}\rangle\lvert p_b\rangle\bigr)/\sqrt2$ with $\lvert\digamma_{\mathrm{st}}\rangle=(\lvert\uparrow\uparrow\rangle+\lvert\downarrow\downarrow\rangle)/\sqrt2$; branch $a$ gets the identity on both spins and branch $b$ gets $\mathrm{SU}(2)_{\vec u_z}(\omicron_{\mathrm{ang}})$ on both; the label is traced out.
+Distribute the rotation over a label and discard the label. The state is $\bigl(v_{\digamma_{\mathrm{st}}}\otimes v_{p_a}+v_{\digamma_{\mathrm{st}}}\otimes v_{p_b}\bigr)/\sqrt2$ with $v_{\digamma_{\mathrm{st}}}=(v_{\uparrow\uparrow}+v_{\downarrow\downarrow})/\sqrt2$; branch $a$ gets the identity on both spins and branch $b$ gets $\mathrm{SU}(2)_{\vec u_z}(\omicron_{\mathrm{ang}})$ on both; the label is traced out.
 
 | $\omicron_{\mathrm{ang}}$ | concurrence | purity |
 | --- | --- | --- |
@@ -86,7 +86,7 @@ Distribute the rotation over a label and discard the label. The state is $\bigl(
 
 Both closed forms are exact: the concurrence is $\lvert\cos\omicron_{\mathrm{ang}}\rvert$ and the purity is $(1+\cos^{2}\omicron_{\mathrm{ang}})/2$, matched to twelve digits. The state is a mixture of two Bell states related by a relative rotation, and the mixture of two orthogonal Bell states at $\omicron_{\mathrm{ang}}=\pi/2$ is the maximally mixed state, which has neither entanglement nor purity.
 
-The recovery at $\omicron_{\mathrm{ang}}=\pi$ is not an error. A rotation by $\pi$ on a spin is $-i\sigma_{z}$, so on both factors it is $-\sigma_{z}\otimes\sigma_{z}$, and $\sigma_{z}\otimes\sigma_{z}$ acts as $+1$ on $\lvert\digamma_{\mathrm{st}}\rangle$; the two branches are then the same ray and the state is pure again. The concurrence is therefore not monotone in the frame's rotation, and a reader who expects monotonicity will misread the table.
+The recovery at $\omicron_{\mathrm{ang}}=\pi$ is not an error. A rotation by $\pi$ on a spin is $-i\sigma_{z}$, so on both factors it is $-\sigma_{z}\otimes\sigma_{z}$, and $\sigma_{z}\otimes\sigma_{z}$ acts as $+1$ on $v_{\digamma_{\mathrm{st}}}$; the two branches are then the same ray and the state is pure again. The concurrence is therefore not monotone in the frame's rotation, and a reader who expects monotonicity will misread the table.
 
 ### The corrected statement about frames
 

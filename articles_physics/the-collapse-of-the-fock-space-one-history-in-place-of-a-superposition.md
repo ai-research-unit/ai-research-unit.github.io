@@ -55,7 +55,7 @@ diagonalised; the Fock space, which was a tower of $n$-particle subspaces, becom
 every mode has a definite amplitude. That is one history — one classical field configuration — in place of a
 superposition of occupation numbers.
 
-**The coherent-state reading.** A coherent state $|\alpha\rangle$ with $a|\alpha\rangle=\alpha|\alpha\rangle$ has
+**The coherent-state reading.** A coherent state with module vector $v_\alpha$ and $a v_\alpha=\alpha v_\alpha$ has
 width $\sqrt{\frac{1}{2\pi}}$ in the field; as $\varepsilon_{\mathrm{cls}}\to0$ it becomes a delta function on the classical configuration
 $\xi_{\mathrm{cl}}$. The classical limit is the statement that the state becomes an eigenstate of the field with
 zero spread, and the eigenstate is the history.
@@ -158,7 +158,7 @@ dimension; its classical state space is the phase plane, of dimension two. The c
 second, and the replacement is exact:
 
 $$
-\operatorname{span}\{|0\rangle,|1\rangle,|2\rangle,\dots\}\ \longrightarrow\ \mathbb{R}^{2}=\{(q,p)\},
+\operatorname{span}\{v_0,v_1,v_2,\dots\}\ \longrightarrow\ \mathbb{R}^{2}=\{(q,p)\},
 \qquad
 \infty\ \longrightarrow\ 2 .
 $$

@@ -249,7 +249,7 @@ The thermodynamics is a function of $\Theta$ alone, including the heat capacity 
 | $\Theta=\beta\lvert\vec h_\Psi\rvert$ | the thermal rapidity, signed |
 | $\theta$ | the rapidity of a boost |
 | $z=-\tanh\Theta$ | the signed coordinate of the state along the axis |
-| $r=\lvert z\rvert$ | the radius, the modulus of the state vector |
+| $r=\lvert z\rvert$ | the radius, the modulus of the state coordinate |
 | $T=1/\beta=\lvert\vec h_\Psi\rvert/\Theta$ | the temperature |
 | $\mathrm{Rp}_{\tilde U}$ | the congruence followed by normalisation |
 | $\Theta^{*}$ | the rapidity of the heat-capacity maximum, $1.199678640$ |

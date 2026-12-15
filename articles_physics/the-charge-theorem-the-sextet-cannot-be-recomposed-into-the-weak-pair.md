@@ -44,7 +44,7 @@ $$
 B-L=\pm\tfrac43,\qquad Q=\tfrac12(B-L)=\pm\tfrac23 .
 $$
 
-**The theorem.** Let $\lvert\Xi\rangle$ be any state with zero triality built from sextet states — in particular any singlet. Then
+**The theorem.** Let $\tilde\Pi_{\Xi}$ be any pure state with zero triality built from sextet states — in particular any singlet. Then
 
 $$
 Q(\Xi)\in2\mathbb Z .

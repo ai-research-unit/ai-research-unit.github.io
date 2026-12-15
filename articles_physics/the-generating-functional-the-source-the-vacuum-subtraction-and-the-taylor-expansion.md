@@ -59,7 +59,7 @@ the amplitude for the field to do anything at all and return to nothing. For the
 
 *The algebra.* [The Biquaternion Vacuum as a Minimal Idempotent](the-biquaternion-vacuum-as-a-minimal-idempotent.html) exhibits the vacuum as a minimal idempotent of $\mathbb{B}_{\Psi}$ — a zero divisor $\varepsilon$ with $\varepsilon^{2}=\varepsilon$, whose minimal left ideal is the one-particle module. This is the vacuum as an algebraic object: a projection, a sector, a splitting of the algebra into the ideal it annihilates and the ideal it spans.
 
-*The representation.* [Fock Space and Creation/Annihilation Operators](fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html) exhibits the vacuum as the Fock vector $|0\rangle$ that the creators annihilate, the lowest rung of the ladder built on that module. This is the vacuum as a vector in a representation: the same idempotent, now acting on a space.
+*The representation.* [Fock Space and Creation/Annihilation Operators](fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html) exhibits the vacuum as the Fock module vector $v_0$ that the creators annihilate, the lowest rung of the ladder built on that module. This is the vacuum as a vector in a representation: the same idempotent, now acting on a space.
 
 *The amplitude.* $Z[0]$ is the vacuum as a number: the weight of the field configuration that returns to the vacuum, summed over all of them. It is the third level of the same object, and it is the level the normalisation uses.
 

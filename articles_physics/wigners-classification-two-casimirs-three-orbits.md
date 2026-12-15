@@ -161,10 +161,10 @@ That is worth stating because a reader who has just met the finite-dimensional L
 
 ### The Momentum Basis
 
-In the momentum basis a state is written $|p,\sigma\rangle$ with $p$ on the orbit and $\sigma$ a fibre label. The Lorentz transformation acts as
+In the momentum basis a state is written $v_{p,\sigma}$ with $p$ on the orbit and $\sigma$ a fibre label. The Lorentz transformation acts as
 
 $$
-U(\Lambda)|p,\sigma\rangle=\sum_{\sigma'}D_{\sigma\sigma'}\bigl(W(\Lambda,p)\bigr)|\Lambda p,\sigma'\rangle,
+U(\Lambda)v_{p,\sigma}=\sum_{\sigma'}D_{\sigma\sigma'}\bigl(W(\Lambda,p)\bigr)v_{\Lambda p,\sigma'},
 $$
 
 with $W(\Lambda,p)=s(\Lambda p)^{-1}\Lambda s(p)$ the Wigner rotation — the element of the little group that the transformation produces. That element is exactly the Thomas–Wigner rotation of *Composition of Two Boosts: The Commutator Table and Non-Additivity*, and here it is the cocycle that makes the representation work.
@@ -225,7 +225,7 @@ Wigner's classification reduces a particle to an orbit of the Lorentz group in m
 | $W(\Lambda,p)$ | the Wigner rotation, the cocycle |
 | $(m,j)$ | the massive labels |
 | $(0,h)$ | the massless labels |
-| $\lvert p,\sigma\rangle$ | the momentum basis |
+| $v_{p,\sigma}$ | the momentum basis |
 
 ## Further Reading
 

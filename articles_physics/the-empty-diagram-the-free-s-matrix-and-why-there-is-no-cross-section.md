@@ -40,7 +40,7 @@ none.
 The S-matrix is the operator that maps the incoming state to the outgoing state:
 
 $$
-S_{\mathrm{fi}}=\langle f|S|i\rangle .
+S_{\mathrm{fi}}=\langle v_f,Sv_i\rangle .
 $$
 
 In the free layer the states are the Fock states of the free fields, and the operator is the identity:
@@ -61,7 +61,7 @@ the next section's subject.
 The LSZ formula expresses the S-matrix element as the residue of the connected amputated correlator:
 
 $$
-\langle f|S|i\rangle
+\langle v_f,Sv_i\rangle
 =\left(\prod_{\text{external}}\lim_{p^2\to m^2}(p^2-m^2)\right)
 G_{\mathrm{conn,amp}}(p_1,\dots,p_n).
 $$

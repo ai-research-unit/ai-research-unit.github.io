@@ -44,7 +44,7 @@ The nine masses are independent; the lightest is $m_e$, the heaviest $m_t$.
 $$
 G_{a,\mu}(x)=\int\frac{\mathrm d^3k}{(2\pi)^32E_k}\sum_{\lambda=\pm}\left[\epsilon_\mu(k,\lambda)a_{\mathbf k,a,\lambda}e^{-ikx}+\epsilon_\mu^*(k,\lambda)a_{\mathbf k,a,\lambda}^{\dagger}e^{ikx}\right],
 $$
-with $k_{0}=|\mathbf k|$, and similarly for the photon with $a_{\mathbf k,\lambda}$; the Dirac fields have the standard spinor expansion with $E_{\mathbf p}=\sqrt{|\mathbf p|^2+m_i^2}$. The canonical commutation/anticommutation relations follow, and the vacuum $|0\rangle$ is the Fock vacuum annihilated by all $a$'s and $b$'s.
+with $k_{0}=|\mathbf k|$, and similarly for the photon with $a_{\mathbf k,\lambda}$; the Dirac fields have the standard spinor expansion with $E_{\mathbf p}=\sqrt{|\mathbf p|^2+m_i^2}$. The canonical commutation/anticommutation relations follow, and the vacuum $v_0$ is the Fock vacuum representative annihilated by all $a$'s and $b$'s.
 
 **Absence of interactions.** There are no vertices: no gluon three- or four-point self-interactions (they are proportional to $g_s$ and $g_s^2$), no quark–gluon vertex, no quark–photon vertex, no lepton–photon vertex, no ghost coupling. The $S$-matrix is the identity (up to phase); all cross-sections vanish (or rather there is no scattering beyond the identity), no bound states form from the gauge interactions, no confinement occurs, and no running couplings exist: the beta functions are zero because $e=g_s=0$.
 

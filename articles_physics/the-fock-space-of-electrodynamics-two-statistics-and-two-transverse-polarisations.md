@@ -48,7 +48,7 @@ $$
 
 or, in the corpus's weight notation, the spatial modes are positive and the timelike mode is negative.
 
-**The indefinite metric.** The one-particle states $\lvert\vec k,\lambda\rangle=a^{\dagger}_\lambda\lvert0\rangle$ have
+**The indefinite metric.** The one-particle states $v_{\vec k,\lambda}=a^{\dagger}_\lambda(\vec k)v_0$ have
 norms $\varepsilon_\lambda$: the two transverse and the longitudinal are positive, the timelike is negative. The
 inner product is therefore indefinite, and the space is a Krein space and not a Hilbert space. That is not an error of
 the construction; it is the price of manifest covariance, and the quotient is what restores positivity.
@@ -56,16 +56,16 @@ the construction; it is the price of manifest covariance, and the quotient is wh
 **The Gupta–Bleuler condition.** The physical states are those annihilated by the combination
 
 $$
-\bigl(a_0(\vec k)-a_3(\vec k)\bigr)\lvert\Psi\rangle=0
+\bigl(a_0(\vec k)-a_3(\vec k)\bigr)v_\Psi=0
 \quad\text{for every }\vec k,
 $$
 
-together with its conjugate. The condition is not $\langle\Psi|\ldots|\Psi\rangle=0$; it is an operator equation, which
+together with its conjugate. The condition is not $\langle\ldots\rangle_{\tilde\Pi_\Psi}=0$; it is an operator equation, which
 is what makes it a condition on the space rather than on a state.
 
 **What the condition does.** It pairs the timelike and longitudinal modes so that their contributions to every matrix
 element cancel. The pair's norm is zero, not negative: for the combination
-$\lvert\chi\rangle=a^{\dagger}_0+a^{\dagger}_3$ the norm is $(-1)+(+1)=0$. The zero-norm states are quotiented out, and
+$v_\chi=(a^{\dagger}_0+a^{\dagger}_3)v_0$ the norm is $(-1)+(+1)=0$. The zero-norm states are quotiented out, and
 on the quotient the inner product is the transverse one and is positive definite.
 
 **Why two.** Four modes, one condition and its conjugate — two conditions — remove the timelike and longitudinal pair,
@@ -164,14 +164,14 @@ Take two photons with momenta $\vec k$ and $\vec k'$ and polarisations $\lambda,
 normalised state
 
 $$
-\lvert\vec k\lambda;\vec k'\lambda'\rangle
-=a^{\dagger}_\lambda(\vec k)a^{\dagger}_{\lambda'}(\vec k')\lvert0\rangle .
+v_{\vec k\lambda;\vec k'\lambda'}
+=a^{\dagger}_\lambda(\vec k)a^{\dagger}_{\lambda'}(\vec k')v_0 .
 $$
 
 Its norm follows from the commutator and the vacuum's normalisation:
 
 $$
-\langle\vec k\lambda;\vec k'\lambda'\lvert\vec k\lambda;\vec k'\lambda'\rangle
+v_{\vec k\lambda;\vec k'\lambda'}^{\dagger}v_{\vec k\lambda;\vec k'\lambda'}
 =\varepsilon_\lambda\varepsilon_{\lambda'}\,
 \bigl[(2\pi)^{3}2\omega_k\delta^{3}(0)\bigr]^{2}
 \bigl(1+\delta_{\lambda\lambda'}\delta^{3}(\vec k-\vec k')\bigr),
@@ -190,8 +190,8 @@ other is transverse, because the condition acts mode by mode.
 
 **The longitudinal-plus-timelike combination.** Two such states can have positive, negative or zero norm depending on
 the combination, and the quotient's statement is that only the zero-norm combinations survive the condition. A reader
-who wants to see the cancellation explicitly can take $\lvert\chi\rangle=(a^{\dagger}_0+a^{\dagger}_3)\lvert0\rangle$
-and compute $\langle\chi\vert\chi\rangle=(-1)+(+1)=0$; the positivity of the quotient is the statement that no
+who wants to see the cancellation explicitly can take $v_\chi=(a^{\dagger}_0+a^{\dagger}_3)v_0$
+and compute $v_\chi^{\dagger}v_\chi=(-1)+(+1)=0$; the positivity of the quotient is the statement that no
 negative-norm combination survives the same computation.
 
 ## The Vacuum's Energy
@@ -221,7 +221,7 @@ the difference — the same cancellation the quotient performs, now inside an en
 ## Checks
 
 1. The photon's modes. Four, with norms $(+1,+1,+1,-1)$.
-2. The condition. $(a_0-a_3)\lvert\Psi\rangle=0$ and its conjugate.
+2. The condition. $(a_0-a_3)v_\Psi=0$ and its conjugate.
 3. The pairing. $\lvert a^{\dagger}_0+a^{\dagger}_3\rvert^{2}=0$; zero norm, not negative.
 4. The quotient. Positive definite; two transverse states.
 5. The count. $4-2=2$; the constraint count's answer.

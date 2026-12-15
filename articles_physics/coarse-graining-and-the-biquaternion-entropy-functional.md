@@ -260,8 +260,8 @@ Four properties separate the two, and the reduction fails three of them.
 
 | state | $\mathcal{S}$ of the whole | state after the reduction | $\mathcal{S}$ of the part |
 |---|---:|---|---:|
-| the singlet $(\lvert00\rangle-\lvert11\rangle)/\sqrt2$ | $0$ | $\tfrac12\mathrm{I}$ | $\log 2 = 0.6931$ |
-| $\lvert0\rangle\langle0\rvert\otimes\tfrac12\mathrm{I}$ | $\log 2 = 0.6931$ | $\lvert0\rangle\langle0\rvert$ | $0$ |
+| the singlet pure idempotent $\tilde\Pi_{\mathrm{id,sng}}$ | $0$ | $\tfrac12\mathrm{I}$ | $\log 2 = 0.6931$ |
+| $\tilde\Pi_{\mathrm{id,0}}\otimes\tfrac12\mathrm{I}$ | $\log 2 = 0.6931$ | $\tilde\Pi_{\mathrm{id,0}}$ | $0$ |
 
 The two rows are the same number read in opposite directions, and together they are the whole of the matter: a reduction is not an operation that can only lose information, because what it discards may itself be carrying the information.
 

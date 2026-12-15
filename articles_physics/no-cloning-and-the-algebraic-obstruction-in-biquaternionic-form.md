@@ -42,36 +42,39 @@ And the target map $\tilde{Ϛ}_{\Psi,x}\mapsto\tilde{Ϛ}_{\Psi,x}\otimes\tilde{�
 The original statement of the theorem concerns a $*$-unitary evolution of a composite. A cloning $*$-unitary on the tensor-product algebra $\mathbb{B}\otimes\mathbb{B}$ would satisfy
 
 $$
-\tilde{U}\bigl(|\tilde{Ξ}\rangle\otimes|0\rangle\bigr) = |\tilde{Ξ}\rangle\otimes|\tilde{Ξ}\rangle
-\qquad \text{for every normalized } |\tilde{Ξ}\rangle\in S ,
+\tilde{U}\bigl(v_\Xi\otimes e_0\bigr) = v_\Xi\otimes v_\Xi
+\qquad \text{for every normalized } v_\Xi\in S ,
+\qquad\text{equivalently}\qquad
+\tilde{U}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde\Xi)\otimes\tilde\Pi_{\mathrm{id},0}\bigr)\tilde{U}^{*}
+= \tilde\Pi_{\mathrm{id}}(\tilde\Xi)\otimes\tilde\Pi_{\mathrm{id}}(\tilde\Xi),
 $$
 
-with $\tilde Q\tilde Q^{*} = \tilde Q^{*}\tilde Q = e_t\otimes e_t$. The blank $|0\rangle$ is a fixed unit vector of the second factor, and the requirement is that the same $\tilde Q$ clones every input. This is the form in which the obstruction is transparent.
+with $\tilde Q\tilde Q^{*} = \tilde Q^{*}\tilde Q = e_t\otimes e_t$. The blank $e_0$ is a fixed unit vector of the second factor, with idempotent $\tilde\Pi_{\mathrm{id},0}=e_0e_0^{*}$, and $v_\Xi\in S$ is the auxiliary module vector representing the input ray, and the requirement is that the same $\tilde Q$ clones every input. This is the form in which the obstruction is transparent.
 
 ## The Algebraic Obstruction
 
 ### Overlaps are preserved
 
-$*$-Unitary evolution preserves inner products. For two inputs $|\tilde{Ξ}\rangle,|\xi_{\mathrm{alt}}\rangle\in S$ and the blank $|0\rangle$,
+$*$-Unitary evolution preserves inner products. For two inputs $v_\Xi,v_{\mathrm{alt}}\in S$ and the blank $e_0$,
 
 $$
-\bigl\langle \tilde{Ξ}\otimes 0 \,\big|\, \xi_{\mathrm{alt}}\otimes 0 \bigr\rangle
-= \langle\tilde{Ξ}|\xi_{\mathrm{alt}}\rangle\,\langle 0|0\rangle
-= \langle\tilde{Ξ}|\xi_{\mathrm{alt}}\rangle ,
+\bigl\langle v_\Xi\otimes e_0,\,v_{\mathrm{alt}}\otimes e_0\bigr\rangle
+= \langle v_\Xi,v_{\mathrm{alt}}\rangle\,\langle e_0,e_0\rangle
+= \langle v_\Xi,v_{\mathrm{alt}}\rangle ,
 $$
 
-and since $\tilde Q$ is $*$-unitary this equals $\langle \tilde{Ξ}\otimes\tilde{Ξ}\,|\,\xi_{\mathrm{alt}}\otimes\xi_{\mathrm{alt}}\rangle$, the overlap of the two outputs.
+and since $\tilde Q$ is $*$-unitary this equals $\langle v_\Xi\otimes v_\Xi,\,v_{\mathrm{alt}}\otimes v_{\mathrm{alt}}\rangle$, the overlap of the two outputs.
 
 ### Overlaps are squared
 
 Two independent copies have an overlap that factorizes:
 
 $$
-\bigl\langle \tilde{Ξ}\otimes\tilde{Ξ} \,\big|\, \xi_{\mathrm{alt}}\otimes\xi_{\mathrm{alt}} \bigr\rangle
-= \langle\tilde{Ξ}|\xi_{\mathrm{alt}}\rangle\,\langle\tilde{Ξ}|\xi_{\mathrm{alt}}\rangle = \langle\tilde{Ξ}|\xi_{\mathrm{alt}}\rangle^2 .
+\bigl\langle v_\Xi\otimes v_\Xi,\,v_{\mathrm{alt}}\otimes v_{\mathrm{alt}}\bigr\rangle
+= \langle v_\Xi,v_{\mathrm{alt}}\rangle\,\langle v_\Xi,v_{\mathrm{alt}}\rangle = \langle v_\Xi,v_{\mathrm{alt}}\rangle^2 .
 $$
 
-Equating the two evaluations gives $\langle\tilde{Ξ}|\xi_{\mathrm{alt}}\rangle=\langle\tilde{Ξ}|\xi_{\mathrm{alt}}\rangle^2$, so $\langle\tilde{Ξ}|\xi_{\mathrm{alt}}\rangle\in\{0,1\}$. In terms of the **normalised Hermitian form of the idempotents**, read in the scalar part — the modulus squared of the inner product —
+Equating the two evaluations gives $\langle v_\Xi,v_{\mathrm{alt}}\rangle=\langle v_\Xi,v_{\mathrm{alt}}\rangle^2$, so $\langle v_\Xi,v_{\mathrm{alt}}\rangle\in\{0,1\}$. In terms of the **normalised Hermitian form of the idempotents**, read in the scalar part — the modulus squared of the inner product —
 
 $$
 \boxed{\;2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr)
@@ -86,7 +89,7 @@ The pairing is $1$ only for $\tilde{Ξ}=\xi_{\mathrm{alt}}$ up to phase, and $0$
 
 The conclusion is the no-cloning theorem in the framework's terms:
 
-> A deterministic, universal cloning process exists for a set of pure states if and only if the states are pairwise orthogonal. For any two non-orthogonal rays of the defining module, no $*$-unitary $\tilde Q$ on $\mathbb{B}\otimes\mathbb{B}$ maps $|\tilde{Ξ}\rangle\otimes|0\rangle$ to $|\tilde{Ξ}\rangle\otimes|\tilde{Ξ}\rangle$ for both.
+> A deterministic, universal cloning process exists for a set of pure states if and only if the states are pairwise orthogonal. For any two non-orthogonal rays of the defining module, no $*$-unitary $\tilde Q$ on $\mathbb{B}\otimes\mathbb{B}$ maps $v_\Xi\otimes e_0$ to $v_\Xi\otimes v_\Xi$ for both.
 
 The normalised Hermitian form, read through the scalar part, is the algebra's measure of distinguishability: it is $1$ for coincident rays, $0$ for orthogonal rays, and strictly between for all others. Cloning would require it to be idempotent under squaring, and on the interval $[0,1]$ only the endpoints satisfy $x=x^2$. The obstruction is thus a statement about the range of the normalised Hermitian form: **a state space whose distinguishability takes intermediate values cannot be cloned.** The maximally mixed state and the pure states are the endpoints of the pairing's range; it is precisely the interior of the range that forbids cloning.
 
@@ -95,17 +98,17 @@ The normalised Hermitian form, read through the scalar part, is the algebra's me
 The smallest illustration uses the computational ray and the diagonal ray,
 
 $$
-|\tilde{Ξ}\rangle = |0\rangle, \qquad |\xi_{\mathrm{alt}}\rangle = \tfrac{1}{\sqrt2}\bigl(|0\rangle + |1\rangle\bigr),
+v_\Xi = e_0, \qquad v_{\mathrm{alt}} = \tfrac{1}{\sqrt2}\bigl(e_0 + e_1\bigr),
 \qquad
-\langle\tilde{Ξ}|\xi_{\mathrm{alt}}\rangle = \tfrac{1}{\sqrt2}, \qquad
-\bigl|\langle\tilde{Ξ}|\xi_{\mathrm{alt}}\rangle\bigr|^2 = \tfrac12 .
+\langle v_\Xi,v_{\mathrm{alt}}\rangle = \tfrac{1}{\sqrt2}, \qquad
+\bigl|\langle v_\Xi,v_{\mathrm{alt}}\rangle\bigr|^2 = \tfrac12 .
 $$
 
-The normalised Hermitian form, read through the scalar part, is $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})^{*}) = \tfrac12$, strictly inside $(0,1)$. A cloning $*$-unitary would have to send both $|\tilde{Ξ}\rangle|0\rangle\mapsto|\tilde{Ξ}\rangle|\tilde{Ξ}\rangle$ and $|\xi_{\mathrm{alt}}\rangle|0\rangle\mapsto|\xi_{\mathrm{alt}}\rangle|\xi_{\mathrm{alt}}\rangle$, preserving the overlap $\tfrac{1}{\sqrt2}$ while the two-copy overlap would be $\tfrac12$; the unitarity would demand $\tfrac{1}{\sqrt2} = \tfrac12$, which is false. In the idempotent form, it would demand $\tfrac12 = \tfrac14$. Hence no $*$-unitary clones even this elementary pair. This computation was verified directly: the two-copy overlap was computed as $1/2$ against the one-copy overlap $1/\sqrt2\approx 0.7071$, and they differ.
+The normalised Hermitian form, read through the scalar part, is $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})^{*}) = \tfrac12$, strictly inside $(0,1)$. A cloning $*$-unitary would have to send both $v_\Xi\otimes e_0\mapsto v_\Xi\otimes v_\Xi$ and $v_{\mathrm{alt}}\otimes e_0\mapsto v_{\mathrm{alt}}\otimes v_{\mathrm{alt}}$, preserving the overlap $\tfrac{1}{\sqrt2}$ while the two-copy overlap would be $\tfrac12$; the unitarity would demand $\tfrac{1}{\sqrt2} = \tfrac12$, which is false. In the idempotent form, it would demand $\tfrac12 = \tfrac14$. Hence no $*$-unitary clones even this elementary pair. This computation was verified directly: the two-copy overlap was computed as $1/2$ against the one-copy overlap $1/\sqrt2\approx 0.7071$, and they differ.
 
 ### Cloning versus copying
 
-For an orthogonal family — for instance the two states of any idempotent basis $\{\tilde\Pi_{\mathrm{id},+}(\vec u),\tilde\Pi_{\mathrm{id},-}(\vec u)\}$ — cloning is possible: the $*$-unitary that copies in that basis, $\tilde Q(|0\rangle\otimes|0\rangle)=|0\rangle\otimes|0\rangle$, $\tilde Q(|1\rangle\otimes|0\rangle)=|1\rangle\otimes|1\rangle$, does the job. This is not quantum cloning but classical copying in a known basis, and it uses no information about the state beyond the bit that distinguishes the two orthogonal alternatives. The theorem's content is that the ability to copy in one basis confers no ability to copy in any other.
+For an orthogonal family — for instance the two states of any idempotent basis $\{\tilde\Pi_{\mathrm{id},+}(\vec u),\tilde\Pi_{\mathrm{id},-}(\vec u)\}$ — cloning is possible: the $*$-unitary that copies in that basis, $\tilde Q(e_0\otimes e_0)=e_0\otimes e_0$, $\tilde Q(e_1\otimes e_0)=e_1\otimes e_1$, does the job. This is not quantum cloning but classical copying in a known basis, and it uses no information about the state beyond the bit that distinguishes the two orthogonal alternatives. The theorem's content is that the ability to copy in one basis confers no ability to copy in any other.
 
 ## The Obstruction is Linearity
 
@@ -134,33 +137,33 @@ whenever the cross terms do not cancel, i.e. whenever the states are not orthogo
 The obstruction is absolute for perfect cloning, so the useful question is how well one can do. For the qubit the optimal universal cloner is known: it takes one copy of an arbitrary state and produces two, each with fidelity
 
 $$
-\boxed{\;F = \langle\tilde{Ξ}|\tilde{Ϛ}_{\Psi,\text{out},1}|\tilde{Ξ}\rangle = \frac{5}{6} = 0.8333\ldots\;} ,
+\boxed{\;F = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde\Xi)\tilde{Ϛ}_{\Psi,\text{out},1}\bigr) = \frac{5}{6} = 0.8333\ldots\;} ,
 $$
 
-uniformly in $|\tilde{Ξ}\rangle$, and no cloner does better. This is the **Bužek–Hillery bound**, and the machine that attains it is the Bužek–Hillery cloner.
+uniformly in $v_\Xi$, and no cloner does better. This is the **Bužek–Hillery bound**, and the machine that attains it is the Bužek–Hillery cloner.
 
 ### The cloner in the framework's notation
 
-Let the composite consist of the input qubit $A$, an output qubit $B$ initially in the blank $|0\rangle$, and an ancilla $C$ initially in $|0\rangle$. The standard form of the cloner is defined on two basis inputs by
+Let the composite consist of the input qubit $A$, an output qubit $B$ initially in the blank $e_{0,B}$, and an ancilla $C$ initially in $e_{0,C}$. The standard form of the cloner is defined on two basis inputs by
 
 $$
 \begin{aligned}
-\tilde{U}\bigl(|0\rangle_A|0\rangle_B|0\rangle_C\bigr)
-&= \sqrt{\tfrac23}\,|0\rangle_A|0\rangle_B|0\rangle_C
-+ \sqrt{\tfrac16}\bigl(|0\rangle_A|1\rangle_B+|1\rangle_A|0\rangle_B\bigr)|1\rangle_C,\\[4pt]
-\tilde{U}\bigl(|1\rangle_A|0\rangle_B|0\rangle_C\bigr)
-&= \sqrt{\tfrac23}\,|1\rangle_A|1\rangle_B|1\rangle_C
-+ \sqrt{\tfrac16}\bigl(|0\rangle_A|1\rangle_B+|1\rangle_A|0\rangle_B\bigr)|0\rangle_C .
+\tilde{U}\bigl(e_{0,A}\otimes e_{0,B}\otimes e_{0,C}\bigr)
+&= \sqrt{\tfrac23}\,e_{0,A}\otimes e_{0,B}\otimes e_{0,C}
++ \sqrt{\tfrac16}\bigl(e_{0,A}\otimes e_{1,B}+e_{1,A}\otimes e_{0,B}\bigr)\otimes e_{1,C},\\[4pt]
+\tilde{U}\bigl(e_{1,A}\otimes e_{0,B}\otimes e_{0,C}\bigr)
+&= \sqrt{\tfrac23}\,e_{1,A}\otimes e_{1,B}\otimes e_{1,C}
++ \sqrt{\tfrac16}\bigl(e_{0,A}\otimes e_{1,B}+e_{1,A}\otimes e_{0,B}\bigr)\otimes e_{0,C} .
 \end{aligned}
 $$
 
-The two images are orthonormal, so $\tilde Q$ extends to a $*$-unitary on the three-qubit space. For a general input $|\tilde{Ξ}\rangle = a|0\rangle+b|1\rangle$ the linear extension gives the output state; tracing out the ancilla $C$ yields the two-qubit state of the clones, and the two single-clone states are equal by the symmetry of the construction. Direct computation of the fidelity over a family of superposition inputs, with $\theta$ and $\theta_{\mathrm{azm}}$ the polar and azimuthal angles of the Bloch sphere,
+The two images are orthonormal, so $\tilde Q$ extends to a $*$-unitary on the three-qubit space. For a general input $v_\Xi = ae_0+be_1$ the linear extension gives the output state; tracing out the ancilla $C$ yields the two-qubit state of the clones, and the two single-clone states are equal by the symmetry of the construction. Direct computation of the fidelity over a family of superposition inputs, with $\theta$ and $\theta_{\mathrm{azm}}$ the polar and azimuthal angles of the Bloch sphere,
 
 $$
-|\tilde{Ξ}(\theta,\theta_{\mathrm{azm}})\rangle = \cos\tfrac{\theta}{2}\,|0\rangle + \exp(i\theta_{\mathrm{azm}})\sin\tfrac{\theta}{2}\,|1\rangle ,
+v_\Xi(\theta,\theta_{\mathrm{azm}}) = \cos\tfrac{\theta}{2}\,e_0 + \exp(i\theta_{\mathrm{azm}})\sin\tfrac{\theta}{2}\,e_1 ,
 $$
 
-gives $\langle\tilde{Ξ}|\tilde{Ϛ}_{\Psi,\text{out},1}|\tilde{Ξ}\rangle = 5/6$ for every $\theta$ and $\theta_{\mathrm{azm}}$, to machine precision. This was verified numerically on a sample of twenty superpositions; the fidelity was constant at $0.833333$.
+gives $2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde\Xi)\tilde{Ϛ}_{\Psi,\text{out},1}\bigr) = 5/6$ for every $\theta$ and $\theta_{\mathrm{azm}}$, to machine precision. This was verified numerically on a sample of twenty superpositions; the fidelity was constant at $0.833333$.
 
 ### Comparison with measurement and preparation
 
@@ -171,7 +174,7 @@ A classical strategy is to measure the input and prepare two copies of the best 
 The fidelity is the normalised Hermitian form, read through the scalar part: for a pure target state $\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})$ and an output state $\tilde{Ϛ}_{\Psi,\text{out}}$,
 
 $$
-F = \langle\tilde{Ξ}|\tilde{Ϛ}_{\Psi,\text{out}}|\tilde{Ξ}\rangle = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\,\tilde{Ϛ}_{\Psi,\text{out}}\bigr),
+F = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde\Xi)\,\tilde{Ϛ}_{\Psi,\text{out}}\bigr),
 $$
 
 the same pairing that gives the Born rule. The no-cloning obstruction and its approximate version are therefore both statements about this pairing: perfect cloning would require the pairing of input and clone to attain its maximum $1$ for every input, while the optimal cloner attains $5/6$ uniformly.
@@ -184,7 +187,7 @@ There is a physical argument for the obstruction that complements the algebraic 
 
 The obstruction has companions, all of which are statements about the affine structure of the state space and the plain form.
 
-**No-deleting.** Given two copies of an unknown state there is no process that deletes one and leaves the other, unless the two are orthogonal. The proof is the mirror of the cloning proof: a deleting $*$-unitary would satisfy $\tilde Q(|\tilde{Ξ}\rangle|\tilde{Ξ}\rangle)=|\tilde{Ξ}\rangle|0\rangle$ for all $|\tilde{Ξ}\rangle$, and the overlap of two outputs is $\langle\tilde{Ξ}|\xi_{\mathrm{alt}}\rangle$ while the overlap of two inputs is $\langle\tilde{Ξ}|\xi_{\mathrm{alt}}\rangle^2$.
+**No-deleting.** Given two copies of an unknown state there is no process that deletes one and leaves the other, unless the two are orthogonal. The proof is the mirror of the cloning proof: a deleting $*$-unitary would satisfy $\tilde Q(v_\Xi\otimes v_\Xi)=v_\Xi\otimes e_0$ for all $v_\Xi$, and the overlap of two outputs is $\langle v_\Xi,v_{\mathrm{alt}}\rangle$ while the overlap of two inputs is $\langle v_\Xi,v_{\mathrm{alt}}\rangle^2$.
 
 **No-broadcasting.** A mixed state cannot be broadcast: there is no process that takes one copy of a state to two copies for a set of states that do not commute. This is the mixed-state generalization, and it shows that the obstruction is not about purity but about the affine structure of the state space; the framework's state space is the cone slice, and the argument is the same affinity argument as above.
 
@@ -241,7 +244,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 The no-cloning theorem states that no physical process copies an unknown quantum state. In the biquaternion framework the distinguishability of two rays is the normalised Hermitian form of their idempotents, read in the scalar part,
 
 $$
-\bigl|\langle\tilde{Ξ}|\xi_{\mathrm{alt}}\rangle\bigr|^2 = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr) \in [0,1],
+\bigl|\langle v_\Xi,v_{\mathrm{alt}}\rangle\bigr|^2 = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde\Xi)\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr) \in [0,1],
 $$
 
 and a cloning $*$-unitary would have to preserve this pairing, because it is an overlap, while the pairing of two independent copies is its square. Equating the two requires
@@ -264,7 +267,7 @@ Approximate cloning quantifies the failure. The optimal universal qubit cloner �
 | $\mathbb{B}_{\Psi}$ | Hermitian subspace (states) |
 | $e_t=1,\vec e_x,\vec e_y,\vec e_z$; $i$ | Quaternion units; central imaginary |
 | $\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})$ | Rank-one idempotent of a pure state |
-| $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})^{*}) = \lvert\langle\tilde{Ξ}\rvert\xi_{\mathrm{alt}}\rangle\lvert^2$ | The Hermitian form, read in the scalar part (distinguishability) |
+| $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})^{*}) = \lvert\langle v_\Xi,v_{\mathrm{alt}}\rangle\rvert^2$ | The Hermitian form, read in the scalar part (distinguishability) |
 | $\tilde Q$ | Cloning $*$-unitary, $\tilde Q\tilde Q^{*} = e_t\otimes e_t$ |
 | $Ξ$ | Cloning channel, completely positive and scalar-part preserving |
 | $Ξ(\tilde{Ϛ}_{\Psi}\otimes\tilde{Ϛ}_{\Psi,0}) = \tilde{Ϛ}_{\Psi}\otimes\tilde{Ϛ}_{\Psi}$ | Cloning requirement |
@@ -272,7 +275,7 @@ Approximate cloning quantifies the failure. The optimal universal qubit cloner �
 | $F = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}(\tilde{Ξ})\tilde{Ϛ}_{\Psi,\text{out}}^{*})$ | Cloning fidelity |
 | $F = 5/6$ | Bužek–Hillery optimal universal fidelity |
 | $F = 2/3$ | Measurement-and-preparation fidelity |
-| $\lvert\tilde{Ξ}(\theta,\theta_{\mathrm{azm}})\rangle$ | Test superposition family |
+| $v_\Xi(\theta,\theta_{\mathrm{azm}})$ | Test superposition family |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |

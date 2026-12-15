@@ -79,7 +79,7 @@ which for real $\zeta$ ($\theta_{\mathrm{sqz}}=0$) reduces to the pure dilation 
 
 ### The squeezed vacuum and the uncertainty product
 
-The squeezed vacuum is $S(\zeta)|0\rangle$, a Gaussian whose width in $x$ is reduced by $\exp(-r)$. In the position representation it is
+The squeezed vacuum representative is $S(\zeta)v_0$, a Gaussian whose width in $x$ is reduced by $\exp(-r)$. In the position representation it is
 
 $$
 \tilde{Ξ}_{r}(x)=\left(2m\,\omega\right)^{1/4}\exp(\,r/2)

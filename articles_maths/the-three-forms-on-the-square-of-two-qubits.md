@@ -80,7 +80,7 @@ so $\omega\otimes\omega$ is invariant under the local group. The same computatio
 
 ## The Determinant
 
-**The reading.** Let $|\psi\rangle=\sum_{i,j}c_{ij}\,e_i\otimes e_j$ and let $c$ be the $2\times2$ matrix of coefficients. Its two columns are two vectors of $S$, and
+**The reading.** Let $v_\psi=\sum_{i,j}c_{ij}\,e_i\otimes e_j$ be the auxiliary module vector in $S\otimes S$, with $c$ the $2\times2$ matrix of coefficients, and let $\widetilde\Pi_\psi=v_\psi v_\psi^{*}/(v_\psi^{*}v_\psi)$ be the pure state it represents in $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}$. The two columns of $c$ are vectors of $S$, and
 
 $$
 \det c=\omega(\text{column}_1,\text{column}_2) ,
@@ -92,12 +92,12 @@ the alternating form applied to the pair of columns. So $\det c$ is a reading of
 
 **The check, on four states.** Every entry is exact.
 
-| state | $c$ | $\det c$ | $C=2\lvert\det c\rvert$ |
-| --- | --- | ---: | ---: |
-| $\lvert 00\rangle$ | $\begin{pmatrix}1&0\\0&0\end{pmatrix}$ | $0$ | $0$ |
-| $(\lvert 00\rangle+\lvert 01\rangle)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}1&1\\0&0\end{pmatrix}$ | $0$ | $0$ |
-| $(\lvert 00\rangle+\lvert 11\rangle)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}1&0\\0&1\end{pmatrix}$ | $\tfrac12$ | $1$ |
-| $(\lvert 01\rangle-\lvert 10\rangle)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ | $-\tfrac12$ | $1$ |
+| state | module representative $v_\psi$ | $c$ | $\det c$ | $C=2\lvert\det c\rvert$ |
+| --- | --- | --- | ---: | ---: |
+| $\widetilde\Pi_{\mathrm{id},00}$ | $e_0\otimes e_0$ | $\begin{pmatrix}1&0\\0&0\end{pmatrix}$ | $0$ | $0$ |
+| $\widetilde\Pi_{\psi}$ | $(e_0\otimes e_0+e_0\otimes e_1)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}1&1\\0&0\end{pmatrix}$ | $0$ | $0$ |
+| $\widetilde\Pi_{\psi'}$ | $(e_0\otimes e_0+e_1\otimes e_1)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}1&0\\0&1\end{pmatrix}$ | $\tfrac12$ | $1$ |
+| $\widetilde\Pi_{\psi''}$ | $(e_0\otimes e_1-e_1\otimes e_0)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ | $-\tfrac12$ | $1$ |
 
 **The reading of the table.** The two product states have linearly dependent columns and zero determinant. The two maximally entangled states have maximal determinant in modulus, and the singlet differs from the triplet state only in the *sign*: the determinant sees the singlet and the $m=0$ triplet as two signs of one modulus. That is the quantitative form of the statement that the singlet is $\omega$, since the state whose coefficient matrix is $\omega$ itself has $\det\omega=1$ and $C=2$ — the unnormalised singlet.
 
@@ -127,7 +127,7 @@ The three forms on $S$ give nine pairings on $S\otimes S$; the diagonal invarian
 | $\varepsilon$ | the symmetric nondegenerate form on $S$ |
 | $\omega$ | the alternating nondegenerate form on $S$ |
 | $h$ | the Hermitian form on $S$ |
-| $c$ | the $2\times2$ coefficient matrix of a two-qubit state |
+| $c$ | the $2\times2$ coefficient matrix of the auxiliary module vector of a two-qubit state |
 | $\det c$ | $\omega$ applied to the two columns of $c$ |
 | $C=2\lvert\det c\rvert$ | the concurrence of a pure two-qubit state |
 

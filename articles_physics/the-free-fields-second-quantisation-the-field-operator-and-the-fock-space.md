@@ -88,11 +88,11 @@ anticommutator for half-integer spin. The choice is forced by the positivity of 
 
 ## The Fock Representation
 
-The Fock representation is built from a vacuum vector $|0\rangle$ and the creation operators:
+The Fock representation is built from a vacuum module vector $v_0$ and the creation operators:
 
 $$
-|k_1,\dots,k_n\rangle
-=a_{\mathrm{fop},k_1}^\dagger\cdots\,a_{\mathrm{fop},k_n}^\dagger|0\rangle .
+v_{k_1,\dots,k_n}
+=a_{\mathrm{fop},k_1}^\dagger\cdots\,a_{\mathrm{fop},k_n}^\dagger v_0 .
 $$
 
 The states are the $n$-particle states. The representation is irreducible, and it is the free field's.
@@ -105,7 +105,7 @@ with a vacuum and a positive energy. The choice is the free layer's, and it is u
 The vacuum is the no-particle state:
 
 $$
-a_{\mathrm{fop},k}|0\rangle=0
+a_{\mathrm{fop},k}v_0=0
 $$
 
 for every $k$. The state is cyclic: every state is a polynomial in the creation operators applied to the vacuum.
@@ -153,7 +153,7 @@ the algebra's representation is the Fock space.
 
 **The claim.** The classical field is the expectation of the quantised field in a **coherent state**, and for a fermion that construction does not produce a commuting classical field at all. The correspondence principle holds for the photon and the scalar and fails *in kind* for the electron.
 
-**The bosonic case.** For $a\lvert\alpha\rangle=\alpha\lvert\alpha\rangle$ the expectation of the field is the classical amplitude, the spread is $\sqrt{\frac{1}{2\pi}}$, and the limit $\varepsilon_{\mathrm{cls}}\to0$ is the statement that the mean is $O(1)$ while the spread vanishes. No separate axiom is needed: the coherent state *is* the bridge between the operator field and the classical one, and the limit reproduces the classical functional from which the quantisation started.
+**The bosonic case.** For $a v_\alpha=\alpha v_\alpha$ the expectation of the field is the classical amplitude, the spread is $\sqrt{\frac{1}{2\pi}}$, and the limit $\varepsilon_{\mathrm{cls}}\to0$ is the statement that the mean is $O(1)$ while the spread vanishes. No separate axiom is needed: the coherent state *is* the bridge between the operator field and the classical one, and the limit reproduces the classical functional from which the quantisation started.
 
 **The fermionic exception.** The annihilation operators anticommute, so a coherent state's eigenvalue must anticommute with the operator that produces it. The eigenvalue is therefore **Grassmann-valued**, and the "classical" fermion field is a nilpotent object with no numerical values.
 
@@ -183,7 +183,7 @@ and the negative-frequency modes multiply the creation operators. The split is t
 $$
 h_{\mathrm{fop}}(x)=h_{\mathrm{fop},(+)}(x)+h_{\mathrm{fop},(-)}(x),
 \qquad
-h_{\mathrm{fop},(+)}|0\rangle=0 .
+h_{\mathrm{fop},(+)}v_0=0 .
 $$
 
 The split is the representation's, not the equation's. The equation has both frequencies; the vacuum chooses which is
@@ -209,7 +209,7 @@ and the charge are the free layer's conserved operators, and the statistics is t
 | $f$ | the test function |
 | $a_{\mathrm{fop},k}$ | the annihilation operator |
 | $b_{\mathrm{fop},k}$ | the second annihilation operator, for a complex scalar |
-| $\lvert0\rangle$ | the vacuum |
+| $v_0$ | the vacuum |
 | $\mathcal F$ | the Fock space |
 
 ## Further Reading

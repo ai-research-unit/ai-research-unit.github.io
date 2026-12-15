@@ -557,6 +557,48 @@
 
 <a href="../articles_maths/the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html">The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra</a>
 
+#### Information Theory
+
+<a href="../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html">Biquaternion Information Theory: States, Entropy and Relative Entropy</a>
+
+<a href="../articles_maths/biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html">Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>
+
+<a href="../articles_maths/biquaternion-measurements-povms-effects-and-the-positive-cone.html">Biquaternion Measurements: POVMs, Effects and the Positive Cone</a>
+
+<a href="../articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</a>
+
+<a href="../articles_maths/biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>
+
+<a href="../articles_maths/biquaternion-accessible-information-the-holevo-bound-and-discord.html">Biquaternion Accessible Information: The Holevo Bound and Discord</a>
+
+<a href="../articles_maths/biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html">Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction</a>
+
+<a href="../articles_maths/biquaternion-gibbs-states-and-the-modular-hamiltonian.html">Biquaternion Gibbs States and the Modular Hamiltonian</a>
+
+<a href="../articles_maths/biquaternion-thermality-kms-states-and-the-modular-flow.html">Biquaternion Thermality: KMS States and the Modular Flow</a>
+
+<a href="../articles_maths/biquaternion-temperature-as-a-period-and-thermal-time.html">Biquaternion Temperature as a Period and Thermal Time</a>
+
+<a href="../articles_maths/biquaternion-information-thermodynamics-erasure-work-and-the-demon.html">Biquaternion Information Thermodynamics: Erasure, Work and the Demon</a>
+
+<a href="../articles_maths/biquaternion-entropy-rates-and-tensor-powers.html">Biquaternion Entropy Rates and Tensor Powers</a>
+
+<a href="../articles_maths/biquaternion-large-deviations-and-the-rate-function.html">Biquaternion Large Deviations and the Rate Function</a>
+
+<a href="../articles_maths/biquaternion-asymptotic-tensor-rank-and-the-asymptotic-spectrum.html">Biquaternion Asymptotic Tensor Rank and the Asymptotic Spectrum</a>
+
+<a href="../articles_maths/biquaternion-spectral-points-and-the-restriction-order.html">Biquaternion Spectral Points and the Restriction Order</a>
+
+<a href="../articles_maths/biquaternion-description-length-and-prefix-codes.html">Biquaternion Description Length and Prefix Codes</a>
+
+<a href="../articles_maths/biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html">Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</a>
+
+<a href="../articles_maths/biquaternion-method-of-types-and-the-counting-of-errors.html">Biquaternion Method of Types and the Counting of Errors</a>
+
+<a href="../articles_maths/biquaternion-shearers-inequality-and-the-entropy-method.html">Biquaternion Shearer’s Inequality and the Entropy Method</a>
+
+<a href="../articles_maths/biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss</a>
+
 ### Geometry
 
 <a href="../articles_maths/biquaternion-rotations-and-lorentz-transformations.html">Biquaternion Rotations and Lorentz Transformations</a>

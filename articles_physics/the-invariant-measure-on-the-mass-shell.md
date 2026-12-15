@@ -187,14 +187,14 @@ There are three standard normalisations, and they differ by powers of $2E$ and $
 
 | convention | inner product of momentum states |
 |---|---|
-| covariant with $(2\pi)^{3}$ | $\langle\vec p\vert\vec q\rangle=2E_{\vec p}(2\pi)^{3}\delta^{3}(\vec p-\vec q)$ |
-| covariant without $(2\pi)^{3}$ | $\langle\vec p\vert\vec q\rangle=2E_{\vec p}\delta^{3}(\vec p-\vec q)$ |
-| non-relativistic | $\langle\vec p\vert\vec q\rangle=\delta^{3}(\vec p-\vec q)$, with the amplitude $N_{\vec p}$ absorbed into the state, $N_{\vec p}^{2}=2E_{\vec p}$ |
+| covariant with $(2\pi)^{3}$ | $v_{\vec p}^{\dagger}v_{\vec q}=2E_{\vec p}(2\pi)^{3}\delta^{3}(\vec p-\vec q)$ |
+| covariant without $(2\pi)^{3}$ | $v_{\vec p}^{\dagger}v_{\vec q}=2E_{\vec p}\delta^{3}(\vec p-\vec q)$ |
+| non-relativistic | $v_{\vec p}^{\dagger}v_{\vec q}=\delta^{3}(\vec p-\vec q)$, with the amplitude $N_{\vec p}$ absorbed into the state, $N_{\vec p}^{2}=2E_{\vec p}$ |
 
 The three are related by absorbing the amplitude $N_{\vec p}$ into the state's normalisation, $N_{\vec p}^{2}=2E_{\vec p}$, and by a power of $2\pi$; the root itself is a half power of the base units and is never printed. The block uses the covariant one, because it makes the measure's invariance manifest: the identity operator reads
 
 $$
-1=\int\frac{d^{3}p}{2E_{\vec p}}\,|p\rangle\langle p| ,
+1=\int\frac{d^{3}p}{2E_{\vec p}}\,v_p v_p^{\dagger} ,
 $$
 
 with no extra factor.
@@ -237,7 +237,7 @@ The spacelike measure is $\frac{d^{3}p}{2\lvert p_3\rvert}$ with $p_3$ the compo
 
 ## Summary
 
-A mass shell is a homogeneous space $G/G_{\tilde P}$, and because the group and its little groups are unimodular it carries an invariant measure. In momentum coordinates the measure is $d^{3}p/(2E)$, verified invariant by the Jacobian identity $\det(\partial\vec p'/\partial\vec p)=E'/E$; in velocity coordinates it is $\frac{m^{2}}{2}\frac{d^{3}v}{(1-v^{2})^{2}}$; in energy and angle it is $\frac12E\,dE\,d\Omega$. The four-dimensional form $d^{4}p\,\delta(N+m^{2})\mathrm{H}_{\mathrm{hvs}}(p_0)$ is the same measure, and its $\frac{1}{2E}$ is the delta function's Jacobian. The block normalises states covariantly so that the identity operator is $\int\frac{d^{3}p}{2E}|p\rangle\langle p|$. The vertex is a degenerate orbit, the null orbit needs the cone form, and the massive measure degenerates to zero as the mass goes to zero.
+A mass shell is a homogeneous space $G/G_{\tilde P}$, and because the group and its little groups are unimodular it carries an invariant measure. In momentum coordinates the measure is $d^{3}p/(2E)$, verified invariant by the Jacobian identity $\det(\partial\vec p'/\partial\vec p)=E'/E$; in velocity coordinates it is $\frac{m^{2}}{2}\frac{d^{3}v}{(1-v^{2})^{2}}$; in energy and angle it is $\frac12E\,dE\,d\Omega$. The four-dimensional form $d^{4}p\,\delta(N+m^{2})\mathrm{H}_{\mathrm{hvs}}(p_0)$ is the same measure, and its $\frac{1}{2E}$ is the delta function's Jacobian. The block normalises states covariantly so that the identity operator is $\int\frac{d^{3}p}{2E}v_p v_p^{\dagger}$. The vertex is a degenerate orbit, the null orbit needs the cone form, and the massive measure degenerates to zero as the mass goes to zero.
 
 ## Summary of Notation
 
@@ -248,7 +248,7 @@ A mass shell is a homogeneous space $G/G_{\tilde P}$, and because the group and 
 | $d^{3}p/(2E)$ | the invariant density |
 | $\vec v=\vec p/E$ | the velocity |
 | $d\Omega$ | the solid angle on the sky |
-| covariant normalisation | $\langle p\lvert q\rangle=2E(2\pi)^{3}\delta^{3}$ |
+| covariant normalisation | $v_p^{\dagger}v_q=2E(2\pi)^{3}\delta^{3}$ |
 
 ## Further Reading
 

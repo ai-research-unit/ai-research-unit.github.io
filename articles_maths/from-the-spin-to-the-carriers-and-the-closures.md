@@ -88,9 +88,9 @@ has at most four distinct terms, and each inclusion can be strict.
 
 ## The Rows of the Matrix
 
-**Proposition.** For a fixed label $J$ and a fixed weight $M$ the coefficients $\langle\tfrac32,m_1;\tfrac32,m_2\vert J,M\rangle$ are the coordinates of one state in the products, and the row they form is of unit length.
+**Proposition.** For a fixed label $J$ and a fixed weight $M$ the Clebsch–Gordan coefficients $C^{\tfrac32,\tfrac32;J}_{m_1,m_2;M}$ are the coordinates of one vector in the products, and the row they form is of unit length.
 
-*Proof.* The state is one member of an orthonormal basis, so its coordinates in another orthonormal basis form a row of an orthogonal matrix.
+*Proof.* The vector is one member of an orthonormal basis, so its coordinates in another orthonormal basis form a row of an orthogonal matrix.
 
 **Corollary.** The sixteen states are the sixteen rows of the matrix, and the four carriers are the four blocks of rows, of sizes $7$, $5$, $3$ and $1$.
 

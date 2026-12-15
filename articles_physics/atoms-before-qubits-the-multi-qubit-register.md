@@ -49,7 +49,7 @@ with projector $\prod_{i}N_{i}(2-N_{i})$. On a site the eigenvalues of $N_{i}$ a
 **The isomorphism.** On the sector, the operators $a_{i,0}^{\dagger}$ and $a_{i,1}^{\dagger}$ create the two values at site $i$ without obstruction, and the sector is spanned by
 
 $$
-\bigl(a_{1,\epsilon_{1}}^{\dagger}\cdots a_{n,\epsilon_{n}}^{\dagger}\bigr)|0\rangle,\qquad \epsilon\in\{0,1\}^{n},
+\bigl(a_{1,\epsilon_{1}}^{\dagger}\cdots a_{n,\epsilon_{n}}^{\dagger}\bigr)v_0,\qquad \epsilon\in\{0,1\}^{n},
 $$
 
 of which there are $2^{n}$ and which are linearly independent. The sector is therefore isomorphic, **as a vector space**, to $S^{\otimes n}$ with $S=\mathbb{C}^{2}$, and the isomorphism is the one that reads the occupancy of site $i$ as the $i$-th index.

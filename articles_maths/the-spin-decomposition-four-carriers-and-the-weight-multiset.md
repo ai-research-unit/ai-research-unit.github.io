@@ -119,11 +119,11 @@ and the union reproduces the multiplicities.
 
 ## The Two Bases and the Count
 
-**The products.** The sixteen products $\lvert\tfrac32,m_1\rangle\otimes\lvert\tfrac32,m_2\rangle$ are a basis of the tensor square, and the weight of a product is the sum $m_1+m_2$.
+**The products.** The sixteen products $e_{\tfrac32,m_1}\otimes e_{\tfrac32,m_2}$ are a basis of the tensor square, and the weight of a product is the sum $m_1+m_2$.
 
-**The coupled states.** The sixteen states $\lvert J,M\rangle$ are the second basis, one string of length $2J+1$ in each carrier.
+**The coupled states.** The sixteen vectors $e_{J,M}$ are the second basis, one string of length $2J+1$ in each carrier.
 
-**Proposition.** At each weight $M$ the number of products equals the number of coupled states, $4-\lvert M\rvert$.
+**Proposition.** At each weight $M$ the number of products equals the number of coupled vectors, $4-\lvert M\rvert$.
 
 *Proof.* The products of weight $M$ are the pairs with $m_1+m_2=M$, of which there are $4-\lvert M\rvert$; the coupled states of weight $M$ are those of the labels $J\ge\lvert M\rvert$, also $4-\lvert M\rvert$ in number.
 

@@ -10,11 +10,11 @@ The **LSZ reduction formula** (Lehmann, Symanzik, Zimmermann) expresses an S-mat
 $$
 \boxed{\;
 \begin{aligned}
-&\langle p_{n+1}\cdots p_{n+m}|S|p_1\cdots p_n\rangle\\[2pt]
+&S(p_{n+1}\cdots p_{n+m};p_1\cdots p_n)\\[2pt]
 &\quad=\Big[\prod_{j=n+1}^{n+m}\int d^4r_j\,\exp(i\theta_{\mathrm{pwp},j})\Big]
 \Big[\prod_{i=1}^{n}\int d^4r_i\,\exp(-i\theta_{\mathrm{pwp},i})\Big]\\[2pt]
 &\quad\qquad\times\Big[\prod_{j=1}^{n+m}\big(\Box_{\Phi}-m^2\big)\Big]
-\big\langle 0\big|T\,\tilde{Ξ}(x_1)\cdots\tilde{Ξ}(x_{n+m})\big|0\big\rangle\Big|_{\text{on shell}},
+\big\langle T\,\tilde{Ξ}(x_1)\cdots\tilde{Ξ}(x_{n+m})\rangle_{\mathrm{vac}}\Big|_{\text{on shell}},
 \end{aligned}
 \;}
 $$
@@ -55,9 +55,9 @@ $$
 $$
 where $\tilde{Ξ}_{\mathrm{in/out}}$ is a free field and $Z$ is the wave-function renormalization. The adiabatic switching of the interaction makes the approach weak, and the reduction formula is the statement that the S-matrix element can be written entirely in terms of the interpolating field's correlation functions.
 
-**The formula.** With $G^{(n+m)}(x_1,\dots,x_{n+m})=\langle0|T\,\tilde{Ξ}(x_1)\cdots\tilde{Ξ}(x_{n+m})|0\rangle$ the position-space correlator, the content of the display of the Introduction is
+**The formula.** With $G^{(n+m)}(x_1,\dots,x_{n+m})=\langle T\,\tilde{Ξ}(x_1)\cdots\tilde{Ξ}(x_{n+m})\rangle_{\mathrm{vac}}$ the position-space correlator, the content of the display of the Introduction is
 $$
-\langle f|S|i\rangle
+S_{fi}
 = \Big[\prod_{\text{legs}}\int d^4r_j\,\exp(\pm ip_j\cdot x_j)\Big]
 \Big[\prod_{\text{legs}}\big(\Box_{\Phi}-m^2\big)\Big]
 G^{(n+m)}(x_1,\dots,x_{n+m})\Big|_{\text{on shell}} ,
@@ -201,10 +201,10 @@ $$
 $$
 each product $\tilde w\bar{\tilde w}$ being read as the action $\tilde{Ξ}\mapsto \tilde w\tilde{Ξ}\bar{\tilde w}$, and the second sum being the numerator for a $\tilde{Ξ}^{\natural}$ leg. A leg of the field with spin is thus a sum of two spin-state reductions with a common central pole: not one scalar reduction, and not an unfactorizable object either, since the action splits into the two spin states. That factorization is what lets the reduction put one external spin amplitude on each leg, $\tilde w^{(r)}$ on a positive-frequency leg and $\tilde v^{(r)}$ on a negative-frequency one, and the reduction reads
 $$
-\langle f|S|i\rangle_{\text{spin}}
+S_{fi}^{\text{spin}}
 = \Big[\prod_{\text{legs}}\int d^4r_j\,\exp(s_j ip_j\cdot x_j)\Big]
 \Big[\prod_{\text{legs}}\big(\mathcal{A}_{p_j}-\varepsilon_j m\big)\Big]
-\big\langle 0\big|T\,\tilde{Ξ}(x_1)\cdots\tilde{Ξ}^{\natural}(x_{n+m})\big|0\big\rangle\Big|_{\text{on shell}} ,
+\big\langle T\,\tilde{Ξ}(x_1)\cdots\tilde{Ξ}^{\natural}(x_{n+m})\rangle_{\mathrm{vac}}\Big|_{\text{on shell}} ,
 $$
 with two independent signs per leg: $s_j=+1$ on an outgoing leg and $-1$ on an incoming one, from the Fourier phase, and $\varepsilon_j=+1$ on a $\tilde{Ξ}$ leg and $-1$ on a $\tilde{Ξ}^{\natural}$ leg, from the numerator the leg carries. The two are unrelated: a $\tilde{Ξ}^{\natural}$ leg may be incoming or outgoing.
 
@@ -250,7 +250,7 @@ The reduction can be read off the source derivative of the generating functional
 
 **The reduction.** LSZ is the statement that the S-matrix element is that correlator with every leg amputated and normalized,
 $$
-\langle f|S|i\rangle
+S_{fi}
 = \Big[\prod_{\text{legs}}Z_j^{-1/2}\Big]
 \Big[\prod_{\text{legs}}\ \lim_{\mathcal{M}(\tilde Q_{\Phi,j})\to0}\mathcal{M}(\tilde Q_{\Phi,j})\Big]
 G^{(n+m)}(p_1,\dots,p_{n+m}) ,
@@ -267,7 +267,7 @@ Insert a complete set of intermediate states into the two-point function. In the
 $$
 D_F(\tilde Q_{\Phi}) = \int_0^\infty \frac{d\mu^2}{2\pi}\,\frac{\rho(\mu^2)}{\mu^2+N(\tilde Q_{\Phi})-i\epsilon},
 \qquad
-\rho(\mu^2) = (2\pi)\sum_n \big|\langle n|\tilde{Ξ}(0)|0\rangle\big|^2\,\delta(\mu^2-m_n^2)\ \ge 0 ,
+\rho(\mu^2) = (2\pi)\sum_n \big|\mathcal A_n\big|^2\,\delta(\mu^2-m_n^2)\ \ge 0 ,
 $$
 with the sum over all intermediate states of mass $m_n$. Its pole at $\mu^2=m^{2}$ is $1/(N(\tilde Q_{\Phi})+m^{2}-i\epsilon)$. The two $2\pi$'s, the one in $d\mu^2/2\pi$ and the one in $\rho$, cancel in the one-particle term and give back $Z$ exactly, which is the check that the normalization is consistent. The spectral function is non-negative — a consequence of the positivity of the state space — and the one-particle contribution is a delta function at the physical mass whose coefficient is $Z$:
 $$
@@ -275,7 +275,7 @@ $$
 $$
 so that the one-particle term reproduces $D_F=Z/(N(\tilde Q_{\Phi})+m^{2}-i\epsilon)$ and the residue of the pole is the one-particle weight. The continuum's threshold is the multiparticle branch point. This is standard (Källén 1952, Lehmann 1954) and is cited.
 
-**Biquaternion content.** The intermediate states are states of the Fock space of *Fock Space and Creation/Annihilation Operators in Biquaternionic Form*, and the matrix element $\langle n|\tilde{Ξ}(0)|0\rangle$ is an amplitude valued in $\mathbb{B}$ whose norm enters. The one-particle contribution is the state projected onto the on-shell momentum, i.e. the external wavefunction of the earlier section; the residue $Z$ is its norm squared. For a scalar field with a $\flat$-commuting self-energy the spectral function splits into the two sectors' contributions, $\rho=\rho_-+\rho_+$, consistent with $Z=Z_-+Z_+$. The positivity of $\rho$ is the positivity of the inner product of the state space, which the GNS article constructs; the spectral representation is thus where the LSZ residue and the state-space positivity meet.
+**Biquaternion content.** The intermediate states are states of the Fock space of *Fock Space and Creation/Annihilation Operators in Biquaternionic Form*, and the amplitude $\mathcal A_n=\langle\tilde{Ξ}(0)\rangle_{0\to n}$ is valued in $\mathbb{B}$ and its norm enters. The one-particle contribution is the state projected onto the on-shell momentum, i.e. the external wavefunction of the earlier section; the residue $Z$ is its norm squared. For a scalar field with a $\flat$-commuting self-energy the spectral function splits into the two sectors' contributions, $\rho=\rho_-+\rho_+$, consistent with $Z=Z_-+Z_+$. The positivity of $\rho$ is the positivity of the inner product of the state space, which the GNS article constructs; the spectral representation is thus where the LSZ residue and the state-space positivity meet.
 
 ## What Is Established and What Is Interpretation
 
@@ -330,7 +330,7 @@ The reduction theorem itself — the asymptotic conditions, the adiabatic switch
 | $D_F(\tilde Q_{\Phi})=1/(\mathcal{M}(\tilde Q_{\Phi})-i\epsilon)=1/(N(\tilde Q_{\Phi})+m^{2}-i\epsilon)$ | Feynman propagator (momentum space) |
 | $-(N(\tilde Q_{\Phi})+m^{2})=-\mathcal{M}(\tilde Q_{\Phi})$ | Symbol of the wave operator $(\Box_\Phi-4\pi^{2}\nu_m^{2})$; amputation uses $\mathcal{M}$ |
 | $Z=\lim_{N(\tilde Q_{\Phi})\to-m^{2}}(N(\tilde Q_{\Phi})+m^{2})D_F(\tilde Q_{\Phi})=\lim_{\mathcal{M}\to0}\mathcal{M}D_F$ | Wave-function renormalization (residue) |
-| $\langle f\lvert S\rvert i\rangle$ | S-matrix element from the reduction |
+| $S_{fi}$ | S-matrix element from the reduction |
 | $s_j$, $\varepsilon_j$ | The two signs of leg $j$: $s_j=\pm1$ from the Fourier phase (out/in), $\varepsilon_j=\pm1$ from the numerator ($\tilde{Ξ}$/$\tilde{Ξ}^{\natural}$); independent |
 | $\exp(-i\theta_{\mathrm{pwp}})=\exp(-i\theta_{\mathrm{pwp}})$ | Central-phase plane wave (external leg), the positive-frequency mode; complex central, not real |
 | $\tilde Q_{\mathrm{amp}}$ | Constant biquaternion amplitude of the central-phase plane wave; an element of $\mathbb{B}$ bound here, with a complex scalar part, hence the majuscule |

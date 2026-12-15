@@ -76,7 +76,7 @@ The projection was checked: the residual of $\langle X-\frac{\operatorname{tr}X}
 
 **The formula.** $P_0(X)=\tfrac{\operatorname{tr}X}{n}\mathrm I$.
 
-**The operator form.** As a Hilbert–Schmidt operator, $P_0=\tfrac{1}{n}\lvert\mathrm I\rangle\langle\mathrm I\lvert$, of rank one.
+**The operator form.** As a Hilbert–Schmidt operator, $P_0$ is the rank-one map $Y\mapsto\operatorname{tr}(Y)\mathrm I/n$.
 
 **The properties.** $P_0^2=P_0$, $P_0^{\dagger}=P_0$, and $P_0$ commutes with every $L_A$ and every $R_B$, because the trace is invariant under multiplication on either side.
 

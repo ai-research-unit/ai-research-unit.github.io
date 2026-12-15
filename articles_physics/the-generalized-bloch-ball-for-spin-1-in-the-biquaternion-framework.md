@@ -85,7 +85,7 @@ For the geometry it is convenient to work in the three-dimensional matrix realis
 
 ### The spin operators as matrices
 
-In the basis $\{|1,1\rangle,|1,0\rangle,|1,-1\rangle\}$ the spin-$1$ operators are the standard matrices
+In the basis $\{e_{1,1},e_{1,0},e_{1,-1}\}$ of the module the spin-$1$ operators are the standard matrices
 
 $$
 F_1=\tfrac{1}{\sqrt2}\begin{pmatrix}0&1&0\\1&0&1\\0&1&0\end{pmatrix},\quad
@@ -161,7 +161,7 @@ s_2=\sqrt{\tfrac{2}{3}}\left(b_2+b_7\right),\qquad
 s_3=\tfrac{1}{\sqrt3}b_3+b_8 .
 $$
 
-The remaining combinations of the eight coordinates describe the quadrupole (alignment) of the state, which has no counterpart for the qubit. Two three-level states can have the same spin vector and different quadrupole, and the geometry of the state space cannot be reconstructed from the spin vector alone. A concrete illustration: the state $\tfrac{1}{\sqrt2}(|1,1\rangle+|1,-1\rangle)$ is pure, so it lies on the boundary $|\vec b|=1$, yet its spin vector vanishes, $\langle\vec F\rangle=0$; it is a pure state with no polarization along any axis.
+The remaining combinations of the eight coordinates describe the quadrupole (alignment) of the state, which has no counterpart for the qubit. Two three-level states can have the same spin vector and different quadrupole, and the geometry of the state space cannot be reconstructed from the spin vector alone. A concrete illustration: the pure state $\widetilde\Pi_v$ with module vector $v=\tfrac{1}{\sqrt2}(e_{1,1}+e_{1,-1})$ lies on the boundary $|\vec b|=1$, yet its spin vector vanishes, $\langle\vec F\rangle=0$; it is a pure state with no polarization along any axis.
 
 ## The Inscribed Ball: The Generalized Bloch Ball
 
@@ -175,10 +175,10 @@ $$
 \mu_{\max}\le\sqrt{\tfrac{2}{3}\,\mathrm{Tr}(T^2)}=\tfrac23|\vec b| ,
 $$
 
-the bound being attained by the spectrum $(\mu_{\max},-\tfrac12\mu_{\max},-\tfrac12\mu_{\max})$. Hence, for any unit vector $|v\rangle$,
+the bound being attained by the spectrum $(\mu_{\max},-\tfrac12\mu_{\max},-\tfrac12\mu_{\max})$. Hence, for any unit module vector $v$,
 
 $$
-\langle v|\rho|v\rangle=\tfrac13+\langle v|T|v\rangle\ge\tfrac13-\mu_{\max}\ge\tfrac13-\tfrac23|\vec b|\ge0
+v^{*}\rho v=\tfrac13+v^{*}Tv\ge\tfrac13-\mu_{\max}\ge\tfrac13-\tfrac23|\vec b|\ge0
 \quad\text{whenever } |\vec b|\le\tfrac12 ,
 $$
 
@@ -224,7 +224,7 @@ $$
 \langle\vec F\rangle=\vec u,\qquad |\vec u|=1 ,
 $$
 
-and they are obtained from the highest-weight state by the rotation that carries $\vec u_z$ to $\vec u$. In the three-level system they have a closed form in the algebra. With $M=\vec u\cdot\vec F$ and $P_0=|1,1\rangle\langle1,1|$,
+and they are obtained from the highest-weight state by the rotation that carries $\vec u_z$ to $\vec u$. In the three-level system they have a closed form in the algebra. With $M=\vec u\cdot\vec F$ and $P_0=e_{1,1}e_{1,1}^{*}$ the idempotent of the highest-weight module vector,
 
 $$
 \boxed{\;\rho_{\mathrm{coh}}(\vec u)=\tfrac{1}{2}\left(M^2+M\right)\;},
@@ -242,7 +242,7 @@ $$
   with $\tilde\Pi_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u)$ the qubit idempotent of the companion article; the projection has unit trace and was verified to agree with the closed form for arbitrary directions;
 - they are the image of the degree-two Veronese embedding of the Bloch sphere in $\mathbb{CP}^2$.
 
-The last description fixes the topology: the coherent states form a two-sphere $S^2$ inside the four-dimensional pure-state manifold; the map $\vec u\mapsto\rho_{\mathrm{coh}}(\vec u)$ is one-to-one on the Bloch sphere (the phase of the state vector drops out in the projector), and its image is the degree-two Veronese surface in $\mathbb{CP}^2$. The Bloch vector of a coherent state has $|\vec b|=1$, so the coherent states lie on the pure-state sphere; but not every pure state is coherent, the obstruction being the dimension count $4>2$.
+The last description fixes the topology: the coherent states form a two-sphere $S^2$ inside the four-dimensional pure-state manifold; the map $\vec u\mapsto\rho_{\mathrm{coh}}(\vec u)$ is one-to-one on the Bloch sphere (the phase of the module vector drops out in the projector), and its image is the degree-two Veronese surface in $\mathbb{CP}^2$. The Bloch vector of a coherent state has $|\vec b|=1$, so the coherent states lie on the pure-state sphere; but not every pure state is coherent, the obstruction being the dimension count $4>2$.
 
 ### The polarization ball is a different three-ball
 

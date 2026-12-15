@@ -114,11 +114,11 @@ G_{00}(z) = \frac{1}{z-E_0-\Sigma(z)},
 + 2\,\mathrm{S}\Bigl(\tilde\Pi_{\mathrm{id},0}\tilde V_{\Phi}\,\tilde\Pi_{\mathrm{id},\perp}\frac{1}{z-\tilde\Pi_{\mathrm{id},\perp}\tilde H_\Psi\tilde\Pi_{\mathrm{id},\perp}}\tilde\Pi_{\mathrm{id},\perp}\,\tilde V_{\Phi}\tilde\Pi_{\mathrm{id},0}\Bigr).
 $$
 
-The quantity $\Sigma(z)$ is the **self-energy**. It is a scalar function of the central variable $z$ — a complex number of the centre — and it collects the entire effect of the coupling on the distinguished state. To second order in $\tilde V_{\Phi}$, with $\lvert 0\rangle$ the state and $\lvert n\rangle$ a complete set spanning the complement, it is
+The quantity $\Sigma(z)$ is the **self-energy**. It is a scalar function of the central variable $z$ — a complex number of the centre — and it collects the entire effect of the coupling on the distinguished state. To second order in $\tilde V_{\Phi}$, with $v_0$ the state and $v_n$ a complete set spanning the complement, it is
 
 $$
-\Sigma(z) = \langle 0\lvert\tilde V_{\Phi}\rvert 0\rangle
-+ \sum_{n\neq0}\frac{\lvert\langle 0\lvert\tilde V_{\Phi}\rvert n\rangle\rvert^{2}}{z-E_n}
+\Sigma(z) = \langle v_0,\tilde V_{\Phi}v_0\rangle
++ \sum_{n\neq0}\frac{\lvert\langle v_0,\tilde V_{\Phi}v_n\rangle\rvert^{2}}{z-E_n}
 + O(\tilde V_{\Phi}^{3}).
 $$
 
@@ -135,7 +135,7 @@ $$
 with $\mathcal{E}_{\mathrm{shift}}$ and $\Gamma$ real. The sum representation identifies them: the real part is the **level shift**, present even without a continuum, and the imaginary part is produced by the on-shell states only, through the delta contribution of each pole as it is pushed onto the axis,
 
 $$
-\Gamma(E) = 2\pi\sum_{n}\lvert\langle 0\lvert\tilde V_{\Phi}\rvert n\rangle\rvert^{2}\,\delta(E-E_n)
+\Gamma(E) = 2\pi\sum_{n}\lvert\langle v_0,\tilde V_{\Phi}v_n\rangle\rvert^{2}\,\delta(E-E_n)
 = 2\pi\,\lvert V_0(E)\rvert^{2}\,\rho(E),
 $$
 
@@ -275,7 +275,7 @@ $$
 z - E_0 - v - \int dE\,\frac{\lvert V(E)\rvert^{2}\rho(E)}{z-E} = 0
 $$
 
-is one scalar equation, not an integral equation, and it determines the pole in closed form once the continuum coupling and density are specified. The diagonal element $v=\langle 0\rvert\tilde V_{\Phi}\lvert 0\rangle$ is the discrete level shift, and the integral is the continuum part. For a band of constant density $\rho$ on $[-B,B]$ the integral is elementary,
+is one scalar equation, not an integral equation, and it determines the pole in closed form once the continuum coupling and density are specified. The diagonal element $v=\langle v_0,\tilde V_{\Phi}v_0\rangle$ is the discrete level shift, and the integral is the continuum part. For a band of constant density $\rho$ on $[-B,B]$ the integral is elementary,
 
 $$
 \int_{-B}^{B}\frac{\rho\,dE}{z-E} = \rho\ln\frac{z+B}{z-B},
@@ -360,7 +360,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 
 The unstable state is the state that is not an eigenstate of the Hamiltonian. Its survival amplitude is the scalar reduction of the evolution, $A(r'_t)=2\,\mathrm{S}(\tilde\Pi_{\mathrm{id},0}\tilde Q(r'_t))$, and its survival probability is $P(r'_t)=\lvert A(r'_t)\rvert^{2}$, unitarity bounding it by one. The exact short-time law is $P(r'_t)=1-(\delta\tilde H_\Psi)^{2}{r'_{t}}^{2}/\frac{1}{4\pi^{2}}+O({r'_{t}}^{4})$, with the variance of the Hamiltonian in the initial state as coefficient, and no pure exponential satisfies it.
 
-The coupling of the state to a continuum displaces the pole of the reduced resolvent, $G_{00}(z)=[z-E_0-\Sigma(z)]^{-1}$, where the self-energy is $\Sigma(z)=\langle 0\rvert\tilde V_{\Phi}\lvert 0\rangle+\sum_{n\neq0}\lvert V_{0n}\rvert^{2}/(z-E_n)+\cdots$ to second order. Its boundary value from above is $\mathcal{E}_{\mathrm{shift}}(E)-\tfrac{i}{2}\Gamma(E)$, with the level shift $\mathcal{E}_{\mathrm{shift}}$ real and the width non-negative, $\Gamma(E)=2\pi\lvert V_0(E)\rvert^{2}\rho(E)$ at the Golden Rule. The pole is at $z_\star=E_0+\mathcal{E}_{\mathrm{shift}}-\tfrac{i}{2}\Gamma$, and it lies on the second sheet, reached by continuing across the cut that the continuum opens, with the jump $\Sigma(E+i0^{+})-\Sigma(E-i0^{+})=-i\Gamma$; the first sheet carries no complex zero, only the real eigenvalues and the cut.
+The coupling of the state to a continuum displaces the pole of the reduced resolvent, $G_{00}(z)=[z-E_0-\Sigma(z)]^{-1}$, where the self-energy is $\Sigma(z)=\langle v_0,\tilde V_{\Phi}v_0\rangle+\sum_{n\neq0}\lvert V_{0n}\rvert^{2}/(z-E_n)+\cdots$ to second order. Its boundary value from above is $\mathcal{E}_{\mathrm{shift}}(E)-\tfrac{i}{2}\Gamma(E)$, with the level shift $\mathcal{E}_{\mathrm{shift}}$ real and the width non-negative, $\Gamma(E)=2\pi\lvert V_0(E)\rvert^{2}\rho(E)$ at the Golden Rule. The pole is at $z_\star=E_0+\mathcal{E}_{\mathrm{shift}}-\tfrac{i}{2}\Gamma$, and it lies on the second sheet, reached by continuing across the cut that the continuum opens, with the jump $\Sigma(E+i0^{+})-\Sigma(E-i0^{+})=-i\Gamma$; the first sheet carries no complex zero, only the real eigenvalues and the cut.
 
 The pole is a **complex number of the centre**. Hermiticity gives $G(\bar z)=G(z)^{\dagger}$ and its scalar reduction $G_{00}(\bar z)=\overline{G_{00}(z)}$, so a complex pole cannot sit on the first sheet; the decaying number at $E_0+\mathcal{E}_{\mathrm{shift}}-\tfrac{i}{2}\Gamma$ and its mirror at $E_0+\mathcal{E}_{\mathrm{shift}}+\tfrac{i}{2}\Gamma$ are the two second sheets, and the retarded boundary condition keeps the decaying one — the Krein-space pairing of *Spectral Theory on Krein Spaces*, split here across the sheets of the energy plane. The self-energy is a scalar function of the central variable, and the level shift, the width, the pole and the lifetime $\tau=\frac{1}{2\pi \Gamma}$ are all central, whatever non-central part the Hamiltonian carries. This is the theorem behind the fifth limit — the norm-preserving unit is central — read at the level of a displaced pole.
 

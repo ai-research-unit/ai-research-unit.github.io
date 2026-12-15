@@ -71,7 +71,7 @@ Each discard is a projection, and a projection loses information that the rung a
 The $n$-point correlator is
 
 $$
-G_n(x_1,\dots,x_n)=\langle 0|T\bigl(\xi(x_1)\cdots\xi(x_n)\bigr)|0\rangle ,
+G_n(x_1,\dots,x_n)=\langle T\bigl(\xi(x_1)\cdots\xi(x_n)\bigr)\rangle_{\mathrm{vac}} ,
 $$
 
 with $T$ the time ordering and $\xi$ standing for any of the category's fields. At $n=2$ it is the propagator; at
@@ -133,7 +133,7 @@ with the fermionic signs. For the abelian sector the sum has two kinds of line a
 counted by the number of photon lines, the number of fermion lines and the number of vertices.
 
 **The contraction.** The two-point contraction is the propagator,
-$\langle 0|T\,\xi(x)\xi(y)|0\rangle=D(x-y)$, and the theorem is the statement that every higher correlator is a sum
+$\langle T\,\xi(x)\xi(y)\rangle_{\mathrm{vac}}=D(x-y)$, and the theorem is the statement that every higher correlator is a sum
 of products of that one object. The number of pairings of $2n$ fields is $(2n-1)!!$: one for two fields, three for
 four, fifteen for six. The count is the free theory's, and the interacting theory corrects it by replacing bare
 propagators with dressed ones and by adding the vertices.

@@ -292,7 +292,7 @@ The two numerical values agree to about $2\times10^{-3}$, which is the accuracy 
 
 ### Negativity, and what it forbids
 
-**The Wigner element of a non-Gaussian pure state is negative somewhere, and the negativity is the precise sense in which the fluid picture is incomplete.** For the superposition $(\lvert0\rangle+\lvert1\rangle)/\sqrt2$ of the first two oscillator levels, with lengths in units of $1/\nu_m$, momenta in units of $m$ and energies in units of $f_{\mathrm{frq}}$:
+**The Wigner element of a non-Gaussian pure state is negative somewhere, and the negativity is the precise sense in which the fluid picture is incomplete.** For the superposition $(v_0+v_1)/\sqrt2$ of the first two oscillator levels, with lengths in units of $1/\nu_m$, momenta in units of $m$ and energies in units of $f_{\mathrm{frq}}$:
 
 | quantity | value |
 |---|---|

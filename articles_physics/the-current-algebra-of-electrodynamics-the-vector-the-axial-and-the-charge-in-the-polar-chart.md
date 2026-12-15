@@ -72,11 +72,11 @@ operator $\mathcal O$ and suppose it shifts the charge by $q_\mathcal O$, so tha
 Then for two charge eigenstates,
 
 $$
-\langle q'|[Q,\mathcal O]|q\rangle=(q'-q)\,\langle q'|\mathcal O|q\rangle
-=q_\mathcal O\,\langle q'|\mathcal O|q\rangle ,
+\langle v_{q'},[Q,\mathcal O]v_q\rangle=(q'-q)\,\langle v_{q'},\mathcal O v_q\rangle
+=q_\mathcal O\,\langle v_{q'},\mathcal O v_q\rangle ,
 $$
 
-so $\langle q'|\mathcal O|q\rangle$ vanishes unless $q'=q+q_\mathcal O$. A local operator built from fields carries a
+so $\langle v_{q'},\mathcal O v_q\rangle$ vanishes unless $q'=q+q_\mathcal O$. A local operator built from fields carries a
 fixed charge, and the Hilbert space decomposes into sectors that no local operator connects. The decomposition is the
 charge's conservation in its strongest form: not a conserved matrix element, but a block-diagonal Hamiltonian.
 
@@ -299,7 +299,7 @@ non-abelian coefficient to the loop articles.
 ## Checks
 
 1. The charges. $[Q,Q']=0$; the double integral collapses to a contact term and the contact term is a total divergence.
-2. The superselection. $\langle q'|\mathcal O|q\rangle\propto\delta_{q',q+q_\mathcal O}$: a local operator carries a fixed charge.
+2. The superselection. $\langle v_{q'},\mathcal O v_q\rangle\propto\delta_{q',q+q_\mathcal O}$: a local operator carries a fixed charge.
 3. The eigenvalues. $Q=2\pi e\sum_fQ_fN_f$; integer multiples of $e Q_f$.
 4. The charge density. Copper: $n=5.65\times10^{-75}$, $\rho_Q=1.93\times10^{-76}$.
 5. The commutator's support. $[j_0,j_k]=i\partial_k\delta^{3}+S_k\delta^{3}$; both terms at $\vec x=\vec y$.

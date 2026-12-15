@@ -30,7 +30,7 @@ $$
 \frac{8.99}{938.27}=0.96\% .
 $$
 
-One per cent. The remaining ninety-nine per cent has no home in the quark *masses*, and adding the strange quark to the valence sum does not help: $m_u+m_d+m_s=3.263\times10^{-21}$ is still $10.7\%$, and the proton carries no net valence strangeness at all. That is a statement about the valence content and not about the sea, and the decomposition below draws the distinction sharply: the strange sigma term contributes $4.3\%$ of the mass through the matrix element $\langle p|m_s\bar ss|p\rangle$, which is not the same thing as putting an $s$ into $uud$.
+One per cent. The remaining ninety-nine per cent has no home in the quark *masses*, and adding the strange quark to the valence sum does not help: $m_u+m_d+m_s=3.263\times10^{-21}$ is still $10.7\%$, and the proton carries no net valence strangeness at all. That is a statement about the valence content and not about the sea, and the decomposition below draws the distinction sharply: the strange sigma term contributes $4.3\%$ of the mass through the matrix element $\langle m_s\bar ss\rangle_p$, which is not the same thing as putting an $s$ into $uud$.
 
 The escape that does not work. The constituent quark model assigns each quark a mass of about $M_N/3=1.023\times10^{-20}$ and then obtains $M_N=3\times1.023\times10^{-20}$. The arithmetic is exact and it is empty: the constituent mass was defined by dividing the nucleon mass by three. The independent handle is the magnetic moment, which gives a constituent mass of about $1.098\times10^{-20}$ — and compared with the current mass of the up quark that is a factor
 
@@ -75,7 +75,7 @@ with $b_0=11-\tfrac23N_f$ from [the running article](asymptotic-freedom-and-the-
 The mass as a matrix element. In the standard relativistic normalisation,
 
 $$
-m_p=\frac{1}{2m_p}\langle p|\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}|p\rangle ,
+m_p=\frac{1}{2m_p}\sum_{\imath}\varepsilon_{\imath}\langle T_{\imath\imath}\rangle_p ,
 $$
 
 so the mass is not a parameter of the Lagrangian: it is the expectation value of the trace in the proton state. This is the sentence that resolves the counting problem. The proton's mass is a property of a *state*, not of a term in a Lagrangian, and that is why the Lagrangian's parameters do not add up to it.
@@ -157,7 +157,7 @@ $$
 m_N(m_\pi)-m_N(0)=\int_0^{m_\pi^2}\frac{\sigma_{\pi N}(m'{}^2)}{m'{}^2}\,dm'{}^2=\sigma_{\pi N}
 $$
 
-is an identity rather than an estimate. A movement of $2.016\times10^{-21}$ therefore says $\sigma_{\pi N}\approx2.016\times10^{-21}$, and not the $1.466\times10^{-21}$ of the mass table. The two numbers are extracted by different routes from overlapping data: $45$ from a direct evaluation of the matrix element $\langle p|\bar qq|p\rangle$ at the physical point, $60$ from the slope of the extrapolated $m_N(m_\pi)$, the same slope that produced the $2.878\times10^{-20}$. They differ by $4.949\times10^{-22}$, and the difference is a live discrepancy in the field rather than an arithmetic slip in this article.
+is an identity rather than an estimate. A movement of $2.016\times10^{-21}$ therefore says $\sigma_{\pi N}\approx2.016\times10^{-21}$, and not the $1.466\times10^{-21}$ of the mass table. The two numbers are extracted by different routes from overlapping data: $45$ from a direct evaluation of the matrix element $\langle\bar qq\rangle_p$ at the physical point, $60$ from the slope of the extrapolated $m_N(m_\pi)$, the same slope that produced the $2.878\times10^{-20}$. They differ by $4.949\times10^{-22}$, and the difference is a live discrepancy in the field rather than an arithmetic slip in this article.
 
 Why this is the right diagnostic. A bound state whose mass vanished in the chiral limit would be a Goldstone boson. A bound state whose mass did not move at all would be decoupled from the symmetry breaking. The nucleon is neither, and the size of its movement, $6\%$, is the slope value of $\sigma_{\pi N}$ read through Feynman–Hellmann — the larger of the two determinations, which is why the diagnostic is a measurement and not a tautology. The chiral limit is therefore not a formal device here: it is the axis along which the bound-state problem is calibrated.
 
@@ -279,7 +279,7 @@ Why the third grade is not expected. QCD at long distance is a strongly coupled 
 
 Why the second grade is the informative one. The decomposition says *where* the mass is: $91\%$ in the gluon field, $9\%$ in the quark mass terms, with the split measurable. That is more useful than a fit, because it tells you which knob moves the number and by how much. It is what allows a statement such as "varying the light quark masses by $10\%$ moves the proton by $0.5\%$" to be a prediction rather than an extrapolation.
 
-The one structural question the decomposition raises. The anomaly's matrix element $\langle p|G^2|p\rangle$ is a property of the proton state, and the proton state is a solution of the theory. So the decomposition is exact and not yet an explanation: it says the mass is the gluon energy, and it does not say why the gluon energy has the value it does. That gap is where the lattice does its work, and it is honest to call it a gap.
+The one structural question the decomposition raises. The anomaly's matrix element $\langle G^2\rangle_p$ is a property of the proton state, and the proton state is a solution of the theory. So the decomposition is exact and not yet an explanation: it says the mass is the gluon energy, and it does not say why the gluon energy has the value it does. That gap is where the lattice does its work, and it is honest to call it a gap.
 
 ## What the Framework Supplies
 
@@ -296,7 +296,7 @@ What it does not supply, stated as a declaration. No triplet, so no quarks in th
 | $2m_u+m_d=2.938\times10^{-22}$, $0.96\%$ of $m_p$ | Imported quark masses; arithmetic here |
 | The constituent mass and its factor $156$ | Imported model; the factor computed here |
 | $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}=\frac{\beta}{2g}G^2+\sum m_f\bar q_fq_f$ | Imported. The anomaly's framework reading is in the conformal-anomaly article |
-| $m_p=\langle p\vert\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}\vert p\rangle/(2m_p)$ | Imported |
+| $m_p=\sum_{\imath}\varepsilon_{\imath}\langle T_{\imath\imath}\rangle_p/(2m_p)$ | Imported |
 | $\sigma_{\pi N}\approx1.466\times10^{-21}$, $\sigma_s\approx1.301\times10^{-21}$ | Imported; the shares computed here |
 | $\Lambda=\mu e^{-2\pi/(b_0\alpha_s)}$ | Imported; the three values and the singularity table computed here |
 | $m_\pi^2f_\pi^2=-(m_u+m_d)\langle\bar qq\rangle$ | Imported; the numerical check in the pion article |

@@ -105,9 +105,9 @@ These are the four entries of *The Peirce Basis of a Peirce Decomposition of the
 **Creation and annihilation.** On the two-dimensional ideal $S_+=\mathbb{C}\{\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-}\}$ the pair is the raising and lowering operators of a single mode,
 
 $$
-\vec\Pi_{\mathrm{nil},-}\,|0\rangle=|1\rangle,\qquad
-\vec\Pi_{\mathrm{nil},+}\,|1\rangle=|0\rangle,\qquad
-\vec\Pi_{\mathrm{nil},+}\,|0\rangle=\vec\Pi_{\mathrm{nil},-}\,|1\rangle=0,
+\vec\Pi_{\mathrm{nil},-}\,v_0=v_1,\qquad
+\vec\Pi_{\mathrm{nil},+}\,v_1=v_0,\qquad
+\vec\Pi_{\mathrm{nil},+}\,v_0=\vec\Pi_{\mathrm{nil},-}\,v_1=0,
 $$
 
 with $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}$ the projector onto the filled state and $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}$ the projector onto the empty one. The cap at one particle is the nilpotence: no state is doubly filled, and no relabelling extends the ladder inside $\mathbb{B}$. The algebra of the module, with its verification, is §*The Consequences* of *The Particular Spatial Direction*; the physics of the occupied mode is *The Vacuum and the Nilpotent Ladder* and *Fock Space and Creation/Annihilation Operators in Biquaternionic Form*.

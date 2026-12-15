@@ -122,9 +122,9 @@ A single mode has an infinite-dimensional state space, and $\mathbb{B}\cong M_2(
 The part that is, is the two-level truncation. Restrict the mode to the span of its two lowest levels, and replace the ladder operators by their finite-dimensional images, written at the mode's own axis — the particular spatial direction $\vec u_{\mathrm r}$ on which the oscillator is prepared, with an ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the algebra privileges no direction, so this one is declared and not derived:
 
 $$
-\vec\Pi_{\mathrm{nil},+}=|0\rangle\langle1|=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\qquad
-\vec\Pi_{\mathrm{nil},-}=|1\rangle\langle0|=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2}),\qquad
-\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=|1\rangle_{*}\langle1|=\tfrac12(e_t-i\vec u_{\mathrm r}).
+\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\qquad
+\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2}),\qquad
+\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tfrac12(e_t-i\vec u_{\mathrm r}).
 $$
 
 Take the axis $\vec u_{\mathrm r}=\vec e_z$, the third vector of the coordinate frame; nothing above depends on the choice, since a rotation of $\vec u_{\mathrm r}$ is an automorphism. The worked example $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$, $\vec u_{\mathrm r}=\vec e_z$ gives $\tfrac12(i\vec e_x\mp\vec e_y)$ and $\tfrac12(e_t-i\vec e_z)$, the form in which the parents print them.

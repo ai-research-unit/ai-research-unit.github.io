@@ -80,7 +80,7 @@
 
 ## The Selection Rule
 
-**Proposition.** A coefficient $\langle\tfrac32,m_1;\tfrac32,m_2\vert J,M\rangle$ vanishes unless $m_1+m_2=M$.
+**Proposition.** A Clebsch–Gordan coefficient $C^{\tfrac32,\tfrac32;J}_{m_1,m_2;M}$ vanishes unless $m_1+m_2=M$.
 
 *Proof.* A state of weight $M$ is a sum of products of weight $M$ and of no others.
 

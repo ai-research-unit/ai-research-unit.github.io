@@ -289,7 +289,7 @@ so the density is a constant times the framework's second invariant $I_2$ of the
 
 **Where the $1/16\pi^2$ comes from.** The coefficient is a four-dimensional Gaussian, and it can be read off before any element is touched. In the coincidence limit the free heat kernel is
 $$
-\big\langle r_x\big|\exp(-\partial^2/M^2)\big|r_x\big\rangle
+\big\langle v_{r_x},\exp(-\partial^2/M^2)v_{r_x}\big\rangle
 = \int\frac{d^4p_E}{h^{4}}\,\exp(-p_E^2/(\frac{1}{4\pi^{2}}M^2))
 = \frac{M^4}{16\pi^2},
 $$

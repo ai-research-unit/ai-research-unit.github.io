@@ -316,7 +316,7 @@ The physical reading is that a value carries no multiplicative charge. A one-dim
 
 The boundary. $\varsigma_{\mathrm{prc}}$ is complex-linear and it is a legitimate linear functional; only multiplicativity fails. A computation may use it freely as a linear map, and must not use it as a homomorphism. The trace of the matrix image is the same kind of object, and it fails in the same way.
 
-### I.3.i — The Redundancy of a Idempotent Basis Is the Phase of the State Vector
+### I.3.i — The Redundancy of an Idempotent Basis Is the Phase of the Module Vector
 
 Read: completing the cut to a basis needs one point in each mixed line, and the choice is free up to a complex parameter.
 
@@ -326,7 +326,7 @@ $$
 
 Two real parameters, of which one is a phase and one is a scale. The modulus of $t$ rescales the two nilpotent directions reciprocally; the argument rotates them. The product normalisation $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$ fixes the product of the two scalings and leaves their ratio free.
 
-The physical reading is the ray freedom. A state vector is defined up to a complex multiple, and here the multiple has a home: it is the freedom of the basis used to present the cut. The phase is unobservable because the basis is a choice, and the scale is unobservable because the normalisation is a convention.
+The physical reading is the ray freedom. A module vector is defined up to a complex multiple, and here the multiple has a home: it is the freedom of the basis used to present the cut. The phase is unobservable because the basis is a choice, and the scale is unobservable because the normalisation is a convention.
 
 The bases form a torsor, so no basis is distinguished. The set of bases of one family is a principal homogeneous space for $\mathbb{C}^{\times}$: the action is free and transitive, so there is no canonical point.
 
@@ -402,7 +402,7 @@ Two readings are labelled and not proved. The identification of the Hermitian id
 - The corners are four complex lines obeying $\mathbb{B}_{st}\mathbb{B}_{uv}\subseteq\delta_{tu}\mathbb{B}_{sv}$, and they are graded by parity.
 - The diagonal functional $\varsigma_{\mathrm{prc}}(\tilde Q)=Q_t-iQ_z$ is linear and not multiplicative, and its failure is the simplicity of the algebra.
 - The whole idempotent basis lies on the isotropic cone.
-- A idempotent basis is fixed up to a one-parameter complex representative, and the fixing condition is the ray freedom of the state vector.
+- A idempotent basis is fixed up to a one-parameter complex representative, and the fixing condition is the ray freedom of the module vector.
 - Every element factorises as $\tilde U(re_t+s\tilde Z)\tilde V^{*}$ with $r,s$ its singular values, independent of the root.
 - The two-outcome observables are the Hermitian roots; the pure states are the Hermitian idempotents; the mixed states are neither.
 

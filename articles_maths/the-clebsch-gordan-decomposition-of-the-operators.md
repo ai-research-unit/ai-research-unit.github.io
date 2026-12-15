@@ -42,10 +42,10 @@ $$
 $$
 so that $E$ raises the weight by one, $F$ lowers it by one — the factor two of the last bracket is the normalisation that matches the matrix elements displayed next — and the weight string of $V_j$ is generated from the highest weight vector by repeated application of $F$. In the standard normalisation the states obey
 $$
-E\,\lvert j,m\rangle=\sqrt{(j-m)(j+m+1)}\,\lvert j,m+1\rangle,\qquad
-F\,\lvert j,m\rangle=\sqrt{(j+m)(j-m+1)}\,\lvert j,m-1\rangle ,
+E\,e_{j,m}=\sqrt{(j-m)(j+m+1)}\,e_{j,m+1},\qquad
+F\,e_{j,m}=\sqrt{(j+m)(j-m+1)}\,e_{j,m-1} ,
 $$
-with $H\lvert j,m\rangle=m\lvert j,m\rangle$. A finite weight string must end: at the top $E$ annihilates the highest weight vector, and at the bottom $F$ annihilates the lowest, and the two conditions force $j$ to be a half-integer and the string to have $2j+1$ members. The copy of the previous section is a rescaling of this normalisation, and the labels, the dimension and the Casimir are unchanged by the rescaling; the recurrences below are written in the standard one.
+with $He_{j,m}=me_{j,m}$. A finite weight string must end: at the top $E$ annihilates the highest weight vector, and at the bottom $F$ annihilates the lowest, and the two conditions force $j$ to be a half-integer and the string to have $2j+1$ members. The copy of the previous section is a rescaling of this normalisation, and the labels, the dimension and the Casimir are unchanged by the rescaling; the recurrences below are written in the standard one.
 
 **The module.** $V_{3/2}$ is the four-dimensional carrier on which the copy acts in this row, so that $2\cdot\tfrac32+1=4$. $S$ is the two-dimensional spinor space, and $\operatorname{Sym}^{3}S$ is its third symmetric power, of dimension four.
 
@@ -53,13 +53,13 @@ with $H\lvert j,m\rangle=m\lvert j,m\rangle$. A finite weight string must end: a
 
 **The two squares of a module.** Let $V$ be a complex vector space of dimension $n$. The **symmetric square** $\operatorname{Sym}^{2}V$ is the quotient of $V\otimes V$ by the subspace spanned by the differences $v\otimes w-w\otimes v$; it has dimension $n(n+1)/2$. The **alternating square** $\Lambda^{2}V$, also written $\bigwedge^{2}V$ and read *lambda squared*, is the quotient of $V\otimes V$ by the subspace spanned by the sums $v\otimes w+w\otimes v$; it has dimension $n(n-1)/2$. At $n=4$ the two dimensions are $10=4\cdot5/2$ and $6=4\cdot3/2$, and they sum to the sixteen of the tensor square.
 
-**The kets.** $\lvert j,m\rangle$ is a name for the weight vector of weight $m$ in the carrier $V_j$, so that $m$ runs over $j,j-1,\dots,-j$ and the $2j+1$ kets are a basis of $V_j$. The two factors of the tensor square are distinguished by their order, and the sixteen products are written $\lvert j_1,m_1\rangle\otimes\lvert j_2,m_2\rangle$; a vector of the coupled basis is written $\lvert J,M\rangle$. The ket is a name and not a new object: every ket is a vector of the space, and the symbol $\langle j_1,m_1;j_2,m_2\vert J,M\rangle$ is the coefficient of the product in the state, a number.
+**The module vectors.** $e_{j,m}$ is the weight vector of weight $m$ in the carrier $V_j$, so that $m$ runs over $j,j-1,\dots,-j$ and the $2j+1$ vectors $e_{j,m}$ are a basis of $V_j$. The two factors of the tensor square are distinguished by their order, and the sixteen products are written $e_{j_1,m_1}\otimes e_{j_2,m_2}$; a vector of the coupled basis is written $e_{J,M}$. The label is a name and not a new object: every $e_{j,m}$ is a vector of the space, and the symbol $C^{J,M}_{j_1,m_1;j_2,m_2}$ is the coefficient of the product in the expansion of $e_{J,M}$, a number.
 
-**The coefficients.** The **Clebsch–Gordan coefficients** are the numbers $\langle j_1,m_1;j_2,m_2\vert J,M\rangle$ of the change of basis between the products and the coupled states. The **Condon–Shortley phase** is the convention that fixes each highest weight vector $\lvert J,J\rangle$ by the requirement that its coefficient on the product $\lvert j_1,j_1\rangle\otimes\lvert j_2,J-j_1\rangle$ be positive; with that convention the coefficients are real.
+**The coefficients.** The **Clebsch–Gordan coefficients** are the numbers $C^{J,M}_{j_1,m_1;j_2,m_2}$ of the change of basis between the products and the coupled states. The **Condon–Shortley phase** is the convention that fixes each highest weight vector $e_{J,J}$ by the requirement that its coefficient on the product $e_{j_1,j_1}\otimes e_{j_2,J-j_1}$ be positive; with that convention the coefficients are real.
 
 **The $3$-$j$ symbol.** $\begin{pmatrix}j_1&j_2&J\\ m_1&m_2&-M\end{pmatrix}$ is the Wigner $3$-$j$ symbol, defined from the coefficients by
 $$
-\langle j_1,m_1;j_2,m_2\vert J,M\rangle=(-1)^{j_1-j_2+M}\sqrt{2J+1}\,\begin{pmatrix}j_1&j_2&J\\ m_1&m_2&-M\end{pmatrix}.
+C^{J,M}_{j_1,m_1;j_2,m_2}=(-1)^{j_1-j_2+M}\sqrt{2J+1}\,\begin{pmatrix}j_1&j_2&J\\ m_1&m_2&-M\end{pmatrix}.
 $$
 It vanishes unless $m_1+m_2=M$ and unless the three labels satisfy the triangle condition $\lvert j_1-j_2\rvert\le J\le j_1+j_2$.
 
@@ -137,27 +137,27 @@ where $V_k$ is the simple module of label $k$, and the four summands have comple
 
 **Definition (the uncoupled basis).** The **uncoupled** basis of the tensor square is the sixteen products
 $$
-\lvert j_1,m_1\rangle\otimes\lvert j_2,m_2\rangle,\qquad m_1=j_1,j_1-1,\dots,-j_1,\quad m_2=j_2,j_2-1,\dots,-j_2 .
+e_{j_1,m_1}\otimes e_{j_2,m_2},\qquad m_1=j_1,j_1-1,\dots,-j_1,\quad m_2=j_2,j_2-1,\dots,-j_2 .
 $$
 Each product is a weight vector of the copy, of weight $m_1+m_2$.
 
 **Definition (the coupled basis).** The **coupled** basis is the sixteen states
 $$
-\lvert J,M\rangle,\qquad J=0,1,2,3,\quad M=J,J-1,\dots,-J ,
+e_{J,M},\qquad J=0,1,2,3,\quad M=J,J-1,\dots,-J ,
 $$
-where $\lvert J,M\rangle$ is a weight vector of weight $M$ lying in the carrier $V_J$.
+where $e_{J,M}$ is a weight vector of weight $M$ lying in the carrier $V_J$.
 
-**Theorem.** Both families are orthonormal bases of the tensor square, with respect to the same form, and the weight of a state is additive: a product of weights $m_1$ and $m_2$ has weight $m_1+m_2$, and a coupled state $\lvert J,M\rangle$ has weight $M$.
+**Theorem.** Both families are orthonormal bases of the tensor square, with respect to the same form, and the weight of a state is additive: a product of weights $m_1$ and $m_2$ has weight $m_1+m_2$, and a coupled state $e_{J,M}$ has weight $M$.
 
 *Proof.* The products of two bases are a basis of the tensor product, and the weight of a tensor product is the sum of the weights. The coupled states are, by construction, one basis of each carrier taken together, and the carriers span the space by the decomposition; orthonormality holds because each carrier carries an orthonormal basis and the carriers are mutually orthogonal for the invariant form.
 
-**Proposition (the selection rule).** A coefficient $\langle j_1,m_1;j_2,m_2\vert J,M\rangle$ vanishes unless $m_1+m_2=M$.
+**Proposition (the selection rule).** A coefficient $C^{J,M}_{j_1,m_1;j_2,m_2}$ vanishes unless $m_1+m_2=M$.
 
 *Proof.* A state of weight $M$ is a sum of products of weight $M$ only, and the products of weight different from $M$ are independent of it.
 
 **Theorem (the change of basis).** Every coupled state expands in the products as
 $$
-\lvert J,M\rangle=\sum_{m_1+m_2=M}\langle j_1,m_1;j_2,m_2\vert J,M\rangle\;\lvert j_1,m_1\rangle\otimes\lvert j_2,m_2\rangle ,
+e_{J,M}=\sum_{m_1+m_2=M}C^{J,M}_{j_1,m_1;j_2,m_2}\;e_{j_1,m_1}\otimes e_{j_2,m_2} ,
 $$
 the sum running over the pairs of weights that add to $M$, and the numbers of the expansion are the Clebsch–Gordan coefficients.
 
@@ -165,30 +165,30 @@ the sum running over the pairs of weights that add to $M$, and the numbers of th
 
 **Proposition (the count at each weight).** The space of weight $M$ has dimension $4-\lvert M\rvert$, and the number of coupled states of weight $M$ is the same, because a carrier of label $J$ contributes a state of weight $M$ exactly when $J\ge\lvert M\rvert$.
 
-*Proof.* The products of weight $M$ are the pairs with $m_1+m_2=M$, and there are $4-\lvert M\rvert$ of them. The labels $J=0,1,2,3$ that satisfy $J\ge\lvert M\rvert$ are also $4-\lvert M\rvert$ in number, and each contributes exactly one state $\lvert J,M\rangle$. The two counts agree at every weight, which is the dimension check of the change of basis.
+*Proof.* The products of weight $M$ are the pairs with $m_1+m_2=M$, and there are $4-\lvert M\rvert$ of them. The labels $J=0,1,2,3$ that satisfy $J\ge\lvert M\rvert$ are also $4-\lvert M\rvert$ in number, and each contributes exactly one state $e_{J,M}$. The two counts agree at every weight, which is the dimension check of the change of basis.
 
 **The four states of highest weight.** With the phase convention of the notation, the four highest weight vectors read
 $$
-\lvert 3,3\rangle=\lvert\tfrac32,\tfrac32\rangle\otimes\lvert\tfrac32,\tfrac32\rangle,
+e_{3,3}=e_{\tfrac32,\tfrac32}\otimes e_{\tfrac32,\tfrac32},
 $$
 $$
-\lvert 2,2\rangle=\tfrac{1}{\sqrt2}\Bigl(\lvert\tfrac32,\tfrac32\rangle\otimes\lvert\tfrac32,\tfrac12\rangle-\lvert\tfrac32,\tfrac12\rangle\otimes\lvert\tfrac32,\tfrac32\rangle\Bigr),
+e_{2,2}=\tfrac{1}{\sqrt2}\Bigl(e_{\tfrac32,\tfrac32}\otimes e_{\tfrac32,\tfrac12}-e_{\tfrac32,\tfrac12}\otimes e_{\tfrac32,\tfrac32}\Bigr),
 $$
 $$
-\lvert 1,1\rangle=\sqrt{\tfrac{3}{10}}\Bigl(\lvert\tfrac32,\tfrac32\rangle\otimes\lvert\tfrac32,-\tfrac12\rangle+\lvert\tfrac32,-\tfrac12\rangle\otimes\lvert\tfrac32,\tfrac32\rangle\Bigr)-\sqrt{\tfrac{2}{5}}\,\lvert\tfrac32,\tfrac12\rangle\otimes\lvert\tfrac32,\tfrac12\rangle,
+e_{1,1}=\sqrt{\tfrac{3}{10}}\Bigl(e_{\tfrac32,\tfrac32}\otimes e_{\tfrac32,-\tfrac12}+e_{\tfrac32,-\tfrac12}\otimes e_{\tfrac32,\tfrac32}\Bigr)-\sqrt{\tfrac{2}{5}}\,e_{\tfrac32,\tfrac12}\otimes e_{\tfrac32,\tfrac12},
 $$
 $$
-\lvert 0,0\rangle=\tfrac12\Bigl(\lvert\tfrac32,\tfrac32\rangle\otimes\lvert\tfrac32,-\tfrac32\rangle-\lvert\tfrac32,\tfrac12\rangle\otimes\lvert\tfrac32,-\tfrac12\rangle+\lvert\tfrac32,-\tfrac12\rangle\otimes\lvert\tfrac32,\tfrac12\rangle-\lvert\tfrac32,-\tfrac32\rangle\otimes\lvert\tfrac32,\tfrac32\rangle\Bigr).
+e_{0,0}=\tfrac12\Bigl(e_{\tfrac32,\tfrac32}\otimes e_{\tfrac32,-\tfrac32}-e_{\tfrac32,\tfrac12}\otimes e_{\tfrac32,-\tfrac12}+e_{\tfrac32,-\tfrac12}\otimes e_{\tfrac32,\tfrac12}-e_{\tfrac32,-\tfrac32}\otimes e_{\tfrac32,\tfrac32}\Bigr).
 $$
 The first is the product of the two highest weight vectors of the module; the second alternates two products; the third is symmetric in the two factors and the fourth alternates all four. The coefficients are $\pm1$, $\pm\tfrac{1}{\sqrt2}$, $\sqrt{\tfrac{3}{10}},\sqrt{\tfrac{2}{5}}$ and $\pm\tfrac12$, and every one of them is real.
 
 **Proposition (a state of the top carrier).** The state of weight $1$ in the top carrier reads
 $$
-\lvert 3,1\rangle=\tfrac{1}{\sqrt5}\Bigl(\lvert\tfrac32,\tfrac32\rangle\otimes\lvert\tfrac32,-\tfrac12\rangle+\sqrt3\,\lvert\tfrac32,\tfrac12\rangle\otimes\lvert\tfrac32,\tfrac12\rangle+\lvert\tfrac32,-\tfrac12\rangle\otimes\lvert\tfrac32,\tfrac32\rangle\Bigr),
+e_{3,1}=\tfrac{1}{\sqrt5}\Bigl(e_{\tfrac32,\tfrac32}\otimes e_{\tfrac32,-\tfrac12}+\sqrt3\,e_{\tfrac32,\tfrac12}\otimes e_{\tfrac32,\tfrac12}+e_{\tfrac32,-\tfrac12}\otimes e_{\tfrac32,\tfrac32}\Bigr),
 $$
 so that the top carrier is spread over the three products of weight $1$ with the coefficients $\tfrac{1}{\sqrt5},\sqrt{\tfrac35},\tfrac{1}{\sqrt5}$.
 
-**Corollary (the two routes agree).** The sum $\sum_{M}\lvert J,M\rangle\langle J,M\rvert$ over the $2J+1$ states of a carrier is the projector onto that carrier, and it equals the Lagrange polynomial of the Casimir at $k(k+1)$ with $k=J$.
+**Corollary (the two routes agree).** The sum $\sum_{M}e_{J,M}\otimes e_{J,M}^{*}$ over the $2J+1$ states of a carrier is the projector onto that carrier, and it equals the Lagrange polynomial of the Casimir at $k(k+1)$ with $k=J$.
 
 *Proof.* The $2J+1$ states are an orthonormal basis of $V_J$, so the sum of their rank-one projectors is the projector onto $V_J$. The Lagrange polynomial is the projector onto the eigenspace of the Casimir with eigenvalue $J(J+1)$, and that eigenspace is $V_J$; two projectors with the same image are equal.
 
@@ -198,14 +198,14 @@ so that the top carrier is spread over the three products of weight $1$ with the
 
 **Theorem (orthogonality of the rows).** The coefficients of a fixed pair of labels are orthonormal,
 $$
-\sum_{m_1,m_2}\langle j_1,m_1;j_2,m_2\vert J,M\rangle\;\langle j_1,m_1;j_2,m_2\vert J',M'\rangle=\delta_{JJ'}\delta_{MM'} .
+\sum_{m_1,m_2}C^{J,M}_{j_1,m_1;j_2,m_2}\;C^{J',M'}_{j_1,m_1;j_2,m_2}=\delta_{JJ'}\delta_{MM'} .
 $$
 
 *Proof.* Both bases are orthonormal for the same form, so the matrix of the change of basis is orthogonal; its rows are the expansions of the coupled states in the products, and orthonormality of those states is the displayed relation.
 
 **Theorem (orthogonality of the columns).** The coefficients of a fixed pair of weights are orthonormal the other way,
 $$
-\sum_{J,M}\langle j_1,m_1;j_2,m_2\vert J,M\rangle\;\langle j_1,m_1';j_2,m_2'\vert J,M\rangle=\delta_{m_1m_1'}\delta_{m_2m_2'} .
+\sum_{J,M}C^{J,M}_{j_1,m_1;j_2,m_2}\;C^{J,M}_{j_1,m_1';j_2,m_2'}=\delta_{m_1m_1'}\delta_{m_2m_2'} .
 $$
 
 *Proof.* The same matrix is orthogonal, so its columns are orthonormal; the columns are indexed by the pairs of weights.
@@ -220,7 +220,7 @@ $$
 
 **Proposition (symmetry in the two factors).** The two factors may be exchanged at the cost of a sign,
 $$
-\langle j_1,m_1;j_2,m_2\vert J,M\rangle=(-1)^{j_1+j_2-J}\langle j_2,m_2;j_1,m_1\vert J,M\rangle .
+C^{J,M}_{j_1,m_1;j_2,m_2}=(-1)^{j_1+j_2-J}C^{J,M}_{j_2,m_2;j_1,m_1} .
 $$
 For the square, $j_1=j_2=\tfrac32$, the sign is $(-1)^{J+1}$, so the coefficients of $V_3$ and $V_1$ are symmetric in the two factors and those of $V_2$ and $V_0$ alternate.
 
@@ -244,15 +244,15 @@ so the symbol is normalised at each $J$ and $M$.
 
 **Theorem (the recurrence).** The coefficients of a fixed label obey the two recursions obtained by applying the ladder to the state and to the two products:
 $$
-\sqrt{(J-M)(J+M+1)}\,\langle j_1,m_1;j_2,m_2\vert J,M+1\rangle
-=\sqrt{(j_1-m_1+1)(j_1+m_1)}\,\langle j_1,m_1-1;j_2,m_2\vert J,M\rangle
-+\sqrt{(j_2-m_2+1)(j_2+m_2)}\,\langle j_1,m_1;j_2,m_2-1\vert J,M\rangle ,
+\sqrt{(J-M)(J+M+1)}\,C^{J,M+1}_{j_1,m_1;j_2,m_2}
+=\sqrt{(j_1-m_1+1)(j_1+m_1)}\,C^{J,M}_{j_1,m_1-1;j_2,m_2}
++\sqrt{(j_2-m_2+1)(j_2+m_2)}\,C^{J,M}_{j_1,m_1;j_2,m_2-1} ,
 $$
-and the same with $E$ replaced by $F$, which lowers $\lvert J,M\rangle$ to $\lvert J,M-1\rangle$ and each product to the product of the lowered factors.
+and the same with $E$ replaced by $F$, which lowers $e_{J,M}$ to $e_{J,M-1}$ and each product to the product of the lowered factors.
 
-*Proof.* Apply the raising operator $E=E^{(1)}+E^{(2)}$ to the expansion of $\lvert J,M\rangle$. On the left the ladder gives the factor $\sqrt{(J-M)(J+M+1)}$ and the state $\lvert J,M+1\rangle$. On the right the same operator acts on each factor of each product, and the two terms are the two displays of the statement.
+*Proof.* Apply the raising operator $E=E^{(1)}+E^{(2)}$ to the expansion of $e_{J,M}$. On the left the ladder gives the factor $\sqrt{(J-M)(J+M+1)}$ and the state $e_{J,M+1}$. On the right the same operator acts on each factor of each product, and the two terms are the two displays of the statement.
 
-**Corollary (the highest weight vector is determined).** The state $\lvert J,J\rangle$ is annihilated by $E$, and the coefficient of the product $\lvert j_1,j_1\rangle\otimes\lvert j_2,J-j_1\rangle$ is the first nonzero one; all the others follow from it by the recurrence and by normalisation.
+**Corollary (the highest weight vector is determined).** The state $e_{J,J}$ is annihilated by $E$, and the coefficient of the product $e_{j_1,j_1}\otimes e_{j_2,J-j_1}$ is the first nonzero one; all the others follow from it by the recurrence and by normalisation.
 
 *Proof.* The state of highest weight is annihilated by the raising operator, so the left side vanishes and the right side is the recursion that determines the coefficients of weight $J$ from those of weight $J$ with a shifted index; iterating from the top produces every coefficient of the string, and normalisation fixes the overall sign and scale.
 

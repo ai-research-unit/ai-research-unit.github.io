@@ -221,7 +221,7 @@ since $\tilde{Ϛ}_{\Psi,k}^2 = \tilde{Ϛ}_{\Psi,k}$ and $2\,\mathrm{Sc}(\tilde{�
 
 ### Unambiguous discrimination
 
-Let two non-orthogonal pure states have overlap $c = |\langle\tilde{Ξ}_{0}|\tilde{Ξ}_{1}\rangle|\in(0,1)$. A **projective** measurement of a qubit has two outcomes, each of which responds to both states, so neither outcome can certify which state was prepared. A POVM with three effects can:
+Let two non-orthogonal pure states have overlap $c = |\tilde{Ξ}_{0}^{\dagger}\tilde{Ξ}_{1}|\in(0,1)$. A **projective** measurement of a qubit has two outcomes, each of which responds to both states, so neither outcome can certify which state was prepared. A POVM with three effects can:
 
 $$
 \tilde{\mathcal E}_{\Psi,0} = \frac{1}{1+c}\,\tilde\Pi_{\mathrm{id}}\bigl(\tilde{Ξ}_{1}^{\perp}\bigr), \qquad
@@ -229,7 +229,7 @@ $$
 \tilde{\mathcal E}_{\Psi,?} = e_t-\tilde{\mathcal E}_{\Psi,0}-\tilde{\mathcal E}_{\Psi,1} ,
 $$
 
-where $\tilde\Pi_{\mathrm{id}}(\tilde{Ξ}^{\perp})$ is the idempotent orthogonal to $|\tilde{Ξ}\rangle$. The effect $\tilde{\mathcal E}_{\Psi,0}$ annihilates $|\tilde{Ξ}_{1}\rangle$, so the outcome $0$ certifies $|\tilde{Ξ}_{0}\rangle$; symmetrically for outcome $1$; and outcome $?$ is inconclusive. The resolution holds because the largest eigenvalue of $\tilde{\mathcal E}_{\Psi,0}+\tilde{\mathcal E}_{\Psi,1}$ is $1$ at this normalization, and the success probability for equal priors is
+where $\tilde\Pi_{\mathrm{id}}(\tilde{Ξ}^{\perp})$ is the idempotent orthogonal to the module vector $v_{\tilde{Ξ}}$. The effect $\tilde{\mathcal E}_{\Psi,0}$ annihilates the module vector $v_{\tilde{Ξ}_{1}}$, so the outcome $0$ certifies the pure state $\tilde\Pi_{\tilde{Ξ}_{0}}$; symmetrically for outcome $1$; and outcome $?$ is inconclusive. The resolution holds because the largest eigenvalue of $\tilde{\mathcal E}_{\Psi,0}+\tilde{\mathcal E}_{\Psi,1}$ is $1$ at this normalization, and the success probability for equal priors is
 
 $$
 P_{\mathrm{succ}} = \mathrm{Sc}(\tilde{Ϛ}_{\Psi,0}\tilde{\mathcal E}_{\Psi,0}^{*}) + \mathrm{Sc}(\tilde{Ϛ}_{\Psi,1}\tilde{\mathcal E}_{\Psi,1}^{*})

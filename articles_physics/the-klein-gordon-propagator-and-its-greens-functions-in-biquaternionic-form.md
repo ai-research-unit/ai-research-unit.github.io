@@ -348,14 +348,14 @@ Its frequency integral was given above; its position-space content is the time-o
 
 $$
 G_F(\tilde R_\Phi)
-=\mathrm{H}_{\mathrm{hvs}}(r'_t)\,\langle0|\tilde{Ξ}(\tilde R_\Phi)\tilde{Ξ}^{*}(0)|0\rangle
-+\mathrm{H}_{\mathrm{hvs}}(-r'_t)\,\langle0|\tilde{Ξ}^{*}(0)\tilde{Ξ}(\tilde R_\Phi)|0\rangle,
+=\mathrm{H}_{\mathrm{hvs}}(r'_t)\,\langle \tilde{Ξ}(\tilde R_\Phi)\tilde{Ξ}^{*}(0)\rangle_{\mathrm{vac}}
++\mathrm{H}_{\mathrm{hvs}}(-r'_t)\,\langle \tilde{Ξ}^{*}(0)\tilde{Ξ}(\tilde R_\Phi)\rangle_{\mathrm{vac}},
 $$
 
 which is the standard interpretation of the asymmetric prescription: the two boundary values are the positive- and negative-frequency Wightman functions, and the $r'_t$-ordering puts them in the order that makes the amplitude a causal Green's function. The two-point function of the biquaternion field is therefore
 
 $$
-\boxed{\;\langle0|\,T\,\tilde{Ξ}(\tilde R_\Phi)\,\tilde{Ξ}^{*}(\tilde{R}_{\Phi,2})\,|0\rangle
+\boxed{\;\langle T\,\tilde{Ξ}(\tilde R_\Phi)\,\tilde{Ξ}^{*}(\tilde{R}_{\Phi,2})\rangle_{\mathrm{vac}}
 =G_F(\tilde R_\Phi-\tilde{R}_{\Phi,2})\,e_t\;},
 $$
 
@@ -432,7 +432,7 @@ $$
 
 The delta term is the massless retarded kernel, whose invariant form converts to $\frac{1}{4\pi r}\delta(r'_t-r)$ by the light-cone Jacobian $\delta(r_x^2)=\frac{1}{2r}\delta(r'_t-r)$; the Bessel term is the massive volume contribution, verified to satisfy the homogeneous Klein–Gordon equation inside the cone and to vanish as $\nu_m\to0$. The advanced kernel is the time reverse, and the defining equation does not select between them: the retarded kernel is fixed by the no-incoming-radiation boundary condition, which is physical.
 
-The Pauli–Jordan function $G_C=G_R-G_A$ is supported on the closed cone and vanishes for spacelike separations, which is microcausality; the commutator is $[\tilde{Ξ},\tilde{Ξ}^{*}]=G_C e_t$ in the normalization used here, and it is nonzero inside the cone. The Feynman propagator is the opposite-pole displacement, equal to the time-ordered two-point function $\langle0|T\tilde{Ξ}(r_x)\tilde{Ξ}^{*}(r_y)|0\rangle=G_F(r_x-r_y)e_t$; its spacelike tail is the Euclidean Yukawa kernel $\frac{\nu_m}{4\pi^2\sqrt{\rho_E^2}}\mathrm{Ki}_{1}(\nu_m\sqrt{\rho_E^2})$, of range the Compton wavelength, and its inverse in momentum space is the quadratic form of the action used in the companion path-integral article.
+The Pauli–Jordan function $G_C=G_R-G_A$ is supported on the closed cone and vanishes for spacelike separations, which is microcausality; the commutator is $[\tilde{Ξ},\tilde{Ξ}^{*}]=G_C e_t$ in the normalization used here, and it is nonzero inside the cone. The Feynman propagator is the opposite-pole displacement, equal to the time-ordered two-point function $\langle T\tilde{Ξ}(r_x)\tilde{Ξ}^{*}(r_y)\rangle_{\mathrm{vac}}=G_F(r_x-r_y)e_t$; its spacelike tail is the Euclidean Yukawa kernel $\frac{\nu_m}{4\pi^2\sqrt{\rho_E^2}}\mathrm{Ki}_{1}(\nu_m\sqrt{\rho_E^2})$, of range the Compton wavelength, and its inverse in momentum space is the quadratic form of the action used in the companion path-integral article.
 
 The algebra's contribution is the identification of the singular loci with the biquaternion norm: the light cone is the zero-divisor cone $\langle\tilde R_\Phi\rangle_{\natural}=0$ of the material sector and the mass shell is the level set $\langle\tilde P_{\Phi}\rangle_{\natural}=-4\pi^{2}\nu_m^{2}$. The kernel is central, the module is a spectator, and the causal boundary condition is a physical input. The retarded, advanced, commutator and Feynman kernels are the standard scalar kernels, written in the framework's notation and interpreted through its biquaternion norm.
 

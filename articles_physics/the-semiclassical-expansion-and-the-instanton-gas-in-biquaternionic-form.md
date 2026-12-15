@@ -86,12 +86,12 @@ $$
 A local action cannot mix sectors, since $Ϙ$ is topological, but the vacuum need not be a definite-$Ϙ$ state. The theta vacuum is the superposition
 
 $$
-\boxed{\;|\theta_{\mathrm{vac}}\rangle \;=\; \sum_{Ϙ\in\mathbb Z} \exp(+iϘ\theta_{\mathrm{vac}})\,|Ϙ\rangle ,
+\boxed{\;v_{\theta_{\mathrm{vac}}} \;=\; \sum_{Ϙ\in\mathbb Z} \exp(+iϘ\theta_{\mathrm{vac}})\,v_Ϙ ,
 \qquad
 Z(\theta_{\mathrm{vac}}) \;=\; \sum_{Ϙ\in\mathbb Z} \exp(iϘ\theta_{\mathrm{vac}})\,Z_Ϙ\;},
 $$
 
-the sign in the ket being the one for which the topological charge operator acts as $Ϙ_{\mathrm{fop}}|\theta_{\mathrm{vac}}\rangle=-i\partial/\partial\theta_{\mathrm{vac}}|\theta_{\mathrm{vac}}\rangle$; and the sum is the Fourier transform of the charge distribution. The construction is exactly the one that makes the partition function depend on the topological angle and preserves the cluster decomposition: a definite-$Ϙ$ superposition is not clustered, while the $|\theta_{\mathrm{vac}}\rangle$ superposition is the unique one that is, up to the standard subtleties.
+the sign in the module vector being the one for which the topological charge operator acts as $Ϙ_{\mathrm{fop}}v_{\theta_{\mathrm{vac}}}=-i\partial v_{\theta_{\mathrm{vac}}}/\partial\theta_{\mathrm{vac}}$; and the sum is the Fourier transform of the charge distribution. The construction is exactly the one that makes the partition function depend on the topological angle and preserves the cluster decomposition: a definite-$Ϙ$ superposition is not clustered, while the $v_{\theta_{\mathrm{vac}}}$ superposition is the unique one that is, up to the standard subtleties.
 
 Here $\theta_{\mathrm{vac}}$ is the vacuum angle: it multiplies the integer topological charge, so it is real.
 
@@ -240,7 +240,7 @@ $$
 Z_{\mathrm{cl},1}\propto VT\int_0^\infty\frac{d\rho}{\rho^5}\,\exp(-8\pi^2/g^2),
 $$
 
-with the one-loop determinant supplying the powers of the running coupling and realising dimensional transmutation. The sum over topological sectors produces the theta vacuum $\lvert\theta_{\mathrm{vac}}\rangle=\sum_Ϙ \exp(+iϘ\theta_{\mathrm{vac}})\lvert Ϙ\rangle$ and the partition function $Z(\theta_{\mathrm{vac}})=\sum_Ϙ \exp(iϘ\theta_{\mathrm{vac}})Z_Ϙ$, which is periodic, $Z(\theta_{\mathrm{vac}}+2\pi)=Z(\theta_{\mathrm{vac}})$, and has vacuum energy $\mathcal E(\theta_{\mathrm{vac}})=\mathcal E_0-2K\cos\theta_{\mathrm{vac}}\,\exp(-8\pi^2/g^2)+\cdots$ and topological susceptibility $\xi_t=2K \exp(-8\pi^2/g^2)+\cdots$. Both were verified on an explicit finite instanton sum.
+with the one-loop determinant supplying the powers of the running coupling and realising dimensional transmutation. The sum over topological sectors produces the theta vacuum $v_{\theta_{\mathrm{vac}}}=\sum_Ϙ \exp(+iϘ\theta_{\mathrm{vac}})v_Ϙ$ and the partition function $Z(\theta_{\mathrm{vac}})=\sum_Ϙ \exp(iϘ\theta_{\mathrm{vac}})Z_Ϙ$, which is periodic, $Z(\theta_{\mathrm{vac}}+2\pi)=Z(\theta_{\mathrm{vac}})$, and has vacuum energy $\mathcal E(\theta_{\mathrm{vac}})=\mathcal E_0-2K\cos\theta_{\mathrm{vac}}\,\exp(-8\pi^2/g^2)+\cdots$ and topological susceptibility $\xi_t=2K \exp(-8\pi^2/g^2)+\cdots$. Both were verified on an explicit finite instanton sum.
 
 The dilute instanton gas exponentiates the one-instanton weight into a pressure of charged objects and reproduces the vacuum energy and cluster decomposition, but its size integral is infrared divergent in the pure connection theory and the approximation holds only for instantons small compared with the strong-coupling scale. The framework supplies the saddle, its action, its moduli and the abelian form of its topological density; the measure, the determinants, the running coupling and the physical identification are imported from the standard quantum field theory of the companion path-integral and renormalisation-group articles.
 
@@ -256,7 +256,7 @@ The dilute instanton gas exponentiates the one-instanton weight into a pressure 
 | $S_{\mathrm{cl}}=\frac{8\pi^2}{g^2}\lvert Ϙ\rvert$ | Saturated (Bogomolny) classical action |
 | $Z=\int\mathcal D\mathcal A\,\exp(-S)$ | Euclidean partition function |
 | $Z_Ϙ$ | Contribution of the topological sector of charge $Ϙ$ |
-| $\lvert\theta_{\mathrm{vac}}\rangle=\sum_Ϙ \exp(+iϘ\theta_{\mathrm{vac}})\lvert Ϙ\rangle$ | Theta vacuum |
+| $v_{\theta_{\mathrm{vac}}}=\sum_Ϙ \exp(+iϘ\theta_{\mathrm{vac}})v_Ϙ$ | Theta vacuum |
 | $Z(\theta_{\mathrm{vac}})=\sum_Ϙ \exp(iϘ\theta_{\mathrm{vac}})Z_Ϙ$ | Theta-dependent partition function |
 | $\mathcal E(\theta_{\mathrm{vac}})$, $\xi_t$ | Vacuum energy density and topological susceptibility |
 | $x_{0\imath}$, $\rho$ | Instanton collective coordinates (translation, scale) |

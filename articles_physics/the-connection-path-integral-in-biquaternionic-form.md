@@ -233,7 +233,7 @@ $$
 is evaluated by completing the square, the shift $A_{\imath}\to A_{\imath}+\sum_{\jmath} D_{\imath\jmath}J_{\jmath}$ being the only ingredient beyond the definition of $D$ as the inverse of $K$. The two-point function is read off by differentiating twice with respect to the source,
 
 $$
-\langle 0|\,T\,A_{\imath}(x)A_{\jmath}(y)\,|0\rangle
+\langle T\,A_{\imath}(x)A_{\jmath}(y)\rangle_{\mathrm{vac}}
 = -\frac{\delta^2\ln Z[J]}{\delta J_{\imath}(x)\,\delta J_{\jmath}(y)}\Big|_{J=0}
 = i\,D_{\imath\jmath}(x-y),
 $$

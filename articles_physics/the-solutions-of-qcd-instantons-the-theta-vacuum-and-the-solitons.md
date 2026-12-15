@@ -34,8 +34,8 @@ subgroup, that the embedding preserves the integer charge, and that the trace no
 than the doublet's. The corpus writes the $\mathrm{SU}(2)$
 instanton inside $\mathbb{B}$ and transcribes the embedding.
 
-**The theta vacuum.** Because the charge is integer, the vacua are labelled by $|n\rangle$ and the physical vacuum is
-$|\theta\rangle=\sum_ne^{in\theta_{\mathrm{QCD}}}|n\rangle$. This is the one place where the angle enters a
+**The theta vacuum.** Because the charge is integer, the vacua are labelled by $v_n$ and the physical vacuum is
+$v_\theta=\sum_ne^{in\theta_{\mathrm{QCD}}}v_n$. This is the one place where the angle enters a
 configuration rather than a coefficient, and it is why $\theta$ is a parameter of the theory and not a surface term.
 
 **The dilute gas, and its failure.** A superposition of widely separated instantons gives computable
@@ -187,11 +187,11 @@ gauge transformation that produced them from $G=0$. They are not gauge-equivalen
 changed by a small gauge transformation, and they are degenerate, because the action of each is zero.
 
 **The superposition.** The physical vacuum is
-$|\theta\rangle=\sum_ne^{in\theta_{\mathrm{QCD}}}|n\rangle$. The superposition is forced by two requirements: that a
+$v_\theta=\sum_ne^{in\theta_{\mathrm{QCD}}}v_n$. The superposition is forced by two requirements: that a
 large gauge transformation with winding $m$ act as a symmetry, which requires the relative phases to be $e^{in\theta}$;
 and that the vacuum be an eigenstate of the Hamiltonian, which requires the sum.
 
-**The consequence for the action.** Computing the partition function in $|\theta\rangle$ gives the path integral with
+**The consequence for the action.** Computing the partition function in $v_\theta$ gives the path integral with
 the theta term included, with coefficient $\theta$. The angle is therefore not an extra term added by hand: it is the
 label of the vacuum, and the term in the density is what the label looks like in the configuration-space integral.
 
@@ -339,7 +339,7 @@ agree.
 | $G_{a,\imath\jmath}$, $\tilde G_{a,\imath\jmath}$ | curvature and dual |
 | $\rho$ | instanton size |
 | $\eta_{a\imath\jmath}$ | 't Hooft symbol |
-| $\lvert\theta\rangle$ | the theta vacuum |
+| $v_\theta$ | the theta vacuum |
 | $\chi_t$ | topological susceptibility |
 | $f_a$, $m_a$ | axion decay constant and mass |
 | $U$ | chiral field of the sigma model |

@@ -1,0 +1,149 @@
+# __Biquaternion Large Deviations and the Rate Function__
+
+## Introduction
+
+Large deviations assign an exponential rate to the probability of an empirical fluctuation away from its mean. In the biquaternion register the simplest setting is a finite POVM whose outcome probabilities are $p_a=2\,\mathrm{Sc}(E_a\tilde\rho)$ on i.i.d. copies of $\tilde\rho$; the empirical frequency of outcome $a$ fluctuates, and the probability that it lies near a candidate distribution $q$ decays like $e^{-nD(q\|p)}$. This article states the Cramér–Gärtner-Ellis theorem, proves the finite-alphabet Sanov theorem, identifies the biquaternion relative entropy as the rate for diagonal states, and computes the Bernoulli example in nats and bits.
+
+The entropy and relative-entropy conventions are those of *Biquaternion Information Theory*. The measurement conventions are those of *Biquaternion Measurements*; the tensor-power conventions are those of *Biquaternion Registers* and *Biquaternion Entropy Rates*.
+
+## Cramér and Gärtner-Ellis
+
+**Definition.** Let $X_1,\dots,X_n$ be i.i.d. real random variables with law $P$ and mean $\mu$. The **logarithmic moment generating function** is
+$$
+\Lambda(t)=\ln\mathbb E_P[e^{tX_1}],
+$$
+finite on a neighborhood of $0$ in the simple case. The **rate function** is the Legendre transform
+$$
+I(x)=\sup_{t\in\mathbb R}\bigl(tx-\Lambda(t)\bigr).
+$$
+It is convex, nonnegative, and $I(\mu)=0$.
+
+**Theorem (Cramér).** For every closed set $F\subseteq\mathbb R$,
+$$
+\limsup_{n\to\infty}\frac1n\ln\mathbb P\left(\frac1n\sum_{i=1}^nX_i\in F\right)
+ \le-\inf_{x\in F}I(x),
+$$
+and for every open set $G$,
+$$
+\liminf_{n\to\infty}\frac1n\ln\mathbb P\left(\frac1n\sum_{i=1}^nX_i\in G\right)
+ \ge-\inf_{x\in G}I(x).
+$$
+Thus the empirical mean satisfies a large-deviation principle with rate $I$.
+
+**Theorem (Gärtner-Ellis, finite-dimensional).** Let $X_i$ take values in $\mathbb R^d$, put
+$$
+\Lambda(t)=\ln\mathbb E[e^{\langle t,X_1\rangle}],
+\qquad t\in\mathbb R^d,
+$$
+and assume $\Lambda$ is finite and differentiable on $\mathbb R^d$ with a steep gradient (automatic when the support is bounded). Then the empirical mean satisfies the large-deviation principle with rate
+$$
+I(x)=\sup_{t\in\mathbb R^d}\bigl(\langle t,x\rangle-\Lambda(t)\bigr).
+$$
+At a differentiability point, $x=\nabla\Lambda(t)$ and $I(x)=\langle t,x\rangle-\Lambda(t)$.
+
+**The exponential tilting identity.** For any $t$, let $P_t$ be the tilted law with density proportional to $e^{\langle t,X\rangle}$. For a sample $x_1,\dots,x_n$,
+$$
+\frac{dP_t^{\otimes n}}{dP^{\otimes n}}(x_1,\dots,x_n)
+ =\exp\left(\left\langle t,\sum_{i=1}^nX_i\right\rangle-n\Lambda(t)\right).
+$$
+Under $P_t$, the mean of $X$ is $\nabla\Lambda(t)$. This identity converts an upper bound into Markov's inequality and gives the Cramér upper bound; the lower bound is obtained by tilting to a point where the mean equals the candidate value and applying the law of large numbers under $P_t$.
+
+## Sanov's Theorem for a Finite Alphabet
+
+**Definition.** Let $p=(p_1,\dots,p_r)$ be a probability vector on a finite alphabet $\mathcal A=\{1,\dots,r\}$, and let $X_1,\dots,X_n$ be i.i.d. with law $p$. The **type** or empirical distribution is
+$$
+\hat p_n(a)=\frac1n\sum_{i=1}^n\mathbf 1_{\{X_i=a\}}.
+$$
+
+**Theorem (Sanov, finite alphabet).** For every set $G$ of probability vectors whose interior and closure are measurable, the empirical distribution satisfies the large-deviation principle with rate
+$$
+D(q\|p)=\sum_{a=1}^r q(a)\ln\frac{q(a)}{p(a)}.
+$$
+In particular, for a single $q$ in the interior of the simplex,
+$$
+\mathbb P\bigl(\hat p_n\approx q\bigr)
+ =\exp\bigl(-nD(q\|p)+o(n)\bigr).
+$$
+
+*Proof sketch.* The type class of a rational empirical distribution $q$ with denominator $n$ has size
+$$
+\frac{n!}{\prod_a(nq(a))!}.
+$$
+By Stirling's formula this is $\exp(nH(q)+o(n))$, where $H(q)=-\sum_aq(a)\ln q(a)$. The probability of any sequence of type $q$ is $\prod_a p(a)^{nq(a)}=\exp(-nD(q\|p)-nH(q))$. Multiplying by the size of the type class gives $\exp(-nD(q\|p)+o(n))$; the general statement follows by summing over the types in $G$ and using the smoothness of $D(\cdot\|p)$ on the simplex. $\square$
+
+**The rate is nonnegative.** By Gibbs' inequality, $D(q\|p)\ge0$ with equality iff $q=p$. Thus the typical type has rate zero and all other types have exponentially small probability.
+
+## Biquaternion Measurement Statistics
+
+Let $\{E_a\}_{a=1}^r$ be a finite POVM and let $\tilde\rho$ be a biquaternion state. On $n$ identical copies, the outcome probability of a sequence $x_1,\dots,x_n$ is
+$$
+\prod_{i=1}^n p_{x_i},
+\qquad p_a=2\,\mathrm{Sc}(E_a\tilde\rho).
+$$
+The empirical outcome frequency is therefore an i.i.d. finite-alphabet model with law $p$.
+
+**Theorem (measurement Sanov).** The empirical outcome frequencies satisfy the large-deviation principle with rate
+$$
+D(q\|p)=\sum_aq(a)\ln\frac{q(a)}{2\,\mathrm{Sc}(E_a\tilde\rho)}.
+$$
+
+*Proof.* This is Sanov's theorem applied to the finite alphabet of outcomes. $\square$
+
+**Proposition (diagonal case and relative entropy).** Suppose $\tilde\rho$ is diagonal in a Peirce basis, $\tilde\rho=\sum_a p_a\widetilde\Pi_{\mathrm{id},a}$ with $p_a=2\,\mathrm{Sc}(\widetilde\Pi_{\mathrm{id},a}\tilde\rho)$, and let
+$$
+\sigma_q=\sum_a q(a)\widetilde\Pi_{\mathrm{id},a}.
+$$
+Then the biquaternion relative entropy is
+$$
+S(\sigma_q\|\tilde\rho)=\sum_aq(a)\ln\frac{q(a)}{p_a}=D(q\|p).
+$$
+Thus for a diagonal state and a projective Peirce measurement, the Sanov rate is exactly the biquaternion relative entropy. For a general POVM the rate is the **measured relative entropy** of the candidate diagonal state; it is at most the full biquaternion relative entropy, by data processing.
+
+**Proof of the diagonal identity.** Apply $2\mathrm{Sc}(\sigma_q(\log\sigma_q-\log\tilde\rho))$ to the common Peirce basis. The eigenvalues are $q(a)$ and $p_a$, giving the displayed sum. Data processing for the measurement channel gives the inequality in the general case. $\square$
+
+## The Bernoulli Example
+
+Let $X_i\in\{0,1\}$ with $\mathbb P(X_i=1)=p$, and let $q$ be a candidate empirical frequency. The rate is
+$$
+D(q\|p)=q\ln\frac{q}{p}+(1-q)\ln\frac{1-q}{1-p}.
+$$
+Equivalently, in the biquaternion diagonal model with $\tilde\rho=p\widetilde\Pi_{\mathrm{id},1}+(1-p)\widetilde\Pi_{\mathrm{id},0}$, the same number is $S(\sigma_q\|\tilde\rho)$.
+
+**Checks.**
+
+| $q$ | $p$ | $D(q\|p)$ nats | $D(q\|p)$ bits |
+| ---: | ---: | ---: | ---: |
+| $1/4$ | $1/2$ | $0.130812$ | $0.188722$ |
+| $1/2$ | $1/4$ | $0.143841$ | $0.207519$ |
+| $1/4$ | $3/4$ | $0.549306$ | $0.792481$ |
+| $3/4$ | $1/4$ | $0.549306$ | $0.792481$ |
+| $p$ | $p$ | $0$ | $0$ |
+
+The first two rows differ, showing asymmetry of relative entropy. The typical value $q=p$ has zero rate; the anti-typical value has rate $D(1-p\|p)$, which for $p=1/4$ is $0.549306$ nats.
+
+**Cramér specialization.** For the observable $Z=2X-1\in\{\pm1\}$ with mean $\mu=2p-1$, an empirical mean $m=\bar Z$ corresponds to the empirical frequency $\hat q=(1+m)/2$. The rate is
+$$
+I(m)=D\!\left(\frac{1+m}{2}\Big\|\frac{1+\mu}{2}\right)
+ =D(\hat q\|p),
+$$
+in nats. This is the scalar form of the Cramér rate for the Peirce-basis observable.
+
+## The Rate Function and the Relative-Entropy Rate
+
+For a product state $\tilde\rho^{\otimes n}$ and a candidate diagonal product state $\sigma^{\otimes n}$ with diagonal weights $q$ and $p$,
+$$
+S(\tilde\rho^{\otimes n}\|\sigma^{\otimes n})=nS(\tilde\rho\|\sigma)=nD(q\|p).
+$$
+The **relative-entropy rate** is therefore the Sanov rate:
+$$
+\lim_{n\to\infty}\frac1nS(\tilde\rho^{\otimes n}\|\sigma^{\otimes n})
+ =S(\tilde\rho\|\sigma)=D(q\|p).
+$$
+This is the precise link between the biquaternion relative entropy, the tensor-power rate of *Biquaternion Entropy Rates*, and the exponential decay rate of atypical measurement statistics.
+
+## Further Reading
+
+- [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The relative entropy whose rate appears here.
+- [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html). Outcome distributions and POVMs.
+- [Biquaternion Entropy Rates and Tensor Powers](biquaternion-entropy-rates-and-tensor-powers.html). Tensor powers and the relative-entropy rate.
+- [Large Deviations and the Rate Function](large-deviations-and-the-rate-function.html). The general Part III treatment of Cramér and Sanov.

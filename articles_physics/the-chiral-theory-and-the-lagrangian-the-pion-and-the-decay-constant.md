@@ -295,7 +295,7 @@ the basis operator $i\xi$ being the right multiplication by $\vec e_z$, the phas
 $$
 \langle\tilde\nabla_\Phi,\tilde J_{\Phi,5k}\rangle_{\natural} = f_\pi\,m_\pi^2\,\pi_{\imath} + \cdots ,
 \qquad
-\langle 0|j_{5\imath \imath}(0)|\pi_l(p)\rangle = i f_\pi\,p_{\imath}\,\delta_{\imath l} ,
+\langle j_{5\imath \imath}(0)\rangle_{\pi_l(p)} = i f_\pi\,p_{\imath}\,\delta_{\imath l} ,
 $$
 
 which is the partially conserved axial current (PCAC) and the defining matrix element of the decay constant. The framework does not produce this current as the Noether current of a symmetry of its centre: the centre is vector-like, and no axial generator exists in $\mathbb{B}_{C}$. The fifth basis operator belongs to the frame and not to the centre; it can carry the axial vertex, but it does not generate a chiral symmetry of the algebra. The axial current, its anomaly and the Wess–Zumino–Witten term are therefore imported from the fermion and general-sectors, and the framework's contribution is the geometric field and its normalisation.
@@ -397,7 +397,7 @@ The framework supplies the pion's adjoint isovector assignment, the geometric ch
 | $j_{\imath \imath}$, $j_{5\imath \imath}$ | Isospin (vector) and axial currents |
 | $C_{\imath}$, $\xi$ | Frame basis operator of the coordinate $x_{\imath}$, $\tilde Q\mapsto ie_{\imath}\tilde Q\vec e_{\mathrm{spt}(\imath)}$ with $\mathrm{spt}(t)=x$ and $\mathrm{spt}(\varsigma_{\mathrm{spt}})=y$; and the fifth basis operator, the right multiplication by $-i\vec e_z$, written $-iR_{\vec e_z}$ where the operator is the subject |
 | $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$ | Chiral pair of the Dirac equation; the two parts are coupled only by the mass |
-| $\langle0\vert j_{5\imath \imath}(0)\vert\pi_l(p)\rangle = if_\pi\,p_{\imath}\delta_{\imath l}$ | Defining matrix element of $f_\pi$ |
+| $\langle j_{5\imath \imath}(0)\rangle_{\pi_l(p)} = if_\pi\,p_{\imath}\delta_{\imath l}$ | Defining matrix element of $f_\pi$ |
 | $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5k}\rangle_{\natural} = f_\pi\,m_\pi^2\pi_{\imath}$ | PCAC |
 | $g_Am_N = f_\pi\,g_{\pi\,NN}$ | Goldberger–Treiman relation (spin-$\tfrac12$ companion) |
 | $\delta_{\imath\jmath}=(1,1,1,1)$ | The metric, used for index contractions; the $\gamma$ identities of the Dirac display use the weight with the opposite sign, $-\varepsilon_{\imath}\delta_{\imath\jmath}$ |

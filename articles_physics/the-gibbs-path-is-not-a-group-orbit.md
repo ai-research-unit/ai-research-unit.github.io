@@ -241,7 +241,7 @@ The channel that changes the temperature is a mixture with the identity, and its
 | $\beta$ | the inverse temperature |
 | $\vec u_\Psi$ | the axis of the Hamiltonian, the direction of the Gibbs state at $\beta\to\infty$ |
 | $\lvert\vec h_\Psi\rvert$ | the magnitude of the Hamiltonian; $1.7$ in the tables |
-| $r=\tanh(\beta\lvert\vec h_\Psi\rvert)$ | the radius, the modulus of the state vector |
+| $r=\tanh(\beta\lvert\vec h_\Psi\rvert)$ | the radius, the modulus of the state coordinate |
 | $N=\tfrac14(1-r^{2})$ | the linear entropy |
 | $\mathrm{Rp}_{\tilde U}$ | the congruence followed by normalisation |
 | $\mathcal E_{\imath}$ | the mixture with the identity, $\vec s\mapsto(1-\digamma_{\mathrm{mix}})\vec s$ |

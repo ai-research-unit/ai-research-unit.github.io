@@ -39,9 +39,9 @@ so the dilute-instanton contribution is weighted by $\exp(-8\pi^2/g_s^2)$.
 $$
 \exp\!\big(i\theta_{\mathrm{QCD}}\varkappa\big).
 $$
-The true vacuum is a superposition of winding-number vacua $|n\rangle$ with relative phases $e^{in\theta_{\mathrm{QCD}}}$:
+The true vacuum is a superposition of winding-number vacua $v_n$ with relative phases $e^{in\theta_{\mathrm{QCD}}}$:
 $$
-|\theta_{\mathrm{QCD}}\rangle=\sum_{n\in\mathbb Z}e^{in\theta_{\mathrm{QCD}}}|n\rangle.
+v_{\theta_{\mathrm{QCD}}}=\sum_{n\in\mathbb Z}e^{in\theta_{\mathrm{QCD}}}v_n.
 $$
 Local observables in the theta vacuum are periodic in $\theta_{\mathrm{QCD}}$ with period $2\pi$; the parameter is an angle.
 

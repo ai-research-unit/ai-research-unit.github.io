@@ -158,7 +158,7 @@ H_\perp=\frac{1}{2\,m}\left(\tilde\pi_x^2+\tilde\pi_y^2\right)
 =f_{\mathrm{frq}}\left(a^\dagger a+\tfrac12\right)e_t .
 $$
 
-The algebra is thus the canonical oscillator algebra in the centre, and the standard ladder argument applies: from $[H_\perp,a^\dagger]=f_{\mathrm{frq}}\,a^{\dagger}\,e_{t}$ and $a^\dagger a\ge0$, the spectrum is $f_{\mathrm{frq}}\,(n+\frac12)$ with $n=0,1,2,\dots$, the state $a|0\rangle=0$ being the ground state. The zero-point energy $\frac12f_{\mathrm{frq}}$ is the floor of the transverse motion, and the spacing is the cyclotron quantum. This derivation exhibits the Landau spectrum as a consequence of one central commutator; the differential-equation route of the previous subsection is its coordinate-space image. (For $q<0$ the two operators are interchanged and the same algebra holds.)
+The algebra is thus the canonical oscillator algebra in the centre, and the standard ladder argument applies: from $[H_\perp,a^\dagger]=f_{\mathrm{frq}}\,a^{\dagger}\,e_{t}$ and $a^\dagger a\ge0$, the spectrum is $f_{\mathrm{frq}}\,(n+\frac12)$ with $n=0,1,2,\dots$, the state $a v_0=0$ being the ground state. The zero-point energy $\frac12f_{\mathrm{frq}}$ is the floor of the transverse motion, and the spacing is the cyclotron quantum. This derivation exhibits the Landau spectrum as a consequence of one central commutator; the differential-equation route of the previous subsection is its coordinate-space image. (For $q<0$ the two operators are interchanged and the same algebra holds.)
 
 ## The Symmetric Fixing Condition and the Guiding Centre
 

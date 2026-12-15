@@ -44,17 +44,17 @@ $$
 \tilde S_{\Psi,\mathrm{tot}}^2=\tilde S_{\Psi,\mathrm{tot},3}^2+\tfrac{1}{2}\left(\tilde S_{\Psi,\mathrm{tot},+}\tilde S_{\Psi,\mathrm{tot},-}+\tilde S_{\Psi,\mathrm{tot},-}\tilde S_{\Psi,\mathrm{tot},+}\right).
 $$
 
-The simultaneous eigenvectors $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ of $\tilde S_{\Psi,\mathrm{tot}}^2$ and $\tilde S_{\Psi,\mathrm{tot},3}$ are defined by
+The simultaneous weight module vectors $e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}$ of $\tilde S_{\Psi,\mathrm{tot}}^2$ and $\tilde S_{\Psi,\mathrm{tot},3}$ are defined by
 
 $$
-\tilde S_{\Psi,\mathrm{tot}}^2|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle=\frac{1}{4\pi^{2}}\,s_{\mathrm{tot}}\,(s_{\mathrm{tot}}+1)|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle,\qquad
-\tilde S_{\Psi,\mathrm{tot},3}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle=\frac{1}{2\pi}\,s_{\mathrm{tot},z}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle,\qquad  s_{\mathrm{tot},z}=-s_{\mathrm{tot}},-s_{\mathrm{tot}}+1,\dots,s_{\mathrm{tot}},
+\tilde S_{\Psi,\mathrm{tot}}^2 e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}=\frac{1}{4\pi^{2}}\,s_{\mathrm{tot}}\,(s_{\mathrm{tot}}+1)e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}},\qquad
+\tilde S_{\Psi,\mathrm{tot},3} e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}=\frac{1}{2\pi}\,s_{\mathrm{tot},z}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}},\qquad  s_{\mathrm{tot},z}=-s_{\mathrm{tot}},-s_{\mathrm{tot}}+1,\dots,s_{\mathrm{tot}},
 $$
 
 and the ladder operators act by
 
 $$
-\tilde S_{\Psi,\mathrm{tot},\pm}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle=\frac{1}{2\pi}\sqrt{(s_{\mathrm{tot}}\mp s_{\mathrm{tot},z})(s_{\mathrm{tot}}\pm s_{\mathrm{tot},z}+1)}\;|s_{\mathrm{tot}},s_{\mathrm{tot},z}\pm1\rangle  .
+\tilde S_{\Psi,\mathrm{tot},\pm} e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}=\frac{1}{2\pi}\sqrt{(s_{\mathrm{tot}}\mp s_{\mathrm{tot},z})(s_{\mathrm{tot}}\pm s_{\mathrm{tot},z}+1)}\;e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}\pm1}  .
 $$
 
 For the fundamental case $s_{\mathrm{tot}}=\tfrac12$ the algebra supplies the operators as algebra elements,
@@ -120,7 +120,7 @@ $$
 
 where $\tilde S_{\Psi,a}^2=\sum_{\imath\in\{x,y,z\}}(\tilde S_{\Psi,a,k})^2$. The last term is the **coupling term**; it is the only term that is not a sum of one-factor operators.
 
-The coupled states $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle_{*}$ are by definition the simultaneous eigenvectors of $\tilde S_{\Psi,\mathrm{tot}}^2$ and $\tilde S_{\Psi,\mathrm{tot},3}$ in the tensor-product space. The product states $|s_1,s_{1z}\rangle|s_2,s_{2z}\rangle$ are eigenvectors of $\tilde S_{\Psi,\mathrm{tot},3}$ with eigenvalue $\frac{1}{2\pi}\,(s_{1z}+s_{2z})$, but not of $\tilde S_{\Psi,\mathrm{tot}}^2$ unless $s_1=0$ or $s_2=0$; the coupling term mixes them. The change from the product basis, in which $\tilde S_{\Psi,1,3}$ and $\tilde S_{\Psi,2,3}$ are diagonal, to the coupled basis, in which $\tilde S_{\Psi,\mathrm{tot}}^2$ and $\tilde S_{\Psi,\mathrm{tot},3}$ are diagonal, is the Clebsch–Gordan transformation.
+The coupled weight module vectors $e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}$ are by definition the simultaneous weight vectors of $\tilde S_{\Psi,\mathrm{tot}}^2$ and $\tilde S_{\Psi,\mathrm{tot},3}$ in the tensor-product module. The product weight module vectors $e_{s_1,s_{1z}}\otimes e_{s_2,s_{2z}}$ are weight vectors of $\tilde S_{\Psi,\mathrm{tot},3}$ with eigenvalue $\frac{1}{2\pi}\,(s_{1z}+s_{2z})$, but not of $\tilde S_{\Psi,\mathrm{tot}}^2$ unless $s_1=0$ or $s_2=0$; the coupling term mixes them. The change from the product basis, in which $\tilde S_{\Psi,1,3}$ and $\tilde S_{\Psi,2,3}$ are diagonal, to the coupled basis, in which $\tilde S_{\Psi,\mathrm{tot}}^2$ and $\tilde S_{\Psi,\mathrm{tot},3}$ are diagonal, is the Clebsch–Gordan transformation.
 
 For the spin factors the two-factor space is the algebra $\mathbb{B}\otimes\mathbb{B}$ itself. Its trace is the product of the factor traces,
 
@@ -141,7 +141,7 @@ One caution belongs here, because it is the reason the tensor product is an assu
 
 ## The Clebsch–Gordan Series
 
-Let $V_{s_{\mathrm{tot}}}$ denote the rotation multiplet of spin $s_{\mathrm{tot}}$, $s_{\mathrm{tot}}\in\tfrac12\mathbb{Z}_{\geq0}$, of complex dimension $2s_{\mathrm{tot}}+1$: the representation carried by $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ with $s_{\mathrm{tot},z}=-s_{\mathrm{tot}},\dots,s_{\mathrm{tot}}$, and the irreducible module of highest weight $2s_{\mathrm{tot}}$ in the labelling of the companion article *The Lorentz Group in Biquaternionic Form: Structure and Representations*. For the polynomial representations of the rotation group the decomposition of a tensor product — the **Clebsch–Gordan series** — is
+Let $V_{s_{\mathrm{tot}}}$ denote the rotation multiplet of spin $s_{\mathrm{tot}}$, $s_{\mathrm{tot}}\in\tfrac12\mathbb{Z}_{\geq0}$, of complex dimension $2s_{\mathrm{tot}}+1$: the representation carried by the module weight vectors $e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}$ with $s_{\mathrm{tot},z}=-s_{\mathrm{tot}},\dots,s_{\mathrm{tot}}$, and the irreducible module of highest weight $2s_{\mathrm{tot}}$ in the labelling of the companion article *The Lorentz Group in Biquaternionic Form: Structure and Representations*. For the polynomial representations of the rotation group the decomposition of a tensor product — the **Clebsch–Gordan series** — is
 
 $$
 \boxed{\;V_{s_1}\otimes V_{s_2}\;\cong\;\bigoplus_{s_{\mathrm{tot}}=|s_1-s_2|}^{s_1+s_2}V_{s_{\mathrm{tot}}}\;},
@@ -168,17 +168,17 @@ This is the Clebsch–Gordan rule of the companion article *The Lorentz Group in
 The coupled states are the linear combinations
 
 $$
-|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle=\sum_{s_{1z}+s_{2z}=s_{\mathrm{tot},z}}\langle s_1,s_{1z};s_2,s_{2z}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle\,|s_1,s_{1z}\rangle|s_2,s_{2z}\rangle ,
+e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}=\sum_{s_{1z}+s_{2z}=s_{\mathrm{tot},z}}C^{s_{\mathrm{tot}},s_{\mathrm{tot},z}}_{s_1,s_{1z};\,s_2,s_{2z}}\,e_{s_1,s_{1z}}\otimes e_{s_2,s_{2z}} ,
 $$
 
-where the bracket is the **Clebsch–Gordan coefficient**. The coefficients vanish unless $s_{\mathrm{tot},z}=s_{1z}+s_{2z}$ and $s_{\mathrm{tot}}$ lies in the range above. They are the matrix elements of the $*$-unitary change of basis between the product basis and the coupled basis, and therefore satisfy the orthogonality and completeness relations
+where the symbol is the **Clebsch–Gordan coefficient**, an imported scalar number (it is written as the ordinary coefficient $C$ and is not a state-space pairing of this framework). The coefficients vanish unless $s_{\mathrm{tot},z}=s_{1z}+s_{2z}$ and $s_{\mathrm{tot}}$ lies in the range above. They are the matrix elements of the $*$-unitary change of basis between the product basis and the coupled basis, and therefore satisfy the orthogonality and completeness relations
 
 $$
-\sum_{s_{1z},s_{2z}}\langle s_1,s_{1z};s_2,s_{2z}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle\langle s_1,s_{1z};s_2,s_{2z}|s_{\mathrm{tot,II}},s_{\mathrm{tot,II},z}\rangle=\delta_{s_{\mathrm{tot}},s_{\mathrm{tot,II}}}\delta_{s_{\mathrm{tot},z},s_{\mathrm{tot,II},z}} ,
+\sum_{s_{1z},s_{2z}}C^{s_{\mathrm{tot}},s_{\mathrm{tot},z}}_{s_1,s_{1z};\,s_2,s_{2z}}C^{s_{\mathrm{tot,II}},s_{\mathrm{tot,II},z}}_{s_1,s_{1z};\,s_2,s_{2z}}=\delta_{s_{\mathrm{tot}},s_{\mathrm{tot,II}}}\delta_{s_{\mathrm{tot},z},s_{\mathrm{tot,II},z}} ,
 $$
 
 $$
-\sum_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\langle s_1,s_{1z};s_2,s_{2z}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle\langle s_1,s_{1z,\mathrm{II}};s_2,s_{2z,\mathrm{II}}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle=\delta_{s_{1z},s_{1z,\mathrm{II}}}\delta_{s_{2z},s_{2z,\mathrm{II}}} .
+\sum_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}C^{s_{\mathrm{tot}},s_{\mathrm{tot},z}}_{s_1,s_{1z};\,s_2,s_{2z}}C^{s_{\mathrm{tot}},s_{\mathrm{tot},z}}_{s_1,s_{1z,\mathrm{II}};\,s_2,s_{2z,\mathrm{II}}}=\delta_{s_{1z},s_{1z,\mathrm{II}}}\delta_{s_{2z},s_{2z,\mathrm{II}}} .
 $$
 
 Both relations are statements about numbers; neither involves the biquaternion realisation. What the realisation supplies is the identification of the factor multiplets with the fundamental module and its tensor powers.
@@ -187,7 +187,7 @@ The closed expression, Wigner's formula, is
 
 $$
 \begin{aligned}
-\langle s_1,s_{1z};s_2,s_{2z}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle
+C^{s_{\mathrm{tot}},s_{\mathrm{tot},z}}_{s_1,s_{1z};\,s_2,s_{2z}}
 &=\delta_{s_{\mathrm{tot},z},\,s_{1z}+s_{2z}}\,
 \sqrt{\frac{(2s_{\mathrm{tot}}+1)\,(s_1+s_2-s_{\mathrm{tot}})!\,(s_1-s_2+s_{\mathrm{tot}})!\,(-s_1+s_2+s_{\mathrm{tot}})!}{(s_1+s_2+s_{\mathrm{tot}}+1)!}}\\[4pt]
 &\quad\times\sqrt{(s_1+s_{1z})!\,(s_1-s_{1z})!\,(s_2+s_{2z})!\,(s_2-s_{2z})!\,(s_{\mathrm{tot}}+s_{\mathrm{tot},z})!\,(s_{\mathrm{tot}}-s_{\mathrm{tot},z})!}\\[4pt]
@@ -204,30 +204,30 @@ the sum running over all integers $k$ for which every factorial has a non-negati
 Take $s_1=s_2=\tfrac12$, so that the product basis is
 
 $$
-|\!\uparrow\uparrow\rangle,\quad |\!\uparrow\downarrow\rangle,\quad |\!\downarrow\uparrow\rangle,\quad |\!\downarrow\downarrow\rangle,
+e_{\uparrow\uparrow},\quad e_{\uparrow\downarrow},\quad e_{\downarrow\uparrow},\quad e_{\downarrow\downarrow},
 $$
 
 with $\tilde S_{\Psi,3}$ eigenvalues $+\frac{1}{2\pi},0,0,-\frac{1}{2\pi}$. The Clebsch–Gordan series gives a triplet $s_{\mathrm{tot}}=1$ and a singlet $s_{\mathrm{tot}}=0$,
 
 $$
-|1,1\rangle=|\!\uparrow\uparrow\rangle,\qquad
-|1,0\rangle=\tfrac{1}{\sqrt2}\left(|\!\uparrow\downarrow\rangle+|\!\downarrow\uparrow\rangle\right),\qquad
-|1,-1\rangle=|\!\downarrow\downarrow\rangle,
+e_{1,1}=e_{\uparrow\uparrow},\qquad
+e_{1,0}=\tfrac{1}{\sqrt2}\left(e_{\uparrow\downarrow}+e_{\downarrow\uparrow}\right),\qquad
+e_{1,-1}=e_{\downarrow\downarrow},
 $$
 
 $$
-|0,0\rangle=\tfrac{1}{\sqrt2}\left(|\!\uparrow\downarrow\rangle-|\!\downarrow\uparrow\rangle\right).
+e_{0,0}=\tfrac{1}{\sqrt2}\left(e_{\uparrow\downarrow}-e_{\downarrow\uparrow}\right).
 $$
 
 The coefficients $\pm\tfrac{1}{\sqrt2}$ are the whole of the $\tfrac12\otimes\tfrac12$ table.
 
-The lowest triplet state is obtained from the highest by the ladder operator $\tilde S_{\Psi,-}=\tilde S_{\Psi,1,-}+\tilde S_{\Psi,2,-}$. In the biquaternion realisation $\tilde S_{\Psi,-}=\frac{1}{4\pi}(i\vec e_x+\vec e_y)$, and with $\mathsf{M}_2(\tilde S_{\Psi,-})=\frac{1}{2\pi}\,\sigma_{-}$ one has $\sigma_-|\!\uparrow\rangle=|\!\downarrow\rangle$ and $\sigma_-|\!\downarrow\rangle=0$. Hence
+The lowest triplet state is obtained from the highest by the ladder operator $\tilde S_{\Psi,-}=\tilde S_{\Psi,1,-}+\tilde S_{\Psi,2,-}$. In the biquaternion realisation $\tilde S_{\Psi,-}=\frac{1}{4\pi}(i\vec e_x+\vec e_y)$, and with $\mathsf{M}_2(\tilde S_{\Psi,-})=\frac{1}{2\pi}\,\sigma_{-}$ one has $\sigma_-e_\uparrow=e_\downarrow$ and $\sigma_-e_\downarrow=0$. Hence
 
 $$
-\tilde S_{\Psi,-}|1,1\rangle=\frac{1}{2\pi}\left(|\!\downarrow\uparrow\rangle+|\!\uparrow\downarrow\rangle\right)=\sqrt{2}\,\frac{1}{2\pi}|1,0\rangle,
+\tilde S_{\Psi,-}e_{1,1}=\frac{1}{2\pi}\left(e_{\downarrow\uparrow}+e_{\uparrow\downarrow}\right)=\sqrt{2}\,\frac{1}{2\pi}e_{1,0},
 $$
 
-which is the relation $\tilde S_{\Psi,-}|1,1\rangle=\frac{1}{2\pi}\sqrt{(1+1)(1-1+1)}|1,0\rangle$ read off from the general formula. The orthogonal combination is the singlet, and $\tilde S_{\Psi,\pm}|0,0\rangle=0$ because the rotation-invariant (total-spin-zero) combination is annihilated by both ladder operators.
+which is the relation $\tilde S_{\Psi,-}e_{1,1}=\frac{1}{2\pi}\sqrt{(1+1)(1-1+1)}e_{1,0}$ read off from the general formula. The orthogonal combination is the singlet, and $\tilde S_{\Psi,\pm}e_{0,0}=0$ because the rotation-invariant (total-spin-zero) combination is annihilated by both ladder operators.
 
 ### The coupled idempotents
 
@@ -263,7 +263,7 @@ $$
 \tilde\Pi_{\mathrm{id,asym}}=\tfrac{1}{2}\left(e_t\otimes e_t-F\right),
 $$
 
-so the coupled idempotents of the fundamental coupling are the $\pm1$ spectral projectors of the exchange operator. Under $\mathsf{M}_2\otimes\mathsf{M}_2$ the exchange operator maps to the standard swap, $F\mapsto\tfrac12(I\otimes I+\sum_{\imath\in\{x,y,z\}}\sigma_{\imath}\otimes\sigma_{\imath})$, whose action on a product basis vector is $|a\rangle|b\rangle\mapsto|b\rangle|a\rangle$.
+so the coupled idempotents of the fundamental coupling are the $\pm1$ spectral projectors of the exchange operator. Under $\mathsf{M}_2\otimes\mathsf{M}_2$ the exchange operator maps to the standard swap, $F\mapsto\tfrac12(I\otimes I+\sum_{\imath\in\{x,y,z\}}\sigma_{\imath}\otimes\sigma_{\imath})$, whose action on a product module basis vector is $e_a\otimes e_b\mapsto e_b\otimes e_a$.
 
 ### The Casimir and the coupling term
 
@@ -303,7 +303,7 @@ which exhibits the coupled idempotents as the spectral projectors of the total C
 
 ## The Clebsch–Gordan Transformation Inside the Algebra
 
-Ordering the product basis as $\left(|\!\uparrow\uparrow\rangle,|\!\uparrow\downarrow\rangle,|\!\downarrow\uparrow\rangle,|\!\downarrow\downarrow\rangle\right)$ and the coupled basis as $\left(|1,1\rangle,|1,0\rangle,|1,-1\rangle,|0,0\rangle\right)$, the coefficients of the previous section assemble into the matrix
+Ordering the product basis as $\left(e_{\uparrow\uparrow},e_{\uparrow\downarrow},e_{\downarrow\uparrow},e_{\downarrow\downarrow}\right)$ and the coupled basis as $\left(e_{1,1},e_{1,0},e_{1,-1},e_{0,0}\right)$, the coefficients of the previous section assemble into the matrix
 
 $$
 U=\begin{pmatrix}
@@ -323,7 +323,7 @@ Two properties of $U$ are worth recording, because they are the algebraic face o
 First, **$U$ is not a product of one-factor unitaries.** The entanglement is visible in its rows: the fourth row is the singlet
 
 $$
-|0,0\rangle=\tfrac{1}{\sqrt2}\left(|\!\uparrow\downarrow\rangle-|\!\downarrow\uparrow\rangle\right),
+e_{0,0}=\tfrac{1}{\sqrt2}\left(e_{\uparrow\downarrow}-e_{\downarrow\uparrow}\right),
 $$
 
 which is maximally entangled in the product basis and is therefore not a product vector, while the rows of a product $*$-unitary $\tilde Q_1\otimes\tilde Q_2$ are the tensor products of the rows of $\tilde Q_1$ and of $\tilde Q_2$, hence product vectors in every row. No product $*$-unitary can have the singlet among its rows, so $U\neq\tilde Q_1\otimes\tilde Q_2$. Equivalently, the idempotents $\tilde\Pi_{\mathrm{id,sym}}$ and $\tilde\Pi_{\mathrm{id,asym}}$ are not of product form. The Clebsch–Gordan transformation of two fundamental systems is therefore not a rotation of one factor; it is a genuinely two-factor transformation.
@@ -336,58 +336,58 @@ Here $\theta_{\mathrm{pha}}$ is the phase of the polar form: it is the argument 
 
 ## The Coupling of Two Triplets
 
-The second case the framework supports explicitly is $1\otimes1$, where each factor is itself a composite of two fundamental modules. The coupled states therefore live in the four-fold tensor power of the spinor module, on which $\mathbb{B}^{\otimes4}$ acts; equivalently, in the tensor product of the two symmetric squares of the two-qubit subalgebras. The coupled states in the product basis $|s_{1z}\rangle|s_{2z}\rangle$, $m_a\in\{1,0,-1\}$, are
+The second case the framework supports explicitly is $1\otimes1$, where each factor is itself a composite of two fundamental modules. The coupled states therefore live in the four-fold tensor power of the spinor module, on which $\mathbb{B}^{\otimes4}$ acts; equivalently, in the tensor product of the two symmetric squares of the two-qubit subalgebras. The coupled module vectors in the product basis $e_{m_1}\otimes e_{m_2}$, $m_a\in\{1,0,-1\}$, are (with $e_m$ the one-factor spin-$1$ weight vector)
 
 *Reading of the symbol.* $\mathbb{B}^{\otimes4}$ is the tensor power over $\mathbb{C}$, isomorphic to $M_{16}(\mathbb{C})$ on $S^{\otimes4}=\mathbb{C}^{16}$; the reading of the register is fixed in [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html).
 
 $$
-|2,2\rangle=|1\rangle|1\rangle ,
+e_{2,2}=e_1\otimes e_1 ,
 $$
 
 $$
-|2,1\rangle=\tfrac{1}{\sqrt2}\left(|1\rangle|0\rangle+|0\rangle|1\rangle\right),
+e_{2,1}=\tfrac{1}{\sqrt2}\left(e_1\otimes e_0+e_0\otimes e_1\right),
 $$
 
 $$
-|2,0\rangle=\tfrac{1}{\sqrt6}\left(|1\rangle|\!-\!1\rangle+2\,|0\rangle|0\rangle+|\!-\!1\rangle|1\rangle\right),
+e_{2,0}=\tfrac{1}{\sqrt6}\left(e_1\otimes e_{-1}+2\,e_0\otimes e_0+e_{-1}\otimes e_1\right),
 $$
 
 $$
-|1,1\rangle=\tfrac{1}{\sqrt2}\left(|1\rangle|0\rangle-|0\rangle|1\rangle\right),\qquad
-|1,0\rangle=\tfrac{1}{\sqrt2}\left(|1\rangle|\!-\!1\rangle-|\!-\!1\rangle|1\rangle\right),
+e_{1,1}=\tfrac{1}{\sqrt2}\left(e_1\otimes e_0-e_0\otimes e_1\right),\qquad
+e_{1,0}=\tfrac{1}{\sqrt2}\left(e_1\otimes e_{-1}-e_{-1}\otimes e_1\right),
 $$
 
 $$
-|1,-1\rangle=\tfrac{1}{\sqrt2}\left(|0\rangle|\!-\!1\rangle-|\!-\!1\rangle|0\rangle\right),\qquad
-|0,0\rangle=\tfrac{1}{\sqrt3}\left(|1\rangle|\!-\!1\rangle-|0\rangle|0\rangle+|\!-\!1\rangle|1\rangle\right),
+e_{1,-1}=\tfrac{1}{\sqrt2}\left(e_0\otimes e_{-1}-e_{-1}\otimes e_0\right),\qquad
+e_{0,0}=\tfrac{1}{\sqrt3}\left(e_1\otimes e_{-1}-e_0\otimes e_0+e_{-1}\otimes e_1\right),
 $$
 
 and the states with $m<0$ in the quintet follow by the symmetry $m\to-m$ with the standard phase. The states are simultaneous eigenvectors of the total Casimir and $\tilde S_{\Psi,3}$: the quintet carries $s_{\mathrm{tot}}(s_{\mathrm{tot}}+1)=6$, the triplet $2$, the singlet $0$, in units of $\frac{1}{4\pi^{2}}$. This is the content of the decomposition $1\otimes1=2\oplus1\oplus0$.
 
-Three features of the table are worth naming. First, the **quintet and the singlet are symmetric** under the exchange of the two factors and the **triplet is antisymmetric**; the symmetry is $(-1)^{s_1+s_2-s_{\mathrm{tot}}}$, so the $s_{\mathrm{tot}}=1$ multiplet obtained from $1\otimes1$ is precisely the antisymmetric combination of the two vector factors, $\Lambda^2V_1\cong V_1$. Second, the singlet is the invariant $\epsilon_{s_{1z}s_{2z}}|s_{1z}\rangle|s_{2z}\rangle$ of the rotation group, and its coefficients are the entries of the alternating form; the same form appears in the two-qubit coupling of the previous section, with the alternating structure realised there by the idempotent $\tilde\Pi_{\mathrm{id,asym}}$. Third, the phases are the Condon–Shortley ones: in every row the coefficient of the largest $s_{1z}$ is positive.
+Three features of the table are worth naming. First, the **quintet and the singlet are symmetric** under the exchange of the two factors and the **triplet is antisymmetric**; the symmetry is $(-1)^{s_1+s_2-s_{\mathrm{tot}}}$, so the $s_{\mathrm{tot}}=1$ multiplet obtained from $1\otimes1$ is precisely the antisymmetric combination of the two vector factors, $\Lambda^2V_1\cong V_1$. Second, the singlet is the invariant $\epsilon_{s_{1z}s_{2z}}e_{s_{1z}}\otimes e_{s_{2z}}$ of the rotation group, and its coefficients are the entries of the alternating form; the same form appears in the two-qubit coupling of the previous section, with the alternating structure realised there by the idempotent $\tilde\Pi_{\mathrm{id,asym}}$. Third, the phases are the Condon–Shortley ones: in every row the coefficient of the largest $s_{1z}$ is positive.
 
 The same construction iterates. In the biquaternion framework a multiplet of spin $s$ is obtained from the $2s$-fold tensor power of the fundamental module as the totally symmetric part, $V_{s}\cong\mathrm{sym}^{2s}V_{1/2}$, of complex dimension $2s+1$; the completely symmetric projection of $V_{1/2}^{\otimes 2s}$ is the sum of the $2s+1$ totally symmetric idempotents of $(\mathbb{B}\otimes\mathbb{B})^{\otimes s}$, and the coupled states are obtained from the product states by the appropriate coefficients. This is the constructive meaning of the observation that higher spins are reached through symmetric powers rather than as modules.
 
 ## The Recursion Relations and the Condon–Shortley Phase
 
-The coefficients are not independent. Applying the raising operator to the definition of $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ and reading off the coefficient of $|s_1,s_{1z}\rangle|s_2,s_{2z}\rangle$ with $s_{1z}+s_{2z}=s_{\mathrm{tot},z}$ gives, for every $s_{\mathrm{tot}}$ in the range,
+The coefficients are not independent. Applying the raising operator to the definition of $e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}$ and reading off the coefficient of $e_{s_1,s_{1z}}\otimes e_{s_2,s_{2z}}$ with $s_{1z}+s_{2z}=s_{\mathrm{tot},z}$ gives, for every $s_{\mathrm{tot}}$ in the range,
 
 $$
-\sqrt{(s_{\mathrm{tot}}-s_{\mathrm{tot},z}+1)(s_{\mathrm{tot}}+s_{\mathrm{tot},z})}\;\langle s_1,s_{1z};s_2,s_{2z}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle
-=\sqrt{(s_1-s_{1z}+1)(s_1+s_{1z})}\;\langle s_1,s_{1z}-1;s_2,s_{2z}|s_{\mathrm{tot}},s_{\mathrm{tot},z}-1\rangle
+\sqrt{(s_{\mathrm{tot}}-s_{\mathrm{tot},z}+1)(s_{\mathrm{tot}}+s_{\mathrm{tot},z})}\;C^{s_{\mathrm{tot}},s_{\mathrm{tot},z}}_{s_1,s_{1z};\,s_2,s_{2z}}
+=\sqrt{(s_1-s_{1z}+1)(s_1+s_{1z})}\;C^{s_{\mathrm{tot}},s_{\mathrm{tot},z}-1}_{s_1,s_{1z}-1;\,s_2,s_{2z}}
 $$
 $$
-+\sqrt{(s_2-s_{2z}+1)(s_2+s_{2z})}\;\langle s_1,s_{1z};s_2,s_{2z}-1|s_{\mathrm{tot}},s_{\mathrm{tot},z}-1\rangle ,
++\sqrt{(s_2-s_{2z}+1)(s_2+s_{2z})}\;C^{s_{\mathrm{tot}},s_{\mathrm{tot},z}-1}_{s_1,s_{1z};\,s_2,s_{2z}-1} ,
 $$
 
 and applying the lowering operator gives the mirror relation
 
 $$
-\sqrt{(s_{\mathrm{tot}}+s_{\mathrm{tot},z}+1)(s_{\mathrm{tot}}-s_{\mathrm{tot},z})}\;\langle s_1,s_{1z};s_2,s_{2z}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle
-=\sqrt{(s_1+s_{1z}+1)(s_1-s_{1z})}\;\langle s_1,s_{1z}+1;s_2,s_{2z}|s_{\mathrm{tot}},s_{\mathrm{tot},z}+1\rangle
+\sqrt{(s_{\mathrm{tot}}+s_{\mathrm{tot},z}+1)(s_{\mathrm{tot}}-s_{\mathrm{tot},z})}\;C^{s_{\mathrm{tot}},s_{\mathrm{tot},z}}_{s_1,s_{1z};\,s_2,s_{2z}}
+=\sqrt{(s_1+s_{1z}+1)(s_1-s_{1z})}\;C^{s_{\mathrm{tot}},s_{\mathrm{tot},z}+1}_{s_1,s_{1z}+1;\,s_2,s_{2z}}
 $$
 $$
-+\sqrt{(s_2+s_{2z}+1)(s_2-s_{2z})}\;\langle s_1,s_{1z};s_2,s_{2z}+1|s_{\mathrm{tot}},s_{\mathrm{tot},z}+1\rangle .
++\sqrt{(s_2+s_{2z}+1)(s_2-s_{2z})}\;C^{s_{\mathrm{tot}},s_{\mathrm{tot},z}+1}_{s_1,s_{1z};\,s_2,s_{2z}+1} .
 $$
 
 These are the standard recursion relations of the Clebsch–Gordan coefficients, and they are exactly the statement that the coupled states are eigenvectors of the total ladder operators. They determine the whole table once the phase of one state in each multiplet is fixed, which is what makes a phase convention necessary.
@@ -395,9 +395,9 @@ These are the standard recursion relations of the Clebsch–Gordan coefficients,
 The convention used here and throughout the series is the **Condon–Shortley** one: the coefficients are real, and the coefficient of the largest $s_{1z}$ in a coupled state is non-negative. In the two cases above this gives
 
 $$
-\langle \tfrac12,\tfrac12;\tfrac12,-\tfrac12|0,0\rangle=+\tfrac{1}{\sqrt2},\qquad
-\langle 1,1;1,0|1,1\rangle=+\tfrac{1}{\sqrt2},\qquad
-\langle 1,1;1,-1|0,0\rangle=+\tfrac{1}{\sqrt3},
+C^{0,0}_{\tfrac12,\tfrac12;\,\tfrac12,-\tfrac12}=+\tfrac{1}{\sqrt2},\qquad
+C^{1,1}_{1,1;\,1,0}=+\tfrac{1}{\sqrt2},\qquad
+C^{0,0}_{1,1;\,1,-1}=+\tfrac{1}{\sqrt3},
 $$
 
 and the signs of the remaining entries follow. The convention has a biquaternion interpretation: the states of a multiplet are defined up to a central phase $\exp(i\theta_{\mathrm{pha}})e_t$, and the Condon–Shortley choice is one representative of that phase freedom. The relative signs within a multiplet are then fixed by the requirement that the ladder operators, which are the elements $\tilde S_{\Psi,\pm}$ of the algebra, act with the positive square-root coefficients above.
@@ -474,7 +474,7 @@ The article established the following.
 | $\tilde S_{\Psi,1,k}=\tilde S_{\Psi,k}\otimes e_t,\ \tilde S_{\Psi,2,k}=e_t\otimes\tilde S_{\Psi,k}$ | Factor operators |
 | $\mathrm{Tr}\bigl(\mathsf M_2(x)\otimes\mathsf M_2(y)\bigr)=\mathrm{Tr}_\mathbb{B}\mathsf M_2(x)\mathrm{Tr}_\mathbb{B}\mathsf M_2(y)$ | Trace on the tensor product |
 | $V_{s_{\mathrm{tot}}}$ | Rotation multiplet of spin $s_{\mathrm{tot}}$, highest weight $2s_{\mathrm{tot}}$, $\dim_{\mathbb{C}}V_{s_{\mathrm{tot}}}=2s_{\mathrm{tot}}+1$ |
-| $\langle s_1,s_{1z};s_2,s_{2z}\lvert s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ | Clebsch–Gordan coefficient (Condon–Shortley phase) |
+| $C^{s_{\mathrm{tot}},s_{\mathrm{tot},z}}_{s_1,s_{1z};\,s_2,s_{2z}}$ | Imported scalar Clebsch–Gordan coefficient (Condon–Shortley phase), not a state-space bracket |
 | $\tilde\Pi_{\mathrm{id,sym}},\tilde\Pi_{\mathrm{id,asym}}$ | Coupled idempotents for $\tfrac12\otimes\tfrac12$ |
 | $F=\tfrac12(e_t\otimes e_t-\sum_{\imath\in\{x,y,z\}} \vec e_{\imath}\otimes \vec e_{\imath})$ | Exchange operator, $F^2=e_t\otimes e_t$ |
 | $U$ | Clebsch–Gordan transformation matrix |

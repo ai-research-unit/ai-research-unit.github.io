@@ -31,7 +31,7 @@ $$
 $$
 The angles $\theta_{\mathrm{wyl},Q}$ and $\theta_{\mathrm{wyl},P}$ are the Weyl parameters, real because they multiply self-adjoint operators, and the symplectic angle $\theta_{\mathrm{wyl}}=\frac{1}{2\pi}\,\theta_{\mathrm{wyl},Q}\theta_{\mathrm{wyl},P}$ is real because $\frac{1}{2\pi}$ and the two parameters are real. The second is the Weyl form, and it is not a rewriting of the first. The passage from one to the other is exponentiation, which for operators needs the Baker–Campbell–Hausdorff formula, and that formula needs bounded arguments. The relation forces unbounded ones, as shown below, so the exponentiated form is reached only under extra domain assumptions, and pairs exist that satisfy the first relation and not the second. The Stone–von Neumann theorem is therefore a theorem about the Weyl form: uniqueness is stated where the condition is well posed, and it is not a statement about the commutator form at all.
 
-**Why a continuum is required.** The translation identity $\exp(iaP)Q\exp(-iaP)=Q+a\,I$ holds for every real $a$, so the spectrum of $Q$ is invariant under every real translation and is therefore all of $\mathbb{R}$. Position eigenstates $|x\rangle$ satisfy $Q|x\rangle=x|x\rangle$ and $\langle x|x_2\rangle=\delta(x-x_2)$, and no such $|x\rangle$ is a vector of the Hilbert space: the integral $\int|x\rangle\langle x|\,dx=I$ is an integral over an uncountable set.
+**Why a continuum is required.** The translation identity $\exp(iaP)Q\exp(-iaP)=Q+a\,I$ holds for every real $a$, so the spectrum of $Q$ is invariant under every real translation and is therefore all of $\mathbb{R}$. Formal position eigenvectors $v_x$ satisfy $Qv_x=xv_x$ and $v_x^{\dagger}v_{x_2}=\delta(x-x_2)$, and no such $v_x$ is a vector of the Hilbert space: the formal resolution $\int v_x v_x^{\dagger}\,dx=I$ is an integral over an uncountable set.
 
 
 The two facts are one fact. A relation that requires an uncountable set of mutually orthogonal position states requires an infinite-dimensional carrier; and a relation whose scalar right-hand side has a non-vanishing trace cannot live in a finite-dimensional one. **The trace obstruction and the continuum requirement are the same statement**, written once as linear algebra and once as analysis.
@@ -103,7 +103,7 @@ Rotation, not translation. The bracket of $\mathbb{B}_{\Psi}$ closes on the rota
 $$
 (\delta A)^2(\delta B)^2\ \ge\ \tfrac14\bigl\lvert\langle[A,B]\rangle\bigr\rvert^2+\tfrac14\bigl\lvert\langle\{\delta A,\delta B\}\rangle\bigr\rvert^2 .
 $$
-The proof is Cauchy–Schwarz and it is two lines. Cauchy–Schwarz gives $\lVert\delta AΞ_{\mathrm{wfn}}\rVert^2\lVert\delta BΞ_{\mathrm{wfn}}\rVert^2\ge\lvert\langle\delta AΞ_{\mathrm{wfn}}\,|\,\delta BΞ_{\mathrm{wfn}}\rangle\rvert^2$, and the splitting $\delta A\,\delta B=\tfrac12\{\delta A,\delta B\}+\tfrac12[\delta A,\delta B]$ separates that inner product into a real part and an imaginary part. Each squared part is dominated by the modulus, and the inequality follows. The commutator term is fixed by the algebra alone; the anticommutator term depends on the state and vanishes on the eigenstates of the third observable of the pair.
+The proof is Cauchy–Schwarz and it is two lines. Cauchy–Schwarz gives $\lVert\delta AΞ_{\mathrm{wfn}}\rVert^2\lVert\delta BΞ_{\mathrm{wfn}}\rVert^2\ge\lvert\langle\delta AΞ_{\mathrm{wfn}},\,\delta BΞ_{\mathrm{wfn}}\rangle\rvert^2$, and the splitting $\delta A\,\delta B=\tfrac12\{\delta A,\delta B\}+\tfrac12[\delta A,\delta B]$ separates that inner product into a real part and an imaginary part. Each squared part is dominated by the modulus, and the inequality follows. The commutator term is fixed by the algebra alone; the anticommutator term depends on the state and vanishes on the eigenstates of the third observable of the pair.
 
 The spin pair satisfies it exactly. On an eigenstate of $\tilde S_{\Psi,3}$ one has $\langle\tilde S_{\Psi,1}\rangle=\langle\tilde S_{\Psi,2}\rangle=0$ and, from the Casimir $\tilde S_{\Psi,1}^2+\tilde S_{\Psi,2}^2+\tilde S_{\Psi,3}^2=\frac{1}{4\pi^{2}}\,s\,(s+1)\,e_{t}$, the variance $(\delta\tilde S_{\Psi,1})^2=(\delta\tilde S_{\Psi,2})^2=\frac{1}{8\pi^{2}}\bigl(s(s+1)-m^2\bigr)$. The commutator has expectation $\langle[\tilde S_{\Psi,1},\tilde S_{\Psi,2}]\rangle=i\,\frac{1}{4\pi^{2}}\,m$, and the anticommutator vanishes: $\tilde S_{\Psi,1}\tilde S_{\Psi,2}+\tilde S_{\Psi,2}\tilde S_{\Psi,1}=0$ for distinct indices, because $i\vec e_x$ and $i\vec e_y$ anticommute. The inequality becomes
 $$
@@ -137,7 +137,7 @@ The transform and the carrier. The transform presents the space of square-integr
 
 A finite carrier does carry a commutation relation with a phase in place of the scalar, and it is important to say what that relation is and is not.
 
-The pair. On $\mathbb{C}^N$ let $X=\mathrm{diag}(1,\omega,\dots,\omega^{N-1})$ with $\omega=\exp(2\pi i/N)$ and let $Z\lvert n\rangle_{*}=\lvert n+1\ \mathrm{mod}\ N\rangle$ be the cyclic shift. Then
+The pair. On $\mathbb{C}^N$ let $X=\mathrm{diag}(1,\omega,\dots,\omega^{N-1})$ with $\omega=\exp(2\pi i/N)$ and let $Z v_n=v_{n+1\ \mathrm{mod}\ N}$ be the cyclic shift. Then
 $$
 \boxed{\;XZ=\omega\,ZX,\qquad [X,Z]=(\omega-1)\,ZX\;}.
 $$
@@ -251,11 +251,11 @@ The claim must not be overread, and the following are not asserted.
 | $\delta A=A-\langle A\rangle$, $(\delta A)^2=\langle\delta A^2\rangle$ | centred observable and its variance in a state |
 | $(\delta A)^2(\delta B)^2\ge\tfrac14\lvert\langle[A,B]\rangle\rvert^2+\tfrac14\lvert\langle\{\delta A,\delta B\}\rangle\rvert^2$ | Robertson–Schrödinger inequality |
 | $s$, $m$, $\frac{1}{4\pi^{2}}\,s\,(s+1)$ | spin label, magnetic label, and the value of the Casimir $\tilde S_{\Psi,1}^2+\tilde S_{\Psi,2}^2+\tilde S_{\Psi,3}^2$ |
-| $\lvert x\rangle$, $\langle x\lvert x_2\rangle=\delta(x-x_2)$ | Position eigenstate; not a vector of $L^2(\mathbb{R})$ |
+| $v_x$, $v_x^{\dagger}v_{x_2}=\delta(x-x_2)$ | Position eigenstate; not a vector of $L^2(\mathbb{R})$ |
 | $\tilde{S}_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$ | Spin (rotation) generators in $\mathbb{B}_{\Psi}$ |
 | $[\tilde{S}_{\Psi,i},\tilde{S}_{\Psi,j}]=i\,\frac{1}{2\pi}\sum_{\imath\in\{x,y,z\}}\epsilon_{\imath\jmath\ell}\tilde{S}_{\Psi,k}$ | Angular-momentum bracket |
 | $X=\mathrm{diag}(1,\omega,\dots,\omega^{N-1})$, $\omega=\exp(2\pi i/N)$ | Clock of the finite Weyl pair |
-| $Z\lvert n\rangle=\lvert n+1\ \mathrm{mod}\ N\rangle$ | Shift of the finite Weyl pair |
+| $Z v_n=v_{n+1\ \mathrm{mod}\ N}$ | Shift of the finite Weyl pair |
 | $XZ=\omega ZX$ | Weyl (clock-and-shift) relation; phase in place of $i\,\frac{1}{2\pi}$ |
 | $X_{j}Z_{k}=\omega_{jk}Z_{k}X_{j}$ | the $\mathbb{Z}/N$ Weyl relation, of which the pair above is the case $j=k=1$ |
 | $\mathsf{M}_2(e_t)=I_2$, $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$ | Matrix model of $\mathbb{B}$ |

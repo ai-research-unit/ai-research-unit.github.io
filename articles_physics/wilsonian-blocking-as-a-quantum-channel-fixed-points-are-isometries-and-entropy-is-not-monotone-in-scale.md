@@ -58,10 +58,10 @@ where $\ell$ is the RG time of [the renormalization-group article](the-renormali
 **It is completely positive and trace preserving.** In the Kraus form the reduction is
 
 $$
-\mathrm{Tr}_{>m}(\tilde{Ϛ}) = \sum_{j=1}^{2^{N-m}} \big(\mathrm{I}^{\otimes m}\otimes\langle j|\big)\,\tilde{Ϛ}\,\big(\mathrm{I}^{\otimes m}\otimes|j\rangle\big),
+\mathrm{Tr}_{>m}(\tilde{Ϛ}) = \sum_{j=1}^{2^{N-m}} \big(\mathrm{I}^{\otimes m}\otimes v_j^{\dagger}\big)\,\tilde{Ϛ}\,\big(\mathrm{I}^{\otimes m}\otimes v_j\big),
 $$
 
-a sum of $2^{N-m}$ conjugations, so it is completely positive by the Choi–Kraus theorem; and the normalisation $\sum_j(\mathrm{I}\otimes|j\rangle)(\mathrm{I}\otimes\langle j|)=\mathrm{I}^{\otimes N}$ makes it trace preserving. The composition with the unitary is a composition of two channels, hence a channel. **The Choi rank of the step is $2^{N-m}$**, the number of modes discarded, and that number is the reason the step is irreversible in the sense of [the channels article](quantum-channels-and-the-reversible-irreversible-dichotomy.html): a Kraus rank above one is exactly the loss of invertibility.
+a sum of $2^{N-m}$ conjugations, so it is completely positive by the Choi–Kraus theorem; and the normalisation $\sum_j(\mathrm{I}\otimes v_j)(\mathrm{I}\otimes v_j^{\dagger})=\mathrm{I}^{\otimes N}$ makes it trace preserving. The composition with the unitary is a composition of two channels, hence a channel. **The Choi rank of the step is $2^{N-m}$**, the number of modes discarded, and that number is the reason the step is irreversible in the sense of [the channels article](quantum-channels-and-the-reversible-irreversible-dichotomy.html): a Kraus rank above one is exactly the loss of invertibility.
 
 **It is not idempotent.** Applying $Ξ_\ell$ twice reduces two different sets of modes, and the composition is the reduction over a larger set followed by two unitaries, which is not the reduction over either. There is no image to which a second application could return, because the image is a state on $m$ modes and the next step needs a state on $N$ modes to reduce.
 
@@ -77,8 +77,8 @@ a sum of $2^{N-m}$ conjugations, so it is completely positive by the Choi–Krau
 
 | state | $\mathcal{S}$ of the whole | state after $\mathrm{Tr}_{>1}$ | $\mathcal{S}$ of the part |
 |---|---:|---|---:|
-| the singlet $(\lvert00\rangle-\lvert11\rangle)/\sqrt2$ | $0$ | $\tfrac12\mathrm{I}$ | $\log 2 = 0.6931$ |
-| $\lvert0\rangle\langle0\rvert\otimes\tfrac12\mathrm{I}$ | $\log 2 = 0.6931$ | $\lvert0\rangle\langle0\rvert$ | $0$ |
+| the singlet $(v_{00}-v_{11})/\sqrt2$ | $0$ | $\tfrac12\mathrm{I}$ | $\log 2 = 0.6931$ |
+| $\tilde\Pi_{\mathrm{id},0}\otimes\tfrac12\mathrm{I}$ | $\log 2 = 0.6931$ | $\tilde\Pi_{\mathrm{id},0}$ | $0$ |
 
 The first row is the one every reader expects: the discarded mode was carrying the correlation, and what remains is maximally mixed. The second row is the one that matters: the discarded mode was carrying the *mixedness*, and what remains is pure. Discarding modes is not an operation that can only lose information, because the information may be in the part that is thrown away.
 
@@ -187,7 +187,7 @@ $$
 \mathrm{Tr}_{>m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
 $$
 
-completely positive and trace preserving, with Choi rank $2^{N-m}$. It is neither idempotent nor unital, and it is for that reason a different map from the conditional expectation on which the corpus proved its second law. The second law does not apply: a reduction can raise the entropy of what it keeps — the singlet has $\mathcal{S}=0$ and reduces to $\mathcal{S}=\log 2=0.6931$ — and it can lower it, since $\lvert0\rangle\langle0\rvert\otimes\tfrac12\mathrm{I}$ has $\mathcal{S}=\log 2$ and reduces to $\mathcal{S}=0$. In the corpus's vocabulary the step is refrigeration, exporting entropy to the modes it discards and keeping no ledger.
+completely positive and trace preserving, with Choi rank $2^{N-m}$. It is neither idempotent nor unital, and it is for that reason a different map from the conditional expectation on which the corpus proved its second law. The second law does not apply: a reduction can raise the entropy of what it keeps — the singlet has $\mathcal{S}=0$ and reduces to $\mathcal{S}=\log 2=0.6931$ — and it can lower it, since $\tilde\Pi_{\mathrm{id},0}\otimes\tfrac12\mathrm{I}$ has $\mathcal{S}=\log 2$ and reduces to $\mathcal{S}=0$. In the corpus's vocabulary the step is refrigeration, exporting entropy to the modes it discards and keeping no ledger.
 
 The monotone that survives is relative entropy, by the data-processing inequality, and it needs no unitality. The corpus's second law is the special case of it in which the map is unital and the reference is the maximally mixed state. At a fixed point the step leaves the state invariant, so a pure fixed-point state is carried to a pure state, so the step is an isometry and **the fixed-point vacuum carries no entanglement across any cut**. That is a statement about the state, logically independent of the beta functions, and its contrapositive is a diagnostic: inter-scale entanglement is what a non-trivial flow looks like from the state's side.
 

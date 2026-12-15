@@ -59,9 +59,9 @@ n[U]=\frac{1}{24\pi^2}\int\mathrm d^3x\,\varepsilon_{ijk}\,\mathrm{Tr}\big[(U^{-
 $$
 Gauge transformations with different $n$ cannot be continuously deformed into one another without leaving the set of vacuum configurations.
 
-**The $n$ vacua.** The classical colour vacuum is therefore a set of copies $|n\rangle$, one per winding number, separated by energy barriers. A Euclidean instanton (of the previous article) is a finite-action configuration that interpolates from $|n\rangle$ at $t=-\infty$ to $|n+1\rangle$ at $t=+\infty$; its action is $8\pi^2/g_s^2$. The true quantum vacuum is the theta superposition
+**The $n$ vacua.** The classical colour vacuum is therefore a set of copies $v_n$, one per winding number, separated by energy barriers. A Euclidean instanton (of the previous article) is a finite-action configuration that interpolates from $v_n$ at $t=-\infty$ to $v_{n+1}$ at $t=+\infty$; its action is $8\pi^2/g_s^2$. The true quantum vacuum is the theta superposition
 $$
-|\theta_{\mathrm{QCD}}\rangle=\sum_{n\in\mathbb Z}e^{in\theta_{\mathrm{QCD}}}|n\rangle.
+v_{\theta_{\mathrm{QCD}}}=\sum_{n\in\mathbb Z}e^{in\theta_{\mathrm{QCD}}}v_n.
 $$
 The abelian factor has no analogous winding sectors on $\mathbb R^4$; its vacuum is unique and there is no $\theta_{\mathrm{em}}$.
 

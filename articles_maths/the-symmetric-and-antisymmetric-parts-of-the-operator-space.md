@@ -95,10 +95,10 @@ for anti-self-adjoint $L_1,L_2$, the commutator of two of them is anti-self-adjo
 **The self-adjoint operators are the observables of the operator space.** A self-adjoint operator has real eigenvalues and an orthonormal eigenbasis in the Hilbert–Schmidt form, so
 
 $$
-L=\sum_i\lambda_i\,|X_i\rangle\langle X_i|,
+L=\sum_i\lambda_i\,P_{X_i},\qquad P_{X_i}(Y)=\operatorname{tr}(X_i^{*}Y)\,X_i ,
 $$
 
-with $X_i$ an orthonormal basis of $M_n$. The computation confirms the spectral decomposition at $n=3$ by diagonalising the large matrix of a random self-adjoint operator, and it is the operator-level spectral theorem.
+with $X_i$ an orthonormal basis of $M_n$ and $P_{X_i}$ the rank-one Hilbert–Schmidt operator on $M_n$. The computation confirms the spectral decomposition at $n=3$ by diagonalising the large matrix of a random self-adjoint operator, and it is the operator-level spectral theorem.
 
 **The two halves are orthogonal.** For self-adjoint $S$ and anti-self-adjoint $K$,
 

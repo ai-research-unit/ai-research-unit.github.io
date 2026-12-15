@@ -265,7 +265,7 @@ $$
 b_j=\sum_{\imath}\left(\alpha_{ji}\,a_i-\beta_{ji}\,a_i^\dagger\right).
 $$
 
-The in-vacuum $|0_{\mathrm{in}}\rangle$ is defined by $a_i|0_{\mathrm{in}}\rangle=0$ for all $i$, and the out-vacuum $|0_{\mathrm{out}}\rangle$ by $b_j|0_{\mathrm{out}}\rangle=0$ for all $j$.
+The in-vacuum representative $v_{0,\mathrm{in}}$ is defined by $a_i v_{0,\mathrm{in}}=0$ for all $i$, and the out-vacuum representative $v_{0,\mathrm{out}}$ by $b_j v_{0,\mathrm{out}}=0$ for all $j$; the vacuum state is the rank-one idempotent built from the normalised representative.
 
 ### Consistency Relations
 
@@ -292,7 +292,7 @@ Both were checked on an exact finite model with two in modes and two out modes a
 The physical content of the coefficients is the particle number. Using $b_j=\sum_{\imath}(\alpha_{ji}a_i-\beta_{ji}a_i^\dagger)$ in the in-vacuum,
 
 $$
-\langle 0_{\mathrm{in}}|\,b_j^\dagger b_j\,|0_{\mathrm{in}}\rangle
+\langle b_j^\dagger b_j\rangle_{\tilde\Pi_{\mathrm{id,in}}}
 =\sum_{\imath}\left|\beta_{ji}\right|^2,
 $$
 
@@ -339,19 +339,19 @@ The identification of $|\beta/\alpha|$ with that branch-point factor, and the mo
 
 ### The Vacuum Is a Squeezed State
 
-The exponential ratio $\tanh r_\omega=|\beta/\alpha|=\exp(-\pi\omega/\kappa)$, the squeeze parameter being the mode's thermal rapidity, says that the in-vacuum is a **two-mode squeezed state** over the out modes: the out quantum of frequency $\omega$ on the exterior side is entangled with a partner mode of the same frequency on the other side of the horizon. Writing $|n\rangle_R|n\rangle_L$ for the occupation of the pair,
+The exponential ratio $\tanh r_\omega=|\beta/\alpha|=\exp(-\pi\omega/\kappa)$, the squeeze parameter being the mode's thermal rapidity, says that the in-vacuum is a **two-mode squeezed state** over the out modes: the out quantum of frequency $\omega$ on the exterior side is entangled with a partner mode of the same frequency on the other side of the horizon. Writing $v_{n,R}\otimes v_{n,L}$ for the occupation of the pair,
 
 $$
-|0_{\mathrm{in}}\rangle
-=\frac{1}{\cosh r_\omega}\sum_{n=0}^{\infty}\left(\tanh r_\omega\right)^n|n\rangle_R|n\rangle_L
+v_{0,\mathrm{in}}
+=\frac{1}{\cosh r_\omega}\sum_{n=0}^{\infty}\left(\tanh r_\omega\right)^nv_{n,R}\otimes v_{n,L}
 \quad(\text{bosons}),
 $$
 
 with the fermionic partner
 
 $$
-|0_{\mathrm{in}}\rangle
-=\frac{1}{\sqrt{1+\tanh^2 r_\omega}}\sum_{n=0}^{1}\left(\tanh r_\omega\right)^n|n\rangle_R|n\rangle_L
+v_{0,\mathrm{in}}
+=\frac{1}{\sqrt{1+\tanh^2 r_\omega}}\sum_{n=0}^{1}\left(\tanh r_\omega\right)^nv_{n,R}\otimes v_{n,L}
 \quad(\text{fermions}),
 $$
 

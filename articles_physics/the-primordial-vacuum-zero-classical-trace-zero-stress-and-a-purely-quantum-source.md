@@ -41,7 +41,7 @@ The word is used for three different objects in this corpus, and the physics of 
 | --- | --- | --- | --- |
 | algebraic | the minimal idempotent $\tilde\Pi_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u)$, $\lvert\vec u\rvert=1$ | the algebra $\mathbb{B}$ | one fermionic mode |
 | field-theoretic | the expectation $\langle\Xi\rangle$ | the scalar field's configuration space | the primordial scalar |
-| quantised | the Fock vector $\lvert0\rangle$, with $a(\vec p)\lvert0\rangle=0$ | the Fock space | the quantised field |
+| quantised | the Fock module vector $v_0$, with $a(\vec p)v_0=0$ | the Fock space | the quantised field |
 
 The algebraic vacuum is not the field vacuum, and the difference is not a matter of taste. The idempotent $\tilde\Pi_{\mathrm{id}}(\vec u)$ is a rank-one projector, a zero divisor on the light cone, and a pure state of one fermionic mode; it is established in [The Biquaternion Vacuum as a Minimal Idempotent](the-biquaternion-vacuum-as-a-minimal-idempotent.html). It is not an element of the scalar's configuration space and it is not the value of $\Xi$. A reader who carries the idempotent into this article will look for a nonzero matrix where the answer is the zero matrix.
 

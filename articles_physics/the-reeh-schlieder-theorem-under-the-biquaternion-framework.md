@@ -37,7 +37,7 @@ Cyclicity and separating are proved together, and both use the spectrum conditio
 
 The separating direction is the half the modular structure uses directly, and it is the half the finite algebra cannot supply. Suppose $\tilde Q_3\in\mathcal A(O)$ with $\tilde Q_3\Omega=0$. For a test function $f$ supported near $O$ and a field operator $\tilde Q_1$, consider the vacuum correlation function
 $$
-F(x)=\big\langle\Omega\big|\,\tilde Q_3(x)\,\tilde Q_1\,\big|\Omega\big\rangle,
+F(x)=\big\langle\Omega,\,\tilde Q_3(x)\,\tilde Q_1\Omega\big\rangle,
 \qquad
 \tilde Q_3(x)=\tilde U(x)\tilde Q_3\,\tilde U(x)^{-1}.
 $$
@@ -107,7 +107,7 @@ the classes $\Omega=[e_t]$ and $\vec\Pi_{\mathrm{nil},-}\Omega=[\vec\Pi_{\mathrm
 
 The GNS radical of the vacuum is not trivial, and an explicit element of it is the annihilation operator. Using $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})$ and $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$,
 $$
-\boxed{\;\big\langle\Omega_{\tilde{Ϛ}_{\Psi}}\big|\pi_{\tilde{Ϛ}_{\Psi}}(\vec\Pi_{\mathrm{nil},+})^\dagger\pi_{\tilde{Ϛ}_{\Psi}}(\vec\Pi_{\mathrm{nil},+})\big|\Omega_{\tilde{Ϛ}_{\Psi}}\big\rangle
+\boxed{\;\big\langle\Omega_{\tilde{Ϛ}_{\Psi}},\,\pi_{\tilde{Ϛ}_{\Psi}}(\vec\Pi_{\mathrm{nil},+})^\dagger\pi_{\tilde{Ϛ}_{\Psi}}(\vec\Pi_{\mathrm{nil},+})\Omega_{\tilde{Ϛ}_{\Psi}}\big\rangle
 =2\,\mathrm{Sc}\big(\tilde\Pi_{\mathrm{id},+}\,\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}\big)
 =2\,\mathrm{Sc}\big(\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\big)=0\;}.
 $$

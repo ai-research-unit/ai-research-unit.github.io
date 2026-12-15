@@ -126,7 +126,7 @@ $$
 = \tilde\Pi_{\mathrm{id},000} + \tilde\Pi_{\mathrm{id},111},
 $$
 
-the sum of the idempotents of $|000\rangle$ and $|111\rangle$. The code space is two-dimensional: one logical qubit is encoded in three physical qubits, and the logical states are the superpositions of $|000\rangle$ and $|111\rangle$.
+the sum of the idempotents $\tilde\Pi_{\mathrm{id},000}$ and $\tilde\Pi_{\mathrm{id},111}$. The code space is two-dimensional: one logical qubit is encoded in three physical qubits, and the logical states are supported on the span of the module vectors $v_{000}$ and $v_{111}$.
 
 ### Verification
 

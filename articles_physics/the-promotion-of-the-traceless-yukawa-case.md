@@ -128,7 +128,7 @@ because $\mathbb M$ commutes with $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\math
 
 $$
 S_{F}(p)=\sum_{\imath=1}^{4}\frac{-i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m_{i}}{p^{2}+m_{i}^{2}}\;P_{i},
-\qquad P_{i}=\lvert i\rangle\langle i\rvert,
+\qquad P_{i}=v_i v_i^{\dagger},
 $$
 
 with $m_{i}$ the eigenvalues. So the case's propagator is a sum of four free propagators with four masses and four projectors, and the projectors are the flavour lines'. On $D$: one at $m=-3yv$, three at $m=+yv$.

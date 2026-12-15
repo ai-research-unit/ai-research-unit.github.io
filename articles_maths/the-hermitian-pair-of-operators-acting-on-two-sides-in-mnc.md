@@ -44,7 +44,7 @@ and it is positive semidefinite exactly when $A$ and $B$ are both positive semid
 
 **The extreme case.** A rank-one Hermitian $A$ gives $\operatorname{rank}T_{A,A}=1$: the operator is $X\mapsto(AXA)$ and its image is spanned by the rank-one matrix $A$ itself.
 
-**The count.** The rank-one positive operator $|E_{ij}\rangle\langle E_{ij}|$ is the product $T_{E_{ii},E_{jj}}$, since $E_{ii}YE_{jj}=Y_{ij}E_{ij}$. So the matrix units give the $n^2$ matrix-unit rays of the cone, and every positive two-sided operator is a sum of such rays, not a single one.
+**The count.** The rank-one positive operator $T_{E_{ii},E_{jj}}$ is $Y\mapsto\operatorname{tr}(E_{ij}^{*}Y)E_{ij}$, since $E_{ii}YE_{jj}=Y_{ij}E_{ij}$. So the matrix units give the $n^2$ matrix-unit rays of the cone, and every positive two-sided operator is a sum of such rays, not a single one.
 
 ## Eigenvalues and Singular Values
 
@@ -111,11 +111,11 @@ For Hermitian $A,B$ the spectrum of $T_{A,B}$ matched the pairwise products of t
 
 ## The Cone
 
-**Proposition.** Every positive operator on the Hilbert space $M_n$ is in the two-sided family: it is a sum of rank-one operators $\lvert X\rangle\langle X\lvert$, and $\lvert X\rangle\langle X\lvert=T_{uu^{*},vv^{*}}$ for $X=uv^{*}$.
+**Proposition.** Every positive operator on the Hilbert space $M_n$ is in the two-sided family: it is a sum of rank-one operators $P_X$, where $P_X(Y)=\operatorname{tr}(X^{*}Y)X$ and $P_X=T_{uu^{*},vv^{*}}$ for $X=uv^{*}$.
 
-*Proof.* $T_{uu^{*},vv^{*}}(Y)=uu^{*}Yvv^{*}=u\,(v^{*}Yu)\,v^{*}=\langle uv^{*},Y\rangle\,uv^{*}=\lvert X\rangle\langle X\lvert(Y)$. A positive operator is a sum of rank-one positive ones, and each is a two-sided product with positive semidefinite parameters. $\square$
+*Proof.* $T_{uu^{*},vv^{*}}(Y)=uu^{*}Yvv^{*}=u\,(v^{*}Yu)\,v^{*}=\langle uv^{*},Y\rangle\,uv^{*}=P_X(Y)$. A positive operator is a sum of rank-one positive ones, and each is a two-sided product with positive semidefinite parameters. $\square$
 
-**The extreme rays.** The extreme rays are the $\lvert X\rangle\langle X\lvert$ with $X$ of rank one, parametrised by pairs of rays $(u,v)$ and realised as $T_{uu^{*},vv^{*}}$. The $n^2$ matrix-unit rays $\lvert E_{ij}\rangle\langle E_{ij}\lvert=T_{E_{ii},E_{jj}}$ are the coordinate members of the family.
+**The extreme rays.** The extreme rays are the $P_X$ with $X$ of rank one, parametrised by pairs of rays $(u,v)$ and realised as $T_{uu^{*},vv^{*}}$. The $n^2$ matrix-unit rays $P_{E_{ij}}=T_{E_{ii},E_{jj}}$ are the coordinate members of the family.
 
 **The comparison with the one-sided cone.** The one-sided positive operators are the $L_A$ with $A$ positive, an $n^2$-dimensional section of the cone of the whole operator space; the two-sided cone is the whole cone, of real dimension $n^4$, and the one-sided cone is the image of the positive parameters inside it.
 

@@ -27,9 +27,9 @@ The order. The two-level system, then the box and GIM, then the charm prediction
 The states. A neutral meson that can turn into its antiparticle — $K_{0}$–$\bar K_{0}$, $B_{0}$–$\bar B_{0}$, $B_{s,0}$–$\bar B_{s,0}$, $D_{0}$–$\bar D_{0}$ — is a two-state system described by a non-Hermitian effective Hamiltonian,
 
 $$
-i\frac{d}{dt}\begin{pmatrix}\lvert P_{0}\rangle\\ \lvert\bar P_{0}\rangle\end{pmatrix}
+i\frac{d}{dt}\begin{pmatrix}v_{P_0}\\ v_{\bar P_0}\end{pmatrix}
 =\left[\begin{pmatrix}M&M_{12}\\M_{12}^{*}&M\end{pmatrix}-\frac{i}{2}\begin{pmatrix}\Gamma&\Gamma_{12}\\\Gamma_{12}^{*}&\Gamma\end{pmatrix}\right]
-\begin{pmatrix}\lvert P_{0}\rangle\\ \lvert\bar P_{0}\rangle\end{pmatrix},
+\begin{pmatrix}v_{P_0}\\ v_{\bar P_0}\end{pmatrix},
 $$
 
 with $M_{12}$ and $\Gamma_{12}$ the dispersive and absorptive mixing amplitudes. The eigenvalues are

@@ -31,14 +31,14 @@ The fields in the measure are exactly the nine gauge fields, the nine charged Di
 
 **Connected and 1PI functionals.** Write $Z=e^{iW}$; $-iW$ generates connected correlators. The Legendre transform gives the effective action $\Gamma$, whose second derivative is the full inverse propagator and whose higher derivatives are the 1PI vertices. The loop expansion of $\Gamma$ is the loop expansion of the category.
 
-**Vacuum and stability.** The vacuum-to-vacuum amplitude $\langle0|0\rangle$ is the phase of the path integral. Its imaginary part encodes vacuum decay into real charged pairs; the real part gives the vacuum energy. The theta dependence is in the weight of topological sectors.
+**Vacuum and stability.** The vacuum-to-vacuum amplitude $v_0^{\dagger}v_0$ is the phase of the path integral. Its imaginary part encodes vacuum decay into real charged pairs; the real part gives the vacuum energy. The theta dependence is in the weight of topological sectors.
 
 ## From $Z$ to the S-Matrix
 
 The LSZ reduction strips the external propagators and puts external legs on shell:
 $$
-S_{fi}=\langle f,\mathrm{out}|i,\mathrm{in}\rangle
-=\text{LSZ}\left[\langle0|T\prod\phi_{i}(x_i)\prod\phi_f^*(y_f)|0\rangle\right].
+S_{fi}=\langle v_{f,\mathrm{out}},\,v_{i,\mathrm{in}}\rangle
+=\text{LSZ}\left[\langle T\prod\phi_{i}(x_i)\prod\phi_f^*(y_f)\rangle_{\mathrm{vac}}\right].
 $$
 The $S$-matrix element is $S_{fi}=\delta_{fi}+(2\pi)^4\delta^4(P_f-P_i)\,i\mathcal M_{fi}$. The amplitude $\mathcal M_{fi}$ is read from the Green's function of the external fields:
 - external gluons from $T(G_{a,\mu} G_{b,\nu}\cdots)$ with polarisation vectors;

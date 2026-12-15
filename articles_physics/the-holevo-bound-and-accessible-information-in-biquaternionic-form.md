@@ -104,10 +104,10 @@ a function of the biquaternion norm of the average state alone. This is the case
 
 ### The entropy of the classical-quantum state
 
-The Holevo quantity is the quantum mutual information of a state that records the source index classically. Introduce an orthonormal register $\{|x\rangle\}$ and form
+The Holevo quantity is the quantum mutual information of a state that records the source index classically. Introduce an orthonormal register basis $\{v_x\}$ with idempotents $\tilde\Pi_{\mathrm{id},x}=v_xv_x^{*}$ and form
 
 $$
-\rho_{XQ} = \sum_x p_x\,|x\rangle_{*}\langle x| \otimes \tilde{Ϛ}_{\Psi,x} .
+\rho_{XQ} = \sum_x p_x\,\tilde\Pi_{\mathrm{id},x} \otimes \tilde{Ϛ}_{\Psi,x} .
 $$
 
 This is a **classical-quantum state**: block diagonal in the register, with the quantum states on the diagonal. Its entropies are
@@ -162,7 +162,7 @@ The standard proof has two steps, both of which are theorems about entropy under
 **Step 1: the measurement is a quantum channel.** A measurement with POVM $\{\tilde{\mathcal E}_{\Psi,y}\}$ followed by the recording of the outcome is a completely positive trace-preserving map carrying the quantum state to a classical state. In the Kraus language, choosing any square roots $\tilde M_{\mathrm{kraus},y} = \tilde{\mathcal E}_{\Psi,y}^{1/2}$ gives $\tilde{\mathcal E}_{\Psi,y} = \tilde M_{\mathrm{kraus},y}^{*}\tilde M_{\mathrm{kraus},y}$ and
 
 $$
-Ξ(\tilde{Ϛ}_{\Psi}) = \sum_y 2\,\mathrm{Sc}\bigl(\tilde M_{\mathrm{kraus},y}\tilde{Ϛ}_{\Psi}\tilde M_{\mathrm{kraus},y}^{*}\bigr)\,|y\rangle\langle y| ,
+Ξ(\tilde{Ϛ}_{\Psi}) = \sum_y 2\,\mathrm{Sc}\bigl(\tilde M_{\mathrm{kraus},y}\tilde{Ϛ}_{\Psi}\tilde M_{\mathrm{kraus},y}^{*}\bigr)\,\tilde\Pi_{\mathrm{id},y} ,
 $$
 
 a channel from $\mathbb{B}_{\Psi}$ to the diagonal (commutative) subalgebra of the register, with Kraus rank at most the number of outcomes. The measured classical state is $Ξ(\tilde{Ϛ}_{\Psi}^{\natural})$.
@@ -212,7 +212,7 @@ The projective measurement in the basis $\{\tilde\Pi_{\mathrm{id},\pm}(\vec u_z)
 Let the ensemble be two pure states with equal weights and overlap
 
 $$
-c = \bigl|\langle \tilde{Ξ}_{0}|\tilde{Ξ}_{1}\rangle\bigr| \in [0,1] .
+c = \bigl|\tilde{Ξ}_{0}^{\dagger}\tilde{Ξ}_{1}\bigr| \in [0,1] .
 $$
 
 The average state has Bloch vector of length $c$, so its biquaternion norm is $\tfrac14(1-c^2)e_t$ and
@@ -315,9 +315,9 @@ its proof being the data-processing inequality applied to the measurement channe
 | $H(N) = h\!\left(\tfrac{1+\sqrt{1-4N}}{2}\right)$ | Entropy as a function of the biquaternion norm |
 | $\langle\tilde{Ϛ}_{\Psi}^{\natural}\rangle_{\natural} = \tfrac14(1-\lvert\bar{\vec s}_{\Psi}\rvert^2)e_t$ | Biquaternion norm of the average state |
 | $\xi = H(\langle\tilde{Ϛ}_{\Psi}^{\natural}\rangle_{\natural})$ (pure ensemble) | Holevo quantity as a biquaternion-norm function |
-| $\rho_{XQ} = \sum_x p_x\lvert x\rangle_{*}\langle x\rvert\otimes\tilde{Ϛ}_{\Psi,x}$ | Classical-quantum state, $I(X:Q)=\xi$ |
+| $\rho_{XQ} = \sum_x p_x\,\tilde\Pi_{\mathrm{id},x}\otimes\tilde{Ϛ}_{\Psi,x}$ | Classical-quantum state, $I(X:Q)=\xi$ |
 | $I(X:Y)\leq\xi\leq\log2$ | Holevo bound and qubit ceiling |
-| $c = \lvert\langle\tilde{Ξ}_{0}\rvert\tilde{Ξ}_{1}\rangle_{*}\lvert$ | Overlap of two pure states |
+| $c = \lvert\tilde{Ξ}_{0}^{\dagger}\tilde{Ξ}_{1}\lvert$ | Overlap of two pure states |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |
 
 ## Further Reading

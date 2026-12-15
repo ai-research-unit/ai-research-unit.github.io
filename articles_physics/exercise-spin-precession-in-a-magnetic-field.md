@@ -28,10 +28,10 @@ This is the classic Larmor precession exercise. It exercises the Hamiltonian, th
 
 ### Step 1: The state
 
-The spin-up state along the $x$-axis is the eigenvalue-$+1$ eigenvector of the Pauli matrix $\sigma_1$:
+The spin-up amplitude along the $x$-axis is the eigenvalue-$+1$ eigenvector of the Pauli matrix $\sigma_1$; the pure state is its rank-one idempotent $\tilde\Pi_{\mathrm{id},+x}=v_{+x}v_{+x}^{\dagger}/(v_{+x}^{\dagger}v_{+x})$:
 
 $$
-|+x\rangle = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ 1 \end{pmatrix}.
+v_{+x} = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ 1 \end{pmatrix}.
 $$
 
 ### Step 2: The Hamiltonian
@@ -62,7 +62,7 @@ $$
 The evolved state is
 
 $$
-|\tilde{Ξ}(r'_t)\rangle = T(r'_t)\,|+r_x\rangle = \frac{1}{\sqrt{2}}\begin{pmatrix} \exp(i\theta_{\mathrm{spp}}) \\ \exp(-i\theta_{\mathrm{spp}}) \end{pmatrix}.
+v_{\tilde{Ξ}}(r'_t) = T(r'_t)\,v_{+x} = \frac{1}{\sqrt{2}}\begin{pmatrix} \exp(i\theta_{\mathrm{spp}}) \\ \exp(-i\theta_{\mathrm{spp}}) \end{pmatrix}.
 
 $$
 
@@ -70,16 +70,16 @@ The angle is $\theta_{\mathrm{pwt}}=\omega_L r'_t$: a real frequency times a rea
 
 ### Step 4: The expectation value
 
-The expectation value of $S_x =\frac{1}{4\pi}\sigma_1$ in the state $|\tilde{Ξ}(r'_t)\rangle$ is
+The expectation value of $S_x =\frac{1}{4\pi}\sigma_1$ in the pure state $\tilde\Pi_{\tilde{Ξ}}(r'_t)$ is
 
 $$
-\langle S_x\rangle(r'_t) = \langle\tilde{Ξ}(r'_t)|S_x|\tilde{Ξ}(r'_t)\rangle.
+\langle S_x\rangle(r'_t) = \frac{v_{\tilde{Ξ}}(r'_t)^{\dagger}S_x v_{\tilde{Ξ}}(r'_t)}{v_{\tilde{Ξ}}(r'_t)^{\dagger}v_{\tilde{Ξ}}(r'_t)}.
 $$
 
 Computing the matrix element,
 
 $$
-\langle\tilde{Ξ}(r'_t)|\sigma_1|\tilde{Ξ}(r'_t)\rangle = \frac{1}{2}\left(\exp(-i\theta_{\mathrm{spp}}) \cdot \exp(-i\theta_{\mathrm{spp}}) + \exp(i\theta_{\mathrm{spp}}) \cdot \exp(i\theta_{\mathrm{spp}})\right) = \frac{1}{2}\left(\exp(-i\theta_{\mathrm{pwt}}) + \exp(i\theta_{\mathrm{pwt}})\right) = \cos(\omega_L r'_t).
+\frac{v_{\tilde{Ξ}}(r'_t)^{\dagger}\sigma_1 v_{\tilde{Ξ}}(r'_t)}{v_{\tilde{Ξ}}(r'_t)^{\dagger}v_{\tilde{Ξ}}(r'_t)} = \frac{1}{2}\left(\exp(-i\theta_{\mathrm{spp}}) \cdot \exp(-i\theta_{\mathrm{spp}}) + \exp(i\theta_{\mathrm{spp}}) \cdot \exp(i\theta_{\mathrm{spp}})\right) = \frac{1}{2}\left(\exp(-i\theta_{\mathrm{pwt}}) + \exp(i\theta_{\mathrm{pwt}})\right) = \cos(\omega_L r'_t).
 $$
 
 Therefore

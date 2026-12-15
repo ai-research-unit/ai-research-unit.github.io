@@ -4761,7 +4761,7 @@
 <a href="articles_maths/the-graded-adjoint-action-on-a-module-over-a-clifford-algebra.html">The Graded Adjoint Action on a Module over a Clifford Algebra</a>
 <!-- the adjoint action of a graded module over a clifford algebra; its compatibility with the grading and the sign rule. -->
 
-## Synthesis of Geometry and Analysis
+## Geometric Analysis
 
 ### Theory
 
@@ -7403,6 +7403,68 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 
 <a href="articles_maths/the-tomita-operator-and-the-j-modular-pair-for-the-biquaternion-algebra.html">The Tomita Operator and the J-Modular Pair for the Biquaternion Algebra</a>
 <!-- For a Krein–von Neumann algebra $\mathcal{M}$ on a Krein space $K$ and a $J$-cyclic, $J$-separating vector $\zeta$, the Tomita operator is the antilinear map $S(\Lambda\zeta)=\Lambda^{\dagger}\zeta$; its polar decomposition $S=\jmath\Delta^{1/2}$ produces the $J$-modular operator $\Delta$ and the $J$-modular conjugation $\jmath$, and the flow $\sigma_t(\Lambda)=\Delta^{\mathrm{i}t}\Lambda\Delta^{-\mathrm{i}t}$ is the modular group (*The Indefinite Modular Operator*, *Krein–Tomita–Takesaki Theory*). This article computes the operator for the biquaternion algebra. -->
+
+#### Information Theory
+
+<a href="articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html">Biquaternion Information Theory: States, Entropy and Relative Entropy</a>
+<!-- states in $\mathbb{B}_\Psi$ normalised by $2\,\mathrm{Sc}(\tilde\rho)=1$; purity, the zero-divisor cone and the biquaternion norm; von Neumann entropy in nats and bits; relative entropy and its data-processing inequality; the diagonal Shannon specialization; base conversion. -->
+
+<a href="articles_maths/biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html">Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>
+<!-- completely positive trace-preserving maps on the biquaternion algebra; Kraus operators and Choi rank; Stinespring dilation; unitary channels and the reversible–irreversible dichotomy; unital and non-unital maps; conditional expectations; depolarizing, pinching and rank-one examples. -->
+
+<a href="articles_maths/biquaternion-measurements-povms-effects-and-the-positive-cone.html">Biquaternion Measurements: POVMs, Effects and the Positive Cone</a>
+<!-- effects and finite POVMs; the scalar probability rule; projective measurements and the rank-two obstruction; Naimark dilation with an ancilla of dimension equal to the outcome count; instruments and measurement channels. -->
+
+<a href="articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</a>
+<!-- algebra and module tensor products; $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$; partial trace; Bell idempotents and the central involution; pure two-qubit entanglement and concurrence; copy-index and sector-label distinctions. -->
+
+<a href="articles_maths/biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>
+<!-- subadditivity and strong subadditivity; the balanced two-term and three-term one-excitation three-qubit examples; monogamy of concurrence and tangle; replica moments; the area/cut bound for a chain of qubits. -->
+
+<a href="articles_maths/biquaternion-accessible-information-the-holevo-bound-and-discord.html">Biquaternion Accessible Information: The Holevo Bound and Discord</a>
+<!-- ensembles, average states and the Holevo quantity; accessible information; the Holevo bound via relative-entropy data processing; the qubit ceiling in nats and bits; quantum mutual information and discord. -->
+
+<a href="articles_maths/biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html">Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction</a>
+<!-- the no-cloning argument; Bell-idempotent resources; teleportation and superdense coding; unitary conjugation gates and circuits; Bell idempotents and a worked small error-correcting code. -->
+
+<a href="articles_maths/biquaternion-gibbs-states-and-the-modular-hamiltonian.html">Biquaternion Gibbs States and the Modular Hamiltonian</a>
+<!-- faithful states and the algebra logarithm; Gibbs states and free energy; the finite-dimensional KMS boundary relation; the modular Hamiltonian $K=-\log\tilde\rho$; Umegaki relative entropy; the diagonal two-level example. -->
+
+<a href="articles_maths/biquaternion-thermality-kms-states-and-the-modular-flow.html">Biquaternion Thermality: KMS States and the Modular Flow</a>
+<!-- the KMS analytic-continuation condition; uniqueness of the Gibbs KMS state allowing degenerate Hamiltonians; modular flow and modular conjugation; Tomita operators; Bloch-coordinate rotation; pure-boundary singularity. -->
+
+<a href="articles_maths/biquaternion-temperature-as-a-period-and-thermal-time.html">Biquaternion Temperature as a Period and Thermal Time</a>
+<!-- inverse temperature as the circumference of the thermal circle; periodicity and reflection of analytically continued correlation functions; Matsubara frequencies; modular flow normalised to thermal parameter $\beta$. -->
+
+<a href="articles_maths/biquaternion-information-thermodynamics-erasure-work-and-the-demon.html">Biquaternion Information Thermodynamics: Erasure, Work and the Demon</a>
+<!-- finite-dimensional Hamiltonians, Gibbs states and free energy; erasure channels and the Landauer cost $\beta^{-1}\ln 2$ per bit; work under unitary and non-unitary channels; the Maxwell-demon record ledger. -->
+
+<a href="articles_maths/biquaternion-entropy-rates-and-tensor-powers.html">Biquaternion Entropy Rates and Tensor Powers</a>
+<!-- tensor powers of the algebra and module; consistent translation-invariant state families; subadditivity across a cut and the Fekete entropy-rate limit; the classical Shannon–McMillan–Breiman diagonal specialization. -->
+
+<a href="articles_maths/biquaternion-large-deviations-and-the-rate-function.html">Biquaternion Large Deviations and the Rate Function</a>
+<!-- biquaternion-valued random variables; log-moment generating functions and the Legendre–Fenchel rate function; Cramér and Gärtner–Ellis; Sanov's theorem on a diagonal Peirce alphabet; the noncommuting caveat. -->
+
+<a href="articles_maths/biquaternion-asymptotic-tensor-rank-and-the-asymptotic-spectrum.html">Biquaternion Asymptotic Tensor Rank and the Asymptotic Spectrum</a>
+<!-- tensor rank and flattenings; submultiplicativity and asymptotic rank; restriction order; spectral points and Strassen's asymptotic spectrum; separation of tensor rank from state entanglement. -->
+
+<a href="articles_maths/biquaternion-spectral-points-and-the-restriction-order.html">Biquaternion Spectral Points and the Restriction Order</a>
+<!-- index sets and tensor placements; the restriction preorder; monotone multiplicative spectral points; the simple-tensor indicator; the spectral functional $H=a\log_2\sigma$ and the sum bound. -->
+
+<a href="articles_maths/biquaternion-description-length-and-prefix-codes.html">Biquaternion Description Length and Prefix Codes</a>
+<!-- the Peirce binary alphabet; Kraft's inequality and the source-coding theorem; diagonal-state coding; finite-model MDL and redundancy; Kolmogorov complexity as a general invariant. -->
+
+<a href="articles_maths/biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html">Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</a>
+<!-- binary Peirce block codes; Hamming, Singleton and Gilbert–Varshamov bounds; asymptotic rate; the binary symmetric channel capacity; classical-quantum channels and the Holevo capacity bound. -->
+
+<a href="articles_maths/biquaternion-method-of-types-and-the-counting-of-errors.html">Biquaternion Method of Types and the Counting of Errors</a>
+<!-- type classes and their binomial/multinomial counts; exponential type probabilities; finite-$n$ Sanov form; multiple error classes and the ternary entropy; the commuting-measurement scope. -->
+
+<a href="articles_maths/biquaternion-shearers-inequality-and-the-entropy-method.html">Biquaternion Shearer’s Inequality and the Entropy Method</a>
+<!-- Shearer's inequality for covering families; the Peirce measurement-record realization; Kahn's independent-set bound via the entropy method; comparison with quantum strong subadditivity. -->
+
+<a href="articles_maths/biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss</a>
+<!-- coordinate lattices for $\mathbb{B}\cong\mathbb{C}^4$; congruence modulo $2^q$; dyadic rounding and packing estimates; bit loss and the congruence fraction $\beta=b/(b+q)$; scope as coordinate accounting, not entanglement entropy. -->
 
 ### Geometry
 

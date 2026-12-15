@@ -292,13 +292,13 @@ difference. The check is the energy.
 The propagator is the vacuum expectation of the time-ordered product:
 
 $$
-\Delta(x-y)=\langle0|Th(x)h(y)|0\rangle .
+\Delta(x-y)=\langle Th(x)h(y)\rangle_{\mathrm{vac}} .
 $$
 
 The mode expansion gives the contraction:
 
 $$
-\langle0|Th(x)h(y)|0\rangle
+\langle Th(x)h(y)\rangle_{\mathrm{vac}}
 =\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{2\omega_k}
 \left(e^{-ik(x-y)}\theta(x_{0}-y_{0})+e^{ik(x-y)}\theta(y_{0}-x_{0})\right).
 $$

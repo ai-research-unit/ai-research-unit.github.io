@@ -242,7 +242,7 @@ $$
 so that a scale-free classical theory acquires a mass scale in the quantum theory through the same coefficient that governs the running. The proton mass is the matrix element of that trace:
 
 $$
-m_p=\frac{1}{2m_p}\langle p|\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}|p\rangle .
+m_p=\frac{1}{2m_p}\sum_{\imath}\varepsilon_{\imath}\langle T_{\imath\imath}\rangle_p .
 $$
 
 The number, and what it denies. Lattice QCD puts the quark-mass contribution to the nucleon mass at a few per cent of $m_p=3.07\times10^{-20}$ — of order $1\%$ for the $u$ and $d$ current masses alone, nearer $5\%$ once the pion–nucleon sigma term is used — with the rest in the energy of the strong field and in the conformal anomaly, which are two distinct lines of the same decomposition. The proton is not made of quark masses; it is made of the energy of the strong field that binds them, and the coefficient that governs the anomalous part of that energy is $b_0$. This is why the proton mass is of order $\Lambda$ and not of order the quark masses, and why the ratio $m_p/\Lambda_3=938/142=6.6$ of two energies is a number the lattice computes rather than a coincidence.

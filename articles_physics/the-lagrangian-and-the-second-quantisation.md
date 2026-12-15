@@ -153,7 +153,7 @@ $$
 | $\chi_a,\ (C^{-1})_{ab}$ | Constraints and the inverse of their bracket matrix (Dirac bracket) |
 | $\frac{2\pi}{i}[\,,\,]$ | The promotion's commutator |
 | $a_{\imath},\ a_{\imath}^{\dagger}$ | Annihilation and creation operators, after promotion |
-| $\lvert 0\rangle$ | The vacuum, annihilated by every $a_{\imath}$ |
+| $v_0$ | The vacuum, annihilated by every $a_{\imath}$ |
 | $Q=\int j_{r'_t}$ | Charge, an operator after promotion |
 
 ## Further Reading
