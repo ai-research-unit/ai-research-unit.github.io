@@ -77,12 +77,12 @@
 
 <h2 id="introduction">Introduction</h2>
 <p>One group acts on both sectors of the algebra, and the two sectors are not the same space. A unit-norm element acts by congruence on a four-momentum and on a state, and in both cases it preserves the biquaternion norm. That single fact is the whole reason the word Lorentz appears on both sides of the corpus. It is also the whole reason a careless table inverts the physics: the group preserves the norm, so the norm is the invariant in both sectors, and every quantity that runs is a coordinate of a space the group does not leave alone.</p>
-<p>The two spaces differ in kind. On the material sector the element is a four-vector, and the congruence moves its tip along a line of Minkowski space. On the informational sector the element is a state, the normalisation fixes one coordinate, and the congruence moves that coordinate too, so the state leaves the slice it was defined on. The reader who takes "the group is shared" to mean "the spaces are the same" will conclude that purity is a velocity. The conclusion is wrong, and the error is exactly one step: the step from an action on a cone to an action on a section of it.</p>
-<p>The article makes the step explicit. It gives the linear isometry that carries the Hermitian sector onto Minkowski space, proves that the congruence is a Lorentz transformation there, and then shows what the group does to the slice: it moves the weight, so the action on states is projective. It then separates the two metrics the ball carries. The Klein metric is the one the group preserves, and the Bures metric is not, and no boost is a Bures isometry except through its rotational part. That separation is the technical content behind the slogan of the title.</p>
+<p>The two spaces differ in kind. On the material sector the element is a four-vector of $\mathbb{B}_{\Phi}$, and the congruence moves it along the sector's null geometry. On the informational sector the element is a state, the normalisation fixes one coordinate, and the congruence moves that coordinate too, so the state leaves the slice it was defined on. The reader who takes "the group is shared" to mean "the spaces are the same" will conclude that purity is a velocity. The conclusion is wrong, and the error is exactly one step: the step from an action on a cone to an action on a section of it.</p>
+<p>The article makes the step explicit. It states the Lorentzian norm and signature on the Hermitian sector, proves that the congruence is a Lorentz transformation of its coefficients, and then shows what the group does to the slice: it moves the weight, so the action on states is projective. It then separates the two metrics the ball carries. The Klein metric is the one the group preserves, and the Bures metric is not, and no boost is a Bures isometry except through its rotational part. That separation is the technical content behind the slogan of the title.</p>
 <p>The findings are stated in advance.</p>
 <ol>
 <li>The norm on the two sectors is one polynomial. On $\mathbb{B}_{\Psi}$ it reads $h_t^2-\lvert\vec h\rvert^2$ with signature $(1,3)$; on $\mathbb{B}_{\Phi}$ it reads $-E^2+\lvert\vec p\rvert^2$ with signature $(3,1)$. Multiplication by $i$ carries one plane onto the other and negates the form, so the two automorphism groups are the same group.</li>
-<li>The state is a four-vector, exactly. The map $\tilde Q\mapsto(h_t,\vec h)$ is a linear isometry of $(\mathbb{B}_{\Psi},N)$ onto $\mathbb{R}^{1,3}$. A state is $\tfrac12(1,\vec s_{\Psi})$, the interior of the future cone intersected with the hyperplane $2\,\mathrm{Sc}=1$.</li>
+<li>The state is an element of the Hermitian sector, and its norm is the Lorentzian form $N(\tilde Q)=h_t^2-\lvert\vec h\rvert^2$. A state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, the interior of the future cone intersected with the hyperplane $2\,\mathrm{Sc}=1$; its coefficients are $h_t=\tfrac12$ and $\vec h=\tfrac12\vec s_{\Psi}$.</li>
 <li>The congruence is a Lorentz transformation and it does not preserve the hyperplane. A boost sends $2\,\mathrm{Sc}$ to $\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\,s_{\parallel}$, so the doubled scalar part leaves one; only after dividing by it does the image land on the ball again, and then its radius has moved.</li>
 <li>Two metrics live on the ball and only one belongs to the group. The Klein metric is preserved to $1.7\times10^{-15}$ over a hundred draws; the Bures metric changes under a boost, by $0.224$ on the sample pair given below. The polar split $U=LR$ says why: $R$ is a Bures isometry and $L$ is not.</li>
 <li>The Wigner angle is one number read twice. It is the rotational part of a product of two boosts, it is the residual rotation of the ball, and it is relational: no single state registers it.</li>
@@ -155,31 +155,31 @@ because the natural conjugation is complex-linear and commutes with multiplicati
 </tr>
 </tbody>
 </table></div>
-<h2 id="the-state-is-a-four-vector">The State Is a Four-Vector</h2>
-<h3 id="the-map">The map</h3>
-<p><strong>The coordinates of the sector are the coordinates of Minkowski space, and the identification is an isometry.</strong> Define
+<h2 id="the-state-and-the-sector-norm">The State and the Sector Norm</h2>
+<h3 id="the-norm-of-the-sector">The norm of the sector</h3>
+<p><strong>The coefficients of the sector are a real four-component list, and the norm is a Lorentzian quadratic form.</strong> An element is $\tilde Q=h_te_t+i\vec h$ with real coefficients $h_t$ and $\vec h$; the list $(h_t,\vec h)$ displays those coefficients and is not a second object. By the first computation of the previous section,
 $$
-\mathsf{X}:\ \tilde Q=h_te_t+i\vec h\ \longmapsto\ (h_t,\vec h)\in\mathbb{R}^{1,3},
+N(\tilde Q)=h_t^2-\lvert\vec h\rvert^2,
 $$
-with the Minkowski form $t^2-\lvert\vec x\rvert^2$. The map is real-linear and bijective, and by the first computation of the previous section it satisfies $N(\tilde Q)=t^2-\lvert\vec x\rvert^2$ at $\mathsf{X}(\tilde Q)=(t,\vec x)$. Verified on a hundred random Hermitian elements, worst deviation $8.9\times10^{-16}$.</p>
-<p>On a state the map reads one line. For $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$,
+a nondegenerate form of signature $(1,3)$ on $\mathbb{B}_{\Psi}$. Verified on a hundred random Hermitian elements, worst deviation $8.9\times10^{-16}$.</p>
+<p>On a state the same computation reads one line. For $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, the coefficients are $h_t=\tfrac12$ and $\vec h=\tfrac12\vec s_{\Psi}$, so
 $$
-\mathsf{X}(\tilde{Ϛ}_{\Psi})=\tfrac12\bigl(1,\vec s_{\Psi}\bigr),\qquad N(\tilde{Ϛ}_{\Psi})=\tfrac14\bigl(1-\lvert\vec s_{\Psi}\rvert^2\bigr),
+N(\tilde{Ϛ}_{\Psi})=\tfrac14\bigl(1-\lvert\vec s_{\Psi}\rvert^2\bigr),
 $$
-so the impurity is a quarter of the squared Minkowski length of the state's four-vector. Verified on a hundred states, worst deviation $2.8\times10^{-17}$.</p>
+and the impurity is a quarter of that squared form. Verified on a hundred states, worst deviation $2.8\times10^{-17}$.</p>
 <h3 id="the-cone-and-the-slice">The cone and the slice</h3>
 <p>The state space is a section of the cone, and that is the whole of the difficulty. The condition $N&gt;0$ cuts the interior of the cone; the condition $h_t&gt;0$ selects its future half; the normalisation $h_t=\tfrac12$ cuts that half by a hyperplane. The section is the open ball
 $$
 \mathbb{B}^{3}=\{\vec s_{\Psi}\in\mathbb{R}^{3}:\lvert\vec s_{\Psi}\rvert&lt;1\},
 $$
 the centre is the maximally mixed state, and the boundary is the set of pure states. The boundary is not part of the ball and is not reached: it is the null cone of the sector, where $N=0$.</p>
-<p>The four-vector of a state is therefore half of a future-pointing timelike vector of unit Minkowski length. The factor $\tfrac12$ is the normalisation, the direction is the state, and the length is one by construction. Nothing else in the sector carries information: two states differ by their direction and by nothing else.</p>
+<p>The element of a state is therefore a future-pointing timelike element normalised by $h_t=\tfrac12$. The factor $\tfrac12$ is the normalisation, the direction is the state, and the norm is read from the coefficients. Nothing else in the sector carries information: two states differ by their direction and by nothing else.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>the object</th>
 <th>the element</th>
-<th>the four-vector</th>
+<th>the coefficients</th>
 <th>the condition</th>
 </tr>
 </thead>
@@ -187,39 +187,39 @@ the centre is the maximally mixed state, and the boundary is the set of pure sta
 <tr>
 <td>the maximally mixed state</td>
 <td>$\tfrac12e_t$</td>
-<td>$\tfrac12(1,\vec 0)$</td>
+<td>$h_t=\tfrac12,\ \vec h=0$</td>
 <td>$\lvert\vec s_{\Psi}\rvert=0$</td>
 </tr>
 <tr>
 <td>a mixed state</td>
 <td>$\tfrac12(e_t+i\vec s_{\Psi})$</td>
-<td>$\tfrac12(1,\vec s_{\Psi})$</td>
+<td>$h_t=\tfrac12,\ \vec h=\tfrac12\vec s_{\Psi}$</td>
 <td>$0&lt;\lvert\vec s_{\Psi}\rvert&lt;1$</td>
 </tr>
 <tr>
 <td>a pure state</td>
 <td>$\tfrac12(e_t+i\vec u)$</td>
-<td>$\tfrac12(1,\vec u)$</td>
+<td>$h_t=\tfrac12,\ \vec h=\tfrac12\vec u$</td>
 <td>$\lvert\vec s_{\Psi}\rvert=1$, null</td>
 </tr>
 <tr>
 <td>a four-momentum</td>
 <td>$iE e_t+\vec p$</td>
-<td>$(iE,\vec p)$</td>
+<td>$Q_t=iE,\ \vec Q=\vec p$</td>
 <td>$N=-m^2$</td>
 </tr>
 </tbody>
 </table></div>
-<p>The fourth row is the material analogue and it is not the same object. The material element's four-vector has an imaginary temporal component and a fixed negative length; the state's has a real temporal component and a positive length. The two are related by the factor $i$ of the previous section and by nothing else.</p>
+<p>The fourth row is the material analogue and it is not the same object. The material element has an imaginary temporal coefficient and a fixed negative norm; the state's has a real temporal coefficient and a positive norm. The two are related by the factor $i$ of the previous section and by nothing else.</p>
 <h2 id="the-congruence-on-the-slice">The Congruence on the Slice</h2>
 <h3 id="the-boost-in-components">The boost in components</h3>
-<p><strong>A boost acts on the four-vector by the Lorentz formula, and this is a computation, not an analogy.</strong> Let $\tilde U=\cosh(\theta_{\mathrm{rap}}/2)e_t+i\sinh(\theta_{\mathrm{rap}}/2)\vec u$ with $\vec u$ a real unit vector, and let $\tilde Q=h_te_t+i\vec h$. Write $h_{\parallel}=\vec h\cdot\vec u$ and $\vec h_{\perp}=\vec h-h_{\parallel}\vec u$. Then
+<p><strong>A boost acts on the element by the Lorentz formula on its coefficients, and this is a computation, not an analogy.</strong> Let $\tilde U=\cosh(\theta_{\mathrm{rap}}/2)e_t+i\sinh(\theta_{\mathrm{rap}}/2)\vec u$ with $\vec u$ a real unit vector, and let $\tilde Q=h_te_t+i\vec h$. Write $h_{\parallel}=\vec h\cdot\vec u$ and $\vec h_{\perp}=\vec h-h_{\parallel}\vec u$. Then
 $$
 \mathrm{Cg}_{\tilde U}(\tilde Q)=\bigl(h_t\cosh\theta_{\mathrm{rap}}+h_{\parallel}\sinh\theta_{\mathrm{rap}}\bigr)e_t
 +i\bigl(h_{\parallel}\cosh\theta_{\mathrm{rap}}+h_t\sinh\theta_{\mathrm{rap}}\bigr)\vec u
 +i\vec h_{\perp},
 $$
-which is the Lorentz transformation of $(h_t,\vec h)$ along $\vec u$: the temporal component mixes with the parallel one, the perpendicular one is untouched. Verified on a hundred random boosts and states, worst deviation $1.8\times10^{-15}$.</p>
+which is the Lorentz transformation of the coefficient list $(h_t,\vec h)$ along $\vec u$: the temporal coefficient mixes with the parallel one, the perpendicular one is untouched. Verified on a hundred random boosts and states, worst deviation $1.8\times10^{-15}$.</p>
 <p>On a state the formula is the same formula with $h_t=\tfrac12$. The image is
 $$
 \mathrm{Cg}_{\tilde U}(\tilde{Ϛ}_{\Psi})=\tfrac12\Bigl[\bigl(\cosh\theta_{\mathrm{rap}}+s_{\parallel}\sinh\theta_{\mathrm{rap}}\bigr)e_t
@@ -233,7 +233,7 @@ where $s_{\parallel}=\vec s_{\Psi}\cdot\vec u$. The doubled scalar part of the i
 <p>The action on states is the action on the cone, read on a section. A congruence carries the future cone to itself, because it preserves $N$ and the sign of $h_t$ on the component of the identity. It therefore carries rays of the cone to rays. A state is a ray with a chosen representative, and the representative must be chosen again after the map has been applied. That is what "projective" means here, and it is not a defect: it is the definition of the Klein model, in which the points of the ball are the rays of the cone and the isometry group is the group of the cone.</p>
 <p>So the two clauses of the title have precise content. The group is one group. The space of states is the projectivised cone, not the cone. A linear action on the cone becomes a projective action on the ball, and the radius of the ball is not a coordinate the group preserves but a coordinate of the representative it discards.</p>
 <h2 id="the-slice-is-not-preserved">The Slice Is Not Preserved</h2>
-<h3 id="math122-runs">$2\,\mathrm{Sc}$ runs</h3>
+<h3 id="math129-runs">$2\,\mathrm{Sc}$ runs</h3>
 <p><strong>The doubled scalar part of the image is a function of the rapidity, and it is not one except at the identity.</strong> For the centre, $s_{\parallel}=0$ and
 $$
 2\,\mathrm{Sc}\,\mathrm{Cg}_{\tilde U}(\tilde{Ϛ}_{\Psi})=\cosh\theta_{\mathrm{rap}},\qquad
@@ -464,7 +464,7 @@ with $\xi_{\mathrm{pot}}$ the angle between the two axes. Verified on a hundred 
 <p><strong>It does not give a dynamics.</strong> A congruence is reversible and preserves the norm; an evolution that changes the norm, which is every thermalisation, is not a congruence. The group therefore describes the frames in which a state may be read, not the process by which it changes. The companion article on the thermal path states the consequence: no orbit of the group is a thermalisation.</p>
 <p>It does not give a scale. The algebra carries no scale through the material sector and carries no mass scale. The mass of a particle enters as the value of the norm, $-m^2$, and not as a parameter of the algebra; the temperature enters as the modulus of the Hamiltonian's vector part. Both are imported, and the corpus records the absence as an open question.</p>
 <h2 id="summary">Summary</h2>
-<p>The group is one group and the spaces are two. The congruence by a unit-norm element preserves the biquaternion norm in both sectors. On the material sector that is the Lorentz transformation of a four-vector in Minkowski space. On the informational sector it is the same Lorentz transformation of the four-vector $\tfrac12(1,\vec s_{\Psi})$, followed by a projection, because the normalisation is a coordinate and not an invariant.</p>
+<p>The group is one group and the spaces are two. The congruence by a unit-norm element preserves the biquaternion norm in both sectors. On the material sector that is the Lorentz transformation of an element of $\mathbb{B}_{\Phi}$. On the informational sector it is the same Lorentz transformation of the coefficients of $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, followed by a projection, because the normalisation is a coordinate and not an invariant.</p>
 <p><strong>The invariant is the norm and everything else runs.</strong> The norm of the element is fixed by the congruence; the doubled scalar part, the radius and the entropy of the projected state all move, and they move monotonically. An observer who reports the entropy of the projected state reports a frame-dependent number, and the invariant content of the pair is the norm that the observer did not compute.</p>
 <p>The ball carries two metrics and only one belongs to the group. The Klein metric is preserved and the Bures metric is not. The polar split $U=LR$ says why: $R$ is an isometry of both and $L$ of one. The Wigner angle is the rotational part of a product of boosts, it is the same number in both sectors because the group element is one element, and it is relational because no single state registers a rotation.</p>
 <p>What the sharing buys is a dictionary with a fixed grammar. The group tells which quantities may be compared across frames and which may not. It identifies purity with speed for the velocity states and for no other family, it does not supply a dynamics, and it does not supply a scale.</p>
@@ -494,8 +494,8 @@ with $\xi_{\mathrm{pot}}$ the angle between the two axes. Verified on a hundred 
 <td>the congruence $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$</td>
 </tr>
 <tr>
-<td>$\mathsf{X}$</td>
-<td>the isometry $\tilde Q=h_te_t+i\vec h\mapsto(h_t,\vec h)$</td>
+<td>$\tilde Q=h_te_t+i\vec h$</td>
+<td>a Hermitian element and its real coefficients $h_t,\vec h$</td>
 </tr>
 <tr>
 <td>$\tilde{Ϛ}_{\Psi}$</td>

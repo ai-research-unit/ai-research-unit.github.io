@@ -82,9 +82,9 @@
 <p>$$
 \boxed{\;
 \mathcal L_{\mathrm{gf}}
-=-\frac{1}{2\xi_W}\bigl|\partial_{\mu} W_{\pm,\mu}\bigr|^2
--\frac{1}{2\xi_Z}(\partial_{\mu} Z_\mu)^2
--\frac{1}{2\xi_A}(\partial_{\mu} A_\mu)^2,
+=-\frac{1}{2\xi_W}\bigl|\partial_{\imath} W_{\pm,\imath}\bigr|^2
+-\frac{1}{2\xi_Z}(\partial_{\imath} Z_\imath)^2
+-\frac{1}{2\xi_A}(\partial_{\imath} A_\imath)^2,
 \qquad
 \text{5 propagator types, 4 ghost pairs, 1 parameter } \zeta\;}
 $$</p>
@@ -92,9 +92,9 @@ $$</p>
 <h2 id="mode-expansions">Mode Expansions</h2>
 <p>After symmetry breaking the free fields expand as:</p>
 <ul>
-<li>$W_{\pm,\mu}$: $p^2=M_W^2$, three polarisations, expansion with polarisation vectors $\epsilon_{\lambda,\mu}(p)$, $p_{\mu}\epsilon_{\mu,\lambda}=0$;</li>
-<li>$Z_\mu$: $p^2=M_Z^2$, three polarisations;</li>
-<li>$A_\mu$: $p^2=0$, two transverse polarisations;</li>
+<li>$W_{\pm,\imath}$: $p^2=M_W^2$, three polarisations, expansion with polarisation vectors $\epsilon_{\lambda,\imath}(p)$, $p_{\imath}\epsilon_{\imath,\lambda}=0$;</li>
+<li>$Z_\imath$: $p^2=M_Z^2$, three polarisations;</li>
+<li>$A_\imath$: $p^2=0$, two transverse polarisations;</li>
 <li>$h$: $p^2=m_h^2$, one real scalar mode;</li>
 <li>the three Goldstones $G_{\pm},G_{0}$: $p^2=\zeta M_{W,Z}^2$ in an $R_\xi$ gauge, unphysical.</li>
 </ul>
@@ -103,8 +103,8 @@ $$</p>
 <p>The gauge-fixing terms before the neutral rotation are</p>
 <p>$$
 \mathcal L_{\mathrm{gf}}^{(W,B)}
-=-\frac{1}{2\xi_W}(\partial_{\mu} W_{a,\mu})^2
--\frac{1}{2\xi_B}(\partial_{\mu} B_\mu)^2 .
+=-\frac{1}{2\xi_W}(\partial_{\imath} W_{a,\imath})^2
+-\frac{1}{2\xi_B}(\partial_{\imath} B_\imath)^2 .
 $$</p>
 <p>After the rotation to $(Z,A)$ they become the three terms displayed above, with parameters $\xi_W,\xi_Z,\xi_A$. The Goldstone masses are</p>
 <p>$$
@@ -228,16 +228,16 @@ D_{ij}(p)=\frac{P_{ij}}{\Pi-M^2}+\frac{\zeta L_{ij}}{\Pi-\zeta M^2}
 $$</p>
 <p>in the spatial-components notation; the covariant form is</p>
 <p>$$
-D_{\mu\nu}(p)=\frac{-i}{p^2-M^2+i\varepsilon}
-\left(g_{\mu\nu}-\frac{p_\mu p_\nu}{p^2}\right)
+D_{\imath\jmath}(p)=\frac{-i}{p^2-M^2+i\varepsilon}
+\left(\delta_{\imath\jmath}-\frac{p_\imath p_\jmath}{p^2}\right)
 +\frac{-i}{p^2-\zeta M^2+i\varepsilon}
-\frac{p_\mu p_\nu}{p^2}\left(1-\zeta\right)
+\frac{p_\imath p_\jmath}{p^2}\left(1-\zeta\right)
 $$</p>
-<p>up to conventions. The first term has the physical pole at $p^2=M^2$; the second term has the gauge-dependent pole at $p^2=\zeta M^2$. At $\zeta=1$ the propagator is diagonal in Lorentz indices with denominator $p^2-M^2$; at $\zeta=0$ it is transverse; at $\zeta\to\infty$ it reduces to the Proca form $(-i)(g_{\mu\nu}-p_\mu p_\nu/M^2)/(p^2-M^2)$.</p>
+<p>up to conventions. The first term has the physical pole at $p^2=M^2$; the second term has the gauge-dependent pole at $p^2=\zeta M^2$. At $\zeta=1$ the propagator is diagonal in Lorentz indices with denominator $p^2-M^2$; at $\zeta=0$ it is transverse; at $\zeta\to\infty$ it reduces to the Proca form $(-i)(\delta_{\imath\jmath}-p_\imath p_\jmath/M^2)/(p^2-M^2)$.</p>
 <p>The photon propagator is the $\zeta_A$ family</p>
 <p>$$
-D_{AA,\mu\nu}(p)=\frac{-i}{p^2+i\varepsilon}
-\left(g_{\mu\nu}-(1-\zeta_A)\frac{p_\mu p_\nu}{p^2}\right),
+D_{AA,\imath\jmath}(p)=\frac{-i}{p^2+i\varepsilon}
+\left(\delta_{\imath\jmath}-(1-\zeta_A)\frac{p_\imath p_\jmath}{p^2}\right),
 $$</p>
 <p>with the physical pole at $p^2=0$ and the gauge-dependent longitudinal part. The Goldstone propagator is $i/(p^2-\zeta M^2+i\varepsilon)$ for the charged and neutral Goldstones; the ghost propagator is $i/(p^2-\zeta M^2+i\varepsilon)$ with the opposite sign for Grassmann loops; the Higgs propagator is $i/(p^2-m_h^2+i\varepsilon)$. These are the five types: massive vector, photon, Goldstone, ghost and physical scalar. The massive vector type is realised by $W_{+},W_{-},Z$; the Goldstone type by $G_{\pm},G_{0}$; the ghost type by the four ghost pairs; the photon type by $A$; the scalar type by $h$.</p>
 <h2 id="gauge-fixing-brst-and-independence-of-the-gauge-parameter">Gauge Fixing, BRST and Independence of the Gauge Parameter</h2>
@@ -246,9 +246,9 @@ $$</p>
 <p>The gauge-fixing terms for the massive vectors contain the Goldstone fields. In the broken basis a convenient choice is</p>
 <p>$$
 \mathcal L_{\mathrm{gf}}
-=-\frac{1}{2\xi_W}\left|\partial_{\mu} W_{\pm,\mu}-\xi_W M_W G_{\pm}\right|^2
--\frac{1}{2\xi_Z}\left(\partial_{\mu} Z_\mu-\xi_Z M_Z G_{0}\right)^2
--\frac{1}{2\xi_A}(\partial_{\mu} A_\mu)^2.
+=-\frac{1}{2\xi_W}\left|\partial_{\imath} W_{\pm,\imath}-\xi_W M_W G_{\pm}\right|^2
+-\frac{1}{2\xi_Z}\left(\partial_{\imath} Z_\imath-\xi_Z M_Z G_{0}\right)^2
+-\frac{1}{2\xi_A}(\partial_{\imath} A_\imath)^2.
 $$</p>
 <p>The cross terms between $\partial\cdot W$ and $G$ cancel the mixed kinetic term between the longitudinal vector and the Goldstone in the quadratic action. The Goldstone masses become $\xi_W M_W^2$ and $\xi_Z M_Z^2$, and the vector propagators have the second pole at the same values. In the unitary gauge $\xi\to\infty$ the Goldstones and ghosts decouple and the vector propagator becomes the Proca form; in the Feynman–'t Hooft gauge $\xi=1$ the propagators are diagonal and the Goldstone masses equal the vector masses.</p>
 <h2 id="what-is-absent-and-what-the-promotion-does-not-add">What Is Absent and What the Promotion Does Not Add</h2>

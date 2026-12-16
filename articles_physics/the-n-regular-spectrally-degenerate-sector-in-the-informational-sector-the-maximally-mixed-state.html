@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The N-Regular, Spectrally Degenerate Sector in the Informational Sector: The Maximally Mixed State — Biquaternion Universe</title>
+  <meta name="description" content="The cell on the informational slice is defined by and. Since, the second condition forces, and the first then forces. So">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-n-regular-spectrally-degenerate-sector-in-the-informational-sector-the-maximally-mixed-state"><strong>The N-Regular, Spectrally Degenerate Sector in the Informational Sector: The Maximally Mixed State</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-n-regular-spectrally-degenerate-sector-in-the-informational-sector-the-maximally-mixed-state_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The cell $\Sigma_{10}$ on the informational slice is defined by $N\neq0$ and $B^{2}=0$. Since $B^{2}=-\lvert\vec h\rvert^{2}$, the second condition forces $\vec h=0$, and the first then forces $h_t\neq0$. So</p>
+<p>$$
+\Sigma_{10}\cap\mathbb{B}_{\Psi}
+=\left\{h_te_t\ :\ h_t\in\mathbb{R}^{\times}\right\}.
+$$</p>
+<p>It is the scalar line $\mathbb{R}e_t$ with the origin removed: real dimension one inside the four-dimensional Hermitian slice.</p>
+<p>On the line the characteristic polynomial has a double root,</p>
+<p>$$
+\eta_{\pm}=h_t,
+$$</p>
+<p>so the two eigenvalues coincide. The element is a scalar multiple of the identity, and in the algebra's vocabulary it is the informational part of the scaled-unipotent sector.</p>
+<p><strong>On the state slice</strong> unit trace fixes $h_t=\tfrac12$:</p>
+<p>$$
+\tilde Q=\tfrac12e_t=\tfrac12\left(e_t+i\vec 0\right).
+$$</p>
+<p>This is the single state with Bloch vector $\vec s=0$: the centre of the Bloch ball. It has $N=\tfrac14$ and $B^{2}=0$; its spectrum is the double root $\{\tfrac12,\tfrac12\}$; its linear entropy is $\tfrac12$, the maximum on the ball. The cell $\Sigma_{10}$ of the full slice is a line, but the state slice meets it in one point, the maximally mixed state.</p>
+<p><strong>The name.</strong> <em>Maximally mixed</em> is a reading on the state slice: the state has equal weights and no direction. The full cell is the line of scalar multiples; only one of its points is a state. On the full slice the line also contains elements with $h_t&lt;0$ and non-unit trace; those are not states.</p>
+<p><strong>The exceptional point is not on the line.</strong> The full complex stratum $\Sigma_{10}$ has a Jordan face of elements $c(e_t+\vec\Pi_{\mathrm{nil}})$ with non-zero complex nilpotent $\vec\Pi_{\mathrm{nil}}$. That face does not meet the Hermitian slice: $B^{2}=-\lvert\vec h\rvert^{2}=0$ forces $\vec h=0$, and then there is no nilpotent part. The exceptional point of the mixed-state regime is reached only after complexifying; the maximally mixed state is a Hermitian point, not an exceptional point.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Mathematical Content</th>
+<th>Source Mathematical Article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the scaled-unipotent sector: the scalar line and the Jordan face</td>
+<td><a href="../articles_maths/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html">The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements</a></td>
+</tr>
+<tr>
+<td>the definition of the two predicates and the four sectors</td>
+<td><a href="../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html">Relations between the N Norm and Spectral Regularity and Degeneracy</a></td>
+</tr>
+<tr>
+<td>the restriction to the informational slice and the state slice</td>
+<td><a href="relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices.html">The Two Indefinite Slices, Dimensions, Mass and Purity</a></td>
+</tr>
+<tr>
+<td>the state reading and the Bloch ball</td>
+<td><a href="states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a></td>
+</tr>
+<tr>
+<td>the exceptional point of a boosted state</td>
+<td><a href="the-exceptional-point-of-a-boosted-state.html">The Exceptional Point of a Boosted State</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-line-and-its-spectrum">The Line and Its Spectrum</h2>
+<p>On the line $B^{2}=0$ and $N=h_t^{2}$. The characteristic polynomial is $(\zeta-h_t)^{2}$, so the spectrum is the double root $h_t$. The two spectral idempotents coincide in the limit of coinciding eigenvalues; the element has one shape at every scale.</p>
+<p>The point $h_t=0$ is removed: it is the origin, the apex $\Sigma_{00}$, not a point of this cell. The cell is the punctured scalar line; its two components are $h_t&gt;0$ and $h_t&lt;0$.</p>
+<p><strong>The state slice.</strong> A state requires positivity and trace one. On the line, positivity is $h_t\ge0$ and trace one is $2h_t=1$, so the only state is $h_t=\tfrac12$. The centre is the unique state in the cell $\Sigma_{10}$ and the unique state of maximal entropy on the ball.</p>
+<h2 id="the-maximally-mixed-state">The Maximally Mixed State</h2>
+<p>The state $\tfrac12e_t$ has no direction: $\vec h=0$, so there is no unit vector to point along and no preferred axis. It is invariant under every rotation of the Bloch ball, and it is the unique state with that property: if a state $\tfrac12(e_t+i\vec s)$ is fixed by every rotation, then $\vec s=0$.</p>
+<p>Its weights are equal, $\tfrac12$ and $\tfrac12$. Its norm is $N=\tfrac14$, the product of the two weights, and is maximal among states (a product of two positive numbers summing to one is at most one quarter). Its linear entropy is $S_{\mathrm{lin}}=2N=\tfrac12$, the maximum. Its purity is $\tfrac12$, the minimum.</p>
+<p><strong>A fixed point, not an exceptional point.</strong> Rotations fix the centre; boosts do not move it off the ball in the state reading, and in the linear algebra it is a scalar multiple of the identity, commuting with every element. The exceptional point of a complexified boosted state is a different object: a non-diagonalisable element of the complex stratum, not the centre.</p>
+<h2 id="the-interpretations">The Interpretations</h2>
+<h3 id="i16l-the-centre-is-the-unique-maximally-mixed-state">I.16.l — The Centre Is the Unique Maximally Mixed State</h3>
+<p>On the state slice the cell $\Sigma_{10}$ is the single point $\tfrac12e_t$. It is the state with equal weights, zero Bloch vector and maximal linear entropy. The line of the full slice meets the state slice in this one point.</p>
+<h3 id="i16m-a-double-eigenvalue-means-no-direction">I.16.m — A Double Eigenvalue Means No Direction</h3>
+<p>The two eigenvalues coincide at $\tfrac12$. The state has no polarisation axis, no pure component and no preferred direction. Every rotation of the ball fixes it.</p>
+<h3 id="i16n-the-centre-is-the-unique-rotation-fixed-state">I.16.n — The Centre Is the Unique Rotation-Fixed State</h3>
+<p>A state is fixed by every rotation of the Bloch ball exactly when its vector part vanishes. The centre is therefore the unique rotation-invariant state and the unique state of maximal symmetry.</p>
+<h3 id="i16o-the-exceptional-point-is-not-the-centre">I.16.o — The Exceptional Point Is Not the Centre</h3>
+<p>The Jordan face of the complex stratum needs a complex nilpotent; the Hermitian slice has $B^{2}=-\lvert\vec h\rvert^{2}$, which vanishes only at $\vec h=0$, and with $\vec h=0$ there is no nilpotent part. The exceptional point is not a Hermitian state and not the maximally mixed state.</p>
+<h2 id="the-limits">The Limits</h2>
+<p>The centre is a state in the state slice and a point of the line in the full slice. The word <em>maximally mixed</em> is a statement about the ball and its entropy; the full line contains non-positive scalar multiples that are not states. The cell supplies no dynamics and no measurement.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\Sigma_{10}\cap\mathbb{B}_{\Psi}=\{h_te_t:h_t\in\mathbb{R}^{\times}\}$, the punctured scalar line, real dimension $1$.</li>
+<li>Its spectrum is the double root $\{h_t,h_t\}$; the element is the scaled unipotent $h_te_t$.</li>
+<li>On the state slice the cell reduces to $\tfrac12e_t$: the centre of the Bloch ball, equal weights, zero direction, maximal linear entropy.</li>
+<li>The centre is the unique state fixed by every rotation of the ball.</li>
+<li>The exceptional point of the complex stratum is not on the Hermitian slice and is not the centre.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>the cell $N\neq0$, $B^{2}=0$</td>
+</tr>
+<tr>
+<td>$h_te_t$</td>
+<td>a scalar Hermitian element</td>
+</tr>
+<tr>
+<td>$N=h_t^{2}$</td>
+<td>the norm on the line</td>
+</tr>
+<tr>
+<td>$B^{2}=0$</td>
+<td>the vanishing vector square</td>
+</tr>
+<tr>
+<td>$\tfrac12e_t$</td>
+<td>the maximally mixed state, the centre</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil}}$</td>
+<td>a complex nilpotent, absent from the slice</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<p><a href="introduction-to-the-spectral-strata-and-the-n-norm-in-the-informational-sector.html">Introduction to the Spectral Strata and the N Norm in the Informational Sector</a> introduces the cell and the state slice. <a href="the-n-regular-spectrally-regular-sector-in-the-informational-sector-mixed-and-polarised-states.html">The N-Regular, Spectrally Regular Sector in the Informational Sector: Mixed and Polarised States</a> reads the interior adjacent to the centre; <a href="the-n-degenerate-spectrally-regular-sector-in-the-informational-sector-pure-states.html">the boundary</a> reads the pure sphere. <a href="the-exceptional-point-of-a-boosted-state.html">The Exceptional Point of a Boosted State</a> treats the complex exceptional point.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

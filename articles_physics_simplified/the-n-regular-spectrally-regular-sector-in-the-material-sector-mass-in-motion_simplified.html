@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The N-Regular, Spectrally Regular Sector in the Material Sector: Mass in Motion (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The cell on the material slice is the set,, open and dense of real dimension; it has a timelike branch and a spacelike branch, and mass in motion…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-n-regular-spectrally-regular-sector-in-the-material-sector-mass-in-motion-simplified"><strong>The N-Regular, Spectrally Regular Sector in the Material Sector: Mass in Motion (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-n-regular-spectrally-regular-sector-in-the-material-sector-mass-in-motion.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The cell $\Sigma_{11}$ on the material slice is the set $\vec p\neq0$, $p_0^{2}\neq\lvert\vec p\rvert^{2}$, open and dense of real dimension $4$; it has a timelike branch $N&lt;0$ and a spacelike branch $N&gt;0$, and <em>mass in motion</em> names the first branch only.</p>
+<p><strong>Symbols:</strong> $\tilde P_\Phi=i p_0e_t+\vec p$; $N=-p_0^{2}+\lvert\vec p\rvert^{2}$; $B^{2}=\lvert\vec p\rvert^{2}$; $\eta_{\pm}=i(p_0\pm\lvert\vec p\rvert)$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-set">1. The set</h3>
+<p>The excluded sets are the rest line $\vec p=0$ and the light cone $p_0^{2}=\lvert\vec p\rvert^{2}$; both have empty interior, so the complement is open and dense in the four-dimensional slice.</p>
+<h3 id="2-the-two-branches">2. The two branches</h3>
+<p>$N&lt;0$ is timelike: $m^{2}=-N=p_0^{2}-\lvert\vec p\rvert^{2}$. $N&gt;0$ is spacelike: $\ell^{2}=N=\lvert\vec p\rvert^{2}-p_0^{2}$ is a proper length. Both answer yes to both predicates and lie in one cell. The name <em>mass in motion</em> reads the timelike branch; the spacelike branch has no mass in the particle sense and no rest frame.</p>
+<h3 id="3-the-spectrum">3. The spectrum</h3>
+<p>The roots are $\eta_{\pm}=i(p_0\pm\lvert\vec p\rvert)$, distinct, non-zero and purely imaginary. On the future timelike branch $p_0=E&gt;0$,</p>
+<p>$$
+\eta_{\pm}=i\,m\,e^{\pm\theta_{\mathrm{rap}}},\qquad \cosh\theta_{\mathrm{rap}}=E/m,\quad \sinh\theta_{\mathrm{rap}}=\lvert\vec p\rvert/m.
+$$</p>
+<p>Sum, difference, product and ratio are twice the energy, twice the momentum, minus the mass squared and $e^{2\theta_{\mathrm{rap}}}$. The algebraic name of the cell is apotent.</p>
+<h3 id="4-boost-and-wall">4. Boost and wall</h3>
+<p>A boost preserves $N$ and moves $B^{2}$. At the single rapidity $\theta=\operatorname{artanh}(\lvert\vec p\rvert/E)$ the momentum vanishes and the element lands on the rest line $\Sigma_{10}$; rest is a boundary point and a limit, not an interior point of the open cell. The spacelike branch has no rest frame.</p>
+<h3 id="5-sum-of-two-null-momenta">5. Sum of two null momenta</h3>
+<p>For future-directed null momenta $N(\tilde P_1+\tilde P_2)=-2E_1E_2(1-\cos\theta)$. Parallel rays sum to null, equal antiparallel rays sum to a multiple of $e_t$, every other pair sums to a point of $\Sigma_{11}$. The mass belongs to the sum, not to the parts.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The source table, I.15.f–I.15.k, the numerical checks, the eigenbasis and the detailed boost and product arguments. Kept: the set and its two branches, the spectrum in both forms, the boost wall, the rest-as-limit statement, the sum formula and the distinction between the cell and the name <em>mass in motion</em>.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

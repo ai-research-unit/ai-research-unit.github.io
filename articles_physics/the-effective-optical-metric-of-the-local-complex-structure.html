@@ -86,7 +86,7 @@ of inertia $(3,1)$, so the framework reads a Lorentzian metric off the algebra r
 <p>Throughout, the algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^2=-e_t$, and central $i$. The material sector is $\mathbb{B}_{\Phi}$ with $\tilde R_\Phi=i r'_{t}\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ and norm $\langle\tilde R_\Phi\rangle_{\natural}=\tilde R_\Phi\tilde{R}_\Phi^{\natural}=\sum_{\imath} Q_{\imath}^2$. The framework's local metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$ on the four $Q_{\imath}$, and its interval is $(i\,dr'_t)^2+dr_x^2+dr_y^2+dr_z^2=-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$, whose one minus is the square of the $i$ in $Q_t=i q'_t$. Read in the time coordinate $t'$, with $r'_t=c\,t'$, it is $-c^2\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2$. The medium speed is $c=1/\sqrt{\epsilon\mu}$, the vacuum speed one, and the refractive index $n=1/c$.</p>
 <h2 id="the-optical-metric-of-a-medium">The Optical Metric of a Medium</h2>
 <h3 id="gordons-construction">Gordon's construction</h3>
-<p>Maxwell's equations in a medium with permittivity $\epsilon$ and permeability $\mu$ have the same form as in vacuum with a different metric. Gordon's observation is that for a dielectric of index $n$ moving with four-velocity $v_{\imath}$, the field equations in the medium are equivalent to the vacuum field equations in the effective metric
+<p>Maxwell's equations in a medium with permittivity $\epsilon$ and permeability $\mu$ have the same form as in vacuum with a different metric. Gordon's observation is that for a dielectric of index $n$ moving with material four-velocity element $\tilde V_\Phi=v_t e_t+\sum_{\imath} v_{\imath}\vec e_{\imath}$ and coefficient list $v_{\imath}$, the field equations in the medium are equivalent to the vacuum field equations in the effective metric
 $$
 g_{\mathrm{J},\imath\jmath}=\delta_{\imath\jmath}+\left(1-\frac{1}{n^2}\right)v_{\imath} v_{\jmath} ,
 \qquad
@@ -94,7 +94,7 @@ g_{\mathrm{J},\imath\jmath}=\delta_{\imath\jmath}+\left(1-\frac{1}{n^2}\right)v_
 $$
 Here $\delta_{\imath\jmath}=(1,1,1,1)$ is the unit metric on the four $Q_{\imath}$, and the metric is a quadratic form in those, $\sum_{\imath,\jmath}g_{\mathrm J,\imath\jmath}Q_{\imath} Q_{\jmath}$; the intervals are written below in the real coordinates $(r'_t,r_x,r_y,r_z)$, with $Q_t=i q'_t$ and $c=1$ in this section. The light rays of the medium are the null geodesics of $g_{\mathrm{J}}$, and the medium's index and velocity are read off from the geometry. The two features that matter here are the <strong>conformal factor</strong> attached to the velocity direction and the <strong>off-diagonal drag terms</strong> produced when $v_i\neq0$.</p>
 <h3 id="the-static-case">The static case</h3>
-<p>For a medium at rest, $v_{\imath}=(i,0,0,0)$ and $v_tv_t=-1$, so the interval of $g_{\mathrm J}$ is
+<p>For a medium at rest, $\tilde V_\Phi=i e_t$ has coefficient list $v_{\imath}=(i,0,0,0)$, and $v_tv_t=-1$, so the interval of $g_{\mathrm J}$ is
 $$
 -\frac{1}{n^2}\,d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2 .
 $$
@@ -129,7 +129,7 @@ and these are the terms responsible for the Fresnel drag of light in moving matt
 <h3 id="anisotropy-and-birefringence-one-scale-cannot-carry-two-indices">Anisotropy and birefringence: one scale cannot carry two indices</h3>
 <p>A birefringent medium has two refractive indices. The corpus's chiral medium is exactly of this kind: the Drude–Born–Fedorov relations give two indices $n_\pm(\omega)$, and the two circular polarisations propagate with different wave numbers (<em>Electromagnetism in Media: The Local Complex Structure at Work</em>). The framework's local complex structure carries <strong>one</strong> scalar $c$, hence one index, hence one optical metric.</p>
 <p>The same loss appears for an anisotropic crystal, whose dielectric tensor $\epsilon_{ij}$ has three principal values: no single conformal factor reproduces a metric whose spatial part is not isotropic. The local complex structure is a rescaling of the time axis, so it can always be written as a conformal factor of the time direction and never as an anisotropy of the spatial directions. The interpretation is therefore one-metric optics: it covers the isotropic static medium and nothing beyond it, and the two-index case is owned by the chiral article rather than by a metric.</p>
-<h3 id="the-sign-pattern-math86-is-a-wick-rotation-of-the-local-structure">The sign pattern: $\epsilon\mu&lt;0$ is a Wick rotation of the local structure</h3>
+<h3 id="the-sign-pattern-math88-is-a-wick-rotation-of-the-local-structure">The sign pattern: $\epsilon\mu&lt;0$ is a Wick rotation of the local structure</h3>
 <p>The conversion of the local complex structure is $c^2=1/(\epsilon\mu)$, and its sign is the sign of $\epsilon\mu$. Two regimes follow, and the difference is a change of the sign pattern of the interval read in the time coordinate:</p>
 <div class="table-scroll"><table>
 <thead>
@@ -173,7 +173,7 @@ $$
 <h2 id="checks">Checks</h2>
 <ol>
 <li><strong>The interval.</strong> $(i\,dr'_t)^2+dr_x^2+dr_y^2+dr_z^2=i^2d{r'_t}^2+d\vec r^2=-d{r'_t}^2+d\vec r^2$: one minus among four terms, inertia $(3,1)$.</li>
-<li><strong>The rest metric.</strong> At $v_{\imath}=(i,0,0,0)$ with $v_{\imath} v_{\imath}=-1$, $g_{\mathrm{J},tt}=1+(1-1/n^2)(-1)=1/n^2$, so the Gordon interval is $-(1/n^2)d{r'_t}^2+d\vec r^2$.</li>
+<li><strong>The rest metric.</strong> At rest, $\tilde V_\Phi=i e_t$ has coefficient list $v_{\imath}=(i,0,0,0)$ with $v_{\imath} v_{\imath}=-1$, $g_{\mathrm{J},tt}=1+(1-1/n^2)(-1)=1/n^2$, so the Gordon interval is $-(1/n^2)d{r'_t}^2+d\vec r^2$.</li>
 <li><strong>The cone.</strong> $-(d{r'_t}^2/n^2)+d\vec r^2=0$ gives $|d\vec r/dr'_t|=1/n=c$, the medium's coordinate light speed.</li>
 <li><strong>The agreement.</strong> With $n=1/c$, $1/n^2=c^2$; the framework's interval and Gordon's are the same quadratic form at $n=1.00$, $1.50$, $2.00$ and $3.30$, to $10^{-14}$ or better.</li>
 <li><strong>The scale identity.</strong> $n=1/c$, equivalently $c=1/n$: the algebra's single scale is the index.</li>

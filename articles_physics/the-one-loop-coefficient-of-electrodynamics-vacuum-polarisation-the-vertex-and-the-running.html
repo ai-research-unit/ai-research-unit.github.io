@@ -114,12 +114,12 @@ subtraction is dimensional regularisation's.</p>
 <tbody>
 <tr>
 <td>the fermion bubble on the photon line</td>
-<td>$\Pi_{\mu\nu}(k)$</td>
+<td>$\Pi_{\imath\jmath}(k)$</td>
 <td>the photon propagator, hence the charge</td>
 </tr>
 <tr>
 <td>the triangle</td>
-<td>$\Gamma_\mu(p,p')$</td>
+<td>$\Gamma_\imath(p,p')$</td>
 <td>the vertex, hence the magnetic moment</td>
 </tr>
 <tr>
@@ -146,20 +146,20 @@ of the regulator slot. Written as a table, the one-loop content of the category 
 </thead>
 <tbody>
 <tr>
-<td>$\Pi_{\mu\nu}$</td>
-<td>$(k_\mu k_\nu-k^{2}g_{\mu\nu})\,\delta\Pi$</td>
+<td>$\Pi_{\imath\jmath}$</td>
+<td>$(k_\imath k_\jmath-k^{2}g_{\imath\jmath})\,\delta\Pi$</td>
 <td>$Z_3$</td>
 <td>the running, the Uehling potential</td>
 </tr>
 <tr>
-<td>$\Gamma_\mu$</td>
-<td>$iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,\delta\Gamma$</td>
+<td>$\Gamma_\imath$</td>
+<td>$iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,\delta\Gamma$</td>
 <td>$Z_1$</td>
 <td>$F_2(0)$, the anomalous moment</td>
 </tr>
 <tr>
 <td>$\Sigma$</td>
-<td>$\delta m+\delta Z_2\,(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)$</td>
+<td>$\delta m+\delta Z_2\,(i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m)$</td>
 <td>$Z_2,\ \delta m$</td>
 <td>the mass's scale dependence</td>
 </tr>
@@ -172,12 +172,12 @@ and the three divergent objects to two constants — which is why the loop is ca
 <h2 id="the-vacuum-polarisation">The Vacuum Polarisation</h2>
 <p>The one-loop photon self-energy is the fermion bubble,</p>
 <p>$$
-\Pi_{\mu\nu}(k)=-8\pi^{2}e^{2}\int \mathrm d^{4}p\,\;
-\mathrm{tr}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,S(p)\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\,S(p-k)\bigr],
+\Pi_{\imath\jmath}(k)=-8\pi^{2}e^{2}\int \mathrm d^{4}p\,\;
+\mathrm{tr}\bigl[iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,S(p)\,iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\,S(p-k)\bigr],
 $$</p>
 <p>and the trace leaves a transverse tensor times a scalar integral.</p>
-<p><strong>The trace.</strong> With $S(p)=i(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m)/(p^{2}-m^{2})$ the trace is
-$4[2p_\mu p_\nu-p_\mu k_\nu-p_\nu k_\mu+g_{\mu\nu}(m^{2}-p^{2}+p\cdot k)]$. The $p_\mu p_\nu$ term carries the
+<p><strong>The trace.</strong> With $S(p)=i(i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m)/(p^{2}-m^{2})$ the trace is
+$4[2p_\imath p_\jmath-p_\imath k_\jmath-p_\jmath k_\imath+g_{\imath\jmath}(m^{2}-p^{2}+p\cdot k)]$. The $p_\imath p_\jmath$ term carries the
 divergence, and the rest reorganises, after the shift below, into the transverse projector times a scalar. That is the
 whole of the tensor algebra; no separate cancellation is needed, because the projector is the only rank-two tensor
 available that vanishes at $k=0$.</p>
@@ -228,7 +228,7 @@ computes the potential and its atomic effect.</p>
 <h2 id="the-vertex">The Vertex</h2>
 <p>The vertex correction is</p>
 <p>$$
-\Gamma_\mu(p,p')=iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,F_1(q^{2})+\frac{iS_{\mu\nu}q_\nu}{2m}F_2(q^{2}),
+\Gamma_\imath(p,p')=iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,F_1(q^{2})+\frac{iS_{\imath\jmath}q_\jmath}{2m}F_2(q^{2}),
 $$</p>
 <p>with $q=p'-p$. The two form factors are the charge and the magnetic moment, and at one loop</p>
 <p>$$
@@ -238,7 +238,7 @@ F_2(0)=\alpha_u.
 $$</p>
 <p><strong>The form factors' division of labour.</strong> $F_1$ multiplies the structure the tree vertex already has, so it is the
 charge's correction and its value at $q^{2}=0$ is the wavefunction renormalisation. $F_2$ multiplies a structure the
-tree vertex does not have, $S_{\mu\nu}q_\nu$, which is a magnetic moment; its value at $q^{2}=0$ is therefore a new
+tree vertex does not have, $S_{\imath\jmath}q_\jmath$, which is a magnetic moment; its value at $q^{2}=0$ is therefore a new
 number, not a correction to an old one. That division is why the moment is the cleaner test: $F_1(0)$ is tied to
 $Z_2$, and $F_2(0)$ is tied to nothing and is a pure prediction.</p>
 <p><strong>The magnetic moment.</strong> $F_2(0)$ is the anomalous moment, $a=(g-2)/2=\alpha_u=1.1614\times10^{-3}$. It is the
@@ -246,7 +246,7 @@ one-loop coefficient's most precise test, and the measured value agrees to twelv
 three-loop terms are added. The one-loop term alone is $0.116$ per cent of the moment; the two-loop term is
 $-0.328\,478\,965(2\alpha_u)^{2}$, smaller by a factor $2\alpha_u\approx2.3\times10^{-3}$, and the three-loop term
 smaller again. The coefficient $1/(2m)$ in front of the second structure is the same one that fixes $g=2$ at tree
-level and is untouched by the renormalisation; the Ward identity $q_\mu\Gamma_{\mu}=0$ forces the divergent part onto
+level and is untouched by the renormalisation; the Ward identity $q_\imath\Gamma_{\imath}=0$ forces the divergent part onto
 the first structure, so nothing divergent reaches the second and the anomaly is finite with no counterterm of its own.</p>
 <p><strong>The infrared.</strong> $F_1$ has an infrared logarithm, because the vertex with a soft photon exchanged is not
 infrared-finite by itself. The logarithm cancels against the bremsstrahlung's when the two are added, and the sum is
@@ -274,7 +274,7 @@ $$</p>
 <h2 id="the-self-energy">The Self-Energy</h2>
 <p>The fermion self-energy corrects the propagator,</p>
 <p>$$
-S'(p)=\frac{i}{i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m-\Sigma(p)},
+S'(p)=\frac{i}{i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m-\Sigma(p)},
 $$</p>
 <p>and its divergent part is absorbed by $Z_2$ and $\delta m$. The finite part is the mass's scale dependence, and the
 mass's anomalous dimension is proportional to $m$: a massless fermion stays massless.</p>
@@ -322,7 +322,7 @@ calculation of the same kind or an input from a category the projection deleted,
 <ol>
 <li>The objects. Three: bubble, triangle, self-energy.</li>
 <li>The independent constants. Two: $Z_3$ and $Z_2$; $Z_1=Z_2$.</li>
-<li>The trace. $4[2p_\mu p_\nu-p_\mu k_\nu-p_\nu k_\mu+g_{\mu\nu}(m^{2}-p^{2}+p\cdot k)]$, transverse afterwards.</li>
+<li>The trace. $4[2p_\imath p_\jmath-p_\imath k_\jmath-p_\jmath k_\imath+g_{\imath\jmath}(m^{2}-p^{2}+p\cdot k)]$, transverse afterwards.</li>
 <li>The parameter integral. Weight $\int_0^1x(1-x)=\tfrac16$.</li>
 <li>The constant. $\int_0^1x(1-x)\ln[x(1-x)]=-\tfrac{5}{18}$, giving $-\tfrac53$.</li>
 <li>The polarisation. $\frac{2\pi\alpha_u}{3\pi}(\ln(k^{2}/m^{2})-\frac53)$ at large $k^{2}$.</li>

@@ -190,7 +190,7 @@ $$</p>
 <h3 id="why-the-third-power-vanishes-for-spin-one">Why the Third Power Vanishes for Spin One</h3>
 <p>The identity $(\tilde S_{\Psi,\mathrm{adj},3})^3=\tilde S_{\Psi,\mathrm{adj},3}$ deserves a remark, because it is the algebraic fingerprint of the triple. For a generator of the spin-$s$ representation the eigenvalues are $-s,-s+1,\dots,s$, and the polynomial that annihilates the generator on the representation — the minimal polynomial — is $\prod_{s_z=-s}^{s}(\tilde S_{\Psi,\mathrm{adj},3}-s_z)$ of degree $2s+1$. For $s=1$ this is $\tilde S_{\Psi,\mathrm{adj},3}(\tilde S_{\Psi,\mathrm{adj},3}-1)(\tilde S_{\Psi,\mathrm{adj},3}+1)=(\tilde S_{\Psi,\mathrm{adj},3})^3-\tilde S_{\Psi,\mathrm{adj},3}$. The adjoint action on a three-dimensional space can be checked against this: the residual of $(\tilde S_{\Psi,\mathrm{adj},3})^3-\tilde S_{\Psi,\mathrm{adj},3}$ was zero. A trace-free $3\times3$ matrix with eigenvalues $\pm1,0$ and unit normalization is a spin-one generator, and the adjoint action produces one.</p>
 <h2 id="the-internal-and-orbital-parts-of-angular-momentum">The Internal and Orbital Parts of Angular Momentum</h2>
-<p>It is worth being precise about what the adjoint action is the action <em>on</em>. A field in the material sector is a map $\tilde{Ξ}:\mathbb{R}^{1,3}\to\mathbb{B}_{\Phi}$; its value at a point is a material biquaternion, and a rotation acts on it in two ways: on the point, through the argument, and on the value, through the adjoint action. The total angular momentum is the sum of the two,</p>
+<p>It is worth being precise about what the adjoint action is the action <em>on</em>. A field in the material sector is a map $\tilde{Ξ}:\mathbb{B}_{\Phi}\to\mathbb{B}_{\Phi}$; its value at a point is a material biquaternion, and a rotation acts on it in two ways: on the point, through the argument, and on the value, through the adjoint action. The total angular momentum is the sum of the two,</p>
 <p>$$
 \tilde S_{\Psi,\mathrm{tot},k}=\tilde L_{\imath}+\tilde S_{\Psi,k},
 \qquad
@@ -223,13 +223,13 @@ $$</p>
 <h3 id="bosonic-modes">Bosonic Modes</h3>
 <p>An integer-spin field is quantized with commutators, not anticommutators. The mode expansion carries one oscillator pair for each of the $2s+1$ polarizations at each momentum,</p>
 <p>$$
-Ξ_{\mathrm{fop}}(x) = \int\!\frac{d^3p}{h^{3}}A_{\nu_\Phi}
+Ξ_{\mathrm{fop}}(x) = \int\!\frac{d^3p}{h^{3}}A_{\jmath_\Phi}
 \sum_{r=1}^{2s+1}\left[
 \xi_r(\vec p)\,a_{\mathrm{fop},r}(\vec p)\,\exp(-i\theta_{\mathrm{pwp}})
 + \xi_{r}^{*}(\vec p)\,a_{\mathrm{fop},r}^{\dagger}(\vec p)\,\exp(+i\theta_{\mathrm{pwp}})
 \right],
 $$</p>
-<p>where $A_{\nu_\Phi}^{2}=\frac{1}{2\omega_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of a frequency is a half power of the base units.</p>
+<p>where $A_{\jmath_\Phi}^{2}=\frac{1}{2\omega_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of a frequency is a half power of the base units.</p>
 <p>Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.</p>
 <p>with polarization labels $\xi_r$ and mode operators satisfying</p>
 <p>$$

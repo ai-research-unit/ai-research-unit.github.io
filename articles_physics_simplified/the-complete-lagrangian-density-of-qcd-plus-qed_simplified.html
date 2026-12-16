@@ -78,26 +78,26 @@
 <p><strong>Claim.</strong> The complete QCD+QED density is two curvature squares, one covariant Dirac term for six coloured quarks and three charged leptons with nine Dirac masses, and the theta term, with twelve parameters and no scalar or weak sector.</p>
 <p>$$
 \mathcal L_{\mathrm{QCD+QED}}
-=-\frac14 G_{a,\mu\nu}G_{a,\mu\nu}
--\frac14 F_{\mu\nu}F_{\mu\nu}
+=-\frac14 G_{a,\imath\jmath}G_{a,\imath\jmath}
+-\frac14 F_{\imath\jmath}F_{\imath\jmath}
 +\sum_{f}\bar q_f(\mathbf D-m_f)q_f
 +\sum_{\alpha}\bar\ell_\alpha(\mathbf D-m_\alpha)\ell_\alpha
-+\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
++\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}.
 $$</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-definitions">1. Definitions</h3>
 <p>With $T_{a}=\lambda_{a}/2$, $a=1,\dots,8$, $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$:
 $$
-G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s f_{abc}G_{b,\mu} G_{c,\nu},
+G_{a,\imath\jmath}=\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath}+g_s f_{abc}G_{b,\imath} G_{c,\jmath},
 \qquad
-F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu,
+F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath,
 $$
 $$
-D_\mu q_f=\left(\partial_\mu-i g_s T_{a} G_{a,\mu}-i e Q_f A_\mu\right)q_f,
+D_\imath q_f=\left(\partial_\imath-i g_s T_{a} G_{a,\imath}-i e Q_f A_\imath\right)q_f,
 \qquad
-D_\mu\ell_\alpha=\left(\partial_\mu-i e Q_\alpha A_\mu\right)\ell_\alpha.
+D_\imath\ell_\alpha=\left(\partial_\imath-i e Q_\alpha A_\imath\right)\ell_\alpha.
 $$
-The charges are $Q_{u,c,t}=+\tfrac23$, $Q_{d,s,b}=-\tfrac13$, $Q_{e,\mu,\tau}=-1$.</p>
+The charges are $Q_{u,c,t}=+\tfrac23$, $Q_{d,s,b}=-\tfrac13$, $Q_{e,\imath,\tau}=-1$.</p>
 <h3 id="2-the-five-blocks-and-their-contents">2. The five blocks and their contents</h3>
 <div class="table-scroll"><table>
 <thead>
@@ -110,12 +110,12 @@ The charges are $Q_{u,c,t}=+\tfrac23$, $Q_{d,s,b}=-\tfrac13$, $Q_{e,\mu,\tau}=-1
 <tbody>
 <tr>
 <td>colour curvature</td>
-<td>$-\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}$</td>
+<td>$-\tfrac14G_{a,\imath\jmath}G_{a,\imath\jmath}$</td>
 <td>gluon propagator, three- and four-gluon vertices</td>
 </tr>
 <tr>
 <td>photon curvature</td>
-<td>$-\tfrac14F_{\mu\nu}F_{\mu\nu}$</td>
+<td>$-\tfrac14F_{\imath\jmath}F_{\imath\jmath}$</td>
 <td>photon propagator, no self-coupling</td>
 </tr>
 <tr>
@@ -137,9 +137,9 @@ The charges are $Q_{u,c,t}=+\tfrac23$, $Q_{d,s,b}=-\tfrac13$, $Q_{e,\mu,\tau}=-1
 </table></div>
 <p>There are no photon self-vertices, no mixed photon–gluon self-vertices, no scalar and no four-fermion terms at dimension four.</p>
 <h3 id="3-the-twelve-parameters">3. The twelve parameters</h3>
-<p>$g_s$, $e$, nine masses $m_u,m_d,m_s,m_c,m_b,m_t,m_e,m_\mu,m_\tau$, and $\theta_{\mathrm{QCD}}$. With $\tilde G_{a,\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}G_{a,\rho\sigma}$, the theta normalisation makes its integral $32\pi^2$ times an integer.</p>
+<p>$g_s$, $e$, nine masses $m_u,m_d,m_s,m_c,m_b,m_t,m_e,m_\mu,m_\tau$, and $\theta_{\mathrm{QCD}}$. With $\tilde G_{a,\imath\jmath}=\tfrac12\varepsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$, the theta normalisation makes its integral $32\pi^2$ times an integer.</p>
 <h3 id="4-what-is-not-in-the-density">4. What is not in the density</h3>
-<p>The gauge-fixing terms $-\frac1{2\zeta}(\partial_\mu G_{a,\mu})^2-\frac1{2\xi}(\partial_\mu A_{\mu})^2$ and the ghost term belong to the promotion, not the classical density. They depend on gauge parameters and are not physical fields.</p>
+<p>The gauge-fixing terms $-\frac1{2\zeta}(\partial_\imath G_{a,\imath})^2-\frac1{2\xi}(\partial_\imath A_{\imath})^2$ and the ghost term belong to the promotion, not the classical density. They depend on gauge parameters and are not physical fields.</p>
 <h3 id="5-relation-to-the-parent">5. Relation to the parent</h3>
 <p>Deleting the weak bosons, scalar and Higgs blocks, Yukawa terms, neutrinos and CKM matrix from the complete Standard Model density, and using the covariant derivative above, gives exactly this density. No retained term is absent from the parent.</p>
 <h3 id="6-additional-review-points">6. Additional review points</h3>
@@ -153,7 +153,7 @@ The charges are $Q_{u,c,t}=+\tfrac23$, $Q_{d,s,b}=-\tfrac13$, $Q_{e,\mu,\tau}=-1
 <h3 id="why-this-article-is-longer-than-a-bare-definition">Why this article is longer than a bare definition</h3>
 <p>The full article expands the boxed density block by block, states every normalisation and sign convention, and verifies that the expression matches the separate field, vertex, and equation articles.</p>
 <h3 id="7-key-checks-and-limits">7. Key checks and limits</h3>
-<p><strong>Derivation snapshot.</strong> The boxed expression is checked by expanding each block in components and comparing with the separate articles. The colour curvature square gives the gluon kinetic term and the two self-vertices; the photon curvature square gives the photon kinetic term and no self-vertex; the quark Dirac operator $\mathbf D-m_f$ with $D_\mu=\partial_\mu-ig_sT_{a}G_{a,\mu}-ieQ_fA_\mu$ gives the free quark kinetic term, the quark–gluon vertex and the quark–photon vertex; the charged-lepton operator with $D_\mu=\partial_\mu-ieQ_\alpha A_\mu$ gives the lepton kinetic term and the lepton–photon vertex.</p>
+<p><strong>Derivation snapshot.</strong> The boxed expression is checked by expanding each block in components and comparing with the separate articles. The colour curvature square gives the gluon kinetic term and the two self-vertices; the photon curvature square gives the photon kinetic term and no self-vertex; the quark Dirac operator $\mathbf D-m_f$ with $D_\imath=\partial_\imath-ig_sT_{a}G_{a,\imath}-ieQ_fA_\imath$ gives the free quark kinetic term, the quark–gluon vertex and the quark–photon vertex; the charged-lepton operator with $D_\imath=\partial_\imath-ieQ_\alpha A_\imath$ gives the lepton kinetic term and the lepton–photon vertex.</p>
 <p><strong>Counting check.</strong> Count the blocks: two curvature squares, one quark Dirac term, one lepton Dirac term, one theta term. Count the parameters: two couplings, nine masses, one angle.</p>
 <p><strong>Limit check.</strong> Set $g_s=0$ and remove the theta term: the density reduces to QED with six quark species that have become electrically charged colour labels and three charged leptons. Set $e=0$: it reduces to QCD with six quarks and no lepton coupling.</p>
 <p><strong>Place in the category.</strong> The article is the reference summary for The Density and Action, The Gauge Self-Interactions, and The Field Equation. Its parent comparison is The Complete Lagrangian Density of the Standard Model. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.</p>

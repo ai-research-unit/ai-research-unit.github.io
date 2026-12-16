@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td>$2$</td>
-<td>$+\sum_f\bar\xi\,(-i\sum_{\mu}\varepsilon_{\mu}\mathbf{g}_{\mu}D_{\mu})\xi$</td>
+<td>$+\sum_f\bar\xi\,(-i\sum_\imath\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath})\xi$</td>
 <td>$1$</td>
 <td>eight Weyl fields</td>
 <td>$32$</td>
@@ -119,10 +119,10 @@
 $$</p>
 <p>so $-\tfrac14\sum FF=-\tfrac12\operatorname{tr}FF$, and a display written $-\tfrac14\operatorname{tr}FF$ is half the canonical value: the factor of two is the trace norm and not a convention of sign or metric — an article writing $\tfrac14$ in front of a trace has either halved its fields or doubled its coupling, and the only defence is to print the normalisation beside the coefficient. Why $\tfrac14$ is canonical: the quadratic part is</p>
 <p>$$
--\tfrac14\sum_{a,\mu,\nu}\bigl(\partial_\mu A_{a,\nu}-\partial_\nu A_{a,\mu}\bigr)^2=-\tfrac12\sum_{a,\mu,\nu}\bigl(\partial_\mu A_{a,\nu}\bigr)^2+\tfrac12\sum_a\bigl(\partial\cdot A_a\bigr)^2+\text{total derivative},
+-\tfrac14\sum_{a,\imath,\jmath}\bigl(\partial_\imath A_{a,\jmath}-\partial_\jmath A_{a,\imath}\bigr)^2=-\tfrac12\sum_{a,\imath,\jmath}\bigl(\partial_\imath A_{a,\jmath}\bigr)^2+\tfrac12\sum_a\bigl(\partial\cdot A_a\bigr)^2+\text{total derivative},
 $$</p>
 <p>which is $\tfrac12$ of $(\partial A)^2$ per real component and per Lorentz index, fifteen times over — the $30$ components are $15\times4$ and each is canonical once the coefficient is $\tfrac14$, so the number is fixed by one requirement and not fifteen. Written with the printed arrays $G_a$ instead of $t_a$ the trace norms are $2$ on the fifteen and $12$ on the vacuum direction, so no uniform coefficient works: the printed frame is not orthonormal, and a coefficient that works on the fifteen fails on the corner — which is why every vertex is read from $t_a$.</p>
-<p>What the row does not carry: no mass, since $\operatorname{tr}\sum_\mu\varepsilon_\mu A_\mu A_\mu$ is invariant globally and not locally; no cubic $F^3$, the curvature carrying dimension two so the cube carries six; no derivative of the curvature, dimension five; and no $\theta_4$, the topological density being a total derivative.</p>
+<p>What the row does not carry: no mass, since $\operatorname{tr}\sum_\imath\varepsilon_\imath A_\imath A_\imath$ is invariant globally and not locally; no cubic $F^3$, the curvature carrying dimension two so the cube carries six; no derivative of the curvature, dimension five; and no $\theta_4$, the topological density being a total derivative.</p>
 <h3 id="3-row-2-the-fermion-and-why-there-is-no-half">3. Row 2: the fermion, and why there is no half</h3>
 <p>A fermion has no $\tfrac12$ because it has no real component to halve: a real scalar needs $\tfrac12(\partial\xi)^2$ so that its conjugate momentum is $\dot\xi$, while a Grassmann field's kinetic term already carries the right coefficient at $1$.</p>
 <p>$$
@@ -141,14 +141,14 @@ $$</p>
 <p>so the canonical trace field is $\operatorname{tr}\Xi/\sqrt2$ and not $\operatorname{tr}\Xi$, and "the scalar carries no $\tfrac12$" is true about the fifteen and incomplete about the trace. In the $s$ coordinate the trace mass reads $2(\mu_{\Xi}/4+\mu_s)$, differing from $\mu_{\Xi}+4\mu_s$ by exactly that $\sqrt2$. A second kinetic term $c\,(\partial\operatorname{tr}\Xi)^2$ exists, is invariant, dimension four and admissible, and is not written: it is counted at the rung below and removed by one rescaling, so the coefficient $1$ is a choice of basis and not a group-theoretic fact — the price being that four potential coefficients and one Yukawa matrix move when the basis changes. The row carries no mass, no quartic, and no potential: rows $4$–$9$ are affine in $V(\Xi)$ and carry no derivative, so they make masses and vertices and never a propagator's momentum dependence.</p>
 <h3 id="5-what-the-free-parts-do-not-carry-and-the-four-propagators">5. What the free parts do not carry, and the four propagators</h3>
 <p>No mass for any field: the fifteen vectors cannot have one and the sixteen fermions decline one, and the scalar's two masses are rows $4$ and $5$. No ghost kinetic term among the eleven: $-\partial\bar cDc$ exists and belongs to the gauge-fixing row. And no $\tfrac12$ that is not a trace and no $2$ that is not a $\mathrm{U}(1)$: a display with $\tfrac12$ on the fermion or on the scalar's trace mode has moved a normalisation into a coefficient, and the count of parameters will not show it.</p>
-<p>The propagators are four from three rows: $-i\delta_{\mu\nu}/k^2$ for $A_{a,\mu}$ at $\zeta=1$, $i\bar\sigma\cdot k/k^2$ for $\xi_f$, $i/k^2$ for each of the fifteen $\chi_a$, and $i/k^2$ for $\tau=\operatorname{tr}\Xi/\sqrt2$ — the fourth being the trace mode that row $3$ contains without naming it, which is why the scalar counts as sixteen real fields and not fifteen.</p>
+<p>The propagators are four from three rows: $-i\delta_{\imath\jmath}/k^2$ for $A_{a,\imath}$ at $\zeta=1$, $i\bar\sigma\cdot k/k^2$ for $\xi_f$, $i/k^2$ for each of the fifteen $\chi_a$, and $i/k^2$ for $\tau=\operatorname{tr}\Xi/\sqrt2$ — the fourth being the trace mode that row $3$ contains without naming it, which is why the scalar counts as sixteen real fields and not fifteen.</p>
 <h2 id="five-sentence-summary">Five-Sentence Summary</h2>
 <ol>
 <li>Three rows with coefficients $\tfrac14$, $1$ and $1$ carry no parameter, and each coefficient is fixed by one real component propagating canonically.</li>
 <li>The curvature's $\tfrac14$ on the component sum is $\tfrac12$ on the trace, the factor of two being the trace norm, and it makes fifteen real vectors canonical.</li>
 <li>The fermion's coefficient is one because a Grassmann field is complex and first-order, with the minus sign on the conjugate block forced by the transpose-inverse.</li>
 <li>The scalar's coefficient is one because $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$ supplies the $\tfrac12$, leaving the trace mode a $\sqrt2$ short of canonical at $\operatorname{tr}\Xi/\sqrt2$.</li>
-<li>No free part carries a mass, no ghost sits among the eleven, and the three rows buy four propagators — three of them $i/k^2$ or $-i\delta_{\mu\nu}/k^2$ and one $i\bar\sigma\cdot k/k^2$ — with every derivative interaction already inside them through the one coupling.</li>
+<li>No free part carries a mass, no ghost sits among the eleven, and the three rows buy four propagators — three of them $i/k^2$ or $-i\delta_{\imath\jmath}/k^2$ and one $i\bar\sigma\cdot k/k^2$ — with every derivative interaction already inside them through the one coupling.</li>
 </ol>
 <h2 id="one-sentence-version">One-Sentence Version</h2>
 <p>Three kinetic rows with coefficients $\tfrac14$, $1$ and $1$ are fixed by canonical normalisation alone, carry no parameter, no mass and no ghost, and already contain every derivative interaction of the phase through one coupling.</p>

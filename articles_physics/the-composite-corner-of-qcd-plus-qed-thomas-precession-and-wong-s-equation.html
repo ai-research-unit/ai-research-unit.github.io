@@ -88,7 +88,7 @@ Q_{\mathrm{em}}=\sum_{\text{constituents}}Q_i.
 $$
 The centre-of-mass motion in external gluon and photon fields obeys the Lorentz–Wong equation with $Q_{a}=0$ for the total colour:
 $$
-\frac{\mathrm dp_{\mu}}{\mathrm d\tau}=eQ_{\mathrm{em}}F_{\mu\nu}\dot x_\nu,
+\frac{\mathrm dp_{\imath}}{\mathrm d\tau}=eQ_{\mathrm{em}}F_{\imath\jmath}\dot x_\jmath,
 \qquad
 \frac{\mathrm dQ_{a}}{\mathrm d\tau}=0\quad(Q_{a}=0).
 $$
@@ -96,7 +96,7 @@ Hence a colour-singlet composite moves like a charged point particle with charge
 <p><strong>If the composite is not a singlet.</strong> A coloured composite (a hypothetical colour non-singlet bound state, or a coloured constituent in a larger system) would have $Q_{a}\ne0$ and would obey the full Wong equation at the centre-of-mass level; such states are not asymptotic in QCD+QED because of confinement. In a colour-singlet hadron the total $Q_{a}$ vanishes and the long-wavelength gluon field couples only to the internal colour polarisability, not to a net colour charge.</p>
 <p><strong>Constituent trajectories.</strong> Inside the composite the individual quark colour charges obey
 $$
-\frac{\mathrm dQ_{i,a}}{\mathrm d\tau}+g_sf_{abc}\dot x_{i\mu}G_{b,\mu}Q_{i,c}=0,
+\frac{\mathrm dQ_{i,a}}{\mathrm d\tau}+g_sf_{abc}\dot x_{i\imath}G_{b,\imath}Q_{i,c}=0,
 $$
 with $\sum_iQ_{i,a}=0$ at each time (singlet). The internal gluon field is strong, so the constituent colour precession is fast compared with the centre-of-mass precession; the composite's colour response is the average of the internal dynamics.</p>
 <h2 id="thomas-precession">Thomas Precession</h2>
@@ -121,16 +121,16 @@ For a particle with magnetic moment $\boldsymbol\mu=g\frac{eQ}{2m}\mathbf S$, th
 <p><strong>Constituent colour precession.</strong> Wong's equation for each constituent is the colour parallel transport along its worldline:
 $$
 \frac{\mathrm dQ_{i,a}}{\mathrm d\tau}
-+g_sf_{abc}\dot x_{i\mu}G_{b,\mu}Q_{i,c}=0.
++g_sf_{abc}\dot x_{i\imath}G_{b,\imath}Q_{i,c}=0.
 $$
 For the composite, summing over constituents gives the total colour charge evolution. Since $f_{abc}$ is linear and the same field acts on all constituents at the same point (long-wavelength approximation),
 $$
 \frac{\mathrm d}{\mathrm d\tau}\sum_iQ_{i,a}
-+g_sf_{abc}\dot x_\mu G_{b,\mu}\sum_iQ_{i,c}=0.
++g_sf_{abc}\dot x_\imath G_{b,\imath}\sum_iQ_{i,c}=0.
 $$
 If $\sum_iQ_{i,a}=0$ initially (colour singlet), the total colour charge remains zero: the singlet is colour-neutral and does not precess as a whole. This is the colour analogue of total electric charge conservation: a neutral composite has no net colour precession.</p>
 <p><strong>Internal colour precession.</strong> The individual $Q_{i,a}$ are nonzero and precess around the internal gluon field; their precession is fast (rate $\sim g_s|\phi_{\mathrm{int}}|\sim\Lambda_{\mathrm{QCD}}$) and is part of the binding dynamics. The composite's internal state is a colour singlet at every time; the internal colour orientations rearrange as the constituents move.</p>
-<p><strong>No electric precession of colour.</strong> The photon field does not enter Wong's equation for $Q_{a}$; it acts only on the electric charge $Q_{\mathrm{em}}$. In the Lorentz–Wong equation the colour precession term uses only the gluon potential $G_{b,\mu}$, while the force term uses both $F_{\mu\nu}$ and $G_{a,\mu\nu}$. Hence the photon accelerates the composite electrically but never rotates its colour charge or its constituents' colour charges.</p>
+<p><strong>No electric precession of colour.</strong> The photon field does not enter Wong's equation for $Q_{a}$; it acts only on the electric charge $Q_{\mathrm{em}}$. In the Lorentz–Wong equation the colour precession term uses only the gluon potential $G_{b,\imath}$, while the force term uses both $F_{\imath\jmath}$ and $G_{a,\imath\jmath}$. Hence the photon accelerates the composite electrically but never rotates its colour charge or its constituents' colour charges.</p>
 <h2 id="the-two-precessions-compared">The Two Precessions Compared</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -160,15 +160,15 @@ If $\sum_iQ_{i,a}=0$ initially (colour singlet), the total colour charge remains
 <tr>
 <td>Wong (colour)</td>
 <td>colour charge $Q_{a}$</td>
-<td>gluon potential $G_{b,\mu}$</td>
-<td>$\frac{\mathrm dQ_{a}}{\mathrm d\tau}+g_sf_{abc}\dot x_\mu G_{b,\mu}Q_{c}=0$</td>
+<td>gluon potential $G_{b,\imath}$</td>
+<td>$\frac{\mathrm dQ_{a}}{\mathrm d\tau}+g_sf_{abc}\dot x_\imath G_{b,\imath}Q_{c}=0$</td>
 <td>total $Q_{a}=0$: no; constituents: yes</td>
 </tr>
 <tr>
 <td>Electric acceleration</td>
-<td>momentum $p_{\mu}$</td>
-<td>photon $F_{\mu\nu}$</td>
-<td>$\frac{\mathrm dp_{\mu}}{\mathrm d\tau}=eQ_{\mathrm{em}}F_{\mu\nu}\dot x_\nu$</td>
+<td>momentum $p_{\imath}$</td>
+<td>photon $F_{\imath\jmath}$</td>
+<td>$\frac{\mathrm dp_{\imath}}{\mathrm d\tau}=eQ_{\mathrm{em}}F_{\imath\jmath}\dot x_\jmath$</td>
 <td>yes (total charge)</td>
 </tr>
 </tbody>
@@ -177,7 +177,7 @@ If $\sum_iQ_{i,a}=0$ initially (colour singlet), the total colour charge remains
 <h2 id="checks">Checks</h2>
 <p><strong>Total colour charge.</strong> $\sum_iQ_{i,a}=0$ for a singlet; Wong's equation preserves this because the equation is linear in $Q_{a}$ and the sum of zero solutions is zero. No centre-of-mass colour precession.</p>
 <p><strong>Thomas formula.</strong> Non-relativistic limit $\boldsymbol\omega_T\simeq\tfrac12\mathbf a\times\mathbf v$; circular motion gives the Thomas factor $1/2$ in spin–orbit coupling; $\gamma\to1$ limit vanishes as required.</p>
-<p><strong>Absence of photon colour rotation.</strong> The Wong equation contains only $G_{b,\mu}$ in the precession term; the photon field appears only in the force term via $F_{\mu\nu}$ with $eQ_{\mathrm{em}}$. No colour precession from the photon.</p>
+<p><strong>Absence of photon colour rotation.</strong> The Wong equation contains only $G_{b,\imath}$ in the precession term; the photon field appears only in the force term via $F_{\imath\jmath}$ with $eQ_{\mathrm{em}}$. No colour precession from the photon.</p>
 <p><strong>Absence checks.</strong> No scalar, weak or neutrino force contributes to either precession; no net colour precession for a colour singlet.</p>
 <h2 id="summary">Summary</h2>
 <p>A colour-singlet composite in QCD+QED moves under its total electric charge with no net colour force and no centre-of-mass colour precession; its spin undergoes Thomas precession from the trajectory acceleration (with the relativistic formula $\omega_T=\gamma^2(\mathbf a\times\mathbf v)/(\gamma+1)$) together with the standard magnetic-moment precession. The coloured constituents inside obey Wong's colour precession around the internal gluon field, while the sum of their colour charges stays zero. The photon drives acceleration and magnetic precession but never rotates colour; the gluon drives both the internal colour precession and the strong binding. No scalar, weak or neutrino contribution appears.</p>
@@ -189,7 +189,7 @@ If $\sum_iQ_{i,a}=0$ initially (colour singlet), the total colour charge remains
 <p>Power counting also controls the error estimate. A corner result is trustworthy only when the neglected operator is higher order in the expansion parameter and its coefficient is not enhanced by a large logarithm or a non-perturbative matrix element. Colour-Coulomb bound states have $\alpha_s$ small at short distances but non-perturbative corrections at the confinement scale; electromagnetic bound states have $2\pi\alpha_u$ small and are under excellent perturbative control; the long-distance confining potential is non-perturbative and cannot be obtained from a finite-order quark-gluon expansion. The article states which parts of its result are perturbative corner numbers, which are exact consequences of symmetry or gauge invariance, and which are model-dependent inputs such as a condensate or a hadronic matrix element.</p>
 <p>The effective-theory logic is the same in every corner: match, run, and expand. Matching fixes the Wilson coefficients at the hard scale by requiring equality of amplitudes; running evolves them to the soft scale using the anomalous dimensions of the retained operators; expanding in the small parameter truncates the operator tower to the desired order. In QCD+QED the matching can involve both couplings, and an operator that is colour-neutral can still be charged under electromagnetism, so the two anomalous dimensions must be kept separate unless a symmetry relates them. The photon's abelian Ward identity often simplifies the electromagnetic matching, while the colour matching requires the usual non-abelian considerations.</p>
 <p>The corners also illustrate the difference between a parameter and a computed coefficient. The Wilson coefficients of the effective theory are not new parameters of QCD+QED; they are functions of $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, computed by matching. A corner article that lists a coefficient such as the Euler–Heisenberg coefficient, the colour-Coulomb potential, or a hyperfine splitting is therefore reporting a derived number. If the coefficient depends on a non-perturbative matrix element such as a condensate or a decay constant, the article labels it as an input from the confined sector rather than as a perturbative prediction. This labelling is the main safeguard against overstating what the corner has computed.</p>
-<p>For a composite with constituents $i$, the total colour charge is $Q_{\mathrm{colour},a}=\sum_i Q_{i,a}=0$ in a colour singlet, and the total electric charge is $Q_{\mathrm{em}}=\sum_iQ_i$. The centre-of-mass force equation is $m\,du_{\mu}/d\tau=eQ_{\mathrm{em}}F_{\mu\nu}u_\nu$ with no colour term; the colour forces cancel between constituents and only the internal binding remains. The spin of the composite undergoes Thomas precession because the centre-of-mass trajectory accelerates in an external electromagnetic field; the Thomas angular velocity is $\boldsymbol\omega_T=(\gamma^2/(\gamma+1))\,\mathbf a\times\mathbf v/c^2$, independent of the internal colour dynamics. The constituents inside the composite obey Wong's equation with their individual colour charges and the external gluon field if present; even when the total colour charge vanishes, the individual colour charges precess and the internal colour state can be polarised by an external colour field. A magnetic dipole moment adds the ordinary Larmor precession in the external magnetic field, and the Thomas term subtracts the kinematic part so that the net spin precession in a storage ring is the $(g-2)$ anomaly term. The article therefore separates three effects: total electromagnetic motion, kinematic Thomas precession of the composite spin, and internal Wong precession of the coloured constituents. It does not introduce a net colour dipole precession of the colour-singlet composite, because the singlet has no net colour charge.</p>
+<p>For a composite with constituents $i$, the total colour charge is $Q_{\mathrm{colour},a}=\sum_i Q_{i,a}=0$ in a colour singlet, and the total electric charge is $Q_{\mathrm{em}}=\sum_iQ_i$. The centre-of-mass force equation is $m\,du_{\imath}/d\tau=eQ_{\mathrm{em}}F_{\imath\jmath}u_\jmath$ with no colour term; the colour forces cancel between constituents and only the internal binding remains. The spin of the composite undergoes Thomas precession because the centre-of-mass trajectory accelerates in an external electromagnetic field; the Thomas angular velocity is $\boldsymbol\omega_T=(\gamma^2/(\gamma+1))\,\mathbf a\times\mathbf v/c^2$, independent of the internal colour dynamics. The constituents inside the composite obey Wong's equation with their individual colour charges and the external gluon field if present; even when the total colour charge vanishes, the individual colour charges precess and the internal colour state can be polarised by an external colour field. A magnetic dipole moment adds the ordinary Larmor precession in the external magnetic field, and the Thomas term subtracts the kinematic part so that the net spin precession in a storage ring is the $(g-2)$ anomaly term. The article therefore separates three effects: total electromagnetic motion, kinematic Thomas precession of the composite spin, and internal Wong precession of the coloured constituents. It does not introduce a net colour dipole precession of the colour-singlet composite, because the singlet has no net colour charge.</p>
 <h3 id="consistency-audit">Consistency Audit</h3>
 <div class="table-scroll"><table>
 <thead>

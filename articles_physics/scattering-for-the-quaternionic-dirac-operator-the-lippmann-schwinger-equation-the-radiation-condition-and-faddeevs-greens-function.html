@@ -117,7 +117,7 @@ $$</p>
 <p>With the fields in the integer-dimension normalisation $\vec{\mathcal E}=\vec E$ and $\vec{\mathcal H}=Z\vec H$, the time-harmonic system becomes the pair</p>
 <p>$$
 D_\epsilon \vec{\mathcal E} = -2\pi i\nu_{\Phi}\vec{\mathcal H} - \frac{\rho}{\epsilon}, \qquad
-D_{\mu} \vec{\mathcal H} = 2\pi i\nu_{\Phi}\vec{\mathcal E} + Z\,\vec j, \qquad
+D_{\imath} \vec{\mathcal H} = 2\pi i\nu_{\Phi}\vec{\mathcal E} + Z\,\vec j, \qquad
 D_\alpha = D_3 + \tfrac12\operatorname{grad}\ln\alpha,
 $$</p>
 <p>the physical fields being recovered as $\vec E=\vec{\mathcal E}$ and $\vec H=\vec{\mathcal H}/Z$. Both halves of the pair carry the same dimension, and the source terms do too: $\rho/\epsilon$ and $Z\vec j$. The source's own pair, with the square root of the permittivity under the electric field and the square root of the permeability under the magnetic field, is this one scaled by a constant.</p>
@@ -143,14 +143,14 @@ $$</p>
 <p>$$
 -\Delta_\Phi - \omega^2 = (D_3+2\pi\nu_{\Phi})(D_3-2\pi\nu_{\Phi}), \qquad 2\pi\nu_{\Phi}=\omega,
 $$</p>
-<p>the scalar shift of <em>Biquaternion Regular Functions</em> with its two branches $D_{3\pm 2\pi\nu_{\Phi}}$ and their fundamental solutions $\mathcal V_{\mathrm{vek},\pm 2\pi\nu_{\Phi}}$; the kernel of the whole lies in the union of the two half-kernels, which is the decomposition used in <em>Maxwell's Equations in Chiral Media: The Quaternionic Reformulation</em>. This second form is the source's and is correct as printed, with $2\pi\nu_{\Phi}$ the scalar wavenumber.</p>
+<p>the scalar shift of <em>Biquaternion Regular Functions</em> with its two branches $D_{3\pm 2\pi\jmath_{\Phi}}$ and their fundamental solutions $\mathcal V_{\mathrm{vek},\pm 2\pi\jmath_{\Phi}}$; the kernel of the whole lies in the union of the two half-kernels, which is the decomposition used in <em>Maxwell's Equations in Chiral Media: The Quaternionic Reformulation</em>. This second form is the source's and is correct as printed, with $2\pi\nu_{\Phi}$ the scalar wavenumber.</p>
 <h3 id="the-vector-factorisation-and-its-two-signs">The vector factorisation and its two signs</h3>
 <p>There is a second factorisation, and it is the one the scattering theory needs. With the parameter a <strong>vector</strong> $2\pi\vec\nu_\Phi=2\pi\nu_{\Phi x}\vec e_x+2\pi\nu_{\Phi y}\vec e_y+2\pi\nu_{\Phi z}\vec e_z$ and either multiplication,</p>
 <p>$$
 (D_3+L_{\imath})(D_3-L_{\imath}) = (D_3-L_{\imath})(D_3+L_{\imath}) = -\Delta_\Phi - 4\pi^{2}\vec\nu_\Phi^2 = -\Delta_\Phi + \lvert2\pi\vec\nu_\Phi\rvert^2 ,
 $$</p>
 <p>$$
-(D_3+L_{i2\pi\vec\nu_\Phi})(D_3-L_{i2\pi\vec\nu_\Phi}) = (D_3-L_{i2\pi\vec\nu_\Phi})(D_3+L_{i2\pi\vec\nu_\Phi}) = -\Delta_\Phi - i^24\pi^{2}\vec\nu_\Phi^2 = -\Delta_\Phi - \lvert2\pi\vec\nu_\Phi\rvert^2 ,
+(D_3+L_{i2\pi\vec\jmath_\Phi})(D_3-L_{i2\pi\vec\jmath_\Phi}) = (D_3-L_{i2\pi\vec\jmath_\Phi})(D_3+L_{i2\pi\vec\jmath_\Phi}) = -\Delta_\Phi - i^24\pi^{2}\vec\nu_\Phi^2 = -\Delta_\Phi - \lvert2\pi\vec\nu_\Phi\rvert^2 ,
 $$</p>
 <p>where $4\pi^{2}\vec\nu_\Phi^2 = -2\pi\vec\nu_\Phi\cdot2\pi\vec\nu_\Phi = -\lvert2\pi\vec\nu_\Phi\rvert^2$ is the quaternion square of the vector. The two lines are one computation, the second being the first with $2\pi\vec\nu_\Phi\mapsto i2\pi\vec\nu_\Phi$, and between them they are the reason for the two signs the rest of the article carries. A shift by a <strong>real</strong> vector has the Klein–Gordon-type companion $-\Delta_\Phi+\lvert2\pi\vec\nu_\Phi\rvert^2$, the sign of the square <em>opposite</em> to the scalar branch above; a shift by an <strong>imaginary</strong> vector has the Helmholtz companion $-\Delta_\Phi-\lvert2\pi\vec\nu_\Phi\rvert^2$, which is the scalar branch's companion with $\alpha=\lvert2\pi\vec\nu_\Phi\rvert$. Both orderings agree in each line, and not because the parameter is a vector: a <em>constant</em> parameter of any kind commutes with $D_3$. The dependence on the side appears one step later, in the plane-wave substitution, and it is treated where it is used.</p>
 <h2 id="the-greens-function-its-boundary-representation-and-the-radiation-condition">The Green's Function, Its Boundary Representation and the Radiation Condition</h2>
@@ -168,14 +168,14 @@ $$</p>
 <h3 id="the-cauchy-type-kernel-of-the-shifted-operator">The Cauchy-type kernel of the shifted operator</h3>
 <p>Applying the shifted operator to the Helmholtz kernel gives the fundamental solution of the Dirac-type equation,</p>
 <p>$$
--D_{-2\pi\nu_{\Phi}}F_{\imath} = C_{\imath}, \qquad
+-D_{-2\pi\jmath_{\Phi}}F_{\imath} = C_{\imath}, \qquad
 C_{\imath}(\vec r) = \left(2\pi\nu_{\Phi}+\frac{r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z}{\lvert r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z\rvert^{2}}-i2\pi\nu_{\Phi}\vec u_x\right)\frac{\exp(i2\pi\nu_{\Phi}\lvert r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z\rvert)}{4\pi}, \qquad 2\pi\nu_{\Phi}=\text{const},\ \operatorname{Im}(2\pi\nu_{\Phi})\ge0 ,
 $$</p>
 <p>obtained, the source says, in the Kravchenko–Shapiro paper on the generalised Cauchy–Riemann system with a quaternionic parameter. Its bracket is exactly the bracket of the corpus's kernel in <em>Electromagnetism in Media: The Local Complex Structure at Work</em>,</p>
 <p>$$
 \mathcal V_{\mathrm{vek},\pm\alpha} = -(D_3\mp\alpha)\mathrm{Sd}_\alpha = \left(\alpha+\frac{r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z}{\lvert r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z\rvert^{2}}-i\alpha\vec u_x\right)\mathrm{Sd}_\alpha ,
 $$</p>
-<p>read at $\alpha=2\pi\nu_{\Phi}$: since $D_{-2\pi\nu_{\Phi}}=D_3-2\pi\nu_{\Phi}$ is the negative branch $D_{3,-2\pi\nu_{\Phi}}$, the source's kernel is $C_{\imath}=-(D_3-2\pi\nu_{\Phi})\mathrm{Sd}_{2\pi\nu_{\Phi}}=\mathcal{V}_{\mathrm{vek},+2\pi\nu_{\Phi}}$. The two branches share the second-order companion, for $(D_3+2\pi\nu_{\Phi})(D_3-2\pi\nu_{\Phi})=-\Delta_\Phi-4\pi^{2}\nu_{\Phi}^2$ either way, so the companion cannot tell them apart and each of $\mathcal V_{\mathrm{vek},\pm 2\pi\nu_{\Phi}}$ is a fundamental solution of <strong>either</strong> branch up to the normalisation sign; the corpus's table pairs $\mathcal{V}_{\mathrm{vek},+\alpha}$ with $D_{3+\alpha}$ and the source applies $C_{\imath}$ to $D_{-2\pi\nu_{\Phi}}$, and the pairing is a matter of convention rather than of substance. What is not a matter of convention is the <strong>sign</strong> of the kernel: the source's section 2.1 writes the free-space Green's function of the Helmholtz operator as $+\exp(i2\pi\nu_{\Phi}\lvert r-r_2\rvert)/(4\pi\lvert r-r_2\rvert)$, whereas the proposition writes $F_{\imath}$ with the minus. The two are Green's functions of the two signs of the same operator, $-\Delta_\Phi-4\pi^{2}\nu_{\Phi}^2$ and $\Delta_\Phi+4\pi^{2}\nu_{\Phi}^2$, and the chapter uses them in its two halves without noting the switch. The corpus's convention, fixed by $\mathrm{Sd}_\alpha$, is the one with the minus, and it is the one used in this article.</p>
+<p>read at $\alpha=2\pi\nu_{\Phi}$: since $D_{-2\pi\jmath_{\Phi}}=D_3-2\pi\nu_{\Phi}$ is the negative branch $D_{3,-2\pi\jmath_{\Phi}}$, the source's kernel is $C_{\imath}=-(D_3-2\pi\nu_{\Phi})\mathrm{Sd}_{2\pi\jmath_{\Phi}}=\mathcal{V}_{\mathrm{vek},+2\pi\jmath_{\Phi}}$. The two branches share the second-order companion, for $(D_3+2\pi\nu_{\Phi})(D_3-2\pi\nu_{\Phi})=-\Delta_\Phi-4\pi^{2}\nu_{\Phi}^2$ either way, so the companion cannot tell them apart and each of $\mathcal V_{\mathrm{vek},\pm 2\pi\jmath_{\Phi}}$ is a fundamental solution of <strong>either</strong> branch up to the normalisation sign; the corpus's table pairs $\mathcal{V}_{\mathrm{vek},+\alpha}$ with $D_{3+\alpha}$ and the source applies $C_{\imath}$ to $D_{-2\pi\jmath_{\Phi}}$, and the pairing is a matter of convention rather than of substance. What is not a matter of convention is the <strong>sign</strong> of the kernel: the source's section 2.1 writes the free-space Green's function of the Helmholtz operator as $+\exp(i2\pi\nu_{\Phi}\lvert r-r_2\rvert)/(4\pi\lvert r-r_2\rvert)$, whereas the proposition writes $F_{\imath}$ with the minus. The two are Green's functions of the two signs of the same operator, $-\Delta_\Phi-4\pi^{2}\nu_{\Phi}^2$ and $\Delta_\Phi+4\pi^{2}\nu_{\Phi}^2$, and the chapter uses them in its two halves without noting the switch. The corpus's convention, fixed by $\mathrm{Sd}_\alpha$, is the one with the minus, and it is the one used in this article.</p>
 <h3 id="the-boundary-representation">The boundary representation</h3>
 <p>The fundamental solution gives a representation of the solutions of the first-order equation by their boundary values, the source's Proposition 7.2. Let $G$ be a bounded Lipschitz domain with boundary $\partial G$ and outward unit normal $n$, and let $u\in H^1(G)$. If $u\in\ker(D_3+2\pi\nu_{\Phi})$ and $\operatorname{Im}(2\pi\nu_{\Phi})\ge0$, then</p>
 <p>$$
@@ -252,7 +252,7 @@ $$</p>
 $$</p>
 <p>so that the Helmholtz operator becomes the <strong>conjugate</strong> operator $-\Delta_\Phi-4\pi i\vec\nu_{\Phi}\cdot\nabla-\digamma_{\mathrm{spc}}^2$ below. For the unshifted Dirac operator,</p>
 <p>$$
-(D_3-L_{i2\pi\vec\nu_\Phi})\bigl(\exp(2\pi i\vec\nu_{\Phi}\cdot x)b\bigr) = \exp(2\pi i\vec\nu_{\Phi}\cdot x)D_3b ,
+(D_3-L_{i2\pi\vec\jmath_\Phi})\bigl(\exp(2\pi i\vec\nu_{\Phi}\cdot x)b\bigr) = \exp(2\pi i\vec\nu_{\Phi}\cdot x)D_3b ,
 $$</p>
 <p>the plane wave being annihilated exactly. And for the shifted operator,</p>
 <p>$$
@@ -264,7 +264,7 @@ $$</p>
 $$</p>
 <p>the cross terms cancelling and the sum being a pure scalar, so that the first and third terms collapse to $-2i(2\pi\vec\nu_\Phi\cdot b)$ and</p>
 <p>$$
-(D_3+R_{i2\pi\vec\nu_\Phi})\bigl(\exp(i\theta_{\mathrm{spa}})b\bigr) = \exp(i\theta_{\mathrm{spa}})\bigl(D_3b-2i\,2\pi\vec\nu_\Phi\cdot b\bigr) .
+(D_3+R_{i2\pi\vec\jmath_\Phi})\bigl(\exp(i\theta_{\mathrm{spa}})b\bigr) = \exp(i\theta_{\mathrm{spa}})\bigl(D_3b-2i\,2\pi\vec\nu_\Phi\cdot b\bigr) .
 
 $$</p>
 <p>The angle is $\theta_{\mathrm{spa}}=2\pi\,2\pi\vec\nu_{\Phi}\cdot\vec r_{\Phi}$, the spatial part of the plane-wave phase: a real wave vector dotted with a real position, so the angle is real.</p>
@@ -305,12 +305,12 @@ $$</p>
 <h2 id="what-the-source-establishes-transcribes-and-does-not">What the Source Establishes, Transcribes, and Does Not</h2>
 <p><strong>Transcribed from the corpus's own materials.</strong></p>
 <ul>
-<li>The three-dimensional setting, the operator $D_3$ and the identification $D_3u=-\operatorname{div}u+\operatorname{curl}u$; the Helmholtz kernel $\mathrm{Sd}_{2\pi\nu_{\Phi}}=F_{\imath}$ and the shifted kernels $\mathcal V_{\mathrm{vek},\pm 2\pi\nu_{\Phi}}$; the zero-divisor structure of the radiation condition. All of these are in <em>Biquaternion Regular Functions</em>, <em>Maxwell's Equations in Chiral Media: The Quaternionic Reformulation</em> and <em>Electromagnetism in Media: The Local Complex Structure at Work</em>, and this article adds no formula to them.</li>
+<li>The three-dimensional setting, the operator $D_3$ and the identification $D_3u=-\operatorname{div}u+\operatorname{curl}u$; the Helmholtz kernel $\mathrm{Sd}_{2\pi\jmath_{\Phi}}=F_{\imath}$ and the shifted kernels $\mathcal V_{\mathrm{vek},\pm 2\pi\jmath_{\Phi}}$; the zero-divisor structure of the radiation condition. All of these are in <em>Biquaternion Regular Functions</em>, <em>Maxwell's Equations in Chiral Media: The Quaternionic Reformulation</em> and <em>Electromagnetism in Media: The Local Complex Structure at Work</em>, and this article adds no formula to them.</li>
 <li>The Maxwell reduction and the quaternionic reformulation in inhomogeneous media, which the corpus's electromagnetic articles own.</li>
 </ul>
 <p><strong>Transcribed from the source, not derived here.</strong></p>
 <ul>
-<li>The outgoing kernel $C_{\imath}=-D_{-2\pi\nu_{\Phi}}F_{\imath}$, its far-field asymptotics and the boundary representation of Proposition 7.2.</li>
+<li>The outgoing kernel $C_{\imath}=-D_{-2\pi\jmath_{\Phi}}F_{\imath}$, its far-field asymptotics and the boundary representation of Proposition 7.2.</li>
 <li>The radiation condition of Proposition 7.3 in both forms, and the additional decay hypothesis in the zero-divisor case.</li>
 <li>The Lippmann–Schwinger equation (8.5) and its equivalence with the differential problem.</li>
 <li>The weak-singularity bounds, the compactness they give, the unique continuation principle and the uniqueness theorem.</li>
@@ -318,8 +318,8 @@ $$</p>
 </ul>
 <p><strong>Established, in the sense that it was recomputed here.</strong></p>
 <ul>
-<li>The vector factorisation and the plane-wave substitution identities of the third and seventh sections: $(D_3\pm R_{\imath})(D_3\mp R_{\imath})=-\Delta_\Phi+\lvert2\pi\vec\nu_\Phi\rvert^2$ and the same with $i2\pi\vec\nu_\Phi$, both orderings; $(D_3-L_{i2\pi\vec\nu_\Phi})(\exp(i\theta_{\mathrm{spa}})b)=\exp(i\theta_{\mathrm{spa}})D_3b$; and $2\pi\vec\nu_\Phi b+b2\pi\vec\nu_\Phi=-4\pi\vec\nu_\Phi\cdot b$ for vector $b$ with the collapse failing for a general quaternion. The two-sided vocabulary — which of $L_{\imath}$ and $R_{\imath}$ the source uses in each section, and why either answers for a constant parameter — was reconstructed here, because the source does not state it.</li>
-<li>The identification $C_{\imath}=\mathcal{V}_{\mathrm{vek},+2\pi\nu_{\Phi}}$ in the corpus's notation, and with it the decision that the corpus's kernel sign, not the source's section 2.1 sign, is the one to keep.</li>
+<li>The vector factorisation and the plane-wave substitution identities of the third and seventh sections: $(D_3\pm R_{\imath})(D_3\mp R_{\imath})=-\Delta_\Phi+\lvert2\pi\vec\nu_\Phi\rvert^2$ and the same with $i2\pi\vec\nu_\Phi$, both orderings; $(D_3-L_{i2\pi\vec\jmath_\Phi})(\exp(i\theta_{\mathrm{spa}})b)=\exp(i\theta_{\mathrm{spa}})D_3b$; and $2\pi\vec\nu_\Phi b+b2\pi\vec\nu_\Phi=-4\pi\vec\nu_\Phi\cdot b$ for vector $b$ with the collapse failing for a general quaternion. The two-sided vocabulary — which of $L_{\imath}$ and $R_{\imath}$ the source uses in each section, and why either answers for a constant parameter — was reconstructed here, because the source does not state it.</li>
+<li>The identification $C_{\imath}=\mathcal{V}_{\mathrm{vek},+2\pi\jmath_{\Phi}}$ in the corpus's notation, and with it the decision that the corpus's kernel sign, not the source's section 2.1 sign, is the one to keep.</li>
 </ul>
 <p><strong>Not established, and left visible.</strong></p>
 <ul>
@@ -410,10 +410,10 @@ $$</p>
 </tr>
 <tr>
 <td>$\mathcal V_{\mathrm{vek},\pm\alpha}=-(D_3\mp\alpha)\mathrm{Sd}_\alpha$</td>
-<td>Fundamental solutions of the shifted family; the source's $C_{\imath}$ is $\mathcal{V}_{\mathrm{vek},+2\pi\nu_{\Phi}}$</td>
+<td>Fundamental solutions of the shifted family; the source's $C_{\imath}$ is $\mathcal{V}_{\mathrm{vek},+2\pi\jmath_{\Phi}}$</td>
 </tr>
 <tr>
-<td>$C_{\imath}=-D_{-2\pi\nu_{\Phi}}F_{\imath}$</td>
+<td>$C_{\imath}=-D_{-2\pi\jmath_{\Phi}}F_{\imath}$</td>
 <td>Cauchy-type kernel of the Dirac-type operator, $(2\pi\nu_{\Phi}+\vec u_x/\lvert x\rvert-i2\pi\nu_{\Phi}\vec u_x)\exp(i2\pi\nu_{\Phi}\lvert x\rvert)/(4\pi)$</td>
 </tr>
 <tr>
@@ -459,7 +459,7 @@ $$</p>
 <li>Swanhild Bernstein, "Seeing the Invisible and Maxwell's Equations", chapter, DOI 10.1007/978-3-0348-0603-9_13 (2013), the source of this article: the factorisations of the Helmholtz equation, the Lippmann–Schwinger equation for a quaternionic potential, the radiation condition with its zero-divisor remark, the uniqueness theorem, and Faddeev's Green's function. The scattering half of the same author's work; her 1996 and 1999 papers on the Riccati form of the factorisation, cited by <em>Electromagnetism in Media: The Local Complex Structure at Work</em>, are different papers.</li>
 <li>D. Colton and R. Kress, <em>Inverse Acoustic and Electromagnetic Scattering Theory</em>, Applied Mathematical Sciences 93 (Springer, 1992), for the Lippmann–Schwinger equation, the weak singularity of its kernel and the unique continuation principle (their Lemma, used as the source's Lemma 8.5).</li>
 <li>V. V. Kravchenko and R. P. Castillo, "An analogue of the Sommerfeld radiation condition for the Dirac operator", <em>Mathematical Methods in the Applied Sciences</em> <strong>25</strong> (2002) 1383–1394, for the two forms of the radiation condition used here.</li>
-<li>V. V. Kravchenko and M. V. Shapiro, "On a generalized system of Cauchy–Riemann equations with a quaternionic parameter", <em>Russian Academy of Sciences, Doklady</em> <strong>47</strong> (1993) 315–319, for the kernel $C_{\imath}=-D_{-2\pi\nu_{\Phi}}F_{\imath}$.</li>
+<li>V. V. Kravchenko and M. V. Shapiro, "On a generalized system of Cauchy–Riemann equations with a quaternionic parameter", <em>Russian Academy of Sciences, Doklady</em> <strong>47</strong> (1993) 315–319, for the kernel $C_{\imath}=-D_{-2\pi\jmath_{\Phi}}F_{\imath}$.</li>
 <li>L. D. Faddeev, "Increasing solutions of the Schrödinger equation", <em>Doklady Akademii Nauk SSSR</em> <strong>165</strong> (1965) 514–517, for the exponentially growing Green's function and the plane-wave substitution.</li>
 <li>S. Bernstein, "Lippmann–Schwinger's integral equation for quaternionic Dirac operators", online (2003), the earlier paper by the same author in which the Lippmann–Schwinger equation for the quaternionic Dirac operator is announced; the chapter of the Further Reading above carries it further and cites it as [4].</li>
 <li>H. Isozaki, "Inverse scattering theory for Dirac operators", <em>Annales de l'Institut Henri Poincaré, section A</em> <strong>66</strong> (1997) 237–270, for Faddeev's Green's operator $g_{\vec u}$, its bounds and their use in the inverse problem, quoted in the last section.</li>

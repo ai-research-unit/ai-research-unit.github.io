@@ -89,7 +89,7 @@ Six composites beside fifteen generators is not a contradiction, and it is why t
 $$
 L_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=\bigl[\tilde Q\,e_{\jmath}\bigr]_{\imath},\qquad
 R_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=\bigl[e_{\jmath}\,\tilde Q\bigr]_{\imath},
-\qquad e_\mu\in\{e_t,\vec e_x,\vec e_y,\vec e_z\}.
+\qquad e_\imath\in\{e_t,\vec e_x,\vec e_y,\vec e_z\}.
 $$
 The order is $(e_t,\vec e_x,\vec e_y,\vec e_z)$, the product is $\vec e_x\vec e_y=\vec e_z$ cyclically, and $E_{jk}$ is the matrix unit in that order. The scalar unit $e_t$ is the identity of the algebra, so $e_t\vec X=\vec Xe_t=\vec X$: the temporal line is the lepton line of the model, and that is the whole of the identification.</p>
 <p>Two words that name a side and not a chirality. $L$ and $R$ name the side of the multiplication in the algebra, left or right. They do not name group factor of this model: the six arrays they index are a real basis of $\mathfrak{so}(4)\subset\mathfrak{su}(4)$, and no fermion chirality is assigned to a side here. The chirality assignment is a declaration made below $M_{\mathrm{VR}}$, in the next section of the corpus.</p>
@@ -193,22 +193,22 @@ six checks and six hits. So the left triple spans the self-dual three-space of $
 <h3 id="step-1-eight-arrays-two-of-them-the-identity">Step 1. Eight Arrays, Two of Them the Identity</h3>
 <p>Both families are linear in the algebra element, so the array of a general element is a combination of four arrays per side, and the eight
 $$
-L_{\mathrm{axf}}(e_\mu),\quad R_{\mathrm{axf}}(e_\nu),\qquad \mu,\nu\in\{t,x,y,z\},
+L_{\mathrm{axf}}(e_\imath),\quad R_{\mathrm{axf}}(e_\jmath),\qquad \mu,\nu\in\{t,x,y,z\},
 $$
 are the whole input. <strong>Six are distinct and two coincide</strong>, because the scalar unit acts the same on both sides:
 $$
 L_{\mathrm{axf}}(e_t)=R_{\mathrm{axf}}(e_t)=\mathrm I_4 .
 $$
-The six distinct ones are $\ell_x,\ell_y,\ell_z,r_x,r_y,r_z$, printed in §<em>Part I. The Six Arrays of $\mathfrak{so}(4)$ from the Axis-Free Arrays</em>. Each is a signed permutation, orthogonal, of determinant $+1$ and trace $4\delta_{\mu t}$. $\mathrm I_4$ is the degenerate member of the same family, one signed permutation with no transpositions; the count of eight is a count of signed permutations, and the six distinct ones are the ones worth printing.</p>
+The six distinct ones are $\ell_x,\ell_y,\ell_z,r_x,r_y,r_z$, printed in §<em>Part I. The Six Arrays of $\mathfrak{so}(4)$ from the Axis-Free Arrays</em>. Each is a signed permutation, orthogonal, of determinant $+1$ and trace $4\delta_{\imath t}$. $\mathrm I_4$ is the degenerate member of the same family, one signed permutation with no transpositions; the count of eight is a count of signed permutations, and the six distinct ones are the ones worth printing.</p>
 <p>Nothing here is a frame chosen for the occasion. The eight arrays are the multiplication table of the algebra read twice, once from each side. A reader who wants to know where $\ell_x$ comes from is answered by four words: left multiplication by $\vec e_x$. <strong>The sign of the left action.</strong> A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (<em>The Classical Origin of $g-2$ in Biquaternionic Form</em>, §<em>The Algebraic Factor Two</em>).</p>
 <h3 id="step-2-the-sixteen-words-minus-one-times-math120">Step 2. The Sixteen Words, Minus One, Times $i$</h3>
 <p>The definition of a word. A product of one left array with one right array:
 $$
-W_{\mu\nu}:=L_{\mathrm{axf}}(e_\mu)\,R_{\mathrm{axf}}(e_\nu).
+W_{\imath\jmath}:=L_{\mathrm{axf}}(e_\imath)\,R_{\mathrm{axf}}(e_\jmath).
 $$
-<strong>Proposition.</strong> The sixteen $W_{\mu\nu}$ are a basis of $M_4(\mathbb{R})$, and they are orthogonal in the trace form,
+<strong>Proposition.</strong> The sixteen $W_{\imath\jmath}$ are a basis of $M_4(\mathbb{R})$, and they are orthogonal in the trace form,
 $$
-\operatorname{tr}\bigl(W_{\mu\nu}^{\mathsf T}W_{\mu'\nu'}\bigr)=4\,\delta_{\mu\mu'}\delta_{\nu\nu'} .
+\operatorname{tr}\bigl(W_{\imath\jmath}^{\mathsf T}W_{\imath'\jmath'}\bigr)=4\,\delta_{\imath\imath'}\delta_{\jmath\jmath'} .
 $$
 Both checks are recomputed here: $256$ pairs, $256$ hits.</p>
 <p>The six with one scalar index are the raw arrays again, $W_{ta}=r_a$ and $W_{at}=\ell_a$, and they are real antisymmetric, so they are anti-Hermitian as they stand. The nine with both indices vector are real symmetric, so they need the factor $i$ and nothing else:
@@ -250,8 +250,8 @@ $$</p>
 <h3 id="step-3-the-six-pairs-sum-and-difference">Step 3. The Six Pairs, Sum and Difference</h3>
 <p>One operation, applied to pairs of words. For each of the six unordered index pairs $\{\mu,\nu\}$ replace the two words of the pair by their half-sum and half-difference:
 $$
-P_{+,\mu\nu}:=\tfrac12\bigl(W_{\mu\nu}+W_{\nu\mu}\bigr),\qquad
-P_{-,\mu\nu}:=\tfrac12\bigl(W_{\mu\nu}-W_{\nu\mu}\bigr).
+P_{+,\imath\jmath}:=\tfrac12\bigl(W_{\imath\jmath}+W_{\jmath\imath}\bigr),\qquad
+P_{-,\imath\jmath}:=\tfrac12\bigl(W_{\imath\jmath}-W_{\jmath\imath}\bigr).
 $$
 Why it works is the structural fact of §<em>Part I. The Six Arrays of $\mathfrak{so}(4)$ from the Axis-Free Arrays</em>, used six times. The two words of a pair are the same signed permutation and differ only in the signs of one of the two planes they move. So the sum keeps the plane on which they agree, the difference keeps the plane on which they disagree, and both results are supported on a single plane. Two four-cell words give two two-cell arrays.</p>
 <p>The six pairs and their twelve outputs. The sign of a half-difference is the orientation sign of the four indices $(\mu,\nu,\mu',\nu')$ against $(t,x,y,z)$, with $\{\mu',\nu'\}$ the complementary pair written in ascending order.</p>
@@ -825,7 +825,7 @@ $$</p>
 <td>the imaginary generator of the same plane</td>
 </tr>
 <tr>
-<td>$W_{\mu\nu}=\ell_\mu r_\nu$</td>
+<td>$W_{\imath\jmath}=\ell_\imath r_\jmath$</td>
 <td>a word, a signed permutation, $\operatorname{tr}(W^{\mathsf T}W')=4\delta$</td>
 </tr>
 <tr>
@@ -853,7 +853,7 @@ $$</p>
 <td>one of the three right halves, a plane of $\mathfrak{so}(4)$</td>
 </tr>
 <tr>
-<td>$P_{\pm,\mu\nu}$</td>
+<td>$P_{\pm,\imath\jmath}$</td>
 <td>half-sum and half-difference of a pair of words</td>
 </tr>
 </tbody>

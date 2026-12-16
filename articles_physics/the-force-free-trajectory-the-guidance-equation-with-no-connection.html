@@ -83,9 +83,9 @@ is the reading of their solutions.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
 \boxed{\;
-u_\mu=\frac{j_\mu}{\rho},\qquad
-\partial_\mu(\rho u_\mu)=0,\qquad
-u_\mu\nabla_\mu u_\nu=0,\qquad
+u_\imath=\frac{j_\imath}{\rho},\qquad
+\partial_\imath(\rho u_\imath)=0,\qquad
+u_\imath\nabla_\imath u_\jmath=0,\qquad
 \text{no connection.}\;}
 $$</p>
 <p>The free trajectory is the integral curve of the polar velocity. The velocity is built from the field and its
@@ -109,9 +109,9 @@ h=\sqrt{\rho}\,e^{2\pi iS}.
 $$</p>
 <p>The Klein–Gordon equation becomes</p>
 <p>$$
-\partial_\mu(\rho u_\mu)=0,
+\partial_\imath(\rho u_\imath)=0,
 \qquad
-u_\mu=\frac{\partial_\mu S}{m},
+u_\imath=\frac{\partial_\imath S}{m},
 $$</p>
 <p>with a quantum potential</p>
 <p>$$
@@ -126,20 +126,20 @@ $$</p>
 <p>where $U$ is a Lorentz transformation and $\chi$ is a fixed spinor. The free Dirac equation becomes a transport
 equation for the frame, and the velocity is the frame's time direction:</p>
 <p>$$
-u_\mu=ic\,U^{-2}.
+u_\imath=ic\,U^{-2}.
 $$</p>
 <p>The spin is the frame's third direction, and the transport is the free one.</p>
 <p><strong>The vector.</strong> Write</p>
 <p>$$
-A_\mu=\varrho\,u_\mu,
+A_\imath=\varrho\,u_\imath,
 \qquad
-u_\mu u_\mu=-1 .
+u_\imath u_\imath=-1 .
 $$</p>
-<p>The Proca equation becomes a continuity equation for $\varrho$ and a transport equation for $u_\mu$:</p>
+<p>The Proca equation becomes a continuity equation for $\varrho$ and a transport equation for $u_\imath$:</p>
 <p>$$
-\partial_\mu(\varrho u_\mu)=0,
+\partial_\imath(\varrho u_\imath)=0,
 \qquad
-u_\mu\nabla_\mu u_\nu=0 .
+u_\imath\nabla_\imath u_\jmath=0 .
 $$</p>
 <p>The vorticity is the field strength, and the free flow is irrotational where the field strength vanishes.</p>
 <h2 id="the-three-velocities">The Three Velocities</h2>
@@ -153,7 +153,7 @@ $$</p>
 <tbody>
 <tr>
 <td>spin-1</td>
-<td>$A_\mu/\varrho$</td>
+<td>$A_\imath/\varrho$</td>
 </tr>
 <tr>
 <td>spin-1/2</td>
@@ -161,7 +161,7 @@ $$</p>
 </tr>
 <tr>
 <td>spin-0</td>
-<td>$\partial_\mu S/m$</td>
+<td>$\partial_\imath S/m$</td>
 </tr>
 </tbody>
 </table></div>
@@ -175,7 +175,7 @@ source term, and the source is the force; the free layer has no source, so the d
 <p>The charge of the free layer is zero. The covariant derivative has become the ordinary derivative, and the
 connection has become zero. The trajectory is therefore the free one:</p>
 <p>$$
-u_\mu\partial_\mu u_\nu=0,
+u_\imath\partial_\imath u_\jmath=0,
 $$</p>
 <p>with no Lorentz force and no potential. The acceleration is zero, and the integral curve is a straight line.</p>
 <p>The absence of the connection is the content of the rung. A force in this series is a gauged generator; the free
@@ -190,7 +190,7 @@ does not precess. The spin is the residual frame, and the frame's third directio
 trajectory.</p>
 <p>The equation is</p>
 <p>$$
-u_\mu\partial_\mu s=0,
+u_\imath\partial_\imath s=0,
 $$</p>
 <p>where $s$ is the spin vector. The equation is the free one; the interacting equation has a term proportional to the
 field strength, and that term is the precession.</p>
@@ -219,8 +219,8 @@ trivial.</p>
 non-relativistic limit deletes the relativistic correction; the massless limit deletes the mass; the static limit
 deletes the motion.</p>
 <h2 id="five-checks">Five Checks</h2>
-<p><strong>The velocity check.</strong> Each carrier has the velocity its polar form gives: (A_\mu/\varrho), (ic\,U^{-2}) and
-(\partial_\mu S/m). The check is the integral curve.</p>
+<p><strong>The velocity check.</strong> Each carrier has the velocity its polar form gives: (A_\imath/\varrho), (ic\,U^{-2}) and
+(\partial_\imath S/m). The check is the integral curve.</p>
 <p><strong>The continuity check.</strong> Each carrier has a conserved current, and the continuity equation is the imaginary part of
 the free equation. The check is the divergence.</p>
 <p><strong>The connection check.</strong> The connection is zero, so the acceleration is zero. The check is the straight line.</p>
@@ -230,7 +230,7 @@ the point at rest. The check is the trajectory.</p>
 <h2 id="the-interacting-contrast">The Interacting Contrast</h2>
 <p>The free trajectory is the zero-charge trajectory, and the contrast with the interacting one is the content of the
 case.</p>
-<p><strong>The Lorentz force.</strong> In the display the trajectory obeys $m\,\mathrm du_\mu/\mathrm d\tau=eF_{\mu\nu}u_{\nu}$. In
+<p><strong>The Lorentz force.</strong> In the display the trajectory obeys $m\,\mathrm du_\imath/\mathrm d\tau=eF_{\imath\jmath}u_{\jmath}$. In
 the free layer the right-hand side is zero, because the charge is zero. The statement is not that the force is small;
 it is that the charge that would produce it is not there.</p>
 <p><strong>The spin precession.</strong> In the display the spin obeys the Bargmann–Michel–Telegdi equation, and the field strength
@@ -261,7 +261,7 @@ limits are the straight line, the null geodesic and the point at rest.</p>
 <td>the phase</td>
 </tr>
 <tr>
-<td>$u_\mu$</td>
+<td>$u_\imath$</td>
 <td>the velocity</td>
 </tr>
 <tr>

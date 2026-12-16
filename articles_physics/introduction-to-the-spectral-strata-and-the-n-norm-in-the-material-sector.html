@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introduction to the Spectral Strata and the N Norm in the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The material sector is the anti-Hermitian half of the biquaternion algebra,">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="introduction-to-the-spectral-strata-and-the-n-norm-in-the-material-sector"><strong>Introduction to the Spectral Strata and the N Norm in the Material Sector</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/introduction-to-the-spectral-strata-and-the-n-norm-in-the-material-sector_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The material sector is the anti-Hermitian half of the biquaternion algebra,</p>
+<p>$$
+\mathbb{B}_{\Phi}=\left\{\tilde P_{\Phi}=i p_0e_t+\vec p\ :\ p_0\in\mathbb{R},\ \vec p\in\mathbb{R}^{3}\right\}.
+$$</p>
+<p>On it the two invariants of the algebra read as two physical quantities:</p>
+<p>$$
+N=-p_0^{2}+\lvert\vec p\rvert^{2},\qquad B^{2}=\lvert\vec p\rvert^{2}.
+$$</p>
+<p>The first is the interval; the second is the momentum squared. The partition by the two predicates $N\neq0$ and $B^{2}\neq0$ therefore asks two separate questions on this slice: whether the four-momentum is off the light cone, and whether the momentum is non-zero.</p>
+<p><strong>The index convention.</strong> The cell $\Sigma_{ij}$ carries the truth value of $N\neq0$ in its first index and the truth value of $B^{2}\neq0$ in its second, with $1$ for non-zero and $0$ for zero. Thus $\Sigma_{11}$ is $N\neq0$ and $B^{2}\neq0$, $\Sigma_{10}$ is $N\neq0$ and $B^{2}=0$, $\Sigma_{01}$ is $N=0$ and $B^{2}\neq0$, and $\Sigma_{00}$ is $N=0$ and $B^{2}=0$. This article and its four companions keep the order $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$.</p>
+<p><strong>The result in one line.</strong> The material slice meets the four sectors in sets of real dimensions $4$, $1$, $3$ and $0$, in that order. The two walls are the light cone $N=0$ and the rest line $B^{2}=0$; their intersection is the origin. Every non-zero element of the slice has a spectrum that is purely imaginary, so the slice contains no Jordan face and no non-zero nilpotent.</p>
+<p><strong>The reading that does not survive the slice.</strong> The four names of the algebra — apotent, scaled unipotent, scaled idempotent, nilpotent — are names of complex shapes. On the material slice the first three are represented by the two branches of $\Sigma_{11}$, the rest line and the light cone; the fourth is represented by the origin alone. The words <em>mass in motion</em>, <em>rest frame</em>, <em>light ray</em> and <em>vacuum</em> are readings of the corresponding sets, not definitions of the cells. In particular <em>mass in motion</em> names only the timelike branch of $\Sigma_{11}$; the spacelike branch is in the same cell.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Mathematical Content</th>
+<th>Source Mathematical Article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the two predicates, the four sectors, the independence of the two cones</td>
+<td><a href="../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html">Relations between the N Norm and Spectral Regularity and Degeneracy</a></td>
+</tr>
+<tr>
+<td>the restriction of the partition to both indefinite slices, the dimensions and the two readings</td>
+<td><a href="relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices.html">The Two Indefinite Slices, Dimensions, Mass and Purity</a></td>
+</tr>
+<tr>
+<td>the anti-Hermitian subspace and the four sectors of $N$ and spectral regularity</td>
+<td><a href="../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-sectors-of-n-and-spectral-regularity.html">The Spin-One Anti-Hermitian Subspace and the Sectors of N and Spectral Regularity</a></td>
+</tr>
+<tr>
+<td>the four sector articles, one for each shape</td>
+<td><a href="../articles_maths/the-n-regular-spectrally-regular-sector-apotent-elements.html">The N-Regular, Spectrally Regular Sector: Apotent Elements</a>, <a href="../articles_maths/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html">The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements</a>, <a href="../articles_maths/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html">The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements</a>, <a href="../articles_maths/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html">The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements</a></td>
+</tr>
+<tr>
+<td>the four names and their real-slice table</td>
+<td><a href="../articles_maths/potency-the-n-norm-and-spectral-regularity-and-degeneracy.html">Potency, the N Norm and Spectral Regularity and Degeneracy</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-slice-and-the-two-predicates">The Slice and the Two Predicates</h2>
+<p>The two forms are read from the element directly. With $Q_t=i p_0$ and the vector part $\vec p$ real,</p>
+<p>$$
+N=Q_t^{2}+B^{2}=-p_0^{2}+\lvert\vec p\rvert^{2},\qquad B^{2}=\lvert\vec p\rvert^{2}.
+$$</p>
+<p>The identity $N-B^{2}=Q_t^{2}$ becomes $N-B^{2}=-p_0^{2}$, so the two invariants are independent exactly where $p_0\neq0$.</p>
+<p>The first predicate, $N\neq0$, is the condition that the four-momentum is not null. The second, $B^{2}\neq0$, is the condition that the spatial part does not vanish. The intersection of their zero sets is $\{\vec p=0,\ p_0=0\}$, the origin.</p>
+<p><strong>Why the dimensions fall.</strong> On the complex algebra $N=0$ is one complex equation, that is two real equations, and $B^{2}=0$ is another complex equation. On the material slice both forms are real, so each is one real equation, and $B^{2}=\lvert\vec p\rvert^{2}$ is definite: its zero set is the codimension-three line $\{\vec p=0\}$, not a complex cone. This is the whole reason the four dimensions are $4$, $1$, $3$, $0$ and not $8$, $6$, $6$, $4$.</p>
+<h2 id="the-four-cells">The Four Cells</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>cell</th>
+<th>condition</th>
+<th>set</th>
+<th style="text-align: right;">real dimension</th>
+<th>spectrum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>$\vec p\neq0$, $p_0^{2}\neq\lvert\vec p\rvert^{2}$</td>
+<td>off the light cone and the rest line, open and dense</td>
+<td style="text-align: right;">$4$</td>
+<td>$\{i(p_0+\lvert\vec p\rvert),\,i(p_0-\lvert\vec p\rvert)\}$</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>$\vec p=0$, $p_0\neq0$</td>
+<td>the rest line without the origin</td>
+<td style="text-align: right;">$1$</td>
+<td>$\{ip_0,\,ip_0\}$</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>$p_0^{2}=\lvert\vec p\rvert^{2}$, $\vec p\neq0$</td>
+<td>the light cone without the apex</td>
+<td style="text-align: right;">$3$</td>
+<td>$\{2ip_0,\,0\}$</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>$p_0=0$, $\vec p=0$</td>
+<td>the origin</td>
+<td style="text-align: right;">$0$</td>
+<td>$\{0,\,0\}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The spectrum of an element $i p_0e_t+\vec p$ follows from the characteristic polynomial $\zeta^{2}-2ip_0\zeta+N$ whose discriminant is $-4\lvert\vec p\rvert^{2}$. The four rows are proved and read one by one in the four companion articles: <a href="the-n-regular-spectrally-regular-sector-in-the-material-sector-mass-in-motion.html">the open stratum</a>, <a href="the-n-regular-spectrally-degenerate-sector-in-the-material-sector-mass-at-rest.html">the rest line</a>, <a href="the-n-degenerate-spectrally-regular-sector-in-the-material-sector-massless-in-motion.html">the light cone</a> and <a href="the-n-degenerate-spectrally-degenerate-sector-in-the-material-sector-the-vacuum.html">the apex</a>.</p>
+<p><strong>What is absent.</strong> The algebra has two strata that do not meet the material slice except at lower-dimensional sets. The Jordan face of $\Sigma_{10}$ needs a complex isotropic vector, and a real vector part has $B^{2}=\lvert\vec p\rvert^{2}\ge0$, so it is isotropic only when it vanishes. The non-zero nilpotents of $\Sigma_{00}$ are complex isotropic vectors, and no real four-momentum is one. The material share of $\Sigma_{00}$ is the apex alone.</p>
+<h2 id="the-map-to-the-informational-slice">The Map to the Informational Slice</h2>
+<p>Multiplication by $i$ carries $\mathbb{B}_{\Phi}$ onto $\mathbb{B}_{\Psi}$ and satisfies</p>
+<p>$$
+N(i\tilde Q)=-N(\tilde Q),\qquad B^{2}(i\tilde Q)=-B^{2}(\tilde Q).
+$$</p>
+<p>Both predicates change sign and neither truth value changes. The map therefore carries each cell $\Sigma_{ij}$ onto itself, while exchanging the sign of the norm. The material timelike branch $N&lt;0$ maps to the informational branch $N&gt;0$, and the material spacelike branch to the informational $N&lt;0$. The partition is one partition read twice; the two subsections differ in the reading, not in the partition. The informational counterpart of this article is <a href="introduction-to-the-spectral-strata-and-the-n-norm-in-the-informational-sector.html">Introduction to the Spectral Strata and the N Norm in the Informational Sector</a>.</p>
+<h2 id="the-interpretations">The Interpretations</h2>
+<h3 id="i15a-the-two-predicates-are-the-interval-and-the-momentum">I.15.a — The Two Predicates Are the Interval and the Momentum</h3>
+<p>On the material slice the abstract predicates $N\neq0$ and $B^{2}\neq0$ are $p_0^{2}\neq\lvert\vec p\rvert^{2}$ and $\vec p\neq0$. The first says the four-momentum is off the light cone; the second says it is moving. The partition is therefore not an abstract classification imposed on the slice: it is the two kinematic questions asked separately.</p>
+<h3 id="i15b-the-four-cells-are-four-kinds-of-four-momentum">I.15.b — The Four Cells Are Four Kinds of Four-Momentum</h3>
+<p>The four combinations give the open stratum, the rest line, the light cone without its apex and the origin. The labels <em>apotent</em>, <em>scaled unipotent</em>, <em>scaled idempotent</em> and <em>nilpotent</em> are the algebraic names of the four shapes; the material names are <em>off the cone and moving</em>, <em>at rest</em>, <em>null and moving</em> and <em>zero</em>. The two vocabularies describe the same four sets.</p>
+<h3 id="i15c-the-dimensions-count-real-conditions">I.15.c — The Dimensions Count Real Conditions</h3>
+<p>The material slice has real dimension four. $N=0$ is one real equation and cuts out a three-dimensional light cone; $B^{2}=0$ is the three equations $\vec p=0$, leaving the energy free and giving a one-dimensional line; both vanish only at the origin. The dimensions $4$, $1$, $3$, $0$ are the count of real conditions and not a convention.</p>
+<h3 id="i15d-the-material-slice-has-no-jordan-face-and-no-ladder">I.15.d — The Material Slice Has No Jordan Face and No Ladder</h3>
+<p>The vector square of a real spatial vector is a sum of three real squares, hence definite. It vanishes only at $\vec p=0$. So the complex isotropic vectors that carry the Jordan part of $\Sigma_{10}$ and the non-zero nilpotents of $\Sigma_{00}$ have no material representative. The exceptional point and the ladder are properties of the complexified algebra and not of a four-momentum.</p>
+<h3 id="i15e-multiplication-by-math101-reads-the-same-partition-as-a-state">I.15.e — Multiplication by $i$ Reads the Same Partition as a State</h3>
+<p>The map $\tilde Q\mapsto i\tilde Q$ preserves every cell and reverses the sign of both invariants. It is the reason the four cells on the state side have the same dimensions and the same incidence; the difference between <em>mass in motion</em> and <em>mixed state</em> is the difference between the two readings of one cell. The map is not a physical transformation of a momentum into a state; it is the algebraic identification of the two real slices.</p>
+<h2 id="the-limits">The Limits</h2>
+<p>The partition is a statement about an element, not about a particle. The slice does not select which four-momenta are realised, does not supply a dynamics, and does not distinguish a future-directed from a past-directed momentum. The words <em>mass</em>, <em>energy</em> and <em>momentum</em> are readings of the two invariants on the slice; on the spacelike branch the same modulus is a proper length and not a mass. The four companion articles state the limits of each cell in turn.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The material slice is $\tilde P_\Phi=i p_0e_t+\vec p$ with real $p_0$ and $\vec p$; $N=-p_0^2+\lvert\vec p\rvert^2$ and $B^2=\lvert\vec p\rvert^2$.</li>
+<li>The cell $\Sigma_{ij}$ records $N\neq0$ in the first index and $B^2\neq0$ in the second.</li>
+<li>The four intersections have real dimensions $4$, $1$, $3$, $0$, in the order $\Sigma_{11}$, $\Sigma_{10}$, $\Sigma_{01}$, $\Sigma_{00}$.</li>
+<li>The walls are the light cone $N=0$ and the rest line $B^2=0$; their intersection is the origin.</li>
+<li>The slice contains no Jordan face and no non-zero nilpotent, because $B^2=\lvert\vec p\rvert^2$ is definite on real spatial vectors.</li>
+<li>Multiplication by $i$ preserves each cell and negates both invariants.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{\Phi}$</td>
+<td>the material (anti-Hermitian) slice</td>
+</tr>
+<tr>
+<td>$\tilde P_{\Phi}=i p_0e_t+\vec p$</td>
+<td>a material four-momentum</td>
+</tr>
+<tr>
+<td>$N=-p_0^2+\lvert\vec p\rvert^2$</td>
+<td>the norm, the interval</td>
+</tr>
+<tr>
+<td>$B^2=\lvert\vec p\rvert^2$</td>
+<td>the vector square, the momentum squared</td>
+</tr>
+<tr>
+<td>$\Sigma_{ij}$</td>
+<td>the cell with $N\neq0$ for $i=1$ and $B^2\neq0$ for $j=1$</td>
+</tr>
+<tr>
+<td>$\vec n$</td>
+<td>a real unit vector</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<p><a href="relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices.html">The Two Indefinite Slices, Dimensions, Mass and Purity</a> is the side-by-side comparison of the material and informational slices. <a href="four-vectors-and-the-interval.html">Four-Vectors and the Interval</a> owns the four-momentum chart and the frequency pair. <a href="the-n-norm-mass-angle-and-the-cone.html">The N Norm: Mass, Angle and the Cone</a> reads the first predicate alone, and <a href="the-spectrum-and-the-two-modes.html">The Spectrum and the Two Modes</a> reads the second alone. The four companion articles read the four cells.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

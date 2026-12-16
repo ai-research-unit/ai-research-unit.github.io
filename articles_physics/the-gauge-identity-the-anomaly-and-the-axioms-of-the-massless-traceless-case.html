@@ -96,11 +96,11 @@ complex or the anomaly's coefficient.</p>
 <p><strong>The complex.</strong> The gauge fixing $-\tfrac{1}{2\zeta}\operatorname{tr}(\partial A)^{2}$ and the ghost pair with
 its kinetic term and its $A c\bar c$ vertex are the parent's. The BRST transformations are</p>
 <p>$$
-sA_{\mu}=D_{\mu}c,
+sA_{\imath}=D_{\imath}c,
 \qquad
 sc=\tfrac{i}{2}g_{4}\{c,c\},
 \qquad
-s\bar c=\frac{1}{\zeta}\partial_{\mu}A_{\mu},
+s\bar c=\frac{1}{\zeta}\partial_{\imath}A_{\imath},
 \qquad
 s\Xi=i[c,\Xi],
 $$</p>
@@ -131,11 +131,11 @@ coefficient, or a case that deleted a fermion. None of those is this case.</p>
 <h2 id="the-scale-anomaly">The Scale Anomaly</h2>
 <p><strong>The classical trace.</strong> For a four-dimensional theory with a potential, the stress tensor's trace is</p>
 <p>$$
-T_{\mu,\mu}=4V-\sum_{\imath}\xi_{i}\frac{\partial V}{\partial\xi_{i}}
+T_{\imath,\imath}=4V-\sum_{\imath}\xi_{i}\frac{\partial V}{\partial\xi_{i}}
 $$</p>
 <p>on a constant background. For the case's potential, on the traceless hyperplane $s=0$,</p>
 <p>$$
-T_{\mu,\mu}\Big|_{s=0}=4\Bigl(\lambda_{1}\operatorname{tr}\Xi_{0}^{4}+\lambda_{2}(\operatorname{tr}\Xi_{0}^{2})^{2}\Bigr)
+T_{\imath,\imath}\Big|_{s=0}=4\Bigl(\lambda_{1}\operatorname{tr}\Xi_{0}^{4}+\lambda_{2}(\operatorname{tr}\Xi_{0}^{2})^{2}\Bigr)
 -4\Bigl(\lambda_{1}\operatorname{tr}\Xi_{0}^{4}+\lambda_{2}(\operatorname{tr}\Xi_{0}^{2})^{2}\Bigr)=0 .
 $$</p>
 <p>So the classical theory is <em>exactly</em> scale invariant in the fifteen's sector — not approximately, not up to the
@@ -144,7 +144,7 @@ the parent's trace carries. Off the hyperplane the trace is $2\mu_{s}s^{2}$, the
 it vanishes with $s$.</p>
 <p><strong>The anomaly.</strong> At one loop the trace is nonzero:</p>
 <p>$$
-T_{\mu,\mu}=\frac{\beta(g_{4})}{2g_{4}}\operatorname{tr}F_{\mu\nu}F_{\mu\nu}
+T_{\imath,\imath}=\frac{\beta(g_{4})}{2g_{4}}\operatorname{tr}F_{\imath\jmath}F_{\imath\jmath}
 +\sum_{\imath}\beta_{\lambda_{i}}\mathcal O_{\lambda_{i}}
 +\gamma_{\Xi}\,\operatorname{tr}\bigl(\Xi D^{2}\Xi\bigr)+\dots
 $$</p>
@@ -174,17 +174,17 @@ trace on the hyperplane would have to find a dimensionful parameter there; there
 </ul>
 <h2 id="the-ward-identity-in-components">The Ward Identity in Components</h2>
 <p><strong>The statement.</strong> For an unbroken gauge theory the Slavnov–Taylor identity for the connection's two-point
-function reads $k_{\mu}\Pi_{\mu\nu,ab}(k)=0$, i.e. the self-energy is transverse in the adjoint, and the
+function reads $k_{\imath}\Pi_{\imath\jmath,ab}(k)=0$, i.e. the self-energy is transverse in the adjoint, and the
 connection stays massless at every order. The case's gauge group is $\mathrm{SU}(4)$, unbroken at $\Xi=0$, and
 the identity is the parent's word for word: no coefficient in it carries $\mu_{\Xi}$, because $\mu_{\Xi}$ is a
 scalar mass and the identity is a consequence of the gauge symmetry alone.</p>
 <p><strong>What a scalar background would do.</strong> At $\Xi=\xi\mathsf U_{\mathrm{dir}}\neq0$ the identity changes character: the fifteen
 connections split into the unbroken ones and the broken ones, and for the broken ones the transverse projector
-is replaced by $k_{\mu}k_{\nu}/k^{2}-g_{\mu\nu}$ plus a longitudinal piece proportional to the would-be
+is replaced by $k_{\imath}k_{\jmath}/k^{2}-\delta_{\imath\jmath}$ plus a longitudinal piece proportional to the would-be
 Goldstone's coupling. That is the standard Higgs mechanism and it is the parent's, not the case's — the case's
 contribution is that at $\Xi=0$ there is no background to split anything. The point is worth stating because it
 is the one place where "the case has no Higgs mechanism" can be read off an identity rather than a spectrum.</p>
-<p><strong>The check.</strong> $\Pi_{\mu\nu,ab}(0)=0$ for an unbroken group, so the connection's mass is zero at every order
+<p><strong>The check.</strong> $\Pi_{\imath\jmath,ab}(0)=0$ for an unbroken group, so the connection's mass is zero at every order
 in the loop expansion; the identity is not a tree-level accident. In the case this is exactly the statement that
 $\sum_{a}w_{a}=\text{const}$ in the coefficient article is the <em>sum</em> of the masses, not their vanishing: the
 individual $w_{a}$ are zero at $\Xi=0$ and the identity is satisfied trivially.</p>
@@ -193,7 +193,7 @@ individual $w_{a}$ are zero at $\Xi=0$ and the identity is satisfied trivially.<
 on the equations of motion; for a theory with dimensionful couplings it does not. The case's dimensionful
 parameters are $\mu_{s}$ (a mass) and the five quartics (dimensionless). So the classical trace is</p>
 <p>$$
-T_{\mu,\mu}=\mu_{s}\,\partial_{\mu}\bigl(\text{the trace's current}\bigr)+\text{(improvement terms)},
+T_{\imath,\imath}=\mu_{s}\,\partial_{\imath}\bigl(\text{the trace's current}\bigr)+\text{(improvement terms)},
 $$</p>
 <p>and it does <strong>not</strong> vanish identically, because $\mu_{s}\neq0$. What vanishes is the <em>fifteen's</em> contribution:
 with $\mu_{\Xi}=0$ the fifteen's part of the trace is a total derivative plus the improvement term of a
@@ -217,7 +217,7 @@ that it does not.</p>
 <ol>
 <li>The BRST transformations and the identities contain no $\mu_{\Xi}$.</li>
 <li>The gauge anomaly cancels by the quartet–conjugate pair, as in the parent.</li>
-<li>$T_{\mu,\mu}=4V-\sum\xi\partial_{\xi}V$ vanishes on $s=0$ for the two-quartic potential.</li>
+<li>$T_{\imath,\imath}=4V-\sum\xi\partial_{\xi}V$ vanishes on $s=0$ for the two-quartic potential.</li>
 <li>Off the hyperplane the classical trace is $2\mu_{s}s^{2}$.</li>
 <li>The one-loop trace is the sum of the beta functions' terms and the anomalous dimension's.</li>
 <li>The case's classical trace vanishes identically, so the anomaly is the entire trace.</li>
@@ -243,7 +243,7 @@ performs.</p>
 <td>the BRST operator</td>
 </tr>
 <tr>
-<td>$T_{\mu,\mu}$</td>
+<td>$T_{\imath,\imath}$</td>
 <td>the stress tensor's trace</td>
 </tr>
 <tr>

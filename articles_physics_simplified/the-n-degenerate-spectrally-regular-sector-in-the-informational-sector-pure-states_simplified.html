@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The N-Degenerate, Spectrally Regular Sector in the Informational Sector: Pure States (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The cell on the informational slice is the Hermitian cone minus its apex, of real dimension; its elements are real multiples of the Hermitian…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-n-degenerate-spectrally-regular-sector-in-the-informational-sector-pure-states-simplified"><strong>The N-Degenerate, Spectrally Regular Sector in the Informational Sector: Pure States (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-n-degenerate-spectrally-regular-sector-in-the-informational-sector-pure-states.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The cell $\Sigma_{01}$ on the informational slice is the Hermitian cone minus its apex, of real dimension $3$; its elements are real multiples of the Hermitian idempotents $\tfrac12(e_t+i\vec n)$, and on the state slice it is the boundary sphere of the Bloch ball, the pure states.</p>
+<p><strong>Symbols:</strong> $N=h_t^{2}-\lvert\vec h\rvert^{2}$, $B^{2}=-\lvert\vec h\rvert^{2}$, $\vec n$ unit real, $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec n)$, spectrum $\{2h_t,0\}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-set">1. The set</h3>
+<p>$N=0$ is $h_t^{2}=\lvert\vec h\rvert^{2}$; $B^{2}\neq0$ removes the apex. With $h_t\neq0$ and $\vec n=\vec h/h_t$,</p>
+<p>$$
+\tilde Q=h_t(e_t+i\vec n),\qquad \lvert\vec n\rvert=1,
+$$</p>
+<p>of real dimension $3$: one scale and two direction parameters. The cell has two components $h_t&gt;0$ and $h_t&lt;0$.</p>
+<h3 id="2-the-spectrum-and-the-idempotent">2. The spectrum and the idempotent</h3>
+<p>The roots are $\{2h_t,0\}$: one vanishing eigenvalue, rank one. The projection is the Hermitian idempotent $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec n)$, and $\tilde Q=2h_t\tilde\Pi_{\mathrm{id}}$. On the state slice $h_t=\tfrac12$, so the state is the idempotent itself, with weights $\{1,0\}$, zero norm and zero linear entropy.</p>
+<h3 id="3-the-boundary-sphere">3. The boundary sphere</h3>
+<p>The state slice is the two-sphere $\lvert\vec s\rvert=1$ of the Bloch ball. Pure states are exactly the boundary; the open interior is mixed and the centre is maximally mixed. A pure state is not in $\Sigma_{11}$.</p>
+<h3 id="4-scaled-projectors-off-the-state-slice">4. Scaled projectors off the state slice</h3>
+<p>The full cell is a three-dimensional cone of scaled projectors with arbitrary $h_t$. Only the unit-trace section $h_t=\tfrac12$ consists of states; other scales are not states.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The source table, I.16.p–I.16.t, the numerical checks and the detailed rotation action. Kept: the explicit cell, the spectrum and idempotent, the pure-state equality with Hermitian projectors, the boundary-sphere reading, the scaled-projector distinction and the separation from the open stratum.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
