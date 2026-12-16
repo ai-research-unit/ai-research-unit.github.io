@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Carriers, the Operators and the Zero-Divisor Cone in the Informational Sector — Biquaternion Universe</title>
+  <meta name="description" content="Three things are collected in this article, and they are the three that decide how a state is carried on the informational slice.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-carriers-the-operators-and-the-zero-divisor-cone-in-the-informational-sector"><strong>The Carriers, the Operators and the Zero-Divisor Cone in the Informational Sector</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-carriers-the-operators-and-the-zero-divisor-cone-in-the-informational-sector_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>Three things are collected in this article, and they are the three that decide how a state is carried on the informational slice.</p>
+<ol>
+<li><strong>The carriers.</strong> The algebra carries exactly three carrier spaces — the line $\mathbb{R}e_t$ of spin $0$, the plane $\Sigma(\vec n)$ of spin $\tfrac12$, and the vector part $\mathfrak{k}$ of spin $1$ — each with a closure. The informational sector uses the second: the spin-half carrier $\Sigma(\vec n)$ of real dimension two, whose closure is the Hermitian slice $\mathbb{B}_\Psi$ of real dimension four.</li>
+<li><strong>The operators.</strong> The one-sided multiplications $L_{\tilde Q}$ and $R_{\tilde Q_2}$ are the elementary operators of the algebra; the two-sided operators $L_{\tilde Q}R_{\tilde Q_2}$ are their products. On the slice, the one-sided multiplications do not stay inside; the congruence $\mathrm{Sd}_{\tilde Q}(X)=\tilde QX\tilde Q^{*}$ does, and it is the change of description of a state.</li>
+<li><strong>The zero-divisor cone.</strong> The cone $N(\tilde Q)=0$ is the locus where multiplication fails. On the informational slice it is the cone over the pure-state sphere; and it is exactly the set of parameters for which the congruence is singular.</li>
+</ol>
+<p><strong>The result in one line.</strong> The spin-half carrier $\Sigma(\vec n)=\mathbb{C}\tilde\Pi_{\mathrm{id}}(\vec n)$ is the null plane of a rank-one Hermitian idempotent; its closure is $\mathbb{B}_\Psi$; the congruence by a $*$-unitary rotor preserves $H$ and acts on the state slice as rotations of the Bloch ball; the one-sided multiplications leave the slice; and the singular set of the congruence family is the zero-divisor cone $s_0^{2}=\lvert\vec s\rvert^{2}$, whose non-zero part consists of the complex multiples of the pure-state projectors and whose intersection with the state slice is the pure-state sphere.</p>
+<p><strong>Why the three together.</strong> A carrier without its closure is a vector space with no product; an operator without its singular locus is a map with no boundary; a cone without an operator is a set with no action. The three are the algebraic skeleton of the informational sector, and each of the three has a sharp failure that the others record. The material counterparts are in <a href="the-carriers-the-operators-and-the-zero-divisor-cone-in-the-material-sector.html">The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector</a>.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Mathematical Content</th>
+<th>Source Mathematical Article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the carrier roster, the three carriers and the closures</td>
+<td><a href="../articles_maths/from-the-spin-to-the-carriers-and-the-closures.html">From the Spin to the Carriers and the Closures</a></td>
+</tr>
+<tr>
+<td>the spin-half carrier, its plane, its closures and the two ideals</td>
+<td><a href="../articles_maths/the-spin-half-biquaternion-space.html">Introduction to the Spin-Half Biquaternion Space</a></td>
+</tr>
+<tr>
+<td>the nullity of the idempotent, the plane and the ideals</td>
+<td><a href="../articles_maths/the-spin-half-biquaternion-space-and-n-norm-regularity.html">The Spin-Half Biquaternion Space and N Norm Regularity</a></td>
+</tr>
+<tr>
+<td>the spectrum of the plane and the square-zero elements</td>
+<td><a href="../articles_maths/the-spin-half-biquaternion-space-and-spectral-regularity.html">The Spin-Half Biquaternion Space and Spectral Regularity</a></td>
+</tr>
+<tr>
+<td>the two-sided operators, their composition, adjoint and isometries</td>
+<td><a href="../articles_maths/operators-acting-on-two-sides.html">Operators Acting on Two Sides</a></td>
+</tr>
+<tr>
+<td>the one-sided operators and their adjoints</td>
+<td><a href="../articles_maths/operators-acting-on-one-side.html">Operators Acting on One Side</a></td>
+</tr>
+<tr>
+<td>the zero divisors, the annihilators and the invertibles</td>
+<td><a href="../articles_maths/zero-divisors-and-invertibles-in-the-biquaternion-algebra.html">Zero Divisors and Invertibles in the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the norm, N-regularity and the criterion for invertibility</td>
+<td><a href="../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html">N-Regularity and N-Degeneracy in the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the involution group and the block decomposition</td>
+<td><a href="../articles_maths/subspaces-and-decompositions-of-the-biquaternion-algebra.html">Subspaces and Decompositions of the Biquaternion Algebra</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-three-carriers-and-the-carrier-of-the-informational-sector">The Three Carriers and the Carrier of the Informational Sector</h2>
+<p><strong>The roster.</strong> The three carriers are defined by three different actions and have three different dimensions:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th style="text-align: right;">real dimension</th>
+<th style="text-align: right;">spin</th>
+<th>action</th>
+<th>closure</th>
+<th style="text-align: right;">closure dimension</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the line $\mathbb{R}e_t$</td>
+<td style="text-align: right;">$1$</td>
+<td style="text-align: right;">$0$</td>
+<td>trivial</td>
+<td>the centre $\mathbb{C}e_t$</td>
+<td style="text-align: right;">$2$</td>
+</tr>
+<tr>
+<td>the plane $\Sigma(\vec n)$</td>
+<td style="text-align: right;">$2$</td>
+<td style="text-align: right;">$\tfrac12$</td>
+<td>left multiplication about its own axis</td>
+<td>the minimal ideal, then $\mathbb{B}$</td>
+<td style="text-align: right;">$4$, then $8$</td>
+</tr>
+<tr>
+<td>the vector part $\mathfrak{k}$</td>
+<td style="text-align: right;">$3$</td>
+<td style="text-align: right;">$1$</td>
+<td>conjugation</td>
+<td>the anti-Hermitian slice $\mathbb{B}_\Phi$</td>
+<td style="text-align: right;">$4$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The identity $2s+1=\dim_{\mathbb{R}}(\text{carrier})$ holds on the carrier column and only there: it counts the carrier, not the closure. The informational sector takes the second row.</p>
+<p><strong>The spin-half carrier.</strong> For a unit real axis $\vec n$ put</p>
+<p>$$
+\tilde\Pi_{\mathrm{id}}(\vec n)=\tfrac12\bigl(e_t+i\vec n\bigr),\qquad \lvert\vec n\rvert=1,\qquad
+\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}},\qquad \tilde\Pi_{\mathrm{id}}^{*}=\tilde\Pi_{\mathrm{id}},\qquad N\bigl(\tilde\Pi_{\mathrm{id}}\bigr)=0 .
+$$</p>
+<p>The carrier is the two-real-dimensional complex line</p>
+<p>$$
+\Sigma(\vec n)=\mathbb{C}\,\tilde\Pi_{\mathrm{id}}(\vec n)=\operatorname{span}_{\mathbb{R}}\bigl\{\tilde\Pi_{\mathrm{id}}(\vec n),\ i\tilde\Pi_{\mathrm{id}}(\vec n)\bigr\}.
+$$</p>
+<p>It is null: every element is a complex multiple of an idempotent and has $N=0$; the real line $\mathbb{R}\tilde\Pi_{\mathrm{id}}(\vec n)$ is the Hermitian part of the carrier and the line $\mathbb{R}(i\tilde\Pi_{\mathrm{id}}(\vec n))$ is its material part. The carrier sits across the two slices: its Hermitian direction is the pure state of the axis $\vec n$, its imaginary multiple is a lightlike four-momentum. The null plane is the complex one-dimensional space of all multiples of a rank-one projector; in the matrix image it is the space of $2\times2$ matrices with image a fixed line, that is, rank one with a fixed right vector.</p>
+<p><strong>Its closure.</strong> The first closure is the four-real-dimensional Hermitian slice, reached by left multiplication by the whole algebra; the second closure splits the algebra by the pair of complementary idempotents and is the four-component spinor object. The dimension count is $2\to4$. The carrier is not a subalgebra: the square of $\tilde\Pi_{\mathrm{id}}(\vec n)$ is $\tilde\Pi_{\mathrm{id}}(\vec n)$ (it stays in the carrier), but the square of $i\tilde\Pi_{\mathrm{id}}(\vec n)$ is $-(\tilde\Pi_{\mathrm{id}})^{2}=-\tilde\Pi_{\mathrm{id}}$ (also in the carrier), while the product of the two null lines of complementary axes can leave the plane. The closure is needed because the rotations act on the pair of directions and not on one null line.</p>
+<p><strong>What the informational sector does not use.</strong> The spin-one carrier is the real vector triple $\mathfrak{k}=\operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$ of the material slice; the informational sector contains only its imaginary multiple $i\mathfrak{k}=B_2$, the imaginary vector block. The spin-zero carrier is the centre $\mathbb{R}e_t$, common to both sectors: it is the identity direction and the trace. The informational sector is the sector whose <em>field value space</em> is the closure of the spin-half carrier, $\mathbb{B}_\Psi=A_1\oplus B_2$.</p>
+<p><strong>The spectrum.</strong> The rotation generator $\tfrac12\vec u$ acts by the commutator on the imaginary vector block and by the congruence on the slice; on $\Sigma(\vec n)$ the action of the rotation about the axis $\vec n$ is the phase $e^{\pm i\theta/2}$, the two signs on the two null lines. A full turn $\theta=2\pi$ acts as $-1$ on the carrier: the carrier is spin $\tfrac12$ and not spin $1$. This is the two-valuedness of the spinor that the four-component closure carries; the carrier alone sees only the projective rotation.</p>
+<h2 id="the-operators-on-the-slice">The Operators on the Slice</h2>
+<p><strong>One-sided.</strong> $L_{\tilde Q}(X)=\tilde QX$ and $R_{\tilde Q_2}(X)=X\tilde Q_2$. On a Hermitian $X$,</p>
+<p>$$
+(L_{\tilde Q}X)^{*}=X^{*}\tilde Q^{*}=X\tilde Q^{*},
+$$</p>
+<p>which is Hermitian exactly when $X\tilde Q^{*}=\tilde QX$, that is when $\tilde Q^{*}X=\tilde QX$. Since $\tilde Q^{*}=\tilde Q$ for $\tilde Q$ in the slice, the one-sided multiplication $L_{\tilde Q}$ preserves the slice only when $\tilde Q$ commutes with $X$. For a general $\tilde Q$ the product $\tilde QX$ has an anti-Hermitian part. In particular $L_{ie_t}$ does not preserve the slice: it maps $\mathbb{B}_\Psi$ into the anti-Hermitian slice (for example $e_t\mapsto ie_t$). So the one-sided multiplications are not slice-preserving operators; only the real central multiplications do, and they are trivial rescalings. Multiplication by $i$ is the complex structure $J$ that exchanges the two slices, $\mathbb{B}_\Psi\to\mathbb{B}_\Phi$.</p>
+<p><strong>Two-sided.</strong> The general two-sided operator is $L_{\tilde Q}R_{\tilde Q_2}(X)=\tilde QX\tilde Q_2$. On the slice, the choice $\tilde Q_2=\tilde Q^{*}$ is the one that preserves it for every $\tilde Q$:</p>
+<p>$$
+\bigl(\tilde QX\tilde Q^{*}\bigr)^{*}=\tilde QX^{*}\tilde Q^{*}=\tilde QX\tilde Q^{*}\qquad(X^{*}=X).
+$$</p>
+<p>Write $\mathrm{Sd}_{\tilde Q}(X)=\tilde QX\tilde Q^{*}$ for this congruence. It is the change of description of a state: the conjugation by an element, written on a general element, and it is the restriction of an inner automorphism when $\tilde Q^{*}=\tilde Q^{-1}$. The two-sided family as a whole is a cone of complex dimension seven, the products $L_{\tilde Q}R_{\tilde Q_2}$ modulo the scaling $(\lambda\tilde Q,\lambda^{-1}\tilde Q_2)$, with composition</p>
+<p>$$
+L_{\tilde Q}R_{\tilde Q_2}L_{\tilde Q_3}R_{\tilde Q_4}=L_{\tilde Q\tilde Q_3}R_{\tilde Q_4\tilde Q_2},
+$$</p>
+<p>the second slot reversed. The congruence subfamily is the diagonal $\tilde Q_2=\tilde Q^{*}$.</p>
+<p><strong>Which congruences preserve which form.</strong> Two conditions arise, and they are different:</p>
+<ul>
+<li>$N(\tilde Q)=\pm1$: then $N(\mathrm{Sd}_{\tilde Q}X)=N(\tilde Q)^{2}N(X)=N(X)$, because $N$ is multiplicative and $N(\tilde Q^{*})=N(\tilde Q)$ for real $N(\tilde Q)$. So the $N$-unit congruences preserve $N$ and the purity levels. In the matrix model $\det\tilde Q=N(\tilde Q)$, so $N(\tilde Q)=1$ is $\mathrm{SL}(2,\mathbb{C})$; its congruence on Hermitian matrices is not a channel: it changes the trace.</li>
+<li>$\tilde Q^{*}\tilde Q=e_t$: then $\mathrm{Sd}_{\tilde Q}$ is a unitary conjugation and preserves $H$, because $H$ is the Hermitian form associated with the Hilbert–Schmidt inner product $\tfrac12\mathrm{tr}(M^{*}M)$. The unitary group is the compact group $\mathrm{U}(2)$; modulo its central phase it is the rotation group of the Bloch ball. The unitary group is smaller than the $N$-unit group and is the group of the amplitude norm $H$.</li>
+<li>The Hermitian self-adjoint congruences are the parameters $\tilde Q^{*}=\tilde Q$; they preserve $N$ exactly when $N(\tilde Q)=\pm1$, which is the hyperboloid $s_0^{2}-\lvert\vec s\rvert^{2}=\pm1$, not a group. A unitary parameter is not Hermitian in general: $\tilde U=\cos\frac\theta2e_t+i\sin\frac\theta2\vec n$ is unitary, not Hermitian, unless $\theta=0$ or $\pi$.</li>
+</ul>
+<p>So the slice carries two natural operator groups: the $N$-unit congruence group, which is the group preserving the determinant (on the state slice the group of maps moving states along purity spheres), and the unitary group, which is the group of the amplitude norm $H$ and acts on the state slice as rotations of the Bloch ball. The unitary group is the compact real form $\mathrm{SU}(2)/\{\pm1\}\cong\mathrm{SO}(3)$ on the state slice, of real dimension three; the full $N$-unit group is $\mathrm{SL}(2,\mathbb{C})$ of real dimension six.</p>
+<p><strong>The adjoint and the self-adjoint congruences.</strong> The plain adjoint of the two-sided family is $(L_{\tilde Q}R_{\tilde Q_2})^{\approx}=L_{\tilde Q_2}R_{\tilde Q}$: it exchanges the two parameters. The congruence $\mathrm{Sd}_{\tilde Q}$ has $\tilde Q_2=\tilde Q^{*}$; the parameter pair is $(Q,Q^{*})$, so the adjoint exchanges $Q$ and $Q^{*}$. It is self-adjoint exactly on the $Q$ with $Q=Q^{*}$ (Hermitian), which are precisely the elements of the informational slice. The congruence by a Hermitian $\tilde Q$ is self-adjoint; that is the operator-theoretic face of the slice being the fixed set of ${}^{*}$.</p>
+<p><strong>The action on the Bloch vector.</strong> Write $\tilde U=\cos\frac\theta2\,e_t+i\sin\frac\theta2\,\vec n$ with $\lvert\vec n\rvert=1$; then $\tilde U^{*}\tilde U=e_t$ and $N(\tilde U)=\cos^{2}\frac\theta2+\sin^{2}\frac\theta2=1$. For $\tilde\rho=\tfrac12(e_t+i\vec s_{\mathrm B})$,</p>
+<p>$$
+\mathrm{Sd}_{\tilde U}(\tilde\rho)=\tfrac12\bigl(e_t+i\,R_{\vec n}(\theta)\vec s_{\mathrm B}\bigr),
+$$</p>
+<p>with $R_{\vec n}(\theta)$ the rotation of $\mathbb{R}^{3}$ about $\vec n$ by the angle $\theta$. The map $\tilde U\mapsto R$ is two-to-one: $\tilde U$ and $-\tilde U$ give the same rotation, which is the spinor double cover. The state slice is the ball $\lvert\vec s_{\mathrm B}\rvert\le1$; the congruence rotates the ball, preserving the radius and hence both $N$ and $H$. The group acting effectively on the ball is $\mathrm{SO}(3)$, not $\mathrm{SU}(2)$.</p>
+<p><strong>An operator that is not an isometry of either form.</strong> For general $\tilde Q$ with $N(\tilde Q)\ne0$ and $\tilde Q^{*}\tilde Q\ne e_t$ — for instance a non-unitary Hermitian element, such as a real scale times $e_t$ or a boost-type element — the congruence preserves neither $N$ nor $H$: it multiplies $N$ by $N(\tilde Q)^{2}$ and the Hilbert–Schmidt form by a positive factor. The congruence is the general change of description of the algebra; isometries are the two subgroups. In the matrix model this is the congruence $M\mapsto QMQ^{*}$ with $Q\in\mathrm{SL}(2,\mathbb{C})$, which is the Lorentz action on the space of Hermitian $2\times2$ matrices and not a quantum channel.</p>
+<h2 id="the-singular-locus-and-the-kernel">The Singular Locus and the Kernel</h2>
+<p><strong>Invertibility of the congruence.</strong> $\mathrm{Sd}_{\tilde Q}$ is the composition of left and right multiplications by $\tilde Q$ and $\tilde Q^{*}$. Left multiplication by $\tilde Q$ is invertible exactly when $\tilde Q$ is invertible, that is when $N(\tilde Q)\ne0$; when $N(\tilde Q)=0$ and $\tilde Q\ne0$ it is neither injective nor surjective. The same holds for the right multiplication. Hence</p>
+<p>$$
+\mathrm{Sd}_{\tilde Q}\text{ is invertible on }\mathbb{B}_\Psi\iff N(\tilde Q)\ne0.
+$$</p>
+<p>For $N(\tilde Q)=0$ with $\tilde Q\ne0$ the map is singular; for $\tilde Q=0$ it is zero.</p>
+<p><strong>The rank drop at a null parameter.</strong> Take a non-zero null element of the Hermitian slice, $s_0=\lvert\vec s\rvert&gt;0$ (the other sheet is $s_0&lt;0$). Write $\vec s=s_0\vec n$ with $\lvert\vec n\rvert=1$. Then</p>
+<p>$$
+\tilde Q=s_0e_t+i s_0\vec n=2s_0\,\tilde\Pi_{\mathrm{id}}(\vec n),\qquad \tilde\Pi_{\mathrm{id}}(\vec n)=\tfrac12(e_t+i\vec n),
+$$</p>
+<p>and $\tilde\Pi_{\mathrm{id}}(\vec n)$ is a rank-one Hermitian idempotent. Since $\tilde Q^{*}=\tilde Q$,</p>
+<p>$$
+\mathrm{Sd}_{\tilde Q}(X)=4s_0^{2}\,\tilde\Pi_{\mathrm{id}}X\tilde\Pi_{\mathrm{id}}.
+$$</p>
+<p>The image is the real line $\mathbb{R}\tilde\Pi_{\mathrm{id}}$ of the pure-state projector: for any Hermitian $X$, the product $\tilde\Pi_{\mathrm{id}}X\tilde\Pi_{\mathrm{id}}$ is a real scalar multiple of the rank-one matrix $\tilde\Pi_{\mathrm{id}}$, and the scalar is $\operatorname{tr}(\tilde\Pi_{\mathrm{id}}X)=\langle\vec n|X|\vec n\rangle$, which is real. So the rank of $\mathrm{Sd}_{\tilde Q}$ on $\mathbb{B}_\Psi$ is $1$ and its kernel has real dimension $3$.</p>
+<p><strong>Example.</strong> Take $\vec n=\vec e_x$ and $s_0=1$, so $\tilde Q=e_t+i\vec e_x=2\tilde\Pi_{\mathrm{id}}(\vec e_x)$, $\tilde\Pi_{\mathrm{id}}(\vec e_x)=\tfrac12(e_t+i\vec e_x)$. Then</p>
+<p>$$
+\mathrm{Sd}_{\tilde Q}(e_t)=4\,\tilde\Pi_{\mathrm{id}}e_t\tilde\Pi_{\mathrm{id}}=4\tilde\Pi_{\mathrm{id}}=2\tilde Q,
+$$</p>
+<p>a null state direction; and $\mathrm{Sd}_{\tilde Q}(e_t-i\vec e_x)=\mathrm{Sd}_{\tilde Q}(2\tilde\Pi_{\mathrm{id}}(-\vec e_x))=0$. The map sends one null line to a null ray and annihilates the complementary null line. The kernel is $\{X:\tilde\Pi_{\mathrm{id}}X\tilde\Pi_{\mathrm{id}}=0\}$, the three-dimensional space of Hermitian elements whose expectation on the axis $\vec n$ vanishes, that is the Hermitian elements orthogonal to the pure state.</p>
+<p><strong>The cone is the singular set.</strong> Combining the two paragraphs: the parameters $\tilde Q$ for which $\mathrm{Sd}_{\tilde Q}$ fails to be invertible are $0$ and the non-zero elements with $N(\tilde Q)=0$. On the informational slice that is exactly the zero-divisor cone $\mathcal N_\Psi$ together with the origin. So the zero-divisor cone of the algebra is, in this operator reading, the singular locus of the frame-change family. The same fact has a form-level reading — the characteristic set of the d'Alembertian — and an algebra-level reading — the non-invertible elements. All three are the same cone.</p>
+<h2 id="the-zero-divisor-cone-in-the-slice">The Zero-Divisor Cone in the Slice</h2>
+<p><strong>The cone.</strong> The zero divisors of the algebra are the non-zero elements with</p>
+<p>$$
+N(\tilde Q)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}=0.
+$$</p>
+<p>It is a complex cone of complex dimension three. In the matrix model it is the set of non-zero singular matrices, that is, of rank-one matrices; the determinant is $N$, and the rank-one locus is the determinant's zero set minus the origin. On the informational slice the equation reads $s_0^{2}=\lvert\vec s\rvert^{2}$, so the intersection is the double cone</p>
+<p>$$
+\mathcal N_\Psi=\{\,s_0e_t+i\vec s\ :\ s_0^{2}=\lvert\vec s\rvert^{2}\,\}\cap\mathbb{B}_\Psi,
+$$</p>
+<p>of real dimension three (the apex included). In the matrix image these are the Hermitian matrices of rank one, positive semidefinite on the sheet $s_0=+\lvert\vec s\rvert$ and negative semidefinite on the sheet $s_0=-\lvert\vec s\rvert$.</p>
+<p><strong>The two strata of the cone.</strong> The zero-divisor cone splits by the scalar part $Q_t$:</p>
+<ul>
+<li>the <strong>pure stratum</strong> $Q_t=0$: the square-zero elements, $\tilde Q^{2}=0$, of complex dimension two (real dimension four);</li>
+<li>the <strong>non-pure stratum</strong> $Q_t\ne0$: the non-zero complex multiples of the idempotents, of complex dimension three.</li>
+</ul>
+<p>On the informational slice $Q_t=s_0$. The condition $Q_t=0$ is $s_0=0$, and then $N=-\lvert\vec s\rvert^{2}=0$ forces $\vec s=0$. So</p>
+<p>$$
+\mathcal N_\Psi\cap\{Q_t=0\}=\{0\},
+$$</p>
+<p>and every non-zero point of the informational cone lies in the non-pure stratum. There are no non-zero square-zero elements in the informational slice, and there are no non-zero nilpotents. This is the cone-level form of the statement proved in <a href="the-element-and-the-conjugations-in-the-informational-sector.html">The Element and the Conjugations in the Informational Sector</a> that the slice contains idempotents (the pure states) and no non-zero square-zero element. The slice meets the cone in its idempotent-type part; the idempotents themselves are Hermitian and lie in the slice, unlike the material case.</p>
+<p><strong>Every non-zero null informational element is a multiple of a pure-state projector.</strong> For a non-zero point write $s_0=\pm\lvert\vec s\rvert$ and $\vec n=\vec s/\lvert\vec s\rvert$ if $\vec s\ne0$ (if $\vec s=0$ then $s_0=0$ and the element is $0$). Then</p>
+<p>$$
+\tilde Q=s_0e_t+i\vec s=s_0(e_t+i\vec n)=2s_0\,\tilde\Pi_{\mathrm{id}}(\vec n),
+\qquad \tilde\Pi_{\mathrm{id}}(\vec n)=\tfrac12(e_t+i\vec n).
+$$</p>
+<p>The element $\tilde\Pi_{\mathrm{id}}(\vec n)$ is a rank-one Hermitian idempotent, the pure state of the axis $\vec n$, with $N(\tilde\Pi_{\mathrm{id}})=0$ and $\tilde\Pi_{\mathrm{id}}^{*}=\tilde\Pi_{\mathrm{id}}$. Thus:</p>
+<ul>
+<li>the informational zero-divisor cone, minus the origin, is the set $\{2s_0\tilde\Pi_{\mathrm{id}}(\vec n): s_0\in\mathbb{R}\setminus\{0\},\ \lvert\vec n\rvert=1\}$;</li>
+<li>the two sheets $s_0&gt;0$ and $s_0&lt;0$ are the positive and negative multiples of the pure-state projectors;</li>
+<li>the cone is the cone over the pure-state sphere, and the map $\tilde Q\mapsto\tilde Q/(2s_0)$ normalises a non-zero null element to a pure state.</li>
+</ul>
+<p>This is the sharpest sense in which the material and informational sectors meet: the identity $i\mathbb{B}_\Psi=\mathbb{B}_\Phi$ carries the cone over the pure-state sphere to the light cone. The pure states themselves are in the informational slice; the lightlike momenta are their imaginary multiples. The bridge and the direction of the map are in <a href="the-two-sectors-the-hermitian-split-and-the-four-bridges.html">The Two Sectors: The Hermitian Split and the Four Bridges</a>.</p>
+<p><strong>The intersection with the state slice.</strong> The state slice $2s_0=1$ meets the cone in the sphere $\lvert\vec s_{\mathrm B}\rvert=1$ (that is $\lvert\vec s\rvert=\tfrac12$ in the vector-coefficient notation), the pure-state sphere. The interior of the ball is $N&gt;0$; the exterior is $N&lt;0$ and is not a set of states. The apex $0$ is not in the state slice: the affine hyperplane does not pass through the apex. So the pure states are the boundary of the positivity cone sliced by the trace hyperplane, and the cone is the boundary of the invertible locus.</p>
+<p><strong>The annihilators.</strong> For a zero divisor $\tilde Q\ne0$, the left and right annihilators $\{X:\tilde QX=0\}$ and $\{X:X\tilde Q=0\}$ are distinct complex planes; their intersection, the two-sided annihilator, is the line $\mathbb{C}\tilde Q^{\natural}$. For a null Hermitian $\tilde Q=2s_0\tilde\Pi_{\mathrm{id}}(\vec n)$ the natural conjugate is $\tilde Q^{\natural}=2s_0\tilde\Pi_{\mathrm{id}}(-\vec n)$: the conjugate of $\tfrac12(e_t+i\vec n)$ is $\tfrac12(e_t-i\vec n)$, the pure-state projector of the complementary null direction. The two-sided annihilator is the complex line spanned by the complementary pure-state projector. The annihilators are complex planes, not informational subspaces; their Hermitian intersections are the one-dimensional spans of the pure state and its complement.</p>
+<p><strong>The invertibles.</strong> The complement of the cone and of $0$ is $N(\tilde Q)\ne0$. On the informational slice that is the set of non-null Hermitian elements: the interior of the cone $s_0^{2}&gt;\lvert\vec s\rvert^{2}$ (including the positive semidefinite definite states when $s_0&gt;0$) and the exterior $s_0^{2}&lt;\lvert\vec s\rvert^{2}$. The invertible elements are the parameters of the invertible congruences.</p>
+<h2 id="the-limits">The Limits</h2>
+<ul>
+<li>The carrier roster is an algebraic statement about invariant subspaces of three actions; it does not say that a quantum theory in the informational sector is a spin-half theory. The sector's field value space is $\mathbb{B}_\Psi$; a value in the closure need not be a vector of the carrier.</li>
+<li>The two-sided operator family is a cone in $\operatorname{End}(\mathbb{B})$, not an algebra of physical observables. The congruence $\mathrm{Sd}_{\tilde Q}$ is a map on elements; calling it a change of description assumes the physical identification, which is the content of the quantum reading, not of the operator algebra.</li>
+<li>The rank drop at the cone is computed for the congruence on the informational slice. For a general two-sided operator $L_Q R_{Q_2}$ with independent $Q,Q_2$ the singularity can occur when either parameter is a zero divisor; the diagonal case is the one computed here.</li>
+<li>The identification of the pure-state sphere with the cone is through the trace hyperplane; the cone itself is a cone of elements, not a probability surface. It becomes the pure-state sphere only after $2s_0=1$ and the Born weight are imposed.</li>
+<li>The annihilators are complex subspaces of the complex algebra; they are not informational subspaces, and their intersections with the slice have to be computed separately.</li>
+<li>The unit-norm congruence group is $\mathrm{SL}(2,\mathbb{C})$ on the general Hermitian slice; only its unitary subgroup preserves the trace and the state slice. The non-unitary part is not a quantum channel.</li>
+</ul>
+<h2 id="the-interpretations">The Interpretations</h2>
+<h3 id="i17o-the-informational-sector-carries-the-spin-half-carrier-and-its-closure-is-the-slice">I.17.o — The Informational Sector Carries the Spin-Half Carrier and Its Closure Is the Slice</h3>
+<p>The carrier roster of the algebra has three entries, of real dimensions $1$, $2$ and $3$ for spins $0$, $\tfrac12$ and $1$. The informational sector takes the spin-half carrier $\Sigma(\vec n)=\mathbb{C}\tilde\Pi_{\mathrm{id}}(\vec n)$, a null plane of real dimension two generated by a rank-one Hermitian idempotent, and its closure is the Hermitian slice $\mathbb{B}_\Psi$ of real dimension four. The closure adjoins the real scalar line; the carrier alone is the pair of null directions and the closure is the space of Hermitian elements.</p>
+<h3 id="i17p-the-one-sided-multiplications-leave-the-slice-the-congruence-stays">I.17.p — The One-Sided Multiplications Leave the Slice; the Congruence Stays</h3>
+<p>On a Hermitian $X$ the product $\tilde QX$ has an anti-Hermitian part unless $\tilde Q$ commutes with $X$; in particular $L_{ie_t}$ exchanges the two slices and no non-central one-sided multiplication preserves the slice. The two-sided map $\mathrm{Sd}_{\tilde Q}(X)=\tilde QX\tilde Q^{*}$ preserves the slice for every $\tilde Q$, and it is self-adjoint exactly when $\tilde Q$ is Hermitian. The algebraic reason is the involution: ${}^{*}$ turns $\tilde QX\tilde Q^{*}$ back into itself and turns $\tilde QX$ into $X\tilde Q^{*}$.</p>
+<h3 id="i17q-the-unitary-congruences-are-the-rotations-of-the-bloch-ball-the-math278-unit-ones-preserve-purity">I.17.q — The Unitary Congruences Are the Rotations of the Bloch Ball; the $N$-Unit Ones Preserve Purity</h3>
+<p>A congruence with $\tilde U^{*}\tilde U=e_t$ preserves $H$ and acts on the state slice as a rotation of the Bloch ball, with the double cover $\mathrm{SU}(2)\to\mathrm{SO}(3)$. A congruence with $N(\tilde Q)=\pm1$ preserves $N$ and moves states along the spheres of constant purity; it is $\mathrm{SL}(2,\mathbb{C})$ and is not a quantum channel, because it changes the trace. The two groups are the compact and the complex real forms of the same congruence family.</p>
+<h3 id="i17r-the-singular-parameters-of-the-congruence-are-the-zero-divisor-cone">I.17.r — The Singular Parameters of the Congruence Are the Zero-Divisor Cone</h3>
+<p>The congruence $\mathrm{Sd}_{\tilde Q}$ is invertible exactly when $N(\tilde Q)\ne0$. At a non-zero null parameter $\tilde Q=2s_0\tilde\Pi_{\mathrm{id}}(\vec n)$ the map factors through the rank-one projector, $\mathrm{Sd}_{\tilde Q}(X)=4s_0^{2}\tilde\Pi_{\mathrm{id}}X\tilde\Pi_{\mathrm{id}}$, has real rank $1$ and kernel of real dimension $3$. So the singular locus of the family is the zero-divisor cone together with the origin; in the operator reading the cone is the set of parameters where the frame change collapses the slice onto a single pure-state line.</p>
+<h3 id="i17s-the-pure-states-are-the-idempotent-stratum-of-the-cone-and-the-nilpotent-stratum-misses-the-slice">I.17.s — The Pure States Are the Idempotent Stratum of the Cone and the Nilpotent Stratum Misses the Slice</h3>
+<p>The zero-divisor cone splits by the scalar part into a square-zero stratum and an idempotent-type stratum. On the informational slice the square-zero stratum meets the slice only at the origin, because a Hermitian nilpotent is zero; the idempotent-type stratum meets it in the rank-one projectors $\tilde\Pi_{\mathrm{id}}(\vec n)$. So the informational share of the cone is exactly the cone over the pure-state sphere, with the two sheets the positive and negative multiples of the projectors.</p>
+<h3 id="i17t-the-null-cone-on-the-state-slice-is-the-pure-state-sphere">I.17.t — The Null Cone on the State Slice Is the Pure-State Sphere</h3>
+<p>On the state slice $2s_0=1$ the cone $N=0$ becomes $\lvert\vec s_{\mathrm B}\rvert=1$, the boundary of the Bloch ball. The interior $\lvert\vec s_{\mathrm B}\rvert&lt;1$ is $N&gt;0$ and consists of the mixed states; the exterior is $N&lt;0$ and is not a set of states. So the zero-divisor cone of the algebra cuts the state slice in the set of states of unit purity, and the positivity cone is the ball bounded by it.</p>
+<h3 id="i17u-every-null-hermitian-element-is-a-multiple-of-a-pure-state-projector">I.17.u — Every Null Hermitian Element Is a Multiple of a Pure-State Projector</h3>
+<p>A non-zero null element of the informational slice is $s_0=\pm\lvert\vec s\rvert$ with $\vec s=s_0\vec n$, so it reads $\tilde Q=2s_0\tilde\Pi_{\mathrm{id}}(\vec n)$ with $\tilde\Pi_{\mathrm{id}}$ a rank-one Hermitian idempotent. The two signs of $s_0$ distinguish the positive and negative multiples; the direction $\vec n$ distinguishes the pure state. Thus the null cone of the informational slice is exactly the cone over the pure-state sphere, and the zero element is its apex.</p>
+<h3 id="i17v-the-congruence-by-a-hermitian-parameter-is-self-adjoint-and-preserves-math304-when-its-norm-is-unit">I.17.v — The Congruence by a Hermitian Parameter Is Self-Adjoint and Preserves $N$ When Its Norm Is Unit</h3>
+<p>The congruence $\mathrm{Sd}_{\tilde Q}$ has plain adjoint $L_{\tilde Q^{*}}R_{\tilde Q}$; it is self-adjoint exactly when $\tilde Q=\tilde Q^{*}$, that is when $\tilde Q$ is in the informational slice. A Hermitian parameter with $N(\tilde Q)=\pm1$ lies on the hyperboloid $s_0^{2}-\lvert\vec s\rvert^{2}=\pm1$, preserves $N$ and moves states along the purity spheres; it is not a unitary rotor and it changes the trace. The unitary rotations are the parameters $\tilde U$ with $\tilde U^{*}\tilde U=e_t$, which are not Hermitian in general; the two roles — self-adjoint congruence and rotation of the ball — are carried by different subsets of the same family.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The spin-half carrier is the null plane $\Sigma(\vec n)=\mathbb{C}\tilde\Pi_{\mathrm{id}}(\vec n)$ of real dimension two, generated by a rank-one Hermitian idempotent $\tilde\Pi_{\mathrm{id}}(\vec n)=\tfrac12(e_t+i\vec n)$ with $N=0$.</li>
+<li>Its closure is the informational slice $\mathbb{B}_\Psi$ of real dimension four; the spin-one carrier is not in $\mathbb{B}_\Psi$, and the centre is $\mathbb{R}e_t$.</li>
+<li>The one-sided multiplications leave the slice; the congruence $\mathrm{Sd}_{\tilde Q}(X)=\tilde QX\tilde Q^{*}$ stays, and it is self-adjoint for Hermitian $\tilde Q$.</li>
+<li>The unitary congruence group $\mathrm{SU}(2)/\{\pm1\}\cong\mathrm{SO}(3)$ acts on the state slice as rotations of the Bloch ball and preserves $H$; the $N$-unit group $\mathrm{SL}(2,\mathbb{C})$ preserves $N$ and the purity spheres and is not a channel.</li>
+<li>The congruence is invertible exactly when $N(\tilde Q)\ne0$; at a non-zero null parameter its rank on the slice is $1$ and its kernel has real dimension $3$.</li>
+<li>The zero-divisor cone on the slice is $\{s_0^{2}=\lvert\vec s\rvert^{2}\}$; its non-zero part is the cone over the pure-state sphere, with the square-zero stratum meeting the slice only at $0$.</li>
+<li>The intersection with the state slice is the pure-state sphere $\lvert\vec s_{\mathrm B}\rvert=1$, the boundary of the positivity ball.</li>
+<li>Every non-zero null Hermitian element is $2s_0\tilde\Pi_{\mathrm{id}}(\vec n)$, a multiple of a pure-state projector.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_\Psi$</td>
+<td>the informational (Hermitian) slice</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id}}(\vec n)=\tfrac12(e_t+i\vec n)$</td>
+<td>the rank-one Hermitian idempotent of the axis $\vec n$</td>
+</tr>
+<tr>
+<td>$\Sigma(\vec n)=\mathbb{C}\tilde\Pi_{\mathrm{id}}(\vec n)$</td>
+<td>the spin-half carrier, the null plane</td>
+</tr>
+<tr>
+<td>$\tilde U$</td>
+<td>a $*$-unitary rotor, $\tilde U^{*}\tilde U=e_t$</td>
+</tr>
+<tr>
+<td>$\mathrm{Sd}_{\tilde Q}(X)=\tilde QX\tilde Q^{*}$</td>
+<td>the two-sided congruence</td>
+</tr>
+<tr>
+<td>$\mathcal N_\Psi=\{N=0\}$</td>
+<td>the zero-divisor cone in the informational slice</td>
+</tr>
+<tr>
+<td>$\mathcal Z=\{N=0\}$</td>
+<td>the zero-divisor cone of the full algebra</td>
+</tr>
+<tr>
+<td>$s_0,\vec s$</td>
+<td>scalar and vector coefficients of an informational element</td>
+</tr>
+<tr>
+<td>$\vec s_{\mathrm B}$</td>
+<td>the Bloch vector, $\vec s_{\mathrm B}=2\vec s$ on the state slice</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<p><a href="the-spin-half-spaces.html">The Spin-Half Spaces</a> gives the carrier in detail. <a href="the-operators-of-the-algebra.html">The Operators of the Algebra</a> states the operators on the full algebra. <a href="the-carriers-the-operators-and-the-zero-divisor-cone-in-the-material-sector.html">The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector</a> gives the parallel tables on the other slice. <a href="decoherence-as-idempotent-projection.html">Decoherence as Idempotent Projection</a> uses the idempotent stratum as the measurement map. <a href="the-null-cone-read-twice-the-speed-limit-and-the-third-law.html">The Null Cone Read Twice: The Speed Limit and the Third Law</a> reads the same cone on the material side.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

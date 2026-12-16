@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Element and the Conjugations in the Informational Sector (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The informational slice is with real and, of real dimension four. Hermitian conjugation is the identity on it, coefficient and quaternion…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-element-and-the-conjugations-in-the-informational-sector-simplified"><strong>The Element and the Conjugations in the Informational Sector (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-element-and-the-conjugations-in-the-informational-sector.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The informational slice is $\mathbb{B}_\Psi=\{s_0e_t+i\vec s\}$ with real $s_0$ and $\vec s$, of real dimension four. Hermitian conjugation is the identity on it, coefficient and quaternion conjugation coincide and flip $\vec s$, and the Klein group acts through a two-element quotient. The two ledgers are the additive real scalar $2s_0$ and the multiplicative norm $N=s_0^{2}-\lvert\vec s\rvert^{2}$; the state slice is $2s_0=1$.</p>
+<p><strong>Symbols:</strong> $\mathbb{B}_\Psi$ the Hermitian slice; $\tilde Q_\Psi=s_0e_t+i\vec s$; $N=s_0^{2}-\lvert\vec s\rvert^{2}$; $\tilde\rho_\Psi=\tfrac12(e_t+i\vec s)$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-element">1. The element</h3>
+<p>$\tilde Q_\Psi=s_0e_t+i\vec s$ has a real scalar and an imaginary vector. That is what Hermiticity means in this algebra, and it is the exact complement of the material slice.</p>
+<h3 id="2-the-conjugations">2. The conjugations</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>conjugation</th>
+<th>action on $s_0e_t+i\vec s$</th>
+<th>fixed set</th>
+<th style="text-align: right;">dim</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>identity</td>
+<td>$s_0e_t+i\vec s$</td>
+<td>the slice</td>
+<td style="text-align: right;">$4$</td>
+</tr>
+<tr>
+<td>$\bar{\cdot}$</td>
+<td>$s_0e_t-i\vec s$</td>
+<td>$\mathbb{R}e_t$</td>
+<td style="text-align: right;">$1$</td>
+</tr>
+<tr>
+<td>${}^{\natural}$</td>
+<td>$s_0e_t-i\vec s$</td>
+<td>$\mathbb{R}e_t$</td>
+<td style="text-align: right;">$1$</td>
+</tr>
+<tr>
+<td>${}^{*}$</td>
+<td>$s_0e_t+i\vec s$</td>
+<td>the slice</td>
+<td style="text-align: right;">$4$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Since ${}^{*}=1$ on the slice, $\bar{\cdot}$ and ${}^{\natural}$ coincide and the group acts through $\{1,\bar{\cdot}\}$. The fixed set of the two is the real centre; the complement $i\mathfrak{k}$ is the traceless part.</p>
+<h3 id="3-the-two-ledgers">3. The two ledgers</h3>
+<p>$2\,\mathrm{Sc}=2s_0$ is additive and is the normalisation; $N=s_0^{2}-\lvert\vec s\rvert^{2}$ is multiplicative and is the purity. The four forms: $P=s_0^{2}+\lvert\vec s\rvert^{2}=H$ and $\mathrm{Kr}=-N$.</p>
+<h3 id="4-the-state-slice">4. The state slice</h3>
+<p>$2s_0=1$ gives $\tilde\rho_\Psi=\tfrac12(e_t+i\vec s)$ with $\lvert\vec s\rvert\le1$, $N=\tfrac14(1-\lvert\vec s\rvert^{2})$, pure states on the sphere $\lvert\vec s\rvert=1$, maximally mixed at $\vec s=0$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The source table, the derivation of the collapsed conjugation group, the restriction table of the four forms and the limits of the matrix-model identification are in the <a href="../articles_physics/the-element-and-the-conjugations-in-the-informational-sector.html">full article</a>.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

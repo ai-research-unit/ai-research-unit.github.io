@@ -73,10 +73,10 @@
       <div class="article-body">
         <h1 id="the-three-strata-of-the-split-biquaternion-algebra"><strong>The Three Strata of the Split-Biquaternion Algebra</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>Two predicates cut the split-biquaternion algebra $\mathbb{B}_{\mathrm{spl}}\cong\mathbb{H}\oplus\mathbb{H}$ into four strata: the reduced norm $\Delta=|Q_+|^2|Q_-|^2$ is zero or non-zero, and the reduced characteristic polynomial $p_{\tilde Q}=p_+p_-$ has a repeated root or not. The four strata are the <strong>sectors</strong> $\Sigma_{ij}$, with $i=1$ for $\Delta\neq0$ and $j=1$ for spectral regularity. Three of them are non-empty; the fourth, $\Sigma_{01}$, is empty. This article defines the sectors, proves that three are non-empty and one is empty, and describes each one with its dimension and closure. The spectral criterion is <em><a href="spectral-regularity-and-degeneracy-in-the-split-biquaternion-algebra.html">Spectral Regularity and Degeneracy in the Split-Biquaternion Algebra</a></em>; the comparison is <em><a href="the-reduced-norm-and-spectral-degeneracy-in-the-split-biquaternion-algebra.html">The Reduced Norm and Spectral Degeneracy in the Split-Biquaternion Algebra</a></em>.</p>
+<p>Two predicates cut the split-biquaternion algebra $\mathbb{B}_{\mathrm{spl}}\cong\mathbb{H}\oplus\mathbb{H}$ into four strata: the reduced norm $\Delta=|Q_+|^2|Q_-|^2$ is zero or non-zero, and the reduced characteristic polynomial $p_{\tilde Q}=p_+p_-$ has a repeated root or not. The four strata are the <strong>strata</strong> $\Sigma_{ij}$, with $i=1$ for $\Delta\neq0$ and $j=1$ for spectral regularity. Three of them are non-empty; the fourth, $\Sigma_{01}$, is empty. This article defines the strata, proves that three are non-empty and one is empty, and describes each one with its dimension and closure. The spectral criterion is <em><a href="spectral-regularity-and-degeneracy-in-the-split-biquaternion-algebra.html">Spectral Regularity and Degeneracy in the Split-Biquaternion Algebra</a></em>; the comparison is <em><a href="the-reduced-norm-and-spectral-degeneracy-in-the-split-biquaternion-algebra.html">The Reduced Norm and Spectral Degeneracy in the Split-Biquaternion Algebra</a></em>.</p>
 <p><strong>Conventions.</strong> The split complex unit is $j$, with $j^2=1$, and $\tilde\Pi_{\mathrm{id},1,2}=\tfrac12(1\pm j)$. An element is $\tilde Q=Q_+\tilde\Pi_{\mathrm{id},1}+Q_{-}\tilde\Pi_{\mathrm{id},2}$ with $Q_\pm=t_\pm+\vec q_\pm$, $t_\pm\in\mathbb{R}$, $\vec q_\pm=\sum_k q_{\pm k}\vec e_k$, $|\vec q_\pm|^2=\sum_k q_{\pm k}^2$, and $|Q_\pm|^2=t_\pm^2+|\vec q_\pm|^2$. The reduced norm is $\Delta=|Q_+|^2|Q_-|^2$. The spectrum is $\{t_+\pm i|\vec q_+|\}\cup\{t_-\pm i|\vec q_-|\}$, and a repeated root occurs exactly when $\vec q_+=0$, or $\vec q_-=0$, or $t_+=t_-$ and $|\vec q_+|=|\vec q_-|$. The algebra is <em><a href="split-biquaternion-algebra.html">Split-Biquaternion Algebra</a></em>; the norm and zero divisors are <em><a href="split-biquaternion-norm-and-invertibility.html">Split-Biquaternion Norm and Invertibility</a></em> and <em><a href="split-biquaternion-zero-divisors.html">Split-Biquaternion Zero Divisors</a></em>.</p>
-<h2 id="the-sectors">The Sectors</h2>
-<p><strong>Definition (sectors).</strong> For $i,j\in\{0,1\}$, the <strong>sector</strong> $\Sigma_{ij}$ is the set of elements with $\Delta\neq0$ if $i=1$ and $\Delta=0$ if $i=0$, and with no repeated root of $p_{\tilde Q}$ if $j=1$ and with a repeated root if $j=0$. Explicitly,</p>
+<h2 id="the-strata">The Strata</h2>
+<p><strong>Definition (strata).</strong> For $i,j\in\{0,1\}$, the <strong>stratum</strong> $\Sigma_{ij}$ is the set of elements with $\Delta\neq0$ if $i=1$ and $\Delta=0$ if $i=0$, and with no repeated root of $p_{\tilde Q}$ if $j=1$ and with a repeated root if $j=0$. Explicitly,</p>
 <p>$$
 \Sigma_{11}=\{\Delta\neq0,\ \text{spectrally regular}\},\qquad
 \Sigma_{10}=\{\Delta\neq0,\ \text{spectrally degenerate}\},
@@ -86,7 +86,7 @@ $$</p>
 \Sigma_{00}=\{\Delta=0,\ \text{spectrally degenerate}\}.
 $$</p>
 <p>The index $i$ refers to the reduced norm, not to a half's quaternion norm. The index $j$ refers to the reduced polynomial $p_{\tilde Q}$; the full operator polynomial is $p_{\tilde Q}^2$, so the two have the same root set.</p>
-<p><strong>Proposition (explicit conditions).</strong> The sectors are also given by</p>
+<p><strong>Proposition (explicit conditions).</strong> The strata are also given by</p>
 <p>$$
 \Sigma_{11}=\{\Delta\neq0,\ \vec q_+\neq0,\ \vec q_-\neq0,\ (t_+,|\vec q_+|)\neq(t_-,|\vec q_-|)\},
 $$</p>
@@ -103,7 +103,7 @@ $$</p>
 \mathbb{B}_{\mathrm{spl}}=\Sigma_{11}\sqcup\Sigma_{10}\sqcup\Sigma_{01}\sqcup\Sigma_{00}.
 $$</p>
 <p><em>Proof.</em> Each element has exactly one truth value for $\Delta\neq0$ and exactly one for "spectrally regular", hence lies in exactly one of the four combinations.</p>
-<h2 id="three-non-empty-sectors-and-one-empty-sector">Three Non-Empty Sectors and One Empty Sector</h2>
+<h2 id="three-non-empty-strata-and-one-empty-stratum">Three Non-Empty Strata and One Empty Stratum</h2>
 <p><strong>Theorem (the count).</strong> $\Sigma_{11}$, $\Sigma_{10}$ and $\Sigma_{00}$ are non-empty, and $\Sigma_{01}$ is empty.</p>
 <p><em>Proof.</em> Three witnesses and one theorem.</p>
 <ul>
@@ -112,14 +112,14 @@ $$</p>
 <li><strong>$\Sigma_{00}$.</strong> Take $Q_+=0$ and $Q_-=1$. Then $\Delta=0$; the element is a zero divisor, hence spectrally degenerate.</li>
 </ul>
 <p>For $\Sigma_{01}$, suppose $\Delta=0$. By the zero criterion, $Q_+=0$ or $Q_-=0$. A zero half is the zero scalar, so $\vec q_+=0$ or $\vec q_-=0$; by the repeated-root criterion, $p_{\tilde Q}$ has a repeated root. Hence no element of $\{\Delta=0\}$ is spectrally regular, and $\Sigma_{01}=\varnothing$.</p>
-<p><strong>Corollary (three strata).</strong> The algebra is the disjoint union of the three non-empty sectors</p>
+<p><strong>Corollary (three strata).</strong> The algebra is the disjoint union of the three non-empty strata</p>
 <p>$$
 \mathbb{B}_{\mathrm{spl}}=\Sigma_{11}\sqcup\Sigma_{10}\sqcup\Sigma_{00}.
 $$</p>
-<p>The fourth sector is empty, so the partition has three members.</p>
+<p>The fourth stratum is empty, so the partition has three members.</p>
 <h2 id="the-stratum-math79-reduced-norm-regular-spectrally-regular">The stratum $\Sigma_{11}$: Reduced-Norm-Regular, Spectrally Regular</h2>
 <p><strong>Description.</strong> $\Sigma_{11}$ consists of the invertibles whose two halves are both non-scalar and whose half-spectra are disjoint. It is the complement of the set where one half is scalar or the two spectra meet.</p>
-<p><strong>Theorem (dimension and topology).</strong> $\Sigma_{11}$ is open and dense in $\mathbb{B}_{\mathrm{spl}}\cong\mathbb{R}^8$, has real dimension $8$, and its complement $S$ is closed of real dimension $6$. Hence $\Sigma_{11}$ has full measure and is the generic sector.</p>
+<p><strong>Theorem (dimension and topology).</strong> $\Sigma_{11}$ is open and dense in $\mathbb{B}_{\mathrm{spl}}\cong\mathbb{R}^8$, has real dimension $8$, and its complement $S$ is closed of real dimension $6$. Hence $\Sigma_{11}$ has full measure and is the generic stratum.</p>
 <p><em>Proof.</em> Let</p>
 <p>$$
 S=\{\vec q_+=0\}\cup\{\vec q_-=0\}\cup\{t_+=t_-,\ |\vec q_+|=|\vec q_-|\}.
@@ -146,7 +146,7 @@ $$</p>
 \overline{\Sigma_{10}}=\Sigma_{10}\cup\Sigma_{00}=S.
 $$</p>
 <p>It is neither open nor closed.</p>
-<p><em>Proof.</em> Each of $\Sigma_{10}^{+}$ and $\Sigma_{10}^{-}$ has dimension $1+4=5$; $\Sigma_{10}^{\mathrm{m}}$ has dimension $1+3+2=6$. The union has dimension $6$. It has empty interior because it is contained in $S$, which has dimension $6$ in $\mathbb{R}^8$. The closure of $\Sigma_{10}$ is $S$: every point of $\Sigma_{00}$ is a limit of points of $\Sigma_{10}$ obtained by perturbing its zero halves to small non-zero scalars, and every other point of $S$ lies in $\Sigma_{10}$. Since $S$ is closed and strictly larger than $\Sigma_{10}$, the sector is not closed; since it has empty interior, it is not open.</p>
+<p><em>Proof.</em> Each of $\Sigma_{10}^{+}$ and $\Sigma_{10}^{-}$ has dimension $1+4=5$; $\Sigma_{10}^{\mathrm{m}}$ has dimension $1+3+2=6$. The union has dimension $6$. It has empty interior because it is contained in $S$, which has dimension $6$ in $\mathbb{R}^8$. The closure of $\Sigma_{10}$ is $S$: every point of $\Sigma_{00}$ is a limit of points of $\Sigma_{10}$ obtained by perturbing its zero halves to small non-zero scalars, and every other point of $S$ lies in $\Sigma_{10}$. Since $S$ is closed and strictly larger than $\Sigma_{10}$, the stratum is not closed; since it has empty interior, it is not open.</p>
 <p><strong>Theorem (no defect).</strong> Every element of $\Sigma_{10}$ is semisimple. The repeated root is a coalescence of eigenvalues, not a Jordan block.</p>
 <p><em>Proof.</em> This is the semisimplicity theorem of <em><a href="spectral-regularity-and-degeneracy-in-the-split-biquaternion-algebra.html">Spectral Regularity and Degeneracy in the Split-Biquaternion Algebra</a></em>: each half lies in the division algebra $\mathbb{H}$, hence is semisimple, and a direct sum of semisimple elements is semisimple. On the scalar pieces the minimal polynomial of the scalar half is linear; on the meeting piece the shared root occurs in two different summands and is recorded once.</p>
 <h2 id="the-stratum-math146-reduced-norm-degenerate">The stratum $\Sigma_{00}$: Reduced-Norm-Degenerate</h2>
@@ -162,14 +162,14 @@ $$</p>
 <p><strong>Remark (the defining equation).</strong> The set $\Sigma_{00}$ is not the zero set of the split-biquaternion norm: that norm is anisotropic and vanishes only at $0$. It is the zero set of the reduced norm $\Delta$, a real quartic that factors as $|Q_+|^2|Q_-|^2$.</p>
 <h2 id="the-absence-of-a-defective-stratum">The Absence of a Defective Stratum</h2>
 <p><strong>Definition (defective).</strong> An element is <strong>defective</strong> when it is not semisimple, equivalently when its minimal polynomial has a repeated factor.</p>
-<p><strong>Theorem (no defective stratum).</strong> Every element of $\mathbb{B}_{\mathrm{spl}}$ is semisimple. Hence no sector contains a defective stratum.</p>
+<p><strong>Theorem (no defective stratum).</strong> Every element of $\mathbb{B}_{\mathrm{spl}}$ is semisimple. Hence no stratum contains a defective stratum.</p>
 <p><em>Proof.</em> Each half lies in the division algebra $\mathbb{H}$ and is semisimple. The minimal polynomial of the pair is the least common multiple of the two half-minimal-polynomials, and a least common multiple of squarefree polynomials is squarefree.</p>
 <p>The decomposition of $\Sigma_{10}$ into the scalar pieces and the meeting locus is therefore by the <strong>cause</strong> of the repeated root, not by defect. The biquaternion degenerate stratum has nilpotent and Jordan strata; here neither occurs, only the scalar stratum. A nilpotent in a product would have nilpotent components, and a division algebra has none.</p>
-<h2 id="the-sectors-at-a-glance">The Sectors at a Glance</h2>
+<h2 id="the-strata-at-a-glance">The Strata at a Glance</h2>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>Sector</th>
+<th>Stratum</th>
 <th>Condition</th>
 <th>Description</th>
 <th>Dimension</th>
@@ -202,10 +202,10 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The emptiness of $\Sigma_{01}$ is the first sign that the potency names do not transfer. The four names — apotent for $\Sigma_{11}$, scaled idempotent for $\Sigma_{01}$, scaled unipotent for $\Sigma_{10}$, nilpotent for $\Sigma_{00}$ — are the names of the sectors of $\mathbb{B}$, and this algebra is $\mathbb{H}\oplus\mathbb{H}$, where a nilpotent is $0$ alone and a unipotent is $e$ alone. Its idempotents are the four pairs $(0,0)$, $(1,0)$, $(0,1)$ and $(1,1)$, so an element has a potency exactly when it is $0$ or a non-zero complex multiple of one of the last three: the two coordinate lines and the complex line through $e$. Every other element is apotent.</p>
-<p>So no sector of this algebra takes a potency name. $\Sigma_{11}$ is apotent entire: its two halves are non-scalar, so no multiple of it is $0$, $e$ or an idempotent. $\Sigma_{10}$ holds the complex line $\mathbb{C}^{\times}e$, every element of it a scaled unipotent, and apotent elements beside it: $(t,\vec e_z)$ has a scalar half and is apotent for every $t\neq0$, though it lies in $\Sigma_{10}$. $\Sigma_{00}$ holds the two complex lines through $(1,0)$ and $(0,1)$, every element of them a scaled idempotent, and apotent elements beside them: $(0,\vec e_z)$ is apotent, though it lies in $\Sigma_{00}$, and $0$ is the trivial nilpotent. The sector partition and the potency partition therefore cut the algebra differently, and no name is written on a sector. The two are compared, and the case recorded, in <em>Potency, the N Norm and Spectral Regularity and Degeneracy</em>. This entry states the sector side only.</p>
+<p>The emptiness of $\Sigma_{01}$ is the first sign that the potency names do not transfer. The four names — apotent for $\Sigma_{11}$, scaled idempotent for $\Sigma_{01}$, scaled unipotent for $\Sigma_{10}$, nilpotent for $\Sigma_{00}$ — are the names of the strata of $\mathbb{B}$, and this algebra is $\mathbb{H}\oplus\mathbb{H}$, where a nilpotent is $0$ alone and a unipotent is $e$ alone. Its idempotents are the four pairs $(0,0)$, $(1,0)$, $(0,1)$ and $(1,1)$, so an element has a potency exactly when it is $0$ or a non-zero complex multiple of one of the last three: the two coordinate lines and the complex line through $e$. Every other element is apotent.</p>
+<p>So no stratum of this algebra takes a potency name. $\Sigma_{11}$ is apotent entire: its two halves are non-scalar, so no multiple of it is $0$, $e$ or an idempotent. $\Sigma_{10}$ holds the complex line $\mathbb{C}^{\times}e$, every element of it a scaled unipotent, and apotent elements beside it: $(t,\vec e_z)$ has a scalar half and is apotent for every $t\neq0$, though it lies in $\Sigma_{10}$. $\Sigma_{00}$ holds the two complex lines through $(1,0)$ and $(0,1)$, every element of them a scaled idempotent, and apotent elements beside them: $(0,\vec e_z)$ is apotent, though it lies in $\Sigma_{00}$, and $0$ is the trivial nilpotent. The stratum partition and the potency partition therefore cut the algebra differently, and no name is written on a stratum. The two are compared, and the case recorded, in <em>Potency, the N Norm and Spectral Regularity and Degeneracy</em>. This entry states the stratum side only.</p>
 <h2 id="summary">Summary</h2>
-<p>Two predicates cut the algebra into four strata. Spectral regularity and reduced-norm regularity are not independent: $\Sigma_{01}$ is empty, because a vanishing reduced norm forces one half to be zero, and a zero half is a repeated root at zero. The three non-empty sectors are $\Sigma_{11}$, the invertibles with two non-scalar halves and disjoint spectra; $\Sigma_{10}$, the invertibles with a scalar half or meeting spectra; and $\Sigma_{00}$, the zero divisors and the origin.</p>
+<p>Two predicates cut the algebra into four strata. Spectral regularity and reduced-norm regularity are not independent: $\Sigma_{01}$ is empty, because a vanishing reduced norm forces one half to be zero, and a zero half is a repeated root at zero. The three non-empty strata are $\Sigma_{11}$, the invertibles with two non-scalar halves and disjoint spectra; $\Sigma_{10}$, the invertibles with a scalar half or meeting spectra; and $\Sigma_{00}$, the zero divisors and the origin.</p>
 <p>The dimensions are $8$, $6$ and $4$. $\Sigma_{11}$ is open and dense; $\Sigma_{10}$ has empty interior and closure $S$; $\Sigma_{00}$ is closed, the union of two $4$-planes. Every element is semisimple, so there is no defective stratum: the repeated roots are repetitions of eigenvalues, not Jordan blocks. The biquaternion algebra has a Jordan part and nilpotents; the product of two division algebras removes both.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -234,7 +234,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\Sigma_{ij}$</td>
-<td>Sector with reduced-norm index $i$ and spectral index $j$</td>
+<td>Stratum with reduced-norm index $i$ and spectral index $j$</td>
 </tr>
 <tr>
 <td>$\Sigma_{11}$</td>
@@ -268,7 +268,7 @@ $$</p>
 <li><a href="split-biquaternion-norm-and-invertibility.html">Split-Biquaternion Norm and Invertibility</a>, for the reduced norm and the unit criterion.</li>
 <li><a href="split-biquaternion-zero-divisors.html">Split-Biquaternion Zero Divisors</a>, for the two ideals $Z_+$ and $Z_-$.</li>
 <li><a href="spectral-regularity-and-degeneracy-in-the-split-biquaternion-algebra.html">Spectral Regularity and Degeneracy in the Split-Biquaternion Algebra</a>, for the union spectrum and the repeated-root criterion.</li>
-<li><a href="the-reduced-norm-and-spectral-degeneracy-in-the-split-biquaternion-algebra.html">The Reduced Norm and Spectral Degeneracy in the Split-Biquaternion Algebra</a>, for the empty mixed sector and the chain of invariants.</li>
+<li><a href="the-reduced-norm-and-spectral-degeneracy-in-the-split-biquaternion-algebra.html">The Reduced Norm and Spectral Degeneracy in the Split-Biquaternion Algebra</a>, for the empty mixed stratum and the chain of invariants.</li>
 <li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum</a>, for the defective Jordan part and the nilpotents.</li>
 </ul>
       </div>

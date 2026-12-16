@@ -74,10 +74,10 @@
         <h1 id="introduction-to-the-operators-on-the-four-strata-in-math0"><strong>Introduction to the Operators on the Four Strata in $M_2(\mathbb{C})$</strong></h1>
 <h2 id="introduction">Introduction</h2>
 <p><strong>The names.</strong> In the potency vocabulary of <em>The N-Regular, spectrally regular stratum: Apotent Elements</em>, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$.</p>
-<p><strong>The question.</strong> Three operators carry the polar word on the algebra: the left multiplication $L_A$, the right multiplication $R_A$, and the two-sided operator $\mathrm{Sd}_A=L_AR_{A^{\dagger}}$. This article states what the three have in common — their arrays, their multiplicativity, the doubling rule and the table of the four strata — and proves nothing about a single sector.</p>
-<p><strong>Why it is the same statement.</strong> This is the in-depth matrix reading of <a href="introduction-to-the-operators-on-the-four-strata.html">Introduction to the Operators on the four strata</a>. The source works frame-free on $\mathbb{B}$; the display $A=\mathsf M_2(\tilde Q)$ turns every operator into an explicit $4\times4$ array and every sector condition into a condition on $\operatorname{tr}A$ and $\det A$. The statements are the same statements, and only the writing is new.</p>
-<p><strong>What the article proves.</strong> In this order. The three operators as arrays: $L_A=\mathrm I_2\otimes A$ and $R_A=A^{\mathsf T}\otimes\mathrm I_2$ in the matrix-unit frame, and the coefficient-frame arrays $\sum_\mu Q_\mu M_\mu$ built from three signed-permutation multiplication tables. The three multiplicativity laws with their orders. The two projectors of the trace. The doubling rule: the two-sided operator squares every modulus and kills the central phase. The two sector indices $\det A$ and $B^2=\det A-\tfrac14(\operatorname{tr}A)^2$. The four-stratum tables for $L_A$ and for $\mathrm{Sd}_A$.</p>
-<p><strong>What the article does not do.</strong> It does not develop any sector; that is <a href="one-sided-operators-on-the-n-regular-stratum-in-m2c.html">One-Sided Operators on the N-regular stratum in $M_2(\mathbb{C})$</a> and its three companions. It does not treat the two-sided operator as a family, which is <a href="the-hermitian-pair-of-operators-acting-on-two-sides-in-m2c.html">The Hermitian Pair of Operators Acting on Two Sides in $M_2(\mathbb{C})$</a>.</p>
+<p><strong>The question.</strong> Three operators carry the polar word on the algebra: the left multiplication $L_A$, the right multiplication $R_A$, and the two-sided operator $\mathrm{Sd}_A=L_AR_{A^{\dagger}}$. This article states what the three have in common — their arrays, their multiplicativity, the doubling rule and the table of the four strata — and proves nothing about a single stratum.</p>
+<p><strong>Why it is the same statement.</strong> This is the in-depth matrix reading of <a href="introduction-to-the-operators-on-the-four-strata.html">Introduction to the Operators on the four strata</a>. The source works frame-free on $\mathbb{B}$; the display $A=\mathsf M_2(\tilde Q)$ turns every operator into an explicit $4\times4$ array and every stratum condition into a condition on $\operatorname{tr}A$ and $\det A$. The statements are the same statements, and only the writing is new.</p>
+<p><strong>What the article proves.</strong> In this order. The three operators as arrays: $L_A=\mathrm I_2\otimes A$ and $R_A=A^{\mathsf T}\otimes\mathrm I_2$ in the matrix-unit frame, and the coefficient-frame arrays $\sum_\mu Q_\mu M_\mu$ built from three signed-permutation multiplication tables. The three multiplicativity laws with their orders. The two projectors of the trace. The doubling rule: the two-sided operator squares every modulus and kills the central phase. The two stratum indices $\det A$ and $B^2=\det A-\tfrac14(\operatorname{tr}A)^2$. The four-stratum tables for $L_A$ and for $\mathrm{Sd}_A$.</p>
+<p><strong>What the article does not do.</strong> It does not develop any stratum; that is <a href="one-sided-operators-on-the-n-regular-stratum-in-m2c.html">One-Sided Operators on the N-regular stratum in $M_2(\mathbb{C})$</a> and its three companions. It does not treat the two-sided operator as a family, which is <a href="the-hermitian-pair-of-operators-acting-on-two-sides-in-m2c.html">The Hermitian Pair of Operators Acting on Two Sides in $M_2(\mathbb{C})$</a>.</p>
 <p><strong>Conventions.</strong> The display is $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$, so that
 $$
 A=\begin{pmatrix}Q_t-iQ_z &amp; -iQ_x-Q_y\\ -iQ_x+Q_y &amp; Q_t+iQ_z\end{pmatrix},\qquad
@@ -182,7 +182,7 @@ $$
 $$
 Two-sided operator, scalar, times a partial isometry of rank one.</p>
 <h2 id="the-four-strata">The four strata</h2>
-<p><strong>The two indices.</strong> The sectors are indexed by
+<p><strong>The two indices.</strong> The strata are indexed by
 $$
 N=\det A,\qquad B^2=\det A-\tfrac14(\operatorname{tr}A)^2,
 $$
@@ -204,7 +204,7 @@ The four products were computed on random elements of $\Sigma_{11}$ and agree wi
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>sector</th>
+<th>stratum</th>
 <th>rank $L_A$</th>
 <th>spectrum</th>
 <th>Jordan type</th>
@@ -254,7 +254,7 @@ The four products were computed on random elements of $\Sigma_{11}$ and agree wi
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>sector</th>
+<th>stratum</th>
 <th>rank</th>
 <th>spectrum</th>
 <th>Jordan type</th>
@@ -303,7 +303,7 @@ The four products were computed on random elements of $\Sigma_{11}$ and agree wi
 <p><strong>The Jordan check.</strong> For $A=\begin{pmatrix}1&amp;2\\0&amp;1\end{pmatrix}$ the ranks of $(\mathrm{Sd}_A-\mathrm I_4)^k$ are $4,2,1,0$, that is nullities $0,2,3,4$, which is $J_3(1)\oplus J_1(1)$. For $A=\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}$ the ranks of $\mathrm{Sd}_A^k$ are $4,1,0$, which is $J_2(0)\oplus0\oplus0$. For $A=\operatorname{diag}(1,0)$ they are $4,1,1$, a rank-one projection.</p>
 <h2 id="where-math252-differs">Where $n=2$ Differs</h2>
 <p><strong>The size of the operator.</strong> At $n=2$ the arrays are $4\times4$ and the operator algebra is $M_4(\mathbb{C})$, of complex dimension sixteen; there is no larger space, since $\dim_{\mathbb{C}}\mathbb{B}=4$.</p>
-<p><strong>The sector count.</strong> At $n=2$ the two indices $\det A$ and $B^2$ are single complex numbers, so the discriminant $\Delta=-4B^2$ is a single number and there are exactly four strata. At order $n$ the second index is a form on a space of dimension $n^2-1$ and the sector count is not four.</p>
+<p><strong>The stratum count.</strong> At $n=2$ the two indices $\det A$ and $B^2$ are single complex numbers, so the discriminant $\Delta=-4B^2$ is a single number and there are exactly four strata. At order $n$ the second index is a form on a space of dimension $n^2-1$ and the stratum count is not four.</p>
 <p><strong>The eigenvalue count.</strong> A $2\times2$ matrix has two eigenvalues, so $L_A$ has at most two distinct eigenvalues each of multiplicity two, and $\mathrm{Sd}_A$ at most four distinct ones.</p>
 <p><strong>What does not differ.</strong> The multiplicativity laws, the killing of the central phase and the doubling of the modulus are identities at every order.</p>
 <h2 id="summary">Summary</h2>
@@ -363,9 +363,9 @@ The four products were computed on random elements of $\Sigma_{11}$ and agree wi
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="introduction-to-the-operators-on-the-four-strata.html">Introduction to the Operators on the four strata</a>, for the source's frame-free statement of the three operators and the sector index.</li>
+<li><a href="introduction-to-the-operators-on-the-four-strata.html">Introduction to the Operators on the four strata</a>, for the source's frame-free statement of the three operators and the stratum index.</li>
 <li><a href="one-sided-operators-on-the-n-regular-stratum-in-m2c.html">One-Sided Operators on the N-regular stratum in $M_2(\mathbb{C})$</a>, for the stratum $\Sigma_{11}$ and the wall in full.</li>
-<li><a href="two-sided-operators-on-the-n-degenerate-stratum-in-m2c.html">Two-Sided Operators on the N-degenerate stratum in $M_2(\mathbb{C})$</a>, for the two null sectors and the single Jordan chain.</li>
+<li><a href="two-sided-operators-on-the-n-degenerate-stratum-in-m2c.html">Two-Sided Operators on the N-degenerate stratum in $M_2(\mathbb{C})$</a>, for the two null strata and the single Jordan chain.</li>
 <li><a href="operators-acting-on-one-side-in-m2c.html">Operators Acting on One Side in $M_2(\mathbb{C})$</a>, for $L_A$ and $R_A$ with their commutant and their rank trichotomy.</li>
 <li><a href="the-hermitian-pair-of-operators-acting-on-two-sides-in-m2c.html">The Hermitian Pair of Operators Acting on Two Sides in $M_2(\mathbb{C})$</a>, for the two-sided operator as a family and its parameter modulo the central phase.</li>
 </ul>

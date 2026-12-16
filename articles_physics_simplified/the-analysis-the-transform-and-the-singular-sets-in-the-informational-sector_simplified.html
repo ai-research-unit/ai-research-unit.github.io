@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Analysis, the Transform and the Singular Sets in the Informational Sector (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. On the Hermitian slice the derivative is the element whose square is the d&#x27;Alembertian, the transform decomposes by, the quadratic map is singular…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-analysis-the-transform-and-the-singular-sets-in-the-informational-sector-simplified"><strong>The Analysis, the Transform and the Singular Sets in the Informational Sector (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-analysis-the-transform-and-the-singular-sets-in-the-informational-sector.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> On the Hermitian slice the derivative is the element $\tilde\nabla_\Psi$ whose square is the d'Alembertian, the transform decomposes by $\mathbb{R}e_t\oplus i\mathfrak{k}$, the quadratic map is singular on the zero-divisor cone, and that cone is also the characteristic cone of the derivative. On the state slice the singular set is the pure-state sphere.</p>
+<p><strong>Symbols:</strong> $\tilde\nabla_\Psi$ the two-sided derivative; $\Box_\Psi=\tilde\nabla_\Psi(\tilde\nabla_\Psi)^{\natural}$; $\mathfrak{k}=\mathbb{R}^{3}$; $\mathcal Z=\{N=0\}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-derivative">1. The derivative</h3>
+<p>$\tilde\nabla_\Psi=\sum_{\imath}e_{\imath}\partial/\partial S_\imath$ is an element, and</p>
+<p>$$
+\Box_\Psi=\tilde\nabla_\Psi(\tilde\nabla_\Psi)^{\natural}
+=e_t\frac{\partial^{2}}{\partial S_t^{2}}+\Delta
+$$</p>
+<p>differs from the material operator by one sign, the sign that makes the slice Hermitian.</p>
+<h3 id="2-the-transform">2. The transform</h3>
+<p>The transform decomposes by the carrier splitting $\mathbb{R}e_t\oplus i\mathfrak{k}$: one scalar channel and three vector channels, the splitting the rotations preserve.</p>
+<h3 id="3-the-singular-set">3. The singular set</h3>
+<p>The quadratic map $\tilde Q\mapsto\tilde Q^{2}$ is singular exactly on the zero-divisor cone and the origin. On the slice the cone is $s_0^{2}=\lvert\vec s\rvert^{2}$; on the state slice $2s_0=1$ it is the sphere $\lvert\vec s\rvert=1$ of pure states.</p>
+<h3 id="4-the-symplectic-reading">4. The symplectic reading</h3>
+<p>The Hermitian pairing has real part the Euclidean metric and imaginary part the symplectic form; the holomorphic norm has isotropic cone the same cone, the characteristic cone of the derivative.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The source table, the proof of the element derivative, the Julia-set structure and the classical reading of the symplectic form are in the <a href="../articles_physics/the-analysis-the-transform-and-the-singular-sets-in-the-informational-sector.html">full article</a>.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

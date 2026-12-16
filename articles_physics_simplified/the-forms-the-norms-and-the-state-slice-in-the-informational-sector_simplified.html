@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Forms, the Norms and the State Slice in the Informational Sector (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. On the informational slice the four forms are,,. On the state slice, is the linear entropy and is the purity.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-forms-the-norms-and-the-state-slice-in-the-informational-sector-simplified"><strong>The Forms, the Norms and the State Slice in the Informational Sector (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-forms-the-norms-and-the-state-slice-in-the-informational-sector.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> On the informational slice $\tilde Q_\Psi=s_0e_t+i\vec s$ the four forms are $P=s_0^{2}+\lvert\vec s\rvert^{2}=H$, $N=s_0^{2}-\lvert\vec s\rvert^{2}$, $\mathrm{Kr}=-s_0^{2}+\lvert\vec s\rvert^{2}=-N$. On the state slice $2s_0=1$, $4N=1-\lvert\vec s\rvert^{2}$ is the linear entropy and $2H=\mathrm{Tr}(\tilde\rho_\Psi^{2})$ is the purity.</p>
+<p><strong>Symbols:</strong> $\tilde Q_\Psi=s_0e_t+i\vec s$; $\tilde\rho_\Psi=\tfrac12(e_t+i\vec s)$; $\vec s$ the Bloch vector, $\lvert\vec s\rvert\le1$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-restriction-table">1. The restriction table</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>form</th>
+<th>value</th>
+<th>inertia</th>
+<th>reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$P$</td>
+<td>$s_0^{2}+\lvert\vec s\rvert^{2}$</td>
+<td>$(4,0)$</td>
+<td>pairing, equals $H$ here</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>$s_0^{2}-\lvert\vec s\rvert^{2}$</td>
+<td>$(1,3)$</td>
+<td>purity and cone</td>
+</tr>
+<tr>
+<td>$H$</td>
+<td>$s_0^{2}+\lvert\vec s\rvert^{2}$</td>
+<td>$(4,0)$</td>
+<td>weight, Euclidean content</td>
+</tr>
+<tr>
+<td>$\mathrm{Kr}$</td>
+<td>$-s_0^{2}+\lvert\vec s\rvert^{2}$</td>
+<td>$(3,1)$</td>
+<td>volume, equals $-N$ here</td>
+</tr>
+</tbody>
+</table></div>
+<p>These are identities on the slice, not on the algebra.</p>
+<h3 id="2-the-state-slice">2. The state slice</h3>
+<p>With $s_0=\tfrac12$ the ball is $\lvert\vec s\rvert\le1$ and</p>
+<p>$$
+N(\tilde\rho_\Psi)=\tfrac14(1-\lvert\vec s\rvert^{2}),\quad
+H(\tilde\rho_\Psi)=\tfrac14(1+\lvert\vec s\rvert^{2}),\quad
+2H=\mathrm{Tr}(\tilde\rho_\Psi^{2}).
+$$</p>
+<p>The boundary $\lvert\vec s\rvert=1$ is the pure-state sphere; outside the ball $N&lt;0$.</p>
+<h3 id="3-state-slice-versus-mass-shell">3. State slice versus mass shell</h3>
+<p>The mass shell is the level set $N=-m^{2}$ of the multiplicative norm. The state slice is the hyperplane $2\,\mathrm{Sc}=1$ of the additive ledger; $N$ is not fixed on it but runs from $\tfrac14$ at the centre to $0$ on the pure-state sphere.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The source table, the proof of the coincidences, the positivity discussion and the boundary to the Born rule are in the <a href="../articles_physics/the-forms-the-norms-and-the-state-slice-in-the-informational-sector.html">full article</a>.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -73,18 +73,18 @@
       <div class="article-body">
         <h1 id="the-three-strata-of-the-complex-algebra"><strong>The Three Strata of the Complex Algebra</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>The complex algebra carries two predicates on an element $z$: the <strong>modulus predicate</strong> $M(z)=|z|^2\neq0$, which decides invertibility, and the <strong>spectral predicate</strong> $B(z)=b^2\neq0$, which decides whether the two eigenvalues are distinct. The pair of truth values cuts the algebra into four parts, the <strong>sectors</strong> $\Sigma_{ij}$. In $\mathbb{C}$ three of them are non-empty and the fourth is empty:</p>
+<p>The complex algebra carries two predicates on an element $z$: the <strong>modulus predicate</strong> $M(z)=|z|^2\neq0$, which decides invertibility, and the <strong>spectral predicate</strong> $B(z)=b^2\neq0$, which decides whether the two eigenvalues are distinct. The pair of truth values cuts the algebra into four parts, the <strong>strata</strong> $\Sigma_{ij}$. In $\mathbb{C}$ three of them are non-empty and the fourth is empty:</p>
 <p>$$
 \Sigma_{11}=\mathbb{C}\setminus\mathbb{R},\qquad
 \Sigma_{10}=\mathbb{R}^\times,\qquad
 \Sigma_{01}=\varnothing,\qquad
 \Sigma_{00}=\{0\}.
 $$</p>
-<p>The missing sector would consist of non-zero elements of vanishing modulus, and the complex algebra has none.</p>
-<p>This article defines the sectors, proves the partition and the identifications, describes each sector, computes the closures and the dimensions, and records the absence of a defective stratum. It accompanies <em>Spectral Regularity and Degeneracy in the Complex Algebra</em> and <em>Relations between the Modulus and Spectral Regularity and Degeneracy</em>.</p>
+<p>The missing stratum would consist of non-zero elements of vanishing modulus, and the complex algebra has none.</p>
+<p>This article defines the strata, proves the partition and the identifications, describes each stratum, computes the closures and the dimensions, and records the absence of a defective stratum. It accompanies <em>Spectral Regularity and Degeneracy in the Complex Algebra</em> and <em>Relations between the Modulus and Spectral Regularity and Degeneracy</em>.</p>
 <p><strong>Conventions.</strong> The algebra is $\mathbb{C}=\mathbb{R}[i]/(i^2+1)$; the element is $z=t+bi$ with $t,b\in\mathbb{R}$, the conjugation is $\bar z=t-bi$, the modulus squared is $|z|^2=z\bar z=t^2+b^2$, and $b^2$ is the square of the imaginary part. The companion articles write $Q=q+iq'$ and $\langle Q\rangle_*=Q\bar Q$; the translation is $t=q$, $b=q'$, $|z|^2=\langle Q\rangle_*$. The eigenvalue criterion and the characteristic polynomial are those of <em>Spectral Regularity and Degeneracy in the Complex Algebra</em>; the comparison of the predicates is <em>Relations between the Modulus and Spectral Regularity and Degeneracy</em>.</p>
 <h2 id="the-definition-and-the-partition">The Definition and the Partition</h2>
-<p><strong>Definition (the sectors).</strong> For $i,j\in\{0,1\}$, let $\Sigma_{ij}$ be the set of elements that are modulus-regular if $i=1$ and modulus-degenerate if $i=0$, and spectrally regular if $j=1$ and spectrally degenerate if $j=0$. Explicitly,</p>
+<p><strong>Definition (the strata).</strong> For $i,j\in\{0,1\}$, let $\Sigma_{ij}$ be the set of elements that are modulus-regular if $i=1$ and modulus-degenerate if $i=0$, and spectrally regular if $j=1$ and spectrally degenerate if $j=0$. Explicitly,</p>
 <p>$$
 \Sigma_{11}=\{M\neq0,\ B\neq0\},\quad
 \Sigma_{10}=\{M\neq0,\ B=0\},\quad
@@ -96,20 +96,20 @@ $$</p>
 \mathbb{C}=\Sigma_{11}\sqcup\Sigma_{10}\sqcup\Sigma_{01}\sqcup\Sigma_{00}.
 $$</p>
 <p><em>Proof.</em> Each element has exactly one truth value for $M\neq0$ and exactly one for $B\neq0$, hence lies in exactly one of the four combinations.</p>
-<p><strong>Remark (the index).</strong> The first index is the modulus and the second the spectrum, as in the biquaternion articles of the corpus. The sectors are read in the order $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$: the doubly regular first, the doubly degenerate last.</p>
-<h2 id="the-identification-of-the-sectors">The Identification of the Sectors</h2>
-<p><strong>Theorem (the three non-empty sectors).</strong></p>
+<p><strong>Remark (the index).</strong> The first index is the modulus and the second the spectrum, as in the biquaternion articles of the corpus. The strata are read in the order $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$: the doubly regular first, the doubly degenerate last.</p>
+<h2 id="the-identification-of-the-strata">The Identification of the Strata</h2>
+<p><strong>Theorem (the three non-empty strata).</strong></p>
 <p>$$
 \Sigma_{11}=\{b\neq0\}=\mathbb{C}\setminus\mathbb{R},\qquad
 \Sigma_{10}=\mathbb{R}^\times,\qquad
 \Sigma_{00}=\{0\},\qquad
 \Sigma_{01}=\varnothing.
 $$</p>
-<p><em>Proof.</em> For $\Sigma_{11}$: $B=b^2\neq0$ is $b\neq0$, and it implies $M=t^2+b^2\geq b^2&gt;0$; hence the condition $M\neq0$ is automatic and the sector is the complement of the real axis. For $\Sigma_{10}$: $B=0$ is $b=0$, so $z=t$, and $M\neq0$ is $t^2\neq0$, that is $t\neq0$. For $\Sigma_{00}$: $M=0$ forces $t=b=0$, so $z=0$, and $B(0)=0$. For $\Sigma_{01}$: $M=0$ again forces $z=0$, and then $B=0$, so no element satisfies $M=0$ and $B\neq0$.</p>
+<p><em>Proof.</em> For $\Sigma_{11}$: $B=b^2\neq0$ is $b\neq0$, and it implies $M=t^2+b^2\geq b^2&gt;0$; hence the condition $M\neq0$ is automatic and the stratum is the complement of the real axis. For $\Sigma_{10}$: $B=0$ is $b=0$, so $z=t$, and $M\neq0$ is $t^2\neq0$, that is $t\neq0$. For $\Sigma_{00}$: $M=0$ forces $t=b=0$, so $z=0$, and $B(0)=0$. For $\Sigma_{01}$: $M=0$ again forces $z=0$, and then $B=0$, so no element satisfies $M=0$ and $B\neq0$.</p>
 <p><strong>Corollary (three non-empty, one empty).</strong> The strata $\Sigma_{11}$, $\Sigma_{10}$ and $\Sigma_{00}$ are non-empty, with representatives $i$, $1$ and $0$; the stratum $\Sigma_{01}$ is empty.</p>
 <p><em>Proof.</em> $M(i)=1$ and $B(i)=1$; $M(1)=1$ and $B(1)=0$; $M(0)=B(0)=0$. The emptiness of $\Sigma_{01}$ is the theorem.</p>
-<p><strong>Remark (the names).</strong> $\Sigma_{11}$ is the <strong>doubly regular</strong> sector, $\Sigma_{10}$ is the <strong>modulus-regular, spectrally degenerate</strong> sector, and $\Sigma_{00}$ is the <strong>doubly degenerate</strong> sector. The empty sector would be the modulus-degenerate, spectrally regular stratum, the combination forbidden by definiteness.</p>
-<h2 id="the-doubly-regular-sector">The Doubly Regular Sector</h2>
+<p><strong>Remark (the names).</strong> $\Sigma_{11}$ is the <strong>doubly regular</strong> stratum, $\Sigma_{10}$ is the <strong>modulus-regular, spectrally degenerate</strong> stratum, and $\Sigma_{00}$ is the <strong>doubly degenerate</strong> stratum. The empty stratum would be the modulus-degenerate, spectrally regular stratum, the combination forbidden by definiteness.</p>
+<h2 id="the-doubly-regular-stratum">The Doubly Regular Stratum</h2>
 <p><strong>Proposition (the description).</strong> $\Sigma_{11}=\mathbb{C}\setminus\mathbb{R}$ is the union of the upper half-plane $b&gt;0$ and the lower half-plane $b&lt;0$. It is open, dense, and disconnected, with exactly two connected components, each homeomorphic to an open disc. Its real dimension is $2$.</p>
 <p><em>Proof.</em> The complement of the real axis is the two open half-planes; each is open and homeomorphic to $\mathbb{R}^2$. The real axis is closed with empty interior, so its complement is open and dense. The two half-planes are separated by the real axis, so they are the two components.</p>
 <p><strong>Proposition (the properties of its elements).</strong> Every element of $\Sigma_{11}$ is invertible, has two distinct eigenvalues, and has a distinguished complex eigenbasis, the pair $(1,-i),(1,i)$.</p>
@@ -125,16 +125,16 @@ $$</p>
 <p><em>Proof.</em> $M=0$ forces $z=0$; $B(0)=0$; every non-zero element has $M&gt;0$ and is invertible.</p>
 <p><strong>Proposition (the spectral data at the origin).</strong> The regular matrix is the zero matrix, the spectrum is $\{0\}$, the minimal polynomial is $X$, and every basis of the complexified plane is an eigenbasis.</p>
 <p><em>Proof.</em> $L_0=0$, so every vector is an eigenvector with eigenvalue $0$, and $X$ is the minimal annihilating polynomial.</p>
-<p><strong>Remark (the closure).</strong> The origin lies in the closure of both other sectors: it is the limit of the real sequence $1/n$ in $\Sigma_{10}$ and of the non-real sequence $i/n$ in $\Sigma_{11}$. It is the only point of the algebra with this property.</p>
-<h2 id="the-empty-sector">The Empty Sector</h2>
+<p><strong>Remark (the closure).</strong> The origin lies in the closure of both other strata: it is the limit of the real sequence $1/n$ in $\Sigma_{10}$ and of the non-real sequence $i/n$ in $\Sigma_{11}$. It is the only point of the algebra with this property.</p>
+<h2 id="the-empty-stratum">The Empty Stratum</h2>
 <p><strong>Proposition (the emptiness).</strong> $\Sigma_{01}=\varnothing$.</p>
 <p><em>Proof.</em> $M=0$ forces $z=0$, and $B(0)=0$; hence no element has $M=0$ and $B\neq0$.</p>
-<p><strong>Remark (what the empty sector would be).</strong> The sector would consist of non-zero elements whose modulus vanishes and whose imaginary part does not. In the split-complex algebra such elements exist: the two null lines $t=\pm b$ away from the origin have $M=t^2-b^2=0$ and $B=b^2\neq0$. In the biquaternion algebra they also exist; see <em>The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements</em>. The emptiness of $\Sigma_{01}$ is therefore the exact expression of the definiteness of the complex modulus.</p>
+<p><strong>Remark (what the empty stratum would be).</strong> The stratum would consist of non-zero elements whose modulus vanishes and whose imaginary part does not. In the split-complex algebra such elements exist: the two null lines $t=\pm b$ away from the origin have $M=t^2-b^2=0$ and $B=b^2\neq0$. In the biquaternion algebra they also exist; see <em>The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements</em>. The emptiness of $\Sigma_{01}$ is therefore the exact expression of the definiteness of the complex modulus.</p>
 <p><strong>Remark (the two names).</strong> The potency names collapse here. $\Sigma_{01}$ is empty, so no idempotent name is asserted; $\Sigma_{00}=\{0\}$, so the nilpotent name is the trivial one; and the elements of $\Sigma_{10}$ are the scalars $t\neq0$, which are the scaled unipotents $t e_t$. The tetrad of <em>The N-Regular, spectrally regular stratum: Apotent Elements</em> has therefore two members in $\mathbb{C}$: apotent and scaled unipotent.</p>
 <h2 id="the-absence-of-a-defective-stratum">The Absence of a Defective Stratum</h2>
 <p><strong>Theorem (no defective element).</strong> Every element of $\mathbb{C}$ is semisimple. The minimal polynomial over $\mathbb{R}$ is $X-t$ on the real axis and $X^2-2tX+M$ off it, and it is squarefree in both cases.</p>
 <p><em>Proof.</em> This is the theorem of <em>Spectral Regularity and Degeneracy in the Complex Algebra</em>, §<em>Eigenspaces and Semisimplicity</em>.</p>
-<p><strong>Corollary (no defective stratum).</strong> The spectral-degenerate set $\Sigma_{10}\cup\Sigma_{00}=\mathbb{R}$ contains no defective element and no non-zero nilpotent element. The partition into sectors is not refined by the Jordan type.</p>
+<p><strong>Corollary (no defective stratum).</strong> The spectral-degenerate set $\Sigma_{10}\cup\Sigma_{00}=\mathbb{R}$ contains no defective element and no non-zero nilpotent element. The partition into strata is not refined by the Jordan type.</p>
 <p><em>Proof.</em> Every element of the real axis is a scalar $tI$; its minimal polynomial is $X-t$ or $X$, of degree one, hence semisimple. A nilpotent element of a field is zero, so there is no non-zero nilpotent element.</p>
 <p><strong>Remark (the contrast).</strong> In the biquaternion algebra the spectral-degenerate cone splits into three strata, the scalar, the nilpotent and the unipotent, and the last two are defective. The complex case has no such splitting: the spectral-degenerate set is the real axis, all of it is scalar, and all of it is semisimple. This is why the complex algebra has three strata and no defectivity refinement, while the biquaternion algebra has four strata and six strata.</p>
 <h2 id="closure-and-dimension">Closure and Dimension</h2>
@@ -150,15 +150,15 @@ $$</p>
 <p>$$
 \overline{\Sigma_{00}}=\{0\}\subset\overline{\Sigma_{10}}=\mathbb{R}\subset\overline{\Sigma_{11}}=\mathbb{C},
 $$</p>
-<p>and each difference of consecutive closures is the union of the lower sectors. The partition is a stratification of $\mathbb{C}$ into a two-dimensional open sector, a one-dimensional locally closed sector, and a zero-dimensional closed sector.</p>
+<p>and each difference of consecutive closures is the union of the lower strata. The partition is a stratification of $\mathbb{C}$ into a two-dimensional open stratum, a one-dimensional locally closed stratum, and a zero-dimensional closed stratum.</p>
 <p><em>Proof.</em> The inclusions are the theorem. The frontier condition is $\overline{\Sigma_{10}}\setminus\Sigma_{10}=\{0\}=\Sigma_{00}$ and $\overline{\Sigma_{11}}\setminus\Sigma_{11}=\mathbb{R}=\Sigma_{10}\cup\Sigma_{00}$.</p>
-<p><strong>Theorem (the dimensions).</strong> The real dimensions are $2$ for $\Sigma_{11}$, $1$ for $\Sigma_{10}$, $0$ for $\Sigma_{00}$; the empty sector has no dimension.</p>
+<p><strong>Theorem (the dimensions).</strong> The real dimensions are $2$ for $\Sigma_{11}$, $1$ for $\Sigma_{10}$, $0$ for $\Sigma_{00}$; the empty stratum has no dimension.</p>
 <p><em>Proof.</em> $\Sigma_{11}$ is open in $\mathbb{C}\cong\mathbb{R}^2$; $\Sigma_{10}$ is open in $\mathbb{R}$; $\Sigma_{00}$ is a point.</p>
 <h2 id="summary-table">Summary Table</h2>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>sector</th>
+<th>stratum</th>
 <th>condition</th>
 <th>description</th>
 <th>dimension</th>
@@ -192,8 +192,8 @@ $$</p>
 </tbody>
 </table></div>
 <h2 id="summary">Summary</h2>
-<p>The two predicates $M\neq0$ and $B\neq0$ cut the complex algebra into four strata. Three are non-empty: $\Sigma_{11}=\mathbb{C}\setminus\mathbb{R}$, the doubly regular sector; $\Sigma_{10}=\mathbb{R}^\times$, the modulus-regular and spectrally degenerate stratum; and $\Sigma_{00}=\{0\}$, the doubly degenerate stratum. The fourth, $\Sigma_{01}$, is empty, because $M=0$ forces $z=0$ and $B(0)=0$.</p>
-<p>The doubly regular sector is the complement of the real axis, open and dense, with two connected components, the upper and lower half-planes. Every element is invertible with two distinct eigenvalues and the distinguished eigenbasis $(1,-i),(1,i)$. The stratum $\Sigma_{10}$ is the punctured real axis, two open rays; every element is a real unit, its spectrum is a singleton, its minimal polynomial is $X-t$, and every basis is an eigenbasis. The stratum $\Sigma_{00}$ is the origin, the only non-invertible, the only modulus-degenerate element and the only point at which both predicates fail.</p>
+<p>The two predicates $M\neq0$ and $B\neq0$ cut the complex algebra into four strata. Three are non-empty: $\Sigma_{11}=\mathbb{C}\setminus\mathbb{R}$, the doubly regular stratum; $\Sigma_{10}=\mathbb{R}^\times$, the modulus-regular and spectrally degenerate stratum; and $\Sigma_{00}=\{0\}$, the doubly degenerate stratum. The fourth, $\Sigma_{01}$, is empty, because $M=0$ forces $z=0$ and $B(0)=0$.</p>
+<p>The doubly regular stratum is the complement of the real axis, open and dense, with two connected components, the upper and lower half-planes. Every element is invertible with two distinct eigenvalues and the distinguished eigenbasis $(1,-i),(1,i)$. The stratum $\Sigma_{10}$ is the punctured real axis, two open rays; every element is a real unit, its spectrum is a singleton, its minimal polynomial is $X-t$, and every basis is an eigenbasis. The stratum $\Sigma_{00}$ is the origin, the only non-invertible, the only modulus-degenerate element and the only point at which both predicates fail.</p>
 <p>The closures are $\overline{\Sigma_{11}}=\mathbb{C}$, $\overline{\Sigma_{10}}=\mathbb{R}$ and $\overline{\Sigma_{00}}=\{0\}$, and they are ordered by inclusion; the partition is a stratification of dimensions $2$, $1$ and $0$. There is no defective stratum: every element is semisimple, and the spectral-degenerate set, the real axis, consists of scalar semisimple elements. The absence of nilpotent and unipotent strata is the field property of $\mathbb{C}$, and it is the structural difference between this three-stratum case and the four-stratum biquaternion case.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -222,7 +222,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\Sigma_{ij}$</td>
-<td>the sector with $M\neq0$ iff $i=1$ and $B\neq0$ iff $j=1$</td>
+<td>the stratum with $M\neq0$ iff $i=1$ and $B\neq0$ iff $j=1$</td>
 </tr>
 <tr>
 <td>$\Sigma_{11}$</td>
@@ -245,7 +245,7 @@ $$</p>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
 <li><a href="spectral-regularity-and-degeneracy-in-the-complex-algebra.html">Spectral Regularity and Degeneracy in the Complex Algebra</a>, for the spectral criterion, the discriminant and semisimplicity.</li>
-<li><a href="eigenvalue-decomposition-and-eigenbasis-of-a-complex-number.html">Eigenvalue Decomposition and Eigenbasis of a Complex Number</a>, for the eigenbasis and the spectral idempotents of the first sector.</li>
+<li><a href="eigenvalue-decomposition-and-eigenbasis-of-a-complex-number.html">Eigenvalue Decomposition and Eigenbasis of a Complex Number</a>, for the eigenbasis and the spectral idempotents of the first stratum.</li>
 <li><a href="relations-between-the-modulus-and-spectral-regularity-and-degeneracy.html">Relations between the Modulus and Spectral Regularity and Degeneracy</a>, for the nesting of the two predicates and the comparison of the invariants.</li>
 <li><a href="complex-norm-and-invertibility.html">Complex Norm and Invertibility</a>, for the modulus, the invertibles and the three-way classification.</li>
 <li><a href="complex-algebra.html">Complex Algebra</a>, for the algebra and the real and imaginary subspaces.</li>

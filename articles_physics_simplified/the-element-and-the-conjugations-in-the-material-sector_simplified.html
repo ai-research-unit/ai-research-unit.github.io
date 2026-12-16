@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Element and the Conjugations in the Material Sector (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The material slice is, with and, of real dimension four. All four conjugations preserve the slice and act faithfully as the four sign patterns of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-element-and-the-conjugations-in-the-material-sector-simplified"><strong>The Element and the Conjugations in the Material Sector (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-element-and-the-conjugations-in-the-material-sector.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The material slice is $\mathbb{B}_\Phi=\{\tilde Q:\tilde Q^{*}=-\tilde Q\}=\{ip_0e_t+\vec p\}$, with $p_0\in\mathbb{R}$ and $\vec p\in\mathbb{R}^{3}$, of real dimension four. All four conjugations preserve the slice and act faithfully as the four sign patterns of the scalar and vector blocks; only the origin is fixed by all four. The slice is closed under the commutator but not under the product, and contains no non-zero idempotent and no non-zero square-zero element.</p>
+<p><strong>Symbols:</strong> $\mathbb{B}_\Phi$ the anti-Hermitian slice; $\tilde P_\Phi=ip_0e_t+\vec p$; $\bar{\cdot}$, ${}^{\natural}$, ${}^{*}$ the coefficient, quaternion and Hermitian conjugations; $N=-p_0^{2}+\lvert\vec p\rvert^{2}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-slice-and-its-blocks">1. The slice and its blocks</h3>
+<p>Anti-Hermiticity says the scalar coefficient is purely imaginary and the vector coefficients are real:</p>
+<p>$$
+\mathbb{B}_\Phi=A_2\oplus B_1,\qquad A_2=i\mathbb{R}e_t,\quad B_1=\mathbb{R}^{3},\quad \dim_{\mathbb{R}}=4.
+$$</p>
+<p>Multiplication by $i$ exchanges the sectors, $i\mathbb{B}_\Phi=\mathbb{B}_\Psi$ and $\mathbb{B}_\Phi\cap\mathbb{B}_\Psi=\{0\}$: the slice is a real form of a complex algebra.</p>
+<h3 id="2-the-four-maps">2. The four maps</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>map</th>
+<th>on $ip_0e_t+\vec p$</th>
+<th>fixed set</th>
+<th style="text-align: right;">dim</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{id}$</td>
+<td>$ip_0e_t+\vec p$</td>
+<td>whole slice</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>${}^{\natural}$</td>
+<td>$ip_0e_t-\vec p$</td>
+<td>$i\mathbb{R}e_t$</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>$\bar{\cdot}$</td>
+<td>$-ip_0e_t+\vec p$</td>
+<td>$\mathbb{R}^{3}$</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>${}^{*}$</td>
+<td>$-\tilde P_\Phi$</td>
+<td>$\{0\}$</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table></div>
+<p>They are distinct and act as the independent sign changes $(+,+),(+,-),(-,+),(-,-)$ of the two blocks; the orbit of a generic element has four points. The line $\mathbb{R}e_t$ fixed by the full algebra meets the material slice only at the origin.</p>
+<h3 id="3-the-two-ledgers">3. The two ledgers</h3>
+<p>The scalar ledger is $2\,\mathrm{Sc}(\tilde P_\Phi)=2ip_0$, additive and purely imaginary. The norm is</p>
+<p>$$
+N(\tilde P_\Phi)=-p_0^{2}+\lvert\vec p\rvert^{2},
+$$</p>
+<p>real, multiplicative and Lorentzian: $N(ie_t)=-1$, $N(\vec e_x)=+1$. In the $2\times2$ image the element is $i(p_0I_2-\vec p\cdot\vec\sigma)$, with trace $2ip_0$ and determinant $N$.</p>
+<h3 id="4-the-product-leaves-the-slice">4. The product leaves the slice</h3>
+<p>For two material elements</p>
+<p>$$
+\tilde P_\Phi\tilde P'_\Phi=-(p_0q_0+\vec p\cdot\vec q)+i(p_0\vec q+q_0\vec p)+\vec p\times\vec q .
+$$</p>
+<p>The symmetric part is Hermitian and the commutator anti-Hermitian:</p>
+<p>$$
+\tfrac12\{\tilde P_\Phi,\tilde P'_\Phi\}\in\mathbb{B}_\Psi,\qquad
+\tfrac12[\tilde P_\Phi,\tilde P'_\Phi]=\vec p\times\vec q\in\mathbb{R}^{3}.
+$$</p>
+<p>So $\mathbb{B}_\Phi$ is a Lie algebra, not a subalgebra: derived algebra $\mathbb{R}^{3}$, centre $i\mathbb{R}e_t$. It contains no non-zero idempotent (since ${}^{*}=-\mathrm{id}$) and no non-zero square-zero element (since $\lvert\vec p\rvert^{2}$ is definite).</p>
+<h3 id="5-why-this-slice">5. Why this slice</h3>
+<p>Only the two Hermitian four-dimensional subspaces carry an indefinite norm: $N$ has signature $(3,1)$ on $\mathbb{B}_\Phi$ and $(1,3)$ on $\mathbb{B}_\Psi$, while the quaternion halves have $(4,0)$ and $(0,4)$. An interval needs the indefinite reading.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The source table, the orbit-size count, the verification of the sign table and the parallel tables on $\mathbb{B}_\Psi$ are in the <a href="../articles_physics/the-element-and-the-conjugations-in-the-material-sector.html">full article</a>.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

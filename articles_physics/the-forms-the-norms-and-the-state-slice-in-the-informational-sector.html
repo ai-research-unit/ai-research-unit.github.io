@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Forms, the Norms and the State Slice in the Informational Sector — Biquaternion Universe</title>
+  <meta name="description" content="The biquaternion algebra carries four forms, each read from one of the four general products and each giving one quadratic form when the two arguments are…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-forms-the-norms-and-the-state-slice-in-the-informational-sector"><strong>The Forms, the Norms and the State Slice in the Informational Sector</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-forms-the-norms-and-the-state-slice-in-the-informational-sector_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The biquaternion algebra carries four forms, each read from one of the four general products and each giving one quadratic form when the two arguments are taken equal: the plain form $P$, the quaternionic form $N$, the Hermitian form $H$ and the Krein form $\mathrm{Kr}$. On the complex algebra the four are distinct in two independent ways: they split into two <em>bilinear</em> forms $\{P,N\}$ and two <em>sesquilinear</em> forms $\{H,\mathrm{Kr}\}$ by the symmetry of the two slots, and into two pairs $\{P,\mathrm{Kr}\}$ and $\{N,H\}$ by the sign of the slot combination that defines them.</p>
+<p>An informational element is a Hermitian biquaternion $\tilde Q_\Psi=s_0e_t+i\vec s$ on the Hermitian slice $\mathbb{B}_\Psi$. This article asks which of the four forms survive as distinct functions there, which pairs collapse, which is a norm in the strict sense, which is the purity, and how the state slice is cut out of the slice by one of them.</p>
+<p><strong>The result in one line.</strong> On the informational slice the four forms collapse to two real quadratic forms up to sign: the positive-definite Euclidean square $P=H=s_0^{2}+\lvert\vec s\rvert^{2}$, and the indefinite quaternionic norm $N=s_0^{2}-\lvert\vec s\rvert^{2}$ with $\mathrm{Kr}=-N$. Only $H$ is positive definite; only $N$ is multiplicative; the state slice is the affine hyperplane $2\,\mathrm{Sc}=1$ of the additive ledger, not a level set of $N$, and on it the norm reads as the purity $4N=1-\lvert\vec s_{\mathrm B}\rvert^{2}$.</p>
+<p><strong>Why the distinction matters.</strong> Calling $N$ "the norm" and then treating it as a norm is a category error: on the informational slice $N$ is indefinite and takes the value $0$ on the pure-state sphere. Calling $H$ "the purity" and reading its level sets as state slices is a second error: the level sets of $H$ are three-spheres, not the affine hyperplane $s_0=\tfrac12$. The two functions are exchanged by no symmetry of the slice; the table below separates them. The material counterpart is <a href="the-forms-the-norms-and-the-mass-shell-in-the-material-sector.html">The Forms, the Norms and the Mass Shell in the Material Sector</a>; there the definite pair is $H$ and the indefinite pair $N$ too, but the signs of the collapse are opposite and the special level is a level of $N$, not of the scalar ledger.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Mathematical Content</th>
+<th>Source Mathematical Article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the four forms and the four algebraic norms</td>
+<td><a href="../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the restriction of the four forms and norms to the six subspaces</td>
+<td><a href="../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html">Remarkable Subspaces and the Four General Products, Forms and Norms</a></td>
+</tr>
+<tr>
+<td>the four general products, their symmetries and their relations</td>
+<td><a href="../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html">The Four General Products and Their Relations over the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the norm defined by a form</td>
+<td><a href="../articles_maths/the-norm-defined-by-a-form.html">The Norm Defined by a Form</a></td>
+</tr>
+<tr>
+<td>the multiplicative norm, N-regularity and the criterion for invertibility</td>
+<td><a href="../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html">N-Regularity and N-Degeneracy in the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the Krein partition and the indefinite geometry</td>
+<td><a href="../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html">Kr-Regularity and Degeneracy in the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the sense in which $N$ is and is not a norm</td>
+<td><a href="../articles_maths/comparison-of-norms-and-invertibility.html">Comparison of Norms and Invertibility</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-restriction-rule">The Restriction Rule</h2>
+<p>An informational element has $Q_t=s_0$ and $Q_x,Q_y,Q_z$ purely imaginary. Write the vector coefficient as $i\vec s$ with $\vec s$ real. Substitution in the four forms gives</p>
+<p>$$
+P(\tilde Q_\Psi)=Q_t^{2}-(Q_x^{2}+Q_y^{2}+Q_z^{2})=s_0^{2}+\lvert\vec s\rvert^{2}=H(\tilde Q_\Psi),
+$$</p>
+<p>$$
+N(\tilde Q_\Psi)=Q_t^{2}+(Q_x^{2}+Q_y^{2}+Q_z^{2})=s_0^{2}-\lvert\vec s\rvert^{2},
+$$</p>
+<p>$$
+H(\tilde Q_\Psi)=\lvert Q_t\rvert^{2}+\lvert\vec Q\rvert^{2}=s_0^{2}+\lvert\vec s\rvert^{2},
+$$</p>
+<p>$$
+\mathrm{Kr}(\tilde Q_\Psi)=\lvert Q_t\rvert^{2}-\lvert\vec Q\rvert^{2}=s_0^{2}-\lvert\vec s\rvert^{2}=-N(\tilde Q_\Psi).
+$$</p>
+<p>The four computations use only two facts: the scalar coefficient is real, so its square is $s_0^{2}$ and its modulus square is $s_0^{2}$; and the vector coefficients are purely imaginary, so $Q_k^{2}=(is_k)^{2}=-s_k^{2}$ while their modulus squares are $Q_k\bar Q_k=s_k^{2}$.</p>
+<p><strong>The collapse.</strong> On the informational slice the four forms are <em>not</em> four functions. They are two, each with its sign:</p>
+<p>$$
+P=H,\qquad N=-\mathrm{Kr}.
+$$</p>
+<p>The two slots of the general product that distinguish a sesquilinear from a bilinear form act on the slice by a sign only: the coefficient conjugation of a real scalar coefficient fixes it, and the coefficient conjugation of $is_k$ negates it. Once the slot is read on a real form, "bilinear" and "sesquilinear" are the same function of the real coordinates; the distinction is a complex-algebra fact that the slice does not see. The collapse has the opposite sign on the material slice, where $P=-H$ and $\mathrm{Kr}=-N$.</p>
+<p><strong>The two independent quadratics.</strong> What remains is the pair</p>
+<p>$$
+H(\tilde Q_\Psi)=s_0^{2}+\lvert\vec s\rvert^{2},\qquad N(\tilde Q_\Psi)=s_0^{2}-\lvert\vec s\rvert^{2}.
+$$</p>
+<p>They are related by</p>
+<p>$$
+H(\tilde Q_\Psi)+N(\tilde Q_\Psi)=2s_0^{2},\qquad H(\tilde Q_\Psi)-N(\tilde Q_\Psi)=2\lvert\vec s\rvert^{2},
+\qquad P-\mathrm{Kr}=2s_0^{2}.
+$$</p>
+<p>So $H$ and $N$ together recover the scalar square and the vector square separately; neither alone does. This is the algebraic reason both are needed: one is the Euclidean amplitude and the Hilbert–Schmidt square, the other the determinant and the purity.</p>
+<p><strong>Polarizations.</strong> The two surviving forms have the polarizations</p>
+<p>$$
+H(\tilde Q_\Psi,\tilde Q'_\Psi)=s_0t_0+\vec s\cdot\vec t,\qquad
+N(\tilde Q_\Psi,\tilde Q'_\Psi)=s_0t_0-\vec s\cdot\vec t,
+$$</p>
+<p>and correspondingly $P(\tilde Q_\Psi,\tilde Q'_\Psi)=s_0t_0+\vec s\cdot\vec t$, $\mathrm{Kr}(\tilde Q_\Psi,\tilde Q'_\Psi)=-s_0t_0+\vec s\cdot\vec t$. On the informational slice the Hermitian and quaternionic pairings are real symmetric bilinear forms; the "conjugate" in the Hermitian slot has become a sign, so the pairing is symmetric. The factor of two between the bracket and the norm is the polarization convention of the source.</p>
+<h2 id="the-four-forms-on-the-slice">The Four Forms on the Slice</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>form</th>
+<th>value on $s_0e_t+i\vec s$</th>
+<th>diagonal in $(e_t,ie_x,ie_y,ie_z)$</th>
+<th>inertia</th>
+<th>null set in $\mathbb{B}_\Psi$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$P$</td>
+<td>$s_0^{2}+\lvert\vec s\rvert^{2}$</td>
+<td>$(1,1,1,1)$</td>
+<td>$(4,0)$</td>
+<td>$\{0\}$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>$s_0^{2}-\lvert\vec s\rvert^{2}$</td>
+<td>$(1,-1,-1,-1)$</td>
+<td>$(1,3)$</td>
+<td>the cone $\mathcal N_\Psi$</td>
+</tr>
+<tr>
+<td>$H$</td>
+<td>$s_0^{2}+\lvert\vec s\rvert^{2}$</td>
+<td>$(1,1,1,1)$</td>
+<td>$(4,0)$</td>
+<td>$\{0\}$</td>
+</tr>
+<tr>
+<td>$\mathrm{Kr}=-N$</td>
+<td>$-s_0^{2}+\lvert\vec s\rvert^{2}$</td>
+<td>$(-1,1,1,1)$</td>
+<td>$(3,1)$</td>
+<td>the cone $\mathcal N_\Psi$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The null sets are read off the inertia: a definite form vanishes only at the origin, and the two indefinite forms vanish on the same cone,</p>
+<p>$$
+\mathcal N_\Psi=\bigl\{\tilde Q_\Psi\in\mathbb{B}_\Psi\setminus\{0\}\ :\ N(\tilde Q_\Psi)=0\bigr\}
+=\bigl\{s_0e_t+i\vec s\ :\ s_0^{2}=\lvert\vec s\rvert^{2}\bigr\},
+$$</p>
+<p>the zero-divisor cone of the Hermitian slice. It is a three-dimensional double cone in the four-dimensional slice. The null set of $P$ and that of $H$ are the origin alone: the two positive-definite forms have no non-trivial cone.</p>
+<p><strong>The sign pattern is the signature.</strong> The four diagonal patterns are the four inertias of a real quadratic form in four variables: $(4,0)$, $(1,3)$, $(4,0)$, $(3,1)$; because $P=H$ and $\mathrm{Kr}=-N$, only three distinct diagonal patterns appear, with $(4,0)$ twice. The informational slice therefore carries the signatures of a Hermitian form on $\mathbb{C}^{2}$: the definite pair built on the real scalar line and the indefinite pair built on the imaginary vector triple. The material slice carries the opposite pairing: there $H$ is positive definite with inertia $(4,0)$, $P=-H$ is negative definite with inertia $(0,4)$, and $N$ has signature $(3,1)$; the choice of slice is the choice of which block is the positive direction.</p>
+<p><strong>The coincidence is not an identity on the algebra.</strong> $P=H$ and $\mathrm{Kr}=-N$ are identities on the slice, not on the algebra. They do not make the plain product Hermitian or the Krein norm the purity. On a general complex element the four forms are four independent functions.</p>
+<h2 id="which-form-is-a-norm">Which Form Is a Norm</h2>
+<p><strong>The strict sense.</strong> A norm in the analytic sense is a real non-negative function on a real vector space, positive on non-zero elements, homogeneous of degree one and subadditive. A quadratic form defines a norm by $\lVert x\rVert=\sqrt{F(x)}$ exactly when $F$ is positive definite. Among the four forms on the informational slice only one qualifies: $H$ (and its equal $P$), with</p>
+<p>$$
+H(\tilde Q_\Psi)=s_0^{2}+\lvert\vec s\rvert^{2}&gt;0\quad(\tilde Q_\Psi\ne0),\qquad
+\lVert\tilde Q_\Psi\rVert_H=\sqrt{s_0^{2}+\lvert\vec s\rvert^{2}},
+$$</p>
+<p>the Euclidean four-norm of the coordinates $(s_0,s_x,s_y,s_z)$. It is the amplitude norm and the Hilbert–Schmidt norm of the matrix image: $\tfrac12\mathrm{tr}(M^{*}M)=H$. Its unit sphere is the three-sphere $s_0^{2}+\lvert\vec s\rvert^{2}=1$.</p>
+<p><strong>$N$ and $\mathrm{Kr}$ are not norms.</strong> They are indefinite: $N(e_t)=+1$ and $N(i\vec e_x)=-1$, so neither is non-negative. The presence of a non-zero null cone $\mathcal N_\Psi$ alone excludes both: a norm vanishes only at the origin.</p>
+<p><strong>$H$ is not multiplicative.</strong> The multiplicative property of the quaternionic norm is special to $N$; the Euclidean form does not share it. Take $\tilde Q_\Psi=e_t+i\vec e_x$. Then $H(\tilde Q_\Psi)=1+1=2$ and $\tilde Q_\Psi^{2}=2(e_t+i\vec e_x)$? Computing $(s_0e_t+i\vec s)^{2}=(s_0^{2}+\lvert\vec s\rvert^{2})e_t+2s_0i\vec s$: for $s_0=1$, $\lvert\vec s\rvert=1$ the square is $2e_t+2i\vec e_x$, with $H=4+4=8$, while $H(\tilde Q_\Psi)^{2}=4$. So $H(\tilde Q^{2})\ne H(\tilde Q)^{2}$.</p>
+<p><strong>$N$ is multiplicative but not a norm.</strong> The quaternionic norm satisfies $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$ for all elements of the algebra, hence on the slice. The example above gives $N(e_t+i\vec e_x)=1-1=0$ and its square has $N(2e_t+2i\vec e_x)=4-4=0$ as well, consistent with $0^{2}=0$. Multiplicativity is the property that makes $N$ the <em>quadratic form of the algebra</em>: it is the norm in the algebraist's sense (the composition form of the algebra), not in the analyst's sense (a positive-definite norm on the vector space). The two uses of the word are both in the corpus, and the phrase "the norm is indefinite" is the collision between them.</p>
+<p><strong>Two different questions, two different forms.</strong> The analyst's question — is multiplication continuous, is the algebra normed? — is answered by $H$: the informational slice with $H$ is a Euclidean space. The algebraist's question — what is the multiplicative quadratic form whose vanishing is the zero-divisor locus? — is answered by $N$: $N$ is multiplicative, and $N(\tilde Q)=0$ is exactly the condition that $\tilde Q$ is a zero divisor. The two questions are not rival readings of one form; they are different forms.</p>
+<p><strong>The zero-divisor reading of $N$.</strong> $N(\tilde Q_\Psi)=0$ means $s_0^{2}=\lvert\vec s\rvert^{2}$, so the null elements are the rank-one directions $s_0=\pm\lvert\vec s\rvert$; on the state slice $2s_0=1$ this is $\lvert\vec s_{\mathrm B}\rvert=1$, the pure-state sphere. On the complex algebra the same equation $N(\tilde Q)=0$ is the zero-divisor locus; on the informational slice it is the purity boundary; on the material slice it is the light cone. This is the algebraic identity that makes "pure" and "non-invertible" the same predicate on a state.</p>
+<h2 id="the-norms-on-the-state-slice">The Norms on the State Slice</h2>
+<p><strong>Normalisation and the Bloch vector.</strong> The state slice is the affine hyperplane $2\,\mathrm{Sc}(\tilde Q_\Psi)=1$, that is $s_0=\tfrac12$. Write a state in the corpus convention as</p>
+<p>$$
+\tilde\rho_\Psi=\tfrac12\bigl(e_t+i\vec s_{\mathrm B}\bigr),\qquad \lvert\vec s_{\mathrm B}\rvert\le1,
+$$</p>
+<p>where $\vec s_{\mathrm B}$ is the Bloch vector and the vector coefficient of the element is $\vec s_{\mathrm B}/2$; the general-element notation $\vec s$ of the earlier sections is therefore $\vec s=\vec s_{\mathrm B}/2$ on the state slice. With $s_0=\tfrac12$ the norms become functions of the Bloch radius:</p>
+<p>$$
+N(\tilde\rho_\Psi)=\tfrac14\bigl(1-\lvert\vec s_{\mathrm B}\rvert^{2}\bigr),\qquad
+H(\tilde\rho_\Psi)=\tfrac14\bigl(1+\lvert\vec s_{\mathrm B}\rvert^{2}\bigr),\qquad
+2H(\tilde\rho_\Psi)=\mathrm{Tr}\,\tilde\rho_\Psi^{2}.
+$$</p>
+<p>The quaternionic norm vanishes on the boundary sphere $\lvert\vec s_{\mathrm B}\rvert=1$ (pure states), is positive inside the ball and negative outside; the linear entropy is $1-\lvert\vec s_{\mathrm B}\rvert^{2}=4N$. The Hermitian norm is the Euclidean content and is positive definite everywhere; its value at the centre is $H=\tfrac14$ and at the boundary $H=\tfrac12$, so it grows from the maximally mixed state to the pure states, the opposite monotonicity to $N$.</p>
+<p><strong>The positivity cone.</strong> In the matrix image the state is $M=\tfrac12(I_2+\vec s_{\mathrm B}\cdot\vec\sigma)$, with eigenvalues $\tfrac12(1\pm\lvert\vec s_{\mathrm B}\rvert)$. It is positive semidefinite exactly when $\lvert\vec s_{\mathrm B}\rvert\le1$. The cone of positive Hermitian elements is therefore $s_0\ge0$ and $N\ge0$, which on the state slice is the closed unit ball $\lvert\vec s_{\mathrm B}\rvert\le1$:</p>
+<ul>
+<li>$\lvert\vec s_{\mathrm B}\rvert&lt;1$: the mixed states, the interior of the ball, $N&gt;0$;</li>
+<li>$\lvert\vec s_{\mathrm B}\rvert=1$: the pure states, the boundary sphere, $N=0$;</li>
+<li>$\vec s_{\mathrm B}=0$: the maximally mixed state, the centre, where $N=\tfrac14$ is maximal on the state slice;</li>
+<li>$\lvert\vec s_{\mathrm B}\rvert&gt;1$: $N&lt;0$, not a state.</li>
+</ul>
+<p><strong>The mass shell and the state slice are not the same construction.</strong> The mass shell of the material sector is the level set $N=-m^{2}$ of the multiplicative norm. The state slice is the affine hyperplane $2\,\mathrm{Sc}=1$ of the additive ledger; it is not a level set of $N$. Along the state slice $N$ runs from $\tfrac14$ at the centre to $0$ on the pure-state sphere, so the same norm that cuts the light cone as its zero set cuts the pure-state sphere here. The shape of the two slices is the same (a three-dimensional level set in a four-dimensional real slice); the equations are different, and the word "shell" is reserved for the material construction.</p>
+<p><strong>What the state slice carries.</strong> The state slice is the set of elements normalised by the scalar ledger; the positivity condition $N\ge0$ makes it the Bloch ball. It becomes a probability space only through the Born weight of <em>Biquaternion Universe Quantum Physics</em>: $p=2\,\mathrm{Sc}(\tilde\rho_\Psi\tilde E)$ for an effect $\tilde E$. The purity $2H=2\,\mathrm{Sc}(\tilde\rho_\Psi^{2})$ and the linear entropy $4N$ are algebraic functions on the slice; both are read as information measures when the trace identification is imposed.</p>
+<h2 id="the-four-forms-on-the-slice-against-the-four-forms-on-the-algebra">The Four Forms on the Slice Against the Four Forms on the Algebra</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>complex form</th>
+<th>type on $\mathbb{B}$</th>
+<th>restriction to $\mathbb{B}_\Psi$</th>
+<th>type after restriction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$P$</td>
+<td>bilinear</td>
+<td>$s_0^{2}+\lvert\vec s\rvert^{2}$</td>
+<td>bilinear, positive definite, equal to $H$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>bilinear</td>
+<td>$s_0^{2}-\lvert\vec s\rvert^{2}$</td>
+<td>bilinear, indefinite, multiplicative</td>
+</tr>
+<tr>
+<td>$H$</td>
+<td>sesquilinear</td>
+<td>$s_0^{2}+\lvert\vec s\rvert^{2}$</td>
+<td>real symmetric, positive definite</td>
+</tr>
+<tr>
+<td>$\mathrm{Kr}$</td>
+<td>sesquilinear</td>
+<td>$-s_0^{2}+\lvert\vec s\rvert^{2}$</td>
+<td>real symmetric, indefinite, equal to $-N$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two things are lost in the restriction and one is gained. Lost: the distinction between bilinear and sesquilinear (the list is four real quadratics, not two of each type), and the independence of the $P$-pair from the $H$-pair (there are two functions, not four). Gained: the definite pair becomes a Euclidean norm, and the sign of the scalar square becomes the signature of the norm. The material sector is the other restriction: there $H=p_0^{2}+\lvert\vec p\rvert^{2}$ and $P=-H$, and the distinguished slice is the level set $N=-m^{2}$, not an affine hyperplane of the scalar ledger. The two restriction tables are compared in <a href="the-forms-the-norms-and-the-mass-shell-in-the-material-sector.html">The Forms, the Norms and the Mass Shell in the Material Sector</a>.</p>
+<h2 id="the-limits">The Limits</h2>
+<ul>
+<li>The forms are algebraic functions of an element. They carry no dynamics, no equation of motion, no stress tensor and no coupling. $N=\tfrac14(1-\lvert\vec s_{\mathrm B}\rvert^{2})$ is a constraint on an element, not a derivation of a probability rule.</li>
+<li>The state slice is the level set of the <em>scalar ledger</em>, not of a form. The word "shell" belongs to the material mass construction; calling the state slice a mass shell would conflate the additive and the multiplicative ledgers.</li>
+<li>The word "norm" is used in two senses in the corpus, and the article keeps them apart: $H$ is a positive-definite norm, $N$ is the multiplicative quadratic form. Neither statement implies the other.</li>
+<li>The values of the forms are coordinate expressions. Only the sign of the level and the invariant $N$ are independent of the basis; the split into scalar and vector depends on the chosen block.</li>
+<li>The restriction to the informational slice is a restriction on elements, not on functions. A function defined on the whole algebra restricts to the slice by substitution, and the four forms of a general element are still four independent functions; the collapse of the pairs happens only when the element lies in the slice.</li>
+<li>The identification of $2\,\mathrm{Sc}$ with a matrix trace uses the two-by-two matrix model; it is a representation statement and not an identity of the abstract algebra.</li>
+</ul>
+<h2 id="the-interpretations">The Interpretations</h2>
+<h3 id="i17h-math198-is-the-amplitude-norm-and-math199-is-the-purity">I.17.h — $H$ Is the Amplitude Norm and $N$ Is the Purity</h3>
+<p>On the informational slice the Hermitian form $H=s_0^{2}+\lvert\vec s\rvert^{2}$ is positive definite and the quaternionic form $N=s_0^{2}-\lvert\vec s\rvert^{2}$ is indefinite. $H$ is the square of the Euclidean length of the four coordinates: the amplitude norm and the Hilbert–Schmidt square of the matrix image. $N$ is the determinant: the unique multiplicative quadratic form, whose zero set is the pure-state sphere on the state slice. Reading $H$ as the purity gives spheres where the physics has the affine state slice; reading $N$ as the norm gives a norm that is negative on $i\vec e_x$ and zero on a non-zero pure state.</p>
+<h3 id="i17i-on-the-informational-slice-the-four-forms-are-two-with-plus-signs">I.17.i — On the Informational Slice the Four Forms Are Two, With Plus Signs</h3>
+<p>Because an informational element has a real scalar coefficient and purely imaginary vector coefficients, coefficient conjugation acts on it by a sign on the vector part alone. The bilinear/sesquilinear distinction collapses, and the four forms become $P=H=s_0^{2}+\lvert\vec s\rvert^{2}$ and $N=s_0^{2}-\lvert\vec s\rvert^{2}$, $\mathrm{Kr}=-N$. The table of the four inertias $(4,0)$, $(1,3)$, $(4,0)$, $(3,1)$ is the complete list, with $(4,0)$ repeated because $P=H$. On the material slice the collapse is with opposite signs ($P=-H$, $\mathrm{Kr}=-N$): the phenomenon is a property of real forms, not of one slice.</p>
+<h3 id="i17j-only-math218-is-multiplicative-and-only-math219-is-a-norm">I.17.j — Only $N$ Is Multiplicative and Only $H$ Is a Norm</h3>
+<p>The two properties that the word "norm" can mean are carried by two different forms. $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$ holds for all elements and is what makes $N$ the composition form of the algebra; it does not make $N$ non-negative. $H&gt;0$ on non-zero elements of the slice is what makes $H$ a norm; it does not make $H$ multiplicative, as $H((e_t+i\vec e_x)^{2})=8\ne4=H(e_t+i\vec e_x)^{2}$ shows. The algebra is not a normed algebra in either reading, and the informational slice is not a normed subalgebra.</p>
+<h3 id="i17k-the-state-slice-is-the-level-of-the-scalar-ledger-not-of-math227">I.17.k — The State Slice Is the Level of the Scalar Ledger, Not of $N$</h3>
+<p>The equation of the state slice is $2\,\mathrm{Sc}=1$, that is $s_0=\tfrac12$. It is an affine hyperplane, not a level set of the multiplicative norm; along it $N$ varies from $\tfrac14$ at the centre to $0$ on the boundary. The material mass shell is the level $N=-m^{2}$; its two sheets are distinguished by the sign of the imaginary scalar, while the state slice has a single sign $s_0=\tfrac12$. The two constructions have the same dimension and different equations: the one is a level of the additive ledger, the other a level of the multiplicative norm.</p>
+<h3 id="i17l-the-null-cone-makes-pure-and-non-invertible-the-same-predicate">I.17.l — The Null Cone Makes "Pure" and "Non-Invertible" the Same Predicate</h3>
+<p>$N(\tilde\rho_\Psi)=0$ is both the zero-divisor condition of the algebra and the purity condition of the state. On the state slice the equivalence reads $\lvert\vec s_{\mathrm B}\rvert=1$, and it says the non-invertible state elements are exactly the pure ones. This is the form-level version of the statement that the characteristic set of the d'Alembertian on the informational slice is the zero-divisor cone; the operator reading is in <a href="the-analysis-the-transform-and-the-singular-sets-in-the-informational-sector.html">The Analysis, the Transform and the Singular Sets in the Informational Sector</a>.</p>
+<h3 id="i17m-the-congruence-group-preserves-math237-and-the-unitary-group-preserves-math238">I.17.m — The Congruence Group Preserves $N$ and the Unitary Group Preserves $H$</h3>
+<p>A congruence $\tilde Q_\Psi\mapsto\tilde U\tilde Q_\Psi\tilde U^{*}$ with $N(\tilde U)=\pm1$ preserves $N$ because $N$ is multiplicative and $N(\tilde U^{*})=N(\tilde U)$; on the state slice it moves the state along the level sets of $N$, that is along spheres of constant purity. The unitary subgroup $\tilde U^{*}\tilde U=e_t$ preserves $H$; it acts as the rotation group of the Bloch ball. The two invariances are not two descriptions of one group: they are two groups, one attached to the determinant and one attached to the Hilbert–Schmidt norm.</p>
+<h3 id="i17n-the-positivity-cone-on-the-state-slice-is-the-closed-unit-ball">I.17.n — The Positivity Cone on the State Slice Is the Closed Unit Ball</h3>
+<p>An informational element is positive when $s_0\ge0$ and $N\ge0$; in the matrix image this is the pair of eigenvalues $s_0\pm\lvert\vec s\rvert\ge0$. On the trace-one slice $2s_0=1$ this is the closed unit ball $\lvert\vec s_{\mathrm B}\rvert\le1$. The interior is the mixed states, the boundary sphere is the pure states (rank-one idempotents), and the centre is the maximally mixed state. The cone is the orbit of the density matrices under the congruence group; the ball is the slice of the cone by the affine hyperplane of trace one.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>On the informational slice the four forms collapse to two: $P=H=s_0^{2}+\lvert\vec s\rvert^{2}$ and $N=s_0^{2}-\lvert\vec s\rvert^{2}$, with $\mathrm{Kr}=-N$.</li>
+<li>The Gram matrices in $(e_t,i\vec e_x,i\vec e_y,i\vec e_z)$ are diagonal with inertias $(4,0)$, $(1,3)$, $(4,0)$, $(3,1)$; the null cone is the zero-divisor cone for the two indefinite forms and $\{0\}$ for the two definite ones.</li>
+<li>$H$ is the only positive-definite form and the only norm in the analytic sense; it is not multiplicative.</li>
+<li>$N$ is the unique multiplicative quadratic form; it is indefinite and vanishes on the pure-state sphere, so it is not a norm in the analytic sense.</li>
+<li>On the state slice $2\,\mathrm{Sc}=1$: $N=\tfrac14(1-\lvert\vec s_{\mathrm B}\rvert^{2})$, $2H=\mathrm{Tr}\,\tilde\rho_\Psi^{2}$, and the positivity cone is the closed unit ball $\lvert\vec s_{\mathrm B}\rvert\le1$.</li>
+<li>The state slice is the affine hyperplane $2\,\mathrm{Sc}=1$, not a level set of $N$; the mass shell of the material sector is the level $N=-m^{2}$.</li>
+<li>The congruence group with $N(\tilde U)=\pm1$ preserves $N$; the unitary subgroup preserves $H$.</li>
+<li>$H+N=2s_0^{2}$ and $H-N=2\lvert\vec s\rvert^{2}$, so $(H,N)$ are coordinates on the slice; the null cone $N=0$ cuts the state slice in the pure-state sphere.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$P,N,H,\mathrm{Kr}$</td>
+<td>the four forms: plain, quaternionic, Hermitian, Krein</td>
+</tr>
+<tr>
+<td>$\tilde Q_\Psi=s_0e_t+i\vec s$</td>
+<td>an informational element</td>
+</tr>
+<tr>
+<td>$\tilde\rho_\Psi=\tfrac12(e_t+i\vec s_{\mathrm B})$</td>
+<td>the normalised state element</td>
+</tr>
+<tr>
+<td>$\vec s_{\mathrm B}$</td>
+<td>the Bloch vector, $\lvert\vec s_{\mathrm B}\rvert\le1$</td>
+</tr>
+<tr>
+<td>$H=s_0^{2}+\lvert\vec s\rvert^{2}$</td>
+<td>the Hermitian form and the amplitude norm</td>
+</tr>
+<tr>
+<td>$N=s_0^{2}-\lvert\vec s\rvert^{2}$</td>
+<td>the quaternionic norm, the determinant</td>
+</tr>
+<tr>
+<td>$\mathrm{Kr}=-N$, $P=H$</td>
+<td>the Krein and plain forms on the slice</td>
+</tr>
+<tr>
+<td>$\mathcal N_\Psi$</td>
+<td>the zero-divisor cone $\{N=0\}$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id}}(\vec n)$</td>
+<td>the rank-one idempotent, a pure state</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<p><a href="the-four-forms-and-the-four-norms.html">The Four Forms and the Four Norms</a> owns the forms on the full algebra. <a href="the-h-norm-amplitude-and-frame.html">The H Norm: Amplitude and Frame</a> and <a href="the-k-norm-and-the-indefinite-structure.html">The K Norm and the Indefinite Structure</a> read the Hermitian and Krein norms. <a href="the-n-norm-mass-angle-and-the-cone.html">The N Norm: Mass, Angle and the Cone</a> supplies the cone reading. <a href="the-forms-the-norms-and-the-mass-shell-in-the-material-sector.html">The Forms, the Norms and the Mass Shell in the Material Sector</a> gives the parallel table on the other slice. <a href="introduction-to-the-spectral-strata-and-the-n-norm-in-the-informational-sector.html">The Spectral Strata and the N Norm in the Informational Sector</a> reads the four cells of the partition on this slice.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

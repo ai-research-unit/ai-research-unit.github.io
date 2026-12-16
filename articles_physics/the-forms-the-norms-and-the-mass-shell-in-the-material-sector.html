@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Forms, the Norms and the Mass Shell in the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The biquaternion algebra carries four forms, each read from one of the four general products and each giving one quadratic form when the two arguments are…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-forms-the-norms-and-the-mass-shell-in-the-material-sector"><strong>The Forms, the Norms and the Mass Shell in the Material Sector</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-forms-the-norms-and-the-mass-shell-in-the-material-sector_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The biquaternion algebra carries four forms, each read from one of the four general products and each giving one quadratic form when the two arguments are taken equal: the plain form $P$, the quaternionic form $N$, the Hermitian form $H$ and the Krein form $\mathrm{Kr}$. On the complex algebra the four are distinct in two independent ways: they split into two <em>bilinear</em> forms $\{P,N\}$ and two <em>sesquilinear</em> forms $\{H,\mathrm{Kr}\}$ by the symmetry of the two slots, and into two pairs $\{P,\mathrm{Kr}\}$ and $\{N,H\}$ by the sign of the slot combination that defines them.</p>
+<p>A material element is a four-momentum $\tilde P_\Phi=ip_0e_t+\vec p$ on the anti-Hermitian slice $\mathbb{B}_\Phi$. This article asks which of the four forms survive as distinct functions there, which pairs collapse, which is a norm in the strict sense, which is the interval, and how the mass shell is cut out of the slice by one of them.</p>
+<p><strong>The result in one line.</strong> On the material slice the four forms collapse to two real quadratic forms up to sign: the positive-definite Euclidean square $H=p_0^{2}+\lvert\vec p\rvert^{2}$, with $P=-H$, and the Lorentzian norm $N=-p_0^{2}+\lvert\vec p\rvert^{2}$, with $\mathrm{Kr}=-N$. Only $H$ is positive definite; only $N$ is multiplicative; the mass shell is the level set $N=-m^{2}$ of the multiplicative form.</p>
+<p><strong>Why the distinction matters.</strong> Calling $N$ "the norm" and then treating it as a norm is a category error: on the material slice $N$ is indefinite and takes the value $0$ on a non-zero cone. Calling $H$ "the interval" and reading its level sets as mass shells is a second error: the level sets of $H$ are three-spheres, not the hyperboloids of a mass shell. The two functions are exchanged by no symmetry of the slice; the table below separates them.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Mathematical Content</th>
+<th>Source Mathematical Article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the four forms and the four algebraic norms</td>
+<td><a href="../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms and the Four Algebraic Norms</a></td>
+</tr>
+<tr>
+<td>the restriction of the four forms and norms to the six subspaces</td>
+<td><a href="../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html">Remarkable Subspaces and the Four General Products, Forms and Norms</a></td>
+</tr>
+<tr>
+<td>the four general products, their symmetries and their relations</td>
+<td><a href="../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html">The Four General Products and Their Relations over the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the null sets and the cones of the four forms</td>
+<td><a href="the-n-norm-mass-angle-and-the-cone.html">The N-Norm, the Mass Angle and the Cone</a></td>
+</tr>
+<tr>
+<td>the multiplicative norm, N-regularity and the criterion for invertibility</td>
+<td><a href="../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html">N-Regularity and N-Degeneracy in the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the sense in which $N$ is and is not a norm</td>
+<td><a href="../articles_maths/comparison-of-norms-and-invertibility.html">Comparison of Norms and Invertibility</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-restriction-rule">The Restriction Rule</h2>
+<p>A material element has $Q_t=ip_0$ and $Q_x,Q_y,Q_z$ real. Substitution in the four forms gives</p>
+<p>$$
+P(\tilde P_\Phi)=Q_t^{2}-(Q_x^{2}+Q_y^{2}+Q_z^{2})=-p_0^{2}-\lvert\vec p\rvert^{2}=-H(\tilde P_\Phi),
+$$</p>
+<p>$$
+N(\tilde P_\Phi)=Q_t^{2}+(Q_x^{2}+Q_y^{2}+Q_z^{2})=-p_0^{2}+\lvert\vec p\rvert^{2},
+$$</p>
+<p>$$
+H(\tilde P_\Phi)=\lvert Q_t\rvert^{2}+\lvert\vec Q\rvert^{2}=p_0^{2}+\lvert\vec p\rvert^{2},
+$$</p>
+<p>$$
+\mathrm{Kr}(\tilde P_\Phi)=\lvert Q_t\rvert^{2}-\lvert\vec Q\rvert^{2}=p_0^{2}-\lvert\vec p\rvert^{2}=-N(\tilde P_\Phi).
+$$</p>
+<p>The four computations use only two facts: the scalar coefficient is $ip_0$, whose square is $-p_0^{2}$ and whose modulus square is $p_0^{2}$; and the vector coefficients are real, so their squares are $p_k^{2}$ and their modulus squares are $p_k^{2}$.</p>
+<p><strong>The collapse.</strong> On the material slice the four forms are <em>not</em> four functions. They are two, each with its sign:</p>
+<p>$$
+H=P\text{ up to sign }(P=-H),\qquad N=\mathrm{Kr}\text{ up to sign }(\mathrm{Kr}=-N).
+$$</p>
+<p>The two slots of the general product that distinguish a sesquilinear from a bilinear form act on the slice by a sign only: the coefficient conjugation of a real vector coefficient fixes it, and the coefficient conjugation of $ip_0$ negates it. Once the slot is read on a real form, "bilinear" and "sesquilinear" are the same function of the real coordinates; the distinction is a complex-algebra fact that the slice does not see.</p>
+<p><strong>The two independent quadratics.</strong> What remains is the pair</p>
+<p>$$
+H(\tilde P_\Phi)=p_0^{2}+\lvert\vec p\rvert^{2},\qquad N(\tilde P_\Phi)=-p_0^{2}+\lvert\vec p\rvert^{2}.
+$$</p>
+<p>They are related by</p>
+<p>$$
+H(\tilde P_\Phi)+N(\tilde P_\Phi)=2p_0^{2},\qquad H(\tilde P_\Phi)-N(\tilde P_\Phi)=2\lvert\vec p\rvert^{2},
+\qquad P+N=2(\mathrm{Sc}\,\tilde P_\Phi)^{2}.
+$$</p>
+<p>So $H$ and $N$ together recover the energy square and the momentum square separately; neither alone does. This is the algebraic reason both are needed: one is the Euclidean amplitude, the other the interval.</p>
+<p><strong>Polarizations.</strong> The two surviving forms have the polarizations</p>
+<p>$$
+H(\tilde P_\Phi,\tilde P'_\Phi)=p_0q_0+\vec p\cdot\vec q,\qquad
+N(\tilde P_\Phi,\tilde P'_\Phi)=-p_0q_0+\vec p\cdot\vec q,
+$$</p>
+<p>and correspondingly $P(\tilde P_\Phi,\tilde P'_\Phi)=-(p_0q_0+\vec p\cdot\vec q)$, $\mathrm{Kr}(\tilde P_\Phi,\tilde P'_\Phi)=p_0q_0-\vec p\cdot\vec q$. On the material slice the Hermitian and quaternionic pairings are real symmetric bilinear forms; the "conjugate" in the Hermitian slot has become a sign, so the pairing is symmetric. The factor of two between the bracket and the norm is the polarization convention of the source.</p>
+<h2 id="the-gram-matrices-and-the-inertias">The Gram Matrices and the Inertias</h2>
+<p>In the real basis $(ie_t,\vec e_x,\vec e_y,\vec e_z)$ the matrices are diagonal:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>form</th>
+<th>value</th>
+<th>diagonal</th>
+<th>inertia</th>
+<th>null set in $\mathbb{B}_\Phi$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H$</td>
+<td>$p_0^{2}+\lvert\vec p\rvert^{2}$</td>
+<td>$(1,1,1,1)$</td>
+<td>$(4,0)$</td>
+<td>$\{0\}$</td>
+</tr>
+<tr>
+<td>$P=-H$</td>
+<td>$-p_0^{2}-\lvert\vec p\rvert^{2}$</td>
+<td>$(-1,-1,-1,-1)$</td>
+<td>$(0,4)$</td>
+<td>$\{0\}$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>$-p_0^{2}+\lvert\vec p\rvert^{2}$</td>
+<td>$(-1,1,1,1)$</td>
+<td>$(3,1)$</td>
+<td>the light cone $\mathcal N_\Phi$</td>
+</tr>
+<tr>
+<td>$\mathrm{Kr}=-N$</td>
+<td>$p_0^{2}-\lvert\vec p\rvert^{2}$</td>
+<td>$(1,-1,-1,-1)$</td>
+<td>$(1,3)$</td>
+<td>the light cone $\mathcal N_\Phi$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The null sets are read off the inertia: a definite form vanishes only at the origin, and the two forms with inertia $(3,1)$ and $(1,3)$ vanish on the same cone,</p>
+<p>$$
+\mathcal N_\Phi=\bigl\{\tilde P_\Phi\in\mathbb{B}_\Phi\setminus\{0\}\ :\ N(\tilde P_\Phi)=0\bigr\}
+=\bigl\{i p_0e_t+\vec p\ :\ p_0^{2}=\lvert\vec p\rvert^{2}\bigr\},
+$$</p>
+<p>the light cone of the material sector. It is a three-dimensional double cone in the four-dimensional slice. The null set of $P$ and that of $H$ are the origin alone: the one negative-definite and the one positive-definite form have no non-trivial cone.</p>
+<p><strong>The sign pattern is the signature.</strong> The four diagonal patterns are exactly the four inertias of a real quadratic form in four variables: $(4,0)$, $(0,4)$, $(3,1)$ and $(1,3)$. The material slice therefore carries, in the four forms, all four signature types on $\mathbb{R}^{4}$; the choice of form is the choice of signature. The two "physical" forms are the indefinite pair; the two definite forms are its Euclidean companion and its negative.</p>
+<h2 id="which-form-is-a-norm">Which Form Is a Norm</h2>
+<p><strong>The strict sense.</strong> A norm in the analytic sense is a real non-negative function on a real vector space, positive on non-zero elements, homogeneous of degree one and subadditive. A quadratic form defines a norm by $\lVert x\rVert=\sqrt{F(x)}$ exactly when $F$ is positive definite. Among the four forms on the material slice only one qualifies:</p>
+<p>$$
+H(\tilde P_\Phi)=p_0^{2}+\lvert\vec p\rvert^{2}&gt;0\quad(\tilde P_\Phi\ne0),\qquad
+\lVert\tilde P_\Phi\rVert_H=\sqrt{p_0^{2}+\lvert\vec p\rvert^{2}},
+$$</p>
+<p>the Euclidean four-norm of the coordinates $(p_0,p_1,p_2,p_3)$. It is the amplitude norm: it is the square root of a sum of four real squares, and its unit sphere is the three-sphere $p_0^{2}+\lvert\vec p\rvert^{2}=1$.</p>
+<p><strong>$P$ is not a norm, and neither is $N$ or $\mathrm{Kr}$.</strong> $P=-H$ is negative definite and so its square root is not real on non-zero elements. $N$ and $\mathrm{Kr}=-N$ are indefinite: $N(ie_t)=-1$ and $N(\vec e_x)=+1$, so neither is non-negative. The presence of a non-zero null cone $\mathcal N_\Phi$ alone excludes both from being norms: a norm vanishes only at the origin.</p>
+<p><strong>$H$ is not multiplicative.</strong> The multiplicative property of the quaternionic norm is special to $N$; the Euclidean form does not share it. Take $\tilde P_\Phi=ie_t+\vec e_x$. Then</p>
+<p>$$
+H(\tilde P_\Phi)=1+1=2,\qquad \tilde P_\Phi^{2}=-2e_t+2i\vec e_x, 
+$$</p>
+<p>so $H(\tilde P_\Phi)=2$ but $H(\tilde P_\Phi^{2})=4+4=8\ne 4=H(\tilde P_\Phi)^{2}$. With the unit written $1$ the same numbers are $H(i+\vec e_x)=2$ and $H(-2+2i\vec e_x)=8$. The failure is structural: $H$ fails multiplicativity on the slice already for the square of one element, and it fails it for the same reason $N$ succeeds: the cancellation between the scalar square and the vector square does not occur in a sum of squares.</p>
+<p><strong>$N$ is multiplicative but not a norm.</strong> The quaternionic norm satisfies $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$ for all elements of the algebra, hence on the slice. The example above gives $N(ie_t+\vec e_x)=-1+1=0$ and its square has $N=0$ as well, consistent with $0^{2}=0$. Multiplicativity is the property that makes $N$ the <em>quadratic form of the algebra</em>: it is the norm in the algebraist's sense (the composition form of the algebra), not in the analyst's sense (a positive-definite norm on the vector space). The two uses of the word are both in the corpus, and the phrase "the norm is indefinite" is the collision between them.</p>
+<p><strong>Two different questions, two different forms.</strong> The analyst's question — is multiplication continuous, is the algebra normed? — is answered by $H$: the material slice with $H$ is a Euclidean space on which the product is not continuous in the operator-norm sense of a Banach algebra, and in fact the product does not land in the slice. The algebraist's question — what is the multiplicative quadratic form whose vanishing is the zero-divisor locus? — is answered by $N$: $N$ is multiplicative, and $N(\tilde Q)=0$ is exactly the condition that $\tilde Q$ is a zero divisor. The two questions are not rival readings of one form; they are different forms. The algebra is not a normed division algebra, and the material slice is not a normed algebra.</p>
+<p><strong>The zero-divisor reading of $N$.</strong> $N(\tilde P_\Phi)=0$ means $-p_0^{2}+\lvert\vec p\rvert^{2}=0$, so $p_0=\pm\lvert\vec p\rvert$: the null elements are the lightlike four-momenta. On the complex algebra the same equation $N(\tilde Q)=0$ is the zero-divisor locus; on the material slice it is the light cone. This is the algebraic identity that makes "lightlike" and "non-invertible" the same predicate on a four-momentum.</p>
+<h2 id="the-mass-shell">The Mass Shell</h2>
+<p><strong>Definition.</strong> Fix a real number $m\ge0$ and cut the material slice by the level set of the multiplicative form:</p>
+<p>$$
+\mathcal S_m=\bigl\{\tilde P_\Phi\in\mathbb{B}_\Phi\ :\ N(\tilde P_\Phi)=-m^{2}\bigr\}
+=\bigl\{i p_0e_t+\vec p\ :\ p_0^{2}-\lvert\vec p\rvert^{2}=m^{2}\bigr\}.
+$$</p>
+<p><strong>The three types of level.</strong> The sign of the level fixes the topology:</p>
+<ul>
+<li>$N=-m^{2}$ with $m&gt;0$: $p_0^{2}-\lvert\vec p\rvert^{2}=m^{2}$, a two-sheeted hyperboloid, with sheets $p_0=+\sqrt{m^{2}+\lvert\vec p\rvert^{2}}$ and $p_0=-\sqrt{m^{2}+\lvert\vec p\rvert^{2}}$. This is the <strong>mass shell</strong> of a particle of mass $m$.</li>
+<li>$N=0$: $p_0^{2}-\lvert\vec p\rvert^{2}=0$, the light cone $\mathcal N_\Phi$: the <strong>massless shell</strong>, the apex included in the algebraic cone and excluded from the momentum space of a travelling massless particle.</li>
+<li>$N=+s^{2}$ with $s&gt;0$: $p_0^{2}-\lvert\vec p\rvert^{2}=-s^{2}$, a one-sheeted hyperboloid, the <strong>spacelike</strong> level. It is not a mass shell: its points have $p_0^{2}&lt;\lvert\vec p\rvert^{2}$.</li>
+</ul>
+<p><strong>The shells are levels of $N$, not of $H$.</strong> The level sets of $H$ are three-spheres $p_0^{2}+\lvert\vec p\rvert^{2}=R^{2}$, which are compact. A mass shell is non-compact: on the positive sheet $p_0$ grows like $\lvert\vec p\rvert$. The two families are transverse; $H$ and $N$ are independent coordinates on the slice. This is the geometric content of the identities $H+N=2p_0^{2}$, $H-N=2\lvert\vec p\rvert^{2}$: the pair $(H,N)$ is a coordinate system on the slice, and a mass shell is a line of constant $N$ in that system.</p>
+<p><strong>The energy on the shell.</strong> The scalar ledger on the shell is $2i p_0$; on the positive sheet $p_0=+\sqrt{m^{2}+\lvert\vec p\rvert^{2}}$, on the negative sheet the opposite. The value of $p_0$ is not a function of $N$ alone: it depends on $\lvert\vec p\rvert$ as well. What the shell fixes is the relation between energy and momentum, not the energy.</p>
+<p><strong>Invariance of the shell.</strong> A congruence $\tilde P_\Phi\mapsto\tilde Q\tilde P_\Phi\tilde Q^{*}$ by an element with $N(\tilde Q)=\pm1$ preserves $N$:</p>
+<p>$$
+N(\tilde Q\tilde P_\Phi\tilde Q^{*})=N(\tilde Q)\,N(\tilde P_\Phi)\,N(\tilde Q^{*})=N(\tilde Q)^{2}N(\tilde P_\Phi)=N(\tilde P_\Phi),
+$$</p>
+<p>because $N(\tilde Q^{*})=\overline{N(\tilde Q)}=N(\tilde Q)$ for real $N(\tilde Q)$. So the congruence group with $N(\tilde Q)=\pm1$ acts on the slice preserving $N$ and hence preserving every mass shell. The unitary subgroup $Q^{*}Q=e_t$ preserves $H$ instead. The two groups are different; the level sets of $N$ are permuted by the first and not by the second in general. The orbit statement — that a mass shell is an orbit of the Lorentz group — belongs to the relativity category and is read there; here the shell is a level set, and the level set is invariant under the congruence group.</p>
+<p><strong>The null cone as the exceptional shell.</strong> At $m=0$ the two sheets meet at the apex. The congruence by a null element ($N(\tilde Q)=0$) does not preserve $N$; it collapses it, and the image of the cone is the apex or a ray. This is the degenerate orbit, and it is why the massless shell is treated separately in the relativity category.</p>
+<p><strong>What the mass shell is not.</strong> It is not a subalgebra (it is a three-dimensional level set, not a linear subspace), it is not a group orbit in the pure algebra (the orbit statement needs the group and is read in the relativity category), and it is not a level of $H$. It is a hyperboloid cut out of the slice by one equation, and its two sheets are distinguished by the sign of the imaginary scalar $p_0$.</p>
+<h2 id="the-four-forms-on-the-slice-against-the-four-forms-on-the-algebra">The Four Forms on the Slice Against the Four Forms on the Algebra</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>complex form</th>
+<th>type on $\mathbb{B}$</th>
+<th>restriction to $\mathbb{B}_\Phi$</th>
+<th>type after restriction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$P$</td>
+<td>bilinear</td>
+<td>$-H=-p_0^{2}-\lvert\vec p\rvert^{2}$</td>
+<td>bilinear, negative definite</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>bilinear</td>
+<td>$-p_0^{2}+\lvert\vec p\rvert^{2}$</td>
+<td>bilinear, indefinite, multiplicative</td>
+</tr>
+<tr>
+<td>$H$</td>
+<td>sesquilinear</td>
+<td>$p_0^{2}+\lvert\vec p\rvert^{2}$</td>
+<td>real symmetric, positive definite</td>
+</tr>
+<tr>
+<td>$\mathrm{Kr}$</td>
+<td>sesquilinear</td>
+<td>$p_0^{2}-\lvert\vec p\rvert^{2}$</td>
+<td>real symmetric, indefinite</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two things are lost in the restriction and one is gained. Lost: the distinction between bilinear and sesquilinear (the list is four real quadratics, not two of each type), and the independence of the $N$-pair from the $H$-pair (there are two functions, not four). Gained: the definite signature of the Hermitian form becomes a Euclidean norm, and the sign of the scalar square becomes the signature of the Lorentzian norm. The informational sector is the other restriction: there $H=P$ with a <em>plus</em> sign and $N=\mathrm{Kr}$, and the state slice is the affine hyperplane $2\mathrm{Sc}=1$, not a linear form level. The two restriction tables are compared in <a href="the-forms-the-norms-and-the-state-slice-in-the-informational-sector.html">The Forms, the Norms and the State Slice in the Informational Sector</a>.</p>
+<h2 id="the-limits">The Limits</h2>
+<ul>
+<li>The forms are algebraic functions of an element. They carry no dynamics, no equation of motion, no stress tensor and no coupling. $N=-m^{2}$ is a constraint on an element, not a derivation of a dispersion relation.</li>
+<li>The mass shell here is the level set of $N$ in the four-dimensional material slice. The statement that it is an orbit of the Lorentz group, the sign of the energy and the invariance of the orientation belong to <em>Biquaternion Universe Relativity</em>; they are not proved by a level set computation.</li>
+<li>The word "norm" is used in two senses in the corpus, and the article keeps them apart: $H$ is a positive-definite norm, $N$ is the multiplicative quadratic form. Neither statement implies the other.</li>
+<li>The values of the forms are coordinate expressions. Only the sign of the level ($-m^{2}$, $0$, $+s^{2}$) and the invariant $N$ are independent of the basis; the split into energy and momentum depends on the chosen central line.</li>
+<li>The restriction to the material slice is a restriction on elements, not on functions. A function defined on the whole algebra restricts to the slice by substitution, and the four forms of a general element are still four independent functions; the collapse of the pairs happens only when the element lies in the slice.</li>
+</ul>
+<h2 id="the-interpretations">The Interpretations</h2>
+<h3 id="i15ad-math188-is-the-amplitude-norm-and-math189-is-the-interval">I.15.ad — $H$ Is the Amplitude Norm and $N$ Is the Interval</h3>
+<p>On the material slice the Hermitian form $H=p_0^{2}+\lvert\vec p\rvert^{2}$ is positive definite and the quaternionic form $N=-p_0^{2}+\lvert\vec p\rvert^{2}$ is indefinite. $H$ is the square of the Euclidean length of the four coordinates: the amplitude norm, whose unit sphere is a three-sphere. $N$ is the interval: the unique multiplicative quadratic form, whose level sets are hyperboloids and whose zero set is the light cone. Reading $H$ as the interval gives spheres where the physics has hyperboloids; reading $N$ as the norm gives a norm that is negative on $ie_t$ and zero on a non-zero lightlike element.</p>
+<h3 id="i15ae-on-the-material-slice-the-four-forms-are-two-with-their-signs">I.15.ae — On the Material Slice the Four Forms Are Two, With Their Signs</h3>
+<p>Because a material element has an imaginary scalar coefficient and real vector coefficients, the coefficient conjugation acts on it by a sign only. The bilinear/sesquilinear distinction collapses, and the four forms become $P=-H$, $N$, $H$, $\mathrm{Kr}=-N$. The table of the four inertias $(4,0)$, $(0,4)$, $(3,1)$, $(1,3)$ is then the complete list of signature types on $\mathbb{R}^{4}$: the algebra's four forms are the four signatures, and the choice of form is the choice of signature. On the informational slice the collapse is with a plus sign ($H=P$, $N=\mathrm{Kr}$), so the phenomenon is a property of real forms, not of the material slice alone.</p>
+<h3 id="i15af-only-math208-is-multiplicative-and-only-math209-is-a-norm">I.15.af — Only $N$ Is Multiplicative and Only $H$ Is a Norm</h3>
+<p>The two properties that the word "norm" can mean are carried by two different forms. $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$ holds for all elements and is what makes $N$ the composition form of the algebra; it does not make $N$ non-negative. $H&gt;0$ on non-zero elements of the slice is what makes $H$ a norm; it does not make $H$ multiplicative, as $H((ie_t+\vec e_x)^{2})=8\ne 4=H(ie_t+\vec e_x)^{2}$ shows. The algebra is not a normed algebra in either reading, and the material slice is not a normed subalgebra.</p>
+<h3 id="i15ag-the-mass-shell-is-a-level-of-math217-and-its-sheets-are-the-sign-of-the-central-coordinate">I.15.ag — The Mass Shell Is a Level of $N$ and Its Sheets Are the Sign of the Central Coordinate</h3>
+<p>The equation of the shell is $N=-m^{2}$, that is $p_0^{2}-\lvert\vec p\rvert^{2}=m^{2}$. Its two sheets are $p_0=+\sqrt{m^{2}+\lvert\vec p\rvert^{2}}$ and $p_0=-\sqrt{m^{2}+\lvert\vec p\rvert^{2}}$; the sign of the imaginary scalar $p_0$ distinguishes them. The level $N=0$ is the light cone, the massless shell; the level $N=+s^{2}$ is the spacelike one-sheeted hyperboloid and is not a mass shell. The mass shell is non-compact, while the level sets of $H$ are compact three-spheres; the two are transverse and $(H,N)$ is a coordinate chart on the slice.</p>
+<h3 id="i15ah-the-null-cone-makes-lightlike-and-non-invertible-the-same-predicate">I.15.ah — The Null Cone Makes "Lightlike" and "Non-Invertible" the Same Predicate</h3>
+<p>$N(\tilde P_\Phi)=0$ is both the zero-divisor condition of the algebra and the light-cone condition of the four-momentum. On the material slice the equivalence reads $p_0^{2}=\lvert\vec p\rvert^{2}$, and it says the non-invertible four-momenta are exactly the null ones. This is the form-level version of the statement that the characteristic set of the d'Alembertian is the zero-divisor cone; the operator reading is in <a href="the-analysis-the-transform-and-the-singular-sets-in-the-material-sector.html">The Analysis, the Transform and the Singular Sets in the Material Sector</a>.</p>
+<h3 id="i15ai-the-congruence-group-preserves-math229-and-the-unitary-group-preserves-math230">I.15.ai — The Congruence Group Preserves $N$ and the Unitary Group Preserves $H$</h3>
+<p>A congruence $\tilde P_\Phi\mapsto\tilde Q\tilde P_\Phi\tilde Q^{*}$ with $N(\tilde Q)=\pm1$ preserves $N$ because $N$ is multiplicative and $N(\tilde Q^{*})=N(\tilde Q)$; it permutes the mass shells. The unitary subgroup $Q^{*}Q=e_t$ preserves $H$; it does not in general preserve $N$. The two invariances are not two descriptions of one group: they are two groups, one attached to the interval and one attached to the Euclidean amplitude.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>On the material slice the four forms collapse to two: $H=p_0^{2}+\lvert\vec p\rvert^{2}$, with $P=-H$; and $N=-p_0^{2}+\lvert\vec p\rvert^{2}$, with $\mathrm{Kr}=-N$.</li>
+<li>The Gram matrices in $(ie_t,\vec e_x,\vec e_y,\vec e_z)$ are diagonal with inertias $(4,0)$, $(0,4)$, $(3,1)$, $(1,3)$; the null cone is the light cone for the two indefinite forms and $\{0\}$ for the two definite ones.</li>
+<li>$H$ is the only positive-definite form and the only norm in the analytic sense; it is not multiplicative.</li>
+<li>$N$ is the unique multiplicative quadratic form; it is indefinite and vanishes on the light cone, so it is not a norm in the analytic sense.</li>
+<li>The mass shell is the level $N=-m^{2}$, i.e. $p_0^{2}-\lvert\vec p\rvert^{2}=m^{2}$; $m=0$ is the light cone, and positive levels are spacelike hyperboloids.</li>
+<li>The congruence group with $N(\tilde Q)=\pm1$ preserves $N$ and permutes the shells; the unitary group preserves $H$.</li>
+<li>$H+N=2p_0^{2}$ and $H-N=2\lvert\vec p\rvert^{2}$, so $(H,N)$ are coordinates on the slice.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$P,N,H,\mathrm{Kr}$</td>
+<td>the four forms: plain, quaternionic, Hermitian, Krein</td>
+</tr>
+<tr>
+<td>$\tilde P_\Phi=ip_0e_t+\vec p$</td>
+<td>a material element, four-momentum $(p_0,\vec p)$</td>
+</tr>
+<tr>
+<td>$H=p_0^{2}+\lvert\vec p\rvert^{2}$</td>
+<td>the Hermitian form, positive definite</td>
+</tr>
+<tr>
+<td>$N=-p_0^{2}+\lvert\vec p\rvert^{2}$</td>
+<td>the quaternionic norm, Lorentzian, multiplicative</td>
+</tr>
+<tr>
+<td>$\mathrm{Kr}=-N$, $P=-H$</td>
+<td>the Krein and plain forms on the slice</td>
+</tr>
+<tr>
+<td>$\mathcal N_\Phi$</td>
+<td>the light cone $\{N=0\}$, the zero-divisor cone in the slice</td>
+</tr>
+<tr>
+<td>$\mathcal S_m$</td>
+<td>the mass shell $N=-m^{2}$</td>
+</tr>
+<tr>
+<td>$\mathcal S_0$</td>
+<td>the massless shell, the light cone</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<p><a href="the-forms-the-norms-and-the-state-slice-in-the-informational-sector.html">The Forms, the Norms and the State Slice in the Informational Sector</a> gives the other restriction, where $H=P$ and $N=\mathrm{Kr}$ with a plus sign. <a href="the-n-norm-mass-angle-and-the-cone.html">The N-Norm, the Mass Angle and the Cone</a> treats the norm and the cone on the whole algebra in detail. <a href="the-element-and-the-conjugations-in-the-material-sector.html">The Element and the Conjugations in the Material Sector</a> sets up the slice and its two ledgers. <a href="the-carriers-the-operators-and-the-zero-divisor-cone-in-the-material-sector.html">The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector</a> reads the null cone as the singular locus of the two-sided action. <a href="the-two-sectors-the-hermitian-split-and-the-four-bridges.html">The Two Sectors: The Hermitian Split and the Four Bridges</a> states the passage between the two sectors by multiplication by $i$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

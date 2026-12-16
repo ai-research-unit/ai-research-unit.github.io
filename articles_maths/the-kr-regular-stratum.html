@@ -102,7 +102,7 @@ $$</p>
 <p><strong>Proposition (the sign is the sign of the line).</strong> The line $\mathbb{C}\tilde Q$ is positive definite exactly in the positive region and negative definite exactly in the negative region. The line carries the sign of the norm, and no other sign occurs.</p>
 <p><strong>Corollary (what the positive region excludes).</strong> Every positive element has $Q_t\neq0$ and is non-zero; every negative element has $\vec Q\neq0$.</p>
 <p><em>Proof.</em> $|Q_t|&gt;\lVert\vec Q\rVert\ge0$ gives $Q_t\neq0$; $|Q_t|&lt;\lVert\vec Q\rVert$ gives $\vec Q\neq0$. The origin has value $0$ and lies in neither region.</p>
-<p><strong>Remark (the sector is the set of non-isotropic elements).</strong> An element is isotropic when its line is totally isotropic, that is, when the form vanishes identically on the line; the sector is exactly the complement of that set. The word regular is used in the metric sense of the main article, not in the ring-theoretic sense of a non-zero-divisor.</p>
+<p><strong>Remark (the stratum is the set of non-isotropic elements).</strong> An element is isotropic when its line is totally isotropic, that is, when the form vanishes identically on the line; the stratum is exactly the complement of that set. The word regular is used in the metric sense of the main article, not in the ring-theoretic sense of a non-zero-divisor.</p>
 <h2 id="the-two-signs">The Two Signs</h2>
 <p><strong>Theorem (the positive region).</strong> The map</p>
 <p>$$
@@ -123,9 +123,9 @@ $$</p>
 <p><strong>Corollary (the topologies differ).</strong> The two regions are both of real dimension $8$, and they are not homeomorphic: their homotopy types are $S^1$ and $S^5$. They are the two components of the regular set, and the regular set is not connected.</p>
 <p><strong>Theorem (homogeneity).</strong> For $c&gt;0$ the level set $\{\langle\tilde Q\rangle_{\natural*}=c\}$ is a single orbit of $\mathrm{U}(1,3)$, isomorphic to $\mathrm{U}(1,3)/\mathrm{U}(3)$; for $c&lt;0$ it is a single orbit, isomorphic to $\mathrm{U}(1,3)/\mathrm{U}(1,2)$.</p>
 <p><em>Proof.</em> Two vectors of equal non-zero value are carried one to the other by an isometry of the form, by Witt's theorem. The stabiliser of a positive vector is the $*$-unitary group of its orthogonal complement, which is negative definite of complex dimension three, hence $\mathrm{U}(3)$; the stabiliser of a negative vector is the $*$-unitary group of a complement of inertia $(1,2)$, hence $\mathrm{U}(1,2)$. The dimensions agree: $\dim_{\mathbb{R}}\mathrm{U}(1,3)=16$, $\dim_{\mathbb{R}}\mathrm{U}(3)=\dim_{\mathbb{R}}\mathrm{U}(1,2)=9$, and $16-9=7$ is the real dimension of a level set.</p>
-<p><strong>Corollary (the sector is not one orbit).</strong> The regular sector is a union of level sets and therefore of infinitely many orbits; the invariant that separates them is the value of the norm, and it is the only continuous invariant of the sector under the isometry group.</p>
+<p><strong>Corollary (the stratum is not one orbit).</strong> The regular stratum is a union of level sets and therefore of infinitely many orbits; the invariant that separates them is the value of the norm, and it is the only continuous invariant of the stratum under the isometry group.</p>
 <h2 id="geometry">Geometry</h2>
-<p><strong>Theorem (open and dense).</strong> The sector $\mathbb{B}^{\natural*}$ is open and dense in $\mathbb{B}$, of real dimension $8$. Its complement $\mathcal K$ is closed, of empty interior and of real codimension one, and it is the common boundary</p>
+<p><strong>Theorem (open and dense).</strong> The stratum $\mathbb{B}^{\natural*}$ is open and dense in $\mathbb{B}$, of real dimension $8$. Its complement $\mathcal K$ is closed, of empty interior and of real codimension one, and it is the common boundary</p>
 <p>$$
 \partial\mathbb{B}^{\natural*}_+=\partial\mathbb{B}^{\natural*}_-=\mathcal K .
 $$</p>
@@ -134,7 +134,7 @@ $$</p>
 <p><strong>Remark (neither region is convex).</strong> The positive elements $e_t$ and $-e_t$ have the zero element as midpoint, and the negative elements $\vec e_x$ and $-\vec e_x$ do the same. Convexity fails in the strongest way in both regions.</p>
 <p><strong>Remark (the Krein cone).</strong> The closure of the positive region is the Krein cone $P_K=\{|Q_t|\ge\lVert\vec Q\rVert\}$, closed and star-shaped with respect to the origin, neither convex nor pointed; it is <em>Kr-Regularity and Degeneracy in the Biquaternion Algebra</em>, §<em>The Krein Cone</em>, and its boundary structure is <em>The Krein Level Sets and the Hyperbolic Structure</em>.</p>
 <h2 id="multiplication-and-inversion">Multiplication and Inversion</h2>
-<p><strong>Theorem (the sector is not closed under multiplication).</strong> The product of two regular elements can be positive, negative or null.</p>
+<p><strong>Theorem (the stratum is not closed under multiplication).</strong> The product of two regular elements can be positive, negative or null.</p>
 <p><em>Proof.</em> Four witnesses.</p>
 <ul>
 <li><strong>Positive times positive, negative product.</strong> $\tilde Q=e_t+\tfrac12\vec e_x$ is positive, with value $\tfrac34$, and
@@ -158,8 +158,8 @@ $$</p>
 $$
 \langle\tilde Q^{-1}\rangle_{\natural*}=\frac{|Q_t|^2-\lVert\vec Q\rVert^2}{\lvert\langle\tilde Q\rangle_{\natural}\rvert^2}.
 $$</p>
-<p><strong>Corollary (the sector is inversion-stable).</strong> The regular sector is stable under inversion wherever inversion is defined, and each sign region is stable as well: inversion preserves the sign and rescales the value by a positive factor. The positive region is a <strong>symmetric subset of the group of invertibles</strong> — closed under inversion, not closed under multiplication. The negative region contains zero divisors, on which inversion is undefined, and on its units it is inversion-stable.</p>
-<p><strong>Remark (the group actions).</strong> The sector is stable under $\mathbb{C}^{\times}$ and under the Krein isometry group $\mathrm{U}(1,3)$, which preserves the value. It is not stable under the group of invertibles acting by similarity: the conjugation of §<em>Why There Is No Spectral Split</em> moves an element of the negative region to another value.</p>
+<p><strong>Corollary (the stratum is inversion-stable).</strong> The regular stratum is stable under inversion wherever inversion is defined, and each sign region is stable as well: inversion preserves the sign and rescales the value by a positive factor. The positive region is a <strong>symmetric subset of the group of invertibles</strong> — closed under inversion, not closed under multiplication. The negative region contains zero divisors, on which inversion is undefined, and on its units it is inversion-stable.</p>
+<p><strong>Remark (the group actions).</strong> The stratum is stable under $\mathbb{C}^{\times}$ and under the Krein isometry group $\mathrm{U}(1,3)$, which preserves the value. It is not stable under the group of invertibles acting by similarity: the conjugation of §<em>Why There Is No Spectral Split</em> moves an element of the negative region to another value.</p>
 <h2 id="relation-to-the-algebraic-partition">Relation to the Algebraic Partition</h2>
 <p><strong>Theorem (positive implies invertible).</strong> If $\langle\tilde Q\rangle_{\natural*}&gt;0$ then $\tilde Q$ is invertible in the plain product.</p>
 <p><em>Proof.</em> Positivity gives $|Q_t|&gt;\lVert\vec Q\rVert$, hence $Q_t\neq0$. If $\tilde Q$ were a zero divisor, then $\langle\tilde Q\rangle_{\natural}=0$, so $Q_t^2=-\sum_kQ_k^2$ and
@@ -167,13 +167,13 @@ $$
 |Q_t|^2=\Bigl|\sum_kQ_k^2\Bigr|\le\sum_k|Q_k|^2=\lVert\vec Q\rVert^2,
 $$
 in contradiction with positivity. A non-zero element that is not a zero divisor is invertible.</p>
-<p><strong>Theorem (the zero divisors of the sector).</strong> The zero divisors of the regular sector are exactly the zero divisors that are not doubly null,</p>
+<p><strong>Theorem (the zero divisors of the stratum).</strong> The zero divisors of the regular stratum are exactly the zero divisors that are not doubly null,</p>
 <p>$$
 \mathcal Z\cap\mathbb{B}^{\natural*}=\mathcal Z\setminus\mathcal K_{\mathrm d},
 $$</p>
 <p>and they all lie in the negative region.</p>
-<p><em>Proof.</em> By <em>Kr-Regularity and Degeneracy in the Biquaternion Algebra</em>, §<em>The degeneracy case: the null set</em>, an algebraic-null element has non-positive Krein norm, with equality exactly on the doubly null Peirce lines. So a zero divisor has negative or zero Krein norm; it is in the regular sector exactly when the value is negative, and then it is not doubly null. Conversely a zero divisor that is not doubly null has negative value and lies in the sector.</p>
-<p><strong>The sector against the algebraic partition.</strong></p>
+<p><em>Proof.</em> By <em>Kr-Regularity and Degeneracy in the Biquaternion Algebra</em>, §<em>The degeneracy case: the null set</em>, an algebraic-null element has non-positive Krein norm, with equality exactly on the doubly null Peirce lines. So a zero divisor has negative or zero Krein norm; it is in the regular stratum exactly when the value is negative, and then it is not doubly null. Conversely a zero divisor that is not doubly null has negative value and lies in the stratum.</p>
+<p><strong>The stratum against the algebraic partition.</strong></p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -196,14 +196,14 @@ $$</p>
 </tbody>
 </table></div>
 <p>The pair is $(\langle\tilde Q\rangle_{\natural*},\langle\tilde Q\rangle_{\natural})$.</p>
-<p><strong>Corollary (the sector meets every algebraic class except the origin).</strong> The regular sector contains positive units, negative units and negative zero divisors. The origin, which is neither an invertible element nor a zero divisor, is the only algebraic class it misses, and the origin lies in the degenerate stratum.</p>
-<p><strong>Remark (the sector is not the group of invertibles).</strong> The group of invertibles is the union of the positive region and the negative units; it is strictly larger than the positive region and strictly smaller than the sector. The difference is the negative zero divisors, on which the two partitions disagree.</p>
+<p><strong>Corollary (the stratum meets every algebraic class except the origin).</strong> The regular stratum contains positive units, negative units and negative zero divisors. The origin, which is neither an invertible element nor a zero divisor, is the only algebraic class it misses, and the origin lies in the degenerate stratum.</p>
+<p><strong>Remark (the stratum is not the group of invertibles).</strong> The group of invertibles is the union of the positive region and the negative units; it is strictly larger than the positive region and strictly smaller than the stratum. The difference is the negative zero divisors, on which the two partitions disagree.</p>
 <h2 id="comparison-with-the-degenerate-stratum">Comparison with the degenerate stratum</h2>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th></th>
-<th>regular sector</th>
+<th>regular stratum</th>
 <th>degenerate stratum</th>
 </tr>
 </thead>
@@ -255,13 +255,13 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The two sectors exhaust the algebra.</strong> $\mathbb{B}=\mathbb{B}^{\natural*}\uplus\mathcal K$, and the partition is by the value alone. The comparison of the algebraic classes inside each sector is the content of the two articles: here the classes are separated by the sign, there by the algebraic norm.</p>
+<p><strong>The two strata exhaust the algebra.</strong> $\mathbb{B}=\mathbb{B}^{\natural*}\uplus\mathcal K$, and the partition is by the value alone. The comparison of the algebraic classes inside each stratum is the content of the two articles: here the classes are separated by the sign, there by the algebraic norm.</p>
 <h2 id="consequences">Consequences</h2>
 <p><strong>Left multiplication.</strong> If $\tilde Q$ is positive it is invertible, and $L_{\tilde Q}$ is a bijection of complex rank $4$. If $\tilde Q$ is negative, $L_{\tilde Q}$ has rank $4$ when $\tilde Q$ is invertible and rank $2$ when it is a zero divisor, by <em>The Four General Products and Their Relations over the Biquaternion Algebra</em>, §<em>The Annihilators</em>. The rank therefore follows the algebraic norm and not the Krein sign.</p>
 <p><strong>The two-sided operator.</strong> The operator $\mathrm{Sd}_{\tilde Q}(X)=\tilde QX\tilde Q^{*}$ is singular exactly on the algebraic null cone, by <em>Relations between the N Norm and Spectral Regularity and Degeneracy</em>, §<em>The Two-Sided Operator</em>. On the positive region it is invertible throughout; on the negative region it is invertible exactly on the negative units and singular on the negative zero divisors.</p>
 <p><strong>The polar decomposition.</strong> The modulus–unit decomposition $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U$ requires $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}=\langle\tilde Q\rangle_{\natural}$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}\neq0$, so it exists exactly on the group of invertibles. It therefore exists throughout the positive region, and on the negative region exactly off the zero divisors. The decomposition itself is <em>The Complete Polar Decomposition of an N-Regular Biquaternion</em>.</p>
-<p><strong>The adjoint.</strong> The Krein adjoint is defined for every element, because the form is non-degenerate, so the sector imposes no restriction on it; the operator theory is <em>J-Self-Adjoint and J-Unitary Operators on the General Quaternionic Sesqualgebra</em>.</p>
-<p><strong>The level sets.</strong> The sector is the union of the level sets $\{\langle\tilde Q\rangle_{\natural*}=c\}$ over $c\neq0$, each a homogeneous space, the positive ones of type $\mathrm{U}(1,3)/\mathrm{U}(3)$ and the negative ones of type $\mathrm{U}(1,3)/\mathrm{U}(1,2)$. Their topology is <em>The Krein Level Sets and the Hyperbolic Structure</em>, and the positive family is the complex hyperbolic ball.</p>
+<p><strong>The adjoint.</strong> The Krein adjoint is defined for every element, because the form is non-degenerate, so the stratum imposes no restriction on it; the operator theory is <em>J-Self-Adjoint and J-Unitary Operators on the General Quaternionic Sesqualgebra</em>.</p>
+<p><strong>The level sets.</strong> The stratum is the union of the level sets $\{\langle\tilde Q\rangle_{\natural*}=c\}$ over $c\neq0$, each a homogeneous space, the positive ones of type $\mathrm{U}(1,3)/\mathrm{U}(3)$ and the negative ones of type $\mathrm{U}(1,3)/\mathrm{U}(1,2)$. Their topology is <em>The Krein Level Sets and the Hyperbolic Structure</em>, and the positive family is the complex hyperbolic ball.</p>
 <h2 id="summary">Summary</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -309,7 +309,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The sector is the metric interior and exterior of the null set, taken together. It carries two signs, two topologies and three algebraic classes, and it is the whole of the algebra on which the Krein norm is a genuine measure: the positive region is the inside of the cone, the negative region the outside, and the null set between them is the degenerate stratum.</p>
+<p>The stratum is the metric interior and exterior of the null set, taken together. It carries two signs, two topologies and three algebraic classes, and it is the whole of the algebra on which the Krein norm is a genuine measure: the positive region is the inside of the cone, the negative region the outside, and the null set between them is the degenerate stratum.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
