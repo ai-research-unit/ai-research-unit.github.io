@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Massless Regime — Biquaternion Universe</title>
+  <title>The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime) — Biquaternion Universe</title>
   <meta name="description" content="This entry reads the stratum on which the spectral splitting survives and the norm does not.">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
@@ -71,8 +71,8 @@
   <div class="page-wrap">
     <main class="article">
       <div class="article-body">
-        <h1 id="the-massless-regime"><strong>The Massless Regime</strong></h1>
-<p>----&gt; <a href="../articles_physics_simplified/the-massless-regime_simplified.html">Simplified version of this article</a></p>
+        <h1 id="the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements-the-massless-regime"><strong>The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime)</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements_simplified.html">Simplified version of this article</a></p>
 
 
 <h2 id="introduction">Introduction</h2>
@@ -89,6 +89,7 @@ $$</p>
 <p>The material part of the stratum is the light cone with its apex removed, of real dimension three. The sum of two null momenta is massive unless they are parallel, and the invariant mass is a function of the angle between them: $m^{2}=2E_1E_2(1-\cos\theta)$. Mass is not carried by either addend; it is carried by the failure of the addition to stay on the cone.</p>
 <p>There the modulus survives and the eigenbasis dies; here the eigenbasis survives and the modulus dies. The two mixed strata are the two ways for a description of an element to fail, and each fails where the other holds.</p>
 <p>The partition entry carries I.10.a to I.10.l, the mass-in-motion entry I.10.m to I.10.x, and the rest-frame entry I.10.y to I.10.ah. This entry carries I.10.ai to I.10.ar.</p>
+<p>The null cone that bounds the stratum, its projectivisation and the massless limit are treated in §§<em>The Null Cone</em> to <em>The Conformal Group</em> below.</p>
 <p>Nothing below is a model of a photon. The stratum is cut on the algebra by two equations. Every name is a reading of the part of it that the material slice reaches, and §<em>The Limits</em> states what the readings do not carry.</p>
 <h2 id="the-source-table">The Source Table</h2>
 <div class="table-scroll"><table>
@@ -146,8 +147,8 @@ $$</p>
 </tbody>
 </table></div>
 <p>The remaining rows supply what the entry uses and does not build: the eigenbasis on the spectrally regular part, the projective geometry of the null quadric, the idempotent calculus of the module, and the exponential with its degenerate boundary.</p>
-<h2 id="the-results-in-brief">The Results in Brief</h2>
-<h3 id="the-sector-in-brief">The Sector, in Brief</h3>
+<h2 id="definition-and-characterisation">Definition and Characterisation</h2>
+<h3 id="definition-and-characterisation-in-brief">Definition and Characterisation, in Brief</h3>
 <p>The stratum is the null cone minus the spectral cone.</p>
 <p>$$
 \Sigma_{01}=\mathcal N\setminus\mathcal S,\qquad
@@ -158,104 +159,6 @@ $$</p>
 <p>Five descriptions coincide. An element of the stratum is: a null element with non-zero vector square; a null element with non-zero scalar part; an element with $\tilde Q^{2}=2Q_t\tilde Q$ and $Q_t\neq0$; a non-zero complex multiple of a primitive idempotent; and an element whose spectrum is $\{\digamma_{\mathrm{scl}},0\}$ with $\digamma_{\mathrm{scl}}\neq0$.</p>
 <p>The dimension is three complex and six real, the same as the spectral stratum and one less than the open stratum in each count. The stratum is Zariski-open and dense in the null cone, smooth, connected, and a cone with its apex removed.</p>
 <p>Over sixty random null elements, built as $Q_t(e_t+\vec\zeta)$ with $\vec\zeta^{2}=e_t$, the norm vanished to $5.2\times10^{-14}$ and the idempotent $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$ satisfied $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ to $2.0\times10^{-15}$.</p>
-<h3 id="the-idempotent-in-brief">The Idempotent, in Brief</h3>
-<p>The element is a scale times a primitive idempotent, and both factors are determined by the element.</p>
-<p>$$
-\tilde Q=\digamma_{\mathrm{scl}}\,\tilde\Pi_{\mathrm{id}},\qquad
-\digamma_{\mathrm{scl}}=2Q_t,\qquad
-\tilde\Pi_{\mathrm{id}}=\frac{\tilde Q}{2Q_t}=\frac{1}{2}\left(e_t+\vec\zeta\right),\qquad
-\vec\zeta=\frac{\vec Q}{Q_t},\qquad
-\vec\zeta^{2}=e_t .
-$$</p>
-<p>The idempotent has trace one half in the scalar part and norm zero.</p>
-<p>$$
-\operatorname{Sc}\tilde\Pi_{\mathrm{id}}=\tfrac12,\qquad
-N(\tilde\Pi_{\mathrm{id}})=0,\qquad
-B^{2}(\tilde\Pi_{\mathrm{id}})=-\tfrac14 .
-$$</p>
-<p>Each null line contains exactly one idempotent. On the line $\mathbb{C}\tilde\Pi_{\mathrm{id}}$ the equation $(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}})^{2}=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ reduces to $\digamma_{\mathrm{scl}}^{2}=\digamma_{\mathrm{scl}}$, whose solutions are $0$ and $1$. Computed: $\digamma_{\mathrm{scl}}=2$ misses idempotence by $1.55$ and $\digamma_{\mathrm{scl}}=i$ by $1.10$.</p>
-<h3 id="the-description-that-survives-in-brief">The Description That Survives, in Brief</h3>
-<p>The spectrum is $\{\digamma_{\mathrm{scl}},0\}$ with distinct roots, so every spectral object exists and is unique.</p>
-<p>$$
-p_{\tilde Q}(X)=X(X-\digamma_{\mathrm{scl}}),\qquad
-e_{+}=\tilde\Pi_{\mathrm{id}},\qquad
-e_{-}=e_t-\tilde\Pi_{\mathrm{id}},\qquad
-\tilde Q=\digamma_{\mathrm{scl}}\,e_{+}+0\cdot e_{-}.
-$$</p>
-<p>The two spectral idempotents are both in the stratum, and they are orthogonal. So the identity decomposes into two null idempotents: $e_t=\tilde\Pi_{\mathrm{id}}+\tilde\Pi_{\mathrm{id}}'$ with $N=1$, $N(\tilde\Pi_{\mathrm{id}})=N(\tilde\Pi_{\mathrm{id}}')=0$.</p>
-<p>The powers are linear in the element.</p>
-<p>$$
-\tilde Q^{n}=\digamma_{\mathrm{scl}}^{\,n-1}\tilde Q,\qquad n\ge1,
-$$</p>
-<p>checked at $\digamma_{\mathrm{scl}}^{6}$ for $n=7$ to $1.9\times10^{-10}$ and at $n=2$ to $8.9\times10^{-15}$.</p>
-<h3 id="the-description-that-fails-in-brief">The Description That Fails, in Brief</h3>
-<p>The modulus is zero and the unit factor diverges.</p>
-<p>$$
-\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{N}=0,\qquad
-\frac{\tilde Q}{\varrho\,e^{i\theta_{\mathrm{pha}}}}\ \text{undefined},\qquad
-N(\tilde Q^{-1})\ \text{undefined}.
-$$</p>
-<p>The element has no inverse and no logarithm.</p>
-<p>$$
-N(\tilde Q\tilde X)=0\ \text{for every }\tilde X,\qquad
-N\bigl(e^{X}\bigr)=e^{2X_t}\neq0\ \text{for every }X .
-$$</p>
-<p>The second identity was checked over thirty random $X$ to $3.4\times10^{-13}$: the image of the exponential misses the null cone entirely, so no logarithm reaches the stratum.</p>
-<p>The flow leaves the cone and never returns.</p>
-<p>$$
-e^{\theta\tilde Q}=e^{\theta Q_t}\left(\cos(\theta B)e_t+\sin(\theta B)\,\vec U\right),\qquad
-N\bigl(e^{\theta\tilde Q}\bigr)=e^{2\theta Q_t}\neq0 ,
-$$</p>
-<p>with $\vec U=\vec Q/B$ and $\vec U^{2}=e_t$. At $\theta=0.3$, $1$, $2$ the gap between the computed norm and $e^{2\theta Q_t}$ was $2.5\times10^{-16}$, $7.1\times10^{-16}$ and $7.2\times10^{-15}$.</p>
-<h3 id="the-operators-and-the-annihilators">The Operators and the Annihilators</h3>
-<p>Both multiplications are $\digamma_{\mathrm{scl}}$ times a projection.</p>
-<p>$$
-L_{\tilde Q}^{2}=\digamma_{\mathrm{scl}} L_{\tilde Q},\qquad
-R_{\tilde Q}^{2}=\digamma_{\mathrm{scl}} R_{\tilde Q},\qquad
-\operatorname{rank}L_{\tilde Q}=\operatorname{rank}R_{\tilde Q}=2,\qquad
-\dim\ker L_{\tilde Q}=\dim\ker R_{\tilde Q}=2 .
-$$</p>
-<p>The two kernels are different planes that meet in one line.</p>
-<p>$$
-\ker L_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',\qquad
-\ker R_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',\qquad
-\ker L_{\tilde Q}\cap\ker R_{\tilde Q}=\mathbb{C}\tilde\Pi_{\mathrm{id}}' .
-$$</p>
-<p>Computed: both ranks are two, the sum of the two kernels is three-dimensional, and the intersection is one-dimensional.</p>
-<p>In the idempotent basis the two operators are diagonal and different.</p>
-<p>$$
-L_{\tilde Q}/\digamma_{\mathrm{scl}}=\operatorname{diag}(1,1,0,0),\qquad
-R_{\tilde Q}/\digamma_{\mathrm{scl}}=\operatorname{diag}(1,0,1,0).
-$$</p>
-<h3 id="the-material-part-in-brief">The Material Part, in Brief</h3>
-<p>On the material sector the norm is one real equation and the stratum is the light cone.</p>
-<p>$$
-\tilde P_\Phi=iEe_t+\vec p_\Phi,\qquad
-N=-E^{2}+\lvert\vec p_\Phi\rvert^{2},\qquad
-B^{2}=\lvert\vec p_\Phi\rvert^{2},
-$$</p>
-<p>so</p>
-<p>$$
-\Sigma_{01}\cap\mathbb{B}_{\Phi}
-=\left\{iE\left(e_t+\vec n\right)\ :\ E\neq0,\ \lvert\vec n\rvert=1\right\},
-$$</p>
-<p>a cone of real dimension three inside a stratum of real dimension six. The idempotent is $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t-i\vec n)$, and it is Hermitian.</p>
-<p><strong>The sum of two null momenta is massive unless they are parallel.</strong></p>
-<p>$$
-N(\tilde P_1+\tilde P_2)=-2E_1E_2\left(1-\cos\theta\right),
-\qquad
-m^{2}=2E_1E_2\left(1-\cos\theta\right),
-$$</p>
-<p>checked over one hundred random pairs to $7.1\times10^{-15}$.</p>
-<h2 id="situation-in-case-of-a-particular-spatial-direction">Situation in Case of a Particular Spatial Direction</h2>
-<p><strong>This section is conditional.</strong> A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. Here the massless equation is already displayed in the projectors, and the banner names the axis those projectors cost.</p>
-<h3 id="the-oriented-orthonormal-basis">The Oriented Orthonormal Basis</h3>
-<p>The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the equation above is an operator array and the mass is the off-diagonal entry that couples the two values. At $\nu_m=0$ each value decouples, and the two ideals are the two independent one-sided equations.</p>
-<h3 id="the-peirce-basis">The Peirce Basis</h3>
-<p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
-<p>The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
-<p><strong>Where the chain is stated.</strong> The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in <a href="the-dirac-field-in-a-particular-spatial-direction.html">the Dirac field in a particular spatial direction</a>; this section is its instance in the present article and cites it rather than re-deriving it.</p>
-<h2 id="the-sector">The Sector</h2>
 <p>In the potency vocabulary the cone splits exactly. A lightlike element with $Q_t\neq0$ is the scaled idempotent $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}=2Q_t$, and a lightlike element with $Q_t=0$ is a nilpotent; the light ray of the material slice is the first family, because on that slice the only nilpotent is the apex.</p>
 <h3 id="two-predicates-opposite-answers">Two Predicates, Opposite Answers</h3>
 <p>On the null cone the first predicate decides the second.</p>
@@ -341,7 +244,23 @@ $$</p>
 <p>The removed part is the set of nilpotent directions and the apex. At those points $Q_t=0$, the idempotent $\tilde Q/(2Q_t)$ is undefined, and the direction is not a projector but a null flag. So the stratum's boundary inside the cone is exactly the locus on which its own parametrisation fails, which is not true of the previous stratum and is the reason the two mixed strata behave so differently.</p>
 <p>The stratum is connected and it is homogeneous. It is a single orbit of $\mathbb{C}^{\times}\times\mathbb{B}^{\times}$ acting by scaling and inner automorphisms, because the group of invertibles acts transitively on the primitive idempotents. So no element of the stratum is distinguished from any other except by the value of $\digamma_{\mathrm{scl}}$, and the value of $\digamma_{\mathrm{scl}}$ is fixed by the element.</p>
 <p>The stratum lies on the boundary of the group of invertibles. A path in $\Sigma_{11}$ (the apotent sector) that reaches $N=0$ lands in $\Sigma_{01}$ unless it also reaches $B=0$, in which case it lands in $\Sigma_{00}$. So the stratum is what a massive element becomes when its mass goes to zero without its momentum going to zero, and the doubly degenerate stratum is what it becomes when both go.</p>
-<h2 id="the-idempotent">The Idempotent</h2>
+<h2 id="geometry">Geometry</h2>
+<h3 id="geometry-in-brief">Geometry, in Brief</h3>
+<p>The element is a scale times a primitive idempotent, and both factors are determined by the element.</p>
+<p>$$
+\tilde Q=\digamma_{\mathrm{scl}}\,\tilde\Pi_{\mathrm{id}},\qquad
+\digamma_{\mathrm{scl}}=2Q_t,\qquad
+\tilde\Pi_{\mathrm{id}}=\frac{\tilde Q}{2Q_t}=\frac{1}{2}\left(e_t+\vec\zeta\right),\qquad
+\vec\zeta=\frac{\vec Q}{Q_t},\qquad
+\vec\zeta^{2}=e_t .
+$$</p>
+<p>The idempotent has trace one half in the scalar part and norm zero.</p>
+<p>$$
+\operatorname{Sc}\tilde\Pi_{\mathrm{id}}=\tfrac12,\qquad
+N(\tilde\Pi_{\mathrm{id}})=0,\qquad
+B^{2}(\tilde\Pi_{\mathrm{id}})=-\tfrac14 .
+$$</p>
+<p>Each null line contains exactly one idempotent. On the line $\mathbb{C}\tilde\Pi_{\mathrm{id}}$ the equation $(\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}})^{2}=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ reduces to $\digamma_{\mathrm{scl}}^{2}=\digamma_{\mathrm{scl}}$, whose solutions are $0$ and $1$. Computed: $\digamma_{\mathrm{scl}}=2$ misses idempotence by $1.55$ and $\digamma_{\mathrm{scl}}=i$ by $1.10$.</p>
 <h3 id="the-scale-and-the-direction">The Scale and the Direction</h3>
 <p>The element factors, and the factorisation is unique.</p>
 <p>$$
@@ -420,7 +339,21 @@ $$</p>
 $$</p>
 <p>The two factors vary independently. Two elements with the same direction and different scales are different elements with the same idempotent, the same idempotent pair and the same annihilators; two elements with the same scale and different directions are different elements with the same spectrum and different everything else. So the stratum's data split into a projective part and a scale part with no interaction, which is the sharpest sense in which an element here is a direction and a number.</p>
 <p>That split is not available on the open stratum. There the scale and the direction are entangled: the modulus is built from the same coefficients that fix the eigenvalues, and changing one changes the other. Here the modulus is zero on every element, so it constrains nothing, and the two factors separate completely.</p>
-<h2 id="the-description-that-survives">The Description That Survives</h2>
+<h2 id="the-elements">The Elements</h2>
+<h3 id="the-elements-in-brief">The Elements, in Brief</h3>
+<p>The spectrum is $\{\digamma_{\mathrm{scl}},0\}$ with distinct roots, so every spectral object exists and is unique.</p>
+<p>$$
+p_{\tilde Q}(X)=X(X-\digamma_{\mathrm{scl}}),\qquad
+e_{+}=\tilde\Pi_{\mathrm{id}},\qquad
+e_{-}=e_t-\tilde\Pi_{\mathrm{id}},\qquad
+\tilde Q=\digamma_{\mathrm{scl}}\,e_{+}+0\cdot e_{-}.
+$$</p>
+<p>The two spectral idempotents are both in the stratum, and they are orthogonal. So the identity decomposes into two null idempotents: $e_t=\tilde\Pi_{\mathrm{id}}+\tilde\Pi_{\mathrm{id}}'$ with $N=1$, $N(\tilde\Pi_{\mathrm{id}})=N(\tilde\Pi_{\mathrm{id}}')=0$.</p>
+<p>The powers are linear in the element.</p>
+<p>$$
+\tilde Q^{n}=\digamma_{\mathrm{scl}}^{\,n-1}\tilde Q,\qquad n\ge1,
+$$</p>
+<p>checked at $\digamma_{\mathrm{scl}}^{6}$ for $n=7$ to $1.9\times10^{-10}$ and at $n=2$ to $8.9\times10^{-15}$.</p>
 <h3 id="the-spectrum-and-the-two-idempotents">The Spectrum and the Two Idempotents</h3>
 <p>The eigenvalues are distinct and one of them is zero.</p>
 <p>$$
@@ -478,7 +411,26 @@ $$</p>
 f(\tilde Q)=f(\digamma_{\mathrm{scl}})\tilde\Pi_{\mathrm{id}}+f(0)\tilde\Pi_{\mathrm{id}}',
 $$</p>
 <p>which is the two-term writing read as an algebra homomorphism. It is the exact analogue of the open stratum's $f(\eta_{+})e_+ + f(\eta_{-})e_-$, with one of the two values fixed at zero.</p>
-<h2 id="the-description-that-fails">The Description That Fails</h2>
+<h2 id="peirce-data">Peirce Data</h2>
+<h3 id="peirce-data-in-brief">Peirce Data, in Brief</h3>
+<p>The modulus is zero and the unit factor diverges.</p>
+<p>$$
+\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{N}=0,\qquad
+\frac{\tilde Q}{\varrho\,e^{i\theta_{\mathrm{pha}}}}\ \text{undefined},\qquad
+N(\tilde Q^{-1})\ \text{undefined}.
+$$</p>
+<p>The element has no inverse and no logarithm.</p>
+<p>$$
+N(\tilde Q\tilde X)=0\ \text{for every }\tilde X,\qquad
+N\bigl(e^{X}\bigr)=e^{2X_t}\neq0\ \text{for every }X .
+$$</p>
+<p>The second identity was checked over thirty random $X$ to $3.4\times10^{-13}$: the image of the exponential misses the null cone entirely, so no logarithm reaches the stratum.</p>
+<p>The flow leaves the cone and never returns.</p>
+<p>$$
+e^{\theta\tilde Q}=e^{\theta Q_t}\left(\cos(\theta B)e_t+\sin(\theta B)\,\vec U\right),\qquad
+N\bigl(e^{\theta\tilde Q}\bigr)=e^{2\theta Q_t}\neq0 ,
+$$</p>
+<p>with $\vec U=\vec Q/B$ and $\vec U^{2}=e_t$. At $\theta=0.3$, $1$, $2$ the gap between the computed norm and $e^{2\theta Q_t}$ was $2.5\times10^{-16}$, $7.1\times10^{-16}$ and $7.2\times10^{-15}$.</p>
 <h3 id="the-modulus-is-zero">The Modulus Is Zero</h3>
 <p>The complete polar decomposition begins with a square root that does not exist.</p>
 <p>$$
@@ -531,7 +483,27 @@ $$</p>
 <p>The factor in the parenthesis is the whole story. It is a weighted average of $1$ and $\lVert\vec U\rVert^{2}$, and it is one at every $\theta$ exactly when $\lVert\vec U\rVert^{2}=1$. A random complex null element had $\lVert\vec U\rVert^{2}=6.68$, so its flow grows without bound; a material null element has $\lVert\vec U\rVert^{2}=1$ because $\vec U$ is a real unit vector.</p>
 <p>On the material massless slice the flow is unitary. For $E=1.7$ and $\vec n=(0,0.6,0.8)$ the computed Hermitian norm at $\theta=0.5$, $1.2$ and $3.0$ was $1.000000000000000$ each time. So a massless momentum generates a unitary one-parameter group, and it does so although it is a zero divisor, has no inverse, no logarithm and no polar decomposition.</p>
 <p>That combination is the entry's central structural fact. The flow needs a root and a spectrum; it does not need a modulus. So the stratum has a unitary dynamics and no polar decomposition, and the previous stratum had a polar decomposition and a non-unitary dynamics. The two descriptions are genuinely independent, and each stratum exhibits one and not the other.</p>
-<h2 id="the-two-annihilators">The Two Annihilators</h2>
+<h2 id="spinors-and-the-peirce-index">Spinors and the Peirce Index</h2>
+<h3 id="the-operators-and-the-annihilators">The Operators and the Annihilators</h3>
+<p>Both multiplications are $\digamma_{\mathrm{scl}}$ times a projection.</p>
+<p>$$
+L_{\tilde Q}^{2}=\digamma_{\mathrm{scl}} L_{\tilde Q},\qquad
+R_{\tilde Q}^{2}=\digamma_{\mathrm{scl}} R_{\tilde Q},\qquad
+\operatorname{rank}L_{\tilde Q}=\operatorname{rank}R_{\tilde Q}=2,\qquad
+\dim\ker L_{\tilde Q}=\dim\ker R_{\tilde Q}=2 .
+$$</p>
+<p>The two kernels are different planes that meet in one line.</p>
+<p>$$
+\ker L_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',\qquad
+\ker R_{\tilde Q}=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id}}',\qquad
+\ker L_{\tilde Q}\cap\ker R_{\tilde Q}=\mathbb{C}\tilde\Pi_{\mathrm{id}}' .
+$$</p>
+<p>Computed: both ranks are two, the sum of the two kernels is three-dimensional, and the intersection is one-dimensional.</p>
+<p>In the idempotent basis the two operators are diagonal and different.</p>
+<p>$$
+L_{\tilde Q}/\digamma_{\mathrm{scl}}=\operatorname{diag}(1,1,0,0),\qquad
+R_{\tilde Q}/\digamma_{\mathrm{scl}}=\operatorname{diag}(1,0,1,0).
+$$</p>
 <h3 id="two-planes-not-one">Two Planes, Not One</h3>
 <p>Left and right multiplication have different kernels.</p>
 <p>$$
@@ -564,7 +536,7 @@ R_{\tilde Q}\big|_{S_{+}}=\digamma_{\mathrm{scl}}\,\mathrm{id},
 R_{\tilde Q}\big|_{S_{-}}=0 .
 $$</p>
 <p><strong>A spinor space is not an eigenspace.</strong> Each contains one vector of each eigenspace of the left action, and each eigenspace contains one vector of each spinor space: the two decompositions are transverse. The right action, by contrast, does select: it is scalar on one spinor space and zero on the other, which is why the value index is a right eigenvalue and not a left one.</p>
-<h2 id="products">Products</h2>
+<h2 id="multiplication">Multiplication</h2>
 <h3 id="the-product-stays-on-the-cone">The Product Stays on the Cone</h3>
 <p><strong>The norm is multiplicative, so the null cone is closed under multiplication.</strong></p>
 <p>$$
@@ -611,9 +583,89 @@ $$</p>
 <p>$$
 N(\tilde P_1+\tilde P_2)=N_1+N_2+2\left(Q_{1t}Q_{2t}+\vec Q_1\cdot\vec Q_2\right),
 $$</p>
-<p>and for two null elements only the pairing survives. The sum is null exactly when $Q_{1t}Q_{2t}+\vec Q_1\cdot\vec Q_2=0$, and otherwise it carries a non-zero norm. On the material slice the pairing of two momenta is $-E_1E_2+\vec p_1\cdot\vec p_2$, and the formula becomes the one displayed in §<em>The Material Part</em>.</p>
+<p>and for two null elements only the pairing survives. The sum is null exactly when $Q_{1t}Q_{2t}+\vec Q_1\cdot\vec Q_2=0$, and otherwise it carries a non-zero norm. On the material slice the pairing of two momenta is $-E_1E_2+\vec p_1\cdot\vec p_2$, and the formula becomes the one displayed in §<em>The Material Slice</em>.</p>
 <p>So multiplication and addition behave in opposite ways here. The product of two null elements is always null; the sum is null only on a hypersurface. That asymmetry is what makes the sector a multiplicative object and the light cone a cone: a cone is closed under scaling and not under translation.</p>
-<h2 id="the-material-part">The Material Part</h2>
+<h2 id="relation-to-the-two-cones">Relation to the Two Cones</h2>
+<p>$\Sigma_{01}=\mathcal N\setminus\mathcal S$: the element lies on the null cone and off the spectral-degenerate cone, so $N=0$ and $B^2\neq0$. It is the light cone minus its apex, and it is the only sector on which the spectral decomposition exists and the inverse does not.</p>
+<h2 id="comparison-with-the-other-three-sectors">Comparison with the Other Three Sectors</h2>
+<p>$\Sigma_{01}$ has real dimension $6$; it shares the vanishing of $N$ with $\Sigma_{00}$ and the non-vanishing of $B^2$ with $\Sigma_{11}$. Its elements are zero divisors of rank one, scaled idempotents, whereas the elements of $\Sigma_{11}$ are invertible.</p>
+<h2 id="consequences">Consequences</h2>
+<p>An element of $\Sigma_{01}$ has spectrum $\{2q_t,0\}$ or a complex scaled pair, is a zero divisor, has a full eigenbasis but no inverse; the polar description fails while the spectral one survives.</p>
+<h2 id="the-generators-the-eigenvalues-and-the-element">The Generators, the Eigenvalues, and the Element</h2>
+<p>The generators act with one vanishing eigenvalue and one non-zero one; the element is a non-zero scale times an idempotent, and the scalar is the surviving datum.</p>
+<h2 id="the-hermitian-sector">The Hermitian Sector</h2>
+<p>In $\mathbb{B}_{\Psi}$ the element has the form</p>
+<p>$$
+\tilde Q=q_t e_t+i\vec q,\qquad q_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
+$$</p>
+<p>so $B^2=-|\vec q|^2$ and $N=q_t^2-|\vec q|^2$. The conditions $N=0$ and $B^2\neq0$ give $q_t\neq0$ and $\vec q=q_t\vec u$ with $\vec u\in S^2$. Hence</p>
+<p>$$
+\Sigma_{01}\cap\mathbb{B}_{\Psi}
+=\{q_t(e_t+i\vec u):\ q_t\in\mathbb{R}^{\times},\ \vec u\in S^2\}.
+$$</p>
+<p>A parametrisation is</p>
+<p>$$
+\tilde Q=q_t(e_t+i\vec u),\qquad q_t\in\mathbb{R}^{\times},\quad \vec u\in S^2.
+$$</p>
+<p>The normal form is</p>
+<p>$$
+\tilde Q=c\,\tilde\Pi_{\mathrm{id}},\qquad c=2q_t\in\mathbb{R}^{\times},\qquad
+\tilde\Pi_{\mathrm{id}}=\frac{1}{2}(e_t+i\vec u),\qquad
+\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}},
+$$</p>
+<p>with $\tilde\Pi_{\mathrm{id}}$ Hermitian. The spectrum is $\{2q_t,0\}$ and $B^2=-q_t^2$. Thus every Hermitian scaled idempotent is a non-zero real multiple of a Hermitian idempotent.</p>
+<p>Multiplication by $i$ sends this element to</p>
+<p>$$
+i\tilde Q=q_t(i e_t-\vec u)\in\mathbb{B}_{\Phi}.
+$$</p>
+<p>Since</p>
+<p>$$
+N(i\tilde Q)=-N(\tilde Q),\qquad B^2(i\tilde Q)=-B^2(\tilde Q),
+$$</p>
+<p>the vanishing and non-vanishing of both invariants is unchanged. Multiplication by $i$ therefore preserves $\Sigma_{01}$ as a set and swaps its Hermitian and anti-Hermitian halves; it does not permute the four sectors. The inverse move is multiplication by $-i$, since $i^2=-1$.</p>
+<h2 id="the-anti-hermitian-sector">The Anti-Hermitian Sector</h2>
+<p>In $\mathbb{B}_{\Phi}$ the element has the form</p>
+<p>$$
+\tilde Q=i r_t e_t+\vec r,\qquad r_t\in\mathbb{R},\quad \vec r\in\mathbb{R}^3,
+$$</p>
+<p>so $B^2=|\vec r|^2$ and $N=|\vec r|^2-r_t^2$. The conditions $N=0$ and $B^2\neq0$ give $r_t\neq0$ and $\vec r=r_t\vec u$ with $\vec u\in S^2$. Hence</p>
+<p>$$
+\Sigma_{01}\cap\mathbb{B}_{\Phi}
+=\{r_t(i e_t+\vec u):\ r_t\in\mathbb{R}^{\times},\ \vec u\in S^2\}.
+$$</p>
+<p>A parametrisation is</p>
+<p>$$
+\tilde Q=r_t(i e_t+\vec u),\qquad r_t\in\mathbb{R}^{\times},\quad \vec u\in S^2.
+$$</p>
+<p>The normal form is</p>
+<p>$$
+\tilde Q=c\,\tilde\Pi_{\mathrm{id}},\qquad c=2ir_t\in i\mathbb{R}^{\times},\qquad
+\tilde\Pi_{\mathrm{id}}=\frac{1}{2}(e_t-i\vec u),\qquad
+\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}},
+$$</p>
+<p>with $\tilde\Pi_{\mathrm{id}}$ Hermitian. The spectrum is $\{2ir_t,0\}$ and $B^2=r_t^2$. Thus every anti-Hermitian scaled idempotent is a non-zero purely imaginary multiple of a Hermitian idempotent.</p>
+<p>If $\tilde Q=c\tilde\Pi_{\mathrm{id}}$ with $\tilde\Pi_{\mathrm{id}}$ Hermitian, then $i\tilde Q=(ic)\tilde\Pi_{\mathrm{id}}$: multiplication by $i$ keeps the Hermitian projector and moves the coefficient from $\mathbb{R}^{\times}$ to $i\mathbb{R}^{\times}$ (in the displayed parametrisations the axis changes sign). Equivalently, from the Hermitian parametrisation, $i q_t(e_t+i\vec u)=q_t(i e_t-\vec u)$; from the anti-Hermitian parametrisation, $i r_t(i e_t+\vec u)=-r_t(e_t-i\vec u)$. The identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the sector is preserved and its two halves are swapped, not that the four sectors are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.</p>
+<h2 id="the-material-slice">The Material Slice</h2>
+<h3 id="the-material-slice-in-brief">The Material Slice, in Brief</h3>
+<p>On the material sector the norm is one real equation and the stratum is the light cone.</p>
+<p>$$
+\tilde P_\Phi=iEe_t+\vec p_\Phi,\qquad
+N=-E^{2}+\lvert\vec p_\Phi\rvert^{2},\qquad
+B^{2}=\lvert\vec p_\Phi\rvert^{2},
+$$</p>
+<p>so</p>
+<p>$$
+\Sigma_{01}\cap\mathbb{B}_{\Phi}
+=\left\{iE\left(e_t+\vec n\right)\ :\ E\neq0,\ \lvert\vec n\rvert=1\right\},
+$$</p>
+<p>a cone of real dimension three inside a stratum of real dimension six. The idempotent is $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t-i\vec n)$, and it is Hermitian.</p>
+<p><strong>The sum of two null momenta is massive unless they are parallel.</strong></p>
+<p>$$
+N(\tilde P_1+\tilde P_2)=-2E_1E_2\left(1-\cos\theta\right),
+\qquad
+m^{2}=2E_1E_2\left(1-\cos\theta\right),
+$$</p>
+<p>checked over one hundred random pairs to $7.1\times10^{-15}$.</p>
 <h3 id="the-light-cone">The Light Cone</h3>
 <p>On the material slice the norm is the interval and the vector square is the momentum squared.</p>
 <p>$$
@@ -709,6 +761,9 @@ $$</p>
 <p>The first row is energy additivity. Two collinear rays are one ray, and its vector square is the square of the summed energy. That is not a new theorem; it is the statement that the stratum is a cone and that parallel null momenta are proportional.</p>
 <p>The third row is the rest frame of a pair. Two equal and opposite rays have zero total momentum and non-zero total energy; their sum is a point of the scalar line, which is the stratum read by the previous entry. So the rest frame is reachable as a sum of two light rays, and the mass of the pair is the whole of the energy in that frame.</p>
 <p>The second row is the generic case, and it is the one that matters. No addend is massive and the sum is, so mass is not additive and is not carried by either summand. In this algebra the mass of a sum of two null momenta is exactly the failure of the two to be parallel, and the measure of that failure is $1-\cos\theta$.</p>
+<h2 id="the-informational-slice">The Informational Slice</h2>
+<p>In $\mathbb{B}_{\Psi}$ the element is $\tilde Q=q_t(e_t+i\vec u)$ with $q_t\in\mathbb{R}^{\times}$ and $|\vec u|=1$: a non-zero real multiple of the Hermitian idempotent $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$. Its spectrum is $\{2q_t,0\}$, $N=0$ and $B^2=-q_t^2\neq0$. The informational reading is the pure state: the projector is the state, the scale $2q_t$ is its weight, and the element is a zero divisor with a full eigenbasis and no inverse.</p>
+<p>Multiplication by $i$ gives $q_t(i e_t-\vec u)\in\mathbb{B}_{\Phi}$, with $N$ and $B^2$ negated, so the sector is preserved and the halves are exchanged.</p>
 <h2 id="the-reach-of-the-three-carriers">The Reach of the Three Carriers</h2>
 <p>The three carriers meet the stratum in three different ways, and one of them is the whole carrier minus a line.</p>
 <div class="table-scroll"><table>
@@ -755,6 +810,108 @@ $$</p>
 $$</p>
 <p>whose scalar piece is a line inside the centre and whose vector piece is $i$ times the spin-one space. Recording it would list the centre and the spin-one space a second time, and the spin content would not change. The representative is $\mathbb{B}_{\Phi}$ because the material dictionary lands there: a four-momentum $i(E)e_t+\vec p$ has an imaginary scalar part and a real vector part, so it is anti-Hermitian and not Hermitian.</p>
 <p>The material share of a carrier is one direction. $\mathbb{B}_{\Phi}\cap S_{\pm}=\mathbb{R}\,i\tilde\Pi_{\mathrm{id},\pm}$, which has $N=0$ and $B^{2}=\tfrac14$, so it is a null four-vector along the frame's third axis. So the material light rays meet the spinor carrier in exactly one direction, the one the frame already names, and every other material ray lies in a different carrier.</p>
+<h2 id="the-null-cone">The Null Cone</h2>
+<h3 id="the-quadratic-form">The Quadratic Form</h3>
+<p>$$
+N(\tilde X)=\langle\tilde X\rangle_{\natural}=X_t^{2}+X_x^{2}+X_y^{2}+X_z^{2}=\det\mathsf{M}_2(\tilde X).
+$$</p>
+<p>The form is complex-bilinear, symmetric, non-degenerate, and of rank four. Its zero set is the cone; its non-zero values are the norm.</p>
+<h3 id="the-complex-cone">The Complex Cone</h3>
+<p>Complexifying the four-dimensional real space of the algebra gives $\mathbb{C}^{4}$, and $N$ extends to a complex-bilinear form on it. The zero set</p>
+<p>$$
+\{\tilde X\in\mathbb{C}^{4}:N(\tilde X)=0\}
+$$</p>
+<p>is a <strong>complex cone of complex dimension three</strong>: a quadric, smooth away from its vertex, and irreducible.</p>
+<h3 id="the-real-slice">The Real Slice</h3>
+<p>The slice of the block in which the norm is a Minkowski interval is the <strong>Hermitian</strong> slice, $Q_t=q_t$ real and $Q_j=i q_j$ real, where</p>
+<p>$$
+N=\det\mathsf{M}_2(\tilde Q)=q_t^{2}-(q_x^{2}+q_y^{2}+q_z^{2}),
+$$</p>
+<p>the interval of inertia $(1,3)$. This is the <strong>informational</strong> form of a four-vector: Hermitian, with a real time coefficient. Multiplying by $i$ gives the <strong>material</strong> form $\tilde P_\Phi=i\tilde P$, anti-Hermitian, and the multiplication flips the sign of the norm:</p>
+<p>$$
+N(i\tilde P)=-N(\tilde P)=-E^{2}+\lvert\vec p\rvert^{2},
+$$</p>
+<p>the same sum of four squares with the time coefficient imaginary, which is the corpus's four-momentum. The two forms have the same zero set, so the real light cone below is common to both: three-dimensional, and with the vertex removed it has two components, the future and the past cones.</p>
+<h3 id="why-the-two-descriptions-differ">Why the Two Descriptions Differ</h3>
+<p>The complex cone is one connected quadric. The real cone splits into two halves because the real form is indefinite — the one minus is $i^{2}=-1$ on the time slot — and it is the <em>sign of the time component</em> that separates the halves. That sign is what "future" and "past" mean, and it is lost in the complexification.</p>
+<h2 id="null-directions">Null Directions</h2>
+<h3 id="a-direction-is-a-sign">A Direction Is a Sign</h3>
+<p>Two null vectors that differ by a positive real factor have the same direction. A direction is therefore an equivalence class, and the class is what the sky is made of. In the algebra the class of a null element is what a light signal's propagation direction is: the vector $\tilde X$ has no scale that any observation can fix, only a direction and an overall factor.</p>
+<h3 id="the-spinor-factorisation">The Spinor Factorisation</h3>
+<p>A null element has rank-one matrix, so it factors:</p>
+<p>$$
+\mathsf{M}_2(\tilde X)=\xi\,\upsilon_{\mathrm{spr}}^{\mathsf T},
+\qquad \xi,\upsilon_{\mathrm{spr}}\in\mathbb{C}^{2},
+$$</p>
+<p>and for a <strong>Hermitian</strong> null element the two spinors are conjugate,</p>
+<p>$$
+\mathsf{M}_2(\tilde X)=\operatorname{tr}\mathsf{M}_2(\tilde X)\,\xi\,\xi^{\dagger},
+$$</p>
+<p>with $\xi$ determined up to the phase $e^{i\alpha}$ and the trace a real scale. Both statements are verified numerically: the factorisation is exact, and multiplying $\xi$ by a phase leaves the outer product unchanged.</p>
+<h3 id="what-the-phase-means">What the Phase Means</h3>
+<p>The phase is not observable in the null direction, which is why a direction is a point of the projective spinor space and not of the spinor space. But the phase is observable in interference, and it is the same phase that the two-to-one cover of the group acts on. So the null direction's "sign" and the group's two-fold cover are the same phenomenon in two costumes.</p>
+<h3 id="the-sphere-of-null-directions">The Sphere of Null Directions</h3>
+<p>For the real cone the directions form a two-sphere:</p>
+<p>$$
+\{\text{future null directions}\}\cong S^{2}\cong\mathbb{CP}^{1},
+$$</p>
+<p>and the isomorphism is the spinor factorisation: a point of $\mathbb{CP}^{1}$ is a spinor up to phase, and the map to the null direction is the outer product.</p>
+<h2 id="the-projectivised-space">The Projectivised Space</h2>
+<h3 id="the-complex-projectivisation">The Complex Projectivisation</h3>
+<p>Projectivising the complex cone gives</p>
+<p>$$
+\{\tilde X\in\mathbb{CP}^{3}:N(\tilde X)=0\}\cong\mathbb{CP}^{1}\times\mathbb{CP}^{1},
+$$</p>
+<p>the Klein quadric. The two factors are the two spinor values, and the isomorphism is the statement that a complex null direction is a pair of projective spinors, one of each value.</p>
+<p>That is the same two-factor structure that <em>The Two Commuting Complex Triples</em> finds in the algebra and that <em>The Self-Dual and Anti-Self-Dual Split</em> finds in the field strength. It is worth naming once: the complex null cone's projectivisation is a product, and the product's two factors are the self-dual and anti-self-dual halves.</p>
+<h3 id="the-real-boundary">The Real Boundary</h3>
+<p>For the real cone only one factor survives as a real sphere, and the sky is</p>
+<p>$$
+S^{2}\cong\mathbb{CP}^{1}\cong\text{the celestial sphere}.
+$$</p>
+<p>So the real sky sits inside the Klein quadric as the set of <strong>conjugate pairs</strong>: a null direction is real precisely when its two spinors are conjugate to one another, and the real points are the fixed set of the conjugation that exchanges the two factors.</p>
+<h3 id="the-boundary-of-the-mass-shell">The Boundary of the Mass Shell</h3>
+<p>The mass shell of a particle of mass $m$ is the hyperboloid $N=m^{2}$ in the Hermitian representative used in this section, and $N=-m^{2}$ in the material representative; the sign is the representative's and the cone is common to both. Its boundary in the projectivised momentum space is the null cone: as $m\to0$ the hyperboloid approaches the cone, and the projectivised hyperboloid approaches the sky.</p>
+<p>So the sky is the boundary of every mass shell, and the statement "the massless representations are limits of the massive ones" is the statement that the boundary is where the limits live.</p>
+<h2 id="the-massless-limit">The Massless Limit</h2>
+<h3 id="the-limit-of-the-boost">The Limit of the Boost</h3>
+<p>A boost of rapidity $\theta_{\mathrm{rap}}$ acting on a momentum of mass $m$ takes it to</p>
+<p>$$
+m\cosh\theta_{\mathrm{rap}},\qquad m\sinh\theta_{\mathrm{rap}},
+$$</p>
+<p>in the time and boost directions. As $\theta_{\mathrm{rap}}\to\infty$ with $m$ fixed, both components grow without bound and the ratio tends to one: the momentum becomes null. So the null cone is reached at infinite rapidity, and it is a limit and not a value.</p>
+<h3 id="the-contraction">The Contraction</h3>
+<p>The stabiliser of a momentum changes in that limit. For $m&gt;0$ it is $SU(2)$, the rotations about the momentum. For $m=0$ it is $E(2)$, the Euclidean group of the plane: the rotations about the momentum <em>and</em> the two null rotations that shear it. So the little group grows in the limit, and the growth is the reason the massless labels are not a limit of the massive ones in the naive sense.</p>
+<p><em>The Little Group of a Massive Particle: $\mathrm{SU}(2)$</em> and <em>The Little Group of a Null Momentum: $E(2)$</em> treat the two groups; the point here is that the boundary's group is larger.</p>
+<h3 id="what-survives">What Survives</h3>
+<p>The compact part survives, and the two extra generators are the ones that leave the null momentum fixed without being rotations. So the massless limit is not a degeneration of the little group into a smaller one, as a reader might expect from "the mass shell shrinks"; it is a degeneration into a larger one, with the labels reorganised.</p>
+<h2 id="the-massless-representations-as-limits">The Massless Representations as Limits</h2>
+<h3 id="the-two-labels">The Two Labels</h3>
+<p>The massive labels are two numbers: the mass, which is continuous, and the spin, which is a half-integer. The massless labels are the helicity, a half-integer, and a continuous parameter that the little group's non-compact part carries.</p>
+<h3 id="why-the-limit-is-not-term-by-term">Why the Limit Is Not Term by Term</h3>
+<p>The massive module of spin $j$ does not converge to a single massless module as $m\to0$. It splits: the $2j+1$ states fall into helicity multiplets, and the multiplicities diverge as the mass goes to zero because the little group has grown. The corpus's statement in <em>Wigner's Classification: Two Casimirs, Three Orbits</em> is the orbit statement; the module statement is that the limit exists only after a reorganisation.</p>
+<h3 id="the-cusp">The Cusp</h3>
+<p>The mass shell's two Casimirs, $N=-m^{2}$ and the Pauli–Lubanski scalar, are independent for $m&gt;0$ and become dependent on the cone: $N=0$ makes the Pauli–Lubanski vector proportional to the momentum, with the helicity as the constant. So the label space folds along the cone, and the fold is why the massless label set is not the $m\to0$ limit of the massive one.</p>
+<h3 id="the-two-halves-separate">The Two Halves Separate</h3>
+<p>The massless limit is where the two values of the fermion carrier stop talking to each other. On the cone the Pauli–Lubanski vector is proportional to the momentum, $W_{\imath}=hP_{\imath}$, so the helicity is Lorentz invariant; and because the two chiral projectors both reduce to the helicity projectors, chirality and helicity coincide. A mass term is the only term in the Dirac equation that couples the two halves, so at $m=0$ the pair $(\tfrac12,0)\oplus(0,\tfrac12)$ degenerates into two independent carriers, one per helicity.</p>
+<p>That is the representation-theoretic content of "the two halves separate", and it is why the massless fermion's two helicities may be described by separate Weyl fields while the massive one may not: the coupling that would have to be removed is exactly the mass. <em>The Dirac Pair and the Mass Term</em> proves the corresponding statement for $m\neq0$.</p>
+<h2 id="the-conformal-group">The Conformal Group</h2>
+<h3 id="the-sky-and-its-mobius-action">The Sky and Its Möbius Action</h3>
+<p>The Lorentz group acts on the sky, and its action is by Möbius transformations:</p>
+<p>$$
+\xi\mapsto\frac{a\xi+b}{\xi+d},
+\qquad
+\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}\in SL_2(\mathbb{C}).
+$$</p>
+<p>So the group of the sky is $SL_2(\mathbb{C})$ acting on $\mathbb{CP}^{1}$, and this is the same $SL_2(\mathbb{C})$ that the block has been studying as the group of unit-norm elements of the biquaternion algebra.</p>
+<h3 id="what-the-twotwo-splitting-of-the-covers">What the Two–Two Splitting of the Covers</h3>
+<p>The Möbius action is two-to-one from $SL_2(\mathbb{C})$ to its projective version, and the sky's conformal group is the projective version. So the conformal group of the sky is <em>smaller</em> than the biquaternion group by the centre, and the biquaternion group's extra element is the sign.</p>
+<p>That is the same statement as <em>The Two-Sheeted Cover and the Topology of the Group</em>: the double cover is invisible on the sky and visible in interference.</p>
+<h3 id="the-conformal-group-of-spacetime">The Conformal Group of Spacetime</h3>
+<p>The conformal group of four-dimensional Minkowski space is larger than the Lorentz group: it adds dilations and the special conformal transformations. It is not the biquaternion group and is not contained in it. What the biquaternion group supplies is the Lorentz part and the sky's Möbius action; the rest is an extension.</p>
+<p>This is worth stating plainly because the conformal group is often claimed for Clifford algebras. The claim that is true is that $SL_2(\mathbb{C})$ acts conformally on the sky and that the sky is the boundary of the compactified Minkowski space; the claim that is false is that the biquaternion algebra's group <em>is</em> the four-dimensional conformal group.</p>
+<h3 id="where-it-sits-in-the-block">Where It Sits in the Block</h3>
+<p>The null cone is the boundary of the mass shell, the sky is its projectivisation, the sky's group is the projective biquaternion group, and the massless representations live on the cone. So the cone is where the block's group theory, its projective geometry, and its massless physics meet, and it is the natural end of the structural part of the block.</p>
 <h2 id="the-interpretations">The Interpretations</h2>
 <h3 id="i10ai-one-zero-is-a-value-not-a-missing-mode">I.10.ai — One Zero Is a Value, Not a Missing Mode</h3>
 <p>Read: the spectrum $\{\digamma_{\mathrm{scl}},0\}$ with distinct roots, the two spectral idempotents, and the diagonal matrix $\operatorname{diag}(\digamma_{\mathrm{scl}},0)$.</p>
@@ -827,6 +984,14 @@ $$</p>
 <p>The sum of two rays is a sum of elements. The mass formula is a statement about the algebra's norm on a sum, and it uses the identification of $N$ with $-m^{2}$ on the material slice. It is not a claim about the composition of two physical systems in any dynamical sense.</p>
 <p>No dynamics is supplied. The entry describes one element at an instant, its two operators, its idempotent, its annihilators, its powers and its flow. It gives no evolution equation and no rate.</p>
 <p>The numerical checks are checks of identities. Every identity was verified on at most a few hundred elements; the readings are arguments from the identities and stand or fall with them.</p>
+<h2 id="situation-in-case-of-a-particular-spatial-direction">Situation in Case of a Particular Spatial Direction</h2>
+<p><strong>This section is conditional.</strong> A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. Here the massless equation is already displayed in the projectors, and the banner names the axis those projectors cost.</p>
+<h3 id="the-oriented-orthonormal-basis">The Oriented Orthonormal Basis</h3>
+<p>The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the equation above is an operator array and the mass is the off-diagonal entry that couples the two values. At $\nu_m=0$ each value decouples, and the two ideals are the two independent one-sided equations.</p>
+<h3 id="the-peirce-basis">The Peirce Basis</h3>
+<p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
+<p>The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
+<p><strong>Where the chain is stated.</strong> The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in <a href="the-dirac-field-in-a-particular-spatial-direction.html">the Dirac field in a particular spatial direction</a>; this section is its instance in the present article and cites it rather than re-deriving it.</p>
 <h2 id="summary">Summary</h2>
 <ul>
 <li>$\Sigma_{01}=\{N=0,\ B^{2}\neq0\}$ is the null cone minus the spectral cone: zero divisors with two distinct eigenvalues, of complex dimension three and real dimension six, smooth, connected, dense in the cone, with the apex removed and the nilpotent directions as its boundary.</li>
@@ -847,6 +1012,7 @@ $$</p>
 <p>When the norm is gone the trace normalises. A null line has exactly one idempotent, and the idempotent is the canonical representative: trace one, determinant zero, rank one. The normalisation is not a convention.</p>
 <p>A ray is a direction and a scale, and mass is what a sum of two rays costs. No addend is massive and the sum is, unless the two are parallel; the mass is a function of the angle and of nothing else.</p>
 <p>The two mixed strata fail in opposite descriptions. The previous one keeps the modulus and loses the eigenbasis; this one keeps the eigenbasis and loses the modulus.</p>
+<p>The null cone is the determinant-zero quadric: complex dimension three over $\mathbb{C}$, a two-component light cone in the real slice. Its projectivisation is the Klein quadric $\mathbb{CP}^{1}\times\mathbb{CP}^{1}$, whose factors are the two values; the real sky is the diagonal, a two-sphere. Null directions come from spinors up to phase, and that phase is the sign that the double cover acts on. The mass shell's boundary is the cone, reached at infinite rapidity, and the little group <em>grows</em> there from $SU(2)$ to $E(2)$, which is why the massless representations are not the term-by-term limit of the massive ones. The Lorentz group acts on the sky by Möbius transformations, so the sky's conformal group is the projective biquaternion group, and the four-dimensional conformal group is larger and not contained in the algebra's group.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -928,12 +1094,52 @@ $$</p>
 <td>$\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t-i\vec n)$</td>
 <td>the material idempotent, Hermitian, along the direction $\vec n$</td>
 </tr>
+<tr>
+<td>symbol</td>
+<td>meaning</td>
+</tr>
+<tr>
+<td>---</td>
+<td>---</td>
+</tr>
+<tr>
+<td>$N(\tilde X)=\langle\tilde X\rangle_{\natural}$</td>
+<td>the norm, equal to $\det\mathsf{M}_2(\tilde X)$</td>
+</tr>
+<tr>
+<td>null cone</td>
+<td>$\{\tilde X:N(\tilde X)=0\}$</td>
+</tr>
+<tr>
+<td>$\xi,\upsilon_{\mathrm{spr}}$</td>
+<td>spinors in the rank-one factorisation</td>
+</tr>
+<tr>
+<td>$\mathbb{CP}^{1}$</td>
+<td>projective spinor space, the sky</td>
+</tr>
+<tr>
+<td>Klein quadric</td>
+<td>$\{\tilde X\in\mathbb{CP}^{3}:N(\tilde X)=0\}\cong\mathbb{CP}^{1}\times\mathbb{CP}^{1}$</td>
+</tr>
+<tr>
+<td>helicity</td>
+<td>the massless label carried by the null little group</td>
+</tr>
 </tbody>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
-<p>In this category. <a href="the-partition-two-invariants-and-four-regimes.html">The Partition: Two Invariants and Four Regimes</a> is the parent entry and states the two predicates and the four strata. <a href="the-region-of-mass-in-motion.html">Mass in Motion: The Region of Both Invariants</a> reads the open stratum, whose wall at $N=0$ is this entry. <a href="the-rest-frame-and-the-exceptional-point.html">The Rest Frame and the Exceptional Point</a> reads the other mixed stratum, which fails in the opposite description: there the modulus survives and the eigenbasis does not. <a href="the-vacuum-and-the-nilpotent-ladder.html">The Vacuum and the Nilpotent Ladder</a> reads the intersection of the two cones, which is this stratum's boundary and the part of the cone the apex and the nilpotent directions contribute; it is the entry that follows this one in the menu. <a href="the-four-sectors-on-the-two-indefinite-slices-dimensions-mass-and-purity.html">The Four Sectors on the Two Indefinite Slices</a> places this stratum among the four cells of the slice, where it is the one of real dimension three.</p>
+<p>In this category. <a href="relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes</a> is the parent entry and states the two predicates and the four strata. <a href="the-n-regular-spectrally-regular-sector-apotent-elements.html">The N-Regular, Spectrally Regular Sector: Apotent Elements (mass in motion)</a> reads the open stratum, whose wall at $N=0$ is this entry. <a href="the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html">The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (the rest frame and the exceptional point)</a> reads the other mixed stratum, which fails in the opposite description: there the modulus survives and the eigenbasis does not. <a href="the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html">The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (the vacuum and the ladder)</a> reads the intersection of the two cones, which is this stratum's boundary and the part of the cone the apex and the nilpotent directions contribute; it is the entry that follows this one in the menu. <a href="relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices.html">The Four Sectors on the Two Indefinite Slices</a> places this stratum among the four cells of the slice, where it is the one of real dimension three.</p>
 <p>Mathematics. <a href="../articles_maths/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html">The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements</a> is the source; <a href="../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html">The Eigenbasis of a Spectrally Regular Biquaternion</a> owns the eigenbasis and the corner data on the whole spectrally regular part, <a href="../articles_maths/the-null-quadric-and-its-projective-geometry.html">The Null Quadric and Its Projective Geometry</a> owns the rulings and the base of the bundle, and <a href="../articles_maths/the-polar-decomposition-of-an-n-degenerate-biquaternion.html">The Polar Decomposition of an N-Degenerate Biquaternion</a> states where the modulus has no value.</p>
-<p>The sources of this entry. <a href="the-group-of-invertibles-the-cone-and-the-orders.html">The Group of Invertibles, the Cone and the Orders</a> owns the cone, its rulings and the projective base. <a href="four-vectors-and-the-interval.html">Four-Vectors and the Interval</a> owns the four-momentum chart and the light-cone frequencies. <a href="rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html">Rotor, Spin, Pair and Carrier: A Survey of the Closure Block</a> owns the reach of the three carriers, which §<em>The Reach of the Three Carriers</em> summarises. <a href="the-massless-fluid-where-the-label-and-value-charts-both-fail.html">The Massless Fluid: Where the Label and Value Charts Both Fail</a> is the place where both descriptions fail at once, and the natural continuation of §<em>The Limits</em>. <a href="norm-and-pairing-conventions.html">Norm and Pairing Conventions</a> fixes the letters and the inertias. The divergence of the polar word in the limit is stated here, in §<em>The Massless Limit Is a Limit in the Element Only</em>.</p>
+<p>The sources of this entry. <a href="relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders</a> owns the cone, its rulings and the projective base. <a href="four-vectors-and-the-interval.html">Four-Vectors and the Interval</a> owns the four-momentum chart and the light-cone frequencies. <a href="rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html">Rotor, Spin, Pair and Carrier: A Survey of the Closure Block</a> owns the reach of the three carriers, which §<em>The Reach of the Three Carriers</em> summarises. <a href="the-massless-fluid-where-the-label-and-value-charts-both-fail.html">The Massless Fluid: Where the Label and Value Charts Both Fail</a> is the place where both descriptions fail at once, and the natural continuation of §<em>The Limits</em>. <a href="norm-and-pairing-conventions.html">Norm and Pairing Conventions</a> fixes the letters and the inertias. The divergence of the polar word in the limit is stated here, in §<em>The Massless Limit Is a Limit in the Element Only</em>.</p>
+<ul>
+<li>R. Penrose and W. Rindler, <em>Spinors and Space-Time</em>, Vol. 1 and 2, Cambridge University Press, 1984 and 1986 — null directions as spinors, the celestial sphere, and the Klein quadric.</li>
+<li>E. P. Wigner, "On unitary representations of the inhomogeneous Lorentz group", <em>Annals of Mathematics</em> 40 (1939) 149 — the null orbit and its little group.</li>
+<li>S. Weinberg, <em>The Quantum Theory of Fields</em>, Vol. 1, Cambridge University Press, 1995, §2.5 — the massless limit and the helicity labels.</li>
+<li>R. Penrose and W. Rindler, <em>Spinors and Space-Time</em>, Vol. 2, chapter on the conformal treatment of infinity — the sky as the boundary of compactified Minkowski space.</li>
+<li><em>The Two Commuting Complex Triples</em> — the two-factor structure that the Klein quadric exhibits.</li>
+<li><em>The Little Group of a Null Momentum: $E(2)$</em> — the group that the boundary's momentum preserves.</li>
+</ul>
       </div>
     </main>
   </div>

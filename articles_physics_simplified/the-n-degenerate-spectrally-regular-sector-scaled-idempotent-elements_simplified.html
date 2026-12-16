@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Massless Regime (simplified) — Biquaternion Universe</title>
+  <title>The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime) (simplified) — Biquaternion Universe</title>
   <meta name="description" content="Claim. On the stratum — the null cone minus the spectral cone — masslessness is a failure of the magnitude and not of the spectrum: the element is a zero…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
@@ -71,8 +71,8 @@
   <div class="page-wrap">
     <main class="article">
       <div class="article-body">
-        <h1 id="the-massless-regime-simplified"><strong>The Massless Regime (simplified)</strong></h1>
-<p>----&gt; <a href="../articles_physics/the-massless-regime.html">Full version of this article</a></p>
+        <h1 id="the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements-the-massless-regime-simplified"><strong>The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime) (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html">Full version of this article</a></p>
 
 
 <p><strong>Claim.</strong> On the stratum $\Sigma_{01}=\{N=0,\ B^{2}\neq0\}$ — the null cone minus the spectral cone — masslessness is a failure of the <em>magnitude</em> and not of the spectrum: the element is a zero divisor with no inverse, no logarithm and no polar decomposition, and it still has two distinct eigenvalues, a unique eigenbasis and a linear set of powers.</p>
@@ -174,6 +174,74 @@ $$</p>
 N(\tilde P_1+\tilde P_2)=-2E_1E_2(1-\cos\theta),\qquad m^{2}=2E_1E_2(1-\cos\theta),
 $$</p>
 <p>checked over one hundred random pairs to $7.1\times10^{-15}$. Mass is not additive: it is carried by the failure of the addition to stay on the cone, and it is a function of the angle and of nothing else.</p>
+<h3 id="8-three-descriptions-of-one-cone">8. Three descriptions of one cone</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>description</th>
+<th>what it is</th>
+<th>structure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>complex</td>
+<td>$\{\tilde X\in\mathbb{C}^{4}:N(\tilde X)=0\}$</td>
+<td>a quadric, complex dimension three, smooth away from its vertex, irreducible</td>
+</tr>
+<tr>
+<td>real</td>
+<td>the Hermitian slice $Q_t=q_t$, $Q_j=iq_j$, $N=q_t^{2}-(q_x^{2}+q_y^{2}+q_z^{2})$</td>
+<td>the light cone, real dimension three, two components once the vertex is removed</td>
+</tr>
+<tr>
+<td>projected</td>
+<td>the cone's rays</td>
+<td>the Klein quadric $\mathbb{CP}^{1}\times\mathbb{CP}^{1}$ over $\mathbb{C}$, the two-sphere over $\mathbb{R}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The form $N$ ($\langle\tilde X\rangle_{\natural}$, the norm) is complex-bilinear, symmetric, non-degenerate and of rank four, and the cone is its zero set. The real slice where the norm is an interval is the Hermitian one, with inertia $(1,3)$ — that is the informational form of a four-vector, real time coefficient; multiplying by $i$ gives the material form $\tilde P_\Phi=i\tilde P$, anti-Hermitian, and the multiplication flips the sign of the norm,</p>
+<p>$$
+N(i\tilde P)=-N(\tilde P)=-E^{2}+\lvert\vec p\rvert^{2}.
+$$</p>
+<p>The two forms have the same zero set, so the real light cone is common to both: three-dimensional, and with the vertex removed it has two components, the future and the past cones. Why the descriptions differ: the complex cone is one connected quadric, while the real cone splits into two halves because the real form is indefinite — the one minus is $i^{2}=-1$ on the time slot — and it is the <em>sign of the time component</em> that separates them. That sign is what "future" and "past" mean, and it is lost in the complexification.</p>
+<h3 id="9-a-null-direction-is-a-spinor-up-to-a-phase">9. A null direction is a spinor up to a phase</h3>
+<p>Two null vectors that differ by a positive real factor have the same direction, so a direction is an equivalence class, and the class is what the sky is made of; the vector has no scale any observation can fix, only a direction and an overall factor.</p>
+<p>A null element has rank-one matrix, so it factors as $\mathsf M_2(\tilde X)=\xi\,\upsilon_{\mathrm{spr}}^{\mathsf T}$ with $\xi,\upsilon_{\mathrm{spr}}\in\mathbb{C}^{2}$, and for a Hermitian null element the two spinors are conjugate,</p>
+<p>$$
+\mathsf M_2(\tilde X)=\operatorname{tr}\mathsf M_2(\tilde X)\,\xi\,\xi^{\dagger},
+$$</p>
+<p>with $\xi$ determined up to the phase $e^{i\alpha}$ and the trace a real scale; the factorisation is exact numerically, and multiplying $\xi$ by a phase leaves the outer product unchanged. The phase is not observable in the null direction, which is why a direction is a point of the <em>projective</em> spinor space and not of the spinor space — but the phase is observable in interference, and it is the same phase the two-to-one cover of the group acts on. So the null direction's "sign" and the group's two-fold cover are one phenomenon in two costumes. For the real cone the future null directions form a two-sphere,</p>
+<p>$$
+\{\text{future null directions}\}\cong S^{2}\cong\mathbb{CP}^{1},
+$$</p>
+<p>the isomorphism being the factorisation: a point of $\mathbb{CP}^{1}$ is a spinor up to phase, and the map to the direction is the outer product.</p>
+<h3 id="10-the-projectivisation-and-the-real-sky-inside-it">10. The projectivisation, and the real sky inside it</h3>
+<p>Projectivising the complex cone gives the Klein quadric,</p>
+<p>$$
+\{\tilde X\in\mathbb{CP}^{3}:N(\tilde X)=0\}\cong\mathbb{CP}^{1}\times\mathbb{CP}^{1},
+$$</p>
+<p>and the two factors are the two spinor chiralities — a complex null direction is a pair of projective spinors, one of each value, the same two-factor structure the algebra shows in its two commuting complex triples and in the self-dual/anti-self-dual split of the field strength. For the real cone only one factor survives as a real sphere, and the real sky sits inside the Klein quadric as the set of <em>conjugate pairs</em>: a null direction is real precisely when its two spinors are conjugate, so the real points are the fixed set of the conjugation that exchanges the two factors.</p>
+<h3 id="11-the-cone-is-the-boundary-of-the-mass-shell">11. The cone is the boundary of the mass shell</h3>
+<p>The mass shell of mass $m$ is the hyperboloid $N=m^{2}$ in the Hermitian representative and $N=-m^{2}$ in the material one — the sign is the representative's and the cone is common to both. Its boundary in the projectivised momentum space is the null cone: as $m\to0$ the hyperboloid approaches the cone and the projectivised hyperboloid approaches the sky, so the sky is the boundary of every mass shell.</p>
+<p>A boost of rapidity $\theta_{\mathrm{rap}}$ acting on a mass $m$ takes it to $(m\cosh\theta_{\mathrm{rap}},m\sinh\theta_{\mathrm{rap}})$ in the time and boost directions; as $\theta_{\mathrm{rap}}\to\infty$ with $m$ fixed both components grow without bound and their ratio tends to one, so the momentum becomes null — the cone is reached at <em>infinite rapidity</em>, and it is a limit and not a value.</p>
+<p>The stabiliser changes in that limit. For $m&gt;0$ it is $SU(2)$, the rotations about the momentum; for $m=0$ it is $E(2)$, the Euclidean group of the plane — the rotations <em>and</em> the two null rotations that shear the momentum. So the little group <em>grows</em>, and that growth is why the massless labels are not a limit of the massive ones in the naive sense: the compact part survives, and the two extra generators leave the null momentum fixed without being rotations.</p>
+<h3 id="12-why-the-massless-labels-are-not-a-term-by-term-limit">12. Why the massless labels are not a term-by-term limit</h3>
+<p>The massive labels are two numbers — the mass, continuous, and the spin, a half-integer; the massless labels are the helicity, a half-integer, and a continuous parameter the little group's non-compact part carries. The massive module of spin $j$ does not converge to a single massless module as $m\to0$: it splits, the $2j+1$ states falling into helicity multiplets, and the multiplicities diverge as the mass goes to zero because the little group has grown — the limit exists only after a reorganisation. The label space also <em>folds</em>: the two Casimirs $N=-m^{2}$ and the Pauli–Lubanski scalar are independent for $m&gt;0$ and become dependent on the cone, where $N=0$ makes the Pauli–Lubanski vector proportional to the momentum, with the helicity as the constant — so the massless label set is not the $m\to0$ limit of the massive one.</p>
+<p>On the cone the two values of the fermion carrier stop talking to each other: $W_{\imath}=hP_{\imath}$ (the Pauli–Lubanski vector proportional to the momentum, $h$ the helicity), so the helicity is Lorentz invariant; and because both chiral projectors reduce to the helicity projectors, chirality and helicity coincide. A mass term is the only term in the Dirac equation that couples the two halves, so at $m=0$ the pair $(\tfrac12,0)\oplus(0,\tfrac12)$ degenerates into two independent carriers, one per helicity — which is why the massless fermion's two helicities may be described by separate Weyl fields and the massive one's may not. The coupling that would have to be removed is exactly the mass.</p>
+<h3 id="13-the-conformal-group-and-what-is-not-claimed">13. The conformal group, and what is <em>not</em> claimed</h3>
+<p>The Lorentz group acts on the sky by Möbius transformations,</p>
+<p>$$
+\xi\mapsto\frac{a\xi+b}{\xi+d},\qquad \begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}\in SL_2(\mathbb{C}),
+$$</p>
+<p>so the group of the sky is $SL_2(\mathbb{C})$ on $\mathbb{CP}^{1}$ — the same $SL_2(\mathbb{C})$ the block has been studying as the group of unit-norm elements of the biquaternion algebra. The Möbius action is two-to-one from $SL_2(\mathbb{C})$ to its projective version, so the sky's conformal group is <em>smaller</em> than the biquaternion group by the centre, the biquaternion group's extra element being the sign: the double cover is invisible on the sky and visible in interference.</p>
+<p>What is <em>not</em> claimed is that the biquaternion group is the four-dimensional conformal group. That group is larger than the Lorentz group — it adds dilations and special conformal transformations — and it is not the biquaternion group and is not contained in it. What the biquaternion group supplies is the Lorentz part and the sky's Möbius action; the rest is an extension. The true claim is that $SL_2(\mathbb{C})$ acts conformally on the sky and that the sky is the boundary of compactified Minkowski space; the false one is that the algebra's group <em>is</em> the four-dimensional conformal group.</p>
+<h2 id="the-two-halves-of-the-sector">The Two Halves of the Sector</h2>
+<p><strong>Hermitian ($\mathbb{B}_{\Psi}$).</strong> $\tilde Q=q_t(e_t+i\vec u)$ with $q_t\neq0$, $|\vec u|=1$: a non-zero real multiple of the Hermitian idempotent $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$. Spectrum $\{2q_t,0\}$, $N=0$, $B^2=-q_t^2\neq0$. Informational reading: the pure state, with the scale $2q_t$ as its weight.</p>
+<p><strong>Anti-Hermitian ($\mathbb{B}_{\Phi}$).</strong> $\tilde Q=q_t(i e_t-\vec u)$: the $i$-image, with $B^2=|\vec q|^2&gt;0$.</p>
+<p>Multiplication by $i$ swaps the halves and preserves the sector: $N(i\tilde Q)=-N(\tilde Q)$, $B^2(i\tilde Q)=-B^2(\tilde Q)$.</p>
+<p><strong>The two slices.</strong> The material slice is the anti-Hermitian half read as the light cone; the informational slice is the Hermitian projector.</p>
 <h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
 <ul>
 <li>The zero divisor is not a division by zero: it is a non-invertible element, and the algebra supplies the kernel, the image and the annihilators, not a singularity or an infinity.</li>
@@ -181,7 +249,15 @@ $$</p>
 <li>The absence of a logarithm is a statement about the exponential's image, not about the flow's existence.</li>
 <li>The idempotent is a state only after a choice of form: over the complex algebra a primitive idempotent need not be Hermitian, and then it is a null flag.</li>
 <li>The cone derives no spin, and the mass formula is not a claim about composing physical systems.</li>
-<li>No dynamics is supplied: no evolution equation and no rate; the numerical checks are checks of identities.</li>
+<li>
+<p>No dynamics is supplied: no evolution equation and no rate; the numerical checks are checks of identities.</p>
+</li>
+<li>
+<p>The biquaternion group is not the four-dimensional conformal group, and the conformal group is not contained in it.</p>
+</li>
+<li>The null cone is not reached at finite rapidity: it is a limit, not a value.</li>
+<li>The massless representations are not the term-by-term limit of the massive ones; the limit exists only after a reorganisation.</li>
+<li>The phase of a null spinor is not observable in the direction, only in interference.</li>
 </ul>
 <h2 id="situation-in-case-of-a-particular-spatial-direction">Situation in Case of a Particular Spatial Direction</h2>
 <p><strong>This section is conditional.</strong> A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. It is one axis $\vec u_{\mathrm r}$ with one ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$.</p>
