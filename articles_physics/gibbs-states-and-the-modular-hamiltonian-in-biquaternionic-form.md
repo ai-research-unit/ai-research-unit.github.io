@@ -482,4 +482,4 @@ The Generic Model's thermodynamic section owns the field-level Gibbs state, the 
 - [Biquaternion Gibbs States and the Modular Hamiltonian](../articles_maths/biquaternion-gibbs-states-and-the-modular-hamiltonian.html), the proof primary.
 - [Gibbs States and the Modular Hamiltonian](../articles_maths/gibbs-states-and-the-modular-hamiltonian.html), the Part III primary.
 - [Thermality: KMS States and the Modular Flow in Biquaternionic Form](thermality-kms-states-and-the-modular-flow-in-biquaternionic-form.html), the KMS property.
-- [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html), the field-level thermodynamic input.
+- Generic Model's [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html), the field-level thermodynamic input.

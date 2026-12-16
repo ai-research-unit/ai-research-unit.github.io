@@ -260,5 +260,5 @@ No dynamics, no arrow of time and no preferred metric are supplied. The article 
 - [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html), for the spectrum, the eigenprojections, the normality criterion, the left and right eigenvalue problems and the spectral theorem.
 - [The Operators of the Algebra](the-operators-of-the-algebra.html), for the matrix model used throughout.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the Hermitian state space and the Born rule.
-- [The Measurement Problem in Algebraic Form](decoherence-as-idempotent-projection.html), for the measurement postulate that this article does not derive.
-- [Quantum Channels and the Reversible/Irreversible Dichotomy](quantum-channels-and-the-reversible-irreversible-dichotomy.html), for the dynamics that a non-normal generator would have to supply.
+- [Biquaternion Measurements: POVMs, Effects and the Positive Cone](../articles_maths/biquaternion-measurements-povms-effects-and-the-positive-cone.html), for the measurement postulate that this article does not derive.
+- [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](../articles_maths/biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html), for the dynamics that a non-normal generator would have to supply.

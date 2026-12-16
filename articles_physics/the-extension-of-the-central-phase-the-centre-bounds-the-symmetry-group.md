@@ -161,7 +161,7 @@ does not contain.
 
 ## Further Reading
 
-- [The Centre of the Biquaternion Algebra as the Classical Sector](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), for the computation of the centre, its
+- [The Centre Is Picked Out Five Times, and That Is Why It Is the Classical](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), for the computation of the centre, its
   five characterisations and its interpretation as the classical sector.
 - [The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-subalgebra-of-the-biquaternions-is-u2.html), for the ceiling, the
   Cartan decomposition and the enlargements that pass it.

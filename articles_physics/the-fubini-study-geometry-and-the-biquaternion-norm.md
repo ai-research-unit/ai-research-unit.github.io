@@ -35,7 +35,7 @@ $$
 \tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi}),\quad |\vec s_{\Psi}|\leq1 ,
 $$
 
-Two symmetric forms live on the same four-dimensional real space, and the whole geometry of this article rests on keeping them apart. The state space, normalisation and Born pairing are those fixed in [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) in this Relativity subsection and used unchanged by [Quantum Foundations in the Biquaternion Framework: The Operational Core and the Frontier](quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier.html); the article uses them and does not introduce a second state convention.
+Two symmetric forms live on the same four-dimensional real space, and the whole geometry of this article rests on keeping them apart. The state space, normalisation and Born pairing are those fixed in [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) and used unchanged by the operational core of this category ([Quantum Physics in the Biquaternion Framework: The Operational Core and the Frontier](quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier.html)); the article uses them and does not introduce a second state convention.
 
 **The plain form.** For two Hermitian elements $\tilde{H}_{\Psi,1}=h_{t,1}\,e_t+i\vec h_{\Psi,1}$ and $\tilde{H}_{\Psi,2}=h_{t,2}\,e_t+i\vec h_{\Psi,2}$,
 $$

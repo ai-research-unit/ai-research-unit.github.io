@@ -495,3 +495,5 @@ Eight readings, each with a boundary. The kernel is the clock, the frequency its
 - [Curved-Spacetime KMS and Modular Flow](curved-spacetime-kms-and-modular-flow.html), the archived thermal reading, which needs a state other than the unit's.
 - [The Bisognano–Wichmann Theorem under the Biquaternion Framework](the-bisognano-wichmann-theorem-under-the-biquaternion-framework.html), the archived identification of a modular flow with a boost.
 - [The Unruh Effect in Biquaternionic Form](the-unruh-effect-in-biquaternionic-form.html), the archived reading of that flow by an accelerated observer.
+
+The sector readings. [The Analysis, the Transform and the Singular Sets in the Material Sector](the-analysis-the-transform-and-the-singular-sets-in-the-material-sector.html) and [The Analysis, the Transform and the Singular Sets in the Informational Sector](the-analysis-the-transform-and-the-singular-sets-in-the-informational-sector.html) read the transform on the two slices.

@@ -168,7 +168,7 @@ First, the configuration is a static finite-energy saddle with unit $\mathrm{SU}
 
 ## Standing
 
-The parent treatment is [The Sphaleron](the-sphaleron.html) and [Topology and the Sphaleron](topology-and-the-sphaleron.html). The field equations are [The Field Equations of the Bosonic Electroweak Model](the-field-equations-of-the-bosonic-electroweak-model-yang-mills-and-the-scalar-doublet.html). This article removes the fermion-number interpretation and keeps the bosonic saddle.
+The parent treatment is *The Sphaleron* and *Topology and the Sphaleron*. The field equations are [The Field Equations of the Bosonic Electroweak Model](the-field-equations-of-the-bosonic-electroweak-model-yang-mills-and-the-scalar-doublet.html). This article removes the fermion-number interpretation and keeps the bosonic saddle.
 
 ## Checks
 
@@ -196,6 +196,6 @@ It has one negative mode and changes the Chern–Simons number by one. It has no
 
 ## Further Reading
 
-- [The Sphaleron](the-sphaleron.html). The parent saddle.
+- *The Sphaleron*. The parent saddle.
 - [The Bosonic Electroweak Thermodynamics](the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition.html). The thermal setting.
 - [The Gauge Identity, the Anomaly and the Axioms of the Bosonic Electroweak Model](the-gauge-identity-the-anomaly-and-the-axioms-of-the-bosonic-electroweak-model.html). Why the anomaly sums are empty.

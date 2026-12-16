@@ -2,9 +2,9 @@
 
 ## Introduction
 
-**The names.** The sector is the union of two potency names: $\Sigma_{01}$, the scaled idempotents $\tilde Q=2Q_t\tilde\Pi$, and $\Sigma_{00}$, the nilpotents. The operators below are computed on both. Where a scalar multiple of a shape is written, the scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$.
+**The names.** The stratum is the union of two potency names: $\Sigma_{01}$, the scaled idempotents $\tilde Q=2Q_t\tilde\Pi$, and $\Sigma_{00}$, the nilpotents. The operators below are computed on both. Where a scalar multiple of a shape is written, the scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$.
 
-**The two projectors of the algebra.** Two endomorphisms of $\mathbb{B}$ are not of the polar family and are worth naming at the start, because they act on every sector: $P_{0}=\tfrac12(\mathrm{id}+\natural)$ and $P_{1}=\tfrac12(\mathrm{id}-\natural)$, with $P_{0}^{2}=P_{0}$, $P_{1}^{2}=P_{1}$, $P_{0}P_{1}=0$ and $P_{0}+P_{1}=\mathrm{id}$. Their images are the centre $\mathbb{C}e_t$ and the complexified vector part $\mathbb{C}\mathfrak{k}$, the two summands of the Clebsch–Gordan series $V_{1/2}\otimes V_{1/2}=V_{1}\oplus V_{0}$ of the algebra. They are canonical, they carry no parameter, and nothing in this article depends on them; they are named here because they are the only two idempotent endomorphisms that come with the algebra itself. The decomposition is *The Clebsch–Gordan Decomposition of the Biquaternion Algebra*.
+**The two projectors of the algebra.** Two endomorphisms of $\mathbb{B}$ are not of the polar family and are worth naming at the start, because they act on every stratum: $P_{0}=\tfrac12(\mathrm{id}+\natural)$ and $P_{1}=\tfrac12(\mathrm{id}-\natural)$, with $P_{0}^{2}=P_{0}$, $P_{1}^{2}=P_{1}$, $P_{0}P_{1}=0$ and $P_{0}+P_{1}=\mathrm{id}$. Their images are the centre $\mathbb{C}e_t$ and the complexified vector part $\mathbb{C}\mathfrak{k}$, the two summands of the Clebsch–Gordan series $V_{1/2}\otimes V_{1/2}=V_{1}\oplus V_{0}$ of the algebra. They are canonical, they carry no parameter, and nothing in this article depends on them; they are named here because they are the only two idempotent endomorphisms that come with the algebra itself. The decomposition is *The Clebsch–Gordan Decomposition of the Biquaternion Algebra*.
 
 This article treats the two-sided operator, the Hermitian pair $\mathrm{Sd}_{\tilde Q}$, on the **null cone** $N=\langle\tilde Q\rangle_{\natural}=0$, the closed set of real codimension two. It is the two-sided companion of *One-Sided Operators on the N-degenerate stratum*, the same polar pair read on two sides.
 
@@ -14,7 +14,7 @@ $$
 \mathrm{Sd}_{\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{*}.
 $$
 
-**What the norm decides, and what the vector form decides.** The norm decides the collapse: on the whole null cone the operator has rank one, its image is a single null line, and its kernel has dimension three. Nothing about that changes inside the sector. The second condition $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ decides the **spectrum and the Jordan type**: on $\Sigma_{01}$ the operator has the eigenvalue $\lvert\digamma_{\mathrm{scl}}\rvert^{2}=4a^{2}\cos^{2}\theta$ and is a projection up to scale, and on $\Sigma_{00}$ the operator is square-zero, with the single eigenvalue zero, one Jordan block of size two and two further zero directions.
+**What the norm decides, and what the vector form decides.** The norm decides the collapse: on the whole null cone the operator has rank one, its image is a single null line, and its kernel has dimension three. Nothing about that changes inside the stratum. The second condition $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ decides the **spectrum and the Jordan type**: on $\Sigma_{01}$ the operator has the eigenvalue $\lvert\digamma_{\mathrm{scl}}\rvert^{2}=4a^{2}\cos^{2}\theta$ and is a projection up to scale, and on $\Sigma_{00}$ the operator is square-zero, with the single eigenvalue zero, one Jordan block of size two and two further zero directions.
 
 The polar pair of *The Polar Decomposition of an N-Degenerate Biquaternion* survives on both strata,
 
@@ -69,7 +69,7 @@ P=u u^{\dagger}=\frac{\tilde Q\tilde Q^{*}}{4a^{2}},
 \tilde Q_0=u v^{\dagger}=\frac{\tilde Q}{2a},
 $$
 
-with $P$ a rank-one Hermitian idempotent and $\tilde Q_0$ a partial isometry. In the closed form of the sector,
+with $P$ a rank-one Hermitian idempotent and $\tilde Q_0$ a partial isometry. In the closed form of the stratum,
 
 $$
 a=\frac{\lvert\digamma_{\mathrm{scl}}\rvert\sqrt{\kappa}}{2}=\lvert Q_t\rvert\sqrt{\kappa},
@@ -222,7 +222,7 @@ $$
 =\lvert\langle\tilde Q\rangle_{\natural}\rvert^{2}\langle\tilde X\rangle_{\natural}.
 $$
 
-On $\Sigma_{01}$ the element is a zero divisor, so $\mathrm{Sd}_{\tilde Q}$ is not invertible. The properties are those of *Operators of the Polar Word: The Common Framework*; the sector changes the values.
+On $\Sigma_{01}$ the element is a zero divisor, so $\mathrm{Sd}_{\tilde Q}$ is not invertible. The properties are those of *Operators of the Polar Word: The Common Framework*; the stratum changes the values.
 
 ### The closed form on the idempotent multiples
 
@@ -632,7 +632,7 @@ $$
 
 It reads the $v$-slot of $\tilde X$ through the scalar $v^{\dagger}\mathsf M_2(\tilde X)v$ and writes it on the $u$-slot. The relative phase of $u$ and $v$ cancels, because the two-sided operator uses $u$ and $u^{\dagger}$ on the outside and $v$ and $v^{\dagger}$ on the inside. The eigenvalue is $4a^{2}\lvert v^{\dagger}u\rvert^{2}=\lvert\digamma_{\mathrm{scl}}\rvert^{2}$; the singular value is $4a^{2}$. The two slots are not orthogonal on $\Sigma_{01}$: their overlap has modulus $\cos\theta=1/\sqrt{\kappa}$. At the wall $\Sigma_{00}$ the overlap vanishes, the slots are orthogonal, and the two-sided operator becomes nilpotent.
 
-This is the precise form of the two-slot structure of the regular two-sided operator. In the regular sector the two slots are the two graded halves, and the two-sided operator carries the full angle and rapidity as the product of the two half-factors. On the null cone the two slots are the singular vectors of the rank-one element, and the two-sided operator carries only the squared overlap $\cos^{2}\theta$. The angle between the slots replaces the angle of the Lorentz transformation.
+This is the precise form of the two-slot structure of the regular two-sided operator. In the regular stratum the two slots are the two graded halves, and the two-sided operator carries the full angle and rapidity as the product of the two half-factors. On the null cone the two slots are the singular vectors of the rank-one element, and the two-sided operator carries only the squared overlap $\cos^{2}\theta$. The angle between the slots replaces the angle of the Lorentz transformation.
 
 ### The Peirce picture on the nilpotents
 
@@ -648,7 +648,7 @@ $$
 \end{pmatrix}.
 $$
 
-The chain is $\tilde\Pi_{\mathrm{id},-}\to4a^{2}\tilde\Pi_{\mathrm{id},+}\to0$. The image is the $(+,+)$ corner, the chain starts in the $(--)$ corner, and the two mixed corners are killed. In the regular sector the two-sided operator is a conformal Lorentz transformation with four eigenvalue products $\lambda_i\bar\lambda_j$; here all four products vanish. In the N-regular, spectrally degenerate stratum the two-sided operator is a unipotent operator of Jordan type $3+1$; here it is a nilpotent operator of Jordan type $2+1+1$. The two chiral slots of the regular theory coalesce into the single chain $\tilde\Pi_{\mathrm{id},-}\to\tilde\Pi_{\mathrm{id},+}$.
+The chain is $\tilde\Pi_{\mathrm{id},-}\to4a^{2}\tilde\Pi_{\mathrm{id},+}\to0$. The image is the $(+,+)$ corner, the chain starts in the $(--)$ corner, and the two mixed corners are killed. In the regular stratum the two-sided operator is a conformal Lorentz transformation with four eigenvalue products $\lambda_i\bar\lambda_j$; here all four products vanish. In the N-regular, spectrally degenerate stratum the two-sided operator is a unipotent operator of Jordan type $3+1$; here it is a nilpotent operator of Jordan type $2+1+1$. The two chiral slots of the regular theory coalesce into the single chain $\tilde\Pi_{\mathrm{id},-}\to\tilde\Pi_{\mathrm{id},+}$.
 
 ### The singular-vector picture on the nilpotents
 
@@ -724,7 +724,7 @@ $$
 
 a unipotent Lorentz flow of Jordan type $2+1+1$. It fixes the kernel hyperplane and shears along the single chain. The generator $\mathrm{Sd}_{\tilde Q}$ is singular; the one-parameter group it generates is invertible.
 
-The one-sided exponential of the companion article is a unipotent shear of the operator space, not a Lorentz transformation. The two-sided exponential is a unipotent Lorentz flow. The difference is the same as in the regular sector, at the level of the slots: the one-sided operator reads one slot and the two-sided operator pairs two. The analogy stops there. In the regular sector the one-sided slot carries the half-angle $\theta/2$; here there is no angle to halve, and the one-sided exponential is unipotent.
+The one-sided exponential of the companion article is a unipotent shear of the operator space, not a Lorentz transformation. The two-sided exponential is a unipotent Lorentz flow. The difference is the same as in the regular stratum, at the level of the slots: the one-sided operator reads one slot and the two-sided operator pairs two. The analogy stops there. In the regular stratum the one-sided slot carries the half-angle $\theta/2$; here there is no angle to halve, and the one-sided exponential is unipotent.
 
 ## Worked Examples
 
@@ -866,7 +866,7 @@ The phase $e^{i\beta}$ cancels in the two-sided operator. The two-sided operator
 
 | item | value |
 |---|---|
-| sector | $\Sigma_{01}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}\neq0\}$ |
+| stratum | $\Sigma_{01}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}\neq0\}$ |
 | parameter | $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\digamma_{\mathrm{scl}}=2Q_t\neq0$ |
 | two-sided operator | $\mathrm{Sd}_{\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{*}$ |
 | closed form | $\mathrm{Sd}_{\tilde Q}=\lvert\digamma_{\mathrm{scl}}\rvert^{2}\mathrm{Sd}_{\tilde\Pi_{\mathrm{id}}}$, $\mathrm{Sd}_{\tilde\Pi_{\mathrm{id}}}^{2}=\mathrm{Sd}_{\tilde\Pi_{\mathrm{id}}}$ |
@@ -888,7 +888,7 @@ The phase $e^{i\beta}$ cancels in the two-sided operator. The two-sided operator
 
 | item | value |
 |---|---|
-| sector | $\Sigma_{00}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}=0\}$ |
+| stratum | $\Sigma_{00}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}=0\}$ |
 | parameter | $\tilde\pi_{\mathrm{nil}}=\vec A+i\vec B$, $\lVert\vec A\rVert=\lVert\vec B\rVert=a>0$, $\vec A\cdot\vec B=0$ |
 | canonical pair | $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm i\vec n)/2$, $\vec n=\vec A\times\vec B/a^{2}$ |
 | polar pair | $\tilde Q_H=2a\tilde\Pi_{\mathrm{id},+}$, $\tilde Q_0=\tilde\pi_{\mathrm{nil}}/(2a)$, $\tilde Q_0^{2}=0$ |

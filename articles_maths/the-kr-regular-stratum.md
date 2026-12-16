@@ -51,7 +51,7 @@ the union of the **positive region** $\mathbb{B}^{\natural*}_+=\{\langle\tilde Q
 
 *Proof.* $|Q_t|>\lVert\vec Q\rVert\ge0$ gives $Q_t\neq0$; $|Q_t|<\lVert\vec Q\rVert$ gives $\vec Q\neq0$. The origin has value $0$ and lies in neither region.
 
-**Remark (the sector is the set of non-isotropic elements).** An element is isotropic when its line is totally isotropic, that is, when the form vanishes identically on the line; the sector is exactly the complement of that set. The word regular is used in the metric sense of the main article, not in the ring-theoretic sense of a non-zero-divisor.
+**Remark (the stratum is the set of non-isotropic elements).** An element is isotropic when its line is totally isotropic, that is, when the form vanishes identically on the line; the stratum is exactly the complement of that set. The word regular is used in the metric sense of the main article, not in the ring-theoretic sense of a non-zero-divisor.
 
 ## The Two Signs
 
@@ -85,11 +85,11 @@ with $D^2=\{w\in\mathbb{C}:|w|<1\}$ the open unit disk and $S^5=\{W\in\mathbb{C}
 
 *Proof.* Two vectors of equal non-zero value are carried one to the other by an isometry of the form, by Witt's theorem. The stabiliser of a positive vector is the $*$-unitary group of its orthogonal complement, which is negative definite of complex dimension three, hence $\mathrm{U}(3)$; the stabiliser of a negative vector is the $*$-unitary group of a complement of inertia $(1,2)$, hence $\mathrm{U}(1,2)$. The dimensions agree: $\dim_{\mathbb{R}}\mathrm{U}(1,3)=16$, $\dim_{\mathbb{R}}\mathrm{U}(3)=\dim_{\mathbb{R}}\mathrm{U}(1,2)=9$, and $16-9=7$ is the real dimension of a level set.
 
-**Corollary (the sector is not one orbit).** The regular sector is a union of level sets and therefore of infinitely many orbits; the invariant that separates them is the value of the norm, and it is the only continuous invariant of the sector under the isometry group.
+**Corollary (the stratum is not one orbit).** The regular stratum is a union of level sets and therefore of infinitely many orbits; the invariant that separates them is the value of the norm, and it is the only continuous invariant of the stratum under the isometry group.
 
 ## Geometry
 
-**Theorem (open and dense).** The sector $\mathbb{B}^{\natural*}$ is open and dense in $\mathbb{B}$, of real dimension $8$. Its complement $\mathcal K$ is closed, of empty interior and of real codimension one, and it is the common boundary
+**Theorem (open and dense).** The stratum $\mathbb{B}^{\natural*}$ is open and dense in $\mathbb{B}$, of real dimension $8$. Its complement $\mathcal K$ is closed, of empty interior and of real codimension one, and it is the common boundary
 
 $$
 \partial\mathbb{B}^{\natural*}_+=\partial\mathbb{B}^{\natural*}_-=\mathcal K .
@@ -105,7 +105,7 @@ $$
 
 ## Multiplication and Inversion
 
-**Theorem (the sector is not closed under multiplication).** The product of two regular elements can be positive, negative or null.
+**Theorem (the stratum is not closed under multiplication).** The product of two regular elements can be positive, negative or null.
 
 *Proof.* Four witnesses.
 
@@ -133,9 +133,9 @@ $$
 \langle\tilde Q^{-1}\rangle_{\natural*}=\frac{|Q_t|^2-\lVert\vec Q\rVert^2}{\lvert\langle\tilde Q\rangle_{\natural}\rvert^2}.
 $$
 
-**Corollary (the sector is inversion-stable).** The regular sector is stable under inversion wherever inversion is defined, and each sign region is stable as well: inversion preserves the sign and rescales the value by a positive factor. The positive region is a **symmetric subset of the group of invertibles** — closed under inversion, not closed under multiplication. The negative region contains zero divisors, on which inversion is undefined, and on its units it is inversion-stable.
+**Corollary (the stratum is inversion-stable).** The regular stratum is stable under inversion wherever inversion is defined, and each sign region is stable as well: inversion preserves the sign and rescales the value by a positive factor. The positive region is a **symmetric subset of the group of invertibles** — closed under inversion, not closed under multiplication. The negative region contains zero divisors, on which inversion is undefined, and on its units it is inversion-stable.
 
-**Remark (the group actions).** The sector is stable under $\mathbb{C}^{\times}$ and under the Krein isometry group $\mathrm{U}(1,3)$, which preserves the value. It is not stable under the group of invertibles acting by similarity: the conjugation of §*Why There Is No Spectral Split* moves an element of the negative region to another value.
+**Remark (the group actions).** The stratum is stable under $\mathbb{C}^{\times}$ and under the Krein isometry group $\mathrm{U}(1,3)$, which preserves the value. It is not stable under the group of invertibles acting by similarity: the conjugation of §*Why There Is No Spectral Split* moves an element of the negative region to another value.
 
 ## Relation to the Algebraic Partition
 
@@ -147,7 +147,7 @@ $$
 $$
 in contradiction with positivity. A non-zero element that is not a zero divisor is invertible.
 
-**Theorem (the zero divisors of the sector).** The zero divisors of the regular sector are exactly the zero divisors that are not doubly null,
+**Theorem (the zero divisors of the stratum).** The zero divisors of the regular stratum are exactly the zero divisors that are not doubly null,
 
 $$
 \mathcal Z\cap\mathbb{B}^{\natural*}=\mathcal Z\setminus\mathcal K_{\mathrm d},
@@ -155,9 +155,9 @@ $$
 
 and they all lie in the negative region.
 
-*Proof.* By *Kr-Regularity and Degeneracy in the Biquaternion Algebra*, §*The degeneracy case: the null set*, an algebraic-null element has non-positive Krein norm, with equality exactly on the doubly null Peirce lines. So a zero divisor has negative or zero Krein norm; it is in the regular sector exactly when the value is negative, and then it is not doubly null. Conversely a zero divisor that is not doubly null has negative value and lies in the sector.
+*Proof.* By *Kr-Regularity and Degeneracy in the Biquaternion Algebra*, §*The degeneracy case: the null set*, an algebraic-null element has non-positive Krein norm, with equality exactly on the doubly null Peirce lines. So a zero divisor has negative or zero Krein norm; it is in the regular stratum exactly when the value is negative, and then it is not doubly null. Conversely a zero divisor that is not doubly null has negative value and lies in the stratum.
 
-**The sector against the algebraic partition.**
+**The stratum against the algebraic partition.**
 
 | | unit | zero divisor |
 |---|---|---|
@@ -166,13 +166,13 @@ and they all lie in the negative region.
 
 The pair is $(\langle\tilde Q\rangle_{\natural*},\langle\tilde Q\rangle_{\natural})$.
 
-**Corollary (the sector meets every algebraic class except the origin).** The regular sector contains positive units, negative units and negative zero divisors. The origin, which is neither an invertible element nor a zero divisor, is the only algebraic class it misses, and the origin lies in the degenerate stratum.
+**Corollary (the stratum meets every algebraic class except the origin).** The regular stratum contains positive units, negative units and negative zero divisors. The origin, which is neither an invertible element nor a zero divisor, is the only algebraic class it misses, and the origin lies in the degenerate stratum.
 
-**Remark (the sector is not the group of invertibles).** The group of invertibles is the union of the positive region and the negative units; it is strictly larger than the positive region and strictly smaller than the sector. The difference is the negative zero divisors, on which the two partitions disagree.
+**Remark (the stratum is not the group of invertibles).** The group of invertibles is the union of the positive region and the negative units; it is strictly larger than the positive region and strictly smaller than the stratum. The difference is the negative zero divisors, on which the two partitions disagree.
 
 ## Comparison with the degenerate stratum
 
-| | regular sector | degenerate stratum |
+| | regular stratum | degenerate stratum |
 |---|---|---|
 | condition | $\langle\tilde Q\rangle_{\natural*}\neq0$ | $\langle\tilde Q\rangle_{\natural*}=0$ |
 | real dimension | $8$ | $7$ |
@@ -184,7 +184,7 @@ The pair is $(\langle\tilde Q\rangle_{\natural*},\langle\tilde Q\rangle_{\natura
 | closed under products | no | no |
 | closed under inversion | on the invertibles | on the isotropic units |
 
-**The two sectors exhaust the algebra.** $\mathbb{B}=\mathbb{B}^{\natural*}\uplus\mathcal K$, and the partition is by the value alone. The comparison of the algebraic classes inside each sector is the content of the two articles: here the classes are separated by the sign, there by the algebraic norm.
+**The two strata exhaust the algebra.** $\mathbb{B}=\mathbb{B}^{\natural*}\uplus\mathcal K$, and the partition is by the value alone. The comparison of the algebraic classes inside each stratum is the content of the two articles: here the classes are separated by the sign, there by the algebraic norm.
 
 ## Consequences
 
@@ -194,9 +194,9 @@ The pair is $(\langle\tilde Q\rangle_{\natural*},\langle\tilde Q\rangle_{\natura
 
 **The polar decomposition.** The modulus–unit decomposition $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U$ requires $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}=\langle\tilde Q\rangle_{\natural}$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}\neq0$, so it exists exactly on the group of invertibles. It therefore exists throughout the positive region, and on the negative region exactly off the zero divisors. The decomposition itself is *The Complete Polar Decomposition of an N-Regular Biquaternion*.
 
-**The adjoint.** The Krein adjoint is defined for every element, because the form is non-degenerate, so the sector imposes no restriction on it; the operator theory is *J-Self-Adjoint and J-Unitary Operators on the General Quaternionic Sesqualgebra*.
+**The adjoint.** The Krein adjoint is defined for every element, because the form is non-degenerate, so the stratum imposes no restriction on it; the operator theory is *J-Self-Adjoint and J-Unitary Operators on the General Quaternionic Sesqualgebra*.
 
-**The level sets.** The sector is the union of the level sets $\{\langle\tilde Q\rangle_{\natural*}=c\}$ over $c\neq0$, each a homogeneous space, the positive ones of type $\mathrm{U}(1,3)/\mathrm{U}(3)$ and the negative ones of type $\mathrm{U}(1,3)/\mathrm{U}(1,2)$. Their topology is *The Krein Level Sets and the Hyperbolic Structure*, and the positive family is the complex hyperbolic ball.
+**The level sets.** The stratum is the union of the level sets $\{\langle\tilde Q\rangle_{\natural*}=c\}$ over $c\neq0$, each a homogeneous space, the positive ones of type $\mathrm{U}(1,3)/\mathrm{U}(3)$ and the negative ones of type $\mathrm{U}(1,3)/\mathrm{U}(1,2)$. Their topology is *The Krein Level Sets and the Hyperbolic Structure*, and the positive family is the complex hyperbolic ball.
 
 ## Summary
 
@@ -212,7 +212,7 @@ The pair is $(\langle\tilde Q\rangle_{\natural*},\langle\tilde Q\rangle_{\natura
 | algebraic classes | positive units, negative units, negative zero divisors; no positive zero divisor |
 | operators | left multiplication and the two-sided operator follow the algebraic norm; the polar decomposition exists exactly on the invertibles |
 
-The sector is the metric interior and exterior of the null set, taken together. It carries two signs, two topologies and three algebraic classes, and it is the whole of the algebra on which the Krein norm is a genuine measure: the positive region is the inside of the cone, the negative region the outside, and the null set between them is the degenerate stratum.
+The stratum is the metric interior and exterior of the null set, taken together. It carries two signs, two topologies and three algebraic classes, and it is the whole of the algebra on which the Krein norm is a genuine measure: the positive region is the inside of the cone, the negative region the outside, and the null set between them is the degenerate stratum.
 
 ## Summary of Notation
 

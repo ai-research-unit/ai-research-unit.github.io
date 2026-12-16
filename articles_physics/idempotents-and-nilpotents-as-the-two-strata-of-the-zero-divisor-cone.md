@@ -358,11 +358,11 @@ The qualifiers matter. The origin is in the cone but is not a zero divisor; $e_t
 
 ## Further Reading
 
-- [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the characteristic polynomial and the spectral-degenerate cone.
-- [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the norm, the criterion, the pure and non-pure strata.
-- [Zero Divisors and Invertibles in the Biquaternion Algebra](zero-divisors-and-invertibles-in-the-biquaternion-algebra.html), for the annihilators and the form-free proof of the criterion.
-- [The Square Roots of One and the Idempotents of the Biquaternion Algebra](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents.
-- [The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra](the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html), for the nilpotent cone.
+- [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html), for the spectral criterion, the characteristic polynomial and the spectral-degenerate cone.
+- [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the norm, the criterion, the pure and non-pure strata.
+- [Zero Divisors and Invertibles in the Biquaternion Algebra](../articles_maths/zero-divisors-and-invertibles-in-the-biquaternion-algebra.html), for the annihilators and the form-free proof of the criterion.
+- [The Square Roots of One and the Idempotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents.
+- [The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html), for the nilpotent cone.
 - [The N-Regular, spectrally regular stratum: Apotent Elements](the-n-regular-spectrally-regular-stratum-apotent-elements.html), for $\Sigma_{11}$ and the units with distinct eigenvalues.
 - [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html), for $\Sigma_{10}$ and the units with a repeated eigenvalue.
 - [The N-degenerate stratum](../articles_maths/the-n-degenerate-stratum.html), for the cone as a set, its geometry and its topology.
@@ -370,6 +370,6 @@ The qualifiers matter. The origin is in the cone but is not a zero divisor; $e_t
 - [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html), for $\Sigma_{00}$ and the nilpotents.
 - [The Product of Two Unipotent Elements and Its Spectrum](the-product-of-two-unipotent-elements-and-its-spectrum.html), for the unipotents $e_t+\vec\Pi_{\mathrm{nil}}$, the unit shift of the nilpotents.
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four strata and the chain of invariants.
-- [The Reduced Norm and Spectral Degeneracy in the Split-Biquaternion Algebra](the-reduced-norm-and-spectral-degeneracy-in-the-split-biquaternion-algebra.html), for the contrast in the split case.
+- [The Reduced Norm and Spectral Degeneracy in the Split-Biquaternion Algebra](../articles_maths/the-reduced-norm-and-spectral-degeneracy-in-the-split-biquaternion-algebra.html), for the contrast in the split case.
 - S. J. Sangwine and D. Alfsmann, "Determination of the biquaternion divisors of zero, including the idempotents and nilpotents", *Advances in Applied Clifford Algebras* **20** (2010) 401--416.
 - [Potency, the N Norm and Spectral Regularity and Degeneracy](potency-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four-way partition in which these two strata are the two norm-degenerate classes.

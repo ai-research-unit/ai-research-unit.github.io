@@ -14,9 +14,9 @@
 
 <a href="../articles_physics_simplified/the-quantum-relativity-tension-and-the-biquaternion-framework_simplified.html">The Quantum–Relativity Tension and the Biquaternion Framework (simplified)</a>
 
-<a href="../articles_physics_simplified/quantum-physics-in-biquaternionic-form_simplified.html">Quantum Physics in Biquaternionic Form (simplified)</a>
-
 <a href="../articles_physics_simplified/relativity-in-biquaternionic-form_simplified.html">Relativity in Biquaternionic Form (simplified)</a>
+
+<a href="../articles_physics_simplified/quantum-physics-in-biquaternionic-form_simplified.html">Quantum Physics in Biquaternionic Form (simplified)</a>
 
 <a href="../articles_physics_simplified/the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory_simplified.html">The Biquaternion Universe as an Improvement of the Quaternionic Quantum Theory (simplified)</a>
 
@@ -31,6 +31,8 @@
 <a href="../articles_physics_simplified/the-local-complex-structure-and-the-speed-of-light_simplified.html">The Local Complex Structure and the Speed of Light (simplified)</a>
 
 ### Limits, Cost & Empirical Status
+
+<a href="../articles_physics_simplified/empirical-equivalence-with-relativity-and-quantum-theory-through-three-isomorphisms_simplified.html">The Biquaternion Framework, Relativity and Quantum Theory: Empirical Equivalence Through Three Isomorphisms on the Developed Domains (simplified)</a>
 
 <a href="../articles_physics_simplified/the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom_simplified.html">The Biquaternion Framework and the Canonical Commutation Relation: An Independent Axiom (simplified)</a>
 

@@ -479,14 +479,14 @@ Every element of the norm-one group except $-e_t$ is a product of two non-trivia
 ## Further Reading
 
 - [The N-regular stratum](../articles_maths/the-n-regular-stratum.html), for the norm-one group, the matrix identification $\mathbb{B}^{\times}_1\cong SL_2(\mathbb{C})$ and the polar retraction.
-- [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the quaternionic norm, its zero locus and the two norm cases.
+- [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the quaternionic norm, its zero locus and the two norm cases.
 - [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html), for the unipotent elements, the scalar line and the Jordan part.
-- [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the group law on the sector, the product formula $B^2=Q_{t1}^2Q_{t2}^2s(2-s)$ and the two roots $s=0$ and $s=2$.
-- [The Spectrum](the-spectrum-of-a-biquaternion.html), for the characteristic polynomial, the discriminant, the cone and the similarity classification.
+- [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the group law on the sector, the product formula $B^2=Q_{t1}^2Q_{t2}^2s(2-s)$ and the two roots $s=0$ and $s=2$.
+- [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html), for the characteristic polynomial, the discriminant, the cone and the similarity classification.
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four strata and the place of the defective elements in them.
 - [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the nilpotents whose shift by $e_t$ these unipotents are, and their place in the null cone.
-- [$M_2(\mathbb{C})$ Pauli Representation](m2c-pauli-representation.html), for the matrix model, the basis images and the isomorphism $\mathbb{B}\cong M_2(\mathbb{C})$.
-- [The $M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for $\operatorname{Tr}\mathsf{M}_2(\tilde Q)=2Q_t$ and $\det\mathsf{M}_2(\tilde Q)=N(\tilde Q)$.
+- [$M_2(\mathbb{C})$ Pauli Representation](../articles_maths/m2c-pauli-representation.html), for the matrix model, the basis images and the isomorphism $\mathbb{B}\cong M_2(\mathbb{C})$.
+- [The $M_4(\mathbb{C})$ Axis-Free Representation](../articles_maths/m4c-axis-free-representation.html), for $\operatorname{Tr}\mathsf{M}_2(\tilde Q)=2Q_t$ and $\det\mathsf{M}_2(\tilde Q)=N(\tilde Q)$.
 - [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html), for the pure nilpotents and the nilpotent stratum.
-- [The Jordan Basis of a Spectrally Degenerate Biquaternion](the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html), for the defective elements, their Jordan form and their centraliser.
-- [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra, the conjugation and the remarkable subspaces.
+- [The Jordan Basis of a Spectrally Degenerate Biquaternion](../articles_maths/the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html), for the defective elements, their Jordan form and their centraliser.
+- [The Biquaternion Algebra](../articles_maths/introduction-to-the-algebra-of-biquaternions.html), for the algebra, the conjugation and the remarkable subspaces.

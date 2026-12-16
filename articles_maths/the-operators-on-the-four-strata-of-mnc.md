@@ -4,17 +4,17 @@
 
 **The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. the operators below are read stratum by stratum.
 
-**The question.** The reduced biquaternion algebra splits into four strata by two binary predicates. Which of those sectors exist in $M_n(\mathbb{C})$, and which of them need a real norm form to be defined?
+**The question.** The reduced biquaternion algebra splits into four strata by two binary predicates. Which of those strata exist in $M_n(\mathbb{C})$, and which of them need a real norm form to be defined?
 
 **The answer in one line.** All four exist at every $n\ge2$, defined by two polynomial conditions,
 $$
 \det X\neq0\quad\text{and}\quad\Delta(X)\neq0,
 $$
-and no norm is needed; the norm enters only when the sectors are read over a real form, and the shapes of the four strata are then different from the biquaternion shapes.
+and no norm is needed; the norm enters only when the strata are read over a real form, and the shapes of the four strata are then different from the biquaternion shapes.
 
 **Why the article is needed.** The biquaternion article states that $\Sigma_{01}$ is two punctured hyperplanes, $\Sigma_{10}$ a punctured central line and $\Sigma_{00}$ the origin. Those shapes are statements about a reduced commutative algebra of complex dimension two. In $M_n$ the same four predicates give sets of dimensions $n^2,n^2-1,n^2-1,n^2-2$, and $\Sigma_{00}$ is not a point even at $n=2$. A reader who carries the biquaternion shapes to $n\ge2$ will predict the wrong dimensions.
 
-**Boundaries.** The sector partition of the reduced algebra is *The four strata of the Reduced Biquaternion Algebra*; the fine stratification by eigenvalue multiplicity is *The spectral strata and the Operators of $M_n(\mathbb{C})$*; the algebra is *The Matrix Algebra $M_n(\mathbb{C})$*.
+**Boundaries.** The stratum partition of the reduced algebra is *The four strata of the Reduced Biquaternion Algebra*; the fine stratification by eigenvalue multiplicity is *The spectral strata and the Operators of $M_n(\mathbb{C})$*; the algebra is *The Matrix Algebra $M_n(\mathbb{C})$*.
 
 **Conventions.** $\Delta(X)=\prod_{i<j}(\lambda_i-\lambda_j)^2$ is the discriminant of the characteristic polynomial, with the eigenvalues counted with multiplicity. A matrix is *N-regular* when $\det X\neq0$ and *spectrally regular* when $\Delta(X)\neq0$.
 
@@ -55,17 +55,17 @@ $$
 
 ## Where the Norm Enters
 
-**The biquaternion case.** In $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$ the reduced norm is $N=Q_+Q_-$, which is the determinant, and the "eigenvalues" are the two component values $Q_\pm$. The two predicates are $N\neq0$ and $Q_+\neq Q_-$, and the sectors are the complement of three lines, the two punctured hyperplanes, the punctured central line and the origin.
+**The biquaternion case.** In $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$ the reduced norm is $N=Q_+Q_-$, which is the determinant, and the "eigenvalues" are the two component values $Q_\pm$. The two predicates are $N\neq0$ and $Q_+\neq Q_-$, and the strata are the complement of three lines, the two punctured hyperplanes, the punctured central line and the origin.
 
 **Why the shapes differ.** The algebra $\mathbb{B}_{\mathrm{red}}$ is commutative and reduced, of complex dimension two. $M_n$ is noncommutative and not reduced for $n\ge2$: it contains nilpotents. The nilpotents of $M_n$ lie in $\Sigma_{00}$ whenever $n\ge2$, and they form a cone of dimension $n^2-n$, which at $n=2$ is a quadric cone of dimension two, not a point.
 
 **The honest statement.** $\Sigma_{00}$ is the origin only in the reduced commutative algebra. In $M_n$ it is the intersection of the singular locus with the discriminant locus, of dimension $n^2-2$, and it contains the nilpotent cone.
 
-**Where a real norm is needed.** The predicates above are complex polynomial conditions and need no norm. A norm is needed to say which elements are "regular" in the sense of a real quadratic form, as the biquaternion article does with the real form. Without choosing a real form, the four strata exist; with one, each sector splits further into the real semialgebraic pieces cut out by the sign of the norm.
+**Where a real norm is needed.** The predicates above are complex polynomial conditions and need no norm. A norm is needed to say which elements are "regular" in the sense of a real quadratic form, as the biquaternion article does with the real form. Without choosing a real form, the four strata exist; with one, each stratum splits further into the real semialgebraic pieces cut out by the sign of the norm.
 
 ## What Survives and What Does Not
 
-**Survives.** The partition into four; the openness and density of $\Sigma_{11}$; the frontier condition, each closure being a union of sectors; the description of $\Sigma_{11}$ as the set of invertible matrices with distinct eigenvalues.
+**Survives.** The partition into four; the openness and density of $\Sigma_{11}$; the frontier condition, each closure being a union of strata; the description of $\Sigma_{11}$ as the set of invertible matrices with distinct eigenvalues.
 
 **Does not survive.** The shapes: $\Sigma_{01}$ and $\Sigma_{10}$ are reducible for $n\ge3$, split by the rank and by the multiplicity type. The absence of a defective stratum fails: the discriminant locus of $M_n$ contains non-semisimple elements for every $n\ge2$, and the biquaternion statement that every element is semisimple is a property of a reduced algebra.
 
@@ -73,31 +73,31 @@ $$
 
 *Proof.* $\Sigma_{11}$ is dense. The closure of a punctured hypersurface adds the hypersurface itself, hence adds the points where the other predicate also fails. $\Sigma_{00}$ is closed.
 
-## The Operators on the Sectors
+## The Operators on the Strata
 
 **The inner automorphisms.** $T_{g,g^{-1}}(X)=gXg^{-1}$ preserves $\det$ and $\Delta$ exactly, so it preserves each of the four strata.
 
 *Proof.* $\det(gXg^{-1})=\det X$ and the eigenvalues, hence $\Delta$, are unchanged by conjugation.
 
-**The transpose.** $F(X)=X^{\mathsf T}$ preserves $\det$ and $\Delta$, so it preserves each sector as a set.
+**The transpose.** $F(X)=X^{\mathsf T}$ preserves $\det$ and $\Delta$, so it preserves each stratum as a set.
 
-**The left and right multiplications.** $L_A$ multiplies $\det$ by $\det A$: $\det(AX)=\det A\det X$. It does not preserve $\Delta$, and it moves elements between sectors. The same holds for $R_B$ and for $T_{A,B}$, with $\det(AXB)=\det A\det B\det X$.
+**The left and right multiplications.** $L_A$ multiplies $\det$ by $\det A$: $\det(AX)=\det A\det X$. It does not preserve $\Delta$, and it moves elements between strata. The same holds for $R_B$ and for $T_{A,B}$, with $\det(AXB)=\det A\det B\det X$.
 
-**The example.** $X=\operatorname{diag}(1,2)\in\Sigma_{11}$ and $A=\operatorname{diag}(1,\tfrac12)$ give $AX=\mathrm I\in\Sigma_{10}$. So a one-sided operator with an invertible parameter moves the generic sector into the repeated-eigenvalue sector.
+**The example.** $X=\operatorname{diag}(1,2)\in\Sigma_{11}$ and $A=\operatorname{diag}(1,\tfrac12)$ give $AX=\mathrm I\in\Sigma_{10}$. So a one-sided operator with an invertible parameter moves the generic stratum into the repeated-eigenvalue stratum.
 
-**The second example.** $X=\mathrm I\in\Sigma_{10}$ and $A=\operatorname{diag}(1,0)$ give $AX=\operatorname{diag}(1,0)\in\Sigma_{00}$. The two-sided family reaches every sector, because the two-sided span is the whole operator algebra.
+**The second example.** $X=\mathrm I\in\Sigma_{10}$ and $A=\operatorname{diag}(1,0)$ give $AX=\operatorname{diag}(1,0)\in\Sigma_{00}$. The two-sided family reaches every stratum, because the two-sided span is the whole operator algebra.
 
 ## The Finite Check
 
 The dimension table follows from the two hypersurface statements and was checked by exhibiting the witness elements and confirming the two predicates: at every $n$ from $2$ to $5$ the four witnesses satisfy their four pairs of conditions, and $\Delta$ vanishes at $\operatorname{diag}(1,1,2,\dots)$ while $\det\neq0$, so the two hypersurfaces are distinct.
 
-The determinant law $\det(AXB)=\det A\det B\det X$ held to $10^{-15}$ for random complex $A,B,X$; the invariance $\Delta(gXg^{-1})=\Delta(X)$ held to $10^{-13}$; the two examples above were computed and placed in the stated sectors, with $\Delta$ exactly zero for the products and nonzero for the originals.
+The determinant law $\det(AXB)=\det A\det B\det X$ held to $10^{-15}$ for random complex $A,B,X$; the invariance $\Delta(gXg^{-1})=\Delta(X)$ held to $10^{-13}$; the two examples above were computed and placed in the stated strata, with $\Delta$ exactly zero for the products and nonzero for the originals.
 
 The nilpotent witness was checked: for a random rank-one nilpotent $X$ at $n=2,3,4,5$ the residual $\lVert X^2\rVert$ is below $10^{-15}$ and both predicates vanish, so the nilpotents lie in $\Sigma_{00}$.
 
 ## The Square
 
-| sector | $\det$ | $\Delta$ | dimension | witness |
+| stratum | $\det$ | $\Delta$ | dimension | witness |
 |---|---|---|---|---|
 | $\Sigma_{11}$ | $\neq0$ | $\neq0$ | $n^2$ | $\mathrm I$ |
 | $\Sigma_{01}$ | $=0$ | $\neq0$ | $n^2-1$ | $\operatorname{diag}(1,2,0)$ |
@@ -118,7 +118,7 @@ The nilpotent witness was checked: for a random rank-one nilpotent $X$ at $n=2,3
 
 **The transpose.** It preserves all four strata, since it preserves the characteristic polynomial.
 
-**The reading.** The determinant axis of the square is the axis along which the left and right multiplications act, and the discriminant axis is the axis along which no natural operator acts. That asymmetry is the reason the four-stratum picture is richer than the two-sector one.
+**The reading.** The determinant axis of the square is the axis along which the left and right multiplications act, and the discriminant axis is the axis along which no natural operator acts. That asymmetry is the reason the four-stratum picture is richer than the two-stratum one.
 
 ## The Independence
 
@@ -130,14 +130,14 @@ The nilpotent witness was checked: for a random rank-one nilpotent $X$ at $n=2,3
 
 ## Summary
 
-The four strata exist at every $n$, cut out by $\det$ and $\Delta$, with dimensions $n^2,n^2-1,n^2-1,n^2-2$. No norm is needed for the complex statement; a norm is needed only for the real refinements. The biquaternion shapes are the shapes of a reduced commutative algebra and do not transfer: $\Sigma_{00}$ is not a point, the mixed sectors are reducible for $n\ge3$, and defective elements exist. Inner automorphisms and the transpose preserve all four strata; the one-sided and two-sided families move elements between them.
+The four strata exist at every $n$, cut out by $\det$ and $\Delta$, with dimensions $n^2,n^2-1,n^2-1,n^2-2$. No norm is needed for the complex statement; a norm is needed only for the real refinements. The biquaternion shapes are the shapes of a reduced commutative algebra and do not transfer: $\Sigma_{00}$ is not a point, the mixed strata are reducible for $n\ge3$, and defective elements exist. Inner automorphisms and the transpose preserve all four strata; the one-sided and two-sided families move elements between them.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $\Delta$ | the discriminant $\prod_{i<j}(\lambda_i-\lambda_j)^2$ |
-| $\Sigma_{ij}$ | the sector with the two binary predicates |
+| $\Sigma_{ij}$ | the stratum with the two binary predicates |
 | $n^2-2$ | the dimension of $\Sigma_{00}$ |
 | $n^2-n$ | the dimension of the nilpotent cone |
 | $T_{g,g^{-1}}$ | the inner automorphism preserving both predicates |

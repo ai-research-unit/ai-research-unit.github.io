@@ -8,7 +8,7 @@ The split-complex algebra $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[j]/(j^2-1)$ carr
 
 ## The four strata
 
-**Definition (the sectors).** For $i,j\in\{0,1\}$, $\Sigma_{ij}$ is the set on which the split norm is zero exactly when $i=0$, and the spectral condition is zero exactly when $j=0$:
+**Definition (the strata).** For $i,j\in\{0,1\}$, $\Sigma_{ij}$ is the set on which the split norm is zero exactly when $i=0$, and the spectral condition is zero exactly when $j=0$:
 
 $$
 \Sigma_{11}=\{t^2\neq b^2,\ b\neq0\},\qquad
@@ -21,13 +21,13 @@ $$
 
 The first index is $1$ when the norm is non-zero and $0$ when it is zero; the second is $1$ when $b$ is non-zero and $0$ when it is zero.
 
-**Proposition (the sectors cover the plane).** The sets $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$ are pairwise disjoint and their union is $\mathbb{C}_{\mathrm{spl}}$.
+**Proposition (the strata cover the plane).** The sets $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$ are pairwise disjoint and their union is $\mathbb{C}_{\mathrm{spl}}$.
 
 *Proof.* Each element has exactly one truth value for each of the two conditions, so it lies in exactly one of the four combinations.
 
 **Proposition (all four strata are non-empty).** The following witnesses lie in the four strata:
 
-| sector | witness | norm | $b$ |
+| stratum | witness | norm | $b$ |
 |---|---|---|---|
 | $\Sigma_{11}$ | $2+j$ | $3$ | $1$ |
 | $\Sigma_{01}$ | $1+j$ | $0$ | $1$ |
@@ -44,9 +44,9 @@ $$
 b=0,\qquad t=b,\qquad t=-b.
 $$
 
-It is open and dense, and it has exactly six connected components, the six open angular sectors cut out by the three lines.
+It is open and dense, and it has exactly six connected components, the six open angular strata cut out by the three lines.
 
-*Proof.* The conditions defining $\Sigma_{11}$ exclude exactly the points with $b=0$ or $t^2=b^2$, that is the three lines. Their complement is open. Three distinct lines through the origin divide the plane into six open angular sectors; each is convex and therefore connected, and two different sectors are separated by a removed line. Hence there are six components.
+*Proof.* The conditions defining $\Sigma_{11}$ exclude exactly the points with $b=0$ or $t^2=b^2$, that is the three lines. Their complement is open. Three distinct lines through the origin divide the plane into six open angular strata; each is convex and therefore connected, and two different strata are separated by a removed line. Hence there are six components.
 
 The open quadrants of positive norm are $Q_+=\{t>|b|\}$ and $Q_-=\{t<-|b|\}$. Each is convex, but the removed real axis cuts $Q_+$ into the components $b>0$ and $b<0$, and cuts $Q_-$ similarly. The negative-norm region $|t|<|b|$ contributes the components $b>|t|$ and $b<-|t|$. Hence four components have positive norm and two have negative norm.
 
@@ -54,7 +54,7 @@ The open quadrants of positive norm are $Q_+=\{t>|b|\}$ and $Q_-=\{t<-|b|\}$. Ea
 
 *Proof.* The element is not scalar because $b\neq0$, so the eigenvalues are distinct. The norm is non-zero, so the element is invertible, with inverse $\bar q/(q\bar q)$. The idempotent expansion is the spectral decomposition.
 
-The two open quadrants $Q_+\cup Q_-$ are not the whole sector: after $b=0$ is removed each splits in two, and with the two negative-norm sectors the total is six.
+The two open quadrants $Q_+\cup Q_-$ are not the whole stratum: after $b=0$ is removed each splits in two, and with the two negative-norm strata the total is six.
 
 ## The stratum $\Sigma_{01}$
 
@@ -78,7 +78,7 @@ $$
 
 *Proof.* Each punctured line has the two rays $t>0$ and $t<0$, and the two lines meet only at the origin, which is removed. Each ray is homeomorphic to an open interval.
 
-The two lines annihilate each other: $\operatorname{ann}(2t e_+)=\mathbb{R}e_-$ and $\operatorname{ann}(2t e_-)=\mathbb{R}e_+$ for $t\neq0$. The sector is the zero-divisor set of the algebra, studied in *[Zero Divisors of the Split-Complex Algebra](zero-divisors-of-the-split-complex-algebra.html)*.
+The two lines annihilate each other: $\operatorname{ann}(2t e_+)=\mathbb{R}e_-$ and $\operatorname{ann}(2t e_-)=\mathbb{R}e_+$ for $t\neq0$. The stratum is the zero-divisor set of the algebra, studied in *[Zero Divisors of the Split-Complex Algebra](zero-divisors-of-the-split-complex-algebra.html)*.
 
 ## The stratum $\Sigma_{10}$
 
@@ -102,11 +102,11 @@ This is the opposite divergence from $\Sigma_{01}$: units with a singleton spect
 
 *Proof.* The conditions $t^2=b^2$ and $b=0$ give $t=0$. The spectrum of $0$ is $\{0\}$ and its minimal polynomial is $X$; the definition of a zero divisor excludes $0$. Both eigenvalues vanish only if $t+b=0$ and $t-b=0$, hence $t=b=0$.
 
-The origin lies in the closure of every sector, as the next section shows.
+The origin lies in the closure of every stratum, as the next section shows.
 
 ## Closure, Dimension and Connected Components
 
-| sector | closure | dimension | components |
+| stratum | closure | dimension | components |
 |---|---|---|---|
 | $\Sigma_{11}$ | $\mathbb{C}_{\mathrm{spl}}$ | $2$ | $6$ |
 | $\Sigma_{01}$ | $\mathcal{N}=\{t^2=b^2\}$ | $1$ | $4$ |
@@ -117,44 +117,44 @@ The origin lies in the closure of every sector, as the next section shows.
 
 *Proof.* The complement of $\Sigma_{11}$ is the union of the three lines, which has empty interior, so the closure is $\mathbb{C}_{\mathrm{spl}}$. The null cone $\mathcal{N}$ is closed and contains $\Sigma_{01}$, and the origin is a limit along either line, so the closure is $\mathcal{N}$. The real axis $\mathcal{S}$ is closed and contains $\Sigma_{10}$, and the origin is a limit of $t\neq0$, so the closure is $\mathcal{S}$. The singleton $\{0\}$ is closed.
 
-$\Sigma_{11}$ is the complement of a closed union of lines, hence open. A ball around a point of $\Sigma_{01}$ or $\Sigma_{10}$ contains points outside the sector, so neither is open; both miss the origin, which lies in their closures, so neither is closed.
+$\Sigma_{11}$ is the complement of a closed union of lines, hence open. A ball around a point of $\Sigma_{01}$ or $\Sigma_{10}$ contains points outside the stratum, so neither is open; both miss the origin, which lies in their closures, so neither is closed.
 
 **Theorem (dimensions and components).** The dimensions and component counts are as in the table. In particular $\Sigma_{11}$ has six components, $\Sigma_{01}$ four, $\Sigma_{10}$ two and $\Sigma_{00}$ one.
 
-*Proof.* $\Sigma_{11}$ is open in $\mathbb{R}^2$, hence of dimension two; its six components are the open angular sectors of the three-line complement. $\Sigma_{01}$ and $\Sigma_{10}$ are unions of open rays, of dimension one, with four and two components. The origin has dimension zero and one component.
+*Proof.* $\Sigma_{11}$ is open in $\mathbb{R}^2$, hence of dimension two; its six components are the open angular strata of the three-line complement. $\Sigma_{01}$ and $\Sigma_{10}$ are unions of open rays, of dimension one, with four and two components. The origin has dimension zero and one component.
 
-The closures overlap: $\overline{\Sigma_{11}}=\mathbb{C}_{\mathrm{spl}}$ meets every sector, while $\overline{\Sigma_{01}}\cap\overline{\Sigma_{10}}=\{0\}$. The origin is the only point common to all four closures.
+The closures overlap: $\overline{\Sigma_{11}}=\mathbb{C}_{\mathrm{spl}}$ meets every stratum, while $\overline{\Sigma_{01}}\cap\overline{\Sigma_{10}}=\{0\}$. The origin is the only point common to all four closures.
 
 ## The Absence of a Defective Stratum
 
 **Definition (defective).** An element is **semisimple** if its minimal polynomial is squarefree; it is **defective** otherwise.
 
-**Theorem (no defective element).** Every element of $\mathbb{C}_{\mathrm{spl}}$ is semisimple. Consequently no sector is a defective stratum.
+**Theorem (no defective element).** Every element of $\mathbb{C}_{\mathrm{spl}}$ is semisimple. Consequently no stratum is a defective stratum.
 
 *Proof.* If $b\neq0$, the minimal polynomial is $(X-t-b)(X-t+b)$, whose roots are distinct. If $b=0$, the minimal polynomial is $X-t$, which is squarefree. In both cases the minimal polynomial is squarefree.
 
 **Corollary (stratum by stratum).** Elements of $\Sigma_{11}$ and $\Sigma_{01}$ have distinct eigenvalues; elements of $\Sigma_{10}$ and $\Sigma_{00}$ are scalar; all are semisimple. In particular $\Sigma_{00}$ is not a defective nilpotent stratum.
 
-*Proof.* The first two sectors have $b\neq0$ and the last two $b=0$; apply the theorem.
+*Proof.* The first two strata have $b\neq0$ and the last two $b=0$; apply the theorem.
 
 Unlike *[The Spectrum](the-spectrum-of-a-biquaternion.html)*, whose degenerate cone carries nilpotent and unipotent defective strata, $\mathbb{C}_{\mathrm{spl}}$ is reduced: its degenerate locus is the real axis, with no defective stratum. "Degenerate" records the vanishing of a condition, not a defect of the operator.
 
-## The Sectors at a Glance
+## The Strata at a Glance
 
-| sector | condition | description | dimension |
+| stratum | condition | description | dimension |
 |---|---|---|---|
-| $\Sigma_{11}$ | $t^2\neq b^2,\ b\neq0$ | six open regions: the positive-norm quadrants $t>|b|$ and $t<-|b|$, each cut by the real axis into two, and the negative-norm sectors $b>|t|$ and $b<-|t|$ | $2$ |
+| $\Sigma_{11}$ | $t^2\neq b^2,\ b\neq0$ | six open regions: the positive-norm quadrants $t>|b|$ and $t<-|b|$, each cut by the real axis into two, and the negative-norm strata $b>|t|$ and $b<-|t|$ | $2$ |
 | $\Sigma_{01}$ | $t^2=b^2,\ b\neq0$ | the two punctured null lines $t=\pm b$, four rays; zero divisors with eigenvalues $2t$ and $0$ | $1$ |
 | $\Sigma_{10}$ | $t^2\neq b^2,\ b=0$ | the two open real half-lines $t>0$ and $t<0$; units with the repeated eigenvalue $t$ | $1$ |
 | $\Sigma_{00}$ | $t^2=b^2,\ b=0$ | the origin; the zero element | $0$ |
 
 ## Summary
 
-The four strata are the truth-value sectors of the split norm and the spectral condition. $\Sigma_{11}$ is the complement of the three lines $b=0$, $t=b$ and $t=-b$; it is open and dense, of dimension two, with six components: the positive-norm quadrants $t>|b|$ and $t<-|b|$, each split by the removed real axis, and the negative-norm sectors $b>|t|$ and $b<-|t|$. Its elements are invertible with distinct eigenvalues.
+The four strata are the truth-value strata of the split norm and the spectral condition. $\Sigma_{11}$ is the complement of the three lines $b=0$, $t=b$ and $t=-b$; it is open and dense, of dimension two, with six components: the positive-norm quadrants $t>|b|$ and $t<-|b|$, each split by the removed real axis, and the negative-norm strata $b>|t|$ and $b<-|t|$. Its elements are invertible with distinct eigenvalues.
 
 $\Sigma_{01}$ is the two null lines with the origin removed, of dimension one and four rays; its elements are zero divisors $2t e_\pm$ with eigenvalues $2t$ and $0$. $\Sigma_{10}$ is the real axis minus the origin, of dimension one and two half-lines; its elements are scalar units with repeated eigenvalue $t$. $\Sigma_{00}$ is the origin, of dimension zero, the only element degenerate for both and not a zero divisor.
 
-The closures are $\mathbb{C}_{\mathrm{spl}}$, the null cone, the real axis and the origin. Every element is semisimple, so no sector is defective; the origin is not a defective nilpotent stratum. The sectors are the geometry of the independence proved in *Relations between the Split Norm and Spectral Regularity and Degeneracy*.
+The closures are $\mathbb{C}_{\mathrm{spl}}$, the null cone, the real axis and the origin. Every element is semisimple, so no stratum is defective; the origin is not a defective nilpotent stratum. The strata are the geometry of the independence proved in *Relations between the Split Norm and Spectral Regularity and Degeneracy*.
 
 **The four names.** All four potency names are asserted: $\Sigma_{11}$ is apotent, $\Sigma_{01}$ is the two punctured null lines of scaled idempotents, $\Sigma_{10}$ is the real axis of scaled unipotents, and the nilpotent name is carried by the origin alone, the algebra being reduced. The tetrad is complete and the nilpotent member is the trivial one.
 
@@ -167,7 +167,7 @@ The closures are $\mathbb{C}_{\mathrm{spl}}$, the null cone, the real axis and t
 | $q\bar q=t^2-b^2$ | the split norm |
 | $b^2$ | the spectral condition |
 | $e_\pm=\tfrac12(1\pm j)$ | the two non-trivial idempotents |
-| $\Sigma_{ij}$ | the sector with norm $i$ and spectrum $j$ |
+| $\Sigma_{ij}$ | the stratum with norm $i$ and spectrum $j$ |
 | $\mathcal{N}=\{t^2=b^2\}$ | the null cone, the two null lines |
 | $\mathcal{S}=\{b=0\}$ | the real axis |
 

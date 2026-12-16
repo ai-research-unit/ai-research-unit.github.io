@@ -234,4 +234,4 @@ There are no fermion or colour contributions. Daisy resummation modifies the tra
 
 - [The Bosonic Electroweak Thermodynamics](the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition.html). The plasma and phase-transition overview.
 - [The Sphaleron in the Bosonic Electroweak Model](the-sphaleron-in-the-bosonic-electroweak-model-the-barrier-without-fermions.html). The saddle without fermions.
-- [The One-Loop Effective Potential of the Bosonic Electroweak Model](the-one-loop-effective-potential-of-the-bosonic-electroweak-model-the-coleman-weinberg-term-without-the-top.html). The zero-temperature counterpart.
+- [The Stability of the Potential: The Bosonic One-Loop Effective Potential](the-stability-of-the-potential-the-bosonic-one-loop-effective-potential.html). The zero-temperature counterpart.

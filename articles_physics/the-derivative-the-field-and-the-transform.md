@@ -547,3 +547,5 @@ The elementary functions are the flows written out. Every direct function lies i
 
 **The next section.** [The Harmonic Analysis: The Transform as a Change of Description](the-harmonic-analysis-a-change-of-description.html) takes the exponential of a root of $-1$, builds the Fourier kernel from it and proves the inversion and Plancherel theorems that this entry does not state.
 
+
+**The sector readings.** [The Analysis, the Transform and the Singular Sets in the Material Sector](the-analysis-the-transform-and-the-singular-sets-in-the-material-sector.html) and [The Analysis, the Transform and the Singular Sets in the Informational Sector](the-analysis-the-transform-and-the-singular-sets-in-the-informational-sector.html) apply the derivative, the transform and the singular sets on the two slices.

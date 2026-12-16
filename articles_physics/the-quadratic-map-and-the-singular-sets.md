@@ -398,3 +398,5 @@ The biquaternion quadratic map is a discrete rule on the algebra and not a flow:
 - [Introduction to the Spin-One Anti-Hermitian Subspace](../articles_physics/the-spin-one-anti-hermitian-subspace.html), for the triple that lies on the critical set.
 - [Lattice Connection Theory and the Biquaternion Path Integral](../articles_physics/lattice-connection-theory-and-the-biquaternion-path-integral.html), for the frame that a discrete regularisation needs.
 
+
+The sector readings. [The Analysis, the Transform and the Singular Sets in the Material Sector](the-analysis-the-transform-and-the-singular-sets-in-the-material-sector.html) and [The Analysis, the Transform and the Singular Sets in the Informational Sector](the-analysis-the-transform-and-the-singular-sets-in-the-informational-sector.html) read the quadratic map and its singular sets on the two slices.

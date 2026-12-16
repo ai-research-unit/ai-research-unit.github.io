@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** The sector is the union of the scaled idempotent stratum $\Sigma_{01}$ and the nilpotent stratum $\Sigma_{00}$: the two strata are $\tilde Q=2Q_t\tilde\Pi$ and $\tilde Q^{2}=0$.
+**The names.** The stratum is the union of the scaled idempotent stratum $\Sigma_{01}$ and the nilpotent stratum $\Sigma_{00}$: the two strata are $\tilde Q=2Q_t\tilde\Pi$ and $\tilde Q^{2}=0$.
 
 The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ is the one multiplicative norm of the biquaternion algebra. Its zero set is the **$\natural$-degenerate stratum**,
 
@@ -10,7 +10,7 @@ $$
 \mathcal{N}=\{\tilde Q\in\mathbb{B}:\langle\tilde Q\rangle_{\natural}=0\},
 $$
 
-the **null cone**. It contains the origin at its apex and the zero divisors at its punctured points. This article studies the sector as a set: its characterisation, its three strata, its geometry and link, its factorisation into a spinor and a co-spinor, its matrix picture, its multiplicative structure, the degeneration of the polar decomposition on it, and the way the spectral condition sits inside it. Its partner is *The N-regular stratum*, the group of invertibles.
+the **null cone**. It contains the origin at its apex and the zero divisors at its punctured points. This article studies the stratum as a set: its characterisation, its three strata, its geometry and link, its factorisation into a spinor and a co-spinor, its matrix picture, its multiplicative structure, the degeneration of the polar decomposition on it, and the way the spectral condition sits inside it. Its partner is *The N-regular stratum*, the group of invertibles.
 
 The cone is split by the scalar part into two strata, the **pure** stratum of nilpotents and the **non-pure** stratum of complex multiples of idempotents. On the cone this split coincides exactly with the spectral split: the pure stratum, with the origin adjoined, is the doubly degenerate stratum $\Sigma_{00}$, and the non-pure stratum is the norm-degenerate, spectrally regular stratum $\Sigma_{01}$. That coincidence is special to the cone and is the main structural link between the norm partition and the spectral partition.
 
@@ -20,7 +20,7 @@ $$
 \langle\tilde Q\rangle_{\natural}=Q_t^2+B^2,\qquad B^2=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-a complex scalar; it is multiplicative. The **spectral-degenerate cone** is $\mathcal{S}=\{B^2=0\}$. The product is the plain product, with unit $e_t$. A **sector** is one of the two halves selected by the norm; a **sector** is one of the four intersections $\Sigma_{ij}$ selected by the norm and the spectrum together. The **pure stratum** is written $\mathcal{N}_{\mathrm{p}}$ and the **non-pure stratum** $\mathcal{N}_{\mathrm{np}}$.
+a complex scalar; it is multiplicative. The **spectral-degenerate cone** is $\mathcal{S}=\{B^2=0\}$. The product is the plain product, with unit $e_t$. A **stratum** is one of the two halves selected by the norm; a **stratum** is one of the four intersections $\Sigma_{ij}$ selected by the norm and the spectrum together. The **pure stratum** is written $\mathcal{N}_{\mathrm{p}}$ and the **non-pure stratum** $\mathcal{N}_{\mathrm{np}}$.
 
 ## Definition and Characterisation
 
@@ -375,13 +375,13 @@ Then $\tilde Q_H^2=\tilde Q\tilde Q^{*}$, $\tilde Q_H$ is positive semidefinite 
 
 *Proof.* This is *The Polar Decomposition of an N-Degenerate Biquaternion*, §*The Hermitian Factor*, where the identities $\lvert\vec W\rvert=\langle\tilde Q\rangle_{*}$ and $\lvert\vec W\rvert=2a^2$ are proved; the spectrum follows from $\tilde Q_H^2=2a^2e_t+i\vec W$.
 
-**Remark (what degenerates).** On the sector the Hermitian factor is positive definite and the isometry factor is $*$-unitary. On the cone the Hermitian factor drops to rank one and the isometry factor to a partial isometry; the two projections are rank-one and no longer the identity. The Hermitian factor is the continuous limit of the regular one; the isometry factor is not continuous at the cone.
+**Remark (what degenerates).** On the stratum the Hermitian factor is positive definite and the isometry factor is $*$-unitary. On the cone the Hermitian factor drops to rank one and the isometry factor to a partial isometry; the two projections are rank-one and no longer the identity. The Hermitian factor is the continuous limit of the regular one; the isometry factor is not continuous at the cone.
 
 **Remark (the matrix reading).** Under $\mathsf{M}_2$ the factor $\tilde Q_H$ is the positive semidefinite square root of $MM^{\dagger}$ and $\tilde Q_0$ is the isometry factor of the matrix polar decomposition, a partial isometry with rank-one initial and final projections. The matrix decomposition exists for every matrix and is unique; on the cone it is the degenerate case.
 
 ## Relation to the Spectral Partition
 
-**Theorem (the cone meets two sectors).** The cone is the disjoint union of the two sectors
+**Theorem (the cone meets two strata).** The cone is the disjoint union of the two strata
 
 $$
 \mathcal{N}=\Sigma_{01}\uplus\Sigma_{00},
@@ -390,7 +390,7 @@ $$
 \Sigma_{00}=\{N=0,\ B^2=0\}.
 $$
 
-The other two sectors are disjoint from the cone: $\Sigma_{11}\cap\mathcal{N}=\Sigma_{10}\cap\mathcal{N}=\varnothing$. Moreover
+The other two strata are disjoint from the cone: $\Sigma_{11}\cap\mathcal{N}=\Sigma_{10}\cap\mathcal{N}=\varnothing$. Moreover
 
 $$
 \Sigma_{01}=\mathcal{N}_{\mathrm{np}},\qquad
@@ -415,9 +415,9 @@ $$
 
 ## Comparison with the N-regular stratum
 
-The two sectors are complementary, and the comparison is the content of the norm partition.
+The two strata are complementary, and the comparison is the content of the norm partition.
 
-| | $\mathcal{N}$, the $\natural$-degenerate stratum | $\mathbb{B}^{\times}$, the $\natural$-regular sector |
+| | $\mathcal{N}$, the $\natural$-degenerate stratum | $\mathbb{B}^{\times}$, the $\natural$-regular stratum |
 |---|---|---|
 | condition | $\langle\tilde Q\rangle_{\natural}=0$ | $\langle\tilde Q\rangle_{\natural}\neq0$ |
 | real dimension | $6$ | $8$ |
@@ -427,7 +427,7 @@ The two sectors are complementary, and the comparison is the content of the norm
 | matrix model | rank at most $1$ | invertible, rank $2$ |
 | polar factors | $\tilde Q_H$ of rank one, $\tilde Q_0$ a partial isometry | $\tilde Q_H$ positive definite, $\tilde Q_0$ $*$-unitary |
 | spectrum | $0$ is an eigenvalue | $\lambda_\pm\neq0$ |
-| boundary | the boundary of the sector | $\partial\mathbb{B}^{\times}=\mathcal{N}$ |
+| boundary | the boundary of the stratum | $\partial\mathbb{B}^{\times}=\mathcal{N}$ |
 
 **Theorem (the boundary).** The cone is the boundary of the group of invertibles, and it has empty interior:
 
@@ -448,7 +448,7 @@ It is the determinantal variety of rank at most one. Its non-zero elements are t
 
 The cone is a semigroup ideal, not a group. It contains no inverse, and the polar decomposition degenerates on it to a rank-one Hermitian factor and a partial isometry.
 
-The spectral condition does not refine the cone into four strata: it meets only two of them, and on the cone the algebraic split and the spectral split coincide. The pure stratum, with the origin adjoined, is the doubly degenerate stratum $\Sigma_{00}$, and the non-pure stratum is the norm-degenerate, spectrally regular stratum $\Sigma_{01}$. The detailed study of those sectors is *The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements* and *The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements*.
+The spectral condition does not refine the cone into four strata: it meets only two of them, and on the cone the algebraic split and the spectral split coincide. The pure stratum, with the origin adjoined, is the doubly degenerate stratum $\Sigma_{00}$, and the non-pure stratum is the norm-degenerate, spectrally regular stratum $\Sigma_{01}$. The detailed study of those strata is *The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements* and *The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements*.
 
 The cone is the boundary of the group of invertibles. The two articles together carry the norm partition: this one the zero half, *The N-regular stratum* the invertible half.
 
@@ -500,8 +500,8 @@ The polar decomposition survives on the cone in degenerate form: the Hermitian f
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the norm, the criterion, the zero divisors and the two strata
 - [The N-regular stratum](the-n-regular-stratum.html), for the partner article and the group of invertibles
 - [The Polar Decomposition of an N-Degenerate Biquaternion](the-polar-decomposition-of-an-n-degenerate-biquaternion.html), for the two factors and the Hermitian factor on the cone
-- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), for the non-pure stratum as a sector
-- [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html), for the pure stratum as a sector
+- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), for the non-pure stratum as a stratum
+- [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html), for the pure stratum as a stratum
 - [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the membership, the status table and the spectral split of the two strata
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four strata and the chain of invariants
 - [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html), for the link, the projectivisation and the singularity

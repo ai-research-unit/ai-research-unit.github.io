@@ -2,9 +2,9 @@
 
 ## Introduction
 
-**The names.** The sector is the union of two potency names: $\Sigma_{01}$, the scaled idempotents $\tilde Q=2Q_t\tilde\Pi$, and $\Sigma_{00}$, the nilpotents. The operators below are computed on both. Where a scalar multiple of a shape is written, the scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$.
+**The names.** The stratum is the union of two potency names: $\Sigma_{01}$, the scaled idempotents $\tilde Q=2Q_t\tilde\Pi$, and $\Sigma_{00}$, the nilpotents. The operators below are computed on both. Where a scalar multiple of a shape is written, the scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$.
 
-**The two projectors of the algebra.** Two endomorphisms of $\mathbb{B}$ are not of the polar family and are worth naming at the start, because they act on every sector: $P_{0}=\tfrac12(\mathrm{id}+\natural)$ and $P_{1}=\tfrac12(\mathrm{id}-\natural)$, with $P_{0}^{2}=P_{0}$, $P_{1}^{2}=P_{1}$, $P_{0}P_{1}=0$ and $P_{0}+P_{1}=\mathrm{id}$. Their images are the centre $\mathbb{C}e_t$ and the complexified vector part $\mathbb{C}\mathfrak{k}$, the two summands of the Clebsch–Gordan series $V_{1/2}\otimes V_{1/2}=V_{1}\oplus V_{0}$ of the algebra. They are canonical, they carry no parameter, and nothing in this article depends on them; they are named here because they are the only two idempotent endomorphisms that come with the algebra itself. The decomposition is *The Clebsch–Gordan Decomposition of the Biquaternion Algebra*.
+**The two projectors of the algebra.** Two endomorphisms of $\mathbb{B}$ are not of the polar family and are worth naming at the start, because they act on every stratum: $P_{0}=\tfrac12(\mathrm{id}+\natural)$ and $P_{1}=\tfrac12(\mathrm{id}-\natural)$, with $P_{0}^{2}=P_{0}$, $P_{1}^{2}=P_{1}$, $P_{0}P_{1}=0$ and $P_{0}+P_{1}=\mathrm{id}$. Their images are the centre $\mathbb{C}e_t$ and the complexified vector part $\mathbb{C}\mathfrak{k}$, the two summands of the Clebsch–Gordan series $V_{1/2}\otimes V_{1/2}=V_{1}\oplus V_{0}$ of the algebra. They are canonical, they carry no parameter, and nothing in this article depends on them; they are named here because they are the only two idempotent endomorphisms that come with the algebra itself. The decomposition is *The Clebsch–Gordan Decomposition of the Biquaternion Algebra*.
 
 The quaternion norm $N=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+B^{2}$ splits the biquaternion algebra in two. This article treats the second half, the **null cone** $N=0$, a closed set of real dimension six and real codimension two.
 
@@ -350,7 +350,7 @@ $$
 L_{\tilde Q}\circ L_{\tilde Q'}=L_{\tilde Q\tilde Q'},\qquad R_{\tilde Q}\circ R_{\tilde Q'}=R_{\tilde Q'\tilde Q},\qquad L_{\tilde Q}\circ R_{\tilde Q'}=R_{\tilde Q'}\circ L_{\tilde Q},
 $$
 
-and both operators are invertible exactly when $\tilde Q$ is invertible, which on the null cone never happens. Rank two, kernel of dimension two and image of dimension two therefore hold throughout the sector.
+and both operators are invertible exactly when $\tilde Q$ is invertible, which on the null cone never happens. Rank two, kernel of dimension two and image of dimension two therefore hold throughout the stratum.
 
 ### Elementary properties on the idempotent multiples
 
@@ -366,7 +366,7 @@ and both operators are invertible exactly when $\tilde Q$ is invertible, which o
 
 **(e)** $L_{\tilde Q}$ and $R_{\tilde Q}$ are invertible exactly when $\tilde Q$ is invertible.
 
-On $\Sigma_{01}$ the element is a zero divisor, so neither operator is invertible. The properties are those of *Operators of the Polar Word: The Common Framework*; the sector only changes the values.
+On $\Sigma_{01}$ the element is a zero divisor, so neither operator is invertible. The properties are those of *Operators of the Polar Word: The Common Framework*; the stratum only changes the values.
 
 ### The projection up to scale
 
@@ -402,7 +402,7 @@ Thus $L_{\tilde Q}/\digamma_{\mathrm{scl}}$ and $R_{\tilde Q}/\digamma_{\mathrm{
 
 *Proof.* In the matrix model, $\mathsf M_2(\tilde Q)=\digamma_{\mathrm{scl}}\,\mathsf M_2(\tilde\Pi_{\mathrm{id}})$ with $\mathsf M_2(\tilde\Pi_{\mathrm{id}})$ a rank-one idempotent. Left multiplication is $X\mapsto \mathsf M_2(\tilde Q)X$, which is the tensor product $\mathsf M_2(\tilde Q)\otimes I_2$. The eigenvalues of $\mathsf M_2(\tilde Q)$ are $\digamma_{\mathrm{scl}}$ and $0$, each repeated twice under the tensor product; the rank of $\mathsf M_2(\tilde Q)$ is one, so the rank of the left multiplication is $1\cdot2=2$. The minimal polynomial of the idempotent is $X(X-1)$; scaling by $\digamma_{\mathrm{scl}}$ gives $X(X-\digamma_{\mathrm{scl}})$, which is squarefree, so the operator is diagonalizable. The trace is $2\operatorname{tr}\mathsf M_2(\tilde Q)=2\digamma_{\mathrm{scl}}=4Q_t$, and the determinant is $(\det\mathsf M_2(\tilde Q))^{2}=0$. The norm is multiplicative, and $\langle\tilde Q\rangle_{\natural}=0$.
 
-The rank is the same as on $\Sigma_{00}$, where the operator is nilpotent; the difference between the two sectors is the Jordan type, not the rank. The rank is governed by the vanishing of the norm, the Jordan type by the vanishing of $B^{2}$.
+The rank is the same as on $\Sigma_{00}$, where the operator is nilpotent; the difference between the two strata is the Jordan type, not the rank. The rank is governed by the vanishing of the norm, the Jordan type by the vanishing of $B^{2}$.
 
 ### The image and the kernel
 
@@ -720,9 +720,9 @@ S_-=\mathbb{B}\tilde\Pi_{\mathrm{id}}'=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\
 \mathbb{B}=S_+\oplus S_- .
 $$
 
-On each graded half, left multiplication by $\tilde Q$ has the matrix $\operatorname{diag}(\digamma_{\mathrm{scl}},0)$; right multiplication is $\digamma_{\mathrm{scl}}$ on $S_+$ and $0$ on $S_-$. The zero eigenvalue is a value on a component, not a missing direction. This is the specialisation to $\Sigma_{01}$ of the spinorial reading of *The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements*, §*Spinors and Chirality*. The reading is spinorial in the module sense, not in the little-group sense: the generator is a scaled projection rather than a rotor or a boost, so there is no half-angle to read and the half-angle theorem of the regular sector does not apply.
+On each graded half, left multiplication by $\tilde Q$ has the matrix $\operatorname{diag}(\digamma_{\mathrm{scl}},0)$; right multiplication is $\digamma_{\mathrm{scl}}$ on $S_+$ and $0$ on $S_-$. The zero eigenvalue is a value on a component, not a missing direction. This is the specialisation to $\Sigma_{01}$ of the spinorial reading of *The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements*, §*Spinors and Chirality*. The reading is spinorial in the module sense, not in the little-group sense: the generator is a scaled projection rather than a rotor or a boost, so there is no half-angle to read and the half-angle theorem of the regular stratum does not apply.
 
-In the matrix model the two slots are the singular vectors $u$ and $v$. The left multiplication $L_{\tilde Q}$ writes on the left slot $u$ and reads the right covector $v^{\dagger}$; the right multiplication reads the $u$-component and writes on the $v$-slot. The one-sided operator sees the complex overlap $v^{\dagger}u=Q_t/a$. Its eigenvalue is $\digamma_{\mathrm{scl}}=2a\,v^{\dagger}u$, twice. The modulus of the overlap is $\cos\theta=1/\sqrt{\kappa}$; the phase of the overlap is the phase of $\digamma_{\mathrm{scl}}$. The two-sided operator of the companion article sees only the squared modulus $\cos^{2}\theta$; this is the precise form of the one-sided/two-sided contrast in this sector.
+In the matrix model the two slots are the singular vectors $u$ and $v$. The left multiplication $L_{\tilde Q}$ writes on the left slot $u$ and reads the right covector $v^{\dagger}$; the right multiplication reads the $u$-component and writes on the $v$-slot. The one-sided operator sees the complex overlap $v^{\dagger}u=Q_t/a$. Its eigenvalue is $\digamma_{\mathrm{scl}}=2a\,v^{\dagger}u$, twice. The modulus of the overlap is $\cos\theta=1/\sqrt{\kappa}$; the phase of the overlap is the phase of $\digamma_{\mathrm{scl}}$. The two-sided operator of the companion article sees only the squared modulus $\cos^{2}\theta$; this is the precise form of the one-sided/two-sided contrast in this stratum.
 
 ## The Exponential
 
@@ -787,7 +787,7 @@ $$
 B^{2}\bigl(\exp(t\tilde\pi_{\mathrm{nil}})\bigr)=t^{2}B^{2}(\tilde\pi_{\mathrm{nil}})=0 .
 $$
 
-Hence the exponential is invertible with $B^{2}=0$: for every $t$ it lies in the N-regular, spectrally degenerate stratum $\Sigma_{10}$ (at $t=0$ it is $e_t$), not in the doubly regular sector. This is the mirror of the generic $\Sigma_{01}$ flow, which leaves both walls and lies in $\Sigma_{11}$. The exponential moves the element one wall away: it removes the norm degeneration and preserves the spectral one.
+Hence the exponential is invertible with $B^{2}=0$: for every $t$ it lies in the N-regular, spectrally degenerate stratum $\Sigma_{10}$ (at $t=0$ it is $e_t$), not in the doubly regular stratum. This is the mirror of the generic $\Sigma_{01}$ flow, which leaves both walls and lies in $\Sigma_{11}$. The exponential moves the element one wall away: it removes the norm degeneration and preserves the spectral one.
 
 The one-sided operator exponential is unipotent with two Jordan blocks of size two at eigenvalue one; this is the operator type of the N-regular, spectrally degenerate one-sided operator of *One-Sided Operators on the N-regular stratum*. The two-sided companion is a unipotent Lorentz flow of Jordan type $2+1+1$. The one-sided exponential is a shear of the operator space, not a Lorentz transformation.
 
@@ -920,7 +920,7 @@ $$
 L_{\tilde\pi_{\mathrm{nil}}}=2\lvert\digamma_{\mathrm{scl},0}\rvert\,L_{\tilde Q_0}.
 $$
 
-The phase $e^{i\beta}$ is in $\tilde Q_0$; the singular value $2\lvert\digamma_{\mathrm{scl},0}\rvert$ is positive and phase-blind. The two-sided operator of the companion article is $4\lvert\digamma_{\mathrm{scl},0}\rvert^{2}\mathrm{Sd}_{\tilde Q_0}$, also phase-blind. This is the cleanest illustration of the one-sided/two-sided contrast in the sector.
+The phase $e^{i\beta}$ is in $\tilde Q_0$; the singular value $2\lvert\digamma_{\mathrm{scl},0}\rvert$ is positive and phase-blind. The two-sided operator of the companion article is $4\lvert\digamma_{\mathrm{scl},0}\rvert^{2}\mathrm{Sd}_{\tilde Q_0}$, also phase-blind. This is the cleanest illustration of the one-sided/two-sided contrast in the stratum.
 
 ## Summary
 
@@ -928,7 +928,7 @@ The phase $e^{i\beta}$ is in $\tilde Q_0$; the singular value $2\lvert\digamma_{
 
 | item | value |
 |---|---|
-| sector | $\Sigma_{01}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}\neq0\}$ |
+| stratum | $\Sigma_{01}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}\neq0\}$ |
 | parameter | $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\digamma_{\mathrm{scl}}=2Q_t\neq0$, $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ |
 | polar pair | $\tilde Q=2a\tilde Q_0$, $\tilde Q_H=2aP$, $P=\tilde Q\tilde Q^{*}/(4a^{2})$ |
 | scalar | $a=\sqrt{\langle\tilde Q\rangle_{*}/2}=\lvert\digamma_{\mathrm{scl}}\rvert\sqrt{\kappa}/2$ |
@@ -952,7 +952,7 @@ The phase $e^{i\beta}$ is in $\tilde Q_0$; the singular value $2\lvert\digamma_{
 
 | item | value |
 |---|---|
-| sector | $\Sigma_{00}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}=0\}$ |
+| stratum | $\Sigma_{00}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}=0\}$ |
 | parameter | $\tilde\pi_{\mathrm{nil}}=\vec A+i\vec B$, $\lVert\vec A\rVert=\lVert\vec B\rVert=a>0$, $\vec A\cdot\vec B=0$ |
 | canonical pair | $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm i\vec n)/2$, $\vec n=\vec A\times\vec B/a^{2}$ |
 | polar pair | $\tilde Q_H=2a\tilde\Pi_{\mathrm{id},+}$, $\tilde Q_0=\tilde\pi_{\mathrm{nil}}/(2a)$, $\tilde Q_0^{2}=0$ |

@@ -193,7 +193,7 @@ First, the $\mathrm{SU}(2)_L$ coefficient is $-\tfrac{43}{6}=-\tfrac{22}{3}+\tfr
 
 ## Standing
 
-The parent one-loop article is [The One-Loop Coefficient of the Electroweak Model](the-one-loop-coefficient-of-the-electroweak-model-the-beta-functions-of-g-and-g-y-the-top-yukawa-and-the-higgs-quartic.html). The counterterms are [The Regulator and the Subtraction of the Bosonic Electroweak Model](the-regulator-and-the-subtraction-of-the-bosonic-electroweak-model-gauge-fixing-the-slavnov-taylor-identity-and-the-counterterms.html). The running of the angle is [The Running of the Weinberg Angle in the Bosonic Electroweak Model](the-running-of-the-weinberg-angle-in-the-bosonic-electroweak-model-one-loop-and-the-sign-of-the-hypercharge-term.html).
+The parent one-loop article is [The One-Loop Coefficient of the Electroweak Model](the-one-loop-coefficient-of-the-electroweak-model-the-beta-functions-of-g-and-g-y-the-top-yukawa-and-the-higgs-quartic.html). The counterterms are [The Regulator and the Subtraction of the Bosonic Electroweak Model](the-regulator-and-the-subtraction-of-the-bosonic-electroweak-model-gauge-fixing-the-slavnov-taylor-identity-and-the-counterterms.html). The running of the angle is [What the Coefficient Is For in the Bosonic Electroweak Model](what-the-coefficient-is-for-in-the-bosonic-electroweak-model-the-running-of-g-and-g-y-and-the-stability-of-the-potential.html).
 
 ## Checks
 
@@ -222,5 +222,5 @@ The quartic beta is positive at the quoted scale, the triviality direction, with
 ## Further Reading
 
 - [The One-Loop Coefficient of the Electroweak Model](the-one-loop-coefficient-of-the-electroweak-model-the-beta-functions-of-g-and-g-y-the-top-yukawa-and-the-higgs-quartic.html). The parent including Yukawa and colour.
-- [The Running of the Weinberg Angle in the Bosonic Electroweak Model](the-running-of-the-weinberg-angle-in-the-bosonic-electroweak-model-one-loop-and-the-sign-of-the-hypercharge-term.html). The angle from these couplings.
+- [What the Coefficient Is For in the Bosonic Electroweak Model](what-the-coefficient-is-for-in-the-bosonic-electroweak-model-the-running-of-g-and-g-y-and-the-stability-of-the-potential.html). The running of the angle from these couplings.
 - [The Regulator and the Subtraction of the Bosonic Electroweak Model](the-regulator-and-the-subtraction-of-the-bosonic-electroweak-model-gauge-fixing-the-slavnov-taylor-identity-and-the-counterterms.html). The counterterms.

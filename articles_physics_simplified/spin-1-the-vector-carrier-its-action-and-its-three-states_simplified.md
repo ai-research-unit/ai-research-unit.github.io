@@ -50,7 +50,7 @@ The absence of a fourth carrier is a roster statement. The tensor products retur
 ## What the Article Does Not Claim
 
 - It does not choose a group, a mass, an action or a coupling.
-- It does not classify particles, and it does not re-derive the carrier, whose definition is *Biquaternion Universe Relativity*'s.
+- It does not classify particles, and it does not re-derive the carrier, whose definition is *Biquaternion Universe Algebra*'s.
 - It does not claim that the vector part is more fundamental than the other two carriers; the roster has three, and this article states one.
 - It does not claim that the third polarization is a separate field; it is a dimension of the carrier.
 

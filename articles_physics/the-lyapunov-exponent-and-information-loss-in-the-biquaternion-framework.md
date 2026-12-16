@@ -296,7 +296,7 @@ the factor $\tfrac{1}{2}$ reflecting the quadratic character of $\langle\cdot\ra
 
 ## Further Reading
 
-- [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html). The entropy functional whose production rate this article computes under dephasing.
+- Generic Model's [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html). The entropy functional whose production rate this article computes under dephasing.
 - [Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form](landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form.html). Erasure as the contraction with empty spectrum.
 - [Quantum Channels and the Reversible/Irreversible Dichotomy](quantum-channels-and-the-reversible-irreversible-dichotomy.html). The channel semigroups and the reversible/irreversible split.
 - [Biquaternion Channels: Kraus, Choi and the Reversible/Irreversible Dichotomy](../articles_maths/biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html). The algebraic channel classification used here.

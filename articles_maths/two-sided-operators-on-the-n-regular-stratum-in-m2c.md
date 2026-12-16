@@ -4,13 +4,13 @@
 
 **The question.** On the invertible locus the operator $\mathrm{Sd}_A(Y)=AYA^{\dagger}$ is a bijection of $M_2(\mathbb{C})$. What is its array, what is its spectrum, what does each factor of the polar word do to it, and what is its group of images?
 
-**Why it is the same statement.** This is the in-depth matrix reading of [Two-Sided Operators on the N-regular stratum](two-sided-operators-on-the-n-regular-stratum.html). The source proves the closed form $\mathrm{Sd}_{\tilde Q}=\varrho^2\mathrm{Sd}_{\tilde U_b}\mathrm{Sd}_{\tilde u_r}$ and reads the spectrum as the four products $\lambda_i\bar\lambda_j$; the display $A=\mathsf M_2(\tilde Q)$ turns both into statements about $\mathrm I_2\otimes A$ and $A^{\mathsf T}\otimes\mathrm I_2$, about the two Kronecker slots, and about the Hermitian and skew sectors. The statements are the same statements, and only the writing is new.
+**Why it is the same statement.** This is the in-depth matrix reading of [Two-Sided Operators on the N-regular stratum](two-sided-operators-on-the-n-regular-stratum.html). The source proves the closed form $\mathrm{Sd}_{\tilde Q}=\varrho^2\mathrm{Sd}_{\tilde U_b}\mathrm{Sd}_{\tilde u_r}$ and reads the spectrum as the four products $\lambda_i\bar\lambda_j$; the display $A=\mathsf M_2(\tilde Q)$ turns both into statements about $\mathrm I_2\otimes A$ and $A^{\mathsf T}\otimes\mathrm I_2$, about the two Kronecker slots, and about the Hermitian and skew subspaces. The statements are the same statements, and only the writing is new.
 
 **What the article proves.** In this order. The multiplicativity and the five elementary properties. The scaling of the determinant by $|\det A|^2$. The closed form with the phase cancelled. The two slots and the array $\Delta\otimes\bar\Delta$. The spectrum as the products $\lambda_i\bar\lambda_j$, with $\operatorname{tr}\mathrm{Sd}_A=4|Q_t|^2$. The exponential: diagonalizable, with eigenvalues $e^{t\lambda_i\bar\lambda_j}$, and no element identity. The pure-factor table, which shows the full angle and the full rapidity. The image $CO^{+}(1,3)$ and the kernel $U(1)$. The wall $B^2=0$, with Jordan type $3+1$, the strict contraction on the traceless part and the fixed line.
 
 **What the article does not do.** It does not treat the one-sided operators, which are [One-Sided Operators on the N-regular stratum in $M_2(\mathbb{C})$](one-sided-operators-on-the-n-regular-stratum-in-m2c.html), nor the null cone, which is [Two-Sided Operators on the N-degenerate stratum in $M_2(\mathbb{C})$](two-sided-operators-on-the-n-degenerate-stratum-in-m2c.html).
 
-**Conventions.** The display is $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$, so $\operatorname{tr}A=2Q_t$, $\det A=N=Q_t^2+B^2$ with $B^2=Q_x^2+Q_y^2+Q_z^2$, and $A^{\dagger}=\overline{A^{\mathsf T}}$. The N-regular stratum is $\det A\neq0$, and the wall in it is $B^2=0$. The Hermitian sector is $\mathfrak{H}$ and the skew sector $\mathfrak{K}=i\mathfrak{H}$; each is a real four-space, and $X=t\mathrm I_2+x\sigma_1+y\sigma_2+z\sigma_3$ parametrizes $\mathfrak{H}$.
+**Conventions.** The display is $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$, so $\operatorname{tr}A=2Q_t$, $\det A=N=Q_t^2+B^2$ with $B^2=Q_x^2+Q_y^2+Q_z^2$, and $A^{\dagger}=\overline{A^{\mathsf T}}$. The N-regular stratum is $\det A\neq0$, and the wall in it is $B^2=0$. The Hermitian subspace is $\mathfrak{H}$ and the skew subspace $\mathfrak{K}=i\mathfrak{H}$; each is a real four-space, and $X=t\mathrm I_2+x\sigma_1+y\sigma_2+z\sigma_3$ parametrizes $\mathfrak{H}$.
 
 **Boundaries.** The polar decomposition of a matrix is [The Adjoints and the Polar Decomposition of an Operator at $n=2$](the-adjoints-and-the-polar-decomposition-of-an-operator-at-n-2.html). The two-sided family is [The Hermitian Pair of Operators Acting on Two Sides in $M_2(\mathbb{C})$](the-hermitian-pair-of-operators-acting-on-two-sides-in-m2c.html). The Lorentz group as an array is [The Spin Group via $4\times4$ Real Matrices](the-spin-group-via-4x4-real-matrices-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
 
@@ -26,9 +26,9 @@ the left factor acting on the column slot and the right factor on the row slot.
 
 **The five properties.** $\mathrm{Sd}_{AA'}=\mathrm{Sd}_A\mathrm{Sd}_{A'}$; the operator is $\mathbb{C}$-linear; it is invertible exactly when $A$ is, with $\mathrm{Sd}_A^{-1}=\mathrm{Sd}_{A^{-1}}$; it preserves each of $\mathfrak{H}$ and $\mathfrak{K}$; and $\mathrm{Sd}_A(\mathrm I_2)=AA^{\dagger}$.
 
-**The proof of the last one.** If $X^{\dagger}=\pm X$ then $(AXA^{\dagger})^{\dagger}=AX^{\dagger}A^{\dagger}=\pm AXA^{\dagger}$, since $(A^{\dagger})^{\dagger}=A$. So a two-sided operator can never mix the two sectors, and it splits into two real $4\times4$ arrays, one per sector.
+**The proof of the last one.** If $X^{\dagger}=\pm X$ then $(AXA^{\dagger})^{\dagger}=AX^{\dagger}A^{\dagger}=\pm AXA^{\dagger}$, since $(A^{\dagger})^{\dagger}=A$. So a two-sided operator can never mix the two strata, and it splits into two real $4\times4$ arrays, one per stratum.
 
-**The preservation, checked.** On a hundred random pairs the Hermitian part of $AYA^{\dagger}$ differs from $AYA^{\dagger}$ by $4\cdot10^{-16}$, so the sector statement is exact.
+**The preservation, checked.** On a hundred random pairs the Hermitian part of $AYA^{\dagger}$ differs from $AYA^{\dagger}$ by $4\cdot10^{-16}$, so the stratum statement is exact.
 
 **The determinant.** Since $\det(AYA^{\dagger})=\det A\det Y\overline{\det A}$,
 $$
@@ -79,9 +79,9 @@ $$
 \operatorname{spec}\mathrm{Sd}_A=\{\lambda_+\bar\lambda_+,\ \lambda_+\bar\lambda_-,\ \lambda_-\bar\lambda_+,\ \lambda_-\bar\lambda_-\}
 =\left\{|\lambda_+|^2,\ \lambda_+\bar\lambda_-,\ \lambda_-\bar\lambda_+,\ |\lambda_-|^2\right\},
 $$
-with the two off-diagonal products conjugate to each other. Verified on random elements of the sector to $10^{-15}$.
+with the two off-diagonal products conjugate to each other. Verified on random elements of the stratum to $10^{-15}$.
 
-**The diagonal ones.** The two diagonal products are the moduli squared, real and positive on the sector. The two off-diagonal ones are conjugate.
+**The diagonal ones.** The two diagonal products are the moduli squared, real and positive on the stratum. The two off-diagonal ones are conjugate.
 
 **The pure factors.** For the boost, $\lambda_\pm=e^{\mp\theta/2}$, so the products are $e^{-\theta},1,1,e^{\theta}$; for the rotor, $\lambda_\pm=e^{\pm i\theta/2}$, so they are $e^{i\theta},1,1,e^{-i\theta}$; for the phase they are $1,1,1,1$; for the scale they are $\varrho^2$ four times.
 
@@ -98,7 +98,7 @@ $$
 \det\exp\left(t\,\mathrm{Sd}_A\right)=\exp\left(t\operatorname{tr}\mathrm{Sd}_A\right)=\exp\left(4t|Q_t|^2\right).
 $$
 
-**There is no element identity.** Unlike the one-sided case, $\exp(t\,\mathrm{Sd}_A)\neq\mathrm{Sd}_{\exp(tA)}$ in general, because the operator is quadratic in $A$. For a central $A=c\mathrm I_2$ the operator is $|c|^2\mathrm{id}$, so its exponential is $e^{t|c|^2}\mathrm{id}$, while $\mathrm{Sd}_{e^{tc}}=e^{2t\operatorname{Re}c}\mathrm{id}$; these agree only when $|c|^2=2\operatorname{Re}c$, which fails for $c=2+3i$ ($13$ against $4$). Numerically the two arrays differ by $8$ on a random element of the sector. The two-sided operator exponentiates its image, not its parameter.
+**There is no element identity.** Unlike the one-sided case, $\exp(t\,\mathrm{Sd}_A)\neq\mathrm{Sd}_{\exp(tA)}$ in general, because the operator is quadratic in $A$. For a central $A=c\mathrm I_2$ the operator is $|c|^2\mathrm{id}$, so its exponential is $e^{t|c|^2}\mathrm{id}$, while $\mathrm{Sd}_{e^{tc}}=e^{2t\operatorname{Re}c}\mathrm{id}$; these agree only when $|c|^2=2\operatorname{Re}c$, which fails for $c=2+3i$ ($13$ against $4$). Numerically the two arrays differ by $8$ on a random element of the stratum. The two-sided operator exponentiates its image, not its parameter.
 
 **The group of the operator.** The group generated by $\mathrm{Sd}_A$ is a one-parameter group of $\mathbb{C}$-linear maps with the eigenvalues above; it is not the Lorentz group, which is the image of $A\mapsto\mathrm{Sd}_A$ itself.
 
@@ -115,7 +115,7 @@ $$
 $$
 the linear conformal group, of real dimension seven. On the modulus-one slice the image is $SO^{+}(1,3)$, and on the norm-one slice it is $SO^{+}(1,3)$ with kernel $\{\pm\mathrm I_2\}$, which is the double cover $SL(2,\mathbb{C})\to SO^{+}(1,3)$.
 
-**On the Hermitian sector.** Write $X=t\mathrm I_2+x\sigma_1+y\sigma_2+z\sigma_3$ and let $\Lambda_A$ be the real $4\times4$ array of $\mathrm{Sd}_A$ on the coordinates $(t,x,y,z)$. Then
+**On the Hermitian subspace.** Write $X=t\mathrm I_2+x\sigma_1+y\sigma_2+z\sigma_3$ and let $\Lambda_A$ be the real $4\times4$ array of $\mathrm{Sd}_A$ on the coordinates $(t,x,y,z)$. Then
 $$
 \Lambda_A^{\mathsf T}G\Lambda_A=\varrho^4G,\qquad \det\Lambda_A=\varrho^8,\qquad G=\operatorname{diag}(1,-1,-1,-1),
 $$
@@ -164,7 +164,7 @@ verified on a random element of the Jordan part with residual $2\cdot10^{-16}$.
 
 **What fails.** At $\det A=0$ the operator drops rank: the kernel contains $\{Y:AYA^{\dagger}=0\}$, which is the annihilator of $A$ on both sides, of complex dimension three for a rank-one $A$. The two-sided theory there is [Two-Sided Operators on the N-degenerate stratum in $M_2(\mathbb{C})$](two-sided-operators-on-the-n-degenerate-stratum-in-m2c.html).
 
-**What survives.** Multiplicativity, the sector preservation, the determinant scaling by $|N|^2$ and the closed form all hold at every point.
+**What survives.** Multiplicativity, the stratum preservation, the determinant scaling by $|N|^2$ and the closed form all hold at every point.
 
 ## Where $n=2$ Differs
 
@@ -174,15 +174,15 @@ verified on a random element of the Jordan part with residual $2\cdot10^{-16}$.
 
 **The wall.** At $n=2$ the wall $B^2=0$ gives the Jordan type $3+1$; at order $n$ the corresponding type is a partition of $n^2$ with one large block and $n-1$ singletons.
 
-**The Lorentz form.** At $n=2$ the vector space $\mathfrak{H}$ is four-dimensional with form $\operatorname{diag}(1,-1,-1,-1)$, so the image is $CO^{+}(1,3)$. At order $n$ the Hermitian sector has dimension $n^2$ and the form is that of $\mathfrak{su}(n)$ read over $\mathbb{R}$, so the group is larger.
+**The Lorentz form.** At $n=2$ the vector space $\mathfrak{H}$ is four-dimensional with form $\operatorname{diag}(1,-1,-1,-1)$, so the image is $CO^{+}(1,3)$. At order $n$ the Hermitian subspace has dimension $n^2$ and the form is that of $\mathfrak{su}(n)$ read over $\mathbb{R}$, so the group is larger.
 
 **What does not differ.** The kernel $U(1)$, the cancellation of the phase, the doubling of the angle and the absence of an element identity are properties of the two-slot structure at every order.
 
 ## Summary
 
-The two-sided operator is $\mathrm{Sd}_A(Y)=AYA^{\dagger}=R_{A^{\dagger}}L_A$, with the left factor on the column slot and the right factor on the row slot. It is multiplicative, $\mathbb{C}$-linear, invertible exactly when $A$ is, and it preserves each of the Hermitian and the skew sectors. It multiplies the determinant by $|N|^2$ and has $\operatorname{tr}\mathrm{Sd}_A=4|Q_t|^2$ and $\det_{\mathbb{C}}\mathrm{Sd}_A=|N|^4$.
+The two-sided operator is $\mathrm{Sd}_A(Y)=AYA^{\dagger}=R_{A^{\dagger}}L_A$, with the left factor on the column slot and the right factor on the row slot. It is multiplicative, $\mathbb{C}$-linear, invertible exactly when $A$ is, and it preserves each of the Hermitian and the skew subspaces. It multiplies the determinant by $|N|^2$ and has $\operatorname{tr}\mathrm{Sd}_A=4|Q_t|^2$ and $\det_{\mathbb{C}}\mathrm{Sd}_A=|N|^4$.
 
-The closed form is $\mathrm{Sd}_A=\varrho^2\mathrm{Sd}_{U_b}\mathrm{Sd}_{U_r}$, with the phase cancelled. The spectrum is the four products $\lambda_i\bar\lambda_j$, verified to $10^{-15}$, and in the eigenbasis the operator is $\Delta\otimes\bar\Delta$. Its exponential has the eigenvalues $e^{t\lambda_i\bar\lambda_j}$ and determinant $e^{4t|Q_t|^2}$; there is no element identity, because the operator is quadratic in its parameter. The kernel is the unit circle and the image is $CO^{+}(1,3)$; on the Hermitian sector the real array satisfies $\Lambda_A^{\mathsf T}G\Lambda_A=\varrho^4G$ and $\det\Lambda_A=\varrho^8$.
+The closed form is $\mathrm{Sd}_A=\varrho^2\mathrm{Sd}_{U_b}\mathrm{Sd}_{U_r}$, with the phase cancelled. The spectrum is the four products $\lambda_i\bar\lambda_j$, verified to $10^{-15}$, and in the eigenbasis the operator is $\Delta\otimes\bar\Delta$. Its exponential has the eigenvalues $e^{t\lambda_i\bar\lambda_j}$ and determinant $e^{4t|Q_t|^2}$; there is no element identity, because the operator is quadratic in its parameter. The kernel is the unit circle and the image is $CO^{+}(1,3)$; on the Hermitian subspace the real array satisfies $\Lambda_A^{\mathsf T}G\Lambda_A=\varrho^4G$ and $\det\Lambda_A=\varrho^8$.
 
 On the wall $B^2=0$ the Jordan type is $J_3(|Q_t|^2)\oplus J_1(|Q_t|^2)$, the fixed space is one-dimensional, and the exponential acts as a null rotation.
 

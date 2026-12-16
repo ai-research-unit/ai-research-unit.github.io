@@ -8,7 +8,7 @@ $$
 $$
 is a quadratic cone of real dimension three with apex at the origin. Off the apex it is a smooth hypersurface, ruled by two families of lines that meet it in the two null directions of each plane through the scalar axis, and every one of its points is invertible. The cone is therefore the boundary of the two open classes of [The P-Norm Partition of the Quaternion Algebra](the-p-norm-partition-of-the-quaternion-algebra.html), and it is not a zero-divisor set: the contrast with the biquaternion block, where the null cone is exactly the set of the zero divisors, is the sharpest difference between the two algebras that the norm produces.
 
-The article proves the dimension and the smoothness, exhibits the ruling and the parametrisation, computes the quaternion norm on the cone, and separates the two readings of the same set: as the sector between the two open halves, and as the zero level set of an indefinite form, whose induced metric is degenerate along the rulings.
+The article proves the dimension and the smoothness, exhibits the ruling and the parametrisation, computes the quaternion norm on the cone, and separates the two readings of the same set: as the stratum between the two open halves, and as the zero level set of an indefinite form, whose induced metric is degenerate along the rulings.
 
 ## The Cone and Its Smoothness
 
@@ -98,13 +98,13 @@ positive on $\mathcal N\setminus\{0\}$ and vanishing only at the apex; on the tw
 
 *Proof.* The proposition, and the emptiness of the real stratum off the origin. So the cone is a single spectral piece, and the three-way P-partition and the three-way spectral partition intersect in a degenerate way: **the spectral cut is transverse to the cone and the cone lies wholly inside one stratum of the spectral cut, which is the sharpest possible statement of the independence of the two cuts.**
 
-## The Level Set and the Sector
+## The Level Set and the Stratum
 
 **Proposition (the induced form on the cone is degenerate).** At a point $\tilde q\in\mathcal N\setminus\{0\}$ the tangent space is $\tilde q^{\perp_P}$, of dimension three, and the restriction of the form $P$ to it has radical $\mathbb{R}\tilde q$ and rank two.
 
 *Proof.* The tangent space of the level set of a form at a point with non-zero gradient is the orthogonal hyperplane. The point $\tilde q$ is null and lies in its own orthogonal hyperplane, so $\mathbb{R}\tilde q$ is in the radical. The radical cannot be larger: if $v$ is in the radical, then $v$ is orthogonal to $\tilde q^{\perp_P}$, hence $v$ is a multiple of the gradient, hence a multiple of $\tilde q$. The rank is $3-1=2$. Verified by computing the Gram matrix of the restriction in a basis of the tangent space.
 
-**Remark (the two readings of the same set).** As a level set, the cone carries an induced form of rank two whose radical is the ruling; as a sector, it is the boundary between the two open classes and carries no metric of its own. **The two readings are the two roles of the same set: as the zero level of $P$ it is a degenerate hypersurface, ruled by the directions in which its own metric vanishes; as the degenerate stratum it is the wall between the timelike and the spacelike halves, and it is the wall that the retraction of [The P-regular stratum of the Quaternion Algebra](the-p-regular-stratum-of-the-quaternion-algebra.html) collapses.**
+**Remark (the two readings of the same set).** As a level set, the cone carries an induced form of rank two whose radical is the ruling; as a stratum, it is the boundary between the two open classes and carries no metric of its own. **The two readings are the two roles of the same set: as the zero level of $P$ it is a degenerate hypersurface, ruled by the directions in which its own metric vanishes; as the degenerate stratum it is the wall between the timelike and the spacelike halves, and it is the wall that the retraction of [The P-regular stratum of the Quaternion Algebra](the-p-regular-stratum-of-the-quaternion-algebra.html) collapses.**
 
 **Remark (the smoothness read on the ruling).** The degenerate direction of the induced metric is the ruling direction, so the rulings are the curves of the cone along which the metric has no length. The apex is where the rulings meet, and it is the point where the rank drops from two to zero: the failure of smoothness and the collapse of the rank are the same event.
 

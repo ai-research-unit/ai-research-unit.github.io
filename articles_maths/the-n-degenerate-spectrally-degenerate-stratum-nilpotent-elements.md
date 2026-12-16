@@ -2,15 +2,15 @@
 
 ## Introduction
 
-The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries many quadratic conditions. Two of them cut the algebra into four strata. The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, vanishes exactly on the non-invertibles; its zero locus is the null cone $\mathcal{N}$. The square $B^2$ of the vector part vanishes exactly when the two eigenvalues of $\tilde Q$ coincide; its zero locus is the spectral-degenerate cone $\mathcal S$. Write $\Sigma_{ij}$ for the sector with $i=1$ if $\langle\tilde Q\rangle_{\natural}\neq0$ and $i=0$ if $\langle\tilde Q\rangle_{\natural}=0$, and $j=1$ if $B^2\neq0$ and $j=0$ if $B^2=0$. This article treats $\Sigma_{00}$, the sector on which both conditions degenerate; the doubly regular stratum $\Sigma_{11}$ is the sector on which neither does.
+The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries many quadratic conditions. Two of them cut the algebra into four strata. The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, vanishes exactly on the non-invertibles; its zero locus is the null cone $\mathcal{N}$. The square $B^2$ of the vector part vanishes exactly when the two eigenvalues of $\tilde Q$ coincide; its zero locus is the spectral-degenerate cone $\mathcal S$. Write $\Sigma_{ij}$ for the stratum with $i=1$ if $\langle\tilde Q\rangle_{\natural}\neq0$ and $i=0$ if $\langle\tilde Q\rangle_{\natural}=0$, and $j=1$ if $B^2\neq0$ and $j=0$ if $B^2=0$. This article treats $\Sigma_{00}$, the stratum on which both conditions degenerate; the doubly regular stratum $\Sigma_{11}$ is the stratum on which neither does.
 
-The sector is the set-theoretic intersection of the two cones. It has three descriptions, given in §*The Sector and Its Three Descriptions*: it is $\{Q_t=0,\ \vec Q^2=0\}$, it is the set of square-zero elements, and it is the pure stratum of the null cone with the origin adjoined. The article then proves that the nilpotent index is two and no higher, computes the geometry (a complex cone of dimension two), parametrises the sector by $r(\vec u+i\vec u_\perp)$ and identifies every nilpotent as a rotation of the standard one, describes the elements and the special role of the origin, and records the behaviour under multiplication. The last sections compare it with the other three strata and collect the consequences.
+The stratum is the set-theoretic intersection of the two cones. It has three descriptions, given in §*The Stratum and Its Three Descriptions*: it is $\{Q_t=0,\ \vec Q^2=0\}$, it is the set of square-zero elements, and it is the pure stratum of the null cone with the origin adjoined. The article then proves that the nilpotent index is two and no higher, computes the geometry (a complex cone of dimension two), parametrises the stratum by $r(\vec u+i\vec u_\perp)$ and identifies every nilpotent as a rotation of the standard one, describes the elements and the special role of the origin, and records the behaviour under multiplication. The last sections compare it with the other three strata and collect the consequences.
 
-**Scope and naming.** The product is the plain product of $\mathbb{B}$; the algebra is $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_k^2=-e_t$; the conjugation is ${}^{\natural}$, and $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$ is central. The null cone is written $\mathcal{N}$ and the spectral-degenerate cone $\mathcal S$, as in *N-Regularity and N-Degeneracy in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*. A **sector** is one of the four strata cut out by the two conditions. The word degenerate is qualified by the condition it refers to, so "doubly degenerate" means $\langle\tilde Q\rangle_{\natural}=0$ and $B^2=0$. **The name.** It is literal rather than shorthand: by the first description the sector *is* the set of square-zero elements, so every element of it is nilpotent, the origin trivially, and no rescaling is needed to reach the shape. The other three strata are named the same way up to scale, the scaled idempotent stratum being the non-zero multiples of the non-trivial idempotents, the scaled unipotent stratum the multiples of the unipotents, and the apotent stratum their complement; the four names are defined and compared in *The N-Regular, spectrally regular stratum: Apotent Elements*, §*The Name: Potent and Apotent*. On this sector the potency is never unique: every non-zero scalar is a potency, $\digamma_{\mathrm{ptc}}\tilde Q$ being square-zero for every $\digamma_{\mathrm{ptc}}\in\mathbb{C}^{\times}$, so the name needs no qualification. Where a multiple of the nilpotent direction is written, the scale is the coefficient $\digamma_{\mathrm{scl}}$.
+**Scope and naming.** The product is the plain product of $\mathbb{B}$; the algebra is $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_k^2=-e_t$; the conjugation is ${}^{\natural}$, and $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$ is central. The null cone is written $\mathcal{N}$ and the spectral-degenerate cone $\mathcal S$, as in *N-Regularity and N-Degeneracy in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*. A **stratum** is one of the four strata cut out by the two conditions. The word degenerate is qualified by the condition it refers to, so "doubly degenerate" means $\langle\tilde Q\rangle_{\natural}=0$ and $B^2=0$. **The name.** It is literal rather than shorthand: by the first description the stratum *is* the set of square-zero elements, so every element of it is nilpotent, the origin trivially, and no rescaling is needed to reach the shape. The other three strata are named the same way up to scale, the scaled idempotent stratum being the non-zero multiples of the non-trivial idempotents, the scaled unipotent stratum the multiples of the unipotents, and the apotent stratum their complement; the four names are defined and compared in *The N-Regular, spectrally regular stratum: Apotent Elements*, §*The Name: Potent and Apotent*. On this stratum the potency is never unique: every non-zero scalar is a potency, $\digamma_{\mathrm{ptc}}\tilde Q$ being square-zero for every $\digamma_{\mathrm{ptc}}\in\mathbb{C}^{\times}$, so the name needs no qualification. Where a multiple of the nilpotent direction is written, the scale is the coefficient $\digamma_{\mathrm{scl}}$.
 
-## The Sector and Its Three Descriptions
+## The Stratum and Its Three Descriptions
 
-**Definition.** The sector is
+**Definition.** The stratum is
 
 $$
 \Sigma_{00}=\{N=0,\ B^2=0\}=\{Q_t^2+B^2=0,\ B^2=0\}.
@@ -32,7 +32,7 @@ $$
 
 separates the central and the vector parts, so $\tilde Q^2=0$ exactly when $Q_t^2=B^2$ and $Q_t\vec Q=0$. If $Q_t\neq0$, the second equation gives $\vec Q=0$, hence $B^2=0$, hence $Q_t^2=0$, a contradiction. Therefore $Q_t=0$, and then $B^2=0$. Conversely, $Q_t=0$ and $B^2=0$ give $\tilde Q^2=-B^2e_t=0$. This proves (ii) $\iff$ (iii). For (i), $\langle\tilde Q\rangle_{\natural}=0$ with $Q_t=0$ gives $B^2=0$; conversely $\langle\tilde Q\rangle_{\natural}=0$ with $B^2=0$ gives $Q_t^2=0$, hence $Q_t=0$.
 
-**Remark (the names of the pieces).** On $\Sigma_{00}\setminus\{0\}$ the three descriptions say: pure, square-zero, nilpotent of index two. This is exactly the **pure stratum** $\mathcal{N}_{\mathrm p}$ of the null cone of *N-Regularity and N-Degeneracy in the Biquaternion Algebra*, §*The degeneracy case: the origin together with the zero divisors*. The sector adds the origin, which is square-zero but is not a nilpotent of index two, since the word is reserved for non-zero elements. The name "nilpotent cone" refers to $\mathcal{N}_{\mathrm p}$; the sector is that cone with its apex adjoined. Every non-zero element of the sector is a zero divisor, non-invertible and norm-degenerate; the status table and the comparison with the idempotent stratum are *Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra*.
+**Remark (the names of the pieces).** On $\Sigma_{00}\setminus\{0\}$ the three descriptions say: pure, square-zero, nilpotent of index two. This is exactly the **pure stratum** $\mathcal{N}_{\mathrm p}$ of the null cone of *N-Regularity and N-Degeneracy in the Biquaternion Algebra*, §*The degeneracy case: the origin together with the zero divisors*. The stratum adds the origin, which is square-zero but is not a nilpotent of index two, since the word is reserved for non-zero elements. The name "nilpotent cone" refers to $\mathcal{N}_{\mathrm p}$; the stratum is that cone with its apex adjoined. Every non-zero element of the stratum is a zero divisor, non-invertible and norm-degenerate; the status table and the comparison with the idempotent stratum are *Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra*.
 
 ## The Index
 
@@ -44,15 +44,15 @@ $$
 
 The nilpotent index of an element of $\mathbb{B}$ is therefore at most two: it is one at the origin and two on every non-zero element of $\Sigma_{00}$. There is no nilpotent of index $k\geq3$, because $\mathbb{B}\cong\mathsf M_2(\mathbb{C})$, where a nilpotent is a single $2\times2$ Jordan block at most.
 
-*Proof.* One direction is immediate: $\tilde Q^3=\tilde Q\tilde Q^2$, so $\tilde Q^2=0$ gives $\tilde Q^3=0$. Conversely, if $\tilde Q^3=0$ then the minimal polynomial of $\tilde Q$ divides $X^3$, so $0$ is the only eigenvalue; the characteristic polynomial $X^2-2Q_tX+N$ of the two-dimensional representation is then $X^2$, that is $2Q_t=0$ and $N=0$, and Cayley--Hamilton, $\tilde Q^2=2Q_t\tilde Q-Ne_t$, gives $\tilde Q^2=0$. At the origin the minimal polynomial is $X$; on every non-zero element of the sector it is $X^2$, since $\tilde Q\neq0$ and $\tilde Q^2=0$.
+*Proof.* One direction is immediate: $\tilde Q^3=\tilde Q\tilde Q^2$, so $\tilde Q^2=0$ gives $\tilde Q^3=0$. Conversely, if $\tilde Q^3=0$ then the minimal polynomial of $\tilde Q$ divides $X^3$, so $0$ is the only eigenvalue; the characteristic polynomial $X^2-2Q_tX+N$ of the two-dimensional representation is then $X^2$, that is $2Q_t=0$ and $N=0$, and Cayley--Hamilton, $\tilde Q^2=2Q_t\tilde Q-Ne_t$, gives $\tilde Q^2=0$. At the origin the minimal polynomial is $X$; on every non-zero element of the stratum it is $X^2$, since $\tilde Q\neq0$ and $\tilde Q^2=0$.
 
-**Powers.** Consequently $\tilde Q^n=0$ for every $n\geq2$ on the sector, and no power beyond the second is informative: the vanishing index is a property of the algebra and not of the element, every non-zero nilpotent being a single Jordan block $J_2(0)$ and the origin the zero block.
+**Powers.** Consequently $\tilde Q^n=0$ for every $n\geq2$ on the stratum, and no power beyond the second is informative: the vanishing index is a property of the algebra and not of the element, every non-zero nilpotent being a single Jordan block $J_2(0)$ and the origin the zero block.
 
 ## Geometry
 
 **Theorem (a complex cone of dimension two).** $\Sigma_{00}$ is a complex cone of complex dimension $2$ and real dimension $4$ in $\mathbb{B}\cong\mathbb{C}^4$. It is smooth away from the origin and singular only at the origin.
 
-*Proof.* The sector is the common zero set of $Q_t$ and $B^2=Q_x^2+Q_y^2+Q_z^2$. Their gradients are $(1,0,0,0)$ and $(0,2Q_x,2Q_y,2Q_z)$, which are linearly independent whenever $\vec Q\neq0$. Off the origin the intersection is therefore smooth of complex dimension $4-2=2$, hence of real dimension $4$. At the origin the second gradient vanishes: the variety is the cone over the smooth conic $\{Q_x^2+Q_y^2+Q_z^2=0\}\subset\mathbb{P}^2$ with apex $0$. Its Zariski tangent space there is $\{Q_t=0\}$, of dimension $3$, while the variety has dimension $2$, so the origin is singular. It is the only singular point.
+*Proof.* The stratum is the common zero set of $Q_t$ and $B^2=Q_x^2+Q_y^2+Q_z^2$. Their gradients are $(1,0,0,0)$ and $(0,2Q_x,2Q_y,2Q_z)$, which are linearly independent whenever $\vec Q\neq0$. Off the origin the intersection is therefore smooth of complex dimension $4-2=2$, hence of real dimension $4$. At the origin the second gradient vanishes: the variety is the cone over the smooth conic $\{Q_x^2+Q_y^2+Q_z^2=0\}\subset\mathbb{P}^2$ with apex $0$. Its Zariski tangent space there is $\{Q_t=0\}$, of dimension $3$, while the variety has dimension $2$, so the origin is singular. It is the only singular point.
 
 **Scheme-theoretic form.** As a scheme, the intersection of the two cones is defined by
 
@@ -60,7 +60,7 @@ $$
 (Q_t^2+B^2,\ B^2)=(Q_t^2,\ B^2),
 $$
 
-whose radical is $(Q_t,\ B^2)$: the point set is the same, and the sector is a complete intersection of codimension two. The ideal is generated by $Q_t^2$ and the irreducible quadratic $B^2$, so the scheme is non-reduced only in the scalar direction, with multiplicity two along $Q_t=0$; the isotropic cone $B^2=0$ is reduced.
+whose radical is $(Q_t,\ B^2)$: the point set is the same, and the stratum is a complete intersection of codimension two. The ideal is generated by $Q_t^2$ and the irreducible quadratic $B^2$, so the scheme is non-reduced only in the scalar direction, with multiplicity two along $Q_t=0$; the isotropic cone $B^2=0$ is reduced.
 
 ## Parametrisation
 
@@ -70,7 +70,7 @@ $$
 B^2=(|\vec\rho|^2-|\vec\rho'|^2)+2i\,\vec\rho\cdot\vec\rho',
 $$
 
-so $B^2=0$ is equivalent to the two real conditions $|\vec\rho|=|\vec\rho'|$ and $\vec\rho\perp\vec\rho'$. Every point of the sector is therefore
+so $B^2=0$ is equivalent to the two real conditions $|\vec\rho|=|\vec\rho'|$ and $\vec\rho\perp\vec\rho'$. Every point of the stratum is therefore
 
 $$
 \boxed{\ \tilde Q=r(\vec u+i\vec u_\perp),\qquad r\geq0,\quad \vec u,\ \vec u_\perp\ \text{real unit vectors with}\ \vec u\perp\vec u_\perp\ }
@@ -94,9 +94,9 @@ $$
 \boxed{\ \Sigma_{00}=\{0\}\cup\bigl\{\digamma_{\mathrm{scl}}\,g(\vec e_x+i\vec e_y):\ \digamma_{\mathrm{scl}}\in\mathbb{C}^{\times},\ g\in SO(3)\bigr\}\ }
 $$
 
-Modulo the rotation, the sector is the single ray $\mathbb{R}_{>0}(\vec e_x+i\vec e_y)$; with the scalars restored, it is the cone $\mathbb{C}(\vec e_x+i\vec e_y)$ on one projective point of the conic. The parameter count closes: two real parameters for the complex coefficient and three for the rotation, less the one-dimensional stabiliser of the ray, the rotations in the $(\vec e_x,\vec e_y)$ plane, which act on the ray by the phase of the coefficient; the total is four.
+Modulo the rotation, the stratum is the single ray $\mathbb{R}_{>0}(\vec e_x+i\vec e_y)$; with the scalars restored, it is the cone $\mathbb{C}(\vec e_x+i\vec e_y)$ on one projective point of the conic. The parameter count closes: two real parameters for the complex coefficient and three for the rotation, less the one-dimensional stabiliser of the ray, the rotations in the $(\vec e_x,\vec e_y)$ plane, which act on the ray by the phase of the coefficient; the total is four.
 
-**The real forms.** On a real-type subspace of *The Spectrum of a Biquaternion*, §*The Two Cases on the Remarkable Subspaces* — the quaternion subspace $\mathbb{B}_{H}=\mathbb{H}$, the anti-quaternion subspace $\mathbb{B}_{iH}$, the Hermitian $\mathbb{B}_{\Psi}$ and the anti-Hermitian $\mathbb{B}_{\Phi}$ — the restriction of $B^2$ is a sum of three squares with a sign, so $B^2=0$ leaves only a real or an imaginary scalar line; a non-zero scalar there has $N=Q_t^2\neq0$, so the only point of $\Sigma_{00}$ is the origin. A non-zero nilpotent needs both a real and an imaginary vector component, of equal norm and perpendicular, and is therefore a genuinely complex object: on every real form the sector degenerates to its apex.
+**The real forms.** On a real-type subspace of *The Spectrum of a Biquaternion*, §*The Two Cases on the Remarkable Subspaces* — the quaternion subspace $\mathbb{B}_{H}=\mathbb{H}$, the anti-quaternion subspace $\mathbb{B}_{iH}$, the Hermitian $\mathbb{B}_{\Psi}$ and the anti-Hermitian $\mathbb{B}_{\Phi}$ — the restriction of $B^2$ is a sum of three squares with a sign, so $B^2=0$ leaves only a real or an imaginary scalar line; a non-zero scalar there has $N=Q_t^2\neq0$, so the only point of $\Sigma_{00}$ is the origin. A non-zero nilpotent needs both a real and an imaginary vector component, of equal norm and perpendicular, and is therefore a genuinely complex object: on every real form the stratum degenerates to its apex.
 
 ## The Elements
 
@@ -174,14 +174,14 @@ The origin $\tilde Q=0$ lies in $\Sigma_{00}$ and is its only element that is no
 
 - It is scalar, central and semisimple, with minimal polynomial $X$.
 - It is the apex of the null cone, and it lies on the vertex $\mathbb{C}e_t$ of the spectral cone.
-- It is the only element of the sector on which both multiplications are the zero map, $L_0=R_0=0$, of rank $0$ and kernel $\mathbb{B}$.
-- It lies in the closure of every other sector: every sector is invariant under the scaling $\tilde Q\mapsto\lambda\tilde Q$ for $\lambda\neq0$, so every punctured neighbourhood of $0$ meets all four.
-- It is the only diagonalisable element of the sector, which is why "spectrally degenerate" does not coincide with "non-diagonalisable".
-- Its spectral decomposition is the one-term writing $0=0\cdot e_t$, with every idempotent commuting with it and the Peirce matrix zero in every Peirce basis; it is the only element of the sector for which a spectral decomposition exists.
+- It is the only element of the stratum on which both multiplications are the zero map, $L_0=R_0=0$, of rank $0$ and kernel $\mathbb{B}$.
+- It lies in the closure of every other stratum: every stratum is invariant under the scaling $\tilde Q\mapsto\lambda\tilde Q$ for $\lambda\neq0$, so every punctured neighbourhood of $0$ meets all four.
+- It is the only diagonalisable element of the stratum, which is why "spectrally degenerate" does not coincide with "non-diagonalisable".
+- Its spectral decomposition is the one-term writing $0=0\cdot e_t$, with every idempotent commuting with it and the Peirce matrix zero in every Peirce basis; it is the only element of the stratum for which a spectral decomposition exists.
 
 ## Multiplication
 
-**The sector is not closed under the product.** The quaternionic norm is multiplicative, so $\langle\tilde Q_2\tilde Q\rangle_{\natural}=\langle\tilde Q_2\rangle_{\natural}\langle\tilde Q\rangle_{\natural}=0$ for $\tilde Q,\tilde Q_2\in\Sigma_{00}$: products stay on the null cone. They do not stay on the sector. The witness is
+**The stratum is not closed under the product.** The quaternionic norm is multiplicative, so $\langle\tilde Q_2\tilde Q\rangle_{\natural}=\langle\tilde Q_2\rangle_{\natural}\langle\tilde Q\rangle_{\natural}=0$ for $\tilde Q,\tilde Q_2\in\Sigma_{00}$: products stay on the null cone. They do not stay on the stratum. The witness is
 
 $$
 (\vec e_x+i\vec e_y)(\vec e_x-i\vec e_y)=-2e_t-2i\vec e_z,
@@ -209,13 +209,13 @@ $$
 
 so it lies in $\Sigma_{01}$.
 
-Both alternatives occur: the square of any element of the sector is $0$, and the witness above lands in $\Sigma_{01}$. Consequently the sector is a set of nilpotents, not a subalgebra: it is not closed under multiplication, and it is not a subsemigroup of the multiplicative semigroup $\mathcal{N}$.
+Both alternatives occur: the square of any element of the stratum is $0$, and the witness above lands in $\Sigma_{01}$. Consequently the stratum is a set of nilpotents, not a subalgebra: it is not closed under multiplication, and it is not a subsemigroup of the multiplicative semigroup $\mathcal{N}$.
 
 ## Relation to the Two Cones
 
-**The sector is the intersection.** As point sets, $\Sigma_{00}=\mathcal{N}\cap\mathcal S$; as schemes, the ideal is $(Q_t^2,B^2)$, as computed in §*Geometry*. It is the only sector contained in both cones.
+**The stratum is the intersection.** As point sets, $\Sigma_{00}=\mathcal{N}\cap\mathcal S$; as schemes, the ideal is $(Q_t^2,B^2)$, as computed in §*Geometry*. It is the only stratum contained in both cones.
 
-**The two cones are tangent along the whole sector.** Their algebraic gradients are
+**The two cones are tangent along the whole stratum.** Their algebraic gradients are
 
 $$
 \nabla N=2(Q_t,\vec Q),\qquad \nabla B^2=2(0,\vec Q),
@@ -223,11 +223,11 @@ $$
 
 and they agree wherever $Q_t=0$, that is, on all of $\Sigma_{00}$. At the origin both vanish. The intersection is therefore nowhere transverse: it is a tangency of the two cones, not a transverse crossing, which is why its dimension is the expected $4-2=2$ while its scheme is non-reduced.
 
-**The unique coincidence of the two degenerations.** $\Sigma_{00}$ is the only sector on which both questions of the arrangement — can $\tilde Q$ be inverted? can its two eigenvalues be told apart? — receive the negative answer. It is what the two cones have in common beyond their shared apex.
+**The unique coincidence of the two degenerations.** $\Sigma_{00}$ is the only stratum on which both questions of the arrangement — can $\tilde Q$ be inverted? can its two eigenvalues be told apart? — receive the negative answer. It is what the two cones have in common beyond their shared apex.
 
 ## Comparison with the Other three strata
 
-| sector | conditions | elements | spectrum | Peirce decomposition | product |
+| stratum | conditions | elements | spectrum | Peirce decomposition | product |
 |---|---|---|---|---|---|
 | **doubly regular** $\Sigma_{11}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2\neq0$ | $\lambda_+e_++\lambda_-e_-$, $\lambda_\pm$ distinct and non-zero | $\{\lambda_+,\lambda_-\}$, distinct and non-zero | exists, unique | stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$ |
 | **norm-degenerate, spectrally regular** $\Sigma_{01}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2\neq0$ | $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\digamma_{\mathrm{scl}}\neq0$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent; the scaled idempotents | $\{\digamma_{\mathrm{scl}},0\}$, $\digamma_{\mathrm{scl}}\neq0$ | exists, unique; one term vanishes | stays on $\mathcal N$; lands in $\Sigma_{01}$, $0$ or $\Sigma_{00}\setminus\{0\}$ |
@@ -236,7 +236,7 @@ and they agree wherever $Q_t=0$, that is, on all of $\Sigma_{00}$. At the origin
 
 On the two spectrally degenerate rows the spectral pair fails, but a canonical Jordan pair, the one selected by the definite Hermitian form, exists off the origin, and the corresponding Jordan basis is constructed in *The Jordan Basis of a Spectrally Degenerate Biquaternion*.
 
-**No sector is closed under multiplication.** Only the norm dichotomy is: $\mathcal{N}$ is a semigroup and $\mathbb{B}^{\times}$ is a group. The four witnesses are
+**No stratum is closed under multiplication.** Only the norm dichotomy is: $\mathcal{N}$ is a semigroup and $\mathbb{B}^{\times}$ is a group. The four witnesses are
 
 $$
 (e_t+\vec e_x)(e_t-\vec e_x)=2e_t\in\Sigma_{10},
@@ -254,15 +254,15 @@ $$
 (\vec e_x+i\vec e_y)(\vec e_x-i\vec e_y)=-2e_t-2i\vec e_z\in\Sigma_{01}.
 $$
 
-The first product has norm $4$ and $B^2=0$; the second vanishes because $(e_t+i\vec e_x)(e_t+i\vec e_x)^{\natural}=\langle e_t+i\vec e_x\rangle_{\natural}e_t=0$; the third has norm $4$ and $B^2=4$; the fourth has norm $0$ and $B^2=-4$. So each sector leaks into another, and the finer spectral split is not multiplicative.
+The first product has norm $4$ and $B^2=0$; the second vanishes because $(e_t+i\vec e_x)(e_t+i\vec e_x)^{\natural}=\langle e_t+i\vec e_x\rangle_{\natural}e_t=0$; the third has norm $4$ and $B^2=4$; the fourth has norm $0$ and $B^2=-4$. So each stratum leaks into another, and the finer spectral split is not multiplicative.
 
-The two mixed sectors, $\Sigma_{01}$ and $\Sigma_{10}$, are the witnesses that the two problems are independent: each is degenerate in one respect and non-degenerate in the other. The stratum $\Sigma_{00}$ is the opposite case, where the two answers coincide, both negative, and it is the unique such sector.
+The two mixed strata, $\Sigma_{01}$ and $\Sigma_{10}$, are the witnesses that the two problems are independent: each is degenerate in one respect and non-degenerate in the other. The stratum $\Sigma_{00}$ is the opposite case, where the two answers coincide, both negative, and it is the unique such stratum.
 
 ## Consequences
 
 **Eigenbasis.** None, except at the origin. Every non-zero element of $\Sigma_{00}$ has characteristic and minimal polynomial $X^2$: it is a single Jordan block with eigenvalue $0$; the eigenspace is the annihilator plane $A(\tilde Q)$.
 
-**The flow.** There is no root on the sector and no frequency. On the non-zero part $Q_t=0$ and $\vec Q^2=0$, so the exponential is
+**The flow.** There is no root on the stratum and no frequency. On the non-zero part $Q_t=0$ and $\vec Q^2=0$, so the exponential is
 
 $$
 e^{\theta\tilde Q}=e_t+\theta\vec Q,
@@ -274,13 +274,13 @@ $$
 \langle e^{\theta\tilde Q}\rangle_*=1+\lvert\theta\rvert^2\lVert\vec Q\rVert^2,
 $$
 
-polynomial in $\theta$; the flow is never oscillatory, and no Fourier basis is attached to the element. The exponential is invertible on the sector, although the element is a zero divisor or the origin.
+polynomial in $\theta$; the flow is never oscillatory, and no Fourier basis is attached to the element. The exponential is invertible on the stratum, although the element is a zero divisor or the origin.
 
-**Polar decomposition.** The modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}=0$, so the modulus–unit polar decomposition of *The Complete Polar Decomposition of an N-Regular Biquaternion* has no value on the sector: there is no unit factor of norm one.
+**Polar decomposition.** The modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}=0$, so the modulus–unit polar decomposition of *The Complete Polar Decomposition of an N-Regular Biquaternion* has no value on the stratum: there is no unit factor of norm one.
 
 **One-sided operators.** Rank $2$, square-zero; the kernels are the two annihilator planes; neither multiplication is invertible on either side.
 
-**The "everything fails" sector.** It is the sector in which invertibility, the Peirce decomposition relative to $\tilde Q$ (off the origin), the eigenbasis, the polar decomposition and the injectivity of both multiplications all fail. It is what makes the two problems look alike before the mixed sectors separate them.
+**The "everything fails" stratum.** It is the stratum in which invertibility, the Peirce decomposition relative to $\tilde Q$ (off the origin), the eigenbasis, the polar decomposition and the injectivity of both multiplications all fail. It is what makes the two problems look alike before the mixed strata separate them.
 
 ## The Generators, the Eigenvalues, and the Element
 
@@ -342,7 +342,7 @@ $$
 
 It is trace-free and singular, of rank one, and conjugate to $\begin{pmatrix}0&1\\0&0\end{pmatrix}=J_2(0)$; in $\mathsf M_2(\mathbb{C})$ the non-zero nilpotents are exactly the non-zero trace-free singular matrices, since trace zero and determinant zero give the characteristic polynomial $X^2$ and conversely. The product of §*Multiplication* is the matrix product, $\mathsf M_2(\vec e_x+i\vec e_y)\,\mathsf M_2(\vec e_x-i\vec e_y)=\begin{pmatrix}-4&0\\0&0\end{pmatrix}=\mathsf M_2(-2e_t-2i\vec e_z)$.
 
-## The Hermitian Sector
+## The Hermitian Subspace
 
 In $\mathbb{B}_{\Psi}$ the element has the form
 
@@ -364,7 +364,7 @@ $$
 
 the vanishing and non-vanishing of both invariants is unchanged. Multiplication by $i$ therefore preserves $\Sigma_{00}$ as a set and swaps its Hermitian and anti-Hermitian halves; it does not permute the four strata. The inverse move is multiplication by $-i$, since $i^2=-1$.
 
-## The Anti-Hermitian Sector
+## The Anti-Hermitian Subspace
 
 In $\mathbb{B}_{\Phi}$ the element has the form
 
@@ -380,7 +380,7 @@ $$
 
 The parametrisation is again the single point $r_t=0$, $\vec r=0$: the origin is the only anti-Hermitian nilpotent. Every non-zero nilpotent therefore has both a Hermitian and an anti-Hermitian part; it is mixed. Multiplication by $-i$ also fixes the origin.
 
-The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the sector is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.
+The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the stratum is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.
 
 ## Summary
 
@@ -397,10 +397,10 @@ The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q
 | Peirce form | purely off-diagonal; no Peirce decomposition relative to $\tilde Q$ off the origin |
 | spectrum | $\{0\}$, minimal polynomial $X^2$ |
 | multiplication | $\Sigma_{00}\cdot\Sigma_{00}\subseteq\{0\}\cup\Sigma_{01}$ |
-| relation to the cones | $\Sigma_{00}=\mathcal{N}\cap\mathcal S$, with the two cones tangent along the whole sector |
-| place in the arrangement | the only sector on which both answers are negative |
+| relation to the cones | $\Sigma_{00}=\mathcal{N}\cap\mathcal S$, with the two cones tangent along the whole stratum |
+| place in the arrangement | the only stratum on which both answers are negative |
 
-The sector is the doubly degenerate stratum: the set of square-zero elements, the intersection of the two cones, the locus on which invertibility and spectral separation are both answered in the negative, and the one place where the origin, a semisimple point, sits among the defective ones.
+The stratum is the doubly degenerate stratum: the set of square-zero elements, the intersection of the two cones, the locus on which invertibility and spectral separation are both answered in the negative, and the one place where the origin, a semisimple point, sits among the defective ones.
 
 **In one line.** A nilpotent is $\tilde Q=Q_te_t+\vec Q$ with $Q_t=0$ and $\vec Q^2=0$: purely vector, isotropic for $Q_x^2+Q_y^2+Q_z^2$, of index two, norm- and spectrally degenerate. It is a zero divisor with $\tilde Q^2=0$, rank-two one-sided multiplications, a plane centraliser holding no non-trivial idempotent, and no eigenbasis. The nilpotents are the pure stratum of the null cone, $\mathcal{N}\cap\mathcal S$ off the origin: a complex cone of complex dimension two, parametrised by $r(\vec u+i\vec u_\perp)$, smooth off the apex and singular there; products of two nilpotents are either $0$ or scaled idempotents of $\Sigma_{01}$, and on a real form only the origin survives.
 
@@ -408,7 +408,7 @@ The sector is the doubly degenerate stratum: the set of square-zero elements, th
 
 | symbol | meaning |
 |---|---|
-| $\Sigma_{ij}$ | the sector with $i=1$ iff $\langle\tilde Q\rangle_{\natural}\neq0$, $j=1$ iff $B^2\neq0$ |
+| $\Sigma_{ij}$ | the stratum with $i=1$ iff $\langle\tilde Q\rangle_{\natural}\neq0$, $j=1$ iff $B^2\neq0$ |
 | $\Sigma_{00}$ | the doubly degenerate stratum, this article |
 | $\mathcal{N}=\{N=0\}$ | the null cone of the quaternionic norm |
 | $\mathcal S=\{B^2=0\}$ | the spectral-degenerate cone |
@@ -420,13 +420,13 @@ The sector is the doubly degenerate stratum: the set of square-zero elements, th
 | $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication |
 | $A(\tilde Q)=\ker L_{\tilde Q}$ | the left annihilator, a right ideal |
 | $B(\tilde Q)=\ker R_{\tilde Q}$ | the right annihilator, a left ideal |
-| $\digamma_{\mathrm{scl}}$; $\digamma_{\mathrm{ptc}}$ | the coefficient of a shape in the element, and the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$; on this sector every non-zero scalar is a potency |
+| $\digamma_{\mathrm{scl}}$; $\digamma_{\mathrm{ptc}}$ | the coefficient of a shape in the element, and the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$; on this stratum every non-zero scalar is a potency |
 | $\nabla N$, $\nabla B^2$ | the algebraic gradients $2(Q_t,\vec Q)$ and $2(0,\vec Q)$ |
 
 ## Further Reading
 
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the quaternionic norm, the null cone and its pure and non-pure strata.
-- [The Jordan Basis of a Spectrally Degenerate Biquaternion](the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html), for the sector as a whole: the equation, the three strata, the geometry and the Jordan basis.
+- [The Jordan Basis of a Spectrally Degenerate Biquaternion](the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html), for the stratum as a whole: the equation, the three strata, the geometry and the Jordan basis.
 - [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html), for the mixed Peirce units $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}2}+i\vec u_{\mathrm{r}3})$ at a declared axis.
 - [Matrix Representations Conventions](matrix-representations-conventions.html), for the defining representation $\mathsf M_2$ and the Pauli convention used in the matrix image of the standard nilpotent.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the two cases and the degenerate cone.

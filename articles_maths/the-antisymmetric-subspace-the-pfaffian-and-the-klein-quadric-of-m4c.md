@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The antisymmetric matrices of order four form a six-dimensional subspace $\Lambda^{2}\mathbb{C}^{4}$ of $M_4(\mathbb{C})$, closed under the commutator and isomorphic to the Lie algebra $\mathfrak{so}(4,\mathbb{C})$. On this sector the determinant has a square root: the **Pfaffian**
+The antisymmetric matrices of order four form a six-dimensional subspace $\Lambda^{2}\mathbb{C}^{4}$ of $M_4(\mathbb{C})$, closed under the commutator and isomorphic to the Lie algebra $\mathfrak{so}(4,\mathbb{C})$. On this stratum the determinant has a square root: the **Pfaffian**
 
 $$
 \mathrm{Pf}(A)=a_{12}a_{34}-a_{13}a_{24}+a_{14}a_{23},
@@ -20,7 +20,7 @@ This article states the identification, the Pfaffian and its invariance, the ran
 
 **Proof.** An antisymmetric matrix is determined by its entries above the diagonal, of which there are $\binom{4}{2}=6$; the matrices $e_{i}\wedge e_{j}=E_{ij}-E_{ji}$ are linearly independent and span the space.
 
-**The axis-free form.** In the coefficient basis $e_t,\vec e_x,\vec e_y,\vec e_z$ of the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ the antisymmetric subspace is spanned by the six axis-free operators $T_{tx},T_{ty},T_{tz},T_{xt},T_{yt},T_{zt}$, and the symmetric sector by the other ten, $T_{tt},T_{xx},T_{yy},T_{zz},T_{xy},T_{xz},T_{yx},T_{yz},T_{zx},T_{zy}$, each of which is a symmetric signed permutation matrix. The six are exactly the mixed time-space pairs, so the split of $M_4(\mathbb{C})$ into symmetric and antisymmetric matrices is a coordinate split in that basis, with no diagonalisation. The sixteen matrices are *$M_4(\mathbb{C})$ Axis-Free Representation: Operators*; the trace pairing that separates the two halves is *The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$*.
+**The axis-free form.** In the coefficient basis $e_t,\vec e_x,\vec e_y,\vec e_z$ of the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ the antisymmetric subspace is spanned by the six axis-free operators $T_{tx},T_{ty},T_{tz},T_{xt},T_{yt},T_{zt}$, and the symmetric stratum by the other ten, $T_{tt},T_{xx},T_{yy},T_{zz},T_{xy},T_{xz},T_{yx},T_{yz},T_{zx},T_{zy}$, each of which is a symmetric signed permutation matrix. The six are exactly the mixed time-space pairs, so the split of $M_4(\mathbb{C})$ into symmetric and antisymmetric matrices is a coordinate split in that basis, with no diagonalisation. The sixteen matrices are *$M_4(\mathbb{C})$ Axis-Free Representation: Operators*; the trace pairing that separates the two halves is *The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$*.
 
 **The Lie algebra.** The commutator of two antisymmetric matrices is antisymmetric:
 
@@ -151,7 +151,7 @@ Each family is parametrised by a $\mathbb{P}^{3}$, the dual $\mathbb{P}^{3}$ for
 
 **Proof.** The lines through a fixed point $P$ form a $\mathbb{P}^{2}$ in $\mathbb{P}^{3}$, and their Plücker points satisfy the two linear equations $P\wedge\omega=0$, which define a plane in $\mathbb{P}^{5}$; that plane lies in $Q$ because every form in it is decomposable. The same argument applies to the lines in a fixed plane, with the dual equations. The two planes through a point of $Q$ are obtained by taking $P$ on the line and $H$ containing the line. The incidence statement is the Klein correspondence: two lines meet exactly when the corresponding two-forms have a common vector, which is the condition that their Plücker points are joined by a line lying in $Q$.
 
-## The Place of the Sector in $M_4(\mathbb{C})$
+## The Place of the Stratum in $M_4(\mathbb{C})$
 
 **The trace form.** On the antisymmetric subspace the trace form is nondegenerate, and in the basis $e_{i}\wedge e_{j}$ it is diagonal:
 
@@ -159,17 +159,17 @@ $$
 \operatorname{tr}\bigl((e_{i}\wedge e_{j})(e_{k}\wedge e_{l})\bigr)=-2\,\delta_{ik}\delta_{jl},
 $$
 
-so $\operatorname{tr}(A^{2})=-2\sum_{i<j}a_{ij}^{2}$ for $A=\sum a_{ij}e_{i}\wedge e_{j}$. The Killing form of $\mathfrak{so}(4,\mathbb{C})$ is a multiple of this form. On the real sector the trace form is negative definite, which is the compactness of $\mathfrak{so}(4,\mathbb{R})$.
+so $\operatorname{tr}(A^{2})=-2\sum_{i<j}a_{ij}^{2}$ for $A=\sum a_{ij}e_{i}\wedge e_{j}$. The Killing form of $\mathfrak{so}(4,\mathbb{C})$ is a multiple of this form. On the real stratum the trace form is negative definite, which is the compactness of $\mathfrak{so}(4,\mathbb{R})$.
 
-**The determinant.** The determinant of an antisymmetric matrix is the square of its Pfaffian, so on the sector the determinant is a perfect square. The singular set of the sector is the Pfaffian quadric, of dimension $4$ in $\mathbb{P}^{5}$, and not a hypersurface of the same type as the singular set $\{\det=0\}$ of the full algebra.
+**The determinant.** The determinant of an antisymmetric matrix is the square of its Pfaffian, so on the stratum the determinant is a perfect square. The singular set of the stratum is the Pfaffian quadric, of dimension $4$ in $\mathbb{P}^{5}$, and not a hypersurface of the same type as the singular set $\{\det=0\}$ of the full algebra.
 
 **The chiral reading.** The two three-dimensional halves $\Lambda^{2}_{\pm}$ are the two chiral pieces of the rotation algebra, and each is an $\mathfrak{sl}_2$. The frame of the algebra carries another pair of $\mathfrak{su}_2$'s, the Peirce chain and the chiral pair of *The Peirce $\mathfrak{su}_2$ and the Grading $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$*; the two pairs are different subalgebras. The star splitting is attached to the metric and the antisymmetric subspace, the Peirce splitting to the idempotents and the frame.
 
-**The rank and the idempotents.** An antisymmetric matrix is never an idempotent except zero, and its rank is even; the rank stratification of the sector is $0$, $2$ and $4$, against the five spectral strata of the full algebra. The two stratifications meet at the zero matrix only.
+**The rank and the idempotents.** An antisymmetric matrix is never an idempotent except zero, and its rank is even; the rank stratification of the stratum is $0$, $2$ and $4$, against the five spectral strata of the full algebra. The two stratifications meet at the zero matrix only.
 
 ## Summary
 
-The antisymmetric subspace $\Lambda^{2}\mathbb{C}^{4}$ is six-dimensional, is the Lie algebra $\mathfrak{so}(4,\mathbb{C})$, and carries the Pfaffian, a quadratic form whose square is the determinant. The Pfaffian vanishes exactly on the forms of rank at most two and is nonzero exactly on the invertible ones; its invariance under congruence is the invariance of the determinant up to the square of $\det U$. The Hodge star splits the sector into the self-dual and anti-self-dual three-spaces, and the Lie algebra into $\mathfrak{sl}_2\oplus\mathfrak{sl}_2$; the Pfaffian restricts to a smooth conic on each chiral plane. In $\mathbb{P}^{5}$ the Pfaffian quadric is the Klein quadric, isomorphic to the Grassmannian of lines in $\mathbb{P}^{3}$, with two rulings by planes. The sector is the even-rank part of the algebra, and its determinant is a square.
+The antisymmetric subspace $\Lambda^{2}\mathbb{C}^{4}$ is six-dimensional, is the Lie algebra $\mathfrak{so}(4,\mathbb{C})$, and carries the Pfaffian, a quadratic form whose square is the determinant. The Pfaffian vanishes exactly on the forms of rank at most two and is nonzero exactly on the invertible ones; its invariance under congruence is the invariance of the determinant up to the square of $\det U$. The Hodge star splits the stratum into the self-dual and anti-self-dual three-spaces, and the Lie algebra into $\mathfrak{sl}_2\oplus\mathfrak{sl}_2$; the Pfaffian restricts to a smooth conic on each chiral plane. In $\mathbb{P}^{5}$ the Pfaffian quadric is the Klein quadric, isomorphic to the Grassmannian of lines in $\mathbb{P}^{3}$, with two rulings by planes. The stratum is the even-rank part of the algebra, and its determinant is a square.
 
 | Quantity | Value |
 |---|---|

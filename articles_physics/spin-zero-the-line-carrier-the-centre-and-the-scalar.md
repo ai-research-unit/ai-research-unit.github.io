@@ -72,6 +72,6 @@ The spin-zero carrier is the line $\mathbb{R}e_t$, of real dimension $1$, acted 
 
 - [The Carrier Roster: Three Spins and No Fourth](the-carrier-roster-three-spins-and-no-fourth.html). The roster and the carrier/closure distinction.
 - [Particle Spins in the Biquaternion Algebra: Three Carriers, Their Meaning and Their Order](particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html). The order of the three carriers and the centre as the invariant of the other two.
-- [The Spin-Zero Centre Subspace](the-spin-zero-centre-subspace.html). The carrier's definition in *Biquaternion Universe Relativity*.
+- [The Spin-Zero Centre Subspace](the-spin-zero-centre-subspace.html). The carrier's definition in *Biquaternion Universe Algebra*.
 - [The Scalar's Two Indices: One Trace and the Count Sixteen](the-scalars-two-indices-and-the-count-sixteen.html). The Primordial fill of the scalar carrier.
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html) and [The Primordial Vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html). The potential and vacuum fill.

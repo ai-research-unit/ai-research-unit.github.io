@@ -89,6 +89,6 @@ The spin-one carrier is the real vector part $\mathfrak{k}$, of dimension $3$, a
 
 - [The Carrier Roster: Three Spins and No Fourth](the-carrier-roster-three-spins-and-no-fourth.html). The roster and the no-fourth argument.
 - [Particle Spins in the Biquaternion Algebra: Three Carriers, Their Meaning and Their Order](particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html). The order of the three carriers and the particle reading.
-- [The Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html). The carrier's definition in *Biquaternion Universe Relativity*.
+- [The Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html). The carrier's definition in *Biquaternion Universe Algebra*.
 - [The Counts of the Fifteen](the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.html) and [Construction of the AXF Matrices of the Fifteen Generators](construction-of-the-axf-matrices-of-the-fifteen-generators.html). The Primordial fill of the vector carrier.
 - [The Covariant Derivative Pieces Above $M_{\mathrm{VR}}$](the-covariant-derivative-pieces-above-m-c-fifteen-a-xi-xi-and-one-hundred-and-twenty-aa-xi-xi.html) and [The Gauge Self-Couplings Above $M_{\mathrm{VR}}$](the-gauge-self-couplings-above-m-c-aaa-aaaa-and-the-eighty-brackets.html). The vector carrier in the Primordial density.

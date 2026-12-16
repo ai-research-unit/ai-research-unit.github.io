@@ -7,7 +7,7 @@ its closure is the anti-Hermitian space $\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\
 four strata cut by the two predicates $N\neq0$ and $B^{2}\neq0$.
 
 The answer has two parts, and they differ. On the carrier the two predicates are the same function, since the scalar part vanishes there and
-$N-B^{2}=Q_t^{2}$. So the carrier meets exactly two sectors: the punctured triple lies in $\Sigma_{11}$ and the origin lies in $\Sigma_{00}$. On the
+$N-B^{2}=Q_t^{2}$. So the carrier meets exactly two strata: the punctured triple lies in $\Sigma_{11}$ and the origin lies in $\Sigma_{00}$. On the
 closure the two predicates separate again, and all four strata occur: the line $\mathbb{R}(ie_t)$ away from the origin lies in $\Sigma_{10}$, the null
 cone away from the origin lies in $\Sigma_{01}$, the rest of the closure away from the null cone lies in $\Sigma_{11}$, and the origin lies in
 $\Sigma_{00}$.
@@ -17,7 +17,7 @@ geometric. The two predicates on the closure are two real quadratic forms on fou
 $B^{2}=\lvert\vec v\rvert^{2}$, and each cuts the closure in a cone; the four strata are the four combinations of side and side the two cones produce,
 and in the orbit space of the two labels they are the four answers read off a half-plane.
 
-The predicates, the sectors and the strata are defined in *Relations between the N Norm and Spectral Regularity and Degeneracy*, and the definitions
+The predicates, the strata and the strata are defined in *Relations between the N Norm and Spectral Regularity and Degeneracy*, and the definitions
 are repeated below. The spaces themselves are *Introduction to the Spin-One Anti-Hermitian Subspace*. The two predicates taken one at a time are *The
 Spin-One Anti-Hermitian Subspace and N Norm Regularity* and *The Spin-One Anti-Hermitian Subspace and Spectral Regularity*.
 
@@ -51,7 +51,7 @@ zero loci are the **null cone** $\mathcal N=\{N=0\}$ and the **spectral-degenera
 **Definition (the four strata).** For $i,j\in\{0,1\}$ the stratum $\Sigma_{ij}$ is the set of elements with $N\neq0$ if $i=1$ and $N=0$ if $i=0$,
 and with $B^{2}\neq0$ if $j=1$ and $B^{2}=0$ if $j=0$.
 
-| sector | conditions | name |
+| stratum | conditions | name |
 |---|---|---|
 | $\Sigma_{11}$ | $N\neq0$, $B^{2}\neq0$ | doubly regular |
 | $\Sigma_{10}$ | $N\neq0$, $B^{2}=0$ | norm-regular, spectrally degenerate |
@@ -76,7 +76,7 @@ $$
 
 of real dimension $4$. An element of the closure is written $X=i\lambda+\vec v$ with real $\lambda$ and real $\vec v$.
 
-## The Carrier: The Vector Part and the Sectors
+## The Carrier: The Vector Part and the Strata
 
 **Theorem (the two predicates coincide on the carrier).** For real $\vec v$,
 
@@ -89,8 +89,8 @@ $N-B^{2}=Q_t^{2}=0$.
 
 **Corollary (the two forms are positive definite on the carrier).** Both vanish at $\vec v=0$ and at no other point, and both are positive there.
 
-**Lemma (one predicate decides both indices).** On the carrier the first and the second index of the sector are equal. So the carrier meets only
-$\Sigma_{11}$ and $\Sigma_{00}$, and the two remaining sectors are met by no element of it.
+**Lemma (one predicate decides both indices).** On the carrier the first and the second index of the stratum are equal. So the carrier meets only
+$\Sigma_{11}$ and $\Sigma_{00}$, and the two remaining strata are met by no element of it.
 
 *Proof.* The two indices are the truth values of $N\neq0$ and $B^{2}\neq0$, and the two functions coincide.
 
@@ -108,23 +108,23 @@ $$
 imaginary and distinct, and the element is invertible with a separated spectrum.
 
 **Remark (the carrier is the positive one).** The carrier is the only one of the three on which both predicates are positive definite forms. The
-centre carries a complex square, whose real part is indefinite, and the plane carries the zero form. So the carrier is the one place where the sector
+centre carries a complex square, whose real part is indefinite, and the plane carries the zero form. So the carrier is the one place where the stratum
 test is the test of a length.
 
 ### The stratum $\Sigma_{10}$
 
 **Theorem.** $\mathfrak{k}\cap\Sigma_{10}=\varnothing$.
 
-*Proof.* The sector requires $B^{2}=0$ and $\vec v=0$ is the only such point, where the first predicate fails as well.
+*Proof.* The stratum requires $B^{2}=0$ and $\vec v=0$ is the only such point, where the first predicate fails as well.
 
 ### The stratum $\Sigma_{01}$
 
 **Theorem.** $\mathfrak{k}\cap\Sigma_{01}=\varnothing$.
 
-*Proof.* The sector requires $N=0$, and the norm vanishes only at the origin, where $B^{2}=0$ too.
+*Proof.* The stratum requires $N=0$, and the norm vanishes only at the origin, where $B^{2}=0$ too.
 
 **Remark (the two empty intersections are empty for one reason).** Since the two predicates agree on the carrier, a point cannot satisfy one of them
-and fail the other; a sector defined by disagreement is empty by construction. This is the structural reason why the two extreme carriers each lose one predicate and the carrier
+and fail the other; a stratum defined by disagreement is empty by construction. This is the structural reason why the two extreme carriers each lose one predicate and the carrier
 of spin one loses neither.
 
 ### The stratum $\Sigma_{00}$
@@ -135,14 +135,14 @@ of spin one loses neither.
 
 **The intersections in one table.**
 
-| sector | condition on $\vec v$ | intersection | dimension over $\mathbb{R}$ |
+| stratum | condition on $\vec v$ | intersection | dimension over $\mathbb{R}$ |
 |---|---|---|---|
 | $\Sigma_{11}$ | $\vec v\neq0$ | $\mathfrak{k}\setminus\{0\}$ | $3$ |
 | $\Sigma_{10}$ | impossible | $\varnothing$ | — |
 | $\Sigma_{01}$ | impossible | $\varnothing$ | — |
 | $\Sigma_{00}$ | $\vec v=0$ | $\{0\}$ | $0$ |
 
-## The Closure: The Anti-Hermitian Space and the Sectors
+## The Closure: The Anti-Hermitian Space and the Strata
 
 **Theorem (the two predicates on the closure).** For real $\lambda$ and real $\vec v$,
 
@@ -181,10 +181,10 @@ $$
 
 *Proof.* The two conditions $N\neq0$ and $B^{2}\neq0$ are $\lvert\vec v\rvert^{2}\neq\lambda^{2}$ and $\vec v\neq0$.
 
-**Corollary (the sector is open in the closure).** It is the complement of the union of a cone and a line, hence open and of real dimension $4$.
+**Corollary (the stratum is open in the closure).** It is the complement of the union of a cone and a line, hence open and of real dimension $4$.
 
-**Witness.** The element $2ie_t+\vec e_x$ has $N=1-4=-3$ and $B^{2}=1$, so it lies in the sector, with $\lvert\vec v\rvert<\lvert\lambda\rvert$. The
-element $\vec e_x$ has the same $B^{2}$ and $N=1$, and it lies in the sector too, with $\lambda=0$.
+**Witness.** The element $2ie_t+\vec e_x$ has $N=1-4=-3$ and $B^{2}=1$, so it lies in the stratum, with $\lvert\vec v\rvert<\lvert\lambda\rvert$. The
+element $\vec e_x$ has the same $B^{2}$ and $N=1$, and it lies in the stratum too, with $\lambda=0$.
 
 ### The stratum $\Sigma_{10}$
 
@@ -194,9 +194,9 @@ $$
 \mathbb{B}_\Phi\cap\Sigma_{10}=\{i\lambda:\lambda\neq0\}=\mathbb{R}(ie_t)\setminus\{0\}.
 $$
 
-*Proof.* The sector requires $B^{2}=0$, which on the closure is $\vec v=0$, and $N\neq0$, which there is $-\lambda^{2}\neq0$.
+*Proof.* The stratum requires $B^{2}=0$, which on the closure is $\vec v=0$, and $N\neq0$, which there is $-\lambda^{2}\neq0$.
 
-**Corollary (the sector is met in the scalar stratum).** The elements of the intersection are the central elements $i\lambda e_t$, so
+**Corollary (the stratum is met in the scalar stratum).** The elements of the intersection are the central elements $i\lambda e_t$, so
 
 $$
 \mathbb{B}_\Phi\cap\Sigma_{10}=\Sigma_{10}^{\mathrm{s}}\cap\mathbb{B}_\Phi .
@@ -205,8 +205,8 @@ $$
 The closure meets $\Sigma_{10}$ in central elements and in no Jordan element, and in this it agrees with the centre.
 
 **Remark (the line is a copy of the spin-zero carrier).** The line $\mathbb{R}(ie_t)$ is fixed pointwise by every conjugation, so it carries the
-trivial module; its sector is the sector of the centre away from the origin. The two spaces are different subspaces with the same module, and the
-sector is a property of the module.
+trivial module; its stratum is the stratum of the centre away from the origin. The two spaces are different subspaces with the same module, and the
+stratum is a property of the module.
 
 ### The stratum $\Sigma_{01}$
 
@@ -225,13 +225,13 @@ signs of $\lambda$ give the two nappes.
 **Corollary (the elements are zero divisors).** Every element of the intersection is a nonzero element of the null cone, hence not invertible, and the
 null cone of the closure is the union of its null lines.
 
-**Witness.** The element $ie_t+\vec e_x$ has $N=0$ and $B^{2}=1$, so it lies in the sector, and it is not central.
+**Witness.** The element $ie_t+\vec e_x$ has $N=0$ and $B^{2}=1$, so it lies in the stratum, and it is not central.
 
 ### The stratum $\Sigma_{00}$
 
 **Theorem.** $\mathbb{B}_\Phi\cap\Sigma_{00}=\{0\}$.
 
-*Proof.* The sector requires $N=0$ and $B^{2}=0$; the second gives $\vec v=0$ and then the first gives $\lambda=0$.
+*Proof.* The stratum requires $N=0$ and $B^{2}=0$; the second gives $\vec v=0$ and then the first gives $\lambda=0$.
 
 **Remark (the square-zero elements of the closure are only the origin).** The algebra has a cone of nonzero square-zero elements, and the closure
 contains one of them only at the origin. The reason is real and twofold. A real vector of square-zero length is the zero vector, since
@@ -246,14 +246,14 @@ which vanishes only when $\lambda=0$ and $\vec v=0$. The nonzero nilpotents of t
 
 **The intersections in one table.**
 
-| sector | condition on $(\lambda,\vec v)$ | intersection | dimension over $\mathbb{R}$ |
+| stratum | condition on $(\lambda,\vec v)$ | intersection | dimension over $\mathbb{R}$ |
 |---|---|---|---|
 | $\Sigma_{11}$ | $\vec v\neq0$, $\lvert\vec v\rvert\neq\lvert\lambda\rvert$ | off both cones | $4$ |
 | $\Sigma_{10}$ | $\vec v=0$, $\lambda\neq0$ | $\mathbb{R}(ie_t)\setminus\{0\}$ | $1$ |
 | $\Sigma_{01}$ | $\lvert\vec v\rvert=\lvert\lambda\rvert$, $\vec v\neq0$ | null cone minus apex | $3$ |
 | $\Sigma_{00}$ | $\lambda=0$, $\vec v=0$ | $\{0\}$ | $0$ |
 
-## The Sector Reads Two Numbers
+## The Stratum Reads Two Numbers
 
 **The two numbers.** On the closure the two predicates are functions of the pair $(\lambda,\lvert\vec v\rvert)$:
 
@@ -261,15 +261,15 @@ $$
 N=\lvert\vec v\rvert^{2}-\lambda^{2},\qquad B^{2}=\lvert\vec v\rvert^{2}.
 $$
 
-The pair is the pair of orbit invariants of the conjugation action, so the sector is a function of the orbit, as it must be, and here the function is
+The pair is the pair of orbit invariants of the conjugation action, so the stratum is a function of the orbit, as it must be, and here the function is
 visible in coordinates.
 
-**Theorem (the sector is a region of the orbit space).** Let the orbit space be the closed half-plane $\{(\lambda,r):\lambda\in\mathbb{R},r\ge0\}$, the
+**Theorem (the stratum is a region of the orbit space).** Let the orbit space be the closed half-plane $\{(\lambda,r):\lambda\in\mathbb{R},r\ge0\}$, the
 pair of invariants of an element. Two curves of it are the zero loci: the line $r=0$, where $B^{2}$ vanishes, and the V $r=\lvert\lambda\rvert$, where
 $N$ vanishes. The V is not a line but the union of the two rays $r=\lambda$ with $\lambda\ge0$ and $r=-\lambda$ with $\lambda\le0$. The two curves
 cross at the origin, and together they cut the half-plane into eight connected pieces, which collect into the four strata:
 
-| region of the orbit space | sector |
+| region of the orbit space | stratum |
 |---|---|
 | $\lambda=0$, $r=0$ | $\Sigma_{00}$ |
 | $\lambda\neq0$, $r=0$ | $\Sigma_{10}$ |
@@ -280,24 +280,24 @@ cross at the origin, and together they cut the half-plane into eight connected p
 $r=\lvert\lambda\rvert$ is the vanishing of $N$. The two curves cross at the origin.
 
 **The eight pieces and the four strata.** The eight pieces are the origin, the two rays of the line away from it, the two rays of the V away from
-it, and the three open pieces, one above the V and one inside each of its arms. A sector is a pair of truth values and not a connected set, so the
+it, and the three open pieces, one above the V and one inside each of its arms. A stratum is a pair of truth values and not a connected set, so the
 eight pieces collect into four strata: the origin is $\Sigma_{00}$, the two rays of the line are $\Sigma_{10}$, the two rays of the V are
-$\Sigma_{01}$, and the three open pieces are $\Sigma_{11}$. There are eight pieces and four strata, so a sector is not a connected set.
+$\Sigma_{01}$, and the three open pieces are $\Sigma_{11}$. There are eight pieces and four strata, so a stratum is not a connected set.
 
-**Corollary (the closure is the case in which the sector is decided by two numbers).** On the centre the sector depends on one number and on the
+**Corollary (the closure is the case in which the stratum is decided by two numbers).** On the centre the stratum depends on one number and on the
 plane on one number; here it depends on two, and the four strata are its four combinations, drawn in a half-plane and not in four quarters of one.
 This is why the closure meets all four strata and the three carriers meet two each.
 
 **Remark (the two cones are the two curves of the picture).** The null cone is the pair of half-lines $r=\lvert\lambda\rvert$ with $\lambda\ge0$
 and with $\lambda\le0$, one for each nappe, and their union is the V. The degenerate cone is the line $r=0$. The V and the line cross at the
-origin, so the sector stratification of the closure is the stratification of a half-plane by two curves that cross there, and nothing more.
+origin, so the stratum stratification of the closure is the stratification of a half-plane by two curves that cross there, and nothing more.
 
 ## The Carrier Where the Two Conditions Coincide
 
 **The identity.** The general identity of the article is $N-B^{2}=Q_t^{2}$. On the carrier $Q_t=0$, so the identity reads $N=B^{2}$ and the two
 predicates are one predicate.
 
-**The consequence for the sectors.** A sector defined by the disagreement of the two conditions is empty on the carrier, which is the content of the
+**The consequence for the strata.** A stratum defined by the disagreement of the two conditions is empty on the carrier, which is the content of the
 two empty intersections above. The carrier has two cells, the punctured triple and the origin, and the two are separated by a single quadratic
 equation.
 
@@ -311,10 +311,10 @@ vanishes identically, and it is the only one of the three carriers of which that
 ## The Closure Meets All Four
 
 **The count.** The three closures of the three carriers are the centre $\mathbb{C}e_t$, the ideal $S_+$, and the anti-Hermitian space
-$\mathbb{B}_\Phi$; the algebra itself and meets everything. Of the three proper closures, two meet two sectors each and one meets
+$\mathbb{B}_\Phi$; the algebra itself and meets everything. Of the three proper closures, two meet two strata each and one meets
 four, and the one is the anti-Hermitian space.
 
-| space | dimension over $\mathbb{R}$ | sectors met |
+| space | dimension over $\mathbb{R}$ | strata met |
 |---|---|---|
 | centre $\mathbb{C}e_t$ | $2$ | $\Sigma_{10}$, $\Sigma_{00}$ |
 | ideal $S_+$ | $4$ | $\Sigma_{01}$, $\Sigma_{00}$ |
@@ -344,7 +344,7 @@ The vector part $\mathfrak{k}$ carries $N=B^{2}=\lvert\vec v\rvert^{2}$, so its 
 $\Sigma_{11}$, the origin lies in $\Sigma_{00}$, and $\Sigma_{10}$ and $\Sigma_{01}$ are met by nothing. The carrier is the one space of the group on
 which the two conditions coincide, and it is the only one on which both are positive definite.
 
-The anti-Hermitian closure carries $N=\lvert\vec v\rvert^{2}-\lambda^{2}$ and $B^{2}=\lvert\vec v\rvert^{2}$, so its sector is a function of the pair
+The anti-Hermitian closure carries $N=\lvert\vec v\rvert^{2}-\lambda^{2}$ and $B^{2}=\lvert\vec v\rvert^{2}$, so its stratum is a function of the pair
 $(\lambda,\lvert\vec v\rvert)$ that labels the orbits, and the four strata are the four combinations of the two truth values, which the line $r=0$
 and the V $r=\lvert\lambda\rvert$ separate. All four are met: the origin in $\Sigma_{00}$, the line $\mathbb{R}(ie_t)$ minus the origin in $\Sigma_{10}$, the null cone
 minus its apex in $\Sigma_{01}$, and the rest in $\Sigma_{11}$.
@@ -360,7 +360,7 @@ carriers it is the only one that meets all four strata.
 | --- | --- |
 | the carrier | The carrier of spin one is the real three-dimensional space of pure vector elements, and its closure is the anti-Hermitian space. |
 | the coincidence | On the vector part the two conditions are one and the same function, the square of the vector length. |
-| the sectors of the carrier | Away from the origin the doubly regular sector; at the origin the doubly degenerate stratum; the two mixed sectors are met by nothing. |
+| the strata of the carrier | Away from the origin the doubly regular stratum; at the origin the doubly degenerate stratum; the two mixed strata are met by nothing. |
 | what is unique to it | It is the one space of the three on which the two conditions coincide, and the only one on which both are positive definite. |
 | the closure | There the norm is vector length squared minus scalar square, while the spectral quantity is vector length squared alone. |
 | the four strata of the closure | The four combinations of the two answers, read in the half-plane of the two orbit labels. The curve where the norm vanishes is a V and the curve where the spectral quantity vanishes is a line, and the two cross at the origin. |
@@ -378,7 +378,7 @@ carriers it is the only one that meets all four strata.
 | $B^{2}(\tilde Q)=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the square of the vector part, the second predicate |
 | $N-B^{2}=Q_t^{2}$ | the difference of the two conditions |
 | $\mathcal N$, $\mathcal S$ | the null cone and the spectral-degenerate cone |
-| $\Sigma_{ij}$ | the sector with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
+| $\Sigma_{ij}$ | the stratum with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
 | $\Sigma_{10}^{\mathrm{s}}$ | the scalar stratum of $\Sigma_{10}$ |
 | $\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$ | the vector part, the carrier, real dimension $3$ |
 | $\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\mathfrak{k}$ | the anti-Hermitian space, the closure, real dimension $4$ |
@@ -396,10 +396,10 @@ the inertia $(3,1)$ and the null cone.
 predicate alone, the purely imaginary spectrum and the degenerate line.
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html),
 for the two predicates, the four strata and the strata.
-- [The N-Regular, spectrally regular stratum: Apotent Elements](the-n-regular-spectrally-regular-stratum-apotent-elements.html), for the sector that contains the carrier.
-- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), for the sector that contains the null cone of the
+- [The N-Regular, spectrally regular stratum: Apotent Elements](the-n-regular-spectrally-regular-stratum-apotent-elements.html), for the stratum that contains the carrier.
+- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), for the stratum that contains the null cone of the
 closure.
-- [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html), for the sector that contains the line
+- [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html), for the stratum that contains the line
 $\mathbb{R}(ie_t)$.
 - [The Spin-Zero Centre Subspace and the strata of N and Spectral Regularity](the-spin-zero-centre-subspace-and-the-strata-of-n-and-spectral-regularity.html),
 for the same question answered on the centre.

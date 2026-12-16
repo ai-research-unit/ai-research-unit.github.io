@@ -8,13 +8,13 @@ $$
 \langle\tilde Q\rangle_{\natural}=Q_t^2+B^2,\qquad B^2=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-the sector on which neither vanishes. It is the complement of the union of the two cones,
+the stratum on which neither vanishes. It is the complement of the union of the two cones,
 
 $$
 \Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S),
 $$
 
-and it is the **generic** sector: the open dense sector in which both problems of the arrangement receive the positive answer. The other three strata are the mixed strata $\Sigma_{10}=\mathcal S\setminus\mathcal N$ and $\Sigma_{01}=\mathcal N\setminus\mathcal S$, and the doubly degenerate stratum $\Sigma_{00}=\mathcal N\cap\mathcal S$, treated in *The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements*, *The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements* and *The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements*. The vocabulary, the two cones and the naming convention are those of *N-Regularity and N-Degeneracy in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*.
+and it is the **generic** stratum: the open dense stratum in which both problems of the arrangement receive the positive answer. The other three strata are the mixed strata $\Sigma_{10}=\mathcal S\setminus\mathcal N$ and $\Sigma_{01}=\mathcal N\setminus\mathcal S$, and the doubly degenerate stratum $\Sigma_{00}=\mathcal N\cap\mathcal S$, treated in *The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements*, *The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements* and *The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements*. The vocabulary, the two cones and the naming convention are those of *N-Regularity and N-Degeneracy in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*.
 
 Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. The null cone is $\mathcal N=\{N=0\}$; the spectral-degenerate cone is $\mathcal S=\{B^2=0\}$; **regular** means non-zero: $\langle\tilde Q\rangle_{\natural}\neq0$ for the norm, $B^2\neq0$ for the spectrum.
 
@@ -52,7 +52,7 @@ $$
 
 (i) $\iff$ (v): for a non-scalar element a Peirce decomposition relative to $\tilde Q$ exists exactly when $B^2\neq0$, by the existence theorem of *The Spectrum of a Biquaternion*; invertibility is exactly $\langle\tilde Q\rangle_{\natural}\neq0$. So both conditions together are exactly (i).
 
-**Corollary (regular semisimple units).** The sector is the set of regular semisimple elements of the group of invertibles:
+**Corollary (regular semisimple units).** The stratum is the set of regular semisimple elements of the group of invertibles:
 
 $$
 \Sigma_{11}=\{\tilde Q\in\mathbb{B}^\times\ :\ \lambda_+\neq\lambda_-\},
@@ -60,7 +60,7 @@ $$
 
 with $\mathbb{B}^\times=\{N\neq0\}$ the group of invertibles. Its complement in $\mathbb{B}^\times$ is the degenerate half $\Sigma_{10}$, so the group of invertibles splits into a generic part and a unipotent part.
 
-**Corollary (eigenvalue parametrisation).** Every element of the sector is written uniquely as
+**Corollary (eigenvalue parametrisation).** Every element of the stratum is written uniquely as
 
 $$
 \tilde Q=\lambda_+e_++\lambda_-e_-,\qquad
@@ -117,7 +117,7 @@ So every potency forces $B^2=0$ or $\langle\tilde Q\rangle_{\natural}=0$, which 
 
 **The potency table.**
 
-| sector | conditions | shape | potency |
+| stratum | conditions | shape | potency |
 |---|---|---|---|
 | $\Sigma_{00}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2=0$ | nilpotent | every $\digamma_{\mathrm{ptc}}\in\mathbb{C}^\times$ |
 | $\Sigma_{01}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2\neq0$ | idempotent | $\digamma_{\mathrm{ptc}}=1/(2Q_t)$, unique |
@@ -126,7 +126,7 @@ So every potency forces $B^2=0$ or $\langle\tilde Q\rangle_{\natural}=0$, which 
 
 **Remark (the same fact read on the spectrum).** The name is a statement about eigenvalues, and the statement is one line. The three shapes are coincidences of eigenvalues: $\{0,0\}$ for the nilpotent, $\{1,0\}$ for the non-trivial idempotent, $\{1,1\}$ for the unipotent — a repeated value, or a vanishing one, or both. The spectrum of $\digamma_{\mathrm{scl}}\tilde Q$ is $\{\digamma_{\mathrm{scl}}\lambda_+,\digamma_{\mathrm{scl}}\lambda_-\}$, and since $\digamma_{\mathrm{scl}}\neq0$ and $\lambda_+\neq\lambda_-$ the two values stay **distinct**, while their product $\digamma_{\mathrm{scl}}^2N\neq0$ keeps **neither** of them zero. So no scale produces a coincidence, and no scale produces a zero. Apotency is spectral regularity and invertibility read as a statement about the orbit $\mathbb{C}^\times\tilde Q$: the orbit misses all three shapes because the projective point $[\lambda_+:\lambda_-]$ is neither $[0:1]$, nor $[1:0]$, nor $[1:1]$.
 
-**Remark (the name is exact only up to one potency).** On the two mixed sectors the potency is single: one scalar and one only produces the shape. That scalar is exactly the normalisation the sector articles use, $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$ on $\Sigma_{01}$ and $u=\tilde Q/Q_t$ on $\Sigma_{10}$. The elements of those sectors are therefore *of idempotent type* and *of unipotent type*, not idempotent and unipotent outright; the qualifier is carried by the potency $\digamma_{\mathrm{ptc}}$, and the sector names abbreviate it. The coefficient is its reciprocal and is the scalar part: $\digamma_{\mathrm{scl}}=2Q_t$ on $\Sigma_{01}$ and $\digamma_{\mathrm{scl}}=Q_t$ on $\Sigma_{10}$. On $\Sigma_{00}$ the abbreviation costs nothing, since the sector is the nilpotent cone entire, and the name is literal. Apotency is a scale-invariant property, so on $\Sigma_{11}$ there is nothing left to normalise.
+**Remark (the name is exact only up to one potency).** On the two mixed strata the potency is single: one scalar and one only produces the shape. That scalar is exactly the normalisation the strata articles use, $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$ on $\Sigma_{01}$ and $u=\tilde Q/Q_t$ on $\Sigma_{10}$. The elements of those strata are therefore *of idempotent type* and *of unipotent type*, not idempotent and unipotent outright; the qualifier is carried by the potency $\digamma_{\mathrm{ptc}}$, and the stratum names abbreviate it. The coefficient is its reciprocal and is the scalar part: $\digamma_{\mathrm{scl}}=2Q_t$ on $\Sigma_{01}$ and $\digamma_{\mathrm{scl}}=Q_t$ on $\Sigma_{10}$. On $\Sigma_{00}$ the abbreviation costs nothing, since the stratum is the nilpotent cone entire, and the name is literal. Apotency is a scale-invariant property, so on $\Sigma_{11}$ there is nothing left to normalise.
 
 **Remark (the two parts of the abbreviation, named).** The abbreviation can be spelled out, and then the qualification leaves the statement of the partition. Call a **scaled idempotent** a non-zero complex multiple of a non-trivial idempotent, and a **scaled unipotent** a non-zero complex multiple of a unipotent. Then
 
@@ -134,13 +134,13 @@ $$
 \Sigma_{01}=\{\text{scaled idempotents}\},\qquad \Sigma_{10}=\{\text{scaled unipotents}\},
 $$
 
-and the partition reads: every element of $\mathbb{B}$ is apotent, a scaled idempotent, a scaled unipotent or a nilpotent (square-zero), with no qualifier left over. The word *non-trivial* is not a decoration. The scalar multiples $\digamma_{\mathrm{scl}}e_t$ are scaled idempotents and scaled unipotents at once, and they lie in $\Sigma_{10}$; $0$ is a multiple of every idempotent and lies in $\Sigma_{00}$. Admit the trivial idempotent and the three sets meet, and the partition fails. The nilpotent needs no such word, because its sector is a cone and the shape fills the whole orbit: that is why only two of the four names carry the prefix. Each mixed sector is a $\mathbb{C}^\times$-bundle over its shapes, $\tilde Q\mapsto\tilde Q/(2Q_t)$ and $\tilde Q\mapsto\tilde Q/Q_t$, both onto because $Q_t=\tfrac12$ on a non-trivial idempotent and $Q_t=1$ on a unipotent; the four names without the prefix are the names of the bases.
+and the partition reads: every element of $\mathbb{B}$ is apotent, a scaled idempotent, a scaled unipotent or a nilpotent (square-zero), with no qualifier left over. The word *non-trivial* is not a decoration. The scalar multiples $\digamma_{\mathrm{scl}}e_t$ are scaled idempotents and scaled unipotents at once, and they lie in $\Sigma_{10}$; $0$ is a multiple of every idempotent and lies in $\Sigma_{00}$. Admit the trivial idempotent and the three sets meet, and the partition fails. The nilpotent needs no such word, because its stratum is a cone and the shape fills the whole orbit: that is why only two of the four names carry the prefix. Each mixed stratum is a $\mathbb{C}^\times$-bundle over its shapes, $\tilde Q\mapsto\tilde Q/(2Q_t)$ and $\tilde Q\mapsto\tilde Q/Q_t$, both onto because $Q_t=\tfrac12$ on a non-trivial idempotent and $Q_t=1$ on a unipotent; the four names without the prefix are the names of the bases.
 
-**Remark (where the trivial elements fall).** The two trivial idempotents sit in different sectors, and neither in the scaled idempotent stratum: $0$ is in $\Sigma_{00}$, where it is the trivial nilpotent, and $e_t$ is in $\Sigma_{10}$, where it is the trivial unipotent. This is why the scaled idempotent stratum is the *non-trivial* idempotents up to scale, and why the norm-regular, spectrally degenerate stratum contains the scalar half of the group and not only the defective elements.
+**Remark (where the trivial elements fall).** The two trivial idempotents sit in different strata, and neither in the scaled idempotent stratum: $0$ is in $\Sigma_{00}$, where it is the trivial nilpotent, and $e_t$ is in $\Sigma_{10}$, where it is the trivial unipotent. This is why the scaled idempotent stratum is the *non-trivial* idempotents up to scale, and why the norm-regular, spectrally degenerate stratum contains the scalar half of the group and not only the defective elements.
 
-**Remark (the older descriptions).** Apotency is the same condition as *doubly regular* and as *regular semisimple unit*, read from the side of the shapes rather than from the side of the invariants: invertible with two distinct eigenvalues. The three names agree because all three say that neither cone is met. The advantage of the new one is that it names the sector by the same grammar as the other three — the shape its elements refuse — and so completes the tetrad: nilpotent, idempotent, unipotent, apotent.
+**Remark (the older descriptions).** Apotency is the same condition as *doubly regular* and as *regular semisimple unit*, read from the side of the shapes rather than from the side of the invariants: invertible with two distinct eigenvalues. The three names agree because all three say that neither cone is met. The advantage of the new one is that it names the stratum by the same grammar as the other three — the shape its elements refuse — and so completes the tetrad: nilpotent, idempotent, unipotent, apotent.
 
-**Remark (why not *potent*, and why the privative is still right).** The name has an obvious rival and the rival fails twice. In semigroup theory **potent** means $a^{n+1}=a^{n}$ for some $n\ge1$, and in that sense every nilpotent, every idempotent and the identity are potent while a generic element of $\Sigma_{11}$ is never potent, since $\lambda^{n+1}=\lambda^{n}$ and $\mu^{n+1}=\mu^{n}$ with $\lambda,\mu\neq0$ and $\lambda\neq\mu$ is impossible. *Potent* is therefore the property the two cones share, which is exactly the meaning of the corpus's potent family, and it cannot name their complement. The weaker reading, *some power is idempotent*, names the elements with $\lambda/\mu$ a root of unity — $\lambda=i$, $\mu=-i$ gives $Q^{4}=e_t$ — so it cuts the sector by an arithmetic condition rather than naming it. The privative is the honest form, and it follows the convention of *non-singular* and *non-degenerate*: the word names the generic case by what it is free of, and what is absent is a degeneracy of the power, not a capability.
+**Remark (why not *potent*, and why the privative is still right).** The name has an obvious rival and the rival fails twice. In semigroup theory **potent** means $a^{n+1}=a^{n}$ for some $n\ge1$, and in that sense every nilpotent, every idempotent and the identity are potent while a generic element of $\Sigma_{11}$ is never potent, since $\lambda^{n+1}=\lambda^{n}$ and $\mu^{n+1}=\mu^{n}$ with $\lambda,\mu\neq0$ and $\lambda\neq\mu$ is impossible. *Potent* is therefore the property the two cones share, which is exactly the meaning of the corpus's potent family, and it cannot name their complement. The weaker reading, *some power is idempotent*, names the elements with $\lambda/\mu$ a root of unity — $\lambda=i$, $\mu=-i$ gives $Q^{4}=e_t$ — so it cuts the stratum by an arithmetic condition rather than naming it. The privative is the honest form, and it follows the convention of *non-singular* and *non-degenerate*: the word names the generic case by what it is free of, and what is absent is a degeneracy of the power, not a capability.
 
 **Remark (the potent family of the conventions, and this word).** The corpus already uses *potent* for a notation roster: "the potent family is the idempotents and the nilpotents together", the two kinds that carry the tags $\mathrm{id}$ and $\mathrm{nil}$, with the root standing outside it (§*The Potent Tag* of *Special Element and Peirce Conventions*). That family is a list of tagged glyphs at scale one. The property used here is the scaling question asked of an arbitrary element, and it takes in the unipotent, which carries no tag. The two agree on their common ground: a non-zero nilpotent and an idempotent are potent in both senses. They differ on two classes: the scaled idempotents $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}\neq1$, and the unipotents $Q_te_t+\vec\Pi_{\mathrm{nil}}$, which are potent in the sense of this section and outside the tagged family. Where the distinction is at risk of confusion the scalar is called the *potency* and the roster *the potent family*.
 
@@ -178,13 +178,13 @@ $$
 
 both non-zero, so the loop lies in $\Sigma_{11}$. The continuous map $\tilde Q\mapsto(\langle\tilde Q\rangle_{\natural},B^2(\tilde Q))$ sends $\Sigma_{11}$ to $\mathbb{C}^\times\times\mathbb{C}^\times$ and sends this loop to one whose two components wind twice around $1$ and around $0$ respectively. That image is not null-homotopic in the torus, so the loop is not null-homotopic in $\Sigma_{11}$.
 
-**Remark (the identity is not generic).** $e_t$ has $B^2=0$, so it lies in $\Sigma_{10}$, not in $\Sigma_{11}$. The sector is not a neighbourhood of the identity and not a subgroup; it is the part of the group of invertibles on which the discriminant does not vanish. Likewise the scalar line $\mathbb{C}^\times e_t$ is entirely outside the sector.
+**Remark (the identity is not generic).** $e_t$ has $B^2=0$, so it lies in $\Sigma_{10}$, not in $\Sigma_{11}$. The stratum is not a neighbourhood of the identity and not a subgroup; it is the part of the group of invertibles on which the discriminant does not vanish. Likewise the scalar line $\mathbb{C}^\times e_t$ is entirely outside the stratum.
 
-**Remark (where $Q_t$ may vanish).** The sector meets the hyperplane $Q_t=0$: the pure vectors with $B^2\neq0$, such as $\vec e_x+\vec e_y$, have $\langle\tilde Q\rangle_{\natural}=B^2\neq0$ and lie in $\Sigma_{11}$. For such an element the two eigenvalues are opposite, $\lambda_-=-\lambda_+$, and its square is a non-zero scalar. So the sector is not characterised by a non-zero scalar part, only by the non-vanishing of both invariants.
+**Remark (where $Q_t$ may vanish).** The stratum meets the hyperplane $Q_t=0$: the pure vectors with $B^2\neq0$, such as $\vec e_x+\vec e_y$, have $\langle\tilde Q\rangle_{\natural}=B^2\neq0$ and lie in $\Sigma_{11}$. For such an element the two eigenvalues are opposite, $\lambda_-=-\lambda_+$, and its square is a non-zero scalar. So the stratum is not characterised by a non-zero scalar part, only by the non-vanishing of both invariants.
 
 ## Parametrisation
 
-**The coordinate form.** In the coordinates $(Q_t,\vec Q)\in\mathbb{C}\times\mathbb{C}^3$ the sector is the complement of two complex hypersurfaces,
+**The coordinate form.** In the coordinates $(Q_t,\vec Q)\in\mathbb{C}\times\mathbb{C}^3$ the stratum is the complement of two complex hypersurfaces,
 
 $$
 \boxed{\ \Sigma_{11}=\{(Q_t,\vec Q)\in\mathbb{C}\times\mathbb{C}^3:\ Q_t^2+B^2\neq0,\ B^2\neq0\},\qquad B^2=Q_x^2+Q_y^2+Q_z^2,\ }
@@ -192,7 +192,7 @@ $$
 
 the two being the null cone and the spectral-degenerate cone. It is open, dense, connected, of complex dimension $4$ and real dimension $8$, and its complement has real codimension $2$ and measure zero (§*Geometry*).
 
-**Remark (not a cone).** The sector is invariant under every non-zero complex scalar, since both conditions are homogeneous of degree two, but it is **not** a cone: the zero scalar sends every element to $0\notin\Sigma_{11}$, and there are no homogeneous equations whose common zero locus is the sector — it is the *complement* of two cones, and complements of cones are not cones. It is a union of $\mathbb{C}^\times$-orbits: an open invariant set, not an algebraic cone. The other three strata are cones, with or without their apexes: $\Sigma_{00}$ is a cone through the origin, $\Sigma_{01}$ and $\Sigma_{10}$ are cones with the apex removed. Apotency is the one property of the arrangement that scaling can never produce, which is why its name has no shape.
+**Remark (not a cone).** The stratum is invariant under every non-zero complex scalar, since both conditions are homogeneous of degree two, but it is **not** a cone: the zero scalar sends every element to $0\notin\Sigma_{11}$, and there are no homogeneous equations whose common zero locus is the stratum — it is the *complement* of two cones, and complements of cones are not cones. It is a union of $\mathbb{C}^\times$-orbits: an open invariant set, not an algebraic cone. The other three strata are cones, with or without their apexes: $\Sigma_{00}$ is a cone through the origin, $\Sigma_{01}$ and $\Sigma_{10}$ are cones with the apex removed. Apotency is the one property of the arrangement that scaling can never produce, which is why its name has no shape.
 
 **The spectral form.** Fix a square root $B$ of $B^2$ and write $\vec{Ζ}=-i\vec Q/B=\vec Q/(iB)$, so that $\vec{Ζ}^2=e_t$ and $\vec{Ζ}\neq\pm e_t$. Then
 
@@ -207,7 +207,7 @@ $$
 (\lambda_+,\lambda_-,\vec{Ζ})\sim(\lambda_-,\lambda_+,-\vec{Ζ}),
 $$
 
-the swap of the square root. So the sector is the quotient of $\{(\lambda_+,\lambda_-)\in(\mathbb{C}^\times)^2:\lambda_+\neq\lambda_-\}\times\{\vec{Ζ}:\vec{Ζ}^2=e_t,\ \vec{Ζ}\neq\pm e_t\}$ by that free involution.
+the swap of the square root. So the stratum is the quotient of $\{(\lambda_+,\lambda_-)\in(\mathbb{C}^\times)^2:\lambda_+\neq\lambda_-\}\times\{\vec{Ζ}:\vec{Ζ}^2=e_t,\ \vec{Ζ}\neq\pm e_t\}$ by that free involution.
 
 **Counting.** The pair $(\lambda_+,\lambda_-)$ ranges over $\mathbb{C}^2$ minus the diagonal and the two axes, of complex dimension $2$. The root variety is the affine quadric $\{\vec{Ζ}\in\mathbb{B}_{V}:\vec{Ζ}\cdot\vec{Ζ}=-1\}$, since a pure vector has $\vec{Ζ}^2=-(\vec{Ζ}\cdot\vec{Ζ})e_t$; it is a smooth affine surface of complex dimension $2$. The total is $2+2=4$ complex and $8$ real, and taking the quotient by the involution does not change the dimension.
 
@@ -223,7 +223,7 @@ $$
 \tilde Q=\lambda_+\,\tfrac12\bigl(e_t+\vec\zeta+i\vec\zeta'\bigr)+\lambda_-\,\tfrac12\bigl(e_t-\vec\zeta-i\vec\zeta'\bigr).
 $$
 
-**The normal slice.** The Hermitian case is $\vec\zeta=0$: then $\vec\zeta'\in S^2$ and the pair is the Hermitian pair $\tfrac12(e_t\pm i\vec u)$ with $\vec u=\vec\zeta'$, so $\vec U=-\vec u$ is real and $\tilde Q$ is a normal apotent element whose spectral projectors are orthogonal for the Hermitian form. Two real parameters from $\vec\zeta'$ and four from $(\lambda_+,\lambda_-)$, hence real dimension $6$: a codimension-two slice of the sector. The slice drops the three parameters of $\vec\zeta$ and gains one, the circle of $\vec\zeta'$ opening to the sphere, a net loss of two.
+**The normal slice.** The Hermitian case is $\vec\zeta=0$: then $\vec\zeta'\in S^2$ and the pair is the Hermitian pair $\tfrac12(e_t\pm i\vec u)$ with $\vec u=\vec\zeta'$, so $\vec U=-\vec u$ is real and $\tilde Q$ is a normal apotent element whose spectral projectors are orthogonal for the Hermitian form. Two real parameters from $\vec\zeta'$ and four from $(\lambda_+,\lambda_-)$, hence real dimension $6$: a codimension-two slice of the stratum. The slice drops the three parameters of $\vec\zeta$ and gains one, the circle of $\vec\zeta'$ opening to the sphere, a net loss of two.
 
 **In a declared frame.** Fix a real unit axis $\vec u_{\mathrm r}$ with an orthonormal pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ perpendicular to it, and write $\vec Q=q_{\mathrm r}\vec u_{\mathrm r}+q_{\mathrm r2}\vec u_{\mathrm r2}+q_{\mathrm r3}\vec u_{\mathrm r3}$. The Peirce coordinates of *The Peirce Coordinates of the Vector Part* are then
 
@@ -276,7 +276,7 @@ e_-\tilde Qe_+=0,\qquad
 e_-\tilde Qe_-=\lambda_-e_-.
 $$
 
-This is the only sector in which the Peirce decomposition relative to $\tilde Q$ has two non-zero coefficients and two non-trivial idempotents. In $\Sigma_{01}$ one coefficient vanishes; on the scalar line of $\Sigma_{10}$ the two coefficients coincide and the refinement is non-unique; in $\Sigma_{10}^{\mathrm{J}}$ and in $\Sigma_{00}\setminus\{0\}$ no Peirce decomposition relative to $\tilde Q$ exists.
+This is the only stratum in which the Peirce decomposition relative to $\tilde Q$ has two non-zero coefficients and two non-trivial idempotents. In $\Sigma_{01}$ one coefficient vanishes; on the scalar line of $\Sigma_{10}$ the two coefficients coincide and the refinement is non-unique; in $\Sigma_{10}^{\mathrm{J}}$ and in $\Sigma_{00}\setminus\{0\}$ no Peirce decomposition relative to $\tilde Q$ exists.
 
 **The spectral decomposition.** The two-term writing
 $$
@@ -306,7 +306,7 @@ $$
 B^2(\tilde Q^{-1})=\frac{B^2(\tilde Q)}{\langle\tilde Q\rangle_{\natural}^2}\neq0,
 $$
 
-so the inverse lies in the sector.
+so the inverse lies in the stratum.
 
 ## The Eigenbasis, the Nilpotents, and the Peirce Corners
 
@@ -610,7 +610,7 @@ L_{\tilde Q}(\vec\Pi_{\mathrm{nil},-})=\lambda_+\vec\Pi_{\mathrm{nil},-},\quad
 L_{\tilde Q}(\vec\Pi_{\mathrm{nil},+})=\lambda_-\vec\Pi_{\mathrm{nil},+},\quad
 L_{\tilde Q}(\tilde\Pi_{\mathrm{id},-})=\lambda_-\tilde\Pi_{\mathrm{id},-},
 $$
-with the values $\lambda_+,\lambda_+,\lambda_-,\lambda_-$ on the four basis vectors in the order $\mathcal{B}$. This is the eigenbasis property of the sector: each basis vector is an eigenvector of $L_{\tilde Q}$.
+with the values $\lambda_+,\lambda_+,\lambda_-,\lambda_-$ on the four basis vectors in the order $\mathcal{B}$. This is the eigenbasis property of the stratum: each basis vector is an eigenvector of $L_{\tilde Q}$.
 
 **The right action.** For $R_{\tilde Q_2}(X)=X\tilde Q_2$ the same table read column by column gives
 $$
@@ -1032,7 +1032,7 @@ $$
 \Sigma_{11}\cdot\Sigma_{11}\subseteq\Sigma_{10}\cup\Sigma_{11},
 $$
 
-and the product of two elements of the sector can lie in $\Sigma_{11}$ and can lie in $\Sigma_{10}$.
+and the product of two elements of the stratum can lie in $\Sigma_{11}$ and can lie in $\Sigma_{10}$.
 
 *Witnesses.* For the first, $\tilde Q=e_t+\vec e_x$ has $\langle\tilde Q\rangle_{\natural}=2$ and $B^2=1$, and
 
@@ -1040,7 +1040,7 @@ $$
 \tilde Q^2=e_t+2\vec e_x+\vec e_x^2=2\vec e_x,
 $$
 
-with $\langle\tilde Q\rangle_{\natural}=4$ and $B^2=4$: it stays in the sector. For the second, $\tilde Q_2=e_t+2\vec e_x$ and $\tilde Q=e_t-2\vec e_x$ both have $\langle\tilde Q\rangle_{\natural}=5$ and $B^2=4$, and
+with $\langle\tilde Q\rangle_{\natural}=4$ and $B^2=4$: it stays in the stratum. For the second, $\tilde Q_2=e_t+2\vec e_x$ and $\tilde Q=e_t-2\vec e_x$ both have $\langle\tilde Q\rangle_{\natural}=5$ and $B^2=4$, and
 
 $$
 \tilde Q_2\tilde Q=e_t-4\vec e_x^2=5e_t,
@@ -1048,7 +1048,7 @@ $$
 
 with $B^2=0$ and $\langle\tilde Q\rangle_{\natural}=25$: the product lies on the scalar line, in $\Sigma_{10}^{\mathrm{s}}$.
 
-**Squares.** The square of an element of the sector has eigenvalues $\lambda_+^2,\lambda_-^2$ and
+**Squares.** The square of an element of the stratum has eigenvalues $\lambda_+^2,\lambda_-^2$ and
 
 $$
 B^2(\tilde Q^2)=4Q_t^2B^2(\tilde Q).
@@ -1067,22 +1067,22 @@ $$
 (\vec e_x+\vec e_y)^2=-2e_t.
 $$
 
-So squaring can leave the sector, and it leaves it precisely through the vertex of the spectral cone.
+So squaring can leave the stratum, and it leaves it precisely through the vertex of the spectral cone.
 
-**Inversion and closure.** The sector is inverse-closed, because $\langle\tilde Q^{-1}\rangle_{\natural}\neq0$ and $B^2(\tilde Q^{-1})\neq0$; it is not product-closed, by the theorem. It is therefore a **symmetric subset** of the group of invertibles, not a subgroup. In fact it contains no subgroup at all, since every subgroup contains the identity and $e_t\notin\Sigma_{11}$.
+**Inversion and closure.** The stratum is inverse-closed, because $\langle\tilde Q^{-1}\rangle_{\natural}\neq0$ and $B^2(\tilde Q^{-1})\neq0$; it is not product-closed, by the theorem. It is therefore a **symmetric subset** of the group of invertibles, not a subgroup. In fact it contains no subgroup at all, since every subgroup contains the identity and $e_t\notin\Sigma_{11}$.
 
 **Caveat on the parametrisation.** Although $\lambda_+e_++\lambda_-e_-$ is unique, products do not add eigenvalues: the eigenvalues of $\tilde Q_2\tilde Q$ are not determined by those of $\tilde Q_2$ and $\tilde Q$ separately. Only their product is, through the norm.
 
 ## Relation to the Two Cones
 
-**The sector is the complement of both cones.** As point sets,
+**The stratum is the complement of both cones.** As point sets,
 
 $$
 \Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S),\qquad
 \mathbb{B}=\Sigma_{11}\sqcup\Sigma_{10}\sqcup\Sigma_{01}\sqcup\Sigma_{00}.
 $$
 
-It is the only sector off both cones, and its closure is all of $\mathbb{B}$.
+It is the only stratum off both cones, and its closure is all of $\mathbb{B}$.
 
 **The two cones are tangent exactly on the common stratum.** The defining functions satisfy the identity
 
@@ -1096,9 +1096,9 @@ $$
 \nabla N=2(Q_t,\vec Q),\qquad \nabla B^2=2(0,\vec Q),
 $$
 
-coincide whenever $Q_t=0$. At a common point of the two cones one has $Q_t=0$ and $B^2=0$, which is $\Sigma_{00}$; there the gradients are both $2(0,\vec Q)$, equal and non-zero off the origin. So the cones are tangent along $\Sigma_{00}\setminus\{0\}$ and both singular at the origin. On $\Sigma_{11}$ there is nothing to be tangent to: the sector is disjoint from both cones.
+coincide whenever $Q_t=0$. At a common point of the two cones one has $Q_t=0$ and $B^2=0$, which is $\Sigma_{00}$; there the gradients are both $2(0,\vec Q)$, equal and non-zero off the origin. So the cones are tangent along $\Sigma_{00}\setminus\{0\}$ and both singular at the origin. On $\Sigma_{11}$ there is nothing to be tangent to: the stratum is disjoint from both cones.
 
-**The sector where the answers agree.** Every element of the sector is invertible with distinct eigenvalues: both questions — is it invertible, and are its eigenvalues separated — receive the positive answer. This is the fourth corner of the $2\times2$ table and the reason the independence of the two problems is not vacuous: the doubly regular case exists, and it exists on a dense open set.
+**The stratum where the answers agree.** Every element of the stratum is invertible with distinct eigenvalues: both questions — is it invertible, and are its eigenvalues separated — receive the positive answer. This is the fourth corner of the $2\times2$ table and the reason the independence of the two problems is not vacuous: the doubly regular case exists, and it exists on a dense open set.
 
 **Independence, restated.** $\Sigma_{01}$ and $\Sigma_{10}$ show that neither cone contains the other. $\Sigma_{11}$ shows that the two conditions are simultaneously satisfiable, and $\Sigma_{00}$ shows that they are simultaneously violable. The four strata together are the complete truth table of the pair of predicates $(N\neq0,\ B^2\neq0)$.
 
@@ -1110,24 +1110,24 @@ $$
 \boxed{\ \Sigma_{11}\cap\mathbb{B}_H=\{\tilde Q\neq0,\ \vec Q\neq0\}\ }
 $$
 
-The first condition excludes the origin alone; the second excludes the time axis $\mathbb{R}e_t$. The sector is therefore the complement, in the four-dimensional real space, of a point and a line: it is $\mathbb{R}^4$ with the origin and the whole rest frame removed, and it is connected and open, as it must be.
+The first condition excludes the origin alone; the second excludes the time axis $\mathbb{R}e_t$. The stratum is therefore the complement, in the four-dimensional real space, of a point and a line: it is $\mathbb{R}^4$ with the origin and the whole rest frame removed, and it is connected and open, as it must be.
 
 **The distinguished real slice.** In the real slice of the algebra the scalar part is the frequency and the vector part the momentum, and the slice is $\mathbb{B}_\Psi$. The excluded line $\mathbb{R}e_t$ is the rest frame — non-zero frequency, zero momentum, the scalar line of the scaled unipotent stratum $\Sigma_{10}$ — and the excluded cone $Q_t^2=|\vec q|^2$ is the lightlike case. What remains is the set of **massive states in motion**: a non-zero momentum, and a frequency not on the light cone. This is the regime of *The Region of Mass in Motion*, and it is exactly the set on which the spectral decomposition and the polar word are both available. On the quaternion slice the same reading is carried by the complement of a point and a line, the cone having collapsed to its apex.
 
-**The indefinite slices.** On $\mathbb{B}_\Psi$, with $Q_t\in\mathbb{R}$ and $\vec Q=i\vec q$, $\vec q\in\mathbb{R}^3$, the invariants are $N=Q_t^2-|\vec q|^2$ and $B^2=-|\vec q|^2$, so the conditions are $|\vec q|\neq0$ and $Q_t^2\neq|\vec q|^2$: the sector is the complement of the time axis and of the light cone, with both the timelike and the spacelike regions included. On $\mathbb{B}_\Phi$, with $Q_t=i\omega$ and $\vec Q=\vec q$ real, the two invariants exchange roles and the two excluded sets are the same two sets. On every real slice, therefore, the sector is open and dense and its complement is the union of a line and a cone; only on $\mathbb{B}_H$ does the norm cone collapse to the single point $0$, while the spectral cone becomes the time axis $\mathbb{R}e_t$, because $N$ and $B^2$ are then sums of squares.
+**The indefinite slices.** On $\mathbb{B}_\Psi$, with $Q_t\in\mathbb{R}$ and $\vec Q=i\vec q$, $\vec q\in\mathbb{R}^3$, the invariants are $N=Q_t^2-|\vec q|^2$ and $B^2=-|\vec q|^2$, so the conditions are $|\vec q|\neq0$ and $Q_t^2\neq|\vec q|^2$: the stratum is the complement of the time axis and of the light cone, with both the timelike and the spacelike regions included. On $\mathbb{B}_\Phi$, with $Q_t=i\omega$ and $\vec Q=\vec q$ real, the two invariants exchange roles and the two excluded sets are the same two sets. On every real slice, therefore, the stratum is open and dense and its complement is the union of a line and a cone; only on $\mathbb{B}_H$ does the norm cone collapse to the single point $0$, while the spectral cone becomes the time axis $\mathbb{R}e_t$, because $N$ and $B^2$ are then sums of squares.
 
 ## Comparison with the Other three strata
 
-| sector | conditions | elements | spectrum | Peirce decomposition | product |
+| stratum | conditions | elements | spectrum | Peirce decomposition | product |
 |---|---|---|---|---|---|
 | **doubly regular** $\Sigma_{11}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2\neq0$ | $\lambda_+e_++\lambda_-e_-$, $\lambda_\pm$ distinct and non-zero | $\{\lambda_+,\lambda_-\}$, distinct and non-zero | exists, unique | stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$ |
 | **norm-degenerate, spectrally regular** $\Sigma_{01}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2\neq0$ | $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\digamma_{\mathrm{scl}}\neq0$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent; the scaled idempotents | $\{\digamma_{\mathrm{scl}},0\}$, $\digamma_{\mathrm{scl}}\neq0$ | exists, unique; one term vanishes | stays on $\mathcal N$; lands in $\Sigma_{01}$, $0$ or $\Sigma_{00}\setminus\{0\}$ |
 | **norm-regular, spectrally degenerate** $\Sigma_{10}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2=0$ | $Q_tu$, $u$ unipotent; the scaled unipotents | $\{Q_t\}$, repeated, $Q_t\neq0$ | fails on $\Sigma_{10}^{\mathrm{J}}$, one-term and non-unique on $\Sigma_{10}^{\mathrm{s}}$ | stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$ |
 | **doubly degenerate** $\Sigma_{00}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2=0$ | non-zero nilpotents of index two, plus the origin | $\{0\}$ | fails off the origin | lands in $0$ or $\Sigma_{01}$ |
 
-The four strata are exhaustive and disjoint. $\Sigma_{11}$ is the unique sector in which both predicates hold, $\Sigma_{00}$ the unique sector in which both fail, and the two mixed sectors are the remaining two rows of the truth table.
+The four strata are exhaustive and disjoint. $\Sigma_{11}$ is the unique stratum in which both predicates hold, $\Sigma_{00}$ the unique stratum in which both fail, and the two mixed strata are the remaining two rows of the truth table.
 
-**Position among the four strata.** Sector $11$ is the **distinct sector**: two distinct non-zero eigenvalues, a unique two-term spectral decomposition, and no point of either cone. The finer split inside the other sectors is by the minimal polynomial, not by the two predicates; it is recorded in *Relations between the N Norm and Spectral Regularity and Degeneracy*, §*The Chain of Invariants*. On this sector the two classifications coincide, because the sector is homogeneous: every element has two distinct non-zero eigenvalues and a unique Peirce decomposition relative to $\tilde Q$.
+**Position among the four strata.** Stratum $11$ is the **distinct stratum**: two distinct non-zero eigenvalues, a unique two-term spectral decomposition, and no point of either cone. The finer split inside the other strata is by the minimal polynomial, not by the two predicates; it is recorded in *Relations between the N Norm and Spectral Regularity and Degeneracy*, §*The Chain of Invariants*. On this stratum the two classifications coincide, because the stratum is homogeneous: every element has two distinct non-zero eigenvalues and a unique Peirce decomposition relative to $\tilde Q$.
 
 ## Consequences
 
@@ -1138,7 +1138,7 @@ $$
 e_\pm=\frac{\tilde Q-\lambda_\mp e_t}{\lambda_\pm-\lambda_\mp}.
 $$
 
-It is unique. The Peirce eigenbasis $(e_+,\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},e_-)$ is unique with the normalisation fixed. Both eigenvalues are non-zero and distinct, and both idempotents are non-trivial. This is the only sector in which all of these hold at once.
+It is unique. The Peirce eigenbasis $(e_+,\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},e_-)$ is unique with the normalisation fixed. Both eigenvalues are non-zero and distinct, and both idempotents are non-trivial. This is the only stratum in which all of these hold at once.
 
 **The flow.** The element supplies the pure root $\vec U=\vec Q/B$ of $-1$, and $e^{\theta\tilde Q}=e^{\theta Q_t}W(-\theta,B/2\pi)$, with $W$ the Fourier kernel of *Biquaternion Continuous Harmonic Analysis*, §*The Fourier Kernel*. The Hermitian norm of the flow, $\langle\tilde X\rangle_*=\operatorname{Sc}(\tilde X\tilde X^*)$, is
 
@@ -1150,13 +1150,13 @@ $$
 \lVert\vec U\rVert^2\ge1,
 $$
 
-with equality exactly when $\vec U$ is real, that is, when the element is normal: $\tilde Q\tilde Q^*=\tilde Q^*\tilde Q$, with $\tilde X^*=\overline{\tilde X^\natural}$ (*The Biquaternion Eigenvalue Decomposition*, §*The Hermitian Case*). The eigenbasis is orthogonal for the Hermitian form exactly in that case. The flow is $*$-unitary for the Hermitian form exactly when $Q_t\in i\mathbb{R}$ and $\vec Q\in\mathbb{R}^3$, and self-adjoint for the Hermitian form exactly when $Q_t\in\mathbb{R}$ and $\vec Q\in i\mathbb{R}^3$; these are the material and Hermitian sub-sectors, and normality implies neither. The generic element of $\Sigma_{11}$ has complex eigenvalues and a growing norm.
+with equality exactly when $\vec U$ is real, that is, when the element is normal: $\tilde Q\tilde Q^*=\tilde Q^*\tilde Q$, with $\tilde X^*=\overline{\tilde X^\natural}$ (*The Biquaternion Eigenvalue Decomposition*, §*The Hermitian Case*). The eigenbasis is orthogonal for the Hermitian form exactly in that case. The flow is $*$-unitary for the Hermitian form exactly when $Q_t\in i\mathbb{R}$ and $\vec Q\in\mathbb{R}^3$, and self-adjoint for the Hermitian form exactly when $Q_t\in\mathbb{R}$ and $\vec Q\in i\mathbb{R}^3$; these are the material and Hermitian sub-strata, and normality implies neither. The generic element of $\Sigma_{11}$ has complex eigenvalues and a growing norm.
 
-**Polar decomposition.** It exists and is finite: the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}=\sqrt{\lambda_+\lambda_-}\neq0$, so the modulus–unit polar decomposition of *The Complete Polar Decomposition of an N-Regular Biquaternion* applies. The sector is the only one in which the polar word and the spectral decomposition are simultaneously available: in $\Sigma_{01}$ the polar word fails while the spectral decomposition survives, and in $\Sigma_{10}$ the spectral decomposition fails while the polar word survives.
+**Polar decomposition.** It exists and is finite: the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}=\sqrt{\lambda_+\lambda_-}\neq0$, so the modulus–unit polar decomposition of *The Complete Polar Decomposition of an N-Regular Biquaternion* applies. The stratum is the only one in which the polar word and the spectral decomposition are simultaneously available: in $\Sigma_{01}$ the polar word fails while the spectral decomposition survives, and in $\Sigma_{10}$ the spectral decomposition fails while the polar word survives.
 
 **One-sided operators.** $L_{\tilde Q}$ and $R_{\tilde Q}$ are bijections of complex rank $4$ with zero kernel, and both annihilators vanish. Together with the eigenbasis, this is the full non-degenerate package.
 
-**The generic case.** Every statement proved for a generic element of $\mathbb{B}$ — invertible, semisimple, with distinct eigenvalues, unique eigenprojectors and a finite polar word — holds on $\Sigma_{11}$ and fails somewhere on its complement. The sector has full measure, and its complement is the arrangement of the two cones.
+**The generic case.** Every statement proved for a generic element of $\mathbb{B}$ — invertible, semisimple, with distinct eigenvalues, unique eigenprojectors and a finite polar word — holds on $\Sigma_{11}$ and fails somewhere on its complement. The stratum has full measure, and its complement is the arrangement of the two cones.
 
 ## The Generators, the Eigenvalues, and the Element
 
@@ -1212,7 +1212,7 @@ $$
 
 with $\vec{Ζ}=-i\vec Q/B$. The eigenvalues weight the operator, not the element: in this basis $L_{\tilde Q}$ has the diagonal values $\lambda_+,\lambda_+,\lambda_-,\lambda_-$, and $R_{\tilde Q}$ the values $\lambda_+,\lambda_-,\lambda_+,\lambda_-$. The sum weighted by them, $\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_+\vec\Pi_{\mathrm{nil},-}+\lambda_-\vec\Pi_{\mathrm{nil},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$, is not $\tilde Q$.
 
-## The Hermitian Sector
+## The Hermitian Subspace
 
 In $\mathbb{B}_{\Psi}$ the element has the form
 
@@ -1255,7 +1255,7 @@ $$
 
 the vanishing and non-vanishing of both invariants is unchanged. Multiplication by $i$ therefore preserves $\Sigma_{11}$ as a set and swaps its Hermitian and anti-Hermitian halves; it does not permute the four strata. The inverse move is multiplication by $-i$, since $i^2=-1$.
 
-## The Anti-Hermitian Sector
+## The Anti-Hermitian Subspace
 
 In $\mathbb{B}_{\Phi}$ the element has the form
 
@@ -1284,13 +1284,13 @@ $$
 
 The characteristic polynomial is $X^2-2ir_tX+(r^2-r_t^2)$, with roots $i(r_t\pm r)$. The two eigenvalues are purely imaginary, distinct and non-zero.
 
-Multiplication by $-i$ returns the element to the Hermitian sector,
+Multiplication by $-i$ returns the element to the Hermitian subspace,
 
 $$
 -i\tilde Q=r_t e_t+i r(-\vec u),
 $$
 
-with Hermitian parameters $q_t=r_t$, $q=r$ and axis $-\vec u$. Multiplication by $i$ carries the Hermitian half to this half. The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the sector is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.
+with Hermitian parameters $q_t=r_t$, $q=r$ and axis $-\vec u$. Multiplication by $i$ carries the Hermitian half to this half. The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the stratum is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.
 
 ## Summary
 
@@ -1311,9 +1311,9 @@ with Hermitian parameters $q_t=r_t$, $q=r$ and axis $-\vec u$. Multiplication by
 | multiplication | $\Sigma_{11}\cdot\Sigma_{11}\subseteq\Sigma_{10}\cup\Sigma_{11}$, with both outcomes; not product-closed |
 | squares | in $\Sigma_{11}$ when $Q_t\neq0$, on the scalar line when $Q_t=0$ |
 | relation to the cones | off both cones; the cones are tangent along $\Sigma_{00}\setminus\{0\}$ |
-| place in the arrangement | the distinct sector: the one sector where both answers are positive |
+| place in the arrangement | the distinct stratum: the one stratum where both answers are positive |
 
-The sector is the generic sector. It is the set of invertibles with distinct non-zero eigenvalues, the complement of the union of the two cones, and the only sector of the arrangement in which both questions — is the element invertible, and can its eigenvalues be told apart — receive the positive answer. It is what the algebra looks like when nothing degenerates. Its complement is the arrangement, and the three other sectors are the three ways the doubly regular case can fail: by losing invertibility, by losing spectral separation, or by losing both.
+The stratum is the generic stratum. It is the set of invertibles with distinct non-zero eigenvalues, the complement of the union of the two cones, and the only stratum of the arrangement in which both questions — is the element invertible, and can its eigenvalues be told apart — receive the positive answer. It is what the algebra looks like when nothing degenerates. Its complement is the arrangement, and the three other strata are the three ways the doubly regular case can fail: by losing invertibility, by losing spectral separation, or by losing both.
 
 **In one line.**
 
@@ -1325,13 +1325,13 @@ $$
 \boxed{\ \tilde Q=\lambda_+\tfrac12\bigl(e_t+\vec{Ζ}\bigr)+\lambda_-\,\tfrac12\bigl(e_t-\vec{Ζ}\bigr),\qquad \lambda_\pm\in\mathbb{C}^\times,\ \lambda_+\neq\lambda_-,\ \vec{Ζ}^2=e_t,\ \vec{Ζ}\neq\pm e_t\ }
 $$
 
-An apotent element is invertible and spectrally regular, semisimple with two distinct non-zero eigenvalues $\lambda_\pm=Q_t\pm iB$ and the unique spectral decomposition $\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$, with $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$. No non-zero multiple is nilpotent, idempotent or unipotent, because scaling moves the pair of eigenvalues without ever making them equal or making either vanish: **the name is the name of a failure**. Parametrically the sector is $\mathbb{C}^2$ of ordered eigenvalue pairs off the diagonal and the axes, times the non-trivial root quadric $\vec{Ζ}\cdot\vec{Ζ}=-1$ of complex dimension $2$, modulo the swap $(\lambda_+,\lambda_-,\vec{Ζ})\sim(\lambda_-,\lambda_+,-\vec{Ζ})$: complex dimension $4$, real dimension $8$, open, dense and connected in $\mathbb{B}$, and on the quaternion slice exactly the non-zero elements with non-zero vector part — the massive states in motion.
+An apotent element is invertible and spectrally regular, semisimple with two distinct non-zero eigenvalues $\lambda_\pm=Q_t\pm iB$ and the unique spectral decomposition $\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$, with $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$. No non-zero multiple is nilpotent, idempotent or unipotent, because scaling moves the pair of eigenvalues without ever making them equal or making either vanish: **the name is the name of a failure**. Parametrically the stratum is $\mathbb{C}^2$ of ordered eigenvalue pairs off the diagonal and the axes, times the non-trivial root quadric $\vec{Ζ}\cdot\vec{Ζ}=-1$ of complex dimension $2$, modulo the swap $(\lambda_+,\lambda_-,\vec{Ζ})\sim(\lambda_-,\lambda_+,-\vec{Ζ})$: complex dimension $4$, real dimension $8$, open, dense and connected in $\mathbb{B}$, and on the quaternion slice exactly the non-zero elements with non-zero vector part — the massive states in motion.
 
 ## Summary of Notation
 
 | symbol | meaning |
 |---|---|
-| $\Sigma_{ij}$ | the sector with $i=1$ iff $\langle\tilde Q\rangle_{\natural}\neq0$, $j=1$ iff $B^2\neq0$ |
+| $\Sigma_{ij}$ | the stratum with $i=1$ iff $\langle\tilde Q\rangle_{\natural}\neq0$, $j=1$ iff $B^2\neq0$ |
 | $\Sigma_{11}$ | the norm-regular, spectrally regular stratum, this article |
 | $\Sigma_{01}$ | the norm-degenerate, spectrally regular stratum, the scaled idempotent stratum |
 | $\Sigma_{10}$ | the norm-regular, spectrally degenerate stratum, the scaled unipotent stratum |
@@ -1342,7 +1342,7 @@ An apotent element is invertible and spectrally regular, semisimple with two dis
 | $\lambda_\pm=Q_t\pm\beta$, $\beta=iB$ | the two eigenvalues |
 | $e_\pm=\tilde\Pi_{\mathrm{id},\pm}$ | the spectral idempotents, unique; the same pair in both notations |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{N}$ | the modulus |
-| $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication, both bijective on the sector |
+| $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication, both bijective on the stratum |
 | $\vec U=\vec Q/B$, $\vec U^2=-e_t$ | the pure unit of the element; $\mathbb{C}[\vec U]\cong\mathbb{C}$ with $\vec U\leftrightarrow i$ |
 | $\vec{Ζ}=-i\vec U$ | the root of $+1$: $\vec{Ζ}^2=e_t$, $\vec{Ζ}\neq\pm e_t$; $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$ |
 | $\vec\zeta,\vec\zeta'$ | the real and imaginary parts of the root, $\vec{Ζ}=\vec\zeta+i\vec\zeta'$, with $|\vec\zeta'|^2=|\vec\zeta|^2+1$, $\vec\zeta\perp\vec\zeta'$ |

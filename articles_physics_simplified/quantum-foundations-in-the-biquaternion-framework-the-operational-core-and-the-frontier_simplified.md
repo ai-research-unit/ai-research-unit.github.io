@@ -1,9 +1,9 @@
-# __Quantum Foundations in the Biquaternion Framework: The Operational Core and the Frontier (simplified)__
+# __Quantum Physics in the Biquaternion Framework: The Operational Core and the Frontier (simplified)__
 
 ----> <a href="../articles_physics/quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The category states the quantum formalism on the arena Relativity defines: the qubit's state space is the normalised slice of the positive cone of $\mathbb{B}_{\Psi}$, observables are Hermitian elements, probabilities are twice the scalar part, evolution is the $*$-unitary congruence, measurement is an effect resolution, composition is the tensor product; the proofs are in Part VI mathematics and the category adapts them.
+**Claim.** The category states the quantum formalism on the arena Algebra defines and its own informational-sector sections read: the qubit's state space is the normalised slice of the positive cone of $\mathbb{B}_{\Psi}$, observables are Hermitian elements, probabilities are twice the scalar part, evolution is the $*$-unitary congruence, measurement is an effect resolution, composition is the tensor product; the proofs are in Part VI mathematics and the category adapts them.
 
 **Symbols:** $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$; $\mathbb{B}_{\Psi}$ the Hermitian sector; $\tilde Ϛ_\Psi=\frac12(e_t+i\vec s_\Psi)$ the state; $\mathrm{Sc}$ the scalar part; $\langle\cdot\rangle_{\natural}$ the biquaternion norm; $\tilde U\tilde U^{*}=e_t$ the $*$-unitary rotor.
 
@@ -23,7 +23,7 @@ Each axiom of the operational core is paired with its algebra object and its the
 
 ### 4. Scope
 
-The algebra covers the qubit and qubit registers ($d=2,2^n$). General-dimension theorems are physics-owned articles; the qutrit boundary is in Relativity. An action, a carrier and a field are not written here.
+The algebra covers the qubit and qubit registers ($d=2,2^n$). General-dimension theorems are physics-owned articles; the qutrit boundary is in the informational sector of this category. An action, a carrier and a field are not written here.
 
 ## What the Article Does Not Claim
 
@@ -39,8 +39,8 @@ It does not derive Hilbert-space structure from the biquaternion algebra: $\math
 
 ## One-Sentence Version
 
-The category is the physical adaptation of the mathematics Part VI biquaternion information-theory series, stating the five operations of the formalism on the cone slice of $\mathbb{B}_{\Psi}$ and marking the frontier with Relativity, the Generic Model and mathematics.
+The category is the physical adaptation of the mathematics Part VI biquaternion information-theory series, stating the five operations of the formalism on the cone slice of $\mathbb{B}_{\Psi}$ and marking the frontier with Algebra, Relativity, the Generic Model and mathematics.
 
 ## What This Simplification Omits
 
-- The full frontier table's rows beyond the summary; the notation table; the longer statement of the frontier with Relativity and with the Generic Model.
+- The full frontier table's rows beyond the summary; the notation table; the longer statement of the frontier with the other categories.

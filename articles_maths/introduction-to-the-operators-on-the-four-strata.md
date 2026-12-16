@@ -4,11 +4,11 @@
 
 **The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$.
 
-Three operators carry the polar word $\tilde Q=\tilde Q_H\tilde Q_0$ on the algebra: the left multiplication $L_{\tilde Q}$, the right multiplication $R_{\tilde Q}$, and the two-sided operator $\mathrm{Sd}_{\tilde Q}=R_{\tilde Q^{*}}\circ L_{\tilde Q}$. This article states what they have in common: their definitions, their multiplicativity, the doubling rule that passes from the element to the two-sided operator, and the table of the four strata. It proves nothing about a particular sector. The values of the rank, the spectrum and the Jordan type on each sector belong to the four companion articles, and the reading of the two-sided operator in a frame belongs to the two Model articles.
+Three operators carry the polar word $\tilde Q=\tilde Q_H\tilde Q_0$ on the algebra: the left multiplication $L_{\tilde Q}$, the right multiplication $R_{\tilde Q}$, and the two-sided operator $\mathrm{Sd}_{\tilde Q}=R_{\tilde Q^{*}}\circ L_{\tilde Q}$. This article states what they have in common: their definitions, their multiplicativity, the doubling rule that passes from the element to the two-sided operator, and the table of the four strata. It proves nothing about a particular stratum. The values of the rank, the spectrum and the Jordan type on each stratum belong to the four companion articles, and the reading of the two-sided operator in a frame belongs to the two Model articles.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, the product $\vec e_x\vec e_y=\vec e_z$ and the squares $\vec e_k^{2}=-e_t$. The complex unit $i$ is central. The quaternionic norm is $N=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, and the vector form is $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$. The Hermitian conjugation is $\tilde X^{*}=\overline{\tilde X^{\natural}}$.
 
-**Forward pointers.** The operator theory of the two-sided operator, with its multiplicativity and its parameter modulo the central phase, is *The Hermitian Pair of Operators Acting on Two Sides*. Its reading in a frame is the congruence $X\mapsto MXM^{\dagger}$ of the entry model, and its operator reading is the composite $R_{\tilde Q^{*}}\circ L_{\tilde Q}$ of the frame-free article; the two readings agree by §*The Four Products $\lambda_i\bar\lambda_j$* of the same article. The six sector articles of this group are in the Further Reading: one one-sided and one two-sided operator article for each of the two values of $N$, four in all, and two exponential articles that read the same operators through the exponential. Inside each of the four, the two values of $B^{2}$ are two sections of one theory and not two theories: $N$ alone fixes the rank, the invertibility and the image, and $B^{2}$ alone fixes the eigenvalue count and the Jordan type.
+**Forward pointers.** The operator theory of the two-sided operator, with its multiplicativity and its parameter modulo the central phase, is *The Hermitian Pair of Operators Acting on Two Sides*. Its reading in a frame is the congruence $X\mapsto MXM^{\dagger}$ of the entry model, and its operator reading is the composite $R_{\tilde Q^{*}}\circ L_{\tilde Q}$ of the frame-free article; the two readings agree by §*The Four Products $\lambda_i\bar\lambda_j$* of the same article. The six strata articles of this group are in the Further Reading: one one-sided and one two-sided operator article for each of the two values of $N$, four in all, and two exponential articles that read the same operators through the exponential. Inside each of the four, the two values of $B^{2}$ are two sections of one theory and not two theories: $N$ alone fixes the rank, the invertibility and the image, and $B^{2}$ alone fixes the eigenvalue count and the Jordan type.
 
 **The two projectors of the algebra.** Two further operators belong to the same algebra of $\mathbb{C}$-linear endomorphisms, and they are not of the polar family: they are idempotent and they split every element into its centre and its vector part,
 
@@ -79,7 +79,7 @@ with $\tilde Q_0$ a rank-one partial isometry and $2a$ the non-zero singular val
 
 ## The four strata
 
-The sectors are indexed by the two vanishing conditions,
+The strata are indexed by the two vanishing conditions,
 
 $$
 \Sigma_{11}=\{N\neq0,\ B^{2}\neq0\},\quad
@@ -92,7 +92,7 @@ the first index recording $N\neq0$ and the second $B^{2}\neq0$. On $\Sigma_{11}$
 
 **The one-sided operators.**
 
-| sector | rank | spectrum | Jordan type | image of $L_{\tilde Q}$ | image of $R_{\tilde Q}$ |
+| stratum | rank | spectrum | Jordan type | image of $L_{\tilde Q}$ | image of $R_{\tilde Q}$ |
 |---|---|---|---|---|---|
 | $\Sigma_{11}$ | $4$ | $\lambda_+,\lambda_-$, each twice | diagonal, $\operatorname{diag}(\lambda_+,\lambda_+,\lambda_-,\lambda_-)$ | $\mathbb{B}$ | $\mathbb{B}$ |
 | $\Sigma_{10}^{\mathrm{s}}$ | $4$ | $Q_t$, algebraic multiplicity $4$, geometric $4$ | diagonal, $\operatorname{diag}(Q_t,Q_t,Q_t,Q_t)$ | $\mathbb{B}$ | $\mathbb{B}$ |
@@ -104,7 +104,7 @@ The two image columns differ on the null strata. On $\Sigma_{01}$ the planes $\t
 
 **The two-sided operator.**
 
-| sector | rank | spectrum | Jordan type | image |
+| stratum | rank | spectrum | Jordan type | image |
 |---|---|---|---|---|
 | $\Sigma_{11}$ | $4$ | $\lambda_i\bar\lambda_j$, $i,j\in\{+,-\}$ | semisimple, eigenvalues $\lambda_i\bar\lambda_j$ | $\mathbb{B}$ |
 | $\Sigma_{10}^{\mathrm{s}}$ | $4$ | $\lvert Q_t\rvert^{2}$, algebraic multiplicity $4$, geometric $4$ | diagonal, $\operatorname{diag}(\lvert Q_t\rvert^{2},\lvert Q_t\rvert^{2},\lvert Q_t\rvert^{2},\lvert Q_t\rvert^{2})$ | $\mathbb{B}$ |
@@ -112,11 +112,11 @@ The two image columns differ on the null strata. On $\Sigma_{01}$ the planes $\t
 | $\Sigma_{01}$ | $1$ | $\lvert\digamma_{\mathrm{scl}}\rvert^{2},0$, multiplicities $1,3$ | diagonal, $\operatorname{diag}(\lvert\digamma_{\mathrm{scl}}\rvert^{2},0,0,0)$ | the null line $\mathbb{C}P$, $P=\tilde Q\tilde Q^{*}/(4a^{2})$ |
 | $\Sigma_{00}$ | $1$ | $0$, algebraic multiplicity $4$, geometric $3$ | $J_2(0)\oplus0\oplus0$ | the null line $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ |
 
-The two tables are the whole sector theory in one page. Along each row the rank drops when $N=0$, and the Jordan type leaves the semisimple case when $B^{2}=0$; on the scalar line $\Sigma_{10}^{\mathrm{s}}$ the element is central and the operator is a scalar multiple of the identity, so the defective types belong to the Jordan part alone. Along each column the two-sided operator replaces the one-sided eigenvalue $\lambda_i$ by the product $\lambda_i\bar\lambda_j$, so it loses one factor of the spectrum.
+The two tables are the whole stratum theory in one page. Along each row the rank drops when $N=0$, and the Jordan type leaves the semisimple case when $B^{2}=0$; on the scalar line $\Sigma_{10}^{\mathrm{s}}$ the element is central and the operator is a scalar multiple of the identity, so the defective types belong to the Jordan part alone. Along each column the two-sided operator replaces the one-sided eigenvalue $\lambda_i$ by the product $\lambda_i\bar\lambda_j$, so it loses one factor of the spectrum.
 
 ## Summary
 
-The polar word carries three operators on the algebra: the left multiplication $L_{\tilde Q}$, the right multiplication $R_{\tilde Q}$, and the two-sided operator $\mathrm{Sd}_{\tilde Q}=R_{\tilde Q^{*}}L_{\tilde Q}$. All three are $\mathbb{C}$-linear; the one-sided maps are injective exactly on the invertibles, the two-sided operator is invertible exactly on the invertibles, and its kernel is the set of $\tilde X$ with $\tilde Q\tilde X\tilde Q^{*}=0$. The three are multiplicative, with the order reversed on the right and restored on the two-sided operator; the two-sided operator kills the central phase and squares the scale and the singular value. The four strata, indexed by $N$ and $B^{2}$, give the rank, the spectrum and the Jordan type of the three operators; the two-sided operator spectrum is the four products $\lambda_i\bar\lambda_j$. The operator theory of the two-sided operator, with its multiplicativity and its parameter modulo the central phase, is *The Hermitian Pair of Operators Acting on Two Sides*; its readings in a frame are the two Model articles; the six sector articles are the four operator articles and the two exponential articles in the Further Reading.
+The polar word carries three operators on the algebra: the left multiplication $L_{\tilde Q}$, the right multiplication $R_{\tilde Q}$, and the two-sided operator $\mathrm{Sd}_{\tilde Q}=R_{\tilde Q^{*}}L_{\tilde Q}$. All three are $\mathbb{C}$-linear; the one-sided maps are injective exactly on the invertibles, the two-sided operator is invertible exactly on the invertibles, and its kernel is the set of $\tilde X$ with $\tilde Q\tilde X\tilde Q^{*}=0$. The three are multiplicative, with the order reversed on the right and restored on the two-sided operator; the two-sided operator kills the central phase and squares the scale and the singular value. The four strata, indexed by $N$ and $B^{2}$, give the rank, the spectrum and the Jordan type of the three operators; the two-sided operator spectrum is the four products $\lambda_i\bar\lambda_j$. The operator theory of the two-sided operator, with its multiplicativity and its parameter modulo the central phase, is *The Hermitian Pair of Operators Acting on Two Sides*; its readings in a frame are the two Model articles; the six strata articles are the four operator articles and the two exponential articles in the Further Reading.
 
 ## Summary of Notation
 

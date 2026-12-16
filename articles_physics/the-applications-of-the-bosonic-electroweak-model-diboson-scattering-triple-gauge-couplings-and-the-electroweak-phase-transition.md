@@ -135,7 +135,7 @@ First, diboson scattering is fixed by the gauge quartic vertices, gauge exchange
 
 ## Standing
 
-The parent applications are [Diboson Scattering](diboson-scattering.html), [Triple Gauge Couplings](triple-gauge-couplings.html) and [The Electroweak Phase Transition](the-electroweak-phase-transition.html). The broken-basis density is [The Complete Lagrangian Density of the Bosonic Electroweak Model](the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html). The thermal article is [The Bosonic Electroweak Thermodynamics](the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition.html).
+The parent applications are *Diboson Scattering*, *Triple Gauge Couplings* and *The Electroweak Phase Transition*. The broken-basis density is [The Complete Lagrangian Density of the Bosonic Electroweak Model](the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html). The thermal article is [The Bosonic Electroweak Thermodynamics](the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition.html).
 
 ## Checks
 
@@ -162,7 +162,7 @@ At finite temperature the gauge-Higgs plasma restores the symmetry above $T_c\si
 
 ## Further Reading
 
-- [Diboson Scattering](diboson-scattering.html). The parent scattering analysis.
-- [Triple Gauge Couplings](triple-gauge-couplings.html). The parent coupling analysis.
+- *Diboson Scattering*. The parent scattering analysis.
+- *Triple Gauge Couplings*. The parent coupling analysis.
 - [The Bosonic Electroweak Thermodynamics](the-bosonic-electroweak-thermodynamics-the-gauge-higgs-plasma-and-the-electroweak-phase-transition.html). The thermal analysis.
 - [The Complete Lagrangian Density of the Bosonic Electroweak Model](the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html). The action used.

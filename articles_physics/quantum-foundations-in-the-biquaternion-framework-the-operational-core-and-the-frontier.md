@@ -1,11 +1,11 @@
-# __Quantum Foundations in the Biquaternion Framework: The Operational Core and the Frontier__
+# __Quantum Physics in the Biquaternion Framework: The Operational Core and the Frontier__
 
 ----> <a href="../articles_physics_simplified/quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
-**What this category is.** *Biquaternion Universe Quantum Foundations* states the quantum formalism on the arena that *Biquaternion Universe Relativity* defines: the Hermitian sector, its state slice, the Born pairing and the detailed one-system geometry are established in that category's informational-sector subsection, which follows this one in the menu, and are cited here, not re-derived. It is the physical adaptation of the mathematics series *Biquaternion Information Theory* (Part VI): the seven core articles on states, channels, measurements, registers, entropy inequalities, accessible information and protocols; the four thermal articles; and the three adapted asymptotic lifts. It writes no action, chooses no carrier, promotes no field: those belong to *Biquaternion Universe Generic Model*, which assumes this layer and restates none of it.
+**What this category is.** *Biquaternion Universe Quantum Physics* states the quantum formalism on the arena that *Biquaternion Universe Algebra* defines as the element and its sectors, and it opens with the informational-sector reading of that arena: the four spectral strata of the Hermitian slice, the state, the observable and the Born weight, and the detailed one-system geometry are established at the head of this category and are cited here, not re-derived. It is the physical adaptation of the mathematics series *Biquaternion Information Theory* (Part VI): the seven core articles on states, channels, measurements, registers, entropy inequalities, accessible information and protocols; the four thermal articles; and the three adapted asymptotic lifts. It writes no action, chooses no carrier, promotes no field: those belong to *Biquaternion Universe Generic Model*, which assumes this layer and restates none of it.
 
 **What is proved elsewhere and what is adapted here.** Every finite-dimensional statement has its proof in the mathematics corpus. The Part VI biquaternion series owns the finite-dimensional core; Part III `## Information Theory` owns the classical, asymptotic and operator-algebraic background. This category states the physical reading of those results, adds the numerical checks, and records which of its statements are the framework's and which are standard quantum information transcribed. No mathematics article depends on this category.
 
@@ -27,7 +27,7 @@ The core of the category is five statements, each read off one algebraic object.
 4. **Measurement.** A POVM is a resolution of $e_t$ by effects; its probabilities are the scalar-part pairing; a sharp measurement projects by an idempotent, which is the irreversible element of the algebra.
 5. **Composition.** The state of two systems lives in $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$, not in a larger copy of $\mathbb{B}$; the tensor product is the composition operation, the partial trace is the reduction, and entanglement is the failure of the composite to be a product.
 
-The detailed one-system geometry — the Bloch ball, the Bures and Fubini–Study metrics, the exceptional point, the Berry phase, the qutrit boundary — is stated in *Biquaternion Universe Relativity*, in the informational-sector subsection that follows this category in the menu, and is cited here, not repeated.
+The detailed one-system geometry — the Bloch ball, the Bures and Fubini–Study metrics, the exceptional point, the Berry phase, the qutrit boundary — is stated at the head of this category, in the informational-sector sections that precede the operational core, and is cited here, not repeated.
 
 ## The Frontier Table
 
@@ -62,9 +62,9 @@ The primary statements are in Part III (classical Shannon, asymptotic and modula
 | Channel | Completely positive trace-preserving map |
 | Informational sector | The Hermitian slice $\mathbb B_\Psi$ when the algebra is meant; the category and its menu subsection also use the phrase for the physics construction |
 
-## The Frontier with Relativity and with the Generic Model
+## The Frontier with the Other Categories
 
-- **Relativity.** The arena, the state space, the Born weight, the Bloch geometry, the Bures and Fubini–Study metrics, the exceptional point, the Berry phase, the generalized Bloch ball, the qutrit boundary and the Lorentz action on the ball are stated there and cited here. Quantum Foundations starts from them; neither category redefines the other's objects.
+- **Algebra and Relativity.** The element, its sectors, its carriers, its norms and its spectral strata belong to *Biquaternion Universe Algebra*. The Lorentz group in general and on the material sector belongs to *Biquaternion Universe Relativity*. The informational reading of the same group, together with the state space, the Born weight, the Bloch geometry, the Bures and Fubini–Study metrics, the exceptional point, the Berry phase, the generalized Bloch ball and the qutrit boundary, is stated in the informational-sector sections at the head of this category and is cited, not repeated, by the operational core.
 - **Generic Model.** The action, the Lagrangian, the promotion of a bracket to a commutator, the field equation, the fluid equations and the thermodynamic closure belong there. The five articles restored to its informational section state what the Generic Model adds to this layer: a source and a dynamics for the state, which the finite-dimensional formalism treats as kinematic.
 - **Mathematics.** Part III and Part VI are the proof primaries; this category links to them and never the reverse. The six mathematics-only lifts of the Part VI series (asymptotic tensor rank, spectral points, description length, method of types, Shearer's inequality, bit accounting) are not adapted here and are named as mathematics-only in the category comment.
 
@@ -99,5 +99,5 @@ The biquaternion series covers the qubit ($d=2$) and registers of qubits ($d=2^n
 - [Biquaternion Information Theory: States, Entropy and Relative Entropy](../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html), the proof primary of the finite-dimensional core.
 - [Information Theory: Entropy, Rate and Capacity](../articles_maths/information-theory-entropy-rate-and-capacity.html), the Part III general lead.
 - **Composition algebra primaries** (outside the information-theory series; they prove the framework statements used throughout the composition body): [The Tensor Product of Two Biquaternion Algebras](../articles_maths/the-tensor-product-of-two-biquaternion-algebras.html); [The Partial Trace Is a Sum of Corners: What a Multi-Factor Reduction Discards](../articles_maths/the-partial-trace-of-a-multi-qubit-register.html); [The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Factor Concurrence](../articles_maths/the-three-forms-on-the-square-of-two-qubits.html); [The Register Is a Peirce Family: $2^{n}$ Idempotents, $2^{n}$ Values, and the Binary Refinement](../articles_maths/the-register-is-a-peirce-family.html); [The Index Is the Tensor Factor: $S^{\otimes n}$, $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$, and the Count of Subsystems](../articles_maths/the-index-is-the-tensor-factor.html).
-- [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), the one-system arena in Relativity.
+- [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), the one-system arena in the informational sector.
 - [The Promotion](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html), the Generic Model's quantisation postulate.

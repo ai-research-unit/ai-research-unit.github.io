@@ -191,6 +191,6 @@ Above the bound the Higgs sector is strongly coupled, the tree-level expansion f
 
 ## Further Reading
 
-- [The Strong-Coupling Corner of the Electroweak Model](the-strong-coupling-corner-of-the-electroweak-model-the-higgs-quartic-and-the-unitarity-bound.html). The parent strong-coupling corner.
+- *The Strong-Coupling Corner of the Electroweak Model*. The parent strong-coupling corner.
 - [The Short-Wavelength Corner of the Bosonic Electroweak Model](the-short-wavelength-corner-of-the-bosonic-electroweak-model-the-scalar-the-longitudinal-mode-and-the-equivalence-theorem.html). The Goldstone amplitude growth.
 - [The Running of the Higgs Quartic](the-running-of-the-higgs-quartic-the-gauge-and-scalar-contributions-without-a-top-loop.html). The beta function without the top loop.

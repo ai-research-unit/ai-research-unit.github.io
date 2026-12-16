@@ -34,6 +34,8 @@
 
 <a href="../articles_physics_simplified/the-solutions-of-the-bosonic-electroweak-model-the-w-and-z-bosons-the-doublet-and-the-three-goldstones_simplified.html">The Solutions of the Bosonic Electroweak Model: The $W$ and $Z$ Bosons, the Doublet and the Three Goldstones (simplified)</a>
 
+<a href="../articles_physics_simplified/the-bosonic-w-and-z-bosons-two-masses-three-polarizations-and-no-fermions_simplified.html">The Bosonic $W$ and $Z$ Bosons: Two Masses, Three Polarizations and No Fermions (simplified)</a>
+
 <a href="../articles_physics_simplified/bosonic-electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses_simplified.html">Bosonic Electroweak Symmetry Breaking: The Doublet, the Potential and the Vector-Boson Masses (simplified)</a>
 
 <a href="../articles_physics_simplified/the-sphaleron-in-the-bosonic-electroweak-model-the-barrier-without-fermions_simplified.html">The Sphaleron in the Bosonic Electroweak Model: The Barrier Without Fermions (simplified)</a>

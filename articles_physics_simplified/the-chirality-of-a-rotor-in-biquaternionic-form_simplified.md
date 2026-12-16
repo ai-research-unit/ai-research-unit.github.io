@@ -1,42 +1,40 @@
-# __The Chirality of a Rotor in Biquaternionic Form — Simplified__
+# __The Chirality of a Rotor in Biquaternionic Form (simplified)__
 
 ----> <a href="../articles_physics/the-chirality-of-a-rotor-in-biquaternionic-form.html">Full version of this article</a>
-<!-- link to the full version of this article. -->
+<!-- link back to the full physics article, of which this is the simplified version. -->
 
-## What This Article Says
+**Claim.** The chirality of a rotor is the side on which it multiplies. A biquaternion has exactly three places in a product — left, right, both — and each is an operator built from the rotor alone. Left and right multiplications coincide only for a central scalar; their spaces have complex dimensions four, four and sum seven, with the centre as intersection. The polar factors are elements with two sides each, and the polar word decomposes the element that enters the slot, never the slot itself.
 
-**The chirality of a rotor is the side on which it multiplies.** A biquaternion can be put into a product on the left, on the right, or on both sides at once, and each of those three is an operator built from the rotor alone. That is the whole of chirality.
+**Symbols:** $\mathbb{B}$ the biquaternion algebra; $\tilde\Xi$ the Dirac field; $L(\tilde a)$, $R(\tilde b)$ left and right multiplication; $\mathrm{Sd}_{\tilde\Lambda}$ the two-sided action; $\tilde\Lambda$ a rotor in $\mathbb{B}^\times_1\cong SL(2,\mathbb{C})$.
 
-## The Three Actions
+## The Load-Bearing Ideas
 
-| action | what it does | the side | where it appears |
-|---|---|---|---|
-| left | $\tilde X\mapsto\tilde\Lambda\tilde X$ | left | the rotor on a field, and the propagation of the free equation |
-| right | $\tilde X\mapsto\tilde X\tilde\Lambda$ | right | a frame datum |
-| conjugation | $\tilde X\mapsto\tilde\Lambda\tilde X\tilde\Lambda^{-1}$ | both | the rotation of space |
+### 1. The three actions of one rotor
 
-The third is the first two together. **Space takes the third row and a field takes the first**, because a rotation must preserve the product of the algebra and a field is exactly an object that one element multiplies on one side alone.
+| action | definition | slot | where it appears |
+| --- | --- | --- | --- |
+| $L(\tilde\Lambda)$ | $\tilde X\mapsto\tilde\Lambda\tilde X$ | left | the rotor acting on a field, propagation of the free equation |
+| $R(\tilde\Lambda)$ | $\tilde X\mapsto\tilde X\tilde\Lambda$ | right | the bearing of a frame datum |
+| $\mathrm{Sd}_{\tilde\Lambda}$ | $\tilde X\mapsto\tilde\Lambda\tilde X\tilde\Lambda^{-1}$ | both | the rotation of space |
 
-**Left and right never agree on a rotor.** They agree only for a central number. The left multiplications have four complex dimensions, the right multiplications four, their sum seven, and they meet in the one dimension of the centre.
+The third is the composite $\mathrm{Sd}_{\tilde\Lambda}=L(\tilde\Lambda)R(\tilde\Lambda^{-1})$, because the slots commute. Space takes the two-sided row and a field takes the left row: an object one element multiplies on one side alone. A rotation must be two-sided because a relabelling must preserve the product, and one-sided multiplication is multiplicative only for the identity.
 
-## The Polar Factors, Kept
+### 2. Left and right are different operators
 
-**The polar factors.** The modulus, the phase, the Hermitian factor and the unit quaternion are elements of the algebra, each with a left action and a right action, and the polar word is a theorem about the element. The modulus and the phase are central, so their two actions coincide. The unit quaternion is the compact factor, and the spin label $\tfrac12$ is a label of that compact group. The Hermitian factor is the datum of a frame. All of them are good objects. **The polar word decomposes the element that goes into the slot, never the slot.**
+$L(\tilde a)=R(\tilde a)$ holds exactly when $\tilde a$ is a central scalar. The left multiplications form a complex four-dimensional subspace of the operator algebra, the right multiplications another; their sum is seven-dimensional and their intersection is the one complex dimension of the centre. For every rotor that is not a number the two sides are distinct operators.
 
-**The pair $\rho,\bar\rho$.** The defining representation and its Hermitian dual are inequivalent over the complex numbers and are joined by an antilinear map built from the star. That is a theorem about the pairings a mass needs, and it is not a statement about a side.
+### 3. The polar factors
 
-## Consequences
+Every invertible element factors as $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$: a modulus, a phase, a Hermitian positive factor of norm one and a unit real quaternion. Each factor is an element with a left and a right action. The modulus and phase are central, so their two actions coincide. The unit quaternion generates $S^3=\mathrm{Spin}(3)$ and carries the spin label $\tfrac12$; the Hermitian factor is the datum of a frame. The factors are good objects and none of them is a chirality.
 
-A left-acting gauge group applies one operator to the field, and that operator has one slot only: it sees no side to distinguish, so a chiral gauge action is not available in this form. A mass that distinguished sides would need a right multiplication; a mass coefficient that is a number has none, so it acts alike on the two sides of the equation.
+### 4. The pair $\rho,\bar\rho$
 
-## One Sentence
+The defining representation and its Hermitian dual agree on the compact group and are inequivalent over $\mathbb{C}$; the equivalence that exists is antilinear and built from the star. That is a theorem about the pairings a mass needs, not a statement about a side.
 
-Chirality is the side on which the rotor multiplies: left for a field, both for space, right for a frame datum. The polar factors are elements with two sides each.
+### 5. What the algebra does not supply
 
-## Where to Read More
+A left-acting group applies $L(g)$ to the field, and $L(g)$ has one slot only: a chiral gauge action is not available in this form. A mass that distinguished sides would need a right multiplication; a central number has none, so a number mass acts alike on the two sides of the equation.
 
-- [The Chirality of a Rotor in Biquaternionic Form](../articles_physics/the-chirality-of-a-rotor-in-biquaternionic-form.html), the full article, with the proofs and the tables of residuals.
-- [Chirality Is a Side of the Rotor](../articles_maths/chirality-is-a-side-of-the-rotor.html), for the mathematics.
-- [From the Spin Group to the Spin of a Single Rotor](../articles_maths/from-the-spin-group-to-the-spin-of-a-single-rotor.html), for why a rotation must be two-sided and a field cannot be.
-- [Chiral Fermions in the Biquaternion Framework](../articles_physics/chiral-fermions-in-the-biquaternion-framework.html), for the chiral gauge wall.
-- [Biquaternion Physical Interpretation of Operator Chirality](../articles_physics/biquaternion-physical-interpretation-of-operator-chirality.html), for the sides in a field equation.
+## What This Simplification Omits
+
+The verification table (Frobenius residuals, dimensions, the minimum gap between $L$ and $R$ on non-central rotors), the double-cover remark, the source-level derivation and the full further reading are in the [full article](../articles_physics/the-chirality-of-a-rotor-in-biquaternionic-form.html).

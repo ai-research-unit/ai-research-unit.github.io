@@ -6,7 +6,7 @@
 
 **Why it is the same statement.** This is the in-depth matrix reading of [The Spin-One Anti-Hermitian Subspace and the strata of N and Spectral Regularity](the-spin-one-anti-hermitian-subspace-and-the-strata-of-n-and-spectral-regularity.html). There the closures are $\mathfrak{k}$ and $\mathbb{R}(ie_t)\oplus\mathfrak{k}$ with the predicates $N$ and $B^2$; here they are $\mathfrak{su}(2)$ and $\mathfrak{u}(2)$ with the predicates $\det$ and $\Delta$. The statements are the same statements, and only the writing is new.
 
-**What the article proves.** In this order. That on the carrier the two predicates vanish together, so the carrier meets two sectors. The sector table of the carrier. That on the closure the two predicates separate, and the closure meets all four. The witnesses. The orbit-space picture, in which the sector is read from the pair $(\lambda,|v|)$ in a half-plane. That the closure meets $\Sigma_{10}$ only in scalar matrices and contains no non-zero nilpotent. The comparison with the other two closures.
+**What the article proves.** In this order. That on the carrier the two predicates vanish together, so the carrier meets two strata. The stratum table of the carrier. That on the closure the two predicates separate, and the closure meets all four. The witnesses. The orbit-space picture, in which the stratum is read from the pair $(\lambda,|v|)$ in a half-plane. That the closure meets $\Sigma_{10}$ only in scalar matrices and contains no non-zero nilpotent. The comparison with the other two closures.
 
 **What the article does not do.** It does not treat either predicate on its own, which are [The Spin-One Anti-Hermitian Subspace and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-n-norm-regularity-in-m2c.html) and [The Spin-One Anti-Hermitian Subspace and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-spectral-regularity-in-m2c.html).
 
@@ -16,7 +16,7 @@
 
 **Letters.** $\lambda$ the trace coordinate, $v$ the carrier coordinates, $r=|v|$.
 
-## The Carrier: Two Sectors
+## The Carrier: Two Strata
 
 **The two predicates coincide.** On $\mathfrak{su}(2)$,
 $$
@@ -26,18 +26,18 @@ Both vanish exactly at $v=0$. The constant of proportionality is $-4$, and no va
 
 **The table.**
 
-| sector | condition on $v$ | intersection | $\dim_\mathbb{R}$ |
+| stratum | condition on $v$ | intersection | $\dim_\mathbb{R}$ |
 |---|---|---|---|
 | $\Sigma_{11}$ | $v\neq0$ | $\mathfrak{su}(2)\setminus\{0\}$ | $3$ |
 | $\Sigma_{10}$ | impossible | $\varnothing$ | — |
 | $\Sigma_{01}$ | impossible | $\varnothing$ | — |
 | $\Sigma_{00}$ | $v=0$ | $\{0\}$ | $0$ |
 
-**Why the mixed sectors are empty.** They are defined by the disagreement of the two predicates, and on the carrier the two agree.
+**Why the mixed strata are empty.** They are defined by the disagreement of the two predicates, and on the carrier the two agree.
 
 **The spectrum on the carrier.** $\{\pm i|v|\}$, distinct for $v\neq0$: invertible with a separated spectrum.
 
-**The carrier is the positive one.** It is the only one of the three carriers on which both predicates are definite; the sector test there is the test of a length.
+**The carrier is the positive one.** It is the only one of the three carriers on which both predicates are definite; the stratum test there is the test of a length.
 
 ## The Closure: four strata
 
@@ -49,7 +49,7 @@ The second sees $v$ alone; the first sees the difference of the two squares.
 
 **The table.**
 
-| sector | condition on $(\lambda,v)$ | intersection | $\dim_\mathbb{R}$ |
+| stratum | condition on $(\lambda,v)$ | intersection | $\dim_\mathbb{R}$ |
 |---|---|---|---|
 | $\Sigma_{11}$ | $v\neq0$, $\lvert v\rvert\neq\lvert\lambda\rvert$ | off both loci | $4$ |
 | $\Sigma_{10}$ | $v=0$, $\lambda\neq0$ | $\mathbb{R}(i\mathrm I_2)\setminus\{0\}$ | $1$ |
@@ -58,7 +58,7 @@ The second sees $v$ alone; the first sees the difference of the two squares.
 
 **The witnesses.** Verified:
 
-| witness | $\det$ | $\Delta$ | sector |
+| witness | $\det$ | $\Delta$ | stratum |
 |---|---|---|---|
 | $2i\mathrm I_2+E_1$ | $-3$ | $-4$ | $\Sigma_{11}$ |
 | $i\mathrm I_2$ | $-1$ | $0$ | $\Sigma_{10}$ |
@@ -69,24 +69,24 @@ The second sees $v$ alone; the first sees the difference of the two squares.
 
 **The degenerate locus is the line.** $\Delta=0$ is $v=0$, the trace line $\mathbb{R}(i\mathrm I_2)$.
 
-## The Sector Reads Two Numbers
+## The Stratum Reads Two Numbers
 
 **The pair.** On the closure both predicates are functions of $(\lambda,r)$ with $r=|v|$:
 $$
 \det=r^2-\lambda^2,\qquad \Delta=-4r^2 .
 $$
-The pair labels the unitary orbits, so the sector is a function of the orbit.
+The pair labels the unitary orbits, so the stratum is a function of the orbit.
 
 **The picture.** In the half-plane $\{(\lambda,r):r\ge0\}$ the vanishing of $\Delta$ is the line $r=0$, the vanishing of $\det$ is the V $r=|\lambda|$, and the two cross at the origin. The line and the V cut the half-plane into eight connected pieces, and the pieces collect into the four strata:
 
-| piece | sector |
+| piece | stratum |
 |---|---|
 | the origin | $\Sigma_{00}$ |
 | the two rays of $r=0$ away from the origin | $\Sigma_{10}$ |
 | the two rays of the V away from the origin | $\Sigma_{01}$ |
 | the three open pieces | $\Sigma_{11}$ |
 
-**The reading.** Eight pieces and four strata: a sector is a pair of truth values and not a connected set.
+**The reading.** Eight pieces and four strata: a stratum is a pair of truth values and not a connected set.
 
 ## Two Singular Facts About the Closure
 
@@ -104,7 +104,7 @@ the scalar stratum only.
 
 ## The Closure Meets All Four
 
-| space | $\dim_\mathbb{R}$ | sectors met |
+| space | $\dim_\mathbb{R}$ | strata met |
 |---|---|---|
 | centre $\mathbb{C}\mathrm I_2$ | $2$ | $\Sigma_{10}$, $\Sigma_{00}$ |
 | plane $\mathbb{C}P$ | $2$ | $\Sigma_{01}$, $\Sigma_{00}$ |
@@ -115,7 +115,7 @@ In the potency names $\mathfrak{u}(2)$ is the only proper closure that meets the
 
 **Why the closure and not a carrier.** On each carrier the two conditions are dependent: on the centre $\Delta$ vanishes identically, on the plane $\det$ does, and on the carrier they are proportional. Four cells need two independent conditions, and the closure supplies them.
 
-**The two loci cross once.** The null cone and the trace line meet at the origin alone, which is why the count of sectors is four and not fewer.
+**The two loci cross once.** The null cone and the trace line meet at the origin alone, which is why the count of strata is four and not fewer.
 
 ## Worked Example
 
@@ -127,7 +127,7 @@ In the potency names $\mathfrak{u}(2)$ is the only proper closure that meets the
 
 ## Where $n=2$ Differs
 
-**The orbit space.** At $n=2$ the orbit space of the conjugation on $\mathfrak{u}(2)$ is the half-plane of the pair $(\lambda,r)$, and the sector picture is a half-plane cut by a line and a V. At order $n$ the orbit invariants are the $n$ eigenvalues on the imaginary axis, the orbit space has dimension $n-1$, and the two loci are two hypersurfaces in it; the count of connected pieces grows with $n$.
+**The orbit space.** At $n=2$ the orbit space of the conjugation on $\mathfrak{u}(2)$ is the half-plane of the pair $(\lambda,r)$, and the stratum picture is a half-plane cut by a line and a V. At order $n$ the orbit invariants are the $n$ eigenvalues on the imaginary axis, the orbit space has dimension $n-1$, and the two loci are two hypersurfaces in it; the count of connected pieces grows with $n$.
 
 **The absence of nilpotents.** At $n=2$ a non-zero nilpotent in the skew space is impossible. At order $n$ the same argument holds with the sum of $n$ squares, and the skew space of a real form of signature $(p,q)$ does contain non-zero nilpotents when both $p$ and $q$ are positive; the real skew matrices are the case where none occurs.
 
@@ -137,7 +137,7 @@ In the potency names $\mathfrak{u}(2)$ is the only proper closure that meets the
 
 On the carrier $\det=|v|^2$ and $\Delta=-4|v|^2$ vanish together, so the carrier meets only $\Sigma_{11}$ away from the origin and $\Sigma_{00}$ at it. On the closure $\det=|v|^2-\lambda^2$ and $\Delta=-4|v|^2$ separate, and all four strata occur: the open rest in $\Sigma_{11}$, the trace line minus the origin in $\Sigma_{10}$, the null cone minus its apex in $\Sigma_{01}$, and the origin in $\Sigma_{00}$, of real dimensions $4,1,3,0$.
 
-The closure meets $\Sigma_{10}$ in scalar matrices alone and contains no non-zero nilpotent, since $A^2=-(\lambda^2+|v|^2)\mathrm I_2+2i\lambda(v\cdot E)$. In the orbit half-plane the sector is read from the pair $(\lambda,|v|)$ cut by the line $r=0$ and the V $r=|\lambda|$.
+The closure meets $\Sigma_{10}$ in scalar matrices alone and contains no non-zero nilpotent, since $A^2=-(\lambda^2+|v|^2)\mathrm I_2+2i\lambda(v\cdot E)$. In the orbit half-plane the stratum is read from the pair $(\lambda,|v|)$ cut by the line $r=0$ and the V $r=|\lambda|$.
 
 ## Summary of Notation
 
@@ -147,7 +147,7 @@ The closure meets $\Sigma_{10}$ in scalar matrices alone and contains no non-zer
 | $\mathfrak{u}(2)=\mathbb{R}(i\mathrm I_2)\oplus\mathfrak{su}(2)$ | the closure |
 | $\lambda,\ v,\ r=\lvert v\rvert$ | the orbit coordinates of the closure |
 | $\Delta=\tau^2-4\det$ | the discriminant, $-4\lvert v\rvert^2$ |
-| $\Sigma_{ij}$ | the sector with $\det\neq0$ for $i=1$ and $\Delta\neq0$ for $j=1$ |
+| $\Sigma_{ij}$ | the stratum with $\det\neq0$ for $i=1$ and $\Delta\neq0$ for $j=1$ |
 
 ## Further Reading
 

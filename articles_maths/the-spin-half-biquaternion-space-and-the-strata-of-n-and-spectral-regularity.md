@@ -10,13 +10,13 @@ This article places all three levels in the four strata cut by the two predicate
 and the difference is the content of the article. On the plane the norm vanishes everywhere, so the plane meets $\Sigma_{01}$ away from the origin
 and $\Sigma_{00}$ at the origin, and nothing else. On an ideal the same holds with one change: the elements whose scalar coordinate vanishes
 form a real plane of square-zero elements, and that plane is the part of $\Sigma_{00}$ the ideal contains. On the algebra all four
-sectors are met, and the reason is that the algebra is the algebra.
+strata are met, and the reason is that the algebra is the algebra.
 
 The case of the whole algebra supplies the sharpest statement of the article. Inside the algebra the norm is the pairing of the two components,
-$N(X_++X_-)=2B(X_+,X_-)$, so the first index of the sector is decided by whether the two components pair at all, and the second index is decided by
+$N(X_++X_-)=2B(X_+,X_-)$, so the first index of the stratum is decided by whether the two components pair at all, and the second index is decided by
 $B^{2}$ separately. The two indices therefore come from two different places, which is why the four combinations all occur.
 
-The predicates, the sectors and the strata are defined in *Relations between the N Norm and Spectral Regularity and Degeneracy*, and the definitions
+The predicates, the strata and the strata are defined in *Relations between the N Norm and Spectral Regularity and Degeneracy*, and the definitions
 are repeated below. The spaces themselves are *Introduction to the Spin-Half Biquaternion Space*. The two predicates taken one at a time are *The
 Spin-Half Biquaternion Space and N Norm Regularity* and *The Spin-Half Biquaternion Space and Spectral Regularity*.
 
@@ -52,7 +52,7 @@ The zero loci are the **null cone** $\mathcal N=\{N=0\}$ and the **spectral-dege
 **Definition (the four strata).** For $i,j\in\{0,1\}$ the stratum $\Sigma_{ij}$ is the set of elements with $N\neq0$ if $i=1$ and $N=0$ if $i=0$,
 and with $B^{2}\neq0$ if $j=1$ and $B^{2}=0$ if $j=0$.
 
-| sector | conditions | name |
+| stratum | conditions | name |
 |---|---|---|
 | $\Sigma_{11}$ | $N\neq0$, $B^{2}\neq0$ | doubly regular |
 | $\Sigma_{10}$ | $N\neq0$, $B^{2}=0$ | norm-regular, spectrally degenerate |
@@ -62,11 +62,11 @@ and with $B^{2}\neq0$ if $j=1$ and $B^{2}=0$ if $j=0$.
 **Lemma (a vanishing predicate collapses the partition).** If $N$ vanishes on a subset $W$ then $W\subseteq\Sigma_{01}\cup\Sigma_{00}$, and $W$ meets
 neither $\Sigma_{11}$ nor $\Sigma_{10}$.
 
-*Proof.* The first index is $0$ at every point of $W$; the second index is free, which leaves the two sectors named.
+*Proof.* The first index is $0$ at every point of $W$; the second index is free, which leaves the two strata named.
 
 The lemma settles the plane and the ideals at one stroke, since both lie in $\mathcal N$.
 
-## The Carrier: The Plane and the Sectors
+## The Carrier: The Plane and the Strata
 
 **The plane and its coordinates.** The idempotent of the axis is $\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})=\tfrac12(e_t+i\vec u_{\mathrm r})$, and the plane is
 
@@ -97,35 +97,35 @@ the squared length of the axis.
 
 **Theorem.** $\Sigma(\vec u_{\mathrm r})\cap\Sigma_{11}=\varnothing$.
 
-*Proof.* The sector requires $N\neq0$ and the norm vanishes on the plane.
+*Proof.* The stratum requires $N\neq0$ and the norm vanishes on the plane.
 
 ### The stratum $\Sigma_{10}$
 
 **Theorem.** $\Sigma(\vec u_{\mathrm r})\cap\Sigma_{10}=\varnothing$.
 
-*Proof.* The sector requires $N\neq0$, and the norm vanishes on the plane. The exclusion is the same one as for $\Sigma_{11}$, read on the other
+*Proof.* The stratum requires $N\neq0$, and the norm vanishes on the plane. The exclusion is the same one as for $\Sigma_{11}$, read on the other
 index.
 
-**Remark (the two exclusions are one).** The two regular sectors differ in the second index and agree in the first, so a subset on which the norm
+**Remark (the two exclusions are one).** The two regular strata differ in the second index and agree in the first, so a subset on which the norm
 vanishes misses both. The plane misses the whole of the regular part of the algebra and none of its degenerate part.
 
 ### The stratum $\Sigma_{01}$
 
-**Theorem.** The intersection with the sector is the plane minus its origin:
+**Theorem.** The intersection with the stratum is the plane minus its origin:
 
 $$
 \Sigma(\vec u_{\mathrm r})\cap\Sigma_{01}=\{\lambda\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}):\lambda\neq0\}.
 $$
 
-*Proof.* On the plane $N=0$, so the first index is $0$ and the sector is decided by the second. The value is $B^{2}=-\lambda^{2}/4$, which vanishes
+*Proof.* On the plane $N=0$, so the first index is $0$ and the stratum is decided by the second. The value is $B^{2}=-\lambda^{2}/4$, which vanishes
 exactly at $\lambda=0$.
 
 **Corollary (the spectrum of an element of the plane).** For $\lambda\neq0$ the spectrum is $\{0,\lambda\}$, with distinct eigenvalues, and the
 element is a zero divisor with a full eigenbasis.
 
-**Remark (the carrier lies in one sector).** The punctured plane is contained in a single sector, and its sector is the one in which the norm fails
+**Remark (the carrier lies in one stratum).** The punctured plane is contained in a single stratum, and its stratum is the one in which the norm fails
 and the spectrum survives. The claim is not that the plane is special among the planes, since the same holds at every axis; it is that the carrier
-is the cleanest inhabitant of $\Sigma_{01}$, and the sector is named for the pattern it shows.
+is the cleanest inhabitant of $\Sigma_{01}$, and the stratum is named for the pattern it shows.
 
 ### The stratum $\Sigma_{00}$
 
@@ -138,14 +138,14 @@ the spectral-degenerate cone. The two cones meet the plane in a line and in a po
 
 **The intersections in one table.**
 
-| sector | condition on $\lambda$ | intersection | dimension over $\mathbb{R}$ |
+| stratum | condition on $\lambda$ | intersection | dimension over $\mathbb{R}$ |
 |---|---|---|---|
 | $\Sigma_{11}$ | impossible, $N=0$ | $\varnothing$ | — |
 | $\Sigma_{10}$ | impossible, $N=0$ | $\varnothing$ | — |
 | $\Sigma_{01}$ | $\lambda\neq0$ | $\mathbb{C}^{\times}\tilde\Pi_{\mathrm{id},+}$ | $2$ |
 | $\Sigma_{00}$ | $\lambda=0$ | $\{0\}$ | $0$ |
 
-## The First Closure: The Ideal and the Sectors
+## The First Closure: The Ideal and the Strata
 
 **The space and its coordinates.** The ideal is $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, of real dimension $4$,
 with the complex basis $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}$. An element is
@@ -167,7 +167,7 @@ $$
 eigenvalues have product $N(Y)=0$ and sum $2Q_t(Y)$, so they are $0$ and $2Q_t(Y)$; the discriminant identity
 $(\lambda_1-\lambda_2)^{2}=-4B^{2}$ then reads $4Q_t(Y)^{2}=-4B^{2}(Y)$, whence $B^{2}=-Q_t^{2}$.
 
-**Corollary (one number decides the sector).** Inside an ideal the sector of an element is decided by the single complex number $Q_t(Y)$: the
+**Corollary (one number decides the stratum).** Inside an ideal the stratum of an element is decided by the single complex number $Q_t(Y)$: the
 element lies in $\Sigma_{01}$ when $Q_t(Y)\neq0$ and in $\Sigma_{00}$ when $Q_t(Y)=0$.
 
 ### The stratum $\Sigma_{11}$
@@ -196,7 +196,7 @@ $$
 
 *Proof.* On the ideal $N=0$ and $B^{2}=-Q_t^{2}$, so the second index is $1$ exactly when $Q_t\neq0$.
 
-**Corollary (what the sector adds).** The part of the ideal in $\Sigma_{01}$ is the complement of the complex line $\mathbb{C}\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}$,
+**Corollary (what the stratum adds).** The part of the ideal in $\Sigma_{01}$ is the complement of the complex line $\mathbb{C}\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}$,
 which is a real plane, and it is non-empty and open in the ideal.
 
 ### The stratum $\Sigma_{00}$
@@ -229,17 +229,17 @@ and no member of one family is a member of the other.
 
 **The intersections in one table.**
 
-| sector | condition on $\alpha$ | intersection | dimension over $\mathbb{R}$ |
+| stratum | condition on $\alpha$ | intersection | dimension over $\mathbb{R}$ |
 |---|---|---|---|
 | $\Sigma_{11}$ | impossible, $N=0$ | $\varnothing$ | — |
 | $\Sigma_{10}$ | impossible, $N=0$ | $\varnothing$ | — |
 | $\Sigma_{01}$ | $\alpha\neq0$ | the ideal minus a plane | $4$ |
 | $\Sigma_{00}$ | $\alpha=0$ | $\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$ | $2$ |
 
-## The Second Closure: The Algebra and the Sectors
+## The Second Closure: The Algebra and the Strata
 
 **The space.** The algebra is the sum $\mathbb{B}=S_+(\vec u_{\mathrm r})\oplus S_-(\vec u_{\mathrm r})$, and as a set it is the whole algebra.
-Since the sectors partition the algebra, the algebra meets all four of them.
+Since the strata partition the algebra, the algebra meets all four of them.
 The four are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent stratums, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. What the coordinates add is a description of each
 intersection, and that description is the content of this section.
 
@@ -265,10 +265,10 @@ $$
 
 It is open and dense in the algebra, of real dimension $8$, and its complement is the union of the two cones, of real codimension $2$.
 
-*Proof.* The first equality is the definition of the sector and the second is the theorem above. The two cones are the zero loci of non-zero
+*Proof.* The first equality is the definition of the stratum and the second is the theorem above. The two cones are the zero loci of non-zero
 polynomials in four complex variables, so their union is a complex hypersurface, and its complement is open, dense and of real dimension $8$.
 
-**Witness.** The element $e_t+2\vec e_x$ has $N=1+4=5$ and $B^{2}=4$, so it lies in the sector.
+**Witness.** The element $e_t+2\vec e_x$ has $N=1+4=5$ and $B^{2}=4$, so it lies in the stratum.
 
 ### The stratum $\Sigma_{10}$
 
@@ -284,7 +284,7 @@ It is of real dimension $6$, and it consists of invertible elements with a repea
 coincide, by the criterion of the spectral predicate.
 
 **Witness.** The identity $e_t$ has $N=1$ and $B^{2}=0$, and its components are the two idempotents, which pair to $\tfrac12$. So $e_t=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}$
-is the simplest element of the sector, and it is the element on which the first index survives and the second fails.
+is the simplest element of the stratum, and it is the element on which the first index survives and the second fails.
 
 ### The stratum $\Sigma_{01}$
 
@@ -298,7 +298,7 @@ It is of real dimension $6$ and it contains the punctured plane and the two idea
 
 *Proof.* The first index is $0$ by the vanishing of the pairing and the second is $1$ by the non-vanishing of $B^{2}$.
 
-**Witness.** The idempotent $\tilde\Pi_{\mathrm{id},+}$ has $N=0$ and $B^{2}=-\tfrac14$, so it lies in the sector, and it is one of its two pure components.
+**Witness.** The idempotent $\tilde\Pi_{\mathrm{id},+}$ has $N=0$ and $B^{2}=-\tfrac14$, so it lies in the stratum, and it is one of its two pure components.
 
 ### The stratum $\Sigma_{00}$
 
@@ -310,14 +310,14 @@ $$
 
 the origin together with the nonzero pure nilpotents, of real dimension $4$.
 
-*Proof.* The sector is $\{N=0,B^{2}=0\}$, which forces $Q_t=0$ and $\vec Q^{2}=0$, and these two conditions are equivalent to $X^{2}=0$.
+*Proof.* The stratum is $\{N=0,B^{2}=0\}$, which forces $Q_t=0$ and $\vec Q^{2}=0$, and these two conditions are equivalent to $X^{2}=0$.
 
-**Witness.** The element $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ is a nonzero pure nilpotent, so its square vanishes and it lies in the sector; it is at once the
-generator of the degenerate plane of the ideal and a member of the sector of the doubly degenerate elements.
+**Witness.** The element $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ is a nonzero pure nilpotent, so its square vanishes and it lies in the stratum; it is at once the
+generator of the degenerate plane of the ideal and a member of the stratum of the doubly degenerate elements.
 
 **The intersections in one table.**
 
-| sector | condition in the coordinates | intersection | dimension over $\mathbb{R}$ |
+| stratum | condition in the coordinates | intersection | dimension over $\mathbb{R}$ |
 |---|---|---|---|
 | $\Sigma_{11}$ | $B(X_+,X_-)\neq0$, $B^{2}\neq0$ | open dense set | $8$ |
 | $\Sigma_{10}$ | $B(X_+,X_-)\neq0$, $B^{2}=0$ | invertible elements with a repeated eigenvalue | $6$ |
@@ -326,10 +326,10 @@ generator of the degenerate plane of the ideal and a member of the sector of the
 
 ## The Pairing Decides the First Index
 
-**The statement.** The first index of the sector is the vanishing or the non-vanishing of the pairing of the two components, and the second is
+**The statement.** The first index of the stratum is the vanishing or the non-vanishing of the pairing of the two components, and the second is
 the vanishing or the non-vanishing of $B^{2}$. Neither index refers to the other, and the four combinations are the four strata.
 
-**Why the pairing alone is not enough.** A reader might expect the norm to decide the sector, since it decides invertibility. It decides one of the
+**Why the pairing alone is not enough.** A reader might expect the norm to decide the stratum, since it decides invertibility. It decides one of the
 two indices only, and the other is free. The elements $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ have the same first index, both being null, and
 different second indices, $-\tfrac14$ and $0$. The elements $e_t$ and $e_t+2\vec e_x$ have the same first index, both being invertible, and different
 second indices, $0$ and $4$. Neither index is a function of the other.
@@ -351,9 +351,9 @@ and $\operatorname{Ad}_u$ carries each of the four intersections of this article
 
 *Proof.* The conjugation by a unitary element is an automorphism of the algebra, so it carries an idempotent to an idempotent and a left ideal to a left ideal; it
 carries $\vec u_{\mathrm r}$ to $\vec u_{\mathrm r}'$, so it carries the idempotent of one axis to the idempotent of the other. Both predicates are
-invariant under it, by multiplicativity of the norm and invariance of the trace, so the sectors are preserved.
+invariant under it, by multiplicativity of the norm and invariance of the trace, so the strata are preserved.
 
-**Corollary.** The number of sectors met, the dimensions of the intersections and the strata they occupy do not depend on the axis. The family of
+**Corollary.** The number of strata met, the dimensions of the intersections and the strata they occupy do not depend on the axis. The family of
 splittings of the algebra is infinite and its sectorial description is one description.
 
 **Remark (what the invariance does not say).** The invariance is under conjugation, which is the action of the group on the algebra. It does not say
@@ -362,15 +362,15 @@ first closure exists.
 
 ## The Three Levels Compared
 
-| level | dimension over $\mathbb{R}$ | sectors met | $\Sigma_{11}$ | $\Sigma_{10}$ | $\Sigma_{01}$ | $\Sigma_{00}$ |
+| level | dimension over $\mathbb{R}$ | strata met | $\Sigma_{11}$ | $\Sigma_{10}$ | $\Sigma_{01}$ | $\Sigma_{00}$ |
 |---|---|---|---|---|---|---|
 | plane $\Sigma$ | $2$ | two | $\varnothing$ | $\varnothing$ | $\mathbb{C}^{\times}\tilde\Pi_{\mathrm{id},+}$ | $\{0\}$ |
 | ideal $S_+$ | $4$ | two | $\varnothing$ | $\varnothing$ | $Q_t\neq0$ | $\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$ |
 | the algebra $\mathbb{B}$ | $8$ | four | open dense | $B^{2}=0$, pairing nonzero | null minus apex | nilpotent cone |
 
-**Remark (the count grows with the level).** The plane meets two sectors, the ideal meets the same two with a larger doubly degenerate part, and
+**Remark (the count grows with the level).** The plane meets two strata, the ideal meets the same two with a larger doubly degenerate part, and
 the algebra meets all four. The growth is not a growth in dimension alone: the first closure keeps the norm vanished and only enlarges the part
-of $\Sigma_{00}$, while the second closure restores the norm and with it the two regular sectors.
+of $\Sigma_{00}$, while the second closure restores the norm and with it the two regular strata.
 
 **Remark (the degenerate part grows first).** Between the plane and the ideal the doubly degenerate part jumps from a point to a real plane, and the
 stratum $\Sigma_{01}$ loses exactly that plane. The ideal is therefore the level at which the square-zero elements become a space of their own.
@@ -378,8 +378,8 @@ stratum $\Sigma_{01}$ loses exactly that plane. The ideal is therefore the level
 ## Summary
 
 The spin-half family has three levels, and this article places each in the four strata. On the plane the norm vanishes identically and the square of
-the vector part is $-Q_t^{2}$, so the punctured plane lies in $\Sigma_{01}$, the origin lies in $\Sigma_{00}$, and the two regular sectors are met
-by nothing. On an ideal the same two sectors occur, the elements with a vanishing scalar coordinate forming the real plane
+the vector part is $-Q_t^{2}$, so the punctured plane lies in $\Sigma_{01}$, the origin lies in $\Sigma_{00}$, and the two regular strata are met
+by nothing. On an ideal the same two strata occur, the elements with a vanishing scalar coordinate forming the real plane
 $\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, which is exactly the set of square-zero elements of the ideal. On the algebra all four strata are met, because
 the algebra is the algebra.
 
@@ -387,7 +387,7 @@ The reading on the whole algebra is what distinguishes the two indices. The norm
 whether the components pair and the second asks whether $B^{2}$ survives; the four combinations are the four strata, and the stratum $\Sigma_{10}$ is
 the one in which an invertible element has a repeated eigenvalue whose norm survives.
 
-Both predicates are invariant under scaling by a nonzero complex scalar and under conjugation by a unitary element, so the sector belongs to the
+Both predicates are invariant under scaling by a nonzero complex scalar and under conjugation by a unitary element, so the stratum belongs to the
 orbit, and a unitary element carrying one axis to another carries the four intersections of the algebra at one axis to those at the other. The description is therefore the same at every
 axis.
 
@@ -397,11 +397,11 @@ axis.
 | --- | --- |
 | the family | Three levels: the plane, the ideal that plane generates, and the sum of the two ideals. Each level has its own answer. |
 | the plane | The norm vanishes identically, and the square of the vector part vanishes at the origin alone. |
-| the sectors of the plane | The punctured plane lies in the norm-degenerate spectrally regular stratum, and the origin lies in the doubly degenerate stratum. The two sectors that need a nonzero norm are met by nothing. |
-| an ideal | The same two sectors occur, and the doubly degenerate part of an ideal is a real plane, exactly the elements whose square vanishes. |
+| the strata of the plane | The punctured plane lies in the norm-degenerate spectrally regular stratum, and the origin lies in the doubly degenerate stratum. The two strata that need a nonzero norm are met by nothing. |
+| an ideal | The same two strata occur, and the doubly degenerate part of an ideal is a real plane, exactly the elements whose square vanishes. |
 | the sum | All four strata occur, because the sum of the two ideals is the whole algebra. |
 | why | The norm on the sum is the pairing of the two components. The first question asks whether the components pair, the second asks whether the spectral condition survives, and the two answers are independent. |
-| the sector worth naming | The one where the norm is nonzero and the two eigenvalues coincide. |
+| the stratum worth naming | The one where the norm is nonzero and the two eigenvalues coincide. |
 | why the answer is stable | Both conditions survive scaling and conjugation, so the answer belongs to the orbit and is the same at every axis. |
 
 ## Summary of Notation
@@ -414,7 +414,7 @@ axis.
 | $B^{2}(\tilde Q)=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the square of the vector part, the second predicate |
 | $B(X,Y)$ | the polar form of the norm, $\tfrac12\bigl(N(X+Y)-N(X)-N(Y)\bigr)$ |
 | $\mathcal N$, $\mathcal S$ | the null cone and the spectral-degenerate cone |
-| $\Sigma_{ij}$ | the sector with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
+| $\Sigma_{ij}$ | the stratum with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
 | $\vec u_{\mathrm r}$, $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ | a unit real axis and an oriented orthonormal pair completing it |
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ | the two idempotents of the axis |
 | $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ | the plane, the carrier, real dimension $2$ |
@@ -433,8 +433,8 @@ of the ideals, and the pairing of the two halves.
 $\{0,\lambda\}$ of the plane and the degenerate plane inside an ideal.
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html),
 for the two predicates, the four strata and the strata.
-- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), for the sector that contains the punctured plane.
-- [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html), for the sector that contains the square-zero
+- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), for the stratum that contains the punctured plane.
+- [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html), for the stratum that contains the square-zero
 plane of the ideal.
 - [The Spin-Zero Centre Subspace and the strata of N and Spectral Regularity](the-spin-zero-centre-subspace-and-the-strata-of-n-and-spectral-regularity.html),
 for the same question answered on the centre.

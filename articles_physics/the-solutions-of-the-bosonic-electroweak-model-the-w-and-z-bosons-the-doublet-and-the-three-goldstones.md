@@ -167,7 +167,7 @@ First, the vacuum solves both the gauge and scalar equations. Second, the homoge
 
 ## Standing
 
-The parent treatment is [The Solutions of the Standard Model](the-solutions-of-the-standard-model.html) and [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html). The field equations are [The Field Equations of the Bosonic Electroweak Model](the-field-equations-of-the-bosonic-electroweak-model-yang-mills-and-the-scalar-doublet.html).
+The parent treatment is *The Solutions of the Standard Model* and [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html). The field equations are [The Field Equations of the Bosonic Electroweak Model](the-field-equations-of-the-bosonic-electroweak-model-yang-mills-and-the-scalar-doublet.html).
 
 ## Checks
 
@@ -198,4 +198,4 @@ The full non-abelian coupled system has no known generic closed-form solution. T
 
 - [The Sphaleron in the Bosonic Electroweak Model](the-sphaleron-in-the-bosonic-electroweak-model-the-barrier-without-fermions.html). The saddle solution.
 - [The Field Equations of the Bosonic Electroweak Model](the-field-equations-of-the-bosonic-electroweak-model-yang-mills-and-the-scalar-doublet.html). The system solved here.
-- [The Solutions of the Standard Model](the-solutions-of-the-standard-model.html). The parent solution list.
+- *The Solutions of the Standard Model*. The parent solution list.

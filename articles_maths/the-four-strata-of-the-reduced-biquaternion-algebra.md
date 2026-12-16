@@ -6,7 +6,7 @@ The reduced biquaternion algebra
 $$
 \mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}
 $$
-carries two binary conditions. The reduced norm $Q_+Q_-$ is zero or nonzero, and the two eigenvalues $Q_+$ and $Q_-$ are equal or distinct. The conditions are independent, so they cut the algebra into four **sectors**. In the idempotent coordinates $Q_\pm=Q_\blacktriangle\pm Q_\blacktriangledown$, with $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$, the sectors are
+carries two binary conditions. The reduced norm $Q_+Q_-$ is zero or nonzero, and the two eigenvalues $Q_+$ and $Q_-$ are equal or distinct. The conditions are independent, so they cut the algebra into four **strata**. In the idempotent coordinates $Q_\pm=Q_\blacktriangle\pm Q_\blacktriangledown$, with $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$, the strata are
 $$
 \Sigma_{11}=\{Q_+\neq0,\ Q_-\neq0,\ Q_+\neq Q_-\},\qquad
 \Sigma_{01}=\{Q_+Q_-=0,\ Q_+\neq Q_-\},
@@ -15,24 +15,24 @@ $$
 \Sigma_{10}=\{Q_+=Q_-\neq0\},\qquad
 \Sigma_{00}=\{Q_+=Q_-=0\}=\{0\}.
 $$
-The first index is the reduced norm ($1$ regular, $0$ degenerate), and the second is the spectrum ($1$ regular, $0$ degenerate). The article proves that all four are nonempty, describes each, computes its dimension and closure, and shows that no sector has a defective stratum. The spectral criterion is *Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra*; the comparison of the conditions is *Relations between the Reduced Norm and Spectral Regularity and Degeneracy*.
+The first index is the reduced norm ($1$ regular, $0$ degenerate), and the second is the spectrum ($1$ regular, $0$ degenerate). The article proves that all four are nonempty, describes each, computes its dimension and closure, and shows that no stratum has a defective stratum. The spectral criterion is *Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra*; the comparison of the conditions is *Relations between the Reduced Norm and Spectral Regularity and Degeneracy*.
 
 **Notation.** The element is $\breve Q=Q_\blacktriangle+jQ_\blacktriangledown$ with $j^{2}=+1$, $ij=ji$ and $i^{2}=-1$; $\Pi_\pm=\tfrac12(1\pm j)$; $Q_\pm=Q_\blacktriangle\pm Q_\blacktriangledown$; and $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$. The algebra, the unit criterion and the zero divisors are *Reduced Biquaternion Space*, *Norm and Invertibility in the Algebra of the Reduced Biquaternions* and *Zero Divisors of the Algebra of the Reduced Biquaternions*.
 
 ## The Definition and the Partition
 
-**Definition (the sectors).** For $i,j\in\{0,1\}$, the **sector** $\Sigma_{ij}$ is the set of elements whose reduced norm is nonzero exactly when $i=1$ and whose eigenvalues are distinct exactly when $j=1$. Explicitly, the four strata are the four displays of the introduction.
+**Definition (the strata).** For $i,j\in\{0,1\}$, the **stratum** $\Sigma_{ij}$ is the set of elements whose reduced norm is nonzero exactly when $i=1$ and whose eigenvalues are distinct exactly when $j=1$. Explicitly, the four strata are the four displays of the introduction.
 
-**Theorem (the partition).** The sectors form a partition:
+**Theorem (the partition).** The strata form a partition:
 $$
 \mathbb{B}_{\mathrm{red}}=\Sigma_{11}\sqcup\Sigma_{01}\sqcup\Sigma_{10}\sqcup\Sigma_{00}.
 $$
 
 *Proof.* Each element has one truth value for each binary predicate, so it lies in exactly one of the four combinations; the sets are disjoint and exhaustive.
 
-**Theorem (all four are nonempty).** Each sector contains the element displayed in the table.
+**Theorem (all four are nonempty).** Each stratum contains the element displayed in the table.
 
-| sector | $(Q_+,Q_-)$ | element |
+| stratum | $(Q_+,Q_-)$ | element |
 |---|---|---|
 | $\Sigma_{11}$ | $(1,2)$ | $\tfrac32-\tfrac12 j$ |
 | $\Sigma_{01}$ | $(0,1)$ | $\Pi_-$ |
@@ -43,7 +43,7 @@ $$
 
 ## The stratum $\Sigma_{11}$: The Open Dense Set
 
-**Theorem (the generic sector).** The stratum $\Sigma_{11}$ is the complement of the union of the three complex lines
+**Theorem (the generic stratum).** The stratum $\Sigma_{11}$ is the complement of the union of the three complex lines
 $$
 Q_+=0,\qquad Q_-=0,\qquad Q_+=Q_-.
 $$
@@ -51,7 +51,7 @@ It is open and dense, connected, of complex dimension two and real dimension fou
 
 *Proof.* The complement is open. The three lines are closed of real codimension two and empty interior, so the complement is dense and connected, the complement of a closed subset of real codimension at least two in a connected manifold being connected. The complex dimension is two because the algebra has complex dimension two and the removed set has complex dimension one. The elements are invertible because both idempotent coordinates are nonzero, and the eigenvalues are distinct by the second condition. The spectral decomposition and the eigenbasis are those of *Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra*, §*The Spectral Criterion* and §*The Eigenspaces*.
 
-**Remark (generic but not closed under multiplication).** The complement of $\Sigma_{11}$ is a finite union of complex lines, so $\Sigma_{11}$ is the generic sector. It is not closed under multiplication: the factors $\tfrac32-\tfrac12 j$ and $\tfrac32+\tfrac12 j$ lie in $\Sigma_{11}$, and their product is the scalar $2$, which lies in $\Sigma_{10}$.
+**Remark (generic but not closed under multiplication).** The complement of $\Sigma_{11}$ is a finite union of complex lines, so $\Sigma_{11}$ is the generic stratum. It is not closed under multiplication: the factors $\tfrac32-\tfrac12 j$ and $\tfrac32+\tfrac12 j$ lie in $\Sigma_{11}$, and their product is the scalar $2$, which lies in $\Sigma_{10}$.
 
 ## The stratum $\Sigma_{01}$: The Two Punctured Hyperplanes
 
@@ -63,7 +63,7 @@ $$
 \quad
 \mathbb{C}^{\times}\Pi_-=\{Q_+=0,\ Q_-\neq0\}.
 $$
-Each is a complex line minus the origin, of complex dimension one and real dimension two; the two components are disjoint, so the sector has two connected components. Its elements are zero divisors with distinct eigenvalues $\{0,\lambda\}$, $\lambda\neq0$; each has a unique two-term spectral decomposition with one zero eigenvalue. Its closure is
+Each is a complex line minus the origin, of complex dimension one and real dimension two; the two components are disjoint, so the stratum has two connected components. Its elements are zero divisors with distinct eigenvalues $\{0,\lambda\}$, $\lambda\neq0$; each has a unique two-term spectral decomposition with one zero eigenvalue. Its closure is
 $$
 \overline{\Sigma_{01}}=\{Q_+Q_-=0\}=\mathbb{C}\Pi_+\cup\mathbb{C}\Pi_-,
 $$
@@ -89,7 +89,7 @@ which contains the origin $\Sigma_{00}$.
 
 ## The stratum $\Sigma_{00}$: The Origin
 
-**Theorem (the doubly degenerate point).** The stratum $\Sigma_{00}$ is the singleton $\{0\}$, of complex dimension zero, and it is closed. It is the only element in both zero sets. Its spectrum is $\{0\}$, its characteristic polynomial is $X^{2}$, its minimal polynomial is $X$, its eigenspace is all of $\mathbb{B}_{\mathrm{red}}$, and its spectral decomposition is the one-term writing $0=0\cdot1$. It is the only nilpotent of the algebra, and it lies in the closure of every other sector.
+**Theorem (the doubly degenerate point).** The stratum $\Sigma_{00}$ is the singleton $\{0\}$, of complex dimension zero, and it is closed. It is the only element in both zero sets. Its spectrum is $\{0\}$, its characteristic polynomial is $X^{2}$, its minimal polynomial is $X$, its eigenspace is all of $\mathbb{B}_{\mathrm{red}}$, and its spectral decomposition is the one-term writing $0=0\cdot1$. It is the only nilpotent of the algebra, and it lies in the closure of every other stratum.
 
 *Proof.* The conditions $Q_+=Q_-=0$ give $Q_\blacktriangle=0$ and $Q_\blacktriangledown=0$, hence $\breve Q=0$; conversely $0$ satisfies both. The spectrum, the polynomials and the eigenspace are the scalar formulas at $Q_\blacktriangle=0$. If $\breve N^{k}=0$, then $N_+^{k}=0$ and $N_-^{k}=0$ in the field $\mathbb{C}$, so $N_+=N_-=0$; hence $0$ is the only nilpotent. The origin lies in the closure of $\Sigma_{11}$ because $\Sigma_{11}$ is dense, and in the closures of $\Sigma_{01}$ and $\Sigma_{10}$ by the two closure theorems.
 
@@ -97,7 +97,7 @@ which contains the origin $\Sigma_{00}$.
 
 **Theorem (the dimensions).** The dimensions and descriptions are collected in the table; the first dimension is complex and the second is real.
 
-| sector | condition | description | dimension |
+| stratum | condition | description | dimension |
 |---|---|---|---|
 | $\Sigma_{11}$ | $Q_+\neq0,\ Q_-\neq0,\ Q_+\neq Q_-$ | open dense set, units with distinct eigenvalues | $2$ complex, $4$ real |
 | $\Sigma_{01}$ | $Q_+Q_-=0,\ Q_+\neq Q_-$ | two punctured hyperplanes, zero divisors with distinct eigenvalues | $1$ complex, $2$ real |
@@ -114,17 +114,17 @@ $$
 
 *Proof.* The complement of $\Sigma_{11}$ is the union of the three complex lines, a closed set with empty interior, so $\Sigma_{11}$ is dense and its closure is the whole algebra. The closure of a punctured complex line is the full line, which adds the origin; the closure of a union is the union of the closures. The origin is closed.
 
-**Corollary (a stratification by sectors).** Each closure is a union of sectors, so the partition satisfies the frontier condition of a stratification. The stratum $\Sigma_{11}$ is open and dense; the strata $\Sigma_{01}$ and $\Sigma_{10}$ are locally closed; the stratum $\Sigma_{00}$ is closed. The closures of the two mixed sectors meet at the origin.
+**Corollary (a stratification by strata).** Each closure is a union of strata, so the partition satisfies the frontier condition of a stratification. The stratum $\Sigma_{11}$ is open and dense; the strata $\Sigma_{01}$ and $\Sigma_{10}$ are locally closed; the stratum $\Sigma_{00}$ is closed. The closures of the two mixed strata meet at the origin.
 
-*Proof.* The closure statements are the theorem. $\Sigma_{11}$ is open; $\Sigma_{01}=\{Q_+Q_-=0\}\cap\{Q_+\neq Q_-\}$ and $\Sigma_{10}=\{Q_+=Q_-\}\cap\{Q_+\neq0\}$ are locally closed; $\Sigma_{00}$ is closed. The frontier condition is the statement that each closure is a union of sectors.
+*Proof.* The closure statements are the theorem. $\Sigma_{11}$ is open; $\Sigma_{01}=\{Q_+Q_-=0\}\cap\{Q_+\neq Q_-\}$ and $\Sigma_{10}=\{Q_+=Q_-\}\cap\{Q_+\neq0\}$ are locally closed; $\Sigma_{00}$ is closed. The frontier condition is the statement that each closure is a union of strata.
 
 ## The Absence of a Defective Stratum
 
-**Theorem (no defective element).** Every element of every sector is semisimple. There is no sector, and no subset of a sector, on which an element is defective.
+**Theorem (no defective element).** Every element of every stratum is semisimple. There is no stratum, and no subset of a stratum, on which an element is defective.
 
 *Proof.* On $\Sigma_{11}$ and $\Sigma_{01}$ the two eigenvalues are distinct, so the minimal polynomial is the product of two distinct linear factors, hence squarefree. On $\Sigma_{10}$ the element is scalar and the minimal polynomial is linear. On $\Sigma_{00}$ the element is zero and the minimal polynomial is $X$. In every case the minimal polynomial is squarefree, so the element is semisimple. A defective element would have a minimal polynomial with a repeated root, and none occurs.
 
-**Remark (the comparison with the biquaternion algebra).** In the biquaternion algebra the minimal polynomial refines the sectors into six strata: $\Sigma_{10}$ splits into a scalar line and a Jordan part, and $\Sigma_{00}$ into the origin and the nonzero nilpotents. Those parts are empty here because $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$ is reduced, while $M_2(\mathbb{C})$ is not: a nonzero nilpotent matrix exists in the matrix algebra, and no nonzero nilpotent exists in a product of fields.
+**Remark (the comparison with the biquaternion algebra).** In the biquaternion algebra the minimal polynomial refines the strata into six strata: $\Sigma_{10}$ splits into a scalar line and a Jordan part, and $\Sigma_{00}$ into the origin and the nonzero nilpotents. Those parts are empty here because $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$ is reduced, while $M_2(\mathbb{C})$ is not: a nonzero nilpotent matrix exists in the matrix algebra, and no nonzero nilpotent exists in a product of fields.
 
 ## Summary
 
@@ -143,7 +143,7 @@ The generic stratum $\Sigma_{11}$ is the complement of the three complex lines $
 
 The dimensions are $2,1,1,0$ over $\mathbb{C}$ and $4,2,2,0$ over $\mathbb{R}$. The closures are $\overline{\Sigma_{11}}=\mathbb{B}_{\mathrm{red}}$, $\overline{\Sigma_{01}}=\Sigma_{01}\cup\Sigma_{00}$, $\overline{\Sigma_{10}}=\Sigma_{10}\cup\Sigma_{00}$ and $\overline{\Sigma_{00}}=\Sigma_{00}$; the partition is a stratification.
 
-No sector has a defective stratum. Every element is semisimple: the minimal polynomial is a product of distinct linear factors on $\Sigma_{11}$ and $\Sigma_{01}$, linear on $\Sigma_{10}$, and $X$ at the origin. The repeated-eigenvalue stratum $\Sigma_{10}$ contains only scalars, and the only nilpotent is $0$. The defective cone and the Jordan parts of the biquaternion algebra are absent because $\mathbb{C}\times\mathbb{C}$ is reduced.
+No stratum has a defective stratum. Every element is semisimple: the minimal polynomial is a product of distinct linear factors on $\Sigma_{11}$ and $\Sigma_{01}$, linear on $\Sigma_{10}$, and $X$ at the origin. The repeated-eigenvalue stratum $\Sigma_{10}$ contains only scalars, and the only nilpotent is $0$. The defective cone and the Jordan parts of the biquaternion algebra are absent because $\mathbb{C}\times\mathbb{C}$ is reduced.
 
 **The four names.** The idempotent name is carried by the two punctured hyperplanes $\mathbb{C}^{\times}\Pi_+$ and $\mathbb{C}^{\times}\Pi_-$, which are the scaled idempotents, and the nilpotent name only by the origin, the algebra being reduced; $\Sigma_{10}$ is the scaled unipotent line and $\Sigma_{11}$ is apotent. The tetrad is complete, with a trivial nilpotent member.
 
@@ -151,7 +151,7 @@ No sector has a defective stratum. Every element is semisimple: the minimal poly
 
 | symbol | meaning |
 |---|---|
-| $\Sigma_{11}$ | $Q_+\neq0$, $Q_-\neq0$, $Q_+\neq Q_-$: the open dense sector |
+| $\Sigma_{11}$ | $Q_+\neq0$, $Q_-\neq0$, $Q_+\neq Q_-$: the open dense stratum |
 | $\Sigma_{01}$ | $Q_+Q_-=0$, $Q_+\neq Q_-$: the two punctured hyperplanes |
 | $\Sigma_{10}$ | $Q_+=Q_-\neq0$: the punctured scalar line |
 | $\Sigma_{00}$ | $Q_+=Q_-=0$: the origin |

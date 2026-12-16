@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The two projectors of the algebra.** Two endomorphisms of $\mathbb{B}$ are not of the polar family and are worth naming at the start, because they act on every sector: $P_{0}=\tfrac12(\mathrm{id}+\natural)$ and $P_{1}=\tfrac12(\mathrm{id}-\natural)$, with $P_{0}^{2}=P_{0}$, $P_{1}^{2}=P_{1}$, $P_{0}P_{1}=0$ and $P_{0}+P_{1}=\mathrm{id}$. Their images are the centre $\mathbb{C}e_t$ and the complexified vector part $\mathbb{C}\mathfrak{k}$, the two summands of the Clebsch–Gordan series $V_{1/2}\otimes V_{1/2}=V_{1}\oplus V_{0}$ of the algebra. They are canonical, they carry no parameter, and nothing in this article depends on them; they are named here because they are the only two idempotent endomorphisms that come with the algebra itself. The decomposition is *The Clebsch–Gordan Decomposition of the Biquaternion Algebra*.
+**The two projectors of the algebra.** Two endomorphisms of $\mathbb{B}$ are not of the polar family and are worth naming at the start, because they act on every stratum: $P_{0}=\tfrac12(\mathrm{id}+\natural)$ and $P_{1}=\tfrac12(\mathrm{id}-\natural)$, with $P_{0}^{2}=P_{0}$, $P_{1}^{2}=P_{1}$, $P_{0}P_{1}=0$ and $P_{0}+P_{1}=\mathrm{id}$. Their images are the centre $\mathbb{C}e_t$ and the complexified vector part $\mathbb{C}\mathfrak{k}$, the two summands of the Clebsch–Gordan series $V_{1/2}\otimes V_{1/2}=V_{1}\oplus V_{0}$ of the algebra. They are canonical, they carry no parameter, and nothing in this article depends on them; they are named here because they are the only two idempotent endomorphisms that come with the algebra itself. The decomposition is *The Clebsch–Gordan Decomposition of the Biquaternion Algebra*.
 
 The quaternion norm $N=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+B^{2}$ splits the biquaternion algebra in two, and the split is the primary one for the operators: $N\neq0$ is the group of invertibles $\mathbb{B}^{\times}\cong GL(2,\mathbb{C})$, open and dense of real dimension eight, and $N=0$ is the null cone, closed of real dimension six. This article treats the first half.
 
@@ -45,7 +45,7 @@ D_{\tilde Q}(\tilde X)=\tfrac12\bigl(\tilde Q\tilde X+\tilde X\tilde Q^{*}\bigr)
 O_{\tilde Q}(\tilde X)=\tfrac12\bigl(\tilde Q\tilde X-\tilde X\tilde Q^{*}\bigr).
 $$
 
-The diagonal block $D_{\tilde Q}$ preserves each sector and the off-diagonal block $O_{\tilde Q}$ carries each sector into the other. For a central factor $c$ the two blocks are the scalars $\operatorname{Re}(c)$ and $i\operatorname{Im}(c)$.
+The diagonal block $D_{\tilde Q}$ preserves each stratum and the off-diagonal block $O_{\tilde Q}$ carries each stratum into the other. For a central factor $c$ the two blocks are the scalars $\operatorname{Re}(c)$ and $i\operatorname{Im}(c)$.
 
 The clearest case is the pure central phase of $\pi/2$. The factor is $i$, or $-i$, and the operator is
 
@@ -55,7 +55,7 @@ $$
 
 It is multiplication by the central imaginary, the complex structure $J$ of the algebra read over $\mathbb{R}$. It satisfies $J^{2}=-\mathrm{id}$ and $J^{-1}=J^{3}=L_{-i}$. The sign $i$ or $-i$ is the direction of the exchange. This is the operator that the two-sided operator cancels: $\mathrm{Sd}_i(\tilde X)=i\tilde X(-i)=\tilde X$. The one-sided operator sees the phase; the two-sided operator does not.
 
-The plan is the following. §*Conventions* fixes the notation. §*The One-Sided Operators* gives the elementary properties and the factorisation through the polar word. §*The Eigenbasis and the Two Spinor Spaces* reads the eigenbasis, the two Peirce spinor spaces, and proves that the half-angle action on a spinor is the one-sided operator. §*The Two Real Forms* proves the block decomposition and the sector criterion. §*The Pure Central Phase of $\pi/2$* treats the exchange in detail, in coordinates and for a general phase. §*The Four Factors, One-Sided* reads the scale, the boost and the rotor. §*The Exponential of the One-Sided Operator* proves the element identity, the half-spin theorem and the exponent table. §*The Image and the Kernel* compares the one-sided and the two-sided images. §*The Wall $B^{2}=0$* treats the unipotent case, its Jordan structure and the shear that its exponential produces. §*The Boundary: the Null Cone* records the comparison with the N-degenerate article. The article closes with the summary, the notation and the readings.
+The plan is the following. §*Conventions* fixes the notation. §*The One-Sided Operators* gives the elementary properties and the factorisation through the polar word. §*The Eigenbasis and the Two Spinor Spaces* reads the eigenbasis, the two Peirce spinor spaces, and proves that the half-angle action on a spinor is the one-sided operator. §*The Two Real Forms* proves the block decomposition and the stratum criterion. §*The Pure Central Phase of $\pi/2$* treats the exchange in detail, in coordinates and for a general phase. §*The Four Factors, One-Sided* reads the scale, the boost and the rotor. §*The Exponential of the One-Sided Operator* proves the element identity, the half-spin theorem and the exponent table. §*The Image and the Kernel* compares the one-sided and the two-sided images. §*The Wall $B^{2}=0$* treats the unipotent case, its Jordan structure and the shear that its exponential produces. §*The Boundary: the Null Cone* records the comparison with the N-degenerate article. The article closes with the summary, the notation and the readings.
 
 ## Conventions
 
@@ -73,7 +73,7 @@ $$
 \mathbb{B}_{\Psi}\cup\mathbb{B}_{\Phi}=\{\tilde Q:\tilde Q^{*}=\pm\tilde Q\}.
 $$
 
-On $\mathbb{B}_{\Phi}$ an element is $\tilde Q_-=ia\,e_t+\vec b$ with $a\in\mathbb{R}$ and $\vec b$ a real vector; on $\mathbb{B}_{\Psi}$ an element is $\tilde Q_+=a\,e_t+i\vec b$ with the same real data. The two sectors are exchanged by multiplication by $i$, which is central. The **real quaternion subspace** is $\mathbb{B}_{H}=\{\tilde Q:Q_\mu\in\mathbb{R}\ \text{for all}\ \mu\}$; its imaginary multiple $\mathbb{B}_{iH}$ has all coefficients purely imaginary.
+On $\mathbb{B}_{\Phi}$ an element is $\tilde Q_-=ia\,e_t+\vec b$ with $a\in\mathbb{R}$ and $\vec b$ a real vector; on $\mathbb{B}_{\Psi}$ an element is $\tilde Q_+=a\,e_t+i\vec b$ with the same real data. The two strata are exchanged by multiplication by $i$, which is central. The **real quaternion subspace** is $\mathbb{B}_{H}=\{\tilde Q:Q_\mu\in\mathbb{R}\ \text{for all}\ \mu\}$; its imaginary multiple $\mathbb{B}_{iH}$ has all coefficients purely imaginary.
 
 The **norm** is the complex number
 
@@ -151,9 +151,9 @@ $$
 
 **Remark (the complex exponent).** The modulus is a single complex scalar, $\varrho\exp(i\theta_{\mathrm{pha}})$. Its left multiplication is the operator $\exp(\ln \varrho+i\theta_{\mathrm{pha}})\,\mathrm{id}$. The exponent is the complex number $\ln\varrho\,e^{i\theta_{\mathrm{pha}}}=\ln \varrho+i\theta_{\mathrm{pha}}$; the real part is the scale and the imaginary part is the phase. The one-sided operator keeps both. The two-sided operator keeps only $2\ln \varrho$ and cancels the imaginary part.
 
-The four factors are collected in the following table. A factor **preserves** a sector when it maps the sector into itself, **exchanges** the two sectors when it maps one onto the other, and **mixes** them when some element of a sector has a nonzero component in both sectors after the multiplication.
+The four factors are collected in the following table. A factor **preserves** a stratum when it maps the stratum into itself, **exchanges** the two strata when it maps one onto the other, and **mixes** them when some element of a stratum has a nonzero component in both strata after the multiplication.
 
-| factor | one-sided operator | sector action | factor on $\langle\tilde Q\rangle_{\natural}$ |
+| factor | one-sided operator | stratum action | factor on $\langle\tilde Q\rangle_{\natural}$ |
 |---|---|---|---|
 | scale $\varrho$ | $\varrho\,\mathrm{id}$ | preserves both | $\varrho^{2}$ |
 | phase $\exp(i\theta_{\mathrm{pha}})$ | $\exp(i\theta_{\mathrm{pha}})\,\mathrm{id}$ | preserves at $\theta_{\mathrm{pha}}\equiv0\pmod{\pi}$, exchanges at $\theta_{\mathrm{pha}}\equiv\tfrac{\pi}{2}\pmod{\pi}$, mixed otherwise | $\exp(2i\theta_{\mathrm{pha}})$ |
@@ -299,7 +299,7 @@ O_{\tilde Q} & D_{\tilde Q}
 \end{pmatrix}.
 $$
 
-The diagonal block $D_{\tilde Q}$ maps each sector into itself and the off-diagonal block $O_{\tilde Q}$ maps each sector into the other.
+The diagonal block $D_{\tilde Q}$ maps each stratum into itself and the off-diagonal block $O_{\tilde Q}$ maps each stratum into the other.
 
 *Proof.* Let $\tilde X=\tilde X_++\tilde X_-$ with $\tilde X_\pm\in\mathbb{B}_{\Psi}\cup\mathbb{B}_{\Phi}$. Then $\tilde X^{*}=\tilde X_+-\tilde X_-$, so
 
@@ -307,7 +307,7 @@ $$
 (\tilde Q\tilde X)^{*}=\tilde X^{*}\tilde Q^{*}=(\tilde X_+-\tilde X_-)\tilde Q^{*}.
 $$
 
-The projections on the two sectors are $\tilde Y_\pm=\tfrac12(\tilde Y\pm\tilde Y^{*})$. Hence
+The projections on the two strata are $\tilde Y_\pm=\tfrac12(\tilde Y\pm\tilde Y^{*})$. Hence
 
 $$
 (\tilde Q\tilde X)_+=\tfrac12\bigl[\tilde Q(\tilde X_++\tilde X_-)+(\tilde X_+-\tilde X_-)\tilde Q^{*}\bigr]
@@ -339,15 +339,15 @@ i\operatorname{Im}(c) & \operatorname{Re}(c)
 \end{pmatrix},
 $$
 
-the entry $i\operatorname{Im}(c)$ being the multiplication by $i$ on a sector times the real number $\operatorname{Im}(c)$.
+the entry $i\operatorname{Im}(c)$ being the multiplication by $i$ on a stratum times the real number $\operatorname{Im}(c)$.
 
 *Proof.* $D_c(\tilde X)=\tfrac12(c\tilde X+\tilde X\bar c)=\operatorname{Re}(c)\tilde X$ and $O_c(\tilde X)=\tfrac12(c\tilde X-\tilde X\bar c)=i\operatorname{Im}(c)\tilde X$.
 
-**Remark (the off-diagonal block).** The block $O_{\tilde Q}$ is the antisymmetrized part of the multiplication. It vanishes for a real scalar, and for a central imaginary scalar it is the complex structure times the imaginary part. It is the part of the multiplication that changes the sector, and it is the part that the two-sided operator removes: the product $L_{\tilde Q}R_{\tilde Q^{*}}$ is block diagonal, because the right factor restores the sector that the left factor changes.
+**Remark (the off-diagonal block).** The block $O_{\tilde Q}$ is the antisymmetrized part of the multiplication. It vanishes for a real scalar, and for a central imaginary scalar it is the complex structure times the imaginary part. It is the part of the multiplication that changes the stratum, and it is the part that the two-sided operator removes: the product $L_{\tilde Q}R_{\tilde Q^{*}}$ is block diagonal, because the right factor restores the stratum that the left factor changes.
 
-### The Sector Criterion
+### The Stratum Criterion
 
-**Proposition (which parameters preserve a sector).** The left multiplication $L_{\tilde Q}$ preserves each of $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ exactly when $\tilde Q$ is a real scalar. It exchanges the two sectors exactly when $\tilde Q$ is a nonzero purely imaginary scalar. For every other parameter it mixes them.
+**Proposition (which parameters preserve a stratum).** The left multiplication $L_{\tilde Q}$ preserves each of $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ exactly when $\tilde Q$ is a real scalar. It exchanges the two strata exactly when $\tilde Q$ is a nonzero purely imaginary scalar. For every other parameter it mixes them.
 
 *Proof.* Suppose first that $L_{\tilde Q}(\mathbb{B}_{\Phi})\subseteq\mathbb{B}_{\Phi}$. For every anti-Hermitian $\tilde X$,
 
@@ -403,7 +403,7 @@ $$
 
 so $i\tilde X\in\mathbb{B}_{\Psi}$. The map $\tilde X\mapsto i\tilde X$ is injective and $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ are both real four-dimensional, so $i\mathbb{B}_{\Phi}=\mathbb{B}_{\Psi}$. The same computation with $\tilde X\in\mathbb{B}_{\Psi}$ gives $i\mathbb{B}_{\Psi}=\mathbb{B}_{\Phi}$. The powers follow from $i^{2}=-1$ and the centrality of $i$.
 
-**Remark (the sign).** Both $i$ and $-i$ exchange the sectors, and they are inverse to each other. The sign selects which of the two inverse swaps is used; both exchange the same pair of sectors. The square of either is $-\mathrm{id}$, and the fourth power is the identity.
+**Remark (the sign).** Both $i$ and $-i$ exchange the strata, and they are inverse to each other. The sign selects which of the two inverse swaps is used; both exchange the same pair of strata. The square of either is $-\mathrm{id}$, and the fourth power is the identity.
 
 **Remark (the block matrix).** In the ordered splitting $(\mathbb{B}_{\Psi},\mathbb{B}_{\Phi})$ the operator is
 
@@ -415,7 +415,7 @@ i & 0
 \end{pmatrix},
 $$
 
-the off-diagonal blocks being the multiplication by $i$ on each real four-dimensional sector. It is the block matrix of a swap times the complex structure. Its square is $-I_8$ and its fourth power is $I_8$.
+the off-diagonal blocks being the multiplication by $i$ on each real four-dimensional stratum. It is the block matrix of a swap times the complex structure. Its square is $-I_8$ and its fourth power is $I_8$.
 
 **Remark (the complex structure).** Since $i$ is central, $J$ is the multiplication by the complex scalar $i$. As a complex-linear map it is the scalar $i$; as a real-linear map it is a complex structure on the eight-dimensional real space. The exchange of $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ is invisible to the complex-linear structure and visible only over $\mathbb{R}$. This is the precise sense in which the phase is a real operation and not a complex one.
 
@@ -439,7 +439,7 @@ The following table records the two coordinate descriptions; the first column is
 |---|---|
 | $ia\,e_t+\vec b$ | $-a\,e_t+i\vec b$ |
 
-The Minkowski form on the two sectors is
+The Minkowski form on the two strata is
 
 $$
 g(\tilde X)=a^{2}-\lvert\vec b\rvert^{2}\quad(\tilde X\in\mathbb{B}_{\Phi}),\qquad
@@ -460,7 +460,7 @@ $$
 \langle i\tilde X\rangle_{\natural}=i^{2}\langle\tilde X\rangle_{\natural}=-\langle\tilde X\rangle_{\natural}.
 $$
 
-On $\mathbb{B}_{\Phi}$ one has $\langle\tilde X\rangle_{\natural}=-g$, and on $\mathbb{B}_{\Psi}$ one has $\langle\tilde X\rangle_{\natural}=+g$. The minus sign in $\langle i\tilde X\rangle_{\natural}=-\langle\tilde X\rangle_{\natural}$ is therefore the change of the sector convention, not a failure of the isometry: the form $g$ is preserved.
+On $\mathbb{B}_{\Phi}$ one has $\langle\tilde X\rangle_{\natural}=-g$, and on $\mathbb{B}_{\Psi}$ one has $\langle\tilde X\rangle_{\natural}=+g$. The minus sign in $\langle i\tilde X\rangle_{\natural}=-\langle\tilde X\rangle_{\natural}$ is therefore the change of the stratum convention, not a failure of the isometry: the form $g$ is preserved.
 
 **Remark (physical interpretation).** In the physical interpretation of the corpus, $\mathbb{B}_{\Phi}$ is the material sector and $\mathbb{B}_{\Psi}$ the informational sector. The phase of $\pi/2$ exchanges the two: it turns an anti-Hermitian element into a Hermitian one and back. The exchange is the discrete operation of the algebra that the two-sided operator cannot see, because the two-sided operator multiplies by $i$ on the left and by $-i$ on the right. The full Wick rotation of the companion articles is a different operation: it acts on the time coefficient alone and maps $\mathbb{B}_{\Phi}$ to the quaternion subspace $\mathbb{B}_{H}$, not to $\mathbb{B}_{\Psi}$. The operator $J$ is the sector exchange, not the whole Wick rotation.
 
@@ -490,9 +490,9 @@ $$
 
 Hence $\tilde Y\in\mathbb{B}_{\Psi}$ exactly when $\theta_{\mathrm{pha}}\equiv\tfrac{\pi}{2}\pmod{\pi}$, and $\tilde Y\in\mathbb{B}_{\Phi}$ exactly when $\theta_{\mathrm{pha}}\equiv0\pmod{\pi}$. For every other $\theta_{\mathrm{pha}}$ the image lies in the real four-dimensional subspace $\exp(i\theta_{\mathrm{pha}})\mathbb{B}_{\Phi}$, on which $*$ acts by the scalar $-\exp(-2i\theta_{\mathrm{pha}})$; that subspace is neither $\mathbb{B}_{\Psi}$ nor $\mathbb{B}_{\Phi}$.
 
-*Proof.* The scalar is central, so $L_{P_{\mathrm{pha}}}=R_{P_{\mathrm{pha}}}=\exp(i\theta_{\mathrm{pha}})\mathrm{id}$. The block matrix is the corollary of the block decomposition with $c=\exp(i\theta_{\mathrm{pha}})$. For the eigenvalue, $\tilde Y^{*}=\exp(-i\theta_{\mathrm{pha}})\tilde X^{*}=-\exp(-i\theta_{\mathrm{pha}})\tilde X=-\exp(-2i\theta_{\mathrm{pha}})\tilde Y$. The two sector values are the two solutions of $-\exp(-2i\theta_{\mathrm{pha}})=\pm1$.
+*Proof.* The scalar is central, so $L_{P_{\mathrm{pha}}}=R_{P_{\mathrm{pha}}}=\exp(i\theta_{\mathrm{pha}})\mathrm{id}$. The block matrix is the corollary of the block decomposition with $c=\exp(i\theta_{\mathrm{pha}})$. For the eigenvalue, $\tilde Y^{*}=\exp(-i\theta_{\mathrm{pha}})\tilde X^{*}=-\exp(-i\theta_{\mathrm{pha}})\tilde X=-\exp(-2i\theta_{\mathrm{pha}})\tilde Y$. The two stratum values are the two solutions of $-\exp(-2i\theta_{\mathrm{pha}})=\pm1$.
 
-**Corollary (the special angles).** The phase preserves each sector at $\theta_{\mathrm{pha}}=0$ and $\theta_{\mathrm{pha}}=\pi$, where it is $+\mathrm{id}$ and $-\mathrm{id}$. It exchanges the two sectors at $\theta_{\mathrm{pha}}=\pi/2$ and $\theta_{\mathrm{pha}}=3\pi/2$, where it is $i$ and $-i$. At $\theta_{\mathrm{pha}}=\pi/4$ it is a square root of the exchange,
+**Corollary (the special angles).** The phase preserves each stratum at $\theta_{\mathrm{pha}}=0$ and $\theta_{\mathrm{pha}}=\pi$, where it is $+\mathrm{id}$ and $-\mathrm{id}$. It exchanges the two strata at $\theta_{\mathrm{pha}}=\pi/2$ and $\theta_{\mathrm{pha}}=3\pi/2$, where it is $i$ and $-i$. At $\theta_{\mathrm{pha}}=\pi/4$ it is a square root of the exchange,
 
 $$
 L_{\exp(i\pi/4)}^{2}=L_i,
@@ -502,7 +502,7 @@ and the image of $\mathbb{B}_{\Phi}$ is the mixed real four-dimensional subspace
 
 *Proof.* The values at the four angles are immediate from the block matrix. The square is $L_{\exp(i\pi/2)}=L_i$ by the composition law.
 
-**Remark (the period).** The operator $L_{P_{\mathrm{pha}}}$ has period $2\pi$ in $\theta_{\mathrm{pha}}$. The sector behaviour has period $\pi$, because $\exp(i(\theta_{\mathrm{pha}}+\pi))=-\exp(i\theta_{\mathrm{pha}})$ multiplies the operator by $-1$ and leaves the eigenvalue $-\exp(-2i\theta_{\mathrm{pha}})$ unchanged. The exchange therefore occurs on the two classes $\theta_{\mathrm{pha}}\equiv\pi/2\pmod{\pi}$, and the preservation on the two classes $\theta_{\mathrm{pha}}\equiv0\pmod{\pi}$.
+**Remark (the period).** The operator $L_{P_{\mathrm{pha}}}$ has period $2\pi$ in $\theta_{\mathrm{pha}}$. The stratum behaviour has period $\pi$, because $\exp(i(\theta_{\mathrm{pha}}+\pi))=-\exp(i\theta_{\mathrm{pha}})$ multiplies the operator by $-1$ and leaves the eigenvalue $-\exp(-2i\theta_{\mathrm{pha}})$ unchanged. The exchange therefore occurs on the two classes $\theta_{\mathrm{pha}}\equiv\pi/2\pmod{\pi}$, and the preservation on the two classes $\theta_{\mathrm{pha}}\equiv0\pmod{\pi}$.
 
 **Remark (not a half-angle).** The polar word stores the phase as $\exp(i\theta_{\mathrm{pha}})$, with $\theta_{\mathrm{pha}}=\tfrac12\arg \langle\tilde Q\rangle_{\natural}$. The pure phase of $\pi/2$ is therefore $i=\exp(i\pi/2)$, not $\exp(i\pi/4)$. The half-angle $\exp(i\pi/4)$ is the square root of the exchange, not the exchange itself. A half-angle convention would rename the angle of the exchange to $\pi$; it would not change the operator, only the name of its parameter.
 
@@ -547,7 +547,7 @@ $$
 L_r=R_r=\varrho\,\mathrm{id}.
 $$
 
-In the block decomposition $D_r=\varrho\,\mathrm{id}$ and $O_r=0$: the scale preserves both sectors and multiplies every coordinate by $\varrho$. The norm is multiplied by $\varrho^{2}$, because it is quadratic in the element. The two-sided operator acts by $\varrho^{2}$, once on each side. The determinant of $L_r$ is $\varrho^{4}$ on the complex four-space and $\varrho^{8}$ on the real eight-space. The exponent form of the comparison is §*The Exponents of the Four Factors*.
+In the block decomposition $D_r=\varrho\,\mathrm{id}$ and $O_r=0$: the scale preserves both strata and multiplies every coordinate by $\varrho$. The norm is multiplied by $\varrho^{2}$, because it is quadratic in the element. The two-sided operator acts by $\varrho^{2}$, once on each side. The determinant of $L_r$ is $\varrho^{4}$ on the complex four-space and $\varrho^{8}$ on the real eight-space. The exponent form of the comparison is §*The Exponents of the Four Factors*.
 
 ### The Boost
 
@@ -567,9 +567,9 @@ $$
 +c\,\vec b-s a\,\vec u .
 $$
 
-The term $i s\,\vec u\times\vec b$ is the whole $\mathbb{B}_{\Psi}$ part, an imaginary vector. The remaining terms $i(ac-s\,\vec u\cdot\vec b)e_t+c\vec b-s a\,\vec u$ are the $\mathbb{B}_{\Phi}$ part, an imaginary scalar plus the real vector $c\vec b-s a\,\vec u$. The boost therefore mixes the two sectors in general. For $a=0$ the $\mathbb{B}_{\Phi}$ part is $c\vec b-i s(\vec u\cdot\vec b)e_t$ and the $\mathbb{B}_{\Psi}$ part is $i s\,\vec u\times\vec b$, which vanishes only when $\vec b$ is parallel to $\vec u$. For $\vec b=0$ the image is $i a(c\,e_t+i s\,\vec u)=i a c\,e_t-s a\,\vec u$, entirely in $\mathbb{B}_{\Phi}$: the central imaginary line is mapped into the two-plane spanned by $i e_t$ and $\vec u$.
+The term $i s\,\vec u\times\vec b$ is the whole $\mathbb{B}_{\Psi}$ part, an imaginary vector. The remaining terms $i(ac-s\,\vec u\cdot\vec b)e_t+c\vec b-s a\,\vec u$ are the $\mathbb{B}_{\Phi}$ part, an imaginary scalar plus the real vector $c\vec b-s a\,\vec u$. The boost therefore mixes the two strata in general. For $a=0$ the $\mathbb{B}_{\Phi}$ part is $c\vec b-i s(\vec u\cdot\vec b)e_t$ and the $\mathbb{B}_{\Psi}$ part is $i s\,\vec u\times\vec b$, which vanishes only when $\vec b$ is parallel to $\vec u$. For $\vec b=0$ the image is $i a(c\,e_t+i s\,\vec u)=i a c\,e_t-s a\,\vec u$, entirely in $\mathbb{B}_{\Phi}$: the central imaginary line is mapped into the two-plane spanned by $i e_t$ and $\vec u$.
 
-The boost is of norm one, so $L_{\tilde U_{\mathrm b}}$ preserves the complex norm, $\langle L_{\tilde U_{\mathrm b}}\tilde X\rangle_{\natural}=\langle \tilde X\rangle_{\natural}$, and is $\mathbb{C}$-orthogonal. It is not a real Lorentz transformation of $\mathbb{B}_{\Phi}$: it does not preserve the sector, and the only one-sided real Lorentz transformations are $\pm\mathrm{id}$, by the sector criterion.
+The boost is of norm one, so $L_{\tilde U_{\mathrm b}}$ preserves the complex norm, $\langle L_{\tilde U_{\mathrm b}}\tilde X\rangle_{\natural}=\langle \tilde X\rangle_{\natural}$, and is $\mathbb{C}$-orthogonal. It is not a real Lorentz transformation of $\mathbb{B}_{\Phi}$: it does not preserve the stratum, and the only one-sided real Lorentz transformations are $\pm\mathrm{id}$, by the stratum criterion.
 
 ### The Rotor
 
@@ -589,7 +589,7 @@ $$
 +i a c\,e_t+c\,\vec b+s\,\vec u\times\vec b .
 $$
 
-The first two terms are in $\mathbb{B}_{\Psi}$: a real scalar and an imaginary vector. The last two terms are in $\mathbb{B}_{\Phi}$: an imaginary scalar and the real vector $c\vec b+s\vec u\times\vec b$. The rotor mixes the two sectors in general. For $a=0$ the $\mathbb{B}_{\Psi}$ part is the real scalar $-s\,\vec u\cdot\vec b$, which vanishes only when $\vec b$ is perpendicular to $\vec u$; the $\mathbb{B}_{\Phi}$ part is the real vector $c\vec b+s\vec u\times\vec b$.
+The first two terms are in $\mathbb{B}_{\Psi}$: a real scalar and an imaginary vector. The last two terms are in $\mathbb{B}_{\Phi}$: an imaginary scalar and the real vector $c\vec b+s\vec u\times\vec b$. The rotor mixes the two strata in general. For $a=0$ the $\mathbb{B}_{\Psi}$ part is the real scalar $-s\,\vec u\cdot\vec b$, which vanishes only when $\vec b$ is perpendicular to $\vec u$; the $\mathbb{B}_{\Phi}$ part is the real vector $c\vec b+s\vec u\times\vec b$.
 
 The rotor is of norm one, so $L_{\tilde u_{\mathrm r}}$ preserves the complex norm and is $\mathbb{C}$-orthogonal. It also preserves the real quaternion subspace $\mathbb{B}_{H}$ and its imaginary multiple $\mathbb{B}_{iH}$, because it is a real quaternion and left multiplication by a real quaternion preserves the subalgebra $\mathbb{B}_{H}$ and the module $\mathbb{B}_{iH}$. On $\mathbb{B}_{H}$ it is an isometry of the Euclidean norm. It does not preserve $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$.
 
@@ -623,7 +623,7 @@ $$
 
 **The rate is the eigenvalue, not its square.** For a central element $\tilde Q=c\,e_t$ the operator is $c\,\mathrm{id}$ and the group is $e^{tc}\,\mathrm{id}$; the two-sided operator of the same element is $\lvert c\rvert^{2}\mathrm{id}$, and its group is $e^{t\lvert c\rvert^{2}}\mathrm{id}$. The one-sided rate is $c$, the two-sided rate is $\lvert c\rvert^{2}$.
 
-The identity holds at every point of the sector, so the norm decides nothing new: invertibility, the rate and the group law are uniform. The wall $B^{2}=0$ decides only the **shape** of the one-parameter group, and §*The Exponential at the Wall* computes it.
+The identity holds at every point of the stratum, so the norm decides nothing new: invertibility, the rate and the group law are uniform. The wall $B^{2}=0$ decides only the **shape** of the one-parameter group, and §*The Exponential at the Wall* computes it.
 
 ### The Polar Word on a Spinor
 
@@ -878,7 +878,7 @@ for every complex $t$. In particular $\exp L_{\tilde Q}=e^{Q_t}(I+Q_tL_{\vec\Pi_
 
 *Proof.* $L_{\tilde Q}=Q_t(I+L_{\vec\Pi_{\mathrm{nil}}})$ and $L_{\vec\Pi_{\mathrm{nil}}}^{2}=L_{\vec\Pi_{\mathrm{nil}}^{2}}=0$. The two terms commute, being polynomials in $L_{\vec\Pi_{\mathrm{nil}}}$, so the exponential is $e^{tQ_t}\exp(tQ_tL_{\vec\Pi_{\mathrm{nil}}})$, and the second factor truncates at degree one.
 
-**The group is a line of shears.** It moves the identity along the nilpotent direction and stops at degree one; it has no period and carries no angle. The polar angles are in the factors: $L_{\tilde U_{\mathrm b}}$ has the eigenvalues $e^{\pm\theta_{\mathrm{bst}}/2}$, each twice, and $L_{\tilde u_{\mathrm r}}$ has $e^{\pm i\theta_{\mathrm{rot}}/2}$, each twice. Their product has the single eigenvalue $Q_t$, with two Jordan blocks of size two, and its spectrum carries no angle at all. In the regular sector the eigenvalues of $L_{\tilde Q}$ are $\varrho\,e^{i\theta_{\mathrm{pha}}}\mu_\pm$ with $\mu_\pm=U_t\pm i\sqrt{1-U_t^{2}}$ and $U_t=\operatorname{Sc}\tilde U$; at the wall $U_t\to\varepsilon$ and both eigenvalues tend to $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon=Q_t$.
+**The group is a line of shears.** It moves the identity along the nilpotent direction and stops at degree one; it has no period and carries no angle. The polar angles are in the factors: $L_{\tilde U_{\mathrm b}}$ has the eigenvalues $e^{\pm\theta_{\mathrm{bst}}/2}$, each twice, and $L_{\tilde u_{\mathrm r}}$ has $e^{\pm i\theta_{\mathrm{rot}}/2}$, each twice. Their product has the single eigenvalue $Q_t$, with two Jordan blocks of size two, and its spectrum carries no angle at all. In the regular stratum the eigenvalues of $L_{\tilde Q}$ are $\varrho\,e^{i\theta_{\mathrm{pha}}}\mu_\pm$ with $\mu_\pm=U_t\pm i\sqrt{1-U_t^{2}}$ and $U_t=\operatorname{Sc}\tilde U$; at the wall $U_t\to\varepsilon$ and both eigenvalues tend to $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon=Q_t$.
 
 **The two angles are locked.** The wall removes neither factor; it removes two real degrees of freedom. Write $\vec\Pi_{\mathrm{nil}}=\vec A+i\vec B$ with $\vec A$ and $\vec B$ real, so that $\vec A\cdot\vec B=0$ and $\lvert\vec A\rvert=\lvert\vec B\rvert=a$. The regular word carries two independent exponents, $i\frac{\theta_{\mathrm{bst}}}{2}\vec u_{\mathrm b}$ and $\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$, about two independent axes. At the wall the exact exponent is $\vec\Pi_{\mathrm{nil}}$ itself, and the formal sum of the two factor exponents differs from it by the log defect of *The Complete Polar Decomposition of an N-Regular Biquaternion*, §*The Formal Exponent and the Defect at the Wall*, whose cross term $i\varepsilon\tanh\frac{\theta_{\mathrm{bst}}}{2}\tan\frac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm b}\times\vec u_{\mathrm r}$ is non-zero because the axes are orthogonal. What the wall leaves is a pair of constraints between the two factors:
 $$
@@ -985,7 +985,7 @@ D_{\tilde Q}=\tfrac12(\tilde Q\,\cdot+\cdot\,\tilde Q^{*}),\quad
 O_{\tilde Q}=\tfrac12(\tilde Q\,\cdot-\cdot\,\tilde Q^{*}).
 $$
 
-The diagonal block preserves the sectors and the off-diagonal block carries each sector into the other. For a central factor $c$ the blocks are $\operatorname{Re}(c)$ and $i\operatorname{Im}(c)$. A one-sided multiplication preserves each sector exactly for a real scalar, exchanges the two exactly for a nonzero purely imaginary scalar, and mixes them otherwise.
+The diagonal block preserves the strata and the off-diagonal block carries each stratum into the other. For a central factor $c$ the blocks are $\operatorname{Re}(c)$ and $i\operatorname{Im}(c)$. A one-sided multiplication preserves each stratum exactly for a real scalar, exchanges the two exactly for a nonzero purely imaginary scalar, and mixes them otherwise.
 
 The pure central phase of $\pi/2$ is the exchange. The factor is $i$ or $-i$, the operator is $J(\tilde X)=i\tilde X$, and
 
@@ -993,7 +993,7 @@ $$
 J(\mathbb{B}_{\Phi})=\mathbb{B}_{\Psi},\qquad J(\mathbb{B}_{\Psi})=\mathbb{B}_{\Phi},\qquad J^{2}=-\mathrm{id},\qquad J^{-1}=L_{-i}.
 $$
 
-In coordinates, $\tilde X=ia\,e_t+\vec b$ is sent to $-a\,e_t+i\vec b$: the time reflection $(a,\vec b)\mapsto(-a,\vec b)$, an improper isometry of the Minkowski form $g=a^{2}-\lvert\vec b\rvert^{2}$. The complex norm changes sign, $\langle i\tilde X\rangle_{\natural}=-\langle\tilde X\rangle_{\natural}$, because the two sectors carry opposite signs in $\langle\cdot\rangle_{\natural}$. For a general phase the block matrix is
+In coordinates, $\tilde X=ia\,e_t+\vec b$ is sent to $-a\,e_t+i\vec b$: the time reflection $(a,\vec b)\mapsto(-a,\vec b)$, an improper isometry of the Minkowski form $g=a^{2}-\lvert\vec b\rvert^{2}$. The complex norm changes sign, $\langle i\tilde X\rangle_{\natural}=-\langle\tilde X\rangle_{\natural}$, because the two strata carry opposite signs in $\langle\cdot\rangle_{\natural}$. For a general phase the block matrix is
 
 $$
 \begin{pmatrix}
@@ -1002,9 +1002,9 @@ i\sin\theta_{\mathrm{pha}} & \cos\theta_{\mathrm{pha}}
 \end{pmatrix},
 $$
 
-the image of $\mathbb{B}_{\Phi}$ has $*$-eigenvalue $-\exp(-2i\theta_{\mathrm{pha}})$, and the sectors are reached exactly at $\theta_{\mathrm{pha}}\equiv0$ and $\theta_{\mathrm{pha}}\equiv\pi/2$ modulo $\pi$.
+the image of $\mathbb{B}_{\Phi}$ has $*$-eigenvalue $-\exp(-2i\theta_{\mathrm{pha}})$, and the strata are reached exactly at $\theta_{\mathrm{pha}}\equiv0$ and $\theta_{\mathrm{pha}}\equiv\pi/2$ modulo $\pi$.
 
-The scale acts as $\varrho$, not $\varrho^{2}$. The phase acts as $\exp(i\theta_{\mathrm{pha}})$, not as the identity. The boost and the rotor are $\mathbb{C}$-orthogonal and mix the sectors. The one-sided operator has one slot; the two-sided operator pairs two slots. The exponent reading of the half-angle, the half-rapidity and the doubling is §*The Exponential of the One-Sided Operator* above.
+The scale acts as $\varrho$, not $\varrho^{2}$. The phase acts as $\exp(i\theta_{\mathrm{pha}})$, not as the identity. The boost and the rotor are $\mathbb{C}$-orthogonal and mix the strata. The one-sided operator has one slot; the two-sided operator pairs two slots. The exponent reading of the half-angle, the half-rapidity and the doubling is §*The Exponential of the One-Sided Operator* above.
 
 Off the wall the exponential has the eigenvalues $e^{t\lambda_\pm}$, each twice, the determinant $\exp(4tQ_t)$ and the trace $4e^{tQ_t}\cos(tB)$.
 
@@ -1066,7 +1066,7 @@ The one-sided multiplication is a left translation of the algebra. The two-sided
 - [The N-Regular, spectrally regular stratum: Apotent Elements](the-n-regular-spectrally-regular-stratum-apotent-elements.html), §*The Eigenbasis, the Nilpotents, and the Peirce Corners*, for the basis, the two Peirce spinor spaces and the diagonal action used here.
 - [Relations between the Complete Polar Decomposition and Eigenbasis of an N-Regular Biquaternion](relations-between-the-complete-polar-decomposition-and-eigenbasis-of-an-n-regular-biquaternion.html), for the general dictionary between the spectral data and the polar angles when the axes do not commute.
 - [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the four factors, the modulus, the branch and the domain, and §*The Operator Reading: the Twist*, for the same word read on the spinor module.
-- [The Complete Polar Decomposition and Remarkable Subspaces](the-complete-polar-decomposition-and-remarkable-subspaces.html), for the four exponents read against the six remarkable subspaces and the sector blocks, and §*The Action on the Two Halves*, for the detailed action on the two sectors, the boost matrices and the infinitesimal split of the rotor and the boost.
+- [The Complete Polar Decomposition and Remarkable Subspaces](the-complete-polar-decomposition-and-remarkable-subspaces.html), for the four exponents read against the six remarkable subspaces and the stratum blocks, and §*The Action on the Two Halves*, for the detailed action on the two strata, the boost matrices and the infinitesimal split of the rotor and the boost.
 - [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), §*The $4\times4$ Diagonalising Matrix*, for the left and right regular representations and their eigenvalues.
 - [Biquaternion Rotations and Lorentz Transformations](biquaternion-rotations-and-lorentz-transformations.html), for the Lorentz group in biquaternionic form and the double cover.
 - [Biquaternion Rotations and Lorentz Transformations](biquaternion-rotations-and-lorentz-transformations.html), §*The Defining Representation and the Weyl Spinors*, for the Weyl spinors and the half-spin in the representation-theoretic language.

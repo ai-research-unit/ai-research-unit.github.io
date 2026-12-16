@@ -379,3 +379,5 @@ The symplectic form is the antisymmetric (imaginary) part of one Hermitian pairi
 - Chris Doran and Anthony Lasenby, *Geometric Algebra for Physicists* (Cambridge, 2003), for complex structures, Kähler forms, and the geometric algebra of Minkowski space.
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge, 2001), for zero divisors and the biquaternion norm in Clifford algebras.
 - W. R. Hamilton, *Lectures on Quaternions* (Hodges and Smith, 1853), for the quaternion product and its conjugate.
+
+The sector readings. [The Analysis, the Transform and the Singular Sets in the Material Sector](the-analysis-the-transform-and-the-singular-sets-in-the-material-sector.html) and [The Analysis, the Transform and the Singular Sets in the Informational Sector](the-analysis-the-transform-and-the-singular-sets-in-the-informational-sector.html) read the symplectic form and the norm cone on the two slices.

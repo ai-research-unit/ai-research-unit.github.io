@@ -2,13 +2,13 @@
 
 ## Introduction
 
-**The names.** The sector is the union of the scaled idempotents $\Sigma_{01}$ and the nilpotents $\Sigma_{00}$; in the matrix picture they are the rank-one projections at scale and the square-zero matrices. The scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$.
+**The names.** The stratum is the union of the scaled idempotents $\Sigma_{01}$ and the nilpotents $\Sigma_{00}$; in the matrix picture they are the rank-one projections at scale and the square-zero matrices. The scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$.
 
 **The question.** On the null cone $\det A=0$, $A\neq0$, the operator $\mathrm{Sd}_A(Y)=AYA^{\dagger}$ is singular. What is its array, its rank, its image, its kernel, its spectrum, its Jordan type and its one-parameter group, on each of the two strata?
 
 **Why it is the same statement.** This is the in-depth matrix reading of [Two-Sided Operators on the N-degenerate stratum](two-sided-operators-on-the-n-degenerate-stratum.html). The source's formula $\mathrm{Sd}_{\tilde Q}(\tilde X)=4a^2(v^{\dagger}\mathsf M_2(\tilde X)v)uu^{\dagger}$ is the whole article; the display $A=\mathsf M_2(\tilde Q)$ makes it a statement about a rank-one matrix and the two unit vectors of its singular value decomposition. The statements are the same statements, and only the writing is new.
 
-**What the article proves.** In this order. The closed form $\mathrm{Sd}_A(Y)=4a^2(v^{\dagger}Yv)uu^{\dagger}$ and its consequences: rank one, image the line $\mathbb{C}uu^{\dagger}$, kernel of dimension three. The two strata: on $\Sigma_{01}$ the operator is $|\digamma_{\mathrm{scl}}|^2$ times an idempotent, diagonalizable with spectrum $\{|\digamma_{\mathrm{scl}}|^2,0,0,0\}$; on $\Sigma_{00}$ it is square-zero, with Jordan type $2+1+1$. The trace $|\digamma_{\mathrm{scl}}|^2=4a^2\cos^2\theta$. The adjoint and the sector preservation. The exponentials. The fact that the image line is a null line, that is a rank-one projection of determinant zero.
+**What the article proves.** In this order. The closed form $\mathrm{Sd}_A(Y)=4a^2(v^{\dagger}Yv)uu^{\dagger}$ and its consequences: rank one, image the line $\mathbb{C}uu^{\dagger}$, kernel of dimension three. The two strata: on $\Sigma_{01}$ the operator is $|\digamma_{\mathrm{scl}}|^2$ times an idempotent, diagonalizable with spectrum $\{|\digamma_{\mathrm{scl}}|^2,0,0,0\}$; on $\Sigma_{00}$ it is square-zero, with Jordan type $2+1+1$. The trace $|\digamma_{\mathrm{scl}}|^2=4a^2\cos^2\theta$. The adjoint and the stratum preservation. The exponentials. The fact that the image line is a null line, that is a rank-one projection of determinant zero.
 
 **What the article does not do.** It does not treat the one-sided operators, which are [One-Sided Operators on the N-degenerate stratum in $M_2(\mathbb{C})$](one-sided-operators-on-the-n-degenerate-stratum-in-m2c.html). It does not treat the invertible case, which is [Two-Sided Operators on the N-regular stratum in $M_2(\mathbb{C})$](two-sided-operators-on-the-n-regular-stratum-in-m2c.html).
 
@@ -80,7 +80,7 @@ One Jordan chain of length two, and two zero directions.
 
 **The meaning.** On $\Sigma_{01}$ the operator is a scaled projection, on $\Sigma_{00}$ a square-zero map onto a single null line. The difference is exactly the vanishing of the overlap, which is the difference between the two strata.
 
-## Adjoints and Sectors
+## Adjoints and Strata
 
 **The adjoint.** For the inner product $\langle X,Y\rangle=\tfrac12\operatorname{tr}(X^{\dagger}Y)$,
 $$
@@ -88,7 +88,7 @@ $$
 $$
 so $\mathrm{Sd}_A^{*}=\mathrm{Sd}_{A^{\dagger}}$. The operator is self-adjoint exactly when $A$ is Hermitian.
 
-**The sectors.** If $X^{\dagger}=\pm X$ then $\left(AXA^{\dagger}\right)^{\dagger}=\pm AXA^{\dagger}$, so both strata preserve the Hermitian and the skew sectors, and there are two real $4\times4$ arrays.
+**The strata.** If $X^{\dagger}=\pm X$ then $\left(AXA^{\dagger}\right)^{\dagger}=\pm AXA^{\dagger}$, so both strata preserve the Hermitian and the skew subspaces, and there are two real $4\times4$ arrays.
 
 **The positivity.** On $\Sigma_{01}$ with $A$ Hermitian, $\mathrm{Sd}_A$ is a non-negative multiple of an orthogonal projection of rank one, so it is positive semidefinite of rank one. On $\Sigma_{00}$ it is never self-adjoint, since a non-zero square-zero map cannot be self-adjoint.
 
@@ -138,7 +138,7 @@ $$
 $$
 of rank one, image the line $\mathbb{C}uu^{\dagger}$ and kernel $\{Y:v^{\dagger}Yv=0\}$ of dimension three; verified to $2\cdot10^{-14}$. Its trace is $|\digamma_{\mathrm{scl}}|^2=4a^2\cos^2\theta$, and its determinant is zero.
 
-On $\Sigma_{01}$ it is $|\digamma_{\mathrm{scl}}|^2$ times the idempotent $\mathrm{Sd}_\Pi$ of the idempotent $\Pi$, with spectrum $\{|\digamma_{\mathrm{scl}}|^2,0,0,0\}$ and geometric multiplicities $1,3$. On $\Sigma_{00}$ it is square-zero, with Jordan type $J_2(0)\oplus0\oplus0$. The adjoint is $\mathrm{Sd}_{A^{\dagger}}$, both strata preserve the Hermitian and the skew sectors, and the exponentials are $\mathrm I_4+(e^{t|\digamma_{\mathrm{scl}}|^2}-1)\mathrm{Sd}_\Pi$ and $\mathrm I_4+t\mathrm{Sd}_A$.
+On $\Sigma_{01}$ it is $|\digamma_{\mathrm{scl}}|^2$ times the idempotent $\mathrm{Sd}_\Pi$ of the idempotent $\Pi$, with spectrum $\{|\digamma_{\mathrm{scl}}|^2,0,0,0\}$ and geometric multiplicities $1,3$. On $\Sigma_{00}$ it is square-zero, with Jordan type $J_2(0)\oplus0\oplus0$. The adjoint is $\mathrm{Sd}_{A^{\dagger}}$, both strata preserve the Hermitian and the skew subspaces, and the exponentials are $\mathrm I_4+(e^{t|\digamma_{\mathrm{scl}}|^2}-1)\mathrm{Sd}_\Pi$ and $\mathrm I_4+t\mathrm{Sd}_A$.
 
 The image line is the rank-one projection $uu^{\dagger}$: an idempotent of determinant zero, the matrix form of an idempotent of norm zero.
 
@@ -161,4 +161,4 @@ The image line is the rank-one projection $uu^{\dagger}$: an idempotent of deter
 - [One-Sided Operators on the N-degenerate stratum in $M_2(\mathbb{C})$](one-sided-operators-on-the-n-degenerate-stratum-in-m2c.html), for the rank-two one-sided operators of the same elements.
 - [Two-Sided Operators on the N-regular stratum in $M_2(\mathbb{C})$](two-sided-operators-on-the-n-regular-stratum-in-m2c.html), for the invertible case and the doubling rule away from the cone.
 - [The Hermitian Pair of Operators Acting on Two Sides in $M_2(\mathbb{C})$](the-hermitian-pair-of-operators-acting-on-two-sides-in-m2c.html), for the general two-sided family.
-- [Introduction to the Operators on the four strata in $M_2(\mathbb{C})$](introduction-to-the-operators-on-the-four-strata-in-m2c.html), for the sector table in one page.
+- [Introduction to the Operators on the four strata in $M_2(\mathbb{C})$](introduction-to-the-operators-on-the-four-strata-in-m2c.html), for the stratum table in one page.

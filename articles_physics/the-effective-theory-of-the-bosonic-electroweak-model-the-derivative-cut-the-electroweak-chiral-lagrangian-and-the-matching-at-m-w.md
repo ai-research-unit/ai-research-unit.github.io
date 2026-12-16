@@ -166,7 +166,7 @@ First, the derivative cut keeps $-\tfrac14F^2$, the chiral Goldstone term and th
 
 ## Standing
 
-The parent effective theory is [The Effective Theory of the Electroweak Model](the-effective-theory-of-the-electroweak-model-the-derivative-cut-the-chiral-lagrangian-and-the-matching-at-m-w.html). The complete density is [The Complete Lagrangian Density of the Bosonic Electroweak Model](the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html). The electromagnetic effective theory is [The Electrodynamic Effective Theory: Euler–Heisenberg](the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html).
+The parent effective theory is [The Effective Theory of the Electroweak Model](the-effective-theory-of-the-electroweak-model-the-fermi-theory-the-derivative-cut-and-the-matching-at-m-w.html). The complete density is [The Complete Lagrangian Density of the Bosonic Electroweak Model](the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html). The electromagnetic effective theory is [The Electrodynamic Effective Theory: Euler–Heisenberg](the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html).
 
 ## Checks
 
@@ -195,6 +195,6 @@ Matching at $M_W$ fixes the chiral coefficients from $g$, $g_{\mathrm Y}$ and $v
 
 ## Further Reading
 
-- [The Effective Theory of the Electroweak Model](the-effective-theory-of-the-electroweak-model-the-derivative-cut-the-chiral-lagrangian-and-the-matching-at-m-w.html). The parent effective theory.
+- [The Effective Theory of the Electroweak Model](the-effective-theory-of-the-electroweak-model-the-fermi-theory-the-derivative-cut-and-the-matching-at-m-w.html). The parent effective theory.
 - [The Complete Lagrangian Density of the Bosonic Electroweak Model](the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html). The full theory being matched.
 - [The Electrodynamic Effective Theory: Euler–Heisenberg](the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html). The photon self-interaction below the heavy thresholds.

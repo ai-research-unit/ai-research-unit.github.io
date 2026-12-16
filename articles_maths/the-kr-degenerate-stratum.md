@@ -11,7 +11,7 @@ $$
 
 It is a real cone of real codimension one, smooth off its apex, and its partner is *The Kr-regular stratum*. The two articles carry the partition of *Kr-Regularity and Degeneracy in the Biquaternion Algebra*; the spectral condition is not used as a subdivision, and §*Why There Is No Spectral Split* of that article gives the four reasons.
 
-The sector is **not homogeneous algebraically**. It splits by the algebraic norm into the **doubly null set** $\mathcal K_{\mathrm d}=\mathcal K\cap\mathcal N$, which is the Peirce lines together with the origin, and the **isotropic units** $\mathcal K_{\mathrm u}=\mathcal K\setminus\mathcal K_{\mathrm d}$. That split is the trace of the algebraic partition, zero divisors against units, and it is the only refinement of the sector that the corpus uses.
+The stratum is **not homogeneous algebraically**. It splits by the algebraic norm into the **doubly null set** $\mathcal K_{\mathrm d}=\mathcal K\cap\mathcal N$, which is the Peirce lines together with the origin, and the **isotropic units** $\mathcal K_{\mathrm u}=\mathcal K\setminus\mathcal K_{\mathrm d}$. That split is the trace of the algebraic partition, zero divisors against units, and it is the only refinement of the stratum that the corpus uses.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, of complex dimension four and real dimension eight, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu\in\mathbb{C}$. The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$, the Hermitian conjugation is $\tilde Q^{*}=\overline{Q_t}-\overline{\vec Q}$, and $\varepsilon=(1,-1,-1,-1)$. The forms are
 
@@ -73,7 +73,7 @@ with $S^5=\{W\in\mathbb{C}^3:\lVert W\rVert=1\}$, is a bijection. Hence $\mathca
 
 *Proof.* For $\tilde Q\neq0$ null, $Q_t\neq0$ and $W=\vec Q/Q_t$ has $\lVert W\rVert=|\lVert\vec Q\rVert/|Q_t|=1$; conversely $\langle Q_t(e_t+W)\rangle_{\natural*}=|Q_t|^2(1-\lVert W\rVert^2)=0$. The inverse is $\tilde Q\mapsto(Q_t,\vec Q/Q_t)$. The factor $\mathbb{C}^{\times}$ is homotopy equivalent to $S^1$.
 
-**Corollary (one orbit).** The isometry group $\mathrm{U}(1,3)$ acts transitively on $\mathcal K\setminus\{0\}$. Every $\mathrm{U}(1,3)$-invariant function on the punctured null set is constant, so the metric structure of the sector is exhausted by the value of the norm: there is no further metric invariant inside it.
+**Corollary (one orbit).** The isometry group $\mathrm{U}(1,3)$ acts transitively on $\mathcal K\setminus\{0\}$. Every $\mathrm{U}(1,3)$-invariant function on the punctured null set is constant, so the metric structure of the stratum is exhausted by the value of the norm: there is no further metric invariant inside it.
 
 *Proof.* The parametrisation identifies $\mathcal K\setminus\{0\}$ with $\mathbb{C}^{\times}\times S^5$, and $\mathrm{U}(1,3)$ acts transitively on it by §*Why There Is No Spectral Split* of the main article.
 
@@ -122,7 +122,7 @@ $$
 \{0\}=\mathcal K\cap\{0\}.
 $$
 
-**Remark (the correct refinement).** This is why the sector is refined by the algebraic norm and not by the discriminant. The algebraic norm decides invertibility, and invertibility is the property that the products, the two-sided operator and the polar decomposition follow; the discriminant decides only the separation of the eigenvalues and is not preserved by the isometry group. §*Why There Is No Spectral Split* of the main article gives the four reasons in full.
+**Remark (the correct refinement).** This is why the stratum is refined by the algebraic norm and not by the discriminant. The algebraic norm decides invertibility, and invertibility is the property that the products, the two-sided operator and the polar decomposition follow; the discriminant decides only the separation of the eigenvalues and is not preserved by the isometry group. §*Why There Is No Spectral Split* of the main article gives the four reasons in full.
 
 ## The Doubly Null Stratum
 
@@ -189,7 +189,7 @@ is surjective. On $\mathcal K_{\mathrm d}$ it is identically zero.
 
 ## Multiplication and Inversion
 
-**Theorem (the sector is not closed under multiplication).** The product of two null elements can be positive, negative or null.
+**Theorem (the stratum is not closed under multiplication).** The product of two null elements can be positive, negative or null.
 
 *Proof.* Three witnesses.
 
@@ -211,7 +211,7 @@ $$
 
 **Corollary (the strata under inversion).** The null set is stable under inversion on its units: $\mathcal K_{\mathrm u}$ is closed under inversion. It is not closed under multiplication. The doubly null set is not inversion-stable, its non-zero points being zero divisors. The isotropic units therefore form a **symmetric subset of the group of invertibles**, not a subgroup.
 
-**Remark (the products of the strata).** The doubly null set is a set of zero divisors, so its products with anything are constrained by the algebraic norm: the product of an element of $\mathcal K_{\mathrm d}$ with any element has algebraic norm zero, hence lies in $\mathcal N$. The isotropic units have non-zero algebraic norm, so their products are invertible. Neither statement uses the Krein norm, and this is the sense in which the algebraic partition is the finer one inside the sector.
+**Remark (the products of the strata).** The doubly null set is a set of zero divisors, so its products with anything are constrained by the algebraic norm: the product of an element of $\mathcal K_{\mathrm d}$ with any element has algebraic norm zero, hence lies in $\mathcal N$. The isotropic units have non-zero algebraic norm, so their products are invertible. Neither statement uses the Krein norm, and this is the sense in which the algebraic partition is the finer one inside the stratum.
 
 ## Relation to the Algebraic Partition
 
@@ -224,13 +224,13 @@ $$
 
 The pair of witnesses is $e_t+\vec e_x$, of pair $(0,2)$, and $e_t+i\vec e_x$, of pair $(0,0)$, where the pair is $(\langle\tilde Q\rangle_{\natural*},\langle\tilde Q\rangle_{\natural})$.
 
-**Corollary (the sector straddles the algebraic partition).** The null set is neither contained in the group of invertibles nor in the zero-divisor set: it meets both, and its two strata are exactly the two intersections. The Krein norm alone cannot see the difference, since it vanishes on both; the algebraic norm is the invariant that separates them.
+**Corollary (the stratum straddles the algebraic partition).** The null set is neither contained in the group of invertibles nor in the zero-divisor set: it meets both, and its two strata are exactly the two intersections. The Krein norm alone cannot see the difference, since it vanishes on both; the algebraic norm is the invariant that separates them.
 
 **Remark (the equality case).** The doubly null set is the equality case of the inequality of *Kr-Regularity and Degeneracy in the Biquaternion Algebra*, §*The degeneracy case: the null set*: an algebraic-null element has non-positive Krein norm, and it is Krein-null exactly on the Peirce lines, together with the origin. So the closed negative half-space $\{\langle\cdot\rangle_{\natural*}\le0\}$ contains the whole zero-divisor set, and the doubly null set is where the two cones touch.
 
-## Comparison with the Regular Sector
+## Comparison with the Regular Stratum
 
-| | degenerate stratum | regular sector |
+| | degenerate stratum | regular stratum |
 |---|---|---|
 | condition | $\langle\tilde Q\rangle_{\natural*}=0$ | $\langle\tilde Q\rangle_{\natural*}\neq0$ |
 | real dimension | $7$ | $8$ |
@@ -243,7 +243,7 @@ The pair of witnesses is $e_t+\vec e_x$, of pair $(0,2)$, and $e_t+i\vec e_x$, o
 | closed under inversion | on the isotropic units | on the invertibles |
 | refinement inside | algebraic norm | sign and algebraic norm |
 
-**The two sectors exhaust the algebra.** $\mathbb{B}=\mathcal K\uplus\mathbb{B}^{\natural*}$. The comparison of the algebraic classes is the point of the pair: the regular sector separates units from zero divisors by the sign, and the degenerate stratum separates them by the algebraic norm alone.
+**The two strata exhaust the algebra.** $\mathbb{B}=\mathcal K\uplus\mathbb{B}^{\natural*}$. The comparison of the algebraic classes is the point of the pair: the regular stratum separates units from zero divisors by the sign, and the degenerate stratum separates them by the algebraic norm alone.
 
 ## Consequences
 
@@ -253,9 +253,9 @@ The pair of witnesses is $e_t+\vec e_x$, of pair $(0,2)$, and $e_t+i\vec e_x$, o
 
 **The polar decomposition.** The modulus–unit decomposition $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U$ requires $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}=\langle\tilde Q\rangle_{\natural}$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}\neq0$, so it exists exactly on the group of invertibles. On the null set it therefore exists exactly on $\mathcal K_{\mathrm u}$ and fails on $\mathcal K_{\mathrm d}$; *The Complete Polar Decomposition of an N-Regular Biquaternion*.
 
-**The adjoint.** The Krein adjoint is defined at every point of the sector, the form being non-degenerate; the sector imposes no restriction on it. The operator theory is *J-Self-Adjoint and J-Unitary Operators on the General Quaternionic Sesqualgebra*.
+**The adjoint.** The Krein adjoint is defined at every point of the stratum, the form being non-degenerate; the stratum imposes no restriction on it. The operator theory is *J-Self-Adjoint and J-Unitary Operators on the General Quaternionic Sesqualgebra*.
 
-**The level set.** The sector is the level set of value zero. It bounds both sign regions of the regular sector, and its projective quotient is the null quadric, the boundary of the complex hyperbolic ball of *The Krein Level Sets and the Hyperbolic Structure*.
+**The level set.** The stratum is the level set of value zero. It bounds both sign regions of the regular stratum, and its projective quotient is the null quadric, the boundary of the complex hyperbolic ball of *The Krein Level Sets and the Hyperbolic Structure*.
 
 ## Summary
 
@@ -271,7 +271,7 @@ The pair of witnesses is $e_t+\vec e_x$, of pair $(0,2)$, and $e_t+i\vec e_x$, o
 | inversion | preserves the null set, and $\mathcal K_{\mathrm u}$ is inversion-stable |
 | operators | rank of left multiplication and the two-sided operator follow the algebraic norm; the polar decomposition exists exactly on $\mathcal K_{\mathrm u}$ |
 
-The sector is the light cone of the Krein form. It is a single orbit of the isometry group, so the metric structure sees no further subdivision; the only subdivision it admits is algebraic, and it is the split into the Peirce lines and the isotropic units. The doubly null stratum carries the zero divisors and the origin, closed and of dimension four; the isotropic units carry the rest, open and dense and of dimension seven. The Krein norm vanishes on both, and only the algebraic norm tells them apart.
+The stratum is the light cone of the Krein form. It is a single orbit of the isometry group, so the metric structure sees no further subdivision; the only subdivision it admits is algebraic, and it is the split into the Peirce lines and the isotropic units. The doubly null stratum carries the zero divisors and the origin, closed and of dimension four; the isotropic units carry the rest, open and dense and of dimension seven. The Krein norm vanishes on both, and only the algebraic norm tells them apart.
 
 ## Summary of Notation
 

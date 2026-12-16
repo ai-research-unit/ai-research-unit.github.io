@@ -340,12 +340,12 @@ $$\mathbb{C}e_t=\{Q:[Q,X]=0\ \forall X\}=\{Q:\text{fixed by every inner automorp
 - [The Spinor Module in Biquaternionic Form and Its Lorentz Action](the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html). The module that composes.
 - [The Biquaternion Universe as an Improvement of the Quaternionic Quantum Theory](the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory.html). The tensor-product obstruction in its original setting.
 - [The Tensor Product of Two Biquaternion Algebras](../articles_maths/the-tensor-product-of-two-biquaternion-algebras.html). The two-summand structure over $\mathbb{R}$.
-- [The Schrodinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html). The one-carrier fluid from which the thermodynamic slot above is built.
+- Generic Model's [The Schrodinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html). The one-carrier fluid from which the thermodynamic slot above is built.
 - [The Bispinor Space Is the Two-Qubit Space: Two Subsystems, Two Values, Two Indices](the-bispinor-space-is-the-two-qubit-space.html). The two indices of the bispinor read as the two factors.
 - [Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register](atoms-before-qubits-the-multi-qubit-register.html). The register as a sector of $\Lambda W$, and the projector that selects it.
 - [The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register](the-modes-are-the-factors-of-a-multi-qubit-register.html). A thousand fermions, the count at each scale, and what curvature adds.
 - [The Fibres Are Not the Qubits: Why a Bundle of Algebras Carries No Multi-Qubit Register](the-fibres-are-not-the-multi-qubit-register.html). Why a field of registers is a reduction of the frame bundle.
-- [Exercise: The Four Corners of a Two-Qubit State](exercise-the-four-corners-of-a-two-qubit-state.html). The corner table worked, and why the nuclear norm is not the concurrence.
+- Generic Model's [Exercise: The Four Corners of a Two-Qubit State](exercise-the-four-corners-of-a-two-qubit-state.html). The corner table worked, and why the nuclear norm is not the concurrence.
 - [The Partial Trace Is a Sum of Corners: What a Multi-Qubit Reduction Discards](../articles_maths/the-partial-trace-of-a-multi-qubit-register.html). The reduction as a sum over one family, and the $d_A^{2}(d_B^{2}-1)$ count.
 - [The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Qubit Concurrence](../articles_maths/the-three-forms-on-the-square-of-two-qubits.html). Why one form supplies both the singlet and the concurrence.
 - [Biquaternion Information Theory: States, Entropy and Relative Entropy](../articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html). The proof-level algebraic statement in Part VI; this physics article is its adaptation and numerical check.

@@ -167,6 +167,5 @@ At large field values the effective quartic remains positive; the running quarti
 
 ## Further Reading
 
-- [The Stability of the Potential of the Electroweak Model](the-stability-of-the-potential-of-the-electroweak-model-the-effective-potential-and-the-top-quark.html). The parent with the top quark.
+- [The Stability and Triviality Corner of the Electroweak Model](the-stability-and-triviality-corner-of-the-electroweak-model-the-higgs-quartic-at-one-loop.html). The parent with the top quark.
 - [The Running of the Higgs Quartic](the-running-of-the-higgs-quartic-the-gauge-and-scalar-contributions-without-a-top-loop.html). The beta function without the top loop.
-- [The One-Loop Effective Potential of the Bosonic Electroweak Model](the-one-loop-effective-potential-of-the-bosonic-electroweak-model-the-coleman-weinberg-term-without-the-top.html). The Coleman–Weinberg term.

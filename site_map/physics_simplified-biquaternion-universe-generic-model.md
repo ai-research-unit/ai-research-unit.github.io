@@ -92,6 +92,8 @@
 
 <a href="../articles_physics_simplified/the-free-dirac-equation-in-biquaternionic-form_simplified.html">The Free Dirac Equation in Biquaternionic Form (simplified)</a>
 
+<a href="../articles_physics_simplified/the-dirac-field-in-a-particular-spatial-direction_simplified.html">The Dirac Field in a Particular Spatial Direction: The Oriented Orthonormal Basis and the Peirce Basis (simplified)</a>
+
 ### The Solutions
 
 <a href="../articles_physics_simplified/degenerate-solutions-of-the-biquaternionic-proca-equation_simplified.html">Degenerate Solutions of the Biquaternionic Proca Equation (simplified)</a>

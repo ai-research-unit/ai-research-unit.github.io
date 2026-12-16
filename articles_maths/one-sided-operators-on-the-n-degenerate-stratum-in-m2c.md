@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** The sector is the union of the scaled idempotents $\Sigma_{01}$ and the nilpotents $\Sigma_{00}$; in the matrix picture they are the rank-one projections at scale and the square-zero matrices. The scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$.
+**The names.** The stratum is the union of the scaled idempotents $\Sigma_{01}$ and the nilpotents $\Sigma_{00}$; in the matrix picture they are the rank-one projections at scale and the square-zero matrices. The scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$.
 
 **The question.** On the null cone $\det A=0$, $A\neq0$, the matrix is singular, so $L_A(Y)=AY$ and $R_A(Y)=YA$ drop rank. What are their ranks, kernels, spectra, Jordan types and one-parameter groups, on the two strata $\Sigma_{01}$ and $\Sigma_{00}$?
 
@@ -230,4 +230,4 @@ The one-sided operators have rank $2$, kernel of dimension two, and images the m
 - [Two-Sided Operators on the N-degenerate stratum in $M_2(\mathbb{C})$](two-sided-operators-on-the-n-degenerate-stratum-in-m2c.html), for the rank-one two-sided operator and its single Jordan chain.
 - [One-Sided Operators on the N-regular stratum in $M_2(\mathbb{C})$](one-sided-operators-on-the-n-regular-stratum-in-m2c.html), for the invertible case that this article deforms.
 - [The Polar Decomposition from the Two Halves at $n=2$](the-polar-decomposition-from-the-two-halves-at-n-2.html), for the polar decomposition of a singular matrix.
-- [Introduction to the Operators on the four strata in $M_2(\mathbb{C})$](introduction-to-the-operators-on-the-four-strata-in-m2c.html), for the four sector table in one page.
+- [Introduction to the Operators on the four strata in $M_2(\mathbb{C})$](introduction-to-the-operators-on-the-four-strata-in-m2c.html), for the four stratum table in one page.

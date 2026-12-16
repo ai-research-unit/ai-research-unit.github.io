@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The two projectors of the algebra.** Two endomorphisms of $\mathbb{B}$ are not of the polar family and are worth naming at the start, because they act on every sector: $P_{0}=\tfrac12(\mathrm{id}+\natural)$ and $P_{1}=\tfrac12(\mathrm{id}-\natural)$, with $P_{0}^{2}=P_{0}$, $P_{1}^{2}=P_{1}$, $P_{0}P_{1}=0$ and $P_{0}+P_{1}=\mathrm{id}$. Their images are the centre $\mathbb{C}e_t$ and the complexified vector part $\mathbb{C}\mathfrak{k}$, the two summands of the Clebsch–Gordan series $V_{1/2}\otimes V_{1/2}=V_{1}\oplus V_{0}$ of the algebra. They are canonical, they carry no parameter, and nothing in this article depends on them; they are named here because they are the only two idempotent endomorphisms that come with the algebra itself. The decomposition is *The Clebsch–Gordan Decomposition of the Biquaternion Algebra*.
+**The two projectors of the algebra.** Two endomorphisms of $\mathbb{B}$ are not of the polar family and are worth naming at the start, because they act on every stratum: $P_{0}=\tfrac12(\mathrm{id}+\natural)$ and $P_{1}=\tfrac12(\mathrm{id}-\natural)$, with $P_{0}^{2}=P_{0}$, $P_{1}^{2}=P_{1}$, $P_{0}P_{1}=0$ and $P_{0}+P_{1}=\mathrm{id}$. Their images are the centre $\mathbb{C}e_t$ and the complexified vector part $\mathbb{C}\mathfrak{k}$, the two summands of the Clebsch–Gordan series $V_{1/2}\otimes V_{1/2}=V_{1}\oplus V_{0}$ of the algebra. They are canonical, they carry no parameter, and nothing in this article depends on them; they are named here because they are the only two idempotent endomorphisms that come with the algebra itself. The decomposition is *The Clebsch–Gordan Decomposition of the Biquaternion Algebra*.
 
 Throughout this article $\tilde Q$ lies in the **N-regular stratum**, so $N\neq0$ and $\tilde Q$ is invertible. The **Hermitian pair** of the biquaternion algebra, also called the **bilinear two-sided operator**, is the operator
 
@@ -44,7 +44,7 @@ $$
 \mathbb{B}_{\Psi}\cup\mathbb{B}_{\Phi}=\{\tilde Q:\tilde Q^{*}=\pm\tilde Q\}.
 $$
 
-On $\mathbb{B}_{\Phi}$ an element is $\tilde Q_-=ia\,e_t+\vec b$ with $a\in\mathbb{R}$ and $\vec b$ a real vector; on $\mathbb{B}_{\Psi}$ an element is $\tilde Q_+=a\,e_t+i\vec b$ with the same real data. The two sectors are exchanged by multiplication by $i$, which is central.
+On $\mathbb{B}_{\Phi}$ an element is $\tilde Q_-=ia\,e_t+\vec b$ with $a\in\mathbb{R}$ and $\vec b$ a real vector; on $\mathbb{B}_{\Psi}$ an element is $\tilde Q_+=a\,e_t+i\vec b$ with the same real data. The two strata are exchanged by multiplication by $i$, which is central.
 
 The **norm** of the polar series is the complex number
 
@@ -95,7 +95,7 @@ $$
 
 (e) Put $\tilde X=e_t$.
 
-The preservation of the two sectors is the structural reason the action splits into two formulas, one per sector, and the reason a two-sided operator cannot mix the Hermitian and the anti-Hermitian parts.
+The preservation of the two strata is the structural reason the action splits into two formulas, one per stratum, and the reason a two-sided operator cannot mix the Hermitian and the anti-Hermitian parts.
 
 **Corollary (the scaling of the norm).** For every invertible $\tilde Q$ and every $\tilde X$,
 
@@ -237,7 +237,7 @@ $$
 
 The boost is not $*$-unitary, because $\tilde U_{\mathrm b}^{-1}\neq\tilde U_{\mathrm b}$ unless $\theta_{\mathrm{bst}}=0$.
 
-### The Two-Sided Operator on the Two Sectors
+### The Two-Sided Operator on the Two Strata
 
 The right slot is $\tilde U_{\mathrm b}^{*}=\tilde U_{\mathrm b}$, so the two-sided operator is a **congruence**,
 
@@ -340,7 +340,7 @@ $$
 +\vec u_{\mathrm r}(\vec u_{\mathrm r}\cdot\vec X)(1-\cos\theta_{\mathrm{rot}}).
 $$
 
-On $\mathbb{B}_{\Phi}$ the rotor fixes the time direction $ie_t$ and rotates $\vec b$; on $\mathbb{B}_{\Psi}$ it fixes $e_t$ and rotates $i\vec b$. The formula is the same on the two sectors because $i$ is central.
+On $\mathbb{B}_{\Phi}$ the rotor fixes the time direction $ie_t$ and rotates $\vec b$; on $\mathbb{B}_{\Psi}$ it fixes $e_t$ and rotates $i\vec b$. The formula is the same on the two strata because $i$ is central.
 
 ## The Eigenbasis and the Two Spinor Slots
 
@@ -402,7 +402,7 @@ $$
 
 This is the precise sense in which the two-sided operator uses **two slots**. A one-sided operator uses one slot and carries the pair $(\lambda_+,\lambda_-)$; the two-sided operator uses two slots and carries the four products. The factor attached to a slot is the square root of the corresponding product; the exponent reading of that relation is §*The Doubling Rule*.
 
-The common eigenbasis is not the eigenbasis of $L_{\tilde Q}$ in general. It is the tensor product of a left eigenbasis of $L_{\tilde Q}$ and a right eigenbasis of $R_{\tilde Q^{*}}$. The two agree whenever $\tilde Q^{*}$ is diagonal in the eigenbasis of $L_{\tilde Q}$; this includes the Hermitian case $\tilde Q^{*}=\tilde Q$, where the four products are the pairings $\lambda_i\lambda_j$, and also the case in which $\tilde Q^{*}$ lies in the span of the two eigenprojections. In general they differ. For a generic polar word the two-sided operator mixes the two chiral left ideals $S_+$ and $S_-$ of the one-sided reading; the four products are still exact, but they are not the diagonal entries of the Peirce matrix. The pure factors are the exceptions: a pure boost satisfies $\tilde Q^{*}=\tilde Q$, a pure rotor satisfies $\tilde Q^{*}=\tilde Q^{-1}$, and both commute with their own eigenprojections, so their two-sided operators preserve $S_+$ and $S_-$. This does not contradict the preservation of the real forms $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$: the splitting $\mathbb{B}=S_+\oplus S_-$ is a complex splitting into left ideals, while $\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$ is a real splitting into Hermitian sectors, and they are different decompositions.
+The common eigenbasis is not the eigenbasis of $L_{\tilde Q}$ in general. It is the tensor product of a left eigenbasis of $L_{\tilde Q}$ and a right eigenbasis of $R_{\tilde Q^{*}}$. The two agree whenever $\tilde Q^{*}$ is diagonal in the eigenbasis of $L_{\tilde Q}$; this includes the Hermitian case $\tilde Q^{*}=\tilde Q$, where the four products are the pairings $\lambda_i\lambda_j$, and also the case in which $\tilde Q^{*}$ lies in the span of the two eigenprojections. In general they differ. For a generic polar word the two-sided operator mixes the two chiral left ideals $S_+$ and $S_-$ of the one-sided reading; the four products are still exact, but they are not the diagonal entries of the Peirce matrix. The pure factors are the exceptions: a pure boost satisfies $\tilde Q^{*}=\tilde Q$, a pure rotor satisfies $\tilde Q^{*}=\tilde Q^{-1}$, and both commute with their own eigenprojections, so their two-sided operators preserve $S_+$ and $S_-$. This does not contradict the preservation of the real forms $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$: the splitting $\mathbb{B}=S_+\oplus S_-$ is a complex splitting into left ideals, while $\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$ is a real splitting into Hermitian subspaces, and they are different decompositions.
 
 ## The Exponential of the Two-Sided Operator
 
@@ -579,7 +579,7 @@ $$
 \det\mathrm{Sd}_{\tilde Q}=\lvert Q_t\rvert^{8},
 $$
 
-the fourth power of the element determinant, as in the regular sector.
+the fourth power of the element determinant, as in the regular stratum.
 
 The fixed subspace of $\mathrm{Sd}_{\tilde U}$ is two-dimensional. It is not the centralizer of $\tilde U$: the norm-one element is not $*$-unitary, and $\mathrm{Sd}_{\tilde U}$ is not a conjugation. One fixed vector comes from the $3\times3$ block and one from the $1\times1$ block; both are written explicitly in §*The Fixed Directions*.
 
@@ -629,9 +629,9 @@ The product $\mathrm{Sd}_{\tilde Q}$ is $\lvert Q_t\rvert^{2}$ times a unipotent
 
 ### The Coalescence of the Two Slots
 
-In the regular sector the two-sided operator has two spinor slots, and the rotor angle and the rapidity are doubled on them. On the wall the slots do not disappear; they coalesce into the Jordan chain. The $3\times3$ block and the $1\times1$ block are the remnants of the two slots: one slot keeps a fixed vector, and the other carries the nilpotent chain of length three.
+In the regular stratum the two-sided operator has two spinor slots, and the rotor angle and the rapidity are doubled on them. On the wall the slots do not disappear; they coalesce into the Jordan chain. The $3\times3$ block and the $1\times1$ block are the remnants of the two slots: one slot keeps a fixed vector, and the other carries the nilpotent chain of length three.
 
-The central phase is invisible in the two-sided operator, as in the regular sector: $\mathrm{Sd}_{e^{i\theta_{\mathrm{pha}}}}=\mathrm{id}$. The phase is visible only in the one-sided operator. The sector therefore preserves the one-sided/two-sided operator contrast: the phase is a one-sided datum, and the two-sided operator sees only the scale, the boost and the rotor.
+The central phase is invisible in the two-sided operator, as in the regular stratum: $\mathrm{Sd}_{e^{i\theta_{\mathrm{pha}}}}=\mathrm{id}$. The phase is visible only in the one-sided operator. The stratum therefore preserves the one-sided/two-sided operator contrast: the phase is a one-sided datum, and the two-sided operator sees only the scale, the boost and the rotor.
 
 ### The Fixed Directions
 
@@ -711,7 +711,7 @@ and the two-sided operator is the composition of the positive operator $\mathrm{
 
 ## The Boundary: the Null Cone
 
-The null cone $N=0$ is the subject of *Two-Sided Operators on the N-degenerate stratum*. Only the two identities that connect the operator on the cone to the operator on the sector are recorded here. On the cone the polar word does not exist, but the two-sided operator does. If $\tilde Q\neq0$ and $\langle\tilde Q\rangle_{\natural}=0$, the matrix $\mathsf M_2(\tilde Q)$ is a nonzero $2\times2$ matrix of determinant zero, hence of complex rank one. The two-sided operator therefore has complex rank one, and its image is the complex line spanned by $\tilde Q\tilde Q^{*}$: writing $\mathsf M_2(\tilde Q)=uv^{*}$ with column $u$ and row $v^{*}$,
+The null cone $N=0$ is the subject of *Two-Sided Operators on the N-degenerate stratum*. Only the two identities that connect the operator on the cone to the operator on the stratum are recorded here. On the cone the polar word does not exist, but the two-sided operator does. If $\tilde Q\neq0$ and $\langle\tilde Q\rangle_{\natural}=0$, the matrix $\mathsf M_2(\tilde Q)$ is a nonzero $2\times2$ matrix of determinant zero, hence of complex rank one. The two-sided operator therefore has complex rank one, and its image is the complex line spanned by $\tilde Q\tilde Q^{*}$: writing $\mathsf M_2(\tilde Q)=uv^{*}$ with column $u$ and row $v^{*}$,
 
 $$
 \mathsf M_2(\tilde Q)\,X\,\mathsf M_2(\tilde Q)^{*}
@@ -790,18 +790,18 @@ On the wall $B^{2}=0$ the element is $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ 
 | $\theta_{\mathrm{bst}}\ge0$, $\theta_{\mathrm{rot}}\in[0,2\pi]$ | the rapidity and the rotation angle |
 | $B_\pm$ | the $4\times4$ matrices of the boost on $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ |
 | $\mathsf R(\theta_{\mathrm{rot}},\vec u_{\mathrm r})$ | the Rodrigues rotation matrix of the rotor |
-| $G_\pm$ | the matrices of the norm on the two sectors, $G_+=\operatorname{diag}(1,-1,-1,-1)$ and $G_-=-G_+$ |
+| $G_\pm$ | the matrices of the norm on the two strata, $G_+=\operatorname{diag}(1,-1,-1,-1)$ and $G_-=-G_+$ |
 | $CO^{+}(1,3)$ | the linear conformal Lorentz group, the image of the two-sided operator |
 | $U(1)$ | the kernel of the two-sided operator, the central unit circle |
 | $\langle\tilde Q\rangle_{\natural}=1$ | the norm-one slice, $SL(2,\mathbb{C})$ |
 
 ## Further Reading
 
-- [One-Sided Operators on the N-regular stratum](one-sided-operators-on-the-n-regular-stratum.html), for the one-sided companion: the left and right multiplications, the sector decomposition and the exchange $\mathbb{B}_{\Phi}\leftrightarrow\mathbb{B}_{\Psi}$ by the phase $i$.
+- [One-Sided Operators on the N-regular stratum](one-sided-operators-on-the-n-regular-stratum.html), for the one-sided companion: the left and right multiplications, the stratum decomposition and the exchange $\mathbb{B}_{\Phi}\leftrightarrow\mathbb{B}_{\Psi}$ by the phase $i$.
 - [The N-Regular, spectrally regular stratum: Apotent Elements](the-n-regular-spectrally-regular-stratum-apotent-elements.html), §*The Eigenbasis, the Nilpotents, and the Peirce Corners*, for the basis, the two chiral spinor spaces and the diagonal action of $\tilde Q$.
 - [Relations between the Complete Polar Decomposition and Eigenbasis of an N-Regular Biquaternion](relations-between-the-complete-polar-decomposition-and-eigenbasis-of-an-n-regular-biquaternion.html), for the general dictionary between the spectral data and the polar angles when the axes do not commute.
 - [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the four factors, the modulus, the branch and the domain, and §*The Operator Reading: the Twist*, for the same word read on the spinor module.
-- [The Complete Polar Decomposition and Remarkable Subspaces](the-complete-polar-decomposition-and-remarkable-subspaces.html), §*The Action on the Two Halves*, for the detailed action on the two sectors, the boost matrices and the comparison of the two signs.
+- [The Complete Polar Decomposition and Remarkable Subspaces](the-complete-polar-decomposition-and-remarkable-subspaces.html), §*The Action on the Two Halves*, for the detailed action on the two strata, the boost matrices and the comparison of the two signs.
 - [The Cartan Hermitian Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the Hermitian positive and $*$-unitary factors and the equation $\tilde Q\tilde Q^{*}=\tilde H^{2}$.
 - [The Quaternion Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](the-quaternion-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) and [The Hamilton Root Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](the-hamilton-root-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the two partial two-factor groupings.
 - [The Hermitian Pair of Operators Acting on Two Sides](the-hermitian-pair-of-operators-acting-on-two-sides.html), for the two-sided operator as a product of the two regular maps, its spectrum, determinant, trace and rank.
