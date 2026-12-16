@@ -90,7 +90,7 @@ and the Ricci scalar is
 
 $$
 \mathrm{Ric} = -\mathrm{Ric}_{00}+\mathrm{Ric}_{11}+\mathrm{Ric}_{22}+\mathrm{Ric}_{33}
-= \partial^2/\partial x_0^2\,h_{00}-\sum_{\imath\in\{x,y,z\}}\left(\partial^2/\partial x_0\partial r_{\imath}\,h_{k 0}+\partial^2/\partial r_{\imath}\partial x_0\,h_{0k}\right)+\sum_{\imath,l}\partial^2/\partial r_{\imath}\partial x_l\,h_{l\imath}-\Box_\Phi h .
+= \partial^2/\partial x_0^2\,h_{00}-\sum_{\imath\in\{x,y,z\}}\left(\partial^2/\partial x_0\partial r_{\imath}\,h_{\imath 0}+\partial^2/\partial r_{\imath}\partial x_0\,h_{0\imath}\right)+\sum_{\imath,l}\partial^2/\partial r_{\imath}\partial x_l\,h_{l\imath}-\Box_\Phi h .
 $$
 
 The Riemann tensor is invariant, and therefore so are $\mathrm{Ric}_{\imath\jmath}$ and $\mathrm{Ric}$: they are constructed from the metric perturbation in a way that the relabelling leaves invariant.
@@ -113,7 +113,7 @@ G_{\imath l} = \mathrm{Ric}_{\imath l} - \tfrac{1}{2}\delta_{\imath l}\mathrm{Ri
 \end{aligned}
 $$
 
-with $\bar{D}_{\jmath} = -\partial/\partial x_0\bar{h}_{0\jmath}+\sum_{\imath\in\{x,y,z\}}\partial/\partial r_{\imath}\bar{h}_{k\jmath}$ and $\bar{S} = \partial^2/\partial x_0^2\bar{h}_{00}-\sum_{\imath\in\{x,y,z\}}(\partial^2/\partial x_0\partial r_{\imath}\bar{h}_{k 0}+\partial^2/\partial r_{\imath}\partial x_0\bar{h}_{0k})+\sum_{\imath,l}\partial^2/\partial r_{\imath}\partial r_l\bar{h}_{l\imath}$; the minus on the time row of each contraction is the one minus of the interval.
+with $\bar{D}_{\jmath} = -\partial/\partial x_0\bar{h}_{0\jmath}+\sum_{\imath\in\{x,y,z\}}\partial/\partial r_{\imath}\bar{h}_{\imath\jmath}$ and $\bar{S} = \partial^2/\partial x_0^2\bar{h}_{00}-\sum_{\imath\in\{x,y,z\}}(\partial^2/\partial x_0\partial r_{\imath}\bar{h}_{\imath 0}+\partial^2/\partial r_{\imath}\partial x_0\bar{h}_{0\imath})+\sum_{\imath,l}\partial^2/\partial r_{\imath}\partial r_l\bar{h}_{l\imath}$; the minus on the time row of each contraction is the one minus of the interval.
 
 The **harmonic fixing condition** is the condition
 
@@ -168,13 +168,13 @@ $$
 \boxed{\;h_{\imath\jmath} = \langle \varepsilon_{\imath}, \delta\tilde{E}_{\Phi,\jmath}\rangle_{\natural} + \langle \delta\tilde{E}_{\Phi,\imath}, \varepsilon_{\jmath}\rangle_{\natural} \;=\; \mathrm{Sc}\!\left(\varepsilon_{\imath}^{\natural}\,\delta\tilde{E}_{\Phi,\jmath}\right) + \mathrm{Sc}\!\left(\delta\tilde{E}_{\Phi,\imath}^{\natural}\,\varepsilon_{\jmath}\right)\;}.
 $$
 
-The right-hand side is automatically symmetric in $\mu\jmath$, because the general quaternionic bilinear form $\langle\cdot,\cdot\rangle_{\natural}$ is symmetric. The map is also surjective onto symmetric perturbations: given any symmetric $h_{\imath\jmath}$, the choice
+The right-hand side is automatically symmetric in $\imath\jmath$, because the general quaternionic bilinear form $\langle\cdot,\cdot\rangle_{\natural}$ is symmetric. The map is also surjective onto symmetric perturbations: given any symmetric $h_{\imath\jmath}$, the choice
 
 $$
-\delta\tilde{E}_{\Phi,\imath} = \tfrac{1}{2}\sum_{\imath} h_{\imath k}\,\varepsilon_{\mathrm{du},k} ,
+\delta\tilde{E}_{\Phi,\imath} = \tfrac{1}{2}\sum_k h_{\imath k}\,\varepsilon_{\mathrm{du},k} ,
 $$
 
-reproduces it exactly, since $\sum_{\imath}\langle \varepsilon_{\imath}, \tfrac{1}{2}h_{\jmath k}\varepsilon_{\mathrm{du},k}\rangle_{\natural} = \tfrac{1}{2}h_{\jmath\imath}$ and the two terms add to $h_{\imath\jmath}$. Both statements were checked numerically: the symmetry on random perturbations, the surjectivity on random symmetric $h$, and the rank of the map on the sixteen frame directions, which is $10$ with a kernel of dimension $6$.
+reproduces it exactly, since $\sum_k\langle \varepsilon_{\imath}, \tfrac{1}{2}h_{\jmath k}\varepsilon_{\mathrm{du},k}\rangle_{\natural} = \tfrac{1}{2}h_{\jmath\imath}$ and the two terms add to $h_{\imath\jmath}$. Both statements were checked numerically: the symmetry on random perturbations, the surjectivity on random symmetric $h$, and the rank of the map on the sixteen frame directions, which is $10$ with a kernel of dimension $6$.
 
 ### The Counting
 
@@ -260,7 +260,7 @@ This is the precise sense in which the graviton is not a material biquaternion, 
 - The natural packaging that does land in an algebra sector lands in $\mathbb{B}_{\Psi}$, not $\mathbb{B}_{\Phi}$, and it retains only the trace.
 - It is not any single element of $\mathbb{B}$: eight real dimensions cannot hold ten components.
 
-The correct carrier is the frame perturbation. For each coordinate direction $\mu$, $\delta\tilde{E}_{\Phi,\imath}$ is a material-sector biquaternion, i.e. a four-vector; the collection $\{\delta\tilde{E}_{\Phi,\imath}\}$ is an **$\mathbb{B}_{\Phi}$-valued one-form**, sixteen real components modulo the six-dimensional local Lorentz kernel. The potential of the linearized graviton lives in the same sector as the electromagnetic potential, but as a one-form of material four-vectors rather than as one material four-vector. This is the framework's version of the statement that the graviton is a spin-two field while the photon is spin-one: both potentials are valued in $\mathbb{B}_{\Phi}$, and they differ in the index structure carried on top of it.
+The correct carrier is the frame perturbation. For each coordinate direction $\imath$, $\delta\tilde{E}_{\Phi,\imath}$ is a material-sector biquaternion, i.e. a four-vector; the collection $\{\delta\tilde{E}_{\Phi,\imath}\}$ is an **$\mathbb{B}_{\Phi}$-valued one-form**, sixteen real components modulo the six-dimensional local Lorentz kernel. The potential of the linearized graviton lives in the same sector as the electromagnetic potential, but as a one-form of material four-vectors rather than as one material four-vector. This is the framework's version of the statement that the graviton is a spin-two field while the photon is spin-one: both potentials are valued in $\mathbb{B}_{\Phi}$, and they differ in the index structure carried on top of it.
 
 ## Redundancy as the Derivative of a Material Four-Vector
 

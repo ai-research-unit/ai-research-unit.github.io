@@ -79,7 +79,7 @@ the general curvature and not a special writing of it.
 $$
 F_{\imath\jmath}F_{\imath\jmath}=2\bigl(\vec B^{2}-\vec E^{2}\bigr),
 \qquad
-F_{\imath\jmath}\tilde F_{\imath\jmath}\ \propto\ \vec E\cdot\vec B ,
+\sum_{\imath,\jmath}F_{\imath\jmath}\tilde F_{\imath\jmath}\ \propto\ \vec E\cdot\vec B ,
 \qquad
 \tilde F_{\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma},
 $$
@@ -89,7 +89,7 @@ line is a convention-dependent factor of $4$. The first is the invariant that th
 invariant it omits, and the omission is the $\theta$ angle's.
 
 **Why the second is omitted.** Three reasons that agree. It is a total derivative,
-$\partial_{\imath}(\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma)$, so it contributes nothing to the
+$\sum_{\imath}\partial_{\imath}(\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma)$, so it contributes nothing to the
 equation of motion. Its integral is the instanton number, so on the trivial bundle of this category it multiplies
 zero. And it is parity-odd, so a nonzero coefficient would be a parity-violating coupling of the photon to the
 vacuum, which nothing in the content supplies. [The Completeness of the Abelian List](the-completeness-of-the-abelian-list-why-no-other-dimension-four-piece-exists.html)

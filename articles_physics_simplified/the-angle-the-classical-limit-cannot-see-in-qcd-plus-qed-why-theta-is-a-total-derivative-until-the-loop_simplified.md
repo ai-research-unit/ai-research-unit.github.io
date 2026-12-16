@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-angle-the-classical-limit-cannot-see-in-qcd-plus-qed-why-theta-is-a-total-derivative-until-the-loop.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The QCD theta term $\theta_{\mathrm{QCD}}g_s^2\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}/(32\pi^2)$ is a total derivative $\theta\partial_\imath K_{\imath}$ and integrates to $\theta Q_{\mathrm{top}}\in 2\pi\mathbb Z$-valued topological charge; it is invisible classically and perturbatively in the trivial sector, becoming physical through instantons and the one-loop axial anomaly, while there is no electromagnetic theta angle and no weak CKM phase.
+**Claim.** The QCD theta term $\theta_{\mathrm{QCD}}g_s^2\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}/(32\pi^2)$ is a total derivative $\theta\sum_\imath\partial_\imath K_{\imath}$ and integrates to $\theta Q_{\mathrm{top}}\in 2\pi\mathbb Z$-valued topological charge; it is invisible classically and perturbatively in the trivial sector, becoming physical through instantons and the one-loop axial anomaly, while there is no electromagnetic theta angle and no weak CKM phase.
 
 ## The Load-Bearing Ideas
 
@@ -46,14 +46,14 @@ $$
 With no weak sector there is no CKM phase; $\bar\theta$ is the only strong CP-odd parameter. Consequences of the anomaly include $\pi_{0}\to\gamma\gamma$, the $\eta'$ mass, and the Wess–Zumino–Witten term.
 
 ### 4. No electromagnetic theta
-$\sum_{\imath,\jmath}F_{\imath\jmath}\tilde F_{\imath\jmath}=2\sum_\imath\partial_\imath(\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_\jmath\partial_\rho A_\sigma)$ is also a total derivative, but $\pi_3(\mathrm{U}(1))=0$: no finite-action instantons and no integer topological sectors, so no theta vacuum and no physical $\theta_{\mathrm{em}}$. The electromagnetic anomaly term exists in $\partial_\imath J_{5,\imath}$ but does not define a separate parameter. QCD+QED has exactly one theta angle, $\theta_{\mathrm{QCD}}$; the QED case has none.
+$\sum_{\imath,\jmath}F_{\imath\jmath}\tilde F_{\imath\jmath}=2\sum_\imath\partial_\imath(\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_\jmath\partial_\rho A_\sigma)$ is also a total derivative, but $\pi_3(\mathrm{U}(1))=0$: no finite-action instantons and no integer topological sectors, so no theta vacuum and no physical $\theta_{\mathrm{em}}$. The electromagnetic anomaly term exists in $\sum_\imath\partial_\imath J_{5,\imath}$ but does not define a separate parameter. QCD+QED has exactly one theta angle, $\theta_{\mathrm{QCD}}$; the QED case has none.
 
 ### 5. Checks
 Total derivative identity and instanton action $8\pi^2/g_s^2$; classical equations independent of $\theta$; perturbative amplitudes in the trivial sector vanish; colour anomaly coefficient $N_f$, electromagnetic coefficient $\sum_fN_cQ_f^2=5$ (quark part; leptons add if included); $\bar\theta$ invariant; no electromagnetic theta, weak phase, CKM, axion or scalar.
 
 
 ### 6. Additional review points
-- The theta term is a total derivative $\theta\,\partial_\imath K_{\imath}$, so it does not affect the local classical equations of motion.
+- The theta term is a total derivative $\theta\,\sum_\imath\partial_\imath K_{\imath}$, so it does not affect the local classical equations of motion.
 - Perturbatively around the trivial vacuum it gives no on-shell amplitude because the epsilon-tensor vertex cannot transfer momentum.
 - Quantum mechanically it is physical through integer instanton charge, weighting sectors by $e^{i\theta Q}$, and through the one-loop axial anomaly.
 - A chiral rotation shifts theta and the anomaly supplies the compensating term from the non-invariant fermion measure.
@@ -66,9 +66,9 @@ The full article proves the total-derivative property, explains the perturbative
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The theta term is $\mathcal L_\theta=\theta_{\mathrm{QCD}}g_s^2G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}/(32\pi^2)=\theta_{\mathrm{QCD}}\partial_\imath K_{\imath}$, with $K_{\imath}$ the Chern–Simons current. In the classical equations of motion it contributes only a surface term, so it does not change local solutions; in perturbation theory around the trivial vacuum, the vertex carries the epsilon tensor and on-shell amplitudes vanish because the total derivative cannot transfer momentum.
+**Derivation snapshot.** The theta term is $\mathcal L_\theta=\theta_{\mathrm{QCD}}g_s^2\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}/(32\pi^2)=\theta_{\mathrm{QCD}}\sum_\imath\partial_\imath K_{\imath}$, with $K_{\imath}$ the Chern–Simons current. In the classical equations of motion it contributes only a surface term, so it does not change local solutions; in perturbation theory around the trivial vacuum, the vertex carries the epsilon tensor and on-shell amplitudes vanish because the total derivative cannot transfer momentum.
 
-**Counting check.** The theta term is proportional to $\partial_\imath K_{\imath}$ and has no effect on local classical equations. Its quantum effects enter through integer instanton charge in $e^{i\theta Q}$ and through the one-loop axial anomaly. There is no $\theta_{\mathrm{em}}$ and no CKM phase.
+**Counting check.** The theta term is proportional to $\sum_\imath\partial_\imath K_{\imath}$ and has no effect on local classical equations. Its quantum effects enter through integer instanton charge in $e^{i\theta Q}$ and through the one-loop axial anomaly. There is no $\theta_{\mathrm{em}}$ and no CKM phase.
 
 **Limit check.** Set $\theta_{\mathrm{QCD}}=0$: the CP-odd topological source is removed but the axial anomaly remains. Set $g_s=0$: the colour topological term disappears, leaving only the electromagnetic $F\tilde F$ total derivative with no theta parameter. The anomaly's electromagnetic term remains even without theta.
 
@@ -76,7 +76,7 @@ The full article proves the total-derivative property, explains the perturbative
 **Place in the category.** The article connects The Gauge Identity and Anomaly, The Solutions of QCD+QED, and The Counterterms. The theta-zero case is in The Quenched and Theta-Zero Cases. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-The QCD theta term is a total derivative $\theta_{\mathrm{QCD}}\partial_\imath K_{\imath}$ integrating to $\theta_{\mathrm{QCD}}Q_{\mathrm{top}}$, so the classical equations and trivial-sector perturbation theory do not see it. Instantons with action $8\pi^2/g_s^2$ and the theta vacuum $|\theta\rangle=\sum_Qe^{i\theta Q}|Q\rangle$ make it physical non-perturbatively. The one-loop axial anomaly breaks the classical axial symmetry, shifts $\theta$ under chiral rotations, and makes $\bar\theta=\theta_{\mathrm{QCD}}+\arg\det M_q$ the invariant CP-odd parameter. There is no electromagnetic theta angle because $\mathrm{U}(1)$ has no instantons and $F\tilde F$ has trivial topology, and there is no weak CKM phase. The anomaly also produces $\pi_{0}\to\gamma\gamma$ and the $\eta'$ mass and requires the Wess–Zumino–Witten term.
+The QCD theta term is a total derivative $\theta_{\mathrm{QCD}}\sum_\imath\partial_\imath K_{\imath}$ integrating to $\theta_{\mathrm{QCD}}Q_{\mathrm{top}}$, so the classical equations and trivial-sector perturbation theory do not see it. Instantons with action $8\pi^2/g_s^2$ and the theta vacuum $|\theta\rangle=\sum_Qe^{i\theta Q}|Q\rangle$ make it physical non-perturbatively. The one-loop axial anomaly breaks the classical axial symmetry, shifts $\theta$ under chiral rotations, and makes $\bar\theta=\theta_{\mathrm{QCD}}+\arg\det M_q$ the invariant CP-odd parameter. There is no electromagnetic theta angle because $\mathrm{U}(1)$ has no instantons and $F\tilde F$ has trivial topology, and there is no weak CKM phase. The anomaly also produces $\pi_{0}\to\gamma\gamma$ and the $\eta'$ mass and requires the Wess–Zumino–Witten term.
 
 ## The One-Sentence Version
 $\theta_{\mathrm{QCD}}$ multiplies a total derivative and is invisible classically, becoming physical only through instantons and the one-loop axial anomaly, with no electromagnetic theta or weak CKM phase.

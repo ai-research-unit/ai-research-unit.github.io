@@ -21,7 +21,7 @@ $$
 
 elliptic where it was hyperbolic, and this is the setting for instantons.
 
-Both star signs were recomputed directly from $(\star F)_{\imath\jmath}=\tfrac12\sum_{\rho\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma}$ by applying it twice to each of the six basis two-forms, and in components $F_{4k}=E_{\imath}$, $F_{j\imath}=\epsilon_{j\imath l}B_l$ the condition reads simply $\vec B=\pm\vec E$ — checked exactly on a generic field. So an instanton is a Euclidean object: a configuration obeying $F=\star F$ on the Lorentzian slice would be, on real fields, the zero field. What is available in the Lorentzian case is the complex combination $F\pm i\star F$ — the Riemann–Silberstein halves — but these are two complex halves of one real field, not independent real solutions.
+Both star signs were recomputed directly from $(\star F)_{\imath\jmath}=\tfrac12\sum_{\rho\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma}$ by applying it twice to each of the six basis two-forms, and in components $F_{4k}=E_{\imath}$, $F_{j\imath}=\sum_l\epsilon_{j\imath l}B_l$ the condition reads simply $\vec B=\pm\vec E$ — checked exactly on a generic field. So an instanton is a Euclidean object: a configuration obeying $F=\star F$ on the Lorentzian slice would be, on real fields, the zero field. What is available in the Lorentzian case is the complex combination $F\pm i\star F$ — the Riemann–Silberstein halves — but these are two complex halves of one real field, not independent real solutions.
 
 ## The Load-Bearing Ideas
 
@@ -83,7 +83,7 @@ $$
 \sum_{\imath}\partial F_{\imath\jmath}/\partial R_{\imath}=0\ \Longleftrightarrow\ \sum_{\imath}\partial(\star F_{\imath\jmath})/\partial R_{\imath}=0,
 $$
 
-the divergence of the dual vanishing identically for a general abelian $F=dA$ while the divergence of $F$ does not — so if $F=\pm\star F$ then $\sum_{\imath}\partial F_{\imath\jmath}/\partial R_{\imath}=\pm\sum_{\imath}\partial(\star F_{\imath\jmath})/\partial R_{\imath}=0$, and every self-dual finite-action field is automatically a source-free solution of the second-order equation. The non-abelian statement is the same with $\partial/\partial R_{\imath}$ replaced by $D_{\imath}=\partial/\partial R_{\imath}+i\kappa[\mathcal{A}_{\imath},\cdot]$: the Bianchi identity $D_{[\imath}F_{\jmath\rho]}=0$ is $D_{\imath}\star F_{\imath\jmath}=0$, and self-duality turns it into the Yang–Mills equation $D_{\imath}F_{\imath\jmath}=0$ — the converse is false.
+the divergence of the dual vanishing identically for a general abelian $F=dA$ while the divergence of $F$ does not — so if $F=\pm\star F$ then $\sum_{\imath}\partial F_{\imath\jmath}/\partial R_{\imath}=\pm\sum_{\imath}\partial(\star F_{\imath\jmath})/\partial R_{\imath}=0$, and every self-dual finite-action field is automatically a source-free solution of the second-order equation. The non-abelian statement is the same with $\partial/\partial R_{\imath}$ replaced by $D_{\imath}=\partial/\partial R_{\imath}+i\kappa[\mathcal{A}_{\imath},\cdot]$: the Bianchi identity $D_{[\imath}F_{\jmath\rho]}=0$ is $\sum_\imath D_{\imath}\star F_{\imath\jmath}=0$, and self-duality turns it into the Yang–Mills equation $\sum_\imath D_{\imath}F_{\imath\jmath}=0$ — the converse is false.
 
 Self-duality saturates the Bogomolny bound: the pointwise identity
 

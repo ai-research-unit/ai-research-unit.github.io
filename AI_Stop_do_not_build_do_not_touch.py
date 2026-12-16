@@ -33,6 +33,7 @@
 # sync_index.py -- are the only route from the .md sources to the deploy folder.
 # A change here rewrites pages wholesale and can delete deployed files, so it is
 # made only on the user's explicit request, never as a side effect of another task.
+import posixpath
 import re
 import shutil
 import subprocess
@@ -491,6 +492,28 @@ _INDEX_H1 = re.compile(r"^#\s*__.+?__\s*$")
 _INDEX_SIMPLIFIED = re.compile(
     r'^\s*-+>\s*<a href="[^"]*_simplified\.html">Simplified version of this article</a>\s*$')
 
+# The copy moves up one folder, from articles_physics/ to the site root, so
+# relative links in the introduction need that move applied to them.
+_INDEX_BASE = INDEX_SOURCE.parent.relative_to(SRC).as_posix()
+_INDEX_MD_LINK = re.compile(r'(\]\(\s*<?)([^)\s>]+)(>?(?:\s+(?:"[^"]*"|\'[^\']*\'))?\s*\))')
+_INDEX_HTML_LINK = re.compile(r'(\b(?:href|src)\s*=\s*["\'])([^"\']+)(["\'])')
+
+
+def _rebase_index_url(url):
+    if not url or url.startswith(("#", "/", "//")):
+        return url
+    if re.match(r"^[A-Za-z][A-Za-z0-9+.-]*:", url):
+        return url
+    path, sep, suffix = url.partition("?")
+    if "#" in path:
+        path, hash_sep, fragment = path.partition("#")
+        suffix = "#" + fragment + (sep and "?" + suffix or "")
+    elif sep:
+        suffix = sep + suffix
+    if not path:
+        return url
+    return posixpath.normpath(posixpath.join(_INDEX_BASE, path)) + suffix
+
 
 def index_text(source):
     """Copy the introduction, keeping only its H1 replaced by INDEX_TITLE."""
@@ -515,7 +538,11 @@ def index_text(source):
             continue
         kept.append(lines[i])
         i += 1
-    return "".join(kept)
+    text = "".join(kept)
+    text = _INDEX_MD_LINK.sub(
+        lambda m: m.group(1) + _rebase_index_url(m.group(2)) + m.group(3), text)
+    return _INDEX_HTML_LINK.sub(
+        lambda m: m.group(1) + _rebase_index_url(m.group(2)) + m.group(3), text)
 
 
 def sync_index():
