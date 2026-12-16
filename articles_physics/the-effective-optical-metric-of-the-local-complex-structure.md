@@ -21,7 +21,7 @@ Throughout, the algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ w
 
 ### Gordon's construction
 
-Maxwell's equations in a medium with permittivity $\epsilon$ and permeability $\mu$ have the same form as in vacuum with a different metric. Gordon's observation is that for a dielectric of index $n$ moving with four-velocity $v_{\imath}$, the field equations in the medium are equivalent to the vacuum field equations in the effective metric
+Maxwell's equations in a medium with permittivity $\epsilon$ and permeability $\mu$ have the same form as in vacuum with a different metric. Gordon's observation is that for a dielectric of index $n$ moving with material four-velocity element $\tilde V_\Phi=v_t e_t+\sum_{\imath} v_{\imath}\vec e_{\imath}$ and coefficient list $v_{\imath}$, the field equations in the medium are equivalent to the vacuum field equations in the effective metric
 $$
 g_{\mathrm{J},\imath\jmath}=\delta_{\imath\jmath}+\left(1-\frac{1}{n^2}\right)v_{\imath} v_{\jmath} ,
 \qquad
@@ -31,7 +31,7 @@ Here $\delta_{\imath\jmath}=(1,1,1,1)$ is the unit metric on the four $Q_{\imath
 
 ### The static case
 
-For a medium at rest, $v_{\imath}=(i,0,0,0)$ and $v_tv_t=-1$, so the interval of $g_{\mathrm J}$ is
+For a medium at rest, $\tilde V_\Phi=i e_t$ has coefficient list $v_{\imath}=(i,0,0,0)$, and $v_tv_t=-1$, so the interval of $g_{\mathrm J}$ is
 $$
 -\frac{1}{n^2}\,d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2 .
 $$
@@ -113,7 +113,7 @@ Read further, the conformal factor is a **dilaton** shape: the scene at each poi
 ## Checks
 
 1. **The interval.** $(i\,dr'_t)^2+dr_x^2+dr_y^2+dr_z^2=i^2d{r'_t}^2+d\vec r^2=-d{r'_t}^2+d\vec r^2$: one minus among four terms, inertia $(3,1)$.
-2. **The rest metric.** At $v_{\imath}=(i,0,0,0)$ with $v_{\imath} v_{\imath}=-1$, $g_{\mathrm{J},tt}=1+(1-1/n^2)(-1)=1/n^2$, so the Gordon interval is $-(1/n^2)d{r'_t}^2+d\vec r^2$.
+2. **The rest metric.** At rest, $\tilde V_\Phi=i e_t$ has coefficient list $v_{\imath}=(i,0,0,0)$ with $v_{\imath} v_{\imath}=-1$, $g_{\mathrm{J},tt}=1+(1-1/n^2)(-1)=1/n^2$, so the Gordon interval is $-(1/n^2)d{r'_t}^2+d\vec r^2$.
 3. **The cone.** $-(d{r'_t}^2/n^2)+d\vec r^2=0$ gives $|d\vec r/dr'_t|=1/n=c$, the medium's coordinate light speed.
 4. **The agreement.** With $n=1/c$, $1/n^2=c^2$; the framework's interval and Gordon's are the same quadratic form at $n=1.00$, $1.50$, $2.00$ and $3.30$, to $10^{-14}$ or better.
 5. **The scale identity.** $n=1/c$, equivalently $c=1/n$: the algebra's single scale is the index.

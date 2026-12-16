@@ -17,8 +17,8 @@ $$
 \boxed{\;
 M_W=\frac{\hat g\,v}{2},\quad M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2},\quad
 \frac{M_Z}{M_W}=\frac{1}{\cos\theta_W},\quad
-A_\mu=\sin\theta_W W_{3,\mu}+\cos\theta_W B_\mu,\quad
-Z_\mu=\cos\theta_W W_{3,\mu}-\sin\theta_W B_\mu\;}
+A_\imath=\sin\theta_W W_{3,\imath}+\cos\theta_W B_\imath,\quad
+Z_\imath=\cos\theta_W W_{3,\imath}-\sin\theta_W B_\imath\;}
 $$
 
 The two masses are not independent: they follow from $g$, $g_{\mathrm Y}$ and $v$. The photon is massless, and the tree-level relation $\rho=1$ holds.
@@ -28,11 +28,11 @@ The two masses are not independent: they follow from $g$, $g_{\mathrm Y}$ and $v
 The charged vector is
 
 $$
-W_{\pm,\mu}=\frac{W_{1,\mu}\mp iW_{2,\mu}}{\sqrt2},\qquad
-(W_{+})_\mu^\dagger=W_{-,\mu} .
+W_{\pm,\imath}=\frac{W_{1,\imath}\mp iW_{2,\imath}}{\sqrt2},\qquad
+(W_{+})_\imath^\dagger=W_{-,\imath} .
 $$
 
-Its free equation is $(\Box+M_W^2)W_{\pm,\mu}=0$ with $\partial_{\mu} W_{\pm,\mu}=0$. It has three polarisations: two transverse and one longitudinal. The longitudinal polarisation is the eaten charged Goldstone. Its mass is
+Its free equation is $(\Box+M_W^2)W_{\pm,\imath}=0$ with $\partial_{\imath} W_{\pm,\imath}=0$. It has three polarisations: two transverse and one longitudinal. The longitudinal polarisation is the eaten charged Goldstone. Its mass is
 
 $$
 M_W=\frac{\hat g\,v}{2}=2.62182\times10^{-18}
@@ -45,16 +45,16 @@ in the corpus's units, using the rationalized amplitude coupling $\hat g=2\sqrt2
 The neutral massive vector is
 
 $$
-Z_\mu=\cos\theta_W\,W_{3,\mu}-\sin\theta_W\,B_\mu .
+Z_\imath=\cos\theta_W\,W_{3,\imath}-\sin\theta_W\,B_\imath .
 $$
 
-Its free equation is $(\Box+M_Z^2)Z_\mu=0$ with $\partial_{\mu} Z_\mu=0$, three polarisations, and mass
+Its free equation is $(\Box+M_Z^2)Z_\imath=0$ with $\partial_{\imath} Z_\imath=0$, three polarisations, and mass
 
 $$
 M_Z=\frac{\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v}{2}=\frac{M_W}{\cos\theta_W}=2.99020\times10^{-18}.
 $$
 
-Its couplings are those of the neutral current built from $T_3\cos\theta_W-Y\sin\theta_W$, with the scalar doublet as the only matter source. Its Higgs coupling is $2M_Z^2/v$ (vertex normalization), or $M_Z^2/v$ as the coefficient of $hZ_\mu Z_{\mu}$ in the density.
+Its couplings are those of the neutral current built from $T_3\cos\theta_W-Y\sin\theta_W$, with the scalar doublet as the only matter source. Its Higgs coupling is $2M_Z^2/v$ (vertex normalization), or $M_Z^2/v$ as the coefficient of $hZ_\imath Z_{\imath}$ in the density.
 
 ## The Gauge Vertices
 
@@ -95,9 +95,9 @@ There are no fermion couplings and no fermionic decay channels in this category.
 
 | Symbol | Meaning |
 |---|---|
-| $W_{\pm,\mu}$ | Charged massive vector |
-| $Z_\mu$ | Neutral massive vector |
-| $A_\mu$ | Photon |
+| $W_{\pm,\imath}$ | Charged massive vector |
+| $Z_\imath$ | Neutral massive vector |
+| $A_\imath$ | Photon |
 | $\theta_W$ | Weinberg angle |
 | $M_W,M_Z$ | Vector masses |
 

@@ -178,26 +178,26 @@ This is the whole content of the prescription: the two poles are displaced in *o
 - for $\delta t>0$, close the contour in the lower half-plane and pick up the pole at $+E_{\vec p}$;
 - for $\delta t<0$, close in the upper half-plane and pick up the pole at $-E_{\vec p}$.
 
-Write $p_+=(E_{\vec p},\vec p)$ and $p_-=(-E_{\vec p},\vec p)$. The residues are
+Write $\tilde P_+=iE_{\vec p}e_t+\vec p_\Phi$ and $\tilde P_-=-iE_{\vec p}e_t+\vec p_\Phi$, with $\mathcal A_\pm$ the momentum action at the two elements. The residues are
 
 $$
 \mathrm{Res}_{p_0=+E_{\vec p}}\frac{\mathcal{A}_p(\tilde Q)+m\tilde Q}{p_0^2-E_{\vec p}^2}
-=\frac{\mathcal{A}_{p_+}(\tilde Q)+m\tilde Q}{2E_{\vec p}},
+=\frac{\mathcal{A}_+(\tilde Q)+m\tilde Q}{2E_{\vec p}},
 \qquad
 \mathrm{Res}_{p_0=-E_{\vec p}}\frac{\mathcal{A}_p(\tilde Q)+m\tilde Q}{p_0^2-E_{\vec p}^2}
-=\frac{\mathcal{A}_{p_-}(\tilde Q)+m\tilde Q}{-2E_{\vec p}}.
+=\frac{\mathcal{A}_-(\tilde Q)+m\tilde Q}{-2E_{\vec p}}.
 $$
 
 The contour contributes $-2\pi i$ when it closes below and $+2\pi i$ when it closes above. With the residues above and the overall factor $i$ of $S_F$, the two cases are
 
 $$
-\delta t>0:\quad i\,(-2\pi i)\,\frac{\mathcal{A}_{p_+}(\tilde Q)+m\tilde Q}{2E_{\vec p}}
-=2\pi\,\frac{\mathcal{A}_{p_+}(\tilde Q)+m\tilde Q}{2E_{\vec p}},
+\delta t>0:\quad i\,(-2\pi i)\,\frac{\mathcal{A}_+(\tilde Q)+m\tilde Q}{2E_{\vec p}}
+=2\pi\,\frac{\mathcal{A}_+(\tilde Q)+m\tilde Q}{2E_{\vec p}},
 $$
 
 $$
-\delta t<0:\quad i\,(+2\pi i)\,\frac{\mathcal{A}_{p_-}(\tilde Q)+m\tilde Q}{-2E_{\vec p}}
-=2\pi\,\frac{\mathcal{A}_{p_-}(\tilde Q)+m\tilde Q}{2E_{\vec p}},
+\delta t<0:\quad i\,(+2\pi i)\,\frac{\mathcal{A}_-(\tilde Q)+m\tilde Q}{-2E_{\vec p}}
+=2\pi\,\frac{\mathcal{A}_-(\tilde Q)+m\tilde Q}{2E_{\vec p}},
 $$
 
 in both lines the product of the two imaginary units being $i^2=-1$.
@@ -205,20 +205,20 @@ in both lines the product of the two imaginary units being $i^2=-1$.
 Both carry the same **positive** weight: the sign of the half-plane and the sign inside the residue cancel, and the $2\pi$ cancels against the $1/(2\pi)$ of the $p_0$ measure, leaving $1/(2E_{\vec p})$, which is the normalisation of $W_\pm$. The fermionic minus is therefore not in the contour, and it must come from the numerator. For $\delta t>0$ the $p_0$ integral is already the positive-frequency integrand of $W_+$. For $\delta t<0$ it is
 
 $$
-\frac{\mathcal{A}_{p_-}(\tilde Q)+m\tilde Q}{2E_{\vec p}}\,\exp\!\big(+2\pi\,iE_{\vec p}\delta h_t+2\pi\,i\vec p\cdot\delta\vec s_{\Psi}\big).
+\frac{\mathcal{A}_-(\tilde Q)+m\tilde Q}{2E_{\vec p}}\,\exp\!\big(+2\pi\,iE_{\vec p}\delta h_t+2\pi\,i\vec p\cdot\delta\vec s_{\Psi}\big).
 $$
 
 Now flip the integration variable, $\vec p\to-\vec p$: the measure and $E_{\vec p}$ are unchanged, and the spatial phase reverses. The action is linear in the four-momentum, so flipping all four components flips its sign,
 
 $$
-\mathcal{A}_{(-E_{\vec p},-\vec p)}=-\mathcal{A}_{(E_{\vec p},\vec p)},
+\mathcal{A}_{-\tilde P_+}=-\mathcal{A}_{\tilde P_+},
 $$
 
 and the numerator of the flipped expression becomes
 
 $$
-\mathcal{A}_{(-E_{\vec p},-\vec p)}(\tilde Q)+m\tilde Q
-=-\big(\mathcal{A}_{(E_{\vec p},\vec p)}(\tilde Q)-m\tilde Q\big),
+\mathcal{A}_{-\tilde P_+}(\tilde Q)+m\tilde Q
+=-\big(\mathcal{A}_{\tilde P_+}(\tilde Q)-m\tilde Q\big),
 $$
 
 which is the negative-frequency numerator of $W_-$ with a minus. The single covariant expression, with its single factor of $i$ in front, therefore reproduces both the time ordering and the fermionic minus.
@@ -373,7 +373,7 @@ S_F(x-y):\ \tilde Q\longmapsto -i\int\!\frac{d^4p}{h^{4}}\,\exp(-i\theta_{\mathr
 \mathcal{A}_p:\ \tilde Q\longmapsto i p_0\tilde Q\,\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\,\vec e_{\imath}\,\tilde Q\,\vec e_y .
 $$
 
-The $p_0$ integral has poles at $p_0=\pm\big(E_{\vec p}-i\epsilon/2E_{\vec p}\big)$: the positive pole below the real axis and the negative pole above it. Closing below for $x_0-y_0>0$ and above for $x_0-y_0<0$ gives the two branches with the same positive weight $1/(2E_{\vec p})$, the sign of the half-plane cancelling the sign inside the residue and the $2\pi$ cancelling the measure; the fermionic relative minus is carried by the numerator: after $\vec p\to-\vec p$ the negative-frequency numerator obeys $\mathcal{A}_{(-E_{\vec p},-\vec p)}(\tilde Q)+m\tilde Q=-(\mathcal{A}_{(E_{\vec p},\vec p)}(\tilde Q)-m\tilde Q)$, which is the two-point form of the anticommutation.
+The $p_0$ integral has poles at $p_0=\pm\big(E_{\vec p}-i\epsilon/2E_{\vec p}\big)$: the positive pole below the real axis and the negative pole above it. Closing below for $x_0-y_0>0$ and above for $x_0-y_0<0$ gives the two branches with the same positive weight $1/(2E_{\vec p})$, the sign of the half-plane cancelling the sign inside the residue and the $2\pi$ cancelling the measure; the fermionic relative minus is carried by the numerator: after $\vec p\to-\vec p$ the negative-frequency numerator obeys $\mathcal{A}_{-\tilde P_+}(\tilde Q)+m\tilde Q=-(\mathcal{A}_{\tilde P_+}(\tilde Q)-m\tilde Q)$, which is the two-point form of the anticommutation.
 
 Writing the four-momentum biquaternion $\tilde P_{\Phi}=iE\,e_t+\vec p_\Phi$, so that $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$, the propagator amplitude becomes
 
@@ -405,7 +405,7 @@ and the prescription is a deformation of the mass-shell scalar. The added term $
 | $\tilde{Ξ}^*$, $\tilde{Ξ}^*i\vec e_x$ | The Hermitian conjugate of the field, and the adjoint it forms with the fixed timelike basis operator |
 | $\tilde w^{(r)}(\vec p)$, $\tilde v^{(r)}(\vec p)$ | The plane-wave elements of the two frequency branches |
 | $\mathcal{A}_p+m$, $\mathcal{A}_p-m$ | The two numerators, on shell: the map form of the two sums over the solutions |
-| $p=(E,\vec p)$, $p_\pm=(\pm E_{\vec p},\vec p)$, $N=-E^{2}+\vec p^{\,2}$ | Four-momentum, the two pole momenta, and the Lorentz square |
+| $\tilde P_+=iE_{\vec p}e_t+\vec p_\Phi$, $\tilde P_-=-iE_{\vec p}e_t+\vec p_\Phi$, $N=-E^{2}+\vec p^{\,2}$ | Four-momentum element, the two pole momentum elements, and the Lorentz square |
 | $\tilde{Ξ}_{\mathrm{fop}}$, $a_{\mathrm{fop},r}(\vec p)$, $b_{\mathrm{fop},r}(\vec p)$ | Quantized field; particle and antiparticle modes |
 | $W_\pm(x-y)$ | Positive- and negative-frequency two-point actions |
 | $S_F(x-y)$ | Feynman propagator, an action on $\mathbb{B}$ |

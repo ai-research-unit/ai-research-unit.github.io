@@ -10,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** The mean-field corner treats the scalar doublet as an $N=2$ complex field (four real components) with the quartic interaction replaced by a self-consistent mass term, while retaining the doublet gradient $|D_\mu H|^2$. For $N=2$ the mean-field approximation is not controlled by a large-$N$ limit: there are four real components, of which three are Goldstone directions, and the gradient stiffness of those directions is fixed by $v$. There is no fermionic mean field and no colour condensate.
+**The claim.** The mean-field corner treats the scalar doublet as an $N=2$ complex field (four real components) with the quartic interaction replaced by a self-consistent mass term, while retaining the doublet gradient $|D_\imath H|^2$. For $N=2$ the mean-field approximation is not controlled by a large-$N$ limit: there are four real components, of which three are Goldstone directions, and the gradient stiffness of those directions is fixed by $v$. There is no fermionic mean field and no colour condensate.
 
 **The answer.**
 
@@ -56,24 +56,24 @@ The saddle condition $\partial V_{\mathrm{MF}}/\partial\langle H^\dagger H\rangl
 The kinetic term supplies the gradient energy of the doublet:
 
 $$
-\mathcal L_{\mathrm{grad}}=(D_\mu H)^\dagger D_{\mu} H .
+\mathcal L_{\mathrm{grad}}=(D_\imath H)^\dagger D_{\imath} H .
 $$
 
 In the polar decomposition $H=(\sigma/\sqrt2)U\chi_0$ with $U=e^{i\pi_{a}\tau_a/v}$ this becomes
 
 $$
-(D_\mu H)^\dagger D_{\mu} H
-=\frac12(\partial_\mu\sigma)^2
-+\frac{\sigma^2}{4}\operatorname{Tr}\bigl[(D_\mu U)^\dagger D_{\mu} U\bigr].
+(D_\imath H)^\dagger D_{\imath} H
+=\frac12(\partial_\imath\sigma)^2
++\frac{\sigma^2}{4}\operatorname{Tr}\bigl[(D_\imath U)^\dagger D_{\imath} U\bigr].
 $$
 
 In the vacuum $\sigma=v$ the second term is
 
 $$
-\frac{v^2}{4}\operatorname{Tr}\bigl[(D_\mu U)^\dagger D_{\mu} U\bigr],
+\frac{v^2}{4}\operatorname{Tr}\bigl[(D_\imath U)^\dagger D_{\imath} U\bigr],
 $$
 
-the chiral term with coefficient $v^2/4$. Expanding $U=e^{i\pi_{a}\tau_a/v}$ shows that the canonically normalised Goldstone fields have kinetic coefficient $1/2$; the gauge fields enter through $D_\mu U$. There is no separate gradient term for the three eaten directions after gauge fixing; they become the longitudinal vector modes.
+the chiral term with coefficient $v^2/4$. Expanding $U=e^{i\pi_{a}\tau_a/v}$ shows that the canonically normalised Goldstone fields have kinetic coefficient $1/2$; the gauge fields enter through $D_\imath U$. There is no separate gradient term for the three eaten directions after gauge fixing; they become the longitudinal vector modes.
 
 ## The $N=2$ Caveat
 
@@ -124,10 +124,10 @@ The mean-field approximation for $N=2$ is not controlled by a large-$N$ expansio
 The gradient energy of the doublet is contained in the covariant kinetic term
 
 $$
-\mathcal L_{\mathrm{grad}}=(D_\mu H)^\dagger D_{\mu} H,
+\mathcal L_{\mathrm{grad}}=(D_\imath H)^\dagger D_{\imath} H,
 $$
 
-where $D_\mu H=(\partial_\mu+ig\tau_aW_{a,\mu}+ig_{\mathrm Y}YB_\mu)H$. In the polar decomposition
+where $D_\imath H=(\partial_\imath+ig\tau_aW_{a,\imath}+ig_{\mathrm Y}YB_\imath)H$. In the polar decomposition
 
 $$
 H=\frac{\sigma}{\sqrt2}U\chi_0,\qquad
@@ -138,18 +138,18 @@ $$
 with $\sigma\ge0$ the modulus (so $\sigma=v$ in the vacuum) and $U\in\mathrm{SU}(2)$ the Goldstone orientation. The derivative of $H$ gives
 
 $$
-(D_\mu H)^\dagger D_{\mu} H
-=\frac12(\partial_\mu\sigma)^2
-+\frac{\sigma^2}{4}\operatorname{Tr}\left[(D_\mu U)^\dagger D_{\mu} U\right],
+(D_\imath H)^\dagger D_{\imath} H
+=\frac12(\partial_\imath\sigma)^2
++\frac{\sigma^2}{4}\operatorname{Tr}\left[(D_\imath U)^\dagger D_{\imath} U\right],
 $$
 
 where the trace is over the $\mathrm{SU}(2)$ indices and the covariant derivative of $U$ includes the gauge fields. In the vacuum $\sigma=v$ the second term is
 
 $$
-\frac{v^2}{4}\operatorname{Tr}\left[(D_\mu U)^\dagger D_{\mu} U\right],
+\frac{v^2}{4}\operatorname{Tr}\left[(D_\imath U)^\dagger D_{\imath} U\right],
 $$
 
-which is the electroweak chiral Lagrangian with coefficient $v^2/4$. Expanding $U$ around the identity with $\tau_{a}$ the Pauli matrices gives the canonically normalized Goldstone kinetic term $\tfrac12(\partial_\mu\pi_{a})^2$ and the gauge–Goldstone couplings; the three Goldstone directions are eaten by $W_{\pm}$ and $Z$ in the broken phase. The modulus $\sigma$ is the radial Higgs degree of freedom; its fluctuation is $h=\sigma-v$. The gradient term therefore contains both the radial modulus gradient and the Goldstone stiffness; the coefficient of the latter is fixed by $v$, not by an independent coupling.
+which is the electroweak chiral Lagrangian with coefficient $v^2/4$. Expanding $U$ around the identity with $\tau_{a}$ the Pauli matrices gives the canonically normalized Goldstone kinetic term $\tfrac12(\partial_\imath\pi_{a})^2$ and the gauge–Goldstone couplings; the three Goldstone directions are eaten by $W_{\pm}$ and $Z$ in the broken phase. The modulus $\sigma$ is the radial Higgs degree of freedom; its fluctuation is $h=\sigma-v$. The gradient term therefore contains both the radial modulus gradient and the Goldstone stiffness; the coefficient of the latter is fixed by $v$, not by an independent coupling.
 
 The mean-field free energy in the static homogeneous approximation is
 
@@ -174,18 +174,18 @@ The mean-field corner is therefore a useful organizing approximation for the sca
 
 ## The O(4) Structure and Fluctuations
 
-The scalar doublet has four real components and the quartic potential is $O(4)$ symmetric before gauge and hypercharge interactions are turned on. In the mean-field treatment the order parameter is a four-vector; the saddle breaks $O(4)$ to $O(3)$, producing three massless Goldstone directions and one radial mode. The gauge Fields select a subgroup of the $O(4)$ symmetry and make three of the would-be Goldstones the longitudinal polarisations of the massive vectors, while the radial mode remains as the Higgs. The doublet gradient term in the polar decomposition has the modulus gradient $\frac12(\partial\sigma)^2$ and the Goldstone stiffness $\frac{\sigma^2}{4}\operatorname{Tr}[(D_\mu U)^\dagger D_{\mu} U]$, which in the vacuum becomes the chiral coefficient $v^2/4$. The mean-field free energy captures this gradient structure and the symmetry-breaking pattern, but it does not by itself give the radial mass or the one-loop renormalisation of $\lambda$ and $v$; those require the Gaussian fluctuation determinant. The $N=2$ complex doublet is small in the large-$N$ sense, so the mean-field approximation is only the leading term of a $1/N$ expansion and is not exact. There is no fermionic mean field, no colour condensate and no colour gradient; the only fields are the four gauge connections and the scalar doublet, and the effective potential is bounded below for positive $\lambda$ with the electroweak vacuum stable at one loop.
+The scalar doublet has four real components and the quartic potential is $O(4)$ symmetric before gauge and hypercharge interactions are turned on. In the mean-field treatment the order parameter is a four-vector; the saddle breaks $O(4)$ to $O(3)$, producing three massless Goldstone directions and one radial mode. The gauge Fields select a subgroup of the $O(4)$ symmetry and make three of the would-be Goldstones the longitudinal polarisations of the massive vectors, while the radial mode remains as the Higgs. The doublet gradient term in the polar decomposition has the modulus gradient $\frac12(\partial\sigma)^2$ and the Goldstone stiffness $\frac{\sigma^2}{4}\operatorname{Tr}[(D_\imath U)^\dagger D_{\imath} U]$, which in the vacuum becomes the chiral coefficient $v^2/4$. The mean-field free energy captures this gradient structure and the symmetry-breaking pattern, but it does not by itself give the radial mass or the one-loop renormalisation of $\lambda$ and $v$; those require the Gaussian fluctuation determinant. The $N=2$ complex doublet is small in the large-$N$ sense, so the mean-field approximation is only the leading term of a $1/N$ expansion and is not exact. There is no fermionic mean field, no colour condensate and no colour gradient; the only fields are the four gauge connections and the scalar doublet, and the effective potential is bounded below for positive $\lambda$ with the electroweak vacuum stable at one loop.
 
 ## Checks on the Mean-Field Corner
 
-First, $N=2$ complex doublet equals four real components: one modulus and three Goldstone directions. Second, the mean-field replacement is $(H^\dagger H)^2\to2\langle H^\dagger H\rangle H^\dagger H-\langle H^\dagger H\rangle^2$. Third, the saddle is $\langle H^\dagger H\rangle=v^2/2$; the static Hartree quadratic coefficient vanishes and the physical radial mass $m_h^2=2\lambda v^2$ comes from fluctuations. Fourth, the gradient term gives $\tfrac12(\partial\sigma)^2+\tfrac{v^2}{4}\operatorname{Tr}[(D_\mu U)^\dagger D_{\mu} U]$, with the chiral coefficient fixed by $v$. Fifth, $N=2$ is small: the mean field is leading in a $1/N$ expansion, not exact, and fluctuations renormalise $\lambda$ and $v$. Sixth, there is no fermionic mean field and no colour condensate. These checks confirm that the mean-field corner captures the symmetry-breaking structure and gradient stiffness of the bosonic electroweak model while leaving the fluctuation spectrum and renormalisation to the full quantum treatment.
+First, $N=2$ complex doublet equals four real components: one modulus and three Goldstone directions. Second, the mean-field replacement is $(H^\dagger H)^2\to2\langle H^\dagger H\rangle H^\dagger H-\langle H^\dagger H\rangle^2$. Third, the saddle is $\langle H^\dagger H\rangle=v^2/2$; the static Hartree quadratic coefficient vanishes and the physical radial mass $m_h^2=2\lambda v^2$ comes from fluctuations. Fourth, the gradient term gives $\tfrac12(\partial\sigma)^2+\tfrac{v^2}{4}\operatorname{Tr}[(D_\imath U)^\dagger D_{\imath} U]$, with the chiral coefficient fixed by $v$. Fifth, $N=2$ is small: the mean field is leading in a $1/N$ expansion, not exact, and fluctuations renormalise $\lambda$ and $v$. Sixth, there is no fermionic mean field and no colour condensate. These checks confirm that the mean-field corner captures the symmetry-breaking structure and gradient stiffness of the bosonic electroweak model while leaving the fluctuation spectrum and renormalisation to the full quantum treatment.
 
 ## Checks
 
 1. $N=2$ complex doublet = four real components; one modulus and three Goldstones.
 2. Mean-field replacement $(H^\dagger H)^2\to2\langle H^\dagger H\rangle H^\dagger H-\langle H^\dagger H\rangle^2$.
 3. Saddle $\langle H^\dagger H\rangle=v^2/2$; static Hartree quadratic coefficient vanishes; physical radial mass $m_h^2=2\lambda v^2$ comes from fluctuations.
-4. Gradient term gives $\frac12(\partial\sigma)^2+\frac{v^2}{4}\operatorname{Tr}[(D_\mu U)^\dagger D_{\mu} U]$.
+4. Gradient term gives $\frac12(\partial\sigma)^2+\frac{v^2}{4}\operatorname{Tr}[(D_\imath U)^\dagger D_{\imath} U]$.
 5. $N=2$ is small: mean field is leading in a $1/N$ expansion, not exact; fluctuations renormalise $\lambda,v$.
 6. No fermionic mean field, no colour condensate.
 

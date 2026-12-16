@@ -54,9 +54,9 @@ $$
 \mathcal O(\varepsilon_{\mathrm{ad}}^{-1}):\quad k\cdot\partial A+\tfrac12(\partial\cdot k)A=0,
 $$
 
-where $k_\mu=\partial_\mu S$. The first equation is the dispersion; the second is the transport equation.
+where $k_\imath=\partial_\imath S$. The first equation is the dispersion; the second is the transport equation.
 
-**The free transport.** In a free theory $k_\mu$ is constant along the ray, because the dispersion $k^{2}=m^{2}$ has
+**The free transport.** In a free theory $k_\imath$ is constant along the ray, because the dispersion $k^{2}=m^{2}$ has
 no $x$-dependence. So $\partial\cdot k=0$ and the transport equation is
 
 $$
@@ -89,9 +89,9 @@ characteristics are straight.
 $K(k)=0$ is the eikonal equation, and the rays are the bicharacteristics of the symbol:
 
 $$
-\frac{\mathrm dx_{\mu}}{\mathrm d\tau}=2k_{\mu},
+\frac{\mathrm dx_{\imath}}{\mathrm d\tau}=2k_{\imath},
 \qquad
-\frac{\mathrm dk_{\mu}}{\mathrm d\tau}=-\partial_{\mu}K(k)=0 .
+\frac{\mathrm dk_{\imath}}{\mathrm d\tau}=-\partial_{\imath}K(k)=0 .
 $$
 
 So the rays are straight lines in the direction $k$, and the momentum is constant along each.
@@ -219,8 +219,8 @@ depends on the object it is applied to.
 |---|---|
 | $\varepsilon_{\mathrm{ad}}$ | $\lambda_m/(2\pi\,L)$, the corner's coordinate |
 | $A$ | the envelope |
-| $S$ | the phase, with $k_\mu=\partial_\mu S$ |
-| $k_\mu$ | the wave vector |
+| $S$ | the phase, with $k_\imath=\partial_\imath S$ |
+| $k_\imath$ | the wave vector |
 | $N_F$ | the Fresnel number $a^{2}/(\lambda L)$ |
 | $w$ | the packet's width |
 | $a(x)$ | the amplitude of the eikonal ansatz |

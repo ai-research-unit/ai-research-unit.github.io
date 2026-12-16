@@ -12,7 +12,7 @@
 
 1. **Gauge fixing.** Covariant $R_\xi$ terms for gluons, weak bosons and hypercharge boson.
 2. **Ghosts.** Faddeev–Popov ghosts in adjoint representations; BRST symmetry and Slavnov–Taylor gauge independence.
-3. **Fermion propagator.** $i\bigl(i\sum_\mu p_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}\bigr)/p^2$, massless, no chiral mass insertion.
+3. **Fermion propagator.** $i\bigl(i\sum_\imath p_\imath L_{e_\imath}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)/p^2$, massless, no chiral mass insertion.
 4. **Vector propagator.** $R_\xi$ form with mass $M_V$ in the broken phase.
 5. **Counterterms.** Gauge couplings, scalar mass and quartic, wavefunctions; no Yukawa or fermion mass counterterm.
 6. **Power counting.** Renormalisable; propagators as in the Standard Model gauge sector.
@@ -25,22 +25,22 @@ The five-parameter renormalisation is closed by the gauge and scalar counterterm
 
 $$
 \boxed{\;
-\mathcal L_{\mathrm{gf}}=-\frac{1}{2\xi}\sum_A(\partial_{\mu} G_{A,\mu})^2-\frac{1}{2\xi_W}\sum_a(\partial_{\mu} W_{a,\mu})^2-\frac{1}{2\xi_B}(\partial_{\mu} B_\mu)^2
-+\bar c\,(-\partial_{\mu} D_\mu)c;\qquad
-S_f=\frac{i}{i\sum_\mu p_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}};\;}
+\mathcal L_{\mathrm{gf}}=-\frac{1}{2\xi}\sum_A(\partial_{\imath} G_{A,\imath})^2-\frac{1}{2\xi_W}\sum_a(\partial_{\imath} W_{a,\imath})^2-\frac{1}{2\xi_B}(\partial_{\imath} B_\imath)^2
++\bar c\,(-\partial_{\imath} D_\imath)c;\qquad
+S_f=\frac{i}{i\sum_\imath p_\imath L_{e_\imath}R_{\vec e_{\mathrm{spt}(\imath)}}};\;}
 $$
 
 ## Additional Review Points
 
-- The gauge-fixing Lagrangian is $\mathcal L_{\mathrm{gf}}=-\frac{1}{2\xi}\sum_A(\partial_{\mu} G_{A,\mu})^2-\frac{1}{2\xi_W}\sum_a(\partial_{\mu} W_{a,\mu})^2-\frac{1}{2\xi_B}(\partial_{\mu} B_\mu)^2+\bar c\,(-\partial_{\mu} D_\mu)c$.
-- In $R_\xi$ gauge the massive vector propagator contains $(g_{\mu\nu}-(1-\xi)k_\mu k_\nu/(k^2-\xi M^2))/(k^2-M^2+i\epsilon)$; the Goldstone and ghost masses are gauge dependent and cancel in physical amplitudes.
+- The gauge-fixing Lagrangian is $\mathcal L_{\mathrm{gf}}=-\frac{1}{2\xi}\sum_A(\partial_{\imath} G_{A,\imath})^2-\frac{1}{2\xi_W}\sum_a(\partial_{\imath} W_{a,\imath})^2-\frac{1}{2\xi_B}(\partial_{\imath} B_\imath)^2+\bar c\,(-\partial_{\imath} D_\imath)c$.
+- In $R_\xi$ gauge the massive vector propagator contains $(\delta_{\imath\jmath}-(1-\xi)k_\imath k_\jmath/(k^2-\xi M^2))/(k^2-M^2+i\epsilon)$; the Goldstone and ghost masses are gauge dependent and cancel in physical amplitudes.
 - The fermion propagator is $\frac{i k\!\!\!/}{k^2+i\epsilon}$ for each of the $45$ massless Weyl components, with the colour and weak indices carried inertly.
 - The counterterm Lagrangian has the same operator basis as the classical density with five parameters; no Yukawa counterterm can appear because the Yukawa matrices vanish identically.
 - Slavnov–Taylor identities replace the Ward identities of the abelian theory; they ensure that the gauge-fixing and ghost dependence cancels in physical quantities.
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Add the gauge-fixing terms $-\frac{1}{2\xi}\sum_A(\partial_{\mu} G_{A,\mu})^2-\frac{1}{2\xi_W}\sum_a(\partial_{\mu} W_{a,\mu})^2-\frac{1}{2\xi_B}(\partial_{\mu} B_\mu)^2$ to invert the quadratic gauge kernels. Introduce the Faddeev–Popov ghosts $c_{A},c_{a},c_{B}$ with the ghost Lagrangian $\bar c(-\partial_{\mu} D_\mu)c$; ghosts are not physical fields and cancel unphysical polarisations. In the broken phase choose $R_\xi$ gauge so that the $W_{\pm}$ and $Z$ propagators are $(-i)(g_{\mu\nu}-(1-\xi)k_\mu k_\nu/(k^2-\xi M^2))/(k^2-M^2+i\epsilon)$ and the Goldstones have masses $\xi M_W$ and $\xi M_Z$. The massless fermion propagator is $i k\!\!\!/(k^2+i\epsilon)$ with colour and weak indices; there is no mass term and no chirality-flipping propagator. Identify the counterterms: wavefunction renormalisation of the gauge bosons, ghosts, scalar and fermions, and parameter counterterms for the three gauge couplings, $v$ and $m_h$; no Yukawa counterterms are needed. Check the Slavnov–Taylor identities that follow from BRST symmetry and ensure gauge independence of physical amplitudes order by order.
+**Derivation snapshot.** Add the gauge-fixing terms $-\frac{1}{2\xi}\sum_A(\partial_{\imath} G_{A,\imath})^2-\frac{1}{2\xi_W}\sum_a(\partial_{\imath} W_{a,\imath})^2-\frac{1}{2\xi_B}(\partial_{\imath} B_\imath)^2$ to invert the quadratic gauge kernels. Introduce the Faddeev–Popov ghosts $c_{A},c_{a},c_{B}$ with the ghost Lagrangian $\bar c(-\partial_{\imath} D_\imath)c$; ghosts are not physical fields and cancel unphysical polarisations. In the broken phase choose $R_\xi$ gauge so that the $W_{\pm}$ and $Z$ propagators are $(-i)(\delta_{\imath\jmath}-(1-\xi)k_\imath k_\jmath/(k^2-\xi M^2))/(k^2-M^2+i\epsilon)$ and the Goldstones have masses $\xi M_W$ and $\xi M_Z$. The massless fermion propagator is $i k\!\!\!/(k^2+i\epsilon)$ with colour and weak indices; there is no mass term and no chirality-flipping propagator. Identify the counterterms: wavefunction renormalisation of the gauge bosons, ghosts, scalar and fermions, and parameter counterterms for the three gauge couplings, $v$ and $m_h$; no Yukawa counterterms are needed. Check the Slavnov–Taylor identities that follow from BRST symmetry and ensure gauge independence of physical amplitudes order by order.
 
 **Counting check.** The counterterms renormalise $g_s,g,g_{\mathrm Y},v,m_h$ and the field wavefunctions; no Yukawa counterterm exists because $Y_{u}=Y_{d}=Y_{e}=0$. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 

@@ -23,7 +23,7 @@ cutoff would break. Three loop sectors and no fourth.
 | $Z_{g}=Z_{1}/(Z_{2}Z_{3}^{1/2})$ | the coupling |
 | $Z_{\zeta}$ | the gauge parameter |
 
-No $Z_{\Xi}$, $Z_{\mu}$, $Z_{\lambda}$, $Z_{y}$: the scalar's four are absent with the scalar.
+No $Z_{\Xi}$, $Z_{\imath}$, $Z_{\lambda}$, $Z_{y}$: the scalar's four are absent with the scalar.
 
 ### 3. The new divergences
 

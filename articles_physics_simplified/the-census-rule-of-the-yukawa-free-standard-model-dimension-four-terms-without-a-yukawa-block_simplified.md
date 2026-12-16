@@ -26,26 +26,26 @@ Gauge-fixing and ghost terms belong to the quantum promotion. Fermion kinetic no
 $$
 \boxed{\;
 \mathcal L^{(4)}=-\frac14G^2-\frac14W^2-\frac14B^2+\sum_f \bar\psi_f\mathbf D\psi_f
-+(D_\mu H)^\dagger(D_{\mu} H)-\lambda(H^\dagger H)^2+\mu^2H^\dagger H.\;}
++(D_\imath H)^\dagger(D_{\imath} H)-\lambda(H^\dagger H)^2+\mu^2H^\dagger H.\;}
 $$
 
 ## Additional Review Points
 
 - The curvature squares carry no dimensionful coefficient; their normalisation is fixed by $\mathrm{Tr}(T_{A}T_{B})=\frac12\delta_{AB}$ and the canonical $-\frac14$.
-- The fermion kinetic term has one derivative and no mass coefficient; the $45$ Weyl components enter with colour and weak indices contracted by $D_\mu$.
+- The fermion kinetic term has one derivative and no mass coefficient; the $45$ Weyl components enter with colour and weak indices contracted by $D_\imath$.
 - The scalar potential has two parameters, $\mu^2$ and $\lambda$; breaking trades $\mu^2$ for $v=\sqrt{\mu^2/\lambda}$ and gives $m_h^2=2\lambda v^2$.
 - No dimension-four operator mixes the gauge curvatures with $H$ or fermion bilinears because gauge and Lorentz invariance forbid it.
 - The theta term is a total derivative and is absorbed by the axial phase of the massless quark fields.
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** List the fields with their gauge representations and enumerate all local Lorentz-scalar operators of mass dimension four invariant under $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$. The gauge kinetic terms are the three curvature squares $-\frac14G^2-\frac14W^2-\frac14B^2$; no gauge-field mass term is allowed by gauge invariance. The fermion terms of dimension four with one derivative are the chiral kinetic terms $\sum_f\bar\psi_f i\mathbf D\psi_f$; mass bilinears are forbidden because the Yukawa matrices vanish. The scalar terms are $(D_\mu H)^\dagger(D_{\mu} H)$, $-\mu^2H^\dagger H$ and $\lambda(H^\dagger H)^2$; no odd powers of $H$ are gauge invariant. The single dimension-four total derivative in the colour sector is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$; with massless quarks it is removed by a chiral rephasing. Count the independent coefficients: $g_s,g,g_{\mathrm Y},\mu^2,\lambda$, or $g_s,g,g_{\mathrm Y},v,m_h$ after breaking, giving five.
+**Derivation snapshot.** List the fields with their gauge representations and enumerate all local Lorentz-scalar operators of mass dimension four invariant under $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$. The gauge kinetic terms are the three curvature squares $-\frac14G^2-\frac14W^2-\frac14B^2$; no gauge-field mass term is allowed by gauge invariance. The fermion terms of dimension four with one derivative are the chiral kinetic terms $\sum_f\bar\psi_f i\mathbf D\psi_f$; mass bilinears are forbidden because the Yukawa matrices vanish. The scalar terms are $(D_\imath H)^\dagger(D_{\imath} H)$, $-\mu^2H^\dagger H$ and $\lambda(H^\dagger H)^2$; no odd powers of $H$ are gauge invariant. The single dimension-four total derivative in the colour sector is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$; with massless quarks it is removed by a chiral rephasing. Count the independent coefficients: $g_s,g,g_{\mathrm Y},\mu^2,\lambda$, or $g_s,g,g_{\mathrm Y},v,m_h$ after breaking, giving five.
 
 **Counting check.** The independent coefficients are the three gauge couplings $g_s,g,g_{\mathrm Y}$ and the two scalar potential parameters $\mu^2,\lambda$, equivalently $v$ and $m_h$; the theta angle is removed by chiral rephasing. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 
 **Limit check.** Restoring the Yukawa block adds three additional dimension-four operators per generation, while the gauge and scalar blocks are unchanged. Setting $\lambda=0$ and keeping $\mu^2$ gives a free scalar mass term without a quartic; setting both to zero removes the scalar potential. Turning off all gauge couplings leaves the free layer with only kinetic terms and independent bosonic masses.
 
-**Consistency check.** Verify completeness: the only gauge-invariant scalar built from $H$ at dimension four is $H^\dagger H$ and powers thereof, and no fermion bilinear without a Yukawa insertion is invariant. Verify the scalar potential sign: $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $\mu^2>0$, $\lambda>0$, $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. Verify the theta removal: $\sum_A G_{A,\mu\nu}\tilde G_{A,\mu\nu}=\partial_\mu K_{\mu}$ and axial rotation of massless quarks shifts $\theta$. Verify the parameter count: five continuous parameters; no derived scale such as $\Lambda_{\mathrm{QCD}}$ and no group constant counted.
+**Consistency check.** Verify completeness: the only gauge-invariant scalar built from $H$ at dimension four is $H^\dagger H$ and powers thereof, and no fermion bilinear without a Yukawa insertion is invariant. Verify the scalar potential sign: $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $\mu^2>0$, $\lambda>0$, $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. Verify the theta removal: $\sum_A G_{A,\imath\jmath}\tilde G_{A,\imath\jmath}=\partial_\imath K_{\imath}$ and axial rotation of massless quarks shifts $\theta$. Verify the parameter count: five continuous parameters; no derived scale such as $\Lambda_{\mathrm{QCD}}$ and no group constant counted.
 
 **Place in the category.** This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.
 

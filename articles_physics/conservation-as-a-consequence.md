@@ -28,7 +28,7 @@ $$
 =\partial\!\cdot T+\sum_{\lambda}\Gamma_{\imath\imath\lambda}T_{\lambda\jmath}+\sum_{\lambda}\Gamma_{\jmath\imath\lambda}T_{\imath\lambda},
 $$
 
-with $\Gamma_{\imath\lambda\mu}$ the Christoffel symbols of the frame's metric. The second identity is the definition of the covariant derivative and is not a result; what is a result is which of the two the corpus's identity produces.
+with $\Gamma_{\imath\lambda\imath}$ the Christoffel symbols of the frame's metric. The second identity is the definition of the covariant derivative and is not a result; what is a result is which of the two the corpus's identity produces.
 
 **The fluid.** A perfect fluid on a frame is
 
@@ -84,7 +84,7 @@ Two things in the table are worth reading.
 
 ## Riemann Normal Coordinates, and What the Corpus's Identity Is Worth
 
-**The reconciliation.** At any point $p$ there are coordinates in which $\Gamma_{\imath\lambda\mu}(p)=0$. In those coordinates the two divergences agree at $p$:
+**The reconciliation.** At any point $p$ there are coordinates in which $\Gamma_{\imath\lambda\imath}(p)=0$. In those coordinates the two divergences agree at $p$:
 
 $$
 \nabla\!\cdot T\big|_{p}=\partial\!\cdot T\big|_{p}
@@ -150,7 +150,7 @@ So this article closes the section on the same note as the others, with the same
 | --- | --- |
 | $\partial\!\cdot T$ | ordinary divergence, $\sum_{\imath}\partial_{\imath}T_{\imath\jmath}$ |
 | $\nabla\!\cdot T$ | covariant divergence, with Christoffel terms |
-| $\Gamma_{\imath\lambda\mu}$ | Christoffel symbols of the frame's metric |
+| $\Gamma_{\imath\lambda\imath}$ | Christoffel symbols of the frame's metric |
 | $u_{\imath}$ | fluid four-velocity, normalised to $-1$ |
 | $\rho,\ p$ | energy density and pressure |
 | $J$ | Noether current of a one-parameter family of symmetries |

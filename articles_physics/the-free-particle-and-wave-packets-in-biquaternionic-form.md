@@ -93,16 +93,16 @@ lies in the **material sector**, as every generator of a $*$-unitary flow does i
 Take the plane-wave ansatz
 
 $$
-\tilde{Ξ}_{\vec\nu_\Phi}(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \xi\, \exp(-i\theta_{\mathrm{pwp}}),
+\tilde{Ξ}_{\vec\jmath_\Phi}(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \xi\, \exp(-i\theta_{\mathrm{pwp}}),
 \qquad
 \xi \in \mathbb{B}\tilde\Pi_{\mathrm{id}} \ \text{constant}, \qquad \vec\nu_\Phi \in \mathbb{R}^3,
 $$
 
 so that $\vec\nu_\Phi = \nu_{\Phi x} \vec e_x + \nu_{\Phi y} \vec e_y + \nu_{\Phi z} \vec e_z$ is a real quaternion. The exponential is a central element of $\mathbb{B}$, because its exponent is a purely imaginary scalar. Substitution gives
 
-$$i\,\frac{1}{2\pi}\partial/\partial r'_t \tilde{Ξ}_{2\pi\vec\nu_\Phi} =f_{\mathrm{frq}}\,\tilde{Ξ}_{2\pi\vec\nu_\Phi},
+$$i\,\frac{1}{2\pi}\partial/\partial r'_t \tilde{Ξ}_{2\pi\vec\jmath_\Phi} =f_{\mathrm{frq}}\,\tilde{Ξ}_{2\pi\vec\jmath_\Phi},
 \qquad
-H \tilde{Ξ}_{2\pi\vec\nu_\Phi} =\frac{4\pi^{2}\nu_{\Phi}^{2}}{8\pi^{2}\,m}\,\tilde{Ξ}_{2\pi\vec\nu_\Phi},
+H \tilde{Ξ}_{2\pi\vec\jmath_\Phi} =\frac{4\pi^{2}\nu_{\Phi}^{2}}{8\pi^{2}\,m}\,\tilde{Ξ}_{2\pi\vec\jmath_\Phi},
 $$
 
 so the equation is satisfied for every constant $\xi$ provided
@@ -118,17 +118,17 @@ Two features of the solution are the whole content of the plane-wave section. Fi
 The momentum acts on the plane wave as a left multiplication by a fixed algebra element. Using $p_{\imath} \exp(i\theta_{\mathrm{spa}}) =2\pi\nu_{\Phi}\exp(i\theta_{\mathrm{spa}})$,  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
-\tilde p\,\tilde{Ξ}_{\vec\nu_\Phi} = \sum_{\imath\in\{x,y,z\}}  \vec e_{\imath} p_{\imath} \tilde{Ξ}_{\vec\nu_\Phi}
-=\frac{1}{2\pi}\sum_{\imath\in\{x,y,z\}}  \nu_{\Phi k} \vec e_{\imath}\, \tilde{Ξ}_{\vec\nu_\Phi}
-=\vec\nu_\Phi\,\tilde{Ξ}_{\vec\nu_\Phi},
+\tilde p\,\tilde{Ξ}_{\vec\jmath_\Phi} = \sum_{\imath\in\{x,y,z\}}  \vec e_{\imath} p_{\imath} \tilde{Ξ}_{\vec\jmath_\Phi}
+=\frac{1}{2\pi}\sum_{\imath\in\{x,y,z\}}  \nu_{\Phi k} \vec e_{\imath}\, \tilde{Ξ}_{\vec\jmath_\Phi}
+=\vec\nu_\Phi\,\tilde{Ξ}_{\vec\jmath_\Phi},
 $$
 
 and therefore
 
 $$
-\tilde p^{\,2}\tilde{Ξ}_{\vec\nu_\Phi} =\frac{1}{4\pi^{2}}\,\vec\nu_\Phi^{2}\,\tilde{Ξ}_{\vec\nu_\Phi}= -\frac{1}{4\pi^{2}}\,\nu_{\Phi}^{2}\,\tilde{Ξ}_{\vec\nu_\Phi},
+\tilde p^{\,2}\tilde{Ξ}_{\vec\jmath_\Phi} =\frac{1}{4\pi^{2}}\,\vec\nu_\Phi^{2}\,\tilde{Ξ}_{\vec\jmath_\Phi}= -\frac{1}{4\pi^{2}}\,\nu_{\Phi}^{2}\,\tilde{Ξ}_{\vec\jmath_\Phi},
 \qquad
-\tilde p\,\tilde p^{\natural}\,\tilde{Ξ}_{\vec\nu_\Phi} =\frac{1}{4\pi^{2}}\,\nu_{\Phi}^{2}\,\tilde{Ξ}_{\vec\nu_\Phi}.
+\tilde p\,\tilde p^{\natural}\,\tilde{Ξ}_{\vec\jmath_\Phi} =\frac{1}{4\pi^{2}}\,\nu_{\Phi}^{2}\,\tilde{Ξ}_{\vec\jmath_\Phi}.
 
 $$
 
@@ -172,7 +172,7 @@ For the non-relativistic dispersion the wave four-vector is **spacelike** for ev
 On a box of side $L$ with periodic boundary conditions, the normalised plane waves are
 
 $$
-\tilde{Ξ}_{2\pi\vec\nu_\Phi}(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = N_\Xi\,\exp(\,i\theta_{\mathrm{pwp}})\,\xi,
+\tilde{Ξ}_{2\pi\vec\jmath_\Phi}(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = N_\Xi\,\exp(\,i\theta_{\mathrm{pwp}})\,\xi,
 \qquad
 N_\Xi^{2}=\frac{1}{L^{3}},
 \qquad
@@ -182,13 +182,13 @@ $$
 and the density integrated over the box is one,
 
 $$
-\int_{L^3} d^3r\;2\,\mathrm{Sc}\!\left(\tilde{Ξ}_{2\pi\vec\nu_\Phi}^{\dagger} \tilde{Ξ}_{2\pi\vec\nu_\Phi}\right) = 1 .
+\int_{L^3} d^3r\;2\,\mathrm{Sc}\!\left(\tilde{Ξ}_{2\pi\vec\jmath_\Phi}^{\dagger} \tilde{Ξ}_{2\pi\vec\jmath_\Phi}\right) = 1 .
 $$
 
 In the continuum, with the normalisation factor $(2\pi)^{-3/2}$,
 
 $$
-\int d^3r\;2\,\mathrm{Sc}\!\left(\tilde{Ξ}_{\vec\nu_\Phi}^{\dagger} \tilde{Ξ}_{\vec\nu_2}\right) = \delta^{(3)}(\vec\nu_\Phi - \vec\nu_2).
+\int d^3r\;2\,\mathrm{Sc}\!\left(\tilde{Ξ}_{\vec\jmath_\Phi}^{\dagger} \tilde{Ξ}_{\vec\jmath_2}\right) = \delta^{(3)}(\vec\nu_\Phi - \vec\nu_2).
 $$
 
 Two norms must be kept apart here. The **probability density** of a spinor field is
@@ -315,7 +315,7 @@ $$
 the stationary condition is
 
 $$
-\nabla_{2\pi\vec\nu_\Phi}\theta_{\mathrm{pha}} = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - \,2\pi\vec\nu_\Phi/\nu_mr'_t = 0
+\nabla_{2\pi\vec\jmath_\Phi}\theta_{\mathrm{pha}} = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - \,2\pi\vec\nu_\Phi/\nu_mr'_t = 0
 \qquad\Longrightarrow\qquad
 (r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = 2\pi\vec\nu_\Phi/\nu_mr'_t = \vec v_g r'_t .
 $$
@@ -457,7 +457,7 @@ H =\frac{p^{2}}{2\,m}\,e_t =\frac{\tilde{p}\,\tilde{p}^{\natural}}{2\,m} = -\fra
 \tilde p = -i\,\frac{1}{2\pi}\vec\nabla_\Phi,
 $$
 
-and the kinetic energy is the **biquaternion norm of the momentum**. Because $H$ is central, the free dynamics is a scalar dynamics: plane waves $\tilde{Ξ}_{2\pi\vec\nu_\Phi} = \xi \exp(i\theta_{\mathrm{pwp}})$ have the dispersion $\omega =\frac{\nu_{\Phi}^{2}}{4\pi \,m}$ for every constant module element $\xi$, the two components are exactly degenerate, the phase is central, and the module orientation is frozen for all time. The generator $-2\pi i\,H$ lies in the material sector $\mathbb{B}_{\Phi}$.
+and the kinetic energy is the **biquaternion norm of the momentum**. Because $H$ is central, the free dynamics is a scalar dynamics: plane waves $\tilde{Ξ}_{2\pi\vec\jmath_\Phi} = \xi \exp(i\theta_{\mathrm{pwp}})$ have the dispersion $\omega =\frac{\nu_{\Phi}^{2}}{4\pi \,m}$ for every constant module element $\xi$, the two components are exactly degenerate, the phase is central, and the module orientation is frozen for all time. The generator $-2\pi i\,H$ lies in the material sector $\mathbb{B}_{\Phi}$.
 
 The wave four-vector $\tilde\Upsilon_{\Phi} = i\omega\,e_t + 2\pi\vec\nu_\Phi$ has biquaternion norm $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}  = \nu_{\Phi}^2(1-\frac{\nu_{\Phi}^{2}}{4\,\nu_m^{2}})$, so the free non-relativistic solutions are spacelike and strictly off the null (zero divisor) cone. The probability density is $\rho = 2\,\mathrm{Sc}(\tilde{Ξ}^{\dagger}\tilde{Ξ})$, positive definite, while the biquaternion norm of the same spinor vanishes identically because the state module consists of zero divisors; probabilities come from the normalised Hermitian form, read through the scalar part, not from $\langle\cdot\rangle_{\natural}$. The continuity equation $\partial/\partial r'_t\,\rho + \vec\nabla_\Phi\cdot\vec J = 0$ holds with $J_{\imath} =\frac{1}{2\pi i\,m}\mathrm{Sc}(\tilde{Ξ}^{\dagger}\partial/\partial R_{\imath}\,\tilde{Ξ} - (\partial/\partial R_{\imath}\,\tilde{Ξ})^\dagger\tilde{Ξ})$, pairing an $\mathbb{B}_{\Psi}$ density with an $\mathbb{B}_{\Phi}$ current.
 
@@ -485,7 +485,7 @@ is central, is a complex scalar times $e_t$, and satisfies the composition law, 
 | $\tilde p^2 = -p^{2} e_t$, $\tilde p\tilde p^{\natural} = p^{2} e_t$ | Quaternion square and biquaternion norm of the momentum |
 | $H = p^{2} e_t/2m$ | Free Hamiltonian; central |
 | $T = -\tilde p^{2}/(2\,m) = \tilde p\tilde p^{\natural}/2m$ | Kinetic energy as a biquaternion norm |
-| $\tilde{Ξ}_{2\pi\vec\nu_\Phi} = \xi \exp(i\theta_{\mathrm{pwp}})$ | Plane wave; $\xi \in \mathbb{B}\tilde\Pi_{\mathrm{id}}$ constant |
+| $\tilde{Ξ}_{2\pi\vec\jmath_\Phi} = \xi \exp(i\theta_{\mathrm{pwp}})$ | Plane wave; $\xi \in \mathbb{B}\tilde\Pi_{\mathrm{id}}$ constant |
 | $\omega(\vec\nu_\Phi) =\frac{\nu_{\Phi}^{2}}{4\pi \,m}$ | Dispersion relation |
 | $\vec v_g = \partial\omega/\partial2\pi\vec\nu_\Phi =\frac{\vec\nu_\Phi}{2\pi m}$ | Group velocity; classical velocity |
 | $\tilde\Upsilon_{\Phi} = i\omega\,e_t + 2\pi\vec\nu_\Phi$ | Wave four-vector in $\mathbb{B}_{\Phi}$ |

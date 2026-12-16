@@ -9,9 +9,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-[D_\mu,D_\nu]=-ieF_{\mu\nu},
+[D_\imath,D_\jmath]=-ieF_{\imath\jmath},
 \qquad
-\mathbf{D}^{2}=D^{2}+\frac{e}{2}S_{\mu\nu}F_{\mu\nu},
+\mathbf{D}^{2}=D^{2}+\frac{e}{2}S_{\imath\jmath}F_{\imath\jmath},
 \qquad
 \frac{g-1}{2}=\frac12
 \;}
@@ -21,11 +21,11 @@ $$
 
 ### 1. The square produces the spin term
 
-Applying $(\mathbf{D}+m)$ to $(\mathbf{D}-m)\psi=0$ gives $(\mathbf{D}^{2}-m^{2})\psi=0$. The identity $\mathbf{D}^{2}=D^{2}+\tfrac{e}{2}S_{\mu\nu}F_{\mu\nu}$ puts the spin coupling in with coefficient $\tfrac12$ relative to the orbital coupling.
+Applying $(\mathbf{D}+m)$ to $(\mathbf{D}-m)\psi=0$ gives $(\mathbf{D}^{2}-m^{2})\psi=0$. The identity $\mathbf{D}^{2}=D^{2}+\tfrac{e}{2}S_{\imath\jmath}F_{\imath\jmath}$ puts the spin coupling in with coefficient $\tfrac12$ relative to the orbital coupling.
 
 ### 2. The commutator is the field strength
 
-The identity follows from $[D_\mu,D_\nu]=-ieF_{\mu\nu}$: the covariant derivatives do not commute, and the commutator is the field strength. The spin term exists because the derivatives do not commute; in a pure gauge it vanishes.
+The identity follows from $[D_\imath,D_\jmath]=-ieF_{\imath\jmath}$: the covariant derivatives do not commute, and the commutator is the field strength. The spin term exists because the derivatives do not commute; in a pure gauge it vanishes.
 
 ### 3. Two orders, two forms
 
@@ -73,7 +73,7 @@ precession and the measured splitting all give $\tfrac12$, and a convention cann
 
 ## Five-Sentence Summary
 
-1. Squaring the Dirac operator gives $\mathbf{D}^{2}=D^{2}+\tfrac{e}{2}S_{\mu\nu}F_{\mu\nu}$.
+1. Squaring the Dirac operator gives $\mathbf{D}^{2}=D^{2}+\tfrac{e}{2}S_{\imath\jmath}F_{\imath\jmath}$.
 2. The spin term comes from the non-commutation of covariant derivatives.
 3. The two orders of the double cut give the particle and antiparticle forms with opposite spin signs.
 4. The half is $(g-1)/2$ at $g=2$, and it is fixed by the density.

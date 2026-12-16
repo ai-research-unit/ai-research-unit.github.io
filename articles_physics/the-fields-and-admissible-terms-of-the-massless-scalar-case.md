@@ -86,9 +86,9 @@ one of them stands for another.
 
 | row | term | coefficient | at $\mu_{\Xi}=\mu_{s}=0$ |
 | --- | --- | --- | --- |
-| $1$ | $-\tfrac14 F_{\mu\nu}F_{\mu\nu}$ | $g_{4}$ | present |
+| $1$ | $-\tfrac14 F_{\imath\jmath}F_{\imath\jmath}$ | $g_{4}$ | present |
 | $2$ | $\bar\xi\,\mathbf{D}\xi$ | $g_{4}$ | present |
-| $3$ | $\operatorname{tr}(D_{\mu}\Xi)^{2}$ | $g_{4}$ | present |
+| $3$ | $\operatorname{tr}(D_{\imath}\Xi)^{2}$ | $g_{4}$ | present |
 | $4$ | $-\mu_{\Xi}\operatorname{tr}\Xi^{2}$ | $\mu_{\Xi}$ | **deleted** |
 | $5$ | $-\mu_{s}(\operatorname{tr}\Xi)^{2}$ | $\mu_{s}$ | **deleted** |
 | $6$ | $-\lambda_{1}\operatorname{tr}\Xi^{4}$ | $\lambda_{1}$ | present |

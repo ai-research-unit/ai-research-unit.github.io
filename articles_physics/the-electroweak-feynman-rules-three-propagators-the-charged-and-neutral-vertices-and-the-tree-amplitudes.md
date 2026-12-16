@@ -16,9 +16,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\text{propagators: }\ \frac{-ig_{\mu\nu}}{q^2},\quad
-\frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_Z^2)}{q^2-M_Z^2},\quad
-\frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_W^2)}{q^2-M_W^2};
+\text{propagators: }\ \frac{-ig_{\imath\jmath}}{q^2},\quad
+\frac{-i(g_{\imath\jmath}-q_\imath q_\jmath/M_Z^2)}{q^2-M_Z^2},\quad
+\frac{-i(g_{\imath\jmath}-q_\imath q_\jmath/M_W^2)}{q^2-M_W^2};
 \qquad
 \text{vertices: } eQ,\ \frac{g}{\cos\theta_W}(g_V-g_A\mathsf{V}_{\mathrm{vol}}),\ \frac{\hat g}{\sqrt2}V_{ij}P_L .
 \;}
@@ -29,21 +29,21 @@ $$
 The three vector propagators are
 
 $$
-\Delta_{A,\mu\nu}=\frac{-ig_{\mu\nu}}{q^2+i\epsilon},\qquad
-\Delta_{Z,\mu\nu}=\frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_Z^2)}{q^2-M_Z^2+i\epsilon},\qquad
-\Delta_{W,\mu\nu}=\frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_W^2)}{q^2-M_W^2+i\epsilon}.
+\Delta_{A,\imath\jmath}=\frac{-ig_{\imath\jmath}}{q^2+i\epsilon},\qquad
+\Delta_{Z,\imath\jmath}=\frac{-i(g_{\imath\jmath}-q_\imath q_\jmath/M_Z^2)}{q^2-M_Z^2+i\epsilon},\qquad
+\Delta_{W,\imath\jmath}=\frac{-i(g_{\imath\jmath}-q_\imath q_\jmath/M_W^2)}{q^2-M_W^2+i\epsilon}.
 $$
 
 The vertex factors for a fermion $f$ are:
 
 | vertex | factor | chirality | colour factor |
 |---|---|---|---|
-| $\bar f f A$ | $ieQ_f\mathbf{g}_\mu$ | vector | $1$ in vertex; sum over $3$ quark copies |
-| $\bar f f Z$ | $i\frac{g}{\cos\theta_W}\mathbf{g}_\mu(g_{V,f}-g_{A,f}\mathsf{V}_{\mathrm{vol}})$, $g_V=T_3-2Q s_W^2$, $g_A=T_3$ | vector + axial | $1$; sum over $3$ |
-| $\bar u_i d_j W_{+}$ | $i\frac{\hat g}{\sqrt2}V_{ij}\mathbf{g}_\mu P_L$ | left-handed | $1$; sum over $3$ |
+| $\bar f f A$ | $ieQ_f\mathbf{g}_\imath$ | vector | $1$ in vertex; sum over $3$ quark copies |
+| $\bar f f Z$ | $i\frac{g}{\cos\theta_W}\mathbf{g}_\imath(g_{V,f}-g_{A,f}\mathsf{V}_{\mathrm{vol}})$, $g_V=T_3-2Q s_W^2$, $g_A=T_3$ | vector + axial | $1$; sum over $3$ |
+| $\bar u_i d_j W_{+}$ | $i\frac{\hat g}{\sqrt2}V_{ij}\mathbf{g}_\imath P_L$ | left-handed | $1$; sum over $3$ |
 | $\bar f f h$ | $-i\frac{m_f}{v}$ | scalar | $1$; sum over $3$ quarks |
-| $W_{+,\mu} W_{-,\nu} h$ | $i\frac{2m_W^2}{v}g_{\mu\nu}$ | — | no colour |
-| $Z_\mu Z_\nu h$ | $i\frac{m_Z^2}{v}g_{\mu\nu}\times2$ in the convention of $m_Z^2/v$ | — | no colour |
+| $W_{+,\imath} W_{-,\jmath} h$ | $i\frac{2m_W^2}{v}g_{\imath\jmath}$ | — | no colour |
+| $Z_\imath Z_\jmath h$ | $i\frac{m_Z^2}{v}g_{\imath\jmath}\times2$ in the convention of $m_Z^2/v$ | — | no colour |
 | $WW\gamma$, $WWZ$ | $ie$ and $ig\cos\theta_W$ times momentum structure | — | no colour |
 | $WW\gamma\gamma$, $WWZZ$, $WWWW$ | $e^2$, $g^2\cos^2\theta_W$, $g^2$ | — | no colour |
 
@@ -62,9 +62,9 @@ The central relation of the article is
 
 $$
 \boxed{\;
-\text{propagators: }\ \frac{-ig_{\mu\nu}}{q^2},\quad
-\frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_Z^2)}{q^2-M_Z^2},\quad
-\frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_W^2)}{q^2-M_W^2};
+\text{propagators: }\ \frac{-ig_{\imath\jmath}}{q^2},\quad
+\frac{-i(g_{\imath\jmath}-q_\imath q_\jmath/M_Z^2)}{q^2-M_Z^2},\quad
+\frac{-i(g_{\imath\jmath}-q_\imath q_\jmath/M_W^2)}{q^2-M_W^2};
 \qquad
 \text{vertices: } eQ,\ \frac{g}{\cos\theta_W}(g_V-g_A\mathsf{V}_{\mathrm{vol}}),\ \frac{\hat g}{\sqrt2}V_{ij}P_L .
 \;}
@@ -97,7 +97,7 @@ Applied to this article, the ledger gives: Three Propagators, the Charged and Ne
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -130,8 +130,8 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
+| $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

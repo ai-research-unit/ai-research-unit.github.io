@@ -201,7 +201,7 @@ density that used the matrix still exists.
 covariant derivative is ordinary, because the connection is traceless and commutes with the identity:
 
 $$
-D_{\mu}\left(\frac{\xi}{2}\mathbb{1}\right)=\frac{\partial_{\mu}\xi}{2}\mathbb{1},
+D_{\imath}\left(\frac{\xi}{2}\mathbb{1}\right)=\frac{\partial_{\imath}\xi}{2}\mathbb{1},
 $$
 
 so the surviving scalar is gauge-neutral. It keeps a quartic coupling, from $\mathrm{Tr}\,\Xi^{4}$ evaluated at

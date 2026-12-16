@@ -31,11 +31,11 @@ $$
 C_2=m^{2}\lvert\vec S\rvert^{2}=m^{2}s(s+1).
 $$
 
-The computation is verified in the spin-$\tfrac12$ representation: with $\tilde P=(m,0,0,0)$ the four Pauli–Lubanski generators come out as $W_0=0$ and $\vec W=m\vec S$, with $\vec S^{2}=+s(s+1)$, so $C_2=\tfrac34m^{2}$, which is $s(s+1)$ at $s=\tfrac12$. Since $\vec W/m$ is the spin vector in the rest frame, $C_2/(m^{2})$ is the Casimir of the rest-frame rotation group — the spin label is not an independent input, it is what $C_2$ measures.
+The computation is verified in the spin-$\tfrac12$ representation: with $\tilde P=m e_t$ the four Pauli–Lubanski generators come out as $W_0=0$ and $\vec W=m\vec S$, with $\vec S^{2}=+s(s+1)$, so $C_2=\tfrac34m^{2}$, which is $s(s+1)$ at $s=\tfrac12$. Since $\vec W/m$ is the spin vector in the rest frame, $C_2/(m^{2})$ is the Casimir of the rest-frame rotation group — the spin label is not an independent input, it is what $C_2$ measures.
 
 ### 4. The two labels
 
-An irreducible unitary module of positive mass is labelled by $(m,j)$ with $m>0$ and $j\in\{0,\tfrac12,1,\tfrac32,\dots\}$, of dimension $2j+1$ times the dimension of the momentum orbit measure, the two numbers being the eigenvalues $C_1=m^{2}$ and $C_2=m^{2}j(j+1)$. In the rest frame the momentum is $(m,\vec 0)$ and the little group is the rotation group, so the module restricts to the spin-$j$ representation of $SU(2)$ of dimension $2j+1$: the label $j$ is the spin of the rest-frame state and the momentum label is the orbit. The counting is $2=1+1$ — one continuous label for the mass, one for the spin — and the spin's one parameter is discrete; the rest of the representation is the orbit: three momentum parameters, of which the mass fixes one combination and the little group acts on the rest.
+An irreducible unitary module of positive mass is labelled by $(m,j)$ with $m>0$ and $j\in\{0,\tfrac12,1,\tfrac32,\dots\}$, of dimension $2j+1$ times the dimension of the momentum orbit measure, the two numbers being the eigenvalues $C_1=m^{2}$ and $C_2=m^{2}j(j+1)$. In the rest frame the momentum is $\tilde P=m e_t$ and the little group is the rotation group, so the module restricts to the spin-$j$ representation of $SU(2)$ of dimension $2j+1$: the label $j$ is the spin of the rest-frame state and the momentum label is the orbit. The counting is $2=1+1$ — one continuous label for the mass, one for the spin — and the spin's one parameter is discrete; the rest of the representation is the orbit: three momentum parameters, of which the mass fixes one combination and the little group acts on the rest.
 
 ### 5. The massless case folds the labelling
 

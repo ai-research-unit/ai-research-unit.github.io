@@ -16,29 +16,29 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-D_\mu F_{a,\mu\nu}=g\,j_{a,\nu},\qquad
-\partial_\mu B_{\mu\nu}=g_{\mathrm Y}\,j_{Y,\nu},\qquad
-D_\mu D_{\mu} H+\mu^2H-2\lambda(H^\dagger H)H=0\;}
+D_\imath F_{a,\imath\jmath}=g\,j_{a,\jmath},\qquad
+\partial_\imath B_{\imath\jmath}=g_{\mathrm Y}\,j_{Y,\jmath},\qquad
+D_\imath D_{\imath} H+\mu^2H-2\lambda(H^\dagger H)H=0\;}
 $$
 
 The currents are the doublet's own:
 
 $$
-j_{a,\nu}=i\Bigl[H^\dagger\tau_{a}D_{\nu} H-(D_{\nu} H)^\dagger\tau_{a}H\Bigr],
+j_{a,\jmath}=i\Bigl[H^\dagger\tau_{a}D_{\jmath} H-(D_{\jmath} H)^\dagger\tau_{a}H\Bigr],
 \qquad
-j_{Y,\nu}=i\Bigl[H^\dagger Y_{\mathrm{hch}}D_{\nu} H-(D_{\nu} H)^\dagger Y_{\mathrm{hch}}H\Bigr].
+j_{Y,\jmath}=i\Bigl[H^\dagger Y_{\mathrm{hch}}D_{\jmath} H-(D_{\jmath} H)^\dagger Y_{\mathrm{hch}}H\Bigr].
 $$
 
-The covariant derivatives are $D_\mu=\partial_\mu+ig\tau_aW_{a,\mu}+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\mu$ in the representation of $H$. The field equations are the Euler–Lagrange equations of [The Density and the Action](the-density-and-the-action-of-the-bosonic-electroweak-model-three-curvatures-the-scalar-kinetic-and-the-potential.html).
+The covariant derivatives are $D_\imath=\partial_\imath+ig\tau_aW_{a,\imath}+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\imath$ in the representation of $H$. The field equations are the Euler–Lagrange equations of [The Density and the Action](the-density-and-the-action-of-the-bosonic-electroweak-model-three-curvatures-the-scalar-kinetic-and-the-potential.html).
 
 ## The Yang–Mills Equations
 
-The $\mathrm{SU}(2)_L$ curvature is $F_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$. Its covariant divergence is
+The $\mathrm{SU}(2)_L$ curvature is $F_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$. Its covariant divergence is
 
 $$
-D_\mu F_{a,\mu\nu}
-=\partial_\mu F_{a,\mu\nu}+g\epsilon_{abc}W_{b,\mu} F_{c,\mu\nu}
-=g\,j_{a,\nu}.
+D_\imath F_{a,\imath\jmath}
+=\partial_\imath F_{a,\imath\jmath}+g\epsilon_{abc}W_{b,\imath} F_{c,\imath\jmath}
+=g\,j_{a,\jmath}.
 $$
 
 The ordinary divergence does not vanish: it fails by the connection term. That is the non-abelian statement that the colour-like charge is covariantly and not ordinarily conserved. The equation is the Standard Model's Yang–Mills equation with the spin-half and colour currents removed; the only source is the scalar doublet.
@@ -46,25 +46,25 @@ The ordinary divergence does not vanish: it fails by the connection term. That i
 The Bianchi identity,
 
 $$
-D_\mu\widetilde F_{a,\mu\nu}=0,
+D_\imath\widetilde F_{a,\imath\jmath}=0,
 \qquad
-\widetilde F_{a,\mu\nu}=\tfrac12\epsilon_{\mu\nu\rho\sigma}F_{a,\rho\sigma},
+\widetilde F_{a,\imath\jmath}=\tfrac12\epsilon_{\imath\jmath\rho\sigma}F_{a,\rho\sigma},
 $$
 
 is kinematic and follows from $F=dW+gW\wedge W$.
 
 ## The Hypercharge Equation
 
-The abelian curvature $B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu$ obeys
+The abelian curvature $B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath$ obeys
 
 $$
-\partial_\mu B_{\mu\nu}=g_{\mathrm Y}\,j_{Y,\nu},
+\partial_\imath B_{\imath\jmath}=g_{\mathrm Y}\,j_{Y,\jmath},
 $$
 
-and its Bianchi identity is $\partial_\mu\widetilde B_{\mu\nu}=0$. The ordinary divergence of the left side vanishes identically, so
+and its Bianchi identity is $\partial_\imath\widetilde B_{\imath\jmath}=0$. The ordinary divergence of the left side vanishes identically, so
 
 $$
-\partial_\nu j_{Y,\nu}=0.
+\partial_\jmath j_{Y,\jmath}=0.
 $$
 
 The hypercharge current is conserved in the ordinary sense because the abelian curvature has no commutator term. This is the current that becomes the electromagnetic current after the neutral rotation; the photon couples to the combination $Q=T_3+Y$.
@@ -72,7 +72,7 @@ The hypercharge current is conserved in the ordinary sense because the abelian c
 **Current conservation.** The scalar current is covariantly conserved,
 
 $$
-D_\nu j_{a,\nu}=0
+D_\jmath j_{a,\jmath}=0
 $$
 
 in the background connection, as follows from the manifest gauge invariance of the action. The source is the doublet, not a spin-half current; no separate conserved number current exists in the model.
@@ -82,13 +82,13 @@ in the background connection, as follows from the manifest gauge invariance of t
 Varying $S$ with respect to $H^\dagger$ gives
 
 $$
--D_\mu D_{\mu} H+\mu^2H-2\lambda(H^\dagger H)H=0,
+-D_\imath D_{\imath} H+\mu^2H-2\lambda(H^\dagger H)H=0,
 $$
 
 or
 
 $$
-D_\mu D_{\mu} H+\mu^2H-2\lambda(H^\dagger H)H=0 .
+D_\imath D_{\imath} H+\mu^2H-2\lambda(H^\dagger H)H=0 .
 $$
 
 This is the gauged Klein–Gordon equation with the electroweak covariant derivative and the Mexican-hat potential. Its real and imaginary components in the doublet chart give the modulus equation and the three Goldstone equations. In unitary gauge the three Goldstones are set to zero and the equation reduces to the Higgs equation.
@@ -111,15 +111,15 @@ which determine the temporal potentials from the charges up to gauge transformat
 In the mass basis the equations become
 
 $$
-\partial_\mu F_{\mu\nu}=e\,j_{\mathrm{em},\nu},
+\partial_\imath F_{\imath\jmath}=e\,j_{\mathrm{em},\jmath},
 $$
 
 for the photon, and
 
 $$
-\partial_\mu Z_{\mu\nu}+M_Z^2 Z_{\nu}=j_{Z,\nu},
+\partial_\imath Z_{\imath\jmath}+M_Z^2 Z_{\jmath}=j_{Z,\jmath},
 \qquad
-D_\mu W_{\pm,\mu\nu}+M_W^2 W_{\pm,\nu}=j_{W,\pm,\nu},
+D_\imath W_{\pm,\imath\jmath}+M_W^2 W_{\pm,\jmath}=j_{W,\pm,\jmath},
 $$
 
 for the massive vectors, together with the Higgs equation
@@ -136,36 +136,36 @@ The action is
 
 $$
 S=\int d^4x\left[
--\frac14F_{a,\mu\nu}F_{a,\mu\nu}
--\frac14B_{\mu\nu}B_{\mu\nu}
-+(D_\mu H)^\dagger D_{\mu} H
+-\frac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}
+-\frac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}B_{\imath\jmath}B_{\imath\jmath}
++(D_\imath H)^\dagger D_{\imath} H
 +\mu^2H^\dagger H-\lambda(H^\dagger H)^2
 \right].
 $$
 
-Varying with respect to $W_{a,\nu}$ gives
+Varying with respect to $W_{a,\jmath}$ gives
 
 $$
-D_\mu F_{a,\mu\nu}=g\,j_{a,\nu},
+D_\imath F_{a,\imath\jmath}=g\,j_{a,\jmath},
 \qquad
-j_{a,\nu}=i\left[H^\dagger\tau_{a}D_{\nu} H-(D_{\nu} H)^\dagger\tau_{a}H\right],
+j_{a,\jmath}=i\left[H^\dagger\tau_{a}D_{\jmath} H-(D_{\jmath} H)^\dagger\tau_{a}H\right],
 $$
 
-where the covariant derivative on the adjoint indices is $D_\mu X_{a}=\partial_\mu X_{a}+g\epsilon_{abc}W_{b,\mu} X_{c}$ and $\tau_{a}=\sigma_{a}/2$ acts on the doublet. Varying with respect to $B_\nu$ gives
+where the covariant derivative on the adjoint indices is $D_\imath X_{a}=\partial_\imath X_{a}+g\epsilon_{abc}W_{b,\imath} X_{c}$ and $\tau_{a}=\sigma_{a}/2$ acts on the doublet. Varying with respect to $B_\jmath$ gives
 
 $$
-\partial_\mu B_{\mu\nu}=g_{\mathrm Y}\,j_{Y,\nu},
+\partial_\imath B_{\imath\jmath}=g_{\mathrm Y}\,j_{Y,\jmath},
 \qquad
-j_{Y,\nu}=i\left[H^\dagger Y_{\mathrm{hch}}D_{\nu} H-(D_{\nu} H)^\dagger Y_{\mathrm{hch}}H\right],
+j_{Y,\jmath}=i\left[H^\dagger Y_{\mathrm{hch}}D_{\jmath} H-(D_{\jmath} H)^\dagger Y_{\mathrm{hch}}H\right],
 $$
 
 with $Y_{\mathrm{hch}}=\tfrac12$. Varying with respect to $H^\dagger$ gives the gauged scalar equation
 
 $$
-D_\mu D_{\mu} H+\mu^2H-2\lambda(H^\dagger H)H=0.
+D_\imath D_{\imath} H+\mu^2H-2\lambda(H^\dagger H)H=0.
 $$
 
-These equations are the Euler–Lagrange equations of the density; there is no spin-half current and no Dirac equation because there is no spin-half field. The current $j_{a,\nu}$ is the $\mathrm{SU}(2)_L$ current carried by the doublet, and $j_{Y,\nu}$ is its hypercharge current. The factor $\tau_{a}$ in $j_{a,\nu}$ includes the generator normalisation; the corresponding $W_{a}$ coupling in $D_\mu$ is $g\tau_{a}$, so the factor of $g$ on the right-hand side of the Yang–Mills equation is the same coupling that appears in the covariant derivative.
+These equations are the Euler–Lagrange equations of the density; there is no spin-half current and no Dirac equation because there is no spin-half field. The current $j_{a,\jmath}$ is the $\mathrm{SU}(2)_L$ current carried by the doublet, and $j_{Y,\jmath}$ is its hypercharge current. The factor $\tau_{a}$ in $j_{a,\jmath}$ includes the generator normalisation; the corresponding $W_{a}$ coupling in $D_\imath$ is $g\tau_{a}$, so the factor of $g$ on the right-hand side of the Yang–Mills equation is the same coupling that appears in the covariant derivative.
 
 The scalar equation can be written in components. With $H=(H_{+},H_{0})^T$, the upper and lower components obey coupled equations through the covariant derivative. In the unitary gauge $H=(0,(v+h)/\sqrt2)^T$, the three Goldstone equations are replaced by the conditions that the eaten modes vanish, and the remaining equation is the nonlinear Higgs equation
 
@@ -180,16 +180,16 @@ The cubic and quartic terms come from the expansion of $V(H)$ around the vacuum;
 The non-abelian current is covariantly conserved on shell. Taking the covariant divergence of the Yang–Mills equation,
 
 $$
-D_\nu D_\mu F_{a,\mu\nu}=g D_\nu j_{a,\nu},
+D_\jmath D_\imath F_{a,\imath\jmath}=g D_\jmath j_{a,\jmath},
 $$
 
-and using the Bianchi identity and the antisymmetry of $F_{a,\mu\nu}$ gives $D_\nu j_{a,\nu}=0$ for the matter current in the background connection. The hypercharge current is ordinarily conserved,
+and using the Bianchi identity and the antisymmetry of $F_{a,\imath\jmath}$ gives $D_\jmath j_{a,\jmath}=0$ for the matter current in the background connection. The hypercharge current is ordinarily conserved,
 
 $$
-\partial_\nu j_{Y,\nu}=0,
+\partial_\jmath j_{Y,\jmath}=0,
 $$
 
-because the abelian curvature has no commutator term. In the broken basis the electromagnetic current $j_{\mathrm{em},\nu}$ is the linear combination of $j_{3,\nu}$ and $j_{Y,\nu}$ that couples to $A_\mu$; it is conserved because the photon is massless and the residual $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken. The $Z$ current is the orthogonal combination and is conserved only in the sense allowed by the massive divergence equation; the Proca divergence enforces the constraint $\partial\cdot Z=0$ in the free limit.
+because the abelian curvature has no commutator term. In the broken basis the electromagnetic current $j_{\mathrm{em},\jmath}$ is the linear combination of $j_{3,\jmath}$ and $j_{Y,\jmath}$ that couples to $A_\imath$; it is conserved because the photon is massless and the residual $\mathrm{U}(1)_{\mathrm{em}}$ is unbroken. The $Z$ current is the orthogonal combination and is conserved only in the sense allowed by the massive divergence equation; the Proca divergence enforces the constraint $\partial\cdot Z=0$ in the free limit.
 
 The temporal components of the equations are the Gauss constraints. In the symmetric phase, with $W_{a,0}$ and $B_0$ the temporal potentials,
 
@@ -206,35 +206,35 @@ These equations contain no second time derivative of the temporal potentials; th
 In the mass basis, the photon field satisfies
 
 $$
-\partial_\mu F_{\mu\nu}=e\,j_{\mathrm{em},\nu},
+\partial_\imath F_{\imath\jmath}=e\,j_{\mathrm{em},\jmath},
 \qquad
-j_{\mathrm{em},\nu}=j_{3,\nu}+j_{Y,\nu},
+j_{\mathrm{em},\jmath}=j_{3,\jmath}+j_{Y,\jmath},
 $$
 
-because $Q=T_3+Y$ and $A_\mu=\sin\theta_W W_{3,\mu}+\cos\theta_W B_\mu$. The massive neutral field obeys
+because $Q=T_3+Y$ and $A_\imath=\sin\theta_W W_{3,\imath}+\cos\theta_W B_\imath$. The massive neutral field obeys
 
 $$
-\partial_\mu Z_{\mu\nu}+M_Z^2Z_{\nu}=j_{Z,\nu},
+\partial_\imath Z_{\imath\jmath}+M_Z^2Z_{\jmath}=j_{Z,\jmath},
 $$
 
 and the charged vectors obey
 
 $$
-D_\mu W_{\pm,\mu\nu}+M_W^2W_{\pm,\nu}=j_{\pm,\nu},
+D_\imath W_{\pm,\imath\jmath}+M_W^2W_{\pm,\jmath}=j_{\pm,\jmath},
 $$
 
-where $D_\mu$ is the covariant derivative with respect to the photon field in the broken basis and $j_{Z,\nu}$, $j_{\pm,\nu}$ are the corresponding combinations of the scalar currents. The divergence of the $Z$ equation gives
+where $D_\imath$ is the covariant derivative with respect to the photon field in the broken basis and $j_{Z,\jmath}$, $j_{\pm,\jmath}$ are the corresponding combinations of the scalar currents. The divergence of the $Z$ equation gives
 
 $$
-M_Z^2\partial_\nu Z_{\nu}=\partial_\nu j_{Z,\nu},
+M_Z^2\partial_\jmath Z_{\jmath}=\partial_\jmath j_{Z,\jmath},
 $$
 
 so the longitudinal component is not an independent propagating mode in the free theory; it is sourced by the scalar current and constrained by the divergence. The charged equations have the analogous constraint with the photon coupling. The Higgs equation is
 
 $$
 (\Box+m_h^2)h+\frac{3m_h^2}{2v}h^2+\frac{m_h^2}{2v^2}h^3
-+\frac{m_h^2}{v}W_{+,\mu} W_{-,\mu}
-+\frac{m_h^2}{2v}Z_\mu Z_{\mu}+\cdots=0,
++\frac{m_h^2}{v}W_{+,\imath} W_{-,\imath}
++\frac{m_h^2}{2v}Z_\imath Z_{\imath}+\cdots=0,
 $$
 
 where the displayed terms are the cubic and quartic self-couplings and the $hVV$ interactions; the exact coefficients follow from the broken Lagrangian. There is no spin-half equation, no Dirac current and no colour equation.
@@ -243,7 +243,7 @@ where the displayed terms are the cubic and quartic self-couplings and the $hVV$
 
 In the parent Standard Model the Yang–Mills equations have an additional colour current from quarks and gluons, the hypercharge equation has a spin-half hypercharge current, and the scalar equation is accompanied by Dirac equations for the twelve spin-half species with Yukawa sources. In this category those currents and equations are absent; the only source of the gauge fields is the scalar doublet. This simplifies the system considerably: the non-abelian equation is sourced by a single complex doublet rather than by many species, and there is no fermion current to carry baryon or lepton number.
 
-In pure Yang–Mills theory there is no source at all, and the equations are $D_\mu F_{a,\mu\nu}=0$ with the standard topologically nontrivial solutions. Here the scalar source is present and breaks the gauge symmetry spontaneously; in the broken phase the $W$ and $Z$ acquire masses and the source becomes the Higgs and Goldstone currents. The equations are still gauge invariant and retain the non-abelian structure; the difference from pure Yang–Mills is the presence of the scalar condensate and the consequent mass terms.
+In pure Yang–Mills theory there is no source at all, and the equations are $D_\imath F_{a,\imath\jmath}=0$ with the standard topologically nontrivial solutions. Here the scalar source is present and breaks the gauge symmetry spontaneously; in the broken phase the $W$ and $Z$ acquire masses and the source becomes the Higgs and Goldstone currents. The equations are still gauge invariant and retain the non-abelian structure; the difference from pure Yang–Mills is the presence of the scalar condensate and the consequent mass terms.
 
 ## Checks on the Field Equations
 
@@ -255,8 +255,8 @@ The parent equations are [The Field Equations of the Standard Model: Yang–Mill
 
 ## Checks
 
-1. Three non-abelian Yang–Mills equations with scalar current $j_{a,\nu}$.
-2. One abelian hypercharge equation with scalar current $j_{Y,\nu}$.
+1. Three non-abelian Yang–Mills equations with scalar current $j_{a,\jmath}$.
+2. One abelian hypercharge equation with scalar current $j_{Y,\jmath}$.
 3. One gauged scalar equation for the doublet.
 4. Currents are covariantly conserved; the abelian current is ordinarily conserved.
 5. No spin-half current, no Dirac equation, no colour current.
@@ -265,7 +265,7 @@ The parent equations are [The Field Equations of the Standard Model: Yang–Mill
 
 ## Summary
 
-The field equations are the Yang–Mills equations for $W_{a,\mu}$, the abelian equation for $B_\mu$, and the gauged Klein–Gordon equation for the doublet. The only source currents are the scalar doublet's; there is no spin-half current and no Dirac equation.
+The field equations are the Yang–Mills equations for $W_{a,\imath}$, the abelian equation for $B_\imath$, and the gauged Klein–Gordon equation for the doublet. The only source currents are the scalar doublet's; there is no spin-half current and no Dirac equation.
 
 The abelian current is ordinarily conserved, the non-abelian current only covariantly, and the Gauss law fixes the temporal components. In the broken basis the system becomes Maxwell for the photon, Proca equations for $W_{\pm}$ and $Z$, and the Higgs equation.
 
@@ -273,9 +273,9 @@ The abelian current is ordinarily conserved, the non-abelian current only covari
 
 | Symbol | Meaning |
 |---|---|
-| $F_{a,\mu\nu}$, $B_{\mu\nu}$ | Gauge curvatures |
-| $D_\mu$ | Gauge-covariant derivative |
-| $j_{a,\nu}$, $j_{Y,\nu}$ | Scalar currents for $\mathrm{SU}(2)_L$ and hypercharge |
+| $F_{a,\imath\jmath}$, $B_{\imath\jmath}$ | Gauge curvatures |
+| $D_\imath$ | Gauge-covariant derivative |
+| $j_{a,\jmath}$, $j_{Y,\jmath}$ | Scalar currents for $\mathrm{SU}(2)_L$ and hypercharge |
 | $H$ | Complex scalar doublet |
 | $M_W$, $M_Z$, $m_h$ | Masses in the broken phase |
 

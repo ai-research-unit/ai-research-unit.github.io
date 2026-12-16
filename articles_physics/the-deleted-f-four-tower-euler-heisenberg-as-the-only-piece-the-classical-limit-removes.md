@@ -37,8 +37,8 @@ It is the accounting of what the loop coordinate deletes, and of nothing else.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Standing.** The field strength is $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$, the invariants are
-$S=-\tfrac14F_{\mu\nu}F_{\mu\nu}=\tfrac12(E^{2}-B^{2})$ and $P=-\tfrac14F_{\mu\nu}\tilde F_{\mu\nu}=\mathbf E\cdot\mathbf B$,
+**Standing.** The field strength is $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$, the invariants are
+$S=-\tfrac14F_{\imath\jmath}F_{\imath\jmath}=\tfrac12(E^{2}-B^{2})$ and $P=-\tfrac14F_{\imath\jmath}\tilde F_{\imath\jmath}=\mathbf E\cdot\mathbf B$,
 and the critical field is $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$ with $E_{\mathrm c}=cB_{\mathrm c}$.
 The coefficient is quoted for one charged species of unit charge; $n_f$ species multiply it by $n_fQ_f^{2}$.
 
@@ -49,7 +49,7 @@ eight cannot appear in it, and none does. The $F^{4}$ term appears only when the
 path integral, and its coefficient is then fixed by the one-loop fermion determinant.
 
 **The one-loop origin.** The fermion determinant in a background field,
-$\ln\det(-\sum_{\mu}iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}} D_{\mu}-m)$, expands in powers of the field strength. The second variation gives the
+$\ln\det(-\sum_{\imath}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} D_{\imath}-m)$, expands in powers of the field strength. The second variation gives the
 polarisation, a dimension-four term that is absorbed by $Z_3$; the fourth variation gives a dimension-eight term
 that is not absorbed by any counterterm of the density, because there is no dimension-eight counterterm to absorb
 it. The finite remainder is the Euler–Heisenberg Lagrangian.
@@ -247,7 +247,7 @@ statement that the classical corner is Maxwell plus the tree current for every f
 
 | symbol | meaning |
 |---|---|
-| $F_{\mu\nu}$ | the field strength |
+| $F_{\imath\jmath}$ | the field strength |
 | $S,P$ | $-\tfrac14F^{2}$ and $-\tfrac14F\tilde F$ |
 | $\mathcal L_{\mathrm{EH}}$ | the one-loop $F^{4}$ Lagrangian |
 | $B_{\mathrm c}$ | $m_e^{2}/e=5.12\times10^{-44}$ |

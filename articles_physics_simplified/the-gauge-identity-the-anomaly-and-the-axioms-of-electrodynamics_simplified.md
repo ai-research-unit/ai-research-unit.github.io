@@ -5,36 +5,36 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The Ward identity $k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$ is exact at every order and makes the charge universal, forcing $Z_1=Z_2$ and leaving the charge renormalised by $Z_3$ alone; the abelian BRST operator is free and nilpotent, and its cohomology is the physical state space; the anomalies are two, not three — the axial, $\partial_\mu j^{5}_\mu=\frac{\alpha_u}{2}F_{\mu\nu}\tilde F_{\mu\nu}$, one-loop exact and responsible for $\pi_{0}\to\gamma\gamma$, and the trace, $T_{\mu\mu}=\frac{\beta(e)}{2e}F_{\mu\nu}F_{\mu\nu}=\frac{e^{2}}{3}F_{\mu\nu}F_{\mu\nu}$, which is the running read as a quantum trace — and the axioms are Wightman's and Osterwalder–Schrader's, satisfied perturbatively and open beyond.
+**Claim.** The Ward identity $k_\imath\Gamma_\imath(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$ is exact at every order and makes the charge universal, forcing $Z_1=Z_2$ and leaving the charge renormalised by $Z_3$ alone; the abelian BRST operator is free and nilpotent, and its cohomology is the physical state space; the anomalies are two, not three — the axial, $\partial_\imath j^{5}_\imath=\frac{\alpha_u}{2}F_{\imath\jmath}\tilde F_{\imath\jmath}$, one-loop exact and responsible for $\pi_{0}\to\gamma\gamma$, and the trace, $T_{\imath\imath}=\frac{\beta(e)}{2e}F_{\imath\jmath}F_{\imath\jmath}=\frac{e^{2}}{3}F_{\imath\jmath}F_{\imath\jmath}$, which is the running read as a quantum trace — and the axioms are Wightman's and Osterwalder–Schrader's, satisfied perturbatively and open beyond.
 
 ## The Load-Bearing Ideas
 
 ### 1. The identity, and why it is not an anomaly
 
-The identity is the local phase's conservation between two fermion states, $(p'-p)_\mu\Gamma_\mu(p',p)=S^{-1}(p')-S^{-1}(p)$, exact at every order. At tree level $\Gamma_\mu=\mathbf{g}_\mu$ and $S^{-1}(p)=\mathbf{g}_\mu p_\mu-m$, so $(p'-p)_\mu\mathbf{g}_\mu=\mathbf{g}_\mu p'_\mu-\mathbf{g}_\mu p_\mu=S^{-1}(p')-S^{-1}(p)$ and the check fixes the normalisation. Putting $p'=p-k$ gives the boxed form with the labels reversed, $k$ being the photon's momentum and the longitudinal part the two propagators' difference. Beyond the tree, $\Gamma_\mu=\mathbf{g}_\mu+\Lambda_\mu$ and $S^{-1}(p)=\mathbf{g}_\mu p_\mu-m-\Sigma(p)$ leave $k_\mu\Lambda_\mu(p,p-k)=\Sigma(p-k)-\Sigma(p)$, so a two-point computation fixes the vertex's longitudinal content; differentiating at $k=0$ gives $\Gamma_\nu(p,p)=\partial S^{-1}(p)/\partial p_\nu$. Near the pole $\Gamma_\nu=Z_1^{-1}\mathbf{g}_\nu+\dots$ and $S^{-1}=Z_2^{-1}(\mathbf{g}_\mu p_\mu-m)+\dots$, so the identity reads $Z_1^{-1}\mathbf{g}_\nu=Z_2^{-1}\mathbf{g}_\nu$ and $Z_1=Z_2$. Hence $e_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}e_0=Z_3^{-1/2}e_0$: the vertex and the fermion renormalise together and the charge runs only through $Z_3$. On $\Gamma_\mu=\mathbf{g}_\mu F_1(k^{2})+\frac{iS_{\mu\nu}k_\nu}{2m}F_2(k^{2})$ the identity fixes $F_1(0)=1$ and says nothing about $F_2(0)=\alpha_u=1.161\times10^{-3}$, since only the longitudinal slot is contracted with $k_\mu$.
+The identity is the local phase's conservation between two fermion states, $(p'-p)_\imath\Gamma_\imath(p',p)=S^{-1}(p')-S^{-1}(p)$, exact at every order. At tree level $\Gamma_\imath=\mathbf{g}_\imath$ and $S^{-1}(p)=\mathbf{g}_\imath p_\imath-m$, so $(p'-p)_\imath\mathbf{g}_\imath=\mathbf{g}_\imath p'_\imath-\mathbf{g}_\imath p_\imath=S^{-1}(p')-S^{-1}(p)$ and the check fixes the normalisation. Putting $p'=p-k$ gives the boxed form with the labels reversed, $k$ being the photon's momentum and the longitudinal part the two propagators' difference. Beyond the tree, $\Gamma_\imath=\mathbf{g}_\imath+\Lambda_\imath$ and $S^{-1}(p)=\mathbf{g}_\imath p_\imath-m-\Sigma(p)$ leave $k_\imath\Lambda_\imath(p,p-k)=\Sigma(p-k)-\Sigma(p)$, so a two-point computation fixes the vertex's longitudinal content; differentiating at $k=0$ gives $\Gamma_\jmath(p,p)=\partial S^{-1}(p)/\partial p_\jmath$. Near the pole $\Gamma_\jmath=Z_1^{-1}\mathbf{g}_\jmath+\dots$ and $S^{-1}=Z_2^{-1}(\mathbf{g}_\imath p_\imath-m)+\dots$, so the identity reads $Z_1^{-1}\mathbf{g}_\jmath=Z_2^{-1}\mathbf{g}_\jmath$ and $Z_1=Z_2$. Hence $e_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}e_0=Z_3^{-1/2}e_0$: the vertex and the fermion renormalise together and the charge runs only through $Z_3$. On $\Gamma_\imath=\mathbf{g}_\imath F_1(k^{2})+\frac{iS_{\imath\jmath}k_\jmath}{2m}F_2(k^{2})$ the identity fixes $F_1(0)=1$ and says nothing about $F_2(0)=\alpha_u=1.161\times10^{-3}$, since only the longitudinal slot is contracted with $k_\imath$.
 
 ### 2. BRST, and what the abelian case simplifies
 
 The abelian operator is
 
 $$
-sA_\mu=\partial_\mu c,\qquad s\psi=-ie c\,\psi,\qquad s\bar c=B,\qquad sB=0,
+sA_\imath=\partial_\imath c,\qquad s\psi=-ie c\,\psi,\qquad s\bar c=B,\qquad sB=0,
 $$
 
-with $c,\bar c,B$ the ghost, antighost and auxiliary field. It is nilpotent, $s^{2}=0$, and the physical states are its cohomology at ghost number zero: $s^{2}A_\mu=\partial_\mu(sc)=0$, $s^{2}\bar c=sB=0=s^{2}B$, and $s(c\psi)=(sc)\psi-c(s\psi)=iec^{2}\psi=0$ because $c$ is Grassmann, so $s^{2}\psi=-ie\,s(c\psi)=0$. The abelian ghost is free — no self-interaction and no coupling beyond the derivative — so the cohomology coincides with the Gupta–Bleuler quotient. Gauge-parameter independence follows from the gauge-fixing fermion $\Psi=\bar c(\partial_\mu A_\mu+\tfrac{\xi}{2}B)$:
+with $c,\bar c,B$ the ghost, antighost and auxiliary field. It is nilpotent, $s^{2}=0$, and the physical states are its cohomology at ghost number zero: $s^{2}A_\imath=\partial_\imath(sc)=0$, $s^{2}\bar c=sB=0=s^{2}B$, and $s(c\psi)=(sc)\psi-c(s\psi)=iec^{2}\psi=0$ because $c$ is Grassmann, so $s^{2}\psi=-ie\,s(c\psi)=0$. The abelian ghost is free — no self-interaction and no coupling beyond the derivative — so the cohomology coincides with the Gupta–Bleuler quotient. Gauge-parameter independence follows from the gauge-fixing fermion $\Psi=\bar c(\partial_\imath A_\imath+\tfrac{\xi}{2}B)$:
 
 $$
-s\Psi=B\,\partial_\mu A_\mu+\frac{\xi}{2}B^{2}-\bar c\,\partial^{2}c ,
+s\Psi=B\,\partial_\imath A_\imath+\frac{\xi}{2}B^{2}-\bar c\,\partial^{2}c ,
 $$
 
 since $\xi\mapsto\xi'$ moves the action by the $s$-exact term $s[(\xi'-\xi)\bar cB/2]$, whose physical matrix element vanishes. The abelian $\xi$ is a coordinate.
 
 ### 3. The axial anomaly
 
-The axial current $j^{5}_\mu=\bar\psi\mathbf{g}_\mu\mathsf{V}_{\mathrm{vol}}\psi$ is conserved classically when $m=0$ and not quantum mechanically:
+The axial current $j^{5}_\imath=\bar\psi\mathbf{g}_\imath\mathsf{V}_{\mathrm{vol}}\psi$ is conserved classically when $m=0$ and not quantum mechanically:
 
 $$
-\partial_\mu j^{5}_\mu=\frac{\alpha_u}{2}F_{\mu\nu}\tilde F_{\mu\nu}+2m\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi .
+\partial_\imath j^{5}_\imath=\frac{\alpha_u}{2}F_{\imath\jmath}\tilde F_{\imath\jmath}+2m\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi .
 $$
 
 The divergence is the triangle's, and the triangle is the only contributing diagram; the coefficient is exact at one loop because the anomaly is a topological property of the fermion determinant. It is one number because the AVV amplitude's three longitudinal contractions are not independent — the external momenta sum to zero and the trace is cyclic — so two vector Ward identities can be imposed and the third is fixed: the coefficient is a theorem, not a regulator choice. Higher orders cannot change it: two-loop corrections cancel by $Z_1=Z_2$, and Fujikawa's Jacobian is a one-loop determinant. Hence $\pi_{0}\to\gamma\gamma$, which the classical axial symmetry would forbid, has rate
@@ -51,7 +51,7 @@ the pion constants $m_\pi=4.41\times10^{-21}$ and $f_\pi=3.02\times10^{-21}$ giv
 
 ### 4. The theta term is this anomaly read backwards
 
-A term $\theta\,\frac{\alpha_u}{2}\epsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma}$ and the axial anomaly carry the **same coefficient**, because an axial rotation shifts $\theta$ by $4\pi\alpha_u$. **The anomaly says the rotation moves a parameter; the theta term says the parameter is observable** — one structure from its two sides.
+A term $\theta\,\frac{\alpha_u}{2}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$ and the axial anomaly carry the **same coefficient**, because an axial rotation shifts $\theta$ by $4\pi\alpha_u$. **The anomaly says the rotation moves a parameter; the theta term says the parameter is observable** — one structure from its two sides.
 
 A total derivative is invisible in the **equations** and visible in the **measure** (Fujikawa's Jacobian), so what it changes is the physics of boundary data: transported axial charge, instanton number, vacuum $\theta$-dependence. **The census's four terms omit $\theta\epsilon FF$ as a choice**, and the anomaly is what makes the omission physical: an irreducible coefficient is a parameter.
 
@@ -62,11 +62,11 @@ A total derivative is invisible in the **equations** and visible in the **measur
 The classical stress tensor is traceless in four dimensions for vanishing masses; quantum mechanically,
 
 $$
-T_{\mu\mu}=\frac{\beta(e)}{2e}F_{\mu\nu}F_{\mu\nu}
-=\frac{e^{2}}{3}F_{\mu\nu}F_{\mu\nu}
+T_{\imath\imath}=\frac{\beta(e)}{2e}F_{\imath\jmath}F_{\imath\jmath}
+=\frac{e^{2}}{3}F_{\imath\jmath}F_{\imath\jmath}
 $$
 
-for one charged fermion. The coefficient is the $\beta$ function's, so the anomaly's coefficient and the running's are one number: with $\beta(e)=\mathrm d e/\mathrm d\ln\mu=-b_0e^{3}/2$ and $b_0=-\tfrac43$, $\beta(e)=2e^{3}/3$ and $\beta(e)/(2e)=e^{2}/3$. The species sum multiplies both, $b_0=-\tfrac43\sum_fQ_f^{2}$ with $\sum_fQ_f^{2}=\tfrac{14}{3}$, giving $b_0=-\tfrac{56}{9}$ and the full electromagnetic trace $\beta(e)/(2e)=14e^{2}/9$. Both anomalies are the fermion determinant's response to a background — the axial to a chiral rotation, the trace to a scale transformation — and the same triangle computes both. The trace anomaly breaks neither energy conservation ($\partial_\mu T_{\mu\nu}=0$) nor masslessness: the photon stays massless.
+for one charged fermion. The coefficient is the $\beta$ function's, so the anomaly's coefficient and the running's are one number: with $\beta(e)=\mathrm d e/\mathrm d\ln\mu=-b_0e^{3}/2$ and $b_0=-\tfrac43$, $\beta(e)=2e^{3}/3$ and $\beta(e)/(2e)=e^{2}/3$. The species sum multiplies both, $b_0=-\tfrac43\sum_fQ_f^{2}$ with $\sum_fQ_f^{2}=\tfrac{14}{3}$, giving $b_0=-\tfrac{56}{9}$ and the full electromagnetic trace $\beta(e)/(2e)=14e^{2}/9$. Both anomalies are the fermion determinant's response to a background — the axial to a chiral rotation, the trace to a scale transformation — and the same triangle computes both. The trace anomaly breaks neither energy conservation ($\partial_\imath T_{\imath\jmath}=0$) nor masslessness: the photon stays massless.
 
 ### 6. Two anomalies and the axioms
 
@@ -91,7 +91,7 @@ The axioms are Wightman's — fields as operator-valued distributions on a commo
 
 ## Five-Sentence Summary
 
-1. The identity $(p'-p)_\mu\Gamma_\mu=S^{-1}(p')-S^{-1}(p)$ is exact, and differentiating it gives $Z_1=Z_2$, so $e_{\mathrm R}=Z_3^{-1/2}e_0$ and only $F_1(0)=1$ is fixed.
+1. The identity $(p'-p)_\imath\Gamma_\imath=S^{-1}(p')-S^{-1}(p)$ is exact, and differentiating it gives $Z_1=Z_2$, so $e_{\mathrm R}=Z_3^{-1/2}e_0$ and only $F_1(0)=1$ is fixed.
 2. The abelian BRST operator is nilpotent with a free ghost, so its cohomology at ghost number zero is the physical space and equals the Gupta–Bleuler quotient.
 3. The axial anomaly $\alpha_u F\tilde F/2$ is one-loop exact and yields $2.52\times10^{-28}$ and $6.29\times10^{26}$ for the pion through a bracket $N_c(Q_u^{2}-Q_d^{2})=1$.
 4. The trace anomaly $\beta F^{2}/(2e)=e^{2}F^{2}/(24\pi^{2})$ is the running's coefficient, and $14e^{2}/9$ for the full content.
@@ -103,6 +103,6 @@ The Ward identity is exact and makes the charge universal, BRST's cohomology is 
 
 ## What This Simplification Omits
 
-- The conventions preamble (metric $\delta_{\mu\nu}$, weight $(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$), $\alpha_u^{-1}=861.023$, quantum $2\pi$, gauge coupling $2\pi e$), the checks list, the summary, the notation table and the further reading.
+- The conventions preamble (metric $\delta_{\imath\jmath}$, weight $(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$), $\alpha_u^{-1}=861.023$, quantum $2\pi$, gauge coupling $2\pi e$), the checks list, the summary, the notation table and the further reading.
 
 Kept: the tree check, momentum transfer, vertex split and differentiation, $Z_1=Z_2$ with $e_{\mathrm R}=Z_3^{-1/2}e_0$, and the $F_1/F_2$ split; the BRST transformations, nilpotency, free ghost, gauge-fixing fermion and $\xi$-exactness; the axial display, contraction argument, one-loop exactness, pion bracket and the $2.52\times10^{-28}$/$6.29\times10^{26}$ numbers; the trace algebra with $\tfrac{14}{3}$, $-\tfrac{56}{9}$ and $14e^{2}/9$; the two-not-three correction, four-category table, axioms and $-\tfrac{20}{9}$ cubic sum.

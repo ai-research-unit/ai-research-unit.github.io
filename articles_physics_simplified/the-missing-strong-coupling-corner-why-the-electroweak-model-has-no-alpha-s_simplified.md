@@ -10,7 +10,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Deleted colour sector:** no gluon fields $G_{a,\mu\nu}$, no $g_s$, no quark–gluon vertex, no gluon self-interactions, no colour ghosts, no $\theta_{\mathrm{QCD}}$ term; these belong only to the parent Standard Model.
+1. **Deleted colour sector:** no gluon fields $G_{a,\imath\jmath}$, no $g_s$, no quark–gluon vertex, no gluon self-interactions, no colour ghosts, no $\theta_{\mathrm{QCD}}$ term; these belong only to the parent Standard Model.
 2. **No colour running:** no beta function for $\alpha_s$, no $\Lambda_{\mathrm{QCD}}$, no confinement, no colour screening or colour plasma; the only gauge couplings are $g$ and $g_{\mathrm Y}$.
 3. **Missing observables:** no gluon loops in precision observables or beta functions, no $hgg$ vertex, no colour Debye mass; the high-temperature count is $g_*=90.75$ (no $16$ gluonic degrees) while the fermionic $90$ degrees with colour multiplicity three remain.
 4. **Colour multiplicity is not a strong coupling:** each quark has three identical copies; the action is diagonal in the copy index, so there is no colour charge, colour current or colour gauge field to become strong.
@@ -29,7 +29,7 @@ The following relations are the exact ones preserved from the full article; they
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | the electroweak couplings $g,g_{\mathrm Y}$ are the only gauge couplings; the running is given by $16\pi^2\dot g=-\frac{19}{6}g^3$ and $16\pi^2\dot g_{\mathrm Y}=+\frac{41}{6}g_{\mathrm Y}^3$, with colour multiplicity three in the fermion traces. | preserved relation |
-| In the parent Standard Model the colour sector contains eight gluon fields with field strength $G_{a,\mu\nu}$, the coupling $g_s$, the covariant derivative coupling quarks to gluons with generator $T_{a}$, the gluon self-interactions and the theta term $\theta_{\mathrm{QCD}}G\tilde G$. | preserved relation |
+| In the parent Standard Model the colour sector contains eight gluon fields with field strength $G_{a,\imath\jmath}$, the coupling $g_s$, the covariant derivative coupling quarks to gluons with generator $T_{a}$, the gluon self-interactions and the theta term $\theta_{\mathrm{QCD}}G\tilde G$. | preserved relation |
 | 1. no running of a colour coupling and no $\Lambda_{\mathrm{QCD}}$; 2. no colour confinement, asymptotic freedom or colour screening; 3. no gluon loops in the beta functions, anomalous dimensions or precision observables; 4. no colour Debye mass or colour plasma quasiparticles; 5. no $\theta_{\mathrm{QCD}}$ term and no colour CP-violating parameter; 6. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.

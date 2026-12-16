@@ -18,8 +18,8 @@ $$
 \boxed{\;
 \boldsymbol\omega_T=\frac{\gamma^2}{\gamma+1}\frac{\mathbf a\times\mathbf v}{c^2},
 \qquad
-\mathcal L_{Z\psi\psi}\supset -\frac{\hat g}{2\cos\theta_W}\sum_\mu\varepsilon_\mu Z_\mu
-\big(g_V\bar\psi\mathbf{g}_\mu\psi+g_A\bar\psi\mathbf{g}_\mu\mathsf{V}_{\mathrm{vol}}\psi\big);
+\mathcal L_{Z\psi\psi}\supset -\frac{\hat g}{2\cos\theta_W}\sum_\imath\varepsilon_\imath Z_\imath
+\big(g_V\bar\psi\mathbf{g}_\imath\psi+g_A\bar\psi\mathbf{g}_\imath\mathsf{V}_{\mathrm{vol}}\psi\big);
 \;}
 $$
 
@@ -29,7 +29,7 @@ the Thomas half multiplies the electromagnetic spin–orbit coupling; the neutra
 
 A composite particle's total spin is the sum of constituent spins and orbital angular momentum; under a Lorentz boost the spin transforms with the Wigner rotation, and the Thomas precession of the composite spin is the same kinematic effect as for an elementary Dirac particle. The internal structure modifies the gyromagnetic ratio $g$ (and hence the anomalous part $a=(g-2)/2$) and introduces higher multipoles (charge radius, electric polarizability), but the coefficient of the Thomas term in the spin–orbit Hamiltonian remains $1/2$ in the non-relativistic limit. The electromagnetic coupling of a composite is described by form factors; for a neutral composite with charged constituents the net charge vanishes but the magnetic moment and polarizabilities can be nonzero.
 
-The neutral current couples to the composite through its $Z$ charge and axial coupling, which are the sums of the constituent couplings weighted by the composite wave function. For a spin-1/2 composite the low-energy interaction is the same $Z\bar\psi\mathbf{g}_\mu(g_V-g_A\mathsf{V}_{\mathrm{vol}})\psi$ form with effective $g_V,g_A$. This coupling is short-ranged (massive $Z$) and axial; it violates parity but does not generate a Thomas precession term from a static electric field. The neutral current can contribute to spin precession in a dense medium or through $Z$ exchange with surrounding particles, but that is a dynamical parity-violating interaction, not the kinematic Thomas half.
+The neutral current couples to the composite through its $Z$ charge and axial coupling, which are the sums of the constituent couplings weighted by the composite wave function. For a spin-1/2 composite the low-energy interaction is the same $Z\bar\psi\mathbf{g}_\imath(g_V-g_A\mathsf{V}_{\mathrm{vol}})\psi$ form with effective $g_V,g_A$. This coupling is short-ranged (massive $Z$) and axial; it violates parity but does not generate a Thomas precession term from a static electric field. The neutral current can contribute to spin precession in a dense medium or through $Z$ exchange with surrounding particles, but that is a dynamical parity-violating interaction, not the kinematic Thomas half.
 
 In the Electroweak Model there is no colour gauge field, so there are no colour-confined composites and no colour binding. The quarks are not confined by any gauge interaction in this category; they are twelve species with colour multiplicity three as a degeneracy. A composite object, if introduced as an effective excitation, must be built from the electroweak fields and electromagnetic binding; its colour multiplicity would be an external degeneracy, not a colour singlet requirement. The Thomas and neutral-current statements are therefore properties of the composite's electric and neutral-current form factors, with no colour contribution.
 
@@ -44,8 +44,8 @@ $$
 \boxed{\;
 \boldsymbol\omega_T=\frac{\gamma^2}{\gamma+1}\frac{\mathbf a\times\mathbf v}{c^2},
 \qquad
-\mathcal L_{Z\psi\psi}\supset -\frac{\hat g}{2\cos\theta_W}\sum_\mu\varepsilon_\mu Z_\mu
-\big(g_V\bar\psi\mathbf{g}_\mu\psi+g_A\bar\psi\mathbf{g}_\mu\mathsf{V}_{\mathrm{vol}}\psi\big);
+\mathcal L_{Z\psi\psi}\supset -\frac{\hat g}{2\cos\theta_W}\sum_\imath\varepsilon_\imath Z_\imath
+\big(g_V\bar\psi\mathbf{g}_\imath\psi+g_A\bar\psi\mathbf{g}_\imath\mathsf{V}_{\mathrm{vol}}\psi\big);
 \;}
 $$
 
@@ -55,7 +55,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 2.** A composite particle's total spin is the sum of constituent spins and orbital angular momentum; under a Lorentz boost the spin transforms with the Wigner rotation, and the Thomas precession of the composite spin is the same kinematic effect as for an elementary Dirac particle.
 
-**Step 3.** The neutral current couples to the composite through its $Z$ charge and axial coupling, which are the sums of the constituent couplings weighted by the composite wave function. For a spin-1/2 composite the low-energy interaction is the same $Z\bar\psi\mathbf{g}_\mu(g_V-g_A\mathsf{V}_{\mathrm{vol}})\psi$ form with effective $g_V,g_A$.
+**Step 3.** The neutral current couples to the composite through its $Z$ charge and axial coupling, which are the sums of the constituent couplings weighted by the composite wave function. For a spin-1/2 composite the low-energy interaction is the same $Z\bar\psi\mathbf{g}_\imath(g_V-g_A\mathsf{V}_{\mathrm{vol}})\psi$ form with effective $g_V,g_A$.
 
 **Step 4.** In the Electroweak Model there is no colour gauge field, so there are no colour-confined composites and no colour binding. The quarks are not confined by any gauge interaction in this category; they are twelve species with colour multiplicity three as a degeneracy.
 
@@ -76,7 +76,7 @@ Applied to this article, the ledger gives: The Thomas Half and the Neutral Curre
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -109,8 +109,8 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
+| $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

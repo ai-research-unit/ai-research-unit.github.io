@@ -20,9 +20,9 @@ measurable $1.470\times10^{-33}$ and not a convention.
 
 $$
 \boxed{\;
-[D_\mu,D_\nu]=-ieF_{\mu\nu},
+[D_\imath,D_\jmath]=-ieF_{\imath\jmath},
 \qquad
-\mathbf{D}^{2}=D^{2}+\frac{e}{2}S_{\mu\nu}F_{\mu\nu},
+\mathbf{D}^{2}=D^{2}+\frac{e}{2}S_{\imath\jmath}F_{\imath\jmath},
 \qquad
 \frac{g-1}{2}=\frac12
 \;}
@@ -41,8 +41,8 @@ the hydrogen fine-structure splitting $1.473\times10^{-33}$, which is $1.470\tim
 
 The Dirac equation is first order, and its square is second order. The square is where the spin term appears.
 
-**The equation.** The slash is not used; the Dirac operator is $\mathbf{D}=-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}$, the operator named once in *Matrix Representations Conventions*, and its free field is $\mathbf{D}_{\partial}=-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}$ For a charged fermion in a background field,
-$(\mathbf{D}-m)\tilde{Ξ}=0$ with $D_\mu=\partial_\mu+ieA_\mu$. Applying $(\mathbf{D}+m)$ gives
+**The equation.** The slash is not used; the Dirac operator is $\mathbf{D}=-\sum_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}$, the operator named once in *Matrix Representations Conventions*, and its free field is $\mathbf{D}_{\partial}=-\sum_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}$ For a charged fermion in a background field,
+$(\mathbf{D}-m)\tilde{Ξ}=0$ with $D_\imath=\partial_\imath+ieA_\imath$. Applying $(\mathbf{D}+m)$ gives
 
 $$
 \left(\mathbf{D}+m\right)\left(\mathbf{D}-m\right)\tilde{Ξ}
@@ -52,25 +52,25 @@ $$
 **The identity.** The square of the slashed covariant derivative is
 
 $$
-\mathbf{D}^{2}=D^{2}+\frac{e}{2}S_{\mu\nu}F_{\mu\nu},
+\mathbf{D}^{2}=D^{2}+\frac{e}{2}S_{\imath\jmath}F_{\imath\jmath},
 \qquad
-S_{\mu\nu}=\tfrac{i}{2}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr].
+S_{\imath\jmath}=\tfrac{i}{2}\bigl[iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},\,iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\bigr].
 $$
 
 The second term is the spin coupling, and its coefficient is $\tfrac12$ relative to the orbital coupling in $D^{2}$.
 
 **Where the commutator enters.** The identity follows from
-$[D_\mu,D_\nu]=-ieF_{\mu\nu}$, which is the statement that the covariant derivatives do not commute. The spin term is
+$[D_\imath,D_\jmath]=-ieF_{\imath\jmath}$, which is the statement that the covariant derivatives do not commute. The spin term is
 the commutator, and the commutator is the field strength. There is no other source for it.
 
-**The half.** The $\tfrac12$ in front of $S_{\mu\nu}F_{\mu\nu}$ is not put in by hand. It comes from the
-antisymmetrisation of $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}$, which is the only Lorentz-invariant way to pair the indices. The
+**The half.** The $\tfrac12$ in front of $S_{\imath\jmath}F_{\imath\jmath}$ is not put in by hand. It comes from the
+antisymmetrisation of $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}$, which is the only Lorentz-invariant way to pair the indices. The
 coefficient of the spin coupling is therefore fixed once the Dirac equation is fixed.
 
 **Why the square is not the same equation twice.** The product
 $(\mathbf{D}+m)(\mathbf{D}-m)$ vanishes if either factor does, and the two factors are the particle and antiparticle
 branches. In a free theory the two branches have the same dispersion relation, $p^{2}=m^{2}$, and the square is
-degenerate. The field strength lifts the degeneracy: the commutator term adds $+eS_{\mu\nu}F_{\mu\nu}/2$ to one
+degenerate. The field strength lifts the degeneracy: the commutator term adds $+eS_{\imath\jmath}F_{\imath\jmath}/2$ to one
 branch and the same term with the opposite sign to the other, because the charge enters the covariant derivative with
 opposite sign. The two forms in the next section are that statement written in two-component language.
 
@@ -108,8 +108,8 @@ The half has three equivalent readings, and they agree.
 The spin–orbit coupling is proportional to $(g-1)/2$, because the Thomas precession removes the $g=1$ part. At $g=2$
 this is $\tfrac12$.
 
-**Reading two: the commutator.** The spin term is the commutator $[D_\mu,D_\nu]$, and the orbital term is $D^{2}$.
-The ratio of their coefficients is $\tfrac12$ because the antisymmetrised product $\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr]$ carries
+**Reading two: the commutator.** The spin term is the commutator $[D_\imath,D_\jmath]$, and the orbital term is $D^{2}$.
+The ratio of their coefficients is $\tfrac12$ because the antisymmetrised product $\bigl[iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\bigr]$ carries
 a factor $\tfrac12$ relative to the symmetric product.
 
 **Reading three: the Thomas precession.** The comoving frame rotates as the velocity turns, and the rotation rate is
@@ -176,7 +176,7 @@ fine structure matches hydrogen's. The symmetry is a symmetry of the pair of for
 
 The half is a consequence of non-commutation, and the non-commutation is worth stating as the article's mechanism.
 
-**The commutator.** $[D_\mu,D_\nu]=-ieF_{\mu\nu}$ is nonzero whenever the field is nonzero. The spin term exists
+**The commutator.** $[D_\imath,D_\jmath]=-ieF_{\imath\jmath}$ is nonzero whenever the field is nonzero. The spin term exists
 because the two derivatives do not commute; in a pure gauge with $F=0$ the spin term vanishes.
 
 **The lost independence.** The two components of the spinor are not independent: the squared equation couples them
@@ -187,7 +187,7 @@ and the eliminated component's equation is the other form.
 commute with the spin term, and that non-commutation is the half. If the cuts commuted, the two forms would be
 identical and the half would be absent.
 
-**What the density supplies.** The density supplies $F_{\mu\nu}$ and the Dirac structure. It does not supply the
+**What the density supplies.** The density supplies $F_{\imath\jmath}$ and the Dirac structure. It does not supply the
 half as a parameter; the half is computed from them. The measurement confirms the computation.
 
 **What a deviation from the half would look like.** Three numbers are worth comparing. With the coefficient
@@ -225,9 +225,9 @@ thing this article adds is that ratio and that exclusion.
 
 | symbol | meaning |
 |---|---|
-| $D_\mu$ | the covariant derivative, $\partial_\mu+ieA_\mu$ |
-| $F_{\mu\nu}$ | the field strength |
-| $S_{\mu\nu}$ | the spin basis operator, $\tfrac{i}{2}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr]$ |
+| $D_\imath$ | the covariant derivative, $\partial_\imath+ieA_\imath$ |
+| $F_{\imath\jmath}$ | the field strength |
+| $S_{\imath\jmath}$ | the spin basis operator, $\tfrac{i}{2}\bigl[iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\bigr]$ |
 | $g$ | the gyromagnetic ratio, $2$ at the tree level |
 | $1.473\times10^{-33}$ | the hydrogen $2P$ fine-structure splitting |
 

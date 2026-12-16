@@ -21,10 +21,10 @@ $$
 
 ## The Parent's Two Terms
 
-**The force.** For a trajectory with velocity $v_{\mu}$ and pair charge $q_{a}$,
+**The force.** For a trajectory with velocity $v_{\imath}$ and pair charge $q_{a}$,
 
 $$
-m\frac{dv_{\mu}}{d\tau}=g\sum_{a}\sum_{\nu}\varepsilon_{\nu}F_{a,\mu\nu}q_{a}v_{\nu},
+m\frac{dv_{\imath}}{d\tau}=g\sum_{a}\sum_\jmath\varepsilon_{\jmath}F_{a,\imath\jmath}q_{a}v_{\jmath},
 $$
 
 the Lorentz force with the pair label as the charge.
@@ -32,7 +32,7 @@ the Lorentz force with the pair label as the charge.
 **The precession.**
 
 $$
-\frac{dq_{a}}{d\tau}=-g\sum_{b,c}f_{abc}\sum_{\mu}\varepsilon_{\mu}v_{\mu}A_{b,\mu}q_{c},
+\frac{dq_{a}}{d\tau}=-g\sum_{b,c}f_{abc}\sum_{\imath}\varepsilon_{\imath}v_{\imath}A_{b,\imath}q_{c},
 $$
 
 the transport of the charge in the adjoint, with the eighty structure constants.
@@ -69,9 +69,9 @@ $$
 
 **The guidance equation is a decomposition, and differentiating it along the flow produces the pair.** The chart writes $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$, and the off-diagonal identity is $\Omega_{\imath,kl}=[U_{\mathrm{frm}}^{\dagger}D_{\imath}\Xi\,U_{\mathrm{frm}}]_{kl}/(\rho_{l}-\rho_{k})$. A trajectory is an integral curve of the eigenframe's velocity; differentiating the identity along it, and using the matrix identity's diagonal part, gives the two structures.
 
-**The first structure is the field strength.** The commutator $[D_{\mu},D_{\nu}]$ applied to the eigenframe produces $F_{a,\mu\nu}$ contracted with the pair label, and multiplied by the velocity. This is the Lorentz term, and its coefficient is $g_{4}$ because the commutator is.
+**The first structure is the field strength.** The commutator $[D_{\imath},D_{\jmath}]$ applied to the eigenframe produces $F_{a,\imath\jmath}$ contracted with the pair label, and multiplied by the velocity. This is the Lorentz term, and its coefficient is $g_{4}$ because the commutator is.
 
-**The second structure is the transport of the label.** The eigenframe's parallel transport produces the term with $\partial_{\mu}A_{b,\mu}$ and $f_{abc}$, and it is the statement that the pair's label is carried along the trajectory rather than held fixed. This is the Wong term.
+**The second structure is the transport of the label.** The eigenframe's parallel transport produces the term with $\partial_{\imath}A_{b,\imath}$ and $f_{abc}$, and it is the statement that the pair's label is carried along the trajectory rather than held fixed. This is the Wong term.
 
 **What the derivation does not use.** Neither step uses a Yukawa coefficient. The first uses the curvature, the second the connection, and both are gauge-sector objects. That is why the deletion cannot move either: it removes a row from the matter sector and the force law's two structures are not in the matter sector.
 
@@ -80,7 +80,7 @@ $$
 **The Casimir is conserved; the label is not.** Contracting the precession equation with $q_{a}$,
 
 $$
-\frac{d}{d\tau}\bigl(q_{a}q_{a}\bigr)=2q_{a}\dot q_{a}=-2g\,f_{abc}\,v_{\mu}A_{b,\mu}\,q_{c}q_{a}=0,
+\frac{d}{d\tau}\bigl(q_{a}q_{a}\bigr)=2q_{a}\dot q_{a}=-2g\,f_{abc}\,v_{\imath}A_{b,\imath}\,q_{c}q_{a}=0,
 $$
 
 because $f_{abc}$ is antisymmetric in $a\leftrightarrow c$ while $q_{a}q_{c}$ is symmetric. So the pair's quadratic Casimir is a constant of the motion, and the label rotates on the sphere it defines.
@@ -95,7 +95,7 @@ because $f_{abc}$ is antisymmetric in $a\leftrightarrow c$ while $q_{a}q_{c}$ is
 
 **The trajectory carries a matrix, not a number.** Its on-shell condition is $k^{2}+\mathbb M^{2}=0$ in the matrix sense, so it is four conditions, one per eigenvalue: $k^{2}+9y^{2}v^{2}=0$ for the heavy line and $k^{2}+y^{2}v^{2}=0$ for the light three on $D$.
 
-**The velocity is flavour-blind.** The normalization $v_{\mu}v_{\mu}=-1$ is a statement about the trajectory's parameter and not about its flavour, because $\mathbb M$ acts on the quartet index and $v_{\mu}$ on spacetime. So the four lines share a velocity and differ in their dispersion — which is why one trajectory can be said to carry four masses.
+**The velocity is flavour-blind.** The normalization $v_{\imath}v_{\imath}=-1$ is a statement about the trajectory's parameter and not about its flavour, because $\mathbb M$ acts on the quartet index and $v_{\imath}$ on spacetime. So the four lines share a velocity and differ in their dispersion — which is why one trajectory can be said to carry four masses.
 
 **What the tracelessness does *not* do to the shell.** It does not make a flavour-identity state massless. The vanishing of $\operatorname{tr}\mathbb M$ is a statement about the four *masses*; the sum of their *squares* is $\operatorname{tr}\mathbb M^{2}=12y^{2}v^{2}$ on $D$ and is not zero. A state prepared in the identity flavour direction is a superposition of four mass eigenstates, not an eigenstate of the shell, and it disperses at a rate set by $\operatorname{tr}\mathbb M^{2}$. The temptation to read $\operatorname{tr}\mathbb M=0$ as lightlike propagation is the same temptation the solutions article warns against, one derivative further on.
 
@@ -111,7 +111,7 @@ because $f_{abc}$ is antisymmetric in $a\leftrightarrow c$ while $q_{a}q_{c}$ is
 
 ## The Spin, If It Is Carried
 
-**The spin's transport is the curvature's.** A trajectory that carries spin obeys a BMT-type equation whose rotation is generated by $F_{a,\mu\nu}$ contracted with the spin and the velocity, plus a term proportional to the mass matrix that multiplies the anomalous-moment combination. Neither term contains $y'$.
+**The spin's transport is the curvature's.** A trajectory that carries spin obeys a BMT-type equation whose rotation is generated by $F_{a,\imath\jmath}$ contracted with the spin and the velocity, plus a term proportional to the mass matrix that multiplies the anomalous-moment combination. Neither term contains $y'$.
 
 **What the case changes.** The mass-dependent term carries $\mathbb M=y\Xi_{0}$ instead of the parent's insertion, so the spin's mass-weighted precession loses its trace part. On the trace line the mass term vanishes entirely and the spin transports as a massless particle's.
 
@@ -127,8 +127,8 @@ because $f_{abc}$ is antisymmetric in $a\leftrightarrow c$ while $q_{a}q_{c}$ is
 
 ## Checks
 
-1. The force term is built from $F_{a,\mu\nu}$ and $v_{\nu}$, and neither depends on a Yukawa coefficient, so it is unchanged.
-2. The precession term is built from $f_{abc}$, $A_{b,\mu}$ and $q_{c}$, and none of them depends on a Yukawa coefficient.
+1. The force term is built from $F_{a,\imath\jmath}$ and $v_{\jmath}$, and neither depends on a Yukawa coefficient, so it is unchanged.
+2. The precession term is built from $f_{abc}$, $A_{b,\imath}$ and $q_{c}$, and none of them depends on a Yukawa coefficient.
 3. The inertia is $\mathbb M=y\Xi_{0}$, which differs from the parent's by the trace part alone.
 4. $\operatorname{tr}\mathbb M=0$, so the four lines' inertias sum to zero at every trace.
 5. $\mathbb M$ is invariant under $\Xi\to\Xi+c\mathbb 1$, so the trace coordinate exerts no Yukawa force.
@@ -144,7 +144,7 @@ The case's force law is the parent's two Wong-type equations, unchanged, with th
 
 | symbol | meaning |
 | --- | --- |
-| $F_{a,\mu\nu}$ | the field strength of the fifteen connections |
+| $F_{a,\imath\jmath}$ | the field strength of the fifteen connections |
 | $q_{a}$ | the pair charge in the adjoint |
 | $f_{abc}$ | the eighty nonzero structure constants |
 | $\mathbb M$ | $y\Xi_{0}$, the inertia the trajectory carries |

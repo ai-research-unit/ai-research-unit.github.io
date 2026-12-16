@@ -14,9 +14,9 @@ is the reading of their solutions.
 
 $$
 \boxed{\;
-u_\mu=\frac{j_\mu}{\rho},\qquad
-\partial_\mu(\rho u_\mu)=0,\qquad
-u_\mu\nabla_\mu u_\nu=0,\qquad
+u_\imath=\frac{j_\imath}{\rho},\qquad
+\partial_\imath(\rho u_\imath)=0,\qquad
+u_\imath\nabla_\imath u_\jmath=0,\qquad
 \text{no connection.}\;}
 $$
 
@@ -49,9 +49,9 @@ $$
 The Klein–Gordon equation becomes
 
 $$
-\partial_\mu(\rho u_\mu)=0,
+\partial_\imath(\rho u_\imath)=0,
 \qquad
-u_\mu=\frac{\partial_\mu S}{m},
+u_\imath=\frac{\partial_\imath S}{m},
 $$
 
 with a quantum potential
@@ -73,7 +73,7 @@ where $U$ is a Lorentz transformation and $\chi$ is a fixed spinor. The free Dir
 equation for the frame, and the velocity is the frame's time direction:
 
 $$
-u_\mu=ic\,U^{-2}.
+u_\imath=ic\,U^{-2}.
 $$
 
 The spin is the frame's third direction, and the transport is the free one.
@@ -81,17 +81,17 @@ The spin is the frame's third direction, and the transport is the free one.
 **The vector.** Write
 
 $$
-A_\mu=\varrho\,u_\mu,
+A_\imath=\varrho\,u_\imath,
 \qquad
-u_\mu u_\mu=-1 .
+u_\imath u_\imath=-1 .
 $$
 
-The Proca equation becomes a continuity equation for $\varrho$ and a transport equation for $u_\mu$:
+The Proca equation becomes a continuity equation for $\varrho$ and a transport equation for $u_\imath$:
 
 $$
-\partial_\mu(\varrho u_\mu)=0,
+\partial_\imath(\varrho u_\imath)=0,
 \qquad
-u_\mu\nabla_\mu u_\nu=0 .
+u_\imath\nabla_\imath u_\jmath=0 .
 $$
 
 The vorticity is the field strength, and the free flow is irrotational where the field strength vanishes.
@@ -100,9 +100,9 @@ The vorticity is the field strength, and the free flow is irrotational where the
 
 | carrier | the velocity |
 |---|---|
-| spin-1 | $A_\mu/\varrho$ |
+| spin-1 | $A_\imath/\varrho$ |
 | spin-1/2 | $ic\,U^{-2}$ |
-| spin-0 | $\partial_\mu S/m$ |
+| spin-0 | $\partial_\imath S/m$ |
 
 The three velocities are the free equations' characteristics. In each case the velocity is built from the field and
 its gradient, and the trajectory is its integral curve. The three are not the same vector; they are the same
@@ -118,7 +118,7 @@ The charge of the free layer is zero. The covariant derivative has become the or
 connection has become zero. The trajectory is therefore the free one:
 
 $$
-u_\mu\partial_\mu u_\nu=0,
+u_\imath\partial_\imath u_\jmath=0,
 $$
 
 with no Lorentz force and no potential. The acceleration is zero, and the integral curve is a straight line.
@@ -140,7 +140,7 @@ trajectory.
 The equation is
 
 $$
-u_\mu\partial_\mu s=0,
+u_\imath\partial_\imath s=0,
 $$
 
 where $s$ is the spin vector. The equation is the free one; the interacting equation has a term proportional to the
@@ -183,8 +183,8 @@ deletes the motion.
 
 ## Five Checks
 
-**The velocity check.** Each carrier has the velocity its polar form gives: \(A_\mu/\varrho\), \(ic\,U^{-2}\) and
-\(\partial_\mu S/m\). The check is the integral curve.
+**The velocity check.** Each carrier has the velocity its polar form gives: \(A_\imath/\varrho\), \(ic\,U^{-2}\) and
+\(\partial_\imath S/m\). The check is the integral curve.
 
 **The continuity check.** Each carrier has a conserved current, and the continuity equation is the imaginary part of
 the free equation. The check is the divergence.
@@ -201,7 +201,7 @@ the point at rest. The check is the trajectory.
 The free trajectory is the zero-charge trajectory, and the contrast with the interacting one is the content of the
 case.
 
-**The Lorentz force.** In the display the trajectory obeys $m\,\mathrm du_\mu/\mathrm d\tau=eF_{\mu\nu}u_{\nu}$. In
+**The Lorentz force.** In the display the trajectory obeys $m\,\mathrm du_\imath/\mathrm d\tau=eF_{\imath\jmath}u_{\jmath}$. In
 the free layer the right-hand side is zero, because the charge is zero. The statement is not that the force is small;
 it is that the charge that would produce it is not there.
 
@@ -226,7 +226,7 @@ limits are the straight line, the null geodesic and the point at rest.
 |---|---|
 | $\rho,\varrho$ | the scalar and vector densities |
 | $S$ | the phase |
-| $u_\mu$ | the velocity |
+| $u_\imath$ | the velocity |
 | $U$ | the spinor frame |
 | $Q$ | the quantum potential |
 

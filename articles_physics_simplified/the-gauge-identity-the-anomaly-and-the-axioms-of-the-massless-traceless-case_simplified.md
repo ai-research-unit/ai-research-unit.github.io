@@ -13,7 +13,7 @@ is anomalous.
 ### 1. The complex is untouched
 
 $$
-sA_{\mu}=D_{\mu}c,\quad sc=\tfrac{i}{2}g_{4}\{c,c\},\quad s\bar c=\frac1\zeta\partial_{\mu}A_{\mu},\quad s\Xi=i[c,\Xi],
+sA_{\imath}=D_{\imath}c,\quad sc=\tfrac{i}{2}g_{4}\{c,c\},\quad s\bar c=\frac1\zeta\partial_{\imath}A_{\imath},\quad s\Xi=i[c,\Xi],
 $$
 
 and none of the four contains $\mu_{\Xi}$. A deletion of an $\mathrm{SU}(4)$-invariant monomial cannot break a
@@ -31,7 +31,7 @@ and the angle $\theta_{4}$ keeps the parent's status.
 ### 3. The classical trace vanishes
 
 $$
-T_{\mu,\mu}=4V-\sum_{i}\varphi_{i}\frac{\partial V}{\partial\varphi_{i}}
+T_{\imath,\imath}=4V-\sum_{i}\varphi_{i}\frac{\partial V}{\partial\varphi_{i}}
 =0\quad\text{on }s=0,
 $$
 
@@ -41,7 +41,7 @@ sector. Off the hyperplane the trace is $2\mu_{s}s^{2}$.
 ### 4. The anomaly is the whole trace
 
 $$
-T_{\mu,\mu}=\frac{\beta_{g}}{2g_{4}}\operatorname{tr}F^{2}
+T_{\imath,\imath}=\frac{\beta_{g}}{2g_{4}}\operatorname{tr}F^{2}
 +\sum_{i}\beta_{\lambda_{i}}\mathcal O_{\lambda_{i}}
 +\gamma_{\Xi}\operatorname{tr}(\Xi D^{2}\Xi)+\dots
 $$
@@ -62,13 +62,13 @@ same four that gives the trace its mass.
 
 ### 5. The Ward identity, and what a background does
 
-$k_{\mu}\Pi_{\mu\nu,ab}=0$ holds because the group is unbroken at $\Xi=0$, and no coefficient in it carries
+$k_{\imath}\Pi_{\imath\jmath,ab}=0$ holds because the group is unbroken at $\Xi=0$, and no coefficient in it carries
 $\mu_{\Xi}$. At $\Xi\neq0$ the broken connections get a longitudinal piece and the Higgs mechanism is the
 parent's — the case's contribution is that at $\Xi=0$ there is no background to split anything.
 
 ### 6. The classical trace needs its qualifier
 
-$T_{\mu,\mu}$ vanishes on the *hyperplane* ($s=0$), where the $\mu_{s}$ term is zero. Off it the classical
+$T_{\imath,\imath}$ vanishes on the *hyperplane* ($s=0$), where the $\mu_{s}$ term is zero. Off it the classical
 trace is nonzero and the anomaly is a correction. The boxed claim without the qualifier would say the case is
 classically conformal, which it is only on a submanifold.
 
@@ -76,7 +76,7 @@ classically conformal, which it is only on a submanifold.
 
 1. No $\mu_{\Xi}$ in the BRST transformations or the identities.
 2. The anomaly cancels by the quartet–conjugate pair.
-3. $T_{\mu,\mu}=0$ on $s=0$; $2\mu_{s}s^{2}$ off it.
+3. $T_{\imath,\imath}=0$ on $s=0$; $2\mu_{s}s^{2}$ off it.
 4. The one-loop trace is beta functions plus anomalous dimension.
 5. The axioms are unchanged.
 

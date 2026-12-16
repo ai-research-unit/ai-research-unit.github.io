@@ -63,7 +63,7 @@ with
 $\operatorname{STr}M^{2}=\sum_{\imath}n_{i}m_{i}^{2}=\operatorname{tr}H+3g_{4}^{2}\sum_{a}w_{a}-4\operatorname{tr}M_{F}^{2}$. In a gauge-invariant scheme this supertrace vanishes at a constant background —
 the scalar trace against the gauge and fermion traces — so **no mass counterterm is generated**. In the case
 there is nothing for one to renormalise in any event: $\mu_{\Xi}=\mu_{s}=0$ is exact, and the mass beta functions
-$\beta_{\mu_{\Xi}}\propto\mu_{\Xi}$, $\beta_{\mu_{s}}\propto\mu_{s}$ vanish at the origin.
+$\beta_{\imath_{\Xi}}\propto\mu_{\Xi}$, $\beta_{\imath_{s}}\propto\mu_{s}$ vanish at the origin.
 
 **The quartic counterterms.** They are the parent's, $\delta\lambda_{1},\dots,\delta\lambda_{4}$, and the case
 does not change them: the quartic rows are the same monomials with the same contractions, so their
@@ -171,7 +171,7 @@ point.
 1. Four determinants are regulated and none is dropped.
 2. $\operatorname{STr}M^{2}=0$ at a constant background in a gauge-invariant scheme, so no mass counterterm is
    generated.
-3. $\beta_{\mu_{\Xi}}\propto\mu_{\Xi}$ and $\beta_{\mu_{s}}\propto\mu_{s}$, so $\mu_{\Xi}=\mu_{s}=0$ is a fixed
+3. $\beta_{\imath_{\Xi}}\propto\mu_{\Xi}$ and $\beta_{\imath_{s}}\propto\mu_{s}$, so $\mu_{\Xi}=\mu_{s}=0$ is a fixed
    point.
 4. The infrared shift is applied inside the sum with one $\epsilon$ and the same $n_{i}$ for every term.
 5. The $\zeta$ dependence cancels among the connection, ghost and longitudinal pieces in the regulated sum.

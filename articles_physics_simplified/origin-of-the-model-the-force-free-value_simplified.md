@@ -12,7 +12,7 @@
 The eleven written rows each carry a coefficient. Rows $1$, $2$ and $3$ carry $1$, and the coupling sits *inside* them: in the curvature's commutator, in the fermion's covariant derivative, in the scalar's. Rows $4$ and $5$ carry the two masses, rows $6$–$9$ the four quartics, rows $10$ and $11$ the three physical Yukawa numbers: two complex coefficients, one axial rotation removing one phase, so two moduli and their relative phase.
 
 $$
-10=\underbrace{1}_{g_{4}}+\underbrace{2}_{\mu_{\Xi},\,\mu_{s}}+\underbrace{4}_{\lambda_{1}\dots\lambda_{4}}+\underbrace{3}_{\text{two moduli, one relative phase}} .
+10=\underbrace{1}_{g_{4}}+\underbrace{2}_{\imath_{\Xi},\,\imath_{s}}+\underbrace{4}_{\lambda_{1}\dots\lambda_{4}}+\underbrace{3}_{\text{two moduli, one relative phase}} .
 $$
 
 So no row is $g_{4}$'s, and the row list is eleven before and after. What changes is what the rows are written as: three of them collapse into two multiplicities, $15\,\mathcal L_{\mathrm{conn}}$ and $16\,\mathcal L_{\mathrm{Weyl}}$, because with the commutator gone the fifteen connections are indistinguishable and with the connection gone from the derivative the eight Weyl fields are too. The $15$ counts adjoint labels and the $16$ counts states of $\mathbf4\oplus\bar{\mathbf4}$; they are different numbers of different things.

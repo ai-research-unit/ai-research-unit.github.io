@@ -10,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** At one loop the Electroweak Model has beta functions for the two gauge couplings $g,g_{\mathrm Y}$, the top Yukawa $y_t$ and the Higgs quartic $\lambda$. With three generations, one scalar doublet and colour multiplicity three on quarks, the gauge coefficients are $-(19/6)$ for $g$ and $+41/6$ for $g_{\mathrm Y}$ (in the normalization where $Y$ appears in $D_\mu$). The top-Yukawa beta has no $-8g_s^2$ term because there is no strong coupling; the Higgs-quartic beta has no QCD correction at one loop. No colour gauge coupling runs, and no strong angle is present.
+**The claim.** At one loop the Electroweak Model has beta functions for the two gauge couplings $g,g_{\mathrm Y}$, the top Yukawa $y_t$ and the Higgs quartic $\lambda$. With three generations, one scalar doublet and colour multiplicity three on quarks, the gauge coefficients are $-(19/6)$ for $g$ and $+41/6$ for $g_{\mathrm Y}$ (in the normalization where $Y$ appears in $D_\imath$). The top-Yukawa beta has no $-8g_s^2$ term because there is no strong coupling; the Higgs-quartic beta has no QCD correction at one loop. No colour gauge coupling runs, and no strong angle is present.
 
 **The answer.**
 
@@ -54,7 +54,7 @@ $$
 16\pi^2\beta_{y_t}=y_t\left(\frac{9}{2}y_t^2-\frac{17}{12}g_{\mathrm Y}^2-\frac{9}{4}g^2\right).
 $$
 
-In the parent Standard Model a $-8g_s^2y_t$ term is present and dominates the running at low scales; deleting it leaves the electroweak and top-self-coupling terms only. The hypercharge term uses the standard normalization with $Y$ in $D_\mu$; in GUT-normalized $g_1$ it is written $-\frac{17}{20}g_1^2$.
+In the parent Standard Model a $-8g_s^2y_t$ term is present and dominates the running at low scales; deleting it leaves the electroweak and top-self-coupling terms only. The hypercharge term uses the standard normalization with $Y$ in $D_\imath$; in GUT-normalized $g_1$ it is written $-\frac{17}{20}g_1^2$.
 
 For the Higgs quartic,
 
@@ -108,7 +108,7 @@ Applied to this article, the ledger gives: The Beta Functions of $g$ and $g_{\ma
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -141,8 +141,8 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
+| $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

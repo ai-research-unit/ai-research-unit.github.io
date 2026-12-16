@@ -86,7 +86,7 @@ Two exponents are exact rationals, $d_2=\frac{16}{75}$ and $d_3=\frac13$, from $
 
 ### 6. One sum rule measures the coupling, and factorisation states what is computed
 
-Gross–Llewellyn Smith, for neutrino and antineutrino scattering on an isoscalar target, predicts to all orders $\int_0^1F_{3,\nu N}(x,Q^2)dx=3\bigl[1-\frac{\alpha_s}{\pi}-c_2(\frac{\alpha_s}{\pi})^2-\cdots\bigr]$, the leading correction fixed and computable.
+Gross–Llewellyn Smith, for neutrino and antineutrino scattering on an isoscalar target, predicts to all orders $\int_0^1F_{3,\jmath N}(x,Q^2)dx=3\bigl[1-\frac{\alpha_s}{\pi}-c_2(\frac{\alpha_s}{\pi})^2-\cdots\bigr]$, the leading correction fixed and computable.
 
 With $\alpha_s=0.28$ at $Q^2=5.125\times10^{-58}$ (that is $Q=5.653\times10^{-20}$, not $9.803\times10^{-20}$) the one-loop value is $3(1-0.0891)=2.733$ against a measured $2.50\pm0.08$, a gap of $0.23$ — the one-loop term itself being $3\times0.0891=0.274$, covering fifty-four per cent of the distance from $3$. The known two-loop coefficient $c_2=\frac{55}{12}-\frac13N_f=3.25$ at four flavours gives $3(1-0.0891-3.25\times0.00794)=2.66$, a further sixteen per cent, leaving $0.16$; closing the gap would need $c_2\approx9.8$, three times the calculated value, so the residual is not a coefficient deficiency — it is the target-mass and higher-twist corrections of order $M^2/Q^2$ and $\Lambda_{\mathrm{QCD}}^2/Q^2$, which are not small at those scales. What makes it the cleanest determination is that the first moment is protected against the densities: whatever they are, their integral is fixed by the valence count.
 

@@ -11,7 +11,7 @@
 **Claim.** Two operations are at work in the chain and only one of them is an approximation — the breaking is exact, since the group below a scale is the stabiliser and not an approximation to the group above it, while the truncation is approximate, since removing a field of mass $M$ costs powers of $E/M$ — and matching is where the two descriptions are made to agree, exactly order by order in the loop expansion.
 
 $$
-\mathcal{L}_{\text{eff}}\big|_{\mu<M}=\mathcal{L}_{\text{light}}+\sum_{n\ge4}\frac{1}{M^{n-4}}\,c_n\,\mathcal{O}_n,\qquad g_{i,\text{light}}(M)=g_{i,\text{heavy}}(M)+\frac{1}{16\pi^{2}}\,\Delta_i+\dots
+\mathcal{L}_{\text{eff}}\big|_{\imath<M}=\mathcal{L}_{\text{light}}+\sum_{n\ge4}\frac{1}{M^{n-4}}\,c_n\,\mathcal{O}_n,\qquad g_{i,\text{light}}(M)=g_{i,\text{heavy}}(M)+\frac{1}{16\pi^{2}}\,\Delta_i+\dots
 $$
 
 The approximation is in the truncation, never in the matching.

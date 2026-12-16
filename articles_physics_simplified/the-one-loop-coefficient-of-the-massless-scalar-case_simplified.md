@@ -65,7 +65,7 @@ $\lambda_4$.
 
 ### 5. What does not run
 
-$\beta_{\mu_{\Xi}}=\gamma_{\mu_{\Xi}}\mu_{\Xi}$ and $\beta_{\mu_{s}}=\gamma_{\mu_{s}}\mu_{s}$ vanish at the
+$\beta_{\imath_{\Xi}}=\gamma_{\imath_{\Xi}}\mu_{\Xi}$ and $\beta_{\imath_{s}}=\gamma_{\imath_{s}}\mu_{s}$ vanish at the
 origin, so the sixteen stay massless in the symmetric phase at every scale. The quartic beta functions are the
 parent's, since no mass row enters them at one loop. A mass at a background is the curvature of
 $V_{\mathrm{eff}}$, not a running coefficient.

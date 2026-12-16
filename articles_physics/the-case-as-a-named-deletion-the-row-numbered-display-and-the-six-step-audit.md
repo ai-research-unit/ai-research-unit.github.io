@@ -22,11 +22,11 @@ $$
 A model's complete density is written once, as a sum of parts, with the count printed under each part:
 
 $$
-\mathcal{L}=\underbrace{\tfrac12\partial_\mu\xi\,\partial_\mu\xi}_{(1)}
+\mathcal{L}=\underbrace{\tfrac12\partial_\imath\xi\,\partial_\imath\xi}_{(1)}
 \underbrace{{}-\tfrac12 m^{2}\xi^{2}}_{(2)}
 \underbrace{{}-\frac{\lambda}{4!}\xi^{4}}_{(3)}
 \underbrace{{}+J\xi}_{(4)}
-\underbrace{{}+\partial_\mu K_\mu}_{(5)} .
+\underbrace{{}+\partial_\imath K_\imath}_{(5)} .
 $$
 
 Five rows, and the display is small deliberately: every structural fact below is visible in it and none of them is hidden by a flavour sum or a gauge index.

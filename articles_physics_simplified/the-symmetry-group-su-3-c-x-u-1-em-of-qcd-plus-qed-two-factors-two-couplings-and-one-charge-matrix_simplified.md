@@ -34,13 +34,13 @@ The antiquarks carry the opposite charges; the gluon and photon carry none.
 
 ### 3. Two couplings, one covariant derivative
 $$
-D_\mu=\partial_\mu-i g_s T_{a} G_{a,\mu}-i e Q A_\mu.
+D_\imath=\partial_\imath-i g_s T_{a} G_{a,\imath}-i e Q A_\imath.
 $$
 The two couplings are independent because the group is a direct product, not a simple group. The curvatures are
 $$
-G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s f_{abc}G_{b,\mu} G_{c,\nu},
+G_{a,\imath\jmath}=\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath}+g_s f_{abc}G_{b,\imath} G_{c,\jmath},
 \qquad
-F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu.
+F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath.
 $$
 Only the colour curvature has a commutator term; the photon is abelian.
 
@@ -52,7 +52,7 @@ $$
 $$
 The axial anomaly remains: the singlet axial current has
 $$
-\partial_\mu j_{5,\mu}=\frac{g_s^2N_f}{16\pi^2}G_{a}\tilde G_{a}+\alpha_u/2\sum_\psi N_cQ_\psi^2 F\tilde F,
+\partial_\imath j_{5,\imath}=\frac{g_s^2N_f}{16\pi^2}G_{a}\tilde G_{a}+\alpha_u/2\sum_\psi N_cQ_\psi^2 F\tilde F,
 $$
 with $N_f=6$ coloured quark flavours and the same trace normalisation as the theta term. This is why $\theta_{\mathrm{QCD}}$ is physical.
 

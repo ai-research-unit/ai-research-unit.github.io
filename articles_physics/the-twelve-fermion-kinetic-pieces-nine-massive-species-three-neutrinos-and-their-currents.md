@@ -8,7 +8,7 @@
 **The claim.** The list has twelve fermion kinetic pieces, one per species: six quarks summed over colour, three charged leptons, three neutrinos.
 
 $$
-\mathcal{L}_{\mathrm{ferm}}=-\sum_{f=1}^{12}\sum_{\mu}\bar{\tilde\Xi}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde\Xi_f)\,\vec e_{\mathrm{spt}(\mu)} ,
+\mathcal{L}_{\mathrm{ferm}}=-\sum_{f=1}^{12}\sum_\imath\bar{\tilde\Xi}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde\Xi_f)\,\vec e_{\mathrm{spt}(\imath)} ,
 \qquad
 \tilde\Xi_f\in\{u,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\} .
 $$
@@ -31,10 +31,10 @@ $$
 
 | Species | Colour | Value | Piece |
 |---|---|---|---|
-| $u,t$ | $\mathbf3$ | $L$, $R$ | $-\sum_{\mu}\bar q\,\vec e_{\mu}\,(\partial_{\mu}q)\,\vec e_{\mathrm{spt}(\mu)}$, summed over colour and flavour |
+| $u,t$ | $\mathbf3$ | $L$, $R$ | $-\sum_\imath\bar q\,\vec e_{\imath}\,(\partial_{\imath}q)\,\vec e_{\mathrm{spt}(\imath)}$, summed over colour and flavour |
 | $d,s,b$ | $\mathbf3$ | $L$, $R$ | the same, with the down-type flavour sum |
-| $e,\mu,\tau$ | $\mathbf1$ | $L$, $R$ | $-\sum_{\mu}\bar\ell\,\vec e_{\mu}\,(\partial_{\mu}\ell)\,\vec e_{\mathrm{spt}(\mu)}$ |
-| $\nu_e,\nu_\mu,\nu_\tau$ | $\mathbf1$ | $L$ only | $-\sum_{\mu}\bar\nu_L\,\vec e_{\mu}\,(\partial_{\mu}\nu_L)\,\vec e_{\mathrm{spt}(\mu)}$ |
+| $e,\mu,\tau$ | $\mathbf1$ | $L$, $R$ | $-\sum_\imath\bar\ell\,\vec e_{\imath}\,(\partial_{\imath}\ell)\,\vec e_{\mathrm{spt}(\imath)}$ |
+| $\nu_e,\nu_\mu,\nu_\tau$ | $\mathbf1$ | $L$ only | $-\sum_\imath\bar\nu_L\,\vec e_{\imath}\,(\partial_{\imath}\nu_L)\,\vec e_{\mathrm{spt}(\imath)}$ |
 
 The coefficient is one for all twelve. This is the one place in the list where twelve rows share a coefficient, and the coefficient is fixed by the canonical anticommutator rather than measured. It is why the twelve can be written as one sum and still counted as twelve rows: [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) counts canonical terms, and a canonical term with unit coefficient is still a term.
 
@@ -45,14 +45,14 @@ The colour sum is inside one piece. A quark kinetic term summed over three colou
 The nine are Dirac, the three are Weyl.
 
 $$
--\sum_{\mu}\bar{\tilde\Xi}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde\Xi_f)\,\vec e_{\mathrm{spt}(\mu)}
+-\sum_\imath\bar{\tilde\Xi}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde\Xi_f)\,\vec e_{\mathrm{spt}(\imath)}
 \qquad\text{and}\qquad
--\sum_{\mu}\varepsilon_{\mu}\bar\nu_{L}\,\vec e_{\mu}\,(\partial_{\mu}\nu_{L})\,\vec e_{\mathrm{spt}(\mu)}=\tfrac12\Bigl(-\sum_{\mu}\varepsilon_{\mu}\bar\nu\,\vec e_{\mu}(\partial_{\mu}\nu)\vec e_{\mathrm{spt}(\mu)}-i\sum_{\mu}\varepsilon_{\mu}\bar\nu\,\vec e_{\mu}(\partial_{\mu}\nu)\vec e_z\vec e_{\mathrm{spt}(\mu)}\Bigr) .
+-\sum_\imath\varepsilon_{\imath}\bar\nu_{L}\,\vec e_{\imath}\,(\partial_{\imath}\nu_{L})\,\vec e_{\mathrm{spt}(\imath)}=\tfrac12\Bigl(-\sum_\imath\varepsilon_{\imath}\bar\nu\,\vec e_{\imath}(\partial_{\imath}\nu)\vec e_{\mathrm{spt}(\imath)}-i\sum_\imath\varepsilon_{\imath}\bar\nu\,\vec e_{\imath}(\partial_{\imath}\nu)\vec e_z\vec e_{\mathrm{spt}(\imath)}\Bigr) .
 $$
 
 **Why the difference.** A Dirac field has two chiral components and a mass term couples them. A neutrino in this content has one, because there is no right-handed neutrino to couple to. The kinetic term survives the loss of the second component; the mass term does not.
 
-Why the difference is not a defect. The kinetic term of a Weyl field is a perfectly good dimension-four invariant of the residual group: $\nu_L$ has $Q=0$ and no colour, so $-\sum_{\mu}\varepsilon_{\mu}\bar\nu_L\,\vec e_{\mu}(\partial_{\mu}\nu_L)\,\vec e_{\mathrm{spt}(\mu)}$ is invariant. It is the *mass* term that the content forbids, and [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html) shows that the exclusion is a statement about the unbroken theory and not about this piece.
+Why the difference is not a defect. The kinetic term of a Weyl field is a perfectly good dimension-four invariant of the residual group: $\nu_L$ has $Q=0$ and no colour, so $-\sum_\imath\varepsilon_{\imath}\bar\nu_L\,\vec e_{\imath}(\partial_{\imath}\nu_L)\,\vec e_{\mathrm{spt}(\imath)}$ is invariant. It is the *mass* term that the content forbids, and [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html) shows that the exclusion is a statement about the unbroken theory and not about this piece.
 
 **The projector is idempotent.** $\tfrac12(1+iR_{\vec e_z})$ squares to itself, so writing the Weyl piece with the projector twice would give the same term; the display uses it once, which is why the factor is $\tfrac12$ and not $\tfrac14$.
 
@@ -61,9 +61,9 @@ Why the difference is not a defect. The kinetic term of a Weyl field is a perfec
 **Vector and axial.**
 
 $$
-j_{V,f,\mu}=i\bar{\tilde\Xi}_f\,\vec e_{\mu}\,\tilde\Xi_f\,\vec e_{\mathrm{spt}(\mu)} ,
+j_{V,f,\imath}=i\bar{\tilde\Xi}_f\,\vec e_{\imath}\,\tilde\Xi_f\,\vec e_{\mathrm{spt}(\imath)} ,
 \qquad
-j_{A,f,\mu}=\bar{\tilde\Xi}_f\,e_{\mu}\tilde\Xi_f\,\vec e_z\vec e_{\mathrm{spt}(\mu)} .
+j_{A,f,\imath}=\bar{\tilde\Xi}_f\,e_{\imath}\tilde\Xi_f\,\vec e_z\vec e_{\mathrm{spt}(\imath)} .
 $$
 
 **Eleven and one.** A Dirac species defines both. A left-handed neutrino defines one combination only, $j_V-j_A$, because $(1+iR_{\vec e_z})$ acting on a left-handed field returns twice the field. The count of independent currents is therefore
@@ -74,7 +74,7 @@ $$
 
 Why the currents matter here rather than in the interaction articles. Each interaction piece of the list couples one of these currents to one connection: the photon to $j_V$ with the charge as coefficient, the gluon to the colour current, the $Z$ to a fixed combination of $j_V$ and $j_A$, and the $W$ to the left-handed charged current. The kinetic pieces are what make the currents conserved, and current conservation is what the Ward identities of the gauge sector need.
 
-The axial current is not conserved by the mass. $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}j_{A,f,\mu}=2im_f\left(-i\bar{\tilde\Xi}_f\,\tilde\Xi_f\,\vec e_z\right)$, so the mass pieces break the axial symmetry explicitly. The divergence is the axial anomaly's classical partner, and the interplay of the two is the subject of [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html).
+The axial current is not conserved by the mass. $\sum_\imath\varepsilon_{\imath}\partial_{\imath}j_{A,f,\imath}=2im_f\left(-i\bar{\tilde\Xi}_f\,\tilde\Xi_f\,\vec e_z\right)$, so the mass pieces break the axial symmetry explicitly. The divergence is the axial anomaly's classical partner, and the interplay of the two is the subject of [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html).
 
 ## Why the Pieces Are Not Nine
 
@@ -88,12 +88,12 @@ The one reading under which nine is correct. If the census counted only pieces w
 
 1. The count. $6+3+3=12$.
 2. The colour sum. Three colours inside one quark piece, and one coefficient for all three.
-3. The dimension. $i\sum_{\mu}\varepsilon_{\mu}\bar{\tilde\Xi}\,\vec e_{\mu}(\partial_{\mu}\tilde\Xi)\,\vec e_{\mathrm{spt}(\mu)}$ has dimension $3+1=4$.
-4. The Hermiticity. $-\sum_{\mu}\bar{\tilde\Xi}\,\vec e_{\mu}\,(\partial_{\mu}\tilde\Xi)\,\vec e_{\mathrm{spt}(\mu)}$ is Hermitian up to a total derivative, which is why the $i$ is there and why the coefficient is real.
+3. The dimension. $i\sum_\imath\varepsilon_{\imath}\bar{\tilde\Xi}\,\vec e_{\imath}(\partial_{\imath}\tilde\Xi)\,\vec e_{\mathrm{spt}(\imath)}$ has dimension $3+1=4$.
+4. The Hermiticity. $-\sum_\imath\bar{\tilde\Xi}\,\vec e_{\imath}\,(\partial_{\imath}\tilde\Xi)\,\vec e_{\mathrm{spt}(\imath)}$ is Hermitian up to a total derivative, which is why the $i$ is there and why the coefficient is real.
 5. The projector. $\bigl[\tfrac12(1+iR_{\vec e_z})\bigr]^2=\tfrac12(1+iR_{\vec e_z})$, so the Weyl piece is written once with a factor $\tfrac12$.
 6. The current count. $9\times2+3\times1=21$.
-7. The axial divergence. $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}j_{A,f,\mu}=2im_f\left(-i\bar{\tilde\Xi}_f\,\tilde\Xi_f\,\vec e_z\right)$, nonzero exactly for the nine massive species.
-8. The equation of motion. $-\sum_{\mu}\varepsilon_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}\tilde\Xi_f=0$ for the three neutrinos and $-\sum_{\mu}\varepsilon_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}\tilde\Xi_f=m_f\tilde\Xi_f$ for the nine, which is the content of the twelve pieces alone.
+7. The axial divergence. $\sum_\imath\varepsilon_{\imath}\partial_{\imath}j_{A,f,\imath}=2im_f\left(-i\bar{\tilde\Xi}_f\,\tilde\Xi_f\,\vec e_z\right)$, nonzero exactly for the nine massive species.
+8. The equation of motion. $-\sum_\imath\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}\tilde\Xi_f=0$ for the three neutrinos and $-\sum_\imath\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}\tilde\Xi_f=m_f\tilde\Xi_f$ for the nine, which is the content of the twelve pieces alone.
 9. The parameter independence. The twelve pieces carry one coefficient between them, and it is not one of the eighteen.
 10. The corpus's writing. $\bar{\tilde\Xi}i\tilde\nabla_\Phi\tilde\Xi$ per Weyl field, forty-five of them, which is the same count as twenty-one Dirac species — six quark flavours in three colours and three charged leptons — plus three left-handed neutrinos.
 
@@ -113,8 +113,8 @@ The three neutrino kinetic pieces are in the list because a field that is couple
 |---|---|
 | $\tilde\Xi_f$ | A Dirac species, summed over colour where it has colour |
 | $\nu_{L}$ | A left-handed neutrino, one Weyl field |
-| $\sum_{\mu}\varepsilon_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}$, $-iR_{\vec e_z}$ | the frame basis operator and the chirality operator of the frame |
-| $j_{V,f,\mu}$, $j_{A,f,\mu}$ | Vector and axial currents |
+| $\sum_\imath\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}$, $-iR_{\vec e_z}$ | the frame basis operator and the chirality operator of the frame |
+| $j_{V,f,\imath}$, $j_{A,f,\imath}$ | Vector and axial currents |
 | $21$ | The count of independent currents, $9\times2+3$ |
 
 ## Further Reading

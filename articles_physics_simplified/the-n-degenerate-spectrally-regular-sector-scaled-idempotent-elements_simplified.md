@@ -1,4 +1,4 @@
-# __The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime) (simplified)__
+# __The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (simplified)__
 
 ----> <a href="../articles_physics/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
@@ -90,6 +90,8 @@ $$
 in the idempotent basis $L_{\tilde Q}/\digamma_{\mathrm{scl}}=\operatorname{diag}(1,1,0,0)$ and $R_{\tilde Q}/\digamma_{\mathrm{scl}}=\operatorname{diag}(1,0,1,0)$. Computed, both ranks are two, the two kernels sum to a three-dimensional space and meet in a line. The element annihilates information, and the two one-sided readings annihilate *different* information; the shared line is the frozen mode.
 
 ### 7. The material part: the light cone minus its apex
+
+The material case is *the massless regime*.
 
 On the material slice the norm is the interval and the vector square the momentum squared, so the stratum is one real equation and one inequality,
 

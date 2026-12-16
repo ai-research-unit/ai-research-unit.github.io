@@ -135,7 +135,7 @@ a free layer: every interaction the parent writes is still written, and the dele
 
 What the algebra does *not* supply is the dilatation. $\mathrm{SU}(4)$ has no scale symmetry; the invariance of
 the quartic action under $\Xi\mapsto e^{\omega}\Xi$, $\xi\mapsto e^{3\omega/2}\xi$,
-$A_{\mu}\mapsto e^{\omega}A_{\mu}$, $x\mapsto e^{-\omega}x$ is a property of the coefficient choice and not of the group. It is
+$A_{\imath}\mapsto e^{\omega}A_{\imath}$, $x\mapsto e^{-\omega}x$ is a property of the coefficient choice and not of the group. It is
 an accidental symmetry of the truncation, and the corpus's word for it is exact: two coefficient deletions buy a
 symmetry the group does not supply.
 
@@ -172,7 +172,7 @@ situations the couplings sit in is the shape question of the action article; eit
 $$
 \Xi(x)\mapsto e^{\omega}\Xi(e^{\omega}x),\qquad
 \xi(x)\mapsto e^{3\omega/2}\xi(e^{\omega}x),\qquad
-A_{\mu}(x)\mapsto e^{\omega}A_{\mu}(e^{\omega}x),
+A_{\imath}(x)\mapsto e^{\omega}A_{\imath}(e^{\omega}x),
 $$
 
 and the associated current is the improved stress tensor's first moment. The invariance is exact at the

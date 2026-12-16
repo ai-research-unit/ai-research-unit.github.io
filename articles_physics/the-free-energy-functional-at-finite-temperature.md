@@ -142,7 +142,7 @@ It comes in two faces, imaginary time for the equilibrium potential and the clos
 | $\Gamma_\beta[\varrho]=W_\beta[J]-\int J\varrho$ | The effective action at temperature $\beta$; the free-energy functional |
 | $\delta\Gamma_\beta/\delta\varrho=0$ | The field equation at $\beta$, as a stationarity condition |
 | $\Omega_\beta=-p_{\mathrm{th}}V_0=\Gamma_\beta[\varrho_*]$ | The thermodynamic potential as the functional's value at the stationary point |
-| $s_{\mathrm{ent}},n_{\mathrm{num}},w_{\mathrm{fl}}$ | Entropy density, number density, energy density; $-\partial_T\Omega$, $-\partial_\mu\Omega$, and the Euler combination |
+| $s_{\mathrm{ent}},n_{\mathrm{num}},w_{\mathrm{fl}}$ | Entropy density, number density, energy density; $-\partial_T\Omega$, $-\partial_\imath\Omega$, and the Euler combination |
 | $V_{\mathrm{eff}}=V_0+\tfrac12\mathrm{STr}\log\,K$ | The one-loop effective potential; $K$ the fluctuation operator |
 | $\mathrm{STr}$ | The supertrace, the corpus's scalar part at $2\times2$ |
 | $p_{\mathrm{th}},p_{\mathrm{qnt}}$ | The thermal and quantum parts of the pressure, the zeroth and second orders of the expansion |

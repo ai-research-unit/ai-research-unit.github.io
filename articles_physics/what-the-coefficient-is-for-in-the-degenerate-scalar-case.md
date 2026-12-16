@@ -17,7 +17,7 @@ quantitative question: whether the accidental $\mathrm{O}(16)$ is a line or a po
 
 **Why "what it is for" is a separate article.** The previous article states the coefficients; this one states
 their use. The distinction matters because a reader can carry a $\beta$ function from article to article without
-asking what it is a function *of*. Here the answer is sharp: $\beta_{\mu_{s}}/\mu_{\Xi}$ measures the stability
+asking what it is a function *of*. Here the answer is sharp: $\beta_{\imath_{s}}/\mu_{\Xi}$ measures the stability
 of a deleted row, and nothing else in the case does.
 
 **The scope and the position.** Above $M_{\mathrm{VR}}$, one loop. Thirteenth article of *Biquaternion Universe

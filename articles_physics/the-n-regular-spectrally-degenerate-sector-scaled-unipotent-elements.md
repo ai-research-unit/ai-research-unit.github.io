@@ -1,4 +1,4 @@
-# __The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (the rest frame and the exceptional point)__
+# __The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements__
 
 ----> <a href="../articles_physics_simplified/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -723,82 +723,11 @@ The non-scalar Jordan part of the sector has $\vec Q\neq0$ and $B^2=0$; it needs
 
 ## The Material Slice
 
-### The Material Slice Is a Line
-
-The real slice meets the stratum on the scalar line only.
-
-$$
-\Sigma_{10}\cap\mathbb{B}_{\Phi}=\left\{i\,q'_te_t\ :\ q'_t\in\mathbb{R}^{\times}\right\},
-\qquad
-B^{2}=\lvert\vec p\rvert^{2}\ \text{on the real slice}.
-$$
-
-The reason is a sign. The vector square on a real vector part is a sum of three real squares, so it is a definite form, and a definite form has no non-zero isotropic vector. The Jordan part needs a complex isotropic vector, and no real momentum is one.
-
-Over 2000 random real momenta no element had $B^{2}=0$ other than those with $\vec p=0$, which the sample did not contain.
-
-
-### The Vector Square Is Definite on Real Vectors
-
-On the material sector the vector square is a sum of three real squares.
-
-$$
-\tilde P_\Phi=iE e_t+\vec p_\Phi,\qquad
-E\in\mathbb{R},\ \vec p_\Phi\in\mathbb{R}^{3},\qquad
-B^{2}=\lvert\vec p_\Phi\rvert^{2}\ge0 .
-$$
-
-A definite form has no non-zero isotropic vector. So $B^{2}=0$ forces $\vec p=0$, and the intersection of the stratum with the material sector is
-
-$$
-\Sigma_{10}\cap\mathbb{B}_{\Phi}=\{i\,q'_te_t\ :\ q'_t\in\mathbb{R}^{\times}\},
-$$
-
-of real dimension one inside a stratum of real dimension six.
-
-The mass shell meets it in two points.
-
-$$
-N=-m^{2}\ \Longrightarrow\ Q_t^{2}=-m^{2}\ \Longrightarrow\ Q_t=\pm i\,m,
-$$
-
-so the timelike mass shell touches the stratum at $\pm im\,e_t$: the positive-energy and negative-energy rest frames, and nothing else.
-
-The stratum loses five of its six real dimensions when the element is required to be material. Four of them are the direction of the isotropic vector, which has no real representative, and one is the phase of the scalar part, which is fixed to the two mass-shell points.
-
-### The Rest Frame Is the Vertex of the Mass Shell
-
-The timelike branch of the open stratum is a hyperboloid and its vertex is on this stratum.
-
-$$
-\overline{\bigl\{\tilde P_\Phi\in\Sigma_{11}:\ \lvert\vec p_\Phi\rvert<\lvert E\rvert\bigr\}}\cap\Sigma_{10}
-=\bigl\{\pm im\,e_t\bigr\}.
-$$
-
-The boost that removes the motion lands exactly here. On the open stratum the rapidity $\theta_{\mathrm{rap}}=\operatorname{artanh}(\lvert\vec p\rvert/E)$ is the unique parameter at which the vector part vanishes; the element it produces is $ime_t$, which is a point of this stratum. So the rest frame is not a separate object: it is the endpoint of the boost, and the boost is a path in the algebra that leaves the open stratum at exactly one parameter value.
-
-The vertex is fixed by every rotation and reached by exactly one boost from every timelike momentum. Rotations act on the vector part, which is zero, so they fix the whole line. A boost carries a timelike momentum into the line at the single rapidity $\theta_{\mathrm{rap}}$ and out of it at every other value. So the material part of the stratum is at once the fixed set of the rotation group and the endpoint of the boost orbit of every timelike momentum.
-
-### Why the Exceptional Point Needs a Complex Momentum
-
-The Jordan part has no real representative, and the reason is the isotropy condition.
-
-$$
-\vec\Pi_{\mathrm{nil}}^{2}=0,\qquad \vec\Pi_{\mathrm{nil}}\neq0,\qquad
-\vec\Pi_{\mathrm{nil}}=\vec p\ \text{real}\ \Longrightarrow\ \lvert\vec p\rvert^{2}=0\ \Longrightarrow\ \vec p=0 .
-$$
-
-**So a defective element is a complexified momentum whose spatial part is non-zero and has vanishing square.** In the four-momentum chart that is a momentum whose spatial square vanishes while the spatial vector does not: the mass-shell equation, solved off the real slice.
-
-What that means physically is stated in §*The Limits* and not here. The algebraic statement is exact: the exceptional point is reached by complexifying the momentum and not by boosting a real one. A real momentum is a point of the open stratum or of the rest line, and never of the Jordan part.
-
-The consequence for the reader is a discipline. Any physics that is claimed to sit on the Jordan part must exhibit a complex momentum, a complex wave vector or a complex parameter; a construction that keeps every quantity real cannot land here, however it is tuned. That is a theorem about the algebra and not a hypothesis about the world.
+The material part of this sector is read in [The N-Regular, Spectrally Degenerate Sector in the Material Sector: Mass at Rest](the-n-regular-spectrally-degenerate-sector-in-the-material-sector-mass-at-rest.html).
 
 ## The Informational Slice
 
-In $\mathbb{B}_{\Psi}$ the element is $\tilde Q=q_t e_t$, $q_t\in\mathbb{R}^{\times}$: the informational slice meets $\Sigma_{10}$ along the real scalar line only. The spectrum is the repeated real eigenvalue $\{q_t\}$, $N=q_t^2>0$ and $B^2=0$: the informational reading is the scalar clock, a state with one eigenvalue and no second mode. No non-scalar Jordan part lies in the Hermitian slice; it needs both a real and an imaginary vector component and is mixed.
-
-Multiplication by $i$ gives $i q_t e_t\in\mathbb{B}_{\Phi}$, with $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$, so the sector is preserved and the halves are exchanged.
+The informational part of this sector is read in [The N-Regular, Spectrally Degenerate Sector in the Informational Sector: The Maximally Mixed State](the-n-regular-spectrally-degenerate-sector-in-the-informational-sector-the-maximally-mixed-state.html).
 
 ## The Reach of the Three Carriers
 
@@ -1030,7 +959,7 @@ The rest frame is a scalar operator, so the frame is not a function of the momen
 
 ## Further Reading
 
-In this category. [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) is the parent entry and states the two predicates and the four strata. [The N-Regular, Spectrally Regular Sector: Apotent Elements (mass in motion)](the-n-regular-spectrally-regular-sector-apotent-elements.html) reads the open stratum, whose boundary at $B^{2}=0$ is this entry; the boost that removes the motion lands here, and the two-mode picture stops here. [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime)](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html) reads the other mixed stratum, which fails in the opposite description: there the eigenbasis exists and the polar word does not. *The Vacuum and the Nilpotent Ladder* reads the intersection of the two cones, which is the part of the closure that this stratum does not contain and whose nilpotents its inverse and its flow resemble. Both are the entries that follow this one in the menu.
+In this category. [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) is the parent entry and states the two predicates and the four strata. [The N-Regular, Spectrally Regular Sector: Apotent Elements](the-n-regular-spectrally-regular-sector-apotent-elements.html) reads the open stratum, whose boundary at $B^{2}=0$ is this entry; the boost that removes the motion lands here, and the two-mode picture stops here. [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html) reads the other mixed stratum, which fails in the opposite description: there the eigenbasis exists and the polar word does not. *The Vacuum and the Nilpotent Ladder* reads the intersection of the two cones, which is the part of the closure that this stratum does not contain and whose nilpotents its inverse and its flow resemble. Both are the entries that follow this one in the menu.
 
 Mathematics. [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](../articles_maths/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html) is the source; [The Jordan Basis of a Spectrally Degenerate Biquaternion](../articles_maths/the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html) owns the flag and the Jordan basis, and [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) owns the discriminant and the repeated eigenvalue.
 

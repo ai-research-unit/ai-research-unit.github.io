@@ -40,7 +40,7 @@ $$
 \bar{\tilde\Xi}_f\mathbf D_\partial\tilde\Xi_f\qquad\text{and}\qquad \bar\nu_L\mathbf D_\partial\nu_L=\tfrac12\,\bar\nu\mathbf D_\partial(1-\mathsf{V}_{\mathrm{vol}})\nu,
 $$
 
-with $\mathbf{g}_\mu$ the frame basis operators, $\mathsf{V}_{\mathrm{vol}}$ the chirality operator and the products summed with the metric weight $\varepsilon=(1,-1,-1,-1)$.
+with $\mathbf{g}_\imath$ the frame basis operators, $\mathsf{V}_{\mathrm{vol}}$ the chirality operator and the products summed with the metric weight $\varepsilon=(1,-1,-1,-1)$.
 
 A Dirac field has two chiral components and a mass term couples them; a neutrino in this content has one, because there is no right-handed neutrino to couple to — the kinetic term survives the loss of the second component, the mass term does not. The difference is not a defect: the kinetic term of a Weyl field is a perfectly good dimension-four invariant of the residual group, since $\nu_L$ has $Q=0$ and no colour, and it is the *mass* term that the content forbids.
 
@@ -49,14 +49,14 @@ The projector $\tfrac12(1-\mathsf{V}_{\mathrm{vol}})$ is idempotent — it squar
 ### 3. The two currents each piece defines
 
 $$
-j_{V,f,\mu}=\bar{\tilde\Xi}_f\mathbf{g}_\mu\tilde\Xi_f,\qquad j_{A,f,\mu}=\bar{\tilde\Xi}_f\mathbf{g}_\mu\mathsf{V}_{\mathrm{vol}}\tilde\Xi_f.
+j_{V,f,\imath}=\bar{\tilde\Xi}_f\mathbf{g}_\imath\tilde\Xi_f,\qquad j_{A,f,\imath}=\bar{\tilde\Xi}_f\mathbf{g}_\imath\mathsf{V}_{\mathrm{vol}}\tilde\Xi_f.
 $$
 
 Eleven and one, in effect: a Dirac species defines both currents, while a left-handed neutrino defines one combination only, $j_V-j_A$, because $(1-\mathsf{V}_{\mathrm{vol}})$ acting on a left-handed field returns twice the field — so the count of independent currents is $9\times2+3\times1=21$.
 
 The currents matter here rather than in the interaction articles because each interaction piece couples one of them to one connection: the photon to $j_V$ with the charge as coefficient, the gluon to the colour current, the $Z$ to a fixed combination of $j_V$ and $j_A$, and the $W$ to the left-handed charged current — the kinetic pieces are what make the currents conserved.
 
-The axial current is not conserved by the mass: $\partial_\mu j_{A,f,\mu}=2im_f\bar{\tilde\Xi}_f\mathsf{V}_{\mathrm{vol}}\tilde\Xi_f$ (summed with the weight), so the mass pieces break the axial symmetry explicitly, and that divergence is the axial anomaly's classical partner.
+The axial current is not conserved by the mass: $\partial_\imath j_{A,f,\imath}=2im_f\bar{\tilde\Xi}_f\mathsf{V}_{\mathrm{vol}}\tilde\Xi_f$ (summed with the weight), so the mass pieces break the axial symmetry explicitly, and that divergence is the axial anomaly's classical partner.
 
 ### 4. Why the pieces are not nine
 

@@ -221,7 +221,7 @@ Noether current of a symmetry, and each fails in a different way.
 | $J_{\imath}$ | local phase | $\partial_{\imath} J_{\imath}=0$, identically | exact |
 | $J^{5}_{\imath}$ | chiral phase, $m_f=0$ | $\partial_{\imath} J^{5}_{\imath}=2m_f\left(\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right)$ | anomalous: $+e^{2}F\tilde F/2$ |
 | $T_{\imath\jmath}$ | translations | $\partial_{\jmath} T_{\imath\jmath}=0$ | exact |
-| $D_{\imath}=x_{\jmath} T_{\jmath\imath}$ | dilations, $m_f=0$ | $\partial_{\imath} D_{\imath}=T_{\mu\mu}=0$ | anomalous: $+\beta F^{2}/(2e)$ |
+| $D_{\imath}=x_{\jmath} T_{\jmath\imath}$ | dilations, $m_f=0$ | $\partial_{\imath} D_{\imath}=T_{\imath\imath}=0$ | anomalous: $+\beta F^{2}/(2e)$ |
 
 **Why the vector current is exact.** Its conservation is the one the field equation gives identically, and no regulator
 can spoil it because no regulator breaks the local phase. The exactness is what the Ward identity states, and

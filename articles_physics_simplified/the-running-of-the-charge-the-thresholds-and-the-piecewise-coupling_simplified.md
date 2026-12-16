@@ -9,7 +9,7 @@
 $$
 \boxed{\;
 \alpha_u^{-1}(\mu)=\alpha_u^{-1}(\mu_0)
--\frac{2}{3\pi}\sum_{f:\,m_f<\mu}Q_f^{2}\ln\frac{\mu}{m_f},
+-\frac{2}{3\pi}\sum_{f:\,m_f<\imath}Q_f^{2}\ln\frac{\mu}{m_f},
 \qquad
 \alpha_u^{-1}(0)=861.023,\quad
 \alpha_u^{-1}(m_Z)=803.946

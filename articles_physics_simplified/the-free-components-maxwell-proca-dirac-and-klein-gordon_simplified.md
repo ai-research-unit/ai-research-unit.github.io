@@ -12,9 +12,9 @@ its own density, equation, propagator and ledger.
 ### 1. Maxwell
 
 $$
-\mathcal L_{\mathrm{Maxwell}}=-\tfrac14F_{\mu\nu}F_{\mu\nu},
+\mathcal L_{\mathrm{Maxwell}}=-\tfrac14F_{\imath\jmath}F_{\imath\jmath},
 \qquad
-\partial_\mu F_{\mu\nu}=0 .
+\partial_\imath F_{\imath\jmath}=0 .
 $$
 
 One row, zero vertices, zero parameters.
@@ -23,9 +23,9 @@ One row, zero vertices, zero parameters.
 
 $$
 \mathcal L_{\mathrm{Proca}}
-=-\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}+M_W^2W_{+,\mu} W_{-,\mu},
+=-\tfrac12W_{+,\imath\jmath}W_{-,\imath\jmath}+M_W^2W_{+,\imath} W_{-,\imath},
 \qquad
-\partial_\mu F_{\mu\nu}+M_W^2W_\nu=0 .
+\partial_\imath F_{\imath\jmath}+M_W^2W_\jmath=0 .
 $$
 
 Two rows, zero vertices, one parameter.
@@ -49,7 +49,7 @@ Daviau's four readings differ only in which coefficient's real part is taken as 
 
 $$
 \mathcal L_{\mathrm{KG}}
-=\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2,
+=\tfrac12\partial_\imath h\,\partial_\imath h-\tfrac12m_h^2h^2,
 \qquad
 (\Box-m_h^2)h=0 .
 $$

@@ -9,7 +9,7 @@
 
 ### 1. The identity
 
-Split $A_\mu=B_\mu+a_\mu$ and fix the gauge of the fluctuation with a term covariant in $B$: the background gauge symmetry survives, $\Gamma[B]$ is invariant, and
+Split $A_\imath=B_\imath+a_\imath$ and fix the gauge of the fluctuation with a term covariant in $B$: the background gauge symmetry survives, $\Gamma[B]$ is invariant, and
 
 $$
 Z_g=Z_B^{-1/2}.

@@ -17,7 +17,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{ct}}
-=-\tfrac14\delta Z_W W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14\delta Z_B B_{\mu\nu}B_{\mu\nu}
+=-\tfrac14\delta Z_W W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14\delta Z_B B_{\imath\jmath}B_{\imath\jmath}
 +\sum_q3\,\delta Z_q\bar q\mathbf D q+\sum_\ell\delta Z_\ell\bar\ell\mathbf D\ell
 +\delta Z_H|D H|^2-\delta\mu^2H^\dagger H+\delta\lambda(H^\dagger H)^2+\delta\mathcal L_{\mathrm{Yuk}} ;
 \;}
@@ -30,15 +30,15 @@ with $\delta Z_W=2\delta g/g+\delta Z_{W,\mathrm{field}}$ in the gauge coupling 
 The gauge-fixing and ghost terms are
 
 $$
-\mathcal L_{\mathrm{gf+gh}}=-\frac{1}{2\xi_W}(\partial_{\mu} W_{a,\mu})^2-\frac{1}{2\xi_B}(\partial_{\mu} B_\mu)^2
-+\bar c_{a}\big(-\partial_{\mu} D_{\mu,ac}\big)c_{c}+\bar c_{B}(-\partial^2)c_{B} ,
+\mathcal L_{\mathrm{gf+gh}}=-\frac{1}{2\xi_W}(\partial_{\imath} W_{a,\imath})^2-\frac{1}{2\xi_B}(\partial_{\imath} B_\imath)^2
++\bar c_{a}\big(-\partial_{\imath} D_{\imath,ac}\big)c_{c}+\bar c_{B}(-\partial^2)c_{B} ,
 $$
 
 with three $\mathrm{SU}(2)_L$ ghosts and one decoupled abelian ghost. The BRST transformation is nilpotent and leaves the total action invariant. The Slavnov–Taylor identity is the quantum statement of this invariance:
 
 $$
 \mathcal S(\Gamma)=0,\qquad
-\mathcal S(\Gamma)=\int d^4x\left[\frac{\delta\Gamma}{\delta W_{a,\mu}}\frac{\delta\Gamma}{\delta c_{a}}+\frac{\delta\Gamma}{\delta B_\mu}\frac{\delta\Gamma}{\delta c_{B}}+\cdots\right],
+\mathcal S(\Gamma)=\int d^4x\left[\frac{\delta\Gamma}{\delta W_{a,\imath}}\frac{\delta\Gamma}{\delta c_{a}}+\frac{\delta\Gamma}{\delta B_\imath}\frac{\delta\Gamma}{\delta c_{B}}+\cdots\right],
 $$
 
 where the ellipsis contains the ghost, Goldstone and matter BRST variations. It constrains the divergent counterterms to be gauge-invariant combinations; the gauge-fixing and ghost renormalization is fixed by the same identity. The physical S-matrix is independent of $\xi_W,\xi_B$.
@@ -69,7 +69,7 @@ The central relation of the article is
 $$
 \boxed{\;
 \mathcal L_{\mathrm{ct}}
-=-\tfrac14\delta Z_W W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14\delta Z_B B_{\mu\nu}B_{\mu\nu}
+=-\tfrac14\delta Z_W W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14\delta Z_B B_{\imath\jmath}B_{\imath\jmath}
 +\sum_q3\,\delta Z_q\bar q\mathbf D q+\sum_\ell\delta Z_\ell\bar\ell\mathbf D\ell
 +\delta Z_H|D H|^2-\delta\mu^2H^\dagger H+\delta\lambda(H^\dagger H)^2+\delta\mathcal L_{\mathrm{Yuk}} ;
 \;}
@@ -102,7 +102,7 @@ Applied to this article, the ledger gives: Gauge Fixing, the Slavnov–Taylor Id
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -134,8 +134,8 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
+| $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

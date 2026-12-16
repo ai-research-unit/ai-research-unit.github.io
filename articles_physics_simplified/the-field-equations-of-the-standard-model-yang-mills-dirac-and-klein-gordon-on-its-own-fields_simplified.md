@@ -21,19 +21,19 @@ $$
 F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}+i\kappa[A_{\imath},A_{\jmath}],
 $$
 
-with the coupling and the generator normalisation of the factor. The current is the fermion current plus the scalar current. For the strong factor it is $J_{\nu,a}=g_{s}\bar q\mathbf{g}_{\nu}T_{a}q$; for the electroweak factor it is the chiral fermion current plus $g(H^{\dagger}T_{a}D_{\nu}H-(D_{\nu}H)^{\dagger}T_{a}H)$ and the hypercharge analogue.
+with the coupling and the generator normalisation of the factor. The current is the fermion current plus the scalar current. For the strong factor it is $J_{\jmath,a}=g_{s}\bar q\mathbf{g}_{\jmath}T_{a}q$; for the electroweak factor it is the chiral fermion current plus $g(H^{\dagger}T_{a}D_{\jmath}H-(D_{\jmath}H)^{\dagger}T_{a}H)$ and the hypercharge analogue.
 
-The scalar current is the part a pure gauge theory does not have. It is why the electroweak equation is not QCD with another group: the Higgs carries the quantum numbers, the vacuum gives it a background, and the connection acquires a mass. Acting on the equation with $D_{\nu}$ and using the Bianchi identity gives $D_{\nu}J_{\nu}=0$; the conservation is the compatibility of the equation with the curvature identity, not a separate law.
+The scalar current is the part a pure gauge theory does not have. It is why the electroweak equation is not QCD with another group: the Higgs carries the quantum numbers, the vacuum gives it a background, and the connection acquires a mass. Acting on the equation with $D_{\jmath}$ and using the Bianchi identity gives $D_{\jmath}J_{\jmath}=0$; the conservation is the compatibility of the equation with the curvature identity, not a separate law.
 
 ### 2. Twelve fermions, one Dirac equation
 
 There are six quarks and six leptons, twelve species in twenty-four fields once colour and the value are counted. Each species obeys
 
 $$
-(i\mathbf{g}_{\mu}D_{\mu}-M_{f})\psi_{f}=0,
+(i\mathbf{g}_{\imath}D_{\imath}-M_{f})\psi_{f}=0,
 $$
 
-with $D_{\mu}$ carrying the gluon, weak and hypercharge connections in the representation of the field, and $M_{f}$ the Yukawa mass matrix at the vacuum, $M_{f}=y_{f}v/\sqrt2$. For the quarks the matrix is the one the CKM rotation diagonalises; for the leptons the one the PMNS rotation diagonalises.
+with $D_{\imath}$ carrying the gluon, weak and hypercharge connections in the representation of the field, and $M_{f}$ the Yukawa mass matrix at the vacuum, $M_{f}=y_{f}v/\sqrt2$. For the quarks the matrix is the one the CKM rotation diagonalises; for the leptons the one the PMNS rotation diagonalises.
 
 The mass matrix is not an independent input. It is the Yukawa matrix evaluated at the vacuum, and the same object gives the $h\bar ff$ coupling. The chiral structure sits in the covariant derivative: the left-handed fields are $\mathrm{SU}(2)_L$ doublets, the right-handed fields singlets, and the mass term is the only place the two meet.
 
@@ -42,7 +42,7 @@ The mass matrix is not an independent input. It is the Yukawa matrix evaluated a
 The scalar sector is one complex doublet, four real components, obeying
 
 $$
-D_{\mu}D_{\mu}H+\frac{\partial V}{\partial H^{\dagger}}=0,
+D_{\imath}D_{\imath}H+\frac{\partial V}{\partial H^{\dagger}}=0,
 \qquad
 V(H)=-\mu^{2}H^{\dagger}H+\lambda(H^{\dagger}H)^{2}.
 $$
@@ -51,7 +51,7 @@ In the unbroken phase the minimum is at the origin and the four components are d
 
 ### 4. The coupled system and the count
 
-The three equations are one system. The connection equation has the fermion and scalar currents; the fermion equation has the connections in $D_{\mu}$ and the scalar in $M_{f}$; the scalar equation has the connections in $D_{\mu}$ and its own potential. No equation closes on its own.
+The three equations are one system. The connection equation has the fermion and scalar currents; the fermion equation has the connections in $D_{\imath}$ and the scalar in $M_{f}$; the scalar equation has the connections in $D_{\imath}$ and its own potential. No equation closes on its own.
 
 The count is twelve connections, twelve fermion species and one doublet. After the Gauss law the connections have two polarisations each; the fermions have two spin states each; the scalar has one physical state after the three Goldstones are eaten. The connection equation is degenerate along the gauge orbit, so a gauge fixing and ghosts are required before the propagator exists. The field equations are gauge invariant; the propagators are not.
 

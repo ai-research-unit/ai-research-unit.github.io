@@ -25,7 +25,7 @@ $$
 N_c=3,\qquad
 p_f=\frac{7\pi^2}{8}T^4\ \text{for the 45 Weyl components},\qquad
 \rho_f=3p_f=\frac{21\pi^2}{8}T^4,\qquad
-\epsilon_{\mathrm{MF}}[A_{\mu,a},\Phi]=0\ \text{on a colour-singlet background}.\;}
+\epsilon_{\mathrm{MF}}[A_{\imath,a},\Phi]=0\ \text{on a colour-singlet background}.\;}
 $$
 
 ## Additional Review Points

@@ -156,8 +156,9 @@ $$
 and the $-i$ is the element's own: the temporal slot of the current is imaginary because $v_{\Phi,t}=i\gamma$, and the moment of the Wigner element is real because $E$ is real. Writing the two moments together,
 
 $$
-\int d^{3}p\;\left(E,\,\vec p\right)\tilde W_\Xi
-=m\left(-i\,J_{\Phi,t},\,\vec j\right),
+\int d^{3}p\;E\,\tilde W_\Xi=-i\,m\,J_{\Phi,t},
+\qquad
+\int d^{3}p\;\vec p\,\tilde W_\Xi=m\,\vec j,
 $$
 
 which is the four-current with the $i$ where the corpus's letters put it. A reader who wants a display with no $i$ should read it as two statements: the spatial moment is the current density times the mass, and the temporal moment is the same quantity with the temporal slot's $i$ restored.

@@ -51,7 +51,7 @@ The Higgs mass sits with the masses because it is a mass and is measured like on
 
 ### 4. The one that multiplies no piece
 
-$\theta_{\mathrm{QCD}}$ multiplies $\sum_a\sum_\mu\varepsilon_\mu\sum_\nu\varepsilon_\nu G_{a,\mu\nu}\tilde G_{a,\mu\nu}$, which is a total derivative: it contributes no vertex at any order of the tree expansion and is not a piece of the list. Its parameter is nevertheless a parameter of the theory, for two reasons: no field redefinition that leaves the rest of the list fixed removes it, and it has physical consequences. A piece changes a vertex and this parameter changes none; it changes the vacuum, and through the vacuum the neutron's electric dipole moment — the distinction between a coupling and a vacuum angle.
+$\theta_{\mathrm{QCD}}$ multiplies $\sum_a\sum_\imath\varepsilon_\imath\sum_\jmath\varepsilon_\jmath G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}$, which is a total derivative: it contributes no vertex at any order of the tree expansion and is not a piece of the list. Its parameter is nevertheless a parameter of the theory, for two reasons: no field redefinition that leaves the rest of the list fixed removes it, and it has physical consequences. A piece changes a vertex and this parameter changes none; it changes the vacuum, and through the vacuum the neutron's electric dipole moment — the distinction between a coupling and a vacuum angle.
 
 So nineteen comes from this: eighteen constants multiply the forty-seven rows, and the nineteenth multiplies the operator that is not a row — a count that omitted it would be a count of the couplings of the list and not of the parameters of the theory.
 

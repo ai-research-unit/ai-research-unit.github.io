@@ -85,13 +85,13 @@ Two arguments, and either one is enough.
 
 ### It Is Not Invariant
 
-The connection is $A_\mu=\sum_{a}A_{a,\mu}t_{a}$, and the index $a$ is the label. Under a local transformation,
+The connection is $A_\imath=\sum_{a}A_{a,\imath}t_{a}$, and the index $a$ is the label. Under a local transformation,
 
 $$
-A_\mu\ \longmapsto\ U A_\mu U^{\dagger}+\tfrac{i}{g_4}U\partial_\mu U^{\dagger},
+A_\imath\ \longmapsto\ U A_\imath U^{\dagger}+\tfrac{i}{g_4}U\partial_\imath U^{\dagger},
 $$
 
-so the components rotate among themselves, $A_{a,\mu}\mapsto R_{ab}A_{b,\mu}$ plus the inhomogeneous term, with $R$ the adjoint rotation built from $U$. A field carrying $r\bar g$ in one representative carries a combination of all fifteen in another. The only basis-independent numbers are the Casimirs, and the quadratic Casimir of the adjoint takes the same value on all fifteen.
+so the components rotate among themselves, $A_{a,\imath}\mapsto R_{ab}A_{b,\imath}$ plus the inhomogeneous term, with $R$ the adjoint rotation built from $U$. A field carrying $r\bar g$ in one representative carries a combination of all fifteen in another. The only basis-independent numbers are the Casimirs, and the quadratic Casimir of the adjoint takes the same value on all fifteen.
 
 A charge is a number that an invariant operator can read off. The label $r\bar g$ is an index of a basis in which the group mixes components. **Those are different kinds of object**, and calling the second a charge is the error this article exists to prevent.
 

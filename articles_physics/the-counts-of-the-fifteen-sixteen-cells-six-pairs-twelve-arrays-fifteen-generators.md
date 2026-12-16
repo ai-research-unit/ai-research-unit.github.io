@@ -86,7 +86,7 @@ A normalisation that will matter later. Every one of the fifteen has norm two in
 
 A generator is an element of the fifteen-dimensional real space $\mathfrak{su}(4)$. A basis is a choice of fifteen arrays that span it, and the corpus uses two.
 
-The maths basis is the words: the sixteen products $W_{\mu\nu}=L(e_{\mu})R(e_{\nu})$ are a basis of $M_4(\mathbb R)$; delete the one that is the identity, $W_{tt}=\mathrm I_4$, and multiply the other fifteen by $i$. Each of the fifteen has $\operatorname{tr}(G^{\dagger}G)=4$ and moves four cells, because a word is a product of two signed permutations and has one non-zero entry in every row.
+The maths basis is the words: the sixteen products $W_{\imath\jmath}=L(e_{\imath})R(e_{\jmath})$ are a basis of $M_4(\mathbb R)$; delete the one that is the identity, $W_{tt}=\mathrm I_4$, and multiply the other fifteen by $i$. Each of the fifteen has $\operatorname{tr}(G^{\dagger}G)=4$ and moves four cells, because a word is a product of two signed permutations and has one non-zero entry in every row.
 
 The physics basis is the six pairs summed and differenced, plus the three diagonals. Its arrays have norm two on the planes and each one moves two cells. Its three diagonals are $M_j=E_{jj}-E_{tt}$, which the permutation of $x,y,z$ permutes, and the three diagonals of the maths basis are $W_{jj}=\sum_kM_k-2M_j$, the same three directions sheared by an integer matrix and orthogonal. The change of basis is the pair resolution, and [Construction of the AXF Matrices of the Fifteen Generators](construction-of-the-axf-matrices-of-the-fifteen-generators.html) constructs it in three steps.
 
@@ -151,7 +151,7 @@ And what the shorter ledger bought. The old ledger needed two more counts to des
 | $D=\operatorname{diag}(-3,1,1,1)$ | the vacuum direction, traceless, $B-L=\tfrac13D$ |
 | $iM_j$, $j=x,y,z$ | the three diagonal generators, the symmetric frame |
 | $iD$ | $i\sum_jM_j$, the trace direction, not one of the fifteen |
-| $W_{\mu\nu}=L(e_\mu)R(e_\nu)$ | a word, one of the sixteen products |
+| $W_{\imath\jmath}=L(e_\imath)R(e_\jmath)$ | a word, one of the sixteen products |
 | cell, pair, array, generator | the four counts, in the sense of this article |
 
 ## Further Reading

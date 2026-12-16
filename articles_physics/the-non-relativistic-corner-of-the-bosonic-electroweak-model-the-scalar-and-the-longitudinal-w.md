@@ -44,8 +44,8 @@ In the non-relativistic regime the rapidly oscillating factors average out; the 
 A massive vector field has three polarisations. In the rest frame the longitudinal polarisation is the spatial direction along the momentum; its equation is the Proca equation
 
 $$
-\partial_\mu W_{\mu\nu}+M_W^2W_{\nu}=0,\qquad
-\partial_\mu W_{\mu}=0 .
+\partial_\imath W_{\imath\jmath}+M_W^2W_{\jmath}=0,\qquad
+\partial_\imath W_{\imath}=0 .
 $$
 
 At energies $E\gg M_W$ the longitudinal polarisation is dominated by the eaten Goldstone direction. The equivalence theorem states
@@ -118,19 +118,19 @@ The cubic term oscillates at frequencies $\pm m_h,\pm3m_h$ and averages to zero 
 A free massive vector of mass $M_W$ has the Proca equation
 
 $$
-\partial_\mu W_{\mu\nu}+M_W^2W_{\nu}=0,
+\partial_\imath W_{\imath\jmath}+M_W^2W_{\jmath}=0,
 \qquad
-\partial_\mu W_{\mu}=0.
+\partial_\imath W_{\imath}=0.
 $$
 
-The constraint removes one of the four components, leaving three polarisations. In the rest frame the three polarisations are the three spatial directions; the longitudinal polarisation relative to a momentum $\mathbf p$ is the one with polarisation vector pointing along $\mathbf p$. At energies $E\gg M_W$ the longitudinal polarisation vector is approximately $p_{\mu}/M_W$ plus corrections, and the Goldstone equivalence theorem states that the amplitude with an external longitudinal $W$ equals the amplitude with the corresponding eaten Goldstone $\phi$ up to corrections of order $M_W/E$:
+The constraint removes one of the four components, leaving three polarisations. In the rest frame the three polarisations are the three spatial directions; the longitudinal polarisation relative to a momentum $\mathbf p$ is the one with polarisation vector pointing along $\mathbf p$. At energies $E\gg M_W$ the longitudinal polarisation vector is approximately $p_{\imath}/M_W$ plus corrections, and the Goldstone equivalence theorem states that the amplitude with an external longitudinal $W$ equals the amplitude with the corresponding eaten Goldstone $\phi$ up to corrections of order $M_W/E$:
 
 $$
 \mathcal M(W_L(p_1),\ldots)
 =\mathcal M(\phi(p_1),\ldots)+O\left(\frac{M_W}{E}\right).
 $$
 
-In the non-relativistic corner $E\ll M_W$ (or $|\mathbf p|\ll M_W$), the longitudinal and transverse polarisations are on the same footing and the full Proca field with its three polarisations and the constraint must be retained. The non-relativistic limit of the Proca field gives a Schrödinger-like equation for the spatial polarisation components with the kinetic term $\mathbf p^2/(2M_W)$; the constraint $\partial_\mu W_{\mu}=0$ relates the time component $W_{0}$ to the divergence of the spatial components, and in the stationary or source-free non-relativistic limit it reduces to the transversality condition $\nabla\cdot\mathbf W\simeq0$ at leading order in $|\mathbf p|/M_W$. The longitudinal mode is not an independent Galilean scalar particle; it is part of the constrained vector field, and at high energy it is equivalent to the Goldstone scalar.
+In the non-relativistic corner $E\ll M_W$ (or $|\mathbf p|\ll M_W$), the longitudinal and transverse polarisations are on the same footing and the full Proca field with its three polarisations and the constraint must be retained. The non-relativistic limit of the Proca field gives a Schrödinger-like equation for the spatial polarisation components with the kinetic term $\mathbf p^2/(2M_W)$; the constraint $\partial_\imath W_{\imath}=0$ relates the time component $W_{0}$ to the divergence of the spatial components, and in the stationary or source-free non-relativistic limit it reduces to the transversality condition $\nabla\cdot\mathbf W\simeq0$ at leading order in $|\mathbf p|/M_W$. The longitudinal mode is not an independent Galilean scalar particle; it is part of the constrained vector field, and at high energy it is equivalent to the Goldstone scalar.
 
 The longitudinal $W$ is unstable once decays are kinematically allowed; in the purely bosonic model the allowed decay channels are into other bosons if the mass permits. Its production and scattering at high energy are governed by the equivalence theorem and by the Higgs exchange that unitarises the amplitudes. There are no fermion decay channels.
 
@@ -149,16 +149,16 @@ A spin-one Proca field has a polarisation vector and a magnetic dipole coupling;
 
 ## Corrections to the Non-Relativistic Expansion
 
-The non-relativistic expansion of the real scalar is controlled by $|\mathbf p|/m_h$ and by the amplitude of the field relative to $v$. The leading Schrödinger equation for the envelope $\psi_h$ receives corrections at order $\mathbf p^4/m_h^3$ from the expansion of $\omega_p=\sqrt{\mathbf p^2+m_h^2}$, at order $m_h/v$ from the cubic interaction and at order $m_h^2/v^2$ from the quartic. The cubic term oscillates at frequency $m_h$ and averages to zero in the leading non-relativistic approximation; it can contribute through virtual exchanges or in a background with a slow time dependence, but it does not generate a static contact potential at leading order. The quartic term generates the contact interaction $|\psi_h|^4$ with strength of order $m_h^2/v^2$ after the appropriate $1/(2m_h)^2$ normalization. The vector field expansion is controlled by $|\mathbf p|/M_W$; the constraint $\partial_\mu W_{\mu}=0$ expresses the time component in terms of the divergence of the spatial components, and in the non-relativistic limit the spatial components obey a Schrödinger-like equation with mass $M_W$ and a constraint that removes one longitudinal component in the source-free case. At energies above $M_W$ the longitudinal polarization is replaced by the eaten Goldstone through the equivalence theorem, so the high-energy behaviour is scalar-like while the low-energy behaviour is that of a constrained massive vector. There are no spin-half fields, so no Pauli spinor, no spin–orbit Thomas half, no anomalous spin-half magnetic moment and no colour Thomas term appear; the only slow modes are the scalar envelope and the vector polarisations.
+The non-relativistic expansion of the real scalar is controlled by $|\mathbf p|/m_h$ and by the amplitude of the field relative to $v$. The leading Schrödinger equation for the envelope $\psi_h$ receives corrections at order $\mathbf p^4/m_h^3$ from the expansion of $\omega_p=\sqrt{\mathbf p^2+m_h^2}$, at order $m_h/v$ from the cubic interaction and at order $m_h^2/v^2$ from the quartic. The cubic term oscillates at frequency $m_h$ and averages to zero in the leading non-relativistic approximation; it can contribute through virtual exchanges or in a background with a slow time dependence, but it does not generate a static contact potential at leading order. The quartic term generates the contact interaction $|\psi_h|^4$ with strength of order $m_h^2/v^2$ after the appropriate $1/(2m_h)^2$ normalization. The vector field expansion is controlled by $|\mathbf p|/M_W$; the constraint $\partial_\imath W_{\imath}=0$ expresses the time component in terms of the divergence of the spatial components, and in the non-relativistic limit the spatial components obey a Schrödinger-like equation with mass $M_W$ and a constraint that removes one longitudinal component in the source-free case. At energies above $M_W$ the longitudinal polarization is replaced by the eaten Goldstone through the equivalence theorem, so the high-energy behaviour is scalar-like while the low-energy behaviour is that of a constrained massive vector. There are no spin-half fields, so no Pauli spinor, no spin–orbit Thomas half, no anomalous spin-half magnetic moment and no colour Thomas term appear; the only slow modes are the scalar envelope and the vector polarisations.
 
 ## Checks on the Non-Relativistic Corner
 
-First, the scalar non-relativistic limit is the Schrödinger equation for $\psi_h$ with mass $m_h$; the cubic term averages out and the quartic contact survives. Second, the longitudinal $W$ is a constrained Proca mode with $\partial_\mu W_{\mu}=0$, and at $E\gg M_W$ it is described by the Goldstone through the equivalence theorem. Third, there is no spin-half carrier, no Pauli Hamiltonian, no Thomas half and no spin-half anomalous magnetic moment. Fourth, the physical modes are the one real scalar envelope and the constrained vector polarisations. Fifth, there is no colour carrier or colour Thomas term. These checks confirm that the non-relativistic corner contains only the bosonic scalar envelope and massive-vector modes and that the spin-half Thomas precession of the parent is absent.
+First, the scalar non-relativistic limit is the Schrödinger equation for $\psi_h$ with mass $m_h$; the cubic term averages out and the quartic contact survives. Second, the longitudinal $W$ is a constrained Proca mode with $\partial_\imath W_{\imath}=0$, and at $E\gg M_W$ it is described by the Goldstone through the equivalence theorem. Third, there is no spin-half carrier, no Pauli Hamiltonian, no Thomas half and no spin-half anomalous magnetic moment. Fourth, the physical modes are the one real scalar envelope and the constrained vector polarisations. Fifth, there is no colour carrier or colour Thomas term. These checks confirm that the non-relativistic corner contains only the bosonic scalar envelope and massive-vector modes and that the spin-half Thomas precession of the parent is absent.
 
 ## Checks
 
 1. Scalar non-relativistic limit: Schrödinger equation for $\psi_h$ with mass $m_h$; cubic averages out, quartic contact survives.
-2. Longitudinal $W$: Proca field with constraint $\partial_\mu W_{\mu}=0$; equivalence theorem at $E\gg M_W$.
+2. Longitudinal $W$: Proca field with constraint $\partial_\imath W_{\imath}=0$; equivalence theorem at $E\gg M_W$.
 3. No spin-half carrier, no Pauli Hamiltonian, no Thomas half, no anomalous spin-half magnetic moment.
 4. Physical modes: one real scalar envelope and the constrained vector polarisations.
 5. No colour carrier or colour Thomas term.

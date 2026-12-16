@@ -9,7 +9,7 @@
 
 ### 1. $g$ is a parameter; $g(\mu)$ is a function
 
-The coupling multiplies every vertex through $D_\mu=\partial_\mu-igA_{a,\mu}T_{a}$. In four dimensions it is dimensionless, which is why no Standard Model gauge coupling carries a mass. In $d=4-2\epsilon$, with the kinetic term $\frac14F^{2}$, it carries dimension $\epsilon$ — and that $\epsilon$ is what makes it run.
+The coupling multiplies every vertex through $D_\imath=\partial_\imath-igA_{a,\imath}T_{a}$. In four dimensions it is dimensionless, which is why no Standard Model gauge coupling carries a mass. In $d=4-2\epsilon$, with the kinetic term $\frac14F^{2}$, it carries dimension $\epsilon$ — and that $\epsilon$ is what makes it run.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 

@@ -85,10 +85,10 @@ What can be said without inventing anything.
 The rate, in the form that shows where the assumption enters.
 
 $$
-\Gamma(K_L\to\mu e)=\frac{g_4^{4}\,\lvert U_{de}U_{s\mu}\rvert^{2}f_K^{2}m_\mu^{2}m_K}{128\pi\,M_X^{4}} .
+\Gamma(K_L\to\mu e)=\frac{g_4^{4}\,\lvert U_{de}U_{s\imath}\rvert^{2}f_K^{2}m_\mu^{2}m_K}{128\pi\,M_X^{4}} .
 $$
 
-At $M_X=8.17\times10^{-15}$ with $|U_{de}U_{s\mu}|=1$ this is $3.5\times10^{-12}$, against a measured limit of $4.7\times10^{-12}$ — the corner of parameter space where the matrix is maximal sits at the limit. That is why the number $7.52\times10^{-15}$ is quoted: it is the floor the maximal assumption produces, and it is a floor on an assumption.
+At $M_X=8.17\times10^{-15}$ with $|U_{de}U_{s\imath}|=1$ this is $3.5\times10^{-12}$, against a measured limit of $4.7\times10^{-12}$ — the corner of parameter space where the matrix is maximal sits at the limit. That is why the number $7.52\times10^{-15}$ is quoted: it is the floor the maximal assumption produces, and it is a floor on an assumption.
 
 If the matrix is the identity, every channel is zero. $K_L\to\mu e$, $K_S\to\mu e$, $\mu\to e\gamma$, $\mu\to eee$ and $\mu$–$e$ conversion would all vanish at tree level, and no kaon or muon measurement would constrain $M_X$ at all.
 
@@ -145,7 +145,7 @@ What the restructuring must supply is named and not invented: a second matrix, a
 | $M_X$ | the sextet's mass, $M_X^{2}=32v^{2}=16g_4^{2}v_C^{2}$ |
 | $g_4$ | the model's single connection coupling |
 | $v$ | the condensate, $v=v_C$; **not** the Higgs vacuum expectation value $8.0458\times10^{-18}$ that the corpus's count of dimensionless numbers calls $v$ |
-| $U_{de}$, $U_{s\mu}$ | mixing entries below $M_{\mathrm{VR}}$, not computed in the corpus |
+| $U_{de}$, $U_{s\imath}$ | mixing entries below $M_{\mathrm{VR}}$, not computed in the corpus |
 | $P_{L}$, $P_{R}$ | the chiral projectors of the two values |
 | $f_K$ | the kaon decay constant, an imported hadronic number |
 | $\Delta F=0$ | the diagonal part of the operator, invisible here |

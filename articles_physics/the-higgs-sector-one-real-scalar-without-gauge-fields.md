@@ -14,7 +14,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{Higgs}}
-=\frac12\partial_\mu h\,\partial_{\mu} h
+=\frac12\partial_\imath h\,\partial_{\imath} h
 -\frac12m_h^2h^2
 -\frac{m_h^2}{2v}h^3
 -\frac{m_h^2}{8v^2}h^4
@@ -44,7 +44,7 @@ The constant term is $V(0)=\lambda v^4/4=m_h^2v^2/8$; it is the vacuum energy an
 
 $$
 \mathcal L_{\mathrm{Higgs}}
-=\frac12\partial_\mu h\,\partial_{\mu} h
+=\frac12\partial_\imath h\,\partial_{\imath} h
 -\frac12m_h^2h^2
 -\frac{m_h^2}{2v}h^3
 -\frac{m_h^2}{8v^2}h^4 .
@@ -103,7 +103,7 @@ with $m_h^2=2\lambda v^2$. The constant vacuum energy is $V(0)=\lambda v^4/4=m_h
 
 $$
 \mathcal L_{\mathrm{Higgs}}
-=\frac12\partial_\mu h\,\partial_{\mu} h
+=\frac12\partial_\imath h\,\partial_{\imath} h
 -\frac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4.
 $$
 

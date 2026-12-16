@@ -9,7 +9,7 @@
 
 ### 1. The commutator is the whole source
 $$
-G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s f_{abc}G_{b,\mu} G_{c,\nu}.
+G_{a,\imath\jmath}=\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath}+g_s f_{abc}G_{b,\imath} G_{c,\jmath}.
 $$
 Split $G=G^{(1)}+G^{(2)}$ with $G^{(1)}$ the abelian curl and $G^{(2)}$ the commutator. Then
 $$
@@ -20,7 +20,7 @@ The three pieces are respectively the inverse gluon propagator, the three-gluon 
 ### 2. The three-gluon vertex
 With incoming momenta $p_1,p_2,p_3$ and legs $(a,\mu),(b,\nu),(c,\rho)$,
 $$
-g_s f_{abc}\Big[(p_1-p_2)_\rho\delta_{\mu\nu}+(p_2-p_3)_\mu\delta_{\nu\rho}+(p_3-p_1)_\nu\delta_{\rho\mu}\Big].
+g_s f_{abc}\Big[(p_1-p_2)_\rho\delta_{\imath\jmath}+(p_2-p_3)_\imath\delta_{\jmath\rho}+(p_3-p_1)_\jmath\delta_{\rho\imath}\Big].
 $$
 It is linear in $g_s$, antisymmetric in colour and satisfies Bose symmetry. Flipping $g_s\to-g_s$ flips it.
 
@@ -28,7 +28,7 @@ It is linear in $g_s$, antisymmetric in colour and satisfies Bose symmetry. Flip
 It is proportional to $-ig_s^2$ times three $f f$ pairings contracted with products of Kronecker deltas. It is even in $g_s$ and carries no derivatives.
 
 ### 4. Why the photon has no self-coupling
-$F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ is linear in $A$, so $F_{\mu\nu}F_{\mu\nu}$ is quadratic; there is no cubic or quartic photon term. A term $(A_\mu A_{\mu})^2$ is not gauge invariant. There is no mixed $A\,G\,G$ term because the colour factor would need a singlet in the adjoint, and none exists.
+$F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$ is linear in $A$, so $F_{\imath\jmath}F_{\imath\jmath}$ is quadratic; there is no cubic or quartic photon term. A term $(A_\imath A_{\imath})^2$ is not gauge invariant. There is no mixed $A\,G\,G$ term because the colour factor would need a singlet in the adjoint, and none exists.
 
 ### 5. Loop-induced photon interactions
 The photon does self-interact through a charged-fermion loop: the Euler–Heisenberg effective Lagrangian contains terms quartic in $F$ with coefficient proportional to $(2\pi\alpha_u)^{2}/m^4$. This is a higher-dimension effective operator, not a missing dimension-four term.
@@ -51,7 +51,7 @@ The full article expands both curvature squares term by term, gives the colour t
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The non-abelian curvature $G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s f_{abc}G_{b,\mu} G_{c,\nu}$ contains one term linear in the coupling. Squaring it produces $\partial G\,\partial G$ (the inverse propagator), a cross term $2\partial G\,g_s f G G$ with one derivative and one gluon self-vertex, and a term $g_s^2 f f G G G G$ giving the four-gluon vertex.
+**Derivation snapshot.** The non-abelian curvature $G_{a,\imath\jmath}=\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath}+g_s f_{abc}G_{b,\imath} G_{c,\jmath}$ contains one term linear in the coupling. Squaring it produces $\partial G\,\partial G$ (the inverse propagator), a cross term $2\partial G\,g_s f G G$ with one derivative and one gluon self-vertex, and a term $g_s^2 f f G G G G$ giving the four-gluon vertex.
 
 **Counting check.** The gauge self-interaction list is: gluon triple vertex $\sim g_s f_{abc}$, gluon quartic vertex $\sim g_s^2$, and no photon triple or quartic vertex.
 

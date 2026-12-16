@@ -12,7 +12,7 @@
 
 1. **Vacuum.** $H_0=(0,v/\sqrt2)^T$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$.
 2. **Mass matrix.** The scalar kinetic term gives $M_W^2=\hat g^2v^2/4$ and neutral matrix $\propto\begin{pmatrix}g^2&-gg_{\mathrm Y}\\-gg_{\mathrm Y}&g_{\mathrm Y}^2\end{pmatrix}$, with eigenvalues $0$ and $(\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$.
-3. **Photon and $Z$.** $A_\mu=\sin\theta_W W_{3,\mu}+\cos\theta_W B_\mu$ is massless; $Z_\mu=\cos\theta_W W_{3,\mu}-\sin\theta_W B_\mu$ has $M_Z=M_W/\cos\theta_W$.
+3. **Photon and $Z$.** $A_\imath=\sin\theta_W W_{3,\imath}+\cos\theta_W B_\imath$ is massless; $Z_\imath=\cos\theta_W W_{3,\imath}-\sin\theta_W B_\imath$ has $M_Z=M_W/\cos\theta_W$.
 4. **Custodial relation.** $\rho=M_W^2/(M_Z^2\cos^2\theta_W)=1$ at tree level.
 5. **Degrees of freedom.** $12=4\times2+4$ before and $3\times3+2+1=12$ after; the three Goldstones are eaten by $W_{\pm}$ and $Z$.
 

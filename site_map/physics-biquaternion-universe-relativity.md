@@ -50,13 +50,13 @@
 
 <a href="../articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders</a>
 
-<a href="../articles_physics/the-n-regular-spectrally-regular-sector-apotent-elements.html">The N-Regular, Spectrally Regular Sector: Apotent Elements (mass in motion)</a>
+<a href="../articles_physics/the-n-regular-spectrally-regular-sector-apotent-elements.html">The N-Regular, Spectrally Regular Sector: Apotent Elements</a>
 
-<a href="../articles_physics/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html">The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (the rest frame and the exceptional point)</a>
+<a href="../articles_physics/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html">The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements</a>
 
-<a href="../articles_physics/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html">The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime)</a>
+<a href="../articles_physics/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html">The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements</a>
 
-<a href="../articles_physics/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html">The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (the vacuum and the ladder)</a>
+<a href="../articles_physics/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html">The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements</a>
 
 <a href="../articles_physics/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Null Field and the Ladder</a>
 
@@ -172,9 +172,23 @@
 
 <a href="../articles_physics/the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate.html">The SO(4) Route to the Euclidean Frame: An Alternative to the Imaginary Time Coordinate</a>
 
-### The Lorentz Transformation on the Material Sector
+### Biquaternion Universe Relativity in the Material Sector
 
-#### The arena and its shell
+#### The Spectral Strata and the N Norm in the Material Sector
+
+<a href="../articles_physics/introduction-to-the-spectral-strata-and-the-n-norm-in-the-material-sector.html">Introduction to the Spectral Strata and the N Norm in the Material Sector</a>
+
+<a href="../articles_physics/the-n-regular-spectrally-regular-sector-in-the-material-sector-mass-in-motion.html">The N-Regular, Spectrally Regular Sector in the Material Sector: Mass in Motion</a>
+
+<a href="../articles_physics/the-n-regular-spectrally-degenerate-sector-in-the-material-sector-mass-at-rest.html">The N-Regular, Spectrally Degenerate Sector in the Material Sector: Mass at Rest</a>
+
+<a href="../articles_physics/the-n-degenerate-spectrally-regular-sector-in-the-material-sector-massless-in-motion.html">The N-Degenerate, Spectrally Regular Sector in the Material Sector: Massless in Motion</a>
+
+<a href="../articles_physics/the-n-degenerate-spectrally-degenerate-sector-in-the-material-sector-the-vacuum.html">The N-Degenerate, Spectrally Degenerate Sector in the Material Sector: The Vacuum</a>
+
+#### The Lorentz Transformation on the Material Sector
+
+##### The arena and its shell
 
 <a href="../articles_physics/paravectors-and-the-geometry-of-spacetime.html">Paravectors and the Geometry of Spacetime</a>
 
@@ -184,13 +198,13 @@
 
 <a href="../articles_physics/the-invariant-measure-on-the-mass-shell.html">The Invariant Measure on the Mass Shell</a>
 
-#### The objects on the arena
+##### The objects on the arena
 
 <a href="../articles_physics/the-field-strength-as-the-sum-of-two-self-dual-halves.html">The Field Strength as the Sum of Two Self-Dual Halves: $(1,0)\oplus(0,1)$</a>
 
 <a href="../articles_physics/the-dirac-pair-and-the-mass-term.html">The Dirac Pair and the Mass Term</a>
 
-#### The observer's frame
+##### The observer's frame
 
 <a href="../articles_physics/velocity-space-as-hyperbolic-geometry-in-biquaternionic-form.html">Velocity Space as Hyperbolic Geometry in Biquaternionic Form</a>
 
@@ -198,7 +212,7 @@
 
 <a href="../articles_physics/the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase.html">The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase</a>
 
-#### The observer's measurements
+##### The observer's measurements
 
 <a href="../articles_physics/the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form.html">The Relativistic Exchange of Information and Clock Synchronisation in Biquaternionic Form</a>
 
@@ -206,7 +220,7 @@
 
 <a href="../articles_physics/length-contraction-and-time-dilation-projections-not-deformations.html">Length Contraction and Time Dilation: Projections, Not Deformations</a>
 
-#### What the group classifies
+##### What the group classifies
 
 <a href="../articles_physics/the-poincare-group-and-the-biquaternion-frame.html">The Poincaré Group and the Biquaternion Frame</a>
 
@@ -216,7 +230,7 @@
 
 <a href="../articles_physics/the-little-group-of-a-null-momentum-e2.html">The Little Group of a Null Momentum: $E(2)$</a>
 
-#### The motion
+##### The motion
 
 <a href="../articles_physics/relativistic-mechanics-in-biquaternionic-form.html">Relativistic Mechanics in Biquaternionic Form</a>
 
@@ -228,7 +242,7 @@
 
 <a href="../articles_physics/the-relativistic-central-force-problem-in-biquaternionic-form.html">The Relativistic Central Force Problem in Biquaternionic Form</a>
 
-#### The exercises
+##### The exercises
 
 <a href="../articles_physics/exercise-boosting-a-four-velocity-and-rapidity-composition.html">Exercise: Boosting a Four-Velocity and Rapidity Composition</a>
 
@@ -240,9 +254,23 @@
 
 <a href="../articles_physics/exercise-the-relativistic-kinematics-of-a-two-body-decay.html">Exercise: The Relativistic Kinematics of a Two-Body Decay</a>
 
-### The Lorentz Transformation on the Informational Sector
+### Biquaternion Universe Relativity in the Informational Sector
 
-#### Observables, states and forms
+#### The Spectral Strata and the N Norm in the Informational Sector
+
+<a href="../articles_physics/introduction-to-the-spectral-strata-and-the-n-norm-in-the-informational-sector.html">Introduction to the Spectral Strata and the N Norm in the Informational Sector</a>
+
+<a href="../articles_physics/the-n-regular-spectrally-regular-sector-in-the-informational-sector-mixed-and-polarised-states.html">The N-Regular, Spectrally Regular Sector in the Informational Sector: Mixed and Polarised States</a>
+
+<a href="../articles_physics/the-n-regular-spectrally-degenerate-sector-in-the-informational-sector-the-maximally-mixed-state.html">The N-Regular, Spectrally Degenerate Sector in the Informational Sector: The Maximally Mixed State</a>
+
+<a href="../articles_physics/the-n-degenerate-spectrally-regular-sector-in-the-informational-sector-pure-states.html">The N-Degenerate, Spectrally Regular Sector in the Informational Sector: Pure States</a>
+
+<a href="../articles_physics/the-n-degenerate-spectrally-degenerate-sector-in-the-informational-sector-the-zero-element.html">The N-Degenerate, Spectrally Degenerate Sector in the Informational Sector: The Zero Element</a>
+
+#### The Lorentz Transformation on the Informational Sector
+
+##### Observables, states and forms
 
 <a href="../articles_physics/states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a>
 
@@ -266,7 +294,7 @@
 
 <a href="../articles_physics/pancharatnams-phase-and-the-polarization-sphere-in-biquaternionic-form.html">Pancharatnam's Phase and the Polarization Sphere in Biquaternionic Form</a>
 
-#### The action on the ball
+##### The action on the ball
 
 <a href="../articles_physics/the-wigner-rotation-in-a-single-state-and-in-a-traced-pair.html">The Wigner Rotation in a Single State and in a Traced Pair</a>
 
@@ -274,7 +302,7 @@
 
 <a href="../articles_physics/the-informational-reading-of-the-wigner-angle.html">The Informational Reading of the Wigner Angle</a>
 
-#### The comparison and the open programme
+##### The comparison and the open programme
 
 <a href="../articles_physics/two-readings-of-one-transformation-a-comparison.html">Two Readings of One Transformation: A Comparison</a>
 

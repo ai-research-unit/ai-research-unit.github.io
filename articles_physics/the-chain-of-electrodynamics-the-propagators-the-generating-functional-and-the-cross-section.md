@@ -156,24 +156,24 @@ counts the first case.
 The photon propagator is the inverse of the quadratic Maxwell operator,
 
 $$
-D_{\mu\nu}(k)=\frac{-i}{k^{2}+i\epsilon}\left(\delta_{\mu\nu}-(1-\xi)\frac{k_\mu k_\nu}{k^{2}}\right),
+D_{\imath\jmath}(k)=\frac{-i}{k^{2}+i\epsilon}\left(\delta_{\imath\jmath}-(1-\xi)\frac{k_\imath k_\jmath}{k^{2}}\right),
 $$
 
-with $\xi$ the gauge parameter and $\delta_{\mu\nu}$ the unit metric. The fermion propagator is the inverse of the free
+with $\xi$ the gauge parameter and $\delta_{\imath\jmath}$ the unit metric. The fermion propagator is the inverse of the free
 Dirac operator,
 
 $$
-S(p)=\frac{i}{i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m+i\epsilon}.
+S(p)=\frac{i}{i\sum_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m+i\epsilon}.
 $$
 
 **The two are the same statement.** Each is a solution of $K(k)D(k)=-i$, with $K$ the quadratic operator: for the
-photon, the gauge-fixed $k^{2}\delta_{\mu\nu}-(1-1/\xi)k_\mu k_\nu$, and for the fermion, $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m$. The
+photon, the gauge-fixed $k^{2}\delta_{\imath\jmath}-(1-1/\xi)k_\imath k_\jmath$, and for the fermion, $i\sum_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m$. The
 poles are the masses, $k^{2}=0$ and $p^{2}=m^{2}$, and the residues are the fields' normalisations. A rung that only
 states inverses is a rung with no dynamics in it.
 
 **The gauge parameter.** $\xi$ is a choice of representative and not a parameter of the theory. Physical amplitudes
 are independent of it when the external photons are transverse and the current is conserved, which is the Ward
-identity read at the propagator. The dependence is confined to the term proportional to $k_\mu k_\nu$, and a conserved
+identity read at the propagator. The dependence is confined to the term proportional to $k_\imath k_\jmath$, and a conserved
 current annihilates it. [The Two Propagators](the-two-propagators-of-electrodynamics-the-photon-gauge-parameter-and-the-dirac-inverse.html)
 carries the two inverses and the scalar's.
 
@@ -348,7 +348,7 @@ theorem's imaginary part.
 | $Z[J,\bar\eta,\eta]$ | the generating functional with two sources |
 | $W$ | the connected functional, $-i\ln(Z/Z[0])$ |
 | $\Gamma$ | the effective action, the Legendre transform of $W$ |
-| $D_{\mu\nu}(k)$ | the photon propagator, gauge parameter $\xi$ |
+| $D_{\imath\jmath}(k)$ | the photon propagator, gauge parameter $\xi$ |
 | $S(p)$ | the Dirac propagator |
 | $\mathcal M$ | the invariant amplitude |
 | $Z_i$ | the external leg's wavefunction normalisation |

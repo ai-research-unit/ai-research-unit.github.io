@@ -102,161 +102,11 @@ The same count runs through the other sector, and it needs the same care. One eq
 
 ## The Four Strata on the Material Slice
 
-**Theorem (the four intersections).** On $\mathbb{B}_{\Phi}$ the four sectors meet in the following sets:
-
-$$
-\Sigma_{11}\cap\mathbb{B}_{\Phi}=\{i p_0e_t+\vec p:\vec p\neq0,\ p_0^{2}\neq\lvert\vec p\rvert^{2}\},
-$$
-
-$$
-\Sigma_{10}\cap\mathbb{B}_{\Phi}=\{i p_0e_t:p_0\neq0\},
-$$
-
-$$
-\Sigma_{01}\cap\mathbb{B}_{\Phi}=\{i p_0e_t+\vec p:\vec p\neq0,\ p_0^{2}=\lvert\vec p\rvert^{2}\},
-$$
-
-$$
-\Sigma_{00}\cap\mathbb{B}_{\Phi}=\{0\}.
-$$
-
-*Proof.* The conditions are $N\neq0$ and $B^{2}\neq0$ read through the two displayed forms. $B^{2}=\lvert\vec p\rvert^{2}$ vanishes exactly when $\vec p=0$, and $N=0$ is $\lvert\vec p\rvert^{2}=p_0^{2}$. The four combinations of the two truth values give the four displays, and the origin is the only point at which both fail.
-
-Each intersection has a name, a dimension and a spectrum, and the four are stated in order.
-
-### The Open Stratum $\Sigma_{11}$
-
-**The set.** The condition is $\vec p\neq0$ and $p_0^{2}\neq\lvert\vec p\rvert^{2}$. It is the complement of the union of the light cone $\lvert\vec p\rvert=\lvert p_0\rvert$ and the rest line $\vec p=0$. Both are closed with empty interior, so the complement is open and dense in the slice, and it has real dimension four.
-
-**The two branches.** The norm does not vanish on this stratum, and it changes sign inside it. The branch $N<0$ is $p_0^{2}>\lvert\vec p\rvert^{2}$, the timelike branch; the branch $N>0$ is $p_0^{2}<\lvert\vec p\rvert^{2}$, the spacelike one. The two branches are one sector because the partition asks two yes-or-no questions and both branches answer yes to both. The cone separates them inside the cell, and the cone is not a wall of the partition.
-
-**Witnesses.** The element $2ie_t+\vec e_x$ has $N=-3$ and $B^{2}=1$: timelike, with $E=2$, $\lvert\vec p\rvert=1$ and $m=\sqrt3$. The element $ie_t+2\vec e_x$ has $N=3$ and $B^{2}=4$: spacelike, with proper length $\sqrt3$. The two are in one sector and in different branches.
-
-**The spectrum.** For real $p_0$ and real $\vec p$ the characteristic polynomial is $\zeta^{2}-2Q_t\zeta+N$ with $Q_t=i p_0$. Its discriminant is $-4\lvert\vec p\rvert^{2}$, and the roots are
-
-$$
-\eta_{\pm}=i\left(p_0\pm\lvert\vec p\rvert\right).
-$$
-
-They are distinct, non-zero and purely imaginary, and their product is $N$. The name of the sector in the potency vocabulary is **apotent**: the element has no potency, because no non-zero multiple of it is an idempotent, a unipotent or a nilpotent.
-
-**The physical interpretation.** The stratum is the set of four-momenta that are off the cone and in motion. On the timelike branch the modulus is the mass, $m^{2}=-N$; on the spacelike branch the same modulus is the proper length, $\ell^{2}=N$. Both are readings of one cell, and the cell alone does not choose between them.
-
-### The Rest Line $\Sigma_{10}$
-
-**The set.** The condition is $\vec p=0$ and $p_0\neq0$. The intersection is the line $\mathbb{R}(ie_t)$ with its origin removed, of real dimension one.
-
-**The spectrum.** With $\vec p=0$ the discriminant vanishes and
-
-$$
-\eta_{\pm}=i p_0
-$$
-
-is a double root. The element is $Q_tu$ with $u$ unipotent, $(u-e_t)^{2}=0$, and the shape is reached at the potency $1/Q_t$. The coefficient is $Q_t$, the eigenvalue $ip_0$, and the spectrum is $\{ip_0,ip_0\}$.
-
-**The absence of a Jordan part.** The sector $\Sigma_{10}$ has a second, complex face, the Jordan stratum of elements $Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}$ a non-zero pure nilpotent. That face lies on no real slice, because a real spatial vector is isotropic only when it vanishes. On the material slice the sector is the scalar line alone.
-
-**The physical interpretation.** The line is the rest frame. A four-momentum at rest has no spatial part, so its only datum is the energy, which is free along the line: the line is a line and not a point. The two modes of the element coincide, which is the spectral statement that there is no motion to separate them.
-
-### The Light Cone Minus the Apex $\Sigma_{01}$
-
-**The set.** The condition is $p_0^{2}=\lvert\vec p\rvert^{2}$ and $\vec p\neq0$. Writing $\vec p=p_0\vec n$ with $\lvert\vec n\rvert=1$,
-
-$$
-\Sigma_{01}\cap\mathbb{B}_{\Phi}=\{i p_0(e_t+\vec n):p_0\neq0,\ \lvert\vec n\rvert=1\},
-$$
-
-of real dimension three: one for $p_0$ and two for the direction. The condition is homogeneous, the two signs of $p_0$ give the two nappes, and fixing $\lvert p_0\rvert$ leaves a two-sphere.
-
-**The spectrum.** There $Q_t=i p_0$ and $N=0$, so the characteristic polynomial is $\zeta(\zeta-2ip_0)$ and
-
-$$
-\eta_+=2ip_0,\qquad \eta_-=0.
-$$
-
-The coefficient is $2Q_t$, the potency is $1/(2Q_t)$, and the idempotent is
-
-$$
-\tilde\Pi_{\mathrm{id}}=\frac{\tilde P_\Phi}{2Q_t}=\tfrac12\left(e_t-i\vec n\right).
-$$
-
-It satisfies $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}^{*}=\tilde\Pi_{\mathrm{id}}$, so the projector of a material null momentum is Hermitian and lies in the other sector.
-
-**Three sizes of the same word.** The stratum has dimension three. A ray, a null momentum with a fixed direction and an arbitrary energy, is the half-line $\{i p_0(e_t+\vec n):p_0>0\}$, of dimension one. A momentum with a fixed energy and direction is a point. The direction alone is a point of the two-sphere. The word *light ray* names the line, and the line is the stratum with the direction fixed, not the stratum.
-
-**The physical interpretation.** The stratum is the set of massless four-momenta. The energy and the direction are its coordinates, and no further datum is present. Masslessness is not derived here: the algebra carries the stratum and does not select which elements of it are realised.
-
-### The Apex $\Sigma_{00}$
-
-**The set.** The two conditions together give $\vec p=0$ and $p_0=0$, that is the origin, of real dimension zero.
-
-**The spectrum.** Both eigenvalues vanish, and the element is nilpotent: $0^{2}=0$.
-
-**What the complex algebra adds.** The sector $\Sigma_{00}$ is not a point on the algebra. It is the nilpotent cone, of real dimension four: the scalar coordinate vanishes and the complex vector part is isotropic. The material slice meets that cone only at the origin, because a real vector of square-zero length is the zero vector. The rest of the sector is complex, and the section on nullness reads it.
-
-**The physical interpretation.** The origin is the zero four-momentum. An element that is on the cone and without direction is the zero momentum, and a massless particle at rest is that element. The cell is not a state and not a particle.
-
-**The four intersections in one table.**
-
-| sector | condition on $(p_0,\vec p)$ | set | real dimension | spectrum |
-| --- | --- | --- | --- | --- |
-| $\Sigma_{11}$ | $\vec p\neq0$, $p_0^{2}\neq\lvert\vec p\rvert^{2}$ | off the cone and the rest line, open and dense | $4$ | $\{i(p_0+\lvert\vec p\rvert),i(p_0-\lvert\vec p\rvert)\}$ |
-| $\Sigma_{01}$ | $\vec p\neq0$, $p_0^{2}=\lvert\vec p\rvert^{2}$ | light cone without the apex | $3$ | $\{2ip_0,0\}$ |
-| $\Sigma_{10}$ | $\vec p=0$, $p_0\neq0$ | rest line without the origin | $1$ | $\{ip_0,ip_0\}$ |
-| $\Sigma_{00}$ | $\vec p=0$, $p_0=0$ | the origin | $0$ | $\{0,0\}$ |
-
-**The checks.** The numbers were obtained in NumPy, on the $4\times4$ matrices of left multiplication, with elements drawn from a normal generator at a fixed seed and spectra compared after sorting by value. One hundred elements drawn with real normal coordinates satisfied the two identities of the slice to zero. One hundred elements constructed in each stratum reproduced the four spectra to $4.4\times10^{-15}$. One hundred null momenta gave idempotent Hermitian projectors to $1.1\times10^{-16}$. One hundred random draws of the slice all fell in $\Sigma_{11}$, as an open dense set must.
+The material partition is read in [Introduction to the Spectral Strata and the N Norm in the Material Sector](introduction-to-the-spectral-strata-and-the-n-norm-in-the-material-sector.html). The four companion articles read the four cells: [the open stratum](the-n-regular-spectrally-regular-sector-in-the-material-sector-mass-in-motion.html), [the rest line](the-n-regular-spectrally-degenerate-sector-in-the-material-sector-mass-at-rest.html), [the light cone](the-n-degenerate-spectrally-regular-sector-in-the-material-sector-massless-in-motion.html) and [the apex](the-n-degenerate-spectrally-degenerate-sector-in-the-material-sector-the-vacuum.html).
 
 ## The State Slice: The Same Cells Inside the Bloch Ball
 
-The full informational slice $\mathbb{B}_{\Psi}$ is four real dimensional, and its four sectors have the same dimensions as on the material slice, $4$, $3$, $1$ and $0$. A state is a further element of that slice: a positive Hermitian element of unit trace. The trace and the norm are read with the trace written $2h_t$ and the vector part written $i\vec h$, so the normalization is $h_t=\tfrac12$ and the state is
-
-$$
-\tilde{Ϛ}_\Psi=\tfrac12\left(e_t+i\vec s\right),\qquad \lvert\vec s\rvert\le1,
-$$
-
-where $\vec s=2\vec h$ is the Bloch vector. The normalization costs one real dimension, and it removes $\Sigma_{00}$ with it, because the zero element has trace zero. The state slice therefore has real dimension three and carries three of the four cells. Substituting in the two forms,
-
-$$
-N=\tfrac14\left(1-\lvert\vec s\rvert^{2}\right),\qquad B^{2}=-\tfrac14\lvert\vec s\rvert^{2}.
-$$
-
-The two predicates therefore read the radius of the ball and its vanishing, and the cells below are cells of the state slice and not of the full informational one.
-
-### The Interior: Mixed and Polarised
-
-**The set.** $0<\lvert\vec s\rvert<1$ on the state slice. The norm is positive and $B^{2}$ is negative, so the state is in $\Sigma_{11}$. It has two distinct real eigenvalues, $\tfrac12(1\pm\lvert\vec s\rvert)$, and it is invertible.
-
-**The reading.** The state is mixed and it has a direction. The direction is the polarisation axis, and the radius is the degree of polarisation. The linear entropy is $S_{\mathrm{lin}}=2N=\tfrac12(1-\lvert\vec s\rvert^{2})$, which rises from zero at the boundary to its maximum at the centre.
-
-### The Centre: Maximally Mixed
-
-**The set.** $\vec s=0$ on the state slice. The element is $\tfrac12e_t$, with $N=\tfrac14$ and $B^{2}=0$, so it is in $\Sigma_{10}$.
-
-**The reading.** The state has no direction. Its two eigenvalues coincide at $\tfrac12$, its linear entropy is $\tfrac12$, and it is the unique state invariant under the whole rotation group. The sector is the one that answers *no direction* and *invertible* at once.
-
-### The Boundary: Pure
-
-**The set.** $\lvert\vec s\rvert=1$ on the state slice. The norm vanishes and $B^{2}=-\tfrac14$, so the state is in $\Sigma_{01}$. It is an idempotent, $\tilde{Ϛ}_\Psi^{2}=\tilde{Ϛ}_\Psi$, and its spectrum is $\{1,0\}$: the full slice would give $\{2h_t,0\}$, and the normalization $h_t=\tfrac12$ is what turns it into $\{1,0\}$.
-
-**The reading.** The state is pure, its linear entropy is zero, and it is the boundary of the ball. The vanishing of the norm is the vanishing of the impurity, which is the same equation that gave the light cone on the other slice.
-
-### The Apex: The Zero Element
-
-**The set.** $\vec s=0$ and $h_t=0$, that is the zero element. It lies in $\Sigma_{00}$ and it is not a state, because its trace is zero and its norm is zero.
-
-**The reading.** The cell exists on the full informational slice and is cut out of the state slice by the normalization, which is the one real condition $h_t=\tfrac12$. The state slice carries three of the four cells and not the fourth.
-
-**The three cells of the state slice, in the canonical order.**
-
-| sector | set on the state slice | real dimension | spectrum |
-| --- | --- | --- | --- |
-| $\Sigma_{11}$ | $0<\lvert\vec s\rvert<1$, the interior | $3$ | $\{\tfrac12(1+\lvert\vec s\rvert),\tfrac12(1-\lvert\vec s\rvert)\}$ |
-| $\Sigma_{01}$ | $\lvert\vec s\rvert=1$, the boundary sphere | $2$ | $\{1,0\}$ |
-| $\Sigma_{10}$ | $\vec s=0$, the centre | $0$ | $\{\tfrac12,\tfrac12\}$ |
-| $\Sigma_{00}$ | empty on the slice | — | — |
-
-**The thermal path.** The Gibbs state of a Hamiltonian with vector part $\vec h_\Psi$ has $\vec s=-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$. At $\beta=0$ it is the centre, in $\Sigma_{10}$; at every finite positive $\beta$ it is in the interior, in $\Sigma_{11}$; and it approaches the boundary as $\beta\to\infty$ without reaching it. One thermal family therefore starts in one cell, crosses a second and approaches a third, and the three cells are the three names the sector table gives the three positions.
+The informational partition is read in [Introduction to the Spectral Strata and the N Norm in the Informational Sector](introduction-to-the-spectral-strata-and-the-n-norm-in-the-informational-sector.html). The four companion articles read the four cells: [the interior](the-n-regular-spectrally-regular-sector-in-the-informational-sector-mixed-and-polarised-states.html), [the centre](the-n-regular-spectrally-degenerate-sector-in-the-informational-sector-the-maximally-mixed-state.html), [the boundary](the-n-degenerate-spectrally-regular-sector-in-the-informational-sector-pure-states.html) and [the apex](the-n-degenerate-spectrally-degenerate-sector-in-the-informational-sector-the-zero-element.html).
 
 ## The Two Readings in One Table
 
@@ -431,7 +281,7 @@ The boundary. Nothing here forbids a physical process from changing the type of 
 
 ## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the direction of a null momentum, and the projection read is the stratum. The two future rays along that axis are $i\tilde\Pi_{\mathrm{id},\pm}$, with four-vectors $\tfrac12(1,\mp\vec u_{\mathrm r})$; the momentum is the ray $\tfrac12(1,+\vec u_{\mathrm r})=i\tilde\Pi_{\mathrm{id},-}$ up to the energy, and the stratum is the same for both signs of the ray, because a ray and its opposite are two lines in one stratum; the ray's sign is the projector's index and the stratum is not read from it. The identity of the two rays with the two projectors is derived in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html).
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the direction of a null momentum, and the projection read is the stratum. The two future rays along that axis are the null elements $\tilde{\mathcal L}_{\Phi,\pm}=i\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(i e_t\mp\vec u_{\mathrm r})$, with vanishing natural norm; the momentum is the ray $\tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},-}$ up to the energy, and the stratum is the same for both signs of the ray, because a ray and its opposite are two lines in one stratum; the ray's sign is the projector's index and the stratum is not read from it. The identity of the two rays with the two projectors is derived in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html).
 
 ### The Declared Direction
 
@@ -479,12 +329,12 @@ The four sectors of the material slice have dimensions $4$, $3$, $1$ and $0$, in
 ## Further Reading
 
 - [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the partition on the complex algebra, the dimensions $8$, $6$, $6$, $4$ and the material share of each sector.
-- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime)](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the stratum $\Sigma_{01}$ on the material slice, its real dimension three and the Hermitian projector of a null momentum.
+- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the stratum $\Sigma_{01}$ on the material slice, its real dimension three and the Hermitian projector of a null momentum.
 - [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html), for the norm as the modulus, the branch of the square root and the invertibility wall.
 - [Four-Vectors and the Interval](four-vectors-and-the-interval.html), for the four-momentum on the material slice, its spectrum and the eigenprojectors in the other sector.
 - [The Mass Shell and the Scalar Part](the-mass-shell-and-the-scalar-part.html), for one polynomial read as a mass on one slice and as an impurity on the other.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the state slice, the Bloch ball and the linear entropy as the norm.
-- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (the vacuum and the ladder)](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html), for the nilpotent cone, the apex and the separation of nullness from radiation.
+- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html), for the nilpotent cone, the apex and the separation of nullness from radiation.
 - [The Photon in Biquaternionic Form](the-photon-in-biquaternionic-form.html), for what the algebra supplies of the photon and what it does not.
 - [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Light Cone as a Zero-Divisor Cone](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone-in-the-biquaternion-algebra-the-light-cone.html), for the cone as the boundary of invertibility on the material slice.
 - [The Biquaternion Algebra as a JB-Algebra](../articles_maths/the-biquaternion-algebra-as-a-jb-algebra.html), for the cone of squares of the Hermitian sector and the positivity that the state slice uses.

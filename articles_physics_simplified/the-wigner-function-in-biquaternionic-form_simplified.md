@@ -50,7 +50,7 @@ The scalar part is written because the two orderings of the quaternionic product
 Temporal slot. With $E=-\partial S_{\tilde\Xi}/\partial r'_t$ and $\gamma=E/m$ the boost factor, the temporal slot of the current is imaginary ($v_{\Phi,t}=i\gamma$), so
 
 $$
-\int d^{3}p\;E\tilde W_\Xi=E\rho_{\mathrm{num}}=-i\,m\,J_{\Phi,t},\qquad \int d^{3}p\;\Bigl(E,\vec p\Bigr)\tilde W_\Xi=m\bigl(-iJ_{\Phi,t},\vec j\bigr),
+\int d^{3}p\;E\tilde W_\Xi=E\rho_{\mathrm{num}}=-i\,m\,J_{\Phi,t},\qquad \int d^{3}p\;\vec p\,\tilde W_\Xi=m\,\vec j,
 $$
 
 the four-current with the $i$ where the letters put it: the spatial moment is the current density times the mass, the temporal moment the same quantity with the temporal slot's $i$ restored.

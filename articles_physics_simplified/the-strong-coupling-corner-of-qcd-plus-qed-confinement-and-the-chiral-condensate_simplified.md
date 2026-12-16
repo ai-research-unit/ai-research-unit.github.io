@@ -35,8 +35,8 @@ The photon is massless, colour-singlet and weakly coupled; it produces $\pi_{0}\
 
 ### 4. Trace anomaly and condensates
 $$
-\langle\theta_{\mu,\mu}\rangle
-=\frac{\beta(g_s)}{2g_s}\langle G_{a,\mu\nu}G_{a,\mu\nu}\rangle+\cdots,
+\langle\theta_{\imath,\imath}\rangle
+=\frac{\beta(g_s)}{2g_s}\langle G_{a,\imath\jmath}G_{a,\imath\jmath}\rangle+\cdots,
 \qquad
 \langle(\alpha_s/\pi)G^2\rangle\sim(3.9212\times10^{-22})^4,
 $$

@@ -17,8 +17,8 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{BE}}
-=-\frac14 F_{a,\mu\nu}F_{a,\mu\nu}-\frac14 B_{\mu\nu}B_{\mu\nu}
-+(D_\mu H)^{\dagger}(D_{\mu} H)
+=-\frac14 F_{a,\imath\jmath}F_{a,\imath\jmath}-\frac14 B_{\imath\jmath}B_{\imath\jmath}
++(D_\imath H)^{\dagger}(D_{\imath} H)
 +\mu^2 H^{\dagger}H-\lambda (H^{\dagger}H)^2 ,
 \qquad
 (g,\,g_{\mathrm Y},\,v,\,m_h)\ \text{or}\ (e,\,\theta_W,\,v,\,m_h)\;}
@@ -58,7 +58,7 @@ What the category keeps in common with the Standard Model is the complete electr
 
 ## How the Projection Is Carried Out
 
-The projection begins from the dimension-four electroweak density and removes entire blocks rather than individual coefficients. The gauge block is first restricted to the four connections of $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$: the three $W_{a,\mu}$ and the hypercharge connection $B_\mu$. Because a curvature square is positive and the connection is real, the kinetic terms $-\tfrac14F_{a,\mu\nu}F_{a,\mu\nu}$ and $-\tfrac14B_{\mu\nu}B_{\mu\nu}$ are the only gauge-invariant dimension-four operators built from the connections alone. The scalar block is the single complex doublet $H$ with hypercharge $Y_{\mathrm{hch}}=\tfrac12$ and the two potential invariants $H^\dagger H$ and $(H^\dagger H)^2$.
+The projection begins from the dimension-four electroweak density and removes entire blocks rather than individual coefficients. The gauge block is first restricted to the four connections of $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$: the three $W_{a,\imath}$ and the hypercharge connection $B_\imath$. Because a curvature square is positive and the connection is real, the kinetic terms $-\tfrac14F_{a,\imath\jmath}F_{a,\imath\jmath}$ and $-\tfrac14B_{\imath\jmath}B_{\imath\jmath}$ are the only gauge-invariant dimension-four operators built from the connections alone. The scalar block is the single complex doublet $H$ with hypercharge $Y_{\mathrm{hch}}=\tfrac12$ and the two potential invariants $H^\dagger H$ and $(H^\dagger H)^2$.
 
 The deletion of the spin-half block removes, in one step, the twelve species of the Standard Model, their kinetic and current terms, their gauge representations, and their colour multiplicity. With them go the Yukawa matrices, the nine fermion masses, the CKM and PMNS matrices, all mixing angles and phases, and the beta-function terms proportional to Yukawa couplings. The deletion of the colour block removes the eight gluon connections, the colour curvature squared, the colour gauge-fixing and ghost terms, the strong topological term and the colour multiplicity on any would-be matter field. Since no matter fields remain, no colour index can be contracted anywhere in the density.
 
@@ -92,7 +92,7 @@ The category is a particular case, not a replacement. The Standard Model article
 
 The boundary can be checked by counting in three independent ways. First, the gauge sector has four connections: three from $\mathrm{SU}(2)_L$ and one from $\mathrm{U}(1)_Y$; the scalar sector has one complex doublet, four real components. Second, before breaking the vector times two polarisations plus four scalars give twelve real degrees of freedom; after breaking three massive vectors at three polarisations, one massless vector at two and one Higgs give twelve. Third, the broken-basis operator list contains three curvature terms, one scalar kinetic term, one scalar mass, four Higgs–vector interactions and two Higgs self-interactions, with two vector masses appearing as derived rows; the total is eleven pieces or thirteen rows with the masses. All three counts agree with the field content and with the four-parameter ledger.
 
-A fourth check is the absence of a bare vector mass. A term $M^2W_{a,\mu} W_{a,\mu}$ is not invariant under $\mathrm{SU}(2)_L$; the only gauge-invariant source of vector mass is the scalar kinetic term evaluated on the vacuum, which gives $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$. A fifth check is the absence of a gauge-invariant scalar cubic: the only invariant built from one doublet is $H^\dagger H$, and after expanding around the vacuum its cubic and quartic terms are fixed by $\lambda$ and $v$, not independent. These checks do not rely on any spin-half or colour input and therefore characterise the category completely within its stated boundary.
+A fourth check is the absence of a bare vector mass. A term $M^2W_{a,\imath} W_{a,\imath}$ is not invariant under $\mathrm{SU}(2)_L$; the only gauge-invariant source of vector mass is the scalar kinetic term evaluated on the vacuum, which gives $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$. A fifth check is the absence of a gauge-invariant scalar cubic: the only invariant built from one doublet is $H^\dagger H$, and after expanding around the vacuum its cubic and quartic terms are fixed by $\lambda$ and $v$, not independent. These checks do not rely on any spin-half or colour input and therefore characterise the category completely within its stated boundary.
 
 ## Standing and Cross-Links
 
@@ -120,8 +120,8 @@ The category's boundary is therefore sharp: the bosonic electroweak mechanism is
 
 | Symbol | Meaning |
 |---|---|
-| $W_{a,\mu}$, $B_\mu$ | The three $\mathrm{SU}(2)_L$ connections and the hypercharge connection |
-| $F_{a,\mu\nu}$, $B_{\mu\nu}$ | Their curvatures |
+| $W_{a,\imath}$, $B_\imath$ | The three $\mathrm{SU}(2)_L$ connections and the hypercharge connection |
+| $F_{a,\imath\jmath}$, $B_{\imath\jmath}$ | Their curvatures |
 | $H$ | The complex scalar doublet of hypercharge $\tfrac12$ |
 | $g$, $g_{\mathrm Y}$ | The $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $v$, $m_h$ | Vacuum value and physical scalar mass |

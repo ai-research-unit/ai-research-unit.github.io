@@ -9,39 +9,39 @@
 
 ### 1. The three equations
 $$
-D_\mu G_{a,\mu\nu}=g_s J_{a,\nu},\qquad
-\partial_\mu F_{\mu\nu}=e J_{\mathrm{em},\nu},\qquad
+D_\imath G_{a,\imath\jmath}=g_s J_{a,\jmath},\qquad
+\partial_\imath F_{\imath\jmath}=e J_{\mathrm{em},\jmath},\qquad
 (\mathbf D-m_\psi)\psi=0.
 $$
-$D_\mu$ is the covariant derivative with both $g_sT_{a}G_{a,\mu}$ (quarks) and $eQ_\psi A_\mu$ (all charged fermions). There is no scalar equation.
+$D_\imath$ is the covariant derivative with both $g_sT_{a}G_{a,\imath}$ (quarks) and $eQ_\psi A_\imath$ (all charged fermions). There is no scalar equation.
 
 ### 2. The two currents
 The colour current is
 $$
-J_{a,\nu}=\sum_{f=u,d,s,c,b,t}\bar q_f\mathbf{g}_\nu T_{a} q_f,
+J_{a,\jmath}=\sum_{f=u,d,s,c,b,t}\bar q_f\mathbf{g}_\jmath T_{a} q_f,
 $$
 an octet current. The electric current is
 $$
-J_{\mathrm{em},\nu}=\sum_f Q_f\bar q_f\mathbf{g}_\nu q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\nu\ell_\alpha,
+J_{\mathrm{em},\jmath}=\sum_f Q_f\bar q_f\mathbf{g}_\jmath q_f+\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\jmath\ell_\alpha,
 $$
-a colour singlet with $Q_{u,c,t}=+\tfrac23$, $Q_{d,s,b}=-\tfrac13$, $Q_{e,\mu,\tau}=-1$. No weak, axial-gauge or scalar current appears.
+a colour singlet with $Q_{u,c,t}=+\tfrac23$, $Q_{d,s,b}=-\tfrac13$, $Q_{e,\imath,\tau}=-1$. No weak, axial-gauge or scalar current appears.
 
 ### 3. Expanded equations
 $$
-\partial_\mu G_{a,\mu\nu}+g_s f_{abc}G_{b,\mu} G_{c,\mu\nu}=g_s J_{a,\nu},
+\partial_\imath G_{a,\imath\jmath}+g_s f_{abc}G_{b,\imath} G_{c,\imath\jmath}=g_s J_{a,\jmath},
 \qquad
-\partial_\mu F_{\mu\nu}=e J_{\mathrm{em},\nu}.
+\partial_\imath F_{\imath\jmath}=e J_{\mathrm{em},\jmath}.
 $$
-Only the colour equation has the self-interaction term. The identities $D_{[\mu}G_{a,\nu\rho]}=0$ and $\partial_{[\mu}F_{\nu\rho]}=0$ hold identically.
+Only the colour equation has the self-interaction term. The identities $D_{[\imath}G_{a,\jmath\rho]}=0$ and $\partial_{[\imath}F_{\jmath\rho]}=0$ hold identically.
 
 ### 4. Conservation
-Contracting the colour equation with $D_\nu$ and using the Bianchi identity gives
+Contracting the colour equation with $D_\jmath$ and using the Bianchi identity gives
 $$
-D_\nu J_{a,\nu}=0
+D_\jmath J_{a,\jmath}=0
 $$
-(covariant conservation because $D$ acts on the adjoint index). Contracting Maxwell with $\partial_\nu$ gives
+(covariant conservation because $D$ acts on the adjoint index). Contracting Maxwell with $\partial_\jmath$ gives
 $$
-\partial_\nu J_{\mathrm{em},\nu}=0.
+\partial_\jmath J_{\mathrm{em},\jmath}=0.
 $$
 The vector currents have no anomaly; the axial current does.
 
@@ -63,7 +63,7 @@ The full article writes the two field equations, the Dirac equations, the Bianch
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** For the gluon the variation yields $D_\mu G_{a,\mu\nu}=g_s\sum_f\bar q_f\mathbf{g}_\nu T_{a} q_f$, where the covariant divergence contains the commutator term with the potential and the colour current is a quark bilinear only (the lepton carries no colour). For the photon the variation yields $\partial_\mu F_{\mu\nu}=e\sum_f Q_f\bar q_f\mathbf{g}_\nu q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\nu\ell_\alpha$; because the abelian structure constants vanish there is no photon self-interaction in the derivative.
+**Derivation snapshot.** For the gluon the variation yields $D_\imath G_{a,\imath\jmath}=g_s\sum_f\bar q_f\mathbf{g}_\jmath T_{a} q_f$, where the covariant divergence contains the commutator term with the potential and the colour current is a quark bilinear only (the lepton carries no colour). For the photon the variation yields $\partial_\imath F_{\imath\jmath}=e\sum_f Q_f\bar q_f\mathbf{g}_\jmath q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\jmath\ell_\alpha$; because the abelian structure constants vanish there is no photon self-interaction in the derivative.
 
 **Counting check.** The gluon equation has a colour current from quarks only; the photon equation has a total electric current from quarks and charged leptons. There is no lepton colour current and no gluon electric current.
 
@@ -76,7 +76,7 @@ The full article writes the two field equations, the Dirac equations, the Bianch
 Varying the QCD+QED density yields a Yang–Mills equation with the quark colour current, a Maxwell equation with the electric current of six quarks and three charged leptons, and Dirac equations for all nine species. The colour equation has the gluon self-interaction term; the Maxwell equation has none. The colour current is covariantly conserved and the electric current ordinarily conserved. The Bianchi identities hold identically. There is no gauge-boson mass term, no photon self-coupling, no scalar and no weak current.
 
 ## The One-Sentence Version
-The equations are $D_\mu G_{a,\mu\nu}=g_sJ_{a,\nu}$, $\partial_\mu F_{\mu\nu}=eJ_{\mathrm{em},\nu}$ and $(\mathbf D-m_\psi)\psi=0$, with the quark colour current and the electric current of nine charged species.
+The equations are $D_\imath G_{a,\imath\jmath}=g_sJ_{a,\jmath}$, $\partial_\imath F_{\imath\jmath}=eJ_{\mathrm{em},\jmath}$ and $(\mathbf D-m_\psi)\psi=0$, with the quark colour current and the electric current of nine charged species.
 
 ## What This Simplification Omits
 The explicit derivation by varying the action, the detailed index conventions, the discussion of the metric sign rule and the separate abelian/classical limits are compressed. The full article also spells out the Bianchi identities and the current-conservation consistency with the Dirac equations.

@@ -133,7 +133,7 @@ action is dilatation-invariant.
 
 **The symmetry, written.** With every coefficient dimensionless the action is invariant under
 $\Xi(x)\mapsto e^{\omega}\Xi(e^{\omega}x)$, $\xi(x)\mapsto e^{3\omega/2}\xi(e^{\omega}x)$ and
-$A_{\mu}(x)\mapsto e^{\omega}A_{\mu}(e^{\omega}x)$. The invariance is not supplied by $\mathrm{SU}(4)$; the algebra
+$A_{\imath}(x)\mapsto e^{\omega}A_{\imath}(e^{\omega}x)$. The invariance is not supplied by $\mathrm{SU}(4)$; the algebra
 gives no scale symmetry. It is what the two deletions buy.
 
 **Why the identity is not a coincidence of words.** A marginal row is scale-invariant at tree level, row by row. If

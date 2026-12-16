@@ -28,7 +28,7 @@ The received letters, recorded once. The literature writes the off-block source 
 The anomaly is exact and it is a trace.
 
 $$
-T_{\mu,\mu}=\varepsilon-3p=\frac{\beta(g)}{2g}\bigl\langle F_{a,\mu\nu}F_{a,\mu\nu}\bigr\rangle ,
+T_{\imath,\imath}=\varepsilon-3p=\frac{\beta(g)}{2g}\bigl\langle F_{a,\imath\jmath}F_{a,\imath\jmath}\bigr\rangle ,
 $$
 
 the standard statement, and the corpus uses it in the same form at [the primordial vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html). For a conformal sector the right side vanishes and $\varepsilon=3p$; **for this sector it does not**, because the coupling runs, and the running is what makes the condensate possible.
@@ -44,7 +44,7 @@ Three data and one potential, and each is named.
 | datum | what it is | why it is missing |
 |---|---|---|
 | $n_{B}$ | the baryon density, a conserved charge's conjugate | the block chart supplies three labels; the baryon combination is not fixed |
-| $u_{\mu}$ | the flow, the frame's derivative | supplied: the $\mathrm{U}(3)$ frame of the block |
+| $u_{\imath}$ | the flow, the frame's derivative | supplied: the $\mathrm{U}(3)$ frame of the block |
 | $p(n_{B},T)$ | the equation of state | needs the free energy, which needs the zero-temperature subtraction |
 
 The third row is the one that is still missing. A pressure is a difference of partition functions at fixed volume, and below $M_{\mathrm{VR}}$ the vacuum's energy is not computed by the corpus either — [the ledger](the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html) refuses it above VR and nothing supplies it below.

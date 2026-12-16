@@ -72,19 +72,19 @@ where $a'_t=\xi_{\mathrm{scp}}/c$ is the temporal parameter, the scalar potentia
 
 The scalar part $A_0 = i\,a'_t$ is purely imaginary, matching the complex time coordinate $i r'_t$. The vector part $\vec A$ is the ordinary vector potential. The factor of $i$ in $A_0$ is the same factor that appears in the complex time coordinate.
 
-The coordinate representation of $\tilde{A}_{\Phi}$ as a four-vector potential is
+The coefficient representation of $\tilde{A}_{\Phi}$ in the basis is
 
 $$
-\tilde{A}_{\Phi} = \sum_{\imath\in\{t,x,y,z\}} A_{\imath} e_{\imath} \;\longleftrightarrow\; A_{\imath} = (A_0, A_1, A_2, A_3),
+\tilde{A}_{\Phi} = \sum_{\imath\in\{t,x,y,z\}} A_{\imath} e_{\imath},
 $$
 
 with the four $e_{\imath}$ the coefficient basis of *Algebra and Element Conventions*, §*The Base and Its Units*, and
 
 $$
-A_0 = i\,a'_t, \qquad (A_1, A_2, A_3) = \vec A.
+A_0 = i\,a'_t, \qquad A_1\vec e_x+A_2\vec e_y+A_3\vec e_z=\vec A.
 $$
 
-The four-vector representation is a coordinate representation of the biquaternion, not the fundamental object.
+The coefficient display is a coordinate representation of the biquaternion, not the fundamental object.
 
 ## The Biquaternionic Gradient
 
@@ -851,7 +851,7 @@ This is the natural generalization of the $i r'_t$ structure. The electromagneti
 
 ## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit, and reversing the pair is the only discrete freedom. Here the declared axis is the axis of the propagation, which is null, and the projection read is the helicity weight. The two future rays along that axis are $i\tilde\Pi_{\mathrm{id},\pm}$, with four-vectors $\tfrac12(1,\mp\vec u_{\mathrm r})$; in vacuum the wave covector is the ray $\tfrac12(1,+\vec u_{\mathrm r})=i\tilde\Pi_{\mathrm{id},-}$ up to the frequency, so the axis names one ray and its opposite is the other projector. The identity of the two rays with the two projectors is derived in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html).
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit, and reversing the pair is the only discrete freedom. Here the declared axis is the axis of the propagation, which is null, and the projection read is the helicity weight. The two future rays along that axis are the null elements $\tilde{\mathcal L}_{\Phi,\pm}=i\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(i e_t\mp\vec u_{\mathrm r})$, with vanishing natural norm; in vacuum the wave covector is the ray $\tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},-}$ up to the frequency, so the axis names one ray and its opposite is the other projector. The identity of the two rays with the two projectors is derived in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html).
 
 ### The Oriented Orthonormal Basis
 

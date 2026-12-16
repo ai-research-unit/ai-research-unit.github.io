@@ -16,7 +16,7 @@
 
 $$
 \boxed{\;
-\mathcal L_{\text{eff}}\big|_{\mu<M}=\mathcal L_{\text{light}}+\sum_{n\ge 4}\frac{1}{M^{n-4}}\,c_n\,\mathcal O_n,
+\mathcal L_{\text{eff}}\big|_{\imath<M}=\mathcal L_{\text{light}}+\sum_{n\ge 4}\frac{1}{M^{n-4}}\,c_n\,\mathcal O_n,
 \qquad
 g_{i,\text{light}}(M)=g_{i,\text{heavy}}(M)+\frac{1}{16\pi^{2}}\,\Delta_i+\dots
 \;}

@@ -46,7 +46,7 @@ one. The types stay because the seven types are three- and four-point, and rows 
 
 $g_{4}$, $\lambda_{1},\dots,\lambda_{4}$ and the three Yukawa numbers $\lvert y\rvert$, $\lvert y'\rvert$,
 $\arg(y'/y)$ carry no mass dimension. Hence the classical action is invariant under
-$\Xi\mapsto e^{\omega}\Xi$, $\xi\mapsto e^{3\omega/2}\xi$, $A_{\mu}\mapsto e^{\omega}A_{\mu}$,
+$\Xi\mapsto e^{\omega}\Xi$, $\xi\mapsto e^{3\omega/2}\xi$, $A_{\imath}\mapsto e^{\omega}A_{\imath}$,
 $x\mapsto e^{-\omega}x$. This dilatation is accidental: $\mathrm{SU}(4)$ does not supply it, two coefficient
 deletions buy it. The corpus's sentence is exact — the symmetry's breaking is then the whole of the mass story.
 

@@ -23,29 +23,29 @@ continued.
 $$
 \boxed{\;
 \mathcal L_{\mathrm{em}}
-=-\tfrac14 F_{\mu\nu}F_{\mu\nu}
-+\sum_{f\in\mathrm{ch}}-\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}
--2\pi e\sum_{f\in\mathrm{ch}}\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,A_\mu Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}\right)
+=-\tfrac14 F_{\imath\jmath}F_{\imath\jmath}
++\sum_{f\in\mathrm{ch}}-\sum_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}
+-2\pi e\sum_{f\in\mathrm{ch}}\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,A_\imath Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)}\right)
 -\sum_{f\in\mathrm{ch}}m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
 +\mathcal L_{\mathrm{scalar}}\;,\qquad
-\mathcal L_{\mathrm{scalar}}=(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi
+\mathcal L_{\mathrm{scalar}}=(D_\imath\Xi)^{\natural}(D_\imath\Xi)-m_0^{2}\Xi^{\natural}\Xi
 -\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}
 \;}
 $$
 
-with $D_\mu=\partial_\mu+2\pi ieA_\mu$.
+with $D_\imath=\partial_\imath+2\pi ieA_\imath$.
 
 **What it does not do.** It does not vary the density and it does not fix a gauge. The field-equation slot varies, and
 the gauge slot fixes. This article states the object those two slots act on.
 
 ## The Density
 
-**The Maxwell term.** $-\tfrac14F_{\mu\nu}F_{\mu\nu}$ is the curvature squared. In the unit metric and with every
-index low, $F_{\mu\nu}F_{\mu\nu}=2(\vec B\cdot\vec B-\vec E\cdot\vec E)$ in the material chart, and the $-\tfrac14$
-makes the field's energy $\tfrac12(\vec E^2+\vec B^2)$ positive. The coefficient is not free: rescaling $A_\mu$
+**The Maxwell term.** $-\tfrac14F_{\imath\jmath}F_{\imath\jmath}$ is the curvature squared. In the unit metric and with every
+index low, $F_{\imath\jmath}F_{\imath\jmath}=2(\vec B\cdot\vec B-\vec E\cdot\vec E)$ in the material chart, and the $-\tfrac14$
+makes the field's energy $\tfrac12(\vec E^2+\vec B^2)$ positive. The coefficient is not free: rescaling $A_\imath$
 moves it, and the rescaling is fixed by the normalisation of the charge in the covariant derivative.
 
-**The Dirac term.** $-\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)}$ is the free kinetic term, and the interaction is written
+**The Dirac term.** $-\sum_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)}$ is the free kinetic term, and the interaction is written
 separately as the vertex. Written with the covariant derivative the two are one line, which is the form the fields
 slot prints. The split form is the one the diagram slot uses, because the quadratic part and the interaction part must
 be separated before a propagator and a vertex can be read off.
@@ -61,7 +61,7 @@ charge as the fermions in the derivative and adds a second vertex, the seagull, 
 [Scalar Electrodynamics at Tree Level](the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html)
 computes with its sign.
 
-**What is not in the density.** No $A_\mu A_\mu$, no $F^{3}$, no $F^{4}$, no four-fermion term, no magnetic-moment
+**What is not in the density.** No $A_\imath A_\imath$, no $F^{3}$, no $F^{4}$, no four-fermion term, no magnetic-moment
 term. Each absence is the fields slot's theorem, and the density is the list written with coefficients.
 
 ## The Density in the Algebra
@@ -217,15 +217,15 @@ the total derivatives live.
 ## Minimal Coupling Is Forced
 
 Replace the phase of the field by a local one, $\tilde{Ξ}_f\mapsto e^{2\pi iQ_f\Lambda}\tilde{Ξ}_f$. The kinetic term shifts
-by a term in $\partial_\mu\Lambda$, and the shift is cancelled exactly by
+by a term in $\partial_\imath\Lambda$, and the shift is cancelled exactly by
 
 $$
-A_\mu\longmapsto A_\mu-\frac{1}{2\pi e}\partial_\mu\Lambda ,
+A_\imath\longmapsto A_\imath-\frac{1}{2\pi e}\partial_\imath\Lambda ,
 $$
 
-because the derivative $\partial_\mu+2\pi ieA_\mu$ acting on the rotated field reproduces the rotation of
+because the derivative $\partial_\imath+2\pi ieA_\imath$ acting on the rotated field reproduces the rotation of
 the unrotated derivative. No other placement works: a coupling outside the derivative leaves a term in
-$\partial_\mu\Lambda$ that no shift of $A_\mu$ absorbs, and a coupling with a different power of $A_\mu$ leaves a
+$\partial_\imath\Lambda$ that no shift of $A_\imath$ absorbs, and a coupling with a different power of $A_\imath$ leaves a
 mismatch at order $e^{2}$.
 
 **The theorem, in one line.** Minimal coupling is the unique local coupling of a Dirac field to an abelian connection,
@@ -238,20 +238,20 @@ $A\mapsto A-\frac{1}{2\pi e}\partial\Lambda$ with $D=\partial+2\pi ieA$, and the
 
 The same $e$ appears three times.
 
-**In the derivative.** $D_\mu=\partial_\mu+2\pi ieA_\mu$ fixes the coupling of the field to the connection.
+**In the derivative.** $D_\imath=\partial_\imath+2\pi ieA_\imath$ fixes the coupling of the field to the connection.
 
-**In the current.** Varying the density with respect to $A_\mu$,
+**In the current.** Varying the density with respect to $A_\imath$,
 
 $$
-J_\mu=-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_\mu}
-=2\pi e\sum_{f\in\mathrm{ch}}\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}\right)
+J_\imath=-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_\imath}
+=2\pi e\sum_{f\in\mathrm{ch}}\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)}\right)
 +\text{the scalar's two-derivative piece},
 $$
 
-and in the units where the action is measured in units of $1/(2\pi)$ the prefactor is one and $J_\mu$ takes the form
-$e\sum_f\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}\right)$ that the rest of the category prints.
+and in the units where the action is measured in units of $1/(2\pi)$ the prefactor is one and $J_\imath$ takes the form
+$e\sum_f\left(i\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,Q_f\,\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)}\right)$ that the rest of the category prints.
 
-**In the vertex.** Expanding the derivative gives $-2\pi ei\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,A_\mu Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\mu)}$, whose
+**In the vertex.** Expanding the derivative gives $-2\pi ei\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,A_\imath Q_f\tilde{Ξ}_f\,\vec e_{\mathrm{spt}(\imath)}$, whose
 coefficient is the same number.
 
 **Why the three are one.** The equality is the Ward identity at tree level, and the identity is exact in the abelian
@@ -267,7 +267,7 @@ algebra's.
 ## The Current and the Stress
 
 **The current is conserved identically.** Varying the density under a local phase gives
-$\partial_\mu J_\mu=0$ on every configuration that solves the field equation, and the conservation is the Noether
+$\partial_\imath J_\imath=0$ on every configuration that solves the field equation, and the conservation is the Noether
 identity of the local symmetry rather than a separate equation. The Maxwell equation is
 $\tilde\nabla\tilde F=-\tilde Z\tilde J$ in the algebra's form, and the integrability of the left-hand side is the
 same conservation law read as a compatibility condition.
@@ -297,7 +297,7 @@ states the complementarity: the two layers are not nested, and the crossing is a
 1. The Maxwell coefficient. $-\tfrac14$, with the energy $\tfrac12(\vec E^2+\vec B^2)$ positive.
 2. The vertex. $-2\pi e$, from expanding the one derivative.
 3. The three appearances. Derivative, current, vertex, one symbol.
-4. The covariant derivative. $\partial_\mu+2\pi ieA_\mu$ covariant under the stated shift.
+4. The covariant derivative. $\partial_\imath+2\pi ieA_\imath$ covariant under the stated shift.
 5. The action. Four-volume integral; $\theta=2\pi S$ dimensionless.
 6. The measure. The material frame's time is a length.
 7. The current. Conserved identically; the Maxwell source is the same object.
@@ -328,9 +328,9 @@ number is the whole of the interaction.
 | $\mathcal L_{\mathrm{em}}$ | the density of the category |
 | $S$ | the action, the four-volume integral of the density |
 | $e$ | the one charge; the electron is $Q=-1$ |
-| $D_\mu$ | $\partial_\mu+2\pi ieA_\mu$ |
+| $D_\imath$ | $\partial_\imath+2\pi ieA_\imath$ |
 | $Q_f$ | the charge of species $f$ in units of the elementary charge $e$ |
-| $J_\mu$ | $-\partial\mathcal L/\partial A_\mu$, the source |
+| $J_\imath$ | $-\partial\mathcal L/\partial A_\imath$, the source |
 | $\varpi_{\mathrm{cpl}}$ | the scalar quartic coupling |
 | $\kappa$ | $2\pi e$, the coupling in the derivative |
 | $\theta$ | $2\pi S$, the exponent's angle |

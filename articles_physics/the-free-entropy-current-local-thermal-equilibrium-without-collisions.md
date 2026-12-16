@@ -12,8 +12,8 @@ entropy. What is its entropy current, what is its local thermal state, and why i
 
 $$
 \boxed{\;
-s_{\mu}=s\,u_{\mu},\qquad
-\partial_\mu s_{\mu}=0,\qquad
+s_{\imath}=s\,u_{\imath},\qquad
+\partial_\imath s_{\imath}=0,\qquad
 \sigma=0.\;}
 $$
 
@@ -36,16 +36,16 @@ has none. It states the current, the local state and the zero production.
 The entropy current is
 
 $$
-s_{\mu}=s\,u_{\mu},
+s_{\imath}=s\,u_{\imath},
 $$
 
-where $s$ is the entropy density and $u_{\mu}$ is the velocity. The density is the Gases rung's entropy per volume; the
+where $s$ is the entropy density and $u_{\imath}$ is the velocity. The density is the Gases rung's entropy per volume; the
 current is the density times the flow.
 
 The current's divergence is the entropy production:
 
 $$
-\partial_\mu s_{\mu}=\sigma .
+\partial_\imath s_{\imath}=\sigma .
 $$
 
 In the free layer the production is zero, so the current is conserved.
@@ -58,10 +58,10 @@ velocity is the same.
 The local thermal state is the density matrix
 
 $$
-\rho(x)=\frac{1}{Z(x)}\exp\left[-\beta_{\mu}(x)P_\mu+\alpha(x)Q\right],
+\rho(x)=\frac{1}{Z(x)}\exp\left[-\beta_{\imath}(x)P_\imath+\alpha(x)Q\right],
 $$
 
-with the inverse temperature four-vector $\beta_{\mu}=\beta u_{\mu}$ and the chemical potential $\alpha=\beta\mu$. The
+with the inverse temperature four-vector $\beta_{\imath}=\beta u_{\imath}$ and the chemical potential $\alpha=\beta\mu$. The
 state is local, because the parameters depend on $x$.
 
 The local state satisfies the KMS condition at each point:
@@ -79,19 +79,19 @@ The local state is the free layer's. The interactions would add a collision term
 The entropy current is conserved:
 
 $$
-\partial_\mu s_{\mu}=\partial_\mu(su_{\mu})=0 .
+\partial_\imath s_{\imath}=\partial_\imath(su_{\imath})=0 .
 $$
 
 The conservation follows from the continuity equation and the Euler equation. The continuity equation gives
 
 $$
-\partial_\mu(\rho u_{\mu})=0,
+\partial_\imath(\rho u_{\imath})=0,
 $$
 
 and the Euler equation gives
 
 $$
-u_{\mu}\partial_\mu s=0,
+u_{\imath}\partial_\imath s=0,
 $$
 
 because the flow is free. The two together give the current's conservation.
@@ -109,7 +109,7 @@ $$
 The Boltzmann equation is
 
 $$
-u_{\mu}\partial_\mu f=C[f],
+u_{\imath}\partial_\imath f=C[f],
 $$
 
 and the free layer's right-hand side is zero. The distribution is the equilibrium one, and it is not driven.
@@ -151,9 +151,9 @@ has none. The difference is the vertex.
 
 ## Five Checks
 
-**The current check.** $s_{\mu}=su_{\mu}$. The check is the density and the velocity.
+**The current check.** $s_{\imath}=su_{\imath}$. The check is the density and the velocity.
 
-**The conservation check.** $\partial_\mu s_{\mu}=0$. The check is the divergence.
+**The conservation check.** $\partial_\imath s_{\imath}=0$. The check is the divergence.
 
 **The collision check.** $C[f]=0$. The check is the Boltzmann equation.
 
@@ -165,7 +165,7 @@ has none. The difference is the vertex.
 
 | column | the free entropy current |
 |---|---|
-| current | $s_{\mu}=su_{\mu}$ |
+| current | $s_{\imath}=su_{\imath}$ |
 | conservation | exact |
 | collision term | zero |
 | production | zero |
@@ -187,9 +187,9 @@ satisfies the KMS condition, and the gradients do not produce entropy.
 
 | symbol | meaning |
 |---|---|
-| $s_{\mu}$ | the entropy current |
+| $s_{\imath}$ | the entropy current |
 | $s$ | the entropy density |
-| $u_{\mu}$ | the velocity |
+| $u_{\imath}$ | the velocity |
 | $C[f]$ | the collision term |
 | $\sigma$ | the entropy production |
 

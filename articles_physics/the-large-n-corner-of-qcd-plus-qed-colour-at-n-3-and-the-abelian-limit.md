@@ -13,7 +13,7 @@
 
 ## The $\mathrm{SU}(N)$ Generalisation
 
-**Gauge group.** Replace $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ by $\mathrm{SU}(N)_c\times\mathrm{U}(1)_{\mathrm{em}}$. The gluon field $G_{a,\mu}$ now has $N^2-1$ components in the adjoint; the quarks are in the fundamental $N$; the leptons are colour singlets. The gauge coupling $g_s$ and the electric coupling $e$ are independent. The field strengths and vertices have the same form with structure constants $f_{abc}$ of $\mathrm{SU}(N)$ and generators $T_{a}$ normalised to $\operatorname{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$.
+**Gauge group.** Replace $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ by $\mathrm{SU}(N)_c\times\mathrm{U}(1)_{\mathrm{em}}$. The gluon field $G_{a,\imath}$ now has $N^2-1$ components in the adjoint; the quarks are in the fundamental $N$; the leptons are colour singlets. The gauge coupling $g_s$ and the electric coupling $e$ are independent. The field strengths and vertices have the same form with structure constants $f_{abc}$ of $\mathrm{SU}(N)$ and generators $T_{a}$ normalised to $\operatorname{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$.
 
 **Colour factors.** The Casimirs are
 $$

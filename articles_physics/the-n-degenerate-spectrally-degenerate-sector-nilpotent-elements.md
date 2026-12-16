@@ -1,4 +1,4 @@
-# __The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (the vacuum and the ladder)__
+# __The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements__
 
 ----> <a href="../articles_physics_simplified/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -555,72 +555,11 @@ The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q
 
 ## The Material Slice
 
-### The Field
-
-The null electromagnetic field is the stratum's most direct physical occupant.
-
-$$
-\tilde F=i\vec E-\vec B,\qquad
-\tilde F^{2}=\bigl(I_1+2iI_2\bigr)e_t,\qquad
-I_1=\vec E^{2}-\vec B^{2},\quad I_2=\vec E\cdot\vec B .
-$$
-
-So the stratum's condition on the field is the classical nullness condition. Two real equations on six real data, and the dictionary between the field pair and the pure element is a bijection.
-
-
-**The stratum's material share is a single point.**
-
-$$
-\tilde Q=i\,q'_t\,e_t+\vec r\ \text{real}
-\ \Longrightarrow\
-B^{2}=\lvert\vec r\rvert^{2},\qquad
-N=-q_t'{}^{2}+\lvert\vec r\rvert^{2},
-$$
-
-so both conditions together force $\vec r=0$ and $q_t'=0$.
-
-$$
-\Sigma_{00}\cap\mathbb{B}_{\Phi}=\{0\}.
-$$
-
-A definite form has no non-zero isotropic vector, and that is the whole proof. One hundred random material elements gave none in the stratum, and the only material elements with $B^{2}=0$ are on the scalar line, where the norm vanishes only at the origin.
-
-So no four-momentum is a nilpotent, and the ladder is a statement about a carrier and not about a momentum. The archive article already carries this in its §*The Material Slice*; what its title still obscures is that the region meets the material chart at the apex and at no other point.
-
-The centre contributes the apex and nothing else, and so does the informational sector.
-
-$$
-\Sigma_{00}\cap\mathbb{B}_{C}=\{0\},\qquad
-\Sigma_{00}\cap\mathbb{B}_{\Psi}=\{0\},
-$$
-
-because on the centre the vector square vanishes identically and the norm is $q^{2}$, and on the informational sector the vector part is imaginary so its square is negative definite. A scalar has no ladder, and neither has an element of the informational sector.
-
-Only the minimal left ideals reach the stratum, and each reaches it on one line.
-
-$$
-\Sigma_{00}\cap S_{\pm}=\mathbb{C}\bigl(\vec e_x\mp i\vec e_y\bigr),
-\qquad
-\dim_{\mathbb{R}}=2 .
-$$
-
-So the two ideals contribute two lines and the four real dimensions are reached by the field chart alone. The readings separate by sector, and that separation is the reason the entry has three readings rather than one.
-
-| reading | where it lives | share of the stratum |
-| --- | --- | --- |
-| the vacuum | $\mathbb{B}_{\Phi}$, and the centre | the apex, real dimension $0$ |
-| the ladder | the two minimal left ideals | two complex lines, real dimension $2$ each |
-| the null field | neither elementary sector | the whole stratum, real dimension $4$ |
-
-The third row is the only row that reaches the stratum completely. The field strength is the one object of the corpus that lies in the stratum by construction and fills it, and that is structural and not a choice of vocabulary: the field is the only one of the three that is neither Hermitian nor anti-Hermitian, and therefore the only one whose vector part is free to be isotropic.
-
-The apex is the only element of the stratum that a four-momentum chart reaches. That is the exact content of the word *vacuum* here: the zero four-momentum, the element that carries neither mass nor motion, and the single point at which the material chart touches the stratum.
+The material part of this sector is read in [The N-Degenerate, Spectrally Degenerate Sector in the Material Sector: The Vacuum](the-n-degenerate-spectrally-degenerate-sector-in-the-material-sector-the-vacuum.html).
 
 ## The Informational Slice
 
-In $\mathbb{B}_{\Psi}$ the element is $\tilde Q=q_t e_t+i\vec q$; $B^2=-|\vec q|^2=0$ forces $\vec q=0$, and then $N=0$ forces $q_t=0$. Hence $\Sigma_{00}\cap\mathbb{B}_{\Psi}=\{0\}$: the origin is the only Hermitian nilpotent, and the informational reading of the non-zero nilpotent stratum is empty. Every non-zero nilpotent is mixed.
-
-Multiplication by $i$ fixes the origin, and the identities $N(i\tilde Q)=-N(\tilde Q)$, $B^2(i\tilde Q)=-B^2(\tilde Q)$ preserve the sector and swap the halves.
+The informational part of this sector is read in [The N-Degenerate, Spectrally Degenerate Sector in the Informational Sector: The Zero Element](the-n-degenerate-spectrally-degenerate-sector-in-the-informational-sector-the-zero-element.html).
 
 ## Relation to the Two Cones
 
@@ -899,9 +838,9 @@ The four strata are strata of one algebra and not four algebras. The partition i
 
 ## Further Reading
 
-- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime)](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the stratum on which the eigenbasis exists and the modulus does not, and for the rungs whose operators are here.
-- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (the rest frame and the exceptional point)](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for the stratum on which the modulus exists and the eigenbasis does not.
-- [The N-Regular, Spectrally Regular Sector: Apotent Elements (mass in motion)](the-n-regular-spectrally-regular-sector-apotent-elements.html), for the open stratum and the two-mode picture.
+- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the stratum on which the eigenbasis exists and the modulus does not, and for the rungs whose operators are here.
+- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for the stratum on which the modulus exists and the eigenbasis does not.
+- [The N-Regular, Spectrally Regular Sector: Apotent Elements](the-n-regular-spectrally-regular-sector-apotent-elements.html), for the open stratum and the two-mode picture.
 - [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the arrangement of the four strata and the statement that the two conditions are independent.
 - [Rotor, Spin, Pair and Carrier: A Survey of the Closure Block](rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html), for the reach of each carrier on each stratum.
 - [Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html), for the cone whose apex is this stratum's material share.

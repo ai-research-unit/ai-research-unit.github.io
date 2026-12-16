@@ -20,7 +20,7 @@ the running is the photon field's — and what does not happen is a separate ren
 
 $$
 \boxed{\;
-k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k),
+k_\imath\Gamma_\imath(p,p-k)=S^{-1}(p)-S^{-1}(p-k),
 \qquad
 Z_1=Z_2,
 \qquad
@@ -37,12 +37,12 @@ The identity is the local phase's conservation written between two fermion state
 and the article states the shortest.
 
 **The path integral's route.** Change the integration variables by a local phase,
-$\tilde{Ξ}\to e^{2\pi i e\,\chi}\tilde{Ξ}$, $A_\mu\to A_\mu-\partial_\mu\chi$. The measure is invariant, the action is
+$\tilde{Ξ}\to e^{2\pi i e\,\chi}\tilde{Ξ}$, $A_\imath\to A_\imath-\partial_\imath\chi$. The measure is invariant, the action is
 invariant, and the identity follows from the invariance of the integral and the variation of the source terms. The
 variation of the source terms gives the difference of the two fermion propagators, with the delta functions at the two
 fermion positions.
 
-**The Schwinger–Dyson route.** The current's conservation, $\partial_\mu J_\mu=0$, inserted into the fermion
+**The Schwinger–Dyson route.** The current's conservation, $\partial_\imath J_\imath=0$, inserted into the fermion
 propagator's equation, gives the identity. The insertion is the vertex, and the two sides are the propagators'
 difference.
 
@@ -55,7 +55,7 @@ measure, of the equations and of the diagrams.
 **The coordinate form.** In position space the identity is the conservation of the current at an insertion,
 
 $$
-\partial_\mu^{(x)}\bigl\langle T\,J_\mu(x)\,\tilde{Ξ}(x_1)\bar{\tilde{Ξ}}(x_2)\bigr\rangle
+\partial_\imath^{(x)}\bigl\langle T\,J_\imath(x)\,\tilde{Ξ}(x_1)\bar{\tilde{Ξ}}(x_2)\bigr\rangle
 =-ie\bigl[\delta^{4}(x-x_1)-\delta^{4}(x-x_2)\bigr]
 \bigl\langle T\,\tilde{Ξ}(x_1)\bar{\tilde{Ξ}}(x_2)\bigr\rangle ,
 $$
@@ -65,15 +65,15 @@ zero: the current is conserved except at the points where the fermion fields sit
 two external legs. The identity is therefore a statement about the vertex and the two propagators at once, which is why
 it relates $Z_1$ to $Z_2$ and not to $Z_3$.
 
-**The tree check.** At tree level the vertex is $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ and the inverse propagator is $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$. Then
+**The tree check.** At tree level the vertex is $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ and the inverse propagator is $i\sum_{\imath}\varepsilon_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$. Then
 
 $$
-i\sum_{\mu}k_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}
-=\bigl(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m\bigr)-\bigl(i\sum_{\mu}(p-k)_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m\bigr)
+i\sum_{\imath}\varepsilon_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}
+=\bigl(i\sum_{\imath}\varepsilon_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m\bigr)-\bigl(i\sum_{\imath}\varepsilon_{\imath}(p-k)_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m\bigr)
 =S^{-1}(p)-S^{-1}(p-k),
 $$
 
-and between on-shell spinors the two sides vanish separately: $k_\mu\left(i\bar u(p)\,\vec e_{\mu}\,u(p-k)\,\vec e_{\mathrm{spt}(\mu)}\right)=0$. The on-shell
+and between on-shell spinors the two sides vanish separately: $k_\imath\left(i\bar u(p)\,\vec e_{\imath}\,u(p-k)\,\vec e_{\mathrm{spt}(\imath)}\right)=0$. The on-shell
 vanishing is the statement that the longitudinal polarisation decouples, and it is the same identity the tree article
 uses for the external photon.
 
@@ -89,17 +89,17 @@ diagram.
 Write the renormalised quantities as
 
 $$
-\Gamma_\mu=Z_1\Gamma_{\mathrm{bare},\mu},
+\Gamma_\imath=Z_1\Gamma_{\mathrm{bare},\imath},
 \qquad
 S=Z_2S_{\mathrm{bare}},
 \qquad
-A_\mu=Z_3^{1/2}A_{\mathrm{bare},\mu} .
+A_\imath=Z_3^{1/2}A_{\mathrm{bare},\imath} .
 $$
 
 The identity, written in the renormalised quantities, is
 
 $$
-k_\mu Z_1\Gamma_{\mathrm{bare},\mu}=Z_2^{-1}\bigl(S_{\mathrm{bare}}\bigr)^{-1}(p)
+k_\imath Z_1\Gamma_{\mathrm{bare},\imath}=Z_2^{-1}\bigl(S_{\mathrm{bare}}\bigr)^{-1}(p)
 -Z_2^{-1}\bigl(S_{\mathrm{bare}}\bigr)^{-1}(p-k),
 $$
 
@@ -179,14 +179,14 @@ comparison of the three a measurement of one number rather than of three.
 
 ## The Axial Contrast
 
-The vector identity is exact; the axial one is not. For the axial vertex $\Gamma^{5}_\mu=L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}\vec e_z}$ the
+The vector identity is exact; the axial one is not. For the axial vertex $\Gamma^{5}_\imath=L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}\vec e_z}$ the
 divergence and the vertex identity read
 
 $$
-\partial_\mu J^{5}_\mu=2m\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right)
-+\alpha_u/2Q^{2}F_{\mu\nu}\tilde F_{\mu\nu},
+\partial_\imath J^{5}_\imath=2m\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right)
++\alpha_u/2Q^{2}F_{\imath\jmath}\tilde F_{\imath\jmath},
 \qquad
-k_\mu\Gamma^{5}_\mu(p,p-k)
+k_\imath\Gamma^{5}_\imath(p,p-k)
 =-i\,S^{-1}(p)R_{\vec e_z}-i\,R_{\vec e_z}S^{-1}(p-k)-2m\,\Gamma_5+\text{(anomaly)},
 $$
 
@@ -195,8 +195,8 @@ renormalised, but the conservation law is broken by a finite term, so there is n
 
 | current | identity | anomaly | the consequence |
 |---|---|---|---|
-| vector | $k_\mu\Gamma_\mu=S^{-1}(p)-S^{-1}(p-k)$ | none | the charge is conserved; $Z_1=Z_2$ |
-| axial | $k_\mu\Gamma^{5}_\mu=\ldots+\text{anomaly}$ | $2\pi\alpha_u Q^{2}/(4\pi)$ | no conserved axial charge |
+| vector | $k_\imath\Gamma_\imath=S^{-1}(p)-S^{-1}(p-k)$ | none | the charge is conserved; $Z_1=Z_2$ |
+| axial | $k_\imath\Gamma^{5}_\imath=\ldots+\text{anomaly}$ | $2\pi\alpha_u Q^{2}/(4\pi)$ | no conserved axial charge |
 
 The anomaly's coefficient is $\alpha_u/2=5.81\times10^{-4}$ per unit charge squared, and it is the one-loop triangle's
 exact result: the divergence of the axial current is not zero and is not subtracted. The vector identity's exactness is
@@ -217,9 +217,9 @@ $Z_1=Z_2$. It is not true in the sense that $2\pi\alpha_u$ does not run, and the
 
 ## Amputation and the Physical Charge
 
-The identity is a relation between Green's functions, and it is already written for the amputated vertex: $\Gamma_\mu$
+The identity is a relation between Green's functions, and it is already written for the amputated vertex: $\Gamma_\imath$
 is the vertex with the two external fermion propagators removed. On shell the inverse propagators vanish,
-$S^{-1}(p)=S^{-1}(p-k)=0$, so the right-hand side does, and the on-shell vertex satisfies $k_\mu\Gamma_\mu=0$ between
+$S^{-1}(p)=S^{-1}(p-k)=0$, so the right-hand side does, and the on-shell vertex satisfies $k_\imath\Gamma_\imath=0$ between
 physical spinors. That vanishing is the longitudinal polarisation's decoupling.
 
 **The physical charge.** The charge is defined at zero momentum transfer, where the vertex is the Thomson coupling and
@@ -272,8 +272,8 @@ pole is absent.
 
 ## Checks
 
-1. The identity. $k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$; exact, all orders.
-2. The tree check. $i\sum_{\mu}k_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)-(i\sum_{\mu}(p-k)_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)$.
+1. The identity. $k_\imath\Gamma_\imath(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$; exact, all orders.
+2. The tree check. $i\sum_{\imath}\varepsilon_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}=(i\sum_{\imath}\varepsilon_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m)-(i\sum_{\imath}\varepsilon_{\imath}(p-k)_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m)$.
 3. The constants. $Z_1=Z_2$; the fermionic pair cancels in the charge.
 4. The charge. $e_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}e_0=Z_3^{-1/2}e_0$.
 5. The Feynman-gauge values. $Z_1=Z_2=1-\alpha_u/2\bar\epsilon)$; $Z_3=1-2\pi\alpha_u/(3\pi\bar\epsilon)$.
@@ -305,12 +305,12 @@ is not renormalised" means that, and only that.
 
 | symbol | meaning |
 |---|---|
-| $\Gamma_\mu$ | the vertex |
+| $\Gamma_\imath$ | the vertex |
 | $S(p)$ | the fermion propagator |
 | $Z_1,Z_2,Z_3$ | vertex, fermion and photon constants |
 | $e_{\mathrm R}$ | the renormalised charge, $Z_3^{-1/2}e_0$ |
 | $\bar\epsilon$ | the dimensional-regularisation pole |
-| $J^{5}_\mu$ | the axial current, anomalous |
+| $J^{5}_\imath$ | the axial current, anomalous |
 | $2\pi\alpha_u$ | the rationalized fine-structure constant |
 
 ## Further Reading

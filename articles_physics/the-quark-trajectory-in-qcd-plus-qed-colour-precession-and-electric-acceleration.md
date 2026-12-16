@@ -15,14 +15,14 @@
 
 A quark of flavour $f$ has electric charge $Q_f=+\tfrac23$ or $-\tfrac13$, mass $m_f$, and colour charge $Q_{a}$ in the adjoint (classical limit of the colour line). Its equations are
 $$
-\frac{\mathrm dp_{\mu}}{\mathrm d\tau}
-=eQ_fF_{\mu\nu}\dot x_\nu
-+g_sQ_{a}G_{a,\mu\nu}\dot x_\nu,
+\frac{\mathrm dp_{\imath}}{\mathrm d\tau}
+=eQ_fF_{\imath\jmath}\dot x_\jmath
++g_sQ_{a}G_{a,\imath\jmath}\dot x_\jmath,
 \qquad
 \frac{\mathrm dQ_{a}}{\mathrm d\tau}
-+g_s f_{abc}\dot x_\mu G_{b,\mu}Q_{c}=0,
++g_s f_{abc}\dot x_\imath G_{b,\imath}Q_{c}=0,
 $$
-with $\dot x_{\mu}=\mathrm dx_{\mu}/\mathrm d\tau$, $p_{\mu}=m_f\dot x_{\mu}$, and
+with $\dot x_{\imath}=\mathrm dx_{\imath}/\mathrm d\tau$, $p_{\imath}=m_f\dot x_{\imath}$, and
 $$
 \sum_aQ_{a}Q_{a}=\text{const}.
 $$
@@ -32,7 +32,7 @@ The quark also feels the strong force from its own colour charge; a single isola
 
 Take a purely electric static photon field in the $z$ direction, $A_0=-\mathbf E\cdot\mathbf x$ (sign convention), $F_{0i}=E_i$, and set the colour field to zero. Then
 $$
-\frac{\mathrm dp_{\mu}}{\mathrm d\tau}=eQ_fF_{\mu\nu}\dot x_\nu.
+\frac{\mathrm dp_{\imath}}{\mathrm d\tau}=eQ_fF_{\imath\jmath}\dot x_\jmath.
 $$
 For a quark starting from rest, the spatial momentum grows in the field direction and the energy grows according to the relativistic work equation; in the non-relativistic limit
 $$
@@ -61,9 +61,9 @@ This is a rotation of the adjoint vector $Q_{a}$ with generator $(T_{\mathrm{adj
 
 | Motion | Field that drives it | Rate | Conserved quantity |
 |---|---|---|---|
-| electric acceleration | photon $F_{\mu\nu}$ | $eQ_fE/m_f$ (non-relativistic) | electric charge $Q_f$ |
-| magnetic bending | photon $F_{\mu\nu}$ | $eQ_fB/E$ | speed $|\mathbf v|$ |
-| colour precession | gluon $G_{a,\mu}$ | $\sim g_s|\phi|$ | colour norm $Q_{a}Q_{a}$ |
+| electric acceleration | photon $F_{\imath\jmath}$ | $eQ_fE/m_f$ (non-relativistic) | electric charge $Q_f$ |
+| magnetic bending | photon $F_{\imath\jmath}$ | $eQ_fB/E$ | speed $|\mathbf v|$ |
+| colour precession | gluon $G_{a,\imath}$ | $\sim g_s|\phi|$ | colour norm $Q_{a}Q_{a}$ |
 | colour magnetic rotation | gluon $G_{a,i}$ | $\sim g_s|\mathbf A|$ | colour norm $Q_{a}Q_{a}$ |
 
 The photon drives the position but never rotates the colour index. The gluon drives both position (through the colour field strength) and colour orientation (through parallel transport). Electric charge is a fixed label of the species; colour orientation is dynamical.
@@ -72,7 +72,7 @@ The photon drives the position but never rotates the colour index. The gluon dri
 
 ## Biquaternion Form
 
-In the biquaternion language the four-velocity and momentum are biquaternion-valued, the force equation is one biquaternion equation with the summed field strength $F_{\mu\nu}+g_sQ_{a}G_{a,\mu\nu}/(eQ_f)$ (with the colour index inert), and the precession equation acts on the adjoint colour label. The photon and gluon contributions add because they multiply the same four-velocity; the colour rotation is an internal adjoint action independent of the spacetime part. The charge $Q_f$ is a real number multiplying the photon connection; no colour matrix multiplies it.
+In the biquaternion language the four-velocity and momentum are biquaternion-valued, the force equation is one biquaternion equation with the summed field strength $F_{\imath\jmath}+g_sQ_{a}G_{a,\imath\jmath}/(eQ_f)$ (with the colour index inert), and the precession equation acts on the adjoint colour label. The photon and gluon contributions add because they multiply the same four-velocity; the colour rotation is an internal adjoint action independent of the spacetime part. The charge $Q_f$ is a real number multiplying the photon connection; no colour matrix multiplies it.
 
 ## Checks
 
@@ -88,15 +88,15 @@ In the biquaternion language the four-velocity and momentum are biquaternion-val
 
 ## Summary
 
-A quark trajectory in QCD+QED is the superposition of electric acceleration under the Lorentz force $eQ_fF_{\mu\nu}\dot x_\nu$ and colour motion under the Wong equation. In a static colour potential the colour charge precesses in the adjoint at a rate set by $g_s\phi$ with conserved norm; in an abelian limit the precession freezes. The electric charge is constant and the photon does not rotate colour. The two forces add in the momentum equation without mixing.
+A quark trajectory in QCD+QED is the superposition of electric acceleration under the Lorentz force $eQ_fF_{\imath\jmath}\dot x_\jmath$ and colour motion under the Wong equation. In a static colour potential the colour charge precesses in the adjoint at a rate set by $g_s\phi$ with conserved norm; in an abelian limit the precession freezes. The electric charge is constant and the photon does not rotate colour. The two forces add in the momentum equation without mixing.
 
 ## Extended Review: Derivation, Limits, and Consistency
 
 The quark trajectory is the concrete case of a colour triplet with electric charge $Q_f$. In an external gluon field its colour charge rotates; in an external photon field its electric charge accelerates it; the two effects add without mixing.
 
-The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\mathbf{g}_\mu T_{a} q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\mathbf{g}_\mu q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\mu\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.
+The classical analysis begins by varying the density with respect to the independent connection fields and the fermion fields. Varying with respect to the gluon potential produces the Yang–Mills equation with a colour current; varying with respect to the photon potential produces Maxwell's equation with an electric current. The colour current is $g_s\bar q\mathbf{g}_\imath T_{a} q$, while the electric current contains both quark and lepton contributions, $e\sum_f Q_f\bar q_f\mathbf{g}_\imath q_f+e\sum_\alpha Q_\alpha\bar\ell_\alpha\mathbf{g}_\imath\ell_\alpha$. The fermion equation is the covariant Dirac equation with both connections. Because the colour group is non-abelian, the gluon equation is nonlinear; because the abelian group is not, Maxwell's equation is linear in the photon field apart from its sources.
 
-The Bianchi identity $D_\mu\tilde G_{a,\mu\nu}=0$ is an identity of the curvature, not an equation of motion. The electric Bianchi identity $\partial_\mu\tilde F_{\mu\nu}=0$ similarly follows from the definition of $F_{\mu\nu}$. Taking the divergence of the Yang–Mills equation mixes the colour current with the commutator of the potential and the field strength, so its conservation law is covariant rather than ordinary; taking the divergence of Maxwell's equation gives ordinary conservation of the total electric current because the photon has no self-coupling. The two conservation equations are independent and reflect the two gauge factors.
+The Bianchi identity $D_\imath\tilde G_{a,\imath\jmath}=0$ is an identity of the curvature, not an equation of motion. The electric Bianchi identity $\partial_\imath\tilde F_{\imath\jmath}=0$ similarly follows from the definition of $F_{\imath\jmath}$. Taking the divergence of the Yang–Mills equation mixes the colour current with the commutator of the potential and the field strength, so its conservation law is covariant rather than ordinary; taking the divergence of Maxwell's equation gives ordinary conservation of the total electric current because the photon has no self-coupling. The two conservation equations are independent and reflect the two gauge factors.
 
 Boundary terms and the theta angle require separate treatment. At the classical level $G\tilde G$ is a total derivative, so it changes the action only by a boundary term and does not alter the local field equations for variations that vanish at infinity. It nevertheless contributes to the value of the action on topological sectors and therefore to the phase of a quantum configuration. The classical article must state both facts: theta is invisible in the local equations of motion, and theta is not a redundant parameter of the quantum theory. For the abelian field $F\tilde F$ is also a total derivative, but there is no instanton sector and no physical angle in the QED limit.
 
@@ -123,7 +123,7 @@ The zero-coupling limits test the equations directly. Setting $g_s=0$ turns the 
 
 A second check is current conservation and its anomalous exception. The vector colour current and the total electric current are conserved by the equations of motion. The axial currents are not conserved in the quantum theory: their divergence contains the gauge-field terms of the Adler–Bell–Jackiw anomaly. At the classical level axial-current conservation is broken by the fermion masses; at one loop the anomaly adds $G\tilde G$ and $F\tilde F$ terms with coefficients proportional to the number and charges of the retained species.
 
-The third check is dimensional and covariance. The density has mass dimension four; $G_{a,\mu\nu}$ and $F_{\mu\nu}$ have dimension two; the couplings are dimensionless; the nine masses and $\Lambda_{\mathrm{QCD}}$ have dimension one. The equations are covariant under general coordinate changes and the two gauge groups, and the stress tensor is conserved. No dimensionful coupling or gauge-field mass is introduced, so the classical theory has exactly the two dimensionless couplings, the nine masses, and the dimensionless theta angle allowed by the field content.
+The third check is dimensional and covariance. The density has mass dimension four; $G_{a,\imath\jmath}$ and $F_{\imath\jmath}$ have dimension two; the couplings are dimensionless; the nine masses and $\Lambda_{\mathrm{QCD}}$ have dimension one. The equations are covariant under general coordinate changes and the two gauge groups, and the stress tensor is conserved. No dimensionful coupling or gauge-field mass is introduced, so the classical theory has exactly the two dimensionless couplings, the nine masses, and the dimensionless theta angle allowed by the field content.
 
 ### Worked Checks and Exercises
 

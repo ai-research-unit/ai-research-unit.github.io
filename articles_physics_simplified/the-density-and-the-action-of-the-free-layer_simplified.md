@@ -12,11 +12,11 @@ mass, the scalar kinetic and mass, and the mass parameters. The action is its fo
 ### 1. The gauge line
 
 $$
--\tfrac14\sum_{a=1}^{8}G_{a,\mu\nu}G_{a,\mu\nu}
--\tfrac14F_{\mu\nu}F_{\mu\nu}
--\tfrac14Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}
-+M_W^2W_{+,\mu} W_{-,\mu}+\tfrac12M_Z^2Z_\mu Z_\mu .
+-\tfrac14\sum_{a=1}^{8}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}
+-\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath}
+-\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}Z_{\imath\jmath}Z_{\imath\jmath}
+-\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}
++M_W^2W_{+,\imath} W_{-,\imath}+\tfrac12M_Z^2Z_\imath Z_\imath .
 $$
 
 The curvatures and the Proca masses; the self-interactions are absent.
@@ -32,7 +32,7 @@ The kinetic term and the mass; the gauge vertex is absent.
 ### 3. The scalar line
 
 $$
-\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2 .
+\tfrac12\partial_\imath h\,\partial_\imath h-\tfrac12m_h^2h^2 .
 $$
 
 The kinetic term and the mass; the potential is absent.

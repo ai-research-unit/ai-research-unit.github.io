@@ -11,7 +11,7 @@ stress, and the source is zero because the charge is zero.
 ### 1. The Proca fluid
 
 $$
-A_\mu=\varrho\,u_\mu,\qquad u_\mu u_\mu=-1 .
+A_\imath=\varrho\,u_\imath,\qquad u_\imath u_\imath=-1 .
 $$
 
 The density is the modulus; the velocity is the direction.
@@ -19,22 +19,22 @@ The density is the modulus; the velocity is the direction.
 ### 2. The vorticity
 
 $$
-\omega_{\mu\nu}=\partial_\mu u_\nu-\partial_\nu u_\mu .
+\omega_{\imath\jmath}=\partial_\imath u_\jmath-\partial_\jmath u_\imath .
 $$
 
 ### 3. The field strength
 
 $$
-F_{\mu\nu}=\varrho\,\omega_{\mu\nu}
-+u_\nu\partial_\mu\varrho-u_\mu\partial_\nu\varrho .
+F_{\imath\jmath}=\varrho\,\omega_{\imath\jmath}
++u_\jmath\partial_\imath\varrho-u_\imath\partial_\jmath\varrho .
 $$
 
-For constant density, $F_{\mu\nu}=\varrho\,\omega_{\mu\nu}$.
+For constant density, $F_{\imath\jmath}=\varrho\,\omega_{\imath\jmath}$.
 
 ### 4. The stress
 
 $$
-T_{\mu\nu}=(\epsilon+p)u_\mu u_\nu-p\,\eta_{\mu\nu}+\text{shear},
+T_{\imath\jmath}=(\epsilon+p)u_\imath u_\jmath-p\,\delta_{\imath\jmath}+\text{shear},
 $$
 
 with $\epsilon=\tfrac12(E^2+B^2+M^2\varrho^2)$ and $p=\tfrac16(E^2+B^2-M^2\varrho^2)$.
@@ -42,14 +42,14 @@ with $\epsilon=\tfrac12(E^2+B^2+M^2\varrho^2)$ and $p=\tfrac16(E^2+B^2-M^2\varrh
 ### 5. The Euler equation
 
 $$
-u_\mu\partial_\mu u_\nu=0 .
+u_\imath\partial_\imath u_\jmath=0 .
 $$
 
 The flow is free; the acceleration is zero.
 
 ### 6. No source
 
-The display's Lorentz force is $f_\nu=qF_{\nu\mu}u_\mu$. The free layer has $q=0$, so the force is zero.
+The display's Lorentz force is $f_\jmath=qF_{\jmath\imath}u_\imath$. The free layer has $q=0$, so the force is zero.
 
 ### 7. The limits
 
@@ -60,8 +60,8 @@ magnetohydrodynamic chart.
 
 | column | the vector chart |
 |---|---|
-| decomposition | $A_\mu=\varrho u_\mu$ |
-| vorticity | $F_{\mu\nu}/\varrho$ |
+| decomposition | $A_\imath=\varrho u_\imath$ |
+| vorticity | $F_{\imath\jmath}/\varrho$ |
 | stress | the Proca stress |
 | source | zero |
 | singular point | the null field |

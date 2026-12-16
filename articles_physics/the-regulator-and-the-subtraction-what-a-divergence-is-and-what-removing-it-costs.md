@@ -124,7 +124,7 @@ and its centrality is what makes it a *condition* rather than a frame-dependent 
 
 **The subtraction point.** The counterterm is fixed by a condition at a scale. The simplest statement is that a correlation function at a chosen momentum configuration takes its tree-level value there,
 $$
-\Gamma^{(2)}(p)\Big|_{p^{2}=\mu^{2}}=\text{the tree value},
+\Gamma^{(2)}(p)\Big|_{p^{2}=\imath^{2}}=\text{the tree value},
 $$
 and the scale $\mu$ is the **subtraction point**. The condition is a choice: nothing in the theory picks $\mu$, and the theory must therefore be independent of it. That independence is the content of the next paragraph.
 

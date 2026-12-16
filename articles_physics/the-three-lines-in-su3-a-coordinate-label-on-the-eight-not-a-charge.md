@@ -129,7 +129,7 @@ An orthogonal pair is one rotation away, and the rotation is free. $G$ is positi
 
 ### What Is Less Certain Below $M_{\mathrm{VR}}$, Said Plainly
 
-The construction above $M_{\mathrm{VR}}$ is uniform, and that is why the labels there are unambiguous. One rule, $W_{\mu\nu}=\ell_{\mu}r_{\nu}$, produces one word per generator; the planes are sums and differences of words; every one of the fifteen is exactly one word or one combination of two, and the rule never consults a basis of the Cartan. That is what makes "cell $(i,j)$" a well-defined address above $M_{\mathrm{VR}}$.
+The construction above $M_{\mathrm{VR}}$ is uniform, and that is why the labels there are unambiguous. One rule, $W_{\imath\jmath}=\ell_{\imath}r_{\jmath}$, produces one word per generator; the planes are sums and differences of words; every one of the fifteen is exactly one word or one combination of two, and the rule never consults a basis of the Cartan. That is what makes "cell $(i,j)$" a well-defined address above $M_{\mathrm{VR}}$.
 
 Below $M_{\mathrm{VR}}$ the octet inherits a basis that was chosen for a different purpose. The pair $(d_{2},d_{3})$ exists because the spatial block is chained $x\to y\to z$ and the two successive differences were taken. Chain it $z\to y\to x$ and you get another non-orthogonal pair spanning the same plane. So:
 
@@ -180,12 +180,12 @@ The objection, named before it is answered. *If the singlet is the $B-L$ boson, 
 
 ## The Labels Are Coordinates Here Too
 
-Nothing about the previous article's argument changes at $M_{\mathrm{VR}}$. The connection is still $A_\mu=\sum_{a}\varepsilon_{a}A_{a,\mu}t_{a}$, the index is still a coordinate, and a local transformation still rotates the components:
+Nothing about the previous article's argument changes at $M_{\mathrm{VR}}$. The connection is still $A_\imath=\sum_{a}\varepsilon_{a}A_{a,\imath}t_{a}$, the index is still a coordinate, and a local transformation still rotates the components:
 
 $$
-A_\mu\ \longmapsto\ U A_\mu U^{\dagger}+\tfrac{i}{g_3}U\partial_\mu U^{\dagger},
+A_\imath\ \longmapsto\ U A_\imath U^{\dagger}+\tfrac{i}{g_3}U\partial_\imath U^{\dagger},
 \qquad
-\sum_{a}A_{a,\mu}\ \longmapsto\ \sum_{b}R_{ab}A_{b,\mu}+\text{inhomogeneous}.
+\sum_{a}A_{a,\imath}\ \longmapsto\ \sum_{b}R_{ab}A_{b,\imath}+\text{inhomogeneous}.
 $$
 
 A field carrying $r\bar g$ in one representative carries a combination of all eight in another. The label is a coordinate on the adjoint, and a coordinate that a symmetry rotates away is not a property of a particle.

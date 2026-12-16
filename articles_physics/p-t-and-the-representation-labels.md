@@ -100,7 +100,7 @@ $$
 C_2=m^{2}\lvert\vec S\rvert^{2}=m^{2}\,s(s+1).
 $$
 
-The computation is verified in the spin-$\tfrac12$ representation of the Lorentz algebra: with $\tilde P=(m,0,0,0)$, the four Pauli–Lubanski generators come out as $W_0=0$ and $\vec W=m\vec S$, with $\vec S$ the Hermitian spin operator so that $\vec S^{2}=+s(s+1)$, and $C_2=\tfrac34 m^{2}$, which is $s(s+1)$ at $s=\tfrac12$.
+The computation is verified in the spin-$\tfrac12$ representation of the Lorentz algebra: with $\tilde P=m e_t$, the four Pauli–Lubanski generators come out as $W_0=0$ and $\vec W=m\vec S$, with $\vec S$ the Hermitian spin operator so that $\vec S^{2}=+s(s+1)$, and $C_2=\tfrac34 m^{2}$, which is $s(s+1)$ at $s=\tfrac12$.
 
 ### Why $C_2$ Is the Spin
 
@@ -124,7 +124,7 @@ $$
 
 ### The Rest Frame
 
-In the rest frame the momentum is $(m,\vec 0)$ and the little group is the rotation group; the module restricts to the spin-$j$ representation of $SU(2)$, of dimension $2j+1$. So the label $j$ is the spin of the rest-frame state, and the momentum label is the orbit.
+In the rest frame the momentum is $\tilde P=m e_t$ and the little group is the rotation group; the module restricts to the spin-$j$ representation of $SU(2)$, of dimension $2j+1$. So the label $j$ is the spin of the rest-frame state, and the momentum label is the orbit.
 
 ### The Counting
 

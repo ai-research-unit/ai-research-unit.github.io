@@ -6,7 +6,7 @@
 **Claim.** The eikonal corner supplies exactly one of the closure's three independent data — the frequency, hence the chemical potential, computed and on shell — and cannot supply the other two, because a phase carries one frequency and no occupation; its transport equation is a number current and not the entropy current.
 
 $$
-\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\mu}\ \text{(supplied)},\qquad \partial\!\cdot\!\bigl(A^2\partial S\bigr)=0\ \text{is the number current, not }\nabla\!\cdot\!s\ \text{(not supplied)}.
+\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\imath}\ \text{(supplied)},\qquad \partial\!\cdot\!\bigl(A^2\partial S\bigr)=0\ \text{is the number current, not }\nabla\!\cdot\!s\ \text{(not supplied)}.
 $$
 
 A reader who identifies the transport with the entropy current has read a conservation law as a closure.
@@ -28,12 +28,12 @@ Above $M_{\mathrm{VR}}$ that regime exists for a stated reason: the equation of 
 ### 2. The chemical potential, and the half it does not supply
 
 $$
-\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\mu},\qquad \omega_{\mu}=\partial_{t'}S,
+\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\imath},\qquad \omega_{\imath}=\partial_{t'}S,
 $$
 
-with $\omega_{\mu}$ the mode's frequency, so a state with one frequency has one chemical potential and no entropy — the $n\to0$ limit of a Bose gas. The corner therefore supplies the $T\to0$, $n\to0$ edge of the closure exactly and supplies nothing at finite occupation.
+with $\omega_{\imath}$ the mode's frequency, so a state with one frequency has one chemical potential and no entropy — the $n\to0$ limit of a Bose gas. The corner therefore supplies the $T\to0$, $n\to0$ edge of the closure exactly and supplies nothing at finite occupation.
 
-What it cannot supply is the distribution: the transport equation conserves the amplitude-squared current, and that current is a number current — it counts what flows, not how it is distributed. The entropy current is $\sigma u_{\mu}$ with $\sigma$ a functional of the occupation, and no manipulation of $A$ and $S$ produces it; the two agree only in the degenerate limit, where both reduce to the same single mode. That is why the corner is not a thermodynamics: the closure's first test, determinacy, asks whether the local data fix the state, and here they do not, by one whole function.
+What it cannot supply is the distribution: the transport equation conserves the amplitude-squared current, and that current is a number current — it counts what flows, not how it is distributed. The entropy current is $\sigma u_{\imath}$ with $\sigma$ a functional of the occupation, and no manipulation of $A$ and $S$ produces it; the two agree only in the degenerate limit, where both reduce to the same single mode. That is why the corner is not a thermodynamics: the closure's first test, determinacy, asks whether the local data fix the state, and here they do not, by one whole function.
 
 ### 3. Their solutions
 
@@ -48,7 +48,7 @@ Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, one fast phase,
 ## Five-Sentence Summary
 
 1. Mechanical adiabaticity (slow amplitude against fast phase) and thermodynamic adiabaticity ($T\,\mathrm{d}\sigma=0$) coincide only at small Knudsen number, which the corner can state but not evaluate without the loop's relaxation time.
-2. The chemical potential is exact, $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\mu}$, and corresponds to the $T\to0$, $n\to0$ limit of a Bose gas.
+2. The chemical potential is exact, $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\imath}$, and corresponds to the $T\to0$, $n\to0$ limit of a Bose gas.
 3. The transport equation conserves a number current rather than the entropy current, which is a functional of the occupation.
 4. The two currents agree only in the degenerate single-mode limit, so the closure's determinacy test fails by one whole function.
 5. A distribution of the corner's own resolvable width smears the phase by the same order as the eikonal error, which is the corner's one quantitative thermal statement and is about the approximation.

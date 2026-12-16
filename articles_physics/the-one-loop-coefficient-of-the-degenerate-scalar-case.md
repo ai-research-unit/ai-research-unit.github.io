@@ -89,7 +89,7 @@ the parent's gauge and Yukawa contributions, which are also proportional to $\mu
 the only mass available at $\Xi=0$. Hence
 
 $$
-\beta_{\mu_{s}}=\gamma_{ss}\,\mu_{s}+\mu_{\Xi}\Bigl[c_{\lambda}\bigl(\lambda_{1}+10\lambda_{3}+12\lambda_{4}\bigr)
+\beta_{\imath_{s}}=\gamma_{ss}\,\mu_{s}+\mu_{\Xi}\Bigl[c_{\lambda}\bigl(\lambda_{1}+10\lambda_{3}+12\lambda_{4}\bigr)
 +c_{g}g_{4}^{2}+c_{y}y^{2}+c_{y'}y'^{2}\Bigr],
 $$
 
@@ -122,7 +122,7 @@ logarithm that carries the physics.
 
 $$
 \frac{d}{d\ln\mu}\Bigl(\frac{\mu_{s}}{\mu_{\Xi}}\Bigr)
-=\frac{\beta_{\mu_{s}}}{\mu_{\Xi}}-\frac{\mu_{s}}{\mu_{\Xi}}\frac{\beta_{\mu_{\Xi}}}{\mu_{\Xi}}
+=\frac{\beta_{\imath_{s}}}{\mu_{\Xi}}-\frac{\mu_{s}}{\mu_{\Xi}}\frac{\beta_{\imath_{\Xi}}}{\mu_{\Xi}}
 =\bigl(\gamma_{ss}-\gamma_{\Xi\Xi}\bigr)\frac{\mu_{s}}{\mu_{\Xi}}
 +\Bigl[c_{\lambda}\bigl(\lambda_{1}+10\lambda_{3}+12\lambda_{4}\bigr)+c_{g}g_{4}^{2}+c_{y}y^{2}+c_{y'}y'^{2}\Bigr].
 $$
@@ -144,7 +144,7 @@ and run the parent's way.
 
 **Why it is cited and not repeated.** The Yukawa $\beta$ functions are a property of the fermion
 representation and the scalar's, and neither changed. A reader who wants the equations is referred to the
-parent's Yukawa article; the case's only interest in them is the entry they make in $\beta_{\mu_{s}}$.
+parent's Yukawa article; the case's only interest in them is the entry they make in $\beta_{\imath_{s}}$.
 
 ## The Scalar Term, Counted Two Ways
 
@@ -210,7 +210,7 @@ whole content.
 2. No representation and no multiplicity moved, so the gauge coefficient is inherited exactly.
 3. The four quartic $\beta$ functions are the parent's at one loop.
 4. The mass sector mixes: each mass has a counterterm proportional to the other.
-5. $\beta_{\mu_{s}}$ has a quartic part $\propto\lambda_{1}+10\lambda_{3}+12\lambda_{4}$ plus gauge and Yukawa
+5. $\beta_{\imath_{s}}$ has a quartic part $\propto\lambda_{1}+10\lambda_{3}+12\lambda_{4}$ plus gauge and Yukawa
    parts, all proportional to $\mu_{\Xi}$.
 6. The ratio $\mu_{s}/\mu_{\Xi}$ has an inhomogeneous flow; $\mu_{s}=0$ is not a fixed line.
 7. No two-loop coefficient is claimed.

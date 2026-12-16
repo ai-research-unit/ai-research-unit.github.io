@@ -21,7 +21,7 @@ Read along a line, the name says what a rescaling of the element reaches and the
 
 The article is a synthesis and belongs to the spectral-strata group. It repeats the short computation that makes the classification immediate, states the normal form and the coefficient of each class, proves the disjointness, and reads the classification on the two real slices. The norm $N=\langle\tilde Q\rangle_{\natural}$ and the dichotomy into potent and apotent are *N-Regularity and N-Degeneracy in the Biquaternion Algebra* and *The N-Regular, Spectrally Regular Sector: Apotent Elements*, §*The Name: Potent and Apotent*; the four sectors read through the two conditions are *Relations between the N Norm and Spectral Regularity and Degeneracy*; the shapes are *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*, *The Square Roots of One and the Idempotents of the Biquaternion Algebra* and *The Product of Two Unipotent Elements and Its Spectrum*; and each sector has its own article: *The N-Regular, Spectrally Regular Sector: Apotent Elements*, *The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements*, *The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements* and *The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements*.
 
-**Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu\in\mathbb{C}$, and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$, and
+**Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\imath\in\mathbb{C}$, and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$, and
 
 $$
 N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2,\qquad B^2=Q_x^2+Q_y^2+Q_z^2,\qquad \vec Q^2=-B^2e_t .
@@ -228,13 +228,11 @@ The potency is a scale and not a dynamical role: the reciprocal $\digamma_{\math
 
 ## The Material Slice
 
-In $\mathbb{B}_{\Phi}$ the element is $\tilde Q=i r_t e_t+\vec r$, so $N=|\vec r|^2-r_t^2$ and $B^2=|\vec r|^2$. The spectral condition $B^2=0$ forces $\vec r=0$: the only spectra encountered on the material slice are regular, and the slice meets the spectrally degenerate cone only at the scalar line $i\mathbb{R}^{\times}e_t$ of the scaled unipotents. No non-zero nilpotent and no non-trivial idempotent lies in the material slice.
+The material partition is read in [Introduction to the Spectral Strata and the N Norm in the Material Sector](introduction-to-the-spectral-strata-and-the-n-norm-in-the-material-sector.html).
 
 ## The Informational Slice
 
-In $\mathbb{B}_{\Psi}$ the element is $\tilde Q=q_t e_t+i\vec q$, so $N=q_t^2-|\vec q|^2$ and $B^2=-|\vec q|^2$. Again $B^2=0$ forces $\vec q=0$: the informational slice meets the spectrally degenerate cone only on the scalar line $\mathbb{R}^{\times}e_t$. The non-trivial idempotents $\tfrac12(e_t\pm i\vec u)$ lie on the informational slice; the nilpotents do not.
-
-Multiplication by $i$ satisfies $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ and swaps the two slices without permuting the sectors.
+The informational partition is read in [Introduction to the Spectral Strata and the N Norm in the Informational Sector](introduction-to-the-spectral-strata-and-the-n-norm-in-the-informational-sector.html).
 
 ## Summary
 

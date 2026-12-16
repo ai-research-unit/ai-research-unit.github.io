@@ -4,7 +4,7 @@
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The ultraviolet roster loses one counterterm and gains none, because a mass parameter renormalises
-multiplicatively: $\beta_{\mu_{\Xi}}\propto\mu_{\Xi}$, so zero stays zero. The infrared is new: fifteen massless
+multiplicatively: $\beta_{\imath_{\Xi}}\propto\mu_{\Xi}$, so zero stays zero. The infrared is new: fifteen massless
 modes make zero-momentum integrals diverge, and the case regulates them with a fictitious mass or by
 differentiating in the background, with the same answer.
 
@@ -76,7 +76,7 @@ says which scheme it means.
 
 1. Roster: minus $\delta\mu_{\Xi}$, plus nothing.
 2. $b_0=34/3$ from unchanged content.
-3. $\beta_{\mu_{\Xi}}\propto\mu_{\Xi}$.
+3. $\beta_{\imath_{\Xi}}\propto\mu_{\Xi}$.
 4. Two infrared devices agree.
 5. $A(\mathsf U_{\mathrm{dir}})$, $B(\mathsf U_{\mathrm{dir}})$ finite; $V$ itself not.
 6. No counterterm removes the finite part.

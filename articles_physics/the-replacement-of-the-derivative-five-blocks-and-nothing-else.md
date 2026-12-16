@@ -18,7 +18,7 @@ $$
 \boxed{\;9=\underbrace{1}_{\text{QCD}}+\underbrace{1}_{\text{QED}}+\underbrace{2}_{\text{CC}}+\underbrace{1}_{\text{NC}}+\underbrace{4}_{|DH|^2},\qquad 47=38+9\;}
 $$
 
-Why the five and not four. The scalar's derivative block is the fifth, and it is the one a reader is most likely to forget: $|D_\mu H|^2$ produces the two $hVV$ rows and the two $hhVV$ rows, and those four rows are interactions in exactly the sense the other five are. A count that names only QCD, QED and the two weak currents is counting the derivative on the fermions and forgetting it on the scalar.
+Why the five and not four. The scalar's derivative block is the fifth, and it is the one a reader is most likely to forget: $|D_\imath H|^2$ produces the two $hVV$ rows and the two $hhVV$ rows, and those four rows are interactions in exactly the sense the other five are. A count that names only QCD, QED and the two weak currents is counting the derivative on the fermions and forgetting it on the scalar.
 
 **The standing.** The replacement is standard. The corpus's own version is the line $\partial\to\partial+igA$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html). What this article adds is the enumeration of what the replacement produces, and the statement of what it does not.
 
@@ -27,13 +27,13 @@ Why the five and not four. The scalar's derivative block is the fifth, and it is
 The replacement, before and after the rotation.
 
 $$
-\partial_\mu\;\longrightarrow\;D_\mu=\partial_\mu+ig_s\sum_{a}G_{a,\mu}T_{a}+ig\sum_{a}W_{a,\mu}T_{a}+ig_{\mathrm Y}B_\mu Y ,
+\partial_\imath\;\longrightarrow\;D_\imath=\partial_\imath+ig_s\sum_{a}G_{a,\imath}T_{a}+ig\sum_{a}W_{a,\imath}T_{a}+ig_{\mathrm Y}B_\imath Y ,
 $$
 
 and in the mass basis, with $W_{3}=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$,
 
 $$
-D_\mu=\partial_\mu+ig_s\sum_{a}G_{a,\mu}T_{a}+ieQA_\mu+i\frac{g}{\cos\theta_W}\Bigl(T_3-Q\sin^2\theta_W\Bigr)Z_\mu+i\frac{\hat g}{\sqrt2}\bigl(T_+W_{+,\mu}+T_-W_{-,\mu}\bigr).
+D_\imath=\partial_\imath+ig_s\sum_{a}G_{a,\imath}T_{a}+ieQA_\imath+i\frac{g}{\cos\theta_W}\Bigl(T_3-Q\sin^2\theta_W\Bigr)Z_\imath+i\frac{\hat g}{\sqrt2}\bigl(T_+W_{+,\imath}+T_-W_{-,\imath}\bigr).
 $$
 
 Each term in the derivative is one block. Colour gives QCD, charge gives QED, the ladder gives the charged current, the diagonal combination gives the neutral current. The scalar carries the same derivative and its block is the fifth.
@@ -100,7 +100,7 @@ A reader who wants a sixth derivative block will find it in a different derivati
 
 ## Summary
 
-The replacement of the derivative by the covariant derivative produces five derivative blocks: QCD from colour, QED from charge, the charged current from the ladder, the neutral current from the diagonal combination, and the scalar's four rows from $|D_\mu H|^2$. It produces nine rows, and the other thirty-eight rows of the forty-seven come from the field strengths, the fermion kinetic terms, the potential and the Yukawa terms.
+The replacement of the derivative by the covariant derivative produces five derivative blocks: QCD from colour, QED from charge, the charged current from the ladder, the neutral current from the diagonal combination, and the scalar's four rows from $|D_\imath H|^2$. It produces nine rows, and the other thirty-eight rows of the forty-seven come from the field strengths, the fermion kinetic terms, the potential and the Yukawa terms.
 
 The absences are statements about quantum numbers. The gluon carries colour and no charge, so it does not couple to the photon or the $Z$. The neutrino carries no charge, so it does not couple to the photon. The right-handed fields carry no weak isospin, so the charged current is purely left-handed. The neutral generators are diagonal in the mass basis, so there is no flavour-changing neutral current.
 
@@ -110,7 +110,7 @@ A sixth derivative block would need a sixth kind of charge carrier, and the cont
 
 | Symbol | Meaning |
 |---|---|
-| $D_\mu$ | The covariant derivative, with one connection per gauge factor |
+| $D_\imath$ | The covariant derivative, with one connection per gauge factor |
 | $T_a$ | The colour generators, $a=1,\dots,8$ |
 | $T_\pm$ | The weak ladder operators |
 | five derivative blocks | QCD, QED, charged current, neutral current, scalar derivative |

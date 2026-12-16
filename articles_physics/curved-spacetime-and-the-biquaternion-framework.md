@@ -35,7 +35,7 @@ $$
 = -r'_{1t}r'_{2t} + \vec r_{\Phi,1}\cdot\vec r_{\Phi,2},
 $$
 
-a real scalar. Write $\langle \tilde{Q}_1, \tilde{Q}_2\rangle_{\natural}$ for this form; the units are $e_t, \vec e_x, \vec e_y, \vec e_z$ and the natural form on them is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$, so on the material sector, where $Q_t=i q'_t$, it is the Minkowski inner product of $\mathbb{B}_{\Phi} \cong \mathbb{R}^{1,3}$, its one minus the square of the $i$ in $Q_t$. It is preserved by rotor conjugation,
+a real scalar. Write $\langle \tilde{Q}_1, \tilde{Q}_2\rangle_{\natural}$ for this form; the units are $e_t, \vec e_x, \vec e_y, \vec e_z$ and the natural form on them is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$, so on the material sector, where $Q_t=i q'_t$, it is the Lorentzian inner product on $\mathbb{B}_{\Phi}$ of signature $(3,1)$, its one minus the square of the $i$ in $Q_t$. It is preserved by rotor conjugation,
 
 $$
 \langle \tilde U\tilde{Q}_1\tilde U^{*},\ \tilde U\tilde{Q}_2\tilde U^{*} \rangle = \langle \tilde{Q}_1, \tilde{Q}_2\rangle_{\natural},

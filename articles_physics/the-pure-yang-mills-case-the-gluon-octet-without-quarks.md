@@ -15,13 +15,13 @@
 
 $$
 \mathcal L_{\mathrm{YM}}
-=-\frac14G_{a,\mu\nu}G_{a,\mu\nu}
-+\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
+=-\frac14G_{a,\imath\jmath}G_{a,\imath\jmath}
++\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath},
 $$
 with
 $$
-G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_sf_{abc}G_{b,\mu} G_{c,\nu},
-\qquad \tilde G_{a,\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}G_{a,\rho\sigma}.
+G_{a,\imath\jmath}=\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath}+g_sf_{abc}G_{b,\imath} G_{c,\jmath},
+\qquad \tilde G_{a,\imath\jmath}=\tfrac12\varepsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}.
 $$
 
 **Parameters.** $g_s$ and $\theta_{\mathrm{QCD}}$: two. The gauge group is $\mathrm{SU}(3)_c$; the field is in the adjoint (octet, $8$ gauge bosons). There is no photon, no electric charge, no quark mass, no lepton mass, no charged fermion. The theta term is present because it is gauge invariant and dimension four; in the absence of quarks the axial rotation argument does not apply, and $\theta_{\mathrm{QCD}}$ is the CP-odd parameter of the pure-glue vacuum.
@@ -102,7 +102,7 @@ The effective-theory logic is the same in every corner: match, run, and expand. 
 
 The corners also illustrate the difference between a parameter and a computed coefficient. The Wilson coefficients of the effective theory are not new parameters of QCD+QED; they are functions of $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, computed by matching. A corner article that lists a coefficient such as the Euler–Heisenberg coefficient, the colour-Coulomb potential, or a hyperfine splitting is therefore reporting a derived number. If the coefficient depends on a non-perturbative matrix element such as a condensate or a decay constant, the article labels it as an input from the confined sector rather than as a perturbative prediction. This labelling is the main safeguard against overstating what the corner has computed.
 
-The Lagrangian is $\mathcal L_{\mathrm{YM}}=-\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}+\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$, with no Dirac term and no electric coupling. The beta function has only the gauge and ghost loops, giving $b_0=\tfrac{11}{3}C_A=11$, the most negative one-loop beta function in the category and the strongest asymptotic freedom. Confinement is the statement that the only finite-energy asymptotic states are colour-singlet glueballs and that a static colour source is joined to an opposite colour source by a flux tube of constant energy per length, producing a linearly rising potential and an area-law Wilson loop. Instantons are finite-action solutions with integer topological charge; theta weights them by $e^{i\theta k}$ and the theta vacuum is a coherent superposition. Without quarks there is no chiral symmetry to break spontaneously and no axial current to be anomalous; there is also no electric charge, no photon, and no electromagnetic coupling. The mass gap and glueball masses are non-perturbative quantities of the Yang–Mills theory, not parameters, and the only continuous inputs are the dimensionally transmuted $\Lambda_{\mathrm{YM}}$ and theta. The article keeps this case separate from pure QCD because adding quarks changes the beta coefficient, introduces chiral symmetry and its breaking, and adds a fermion determinant.
+The Lagrangian is $\mathcal L_{\mathrm{YM}}=-\tfrac14G_{a,\imath\jmath}G_{a,\imath\jmath}+\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$, with no Dirac term and no electric coupling. The beta function has only the gauge and ghost loops, giving $b_0=\tfrac{11}{3}C_A=11$, the most negative one-loop beta function in the category and the strongest asymptotic freedom. Confinement is the statement that the only finite-energy asymptotic states are colour-singlet glueballs and that a static colour source is joined to an opposite colour source by a flux tube of constant energy per length, producing a linearly rising potential and an area-law Wilson loop. Instantons are finite-action solutions with integer topological charge; theta weights them by $e^{i\theta k}$ and the theta vacuum is a coherent superposition. Without quarks there is no chiral symmetry to break spontaneously and no axial current to be anomalous; there is also no electric charge, no photon, and no electromagnetic coupling. The mass gap and glueball masses are non-perturbative quantities of the Yang–Mills theory, not parameters, and the only continuous inputs are the dimensionally transmuted $\Lambda_{\mathrm{YM}}$ and theta. The article keeps this case separate from pure QCD because adding quarks changes the beta coefficient, introduces chiral symmetry and its breaking, and adds a fermion determinant.
 
 ### Consistency Audit
 

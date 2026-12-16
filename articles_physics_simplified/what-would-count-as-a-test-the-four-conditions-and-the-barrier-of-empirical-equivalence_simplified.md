@@ -18,7 +18,7 @@
 
 ### 2. The barrier
 
-$\mathbb{B}\cong M_2(\mathbb{C})$ is a theorem, not a choice; $\mathbb{B}_\Phi\cong\mathbb{R}^{3,1}$ is Minkowski space; $\mathbb{B}_\Psi$ is the standard Hermitian operator space of a two-state system. All three are shared with the standard formalism, and nothing in the algebra carries a scale. **So S1 and S3 fail together for every algebraic quantity**, and a test must bring in a dynamics, a coupling, a scale or a selection principle.
+$\mathbb{B}\cong M_2(\mathbb{C})$ is a theorem, not a choice; the norm on $\mathbb{B}_\Phi$ has signature $(3,1)$; $\mathbb{B}_\Psi$ is the standard Hermitian operator space of a two-state system. All three are shared with the standard formalism, and nothing in the algebra carries a scale. **So S1 and S3 fail together for every algebraic quantity**, and a test must bring in a dynamics, a coupling, a scale or a selection principle.
 
 ### 3. Agreement is transcription's effect
 

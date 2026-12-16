@@ -9,7 +9,7 @@
 
 **Claim.** The vector Ward identity is exact,
 $$
-k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k),
+k_\imath\Gamma_\imath(p,p-k)=S^{-1}(p)-S^{-1}(p-k),
 \qquad
 Z_1=Z_2,
 \qquad
@@ -21,9 +21,9 @@ so the vertex's renormalisation equals the fermion field's and the charge is ren
 
 ### 1. The identity is the local phase's conservation
 
-The identity has three derivations. The path integral changes variables by a local phase, $\psi\to e^{2\pi i e\,\chi}\psi$ and $A_\mu\to A_\mu-\partial_\mu\chi$: the measure and the action are invariant, and the variation of the source terms gives the difference of the two fermion propagators, with a delta function at each fermion position. The Schwinger–Dyson route inserts the conserved current, $\partial_\mu J_\mu=0$, into the fermion propagator's equation, and the insertion is the vertex. The diagrammatic route says the sum of the vertex's and the self-energy's divergences cancels, and the identity is why the cancellation is exact. In position space the identity is the conservation of the current at an insertion,
+The identity has three derivations. The path integral changes variables by a local phase, $\psi\to e^{2\pi i e\,\chi}\psi$ and $A_\imath\to A_\imath-\partial_\imath\chi$: the measure and the action are invariant, and the variation of the source terms gives the difference of the two fermion propagators, with a delta function at each fermion position. The Schwinger–Dyson route inserts the conserved current, $\partial_\imath J_\imath=0$, into the fermion propagator's equation, and the insertion is the vertex. The diagrammatic route says the sum of the vertex's and the self-energy's divergences cancels, and the identity is why the cancellation is exact. In position space the identity is the conservation of the current at an insertion,
 $$
-\partial_\mu^{(x)}\bigl\langle T\,J_\mu(x)\,\psi(x_1)\bar\psi(x_2)\bigr\rangle
+\partial_\imath^{(x)}\bigl\langle T\,J_\imath(x)\,\psi(x_1)\bar\psi(x_2)\bigr\rangle
 =-ie\bigl[\delta^{4}(x-x_1)-\delta^{4}(x-x_2)\bigr]
 \bigl\langle T\,\psi(x_1)\bar\psi(x_2)\bigr\rangle ,
 $$
@@ -31,15 +31,15 @@ and the right-hand side is not zero: the current is conserved except at the poin
 
 ### 2. The tree check and the all-orders argument
 
-The vector Ward identity is the statement that the divergence of the vertex is the difference of the inverse propagators. At tree it is one line: the vertex is $\mathbf{g}_\mu$ and the inverse propagator is $\mathbf{g}_\mu p_\mu-m$, so
+The vector Ward identity is the statement that the divergence of the vertex is the difference of the inverse propagators. At tree it is one line: the vertex is $\mathbf{g}_\imath$ and the inverse propagator is $\mathbf{g}_\imath p_\imath-m$, so
 $$
-k_\mu\mathbf{g}_\mu=\mathbf{g}_\mu k_\mu=(\mathbf{g}_\mu p_\mu-m)-(\mathbf{g}_\mu(p_\mu-k_\mu)-m)=S^{-1}(p)-S^{-1}(p-k),
+k_\imath\mathbf{g}_\imath=\mathbf{g}_\imath k_\imath=(\mathbf{g}_\imath p_\imath-m)-(\mathbf{g}_\imath(p_\imath-k_\imath)-m)=S^{-1}(p)-S^{-1}(p-k),
 $$
-and between on-shell spinors the two sides vanish separately, $k_\mu\bar u(p)\mathbf{g}_\mu u(p-k)=0$ — the conserved current. The identity is not an approximation: at every order the momentum insertion replaces the internal fermion propagator by its inverse at $p$ and at $p-k$, and the two terms telescope. The only subtlety is the shift of the loop momentum, which is exact for the logarithm and ambiguous only for a quadratic divergence; the quadratic piece is absent by transversality, so the identity survives regularisation. The identity therefore holds at every order, not by a cancellation of diagrams but by an algebraic identity inside each diagram, and that is a stronger statement than the sum of the divergences cancelling. The three primitives are the photon self-energy, the fermion self-energy and the vertex; the identity relates their divergent parts, and the relation is what makes the theory renormalisable with one charge. Its content is local: it is the conservation of the phase current at the point where the photon attaches, not a global statement about an amplitude.
+and between on-shell spinors the two sides vanish separately, $k_\imath\bar u(p)\mathbf{g}_\imath u(p-k)=0$ — the conserved current. The identity is not an approximation: at every order the momentum insertion replaces the internal fermion propagator by its inverse at $p$ and at $p-k$, and the two terms telescope. The only subtlety is the shift of the loop momentum, which is exact for the logarithm and ambiguous only for a quadratic divergence; the quadratic piece is absent by transversality, so the identity survives regularisation. The identity therefore holds at every order, not by a cancellation of diagrams but by an algebraic identity inside each diagram, and that is a stronger statement than the sum of the divergences cancelling. The three primitives are the photon self-energy, the fermion self-energy and the vertex; the identity relates their divergent parts, and the relation is what makes the theory renormalisable with one charge. Its content is local: it is the conservation of the phase current at the point where the photon attaches, not a global statement about an amplitude.
 
 ### 3. $Z_1=Z_2$ at all orders
 
-Write the renormalised quantities in terms of the bare ones: $\Gamma_\mu=Z_1\Gamma_{\mathrm{bare},\mu}$, $S=Z_2S_{\mathrm{bare}}$, $A_\mu=Z_3^{1/2}A_{\mathrm{bare},\mu}$. The identity in renormalised quantities is the same as the bare identity, and substituting the constants gives $Z_1=Z_2$: the vertex's divergence and the fermion's are the same number. The equality is not a cancellation of two independently computed constants that happen to agree; it is the identity read at the pole, and it holds to all orders in the abelian theory.
+Write the renormalised quantities in terms of the bare ones: $\Gamma_\imath=Z_1\Gamma_{\mathrm{bare},\imath}$, $S=Z_2S_{\mathrm{bare}}$, $A_\imath=Z_3^{1/2}A_{\mathrm{bare},\imath}$. The identity in renormalised quantities is the same as the bare identity, and substituting the constants gives $Z_1=Z_2$: the vertex's divergence and the fermion's are the same number. The equality is not a cancellation of two independently computed constants that happen to agree; it is the identity read at the pole, and it holds to all orders in the abelian theory.
 
 | constant | one loop | what it multiplies |
 |---|---|---|
@@ -71,15 +71,15 @@ The running's numbers are $\alpha_u^{-1}(0)=861.023$ and $\alpha_u^{-1}(M_Z)=803
 
 ## Five-Sentence Summary
 
-1. The vector Ward identity $k_\mu\Gamma_\mu=S^{-1}(p)-S^{-1}(p-k)$ is exact at every order and makes the vertex and the fermion field share their divergence.
-2. The Ward identity $k_\mu\Gamma_\mu=S^{-1}(p)-S^{-1}(p-k)$ passes its tree check and telescopes at all orders, giving $Z_1=Z_2$.
+1. The vector Ward identity $k_\imath\Gamma_\imath=S^{-1}(p)-S^{-1}(p-k)$ is exact at every order and makes the vertex and the fermion field share their divergence.
+2. The Ward identity $k_\imath\Gamma_\imath=S^{-1}(p)-S^{-1}(p-k)$ passes its tree check and telescopes at all orders, giving $Z_1=Z_2$.
 3. The charge is $e_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}e_0=Z_3^{-1/2}e_0$, so only the photon field renormalises it.
 4. The constants are gauge-dependent but their ratio is not, and $Z_3^{-1/2}=1+2\pi\alpha_u/(6\pi\bar\epsilon)$ gives the $3.87\times10^{-4}$ excess.
 5. The running is $861.023$ to $803.934$, with $\beta=28(2\pi\alpha_u)^{2}/(9\pi)$ and a Landau pole at $10^{280}$ times the reference scale, unreachable.
 
 ## One-Sentence Version
 
-The exact Ward identity $k_\mu\Gamma_\mu=S^{-1}(p)-S^{-1}(p-k)$ makes $Z_1=Z_2$, so the charge is renormalised only by the photon field, $e_{\mathrm R}=Z_3^{-1/2}e_0$, and its running is the photon's self-energy.
+The exact Ward identity $k_\imath\Gamma_\imath=S^{-1}(p)-S^{-1}(p-k)$ makes $Z_1=Z_2$, so the charge is renormalised only by the photon field, $e_{\mathrm R}=Z_3^{-1/2}e_0$, and its running is the photon's self-energy.
 
 ## What This Simplification Omits
 

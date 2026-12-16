@@ -94,21 +94,21 @@ with the sum over the frame's rotations. The right-hand side is the potential's 
 **The fermion's contribution.** For a Dirac field with a matrix mass,
 
 $$
-T_{\xi,\mu\nu}=-\tfrac{1}{4}\bigl(\bar\xi iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\overset{\leftrightarrow}{D}_{\nu}\xi+\bar\xi iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\overset{\leftrightarrow}{D}_{\mu}\xi\bigr)
--\eta_{\mu\nu}\bigl(\bar\xi\,\mathbf{D}\xi-\bar\xi\,\mathbb M\,\xi\bigr),
+T_{\xi,\imath\jmath}=-\tfrac{1}{4}\bigl(\bar\xi iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\overset{\leftrightarrow}{D}_{\jmath}\xi+\bar\xi iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\overset{\leftrightarrow}{D}_{\imath}\xi\bigr)
+-\delta_{\imath\jmath}\bigl(\bar\xi\,\mathbf{D}\xi-\bar\xi\,\mathbb M\,\xi\bigr),
 $$
 
 and its trace is
 
 $$
-T_{\xi,\mu,\mu}=-\,\bar\xi\,\mathbb M\,\xi ,
+T_{\xi,\imath,\imath}=-\,\bar\xi\,\mathbb M\,\xi ,
 $$
 
 up to the kinetic term's vanishing on shell. So the fermion's stress trace is the mass bilinear, and the case's mass bilinear is traceless in flavour but not zero.
 
-**What tracelessness does to the stress's trace.** Nothing directly: $T_{\xi,\mu,\mu}$ is a spacetime trace of a flavour-traceless matrix, and the two traces are different. A reader who confuses them will expect the fermion's stress to be traceless on $D$, and it is not: $\operatorname{tr}_{\mathrm{flavour}}\mathbb M=0$ while $\bar\xi\mathbb M\xi$ is a number that need not vanish.
+**What tracelessness does to the stress's trace.** Nothing directly: $T_{\xi,\imath,\imath}$ is a spacetime trace of a flavour-traceless matrix, and the two traces are different. A reader who confuses them will expect the fermion's stress to be traceless on $D$, and it is not: $\operatorname{tr}_{\mathrm{flavour}}\mathbb M=0$ while $\bar\xi\mathbb M\xi$ is a number that need not vanish.
 
-**What does vanish.** The *trace-direction* contribution to the stress: since $\mathbb M$ does not depend on $t$, no $t$-derivative appears in $T_{\xi,\mu\nu}$, and the trace direction exerts no fermionic stress. That is the fluid's version of the force article's statement.
+**What does vanish.** The *trace-direction* contribution to the stress: since $\mathbb M$ does not depend on $t$, no $t$-derivative appears in $T_{\xi,\imath\jmath}$, and the trace direction exerts no fermionic stress. That is the fluid's version of the force article's statement.
 
 ## Why the Fluid Does Not Know the Trace
 
@@ -130,7 +130,7 @@ with $V_{k}$ the potential's diagonal entry in the eigenvalue frame and the fram
 
 **What the relation does not contain.** The fermions. The chart is the scalar's, so the equation of state it supplies is the scalar's, and the fermionic pressure is added by the bath's construction rather than by the chart. That separation is the parent's and the case's alike.
 
-**The one place the case's Yukawa changes the fluid's equation of state.** Through the total stress: the fermion's contribution to $T_{\mu\nu}$ carries $\mathbb M=y\Xi_{0}$, so the fluid's total equation of state has a fermionic term the parent's has with an extra trace piece. The scalar's relation is untouched and the total relation differs by one term.
+**The one place the case's Yukawa changes the fluid's equation of state.** Through the total stress: the fermion's contribution to $T_{\imath\jmath}$ carries $\mathbb M=y\Xi_{0}$, so the fluid's total equation of state has a fermionic term the parent's has with an extra trace piece. The scalar's relation is untouched and the total relation differs by one term.
 
 **Why the article states it this way.** Because a reader comparing the case's fluid with the sibling's will find that the sibling's *vorticities* change and the case's *equation of state* changes, and neither changes the chart. The two cases' differences are in different objects, which is the reason the two articles are not parallel in structure.
 

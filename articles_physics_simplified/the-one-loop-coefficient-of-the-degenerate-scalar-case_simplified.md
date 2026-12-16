@@ -42,7 +42,7 @@ symmetrically, $\mu_{\Xi}=0$ is not a fixed line when $\mu_{s}\neq0$.
 ### 4. The mixing coefficient
 
 $$
-\beta_{\mu_{s}}=\gamma_{ss}\mu_{s}+\mu_{\Xi}
+\beta_{\imath_{s}}=\gamma_{ss}\mu_{s}+\mu_{\Xi}
 \Bigl[c_{\lambda}\bigl(\lambda_{1}+10\lambda_{3}+12\lambda_{4}\bigr)+c_{g}g_{4}^{2}+c_{y}y^{2}+c_{y'}y'^{2}\Bigr].
 $$
 

@@ -58,7 +58,7 @@ $$
 \mathcal A_{1^3,\mathrm{lep}}=2Y_L^3-Y_e^3 .
 $$
 
-With the observed leptonic hypercharges $Y_L=-1/2$, $Y_e=-1$, the gravitational sum vanishes, but the other two do not: $\mathcal A_{2^2 1}=-1/2$ and $\mathcal A_{1^3}=3/4$. One might try to adjust $Y_L$ and $Y_e$ to satisfy the two failing conditions while keeping the observed electric charges $Q_e=-1$ and the neutrino charge $Q_\nu=0$; those charges fix $Y_L=-1/2$ and $Y_e=-1$ up to an overall normalization, so no adjustment is possible with the observed spectrum. Changing the lepton content (adding right-handed neutrinos or extra leptons) is a deformation, not a deletion of quarks; the minimal model with only the observed leptons is anomalous.
+With the observed leptonic hypercharges $Y_L=-1/2$, $Y_e=-1$, the gravitational sum vanishes, but the other two do not: $\mathcal A_{2^2 1}=-1/2$ and $\mathcal A_{1^3}=3/4$. One might try to adjust $Y_L$ and $Y_e$ to satisfy the two failing conditions while keeping the observed electric charges $Q_e=-1$ and the neutrino charge $Q_\jmath=0$; those charges fix $Y_L=-1/2$ and $Y_e=-1$ up to an overall normalization, so no adjustment is possible with the observed spectrum. Changing the lepton content (adding right-handed neutrinos or extra leptons) is a deformation, not a deletion of quarks; the minimal model with only the observed leptons is anomalous.
 
 The anomaly breaks the Slavnov–Taylor identity at one loop. The gauge boson self-energy develops a longitudinal divergence proportional to the anomaly coefficient; the theory is not renormalizable and the Ward identities for the currents are inconsistent. The quarks, with their colour multiplicity three, are therefore not optional: their hypercharge-weighted traces cancel the lepton anomalies. The factor three is the dimension of the colour multiplicity; because colour is not gauged in this category, it enters the anomaly sums as a plain multiplicity and there is no colour anomaly condition to add.
 
@@ -103,7 +103,7 @@ Applied to this article, the ledger gives: Why Quarks Cannot Be Deleted is count
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -135,8 +135,8 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
+| $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

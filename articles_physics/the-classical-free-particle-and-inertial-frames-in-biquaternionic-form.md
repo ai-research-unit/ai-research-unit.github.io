@@ -258,7 +258,7 @@ The transcription is transparent under the isomorphism $\mathsf{M}_2$ of the alg
 | Interval $\sum_{\imath}\varepsilon_{\imath} dx_{\imath} dx_{\imath}$ | $\langle d\tilde R_\Phi\rangle_{\natural} = d\tilde R_\Phi(d\tilde R_\Phi)^{\natural}$ | biquaternion norm on $\mathbb{B}_{\Phi}$ |
 | Four-velocity $v_{\imath}$ | $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ | $\mathbb{B}_{\Phi}$ |
 | Mass shell $\sum_{\imath}\varepsilon_{\imath} v_{\imath} v_{\imath} = -1$ | $\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -1$ | constraint in $\mathbb{B}_{\Phi}$ |
-| Four-momentum $p_{\imath} = (E, \vec p)$ | $\tilde{P}_{\Phi} = iE\,e_t + \vec p_\Phi$ | $\mathbb{B}_{\Phi}$ |
+| Four-momentum coefficients $p_{\imath}$ | $\tilde{P}_{\Phi} = iE\,e_t + \vec p_\Phi$ | $\mathbb{B}_{\Phi}$ |
 | Four-force $f_{\imath}$ | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = d\tilde{P}_{\Phi}/d\tau$ | $\mathbb{B}_{\Phi}$ |
 | Lorentz transformation $\Lambda_{\imath\jmath}$ | rotor conjugation $\tilde U_{\mathrm{lor}}(\cdot)\tilde U_{\mathrm{lor}}{}^{*}$ | rotor in $\mathbb{B}$ |
 | Boost | $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | $\mathbb{B}_{\Psi}$ |

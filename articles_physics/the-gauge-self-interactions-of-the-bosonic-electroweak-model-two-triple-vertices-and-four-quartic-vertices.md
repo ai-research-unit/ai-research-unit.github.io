@@ -15,7 +15,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **The answer.**
 
 $$
-\boxed{\;\{\gamma W_{+}W_{-},\ ZW_{+}W_{-}\}\ \text{and}\ \{W_{+}W_{-}W_{+}W_{-},\ W_{+}W_{-}AA,\ W_{+}W_{-}ZZ,\ W_{+}W_{-}AZ\}\subset -\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}\;}
+\boxed{\;\{\gamma W_{+}W_{-},\ ZW_{+}W_{-}\}\ \text{and}\ \{W_{+}W_{-}W_{+}W_{-},\ W_{+}W_{-}AA,\ W_{+}W_{-}ZZ,\ W_{+}W_{-}AZ\}\subset -\tfrac12W_{+,\imath\jmath}W_{-,\imath\jmath}\;}
 $$
 
 The six are all the gauge self-interactions of the model. There is no colour factor and no gluon analogue, because the colour block and its eight gluons are deleted.
@@ -25,7 +25,7 @@ The six are all the gauge self-interactions of the model. There is no colour fac
 The photon and the $Z$, each with the charged pair:
 
 $$
-\Gamma_{\gamma WW,\mu\nu\rho}=i\hat e \bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
+\Gamma_{\gamma WW,\imath\jmath\rho}=i\hat e \bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+g_{\jmath\rho}(k_2-k_3)_\imath+g_{\rho\imath}(k_3-k_1)_\jmath\bigr],
 $$
 
 and the $Z$ rule is the same tensor structure with $\hat e$ replaced by $\hat g\cos\theta_W$. The ratio is
@@ -41,7 +41,7 @@ There is no three-$W$ vertex. Charge conservation forbids three charged fields w
 One tensor bracket, four coefficients:
 
 $$
-\Gamma_{4V}=-i\,c_{4V}\bigl[2g_{\mu\nu}g_{\rho\sigma}-g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho}\bigr],
+\Gamma_{4V}=-i\,c_{4V}\bigl[2\delta_{\imath\jmath}g_{\rho\sigma}-g_{\imath\rho}g_{\jmath\sigma}-g_{\imath\sigma}g_{\jmath\rho}\bigr],
 $$
 
 with $c_{4V}$ one of the four entries below and the indices paired on the two $W$ legs and the two neutral legs.
@@ -80,22 +80,22 @@ The six are not six parameters; they are six functions of the two gauge coupling
 The gauge self-interactions are contained in the two curvature squares
 
 $$
--\frac14F_{a,\mu\nu}F_{a,\mu\nu}-\frac14B_{\mu\nu}B_{\mu\nu}.
+-\frac14F_{a,\imath\jmath}F_{a,\imath\jmath}-\frac14B_{\imath\jmath}B_{\imath\jmath}.
 $$
 
-Before rotation, the non-abelian curvature is $F_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$. The $\epsilon_{abc}$ term generates a cubic interaction among the three $W_{a}$ and a quartic interaction from the square of the commutator. The abelian curvature $B_{\mu\nu}$ has no self-interaction. After the neutral rotation and the definition of $W_{\pm}$, the same two terms produce the interactions of the broken mass basis. The rotation is orthogonal, so it preserves the normalisation of the kinetic terms and cannot change the total number of independent gauge self-couplings; it only distributes them among the mass eigenstates.
+Before rotation, the non-abelian curvature is $F_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$. The $\epsilon_{abc}$ term generates a cubic interaction among the three $W_{a}$ and a quartic interaction from the square of the commutator. The abelian curvature $B_{\imath\jmath}$ has no self-interaction. After the neutral rotation and the definition of $W_{\pm}$, the same two terms produce the interactions of the broken mass basis. The rotation is orthogonal, so it preserves the normalisation of the kinetic terms and cannot change the total number of independent gauge self-couplings; it only distributes them among the mass eigenstates.
 
 Consider first the triple interactions. The charged combinations $W_{\pm}$ couple to the neutral combination $W_{3}$, and $W_{3}$ is a linear combination of $A$ and $Z$:
 
 $$
-W_{3,\mu}=\cos\theta_W Z_\mu+\sin\theta_W A_\mu.
+W_{3,\imath}=\cos\theta_W Z_\imath+\sin\theta_W A_\imath.
 $$
 
 Substituting into the cubic part of $F_{a}F_{a}$ gives two triple vertices, $\gamma W_{+}W_{-}$ with strength $e=g\sin\theta_W$ and $ZW_{+}W_{-}$ with strength $\hat g\cos\theta_W$. Their ratio is $\cot\theta_W$. The tensor structure is fixed by Yang–Mills gauge invariance:
 
 $$
-\Gamma_{\gamma WW,\mu\nu\rho}(k_1,k_2,k_3)
-=i\hat e \left[(g^{-1})_{\mu\nu}(k_1-k_2)_{\rho}+(g^{-1})_{\nu\rho}(k_2-k_3)_{\mu}+(g^{-1})_{\rho\mu}(k_3-k_1)_{\nu}\right],
+\Gamma_{\gamma WW,\imath\jmath\rho}(k_1,k_2,k_3)
+=i\hat e \left[\delta_{\imath\jmath}(k_1-k_2)_{\rho}+(g^{-1})_{\jmath\rho}(k_2-k_3)_{\imath}+(g^{-1})_{\rho\imath}(k_3-k_1)_{\jmath}\right],
 $$
 
 with all momenta incoming and the $W$ lines carrying the appropriate signs; the $Z$ vertex has the same tensor with $e\to \hat g\cos\theta_W$. A three-$W$ vertex would require three charged fields with charges $+1,+1,-1$ or similar; the charges cannot sum to zero, and the neutral $W_{3}$ is not a charged field. The absence of a three-$W$ vertex is therefore a consequence of electric charge conservation, not of a cancellation. In the unbroken basis the cubic vertex is the antisymmetric $\epsilon_{abc}$ coupling of three $W_{a}$; after rotation, the charge basis separates it into the two neutral-plus-charged vertices and the would-be charged triple, which is absent because there is no neutral charged vector.
@@ -109,8 +109,8 @@ $$
 Their coefficients are fixed by the gauge couplings and the rotation angle. Writing the common tensor bracket as
 
 $$
-\Gamma_{4V,\mu\nu\rho\sigma}
-=-i\,c_{4V}\left[2(g^{-1})_{\mu\nu}(g^{-1})_{\rho\sigma}-(g^{-1})_{\mu\rho}(g^{-1})_{\nu\sigma}-(g^{-1})_{\mu\sigma}(g^{-1})_{\nu\rho}\right],
+\Gamma_{4V,\imath\jmath\rho\sigma}
+=-i\,c_{4V}\left[2\delta_{\imath\jmath}(g^{-1})_{\rho\sigma}-(g^{-1})_{\imath\rho}(g^{-1})_{\jmath\sigma}-(g^{-1})_{\imath\sigma}(g^{-1})_{\jmath\rho}\right],
 $$
 
 the coefficients are $c_{WWWW}=\hat g^2$, $c_{WWAA}=\hat e^2=\hat g^2\sin^2\theta_W$, $c_{WWZZ}=\hat g^2\cos^2\theta_W$, and $c_{WWAZ}=\hat e\hat g\cos\theta_W$. The geometric-mean identity
@@ -125,7 +125,7 @@ is a direct consequence of the fact that all four coefficients come from one $\h
 
 The six self-interactions are not six parameters. They are the components of two structure constants: the non-abelian triple vertex is fixed by $g$ and $\epsilon_{abc}$, and the quartic is fixed by $\hat g^2$ and the same structure constants. The Ward identities of the gauge theory follow from the Slavnov–Taylor identity and force the triple and quartic couplings to satisfy the same algebraic relations as the commutators of the generators. If one wrote an effective Lagrangian with independent $\kappa_\gamma$ and $\kappa_Z$ multiplying the triple vertices and independent $\lambda$'s multiplying the quartics, the resulting theory would not be renormalisable as a gauge theory unless the deviations were accompanied by higher-dimension operators suppressed by a cutoff. In the renormalisable bosonic electroweak model the six structures are therefore predictions of the two gauge couplings.
 
-The same statement holds for the relation between the $W_{+}W_{-}$ gauge couplings and the vector masses. The scalar kinetic term gives $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$; the gauge self-interactions are fixed by $g$ and $g_{\mathrm Y}$ alone. There is no independent "anomalous triple coupling" or "anomalous quartic coupling" at dimension four. The only possible independent couplings of this kind would be dimension-six or higher operators such as $(W_{+,\mu\nu}W_{-,\mu\nu})^2/v^2$, excluded by the renormalisable cut. This is the sense in which the bosonic electroweak model is predictive: once the four parameters are fixed, all gauge self-interactions are fixed.
+The same statement holds for the relation between the $W_{+}W_{-}$ gauge couplings and the vector masses. The scalar kinetic term gives $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$; the gauge self-interactions are fixed by $g$ and $g_{\mathrm Y}$ alone. There is no independent "anomalous triple coupling" or "anomalous quartic coupling" at dimension four. The only possible independent couplings of this kind would be dimension-six or higher operators such as $(W_{+,\imath\jmath}W_{-,\imath\jmath})^2/v^2$, excluded by the renormalisable cut. This is the sense in which the bosonic electroweak model is predictive: once the four parameters are fixed, all gauge self-interactions are fixed.
 
 ## Physical Consequences and High-Energy Behaviour
 

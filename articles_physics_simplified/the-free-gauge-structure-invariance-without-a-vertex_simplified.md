@@ -11,7 +11,7 @@ invariance and keeps the mass.
 ### 1. The massless invariance
 
 $$
-A_\mu\to A_\mu+\partial_\mu\alpha .
+A_\imath\to A_\imath+\partial_\imath\alpha .
 $$
 
 The photon and gluon densities are invariant. The invariance is present and unused, because there is no matter
@@ -20,7 +20,7 @@ current.
 ### 2. The massive absence
 
 $$
-M^2A_\mu A_\mu\to M^2A_\mu A_\mu+2M^2A_\mu\partial_\mu\alpha+\cdots .
+M^2A_\imath A_\imath\to M^2A_\imath A_\imath+2M^2A_\imath\partial_\imath\alpha+\cdots .
 $$
 
 The Proca mass breaks the invariance. The breaking is exact, not spontaneous.
@@ -32,8 +32,8 @@ The massless vector has two polarisations; the massive vector has three. The thi
 ### 4. The Stueckelberg form
 
 $$
--\tfrac14F_{\mu\nu}F_{\mu\nu}
-+\tfrac12m^2\left(A_\mu-\frac{1}{m}\partial_\mu\pi\right)^2 .
+-\tfrac14F_{\imath\jmath}F_{\imath\jmath}
++\tfrac12m^2\left(A_\imath-\frac{1}{m}\partial_\imath\pi\right)^2 .
 $$
 
 The massive vector is rewritten as a gauge theory with an extra scalar. The rewriting changes no physics.

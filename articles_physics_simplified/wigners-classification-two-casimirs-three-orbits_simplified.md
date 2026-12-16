@@ -51,9 +51,9 @@ That vanishing is forced by the orbit's geometry, not by a choice of representat
 
 | orbit | $C_1$ | $C_2$ | representative momentum | little group (dimension) | labels |
 |---|---|---|---|---|---|
-| timelike | $m^{2}$ | $m^{2}j(j+1)$, $j$ the spin | $(m,\vec 0)$ | $SU(2)$, rotations ($3$) | $(m,j)$ |
-| null | $0$ | $0$ for all physical representations | $(\omega,0,0,\omega)$ | $E(2)$, double covered ($3$) | $(0,h)$ |
-| spacelike | $-\mu^{2}$ | takes both signs | $(0,0,0,\mu)$ | $SU(1,1)$ ($3$) | none physical |
+| timelike | $m^{2}$ | $m^{2}j(j+1)$, $j$ the spin | $m\,e_t$ | $SU(2)$, rotations ($3$) | $(m,j)$ |
+| null | $0$ | $0$ for all physical representations | $\omega(e_t+\vec e_z)$ | $E(2)$, double covered ($3$) | $(0,h)$ |
+| spacelike | $-\mu^{2}$ | takes both signs | $\mu\vec e_z$ | $SU(1,1)$ ($3$) | none physical |
 
 On the massless orbit the two Casimirs are not independent, and the label distinguishing helicities must come from the little group directly. All three little groups are three-dimensional, as they must be: the orbit is three-dimensional and the group is six-dimensional.
 

@@ -43,7 +43,7 @@ With one source per carrier,
 
 $$
 Z[J]=\int\mathcal D\Xi\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal DA\,\mathcal Dc\,\mathcal D\bar c\;
-\exp\Bigl(2\pi i\bigl(S_{\mu_{\Xi}=\mu_{s}=0}+\text{source pairings}\bigr)\Bigr),
+\exp\Bigl(2\pi i\bigl(S_{\imath_{\Xi}=\imath_{s}=0}+\text{source pairings}\bigr)\Bigr),
 \qquad
 W=-\frac{i}{2\pi}\ln Z,\qquad
 \Gamma[\Phi]=W[J]-\int J\Phi .

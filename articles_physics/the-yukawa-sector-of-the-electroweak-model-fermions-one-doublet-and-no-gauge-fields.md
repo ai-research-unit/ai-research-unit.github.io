@@ -18,7 +18,7 @@ $$
 \boxed{\;
 \mathcal L_{\mathrm{Yuk}}
 =\sum_{\psi}\bar\psi\,\mathbf D_\partial\psi
-+\partial_\mu H^\dagger\partial_{\mu} H+\mu^2H^\dagger H-\lambda(H^\dagger H)^2
++\partial_\imath H^\dagger\partial_{\imath} H+\mu^2H^\dagger H-\lambda(H^\dagger H)^2
 -\bar Q_L\tilde H Y_{u} u_R-\bar Q_L H Y_{d} d_R-\bar L_L H Y_{e} e_R+\text{h.c.}
 \;}
 $$

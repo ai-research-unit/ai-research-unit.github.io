@@ -12,7 +12,7 @@
 
 1. **Scale.** $\Lambda\simeq M_W=\hat g\,v/2$.
 2. **Decoupling.** $W_{\pm},Z$ removed; Higgs removed if $m_h\gtrsim M_W$, kept if lighter; photon remains massless.
-3. **Low-energy theory.** $\mathcal L_{\mathrm{eff}}=\mathcal L_{\mathrm{EM}}+\frac{v^2}{4}\operatorname{Tr}[(D_\mu U)^\dagger D_{\mu} U]+\sum c_d\mathcal O_d/M_W^{d-4}$; optional light $h$.
+3. **Low-energy theory.** $\mathcal L_{\mathrm{eff}}=\mathcal L_{\mathrm{EM}}+\frac{v^2}{4}\operatorname{Tr}[(D_\imath U)^\dagger D_{\imath} U]+\sum c_d\mathcal O_d/M_W^{d-4}$; optional light $h$.
 4. **Matching.** Coefficients fixed by $g,g_{\mathrm Y},v,m_h$; first $(F^2)^2/M_W^4$ from a one-loop $W$ exchange, no tree-level photon self-coupling.
 5. **Absences.** No Fermi four-fermion operator, no top threshold, no colour threshold.
 
@@ -20,7 +20,7 @@
 
 The expansion is in $p/M_W$; the cutoff is the mass of the removed fields, not a new interaction scale. Full bosonic model applies above $M_W$.
 
-The decoupling corner integrates out the heavy $W_{\pm},Z$ and, if $m_h\gtrsim M_W$, the Higgs at $\Lambda\simeq M_W=\hat g\,v/2$; the photon remains massless as the only unbroken gauge field. Below $M_W$ the effective Lagrangian is $-\frac14F^2+\frac{v^2}{4}\operatorname{Tr}[(D_\mu U)^\dagger D_{\mu} U]+\sum_{d\ge6}c_d\mathcal O_d/M_W^{d-4}$, with the optional light Higgs sector if $m_h<M_W$; the chiral field $U=e^{i\pi_{a}\tau_{a}/v}$ encodes the Goldstones and the leading chiral coefficient is one. Matching at $M_W$ fixes the Wilson coefficients from $g,g_{\mathrm Y},v,m_h$; the photon has no tree-level self-interaction, and the first $F^4$ operator is generated at one loop by virtual $W_{\pm}$ exchange with coefficient of order $(2\pi\alpha_u)^{2}/M_W^4$ (the bosonic Euler–Heisenberg term). There is no Fermi four-fermion operator because there are no spin-half fields, and there is no top, charm, bottom or colour threshold; the only thresholds are the bosonic masses $M_W,M_Z,m_h$. The effective theory is valid for momenta $p\ll M_W$ and matches onto the full bosonic electroweak model above the cutoff; its power counting is in powers of $p/M_W$, with no theta-type operators.
+The decoupling corner integrates out the heavy $W_{\pm},Z$ and, if $m_h\gtrsim M_W$, the Higgs at $\Lambda\simeq M_W=\hat g\,v/2$; the photon remains massless as the only unbroken gauge field. Below $M_W$ the effective Lagrangian is $-\frac14F^2+\frac{v^2}{4}\operatorname{Tr}[(D_\imath U)^\dagger D_{\imath} U]+\sum_{d\ge6}c_d\mathcal O_d/M_W^{d-4}$, with the optional light Higgs sector if $m_h<M_W$; the chiral field $U=e^{i\pi_{a}\tau_{a}/v}$ encodes the Goldstones and the leading chiral coefficient is one. Matching at $M_W$ fixes the Wilson coefficients from $g,g_{\mathrm Y},v,m_h$; the photon has no tree-level self-interaction, and the first $F^4$ operator is generated at one loop by virtual $W_{\pm}$ exchange with coefficient of order $(2\pi\alpha_u)^{2}/M_W^4$ (the bosonic Euler–Heisenberg term). There is no Fermi four-fermion operator because there are no spin-half fields, and there is no top, charm, bottom or colour threshold; the only thresholds are the bosonic masses $M_W,M_Z,m_h$. The effective theory is valid for momenta $p\ll M_W$ and matches onto the full bosonic electroweak model above the cutoff; its power counting is in powers of $p/M_W$, with no theta-type operators.
 
 ## Five-Sentence Summary
 

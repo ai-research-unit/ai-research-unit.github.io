@@ -26,7 +26,7 @@ What "free" means here, and what it does not. A free part is the quadratic piece
 | row | piece | coefficient | propagates | real components |
 |---|---|---|---|---|
 | $1$ | $-\tfrac14\sum_a F_a F_a$ | $\tfrac14$ | fifteen vectors | $30$ |
-| $2$ | $+\sum_f\bar\xi\bigl(-i\sum_{\mu}\varepsilon_{\mu}\mathbf{g}_{\mu}D_{\mu}\bigr)\xi$ | $1$ | eight Weyl fields | $16$ |
+| $2$ | $+\sum_f\bar\xi\bigl(-i\sum_\imath\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}\bigr)\xi$ | $1$ | eight Weyl fields | $16$ |
 | $3$ | $+\operatorname{tr}(D\Xi)^{\dagger}(D\Xi)$ | $1$ | one Hermitian matrix | $16$ |
 
 One coupling sits in all three, because the covariant derivative sits in rows $2$ and $3$ and the curvature is the derivative of the connection in row $1$. So the free parts already contain every interaction of the category that carries a derivative, and the table is the reason [the audit](the-audit-above-m-c-every-constant-against-every-piece.html) finds $g_{4}$ in five of the seven vertex types.
@@ -47,8 +47,8 @@ So $-\tfrac14\sum FF=-\tfrac12\operatorname{tr}FF$, and a display written $-\tfr
 **Why $\tfrac14$ is canonical.** The quadratic part of the row is
 
 $$
--\tfrac14\sum_{a,\mu,\nu}\bigl(\partial_{\mu}A_{a,\nu}-\partial_{\nu}A_{a,\mu}\bigr)^{2}
-=-\tfrac12\sum_{a,\mu,\nu}\bigl(\partial_{\mu}A_{a,\nu}\bigr)^{2}
+-\tfrac14\sum_{a,\imath,\jmath}\bigl(\partial_{\imath}A_{a,\jmath}-\partial_{\jmath}A_{a,\imath}\bigr)^{2}
+=-\tfrac12\sum_{a,\imath,\jmath}\bigl(\partial_{\imath}A_{a,\jmath}\bigr)^{2}
 +\tfrac12\sum_{a}\bigl(\partial\cdot A_{a}\bigr)^{2}
 +\text{total derivative},
 $$
@@ -57,7 +57,7 @@ which is $\tfrac12$ of $(\partial A)^{2}$ per real component and per Lorentz ind
 
 The basis in which the same physics needs $\tfrac18$. Written with the printed arrays $G_{a}$ instead of the normalised $t_{a}$, the trace norms are $2$ on the fifteen and $12$ on the vacuum direction, so the coefficient is not $\tfrac14$ and not $\tfrac18$ uniformly: the printed frame is not orthonormal, and a coefficient that works on the fifteen fails on the corner. That is why every vertex of this category is read from $t_{a}$, and why [the primordial action](the-lagrangian-and-the-primordial-model.html) fixes the passage from the printed arrays to $t_{a}$ once, in one rescaling and one rotation of the diagonal frame.
 
-What the row does not carry. No mass: a term $\operatorname{tr}\sum_{\mu}\varepsilon_{\mu}A_{\mu} A_{\mu}$ is invariant under a global transformation and **not under a local one**, since $A_{\mu}\mapsto UA_{\mu}U^{\dagger}+\tfrac{i}{g}U\partial_{\mu}U^{\dagger}$ turns the quadratic form into something else. **No cubic $F^{3}$**: the curvature carries dimension two, so the cube carries six. **No derivative of the curvature**: dimension five. **And no $\theta_{4}$**: the topological density is a total derivative and the fourth condition excluded it, which is why [the complete Lagrangian density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) prints it in the topological block, outside the eleven rows.
+What the row does not carry. No mass: a term $\operatorname{tr}\sum_\imath\varepsilon_{\imath}A_{\imath} A_{\imath}$ is invariant under a global transformation and **not under a local one**, since $A_{\imath}\mapsto UA_{\imath}U^{\dagger}+\tfrac{i}{g}U\partial_{\imath}U^{\dagger}$ turns the quadratic form into something else. **No cubic $F^{3}$**: the curvature carries dimension two, so the cube carries six. **No derivative of the curvature**: dimension five. **And no $\theta_{4}$**: the topological density is a total derivative and the fourth condition excluded it, which is why [the complete Lagrangian density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) prints it in the topological block, outside the eleven rows.
 
 ## Row 2: The Fermion, and Why There Is No Half
 
@@ -115,7 +115,7 @@ What each free part buys, in the covariant gauge of the gauge rows.
 
 | field | quadratic part | propagator |
 |---|---|---|
-| $A_{a,\mu}$, fifteen | $-\tfrac14(\partial_{\mu}A_{a,\nu}-\partial_{\nu}A_{a,\mu})^{2}$ | $-i\delta_{\mu\nu}/k^{2}$ at $\zeta=1$ |
+| $A_{a,\imath}$, fifteen | $-\tfrac14(\partial_{\imath}A_{a,\jmath}-\partial_{\jmath}A_{a,\imath})^{2}$ | $-i\delta_{\imath\jmath}/k^{2}$ at $\zeta=1$ |
 | $\xi_{f}$, sixteen | $-i\xi^{\dagger}\bar\sum_{\imath}\varepsilon_{\imath}\sigma_{\imath} \partial_{\imath}\xi$ | $i\bar\sigma\cdot k/k^{2}$ |
 | $\chi_{a}$, fifteen | $\tfrac12(\partial\chi_{a})^{2}$ | $i/k^{2}$ |
 | $\tau=\operatorname{tr}\Xi/\sqrt2$ | $\tfrac12(\partial\tau)^{2}$ | $i/k^{2}$ |

@@ -40,7 +40,7 @@ the quenched approximation is the same six flavours.
 
 ## The Solutions
 
-**What the determinant's logarithm is.** The fermion determinant contributes $\mathrm{tr}\ln\bigl(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}-m\bigr)$ to
+**What the determinant's logarithm is.** The fermion determinant contributes $\mathrm{tr}\ln\bigl(-\sum_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}-m\bigr)$ to
 the action, and its one-loop piece in a background field is the quark loop: the closed fermion line that the quenched
 approximation sets to one. The coefficient it produces is $-\tfrac23$ per flavour in $b_0$, so the loop is a third of
 the gauge sector's $11$ and not a correction to it.
@@ -72,7 +72,7 @@ its precision.
 
 ## The Particular Cases
 
-**What quenching is, exactly.** The path integral's fermion determinant $\det\bigl(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}-m\bigr)$ is set to one, and the
+**What quenching is, exactly.** The path integral's fermion determinant $\det\bigl(-\sum_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}-m\bigr)$ is set to one, and the
 valence propagators are kept. So the quenched theory has quarks that propagate and no quark that polarises. That is a
 precise statement, and it is the reason quenching is not $N_f=0$: pure Yang–Mills deletes the quark rows of the
 density and the quenched theory does not.

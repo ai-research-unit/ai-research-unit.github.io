@@ -18,7 +18,7 @@ $$
 **The claim.** With both scalar masses zero, every coefficient that survives in the action is dimensionless:
 $g_{4}$, the four quartic couplings, the two Yukawa numbers. So the classical action is invariant under
 $\Xi(x)\mapsto e^{\omega}\Xi(e^{\omega}x)$, $\xi(x)\mapsto e^{3\omega/2}\xi(e^{\omega}x)$ and
-$A_{\mu}(x)\mapsto e^{\omega}A_{\mu}(e^{\omega}x)$. The case's entire mechanism is the anomaly of that
+$A_{\imath}(x)\mapsto e^{\omega}A_{\imath}(e^{\omega}x)$. The case's entire mechanism is the anomaly of that
 transformation, and an anomaly is a loop effect. The corner therefore does not approximate the case's answer; it
 removes the premise on which the answer stands. A remainder on a classical result is a correction. Here there is no
 classical result, because the classical theory is invariant under the very transformation the answer breaks.
@@ -43,7 +43,7 @@ action carries that unit.
 $$
 \Xi(x)\mapsto e^{\omega}\Xi(e^{\omega}x),\qquad
 \xi(x)\mapsto e^{3\omega/2}\xi(e^{\omega}x),\qquad
-A_{\mu}(x)\mapsto e^{\omega}A_{\mu}(e^{\omega}x).
+A_{\imath}(x)\mapsto e^{\omega}A_{\imath}(e^{\omega}x).
 $$
 
 **Why the double deletion is what buys it.** Row $4$ is $\mu_{\Xi}^{2}\operatorname{tr}\Xi^{2}$ and row $5$ is

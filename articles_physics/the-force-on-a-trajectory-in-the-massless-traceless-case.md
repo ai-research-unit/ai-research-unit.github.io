@@ -28,19 +28,19 @@ surviving Wong terms and the one changed contribution, and defers the derivation
 
 ## The Wong System
 
-A trajectory carries a position $x_{\mu}(\tau)$, a velocity $u_{\mu}$, and a matrix-valued charge $Q$ in the
+A trajectory carries a position $x_{\imath}(\tau)$, a velocity $u_{\imath}$, and a matrix-valued charge $Q$ in the
 fundamental. The parent's system is
 
 $$
-\frac{dQ}{d\tau}=-ig_{4}\bigl[A_{\mu}u_{\mu},Q\bigr],
+\frac{dQ}{d\tau}=-ig_{4}\bigl[A_{\imath}u_{\imath},Q\bigr],
 \qquad
-\frac{d}{d\tau}\bigl(mu_{\mu}\bigr)=g_{4}\operatorname{tr}\bigl(QF_{\mu\nu}\bigr)u_{\nu}
-+\partial_{\mu}\bigl(\text{scalar contribution}\bigr),
+\frac{d}{d\tau}\bigl(mu_{\imath}\bigr)=g_{4}\operatorname{tr}\bigl(QF_{\imath\jmath}\bigr)u_{\jmath}
++\partial_{\imath}\bigl(\text{scalar contribution}\bigr),
 $$
 
 and the two displayed terms are the two Wong terms: the first is the precession of the charge in the
-background connection, the second is the Lorentz force with that charge. Both are built from $g_{4}$, $A_{\mu}$
-and $F_{\mu\nu}$ and from no scalar coefficient, so neither changes at $\mu_{\Xi}=0$. The eighty brackets that
+background connection, the second is the Lorentz force with that charge. Both are built from $g_{4}$, $A_{\imath}$
+and $F_{\imath\jmath}$ and from no scalar coefficient, so neither changes at $\mu_{\Xi}=0$. The eighty brackets that
 make the precession non-abelian are present because the group is $\mathrm{SU}(4)$ with fifteen generators.
 
 **Why nothing changes here.** The deletion is in row $4$, the scalar's traceless mass. The connection's
@@ -71,7 +71,7 @@ are trivially true.
 The scalar exerts a force through $-\partial V/\partial\Xi$, and the case's potential has no linear term:
 
 $$
--\frac{\partial V}{\partial\Xi}\Big|_{\mu_{\Xi}=0}
+-\frac{\partial V}{\partial\Xi}\Big|_{\imath_{\Xi}=0}
 =-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1
 -2\lambda_{1}\Xi^{3}-2\lambda_{2}\operatorname{tr}(\Xi^{2})\Xi-\dots
 $$
@@ -93,12 +93,12 @@ preferred direction: exactly the statement the potential made, in the language o
 
 ## The Wong Equations, Written Out
 
-**The system.** A coloured trajectory $x_{\mu}(\tau)$ with charge $Q=Q_{a}t_{a}$ obeys
+**The system.** A coloured trajectory $x_{\imath}(\tau)$ with charge $Q=Q_{a}t_{a}$ obeys
 
 $$
-\frac{dx_{\mu}}{d\tau}=u_{\mu},\qquad
-m\frac{du_{\mu}}{d\tau}=g_{4}Q_{a}F_{\mu\nu,a}u_{\nu}+f_{\text{scalar},\mu},\qquad
-\frac{dQ}{d\tau}=-ig_{4}[A_{\mu}u_{\mu},Q],
+\frac{dx_{\imath}}{d\tau}=u_{\imath},\qquad
+m\frac{du_{\imath}}{d\tau}=g_{4}Q_{a}F_{\imath\jmath,a}u_{\jmath}+f_{\text{scalar},\imath},\qquad
+\frac{dQ}{d\tau}=-ig_{4}[A_{\imath}u_{\imath},Q],
 $$
 
 the third equation being the Wong equation proper: the charge precesses in the connection along the worldline.
@@ -106,7 +106,7 @@ The first two terms are the parent's and neither contains $\mu_{\Xi}$; the scala
 only place the deletion shows.
 
 **The scalar force.** For a scalar potential $V(\Xi)$ the force on a trajectory coupled through $\Xi$ is
-$f_{\text{scalar},\mu}=-\partial_{\mu}V$ evaluated on the worldline, and for a static background
+$f_{\text{scalar},\imath}=-\partial_{\imath}V$ evaluated on the worldline, and for a static background
 $f_{0}=0$, $\mathbf f=-\nabla V$. In the parent $\nabla V$ contains $2\mu_{\Xi}\Xi$ plus the quartic gradient; in
 the case only the quartic gradient remains. So the case's trajectories are the parent's with the linear
 restoring force removed — the same statement as the fluid article's, in the language of a single particle.
@@ -145,7 +145,7 @@ the origin and cubic elsewhere, which is a different statement.
 
 ## Checks
 
-1. The two Wong terms are built from $g_{4}$, $A_{\mu}$, $F_{\mu\nu}$ and $Q$, and none of those changes.
+1. The two Wong terms are built from $g_{4}$, $A_{\imath}$, $F_{\imath\jmath}$ and $Q$, and none of those changes.
 2. The eighty brackets, and therefore the precession, are present.
 3. The fermion mass matrix is $y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1$ and vanishes at $\Xi=0$.
 4. The scalar force $-\partial V/\partial\Xi$ has no term linear in $\Xi$ alone.
@@ -165,7 +165,7 @@ a preferred direction nor a preferred amplitude, which is the potential's statem
 | symbol | meaning |
 | --- | --- |
 | $Q$ | the matrix-valued charge in the fundamental |
-| $\tau$, $u_{\mu}$ | proper time and four-velocity of the trajectory |
+| $\tau$, $u_{\imath}$ | proper time and four-velocity of the trajectory |
 | $m_{i}$ | the fermion mass eigenvalues $y\xi\lvert u_{i}\rvert+4y't$ |
 
 ## Further Reading

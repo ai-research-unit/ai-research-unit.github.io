@@ -43,7 +43,7 @@ current by its mean.
 gauge field at zero momentum is a mass $\omega_p$. For the colour field the mass is the same construction applied to
 eight components.
 
-**The colour structure.** The mass term is $\tfrac12\omega_p^2A_{a,\mu} A_{a,\mu}$, and it is a scalar multiple of the identity on the adjoint:
+**The colour structure.** The mass term is $\tfrac12\omega_p^2A_{a,\imath} A_{a,\imath}$, and it is a scalar multiple of the identity on the adjoint:
 the eight directions are independent at the quadratic level. The non-commutativity appears only at cubic order, where
 the oscillation's amplitude couples to itself.
 
@@ -57,7 +57,7 @@ first correction and not part of its leading number.
 
 ## The Solutions
 
-**The uniform mode.** $A_{a,\mu}(t)=A_{a,\mu}(0)\cos(\omega_pt+\theta_{\mathrm{pha},a})$, with eight independent phases. The phases are
+**The uniform mode.** $A_{a,\imath}(t)=A_{a,\imath}(0)\cos(\omega_pt+\theta_{\mathrm{pha},a})$, with eight independent phases. The phases are
 independent at this order and the amplitude's direction is fixed; at cubic order the direction precesses, which is the
 colour charge's precession appearing in the field.
 
@@ -161,7 +161,7 @@ $g_s^2/(4\pi)$ is not small. The formula survives there; the derivation does not
 | $g_s$ | $1.5$ at $T=6.535\times10^{-21}$ |
 | $T$ | the temperature, $6.535\times10^{-21}$ |
 | $N_f$ | $3$ |
-| $A_{a,\mu}$ | the colour field, eight components |
+| $A_{a,\imath}$ | the colour field, eight components |
 | $k$ | the mode's momentum, zero here |
 
 ## Further Reading

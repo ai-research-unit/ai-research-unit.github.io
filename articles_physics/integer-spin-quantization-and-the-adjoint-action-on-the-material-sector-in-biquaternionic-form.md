@@ -174,7 +174,7 @@ The identity $(\tilde S_{\Psi,\mathrm{adj},3})^3=\tilde S_{\Psi,\mathrm{adj},3}$
 
 ## The Internal and Orbital Parts of Angular Momentum
 
-It is worth being precise about what the adjoint action is the action *on*. A field in the material sector is a map $\tilde{Ξ}:\mathbb{R}^{1,3}\to\mathbb{B}_{\Phi}$; its value at a point is a material biquaternion, and a rotation acts on it in two ways: on the point, through the argument, and on the value, through the adjoint action. The total angular momentum is the sum of the two,
+It is worth being precise about what the adjoint action is the action *on*. A field in the material sector is a map $\tilde{Ξ}:\mathbb{B}_{\Phi}\to\mathbb{B}_{\Phi}$; its value at a point is a material biquaternion, and a rotation acts on it in two ways: on the point, through the argument, and on the value, through the adjoint action. The total angular momentum is the sum of the two,
 
 $$
 \tilde S_{\Psi,\mathrm{tot},k}=\tilde L_{\imath}+\tilde S_{\Psi,k},
@@ -225,14 +225,14 @@ which is exactly the statement that the total internal angular momentum of a com
 An integer-spin field is quantized with commutators, not anticommutators. The mode expansion carries one oscillator pair for each of the $2s+1$ polarizations at each momentum,
 
 $$
-Ξ_{\mathrm{fop}}(x) = \int\!\frac{d^3p}{h^{3}}A_{\nu_\Phi}
+Ξ_{\mathrm{fop}}(x) = \int\!\frac{d^3p}{h^{3}}A_{\jmath_\Phi}
 \sum_{r=1}^{2s+1}\left[
 \xi_r(\vec p)\,a_{\mathrm{fop},r}(\vec p)\,\exp(-i\theta_{\mathrm{pwp}})
 + \xi_{r}^{*}(\vec p)\,a_{\mathrm{fop},r}^{\dagger}(\vec p)\,\exp(+i\theta_{\mathrm{pwp}})
 \right],
 $$
 
-where $A_{\nu_\Phi}^{2}=\frac{1}{2\omega_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of a frequency is a half power of the base units.
+where $A_{\jmath_\Phi}^{2}=\frac{1}{2\omega_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of a frequency is a half power of the base units.
 
 Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
 

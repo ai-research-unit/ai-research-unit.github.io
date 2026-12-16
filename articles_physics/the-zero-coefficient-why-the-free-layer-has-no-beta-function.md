@@ -148,7 +148,7 @@ consequence; this rung states the structural reason.
 The counterterm is the local term that cancels the divergence:
 
 $$
-\mathcal L_{\mathrm{ct}}=-\frac{b_0}{16\pi^2}\frac{1}{\epsilon}\tfrac14F_{\mu\nu}F_{\mu\nu}.
+\mathcal L_{\mathrm{ct}}=-\frac{b_0}{16\pi^2}\frac{1}{\epsilon}\tfrac14F_{\imath\jmath}F_{\imath\jmath}.
 $$
 
 In the free layer \(b_0=0\), so the counterterm is zero. The field strength renormalisation is also zero, because the

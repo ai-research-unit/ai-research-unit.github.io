@@ -11,7 +11,7 @@ mode it acts on.
 
 ### 1. The gauge identity is inherited
 
-$sA_{\mu}=D_{\mu}c$, $sc=\tfrac{i}{2}g_{4}\{c,c\}$, $s\bar c=\zeta^{-1}\partial_{\mu}A_{\mu}$, $s\Xi=i[c,\Xi]$ —
+$sA_{\imath}=D_{\imath}c$, $sc=\tfrac{i}{2}g_{4}\{c,c\}$, $s\bar c=\zeta^{-1}\partial_{\imath}A_{\imath}$, $s\Xi=i[c,\Xi]$ —
 none of the four contains $\mu_{\Xi}$ or $\mu_{s}$, because a mass coefficient is not a gauge charge. So nilpotency,
 the fifteen ghosts, the Slavnov–Taylor identities and the three-polarisation count are the parent's. The measure
 changes only in that two Gaussian mass parameters are absent, which is a propagator and not an integration domain.
@@ -29,7 +29,7 @@ non-renormalisation travel with it. No field moved, so no anomaly coefficient mo
 ### 3. The classical trace is exactly zero
 
 $$
-T_{\mu,\mu}=4V-\sum_{i}\varphi_{i}\frac{\partial V}{\partial\varphi_{i}}=0
+T_{\imath,\imath}=4V-\sum_{i}\varphi_{i}\frac{\partial V}{\partial\varphi_{i}}=0
 $$
 
 identically, because every monomial of the potential has degree four. Not on a hyperplane — everywhere, including
@@ -40,7 +40,7 @@ sibling's was $2\mu_{s}s^{2}$ off its hyperplane. The invariance here is strict,
 ### 4. The anomaly is the whole trace
 
 $$
-T_{\mu,\mu}=\frac{\beta(g_{4})}{2g_{4}}\operatorname{tr}F_{\mu\nu}F_{\mu\nu}
+T_{\imath,\imath}=\frac{\beta(g_{4})}{2g_{4}}\operatorname{tr}F_{\imath\jmath}F_{\imath\jmath}
 +\sum_{i}\beta_{\lambda_{i}}\mathcal O_{\lambda_{i}}
 +\gamma_{\Xi}\operatorname{tr}\bigl(\Xi D^{2}\Xi\bigr)+\dots
 $$

@@ -57,7 +57,7 @@ in the corpus's original Planck units. The energy scales as $v/g$: it is set by 
 **What it does not do.** It does not change any fermion number, because the model has no spin-half fields, no baryon-number current and no lepton-number current. The anomaly equation
 
 $$
-\partial_\mu j_{\mathrm{B},\mu}\propto N_f\,g^2\operatorname{Tr}(F\widetilde F)
+\partial_\imath j_{\mathrm{B},\imath}\propto N_f\,g^2\operatorname{Tr}(F\widetilde F)
 $$
 
 belongs to the parent with chiral fermions and its right side multiplies a current that does not exist here. Setting $N_f=0$ is the statement of this category: the topological change is present, the fermionic consequence is absent.
@@ -98,7 +98,7 @@ $$
 
 with $h(r)\to1$ at spatial infinity and $h(0)=0$, and with $\xi(r)\to0$ at infinity and $\xi(0)=\pi$ so that the gauge field is regular at the origin. The scalar field is a unit vector in the internal space multiplied by the radial profile; the factor $i\tau_a\hat x_a$ is a unitary matrix acting on the lower component of the doublet. The ansatz is spherically symmetric up to a combined spatial and gauge rotation; the gauge field and scalar field together are invariant under the diagonal subgroup, so the energy reduces to a one-dimensional integral.
 
-The static energy functional is the spatial integral of the Hamiltonian of the bosonic electroweak model. Because the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ and the sphaleron ansatz uses only the $\mathrm{SU}(2)_L$ connections with $B_\mu=0$, the hypercharge field does not contribute to the classical energy. The energy is
+The static energy functional is the spatial integral of the Hamiltonian of the bosonic electroweak model. Because the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ and the sphaleron ansatz uses only the $\mathrm{SU}(2)_L$ connections with $B_\imath=0$, the hypercharge field does not contribute to the classical energy. The energy is
 
 $$
 E=\frac{4\pi v}{g}\int_0^\infty d\tilde r\left[
@@ -141,12 +141,12 @@ It is not gauge invariant under large gauge transformations; a large gauge trans
 The change of Chern–Simons number is related to the space-time integral of the topological density,
 
 $$
-\Delta N_{\mathrm{CS}}=\frac{g^2}{32\pi^2}\int d^4x\,F_{a,\mu\nu}\widetilde F_{a,\mu\nu},
+\Delta N_{\mathrm{CS}}=\frac{g^2}{32\pi^2}\int d^4x\,F_{a,\imath\jmath}\widetilde F_{a,\imath\jmath},
 $$
 
-with $\widetilde F_{a,\mu\nu}=\tfrac12\epsilon_{\mu\nu\rho\sigma}F_{a,\rho\sigma}$. This relation is purely bosonic: it involves only the gauge curvature and its dual. In the parent Standard Model with chiral fermions, the anomaly equation ties this topological charge to the change of fermion number, with a factor proportional to the number of chiral species. In the bosonic electroweak model there is no spin-half field, so there is no fermion-number current and no anomaly equation of that kind. The integral $\int F\widetilde F$ is still defined, and the sphaleron still changes $N_{\mathrm{CS}}$, but it changes no fermionic observable because no fermionic observable exists.
+with $\widetilde F_{a,\imath\jmath}=\tfrac12\epsilon_{\imath\jmath\rho\sigma}F_{a,\rho\sigma}$. This relation is purely bosonic: it involves only the gauge curvature and its dual. In the parent Standard Model with chiral fermions, the anomaly equation ties this topological charge to the change of fermion number, with a factor proportional to the number of chiral species. In the bosonic electroweak model there is no spin-half field, so there is no fermion-number current and no anomaly equation of that kind. The integral $\int F\widetilde F$ is still defined, and the sphaleron still changes $N_{\mathrm{CS}}$, but it changes no fermionic observable because no fermionic observable exists.
 
-It is important to state the absence correctly. In the parent theory one says that the sphaleron violates baryon number because the chiral anomaly converts a change of $N_{\mathrm{CS}}$ into a change of baryon number. In this category the field content has no baryon-number current $j_{B,\mu}$, no lepton-number current, no chiral spin-half fields and no colour singlet baryon operator. The correct statement is therefore not that baryon number is conserved by a cancellation, but that baryon number is not a quantum number of the model. The sphaleron is a topological transition of the bosonic gauge field and a barrier in the bosonic free energy; the question of baryon-number violation does not arise.
+It is important to state the absence correctly. In the parent theory one says that the sphaleron violates baryon number because the chiral anomaly converts a change of $N_{\mathrm{CS}}$ into a change of baryon number. In this category the field content has no baryon-number current $j_{B,\imath}$, no lepton-number current, no chiral spin-half fields and no colour singlet baryon operator. The correct statement is therefore not that baryon number is conserved by a cancellation, but that baryon number is not a quantum number of the model. The sphaleron is a topological transition of the bosonic gauge field and a barrier in the bosonic free energy; the question of baryon-number violation does not arise.
 
 ## Thermal Transition Rate and Stability
 
@@ -164,7 +164,7 @@ The sphaleron also has a magnetic dipole moment and a $CP$ property: it is $C$-o
 
 ## Checks on the Sphaleron Article
 
-First, the configuration is a static finite-energy saddle with unit $\mathrm{SU}(2)_L$ winding and $B_\mu=0$. Second, the energy is $E_{\mathrm{sph}}=(4\pi v/g)B$ with $B\approx1.9$ and numerically $E_{\mathrm{sph}}\approx2.938\times10^{-16}$ in the corpus's units. Third, the energy scales as $v/g$ and is of order $1/M_W$ in size. Fourth, the fluctuation spectrum has one negative mode, translational and $\mathrm{U}(1)_{\mathrm{em}}$ zero modes, and no fermionic modes. Fifth, the sphaleron changes $N_{\mathrm{CS}}$ by one but changes no fermion number because there is no fermion-number operator. Sixth, the thermal rate is Boltzmann suppressed as $e^{-E_{\mathrm{sph}}/T}$ below the barrier. Seventh, the bosonic model is $CP$ conserving with real parameters and one doublet. These checks keep the topological statement separate from any baryon-number statement and make clear that the bosonic saddle is a property of the gauge-and-Higgs sector alone.
+First, the configuration is a static finite-energy saddle with unit $\mathrm{SU}(2)_L$ winding and $B_\imath=0$. Second, the energy is $E_{\mathrm{sph}}=(4\pi v/g)B$ with $B\approx1.9$ and numerically $E_{\mathrm{sph}}\approx2.938\times10^{-16}$ in the corpus's units. Third, the energy scales as $v/g$ and is of order $1/M_W$ in size. Fourth, the fluctuation spectrum has one negative mode, translational and $\mathrm{U}(1)_{\mathrm{em}}$ zero modes, and no fermionic modes. Fifth, the sphaleron changes $N_{\mathrm{CS}}$ by one but changes no fermion number because there is no fermion-number operator. Sixth, the thermal rate is Boltzmann suppressed as $e^{-E_{\mathrm{sph}}/T}$ below the barrier. Seventh, the bosonic model is $CP$ conserving with real parameters and one doublet. These checks keep the topological statement separate from any baryon-number statement and make clear that the bosonic saddle is a property of the gauge-and-Higgs sector alone.
 
 ## Standing
 

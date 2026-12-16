@@ -10,8 +10,8 @@
 ### 1. Two structures become one
 
 $$
-\Pi_{\mu\nu,ab}(q)=\delta_{ab}\left[\left(q^{2}(g^{-1})_{\mu\nu}-q_{\mu}q_{\nu}\right)\Pi(q^{2})+q_{\mu}q_{\nu}\Pi_{\text{long}}(q^{2})\right],
-\qquad q_\mu\Pi_{\mu\nu}=0\;\Longrightarrow\;\Pi_{\text{long}}=0 .
+\Pi_{\imath\jmath,ab}(q)=\delta_{ab}\left[\left(q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath}\right)\Pi(q^{2})+q_{\imath}q_{\jmath}\Pi_{\text{long}}(q^{2})\right],
+\qquad q_\imath\Pi_{\imath\jmath}=0\;\Longrightarrow\;\Pi_{\text{long}}=0 .
 $$
 
 Two Lorentz structures and one colour structure — the Killing form, by simplicity — would allow several functions; the Slavnov–Taylor identity leaves one. A longitudinal piece would be a gauge-field mass, so transversality is the statement that the mass stays zero, and a regulator that breaks the symmetry breaks it.
@@ -29,7 +29,7 @@ The seagull is a tadpole: scaleless, hence zero in dimensional regularisation, n
 
 ### 3. The ghost's three factors, and the census
 
-A complex adjoint scalar contributes $-\frac13C_A$ to the coefficient, twice a real adjoint's $-\frac16C_A$. The ghost is that field with two further differences: fermionic statistics, so a minus, and a vertex $gf_{abc}k_{\mu}$ carrying *one* momentum where the scalar's carries the sum of two, so a factor of a half. The product is $(+2)(-1)(\frac12)=-1$: the ghost contributes $+\frac16C_A$ where a real adjoint scalar contributes $-\frac16C_A$. It *adds* to the antiscreening at half a scalar's rate rather than screening. Drop the minus and pure Yang–Mills gives $\frac{10}{3}C_A$ instead of $\frac{11}{3}C_A$ — $10$ instead of $11$ at $\mathrm{SU}(3)$; forget the half as well and it gives $\frac{19}{6}C_A$ and $9.5$.
+A complex adjoint scalar contributes $-\frac13C_A$ to the coefficient, twice a real adjoint's $-\frac16C_A$. The ghost is that field with two further differences: fermionic statistics, so a minus, and a vertex $gf_{abc}k_{\imath}$ carrying *one* momentum where the scalar's carries the sum of two, so a factor of a half. The product is $(+2)(-1)(\frac12)=-1$: the ghost contributes $+\frac16C_A$ where a real adjoint scalar contributes $-\frac16C_A$. It *adds* to the antiscreening at half a scalar's rate rather than screening. Drop the minus and pure Yang–Mills gives $\frac{10}{3}C_A$ instead of $\frac{11}{3}C_A$ — $10$ instead of $11$ at $\mathrm{SU}(3)$; forget the half as well and it gives $\frac{19}{6}C_A$ and $9.5$.
 
 The rule: a closed loop carries $(-1)^{2s}$. The ghost is a scalar with spinor statistics, which is why the census does not count it: the thirty of the connections are the gauge field's two polarisations per generator, and the ghost's thirty components leave no on-shell state.
 

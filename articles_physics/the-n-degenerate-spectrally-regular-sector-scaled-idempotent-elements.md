@@ -1,4 +1,4 @@
-# __The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime)__
+# __The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements__
 
 ----> <a href="../articles_physics_simplified/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -702,146 +702,11 @@ If $\tilde Q=c\tilde\Pi_{\mathrm{id}}$ with $\tilde\Pi_{\mathrm{id}}$ Hermitian,
 
 ## The Material Slice
 
-### The Material Slice, in Brief
-
-On the material sector the norm is one real equation and the stratum is the light cone.
-
-$$
-\tilde P_\Phi=iEe_t+\vec p_\Phi,\qquad
-N=-E^{2}+\lvert\vec p_\Phi\rvert^{2},\qquad
-B^{2}=\lvert\vec p_\Phi\rvert^{2},
-$$
-
-so
-
-$$
-\Sigma_{01}\cap\mathbb{B}_{\Phi}
-=\left\{iE\left(e_t+\vec n\right)\ :\ E\neq0,\ \lvert\vec n\rvert=1\right\},
-$$
-
-a cone of real dimension three inside a stratum of real dimension six. The idempotent is $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t-i\vec n)$, and it is Hermitian.
-
-**The sum of two null momenta is massive unless they are parallel.**
-
-$$
-N(\tilde P_1+\tilde P_2)=-2E_1E_2\left(1-\cos\theta\right),
-\qquad
-m^{2}=2E_1E_2\left(1-\cos\theta\right),
-$$
-
-checked over one hundred random pairs to $7.1\times10^{-15}$.
-
-### The Light Cone
-
-On the material slice the norm is the interval and the vector square is the momentum squared.
-
-$$
-\tilde P_\Phi=iEe_t+\vec p_\Phi,\qquad
-N=-E^{2}+\lvert\vec p_\Phi\rvert^{2},\qquad
-B^{2}=\lvert\vec p_\Phi\rvert^{2}\ge0 .
-$$
-
-The stratum is one real equation and one inequality.
-
-$$
-N=0\iff\lvert\vec p\rvert=\lvert E\rvert,\qquad
-B^{2}\neq0\iff\vec p\neq0 ,
-$$
-
-so
-
-$$
-\Sigma_{01}\cap\mathbb{B}_{\Phi}
-=\left\{iE\left(e_t+\vec n\right)\ :\ E\neq0,\ \lvert\vec n\rvert=1\right\},
-$$
-
-a cone of real dimension three: one for the energy and two for the direction. The apex $\vec p=0$ with $E=0$ is excluded, and it belongs to the doubly degenerate stratum.
-
-A momentum costs one real equation because its norm is real on the material slice; a general element costs two because its norm is complex, so $N=0$ is a pair of real equations that must hold together. So nullness of a momentum is one condition inside the sector, and nullness of a field is the intersection of two.
-
-The idempotent is the Hermitian projector along the direction.
-
-$$
-\tilde\Pi_{\mathrm{id}}=\frac{\tilde P_\Phi}{2Q_t}=\frac{1}{2}\left(e_t-i\vec n\right),\qquad
-\tilde\Pi_{\mathrm{id}}^{*}=\tilde\Pi_{\mathrm{id}},\qquad
-\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}
-$$
-
-for every real unit $\vec n$, checked to machine zero. So the material idempotents are a two-sphere inside the complex quadric, and the two-sphere is the celestial sphere of the momentum.
-
-The momentum is one spinor times its conjugate. In the matrix model the null momentum is rank one and anti-Hermitian, so $-i\tilde P_\Phi$ is a positive rank-one element and factors through a column:
-
-$$
-\tilde P_\Phi=i\,\zeta\zeta^{\dagger},\qquad
-\zeta\in\mathbb{C}^{2},\qquad
-\zeta^{\dagger}\zeta=2E,
-$$
-
-checked to $3\times10^{-15}$ on null momenta of three energies. Here $\zeta$ is a two-component column, not the root of $+1$ written $\vec\zeta$ above. The cone sees $\zeta$ only through the projector $\zeta\zeta^{\dagger}$: the rotation $\zeta\mapsto e^{i\xi_{\mathrm{pot}}}\zeta$ leaves $\tilde P_\Phi$ unchanged, so the cone holds the ray of the spinor and not its phase.
-
-The two moduli carry the energy and the mass. Off the cone the matrix has the eigenvalues $Q_t\pm iB$, whose moduli are $E\pm\lvert\vec p\rvert$ on the material slice. Their sum is twice the energy, their product is the mass squared,
-
-$$
-\left(E+\lvert\vec p\rvert\right)\left(E-\lvert\vec p\rvert\right)=E^{2}-\lvert\vec p\rvert^{2}=m^{2},
-$$
-
-and their ratio is
-
-$$
-\frac{E-\lvert\vec p\rvert}{E+\lvert\vec p\rvert}=e^{-2\theta_{\mathrm{rap}}}.
-$$
-
-At $\vec p=0$ the ratio is one and the two moduli coincide at $m$; at $\lvert\vec p\rvert=E$ it is zero and the smaller one is gone. The rank drop is the limit of a ratio that the boost sets, not a separate condition.
-
-This is why the cone derives no spin. A helicity is the weight of a phase under the little group, and the phase is exactly what $\tilde P_\Phi$ does not see. So the cone supplies the ray and cannot supply the weight, which is the division of labour of I.10.an read as a computation rather than as a claim.
-
-The name for the material element is the light ray. It has a direction, an energy and a phase; it has no rest frame, no inverse and no generator. Those six statements are the six computations of this entry read on the material slice, and none of them is an extra assumption. A light ray in this sense is not a trajectory and not a world line: it is one null element, with its projector, its spectrum and its two annihilators.
-
-### The Two Frequencies, One of Them Zero
-
-The spectrum on the material slice is $\{2iE,\,0\}$.
-
-$$
-\eta_{+}=2iE,\qquad
-\eta_{-}=0,\qquad
-\tilde P_\Phi=2iE\,\tilde\Pi_{\mathrm{id}} .
-$$
-
-The non-zero eigenvalue is the light-cone frequency and the zero eigenvalue is the frozen mode. The spectral writing has two terms, the first non-zero and the second zero, and the second idempotent is present and non-trivial.
-
-The element is anti-Hermitian and the idempotent is Hermitian. $\tilde P_\Phi^{*}=-\tilde P_\Phi$ on the material slice, while $\tilde\Pi_{\mathrm{id}}^{*}=\tilde\Pi_{\mathrm{id}}$. So the momentum is an imaginary multiple of a projector, and the projector is the object with unit trace. The pair is the algebraic form of the statement that a state is a projector and a momentum is a weight.
-
-### The Sum of Two Rays
-
-**Two null momenta sum to a massive one unless they are parallel.**
-
-$$
-N(\tilde P_1+\tilde P_2)=-2E_1E_2\left(1-\cos\theta\right),
-\qquad
-m^{2}=2E_1E_2\left(1-\cos\theta\right),
-$$
-
-checked over one hundred random pairs to $7.1\times10^{-15}$.
-
-The three limiting cases are the three kinematic statements.
-
-| configuration | $N$ | $B^{2}$ | where the sum lies |
-| --- | --- | --- | --- |
-| parallel, any energies | $0$ | $(E_1+E_2)^{2}$ | the stratum: one ray with the summed energy |
-| equal energies, $\theta=\pi/2$ | $-2E^{2}$ | $2E^{2}$ | the open stratum: a massive element |
-| equal energies, $\theta=\pi$ | $-4E^{2}$ | $0$ | the scalar line: the rest frame |
-
-The first row is energy additivity. Two collinear rays are one ray, and its vector square is the square of the summed energy. That is not a new theorem; it is the statement that the stratum is a cone and that parallel null momenta are proportional.
-
-The third row is the rest frame of a pair. Two equal and opposite rays have zero total momentum and non-zero total energy; their sum is a point of the scalar line, which is the stratum read by the previous entry. So the rest frame is reachable as a sum of two light rays, and the mass of the pair is the whole of the energy in that frame.
-
-The second row is the generic case, and it is the one that matters. No addend is massive and the sum is, so mass is not additive and is not carried by either summand. In this algebra the mass of a sum of two null momenta is exactly the failure of the two to be parallel, and the measure of that failure is $1-\cos\theta$.
+The material part of this sector is read in [The N-Degenerate, Spectrally Regular Sector in the Material Sector: Massless in Motion](the-n-degenerate-spectrally-regular-sector-in-the-material-sector-massless-in-motion.html).
 
 ## The Informational Slice
 
-In $\mathbb{B}_{\Psi}$ the element is $\tilde Q=q_t(e_t+i\vec u)$ with $q_t\in\mathbb{R}^{\times}$ and $|\vec u|=1$: a non-zero real multiple of the Hermitian idempotent $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$. Its spectrum is $\{2q_t,0\}$, $N=0$ and $B^2=-q_t^2\neq0$. The informational reading is the pure state: the projector is the state, the scale $2q_t$ is its weight, and the element is a zero divisor with a full eigenbasis and no inverse.
-
-Multiplication by $i$ gives $q_t(i e_t-\vec u)\in\mathbb{B}_{\Phi}$, with $N$ and $B^2$ negated, so the sector is preserved and the halves are exchanged.
+The informational part of this sector is read in [The N-Degenerate, Spectrally Regular Sector in the Informational Sector: Pure States](the-n-degenerate-spectrally-regular-sector-in-the-informational-sector-pure-states.html).
 
 ## The Reach of the Three Carriers
 
@@ -1275,7 +1140,7 @@ The null cone is the determinant-zero quadric: complex dimension three over $\ma
 
 ## Further Reading
 
-In this category. [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) is the parent entry and states the two predicates and the four strata. [The N-Regular, Spectrally Regular Sector: Apotent Elements (mass in motion)](the-n-regular-spectrally-regular-sector-apotent-elements.html) reads the open stratum, whose wall at $N=0$ is this entry. [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (the rest frame and the exceptional point)](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html) reads the other mixed stratum, which fails in the opposite description: there the modulus survives and the eigenbasis does not. [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (the vacuum and the ladder)](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html) reads the intersection of the two cones, which is this stratum's boundary and the part of the cone the apex and the nilpotent directions contribute; it is the entry that follows this one in the menu. [The Four Sectors on the Two Indefinite Slices](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices.html) places this stratum among the four cells of the slice, where it is the one of real dimension three.
+In this category. [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) is the parent entry and states the two predicates and the four strata. [The N-Regular, Spectrally Regular Sector: Apotent Elements](the-n-regular-spectrally-regular-sector-apotent-elements.html) reads the open stratum, whose wall at $N=0$ is this entry. [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html) reads the other mixed stratum, which fails in the opposite description: there the modulus survives and the eigenbasis does not. [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html) reads the intersection of the two cones, which is this stratum's boundary and the part of the cone the apex and the nilpotent directions contribute; it is the entry that follows this one in the menu. [The Four Sectors on the Two Indefinite Slices](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices.html) places this stratum among the four cells of the slice, where it is the one of real dimension three.
 
 Mathematics. [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](../articles_maths/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html) is the source; [The Eigenbasis of a Spectrally Regular Biquaternion](../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html) owns the eigenbasis and the corner data on the whole spectrally regular part, [The Null Quadric and Its Projective Geometry](../articles_maths/the-null-quadric-and-its-projective-geometry.html) owns the rulings and the base of the bundle, and [The Polar Decomposition of an N-Degenerate Biquaternion](../articles_maths/the-polar-decomposition-of-an-n-degenerate-biquaternion.html) states where the modulus has no value.
 

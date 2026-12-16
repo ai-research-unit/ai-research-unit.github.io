@@ -16,13 +16,13 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\Delta_{A,\mu\nu}(q)=\frac{-ig_{\mu\nu}}{q^2+i\epsilon},\quad
-\Delta_{Z,\mu\nu}(q)=\frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_Z^2)}{q^2-M_Z^2+i\epsilon},\quad
-\Delta_{W,\mu\nu}(q)=\frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_W^2)}{q^2-M_W^2+i\epsilon}
+\Delta_{A,\imath\jmath}(q)=\frac{-i\delta_{\imath\jmath}}{q^2+i\epsilon},\quad
+\Delta_{Z,\imath\jmath}(q)=\frac{-i(\delta_{\imath\jmath}-q_\imath q_\jmath/M_Z^2)}{q^2-M_Z^2+i\epsilon},\quad
+\Delta_{W,\imath\jmath}(q)=\frac{-i(\delta_{\imath\jmath}-q_\imath q_\jmath/M_W^2)}{q^2-M_W^2+i\epsilon}
 \;}
 $$
 
-in unitary gauge; in $R_\xi$ gauges the longitudinal numerator is replaced by $-i(g_{\mu\nu}-(1-\xi)q_\mu q_\nu/(q^2-\xi M^2))/(q^2-M^2+i\epsilon)$. The fermion propagator is $S_f(q)=i\bigl(i\sum_\mu q_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}+m_f\bigr)/(q^2-m_f^2+i\epsilon)$; the ghost propagator is $i/(q^2-\xi M^2+i\epsilon)$ for the adjoint $\mathrm{SU}(2)_L$ ghosts.
+in unitary gauge; in $R_\xi$ gauges the longitudinal numerator is replaced by $-i(\delta_{\imath\jmath}-(1-\xi)q_\imath q_\jmath/(q^2-\xi M^2))/(q^2-M^2+i\epsilon)$. The fermion propagator is $S_f(q)=i\bigl(i\sum_\imath q_\imath L_{e_\imath}R_{\vec e_{\mathrm{spt}(\imath)}}+m_f\bigr)/(q^2-m_f^2+i\epsilon)$; the ghost propagator is $i/(q^2-\xi M^2+i\epsilon)$ for the adjoint $\mathrm{SU}(2)_L$ ghosts.
 
 ## The Generating Functional
 
@@ -31,7 +31,7 @@ The path integral is
 $$
 Z[J,\bar\eta,\eta]
 =\int\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\psi\,\mathcal D\bar\psi\,
-\exp\left[i\int d^4x\left(\mathcal L_{\mathrm{EW}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+J_{\mu,a}W_{a,\mu}+J_{B,\mu} B_{\mu}+\bar\eta\psi+\bar\psi\eta\right)\right],
+\exp\left[i\int d^4x\left(\mathcal L_{\mathrm{EW}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+J_{\imath,a}W_{a,\imath}+J_{B,\imath} B_{\imath}+\bar\eta\psi+\bar\psi\eta\right)\right],
 $$
 
 with a factor three for the three degenerate colour copies in the quark measure (or equivalently three identical quark fields with no colour interaction). The gauge-fixing and ghost terms remove the overcounting of gauge orbits. The Schwinger–Dyson equations follow from invariance of the measure and give the Ward and Slavnov–Taylor identities among Green's functions. Sources for the ghost fields and for the Nakanishi–Lautrup fields complete the BRST doublets; physical amplitudes are independent of the sources and of $\xi$.
@@ -42,10 +42,10 @@ The generating functional of connected Green's functions is $W=-i\ln Z$, and the
 
 | field | propagator | mass | colour factor |
 |---|---|---|---|
-| photon $A_\mu$ | $-ig_{\mu\nu}/(q^2+i\epsilon)$ | $0$ | none |
-| $Z_\mu$ | $-i(g_{\mu\nu}-q_\mu q_\nu/M_Z^2)/(q^2-M_Z^2+i\epsilon)$ | $M_Z$ | none |
-| $W_{\pm,\mu}$ | $-i(g_{\mu\nu}-q_\mu q_\nu/M_W^2)/(q^2-M_W^2+i\epsilon)$ | $M_W$ | none |
-| fermion $\psi_f$ | $i\bigl(i\sum_\mu q_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}+m_f\bigr)/(q^2-m_f^2+i\epsilon)$ | $m_f$ | $3$ for quark flavour sums, $1$ for leptons |
+| photon $A_\imath$ | $-i\delta_{\imath\jmath}/(q^2+i\epsilon)$ | $0$ | none |
+| $Z_\imath$ | $-i(\delta_{\imath\jmath}-q_\imath q_\jmath/M_Z^2)/(q^2-M_Z^2+i\epsilon)$ | $M_Z$ | none |
+| $W_{\pm,\imath}$ | $-i(\delta_{\imath\jmath}-q_\imath q_\jmath/M_W^2)/(q^2-M_W^2+i\epsilon)$ | $M_W$ | none |
+| fermion $\psi_f$ | $i\bigl(i\sum_\imath q_\imath L_{e_\imath}R_{\vec e_{\mathrm{spt}(\imath)}}+m_f\bigr)/(q^2-m_f^2+i\epsilon)$ | $m_f$ | $3$ for quark flavour sums, $1$ for leptons |
 | Higgs $h$ | $i/(q^2-m_h^2+i\epsilon)$ | $m_h$ | none |
 | $\mathrm{SU}(2)_L$ ghost $c_{a}$ | $i/(q^2-\xi_WM_W^2+i\epsilon)$ | $\sqrt{\xi_W}M_W$ | none |
 
@@ -64,15 +64,15 @@ The central relation of the article is
 
 $$
 \boxed{\;
-\Delta_{A,\mu\nu}(q)=\frac{-ig_{\mu\nu}}{q^2+i\epsilon},\quad
-\Delta_{Z,\mu\nu}(q)=\frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_Z^2)}{q^2-M_Z^2+i\epsilon},\quad
-\Delta_{W,\mu\nu}(q)=\frac{-i(g_{\mu\nu}-q_\mu q_\nu/M_W^2)}{q^2-M_W^2+i\epsilon}
+\Delta_{A,\imath\jmath}(q)=\frac{-i\delta_{\imath\jmath}}{q^2+i\epsilon},\quad
+\Delta_{Z,\imath\jmath}(q)=\frac{-i(\delta_{\imath\jmath}-q_\imath q_\jmath/M_Z^2)}{q^2-M_Z^2+i\epsilon},\quad
+\Delta_{W,\imath\jmath}(q)=\frac{-i(\delta_{\imath\jmath}-q_\imath q_\jmath/M_W^2)}{q^2-M_W^2+i\epsilon}
 \;}
 $$
 
 The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
-**Step 1.** in unitary gauge; in $R_\xi$ gauges the longitudinal numerator is replaced by $-i(g_{\mu\nu}-(1-\xi)q_\mu q_\nu/(q^2-\xi M^2))/(q^2-M^2+i\epsilon)$. The fermion propagator is $S_f(q)=i\bigl(i\sum_\mu q_\mu L_{e_\mu}R_{\vec e_{\mathrm{spt}(\mu)}}+m_f\bigr)/(q^2-m_f^2+i\epsilon)$; the ghost propagator is $i/(q^2-\xi M^2+i\epsilon)$ for the adjoint $\mathrm{SU}(2)_L$ ghosts.
+**Step 1.** in unitary gauge; in $R_\xi$ gauges the longitudinal numerator is replaced by $-i(\delta_{\imath\jmath}-(1-\xi)q_\imath q_\jmath/(q^2-\xi M^2))/(q^2-M^2+i\epsilon)$. The fermion propagator is $S_f(q)=i\bigl(i\sum_\imath q_\imath L_{e_\imath}R_{\vec e_{\mathrm{spt}(\imath)}}+m_f\bigr)/(q^2-m_f^2+i\epsilon)$; the ghost propagator is $i/(q^2-\xi M^2+i\epsilon)$ for the adjoint $\mathrm{SU}(2)_L$ ghosts.
 
 **Step 2.** with a factor three for the three degenerate colour copies in the quark measure (or equivalently three identical quark fields with no colour interaction). The gauge-fixing and ghost terms remove the overcounting of gauge orbits.
 
@@ -97,7 +97,7 @@ Applied to this article, the ledger gives: The Propagators, the Generating Funct
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -130,8 +130,8 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
+| $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

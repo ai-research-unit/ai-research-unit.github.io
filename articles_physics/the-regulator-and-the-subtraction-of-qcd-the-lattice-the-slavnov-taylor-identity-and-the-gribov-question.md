@@ -137,7 +137,7 @@ non-abelian case has it through the Slavnov–Taylor identities, and the ghost i
 the $\overline{\mathrm{MS}}$ scheme. Its anomalous dimension $\gamma_m$ enters the trace anomaly and the running mass,
 and the trace anomaly article quotes it.
 
-**The counterterm action.** $S_{\mathrm{t}}=-\tfrac14(Z_3-1)G^2+(Z_2-1)\bar q \mathbf{D}_{\partial} q-(Z_2Z_m-1)m\bar qq -(Z_{g_s}-1)g_s\bar q\,i\sum_{\mu}G_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}q+\dots$,
+**The counterterm action.** $S_{\mathrm{t}}=-\tfrac14(Z_3-1)G^2+(Z_2-1)\bar q \mathbf{D}_{\partial} q-(Z_2Z_m-1)m\bar qq -(Z_{g_s}-1)g_s\bar q\,i\sum_{\imath}G_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}q+\dots$,
 with the ellipsis the gluon's and ghost's self-interactions. The list is
 finite because the theory is renormalisable, and its finiteness is the statement the regulator article is about.
 

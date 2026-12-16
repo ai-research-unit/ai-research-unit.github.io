@@ -128,7 +128,7 @@ generators, which is the statement that the quadratic part has a colour-diagonal
 **The quark.**
 
 $$
-S_{ij,f}(k)=\frac{i\delta_{ij}}{i\sum_{\mu}k_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m_f+i\epsilon},
+S_{ij,f}(k)=\frac{i\delta_{ij}}{i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m_f+i\epsilon},
 $$
 
 with the triplet index carried by $\delta_{ij}$ and the flavour by $m_f$. One propagator per flavour, and the six

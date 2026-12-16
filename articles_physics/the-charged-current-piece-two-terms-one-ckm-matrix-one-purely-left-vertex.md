@@ -8,7 +8,7 @@
 **The claim.** The charged current is one block with two terms and not one term,
 
 $$
-\mathcal{L}_{\mathrm{CC}}=-\frac{g}{\sqrt2}\Bigl(\sum_{\mu}\varepsilon_{\mu}\Bigl(i\bar u_{L}\,\vec e_{\mu}\,V_{\mathrm{CKM}}\,d_{L}\,\vec e_{\mathrm{spt}(\mu)}\,W_{+,\mu}+i\bar\nu_{L}\,\vec e_{\mu}\,e_{L}\,\vec e_{\mathrm{spt}(\mu)}\,W_{+,\mu}\Bigr)\Bigr)+\mathrm{h.c.}
+\mathcal{L}_{\mathrm{CC}}=-\frac{g}{\sqrt2}\Bigl(\sum_{\imath}\varepsilon_{\imath}\Bigl(i\bar u_{L}\,\vec e_{\imath}\,V_{\mathrm{CKM}}\,d_{L}\,\vec e_{\mathrm{spt}(\imath)}\,W_{+,\imath}+i\bar\nu_{L}\,\vec e_{\imath}\,e_{L}\,\vec e_{\mathrm{spt}(\imath)}\,W_{+,\imath}\Bigr)\Bigr)+\mathrm{h.c.}
 $$
 
 The two share a coupling and a purely left-handed vertex, and they differ in everything else: the first carries colour and the mixing matrix, the second carries neither. The census counts them as two rows, because a row is a term with its own coefficient, and the coefficient of the quark term carries $V_{\mathrm{CKM}}$.
@@ -21,7 +21,7 @@ $$
 
 Why two and not one. A single piece would need one coefficient for both currents and one mixing matrix for both, and neither is available. The quark current is a colour triplet and the lepton current is a colour singlet; they couple to the same vector but they are different operators, and the sum of two operators with one coefficient is two rows.
 
-**The standing.** Both pieces are standard, the corpus's own form is $\rho W_{+,\tilde\mu}d\tilde q$ and its conjugate in The Weak Interaction in Biquaternionic Form, and the mixing matrix is [The CKM Matrix and CP Violation](the-ckm-matrix-and-cp-violation-in-biquaternionic-form.html). What this article explains is why the matrix appears in one row and not in the other.
+**The standing.** Both pieces are standard, the corpus's own form is $\rho W_{+,\tilde\imath}d\tilde q$ and its conjugate in The Weak Interaction in Biquaternionic Form, and the mixing matrix is [The CKM Matrix and CP Violation](the-ckm-matrix-and-cp-violation-in-biquaternionic-form.html). What this article explains is why the matrix appears in one row and not in the other.
 
 **The block.** These two rows are among the five gauge-interaction rows inside $\mathcal L_{1/2}$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html).
 
@@ -30,14 +30,14 @@ Why two and not one. A single piece would need one coefficient for both currents
 **Written out.**
 
 $$
--\frac{g}{\sqrt2}\left(i\bar u_{L}\,\vec e_{\mu}\,V_{\mathrm{CKM}}\,d_{L}\,\vec e_{\mathrm{spt}(\mu)}\right)W_{+,\mu}+\mathrm{h.c.},
+-\frac{g}{\sqrt2}\left(i\bar u_{L}\,\vec e_{\imath}\,V_{\mathrm{CKM}}\,d_{L}\,\vec e_{\mathrm{spt}(\imath)}\right)W_{+,\imath}+\mathrm{h.c.},
 \qquad
--\frac{g}{\sqrt2}\left(i\bar\nu_{L}\,\vec e_{\mu}\,e_{L}\,\vec e_{\mathrm{spt}(\mu)}\right)W_{+,\mu}+\mathrm{h.c.}
+-\frac{g}{\sqrt2}\left(i\bar\nu_{L}\,\vec e_{\imath}\,e_{L}\,\vec e_{\mathrm{spt}(\imath)}\right)W_{+,\imath}+\mathrm{h.c.}
 $$
 
-The coupling, and where each factor comes from. The $W$ field is the combination $W_{\pm}=(W_1\mp iW_2)/\sqrt2$, which supplies $1/\sqrt2$, and the isospin ladder supplies $\tfrac12$. In the projector form the coefficient per value is therefore $g/(2\sqrt2)$, and since $i\bar u_L\,\vec e_{\mu}\,d_L\,\vec e_{\mathrm{spt}(\mu)}=\tfrac12\left(\bar u\bigl(i\,e_{\mu}d\vec e_{\mathrm{spt}(\mu)}-e_{\mu}d\vec e_z\vec e_{\mathrm{spt}(\mu)}\bigr)\right)$, the left-handed form carries $g/\sqrt2$.
+The coupling, and where each factor comes from. The $W$ field is the combination $W_{\pm}=(W_1\mp iW_2)/\sqrt2$, which supplies $1/\sqrt2$, and the isospin ladder supplies $\tfrac12$. In the projector form the coefficient per value is therefore $g/(2\sqrt2)$, and since $i\bar u_L\,\vec e_{\imath}\,d_L\,\vec e_{\mathrm{spt}(\imath)}=\tfrac12\left(\bar u\bigl(i\,e_{\imath}d\vec e_{\mathrm{spt}(\imath)}-e_{\imath}d\vec e_z\vec e_{\mathrm{spt}(\imath)}\bigr)\right)$, the left-handed form carries $g/\sqrt2$.
 
-**The $V-A$ structure.** Both rows annihilate left-handed fields and create right-handed ones, which is the statement that the current is $i\bar{\tilde\Xi}_L\,\vec e_{\mu}\,\tilde\Xi_L\,\vec e_{\mathrm{spt}(\mu)}$ and that its conjugate is $i\bar{\tilde\Xi}_R\,\vec e_{\mu}\,\tilde\Xi_R\,\vec e_{\mathrm{spt}(\mu)}$. A vector current would be the sum of the two; the weak current is one of them.
+**The $V-A$ structure.** Both rows annihilate left-handed fields and create right-handed ones, which is the statement that the current is $i\bar{\tilde\Xi}_L\,\vec e_{\imath}\,\tilde\Xi_L\,\vec e_{\mathrm{spt}(\imath)}$ and that its conjugate is $i\bar{\tilde\Xi}_R\,\vec e_{\imath}\,\tilde\Xi_R\,\vec e_{\mathrm{spt}(\imath)}$. A vector current would be the sum of the two; the weak current is one of them.
 
 The conjugate is inside the piece. The $+\mathrm{h.c.}$ doubles the field content and not the piece count. Writing the two terms separately would give four rows, and the census of [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) counts a term with its conjugate as one.
 
@@ -60,8 +60,8 @@ Why the split is by colour and not by generation. The colour is a property of th
 ## Checks
 
 1. The count. Two rows, the twenty-seventh and twenty-eighth of the forty-seven.
-2. The coupling. $g/(2\sqrt2)$ per value in the projector form, which is $g/\sqrt2$ on the left-handed fields because $i\bar u_L\,\vec e_{\mu}\,d_L\,\vec e_{\mathrm{spt}(\mu)}=\tfrac12\left(\bar u\bigl(i\,e_{\mu}d\vec e_{\mathrm{spt}(\mu)}-e_{\mu}d\vec e_z\vec e_{\mathrm{spt}(\mu)}\bigr)\right)$.
-3. The dimension. $i\bar{\tilde\Xi}\,\vec e_{\mu}\,\tilde\Xi\,\vec e_{\mathrm{spt}(\mu)} W_\mu$ has dimension four.
+2. The coupling. $g/(2\sqrt2)$ per value in the projector form, which is $g/\sqrt2$ on the left-handed fields because $i\bar u_L\,\vec e_{\imath}\,d_L\,\vec e_{\mathrm{spt}(\imath)}=\tfrac12\left(\bar u\bigl(i\,e_{\imath}d\vec e_{\mathrm{spt}(\imath)}-e_{\imath}d\vec e_z\vec e_{\mathrm{spt}(\imath)}\bigr)\right)$.
+3. The dimension. $i\bar{\tilde\Xi}\,\vec e_{\imath}\,\tilde\Xi\,\vec e_{\mathrm{spt}(\imath)} W_\imath$ has dimension four.
 4. The chirality. Left-handed fields only, and the conjugate couples right-handed ones.
 5. The mixing. $V_{\mathrm{CKM}}$ in the quark piece and the identity in the lepton piece.
 6. The parameters. Four in the quark piece, none in the lepton piece.

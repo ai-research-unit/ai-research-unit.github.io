@@ -29,14 +29,14 @@ The companion articles divide the work. This one states the route and the two li
 The formal object is
 
 $$
-Z=\int\mathcal{D}\mathcal{A}\;\exp\left(-\frac{1}{2g_0^{2}}\int d^{4}r\sum_{\mu<\nu}\big\lVert F_{\mu\nu}\big\rVert^{2}\right),
+Z=\int\mathcal{D}\mathcal{A}\;\exp\left(-\frac{1}{2g_0^{2}}\int d^{4}r\sum_{\imath<\jmath}\big\lVert F_{\imath\jmath}\big\rVert^{2}\right),
 $$
 
 with $\mathcal{A}$ a connection, $F$ its curvature, and $\mathcal{D}\mathcal{A}$ a product of one differential per component per point. Four things are wrong with it, and they are independent.
 
 **No measure on the space.** A product of uncountably many differentials is not a measure. There is no translation-invariant $\sigma$-finite measure on an infinite-dimensional locally convex space, so the flat reference at which the product would be taken does not exist. *The Functional Integral in Biquaternionic Form* writes the regulated product as $\prod_{x}\prod_{\imath}d\Xi_{\imath}(x)\,d\Xi_{\imath}^{*}(x)$ and states that it is a volume form on a finite-dimensional fibre, not a measure on a space of fields. The same sentence holds here with $\mathcal{A}$ in place of $\Xi$.
 
-**No Gaussian reference.** A measure can be defined by a Gaussian one only when the exponent is quadratic. The Yang–Mills exponent is quartic in the connection because the curvature carries the commutator $[\mathcal{A}_\mu,\mathcal{A}_\nu]$. There is therefore no reference Gaussian whose density the weight could be, and the perturbative expansion of the integral is a formal series and not an integral.
+**No Gaussian reference.** A measure can be defined by a Gaussian one only when the exponent is quadratic. The Yang–Mills exponent is quartic in the connection because the curvature carries the commutator $[\mathcal{A}_\imath,\mathcal{A}_\jmath]$. There is therefore no reference Gaussian whose density the weight could be, and the perturbative expansion of the integral is a formal series and not an integral.
 
 **The integral along each orbit is infinite.** The integrand is invariant under $\mathcal{A}\mapsto\mathcal{A}-D\Gamma$, so the integral contains the volume of the orbit at every point. At finite lattice volume the orbit is still infinite, because a gauge transformation is a function and the group of functions is infinite-dimensional. The quotient by the orbit is not a manifold: for the non-abelian case there is no global slice and the Gribov copies obstruct one, as *The Connection Path Integral in Biquaternionic Form* records.
 

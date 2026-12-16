@@ -11,7 +11,7 @@ built from it conserve that the parent's does not?
 **The answer.**
 
 $$
-\boxed{\;\mathcal L=\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}\big|_{\mu_{\Xi}=\mu_{s}=0}
+\boxed{\;\mathcal L=\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}\big|_{\imath_{\Xi}=\imath_{s}=0}
 +\mathcal L_{1/2\otimes0}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+\mathcal L_{\theta_{4}},
 \quad\text{and the action is invariant under dilatations.}\;}
 $$
@@ -33,9 +33,9 @@ sections cite row by row.
 
 $$
 \begin{aligned}
-\mathcal L_{\mu_{\Xi}=\mu_{s}=0}={}&-\tfrac14\operatorname{tr}F_{\mu\nu}F_{\mu\nu}
+\mathcal L_{\imath_{\Xi}=\imath_{s}=0}={}&-\tfrac14\operatorname{tr}F_{\imath\jmath}F_{\imath\jmath}
 +\bar\xi\,\mathbf{D}\xi
-+\operatorname{tr}\bigl(D_{\mu}\Xi\bigr)^{2}\\
++\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{2}\\
 &-\lambda_{1}\operatorname{tr}\Xi^{4}-\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
 -\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}
 -\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4}\\
@@ -44,11 +44,11 @@ $$
 \end{aligned}
 $$
 
-with $F_{\mu\nu}=\partial_{\mu}A_{\nu}-\partial_{\nu}A_{\mu}-ig_{4}[A_{\mu},A_{\nu}]$,
-$D_{\mu}=\partial_{\mu}-ig_{4}A_{\mu}$ on the adjoint and on the quartet,
+with $F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}-ig_{4}[A_{\imath},A_{\jmath}]$,
+$D_{\imath}=\partial_{\imath}-ig_{4}A_{\imath}$ on the adjoint and on the quartet,
 $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$, and
-$\mathcal L_{\mathrm{gf}}=-\tfrac{1}{2\zeta}\operatorname{tr}(\partial_{\mu}A_{\mu})^{2}$ with its ghost pair
-and $\mathcal L_{\theta_{4}}=\theta_{4}\,\epsilon_{\mu\nu\rho\sigma}\operatorname{tr}F_{\mu\nu}F_{\rho\sigma}$.
+$\mathcal L_{\mathrm{gf}}=-\tfrac{1}{2\zeta}\operatorname{tr}(\partial_{\imath}A_{\imath})^{2}$ with its ghost pair
+and $\mathcal L_{\theta_{4}}=\theta_{4}\,\epsilon_{\imath\jmath\rho\sigma}\operatorname{tr}F_{\imath\jmath}F_{\rho\sigma}$.
 
 **The one-line difference from the parent.** The parent's $\mathcal L_{0}$ begins with
 $-\mu_{\Xi}\operatorname{tr}\Xi^{2}-\mu_{s}(\operatorname{tr}\Xi)^{2}$; the case's begins with the first
@@ -138,11 +138,11 @@ every field has its canonical dimension:
 
 | object | dimension | under $\omega$ |
 | --- | --- | --- |
-| $x_{\mu}$ | $-1$ | $x\mapsto e^{-\omega}x$ |
-| $A_{\mu}$ | $1$ | $A_{\mu}\mapsto e^{\omega}A_{\mu}$ |
+| $x_{\imath}$ | $-1$ | $x\mapsto e^{-\omega}x$ |
+| $A_{\imath}$ | $1$ | $A_{\imath}\mapsto e^{\omega}A_{\imath}$ |
 | $\xi$ | $3/2$ | $\xi\mapsto e^{3\omega/2}\xi$ |
 | $\Xi$ | $1$ | $\Xi\mapsto e^{\omega}\Xi$ |
-| $\partial_{\mu}$ | $1$ | $\partial_{\mu}\mapsto e^{\omega}\partial_{\mu}$ |
+| $\partial_{\imath}$ | $1$ | $\partial_{\imath}\mapsto e^{\omega}\partial_{\imath}$ |
 | $g_{4}$, $\lambda_{i}$, $y$, $y'$ | $0$ | invariant |
 
 **The statement.** The action is invariant under
@@ -151,16 +151,16 @@ $$
 x\mapsto e^{-\omega}x,\qquad
 \Xi(x)\mapsto e^{\omega}\Xi(e^{\omega}x),\qquad
 \xi(x)\mapsto e^{3\omega/2}\xi(e^{\omega}x),\qquad
-A_{\mu}(x)\mapsto e^{\omega}A_{\mu}(e^{\omega}x),
+A_{\imath}(x)\mapsto e^{\omega}A_{\imath}(e^{\omega}x),
 $$
 
 for constant $\omega$. The proof is the table: every term has dimension four, every coefficient has dimension
 zero, and the measure and the derivatives scale by opposite factors. No term is improved, no total derivative
 is added, and no anomaly is invoked — this is the classical statement.
 
-**The current.** The Noether current of the dilatation is $J^{D}_{\mu}=x_{\nu}\Theta_{\mu\nu}$ up to the usual
+**The current.** The Noether current of the dilatation is $J^{D}_{\imath}=x_{\jmath}\Theta_{\imath\jmath}$ up to the usual
 improvement of the stress tensor, and its conservation is the classical Ward identity
-$\partial_{\mu}J^{D}_{\mu}=0$. The article prints the current's form and does not compute the improvement
+$\partial_{\imath}J^{D}_{\imath}=0$. The article prints the current's form and does not compute the improvement
 coefficients; the gauge-identity article states the one-loop anomaly.
 
 **Why it is accidental.** $\mathrm{SU}(4)$ has no scale generator. The invariance exists because the two
@@ -225,7 +225,7 @@ settle by four inequalities.
    otherwise the quartic fixes the amplitude at zero.
 4. Every coefficient is dimensionless, so the action is invariant under the dilatation
    $x\mapsto e^{-\omega}x$, $\Xi\mapsto e^{\omega}\Xi$, $\xi\mapsto e^{3\omega/2}\xi$,
-   $A_{\mu}\mapsto e^{\omega}A_{\mu}$.
+   $A_{\imath}\mapsto e^{\omega}A_{\imath}$.
 5. The invariance is accidental — two coefficient deletions buy it — and it is classical: the quantum scale is
    what the one-loop potential must generate.
 

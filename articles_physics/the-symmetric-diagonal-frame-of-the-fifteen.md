@@ -328,7 +328,7 @@ The cost of the choice is one rotation: the frame's three directions are not ort
 
 | symbol | meaning |
 | --- | --- |
-| $E_{\mu\nu}$ | matrix unit, one at $(\mu,\nu)$, zero elsewhere |
+| $E_{\imath\jmath}$ | matrix unit, one at $(\mu,\nu)$, zero elsewhere |
 | $\epsilon_t,\epsilon_x,\epsilon_y,\epsilon_z$ | the four lines; $t$ the scalar direction, $x,y,z$ the three vector units |
 | $S_3$ | permutations of the three vector labels, fixing $t$ |
 | $M_j$ | $E_{jj}-E_{tt}$, the symmetric frame, $j=x,y,z$ |

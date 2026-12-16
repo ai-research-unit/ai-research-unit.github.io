@@ -155,7 +155,7 @@ $$
 \tilde{E}_{\Phi,\imath} = \varepsilon_{\imath} + \delta\tilde{E}_{\Phi,\imath}, \qquad \delta\tilde{E}_{\Phi,\imath} \in \mathbb{B}_{\Phi} .
 $$
 
-The perturbation $\delta\tilde{E}_{\Phi,\imath}$ is a frame perturbation: four material-sector biquaternions, one for each coordinate index $\mu$. Expanding the Gram matrix to first order,
+The perturbation $\delta\tilde{E}_{\Phi,\imath}$ is a frame perturbation: four material-sector biquaternions, one for each coordinate index $\imath$. Expanding the Gram matrix to first order,
 
 $$
 g_{\imath\jmath} = \langle \varepsilon_{\imath} + \delta\tilde{E}_{\Phi,\imath},\ \varepsilon_{\jmath} + \delta\tilde{E}_{\Phi,\jmath}\rangle_{\natural}

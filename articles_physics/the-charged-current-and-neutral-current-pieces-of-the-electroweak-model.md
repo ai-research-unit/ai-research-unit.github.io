@@ -17,21 +17,21 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{int},\mathrm{ferm}}
-=eA_\mu J_{\mathrm{em},\mu}
-+\frac{\hat g}{\sqrt2}\big(W_{+,\mu} J_{W,+,\mu}+W_{-,\mu} J_{W,-,\mu}\big)
-+\frac{g}{\cos\theta_W}Z_\mu J_{\mu,Z} ,
+=eA_\imath J_{\mathrm{em},\imath}
++\frac{\hat g}{\sqrt2}\big(W_{+,\imath} J_{W,+,\imath}+W_{-,\imath} J_{W,-,\imath}\big)
++\frac{g}{\cos\theta_W}Z_\imath J_{\imath,Z} ,
 \;}
 $$
 
-with $J_{\mathrm{em},\mu}=\sum_f n_f Q_f\bar f\mathbf{g}_\mu f$, $J_{\mu,Z}=\sum_f n_f\bar f\mathbf{g}_\mu(T_{3f}P_L-Q_f\sin^2\theta_W)f$, and $J_{W,+,\mu}=\sum_{\mathrm{gen}}\sum_{u,d}3\,V_{ud}^*\bar u_L\mathbf{g}_\mu d_L+\sum_\ell\bar\nu_L\mathbf{g}_\mu e_L$.
+with $J_{\mathrm{em},\imath}=\sum_f n_f Q_f\bar f\mathbf{g}_\imath f$, $J_{\imath,Z}=\sum_f n_f\bar f\mathbf{g}_\imath(T_{3f}P_L-Q_f\sin^2\theta_W)f$, and $J_{W,+,\imath}=\sum_{\mathrm{gen}}\sum_{u,d}3\,V_{ud}^*\bar u_L\mathbf{g}_\imath d_L+\sum_\ell\bar\nu_L\mathbf{g}_\imath e_L$.
 
 ## The Three Couplings
 
 | gauge boson | fermion current | chiral structure | flavour | colour factor in sum |
 |---|---|---|---|---|
-| $A$ | $eQ_f\bar f\mathbf{g}_\mu f$ | vector (both $L,R$ equally) | diagonal | $3$ for quarks, $1$ for leptons |
-| $Z$ | $\dfrac{g}{\cos\theta_W}\bar f\mathbf{g}_\mu(T_3P_L-Q s_W^2)f$ | $g_L=T_3-Q s_W^2$, $g_R=-Q s_W^2$ | diagonal | $3$ for quarks, $1$ for leptons |
-| $W_{\pm}$ | $\dfrac{g}{\sqrt2}\bar u_L\mathbf{g}_\mu V_{ud}d_L$ (and leptons) | left-handed only | CKM-mixed quarks; leptons diagonal | $3$ for quarks, $1$ for leptons |
+| $A$ | $eQ_f\bar f\mathbf{g}_\imath f$ | vector (both $L,R$ equally) | diagonal | $3$ for quarks, $1$ for leptons |
+| $Z$ | $\dfrac{g}{\cos\theta_W}\bar f\mathbf{g}_\imath(T_3P_L-Q s_W^2)f$ | $g_L=T_3-Q s_W^2$, $g_R=-Q s_W^2$ | diagonal | $3$ for quarks, $1$ for leptons |
+| $W_{\pm}$ | $\dfrac{g}{\sqrt2}\bar u_L\mathbf{g}_\imath V_{ud}d_L$ (and leptons) | left-handed only | CKM-mixed quarks; leptons diagonal | $3$ for quarks, $1$ for leptons |
 
 Here $s_W^2=\sin^2\theta_W$, $P_L=(1-\mathsf{V}_{\mathrm{vol}})/2$, and $n_f$ is the colour multiplicity. The $Z$ couplings for a fermion with $T_3$ and $Q$ are $g_V=T_3-2Q s_W^2$ and $g_A=T_3$ in the convention where the overall factor is $g/(2\cos\theta_W)$; the two conventions differ only by the placement of the factor two.
 
@@ -43,8 +43,8 @@ The charged-current Lagrangian is
 
 $$
 \mathcal L_{CC}
-=\frac{\hat g}{\sqrt2}\sum_\mu\varepsilon_\mu W_{+,\mu}\left(\sum_{i,j=1}^3 3\,V_{ij}^{*}\,\bar u_{Li}\mathbf{g}_\mu d_{Lj}
-+\sum_{i=1}^3\bar\nu_{Li}\mathbf{g}_\mu e_{Li}\right)+\mathrm{h.c.}
+=\frac{\hat g}{\sqrt2}\sum_\imath\varepsilon_\imath W_{+,\imath}\left(\sum_{i,j=1}^3 3\,V_{ij}^{*}\,\bar u_{Li}\mathbf{g}_\imath d_{Lj}
++\sum_{i=1}^3\bar\nu_{Li}\mathbf{g}_\imath e_{Li}\right)+\mathrm{h.c.}
 $$
 
 The factor three is the colour multiplicity of every quark line; it is not a colour trace and there is no colour gauge field. The CKM matrix $V$ is unitary, with three angles and one CP-violating phase. The leptonic part is diagonal because the minimal model has massless neutrinos and one can choose the charged-lepton and neutrino bases simultaneously; with neutrino masses and the PMNS matrix the leptonic current would carry a mixing matrix analogous to $V$.
@@ -55,8 +55,8 @@ The neutral current is
 
 $$
 \mathcal L_{NC}
-=\frac{g}{\cos\theta_W}\sum_\mu\varepsilon_\mu Z_\mu\sum_f n_f\,\bar f\mathbf{g}_\mu\left(T_{3f}P_L-Q_f\sin^2\theta_W\right)f
-+e\sum_\mu\varepsilon_\mu A_\mu\sum_f n_f Q_f\,\bar f\mathbf{g}_\mu f .
+=\frac{g}{\cos\theta_W}\sum_\imath\varepsilon_\imath Z_\imath\sum_f n_f\,\bar f\mathbf{g}_\imath\left(T_{3f}P_L-Q_f\sin^2\theta_W\right)f
++e\sum_\imath\varepsilon_\imath A_\imath\sum_f n_f Q_f\,\bar f\mathbf{g}_\imath f .
 $$
 
 The photon coupling is purely vector and fixes the electric charge. The $Z$ coupling contains both vector and axial pieces; the axial coupling is nonzero for the left-handed doublets and zero for right-handed singlets, so parity is not conserved. The neutrino has $T_3=1/2$, $Q=0$, so its $Z$ coupling is purely left-handed with strength $1/2$; this is why the invisible $Z$ width counts three massless neutrinos without depending on $\sin^2\theta_W$ at tree level.
@@ -71,15 +71,15 @@ The central relation of the article is
 $$
 \boxed{\;
 \mathcal L_{\mathrm{int},\mathrm{ferm}}
-=eA_\mu J_{\mathrm{em},\mu}
-+\frac{\hat g}{\sqrt2}\big(W_{+,\mu} J_{W,+,\mu}+W_{-,\mu} J_{W,-,\mu}\big)
-+\frac{g}{\cos\theta_W}Z_\mu J_{\mu,Z} ,
+=eA_\imath J_{\mathrm{em},\imath}
++\frac{\hat g}{\sqrt2}\big(W_{+,\imath} J_{W,+,\imath}+W_{-,\imath} J_{W,-,\imath}\big)
++\frac{g}{\cos\theta_W}Z_\imath J_{\imath,Z} ,
 \;}
 $$
 
 The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
-**Step 1.** with $J_{\mathrm{em},\mu}=\sum_f n_f Q_f\bar f\mathbf{g}_\mu f$, $J_{\mu,Z}=\sum_f n_f\bar f\mathbf{g}_\mu(T_{3f}P_L-Q_f\sin^2\theta_W)f$, and $J_{W,+,\mu}=\sum_{\mathrm{gen}}\sum_{u,d}3\,V_{ud}^*\bar u_L\mathbf{g}_\mu d_L+\sum_\ell\bar\nu_L\mathbf{g}_\mu e_L$.
+**Step 1.** with $J_{\mathrm{em},\imath}=\sum_f n_f Q_f\bar f\mathbf{g}_\imath f$, $J_{\imath,Z}=\sum_f n_f\bar f\mathbf{g}_\imath(T_{3f}P_L-Q_f\sin^2\theta_W)f$, and $J_{W,+,\imath}=\sum_{\mathrm{gen}}\sum_{u,d}3\,V_{ud}^*\bar u_L\mathbf{g}_\imath d_L+\sum_\ell\bar\nu_L\mathbf{g}_\imath e_L$.
 
 **Step 2.** Here $s_W^2=\sin^2\theta_W$, $P_L=(1-\mathsf{V}_{\mathrm{vol}})/2$, and $n_f$ is the colour multiplicity. The $Z$ couplings for a fermion with $T_3$ and $Q$ are $g_V=T_3-2Q s_W^2$ and $g_A=T_3$ in the convention where the overall factor is $g/(2\cos\theta_W)$; the two conventions differ only by the placement of the factor two.
 
@@ -104,7 +104,7 @@ Applied to this article, the ledger gives: The Charged-Current and Neutral-Curre
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -139,8 +139,8 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
+| $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

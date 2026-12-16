@@ -36,10 +36,10 @@ that "one constant" is a statement about a coincidence and not a tautology. It a
 has **two** parameters, not one, and the mass's single appearance is the fingerprint of a constant no symmetry
 protects.
 
-**Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\mu\nu}$ with four
+**Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\imath\jmath}$ with four
 $+1$, the weight is $(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$), and the quantum is $2\pi$
 throughout. The coupling is $2\pi e$, so the interaction term is $-(2\pi e)\bar{\tilde{Ξ}}_{\mathrm{sp}}\tilde A_\Phi\tilde{Ξ}_{\mathrm{sp}}$ and the vertex
-is $eL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ once the $2\pi$ is absorbed into the charge's definition.
+is $eL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ once the $2\pi$ is absorbed into the charge's definition.
 
 ## The Substitution
 
@@ -67,7 +67,7 @@ tensor product. The statistics is the parity's, and the bracket is one bracket w
 **The coupling is not promoted.** The interaction term is $-(2\pi e)\bar{\tilde{Ξ}}_{\mathrm{sp}}\tilde A_\Phi\tilde{Ξ}_{\mathrm{sp}}$, and the promotion
 changes the fields in it, not its coefficient. The $2\pi$ in the coupling and the $2\pi$ in the bracket are the
 same constant in two places, and they are not multiplied: a vertex is an operator insertion and a bracket is a
-commutator. This is why the promoted vertex is the classical one, $eL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$: the promotion adds no vertex of
+commutator. This is why the promoted vertex is the classical one, $eL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$: the promotion adds no vertex of
 its own, and the ordering is its only change to the product.
 
 **What the map is not.** It is not an algebra homomorphism: the ordering of a product is the ambiguity, and normal
@@ -98,9 +98,9 @@ promotion that altered the equations of motion would not be a promotion of the s
 The potential is expanded in plane-wave modes,
 
 $$
-A_\mu(x)=\int\!\mathrm d^{3}k\sum_{r=0}^{3}
-\left[\epsilon_{r\mu}(\vec k)\,a_r(\vec k)\,e^{ik\cdot x}
-+\epsilon^{*}_{r\mu}(\vec k)\,a_r^{\dagger}(\vec k)\,e^{-ik\cdot x}\right],
+A_\imath(x)=\int\!\mathrm d^{3}k\sum_{r=0}^{3}
+\left[\epsilon_{r\imath}(\vec k)\,a_r(\vec k)\,e^{ik\cdot x}
++\epsilon^{*}_{r\imath}(\vec k)\,a_r^{\dagger}(\vec k)\,e^{-ik\cdot x}\right],
 $$
 
 and the coefficients become operators with the mode commutator
@@ -235,7 +235,7 @@ and the fermion obeys the Dirac equation, now for the operator field. The Hamilt
 same density, normal-ordered, and it generates the promoted time evolution:
 
 $$
-H=\int\mathrm d^{3}r\;\bigl(\Pi_\mu\partial_0A_\mu+\pi_{\tilde{Ξ}_{\mathrm{sp}}}\partial_0\tilde{Ξ}_{\mathrm{sp}}-\mathcal L\bigr)_{\text{normal-ordered}} .
+H=\int\mathrm d^{3}r\;\bigl(\Pi_\imath\partial_0A_\imath+\pi_{\tilde{Ξ}_{\mathrm{sp}}}\partial_0\tilde{Ξ}_{\mathrm{sp}}-\mathcal L\bigr)_{\text{normal-ordered}} .
 $$
 
 **The normal ordering.** It moves the annihilation operators to the right and sets the vacuum energy to zero. It is
@@ -347,7 +347,7 @@ motion, the parameters and the vertex are unchanged.
 | $a_r,a_r^{\dagger}$ | photon annihilation and creation operators, mode $r$ |
 | $b_r,b_r^{\dagger}$ | antifermion annihilation and creation operators |
 | $\sigma_{\mathrm{met}}$ | the metric sign of the four photon modes, $(-1,+1,+1,+1)$ |
-| $\Pi_\mu$ | the conjugate momentum, $\partial_0A_\mu$ in the gauge $A_0=0$ |
+| $\Pi_\imath$ | the conjugate momentum, $\partial_0A_\imath$ in the gauge $A_0=0$ |
 | $[\,,\,]_{\mathrm{gr}}$ | the graded bracket, $AB-(-1)^{\lvert A\rvert\lvert B\rvert}BA$ |
 | $\lvert A\rvert$ | Grassmann parity: $0$ Bose, $1$ Fermi |
 | $L$ | plate separation in the Casimir energy |

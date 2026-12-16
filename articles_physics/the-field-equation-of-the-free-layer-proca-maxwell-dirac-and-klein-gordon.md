@@ -327,7 +327,7 @@ two branches.
 
 **The third state, in the split's terms.** The massive vector's three states are often read as two transverse plus one
 that a split should also carry. It should not: the split acts on the field strength and resolves the two circular
-directions, and the longitudinal state's field strength is $\vec E\propto\vec u_{\nu,\Phi}$ with $\vec B=0$, so both
+directions, and the longitudinal state's field strength is $\vec E\propto\vec u_{\jmath,\Phi}$ with $\vec B=0$, so both
 chiral coordinates coincide and neither projector has an image along it. The third state is the potential's scalar
 admixture made physical by the mass, its field strength carries the factor $\nu_m^{2}/\omega$, and it lives on
 $\mathbb{B}_\Phi$ and not on $\mathbb{B}_V$. The count of three is a count on the potential; the split's two are a

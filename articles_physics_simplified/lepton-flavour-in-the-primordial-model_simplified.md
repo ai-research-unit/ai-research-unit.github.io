@@ -77,10 +77,10 @@ The ratio that follows is wrong at the traceless point, and the honest statement
 ### 4. What a mixing would change, if a successor supplies one
 
 $$
-\Gamma(K_L\to\mu e)=\frac{g_4^4\,\lvert U_{de}U_{s\mu}\rvert^2f_K^2m_\mu^2m_K}{128\pi\,M_X^4}.
+\Gamma(K_L\to\mu e)=\frac{g_4^4\,\lvert U_{de}U_{s\imath}\rvert^2f_K^2m_\mu^2m_K}{128\pi\,M_X^4}.
 $$
 
-At $M_X=8.17\times10^{-15}$ with $|U_{de}U_{s\mu}|=1$ this is $3.5\times10^{-12}$, against a measured limit of $4.7\times10^{-12}$ — the corner of parameter space where the matrix is maximal sits at the limit, and that is why the number $7.52\times10^{-15}$ is quoted: it is the floor the maximal assumption produces, and a floor on an assumption.
+At $M_X=8.17\times10^{-15}$ with $|U_{de}U_{s\imath}|=1$ this is $3.5\times10^{-12}$, against a measured limit of $4.7\times10^{-12}$ — the corner of parameter space where the matrix is maximal sits at the limit, and that is why the number $7.52\times10^{-15}$ is quoted: it is the floor the maximal assumption produces, and a floor on an assumption.
 
 If the matrix is the identity, every channel is zero: $K_L\to\mu e$, $K_S\to\mu e$, $\mu\to e\gamma$, $\mu\to eee$ and $\mu$–$e$ conversion would all vanish at tree level, and no kaon or muon measurement would constrain $M_X$ at all.
 

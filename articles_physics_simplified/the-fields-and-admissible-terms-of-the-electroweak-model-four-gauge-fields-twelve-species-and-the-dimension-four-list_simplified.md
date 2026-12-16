@@ -13,7 +13,7 @@
 1. **Four connections:** $W_{1},W_{2},W_{3}$ of $\mathrm{SU}(2)_L$ and $B$ of $\mathrm{U}(1)_Y$. No colour gauge field exists.
 2. **Twelve species:** six quark flavours and six lepton flavours in three generations. Quark rows carry multiplicity three in every sum; lepton rows carry multiplicity one.
 3. **One doublet:** $H$ has $Y=1/2$ and four real components; three become Goldstones after breaking and one is the physical Higgs.
-4. **Dimension-four list:** $-\tfrac14 W^2-\tfrac14 B^2$, fermion kinetic with $D_\mu$, scalar kinetic, $-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$, and three Yukawa matrices with factor three on quarks.
+4. **Dimension-four list:** $-\tfrac14 W^2-\tfrac14 B^2$, fermion kinetic with $D_\imath$, scalar kinetic, $-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$, and three Yukawa matrices with factor three on quarks.
 5. **Nothing else:** bare fermion masses are forbidden by chirality and gauge invariance; four-fermion and $hF\tilde F$ operators are dimension six and five; colour generators are absent by definition.
 
 ## Preserved Numbers and Qualifications

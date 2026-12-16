@@ -13,8 +13,8 @@ spectator at $4\mu_{s}$ that decouples without regenerating a traceless mass.
 
 $$
 \begin{aligned}
-\mathcal L={}&-\tfrac14\operatorname{tr}F_{\mu\nu}F_{\mu\nu}
-+\bar\xi\,\mathbf{D}\,\xi+\operatorname{tr}(D_{\mu}\Xi)^{2}\\
+\mathcal L={}&-\tfrac14\operatorname{tr}F_{\imath\jmath}F_{\imath\jmath}
++\bar\xi\,\mathbf{D}\,\xi+\operatorname{tr}(D_{\imath}\Xi)^{2}\\
 &-\mu_{s}(\operatorname{tr}\Xi)^{2}
 -\lambda_{1}\operatorname{tr}\Xi^{4}-\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}
 -\lambda_{3}(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}-\lambda_{4}(\operatorname{tr}\Xi)^{4}\\

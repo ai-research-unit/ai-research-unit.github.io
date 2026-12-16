@@ -7,7 +7,7 @@
 
 $$
 \boxed{\;
-\mathcal L_{\mathrm{eff}}=-\frac14F_{\mu\nu}F_{\mu\nu}+c_1(F_{\mu\nu}F_{\mu\nu})^{2}+c_2(F_{\mu\nu}\tilde F_{\mu\nu})^{2}+\cdots,
+\mathcal L_{\mathrm{eff}}=-\frac14F_{\imath\jmath}F_{\imath\jmath}+c_1(F_{\imath\jmath}F_{\imath\jmath})^{2}+c_2(F_{\imath\jmath}\tilde F_{\imath\jmath})^{2}+\cdots,
 \qquad
 c_1=\frac{(2\pi\alpha_u)^{2}}{90m_e^{4}},
 \qquad

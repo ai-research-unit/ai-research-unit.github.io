@@ -37,13 +37,13 @@ $$
 k^{2}=4\pi^{2}\nu_t'{}^{2}-4\pi^{2}\nu_{\Phi}^{2}.
 $$
 
-The potential and its Lorenz form. The potential is $\tilde A_\Phi=i\,a_t'e_t+\vec A$ with $a_t'$ and $\vec A$ real, and on a mode its two invariants are the four-vector $(a_t',\vec a)$ and the divergence. Write
+The potential and its Lorenz form. The potential is $\tilde A_\Phi=i\,a_t'e_t+\vec A$ with $a_t'$ and $\vec A$ real, and on a mode its two invariants are the amplitude element with coordinate list $(a_t',\vec a)$ and the divergence. Write
 
 $$
 [kA]:=2\pi\nu_t'a_t'-2\pi\vec\nu_\Phi\cdot\vec a ,
 $$
 
-the material contraction of the four-wave-number with the amplitude, so that $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ has symbol $-i[kA]$ on a mode. $[kA]$ is the Lorenz form of the amplitude, and the sign is the one the parent's plane-wave section fixes: it finds $\mathrm{Sc}(i\tilde P_\Phi^{\natural}\tilde A_{\Phi,0})=-\omega A_t+2\pi i\vec\nu_\Phi\cdot\vec a$, which is $i[kA]$ with $A_t=i a_t'$.
+the material contraction of the wave-number element with the amplitude, so that $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ has symbol $-i[kA]$ on a mode. $[kA]$ is the Lorenz form of the amplitude, and the sign is the one the parent's plane-wave section fixes: it finds $\mathrm{Sc}(i\tilde P_\Phi^{\natural}\tilde A_{\Phi,0})=-\omega A_t+2\pi i\vec\nu_\Phi\cdot\vec a$, which is $i[kA]$ with $A_t=i a_t'$.
 
 The symbol of the Proca operator, in the four-component reading. The parent's component equation is $\partial_{\imath} F_{\imath\jmath}=-4\pi^{2}\nu_m^{2}A_{\jmath}$ with $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, and its symbol is the matrix
 
@@ -69,7 +69,7 @@ $$
 
 so the symbol is $k^{2}-\nu_m^{2}$ less the rank-one piece $-2\pi i\tilde\Upsilon_\Phi[kA]$, whose component reading is the $-\nu_{\imath}[kA]$ of the display below. The first piece is central and the second is not: a central scalar alone would give four equal eigenvalues and four equal directions, and the rank-one part is what breaks the four into three and one.
 
-In components the same matrix is displayed once and used throughout. With the four-vector amplitude $(a_t',\vec a)$ and the four-wave-number $(\nu_t',\vec\nu_\Phi)$,
+In components the same matrix is displayed once and used throughout. With the material four-vector amplitude $\tilde A_\Phi=i a_t' e_t+\vec a$ and the wave-number element $\tilde\Upsilon_\Phi=2\pi i\nu_t' e_t+2\pi\vec\nu_\Phi$, whose coefficient lists are $(a_t',\vec a)$ and $(\nu_t',\vec\nu_\Phi)$ respectively,
 
 $$
 \sigma=\bigl(k^{2}-4\pi^{2}\nu_m^{2}\bigr)\delta_{\imath\jmath}-2\pi\nu_{\imath} 2\pi\nu_{\jmath} ,
@@ -266,10 +266,10 @@ The massless limit is a failure of invertibility: $\lvert\det\sigma\rvert$ falls
 
 | Symbol | Meaning |
 | --- | --- |
-| $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The four-wave number; $2\pi\nu_t'=\omega$ |
+| $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The wave-number element; $2\pi\nu_t'=\omega$ |
 | $k^{2}=4\pi^{2}\nu_t'{}^{2}-4\pi^{2}\nu_{\Phi}^{2}$ | The interval in wave numbers; the Klein–Gordon symbol |
 | $\nu_m=m$ | The mass wave number; $4\pi^{2}\nu_m^{2}=0.49$ at $2\pi\nu_m=0.7$ |
-| $\tilde A_\Phi=i\,a_t'e_t+\vec A$ | The potential; $(a_t',\vec a)$ its four-vector amplitude |
+| $\tilde A_\Phi=i\,a_t'e_t+\vec A$ | The potential; $(a_t',\vec a)$ its coordinate list |
 | $[kA]=2\pi\nu_t'a_t'-2\pi\vec\nu_\Phi\cdot\vec a$ | The Lorenz form of the amplitude; symbol of $S$ up to $-i$ |
 | $\sigma_{\imath\jmath}=(k^{2}-4\pi^{2}\nu_m^{2})\delta_{\imath\jmath}-2\pi\nu_{\imath} 2\pi\nu_{\jmath}$ | The Proca symbol |
 | $\{m^{2},m^{2},m^{2},-\nu_m^{2}\}$, $m^{2}=k^{2}-4\pi^{2}\nu_m^{2}$ | The eigenvalues; three transverse, one longitudinal |

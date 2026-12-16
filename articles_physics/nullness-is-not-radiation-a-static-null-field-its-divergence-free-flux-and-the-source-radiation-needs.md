@@ -117,4 +117,10 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
-The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ are idempotent, Hermitian and of vanishing norm, and their imaginary multiples are the two future rays along the axis, with material four-vectors $\tfrac12(1,\mp\vec u_{\mathrm r})$. The inward flow of the example is the ray $i\tilde\Pi_{\mathrm{id},+}$ up to the factor $2$; the outward one is the other projector. The identities are stated in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html); this section is their instance here.
+The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ are idempotent, Hermitian and of vanishing norm, and their imaginary multiples are the two future rays along the axis,
+$$
+\tilde{\mathcal L}_{\Phi,\pm}=i\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(i e_t\mp\vec u_{\mathrm r}\bigr),
+\qquad
+\langle\tilde{\mathcal L}_{\Phi,\pm}\rangle_{\natural}=0.
+$$
+The inward flow of the example is the ray $\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},+}$ up to the factor $2$; the outward one is the other projector. The identities are stated in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html); this section is their instance here.

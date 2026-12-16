@@ -9,7 +9,7 @@
 
 ### 1. The four rules
 
-Three-gluon vertex $-gf_{abc}[\dots]$; seagull $-ig^{2}[\dots]$; ghost-gluon vertex $gf_{abc}k_{\mu}$ — one momentum, not two; gluon propagator $-ig_{\mu\nu}/k^{2}$ in Feynman gauge; closed ghost loop $-1$; $f_{acd}f_{bcd}=C_A\delta_{ab}$.
+Three-gluon vertex $-gf_{abc}[\dots]$; seagull $-ig^{2}[\dots]$; ghost-gluon vertex $gf_{abc}k_{\imath}$ — one momentum, not two; gluon propagator $-i\delta_{\imath\jmath}/k^{2}$ in Feynman gauge; closed ghost loop $-1$; $f_{acd}f_{bcd}=C_A\delta_{ab}$.
 
 ### 2. What survives the shift
 
@@ -17,14 +17,14 @@ Three-gluon vertex $-gf_{abc}[\dots]$; seagull $-ig^{2}[\dots]$; ghost-gluon ver
 | --- | --- |
 | three-gluon | twelve index contractions; not evaluated here |
 | seagull | $0$ — scaleless |
-| ghost | $\frac{2}{d}\ell^{2}(g^{-1})_{\mu\nu}-2x(1-x)q_{\mu}q_{\nu}$ |
+| ghost | $\frac{2}{d}\ell^{2}\delta_{\imath\jmath}-2x(1-x)q_{\imath}q_{\jmath}$ |
 
 ### 3. The ghost, computed
 
 $$
-i\Pi_{\mu\nu,ab}=-g^{2}C_A\delta_{ab}\int d^{d}k\,\frac{k_{\mu}(k+q)_{\nu}}{k^{2}(k+q)^{2}}
+i\Pi_{\imath\jmath,ab}=-g^{2}C_A\delta_{ab}\int d^{d}k\,\frac{k_{\imath}(k+q)_{\jmath}}{k^{2}(k+q)^{2}}
 \quad\Longrightarrow\quad
-k_{\mu}(k+q)_{\nu}\to\frac{2}{d}\ell^{2}(g^{-1})_{\mu\nu}-2x(1-x)q_{\mu}q_{\nu},
+k_{\imath}(k+q)_{\jmath}\to\frac{2}{d}\ell^{2}\delta_{\imath\jmath}-2x(1-x)q_{\imath}q_{\jmath},
 $$
 
 $$

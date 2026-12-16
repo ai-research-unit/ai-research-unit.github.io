@@ -42,9 +42,9 @@ second order in the fluctuation: that is an interaction, not a mass.
 ### 4. The connection equation is the parent's
 
 $$
-D_{\mu}F_{\mu\nu}=g_{4}\bigl(J_{\text{fermion},\nu}+J_{\text{scalar},\nu}\bigr),
+D_{\imath}F_{\imath\jmath}=g_{4}\bigl(J_{\text{fermion},\jmath}+J_{\text{scalar},\jmath}\bigr),
 \qquad
-J_{\text{scalar},\nu}=i[\Xi,D_{\nu}\Xi].
+J_{\text{scalar},\jmath}=i[\Xi,D_{\jmath}\Xi].
 $$
 
 At $\Xi=0$ the scalar current vanishes, so the symmetric configuration is a solution with $A=0$. No mass term

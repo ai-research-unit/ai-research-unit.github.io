@@ -118,7 +118,7 @@ Let $T_{k,\imath}$ be an irreducible tensor operator of rank $k$, and let $e_{s_
 
 $$
 \boxed{\;\langle e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}},T_{k,\imath}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\rangle_{*}
-=C^{s_{\mathrm{fin}},s_{\mathrm{fin},z}}_{s_{\mathrm{tot}},s_{\mathrm{tot},z};\,k,\mu}\;T^{(k)}_{\mathrm{red}}(s_{\mathrm{fin}},s_{\mathrm{tot}})\;},
+=C^{s_{\mathrm{fin}},s_{\mathrm{fin},z}}_{s_{\mathrm{tot}},s_{\mathrm{tot},z};\,k,\imath}\;T^{(k)}_{\mathrm{red}}(s_{\mathrm{fin}},s_{\mathrm{tot}})\;},
 $$
 
 where the first factor is the Clebsch–Gordan coefficient of the coupling $e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\otimes e_{kq}\to e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}}$, written as the imported scalar coefficient $C$ (not a state-space bracket), and the second is the **reduced matrix element**, a number that depends on $s_{\mathrm{tot}},s_{\mathrm{fin}},k$ and on the operator but not on $s_{\mathrm{tot},z},s_{\mathrm{fin},z},\mu$. The conventions are those of the companion problem of the coupling: the Clebsch–Gordan coefficients satisfy the Condon–Shortley phase convention, and the reduced matrix element is defined by the equation above.
@@ -126,7 +126,7 @@ where the first factor is the Clebsch–Gordan coefficient of the coupling $e_{s
 The content of the theorem is the factorisation. The dependence on the magnetic quantum numbers is carried entirely by the Clebsch–Gordan coefficient, which is pure geometry; all the dynamics of the operator is compressed into one number per triple $(s_{\mathrm{fin}},k,s_{\mathrm{tot}})$. Equivalently: **for fixed $s_{\mathrm{fin}},k,s_{\mathrm{tot}}$ the ratios**
 
 $$
-\frac{\langle e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}},T_{k,\imath}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\rangle_{*}}{C^{s_{\mathrm{fin}},s_{\mathrm{fin},z}}_{s_{\mathrm{tot}},s_{\mathrm{tot},z};\,k,\mu}}
+\frac{\langle e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}},T_{k,\imath}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\rangle_{*}}{C^{s_{\mathrm{fin}},s_{\mathrm{fin},z}}_{s_{\mathrm{tot}},s_{\mathrm{tot},z};\,k,\imath}}
 \quad\text{(denominator nonzero)}
 $$
 
@@ -165,7 +165,7 @@ Its spherical components are those of the previous section applied to the first 
 | $(0,1)$ | $m+\mu=0$ | $3$ | $-\sqrt3/2$ | $-\sqrt\frac{3\,h}{4\pi}$ |
 | $(1,0)$ | $\mu=s_{\mathrm{fin},z}$ | $3$ | $+1/2$ | $\frac{1}{4\pi}$ |
 
-In every row the ratio is independent of $(s_{\mathrm{tot},z},\mu,s_{\mathrm{fin},z})$, which is the theorem. The third row uses the trivial coupling coefficient $C^{1,\mu}_{0,0;\,1,\mu}=1$.
+In every row the ratio is independent of $(s_{\mathrm{tot},z},\mu,s_{\mathrm{fin},z})$, which is the theorem. The third row uses the trivial coupling coefficient $C^{1,\mu}_{0,0;\,1,\imath}=1$.
 
 The same computation for the **total** spin $T^{(1)}_{\imath}=\tilde S_{\Psi,\imath}$ gives a single reduced matrix element,
 
@@ -222,7 +222,7 @@ with $c_{s_{\mathrm{tot}}}=(\tilde U_{\mathrm{gen}})_{\mathrm{red}}(s_{\mathrm{t
 Rank-$2$ tensor operators are built by coupling two rank-$1$ operators with the Clebsch–Gordan coefficients of the coupling $1\otimes1\to2$:
 
 $$
-T^{(2)}_{\imath}=\sum_{\imath_1+\imath_2=\imath}C^{2,\mu}_{1,\mu_1;\,1,\mu_2}\,\tilde A_{\Phi,\imath_1}\tilde Q_{1,\imath_2} .
+T^{(2)}_{\imath}=\sum_{\imath_1+\imath_2=\imath}C^{2,\mu}_{1,\imath_1;\,1,\imath_2}\,\tilde A_{\Phi,\imath_1}\tilde Q_{1,\imath_2} .
 $$
 
 Because the coupling coefficients satisfy the same recursions as the states, the resulting family satisfies the rank-$2$ commutation relations. This was checked explicitly: with $\tilde A_{\Phi}=\tilde S_{\Psi}^{(1)}$ (the one-particle spherical vector on the two-spin space) and with the $1\otimes1$ coefficients of the companion problem, the five operators $T^{(2)}_{\imath}$, $\mu=-2,\dots,2$, satisfy
@@ -297,7 +297,7 @@ The article established the following.
 - **Tensor operators.** An irreducible tensor operator of rank $k$ is a family $T_{k,\imath}$, $\mu=-k,\dots,k$, with $[\tilde S_{\Psi,\mathrm{tot},3},T_{k,\imath}]=\frac{1}{2\pi}\,\mu\,T_{\imath}^{(k)}$ and $[\tilde S_{\Psi,\mathrm{tot},\pm},T_{k,\imath}]=\frac{1}{2\pi}\sqrt{(k\mp \mu)(k\pm \mu+1)}T_{k,\imath\pm1}$; a vector operator is the case $k=1$, with spherical components $T^{(1)}_0=T_3$, $T^{(1)}_{\pm1}=\mp\tfrac{1}{\sqrt2}(T_1\pm iT_2)$.
 - **The algebra's own tensor operator.** The adjoint action $x\mapsto[\tilde S_{\Psi,i},x]$ is a derivation; on the imaginary units $[\tilde S_{\Psi,i},i\vec e_{\imath}]=i^{2}\,\frac{1}{2\pi}\,\epsilon_{i\imath l}\,\vec e_{l}$, so $\tilde U_{\mathrm{gen},k}=i\vec e_{\imath}$ is a rank-$1$ tensor operator with $(\tilde U_{\mathrm{gen}})^{(1)}_{\pm1}=\mp2\pi \sqrt2\tilde S_{\Psi,\pm}$. A Hermitian element splits as $\tilde Q_\Psi=h_t\,e_t+iv_{\imath}\vec e_{\imath}$, a rank-$0$ plus a rank-$1$ piece, and $\mathbb{B}=\mathbb{C}e_t\oplus W$ with $W\cong V_1$ under the adjoint action.
 - **The ceiling.** A single factor of $\mathbb{B}$ carries only tensor operators of ranks $0$ and $1$; rank $k\ge2$ requires a product of $k$ vector operators, hence a tensor power of the algebra.
-- **The theorem.** $\langle e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}},T_{k,\imath}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\rangle_{*}=C^{s_{\mathrm{fin}},s_{\mathrm{fin},z}}_{s_{\mathrm{tot}},s_{\mathrm{tot},z};\,k,\mu}T^{(k)}_{\mathrm{red}}(s_{\mathrm{fin}},s_{\mathrm{tot}})$, with selection rules $s_{\mathrm{fin},z}=s_{\mathrm{tot},z}+\mu$ and $|s_{\mathrm{tot}}-k|\le s_{\mathrm{fin}}\le s_{\mathrm{tot}}+k$; for $k=0$ it reduces to Schur's lemma for the trivial representation.
+- **The theorem.** $\langle e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}},T_{k,\imath}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\rangle_{*}=C^{s_{\mathrm{fin}},s_{\mathrm{fin},z}}_{s_{\mathrm{tot}},s_{\mathrm{tot},z};\,k,\imath}T^{(k)}_{\mathrm{red}}(s_{\mathrm{fin}},s_{\mathrm{tot}})$, with selection rules $s_{\mathrm{fin},z}=s_{\mathrm{tot},z}+\mu$ and $|s_{\mathrm{tot}}-k|\le s_{\mathrm{fin}}\le s_{\mathrm{tot}}+k$; for $k=0$ it reduces to Schur's lemma for the trivial representation.
 - **Verification.** For the one-particle spin as a vector operator under the total spin, the ratios of matrix elements to Clebsch–Gordan coefficients are $+1/\sqrt2$, $-\sqrt3/2$ and $+1/2$ for $(s_{\mathrm{fin}},s_{\mathrm{tot}})=(1,1),(0,1),(1,0)$ in units of $\frac{1}{2\pi}$, independent of $(s_{\mathrm{tot},z},\mu,s_{\mathrm{fin},z})$ in each case; for the total spin on the triplet the reduced matrix element is $\sqrt2\,\frac{1}{2\pi}$. For the algebra's own vector operator $i\vec e_{\imath}$ acting on the adjoint multiplet $W$, $\mathrm{ad}_{i\vec e_k}a=4\pi\tilde S_{\Psi,\mathrm{adj},k}$ and the reduced matrix element is $2\sqrt2$ in units of $\frac{1}{2\pi}$.
 - **Examples.** Within a multiplet a vector operator is proportional to $\tilde S_{\Psi,\mathrm{tot}}$, with the constant fixed by the ratio of reduced matrix elements; coupling two vector operators by the $1\otimes1\to2$ coefficients produces a rank-$2$ tensor operator, whose $\mu=0$ member for the spin is the quadrupole $\tfrac{1}{\sqrt6}(3\tilde S_{\Psi,3}^2-\tilde S_{\Psi}^2)$, with coherent-state expectation $\tfrac{1}{\sqrt6}P_2(\cos\theta)$.
 
@@ -316,7 +316,7 @@ The article established the following.
 | $(\tilde U_{\mathrm{gen}})^{(1)}_{\pm1}=\mp2\pi \sqrt2\tilde S_{\Psi,\pm}$ | Its spherical components |
 | $\langle e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}},T_{k,\imath}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\rangle_{*}$ | Matrix element as module-vector pairing |
 | $T^{(k)}_{\mathrm{red}}(s_{\mathrm{fin}},s_{\mathrm{tot}})$ | Reduced matrix element |
-| $C^{s_{\mathrm{fin}},s_{\mathrm{fin},z}}_{s_{\mathrm{tot}},s_{\mathrm{tot},z};\,k,\mu}$ | Imported scalar Clebsch–Gordan coefficient (Condon–Shortley), not a state-space bracket |
+| $C^{s_{\mathrm{fin}},s_{\mathrm{fin},z}}_{s_{\mathrm{tot}},s_{\mathrm{tot},z};\,k,\imath}$ | Imported scalar Clebsch–Gordan coefficient (Condon–Shortley), not a state-space bracket |
 | $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*})=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi)=2\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*})$ | Scalar-part reading at normalisation (Born rule) |
 
 ## Further Reading

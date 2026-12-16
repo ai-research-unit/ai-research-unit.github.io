@@ -35,20 +35,20 @@ $$
 \frac{1}{\Lambda_3^2}=\frac{1}{(4.64\times10^{-21})^2}=4.65\times10^{40}\;}
 $$
 
-**Standing.** $F_{\mu\nu}=F_{a,\mu\nu}T_{a}$ in the triplet, and every printed colour index is imported. The three
+**Standing.** $F_{\imath\jmath}=F_{a,\imath\jmath}T_{a}$ in the triplet, and every printed colour index is imported. The three
 quartic structures are the single-trace $\operatorname{tr}F^4$ and the double-trace $(\operatorname{tr}F^2)^2$ and the
 mixed $\operatorname{tr}F^2\operatorname{tr}F\tilde F$; the cubic is $\operatorname{tr}F^3$. The scale is
 $\Lambda_3=4.64\times10^{-21}$, always with its subscript.
 
 ## Fields, Representations and Admissible Terms
 
-**The dimension-four list, in one line.** $-\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}$, $-\sum_{\mu}\bar q\,\vec e_{\mu}\,(D_{\mu}q)\,\vec e_{\mathrm{spt}(\mu)}$,
+**The dimension-four list, in one line.** $-\tfrac14G_{a,\imath\jmath}G_{a,\imath\jmath}$, $-\sum_{\imath}\bar q\,\vec e_{\imath}\,(D_{\imath}q)\,\vec e_{\mathrm{spt}(\imath)}$,
 $-\bar q\,m q$, $\theta g_s^2/(32\pi^2)G\tilde G$. Four terms, eight parameters, and no operator of dimension five or
 six. The list is complete at dimension four because gauge invariance, Lorentz invariance and the field content leave
 nothing else.
 
 **Why dimension five is empty.** A single insertion of a dimension-five operator requires a fermion bilinear times a
-field strength, $\bar qS_{\mu\nu}T_{a} q\,G_{a,\mu\nu}$, and a Lorentz-invariant such term needs a mass to carry the
+field strength, $\bar qS_{\imath\jmath}T_{a} q\,G_{a,\imath\jmath}$, and a Lorentz-invariant such term needs a mass to carry the
 extra dimension, so it is absent in the massless limit and present with a coefficient $1/m$. In this density it is a
 heavy-quark correction, which is the case the next article in this plan refuses.
 
@@ -125,7 +125,7 @@ control, and a longer list of what the corner's error contains.
 
 ## The Solutions
 
-**The list, and why it is three.** At dimension six the parity-even colour singlets built from $G_{\mu\nu}$ alone are
+**The list, and why it is three.** At dimension six the parity-even colour singlets built from $G_{\imath\jmath}$ alone are
 $(\operatorname{tr}F^2)^2$, the symmetrised $\operatorname{tr}(F^2F^2)$ with $d_{abcd}$, and the $f_{abc}$-contracted
 $\operatorname{tr}F^3$. The abelian theory has one, $(F^2)^2$, because both $f_{abc}$ and $d_{abcd}$ vanish when the
 generators commute. The count is three against one, and the extra two are the price of the non-abelian structure.
@@ -142,7 +142,7 @@ corner's classification is what tells the reader that the classification, and no
 ## The Regulator and the Subtraction
 
 **Evanescent operators.** In $d=4-2\epsilon$ dimensions there are operators that vanish at $\epsilon=0$ but not before:
-those built with $-iR_{\vec e_z}$ or with the antisymmetric $\epsilon_{\mu\nu\rho\sigma}$. They mix with the physical
+those built with $-iR_{\vec e_z}$ or with the antisymmetric $\epsilon_{\imath\jmath\rho\sigma}$. They mix with the physical
 dimension-six operators, and the mixing coefficients are $\mathcal O(\epsilon)$ — small, but multiplied by
 $1/\epsilon$ divergences they produce finite contributions that must be subtracted by hand.
 
@@ -208,7 +208,7 @@ refusal is the statement that those are two different licences.
 
 | Symbol | Meaning |
 |---|---|
-| $F_{\mu\nu}$ | the field strength in the triplet, $F_{a,\mu\nu}T_{a}$ |
+| $F_{\imath\jmath}$ | the field strength in the triplet, $F_{a,\imath\jmath}T_{a}$ |
 | $\operatorname{tr}F^3$ | the cubic invariant, $f_{abc}F_{a}F_{b}F_{c}$ |
 | $\operatorname{tr}F^4$ | the single-trace quartic |
 | $(\operatorname{tr}F^2)^2$ | the double-trace quartic |

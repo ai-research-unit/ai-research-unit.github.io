@@ -12,12 +12,12 @@ is the force on it when the scalar has no mass term at all?
 
 $$
 \boxed{\;\text{both Wong terms survive}\ (g_{4}\neq0);\quad
-m\frac{du_{\mu}}{d\tau}=g_{4}Q_{a}F_{\mu\nu,a}u_{\nu}-\partial_{\mu}V\big|_{\Xi(x)},
+m\frac{du_{\imath}}{d\tau}=g_{4}Q_{a}F_{\imath\jmath,a}u_{\jmath}-\partial_{\imath}V\big|_{\Xi(x)},
 \quad \partial V=\partial V_{\text{quartic}}\ \text{only}.\;}
 $$
 
 **The three statements.** First, the two Wong terms are the parent's and neither moves: the precession
-$dQ/d\tau=-ig_{4}[A_{\mu}u_{\mu},Q]$ and the Lorentz force built from $g_{4}$, $Q$ and $F_{\mu\nu}$ contain no
+$dQ/d\tau=-ig_{4}[A_{\imath}u_{\imath},Q]$ and the Lorentz force built from $g_{4}$, $Q$ and $F_{\imath\jmath}$ contain no
 scalar coefficient, and the eighty brackets that make the precession non-abelian are present. Second, the scalar
 force is the gradient of the quartic alone, acting on all sixteen directions — there is no $-\mu_{\Xi}\Xi$ and no
 $-\mu_{s}(\operatorname{tr}\Xi)\mathbb 1$, so there is no linear restoring force and no length scale in the force.
@@ -33,15 +33,15 @@ and the answer is: only the scalar gradient.
 
 ## The Wong System
 
-A trajectory carries $x_{\mu}(\tau)$, $u_{\mu}$ and a matrix charge $Q=Q_{a}t_{a}$:
+A trajectory carries $x_{\imath}(\tau)$, $u_{\imath}$ and a matrix charge $Q=Q_{a}t_{a}$:
 
 $$
-\frac{dx_{\mu}}{d\tau}=u_{\mu},\qquad
-m\frac{du_{\mu}}{d\tau}=g_{4}Q_{a}F_{\mu\nu,a}u_{\nu}+f_{\text{scalar},\mu},\qquad
-\frac{dQ}{d\tau}=-ig_{4}\bigl[A_{\mu}u_{\mu},Q\bigr].
+\frac{dx_{\imath}}{d\tau}=u_{\imath},\qquad
+m\frac{du_{\imath}}{d\tau}=g_{4}Q_{a}F_{\imath\jmath,a}u_{\jmath}+f_{\text{scalar},\imath},\qquad
+\frac{dQ}{d\tau}=-ig_{4}\bigl[A_{\imath}u_{\imath},Q\bigr].
 $$
 
-**What does not change.** Both displayed gauge terms are built from $g_{4}$, $A_{\mu}$, $F_{\mu\nu}$ and $Q$. None
+**What does not change.** Both displayed gauge terms are built from $g_{4}$, $A_{\imath}$, $F_{\imath\jmath}$ and $Q$. None
 of those is a scalar coefficient, so neither term knows that $\mu_{\Xi}$ and $\mu_{s}$ are zero. The precession is
 non-abelian because the group is $\mathrm{SU}(4)$ with fifteen generators, and that is as true here as in the
 parent.
@@ -128,12 +128,12 @@ about the minimum. The two arrive together, as they must.
 **The system, with the scalar force explicit.**
 
 $$
-\frac{dx_{\mu}}{d\tau}=u_{\mu},\qquad
-m\frac{du_{\mu}}{d\tau}=g_{4}Q_{a}F_{\mu\nu,a}u_{\nu}-\partial_{\mu}V,\qquad
-\frac{dQ}{d\tau}=-ig_{4}[A_{\mu}u_{\mu},Q],
+\frac{dx_{\imath}}{d\tau}=u_{\imath},\qquad
+m\frac{du_{\imath}}{d\tau}=g_{4}Q_{a}F_{\imath\jmath,a}u_{\jmath}-\partial_{\imath}V,\qquad
+\frac{dQ}{d\tau}=-ig_{4}[A_{\imath}u_{\imath},Q],
 $$
 
-with $-\partial_{\mu}V$ evaluated on the worldline. For a static background the time component vanishes and
+with $-\partial_{\imath}V$ evaluated on the worldline. For a static background the time component vanishes and
 $\mathbf f=-\nabla V$, so the force is a gradient in the sixteen-dimensional target space projected onto the
 worldline's position.
 
@@ -188,7 +188,7 @@ all sixteen components rather than on fifteen.
 
 ## Five-Sentence Summary
 
-1. Both Wong terms survive unchanged, because they are built from $g_{4}$, $A_{\mu}$, $F_{\mu\nu}$ and $Q$ and from
+1. Both Wong terms survive unchanged, because they are built from $g_{4}$, $A_{\imath}$, $F_{\imath\jmath}$ and $Q$ and from
    no scalar coefficient.
 2. The scalar force is the quartic gradient alone, homogeneous of degree three, with no linear term and no scale.
 3. At $\Xi=0$ it vanishes identically; along a flat ray it vanishes, so the classical dynamics picks neither
@@ -208,8 +208,8 @@ vanishes exactly where the trajectory is massless.
 | symbol | meaning |
 | --- | --- |
 | $Q=Q_{a}t_{a}$ | the matrix-valued charge of the trajectory |
-| $u_{\mu}$, $\tau$ | worldline tangent and parameter |
-| $f_{\text{scalar},\mu}$ | $-\partial_{\mu}V$ on the worldline |
+| $u_{\imath}$, $\tau$ | worldline tangent and parameter |
+| $f_{\text{scalar},\imath}$ | $-\partial_{\imath}V$ on the worldline |
 | $m_{i}$ | the trajectory's fermion mass, $\xi(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}})$ |
 
 ## Further Reading

@@ -172,10 +172,10 @@ At $m=0$ the amplitude is not driven to zero by a path: it is forced into the ke
 What survives is three data and none of them is a density: a unit direction $\vec u$, an intensity $\lvert\digamma_{\mathrm{scl}}\rvert^{2}$, and the sign of the energy. That is the data of a current,
 
 $$
-j_{\imath}=\frac12\lvert\digamma_{\mathrm{scl}}\rvert^{2}\bigl(1,\vec u\bigr),
+\tilde J_{\Phi}=i j_0 e_t+\vec j=j_0\bigl(i e_t+\vec u\bigr),\qquad j_0=\tfrac12\lvert\digamma_{\mathrm{scl}}\rvert^{2},
 $$
 
-so the object at the corner is a null current, and the word "fluid" is a shorthand that stops being true at $m=0$. A current has a direction and a flux and no state; a fluid has a state, a stress and a quantum potential, and none of those exists here.
+a null element of $\mathbb{B}_{\Phi}$ with $N(\tilde J_{\Phi})=0$ and $\tilde J_{\Phi}=2j_0\tilde{\mathcal L}_{\Phi,-}$, where $\tilde{\mathcal L}_{\Phi,-}=\tfrac12(i e_t+\vec u)$. The object at the corner is therefore a null current, and the word "fluid" is a shorthand that stops being true at $m=0$. A current has a direction and a flux and no state; a fluid has a state, a stress and a quantum potential, and none of those exists here.
 
 $\gamma$ and $\lvert\vec v\rvert$ do not belong among the quantities of the corner. Both are family one's, they are limits and not values, and the table carries neither. That difference is the whole difference between a fluid approaching a wall and the wall itself.
 
@@ -396,7 +396,7 @@ The label chart's failure is a projection and not a divergence. Its least-square
 | $\vec u$ | the unit direction of the null momentum, $-\vec u_p$; the only spatial axis used, named so that every statement rotates |
 | $\vec u_p=2\pi\vec\nu_\Phi/\lvert2\pi\vec\nu_\Phi\rvert$ | the direction of the momentum |
 | $\gamma=E/m$ | the time-dilation factor; finite at $m>0$, absent at the cone |
-| $j_{\imath}$ | the current; $\tfrac12\lvert\digamma_{\mathrm{scl}}\rvert^{2}(1,\vec u)$ at the corner |
+| $\tilde J_{\Phi}$ | the null current; $\tfrac12\lvert\digamma_{\mathrm{scl}}\rvert^{2}(i e_t+\vec u)$ at the corner |
 | $\rho_{\mathrm{num}}=\lvert N\rvert$ | the proper density, the invariant length |
 | $j_0=\langle\tilde\Xi\rangle_{*}$ | the current's time component |
 
@@ -463,9 +463,9 @@ The proofs are the four claims above; the numbers confirm that the claims were t
 
 ## Further Reading
 
-The two integrals. The Two Integrals: the Action and the Transform Confronted Rung by Rung states the two cones and the mass between them, and this article proves the containment its last paragraph asserts. [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime)](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html) takes the limit at infinite rapidity; [The Domain of the Polar Decomposition: Invertible Elements and the Zero-Divisor Cone](the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone.html) states the chart's domain and its codimension.
+The two integrals. The Two Integrals: the Action and the Transform Confronted Rung by Rung states the two cones and the mass between them, and this article proves the containment its last paragraph asserts. [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html) takes the limit at infinite rapidity; [The Domain of the Polar Decomposition: Invertible Elements and the Zero-Divisor Cone](the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone.html) states the chart's domain and its codimension.
 
-The cone. [Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html) and [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime)](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html) describe what lives on it; [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) proves multiplicativity; [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) is the algebraic statement of the rank drop.
+The cone. [Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html) and [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html) describe what lives on it; [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) proves multiplicativity; [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) is the algebraic statement of the rank drop.
 
 The two numbers. [The Two Scales of the Field](../articles_physics/the-two-scales-of-the-field-the-proper-density-and-the-euclidean-size.html) proves that the pair is continuous at the corner and that the size is the current's time component.
 

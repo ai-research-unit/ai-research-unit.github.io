@@ -183,7 +183,7 @@ The conjugations and the sectors. Three operations act on $\mathbb{B}$: the coef
 $$
 \mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi},
 $$
-where $\mathbb{B}_{\Psi}$ is the Hermitian sector, the elements with $\tilde Q^{*}=\tilde Q$, and $\mathbb{B}_{\Phi}$ is the anti-Hermitian sector. The material sector carries Minkowski space, $\mathbb{B}_{\Phi}\cong\mathbb{R}^{3,1}$, and $\mathbb{B}_{\Psi}$ is the four-dimensional Hermitian sector that the state side uses.
+where $\mathbb{B}_{\Psi}$ is the Hermitian sector, the elements with $\tilde Q^{*}=\tilde Q$, and $\mathbb{B}_{\Phi}$ is the anti-Hermitian sector. The material sector carries the norm of signature $(3,1)$, and $\mathbb{B}_{\Psi}$ is the four-dimensional Hermitian sector that the state side uses.
 
 The matrix model. The isomorphism is fixed by its values on the basis,
 $$
@@ -309,13 +309,13 @@ $$
 $$
 This was checked on the corpus's matrix model at two values of the quantum of action, and for every pair of indices, and the same check confirms the quaternion bracket $\mathsf{M}_2([\vec e_j,\vec e_{\imath}])=2\epsilon_{j\imath l}\mathsf{M}_2(\vec e_l)$, which is the bracket Part I records for the imaginary units $i,j,k$. The spin achievement of the quaternionic theory is therefore kept **exactly**: the invertibles are still $SU(2)$ and still the rotation generators. What has changed is only their role. In the quaternionic theory they multiplied the states as scalars; here they generate the representation, which is the angular-momentum algebra of the corpus. The bracket is owned by *Angular Momentum and Spin in Biquaternionic Form*.
 
-### The Material Sector Is Spacetime
+### The Material Sector Carries Spacetime Geometry
 
-The older role of the quaternions is geometry, and the biquaternion theory keeps it in the material sector. The anti-Hermitian sector is Minkowski space,
+The older role of the quaternions is geometry, and the biquaternion theory keeps it in the material sector. The anti-Hermitian sector carries the biquaternion norm $\langle\cdot\rangle_{\natural}$ of signature $(3,1)$,
 $$
-\mathbb{B}_{\Phi}\cong\mathbb{R}^{3,1},
+\mathbb{B}_{\Phi}\ \text{with}\ \langle\tilde Q\rangle_{\natural}\ \text{of signature}\ (3,1),
 $$
-with the biquaternion norm $\langle\cdot\rangle_{\natural}$ as the interval, the pure imaginary directions as space, the central imaginary as the source of the sign, and the unit-norm elements as the Lorentz transformations. On $\mathbb{B}_{\Phi}$ all four forms are real and $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=-\langle\tilde Q_1,\tilde Q_2\rangle$, so the definite form and the indefinite form differ by a sign there, which is the precise statement of how the Euclidean structure and the Lorentzian structure sit together in one algebra. This is the quaternions' classical role, kept in full. The sector identification is owned by *The Anti-Hermitian Subspace $\mathbb{B}_{\Phi}$ as the Material Sector*.
+with the norm as the interval, the pure imaginary directions as space, the central imaginary as the source of the sign, and the unit-norm elements as the Lorentz transformations. On $\mathbb{B}_{\Phi}$ all four forms are real and $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=-\langle\tilde Q_1,\tilde Q_2\rangle$, so the definite form and the indefinite form differ by a sign there, which is the precise statement of how the Euclidean structure and the Lorentzian structure sit together in one algebra. This is the quaternions' classical role, kept in full. The sector identification is owned by *The Anti-Hermitian Subspace $\mathbb{B}_{\Phi}$ as the Material Sector*.
 
 ### Associativity, Centrality, and the Explicit Formalism
 
@@ -363,7 +363,7 @@ The first table is the correspondence of Part II: each limit of Part I, what the
 | Part of the quaternionic achievement | Where it lives in the biquaternion theory | Where this corpus owns it |
 |---|---|---|
 | The invertibles are $SU(2)$ and the rotation generators | The elements $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$ are the spin operators, with $[\tilde S_{\Psi,i},\tilde S_{\Psi,j}]=i\,\frac{1}{2\pi}\sum_{\imath\in\{x,y,z\}}\epsilon_{\imath\jmath\ell}\tilde S_{\Psi,k}$ | *Angular Momentum and Spin in Biquaternionic Form* |
-| The Lorentz group and Minkowski space | $\mathbb{B}_{\Phi}\cong\mathbb{R}^{3,1}$, the interval is the biquaternion norm, and the unit-norm elements are the Lorentz transformations | *The Anti-Hermitian Subspace $\mathbb{B}_{\Phi}$ as the Material Sector* |
+| The Lorentz group and the interval | $\mathbb{B}_{\Phi}$ with the biquaternion norm of signature $(3,1)$, the interval is that norm, and the unit-norm elements are the Lorentz transformations | *The Anti-Hermitian Subspace $\mathbb{B}_{\Phi}$ as the Material Sector* |
 | An associative algebra with an explicit finite-dimensional formalism | $\mathbb{B}\cong M_{2}(\mathbb{C})$, the four forms $\langle\tilde Q_1,\tilde Q_2\rangle,\langle\tilde Q_1,\tilde Q_2\rangle_{\natural},\langle\tilde Q_1,\tilde Q_2\rangle_{*},\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}$, the reduction convention $2\,\mathrm{Sc}(\tilde Q)=2Q_t$, and no unbounded operators at the algebra level | *Algebra and Element Conventions* |
 | The quaternion algebra itself | $\mathbb{H}$ is the compact real form of $\mathbb{B}$ and the real subalgebra $\mathbb{B}_{H}\subset\mathbb{B}$; the split quaternions are the other real form | the corpus's split-biquaternion articles |
 | A single system with $SU(2)$ symmetry as the natural home | $\mathbb{B}_{\Psi}$ is the observable algebra of one two-state system, with the Bloch ball and the Born rule as the $\langle\tilde Q_1,\tilde Q_2\rangle_{*}$-pairing | *The Native Qubit and the Defining Module of the Biquaternion Algebra* |
@@ -396,7 +396,7 @@ Quaternionic quantum theory is the theory obtained by making the quaternion alge
 | $i$ | The central scalar imaginary, commuting with every $\vec e_{\imath}$ |
 | $\overline{\cdot}$, ${}^{\natural}$, ${}^{*}$ | The coefficientwise conjugation, the quaternion conjugation, and the Hermitian conjugation ${}^{*}=\overline{\cdot}\circ{}^{\natural}$ |
 | $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ | The Hermitian and anti-Hermitian sectors, the fixed spaces of ${}^{*}$ |
-| $\mathbb{B}_{\Phi}\cong\mathbb{R}^{3,1}$ | The material sector as Minkowski space |
+| $\mathbb{B}_{\Phi}$, norm signature $(3,1)$ | The material sector and its interval |
 | $\mathsf{M}_2(e_t)=I_{2}$, $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$ | The matrix model of $\mathbb{B}$ onto the $2\times2$ complex matrices |
 | $\mathrm{Sc}$ | The scalar part, the coefficient of $e_t$, and the reduction convention |
 | $\langle\tilde Q_1,\tilde Q_2\rangle,\langle\tilde Q_1,\tilde Q_2\rangle_{\natural},\langle\tilde Q_1,\tilde Q_2\rangle_{*},\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}$ | The four forms: $\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, $\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2)$, $\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$, $\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2^{*})$ |

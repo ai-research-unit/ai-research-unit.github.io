@@ -15,7 +15,7 @@
 
 **A gauge-singlet real scalar.** The simplest deformation adds a real scalar $\phi$ with
 $$
-\Delta\mathcal L_\phi=\tfrac12(\partial_\mu\phi)^2-\tfrac12m_\phi^2\phi^2-\frac{\lambda_\phi}{4!}\phi^4-\sum_\psi y_\psi\phi\,\bar\psi\psi
+\Delta\mathcal L_\phi=\tfrac12(\partial_\imath\phi)^2-\tfrac12m_\phi^2\phi^2-\frac{\lambda_\phi}{4!}\phi^4-\sum_\psi y_\psi\phi\,\bar\psi\psi
 $$
 (optionally with Yukawa couplings $y_\psi$). This is a legitimate deformation of QCD+QED: the scalar is a gauge singlet, so no new gauge field or anomaly is introduced. It adds one real scalar degree of freedom and up to three types of new parameter: $m_\phi$, $\lambda_\phi$, and the Yukawa couplings $y_\psi$ (one per species if allowed by the retained symmetries; a singlet scalar can couple to any pair $\bar\psi\psi$ diagonal in flavour). It does not break any retained gauge symmetry, does not give mass to the gluon or photon (the photon stays massless because the scalar is electrically neutral; a charged scalar would contribute a screening term to $b_{\mathrm{em}}$ and a scalar loop to $b_0$ only if coloured — a colour-triplet scalar would add a screening contribution to $b_0$ and a new scalar mass, but no symmetry breaking of $\mathrm{SU}(3)_c$). It gives no $W/Z$, no CKM, no neutrino; it is not the Standard Model scalar sector.
 
@@ -25,7 +25,7 @@ $$
 
 ## Deformation 2: Adding a Weak Boson
 
-**Gauging a weak group.** To add weak bosons, enlarge the gauge group from $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ to $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, introducing three new gauge fields $W_{i,\mu}$ and the hypercharge boson $B_\mu$ (with the photon being a mixture of $B$ and the neutral $W_{3}$ after symmetry breaking). This requires assigning the fermions to chiral representations: left-handed doublets and right-handed singlets under $\mathrm{SU}(2)_L$. The vector-like retention of QCD+QED is broken by this deformation; the new chiral content must satisfy the gauge anomaly cancellation conditions (the sum of hypercharge cubes, mixed anomalies, $\mathrm{SU}(2)^2\mathrm{U}(1)$ etc.), which requires the full quark and lepton content including the top and the leptons, and the anomalies cancel with the colour factor $N_c=3$. The deformation adds:
+**Gauging a weak group.** To add weak bosons, enlarge the gauge group from $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ to $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, introducing three new gauge fields $W_{i,\imath}$ and the hypercharge boson $B_\imath$ (with the photon being a mixture of $B$ and the neutral $W_{3}$ after symmetry breaking). This requires assigning the fermions to chiral representations: left-handed doublets and right-handed singlets under $\mathrm{SU}(2)_L$. The vector-like retention of QCD+QED is broken by this deformation; the new chiral content must satisfy the gauge anomaly cancellation conditions (the sum of hypercharge cubes, mixed anomalies, $\mathrm{SU}(2)^2\mathrm{U}(1)$ etc.), which requires the full quark and lepton content including the top and the leptons, and the anomalies cancel with the colour factor $N_c=3$. The deformation adds:
 - three weak gauge bosons and the hypercharge boson (before mixing), with kinetic and self-interaction terms;
 - the chiral gauge couplings $g$ (for $\mathrm{SU}(2)_L$) and $g'$ (for $\mathrm{U}(1)_Y$), related to the observed electric charge by $Q=T_3+Y$ and $e=gg'/\sqrt{g^2+g'^2}$;
 - weak charged and neutral currents, parity-violating;

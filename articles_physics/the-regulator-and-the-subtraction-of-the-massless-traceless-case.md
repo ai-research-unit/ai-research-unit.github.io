@@ -16,7 +16,7 @@ $$
 
 **The three statements.** First, the scheme is the parent's and the counterterm list is the parent's minus
 $\delta\mu_{\Xi}$. Second, no new counterterm appears in its place: a mass term is renormalised
-multiplicatively, $\beta_{\mu_{\Xi}}\propto\mu_{\Xi}$, so a vanishing mass parameter is a fixed point of the
+multiplicatively, $\beta_{\imath_{\Xi}}\propto\mu_{\Xi}$, so a vanishing mass parameter is a fixed point of the
 renormalisation group and the deletion is radiatively stable. Third, the infrared is new: fifteen massless
 scalars make every loop integral at zero external momentum infrared-divergent, and the case must state how that
 divergence is regulated and why the answer does not depend on the regulator.
@@ -178,7 +178,7 @@ parent's.
 
 1. The scheme is dimensional regularisation with minimal subtraction, as the parent's.
 2. The counterterm roster loses $\delta\mu_{\Xi}$ and gains nothing.
-3. $\beta_{\mu_{\Xi}}\propto\mu_{\Xi}$, so $\mu_{\Xi}=0$ is radiatively stable.
+3. $\beta_{\imath_{\Xi}}\propto\mu_{\Xi}$, so $\mu_{\Xi}=0$ is radiatively stable.
 4. $b_0=\tfrac{44}{3}-\tfrac{8}{3}-\tfrac23=\tfrac{34}{3}$ from the unchanged content.
 5. The infrared needs a regulator because fifteen masses are zero; the fictitious mass and the
    differentiation-in-$\xi$ devices agree.

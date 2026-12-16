@@ -15,7 +15,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **The answer.** The rules come from
 
 $$
-\mathcal L_{\mathrm{BE}}=-\frac14(F_{a,\mu\nu})^2-\frac14B_{\mu\nu}^2+(D_\mu H)^\dagger(D_{\mu} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2
+\mathcal L_{\mathrm{BE}}=-\frac14(F_{a,\imath\jmath})^2-\frac14B_{\imath\jmath}^2+(D_\imath H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2
 $$
 
 in the broken basis, with $W_{\pm},Z,A,h$ and the $R_\xi$ ghost/Goldstone fields.
@@ -24,13 +24,13 @@ in the broken basis, with $W_{\pm},Z,A,h$ and the $R_\xi$ ghost/Goldstone fields
 
 | Particle | Propagator in Feynman gauge | Mass |
 |---|---|---:|
-| $W_{\pm}$ | $-i g_{\mu\nu}/(p^2-M_W^2+i\epsilon)$ | $M_W=\hat g\,v/2$ |
-| $Z$ | $-i g_{\mu\nu}/(p^2-M_Z^2+i\epsilon)$ | $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ |
-| $\gamma$ | $-i g_{\mu\nu}/(p^2+i\epsilon)$ | $0$ |
+| $W_{\pm}$ | $-i \delta_{\imath\jmath}/(p^2-M_W^2+i\epsilon)$ | $M_W=\hat g\,v/2$ |
+| $Z$ | $-i \delta_{\imath\jmath}/(p^2-M_Z^2+i\epsilon)$ | $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ |
+| $\gamma$ | $-i \delta_{\imath\jmath}/(p^2+i\epsilon)$ | $0$ |
 | $h$ | $i/(p^2-m_h^2+i\epsilon)$ | $m_h$ |
 | ghost / Goldstone | $i/(p^2-\zeta M_{W,Z}^2+i\epsilon)$ | $\sqrt\zeta M_{W,Z}$ |
 
-In unitary gauge the $W$ and $Z$ numerators become $-i(g_{\mu\nu}-p_\mu p_\nu/M^2)$. The photon has only two physical polarisations, each massive vector three, the Higgs one: $12$ physical states. No spin-half propagator is present.
+In unitary gauge the $W$ and $Z$ numerators become $-i(\delta_{\imath\jmath}-p_\imath p_\jmath/M^2)$. The photon has only two physical polarisations, each massive vector three, the Higgs one: $12$ physical states. No spin-half propagator is present.
 
 ## The Gauge Vertices
 
@@ -38,12 +38,12 @@ The curvatures produce the six gauge self-vertices:
 
 $$
 \begin{aligned}
-\gamma_\mu W_{+,\nu} W_{-,\rho} &: \quad i e \bigl[g_{\mu\nu}(k_1-k_2)_\rho+\text{cyclic}\bigr],\\
-Z_\mu W_{+,\nu} W_{-,\rho} &: \quad i \hat g\cos\theta_W \bigl[g_{\mu\nu}(k_1-k_2)_\rho+\text{cyclic}\bigr],\\
-W_{+,\mu} W_{-,\nu} W_{+,\rho} W_{-,\sigma} &: \quad -i\hat g^2 [2g_{\mu\nu}g_{\rho\sigma}-g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho}],\\
-W_{+,\mu} W_{-,\nu} A_\rho A_\sigma &: \quad -i\hat e^2 [\cdots],\\
-W_{+,\mu} W_{-,\nu} Z_\rho Z_\sigma &: \quad -i\hat g^2\cos^2\theta_W[\cdots],\\
-W_{+,\mu} W_{-,\nu} A_\rho Z_\sigma &: \quad -i\hat e\hat g\cos\theta_W[\cdots],
+\gamma_\imath W_{+,\jmath} W_{-,\rho} &: \quad i e \bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+\text{cyclic}\bigr],\\
+Z_\imath W_{+,\jmath} W_{-,\rho} &: \quad i \hat g\cos\theta_W \bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+\text{cyclic}\bigr],\\
+W_{+,\imath} W_{-,\jmath} W_{+,\rho} W_{-,\sigma} &: \quad -i\hat g^2 [2\delta_{\imath\jmath}g_{\rho\sigma}-g_{\imath\rho}g_{\jmath\sigma}-g_{\imath\sigma}g_{\jmath\rho}],\\
+W_{+,\imath} W_{-,\jmath} A_\rho A_\sigma &: \quad -i\hat e^2 [\cdots],\\
+W_{+,\imath} W_{-,\jmath} Z_\rho Z_\sigma &: \quad -i\hat g^2\cos^2\theta_W[\cdots],\\
+W_{+,\imath} W_{-,\jmath} A_\rho Z_\sigma &: \quad -i\hat e\hat g\cos\theta_W[\cdots],
 \end{aligned}
 $$
 
@@ -55,10 +55,10 @@ From the broken scalar and Higgs–vector terms:
 
 | Vertex | Coefficient from the density | Feynman rule factor |
 |---|---:|---:|
-| $hW_{+,\mu} W_{-,\nu}$ | $2M_W^2/v$ | $i\,\delta_{\mu\nu}\,2M_W^2/v$ |
-| $hZ_\mu Z_\nu$ | $M_Z^2/v$ | $i\,\delta_{\mu\nu}\,2M_Z^2/v$ |
-| $h^2W_{+,\mu} W_{-,\nu}$ | $M_W^2/v^2$ | $i\,\delta_{\mu\nu}\,2M_W^2/v^2$ |
-| $h^2Z_\mu Z_\nu$ | $M_Z^2/(2v^2)$ | $i\,\delta_{\mu\nu}\,2M_Z^2/v^2$ |
+| $hW_{+,\imath} W_{-,\jmath}$ | $2M_W^2/v$ | $i\,\delta_{\imath\jmath}\,2M_W^2/v$ |
+| $hZ_\imath Z_\jmath$ | $M_Z^2/v$ | $i\,\delta_{\imath\jmath}\,2M_Z^2/v$ |
+| $h^2W_{+,\imath} W_{-,\jmath}$ | $M_W^2/v^2$ | $i\,\delta_{\imath\jmath}\,2M_W^2/v^2$ |
+| $h^2Z_\imath Z_\jmath$ | $M_Z^2/(2v^2)$ | $i\,\delta_{\imath\jmath}\,2M_Z^2/v^2$ |
 | $hhh$ | $-m_h^2/(2v)$ | $-i\,3m_h^2/v$ |
 | $hhhh$ | $-m_h^2/(8v^2)$ | $-i\,3m_h^2/v^2$ |
 
@@ -88,19 +88,19 @@ The Feynman rules are read from the broken-phase density
 
 $$
 \mathcal L_{\mathrm{BE,br}}
-=-\frac12W_{+,\mu\nu}W_{-,\mu\nu}
--\frac14Z_{\mu\nu}Z_{\mu\nu}
--\frac14F_{\mu\nu}F_{\mu\nu}
-+M_W^2W_{+,\mu} W_{-,\mu}
-+\frac12M_Z^2Z_\mu Z_{\mu}
-+\frac12\partial_\mu h\,\partial_{\mu} h-\frac12m_h^2h^2
+=-\frac12W_{+,\imath\jmath}W_{-,\imath\jmath}
+-\frac14Z_{\imath\jmath}Z_{\imath\jmath}
+-\frac14F_{\imath\jmath}F_{\imath\jmath}
++M_W^2W_{+,\imath} W_{-,\imath}
++\frac12M_Z^2Z_\imath Z_{\imath}
++\frac12\partial_\imath h\,\partial_{\imath} h-\frac12m_h^2h^2
 $$
 
 plus the Higgs–vector terms
 
 $$
-\frac{2M_W^2}{v}hW_{+,\mu} W_{-,\mu}+\frac{M_Z^2}{v}hZ_\mu Z_{\mu}
-+\frac{M_W^2}{v^2}h^2W_{+,\mu} W_{-,\mu}+\frac{M_Z^2}{2v^2}h^2Z_\mu Z_{\mu}
+\frac{2M_W^2}{v}hW_{+,\imath} W_{-,\imath}+\frac{M_Z^2}{v}hZ_\imath Z_{\imath}
++\frac{M_W^2}{v^2}h^2W_{+,\imath} W_{-,\imath}+\frac{M_Z^2}{2v^2}h^2Z_\imath Z_{\imath}
 $$
 
 and the Higgs self-terms
@@ -109,33 +109,33 @@ $$
 -\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4,
 $$
 
-together with the gauge-fixing and ghost terms. The cubic and quartic gauge vertices are contained in the three curvature terms: expanding $W_{+,\mu\nu}W_{-,\mu\nu}$ gives the $\gamma W_{+}W_{-}$ and $ZW_{+}W_{-}$ triples and the four-vector contacts; expanding $Z_{\mu\nu}Z_{\mu\nu}$ and $F_{\mu\nu}F_{\mu\nu}$ gives the remaining contacts and mixed terms. The photon curvature is abelian and has no photon self-interaction.
+together with the gauge-fixing and ghost terms. The cubic and quartic gauge vertices are contained in the three curvature terms: expanding $W_{+,\imath\jmath}W_{-,\imath\jmath}$ gives the $\gamma W_{+}W_{-}$ and $ZW_{+}W_{-}$ triples and the four-vector contacts; expanding $Z_{\imath\jmath}Z_{\imath\jmath}$ and $F_{\imath\jmath}F_{\imath\jmath}$ gives the remaining contacts and mixed terms. The photon curvature is abelian and has no photon self-interaction.
 
 The propagator table in Feynman gauge $\xi=1$ is:
 
 | Field | Propagator | Mass | Physical polarisations |
 |---|---|---:|---:|
-| $W_{\pm,\mu}$ | $-i g_{\mu\nu}/(p^2-M_W^2+i\epsilon)$ | $M_W=\hat g\,v/2$ | $3$ |
-| $Z_\mu$ | $-i g_{\mu\nu}/(p^2-M_Z^2+i\epsilon)$ | $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ | $3$ |
-| $A_\mu$ | $-i g_{\mu\nu}/(p^2+i\epsilon)$ | $0$ | $2$ |
+| $W_{\pm,\imath}$ | $-i \delta_{\imath\jmath}/(p^2-M_W^2+i\epsilon)$ | $M_W=\hat g\,v/2$ | $3$ |
+| $Z_\imath$ | $-i \delta_{\imath\jmath}/(p^2-M_Z^2+i\epsilon)$ | $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ | $3$ |
+| $A_\imath$ | $-i \delta_{\imath\jmath}/(p^2+i\epsilon)$ | $0$ | $2$ |
 | $h$ | $i/(p^2-m_h^2+i\epsilon)$ | $m_h$ | $1$ |
 | $G_{\pm},G_{0}$ | $i/(p^2-\xi M_{W,Z}^2+i\epsilon)$ | $\sqrt{\xi}M_{W,Z}$ | unphysical |
 | $c_{\pm},c_{Z},c_{A}$ | $i/(p^2-\xi M_{W,Z}^2+i\epsilon)$ | $\sqrt{\xi}M_{W,Z}$ or $0$ | unphysical |
 
-The five propagator types are massive vector ($W_{\pm},Z$), photon, Goldstone, ghost and physical scalar; the table separates the field realisations for clarity. In unitary gauge $\xi\to\infty$ the massive-vector numerator becomes $-i(g_{\mu\nu}-p_\mu p_\nu/M^2)$ and the Goldstones and ghosts decouple. The physical count is $3+3+3+2+1=12$; no spin-half propagator is present.
+The five propagator types are massive vector ($W_{\pm},Z$), photon, Goldstone, ghost and physical scalar; the table separates the field realisations for clarity. In unitary gauge $\xi\to\infty$ the massive-vector numerator becomes $-i(\delta_{\imath\jmath}-p_\imath p_\jmath/M^2)$ and the Goldstones and ghosts decouple. The physical count is $3+3+3+2+1=12$; no spin-half propagator is present.
 
 ## The Gauge Vertices
 
 The two triple vertices are
 
 $$
-\Gamma_{\gamma WW,\mu\nu\rho}
-=i\hat e \left[(g^{-1})_{\mu\nu}(k_1-k_2)_{\rho}+(g^{-1})_{\nu\rho}(k_2-k_3)_{\mu}+(g^{-1})_{\rho\mu}(k_3-k_1)_{\nu}\right],
+\Gamma_{\gamma WW,\imath\jmath\rho}
+=i\hat e \left[\delta_{\imath\jmath}(k_1-k_2)_{\rho}+(g^{-1})_{\jmath\rho}(k_2-k_3)_{\imath}+(g^{-1})_{\rho\imath}(k_3-k_1)_{\jmath}\right],
 $$
 
 $$
-\Gamma_{ZWW,\mu\nu\rho}
-=i\hat g\cos\theta_W\left[(g^{-1})_{\mu\nu}(k_1-k_2)_{\rho}+(g^{-1})_{\nu\rho}(k_2-k_3)_{\mu}+(g^{-1})_{\rho\mu}(k_3-k_1)_{\nu}\right],
+\Gamma_{ZWW,\imath\jmath\rho}
+=i\hat g\cos\theta_W\left[\delta_{\imath\jmath}(k_1-k_2)_{\rho}+(g^{-1})_{\jmath\rho}(k_2-k_3)_{\imath}+(g^{-1})_{\rho\imath}(k_3-k_1)_{\jmath}\right],
 $$
 
 with all momenta incoming and the $W$ lines carrying charge signs. The ratio is $\cot\theta_W$. There is no $\gamma\gamma\gamma$, $\gamma\gamma Z$, $\gamma ZZ$ or $ZZZ$ tree vertex and no three-$W$ vertex; the neutral triple vertices vanish because the unbroken gauge algebra has no antisymmetric triple with repeated neutral generator, and the three-$W$ vertex is forbidden by electric charge conservation.
@@ -143,8 +143,8 @@ with all momenta incoming and the $W$ lines carrying charge signs. The ratio is 
 The four quartic vertices share the tensor bracket
 
 $$
-\Gamma_{4V,\mu\nu\rho\sigma}
-=-i\,c_{4V}\left[2(g^{-1})_{\mu\nu}(g^{-1})_{\rho\sigma}-(g^{-1})_{\mu\rho}(g^{-1})_{\nu\sigma}-(g^{-1})_{\mu\sigma}(g^{-1})_{\nu\rho}\right],
+\Gamma_{4V,\imath\jmath\rho\sigma}
+=-i\,c_{4V}\left[2\delta_{\imath\jmath}(g^{-1})_{\rho\sigma}-(g^{-1})_{\imath\rho}(g^{-1})_{\jmath\sigma}-(g^{-1})_{\imath\sigma}(g^{-1})_{\jmath\rho}\right],
 $$
 
 with coefficients
@@ -164,10 +164,10 @@ The Higgs–vector and Higgs self-vertices are obtained by differentiating the b
 
 | Vertex | Density coefficient | Feynman rule |
 |---|---:|---:|
-| $hW_{+,\mu} W_{-,\nu}$ | $2M_W^2/v$ | $i\,\delta_{\mu\nu}\,2M_W^2/v$ |
-| $hZ_\mu Z_\nu$ | $M_Z^2/v$ | $i\,\delta_{\mu\nu}\,2M_Z^2/v$ |
-| $h^2W_{+,\mu} W_{-,\nu}$ | $M_W^2/v^2$ | $i\,\delta_{\mu\nu}\,2M_W^2/v^2$ |
-| $h^2Z_\mu Z_\nu$ | $M_Z^2/(2v^2)$ | $i\,\delta_{\mu\nu}\,2M_Z^2/v^2$ |
+| $hW_{+,\imath} W_{-,\jmath}$ | $2M_W^2/v$ | $i\,\delta_{\imath\jmath}\,2M_W^2/v$ |
+| $hZ_\imath Z_\jmath$ | $M_Z^2/v$ | $i\,\delta_{\imath\jmath}\,2M_Z^2/v$ |
+| $h^2W_{+,\imath} W_{-,\jmath}$ | $M_W^2/v^2$ | $i\,\delta_{\imath\jmath}\,2M_W^2/v^2$ |
+| $h^2Z_\imath Z_\jmath$ | $M_Z^2/(2v^2)$ | $i\,\delta_{\imath\jmath}\,2M_Z^2/v^2$ |
 | $hhh$ | $-m_h^2/(2v)$ | $-i\,3m_h^2/v$ |
 | $hhhh$ | $-m_h^2/(8v^2)$ | $-i\,3m_h^2/v^2$ |
 

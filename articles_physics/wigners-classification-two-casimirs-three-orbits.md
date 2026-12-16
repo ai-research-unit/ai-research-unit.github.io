@@ -117,9 +117,9 @@ For each orbit the stabiliser is a different group, and it is the group that act
 
 | orbit | representative momentum | little group | dimension |
 |---|---|---|---|
-| timelike | $(m,\vec 0)$ | $SU(2)$ (rotations) | $3$ |
-| null | $(\omega,0,0,\omega)$ | $E(2)$, double covered | $3$ |
-| spacelike | $(0,0,0,\mu)$ | $SU(1,1)$ | $3$ |
+| timelike | $m\,e_t$ | $SU(2)$ (rotations) | $3$ |
+| null | $\omega(e_t+\vec e_z)$ | $E(2)$, double covered | $3$ |
+| spacelike | $\mu\vec e_z$ | $SU(1,1)$ | $3$ |
 
 All three are three-dimensional, as they must be: the orbit is three-dimensional and the group is six-dimensional.
 

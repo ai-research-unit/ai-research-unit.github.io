@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\mu}\ \text{(supplied)},\qquad \partial\!\cdot\!\bigl(A^{2}\partial S\bigr)=0\ \text{is the number current, not }\nabla\!\cdot\!s\ \text{(not supplied)}.\;}
+\boxed{\;\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\imath}\ \text{(supplied)},\qquad \partial\!\cdot\!\bigl(A^{2}\partial S\bigr)=0\ \text{is the number current, not }\nabla\!\cdot\!s\ \text{(not supplied)}.\;}
 $$
 
 Two statements, and the second corrects a natural mistake. The **chemical potential is exact and computed**: the phase's frequency is a thermodynamic datum, and this is the one corner where it is on shell. The transport equation is not the entropy current, and a reader who identifies the two has read a conservation law as a closure.
@@ -40,7 +40,7 @@ The corner does not know the Knudsen number. Its parameter is $\varepsilon_{\mat
 The frequency is exact, and it is the closure's third datum.
 
 $$
-\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\mu},\qquad \omega_{\mu}=\partial_{t'}S .
+\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\imath},\qquad \omega_{\imath}=\partial_{t'}S .
 $$
 
 For a single mode the identification is complete: a state with one frequency has one chemical potential and no entropy, and it is the $n\to0$ limit of a Bose gas. So the corner supplies the $T\to0$, $n\to0$ edge of the closure exactly, and supplies nothing at finite occupation.
@@ -51,7 +51,7 @@ $$
 \partial\!\cdot\!\bigl(A^{2}\partial S\bigr)=0
 $$
 
-conserves the amplitude-squared current, and that current is a number current: it counts what flows, not how it is distributed. The entropy current is $\sigma u_{\mu}$ with $\sigma$ a functional of the occupation, and no manipulation of $A$ and $S$ produces it. The two agree only in the degenerate limit, where both reduce to the same single mode.
+conserves the amplitude-squared current, and that current is a number current: it counts what flows, not how it is distributed. The entropy current is $\sigma u_{\imath}$ with $\sigma$ a functional of the occupation, and no manipulation of $A$ and $S$ produces it. The two agree only in the degenerate limit, where both reduce to the same single mode.
 
 This is why the corner is not a thermodynamics. The master section's first test, determinacy, asks whether the local data fix the state; here they do not, by one whole function.
 
@@ -87,7 +87,7 @@ The two senses of "adiabatic" coincide in one regime, small Knudsen number, and 
 | $S$, $A$ | the fast phase and the slow amplitude |
 | $\varepsilon_{\mathrm{ad}}$ | the corner's parameter, $\lvert\partial A/A\rvert/\lvert\partial S\rvert$ |
 | $\mathrm{Kn}=\tau_{\mathrm{rel}}\partial\!\cdot\!u$ | the Knudsen number at which the two adiabaticities agree |
-| $\mu_{\mathrm{chm}}=\frac{1}{2\pi}\omega_{\mu}$ | the chemical potential the phase supplies |
+| $\mu_{\mathrm{chm}}=\frac{1}{2\pi}\omega_{\imath}$ | the chemical potential the phase supplies |
 
 ## Further Reading
 

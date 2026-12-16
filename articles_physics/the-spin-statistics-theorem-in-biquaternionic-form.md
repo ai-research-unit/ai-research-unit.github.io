@@ -127,7 +127,7 @@ The dimension count makes the same point. $\dim_\mathbb{C}M_2(\mathbb{C})=4=\dim
 
 The operator-level content of the theorem is a computation with the parents' free field. Every derivative of the field in this article is the corpus gradient $\tilde\nabla_\Phi$ or its conjugate $(\tilde\nabla_\Phi)^{\natural}$ of *Operator and Calculus Conventions*, §*The Gradient*, with $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ the d'Alembertian there; on the material sector $\partial/\partial R_t=-i\,\partial/\partial r'_t$, so $\Box_\Phi=\Delta_\Phi-\partial^2/\partial {r'_t}^2$. No other derivative operator is written.
 
-The field is the element-valued map $\tilde{Ξ}_{\mathrm{fop}}:\mathbb{R}^{1,3}\to\mathbb{B}$ of *The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics*, with the mode expansion
+The field is the element-valued map $\tilde{Ξ}_{\mathrm{fop}}:\mathbb{B}_{\Phi}\to\mathbb{B}$ of *The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics*, with the mode expansion
 
 $$
 \tilde{Ξ}_{\mathrm{fop}}(X,r'_t)=\int\!\frac{d^3p}{h^{3}}\,A_{\vec p}

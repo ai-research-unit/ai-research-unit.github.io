@@ -12,12 +12,12 @@ fifteen it is cubic in the amplitude, and on the trace it is linear with range $
 ### 1. The Wong system is untouched
 
 $$
-\frac{dQ}{d\tau}=-ig_{4}[A_{\mu}u_{\mu},Q],
+\frac{dQ}{d\tau}=-ig_{4}[A_{\imath}u_{\imath},Q],
 \qquad
-\frac{d}{d\tau}(mu_{\mu})=g_{4}\operatorname{tr}(QF_{\mu\nu})u_{\nu}+\partial_{\mu}(\text{scalar}).
+\frac{d}{d\tau}(mu_{\imath})=g_{4}\operatorname{tr}(QF_{\imath\jmath})u_{\jmath}+\partial_{\imath}(\text{scalar}).
 $$
 
-Precession and Lorentz force are built from $g_{4}$, $A_{\mu}$, $F_{\mu\nu}$ and $Q$. None of those changed: the
+Precession and Lorentz force are built from $g_{4}$, $A_{\imath}$, $F_{\imath\jmath}$ and $Q$. None of those changed: the
 deletion is in row $4$.
 
 ### 2. The trajectory's mass is the fermion's
@@ -51,9 +51,9 @@ potential made, in the language of forces.
 ### 5. The three equations, in one block
 
 $$
-\frac{dx_{\mu}}{d\tau}=u_{\mu},\qquad
-m\frac{du_{\mu}}{d\tau}=g_{4}Q_{a}F_{\mu\nu,a}u_{\nu}+f_{\text{scalar},\mu},\qquad
-\frac{dQ}{d\tau}=-ig_{4}[A_{\mu}u_{\mu},Q].
+\frac{dx_{\imath}}{d\tau}=u_{\imath},\qquad
+m\frac{du_{\imath}}{d\tau}=g_{4}Q_{a}F_{\imath\jmath,a}u_{\jmath}+f_{\text{scalar},\imath},\qquad
+\frac{dQ}{d\tau}=-ig_{4}[A_{\imath}u_{\imath},Q].
 $$
 
 Only $f_{\text{scalar}}$ contains $\mu_{\Xi}$, and it contains it in exactly one term.

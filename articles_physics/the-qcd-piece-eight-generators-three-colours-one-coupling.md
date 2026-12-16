@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f}\left(i\bar q_f\,\vec e_{\mu}\,T_{a}\,q_f\,\vec e_{\mathrm{spt}(\mu)}\right)\,G_{a,\mu}\;\longrightarrow\;\text{one row, one constant }g_s\;}
+\boxed{\;\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f}\left(i\bar q_f\,\vec e_{\imath}\,T_{a}\,q_f\,\vec e_{\mathrm{spt}(\imath)}\right)\,G_{a,\imath}\;\longrightarrow\;\text{one row, one constant }g_s\;}
 $$
 
 Why one row and not eighteen. A reader who multiplies six flavours by three colours and expects eighteen terms is counting the components of the sum. The piece is the monomial, and the sums over flavour and colour are inside it. The convention that makes the sum one piece is the first of the four in [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html), and it is what keeps the count finite.
@@ -24,7 +24,7 @@ Why one row and not eighteen. A reader who multiplies six flavours by three colo
 Written out, with the sums explicit.
 
 $$
-\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f=u,d,s,c,b,t}\sum_{\alpha,\beta=1}^{3}i\bar q_{f\alpha}\,\vec e_{\mu}\,(T_{a})_{\alpha\beta}\,q_{f\beta}\,\vec e_{\mathrm{spt}(\mu)}\,G_{a,\mu} ,
+\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f=u,d,s,c,b,t}\sum_{\alpha,\beta=1}^{3}i\bar q_{f\alpha}\,\vec e_{\imath}\,(T_{a})_{\alpha\beta}\,q_{f\beta}\,\vec e_{\mathrm{spt}(\imath)}\,G_{a,\imath} ,
 $$
 
 with $a$ summed from $1$ to $8$.
@@ -46,7 +46,7 @@ Why the coupling is one number. Colour is unbroken: the vacuum carries no colour
 **The Feynman rule.** For a gluon of colour $a$, momentum $p$ and Lorentz index $\mu$ attached to a quark line,
 
 $$
-g_s\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}T_a .
+g_s\,L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}T_a .
 $$
 
 The colour factor of a quark leg. Contracting two generators gives
@@ -79,7 +79,7 @@ The $\theta$ term is not part of the row. $G\tilde G$ is a total derivative and 
 6. The lepton absence. The generator acts as zero on a colour singlet.
 7. The photon and $Z$ absence. No field in the content carries both colour and electroweak charge.
 8. The basis independence. $T_a$ commutes with the flavour rotation, so the row has no mixing matrix.
-9. The vertex. $g_s\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}T_a$, with the colour factor multiplying the trace.
+9. The vertex. $g_s\,L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}T_a$, with the colour factor multiplying the trace.
 10. The $\theta$ term. A total derivative, a parameter and not a row.
 
 ## Summary
@@ -94,7 +94,7 @@ The row has no mixing matrix, because colour commutes with the flavour rotation,
 
 | Symbol | Meaning |
 |---|---|
-| $G_{a,\mu}$ | The eight gluon fields, $a=1,\dots,8$ |
+| $G_{a,\imath}$ | The eight gluon fields, $a=1,\dots,8$ |
 | $T_{a}$ | The colour generators $\tfrac12\lambda_{a}$ |
 | $N_c$ | The number of colours, $3$ |
 | $C_F$ | The quark-leg colour factor, $4/3$ |

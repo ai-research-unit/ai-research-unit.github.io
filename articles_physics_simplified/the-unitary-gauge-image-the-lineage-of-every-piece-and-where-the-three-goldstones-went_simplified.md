@@ -18,7 +18,7 @@ Why the difference between forty-seven and forty-nine matters: a vector mass ter
 
 ### 1. Two field spaces and one function
 
-Before the rotation: eight gluons, the four electroweak connections $W_{a,\mu}$ and $B_\mu$, a complex doublet with four real components, and the forty-five Weyl fields — sixteen bosonic fields, twelve vector and four scalar. After: eight gluons, $A_\mu$, $Z_\mu$, $W_{\pm,\mu}$, one scalar $h$, and the same forty-five Weyl fields — thirteen bosonic fields, twelve vector and one scalar.
+Before the rotation: eight gluons, the four electroweak connections $W_{a,\imath}$ and $B_\imath$, a complex doublet with four real components, and the forty-five Weyl fields — sixteen bosonic fields, twelve vector and four scalar. After: eight gluons, $A_\imath$, $Z_\imath$, $W_{\pm,\imath}$, one scalar $h$, and the same forty-five Weyl fields — thirteen bosonic fields, twelve vector and one scalar.
 
 The count that is conserved is the degree-of-freedom count: before, twelve massless vectors carry two polarisations each and the four scalars one each, $24+4=28$; after, the eight gluons and the photon carry two each, the three massive vectors three each, and the scalar one, $16+2+9+1=28$. The field count drops by three and the degree-of-freedom count does not change, because each missing scalar has become a third polarisation.
 
@@ -28,9 +28,9 @@ The apparent mismatch of eight and twelve has its error on the unbroken side: th
 
 | # | Ancestor term | What it is | Rows in the forty-seven |
 |---|---|---|---|
-| A | $-\tfrac14 G_{a,\mu\nu}G_{a,\mu\nu}$ summed | the gluon curvature | $1$ |
-| B | $-\tfrac14 W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14 B_{\mu\nu}B_{\mu\nu}$ summed | the electroweak curvatures | $3$ |
-| C | $-(D_\mu H)^\dagger(D_\mu H)-\mu^2H^\dagger H+\varpi_{\mathrm{cpl}}(H^\dagger H)^2$ summed | the scalar | $8$ |
+| A | $-\tfrac14 G_{a,\imath\jmath}G_{a,\imath\jmath}$ summed | the gluon curvature | $1$ |
+| B | $-\tfrac14 W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14 B_{\imath\jmath}B_{\imath\jmath}$ summed | the electroweak curvatures | $3$ |
+| C | $-(D_\imath H)^\dagger(D_\imath H)-\mu^2H^\dagger H+\varpi_{\mathrm{cpl}}(H^\dagger H)^2$ summed | the scalar | $8$ |
 | D | $\bar{\tilde\Xi}\mathbf D\tilde\Xi$ summed, over twelve species | the fermion kinetic term | $17$ |
 | E | $-\bar QHY_dd-\bar Q\tilde HY_uu-\bar LHY_ee+\mathrm{h.c.}$ | the Yukawa term | $18$ |
 | — | $\theta_{\mathrm{QCD}}G\tilde G$ | the topological term | $0$ |
@@ -41,13 +41,13 @@ The row list follows the ancestors exactly: A gives the gluon kinetic row; B the
 
 ### 3. The two rows with no ancestor term
 
-A vector mass is not an invariant: a term $M_V^2V_\mu V_\mu$ with fixed $M_V$ is not invariant under the gauge transformation the vector gauges, so it cannot appear in the symmetric Lagrangian. In the symmetric phase the same two rows exist as the constant level of $(v+h)^2$, with coefficients $\hat g^2v^2/4$ and $(\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$, and those coefficients are what the vacuum value turns into masses.
+A vector mass is not an invariant: a term $M_V^2V_\imath V_\imath$ with fixed $M_V$ is not invariant under the gauge transformation the vector gauges, so it cannot appear in the symmetric Lagrangian. In the symmetric phase the same two rows exist as the constant level of $(v+h)^2$, with coefficients $\hat g^2v^2/4$ and $(\hat g^2+\hat g_{\mathrm Y}^2)v^2/4$, and those coefficients are what the vacuum value turns into masses.
 
 So the ancestor is the vacuum and not a term — that is the precise content of the phrase *Proca as the representative of the condensate*: the two rows are the only ones whose existence depends on the value of the scalar field rather than on the field content and the symmetries. The count that follows: forty-seven rows have an ancestor term, two have an ancestor value, and $47+2=49$ — a reader who counts forty-seven and a reader who counts forty-nine are both right, counting rows with a term above them and rows.
 
 ### 4. The three Goldstones
 
-In a general gauge, expanding around a general direction as $H=(G_+/\sqrt2,\,(v+h+iG_{0})/\sqrt2)$, the scalar kinetic term contains the three Goldstone fields and the mixing terms $M_W\partial_\mu G_+W_{-,\mu}$ and $M_Z\partial_\mu G_{0}Z_\mu$ — those mixing terms are what the longitudinal polarisation is made of. In unitary gauge the choice $G_\pm=G_{0}=0$ removes them and the mixing terms with them: the three fields leave the content and their degrees of freedom appear as the third polarisation of $W_+$, $W_-$ and $Z$, and nothing else in the Lagrangian changes, because the gauge transformation that sets them to zero acts on the whole expression at once.
+In a general gauge, expanding around a general direction as $H=(G_+/\sqrt2,\,(v+h+iG_{0})/\sqrt2)$, the scalar kinetic term contains the three Goldstone fields and the mixing terms $M_W\partial_\imath G_+W_{-,\imath}$ and $M_Z\partial_\imath G_{0}Z_\imath$ — those mixing terms are what the longitudinal polarisation is made of. In unitary gauge the choice $G_\pm=G_{0}=0$ removes them and the mixing terms with them: the three fields leave the content and their degrees of freedom appear as the third polarisation of $W_+$, $W_-$ and $Z$, and nothing else in the Lagrangian changes, because the gauge transformation that sets them to zero acts on the whole expression at once.
 
 No piece is built from them: the Goldstones carry no colour and no charge, so a piece built from $G_+$ alone would violate $\mathrm{U}(1)_{\mathrm{em}}$ — the only places they appear are the mixing terms and the quartic scalar couplings, and both are removed or absorbed by the same gauge choice. The general gauge is not a different list: in an $R_\xi$ gauge the Goldstones stay, the mixing terms stay, and gauge-fixing and ghost terms appear, while the physical content is unchanged, since the Goldstones and the third polarisations are two descriptions of one degree of freedom.
 
@@ -63,7 +63,7 @@ $$
 M_W=\tfrac12\hat g\,v,\qquad M_Z=\tfrac12\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v=\frac{M_W}{\cos\theta_W},\qquad m_f=\frac{y_fv}{\sqrt2},\qquad m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v.
 $$
 
-The couplings that are not masses come from the same expansion, $\mathcal{L}\supset-\frac{2M_W^2}{v}h\,W_{+,\mu}W_{-,\mu}-\frac{M_Z^2}{v}h\,Z_\mu Z_\mu$, so the coefficient of $hW_+W_-$ is twice $M_W^2/v$ and that of $hZZ$ is $M_Z^2/v$ — the factor of two is stated and not cancelled, coming from the charged pair being two real fields against the $Z$'s one; with the conventional $\tfrac12$ in front of the $ZZ$ term the same physics reads $g_{hZZ}=2M_Z^2/v$, and in that notation $g_{hWW}/g_{hZZ}=\cos^2\theta_W$.
+The couplings that are not masses come from the same expansion, $\mathcal{L}\supset-\frac{2M_W^2}{v}h\,W_{+,\imath}W_{-,\imath}-\frac{M_Z^2}{v}h\,Z_\imath Z_\imath$, so the coefficient of $hW_+W_-$ is twice $M_W^2/v$ and that of $hZZ$ is $M_Z^2/v$ — the factor of two is stated and not cancelled, coming from the charged pair being two real fields against the $Z$'s one; with the conventional $\tfrac12$ in front of the $ZZ$ term the same physics reads $g_{hZZ}=2M_Z^2/v$, and in that notation $g_{hWW}/g_{hZZ}=\cos^2\theta_W$.
 
 The mixing matrix has no relation of this kind: it is what is left of the two Yukawa matrices after the two diagonalisations and is not a function of the masses — which is why the flavour sector contributes four parameters in both descriptions and why the map there is many-to-one rather than one-to-one.
 

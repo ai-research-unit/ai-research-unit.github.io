@@ -108,9 +108,9 @@ $$
 [A,B]_\natural:=-a_t'(A)a_t'(B)+\vec a(A)\cdot\vec a(B) ,
 $$
 
-and the cross term is not zero in general. Measured on two timelike amplitudes $\tilde Q_1=(2,0.1,0,0)$ and $\tilde Q_2=(2,-0.1,0,0)$: $\langle\tilde Q_1\rangle_\natural=\langle\tilde Q_2\rangle_\natural=+3.99$ but $\langle\tilde Q_1+\tilde Q_2\rangle_\natural=+16.00$ against $\langle\tilde Q_1\rangle_\natural+\langle\tilde Q_2\rangle_\natural=+7.98$.
+and the cross term is not zero in general. Measured on two timelike amplitude elements $\tilde Q_1,\tilde Q_2$ with coordinate lists $(2,0.1,0,0)$ and $(2,-0.1,0,0)$: $\langle\tilde Q_1\rangle_\natural=\langle\tilde Q_2\rangle_\natural=+3.99$ but $\langle\tilde Q_1+\tilde Q_2\rangle_\natural=+16.00$ against $\langle\tilde Q_1\rangle_\natural+\langle\tilde Q_2\rangle_\natural=+7.98$.
 
-The boundary of the branch is a cone and not a subspace. Two lightlike amplitudes can sum to a timelike one and differ to a spacelike one: for $a=(1,1,0,0)$ and $b=(1,-1,0,0)$ both invariants vanish, while $\langle a+b\rangle_\natural=+4.0$ and $\langle a-b\rangle_\natural=-4.0$. So the lightlike set is closed under scaling and not under addition, and no linear functional can vanish on it without vanishing on everything.
+The boundary of the branch is a cone and not a subspace. Two lightlike amplitudes can sum to a timelike one and differ to a spacelike one: for amplitude elements $a,b$ with coordinate lists $(1,1,0,0)$ and $(1,-1,0,0)$ both invariants vanish, while $\langle a+b\rangle_\natural=+4.0$ and $\langle a-b\rangle_\natural=-4.0$. So the lightlike set is closed under scaling and not under addition, and no linear functional can vanish on it without vanishing on everything.
 
 A field is a superposition of modes, and each mode has its own amplitude. The branch of the field at an event is the sign of the invariant of the *sum*, which is not determined by the branches of the summands. **So the chart's piecewiseness is not a property of the spectrum**, and an article that read a branch label off the support of the transform would be reading a quantity the support does not carry.
 

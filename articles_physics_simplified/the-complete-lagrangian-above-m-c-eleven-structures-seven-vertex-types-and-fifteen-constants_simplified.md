@@ -106,7 +106,7 @@ The ladder's four rungs are four kinds of absence: the third term $(\partial_{\i
 
 $$
 \underbrace{1}_{g_4}
-+\underbrace{2}_{\mu_{\Xi},\mu_s}
++\underbrace{2}_{\imath_{\Xi},\imath_s}
 +\underbrace{4}_{\lambda_1,\dots,\lambda_4}
 +\underbrace{3}_{y,y'}
 =10 .

@@ -60,14 +60,14 @@ does not re-derive the treatment.
 | $Z_{1}$ on $\bar\xi A\xi$ | the vertex | yes |
 | $Z_{g}$ on $g_{4}$ | the coupling's divergence | yes |
 | $Z_{\zeta}$ on $\zeta$ | the gauge-parameter's running | yes |
-| $Z_{\Xi}$, $Z_{\mu}$, $Z_{\lambda}$, $Z_{y}$ | the scalar's | **no** |
+| $Z_{\Xi}$, $Z_{\imath}$, $Z_{\lambda}$, $Z_{y}$ | the scalar's | **no** |
 
 **The four that matter.** $Z_{3}$, $Z_{2}$, $Z_{1}$ and $Z_{g}$; $Z_{\zeta}$ follows from them and from the
 Ward identity. Each is a single number at one loop, and the four are not independent: the Ward–Slavnov–Taylor
 identity ties $Z_{1}$ to $Z_{2}$, and the coupling's counterterm is the combination
 $Z_{g}=Z_{1}/(Z_{2}Z_{3}^{1/2})$.
 
-**The ones that are absent.** $Z_{\Xi}$ would renormalise the scalar wave function; $Z_{\mu}$ the two masses;
+**The ones that are absent.** $Z_{\Xi}$ would renormalise the scalar wave function; $Z_{\imath}$ the two masses;
 $Z_{\lambda}$ the four quartics; $Z_{y}$ the two Yukawa couplings. None exists, because none of the parameters
 exists. The absence is exact and not a limit.
 
@@ -206,7 +206,7 @@ the corpus does not compute.
 
 1. Dimensional regularisation; three loop sectors: connection, ghost, fermion.
 2. Five counterterms: $Z_{3}$, $Z_{2}$, $Z_{1}$, $Z_{g}$, $Z_{\zeta}$.
-3. No $Z_{\Xi}$, $Z_{\mu}$, $Z_{\lambda}$, $Z_{y}$; no scalar counterterm of any kind.
+3. No $Z_{\Xi}$, $Z_{\imath}$, $Z_{\lambda}$, $Z_{y}$; no scalar counterterm of any kind.
 4. The fermion self-energy and the fermion–gauge vertex are the new divergences.
 5. The gauge vacuum polarisation and the ghost self-energy are the parent's.
 6. $Z_{1}=Z_{2}$ by the Ward identity; $Z_{g}$ is not independent.
@@ -230,7 +230,7 @@ controls the running, and the scheme is $\overline{\mathrm{MS}}$ as in the paren
 | $Z_{3},Z_{2},Z_{1}$ | gauge, fermion and vertex renormalisation |
 | $Z_{g}=Z_{1}/(Z_{2}Z_{3}^{1/2})$ | the coupling's counterterm |
 | $Z_{\zeta}$ | the gauge parameter's |
-| $Z_{\Xi},Z_{\mu},Z_{\lambda},Z_{y}$ | the scalar's, absent |
+| $Z_{\Xi},Z_{\imath},Z_{\lambda},Z_{y}$ | the scalar's, absent |
 
 ## Further Reading
 

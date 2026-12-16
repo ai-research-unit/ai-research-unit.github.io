@@ -19,14 +19,14 @@
 
 ## Preserved Numbers and Qualifications
 
-The covariant derivative contains $g_sT_{A}G_{A,\mu}+g\tau_{a}W_{a,\mu}/2+g_{\mathrm Y}YB_\mu$. Photon and eight gluons are massless after breaking; $W_{\pm}$ and $Z$ are massive. Five parameters remain.
+The covariant derivative contains $g_sT_{A}G_{A,\imath}+g\tau_{a}W_{a,\imath}/2+g_{\mathrm Y}YB_\imath$. Photon and eight gluons are massless after breaking; $W_{\pm}$ and $Z$ are massive. Five parameters remain.
 
 ## The Main Equation
 
 $$
 \boxed{\;
 \mathcal G=\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y,\qquad
-D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\frac{\tau_{a}}{2}W_{a,\mu}-ig_{\mathrm Y}YB_\mu.\;}
+D_\imath=\partial_\imath-ig_sT_{A}G_{A,\imath}-ig\frac{\tau_{a}}{2}W_{a,\imath}-ig_{\mathrm Y}YB_\imath.\;}
 $$
 
 ## Additional Review Points
@@ -38,13 +38,13 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Fix $\mathrm{SU}(3)_c$ with eight generators $T_{A}=\lambda_{A}/2$ normalised by $\mathrm{Tr}(T_{A}T_{B})=\tfrac12\delta_{AB}$. Fix $\mathrm{SU}(2)_L$ with generators $\tau_{a}/2$ acting only on left-handed doublets and $\mathrm{U}(1)_Y$ with generator $Y$. Assign the three chiral generations to $Q_L\sim(3,2,1/6)$, $u_R\sim(3,1,2/3)$, $d_R\sim(3,1,-1/3)$, $L_L\sim(1,2,-1/2)$ and $e_R\sim(1,1,-1)$; assign $H\sim(1,2,1/2)$. Form the covariant derivative $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$ and verify gauge invariance of every allowed kinetic term. Check anomaly cancellation generation by generation; the content is unchanged from the Standard Model so the local anomalies cancel.
+**Derivation snapshot.** Fix $\mathrm{SU}(3)_c$ with eight generators $T_{A}=\lambda_{A}/2$ normalised by $\mathrm{Tr}(T_{A}T_{B})=\tfrac12\delta_{AB}$. Fix $\mathrm{SU}(2)_L$ with generators $\tau_{a}/2$ acting only on left-handed doublets and $\mathrm{U}(1)_Y$ with generator $Y$. Assign the three chiral generations to $Q_L\sim(3,2,1/6)$, $u_R\sim(3,1,2/3)$, $d_R\sim(3,1,-1/3)$, $L_L\sim(1,2,-1/2)$ and $e_R\sim(1,1,-1)$; assign $H\sim(1,2,1/2)$. Form the covariant derivative $D_\imath=\partial_\imath-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$ and verify gauge invariance of every allowed kinetic term. Check anomaly cancellation generation by generation; the content is unchanged from the Standard Model so the local anomalies cancel.
 
 **Counting check.** No parameter of the symmetry group is continuous beyond the three gauge couplings; the group and representations are discrete data fixed by the Standard Model. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 
 **Limit check.** Setting $g_s=0$ removes the colour group and gluons, leaving the electroweak group with three generations and one doublet. Deleting the fermions gives Bosonic Electroweak with the same electroweak group, four connections and one doublet. Adding right-handed neutrinos or other matter would change the representation list and the anomaly arithmetic.
 
-**Consistency check.** Verify the dimensions of the adjoints: $8+3+1=12$ gauge connections. Verify $Q=T_3+Y$ with $Y_H=1/2$ gives $Q(H_{+})=1$ and $Q(H_{0})=0$. Verify the anomaly coefficients per generation equal those of the Standard Model and sum to zero over three generations. Verify that $D_\mu$ has one term for each gauge factor with canonical sign $-i$ and generator normalisation.
+**Consistency check.** Verify the dimensions of the adjoints: $8+3+1=12$ gauge connections. Verify $Q=T_3+Y$ with $Y_H=1/2$ gives $Q(H_{+})=1$ and $Q(H_{0})=0$. Verify the anomaly coefficients per generation equal those of the Standard Model and sum to zero over three generations. Verify that $D_\imath$ has one term for each gauge factor with canonical sign $-i$ and generator normalisation.
 
 **Place in the category.** This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.
 

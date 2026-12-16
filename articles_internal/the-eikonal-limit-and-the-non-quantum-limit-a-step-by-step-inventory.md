@@ -657,10 +657,10 @@ In the mechanical letters $\vec p=\gamma m\vec v$ and $E=\gamma m$, so
 $$
 j_{0}=\rho E=\rho\,\gamma m,\qquad
 \vec j=\rho\,\vec p=\rho\,\gamma m\vec v,\qquad
-j_{{\imath}}=\rho\,m\,u_{{\imath}},\qquad u_{{\imath}}=\gamma\left(1,-\vec v\right),
+j_{{\imath}}=\rho\,m\,u_{{\imath}},\qquad \tilde U_{{\Phi}}=\gamma\left(i e_t-\vec v\right),
 $$
 
-and the conservation law is $\frac{\partial}{\partial t}\left(\rho\gamma\right)+\nabla\cdot\left(\rho\gamma\vec v\right)=0$. The $\gamma$ is not decoration: it is what makes the current a four-vector. The integrated $j_{0}$ over a Cauchy surface is conserved, and it is the number of excitations in the region.
+and the conservation law is $\frac{\partial}{\partial t}\left(\rho\gamma\right)+\nabla\cdot\left(\rho\gamma\vec v\right)=0$. Here $u_{\imath}$ are the coefficients of the four-velocity element $\tilde U_{\Phi}$. The $\gamma$ is not decoration: it is what makes the current a four-vector. The integrated $j_{0}$ over a Cauchy surface is conserved, and it is the number of excitations in the region.
 
 ### 5.3 The Amplitude in a Steady Beam
 
@@ -1289,7 +1289,7 @@ The spin statement of §9.1 was not derived here; it is an argument from the cen
 | $\vec\pi=\nabla S-q\vec A$ | the mechanical momentum | — | §8.2 |
 | $\mathcal E=-\Pi_{t}=E-q\digamma_{\mathrm{pot}}$ | the kinetic energy | — | §8.2 |
 | $\rho=A_{\mathrm{mhv}}^{2}=\chi^{2}$ | the density | — | §5.1 |
-| $u_{{\imath}}=\gamma\left(1,-\vec v\right)$ | the four-velocity, all indices low | — | §5.2 |
+| $\tilde U_{{\Phi}}=\gamma\left(i e_t-\vec v\right)$ | the four-velocity element | — | §5.2 |
 | $Q=-\frac{1}{4\pi^{2}}\Delta A_{\mathrm{mhv}}/(2m\,A_{\mathrm{mhv}})$ | the quantum potential | — | §6.2 |
 | $B_{0}=-\Box_{y}\chi_{0}/\chi_{0}$ | the source at order $\varepsilon_{\mathrm{ad}}^{2}$ | none | §3.8 |
 

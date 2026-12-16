@@ -10,14 +10,14 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** In the mean-field corner the scalar doublet is treated as an $N=2$ complex multiplet whose expectation value is uniform and whose fluctuations are expanded in gradients. The mean-field approximation replaces the quantum scalar field by its expectation plus Gaussian fluctuations; the leading effective action is the local potential plus the gradient term $Z_\mu(D_{\mu} H)^\dagger(D_\mu H)$. For $N=2$ the doublet has four real components, and the three Goldstone directions and the radial mode are the fluctuation spectrum around the mean field. There is no colour mean field because colour is not gauged; colour multiplicity three acts only on the quark loops.
+**The claim.** In the mean-field corner the scalar doublet is treated as an $N=2$ complex multiplet whose expectation value is uniform and whose fluctuations are expanded in gradients. The mean-field approximation replaces the quantum scalar field by its expectation plus Gaussian fluctuations; the leading effective action is the local potential plus the gradient term $Z_\imath(D_{\imath} H)^\dagger(D_\imath H)$. For $N=2$ the doublet has four real components, and the three Goldstone directions and the radial mode are the fluctuation spectrum around the mean field. There is no colour mean field because colour is not gauged; colour multiplicity three acts only on the quark loops.
 
 **The answer.**
 
 $$
 \boxed{\;
 H=\frac{1}{\sqrt2}\begin{pmatrix}0\\ v+h(x)\end{pmatrix}+G(x),\qquad
-\Gamma_{\mathrm{MF}}[H]=\int d^4x\left[Z\,|D_\mu H|^2-V_{\mathrm{eff}}(H^\dagger H)\right],
+\Gamma_{\mathrm{MF}}[H]=\int d^4x\left[Z\,|D_\imath H|^2-V_{\mathrm{eff}}(H^\dagger H)\right],
 \quad N=2\ \text{complex (4 real)};
 \;}
 $$
@@ -28,7 +28,7 @@ the gradient expansion keeps the two-derivative term; higher-derivative terms ar
 
 The doublet $H=(H_{+},H_{0})$ has $N=2$ complex components, equivalently four real scalar fields. In the unbroken phase the global symmetry is $O(4)\simeq\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ (with hypercharge embedded), and the mean-field order parameter is the vector of four real fields. The mean-field approximation assumes a translation-invariant expectation $\langle H\rangle$ and treats the fluctuations $\delta H$ at Gaussian level. The effective potential $V_{\mathrm{eff}}(H^\dagger H)$ is the zero-gradient part of the effective action; its minimum determines the broken phase, and its curvature determines the radial Higgs mass and the Goldstone masses (zero in the absence of gauge fields, eaten by $W,Z$ after gauging).
 
-The gradient term is fixed by gauge invariance and the wave-function renormalization: $Z\,|D_\mu H|^2$ with $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}Y B_\mu$. In the mean-field approximation $Z$ is taken at tree level or at one loop; the expansion in gradients is the derivative expansion with cutoff $\Lambda$, and the neglected terms are $O(\partial^4/\Lambda^4, \partial^2H^2/\Lambda^2)$. The doublet gradient controls the Goldstone kinetic terms and the gauge-boson mass terms; the ratio $M_W^2/m_h^2$ reflects the curvature of the potential and the gradient normalization.
+The gradient term is fixed by gauge invariance and the wave-function renormalization: $Z\,|D_\imath H|^2$ with $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}Y B_\imath$. In the mean-field approximation $Z$ is taken at tree level or at one loop; the expansion in gradients is the derivative expansion with cutoff $\Lambda$, and the neglected terms are $O(\partial^4/\Lambda^4, \partial^2H^2/\Lambda^2)$. The doublet gradient controls the Goldstone kinetic terms and the gauge-boson mass terms; the ratio $M_W^2/m_h^2$ reflects the curvature of the potential and the gradient normalization.
 
 ## Fluctuations and Absence of Colour
 
@@ -46,7 +46,7 @@ The central relation of the article is
 $$
 \boxed{\;
 H=\frac{1}{\sqrt2}\begin{pmatrix}0\\ v+h(x)\end{pmatrix}+G(x),\qquad
-\Gamma_{\mathrm{MF}}[H]=\int d^4x\left[Z\,|D_\mu H|^2-V_{\mathrm{eff}}(H^\dagger H)\right],
+\Gamma_{\mathrm{MF}}[H]=\int d^4x\left[Z\,|D_\imath H|^2-V_{\mathrm{eff}}(H^\dagger H)\right],
 \quad N=2\ \text{complex (4 real)};
 \;}
 $$
@@ -57,7 +57,7 @@ The conventions are those fixed at the head of the category: the gauge group is 
 
 **Step 2.** The doublet $H=(H_{+},H_{0})$ has $N=2$ complex components, equivalently four real scalar fields. In the unbroken phase the global symmetry is $O(4)\simeq\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ (with hypercharge embedded), and the mean-field order parameter is the vector of four real fields.
 
-**Step 3.** The gradient term is fixed by gauge invariance and the wave-function renormalization: $Z\,|D_\mu H|^2$ with $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}Y B_\mu$.
+**Step 3.** The gradient term is fixed by gauge invariance and the wave-function renormalization: $Z\,|D_\imath H|^2$ with $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}Y B_\imath$.
 
 **Step 4.** Expanding around the mean field, the radial fluctuation $h$ has mass $m_h^2=2\lambda v^2$ (or the physical renormalized mass) and the three angular fluctuations are the Goldstones, which become the longitudinal polarizations of $W_{\pm},Z$ in the unitary gauge.
 
@@ -78,7 +78,7 @@ Applied to this article, the ledger gives: $N=2$ and the Doublet Gradient is cou
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -110,8 +110,8 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
+| $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

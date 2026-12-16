@@ -30,8 +30,8 @@ V_{\mathrm{div},1}=-\frac{1}{32\pi^{2}\varepsilon}\operatorname{STr}M^{2}+\text{
 $$
 
 The scalar trace cancels against the gauge and fermion traces in a gauge-invariant scheme, so no mass
-counterterm is generated — and there is none to generate, since $\beta_{\mu_{\Xi}}\propto\mu_{\Xi}$ and
-$\beta_{\mu_{s}}\propto\mu_{s}$ vanish at the origin.
+counterterm is generated — and there is none to generate, since $\beta_{\imath_{\Xi}}\propto\mu_{\Xi}$ and
+$\beta_{\imath_{s}}\propto\mu_{s}$ vanish at the origin.
 
 ### 3. The counterterm table, with one empty row
 

@@ -50,13 +50,13 @@
 
 <a href="../articles_physics_simplified/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles_simplified.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-regular-spectrally-regular-sector-apotent-elements_simplified.html">The N-Regular, Spectrally Regular Sector: Apotent Elements (mass in motion) (simplified)</a>
+<a href="../articles_physics_simplified/the-n-regular-spectrally-regular-sector-apotent-elements_simplified.html">The N-Regular, Spectrally Regular Sector: Apotent Elements (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements_simplified.html">The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (the rest frame and the exceptional point) (simplified)</a>
+<a href="../articles_physics_simplified/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements_simplified.html">The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements_simplified.html">The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime) (simplified)</a>
+<a href="../articles_physics_simplified/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements_simplified.html">The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements_simplified.html">The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (the vacuum and the ladder) (simplified)</a>
+<a href="../articles_physics_simplified/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements_simplified.html">The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (simplified)</a>
 
 <a href="../articles_physics_simplified/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone_simplified.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Null Field and the Ladder (simplified)</a>
 
@@ -170,9 +170,23 @@
 
 <a href="../articles_physics_simplified/the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate_simplified.html">The SO(4) Route to the Euclidean Frame: An Alternative to the Imaginary Time Coordinate (simplified)</a>
 
-### The Lorentz Transformation on the Material Sector
+### Biquaternion Universe Relativity in the Material Sector
 
-#### The arena and its shell
+#### The Spectral Strata and the N Norm in the Material Sector
+
+<a href="../articles_physics_simplified/introduction-to-the-spectral-strata-and-the-n-norm-in-the-material-sector_simplified.html">Introduction to the Spectral Strata and the N Norm in the Material Sector (simplified)</a>
+
+<a href="../articles_physics_simplified/the-n-regular-spectrally-regular-sector-in-the-material-sector-mass-in-motion_simplified.html">The N-Regular, Spectrally Regular Sector in the Material Sector: Mass in Motion (simplified)</a>
+
+<a href="../articles_physics_simplified/the-n-regular-spectrally-degenerate-sector-in-the-material-sector-mass-at-rest_simplified.html">The N-Regular, Spectrally Degenerate Sector in the Material Sector: Mass at Rest (simplified)</a>
+
+<a href="../articles_physics_simplified/the-n-degenerate-spectrally-regular-sector-in-the-material-sector-massless-in-motion_simplified.html">The N-Degenerate, Spectrally Regular Sector in the Material Sector: Massless in Motion (simplified)</a>
+
+<a href="../articles_physics_simplified/the-n-degenerate-spectrally-degenerate-sector-in-the-material-sector-the-vacuum_simplified.html">The N-Degenerate, Spectrally Degenerate Sector in the Material Sector: The Vacuum (simplified)</a>
+
+#### The Lorentz Transformation on the Material Sector
+
+##### The arena and its shell
 
 <a href="../articles_physics_simplified/paravectors-and-the-geometry-of-spacetime_simplified.html">Paravectors and the Geometry of Spacetime (simplified)</a>
 
@@ -182,13 +196,13 @@
 
 <a href="../articles_physics_simplified/the-invariant-measure-on-the-mass-shell_simplified.html">The Invariant Measure on the Mass Shell (simplified)</a>
 
-#### The objects on the arena
+##### The objects on the arena
 
 <a href="../articles_physics_simplified/the-field-strength-as-the-sum-of-two-self-dual-halves_simplified.html">The Field Strength as the Sum of Two Self-Dual Halves: $(1,0)\oplus(0,1)$ (simplified)</a>
 
 <a href="../articles_physics_simplified/the-dirac-pair-and-the-mass-term_simplified.html">The Dirac Pair and the Mass Term (simplified)</a>
 
-#### The observer's frame
+##### The observer's frame
 
 <a href="../articles_physics_simplified/velocity-space-as-hyperbolic-geometry-in-biquaternionic-form_simplified.html">Velocity Space as Hyperbolic Geometry in Biquaternionic Form (simplified)</a>
 
@@ -196,7 +210,7 @@
 
 <a href="../articles_physics_simplified/the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase_simplified.html">The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase (simplified)</a>
 
-#### The observer's measurements
+##### The observer's measurements
 
 <a href="../articles_physics_simplified/the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form_simplified.html">The Relativistic Exchange of Information and Clock Synchronisation in Biquaternionic Form (simplified)</a>
 
@@ -204,7 +218,7 @@
 
 <a href="../articles_physics_simplified/length-contraction-and-time-dilation-projections-not-deformations_simplified.html">Length Contraction and Time Dilation: Projections, Not Deformations (simplified)</a>
 
-#### What the group classifies
+##### What the group classifies
 
 <a href="../articles_physics_simplified/the-poincare-group-and-the-biquaternion-frame_simplified.html">The Poincaré Group and the Biquaternion Frame (simplified)</a>
 
@@ -214,7 +228,7 @@
 
 <a href="../articles_physics_simplified/the-little-group-of-a-null-momentum-e2_simplified.html">The Little Group of a Null Momentum: $E(2)$ (simplified)</a>
 
-#### The motion
+##### The motion
 
 <a href="../articles_physics_simplified/relativistic-mechanics-in-biquaternionic-form_simplified.html">Relativistic Mechanics in Biquaternionic Form (simplified)</a>
 
@@ -226,7 +240,7 @@
 
 <a href="../articles_physics_simplified/the-relativistic-central-force-problem-in-biquaternionic-form_simplified.html">The Relativistic Central Force Problem in Biquaternionic Form (simplified)</a>
 
-#### The exercises
+##### The exercises
 
 <a href="../articles_physics_simplified/exercise-boosting-a-four-velocity-and-rapidity-composition_simplified.html">Exercise: Boosting a Four-Velocity and Rapidity Composition (simplified)</a>
 
@@ -238,9 +252,23 @@
 
 <a href="../articles_physics_simplified/exercise-the-relativistic-kinematics-of-a-two-body-decay_simplified.html">Exercise: The Relativistic Kinematics of a Two-Body Decay (simplified)</a>
 
-### The Lorentz Transformation on the Informational Sector
+### Biquaternion Universe Relativity in the Informational Sector
 
-#### Observables, states and forms
+#### The Spectral Strata and the N Norm in the Informational Sector
+
+<a href="../articles_physics_simplified/introduction-to-the-spectral-strata-and-the-n-norm-in-the-informational-sector_simplified.html">Introduction to the Spectral Strata and the N Norm in the Informational Sector (simplified)</a>
+
+<a href="../articles_physics_simplified/the-n-regular-spectrally-regular-sector-in-the-informational-sector-mixed-and-polarised-states_simplified.html">The N-Regular, Spectrally Regular Sector in the Informational Sector: Mixed and Polarised States (simplified)</a>
+
+<a href="../articles_physics_simplified/the-n-regular-spectrally-degenerate-sector-in-the-informational-sector-the-maximally-mixed-state_simplified.html">The N-Regular, Spectrally Degenerate Sector in the Informational Sector: The Maximally Mixed State (simplified)</a>
+
+<a href="../articles_physics_simplified/the-n-degenerate-spectrally-regular-sector-in-the-informational-sector-pure-states_simplified.html">The N-Degenerate, Spectrally Regular Sector in the Informational Sector: Pure States (simplified)</a>
+
+<a href="../articles_physics_simplified/the-n-degenerate-spectrally-degenerate-sector-in-the-informational-sector-the-zero-element_simplified.html">The N-Degenerate, Spectrally Degenerate Sector in the Informational Sector: The Zero Element (simplified)</a>
+
+#### The Lorentz Transformation on the Informational Sector
+
+##### Observables, states and forms
 
 <a href="../articles_physics_simplified/states-observables-and-the-born-weight_simplified.html">States, Observables and the Born Weight (simplified)</a>
 
@@ -264,7 +292,7 @@
 
 <a href="../articles_physics_simplified/pancharatnams-phase-and-the-polarization-sphere-in-biquaternionic-form_simplified.html">Pancharatnam's Phase and the Polarization Sphere in Biquaternionic Form (simplified)</a>
 
-#### The action on the ball
+##### The action on the ball
 
 <a href="../articles_physics_simplified/the-wigner-rotation-in-a-single-state-and-in-a-traced-pair_simplified.html">The Wigner Rotation in a Single State and in a Traced Pair (simplified)</a>
 
@@ -272,7 +300,7 @@
 
 <a href="../articles_physics_simplified/the-informational-reading-of-the-wigner-angle_simplified.html">The Informational Reading of the Wigner Angle (simplified)</a>
 
-#### The comparison and the open programme
+##### The comparison and the open programme
 
 <a href="../articles_physics_simplified/two-readings-of-one-transformation-a-comparison_simplified.html">Two Readings of One Transformation: A Comparison (simplified)</a>
 

@@ -17,9 +17,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{BE}}
-=-\frac14F_{a,\mu\nu}F_{a,\mu\nu}
--\frac14B_{\mu\nu}B_{\mu\nu}
-+(D_\mu H)^{\dagger}(D_{\mu} H)
+=-\frac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}
+-\frac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}B_{\imath\jmath}B_{\imath\jmath}
++(D_\imath H)^{\dagger}(D_{\imath} H)
 +\mu^2H^{\dagger}H-\lambda(H^{\dagger}H)^2 ,
 \qquad
 S_{\mathrm{BE}}=\int d^4x\,\mathcal L_{\mathrm{BE}}\;}
@@ -31,21 +31,21 @@ $$
 
 | Term | Expression | What it contains |
 |---|---|---|
-| $\mathrm{SU}(2)_L$ curvature | $-\tfrac14F_{a,\mu\nu}F_{a,\mu\nu}$ | kinetic of $W_{1},W_{2},W_{3}$; triple and quartic self-interactions |
-| $\mathrm{U}(1)_Y$ curvature | $-\tfrac14B_{\mu\nu}B_{\mu\nu}$ | kinetic of $B$; no self-interaction |
-| scalar kinetic | $(D_\mu H)^\dagger(D_{\mu} H)$ | Higgs kinetic; gauge-scalar interactions; vector masses after breaking |
+| $\mathrm{SU}(2)_L$ curvature | $-\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ | kinetic of $W_{1},W_{2},W_{3}$; triple and quartic self-interactions |
+| $\mathrm{U}(1)_Y$ curvature | $-\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}B_{\imath\jmath}B_{\imath\jmath}$ | kinetic of $B$; no self-interaction |
+| scalar kinetic | $(D_\imath H)^\dagger(D_{\imath} H)$ | Higgs kinetic; gauge-scalar interactions; vector masses after breaking |
 | scalar mass | $\mu^2H^\dagger H$ | the mass parameter $\mu^2$ |
 | scalar quartic | $-\lambda(H^\dagger H)^2$ | the quartic $\lambda$ |
 
 The gauge curvatures are
 
 $$
-F_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu},
+F_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath},
 \qquad
-B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu,
+B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath,
 $$
 
-and the covariant derivative is $D_\mu H=\partial_\mu H+ig\tau_aW_{a,\mu} H+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\mu H$ with $Y_{\mathrm{hch}}=\tfrac12$.
+and the covariant derivative is $D_\imath H=\partial_\imath H+ig\tau_aW_{a,\imath} H+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\imath H$ with $Y_{\mathrm{hch}}=\tfrac12$.
 
 ## The Broken Form
 
@@ -53,11 +53,11 @@ Choosing the unitary gauge $H=(0,(v+h)/\sqrt2)^T$ and rotating the neutral pair 
 
 $$
 \mathcal L_{\mathrm{BE,br}}
-=-\frac12W_{+,\mu\nu}W_{-,\mu\nu}
--\frac14Z_{\mu\nu}Z_{\mu\nu}
--\frac14F_{\mu\nu}F_{\mu\nu}
-+M_W^2W_{+,\mu} W_{-,\mu}+\frac12M_Z^2Z_\mu Z_{\mu}
-+\frac12\partial_\mu h\,\partial_{\mu} h-\frac12m_h^2h^2
+=-\frac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}
+-\frac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}Z_{\imath\jmath}Z_{\imath\jmath}
+-\frac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath}
++M_W^2W_{+,\imath} W_{-,\imath}+\frac12M_Z^2Z_\imath Z_{\imath}
++\frac12\partial_\imath h\,\partial_{\imath} h-\frac12m_h^2h^2
 +\cdots
 $$
 
@@ -65,11 +65,11 @@ where the ellipsis is the four Higgs–vector couplings and the two Higgs self-c
 
 ## The Action and Its Variations
 
-The action is $S_{\mathrm{BE}}=\int d^4x\,\mathcal L_{\mathrm{BE}}$. Its variation with respect to $W_{a,\mu}$, $B_\mu$ and $H^\dagger$ gives the equations of [The Field Equations](the-field-equations-of-the-bosonic-electroweak-model-yang-mills-and-the-scalar-doublet.html). Its variation with respect to the metric gives the stress–energy tensor
+The action is $S_{\mathrm{BE}}=\int d^4x\,\mathcal L_{\mathrm{BE}}$. Its variation with respect to $W_{a,\imath}$, $B_\imath$ and $H^\dagger$ gives the equations of [The Field Equations](the-field-equations-of-the-bosonic-electroweak-model-yang-mills-and-the-scalar-doublet.html). Its variation with respect to the metric gives the stress–energy tensor
 
 $$
-T_{\mu\nu}
-=-2\frac{1}{\sqrt{-g}}\frac{\delta S_{\mathrm{BE}}}{\delta (g^{-1})_{\mu\nu}},
+T_{\imath\jmath}
+=-2\frac{1}{\sqrt{-g}}\frac{\delta S_{\mathrm{BE}}}{\delta \delta_{\imath\jmath}},
 $$
 
 which has a gauge-field part and a scalar part and no spin-half contribution. Its trace is the bosonic trace anomaly at one loop; the classical trace vanishes only in the scale-invariant limit $\mu^2=0$.
@@ -84,52 +84,52 @@ The symmetric density is
 
 $$
 \mathcal L_{\mathrm{BE}}
-=-\frac14F_{a,\mu\nu}F_{a,\mu\nu}
--\frac14B_{\mu\nu}B_{\mu\nu}
-+(D_\mu H)^\dagger(D_{\mu} H)
+=-\frac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}
+-\frac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}B_{\imath\jmath}B_{\imath\jmath}
++(D_\imath H)^\dagger(D_{\imath} H)
 +\mu^2H^\dagger H-\lambda(H^\dagger H)^2,
 $$
 
 with
 
 $$
-F_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu},
+F_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath},
 \qquad
-B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu,
+B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath,
 $$
 
 $$
-D_\mu H=\partial_\mu H+ig\tau_aW_{a,\mu} H+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\mu H,
+D_\imath H=\partial_\imath H+ig\tau_aW_{a,\imath} H+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\imath H,
 \qquad
 Y_{\mathrm{hch}}=\tfrac12 .
 $$
 
-Each term is separately invariant under the local gauge transformation $H\to U H$, $W_{a,\mu}\tau_a\to U W_{a,\mu}\tau_aU^{-1}+\frac{i}{g}(\partial_\mu U)U^{-1}$, $B_\mu\to B_\mu-\frac{1}{g_{\mathrm Y}}\partial_\mu\beta$. The curvature squares are invariant because the curvatures transform homogeneously; the scalar kinetic term is invariant because $D_\mu H\to U D_\mu H$; the potential is invariant because $H^\dagger H$ is a singlet. The relative signs of the gauge couplings in $D_\mu$ are fixed by the generator normalisation and by the requirement that $Q=T_3+Y$ be the unbroken electric charge. The overall sign of the gauge kinetic terms is the standard field-theory convention with a mostly-plus or mostly-minus metric; physical masses and cross-sections do not depend on that convention, only the signs of intermediate expressions do.
+Each term is separately invariant under the local gauge transformation $H\to U H$, $W_{a,\imath}\tau_a\to U W_{a,\imath}\tau_aU^{-1}+\frac{i}{g}(\partial_\imath U)U^{-1}$, $B_\imath\to B_\imath-\frac{1}{g_{\mathrm Y}}\partial_\imath\beta$. The curvature squares are invariant because the curvatures transform homogeneously; the scalar kinetic term is invariant because $D_\imath H\to U D_\imath H$; the potential is invariant because $H^\dagger H$ is a singlet. The relative signs of the gauge couplings in $D_\imath$ are fixed by the generator normalisation and by the requirement that $Q=T_3+Y$ be the unbroken electric charge. The overall sign of the gauge kinetic terms is the standard field-theory convention with a mostly-plus or mostly-minus metric; physical masses and cross-sections do not depend on that convention, only the signs of intermediate expressions do.
 
-The density contains no total derivative except the ones that can be added without changing the action. A theta term $\theta F_{a,\mu\nu}\widetilde F_{a,\mu\nu}$ is a total derivative in this bosonic theory and is excluded by the category's definition; a $B\widetilde B$ term is likewise excluded. The scalar potential has the sign $\mu^2$ for the mass term and $-\lambda$ for the quartic in the Lagrangian, so that $V(H)=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ is bounded below for $\lambda>0$ and has a nontrivial minimum for $\mu^2>0$. The values $\mu^2>0$ and $\lambda>0$ are part of the broken-phase choice; the symmetric phase would correspond to $\mu^2<0$, where the minimum is at $H=0$.
+The density contains no total derivative except the ones that can be added without changing the action. A theta term $\theta F_{a,\imath\jmath}\widetilde F_{a,\imath\jmath}$ is a total derivative in this bosonic theory and is excluded by the category's definition; a $B\widetilde B$ term is likewise excluded. The scalar potential has the sign $\mu^2$ for the mass term and $-\lambda$ for the quartic in the Lagrangian, so that $V(H)=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ is bounded below for $\lambda>0$ and has a nontrivial minimum for $\mu^2>0$. The values $\mu^2>0$ and $\lambda>0$ are part of the broken-phase choice; the symmetric phase would correspond to $\mu^2<0$, where the minimum is at $H=0$.
 
 ## From the Symmetric to the Broken Form
 
 Set $H=(0,(v+h)/\sqrt2)^T$ and define
 
 $$
-W_{\pm,\mu}=\frac{W_{1,\mu}\mp iW_{2,\mu}}{\sqrt2},
+W_{\pm,\imath}=\frac{W_{1,\imath}\mp iW_{2,\imath}}{\sqrt2},
 \qquad
-\begin{pmatrix}Z_\mu\\ A_\mu\end{pmatrix}
+\begin{pmatrix}Z_\imath\\ A_\imath\end{pmatrix}
 =
 \begin{pmatrix}\cos\theta_W & -\sin\theta_W\\ \sin\theta_W & \cos\theta_W\end{pmatrix}
-\begin{pmatrix}W_{3,\mu}\\ B_\mu\end{pmatrix}.
+\begin{pmatrix}W_{3,\imath}\\ B_\imath\end{pmatrix}.
 $$
 
 The four connections are unchanged as fields; the rotation is a change of basis. The gauge kinetic terms become
 
 $$
--\frac12W_{+,\mu\nu}W_{-,\mu\nu}
--\frac14Z_{\mu\nu}Z_{\mu\nu}
--\frac14F_{\mu\nu}F_{\mu\nu},
+-\frac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}
+-\frac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}Z_{\imath\jmath}Z_{\imath\jmath}
+-\frac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath},
 $$
 
-where $W_{\pm,\mu\nu}=\partial_\mu W_{\pm,\nu}-\partial_\nu W_{\pm,\mu}\pm ig\sin\theta_W(W_{3,\mu} W_{\pm,\nu}-W_{3,\nu} W_{\pm,\mu})\pm ig\sin\theta_W\cdots$ in the broken basis; more compactly, the curvatures are the original $F_{a}$ and $B$ expressed in the rotated components, with the photon curvature $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$, the $Z$ curvature $Z_{\mu\nu}=\partial_\mu Z_\nu-\partial_\nu Z_\mu-ig\cos\theta_W(W_{+,\mu} W_{-,\nu}-W_{+,\nu} W_{-,\mu})$, and the charged curvature containing the photon and $Z$ couplings. The scalar kinetic term produces the mass terms and the Higgs–vector interaction terms; the potential with the tadpole condition becomes
+where $W_{\pm,\imath\jmath}=\partial_\imath W_{\pm,\jmath}-\partial_\jmath W_{\pm,\imath}\pm ig\sin\theta_W(W_{3,\imath} W_{\pm,\jmath}-W_{3,\jmath} W_{\pm,\imath})\pm ig\sin\theta_W\cdots$ in the broken basis; more compactly, the curvatures are the original $F_{a}$ and $B$ expressed in the rotated components, with the photon curvature $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$, the $Z$ curvature $Z_{\imath\jmath}=\partial_\imath Z_\jmath-\partial_\jmath Z_\imath-ig\cos\theta_W(W_{+,\imath} W_{-,\jmath}-W_{+,\jmath} W_{-,\imath})$, and the charged curvature containing the photon and $Z$ couplings. The scalar kinetic term produces the mass terms and the Higgs–vector interaction terms; the potential with the tadpole condition becomes
 
 $$
 V(h)=\frac12m_h^2h^2+\frac{m_h^2}{2v}h^3+\frac{m_h^2}{8v^2}h^4 .
@@ -142,38 +142,38 @@ The broken form is therefore the same action in a different field coordinate, wi
 The action is $S_{\mathrm{BE}}=\int d^4x\,\mathcal L_{\mathrm{BE}}$. Varying with respect to the connections gives the Yang–Mills equations with the scalar current as source; varying with respect to $H^\dagger$ gives the gauged Klein–Gordon equation. These equations are written out in [The Field Equations of the Bosonic Electroweak Model](the-field-equations-of-the-bosonic-electroweak-model-yang-mills-and-the-scalar-doublet.html). The variation with respect to the metric gives the symmetric stress–energy tensor
 
 $$
-T_{\mu\nu}=T^{(V)}_{\mu\nu}+T^{(S)}_{\mu\nu},
+T_{\imath\jmath}=T^{(V)}_{\imath\jmath}+T^{(S)}_{\imath\jmath},
 $$
 
 where the gauge part is
 
 $$
-T^{(V)}_{\mu\nu}
-=\frac14 g_{\mu\nu}F_{a,\rho\sigma}F_{a,\rho\sigma}
--F_{a,\mu\rho}F_{a,\nu,\rho}
-+\frac14 g_{\mu\nu}B_{\rho\sigma}B_{\rho\sigma}
--B_{\mu\rho}B_{\nu,\rho}
+T^{(V)}_{\imath\jmath}
+=\frac14 \delta_{\imath\jmath}F_{a,\rho\sigma}F_{a,\rho\sigma}
+-F_{a,\imath\rho}F_{a,\jmath,\rho}
++\frac14 \delta_{\imath\jmath}B_{\rho\sigma}B_{\rho\sigma}
+-B_{\imath\rho}B_{\jmath,\rho}
 $$
 
 (up to the sign convention for the metric), and the scalar part is
 
 $$
-T^{(S)}_{\mu\nu}
-=(D_\mu H)^\dagger(D_\nu H)+(D_\nu H)^\dagger(D_\mu H)
--g_{\mu\nu}\left[(D_\rho H)^\dagger(D_{\rho} H)+V(H)\right].
+T^{(S)}_{\imath\jmath}
+=(D_\imath H)^\dagger(D_\jmath H)+(D_\jmath H)^\dagger(D_\imath H)
+-\delta_{\imath\jmath}\left[(D_\rho H)^\dagger(D_{\rho} H)+V(H)\right].
 $$
 
-There is no spin-half contribution to $T_{\mu\nu}$ because there is no spin-half field. The trace of the classical stress tensor is proportional to the mass term $\mu^2 H^\dagger H$ and vanishes in the scale-invariant limit $\mu^2=0$ and $V=0$; at one loop the trace has the bosonic trace anomaly from the gauge and scalar beta functions. The action is real and Hermitian; the potential is bounded below for $\lambda>0$; the kinetic terms have the correct signs for ghosts to be absent in the physical sector.
+There is no spin-half contribution to $T_{\imath\jmath}$ because there is no spin-half field. The trace of the classical stress tensor is proportional to the mass term $\mu^2 H^\dagger H$ and vanishes in the scale-invariant limit $\mu^2=0$ and $V=0$; at one loop the trace has the bosonic trace anomaly from the gauge and scalar beta functions. The action is real and Hermitian; the potential is bounded below for $\lambda>0$; the kinetic terms have the correct signs for ghosts to be absent in the physical sector.
 
 ## What the Density Does Not Contain and Why
 
 There is no colour field strength, no colour index and no gluon term because there is no $\mathrm{SU}(3)_c$ factor. There is no spin-half kinetic term, no gauge current built from spin-half fields, no Yukawa coupling and no fermion mass because there is no spin-half representation. There is no $\theta_{\mathrm{QCD}}$ term and no mixing parameter because the colour angle and the spin-half mass matrices are absent. The density does not contain a bare vector mass term $M^2W_{a}W_{a}$ because such a term is not gauge invariant; the vector masses arise only from the scalar kinetic term after the vacuum is chosen. It does not contain a scalar cubic term in the symmetric variables because $H^\dagger H$ has dimension two and the only gauge-invariant scalar invariant is even in $H$; the cubic appears only after shifting $H$ to the broken vacuum and is fixed by $\lambda$ and $v$.
 
-The absence of a theta term deserves a comment because the bosonic gauge theory still has nontrivial topology. The term $F_{a,\mu\nu}\widetilde F_{a,\mu\nu}$ is a total derivative, so it does not affect the local equations of motion; in the parent Standard Model its coefficient is an angle that can be rotated away by a chiral transformation of the fermions, and its physical effects require fermions or a boundary. Here there are no fermions, so the theta angle is removed with the vacuum-angle block and no observable depends on it. The sphaleron and winding-number sectors remain, but they are properties of the gauge-field configuration space, not of a theta term in the density.
+The absence of a theta term deserves a comment because the bosonic gauge theory still has nontrivial topology. The term $F_{a,\imath\jmath}\widetilde F_{a,\imath\jmath}$ is a total derivative, so it does not affect the local equations of motion; in the parent Standard Model its coefficient is an angle that can be rotated away by a chiral transformation of the fermions, and its physical effects require fermions or a boundary. Here there are no fermions, so the theta angle is removed with the vacuum-angle block and no observable depends on it. The sphaleron and winding-number sectors remain, but they are properties of the gauge-field configuration space, not of a theta term in the density.
 
 ## Normalisations and Checks
 
-The gauge kinetic terms have the canonical normalisation $-\tfrac14F^2$ for each real connection. The scalar kinetic term is $(D_\mu H)^\dagger D_{\mu} H$ with the doublet normalised so that the vacuum is $H_0=(0,v/\sqrt2)^T$ and $H^\dagger H=v^2/2$; this gives the standard vector masses $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$. If the doublet were normalised differently, $v$ would be rescaled and the numerical values of the couplings would change accordingly; the physical masses and dimensionless ratios would not. The four parameters are $g,g_{\mathrm Y},\mu^2,\lambda$, or equivalently $g,g_{\mathrm Y},v,m_h$ after $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$.
+The gauge kinetic terms have the canonical normalisation $-\tfrac14F^2$ for each real connection. The scalar kinetic term is $(D_\imath H)^\dagger D_{\imath} H$ with the doublet normalised so that the vacuum is $H_0=(0,v/\sqrt2)^T$ and $H^\dagger H=v^2/2$; this gives the standard vector masses $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$. If the doublet were normalised differently, $v$ would be rescaled and the numerical values of the couplings would change accordingly; the physical masses and dimensionless ratios would not. The four parameters are $g,g_{\mathrm Y},\mu^2,\lambda$, or equivalently $g,g_{\mathrm Y},v,m_h$ after $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$.
 
 The checks on the density are: each term is a Lorentz scalar; each term is invariant under $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$; every operator has dimension at most four; the potential is bounded below for $\lambda>0$; the kinetic terms have the correct signs; the two gauge couplings and the two scalar potential parameters are the only free coefficients; and the broken form has three curvature terms, two vector masses, the correct Higgs couplings and no tree-level $h\gamma\gamma$ term. These checks fix the action completely within the stated field content.
 
@@ -200,8 +200,8 @@ The action is the integral of this density, with four parameters. It contains no
 
 | Symbol | Meaning |
 |---|---|
-| $F_{a,\mu\nu}$ | $\mathrm{SU}(2)_L$ curvature |
-| $B_{\mu\nu}$ | Hypercharge curvature |
+| $F_{a,\imath\jmath}$ | $\mathrm{SU}(2)_L$ curvature |
+| $B_{\imath\jmath}$ | Hypercharge curvature |
 | $H$ | Complex scalar doublet |
 | $\mu^2$, $\lambda$ | Potential parameters |
 | $v^2=\mu^2/\lambda$ | Vacuum value squared |

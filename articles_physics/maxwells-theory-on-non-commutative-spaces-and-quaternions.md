@@ -197,7 +197,7 @@ $$
 \vec P = \vec E\times\vec H,
 $$
 
-so that with $\vec J=0$ the four-vector $P_{\imath} = (\vec P, i\mathcal E)$ is conserved. The energy density and momentum density are
+so that with $\vec J=0$ the energy–momentum element $\tilde P_\Phi=i\mathcal E\,e_t+\vec P$ is conserved. The energy density and momentum density are
 
 $$
 \mathcal E = \frac{\vec E^2+\vec B^2}{2}\left[1+\vec\kappa\cdot\vec B\right] - (\vec E\cdot\vec B)(\vec\kappa\cdot\vec E),
@@ -378,7 +378,7 @@ Kruglov's *Maxwell's Theory on Non-Commutative Spaces and Quaternions* re-derive
 | $\vec D,\vec H$ | Displacement and magnetic fields; $\vec D=\vec E+\vec d$, $\vec H=\vec B+\vec h$ |
 | $\vec d,\vec h$ | Field-quadratic $\vec\kappa$-corrections of eqs. (18), (19) — the non-linear constitutive relations |
 | $\vec v=\vec E+i\vec B$ | Riemann–Silberstein vector; the non-linearity is $\vec g\propto\vec\kappa\vec v^2$ |
-| $\mathcal E,\vec P$ | Deformed energy density and momentum density; $P_{\imath}=(\vec P,i\mathcal E)$ |
+| $\mathcal E,\vec P$ | Deformed energy density and momentum density; $\tilde P_\Phi=i\mathcal E\,e_t+\vec P$ |
 | $T_{\mathrm{can},\imath\jmath}$, $T_{\mathrm{sym},\imath\jmath}$ | Canonical (conservative) and symmetric (not conserved on the deformed arena) stress tensors |
 | $T_{\imath,\imath}$ | Classical trace anomaly, $\propto(\vec\kappa\cdot\vec B)(\vec E^2-\vec B^2)-2(\vec\kappa\cdot\vec E)(\vec E\cdot\vec B)$; doubles for the symmetric tensor |
 | $\tau_{\imath}=(\tau_{\imath},\tau_4)$, $\tau_4=i\tau_0$ | Pauli matrices realising the quaternion units; $e_4=\tau_0$, $\vec e_{\imath}=i\tau_{\imath}$ |

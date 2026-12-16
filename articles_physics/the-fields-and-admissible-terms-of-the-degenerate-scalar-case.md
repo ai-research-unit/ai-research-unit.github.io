@@ -32,11 +32,11 @@ The field content is the parent's, and the case reads it at $\mu_{s}=0$:
 
 | field | representation | real components | mass above $M_{\mathrm{VR}}$ |
 | --- | --- | --- | --- |
-| connection $A_{\mu}$ | adjoint $\mathbf{15}$ | $15$ | $0$, no vacuum expectation value |
+| connection $A_{\imath}$ | adjoint $\mathbf{15}$ | $15$ | $0$, no vacuum expectation value |
 | Weyl fields $\xi$, $\bar\xi$ | $\mathbf4\oplus\bar{\mathbf4}$ | $8$ fields, $16$ states | $0$, no Yukawa mass at $\Xi=0$ |
 | scalar $\Xi$ | $\mathbf{16}$ real, $\mathbf{15}\oplus\mathbf{1}$ under $\mathrm{U}(4)$ | $16$ | $\mu_{\Xi}$ on all sixteen |
 
-**The connection is massless and stays massless.** A mass term for $A_{\mu}$ is invariant under the global
+**The connection is massless and stays massless.** A mass term for $A_{\imath}$ is invariant under the global
 group and destroyed by the gauge transformation, because the cross term is linear in a derivative and is not a
 total derivative. The obstruction is locality, not invariance. Nothing in the deletion touches it: the mass of
 the connection would need a vacuum expectation value, and the phase has none.

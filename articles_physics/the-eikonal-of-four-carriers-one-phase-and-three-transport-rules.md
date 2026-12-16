@@ -41,13 +41,13 @@ vector ($W$ and $Z$). The parameter used is $\varepsilon_{\mathrm{ad}}=\lambda/(
 The eikonal ansatz is the same for all four carriers, and so is the equation the phase obeys.
 
 **The ansatz.** Write each field as $\xi(x)=a(x)e^{2\pi iS(x)}$, with $a$ slowly varying and $S$ rapidly varying.
-The gradient of the phase is the momentum: $\partial_\mu S=p_\mu$.
+The gradient of the phase is the momentum: $\partial_\imath S=p_\imath$.
 
 **The phase equation.** In the eikonal limit, every carrier's field equation reduces to the same
 Hamilton–Jacobi equation,
 
 $$
-(g^{-1})_{\mu\nu}\partial_\mu S\,\partial_\nu S=m^{2},
+\delta_{\imath\jmath}\partial_\imath S\,\partial_\jmath S=m^{2},
 $$
 
 with $m=0$ for the photon and the gluon. The phase does not know which carrier it belongs to.
@@ -77,10 +77,10 @@ The next order in the expansion is the transport equation, and it depends on the
 **The scalar.** For a scalar the transport is
 
 $$
-\partial_\mu\left(a^{2}\,\partial_{\mu}S\right)=0,
+\partial_\imath\left(a^{2}\,\partial_{\imath}S\right)=0,
 $$
 
-which is current conservation for the current $j_{\mu}=a^{2}\partial_{\mu}S$. One amplitude, one equation, and the
+which is current conservation for the current $j_{\imath}=a^{2}\partial_{\imath}S$. One amplitude, one equation, and the
 equation closes.
 
 **The Dirac field.** For a spinor the amplitude is a spinor, and the transport is a matrix equation for the spin
@@ -104,7 +104,7 @@ $\varepsilon_{\mathrm{ad}}$.
 | massive vector | $3$ | three polarisations | no, longitudinal suppressed |
 
 **The transport is a divergence condition.** Each transport equation is the statement that a current built from the
-amplitude is conserved along the ray. For the scalar the current is $a^{2}\partial_{\mu}S$ and the statement is one
+amplitude is conserved along the ray. For the scalar the current is $a^{2}\partial_{\imath}S$ and the statement is one
 real equation. For the spinor the current carries a spin density and the statement is a matrix equation, because a
 spin density has more components than a scalar current. For the vector the current carries a polarisation and the
 statement is a condition on the polarisation's parallel transport. The pattern is: the number of transport equations
@@ -117,7 +117,7 @@ The massive vector's third polarisation is the article's sharpest example of a t
 **The polarisations.** A massive spin-one field has three polarisations: two transverse and one longitudinal. A
 massless one has two. The difference is the longitudinal mode.
 
-**The suppression.** The longitudinal polarisation vector is $\epsilon_{L,\mu}\sim k_{\mu}/m$ at high momentum, and the
+**The suppression.** The longitudinal polarisation vector is $\epsilon_{L,\imath}\sim k_{\imath}/m$ at high momentum, and the
 amplitude for emitting it is suppressed by $m/E$ relative to the transverse amplitudes. That ratio is $\varepsilon_{\mathrm{ad}}$,
 the eikonal parameter.
 
@@ -163,7 +163,7 @@ transport is an approximation. The scalar's transport, by contrast, has no spin 
 only in the leading eikonal limit. That is the precise sense in which the corner's exactness belongs to the scalar.
 
 **What the Dirac transport drops.** The dropped term is the field-gradient coupling to the spin, which is the same
-commutator $[D_\mu,D_\nu]$ that produces the spin–orbit half. Its size relative to the leading transport is
+commutator $[D_\imath,D_\jmath]$ that produces the spin–orbit half. Its size relative to the leading transport is
 $\varepsilon_{\mathrm{ad}}$ times the ratio of the spin precession rate to the orbital rate, which in a Coulomb field is
 $\varepsilon_{\mathrm{ad}}\times\tfrac12$. The eikonal's error for a spinor is therefore not merely of order $\varepsilon_{\mathrm{ad}}$; it is of
 order $\varepsilon_{\mathrm{ad}}/2$, and the half appears again in a third place.
@@ -218,7 +218,7 @@ controlled by $\varepsilon_{\mathrm{ad}}$. The one thing this article adds is th
 | $S$ | the eikonal phase |
 | $a$ | the eikonal amplitude |
 | $\varepsilon_{\mathrm{ad}}$ | the short-wavelength parameter |
-| $\epsilon_{L,\mu}$ | the longitudinal polarisation of a massive vector |
+| $\epsilon_{L,\imath}$ | the longitudinal polarisation of a massive vector |
 
 ## Further Reading
 

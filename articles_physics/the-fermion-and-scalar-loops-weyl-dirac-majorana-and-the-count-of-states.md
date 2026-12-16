@@ -16,7 +16,7 @@
 **The diagram.** A fermion circling a loop with two external gauge legs. Its value is
 
 $$
-i\Pi_{\mu\nu,ab}(q)=-\int d^{d}k\,\operatorname{tr}\left[(giL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}t_{a})\frac{im-\sum_{\rho}k_{\rho}L_{e_{\rho}}R_{\vec e_{\mathrm{spt}(\rho)}}}{k^{2}-m^{2}}(giL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t_{b})\frac{im-\sum_{\rho}(k+q)_{\rho}L_{e_{\rho}}R_{\vec e_{\mathrm{spt}(\rho)}}}{(k+q)^{2}-m^{2}}\right],
+i\Pi_{\imath\jmath,ab}(q)=-\int d^{d}k\,\operatorname{tr}\left[(giL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a})\frac{im-\sum_{\rho}k_{\rho}L_{e_{\rho}}R_{\vec e_{\mathrm{spt}(\rho)}}}{k^{2}-m^{2}}(giL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}t_{b})\frac{im-\sum_{\rho}(k+q)_{\rho}L_{e_{\rho}}R_{\vec e_{\mathrm{spt}(\rho)}}}{(k+q)^{2}-m^{2}}\right],
 $$
 
 and the three factors in it are the whole computation:
@@ -35,11 +35,11 @@ $$
 
 in the normalisation of [the vacuum-polarization article](the-vacuum-polarization-transversality-and-the-four-diagrams.html): $\pi$ is the coefficient of $1/\bar\epsilon$ in $Z_{3}=1-\pi a$, and a positive $\pi$ *screens*, because $b_{0}=2C_{A}-\pi$ subtracts it.
 
-**Where the numbers in $\frac43$ come from.** Three ingredients, and no more. The numerator's Dirac trace produces $2k_{\mu}k_{\nu}-(g^{-1})_{\mu\nu}k^{2}$ times $4$. The $d$-dimensional tensor integral replaces $k_{\mu}k_{\nu}$ by $\frac{1}{d}(g^{-1})_{\mu\nu}k^{2}$, so the trace's $4$ meets the integral's $1/d=\frac14$ and the momentum dependence collapses onto $(g^{-1})_{\mu\nu}$:
+**Where the numbers in $\frac43$ come from.** Three ingredients, and no more. The numerator's Dirac trace produces $2k_{\imath}k_{\jmath}-\delta_{\imath\jmath}k^{2}$ times $4$. The $d$-dimensional tensor integral replaces $k_{\imath}k_{\jmath}$ by $\frac{1}{d}\delta_{\imath\jmath}k^{2}$, so the trace's $4$ meets the integral's $1/d=\frac14$ and the momentum dependence collapses onto $\delta_{\imath\jmath}$:
 
 $$
-\int d^{d}k\,\frac{k_{\mu}k_{\nu}}{\left(k^{2}-\Delta\right)^{2}}
-=\frac{i}{(4\pi)^{2}}\frac{(g^{-1})_{\mu\nu}}{4}\left(\frac{2}{\bar\epsilon}+\ldots\right).
+\int d^{d}k\,\frac{k_{\imath}k_{\jmath}}{\left(k^{2}-\Delta\right)^{2}}
+=\frac{i}{(4\pi)^{2}}\frac{\delta_{\imath\jmath}}{4}\left(\frac{2}{\bar\epsilon}+\ldots\right).
 $$
 
 The remaining dependence is on the Feynman parameter, through $\int_{0}^{1}dx\,x(1-x)=\frac16$, and the transverse projection supplies the last factor. The net is $\frac43$, and the reader who wants it term by term will find that every published derivation of QED's vacuum polarisation is this computation with $T_R=1$ and $C_A=0$.

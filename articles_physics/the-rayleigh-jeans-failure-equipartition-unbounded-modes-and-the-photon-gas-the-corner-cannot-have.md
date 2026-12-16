@@ -49,7 +49,7 @@ $$
 
 and it is a purely classical object: it depends on the geometry and on nothing else.
 
-**The fluid limit.** The radiation field's stress tensor is $\Theta_{\mu\nu}$, and for an isotropic distribution of
+**The fluid limit.** The radiation field's stress tensor is $\Theta_{\imath\jmath}$, and for an isotropic distribution of
 modes the fluid is perfect with $p=u/3$. The equation of state is the classical one, and it is exact for the
 Maxwell field. The corner's radiation fluid therefore has a sound speed $1/\sqrt3$, and its stress is traceless.
 None of that is in question. What is in question is the energy density $u$.

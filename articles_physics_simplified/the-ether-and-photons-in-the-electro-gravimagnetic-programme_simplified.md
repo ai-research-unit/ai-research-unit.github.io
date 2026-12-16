@@ -23,7 +23,7 @@ The inverse is built from the outgoing fundamental solution $\tilde\Xi=-\frac{\e
 
 ### 4. Free photons: four modes, two dimensions, one forbidden polarisation
 
-The free equation $(\omega-\vec\nabla_\Phi)\tilde\Xi=0$ has, with $\xi=\exp(i\theta_{\mathrm{spa}})$ and $|\vec\nu_\Phi|=\omega$, the modes $\tilde\Xi_{\vec\nu_\Phi,0}=\omega\xi(1+i\vec u_\Phi)$ and $\tilde\Xi_{\vec\nu_\Phi,j}=\xi(\omega\vec e_j-i\nu_{\Phi,j}+i[\vec\nu_\Phi,\vec e_j])$ for $j=1,2,3$, all four satisfying the equation.
+The free equation $(\omega-\vec\nabla_\Phi)\tilde\Xi=0$ has, with $\xi=\exp(i\theta_{\mathrm{spa}})$ and $|\vec\nu_\Phi|=\omega$, the modes $\tilde\Xi_{\vec\jmath_\Phi,0}=\omega\xi(1+i\vec u_\Phi)$ and $\tilde\Xi_{\vec\jmath_\Phi,j}=\xi(\omega\vec e_j-i\nu_{\Phi,j}+i[\vec\nu_\Phi,\vec e_j])$ for $j=1,2,3$, all four satisfying the equation.
 
 | mode | ether (scalar) density | polarisation |
 | --- | --- | --- |

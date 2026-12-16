@@ -36,7 +36,7 @@ magnetic moment, the Darwin term and the two four-fermion (annihilation) operato
 ## The Density and the Action from the Force
 
 **From the density to the potential, in three steps.** First, the fermion bilinear
-$-\sum_{\mu}\bar q\,\vec e_{\mu}\,(D_{\mu}q)\,\vec e_{\mathrm{spt}(\mu)}$ contains the interaction $g_s\left(i\bar q\,\vec e_{\mu}\,T_{a}\,q\,\vec e_{\mathrm{spt}(\mu)}\right)A_{a,\mu}$. Second, the $A_0$ component
+$-\sum_{\imath}\bar q\,\vec e_{\imath}\,(D_{\imath}q)\,\vec e_{\mathrm{spt}(\imath)}$ contains the interaction $g_s\left(i\bar q\,\vec e_{\imath}\,T_{a}\,q\,\vec e_{\mathrm{spt}(\imath)}\right)A_{a,\imath}$. Second, the $A_0$ component
 solves its own equation with the quark charge density as source. Third, the energy of the resulting field is the
 potential the second quark feels. Each step is a truncation and each is stated.
 

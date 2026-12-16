@@ -198,9 +198,9 @@ $\|2\pi\vec\nu_\Phi\| = \omega$ and $e_t = 1$, the programme's four modes are, i
 notation and recomputed exactly,
 
 $$
-\boxed{\;\tilde{Ξ}_{\vec\nu_\Phi,0} = \omega\,\xi\left(1 + i\,\vec u_\Phi\right),
+\boxed{\;\tilde{Ξ}_{\vec\jmath_\Phi,0} = \omega\,\xi\left(1 + i\,\vec u_\Phi\right),
 \qquad
-\tilde{Ξ}_{\vec\nu_\Phi,j} = \xi\left(\omega\,\vec e_{j} - i\,\nu_{\Phi,j} + i\,[\vec\nu_\Phi,\vec e_{j}]\right),
+\tilde{Ξ}_{\vec\jmath_\Phi,j} = \xi\left(\omega\,\vec e_{j} - i\,\nu_{\Phi,j} + i\,[\vec\nu_\Phi,\vec e_{j}]\right),
 \qquad j = 1,2,3\;}
 $$
 
@@ -267,8 +267,8 @@ and the free-photon cloud is the same construction with the four plane modes wei
 
 $$
 \mathrm{O}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\tau) = \sum_{j=0}^{3}\int_{\omega_{1}}^{\omega_{2}} \exp(-i\theta_{\mathrm{mat}})
-\left\{\Omega_{j}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega) * \int_{\|2\pi\vec\nu_\Phi\|=\omega} b_{j}(2\pi\vec\nu_\Phi,\omega)\,
-\tilde{Ξ}_{2\pi\vec\nu_\Phi,j}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega)\,dS(2\pi\vec\nu_\Phi)\right\} d\omega ,
+\left\{\Omega_{j}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega) * \int_{\|2\pi\vec\jmath_\Phi\|=\omega} b_{j}(2\pi\vec\nu_\Phi,\omega)\,
+\tilde{Ξ}_{2\pi\vec\jmath_\Phi,j}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,\omega)\,dS(2\pi\vec\nu_\Phi)\right\} d\omega ,
 \qquad
 \tilde{\Sigma}_{\Psi,\mathrm{O}} = \tfrac12\,\mathrm{O}\,\mathrm{O}^{*} ,
 $$
@@ -438,7 +438,7 @@ clearest statement of what the programme assumes.
 | $\tilde{Ξ} = -\exp(\,i\omega r)/(4\pi r)$ | Outgoing Helmholtz kernel, radiation condition, $(\Delta_\Phi+\omega^{2})\tilde{Ξ} = \delta$ |
 | $\tilde{Ξ}_{0}$ | Elementary photon, the kernel of the source-to-field map |
 | $\alpha_{0}$, $\tilde F_{0}$ | Scalar amplitude and field-strength amplitude of the elementary photon (the paper writes $\rho_{0}$ and $\|Ξ_{0}\|$) |
-| $\tilde{Ξ}_{\vec\nu_\Phi,j}$ | Free plane modes, $j = 0,1,2,3$ |
+| $\tilde{Ξ}_{\vec\jmath_\Phi,j}$ | Free plane modes, $j = 0,1,2,3$ |
 | $\vec u_\Phi = 2\pi\vec\nu_\Phi/\omega$ | Unit wave direction, $\|2\pi\vec\nu_\Phi\| = \omega$ |
 | $\xi = \exp(\,i(2\pi\vec\nu_\Phi,r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z))$ | Plane Helmholtz potential |
 | $\alpha = -2\pi\nu_{j}\xi$ | Ether-density amplitude of the $j$-th mode; zero iff $\vec e_{j}\perp\vec\nu_\Phi$ |

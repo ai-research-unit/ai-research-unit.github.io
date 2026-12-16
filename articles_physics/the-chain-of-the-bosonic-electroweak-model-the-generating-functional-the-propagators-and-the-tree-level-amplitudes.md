@@ -23,7 +23,7 @@ W=-i\ln Z,\qquad
 \Gamma=\text{Legendre transform of }W\;}
 $$
 
-The external sources are the vector sources $J_{\mu,a},J_{B,\mu}$, the scalar source $J_H$ and the ghost sources; the physical $S$-matrix is read from $\Gamma$ after amputation and LSZ reduction.
+The external sources are the vector sources $J_{\imath,a},J_{B,\imath}$, the scalar source $J_H$ and the ghost sources; the physical $S$-matrix is read from $\Gamma$ after amputation and LSZ reduction.
 
 ## The Path Integral
 
@@ -43,14 +43,14 @@ In the broken basis the five propagator types are
 
 | Field | Propagator (Feynman gauge, $\zeta=1$) | Mass |
 |---|---|---:|
-| $W_{\pm,\mu}$ | $-i g_{\mu\nu}/(q^2-M_W^2+i\epsilon)$ | $M_W$ |
-| $Z_\mu$ | $-i g_{\mu\nu}/(q^2-M_Z^2+i\epsilon)$ | $M_Z$ |
-| $A_\mu$ | $-i g_{\mu\nu}/(q^2+i\epsilon)$ | $0$ |
+| $W_{\pm,\imath}$ | $-i \delta_{\imath\jmath}/(q^2-M_W^2+i\epsilon)$ | $M_W$ |
+| $Z_\imath$ | $-i \delta_{\imath\jmath}/(q^2-M_Z^2+i\epsilon)$ | $M_Z$ |
+| $A_\imath$ | $-i \delta_{\imath\jmath}/(q^2+i\epsilon)$ | $0$ |
 | $h$ | $i/(q^2-m_h^2+i\epsilon)$ | $m_h$ |
 | ghost | $i/(q^2-\zeta M_{W,Z}^2+i\epsilon)$ | $\sqrt\zeta M_{W,Z}$ |
 | Goldstone | $i/(q^2-\zeta M_{W,Z}^2+i\epsilon)$ | $\sqrt\zeta M_{W,Z}$ |
 
-(The last two lines are two of the five types; the photon and massive vector are the first three; the scalar is the fourth; the ghost is the fifth. The Goldstone is the scalar longitudinal partner.) In unitary gauge the massive-vector numerators become $-i(g_{\mu\nu}-q_\mu q_\nu/M^2)$.
+(The last two lines are two of the five types; the photon and massive vector are the first three; the scalar is the fourth; the ghost is the fifth. The Goldstone is the scalar longitudinal partner.) In unitary gauge the massive-vector numerators become $-i(\delta_{\imath\jmath}-q_\imath q_\jmath/M^2)$.
 
 No spin-half propagator appears and no colour factor multiplies any line.
 
@@ -87,7 +87,7 @@ Z[J]=\int\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D H^\dagger\,
 +i\int d^4x\,J\cdot\phi\right\}.
 $$
 
-The measure contains the four connections, the complex doublet and the four ghost pairs. It does not contain spin-half fields or colour indices. The sources are the vector sources $J_{\mu,a},J_{B,\mu}$, the scalar source $J_H$ and its conjugate, and the ghost sources. The gauge-fixing and ghost action is the one of the promoted model; the classical action is the bosonic electroweak density of [The Complete Lagrangian Density](the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html).
+The measure contains the four connections, the complex doublet and the four ghost pairs. It does not contain spin-half fields or colour indices. The sources are the vector sources $J_{\imath,a},J_{B,\imath}$, the scalar source $J_H$ and its conjugate, and the ghost sources. The gauge-fixing and ghost action is the one of the promoted model; the classical action is the bosonic electroweak density of [The Complete Lagrangian Density](the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html).
 
 The generating functional of connected Green's functions is
 
@@ -118,14 +118,14 @@ In the broken basis the free fields are the massive vectors $W_{\pm}$ and $Z$, t
 
 | Field | Propagator | Mass |
 |---|---|---:|
-| $W_{\pm,\mu}$ | $-i g_{\mu\nu}/(p^2-M_W^2+i\epsilon)$ | $M_W=\hat g\,v/2$ |
-| $Z_\mu$ | $-i g_{\mu\nu}/(p^2-M_Z^2+i\epsilon)$ | $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ |
-| $A_\mu$ | $-i g_{\mu\nu}/(p^2+i\epsilon)$ | $0$ |
+| $W_{\pm,\imath}$ | $-i \delta_{\imath\jmath}/(p^2-M_W^2+i\epsilon)$ | $M_W=\hat g\,v/2$ |
+| $Z_\imath$ | $-i \delta_{\imath\jmath}/(p^2-M_Z^2+i\epsilon)$ | $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ |
+| $A_\imath$ | $-i \delta_{\imath\jmath}/(p^2+i\epsilon)$ | $0$ |
 | $h$ | $i/(p^2-m_h^2+i\epsilon)$ | $m_h$ |
 | $G_{\pm},G_{0}$ | $i/(p^2-\xi M_{W,Z}^2+i\epsilon)$ | $\sqrt{\xi}M_{W,Z}$ |
 | $c_{\pm},c_{Z},c_{A}$ | $i/(p^2-\xi M_{W,Z}^2+i\epsilon)$ | $\sqrt{\xi}M_{W,Z}$ or $0$ |
 
-The table lists six field entries representing five propagator types: $W_{\pm}$ and $Z$ share the massive-vector type, the Goldstone and ghost share the scalar denominator structure with different statistics, and the photon and Higgs are the remaining two types. In unitary gauge the massive-vector numerator becomes $-i(g_{\mu\nu}-p_\mu p_\nu/M^2)$, the Goldstones and ghosts decouple, and the physical spectrum is transparent. No spin-half propagator appears and no colour factor multiplies any line.
+The table lists six field entries representing five propagator types: $W_{\pm}$ and $Z$ share the massive-vector type, the Goldstone and ghost share the scalar denominator structure with different statistics, and the photon and Higgs are the remaining two types. In unitary gauge the massive-vector numerator becomes $-i(\delta_{\imath\jmath}-p_\imath p_\jmath/M^2)$, the Goldstones and ghosts decouple, and the physical spectrum is transparent. No spin-half propagator appears and no colour factor multiplies any line.
 
 The tree-level vertices are those of [The Bosonic Electroweak Feynman Rules](the-bosonic-electroweak-feynman-rules-five-propagators-the-gauge-vertices-and-the-tree-amplitudes.html): two triple gauge vertices, four quartic gauge vertices, the $hW_{+}W_{-}$, $hZZ$, $h^2W_{+}W_{-}$, $h^2ZZ$, $h^3$ and $h^4$ vertices, and the gauge-fixing Goldstone and ghost vertices. The tree-level amplitudes are obtained by drawing all tree diagrams with these vertices and the propagators above, amputating external legs, and applying LSZ reduction.
 
@@ -141,7 +141,7 @@ $$
 
 where $Z_i$ is the wave-function renormalisation of the external field. At tree level $Z_i=1$ and the amplitude is the sum of tree Feynman diagrams with external propagators removed. The principal tree-level processes are:
 
-1. **$h\to W_{+}W_{-}$ and $h\to ZZ$.** The $hVV$ vertex is $i\,2M_W^2/v\,g_{\mu\nu}$ for $W_{+}W_{-}$ and $i\,2M_Z^2/v\,g_{\mu\nu}$ for $ZZ$. The decay amplitude is the contraction with the polarisation vectors; the rate is proportional to $m_h^3/v^2$ times a phase-space factor $(1-4M_V^2/m_h^2+\cdots)$. The $h\to\gamma\gamma$ decay is absent at tree level because the photon has no $hVV$ coupling.
+1. **$h\to W_{+}W_{-}$ and $h\to ZZ$.** The $hVV$ vertex is $i\,2M_W^2/v\,\delta_{\imath\jmath}$ for $W_{+}W_{-}$ and $i\,2M_Z^2/v\,\delta_{\imath\jmath}$ for $ZZ$. The decay amplitude is the contraction with the polarisation vectors; the rate is proportional to $m_h^3/v^2$ times a phase-space factor $(1-4M_V^2/m_h^2+\cdots)$. The $h\to\gamma\gamma$ decay is absent at tree level because the photon has no $hVV$ coupling.
 2. **$h\to hh$.** The $hhh$ vertex is $-i\,3m_h^2/v$; the amplitude is that vertex, and the decay rate is proportional to $m_h^3/v^2$ up to the phase-space factor. The $hhhh$ vertex $-i\,3m_h^2/v^2$ enters $hh\to hh$.
 3. **Vector-boson scattering.** $W_{+}W_{-}\to W_{+}W_{-}$ receives the contact quartic vertex, photon and $Z$ exchange, and Higgs exchange. The high-energy cancellations among these diagrams are the unitarity mechanism; without the Higgs exchange the amplitude would grow as $E^2/v^2$ and violate unitarity around $\sqrt{s}\sim4\pi v$. The same structure holds for $ZZ\to ZZ$, $WZ\to WZ$ and the mixed channels.
 4. **Vector–photon processes.** $W_{\pm}\gamma\to W_{\pm}\gamma$ and $W_{+}W_{-}\to Z\gamma$ are built from the triple gauge vertices and the quartic vertices $W_{+}W_{-}AA$ and $W_{+}W_{-}AZ$. There is no neutral triple gauge vertex at tree level.

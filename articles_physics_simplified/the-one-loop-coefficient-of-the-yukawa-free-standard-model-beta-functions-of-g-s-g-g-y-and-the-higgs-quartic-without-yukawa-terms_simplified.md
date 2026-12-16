@@ -19,7 +19,7 @@
 
 ## Preserved Numbers and Qualifications
 
-The hypercharge normalization is the one with $Y$ entering $D_\mu$ directly. The scalar mass parameter runs with its anomalous dimension; $\lambda$ is traded for $m_h$ using $m_h^2=2\lambda v^2$.
+The hypercharge normalization is the one with $Y$ entering $D_\imath$ directly. The scalar mass parameter runs with its anomalous dimension; $\lambda$ is traded for $m_h$ using $m_h^2=2\lambda v^2$.
 
 ## The Main Equation
 

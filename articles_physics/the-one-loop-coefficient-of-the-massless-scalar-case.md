@@ -14,7 +14,7 @@ quote?
 $$
 \boxed{\;b_{0}=\frac{34}{3}\ \text{(inherited, unchanged)};\qquad
 A(\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1)\Big|_{\lambda_{2}=0}=\frac{36\lambda_{1}^{2}}{64\pi^{2}}=0.0570\,\lambda_{1}^{2};\qquad
-\beta_{\mu_{\Xi}}=\beta_{\mu_{s}}=0\ \text{at the origin}.\;}
+\beta_{\imath_{\Xi}}=\beta_{\imath_{s}}=0\ \text{at the origin}.\;}
 $$
 
 **The three statements.** The gauge coefficient is the parent's to the digit, because setting two scalar masses to
@@ -146,7 +146,7 @@ $A$.
 
 ## The Mass Coefficients Do Not Run at the Origin
 
-**The statement.** $\beta_{\mu_{\Xi}}=\gamma_{\mu_{\Xi}}\mu_{\Xi}$ and $\beta_{\mu_{s}}=\gamma_{\mu_{s}}\mu_{s}$,
+**The statement.** $\beta_{\imath_{\Xi}}=\gamma_{\imath_{\Xi}}\mu_{\Xi}$ and $\beta_{\imath_{s}}=\gamma_{\imath_{s}}\mu_{s}$,
 so both vanish at $\mu_{\Xi}=\mu_{s}=0$. The origin is a fixed point of the mass running in the symmetric phase,
 and the sixteen stay massless there at every scale.
 
@@ -177,7 +177,7 @@ category.
    with no $\lambda_{3}$ or $\lambda_{4}$.
 6. The identity's single eigenvalue is $\tfrac32(\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4})$, the
    radial curvature of the identity ray.
-7. $\beta_{\mu_{\Xi}}=\beta_{\mu_{s}}=0$ at the origin, so the symmetric phase is a fixed point.
+7. $\beta_{\imath_{\Xi}}=\beta_{\imath_{s}}=0$ at the origin, so the symmetric phase is a fixed point.
 8. The quartic beta functions are unchanged at one loop by the deletion of two mass rows.
 
 ## Five-Sentence Summary

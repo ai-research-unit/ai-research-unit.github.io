@@ -13,7 +13,7 @@ The Standard Model stays intact with its complete Lagrangian and weak sector. Th
 ### 2. What is deleted
 | Deleted object | What goes with it |
 |---|---|
-| $W_{\pm,\mu}$, $Z_\mu$ | weak charged and neutral currents, mixing angle, weak coupling |
+| $W_{\pm,\imath}$, $Z_\imath$ | weak charged and neutral currents, mixing angle, weak coupling |
 | scalar doublet $H$ | symmetry breaking, $v$, $m_h$, quartic coupling |
 | Yukawa and $h\bar ff$ terms | the Yukawa couplings; retained masses become Dirac masses |
 | neutrinos | no retained colour or electric interaction |

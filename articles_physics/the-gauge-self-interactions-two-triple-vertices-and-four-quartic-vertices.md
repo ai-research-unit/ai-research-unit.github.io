@@ -27,7 +27,7 @@ Why eight and not six. A count that begins at the electroweak sector finds six: 
 **Three gluons, one constant.**
 
 $$
-\Gamma_{abc,\mu\nu\rho}(k_1,k_2,k_3)=-\,g_s f_{abc}\bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
+\Gamma_{abc,\imath\jmath\rho}(k_1,k_2,k_3)=-\,g_s f_{abc}\bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+g_{\jmath\rho}(k_2-k_3)_\imath+g_{\rho\imath}(k_3-k_1)_\jmath\bigr],
 $$
 
 with all momenta incoming. The colour factor is the structure constant and nothing else; the Lorentz structure is antisymmetric under the exchange of two legs, as the colour factor is.
@@ -35,7 +35,7 @@ with all momenta incoming. The colour factor is the structure constant and nothi
 **Four gluons.**
 
 $$
-\Gamma_{abcd,\mu\nu\rho\sigma}=-\,i\,g_s^2\bigl[f_{abe}f_{cde}(g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho})+\text{two permutations}\bigr].
+\Gamma_{abcd,\imath\jmath\rho\sigma}=-\,i\,g_s^2\bigl[f_{abe}f_{cde}(g_{\imath\rho}g_{\jmath\sigma}-g_{\imath\sigma}g_{\jmath\rho})+\text{two permutations}\bigr].
 $$
 
 The two coefficients are one number squared and one number. The four-gluon vertex is the square of the three-gluon vertex's colour factor, because both come from the same commutator term. A theory with a three-gluon vertex of strength $\kappa g_s$ would have a four-gluon vertex of strength $\kappa^2g_s^2$, and the equality is the statement that the curvature is the commutator of one covariant derivative and not an independent object.
@@ -45,7 +45,7 @@ The two coefficients are one number squared and one number. The four-gluon verte
 The photon and the $Z$, each with the charged pair.
 
 $$
-\Gamma_{\gamma WW,\mu\nu\rho}=i\hat e \bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
+\Gamma_{\gamma WW,\imath\jmath\rho}=i\hat e \bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+g_{\jmath\rho}(k_2-k_3)_\imath+g_{\rho\imath}(k_3-k_1)_\jmath\bigr],
 $$
 
 and the $Z$ rule is the same with $\hat e$ replaced by $\hat g\cos\theta_W$.
@@ -63,10 +63,10 @@ Why there is no three-$W$ vertex. Charge conservation. Three $W$ fields carry ch
 Four structures, one tensor bracket, four coefficients.
 
 $$
-\Gamma_{4V}=-\,i\,c_{4V}\bigl[2g_{\mu\nu}g_{\rho\sigma}-g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho}\bigr],
+\Gamma_{4V}=-\,i\,c_{4V}\bigl[2\delta_{\imath\jmath}g_{\rho\sigma}-g_{\imath\rho}g_{\jmath\sigma}-g_{\imath\sigma}g_{\jmath\rho}\bigr],
 $$
 
-with $c_{4V}$ one of the four entries of the table and the indices $\mu\nu$ on one $W$ pair and $\rho\sigma$ on the other.
+with $c_{4V}$ one of the four entries of the table and the indices $\imath\jmath$ on one $W$ pair and $\rho\sigma$ on the other.
 
 | Structure | $c_{4V}$ | Written with $e$ and $\theta_W$ |
 |---|---|---|

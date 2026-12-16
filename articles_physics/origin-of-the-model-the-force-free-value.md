@@ -34,7 +34,7 @@ The density above $M_{\mathrm{VR}}$ has eleven written rows in five blocks, plus
 Rows $1$, $2$ and $3$ carry a coefficient of $1$; the coupling appears inside them, in the curvature's commutator, in the fermion's covariant derivative and in the scalar's. Rows $4$ and $5$ carry the two scalar masses; rows $6$–$9$ the four quartic couplings; rows $10$ and $11$ the three physical Yukawa numbers, which are two complex coefficients with one phase removed by the axial rotation, leaving two moduli and their relative phase. So the ten constants are
 
 $$
-10=\underbrace{1}_{g_{4}}+\underbrace{2}_{\mu_{\Xi},\,\mu_{s}}+\underbrace{4}_{\lambda_{1}\dots\lambda_{4}}+\underbrace{3}_{\text{two moduli, one relative phase}} .
+10=\underbrace{1}_{g_{4}}+\underbrace{2}_{\imath_{\Xi},\,\imath_{s}}+\underbrace{4}_{\lambda_{1}\dots\lambda_{4}}+\underbrace{3}_{\text{two moduli, one relative phase}} .
 $$
 
 **That decomposition is the whole reason the case is a value.** No row has $g_{4}$ for a coefficient. Every other constant of the ten is either a row's coefficient or a coefficient inside a row that no other constant shares; $g_{4}$ alone is a factor that sits inside three rows' interiors and vanishes from them without touching the row list.

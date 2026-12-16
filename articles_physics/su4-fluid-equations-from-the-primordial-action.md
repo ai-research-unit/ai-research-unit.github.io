@@ -97,7 +97,7 @@ j_{a,\jmath}=\sum_{f}\bar\xi_{f}iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}
 +2i\operatorname{tr}\bigl((D_{\jmath}Ξ)[t_{a},Ξ]\bigr).
 $$
 
-Why the sign is plus, and why the current carries no $\varepsilon$ of its own. The weighted variation gives $\delta S/\delta A_{a,\nu}=\varepsilon_{\nu}\bigl(\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\nu}-g_{4}j_{a,\nu}\bigr)$, so stationarity is $+g_{4}j_{a,\nu}$: the $\varepsilon_{\nu}$ cancels between the terms, and the matter piece's minus ends up on the left. **The fermion term does the same**, contributing $-g_{4}\varepsilon_{\nu}\bar\xi iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t_{a}\xi$ — which is why the current carries a lower index and no $\varepsilon$ of its own; a display that keeps one inside the bilinear has cancelled one and left the other. **The cross-check is free Maxwell**: $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{\imath\nu}=j_{\nu}$ is the component form of the same equation with the weight written out; keeping a lower index on the left and a $\varepsilon_{\nu}$ on the right counts the metric twice.
+Why the sign is plus, and why the current carries no $\varepsilon$ of its own. The weighted variation gives $\delta S/\delta A_{a,\jmath}=\varepsilon_{\jmath}\bigl(\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}-g_{4}j_{a,\jmath}\bigr)$, so stationarity is $+g_{4}j_{a,\jmath}$: the $\varepsilon_{\jmath}$ cancels between the terms, and the matter piece's minus ends up on the left. **The fermion term does the same**, contributing $-g_{4}\varepsilon_{\jmath}\bar\xi iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}t_{a}\xi$ — which is why the current carries a lower index and no $\varepsilon$ of its own; a display that keeps one inside the bilinear has cancelled one and left the other. **The cross-check is free Maxwell**: $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{\imath\jmath}=j_{\jmath}$ is the component form of the same equation with the weight written out; keeping a lower index on the left and a $\varepsilon_{\jmath}$ on the right counts the metric twice.
 
 The spatial components are the Euler equation. A vorticity whose covariant divergence is a current is carried by a flow and stressed by a source; the fifteen components are the fifteen internal directions, and the statement holds component by component.
 
@@ -341,33 +341,33 @@ The constraint is the Gauss law and not incompressibility: the fifteen have no m
 
 **Purpose.** The sign and the $i$ of the two transport terms are checked once, explicitly, against the stated conventions, in four steps; the check settles the factor that appears to separate the vorticity's transport from the current's.
 
-**Conventions.** $[t_{a},t_{b}]=if_{abc}t_{c}$ with $f$ real and totally antisymmetric; $D_{\mu}=\partial_{\mu}-ig_{4}A_{\mu}$; $A_{\mu}$ Hermitian; the current $j_{a,\mu}$ real (checked at the end).
+**Conventions.** $[t_{a},t_{b}]=if_{abc}t_{c}$ with $f$ real and totally antisymmetric; $D_{\imath}=\partial_{\imath}-ig_{4}A_{\imath}$; $A_{\imath}$ Hermitian; the current $j_{a,\imath}$ real (checked at the end).
 
 Step 1 — the adjoint commutator. With $[t_{b},t_{c}]=i\sum_{d}f_{bcd}t_{d}$ and fully antisymmetric $f$,
 $$
-\sum_{\mu}\varepsilon_{\mu}[A_{\mu},j_{\mu}]_{a}=\sum_{\mu}\varepsilon_{\mu}\sum_{b,c}A_{b,\mu}j_{c,\mu}\,[t_{b},t_{c}]_{a}=i\sum_{\mu}\varepsilon_{\mu}\sum_{b,c}f_{abc}A_{b,\mu}j_{c,\mu}.
+\sum_{\imath}\varepsilon_{\imath}[A_{\imath},j_{\imath}]_{a}=\sum_{\imath}\varepsilon_{\imath}\sum_{b,c}A_{b,\imath}j_{c,\imath}\,[t_{b},t_{c}]_{a}=i\sum_{\imath}\varepsilon_{\imath}\sum_{b,c}f_{abc}A_{b,\imath}j_{c,\imath}.
 $$
 
 Step 2 — the covariant divergence. Acting on the adjoint ($j=j_{a}t_{a}$),
 $$
-\sum_{\mu}\varepsilon_{\mu}D_{\mu} j_{a,\mu}=\sum_{\mu}\varepsilon_{\mu}\partial_{\mu} j_{a,\mu}-ig_{4}\sum_{\mu}\varepsilon_{\mu}[A_{\mu},j_{\mu}]_{a}
-=\sum_{\mu}\varepsilon_{\mu}\partial_{\mu} j_{a,\mu}-ig_{4}\bigl(i\sum_{b,c}f_{abc}A_{b}j_{c}\bigr)
-=\sum_{\mu}\varepsilon_{\mu}\partial_{\mu} j_{a,\mu}+g_{4}\sum_{b,c}f_{abc}A_{b}j_{c}.
+\sum_{\imath}\varepsilon_{\imath}D_{\imath} j_{a,\imath}=\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{a,\imath}-ig_{4}\sum_{\imath}\varepsilon_{\imath}[A_{\imath},j_{\imath}]_{a}
+=\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{a,\imath}-ig_{4}\bigl(i\sum_{b,c}f_{abc}A_{b}j_{c}\bigr)
+=\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{a,\imath}+g_{4}\sum_{b,c}f_{abc}A_{b}j_{c}.
 $$
 
-Step 3 — on shell. $\sum_{\mu}\varepsilon_{\mu}D_{\mu} j_{a,\mu}=0$ gives
+Step 3 — on shell. $\sum_{\imath}\varepsilon_{\imath}D_{\imath} j_{a,\imath}=0$ gives
 $$
-\sum_{\mu}\varepsilon_{\mu}\partial_{\mu} j_{a,\mu}=-g_{4}\sum_{b,c}f_{abc}A_{b}j_{c}=i\,g_{4}\sum_{\mu}\varepsilon_{\mu}[A_{\mu},j_{\mu}]_{a}.
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{a,\imath}=-g_{4}\sum_{b,c}f_{abc}A_{b}j_{c}=i\,g_{4}\sum_{\imath}\varepsilon_{\imath}[A_{\imath},j_{\imath}]_{a}.
 $$
 This is the whole of the apparent "$-i$." Read as a commutator, the exchange carries $+ig_{4}$; read in structure constants it is real, $-g_{4}$; and they are the same term, the $i$ being the one inside $[t_{b},t_{c}]=if_{bc}{}^{d}t_{d}$, which multiplies the $-ig_{4}$ of $D$ to give $-i\cdot i=+1$. Writing $+ig_{4}f_{abc}A_{b}j_{c}$ keeps the commutator's $i$ while using the structure-constant form, and that is the only "factor $-i$" there is.
 
-Step 4 — the Euler side, for comparison. The same cancellation acts on the field strength, $D_{\mu}F_{a}=\partial_{\mu}F_{a}+g_{4}\sum_{b,c}f_{abc}A_{b}F_{c}$, so $\varepsilon D F=g_{4}j$ rearranges to
+Step 4 — the Euler side, for comparison. The same cancellation acts on the field strength, $D_{\imath}F_{a}=\partial_{\imath}F_{a}+g_{4}\sum_{b,c}f_{abc}A_{b}F_{c}$, so $\varepsilon D F=g_{4}j$ rearranges to
 $$
-\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}F_{a,\mu\nu}=-g_{4}\sum_{\mu}\varepsilon_{\mu}\sum_{b,c}f_{abc}A_{b,\mu}F_{c,\mu\nu}+g_{4}j_{a,\nu}.
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=-g_{4}\sum_{\imath}\varepsilon_{\imath}\sum_{b,c}f_{abc}A_{b,\imath}F_{c,\imath\jmath}+g_{4}j_{a,\jmath}.
 $$
 Thus *both* transports are the same real structure-constant term $-g_{4}\sum_{b,c}f_{abc}A_{b}(\cdot)_{c}$, which is exactly what "one object, two occurrences" should mean.
 
-**Reality of $j$.** The fermion bilinear $i\bar\xi\,\vec e_{\mu}\,t_{a}\,\xi\,\vec e_{\mathrm{spt}(\mu)}$ is real. The condensate piece $2i\operatorname{tr}\bigl((D_{\mu}\Xi)[t_{a},\Xi]\bigr)$: $D_{\mu}\Xi$ is Hermitian, $[t_{a},\Xi]$ is anti-Hermitian, and the trace of Hermitian $\times$ anti-Hermitian is purely imaginary, so $2i\times$ imaginary is real. Hence $j_{a,\mu}$ is real and the structure-constant display carries no $i$. If one instead normalises $j\to ij$ (anti-Hermitian), the printed $+ig_{4}$ returns; the overall phase of $j$ is a convention and the physics is untouched. The convention used throughout is the real, Hermitian one.
+**Reality of $j$.** The fermion bilinear $i\bar\xi\,\vec e_{\imath}\,t_{a}\,\xi\,\vec e_{\mathrm{spt}(\imath)}$ is real. The condensate piece $2i\operatorname{tr}\bigl((D_{\imath}\Xi)[t_{a},\Xi]\bigr)$: $D_{\imath}\Xi$ is Hermitian, $[t_{a},\Xi]$ is anti-Hermitian, and the trace of Hermitian $\times$ anti-Hermitian is purely imaginary, so $2i\times$ imaginary is real. Hence $j_{a,\imath}$ is real and the structure-constant display carries no $i$. If one instead normalises $j\to ij$ (anti-Hermitian), the printed $+ig_{4}$ returns; the overall phase of $j$ is a convention and the physics is untouched. The convention used throughout is the real, Hermitian one.
 
 ## Appendix B: The Hessian and the Signed Weights, Verified Symbolically
 

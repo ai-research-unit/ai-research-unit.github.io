@@ -30,43 +30,43 @@ with the coupling and the generator normalisation of the factor. The curvature a
 The current is the Noether current of the fermion and scalar fields. For the strong factor it is the quark current,
 
 $$
-J_{\nu,a}=g_{s}\left(i\bar q\,\vec e_{\nu}\,T_{a}\,q\,\vec e_{\mathrm{spt}(\nu)}\right),
+J_{\jmath,a}=g_{s}\left(i\bar q\,\vec e_{\jmath}\,T_{a}\,q\,\vec e_{\mathrm{spt}(\jmath)}\right),
 $$
 
 and for the electroweak factor it is the sum of the chiral fermion currents and the scalar current,
 
 $$
-J_{\nu,a}=g\left(i\bar{\tilde{Ξ}}\,\vec e_{\nu}\,T_{a}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\nu)}\right)
-+g\,\Bigl(H^{\dagger}T_{a}D_{\nu}H-(D_{\nu}H)^{\dagger}T_{a}H\Bigr),
+J_{\jmath,a}=g\left(i\bar{\tilde{Ξ}}\,\vec e_{\jmath}\,T_{a}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\jmath)}\right)
++g\,\Bigl(H^{\dagger}T_{a}D_{\jmath}H-(D_{\jmath}H)^{\dagger}T_{a}H\Bigr),
 \qquad
-J_{Y,\nu}=g_{Y}\,\bar{\tilde{Ξ}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}Y\tilde{Ξ}
-+g_{Y}\Bigl(H^{\dagger}YD_{\nu}H-(D_{\nu}H)^{\dagger}YH\Bigr).
+J_{Y,\jmath}=g_{Y}\,\bar{\tilde{Ξ}}\,iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}Y\tilde{Ξ}
++g_{Y}\Bigl(H^{\dagger}YD_{\jmath}H-(D_{\jmath}H)^{\dagger}YH\Bigr).
 $$
 
 The scalar current is the part the pure gauge theory does not have. It is the reason the electroweak connection equation is not QCD with a different group: the Higgs carries the quantum numbers and the vacuum gives it a background, so the current has a term proportional to $v^{2}$ and the connection acquires a mass.
 
-**The covariant conservation is not an extra equation.** Acting on the equation with $D_{\nu}$ and using the Bianchi identity gives $D_{\nu}J_{\nu}=0$. The conservation is the compatibility of the equation with the curvature's identity, not a separate law imposed on the current.
+**The covariant conservation is not an extra equation.** Acting on the equation with $D_{\jmath}$ and using the Bianchi identity gives $D_{\jmath}J_{\jmath}=0$. The conservation is the compatibility of the equation with the curvature's identity, not a separate law imposed on the current.
 
 ## The Fermion Sector: Twelve Species, One Dirac Equation
 
 The fermion sector is twelve species — six quarks and six leptons — in twenty-four fields once colour and value are counted. Each species obeys
 
 $$
-\boxed{\;(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}-M_{f})\tilde{Ξ}_{f}=0,\;}
+\boxed{\;(-\sum_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}-M_{f})\tilde{Ξ}_{f}=0,\;}
 $$
 
-where $D_{\mu}$ contains the gluon, the weak and the hypercharge connections in the representation of the field, and $M_{f}$ is the mass matrix produced by the Yukawa block. For a single species the matrix is the number $y_{f}v/\sqrt2$; for the quarks it is the matrix that the CKM rotation diagonalises, and for the leptons the matrix that the PMNS rotation diagonalises.
+where $D_{\imath}$ contains the gluon, the weak and the hypercharge connections in the representation of the field, and $M_{f}$ is the mass matrix produced by the Yukawa block. For a single species the matrix is the number $y_{f}v/\sqrt2$; for the quarks it is the matrix that the CKM rotation diagonalises, and for the leptons the matrix that the PMNS rotation diagonalises.
 
 **The mass matrix is not an input separate from the Yukawa block.** It is the Yukawa matrix evaluated at the vacuum, $M_{f}=y_{f}v/\sqrt2$. The same object that gives the fermion its mass gives the $h\bar ff$ coupling, because the Yukawa term is linear in the scalar and the vacuum is the constant part. The article that writes the nine masses and the one the minimal model omits is [The Nine Dirac Masses and the Tenth the Minimal Model Omits](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html); the block that produces them is [The $h\bar ff$ Pieces](the-hff-pieces-nine-couplings-fixed-by-nine-masses.html).
 
-**The chiral structure is in the covariant derivative, not in the mass term.** The left-handed fields are doublets of $\mathrm{SU}(2)_L$; the right-handed fields are singlets. The Dirac equation is the same equation for both; what differs is the representation that $D_{\mu}$ acts on. The mass term couples the two, and that coupling is the only place the two values meet.
+**The chiral structure is in the covariant derivative, not in the mass term.** The left-handed fields are doublets of $\mathrm{SU}(2)_L$; the right-handed fields are singlets. The Dirac equation is the same equation for both; what differs is the representation that $D_{\imath}$ acts on. The mass term couples the two, and that coupling is the only place the two values meet.
 
 ## The Scalar Sector: One Doublet, One Klein–Gordon Equation
 
 The scalar sector is one complex doublet $H$, four real components. It obeys
 
 $$
-\boxed{\;D_{\mu}D_{\mu}H+\frac{\partial V}{\partial H^{\dagger}}=0,
+\boxed{\;D_{\imath}D_{\imath}H+\frac{\partial V}{\partial H^{\dagger}}=0,
 \qquad
 V(H)=-\mu^{2}H^{\dagger}H+\lambda(H^{\dagger}H)^{2}.\;}
 $$

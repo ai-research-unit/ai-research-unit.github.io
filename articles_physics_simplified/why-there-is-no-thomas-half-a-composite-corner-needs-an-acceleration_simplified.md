@@ -24,7 +24,7 @@ $\Omega=\tfrac12\mathbf a\times\mathbf v$.
 
 ### 2. No acceleration, no rotation
 
-The free trajectory has $\mathrm dp/\mathrm d\tau=eF_{\mu\nu}u_\nu=0$, so $\mathbf a=0$ and the cross product
+The free trajectory has $\mathrm dp/\mathrm d\tau=eF_{\imath\jmath}u_\jmath=0$, so $\mathbf a=0$ and the cross product
 vanishes. The two boosts the carrier would undergo are collinear and commute exactly.
 
 ### 3. The small-rapidity formula

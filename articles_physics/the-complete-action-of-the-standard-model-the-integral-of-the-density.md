@@ -26,7 +26,7 @@ What this article does not do. It does not re-derive the density. It does not qu
 
 ## Conventions
 
-**Units.** Every equation is written in the Original Planck Units, so $h=c=1$, length and time are one unit, and a mass is an inverse length. The action is a pure number, the constant of action is $1$, the factor $2\pi$ is written where a radian is meant and $\frac{1}{2\pi}$ where the reduced constant would stand, and neither is given a private name. **The metric is the unit metric**, $\delta_{\mu\nu}=(1,1,1,1)$, with four coefficients all $+1$; the plain weight $\varepsilon=(1,-1,-1,-1)$ is a sign vector of the product and not a metric, and the one minus of the interval $-\langle\tilde R_\Phi\rangle_{\natural}=-r'^{2}_{t}+r_{x}^{2}+r_{y}^{2}+r_{z}^{2}$ is the square of the $i$ in the temporal coordinate, $Q_t=i r'_{t}$. Every letter of the density is the density article's.
+**Units.** Every equation is written in the Original Planck Units, so $h=c=1$, length and time are one unit, and a mass is an inverse length. The action is a pure number, the constant of action is $1$, the factor $2\pi$ is written where a radian is meant and $\frac{1}{2\pi}$ where the reduced constant would stand, and neither is given a private name. **The metric is the unit metric**, $\delta_{\imath\jmath}=(1,1,1,1)$, with four coefficients all $+1$; the plain weight $\varepsilon=(1,-1,-1,-1)$ is a sign vector of the product and not a metric, and the one minus of the interval $-\langle\tilde R_\Phi\rangle_{\natural}=-r'^{2}_{t}+r_{x}^{2}+r_{y}^{2}+r_{z}^{2}$ is the square of the $i$ in the temporal coordinate, $Q_t=i r'_{t}$. Every letter of the density is the density article's.
 
 **The measure.** $d^{4}r_{\Phi}=dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$ is the product of the four coordinates of the material four-position
 
@@ -40,9 +40,9 @@ and each of the four is a length, the same unit for all four. The vector part is
 
 **The point.** The fields are read at the point $r$ — the four material coordinates $r'_{t},r_{x},r_{y},r_{z}$ that the measure integrates — so a density is $\mathcal L(r)$ and a functional derivative is taken at $r$. The corpus writes no $x$ for this point: $x$ names one space coordinate, and a four-slot label written $x$ would read as the space coordinate of that name, while the fourth slot is $r'_{t}$ and is never written $x_{0}$.
 
-**The four index letters.** $\mu$ and $\nu$ run over the four directions of the frame, and they index the components of the connections $G_{a,\mu\nu}$, $W_{a,\mu\nu}$ and $B_{\mu\nu}$ and nothing else. A derivative carries no subscript on its $\partial$: every partial derivative is a fraction that names its variable, $\frac{\partial h}{\partial r_{\mu}}$ or $\frac{\partial}{\partial r_{\mu}}\bigl(\bar c_aD_\mu c_a\bigr)$, with the index standing on the coordinate, and the compact $\partial_{\mu}$ is written nowhere in this article. The four denominators are the four material parameters, $r'_{t}$ and $r_{x},r_{y},r_{z}$; where a sum over $\mu$ needs one letter for all four, the temporal one is written $r_{t}$ for the length $r'_{t}$, because the index names the direction and renames no coordinate. Every index is low and every sum names its index and its set, as in $\sum_{a}\sum_{\mu}\varepsilon_{\mu}$, and no pair of equal indices is left to a summation convention. The plain weight $\varepsilon$ rides on the contraction and on nothing else: it is why the curvatures are contracted as $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ and why the measure, which multiplies four real lengths, carries no weight at all — a display that weights the measure has weighted the sum twice.
+**The four index letters.** $\imath$ and $\jmath$ run over the four directions of the frame, and they index the components of the connections $G_{a,\imath\jmath}$, $W_{a,\imath\jmath}$ and $B_{\imath\jmath}$ and nothing else. A derivative carries no subscript on its $\partial$: every partial derivative is a fraction that names its variable, $\frac{\partial h}{\partial r_{\imath}}$ or $\frac{\partial}{\partial r_{\imath}}\bigl(\bar c_aD_\imath c_a\bigr)$, with the index standing on the coordinate, and the compact $\partial_{\imath}$ is written nowhere in this article. The four denominators are the four material parameters, $r'_{t}$ and $r_{x},r_{y},r_{z}$; where a sum over $\imath$ needs one letter for all four, the temporal one is written $r_{t}$ for the length $r'_{t}$, because the index names the direction and renames no coordinate. Every index is low and every sum names its index and its set, as in $\sum_{a}\sum_{\imath}\varepsilon_{\imath}$, and no pair of equal indices is left to a summation convention. The plain weight $\varepsilon$ rides on the contraction and on nothing else: it is why the curvatures are contracted as $\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}$ and why the measure, which multiplies four real lengths, carries no weight at all — a display that weights the measure has weighted the sum twice.
 
-**The couplings.** $g_s$, $g$ and $g_Y$ are numbers written into the curvatures and into $D_\mu$, once per gauge
+**The couplings.** $g_s$, $g$ and $g_Y$ are numbers written into the curvatures and into $D_\imath$, once per gauge
 factor, and they are not absorbed into rescaled connections: a rescaled $A/g$ turns three coefficients in the ratio
 $1:g:g^2$ into one $1/g^2$ and hides the coupling the expansion displays. The structure constants $f_{abc}$ and
 $\varepsilon_{abc}$ and the generators $T_a$ and $\tau_a$ carry no coupling.
@@ -68,30 +68,30 @@ The integrand is the compact five-block writing of the density article, reproduc
 
 $$
 \begin{aligned}
-\mathcal L_{1}&=-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu},\\
-\mathcal L_{1/2}&=-\sum_f\sum_\mu\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)},\\
-\mathcal L_{0}&=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
+\mathcal L_{1}&=-\tfrac14\sum_a\sum_{\imath\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath},\\
+\mathcal L_{1/2}&=-\sum_f\sum_\imath\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)},\\
+\mathcal L_{0}&=\sum_\imath(D_\imath H)^\dagger(D_\imath H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde\omicron_{\mathrm{hgs}} u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
 &\quad-\sum_{u,d,e}\left(y_u^*\bar u_R\tilde\omicron_{\mathrm{hgs}}^\dagger Q_L+y_d^*\bar d_R H^\dagger Q_L+y_e^*\bar e_R H^\dagger L_L\right),\\
-\mathcal L_{1,\mathrm{top}}&=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
+\mathcal L_{1,\mathrm{top}}&=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\imath\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}.
 \end{aligned}
 $$
 
-One curvature symbol $F_{a,\mu\nu}$ stands for all gauge fields. It is the curvature of the connection it belongs to,
+One curvature symbol $F_{a,\imath\jmath}$ stands for all gauge fields. It is the curvature of the connection it belongs to,
 $$
-F_{a,\mu\nu}=\partial_\mu A_{a,\nu}-\partial_\nu A_{a,\mu}+g\,f_{abc}A_{b,\mu}A_{c,\nu},
+F_{a,\imath\jmath}=\partial_\imath A_{a,\jmath}-\partial_\jmath A_{a,\imath}+g\,f_{abc}A_{b,\imath}A_{c,\jmath},
 $$
-with $(A_{a,\mu},g,f_{abc})$ equal to $(G_{a,\mu},g_s,f^{\mathrm{SU}(3)}_{abc})$ in the colour factor,
-$(W_{a,\mu},g,\varepsilon_{abc})$ in the weak factor and $(B_\mu,g_Y,0)$ in the hypercharge factor. The last has no
+with $(A_{a,\imath},g,f_{abc})$ equal to $(G_{a,\imath},g_s,f^{\mathrm{SU}(3)}_{abc})$ in the colour factor,
+$(W_{a,\imath},g,\varepsilon_{abc})$ in the weak factor and $(B_\imath,g_Y,0)$ in the hypercharge factor. The last has no
 commutator term, because $\mathrm U(1)_Y$ is Abelian; the first two have the triple and quartic self-couplings that the
 commutator produces, and those are the vertices that make the colour and weak actions differ from three copies of the
-electromagnetic one. The sign of the commutator term is the convention tied to the sign of $ig$ in $D_\mu$, and nothing
-in this article depends on it, because only $F_{a,\mu\nu}F_{a,\mu\nu}$ and $G_{a,\mu\nu}\tilde G_{a,\mu\nu}$ appear.
+electromagnetic one. The sign of the commutator term is the convention tied to the sign of $ig$ in $D_\imath$, and nothing
+in this article depends on it, because only $F_{a,\imath\jmath}F_{a,\imath\jmath}$ and $G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}$ appear.
 
 The covariant derivative is
 $$
-D_\mu=\partial_\mu+ig_s\sum_aT_aG_{a,\mu}+ig\sum_a\tau_aW_{a,\mu}+ig_YYB_\mu,
+D_\imath=\partial_\imath+ig_s\sum_aT_aG_{a,\imath}+ig\sum_a\tau_aW_{a,\imath}+ig_YYB_\imath,
 $$
 with $\tau_a$ the three weak-isospin generators on the doublet, $[\tau_a,\tau_b]=i\varepsilon_{abc}\tau_c$, and $\lambda=m_h^2/(2v^2)$.
 
@@ -113,7 +113,7 @@ The sum is finite and each block is separately integrable. This is the whole of 
 | Block | Integrand | Integral |
 |---|---|---|
 | $\mathcal L_{1}$ | gauge kinetic and the six gauge self-interactions | $S_{1}$ |
-| $\mathcal L_{1/2}$ | fermion kinetic with the gauge interactions inside $D_\mu$ | $S_{1/2}$ |
+| $\mathcal L_{1/2}$ | fermion kinetic with the gauge interactions inside $D_\imath$ | $S_{1/2}$ |
 | $\mathcal L_{0}$ | Higgs kinetic, vector masses and the Higgs potential | $S_{0}$ |
 | $\mathcal L_{1/2\otimes0}$ | the chiral Yukawa couplings, hence the masses and the $h\bar ff$ terms | $S_{1/2\otimes0}$ |
 | $\mathcal L_{1,\mathrm{top}}$ | the $\theta_{\mathrm{QCD}}$ density | $S_{1,\mathrm{top}}$ |
@@ -151,20 +151,20 @@ The blocks are the parent's SI blocks, the five curvatures and derivatives regro
 The fields carry their dimensions as numbers.
 
 $$
-[h]=[\tilde{Ξ}]=[v]=[A_{a,\mu}]=1,
+[h]=[\tilde{Ξ}]=[v]=[A_{a,\imath}]=1,
 \qquad
 [\xi_f]=[\bar\xi_f]=1,
 $$
 
 the scalar, the vacuum expectation value and the connection sharing one dimension because each is fixed by a kinetic row of one shape, and the spinor carrying the normalization that its own kinetic row fixes. These are the dimensions of the physical identification and not of the algebraic element, which carries no unit until it is identified, and the identification is what a density makes.
 
-**The curvature block.** The connection of the display is the four-potential with the SI normalization divided out — a normalization of the field and not a choice of units — and that normalization is $1$ here. The term $-\tfrac14\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ is the number $1$: the two curvatures are inverse lengths, the measure supplies the four-volume, and the quarter is a pure coefficient.
+**The curvature block.** The connection of the display is the four-potential with the SI normalization divided out — a normalization of the field and not a choice of units — and that normalization is $1$ here. The term $-\tfrac14\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}$ is the number $1$: the two curvatures are inverse lengths, the measure supplies the four-volume, and the quarter is a pure coefficient.
 
-**The scalar kinetic block.** $\tfrac12\sum_{\mu}\varepsilon_{\mu}\frac{\partial h}{\partial r_{\mu}}\frac{\partial h}{\partial r_{\mu}}$ is $1$. The derivative is taken against a length; written against the time, the same term is $\frac{1}{2}\bigl(\frac{\partial h}{\partial t'}\bigr)^{2}-\frac12\lvert\nabla h\rvert^{2}$, with $c=1$ so that no $1$ appears and one length per coordinate is all the measure carries.
+**The scalar kinetic block.** $\tfrac12\sum_{\imath}\varepsilon_{\imath}\frac{\partial h}{\partial r_{\imath}}\frac{\partial h}{\partial r_{\imath}}$ is $1$. The derivative is taken against a length; written against the time, the same term is $\frac{1}{2}\bigl(\frac{\partial h}{\partial t'}\bigr)^{2}-\frac12\lvert\nabla h\rvert^{2}$, with $c=1$ so that no $1$ appears and one length per coordinate is all the measure carries.
 
 **The mass terms.** $\tfrac12m_h^{2}h^{2}$ is an energy density when $m_h$ stands for the wave number of the mass, $\nu_{m_h}=m_h$: then $\nu_{m_h}$ is an inverse length and $\nu_{m_h}^{2}h^{2}=1$. A quadratic term carries an inverse length and not a mass — the inverse Compton length $\nu_m$ of [The Three Wavenumbers of a Particle](the-three-wavenumbers-of-a-particle.html) — and with $c=1$ the inverse Compton length and the mass are the same number. The symbol in the display is the mass and the coefficient the term carries is $m_h$; the Higgs mass and the fermion masses carry masses in this sense, and the $W$ and $Z$ masses in the same one.
 
-**The fermion blocks.** With $[\xi_f]=1$ the kinetic term $-\sum_{\mu}\bar\xi\,\vec e_{\mu}\frac{\partial\xi}{\partial r_{\mu}}\vec e_{\mathrm{spt}(\mu)}$ is $1$, the mass term $\nu_f\bar\xi\xi$ is the same, and the gauge term $ig\sum_{\mu}\bar\xi\,\vec e_{\mu}A_{\mu}\xi\,\vec e_{\mathrm{spt}(\mu)}$ is $1$. So the coupling of the display is a pure number, $g$, and the check closes on that value.
+**The fermion blocks.** With $[\xi_f]=1$ the kinetic term $-\sum_{\imath}\bar\xi\,\vec e_{\imath}\frac{\partial\xi}{\partial r_{\imath}}\vec e_{\mathrm{spt}(\imath)}$ is $1$, the mass term $\nu_f\bar\xi\xi$ is the same, and the gauge term $ig\sum_{\imath}\bar\xi\,\vec e_{\imath}A_{\imath}\xi\,\vec e_{\mathrm{spt}(\imath)}$ is $1$. So the coupling of the display is a pure number, $g$, and the check closes on that value.
 
 So the display is written in the Original Planck Units. Every coefficient is the quantity it is named for: $v$ is a mass, the quartics are dimensionless, and the mixing angles are pure numbers. The three conversions the parent's SI writing needs — the mass to its wave number, the coupling to a pure number, and the derivative's velocity — are the identities $c=1$ and $h=1$, and no symbol stands for them.
 
@@ -197,7 +197,7 @@ A functional rather than a function. $\mathcal L(r)$ depends on the fields and t
 $$
 \frac{\delta S}{\delta\tilde{Ξ}(r)}
 =\frac{\partial\mathcal L}{\partial\tilde{Ξ}}
--\sum_{\mu}\varepsilon_{\mu}\frac{\partial}{\partial r_{\mu}}\frac{\partial\mathcal L}{\partial\bigl(\partial\tilde{Ξ}/\partial r_{\mu}\bigr)}
+-\sum_{\imath}\varepsilon_{\imath}\frac{\partial}{\partial r_{\imath}}\frac{\partial\mathcal L}{\partial\bigl(\partial\tilde{Ξ}/\partial r_{\imath}\bigr)}
 =0 .
 $$
 
@@ -211,10 +211,10 @@ What the integral does not add. No parameter, because the integral is linear and
 
 ## Boundary Terms, the Theta Angle and the Zero of the Action
 
-A total derivative integrates to a surface term. For any vector $V_\mu$ — the weight riding on the contraction —
+A total derivative integrates to a surface term. For any vector $V_\imath$ — the weight riding on the contraction —
 
 $$
-\int_{\Omega}d^{4}r_{\Phi}\,\sum_{\mu}\varepsilon_{\mu}\frac{\partial V_\mu}{\partial r_{\mu}}=\oint_{\partial\Omega}\sum_{\mu}\varepsilon_{\mu}d\Sigma_\mu\,V_\mu ,
+\int_{\Omega}d^{4}r_{\Phi}\,\sum_{\imath}\varepsilon_{\imath}\frac{\partial V_\imath}{\partial r_{\imath}}=\oint_{\partial\Omega}\sum_{\imath}\varepsilon_{\imath}d\Sigma_\imath\,V_\imath ,
 $$
 
 so a term that is a total derivative contributes nothing to the equations of motion in the interior and contributes a boundary term to the action. The density is truncated at dimension four and counts no total derivative as a separate block, and this is the reason: such a term adds no piece to the physics of the interior. The action is where the exclusion becomes visible as a boundary condition rather than as a deletion.
@@ -223,14 +223,14 @@ The one parameter outside the five blocks is a property of the integral. The vac
 
 $$
 \mathcal L_\theta=\theta_{\mathrm{QCD}}\,\frac{g_s^{2}}{32\pi^{2}}
-\sum_{a,\mu,\nu}\varepsilon_{\mu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu},
+\sum_{a,\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath},
 $$
 
-and the density is a total derivative, $\sum_{\mu,\nu}\varepsilon_{\mu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}=\sum_{\mu}\varepsilon_{\mu}\frac{\partial K_{a,\mu}}{\partial r_{\mu}}$. So it is absent as a separate local term, and present as a parameter. **But its integral need not vanish.** On a finite-action configuration the integral of the topological density is a count of quanta of action, the instanton number, so in the standard normalisation
+and the density is a total derivative, $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}=\sum_{\imath}\varepsilon_{\imath}\frac{\partial K_{a,\imath}}{\partial r_{\imath}}$. So it is absent as a separate local term, and present as a parameter. **But its integral need not vanish.** On a finite-action configuration the integral of the topological density is a count of quanta of action, the instanton number, so in the standard normalisation
 
 $$
 \int_{\Omega}d^{4}r_{\Phi}\;\frac{g_s^{2}}{32\pi^{2}}
-\sum_{a,\mu,\nu}\varepsilon_{\mu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}=\frac{n}{2\pi},
+\sum_{a,\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}=\frac{n}{2\pi},
 \qquad
 S_\theta=\frac{1}{2\pi}\,\theta_{\mathrm{QCD}}\,n .
 $$
@@ -239,7 +239,7 @@ The constant of action is $1$, the phase is $e^{2\pi iS_\theta}=e^{i\theta_{\mat
 
 The zero of the action is not fixed by the density. Adding a constant $\Lambda$ to $\mathcal L$ changes the action by $\Lambda\int_{\Omega}d^{4}r_{\Phi}$ and changes no equation of motion. The density's enumeration does not contain such a term, because the term is built from no field. In flat space the constant is a convention for the zero of energy; coupled to gravity it is the cosmological constant and it gravitates. [Minimal Coupling and the Total Action](minimal-coupling-and-the-total-action-with-the-standard-model.html) gives the ledger of what the frame does and does not fix. So "the complete action" means complete at dimension four in the fields, and not complete in the zero.
 
-**Gauge fixing and ghosts.** The density is written in unitary gauge and contains neither a fixing term nor a ghost. An action used in a path integral is usually written in a covariant gauge, with a fixing term $-\frac{1}{2\zeta}\bigl(\sum_{\mu}\varepsilon_{\mu}\frac{\partial A_{a,\mu}}{\partial r_{\mu}}\bigr)^{2}$ and a ghost term $-\sum_{\mu}\varepsilon_{\mu}\frac{\partial}{\partial r_{\mu}}\bigl(\bar c_aD_\mu c_a\bigr)$. These are not blocks of the physical density: they are the price of a gauge in which the propagator exists. The fixing makes the quadratic form invertible, and the ghost loop cancels the contribution of the two unphysical polarisations of the connection, so that no unphysical state and no physical block is added. Nothing cancels a term of the density: what cancels is a degree of freedom. The choice of unitary gauge is available here and not above $M_{\mathrm{VR}}$, because a broken phase has a physical field basis and an unbroken one has none, which is why the PMEFT action carries a fixing and its ghosts and this one does not.
+**Gauge fixing and ghosts.** The density is written in unitary gauge and contains neither a fixing term nor a ghost. An action used in a path integral is usually written in a covariant gauge, with a fixing term $-\frac{1}{2\zeta}\bigl(\sum_{\imath}\varepsilon_{\imath}\frac{\partial A_{a,\imath}}{\partial r_{\imath}}\bigr)^{2}$ and a ghost term $-\sum_{\imath}\varepsilon_{\imath}\frac{\partial}{\partial r_{\imath}}\bigl(\bar c_aD_\imath c_a\bigr)$. These are not blocks of the physical density: they are the price of a gauge in which the propagator exists. The fixing makes the quadratic form invertible, and the ghost loop cancels the contribution of the two unphysical polarisations of the connection, so that no unphysical state and no physical block is added. Nothing cancels a term of the density: what cancels is a degree of freedom. The choice of unitary gauge is available here and not above $M_{\mathrm{VR}}$, because a broken phase has a physical field basis and an unbroken one has none, which is why the PMEFT action carries a fixing and its ghosts and this one does not.
 
 ## The Action Written in the Connection Alone
 
@@ -252,30 +252,30 @@ integral of a bounded region does not annihilate but the integral of the whole d
 $\mathrm{SU}(2)_L$ no such form exists: the cubic and quartic pieces are not total derivatives, so the action written
 in the connection alone is the integral of three pieces and not the integral of $A\,\mathcal K\,A$. This is the
 sharpest statement of what separates the factors, and it is invisible in the curvature writing, where
-$-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu}$ reads the same for all three.
+$-\tfrac14\sum_a\sum_{\imath\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ reads the same for all three.
 
 **The Abelian factor, integrated by parts.**
 
 $$
--\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu}
-=\tfrac12\sum_{\mu}\varepsilon_{\mu}B_{\mu}
-\Bigl(\Box_\Phi B_{\mu}-\frac{\partial d_B}{\partial r_{\mu}}\Bigr)
-+\sum_{\mu}\varepsilon_{\mu}\frac{\partial X_{\mu}}{\partial r_{\mu}},
+-\tfrac14\sum_{\imath\jmath}B_{\imath\jmath}B_{\imath\jmath}
+=\tfrac12\sum_{\imath}\varepsilon_{\imath}B_{\imath}
+\Bigl(\Box_\Phi B_{\imath}-\frac{\partial d_B}{\partial r_{\imath}}\Bigr)
++\sum_{\imath}\varepsilon_{\imath}\frac{\partial X_{\imath}}{\partial r_{\imath}},
 \qquad
-d_B=\sum_{\mu}\varepsilon_{\mu}\frac{\partial B_{\mu}}{\partial r_{\mu}},
+d_B=\sum_{\imath}\varepsilon_{\imath}\frac{\partial B_{\imath}}{\partial r_{\imath}},
 $$
 
-with $X_{\mu}$ a local quadratic expression in $B$ whose form is not needed, and with
-$\Box_\Phi=\sum_{\mu}\varepsilon_{\mu}\frac{\partial^2}{\partial r_{\mu}\partial r_{\mu}}$ the scalar wave operator
+with $X_{\imath}$ a local quadratic expression in $B$ whose form is not needed, and with
+$\Box_\Phi=\sum_{\imath}\varepsilon_{\imath}\frac{\partial^2}{\partial r_{\imath}\partial r_{\imath}}$ the scalar wave operator
 of the frame. The bracket is the action of one operator on the connection,
 
 $$
-\mathcal K_{\mu\nu}=\delta_{\mu\nu}\Box_\Phi-\frac{\partial^2}{\partial r_{\mu}\partial r_{\nu}},
+\mathcal K_{\imath\jmath}=\delta_{\imath\jmath}\Box_\Phi-\frac{\partial^2}{\partial r_{\imath}\partial r_{\jmath}},
 $$
 
-so that the density of the Abelian factor is $\tfrac12\sum_{\mu}\varepsilon_{\mu}B_{\mu}\,\mathcal K_{\mu\nu}B_{\nu}$
+so that the density of the Abelian factor is $\tfrac12\sum_{\imath}\varepsilon_{\imath}B_{\imath}\,\mathcal K_{\imath\jmath}B_{\jmath}$
 up to the total derivative. The operator is the transverse projector: in momentum space it multiplies by
-$q^{2}\delta_{\mu\nu}-q_{\mu}q_{\nu}$, up to the overall sign the transform carries, and that matrix annihilates the
+$q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath}$, up to the overall sign the transform carries, and that matrix annihilates the
 wavevector $q$ itself. Its singularity is not a defect of the writing. It is the statement of the gauge redundancy: the
 density is flat along the direction in which the symmetry moves the connection, so no term of the density can depend on
 that direction, and the quadratic form cannot be inverted on it.
@@ -283,18 +283,18 @@ that direction, and the quadratic form cannot be inverted on it.
 **The equation, and current conservation as integrability.** The stationarity condition in the connection is
 
 $$
-\mathcal K_{\mu\nu}B_{\mu}=J_{\nu},
+\mathcal K_{\imath\jmath}B_{\imath}=J_{\jmath},
 \qquad\text{that is}\qquad
-\sum_{\mu}\varepsilon_{\mu}\Bigl(\frac{\partial^{2}B_{\nu}}{\partial r_{\mu}\partial r_{\mu}}
--\frac{\partial^{2}B_{\mu}}{\partial r_{\mu}\partial r_{\nu}}\Bigr)=J_{\nu},
+\sum_{\imath}\varepsilon_{\imath}\Bigl(\frac{\partial^{2}B_{\jmath}}{\partial r_{\imath}\partial r_{\imath}}
+-\frac{\partial^{2}B_{\imath}}{\partial r_{\imath}\partial r_{\jmath}}\Bigr)=J_{\jmath},
 $$
 
 with the overall coefficient of the block absorbed into the source. Contract with
-$\sum_{\nu}\varepsilon_{\nu}\frac{\partial}{\partial r_{\nu}}$. The left side vanishes identically, because the
+$\sum_\jmath\varepsilon_{\jmath}\frac{\partial}{\partial r_{\jmath}}$. The left side vanishes identically, because the
 operator is transverse, and what remains is
 
 $$
-\sum_{\nu}\varepsilon_{\nu}\frac{\partial J_{\nu}}{\partial r_{\nu}}=0 .
+\sum_\jmath\varepsilon_{\jmath}\frac{\partial J_{\jmath}}{\partial r_{\jmath}}=0 .
 $$
 
 **Current conservation is therefore not an extra axiom in this writing; it is the integrability condition of the
@@ -303,9 +303,9 @@ kernel is the gradient. In the curvature writing the same fact appears as two: t
 definition, and the conservation of the current, which is a separate statement. In the connection writing it is one
 fact, and the one fact is the reason the theory could be written this way at all.
 
-**The count of states, from the same matrix.** At $q^{2}=0$ the matrix is $-q_{\mu}q_{\nu}$: rank one, kernel of
+**The count of states, from the same matrix.** At $q^{2}=0$ the matrix is $-q_{\imath}q_{\jmath}$: rank one, kernel of
 dimension three, and the wavevector lies in the kernel because $q^{2}=0$ there. The physical count is $3-1=2$, the two
-polarisations of the massless vector. Add a mass term and the matrix becomes $q^{2}\delta_{\mu\nu}-q_{\mu}q_{\nu}-\mu^{2}\delta_{\mu\nu}$;
+polarisations of the massless vector. Add a mass term and the matrix becomes $q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath}-\mu^{2}\delta_{\imath\jmath}$;
 at $q^{2}=\mu^{2}$ its eigenvalues are $(0,0,0,-\mu^{2})$, the kernel is again three-dimensional, the condition on the
 connection is again that it be transverse, but the wavevector is no longer in the kernel because $q^{2}=\mu^{2}\ne0$.
 The count is $3-0=3$. Both statements are exact integers, and both were computed; the table below gives the residuals.
@@ -329,12 +329,12 @@ measured against.
 | non-Abelian expansion, exact pointwise | curvature square versus kinetic $+$ cubic $+$ quartic, $\mathrm{SU}(2)$, smooth random fields on a $24^{3}$ periodic grid | $1.6\times10^{-16}$ relative |
 | non-Abelian expansion, abstract | the same identity with independent random connection and gradient, coupling in $[0.3,2]$, fifty configurations | $5.7\times10^{-14}$ absolute |
 | Abelian, level two | $-\tfrac14\sum B^{2}$ versus $-\tfrac12\sum(\partial B)^{2}+\tfrac12\sum(\partial B)(\partial B)^{\mathsf T}$ | $3.6\times10^{-14}$ absolute |
-| Abelian, level three | $\int\mathcal L_B$ versus $\int\tfrac12\sum_{\mu}\varepsilon_{\mu}B_{\mu}\mathcal K_{\mu\nu}B_{\nu}$ | $0.0$, machine zero |
+| Abelian, level three | $\int\mathcal L_B$ versus $\int\tfrac12\sum_{\imath}\varepsilon_{\imath}B_{\imath}\mathcal K_{\imath\jmath}B_{\jmath}$ | $0.0$, machine zero |
 | invariance of the curvature form | exact finite transformation $B\mapsto UBU^\dagger+\tfrac{i}{g}U\partial U^\dagger$, $\mathrm{SU}(2)$, parameter up to $1$ | $9\times10^{-15}$ relative |
-| topological identity, Abelian | $\sum_{\mu\nu\rho\sigma}\varepsilon_{\mu\nu\rho\sigma}B_{\mu\nu}B_{\rho\sigma}$ versus $2\sum_{\mu}\varepsilon_{\mu}\frac{\partial K_{\mu}}{\partial r_{\mu}}$ | exact, ratio $2$ |
-| topological identity, non-Abelian | the same identity for $\mathrm{SU}(2)$ with $K_{a,\mu}=2\sum\varepsilon(G_{a,\nu}\partial_\rho G_{a,\sigma}+\tfrac{g_s}{3}f_{abc}G_{a,\nu}G_{b,\rho}G_{c,\sigma})$, $g_s=0.8$, $16^{4}$ grid | $4.3\times10^{-14}$ absolute |
-| Maxwell kernel | $q^{2}\delta_{\mu\nu}-q_{\mu}q_{\nu}$ at $q^{2}=0$: rank $1$, kernel $3$, $q$ in the kernel | exact integers |
-| Proca kernel | the same plus $-\mu^{2}\delta_{\mu\nu}$ at $q^{2}=\mu^{2}$: eigenvalues $(0,0,0,-\mu^{2})$, kernel $3$, $q$ not in the kernel | exact integers |
+| topological identity, Abelian | $\sum_{\imath\jmath\rho\sigma}\varepsilon_{\imath\jmath\rho\sigma}B_{\imath\jmath}B_{\rho\sigma}$ versus $2\sum_{\imath}\varepsilon_{\imath}\frac{\partial K_{\imath}}{\partial r_{\imath}}$ | exact, ratio $2$ |
+| topological identity, non-Abelian | the same identity for $\mathrm{SU}(2)$ with $K_{a,\imath}=2\sum\varepsilon(G_{a,\jmath}\partial_\rho G_{a,\sigma}+\tfrac{g_s}{3}f_{abc}G_{a,\jmath}G_{b,\rho}G_{c,\sigma})$, $g_s=0.8$, $16^{4}$ grid | $4.3\times10^{-14}$ absolute |
+| Maxwell kernel | $q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath}$ at $q^{2}=0$: rank $1$, kernel $3$, $q$ in the kernel | exact integers |
+| Proca kernel | the same plus $-\mu^{2}\delta_{\imath\jmath}$ at $q^{2}=\mu^{2}$: eigenvalues $(0,0,0,-\mu^{2})$, kernel $3$, $q$ not in the kernel | exact integers |
 
 **What the checks do not cover.** They are algebraic checks of identities and of counts. They are not a verification
 that the Standard Model is the theory of nature and not a computation of any amplitude. The identity between the two
@@ -370,7 +370,7 @@ The integral distributes over the five blocks and changes nothing inside them.
 | Block | In the density | In the action | Why the block is the same |
 |---|---|---|---|
 | $\mathcal L_{1}$ | gauge kinetic and the six gauge self-interactions | $S_{1}$ | the integral of a curvature term is the same curvature term integrated |
-| $\mathcal L_{1/2}$ | fermion kinetic with gauge interactions inside $D_\mu$ | $S_{1/2}$ | the covariant derivative is untouched by the spacetime integral |
+| $\mathcal L_{1/2}$ | fermion kinetic with gauge interactions inside $D_\imath$ | $S_{1/2}$ | the covariant derivative is untouched by the spacetime integral |
 | $\mathcal L_{0}$ | Higgs kinetic, vector masses and potential | $S_{0}$ | the $(v+h)^2$ squares are untouched |
 | $\mathcal L_{1/2\otimes0}$ | the chiral Yukawa couplings | $S_{1/2\otimes0}$ | the Yukawa matrix and its h.c. are untouched |
 | $\mathcal L_{1,\mathrm{top}}$ | $\theta_{\mathrm{QCD}}$ density | $S_{1,\mathrm{top}}$ | the total derivative integrates to a surface term |
@@ -390,7 +390,7 @@ The invariance remark. The density before a gauge is fixed is a gauge scalar: a 
 
 **3. The invariance check.** The density before a gauge is fixed is a gauge scalar: a gauge transformation is a field redefinition at each point and leaves it unchanged, and the integral over a region with a fixed metric is a scalar because the measure is invariant. The display is written after the gauge is fixed, in unitary gauge, so its gauge invariance is not manifest — it is one representative of the scalar and not the scalar itself. **Global symmetries integrate the same way**: a total derivative of a current integrates to a surface term, and that is Noether's theorem read as a statement about the action.
 
-**4. The boundary check.** Two densities that differ by $\sum_{\mu}\varepsilon_{\mu}\frac{\partial V_\mu}{\partial r_{\mu}}$ have the same equations of motion and different actions on a bounded region. So the action is the object that carries the boundary data, and the density is not. The theta angle is the case where the difference is a parameter rather than a nuisance.
+**4. The boundary check.** Two densities that differ by $\sum_{\imath}\varepsilon_{\imath}\frac{\partial V_\imath}{\partial r_{\imath}}$ have the same equations of motion and different actions on a bounded region. So the action is the object that carries the boundary data, and the density is not. The theta angle is the case where the difference is a parameter rather than a nuisance.
 
 **5. The reproduction check.** The action reproduces the density's own physics: the five blocks integrate to the Standard Model action whose vertices are those of the density, whose parameters are the nineteen, and whose zeroth-order term in the constant of action is the classical theory. The loop terms are the corrections, and they are ordered by the same unit that $S$ is measured in.
 
@@ -426,13 +426,13 @@ The density is the integrand and the action is the integral, and the difference 
 | $\int d^{4}r_{\Phi}\,\mathcal L$ | the integral of the density over a region, equal to $S$ |
 | $\tilde R_\Phi$ | the material four-position, $i r'_{t}\,e_t+\vec r_\Phi$, four lengths; $r'_{t}=t'$ is the temporal coordinate |
 | $r$ | the point the fields are read at, the four material coordinates the measure integrates; the label of a density $\mathcal L(r)$ and of a functional derivative |
-| $\frac{\partial f}{\partial r_{\mu}}$ | the derivative of $f$ against the material coordinate $\mu$ names, $r'_{t}$ or $r_{x},r_{y},r_{z}$; the index stands on $r$ and never on the $\partial$, $r_{t}$ is the length $r'_{t}$, and no compact $\partial_{\mu}$ is written |
-| $\delta_{\mu\nu}$, $\varepsilon$ | the unit metric, $(1,1,1,1)$, which raises nothing; and the plain weight, $(1,-1,-1,-1)$, a sign vector of the product that rides on a contraction |
+| $\frac{\partial f}{\partial r_{\imath}}$ | the derivative of $f$ against the material coordinate $\mu$ names, $r'_{t}$ or $r_{x},r_{y},r_{z}$; the index stands on $r$ and never on the $\partial$, $r_{t}$ is the length $r'_{t}$, and no compact $\partial_{\imath}$ is written |
+| $\delta_{\imath\jmath}$, $\varepsilon$ | the unit metric, $(1,1,1,1)$, which raises nothing; and the plain weight, $(1,-1,-1,-1)$, a sign vector of the product that rides on a contraction |
 | $\Omega$, $\partial\Omega$ | the integration region and its boundary |
-| $\mathcal K_{\mu\nu}$ | the operator of the Abelian factor, $\delta_{\mu\nu}\Box_\Phi-\frac{\partial^2}{\partial r_{\mu}\partial r_{\nu}}$, the transverse projector; singular, with the gradient in its kernel |
-| $d_B$ | the divergence $\sum_{\mu}\varepsilon_{\mu}\frac{\partial B_{\mu}}{\partial r_{\mu}}$ of the hypercharge connection |
-| $q_{\mu}$ | the components of a wavevector, the Fourier variable of the kernel count; the index names the direction of the mode |
-| $\mathcal L_{B,\mathrm{exp}}$ | the hypercharge block in the writing without field strengths, $-\tfrac12\sum_{\mu\nu}(\partial B)(\partial B)+\tfrac12\sum_{\mu\nu}(\partial B)(\partial B)^{\mathsf T}$ |
+| $\mathcal K_{\imath\jmath}$ | the operator of the Abelian factor, $\delta_{\imath\jmath}\Box_\Phi-\frac{\partial^2}{\partial r_{\imath}\partial r_{\jmath}}$, the transverse projector; singular, with the gradient in its kernel |
+| $d_B$ | the divergence $\sum_{\imath}\varepsilon_{\imath}\frac{\partial B_{\imath}}{\partial r_{\imath}}$ of the hypercharge connection |
+| $q_{\imath}$ | the components of a wavevector, the Fourier variable of the kernel count; the index names the direction of the mode |
+| $\mathcal L_{B,\mathrm{exp}}$ | the hypercharge block in the writing without field strengths, $-\tfrac12\sum_{\imath\jmath}(\partial B)(\partial B)+\tfrac12\sum_{\imath\jmath}(\partial B)(\partial B)^{\mathsf T}$ |
 | $\theta_{\mathrm{QCD}}$ | the vacuum angle, a parameter outside the five blocks |
 | $n$ | the instanton number, the integer that counts quanta of action in the integral of the topological density, $\int d^{4}r_{\Phi}\,\frac{g_s^{2}}{32\pi^{2}}\sum\varepsilon\varepsilon G\tilde G=\frac{n}{2\pi}$ |
 | $\Gamma$ | the effective action, $S+\frac{1}{2\pi}\Gamma_1+\cdots$ |

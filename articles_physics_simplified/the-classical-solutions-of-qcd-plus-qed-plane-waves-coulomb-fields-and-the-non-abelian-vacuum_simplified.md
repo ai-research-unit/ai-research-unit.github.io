@@ -8,7 +8,7 @@
 ## The Load-Bearing Ideas
 
 ### 1. Plane waves
-Photon: $\Box A_{\mu}=0$ in Lorenz gauge, with $A_\mu=\epsilon_\mu e^{-i\omega t+i\mathbf k\cdot\mathbf x}$ and $\omega=|\mathbf k|$, two transverse polarisations. Gluon: eight copies of the same linearised solution, giving sixteen states. Maxwell solutions superpose; Yang–Mills solutions do not because of the nonlinear term $g_sf_{abc}G_{b}G_{c}$.
+Photon: $\Box A_{\imath}=0$ in Lorenz gauge, with $A_\imath=\epsilon_\imath e^{-i\omega t+i\mathbf k\cdot\mathbf x}$ and $\omega=|\mathbf k|$, two transverse polarisations. Gluon: eight copies of the same linearised solution, giving sixteen states. Maxwell solutions superpose; Yang–Mills solutions do not because of the nonlinear term $g_sf_{abc}G_{b}G_{c}$.
 
 ### 2. Coulomb fields
 For a static point charge $Q_{\mathrm{tot}}$,
@@ -23,7 +23,7 @@ $$
 valid at short distance only; at long distance confinement replaces it.
 
 ### 3. Pure gauge and the non-abelian vacuum
-$G_{a,\mu}=\frac{i}{g_s}U^{-1}\partial_\mu U$ has zero curvature. For the abelian factor all such configurations connect to $A_\mu=0$ on $\mathbb R^4$ (trivial bundle, no theta angle). For $\mathrm{SU}(3)$ the map $U$ carries an integer winding number
+$G_{a,\imath}=\frac{i}{g_s}U^{-1}\partial_\imath U$ has zero curvature. For the abelian factor all such configurations connect to $A_\imath=0$ on $\mathbb R^4$ (trivial bundle, no theta angle). For $\mathrm{SU}(3)$ the map $U$ carries an integer winding number
 $$
 n[U]=\frac{1}{24\pi^2}\int d^3x\,\varepsilon_{ijk}\mathrm{Tr}\big[(U^{-1}\partial_iU)(U^{-1}\partial_jU)(U^{-1}\partial_kU)\big]\in\mathbb Z.
 $$
@@ -50,7 +50,7 @@ The full article contrasts the linear wave equation of the photon with the nonli
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** In the free limit the photon satisfies $\partial^2A_\nu-\partial_\nu\partial_{\mu} A_\mu=0$, which in Lorenz gauge reduces to $\partial^2A_\nu=0$ with two transverse polarisations. The gluon in the free limit satisfies the same wave equation for each colour component, but the non-abelian self-coupling makes the full equation nonlinear: a sum of plane waves is not a solution because the quadratic and cubic terms generate new harmonics.
+**Derivation snapshot.** In the free limit the photon satisfies $\partial^2A_\jmath-\partial_\jmath\partial_{\imath} A_\imath=0$, which in Lorenz gauge reduces to $\partial^2A_\jmath=0$ with two transverse polarisations. The gluon in the free limit satisfies the same wave equation for each colour component, but the non-abelian self-coupling makes the full equation nonlinear: a sum of plane waves is not a solution because the quadratic and cubic terms generate new harmonics.
 
 **Counting check.** The free photon has two transverse plane-wave polarisations; each of the eight gluon colour components also has two in the free limit, but the interacting gluon equation is nonlinear and does not superpose plane waves.
 

@@ -12,7 +12,7 @@ is zero, because the charge is zero.
 
 $$
 \phi=\sqrt{\rho}\,e^{2\pi\,iS},\qquad
-u_\mu=\frac{\partial_\mu S}{m}.
+u_\imath=\frac{\partial_\imath S}{m}.
 $$
 
 The field is a density and a velocity. The decomposition is exact for the free equations.
@@ -24,7 +24,7 @@ The scalar's Madelung chart, the Dirac field's frame chart and the vector's Proc
 ### 3. The continuity equation
 
 $$
-\partial_\mu(\rho u_\mu)=0 .
+\partial_\imath(\rho u_\imath)=0 .
 $$
 
 Each chart has a conserved current: the scalar current, the Dirac current and the Proca current.
@@ -32,7 +32,7 @@ Each chart has a conserved current: the scalar current, the Dirac current and th
 ### 4. The Euler equation
 
 $$
-u_\mu\partial_\mu u_\nu=0
+u_\imath\partial_\imath u_\jmath=0
 $$
 
 for a plane wave; the scalar carries the quantum potential, the others do not.
@@ -46,7 +46,7 @@ The fluid's stress is the field's stress, and it is conserved line by line.
 The scalar's vorticity is zero; the vector's is the field strength:
 
 $$
-\omega_{\mu\nu}=\partial_\mu u_\nu-\partial_\nu u_\mu=F_{\mu\nu}.
+\omega_{\imath\jmath}=\partial_\imath u_\jmath-\partial_\jmath u_\imath=F_{\imath\jmath}.
 $$
 
 ### 7. No source
@@ -69,7 +69,7 @@ It does not add a collision term, a viscosity or a source. It writes the free ch
 ## The Checks
 
 The continuity check: the divergence. The Euler check: the acceleration. The stress check: the conservation. The
-vorticity check: zero or $F_{\mu\nu}$. The source check: zero.
+vorticity check: zero or $F_{\imath\jmath}$. The source check: zero.
 
 
 The three charts are the three faces of one free layer.

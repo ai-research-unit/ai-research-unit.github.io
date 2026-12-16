@@ -374,7 +374,7 @@ The picture belongs to the frame: *how mixed* is a verdict on the slice, exactly
 
 ### The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics
 
-**The congruence is literally a Lorentz transformation, of the four-vector $(2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi,\ \vec s_\Psi)$.** With $c=\cosh\theta$ and $s=\sinh\theta$, a boost along the unit axis $\vec u$ acts by
+**The congruence is literally a Lorentz transformation of the informational element, written with the coordinate list $(2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi,\ \vec s_\Psi)$ attached to it.** With $c=\cosh\theta$ and $s=\sinh\theta$, a boost along the unit axis $\vec u$ acts by
 
 $$
 2\,\mathrm{Sc}\mapsto c\,(2\,\mathrm{Sc})+s\,(\vec s_\Psi\cdot\vec u),\qquad
@@ -382,9 +382,9 @@ $$
 \vec s_{\Psi\perp}\mapsto\vec s_{\Psi\perp} ,
 $$
 
-which is the boost of the material sector with the momentum replaced by the state's own four-vector. Verified to $8.9\times10^{-16}$ on a hundred draws. So the reversible group of the informational sector is the Lorentz group, and it is one group on both sides — which is not surprising, since there is one norm.
+which is the boost of the material sector with the momentum replaced by the state's own informational element. Verified to $8.9\times10^{-16}$ on a hundred draws. So the reversible group of the informational sector is the Lorentz group, and it is one group on both sides — which is not surprising, since there is one norm.
 
-**What differs is the space it acts on, and that is the whole of the qualification.** On $\mathbb{B}_{\Phi}$ it acts on Minkowski space by linear maps. On $\mathbb{B}_{\Psi}$ it acts on the ball by projective maps, and there it is the isometry group of hyperbolic three-space in the Klein model: hyperbolic distances are preserved to $1.4\times10^{-15}$. The ball is not spacetime, and a congruence is not a motion of a state through spacetime.
+**What differs is the space it acts on, and that is the whole of the qualification.** On $\mathbb{B}_{\Phi}$ it acts on material-sector elements by linear maps. On $\mathbb{B}_{\Psi}$ it acts on the ball by projective maps, and there it is the isometry group of hyperbolic three-space in the Klein model: hyperbolic distances are preserved to $1.4\times10^{-15}$. The ball is not spacetime, and a congruence is not a motion of a state through spacetime.
 
 **Two readings that follow from the misreading must be refused.**
 
@@ -883,7 +883,7 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 
 | the article | what it would establish | where it goes | state |
 | --- | --- | --- | --- |
-| *The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics* | the four-vector $(2\,\mathrm{Sc},\vec s_\Psi)$; the Lorentz action as the isometry group of the Klein ball; the failure on the Bures hemisphere; the non-invariance of the sliced entropy; the Wigner angle on the informational side | *Biquaternion Universe Relativity* › *The Lorentz Transformation on the Informational Sector* › *Observables, states and forms* | **written:** `articles_physics/the-lorentz-group-on-the-bloch-ball.md` |
+| *The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics* | the coordinate list $(2\,\mathrm{Sc},\vec s_\Psi)$ attached to the informational element; the Lorentz action as the isometry group of the Klein ball; the failure on the Bures hemisphere; the non-invariance of the sliced entropy; the Wigner angle on the informational side | *Biquaternion Universe Relativity* › *The Lorentz Transformation on the Informational Sector* › *Observables, states and forms* | **written:** `articles_physics/the-lorentz-group-on-the-bloch-ball.md` |
 | *Bures Isometries of the Bloch Ball: Rotations, the Slice and the Conformal Boundary* | the polar split $U=LR$: $R$ unitary and Bures-isometric, $L$ Hermitian and Bures-distorting; trace preservation as the dividing line, so the three-way equivalence of Bures isometry, slice preservation and unitarity; the pole moving, the purity order reversing, the third law invisible and the conformal class surviving | *Biquaternion Universe Relativity* › *The Lorentz Transformation on the Informational Sector* › *Observables, states and forms*, after *The Lorentz Group on the Bloch Ball* | **written:** `articles_physics/bures-isometries-of-the-bloch-ball.md` |
 | *The Wigner Angle of Two Boosts: Closed Form, Axis and Composition* | the closed form for $\Omega$; the axis $\pm\vec u_1\times\vec u_2$; that the number is shared because it is a property of $\mathbb{B}$; the gyrogroup reading | *Biquaternion Universe Relativity* › *The Lorentz Transformation* › *The decompositions and the kinds of transformation* | **written:** `articles_physics/the-wigner-angle-of-two-boosts.md` |
 | *The Gibbs Path Is Not a Group Orbit* | thermalisation excluded from the reversible group; the channel as the only possible generator; a thermodynamics of states rather than of motions | *Biquaternion Universe Relativity* › *The Lorentz Transformation on the Informational Sector* › *Thermality* | **written:** `articles_physics/the-gibbs-path-is-not-a-group-orbit.md` |

@@ -51,7 +51,7 @@ with $q_{kl}:=\rho_k-\rho_l$ the pair's charge, ordered so that $q_{lk}=-q_{kl}$
 
 ### 4. The abelian cancellation fails, and the residue needs three species
 
-The abelian Lorentz force is a cancellation of second derivatives and the non-abelian force is the failure of that cancellation: there the antisymmetrised Hessian $\partial_{[\nu}\partial_{\mu]}S=0$ *is* the cancellation, while here
+The abelian Lorentz force is a cancellation of second derivatives and the non-abelian force is the failure of that cancellation: there the antisymmetrised Hessian $\partial_{[\jmath}\partial_{\imath]}S=0$ *is* the cancellation, while here
 
 $$
 \bigl[D_{\jmath},D_{\imath}\bigr]\Xi=-ig_4\bigl[\mathbb{F}_{\jmath\imath},\Xi\bigr],
@@ -80,7 +80,7 @@ check H's $9.2\times10^{-16}$ — the force term is the curvature acting, and in
 ### 6. The two Wong terms, in two sectors
 
 $$
-m\frac{dv_{\mu}}{d\tau}=g\sum_a\sum_{\nu}\varepsilon_{\nu}F_{a,\mu\nu}q_av_{\nu},\qquad \frac{dq_a}{d\tau}=-g\sum_{b,c}f_{abc}\sum_{\mu}\varepsilon_{\mu}v_{\mu}A_{b,\mu}q_c,
+m\frac{dv_{\imath}}{d\tau}=g\sum_a\sum_\jmath\varepsilon_{\jmath}F_{a,\imath\jmath}q_av_{\jmath},\qquad \frac{dq_a}{d\tau}=-g\sum_{b,c}f_{abc}\sum_{\imath}\varepsilon_{\imath}v_{\imath}A_{b,\imath}q_c,
 $$
 
 the first a force with a curvature, a charge and a velocity, the second the charge's precession, the statement that the charge is parallel-transported — both the equations of a probe, and the primordial fluid is not a probe, so the comparison is object by object. The fluid has the first as the commutator term with the pair label as the charge, with four named differences: the field is the fluid's own, not a background's; the charge is not conserved, $q_{kl}$ vanishing at a crossing and obeying no conservation equation; the velocity is not a vector but internal; and the deepest, the object acted on is a matrix, so the output is a matrix and the force is a commutator and not a pairing — forced by what the charge is rather than chosen. The fluid has the second in the fundamental and not the adjoint: the pair's charge is carried by the frame's column $U_{\mathrm{frm},kl}$, the frame is parallel-transported, so along a flow the pair label is rotated by the connection — Wong's second equation with the adjoint action replaced by the fundamental, because the label lives in the $\mathbf{4}$. The adjoint version exists too, on the vorticity, whose equation's middle term $-g_4f_{abc}A_{b,\imath}F_{c,\imath\jmath}$ is Wong's structure with the vorticity as the charge.

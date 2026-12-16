@@ -14,7 +14,7 @@ A contraction takes two objects and returns one with fewer indices; at the matri
 | coupling | the object acted on | the operation | what it consumes | the result |
 |---|---|---|---|---|
 | Wong's equations | a charge $Q$ in the algebra | $\langle Q,\mathbb{F}(u)\rangle$, the trace pairing | one algebra index from each factor | a covector force |
-| the classical spinning particle | an internal two-form $S_{\mu\nu}$ | $\tfrac12\sum_{\mu,\nu}\varepsilon_{\mu}\varepsilon_{\nu}S_{\mu\nu}\mathbb{F}_{\mu\nu}$ | two spacetime indices from each factor | a scalar coupling |
+| the classical spinning particle | an internal two-form $S_{\imath\jmath}$ | $\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}S_{\imath\jmath}\mathbb{F}_{\imath\jmath}$ | two spacetime indices from each factor | a scalar coupling |
 | the matrix rung | the pair momentum $\Pi_{\imath}$ | $[\mathbb{F},\Pi_{\imath}]$ | nothing | a matrix-valued source |
 
 The classification is general; what this article works is the rung where the first two are unavailable, because that is where the classification has content. At the scalar and Proca rungs the force is a contraction of the field strength with the velocity, with the Proca rung adding a second contraction of the same kind; at the Dirac rung the same contraction with the spin tensor in place of one velocity factor; at the matrix rung the object must return matrix-valued, so the contraction cannot be used. This does not say the lower rungs' forces are the matrix one's limit — they are not, and a two-density truncation reproduces the abelian force law exactly and the non-abelian one not at all; it says the slot has a different filler at each rung, forced by what the balance must return.

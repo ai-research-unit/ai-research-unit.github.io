@@ -8,9 +8,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **Claim.** The Bargmann–Michel–Telegdi equation is $dS/d\tau=0$ when the field strength vanishes. The spin is one constant vector along a straight world line, helicity is conserved exactly, and the precession the slot is named for has nothing to act on. The corner prints zero — not a small frequency, a zero one.
 
 $$
-\boxed{\;\frac{\mathrm dS_{\mu}}{\mathrm d\tau}
-=\frac{e}{m}\left[\frac g2 F_{\mu\nu}S_\nu+\left(\frac g2-1\right)u_{\mu}
-\left(S_{\nu\lambda}F_{\nu\lambda}\right)\right]=0
+\boxed{\;\frac{\mathrm dS_{\imath}}{\mathrm d\tau}
+=\frac{e}{m}\left[\frac g2 F_{\imath\jmath}S_\jmath+\left(\frac g2-1\right)u_{\imath}
+\left(S_{\jmath\lambda}F_{\jmath\lambda}\right)\right]=0
 \quad\text{when}\ F=0.\;}
 $$
 
@@ -19,16 +19,16 @@ $$
 ### 1. The trajectory is straight
 
 $$
-\frac{\mathrm dp_{\mu}}{\mathrm d\tau}=eF_{\mu\nu}u_\nu=0
+\frac{\mathrm dp_{\imath}}{\mathrm d\tau}=eF_{\imath\jmath}u_\jmath=0
 \quad\Longrightarrow\quad
-x_{\mu}(\tau)=x_{\mu,0}+u_{\mu}\tau .
+x_{\imath}(\tau)=x_{\imath,0}+u_{\imath}\tau .
 $$
 
 With no force the momentum and the velocity are constant, and the world line is a straight line in an inertial frame.
 
 ### 2. Both BMT structures carry the field
 
-One structure multiplies $F_{\mu\nu}S_\nu$, the other multiplies $u_{\mu}S_{\nu\lambda}F_{\nu\lambda}$. At $F=0$ both are zero, so the equation is homogeneous and its solution is a constant vector. The value of $g$ is irrelevant: a coupling times zero is zero for every $g$.
+One structure multiplies $F_{\imath\jmath}S_\jmath$, the other multiplies $u_{\imath}S_{\jmath\lambda}F_{\jmath\lambda}$. At $F=0$ both are zero, so the equation is homogeneous and its solution is a constant vector. The value of $g$ is irrelevant: a coupling times zero is zero for every $g$.
 
 ### 3. The constraint and the helicity survive
 
@@ -55,7 +55,7 @@ Every entry is a whole effect, not a correction. The corner removes the field an
 
 ### 5. Where the equation comes from
 
-The BMT equation is the semiclassical limit of the Dirac equation: the spin's evolution is the commutator of the spin with the interaction Hamiltonian. The interaction Hamiltonian is the vertex $e\sum_\mu\varepsilon_\mu\bar\psi\mathbf{g}_\mu\psi A_\mu$, and the ray deleted it. With the vertex gone the spin commutes with the free Hamiltonian, and a conserved operator's expectation value is constant.
+The BMT equation is the semiclassical limit of the Dirac equation: the spin's evolution is the commutator of the spin with the interaction Hamiltonian. The interaction Hamiltonian is the vertex $e\sum_\imath\varepsilon_\imath\bar\psi\mathbf{g}_\imath\psi A_\imath$, and the ray deleted it. With the vertex gone the spin commutes with the free Hamiltonian, and a conserved operator's expectation value is constant.
 
 ### 6. What this costs the slot
 
@@ -64,12 +64,12 @@ The slot is named for a force on a trajectory and for the spin's response. The l
 ### 7. A flat connection has a trivial holonomy
 
 $$
-\frac{\mathrm dS_{\mu}}{\mathrm d\tau}
-=\frac{e}{m}\left[\frac{g}{2}F_{\mu\nu}S_{\nu}
-+\left(\frac{g}{2}-1\right)u_{\mu}\left(S_{\alpha}F_{\alpha\beta}u_{\beta}\right)\right],
+\frac{\mathrm dS_{\imath}}{\mathrm d\tau}
+=\frac{e}{m}\left[\frac{g}{2}F_{\imath\jmath}S_{\jmath}
++\left(\frac{g}{2}-1\right)u_{\imath}\left(S_{\alpha}F_{\alpha\beta}u_{\beta}\right)\right],
 $$
 
-and every term on the right carries $F$. At $F=0$ the equation is $\mathrm dS_{\mu}/\mathrm d\tau=0$ exactly.
+and every term on the right carries $F$. At $F=0$ the equation is $\mathrm dS_{\imath}/\mathrm d\tau=0$ exactly.
 
 A transport law is the holonomy of a connection, and the layer's connection is flat, so every holonomy is the
 identity. Both terms vanish together: Larmor and Thomas are the same order in $F$, and the corner removes them as one

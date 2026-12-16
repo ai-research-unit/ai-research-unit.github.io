@@ -14,7 +14,7 @@ parent and ten here. Row $5$ is deleted and nothing else moves.
 
 | field | representation | real components | mass above $M_{\mathrm{VR}}$ |
 |---|---|---|---|
-| connection $A_{\mu}$ | adjoint $\mathbf{15}$ | $15$ | $0$ |
+| connection $A_{\imath}$ | adjoint $\mathbf{15}$ | $15$ | $0$ |
 | Weyl fields $\xi$, $\bar\xi$ | $\mathbf4\oplus\bar{\mathbf4}$ | $8$ fields, $16$ states | $0$ |
 | scalar $\Xi$ | $\mathbf{16}=\mathbf{15}\oplus\mathbf{1}$ | $16$ | $\mu_{\Xi}$ on all sixteen |
 

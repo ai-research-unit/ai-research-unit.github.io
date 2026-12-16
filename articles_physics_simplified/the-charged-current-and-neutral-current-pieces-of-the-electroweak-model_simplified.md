@@ -7,9 +7,9 @@
 
 ## The Load-Bearing Ideas
 
-1. **Photon:** $e\sum_\mu\varepsilon_\mu A_\mu\sum_f n_fQ_f\bar f\mathbf{g}_\mu f$, purely vector; $n_f=3$ for quarks and $1$ for leptons.
-2. **Charged current:** $(g/\sqrt2)(W_{+,\mu} J_{W,+,\mu}+\mathrm{h.c.})$, left-handed only, with $V_{\mathrm{CKM}}$ in the quark sector and no mixing in the minimal leptonic sector.
-3. **Neutral current:** $(g/\cos\theta_W)\sum_\mu\varepsilon_\mu Z_\mu\sum_f n_f\bar f\mathbf{g}_\mu(T_3P_L-Q\sin^2\theta_W)f$, diagonal in flavour and chirality-preserving; $g_L=T_3-Q\sin^2\theta_W$, $g_R=-Q\sin^2\theta_W$.
+1. **Photon:** $e\sum_\imath\varepsilon_\imath A_\imath\sum_f n_fQ_f\bar f\mathbf{g}_\imath f$, purely vector; $n_f=3$ for quarks and $1$ for leptons.
+2. **Charged current:** $(g/\sqrt2)(W_{+,\imath} J_{W,+,\imath}+\mathrm{h.c.})$, left-handed only, with $V_{\mathrm{CKM}}$ in the quark sector and no mixing in the minimal leptonic sector.
+3. **Neutral current:** $(g/\cos\theta_W)\sum_\imath\varepsilon_\imath Z_\imath\sum_f n_f\bar f\mathbf{g}_\imath(T_3P_L-Q\sin^2\theta_W)f$, diagonal in flavour and chirality-preserving; $g_L=T_3-Q\sin^2\theta_W$, $g_R=-Q\sin^2\theta_W$.
 4. **Flavour structure:** the same rotations cancel in the neutral current, so there is no tree-level flavour-changing neutral current; they leave $V_{\mathrm{CKM}}$ in the charged current.
 5. **Colour:** quarks enter every current as three identical copies; there is no colour generator, colour exchange or colour average.
 

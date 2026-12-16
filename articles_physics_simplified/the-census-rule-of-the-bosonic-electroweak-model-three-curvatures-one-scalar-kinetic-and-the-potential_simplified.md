@@ -10,7 +10,7 @@
 
 ## The Load-Bearing Ideas
 
-1. **Three curvature terms.** $-\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}$, $-\tfrac14Z_{\mu\nu}Z_{\mu\nu}$, $-\tfrac14F_{\mu\nu}F_{\mu\nu}$; in the symmetric basis these are the two invariants $F_{a}F_{a}$ and $B^2$ for the same four connections.
+1. **Three curvature terms.** $-\tfrac12W_{+,\imath\jmath}W_{-,\imath\jmath}$, $-\tfrac14Z_{\imath\jmath}Z_{\imath\jmath}$, $-\tfrac14F_{\imath\jmath}F_{\imath\jmath}$; in the symmetric basis these are the two invariants $F_{a}F_{a}$ and $B^2$ for the same four connections.
 2. **Scalar pieces.** One kinetic term, one mass term, four Higgs–vector terms ($hW_{+}W_{-}$, $hZZ$, $h^2W_{+}W_{-}$, $h^2ZZ$) and two Higgs self terms ($h^3$, $h^4$): $1+1+4+2=8$.
 3. **Pieces.** $3+8=11$.
 4. **Rows and vertices.** Add the two vector masses: $11+2=13$ rows. Add the six gauge self-structures inside the curvatures: $11+6=17$ vertices.

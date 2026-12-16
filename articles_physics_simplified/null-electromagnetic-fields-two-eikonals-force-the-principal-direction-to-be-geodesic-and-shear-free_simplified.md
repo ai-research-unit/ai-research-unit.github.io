@@ -51,7 +51,13 @@ A static null field exists, and it settles a question of wording: a null field h
 
 **This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Here the declared axis is the axis of the congruence, which is null, and the projection read is the ray the field propagates along.
 
-The declared axis $\vec u_{\mathrm r}$ fixes the two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$; their imaginary multiples have material four-vectors $\tfrac12(1,\mp\vec u_{\mathrm r})$ and are the two future rays of the axis. The frame legs $\vec u_t\pm\vec u_{\mathrm r}$ are the same two rays, so the principal null direction of the field is an idempotent of the declared direction read in the material sector. The example's direction is $\vec u_t-\vec u_{\mathrm r}$, the inward projector; the choice $\beta=r'_t-r$ exchanges the two. The chain is stated once in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names_simplified.html).
+The declared axis $\vec u_{\mathrm r}$ fixes the two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$; their imaginary multiples
+$$
+\tilde{\mathcal L}_{\Phi,\pm}=i\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(i e_t\mp\vec u_{\mathrm r}\bigr),
+\qquad
+\langle\tilde{\mathcal L}_{\Phi,\pm}\rangle_{\natural}=0,
+$$
+are the two future rays of the axis. The frame legs $\vec u_t\pm\vec u_{\mathrm r}$ are the same two rays, so the principal null direction of the field is an idempotent of the declared direction read in the material sector. The example's direction is $\vec u_t-\vec u_{\mathrm r}$, the inward projector; the choice $\beta=r'_t-r$ exchanges the two. The chain is stated once in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names_simplified.html).
 
 ## Five-Sentence Summary
 

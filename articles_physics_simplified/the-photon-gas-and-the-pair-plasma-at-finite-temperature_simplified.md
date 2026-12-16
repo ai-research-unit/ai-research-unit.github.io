@@ -47,7 +47,7 @@ and the plasma is just the photon gas; the change at $T\sim m_e$ is a smooth cro
 | Total $T\ll m_e$ | 2 | $\pi^2T^4/15$ | 2 |
 
 ### 4. Absence checks
-No neutrinos ($g_\nu=0$), no weak bosons, no Higgs/scalar contribution; no neutrino decoupling, no big-bang weak freeze-out, no neutron beta decay (the neutron is stable under QCD+QED). The only charge carriers at $m_e\ll T\ll m_\mu$ are $e_{\pm}$.
+No neutrinos ($g_\jmath=0$), no weak bosons, no Higgs/scalar contribution; no neutrino decoupling, no big-bang weak freeze-out, no neutron beta decay (the neutron is stable under QCD+QED). The only charge carriers at $m_e\ll T\ll m_\mu$ are $e_{\pm}$.
 
 
 ### 6. Additional review points

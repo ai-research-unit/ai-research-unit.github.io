@@ -10,11 +10,11 @@
 ### 1. A display with numbered rows, small enough to check
 
 $$
-\mathcal{L}=\underbrace{\tfrac12\partial_\mu\phi\,\partial_\mu\phi}_{(1)}
+\mathcal{L}=\underbrace{\tfrac12\partial_\imath\phi\,\partial_\imath\phi}_{(1)}
 \underbrace{{}-\tfrac12 m^{2}\phi^{2}}_{(2)}
 \underbrace{{}-\frac{\lambda}{4!}\phi^{4}}_{(3)}
 \underbrace{{}+J\phi}_{(4)}
-\underbrace{{}+\partial_\mu K_\mu}_{(5)} .
+\underbrace{{}+\partial_\imath K_\imath}_{(5)} .
 $$
 
 **Five rows printed, four in the action; four parameters printed, three of them the model's.** Row $(4)$ is a source — a probe, not a parameter. Row $(5)$ is a total derivative — a row of the density and not of the action.

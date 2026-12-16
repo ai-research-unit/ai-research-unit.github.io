@@ -21,13 +21,13 @@ Eight and not six because the gluon piece contributes the three-gluon and four-g
 ### 1. The gluon pair: one number squared and one number
 
 $$
-\Gamma_{abc,\mu\nu\rho}(k_1,k_2,k_3)=-g_sf_{abc}\bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
+\Gamma_{abc,\imath\jmath\rho}(k_1,k_2,k_3)=-g_sf_{abc}\bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+g_{\jmath\rho}(k_2-k_3)_\imath+g_{\rho\imath}(k_3-k_1)_\jmath\bigr],
 $$
 
 with all momenta incoming, $g_s$ the strong coupling and $f_{abc}$ the structure constants; the colour factor is the structure constant and nothing else, and the Lorentz structure is antisymmetric under exchange of two legs, as the colour factor is.
 
 $$
-\Gamma_{abcd,\mu\nu\rho\sigma}=-i\,g_s^2\bigl[f_{abe}f_{cde}(g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho})+\text{two permutations}\bigr].
+\Gamma_{abcd,\imath\jmath\rho\sigma}=-i\,g_s^2\bigl[f_{abe}f_{cde}(g_{\imath\rho}g_{\jmath\sigma}-g_{\imath\sigma}g_{\jmath\rho})+\text{two permutations}\bigr].
 $$
 
 The two coefficients are one number squared and one number: the four-gluon vertex is the square of the three-gluon vertex's colour factor because both come from the same commutator term. A theory with a three-gluon vertex of strength $\kappa g_s$ would have a four-gluon vertex of strength $\kappa^2g_s^2$, and the equality is the statement that the curvature is the commutator of one covariant derivative and not an independent object.
@@ -35,7 +35,7 @@ The two coefficients are one number squared and one number: the four-gluon verte
 ### 2. The electroweak triples: one tensor structure, two coefficients, one ratio
 
 $$
-\Gamma_{\gamma WW,\mu\nu\rho}=i\hat e \bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
+\Gamma_{\gamma WW,\imath\jmath\rho}=i\hat e \bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+g_{\jmath\rho}(k_2-k_3)_\imath+g_{\rho\imath}(k_3-k_1)_\jmath\bigr],
 $$
 
 and the $Z$ rule is the same with $\hat e$ replaced by $\hat g\cos\theta_W$ (with $e$ the electric charge, $g$ the weak coupling and $\theta_W$ the mixing angle), so
@@ -49,10 +49,10 @@ There is no three-$W$ vertex because of charge conservation: three $W$ fields ca
 ### 3. The electroweak quartics: four structures, one tensor bracket, four coefficients
 
 $$
-\Gamma_{4V}=-i\,c_{4V}\bigl[2g_{\mu\nu}g_{\rho\sigma}-g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho}\bigr],
+\Gamma_{4V}=-i\,c_{4V}\bigl[2\delta_{\imath\jmath}g_{\rho\sigma}-g_{\imath\rho}g_{\jmath\sigma}-g_{\imath\sigma}g_{\jmath\rho}\bigr],
 $$
 
-with $c_{4V}$ one entry of the table and the indices $\mu\nu$ on one $W$ pair, $\rho\sigma$ on the other.
+with $c_{4V}$ one entry of the table and the indices $\imath\jmath$ on one $W$ pair, $\rho\sigma$ on the other.
 
 | Structure | $c_{4V}$ | Written with $e$ and $\theta_W$ |
 |---|---|---|

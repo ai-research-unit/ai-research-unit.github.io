@@ -1,4 +1,4 @@
-# __The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (the rest frame and the exceptional point) (simplified)__
+# __The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (simplified)__
 
 ----> <a href="../articles_physics/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
@@ -102,6 +102,8 @@ With $Q_t=2i$ and $\vec\Pi_{\mathrm{nil}}=\vec e_x+i\vec e_y$, so that $\lVert\v
 The first is a tilted axis and the second a coalesced one; a reader who knows only the first will misread the second, since a growing norm is usually taken as evidence of a complex eigenvalue and here the eigenvalue may be pure imaginary while the norm still grows. What distinguishes them is the *shape* of the growth in the parameter, not its presence.
 
 ### 6. The material part is one real line
+
+The material case is *the rest frame and the exceptional point*: the rest frame is the material point and the exceptional point needs a complex momentum.
 
 On the material sector the vector square is a sum of three real squares, $B^{2}=\lvert\vec p\rvert^{2}\geq0$, and a definite form has no non-zero isotropic vector, so $B^{2}=0$ forces $\vec p=0$:
 

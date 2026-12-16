@@ -20,7 +20,7 @@ The two examples show two of the regular types. With $t=-1$ the product has eige
 
 The product law on the spectral-degenerate sector, which uses the pairing $s=\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}$, is *The Complete Polar Decomposition of an N-Regular Biquaternion*, §*The Group Law*; the spectral criterion, the characteristic polynomial and the cone are *The Spectrum of a Biquaternion*; the norm, the norm-one group and the matrix model are *The N-Regular Sector* and *$M_2(\mathbb{C})$ Pauli Representation*. The relation $t=-2s$ is the bridge between the two computations, and nothing of the cited articles is reproved here.
 
-**Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x\vec e_y=\vec e_z$, $\vec e_y\vec e_z=\vec e_x$, $\vec e_z\vec e_x=\vec e_y$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The **quaternionic norm**, written $N$, is
+**Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x\vec e_y=\vec e_z$, $\vec e_y\vec e_z=\vec e_x$, $\vec e_z\vec e_x=\vec e_y$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\imath\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The **quaternionic norm**, written $N$, is
 
 $$
 N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2,\qquad B^2=Q_x^2+Q_y^2+Q_z^2,
@@ -436,11 +436,11 @@ So the shear set generates the group except at one point. The exception is the e
 
 ## The Material Slice
 
-A unipotent is $U=e_t+\vec\Pi_{\mathrm{nil}}$, and a non-zero nilpotent is mixed: neither pure sector contains one. The unipotent $e_t$ itself is Hermitian. So the unipotents are not in the material slice, and the product of two of them is not either; the material reading of the theorem is the shear of the algebra, and the product of two shears leaves the spectral wall and becomes a rotation or a boost.
+The material part of this sector is read in [The N-Regular, Spectrally Degenerate Sector in the Material Sector: Mass at Rest](the-n-regular-spectrally-degenerate-sector-in-the-material-sector-mass-at-rest.html).
 
 ## The Informational Slice
 
-In $\mathbb{B}_{\Psi}$ the only unipotent is $e_t$: the nilpotent part is absent. The informational reading is the same picture: the pair of shears is a two-state gate, and its product is elliptic, hyperbolic or complex according to the sign of $s(2-s)$.
+The informational part of this sector is read in [The N-Regular, Spectrally Degenerate Sector in the Informational Sector: The Maximally Mixed State](the-n-regular-spectrally-degenerate-sector-in-the-informational-sector-the-maximally-mixed-state.html).
 
 ## The Interpretations
 

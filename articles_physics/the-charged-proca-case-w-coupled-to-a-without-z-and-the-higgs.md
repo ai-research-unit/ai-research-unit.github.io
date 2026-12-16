@@ -17,13 +17,13 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{Proca}}
-=-\tfrac12 F_{\mu\nu}F_{\mu\nu}-\tfrac12 W_{+,\mu\nu}W_{-,\mu\nu}
-+M_W^2 W_{+,\mu} W_{-,\mu}
-+ieA_\mu\big(W_{+,\nu} W_{-,\nu\mu}-W_{-,\nu} W_{+,\nu\mu}\big)+\cdots
+=-\tfrac12 F_{\imath\jmath}F_{\imath\jmath}-\tfrac12 W_{+,\imath\jmath}W_{-,\imath\jmath}
++M_W^2 W_{+,\imath} W_{-,\imath}
++ieA_\imath\big(W_{+,\jmath} W_{-,\jmath\imath}-W_{-,\jmath} W_{+,\jmath\imath}\big)+\cdots
 \;}
 $$
 
-with $W_{\pm,\mu\nu}=\partial_\mu W_{\pm,\nu}-\partial_\nu W_{\pm,\mu}$ and the ellipsis containing the $AWW$ and $AAWW$ terms dictated by the minimal coupling; no $Z$, no $h$, no Goldstone, no Yukawa.
+with $W_{\pm,\imath\jmath}=\partial_\imath W_{\pm,\jmath}-\partial_\jmath W_{\pm,\imath}$ and the ellipsis containing the $AWW$ and $AAWW$ terms dictated by the minimal coupling; no $Z$, no $h$, no Goldstone, no Yukawa.
 
 ## What Is Kept and What Is Deleted
 
@@ -33,9 +33,9 @@ The electromagnetic interactions of the charged vectors follow from minimal coup
 
 ## Proca Obstruction
 
-A massive vector has three polarisations. The longitudinal polarisation has a propagator numerator $q_\mu q_\nu/M_W^2$ that grows with energy; in a renormalizable theory this growth is cancelled by the Goldstone/Higgs sector. Deleting the Higgs and the Goldstone removes the cancellation: scattering amplitudes involving longitudinal $W$'s grow as powers of $E/M_W$ and violate tree-level unitarity above $M_W$. The theory is therefore an effective theory with a cutoff $\Lambda\lesssim M_W$, not a complete quantum theory.
+A massive vector has three polarisations. The longitudinal polarisation has a propagator numerator $q_\imath q_\jmath/M_W^2$ that grows with energy; in a renormalizable theory this growth is cancelled by the Goldstone/Higgs sector. Deleting the Higgs and the Goldstone removes the cancellation: scattering amplitudes involving longitudinal $W$'s grow as powers of $E/M_W$ and violate tree-level unitarity above $M_W$. The theory is therefore an effective theory with a cutoff $\Lambda\lesssim M_W$, not a complete quantum theory.
 
-The Proca mass term also breaks the gauge invariance of the $AWW$ vertex, so the Ward identity $q_{\mu}\mathcal M_\mu=0$ fails for the photon amplitude; the theory requires a cutoff and counterterms of increasing dimension. It has no scalar doublet, hence no electroweak symmetry breaking mechanism, no Higgs boson and no Yukawa interactions. The photon remains massless and the conserved electromagnetic current is the only exact gauge current; the charged vector current is partially conserved only in the massless limit. No colour sector is added at any scale.
+The Proca mass term also breaks the gauge invariance of the $AWW$ vertex, so the Ward identity $q_{\imath}\mathcal M_\imath=0$ fails for the photon amplitude; the theory requires a cutoff and counterterms of increasing dimension. It has no scalar doublet, hence no electroweak symmetry breaking mechanism, no Higgs boson and no Yukawa interactions. The photon remains massless and the conserved electromagnetic current is the only exact gauge current; the charged vector current is partially conserved only in the massless limit. No colour sector is added at any scale.
 
 Checks: keeps $W_{\pm}$ and $A$; deletes $Z$, Higgs doublet and Goldstones; parameters reduce to $e$ and $M_W$ (plus self-coupling normalization); $AWW$ vertex present; longitudinal unitarity violated; no renormalizable completion in this case; no colour terms.
 
@@ -47,21 +47,21 @@ The central relation of the article is
 $$
 \boxed{\;
 \mathcal L_{\mathrm{Proca}}
-=-\tfrac12 F_{\mu\nu}F_{\mu\nu}-\tfrac12 W_{+,\mu\nu}W_{-,\mu\nu}
-+M_W^2 W_{+,\mu} W_{-,\mu}
-+ieA_\mu\big(W_{+,\nu} W_{-,\nu\mu}-W_{-,\nu} W_{+,\nu\mu}\big)+\cdots
+=-\tfrac12 F_{\imath\jmath}F_{\imath\jmath}-\tfrac12 W_{+,\imath\jmath}W_{-,\imath\jmath}
++M_W^2 W_{+,\imath} W_{-,\imath}
++ieA_\imath\big(W_{+,\jmath} W_{-,\jmath\imath}-W_{-,\jmath} W_{+,\jmath\imath}\big)+\cdots
 \;}
 $$
 
 The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
-**Step 1.** with $W_{\pm,\mu\nu}=\partial_\mu W_{\pm,\nu}-\partial_\nu W_{\pm,\mu}$ and the ellipsis containing the $AWW$ and $AAWW$ terms dictated by the minimal coupling; no $Z$, no $h$, no Goldstone, no Yukawa.
+**Step 1.** with $W_{\pm,\imath\jmath}=\partial_\imath W_{\pm,\jmath}-\partial_\jmath W_{\pm,\imath}$ and the ellipsis containing the $AWW$ and $AAWW$ terms dictated by the minimal coupling; no $Z$, no $h$, no Goldstone, no Yukawa.
 
 **Step 2.** The case keeps the photon $A$ and the charged vector pair $W_{\pm}$, with electric charge $\pm e$ and mass $M_W$. It deletes the neutral massive vector $Z$ and the scalar doublet (and therefore the Higgs boson and the three Goldstones).
 
 **Step 3.** The electromagnetic interactions of the charged vectors follow from minimal coupling: the $W_{\pm}$ carry electric charge $\pm e$, so the photon couples to the charged-vector current with the standard $AWW$ vertex, and the quartic $AAWW$ contact term is required by gauge invariance of the massless part.
 
-**Step 4.** A massive vector has three polarisations. The longitudinal polarisation has a propagator numerator $q_\mu q_\nu/M_W^2$ that grows with energy; in a renormalizable theory this growth is cancelled by the Goldstone/Higgs sector.
+**Step 4.** A massive vector has three polarisations. The longitudinal polarisation has a propagator numerator $q_\imath q_\jmath/M_W^2$ that grows with energy; in a renormalizable theory this growth is cancelled by the Goldstone/Higgs sector.
 
 **What the derivation fixes.** It fixes the coefficient structure, the signs and the counting of rows. It does not fix the numerical values of the seventeen parameters; those are inputs of the model, and the separate parameter articles record their measured values and scheme dependence. The derivation also does not introduce any colour-charged object: the deleted gluon fields, QCD vertex and $\theta_{\mathrm{QCD}}$ term are absent throughout, and the word colour in this article always means the multiplicity factor three.
 
@@ -80,7 +80,7 @@ Applied to this article, the ledger gives: $W_{\pm}$ Coupled to $A$ Without $Z$ 
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -111,8 +111,8 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
+| $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

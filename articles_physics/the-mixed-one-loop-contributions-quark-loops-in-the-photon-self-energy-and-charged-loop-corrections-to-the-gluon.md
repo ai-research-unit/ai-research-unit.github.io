@@ -15,7 +15,7 @@
 
 **One quark flavour.** For a Dirac quark of flavour $f$, colour $N_c=3$, mass $m_f$ and charge $Q_f$, the one-loop vacuum polarisation is
 $$
-\Pi_{\mu\nu,f}(q)=i\big(q_{\mu} q_{\nu}-q^2(g^{-1})_{\mu\nu}\big)\Pi_f(q^2),
+\Pi_{\imath\jmath,f}(q)=i\big(q_{\imath} q_{\jmath}-q^2\delta_{\imath\jmath}\big)\Pi_f(q^2),
 $$
 with the renormalised scalar function containing
 $$
@@ -32,7 +32,7 @@ $$
 $$
 The three up-type quarks contribute $3\cdot\tfrac49=\tfrac43$ before colour, the three down-type $\tfrac13$; with $N_c=3$ the colour-summed weight is $4+1=5$. The three charged leptons add
 $$
-\sum_{\alpha=e,\mu,\tau}Q_\alpha^2=3,
+\sum_{\alpha=e,\imath,\tau}Q_\alpha^2=3,
 $$
 so the total is $5+3=8$, the number entering $b_{\mathrm{em}}=\tfrac43\cdot8=\tfrac{32}{3}$.
 
@@ -42,7 +42,7 @@ so the total is $5+3=8$, the number entering $b_{\mathrm{em}}=\tfrac43\cdot8=\tf
 
 **One-loop quark loop in the gluon self-energy.** For each quark flavour the diagram with two external gluons and a closed quark loop gives
 $$
-\Pi_{ab,\mu\nu}(k)=i\delta_{ab}\big(k_{\mu} k_{\nu}-k^2(g^{-1})_{\mu\nu}\big)\Pi_q(k^2),
+\Pi_{ab,\imath\jmath}(k)=i\delta_{ab}\big(k_{\imath} k_{\jmath}-k^2\delta_{\imath\jmath}\big)\Pi_q(k^2),
 $$
 with the colour factor $T_R=\tfrac12$ and the number of flavours $N_f=6$. The coefficient in the gluon beta function is the screening term
 $$
@@ -54,7 +54,7 @@ The quark loop diagram itself is independent of the electric charge $Q_f$: the s
 $$
 \mathrm{Tr}(T_{a})=0,
 $$
-so the amplitude vanishes for every loop order, not only at one loop. There is no kinetic mixing term $F_{\mu\nu}G_{a,\mu\nu}$ and no mass mixing; the two massless gauge bosons remain unmixed in the two-point sector.
+so the amplitude vanishes for every loop order, not only at one loop. There is no kinetic mixing term $F_{\imath\jmath}G_{a,\imath\jmath}$ and no mass mixing; the two massless gauge bosons remain unmixed in the two-point sector.
 
 **Genuine mixed loop corrections to vertices.** The first diagrams containing both couplings in one loop are:
 - a gluon exchanged inside the quark triangle or box attached to external photons: e.g. the two-loop correction to the photon self-energy with an internal gluon, proportional to $e^2g_s^2C_FN_c\sum_f Q_f^2$ and to colour factors; 

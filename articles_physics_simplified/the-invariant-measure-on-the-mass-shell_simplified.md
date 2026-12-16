@@ -25,7 +25,7 @@ $$
 \frac{d^{3}p}{2E}
 $$
 
-is invariant, and everything else in the article is a consequence of this one identity. Here $E$ denotes $p_t$, the temporal coefficient of the momentum, so the four-momentum is $(E,\vec p)$ and the interval is $N=-E^{2}+\lvert\vec p\rvert^{2}=-m^{2}$; the energy is $E$, the boost law then needs no conversion factor, the velocity $\vec v=\vec p/E$ is in units of the unit speed, and the factor $\tfrac{1}{2E}$ is the delta function's Jacobian.
+is invariant, and everything else in the article is a consequence of this one identity. Here $E$ denotes $p_t$, the temporal coefficient of the momentum, so the four-momentum element is $\tilde P_\Phi=iE e_t+\vec p_\Phi$ and the interval is $N=-E^{2}+\lvert\vec p_\Phi\rvert^{2}=-m^{2}$; the energy is $E$, the boost law then needs no conversion factor, the velocity $\vec v=\vec p/E$ is in units of the unit speed, and the factor $\tfrac{1}{2E}$ is the delta function's Jacobian.
 
 ### 3. Three coordinate forms of the same density
 
@@ -42,10 +42,10 @@ The invariant volume on the hyperboloid is $d\mu=d^{3}p/(2p_0)$ at $p_0=E_{\vec 
 The same integral in four dimensions is
 
 $$
-\int d^{4}p\;\delta\bigl(N(\tilde Q_\Phi)+m^{2}\bigr)\,\mathrm{H}_{\mathrm{hvs}}(p_0)\,f(p)=\int\frac{d^{3}p}{2E_{\vec p}}\,f(E_{\vec p},\vec p),
+\int d^{4}p\;\delta\bigl(N(\tilde Q_\Phi)+m^{2}\bigr)\,\mathrm{H}_{\mathrm{hvs}}(p_0)\,f(\tilde Q_\Phi)=\int\frac{d^{3}p}{2E_{\vec p}}\,f_{\mathrm{shell}}(\vec p),
 $$
 
-with $N(\tilde Q_\Phi)=-p_0^{2}+\lvert\vec p\rvert^{2}$ on the free material element and $\mathrm{H}_{\mathrm{hvs}}$ the Heaviside step that keeps the energy positive. The particle's own momentum is the fixed comparison point with $N(\tilde P_\Phi)=-m^{2}$, so the delta's argument is $\mathcal M(\tilde Q_\Phi)=N(\tilde Q_\Phi)-N(\tilde P_\Phi)$ and the shell it selects is $N(\tilde Q_\Phi)=-m^{2}$. The root contributes the factor,
+with $f_{\mathrm{shell}}(\vec p)$ the restriction of $f$ to the shell, $N(\tilde Q_\Phi)=-p_0^{2}+\lvert\vec p\rvert^{2}$ on the free material element and $\mathrm{H}_{\mathrm{hvs}}$ the Heaviside step that keeps the energy positive. The particle's own momentum is the fixed comparison point with $N(\tilde P_\Phi)=-m^{2}$, so the delta's argument is $\mathcal M(\tilde Q_\Phi)=N(\tilde Q_\Phi)-N(\tilde P_\Phi)$ and the shell it selects is $N(\tilde Q_\Phi)=-m^{2}$. The root contributes the factor,
 
 $$
 \delta\bigl(N(\tilde Q_\Phi)+m^{2}\bigr)=\frac{1}{2E}\Bigl[\delta\bigl(p_0-E\bigr)+\delta\bigl(p_0+E\bigr)\Bigr],

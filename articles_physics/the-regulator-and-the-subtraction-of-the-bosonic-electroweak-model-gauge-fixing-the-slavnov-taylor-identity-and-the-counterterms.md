@@ -17,9 +17,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{ct}}
-=-\frac14\delta Z_W W_{a,\mu\nu}W_{a,\mu\nu}
--\frac14\delta Z_B B_{\mu\nu}B_{\mu\nu}
-+\delta Z_H|D_\mu H|^2
+=-\frac14\delta Z_W W_{a,\imath\jmath}W_{a,\imath\jmath}
+-\frac14\delta Z_B B_{\imath\jmath}B_{\imath\jmath}
++\delta Z_H|D_\imath H|^2
 -\delta\mu^2 H^\dagger H+\delta\lambda(H^\dagger H)^2\;}
 $$
 
@@ -31,9 +31,9 @@ The gauge-fixing and ghost terms are
 
 $$
 \mathcal L_{\mathrm{gf+gh}}
-=-\frac{1}{2\xi_W}(\partial_{\mu} W_{a,\mu})^2
--\frac{1}{2\xi_B}(\partial_{\mu} B_\mu)^2
-+\bar c_{a}(-\partial_{\mu} D_{\mu,ac})c_{c}
+=-\frac{1}{2\xi_W}(\partial_{\imath} W_{a,\imath})^2
+-\frac{1}{2\xi_B}(\partial_{\imath} B_\imath)^2
++\bar c_{a}(-\partial_{\imath} D_{\imath,ac})c_{c}
 +\bar c_{B}(-\partial^2)c_{B},
 $$
 
@@ -79,9 +79,9 @@ The bosonic electroweak model is renormalisable by power counting. The gauge con
 Gauge invariance and the BRST symmetry constrain the divergent operators further. The Slavnov–Taylor identity of the gauge-fixed action requires that the counterterms be invariant under the BRST transformation up to the renormalisation of the gauge-fixing and ghost sectors. The gauge-invariant dimension-four operators are precisely the five of the classical density:
 
 $$
-F_{a,\mu\nu}F_{a,\mu\nu},\quad
-B_{\mu\nu}B_{\mu\nu},\quad
-(D_\mu H)^\dagger D_{\mu} H,\quad
+F_{a,\imath\jmath}F_{a,\imath\jmath},\quad
+B_{\imath\jmath}B_{\imath\jmath},\quad
+(D_\imath H)^\dagger D_{\imath} H,\quad
 H^\dagger H,\quad
 (H^\dagger H)^2 .
 $$
@@ -90,9 +90,9 @@ There is no gauge-invariant dimension-four operator with a colour index, a spin-
 
 $$
 \mathcal L_{\mathrm{ct}}
-=-\frac14\delta Z_W F_{a,\mu\nu}F_{a,\mu\nu}
--\frac14\delta Z_B B_{\mu\nu}B_{\mu\nu}
-+\delta Z_H(D_\mu H)^\dagger D_{\mu} H
+=-\frac14\delta Z_W F_{a,\imath\jmath}F_{a,\imath\jmath}
+-\frac14\delta Z_B B_{\imath\jmath}B_{\imath\jmath}
++\delta Z_H(D_\imath H)^\dagger D_{\imath} H
 -\delta\mu^2 H^\dagger H+\delta\lambda(H^\dagger H)^2 .
 $$
 
@@ -104,9 +104,9 @@ The gauge-fixing and ghost terms in the symmetric basis are
 
 $$
 \mathcal L_{\mathrm{gf+gh}}
-=-\frac{1}{2\xi}\sum_a(\partial_{\mu} W_{a,\mu})^2
--\frac{1}{2\xi}(\partial_{\mu} B_\mu)^2
-+\bar c_{a}\left(-\partial_{\mu} D_{\mu,ac}\right)c_{c}
+=-\frac{1}{2\xi}\sum_a(\partial_{\imath} W_{a,\imath})^2
+-\frac{1}{2\xi}(\partial_{\imath} B_\imath)^2
++\bar c_{a}\left(-\partial_{\imath} D_{\imath,ac}\right)c_{c}
 +\bar c_{B}(-\partial^2)c_{B},
 $$
 

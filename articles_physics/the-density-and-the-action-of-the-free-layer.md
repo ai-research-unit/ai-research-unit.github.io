@@ -19,13 +19,13 @@ whole content and the reason the integral adds nothing to the count.
 $$
 \boxed{\;
 \mathcal L_{\mathrm{free}}
-=-\tfrac14\sum_{a=1}^{8}G_{a,\mu\nu}G_{a,\mu\nu}
--\tfrac14F_{\mu\nu}F_{\mu\nu}
--\tfrac14Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}
-+\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
--\sum_f\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
-+M_W^2W_{+,\mu} W_{-,\mu}+\tfrac12M_Z^2Z_\mu Z_\mu .\;}
+=-\tfrac14\sum_{a=1}^{8}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}
+-\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath}
+-\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}Z_{\imath\jmath}Z_{\imath\jmath}
+-\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}
++\tfrac12\partial_\imath h\,\partial_\imath h-\tfrac12m_h^2h^2
+-\sum_f\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
++M_W^2W_{+,\imath} W_{-,\imath}+\tfrac12M_Z^2Z_\imath Z_\imath .\;}
 $$
 
 Every term is quadratic; every coefficient is a mass or a normalisation; no coupling appears. The four lines are the
@@ -47,15 +47,15 @@ integrates it, computes its stress and states what the integral does not change.
 **The gauge line.** The gauge line is the sum of the four curvature squares and the two vector masses:
 
 $$
-\mathcal L_1=-\tfrac14\sum_{a=1}^{8}G_{a,\mu\nu}G_{a,\mu\nu}
--\tfrac14F_{\mu\nu}F_{\mu\nu}
--\tfrac14Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}
-+M_W^2W_{+,\mu} W_{-,\mu}+\tfrac12M_Z^2Z_\mu Z_\mu .
+\mathcal L_1=-\tfrac14\sum_{a=1}^{8}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}
+-\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath}
+-\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}Z_{\imath\jmath}Z_{\imath\jmath}
+-\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath}
++M_W^2W_{+,\imath} W_{-,\imath}+\tfrac12M_Z^2Z_\imath Z_\imath .
 $$
 
 The curvatures are built from the ordinary derivative, because the connection has been set to zero. The gluon
-curvature is $G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s f_{abc}G_{b,\mu}G_{c,\nu}$, and the
+curvature is $G_{a,\imath\jmath}=\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath}+g_s f_{abc}G_{b,\imath}G_{c,\jmath}$, and the
 structure-constant term multiplies $g_s$; at $g_s=0$ the curvature is Abelian. The same is true of the $W$ curvature.
 The $Z$ and photon curvatures are Abelian from the start.
 
@@ -66,7 +66,7 @@ normalisation: $W_{\pm}$ is complex, $Z$ is real.
 **The fermion line.** The fermion line is the sum of the twelve Dirac kinetic terms and masses:
 
 $$
-\mathcal L_{1/2}=-\sum_f\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f .
+\mathcal L_{1/2}=-\sum_f\sum_{\imath}\varepsilon_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f .
 $$
 
 The derivative is ordinary, because the gauge field has been removed from the covariant derivative. The mass term is
@@ -75,7 +75,7 @@ the only place the Yukawa block survives: the $h\bar ff$ coupling is deleted, an
 **The scalar line.** The scalar line is the kinetic term and the mass:
 
 $$
-\mathcal L_0=\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2 .
+\mathcal L_0=\tfrac12\partial_\imath h\,\partial_\imath h-\tfrac12m_h^2h^2 .
 $$
 
 The potential is absent. In the display the potential is
@@ -115,31 +115,31 @@ The stress is the response of the action to a translation of the frame. Because 
 coordinates explicitly, the stress is conserved:
 
 $$
-\partial_\mu T_{\mu\nu}=0 .
+\partial_\imath T_{\imath\jmath}=0 .
 $$
 
 The stress is the sum of the three lines' stresses. The gauge line's stress is
 
 $$
-T^{(\mathrm g)}_{\mu\nu}
-=-G_{a,\mu\alpha}G_{a,\nu\alpha}-\tfrac14\eta_{\mu\nu}G^2
--W_{+,\mu\alpha}W_{-,\nu\alpha}-\tfrac12\eta_{\mu\nu}W_{+}W_{-}
+T^{(\mathrm g)}_{\imath\jmath}
+=-G_{a,\imath\alpha}G_{a,\jmath\alpha}-\tfrac14\delta_{\imath\jmath}G^2
+-W_{+,\imath\alpha}W_{-,\jmath\alpha}-\tfrac12\delta_{\imath\jmath}W_{+}W_{-}
 +\cdots,
 $$
 
-with the mass terms contributing $\eta_{\mu\nu}$ times the mass Lagrangian. The fermion line's stress is
+with the mass terms contributing $\delta_{\imath\jmath}$ times the mass Lagrangian. The fermion line's stress is
 
 $$
-T^{(\mathrm f)}_{\mu\nu}
-=\tfrac{i}{2}\left(i\bar{\tilde{Ξ}}\,\vec e_{\mu}(\partial_\nu\tilde{Ξ})\,\vec e_{\mathrm{spt}(\mu)}
--\partial_\nu\left(i\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\mu)}\right)\right)-\eta_{\mu\nu}\mathcal L_{1/2},
+T^{(\mathrm f)}_{\imath\jmath}
+=\tfrac{i}{2}\left(i\bar{\tilde{Ξ}}\,\vec e_{\imath}(\partial_\jmath\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)}
+-\partial_\jmath\left(i\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)}\right)\right)-\delta_{\imath\jmath}\mathcal L_{1/2},
 $$
 
 and the scalar line's stress is
 
 $$
-T^{(\mathrm s)}_{\mu\nu}
-=\partial_\mu h\,\partial_\nu h-\eta_{\mu\nu}\mathcal L_0 .
+T^{(\mathrm s)}_{\imath\jmath}
+=\partial_\imath h\,\partial_\jmath h-\delta_{\imath\jmath}\mathcal L_0 .
 $$
 
 There is no exchange term between the lines, because there is no vertex through which they could exchange energy or
@@ -158,11 +158,11 @@ it is the case's one conformal statement.
 The variation of the action is the functional derivative with respect to each field. The four variations are
 independent because the lines are independent.
 
-**The vector.** Varying $A_\mu$ in the gauge line gives
+**The vector.** Varying $A_\imath$ in the gauge line gives
 
 $$
-\frac{\delta S}{\delta A_\nu}
-=\partial_\mu F_{\mu\nu}+m^2A_\nu=0,
+\frac{\delta S}{\delta A_\jmath}
+=\partial_\imath F_{\imath\jmath}+m^2A_\jmath=0,
 $$
 
 which is the Proca equation for the massive vectors and Maxwell's equation for the massless ones. The relative sign of
@@ -172,7 +172,7 @@ the two terms is the one that makes the dispersion $k^2=m^2$ and the energy posi
 
 $$
 \frac{\delta S}{\delta\bar{\tilde{Ξ}}_f}
-=\left(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f\right)\tilde{Ξ}_f=0 .
+=\left(-\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}-m_f\right)\tilde{Ξ}_f=0 .
 $$
 
 The variation with respect to $\tilde{Ξ}_f$ gives the conjugate equation.
@@ -202,9 +202,9 @@ The four equations are:
 
 | field | the equation |
 |---|---|
-| photon, gluons | $\partial_\mu F_{\mu\nu}=0$ |
-| $W_{\pm}$, $Z$ | $\partial_\mu F_{\mu\nu}+M^2A_\nu=0$ |
-| fermions | $(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\tilde{Ξ}_f=0$ |
+| photon, gluons | $\partial_\imath F_{\imath\jmath}=0$ |
+| $W_{\pm}$, $Z$ | $\partial_\imath F_{\imath\jmath}+M^2A_\jmath=0$ |
+| fermions | $(-\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}-m_f)\tilde{Ξ}_f=0$ |
 | scalar | $(\Box-m_h^2)h=0$ |
 
 The equations are the content the next rung solves. The density article states them because the variation is the
@@ -264,10 +264,10 @@ decides the masses and the kinetic terms and nothing else.
 | symbol | meaning |
 |---|---|
 | $\mathcal L_1,\mathcal L_{1/2},\mathcal L_0$ | the gauge, fermion and scalar lines |
-| $G_{a,\mu\nu},F_{\mu\nu},Z_{\mu\nu},W_{\pm,\mu\nu}$ | the gauge curvatures |
+| $G_{a,\imath\jmath},F_{\imath\jmath},Z_{\imath\jmath},W_{\pm,\imath\jmath}$ | the gauge curvatures |
 | $M_W,M_Z,m_f,m_h$ | the masses |
 | $S_{\mathrm{free}}$ | the free action |
-| $T_{\mu\nu}$ | the stress |
+| $T_{\imath\jmath}$ | the stress |
 
 ## Further Reading
 

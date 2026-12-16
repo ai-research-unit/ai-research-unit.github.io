@@ -39,7 +39,7 @@ $$
 \qquad
 \frac{\mathrm d\alpha_u^{-1}}{\mathrm d\ln\mu}=-\frac{2}{3\pi}\sum_f Q_f^{2},
 \qquad
-\alpha_u^{-1}(\mu)=\alpha_u^{-1}(0)-\frac{2}{3\pi}\sum_{f:\,m_f<\mu}Q_f^{2}\ln\frac{\mu}{m_f}
+\alpha_u^{-1}(\mu)=\alpha_u^{-1}(0)-\frac{2}{3\pi}\sum_{f:\,m_f<\imath}Q_f^{2}\ln\frac{\mu}{m_f}
 $$
 
 piecewise, the sum running over fermions lighter than the scale. Since the right-hand side is a sum of constants, $1/(2\pi\alpha_u)$ is a straight line in $\ln\mu$ between thresholds. Across the nine charged species the slope changes nine times:
@@ -108,7 +108,7 @@ The input, the running, the moment and the bound on new physics are not four com
 ## Five-Sentence Summary
 
 1. The input is $\alpha_u^{-1}(0)=861.022\,576$, one number because the content is one abelian generator, the species' charges being fixed ratios.
-2. The running is $\alpha_u^{-1}(\mu)=\alpha_u^{-1}(0)-\frac{2}{3\pi}\sum_{f:m_f<\mu}Q_f^{2}\ln(\mu/m_f)$, piecewise across nine thresholds, giving $\alpha_u^{-1}(m_Z)=803.946(9)$.
+2. The running is $\alpha_u^{-1}(\mu)=\alpha_u^{-1}(0)-\frac{2}{3\pi}\sum_{f:m_f<\imath}Q_f^{2}\ln(\mu/m_f)$, piecewise across nine thresholds, giving $\alpha_u^{-1}(m_Z)=803.946(9)$.
 3. The fraction rows sum to $0.05902$ ($8.09$); the per-species logarithms sum to $9.09$; both endpoints give $803.934$.
 4. The magnetic moment is $\alpha_u$ plus two- and three-loop terms, agreeing to twelve digits at $1.159\,652\,180\,59\times10^{-3}$.
 5. The Lamb shift is the Bethe $1.378\times10^{-34}$ against $1.430\times10^{-34}$, the stub's $7.216\times10^{-34}$ being five times too large.

@@ -39,7 +39,7 @@ print the spacing, and that is why the corner's edge is a statement about the ap
 
 ### 3. The transport survives
 
-The continuity equation $\partial_\mu j_\mu=0$ becomes $k\cdot\partial A=0$ in the eikonal form, which says the ray
+The continuity equation $\partial_\imath j_\imath=0$ becomes $k\cdot\partial A=0$ in the eikonal form, which says the ray
 tube's flux is constant. The corner keeps this exactly. What it cannot see is the sum's cross term, because it
 approximates each path separately.
 

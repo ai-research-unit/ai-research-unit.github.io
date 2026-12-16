@@ -22,7 +22,7 @@ classical corner is not the Dirac theory with the loop switched off; it is the D
 
 $$
 \boxed{\;
-\bigl(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}+i e\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}A_{\mu}-m\bigr)\tilde{Ξ}=0
+\bigl(-\sum_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}+i e\sum_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}A_{\imath}-m\bigr)\tilde{Ξ}=0
 \ \text{with}\ \tilde{Ξ}\in\mathbb{C}^{4},
 \qquad
 \sigma_{\mathrm{pair}}\propto(2\pi\alpha_u)^{2}\ \text{deleted},
@@ -36,9 +36,9 @@ is the next corner's first article; it is not the quantisation of the Dirac fiel
 and it is not a calculation of the pair-production cross section, which the corner cannot have. It is the ledger of
 what the four-component object keeps when the loop is removed.
 
-**Standing.** The density is the fixed one, with $D_\mu=\partial_\mu+ieA_\mu Q_f$, and the Dirac field is one
+**Standing.** The density is the fixed one, with $D_\imath=\partial_\imath+ieA_\imath Q_f$, and the Dirac field is one
 four-component complex spinor per charged species. The charge conjugation matrix $C$ satisfies
-$C\bigl(L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\bigr)^{\mathsf T}C^{-1}=-L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$, and the mass term is the only structure that mixes the two chiral
+$C\bigl(L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)^{\mathsf T}C^{-1}=-L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$, and the mass term is the only structure that mixes the two chiral
 halves. The pair threshold is $2m_e=3.340\times10^{-23}$, and the field at which the deleted production would become
 fast is $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$, or $E_{\mathrm c}=B_{\mathrm c}=5.12\times10^{-44}$.
 
@@ -47,8 +47,8 @@ fast is $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$, or $E_{\mathrm c}=B_{\math
 The representation is fixed before the limit is taken. The spinor is the direct sum of two Weyl spinors,
 $\tilde{Ξ}=\tilde{Ξ}_{\mathrm L}\oplus\tilde{Ξ}_{\mathrm R}$, each in the $(1/2,0)$ or $(0,1/2)$ of the Lorentz group, and the
 mass term couples them. The Dirac matrices act on the four components; the algebra is $\mathrm{Cl}(1,3)$, and the
-only admissible bilinears at dimension four are $\bar{\tilde{Ξ}}\tilde{Ξ}$, $i\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\mu)}$ and
-$\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$ with their antisymmetric partners.
+only admissible bilinears at dimension four are $\bar{\tilde{Ξ}}\tilde{Ξ}$, $i\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)}$ and
+$\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\imath)}$ with their antisymmetric partners.
 
 **What the corner keeps.** Every one of these structures. The limit $\varepsilon_{\mathrm{cls}}\to0$ does not change the
 representation, does not project onto a value, and does not remove the mass term. The four components are
@@ -71,7 +71,7 @@ classical spinor is two-component, which it is not.
 The action is the Dirac action with the external field fixed,
 
 $$
-S_{\mathrm D}=\int\mathrm d^{4}x-\sum_{\mu}\bar{\tilde{Ξ}}\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\mu)} - m\bar{\tilde{Ξ}}\tilde{Ξ} ,
+S_{\mathrm D}=\int\mathrm d^{4}x-\sum_{\imath}\bar{\tilde{Ξ}}\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)} - m\bar{\tilde{Ξ}}\tilde{Ξ} ,
 $$
 
 and it is real for the Hermitian $\gamma$ convention. Its variation gives the field equation, and its
@@ -98,7 +98,7 @@ resolution is the promotion's.
 The field equation is the Dirac equation in the fixed external field,
 
 $$
-\bigl(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}+i e\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}A_{\mu}-m\bigr)\tilde{Ξ}=0 ,
+\bigl(-\sum_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}+i e\sum_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}A_{\imath}-m\bigr)\tilde{Ξ}=0 ,
 $$
 
 and it is first order, so the initial data are four complex functions on a spacelike surface, subject to no
@@ -112,8 +112,8 @@ current is conserved; with mass the axial current is not conserved, and its dive
 The corner keeps that identity, because it is an identity of the classical equation and carries no loop.
 
 **The second-order form.** Squaring the equation gives
-$\bigl(D^{2}+\tfrac{e}{2}S_{\mu\nu}F_{\mu\nu}+m^{2}\bigr)\tilde{Ξ}=0$, the Pauli–Dirac equation. The
-$S_{\mu\nu}F_{\mu\nu}$ term is the magnetic moment at tree level, $g=2$, and it is present at $\varepsilon_{\mathrm{cls}}=0$. The
+$\bigl(D^{2}+\tfrac{e}{2}S_{\imath\jmath}F_{\imath\jmath}+m^{2}\bigr)\tilde{Ξ}=0$, the Pauli–Dirac equation. The
+$S_{\imath\jmath}F_{\imath\jmath}$ term is the magnetic moment at tree level, $g=2$, and it is present at $\varepsilon_{\mathrm{cls}}=0$. The
 corner's moment is exactly two, with no anomaly, because the anomaly is the loop correction the corner deletes.
 
 ## The Solutions
@@ -214,7 +214,7 @@ spinor.
 3. The pair threshold. $2m_e=3.340\times10^{-23}$.
 4. The deleted object. The transition amplitude between branches, of order $2\pi\alpha_u$, not the states.
 5. The $C$-invariance. $C\bar{\tilde{Ξ}}^{\mathrm T}$ solves the equation in $-A$; the antiparticle survives as a solution.
-6. The squared equation. $D^{2}+\tfrac{e}{2}S_{\mu\nu}F_{\mu\nu}+m^{2}=0$, with $g=2$ at tree level.
+6. The squared equation. $D^{2}+\tfrac{e}{2}S_{\imath\jmath}F_{\imath\jmath}+m^{2}=0$, with $g=2$ at tree level.
 7. The axial divergence. $2im\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right)$, a classical identity, no loop.
 8. The critical field. $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$, $E_{\mathrm c}=B_{\mathrm c}=5.12\times10^{-44}$.
 9. The Klein step. Height $V_{0}>3.340\times10^{-23}$ over a Compton wavelength $5.988\times10^{22}$.
@@ -250,11 +250,11 @@ and a $C$-symmetric one, and the promotion is what resolves the split.
 | $\tilde{Ξ}$ | the four-component Dirac spinor |
 | $\tilde{Ξ}_{\mathrm L},\tilde{Ξ}_{\mathrm R}$ | the two values |
 | $C$ | the charge-conjugation matrix |
-| $D_\mu$ | $\partial_\mu+ieA_\mu Q_f$ |
+| $D_\imath$ | $\partial_\imath+ieA_\imath Q_f$ |
 | $B_{\mathrm c}$ | $m_e^{2}/e=5.12\times10^{-44}$ |
 | $E_{\mathrm c}$ | $B_{\mathrm c}=5.12\times10^{-44}$ |
 | $u_s,v_s$ | positive- and negative-energy plane-wave spinors |
-| $S_{\mu\nu}F_{\mu\nu}$ | the tree-level moment term |
+| $S_{\imath\jmath}F_{\imath\jmath}$ | the tree-level moment term |
 
 ## Further Reading
 

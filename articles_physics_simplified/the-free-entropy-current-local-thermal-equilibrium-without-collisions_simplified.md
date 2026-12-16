@@ -11,7 +11,7 @@ term is zero, and the entropy production is zero.
 ### 1. The entropy current
 
 $$
-s_{\mu}=s\,u_{\mu} .
+s_{\imath}=s\,u_{\imath} .
 $$
 
 The density is the Gases rung's entropy per volume.
@@ -19,7 +19,7 @@ The density is the Gases rung's entropy per volume.
 ### 2. The conservation
 
 $$
-\partial_\mu s_{\mu}=0 .
+\partial_\imath s_{\imath}=0 .
 $$
 
 The conservation follows from the continuity and Euler equations.
@@ -43,7 +43,7 @@ The zero is the H-theorem's trivial case.
 ### 5. The local thermal state
 
 $$
-\rho(x)=\frac{1}{Z(x)}\exp\left[-\beta_{\mu}(x)P_\mu+\alpha(x)Q\right].
+\rho(x)=\frac{1}{Z(x)}\exp\left[-\beta_{\imath}(x)P_\imath+\alpha(x)Q\right].
 $$
 
 The state is local, because the parameters depend on $x$.
@@ -64,7 +64,7 @@ The gradients do not produce entropy, because there is no collision term to conv
 
 | column | the free entropy current |
 |---|---|
-| current | $s_{\mu}=su_{\mu}$ |
+| current | $s_{\imath}=su_{\imath}$ |
 | conservation | exact |
 | collision term | zero |
 | production | zero |

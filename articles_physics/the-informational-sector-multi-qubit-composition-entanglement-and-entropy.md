@@ -72,7 +72,7 @@ The relation is not sent to a multiple of itself, so the partial star is not wel
 **The identity.** Write a sector corner as $(\sigma_1 e_{\imath_1})\otimes(\sigma_2 e_{\imath_2})$ with $\sigma_{1},\sigma_{2}\in\{1,i\}$. In the quotient $i\otimes i$ is the class of $(i\otimes e_t)(e_t\otimes i)=i\mathrm I_4\cdot i\mathrm I_4=-\mathrm I_4$, hence
 
 $$
-(i\vec e_\mu)\otimes(i\vec e_\mu)=-\vec e_\mu\otimes\vec e_\mu\qquad(\mu=x,y,z).
+(i\vec e_\imath)\otimes(i\vec e_\imath)=-\vec e_\imath\otimes\vec e_\imath\qquad(\mu=x,y,z).
 $$
 
 **Four corners onto two.** The four corners of one factor — informational $\times$ informational, informational $\times$ material, material $\times$ informational, material $\times$ material — therefore do not scatter. The first and the last are the same element up to sign, and the two mixed corners are the same element up to sign. Four collapse onto two.
@@ -306,7 +306,7 @@ $$\mathbb{C}e_t=\{Q:[Q,X]=0\ \forall X\}=\{Q:\text{fixed by every inner automorp
 
 - The object that composes is the **module**, not the element: three parameters for one qubit, fifteen for two, and nine correlations with no representative in the algebra.
 - The complex tensor product is $M_4(\mathbb{C})$, and the quotient that makes the two central scalars agree forces every element carrying one to carry the other.
-- The partial star does not descend, so no per-subsystem sector label exists; the four corners collapse to two by $(i\vec e_\mu)\otimes(i\vec e_\mu)=-\vec e_\mu\otimes\vec e_\mu$, and to $2^{n-1}$ in general.
+- The partial star does not descend, so no per-subsystem sector label exists; the four corners collapse to two by $(i\vec e_\imath)\otimes(i\vec e_\imath)=-\vec e_\imath\otimes\vec e_\imath$, and to $2^{n-1}$ in general.
 - Of the eight diagonal candidates, four are states, selected by the character condition $\epsilon_1\epsilon_2\epsilon_3=+1$; they are the Bell projectors.
 - The central bit is not lost but frozen: $\mathsf J=i\otimes i$ splits the real product and is $-1$ in the complex quotient.
 - The partial trace is blind; the concurrence is a determinant with inertia $(2,2)$ and is not an expectation.

@@ -96,7 +96,7 @@ The distance from the pole is the other half of the same pair of coordinates. Fo
 $$
 d_{B}\bigl(\vec 0,\vec s_{\Psi}\bigr)=\tfrac12\arcsin r ,
 $$
-which follows from the lift at once: the centre lifts to $(1,\vec 0)$ and the angle to $\mathsf{w}$ has cosine $\sqrt{1-r^{2}}$. Verified against the fidelity formula on a hundred states, worst deviation $6.5\times10^{-16}$.
+which follows from the lift at once: the centre lifts to the pole $\mathsf{w}_0=1$ with zero spatial coordinates, and the angle to $\mathsf{w}$ has cosine $\sqrt{1-r^{2}}$. Verified against the fidelity formula on a hundred states, worst deviation $6.5\times10^{-16}$.
 
 ### The relative angle
 

@@ -94,8 +94,8 @@ So the interval between two points is the norm of their difference, and the stat
 | rotation subgroup $\mathrm{SO}(3)$ | unit real quaternions, $\mathrm{SU}(2)\subset\mathrm{SL}(2,\mathbb{C})$ | a rotation is the rotor with a real vector part |
 | boost, factor $\gamma$, speed $v_b$ | imaginary vector part, $\cosh\theta_{\mathrm{rap}}=\gamma$, $\tanh\theta_{\mathrm{rap}}=v_b$ | the factor $i$ is the whole difference between a boost and a rotation |
 | four-velocity $u_{\imath}$ | $\tilde V_\Phi=\gamma(i e_t+\vec v_b)$, $\langle\tilde V_\Phi\rangle_\natural=-1$ | the normalisation is the norm |
-| four-momentum $p_{\imath}=(iE,\vec p_\Phi)$ | $\tilde P_\Phi=iEe_t+\vec p_\Phi$, $\langle\tilde P_\Phi\rangle_\natural=-m^2$ | the mass shell is a level set of the norm |
-| four-potential $A_{\imath}=(i\xi,\vec A_\Phi)$ | $\tilde A_\Phi=i\xi e_t+\vec A_\Phi$ | the same element kind as the position |
+| four-momentum coefficients $p_{\imath}$ | $\tilde P_\Phi=iEe_t+\vec p_\Phi$, $\langle\tilde P_\Phi\rangle_\natural=-m^2$ | the mass shell is a level set of the norm |
+| four-potential coefficients $A_{\imath}$ | $\tilde A_\Phi=i\xi e_t+\vec A_\Phi$ | the same element kind as the position |
 | field tensor $F_{\imath\jmath}$ | $\tilde F=i\vec E-c\vec B$, $c$ the speed in the medium, $c_0=1$ in vacuum | the field is a pure vector and not a four-vector |
 | generators of $\mathfrak{so}(1,3)$ | $J_{\imath}=\tfrac12\vec e_{\imath}$ and $K_{\imath}=\tfrac12 i\vec e_{\imath}$ | three generators in each sector |
 

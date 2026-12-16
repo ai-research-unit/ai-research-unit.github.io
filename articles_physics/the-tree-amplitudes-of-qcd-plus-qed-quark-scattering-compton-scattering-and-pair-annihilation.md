@@ -15,9 +15,9 @@
 
 **Process.** $q_f(p_1)+q_{f'}(p_2)\to q_f(p_3)+q_{f'}(p_4)$ with colours $i,j\to i',j'$. The $t$-channel exchange is a gluon plus a photon; there is no $s$-channel because the incoming particles are different or identical quarks and the exchanged bosons are neutral under charge. With $t=(p_1-p_3)^2$,
 $$
-\mathcal M = \mathcal M_q\,\sum_\mu\varepsilon_\mu\mathbf{g}_\mu\otimes\mathbf{g}_\mu,
+\mathcal M = \mathcal M_q\,\sum_\imath\varepsilon_\imath\mathbf{g}_\imath\otimes\mathbf{g}_\imath,
 $$
-where the spinor factor is $\sum_\mu\varepsilon_\mu\bar u(p_3)\mathbf{g}_\mu u(p_1)\,\bar u(p_4)\mathbf{g}_\mu u(p_2)$ and the coefficient is
+where the spinor factor is $\sum_\imath\varepsilon_\imath\bar u(p_3)\mathbf{g}_\imath u(p_1)\,\bar u(p_4)\mathbf{g}_\imath u(p_2)$ and the coefficient is
 $$
 \mathcal M_q
 =(-i g_s)^2\frac{T_{a,i'i}T_{a,j'j}}{t}
@@ -68,7 +68,7 @@ The sum is gauge invariant and gives the QCD $q\bar q\to gg$ amplitude. Colour a
 
 **To a gluon and a photon.** $q_f\bar q_f\to g(k,a)+\gamma(k')$ has only $t$- and $u$-channel quark exchanges (no mixed vertex). Amplitude proportional to $g_s eQ_f T_{a,ij}$; colour-averaged squared coefficient $C_F e^2 g_s^2Q_f^2$. This process separates the two couplings and directly probes the quark's colour and charge.
 
-**Lepton pair annihilation.** $e_{+}(p_1)+e_{-}(p_2)\to\mu_{+}(k_1)+\mu_{-}(k_2)$ has only the photon $s$-channel, $e_{+}e_{-}\to\gamma^*\to\mu_{+}\mu_{-}$; the amplitude is proportional to $e^2Q_eQ_\mu$, and its spin-averaged square is $2e^4(t^2+u^2)/s^2$. No gluon channel exists because leptons are colour singlets.
+**Lepton pair annihilation.** $e_{+}(p_1)+e_{-}(p_2)\to\mu_{+}(k_1)+\mu_{-}(k_2)$ has only the photon $s$-channel, $e_{+}e_{-}\to\gamma^*\to\mu_{+}\mu_{-}$; the amplitude is proportional to $e^2Q_eQ_\imath$, and its spin-averaged square is $2e^4(t^2+u^2)/s^2$. No gluon channel exists because leptons are colour singlets.
 
 ## Colour and Charge Factorisation in the Squared Amplitude
 

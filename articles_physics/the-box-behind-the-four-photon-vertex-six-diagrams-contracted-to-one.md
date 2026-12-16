@@ -43,7 +43,7 @@ The six diagrams are the orderings, and their sum is the amplitude.
 gives the same diagram, and there are four rotations, so the distinct diagrams are $24/4=6$. The reversal of the
 loop's orientation is the charge conjugate diagram and gives the same amplitude, so it is not counted separately.
 
-**The propagators.** Each of the four segments of the loop carries a fermion propagator $1/(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m_e)$, and at low
+**The propagators.** Each of the four segments of the loop carries a fermion propagator $1/(i\sum_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m_e)$, and at low
 external momentum each is $1/m_e$ up to the external momenta's insertions. The loop's measure and the four vertices
 give $(2\pi\alpha_u)^{2}/m_e^{4}$ times the spinor structure, and the spinor structure is the four-photon invariant.
 
@@ -191,7 +191,7 @@ and the trace's leading term in the external momenta is the same for all six. Th
 the leading term is a constant in the momenta and therefore a local operator.
 
 **The amplitude's gauge invariance.** The sum over the six satisfies the Ward identity in each photon's momentum, and
-the identity is what forces the amplitude's leading term to be expressible in $F_{\mu\nu}$ alone. Gauge invariance is
+the identity is what forces the amplitude's leading term to be expressible in $F_{\imath\jmath}$ alone. Gauge invariance is
 therefore the reason the contracted operator exists at all.
 
 **The six-diagram count, stated as arithmetic.** Four photon attachments on one fermion line with the line closed:

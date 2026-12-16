@@ -13,12 +13,12 @@ mass and the restoring curvature together.
 ### 1. The system
 
 $$
-\frac{dx_{\mu}}{d\tau}=u_{\mu},\qquad
-m\frac{du_{\mu}}{d\tau}=g_{4}Q_{a}F_{\mu\nu,a}u_{\nu}-\partial_{\mu}V,\qquad
-\frac{dQ}{d\tau}=-ig_{4}\bigl[A_{\mu}u_{\mu},Q\bigr].
+\frac{dx_{\imath}}{d\tau}=u_{\imath},\qquad
+m\frac{du_{\imath}}{d\tau}=g_{4}Q_{a}F_{\imath\jmath,a}u_{\jmath}-\partial_{\imath}V,\qquad
+\frac{dQ}{d\tau}=-ig_{4}\bigl[A_{\imath}u_{\imath},Q\bigr].
 $$
 
-The precession and the Lorentz force are built from $g_{4}$, $A_{\mu}$, $F_{\mu\nu}$, $Q$ and nothing else, so the
+The precession and the Lorentz force are built from $g_{4}$, $A_{\imath}$, $F_{\imath\jmath}$, $Q$ and nothing else, so the
 two deletions do not reach them. $Q_{a}Q_{a}$ is conserved because the precession is a unitary rotation of $Q$ —
 the check that the case has not silently broken the colour Casimir.
 

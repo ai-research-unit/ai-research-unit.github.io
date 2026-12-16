@@ -38,7 +38,7 @@ And the copy index is the case that shows the choice is a ledger entry and not a
 The pair of indices does double duty, and that is why the matrix is not extravagant: the same two indices give the representative–scalar vertex its commutator and the Yukawa operator its singlet, so the covariant derivative is a commutator and not a multiplication:
 
 $$
-D_\mu\Xi=\partial_\mu\Xi-ig_4[A_\mu,\Xi],
+D_\imath\Xi=\partial_\imath\Xi-ig_4[A_\imath,\Xi],
 $$
 
 the bracket forced by the two-index structure rather than assumed — one structure, two jobs, and sixteen is the smallest count that does both.

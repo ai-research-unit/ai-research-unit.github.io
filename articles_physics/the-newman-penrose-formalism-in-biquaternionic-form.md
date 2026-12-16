@@ -21,7 +21,7 @@ The section closes by separating what the framework contains from what remains u
 
 The section runs in four articles. This one establishes the identification itself: the tetrad, its multiplication, its pairing, the sector it lives in, the frame in which the identification is exact, the interval it rebuilds and the dyad behind it. *Newman–Penrose and General Relativity: The Equivalence That Is a Change of Basis* states what the formalism is worth against tensor general relativity, and separates the equivalence of the formalism from the identification made here. *The Twelve Spin Coefficients in the Null Tetrad* treats the connection. *The Gap: Three Native Objects and Three Transcribed* collects the ledger.
 
-The conventions are inherited from the read-list articles and none is redefined. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with basis $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ satisfying $\vec e_{\imath}^2 = -e_t$ and $\vec e_x \vec e_y = \vec e_z$, and scalar imaginary $i$ commuting with the quaternion units. The anti-Hermitian and Hermitian subspaces are $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$, the real-quaternion subspace is $\mathbb{B}_{H}$, and the biquaternion norm is $\langle\tilde Q\rangle_{\natural} = \tilde Q\tilde Q^{\natural}$. The material sector is $\mathbb{B}_{\Phi} = \{i r'_t e_t + r_x\vec e_x + r_y\vec e_y + r_z\vec e_z : r'_t, r_{\imath} \in \mathbb{R}\}$, with four-vector coordinates $(r'_t,r_x,r_y,r_z)$, and the bilinear (polar) form on it is
+The conventions are inherited from the read-list articles and none is redefined. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with basis $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ satisfying $\vec e_{\imath}^2 = -e_t$ and $\vec e_x \vec e_y = \vec e_z$, and scalar imaginary $i$ commuting with the quaternion units. The anti-Hermitian and Hermitian subspaces are $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$, the real-quaternion subspace is $\mathbb{B}_{H}$, and the biquaternion norm is $\langle\tilde Q\rangle_{\natural} = \tilde Q\tilde Q^{\natural}$. The material sector is $\mathbb{B}_{\Phi} = \{i r'_t e_t + r_x\vec e_x + r_y\vec e_y + r_z\vec e_z : r'_t, r_{\imath} \in \mathbb{R}\}$, with real coefficient list $(r'_t,r_x,r_y,r_z)$, and the bilinear (polar) form on it is
 
 $$
 \langle \tilde Q_1, \tilde Q_2\rangle_{\natural} \;=\; \mathrm{Sc}\big(\tilde Q_1\tilde Q_2^{\natural}\big) \;=\; -r'_{1t}r'_{2t} + r_{1x}r_{2x} + r_{1y}r_{2y} + r_{1z}r_{2z} ,
@@ -67,16 +67,16 @@ m = -\frac{1}{\sqrt2}\vec e_x - \frac{i}{\sqrt2}\vec e_y, \qquad
 \tag{2}
 $$
 
-In four-vector coordinates $(r'_t,r_x,r_y,r_z)$ the four legs read
+The coefficient lists of the four legs in the material coordinates $(r'_t,r_x,r_y,r_z)$ are
 
 $$
-l = \big(\tfrac{1}{\sqrt2},0,0,-\tfrac{1}{\sqrt2}\big), \quad
-n = \big(\tfrac{1}{\sqrt2},0,0,\tfrac{1}{\sqrt2}\big), \quad
-m = \big(0,-\tfrac{1}{\sqrt2},-\tfrac{i}{\sqrt2},0\big), \quad
-\bar m = \big(0,-\tfrac{1}{\sqrt2},\tfrac{i}{\sqrt2},0\big),
+\operatorname{coeff}(l) = \big(\tfrac{1}{\sqrt2},0,0,-\tfrac{1}{\sqrt2}\big), \quad
+\operatorname{coeff}(n) = \big(\tfrac{1}{\sqrt2},0,0,\tfrac{1}{\sqrt2}\big), \quad
+\operatorname{coeff}(m) = \big(0,-\tfrac{1}{\sqrt2},-\tfrac{i}{\sqrt2},0\big), \quad
+\operatorname{coeff}(\bar m) = \big(0,-\tfrac{1}{\sqrt2},\tfrac{i}{\sqrt2},0\big),
 $$
 
-so $l$ and $n$ are real four-vectors — elements of the real material sector $\mathbb{B}_{\Phi}$ — while $m$ and $\bar m$ are exchanged by complex conjugation. The biquaternion norm vanishes on each leg,
+so $l$ and $n$ are real elements of the material sector $\mathbb{B}_{\Phi}$, while $m$ and $\bar m$ are exchanged by complex conjugation. The biquaternion norm vanishes on each leg,
 
 $$
 \langle l\rangle_{\natural}=\langle n\rangle_{\natural}=\langle m\rangle_{\natural}=\langle \bar m\rangle_{\natural}=0,
@@ -273,7 +273,7 @@ The construction is not tied to the basis dyad. For any dyad with $\varepsilon(o
 
 ## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the null direction of the tetrad's flagpole, and the projection read is the spin weight. The two future rays along that axis are $i\tilde\Pi_{\mathrm{id},\pm}$, with four-vectors $\tfrac12(1,\mp\vec u_{\mathrm r})$; the flagpole is one of them, and the axis alone does not choose which, so the sign the tetrad carries is the index of the projector. The identity of the two rays with the two projectors is derived in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html).
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the null direction of the tetrad's flagpole, and the projection read is the spin weight. The two future rays along that axis are the null elements $\tilde{\mathcal L}_{\Phi,\pm}=i\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(i e_t\mp\vec u_{\mathrm r})$, with vanishing natural norm; the flagpole is one of them, and the axis alone does not choose which, so the sign the tetrad carries is the index of the projector. The identity of the two rays with the two projectors is derived in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html).
 
 ### The Oriented Orthonormal Basis
 

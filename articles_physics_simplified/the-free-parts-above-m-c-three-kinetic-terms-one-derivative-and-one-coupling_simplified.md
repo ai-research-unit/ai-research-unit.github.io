@@ -12,7 +12,7 @@
 | row | piece | coefficient | propagates | real components |
 |---|---|---|---|---|
 | $1$ | $-\tfrac14\sum_aF_aF_a$ | $\tfrac14$ | fifteen vectors | $30$ |
-| $2$ | $+\sum_f\bar\xi\,(-i\sum_{\mu}\varepsilon_{\mu}\mathbf{g}_{\mu}D_{\mu})\xi$ | $1$ | eight Weyl fields | $32$ |
+| $2$ | $+\sum_f\bar\xi\,(-i\sum_\imath\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath})\xi$ | $1$ | eight Weyl fields | $32$ |
 | $3$ | $+\operatorname{tr}(D\Xi)^{\dagger}(D\Xi)$ | $1$ | one Hermitian matrix | $16$ |
 
 One coupling sits in all three, because the covariant derivative sits in rows $2$ and $3$ and the curvature is the derivative of the connection in row $1$ — so the free parts already contain every interaction of the category that carries a derivative. And "free" here means the quadratic piece of a row, the part that produces a propagator and no vertex: rows $1$ and $3$ also make the $AAA$, $AAAA$, $A\Xi\Xi$ and $AA\Xi\Xi$ vertices, which this article does not read. Above $M_{\mathrm{VR}}$ there is no vacuum, so no field has a mass and "free" means kinetic — a free part with a mass term in it is a broken-phase object.
@@ -26,12 +26,12 @@ $$
 so $-\tfrac14\sum FF=-\tfrac12\operatorname{tr}FF$, and a display written $-\tfrac14\operatorname{tr}FF$ is half the canonical value: the factor of two is the trace norm and not a convention of sign or metric — an article writing $\tfrac14$ in front of a trace has either halved its fields or doubled its coupling, and the only defence is to print the normalisation beside the coefficient. Why $\tfrac14$ is canonical: the quadratic part is
 
 $$
--\tfrac14\sum_{a,\mu,\nu}\bigl(\partial_\mu A_{a,\nu}-\partial_\nu A_{a,\mu}\bigr)^2=-\tfrac12\sum_{a,\mu,\nu}\bigl(\partial_\mu A_{a,\nu}\bigr)^2+\tfrac12\sum_a\bigl(\partial\cdot A_a\bigr)^2+\text{total derivative},
+-\tfrac14\sum_{a,\imath,\jmath}\bigl(\partial_\imath A_{a,\jmath}-\partial_\jmath A_{a,\imath}\bigr)^2=-\tfrac12\sum_{a,\imath,\jmath}\bigl(\partial_\imath A_{a,\jmath}\bigr)^2+\tfrac12\sum_a\bigl(\partial\cdot A_a\bigr)^2+\text{total derivative},
 $$
 
 which is $\tfrac12$ of $(\partial A)^2$ per real component and per Lorentz index, fifteen times over — the $30$ components are $15\times4$ and each is canonical once the coefficient is $\tfrac14$, so the number is fixed by one requirement and not fifteen. Written with the printed arrays $G_a$ instead of $t_a$ the trace norms are $2$ on the fifteen and $12$ on the vacuum direction, so no uniform coefficient works: the printed frame is not orthonormal, and a coefficient that works on the fifteen fails on the corner — which is why every vertex is read from $t_a$.
 
-What the row does not carry: no mass, since $\operatorname{tr}\sum_\mu\varepsilon_\mu A_\mu A_\mu$ is invariant globally and not locally; no cubic $F^3$, the curvature carrying dimension two so the cube carries six; no derivative of the curvature, dimension five; and no $\theta_4$, the topological density being a total derivative.
+What the row does not carry: no mass, since $\operatorname{tr}\sum_\imath\varepsilon_\imath A_\imath A_\imath$ is invariant globally and not locally; no cubic $F^3$, the curvature carrying dimension two so the cube carries six; no derivative of the curvature, dimension five; and no $\theta_4$, the topological density being a total derivative.
 
 ### 3. Row 2: the fermion, and why there is no half
 
@@ -63,7 +63,7 @@ so the canonical trace field is $\operatorname{tr}\Xi/\sqrt2$ and not $\operator
 
 No mass for any field: the fifteen vectors cannot have one and the sixteen fermions decline one, and the scalar's two masses are rows $4$ and $5$. No ghost kinetic term among the eleven: $-\partial\bar cDc$ exists and belongs to the gauge-fixing row. And no $\tfrac12$ that is not a trace and no $2$ that is not a $\mathrm{U}(1)$: a display with $\tfrac12$ on the fermion or on the scalar's trace mode has moved a normalisation into a coefficient, and the count of parameters will not show it.
 
-The propagators are four from three rows: $-i\delta_{\mu\nu}/k^2$ for $A_{a,\mu}$ at $\zeta=1$, $i\bar\sigma\cdot k/k^2$ for $\xi_f$, $i/k^2$ for each of the fifteen $\chi_a$, and $i/k^2$ for $\tau=\operatorname{tr}\Xi/\sqrt2$ — the fourth being the trace mode that row $3$ contains without naming it, which is why the scalar counts as sixteen real fields and not fifteen.
+The propagators are four from three rows: $-i\delta_{\imath\jmath}/k^2$ for $A_{a,\imath}$ at $\zeta=1$, $i\bar\sigma\cdot k/k^2$ for $\xi_f$, $i/k^2$ for each of the fifteen $\chi_a$, and $i/k^2$ for $\tau=\operatorname{tr}\Xi/\sqrt2$ — the fourth being the trace mode that row $3$ contains without naming it, which is why the scalar counts as sixteen real fields and not fifteen.
 
 ## Five-Sentence Summary
 
@@ -71,7 +71,7 @@ The propagators are four from three rows: $-i\delta_{\mu\nu}/k^2$ for $A_{a,\mu}
 2. The curvature's $\tfrac14$ on the component sum is $\tfrac12$ on the trace, the factor of two being the trace norm, and it makes fifteen real vectors canonical.
 3. The fermion's coefficient is one because a Grassmann field is complex and first-order, with the minus sign on the conjugate block forced by the transpose-inverse.
 4. The scalar's coefficient is one because $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$ supplies the $\tfrac12$, leaving the trace mode a $\sqrt2$ short of canonical at $\operatorname{tr}\Xi/\sqrt2$.
-5. No free part carries a mass, no ghost sits among the eleven, and the three rows buy four propagators — three of them $i/k^2$ or $-i\delta_{\mu\nu}/k^2$ and one $i\bar\sigma\cdot k/k^2$ — with every derivative interaction already inside them through the one coupling.
+5. No free part carries a mass, no ghost sits among the eleven, and the three rows buy four propagators — three of them $i/k^2$ or $-i\delta_{\imath\jmath}/k^2$ and one $i\bar\sigma\cdot k/k^2$ — with every derivative interaction already inside them through the one coupling.
 
 ## One-Sentence Version
 

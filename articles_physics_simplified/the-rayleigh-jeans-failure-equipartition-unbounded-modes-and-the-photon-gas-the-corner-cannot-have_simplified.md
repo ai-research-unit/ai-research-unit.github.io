@@ -62,7 +62,7 @@ Field element, stress tensor, fluid equations, thermodynamic identities: every l
 | quantity | corner's value | note |
 |---|---|---|
 | energy per mode | $kT$ | equipartition |
-| spectral density | $u_\nu\propto\nu^{2}kT$ | Rayleigh–Jeans, unbounded |
+| spectral density | $u_\jmath\propto\nu^{2}kT$ | Rayleigh–Jeans, unbounded |
 | total energy | $\propto T\nu_{\max}^{3}$ | divergent |
 | equation of state | $p=u/3$ | survives the repair |
 | scaling | $u\propto T^{4}$ | survives at fixed cutoff |

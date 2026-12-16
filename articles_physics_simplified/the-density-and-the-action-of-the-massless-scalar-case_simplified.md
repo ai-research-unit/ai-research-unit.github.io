@@ -14,8 +14,8 @@ scale nor, generically, a direction.
 
 $$
 \begin{aligned}
-\mathcal L={}&-\tfrac14\operatorname{tr}F_{\mu\nu}F_{\mu\nu}
-+\bar\xi\,\mathbf{D}\,\xi+\operatorname{tr}\bigl(D_{\mu}\Xi\bigr)^{2}\\
+\mathcal L={}&-\tfrac14\operatorname{tr}F_{\imath\jmath}F_{\imath\jmath}
++\bar\xi\,\mathbf{D}\,\xi+\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{2}\\
 &-\lambda_{1}\operatorname{tr}\Xi^{4}-\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
 -\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}
 -\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4}
@@ -59,11 +59,11 @@ With $[x]=-1$, $[A]=1$, $[\xi]=3/2$, $[\Xi]=1$ and every coefficient of dimensio
 under
 
 $$
-x\mapsto e^{-\omega}x,\qquad \Xi\mapsto e^{\omega}\Xi,\qquad \xi\mapsto e^{3\omega/2}\xi,\qquad A_{\mu}\mapsto e^{\omega}A_{\mu}.
+x\mapsto e^{-\omega}x,\qquad \Xi\mapsto e^{\omega}\Xi,\qquad \xi\mapsto e^{3\omega/2}\xi,\qquad A_{\imath}\mapsto e^{\omega}A_{\imath}.
 $$
 
 Every term has dimension four, so the measure and the derivatives cancel. The current is
-$J^{D}_{\mu}=x_{\nu}\Theta_{\mu\nu}$ up to improvement, classically conserved. The symmetry is accidental:
+$J^{D}_{\imath}=x_{\jmath}\Theta_{\imath\jmath}$ up to improvement, classically conserved. The symmetry is accidental:
 $\mathrm{SU}(4)$ contains no scale generator, and a nonzero $\mu_{\Xi}$ or $\mu_{s}$ would break it explicitly.
 
 ### 5. What the quartic does

@@ -54,7 +54,7 @@ a divergence of a matrix-valued flux equated to a matrix-valued source — a con
 
 ### 4. The discriminator is not abelian-ness
 
-The natural hypothesis — force laws are abelian, balances non-abelian — is false, and the corpus has both counterexamples. Wong's equations (a particle with an $\mathrm{SU}(2)$ charge moving on the base) are a force law, $\dot u_{\imath}=g\sum_{a}\sum_{\jmath}\varepsilon_{\jmath}Q_{a}F_{a,\imath\jmath}u_{\jmath}$ with $\dot Q_{a}$ given by the bracket — non-abelian and a law, because $u$ is a base vector and only the charge is internal. A $\mathrm{U}(1)$ connection $A_{\imath}$ is an internal velocity with values in $\mathfrak{u}(1)$, and its equation $\sum_{\nu}\varepsilon_{\nu}\partial_{\nu}F_{\nu\mu}=j_{\mu}$ is a balance — abelian and a balance, because the velocity is internal.
+The natural hypothesis — force laws are abelian, balances non-abelian — is false, and the corpus has both counterexamples. Wong's equations (a particle with an $\mathrm{SU}(2)$ charge moving on the base) are a force law, $\dot u_{\imath}=g\sum_{a}\sum_\jmath\varepsilon_{\jmath}Q_{a}F_{a,\imath\jmath}u_{\jmath}$ with $\dot Q_{a}$ given by the bracket — non-abelian and a law, because $u$ is a base vector and only the charge is internal. A $\mathrm{U}(1)$ connection $A_{\imath}$ is an internal velocity with values in $\mathfrak{u}(1)$, and its equation $\sum_\jmath\varepsilon_{\jmath}\partial_{\jmath}F_{\jmath\imath}=j_{\imath}$ is a balance — abelian and a balance, because the velocity is internal.
 
 | | base-valued velocity | internal velocity |
 |---|---|---|

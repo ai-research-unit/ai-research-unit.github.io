@@ -19,8 +19,8 @@ corner's $(p/m_e)^{4}$ remainder.
 
 $$
 \boxed{\;
-\mathcal L_{\mathrm{eff}}=-\frac14F_{\mu\nu}F_{\mu\nu}
-+c_1(F_{\mu\nu}F_{\mu\nu})^{2}+c_2(F_{\mu\nu}\tilde F_{\mu\nu})^{2}+\cdots,
+\mathcal L_{\mathrm{eff}}=-\frac14F_{\imath\jmath}F_{\imath\jmath}
++c_1(F_{\imath\jmath}F_{\imath\jmath})^{2}+c_2(F_{\imath\jmath}\tilde F_{\imath\jmath})^{2}+\cdots,
 \qquad
 c_1=\frac{(2\pi\alpha_u)^{2}}{90m_e^{4}},
 \qquad
@@ -74,7 +74,7 @@ leading term is the $(F^{2})^{2}$ structure. The coefficient's value is the box'
 $(2\pi\alpha_u)^{2}/90m_e^{4}$ for the parity-even part and $7(2\pi\alpha_u)^{2}/360m_e^{4}$ for the parity-odd part.
 
 **The two bases.** The same pair has two standard writings, and the corpus's Euler–Heisenberg shelf uses the
-second. With $F^{2}\equiv F_{\mu\nu}F_{\mu\nu}=2(\mathbf B^{2}-\mathbf E^{2})$ and
+second. With $F^{2}\equiv F_{\imath\jmath}F_{\imath\jmath}=2(\mathbf B^{2}-\mathbf E^{2})$ and
 $F\tilde F=-4\,\mathbf E\cdot\mathbf B$,
 
 $$

@@ -1,4 +1,4 @@
-# __The N-Regular, Spectrally Regular Sector: Apotent Elements (mass in motion) (simplified)__
+# __The N-Regular, Spectrally Regular Sector: Apotent Elements (simplified)__
 
 ----> <a href="../articles_physics/the-n-regular-spectrally-regular-sector-apotent-elements.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
@@ -43,13 +43,15 @@ The norm is multiplicative, so a product of two elements of the region is invert
 
 ### 4. The material face: the Doppler pair
 
+The material case is *mass in motion*.
+
 On the material sector, with $\tilde P_\Phi=iEe_t+\vec p$, the invariants are $N=-E^{2}+\lvert\vec p\rvert^{2}$ and $B^{2}=\lvert\vec p\rvert^{2}\geq0$, so the material part of the region is the sector minus its two walls,
 
 $$
 \Sigma_{11}\cap\mathbb{B}_\Phi=\bigl\{\vec p\neq0,\ \lvert\vec p\rvert\neq\lvert E\rvert\bigr\},
 $$
 
-the rest point $\vec p=0$ and the light cone — checked on a hundred random real pairs $(E,\vec p)$, the membership rule agreeing with the two predicates on all hundred, with the two walls the only failures. The region is not a causal class: it contains both the timelike momenta $\lvert\vec p\rvert<\lvert E\rvert$ and the spacelike ones $\lvert\vec p\rvert>\lvert E\rvert$, differing only in the sign of $N$.
+the rest point $\vec p=0$ and the light cone — checked on a hundred random real choices of $E$ and $\vec p$, the membership rule agreeing with the two predicates on all hundred, with the two walls the only failures. The region is not a causal class: it contains both the timelike momenta $\lvert\vec p\rvert<\lvert E\rvert$ and the spacelike ones $\lvert\vec p\rvert>\lvert E\rvert$, differing only in the sign of $N$.
 
 | branch | condition | eigenvalues | mass $m=\sqrt{-N}$ | reading |
 | --- | --- | --- | --- | --- |

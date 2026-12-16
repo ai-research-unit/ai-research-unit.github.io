@@ -28,8 +28,8 @@ The three curvature terms are the broken-basis count: the charged $W$ pair is on
 
 | Basis | Kinetic terms | Count |
 |---|---|---:|
-| Symmetric | $-\tfrac14F_{a,\mu\nu}F_{a,\mu\nu}$, $-\tfrac14B_{\mu\nu}B_{\mu\nu}$ | $2$ invariants for $4$ connections |
-| Broken | $-\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}$, $-\tfrac14Z_{\mu\nu}Z_{\mu\nu}$, $-\tfrac14F_{\mu\nu}F_{\mu\nu}$ | $3$ curvature terms for $4$ fields |
+| Symmetric | $-\tfrac14F_{a,\imath\jmath}F_{a,\imath\jmath}$, $-\tfrac14B_{\imath\jmath}B_{\imath\jmath}$ | $2$ invariants for $4$ connections |
+| Broken | $-\tfrac12W_{+,\imath\jmath}W_{-,\imath\jmath}$, $-\tfrac14Z_{\imath\jmath}Z_{\imath\jmath}$, $-\tfrac14F_{\imath\jmath}F_{\imath\jmath}$ | $3$ curvature terms for $4$ fields |
 
 $W_{+}$ and $W_{-}$ are conjugates and make one complex term; the photon and $Z$ are two real neutral terms. Both descriptions are the same Lagrangian and the same four connections.
 
@@ -64,37 +64,37 @@ The difference is the expansion of the scalar kinetic term and the potential int
 
 ## Deriving Each Row of the Census
 
-The census rule can be derived directly from the symmetric density. The gauge part has two invariants, $-\tfrac14F_{a,\mu\nu}F_{a,\mu\nu}$ and $-\tfrac14B_{\mu\nu}B_{\mu\nu}$. After the neutral rotation
+The census rule can be derived directly from the symmetric density. The gauge part has two invariants, $-\tfrac14F_{a,\imath\jmath}F_{a,\imath\jmath}$ and $-\tfrac14B_{\imath\jmath}B_{\imath\jmath}$. After the neutral rotation
 
 $$
-\begin{pmatrix}Z_\mu\\ A_\mu\end{pmatrix}
+\begin{pmatrix}Z_\imath\\ A_\imath\end{pmatrix}
 =
 \begin{pmatrix}\cos\theta_W & -\sin\theta_W\\ \sin\theta_W & \cos\theta_W\end{pmatrix}
-\begin{pmatrix}W_{3,\mu}\\ B_\mu\end{pmatrix},
+\begin{pmatrix}W_{3,\imath}\\ B_\imath\end{pmatrix},
 \qquad
-W_{\pm,\mu}=\frac{W_{1,\mu}\mp iW_{2,\mu}}{\sqrt2},
+W_{\pm,\imath}=\frac{W_{1,\imath}\mp iW_{2,\imath}}{\sqrt2},
 $$
 
 the quadratic gauge action becomes
 
 $$
--\frac12 W_{+,\mu\nu}W_{-,\mu\nu}
--\frac14 Z_{\mu\nu}Z_{\mu\nu}
--\frac14 F_{\mu\nu}F_{\mu\nu}.
+-\frac12 W_{+,\imath\jmath}W_{-,\imath\jmath}
+-\frac14 Z_{\imath\jmath}Z_{\imath\jmath}
+-\frac14 F_{\imath\jmath}F_{\imath\jmath}.
 $$
 
-The charged pair contributes one complex curvature term because $W_{-,\mu\nu}$ is the complex conjugate of $W_{+,\mu\nu}$; the neutral sector contributes two real terms, one for the massive $Z$ and one for the massless photon. This gives the count three curvature terms for four connections. The rotation is orthogonal, so it does not change the number of physical fields; it only reorganises the two neutral connections into a mass eigenbasis.
+The charged pair contributes one complex curvature term because $W_{-,\imath\jmath}$ is the complex conjugate of $W_{+,\imath\jmath}$; the neutral sector contributes two real terms, one for the massive $Z$ and one for the massless photon. This gives the count three curvature terms for four connections. The rotation is orthogonal, so it does not change the number of physical fields; it only reorganises the two neutral connections into a mass eigenbasis.
 
-The scalar kinetic term in the symmetric basis is $(D_\mu H)^\dagger D_{\mu} H$. Inserting $H=(0,(v+h)/\sqrt2)^T$ and the neutral rotation gives
+The scalar kinetic term in the symmetric basis is $(D_\imath H)^\dagger D_{\imath} H$. Inserting $H=(0,(v+h)/\sqrt2)^T$ and the neutral rotation gives
 
 $$
-(D_\mu H)^\dagger D_{\mu} H
-=\frac12(\partial_\mu h)^2
-+M_W^2 W_{+,\mu} W_{-,\mu}
-+\frac12M_Z^2 Z_\mu Z_{\mu}
-+\frac{m_h^2}{2v}h\,W_{+,\mu} W_{-,\mu}
-+\frac{m_h^2}{2v}h^2 W_{+,\mu} W_{-,\mu}
-+\frac{m_h^2}{4v^2}h^2 Z_\mu Z_{\mu}
+(D_\imath H)^\dagger D_{\imath} H
+=\frac12(\partial_\imath h)^2
++M_W^2 W_{+,\imath} W_{-,\imath}
++\frac12M_Z^2 Z_\imath Z_{\imath}
++\frac{m_h^2}{2v}h\,W_{+,\imath} W_{-,\imath}
++\frac{m_h^2}{2v}h^2 W_{+,\imath} W_{-,\imath}
++\frac{m_h^2}{4v^2}h^2 Z_\imath Z_{\imath}
 +\cdots,
 $$
 
@@ -126,7 +126,7 @@ The eleven pieces in the broken list are:
 
 These account for all terms that are not simply quadratic vector mass terms. Adding the two vector mass rows $M_W^2W_{+}W_{-}$ and $\tfrac12M_Z^2Z^2$ gives thirteen rows. The difference between pieces and rows is therefore exactly two, the number of massive vector species. There is no row for the photon mass because it is zero; there is no row for a Goldstone mass because the Goldstones are eaten; there is no row for a fermion mass because there are no spin-half fields.
 
-The vertices are counted separately from the pieces because the curvature terms are not single monomials in the broken basis: expanding $W_{+,\mu\nu}W_{-,\mu\nu}$ produces derivative terms plus cubic and quartic interactions among the broken-basis vectors, and expanding $Z_{\mu\nu}Z_{\mu\nu}$ and $F_{\mu\nu}F_{\mu\nu}$ produces the photon and $Z$ self-interactions and mixed $AZW_{+}W_{-}$ terms. The six gauge self-structures are:
+The vertices are counted separately from the pieces because the curvature terms are not single monomials in the broken basis: expanding $W_{+,\imath\jmath}W_{-,\imath\jmath}$ produces derivative terms plus cubic and quartic interactions among the broken-basis vectors, and expanding $Z_{\imath\jmath}Z_{\imath\jmath}$ and $F_{\imath\jmath}F_{\imath\jmath}$ produces the photon and $Z$ self-interactions and mixed $AZW_{+}W_{-}$ terms. The six gauge self-structures are:
 
 $$
 \gamma W_{+}W_{-},\quad ZW_{+}W_{-},\quad W_{+}W_{-}W_{+}W_{-},\quad W_{+}W_{-}AA,\quad W_{+}W_{-}ZZ,\quad W_{+}W_{-}AZ.
@@ -176,8 +176,8 @@ The three curvatures are the charged pair, $Z$ and photon; in the symmetric basi
 
 | Symbol | Meaning |
 |---|---|
-| $W_{\pm,\mu}$, $Z_\mu$, $A_\mu$ | Broken-basis vector fields |
-| $F_{\mu\nu}$ | Photon curvature |
+| $W_{\pm,\imath}$, $Z_\imath$, $A_\imath$ | Broken-basis vector fields |
+| $F_{\imath\jmath}$ | Photon curvature |
 | $h$ | Physical scalar |
 | $v$, $m_h$ | Vacuum value and scalar mass |
 | $11$, $13$, $17$ | Pieces, rows, vertices |

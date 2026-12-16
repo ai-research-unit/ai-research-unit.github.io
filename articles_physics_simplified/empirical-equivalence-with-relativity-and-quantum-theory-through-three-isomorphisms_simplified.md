@@ -21,7 +21,7 @@
 ### 2. The three maps
 
 - **The algebra.** $\mathbb{B}\cong M_2(\mathbb{C})$ is a theorem. The $2\times2$ isomorphism $\mathsf{M}_2$ preserves sum, product and adjoint, and carries the scalar part to half the trace.
-- **The material sector.** $\tilde Q_\Phi=i q'_t e_t+\vec q_\Phi\mapsto(q'_t,q_x,q_y,q_z)$ is a linear bijection onto $\mathbb{R}^{3,1}$ carrying the norm to $-(q'_t)^{2}+\lvert\vec q_\Phi\rvert^{2}$. The Lorentz group is the norm's automorphism group on this sector, with the rotors as its double cover.
+- **The material sector.** An element is $\tilde Q_\Phi=i q'_t e_t+\vec q_\Phi$, with real coefficient list $(q'_t,q_x,q_y,q_z)$ attached to it, and its norm is $-(q'_t)^{2}+\lvert\vec q_\Phi\rvert^{2}$, of signature $(3,1)$ on $\mathbb{B}_\Phi$. The Lorentz group is the norm's automorphism group on this sector, with the rotors as its double cover.
 - **The informational sector.** The restriction of $\mathsf{M}_2$ to $\mathbb{B}_\Psi$ is a bijection onto the Hermitian matrices and an isomorphism of Jordan algebras. States go to density matrices, observables to Hermitian matrices, the Hermitian pairing to the trace rule, the $*$-unitary congruence to $U\varrho U^{\dagger}$, and the idempotent update to $P\varrho P/\operatorname{tr}(P\varrho)$.
 
 **Why six rows suffice.** Sum, product, adjoint, pairing, evolution and measurement generate every prediction, and each map carries its operation to the standard one; an induction over the operations then carries any prediction to the identical number. That is the lemma the full article states.

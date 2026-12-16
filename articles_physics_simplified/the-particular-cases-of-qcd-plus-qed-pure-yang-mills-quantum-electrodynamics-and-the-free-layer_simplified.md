@@ -17,7 +17,7 @@
 
 ### 2. Pure Yang–Mills
 $$
-\mathcal L_{\mathrm{YM}}=-\frac14G_{a,\mu\nu}G_{a,\mu\nu}
+\mathcal L_{\mathrm{YM}}=-\frac14G_{a,\imath\jmath}G_{a,\imath\jmath}
 +\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G_{a}\tilde G_{a}.
 $$
 No quarks, no photon, no charged leptons; two parameters $g_s,\theta_{\mathrm{QCD}}$. $b_0=\tfrac{11}{3}C_A=11>0$ (maximal asymptotic freedom for $\mathrm{SU}(3)$); confinement with glueballs; $\mathbb Z_3$ deconfinement transition; instantons and theta vacuum; no chiral symmetry or chiral condensate; no axial anomaly (no quarks); $\Lambda_{\mathrm{YM}}$ generated from $g_s$.
@@ -25,8 +25,8 @@ No quarks, no photon, no charged leptons; two parameters $g_s,\theta_{\mathrm{QC
 ### 3. The QED case
 $$
 \mathcal L_{\mathrm{QED}}
-=-\frac14F_{\mu\nu}F_{\mu\nu}
-+\sum_{i=1}^9\bar\psi_i(\mathbf D_\partial-eQ_i\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu-m_i)\psi_i.
+=-\frac14F_{\imath\jmath}F_{\imath\jmath}
++\sum_{i=1}^9\bar\psi_i(\mathbf D_\partial-eQ_i\sum_\imath\varepsilon_\imath\mathbf{g}_\imath A_\imath-m_i)\psi_i.
 $$
 One photon, nine charged Dirac species (six quark flavours, three charged leptons), ten parameters $e$ and nine masses; no theta (no abelian instantons). Colour may remain as an ungauged $N_c=3$ degeneracy: then $\sum N_cQ_\psi^2=8$ and $b_{\mathrm{em}}=\tfrac{32}{3}$; if quarks are colour singlets ($N_c=1$), the total is $\tfrac{14}{3}$ and $b_{\mathrm{em}}=\tfrac{56}{9}$. Screening, Ward transversality, Euler–Heisenberg below $m_e$, pair plasma at finite $T$; no confinement, no colour interaction, no theta.
 
@@ -34,8 +34,8 @@ One photon, nine charged Dirac species (six quark flavours, three charged lepton
 With $g_s=e=0$:
 $$
 \mathcal L_{\mathrm{free}}
-=-\frac14\sum_a(\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu})^2
--\frac14F_{\mu\nu}F_{\mu\nu}
+=-\frac14\sum_a(\partial_\imath G_{a,\jmath}-\partial_\jmath G_{a,\imath})^2
+-\frac14F_{\imath\jmath}F_{\imath\jmath}
 +\sum_{i=1}^9\bar\psi_i(\mathbf D_\partial-m_i)\psi_i.
 $$
 9 massless free vectors (18 states) and 9 massive free Dirac fermions (36 states); only the nine masses are parameters; no interactions, no anomalies, no theta, no confinement, no running. It is the $O(e^0g_s^0)$ benchmark of perturbation theory.

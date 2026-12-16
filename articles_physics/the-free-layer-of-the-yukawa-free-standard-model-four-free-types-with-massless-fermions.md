@@ -17,9 +17,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{free}}
-=-\frac14\sum_{A=1}^8G_{A,\mu\nu}G_{A,\mu\nu}-\frac14F^2_{\mu\nu}
--\frac12W_{+,\mu\nu}W_{-,\mu\nu}-\frac14Z_{\mu\nu}Z_{\mu\nu}
-+\frac12M_W^2W_{+,\mu} W_{-,\mu}+\frac12M_Z^2Z_\mu Z_{\mu}
+=-\frac14\sum_{A=1}^8G_{A,\imath\jmath}G_{A,\imath\jmath}-\frac14F^2_{\imath\jmath}
+-\frac12W_{+,\imath\jmath}W_{-,\imath\jmath}-\frac14Z_{\imath\jmath}Z_{\imath\jmath}
++\frac12M_W^2W_{+,\imath} W_{-,\imath}+\frac12M_Z^2Z_\imath Z_{\imath}
 +\sum_{f=1}^{45}\bar\psi_f \mathbf D_\partial\psi_f
 +\frac12(\partial h)^2-\frac12m_h^2h^2.\;}
 $$
@@ -53,7 +53,7 @@ The free theory is solvable and has only bosonic mass parameters; no gauge, scal
 
 | Symbol | Meaning |
 |---|---|
-| $D_\mu$ | Ordinary derivative $\partial_\mu$; all gauge couplings are zero |
+| $D_\imath$ | Ordinary derivative $\partial_\imath$; all gauge couplings are zero |
 | $Y_{u},Y_{d},Y_{e}$ | Yukawa matrices, all set to zero |
 | $g_s,g,g_{\mathrm Y}$ | All gauge couplings set to zero in this free limit |
 | $45$ | Massless Weyl components; colour is a threefold degeneracy only |
@@ -66,14 +66,14 @@ The free theory is solvable and has only bosonic mass parameters; no gauge, scal
 $$
 \boxed{\;
 \mathcal L_{\mathrm{free}}
-=-\frac14\sum_{A=1}^8G_{A,\mu\nu}G_{A,\mu\nu}-\frac14F^2_{\mu\nu}
--\frac12W_{+,\mu\nu}W_{-,\mu\nu}-\frac14Z_{\mu\nu}Z_{\mu\nu}
-+\frac12M_W^2W_{+,\mu} W_{-,\mu}+\frac12M_Z^2Z_\mu Z_{\mu}
+=-\frac14\sum_{A=1}^8G_{A,\imath\jmath}G_{A,\imath\jmath}-\frac14F^2_{\imath\jmath}
+-\frac12W_{+,\imath\jmath}W_{-,\imath\jmath}-\frac14Z_{\imath\jmath}Z_{\imath\jmath}
++\frac12M_W^2W_{+,\imath} W_{-,\imath}+\frac12M_Z^2Z_\imath Z_{\imath}
 +\sum_{f=1}^{45}\bar\psi_f \mathbf D_\partial\psi_f
 +\frac12(\partial h)^2-\frac12m_h^2h^2.\;}
 $$
 
-In this review the derivation is separated from the result: first the logical steps that force the statement, then the census of fields and parameters, then the consistency audit, then the limits that connect the article to its neighbours, and finally the checks a reader can repeat. The purpose is not to add assumptions but to make the existing statement auditable. Every symbol below has the meaning assigned in the Summary of Notation of the full article; in this free limit the kinetic terms use the ordinary derivative $D_\mu=\partial_\mu$ because every gauge coupling is zero, and the sign conventions are those of the parent Standard Model articles in the zero-coupling limit. No dimensionful number survives because the Original Planck Units make every ratio implicit in the letter.
+In this review the derivation is separated from the result: first the logical steps that force the statement, then the census of fields and parameters, then the consistency audit, then the limits that connect the article to its neighbours, and finally the checks a reader can repeat. The purpose is not to add assumptions but to make the existing statement auditable. Every symbol below has the meaning assigned in the Summary of Notation of the full article; in this free limit the kinetic terms use the ordinary derivative $D_\imath=\partial_\imath$ because every gauge coupling is zero, and the sign conventions are those of the parent Standard Model articles in the zero-coupling limit. No dimensionful number survives because the Original Planck Units make every ratio implicit in the letter.
 
 ### Derivation in Steps
 
@@ -155,7 +155,7 @@ Within the 21-slot architecture this article plays its declared role: it presupp
 3. Check that all $45$ Weyl components are massless and that colour is only a degeneracy.
 4. Check that ghosts, Goldstones and anomalies are absent in the free theory.
 
-A reader can repeat each check with the stated conventions. The free kinetic terms use the ordinary derivative $\partial_\mu$; there is no covariant derivative, no field strength, no gauge potential and no scalar potential. The fermion kinetic term is $\sum_f\bar\psi_f i\partial\!\!\!/\psi_f$ with no mass term, the vectors have Maxwell or Proca kinetic terms with the stated masses, and the real scalar has $\frac12(\partial h)^2-\frac12m_h^2h^2$. Any sign discrepancy in a draft can be traced to the mostly-minus metric sign on summed Lorentz pairs or to the sign of the mass term in the Proca and Klein–Gordon equations; the convention stated here is the one used across the parent Standard Model and the sibling categories in the zero-coupling limit.
+A reader can repeat each check with the stated conventions. The free kinetic terms use the ordinary derivative $\partial_\imath$; there is no covariant derivative, no field strength, no gauge potential and no scalar potential. The fermion kinetic term is $\sum_f\bar\psi_f i\partial\!\!\!/\psi_f$ with no mass term, the vectors have Maxwell or Proca kinetic terms with the stated masses, and the real scalar has $\frac12(\partial h)^2-\frac12m_h^2h^2$. Any sign discrepancy in a draft can be traced to the mostly-minus metric sign on summed Lorentz pairs or to the sign of the mass term in the Proca and Klein–Gordon equations; the convention stated here is the one used across the parent Standard Model and the sibling categories in the zero-coupling limit.
 
 ### What Would Change the Answer
 
@@ -163,11 +163,11 @@ The answer would change if any interaction were restored. Restoring the gauge co
 
 ### Sign, Factor and Convention Notes
 
-Three conventions are load-bearing even in the free limit. First, the metric and index rule: every summed index is written low and $\sum_\mu X_\mu Y_\mu=-X\cdot Y$; a reader comparing with a mostly-minus component text finds a sign on summed pairs and the same physics. Second, the free kinetic terms use the ordinary derivative $\partial_\mu$; there is no covariant derivative, no field strength, no generator trace and no hypercharge normalisation because every gauge coupling is zero. Third, the counting of degrees of freedom: the nine massless vectors have two polarisations each, the three massive Proca vectors have three polarisations each, the real scalar has one state, and each of the $45$ Weyl components carries one helicity state, giving $90$ helicity states when particle and antiparticle are counted. The fermion mass is zero and no theta angle enters because there is no gauge interaction. These conventions agree with the parent Standard Model and the sibling categories in the zero-coupling limit; no article declares an alternative.
+Three conventions are load-bearing even in the free limit. First, the metric and index rule: every summed index is written low and $\sum_\imath X_\imath Y_\imath=-X\cdot Y$; a reader comparing with a mostly-minus component text finds a sign on summed pairs and the same physics. Second, the free kinetic terms use the ordinary derivative $\partial_\imath$; there is no covariant derivative, no field strength, no generator trace and no hypercharge normalisation because every gauge coupling is zero. Third, the counting of degrees of freedom: the nine massless vectors have two polarisations each, the three massive Proca vectors have three polarisations each, the real scalar has one state, and each of the $45$ Weyl components carries one helicity state, giving $90$ helicity states when particle and antiparticle are counted. The fermion mass is zero and no theta angle enters because there is no gauge interaction. These conventions agree with the parent Standard Model and the sibling categories in the zero-coupling limit; no article declares an alternative.
 
 ### Cross-Checks Against the Parent and Siblings
 
-The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Free content: four carrier types and parameters — massless vectors, massive Proca vectors, $45$ massless Weyl fermions, one real scalar; independent bosonic masses. Interactions: vertices and gauge structure — all vertices zero; no ghosts, no Goldstones, no anomaly. Restoring the gauge couplings, the scalar quartic and the Yukawa matrices builds back the full Yukawa-free Standard Model and then the Standard Model parent, with $m_f=y_fv/\sqrt2$, physical CKM mixing and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. The Free Layer is itself the all-couplings-deleted boundary; restoring any interaction moves toward the full Yukawa-free Standard Model. The free theory has no gauge beta functions because every gauge coupling is zero; restoring the couplings returns the full Yukawa-free Standard Model, whose coefficients $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ apply whenever the corresponding gauge group and matter are present. The free kinetic terms use $D_\mu=\partial_\mu$; there is no field strength, no covariant derivative and no scalar potential.
+The audit stated above pairs with the parent and the neighbouring categories without changing the field content. For this slot the load-bearing checks are: Free content: four carrier types and parameters — massless vectors, massive Proca vectors, $45$ massless Weyl fermions, one real scalar; independent bosonic masses. Interactions: vertices and gauge structure — all vertices zero; no ghosts, no Goldstones, no anomaly. Restoring the gauge couplings, the scalar quartic and the Yukawa matrices builds back the full Yukawa-free Standard Model and then the Standard Model parent, with $m_f=y_fv/\sqrt2$, physical CKM mixing and the top-Yukawa terms $12\lambda y_t^2-6y_t^4$ in $\beta_\lambda$. The Free Layer is itself the all-couplings-deleted boundary; restoring any interaction moves toward the full Yukawa-free Standard Model. The free theory has no gauge beta functions because every gauge coupling is zero; restoring the couplings returns the full Yukawa-free Standard Model, whose coefficients $b_3=-7$, $b_2=-19/6$ and $b_Y=41/6$ apply whenever the corresponding gauge group and matter are present. The free kinetic terms use $D_\imath=\partial_\imath$; there is no field strength, no covariant derivative and no scalar potential.
 
 ## Further Reading
 

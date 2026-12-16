@@ -8,7 +8,7 @@
 ## The Load-Bearing Ideas
 
 ### 1. Quark loops in the photon self-energy
-The photon self-energy is transverse, $\Pi_{\mu\nu}(q)=i(q_{\mu} q_{\nu}-q^2(g^{-1})_{\mu\nu})\Pi(q^2)$, and the divergence is proportional to
+The photon self-energy is transverse, $\Pi_{\imath\jmath}(q)=i(q_{\imath} q_{\jmath}-q^2\delta_{\imath\jmath})\Pi(q^2)$, and the divergence is proportional to
 $$
 \sum_{\text{quarks}}N_cQ_f^2
 =3\left(3\cdot\frac49+3\cdot\frac19\right)
@@ -32,7 +32,7 @@ The mixed two-point diagram has colour trace
 $$
 \mathrm{Tr}(T_{a})=0,
 $$
-so it vanishes at every loop order. There is no kinetic or mass mixing $F_{\mu\nu}G_{a,\mu\nu}$.
+so it vanishes at every loop order. There is no kinetic or mass mixing $F_{\imath\jmath}G_{a,\imath\jmath}$.
 
 ### 4. Genuine mixed loop contributions
 At the level of vertices, a quark loop with two gluons and a photon has colour factor $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and charge factor $\sum_fQ_f=3\cdot\tfrac23+3\cdot(-\tfrac13)=1$. A gluon exchanged inside the quark–photon vertex or a photon inside the quark–gluon vertex gives mixed one-loop corrections proportional to $e g_s^2$ or $g_s e^2$ with colour factor $C_F=\tfrac43$. Their divergences are not new parameters: the Ward and Slavnov–Taylor identities tie them to the existing field and coupling renormalisations.

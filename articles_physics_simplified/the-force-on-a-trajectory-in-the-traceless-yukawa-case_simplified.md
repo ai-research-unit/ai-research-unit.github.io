@@ -10,9 +10,9 @@
 ### 1. The two terms, and what they are built from
 
 $$
-m\frac{dv_{\mu}}{d\tau}=g\sum_{a}\sum_{\nu}\varepsilon_{\nu}F_{a,\mu\nu}q_{a}v_{\nu},
+m\frac{dv_{\imath}}{d\tau}=g\sum_{a}\sum_\jmath\varepsilon_{\jmath}F_{a,\imath\jmath}q_{a}v_{\jmath},
 \qquad
-\frac{dq_{a}}{d\tau}=-g\sum_{b,c}f_{abc}\sum_{\mu}\varepsilon_{\mu}v_{\mu}A_{b,\mu}q_{c}.
+\frac{dq_{a}}{d\tau}=-g\sum_{b,c}f_{abc}\sum_{\imath}\varepsilon_{\imath}v_{\imath}A_{b,\imath}q_{c}.
 $$
 
 The force is the field strength and the velocity; the precession is the connection and the structure constants. Neither contains $y$ or $y'$, so neither moves.

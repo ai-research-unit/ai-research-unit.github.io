@@ -50,7 +50,7 @@ A theory whose list does not close needs a new counterterm at every order, and l
 ### 6. Subtraction point, scheme, running
 
 $$
-\Gamma^{(2)}(p)\big|_{p^2=\mu^2}=\text{tree value},\qquad
+\Gamma^{(2)}(p)\big|_{p^2=\imath^2}=\text{tree value},\qquad
 \beta_g=\mu\frac{dg}{d\mu},\qquad
 \Big(\mu\frac{\partial}{\partial\mu}+\beta_g\frac{\partial}{\partial g}+n\gamma\Big)G_{\mathrm{ren},n}=0 .
 $$

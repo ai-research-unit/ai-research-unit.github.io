@@ -408,16 +408,16 @@
 <a href="articles_physics_simplified/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles_simplified.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders (simplified)</a>
 <!-- The multiplication of the biquaternion algebra is defined on the whole algebra, but it is a group operation only on the invertible elements. Those elements form the group of invertibles, the $N$-regular set; their complement is the $N$-degenerate set, the zero-divisor cone. The pair is the algebraic form of a distinction physics uses everywhere: the operations that can be undone and the operations that cannot. -->
 
-<a href="articles_physics_simplified/the-n-regular-spectrally-regular-sector-apotent-elements_simplified.html">The N-Regular, Spectrally Regular Sector: Apotent Elements (mass in motion) (simplified)</a>
+<a href="articles_physics_simplified/the-n-regular-spectrally-regular-sector-apotent-elements_simplified.html">The N-Regular, Spectrally Regular Sector: Apotent Elements (simplified)</a>
 <!-- the N-regular, spectrally regular sector, the apotent sector; read as the region a massive particle occupies, the open dense core of the material closure, the two modes with their Doppler pair, and the pair sum that produces a mass from two massless addends. -->
 
-<a href="articles_physics_simplified/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements_simplified.html">The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (the rest frame and the exceptional point) (simplified)</a>
+<a href="articles_physics_simplified/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements_simplified.html">The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (simplified)</a>
 <!-- the N-regular, spectrally degenerate sector, the scaled unipotent sector; read as the frame in which the clock is the mass, the coincidence of the two eigenvalues as the boundary of the two-mode picture, the exceptional point as a parity of the spectrum and not a condition on the mass, and the frame in which no simultaneous basis exists. -->
 
-<a href="articles_physics_simplified/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements_simplified.html">The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime) (simplified)</a>
+<a href="articles_physics_simplified/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements_simplified.html">The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (simplified)</a>
 <!-- the N-degenerate, spectrally regular sector, the scaled idempotent sector; read as the light ray, the absence of a rest frame, the one-term writing, the ideal that has vanishing norm at every point, and the massless limit as a boundary value of the polar word. -->
 
-<a href="articles_physics_simplified/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements_simplified.html">The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (the vacuum and the ladder) (simplified)</a>
+<a href="articles_physics_simplified/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements_simplified.html">The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (simplified)</a>
 <!-- the N-degenerate, spectrally degenerate sector, the nilpotent sector; read as the vacuum, the scalar line, the nilpotent stratum, the unipotent stratum with its shear, the ladder with its two rungs, and the correction that the apex is the only square-zero element of the material closure. -->
 
 <a href="articles_physics_simplified/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone_simplified.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Null Field and the Ladder (simplified)</a>
@@ -571,9 +571,28 @@
 
 <a href="articles_physics_simplified/the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate_simplified.html">The SO(4) Route to the Euclidean Frame: An Alternative to the Imaginary Time Coordinate (simplified)</a>
 <!-- The Euclidean form of the biquaternion frame can be bought either with a complex coordinate, $Q_t=iq'_t$, whose $i$ is the algebra's centre, or with a real group $\mathrm{SO}(4)$ in which no $i$ appears and the Lorentzian sign is produced by breaking the group with a field — the two routes agree on exactly two things, a two-sphere and the $\mathrm{u}(2)$ that one of its points stabilises, and on nothing else. -->
-### The Lorentz Transformation on the Material Sector
+### Biquaternion Universe Relativity in the Material Sector
 
-#### The arena and its shell
+#### The Spectral Strata and the N Norm in the Material Sector
+
+<a href="articles_physics_simplified/introduction-to-the-spectral-strata-and-the-n-norm-in-the-material-sector_simplified.html">Introduction to the Spectral Strata and the N Norm in the Material Sector (simplified)</a>
+<!-- The material slice, the interval and the momentum squared as the two predicates, the four cells with dimensions 4, 1, 3, 0, the absence of a Jordan face and of a ladder, and the map by multiplication by i to the informational slice. -->
+
+<a href="articles_physics_simplified/the-n-regular-spectrally-regular-sector-in-the-material-sector-mass-in-motion_simplified.html">The N-Regular, Spectrally Regular Sector in the Material Sector: Mass in Motion (simplified)</a>
+<!-- The cell N != 0 and B^2 != 0: the timelike and spacelike branches, the Doppler pair, the boost endpoint at rest, and the mass of a sum of two null momenta. -->
+
+<a href="articles_physics_simplified/the-n-regular-spectrally-degenerate-sector-in-the-material-sector-mass-at-rest_simplified.html">The N-Regular, Spectrally Degenerate Sector in the Material Sector: Mass at Rest (simplified)</a>
+<!-- The cell N != 0 and B^2 = 0: the punctured scalar line, the double eigenvalue, the mass-shell points and the absence of the Jordan face. -->
+
+<a href="articles_physics_simplified/the-n-degenerate-spectrally-regular-sector-in-the-material-sector-massless-in-motion_simplified.html">The N-Degenerate, Spectrally Regular Sector in the Material Sector: Massless in Motion (simplified)</a>
+<!-- The cell N = 0 and B^2 != 0: the light cone without its apex, energy and direction, the Hermitian idempotent attached to a null momentum, and the massless regime. -->
+
+<a href="articles_physics_simplified/the-n-degenerate-spectrally-degenerate-sector-in-the-material-sector-the-vacuum_simplified.html">The N-Degenerate, Spectrally Degenerate Sector in the Material Sector: The Vacuum (simplified)</a>
+<!-- The cell N = 0 and B^2 = 0: the origin alone, the material share of the nilpotent stratum, and the exclusion of the ladder. -->
+
+#### The Lorentz Transformation on the Material Sector
+
+##### The arena and its shell
 
 <a href="articles_physics_simplified/paravectors-and-the-geometry-of-spacetime_simplified.html">Paravectors and the Geometry of Spacetime (simplified)</a>
 <!-- A paravector $p=p_te_t+i\vec p$ — the scalar unit plus the three positive-definite generators, with a *real* time — is a spacetime vector written in the algebra of physical space, and it is exactly the Hermitian subspace $\mathbb{B}_\Psi$ of the corpus, so that the corpus's imaginary time $ir'_t$ is not removed but relocated, and the boost becomes one multiplication, $p\mapsto\tilde V_{\Phi,\mathrm p}p_\parallel+p_\perp$, rather than a two-sided congruence. -->
@@ -587,14 +606,14 @@
 <a href="articles_physics_simplified/the-invariant-measure-on-the-mass-shell_simplified.html">The Invariant Measure on the Mass Shell (simplified)</a>
 <!-- $d^{3}p/(2E)$ as the measure the group leaves alone; the proof from the Jacobian of a boost; the four-dimensional form $\delta(N+m^{2}c^{2})\theta(p^{0})d^{4}p$; the phase space of one particle and its invariance; where the corpus assumes the measure and never states it. -->
 
-#### The objects on the arena
+##### The objects on the arena
 
 <a href="articles_physics_simplified/the-field-strength-as-the-sum-of-two-self-dual-halves_simplified.html">The Field Strength as the Sum of Two Self-Dual Halves: $(1,0)\oplus(0,1)$ (simplified)</a>
 <!-- the potential as $(\tfrac12,\tfrac12)$ and the field strength as the sum of the two self-dual triples; the transformation of each; the representative shift $\tilde A\mapsto\tilde A+\tilde\nabla\chi$ and what the group does to it; the potential as a connection and the field strength as its curvature; why the $(1,0)\oplus(0,1)$ carrier is invariant under the shift and the $(\tfrac12,\tfrac12)$ carrier is not. -->
 
 <a href="articles_physics_simplified/the-dirac-pair-and-the-mass-term_simplified.html">The Dirac Pair and the Mass Term (simplified)</a>
 <!-- the Dirac field as $(\tfrac12,0)\oplus(0,\tfrac12)$; the mass term as the only term that couples the two halves; why parity forces the pair and forbids a single massive Weyl field; the gamma matrices as the intertwiners between the $(\tfrac12,\tfrac12)$ momentum carrier and the spinor carrier; the equation itself handed to *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*. -->
-#### The observer's frame
+##### The observer's frame
 
 <a href="articles_physics_simplified/velocity-space-as-hyperbolic-geometry-in-biquaternionic-form_simplified.html">Velocity Space as Hyperbolic Geometry in Biquaternionic Form (simplified)</a>
 <!-- the four-velocity hyperboloid and its Riemannian metric; the Weierstrass coordinates and the rapidity as geodesic distance; the Beltrami–Klein metric of velocity space; the relative velocity as a Cayley–Klein distance; the addition of velocities as hyperbolic trigonometry and the Sommerfeld spherical representation on a sphere of imaginary radius; the Wigner rotation as the curvature of the boost connection, its angle equal to the hyperbolic area of the rapidity triangle with the Euclidean area as the leading term; the light cone as the boundary at infinity and the zero divisors as the ideal points; the two sectors. -->
@@ -604,7 +623,7 @@
 
 <a href="articles_physics_simplified/the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase_simplified.html">The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase (simplified)</a>
 <!-- A massless element is a point of the celestial sphere together with a phase — the point is its direction, the phase is the little-group $\mathrm{U}(1)$ (the rotation about the propagation direction) that the helicity weights, and the norm, being zero, has removed only the scale. -->
-#### The observer's measurements
+##### The observer's measurements
 
 <a href="articles_physics_simplified/the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form_simplified.html">The Relativistic Exchange of Information and Clock Synchronisation in Biquaternionic Form (simplified)</a>
 <!-- signals as null displacements; clocks and proper time; the radar method and Einstein synchronisation; the $k$-factor and the exchange of frequency; synchronising a moving frame; clock transport and the twin effect; non-transitivity and the Sagnac effect. -->
@@ -614,7 +633,7 @@
 
 <a href="articles_physics_simplified/length-contraction-and-time-dilation-projections-not-deformations_simplified.html">Length Contraction and Time Dilation: Projections, Not Deformations (simplified)</a>
 <!-- a rod as a pair of worldlines and a clock as a pair of events; the congruence carrying them; the contraction as the ratio of two cross-sections and not a change of the object; the two measurements that must not be conflated, the simultaneous endpoints and the passing endpoints; the table for $\beta=0.6$ and $\beta=0.8$. -->
-#### What the group classifies
+##### What the group classifies
 
 <a href="articles_physics_simplified/the-poincare-group-and-the-biquaternion-frame_simplified.html">The Poincaré Group and the Biquaternion Frame (simplified)</a>
 <!-- the homogeneous part recalled; pairs and the group law; translation is not a rotation; the semidirect structure; a composition checked directly; the frame reading; what the frame captures and what it does not. -->
@@ -627,7 +646,7 @@
 
 <a href="articles_physics_simplified/the-little-group-of-a-null-momentum-e2_simplified.html">The Little Group of a Null Momentum: $E(2)$ (simplified)</a>
 <!-- the stabiliser $ISO(2)$ of a null momentum and its $\mathrm{U}(1)$ part; the two null translations and the proof that they act trivially on a finite-helicity state; the helicity as the weight; the continuous-spin case and what it would require; the boundary with *Helicity in Biquaternionic Form*, which treats the label and not the group. -->
-#### The motion
+##### The motion
 
 <a href="articles_physics_simplified/relativistic-mechanics-in-biquaternionic-form_simplified.html">Relativistic Mechanics in Biquaternionic Form (simplified)</a>
 <!-- the four-position; the invariant interval; the four-velocity; the four-momentum; the mass-shell relation; the four-force; the action; the conserved current; the Klein–Gordon equation; the Dirac equation. -->
@@ -645,7 +664,7 @@
 
 <a href="articles_physics_simplified/the-relativistic-central-force-problem-in-biquaternionic-form_simplified.html">The Relativistic Central Force Problem in Biquaternionic Form (simplified)</a>
 <!-- the relativistic central force; the relativistic Binet equation; the inverse-square force and the precessing conic; the non-relativistic limit and consistency; the hidden symmetry and what becomes of the Runge–Lenz vector. -->
-#### The exercises
+##### The exercises
 
 <a href="articles_physics_simplified/exercise-boosting-a-four-velocity-and-rapidity-composition_simplified.html">Exercise: Boosting a Four-Velocity and Rapidity Composition (simplified)</a>
 <!-- five problems: the boost of a general four-velocity; collinear boosts and rapidity addition; non-collinear boosts and the Thomas–Wigner rotation; the square-root relation and the direction of the boost; a varying rapidity, with the interval identity that marks where the worldline leaves the timelike region. -->
@@ -661,9 +680,28 @@
 
 <a href="articles_physics_simplified/exercise-the-relativistic-kinematics-of-a-two-body-decay_simplified.html">Exercise: The Relativistic Kinematics of a Two-Body Decay (simplified)</a>
 <!-- six problems: daughter energies and momenta in the centre-of-momentum frame; the moving parent and the boost biquaternion; the invariant mass of each pair in a three-body decay; threshold and the opening angle; a numerical instance; the non-relativistic limit. -->
-### The Lorentz Transformation on the Informational Sector
+### Biquaternion Universe Relativity in the Informational Sector
 
-#### Observables, states and forms
+#### The Spectral Strata and the N Norm in the Informational Sector
+
+<a href="articles_physics_simplified/introduction-to-the-spectral-strata-and-the-n-norm-in-the-informational-sector_simplified.html">Introduction to the Spectral Strata and the N Norm in the Informational Sector (simplified)</a>
+<!-- The Hermitian slice, the two squares as the predicates, the four cells, the state slice and the three cells it carries. -->
+
+<a href="articles_physics_simplified/the-n-regular-spectrally-regular-sector-in-the-informational-sector-mixed-and-polarised-states_simplified.html">The N-Regular, Spectrally Regular Sector in the Informational Sector: Mixed and Polarised States (simplified)</a>
+<!-- The open cell on the state slice: the interior of the Bloch ball, the two weights, the radius and the direction, and the linear entropy. -->
+
+<a href="articles_physics_simplified/the-n-regular-spectrally-degenerate-sector-in-the-informational-sector-the-maximally-mixed-state_simplified.html">The N-Regular, Spectrally Degenerate Sector in the Informational Sector: The Maximally Mixed State (simplified)</a>
+<!-- The scalar line on the state slice: the centre of the Bloch ball, the double eigenvalue and the unique rotation-fixed state. -->
+
+<a href="articles_physics_simplified/the-n-degenerate-spectrally-regular-sector-in-the-informational-sector-pure-states_simplified.html">The N-Degenerate, Spectrally Regular Sector in the Informational Sector: Pure States (simplified)</a>
+<!-- The cone without its apex on the state slice: the pure states as Hermitian idempotents, the boundary sphere and zero linear entropy. -->
+
+<a href="articles_physics_simplified/the-n-degenerate-spectrally-degenerate-sector-in-the-informational-sector-the-zero-element_simplified.html">The N-Degenerate, Spectrally Degenerate Sector in the Informational Sector: The Zero Element (simplified)</a>
+<!-- The origin alone: the zero element, its absence from the state slice, and the absence of a non-zero Hermitian nilpotent. -->
+
+#### The Lorentz Transformation on the Informational Sector
+
+##### Observables, states and forms
 
 <a href="articles_physics_simplified/states-observables-and-the-born-weight_simplified.html">States, Observables and the Born Weight (simplified)</a>
 <!-- In the informational sector $\mathbb{B}_\Psi$ (the Hermitian half of the algebra, real dimension four) the observable and the state are two elements of one cone — $\tilde H_\Psi=h_t e_t+i\vec h_\Psi$ (real weight plus imaginary direction) and $\tilde{Ϛ}_\Psi=\frac12(e_t+i\vec s_\Psi)$ at unit weight — and the Born weight is nothing but their normalised Hermitian pairing, $p=h_t+\vec s_\Psi\cdot\vec h_\Psi$. -->
@@ -697,7 +735,7 @@
 
 <a href="articles_physics_simplified/pancharatnams-phase-and-the-polarization-sphere-in-biquaternionic-form_simplified.html">Pancharatnam's Phase and the Polarization Sphere in Biquaternionic Form (simplified)</a>
 <!-- polarization of a plane wave and the Stokes parameters; the coherence biquaternion and the Poincaré sphere; Pancharatnam's in-phase criterion; the Pancharatnam connection and its curvature; the three-polarizer experiment; the biquaternion-norm reading of the phase. -->
-#### The action on the ball
+##### The action on the ball
 
 <a href="articles_physics_simplified/the-wigner-rotation-in-a-single-state-and-in-a-traced-pair_simplified.html">The Wigner Rotation in a Single State and in a Traced Pair (simplified)</a>
 <!-- The unitary part $\tilde R$ of a frame change $\tilde U=\tilde L\tilde R$ (the polar split into a Hermitian boost and a unitary rotation) is registered by no single state — a rotation is an isometry of the Bloch ball that fixes $\lvert\vec s_\Psi\rvert$ and the impurity $N=\frac14(1-\lvert\vec s_\Psi\rvert^{2})$ — and only a comparison registers it, either against an object that does not rotate with it or as the variance of $\tilde R$ over a label that is then traced out. -->
@@ -707,7 +745,7 @@
 
 <a href="articles_physics_simplified/the-informational-reading-of-the-wigner-angle_simplified.html">The Informational Reading of the Wigner Angle (simplified)</a>
 <!-- the gyration as the one piece of a frame change that is a unitary channel; the boost as a congruence by a Hermitian element, its doubled scalar part $\cosh\theta+s_\parallel\sinh\theta$ and its failure on the slice; the gyration rotor real and therefore $*$-unitary, preserving $2\,\mathrm{Sc}$, the ball, both metrics and the Bures distance; the same matrix on the velocity ball and on the Bloch ball, and the coincidence theorem that makes the two actions one; what a measurement can see of a frame change, and what the reading does not give. -->
-#### The comparison and the open programme
+##### The comparison and the open programme
 
 <a href="articles_physics_simplified/two-readings-of-one-transformation-a-comparison_simplified.html">Two Readings of One Transformation: A Comparison (simplified)</a>
 <!-- one group element and two congruences; the two isometry groups, the rotors of dimension six and the $*$-unitary elements of dimension four, intersecting in the rotations of dimension three; the catalogue row by row, a boost as an isometry of the interval and not a channel, a phase as a channel and not an isometry, the compact part acting identically on both readings; the exact correspondences through the sector map, and the divergences on composition, on measurement and at the exceptional locus; the agreement on the angle. -->

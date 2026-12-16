@@ -18,7 +18,7 @@ so it is norm-degenerate, non-invertible, and a two-sided zero divisor; it there
 
 The article is a synthesis. It repeats the short proofs that make the membership immediate, collects the status of the two classes in one table, and points to the articles that own each object. It belongs to the spectral-strata group: the spectral condition $B^2\neq0$, the characteristic polynomial and the spectral-degenerate cone are *The Spectrum of a Biquaternion*, and the four sectors $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ with the two conditions read together are *Relations between the N Norm and Spectral Regularity and Degeneracy*. The norm criterion is *N-Regularity and N-Degeneracy in the Biquaternion Algebra*; the idempotents are *The Square Roots of One and the Idempotents of the Biquaternion Algebra*; the nilpotents are *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*; and the cone is *The N-Degenerate Sector*. The two classes are also two of the four *potency* names: the four sectors are named after the shape an element reaches by rescaling, the nilpotent, the scaled idempotent, the scaled unipotent and, where no rescaling reaches any of the three, the apotent; the definition and the dichotomy are in *The N-Regular, Spectrally Regular Sector: Apotent Elements*, §*The Name: Potent and Apotent*. This article treats the two strata that lie in the null cone; the scaled unipotent sector $\Sigma_{10}$ and the apotent sector $\Sigma_{11}$ are outside it.
 
-**Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$, with $Q_\mu\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$. The **quaternionic norm** is
+**Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$, with $Q_\imath\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$. The **quaternionic norm** is
 
 $$
 N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2,\qquad B^2=Q_x^2+Q_y^2+Q_z^2 .
@@ -237,7 +237,7 @@ The two trivial idempotents therefore sit on opposite sides: $e_t$ is a unit, $0
 
 ## Comparison across the Normed Algebras
 
-The biquaternion case is the one where the two conditions separate. The comparison with the neighbouring algebras makes the point. In the table each algebra is read over $\mathbb{R}$: for $\mathbb{C}$ and $\mathbb{C}_{\mathrm{spl}}$ the coordinates are real, so that $t^2+b^2$ is the positive definite form and not a complex form that can vanish. The biquaternion algebra alone is read over $\mathbb{C}$, and its norm $Q_t^2+B^2$ with $Q_\mu\in\mathbb{C}$ is indefinite.
+The biquaternion case is the one where the two conditions separate. The comparison with the neighbouring algebras makes the point. In the table each algebra is read over $\mathbb{R}$: for $\mathbb{C}$ and $\mathbb{C}_{\mathrm{spl}}$ the coordinates are real, so that $t^2+b^2$ is the positive definite form and not a complex form that can vanish. The biquaternion algebra alone is read over $\mathbb{C}$, and its norm $Q_t^2+B^2$ with $Q_\imath\in\mathbb{C}$ is indefinite.
 
 | algebra (over $\mathbb{R}$ unless stated) | norm | zero divisors | non-trivial idempotents | non-zero nilpotents | $\Sigma_{01}$ |
 |---|---|---|---|---|---|
@@ -316,13 +316,11 @@ The field straddles the two elementary sectors, which is why the stratum's readi
 
 ## The Material Slice
 
-In the anti-Hermitian sector $\mathbb{B}_{\Phi}$ the element is $\tilde Q=i r_t e_t+\vec r$ with $r_t\in\mathbb{R}$, $\vec r\in\mathbb{R}^3$, so $N=|\vec r|^2-r_t^2$ and $B^2=|\vec r|^2$. The idempotent equation has no non-zero solution in the sector, and the nilpotent equation forces $r_t=0$ and $\vec r=0$. Hence the two strata meet $\mathbb{B}_{\Phi}$ only at the origin, and every non-zero idempotent and every non-zero nilpotent is mixed. The punctured null cone of the slice, $|\vec r|=|r_t|\neq0$, lies in $\Sigma_{01}$; its elements are scaled idempotents whose idempotent is mixed.
+The material parts of this sector are read in [The N-Degenerate, Spectrally Regular Sector in the Material Sector: Massless in Motion](the-n-degenerate-spectrally-regular-sector-in-the-material-sector-massless-in-motion.html) and in [The N-Degenerate, Spectrally Degenerate Sector in the Material Sector: The Vacuum](the-n-degenerate-spectrally-degenerate-sector-in-the-material-sector-the-vacuum.html).
 
 ## The Informational Slice
 
-In the Hermitian sector $\mathbb{B}_{\Psi}$ the element is $\tilde Q=q_t e_t+i\vec q$, so $N=q_t^2-|\vec q|^2$ and $B^2=-|\vec q|^2$. The idempotent equation gives $q_t=\tfrac12$ and $|\vec q|=\tfrac12$: the non-trivial idempotents are exactly the Hermitian projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)$ with $|\vec u|=1$, they lie in $\Sigma_{01}$, and they are pure states. The nilpotent equation gives $q_t=0$ and $\vec q=0$: the origin is the only nilpotent in $\mathbb{B}_{\Psi}$.
-
-Multiplication by $i$ satisfies $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$, so it preserves each sector and swaps the Hermitian and anti-Hermitian halves; the inverse move is multiplication by $-i$, since $i^2=-1$.
+The informational parts of this sector are read in [The N-Degenerate, Spectrally Regular Sector in the Informational Sector: Pure States](the-n-degenerate-spectrally-regular-sector-in-the-informational-sector-pure-states.html) and in [The N-Degenerate, Spectrally Degenerate Sector in the Informational Sector: The Zero Element](the-n-degenerate-spectrally-degenerate-sector-in-the-informational-sector-the-zero-element.html).
 
 ## The Interpretations
 

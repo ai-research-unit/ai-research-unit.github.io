@@ -34,7 +34,7 @@ The non-quantum limit changes the action's derivative count and not its algebra,
 What the limit does change is the counting.
 
 $$
-\partial_{\mu}F_{\mu\nu}=m^{2}A_{\nu}\ \Longrightarrow\ \text{one primary constraint},\qquad A_{0}\ \text{determined by the transverse part}.
+\partial_{\imath}F_{\imath\jmath}=m^{2}A_{\jmath}\ \Longrightarrow\ \text{one primary constraint},\qquad A_{0}\ \text{determined by the transverse part}.
 $$
 
 So the third degree of freedom is present as a constrained variable and not as an independent oscillator — the classical shadow of the longitudinal polarisation, and the reason the quantised band's $g_{*}=3$ has no classical counterpart in a count of modes.

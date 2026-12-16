@@ -20,7 +20,7 @@ it.
 
 $$
 \boxed{\;
-\partial_\mu j_{\mu,5}=2\alpha_uF_{\mu\nu}\tilde F_{\mu\nu}
+\partial_\imath j_{\imath,5}=2\alpha_uF_{\imath\jmath}\tilde F_{\imath\jmath}
 +2im_f\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right),
 \qquad
 2\alpha_u=2\alpha_u=2.32\times10^{-3},
@@ -37,12 +37,12 @@ and why the answer is a structural one.
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **Standing.** The charge is $e$, the mass $m_e=1.67\times10^{-23}$, and the axial current is
-$j_{\mu,5}=\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$. The anomaly's coefficient is $2\alpha_u=2\alpha_u$, and the
+$j_{\imath,5}=\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\imath)}$. The anomaly's coefficient is $2\alpha_u=2\alpha_u$, and the
 anomalous moment is $a_e=F_2(0)=\alpha_u=1.1614\times10^{-3}$. The triangle's three vertices are one axial and two
 vector, or two axial and one vector; both forms carry the same closed fermion line. The normalisation is stated
 once: the coefficient $2\alpha_u$ is the one belonging to the invariant
-$F\tilde F=\tfrac14\varepsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma}$. With the text-book
-$\tfrac12$ normalisation of $\tilde F_{\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}F_{\rho\sigma}$ the
+$F\tilde F=\tfrac14\varepsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$. With the text-book
+$\tfrac12$ normalisation of $\tilde F_{\imath\jmath}=\tfrac12\varepsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma}$ the
 same single-fermion triangle reads $\frac{e^{2}}{8\pi^{2}}F\tilde F=\alpha_uF\tilde F$. The
 factor is the dual's, not the loop's, and it is the only factor that separates the two writings.
 
@@ -212,7 +212,7 @@ Its applications are the statements that use the number once it is imported, and
 
 1. The coefficient. $2\alpha_u=2\alpha_u=2.32\times10^{-3}$.
 2. The axial divergence. $2im_f\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right)$ at the classical level.
-3. The anomaly's term. $2\alpha_uF_{\mu\nu}\tilde F_{\mu\nu}$.
+3. The anomaly's term. $2\alpha_uF_{\imath\jmath}\tilde F_{\imath\jmath}$.
 4. The exactness. Adler–Bardeen: the one-loop coefficient is exact.
 5. The triangle's line. Closed through both energy signs.
 6. The corner's field. One branch; no closed line.
@@ -247,8 +247,8 @@ statement the article contributes to the ledger.
 
 | symbol | meaning |
 |---|---|
-| $j_{\mu,5}$ | the axial current |
-| $F_{\mu\nu}\tilde F_{\mu\nu}$ | the pseudoscalar invariant |
+| $j_{\imath,5}$ | the axial current |
+| $F_{\imath\jmath}\tilde F_{\imath\jmath}$ | the pseudoscalar invariant |
 | $2\alpha_u$ | the anomaly's coefficient, $2\alpha_u$ |
 | $F_2(0)$ | the anomalous moment, $\alpha_u$ |
 | $c_F-1$ | $F_2(0)$; twice it is $g-2$ |

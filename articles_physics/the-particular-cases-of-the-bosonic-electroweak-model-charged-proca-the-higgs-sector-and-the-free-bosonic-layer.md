@@ -29,10 +29,10 @@ The charged Proca case keeps the massive charged vector pair $W_{\pm}$ coupled t
 
 $$
 \mathcal L_{\mathrm{Proca}}
-=-\frac14F_{\mu\nu}F_{\mu\nu}
--\frac12W_{+,\mu\nu}W_{-,\mu\nu}
-+M_W^2W_{+,\mu} W_{-,\mu}
-+ieA_\mu\bigl(W_{+,\nu} W_{-,\nu\mu}-W_{-,\nu} W_{+,\nu\mu}\bigr)+\cdots
+=-\frac14F_{\imath\jmath}F_{\imath\jmath}
+-\frac12W_{+,\imath\jmath}W_{-,\imath\jmath}
++M_W^2W_{+,\imath} W_{-,\imath}
++ieA_\imath\bigl(W_{+,\jmath} W_{-,\jmath\imath}-W_{-,\jmath} W_{+,\jmath\imath}\bigr)+\cdots
 $$
 
 with the $AWW$ and $AAWW$ terms from minimal coupling. It has two parameters, $e$ and $M_W$. The mass term breaks the would-be gauge invariance explicitly, the longitudinal mode has no Goldstone or Higgs partner, and unitarity fails above $M_W$; the case is an effective theory with cutoff $\Lambda\lesssim M_W$. There is no $Z$, no neutral current, no scalar, no colour and no spin-half field.
@@ -43,7 +43,7 @@ The Higgs sector keeps one real scalar and deletes all gauge fields and Goldston
 
 $$
 \mathcal L_{\mathrm{Higgs}}
-=\frac12\partial_\mu h\,\partial_{\mu} h
+=\frac12\partial_\imath h\,\partial_{\imath} h
 -\frac12m_h^2h^2-\frac{m_h^2}{2v}h^3-\frac{m_h^2}{8v^2}h^4 .
 $$
 
@@ -55,12 +55,12 @@ The free bosonic layer keeps the free kinetic and mass terms of the three bosoni
 
 $$
 \mathcal L_{\mathrm{free}}
-=-\frac14F_{\mu\nu}F_{\mu\nu}
--\frac12W_{+,\mu\nu}W_{-,\mu\nu}
-+M_W^2W_{+,\mu} W_{-,\mu}
--\frac14Z_{\mu\nu}Z_{\mu\nu}
-+\frac12M_Z^2Z_\mu Z_{\mu}
-+\frac12\partial_\mu h\,\partial_{\mu} h-\frac12m_h^2h^2 .
+=-\frac14F_{\imath\jmath}F_{\imath\jmath}
+-\frac12W_{+,\imath\jmath}W_{-,\imath\jmath}
++M_W^2W_{+,\imath} W_{-,\imath}
+-\frac14Z_{\imath\jmath}Z_{\imath\jmath}
++\frac12M_Z^2Z_\imath Z_{\imath}
++\frac12\partial_\imath h\,\partial_{\imath} h-\frac12m_h^2h^2 .
 $$
 
 All interactions are deleted: no gauge coupling $e$ or $g$, no triple or quartic gauge vertices, no scalar-gauge couplings, no Higgs cubic or quartic. In the free theory the couplings can be absorbed into field normalisations, leaving three masses, $M_W$, $M_Z$ and $m_h$. The photon is massless; the $W_{\pm}$ and $Z$ are free Proca fields; $h$ is a free real Klein–Gordon field. There are no Goldstones, no colour and no spin-half field.
@@ -89,15 +89,15 @@ The charged Proca case keeps the charged vector pair $W_{\pm}$ and the photon $A
 
 $$
 \mathcal L_{\mathrm{Proca}}
-=-\frac14F_{\mu\nu}F_{\mu\nu}
--\frac12W_{+,\mu\nu}W_{-,\mu\nu}
-+M_W^2W_{+,\mu} W_{-,\mu}
-+ieA_\mu\left(W_{+,\nu} W_{-,\nu\mu}-W_{-,\nu} W_{+,\nu\mu}\right)
-+\frac12e^2A_\mu A_{\mu} W_{+,\nu} W_{-,\nu}
--\frac12e^2 A_\mu A_\nu W_{+,\mu}W_{-,\nu}+\cdots,
+=-\frac14F_{\imath\jmath}F_{\imath\jmath}
+-\frac12W_{+,\imath\jmath}W_{-,\imath\jmath}
++M_W^2W_{+,\imath} W_{-,\imath}
++ieA_\imath\left(W_{+,\jmath} W_{-,\jmath\imath}-W_{-,\jmath} W_{+,\jmath\imath}\right)
++\frac12e^2A_\imath A_{\imath} W_{+,\jmath} W_{-,\jmath}
+-\frac12e^2 A_\imath A_\jmath W_{+,\imath}W_{-,\jmath}+\cdots,
 $$
 
-with the contact terms fixed by minimal coupling $D_\mu W_{\pm,\nu}=\partial_\mu W_{\pm,\nu}\mp ieA_\mu W_{\pm,\nu}$. The independent parameters are $e$ and $M_W$; the triple and quartic vertices are fixed by $e$ through the gauge-invariant kinetic and minimal-coupling terms, apart from the mass term which is not gauge invariant. The Proca mass term explicitly breaks the would-be local gauge invariance of the $W$ kinetic term, so the massless-limit Ward identity is spoiled. The longitudinal component of $W_{\pm}$ has no Goldstone or Higgs partner, so the tree-level longitudinal-scattering amplitude grows with energy and violates unitarity at a scale of order $M_W$. The theory requires a cutoff and an infinite tower of higher-dimensional operators; it is therefore an effective theory rather than a complete renormalisable quantum field theory. It contains no $Z$, no neutral current, no scalar, no colour and no spin-half field.
+with the contact terms fixed by minimal coupling $D_\imath W_{\pm,\jmath}=\partial_\imath W_{\pm,\jmath}\mp ieA_\imath W_{\pm,\jmath}$. The independent parameters are $e$ and $M_W$; the triple and quartic vertices are fixed by $e$ through the gauge-invariant kinetic and minimal-coupling terms, apart from the mass term which is not gauge invariant. The Proca mass term explicitly breaks the would-be local gauge invariance of the $W$ kinetic term, so the massless-limit Ward identity is spoiled. The longitudinal component of $W_{\pm}$ has no Goldstone or Higgs partner, so the tree-level longitudinal-scattering amplitude grows with energy and violates unitarity at a scale of order $M_W$. The theory requires a cutoff and an infinite tower of higher-dimensional operators; it is therefore an effective theory rather than a complete renormalisable quantum field theory. It contains no $Z$, no neutral current, no scalar, no colour and no spin-half field.
 
 ## The Higgs Sector
 
@@ -105,7 +105,7 @@ The Higgs sector keeps one real scalar $h$ with the density
 
 $$
 \mathcal L_{\mathrm{Higgs}}
-=\frac12\partial_\mu h\,\partial_{\mu} h
+=\frac12\partial_\imath h\,\partial_{\imath} h
 -\frac12m_h^2h^2
 -\frac{m_h^2}{2v}h^3
 -\frac{m_h^2}{8v^2}h^4,
@@ -119,12 +119,12 @@ The free bosonic layer keeps only the quadratic kinetic and mass terms:
 
 $$
 \mathcal L_{\mathrm{free}}
-=-\frac14F_{\mu\nu}F_{\mu\nu}
--\frac12W_{+,\mu\nu}W_{-,\mu\nu}
-+M_W^2W_{+,\mu} W_{-,\mu}
--\frac14Z_{\mu\nu}Z_{\mu\nu}
-+\frac12M_Z^2Z_\mu Z_{\mu}
-+\frac12\partial_\mu h\,\partial_{\mu} h-\frac12m_h^2h^2.
+=-\frac14F_{\imath\jmath}F_{\imath\jmath}
+-\frac12W_{+,\imath\jmath}W_{-,\imath\jmath}
++M_W^2W_{+,\imath} W_{-,\imath}
+-\frac14Z_{\imath\jmath}Z_{\imath\jmath}
++\frac12M_Z^2Z_\imath Z_{\imath}
++\frac12\partial_\imath h\,\partial_{\imath} h-\frac12m_h^2h^2.
 $$
 
 All interactions are deleted: the gauge coupling $e$ and $g$ disappear, the triple and quartic gauge vertices vanish, the scalar–gauge couplings vanish, and the Higgs cubic and quartic self-couplings vanish. The free theory is a collection of decoupled fields: a massless photon with two polarisations, a free massive Proca field for $W_{\pm}$ with three polarisations each, a neutral massive Proca field for $Z$ with three polarisations, and a free real Klein–Gordon scalar $h$ with one state. The parameters are the three masses $M_W$, $M_Z$ and $m_h$; the couplings have been absorbed into field normalisations or set to zero. There are no Goldstones, no ghosts, no colour fields and no spin-half fields. The free theory is trivially renormalisable and unitary, but it has no interactions and no scattering beyond free propagation.

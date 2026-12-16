@@ -22,21 +22,21 @@ in the light three-flavour space; because $Q$ is not proportional to the identit
 **The chiral Lagrangian.** The leading-order Lagrangian in the external photon field is
 $$
 \mathcal L_{\chi\mathrm{PT}}^{(2)}
-=\frac{f_\pi^2}{4}\mathrm{Tr}\!\left[D_\mu U\,D_{\mu} U^\dagger\right]
+=\frac{f_\pi^2}{4}\mathrm{Tr}\!\left[D_\imath U\,D_{\imath} U^\dagger\right]
 +\frac{f_\pi^2B_0}{2}\mathrm{Tr}\!\left[M_q^\dagger U+U^\dagger M_q\right]
 +\cdots,
 \qquad
-D_\mu U=\partial_\mu U-i e A_\mu[Q,U],
+D_\imath U=\partial_\imath U-i e A_\imath[Q,U],
 $$
-where $U=\exp(2i\Phi/f_\pi)$ collects the pseudoscalar fields, $M_q=\mathrm{diag}(m_u,m_d,m_s)$ is the light quark mass matrix, $f_\pi\simeq3.0062\times10^{-21}$ is the decay constant, and $B_0$ fixes the quark-condensate normalisation. The photon enters only through the covariant derivative $D_\mu U$ with the commutator $[Q,U]$; the neutral pseudoscalars do not couple to the photon at this order except through the two-photon anomaly term.
+where $U=\exp(2i\Phi/f_\pi)$ collects the pseudoscalar fields, $M_q=\mathrm{diag}(m_u,m_d,m_s)$ is the light quark mass matrix, $f_\pi\simeq3.0062\times10^{-21}$ is the decay constant, and $B_0$ fixes the quark-condensate normalisation. The photon enters only through the covariant derivative $D_\imath U$ with the commutator $[Q,U]$; the neutral pseudoscalars do not couple to the photon at this order except through the two-photon anomaly term.
 
-**Charged and neutral states.** With $Q=\mathrm{diag}(Q_u,Q_d,Q_s)$, the charged combinations $\pi_{\pm},K_{\pm}$ couple to $A_\mu$; the neutral $\pi_{0},K_{0},\bar K_{0},\eta$ do not at leading order but receive two-photon couplings through the Wess–Zumino–Witten term, fixed by the axial anomaly:
+**Charged and neutral states.** With $Q=\mathrm{diag}(Q_u,Q_d,Q_s)$, the charged combinations $\pi_{\pm},K_{\pm}$ couple to $A_\imath$; the neutral $\pi_{0},K_{0},\bar K_{0},\eta$ do not at leading order but receive two-photon couplings through the Wess–Zumino–Witten term, fixed by the axial anomaly:
 $$
-\mathcal L_{\mathrm{WZW}}\supset\frac{N_c e^2}{48\pi^2 f_\pi}\pi_{0}\varepsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma},
+\mathcal L_{\mathrm{WZW}}\supset\frac{N_c e^2}{48\pi^2 f_\pi}\pi_{0}\varepsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma},
 $$
 which reproduces the $\pi_{0}\to\gamma\gamma$ amplitude with $N_c=3$. This is the same axial anomaly that gives the theta term its status.
 
-**Power counting.** Momenta and meson masses count as $O(p)$, the photon field as $O(p)$ through $eA_\mu$, and the chiral Lagrangian is organised in derivatives; loops generate corrections at $O(p^4)$ with the coefficients of the chiral Lagrangian matched to the underlying QCD+QED theory. The expansion parameter is $p^2/(4\pi f_\pi)^2$ and the QED expansion adds $\alpha_u/2$. No scalar doublet or weak boson enters; the $\eta'$ is integrated out or treated separately because the axial anomaly gives it a large mass.
+**Power counting.** Momenta and meson masses count as $O(p)$, the photon field as $O(p)$ through $eA_\imath$, and the chiral Lagrangian is organised in derivatives; loops generate corrections at $O(p^4)$ with the coefficients of the chiral Lagrangian matched to the underlying QCD+QED theory. The expansion parameter is $p^2/(4\pi f_\pi)^2$ and the QED expansion adds $\alpha_u/2$. No scalar doublet or weak boson enters; the $\eta'$ is integrated out or treated separately because the axial anomaly gives it a large mass.
 
 **Validity.** $\chi$PT applies for momenta and meson masses well below the scale of chiral symmetry breaking $\sim4\pi f_\pi\sim3.2676\times10^{-20}$ and below $m_Q$ of integrated-out heavy quarks. It does not apply above the QCD scale, where quarks and gluons are the right degrees of freedom, nor at the electron threshold and below in the purely electromagnetic sector, where the electron is integrated out.
 
@@ -50,8 +50,8 @@ with finite matching corrections at higher orders; at one loop the beta-function
 
 **Operators generated.** Integrating out a heavy quark at tree level generates no new dimension-four operator beyond the retained ones, because the heavy quark only appears in gauge-invariant kinetic and mass terms. At loop level it generates higher-dimension operators suppressed by $1/m_Q^2$: four-quark operators, chromomagnetic and electromagnetic dipole operators
 $$
-\mathcal L_{\mathrm{dipole}}\supset\frac{C_{f\gamma}}{m_Q}\,\bar f\sigma_{\mu\nu}F_{\mu\nu}f
-+\frac{C_{fg}}{m_Q}\,\bar f\sigma_{\mu\nu}G_{a,\mu\nu}T_{a}f,
+\mathcal L_{\mathrm{dipole}}\supset\frac{C_{f\gamma}}{m_Q}\,\bar f\sigma_{\imath\jmath}F_{\imath\jmath}f
++\frac{C_{fg}}{m_Q}\,\bar f\sigma_{\imath\jmath}G_{a,\imath\jmath}T_{a}f,
 $$
 with coefficients proportional to $eQ_f$ and $g_s$ respectively. These are effective operators in the theory below $m_Q$; they are not present at dimension four in the full theory. There is no analogue of a heavy scalar or weak boson to integrate out, because those fields do not exist in the category.
 
@@ -88,7 +88,7 @@ with $E^2=\sum_iF_{0i}F_{0i}$, $B^2=\tfrac12\sum_{ij}F_{ij}F_{ij}$, and $\mathbf
 
 ## Checks
 
-**Chiral counting.** $U$ is dimensionless; $D_\mu U$ has dimension 1, so $f_\pi^2(D U)^2$ has dimension 4; $M_q$ has dimension 1, so $f_\pi^2B_0M_q$ has dimension 4 since $B_0$ has dimension 1. The WZW term has dimension 4 with $\varepsilon F F$ and $\pi_{0}/f_\pi$.
+**Chiral counting.** $U$ is dimensionless; $D_\imath U$ has dimension 1, so $f_\pi^2(D U)^2$ has dimension 4; $M_q$ has dimension 1, so $f_\pi^2B_0M_q$ has dimension 4 since $B_0$ has dimension 1. The WZW term has dimension 4 with $\varepsilon F F$ and $\pi_{0}/f_\pi$.
 
 **WZW normalisation.** The $\pi_{0}\to\gamma\gamma$ amplitude is proportional to $N_c\,e^2/(24\pi^2 f_\pi)$ (with the standard factor from the two identical photons and the trace of $Q^2$); the colour factor $N_c=3$ is required.
 

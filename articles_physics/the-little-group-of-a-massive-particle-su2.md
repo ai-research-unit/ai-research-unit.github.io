@@ -5,7 +5,7 @@
 
 ## Introduction
 
-A massive particle's little group is the set of Lorentz transformations that leave its momentum alone. In the rest frame the momentum is $(m,\vec 0)$ and the condition "leave it alone" is "do not boost": the little group is the rotation group, and in this algebra it is $SU(2)$ exactly, with no double cover needed, because the group the block works with is already the cover.
+A massive particle's little group is the set of Lorentz transformations that leave its momentum alone. In the rest frame the momentum is $m\,e_t$ and the condition "leave it alone" is "do not boost": the little group is the rotation group, and in this algebra it is $SU(2)$ exactly, with no double cover needed, because the group the block works with is already the cover.
 
 This article identifies the little group, defines the spin label from its representations, computes the Wigner rotation that a general transformation produces, states its cocycle, and explains what the two-to-one cover does to states.
 

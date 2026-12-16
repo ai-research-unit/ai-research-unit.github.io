@@ -12,7 +12,7 @@ The conserved charges commute with the Hamiltonian and decompose the physical Hi
 $$
 \mathcal H_{\mathrm{phys}}=\bigoplus_{Q_{\mathrm{em}},N_q,N_\ell}\mathcal H_{Q,N_q,N_\ell},
 \qquad
-J_{\mathrm{em},\mu}\ \text{conserved},\ \ N_q,\ N_\ell\ \text{conserved}.
+J_{\mathrm{em},\imath}\ \text{conserved},\ \ N_q,\ N_\ell\ \text{conserved}.
 $$
 Coherences between different charge sectors are unobservable. Every colour-singlet hadron has integer electric charge even though quarks carry $+\tfrac23$ or $-\tfrac13$.
 

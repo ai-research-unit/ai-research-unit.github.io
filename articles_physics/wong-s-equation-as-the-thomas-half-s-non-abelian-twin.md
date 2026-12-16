@@ -10,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 force equation and a precession equation, and this article compares the precession's structure with the spin's.
 
 **The term it exploits.** The force on a trajectory from the guidance equation: the colour Lorentz force
-$dp_{\mu}/d\tau=g_sT_{a}F_{a,\mu\nu}u_\nu$ together with the charge's precession. The spin's precession in the same limit
+$dp_{\imath}/d\tau=g_sT_{a}F_{a,\imath\jmath}u_\jmath$ together with the charge's precession. The spin's precession in the same limit
 carries a Thomas half; the colour's carries none, and the article's claim is that the difference is the whole of the
 twinning.
 
@@ -26,7 +26,7 @@ does not.
 **The answer.**
 
 $$
-\boxed{\;\frac{dp_{\mu}}{d\tau}=g_sT_{a}F_{a,\mu\nu}u_\nu,\qquad \frac{dQ_{a}}{d\tau}=-g_sf_{abc}u_{\mu} A_{b,\mu} Q_{c};
+\boxed{\;\frac{dp_{\imath}}{d\tau}=g_sT_{a}F_{a,\imath\jmath}u_\jmath,\qquad \frac{dQ_{a}}{d\tau}=-g_sf_{abc}u_{\imath} A_{b,\imath} Q_{c};
 \qquad \omega_{\text{colour}}=g_sB,\quad \omega_{\text{spin}}=\frac{g_sB}{2m}\cdot\frac{g-2}{2}+\ldots\;}
 $$
 
@@ -37,7 +37,7 @@ eight components.
 ## The Force on a Trajectory from the Guidance Equation
 
 **The guidance equation's content.** The guidance equation gives a trajectory from the field, and the force on it is
-the colour Lorentz force. The force's structure is fixed by gauge invariance: it must be $g_sT_{a}F_{a,\mu\nu}u_\nu$, with
+the colour Lorentz force. The force's structure is fixed by gauge invariance: it must be $g_sT_{a}F_{a,\imath\jmath}u_\jmath$, with
 the generator in the fundamental or the adjoint according to the charge's representation.
 
 **The two halves of Wong's equation.** The momentum equation and the charge equation are one system. The first moves
@@ -89,7 +89,7 @@ precession, and refuse the identification of the two frequencies. The first is d
 structure.
 
 
-**The precession's frequency.** The colour charge obeys $dQ_{a}/d\tau=-g_sf_{abc}u_{\mu} A_{b,\mu} Q_{c}$, which for a charge
+**The precession's frequency.** The colour charge obeys $dQ_{a}/d\tau=-g_sf_{abc}u_{\imath} A_{b,\imath} Q_{c}$, which for a charge
 moving through a constant colour field is a rotation with frequency $\omega_{\text{colour}}=g_sB$. At $g_s=1.5$ and a
 field strength of order $T^2=4.27\times10^{-41}$ the frequency is $1.5\times6.54\times10^{-21}=9.80\times10^{-21}$, so the charge rotates once
 in $1.0\times10^{20}$.
@@ -172,7 +172,7 @@ smooth abelian limit. The twin is structural, and the structure's two numbers ar
 
 | Symbol | Meaning |
 |---|---|
-| $p_{\mu}$ | the trajectory's momentum |
+| $p_{\imath}$ | the trajectory's momentum |
 | $Q_{a}$ | the colour charge, eight components |
 | $f_{abc}$ | the structure constants |
 | $\omega_{\text{colour}}$ | $g_sB$ |

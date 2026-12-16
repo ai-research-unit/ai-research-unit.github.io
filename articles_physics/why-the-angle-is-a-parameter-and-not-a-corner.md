@@ -34,7 +34,7 @@ corner, and the derivative is why the coefficient survives while the term does n
 density can build from $G$ and its dual. Its presence is a consequence of the density's field content and not of a
 choice.
 
-**Why it is a total derivative.** $G\tilde G=\partial_\mu K_{\mu}$ with $K$ the Chern–Simons current. In the corner the
+**Why it is a total derivative.** $G\tilde G=\partial_\imath K_{\imath}$ with $K$ the Chern–Simons current. In the corner the
 integral of a total derivative is a boundary term, and the boundary term is quantised: the winding number. So the
 corner's angle multiplies an integer.
 
@@ -150,7 +150,7 @@ which the anomaly forbids. The angle is a parameter, and the article is its book
 |---|---|
 | $\theta$ | the angle, $<10^{-10}$ |
 | $G\tilde G$ | the topological density |
-| $K_{\mu}$ | the Chern–Simons current |
+| $K_{\imath}$ | the Chern–Simons current |
 | $\alpha_s$ | $0.1179$ |
 
 ## Further Reading

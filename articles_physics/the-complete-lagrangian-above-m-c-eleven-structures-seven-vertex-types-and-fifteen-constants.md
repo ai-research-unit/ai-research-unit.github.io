@@ -197,7 +197,7 @@ The audit closes in both directions. Every constant that multiplies a row reache
 
 $$
 \underbrace{1}_{g_{4}}
-+\underbrace{2}_{\mu_{\Xi},\mu_{s}}
++\underbrace{2}_{\imath_{\Xi},\imath_{s}}
 +\underbrace{4}_{\lambda_{1},\dots,\lambda_{4}}
 +\underbrace{3}_{y,y'}
 =10 .

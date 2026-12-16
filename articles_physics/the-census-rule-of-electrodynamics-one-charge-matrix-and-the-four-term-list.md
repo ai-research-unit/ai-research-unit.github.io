@@ -117,7 +117,7 @@ fixed by the normalisation of $A$, which is fixed in turn by the statement that 
 electric field. That leaves
 
 $$
-N_{\mathrm{par}}=\underbrace{1}_{e}+\underbrace{N_f}_{\text{masses}}+\underbrace{2}_{\mu^{2},\lambda},
+N_{\mathrm{par}}=\underbrace{1}_{e}+\underbrace{N_f}_{\text{masses}}+\underbrace{2}_{\imath^{2},\lambda},
 $$
 
 and for $N_f=9$ the number is twelve.
@@ -142,7 +142,7 @@ The charge matrix is diagonal in the species basis:
 $$
 Q=\mathrm{diag}\Bigl(\underbrace{\tfrac23,\tfrac23,\tfrac23}_{u,c,t};\,
 \underbrace{-\tfrac13,-\tfrac13,-\tfrac13}_{d,s,b};\,
-\underbrace{-1,-1,-1}_{e,\mu,\tau}\Bigr),
+\underbrace{-1,-1,-1}_{e,\imath,\tau}\Bigr),
 $$
 
 with the three neutrinos absent because their entry is zero. The matrix is diagonal, and that is the whole of the
@@ -159,13 +159,13 @@ families apart.
 
 $$
 \sum_f Q_f^{2}
-=\underbrace{3\cdot\tfrac49}_{u,c,t}+\underbrace{3\cdot\tfrac19}_{d,s,b}+\underbrace{3\cdot1}_{e,\mu,\tau}
+=\underbrace{3\cdot\tfrac49}_{u,c,t}+\underbrace{3\cdot\tfrac19}_{d,s,b}+\underbrace{3\cdot1}_{e,\imath,\tau}
 =\tfrac43+\tfrac13+3=\tfrac{14}{3},
 $$
 
 $$
 \sum_f Q_f^{4}
-=\underbrace{3\cdot\tfrac{16}{81}}_{u,c,t}+\underbrace{3\cdot\tfrac1{81}}_{d,s,b}+\underbrace{3\cdot1}_{e,\mu,\tau}
+=\underbrace{3\cdot\tfrac{16}{81}}_{u,c,t}+\underbrace{3\cdot\tfrac1{81}}_{d,s,b}+\underbrace{3\cdot1}_{e,\imath,\tau}
 =\tfrac{48}{81}+\tfrac{3}{81}+3=\tfrac{51}{81}+\tfrac{243}{81}=\tfrac{98}{27}.
 $$
 

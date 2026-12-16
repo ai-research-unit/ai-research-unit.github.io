@@ -72,13 +72,13 @@ article's main structural point.
 The anomaly is the place where the corner's emptiness is most informative, because the anomaly is the one
 one-loop number that is exact.
 
-**What the anomaly is.** The axial current $j_{\mu,5}=\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$ is conserved at the
+**What the anomaly is.** The axial current $j_{\imath,5}=\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\imath)}$ is conserved at the
 classical level when $m_f=0$, and its divergence is $2im_f\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right)$. The triangle diagram adds a term
 proportional to $F\tilde F$ whose coefficient is fixed by the fermion's charge and multiplicity and by nothing
 else:
 
 $$
-\partial_\mu j_{\mu,5}=2\alpha_uF_{\mu\nu}\tilde F_{\mu\nu}
+\partial_\imath j_{\imath,5}=2\alpha_uF_{\imath\jmath}\tilde F_{\imath\jmath}
 +2im_f\left(-i\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right) .
 $$
 
@@ -139,7 +139,7 @@ even in principle. The running is not a small effect that happens to be zero; it
 scale to run with, and the corner's scale is the mass, which is fixed.
 
 **The trace of the stress tensor.** The classical Maxwell stress tensor is traceless, and the Dirac stress tensor's
-trace is $m\bar{\tilde{Ξ}}\tilde{Ξ}$. The trace anomaly — the $F^{2}$ term in $\langle T_{\mu,\mu}\rangle$ — is loop-induced
+trace is $m\bar{\tilde{Ξ}}\tilde{Ξ}$. The trace anomaly — the $F^{2}$ term in $\langle T_{\imath,\imath}\rangle$ — is loop-induced
 and absent. The corner's conformal symmetry in the massless limit is exact, and its breaking is the mass term and
 nothing else. That is the fourth empty slot, and the article records it beside the other three.
 
@@ -237,11 +237,11 @@ renormalisation group, and its largest visible error is the whole measured runni
 | $\beta(2\pi\alpha_u)$ | the beta function, zero at the corner |
 | $\gamma_m$ | the mass's anomalous dimension, zero at the corner |
 | $\Gamma$ | a decay width, zero at the corner |
-| $j_{\mu,5}$ | the axial current |
-| $F_{\mu\nu}\tilde F_{\mu\nu}$ | the pseudoscalar invariant |
+| $j_{\imath,5}$ | the axial current |
+| $F_{\imath\jmath}\tilde F_{\imath\jmath}$ | the pseudoscalar invariant |
 | $Z_1,Z_2,Z_3$ | vertex, fermion and photon renormalisations, all one |
 | $\delta m$ | the mass counterterm, zero |
-| $\langle T_{\mu,\mu}\rangle$ | the stress tensor's trace |
+| $\langle T_{\imath,\imath}\rangle$ | the stress tensor's trace |
 
 ## Further Reading
 

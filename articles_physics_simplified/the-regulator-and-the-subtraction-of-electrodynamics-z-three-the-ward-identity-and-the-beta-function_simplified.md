@@ -18,11 +18,11 @@ per unit-charge Dirac fermion, with $\bar\epsilon$ the dimensional-regularisatio
 
 ### 1. The one divergence and its coefficient
 
-The photon's self-energy is transverse, $\Pi_{\mu\nu}(k)=\bigl(k^{2}\delta_{\mu\nu}-k_\mu k_\nu\bigr)\Pi(k^{2})$, the transversality being the Ward identity, which forbids the mass term $m_\gamma^{2}\delta_{\mu\nu}$. The one-loop diagram is a fermion loop with two photon legs,
+The photon's self-energy is transverse, $\Pi_{\imath\jmath}(k)=\bigl(k^{2}\delta_{\imath\jmath}-k_\imath k_\jmath\bigr)\Pi(k^{2})$, the transversality being the Ward identity, which forbids the mass term $m_\gamma^{2}\delta_{\imath\jmath}$. The one-loop diagram is a fermion loop with two photon legs,
 $$
-i\Pi_{\mu\nu}(k)=+8\pi^{2}e^{2}\int \mathrm d^{4}q\,
-\operatorname{tr}\left[\mathbf{g}_\mu\frac{i(\mathbf{g}_\mu(q_\mu+k_\mu)+m)}{(q+k)^{2}-m^{2}}
-\mathbf{g}_\nu\frac{i(\mathbf{g}_\mu q_\mu+m)}{q^{2}-m^{2}}\right],
+i\Pi_{\imath\jmath}(k)=+8\pi^{2}e^{2}\int \mathrm d^{4}q\,
+\operatorname{tr}\left[\mathbf{g}_\imath\frac{i(\mathbf{g}_\imath(q_\imath+k_\imath)+m)}{(q+k)^{2}-m^{2}}
+\mathbf{g}_\jmath\frac{i(\mathbf{g}_\imath q_\imath+m)}{q^{2}-m^{2}}\right],
 $$
 and it is finite except for one pole:
 $$
@@ -36,7 +36,7 @@ The integral of $x(1-x)$ is the whole coefficient: $1/6$ times $4e^{2}$ gives $2
 
 ### 2. The Ward identity and $Z_1=Z_2$
 
-The identity is $k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$, with $\Gamma_\mu$ the vertex and $S$ the fermion propagator, and it is exact. The tree check is one line: $k_\mu\mathbf{g}_\mu=\mathbf{g}_\mu k_\mu=(\mathbf{g}_\mu p_\mu-m)-(\mathbf{g}_\mu(p_\mu-k_\mu)-m)=S^{-1}(p)-S^{-1}(p-k)$, which between on-shell spinors vanishes, the statement $k_\mu J_\mu=0$. At all orders the inserted momentum replaces the internal propagator by its inverse at $p$ and $p-k$, so the difference telescopes; the shift is exact for the logarithm, the quadratic piece being absent by transversality. Writing $\Gamma_\mu=Z_1\Gamma_{\mathrm{bare},\mu}$, $S=Z_2S_{\mathrm{bare}}$ and $A_\mu=Z_3^{1/2}A_{\mathrm{bare},\mu}$, the identity in renormalised quantities and the bare identity together give $Z_1=Z_2$, and the charge's renormalisation is
+The identity is $k_\imath\Gamma_\imath(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$, with $\Gamma_\imath$ the vertex and $S$ the fermion propagator, and it is exact. The tree check is one line: $k_\imath\mathbf{g}_\imath=\mathbf{g}_\imath k_\imath=(\mathbf{g}_\imath p_\imath-m)-(\mathbf{g}_\imath(p_\imath-k_\imath)-m)=S^{-1}(p)-S^{-1}(p-k)$, which between on-shell spinors vanishes, the statement $k_\imath J_\imath=0$. At all orders the inserted momentum replaces the internal propagator by its inverse at $p$ and $p-k$, so the difference telescopes; the shift is exact for the logarithm, the quadratic piece being absent by transversality. Writing $\Gamma_\imath=Z_1\Gamma_{\mathrm{bare},\imath}$, $S=Z_2S_{\mathrm{bare}}$ and $A_\imath=Z_3^{1/2}A_{\mathrm{bare},\imath}$, the identity in renormalised quantities and the bare identity together give $Z_1=Z_2$, and the charge's renormalisation is
 
 | constant | one-loop value | divergence | gauge dependence |
 |---|---|---|---|
@@ -55,11 +55,11 @@ The individual constants are gauge-dependent, but a change of gauge moves $Z_1$ 
 Minimal subtraction adds
 $$
 \mathcal L_{\mathrm{ct}}
-=-\tfrac14\delta Z_3\,F_{\mu\nu}F_{\mu\nu}
+=-\tfrac14\delta Z_3\,F_{\imath\jmath}F_{\imath\jmath}
 +\delta Z_2\,\bar\psi \mathbf D_\partial\psi
 -\delta m\,\bar\psi\psi ,
 $$
-with $\delta Z_3=-2e^{2}/(3\bar\epsilon)$, $\delta Z_2=\delta Z_1$ and $\delta m$ proportional to $m$ at one loop. The counterterm is local, dimension four, and of the same shape as the terms the fields slot admitted, so the subtraction never introduces a structure the list does not contain — the renormalisability of the category in one sentence. The shape is forced: the divergent part of every Green's function is a polynomial in the external momenta of the same degree as the term that produced it — the photon self-energy's is $k^{2}\delta_{\mu\nu}-k_\mu k_\nu$, the $F^{2}$ vertex; the fermion self-energy's is $\mathbf{g}_\mu p_\mu-m$; the vertex's is $\mathbf{g}_\mu$ — and there is no fourth shape, because the abelian list has no fourth structure. The subtraction is the list read backwards.
+with $\delta Z_3=-2e^{2}/(3\bar\epsilon)$, $\delta Z_2=\delta Z_1$ and $\delta m$ proportional to $m$ at one loop. The counterterm is local, dimension four, and of the same shape as the terms the fields slot admitted, so the subtraction never introduces a structure the list does not contain — the renormalisability of the category in one sentence. The shape is forced: the divergent part of every Green's function is a polynomial in the external momenta of the same degree as the term that produced it — the photon self-energy's is $k^{2}\delta_{\imath\jmath}-k_\imath k_\jmath$, the $F^{2}$ vertex; the fermion self-energy's is $\mathbf{g}_\imath p_\imath-m$; the vertex's is $\mathbf{g}_\imath$ — and there is no fourth shape, because the abelian list has no fourth structure. The subtraction is the list read backwards.
 
 ### 4. The beta function
 
@@ -88,9 +88,9 @@ Three regulators give the same coefficient and different bookkeeping:
 
 They agree because a logarithm is a logarithm: $\ln(\Lambda^{2}/m^{2})$, $\ln(M^{2}/m^{2})$ and $\bar\epsilon^{-1}$ differ by constants and by the scale, and the coefficient multiplying all three is the residue — which is the $\beta$ function. Minimal subtraction is the cheapest because it removes $\bar\epsilon^{-1}$ and nothing else, so the finite part is unambiguous once the scale is named.
 
-The quadratic piece is where the choice shows first. In a cutoff it is $\propto\Lambda^{2}\delta_{\mu\nu}$, not the transverse projector and therefore not $F^{2}$; the Ward identity forbids it, so it must cancel against a counterterm of that shape, and the cancellation is the statement that no photon mass is generated. Dimensional continuation makes it automatic by having no dimensionful parameter, and Pauli–Villars makes it automatic by cancelling the heavy partner against the light fermion.
+The quadratic piece is where the choice shows first. In a cutoff it is $\propto\Lambda^{2}\delta_{\imath\jmath}$, not the transverse projector and therefore not $F^{2}$; the Ward identity forbids it, so it must cancel against a counterterm of that shape, and the cancellation is the statement that no photon mass is generated. Dimensional continuation makes it automatic by having no dimensionful parameter, and Pauli–Villars makes it automatic by cancelling the heavy partner against the light fermion.
 
-The place the choice reaches the answer is the axial triangle. A regulator that does not preserve the chiral symmetry generates a spurious term in $\partial_\mu j^{5}_\mu$, of coefficient $\alpha_u/2$ per unit charge squared, whether or not the symmetry was wanted. Pauli–Villars with a mass term breaks it, naive dimensional regularisation breaks it, and the 't Hooft–Veltman prescription keeps it and reproduces the same anomaly from the regulated triangle — the anomaly being regulator-independent in value and regulator-dependent in derivation. The regulator is not a physical scale: nothing chooses $\Lambda$ or $M$, and one that survived into an answer would be a prediction of new physics, which this category makes none.
+The place the choice reaches the answer is the axial triangle. A regulator that does not preserve the chiral symmetry generates a spurious term in $\partial_\imath j^{5}_\imath$, of coefficient $\alpha_u/2$ per unit charge squared, whether or not the symmetry was wanted. Pauli–Villars with a mass term breaks it, naive dimensional regularisation breaks it, and the 't Hooft–Veltman prescription keeps it and reproduces the same anomaly from the regulated triangle — the anomaly being regulator-independent in value and regulator-dependent in derivation. The regulator is not a physical scale: nothing chooses $\Lambda$ or $M$, and one that survived into an answer would be a prediction of new physics, which this category makes none.
 
 ### 6. What is not subtracted, and the numbers
 

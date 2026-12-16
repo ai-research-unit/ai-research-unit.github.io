@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-2x2-matrix-model.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Through $\mathsf M_2$, the determinant is the algebra's complex form $N$ and the trace is twice the time — while the Minkowski interval is a different function, which the determinant equals only on the Hermitian slice — and the trace and the determinant, being two scalars of eight real data, cannot show the interior of either wall or separate the scale from the phase.
+**Claim.** Through $\mathsf M_2$, the determinant is the algebra's complex form $N$ and the trace is twice the time — while the Hermitian-slice interval is a different function, which the determinant equals only on the Hermitian slice — and the trace and the determinant, being two scalars of eight real data, cannot show the interior of either wall or separate the scale from the phase.
 
 ## The Load-Bearing Ideas
 
@@ -19,9 +19,9 @@ $$
 \det\mathsf M_2(\tilde Q)=N(\tilde Q)\ \text{for every }\tilde Q,\qquad \det\mathsf M_2(\tilde Q)=q_t^{2}-\lvert\vec q\rvert^{2}\ \text{on the Hermitian slice},
 $$
 
-with $N(\tilde Q)=Q_t^{2}+B^{2}$, $B^{2}:=Q_x^{2}+Q_y^{2}+Q_z^{2}$. The entries of the array are complex numbers and the element is a biquaternion; the map relates them, and no statement about one is a statement about the other until it is translated. $N$ is the algebra's quadratic form, multiplicative, $N(\tilde Q\tilde P)=N(\tilde Q)N(\tilde P)$, vanishing exactly on the zero divisors. The Minkowski interval is not $N$: it is what $N$ becomes when the four-vector $(q_t,\vec q)$ is put in as $\tilde Q=q_t+\sum_{\imath}iq_{\imath}\vec e_{\imath}$ with $q_t,q_{\imath}$ real, where the image $q_tI_2+q_x\sigma_x+q_y\sigma_y+q_z\sigma_z$ is Hermitian and $B^{2}=-\lvert\vec q\rvert^{2}$.
+with $N(\tilde Q)=Q_t^{2}+B^{2}$, $B^{2}:=Q_x^{2}+Q_y^{2}+Q_z^{2}$. The entries of the array are complex numbers and the element is a biquaternion; the map relates them, and no statement about one is a statement about the other until it is translated. $N$ is the algebra's quadratic form, multiplicative, $N(\tilde Q\tilde P)=N(\tilde Q)N(\tilde P)$, vanishing exactly on the zero divisors. The Hermitian-slice interval is not $N$: it is what $N$ becomes on the Hermitian slice, whose elements are $\tilde Q=q_t e_t+\sum_{\imath}i q_{\imath}\vec e_{\imath}$ with $q_t,q_{\imath}$ real and coordinate list $(q_t,\vec q)$, where the image $q_tI_2+q_x\sigma_x+q_y\sigma_y+q_z\sigma_z$ is Hermitian and $B^{2}=-\lvert\vec q\rvert^{2}$.
 
-The disagreement is not pedantic, and the cases are explicit: for $\tilde Q=e_t+\vec e_x$, $N=1+1=2$, while the element has no interval at all — it is not a displacement; for $\tilde Q=e_t+i\vec e_x$, which *is* the image of $(1,1,0,0)$, $N=1-1=0$ and the determinant is $0$, the four-vector null, so both stories agree — the case where a reader who confuses the two forms gets the right answer for the wrong reason; for $\tilde Q=2e_t+i\vec e_x$, $N=4-1=3$ and the interval is $3$, agreement again; and the disagreement appears the moment a coefficient breaks the pattern: $\tilde Q=2e_t+\vec e_x$ has $N=5$ and no interval at all. The rule: every sentence that says "the determinant is the interval" means the determinant on the Hermitian slice; every sentence that says "$N$" means the complex form — a computation that mixes them produces a positive-definite metric where the physics has a Lorentzian one. Verified on a hundred random real four-vectors: the image is Hermitian to $10^{-15}$, the determinant equals $N$, and the determinant equals $q_t^{2}-\lvert\vec q\rvert^{2}$; off the slice, on a hundred random complex elements, the determinant equals $N$ and neither of the other two in general.
+The disagreement is not pedantic, and the cases are explicit: for $\tilde Q=e_t+\vec e_x$, $N=1+1=2$, while the element has no interval at all — it is not a displacement; for $\tilde Q=e_t+i\vec e_x$, which lies on the Hermitian slice with coordinate list $(1,1,0,0)$, $N=1-1=0$ and the determinant is $0$, the interval null, so both stories agree — the case where a reader who confuses the two forms gets the right answer for the wrong reason; for $\tilde Q=2e_t+i\vec e_x$, $N=4-1=3$ and the interval is $3$, agreement again; and the disagreement appears the moment a coefficient breaks the pattern: $\tilde Q=2e_t+\vec e_x$ has $N=5$ and no interval at all. The rule: every sentence that says "the determinant is the interval" means the determinant on the Hermitian slice; every sentence that says "$N$" means the complex form — a computation that mixes them produces a positive-definite metric where the physics has a Lorentzian one. Verified on a hundred random real coordinate lists of the Hermitian slice: the image is Hermitian to $10^{-15}$, the determinant equals $N$, and the determinant equals $q_t^{2}-\lvert\vec q\rvert^{2}$; off the slice, on a hundred random complex elements, the determinant equals $N$ and neither of the other two in general.
 
 ### 2. What the matrix computes
 
@@ -53,13 +53,13 @@ What it does show completely: being an isomorphism of associative algebras, it s
 ## What the Article Does Not Claim
 
 - The determinant is not the interval: it equals $N$ for every element and equals the interval only on the Hermitian slice, and the article's rule forbids mixing the two.
-- The factor of two in the trace is not a normalisation and cannot be divided out; on the four-vector representation the corresponding trace is twice the trace here, and a reader comparing the two must keep the factor.
+- The factor of two in the trace is not a normalisation and cannot be divided out; on the four-component carrier representation the corresponding trace is twice the trace here, and a reader comparing the two must keep the factor.
 - The model is not lossy about the algebra; it is lossy about what scalar readings recover.
 - It does not claim the trace and determinant classify a frame, and it does not settle how much two eigenvalues leave undetermined.
 
 ## Five-Sentence Summary
 
-1. The determinant equals the complex form $N$ for every biquaternion, and equals the Minkowski interval $q_t^{2}-\lvert\vec q\rvert^{2}$ only on the Hermitian slice, the two agreeing on $e_t+i\vec e_x$ and $2e_t+i\vec e_x$ and diverging the moment a coefficient breaks the pattern.
+1. The determinant equals the complex form $N$ for every biquaternion, and equals the Hermitian-slice interval $q_t^{2}-\lvert\vec q\rvert^{2}$ only on the Hermitian slice, the two agreeing on $e_t+i\vec e_x$ and $2e_t+i\vec e_x$ and diverging the moment a coefficient breaks the pattern.
 2. The trace is twice the time and is blind to everything else, while the determinant is the modulus squared and is multiplicative, which is what makes the whole polar machinery run on one determinant.
 3. The singular values are $e^{\pm\theta_{\mathrm{rap}}/2}$ times the modulus, verified as $2.33964685$ and $0.42741493$ at rapidity $1.7$, and they see the boost and only the boost.
 4. Each of the two walls has one image — the singular matrices for the null cone, and the repeated-eigenvalue condition $(\operatorname{tr}M)^{2}=4\det M$ with $\det M\neq0$ for the spectral wall — and trace and determinant decide only which wall is meant.

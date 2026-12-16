@@ -118,22 +118,22 @@ which depends on the connection, so the determinant is a functional of $A$ and t
 **The inversion, done once.** With $D$ replaced by $\partial$ in the free theory,
 
 $$
-S_{F}(p)=\bigl(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+y\Xi_{0}\bigr)^{-1}=\frac{-i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+y\Xi_{0}}{p^{2}+\mathbb M^{2}},
+S_{F}(p)=\bigl(i\sum_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+y\Xi_{0}\bigr)^{-1}=\frac{-i\sum_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+y\Xi_{0}}{p^{2}+\mathbb M^{2}},
 \qquad \mathbb M=y\Xi_{0},
 $$
 
-because $\mathbb M$ commutes with $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ — the mass matrix acts on flavour and the momentum on spin. The denominator is a matrix in flavour, and the propagator is its inverse there.
+because $\mathbb M$ commutes with $i\sum_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ — the mass matrix acts on flavour and the momentum on spin. The denominator is a matrix in flavour, and the propagator is its inverse there.
 
 **The spectral form.** In the flavour basis where $\Xi_{0}$ is diagonal, the propagator is diagonal too:
 
 $$
-S_{F}(p)=\sum_{\imath=1}^{4}\frac{-i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m_{i}}{p^{2}+m_{i}^{2}}\;P_{i},
+S_{F}(p)=\sum_{\imath=1}^{4}\frac{-i\sum_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m_{i}}{p^{2}+m_{i}^{2}}\;P_{i},
 \qquad P_{i}=v_i v_i^{\dagger},
 $$
 
 with $m_{i}$ the eigenvalues. So the case's propagator is a sum of four free propagators with four masses and four projectors, and the projectors are the flavour lines'. On $D$: one at $m=-3yv$, three at $m=+yv$.
 
-**Why the residues are positive.** The denominator's pole is at $p^{2}=-m_{i}^{2}$, and the residue is $-i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m_{i}$ projected; the norms are positive because $\mathbb M$ is Hermitian. A reader who worries that a negative eigenvalue could produce a ghost should see that the sign of $m_{i}$ is not the sign of the residue's norm — the norm depends on $m_{i}^{2}$ and on the projector, both of which are positive.
+**Why the residues are positive.** The denominator's pole is at $p^{2}=-m_{i}^{2}$, and the residue is $-i\sum_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m_{i}$ projected; the norms are positive because $\mathbb M$ is Hermitian. A reader who worries that a negative eigenvalue could produce a ghost should see that the sign of $m_{i}$ is not the sign of the residue's norm — the norm depends on $m_{i}^{2}$ and on the projector, both of which are positive.
 
 **What the trace does here.** Nothing: $t$ does not appear in the denominator or in the projectors, because $\mathbb M$ does not. The propagator is the promotion's one changed object, and its change is one rule — $\Xi\to\Xi_{0}$ in the mass slot — with no kinematic consequence.
 

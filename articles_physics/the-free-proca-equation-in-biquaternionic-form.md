@@ -150,10 +150,10 @@ $$
 The first term is the Maxwell density and the second is the mass term. At $\nu_m=0$ the second vanishes identically and
 
 $$
-\mathcal{L}_{P}[A]\big|_{\nu_m=0}=-\tfrac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}=\mathcal{L}_{M}[A],
+\mathcal{L}_{P}[A]\big|_{\jmath_m=0}=-\tfrac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}=\mathcal{L}_{M}[A],
 $$
 
-which is the Maxwell density, term for term. With an external current the densities gain the same coupling $-\sum_{\imath} J_{\imath} A_{\imath}$ on both sides, and the coupling is untouched by the mass, so the identity survives: $\mathcal{L}_{P,J}|_{\nu_m=0}=\mathcal{L}_{M,J}$.
+which is the Maxwell density, term for term. With an external current the densities gain the same coupling $-\sum_{\imath} J_{\imath} A_{\imath}$ on both sides, and the coupling is untouched by the mass, so the identity survives: $\mathcal{L}_{P,J}|_{\jmath_m=0}=\mathcal{L}_{M,J}$.
 
 Two things are worth naming. The mass term is the only term in the density that is quadratic in the **potential** rather than in the field strength, and that is exactly why it is the only term the substitution touches. And the substitution is not a limit: no sequence is taken, no term is dropped as small, and the identity is an algebraic identity between two densities at $\nu_m=0$.
 
@@ -494,7 +494,7 @@ The massless limit is an exact reduction and not an approximation. At $\nu_m=0$ 
 ## Further Reading
 
 - [Introduction to the Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html), for the material sector as the carrier of the potential, the residual identity that closes it, and the charge that it cannot carry.
-- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime)](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the massless shell as the zero-divisor cone and the limit as a boundary value of the polar word rather than an interior limit.
+- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the massless shell as the zero-divisor cone and the limit as a boundary value of the polar word rather than an interior limit.
 - [Conformal Invariance and the Massless Limit in Biquaternionic Form](conformal-invariance-and-the-massless-limit-in-biquaternionic-form.html), for the mass as the single scale in $\Box_\Phi-4\pi^{2}\nu_m^{2}$, the five conformal symmetries that it breaks, and the rank drop of left multiplication by the on-shell symbol.
 - [Maxwell's Equations in the Biquaternionic Formulation](maxwells-equations-in-the-biquaternionic-formulation.html), for the massless equation that the limit recovers and for the local transformation used in the reduction.
 - Alexandre Proca, "Sur la théorie ondulatoire des électrons positifs et négatifs", *Journal de Physique et le Radium* 7 (1936) 347–353, for the original massive vector field equation.

@@ -7,12 +7,12 @@
 
 **The claim.** The QCD theta term,
 $$
-\mathcal L_\theta=\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G_{a,\mu\nu}\tilde G_{a,\mu\nu}
-=\theta_{\mathrm{QCD}}\,\partial_\mu K_{\mu},
+\mathcal L_\theta=\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}
+=\theta_{\mathrm{QCD}}\,\partial_\imath K_{\imath},
 $$
 is a total derivative. In the classical limit ($\lambda\to0$ with $g_s$ fixed, where $\lambda$ is the dimensionless loop-counting parameter) it contributes only a surface term and does not affect the equations of motion; in perturbation theory around the vacuum it produces no on-shell amplitudes because its vertex carries the epsilon tensor and the momentum transfer is constrained. It becomes physical only at the quantum level through the topology of the gauge field (instantons, the theta vacuum) and through the one-loop axial anomaly (the Adler–Bell–Jackiw triangle): a fermion chiral rotation shifts $\theta_{\mathrm{QCD}}$ and the fermion measure is not invariant, with the anomaly providing the compensating term. There is no electromagnetic theta angle (the abelian group has no instantons and $F\tilde F$ is a total derivative with trivial topology), and there is no weak CKM phase to absorb or generate CP violation.
 
-**The one-line statement.** $\theta_{\mathrm{QCD}}$ multiplies a total derivative $\partial_\mu K_{\mu}$: classically invisible, perturbatively null, but quantum-mechanically physical through instantons and the one-loop axial anomaly; there is no $\theta_{\mathrm{em}}$ and no CKM phase.
+**The one-line statement.** $\theta_{\mathrm{QCD}}$ multiplies a total derivative $\partial_\imath K_{\imath}$: classically invisible, perturbatively null, but quantum-mechanically physical through instantons and the one-loop axial anomaly; there is no $\theta_{\mathrm{em}}$ and no CKM phase.
 
 **Where this sits.** This explains [The Solutions of QCD+QED: Instantons, the Theta Vacuum and the Coulomb Field](the-solutions-of-qcd-plus-qed-instantons-the-theta-vacuum-and-the-coulomb-field.html), the counterterm counting of [The Counterterms of QCD+QED](the-counterterms-of-qcd-plus-qed-two-couplings-nine-masses-and-the-theta-term.html), and the anomaly of [The Gauge Identity, the Anomaly and the Axioms of QCD+QED](the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed.html).
 
@@ -20,31 +20,31 @@ is a total derivative. In the classical limit ($\lambda\to0$ with $g_s$ fixed, w
 
 **Chern–Simons current.** For $\mathrm{SU}(3)$,
 $$
-G_{a,\mu\nu}\tilde G_{a,\mu\nu}
-=2\,\partial_\mu\left[\varepsilon_{\mu\nu\rho\sigma}
-\left(A_{a,\nu}\partial_\rho A_{a,\sigma}+\frac{g_s}{3}f_{abc}A_{a,\nu} A_{b,\rho} A_{c,\sigma}\right)\right],
+G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}
+=2\,\partial_\imath\left[\varepsilon_{\imath\jmath\rho\sigma}
+\left(A_{a,\jmath}\partial_\rho A_{a,\sigma}+\frac{g_s}{3}f_{abc}A_{a,\jmath} A_{b,\rho} A_{c,\sigma}\right)\right],
 $$
 so
 $$
-K_{\mu}=\frac{g_s^2}{16\pi^2}\varepsilon_{\mu\nu\rho\sigma}
-\left(A_{a,\nu}\partial_\rho A_{a,\sigma}+\frac{g_s}{3}f_{abc}A_{a,\nu} A_{b,\rho} A_{c,\sigma}\right)
+K_{\imath}=\frac{g_s^2}{16\pi^2}\varepsilon_{\imath\jmath\rho\sigma}
+\left(A_{a,\jmath}\partial_\rho A_{a,\sigma}+\frac{g_s}{3}f_{abc}A_{a,\jmath} A_{b,\rho} A_{c,\sigma}\right)
 $$
 (some conventions absorb a factor 2), and
 $$
-\mathcal L_\theta=\theta_{\mathrm{QCD}}\,\partial_\mu K_{\mu},
+\mathcal L_\theta=\theta_{\mathrm{QCD}}\,\partial_\imath K_{\imath},
 \qquad
 \int\mathrm d^4x\,\mathcal L_\theta
 =\theta_{\mathrm{QCD}}\int\mathrm d^3x\,K_{0}\Big|_{\text{boundary}}.
 $$
 The integral of the topological density is the topological charge
 $$
-Q_{\mathrm{top}}=\frac{g_s^2}{32\pi^2}\int\mathrm d^4x\,G_{a,\mu\nu}\tilde G_{a,\mu\nu}\in\mathbb Z.
+Q_{\mathrm{top}}=\frac{g_s^2}{32\pi^2}\int\mathrm d^4x\,G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}\in\mathbb Z.
 $$
 
 **Classical limit.** Since $\mathcal L_\theta$ is a total derivative, its variation is a boundary term: $\delta\int\mathcal L_\theta=0$ for variations vanishing at infinity. The classical equations of motion are therefore independent of $\theta_{\mathrm{QCD}}$:
 $$
-D_\nu G_{a,\nu\mu}=g_sJ_{a,\mu},\qquad
-\partial_\nu F_{\nu\mu}=eJ_{\mathrm{em},\mu},\qquad
+D_\jmath G_{a,\jmath\imath}=g_sJ_{a,\imath},\qquad
+\partial_\jmath F_{\jmath\imath}=eJ_{\mathrm{em},\imath},\qquad
 (i\not\!D-m)q=0.
 $$
 In the classical limit of [The Classical Limit of QCD+QED](the-classical-limit-of-qcd-plus-qed-two-couplings-two-loop-weights-and-one-budget.html), $\theta_{\mathrm{QCD}}$ is completely invisible. This is the "angle the classical limit cannot see": it multiplies a total derivative and affects no classical trajectory, energy, field or current.
@@ -69,9 +69,9 @@ so $\theta_{\mathrm{QCD}}$ weights the sectors and becomes a physical parameter 
 
 **The axial anomaly.** At one loop the axial current of a massless quark is not conserved:
 $$
-\partial_\mu J_{5,\mu}
-=\frac{g_s^2N_f}{16\pi^2}G_{a,\mu\nu}\tilde G_{a,\mu\nu}
-+\alpha_u/2\sum_fN_cQ_f^2\,F_{\mu\nu}\tilde F_{\mu\nu}
+\partial_\imath J_{5,\imath}
+=\frac{g_s^2N_f}{16\pi^2}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}
++\alpha_u/2\sum_fN_cQ_f^2\,F_{\imath\jmath}\tilde F_{\imath\jmath}
 +2im_q\bar q\mathsf{V}_{\mathrm{vol}}q+\cdots,
 $$
 the Adler–Bell–Jackiw anomaly, arising from the triangle diagram with two gauge fields and an axial current (one-loop). The colour term and the electromagnetic term both appear; the colour coefficient is proportional to $N_f$ (the number of massless quarks in the anomaly) and the electromagnetic coefficient to $\sum_fN_cQ_f^2$ (which in QCD+QED is $5$ for quarks; leptons contribute to the electromagnetic anomaly if their axial current is considered, with $\sum_\alpha Q_\alpha^{2}=3$; the total electromagnetic anomaly coefficient involves all charged species, while the colour anomaly involves only quarks).
@@ -92,15 +92,15 @@ where $M_q$ is the quark mass matrix; a rotation of the quark fields can move th
 
 ## Why There Is No Electromagnetic Theta
 
-**Abelian topology.** The electromagnetic term $e^2F_{\mu\nu}\tilde F_{\mu\nu}/(32\pi^2)$ is also a total derivative,
+**Abelian topology.** The electromagnetic term $e^2F_{\imath\jmath}\tilde F_{\imath\jmath}/(32\pi^2)$ is also a total derivative,
 $$
-F_{\mu\nu}\tilde F_{\mu\nu}=2\,\partial_\mu\left(\varepsilon_{\mu\nu\rho\sigma}A_\nu\partial_\rho A_\sigma\right),
+F_{\imath\jmath}\tilde F_{\imath\jmath}=2\,\partial_\imath\left(\varepsilon_{\imath\jmath\rho\sigma}A_\jmath\partial_\rho A_\sigma\right),
 $$
 with $\int F\tilde F$ a surface term. For $\mathrm{U}(1)$ on $\mathbb R^4$, $\pi_3(\mathrm{U}(1))=0$: there are no finite-action instantons and no integer topological sectors; the integral of $F\tilde F$ over a compact Euclidean space vanishes (or is a boundary term), so there is no theta vacuum and no physical electromagnetic theta angle. The electromagnetic anomaly still exists in the divergence of the axial current (the $F\tilde F$ term in the anomaly equation), but with no instanton sectors it does not define an independent theta parameter; it is part of the anomaly matching of the axial current. Thus QCD+QED has exactly one theta parameter, $\theta_{\mathrm{QCD}}$, associated with the $\mathrm{SU}(3)_c$ topology; the QED case of [The Quantum Electrodynamics Case](the-quantum-electrodynamics-case-the-photon-quarks-and-charged-leptons-without-gluons.html) has none.
 
 ## Checks
 
-**Total derivative identity.** $G\tilde G=\partial_\mu(\cdots)$ identically in the gauge field; the integral is $Q_{\mathrm{top}}$ with the $g_s^2/(32\pi^2)$ normalisation; integer for finite-action configurations with $G_{\mu\nu}\to0$ at infinity; instanton action $8\pi^2/g_s^2$.
+**Total derivative identity.** $G\tilde G=\partial_\imath(\cdots)$ identically in the gauge field; the integral is $Q_{\mathrm{top}}$ with the $g_s^2/(32\pi^2)$ normalisation; integer for finite-action configurations with $G_{\imath\jmath}\to0$ at infinity; instanton action $8\pi^2/g_s^2$.
 
 **Classical invisibility.** $\delta S_\theta=0$ for variations vanishing at infinity; the classical equations are independent of $\theta_{\mathrm{QCD}}$; the classical solutions of the category do not depend on $\theta$.
 
@@ -114,7 +114,7 @@ with $\int F\tilde F$ a surface term. For $\mathrm{U}(1)$ on $\mathbb R^4$, $\pi
 
 ## Summary
 
-The QCD theta term $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ is a total derivative $\theta_{\mathrm{QCD}}\partial_\mu K_{\mu}$ and integrates to $\theta_{\mathrm{QCD}}Q_{\mathrm{top}}$: the classical equations and perturbative amplitudes in the trivial sector are independent of it. At the quantum level it becomes physical through instantons (action $8\pi^2/g_s^2$, theta vacuum $v_\theta=\sum_Qe^{i\theta Q}v_Q$) and through the one-loop axial anomaly, which shifts $\theta_{\mathrm{QCD}}$ under chiral rotations and makes $\bar\theta=\theta_{\mathrm{QCD}}+\arg\det M_q$ the invariant CP-odd parameter. There is no electromagnetic theta angle because $\mathrm{U}(1)$ has no instantons and $F\tilde F$ has trivial topology; there is no weak CKM phase to share CP violation, so $\bar\theta$ is the only strong CP-odd parameter. The anomaly also drives $\pi_{0}\to\gamma\gamma$ and the $\eta'$ mass, and its matching requires the Wess–Zumino–Witten term.
+The QCD theta term $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ is a total derivative $\theta_{\mathrm{QCD}}\partial_\imath K_{\imath}$ and integrates to $\theta_{\mathrm{QCD}}Q_{\mathrm{top}}$: the classical equations and perturbative amplitudes in the trivial sector are independent of it. At the quantum level it becomes physical through instantons (action $8\pi^2/g_s^2$, theta vacuum $v_\theta=\sum_Qe^{i\theta Q}v_Q$) and through the one-loop axial anomaly, which shifts $\theta_{\mathrm{QCD}}$ under chiral rotations and makes $\bar\theta=\theta_{\mathrm{QCD}}+\arg\det M_q$ the invariant CP-odd parameter. There is no electromagnetic theta angle because $\mathrm{U}(1)$ has no instantons and $F\tilde F$ has trivial topology; there is no weak CKM phase to share CP violation, so $\bar\theta$ is the only strong CP-odd parameter. The anomaly also drives $\pi_{0}\to\gamma\gamma$ and the $\eta'$ mass, and its matching requires the Wess–Zumino–Witten term.
 
 ## Extended Review: Derivation, Limits, and Consistency
 
@@ -132,7 +132,7 @@ The effective-theory logic is the same in every corner: match, run, and expand. 
 
 The corners also illustrate the difference between a parameter and a computed coefficient. The Wilson coefficients of the effective theory are not new parameters of QCD+QED; they are functions of $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, computed by matching. A corner article that lists a coefficient such as the Euler–Heisenberg coefficient, the colour-Coulomb potential, or a hyperfine splitting is therefore reporting a derived number. If the coefficient depends on a non-perturbative matrix element such as a condensate or a decay constant, the article labels it as an input from the confined sector rather than as a perturbative prediction. This labelling is the main safeguard against overstating what the corner has computed.
 
-The theta term is $\mathcal L_\theta=\theta_{\mathrm{QCD}}g_s^2G_{a,\mu\nu}\tilde G_{a,\mu\nu}/(32\pi^2)=\theta_{\mathrm{QCD}}\partial_\mu K_{\mu}$, with $K_{\mu}$ the Chern–Simons current. In the classical equations of motion it contributes only a surface term, so it does not change local solutions; in perturbation theory around the trivial vacuum, the vertex carries the epsilon tensor and on-shell amplitudes vanish because the total derivative cannot transfer momentum. At the quantum level the topological charge $Q=\int g_s^2G\tilde G/(32\pi^2)$ is an integer on compactified Euclidean space, instantons carry charge and weight $e^{i\theta Q}$, and the theta vacuum is a coherent superposition of charge sectors. A chiral rotation of the quark fields by $2\pi\alpha_u$ shifts the theta angle by $4\pi\alpha_u$ times the number of Dirac species, while the fermion measure is not invariant; the anomaly produces a compensating term proportional to $g_s^2G\tilde G/(16\pi^2)$ and $e^2Q_f^2F\tilde F/(16\pi^2)$. The abelian $F\tilde F$ term is also a total derivative, but the electromagnetic group has no instanton number in four-dimensional flat spacetime, so there is no independent $\theta_{\mathrm{em}}$ parameter. The quark mass matrix and theta can be rotated; in the absence of weak flavour mixing there is no CKM phase, and the physical CP-odd parameter is the combination of theta and the quark-mass phases. The article explains why the classical limit cannot see theta and why the loop-level anomaly and non-perturbative topology make it physical.
+The theta term is $\mathcal L_\theta=\theta_{\mathrm{QCD}}g_s^2G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}/(32\pi^2)=\theta_{\mathrm{QCD}}\partial_\imath K_{\imath}$, with $K_{\imath}$ the Chern–Simons current. In the classical equations of motion it contributes only a surface term, so it does not change local solutions; in perturbation theory around the trivial vacuum, the vertex carries the epsilon tensor and on-shell amplitudes vanish because the total derivative cannot transfer momentum. At the quantum level the topological charge $Q=\int g_s^2G\tilde G/(32\pi^2)$ is an integer on compactified Euclidean space, instantons carry charge and weight $e^{i\theta Q}$, and the theta vacuum is a coherent superposition of charge sectors. A chiral rotation of the quark fields by $2\pi\alpha_u$ shifts the theta angle by $4\pi\alpha_u$ times the number of Dirac species, while the fermion measure is not invariant; the anomaly produces a compensating term proportional to $g_s^2G\tilde G/(16\pi^2)$ and $e^2Q_f^2F\tilde F/(16\pi^2)$. The abelian $F\tilde F$ term is also a total derivative, but the electromagnetic group has no instanton number in four-dimensional flat spacetime, so there is no independent $\theta_{\mathrm{em}}$ parameter. The quark mass matrix and theta can be rotated; in the absence of weak flavour mixing there is no CKM phase, and the physical CP-odd parameter is the combination of theta and the quark-mass phases. The article explains why the classical limit cannot see theta and why the loop-level anomaly and non-perturbative topology make it physical.
 
 ### Consistency Audit
 
@@ -153,7 +153,7 @@ The third test is symmetry and anomaly content of the effective theory. Integrat
 
 ### Worked Checks and Exercises
 
-1. **Counting check.** The theta term is proportional to $\partial_\mu K_{\mu}$ and has no effect on local classical equations. Its quantum effects enter through integer instanton charge in $e^{i\theta Q}$ and through the one-loop axial anomaly. There is no $\theta_{\mathrm{em}}$ and no CKM phase. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
+1. **Counting check.** The theta term is proportional to $\partial_\imath K_{\imath}$ and has no effect on local classical equations. Its quantum effects enter through integer instanton charge in $e^{i\theta Q}$ and through the one-loop axial anomaly. There is no $\theta_{\mathrm{em}}$ and no CKM phase. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
 2. **Limit check.** Set $\theta_{\mathrm{QCD}}=0$: the CP-odd topological source is removed but the axial anomaly remains. Set $g_s=0$: the colour topological term disappears, leaving only the electromagnetic $F\tilde F$ total derivative with no theta parameter. The anomaly's electromagnetic term remains even without theta. Identify which terms disappear and which discrete labels remain, then compare with the corresponding QCD, QED, or free-layer article.
 3. **Boundary and review check.** Verify that no retained equation contains a scalar, weak boson, neutrino, Yukawa, or flavour-mixing entry. If a sentence mentions such an object, it must be stating only what is deleted or comparing with the Standard Model parent.
 

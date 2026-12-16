@@ -87,19 +87,19 @@ of mixed odd degree beyond, with no dimensionful coefficient.
 ## The Connection Equation
 
 $$
-D_{\mu}F_{\mu\nu}=g_{4}J_{\nu},
+D_{\imath}F_{\imath\jmath}=g_{4}J_{\jmath},
 \qquad
-J_{\nu}=J_{\text{fermion},\nu}+J_{\text{scalar},\nu},
+J_{\jmath}=J_{\text{fermion},\jmath}+J_{\text{scalar},\jmath},
 $$
 
-with the fermion current $\bar\xi iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t_{a}\xi$ and the scalar current $i[\Xi,D_{\nu}\Xi]$ in the
+with the fermion current $\bar\xi iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}t_{a}\xi$ and the scalar current $i[\Xi,D_{\jmath}\Xi]$ in the
 adjoint. This is the parent's equation character for character, and neither deleted coefficient appears in it.
 
 - **The scalar current vanishes at $\Xi=0$.** A zero background sources nothing, so $(A,\Xi)=(0,0)$ is a
   solution.
 - **No mass term appears.** A connection mass needs a background with $\operatorname{tr}\Xi^{2}\neq0$ and a
   non-zero commutator; above $M_{\mathrm{VR}}$ the background is zero, and the equation is
-  $D_{\mu}F_{\mu\nu}=g_{4}J_{\nu}$, not a Proca equation.
+  $D_{\imath}F_{\imath\jmath}=g_{4}J_{\jmath}$, not a Proca equation.
 - **The fifteen constraints are the parent's.** The Gauss law comes from the temporal component of this
   equation, and it is untouched because $g_{4}$ and the currents are untouched.
 
@@ -272,12 +272,12 @@ preferred scale.
 
 | symbol | meaning |
 | --- | --- |
-| $D_{\mu}$ | the gauge-covariant derivative on the adjoint, $[\cdot]$ for $\Xi$ |
-| $D^{2}$ | $D_{\mu}D_{\mu}$ |
+| $D_{\imath}$ | the gauge-covariant derivative on the adjoint, $[\cdot]$ for $\Xi$ |
+| $D^{2}$ | $D_{\imath}D_{\imath}$ |
 | $H(\bar\Xi)$ | the Hessian of $V$ at the background, the fluctuation mass matrix |
 | $\chi_{a}$ | the fifteen traceless coefficients, $\operatorname{tr}\Xi^{2}=\tfrac12\chi^{2}+\tfrac14 s^{2}$ |
 | $s$ | $\operatorname{tr}\Xi$ |
-| $J_{\nu}$ | the total current, fermion plus scalar |
+| $J_{\jmath}$ | the total current, fermion plus scalar |
 
 ## What This Article Does Not Do
 

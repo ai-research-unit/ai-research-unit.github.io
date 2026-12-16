@@ -46,7 +46,7 @@ so for increasing $\mu$ $2\pi\alpha_u$ grows (screening); for decreasing $\mu$ i
 **Threshold matching.** At a threshold $\mu=M$ where a fermion decouples, the coupling in the effective theory below $M$ is matched to the full theory above $M$:
 $$
 \alpha_s^{(n_f-1)}(M)
-=\alpha_s^{(n_f)}(M)\left[1+\frac{\alpha_s^{(n_f)}(M)}{6\pi}\ln\frac{\mu}{M}+\cdots\right]_{\mu=M}
+=\alpha_s^{(n_f)}(M)\left[1+\frac{\alpha_s^{(n_f)}(M)}{6\pi}\ln\frac{\mu}{M}+\cdots\right]_{\imath=M}
 =\alpha_s^{(n_f)}(M)+\cdots
 $$
 so at leading order the couplings are continuous at $M$; the finite matching constants enter at higher order, and the beta coefficient changes for $\mu<M$ because the heavy loop no longer contributes. Similarly for $2\pi\alpha_u$: continuous at $M$, with the heavy fermion's $N_cQ^2$ removed from the active sum below $M$. The logarithmic matching term is the finite part of the decoupling relation; the physical statement is that the piecewise one-loop couplings join continuously (up to perturbative matching) at each threshold.

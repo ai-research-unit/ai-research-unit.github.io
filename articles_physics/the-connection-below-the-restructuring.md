@@ -14,10 +14,10 @@
 
 $$
 \boxed{\;
-D_\mu=\partial_\mu
--i g_s\,\sum_{a}G_{a,\mu}T_{a}
--i g\,\sum_{a}\frac{\tau_{a}}{2}W_{a,\mu}
--i g_Y\,Y B_{\mu},
+D_\imath=\partial_\imath
+-i g_s\,\sum_{a}G_{a,\imath}T_{a}
+-i g\,\sum_{a}\frac{\tau_{a}}{2}W_{a,\imath}
+-i g_Y\,Y B_{\imath},
 \qquad
 a=1,\dots,8\ \text{for the strong group},\quad a=1,2,3\ \text{for isospin},
 \;}
@@ -52,7 +52,7 @@ What the article does not establish. No numerical value. $g_4$, $g_L$, $g_R$ are
 **1.1 The object.** Above $M_{\mathrm{VR}}$ there is one group and one derivative,
 
 $$
-D_\mu=\partial_\mu-i g_4\,A_{A,\mu}T_{A},
+D_\imath=\partial_\imath-i g_4\,A_{A,\imath}T_{A},
 \qquad A=1,\dots,15,
 $$
 
@@ -62,7 +62,7 @@ with $T_{A}$ the fifteen anti-Hermitian generators of $\mathfrak{su}(4)$. No $W$
 
 1.3 Why "fifteen and one" matters. Any statement that separates couplings above $M_{\mathrm{VR}}$ — "the leptoquark coupling is different from the gluon coupling", "the weak coupling is a second parameter" — is false, because there is one parameter. Below $M_{\mathrm{VR}}$ the four factors are not equal in status. The strong group and $B-L$ are subalgebras of the algebra that carried $g_4$, so their couplings are $g_4$ by inheritance, exactly. The weak pair is not a subalgebra: it is born at $M_{\mathrm{VR}}$ with the index, and its two couplings are free parameters whose equality to $g_4$ is the corpus's threshold assumption and not a derivation — [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html) says where that assumption fails.
 
-**1.4 The reality condition.** Each connection is real, each generator anti-Hermitian in the physicists' convention or Hermitian with the $i$ absorbed, and the whole expression is anti-Hermitian: $D^\dagger=-D$. That is what makes $D_\mu$ a derivative rather than a field, and it is the reason the algebra's anti-Hermitian subspace is the one that carries the connection.
+**1.4 The reality condition.** Each connection is real, each generator anti-Hermitian in the physicists' convention or Hermitian with the $i$ absorbed, and the whole expression is anti-Hermitian: $D^\dagger=-D$. That is what makes $D_\imath$ a derivative rather than a field, and it is the reason the algebra's anti-Hermitian subspace is the one that carries the connection.
 
 ## The Same Derivative in the Residual Basis
 
@@ -72,7 +72,7 @@ No new object: a change of basis, applied twice. The derivative is restricted, a
 
 $$
 g_4A_{A}T_{A}\ \longrightarrow\
-g_4\,\sum_{a}G_{a}T_{a}+g_4\,B\,T_{15}+g_4\left(\sum_{a}X_{a,\mu}\,T_{a,t}+\text{h.c.}\right),
+g_4\,\sum_{a}G_{a}T_{a}+g_4\,B\,T_{15}+g_4\left(\sum_{a}X_{a,\imath}\,T_{a,t}+\text{h.c.}\right),
 $$
 
 where $T_{a,t}$ are the six mixed generators. The gluon piece and the $B-L$ piece are the residual ones; the mixed piece is heavy. Note that all three carry the same $g_4$: the split is a split of generators, not of couplings.
@@ -229,7 +229,7 @@ The heavy pieces are removed, not deleted. The distinction is the subject of the
 
 | symbol | meaning |
 |---|---|
-| $D_\mu$ | the covariant derivative |
+| $D_\imath$ | the covariant derivative |
 | $g_4$, $g_L$, $g_R$ | the couplings of the three simple factors |
 | $g_{B-L}$ | the coupling of the $B-L$ factor at $M_{\mathrm{VR}}$ |
 | $g_s$, $g$, $g_Y$, $e$ | the low-energy couplings of the strong group, of isospin, of hypercharge and of electromagnetism |
@@ -245,4 +245,4 @@ The heavy pieces are removed, not deleted. The distinction is the subject of the
 - [The Heavy Sector Below Its Threshold: Decoupling, Matching, and the One Loop](the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop.html). What the removal of the heavy pieces costs.
 - [The Weinberg Angle and the Three Neutral States: One Mixture, Three Denominators](the-weinberg-angle-and-the-three-neutral-states.html). The rotation $\theta_W$ and the neutral basis.
 - [The One Coupling That Returns the Standard Model: One Equation, One Scale, One Content Statement](the-one-coupling-that-returns-the-standard-model.html). The running of these three couplings, and where it fails.
-- [The Field-Strength Biquaternion and Its Invariants](the-field-strength-biquaternion-and-its-invariants.html). The field strength built from $D_\mu$ once the photon is separated.
+- [The Field-Strength Biquaternion and Its Invariants](the-field-strength-biquaternion-and-its-invariants.html). The field strength built from $D_\imath$ once the photon is separated.

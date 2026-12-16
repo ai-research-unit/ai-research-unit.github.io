@@ -1,4 +1,4 @@
-# __The N-Regular, Spectrally Regular Sector: Apotent Elements (mass in motion)__
+# __The N-Regular, Spectrally Regular Sector: Apotent Elements__
 
 ----> <a href="../articles_physics_simplified/the-n-regular-spectrally-regular-sector-apotent-elements_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -723,168 +723,11 @@ with Hermitian parameters $q_t=r_t$, $q=r$ and axis $-\vec u$. Multiplication by
 
 ## The Material Slice
 
-### The Material Slice, in Brief
-
-On the material sector the chart is a four-momentum.
-
-$$
-\tilde P_\Phi=iEe_t+\vec p_\Phi,\qquad
-N=-E^{2}+\lvert\vec p_\Phi\rvert^{2},\qquad
-B^{2}=\lvert\vec p_\Phi\rvert^{2}.
-$$
-
-The material part of the region is $\{\vec r\neq0,\ \lvert\vec r\rvert\neq\lvert q'_t\rvert\}$ in the coordinates $\tilde Q=iq'_te_t+\vec r$, and the spectrum is
-
-$$
-\eta_{\pm}=i\left(E\pm\lvert\vec p\rvert\right)=i\,m\,e^{\pm\theta_{\mathrm{rap}}},
-\qquad
-\cosh\theta_{\mathrm{rap}}=\frac{E}{m}.
-$$
-
-A boost preserves $N$ and moves $B^{2}$. Over nine rapidities the norm was preserved to $9\times10^{-16}$ while $B^{2}$ ran from $0.0022$ to $110.3$. At the single rapidity $\theta=\operatorname{artanh}(\lvert\vec p\rvert/E)$ the momentum vanishes and $B^{2}$ vanishes with it: the boost lands on the wall.
-
-The sum of two null momenta is in the region unless the two are parallel.
-
-$$
-N(\tilde P_1+\tilde P_2)=-2E_1E_2\left(1-\cos\theta\right).
-$$
-
-One hundred random pairs reproduced the formula to $1.4\times10^{-14}$, and every sum had $B^{2}>0$ and $N<0$. Parallel rays sum to a null element, equal-energy antiparallel rays sum to a scalar multiple of $e_t$, and every other pair sums to an element of the region.
-
-
-### The Four-Momentum Chart
-
-The material sector is the chart in which the region reads as kinematics. With
-
-$$
-\tilde P_\Phi=iEe_t+\vec p_\Phi,\qquad
-E\in\mathbb{R},\quad\vec p_\Phi\in\mathbb{R}^{3},
-$$
-
-the two invariants are
-
-$$
-N=-E^{2}+\lvert\vec p\rvert^{2},\qquad
-B^{2}=\lvert\vec p\rvert^{2}\ge0 .
-$$
-
-So the material part of the region is
-
-$$
-\Sigma_{11}\cap\mathbb{B}_{\Phi}=\left\{\vec p\neq0,\ \lvert\vec p\rvert\neq\lvert E\rvert\right\},
-$$
-
-which is the material sector minus its two walls: the rest point $\vec p=0$ and the light cone $\lvert\vec p\rvert=\lvert E\rvert$.
-
-The chart was checked on a hundred random real pairs $(E,\vec p)$. The membership rule agreed with the two predicates on all hundred, and the two walls were the only failures.
-
-The region is not a causal class. It contains the timelike momenta $\lvert\vec p\rvert<\lvert E\rvert$ and the spacelike momenta $\lvert\vec p\rvert>\lvert E\rvert$, and they differ only in the sign of $N$. The name *mass in motion* describes the first; the second is in the same region, with an imaginary mass, $m=\sqrt{-N}$, and a real polar scale $\varrho=\lvert N\rvert^{1/2}$, which on that branch is a proper length and not a mass.
-
-### The Doppler Pair
-
-The two eigenvalues are the two light-cone frequencies of one momentum.
-
-$$
-\eta_{\pm}=i\left(E\pm\lvert\vec p\rvert\right)=i\,m\,e^{\pm\theta_{\mathrm{rap}}},
-\qquad
-\cosh\theta_{\mathrm{rap}}=\frac{E}{m},\qquad
-\sinh\theta_{\mathrm{rap}}=\frac{\lvert\vec p\rvert}{m}.
-$$
-
-The four elementary readings of the pair are then
-
-$$
-\eta_{+}+\eta_{-}=2iE,\qquad
-\eta_{+}-\eta_{-}=2i\lvert\vec p\rvert,\qquad
-\eta_{+}\eta_{-}=-m^{2},\qquad
-\frac{\eta_{+}}{\eta_{-}}=e^{2\theta_{\mathrm{rap}}}.
-$$
-
-The first two are the kinematics and the third is the invariant. The sum of the two frequencies is twice the energy, their difference is twice the momentum, and their product is minus the mass squared. The ratio is the square of the Doppler factor, which is why the pair is called the Doppler pair: the two eigenvalues are what one frequency becomes when it is read in the two null directions of the momentum.
-
-The fourth reading is the coupling between the first three. A rapidity is a boost parameter, and it appears here as a ratio of eigenvalues. A boost preserves the product and shifts the logarithm of the ratio by twice the rapidity; that is rapidity addition, and it is a statement about the spectral pair and not about a coordinate transformation.
-
-### The Causal Sign
-
-The sign of $N$ separates the two branches of the region on the material sector.
-
-| branch | condition | eigenvalues | mass $m=\sqrt{-N}$ | reading |
-| --- | --- | --- | --- | --- |
-| timelike | $\lvert\vec p\rvert<\lvert E\rvert$ | both on the same imaginary half | real $m>0$ | a massive particle in motion |
-| light | $\lvert\vec p\rvert=\lvert E\rvert$ | one eigenvalue zero | $m=0$ | the wall, not the region |
-| spacelike | $\lvert\vec p\rvert>\lvert E\rvert$ | on opposite imaginary halves | imaginary $m$ | a spacelike momentum |
-
-One real letter, two readings, and the branch chooses. On the spacelike branch $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N$ is real and positive, and $\varrho=\lvert N\rvert^{1/2}$ is a proper length; on the timelike branch $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$ is purely imaginary and $\varrho=m$. The mass column above is $m=\sqrt{-N}$, which is the reading the causal sign gives and not the modulus of the polar word.
-
-The two branches are the same spectral type. Both have $N\neq0$ and $B^{2}\neq0$, both have two distinct eigenvalues, and both admit the two-term writing. The difference is the position of the eigenvalues on the imaginary axis and the sign of $N$.
-
-The branch cannot be changed inside the real material sector without crossing the wall. A path from a timelike momentum to a spacelike one has $\lvert\vec p\rvert=\lvert E\rvert$ somewhere, and there $N=0$. In the complex algebra the two branches are connected, and the path passes through complex momenta; on the real chart they are two halves of one region separated by a wall.
-
-### The Boost Reaches the Wall Once
-
-A boost preserves the norm and moves the vector square.
-
-$$
-N(L\tilde P L^{*})=N(\tilde P),\qquad
-B^{2}(L\tilde P L^{*})\neq B^{2}(\tilde P)\ \text{in general},
-$$
-
-for a boost rotor $L=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u$. Over nine rapidities from $-2$ to $2$, applied to the momentum with the energy in units of $m$ and the momentum in units of $m$, $E=1.6$ and $\lvert\vec p\rvert=1.249$, the norm was preserved to $9\times10^{-16}$ and $B^{2}$ ran from $0.0022$ to $110.3$.
-
-At one rapidity the vector part vanishes.
-
-$$
-\theta_{\mathrm{rap}}=\operatorname{artanh}\frac{\lvert\vec p\rvert}{E},
-\qquad
-B^{2}\bigl(L(\theta_{\mathrm{rap}})\tilde P L(\theta_{\mathrm{rap}})^{*}\bigr)=0 .
-$$
-
-At that value the computed momentum was $0$ to machine precision, the computed energy was $1.0000000000$, and the norm was unchanged. So the boost lands exactly on the wall, and on the scalar part of it.
-
-This is the precise sense in which the wall is the rest frame. The wall is not an obstruction that a motion cannot reach; it is the endpoint of the boost that removes the motion. A particle in motion is in the region, its rest frame is on the wall, and the passage between them is a boost. The region is open, so the passage is a limit and not a jump: for every rapidity other than $\theta_{\mathrm{rap}}$ the element is still in the region.
-
-The invariance statement is therefore a two-part statement. The norm is Lorentz-invariant and the vector square is not. The first is the mass; the second is the magnitude of the momentum, which is frame-dependent and vanishes at exactly one rapidity. So the mass shell survives every boost, and the two-mode splitting survives every boost except the one that reaches the wall.
-
-### The Sum of Two Null Momenta
-
-Two null momenta sum to a momentum whose invariant mass is the pairing.
-
-$$
-\tilde P_1=iE_1+E_1\vec n_1,\qquad
-\tilde P_2=iE_2+E_2\vec n_2,\qquad
-\lvert\vec n_1\rvert=\lvert\vec n_2\rvert=1,
-$$
-
-$$
-N(\tilde P_1+\tilde P_2)=-\left(E_1+E_2\right)^{2}+\lvert E_1\vec n_1+E_2\vec n_2\rvert^{2}
-=-2E_1E_2\left(1-\cos\theta\right),
-$$
-
-with $\theta$ the angle between the two directions. One hundred random pairs reproduced the formula to $1.4\times10^{-14}$.
-
-The three cases are exhaustive.
-
-| angle | $N$ | $B^{2}$ | stratum |
-| --- | --- | --- | --- |
-| $\theta=0$, parallel | $0$ | $\left(E_1+E_2\right)^{2}$ | the null wall $\Sigma_{01}$ |
-| $\theta=\pi$ and $E_1=E_2$ | $-4E_1E_2$ | $0$ | the spectral wall $\Sigma_{10}$ |
-| $0<\theta<\pi$ otherwise | $<0$ | $>0$ | the region $\Sigma_{11}$ |
-
-All hundred random sums had $B^{2}>0$ and $N<0$, with $N$ between $-73.6$ and $-5\times10^{-4}$; the smallest magnitude occurred at the smallest angle.
-
-The mass of the sum is not the sum of the masses. Neither addend has a mass, and the sum has the mass
-
-$$
-m^{2}=2E_1E_2\left(1-\cos\theta\right),
-$$
-
-which is the invariant mass of the pair. At fixed energies it is largest for antiparallel directions, and it vanishes for parallel rays. So a region element with a mass can be built by adding two wall elements with no mass, and the mass belongs to the addition.
+The material part of this sector is read in [The N-Regular, Spectrally Regular Sector in the Material Sector: Mass in Motion](the-n-regular-spectrally-regular-sector-in-the-material-sector-mass-in-motion.html); the material reading of the open cell is stated there.
 
 ## The Informational Slice
 
-In the Hermitian sector $\mathbb{B}_{\Psi}$ the element is $\tilde Q=q_t e_t+i q\vec u$ with $q>0$, $|\vec u|=1$ and $q_t\neq\pm q$. Then $N=q_t^2-q^2\neq0$ and $B^2=-q^2\neq0$: the informational apotent elements are exactly the normal Hermitian elements off the light cone, with the real distinct eigenvalues $q_t\pm q$ and the two orthogonal projectors $\tfrac12(e_t\pm\vec u)$. The informational reading is a pure state with a real spectrum: a two-level object with both populations non-zero, and it is regular everywhere except on the light cone $q_t=\pm q$.
-
-Multiplication by $i$ gives $i q_t e_t-q\vec u\in\mathbb{B}_{\Phi}$, which satisfies $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$: the sector is preserved and the two halves are exchanged. The inverse move is multiplication by $-i$.
+The informational part of this sector is read in [The N-Regular, Spectrally Regular Sector in the Informational Sector: Mixed and Polarised States](the-n-regular-spectrally-regular-sector-in-the-informational-sector-mixed-and-polarised-states.html); the state-slice reading of the open cell is stated there.
 
 ## The Reach of the Three Carriers
 
@@ -1140,7 +983,7 @@ The mass of a sum is not the sum of the masses. Two massless addends can have a 
 
 In this category. [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) is the parent entry: it states the two predicates, the four strata, their dimensions and the independence of the two conditions, and this entry reads the open stratum of that table. [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html) reads the first predicate alone, and [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html) reads the second alone.
 
-The three walls, in the entries that follow. [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (the rest frame and the exceptional point)](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html) reads the wall $B^{2}=0$. [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime)](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html) reads the wall $N=0$, and *The Vacuum and the Nilpotent Ladder* reads their intersection; those two are the entries that follow this one in the menu. They are the complements of this entry, and each of them states as a failure what this entry states as an absence. Until they are written, the archive versions named below carry the same content.
+The three walls, in the entries that follow. [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html) reads the wall $B^{2}=0$. [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html) reads the wall $N=0$, and *The Vacuum and the Nilpotent Ladder* reads their intersection; those two are the entries that follow this one in the menu. They are the complements of this entry, and each of them states as a failure what this entry states as an absence. Until they are written, the archive versions named below carry the same content.
 
 Mathematics. [The N-Regular, Spectrally Regular Sector: Apotent Elements](../articles_maths/the-n-regular-spectrally-regular-sector-apotent-elements.html) is the source; [The Eigenbasis of a Spectrally Regular Biquaternion](../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html) owns the construction and the normalisation of the eigenbasis, and [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) owns the corners.
 

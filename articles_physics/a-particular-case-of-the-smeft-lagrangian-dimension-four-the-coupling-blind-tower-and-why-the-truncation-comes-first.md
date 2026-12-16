@@ -91,7 +91,7 @@ Two behaviours, and neither is zero.
 *The contact operators pass through untouched.* The four-fermion operator
 
 $$
-\mathcal O_{ll}=\tfrac12\bigl(i\bar\ell\,\vec e_{\mu}\,\ell\,\vec e_{\mathrm{spt}(\mu)}\bigr)\bigl(i\bar\ell\,\vec e_{\mu}\,\ell\,\vec e_{\mathrm{spt}(\mu)}\bigr),
+\mathcal O_{ll}=\tfrac12\bigl(i\bar\ell\,\vec e_{\imath}\,\ell\,\vec e_{\mathrm{spt}(\imath)}\bigr)\bigl(i\bar\ell\,\vec e_{\imath}\,\ell\,\vec e_{\mathrm{spt}(\imath)}\bigr),
 \qquad
 \frac{C_{ll}}{\Lambda^2}\,\mathcal O_{ll},
 $$
@@ -112,7 +112,7 @@ $$
 
 The six-point vertex is untouched and every vertex below it grows. The $h^6$ coefficient carries no $v$; the $h^5$, $h^4$ and $h^3$ coefficients carry $v^1$, $v^2$ and $v^3$. So an operator of this class is not merely present in the limit — it is present at every order below six and unbounded in it at the low orders, and no reading of the ray as "the interactions switched off" survives contact with the $h^3$ term.
 
-The gauge-field operators sit in the first class with a qualification worth stating. A dimension-six three-gluon operator built from \sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}$G_{a,\mu\nu}$ carries powers of $g_s$ through the field strength's definition, so its terms split: the pieces with $g_s^3$ die, the pieces with fewer die more slowly, and the piece with none — a higher-derivative Abelian term — survives. The tower is not uniformly coupling-blind; it is coupling-blind in its leading term in every case, which is enough.
+The gauge-field operators sit in the first class with a qualification worth stating. A dimension-six three-gluon operator built from \sum_{a}\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}$G_{a,\imath\jmath}$ carries powers of $g_s$ through the field strength's definition, so its terms split: the pieces with $g_s^3$ die, the pieces with fewer die more slowly, and the piece with none — a higher-derivative Abelian term — survives. The tower is not uniformly coupling-blind; it is coupling-blind in its leading term in every case, which is enough.
 
 ## Why the Truncation Comes First
 

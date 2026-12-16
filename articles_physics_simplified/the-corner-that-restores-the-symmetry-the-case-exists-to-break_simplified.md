@@ -4,7 +4,7 @@
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
 **Claim.** With both scalar masses deleted, every remaining coefficient is dimensionless, so at $\varepsilon_{\mathrm{cls}}\to0$ the
-dilatation $\Xi\mapsto e^{\omega}\Xi$, $\xi\mapsto e^{3\omega/2}\xi$, $A_{\mu}\mapsto e^{\omega}A_{\mu}$ is exact.
+dilatation $\Xi\mapsto e^{\omega}\Xi$, $\xi\mapsto e^{3\omega/2}\xi$, $A_{\imath}\mapsto e^{\omega}A_{\imath}$ is exact.
 The case's only source of scale is that symmetry's anomaly, and an anomaly is a loop effect. So the classical limit
 does not approximate the case's answer — it deletes the premise on which the answer rests. A remainder corrects a
 leading term; here there is no leading term, because the classical theory is invariant under the very transformation

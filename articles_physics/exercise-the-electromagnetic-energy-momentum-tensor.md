@@ -251,9 +251,9 @@ which holds because $F = \frac12(cF + \overline{cF})$, lets the two terms of the
 
 ## Problem 5: The Free Plane Wave — a Null Field
 
-**Statement.** For the plane wave of Problem 1, compute $T_{\imath\jmath}$ explicitly and show that it is rank one, $T_{\imath\jmath}\propto \nu_{\Phi,\imath} \nu_{\Phi,\jmath}$ with $k$ the wave four-vector; verify tracelessness and conservation on this case.
+**Statement.** For the plane wave of Problem 1, compute $T_{\imath\jmath}$ explicitly and show that it is rank one, $T_{\imath\jmath}\propto \nu_{\Phi,\imath} \nu_{\Phi,\jmath}$ with $\tilde\Upsilon_\Phi$ the wave-number element; verify tracelessness and conservation on this case.
 
-**Solution.** The wave four-vector of a wave propagating in the $+z$ direction at the medium speed is $2\pi\nu_{\Phi,\imath} = \left(\frac{\omega}{c}, 0, 0, k\right)$ with $k = \frac{\omega}{c}$. For this wave $W = \epsilon E_0^2\cos^2(kz-\omega r'_t/c)$, $S_z = cW$, and the Maxwell stress has the components
+**Solution.** The wave-number element of a wave propagating in the $+z$ direction at the medium speed has coefficient list $2\pi\nu_{\Phi,\imath} = \left(\frac{\omega}{c}, 0, 0, k\right)$ with $k = \frac{\omega}{c}$. For this wave $W = \epsilon E_0^2\cos^2(kz-\omega r'_t/c)$, $S_z = cW$, and the Maxwell stress has the components
 $$
 \sigma_{33} = \epsilon E_3^2 + \mu H_3^2 - W = -W, \qquad \sigma_{11} = \epsilon E_1^2 + \mu H_1^2 - W = \epsilon E_0^2\cos^2 - W = 0,
 $$
@@ -264,7 +264,7 @@ where $W = \epsilon E_0^2\cos^2(kz-\omega r'_t/c)$ for this wave and $1/(\mu c^2
 $$
 \boxed{\;T_{\imath\jmath} = W\begin{pmatrix} 1 & 0 & 0 & 1 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 1 & 0 & 0 & 1 \end{pmatrix} = \frac{W}{(\omega/c)^2}\,2\pi\nu_{\Phi,\imath} 2\pi\nu_{\Phi,\jmath}\;}.
 $$
-The tensor is manifestly rank one: it has one nonzero eigenvalue $2W$, along the null direction $\vec\nu_\Phi$, and it annihilates every vector orthogonal to $k$. The trace vanishes, $-T_{00} + T_{33} = -W + W = 0$, the minus on the time slot being $i^2$, consistent with Problem 3. The divergence vanishes because the wave vector is null and $W$ depends on the phase alone: $\sum_{\imath}\partial/\partial x_{\imath}\Pi_{\imath\jmath} \propto \sum_{\imath}(\partial/\partial x_{\imath} W)\nu_{\Phi,\imath} \nu_{\Phi,\jmath}$ with $\sum_{\imath}(\partial/\partial x_{\imath} W)2\pi\nu_{\Phi,\imath} = k\left(\partial/\partial r'_t\,W + \partial/\partial r_z\,W\right) = 0$, using $\partial W/\partial r_z = -\frac{1}{c}\partial W/\partial r'_t$. The direct computation confirms $\sum_{\imath}\partial/\partial x_{\imath}\Pi_{\imath\jmath} = 0$ and $\sum_{\imath}\Pi_{\imath\imath} = 0$ identically in $z$ and $r'_t$.
+The tensor is manifestly rank one: it has one nonzero eigenvalue $2W$, along the null direction $\vec\nu_\Phi$, and it annihilates every vector orthogonal to $k$. The trace vanishes, $-T_{00} + T_{33} = -W + W = 0$, the minus on the time slot being $i^2$, consistent with Problem 3. The divergence vanishes because the wave-number element is null and $W$ depends on the phase alone: $\sum_{\imath}\partial/\partial x_{\imath}\Pi_{\imath\jmath} \propto \sum_{\imath}(\partial/\partial x_{\imath} W)\nu_{\Phi,\imath} \nu_{\Phi,\jmath}$ with $\sum_{\imath}(\partial/\partial x_{\imath} W)2\pi\nu_{\Phi,\imath} = k\left(\partial/\partial r'_t\,W + \partial/\partial r_z\,W\right) = 0$, using $\partial W/\partial r_z = -\frac{1}{c}\partial W/\partial r'_t$. The direct computation confirms $\sum_{\imath}\partial/\partial x_{\imath}\Pi_{\imath\jmath} = 0$ and $\sum_{\imath}\Pi_{\imath\imath} = 0$ identically in $z$ and $r'_t$.
 
 The rank-one character is the energy–momentum expression of the vanishing biquaternion norm. A null field, $\langle\tilde F\rangle_{\natural} = 0$, is $N$-degenerate, a zero divisor of $\mathbb{B}$, and its energy–momentum tensor is built from a single null direction. The plane wave is the model case; the general null field behaves the same way pointwise, which is the content of the first further problem below.
 

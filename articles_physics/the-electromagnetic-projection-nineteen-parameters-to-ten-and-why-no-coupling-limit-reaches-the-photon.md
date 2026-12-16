@@ -79,9 +79,9 @@ The projection keeps twenty of the forty-nine, and each survivor is a row this c
 
 $$
 \mathcal L_{\mathrm{em}}
-=\underbrace{-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}}_{2}
-+\underbrace{\sum_{f}\bar{\tilde\Xi}_f\Bigl(-\sum_{\mu}\varepsilon_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}\Bigr)\tilde\Xi_f}_{13\text{–}21}
--\underbrace{i e\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}A_{\mu}Q\tilde\Xi}_{26}
+=\underbrace{-\tfrac14\sum_{\imath\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath\jmath} F_{\imath\jmath}}_{2}
++\underbrace{\sum_{f}\bar{\tilde\Xi}_f\Bigl(-\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}\Bigr)\tilde\Xi_f}_{13\text{–}21}
+-\underbrace{i e\,\bar{\tilde\Xi}\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}A_{\imath}Q\tilde\Xi}_{26}
 -\underbrace{\sum_{f}m_f\bar{\tilde\Xi}_f\tilde\Xi_f}_{30\text{–}38}
 $$
 
@@ -111,7 +111,7 @@ The vertex count falls to the one structure that has three legs. The census's $5
 
 The six gauge self-interaction structures of the display are proportional to the structure constants, and the abelian factor has none. That single sentence is where electromagnetism's linearity comes from, and it is worth separating from the more familiar statement that Maxwell's equations are linear.
 
-The non-abelian part of the curvatures is what makes the theory nonlinear. Rows $1$, $3$ and $4$ are the $G$, $W$ and $B$ curvatures, and each contains an $AAA$ piece and an $AAAA$ piece whose coefficients carry $g_s$ or $g$. Row $2$, the photon's, contains neither, because $\mathrm{U}(1)$ is abelian and its field strength is $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ with nothing added. So the six extra structures that bring the vertex count to $53$ are exactly the structures the projection removes, and the photon's equation is linear for the same reason that the gluon's is not.
+The non-abelian part of the curvatures is what makes the theory nonlinear. Rows $1$, $3$ and $4$ are the $G$, $W$ and $B$ curvatures, and each contains an $AAA$ piece and an $AAAA$ piece whose coefficients carry $g_s$ or $g$. Row $2$, the photon's, contains neither, because $\mathrm{U}(1)$ is abelian and its field strength is $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$ with nothing added. So the six extra structures that bring the vertex count to $53$ are exactly the structures the projection removes, and the photon's equation is linear for the same reason that the gluon's is not.
 
 Two consequences follow and both are used by the category's articles.
 
@@ -214,8 +214,8 @@ What the sector cannot do is as informative as what it can. It has no scalar, no
 | the decoupling | integration of the heavy carriers out, an expansion with error $(E/M)^2$ |
 | $Q$ | the electric charge, $Q=T_3+Y$, the generator of what is kept |
 | $e$ | $g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, bounded by $\min(g,g_{\mathrm Y})$ |
-| row $2$ | the photon's kinetic term, $-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}$ |
-| row $26$ | the abelian vertex, $-i e\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}A_{\mu}Q\tilde\Xi$ |
+| row $2$ | the photon's kinetic term, $-\tfrac14\sum_{\imath\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath\jmath} F_{\imath\jmath}$ |
+| row $26$ | the abelian vertex, $-i e\,\bar{\tilde\Xi}\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}A_{\imath}Q\tilde\Xi$ |
 | the twenty | rows $2$, $13$–$21$, $26$, $30$–$38$ |
 | $\mathcal L_{\mathrm{em}}$ | the sector's Lagrangian, twenty rows and no scalar |
 

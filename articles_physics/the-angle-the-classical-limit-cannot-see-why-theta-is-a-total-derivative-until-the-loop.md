@@ -8,11 +8,11 @@
 
 **The corner.** Corner 1, the classical limit, coordinate $\varepsilon_{\mathrm{cls}}\to0$. The density has four pieces and the previous
 articles treated three of them. This one takes the fourth, the term
-$\theta g_s^2/(32\pi^2)\,G_{a,\mu\nu}\tilde G_{a,\mu\nu}$, and asks what survives of it at the corner.
+$\theta g_s^2/(32\pi^2)\,G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}$, and asks what survives of it at the corner.
 
 **The term it deletes.** The corner keeps the coefficient $\theta g_s^2/32\pi^2$, because the coefficient has no
 $\frac{1}{2\pi}$, and deletes everything the coefficient multiplies. What it multiplies is a total derivative:
-$G\tilde G=\partial_\mu K_{\mu}$ with $K$ the Chern–Simons current. A total derivative's integral is a boundary term,
+$G\tilde G=\partial_\imath K_{\imath}$ with $K$ the Chern–Simons current. A total derivative's integral is a boundary term,
 and for fields that vanish at infinity in a topologically trivial sector the boundary term is zero. So the corner
 keeps a coefficient whose content is exactly nothing.
 
@@ -30,31 +30,31 @@ angle be a coordinate, which is corner 6's last article's claim and rests on thi
 **The answer.**
 
 $$
-\boxed{\;G_{a,\mu\nu}\tilde G_{a,\mu\nu}=\partial_\mu K_{\mu},
+\boxed{\;G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}=\partial_\imath K_{\imath},
 \qquad \int\mathrm d^4x\,G\tilde G=\frac{32\pi^2}{g_s^2}\nu,\ \nu\in\mathbb Z,
 \qquad S_\theta=\theta\nu,
 \qquad \left.\frac{\delta S}{\delta A}\right|_{\theta}=0\;}
 $$
 
 **Standing.** $\theta$ is one of the eight parameters. The measured bound is $|\theta|<10^{-10}$, from the neutron's
-electric dipole moment. $\tilde G_{a,\mu\nu}=\tfrac12\epsilon_{\mu\nu\rho\sigma}G_{a,\rho\sigma}$, and the $32\pi^2$ is
+electric dipole moment. $\tilde G_{a,\imath\jmath}=\tfrac12\epsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$, and the $32\pi^2$ is
 the normalisation that makes the integral an integer multiple of $32\pi^2/g_s^2$.
 
 ## The Density and the Action from the Force
 
 **The term, and its normalisation.** The fourth piece of the density is
-$\theta g_s^2/(32\pi^2)G_{a,\mu\nu}\tilde G_{a,\mu\nu}$. The $32\pi^2$ is not decoration: with
+$\theta g_s^2/(32\pi^2)G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}$. The $32\pi^2$ is not decoration: with
 $\tilde G=\tfrac12\epsilon G$ and the integral $\int G\tilde G=32\pi^2\nu/g_s^2$, the coefficient times the integral is
 $\theta\nu$, and the winding number $\nu$ is an integer. The normalisation is chosen so that the action's contribution
 is $\theta$ times a counting number.
 
-**Why a total derivative is not zero.** The statement $\int\partial_\mu K_{\mu}=0$ holds for fields that vanish at the
+**Why a total derivative is not zero.** The statement $\int\partial_\imath K_{\imath}=0$ holds for fields that vanish at the
 boundary. It fails for gauge fields that approach a pure gauge at infinity with a nonzero winding, because the
 Chern–Simons current is not gauge invariant and its boundary integral counts the winding. So the term is a total
 derivative and its integral is an integer, and the two statements are compatible: the integral is zero on the
 trivial bundle and $32\pi^2\nu/g_s^2$ on the nontrivial one.
 
-**The variation.** Varying the theta term with respect to $A_{a,\mu}$ gives a total derivative of a functional of the
+**The variation.** Varying the theta term with respect to $A_{a,\imath}$ gives a total derivative of a functional of the
 field, and the variation vanishes for variations that vanish at the boundary. So $\theta$ does not appear in the
 classical field equation. That is the sharpest statement of the corner's blindness: the equation of motion is the same
 for every $\theta$, and no classical solution depends on the angle.
@@ -118,7 +118,7 @@ subject in one sentence.
 
 ## The One-Loop Coefficient
 
-**The anomaly's number.** The axial current's divergence is $\partial_\mu j_{\mu,5}=N_fg_s^2/(16\pi^2)G\tilde G$, and
+**The anomaly's number.** The axial current's divergence is $\partial_\imath j_{\imath,5}=N_fg_s^2/(16\pi^2)G\tilde G$, and
 its coefficient is one-loop exact: no higher order corrects it. With $N_f=3$ and $g_s^2=4\pi\alpha_s$ the coefficient
 is $3\alpha_s/(4\pi)=3\times0.1179/(4\pi)=2.82\times10^{-2}$. That is $0.75$ times the loop weight
 $\alpha_s/\pi=3.75\times10^{-2}$: the anomaly is the one place where the corner's loop is not small and the coefficient
@@ -205,8 +205,8 @@ loop-induced matrix element, and the corner can neither produce it nor see it.
 |---|---|
 | $\theta$ | the vacuum angle, one of the eight parameters |
 | $\bar\theta$ | the invariant $\theta+\arg\det M$, bounded below $10^{-10}$ |
-| $\tilde G_{a,\mu\nu}$ | the dual field strength, $\tfrac12\epsilon_{\mu\nu\rho\sigma}G_{a,\rho\sigma}$ |
-| $K_{\mu}$ | the Chern–Simons current, with $G\tilde G=\partial_\mu K_{\mu}$ |
+| $\tilde G_{a,\imath\jmath}$ | the dual field strength, $\tfrac12\epsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$ |
+| $K_{\imath}$ | the Chern–Simons current, with $G\tilde G=\partial_\imath K_{\imath}$ |
 | $\nu$ | the winding number, an integer |
 | $32\pi^2/g_s^2$ | the normalisation of $\int G\tilde G$ per unit winding |
 | $2\pi/\alpha_s$ | the instanton's action, $53.3$ at $M_Z$ |

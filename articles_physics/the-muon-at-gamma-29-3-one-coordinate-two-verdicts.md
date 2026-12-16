@@ -10,35 +10,35 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** For a muon circulating in a storage ring at the magic Lorentz factor $\gamma=29.3$, the electric-field contribution to the spin precession vanishes and the spin motion is governed by the magnetic field and the anomalous magnetic moment $a_\mu=(g_\mu-2)/2$. One coordinate, the spin-precession frequency in the lab frame, yields two verdicts: the measured value confirms the Standard Model electroweak prediction including QED, weak and hadronic loop corrections, while the persistent tension with the data-driven Standard Model estimate is a loop-level discrepancy, not a tree-level signal. The Electroweak Model contributes the loop-level weak part; the tree-level relation is $g=2$ and no colour sector contributes.
+**The claim.** For a muon circulating in a storage ring at the magic Lorentz factor $\gamma=29.3$, the electric-field contribution to the spin precession vanishes and the spin motion is governed by the magnetic field and the anomalous magnetic moment $a_\imath=(g_\imath-2)/2$. One coordinate, the spin-precession frequency in the lab frame, yields two verdicts: the measured value confirms the Standard Model electroweak prediction including QED, weak and hadronic loop corrections, while the persistent tension with the data-driven Standard Model estimate is a loop-level discrepancy, not a tree-level signal. The Electroweak Model contributes the loop-level weak part; the tree-level relation is $g=2$ and no colour sector contributes.
 
 **The answer.**
 
 $$
 \boxed{\;
-\omega_a=a_\mu\frac{eB}{m_\mu},\qquad
-\text{magic }\gamma:\quad \frac{1}{\gamma^2-1}=a_\mu
-\ \Rightarrow\ \gamma=\sqrt{1+\frac{1}{a_\mu}}\simeq29.3 ;
+\omega_a=a_\imath\frac{eB}{m_\mu},\qquad
+\text{magic }\gamma:\quad \frac{1}{\gamma^2-1}=a_\imath
+\ \Rightarrow\ \gamma=\sqrt{1+\frac{1}{a_\imath}}\simeq29.3 ;
 \;}
 $$
 
-for $a_\mu\simeq1.1659\times10^{-3}$, the electric focusing term proportional to $a_\mu-1/(\gamma^2-1)$ vanishes and the ring measures $\omega_a$ directly.
+for $a_\imath\simeq1.1659\times10^{-3}$, the electric focusing term proportional to $a_\imath-1/(\gamma^2-1)$ vanishes and the ring measures $\omega_a$ directly.
 
 ## One Coordinate and Two Verdicts
 
 The muon spin precession in a magnetic storage ring is
 
 $$
-\boldsymbol\omega_a=-\frac{e}{m}\left[a_\mu\mathbf B-\left(a_\mu-\frac{1}{\gamma^2-1}\right)\beta\times\mathbf E\right],
+\boldsymbol\omega_a=-\frac{e}{m}\left[a_\imath\mathbf B-\left(a_\imath-\frac{1}{\gamma^2-1}\right)\beta\times\mathbf E\right],
 $$
 
-where the second term is the Thomas-precession/electric-field term. At $\gamma=29.3$ the bracket multiplying $\beta\times\mathbf E$ vanishes; the coordinate $\omega_a$ becomes a pure measurement of $a_\mu$ times the magnetic field. One coordinate therefore supports two verdicts: first, the measured $a_\mu$ agrees with the electroweak plus QED prediction at the tree and one-loop level, confirming the gauge structure of the Electroweak Model (the weak contribution is part of the electroweak radiative correction); second, the residual difference between the measurement and the data-driven Standard Model estimate is a precision-loop issue, sensitive to hadronic vacuum polarization and light-by-light contributions, not to the tree-level four-connection structure.
+where the second term is the Thomas-precession/electric-field term. At $\gamma=29.3$ the bracket multiplying $\beta\times\mathbf E$ vanishes; the coordinate $\omega_a$ becomes a pure measurement of $a_\imath$ times the magnetic field. One coordinate therefore supports two verdicts: first, the measured $a_\imath$ agrees with the electroweak plus QED prediction at the tree and one-loop level, confirming the gauge structure of the Electroweak Model (the weak contribution is part of the electroweak radiative correction); second, the residual difference between the measurement and the data-driven Standard Model estimate is a precision-loop issue, sensitive to hadronic vacuum polarization and light-by-light contributions, not to the tree-level four-connection structure.
 
-The weak contribution to $a_\mu$ is a one-loop effect of the electroweak gauge bosons and the Higgs; in the Electroweak Model it is computable from the $W,Z,h$ couplings and is small compared with the QED Schwinger term $\alpha_u$. The absence of a colour gauge sector removes the QCD correction to the hadronic vacuum polarization from the model itself; hadronic effects enter only through the effective low-energy description, not through gluon loops in this category. There is no colour contribution to $a_\mu$ in the model's own loop expansion.
+The weak contribution to $a_\imath$ is a one-loop effect of the electroweak gauge bosons and the Higgs; in the Electroweak Model it is computable from the $W,Z,h$ couplings and is small compared with the QED Schwinger term $\alpha_u$. The absence of a colour gauge sector removes the QCD correction to the hadronic vacuum polarization from the model itself; hadronic effects enter only through the effective low-energy description, not through gluon loops in this category. There is no colour contribution to $a_\imath$ in the model's own loop expansion.
 
-At $\gamma=29.3$, the coordinate $\omega_a$ is the same in the lab and in the rest-frame description after the kinematic Thomas transformation; the "two verdicts" are not two different physical results from one measurement but the two interpretational sides: the kinematic Thomas half is fixed by $\gamma$ and cancels in the magic ring, while the dynamical anomalous moment is the quantity compared with the electroweak prediction. The tree-level electroweak result is $a_{\mathrm{EW},\mu}=0$ (tree-level $g=2$); the nonzero value is loop-induced.
+At $\gamma=29.3$, the coordinate $\omega_a$ is the same in the lab and in the rest-frame description after the kinematic Thomas transformation; the "two verdicts" are not two different physical results from one measurement but the two interpretational sides: the kinematic Thomas half is fixed by $\gamma$ and cancels in the magic ring, while the dynamical anomalous moment is the quantity compared with the electroweak prediction. The tree-level electroweak result is $a_{\mathrm{EW},\imath}=0$ (tree-level $g=2$); the nonzero value is loop-induced.
 
-Checks: magic $\gamma=\sqrt{1+1/a_\mu}\simeq29.3$; $\omega_a=a_\mu eB/m_\mu$; electric term vanishes at magic $\gamma$; tree-level $g=2$; electroweak and QED contributions are loop-level; no colour loop or colour contribution; one coordinate $\omega_a$ compared with prediction.
+Checks: magic $\gamma=\sqrt{1+1/a_\imath}\simeq29.3$; $\omega_a=a_\imath eB/m_\mu$; electric term vanishes at magic $\gamma$; tree-level $g=2$; electroweak and QED contributions are loop-level; no colour loop or colour contribution; one coordinate $\omega_a$ compared with prediction.
 
 ## Detail: One Coordinate, Two Verdicts
 This article isolates one corner of the Electroweak Model by taking a limit or deleting a sector, and records both what survives and what the limit removes.
@@ -47,19 +47,19 @@ The central relation of the article is
 
 $$
 \boxed{\;
-\omega_a=a_\mu\frac{eB}{m_\mu},\qquad
-\text{magic }\gamma:\quad \frac{1}{\gamma^2-1}=a_\mu
-\ \Rightarrow\ \gamma=\sqrt{1+\frac{1}{a_\mu}}\simeq29.3 ;
+\omega_a=a_\imath\frac{eB}{m_\mu},\qquad
+\text{magic }\gamma:\quad \frac{1}{\gamma^2-1}=a_\imath
+\ \Rightarrow\ \gamma=\sqrt{1+\frac{1}{a_\imath}}\simeq29.3 ;
 \;}
 $$
 
 The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
-**Step 1.** for $a_\mu\simeq1.1659\times10^{-3}$, the electric focusing term proportional to $a_\mu-1/(\gamma^2-1)$ vanishes and the ring measures $\omega_a$ directly.
+**Step 1.** for $a_\imath\simeq1.1659\times10^{-3}$, the electric focusing term proportional to $a_\imath-1/(\gamma^2-1)$ vanishes and the ring measures $\omega_a$ directly.
 
-**Step 2.** where the second term is the Thomas-precession/electric-field term. At $\gamma=29.3$ the bracket multiplying $\beta\times\mathbf E$ vanishes; the coordinate $\omega_a$ becomes a pure measurement of $a_\mu$ times the magnetic field.
+**Step 2.** where the second term is the Thomas-precession/electric-field term. At $\gamma=29.3$ the bracket multiplying $\beta\times\mathbf E$ vanishes; the coordinate $\omega_a$ becomes a pure measurement of $a_\imath$ times the magnetic field.
 
-**Step 3.** The weak contribution to $a_\mu$ is a one-loop effect of the electroweak gauge bosons and the Higgs; in the Electroweak Model it is computable from the $W,Z,h$ couplings and is small compared with the QED Schwinger term $\alpha_u$.
+**Step 3.** The weak contribution to $a_\imath$ is a one-loop effect of the electroweak gauge bosons and the Higgs; in the Electroweak Model it is computable from the $W,Z,h$ couplings and is small compared with the QED Schwinger term $\alpha_u$.
 
 **Step 4.** At $\gamma=29.3$, the coordinate $\omega_a$ is the same in the lab and in the rest-frame description after the kinematic Thomas transformation; the "two verdicts" are not two different physical results from one measurement but the two interpretational sides: the kinematic Thomas half is fixed by $\gamma$ and cancels in the magic ring, while the dynamical ano.
 
@@ -80,7 +80,7 @@ Applied to this article, the ledger gives: One Coordinate, Two Verdicts is count
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -112,8 +112,8 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
+| $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

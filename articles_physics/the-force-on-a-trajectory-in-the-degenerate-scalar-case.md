@@ -27,25 +27,25 @@ and states the reading at $\mu_{s}=0$. It does not re-derive the Wong terms.
 ## The Guidance Equation and Its Derivative
 
 **The equation.** The corpus's guidance equation expresses the worldline's momentum as the phase of the field
-along the trajectory, $p_{\mu}=\partial_{\mu}S$, with the phase $S$ taken from the scalar and the connection.
+along the trajectory, $p_{\imath}=\partial_{\imath}S$, with the phase $S$ taken from the scalar and the connection.
 Differentiating along the trajectory gives
 
 $$
-\frac{dp_{\mu}}{d\tau}
-=g_{4}F_{a,\mu\nu}p_{\nu}Q_{a}
-+g_{4}f_{ab}p_{\mu}A_{b,\nu}p_{\nu}Q_{c}
--\partial_{\mu}V_{\mathrm{eff}},
+\frac{dp_{\imath}}{d\tau}
+=g_{4}F_{a,\imath\jmath}p_{\jmath}Q_{a}
++g_{4}f_{ab}p_{\imath}A_{b,\jmath}p_{\jmath}Q_{c}
+-\partial_{\imath}V_{\mathrm{eff}},
 $$
 
 in the schematic form the parent uses: the first term is the Lorentz force with the charge $Q_{a}$, the second
 is the Wong precession of the charge vector, and the third is the gradient of the scalar potential.
 
 **The two Wong terms.** The parent names two: one is the precession of the charge under the connection,
-$f_{ab}p_{\mu}A_{b,\nu}p_{\nu}Q_{c}$-like, and the other is the scalar gradient's contribution to the
+$f_{ab}p_{\imath}A_{b,\jmath}p_{\jmath}Q_{c}$-like, and the other is the scalar gradient's contribution to the
 charge's transport. Both are present in the case. The first because $g_{4}\neq0$; the second because the scalar
 gradient is nonzero for $\Xi\neq0$, even though its quadratic part now has one coefficient.
 
-**What did not change.** The structure of the equation, the number of terms, the antisymmetry of $F_{\mu\nu}$,
+**What did not change.** The structure of the equation, the number of terms, the antisymmetry of $F_{\imath\jmath}$,
 and the conservation of the total charge. A reader comparing the case's force law with the parent's finds the
 same terms and one coefficient.
 
@@ -201,10 +201,10 @@ force-law reading of the mass degeneracy.
 
 | symbol | meaning |
 | --- | --- |
-| $p_{\mu}=\partial_{\mu}S$ | the guidance equation's momentum |
+| $p_{\imath}=\partial_{\imath}S$ | the guidance equation's momentum |
 | $Q_{a}$ | the adjoint charge carried by the worldline |
 | $f_{ab}$ | the $\mathrm{SU}(4)$ structure constants, eighty nonzero |
-| $-\partial_{\mu}V_{\mathrm{eff}}$ | the scalar gradient, with the quartic part direction-dependent |
+| $-\partial_{\imath}V_{\mathrm{eff}}$ | the scalar gradient, with the quartic part direction-dependent |
 
 ## Further Reading
 

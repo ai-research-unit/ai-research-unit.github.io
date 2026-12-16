@@ -7,14 +7,14 @@
 
 One group acts on both sectors of the algebra, and the two sectors are not the same space. A unit-norm element acts by congruence on a four-momentum and on a state, and in both cases it preserves the biquaternion norm. That single fact is the whole reason the word Lorentz appears on both sides of the corpus. It is also the whole reason a careless table inverts the physics: the group preserves the norm, so the norm is the invariant in both sectors, and every quantity that runs is a coordinate of a space the group does not leave alone.
 
-The two spaces differ in kind. On the material sector the element is a four-vector, and the congruence moves its tip along a line of Minkowski space. On the informational sector the element is a state, the normalisation fixes one coordinate, and the congruence moves that coordinate too, so the state leaves the slice it was defined on. The reader who takes "the group is shared" to mean "the spaces are the same" will conclude that purity is a velocity. The conclusion is wrong, and the error is exactly one step: the step from an action on a cone to an action on a section of it.
+The two spaces differ in kind. On the material sector the element is a four-vector of $\mathbb{B}_{\Phi}$, and the congruence moves it along the sector's null geometry. On the informational sector the element is a state, the normalisation fixes one coordinate, and the congruence moves that coordinate too, so the state leaves the slice it was defined on. The reader who takes "the group is shared" to mean "the spaces are the same" will conclude that purity is a velocity. The conclusion is wrong, and the error is exactly one step: the step from an action on a cone to an action on a section of it.
 
-The article makes the step explicit. It gives the linear isometry that carries the Hermitian sector onto Minkowski space, proves that the congruence is a Lorentz transformation there, and then shows what the group does to the slice: it moves the weight, so the action on states is projective. It then separates the two metrics the ball carries. The Klein metric is the one the group preserves, and the Bures metric is not, and no boost is a Bures isometry except through its rotational part. That separation is the technical content behind the slogan of the title.
+The article makes the step explicit. It states the Lorentzian norm and signature on the Hermitian sector, proves that the congruence is a Lorentz transformation of its coefficients, and then shows what the group does to the slice: it moves the weight, so the action on states is projective. It then separates the two metrics the ball carries. The Klein metric is the one the group preserves, and the Bures metric is not, and no boost is a Bures isometry except through its rotational part. That separation is the technical content behind the slogan of the title.
 
 The findings are stated in advance.
 
 1. The norm on the two sectors is one polynomial. On $\mathbb{B}_{\Psi}$ it reads $h_t^2-\lvert\vec h\rvert^2$ with signature $(1,3)$; on $\mathbb{B}_{\Phi}$ it reads $-E^2+\lvert\vec p\rvert^2$ with signature $(3,1)$. Multiplication by $i$ carries one plane onto the other and negates the form, so the two automorphism groups are the same group.
-2. The state is a four-vector, exactly. The map $\tilde Q\mapsto(h_t,\vec h)$ is a linear isometry of $(\mathbb{B}_{\Psi},N)$ onto $\mathbb{R}^{1,3}$. A state is $\tfrac12(1,\vec s_{\Psi})$, the interior of the future cone intersected with the hyperplane $2\,\mathrm{Sc}=1$.
+2. The state is an element of the Hermitian sector, and its norm is the Lorentzian form $N(\tilde Q)=h_t^2-\lvert\vec h\rvert^2$. A state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, the interior of the future cone intersected with the hyperplane $2\,\mathrm{Sc}=1$; its coefficients are $h_t=\tfrac12$ and $\vec h=\tfrac12\vec s_{\Psi}$.
 3. The congruence is a Lorentz transformation and it does not preserve the hyperplane. A boost sends $2\,\mathrm{Sc}$ to $\cosh\theta_{\mathrm{rap}}+\sinh\theta_{\mathrm{rap}}\,s_{\parallel}$, so the doubled scalar part leaves one; only after dividing by it does the image land on the ball again, and then its radius has moved.
 4. Two metrics live on the ball and only one belongs to the group. The Klein metric is preserved to $1.7\times10^{-15}$ over a hundred draws; the Bures metric changes under a boost, by $0.224$ on the sample pair given below. The polar split $U=LR$ says why: $R$ is a Bures isometry and $L$ is not.
 5. The Wigner angle is one number read twice. It is the rotational part of a product of two boosts, it is the residual rotation of the ball, and it is relational: no single state registers it.
@@ -69,21 +69,21 @@ A quadratic form and its negative have the same automorphisms. If $g$ preserves 
 | the automorphism group | $O(1,3)$ | $O(3,1)$, the same group |
 | the distinguished direction | the temporal axis, positive | the temporal axis, negative |
 
-## The State Is a Four-Vector
+## The State and the Sector Norm
 
-### The map
+### The norm of the sector
 
-**The coordinates of the sector are the coordinates of Minkowski space, and the identification is an isometry.** Define
+**The coefficients of the sector are a real four-component list, and the norm is a Lorentzian quadratic form.** An element is $\tilde Q=h_te_t+i\vec h$ with real coefficients $h_t$ and $\vec h$; the list $(h_t,\vec h)$ displays those coefficients and is not a second object. By the first computation of the previous section,
 $$
-\mathsf{X}:\ \tilde Q=h_te_t+i\vec h\ \longmapsto\ (h_t,\vec h)\in\mathbb{R}^{1,3},
+N(\tilde Q)=h_t^2-\lvert\vec h\rvert^2,
 $$
-with the Minkowski form $t^2-\lvert\vec x\rvert^2$. The map is real-linear and bijective, and by the first computation of the previous section it satisfies $N(\tilde Q)=t^2-\lvert\vec x\rvert^2$ at $\mathsf{X}(\tilde Q)=(t,\vec x)$. Verified on a hundred random Hermitian elements, worst deviation $8.9\times10^{-16}$.
+a nondegenerate form of signature $(1,3)$ on $\mathbb{B}_{\Psi}$. Verified on a hundred random Hermitian elements, worst deviation $8.9\times10^{-16}$.
 
-On a state the map reads one line. For $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$,
+On a state the same computation reads one line. For $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, the coefficients are $h_t=\tfrac12$ and $\vec h=\tfrac12\vec s_{\Psi}$, so
 $$
-\mathsf{X}(\tilde{Ϛ}_{\Psi})=\tfrac12\bigl(1,\vec s_{\Psi}\bigr),\qquad N(\tilde{Ϛ}_{\Psi})=\tfrac14\bigl(1-\lvert\vec s_{\Psi}\rvert^2\bigr),
+N(\tilde{Ϛ}_{\Psi})=\tfrac14\bigl(1-\lvert\vec s_{\Psi}\rvert^2\bigr),
 $$
-so the impurity is a quarter of the squared Minkowski length of the state's four-vector. Verified on a hundred states, worst deviation $2.8\times10^{-17}$.
+and the impurity is a quarter of that squared form. Verified on a hundred states, worst deviation $2.8\times10^{-17}$.
 
 ### The cone and the slice
 
@@ -93,28 +93,28 @@ $$
 $$
 the centre is the maximally mixed state, and the boundary is the set of pure states. The boundary is not part of the ball and is not reached: it is the null cone of the sector, where $N=0$.
 
-The four-vector of a state is therefore half of a future-pointing timelike vector of unit Minkowski length. The factor $\tfrac12$ is the normalisation, the direction is the state, and the length is one by construction. Nothing else in the sector carries information: two states differ by their direction and by nothing else.
+The element of a state is therefore a future-pointing timelike element normalised by $h_t=\tfrac12$. The factor $\tfrac12$ is the normalisation, the direction is the state, and the norm is read from the coefficients. Nothing else in the sector carries information: two states differ by their direction and by nothing else.
 
-| the object | the element | the four-vector | the condition |
+| the object | the element | the coefficients | the condition |
 | --- | --- | --- | --- |
-| the maximally mixed state | $\tfrac12e_t$ | $\tfrac12(1,\vec 0)$ | $\lvert\vec s_{\Psi}\rvert=0$ |
-| a mixed state | $\tfrac12(e_t+i\vec s_{\Psi})$ | $\tfrac12(1,\vec s_{\Psi})$ | $0<\lvert\vec s_{\Psi}\rvert<1$ |
-| a pure state | $\tfrac12(e_t+i\vec u)$ | $\tfrac12(1,\vec u)$ | $\lvert\vec s_{\Psi}\rvert=1$, null |
-| a four-momentum | $iE e_t+\vec p$ | $(iE,\vec p)$ | $N=-m^2$ |
+| the maximally mixed state | $\tfrac12e_t$ | $h_t=\tfrac12,\ \vec h=0$ | $\lvert\vec s_{\Psi}\rvert=0$ |
+| a mixed state | $\tfrac12(e_t+i\vec s_{\Psi})$ | $h_t=\tfrac12,\ \vec h=\tfrac12\vec s_{\Psi}$ | $0<\lvert\vec s_{\Psi}\rvert<1$ |
+| a pure state | $\tfrac12(e_t+i\vec u)$ | $h_t=\tfrac12,\ \vec h=\tfrac12\vec u$ | $\lvert\vec s_{\Psi}\rvert=1$, null |
+| a four-momentum | $iE e_t+\vec p$ | $Q_t=iE,\ \vec Q=\vec p$ | $N=-m^2$ |
 
-The fourth row is the material analogue and it is not the same object. The material element's four-vector has an imaginary temporal component and a fixed negative length; the state's has a real temporal component and a positive length. The two are related by the factor $i$ of the previous section and by nothing else.
+The fourth row is the material analogue and it is not the same object. The material element has an imaginary temporal coefficient and a fixed negative norm; the state's has a real temporal coefficient and a positive norm. The two are related by the factor $i$ of the previous section and by nothing else.
 
 ## The Congruence on the Slice
 
 ### The boost in components
 
-**A boost acts on the four-vector by the Lorentz formula, and this is a computation, not an analogy.** Let $\tilde U=\cosh(\theta_{\mathrm{rap}}/2)e_t+i\sinh(\theta_{\mathrm{rap}}/2)\vec u$ with $\vec u$ a real unit vector, and let $\tilde Q=h_te_t+i\vec h$. Write $h_{\parallel}=\vec h\cdot\vec u$ and $\vec h_{\perp}=\vec h-h_{\parallel}\vec u$. Then
+**A boost acts on the element by the Lorentz formula on its coefficients, and this is a computation, not an analogy.** Let $\tilde U=\cosh(\theta_{\mathrm{rap}}/2)e_t+i\sinh(\theta_{\mathrm{rap}}/2)\vec u$ with $\vec u$ a real unit vector, and let $\tilde Q=h_te_t+i\vec h$. Write $h_{\parallel}=\vec h\cdot\vec u$ and $\vec h_{\perp}=\vec h-h_{\parallel}\vec u$. Then
 $$
 \mathrm{Cg}_{\tilde U}(\tilde Q)=\bigl(h_t\cosh\theta_{\mathrm{rap}}+h_{\parallel}\sinh\theta_{\mathrm{rap}}\bigr)e_t
 +i\bigl(h_{\parallel}\cosh\theta_{\mathrm{rap}}+h_t\sinh\theta_{\mathrm{rap}}\bigr)\vec u
 +i\vec h_{\perp},
 $$
-which is the Lorentz transformation of $(h_t,\vec h)$ along $\vec u$: the temporal component mixes with the parallel one, the perpendicular one is untouched. Verified on a hundred random boosts and states, worst deviation $1.8\times10^{-15}$.
+which is the Lorentz transformation of the coefficient list $(h_t,\vec h)$ along $\vec u$: the temporal coefficient mixes with the parallel one, the perpendicular one is untouched. Verified on a hundred random boosts and states, worst deviation $1.8\times10^{-15}$.
 
 On a state the formula is the same formula with $h_t=\tfrac12$. The image is
 $$
@@ -276,7 +276,7 @@ It does not give a scale. The algebra carries no scale through the material sect
 
 ## Summary
 
-The group is one group and the spaces are two. The congruence by a unit-norm element preserves the biquaternion norm in both sectors. On the material sector that is the Lorentz transformation of a four-vector in Minkowski space. On the informational sector it is the same Lorentz transformation of the four-vector $\tfrac12(1,\vec s_{\Psi})$, followed by a projection, because the normalisation is a coordinate and not an invariant.
+The group is one group and the spaces are two. The congruence by a unit-norm element preserves the biquaternion norm in both sectors. On the material sector that is the Lorentz transformation of an element of $\mathbb{B}_{\Phi}$. On the informational sector it is the same Lorentz transformation of the coefficients of $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, followed by a projection, because the normalisation is a coordinate and not an invariant.
 
 **The invariant is the norm and everything else runs.** The norm of the element is fixed by the congruence; the doubled scalar part, the radius and the entropy of the projected state all move, and they move monotonically. An observer who reports the entropy of the projected state reports a frame-dependent number, and the invariant content of the pair is the norm that the observer did not compute.
 
@@ -292,7 +292,7 @@ What the sharing buys is a dictionary with a fixed grammar. The group tells whic
 | $\mathbb{B}_{\Phi}$ | the anti-Hermitian sector, signature $(3,1)$ |
 | $N$ | the biquaternion norm, $N(\tilde Q)=\tilde Q\tilde Q^{\natural}$ |
 | $\mathrm{Cg}_{\tilde U}$ | the congruence $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$ |
-| $\mathsf{X}$ | the isometry $\tilde Q=h_te_t+i\vec h\mapsto(h_t,\vec h)$ |
+| $\tilde Q=h_te_t+i\vec h$ | a Hermitian element and its real coefficients $h_t,\vec h$ |
 | $\tilde{Ϛ}_{\Psi}$ | the state $\tfrac12(e_t+i\vec s_{\Psi})$ |
 | $\vec s_{\Psi}$ | the state's vector, the radius $\lvert\vec s_{\Psi}\rvert$ its impurity coordinate |
 | $\theta_{\mathrm{rap}}$ | the rapidity of a boost |

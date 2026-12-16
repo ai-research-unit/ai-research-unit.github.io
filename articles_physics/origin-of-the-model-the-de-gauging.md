@@ -73,46 +73,46 @@ In the unbroken basis the five blocks read
 $$
 \begin{aligned}
 \mathcal L_1
-&=-\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
--\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}
--\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
+&=-\tfrac14\sum_a\sum_{\imath\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}
+-\tfrac14\sum_a\sum_{\imath\jmath}W_{a,\imath\jmath}W_{a,\imath\jmath}
+-\tfrac14\sum_{\imath\jmath}B_{\imath\jmath}B_{\imath\jmath},\\
 \mathcal L_{1/2}
-&=-\sum_f\sum_\mu\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)},\\
+&=-\sum_f\sum_\imath\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)},\\
 \mathcal L_0
-&=\sum_\mu(D_\mu H)^\dagger(D_\mu H)
+&=\sum_\imath(D_\imath H)^\dagger(D_\imath H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}
 &=-\sum_{u,d,e}\left(y_u\bar Q_L\tilde\omicron_{\mathrm{hgs}} u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)+\text{h.c.},\\
 \mathcal L_{1,\mathrm{top}}
-&=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
+&=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\imath\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}.
 \end{aligned}
 $$
 
-The gauge interactions are inside $D_\mu$; the gauge self-interactions are inside the curvatures; the fermion masses
+The gauge interactions are inside $D_\imath$; the gauge self-interactions are inside the curvatures; the fermion masses
 and the $h\bar ff$ couplings are inside the Yukawa block. In the mass basis the same object reads
 
 $$
 \begin{aligned}
 \mathcal L_1
-&=-\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
--\tfrac14\sum_{\mu\nu}F_{\mu\nu}F_{\mu\nu}
--\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12\sum_{\mu\nu}W_{+,\mu\nu}W_{-,\mu\nu},\\
+&=-\tfrac14\sum_a\sum_{\imath\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}
+-\tfrac14\sum_{\imath\jmath}F_{\imath\jmath}F_{\imath\jmath}
+-\tfrac14\sum_{\imath\jmath}Z_{\imath\jmath}Z_{\imath\jmath}
+-\tfrac12\sum_{\imath\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath},\\
 \mathcal L_{1/2}
-&=-\sum_{\imath}\sum_\mu\bar{\tilde{Ξ}}_i\,\vec e_{\mu}\,(D_{\mu}\tilde{Ξ}_i)\,\vec e_{\mathrm{spt}(\mu)},\\
+&=-\sum_{\imath}\sum_\imath\bar{\tilde{Ξ}}_i\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ}_i)\,\vec e_{\mathrm{spt}(\imath)},\\
 \mathcal L_0
-&=\sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
+&=\sum_\imath\tfrac12\partial_\imath h\,\partial_\imath h
 -\tfrac12m_h^2h^2
-+\sum_\mu M_W^2W_{+,\mu} W_{-,\mu}
-+\sum_\mu\tfrac12M_Z^2Z_\mu Z_\mu\\
-&\quad+\sum_\mu\tfrac{2M_W^2}{v}h\,W_{+,\mu} W_{-,\mu}
-+\sum_\mu\tfrac{M_Z^2}{v}h\,Z_\mu Z_\mu
-+\sum_\mu\tfrac{M_W^2}{v^2}h^2W_{+,\mu} W_{-,\mu}
-+\sum_\mu\tfrac{M_Z^2}{2v^2}h^2Z_\mu Z_\mu+\cdots,\\
++\sum_\imath M_W^2W_{+,\imath} W_{-,\imath}
++\sum_\imath\tfrac12M_Z^2Z_\imath Z_\imath\\
+&\quad+\sum_\imath\tfrac{2M_W^2}{v}h\,W_{+,\imath} W_{-,\imath}
++\sum_\imath\tfrac{M_Z^2}{v}h\,Z_\imath Z_\imath
++\sum_\imath\tfrac{M_W^2}{v^2}h^2W_{+,\imath} W_{-,\imath}
++\sum_\imath\tfrac{M_Z^2}{2v^2}h^2Z_\imath Z_\imath+\cdots,\\
 \mathcal L_{1/2\otimes0}
 &=-\sum_i m_i\bar{\tilde{Ξ}}_i\tilde{Ξ}_i-\sum_{\imath}\frac{m_i}{v}h\bar{\tilde{Ξ}}_i\tilde{Ξ}_i,\\
 \mathcal L_{1,\mathrm{top}}
-&=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
+&=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\imath\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}.
 \end{aligned}
 $$
 
@@ -200,18 +200,18 @@ The five decisions assemble one density:
 $$
 \begin{aligned}
 \mathcal L_{\mathrm{free}}
-={}&-\tfrac14\sum_{a=1}^{8}G_{a,\mu\nu}G_{a,\mu\nu}
--\tfrac14F_{\mu\nu}F_{\mu\nu}
--\tfrac14Z_{\mu\nu}Z_{\mu\nu}
--\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}\\
-&+\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
--\sum_f\sum_{\mu}\bar{\tilde{Ξ}}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\mu)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
-+M_W^2W_{+,\mu} W_{-,\mu}+\tfrac12M_Z^2Z_\mu Z_\mu .
+={}&-\tfrac14\sum_{a=1}^{8}G_{a,\imath\jmath}G_{a,\imath\jmath}
+-\tfrac14F_{\imath\jmath}F_{\imath\jmath}
+-\tfrac14Z_{\imath\jmath}Z_{\imath\jmath}
+-\tfrac12W_{+,\imath\jmath}W_{-,\imath\jmath}\\
+&+\tfrac12\partial_\imath h\,\partial_\imath h-\tfrac12m_h^2h^2
+-\sum_f\sum_{\imath}\bar{\tilde{Ξ}}_f\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_f)\,\vec e_{\mathrm{spt}(\imath)} - \sum_f m_f\bar{\tilde{Ξ}}_f\tilde{Ξ}_f
++M_W^2W_{+,\imath} W_{-,\imath}+\tfrac12M_Z^2Z_\imath Z_\imath .
 \end{aligned}
 $$
 
 Every term is quadratic. The curvatures carry no self-interaction because the structure constants multiply the
-coupling; the fermion line carries no vertex because \(D_\mu\) has become \(\partial_\mu\); the scalar line carries no
+coupling; the fermion line carries no vertex because \(D_\imath\) has become \(\partial_\imath\); the scalar line carries no
 potential because \(h^3\), \(h^4\), \(hVV\) and \(hhVV\) are deleted; the Yukawa block contributes only the masses.
 
 The density is the object the remaining fifteen rungs act on. The field-equation rung varies it; the promotion rung
@@ -283,10 +283,10 @@ The case tree below the free layer has four leaves. Each is a further deletion o
 
 | leaf | kept | deleted | the density |
 |---|---|---|---|
-| Maxwell | $\mathcal L_{1,A}$ | every other row | $-\tfrac14F_{\mu\nu}F_{\mu\nu}$ |
-| Proca | free $W_\pm$ kinetic and the $W$ mass | every other row | $-\tfrac12W_{+,\mu\nu}W_{-,\mu\nu}+M_W^2W_{+,\mu} W_{-,\mu}$ |
-| Dirac | electron kinetic and mass | every other row | $-\sum_{\mu}\bar{\tilde{Ξ}}_e\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ}_e)\,\vec e_{\mathrm{spt}(\mu)} - m_e\bar{\tilde{Ξ}}_e\tilde{Ξ}_e$ |
-| Klein–Gordon | $h$ kinetic and mass | every other row | $\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2$ |
+| Maxwell | $\mathcal L_{1,A}$ | every other row | $-\tfrac14F_{\imath\jmath}F_{\imath\jmath}$ |
+| Proca | free $W_\pm$ kinetic and the $W$ mass | every other row | $-\tfrac12W_{+,\imath\jmath}W_{-,\imath\jmath}+M_W^2W_{+,\imath} W_{-,\imath}$ |
+| Dirac | electron kinetic and mass | every other row | $-\sum_{\imath}\bar{\tilde{Ξ}}_e\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ}_e)\,\vec e_{\mathrm{spt}(\imath)} - m_e\bar{\tilde{Ξ}}_e\tilde{Ξ}_e$ |
+| Klein–Gordon | $h$ kinetic and mass | every other row | $\tfrac12\partial_\imath h\,\partial_\imath h-\tfrac12m_h^2h^2$ |
 
 The four leaves are the four block types, which is why the category has four and not five: the topological block is
 deleted at the free layer, and the scalar line is an inclusion rather than an identity. The Proca leaf keeps the
@@ -368,7 +368,7 @@ radius of the case is the interaction it deleted.
 | symbol | meaning |
 |---|---|
 | $\mathcal L_1,\mathcal L_{1/2},\mathcal L_0,\mathcal L_{1/2\otimes0},\mathcal L_{1,\mathrm{top}}$ | the five spin blocks of the display |
-| $G_{a,\mu\nu},F_{\mu\nu},Z_{\mu\nu},W_{\pm,\mu\nu}$ | the gluon, photon, $Z$ and $W$ curvatures |
+| $G_{a,\imath\jmath},F_{\imath\jmath},Z_{\imath\jmath},W_{\pm,\imath\jmath}$ | the gluon, photon, $Z$ and $W$ curvatures |
 | $g_s,g,g_{\mathrm Y}$ | the strong, weak and hypercharge couplings |
 | $y_f,\varpi_{\mathrm{cpl}}$ | the Yukawa and quartic couplings |
 | $v$ | the vacuum expectation value |

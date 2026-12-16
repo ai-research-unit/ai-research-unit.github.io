@@ -215,9 +215,9 @@ one has: the **Borel–Pompeiu formula** $V_{\mathrm{vek},\pm\alpha}f+T_{\pm\alp
 **The extendability problem.** The question the authors pose is the boundary-value problem for the chiral system: given two Hölder-continuous vectors $\vec{\mathcal E}_\Gamma,\vec{\mathcal H}_\Gamma$ on the boundary $\Gamma$ of a bounded domain $\Omega$, does there exist a pair $(\vec{\mathcal E},\vec{\mathcal H})$ satisfying the chiral Maxwell equations $(12)$ in $\Omega$ and coinciding with $\vec{\mathcal E}_\Gamma,\vec{\mathcal H}_\Gamma$ on $\Gamma$? Through $(14)$ the problem splits into the two boundary-value problems
 
 $$
-D_{3-\nu_{\Phi,-}}Ξ=0\ \text{in }\Omega,\quad Ξ|_\Gamma=\vec{\mathcal E}_\Gamma+i\vec{\mathcal H}_\Gamma,
+D_{3-\jmath_{\Phi,-}}Ξ=0\ \text{in }\Omega,\quad Ξ|_\Gamma=\vec{\mathcal E}_\Gamma+i\vec{\mathcal H}_\Gamma,
 \qquad
-D_{3+\nu_{\Phi,+}}\tilde{Ξ}=0\ \text{in }\Omega,\quad \tilde{Ξ}|_\Gamma=\vec{\mathcal E}_\Gamma-i\vec{\mathcal H}_\Gamma,
+D_{3+\jmath_{\Phi,+}}\tilde{Ξ}=0\ \text{in }\Omega,\quad \tilde{Ξ}|_\Gamma=\vec{\mathcal E}_\Gamma-i\vec{\mathcal H}_\Gamma,
 $$
 
 and each of these has the solvability criterion $Q_\alpha v=T_\alpha g$ on $\Gamma$ for the inhomogeneous problem $D_\alpha f=g$, $f|_\Gamma=v$ (the **Theorem 6** of the paper). Combining the two criteria through $(14)$ gives the authors' **complete solution of the extendability problem**: the pair $(\vec{\mathcal E}_\Gamma,\vec{\mathcal H}_\Gamma)$ extends to a solution of $(12)$ in $\Omega$ if and only if two integral conditions on $\Gamma$ are satisfied, and then the solution is given by the Stratton–Chu representation. The two conditions are exactly the two boundary-value criteria, one for each circular polarisation.
@@ -261,17 +261,17 @@ with $\vec f$ a prescribed tangential field; this is the source's equation $(14)
 **The basis.** The approximation space is spanned by the fundamental solutions of the two shifted operators, evaluated at source points placed on an auxiliary surface. For the exterior problem the sources lie on a closed surface $\Gamma_{-}$ enclosed by $\Gamma$, the points $\{y_{j,-}\}$ being dense on it, and the two families are
 
 $$
-\mathcal{V}_{\mathrm{vek},\nu_{\Phi,+},j}=\mathcal{V}_{\mathrm{vek},\nu_{\Phi,+}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-y_{j,-}),
+\mathcal{V}_{\mathrm{vek},\jmath_{\Phi,+},j}=\mathcal{V}_{\mathrm{vek},\jmath_{\Phi,+}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-y_{j,-}),
 \qquad
-\mathcal{V}_{\mathrm{vek},-\nu_{\Phi,-},j}=\mathcal{V}_{\mathrm{vek},-\nu_{\Phi,-}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-y_{j,-}),
+\mathcal{V}_{\mathrm{vek},-\jmath_{\Phi,-},j}=\mathcal{V}_{\mathrm{vek},-\jmath_{\Phi,-}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-y_{j,-}),
 $$
 
 the source's systems $(11)$; for the interior problem the sources lie on a surface $\Gamma_{+}$ enclosing the scatterer and the same construction uses $(10)$. That a dense set of sources suffices is the content of the source's two **completeness theorems** (Theorems 5 and 6): for boundary data in $H^s(\Gamma)$, $s>1$, that are extendable into the relevant domain, and provided $\nu_{\Phi}^{+2},\nu_{\Phi}^{-2}$ are not Dirichlet eigenvalues of the auxiliary domain, the data are approximated to arbitrary precision in $H^{s-1}(\Gamma)$ by right-linear combinations
 
 $$
-\vec{\mathcal E}_{\Gamma,N}=\tfrac12\Bigl(\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},\nu_{\Phi,+},j}\,a_j+\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},-\nu_{\Phi,-},j}\,b_j\Bigr),
+\vec{\mathcal E}_{\Gamma,N}=\tfrac12\Bigl(\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},\jmath_{\Phi,+},j}\,a_j+\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},-\jmath_{\Phi,-},j}\,b_j\Bigr),
 \qquad
-\vec{\mathcal H}_{\Gamma,N}=\tfrac{1}{2i}\Bigl(\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},\nu_{\Phi,+},j}\,a_j-\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},-\nu_{\Phi,-},j}\,b_j\Bigr),
+\vec{\mathcal H}_{\Gamma,N}=\tfrac{1}{2i}\Bigl(\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},\jmath_{\Phi,+},j}\,a_j-\sum_{j=1}^{N}\mathcal{V}_{\mathrm{vek},-\jmath_{\Phi,-},j}\,b_j\Bigr),
 $$
 
 with $a_j,b_j\in\mathbb B$ constant. The completeness theorem is the extension to the exterior problem of the extendability characterisation of the previous section: the same operators $P_\alpha,Q_\alpha$ that decide whether data extend also decide whether the basis can represent them.
@@ -279,9 +279,9 @@ with $a_j,b_j\in\mathbb B$ constant. The completeness theorem is the extension t
 **The collocation scheme.** Two properties of the basis fix the algebra of the method. First, a $\mathcal V_{\mathrm{vek},\pm\alpha}$ is a **full** biquaternion, not a vector: it has scalar part $\pm\alpha\,\mathrm{Sd}_\alpha$ and vector part $-\mathrm{grad}\,\mathrm{Sd}_\alpha$. A right-linear combination of them with generic coefficients is therefore not purely vectorial, whereas the fields are; the source's **Remark 7** adds the two scalar-part conditions
 
 $$
-\mathrm{Sc}\Bigl(\sum_{j}\mathcal{V}_{\mathrm{vek},\nu_{\Phi,+},j}\,a_j+\sum_{j}\mathcal{V}_{\mathrm{vek},-\nu_{\Phi,-},j}\,b_j\Bigr)=0,
+\mathrm{Sc}\Bigl(\sum_{j}\mathcal{V}_{\mathrm{vek},\jmath_{\Phi,+},j}\,a_j+\sum_{j}\mathcal{V}_{\mathrm{vek},-\jmath_{\Phi,-},j}\,b_j\Bigr)=0,
 \qquad
-\mathrm{Sc}\Bigl(\sum_{j}\mathcal{V}_{\mathrm{vek},\nu_{\Phi,+},j}\,a_j-\sum_{j}\mathcal{V}_{\mathrm{vek},-\nu_{\Phi,-},j}\,b_j\Bigr)=0
+\mathrm{Sc}\Bigl(\sum_{j}\mathcal{V}_{\mathrm{vek},\jmath_{\Phi,+},j}\,a_j-\sum_{j}\mathcal{V}_{\mathrm{vek},-\jmath_{\Phi,-},j}\,b_j\Bigr)=0
 $$
 
 as two further equations at each collocation point. Second, the unknowns are the $2N$ biquaternions $a_j,b_j$, that is $8N$ complex numbers; each collocation point supplies the two complex tangential components of the boundary condition plus the two scalar conditions, four complex equations in all, so $2N$ points close the system, which is linear in the coefficients. Collocating the boundary condition rather than the field is justified by a stability estimate of the source: the field in any closed interior subset $\Omega_{-,r}$ of $\Omega_{-}$ is controlled by the boundary residual,
@@ -364,7 +364,7 @@ $$
 
 with the normalisation now applied locally, $\vec{\mathcal E}=\vec E/c$, $\vec{\mathcal H}=Z\vec H/c$ — the source's §7 normalisation, which differs from the §4 normalisation used above by the common factor $1/c$. The reformulation of the preceding sections does not survive unchanged, because the medium parameters no longer commute with the derivatives; but there is a regime in which it does.
 
-**Slowly changing media.** Put $\epsilon_{\mathrm{gr}}=\tfrac12\,\mathrm{grad}\ln\epsilon$ and $\mu_{\mathrm{gr}}=\tfrac12\,\mathrm{grad}\ln\mu$ — the logarithmic gradients of the two medium constants, which is what the source's half powers amount to; these are the dimensionless vectors of §7, and $\epsilon_{\mathrm{gr}}/\nu_{\Phi}$, $\mu_{\mathrm{gr}}/\nu_{\Phi}$ are dimensionless too. In equation $(31)$ of the source the medium variation enters only through the multiplication operators $M_{\epsilon_{\mathrm{gr}}/\nu_{\Phi}}$ and $M_{\mu_{\mathrm{gr}}/\nu_{\Phi}}$. If $|\epsilon_{\mathrm{gr}}|,|\mu_{\mathrm{gr}}|\ll|\nu_{\Phi}|$ those two terms are negligible, and the diagonalisation survives: the two combinations
+**Slowly changing media.** Put $\epsilon_{\mathrm{gr}}=\tfrac12\,\mathrm{grad}\ln\epsilon$ and $\mu_{\mathrm{gr}}=\tfrac12\,\mathrm{grad}\ln\mu$ — the logarithmic gradients of the two medium constants, which is what the source's half powers amount to; these are the dimensionless vectors of §7, and $\epsilon_{\mathrm{gr}}/\nu_{\Phi}$, $\mu_{\mathrm{gr}}/\nu_{\Phi}$ are dimensionless too. In equation $(31)$ of the source the medium variation enters only through the multiplication operators $M_{\epsilon_{\mathrm{gr}}/\jmath_{\Phi}}$ and $M_{\imath_{\mathrm{gr}}/\jmath_{\Phi}}$. If $|\epsilon_{\mathrm{gr}}|,|\mu_{\mathrm{gr}}|\ll|\nu_{\Phi}|$ those two terms are negligible, and the diagonalisation survives: the two combinations
 
 $$
 Ξ=\vec{\mathcal E}+i\vec{\mathcal H},

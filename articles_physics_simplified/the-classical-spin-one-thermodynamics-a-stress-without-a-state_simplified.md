@@ -5,7 +5,7 @@
 
 **Claim.** The classical Proca band keeps the equation of state and loses the state: $p=\varepsilon=\frac12m^{2}r^{2}$ with $c_s^{2}=1$ is inherited unchanged because it was never quantum, entropy is undefined because a classical field has no distribution, and the constraint replaces the third polarisation.
 
-**Symbols:** $A_{\nu}$ the Proca field with $F_{\mu\nu}=\partial_{\mu} A_{\nu}-\partial_{\nu} A_{\mu}$; $r$ the field's amplitude, with $m$ the mass; $\varepsilon$ the energy density, $p$ the pressure, $c_s$ the sound speed; $\sigma$ the entropy; $A_0$ the scalar potential, eliminated in favour of the transverse part.
+**Symbols:** $A_{\jmath}$ the Proca field with $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$; $r$ the field's amplitude, with $m$ the mass; $\varepsilon$ the energy density, $p$ the pressure, $c_s$ the sound speed; $\sigma$ the entropy; $A_0$ the scalar potential, eliminated in favour of the transverse part.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@ $\varepsilon=p=\frac12m^{2}r^{2}$ with $c_s^{2}=1$, inherited rather than derive
 
 ### 2. What the limit does change is the counting
 
-$\partial_\mu F_{\mu\nu}=m^{2}A_{\nu}$ gives one primary constraint, with $A_0$ determined by the transverse part, so the third degree of freedom is present as a constrained variable and not as an independent oscillator — the classical shadow of the longitudinal polarisation. The constraint is the band's one structural addition, and it is where the third polarisation goes when the oscillators are removed.
+$\partial_\imath F_{\imath\jmath}=m^{2}A_{\jmath}$ gives one primary constraint, with $A_0$ determined by the transverse part, so the third degree of freedom is present as a constrained variable and not as an independent oscillator — the classical shadow of the longitudinal polarisation. The constraint is the band's one structural addition, and it is where the third polarisation goes when the oscillators are removed.
 
 ### 3. Why there is no entropy
 

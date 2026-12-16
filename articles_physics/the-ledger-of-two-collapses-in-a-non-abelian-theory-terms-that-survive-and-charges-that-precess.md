@@ -29,7 +29,7 @@ survival, and it refuses a "classical non-relativistic" theory in which the colo
 $$
 \boxed{\;\mathcal L\;\xrightarrow[\varepsilon_{\mathrm{cls}}\to0]{}\;\mathcal L_{\text{cl}}\;\xrightarrow[v\to0]{}\;
 \tilde{Ξ}_{\mathrm{sp}}^\dagger\Big(iD_0+\tfrac{\vec D^{\,2}}{2m}\Big)\tilde{Ξ}_{\mathrm{sp}}-\tfrac14G^2+\frac{c_F}{2m}\tilde{Ξ}_{\mathrm{sp}}^\dagger\vec\sigma\cdot g_s\vec B\tilde{Ξ}_{\mathrm{sp}};
-\qquad \frac{dQ_{a}}{d\tau}=-g_sf_{ab}u_{\mu} A_{b,\mu} Q\;}
+\qquad \frac{dQ_{a}}{d\tau}=-g_sf_{ab}u_{\imath} A_{b,\imath} Q\;}
 $$
 
 **Standing.** $C_F=\tfrac43$; $\alpha_s(\mu=6.54\times10^{-20})=0.2672$; the two-collapse result is the corner's density, and
@@ -60,7 +60,7 @@ charge that is a number; this one has a charge that is a vector, and the vector 
 
 ## The Force on a Trajectory from the Guidance Equation
 
-**The colour charge's equation.** The charge obeys $dQ_{a}/d\tau=-g_sf_{ab}u_{\mu} A_{b,\mu} Q_{c}$, the Wong equation's
+**The colour charge's equation.** The charge obeys $dQ_{a}/d\tau=-g_sf_{ab}u_{\imath} A_{b,\imath} Q_{c}$, the Wong equation's
 second half. It is a precession: the charge's magnitude $\sum_aQ_{a}Q_{a}$ is conserved, and its direction rotates with
 angular velocity $g_sA$.
 
@@ -97,7 +97,7 @@ content.
 
 **What the two collapses leave.** The equation the ledger produces is a Schrödinger equation with a colour-Coulomb
 potential, a $c_F$ spin term and a precession equation for the colour charge. The potential's coefficient is
-$-C_F\alpha_s/r$, the spin term's is $c_F/(2m)$, and the precession's is $g_sf_{ab}u_{\mu} A_{b,\mu}$. None of the three
+$-C_F\alpha_s/r$, the spin term's is $c_F/(2m)$, and the precession's is $g_sf_{ab}u_{\imath} A_{b,\imath}$. None of the three
 is a loop correction: all three are tree, and all three survive both limits.
 
 **What the equation cannot say.** It cannot say what happens at large $r$, because the potential it keeps is the

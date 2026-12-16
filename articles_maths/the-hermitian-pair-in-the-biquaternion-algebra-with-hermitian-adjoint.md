@@ -66,7 +66,7 @@ $$
 
 **Proof.** $(\tilde{Q}x\tilde{Q}_1^{*})^{\dagger} = \tilde{Q}_1^{\dagger{}^{*}}x^{\dagger}\tilde{Q}_1^{*} = \tilde{Q}x\tilde{Q}_1^{*}$ when $x^{\dagger} = x$, and the same computation with a sign in the anti-Hermitian case; this is the general sector-preservation of *The Hermitian Pair of Operators on a Hermitian Algebra with Hermitian Adjoint* instantiated at ${}^{*}$.
 
-**Corollary (the Lorentzian reading).** On the Hermitian subspace $\mathbb{B}_{\Psi}\cong\mathbb{R}^{1,3}$ the Hermitian pair acts by the Lorentz similarity, and on the unit-norm slice $|\langle\tilde{Q}_1\rangle_{\natural}| = 1$ it acts by the proper orthochronous Lorentz group; the norm scaling
+**Corollary (the Lorentzian reading).** On the Hermitian subspace $\mathbb{B}_{\Psi}$, whose norm has signature $(1,3)$, the Hermitian pair acts by the Lorentz similarity, and on the unit-norm slice $|\langle\tilde{Q}_1\rangle_{\natural}| = 1$ it acts by the proper orthochronous Lorentz group; the norm scaling
 
 $$
 \langle\mathrm{Hp}_{\tilde{Q}_1}(x)\rangle_{\natural} = |\langle\tilde{Q}_1\rangle_{\natural}|^{2}\,\langle x\rangle_{\natural}

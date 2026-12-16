@@ -20,23 +20,23 @@ with one source per field: division by $Z[0]$ removes the vacuum diagrams, the l
 
 ### 1. The definition and the two sources
 
-The integral runs over three field variables with the action's angle and the source terms, and the sources are external: $J$ is a commuting vector, $\bar\eta$ and $\eta$ are Grassmann, and none is integrated over. There is one source per independent field — the photon's and the fermion's; a scalar, if kept, adds a third commuting source. The photon's source is the current: varying the exponent with respect to $A_\mu$ before integrating gives $\sum_\nu\varepsilon_\nu\partial_\nu F_{\nu\mu}=J_\mu$, and a shift $A_\mu\mapsto A_\mu+\partial_\mu\alpha$ moves the source term by $-\int\alpha\sum_\mu\varepsilon_\mu\partial_\mu J_\mu$, so the integral can be invariant only if $\sum_\mu\varepsilon_\mu\partial_\mu J_\mu=0$: conservation is the condition for the source to couple to the connection, not an added assumption. The same shift is the free quadratic form's zero mode, which is why the Gaussian needs a gauge fixing. The measure's constant is fixed once by $Z_0[0]=1$, so every correlator is a ratio and the constant cancels; with that choice $Z[0]$ is the vacuum persistence amplitude and $\lvert Z[0]\rvert^{2}$ the probability that the vacuum stays the vacuum.
+The integral runs over three field variables with the action's angle and the source terms, and the sources are external: $J$ is a commuting vector, $\bar\eta$ and $\eta$ are Grassmann, and none is integrated over. There is one source per independent field — the photon's and the fermion's; a scalar, if kept, adds a third commuting source. The photon's source is the current: varying the exponent with respect to $A_\imath$ before integrating gives $\sum_\jmath\varepsilon_\jmath\partial_\jmath F_{\jmath\imath}=J_\imath$, and a shift $A_\imath\mapsto A_\imath+\partial_\imath\alpha$ moves the source term by $-\int\alpha\sum_\imath\varepsilon_\imath\partial_\imath J_\imath$, so the integral can be invariant only if $\sum_\imath\varepsilon_\imath\partial_\imath J_\imath=0$: conservation is the condition for the source to couple to the connection, not an added assumption. The same shift is the free quadratic form's zero mode, which is why the Gaussian needs a gauge fixing. The measure's constant is fixed once by $Z_0[0]=1$, so every correlator is a ratio and the constant cancels; with that choice $Z[0]$ is the vacuum persistence amplitude and $\lvert Z[0]\rvert^{2}$ the probability that the vacuum stays the vacuum.
 
 ### 2. The vacuum subtraction and the connected functional
 
 $Z[0]$ is the sum of diagrams with no external point, and $Z/Z[0]$ keeps those with at least one. The division is needed because the correlator is a ratio and the vacuum's unobservable phase must cancel. In the Gaussian, $Z_0[0]=\det(K_B)^{-1/2}\det(K_F)$: the bosonic determinant enters with exponent $-\tfrac12$ because the Gaussian is even in $A$, the fermionic with $+1$ because a Grassmann integral is a determinant, and those two exponents are the whole vacuum content, whose phase normal ordering sets to zero. The division is not yet the logarithm: two clusters that both have external points still factorise, $Z_{A\cup B}=Z_AZ_B$, and the division leaves the product intact. The logarithm turns it into a sum, so $W=-i\ln(Z/Z[0])$ is the connected sum, with
 
 $$
-\frac{\delta W}{\delta J_\mu(x)}=\langle A_\mu(x)\rangle,
+\frac{\delta W}{\delta J_\imath(x)}=\langle A_\imath(x)\rangle,
 \qquad
-\frac{\delta^{2}W}{\delta J_\mu(x)\,\delta J_\nu(y)}=D_{\mu\nu}(x-y),
+\frac{\delta^{2}W}{\delta J_\imath(x)\,\delta J_\jmath(y)}=D_{\imath\jmath}(x-y),
 $$
 
 the one-point function and the propagator; the third derivative is the vertex and the fourth the connected scattering. In the free theory $W$ has no term beyond the quadratic, so $W^{(n)}=0$ for $n>2$: the propagator is the whole connected content.
 
 ### 3. The Taylor expansion and the pairings
 
-The functional derivatives bring down the fields, $\frac{\delta}{\delta J_\mu(x)}Z=2\pi i\langle A_\mu(x)\rangle Z$ and $\frac{\delta}{\delta\eta(x)}Z=2\pi i\langle\bar\psi(x)\rangle Z$, so the $n$-th derivative at zero source is the correlator times $(2\pi i)^{n}$:
+The functional derivatives bring down the fields, $\frac{\delta}{\delta J_\imath(x)}Z=2\pi i\langle A_\imath(x)\rangle Z$ and $\frac{\delta}{\delta\eta(x)}Z=2\pi i\langle\bar\psi(x)\rangle Z$, so the $n$-th derivative at zero source is the correlator times $(2\pi i)^{n}$:
 
 $$
 \langle\phi(x_1)\cdots\phi(x_n)\rangle
@@ -80,11 +80,11 @@ The free integral is Gaussian and its value exact:
 
 $$
 Z_0[J,\bar\eta,\eta]
-=\exp\Bigl[-\frac{i}{2}\int J_\mu D_{\mu\nu}J_\nu
+=\exp\Bigl[-\frac{i}{2}\int J_\imath D_{\imath\jmath}J_\jmath
 -i\int\bar\eta\,S\,\eta\Bigr],
 $$
 
-with $D$ and $S$ the photon and Dirac propagators. The free action is quadratic, so the integral returns the inverses of its quadratic forms; completing the square shifts $A$ by the kernel acting on $J$ and $\psi$ by $S\eta$, a change of variable that leaves the measure alone. The photon's determinant needs the gauge: the unfixed operator $k^{2}\delta_{\mu\nu}-k_\mu k_\nu$ has one zero eigenvalue at every $k$, so its determinant vanishes; the fixing replaces it by $k^{2}/\xi$, the determinant becomes $(k^{2})^{4}/\xi$ per mode, and the $1/\xi$ is source-independent and cancels in $Z/Z[0]$, while the surviving $\xi$ cancels only against a conserved source. The photon's $-\tfrac{i}{2}$ is the symmetric kernel's $\tfrac12$ and the Gaussian's $i$, the fermion's $-i$ the Grassmann Gaussian's, and the determinants carry $-\tfrac12\mathrm{Tr}\ln K_B$ and $+\mathrm{Tr}\ln K_F$, the relative sign being the statistics.
+with $D$ and $S$ the photon and Dirac propagators. The free action is quadratic, so the integral returns the inverses of its quadratic forms; completing the square shifts $A$ by the kernel acting on $J$ and $\psi$ by $S\eta$, a change of variable that leaves the measure alone. The photon's determinant needs the gauge: the unfixed operator $k^{2}\delta_{\imath\jmath}-k_\imath k_\jmath$ has one zero eigenvalue at every $k$, so its determinant vanishes; the fixing replaces it by $k^{2}/\xi$, the determinant becomes $(k^{2})^{4}/\xi$ per mode, and the $1/\xi$ is source-independent and cancels in $Z/Z[0]$, while the surviving $\xi$ cancels only against a conserved source. The photon's $-\tfrac{i}{2}$ is the symmetric kernel's $\tfrac12$ and the Gaussian's $i$, the fermion's $-i$ the Grassmann Gaussian's, and the determinants carry $-\tfrac12\mathrm{Tr}\ln K_B$ and $+\mathrm{Tr}\ln K_F$, the relative sign being the statistics.
 
 ## What the Article Does Not Claim
 

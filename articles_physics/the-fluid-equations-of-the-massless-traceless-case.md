@@ -48,7 +48,7 @@ parent each carries $\mu_{\Xi}$ through the term $-\mu_{\Xi}\Xi$; here that term
 $$
 \partial_{\imath}\partial_{\imath}\rho_{k}+\frac{\partial V}{\partial\rho_{k}}=0,
 \qquad
-\frac{\partial V}{\partial\rho_{k}}\Big|_{\mu_{\Xi}=0}=\text{(a quartic polynomial in the }\rho\text{'s)} .
+\frac{\partial V}{\partial\rho_{k}}\Big|_{\imath_{\Xi}=0}=\text{(a quartic polynomial in the }\rho\text{'s)} .
 $$
 
 **The fifteen vorticities.** The off-diagonal part supplies

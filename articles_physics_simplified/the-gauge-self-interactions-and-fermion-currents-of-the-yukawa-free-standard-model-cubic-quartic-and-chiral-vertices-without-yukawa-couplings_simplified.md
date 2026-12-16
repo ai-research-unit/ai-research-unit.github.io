@@ -11,10 +11,10 @@
 ## The Load-Bearing Ideas
 
 1. **Gauge vertices.** Gluon and weak triple/quartic vertices; photon has no self-coupling; no photon–gluon mixing.
-2. **Colour current.** $g_s\bar q\mathbf{g}_\mu T_{A}q$, vector-like and conserved for massless quarks.
-3. **Electromagnetic current.** $eQ_f\bar f\mathbf{g}_\mu f$, diagonal in flavour.
-4. **Neutral weak current.** $g(T_3-\sin^2\theta_WQ)\bar f\mathbf{g}_\mu f/\cos\theta_W$.
-5. **Charged weak current.** $(g/\sqrt2)\bar f_L\mathbf{g}_\mu T_{\pm} f_L$, purely left-handed, no CKM matrix.
+2. **Colour current.** $g_s\bar q\mathbf{g}_\imath T_{A}q$, vector-like and conserved for massless quarks.
+3. **Electromagnetic current.** $eQ_f\bar f\mathbf{g}_\imath f$, diagonal in flavour.
+4. **Neutral weak current.** $g(T_3-\sin^2\theta_WQ)\bar f\mathbf{g}_\imath f/\cos\theta_W$.
+5. **Charged weak current.** $(g/\sqrt2)\bar f_L\mathbf{g}_\imath T_{\pm} f_L$, purely left-handed, no CKM matrix.
 6. **Absent vertices.** $h\bar f f$, Goldstone–fermion and flavour-changing Higgs vertices vanish.
 
 ## Preserved Numbers and Qualifications
@@ -25,10 +25,10 @@ Gauge–scalar vertices $hVV$, $hhVV$, $h^3$ and $h^4$ have Standard Model coeff
 
 $$
 \boxed{\;
-j_{\mathrm{col},A,\mu}=g_s\bar q\mathbf{g}_\mu T_{A}q,\quad
-j_{\mathrm{em},\mu}=e\sum_fQ_f\bar f\mathbf{g}_\mu f,\quad
-j_{Z,\mu}=\frac{g}{\cos\theta_W}\bar f\mathbf{g}_\mu(T_3-\sin^2\theta_WQ)f,\quad
-j_{W,+,\mu}=\frac{\hat g}{\sqrt2}\bar f_L\mathbf{g}_\mu T_{+}f_L.\;}
+j_{\mathrm{col},A,\imath}=g_s\bar q\mathbf{g}_\imath T_{A}q,\quad
+j_{\mathrm{em},\imath}=e\sum_fQ_f\bar f\mathbf{g}_\imath f,\quad
+j_{Z,\imath}=\frac{g}{\cos\theta_W}\bar f\mathbf{g}_\imath(T_3-\sin^2\theta_WQ)f,\quad
+j_{W,+,\imath}=\frac{\hat g}{\sqrt2}\bar f_L\mathbf{g}_\imath T_{+}f_L.\;}
 $$
 
 ## Additional Review Points
@@ -41,7 +41,7 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Expand the three curvature squares to read off the quadratic inverse propagators, the cubic three-gauge vertices and the quartic four-gauge vertices. Expand the fermion kinetic term with $D_\mu=\partial_\mu-ig_sT_{A}G_{A,\mu}-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$ to obtain the quark–gluon, fermion–photon, fermion–$Z$ and charged-current vertices. Write the currents $j_{\mathrm{col},A,\mu}=g_s\bar q\mathbf g_\mu T_{A}q$, $j_{\mathrm{em},\mu}=e\sum_fQ_f\bar f\mathbf g_\mu f$, $j_{Z,\mu}=\frac{g}{\cos\theta_W}\bar f\mathbf g_\mu(T_3-\sin^2\theta_WQ)f$ and $j_{W,+,\mu}=\frac{\hat g}{\sqrt2}\bar f_L\mathbf g_\mu T_{+}f_L$. Verify that the weak charged current is purely left-handed and the neutral current has the standard chiral structure; no right-handed charged current exists. Check that the Yukawa expansion contributes no vertex because $Y_{u}=Y_{d}=Y_{e}=0$; the scalar couples to gauge bosons but not to fermions. Verify that the CKM matrix drops out of the charged current: with massless quarks the flavour basis can be rotated freely.
+**Derivation snapshot.** Expand the three curvature squares to read off the quadratic inverse propagators, the cubic three-gauge vertices and the quartic four-gauge vertices. Expand the fermion kinetic term with $D_\imath=\partial_\imath-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$ to obtain the quark–gluon, fermion–photon, fermion–$Z$ and charged-current vertices. Write the currents $j_{\mathrm{col},A,\imath}=g_s\bar q\mathbf g_\imath T_{A}q$, $j_{\mathrm{em},\imath}=e\sum_fQ_f\bar f\mathbf g_\imath f$, $j_{Z,\imath}=\frac{g}{\cos\theta_W}\bar f\mathbf g_\imath(T_3-\sin^2\theta_WQ)f$ and $j_{W,+,\imath}=\frac{\hat g}{\sqrt2}\bar f_L\mathbf g_\imath T_{+}f_L$. Verify that the weak charged current is purely left-handed and the neutral current has the standard chiral structure; no right-handed charged current exists. Check that the Yukawa expansion contributes no vertex because $Y_{u}=Y_{d}=Y_{e}=0$; the scalar couples to gauge bosons but not to fermions. Verify that the CKM matrix drops out of the charged current: with massless quarks the flavour basis can be rotated freely.
 
 **Counting check.** The gauge vertices are fixed by $g_s,g,g_{\mathrm Y}$; the fermion currents contain no flavour-mixing parameter because the CKM matrix is unphysical. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 

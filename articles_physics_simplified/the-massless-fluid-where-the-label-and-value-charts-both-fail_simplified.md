@@ -98,10 +98,10 @@ Set $m=0$ and every quantity stops being a value of a fluid: the density, becaus
 What survives is three data, none a density: a unit direction $\vec u$, an intensity $\lvert\digamma_{\mathrm{scl}}\rvert^{2}$, and the sign of the energy —
 
 $$
-j_{\imath}=\frac12\lvert\digamma_{\mathrm{scl}}\rvert^{2}\bigl(1,\vec u\bigr),
+\tilde J_{\Phi}=i j_0 e_t+\vec j=j_0\bigl(i e_t+\vec u\bigr),\qquad j_0=\tfrac12\lvert\digamma_{\mathrm{scl}}\rvert^{2},\qquad N(\tilde J_{\Phi})=0,
 $$
 
-a null current. A current has a direction and a flux and no state; a fluid has a state, a stress and a quantum potential, and none of those exists here. $\gamma$ and $\lvert\vec v\rvert$ do not belong among the corner's quantities: both are family one's, limits and not values. This is neither a failure of the reading nor a defect of the algebra: $\rho_{\mathrm{num}}$, $Q_{\mathrm{qnt}}$ and $\sigma_{Q,ij}$ are functions of $\varrho$ and $m$, and at the corner $\varrho=0$ and $m=0$, so a quantity whose definition divides by either has no value there.
+a null current in $\mathbb{B}_{\Phi}$. A current has a direction and a flux and no state; a fluid has a state, a stress and a quantum potential, and none of those exists here. $\gamma$ and $\lvert\vec v\rvert$ do not belong among the corner's quantities: both are family one's, limits and not values. This is neither a failure of the reading nor a defect of the algebra: $\rho_{\mathrm{num}}$, $Q_{\mathrm{qnt}}$ and $\sigma_{Q,ij}$ are functions of $\varrho$ and $m$, and at the corner $\varrho=0$ and $m=0$, so a quantity whose definition divides by either has no value there.
 
 ### 5. The label chart's residue: it fails like a projection, not like a vanishing
 

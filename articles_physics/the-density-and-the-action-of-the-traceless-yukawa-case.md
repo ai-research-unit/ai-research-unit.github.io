@@ -146,7 +146,7 @@ In terms of the trace coordinate, the fifteen traceless modes have mass $\mu_{\X
 ## The Constants and the Counts
 
 $$
-8=\underbrace{1}_{g_{4}}+\underbrace{2}_{\mu_{\Xi},\,\mu_{s}}+\underbrace{4}_{\lambda_{1}\dots\lambda_{4}}+\underbrace{1}_{y} .
+8=\underbrace{1}_{g_{4}}+\underbrace{2}_{\imath_{\Xi},\,\imath_{s}}+\underbrace{4}_{\lambda_{1}\dots\lambda_{4}}+\underbrace{1}_{y} .
 $$
 
 The four blocks are the gauge block, the scalar-mass block, the quartic block and the Yukawa block. The Yukawa block keeps one complex coefficient, which the axial rotation reduces to one modulus.

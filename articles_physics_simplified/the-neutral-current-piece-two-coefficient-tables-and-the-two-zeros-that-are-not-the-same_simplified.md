@@ -9,7 +9,7 @@
 **Claim.** The list has one neutral-current row for all twelve species,
 
 $$
-\mathcal{L}_{\mathrm{NC}}=-\frac{g}{\cos\theta_W}\sum_\mu\varepsilon_\mu\sum_f\bar f\mathbf{g}_\mu\Bigl(T_{3,f}\frac{1-\mathsf{V}_{\mathrm{vol}}}{2}-Q_f\sin^2\theta_W\Bigr)f\,Z_\mu,
+\mathcal{L}_{\mathrm{NC}}=-\frac{g}{\cos\theta_W}\sum_\imath\varepsilon_\imath\sum_f\bar f\mathbf{g}_\imath\Bigl(T_{3,f}\frac{1-\mathsf{V}_{\mathrm{vol}}}{2}-Q_f\sin^2\theta_W\Bigr)f\,Z_\imath,
 $$
 
 with two coefficient tables inside it — one for the vector coupling and one for the axial — and its two zeros are not the same kind of zero: the neutrino's is definitional, since $Q=0$ makes its vector coupling equal its axial coupling, and the right-handed one is content, since the right-handed neutrino is absent and the right-handed axial current has no field to be built from.
@@ -26,7 +26,7 @@ One row and not twelve because the species share one coefficient and one operato
 
 ### 1. Where $1/\cos\theta_W$ comes from
 
-In the unbroken basis the neutral couplings are $gW_{3,\mu} T_3+g_{\mathrm Y}B_\mu Y$, with $Y=Q-T_3$ and $g_{\mathrm Y}=g\tan\theta_W$; substituting $W_{3}=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$ and collecting the $Z$ terms gives
+In the unbroken basis the neutral couplings are $gW_{3,\imath} T_3+g_{\mathrm Y}B_\imath Y$, with $Y=Q-T_3$ and $g_{\mathrm Y}=g\tan\theta_W$; substituting $W_{3}=\cos\theta_WZ+\sin\theta_WA$ and $B=-\sin\theta_WZ+\cos\theta_WA$ and collecting the $Z$ terms gives
 
 $$
 g\cos\theta_WT_3-\frac{g\sin^2\theta_W}{\cos\theta_W}(Q-T_3)=\frac{g}{\cos\theta_W}\Bigl[T_3(\cos^2\theta_W+\sin^2\theta_W)-Q\sin^2\theta_W\Bigr],
@@ -42,7 +42,7 @@ $$
 T_3\frac{1-\mathsf{V}_{\mathrm{vol}}}{2}-Q\sin^2\theta_W=\frac12\Bigl[\bigl(T_3-2Q\sin^2\theta_W\bigr)-T_3\mathsf{V}_{\mathrm{vol}}\Bigr],
 $$
 
-so with the convention $\mathcal{L}\supset-\frac{\hat g}{2\cos\theta_W}\sum_\mu\varepsilon_\mu\bar f\mathbf{g}_\mu(c_V-c_A\mathsf{V}_{\mathrm{vol}})fZ_\mu$ the two numbers are $c_V=T_3-2Q\sin^2\theta_W$ and $c_A=T_3$.
+so with the convention $\mathcal{L}\supset-\frac{\hat g}{2\cos\theta_W}\sum_\imath\varepsilon_\imath\bar f\mathbf{g}_\imath(c_V-c_A\mathsf{V}_{\mathrm{vol}})fZ_\imath$ the two numbers are $c_V=T_3-2Q\sin^2\theta_W$ and $c_A=T_3$.
 
 | Species | $T_3$ | $Q$ | $c_V$ | $c_A$ |
 |---|---|---|---|---|

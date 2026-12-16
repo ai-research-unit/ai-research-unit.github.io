@@ -29,7 +29,7 @@ $$
 
 ## The Parent Standard Model
 
-The Standard Model extends the Electroweak Model by the colour gauge group $\mathrm{SU}(3)_C$: eight gluon fields, the QCD coupling $g_s$, the quark–gluon vertex, the gluon self-interactions, the colour ghosts and the strong topological angle $\theta_{\mathrm{QCD}}$. The Standard Model Lagrangian is kept complete in this corpus: it contains the electroweak density plus the colour kinetic term $-\frac14G_{a,\mu\nu}G_{a,\mu\nu}$, the quark kinetic coupling to gluons, and the $\theta_{\mathrm{QCD}}$ term. The electroweak category deletes all of these; it does not modify the Standard Model, it selects a boundary of it. The parameter count rises from $17$ to $19$ by adding $g_s$ and $\theta_{\mathrm{QCD}}$.
+The Standard Model extends the Electroweak Model by the colour gauge group $\mathrm{SU}(3)_C$: eight gluon fields, the QCD coupling $g_s$, the quark–gluon vertex, the gluon self-interactions, the colour ghosts and the strong topological angle $\theta_{\mathrm{QCD}}$. The Standard Model Lagrangian is kept complete in this corpus: it contains the electroweak density plus the colour kinetic term $-\frac14G_{a,\imath\jmath}G_{a,\imath\jmath}$, the quark kinetic coupling to gluons, and the $\theta_{\mathrm{QCD}}$ term. The electroweak category deletes all of these; it does not modify the Standard Model, it selects a boundary of it. The parameter count rises from $17$ to $19$ by adding $g_s$ and $\theta_{\mathrm{QCD}}$.
 
 Deleting the colour gauge sector keeps the colour multiplicity three in the quark representation: the quarks still come in three identical copies, and every quark loop or external quark sum carries factor three. The difference from the Standard Model is only in the gauge sector: no colour connection, no colour vertex, no colour ghost and no strong angle. All electroweak couplings, the scalar doublet and the Yukawa block are unchanged.
 
@@ -84,7 +84,7 @@ Applied to this article, the ledger gives: QCD+QED, Bosonic Electroweak and the 
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -116,8 +116,8 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
+| $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

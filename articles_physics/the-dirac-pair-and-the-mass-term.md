@@ -61,7 +61,7 @@ so the four complex dimensions of the algebra are the four of the Dirac spinor. 
 
 ### The Matrix Realisation
 
-This section is the article's one definitional display: it writes the $4\times4$ representatives of the basis operators, which is the only place the arrays are needed. In the chiral basis the four representatives, written $\mathbf{g}_{\mu}$ for the representative of $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$, are built from the two off-diagonal blocks,
+This section is the article's one definitional display: it writes the $4\times4$ representatives of the basis operators, which is the only place the arrays are needed. In the chiral basis the four representatives, written $\mathbf{g}_{\imath}$ for the representative of $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$, are built from the two off-diagonal blocks,
 
 $$
 \mathbf{g}_{0}=\begin{pmatrix}0&1\\1&0\end{pmatrix},

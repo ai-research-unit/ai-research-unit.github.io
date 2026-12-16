@@ -11,7 +11,7 @@
 **The claim.** The list has two pieces in which the scalar multiplies a pair of vectors,
 
 $$
-\mathcal{L}_{hVV}=-\frac{\hat g^2 v}{2}\,h\,W_{+,\mu} W_{-,\mu}-\frac{(\hat g^2+\hat g_{\mathrm Y}^2)v}{4}\,h\,Z_\mu Z_\mu .
+\mathcal{L}_{hVV}=-\frac{\hat g^2 v}{2}\,h\,W_{+,\imath} W_{-,\imath}-\frac{(\hat g^2+\hat g_{\mathrm Y}^2)v}{4}\,h\,Z_\imath Z_\imath .
 $$
 
 The two coefficients are $2M_W^2/v$ and $M_Z^2/v$, and the factor of two between them is the one this article is about. Written with the conventional $\tfrac12$ in front of the $ZZ$ term the second reads $g_{hZZ}=2M_Z^2/v$. There is no $hAA$ piece and no $h\gamma Z$ piece at tree level.
@@ -33,13 +33,13 @@ Why the two coefficients look unequal in one reading and equal in the other. Thi
 The scalar kinetic term in the unitary chart.
 
 $$
--\sum_\mu(D_\mu H)^\dagger(D_\mu H)\supset-\frac{(v+h)^2}{8}\Bigl[\hat g^2(W_1^2+W_2^2)+(\hat gW_3-\hat g_{\mathrm Y}B)^2\Bigr] .
+-\sum_\imath(D_\imath H)^\dagger(D_\imath H)\supset-\frac{(v+h)^2}{8}\Bigl[\hat g^2(W_1^2+W_2^2)+(\hat gW_3-\hat g_{\mathrm Y}B)^2\Bigr] .
 $$
 
 The linear level of the square. Writing $(v+h)^2=v^2+2vh+h^2$ and keeping the $2vh$ term,
 
 $$
--\frac{vh}{4}\Bigl[2\hat g^2W_{+,\mu}W_{-,\mu}+(\hat g^2+\hat g_{\mathrm Y}^2)Z_\mu Z_\mu\Bigr],
+-\frac{vh}{4}\Bigl[2\hat g^2W_{+,\imath}W_{-,\imath}+(\hat g^2+\hat g_{\mathrm Y}^2)Z_\imath Z_\imath\Bigr],
 $$
 
 where $W_1^2+W_2^2=2W_{+}W_{-}$ and $(gW_3-g_{\mathrm Y}B)^2=(g^2+g_{\mathrm Y}^2)Z^2$ have been used.
@@ -56,7 +56,7 @@ $$
 
 ## The Convention That Creates the Appearance of a Discrepancy
 
-Two ways of writing one vertex. For a real field the vertex from $\frac12c\,hZ_\mu Z_\nu$ is $ic\,g_{\mu\nu}$, and the vertex from $c'\,hZ_\mu Z_\nu$ is $2ic'g_{\mu\nu}$. The same Lagrangian term therefore carries a coupling that differs by a factor of two between the two conventions.
+Two ways of writing one vertex. For a real field the vertex from $\frac12c\,hZ_\imath Z_\jmath$ is $ic\,\delta_{\imath\jmath}$, and the vertex from $c'\,hZ_\imath Z_\jmath$ is $2ic'\delta_{\imath\jmath}$. The same Lagrangian term therefore carries a coupling that differs by a factor of two between the two conventions.
 
 The two normalisations, stated once and kept apart.
 
@@ -73,7 +73,7 @@ The physical statement, in either reading. The coefficients are $2M_W^2/v$ and $
 
 ## Why the Photon Does Not Appear
 
-The charge of the vacuum is zero. The combinations in the square are $W_1^2+W_2^2$ and $(gW_3-g_{\mathrm Y}B)^2$. The photon is the orthogonal combination $A=\sin\theta_WW_3+\cos\theta_WB$, and the mass matrix has $A$ as its null direction. A term $h\,A_\mu A_\mu$ would require the vacuum to carry charge, which it does not.
+The charge of the vacuum is zero. The combinations in the square are $W_1^2+W_2^2$ and $(gW_3-g_{\mathrm Y}B)^2$. The photon is the orthogonal combination $A=\sin\theta_WW_3+\cos\theta_WB$, and the mass matrix has $A$ as its null direction. A term $h\,A_\imath A_\imath$ would require the vacuum to carry charge, which it does not.
 
 **No $h\gamma Z$ either.** The neutral mass matrix is rank one: it is the outer product of one vector with itself. A rank-one matrix has no off-diagonal term between its eigenvector and its null direction, so the mixed piece is absent for the same reason that the photon mass is absent.
 
@@ -101,7 +101,7 @@ What a deviation would mean. A scalar multiplet with a different isospin would c
 3. The dimension. $hVV$ has dimension $1+1+1=3$, and the coefficient carries the missing unit.
 4. The ratio. $M_W^2/M_Z^2=\cos^2\theta_W$, from $M_Z=M_W/\cos\theta_W$.
 5. The photon. The mass matrix's null direction receives no piece, so neither $hAA$ nor $hAZ$ appears.
-6. The convention. $\frac12c\,hZ^2$ gives $icg_{\mu\nu}$ and $c'\,hZ^2$ gives $2ic'g_{\mu\nu}$, so the factor of two is the $\tfrac12$.
+6. The convention. $\frac12c\,hZ^2$ gives $ic\delta_{\imath\jmath}$ and $c'\,hZ^2$ gives $2ic'\delta_{\imath\jmath}$, so the factor of two is the $\tfrac12$.
 7. The proportionality. $g_{hVV}=2M_V^2/v$, and the same $v$ as in the mass relation.
 8. The common origin. Both pieces are the linear level of $(v+h)^2$, as [The Unitary-Gauge Image](the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went.html) tabulates.
 9. The loop statement. $h\gamma\gamma$ and $h\gamma Z$ are absent at tree level and present at one loop, so their absence here is a statement about the order of the expansion.

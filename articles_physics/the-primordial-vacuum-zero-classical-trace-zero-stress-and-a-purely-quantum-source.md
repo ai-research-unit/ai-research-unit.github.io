@@ -21,7 +21,7 @@ $$
 \sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}=0 .\;}
 $$
 
-In the standard notation the box reads $\Theta_{\mu\nu}=\eta_{\mu\nu}\mathcal L=0$; the corpus writes its frame indices $\imath\jmath$, and the two are the same statement.
+In the corpus\'s frame letters the box reads $\Theta_{\imath\jmath}=\delta_{\imath\jmath}\mathcal L=0$; the frame indices are $\imath\jmath$, and the statement is the same.
 
 The vacuum is the zero matrix, and the classical stress is zero identically. The vanishing is not a cancellation between terms, not a subtraction of a constant, and not a tuning of parameters: every field vanishes at the minimum, so every term of the stress vanishes with it. The classical trace is zero for the same reason, and the only source the vacuum has is quantum.
 

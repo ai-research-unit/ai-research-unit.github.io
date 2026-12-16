@@ -28,12 +28,12 @@ with the compact integrand of the density article:
 
 $$
 \begin{aligned}
-\mathcal L_{1}&=-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu},\\
-\mathcal L_{1/2}&=\sum_f\sum_\mu\bar\psi_f\,\mathbf D\psi_f,\\
-\mathcal L_{0}&=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
+\mathcal L_{1}&=-\tfrac14\sum_a\sum_{\imath\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath},\\
+\mathcal L_{1/2}&=\sum_f\sum_\imath\bar\psi_f\,\mathbf D\psi_f,\\
+\mathcal L_{0}&=\sum_\imath(D_\imath H)^\dagger(D_\imath H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)+\mathrm{h.c.},\\
-\mathcal L_{1,\mathrm{top}}&=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
+\mathcal L_{1,\mathrm{top}}&=\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\imath\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}.
 \end{aligned}
 $$
 
@@ -42,7 +42,7 @@ The five blocks are the density's own — the strong and electroweak contributio
 | Block | Integrand | Integral |
 |---|---|---|
 | $\mathcal L_{1}$ | gauge kinetic and the six gauge self-interactions | $S_{1}$ |
-| $\mathcal L_{1/2}$ | fermion kinetic with gauge interactions inside $D_\mu$ | $S_{1/2}$ |
+| $\mathcal L_{1/2}$ | fermion kinetic with gauge interactions inside $D_\imath$ | $S_{1/2}$ |
 | $\mathcal L_{0}$ | Higgs kinetic, vector masses and potential | $S_{0}$ |
 | $\mathcal L_{1/2\otimes0}$ | the chiral Yukawa couplings | $S_{1/2\otimes0}$ |
 | $\mathcal L_{1,\mathrm{top}}$ | the $\theta_{\mathrm{QCD}}$ density | $S_{1,\mathrm{top}}$ |
@@ -74,7 +74,7 @@ A functional rather than a function: $\mathcal{L}(r)$ depends on the fields and 
 A variational principle: the equations of motion are the stationarity conditions of $S$ under variations vanishing on the boundary,
 
 $$
-\frac{\delta S}{\delta\tilde{\Xi}(r)}=\frac{\partial\mathcal{L}}{\partial\tilde{\Xi}}-\sum_\mu\varepsilon_\mu\frac{\partial}{\partial r_\mu}\frac{\partial\mathcal{L}}{\partial\bigl(\partial\tilde{\Xi}/\partial r_\mu\bigr)}=0,
+\frac{\delta S}{\delta\tilde{\Xi}(r)}=\frac{\partial\mathcal{L}}{\partial\tilde{\Xi}}-\sum_\imath\varepsilon_\imath\frac{\partial}{\partial r_\imath}\frac{\partial\mathcal{L}}{\partial\bigl(\partial\tilde{\Xi}/\partial r_\imath\bigr)}=0,
 $$
 
 so only the action states what is held fixed at the boundary and why the boundary term may be dropped.
@@ -88,7 +88,7 @@ What the integral does not add: no parameter, because it is linear and carries n
 A total derivative integrates to a surface term,
 
 $$
-\int_\Omega d^{4}r_\Phi\sum_\mu\varepsilon_\mu\frac{\partial V_\mu}{\partial r_\mu}=\oint_{\partial\Omega}\sum_\mu\varepsilon_\mu\,d\Sigma_\mu V_\mu,
+\int_\Omega d^{4}r_\Phi\sum_\imath\varepsilon_\imath\frac{\partial V_\imath}{\partial r_\imath}=\oint_{\partial\Omega}\sum_\imath\varepsilon_\imath\,d\Sigma_\imath V_\imath,
 $$
 
 so such a term contributes nothing to the equations of motion in the interior and a boundary term to the action. The density is truncated at dimension four and counts no total derivative as a separate block.
@@ -120,7 +120,7 @@ The loop expansion is an expansion in the constant of action, $\Gamma=S+\frac{1}
 | Block | In the density | In the action | Why the block is the same |
 |---|---|---|---|
 | $\mathcal L_{1}$ | gauge kinetic and the six self-interactions | $S_{1}$ | the curvature terms are integrated unchanged |
-| $\mathcal L_{1/2}$ | fermion kinetic inside $D_\mu$ | $S_{1/2}$ | the covariant derivative is untouched |
+| $\mathcal L_{1/2}$ | fermion kinetic inside $D_\imath$ | $S_{1/2}$ | the covariant derivative is untouched |
 | $\mathcal L_{0}$ | Higgs kinetic, vector masses and potential | $S_{0}$ | the $(v+h)^2$ squares are untouched |
 | $\mathcal L_{1/2\otimes0}$ | the chiral Yukawa couplings | $S_{1/2\otimes0}$ | the Yukawa matrix and its h.c. are untouched |
 | $\mathcal L_{1,\mathrm{top}}$ | $\theta_{\mathrm{QCD}}$ density | $S_{1,\mathrm{top}}$ | the total derivative integrates to a surface term |

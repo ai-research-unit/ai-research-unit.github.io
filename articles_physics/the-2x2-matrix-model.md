@@ -7,7 +7,7 @@
 
 The $2\times2$ matrix model is the working instrument of this block. Every numerical claim in it is checked there, every determinant is read there, and the two walls of the algebra are easiest to see there. But the instrument has a fixed field of view, and the first task of this article is to draw its boundary before any physics is read through it.
 
-The boundary is drawn in one paragraph and it decides everything after it. The determinant of the image is the algebra's own complex quadratic form, $N=Q_t^{2}+B^{2}$, and it is **not** the Minkowski interval. The interval is what the same determinant becomes on a particular real slice of the algebra, where the image is Hermitian and the determinant reads $q_t^{2}-\lvert\vec q\rvert^{2}$.
+The boundary is drawn in one paragraph and it decides everything after it. The determinant of the image is the algebra's own complex quadratic form, $N=Q_t^{2}+B^{2}$, and it is **not** the interval of the Hermitian slice. That interval is what the same determinant becomes on a particular real slice of the algebra, where the image is Hermitian and the determinant reads $q_t^{2}-\lvert\vec q\rvert^{2}$.
 
 This article states that convention box first, proves it, and then asks two questions of the model. What does it see? It sees the trace, the determinant, the singular values and the spectrum, and those four read off the time, the modulus, the two scales and the two weights. What does it hide? It hides the separation of the scale from the central phase, because both are one modulus, and it hides the interior of each wall, because each wall collapses to one condition on the image.
 
@@ -46,12 +46,14 @@ The form $N$ is complex. It is the algebra's quadratic form, it is multiplicativ
 
 ### The Interval Is a Different Function
 
-The Minkowski interval is not $N$. It is what $N$ becomes when the four-vector's real coordinates are put into the algebra in the way *Frame and Metric Conventions* fixes:
+The interval of the Hermitian slice is not $N$. It is what $N$ becomes on the Hermitian slice of *Frame and Metric Conventions*, whose elements are
 
 $$
-\text{the four-vector }(q_t,\vec q)\ \longmapsto\ \tilde Q=q_t+\sum_{\imath\in\{x,y,z\}}iq_{\imath}\vec e_{\imath},
-\qquad q_t,q_{\imath}\in\mathbb{R}.
+\tilde Q=q_t\,e_t+\sum_{\imath\in\{x,y,z\}}i q_{\imath}\vec e_{\imath},
+\qquad q_t,q_{\imath}\in\mathbb{R},
 $$
+
+with real coordinate list $(q_t,q_x,q_y,q_z)$ attached to $\tilde Q$.
 
 On that set the coefficients are $Q_t=q_t$ real and $Q_j=iq_j$ imaginary, and the image is
 
@@ -70,7 +72,7 @@ $$
 \det\mathsf{M}_2(\tilde Q)=q_t^{2}-\lvert\vec q\rvert^{2},
 $$
 
-the Minkowski interval, and $N$ takes the same value there because $B^{2}=(iq_x)^{2}+(iq_y)^{2}+(iq_z)^{2}=-\lvert\vec q\rvert^{2}$.
+the interval of the Hermitian slice, and $N$ takes the same value there because $B^{2}=(iq_x)^{2}+(iq_y)^{2}+(iq_z)^{2}=-\lvert\vec q\rvert^{2}$.
 
 The two facts together are worth a display of their own, because they are the whole convention box:
 
@@ -84,9 +86,9 @@ $$
 
 The confusion is not pedantic, because the two forms disagree in sign on a large set and disagree in kind on all of it.
 
-Take $\tilde Q=e_t+\vec e_x$. Then $N=1+1=2$, while the four-vector that has these coefficients is not on the Hermitian slice at all, and the nearest four-vector, $q_t=1$, $q_x=-i$ times $i$, is not real. The element is not a displacement.
+Take $\tilde Q=e_t+\vec e_x$. Then $N=1+1=2$, while no Hermitian-slice element has these coefficients: the Hermitian pattern would require $Q_x=i q_x=i$, so $q_x=-i$, which is not real. The element is not a displacement.
 
-Take $\tilde Q=e_t+i\vec e_x$, which *is* the image of the four-vector $(1,1,0,0)$. Then $N=1-1=0$ and $\det\mathsf{M}_2=0$; the four-vector is null; both stories agree, and this is the case where a reader who confuses the two forms gets the right answer for the wrong reason.
+Take $\tilde Q=e_t+i\vec e_x$, which lies on the Hermitian slice with coordinate list $(1,1,0,0)$. Then $N=1-1=0$ and $\det\mathsf{M}_2=0$; the interval is null; both stories agree, and this is the case where a reader who confuses the two forms gets the right answer for the wrong reason.
 
 Take $\tilde Q=2e_t+i\vec e_x$. Then $N=4-1=3$ and the interval is $3$: here they agree again, because the slice is Hermitian and the coefficients are real and imaginary in the fixed pattern. The disagreement appears the moment a coefficient breaks the pattern: $\tilde Q=2e_t+\vec e_x$ has $N=5$ and no interval at all.
 
@@ -94,7 +96,7 @@ Take $\tilde Q=2e_t+i\vec e_x$. Then $N=4-1=3$ and the interval is $3$: here the
 
 ### The Verification
 
-The claims of this section are checked numerically on the slice. On a hundred random real four-vectors, the image is Hermitian to $10^{-15}$, the determinant equals $N$, and the determinant equals $q_t^{2}-\lvert\vec q\rvert^{2}$. Off the slice, on a hundred random complex elements, the determinant equals $N$ and equals neither of the other two expressions in general.
+The claims of this section are checked numerically on the slice. On a hundred random real coordinate lists of the Hermitian slice, the image is Hermitian to $10^{-15}$, the determinant equals $N$, and the determinant equals $q_t^{2}-\lvert\vec q\rvert^{2}$. Off the slice, on a hundred random complex elements, the determinant equals $N$ and equals neither of the other two expressions in general.
 
 ## What the Matrix Computes
 
@@ -104,7 +106,7 @@ $$
 \operatorname{Tr}\mathsf{M}_2(\tilde Q)=2Q_t .
 $$
 
-On the Hermitian slice this is twice the time coordinate. The trace is therefore the one linear datum of the model, and its factor of two is not a normalisation: it comes with $\mathsf{M}_2(e_t)=I_2$ and cannot be divided out without changing the map. On the four-vector representation, which is the congruence action of *The Two Actions of One Group: Adjoint and Congruence*, the corresponding trace is twice the trace here, and a reader comparing the two must keep the factor.
+On the Hermitian slice this is twice the time coordinate. The trace is therefore the one linear datum of the model, and its factor of two is not a normalisation: it comes with $\mathsf{M}_2(e_t)=I_2$ and cannot be divided out without changing the map. On the four-component carrier representation, which is the congruence action of *The Two Actions of One Group: Adjoint and Congruence*, the corresponding trace is twice the trace here, and a reader comparing the two must keep the factor.
 
 The trace carries the time and nothing else. It is blind to the vector part, and therefore blind to the direction of motion, to the axis of rotation, and to the modulus.
 
@@ -226,7 +228,7 @@ The matrix model's determinant is the algebra's complex form, $\det\mathsf{M}_2(
 | $N(\tilde Q)=Q_t^{2}+B^{2}$ | the complex quadratic form, equal to $\det\mathsf{M}_2$ |
 | $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the squared modulus of the vector part |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | a chosen square root of $N$, the modulus |
-| $q_t,\vec q$ | real four-vector coordinates, on the Hermitian slice |
+| $q_t,\vec q$ | real coordinate list attached to an element of the Hermitian slice |
 | $\theta_{\mathrm{rap}}$, $\vec u_{\mathrm b}$ | rapidity and axis of the boost |
 | $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm r}$ | angle and axis of the rotation |
 | $r$, $\theta_{\mathrm{pha}}$ | scale and central phase |

@@ -33,7 +33,7 @@ The matrix is diagonal,
 $$
 Q=\mathrm{diag}\Bigl(\underbrace{\tfrac23,\tfrac23,\tfrac23}_{u,c,t};\,
 \underbrace{-\tfrac13,-\tfrac13,-\tfrac13}_{d,s,b};\,
-\underbrace{-1,-1,-1}_{e,\mu,\tau}\Bigr),
+\underbrace{-1,-1,-1}_{e,\imath,\tau}\Bigr),
 $$
 Diagonal is the whole flavour structure: no mixing, no phase, no flavour-changing vertex, and no off-diagonal entry a loop could generate, since a diagonal matrix commutes with itself and the photon couples to the diagonal combination only. The three copies of each entry are the three families, and the repetition is the statement that the photon cannot tell them apart. One number would not do where the matrix stands: a single charge multiplies the matrix, and the matrix says which species feels what fraction of it. Two sums:
 $$

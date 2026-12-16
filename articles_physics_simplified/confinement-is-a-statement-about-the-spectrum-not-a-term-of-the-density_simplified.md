@@ -17,14 +17,14 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 |---|---|
 | corner | 6, the strong-coupling corner, at its axioms |
 | coordinate | $1/\alpha_s\to0$ |
-| term exploited | the gauge invariance of $-\tfrac14G^2$ and $D_\mu$ |
+| term exploited | the gauge invariance of $-\tfrac14G^2$ and $D_\imath$ |
 | number printed | none for a term; $1.37\times10^{-20}$ and $3.07\times10^{-20}$ as inputs |
 | refused | a confining term, a linear potential in $\mathcal L$, derivation from the expansion |
 
 ## The Load-Bearing Ideas
 
 ### 1. What the terms may be
-Gauge singlets built from $G_{\mu\nu}$, $q$, $\bar q$, $D_\mu$. A confining term would need to know the separation of two static sources, and no local singlet does.
+Gauge singlets built from $G_{\imath\jmath}$, $q$, $\bar q$, $D_\imath$. A confining term would need to know the separation of two static sources, and no local singlet does.
 
 ### 2. Why a local term cannot encode it
 A linear potential is a long-distance property; a term that produced it locally would also change the short-distance physics, which is measured and matches.

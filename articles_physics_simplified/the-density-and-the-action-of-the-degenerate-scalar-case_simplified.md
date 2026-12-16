@@ -13,7 +13,7 @@ $\mathrm{U}(4)$-symmetric.
 ### 1. The density
 
 $$
-\mathcal L_{\mu_{s}=0}
+\mathcal L_{\imath_{s}=0}
 =\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}
 +\bigl(y\,\bar\xi\Xi_{0}\xi+y'(\operatorname{tr}\Xi)\bar\xi\xi+\text{h.c.}\bigr)
 +\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+\mathcal L_{\theta_{4}},
@@ -36,7 +36,7 @@ One monomial is missing from the parent's potential, and nothing compensates for
 |---|---|---|---|
 | gauge | $1$ | Yang–Mills for fifteen connections | unchanged, $g_{4}\neq0$ |
 | fermion | $2$ | eight Weyl fields, minimal coupling | unchanged |
-| scalar kinetic | $3$ | $\operatorname{tr}(D_{\mu}\Xi)(D_{\mu}\Xi)$ | unchanged |
+| scalar kinetic | $3$ | $\operatorname{tr}(D_{\imath}\Xi)(D_{\imath}\Xi)$ | unchanged |
 | potential | $4$, $6$–$9$ | one mass, four quartics | row $5$ deleted |
 | Yukawa | $10$, $11$ | $y\bar\xi\Xi_{0}\xi+y'(\operatorname{tr}\Xi)\bar\xi\xi$ | unchanged |
 | fixing, ghosts, angle | outside the eleven | $\mathrm{SU}(4)$ gauge | unchanged |

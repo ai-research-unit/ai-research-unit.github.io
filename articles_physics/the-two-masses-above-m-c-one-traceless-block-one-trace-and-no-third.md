@@ -65,7 +65,7 @@ Why two numbers and not one. If $\mu_{s}=0$ the trace joins the fifteen and the 
 
 ## The Vector Mass That Cannot Be Written
 
-A mass term for a connection is invariant under the group and not under the gauge. $\operatorname{tr}\sum_{\mu}\varepsilon_{\mu}A_{\mu} A_{\mu}$ is untouched by $A\mapsto UAU^{\dagger}$, **and destroyed by $A\mapsto UAU^{\dagger}+\tfrac{i}{g}U\partial_{\mu}U^{\dagger}$**: the cross term is linear in the derivative and is not a total derivative. So the obstruction is locality and not invariance, and that distinction is the whole reason a massive vector needs a scalar.
+A mass term for a connection is invariant under the group and not under the gauge. $\operatorname{tr}\sum_{\imath}\varepsilon_{\imath}A_{\imath} A_{\imath}$ is untouched by $A\mapsto UAU^{\dagger}$, **and destroyed by $A\mapsto UAU^{\dagger}+\tfrac{i}{g}U\partial_{\imath}U^{\dagger}$**: the cross term is linear in the derivative and is not a total derivative. So the obstruction is locality and not invariance, and that distinction is the whole reason a massive vector needs a scalar.
 
 Which is why the mass of the fifteen is a broken-phase object with a vacuum in it. Below $M_{\mathrm{VR}}$ the mass form is
 

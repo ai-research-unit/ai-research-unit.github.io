@@ -9,9 +9,9 @@
 
 ### 1. The two equations
 $$
-\frac{dp_{\mu}}{d\tau}=eQ_fF_{\mu\nu}\dot x_\nu+g_sQ_{a}G_{a,\mu\nu}\dot x_\nu,
+\frac{dp_{\imath}}{d\tau}=eQ_fF_{\imath\jmath}\dot x_\jmath+g_sQ_{a}G_{a,\imath\jmath}\dot x_\jmath,
 \qquad
-\frac{dQ_{a}}{d\tau}+g_sf_{abc}\dot x_\mu G_{b,\mu}Q_{c}=0,
+\frac{dQ_{a}}{d\tau}+g_sf_{abc}\dot x_\imath G_{b,\imath}Q_{c}=0,
 $$
 with $Q_f=+\tfrac23$ or $-\tfrac13$, and
 $$
@@ -39,8 +39,8 @@ Setting $f_{abc}=0$ gives $\dot Q_{a}=0$: colour precession is purely non-abelia
 ### 5. Independence of the two motions
 | Motion | Driven by | Conserved |
 |---|---|---|
-| electric acceleration | photon $F_{\mu\nu}$ | charge $Q_f$ |
-| colour precession | gluon $G_{a,\mu}$ | colour norm $Q_{a}Q_{a}$ |
+| electric acceleration | photon $F_{\imath\jmath}$ | charge $Q_f$ |
+| colour precession | gluon $G_{a,\imath}$ | colour norm $Q_{a}Q_{a}$ |
 
 The photon acts only on position and the electric charge; the gluon acts on both position and colour orientation. No weak or scalar force appears.
 
@@ -72,7 +72,7 @@ The full article works through the static-field example, compares colour precess
 A quark's momentum obeys the sum of the Lorentz force with constant electric charge $Q_f$ and the Wong colour force. Its colour charge is parallel-transported in the adjoint along the worldline, with conserved norm because $f_{abc}$ is antisymmetric. In a static colour potential the colour charge precesses at a rate proportional to $g_s\phi$; in the abelian limit it freezes. Electric acceleration is $eQ_f\mathbf E/m_f$ non-relativistically, with up-type quarks accelerating in the field direction and down-type opposite. The photon never rotates colour and the gluon never changes electric charge.
 
 ## The One-Sentence Version
-A quark accelerates under $eQ_fF_{\mu\nu}\dot x_\nu+g_sQ_{a}G_{a,\mu\nu}\dot x_\nu$ while its colour charge precesses with conserved norm and its electric charge stays constant.
+A quark accelerates under $eQ_fF_{\imath\jmath}\dot x_\jmath+g_sQ_{a}G_{a,\imath\jmath}\dot x_\jmath$ while its colour charge precesses with conserved norm and its electric charge stays constant.
 
 ## What This Simplification Omits
 The biquaternion form, the relativistic solutions in constant fields, the time-scale remarks, and the comparison with colour-singlet bound states are compressed. The full article includes the explicit precession equation and the checks.

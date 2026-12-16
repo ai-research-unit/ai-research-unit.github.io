@@ -25,13 +25,13 @@ Why the question is not merely verbal, said once and then used. A force, in the 
 
 The frame is $\tilde E_{\Phi,\imath}$, the Gram matrix $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ with inverse $G_{\imath\jmath}$, indices low. The Schwarzschild function is $f=1-2M/r$, so $M$ carries units of length; the orthonormal tetrad is $e_{\mathrm{frm},t}=f^{-1/2}\partial_{t}$, $e_{\mathrm{frm},r}=f^{1/2}\partial_{r}$, $e_{\mathrm{frm},\theta}=r^{-1}\partial_{\theta}$, $e_{\mathrm{frm},\theta_{\mathrm{azm}}}=(r\sin\theta)^{-1}\partial_{\theta_{\mathrm{azm}}}$.
 
-Two objects are used throughout, and the distinction between them is the article. The electric part of the curvature is $E_{\mathrm{frm},\imath\jmath}=R_{\mathrm{frm},\imath t\jmath t}$, the magnetic part is its dual, and the four-acceleration is $a_{\mu}=\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}$. The first is what a gradiometer reads; the second is what an accelerometer reads.
+Two objects are used throughout, and the distinction between them is the article. The electric part of the curvature is $E_{\mathrm{frm},\imath\jmath}=R_{\mathrm{frm},\imath t\jmath t}$, the magnetic part is its dual, and the four-acceleration is $a_{\imath}=\sum_\jmath\varepsilon_{\jmath}u_{\jmath} \nabla_{\jmath}u_{\imath}$. The first is what a gradiometer reads; the second is what an accelerometer reads.
 
 ## What "Not a Force" Means, in the Only Sense That Survives
 
-A force is what an accelerometer reads. Newtonian mechanics defines a force by its effect on motion, $F=ma$, and the relativistic form of that statement is $a_{\mu}=\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}\neq0$. The definition is operational and frame-independent: it names a quantity an instrument measures, not a term in a particular coordinate equation.
+A force is what an accelerometer reads. Newtonian mechanics defines a force by its effect on motion, $F=ma$, and the relativistic form of that statement is $a_{\imath}=\sum_\jmath\varepsilon_{\jmath}u_{\jmath} \nabla_{\jmath}u_{\imath}\neq0$. The definition is operational and frame-independent: it names a quantity an instrument measures, not a term in a particular coordinate equation.
 
-Free fall is the zero of that instrument. A body in free fall follows a geodesic, and along a geodesic $\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}=0$ identically. An accelerometer released with the apple reads zero for the whole of its fall. This is not an idealisation: it is the operating principle of every drag-free satellite, and it is why a gravimeter in a falling lift reads nothing.
+Free fall is the zero of that instrument. A body in free fall follows a geodesic, and along a geodesic $\sum_\jmath\varepsilon_{\jmath}u_{\jmath} \nabla_{\jmath}u_{\imath}=0$ identically. An accelerometer released with the apple reads zero for the whole of its fall. This is not an idealisation: it is the operating principle of every drag-free satellite, and it is why a gravimeter in a falling lift reads nothing.
 
 What a gravimeter reads instead. A supported observer at fixed $r$ has $u=f^{-1/2}\partial_{t}$, so $u_{t}=f^{-1/2}$ and the only non-zero component is
 
@@ -56,7 +56,7 @@ The sentence that survives, and it is the whole of the classical claim. Gravity 
 
 ## The Equivalence Principle Removes the Term and Not the Tensor
 
-**What can be removed.** At any point $p$ there are coordinates in which $\Gamma_{\mu,\nu\rho}(p)=0$. In those coordinates the gravitational term in the geodesic equation vanishes at $p$, exactly as the centrifugal term vanishes at the axis of a rotating frame. This is the local form of the equivalence principle, and it is the precise sense in which "gravity is a force" fails: the term is absorbable into the frame, and a term that can be absorbed by a change of frame is not a force in the operational sense.
+**What can be removed.** At any point $p$ there are coordinates in which $\Gamma_{\imath,\jmath\rho}(p)=0$. In those coordinates the gravitational term in the geodesic equation vanishes at $p$, exactly as the centrifugal term vanishes at the axis of a rotating frame. This is the local form of the equivalence principle, and it is the precise sense in which "gravity is a force" fails: the term is absorbable into the frame, and a term that can be absorbed by a change of frame is not a force in the operational sense.
 
 **What cannot be removed.** The second derivatives cannot be absorbed, and their invariant content at a point is the curvature. For a static field the electric part is the whole of it, and the magnetic part vanishes.
 
@@ -187,7 +187,7 @@ The count of forces is fixed by what is fundamental, and the corpus does not fix
 | $\tilde E_{\Phi,\imath}$ | frame leg, a $\mathbb{B}_{\Phi}$-valued object |
 | $g_{\imath\jmath}$, $G_{\imath\jmath}$ | Gram matrix of the legs and its inverse |
 | $f$ | $1-2M/r$ |
-| $a_{\mu}$ | four-acceleration $\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}$, what an accelerometer reads |
+| $a_{\imath}$ | four-acceleration $\sum_\jmath\varepsilon_{\jmath}u_{\jmath} \nabla_{\jmath}u_{\imath}$, what an accelerometer reads |
 | $E_{\mathrm{frm},\imath\jmath}$ | electric part of the curvature, $R_{\mathrm{frm},\imath t\jmath t}$ |
 | $B_{\mathrm{frm},\imath\jmath}$ | magnetic part, the dual of the same Riemann tensor |
 | $\xi_{\mathrm{grv}}$ | Newtonian potential, $-M/r$ |

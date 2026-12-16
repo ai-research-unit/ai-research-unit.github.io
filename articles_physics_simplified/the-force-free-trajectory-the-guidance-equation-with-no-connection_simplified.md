@@ -16,9 +16,9 @@ Each free equation separates into a continuity equation and a velocity.
 
 | carrier | the velocity |
 |---|---|
-| spin-1 | $A_\mu/\varrho$ |
+| spin-1 | $A_\imath/\varrho$ |
 | spin-1/2 | $ic\,U^{-2}$ |
-| spin-0 | $\partial_\mu S/m$ |
+| spin-0 | $\partial_\imath S/m$ |
 
 ### 3. No connection
 
@@ -59,9 +59,9 @@ acceleration is zero. The spin check: no precession.
 
 | carrier | the velocity | the trajectory |
 |---|---|---|
-| spin-1 | $A_\mu/\varrho$ | the field's direction |
+| spin-1 | $A_\imath/\varrho$ | the field's direction |
 | spin-1/2 | $ic\,U^{-2}$ | the frame |
-| spin-0 | $\partial_\mu S/m$ | the momentum |
+| spin-0 | $\partial_\imath S/m$ | the momentum |
 
 ## The Interacting Contrast
 

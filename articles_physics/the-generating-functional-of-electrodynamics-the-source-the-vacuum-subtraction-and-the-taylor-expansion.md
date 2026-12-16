@@ -42,11 +42,11 @@ external: $J$ is a commuting vector, $\bar\eta$ and $\eta$ are Grassmann, and no
 **Why two sources.** One per independent field: the photon's and the fermion's. The scalar, if kept, adds a third
 commuting source. The count is the content's, and it is the same count the chain slot gives.
 
-**The source is the current.** Varying the exponent with respect to $A_\mu$ before integrating gives the
+**The source is the current.** Varying the exponent with respect to $A_\imath$ before integrating gives the
 inhomogeneous Maxwell equation with the source on the right,
-$\sum_\nu\varepsilon_\nu\partial_\nu F_{\nu\mu}=J_\mu$, so the photon's source is the external current the field
-responds to. A shift $A_\mu\mapsto A_\mu+\partial_\mu\alpha$ moves the source term by
-$-\int\alpha\sum_\mu\varepsilon_\mu\partial_\mu J_\mu$, and the integral can be invariant only if the divergence
+$\sum_\jmath\varepsilon_\jmath\partial_\jmath F_{\jmath\imath}=J_\imath$, so the photon's source is the external current the field
+responds to. A shift $A_\imath\mapsto A_\imath+\partial_\imath\alpha$ moves the source term by
+$-\int\alpha\sum_\imath\varepsilon_\imath\partial_\imath J_\imath$, and the integral can be invariant only if the divergence
 vanishes: conservation is the condition for the source to couple to the connection at all, and not an added
 assumption about it. The same shift is the zero mode of the free quadratic form, and it is why the Gaussian of the
 free case needs the gauge fixing of
@@ -86,7 +86,7 @@ no-external-point piece only; the products that survive are the logarithm's busi
 The functional derivatives bring down the fields:
 
 $$
-\frac{\delta}{\delta J_\mu(x)}Z=2\pi i\langle A_\mu(x)\rangle Z,
+\frac{\delta}{\delta J_\imath(x)}Z=2\pi i\langle A_\imath(x)\rangle Z,
 \qquad
 \frac{\delta}{\delta\eta(x)}Z=2\pi i\langle\bar{\tilde{Ξ}}(x)\rangle Z .
 $$
@@ -140,9 +140,9 @@ $W$ start at one external point.
 **The derivatives.**
 
 $$
-\frac{\delta W}{\delta J_\mu(x)}=\langle A_\mu(x)\rangle,
+\frac{\delta W}{\delta J_\imath(x)}=\langle A_\imath(x)\rangle,
 \qquad
-\frac{\delta^{2}W}{\delta J_\mu(x)\,\delta J_\nu(y)}=D_{\mu\nu}(x-y),
+\frac{\delta^{2}W}{\delta J_\imath(x)\,\delta J_\jmath(y)}=D_{\imath\jmath}(x-y),
 $$
 
 the one-point function and the propagator; the third derivative is the connected three-point function, which is the
@@ -211,7 +211,7 @@ The free integral is Gaussian:
 
 $$
 Z_0[J,\bar\eta,\eta]
-=\exp\Bigl[-\frac{i}{2}\int J_\mu D_{\mu\nu}J_\nu
+=\exp\Bigl[-\frac{i}{2}\int J_\imath D_{\imath\jmath}J_\jmath
 -i\int\bar\eta\,S\,\eta\Bigr],
 $$
 
@@ -224,7 +224,7 @@ their inverses. Completing the square shifts $A$ by the kernel acting on $J$, an
 change of integration variable, so the measure is unchanged and what remains is the source-free integral times the
 exponent above.
 
-**The photon's determinant needs the gauge.** The unfixed operator $k^{2}\delta_{\mu\nu}-k_\mu k_\nu$ has one zero
+**The photon's determinant needs the gauge.** The unfixed operator $k^{2}\delta_{\imath\jmath}-k_\imath k_\jmath$ has one zero
 eigenvalue at every $k$ — the longitudinal direction — so its determinant vanishes and the free functional does not
 exist as written. The fixing replaces that eigenvalue by $k^{2}/\xi$, the determinant becomes $(k^{2})^{4}/\xi$ per
 mode, and the $1/\xi$ is source-independent, so it cancels in $Z/Z[0]$. What survives in the ratio is the $\xi$ of the
@@ -256,7 +256,7 @@ convention, and the amplitudes' independence of it is the amputation's statement
 
 1. The integral. Three field variables, two sources; a third source if the scalar is kept.
 2. The exponent. $2\pi$ times the action and the same $2\pi$ times the source pairing; one normalisation and not two.
-3. The source. $\sum_\nu\varepsilon_\nu\partial_\nu F_{\nu\mu}=J_\mu$; gauge invariance forces $\sum_\mu\varepsilon_\mu\partial_\mu J_\mu=0$.
+3. The source. $\sum_\jmath\varepsilon_\jmath\partial_\jmath F_{\jmath\imath}=J_\imath$; gauge invariance forces $\sum_\imath\varepsilon_\imath\partial_\imath J_\imath=0$.
 4. The division. $Z/Z[0]$ keeps the diagrams with at least one external point.
 5. The logarithm. $Z_{A\cup B}=Z_AZ_B$ gives $W_{A\cup B}=W_A+W_B$, so $W$ is the connected sum.
 6. The Taylor coefficient. One factor $2\pi i$ per external field.
@@ -290,7 +290,7 @@ term are fixed.
 | symbol | meaning |
 |---|---|
 | $Z[J,\bar\eta,\eta]$ | the generating functional |
-| $J_\mu$ | the photon source, the external current |
+| $J_\imath$ | the photon source, the external current |
 | $\bar\eta,\eta$ | the Grassmann sources |
 | $Z[0]$ | the vacuum amplitude |
 | $W$ | the connected functional, $-i\ln(Z/Z[0])$ |

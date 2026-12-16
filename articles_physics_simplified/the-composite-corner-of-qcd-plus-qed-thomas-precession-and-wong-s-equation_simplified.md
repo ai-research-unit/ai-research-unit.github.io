@@ -16,7 +16,7 @@ Q_{\mathrm{em}}=\sum_iQ_i,
 $$
 so the centre-of-mass motion obeys the Lorentz equation
 $$
-\frac{dp_{\mu}}{d\tau}=eQ_{\mathrm{em}}F_{\mu\nu}\dot x_\nu,
+\frac{dp_{\imath}}{d\tau}=eQ_{\mathrm{em}}F_{\imath\jmath}\dot x_\jmath,
 \qquad \frac{dQ_{a}}{d\tau}=0\ (Q_{a}=0).
 $$
 No net colour force or centre-of-mass colour precession. A coloured composite would have $Q_{a}\ne0$ and obey the full Wong equation, but it is not asymptotic because of confinement. The sum $\sum_iQ_{i,a}=0$ is preserved by Wong's equation because it is linear in $Q_{a}$.
@@ -38,7 +38,7 @@ described by the Bargmann–Michel–Telegdi equation. In circular motion Thomas
 ### 3. Wong's equation for constituents
 Each quark constituent obeys
 $$
-\frac{dQ_{i,a}}{d\tau}+g_sf_{abc}\dot x_{i\mu}G_{b,\mu}Q_{i,c}=0.
+\frac{dQ_{i,a}}{d\tau}+g_sf_{abc}\dot x_{i\imath}G_{b,\imath}Q_{i,c}=0.
 $$
 Internal colour precession is fast ($\sim\Lambda_{\mathrm{QCD}}$) and part of the binding; the sum over constituents gives the total colour charge, which is identically zero for a singlet. The photon enters only the momentum equation, not the colour precession equation.
 
@@ -48,7 +48,7 @@ Internal colour precession is fast ($\sim\Lambda_{\mathrm{QCD}}$) and part of th
 | Thomas | spin | acceleration | yes (centre of mass and constituents) |
 | Magnetic spin | spin | external $B,E$ | yes (with $g,Q$) |
 | Wong colour | colour charge $Q_{a}$ | gluon potential | total $Q_{a}=0$: no; constituents: yes |
-| Electric acceleration | momentum | photon $F_{\mu\nu}$ | yes (total charge) |
+| Electric acceleration | momentum | photon $F_{\imath\jmath}$ | yes (total charge) |
 
 The hadron's magnetic moment is a strong-interaction matrix element, not just the sum of Dirac moments.
 
@@ -70,7 +70,7 @@ The full article separates total electromagnetic motion, kinematic Thomas spin p
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** For a composite with constituents $i$, the total colour charge is $Q_{\mathrm{colour},a}=\sum_i Q_{i,a}=0$ in a colour singlet, and the total electric charge is $Q_{\mathrm{em}}=\sum_iQ_i$. The centre-of-mass force equation is $m\,du_{\mu}/d\tau=eQ_{\mathrm{em}}F_{\mu\nu}u_\nu$ with no colour term; the colour forces cancel between constituents and only the internal binding remains.
+**Derivation snapshot.** For a composite with constituents $i$, the total colour charge is $Q_{\mathrm{colour},a}=\sum_i Q_{i,a}=0$ in a colour singlet, and the total electric charge is $Q_{\mathrm{em}}=\sum_iQ_i$. The centre-of-mass force equation is $m\,du_{\imath}/d\tau=eQ_{\mathrm{em}}F_{\imath\jmath}u_\jmath$ with no colour term; the colour forces cancel between constituents and only the internal binding remains.
 
 **Counting check.** A colour singlet has $\sum_iQ_{i,a}=0$, so the centre-of-mass feels only the total electric charge. The spin precesses by Thomas precession from acceleration plus any magnetic-moment term; constituents precess by Wong's equation internally.
 

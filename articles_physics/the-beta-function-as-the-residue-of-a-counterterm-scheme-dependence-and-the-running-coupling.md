@@ -81,7 +81,7 @@ The rule is checked in the opposite direction immediately below: the same $\pi$ 
 **What $\pi$ is.** The one-loop two-point function of the gauge field, after the Slavnov–Taylor identity has removed everything but the transverse part, is a single number times the transverse projector:
 
 $$
-\Pi_{\mu\nu,ab}(q)=\frac{g^{2}}{16\pi^{2}}\,\delta_{ab}\left(q^{2}(g^{-1})_{\mu\nu}-q_{\mu}q_{\nu}\right)\pi\,\frac{1}{\bar\epsilon},
+\Pi_{\imath\jmath,ab}(q)=\frac{g^{2}}{16\pi^{2}}\,\delta_{ab}\left(q^{2}\delta_{\imath\jmath}-q_{\imath}q_{\jmath}\right)\pi\,\frac{1}{\bar\epsilon},
 \qquad
 Z_{3}=1-\pi a .
 $$

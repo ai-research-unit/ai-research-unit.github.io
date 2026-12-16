@@ -54,7 +54,7 @@ $\Xi$ has sixteen real components; the projector removes the trace and keeps fif
 ### 5. The constants
 
 $$
-8=\underbrace{1}_{g_{4}}+\underbrace{2}_{\mu_{\Xi},\,\mu_{s}}+\underbrace{4}_{\lambda_{1}\dots\lambda_{4}}+\underbrace{1}_{y} .
+8=\underbrace{1}_{g_{4}}+\underbrace{2}_{\imath_{\Xi},\,\imath_{s}}+\underbrace{4}_{\lambda_{1}\dots\lambda_{4}}+\underbrace{1}_{y} .
 $$
 
 Four blocks. The Yukawa block keeps one complex coefficient, which the axial rotation reduces to one modulus. The ledger is $15=10+5\to9=8+1$; the phase count is $8$; the pair's broken-phase count $16-8=8$ is a third object.

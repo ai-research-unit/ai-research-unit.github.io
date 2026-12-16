@@ -12,7 +12,7 @@ $$
 \Theta_{\imath\jmath}=-V_{\min}\eta_{\imath\jmath}\neq0,\qquad \Theta_{00}=V_{\min}<0,\qquad \Theta_{\imath\imath}=-V_{\min}>0,\qquad \sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}=-4V_{\min}>0
 $$
 
-In the standard notation the second box reads $\Theta_{\mu\nu}=-V_{\min}\eta_{\mu\nu}\neq0$, with $\Theta_{00}=V_{\min}$ and $\Theta_{ii}=-V_{\min}$; the corpus writes $\imath\jmath$ for $\mu\nu$.
+In the corpus\'s frame letters the second box reads $\Theta_{\imath\jmath}=-V_{\min}\delta_{\imath\jmath}\neq0$, with $\Theta_{00}=V_{\min}$ and $\Theta_{ii}=-V_{\min}$.
 
 The title names the second object of the first box: $D$ is the Hermitian order-parameter direction — the value $\Xi$ takes — and $iD$ is the anti-Hermitian generator direction, the element of $\mathfrak{su}(4)$ whose exponentiation moves the vacuum; the order parameter takes $D$, the algebra supplies $iD$, and neither is a direction in spacetime. The spectrum is organised by the adjoint action $\operatorname{ad}(iD)$, the background stress by $V_{\min}$ alone.
 

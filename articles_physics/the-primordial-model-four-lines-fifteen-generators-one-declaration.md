@@ -57,7 +57,7 @@ The construction, in the three steps the construction article takes. No plane is
 | step | the objects | count | $\operatorname{tr}(X^{\dagger}X)$ |
 | --- | --- | --- | --- |
 | 1 | the six arrays $\ell_a=L_{\mathrm{axf}}(\vec e_a)$, $r_a=R_{\mathrm{axf}}(\vec e_a)$ | $6$ | $4$ |
-| 2 | the sixteen words $W_{\mu\nu}=\ell_\mu r_\nu$, less $W_{tt}=\mathrm I_4$, the only word with a trace | $16\to15$ | $4$ |
+| 2 | the sixteen words $W_{\imath\jmath}=\ell_\imath r_\jmath$, less $W_{tt}=\mathrm I_4$, the only word with a trace | $16\to15$ | $4$ |
 | 3 | each of the six pairs $\{\mu,\nu\}$ replaced by its half-sum and half-difference | $12$ two-cell arrays | $2$ |
 
 Step 1 gives the six, and they are $\mathfrak{so}(4)$ and not the fifteen. Step 2 gives a basis of the fifteen in which **no array is one cell wide**: a word moves four cells. Step 3 is one operation per pair, and it is what puts one plane in one array.

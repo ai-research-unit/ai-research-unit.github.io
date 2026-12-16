@@ -36,7 +36,7 @@ surviving $\mu_{s}$ left the trace at $4\mu_{s}$; here nothing does.
 
 ### 3. The other two equations do not move
 
-The connection equation $D_{\mu}F_{\mu\nu}=g_{4}J_{\nu}$ is the parent's character for character, the scalar
+The connection equation $D_{\imath}F_{\imath\jmath}=g_{4}J_{\jmath}$ is the parent's character for character, the scalar
 current vanishes at $\Xi=0$ and no Proca mass appears. The fermion equation is the parent's and its mass matrix
 $\mathbb M=yvD+4y't\,\mathbb 1$ vanishes at $\Xi=0$ because both structures are proportional to the scalar.
 

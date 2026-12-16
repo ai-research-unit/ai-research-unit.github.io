@@ -18,7 +18,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\mathcal L_{\mathrm{EW}}=\mathcal L_{\mathrm{SM}}\Big|_{A_{a,\mu}=0,\ g_s=0,\ \theta_{\mathrm{top}}=0},
+\mathcal L_{\mathrm{EW}}=\mathcal L_{\mathrm{SM}}\Big|_{A_{a,\imath}=0,\ g_s=0,\ \theta_{\mathrm{top}}=0},
 \qquad
 \text{four gauge fields, twelve species, one doublet, seventeen parameters.}
 \;}
@@ -42,7 +42,7 @@ The Standard Model has a gauge group $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\tim
 
 The boundary is therefore exact and local in the Lagrangian: delete the colour connection from the covariant derivative, set the colour coupling to zero, and delete the strong topological term. Nothing in the electroweak kinetic, scalar-potential, Yukawa or gauge-kinetic blocks changes. The deletion is not a claim that strong interactions do not exist in nature; it is the definition of this particular case.
 
-The retained fields have the quantum numbers of [the Standard Model content article](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html). The four gauge fields are $W_{a,\mu}$ for $a=1,2,3$ and $B_\mu$. The scalar is $H=(H_{+},H_{0})^T$ with hypercharge $Y=1/2$. The twelve species are six quark flavours and six lepton flavours; three generations supply the observed replication. Quarks appear with colour multiplicity three, while leptons have multiplicity one.
+The retained fields have the quantum numbers of [the Standard Model content article](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html). The four gauge fields are $W_{a,\imath}$ for $a=1,2,3$ and $B_\imath$. The scalar is $H=(H_{+},H_{0})^T$ with hypercharge $Y=1/2$. The twelve species are six quark flavours and six lepton flavours; three generations supply the observed replication. Quarks appear with colour multiplicity three, while leptons have multiplicity one.
 
 ## The Colour Multiplicity
 
@@ -53,12 +53,12 @@ $$
 =\sum_{q}3\,\bar q\,\mathbf D q
 +\sum_{\ell}\bar\ell\,\mathbf D\ell ,
 \qquad
-D_\mu=\partial_\mu-ig\sum_{a=1}^3\frac{\tau_{a}}{2}W_{a,\mu}-ig_{\mathrm Y}Y B_\mu .
+D_\imath=\partial_\imath-ig\sum_{a=1}^3\frac{\tau_{a}}{2}W_{a,\imath}-ig_{\mathrm Y}Y B_\imath .
 $$
 
 The factor three is also kept in the anomaly sums, which is why the hypercharge assignment works: the quark doublet contributes with weight three in the $\mathrm{SU}(2)_L^2\mathrm{U}(1)_Y$ condition. Deleting the quarks themselves does not leave a consistent gauge theory; that branch is worked out in [the lepton-only article](the-lepton-only-electroweak-model-is-anomalous-why-quarks-cannot-be-deleted.html).
 
-There is no colour vertex because there is no colour generator in $D_\mu$. A quark line propagates with three degenerate copies and couples only to $W_{\pm},Z,\gamma$ and $H$. The three copies are summed wherever a quark appears in a loop or a scattering sum. This is the precise sense in which the category has twelve species and colour multiplicity three rather than an $\mathrm{SU}(3)$ sector.
+There is no colour vertex because there is no colour generator in $D_\imath$. A quark line propagates with three degenerate copies and couples only to $W_{\pm},Z,\gamma$ and $H$. The three copies are summed wherever a quark appears in a loop or a scattering sum. This is the precise sense in which the category has twelve species and colour multiplicity three rather than an $\mathrm{SU}(3)$ sector.
 
 ## What the Category Does and Does Not Claim
 
@@ -75,7 +75,7 @@ The central relation of the article is
 
 $$
 \boxed{\;
-\mathcal L_{\mathrm{EW}}=\mathcal L_{\mathrm{SM}}\Big|_{A_{a,\mu}=0,\ g_s=0,\ \theta_{\mathrm{top}}=0},
+\mathcal L_{\mathrm{EW}}=\mathcal L_{\mathrm{SM}}\Big|_{A_{a,\imath}=0,\ g_s=0,\ \theta_{\mathrm{top}}=0},
 \qquad
 \text{four gauge fields, twelve species, one doublet, seventeen parameters.}
 \;}
@@ -108,13 +108,13 @@ Applied to this article, the ledger gives: The Electroweak Projection, the Colou
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
 - The phrase *colour multiplicity* is the whole of the treatment of colour: every quark row is present three times, every quark sum carries a factor three, and no colour generator or colour connection appears.
 - Colour is not a gauge symmetry here, so there is no colour field strength, no colour generator, no colour ghost and no colour exchange.
-- There is no colour vertex because there is no colour generator in $D_\mu$.
+- There is no colour vertex because there is no colour generator in $D_\imath$.
 - **Free-layer limit.** Turning the gauge couplings to zero leaves the four vector fields, the twelve species and the scalar as a free layer; the vertices disappear while the colour multiplicity three remains in the quark sums.
 - **No-scalar or decoupling limit.** Removing the doublet or taking its mass scale to infinity deletes the scalar block; the electroweak gauge fields are then not given masses by a vacuum value, and the resulting theory is not the broken Electroweak Model. The category records this as a different particular case, not as a deformation inside the model.
 
@@ -142,8 +142,8 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
+| $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |

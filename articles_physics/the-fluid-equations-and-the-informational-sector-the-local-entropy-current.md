@@ -7,13 +7,13 @@
 
 The fluid equations are the polar form of the field equations: from the action's density and frame one obtains a continuity equation for the number current, the Euler equation for the flow and a stress-energy tensor. The informational sector enters through the entropy: the local entropy current is the flux of the state's entropy, and its divergence is the entropy production. This article states the local current and its relation to the finite-dimensional entropy; the absorbed *The Local Entropy Current* states the detailed biquaternionic construction.
 
-**Statement.** From the fluid variables — a number current $j^{\mu}$, a velocity field and the pressure fixed by the action — the entropy current is $s^{\mu}$ with
+**Statement.** From the fluid variables — a number current $j_{\imath}$, a velocity field and the pressure fixed by the action — the entropy current is $s_{\imath}$ with
 
 $$
-\nabla_{\mu}s^{\mu}=\sigma\ge0,
+\nabla_{\imath}s_{\imath}=\sigma\ge0,
 $$
 
-with equality for reversible (non-dissipative) flow. In a local thermal state at inverse temperature $\beta$ the current is the local Gibbs entropy flux; in the finite-dimensional register the global entropy $S(\tilde\rho)=-2\,\mathrm{Sc}(\tilde\rho\log\tilde\rho)$ is the integral of the entropy density over a slice. The classical Euler equations conserve $j^{\mu}$ and the stress-energy tensor; the second law is the non-negativity of $\sigma$.
+with equality for reversible (non-dissipative) flow. In a local thermal state at inverse temperature $\beta$ the current is the local Gibbs entropy flux; in the finite-dimensional register the global entropy $S(\tilde\rho)=-2\,\mathrm{Sc}(\tilde\rho\log\tilde\rho)$ is the integral of the entropy density over a slice. The classical Euler equations conserve $j_{\imath}$ and the stress-energy tensor; the second law is the non-negativity of $\sigma$.
 
 **Status.** Standard relativistic fluid mechanics and local thermodynamics, at the Generic Model's level. The absorbed entropy-current article owns the biquaternionic derivation; this article states the informational-sector reading and the boundary.
 
@@ -23,7 +23,7 @@ with equality for reversible (non-dissipative) flow. In a local thermal state at
 
 **The currents.** The continuity equation conserves the number current; Noether's theorem for translations gives the stress-energy tensor; the entropy current is not a Noether current of the fundamental action, it is a consequence of the state's thermodynamic closure. This is the precise sense in which entropy is informational rather than a term in $\mathcal L$.
 
-**The entropy current.** In local equilibrium the entropy density is a function of the local state; the current $s^{\mu}=s\,u^{\mu}$ obeys the second law with production $\sigma$ given by the dissipative terms of the fluid (shear and bulk viscosity, heat conduction). The article states the perfect-fluid case, where $\sigma=0$, and names the dissipative corrections.
+**The entropy current.** In local equilibrium the entropy density is a function of the local state; the current $s_{\imath}=s\,u_{\imath}$ obeys the second law with production $\sigma$ given by the dissipative terms of the fluid (shear and bulk viscosity, heat conduction). The article states the perfect-fluid case, where $\sigma=0$, and names the dissipative corrections.
 
 ## The Informational Sector's Contribution
 
@@ -43,7 +43,7 @@ The fluid equations are the input to the thermodynamic closure: the closure puts
 |---|---|
 | Polar form of the field equation; continuity and Euler | standard |
 | Stress-energy conservation | standard Noether argument |
-| Entropy current and $\nabla_\mu s^\mu=\sigma\ge0$ | standard local thermodynamics |
+| Entropy current and $\nabla_\imath s_\imath=\sigma\ge0$ | standard local thermodynamics |
 | Global entropy as integral of local entropy density | standard; framework reading at the finite-dimensional level |
 | Entropy current not a Noether current of the action | boundary statement |
 
@@ -51,9 +51,9 @@ The fluid equations are the input to the thermodynamic closure: the closure puts
 
 | Symbol | Meaning |
 |---|---|
-| $j^{\mu}$ | number current |
-| $T^{\mu\nu}$ | stress-energy tensor |
-| $s^{\mu}$ | entropy current |
+| $j_{\imath}$ | number current |
+| $T_{\imath\jmath}$ | stress-energy tensor |
+| $s_{\imath}$ | entropy current |
 | $\sigma$ | entropy production, $\ge0$ |
 | $S(\tilde\rho)$ | finite-dimensional entropy, the global specialisation |
 

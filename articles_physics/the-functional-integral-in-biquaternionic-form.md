@@ -64,7 +64,7 @@ There is a third kind of object in Dirac's extension of the construction to fiel
 
 Let the field be a map
 $$
-\tilde{Ξ} : \mathbb{R}^{3,1}\longrightarrow \mathbb{B},
+\tilde{Ξ} : \mathbb{B}_{\Phi}\longrightarrow \mathbb{B},
 \qquad
 \tilde{Ξ}(r_x) = Ξ_t(r_x)\,e_t + Ξ_x(r_x)\,\vec e_x + Ξ_y(r_x)\,\vec e_y + Ξ_z(r_x)\,\vec e_z,
 $$

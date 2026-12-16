@@ -49,7 +49,7 @@ The loop expansion is organized in powers of $2\alpha_u$ (or $g^2/(16\pi^2)$). A
 
 ## What Survives
 
-The tree-level vertices of the bosonic model survive: the $WWW$ and $WWWW$-type gauge self-interactions, the gauge-scalar vertices from $|D_\mu H|^2$, the Higgs cubic and quartic, and the mixing of $W_{3},B$ into $Z,A$. Tree-level diboson scattering and the tree-level Higgs potential are classical; they do not vanish in the limit.
+The tree-level vertices of the bosonic model survive: the $WWW$ and $WWWW$-type gauge self-interactions, the gauge-scalar vertices from $|D_\imath H|^2$, the Higgs cubic and quartic, and the mixing of $W_{3},B$ into $Z,A$. Tree-level diboson scattering and the tree-level Higgs potential are classical; they do not vanish in the limit.
 
 There is no tree-level fermion coupling, no Yukawa vertex, no CKM or PMNS vertex and no colour vertex. The absence of chiral fermions means there is no anomaly cancellation condition to maintain as a quantum consistency condition; the perturbative gauge anomaly is identically zero. The anomaly question is therefore empty in this category, though the quantum Slavnov–Taylor identity of the full theory still holds.
 
@@ -61,11 +61,11 @@ The tree-level Lagrangian is the complete bosonic electroweak density of [The Co
 
 $$
 \mathcal L_{\mathrm{BE}}
-=-\frac14(F_{a,\mu\nu})^2-\frac14B_{\mu\nu}^2
-+(D_\mu H)^\dagger D_{\mu} H+\mu^2H^\dagger H-\lambda(H^\dagger H)^2,
+=-\frac14(F_{a,\imath\jmath})^2-\frac14B_{\imath\jmath}^2
++(D_\imath H)^\dagger D_{\imath} H+\mu^2H^\dagger H-\lambda(H^\dagger H)^2,
 $$
 
-with $D_\mu H=(\partial_\mu+ig\tau_aW_{a,\mu}+ig_{\mathrm Y}YB_\mu)H$. The tree-level parameters are $g,g_{\mathrm Y},v,m_h$ (or $e,\theta_W,v,m_h$); the tree-level relations
+with $D_\imath H=(\partial_\imath+ig\tau_aW_{a,\imath}+ig_{\mathrm Y}YB_\imath)H$. The tree-level parameters are $g,g_{\mathrm Y},v,m_h$ (or $e,\theta_W,v,m_h$); the tree-level relations
 
 $$
 M_W=\frac{\hat g\,v}{2},\qquad
@@ -90,7 +90,7 @@ The limit does not delete the tree-level Goldstone coupling in a general gauge, 
 
 ## What Survives and What Is Absent
 
-The surviving classical content is the full tree-level bosonic electroweak model: the two triple and four quartic gauge vertices, the gauge–scalar vertices from $|D_\mu H|^2$, the Higgs cubic and quartic, the mixing of the neutral gauge fields into $Z$ and $A$, and the tree-level amplitudes such as $W_{+}W_{-}\to W_{+}W_{-}$ with the Higgs exchange that enforces unitarity. The classical limit is a consistent tree-level theory with four parameters.
+The surviving classical content is the full tree-level bosonic electroweak model: the two triple and four quartic gauge vertices, the gauge–scalar vertices from $|D_\imath H|^2$, the Higgs cubic and quartic, the mixing of the neutral gauge fields into $Z$ and $A$, and the tree-level amplitudes such as $W_{+}W_{-}\to W_{+}W_{-}$ with the Higgs exchange that enforces unitarity. The classical limit is a consistent tree-level theory with four parameters.
 
 There is no tree-level spin-half coupling, no Yukawa vertex, no CKM or PMNS vertex and no colour vertex. The absence of chiral fermions means that the perturbative gauge anomaly is identically zero in the quantum theory and there is no anomaly-cancellation condition to maintain; the classical limit does not have to delete an anomaly because there is none. The nonperturbative topological sector (the sphaleron) remains part of the bosonic gauge configuration space, but it is a classical saddle and has no fermion-number anomaly because no fermion-number current exists. The quantum Slavnov–Taylor identity of the full bosonic model still holds in the loop expansion; the classical limit simply keeps the tree-level part of it.
 

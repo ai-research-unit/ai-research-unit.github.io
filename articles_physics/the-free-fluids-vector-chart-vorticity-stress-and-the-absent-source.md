@@ -13,10 +13,10 @@ vorticity, what is its stress, and why is its source zero?
 
 $$
 \boxed{\;
-A_\mu=\varrho\,u_\mu,\qquad
-\omega_{\mu\nu}=\partial_\mu u_\nu-\partial_\nu u_\mu,\qquad
-\omega_{\mu\nu}=F_{\mu\nu},\qquad
-\partial_\mu T_{\mu\nu}=0.\;}
+A_\imath=\varrho\,u_\imath,\qquad
+\omega_{\imath\jmath}=\partial_\imath u_\jmath-\partial_\jmath u_\imath,\qquad
+\omega_{\imath\jmath}=F_{\imath\jmath},\qquad
+\partial_\imath T_{\imath\jmath}=0.\;}
 $$
 
 The vector chart writes the Proca field as a density times a velocity; the vorticity is the field strength; the stress
@@ -36,23 +36,23 @@ no-source theorem.
 The Proca field is written as
 
 $$
-A_\mu=\varrho\,u_\mu,
+A_\imath=\varrho\,u_\imath,
 \qquad
-u_\mu u_\mu=-1,
+u_\imath u_\imath=-1,
 $$
 
-where $\varrho$ is the density and $u_\mu$ is the velocity. The decomposition is exact for a timelike vector; for a
+where $\varrho$ is the density and $u_\imath$ is the velocity. The decomposition is exact for a timelike vector; for a
 null vector the density is not defined, and the chart fails. The failure is the massless limit's, and it is the chart's
 one singular point.
 
 The Proca equation is
 
 $$
-\partial_\mu F_{\mu\nu}+M^2A_\nu=0 .
+\partial_\imath F_{\imath\jmath}+M^2A_\jmath=0 .
 $$
 
 Substituting the decomposition gives two equations: the continuity equation for $\varrho$ and the Euler equation for
-$u_\mu$. The two are the chart's content.
+$u_\imath$. The two are the chart's content.
 
 The density is the modulus of the vector; the velocity is its direction. The mass is the parameter that makes the
 direction timelike and the density nonzero.
@@ -62,21 +62,21 @@ direction timelike and the density nonzero.
 The vorticity is the antisymmetric part of the velocity gradient:
 
 $$
-\omega_{\mu\nu}=\partial_\mu u_\nu-\partial_\nu u_\mu .
+\omega_{\imath\jmath}=\partial_\imath u_\jmath-\partial_\jmath u_\imath .
 $$
 
 The Proca field strength is
 
 $$
-F_{\mu\nu}=\partial_\mu(\varrho u_\nu)-\partial_\nu(\varrho u_\mu)
-=\varrho\,\omega_{\mu\nu}+u_\nu\partial_\mu\varrho-u_\mu\partial_\nu\varrho .
+F_{\imath\jmath}=\partial_\imath(\varrho u_\jmath)-\partial_\jmath(\varrho u_\imath)
+=\varrho\,\omega_{\imath\jmath}+u_\jmath\partial_\imath\varrho-u_\imath\partial_\jmath\varrho .
 $$
 
 The field strength is therefore the vorticity plus a density-gradient term. Where the density is constant, the two
 agree:
 
 $$
-F_{\mu\nu}=\varrho\,\omega_{\mu\nu}.
+F_{\imath\jmath}=\varrho\,\omega_{\imath\jmath}.
 $$
 
 The vorticity is the field strength's direction. The free vector's flow is rotational where the field strength is
@@ -85,10 +85,10 @@ nonzero, and irrotational where it vanishes.
 The Clebsch representation writes the velocity as
 
 $$
-u_\mu=\partial_\mu\alpha+\beta\,\partial_\mu\gamma,
+u_\imath=\partial_\imath\alpha+\beta\,\partial_\imath\gamma,
 $$
 
-with the vorticity $\omega_{\mu\nu}=2\,\partial_{[\mu}\beta\,\partial_{\nu]}\gamma$. The representation is the
+with the vorticity $\omega_{\imath\jmath}=2\,\partial_{[\imath}\beta\,\partial_{\jmath]}\gamma$. The representation is the
 three-dimensional statement that a vector field is a gradient plus a crossed pair; the vorticity is the crossed pair's.
 
 ## The Stress
@@ -96,8 +96,8 @@ three-dimensional statement that a vector field is a gradient plus a crossed pai
 The Proca stress is
 
 $$
-T_{\mu\nu}=-F_{\mu\alpha}F_{\nu\alpha}
-+M^2A_\mu A_\nu-\eta_{\mu\nu}\mathcal L_{\mathrm{Proca}} .
+T_{\imath\jmath}=-F_{\imath\alpha}F_{\jmath\alpha}
++M^2A_\imath A_\jmath-\delta_{\imath\jmath}\mathcal L_{\mathrm{Proca}} .
 $$
 
 The stress has three pieces: the field-strength piece, the mass piece and the metric piece. The field-strength piece is
@@ -106,7 +106,7 @@ the Maxwell stress; the mass piece is the Proca addition; the metric piece is th
 In the fluid variables the stress is
 
 $$
-T_{\mu\nu}=(\epsilon+p)u_\mu u_\nu-p\,\eta_{\mu\nu}
+T_{\imath\jmath}=(\epsilon+p)u_\imath u_\jmath-p\,\delta_{\imath\jmath}
 +\text{the shear},
 $$
 
@@ -128,7 +128,7 @@ and the pressure.
 The stress is conserved:
 
 $$
-\partial_\mu T_{\mu\nu}=0,
+\partial_\imath T_{\imath\jmath}=0,
 $$
 
 because the density does not depend on the coordinates explicitly. The conservation is line by line, as in the Density
@@ -139,7 +139,7 @@ rung.
 The Euler equation is the spacelike part of the stress conservation:
 
 $$
-u_\mu\partial_\mu u_\nu=0,
+u_\imath\partial_\imath u_\jmath=0,
 $$
 
 for a constant density. The acceleration is zero: the flow is the free flow.
@@ -147,8 +147,8 @@ for a constant density. The acceleration is zero: the flow is the free flow.
 The vorticity equation is
 
 $$
-u_\mu\partial_\mu\omega_{\nu\rho}
-=\omega_{\mu\nu}\partial_\mu u_\rho-\omega_{\mu\rho}\partial_\mu u_\nu .
+u_\imath\partial_\imath\omega_{\jmath\rho}
+=\omega_{\imath\jmath}\partial_\imath u_\rho-\omega_{\imath\rho}\partial_\imath u_\jmath .
 $$
 
 The equation is the free one; the interacting version has a source term proportional to the field strength and the
@@ -159,7 +159,7 @@ charge. The free layer's source is zero.
 The source is zero. In the display the vector fluid's Euler equation has a source term
 
 $$
-f_\nu=qF_{\nu\mu}u_\mu,
+f_\jmath=qF_{\jmath\imath}u_\imath,
 $$
 
 the Lorentz force. In the free layer the charge $q$ is zero, so the force is zero.
@@ -181,9 +181,9 @@ The three limits are the case tree's lower branches. Each deletes one term, and 
 
 ## Five Checks
 
-**The decomposition check.** $A_\mu=\varrho u_\mu$ with $u^2=-1$. The check is the modulus and the direction.
+**The decomposition check.** $A_\imath=\varrho u_\imath$ with $u^2=-1$. The check is the modulus and the direction.
 
-**The vorticity check.** $\omega_{\mu\nu}=F_{\mu\nu}/\varrho$ for constant density. The check is the field strength.
+**The vorticity check.** $\omega_{\imath\jmath}=F_{\imath\jmath}/\varrho$ for constant density. The check is the field strength.
 
 **The stress check.** The Proca stress is conserved. The check is the divergence.
 
@@ -195,8 +195,8 @@ The three limits are the case tree's lower branches. Each deletes one term, and 
 
 | column | the vector chart |
 |---|---|
-| decomposition | $A_\mu=\varrho u_\mu$ |
-| vorticity | $F_{\mu\nu}/\varrho$ |
+| decomposition | $A_\imath=\varrho u_\imath$ |
+| vorticity | $F_{\imath\jmath}/\varrho$ |
 | stress | the Proca stress |
 | Euler equation | free |
 | source | zero |
@@ -213,10 +213,10 @@ zero because the charge is zero. The chart fails at the null field, and the fail
 | symbol | meaning |
 |---|---|
 | $\varrho$ | the vector density |
-| $u_\mu$ | the velocity |
-| $\omega_{\mu\nu}$ | the vorticity |
-| $F_{\mu\nu}$ | the field strength |
-| $T_{\mu\nu}$ | the stress |
+| $u_\imath$ | the velocity |
+| $\omega_{\imath\jmath}$ | the vorticity |
+| $F_{\imath\jmath}$ | the field strength |
+| $T_{\imath\jmath}$ | the stress |
 | $\epsilon,p$ | the energy density and pressure |
 
 ## Further Reading

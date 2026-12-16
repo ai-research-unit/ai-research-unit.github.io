@@ -20,11 +20,11 @@ and the category satisfies them at the level of its perturbative expansion.
 
 $$
 \boxed{\;
-k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k);
+k_\imath\Gamma_\imath(p,p-k)=S^{-1}(p)-S^{-1}(p-k);
 \qquad
-\partial_\mu j^{5}_{\mu}=\frac{\alpha_u}{2}F_{\mu\nu}\tilde F_{\mu\nu};
+\partial_\imath j^{5}_{\imath}=\frac{\alpha_u}{2}F_{\imath\jmath}\tilde F_{\imath\jmath};
 \qquad
-T_{\mu\mu}=\frac{\beta(e)}{2e}F_{\mu\nu}F_{\mu\nu}
+T_{\imath\imath}=\frac{\beta(e)}{2e}F_{\imath\jmath}F_{\imath\jmath}
 \;}
 $$
 
@@ -32,16 +32,16 @@ $$
 four-dimensional gauge theory. It states which axiom each construction uses and where the perturbative expansion
 stands.
 
-**Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\mu\nu}$ with
+**Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\imath\jmath}$ with
 four $+1$, the weight is $(1,-1,-1,-1)$, the charge is $e$ with $e^{2}=\alpha_u=1/861.023$ (unrationalized: Coulomb potential $e/r$, force $e_1e_2/r^{2}$) and $\alpha_u^{-1}=861.023$,
-the quantum is $2\pi$, the gauge coupling $2\pi e$; the vertex below is $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$.
+the quantum is $2\pi$, the gauge coupling $2\pi e$; the vertex below is $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$.
 
 ## The Ward Identity
 
 The identity is the local phase's conservation written between two fermion states:
 
 $$
-k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k).
+k_\imath\Gamma_\imath(p,p-k)=S^{-1}(p)-S^{-1}(p-k).
 $$
 
 It is exact, it holds at every order, and it is not an anomaly: the right-hand side is the difference of two
@@ -53,43 +53,43 @@ Ward–Takahashi identity. For a proper vertex with an incoming fermion of momen
 momentum $p'$,
 
 $$
-(p'-p)_\mu\Gamma_\mu(p',p)=S^{-1}(p')-S^{-1}(p).
+(p'-p)_\imath\Gamma_\imath(p',p)=S^{-1}(p')-S^{-1}(p).
 $$
 
-**The tree-level check.** At tree level $\Gamma_\mu=iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ and $S^{-1}(p)=i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m$. Then
+**The tree-level check.** At tree level $\Gamma_\imath=iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ and $S^{-1}(p)=i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m$. Then
 
 $$
-i\sum_{\mu}(p'-p)_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=i\sum_{\mu}p'_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=\bigl(i\sum_{\mu}p'_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m\bigr)-\bigl(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m\bigr)=S^{-1}(p')-S^{-1}(p),
+i\sum_\imath(p'-p)_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}=i\sum_\imathp'_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}=\bigl(i\sum_\imathp'_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m\bigr)-\bigl(i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m\bigr)=S^{-1}(p')-S^{-1}(p),
 $$
 
 with no remainder. The check fixes the normalisation: the vertex carries no charge here, since a $e$ in
-$\Gamma_\mu$ would need $e$ on the right as well.
+$\Gamma_\imath$ would need $e$ on the right as well.
 
-**The momentum transfer.** Put $p'=p-k$, so that $(p'-p)_\mu=-k_\mu$. The identity becomes
-$-k_\mu\Gamma_\mu(p-k,p)=S^{-1}(p-k)-S^{-1}(p)$, which is the boxed form with the labels reversed. The $k$ is the
+**The momentum transfer.** Put $p'=p-k$, so that $(p'-p)_\imath=-k_\imath$. The identity becomes
+$-k_\imath\Gamma_\imath(p-k,p)=S^{-1}(p-k)-S^{-1}(p)$, which is the boxed form with the labels reversed. The $k$ is the
 photon's momentum, and the longitudinal part is the two propagators' difference across the vertex.
 
-**Beyond the tree: the split.** Write $\Gamma_\mu=iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+\Lambda_\mu$ and
-$S^{-1}(p)=i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m-\Sigma(p)$. The tree terms cancel and the identity leaves
+**Beyond the tree: the split.** Write $\Gamma_\imath=iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+\Lambda_\imath$ and
+$S^{-1}(p)=i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m-\Sigma(p)$. The tree terms cancel and the identity leaves
 
 $$
-k_\mu\Lambda_\mu(p,p-k)=\Sigma(p-k)-\Sigma(p).
+k_\imath\Lambda_\imath(p,p-k)=\Sigma(p-k)-\Sigma(p).
 $$
 
 The vertex's longitudinal content is therefore the self-energy's difference: a two-point computation fixes it.
-Differentiating with respect to $k_\nu$ and setting $k=0$ gives
+Differentiating with respect to $k_\jmath$ and setting $k=0$ gives
 
 $$
-\Gamma_\nu(p,p)=\frac{\partial S^{-1}(p)}{\partial p_\nu},
+\Gamma_\jmath(p,p)=\frac{\partial S^{-1}(p)}{\partial p_\jmath},
 \qquad\text{equivalently}\qquad
-\Lambda_\nu(p,p)=-\frac{\partial\Sigma(p)}{\partial p_\nu}.
+\Lambda_\jmath(p,p)=-\frac{\partial\Sigma(p)}{\partial p_\jmath}.
 $$
 
 **Why $Z_1=Z_2$.** Near the pole the renormalised objects are
-$S^{-1}(p)=Z_2^{-1}(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)+\dots$ and $\Gamma_\nu=Z_1^{-1}iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}+\dots$, with
-$\Gamma_\mu=Z_1\Gamma_{\mathrm{bare},\mu}$, $S=Z_2S_{\mathrm{bare}}$ and
-$A_\mu=Z_3^{1/2}A_{\mathrm{bare},\mu}$. The derivative identity at $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=m$ reads
-$Z_1^{-1}iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}=Z_2^{-1}iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}$, so
+$S^{-1}(p)=Z_2^{-1}(i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m)+\dots$ and $\Gamma_\jmath=Z_1^{-1}iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}+\dots$, with
+$\Gamma_\imath=Z_1\Gamma_{\mathrm{bare},\imath}$, $S=Z_2S_{\mathrm{bare}}$ and
+$A_\imath=Z_3^{1/2}A_{\mathrm{bare},\imath}$. The derivative identity at $i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}=m$ reads
+$Z_1^{-1}iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}=Z_2^{-1}iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}$, so
 
 $$
 Z_1=Z_2 .
@@ -116,12 +116,12 @@ number and it divides out. The charge still runs; the running is $Z_3$'s residue
 **What the identity does not fix.** Decompose the vertex on the two structures the current allows,
 
 $$
-\Gamma_\mu=iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,F_1(k^{2})+\frac{iS_{\mu\nu}k_\nu}{2m}F_2(k^{2}).
+\Gamma_\imath=iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,F_1(k^{2})+\frac{iS_{\imath\jmath}k_\jmath}{2m}F_2(k^{2}).
 $$
 
 The identity fixes $F_1(0)=1$, the charge, and says nothing about $F_2(0)=\alpha_u=1.161\times10^{-3}$, the
 anomalous moment. $F_1$ is the longitudinal slot and $F_2$ the transverse, and only the longitudinal is contracted
-with $k_\mu$; a reader who expects both has confused the two.
+with $k_\imath$; a reader who expects both has confused the two.
 
 **Why it is not an anomaly.** An anomaly is a classical symmetry that the quantum theory fails to preserve. The Ward
 identity is a classical identity that the quantum theory preserves, and the preservation is what the regulator's
@@ -133,13 +133,13 @@ one of "the three anomalies".
 The abelian BRST operator is
 
 $$
-sA_\mu=\partial_\mu c,\qquad s\tilde{Ξ}=-ie c\,\tilde{Ξ},\qquad s\bar c=B,\qquad sB=0,
+sA_\imath=\partial_\imath c,\qquad s\tilde{Ξ}=-ie c\,\tilde{Ξ},\qquad s\bar c=B,\qquad sB=0,
 $$
 
 with $c$ the ghost, $\bar c$ the antighost and $B$ the auxiliary field. The operator is nilpotent, $s^{2}=0$, and the
 physical states are its cohomology at ghost number zero.
 
-**Nilpotency, checked.** Applying $s$ twice, $s^{2}A_\mu=\partial_\mu(sc)=0$, and
+**Nilpotency, checked.** Applying $s$ twice, $s^{2}A_\imath=\partial_\imath(sc)=0$, and
 $s^{2}\bar c=sB=0=s^{2}B$. On the fermion, $s(c\tilde{Ξ})=(sc)\tilde{Ξ}-c(s\tilde{Ξ})=iec^{2}\tilde{Ξ}=0$ because $c$ is Grassmann and
 $c^{2}=0$, so $s^{2}\tilde{Ξ}=-ie\,s(c\tilde{Ξ})=0$. Nilpotency is what makes $\ker s/\operatorname{im}s$ a complex.
 
@@ -153,10 +153,10 @@ action by an $s$-exact term, and the cohomology is unchanged. The physical ampli
 statement read at the propagator. [BRST Symmetry](brst-symmetry-in-biquaternionic-form.html) states the construction.
 
 **The gauge-fixing fermion.** The $\xi$-independence is one line. With
-$\Psi=\bar c(\partial_\mu A_\mu+\tfrac{\xi}{2}B)$,
+$\Psi=\bar c(\partial_\imath A_\imath+\tfrac{\xi}{2}B)$,
 
 $$
-s\Psi=B\,\partial_\mu A_\mu+\frac{\xi}{2}B^{2}-\bar c\,\partial^{2}c ,
+s\Psi=B\,\partial_\imath A_\imath+\frac{\xi}{2}B^{2}-\bar c\,\partial^{2}c ,
 $$
 
 the gauge-fixing and ghost terms. A change $\xi\mapsto\xi'$ moves the action by the $s$-exact term
@@ -164,11 +164,11 @@ $s[(\xi'-\xi)\bar cB/2]$, and an $s$-exact insertion has no physical matrix elem
 
 ## The Axial Anomaly
 
-The axial current is $j^{5}_\mu=\bar{\tilde{Ξ}}\,\vec e_{\mu}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\mu)}$. Classically it is conserved when $m=0$; quantum
+The axial current is $j^{5}_\imath=\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\imath)}$. Classically it is conserved when $m=0$; quantum
 mechanically it is not:
 
 $$
-\partial_\mu j^{5}_\mu=\frac{\alpha_u}{2}F_{\mu\nu}\tilde F_{\mu\nu}
+\partial_\imath j^{5}_\imath=\frac{\alpha_u}{2}F_{\imath\jmath}\tilde F_{\imath\jmath}
 +2m\left(\bar{\tilde{Ξ}}\,\tilde{Ξ}\,\vec e_z\right) .
 $$
 
@@ -230,7 +230,7 @@ $f_\pi$ is measured the rate is not free.
 **Two names for one coefficient.** A term
 
 $$
-\theta\,\frac{\alpha_u}{2}\,\epsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma}
+\theta\,\frac{\alpha_u}{2}\,\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}
 $$
 
 in the functional, with $\theta$ a parameter, and the axial anomaly above carry the **same coefficient**, and the reason is not a coincidence of normalisation: an axial rotation $\tilde{Ξ}\mapsto\tilde{Ξ}\,e^{2\pi\alpha_u\vec e_z}$ **shifts** $\theta$ by $4\pi\alpha_u$. The anomaly is the statement that the axial rotation is not a symmetry because it **moves a parameter**; the $\theta$ term is the statement that the parameter it moves is **observable**. **One structure, seen from its two sides** — from the transformation, and from the functional.
@@ -246,8 +246,8 @@ in the functional, with $\theta$ a parameter, and the axial anomaly above carry 
 The classical stress tensor is traceless in four dimensions when the masses vanish. Quantum mechanically,
 
 $$
-T_{\mu\mu}=\frac{\beta(e)}{2e}F_{\mu\nu}F_{\mu\nu}
-=\frac{e^{2}}{3}F_{\mu\nu}F_{\mu\nu}
+T_{\imath\imath}=\frac{\beta(e)}{2e}F_{\imath\jmath}F_{\imath\jmath}
+=\frac{e^{2}}{3}F_{\imath\jmath}F_{\imath\jmath}
 $$
 
 for one charged fermion. The coefficient is the $\beta$ function's, and the identity is the statement that the
@@ -280,7 +280,7 @@ It is the electromagnetic block; the gluons add their own $\beta$.
 the response to a chiral rotation and the trace anomaly the response to a scale transformation. The same triangle
 computes both, and the coefficients agree because the trace of the triangle is the same integral.
 
-**What the trace anomaly is not.** It is not a violation of energy conservation: $\partial_\mu T_{\mu\nu}=0$ still
+**What the trace anomaly is not.** It is not a violation of energy conservation: $\partial_\imath T_{\imath\jmath}=0$ still
 holds, and the trace is the anomaly. It is not a mass generation: the anomaly does not give the photon a mass.
 
 ## The Two Anomalies, Not Three
@@ -332,9 +332,9 @@ choice of sector, not a theorem.
 
 | object | what it is | exact? | what it constrains | the article's instance |
 |---|---|---|---|---|
-| identity | an equality of Green's functions that follows from a local symmetry | yes, at every order | the vertex given the propagators; $Z_1=Z_2$ | $k_\mu\Gamma_\mu=S^{-1}(p)-S^{-1}(p-k)$ |
+| identity | an equality of Green's functions that follows from a local symmetry | yes, at every order | the vertex given the propagators; $Z_1=Z_2$ | $k_\imath\Gamma_\imath=S^{-1}(p)-S^{-1}(p-k)$ |
 | cohomology | closed states modulo exact states of a nilpotent operator | yes, algebraically | the physical state space | $H_{0}(s)=\ker s/\operatorname{im}s$ |
-| anomaly | a classical symmetry the quantum theory fails to preserve | the coefficient is one-loop exact | the divergence of a current; the pion rate | $\partial_\mu j^{5}_\mu=\frac{\alpha_u}{2}F\tilde F$ |
+| anomaly | a classical symmetry the quantum theory fails to preserve | the coefficient is one-loop exact | the divergence of a current; the pion rate | $\partial_\imath j^{5}_\imath=\frac{\alpha_u}{2}F\tilde F$ |
 | axiom | a condition on the correlation functions | assumed, not derived | which theories exist | Wightman; Osterwalder–Schrader |
 
 **Why the four are not interchangeable.** An identity is a theorem about a symmetry that survives; an anomaly is a
@@ -344,9 +344,9 @@ anomalies and counted the trace and the conformal as two objects; the table is t
 
 ## Checks
 
-1. The tree level. $i\sum_{\mu}(p'-p)_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=i\sum_{\mu}p'_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=S^{-1}(p')-S^{-1}(p)$.
-2. The Ward identity. $k_\mu\Gamma_\mu=S^{-1}(p)-S^{-1}(p-k)$; exact.
-3. $Z_1=Z_2$. From $\Gamma_\nu(p,p)=\partial S^{-1}/\partial p_\nu$; the charge renormalised by $Z_3$,
+1. The tree level. $i\sum_\imath(p'-p)_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}=i\sum_\imathp'_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-i\sum_\imathp_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}=S^{-1}(p')-S^{-1}(p)$.
+2. The Ward identity. $k_\imath\Gamma_\imath=S^{-1}(p)-S^{-1}(p-k)$; exact.
+3. $Z_1=Z_2$. From $\Gamma_\jmath(p,p)=\partial S^{-1}/\partial p_\jmath$; the charge renormalised by $Z_3$,
    $e_{\mathrm R}=Z_3^{-1/2}e_0$.
 4. BRST. Nilpotent; free ghost in the abelian case.
 5. The cohomology. Physical states at ghost number zero.
@@ -372,7 +372,7 @@ anomaly's other name.
 The axioms are Wightman's and Osterwalder–Schrader's, satisfied perturbatively and open non-perturbatively. Gauge
 invariance is a redundancy, not an axiom, and the stub's "three anomalies" is a miscount.
 
-**The derivation in one line.** The identity contracts $(p'-p)_\mu\Gamma_\mu=S^{-1}(p')-S^{-1}(p)$; differentiating
+**The derivation in one line.** The identity contracts $(p'-p)_\imath\Gamma_\imath=S^{-1}(p')-S^{-1}(p)$; differentiating
 gives $Z_1=Z_2$ and leaves $Z_3$. The pion's $2.52\times10^{-28}$ and the trace's $\beta/(2e)=e^{2}/3$, or
 $14e^{2}/9$ for $\sum Q^{2}=\tfrac{14}{3}$, are the numbers it fixes.
 
@@ -380,12 +380,12 @@ $14e^{2}/9$ for $\sum Q^{2}=\tfrac{14}{3}$, are the numbers it fixes.
 
 | symbol | meaning |
 |---|---|
-| $\Gamma_\mu$ | the vertex |
+| $\Gamma_\imath$ | the vertex |
 | $S(p)$ | the fermion propagator |
 | $c,\bar c,B$ | ghost, antighost, auxiliary field |
-| $j^{5}_\mu$ | the axial current |
-| $\tilde F_{\mu\nu}$ | $\tfrac12\epsilon_{\mu\nu\rho\sigma}F_{\rho\sigma}$ |
-| $T_{\mu\nu}$ | the stress tensor |
+| $j^{5}_\imath$ | the axial current |
+| $\tilde F_{\imath\jmath}$ | $\tfrac12\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma}$ |
+| $T_{\imath\jmath}$ | the stress tensor |
 | $Z_1,Z_2,Z_3$ | vertex, fermion and photon renormalisation constants |
 | $F_1,F_2$ | the charge and magnetic form factors |
 | $\Sigma(p)$ | the fermion self-energy |
@@ -406,4 +406,3 @@ $14e^{2}/9$ for $\sum Q^{2}=\tfrac{14}{3}$, are the numbers it fixes.
 - [The Gauge Identity and the Axioms of the Free Layer](the-free-gauge-structure-invariance-without-a-vertex.html). The free-layer counterpart.
 - [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html). The cancellation conditions, and why the abelian slot does not impose the cubic one.
 - [The Census Rule of Electrodynamics](the-census-rule-of-electrodynamics-one-charge-matrix-and-the-four-term-list.html). The charge sums $\sum Q^{2}$ and $\sum Q^{4}$ used in the trace's content coefficient.
-

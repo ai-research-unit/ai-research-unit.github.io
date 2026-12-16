@@ -21,8 +21,8 @@ That is the sharpest statement the corpus can make about the difference between 
 
 $$
 \boxed{\;
-m a_{\mu}=F_{\mathrm{ext},\mu}+\frac{e^{2}}{6\pi}\Bigl(\ddot a_{\mu}
-+a^{2}a_{\mu}\Bigr),
+m a_{\imath}=F_{\mathrm{ext},\imath}+\frac{e^{2}}{6\pi}\Bigl(\ddot a_{\imath}
++a^{2}a_{\imath}\Bigr),
 \qquad
 \tau_{0}\equiv\frac{e^{2}}{6\pi m}=6.27\times10^{-24}\ \mathrm s,
 \qquad
@@ -244,7 +244,7 @@ lives below the theory's resolution is not cured by discretising the action.
 
 | symbol | meaning |
 |---|---|
-| $a_{\mu}$ | the four-acceleration |
+| $a_{\imath}$ | the four-acceleration |
 | $\tau_{0}$ | $e^{2}/(6\pi m)$, the radiation-reaction time |
 | $r_e$ | $6.955\times10^{19}$, the classical electron radius |
 | $F(\omega R)$ | the form factor of an extended charge |

@@ -17,7 +17,7 @@ The next section fixes the two values of the field and the action that carries o
 
 **The two values of the field.** The field carries a letter, and the letter names one of two components. An element of value minus one is written $\tilde Q_L$, an element of value plus one is written $\tilde Q_R$; each value is of two complex dimensions, every element is one part of each value, and only the zero element carries both. Three facts about the letters are used below, and no fourth. A product takes the letter of its right factor. A left multiplication keeps the letter. A right multiplication by $\vec e_t$ or by $\vec e_z$ keeps the letter, and a right multiplication by $\vec e_x$ or by $\vec e_y$ exchanges the two values. The last is a property of the four units and not of an element, and it is what lets an action built of right multiplications carry an element of one value into the other. No symbol is introduced for the letter, and no formula is written for it: the article writes $\tilde{Ξ}_{L}$ and $\tilde{Ξ}_{R}$ and uses the three facts.
 
-**The action.** A plane wave of four-momentum $(E,\vec p)$ is an element whose dependence on the coordinates is the phase of the ansatz above. The equation it obeys is fixed by the action
+**The action.** A plane wave with momentum element $\tilde{\mathcal P}$ is an element whose dependence on the coordinates is the phase of the ansatz above. The equation it obeys is fixed by the action
 
 $$
 \mathcal{D}(\tilde{\mathcal P})\,\tilde Q=iE\,\tilde Q\,\vec e_x-\sum_{\imath\in\{x,y,z\}}ip_{\imath}\,\vec e_{\imath}\,\tilde Q\,\vec e_y ,
@@ -75,7 +75,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 
 ## Plane-wave solutions
 
-**The ansatz.** A solution of momentum $(E,\vec p)$ is $\tilde{Ξ}=\tilde w\exp\!\left(i\,\mathrm{Sc}2\pi \tilde{\mathcal P}\,\tilde{Q}^{\natural}\right)$ with $\tilde w$ an element that does not depend on the coordinates, and the equation for $\tilde w$ is $\mathcal{D}(\tilde{\mathcal P})\tilde w=m\tilde w$. The wave element obeys $\tilde{\mathcal P}\tilde{\mathcal P}^{\natural}=-(E^2-\vec p^2)$, so the mass shell of the equation is $\tilde{\mathcal P}\tilde{\mathcal P}^{\natural}=-m^2$: one condition, whose two roots are the two branches below.
+**The ansatz.** A solution with momentum element $\tilde{\mathcal P}$ is $\tilde{Ξ}=\tilde w\exp\!\left(i\,\mathrm{Sc}2\pi \tilde{\mathcal P}\,\tilde{Q}^{\natural}\right)$ with $\tilde w$ an element that does not depend on the coordinates, and the equation for $\tilde w$ is $\mathcal{D}(\tilde{\mathcal P})\tilde w=m\tilde w$. The wave element obeys $\tilde{\mathcal P}\tilde{\mathcal P}^{\natural}=-(E^2-\vec p^2)$, so the mass shell of the equation is $\tilde{\mathcal P}\tilde{\mathcal P}^{\natural}=-m^2$: one condition, whose two roots are the two branches below.
 
 **The helicity and the two spin elements.** For $|\vec p|\neq0$ let $\vec u_p=\vec p/|\vec p|$ and
 
@@ -217,7 +217,7 @@ $$
 
 so that $\mathcal{O}$ is odd, $i(\mathcal{O}\tilde Q)\vec e_x=-\mathcal{O}(i\tilde Q\vec e_x)$, and carries the large part onto the small one and back.
 
-**Minimal coupling.** Minimal coupling replaces the four-momentum by $p_{\imath}-eA_{\imath}$, with $A_{\imath}=(Ξ,-\vec A)$ and $e$ the charge of the field: $E\to E-eΞ$ in the even term and $p_{\imath}\to\pi_{\imath}=p_{\imath}-eA_{\imath}$ in $\mathcal{O}$. The equation keeps its shape, and the pair reads, on the two parts,
+**Minimal coupling.** Minimal coupling replaces the four-momentum by $p_{\imath}-eA_{\imath}$, with the material potential $\tilde A_\Phi=iΞ\,e_t-\vec A$ (coefficient list $A_{\imath}=(Ξ,-\vec A)$) and $e$ the charge of the field: $E\to E-eΞ$ in the even term and $p_{\imath}\to\pi_{\imath}=p_{\imath}-eA_{\imath}$ in $\mathcal{O}$. The equation keeps its shape, and the pair reads, on the two parts,
 
 $$
 (E-eΞ-m)\tilde{Ξ}=-\mathcal{O}\tilde{Ξ},\qquad

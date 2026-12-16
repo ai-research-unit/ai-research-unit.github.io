@@ -3,9 +3,9 @@
 ----> <a href="../articles_physics/the-fluid-equations-and-the-informational-sector-the-local-entropy-current.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The polar field equations give continuity for $j^\mu$, Euler for the flow and conservation of $T^{\mu\nu}$; the entropy current $s^\mu$ obeys $\nabla_\mu s^\mu=\sigma\ge0$. The entropy current is not a Noether current of the action: the action fixes the dynamics, the local state supplies the entropy.
+**Claim.** The polar field equations give continuity for $j_\imath$, Euler for the flow and conservation of $T_{\imath\jmath}$; the entropy current $s_\imath$ obeys $\nabla_\imath s_\imath=\sigma\ge0$. The entropy current is not a Noether current of the action: the action fixes the dynamics, the local state supplies the entropy.
 
-**Symbols:** $j^\mu$ number current; $T^{\mu\nu}$ stress-energy; $s^\mu$ entropy current; $\sigma\ge0$ production; $S(\tilde\rho)$ global finite-dimensional entropy.
+**Symbols:** $j_\imath$ number current; $T_{\imath\jmath}$ stress-energy; $s_\imath$ entropy current; $\sigma\ge0$ production; $S(\tilde\rho)$ global finite-dimensional entropy.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@ Action $\to$ field equation $\to$ density and phase $\to$ continuity and Hamilto
 
 ### 2. The entropy current
 
-$s^\mu=s u^\mu$; in local equilibrium the second law has production from viscosity and heat conduction. The perfect-fluid case has $\sigma=0$; the absorbed entropy-current articles give the biquaternionic details.
+$s_\imath=s u_\imath$; in local equilibrium the second law has production from viscosity and heat conduction. The perfect-fluid case has $\sigma=0$; the absorbed entropy-current articles give the biquaternionic details.
 
 ### 3. What the informational sector adds
 

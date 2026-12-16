@@ -27,9 +27,9 @@ What a reader would see in another gauge. In an $R_\xi$ gauge the list would con
 
 ## The Theta Term
 
-**What it is.** $\theta_{\mathrm{QCD}}\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}$, a dimension-four invariant of the unbroken group. It is omitted from the row count, not from the five-block decomposition: it is $\mathcal L_{1,\mathrm{top}}$, the block with no row.
+**What it is.** $\theta_{\mathrm{QCD}}\sum_{a}\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}$, a dimension-four invariant of the unbroken group. It is omitted from the row count, not from the five-block decomposition: it is $\mathcal L_{1,\mathrm{top}}$, the block with no row.
 
-Why it has no row. $G\tilde G$ is a total derivative, $\partial_\mu K_\mu$ with $K$ the Chern–Simons current, so it contributes no vertex at any order of the tree expansion. A total derivative changes no equation of motion and no Feynman rule.
+Why it has no row. $G\tilde G$ is a total derivative, $\partial_\imath K_\imath$ with $K$ the Chern–Simons current, so it contributes no vertex at any order of the tree expansion. A total derivative changes no equation of motion and no Feynman rule.
 
 Why it is nevertheless a parameter. The measure of the fermion path integral is not invariant under the chiral rotation that would remove $\theta_{\mathrm{QCD}}$, so the parameter is not removable by a field redefinition that leaves the rest of the list fixed. Its effect is a neutron electric dipole moment, and the smallness of that moment is the strong CP problem.
 
@@ -88,7 +88,7 @@ None of the six changes the count. The list has forty-nine rows, and each of the
 
 | Symbol | Meaning |
 |---|---|
-| $\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}$ | The theta term, a total derivative |
+| $\sum_{a}\sum_{\imath}\varepsilon_{\imath}\sum_\jmath\varepsilon_{\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}$ | The theta term, a total derivative |
 | Faddeev–Popov fields | The ghosts, a gauge-fixing determinant |
 | $\bar\nu_{L,c}\nu_L$ | The Majorana bilinear, dimension three |
 | $-\varpi_{\mathrm{cpl}}v^4/4$ | The vacuum energy density |

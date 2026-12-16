@@ -13,7 +13,7 @@ deleted?
 **The answer.**
 
 $$
-\mathcal L_{\mu_{s}=0}
+\mathcal L_{\imath_{s}=0}
 =\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}
 +\bigl(y\,\bar\xi\Xi_{0}\xi+y'(\operatorname{tr}\Xi)\bar\xi\xi+\text{h.c.}\bigr)
 +\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+\mathcal L_{\theta_{4}},
@@ -48,8 +48,8 @@ types stay.
 same $g_{4}$. Sixteen states, no mass term: a mass term for these fields is not invariant under the local group
 without a scalar, and the scalar's expectation value is zero in the phase.
 
-**The scalar kinetic block, row $3$.** $\operatorname{tr}(D_{\mu}\Xi)(D_{\mu}\Xi)$ with
-$D_{\mu}\Xi=\partial_{\mu}\Xi-ig_{4}[A_{\mu},\Xi]$. One commutator, one coupling, sixteen real components. This
+**The scalar kinetic block, row $3$.** $\operatorname{tr}(D_{\imath}\Xi)(D_{\imath}\Xi)$ with
+$D_{\imath}\Xi=\partial_{\imath}\Xi-ig_{4}[A_{\imath},\Xi]$. One commutator, one coupling, sixteen real components. This
 row is where the $A\Xi\Xi$ and $AA\Xi\Xi$ vertices come from, and it is untouched by the deletion.
 
 **The scalar potential, rows $4$, $6$–$9$.** Five terms and five coefficients:
@@ -107,7 +107,7 @@ and not a corner of this one.
 
 ## The Action
 
-**The functional.** $S_{\mu_{s}=0}=\int d^{4}x\,\mathcal L_{\mu_{s}=0}$ over four-dimensional Minkowski space,
+**The functional.** $S_{\imath_{s}=0}=\int d^{4}x\,\mathcal L_{\imath_{s}=0}$ over four-dimensional Minkowski space,
 with the fifteen connections, the eight Weyl fields and the sixteen real scalar components as the independent
 variables, and with the gauge-fixing and ghost terms making the functional well defined on gauge orbits.
 
@@ -162,7 +162,7 @@ the accidental symmetry of the mass term is not extendable to the potential, and
 
 ## The Measure, the Kinetic Term and the Normalisation
 
-**The kinetic term.** $\operatorname{tr}(D_{\mu}\Xi)^{2}$ with the canonical normalisation of the sixteen real
+**The kinetic term.** $\operatorname{tr}(D_{\imath}\Xi)^{2}$ with the canonical normalisation of the sixteen real
 components fixes the field's normalisation once and for all. The four quartics are then physical coefficients,
 and the mass $\mu_{\Xi}$ is a physical curvature; no wavefunction renormalisation is available at tree level
 to rescale them.
@@ -213,7 +213,7 @@ see what the case adds: one fewer monomial at dimension two and no other differe
 | --- | --- |
 | $\mathcal L_{1}$, $\mathcal L_{1/2}$, $\mathcal L_{0}$ | the gauge, fermion and scalar blocks, rows $1$–$3$ |
 | $\mathcal L_{\mathrm{gf}}$, $\mathcal L_{\mathrm{gh}}$, $\mathcal L_{\theta_{4}}$ | fixing, ghosts and the angle |
-| $D_{\mu}\Xi$ | $\partial_{\mu}\Xi-ig_{4}[A_{\mu},\Xi]$ |
+| $D_{\imath}\Xi$ | $\partial_{\imath}\Xi-ig_{4}[A_{\imath},\Xi]$ |
 | $\mathrm{O}(16)$ | the accidental symmetry of $\operatorname{tr}\Xi^{2}$ at $\Xi=0$ |
 | $C_{2}(\mathbf{15})=4$, $C_{2}(\mathbf{1})=0$ | the adjoint and singlet Casimirs that break it |
 

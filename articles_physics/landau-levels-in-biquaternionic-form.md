@@ -108,7 +108,7 @@ so that the problem is a **harmonic oscillator of frequency $\omega_c$** centred
 The shifted oscillator has the spectrum
 
 $$
-\boxed{\;E_{n,\nu_{z}}=f_{\mathrm{frq}}\left(n+\tfrac12\right)+\frac{4\pi^{2}\nu_{z}^{2}}{8\pi^{2}\,m}\;},
+\boxed{\;E_{n,\jmath_{z}}=f_{\mathrm{frq}}\left(n+\tfrac12\right)+\frac{4\pi^{2}\nu_{z}^{2}}{8\pi^{2}\,m}\;},
 \qquad
 n=0,1,2,\dots,
 $$
@@ -315,7 +315,7 @@ $$
 verified numerically to a relative error below $5\times10^{-11}$. In the Landau fixing condition $\vec A=(0,Bx,0)$ the problem reduces to a harmonic oscillator of frequency $\omega_c=|q|B/m$ displaced by $x_0=\ell_B^2k\,\mathrm{sgn}(q)$, with magnetic length $\ell_B^{2}=\frac{1}{2\pi \lvert q\rvert B}$, giving the Landau spectrum
 
 $$
-E_{n,\nu_{z}}=f_{\mathrm{frq}}\left(n+\tfrac12\right)+\frac{4\pi^{2}\nu_{z}^{2}}{8\pi^{2}\,m}
+E_{n,\jmath_{z}}=f_{\mathrm{frq}}\left(n+\tfrac12\right)+\frac{4\pi^{2}\nu_{z}^{2}}{8\pi^{2}\,m}
 $$
 
 and the wave functions $\tilde{Ξ}_{n,\imath}=\exp(i(k r_y+2\pi\nu_{z} r_z))H_n((r_x-x_0)/\ell_B)\exp(-(r_x-x_0)^2/2\ell_B^2)\xi$; the oscillator equation was verified numerically for $n=0,\dots,3$ with residuals of order $10^{-8}$. The symmetric fixing condition exhibits the conserved central angular momentum $L_{\mathrm{orb},z}$ and the guiding-centre ladder, and the classical picture is the cyclotron orbit of radius $v_\perp/\omega_c$.

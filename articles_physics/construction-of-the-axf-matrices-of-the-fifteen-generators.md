@@ -21,7 +21,7 @@ Six composites beside fifteen generators is not a contradiction, and it is why t
 $$
 L_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=\bigl[\tilde Q\,e_{\jmath}\bigr]_{\imath},\qquad
 R_{\mathrm{axf}}(\tilde Q)_{\imath\jmath}=\bigl[e_{\jmath}\,\tilde Q\bigr]_{\imath},
-\qquad e_\mu\in\{e_t,\vec e_x,\vec e_y,\vec e_z\}.
+\qquad e_\imath\in\{e_t,\vec e_x,\vec e_y,\vec e_z\}.
 $$
 The order is $(e_t,\vec e_x,\vec e_y,\vec e_z)$, the product is $\vec e_x\vec e_y=\vec e_z$ cyclically, and $E_{jk}$ is the matrix unit in that order. The scalar unit $e_t$ is the identity of the algebra, so $e_t\vec X=\vec Xe_t=\vec X$: the temporal line is the lepton line of the model, and that is the whole of the identification.
 
@@ -130,13 +130,13 @@ The construction has three steps. Step 1 names the raw material; Step 2 makes th
 
 Both families are linear in the algebra element, so the array of a general element is a combination of four arrays per side, and the eight
 $$
-L_{\mathrm{axf}}(e_\mu),\quad R_{\mathrm{axf}}(e_\nu),\qquad \mu,\nu\in\{t,x,y,z\},
+L_{\mathrm{axf}}(e_\imath),\quad R_{\mathrm{axf}}(e_\jmath),\qquad \mu,\nu\in\{t,x,y,z\},
 $$
 are the whole input. **Six are distinct and two coincide**, because the scalar unit acts the same on both sides:
 $$
 L_{\mathrm{axf}}(e_t)=R_{\mathrm{axf}}(e_t)=\mathrm I_4 .
 $$
-The six distinct ones are $\ell_x,\ell_y,\ell_z,r_x,r_y,r_z$, printed in §*Part I. The Six Arrays of $\mathfrak{so}(4)$ from the Axis-Free Arrays*. Each is a signed permutation, orthogonal, of determinant $+1$ and trace $4\delta_{\mu t}$. $\mathrm I_4$ is the degenerate member of the same family, one signed permutation with no transpositions; the count of eight is a count of signed permutations, and the six distinct ones are the ones worth printing.
+The six distinct ones are $\ell_x,\ell_y,\ell_z,r_x,r_y,r_z$, printed in §*Part I. The Six Arrays of $\mathfrak{so}(4)$ from the Axis-Free Arrays*. Each is a signed permutation, orthogonal, of determinant $+1$ and trace $4\delta_{\imath t}$. $\mathrm I_4$ is the degenerate member of the same family, one signed permutation with no transpositions; the count of eight is a count of signed permutations, and the six distinct ones are the ones worth printing.
 
 Nothing here is a frame chosen for the occasion. The eight arrays are the multiplication table of the algebra read twice, once from each side. A reader who wants to know where $\ell_x$ comes from is answered by four words: left multiplication by $\vec e_x$. **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
@@ -144,11 +144,11 @@ Nothing here is a frame chosen for the occasion. The eight arrays are the multip
 
 The definition of a word. A product of one left array with one right array:
 $$
-W_{\mu\nu}:=L_{\mathrm{axf}}(e_\mu)\,R_{\mathrm{axf}}(e_\nu).
+W_{\imath\jmath}:=L_{\mathrm{axf}}(e_\imath)\,R_{\mathrm{axf}}(e_\jmath).
 $$
-**Proposition.** The sixteen $W_{\mu\nu}$ are a basis of $M_4(\mathbb{R})$, and they are orthogonal in the trace form,
+**Proposition.** The sixteen $W_{\imath\jmath}$ are a basis of $M_4(\mathbb{R})$, and they are orthogonal in the trace form,
 $$
-\operatorname{tr}\bigl(W_{\mu\nu}^{\mathsf T}W_{\mu'\nu'}\bigr)=4\,\delta_{\mu\mu'}\delta_{\nu\nu'} .
+\operatorname{tr}\bigl(W_{\imath\jmath}^{\mathsf T}W_{\imath'\jmath'}\bigr)=4\,\delta_{\imath\imath'}\delta_{\jmath\jmath'} .
 $$
 Both checks are recomputed here: $256$ pairs, $256$ hits.
 
@@ -207,8 +207,8 @@ What the maths base spends. A word moves four cells, $\ell_x$ moves the pairs $(
 
 One operation, applied to pairs of words. For each of the six unordered index pairs $\{\mu,\nu\}$ replace the two words of the pair by their half-sum and half-difference:
 $$
-P_{+,\mu\nu}:=\tfrac12\bigl(W_{\mu\nu}+W_{\nu\mu}\bigr),\qquad
-P_{-,\mu\nu}:=\tfrac12\bigl(W_{\mu\nu}-W_{\nu\mu}\bigr).
+P_{+,\imath\jmath}:=\tfrac12\bigl(W_{\imath\jmath}+W_{\jmath\imath}\bigr),\qquad
+P_{-,\imath\jmath}:=\tfrac12\bigl(W_{\imath\jmath}-W_{\jmath\imath}\bigr).
 $$
 Why it works is the structural fact of §*Part I. The Six Arrays of $\mathfrak{so}(4)$ from the Axis-Free Arrays*, used six times. The two words of a pair are the same signed permutation and differ only in the signs of one of the two planes they move. So the sum keeps the plane on which they agree, the difference keeps the plane on which they disagree, and both results are supported on a single plane. Two four-cell words give two two-cell arrays.
 
@@ -482,14 +482,14 @@ Every property in Part III is one number. Two cells or four; $2$, $12$ or $1$ un
 | $E_{jk}$ | the matrix unit in the order $(t,x,y,z)$ |
 | $A_{jk}=E_{jk}-E_{kj}$ | the real generator of the plane $\{j,k\}$, written $j<k$ |
 | $iS_{jk}=i(E_{jk}+E_{kj})$ | the imaginary generator of the same plane |
-| $W_{\mu\nu}=\ell_\mu r_\nu$ | a word, a signed permutation, $\operatorname{tr}(W^{\mathsf T}W')=4\delta$ |
+| $W_{\imath\jmath}=\ell_\imath r_\jmath$ | a word, a signed permutation, $\operatorname{tr}(W^{\mathsf T}W')=4\delta$ |
 | $N_{jk}=\ell_jr_k$ | the nine vector-vector words |
 | $D=\operatorname{diag}(-3,1,1,1)$ | $M_x+M_y+M_z$, the direction that carries $B-L=\tfrac13D$ |
 | $iM_j$, $j=x,y,z$ | the three diagonal generators, the symmetric frame |
 | $iD$ | $i\sum_jM_j$, the trace direction, not one of the fifteen |
 | $T_{L,a}=\tfrac12\ell_a$ | one of the three left halves, a plane of $\mathfrak{so}(4)$ |
 | $T_{R,a}=\tfrac12r_a$ | one of the three right halves, a plane of $\mathfrak{so}(4)$ |
-| $P_{\pm,\mu\nu}$ | half-sum and half-difference of a pair of words |
+| $P_{\pm,\imath\jmath}$ | half-sum and half-difference of a pair of words |
 
 ## Further Reading
 

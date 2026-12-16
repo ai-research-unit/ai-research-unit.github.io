@@ -13,10 +13,10 @@ $\mu_{\Xi}\partial_{a}\operatorname{tr}\Xi^{2}$.
 ### 1. The differentiated equation
 
 $$
-\frac{dp_{\mu}}{d\tau}
-=g_{4}F_{a,\mu\nu}p_{\nu}Q_{a}
-+g_{4}f_{ab}p_{\mu}A_{b,\nu}p_{\nu}Q_{c}
--\partial_{\mu}V_{\mathrm{eff}}.
+\frac{dp_{\imath}}{d\tau}
+=g_{4}F_{a,\imath\jmath}p_{\jmath}Q_{a}
++g_{4}f_{ab}p_{\imath}A_{b,\jmath}p_{\jmath}Q_{c}
+-\partial_{\imath}V_{\mathrm{eff}}.
 $$
 
 Same three structures, same number of terms, one coefficient different.

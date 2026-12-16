@@ -30,14 +30,14 @@ it defers the one-loop splitting of the sixteen to *The Effective Theory*.
 ## The Connection Equation
 
 **The equation.** The variation of the gauge block and of the scalar kinetic block with respect to
-$A_{\mu}$ gives the parent's covariant divergence equation,
+$A_{\imath}$ gives the parent's covariant divergence equation,
 
 $$
-D_{\mu}F_{\mu\nu}=J_{\nu},
+D_{\imath}F_{\imath\jmath}=J_{\jmath},
 $$
 
-with $J_{\nu}$ the sum of the fermion current and the scalar current
-$ig_{4}[\Xi,D_{\nu}\Xi]$. Nothing in $J_{\nu}$ reads $\mu_{s}$: the scalar current comes from the kinetic term,
+with $J_{\jmath}$ the sum of the fermion current and the scalar current
+$ig_{4}[\Xi,D_{\jmath}\Xi]$. Nothing in $J_{\jmath}$ reads $\mu_{s}$: the scalar current comes from the kinetic term,
 and the kinetic term is row $3$.
 
 **Why the deletion cannot touch it.** The only way a scalar mass enters a gauge equation is through a vacuum
@@ -45,7 +45,7 @@ expectation value, which would give the connection a mass and change the left-ha
 expectation value, so the connection is massless and the equation is the parent's. The case is not a de-gauging
 and not a partial one.
 
-**The current is conserved.** $D_{\nu}J_{\nu}=0$ follows from the antisymmetry of $F_{\mu\nu}$, and it is the
+**The current is conserved.** $D_{\jmath}J_{\jmath}=0$ follows from the antisymmetry of $F_{\imath\jmath}$, and it is the
 statement that the scalar and fermion currents are separately conserved under the local group. The conservation
 does not depend on the quadratic coefficients.
 
@@ -54,7 +54,7 @@ does not depend on the quadratic coefficients.
 **The equation.** Varying the scalar kinetic block and the potential gives
 
 $$
--D_{\mu}D_{\mu}\Xi+\frac{\partial V}{\partial\Xi^{\dagger}}+\bigl(\text{Yukawa bilinear}\bigr)=0,
+-D_{\imath}D_{\imath}\Xi+\frac{\partial V}{\partial\Xi^{\dagger}}+\bigl(\text{Yukawa bilinear}\bigr)=0,
 $$
 
 with $\partial V/\partial\Xi^{\dagger}$ the matrix gradient of the potential. Because $V$ now contains only
@@ -89,7 +89,7 @@ would have fifteen fields; the case does not.
 $\Xi$:
 
 $$
--\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}(D_{\mu}\xi)-\bigl(y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr)\xi=0,
+-\sum_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}(D_{\imath}\xi)-\bigl(y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr)\xi=0,
 $$
 
 in the two-component notation the corpus uses, with the second structure acting on the trace channel. Both
@@ -200,7 +200,7 @@ degeneracy is a property of the tree equation.
 
 ## Checks
 
-1. The connection equation is the parent's: $D_{\mu}F_{\mu\nu}=J_{\nu}$, with no scalar mass in $J_{\nu}$.
+1. The connection equation is the parent's: $D_{\imath}F_{\imath\jmath}=J_{\jmath}$, with no scalar mass in $J_{\jmath}$.
 2. The scalar equation is the parent's with $2\mu_{s}(\operatorname{tr}\Xi)\mathbb 1$ absent.
 3. The fermion equation keeps both Yukawa structures; the Gauss law keeps fifteen constraints.
 4. The linearised scalar operator is $-\Box+\mu_{\Xi}$ on all sixteen components.
@@ -221,8 +221,8 @@ variation's.
 
 | symbol | meaning |
 | --- | --- |
-| $D_{\mu}$ | the $\mathrm{SU}(4)$ covariant derivative, coupling $g_{4}$ |
-| $J_{\nu}$ | the sum of the fermion and scalar currents |
+| $D_{\imath}$ | the $\mathrm{SU}(4)$ covariant derivative, coupling $g_{4}$ |
+| $J_{\jmath}$ | the sum of the fermion and scalar currents |
 | $\partial V/\partial\Xi^{\dagger}$ | the matrix gradient of the scalar potential |
 | $\delta\Xi$ | the fluctuation about $\Xi=0$ |
 | $k^{2}+\mu_{\Xi}=0$ | the on-shell condition, sixteen times |

@@ -10,7 +10,7 @@
 ### 1. Adding a scalar
 A gauge-singlet real scalar adds
 $$
-\Delta\mathcal L_\phi=\tfrac12(\partial_\mu\phi)^2-\tfrac12m_\phi^2\phi^2-\frac{\lambda_\phi}{4!}\phi^4-\sum_\psi y_\psi\phi\bar\psi\psi,
+\Delta\mathcal L_\phi=\tfrac12(\partial_\imath\phi)^2-\tfrac12m_\phi^2\phi^2-\frac{\lambda_\phi}{4!}\phi^4-\sum_\psi y_\psi\phi\bar\psi\psi,
 $$
 hence a new mass, quartic and optional Yukawa couplings, but no symmetry breaking of the Standard Model type and no $W/Z$ masses. A charged or coloured scalar adds a gauge representation and modifies the running ($\Delta b_{\mathrm{em}}$ positive for a charged scalar; $\Delta b_0$ screening for a coloured one). A vev of a charged or coloured scalar would break a retained gauge symmetry — a different branch.
 

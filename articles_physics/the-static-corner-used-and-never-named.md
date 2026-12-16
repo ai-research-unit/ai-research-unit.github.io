@@ -205,7 +205,7 @@ of what survives is short.
 
 **In the action.** Put $\partial_{0}\to0$ term by term. The gauge field's electric part $F_{0i}^{2}$ goes, its magnetic
 part $F_{ij}^{2}$ stays. The scalar's time-kinetic term $(\partial_{0}\Xi)^{2}$ goes, its gradient
-$(\partial_{i}\Xi)^{2}$ stays, and the potential stays untouched. The fermion's term $-\sum_{\mu}\bar{\tilde{Ξ}}\,\vec e_{\mu}\,(\partial_{\mu}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\mu)}$
+$(\partial_{i}\Xi)^{2}$ stays, and the potential stays untouched. The fermion's term $-\sum_{\imath}\bar{\tilde{Ξ}}\,\vec e_{\imath}\,(\partial_{\imath}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)}$
 keeps only its spatial part.
 
 | term in the action | under $\partial_{0}\to0$ | why |
@@ -350,7 +350,7 @@ corner is used, exact and unnamed, and now it is named.
 | $\rho$, $p$ | energy density and pressure |
 | $\Xi_i$ | the background value of the $i$-th scalar component |
 | $m_i$ | the mass of the $i$-th component |
-| $T_{\mu\nu}$ | the stress tensor |
+| $T_{\imath\jmath}$ | the stress tensor |
 | BMT | the Bargmann–Michel–Telegdi equation for spin precession |
 | $46$, $62$ | the massless and total real components |
 

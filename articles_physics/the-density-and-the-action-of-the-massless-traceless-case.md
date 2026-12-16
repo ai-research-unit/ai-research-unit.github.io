@@ -11,7 +11,7 @@ survive the deletion of row $4$?
 **The answer.**
 
 $$
-\boxed{\;\mathcal L_{\mu_{\Xi}=0}=\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}
+\boxed{\;\mathcal L_{\imath_{\Xi}=0}=\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}
 +\bigl(y\,\bar\xi\Xi_{0}\xi+y'(\operatorname{tr}\Xi)\bar\xi\xi+\text{h.c.}\bigr)
 +\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+\mathcal L_{\theta_{4}},\;}
 $$
@@ -36,9 +36,9 @@ own sections cite row by row.
 
 $$
 \begin{aligned}
-\mathcal L_{\mu_{\Xi}=0}={}&-\tfrac14\operatorname{tr}F_{\mu\nu}F_{\mu\nu}
+\mathcal L_{\imath_{\Xi}=0}={}&-\tfrac14\operatorname{tr}F_{\imath\jmath}F_{\imath\jmath}
 +\bar\xi\,\mathbf{D}\xi
-+\operatorname{tr}\bigl(D_{\mu}\Xi\bigr)^{2}\\
++\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{2}\\
 &-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}
 -\lambda_{1}\operatorname{tr}\Xi^{4}-\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
 -\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}
@@ -48,10 +48,10 @@ $$
 \end{aligned}
 $$
 
-with $F_{\mu\nu}=\partial_{\mu}A_{\nu}-\partial_{\nu}A_{\mu}-ig_{4}[A_{\mu},A_{\nu}]$,
-$D_{\mu}=\partial_{\mu}-ig_{4}A_{\mu}$ on the adjoint and on the quartet, $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$,
-and $\mathcal L_{\mathrm{gf}}=-\tfrac{1}{2\zeta}\operatorname{tr}(\partial_{\mu}A_{\mu})^{2}$ with its ghost
-pair and $\mathcal L_{\theta_{4}}=\theta_{4}\,\epsilon_{\mu\nu\rho\sigma}\operatorname{tr}F_{\mu\nu}F_{\rho\sigma}$.
+with $F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}-ig_{4}[A_{\imath},A_{\jmath}]$,
+$D_{\imath}=\partial_{\imath}-ig_{4}A_{\imath}$ on the adjoint and on the quartet, $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$,
+and $\mathcal L_{\mathrm{gf}}=-\tfrac{1}{2\zeta}\operatorname{tr}(\partial_{\imath}A_{\imath})^{2}$ with its ghost
+pair and $\mathcal L_{\theta_{4}}=\theta_{4}\,\epsilon_{\imath\jmath\rho\sigma}\operatorname{tr}F_{\imath\jmath}F_{\rho\sigma}$.
 
 **The one-line difference from the parent.** The parent's $\mathcal L_{0}$ begins with
 $-\mu_{\Xi}\operatorname{tr}\Xi^{2}-\mu_{s}(\operatorname{tr}\Xi)^{2}$; the case's begins with
@@ -139,7 +139,7 @@ $\Xi\mapsto U\Xi U^{\dagger}$:
 $$
 V\bigl(U\Xi U^{\dagger}\bigr)=V(\Xi),
 \qquad
-\operatorname{tr}\bigl(D_{\mu}(U\Xi U^{\dagger})\bigr)^{2}=\operatorname{tr}\bigl(D_{\mu}\Xi\bigr)^{2}.
+\operatorname{tr}\bigl(D_{\imath}(U\Xi U^{\dagger})\bigr)^{2}=\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{2}.
 $$
 
 This is what makes the fifteen directions degenerate in a *statement*, not only in a computation: a potential
@@ -301,7 +301,7 @@ bounded region.
 | symbol | meaning |
 | --- | --- |
 | $s$, $\tau$ | $\operatorname{tr}\Xi$ and its canonical rescaling $s/\sqrt2$ |
-| $F_{\mu\nu}$ | $\partial_{\mu}A_{\nu}-\partial_{\nu}A_{\mu}-ig_{4}[A_{\mu},A_{\nu}]$ |
+| $F_{\imath\jmath}$ | $\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}-ig_{4}[A_{\imath},A_{\jmath}]$ |
 | $\mathcal L_{\mathrm{gf}}$, $\mathcal L_{\mathrm{gh}}$ | the $-\tfrac{1}{2\zeta}\operatorname{tr}(\partial A)^{2}$ fixing and its ghosts |
 | $\theta_{4}$ | the vacuum angle, no row |
 | $t(\mathsf U_{\mathrm{dir}})$ | $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ at $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$, ranging over $[\tfrac14,1]$ (over $[\tfrac14,\tfrac{7}{12}]$ on the traceless hyperplane) |

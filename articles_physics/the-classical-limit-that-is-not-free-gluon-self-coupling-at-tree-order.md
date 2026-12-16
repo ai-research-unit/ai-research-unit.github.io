@@ -12,7 +12,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 and described the kind of number it prints. This one asks what survives of the density when the move is taken, and
 the answer is not the free theory.
 
-**The term it exploits.** The curvature square, $\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}$, contains three pieces when it is
+**The term it exploits.** The curvature square, $\tfrac14G_{a,\imath\jmath}G_{a,\imath\jmath}$, contains three pieces when it is
 expanded: the quadratic one that gives the propagator, the three-gluon vertex with coefficient $g_sf_{abc}$, and the
 four-gluon vertex with coefficient $g_s^2f_{abc}f_{ade}$. None of the three carries a power of the action constant. The corner deletes the
 loop corrections to their coefficients and keeps the vertices themselves, so the surviving density is interacting.
@@ -29,10 +29,10 @@ carries no charge and therefore cannot source itself.
 **The answer.**
 
 $$
-\boxed{\;\mathcal L_{\text{tree}}=-\tfrac14G_{a,\mu\nu}G_{a,\mu\nu}
-\;=\;-\tfrac14(\partial_\mu A_{a,\nu}-\partial_\nu A_{a,\mu})^2
--g_sf_{abc}(\partial_\mu A_{a,\nu})A_{b,\mu}A_{c,\nu}
--\tfrac14g_s^2f_{abc}f_{ade}A_{b,\mu} A_{c,\nu} A_{d,\mu}A_{e,\nu},
+\boxed{\;\mathcal L_{\text{tree}}=-\tfrac14G_{a,\imath\jmath}G_{a,\imath\jmath}
+\;=\;-\tfrac14(\partial_\imath A_{a,\jmath}-\partial_\jmath A_{a,\imath})^2
+-g_sf_{abc}(\partial_\imath A_{a,\jmath})A_{b,\imath}A_{c,\jmath}
+-\tfrac14g_s^2f_{abc}f_{ade}A_{b,\imath} A_{c,\jmath} A_{d,\imath}A_{e,\jmath},
 \qquad \frac{C_A}{C_F}=\frac94\;}
 $$
 
@@ -42,7 +42,7 @@ $\alpha_s=g_s^2/4\pi=0.1179$ at $M_Z$, and at tree order it is a constant.
 
 ## The Density and the Action from the Force
 
-**The expansion, term by term.** Write $G_{a,\mu\nu}=\partial_\mu A_{a,\nu}-\partial_\nu A_{a,\mu}+g_sf_{abc}A_{b,\mu} A_{c,\nu}$
+**The expansion, term by term.** Write $G_{a,\imath\jmath}=\partial_\imath A_{a,\jmath}-\partial_\jmath A_{a,\imath}+g_sf_{abc}A_{b,\imath} A_{c,\jmath}$
 and square it. The square has three kinds of term: the derivative squared, which is the kinetic term; the cross term
 between the derivative and the bilinear, which is the three-gluon vertex; and the bilinear squared, which is the
 four-gluon vertex. The counting is $1+2+1=4$ terms from a square of three, and the two interaction terms are the ones
@@ -66,20 +66,20 @@ vertex gives $C_F=\tfrac43$. The ratio $9/4$ is therefore not a dynamical statem
 gluon's charge under its own group is larger than the quark's, and larger by a rational number.
 
 **The current that sources the field.** Varying the tree action gives
-$D_\mu G_{\mu\nu,a}=g_s\left(i\bar q\,\vec e_{\nu}\,T_a\,q\,\vec e_{\mathrm{spt}(\nu)}\right)$ with $D_{\mu,ac}=\partial_\mu\delta_{ac}+g_sf_{abc}A_{b,\mu}$. Moving the
+$D_\imath G_{\imath\jmath,a}=g_s\left(i\bar q\,\vec e_{\jmath}\,T_a\,q\,\vec e_{\mathrm{spt}(\jmath)}\right)$ with $D_{\imath,ac}=\partial_\imath\delta_{ac}+g_sf_{abc}A_{b,\imath}$. Moving the
 structure-constant term to the right-hand side produces an effective current
-$j_{\nu,a}=i\bar q\,\vec e_{\nu}\,T_a\,q\,\vec e_{\mathrm{spt}(\nu)}-f_{abc}G_{b,\nu\mu}A_{c,\mu}$, whose second term is the gluon's own contribution. So the
+$j_{\jmath,a}=i\bar q\,\vec e_{\jmath}\,T_a\,q\,\vec e_{\mathrm{spt}(\jmath)}-f_{abc}G_{b,\jmath\imath}A_{c,\imath}$, whose second term is the gluon's own contribution. So the
 field sources itself, and the statement "the source is the matter current" is false at tree order in this category and
 true in the abelian one.
 
-**What the action's variation does not produce.** It does not produce a mass term: a mass term $m^2A_{a,\mu} A_{a,\mu}$
+**What the action's variation does not produce.** It does not produce a mass term: a mass term $m^2A_{a,\imath} A_{a,\imath}$
 would break the gauge invariance that the density's four pieces are built to have, and the Proca obstruction is the
 category's first article's subject. It does not produce a theta term either; that term is a separate piece with its own
 coefficient and its own article in this corner.
 
 ## The Field Equation
 
-**The equation, and its nonlinearity.** The classical equation is $D_\mu G_{\mu\nu,a}=g_s\left(i\bar q\,\vec e_{\nu}\,T_a\,q\,\vec e_{\mathrm{spt}(\nu)}\right)$, and
+**The equation, and its nonlinearity.** The classical equation is $D_\imath G_{\imath\jmath,a}=g_s\left(i\bar q\,\vec e_{\jmath}\,T_a\,q\,\vec e_{\mathrm{spt}(\jmath)}\right)$, and
 the covariant derivative contains the field. So the equation is nonlinear in $A$ even when the right-hand side is zero.
 The vacuum equations of this category have nontrivial solutions, and that is a statement about the equation and not
 about its quantization.
@@ -101,7 +101,7 @@ into a whole ledger.
 
 ## The Solutions
 
-**Plane waves do not solve it.** A plane wave $A_{a,\mu}\epsilon_\mu e^{ikx}$ solves the free equation and fails the
+**Plane waves do not solve it.** A plane wave $A_{a,\imath}\epsilon_\imath e^{ikx}$ solves the free equation and fails the
 full one by a term quadratic in the amplitude. So the corner's solution set does not contain the free wave as an exact
 element, only as a leading term of a nonlinear expansion. That is the classical face of the statement that the gluon
 is not free.
@@ -207,12 +207,12 @@ vector, and corner 6 lives entirely in the region where the nonlinear terms are 
 
 | Symbol | Meaning |
 |---|---|
-| $G_{a,\mu\nu}$ | the field strength, with the structure-constant term |
-| $A_{a,\mu}$ | the gluon field, adjoint index imported |
+| $G_{a,\imath\jmath}$ | the field strength, with the structure-constant term |
+| $A_{a,\imath}$ | the gluon field, adjoint index imported |
 | $f_{abc}$ | the structure constants, nonzero here and zero abelian |
 | $g_s$ | the strong coupling, $1.218$ at $M_Z$ |
 | $C_A$, $C_F$ | the adjoint and triplet Casimirs, $3$ and $\tfrac43$ |
-| $j_{\nu,a}$ | the effective current, matter plus gluon |
+| $j_{\jmath,a}$ | the effective current, matter plus gluon |
 | $N_f$ | the flavour number, zero in pure Yang–Mills |
 
 ## Further Reading

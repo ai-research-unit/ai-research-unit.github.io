@@ -17,7 +17,7 @@ Why a rule and not a list: a list of terms is unfalsifiable — given a Lagrangi
 
 ### 1. The criterion: four conditions, all required
 
-A piece is admissible when it is a Lorentz scalar, invariant under the residual group $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, of mass dimension at most four, and built from the fields the broken phase contains. The first two are symmetries, the third is renormalisability, and the fourth is what makes this a broken-phase list rather than a symmetric-phase one: the fields are the mass eigenstates, so a piece is built from $G_{a,\mu}$, $A_\mu$, $Z_\mu$, $W_{\pm,\mu}$, $h$ and the twelve fermion species, and not from $W_{a,\mu}$, $B_\mu$ and the doublet.
+A piece is admissible when it is a Lorentz scalar, invariant under the residual group $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, of mass dimension at most four, and built from the fields the broken phase contains. The first two are symmetries, the third is renormalisability, and the fourth is what makes this a broken-phase list rather than a symmetric-phase one: the fields are the mass eigenstates, so a piece is built from $G_{a,\imath}$, $A_\imath$, $Z_\imath$, $W_{\pm,\imath}$, $h$ and the twelve fermion species, and not from $W_{a,\imath}$, $B_\imath$ and the doublet.
 
 Why the broken phase: because the list is then one list. In the symmetric phase a piece may be built from a doublet, and the number of pieces depends on how the scalar is written, on whether the conjugate doublet is a second object, and on how many components are counted separately; in the broken phase every field has a definite mass, one scalar remains, and the residual group is a product of a colour factor and a phase.
 

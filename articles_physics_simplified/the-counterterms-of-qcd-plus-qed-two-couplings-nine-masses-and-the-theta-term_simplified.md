@@ -9,8 +9,8 @@
 
 ### 1. Bare fields and parameters
 $$
-G_{a,0\mu}=Z_G^{1/2}G_{a,\mu},\quad
-A_{0\mu}=Z_A^{1/2}A_\mu,\quad
+G_{a,0\imath}=Z_G^{1/2}G_{a,\imath},\quad
+A_{0\imath}=Z_A^{1/2}A_\imath,\quad
 q_{f0}=Z_{q_f}^{1/2}q_f,\quad
 \ell_{\alpha0}=Z_{\ell_\alpha}^{1/2}\ell_\alpha,\quad
 c_{a,0}=Z_c^{1/2}c_{a},

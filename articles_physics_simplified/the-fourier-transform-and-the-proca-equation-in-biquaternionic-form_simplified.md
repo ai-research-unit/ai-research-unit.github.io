@@ -7,7 +7,7 @@
 
 **Claim.** A Fourier transform turns the Proca operator into a constant matrix $\sigma_{\imath\jmath}=(k^2-4\pi^2\nu_m^2)\delta_{\imath\jmath}-2\pi\nu_{\imath} 2\pi\nu_{\jmath}$ whose determinant is exactly $-4\pi^2\nu_m^2(k^2-4\pi^2\nu_m^2)^3$: the cubic factor is the three polarisations, the linear factor is the longitudinal direction, the rank is four off the mass shell and one on it, and at $\nu_m=0$ the determinant vanishes everywhere, so the symbol becomes invertible nowhere at once.
 
-**Symbols:** $\tilde\Upsilon_\Phi=2\pi i\nu_t^{\prime}e_t+2\pi\vec\nu_\Phi$ the wave-number element with $2\pi\nu_t^{\prime}=\omega$; $k^2=4\pi^2\nu_t^{\prime2}-4\pi^2\nu_\Phi^2$; $\nu_m=m$; $m^2:=k^2-4\pi^2\nu_m^2$ the repeated eigenvalue; $\sigma$ the Proca symbol; $[kA]:=2\pi\nu_t^{\prime}a_t^{\prime}-2\pi\vec\nu_\Phi\cdot\vec a$ the Lorenz form of the amplitude $(a_t^{\prime},\vec a)$; $\nu_{\imath}$ the four-wave-number; $\ker\sigma$ the kernel.
+**Symbols:** $\tilde\Upsilon_\Phi=2\pi i\nu_t^{\prime}e_t+2\pi\vec\nu_\Phi$ the wave-number element with $2\pi\nu_t^{\prime}=\omega$; $k^2=4\pi^2\nu_t^{\prime2}-4\pi^2\nu_\Phi^2$; $\nu_m=m$; $m^2:=k^2-4\pi^2\nu_m^2$ the repeated eigenvalue; $\sigma$ the Proca symbol; $[kA]:=2\pi\nu_t^{\prime}a_t^{\prime}-2\pi\vec\nu_\Phi\cdot\vec a$ the Lorenz form of the amplitude element $\tilde A_\Phi=i a_t^{\prime}e_t+\vec a$ (coefficient list $(a_t^{\prime},\vec a)$); $\nu_{\imath}$ the four-wave-number; $\ker\sigma$ the kernel.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@
 
 The Proca operator is $\tilde\nabla_\Phi\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\cdot)-4\pi^2\nu_m^2$, and the composition of gradient with conjugate gives $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}\mapsto-\langle\tilde\Upsilon_\Phi\rangle_{\natural}=k^2$, while the scalar projection gives $-2\pi i\tilde\Upsilon_\Phi[kA]$. So the symbol is $k^2-4\pi^2\nu_m^2$ less that rank-one piece — the first piece central, the second not.
 
-In components, with $2\pi\nu_{\imath}=(2\pi\nu_t^{\prime},-\kappa_x,-\kappa_y,-\kappa_z)$ and $2\pi\nu_{\jmath}=(2\pi\nu_t^{\prime},\kappa_x,\kappa_y,\kappa_z)$, $(\sigma A)_{\imath}=(k^2-4\pi^2\nu_m^2)A_{\imath}-2\pi\nu_{\imath}[kA]$, so the equation of motion on a mode is $\sigma A=0$. The first term is the Klein–Gordon symbol acting on each component; the second is the rank-one piece the Lorenz form subtracts, and the article is the study of the competition between them. The matrix is real and symmetric in the material metric, so its eigenvectors are orthogonal and its eigenvalues real.
+In components, with the wave-number element $\tilde\Upsilon_\Phi$ carrying coefficient lists $2\pi\nu_{\imath}=(2\pi\nu_t^{\prime},-\kappa_x,-\kappa_y,-\kappa_z)$ and $2\pi\nu_{\jmath}=(2\pi\nu_t^{\prime},\kappa_x,\kappa_y,\kappa_z)$ in the two index conventions, $(\sigma A)_{\imath}=(k^2-4\pi^2\nu_m^2)A_{\imath}-2\pi\nu_{\imath}[kA]$, so the equation of motion on a mode is $\sigma A=0$. The first term is the Klein–Gordon symbol acting on each component; the second is the rank-one piece the Lorenz form subtracts, and the article is the study of the competition between them. The matrix is real and symmetric in the material metric, so its eigenvectors are orthogonal and its eigenvalues real.
 
 ### 2. The determinant and its two multiplicities
 

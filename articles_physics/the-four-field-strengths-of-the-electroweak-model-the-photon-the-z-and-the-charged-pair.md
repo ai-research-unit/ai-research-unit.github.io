@@ -10,28 +10,28 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** The Electroweak Model has four gauge connections and four field strengths: the triplet $W_{a,\mu\nu}$ ($a=1,2,3$) and the singlet $B_{\mu\nu}$. Their kinetic terms are diagonal and canonical in the original basis. Rotation to the mass basis gives the photon and $Z$ field strengths and the charged pair $W_{\pm}$; the photon stays massless, while the $W_{\pm}$ and $Z$ acquire masses and self-interactions. There is no colour field strength.
+**The claim.** The Electroweak Model has four gauge connections and four field strengths: the triplet $W_{a,\imath\jmath}$ ($a=1,2,3$) and the singlet $B_{\imath\jmath}$. Their kinetic terms are diagonal and canonical in the original basis. Rotation to the mass basis gives the photon and $Z$ field strengths and the charged pair $W_{\pm}$; the photon stays massless, while the $W_{\pm}$ and $Z$ acquire masses and self-interactions. There is no colour field strength.
 
 **The answer.**
 
 $$
 \boxed{\;
-W_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu},
+W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath},
 \qquad
-B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu,
+B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath,
 \qquad
-\mathcal L_{\mathrm{gauge}}=-\tfrac14W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14B_{\mu\nu}B_{\mu\nu}.
+\mathcal L_{\mathrm{gauge}}=-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14B_{\imath\jmath}B_{\imath\jmath}.
 \;}
 $$
 
 ## The Four Field Strengths in the Unbroken Basis
 
-The $W_{a,\mu\nu}$ are the three components of the $\mathrm{SU}(2)_L$ curvature; the $B_{\mu\nu}$ is the abelian hypercharge curvature. The non-abelian term $g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$ is what produces the triple and quartic gauge self-interactions. The abelian field strength has no self-coupling.
+The $W_{a,\imath\jmath}$ are the three components of the $\mathrm{SU}(2)_L$ curvature; the $B_{\imath\jmath}$ is the abelian hypercharge curvature. The non-abelian term $g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ is what produces the triple and quartic gauge self-interactions. The abelian field strength has no self-coupling.
 
 | field strength | gauge factor | self-interaction | field strength term |
 |---|---|---|---|
-| $W_{1,\mu\nu},W_{2,\mu\nu},W_{3,\mu\nu}$ | $\mathrm{SU}(2)_L$ adjoint | cubic and quartic | $-\tfrac14W_{a,\mu\nu}W_{a,\mu\nu}$ |
-| $B_{\mu\nu}$ | $\mathrm{U}(1)_Y$ | none | $-\tfrac14B_{\mu\nu}B_{\mu\nu}$ |
+| $W_{1,\imath\jmath},W_{2,\imath\jmath},W_{3,\imath\jmath}$ | $\mathrm{SU}(2)_L$ adjoint | cubic and quartic | $-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}$ |
+| $B_{\imath\jmath}$ | $\mathrm{U}(1)_Y$ | none | $-\tfrac14B_{\imath\jmath}B_{\imath\jmath}$ |
 
 The kinetic terms are invariant under the gauge transformations because the curvature transforms covariantly. There is no colour field strength and no colour curvature term; the colour multiplicity three on quarks appears only in matter sums.
 
@@ -40,24 +40,24 @@ The kinetic terms are invariant under the gauge transformations because the curv
 Define $\theta_W$ by $\tan\theta_W=g_{\mathrm Y}/g$ and rotate the neutral pair:
 
 $$
-A_\mu=\sin\theta_W W_{3,\mu}+\cos\theta_W B_\mu,\qquad
-Z_\mu=\cos\theta_W W_{3,\mu}-\sin\theta_W B_\mu,
+A_\imath=\sin\theta_W W_{3,\imath}+\cos\theta_W B_\imath,\qquad
+Z_\imath=\cos\theta_W W_{3,\imath}-\sin\theta_W B_\imath,
 \qquad
-W_{\pm,\mu}=\frac{W_{1,\mu}\mp iW_{2,\mu}}{\sqrt2}.
+W_{\pm,\imath}=\frac{W_{1,\imath}\mp iW_{2,\imath}}{\sqrt2}.
 $$
 
 The kinetic terms remain canonical because the rotation is orthogonal: $\mathcal L_{\mathrm{gauge}}$ keeps the same form in $A,Z,W_{\pm}$. The mass terms come from the scalar kinetic term:
 
 $$
 \mathcal L_{\mathrm{mass}}
-=\frac{\hat g^2v^2}{4}W_{+,\mu} W_{-,\mu}
-+\frac{(\hat g^2+\hat g_{\mathrm Y}^2)v^2}{8}Z_\mu Z_{\mu}
-=\frac12M_W^2 W_{+,\mu} W_{-,\mu}+\frac12M_Z^2Z_\mu Z_{\mu} ,
+=\frac{\hat g^2v^2}{4}W_{+,\imath} W_{-,\imath}
++\frac{(\hat g^2+\hat g_{\mathrm Y}^2)v^2}{8}Z_\imath Z_{\imath}
+=\frac12M_W^2 W_{+,\imath} W_{-,\imath}+\frac12M_Z^2Z_\imath Z_{\imath} ,
 $$
 
 with $M_A=0$, $M_W=\hat g\,v/2$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2=M_W/\cos\theta_W$. The photon is the combination with zero mass because the unbroken generator $Q$ annihilates the vacuum.
 
-The field strengths in the mass basis are not all abelian: the charged $W_{\pm}$ couple to $A$ and $Z$ through the covariant derivative of the curvature. Expanding $-\tfrac14W_{a,\mu\nu}W_{a,\mu\nu}$ in the mass basis produces the triple vertices $WW\gamma$ and $WWZ$ and the quartic vertices $WW\gamma\gamma$, $WWZZ$ and $WWWW$. The standard set is $WW\gamma$, $WWZ$, $WW\gamma\gamma$, $WWZZ$ and $WWWW$. The photon coupling is proportional to $e$, the $Z$ coupling to $g\cos\theta_W$, and the four-point couplings to $e^2$ and $g^2\cos^2\theta_W$. Signs depend on the convention $D_\mu=\partial_\mu-ig\tau_{a}W_{a}/2-ig_{\mathrm Y}YB$.
+The field strengths in the mass basis are not all abelian: the charged $W_{\pm}$ couple to $A$ and $Z$ through the covariant derivative of the curvature. Expanding $-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}$ in the mass basis produces the triple vertices $WW\gamma$ and $WWZ$ and the quartic vertices $WW\gamma\gamma$, $WWZZ$ and $WWWW$. The standard set is $WW\gamma$, $WWZ$, $WW\gamma\gamma$, $WWZZ$ and $WWWW$. The photon coupling is proportional to $e$, the $Z$ coupling to $g\cos\theta_W$, and the four-point couplings to $e^2$ and $g^2\cos^2\theta_W$. Signs depend on the convention $D_\imath=\partial_\imath-ig\tau_{a}W_{a}/2-ig_{\mathrm Y}YB$.
 
 ## Why Four and Not More
 
@@ -70,17 +70,17 @@ The central relation of the article is
 
 $$
 \boxed{\;
-W_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\epsilon_{abc}W_{b,\mu} W_{c,\nu},
+W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath},
 \qquad
-B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu,
+B_{\imath\jmath}=\partial_\imath B_\jmath-\partial_\jmath B_\imath,
 \qquad
-\mathcal L_{\mathrm{gauge}}=-\tfrac14W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14B_{\mu\nu}B_{\mu\nu}.
+\mathcal L_{\mathrm{gauge}}=-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14B_{\imath\jmath}B_{\imath\jmath}.
 \;}
 $$
 
 The conventions are those fixed at the head of the category: the gauge group is $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with four connections $W_{1},W_{2},W_{3},B$; the fermion list is twelve species with colour entering only as multiplicity three on every quark line; the scalar is one complex doublet $H$ with $Y_H=1/2$; and the truncation is dimension four. No colour connection is present, so no colour generator can be contracted and no colour vertex exists. Every equation below is dimensionless in the Original Planck Units, and every quark sum carries the explicit factor three.
 
-**Step 1.** The $W_{a,\mu\nu}$ are the three components of the $\mathrm{SU}(2)_L$ curvature; the $B_{\mu\nu}$ is the abelian hypercharge curvature. The non-abelian term $g\epsilon_{abc}W_{b,\mu} W_{c,\nu}$ is what produces the triple and quartic gauge self-interactions. The abelian field strength has no self-coupling.
+**Step 1.** The $W_{a,\imath\jmath}$ are the three components of the $\mathrm{SU}(2)_L$ curvature; the $B_{\imath\jmath}$ is the abelian hypercharge curvature. The non-abelian term $g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ is what produces the triple and quartic gauge self-interactions. The abelian field strength has no self-coupling.
 
 **Step 2.** The kinetic terms are invariant under the gauge transformations because the curvature transforms covariantly. There is no colour field strength and no colour curvature term; the colour multiplicity three on quarks appears only in matter sums.
 
@@ -105,7 +105,7 @@ Applied to this article, the ledger gives: The Photon, the $Z$ and the Charged P
 
 The count of parameters is stable under the choice of basis. One may use $(g,g_{\mathrm Y},v,m_h)$ or the equivalent broken-phase set $(e,M_W,M_Z,m_h)$ together with the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $M_W=\hat g\,v/2$ and $M_Z=M_W/\cos\theta_W$. The nine fermion masses and the four CKM parameters are common to both bases. A reader who changes basis must not add a parameter: the bases are invertible at tree level.
 
-The signs in the ledger follow from the covariant derivative $D_\mu=\partial_\mu-ig\tau_{a}W_{a,\mu}/2-ig_{\mathrm Y}YB_\mu$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
+The signs in the ledger follow from the covariant derivative $D_\imath=\partial_\imath-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_\imath$. The $\mathrm{SU}(2)_L$ generator is $T_{a}=\tau_{a}/2$ and the charge is $Q=T_3+Y$. In the broken basis the photon couples to $eQ$, the $Z$ to $g(T_3-\sin^2\theta_WQ)/\cos\theta_W$, and the $W_{\pm}$ to $g/\sqrt2$ acting on left-handed doublets. The quark current carries the extra factor three in the sum over degenerate colour copies; it carries no colour matrix.
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
@@ -138,8 +138,8 @@ The article does not derive the numerical values of the couplings or masses; it 
 ## Summary of Notation
 | symbol | meaning in this article |
 |---|---|
-| $W_{a,\mu}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
-| $B_\mu$ | $\mathrm{U}(1)_Y$ connection |
+| $W_{a,\imath}$ | $\mathrm{SU}(2)_L$ connection, $a=1,2,3$ |
+| $B_\imath$ | $\mathrm{U}(1)_Y$ connection |
 | $g$, $g_{\mathrm Y}$ | $\mathrm{SU}(2)_L$ and $\mathrm{U}(1)_Y$ couplings |
 | $\theta_W$ | weak mixing angle, $\tan\theta_W=g_{\mathrm Y}/g$ |
 | $H$, $v$ | scalar doublet and vacuum value, $v^2=\mu^2/\lambda$ |
@@ -160,7 +160,7 @@ The parent Standard Model Lagrangian remains intact. This category deletes the g
 
 ## Checks
 
-1. Four field strengths: three $W_{a,\mu\nu}$ and one $B_{\mu\nu}$; no colour field strength.
+1. Four field strengths: three $W_{a,\imath\jmath}$ and one $B_{\imath\jmath}$; no colour field strength.
 2. Kinetic terms diagonal and canonical; non-abelian $W$ self-interactions present, $B$ abelian.
 3. Rotation to $A,Z,W_{\pm}$ leaves the kinetic terms canonical and gives $M_A=0$, $M_W=\hat g\,v/2$, $M_Z=M_W/\cos\theta_W$.
 4. Triple vertices $WW\gamma,WWZ$ and quartic vertices $WW\gamma\gamma,WWZZ,WWWW$ are generated.

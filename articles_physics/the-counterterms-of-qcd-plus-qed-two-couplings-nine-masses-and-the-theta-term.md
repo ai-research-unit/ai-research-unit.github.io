@@ -15,8 +15,8 @@
 
 Write the bare fields as
 $$
-G_{a,0\mu}=Z_G^{1/2}G_{a,\mu},\qquad
-A_{0\mu}=Z_A^{1/2}A_\mu,\qquad
+G_{a,0\imath}=Z_G^{1/2}G_{a,\imath},\qquad
+A_{0\imath}=Z_A^{1/2}A_\imath,\qquad
 q_{f0}=Z_{q_f}^{1/2}q_f,\qquad
 \ell_{\alpha0}=Z_{\ell_\alpha}^{1/2}\ell_\alpha,\qquad
 c_{a,0}=Z_c^{1/2}c_{a},\qquad
@@ -43,15 +43,15 @@ with no perturbative factor: in the renormalised perturbative action the coeffic
 The renormalised Lagrangian is $\mathcal L_{\mathrm{ren}}=\mathcal L_{\mathrm{QCD+QED}}+\delta\mathcal L$, with the counterterms
 $$
 \delta\mathcal L=
--\frac14\delta Z_G\,G_{a,\mu\nu}G_{a,\mu\nu}
--\frac14\delta Z_A\,F_{\mu\nu}F_{\mu\nu}
-+\sum_f\sum_\mu\varepsilon_\mu\bar q_f\,i\mathbf{g}_\mu\delta Z_{q_f}\,D_\mu q_f+\cdots
+-\frac14\delta Z_G\,G_{a,\imath\jmath}G_{a,\imath\jmath}
+-\frac14\delta Z_A\,F_{\imath\jmath}F_{\imath\jmath}
++\sum_f\sum_\imath\varepsilon_\imath\bar q_f\,i\mathbf{g}_\imath\delta Z_{q_f}\,D_\imath q_f+\cdots
 $$
 Equivalently, in terms of the standard renormalisation constants,
 $$
 \delta\mathcal L=
--\frac14(Z_G-1)G_{a,\mu\nu}G_{a,\mu\nu}
--\frac14(Z_A-1)F_{\mu\nu}F_{\mu\nu}
+-\frac14(Z_G-1)G_{a,\imath\jmath}G_{a,\imath\jmath}
+-\frac14(Z_A-1)F_{\imath\jmath}F_{\imath\jmath}
 +\sum_f\bar q_f\left[\big(\delta Z_{2,f}+\delta Z_{1,g}T_{a}+\delta Z_{1,e}Q_f\big)\mathbf D-\delta m_f\right]q_f
 +\sum_\alpha\bar\ell_\alpha\left[(\delta Z_{2,2\pi\alpha_u}+\delta Z_{1,e}Q_\alpha)\mathbf D-\delta m_\alpha\right]\ell_\alpha
 +\text{ghost and gauge-vertex counterterms}.
@@ -74,7 +74,7 @@ The precise linear combinations of $Z_G,Z_A,Z_{g_s},Z_e,Z_{q_f},Z_{2,2\pi\alpha_
 | Gauge-fixing parameters | ($\xi,\zeta$) | renormalised but unphysical; independent of physical parameters |
 | Theta $\theta_{\mathrm{QCD}}$ | 0 perturbative counterterms | total derivative; physical non-perturbatively |
 
-**Absent counterterms.** No gluon mass counterterm ($\Pi_{ab,\mu\nu}$ transverse by Slavnov–Taylor); no photon mass counterterm (Ward identity); no mixed photon–gluon kinetic or vertex counterterm (colour trace zero and abelian Ward identity); no scalar mass/quartic/Yukawa counterterms (no scalar); no weak or neutrino counterterms; no CKM counterterms.
+**Absent counterterms.** No gluon mass counterterm ($\Pi_{ab,\imath\jmath}$ transverse by Slavnov–Taylor); no photon mass counterterm (Ward identity); no mixed photon–gluon kinetic or vertex counterterm (colour trace zero and abelian Ward identity); no scalar mass/quartic/Yukawa counterterms (no scalar); no weak or neutrino counterterms; no CKM counterterms.
 
 **Gauge-fixing and ghost counterterms.** The gauge-fixing parameters $\xi,\zeta$ are renormalised by the field renormalisations; they are not physical parameters. The ghost counterterm is the adjoint ghost wave-function renormalisation, one constant $Z_c$ (and the ghost–gluon vertex tied to it by the Slavnov–Taylor identity). No abelian ghost counterterm couples to anything because the photon ghost decouples.
 

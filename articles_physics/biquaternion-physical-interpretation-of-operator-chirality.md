@@ -135,7 +135,7 @@ Commutation, and the anticommutation a reader will expect. On $\mathbb{B}$ the b
 **The light basis is a basis of zero divisors.** Take a right-handed triad $(\vec A,\vec B,\vec u)$ with $\vec A\perp\vec B$, $\lvert\vec A\rvert=\lvert\vec B\rvert$, $\vec A\times\vec B=\vec u$, and form
 
 $$
-\vec q=\tfrac12(\vec A+i\vec B),\quad \vec q^{*}=\tfrac12(\vec A-i\vec B),\quad N=\tfrac12(1,\vec u),\quad \bar N=\tfrac12(1,-\vec u),
+\vec q=\tfrac12(\vec A+i\vec B),\quad \vec q^{*}=\tfrac12(\vec A-i\vec B),\quad N=\tilde\Pi_{\mathrm{id},+}(\vec u)=\tfrac12(e_t+i\vec u),\quad \bar N=\tilde\Pi_{\mathrm{id},-}(\vec u)=\tfrac12(e_t-i\vec u),
 $$
 
 with

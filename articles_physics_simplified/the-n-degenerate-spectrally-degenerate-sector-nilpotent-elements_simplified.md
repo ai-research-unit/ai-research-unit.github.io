@@ -1,4 +1,4 @@
-# __The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (the vacuum and the ladder) (simplified)__
+# __The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (simplified)__
 
 ----> <a href="../articles_physics/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
@@ -108,6 +108,8 @@ $$
 checked over fifty random null fields and angles to $4.4\times10^{-16}$, preserving $\lvert\vec E\rvert=\lvert\vec B\rvert$ and $\vec E\cdot\vec B=0$. The field straddles the two elementary sectors — the real part $-\vec B$ anti-Hermitian, the imaginary part $i\vec E$ Hermitian — so it lies in neither $\mathbb{B}_\Phi$ nor $\mathbb{B}_\Psi$, and neither sector contains a non-zero nilpotent because a real vector part has a positive-definite square and an imaginary one a negative-definite square, while the stratum needs an isotropic one.
 
 ### 8. Where each reading lives, and the spin
+
+The label *the vacuum and the ladder* has two halves: the vacuum is the material share, the single origin, and the ladder is the pair of ideal lines and is not material.
 
 | Reading | Where it lives | Share of the stratum |
 |---|---|---|
