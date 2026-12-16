@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Born Rule from the Hermitian Form — Derivation and Comparison — Biquaternion Universe</title>
+  <meta name="description" content="The Born rule is the bridge between a quantum state and a number. In the Hilbert-space formulation it is a postulate attached to a state vector: for a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-born-rule-from-the-hermitian-form-derivation-and-comparison"><strong>The Born Rule from the Hermitian Form — Derivation and Comparison</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-born-rule-from-the-hermitian-form-derivation-and-comparison_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The Born rule is the bridge between a quantum state and a number. In the Hilbert-space formulation it is a postulate attached to a state vector: for a normalised vector $\psi$ and a sharp projector $P_\phi=\lvert\phi\rangle\langle\phi\rvert$, the probability is $p=\lvert\langle\phi\vert\psi\rangle\rvert^{2}$. In the biquaternion framework the state is not a vector ray and the observable is not an operator on an auxiliary space; both are Hermitian elements of the four-real-dimensional informational sector $\mathbb B_\Psi$. This article derives the form of the weight from the normalised Hermitian pairing of those two elements, verifies that it has the properties a probability must have, and compares it point by point with the Hilbert-space Born rule.</p>
+<p>The claim is narrow. The algebra fixes the pairing and the spectral decomposition; together they force the weight to be
+$$
+p=\frac{\langle\tilde\varrho_\Psi,\tilde H_\Psi\rangle_{*}}{\langle\tilde\varrho_\Psi,e_t\rangle_{*}}
+ =2\,\mathrm{Sc}\bigl(\tilde\varrho_\Psi\tilde H_\Psi\bigr),
+$$
+with the scalar convention and the trace read last. What the algebra does not do is turn a probability into an observed frequency. That last identification is empirical in this framework exactly as it is in the standard one.</p>
+<p><strong>Relation to Quantum Foundations.</strong> This is the derivation companion cited by <a href="states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a>, <a href="product-and-form-conventions.html">Product and Form Conventions</a>, and <a href="quantum-physics-in-biquaternionic-form.html">Quantum Physics in Biquaternionic Form</a>. It uses the one-system sector, the positive cone and the Hermitian form established in those articles and in the mathematics articles <a href="../articles_maths/self-adjoint-elements-and-the-positive-cone.html">Self-Adjoint Elements and the Positive Cone</a>, <a href="../articles_maths/states-and-positive-functionals-on-an-involutive-algebra.html">States and Positive Functionals on an Involutive Algebra</a>, and <a href="../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra</a>.</p>
+<h2 id="the-objects-and-the-pairing">The Objects and the Pairing</h2>
+<p>Let $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong\mathsf M_2(\mathbb C)$ with the Hermitian involution $*$. The informational sector is the fixed space
+$$
+\mathbb B_\Psi=\{\tilde Q\in\mathbb B:\tilde Q^{*}=\tilde Q\}
+=\bigl\{q_t\,e_t+i\vec q:\ q_t\in\mathbb R,\ \vec q\in\mathbb R^{3}\bigr\}.
+$$
+An observable is an element $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$; a state is the positive normalised element
+$$
+\tilde\varrho_\Psi=\tfrac12\bigl(e_t+i\vec s_\Psi\bigr),
+\qquad \lvert\vec s_\Psi\rvert\le 1.
+$$
+The boundary $\lvert\vec s_\Psi\rvert=1$ is the pure-state sphere; the interior is mixed; the centre $\tfrac12e_t$ is maximally mixed. Positivity of a Hermitian element is $q_t\ge\lvert\vec q\rvert$, and the order unit is $e_t$.</p>
+<p>The Hermitian form is positive definite on the whole algebra,
+$$
+\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}\bigl(\tilde Q_1\tilde Q_2^{*}\bigr),
+\qquad
+\langle\tilde Q\rangle_{*}=\langle\tilde Q,\tilde Q\rangle_{*}=\sum_{\alpha}\lvert Q_\alpha\rvert^{2},
+$$
+and the unit is normalised by $\langle e_t\rangle_{*}=1$. On $\mathbb B_\Psi$ the star is inert, so the Hermitian form reduces to the plain symmetric pairing
+$$
+\langle\tilde A,\tilde B\rangle_{*}=\mathrm{Sc}\bigl(\tilde A\tilde B\bigr)
+=a_tb_t+\vec a\cdot\vec b,
+\qquad \tilde A,\tilde B\in\mathbb B_\Psi.
+$$
+The normalising functional is the scalar part, $\mathrm{Sc}(\tilde\varrho_\Psi)=\tfrac12$; equivalently, $\langle\tilde\varrho_\Psi,e_t\rangle_{*}=\tfrac12=\tfrac12\langle e_t\rangle_{*}$. The doubled scalar, $2\,\mathrm{Sc}$, is the matrix trace in the $2\times2$ image.</p>
+<h2 id="derivation-of-the-weight">Derivation of the Weight</h2>
+<p><strong>Definition (Born weight).</strong> For a state $\tilde\varrho_\Psi$ and an effect $0\le\tilde E_\Psi\le e_t$, the Born weight is
+$$
+p(\tilde E_\Psi)=\frac{\langle\tilde\varrho_\Psi,\tilde E_\Psi\rangle_{*}}{\langle\tilde\varrho_\Psi,e_t\rangle_{*}}
+=2\,\mathrm{Sc}\bigl(\tilde\varrho_\Psi\tilde E_\Psi\bigr).
+$$
+For an observable $\tilde H_\Psi$, the weight is evaluated on its spectral effects; its expectation is $p(\tilde H_\Psi)=2\,\mathrm{Sc}(\tilde\varrho_\Psi\tilde H_\Psi)$.</p>
+<p>Four properties follow immediately from the algebra and are the whole derivation.</p>
+<ol>
+<li>
+<p><strong>Reality.</strong> On $\mathbb B_\Psi$, $\mathrm{Sc}(\tilde\varrho_\Psi\tilde E_\Psi)$ is the scalar part of a product of Hermitian elements. Its conjugate is $\mathrm{Sc}(\tilde E_\Psi\tilde\varrho_\Psi)=\mathrm{Sc}(\tilde\varrho_\Psi\tilde E_\Psi)$ by cyclicity of the scalar part, so the weight is real.</p>
+</li>
+<li>
+<p><strong>Positivity.</strong> For the state and the effect, $2\,\mathrm{Sc}$ is the trace in the $\mathsf M_2(\mathbb C)$ image. The image of $\tilde\varrho_\Psi$ is a positive matrix and that of $\tilde E_\Psi$ is a positive matrix, so $\operatorname{Tr}(\varrho E)\ge0$; the weight is non-negative.</p>
+</li>
+<li>
+<p><strong>Normalisation.</strong> At $\tilde E_\Psi=e_t$, $p(e_t)=2\,\mathrm{Sc}(\tilde\varrho_\Psi)=1$. For a POVM $\{\tilde E_{\Psi,k}\}$ with $\sum_k\tilde E_{\Psi,k}=e_t$, linearity gives $\sum_k p(\tilde E_{\Psi,k})=1$.</p>
+</li>
+<li>
+<p><strong>The spectral law.</strong> Let $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ and set $\vec u=\vec h_\Psi/\lvert\vec h_\Psi\rvert$. The rank-one idempotents are
+$$
+\widetilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12\bigl(e_t\pm i\vec u\bigr),
+\qquad
+\tilde H_\Psi=\eta_+\widetilde\Pi_{\mathrm{id},+}(\vec u)+\eta_-\widetilde\Pi_{\mathrm{id},-}(\vec u),
+\qquad
+\eta_\pm=h_t\pm\lvert\vec h_\Psi\rvert.
+$$
+The two weights are
+$$
+p_\pm=2\,\mathrm{Sc}\bigl(\tilde\varrho_\Psi\widetilde\Pi_{\mathrm{id},\pm}(\vec u)\bigr)
+=\tfrac12\bigl(1\pm\vec u\cdot\vec s_\Psi\bigr),
+$$
+so $p_++p_-=1$ and
+$$
+p_+\eta_++p_-\eta_-=h_t+\vec s_\Psi\cdot\vec h_\Psi=2\,\mathrm{Sc}\bigl(\tilde\varrho_\Psi\tilde H_\Psi\bigr).
+$$
+Thus the spectral decomposition and the pairing reproduce the expectation value.</p>
+</li>
+</ol>
+<p><strong>Pure states and the overlap law.</strong> If $\tilde\varrho_\Psi=\widetilde\Pi_{\mathrm{id}}(\vec s)$ is a pure idempotent and $\widetilde\Pi_{\mathrm{id}}(\vec u)$ is a sharp effect, then
+$$
+p_+=2\,\mathrm{Sc}\bigl(\widetilde\Pi_{\mathrm{id}}(\vec s)\widetilde\Pi_{\mathrm{id}}(\vec u)\bigr)
+=\tfrac12\bigl(1+\vec s\cdot\vec u\bigr).
+$$
+In the $2\times2$ image, with unit vectors $v_s,v_u\in\mathbb C^{2}$ representing the two idempotents, this is $\lvert\langle v_u,v_s\rangle\rvert^{2}$. The overall phase of either representative cancels between the two idempotents, so the weight depends on the rays and not on the representatives.</p>
+<p><strong>Why the form is this one.</strong> The positive normalised functional on the finite-dimensional algebra is the trace against a density element; in the biquaternion conventions that element is $\tilde\varrho_\Psi$ and the trace is $2\,\mathrm{Sc}$. The Hermitian form is the positive definite pairing available on the whole algebra; the quaternionic norm $N(\tilde Q)=\tilde Q\tilde Q^\natural$ is indefinite of inertia $(1,3)$ and cannot supply probabilities. The normalisation by $2\,\mathrm{Sc}(\tilde\varrho_\Psi)=1$ removes the scale, and the scalar convention $2\,\mathrm{Sc}$ is the matrix trace, read once at the end.</p>
+<h2 id="worked-numerical-check">Worked Numerical Check</h2>
+<p>Take the mixed state
+$$
+\tilde\varrho_\Psi=\tfrac12\bigl(e_t+i(0.3\,e_x+0.4\,e_z)\bigr),
+\qquad \vec s_\Psi=(0.3,0,0.4),\quad r=0.5.
+$$
+For the sharp measurement along $\vec u=e_z$, the weights are
+$$
+p_+=\tfrac12(1+0.4)=0.7,\qquad p_-=\tfrac12(1-0.4)=0.3,
+\qquad p_++p_-=1.
+$$
+For the observable $\tilde H_\Psi=\tfrac{\omega}{2}i e_z$, the eigenvalues are $\eta_\pm=\pm\tfrac{\omega}{2}$ and the expectation is
+$$
+2\,\mathrm{Sc}\bigl(\tilde\varrho_\Psi\tilde H_\Psi\bigr)=\vec s_\Psi\cdot\vec h_\Psi=0.4\cdot\tfrac{\omega}{2}=0.2\,\omega,
+$$
+while the spectral sum gives $0.7(\omega/2)+0.3(-\omega/2)=0.2\,\omega$. The same number is obtained from the matrix trace $\operatorname{Tr}(\varrho H)$ in the $\mathsf M_2(\mathbb C)$ image. The check is exact arithmetic, not a fit.</p>
+<h2 id="comparison-with-the-hilbert-space-born-rule">Comparison with the Hilbert-Space Born Rule</h2>
+<p>The Hilbert-space rule states that for a density operator $\varrho$ and a projector $P_\phi$, $p=\operatorname{Tr}(\varrho P_\phi)$. The biquaternion formula has the same numerical content under the *-isomorphism $\mathbb B\cong\mathsf M_2(\mathbb C)$:
+$$
+p=2\,\mathrm{Sc}\bigl(\tilde\varrho\,\tilde E\bigr)
+\;\longleftrightarrow\;
+p=\operatorname{Tr}\bigl(\varrho E\bigr).
+$$
+The differences are structural, not numerical.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>question</th>
+<th>Hilbert-space postulate</th>
+<th>biquaternion derivation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>what carries the state</td>
+<td>a ray, or a density operator on an auxiliary space</td>
+<td>a Hermitian element $\tilde\varrho_\Psi$ in $\mathbb B_\Psi$</td>
+</tr>
+<tr>
+<td>what carries the observable</td>
+<td>a self-adjoint operator on the auxiliary space</td>
+<td>a Hermitian element $\tilde H_\Psi$ in the same sector</td>
+</tr>
+<tr>
+<td>what selects the pairing</td>
+<td>an inner product on the Hilbert space</td>
+<td>the Hermitian form on the algebra, positive definite of inertia $(4,0)$</td>
+</tr>
+<tr>
+<td>where the phase sits</td>
+<td>a global phase of the vector, unobservable</td>
+<td>the central phase is absent from the element; the idempotent is unchanged by it</td>
+</tr>
+<tr>
+<td>how the rule is justified</td>
+<td>a postulate attached to the formalism</td>
+<td>positivity, normalisation and spectral decomposition of the algebra's own elements</td>
+</tr>
+<tr>
+<td>what remains empirical</td>
+<td>that the numbers are frequencies</td>
+<td>that the numbers are frequencies</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three points of the comparison are worth separating.</p>
+<p><strong>The phase.</strong> A Hilbert-space pure state is a ray because $\lvert\psi\rangle$ and $e^{i\varphi}\lvert\psi\rangle$ give the same projector. In the biquaternion framework the pure state is already the idempotent $\widetilde\Pi_{\mathrm{id}}$; the central phase has already been quotiented out, and no representative is needed for the weight. The idempotent is an element of the algebra, not a vector in a module.</p>
+<p><strong>The trace.</strong> The number $2\,\mathrm{Sc}(\tilde\varrho\tilde E)$ is the matrix trace of the images, but it is computed without choosing a matrix representation: the Hermitian form with star and the scalar part are defined in the algebra. The factor $2$ is the dimension of the image, not a free normalisation; the conventions of <a href="product-and-form-conventions.html">Product and Form Conventions</a> fix the order in which the form, the star, the scalar part and the trace are read.</p>
+<p><strong>The empirical step.</strong> Neither framework derives observed frequencies from a formula alone. What the biquaternion derivation removes is the need to postulate a separate Hilbert-space vector and a separate inner product before the probability can be written; the state element and the observable element are paired by the algebra's Hermitian form. The statement that repeated measurements realise these weights is the interpretive bridge. It is stated as an empirical premise here, not hidden as a theorem.</p>
+<h2 id="what-is-derived-and-what-is-not">What Is Derived and What Is Not</h2>
+<p><strong>Derived.</strong> The reality, positivity, normalisation and spectral law of the weight follow from the positive cone, the Hermitian form, the scalar convention and the idempotent spectral decomposition. The pure-state overlap law $p=\tfrac12(1+\vec s\cdot\vec u)$ follows algebraically, and its matrix image is the squared modulus of the Hilbert-space overlap. The linearity over effects and the POVM sum rule follow from the same pairing.</p>
+<p><strong>Imported.</strong> The identification of the computed weights with long-run frequencies is an empirical postulate. The choice of which physical procedure realises a given effect is an operational premise. The framework does not derive the probabilities of a particular experiment from the algebra alone; it supplies the form of the assignment and the objects between which the assignment is made.</p>
+<p><strong>Not claimed.</strong> The Born rule is not derived from a dynamical law, and the weight is not a consequence of unitarity alone. The Hermitian form does not select a preferred observable or a preferred basis. The double scalar $2\,\mathrm{Sc}$ is not an additional field; it is the matrix trace read in the image.</p>
+<h2 id="the-main-objections">The Main Objections</h2>
+<p><strong>"This is only the matrix trace in new notation."</strong> In the $\mathsf M_2(\mathbb C)$ image the formula is the standard trace rule, and that is not denied. What the derivation adds is that the state and the observable are two elements of one sector, that the positive cone and the unit weight are fixed by the involution, and that the pairing is the Hermitian form of the algebra rather than an independently postulated inner product. The numerical equivalence is the price of an empirically equivalent reformulation; the structural difference is that the state space is the sector's own cone rather than an auxiliary state space.</p>
+<p><strong>"Positivity of the form does not derive the Born rule."</strong> It does not derive the frequency interpretation. It derives the form of a positive normalised assignment on the effect interval. The distinction is stated in the table: the algebra supplies the assignment, and observation supplies the realisation.</p>
+<p><strong>"Gleason's theorem is missing."</strong> For a single qubit the dimension is two, where Gleason's theorem has no room to constrain a probability measure in the way it does for dimension at least three. The biquaternion derivation is not a replacement for Gleason's theorem in higher dimensions; it is the finite-dimensional algebraic derivation for the sector $\mathbb B_\Psi$. The quantum-information articles of Quantum Foundations extend the state space to tensor powers and to higher matrix degrees in their own articles.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mathematical content</th>
+<th>source article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the Hermitian sector, its basis and the star</td>
+<td><a href="../articles_maths/subspaces-and-decompositions-of-the-biquaternion-algebra.html">Subspaces and Decompositions of the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>positivity, order and the order unit</td>
+<td><a href="../articles_maths/self-adjoint-elements-and-the-positive-cone.html">Self-Adjoint Elements and the Positive Cone</a></td>
+</tr>
+<tr>
+<td>states as positive functionals</td>
+<td><a href="../articles_maths/states-and-positive-functionals-on-an-involutive-algebra.html">States and Positive Functionals on an Involutive Algebra</a></td>
+</tr>
+<tr>
+<td>the four forms and their inertias</td>
+<td><a href="../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the effect interval and the spectral idempotents</td>
+<td><a href="../articles_maths/effect-algebras-and-orthomodular-lattices.html">Effect Algebras and Orthomodular Lattices</a></td>
+</tr>
+<tr>
+<td>the spectral decomposition and the idempotents</td>
+<td><a href="../articles_maths/the-biquaternion-eigenvalue-decomposition.html">The Biquaternion Eigenvalue Decomposition</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb B_\Psi$</td>
+<td>Hermitian sector, real dimension four</td>
+</tr>
+<tr>
+<td>$\tilde H_\Psi=h_t e_t+i\vec h_\Psi$</td>
+<td>observable</td>
+</tr>
+<tr>
+<td>$\tilde\varrho_\Psi=\tfrac12(e_t+i\vec s_\Psi)$</td>
+<td>state, $\lvert\vec s_\Psi\rvert\le1$</td>
+</tr>
+<tr>
+<td>$\widetilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12(e_t\pm i\vec u)$</td>
+<td>rank-one idempotents along $\vec u$</td>
+</tr>
+<tr>
+<td>$\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$</td>
+<td>Hermitian form</td>
+</tr>
+<tr>
+<td>$p=2\,\mathrm{Sc}(\tilde\varrho_\Psi\tilde E_\Psi)$</td>
+<td>Born weight</td>
+</tr>
+<tr>
+<td>$p_\pm=\tfrac12(1\pm\vec u\cdot\vec s_\Psi)$</td>
+<td>sharp-outcome weights</td>
+</tr>
+<tr>
+<td>$2\,\mathrm{Sc}(\tilde\varrho_\Psi\tilde H_\Psi)=h_t+\vec s_\Psi\cdot\vec h_\Psi$</td>
+<td>expectation value</td>
+</tr>
+<tr>
+<td>$2\,\mathrm{Sc}$</td>
+<td>matrix trace in the $\mathsf M_2(\mathbb C)$ image</td>
+</tr>
+<tr>
+<td>$N(\tilde Q)=\tilde Q\tilde Q^\natural$</td>
+<td>quaternionic norm, indefinite $(1,3)$, not the probability norm</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a>. The one-system sector and the operational dictionary.</li>
+<li><a href="product-and-form-conventions.html">Product and Form Conventions</a>. The four forms, the star, the scalar part and the order of the readings.</li>
+<li><a href="quantum-physics-in-biquaternionic-form.html">Quantum Physics in Biquaternionic Form</a>. The density-element formalism and the measurement rule.</li>
+<li><a href="unitarity-from-centrality-the-biquaternion-norm-preservation-theorem.html">Unitarity from Centrality: The Biquaternion Norm-Preservation Theorem</a>. The norm-preserving side of the formalism.</li>
+<li><a href="the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory.html">The Biquaternion Universe as an Improvement of the Quaternionic Quantum Theory</a>. The comparison with the earlier quaternionic programme.</li>
+<li><a href="the-quantum-relativity-tension-and-the-biquaternion-framework.html">The Quantum–Relativity Tension and the Biquaternion Framework</a>. The interpretive status of the Born rule and its difficulty.</li>
+<li>The mathematics: <a href="../articles_maths/self-adjoint-elements-and-the-positive-cone.html">Self-Adjoint Elements and the Positive Cone</a>, <a href="../articles_maths/states-and-positive-functionals-on-an-involutive-algebra.html">States and Positive Functionals on an Involutive Algebra</a>, and <a href="../articles_maths/the-biquaternion-algebra-as-a-jb-algebra.html">The Biquaternion Algebra as a JB-Algebra</a>.</li>
+</ul>
+<p>The standard background. A. Peres, <em>Quantum Theory: Concepts and Methods</em> (Kluwer, 1993), for the Hilbert-space postulate and its interpretation; M. A. Nielsen and I. L. Chuang, <em>Quantum Computation and Quantum Information</em> (Cambridge, 2000), for density operators, POVMs and the trace rule; P. Busch, M. Grabowski and P. Lahti, <em>Operational Quantum Physics</em> (Springer, 1995), for effects and the operational formulation of probability.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
