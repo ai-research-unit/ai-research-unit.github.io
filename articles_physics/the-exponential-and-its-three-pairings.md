@@ -609,7 +609,7 @@ Eight readings, each with a boundary. The word is a flow split into rate and fra
 - [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html), the reading of the central modulus.
 - [The H Norm: Amplitude and Frame](the-h-norm-amplitude-and-frame.html), the amplitude as the measure that survives the largest group of motions.
 - [Spin-Velocity Locking on the Degenerate Sector](spin-velocity-locking-on-the-degenerate-sector.html), the lock read for a fluid.
-- [The Rest Frame and the Exceptional Point](the-rest-frame-and-the-exceptional-point.html), the two strata as two physical situations.
+- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (the rest frame and the exceptional point)](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), the two strata as two physical situations.
 - [The Eigenspinor: The Lorentz Rotor as a Function of Proper Time](the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time.html), the half-angle attached to a worldline.
 - [Similitudes Between Biquaternion Rotors and Hamiltonian Flow](similitudes-between-biquaternion-rotors-and-hamiltonian-flow.html), the rotor's conjugation read as a flow.
 - [Norm and Pairing Conventions](norm-and-pairing-conventions.html), §*The Four Objects Called a Boost*, the bookkeeping of the factor two.

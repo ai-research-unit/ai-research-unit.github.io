@@ -1,6 +1,6 @@
-# __The Rest Frame and the Exceptional Point (simplified)__
+# __The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (the rest frame and the exceptional point) (simplified)__
 
-----> <a href="../articles_physics/the-rest-frame-and-the-exceptional-point.html">Full version of this article</a>
+----> <a href="../articles_physics/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** On the stratum $\Sigma_{10}=\{N\neq0,\ B^{2}=0\}$ — the spectral cone minus the null cone — invertibility and spectral separation come apart: an element is invertible, generates a flow and admits a polar word, and yet has no second eigenvalue, so the eigenbasis is the one operation that is missing.
@@ -138,6 +138,16 @@ so a defective element is a complexified momentum whose spatial part is non-zero
 The centre is the semisimple face and not a part of it, exact in both directions, and it is the only one of the three intersections that is a whole carrier. The ideals are empty because of the norm: every member of $S_\pm$ has $N=0$ and the stratum requires $N\neq0$, and the norm is multiplicative and vanishes on every member, so no product or sum inside the carrier repairs it — no value of a spinor is at rest, and the rest frame belongs to the sum $S_++S_-=\mathbb{B}$ and to neither summand.
 
 The stratum has the polar word and lacks the eigenbasis, the exact complement of the massless stratum: the two mixed strata are the two ways for the two descriptions to fail, and each fails where the other holds.
+
+## The Two Halves of the Sector
+
+**Hermitian ($\mathbb{B}_{\Psi}$).** $\tilde Q=q_t e_t$ with $q_t\neq0$: the real scalar line only, with the repeated eigenvalue $\{q_t\}$ and $N=q_t^2>0$. Informational reading: the scalar clock, one eigenvalue and no second mode.
+
+**Anti-Hermitian ($\mathbb{B}_{\Phi}$).** $\tilde Q=i r_t e_t$ with $r_t\neq0$: the imaginary scalar line, with $N=-r_t^2<0$. The non-scalar Jordan part is mixed and lies in neither half.
+
+Multiplication by $i$ swaps the halves and preserves the sector: $N(i\tilde Q)=-N(\tilde Q)$, $B^2(i\tilde Q)=-B^2(\tilde Q)$.
+
+**The two slices.** The material slice is the anti-Hermitian scalar line read as the rest frame; the informational slice is the Hermitian scalar line.
 
 ## What the Article Does Not Claim
 

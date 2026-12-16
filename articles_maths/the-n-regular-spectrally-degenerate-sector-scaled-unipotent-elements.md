@@ -403,6 +403,62 @@ $$
 
 reproduces the Peirce form and the sum: $e\tilde Qe=Q_te$, $e\tilde Qf=\vec\Pi_{\mathrm{nil}}$, $f\tilde Qe=0$, $f\tilde Qf=Q_tf$, and $\tilde Q=Q_te+\vec\Pi_{\mathrm{nil}}+Q_tf$.
 
+## The Hermitian Sector
+
+In $\mathbb{B}_{\Psi}$ the element has the form
+
+$$
+\tilde Q=q_t e_t+i\vec q,\qquad q_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
+$$
+
+so $B^2=-|\vec q|^2$ and $N=q_t^2-|\vec q|^2$. The conditions $B^2=0$ and $N\neq0$ give $\vec q=0$ and $q_t\neq0$. Hence
+
+$$
+\Sigma_{10}\cap\mathbb{B}_{\Psi}=\mathbb{R}^{\times}e_t.
+$$
+
+A parametrisation is
+
+$$
+\tilde Q=q_t e_t,\qquad q_t\in\mathbb{R}^{\times}.
+$$
+
+The unipotent shape is $u=e_t$, the coefficient is $Q_t=q_t$, the spectrum is the repeated real eigenvalue $\{q_t\}$, and $N=q_t^2>0$.
+
+Multiplication by $i$ gives $q_t e_t\mapsto i q_t e_t$. Since
+
+$$
+N(i\tilde Q)=-N(\tilde Q),\qquad B^2(i\tilde Q)=-B^2(\tilde Q),
+$$
+
+the vanishing and non-vanishing of both invariants is unchanged. Multiplication by $i$ therefore preserves $\Sigma_{10}$ as a set and swaps its Hermitian and anti-Hermitian halves; it does not permute the four sectors. The inverse move is multiplication by $-i$, since $i^2=-1$.
+
+## The Anti-Hermitian Sector
+
+In $\mathbb{B}_{\Phi}$ the element has the form
+
+$$
+\tilde Q=i r_t e_t+\vec r,\qquad r_t\in\mathbb{R},\quad \vec r\in\mathbb{R}^3,
+$$
+
+so $B^2=|\vec r|^2$ and $N=|\vec r|^2-r_t^2$. The conditions $B^2=0$ and $N\neq0$ give $\vec r=0$ and $r_t\neq0$. Hence
+
+$$
+\Sigma_{10}\cap\mathbb{B}_{\Phi}=i\mathbb{R}^{\times}e_t.
+$$
+
+A parametrisation is
+
+$$
+\tilde Q=i r_t e_t,\qquad r_t\in\mathbb{R}^{\times}.
+$$
+
+The unipotent shape is $u=e_t$, the coefficient is $Q_t=ir_t$, the spectrum is the repeated eigenvalue $\{ir_t\}$, and $N=-r_t^2<0$. Multiplication by $-i$ returns $i r_t e_t\mapsto r_t e_t$.
+
+The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the sector is preserved and its two halves are swapped, not that the four sectors are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.
+
+The non-scalar Jordan part of the sector has $\vec Q\neq0$ and $B^2=0$; it needs at least one real and one imaginary vector component and is therefore not in either pure sector. The two pure intersections are the real and imaginary punctured scalar axes; the remaining points of the scalar line $\mathbb{C}^{\times}e_t$, with both a real and an imaginary scalar part, are mixed.
+
 ## Summary
 
 | question | answer |

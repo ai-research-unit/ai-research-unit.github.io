@@ -1,6 +1,6 @@
-# __Mass in Motion: The Region of Both Invariants (simplified)__
+# __The N-Regular, Spectrally Regular Sector: Apotent Elements (mass in motion) (simplified)__
 
-----> <a href="../articles_physics/the-region-of-mass-in-motion.html">Full version of this article</a>
+----> <a href="../articles_physics/the-n-regular-spectrally-regular-sector-apotent-elements.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The region $\Sigma_{11}=\{N\neq0,\ B^{2}\neq0\}$ — where $N=Q_t^{2}+B^{2}$ (the invariant magnitude) and $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ (the vector square) — is the only stratum on which the phrase "two modes" is a statement about the element rather than about an approximation, and on the material sector its spectrum is the Doppler pair of one four-momentum: $N$ is read as the mass shell and $B^{2}$ as the magnitude of the momentum.
@@ -102,6 +102,14 @@ with equality exactly when $\vec U$ is real, i.e. when the element is normal, $\
 ### 6. Only one carrier reaches the region
 
 The centre $\mathbb{C}e_t$ has real dimension $2$ and $B^{2}=0$ at every point, so its intersection with the region is empty; the ideals $S_\pm$ have real dimension $4$ and $N=0$ at every point, so theirs is empty too; only the material sector reaches the region. The exclusions are structural, not accidental. And the names need the material chart: on the full complex algebra the region is a spectral type, and *mass in motion*, *energy*, *momentum* are readings of $N$ and $B^{2}$. The two eigenvalues are not two energies — their sum is twice the energy and their product minus the mass squared, and each separately is a frame-dependent null frequency with no independent meaning.
+
+## The Two Halves of the Sector
+
+**Hermitian ($\mathbb{B}_{\Psi}$).** $\tilde Q=q_t e_t+i q\vec u$ with $q>0$, $|\vec u|=1$ and $q_t\neq\pm q$. Then $N=q_t^2-q^2\neq0$ and $B^2=-q^2\neq0$, the spectrum is the real pair $q_t\pm q$, and the element is normal. Informational reading: a pure state with a real spectrum and both populations non-zero.
+
+**Anti-Hermitian ($\mathbb{B}_{\Phi}$).** $\tilde Q=i r_t e_t+\vec r$ with $|\vec r|^2\neq0$ and $r_t^2\neq|\vec r|^2$. Together the two halves exhaust the sector, and multiplication by $i$ swaps them while preserving the sector, since $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$.
+
+**The two slices.** The material slice is the anti-Hermitian half read as four-momentum; the informational slice is the Hermitian half read as a state.
 
 ## What the Article Does Not Claim
 

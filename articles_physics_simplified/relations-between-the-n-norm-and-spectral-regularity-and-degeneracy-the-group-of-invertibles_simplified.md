@@ -1,6 +1,6 @@
-# __The Group of Invertibles, the Cone and the Orders (simplified)__
+# __Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders (simplified)__
 
-----> <a href="../articles_physics/the-group-of-invertibles-the-cone-and-the-orders.html">Full version of this article</a>
+----> <a href="../articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The algebra is the disjoint union of its group of invertibles $\mathbb{B}^{\times}=\{\langle\tilde Q\rangle_{\natural}\neq0\}$ and its zero-divisor cone $\mathcal{N}=\{\langle\tilde Q\rangle_{\natural}=0\}$, so that invertibility is the algebraic form of reversibility, the cone is the wall at which a multiplication stops being reversible, and the orders are the discrete skeletons on which the continuous group is replaced by a finite one.

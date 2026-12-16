@@ -1,6 +1,6 @@
-# __The Light Cone as the Biquaternion Zero-Divisor Cone (simplified)__
+# __Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Light Cone as a Zero-Divisor Cone (simplified)__
 
-----> <a href="../articles_physics/the-light-cone-as-the-biquaternion-zero-divisor-cone.html">Full version of this article</a>
+----> <a href="../articles_physics/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone-in-the-biquaternion-algebra-the-light-cone.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The set on which the biquaternion norm vanishes is exactly the set of zero divisors, and on the real material slice that set is the light cone of Minkowski space — so the interval is not imported into the algebra and made to vanish, it *is* the algebra's own quadratic form, and its vanishing is the boundary of invertibility.

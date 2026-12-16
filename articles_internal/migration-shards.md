@@ -83,7 +83,7 @@ directories, `git status` is clean, and the per-shard report is written.
 - `the-berry-phase-and-geometric-phases-in-biquaternionic-form`
 - `the-kinetic-momentum-a-bracket-that-does-not-close`
 - `biorthogonal-quantum-mechanics-and-the-biquaternion-spectrum`
-- `the-light-cone-as-the-biquaternion-zero-divisor-cone`
+- `idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone-in-the-biquaternion-algebra-the-light-cone`
 - `causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form`
 - `relational-time-from-the-sector-exchange-the-material-and-informational-clocks`
 - `the-symplectic-form-and-the-biquaternion-norm-cone`
@@ -129,9 +129,9 @@ directories, `git status` is clean, and the per-shard report is written.
 - `the-h-norm-amplitude-and-frame`
 - `the-n-norm-mass-angle-and-the-cone`
 - `the-k-norm-and-the-indefinite-structure`
-- `the-partition-two-invariants-and-four-regimes`
-- `the-vacuum-and-the-nilpotent-ladder`
-- `the-group-of-invertibles-the-cone-and-the-orders`
+- `relations-between-the-n-norm-and-spectral-regularity-and-degeneracy`
+- `the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements`
+- `relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles`
 - `the-two-sectors-the-hermitian-split-and-the-four-bridges`
 - `the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis`
 - `the-spin-zero-centre-subspace`
@@ -178,11 +178,11 @@ directories, `git status` is clean, and the per-shard report is written.
 - `the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate`
 - `paravectors-and-the-geometry-of-spacetime`
 - `four-vectors-and-the-interval`
-- `the-region-of-mass-in-motion`
-- `the-massless-regime`
-- `the-null-cone-the-massless-boundary`
+- `the-n-regular-spectrally-regular-sector-apotent-elements`
+- `the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements`
+- `the-n-degenerate-spectrally-regular-sector-the-null-cone-the-massless-boundary`
 - `the-invariant-measure-on-the-mass-shell`
-- `the-rest-frame-and-the-exceptional-point`
+- `the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements`
 - `the-field-strength-as-the-sum-of-two-self-dual-halves`
 - `the-dirac-pair-and-the-mass-term`
 - `velocity-space-as-hyperbolic-geometry-in-biquaternionic-form`

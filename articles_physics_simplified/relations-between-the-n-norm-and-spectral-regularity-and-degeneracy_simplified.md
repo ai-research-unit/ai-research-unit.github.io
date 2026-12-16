@@ -1,6 +1,6 @@
-# __The Partition: Two Invariants and Four Regimes (simplified)__
+# __Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes (simplified)__
 
-----> <a href="../articles_physics/the-partition-two-invariants-and-four-regimes.html">Full version of this article</a>
+----> <a href="../articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** Two quadratic conditions — $N\neq0$ (the quaternionic norm, so the element is invertible) and $B^{2}\neq0$ (the square of the vector part, so the two eigenvalues are distinct) — cut the algebra into four regimes $\Sigma_{11}$, $\Sigma_{10}$, $\Sigma_{01}$, $\Sigma_{00}$, and these are exactly the four degeneration patterns a quadratic can show, since the characteristic polynomial is $p_{\tilde Q}(X)=X^{2}-2Q_tX+N$ with discriminant $-4B^{2}$: the norm is the constant term and the vector square is the discriminant.
@@ -100,6 +100,16 @@ The image theorem: every element of the norm-one group except $-e_t$ is a produc
 ### 7. What the material slice reaches
 
 The regimes are cut on the complex algebra; a real four-momentum occupies a four-dimensional slice: $\Sigma_{11}$ is a timelike or spacelike momentum with $\vec p\neq0$ ($p_0^{2}\neq\lvert\vec p\rvert^{2}$, $\vec p\neq0$); $\Sigma_{10}$ is the rest line only ($\vec p=0$, $p_0\neq0$), the scalar line being the semisimple face with every basis an eigenbasis; $\Sigma_{01}$ is the light cone without its apex ($p_0^{2}=\lvert\vec p\rvert^{2}$, $\vec p\neq0$), where the element is $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}=2Q_t\neq0$ and spectrum $\{\digamma_{\mathrm{scl}},0\}$; $\Sigma_{00}$ is the origin only. The Jordan part of $\Sigma_{10}$ is empty for matter, since a real spatial vector has $B^{2}=\lvert\vec p\rvert^{2}$, a sum of three real squares, isotropic only when it vanishes — the exceptional point is a property of the complexified algebra; and the non-zero nilpotents of $\Sigma_{00}$ are complex isotropic vectors, so no real four-momentum is one.
+
+## The Two Halves of the Four Regimes
+
+**Hermitian ($\mathbb{B}_{\Psi}$).** $\tilde Q=q_t e_t+i\vec q$ gives $N=q_t^2-|\vec q|^2$ and $B^2=-|\vec q|^2$: $\Sigma_{11}$ is $|\vec q|\neq0$, $q_t^2\neq|\vec q|^2$; $\Sigma_{10}$ is the scalar line $\vec q=0$, $q_t\neq0$; $\Sigma_{01}$ is $q_t\neq0$, $|\vec q|=|q_t|$; $\Sigma_{00}$ is the origin alone.
+
+**Anti-Hermitian ($\mathbb{B}_{\Phi}$).** $\tilde Q=i r_t e_t+\vec r$ gives $N=|\vec r|^2-r_t^2$ and $B^2=|\vec r|^2$, with the roles exchanged.
+
+Multiplication by $i$ preserves each regime and swaps the halves, since $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$.
+
+**The two slices.** The material slice is the anti-Hermitian half read as four-momentum; the informational slice is the Hermitian half read as a state.
 
 ## What the Article Does Not Claim
 

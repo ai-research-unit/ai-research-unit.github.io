@@ -1212,6 +1212,86 @@ $$
 
 with $\vec{Ζ}=-i\vec Q/B$. The eigenvalues weight the operator, not the element: in this basis $L_{\tilde Q}$ has the diagonal values $\lambda_+,\lambda_+,\lambda_-,\lambda_-$, and $R_{\tilde Q}$ the values $\lambda_+,\lambda_-,\lambda_+,\lambda_-$. The sum weighted by them, $\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_+\vec\Pi_{\mathrm{nil},-}+\lambda_-\vec\Pi_{\mathrm{nil},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$, is not $\tilde Q$.
 
+## The Hermitian Sector
+
+In $\mathbb{B}_{\Psi}$ the element has the form
+
+$$
+\tilde Q=q_t e_t+i\vec q,\qquad q_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
+$$
+
+so $B^2=-|\vec q|^2$ and $N=q_t^2-|\vec q|^2$. The two apotency conditions read
+
+$$
+|\vec q|\neq0,\qquad q_t^2\neq|\vec q|^2,
+$$
+
+and therefore
+
+$$
+\Sigma_{11}\cap\mathbb{B}_{\Psi}
+=\{\tilde Q=q_t e_t+i\vec q:\ \vec q\neq0,\ q_t^2\neq|\vec q|^2\}.
+$$
+
+A parametrisation is
+
+$$
+\tilde Q=q_t e_t+i q\vec u,\qquad q_t\in\mathbb{R},\quad q>0,\quad \vec u\in S^2,\quad q_t\neq\pm q.
+$$
+
+The characteristic polynomial is $X^2-2q_tX+(q_t^2-q^2)=(X-q_t-q)(X-q_t+q)$. The two eigenvalues are the real, distinct, non-zero numbers $q_t\pm q$, so the Hermitian half has real spectrum and is normal.
+
+Multiplication by $i$ sends this element to
+
+$$
+i\tilde Q=i q_t e_t-q\vec u\in\mathbb{B}_{\Phi},
+$$
+
+an element of the anti-Hermitian half with parameters $r_t=q_t$, $r=q$ and axis $-\vec u$. Since
+
+$$
+N(i\tilde Q)=-N(\tilde Q),\qquad B^2(i\tilde Q)=-B^2(\tilde Q),
+$$
+
+the vanishing and non-vanishing of both invariants is unchanged. Multiplication by $i$ therefore preserves $\Sigma_{11}$ as a set and swaps its Hermitian and anti-Hermitian halves; it does not permute the four sectors. The inverse move is multiplication by $-i$, since $i^2=-1$.
+
+## The Anti-Hermitian Sector
+
+In $\mathbb{B}_{\Phi}$ the element has the form
+
+$$
+\tilde Q=i r_t e_t+\vec r,\qquad r_t\in\mathbb{R},\quad \vec r\in\mathbb{R}^3,
+$$
+
+so $B^2=|\vec r|^2$ and $N=|\vec r|^2-r_t^2$. The conditions read
+
+$$
+|\vec r|\neq0,\qquad r_t^2\neq|\vec r|^2,
+$$
+
+and therefore
+
+$$
+\Sigma_{11}\cap\mathbb{B}_{\Phi}
+=\{\tilde Q=i r_t e_t+\vec r:\ \vec r\neq0,\ r_t^2\neq|\vec r|^2\}.
+$$
+
+A parametrisation is
+
+$$
+\tilde Q=i r_t e_t+r\vec u,\qquad r_t\in\mathbb{R},\quad r>0,\quad \vec u\in S^2,\quad r_t\neq\pm r.
+$$
+
+The characteristic polynomial is $X^2-2ir_tX+(r^2-r_t^2)$, with roots $i(r_t\pm r)$. The two eigenvalues are purely imaginary, distinct and non-zero.
+
+Multiplication by $-i$ returns the element to the Hermitian sector,
+
+$$
+-i\tilde Q=r_t e_t+i r(-\vec u),
+$$
+
+with Hermitian parameters $q_t=r_t$, $q=r$ and axis $-\vec u$. Multiplication by $i$ carries the Hermitian half to this half. The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the sector is preserved and its two halves are swapped, not that the four sectors are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.
+
 ## Summary
 
 | question | answer |

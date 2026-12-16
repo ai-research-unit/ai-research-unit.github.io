@@ -1,6 +1,6 @@
-# __The Vacuum and the Nilpotent Ladder (simplified)__
+# __The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (the vacuum and the ladder) (simplified)__
 
-----> <a href="../articles_physics/the-vacuum-and-the-nilpotent-ladder.html">Full version of this article</a>
+----> <a href="../articles_physics/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The stratum $\Sigma_{00}=\{N=0,\ B^{2}=0\}=\{Q_t=0,\ \vec Q^{2}=0\}=\{\tilde Q:\tilde Q^{2}=0\}$ is the one place where both predicates fail at once, and it fails totally and for a single reason — the element is square zero — while keeping a thinner but non-empty structure: a flag, a Jordan block, a shear flow and two annihilators; its material share is the single origin, its physical occupant is the null electromagnetic field, and its state content is a two-rung ladder and no third rung.
@@ -118,6 +118,16 @@ checked over fifty random null fields and angles to $4.4\times10^{-16}$, preserv
 The material share is a single point: for $\tilde Q=iq'_te_t+\vec r$ real, $B^{2}=\lvert\vec r\rvert^{2}$ and $N=-q_t'^{2}+\lvert\vec r\rvert^{2}$, so both conditions force $\vec r=0$ and $q_t'=0$; a definite form has no non-zero isotropic vector, one hundred random material elements gave none in the stratum, and the only material elements with $B^{2}=0$ are on the scalar line, where the norm vanishes only at the origin. Hence $\Sigma_{00}\cap\mathbb{B}_\Phi=\{0\}$, and the same for the centre and the informational sector. Only the minimal left ideals reach it, on one line each: $\Sigma_{00}\cap S_{\pm}=\mathbb{C}(\vec e_x\mp i\vec e_y)$, real dimension $2$. The field is the only one of the three readings that fills the stratum, and that is structural: it is the only object that is neither Hermitian nor anti-Hermitian, so its vector part is free to be isotropic. The word *vacuum* names exactly the zero four-momentum, the single point at which the material chart touches the stratum.
 
 An element has no spin; a carrier does. Under the adjoint action $\mathbb{B}=Z\oplus V$ with $Z=\mathbb{C}e_t$ of spin $0$ and $V=\operatorname{span}_{\mathbb{C}}\{\vec e_x,\vec e_y,\vec e_z\}$ of spin $1$, and $Q_t=0$ puts the whole stratum in $V$: the stratum is a spin-one object and its defining condition removes the singlet. Under left multiplication the algebra is two spin-half amplitudes of weights $\pm\tfrac12$, each twice, and a nilpotent is a weight vector only in the special case $i\vec e_z\tilde Q=\tilde Q$, that is $\tilde Q=\vec a+i\vec e_z\vec a$ with $\vec a\perp\vec e_z$, a two-real-parameter family; a general nilpotent is a sum of both weights. The rotation group acts transitively on the non-zero nilpotents, so the invariant data are nullity and the free scale, and the stratum fixes the carrier's spin and never a value inside it: a null field is spin one, its two circular polarisations are both null, and the stratum is blind to the dual.
+
+## The Two Halves of the Sector
+
+**Hermitian ($\mathbb{B}_{\Psi}$).** $B^2=-|\vec q|^2$ forces $\vec q=0$, and $N=0$ then forces $q_t=0$: the origin is the only Hermitian nilpotent.
+
+**Anti-Hermitian ($\mathbb{B}_{\Phi}$).** $B^2=|\vec r|^2$ forces $\vec r=0$, and $N=0$ then forces $r_t=0$: the origin is the only anti-Hermitian nilpotent. Every non-zero nilpotent is mixed.
+
+Multiplication by $i$ fixes the origin and preserves the sector: $N(i\tilde Q)=-N(\tilde Q)$, $B^2(i\tilde Q)=-B^2(\tilde Q)$.
+
+**The two slices.** The material share of the sector is the origin alone, and so is the informational share.
 
 ## What the Article Does Not Claim
 

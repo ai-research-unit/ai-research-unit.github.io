@@ -1,6 +1,6 @@
-# __The Partition: Two Invariants and Four Regimes__
+# __Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes__
 
-----> <a href="../articles_physics_simplified/the-partition-two-invariants-and-four-regimes_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
@@ -48,7 +48,7 @@ Nothing below is a model of a particle. The four regimes are cut on the algebra 
 
 The relations article comes first, because it owns the partition, the independence and the three invariants. The unipotent product comes second, because it owns the one theorem about moving between the regimes. The sector articles come third, one row for each regime, because the regime paragraphs of this entry are their summaries and not their proofs.
 
-## The Results in Brief
+## The Two Conditions in One Quadratic
 
 ### The Two Predicates
 
@@ -71,123 +71,6 @@ $$
 $$
 
 The partition is by truth values, so it is exhaustive by construction and needs no theorem. What needs a theorem is that the four truth values are four degeneration patterns of one quadratic, and that the two cones have the arrangement stated.
-
-### The Four Regimes, in Brief
-
-The characteristic polynomial reads both predicates at once.
-
-$$
-p_{\tilde Q}(X)=X^{2}-2Q_tX+N,\qquad \operatorname{disc}p_{\tilde Q}=-4B^{2},\qquad \eta_{\pm}=Q_t\pm iB .
-$$
-
-The norm is the constant term and the vector square is the discriminant. So $N=0$ is a root at zero and $B^{2}=0$ is a double root, and the four regimes are the four patterns a quadratic can show.
-
-| regime | conditions | spectrum | the element | name |
-| --- | --- | --- | --- | --- |
-| $\Sigma_{11}$ | $N\neq0$, $B^{2}\neq0$ | two distinct non-zero roots | an invertible element with two modes | mass in motion |
-| $\Sigma_{10}$ | $N\neq0$, $B^{2}=0$ | a double non-zero root | an invertible element with one mode | the rest frame and the exceptional point |
-| $\Sigma_{01}$ | $N=0$, $B^{2}\neq0$ | two distinct roots, one at zero | a zero divisor with two modes | the light ray |
-| $\Sigma_{00}$ | $N=0$, $B^{2}=0$ | a double root at zero | a zero divisor with one mode | the vacuum and the nilpotent ladder |
-
-
-
-There is a second set of names on the same four rows, mathematical rather than physical, and it reads the partition from the side of the power of an element: $\Sigma_{11}$ is the **apotent** sector, $\Sigma_{01}$ the **scaled idempotent** one, $\Sigma_{10}$ the **scaled unipotent** one, and $\Sigma_{00}$ the **nilpotent** one. The two vocabularies are two readings of one table and not two classifications; the definitions are in *The N-Regular, Spectrally Regular Sector: Apotent Elements*, §*The Name: Potent and Apotent*.
-
-### Independence, in Brief
-
-Neither cone contains the other, and two witnesses settle it.
-
-$$
-e_t+i\vec e_x\in\Sigma_{01}\quad(N=0,\ B^{2}=-1),\qquad
-e_t+\vec e_x+i\vec e_y\in\Sigma_{10}\quad(N=1,\ B^{2}=0).
-$$
-
-The first is null with a full eigenbasis and the second is invertible with none. The eigenvalues of the first are $0$ and $2$. The minimal polynomial of the second is $(X-1)^{2}$.
-
-The two conditions are also functionally independent, and that is a statement about gradients. With coordinates $(Q_t,Q_x,Q_y,Q_z)$,
-
-$$
-\vec\nabla_\Phi N=2(Q_t,Q_x,Q_y,Q_z),\qquad \vec\nabla_\Phi B^{2}=2(0,Q_x,Q_y,Q_z),
-$$
-
-and the two are proportional only where $Q_t=0$, or where the vector part vanishes. So the map $\tilde Q\mapsto(N,B^{2})$ has rank two except on the hyperplane $Q_t=0$ and on the scalar line, and it has rank one on those two sets.
-
-### Where the Walls Meet
-
-The intersection of the two cones is the set of square-zero elements.
-
-$$
-\mathcal N\cap\mathcal S=\{\tilde Q:\tilde Q^{2}=0\}=\{Q_t=0,\ \vec Q^{2}=0\}.
-$$
-
-On that set, and only there, the two gradients are equal. The cones are therefore tangent along the nilpotent cone away from the origin, and both are singular at the origin, where the gradients vanish.
-
-The coincidence is exact and not an accident. A square-zero element has $Q_t=0$, so the scalar coordinate is absent from both invariants, and the two invariants become the same function of the vector part.
-
-### The Chain of Invariants, in Brief
-
-Three invariants separate three different numbers of types.
-
-| invariant | data | number of types | what the types are |
-| --- | --- | --- | --- |
-| norm | $N$ | $2$ | the invertibles and the null cone |
-| characteristic polynomial | $(2Q_t,N)$ | $4$ | the four regimes |
-| minimal polynomial | $m_{\tilde Q}$ | $6$ | the six strata |
-
-The count is of degeneration patterns and not of values. The norm forgets the trace, the characteristic polynomial forgets the defect, and the minimal polynomial forgets nothing.
-
-The six strata are the four regimes with two of them split. The regime $\Sigma_{10}$ splits into the punctured scalar line and the Jordan part, and the regime $\Sigma_{00}$ splits into the origin and the non-zero nilpotents.
-
-### The Two Decompositions, in Brief
-
-One decomposition follows the discriminant and the other follows the norm.
-
-| stratum | two-term spectral decomposition | modulus-unit polar decomposition |
-| --- | --- | --- |
-| $\Sigma_{11}$ | two terms, unique | yes |
-| the punctured scalar line | one term | yes |
-| the Jordan part | none | yes |
-| $\Sigma_{01}$ | two terms, unique | no |
-| the origin | one term | no |
-| the non-zero nilpotents | none | no |
-
-The two failures sit in opposite mixed regimes. The Jordan part is invertible with no eigenbasis. A null element with two modes is a zero divisor with no polar decomposition. Neither failure implies the other.
-
-### The Two Operators, in Brief
-
-Two operators attached to one element have their singular loci exactly on the two cones.
-
-$$
-L_{\tilde Q}(\tilde X)=\tilde Q\tilde X,\qquad
-\mathrm{Sd}_{\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{*},\qquad
-\mathrm{ad}_{\tilde Q}(\tilde X)=\tilde Q\tilde X-\tilde X\tilde Q .
-$$
-
-| operator | locus | value on the locus |
-| --- | --- | --- |
-| $L_{\tilde Q}$ | the null cone | rank $2$ off the origin, $0$ at the origin |
-| $\mathrm{Sd}_{\tilde Q}$ | the null cone | rank $1$ off the origin, $0$ at the origin |
-| $\mathrm{ad}_{\tilde Q}$ | the spectral-degenerate cone | zero on the scalar line, of index $3$ elsewhere |
-
-**The sandwich is singular exactly on the norm cone and the derivation is nilpotent exactly on the discriminant cone.** Each operator therefore measures one predicate and is blind to the other, and the pair of them is a second reading of the partition.
-
-### Two Unipotent Motions, in Brief
-
-The product of two unipotents leaves its regime, and its type is decided by one number.
-
-$$
-T=U_+U_-,\qquad U_{\pm}=e_t+\vec\Pi_{\mathrm{nil},\pm},\qquad \vec\Pi_{\mathrm{nil},\pm}^{2}=0,\qquad s=\vec\Pi_{\mathrm{nil},+}\cdot\vec\Pi_{\mathrm{nil},-},
-$$
-
-$$
-Q_t(T)=1-s,\qquad B^{2}(T)=1-Q_t^{2}=s(2-s),\qquad N(T)=1 .
-$$
-
-**The product is regular except at $s=0$ and $s=2$.** It is elliptic on the interval $0<s<2$, hyperbolic outside it, and defective at the two endpoints.
-
-The interval is the whole content of the theorem, and the sign of $s$ is not the criterion. A positive pairing gives the elliptic type on $(0,2)$ and the hyperbolic type on $(2,\infty)$.
-
-## The Two Invariants
 
 ### The Norm and the Causal Sign
 
@@ -225,24 +108,24 @@ so $B^{2}=0$ is $\vec p=0$. The second predicate is motion: a real four-momentum
 
 The two invariants are of different kinds, and that is why four regimes exist. The norm is multiplicative and its zero set is closed under products. The vector square is not multiplicative and its zero set is not stable under products. One condition is about the group and the other about the spectrum, and a group condition and a spectral condition do not determine each other.
 
-### The Material Slice
+## The Four Sectors
 
-The four regimes are cut on the complex algebra, and a real four-momentum occupies a four-dimensional slice of it. The slice meets all four regimes, and it meets two of them in a set of lower dimension than the regime itself.
+### The Four Sectors, in Brief
 
-| regime | on the material slice | condition |
-| --- | --- | --- |
-| $\Sigma_{11}$ | a timelike or spacelike momentum with $\vec p\neq0$ | $p_0^{2}\neq\lvert\vec p\rvert^{2}$ and $\vec p\neq0$ |
-| $\Sigma_{10}$ | the rest line only | $\vec p=0$ and $p_0\neq0$ |
-| $\Sigma_{01}$ | the light cone without its apex | $p_0^{2}=\lvert\vec p\rvert^{2}$ and $\vec p\neq0$ |
-| $\Sigma_{00}$ | the origin only | $p_0=0$ and $\vec p=0$ |
+The characteristic polynomial reads both predicates at once.
 
-On the slice the four cells have real dimensions $4$, $3$, $1$ and $0$, against $8$, $6$, $6$ and $4$ on the algebra; the count on each slice, and the reading of the two predicates on each, are [The Four Sectors on the Two Indefinite Slices](the-four-sectors-on-the-two-indefinite-slices-dimensions-mass-and-purity.html).
+$$
+p_{\tilde Q}(X)=X^{2}-2Q_tX+N,\qquad \operatorname{disc}p_{\tilde Q}=-4B^{2},\qquad \eta_{\pm}=Q_t\pm iB .
+$$
 
-The Jordan part of $\Sigma_{10}$ is empty for matter. A real spatial vector has $B^{2}=\lvert\vec p\rvert^{2}$, a sum of three real squares, so it is isotropic only when it vanishes, and then there is no nilpotent part. The exceptional point of that regime is a property of the complexified algebra.
+The norm is the constant term and the vector square is the discriminant. So $N=0$ is a root at zero and $B^{2}=0$ is a double root, and the four regimes are the four patterns a quadratic can show.
 
-The same is true of the nilpotent ladder. The non-zero nilpotents of $\Sigma_{00}$ are complex isotropic vectors, and no real four-momentum is one. The material share of the fourth regime is the single origin.
-
-## The Four Regimes
+| regime | conditions | spectrum | the element | name |
+| --- | --- | --- | --- | --- |
+| $\Sigma_{11}$ | $N\neq0$, $B^{2}\neq0$ | two distinct non-zero roots | an invertible element with two modes | mass in motion |
+| $\Sigma_{10}$ | $N\neq0$, $B^{2}=0$ | a double non-zero root | an invertible element with one mode | the rest frame and the exceptional point |
+| $\Sigma_{01}$ | $N=0$, $B^{2}\neq0$ | two distinct roots, one at zero | a zero divisor with two modes | the light ray |
+| $\Sigma_{00}$ | $N=0$, $B^{2}=0$ | a double root at zero | a zero divisor with one mode | the vacuum and the nilpotent ladder |
 
 The four regimes are stated here as one table and one paragraph each. The proofs are in the four sector articles. This section states what the table says and where the names come from.
 
@@ -297,7 +180,26 @@ Off the origin the element is a pure nilpotent, and the origin is the only semis
 
 The physical name is the vacuum together with its nilpotent ladder. The origin is the unique element with zero momentum and zero scale. The nilpotents are the one-site ladder: two of them with anticommutator $e_t$ produce orthogonal idempotents, which are null elements of the previous regime.
 
-## Independence
+## Independence of the Two Cones
+
+### Independence of the Two Cones, in Brief
+
+Neither cone contains the other, and two witnesses settle it.
+
+$$
+e_t+i\vec e_x\in\Sigma_{01}\quad(N=0,\ B^{2}=-1),\qquad
+e_t+\vec e_x+i\vec e_y\in\Sigma_{10}\quad(N=1,\ B^{2}=0).
+$$
+
+The first is null with a full eigenbasis and the second is invertible with none. The eigenvalues of the first are $0$ and $2$. The minimal polynomial of the second is $(X-1)^{2}$.
+
+The two conditions are also functionally independent, and that is a statement about gradients. With coordinates $(Q_t,Q_x,Q_y,Q_z)$,
+
+$$
+\vec\nabla_\Phi N=2(Q_t,Q_x,Q_y,Q_z),\qquad \vec\nabla_\Phi B^{2}=2(0,Q_x,Q_y,Q_z),
+$$
+
+and the two are proportional only where $Q_t=0$, or where the vector part vanishes. So the map $\tilde Q\mapsto(N,B^{2})$ has rank two except on the hyperplane $Q_t=0$ and on the scalar line, and it has rank one on those two sets.
 
 **The two conditions are independent in the strong sense: neither cone contains the other.**
 
@@ -317,11 +219,23 @@ $$
 (e_t+i\vec e_x)(e_t-i\vec e_x)=0 .
 $$
 
-So the null cone is stable under products and the light-ray regime is not. The product of two elements of $\Sigma_{01}$ has norm zero and lies in $\Sigma_{01}$ or in $\Sigma_{00}$, and both outcomes occur. The vector square has no such stability: two elements of $\Sigma_{10}$ can compose into $\Sigma_{11}$, which is the theorem of §*Two Unipotent Motions*.
+So the null cone is stable under products and the light-ray regime is not. The product of two elements of $\Sigma_{01}$ has norm zero and lies in $\Sigma_{01}$ or in $\Sigma_{00}$, and both outcomes occur. The vector square has no such stability: two elements of $\Sigma_{10}$ can compose into $\Sigma_{11}$, which is the theorem of [The Product of Two Unipotent Elements and Its Spectrum: Two Unipotent Motions](the-product-of-two-unipotent-elements-and-its-spectrum.html), §*Two Unipotent Motions in the Physics Reading*.
 
 The zero product is worth stating as its own fact. The two factors are null, non-zero, and their product vanishes. A semigroup with such pairs is a semigroup with annihilators, and the annihilator of a null element is another null element of the opposite phase.
 
-## Where the Two Walls Meet
+## The Four Sectors Compared
+
+### Where the Walls Meet
+
+The intersection of the two cones is the set of square-zero elements.
+
+$$
+\mathcal N\cap\mathcal S=\{\tilde Q:\tilde Q^{2}=0\}=\{Q_t=0,\ \vec Q^{2}=0\}.
+$$
+
+On that set, and only there, the two gradients are equal. The cones are therefore tangent along the nilpotent cone away from the origin, and both are singular at the origin, where the gradients vanish.
+
+The coincidence is exact and not an accident. A square-zero element has $Q_t=0$, so the scalar coordinate is absent from both invariants, and the two invariants become the same function of the vector part.
 
 **The intersection of the two cones is the square-zero set, and the identification is exact in both directions.**
 
@@ -349,7 +263,25 @@ Tangency is a statement about first order, and it has a reading. At a square-zer
 
 The intersection is not a fifth regime. It is the doubly degenerate regime, and it is exactly the set on which both predicates are false. What the tangency adds is that the two walls are not in general position there: the arrangement has a stratum on which the two defining equations are dependent.
 
+## The Four Names
+
+The four regimes carry two families of names: the physical names read as kinematic situations, and the mathematical names read as the power of an element. The naming table and its reading are carried by [Potency, the N Norm and Spectral Regularity and Degeneracy](potency-the-n-norm-and-spectral-regularity-and-degeneracy.html), §*The Four Names*.
+
 ## The Chain of Invariants
+
+### The Chain of Invariants, in Brief
+
+Three invariants separate three different numbers of types.
+
+| invariant | data | number of types | what the types are |
+| --- | --- | --- | --- |
+| norm | $N$ | $2$ | the invertibles and the null cone |
+| characteristic polynomial | $(2Q_t,N)$ | $4$ | the four regimes |
+| minimal polynomial | $m_{\tilde Q}$ | $6$ | the six strata |
+
+The count is of degeneration patterns and not of values. The norm forgets the trace, the characteristic polynomial forgets the defect, and the minimal polynomial forgets nothing.
+
+The six strata are the four regimes with two of them split. The regime $\Sigma_{10}$ splits into the punctured scalar line and the Jordan part, and the regime $\Sigma_{00}$ splits into the origin and the non-zero nilpotents.
 
 Three invariants, three counts, and each is a function of the one above it.
 
@@ -375,6 +307,21 @@ The chain also fixes what the partition is not. A finer classification exists, b
 
 ## The Two Decompositions
 
+### The Two Decompositions, in Brief
+
+One decomposition follows the discriminant and the other follows the norm.
+
+| stratum | two-term spectral decomposition | modulus-unit polar decomposition |
+| --- | --- | --- |
+| $\Sigma_{11}$ | two terms, unique | yes |
+| the punctured scalar line | one term | yes |
+| the Jordan part | none | yes |
+| $\Sigma_{01}$ | two terms, unique | no |
+| the origin | one term | no |
+| the non-zero nilpotents | none | no |
+
+The two failures sit in opposite mixed regimes. The Jordan part is invertible with no eigenbasis. A null element with two modes is a zero divisor with no polar decomposition. Neither failure implies the other.
+
 **The spectral decomposition follows the discriminant and the polar decomposition follows the norm.**
 
 The spectral side. On $\Sigma_{11}$ and on $\Sigma_{01}$ there is a unique writing $\tilde Q=\eta_{+}\tilde\Pi_{\mathrm{id},+}+\eta_{-}\tilde\Pi_{\mathrm{id},-}$ with orthogonal idempotents summing to $e_t$, and the idempotents are
@@ -391,7 +338,25 @@ The two failures are in opposite mixed regimes. The Jordan part is invertible wi
 
 Neither failure is a defect of the element. Each is a defect of a description relative to a condition. The element exists in both cases; what does not exist is the coordinate system that the description assumes.
 
-## The Two Operators
+## The Two Operator Loci
+
+### The Two Operator Loci, in Brief
+
+Two operators attached to one element have their singular loci exactly on the two cones.
+
+$$
+L_{\tilde Q}(\tilde X)=\tilde Q\tilde X,\qquad
+\mathrm{Sd}_{\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{*},\qquad
+\mathrm{ad}_{\tilde Q}(\tilde X)=\tilde Q\tilde X-\tilde X\tilde Q .
+$$
+
+| operator | locus | value on the locus |
+| --- | --- | --- |
+| $L_{\tilde Q}$ | the null cone | rank $2$ off the origin, $0$ at the origin |
+| $\mathrm{Sd}_{\tilde Q}$ | the null cone | rank $1$ off the origin, $0$ at the origin |
+| $\mathrm{ad}_{\tilde Q}$ | the spectral-degenerate cone | zero on the scalar line, of index $3$ elsewhere |
+
+**The sandwich is singular exactly on the norm cone and the derivation is nilpotent exactly on the discriminant cone.** Each operator therefore measures one predicate and is blind to the other, and the pair of them is a second reading of the partition.
 
 Two operators read the two cones, and a third reads the strata.
 
@@ -423,72 +388,28 @@ $$
 
 so the operator whose singularity marks the massless wall is the operator that measures the amplitude.
 
-## Two Unipotent Motions
+## The Material Slice
 
-A unipotent is $U=e_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}$ a non-zero pure nilpotent: a unit of norm one, with the double eigenvalue $1$ and no eigenbasis. It is the shear of the algebra, and it lies in one of the two strata of the spectral wall.
+The four regimes are cut on the complex algebra, and a real four-momentum occupies a four-dimensional slice of it. The slice meets all four regimes, and it meets two of them in a set of lower dimension than the regime itself.
 
-The product of two of them stays in the norm-one slice and leaves the wall.
+| regime | on the material slice | condition |
+| --- | --- | --- |
+| $\Sigma_{11}$ | a timelike or spacelike momentum with $\vec p\neq0$ | $p_0^{2}\neq\lvert\vec p\rvert^{2}$ and $\vec p\neq0$ |
+| $\Sigma_{10}$ | the rest line only | $\vec p=0$ and $p_0\neq0$ |
+| $\Sigma_{01}$ | the light cone without its apex | $p_0^{2}=\lvert\vec p\rvert^{2}$ and $\vec p\neq0$ |
+| $\Sigma_{00}$ | the origin only | $p_0=0$ and $\vec p=0$ |
 
-$$
-T=U_+U_-=e_t+\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}+\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-},\qquad \operatorname{Tr}T=2+t,\qquad \det T=1,
-$$
+On the slice the four cells have real dimensions $4$, $3$, $1$ and $0$, against $8$, $6$, $6$ and $4$ on the algebra; the count on each slice, and the reading of the two predicates on each, are [The Four Sectors on the Two Indefinite Slices](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices.html).
 
-$$
-p_T(\eta)=\eta^{2}-(2+t)\eta+1,\qquad t=2\,\mathrm{Sc}(\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-})=-2s,\qquad s=\vec\Pi_{\mathrm{nil},+}\cdot\vec\Pi_{\mathrm{nil},-} .
-$$
+The Jordan part of $\Sigma_{10}$ is empty for matter. A real spatial vector has $B^{2}=\lvert\vec p\rvert^{2}$, a sum of three real squares, so it is isotropic only when it vanishes, and then there is no nilpotent part. The exceptional point of that regime is a property of the complexified algebra.
 
-So the product is described by one complex number, and the criterion is one equation.
+The same is true of the nilpotent ladder. The non-zero nilpotents of $\Sigma_{00}$ are complex isotropic vectors, and no real four-momentum is one. The material share of the fourth regime is the single origin.
 
-$$
-Q_t(T)=1+\frac{t}{2}=1-s,\qquad B^{2}(T)=-\frac{t(t+4)}{4}=s(2-s).
-$$
+## The Informational Slice
 
-The product is regular exactly when $s\notin\{0,2\}$. At $s=0$ the single eigenvalue is $1$: the product is $e_t$ when $\vec\Pi_{\mathrm{nil},-}=-\vec\Pi_{\mathrm{nil},+}$ and a non-trivial unipotent otherwise. At $s=2$ the single eigenvalue is $-1$ and the product is $-e_t$ times a non-trivial unipotent. The element $-e_t$ itself cannot occur, because a unipotent has scalar part one.
+In the Hermitian sector $\mathbb{B}_{\Psi}$ the element is $\tilde Q=q_t e_t+i\vec q$, so $N=q_t^2-|\vec q|^2$ and $B^2=-|\vec q|^2$. The four regimes are cut on the slice in the same way as on the algebra: $\Sigma_{11}$ is $|\vec q|\neq0$ and $q_t^2\neq|\vec q|^2$; $\Sigma_{10}$ is the scalar line $\vec q=0$, $q_t\neq0$; $\Sigma_{01}$ is the null cone $q_t\neq0$, $|\vec q|=|q_t|$; and $\Sigma_{00}$ is the origin alone. The informational reading of $\Sigma_{01}$ is the pure state $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t\pm i\vec q/|\vec q|)$; the informational reading of $\Sigma_{00}$ is empty away from the origin.
 
-On the regular set the type is decided by the interval and not by the sign.
-
-| $s$ | spectrum | type | name |
-| --- | --- | --- | --- |
-| $0<s<2$, real | non-real conjugates on the unit circle | elliptic | a rotation |
-| $s<0$ or $s>2$, real | real and reciprocal; positive for $s<0$, negative for $s>2$ | hyperbolic | a boost, with a central $-1$ in the second case |
-| $s$ not real | non-real and reciprocal, moduli not one | neither | a complex motion |
-| $s=0$ | $\{1\}$ | degenerate | the identity or a shear |
-| $s=2$ | $\{-1\}$ | degenerate | minus a shear |
-
-The warning is worth a sentence of its own. A positive pairing does not mean the elliptic type: $s\in(0,2)$ is elliptic and $s\in(2,\infty)$ is hyperbolic, and both are positive. The criterion is the sign of $s(2-s)$, which is the sign of the vector square of the product on the real line.
-
-### The Two Worked Cases
-
-Two pairings of the same nilpotent give the two regular types.
-
-$$
-\vec\Pi_{\mathrm{nil},+}=\frac{i}{2}\vec e_x-\frac{1}{2}\vec e_y,\qquad
-\vec\Pi_{\mathrm{nil},-}=-\frac{i}{2}\vec e_x-\frac{1}{2}\vec e_y,\qquad s=\frac{1}{2} .
-$$
-
-Both are pure nilpotents, the pairing is one half, and the product is
-
-$$
-T=\frac{1}{2}e_t-\vec e_y-\frac{i}{2}\vec e_z,\qquad Q_t=\frac{1}{2},\qquad B^{2}=\frac{3}{4},\qquad \eta_{\pm}=e^{\pm i\pi/3},
-$$
-
-which is elliptic: the eigenvalues are the sixth roots of unity.
-
-Replacing the second nilpotent by its negative gives the other type.
-
-$$
-\vec\Pi_{\mathrm{nil},-}\mapsto-\vec\Pi_{\mathrm{nil},-},\qquad s=-\frac{1}{2},\qquad Q_t=\frac{3}{2},\qquad B^{2}=-\frac{5}{4},\qquad \eta_{\pm}=\frac{3\pm\sqrt{5}}{2},
-$$
-
-which is hyperbolic: real, reciprocal and positive. The two products differ only in the pairing of the two nilpotent parts, and that difference is the difference between a rotation and a boost.
-
-### The Image Theorem
-
-Every element of the norm-one group except $-e_t$ is a product of two non-trivial unipotents, and every invertible element is a central scalar times an element of the norm-one slice.
-
-The mechanism is visible in the invariants. On the slice $B^{2}=1-Q_t^{2}$, so the two invariants of a norm-one element are not independent: prescribing $Q_t$ prescribes $B^{2}$. The product law has $Q_t=1-s$ and $B^{2}=s(2-s)$, which is the same relation, so $s=1-Q_t$ reproduces both invariants. The single value that fails is $s=2$, that is $Q_t=-1$, and it fails because $B^{2}=0$ there and the product is defective.
-
-So the shear set generates the group except at one point. The exception is the element that squares to $-e_t$: the central element that represents the full turn in the double cover.
+In the anti-Hermitian sector $\mathbb{B}_{\Phi}$ the element is $\tilde Q=i r_t e_t+\vec r$, so $N=|\vec r|^2-r_t^2$ and $B^2=|\vec r|^2$. The same four cases read with the real and imaginary roles exchanged, and the identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ show that multiplication by $i$ preserves each regime and swaps the two halves.
 
 ## The Interpretations
 
@@ -503,18 +424,6 @@ The physical interpretation is that mass and motion are independent attributes o
 The reading is structural and it stops at the surface. The two forms are fixed by the algebra and not chosen. No coefficient in them is free, so the independence is a property of the quaternion multiplication and not of a modelling decision.
 
 The boundary. Independence of two predicates is not statistical independence and not causal independence. Nothing here says that a process changes the mass without changing the momentum. It says that the two conditions on an element are logically independent.
-
-### I.10.b — The Four Names Are the Four Answers
-
-Read: the table of §*The Four Regimes*, whose last column names each class after the part of it that matter reaches.
-
-A name is a compression of a regime, and it must be recoverable from the algebra. Mass in motion is invertible with two modes on a timelike or spacelike momentum with a non-zero spatial part. The rest frame is the semisimple face of the invertibles with one mode. The light ray is a null element with two modes and one vanishing eigenvalue. The vacuum is the square-zero set, of which matter reaches only the origin.
-
-The physical interpretation is that the four regimes are the four kinematic situations of a four-momentum, extended to the complex algebra. There is no fifth situation, because a quadratic has only four degeneration patterns: two distinct non-zero roots, a double non-zero root, two distinct roots with one at zero, and a double root at zero.
-
-The extension is what makes the table worth stating. Two of the four regimes contain objects that no real momentum reaches: the Jordan part of the second and the nilpotents of the fourth. The table is the complexification of a kinematic classification, and the extra points are the price of working in an algebra that is closed under its operations.
-
-The boundary. The names are names of regimes and not of particles. A regime is a set of elements, and nothing in the algebra counts them.
 
 ### I.10.c — The Generic Element Is Doubly Regular
 
@@ -731,8 +640,8 @@ The three statements to carry away are these. The partition is by two independen
 
 ## Further Reading
 
-In the mathematics corpus. [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) owns what this entry states: the four sectors, the independence of the two cones, the nilpotent intersection, the tangency, the comparison of the sectors, the chain of invariants, the two decompositions and the two operator loci. [The Product of Two Unipotent Elements and Its Spectrum](../articles_maths/the-product-of-two-unipotent-elements-and-its-spectrum.html) owns the product law, the criterion, the three regular types and the image theorem, and it is the article to consult for the proofs of §*Two Unipotent Motions*. The four regimes are proved one to an article: [The N-Regular, Spectrally Regular Sector: Apotent Elements](../articles_maths/the-n-regular-spectrally-regular-sector-apotent-elements.html), [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](../articles_maths/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](../articles_maths/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html) and [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](../articles_maths/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html). The spectrum and the cone are [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html); the two bases are [The Eigenbasis of a Spectrally Regular Biquaternion](../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html) and [The Jordan Basis of a Spectrally Degenerate Biquaternion](../articles_maths/the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html); the two decompositions are [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) and its degenerate counterpart; the ranks and the annihilators are [The Four General Products and Their Relations over the Biquaternion Algebra](../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html).
+In the mathematics corpus. [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) owns what this entry states: the four sectors, the independence of the two cones, the nilpotent intersection, the tangency, the comparison of the sectors, the chain of invariants, the two decompositions and the two operator loci. [The Product of Two Unipotent Elements and Its Spectrum](../articles_maths/the-product-of-two-unipotent-elements-and-its-spectrum.html) owns the product law, the criterion, the three regular types and the image theorem, and it is the article to consult for the proofs of [The Product of Two Unipotent Elements and Its Spectrum: Two Unipotent Motions](the-product-of-two-unipotent-elements-and-its-spectrum.html), §*Two Unipotent Motions in the Physics Reading*. The four regimes are proved one to an article: [The N-Regular, Spectrally Regular Sector: Apotent Elements](../articles_maths/the-n-regular-spectrally-regular-sector-apotent-elements.html), [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](../articles_maths/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](../articles_maths/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html) and [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](../articles_maths/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html). The spectrum and the cone are [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html); the two bases are [The Eigenbasis of a Spectrally Regular Biquaternion](../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html) and [The Jordan Basis of a Spectrally Degenerate Biquaternion](../articles_maths/the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html); the two decompositions are [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) and its degenerate counterpart; the ranks and the annihilators are [The Four General Products and Their Relations over the Biquaternion Algebra](../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html).
 
-In this category. [The Element: the Six Subspaces and the Two Ledgers](the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html) supplies the coordinates in which the two invariants are written. [The Four Forms and the Four Norms](the-four-forms-and-the-four-norms.html) supplies the four measures and the proof that only the quaternionic one is multiplicative, which is why the first predicate is a group condition. [The Four Products: Composition, Probability, Causality and the Indefinite Form](the-four-products-composition-probability-causality-and-the-indefinite-form.html) supplies the products whose scalar parts the measures are. [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html) supplies the eigenvalues, the discriminant and the reading of $B$ as half the gap. [The H Norm: Amplitude and Frame](the-h-norm-amplitude-and-frame.html) supplies the weight that the sandwich reproduces at the identity. [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html) is the entry before this one and supplies the norm, its cone and its two strata. The four entries that follow read the four regimes one to an article: *Mass in Motion: The Region of Both Invariants*, *The Rest Frame and the Exceptional Point*, *The Massless Regime* and *The Vacuum and the Nilpotent Ladder*. [The Four Sectors on the Two Indefinite Slices](the-four-sectors-on-the-two-indefinite-slices-dimensions-mass-and-purity.html) restricts the table to both indefinite slices and counts the four cells there.
+In this category. [The Element: the Six Subspaces and the Two Ledgers](the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html) supplies the coordinates in which the two invariants are written. [The Four Forms and the Four Norms](the-four-forms-and-the-four-norms.html) supplies the four measures and the proof that only the quaternionic one is multiplicative, which is why the first predicate is a group condition. [The Four Products: Composition, Probability, Causality and the Indefinite Form](the-four-products-composition-probability-causality-and-the-indefinite-form.html) supplies the products whose scalar parts the measures are. [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html) supplies the eigenvalues, the discriminant and the reading of $B$ as half the gap. [The H Norm: Amplitude and Frame](the-h-norm-amplitude-and-frame.html) supplies the weight that the sandwich reproduces at the identity. [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html) is the entry before this one and supplies the norm, its cone and its two strata. The four entries that follow read the four regimes one to an article: *Mass in Motion: The Region of Both Invariants*, *The Rest Frame and the Exceptional Point*, *The Massless Regime* and *The Vacuum and the Nilpotent Ladder*. [The Four Sectors on the Two Indefinite Slices](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices.html) restricts the table to both indefinite slices and counts the four cells there.
 
-The sources of this entry. [Rotor, Spin, Pair and Carrier: A Survey of the Closure Block](rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html) states the reach of the three carriers, which this entry uses for the four regimes. [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html) reads the second predicate as the two modes and the stopped clock. [Mass in Motion: The Region of Both Invariants](the-region-of-mass-in-motion.html), [The Rest Frame and the Exceptional Point](the-rest-frame-and-the-exceptional-point.html), [The Massless Regime](the-massless-regime.html) and [The Vacuum and the Nilpotent Ladder](the-vacuum-and-the-nilpotent-ladder.html) take the four regimes one each. [The Group of Invertibles, the Cone and the Orders](the-group-of-invertibles-the-cone-and-the-orders.html) places the massless content on the first cone. [Norm and Pairing Conventions](norm-and-pairing-conventions.html) fixes the letters and the inertias.
+The sources of this entry. [Rotor, Spin, Pair and Carrier: A Survey of the Closure Block](rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html) states the reach of the three carriers, which this entry uses for the four regimes. [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html) reads the second predicate as the two modes and the stopped clock. [The N-Regular, Spectrally Regular Sector: Apotent Elements (mass in motion)](the-n-regular-spectrally-regular-sector-apotent-elements.html), [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (the rest frame and the exceptional point)](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime)](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html) and [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (the vacuum and the ladder)](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html) take the four regimes one each. [Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html) places the massless content on the first cone. [Norm and Pairing Conventions](norm-and-pairing-conventions.html) fixes the letters and the inertias.

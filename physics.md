@@ -147,7 +147,6 @@
      `## Information Theory` for the classical/asymptotic/thermodynamic background; the articles here
      adapt and interpret them. **No mathematics article depends on this category.** -->
 
-
 ### The Operational Core: States, Channels and Measurements
 
 <!-- the single-system and map-level core: the operational lead, states and relative entropy, channels, and measurements with effects, decoherence and Gleason. -->
@@ -157,7 +156,6 @@
 <a href="articles_physics/quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier.html">Quantum Foundations in the Biquaternion Framework: The Operational Core and the Frontier</a>
 <!-- the layer between the arena and the model: the state space, observables, the structural form of the Born weight, evolution by the $*$-unitary congruence, measurement and composition, each read off the algebra; the frontier table axiom → algebra object → theorem / correspondence / postulate; the frontier with Relativity and with the Generic Model; the detailed one-system derivation is in Relativity and is cited, not repeated. -->
 
-
 <!-- adaptation of the mathematics *Biquaternion Information Theory: States, Entropy and Relative Entropy*: states in $\mathbb{B}_\Psi$ normalised by $2\,\mathrm{Sc}(\tilde\rho)=1$, purity and the biquaternion norm, von Neumann entropy, Umegaki relative entropy and data processing. -->
 
 <a href="articles_physics/von-neumann-entropy-and-the-biquaternion-norm.html">Von Neumann Entropy and the Biquaternion Norm</a>
@@ -166,7 +164,6 @@
 <a href="articles_physics/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework.html">Quantum Relative Entropy and Data Processing in the Biquaternion Framework</a>
 <!-- the Umegaki relative entropy on $\mathbb{B}_{\Psi}$ and its tensor powers; nonnegativity; monotonicity under CPTP maps; conditional entropy and mutual information; the diagonal Shannon specialization; the mutual information as the upper term of the discord. -->
 
-
 <!-- adaptation of the mathematics *Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy*: completely positive trace-preserving maps, Kraus and Choi data, Stinespring dilation, unitality and the dichotomy. -->
 
 <a href="articles_physics/quantum-channels-and-the-reversible-irreversible-dichotomy.html">Quantum Channels and the Reversible/Irreversible Dichotomy</a>
@@ -174,7 +171,6 @@
 
 <a href="articles_physics/covariant-qubit-channels.html">Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank</a>
 <!-- This article closes the structural account. Three of its ingredients are already proved elsewhere in the corpus, and it uses them without re-deriving them. Unitality is the algebraic fixing of the centre, so that a unital map leaves the maximally mixed state where it is. Non-invertibility is the only route across the level sets of the quaternionic norm, so that no reversible motion is a thermal motion. And the semigroup law along the thermal path holds exactly, because its parameter multiplies rather than adds. -->
-
 
 <!-- adaptation of the mathematics *Biquaternion Measurements: POVMs, Effects and the Positive Cone*, with the effect algebra and orthomodular lattice: effects, POVMs, instruments, backaction and decoherence. -->
 
@@ -189,7 +185,6 @@
 
 <a href="articles_physics/effect-algebras-orthomodular-lattices-and-glesons-theorem-in-biquaternionic-form.html">Effect Algebras, Orthomodular Lattices and Gleason's Theorem in Biquaternionic Form</a>
 <!-- the effect algebra of $\mathbb{B}_{\Psi}$; the orthomodular lattice of projections; states and sharp states; Gleason's theorem for $d\ge3$ and the $d=2$ exception; the Peres–Mermin magic-square set on the two-factor $d=4$ algebra; why contextuality begins with two factors. -->
-
 
 ### Multi-Qubit Biquaternion Universe Quantum Foundations
 
@@ -221,12 +216,10 @@
 <a href="articles_physics/the-modes-are-the-factors-of-a-multi-qubit-register.html">The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register</a>
 <!-- one copy of $\mathbb{B}$ per point and the fibre is not $TM$; the site label is a direct-summand label and not a tensor factor; $\dim\Lambda W=4^{N}$ against the single-occupancy sector $2^{N}$; the table at $N=1000$: $2^{2000}$, $2^{1000}$, $\binom{2000}{1000}$; exclusion is the antisymmetry of $\Lambda W$ (each mode $0$ or $1$), and the projector $N_i(2-N_i)$ is the separate constraint that selects the sector; inner-automorphism gluing and holonomy as frame; the type-$\mathrm{III}_{1}$ obstruction and the cutoff. -->
 
-
 <!-- adaptation of the mathematics *Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound*. -->
 
 <a href="articles_physics/entropy-inequalities-subadditivity-monogamy-and-the-cut-bound-in-biquaternionic-form.html">Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound in Biquaternionic Form</a>
 <!-- subadditivity and strong subadditivity; monogamy of concurrence and tangle; replica moments and the area/cut bound for a chain; adaptation of the mathematics *Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound*. -->
-
 
 <!-- adaptation of the mathematics *Biquaternion Accessible Information: The Holevo Bound and Discord*: ensembles, the Holevo quantity, accessible information, mutual information and discord. -->
 
@@ -235,7 +228,6 @@
 
 <a href="articles_physics/quantum-discord-and-correlations-beyond-entanglement-in-biquaternionic-form.html">Quantum Discord and Correlations Beyond Entanglement in Biquaternionic Form</a>
 <!-- bipartite states and their mutual information; classical mutual information and discord; worked examples; discord without entanglement. -->
-
 
 <!-- adaptation of the mathematics *Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction*: no-cloning and no-deleting, teleportation, no-signalling, superdense coding, gates and circuits, and error correction. -->
 
@@ -257,7 +249,6 @@
 <a href="articles_physics/quantum-error-correction-and-the-stabilizer-formalism-in-biquaternionic-form.html">Quantum Error Correction and the Stabilizer Formalism in Biquaternionic Form</a>
 <!-- the Pauli group and stabilizers; the Knill–Laflamme condition; the three-qubit bit-flip code; the five-qubit perfect code; what the framework adds and what it does not. -->
 
-
 ### Thermality and Information Thermodynamics
 
 <!-- finite-dimensional Gibbs and KMS states, the modular Hamiltonian, temperature as a period, and the information-thermodynamic ledger: erasure, work and the demon. -->
@@ -267,24 +258,20 @@
 <a href="articles_physics/gibbs-states-and-the-modular-hamiltonian-in-biquaternionic-form.html">Gibbs States and the Modular Hamiltonian in Biquaternionic Form</a>
 <!-- finite-dimensional Gibbs states and free energy; the finite-dimensional KMS boundary relation; the modular Hamiltonian $K=-\log\tilde\rho$; Umegaki relative entropy; adaptation of the mathematics *Biquaternion Gibbs States and the Modular Hamiltonian*. -->
 
-
 <!-- adaptation of the mathematics *Biquaternion Thermality: KMS States and the Modular Flow*. -->
 
 <a href="articles_physics/thermality-kms-states-and-the-modular-flow-in-biquaternionic-form.html">Thermality: KMS States and the Modular Flow in Biquaternionic Form</a>
 <!-- the KMS analytic-continuation condition; uniqueness of the Gibbs KMS state; modular flow and modular conjugation; the Tomita operator; adaptation of the mathematics *Biquaternion Thermality: KMS States and the Modular Flow*. -->
-
 
 <!-- adaptation of the mathematics *Biquaternion Temperature as a Period and Thermal Time*. -->
 
 <a href="articles_physics/temperature-as-a-period-and-thermal-time-in-biquaternionic-form.html">Temperature as a Period and Thermal Time in Biquaternionic Form</a>
 <!-- inverse temperature as the circumference of the thermal circle; periodicity and reflection of analytically continued correlation functions; Matsubara frequencies; the modular flow normalised to the thermal parameter; adaptation of the mathematics *Biquaternion Temperature as a Period and Thermal Time*. -->
 
-
 <!-- the Lyapunov exponents of the informational sector; reversible rotor flow is neutral; channel semigroups are contractions; the dephasing spectrum; no positive exponents and zero Kolmogorov–Sinai entropy. -->
 
 <a href="articles_physics/the-lyapunov-exponent-and-information-loss-in-the-biquaternion-framework.html">The Lyapunov Exponent and Information Loss in the Biquaternion Framework</a>
 <!-- the exponent measured in the biquaternion norm; reversible rotor flow is Lyapunov-neutral; channel semigroups are contractions; the dephasing spectrum {0,-Gamma,-Gamma}; entropy production; no positive exponents and zero Kolmogorov–Sinai entropy. -->
-
 
 <!-- adaptation of the mathematics *Biquaternion Information Thermodynamics: Erasure, Work and the Demon*, with the absorbed Landauer and Maxwell-demon articles. -->
 
@@ -296,7 +283,6 @@
 <a href="articles_physics/information-thermodynamics-erasure-work-and-the-demon-in-biquaternionic-form.html">Information Thermodynamics: Erasure, Work and the Demon in Biquaternionic Form</a>
 <!-- finite-dimensional Hamiltonians and Gibbs/free energy; erasure and Landauer's $\beta^{-1}\ln 2$; work; the Szilard/demon ledger; adapted from the mathematics *Biquaternion Information Thermodynamics: Erasure, Work and the Demon*. -->
 
-
 ### Entropy Rates, Large Deviations and Codes
 
 <!-- the three adapted asymptotic lifts: entropy rates and tensor powers, large deviations and the rate function, and codes, rate and capacity. -->
@@ -306,18 +292,15 @@
 <a href="articles_physics/entropy-rates-and-tensor-powers-in-biquaternionic-form.html">Entropy Rates and Tensor Powers in Biquaternionic Form</a>
 <!-- tensor powers of the algebra and module; consistent translation-invariant state families; subadditivity across a cut and the Fekete entropy-rate limit; the Shannon–McMillan–Breiman diagonal specialization; adaptation of the mathematics *Biquaternion Entropy Rates and Tensor Powers*. -->
 
-
 <!-- adaptation of the mathematics *Biquaternion Large Deviations and the Rate Function*. -->
 
 <a href="articles_physics/large-deviations-and-the-rate-function-in-biquaternionic-form.html">Large Deviations and the Rate Function in Biquaternionic Form</a>
 <!-- biquaternion-valued random variables; log-moment generating functions and the Legendre–Fenchel rate function; Cramér and Gärtner–Ellis; Sanov on a diagonal Peirce alphabet; the noncommuting caveat; adaptation of the mathematics *Biquaternion Large Deviations and the Rate Function*. -->
 
-
 <!-- adaptation of the mathematics *Biquaternion Codes: Rate, Capacity and the Asymptotic Picture*. -->
 
 <a href="articles_physics/codes-rate-capacity-and-the-asymptotic-picture-in-biquaternionic-form.html">Codes: Rate, Capacity and the Asymptotic Picture in Biquaternionic Form</a>
 <!-- binary Peirce block codes; Hamming, Singleton and Gilbert–Varshamov bounds; asymptotic rate; the binary symmetric channel capacity; state-valued channels and the Holevo capacity bound; adaptation of the mathematics *Biquaternion Codes: Rate, Capacity and the Asymptotic Picture*. -->
-
 
 ### Contextuality, Bell Inequalities and the Quantum–Classical Divide
 
@@ -339,7 +322,6 @@
 
 <a href="articles_physics/operator-correlation-bounds-and-the-bell-inequality.html">Operator Correlation Bounds and the Bell Inequality</a>
 <!-- CHSH operator correlation bound 2 sqrt 2; bounded dichotomic observables; commutative versus noncommutative bounds; Bell inequality and Tsirelson bound. -->
-
 
 <!-- the operational criterion in the framework’s language: the four subsets, what the framework adds and what remains open. -->
 
@@ -393,9 +375,7 @@
 <a href="articles_physics/the-k-norm-and-the-indefinite-structure.html">The K Norm and the Indefinite Structure</a>
 <!-- Kr-regularity and Kr-degeneracy and the two Kr sectors; read as the Krein form that is the weight of a state space keeping a time direction, the two Kr sectors as the definite and the indefinite parts, and the indefinite structure as the price of a Lorentzian state space. -->
 
-<a href="articles_physics/the-light-cone-as-the-biquaternion-zero-divisor-cone.html">The Light Cone as the Biquaternion Zero-Divisor Cone</a>
-<!-- the biquaternion norm and its vanishing set; zero divisors, the criterion and the two families; the cone in the remarkable subspaces; the cone and the wave operator; invariance of the cone; the cone as the boundary of invertibility. -->
-#### The two ledgers and the partition
+#### The two ledgers
 
 <a href="articles_physics/energy-and-information-four-conservation-laws-from-one-identity.html">Energy and Information: Four Conservation Laws from One Identity</a>
 <!-- The corpus splits the biquaternion algebra into two real four-dimensional subspaces. The anti-Hermitian subspace $\mathbb{B}_{\Phi}$ carries the four-vectors, the interval and the Lorentz action; the Hermitian subspace $\mathbb{B}_{\Psi}$ carries the states, the observables and the Born pairing. Multiplication by the central $i$ exchanges the two, and the framework's claim is that the first is the material sector and the second the informational one. Those names record a conjugation, not a dynamical role. -->
@@ -403,19 +383,41 @@
 <a href="articles_physics/the-mass-shell-and-the-scalar-part.html">The Mass Shell and the Scalar Part: What a Congruence Preserves</a>
 <!-- The slogan of the two sectors is that *mass is what the frame cannot move and information is what the frame leaves free*. The slogan is true, and it is true for a reason that is easy to state one step too strongly. In the material sector two different things pin the same coordinate, and they agree. In the informational sector two different things pin two different coordinates, and they do not. One sector has a redundancy that hides an asymmetry; the other exposes it. -->
 
-<a href="articles_physics/the-partition-two-invariants-and-four-regimes.html">The Partition: Two Invariants and Four Regimes</a>
-<!-- the relations between the N norm and spectral regularity, the four sectors and the product of two unipotents; read as the partition of the algebra by the mass and the motion, the independence of the two conditions, the statement that a sector is a pair of truth values and not a connected set, and the four regimes named with their four potency names: mass in motion apotent, the light ray a scaled idempotent, the rest frame a scaled unipotent, the vacuum and the ladder a nilpotent. -->
+#### The Spectral Strata and the N Norm
 
-<a href="articles_physics/the-vacuum-and-the-nilpotent-ladder.html">The Vacuum and the Nilpotent Ladder</a>
-<!-- the N-degenerate, spectrally degenerate sector, the nilpotent sector; read as the vacuum, the scalar line, the nilpotent stratum, the unipotent stratum with its shear, the ladder with its two rungs, and the correction that the apex is the only square-zero element of the material closure. -->
+<a href="articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes</a>
+<!-- the relations between the N norm and spectral regularity, the two invariants and the four regimes read together; the independence of the two conditions, the walls and the chain, the two decompositions and the two operators; the four regimes named with their four potency names: mass in motion apotent, the light ray a scaled idempotent, the rest frame a scaled unipotent, the vacuum and the ladder a nilpotent. -->
 
-<!-- the fourth regime entry, *The Rest Frame and the Exceptional Point*, is filed with the relativity articles under *The Kinds of Transformation and the Two Walls*; it carries I.10.y to I.10.ah and completes the partition read in the three entries above. -->
-
-<a href="articles_physics/the-four-sectors-on-the-two-indefinite-slices-dimensions-mass-and-purity.html">The Four Sectors on the Two Indefinite Slices: Dimensions, Mass and Purity</a>
+<a href="articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Two Indefinite Slices, Dimensions, Mass and Purity</a>
 <!-- The partition of the biquaternion algebra by two quadratic conditions is a statement about the complex algebra. There the two conditions are complex equations, the four sectors have real dimensions $8$, $6$, $6$ and $4$, and the sectors are not comparable rooms. Physics is not done on the algebra. A four-momentum is an element of one real four-dimensional slice, and a state is an element of a three-dimensional subset of the other. This entry restricts the partition to the two indefinite slices and counts what is left. -->
 
-<a href="articles_physics/the-group-of-invertibles-the-cone-and-the-orders.html">The Group of Invertibles, the Cone and the Orders</a>
-<!-- The multiplication of the biquaternion algebra is defined on the whole algebra, but it is a group operation only on the invertible elements. Those elements form the group of invertibles $\mathbb{B}^{\times}$, the $N$-regular set; their complement is the $N$-degenerate set, the zero-divisor cone $\mathcal{N}$. The pair is the algebraic form of a distinction physics uses everywhere: the operations that can be undone and the operations that cannot. -->
+<a href="articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders</a>
+<!-- The multiplication of the biquaternion algebra is defined on the whole algebra, but it is a group operation only on the invertible elements. Those elements form the group of invertibles, the $N$-regular set; their complement is the $N$-degenerate set, the zero-divisor cone. The pair is the algebraic form of a distinction physics uses everywhere: the operations that can be undone and the operations that cannot. -->
+
+<a href="articles_physics/the-n-regular-spectrally-regular-sector-apotent-elements.html">The N-Regular, Spectrally Regular Sector: Apotent Elements (mass in motion)</a>
+<!-- the N-regular, spectrally regular sector, the apotent sector; read as the region a massive particle occupies, the open dense core of the material closure, the two modes with their Doppler pair, and the pair sum that produces a mass from two massless addends. -->
+
+<a href="articles_physics/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html">The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (the rest frame and the exceptional point)</a>
+<!-- the N-regular, spectrally degenerate sector, the scaled unipotent sector; read as the frame in which the clock is the mass, the coincidence of the two eigenvalues as the boundary of the two-mode picture, the exceptional point as a parity of the spectrum and not a condition on the mass, and the frame in which no simultaneous basis exists. -->
+
+<a href="articles_physics/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html">The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime)</a>
+<!-- the N-degenerate, spectrally regular sector, the scaled idempotent sector; read as the light ray, the absence of a rest frame, the one-term writing, the ideal that has vanishing norm at every point, and the massless limit as a boundary value of the polar word. -->
+
+<a href="articles_physics/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html">The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (the vacuum and the ladder)</a>
+<!-- the N-degenerate, spectrally degenerate sector, the nilpotent sector; read as the vacuum, the scalar line, the nilpotent stratum, the unipotent stratum with its shear, the ladder with its two rungs, and the correction that the apex is the only square-zero element of the material closure. -->
+
+<a href="articles_physics/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Null Field and the Ladder</a>
+<!-- the two strata of one cone and the one condition that separates them: the non-trivial idempotents with $B^{2}\neq0$ and the non-zero nilpotents with $B^{2}=0$; the norm criterion; the null field as the field reading of the nilpotent stratum, with $\lvert\vec E\rvert=\lvert\vec B\rvert$ and $\vec E\cdot\vec B=0$; the ladder with its two rungs. -->
+
+<a href="articles_physics/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone-in-the-biquaternion-algebra-the-light-cone.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Light Cone as a Zero-Divisor Cone</a>
+<!-- the biquaternion norm and its vanishing set; zero divisors, the criterion and the two families; the cone in the remarkable subspaces; the cone as the characteristic cone of the wave operator; invariance of the cone; the light cone as the zero-divisor cone. -->
+
+<a href="articles_physics/the-product-of-two-unipotent-elements-and-its-spectrum.html">The Product of Two Unipotent Elements and Its Spectrum: Two Unipotent Motions</a>
+<!-- the product of two unipotents and its spectrum: one pairing decides the type, with the table of the elliptic, hyperbolic and complex cases, the two worked cases and the image theorem; the two shears leave the spectral wall and compose into a rotation or a boost. -->
+
+<a href="articles_physics/potency-the-n-norm-and-spectral-regularity-and-degeneracy.html">Potency, the N Norm and Spectral Regularity and Degeneracy: The Four Names and Their Physical Readings</a>
+<!-- potency, the N norm and spectral regularity and degeneracy: the three shapes, the test on a scaled element, the four normal forms, the disjointness, the two evaluations, the two real slices; the four names as the mathematical reading of the four physical regimes. -->
+
 #### The sectors and the carriers
 
 <a href="articles_physics/the-two-sectors-the-hermitian-split-and-the-four-bridges.html">The Two Sectors: The Hermitian Split and the Four Bridges</a>
@@ -568,23 +570,12 @@
 <a href="articles_physics/four-vectors-and-the-interval.html">Four-Vectors and the Interval</a>
 <!-- the material sector as the home of the four-vector: the interval, the Lorentz action by rotor conjugation, the commutator as twice the cross product, and the spectral reading of a four-vector as a Doppler pair with its invariant product and its branch declared. -->
 
-<a href="articles_physics/the-region-of-mass-in-motion.html">Mass in Motion: The Region of Both Invariants</a>
-<!-- the N-regular, spectrally regular sector, the apotent sector; read as the region a massive particle occupies, the open dense core of the material closure, the two modes with their Doppler pair, and the pair sum that produces a mass from two massless addends. -->
-
-<a href="articles_physics/the-massless-regime.html">The Massless Regime</a>
-<!-- the N-degenerate, spectrally regular sector, the scaled idempotent sector; read as the light ray, the absence of a rest frame, the one-term writing, the ideal that has vanishing norm at every point, and the massless limit as a boundary value of the polar word. -->
-
-<a href="articles_physics/the-null-cone-the-massless-boundary.html">The Null Cone: The Massless Boundary</a>
-<!-- $N=0$ and the collapse $r\to0$ with the rapidity diverging; the unit factor ceasing to exist; the element becoming a zero divisor of rank one; the relation to the massless limit, where the two chiral halves separate; what survives of the group structure on the cone. -->
-
 <a href="articles_physics/causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form.html">Causality and the Light Cone as an Information Barrier in Biquaternionic Form</a>
 <!-- events, displacements and the causal order; the light cone as the zero-divisor cone; the barrier that $SU(2)$ preserves; transitivity and antisymmetry of the causal order; the relative-velocity barrier; the rapidity barrier and its domain; the cone as the characteristic cone of the wave operator. -->
 
 <a href="articles_physics/the-invariant-measure-on-the-mass-shell.html">The Invariant Measure on the Mass Shell</a>
 <!-- $d^{3}p/(2E)$ as the measure the group leaves alone; the proof from the Jacobian of a boost; the four-dimensional form $\delta(N+m^{2}c^{2})\theta(p^{0})d^{4}p$; the phase space of one particle and its invariance; where the corpus assumes the measure and never states it. -->
 
-<a href="articles_physics/the-rest-frame-and-the-exceptional-point.html">The Rest Frame and the Exceptional Point</a>
-<!-- the N-regular, spectrally degenerate sector, the scaled unipotent sector; read as the frame in which the clock is the mass, the coincidence of the two eigenvalues as the boundary of the two-mode picture, the exceptional point as a parity of the spectrum and not a condition on the mass, and the frame in which no simultaneous basis exists. -->
 #### The objects on the arena
 
 <a href="articles_physics/the-field-strength-as-the-sum-of-two-self-dual-halves.html">The Field Strength as the Sum of Two Self-Dual Halves: $(1,0)\oplus(0,1)$</a>

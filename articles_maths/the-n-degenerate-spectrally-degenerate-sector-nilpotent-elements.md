@@ -342,6 +342,46 @@ $$
 
 It is trace-free and singular, of rank one, and conjugate to $\begin{pmatrix}0&1\\0&0\end{pmatrix}=J_2(0)$; in $\mathsf M_2(\mathbb{C})$ the non-zero nilpotents are exactly the non-zero trace-free singular matrices, since trace zero and determinant zero give the characteristic polynomial $X^2$ and conversely. The product of §*Multiplication* is the matrix product, $\mathsf M_2(\vec e_x+i\vec e_y)\,\mathsf M_2(\vec e_x-i\vec e_y)=\begin{pmatrix}-4&0\\0&0\end{pmatrix}=\mathsf M_2(-2e_t-2i\vec e_z)$.
 
+## The Hermitian Sector
+
+In $\mathbb{B}_{\Psi}$ the element has the form
+
+$$
+\tilde Q=q_t e_t+i\vec q,\qquad q_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
+$$
+
+so $B^2=-|\vec q|^2$ and $N=q_t^2-|\vec q|^2$. The condition $B^2=0$ forces $\vec q=0$, and then $N=0$ forces $q_t=0$. Hence
+
+$$
+\Sigma_{00}\cap\mathbb{B}_{\Psi}=\{0\}.
+$$
+
+The parametrisation is the single point $q_t=0$, $\vec q=0$: the origin is the only Hermitian nilpotent. Multiplication by $i$ fixes it, $i\cdot0=0$. Since
+
+$$
+N(i\tilde Q)=-N(\tilde Q),\qquad B^2(i\tilde Q)=-B^2(\tilde Q),
+$$
+
+the vanishing and non-vanishing of both invariants is unchanged. Multiplication by $i$ therefore preserves $\Sigma_{00}$ as a set and swaps its Hermitian and anti-Hermitian halves; it does not permute the four sectors. The inverse move is multiplication by $-i$, since $i^2=-1$.
+
+## The Anti-Hermitian Sector
+
+In $\mathbb{B}_{\Phi}$ the element has the form
+
+$$
+\tilde Q=i r_t e_t+\vec r,\qquad r_t\in\mathbb{R},\quad \vec r\in\mathbb{R}^3,
+$$
+
+so $B^2=|\vec r|^2$ and $N=|\vec r|^2-r_t^2$. The condition $B^2=0$ forces $\vec r=0$, and then $N=0$ forces $r_t=0$. Hence
+
+$$
+\Sigma_{00}\cap\mathbb{B}_{\Phi}=\{0\}.
+$$
+
+The parametrisation is again the single point $r_t=0$, $\vec r=0$: the origin is the only anti-Hermitian nilpotent. Every non-zero nilpotent therefore has both a Hermitian and an anti-Hermitian part; it is mixed. Multiplication by $-i$ also fixes the origin.
+
+The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the sector is preserved and its two halves are swapped, not that the four sectors are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.
+
 ## Summary
 
 | question | answer |

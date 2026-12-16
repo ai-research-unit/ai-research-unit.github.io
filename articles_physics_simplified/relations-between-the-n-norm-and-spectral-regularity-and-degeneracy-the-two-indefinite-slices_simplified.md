@@ -1,6 +1,6 @@
-# __The Four Sectors on the Two Indefinite Slices: Dimensions, Mass and Purity (simplified)__
+# __Relations between the N Norm and Spectral Regularity and Degeneracy: The Two Indefinite Slices, Dimensions, Mass and Purity (simplified)__
 
-----> <a href="../articles_physics/the-four-sectors-on-the-two-indefinite-slices-dimensions-mass-and-purity.html">Full version of this article</a>
+----> <a href="../articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** On each of the two indefinite slices the partition by the two invariants has four cells of real dimensions $4$, $3$, $1$ and $0$, in the order $\Sigma_{11}$, $\Sigma_{01}$, $\Sigma_{10}$, $\Sigma_{00}$; the first predicate is invertibility and the second is *having a direction*, which reads as momentum on the material slice and as polarisation on the state slice, so the mass is a modulus on one branch of one cell and purity is the vanishing of the same norm on the other slice. The normalized state slice is three-dimensional and carries three of the four cells, not four.

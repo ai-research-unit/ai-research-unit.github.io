@@ -1,6 +1,6 @@
-# __Mass in Motion: The Region of Both Invariants__
+# __The N-Regular, Spectrally Regular Sector: Apotent Elements (mass in motion)__
 
-----> <a href="../articles_physics_simplified/the-region-of-mass-in-motion_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-n-regular-spectrally-regular-sector-apotent-elements_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
@@ -48,9 +48,9 @@ Nothing below is a model of a particle. The region is cut on the algebra by two 
 
 The first row owns everything structural. The region is a particularisation of the sector article, and this entry does not reprove its theorems: it states them, computes the witnesses, and reads them. The rows after the first supply the three decompositions the entry uses — the spectral writing, the eigenbasis with its corners, and the polar word — and the two wall articles, which are cited only where a product or a boost crosses.
 
-## The Results in Brief
+## Definition and Characterisation
 
-### The Region, in Brief
+### Definition and Characterisation, in Brief
 
 The region is the complement of the union of two cones.
 
@@ -66,145 +66,6 @@ A hundred random draws with complex normal coefficients gave a hundred elements 
 
 The identity is not in the region. $e_t$ has $B^{2}=0$, so it lies on the spectral wall. **The region contains no subgroup, because every subgroup contains the identity.** It is a symmetric subset of the group of invertibles and not a subgroup.
 
-### The Spectrum and the Two Terms, in Brief
-
-The characteristic polynomial is squarefree on the region.
-
-$$
-p_{\tilde Q}(X)=X^{2}-2Q_tX+N(\tilde Q),\qquad
-\operatorname{dis}p_{\tilde Q}=-4B^{2}\neq0,\qquad
-\eta_{\pm}=Q_t\pm iB,\qquad
-\eta_{+}\eta_{-}=N\neq0.
-$$
-
-The two eigenvalues are distinct and non-zero. The spectral idempotents are unique,
-
-$$
-e_\pm=\frac{\tilde Q-\eta_\mp e_t}{\eta_{\pm}-\eta_\mp},\qquad
-\tilde Q=\eta_{+}e_++\eta_{-}e_-,
-$$
-
-and both coefficients are non-zero. In terms of the spectrum,
-
-$$
-N=\eta_{+}\eta_{-},\qquad
-B^{2}=-\left(\frac{\eta_{+}-\eta_{-}}{2}\right)^{2},\qquad
-2Q_t=\eta_{+}+\eta_{-}.
-$$
-
-So the two invariants are the two elementary symmetric functions of the pair: the product and minus a quarter of the squared difference. Both terms $\eta_{\pm} e_\pm$ are null, because $N(e_\pm)=0$, and neither is zero.
-
-### The Eigenbasis, in Brief
-
-Every element of the region carries an idempotent basis in which its own left multiplication is diagonal. With a fixed square root $B$ of $B^{2}$,  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
-
-$$
-\vec U=\frac{\vec Q}{B},\qquad
-\vec{Ζ}=-i\vec U,\qquad
-\tilde\Pi_{\mathrm{id},\pm}=\frac{e_t\pm\vec{Ζ}}{2},\qquad
-\vec{Ζ}^{2}=e_t,
-$$
-
-and a pair of nilpotents $\vec\Pi_{\mathrm{nil},\pm}$ in the two mixed corners with
-
-$$
-\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-},\qquad
-\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+},\qquad
-\vec\Pi_{\mathrm{nil},\pm}^{2}=0.
-$$
-
-The four elements $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ are a basis of $\mathbb{B}$, and
-
-$$
-\tilde Q\tilde\Pi_{\mathrm{id},+}=\eta_{+}\tilde\Pi_{\mathrm{id},+},\quad
-\tilde Q\vec\Pi_{\mathrm{nil},+}=\eta_{+}\vec\Pi_{\mathrm{nil},+},\quad
-\tilde Q\vec\Pi_{\mathrm{nil},-}=\eta_{-}\vec\Pi_{\mathrm{nil},-},\quad
-\tilde Q\tilde\Pi_{\mathrm{id},-}=\eta_{-}\tilde\Pi_{\mathrm{id},-},
-$$
-
-so the matrix of left multiplication is $\operatorname{diag}(\eta_{+},\eta_{+},\eta_{-},\eta_{-})$. The same basis gives the right multiplication as $\operatorname{diag}(\eta_{+},\eta_{-},\eta_{+},\eta_{-})$.
-
-The basis depends on the element. Its root $\vec{Ζ}$ is built from $\vec Q$, and the corners and the ideals move with it. The pair of nilpotents is unique up to the reciprocal rescaling $\vec\Pi_{\mathrm{nil},-}\mapsto\mu\vec\Pi_{\mathrm{nil},-}$, $\vec\Pi_{\mathrm{nil},+}\mapsto\mu^{-1}\vec\Pi_{\mathrm{nil},+}$, and a normalisation removes that freedom.
-
-### The Two Spinor Spaces, in Brief
-
-The two minimal left ideals are the two spinor spaces, and each carries both eigenvalues.
-
-$$
-S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-},\qquad
-S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-},\qquad
-\mathbb{B}=S_+\oplus S_-.
-$$
-
-Each is a complex plane. On each, left multiplication by $\tilde Q$ is $\operatorname{diag}(\eta_{+},\eta_{-})$: a spinor of either copy carries both modes. The scalar action is on the right: $R_{\tilde Q}$ is $\eta_{+}$ on $S_+$ and $\eta_{-}$ on $S_-$. That right eigenvalue is the value index, and it is what distinguishes the two copies.
-
-### Products and Inverses
-
-The norm is multiplicative, so a product of two elements of the region is invertible.
-
-$$
-N(\tilde Q_2\tilde Q)=N(\tilde Q_2)N(\tilde Q)\neq0,
-\qquad
-\Sigma_{11}\cdot\Sigma_{11}\subseteq\Sigma_{10}\cup\Sigma_{11}.
-$$
-
-A product of two apotent elements is apotent or scaled unipotent, never on the null cone.
-
-Both outcomes occur. Two witnesses, both checked by hand:
-
-$$
-(e_t+\vec e_x)^{2}=2\vec e_x\in\Sigma_{11},\qquad
-(e_t+2\vec e_x)(e_t-2\vec e_x)=5e_t\in\Sigma_{10}.
-$$
-
-Squaring separates the two cases by one condition.
-
-$$
-B^{2}(\tilde Q^{2})=4Q_t^{2}B^{2}(\tilde Q),
-\qquad
-\tilde Q^{2}\in\Sigma_{11}\iff Q_t\neq0,\qquad
-\tilde Q^{2}=-B^{2}(\tilde Q)\,e_t\iff Q_t=0.
-$$
-
-The inverse stays in the region.
-
-$$
-\tilde Q^{-1}=\frac{\tilde Q^{\natural}}{N},\qquad
-N(\tilde Q^{-1})=\frac{1}{N},\qquad
-B^{2}(\tilde Q^{-1})=\frac{B^{2}(\tilde Q)}{N^{2}}.
-$$
-
-**So the region is inverse-closed and not product-closed, and it is not a subgroup.**
-
-### The Material Face, in Brief
-
-On the material sector the chart is a four-momentum.
-
-$$
-\tilde P_\Phi=iEe_t+\vec p_\Phi,\qquad
-N=-E^{2}+\lvert\vec p_\Phi\rvert^{2},\qquad
-B^{2}=\lvert\vec p_\Phi\rvert^{2}.
-$$
-
-The material part of the region is $\{\vec r\neq0,\ \lvert\vec r\rvert\neq\lvert q'_t\rvert\}$ in the coordinates $\tilde Q=iq'_te_t+\vec r$, and the spectrum is
-
-$$
-\eta_{\pm}=i\left(E\pm\lvert\vec p\rvert\right)=i\,m\,e^{\pm\theta_{\mathrm{rap}}},
-\qquad
-\cosh\theta_{\mathrm{rap}}=\frac{E}{m}.
-$$
-
-A boost preserves $N$ and moves $B^{2}$. Over nine rapidities the norm was preserved to $9\times10^{-16}$ while $B^{2}$ ran from $0.0022$ to $110.3$. At the single rapidity $\theta=\operatorname{artanh}(\lvert\vec p\rvert/E)$ the momentum vanishes and $B^{2}$ vanishes with it: the boost lands on the wall.
-
-The sum of two null momenta is in the region unless the two are parallel.
-
-$$
-N(\tilde P_1+\tilde P_2)=-2E_1E_2\left(1-\cos\theta\right).
-$$
-
-One hundred random pairs reproduced the formula to $1.4\times10^{-14}$, and every sum had $B^{2}>0$ and $N<0$. Parallel rays sum to a null element, equal-energy antiparallel rays sum to a scalar multiple of $e_t$, and every other pair sums to an element of the region.
-
-## The Region
 
 The potency name of the region is **apotent**: no non-zero multiple of its elements is nilpotent, idempotent or unipotent, and that is the algebraic form of the two distinct non-zero modes.
 
@@ -277,7 +138,36 @@ The identity is the first case. $e_t$ is a scalar, so its vector part is zero an
 
 The second case is the one that matters for the two-mode picture. A non-trivial unipotent $u=e_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}^{2}=0$ has the double eigenvalue $1$ and the minimal polynomial $(X-1)^{2}$: it has one eigenvalue and no eigenbasis. It is invertible, and it is on the wall.
 
-## The Spectrum and the Two Terms
+## The Elements
+
+### The Elements, in Brief
+
+The characteristic polynomial is squarefree on the region.
+
+$$
+p_{\tilde Q}(X)=X^{2}-2Q_tX+N(\tilde Q),\qquad
+\operatorname{dis}p_{\tilde Q}=-4B^{2}\neq0,\qquad
+\eta_{\pm}=Q_t\pm iB,\qquad
+\eta_{+}\eta_{-}=N\neq0.
+$$
+
+The two eigenvalues are distinct and non-zero. The spectral idempotents are unique,
+
+$$
+e_\pm=\frac{\tilde Q-\eta_\mp e_t}{\eta_{\pm}-\eta_\mp},\qquad
+\tilde Q=\eta_{+}e_++\eta_{-}e_-,
+$$
+
+and both coefficients are non-zero. In terms of the spectrum,
+
+$$
+N=\eta_{+}\eta_{-},\qquad
+B^{2}=-\left(\frac{\eta_{+}-\eta_{-}}{2}\right)^{2},\qquad
+2Q_t=\eta_{+}+\eta_{-}.
+$$
+
+So the two invariants are the two elementary symmetric functions of the pair: the product and minus a quarter of the squared difference. Both terms $\eta_{\pm} e_\pm$ are null, because $N(e_\pm)=0$, and neither is zero.
+
 
 ### The Invariants as Symmetric Functions
 
@@ -293,7 +183,7 @@ These are the three elementary symmetric functions of a two-element multiset, wr
 
 The square of the difference is what the two-mode picture measures. $B^{2}$ is not the difference; it is minus a quarter of its square. The square is why the sign of $B^{2}$ carries no information about the ordering of the two eigenvalues: exchanging them changes the sign of $\eta_{+}-\eta_{-}$ and leaves $B^{2}$ alone. The unordered pair is the datum, and $B$ is one of the two square roots of $B^{2}$.
 
-The sign of $N$ is a second reading of the same region. $N=Q_t^{2}+B^{2}$ is a sum of two complex squares, and on the real slice of each it is a difference of two positive numbers. So the region splits into a part where the norm is negative, a part where it is positive, and a part where it is non-real. The material face of §*The Material Face* is where all three occur.
+The sign of $N$ is a second reading of the same region. $N=Q_t^{2}+B^{2}$ is a sum of two complex squares, and on the real slice of each it is a difference of two positive numbers. So the region splits into a part where the norm is negative, a part where it is positive, and a part where it is non-real. The material face of §*The Material Slice* is where all three occur.
 
 ### Two Null Terms
 
@@ -332,7 +222,40 @@ The fibre is a frame and not a degeneracy. Nothing in the fibre is redundant: ea
 
 The physical reading of the fibre is the direction of motion. On the material sector the idempotents $e_\pm$ are the two null directions along $\vec p$. The spectrum fixes the two frequencies and the fibre fixes where the momentum points. A particle with a given energy and a given momentum magnitude can move in any direction, and those are different elements of the region with the same spectrum.
 
-## The Eigenbasis
+## The Eigenbasis, the Nilpotents, and the Peirce Corners
+
+### The Eigenbasis, the Nilpotents, and the Peirce Corners, in Brief
+
+Every element of the region carries an idempotent basis in which its own left multiplication is diagonal. With a fixed square root $B$ of $B^{2}$,  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+
+$$
+\vec U=\frac{\vec Q}{B},\qquad
+\vec{Ζ}=-i\vec U,\qquad
+\tilde\Pi_{\mathrm{id},\pm}=\frac{e_t\pm\vec{Ζ}}{2},\qquad
+\vec{Ζ}^{2}=e_t,
+$$
+
+and a pair of nilpotents $\vec\Pi_{\mathrm{nil},\pm}$ in the two mixed corners with
+
+$$
+\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-},\qquad
+\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+},\qquad
+\vec\Pi_{\mathrm{nil},\pm}^{2}=0.
+$$
+
+The four elements $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ are a basis of $\mathbb{B}$, and
+
+$$
+\tilde Q\tilde\Pi_{\mathrm{id},+}=\eta_{+}\tilde\Pi_{\mathrm{id},+},\quad
+\tilde Q\vec\Pi_{\mathrm{nil},+}=\eta_{+}\vec\Pi_{\mathrm{nil},+},\quad
+\tilde Q\vec\Pi_{\mathrm{nil},-}=\eta_{-}\vec\Pi_{\mathrm{nil},-},\quad
+\tilde Q\tilde\Pi_{\mathrm{id},-}=\eta_{-}\tilde\Pi_{\mathrm{id},-},
+$$
+
+so the matrix of left multiplication is $\operatorname{diag}(\eta_{+},\eta_{+},\eta_{-},\eta_{-})$. The same basis gives the right multiplication as $\operatorname{diag}(\eta_{+},\eta_{-},\eta_{+},\eta_{-})$.
+
+The basis depends on the element. Its root $\vec{Ζ}$ is built from $\vec Q$, and the corners and the ideals move with it. The pair of nilpotents is unique up to the reciprocal rescaling $\vec\Pi_{\mathrm{nil},-}\mapsto\mu\vec\Pi_{\mathrm{nil},-}$, $\vec\Pi_{\mathrm{nil},+}\mapsto\mu^{-1}\vec\Pi_{\mathrm{nil},+}$, and a normalisation removes that freedom.
+
 
 ### The Root and the Idempotents
 
@@ -471,7 +394,20 @@ The eigenbasis coincides with the standard idempotent basis exactly on one locus
 
 The dependence is not a defect of the construction. It is the statement that the region has no canonical frame: each element carries its own, and comparing the frames of two elements is a change of basis. §*The Two Spinor Spaces* shows that this change is precisely what the matrix model with respect to the basis does.
 
-## The Two Spinor Spaces
+## Spinors and the Peirce Index
+
+### Spinors and the Peirce Index, in Brief
+
+The two minimal left ideals are the two spinor spaces, and each carries both eigenvalues.
+
+$$
+S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-},\qquad
+S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-},\qquad
+\mathbb{B}=S_+\oplus S_-.
+$$
+
+Each is a complex plane. On each, left multiplication by $\tilde Q$ is $\operatorname{diag}(\eta_{+},\eta_{-})$: a spinor of either copy carries both modes. The scalar action is on the right: $R_{\tilde Q}$ is $\eta_{+}$ on $S_+$ and $\eta_{-}$ on $S_-$. That right eigenvalue is the value index, and it is what distinguishes the two copies.
+
 
 ### The Two Columns
 
@@ -517,7 +453,46 @@ The two ideals are isomorphic as left modules. Right multiplication by $\vec\Pi_
 
 The numerical check of these four statements closed to $2\times10^{-15}$ over a hundred elements: the diagonal left values on all four basis elements, the diagonal right values, and the action on a random spinor of $S_+$.
 
-## Products and the Boundary
+## Multiplication and Inversion
+
+### Products and Inverses
+
+The norm is multiplicative, so a product of two elements of the region is invertible.
+
+$$
+N(\tilde Q_2\tilde Q)=N(\tilde Q_2)N(\tilde Q)\neq0,
+\qquad
+\Sigma_{11}\cdot\Sigma_{11}\subseteq\Sigma_{10}\cup\Sigma_{11}.
+$$
+
+A product of two apotent elements is apotent or scaled unipotent, never on the null cone.
+
+Both outcomes occur. Two witnesses, both checked by hand:
+
+$$
+(e_t+\vec e_x)^{2}=2\vec e_x\in\Sigma_{11},\qquad
+(e_t+2\vec e_x)(e_t-2\vec e_x)=5e_t\in\Sigma_{10}.
+$$
+
+Squaring separates the two cases by one condition.
+
+$$
+B^{2}(\tilde Q^{2})=4Q_t^{2}B^{2}(\tilde Q),
+\qquad
+\tilde Q^{2}\in\Sigma_{11}\iff Q_t\neq0,\qquad
+\tilde Q^{2}=-B^{2}(\tilde Q)\,e_t\iff Q_t=0.
+$$
+
+The inverse stays in the region.
+
+$$
+\tilde Q^{-1}=\frac{\tilde Q^{\natural}}{N},\qquad
+N(\tilde Q^{-1})=\frac{1}{N},\qquad
+B^{2}(\tilde Q^{-1})=\frac{B^{2}(\tilde Q)}{N^{2}}.
+$$
+
+**So the region is inverse-closed and not product-closed, and it is not a subgroup.**
+
 
 ### The Product Law on the Region
 
@@ -589,7 +564,193 @@ The second identity was checked to $5\times10^{-15}$ over a hundred elements. Th
 
 The region is symmetric and not a subgroup. It is closed under inversion, it excludes the identity, and it contains no subgroup. This is the precise algebraic form of the statement that the region is a set of *changes*: every element has an inverse in the region, the product of the two is the identity, and the identity is on the wall. So the region is closed under reversal and open under composition: the product of an element with its inverse is exactly the element that the region excludes.
 
-## The Material Face
+## What Depends on $\tilde Q$ and What Does Not
+
+The region is the domain of the polar word. With the modulus
+
+$$
+\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{N}\neq0,\qquad
+\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde Q_1,\qquad N(\tilde Q_1)=1,
+$$
+
+every element of the region has a unique writing
+
+$$
+\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},
+$$
+
+with $\varrho=\lvert N\rvert^{1/2}$, a central phase, a Hermitian boost and a real rotor. The check $N(\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}}))=1$ closed to $1\times10^{-15}$ over a hundred elements.
+
+The region is the only stratum on which both decompositions exist. On $\Sigma_{01}$ the modulus vanishes and the polar word fails while the spectral decomposition survives. On $\Sigma_{10}$ the modulus survives and the spectral decomposition fails, either outright on the Jordan part or by becoming a one-term non-unique writing on the scalar line. The region is where an element has both a spectrum and a frame.
+
+The flow generated by an element is unitary exactly on the material sector.
+
+$$
+\tilde X\longmapsto e^{\theta\tilde Q},\qquad
+\langle e^{\theta\tilde Q}\rangle_{*}=\operatorname{S}\left(e^{\theta\tilde Q}e^{\theta\tilde Q^{*}}\right).
+$$
+
+For a material element, $\tilde Q^{*}=-\tilde Q$, so the flow is $*$-unitary and the Hermitian norm is constant. Measured over the parameter range $0\le\theta\le3$: for the material element $i.3e_t+0.2\vec e_x+0.6\vec e_y-0.4\vec e_z$ the norm had spread $7\times10^{-16}$; for the complex element $0.3+0.2i$ on $e_t$ and complex vector part the norm grew by a factor $302$.
+
+The general formula is a growth law.
+
+$$
+\langle e^{\theta\tilde Q}\rangle_{*}=\lvert e^{\theta Q_t}\rvert^{2}\left(\lvert\cos B\theta\rvert^{2}+\lvert\sin B\theta\rvert^{2}\,\lVert\vec U\rVert^{2}\right),
+\qquad
+\lVert\vec U\rVert^{2}\ge1,
+$$
+
+with equality exactly when $\vec U$ is real, that is when the element is normal, $\tilde Q\tilde Q^{*}=\tilde Q^{*}\tilde Q$. The computed $\lVert\vec U\rVert^{2}$ was $1.000000$ for a real axis and $1.305085$ for a complex one.
+
+So the region contains both a conservative flow and a growing one. The cut is not between timelike and spacelike, and it is not between small and large: it is between the elements that lie in the material sector and the elements that do not. A generic element of the region has complex eigenvalues and a growing norm, and that growth is the algebraic form of a mode that is not a pure oscillation.
+
+## The Name: Potent and Apotent
+
+The potency name of the sector is **apotent**: no non-zero multiple of an element of $\Sigma_{11}$ is nilpotent, idempotent or unipotent. Potency is the property of having a non-zero power equal to a scalar multiple of the identity; apotency is its absence, and it is equivalent to both eigenvalues being distinct and non-zero.
+
+## Geometry
+
+$\Sigma_{11}$ is open and dense in $\mathbb{B}$, of complex dimension $4$ and real dimension $8$, and its complement $\mathcal N\cup\mathcal S$ is a complex hypersurface of real codimension $2$ and measure zero. It is connected and not simply connected, the loop that shows it being the axis turning once.
+
+## Parametrisation
+
+Every element of $\Sigma_{11}$ is written uniquely as $\tilde Q=\eta_+e_++\eta_-e_-$ with $\eta_\pm\in\mathbb{C}^\times$, $\eta_+\neq\eta_-$ and $e_+$ a non-trivial idempotent; the parameter space is a pair of non-zero complex numbers off the diagonal together with the idempotent quadric.
+
+## The Eigenbasis Data
+
+The eigenbasis data of an element of $\Sigma_{11}$ are the pair of eigenvalues, the pair of idempotents and the spinor frame; they determine the element, and the fibration over the eigenvalues has fibre the idempotent quadric.
+
+## Relation to the Two Cones
+
+$\Sigma_{11}$ is disjoint from both cones: $N\neq0$ and $B^2\neq0$. It is the complement of $\mathcal N\cup\mathcal S$, and multiplication by $i$ preserves it while swapping the Hermitian and anti-Hermitian halves.
+
+## Real Slices
+
+On the material slice $\Sigma_{11}$ is a timelike or spacelike momentum with $\vec p\neq0$; on the informational slice it is the Hermitian element with $\vec q\neq0$ and $q_t^2\neq|\vec q|^2$. The two slices meet the same four sectors with the same decoding.
+
+## Comparison with the Other Three Sectors
+
+$\Sigma_{11}$ is the generic sector: open, dense, of real dimension $8$, against $6$ for the two mixed sectors and $4$ for the doubly degenerate one. It is the only sector on which both the spectral decomposition and the polar word exist.
+
+## Consequences
+
+An element of $\Sigma_{11}$ is invertible with two distinct non-zero eigenvalues; it has a full eigenbasis and a unique polar word; its powers, inverses and flow are defined by the eigenvalue pair; and it is regular both in $N$ and in the spectrum.
+
+## The Generators, the Eigenvalues, and the Element
+
+The two-sided operator $L_{\tilde Q}R_{\tilde Q}$ and its one-sided companions act diagonally on the eigenbasis with eigenvalues read from $\eta_+,\eta_-$; the generators, the eigenvalues and the element are in bijection on $\Sigma_{11}$.
+
+## The Hermitian Sector
+
+In $\mathbb{B}_{\Psi}$ the element has the form
+
+$$
+\tilde Q=q_t e_t+i\vec q,\qquad q_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
+$$
+
+so $B^2=-|\vec q|^2$ and $N=q_t^2-|\vec q|^2$. The two apotency conditions read
+
+$$
+|\vec q|\neq0,\qquad q_t^2\neq|\vec q|^2,
+$$
+
+and therefore
+
+$$
+\Sigma_{11}\cap\mathbb{B}_{\Psi}
+=\{\tilde Q=q_t e_t+i\vec q:\ \vec q\neq0,\ q_t^2\neq|\vec q|^2\}.
+$$
+
+A parametrisation is
+
+$$
+\tilde Q=q_t e_t+i q\vec u,\qquad q_t\in\mathbb{R},\quad q>0,\quad \vec u\in S^2,\quad q_t\neq\pm q.
+$$
+
+The characteristic polynomial is $X^2-2q_tX+(q_t^2-q^2)=(X-q_t-q)(X-q_t+q)$. The two eigenvalues are the real, distinct, non-zero numbers $q_t\pm q$, so the Hermitian half has real spectrum and is normal.
+
+Multiplication by $i$ sends this element to
+
+$$
+i\tilde Q=i q_t e_t-q\vec u\in\mathbb{B}_{\Phi},
+$$
+
+an element of the anti-Hermitian half with parameters $r_t=q_t$, $r=q$ and axis $-\vec u$. Since
+
+$$
+N(i\tilde Q)=-N(\tilde Q),\qquad B^2(i\tilde Q)=-B^2(\tilde Q),
+$$
+
+the vanishing and non-vanishing of both invariants is unchanged. Multiplication by $i$ therefore preserves $\Sigma_{11}$ as a set and swaps its Hermitian and anti-Hermitian halves; it does not permute the four sectors. The inverse move is multiplication by $-i$, since $i^2=-1$.
+
+## The Anti-Hermitian Sector
+
+In $\mathbb{B}_{\Phi}$ the element has the form
+
+$$
+\tilde Q=i r_t e_t+\vec r,\qquad r_t\in\mathbb{R},\quad \vec r\in\mathbb{R}^3,
+$$
+
+so $B^2=|\vec r|^2$ and $N=|\vec r|^2-r_t^2$. The conditions read
+
+$$
+|\vec r|\neq0,\qquad r_t^2\neq|\vec r|^2,
+$$
+
+and therefore
+
+$$
+\Sigma_{11}\cap\mathbb{B}_{\Phi}
+=\{\tilde Q=i r_t e_t+\vec r:\ \vec r\neq0,\ r_t^2\neq|\vec r|^2\}.
+$$
+
+A parametrisation is
+
+$$
+\tilde Q=i r_t e_t+r\vec u,\qquad r_t\in\mathbb{R},\quad r>0,\quad \vec u\in S^2,\quad r_t\neq\pm r.
+$$
+
+The characteristic polynomial is $X^2-2ir_tX+(r^2-r_t^2)$, with roots $i(r_t\pm r)$. The two eigenvalues are purely imaginary, distinct and non-zero.
+
+Multiplication by $-i$ returns the element to the Hermitian sector,
+
+$$
+-i\tilde Q=r_t e_t+i r(-\vec u),
+$$
+
+with Hermitian parameters $q_t=r_t$, $q=r$ and axis $-\vec u$. Multiplication by $i$ carries the Hermitian half to this half. The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the sector is preserved and its two halves are swapped, not that the four sectors are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.
+
+
+## The Material Slice
+
+### The Material Slice, in Brief
+
+On the material sector the chart is a four-momentum.
+
+$$
+\tilde P_\Phi=iEe_t+\vec p_\Phi,\qquad
+N=-E^{2}+\lvert\vec p_\Phi\rvert^{2},\qquad
+B^{2}=\lvert\vec p_\Phi\rvert^{2}.
+$$
+
+The material part of the region is $\{\vec r\neq0,\ \lvert\vec r\rvert\neq\lvert q'_t\rvert\}$ in the coordinates $\tilde Q=iq'_te_t+\vec r$, and the spectrum is
+
+$$
+\eta_{\pm}=i\left(E\pm\lvert\vec p\rvert\right)=i\,m\,e^{\pm\theta_{\mathrm{rap}}},
+\qquad
+\cosh\theta_{\mathrm{rap}}=\frac{E}{m}.
+$$
+
+A boost preserves $N$ and moves $B^{2}$. Over nine rapidities the norm was preserved to $9\times10^{-16}$ while $B^{2}$ ran from $0.0022$ to $110.3$. At the single rapidity $\theta=\operatorname{artanh}(\lvert\vec p\rvert/E)$ the momentum vanishes and $B^{2}$ vanishes with it: the boost lands on the wall.
+
+The sum of two null momenta is in the region unless the two are parallel.
+
+$$
+N(\tilde P_1+\tilde P_2)=-2E_1E_2\left(1-\cos\theta\right).
+$$
+
+One hundred random pairs reproduced the formula to $1.4\times10^{-14}$, and every sum had $B^{2}>0$ and $N<0$. Parallel rays sum to a null element, equal-energy antiparallel rays sum to a scalar multiple of $e_t$, and every other pair sums to an element of the region.
+
 
 ### The Four-Momentum Chart
 
@@ -719,45 +880,11 @@ $$
 
 which is the invariant mass of the pair. At fixed energies it is largest for antiparallel directions, and it vanishes for parallel rays. So a region element with a mass can be built by adding two wall elements with no mass, and the mass belongs to the addition.
 
-## The Polar Word and the Flow
+## The Informational Slice
 
-The region is the domain of the polar word. With the modulus
+In the Hermitian sector $\mathbb{B}_{\Psi}$ the element is $\tilde Q=q_t e_t+i q\vec u$ with $q>0$, $|\vec u|=1$ and $q_t\neq\pm q$. Then $N=q_t^2-q^2\neq0$ and $B^2=-q^2\neq0$: the informational apotent elements are exactly the normal Hermitian elements off the light cone, with the real distinct eigenvalues $q_t\pm q$ and the two orthogonal projectors $\tfrac12(e_t\pm\vec u)$. The informational reading is a pure state with a real spectrum: a two-level object with both populations non-zero, and it is regular everywhere except on the light cone $q_t=\pm q$.
 
-$$
-\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{N}\neq0,\qquad
-\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde Q_1,\qquad N(\tilde Q_1)=1,
-$$
-
-every element of the region has a unique writing
-
-$$
-\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},
-$$
-
-with $\varrho=\lvert N\rvert^{1/2}$, a central phase, a Hermitian boost and a real rotor. The check $N(\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}}))=1$ closed to $1\times10^{-15}$ over a hundred elements.
-
-The region is the only stratum on which both decompositions exist. On $\Sigma_{01}$ the modulus vanishes and the polar word fails while the spectral decomposition survives. On $\Sigma_{10}$ the modulus survives and the spectral decomposition fails, either outright on the Jordan part or by becoming a one-term non-unique writing on the scalar line. The region is where an element has both a spectrum and a frame.
-
-The flow generated by an element is unitary exactly on the material sector.
-
-$$
-\tilde X\longmapsto e^{\theta\tilde Q},\qquad
-\langle e^{\theta\tilde Q}\rangle_{*}=\operatorname{S}\left(e^{\theta\tilde Q}e^{\theta\tilde Q^{*}}\right).
-$$
-
-For a material element, $\tilde Q^{*}=-\tilde Q$, so the flow is $*$-unitary and the Hermitian norm is constant. Measured over the parameter range $0\le\theta\le3$: for the material element $i.3e_t+0.2\vec e_x+0.6\vec e_y-0.4\vec e_z$ the norm had spread $7\times10^{-16}$; for the complex element $0.3+0.2i$ on $e_t$ and complex vector part the norm grew by a factor $302$.
-
-The general formula is a growth law.
-
-$$
-\langle e^{\theta\tilde Q}\rangle_{*}=\lvert e^{\theta Q_t}\rvert^{2}\left(\lvert\cos B\theta\rvert^{2}+\lvert\sin B\theta\rvert^{2}\,\lVert\vec U\rVert^{2}\right),
-\qquad
-\lVert\vec U\rVert^{2}\ge1,
-$$
-
-with equality exactly when $\vec U$ is real, that is when the element is normal, $\tilde Q\tilde Q^{*}=\tilde Q^{*}\tilde Q$. The computed $\lVert\vec U\rVert^{2}$ was $1.000000$ for a real axis and $1.305085$ for a complex one.
-
-So the region contains both a conservative flow and a growing one. The cut is not between timelike and spacelike, and it is not between small and large: it is between the elements that lie in the material sector and the elements that do not. A generic element of the region has complex eigenvalues and a growing norm, and that growth is the algebraic form of a mode that is not a pure oscillation.
+Multiplication by $i$ gives $i q_t e_t-q\vec u\in\mathbb{B}_{\Phi}$, which satisfies $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$: the sector is preserved and the two halves are exchanged. The inverse move is multiplication by $-i$.
 
 ## The Reach of the Three Carriers
 
@@ -782,7 +909,7 @@ N(\tilde\Xi_L+\tilde\Xi_R)=2\langle\tilde\Xi_L,\tilde\Xi_R\rangle
 \qquad\text{when }N(\tilde\Xi_L)=N(\tilde\Xi_R)=0,
 $$
 
-which is non-zero in general. So the mass of a spinor field is in the sum and in neither summand. That is the same structure as §*The Material Face*: the region is reached by an addition.
+which is non-zero in general. So the mass of a spinor field is in the sum and in neither summand. That is the same structure as §*The Material Slice*: the region is reached by an addition.
 
 ## The Interpretations
 
@@ -1011,9 +1138,9 @@ The mass of a sum is not the sum of the masses. Two massless addends can have a 
 
 ## Further Reading
 
-In this category. [The Partition: Two Invariants and Four Regimes](the-partition-two-invariants-and-four-regimes.html) is the parent entry: it states the two predicates, the four strata, their dimensions and the independence of the two conditions, and this entry reads the open stratum of that table. [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html) reads the first predicate alone, and [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html) reads the second alone.
+In this category. [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) is the parent entry: it states the two predicates, the four strata, their dimensions and the independence of the two conditions, and this entry reads the open stratum of that table. [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html) reads the first predicate alone, and [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html) reads the second alone.
 
-The three walls, in the entries that follow. [The Rest Frame and the Exceptional Point](the-rest-frame-and-the-exceptional-point.html) reads the wall $B^{2}=0$. [The Massless Regime](the-massless-regime.html) reads the wall $N=0$, and *The Vacuum and the Nilpotent Ladder* reads their intersection; those two are the entries that follow this one in the menu. They are the complements of this entry, and each of them states as a failure what this entry states as an absence. Until they are written, the archive versions named below carry the same content.
+The three walls, in the entries that follow. [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (the rest frame and the exceptional point)](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html) reads the wall $B^{2}=0$. [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime)](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html) reads the wall $N=0$, and *The Vacuum and the Nilpotent Ladder* reads their intersection; those two are the entries that follow this one in the menu. They are the complements of this entry, and each of them states as a failure what this entry states as an absence. Until they are written, the archive versions named below carry the same content.
 
 Mathematics. [The N-Regular, Spectrally Regular Sector: Apotent Elements](../articles_maths/the-n-regular-spectrally-regular-sector-apotent-elements.html) is the source; [The Eigenbasis of a Spectrally Regular Biquaternion](../articles_maths/the-eigenbasis-of-a-spectrally-regular-biquaternion.html) owns the construction and the normalisation of the eigenbasis, and [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) owns the corners.
 

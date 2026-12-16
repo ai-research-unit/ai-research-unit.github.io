@@ -1,6 +1,6 @@
-# __The Four Sectors on the Two Indefinite Slices: Dimensions, Mass and Purity__
+# __Relations between the N Norm and Spectral Regularity and Degeneracy: The Two Indefinite Slices, Dimensions, Mass and Purity__
 
-----> <a href="../articles_physics_simplified/the-four-sectors-on-the-two-indefinite-slices-dimensions-mass-and-purity_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
@@ -478,13 +478,13 @@ The four sectors of the material slice have dimensions $4$, $3$, $1$ and $0$, in
 
 ## Further Reading
 
-- [The Partition: Two Invariants and Four Regimes](the-partition-two-invariants-and-four-regimes.html), for the partition on the complex algebra, the dimensions $8$, $6$, $6$, $4$ and the material share of each sector.
-- [The Massless Regime](the-massless-regime.html), for the stratum $\Sigma_{01}$ on the material slice, its real dimension three and the Hermitian projector of a null momentum.
+- [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the partition on the complex algebra, the dimensions $8$, $6$, $6$, $4$ and the material share of each sector.
+- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime)](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the stratum $\Sigma_{01}$ on the material slice, its real dimension three and the Hermitian projector of a null momentum.
 - [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html), for the norm as the modulus, the branch of the square root and the invertibility wall.
 - [Four-Vectors and the Interval](four-vectors-and-the-interval.html), for the four-momentum on the material slice, its spectrum and the eigenprojectors in the other sector.
 - [The Mass Shell and the Scalar Part](the-mass-shell-and-the-scalar-part.html), for one polynomial read as a mass on one slice and as an impurity on the other.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the state slice, the Bloch ball and the linear entropy as the norm.
-- [The Vacuum and the Nilpotent Ladder](the-vacuum-and-the-nilpotent-ladder.html), for the nilpotent cone, the apex and the separation of nullness from radiation.
+- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (the vacuum and the ladder)](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html), for the nilpotent cone, the apex and the separation of nullness from radiation.
 - [The Photon in Biquaternionic Form](the-photon-in-biquaternionic-form.html), for what the algebra supplies of the photon and what it does not.
-- [The Light Cone as the Biquaternion Zero-Divisor Cone](the-light-cone-as-the-biquaternion-zero-divisor-cone.html), for the cone as the boundary of invertibility on the material slice.
+- [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Light Cone as a Zero-Divisor Cone](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone-in-the-biquaternion-algebra-the-light-cone.html), for the cone as the boundary of invertibility on the material slice.
 - [The Biquaternion Algebra as a JB-Algebra](../articles_maths/the-biquaternion-algebra-as-a-jb-algebra.html), for the cone of squares of the Hermitian sector and the positivity that the state slice uses.

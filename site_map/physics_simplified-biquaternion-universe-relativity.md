@@ -36,21 +36,35 @@
 
 <a href="../articles_physics_simplified/the-k-norm-and-the-indefinite-structure_simplified.html">The K Norm and the Indefinite Structure (simplified)</a>
 
-<a href="../articles_physics_simplified/the-light-cone-as-the-biquaternion-zero-divisor-cone_simplified.html">The Light Cone as the Biquaternion Zero-Divisor Cone (simplified)</a>
-
-#### The two ledgers and the partition
+#### The two ledgers
 
 <a href="../articles_physics_simplified/energy-and-information-four-conservation-laws-from-one-identity_simplified.html">Energy and Information: Four Conservation Laws from One Identity (simplified)</a>
 
 <a href="../articles_physics_simplified/the-mass-shell-and-the-scalar-part_simplified.html">The Mass Shell and the Scalar Part: What a Congruence Preserves (simplified)</a>
 
-<a href="../articles_physics_simplified/the-partition-two-invariants-and-four-regimes_simplified.html">The Partition: Two Invariants and Four Regimes (simplified)</a>
+#### The Spectral Strata and the N Norm
 
-<a href="../articles_physics_simplified/the-vacuum-and-the-nilpotent-ladder_simplified.html">The Vacuum and the Nilpotent Ladder (simplified)</a>
+<a href="../articles_physics_simplified/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy_simplified.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes (simplified)</a>
 
-<a href="../articles_physics_simplified/the-four-sectors-on-the-two-indefinite-slices-dimensions-mass-and-purity_simplified.html">The Four Sectors on the Two Indefinite Slices: Dimensions, Mass and Purity (simplified)</a>
+<a href="../articles_physics_simplified/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices_simplified.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Two Indefinite Slices, Dimensions, Mass and Purity (simplified)</a>
 
-<a href="../articles_physics_simplified/the-group-of-invertibles-the-cone-and-the-orders_simplified.html">The Group of Invertibles, the Cone and the Orders (simplified)</a>
+<a href="../articles_physics_simplified/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles_simplified.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders (simplified)</a>
+
+<a href="../articles_physics_simplified/the-n-regular-spectrally-regular-sector-apotent-elements_simplified.html">The N-Regular, Spectrally Regular Sector: Apotent Elements (mass in motion) (simplified)</a>
+
+<a href="../articles_physics_simplified/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements_simplified.html">The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (the rest frame and the exceptional point) (simplified)</a>
+
+<a href="../articles_physics_simplified/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements_simplified.html">The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime) (simplified)</a>
+
+<a href="../articles_physics_simplified/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements_simplified.html">The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (the vacuum and the ladder) (simplified)</a>
+
+<a href="../articles_physics_simplified/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone_simplified.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Null Field and the Ladder (simplified)</a>
+
+<a href="../articles_physics_simplified/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone-in-the-biquaternion-algebra-the-light-cone_simplified.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Light Cone as a Zero-Divisor Cone (simplified)</a>
+
+<a href="../articles_physics_simplified/the-product-of-two-unipotent-elements-and-its-spectrum_simplified.html">The Product of Two Unipotent Elements and Its Spectrum: Two Unipotent Motions (simplified)</a>
+
+<a href="../articles_physics_simplified/potency-the-n-norm-and-spectral-regularity-and-degeneracy_simplified.html">Potency, the N Norm and Spectral Regularity and Degeneracy: The Four Names and Their Physical Readings (simplified)</a>
 
 #### The sectors and the carriers
 
@@ -164,17 +178,9 @@
 
 <a href="../articles_physics_simplified/four-vectors-and-the-interval_simplified.html">Four-Vectors and the Interval (simplified)</a>
 
-<a href="../articles_physics_simplified/the-region-of-mass-in-motion_simplified.html">Mass in Motion: The Region of Both Invariants (simplified)</a>
-
-<a href="../articles_physics_simplified/the-massless-regime_simplified.html">The Massless Regime (simplified)</a>
-
-<a href="../articles_physics_simplified/the-null-cone-the-massless-boundary_simplified.html">The Null Cone: The Massless Boundary (simplified)</a>
-
 <a href="../articles_physics_simplified/causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form_simplified.html">Causality and the Light Cone as an Information Barrier in Biquaternionic Form (simplified)</a>
 
 <a href="../articles_physics_simplified/the-invariant-measure-on-the-mass-shell_simplified.html">The Invariant Measure on the Mass Shell (simplified)</a>
-
-<a href="../articles_physics_simplified/the-rest-frame-and-the-exceptional-point_simplified.html">The Rest Frame and the Exceptional Point (simplified)</a>
 
 #### The objects on the arena
 

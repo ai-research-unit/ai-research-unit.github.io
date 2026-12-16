@@ -486,12 +486,12 @@ Eight readings, each with a boundary. The kernel is the clock, the frequency its
 - [The Derivative, the Field and the Transform](the-derivative-the-field-and-the-transform.html), the archived dictionary of the symbol and the wave-number transcription.
 - [Relational Time from the Sector Exchange: The Material and Informational Clocks](relational-time-from-the-sector-exchange-the-material-and-informational-clocks.html), the archived reading of the clock that the algebra supplies and the arrow it does not.
 - [The Three Wavenumbers of a Particle](the-three-wavenumbers-of-a-particle.html), the archived reading of the three rates.
-- [The Group of Invertibles, the Cone and the Orders](the-group-of-invertibles-the-cone-and-the-orders.html), the archived reading of the massless pole set.
-- [The Massless Regime](the-massless-regime.html), the archived reading of the pole at the vertex.
-- [The Rest Frame and the Exceptional Point](the-rest-frame-and-the-exceptional-point.html), the archived reading of the meeting of two poles.
-- [The Group of Invertibles, the Cone and the Orders](the-group-of-invertibles-the-cone-and-the-orders.html), the archived positive half of the isometry condition.
+- [Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html), the archived reading of the massless pole set.
+- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime)](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), the archived reading of the pole at the vertex.
+- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (the rest frame and the exceptional point)](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), the archived reading of the meeting of two poles.
+- [Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html), the archived positive half of the isometry condition.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), the archived reading of the probability as a pairing and not a norm.
-- [The Partition: Two Invariants and Four Regimes](the-partition-two-invariants-and-four-regimes.html), the archived reading of the three species of the probability product.
+- [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), the archived reading of the three species of the probability product.
 - [Curved-Spacetime KMS and Modular Flow](curved-spacetime-kms-and-modular-flow.html), the archived thermal reading, which needs a state other than the unit's.
 - [The Bisognano–Wichmann Theorem under the Biquaternion Framework](the-bisognano-wichmann-theorem-under-the-biquaternion-framework.html), the archived identification of a modular flow with a boost.
 - [The Unruh Effect in Biquaternionic Form](the-unruh-effect-in-biquaternionic-form.html), the archived reading of that flow by an accelerated observer.

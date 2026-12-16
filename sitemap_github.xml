@@ -310,7 +310,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-axf-matrices-axis-free-integer-entries.html</loc>
@@ -322,7 +322,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/idempotents-ideals-and-observables.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-modules-what-the-algebra-acts-on.html</loc>
@@ -330,7 +330,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-spectrum-and-the-two-modes.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/biorthogonal-quantum-mechanics-and-the-biquaternion-spectrum.html</loc>
@@ -338,51 +338,75 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-four-products-composition-probability-causality-and-the-indefinite-form.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-four-forms-and-the-four-norms.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-h-norm-amplitude-and-frame.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-n-norm-mass-angle-and-the-cone.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-k-norm-and-the-indefinite-structure.html</loc>
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-light-cone-as-the-biquaternion-zero-divisor-cone.html</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_physics/energy-and-information-four-conservation-laws-from-one-identity.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-mass-shell-and-the-scalar-part.html</loc>
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-partition-two-invariants-and-four-regimes.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-vacuum-and-the-nilpotent-ladder.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices.html</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-four-sectors-on-the-two-indefinite-slices-dimensions-mass-and-purity.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-group-of-invertibles-the-cone-and-the-orders.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-n-regular-spectrally-regular-sector-apotent-elements.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone-in-the-biquaternion-algebra-the-light-cone.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-product-of-two-unipotent-elements-and-its-spectrum.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/potency-the-n-norm-and-spectral-regularity-and-degeneracy.html</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-two-sectors-the-hermitian-split-and-the-four-bridges.html</loc>
@@ -402,7 +426,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-spin-one-anti-hermitian-subspace.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html</loc>
@@ -410,7 +434,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-operators-of-the-algebra.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/biquaternion-physical-interpretation-of-operator-chirality.html</loc>
@@ -418,19 +442,19 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-derivative-the-field-and-the-transform.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-harmonic-analysis-a-change-of-description.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-exponential-and-its-three-pairings.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-quadratic-map-and-the-singular-sets.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-symplectic-form-and-the-biquaternion-norm-cone.html</loc>
@@ -562,19 +586,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/four-vectors-and-the-interval.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-region-of-mass-in-motion.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-massless-regime.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-null-cone-the-massless-boundary.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form.html</loc>
@@ -582,10 +594,6 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-invariant-measure-on-the-mass-shell.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-rest-frame-and-the-exceptional-point.html</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
@@ -906,7 +914,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-grading-fermion-parity-and-the-two-sectors-in-biquaternionic-form.html</loc>
@@ -1138,7 +1146,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-relativistic-quantum-space-as-a-fluid.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-current-algebra.html</loc>
@@ -1162,15 +1170,15 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-two-scales-of-the-field-the-proper-density-and-the-euclidean-size.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-massless-fluid-where-the-label-and-value-charts-both-fail.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-klein-gordon-equation-in-biquaternionic-polar-variables.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-spin-zero-fluid.html</loc>
@@ -1182,7 +1190,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-quantum-stress-tensor-of-the-biquaternion-scalar-field.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-dirac-equation-in-biquaternionic-polar-variables.html</loc>
@@ -3142,7 +3150,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-loop-cut-alone-the-amplitude-that-varies-slowly-and-the-ledger-that-does-not-move.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/relativistic-mechanics-from-the-dirac-wave.html</loc>
@@ -3150,7 +3158,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-null-four-momentum.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-non-quantum-limit-of-the-biquaternion-model.html</loc>
@@ -3442,7 +3450,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-free-proca-equation-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength.html</loc>
@@ -3462,7 +3470,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-dirac-field-in-a-particular-spatial-direction.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/degenerate-solutions-of-the-biquaternionic-proca-equation.html</loc>
@@ -3554,7 +3562,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/wave-particle-duality-and-the-fourier-transform.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/wave-particle-duality-and-the-count-of-degrees-of-freedom.html</loc>
@@ -3586,7 +3594,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/conformal-invariance-and-the-massless-limit-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-free-components-maxwell-proca-dirac-and-klein-gordon.html</loc>
@@ -4570,7 +4578,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-photon-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-fock-space-of-electrodynamics-two-statistics-and-two-transverse-polarisations.html</loc>
@@ -4642,7 +4650,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/scattering-for-the-quaternionic-dirac-operator-the-lippmann-schwinger-equation-the-radiation-condition-and-faddeevs-greens-function.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-electrodynamics.html</loc>
@@ -5146,7 +5154,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-kerr-schild-sub-class-and-the-vacuum-wave.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/newman-penrose-and-general-relativity-the-equivalence-that-is-a-change-of-basis.html</loc>
@@ -5242,11 +5250,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/black-hole-thermodynamics-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/hawking-radiation-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/curved-spacetime-kms-and-modular-flow.html</loc>
@@ -5254,7 +5262,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-unruh-effect-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-bisognano-wichmann-theorem-under-the-biquaternion-framework.html</loc>
@@ -5617,10 +5625,6 @@
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-light-cone-as-the-biquaternion-zero-divisor-cone_simplified.html</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/energy-and-information-four-conservation-laws-from-one-identity_simplified.html</loc>
     <lastmod>2026-12-12</lastmod>
   </url>
@@ -5629,20 +5633,48 @@
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-partition-two-invariants-and-four-regimes_simplified.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy_simplified.html</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-vacuum-and-the-nilpotent-ladder_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices_simplified.html</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-four-sectors-on-the-two-indefinite-slices-dimensions-mass-and-purity_simplified.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles_simplified.html</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-group-of-invertibles-the-cone-and-the-orders_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-n-regular-spectrally-regular-sector-apotent-elements_simplified.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements_simplified.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements_simplified.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements_simplified.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone_simplified.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone-in-the-biquaternion-algebra-the-light-cone_simplified.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-product-of-two-unipotent-elements-and-its-spectrum_simplified.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/potency-the-n-norm-and-spectral-regularity-and-degeneracy_simplified.html</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-two-sectors-the-hermitian-split-and-the-four-bridges_simplified.html</loc>
@@ -5825,28 +5857,12 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-region-of-mass-in-motion_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-massless-regime_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-null-cone-the-massless-boundary_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form_simplified.html</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-invariant-measure-on-the-mass-shell_simplified.html</loc>
     <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-rest-frame-and-the-exceptional-point_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-field-strength-as-the-sum-of-two-self-dual-halves_simplified.html</loc>

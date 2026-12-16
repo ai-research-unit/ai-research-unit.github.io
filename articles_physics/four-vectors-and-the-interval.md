@@ -679,8 +679,8 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 
 The indefinite form. [The K Norm and the Indefinite Structure](the-k-norm-and-the-indefinite-structure.html) is the previous entry of the series, and its §*The Six Restrictions* is where the coincidence of the two null sets is proved.
 
-The partition. [The Partition: Two Invariants and Four Regimes](the-partition-two-invariants-and-four-regimes.html) places the momentum among the four sectors of the norm and the spectrum.
+The partition. [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) places the momentum among the four sectors of the norm and the spectrum.
 
-The group of invertibles. [The Group of Invertibles, the Cone and the Orders](the-group-of-invertibles-the-cone-and-the-orders.html) reads the complement of the cone as the set of reversible processes.
+The group of invertibles. [Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html) reads the complement of the cone as the set of reversible processes.
 
 The mathematics. [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) owns the double covers and the orbit classification, and [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) owns the norm, the invertibles and the cone.

@@ -36,21 +36,35 @@
 
 <a href="../articles_physics/the-k-norm-and-the-indefinite-structure.html">The K Norm and the Indefinite Structure</a>
 
-<a href="../articles_physics/the-light-cone-as-the-biquaternion-zero-divisor-cone.html">The Light Cone as the Biquaternion Zero-Divisor Cone</a>
-
-#### The two ledgers and the partition
+#### The two ledgers
 
 <a href="../articles_physics/energy-and-information-four-conservation-laws-from-one-identity.html">Energy and Information: Four Conservation Laws from One Identity</a>
 
 <a href="../articles_physics/the-mass-shell-and-the-scalar-part.html">The Mass Shell and the Scalar Part: What a Congruence Preserves</a>
 
-<a href="../articles_physics/the-partition-two-invariants-and-four-regimes.html">The Partition: Two Invariants and Four Regimes</a>
+#### The Spectral Strata and the N Norm
 
-<a href="../articles_physics/the-vacuum-and-the-nilpotent-ladder.html">The Vacuum and the Nilpotent Ladder</a>
+<a href="../articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes</a>
 
-<a href="../articles_physics/the-four-sectors-on-the-two-indefinite-slices-dimensions-mass-and-purity.html">The Four Sectors on the Two Indefinite Slices: Dimensions, Mass and Purity</a>
+<a href="../articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Two Indefinite Slices, Dimensions, Mass and Purity</a>
 
-<a href="../articles_physics/the-group-of-invertibles-the-cone-and-the-orders.html">The Group of Invertibles, the Cone and the Orders</a>
+<a href="../articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders</a>
+
+<a href="../articles_physics/the-n-regular-spectrally-regular-sector-apotent-elements.html">The N-Regular, Spectrally Regular Sector: Apotent Elements (mass in motion)</a>
+
+<a href="../articles_physics/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html">The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (the rest frame and the exceptional point)</a>
+
+<a href="../articles_physics/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html">The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (the massless regime)</a>
+
+<a href="../articles_physics/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html">The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (the vacuum and the ladder)</a>
+
+<a href="../articles_physics/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Null Field and the Ladder</a>
+
+<a href="../articles_physics/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone-in-the-biquaternion-algebra-the-light-cone.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Light Cone as a Zero-Divisor Cone</a>
+
+<a href="../articles_physics/the-product-of-two-unipotent-elements-and-its-spectrum.html">The Product of Two Unipotent Elements and Its Spectrum: Two Unipotent Motions</a>
+
+<a href="../articles_physics/potency-the-n-norm-and-spectral-regularity-and-degeneracy.html">Potency, the N Norm and Spectral Regularity and Degeneracy: The Four Names and Their Physical Readings</a>
 
 #### The sectors and the carriers
 
@@ -166,17 +180,9 @@
 
 <a href="../articles_physics/four-vectors-and-the-interval.html">Four-Vectors and the Interval</a>
 
-<a href="../articles_physics/the-region-of-mass-in-motion.html">Mass in Motion: The Region of Both Invariants</a>
-
-<a href="../articles_physics/the-massless-regime.html">The Massless Regime</a>
-
-<a href="../articles_physics/the-null-cone-the-massless-boundary.html">The Null Cone: The Massless Boundary</a>
-
 <a href="../articles_physics/causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form.html">Causality and the Light Cone as an Information Barrier in Biquaternionic Form</a>
 
 <a href="../articles_physics/the-invariant-measure-on-the-mass-shell.html">The Invariant Measure on the Mass Shell</a>
-
-<a href="../articles_physics/the-rest-frame-and-the-exceptional-point.html">The Rest Frame and the Exceptional Point</a>
 
 #### The objects on the arena
 

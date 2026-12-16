@@ -1,6 +1,6 @@
-# __The Group of Invertibles, the Cone and the Orders__
+# __Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders__
 
-----> <a href="../articles_physics_simplified/the-group-of-invertibles-the-cone-and-the-orders_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
