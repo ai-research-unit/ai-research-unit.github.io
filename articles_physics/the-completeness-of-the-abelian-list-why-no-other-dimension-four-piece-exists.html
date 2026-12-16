@@ -140,7 +140,7 @@ $A_{\imath}\partial_{\imath} A_{\jmath}$ (not a scalar). Nothing survives.</p>
 <p><strong>Two derivatives.</strong> Two structures, and they are $F^{2}$ and $F\tilde F$:</p>
 <p>$$
 F_{\imath\jmath}F_{\imath\jmath},\qquad
-\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}.
+\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}.
 $$</p>
 <p>Every other two-derivative contraction of $A$ is either $F^{2}$ rewritten (because $\partial A\partial A$ splits into
 the antisymmetric part, which is $F^{2}/4$, and the symmetric part, which is $\partial_{\imath} A_{\jmath}\partial_{\imath} A_{\jmath}$
@@ -195,15 +195,15 @@ scalar structures, no mixed. The list is the seven minus $F\tilde F$.</p>
 <h2 id="the-redundancies">The Redundancies</h2>
 <p><strong>Integration by parts, and the one that matters.</strong> The abelian Chern–Simons current is</p>
 <p>$$
-K_{\imath}=4\,\epsilon_{\imath\jmath\rho\sigma}A_{\jmath}\,\partial_\rho A_\sigma,
+K_{\imath}=4\,\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath}\,\partial_\rho A_\sigma,
 \qquad
 F\tilde F=\partial_{\imath} K_{\imath},
 $$</p>
 <p>which follows in two lines: writing $F=2\partial A$ and using the antisymmetry of $\epsilon$,</p>
 <p>$$
-\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}
-=4\,\epsilon_{\imath\jmath\rho\sigma}\partial_{\imath} A_{\jmath}\,\partial_\rho A_\sigma
-=4\,\partial_{\imath}\bigl(\epsilon_{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma\bigr),
+\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}
+=4\,\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}\partial_{\imath} A_{\jmath}\,\partial_\rho A_\sigma
+=4\,\sum_{\imath}\partial_{\imath}\bigl(\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma\bigr),
 $$</p>
 <p>the second equality because the term with the derivatives on $A_{\jmath}$ carries $\partial_{\imath}\partial_\rho$, which
 is symmetric, against $\epsilon_{\imath\jmath\rho\sigma}$, which is antisymmetric, and therefore vanishes. A total
@@ -288,7 +288,7 @@ choice statable — one can say exactly what is being dropped.</p>
 <h2 id="checks">Checks</h2>
 <ol>
 <li>The structures. Seven; six are the list, $F\tilde F$ the total derivative.</li>
-<li>The total derivative. $F\tilde F=\partial_{\imath} K_{\imath}$ with $K_{\imath}=4\epsilon_{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma$.</li>
+<li>The total derivative. $F\tilde F=\partial_{\imath} K_{\imath}$ with $K_{\imath}=4\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma$.</li>
 <li>The gauge-forbidden. $A^{2}$ (mass), $A^{4}$ (shift), the cubic scalar.</li>
 <li>The dimension-five. $\bar{\tilde{Ξ}}\sigma F\tilde{Ξ}$; $(\Xi^{\natural}\Xi)$ times a derivative.</li>
 <li>The dimension-six. The four-fermion operators.</li>
@@ -318,11 +318,11 @@ has no monopole and its field strength is exact.</p>
 <tbody>
 <tr>
 <td>$F\tilde F$</td>
-<td>$\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$, the total derivative</td>
+<td>$\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$, the total derivative</td>
 </tr>
 <tr>
 <td>$K_{\imath}$</td>
-<td>the abelian Chern–Simons current, $4\epsilon_{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma$</td>
+<td>the abelian Chern–Simons current, $4\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath}\partial_\rho A_\sigma$</td>
 </tr>
 <tr>
 <td>$D_{\imath}$</td>

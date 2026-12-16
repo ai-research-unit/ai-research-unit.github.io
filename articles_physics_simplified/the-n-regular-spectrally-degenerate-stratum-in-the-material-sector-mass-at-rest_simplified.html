@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The N-Regular, Spectrally Degenerate Stratum in the Material Sector: Mass at Rest (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The cell on the material slice is the punctured scalar line, real dimension, with double eigenvalue; its physical reading is the rest frame and its…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-n-regular-spectrally-degenerate-stratum-in-the-material-sector-mass-at-rest-simplified"><strong>The N-Regular, Spectrally Degenerate Stratum in the Material Sector: Mass at Rest (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-n-regular-spectrally-degenerate-stratum-in-the-material-sector-mass-at-rest.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The cell $\Sigma_{10}$ on the material slice is the punctured scalar line $\{i p_0e_t:p_0\neq0\}$, real dimension $1$, with double eigenvalue $ip_0$; its physical reading is the rest frame and its mass shell meets it at $\pm im e_t$.</p>
+<p><strong>Symbols:</strong> $N=-p_0^{2}$, $B^{2}=0$, $\eta_{\pm}=ip_0$, $\vec\Pi_{\mathrm{nil}}$ a complex nilpotent.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-line">1. The line</h3>
+<p>$B^{2}=\lvert\vec p\rvert^{2}=0$ forces $\vec p=0$; then $N=-p_0^{2}\neq0$ forces $p_0\neq0$. So the cell is $\mathbb{R}(ie_t)$ minus the origin. The rest frame has arbitrary energy $p_0$ and no momentum; the line is not a point because energy is free.</p>
+<h3 id="2-the-double-eigenvalue">2. The double eigenvalue</h3>
+<p>On the line the characteristic polynomial is $(\zeta-ip_0)^{2}$, so the two eigenvalues coincide. The element is the scaled unipotent $i p_0e_t$; the spectral statement of rest is that the two modes are not separated and the element has no direction.</p>
+<h3 id="3-the-mass-shell-and-the-boost">3. The mass shell and the boost</h3>
+<p>The mass shell $N=-m^{2}$ meets the line at $p_0=\pm m$: the positive- and negative-energy rest frames. The line is fixed by every rotation and is the endpoint of the boost orbit of every timelike momentum, reached at the single rapidity $\operatorname{artanh}(\lvert\vec p\rvert/E)$. Rest is a limit of the open stratum.</p>
+<h3 id="4-what-is-absent">4. What is absent</h3>
+<p>The Jordan face of the complex stratum needs a complex isotropic vector; a real spatial vector has $B^{2}=\lvert\vec p\rvert^{2}$, which vanishes only at zero. So the exceptional point is not material and the material cell is the scalar line alone.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The source table, I.15.l–I.15.o, the numerical check and the detailed rotation and boost orbits. Kept: the line and its dimension, the double root, the scaled-unipotent name, the mass-shell points, the rest-as-vertex picture and the absence of the Jordan face.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

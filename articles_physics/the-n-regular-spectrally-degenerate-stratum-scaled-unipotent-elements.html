@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The N-Regular, Spectrally Degenerate Stratum: Scaled Unipotent Elements — Biquaternion Universe</title>
+  <meta name="description" content="This entry reads the third of the five parts of the tenth section: the stratum on which the norm survives and the spectral splitting does not.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements"><strong>The N-Regular, Spectrally Degenerate Stratum: Scaled Unipotent Elements</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>This entry reads the third of the five parts of the tenth section: the stratum on which the norm survives and the spectral splitting does not.</p>
+<p>$$
+\Sigma_{10}=\{N\neq0,\ B^{2}=0\},\qquad N=Q_t^{2}+B^{2},\qquad B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}.
+$$</p>
+<p>The predicates are the ones the partition entry named. The norm $N$ asks whether the element has an invariant magnitude. The vector square $B^{2}$ asks whether its two eigenvalues are separated. On this stratum the first answer is yes and the second is no, and the two answers do not conflict: on the cone the second predicate fails by hypothesis, and the first then reduces to the single condition $Q_t\neq0$.</p>
+<p><strong>The potency name.</strong> The stratum is the <strong>scaled unipotent stratum</strong> $\Sigma_{10}$: every element is $\digamma_{\mathrm{scl}}u$ with $u$ unipotent and $\digamma_{\mathrm{scl}}=Q_t$.</p>
+<p>The first claim is that invertibility and spectral separation are independent. An element here is invertible — it has an inverse, it generates a flow, it admits a logarithm and a polar decomposition — and it has no second eigenvalue. Everything the algebra does with units it still does here; what fails is the one operation that needs two distinct eigenvalues, namely the eigenbasis.</p>
+<p>The second claim is that this stratum has two faces and the predicates cannot see the difference. The scalar line $\tilde Q=Q_te_t$ is semisimple: the eigenvalue is repeated and the element is diagonalisable. The Jordan part $\tilde Q=Q_te_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}^{2}=0$ is defective: the eigenvalue is repeated and the element is a single Jordan block. Both satisfy $N\neq0$ and $B^{2}=0$. The split is by the minimal polynomial, and it is the one place in the arrangement where a sector's own interior matters more than its boundary.</p>
+<p>The third claim is that the scalar line is exactly the centre of the algebra. The semisimple face of the stratum is the centre minus the origin, and not a slice chosen inside it. The consequence is sharp: on the scalar line left multiplication is a scalar operator with a four-dimensional eigenspace, so no basis is preferred, and the frame is not a function of the element. <strong>The sign of the left action.</strong> A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (<em>The Classical Origin of $g-2$ in Biquaternionic Form</em>, §<em>The Algebraic Factor Two</em>).</p>
+<p>The fourth claim is that the Jordan part is the exceptional point, and that its three symptoms are three theorems. The eigenvalues have coalesced, the eigenbasis has gone, and what survives in its place is a flag. The inverse has a double pole, the exponential is truncated to a term linear in the parameter, and the defect is a direction rather than a magnitude.</p>
+<p>The fifth claim is that the material share of the stratum is one real line. The vector square is a sum of three real squares on the real slice, so it is definite, so it has no non-zero isotropic vector: no real momentum has $B^{2}=0$ except the momentum at rest. The rest frame is material and the exceptional point is not, and the difference is a sign of a sum of squares.</p>
+<p>The sixth claim is that the stratum has the polar word and lacks the eigenbasis, and that this is the exact complement of the massless stratum. The two mixed strata are the two ways for the two descriptions to fail, and each fails where the other holds.</p>
+<p>The interpretation labels continue the section's sequence. The partition entry carries I.10.a to I.10.l and the mass-in-motion entry carries I.10.m to I.10.x. This entry carries I.10.y and I.10.z, and then two-letter suffixes I.10.aa onwards, so that the letters of the section are exhausted in a stated order rather than restarted in silence.</p>
+<p>Nothing below is a model of a particle. The stratum is cut on the algebra by two equations, and each name is a reading of the part of it that matter or a complexified momentum reaches. §<em>The Limits</em> states what the readings do not carry.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Mathematical Content</th>
+<th>Source Mathematical Article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the definition, the five descriptions, the geometry, the two regimes, the centraliser, the corner data, the multiplication and inversion, the relation to the two cones</td>
+<td><a href="../articles_maths/the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html">The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements</a></td>
+</tr>
+<tr>
+<td>the Jordan basis, the canonical flag and the equation of the sector</td>
+<td><a href="../articles_maths/the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html">The Jordan Basis of a Spectrally Degenerate Biquaternion</a></td>
+</tr>
+<tr>
+<td>the characteristic polynomial, the repeated eigenvalue and the discriminant</td>
+<td><a href="../articles_maths/the-spectrum-of-a-biquaternion.html">The Spectrum</a></td>
+</tr>
+<tr>
+<td>the two predicates, the independence of the cones and the chain of invariants</td>
+<td><a href="../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html">Relations between the N Norm and Spectral Regularity and Degeneracy</a></td>
+</tr>
+<tr>
+<td>the corners, the corner rule and the off-diagonal nilpotents</td>
+<td><a href="../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the modulus, the unit factor and the polar word on the whole N-regular part</td>
+<td><a href="../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html">The Complete Polar Decomposition of an N-Regular Biquaternion</a></td>
+</tr>
+<tr>
+<td>the multiplicative norm, the group of invertibles and the null cone</td>
+<td><a href="../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html">N-Regularity and N-Degeneracy in the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the rank of left and right multiplication, the annihilators and the two-sided operator</td>
+<td><a href="../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html">The Four General Products and Their Relations over the Biquaternion Algebra</a></td>
+</tr>
+<tr>
+<td>the exponential and the logarithm in the degenerate regimes</td>
+<td><a href="../articles_maths/biquaternion-elementary-functions.html">Biquaternion Elementary Functions</a></td>
+</tr>
+<tr>
+<td>the exponential as a Fourier kernel, the root supplied by the element and the Hermitian norm of the flow</td>
+<td><a href="../articles_maths/relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html">Relations between the Biquaternion Exponential and the Fourier Kernel</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>The first row owns everything structural. This entry does not reprove the sector theorems: it states them, verifies the witnesses numerically, and reads them. The remaining rows supply the four things the entry uses and does not build — the Jordan basis and its flag, the corners, the polar word, and the exponential with its Hermitian norm.</p>
+<h2 id="definition-and-characterisation">Definition and Characterisation</h2>
+<h3 id="definition-and-characterisation-in-brief">Definition and Characterisation, in Brief</h3>
+<p>The stratum is the spectral cone minus the null cone.</p>
+<p>$$
+\Sigma_{10}=\mathcal S\setminus\mathcal N,\qquad
+\mathcal S=\{B^{2}=0\},\qquad
+\mathcal N=\{N=0\}.
+$$</p>
+<p>An element of the stratum is: An invertible element with $B^{2}=0$; an element with $B^{2}=0$ and a non-zero scalar part; a scalar times a unipotent, $Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}^{2}=0$; a non-zero complex multiple of a unipotent element; and an invertible element whose two eigenvalues coincide at $Q_t$.</p>
+<p>The dimension drops by two from the open stratum. The stratum has complex dimension three and real dimension six, against four and eight for $\Sigma_{11}$ (the apotent stratum). It is Zariski-open inside the cone $\mathcal S$, it is connected, and it is a cone with its apex removed.</p>
+<p>Over 196 random elements, drawn with $Q_t$ complex and $\vec Q$ a random isotropic vector, the two identities</p>
+<p>$$
+N=Q_t^{2},\qquad (\tilde Q-Q_te_t)^{2}=0
+$$</p>
+<p>held to $3.6\times10^{-15}$.</p>
+<p>The potency name is the <strong>scaled unipotent</strong> one: every element of $\Sigma_{10}$ is $Q_tu$ with $u$ unipotent, and the scalar line $u=e_t$ is the rest frame proper, the trivial unipotent whose potency is $1/Q_t$. The Jordan face $u\neq e_t$ is complex and lies on neither real slice.</p>
+<h3 id="two-predicates-that-coincide">Two Predicates That Coincide</h3>
+<p>The two conditions are not independent here, and this is the point of the stratum.</p>
+<p>$$
+B^{2}=0\ \Longrightarrow\ N=Q_t^{2},
+\qquad
+\text{so on }\mathcal S:\quad N\neq0\iff Q_t\neq0 .
+$$</p>
+<p>Norm-regularity becomes a condition on the scalar part. On the cone, invertibility is the survival of the scalar part and nothing else. That is why the stratum is described by two equations rather than by three: the element is invertible exactly when the scalar part is non-zero, and the scalar part is the eigenvalue.</p>
+<p>The discriminant of the characteristic polynomial vanishes on the stratum and nowhere else on the cone.</p>
+<p>$$
+X^{2}-2Q_tX+N,\qquad \Delta_\Phi=4Q_t^{2}-4N=-4B^{2}.
+$$</p>
+<p><strong>So the stratum is the locus of invertible elements with vanishing discriminant.</strong> In the $2\times2$ matrix images of the algebra the same sentence reads: the determinant is non-zero and the discriminant is zero. The two invariants are not the same invariant, and the stratum is the proof: one of them is non-zero while the other vanishes.</p>
+<p>The transversality is generic on the Jordan part and undefined on the scalar line.</p>
+<p>$$
+\vec\nabla_\Phi N=2(Q_t,\vec Q),\qquad \vec\nabla_\Phi B^{2}=2(0,\vec Q).
+$$</p>
+<p>On the Jordan part both gradients are non-zero and they are proportional only if $Q_t=0$, which cannot happen here; so the two hypersurfaces cross transversally along $\Sigma_{\mathrm{J},10}$. On the scalar line the gradient of $B^{2}$ vanishes, the cone is singular, and the question of transversality does not arise.</p>
+<h3 id="five-descriptions-of-one-condition">Five Descriptions of One Condition</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>description</th>
+<th>statement</th>
+<th>what it fixes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>predicate</td>
+<td>$N\neq0$, $B^{2}=0$</td>
+<td>the two invariants</td>
+</tr>
+<tr>
+<td>cone difference</td>
+<td>$\mathcal S\setminus\mathcal N$</td>
+<td>the position among the strata</td>
+</tr>
+<tr>
+<td>scalar part</td>
+<td>$Q_t\neq0$ on $\mathcal S$</td>
+<td>the eigenvalue</td>
+</tr>
+<tr>
+<td>unipotent form</td>
+<td>$Q_t(e_t+\vec\Pi_{\mathrm{nil}})$, $\vec\Pi_{\mathrm{nil}}^{2}=0$</td>
+<td>the defect and its direction</td>
+</tr>
+<tr>
+<td>unit with one eigenvalue</td>
+<td>spectrum $\{Q_t\}$ with multiplicity two</td>
+<td>the spectral type</td>
+</tr>
+</tbody>
+</table></div>
+<p>The five descriptions are equivalent and each names a different datum. The pair $(Q_t,\vec\Pi_{\mathrm{nil}})$ is determined by the element — the scalar part gives $Q_t$ and the vector part gives $\vec\Pi_{\mathrm{nil}}$ — so the unipotent form is a bijection and not a parametrisation with a kernel.</p>
+<p>The bijection is between the stratum and a product.</p>
+<p>$$
+\mathbb{C}^{\times}\times\{\vec\Pi_{\mathrm{nil}}\in\mathbb{C}^{3}:\vec\Pi_{\mathrm{nil}}^{2}=0\}\longrightarrow\Sigma_{10},\qquad
+(Q_t,\vec\Pi_{\mathrm{nil}})\mapsto Q_t(e_t+\vec\Pi_{\mathrm{nil}}).
+$$</p>
+<p>The second factor is the isotropic cone in $\mathbb{C}^{3}$, of complex dimension two, and the first factor is a punctured complex line, of dimension one. The count is three, and it is the count the geometry gives.</p>
+<h3 id="the-geometry-a-cone-with-the-apex-removed">The Geometry: a Cone With the Apex Removed</h3>
+<p>The stratum is a complex cone of dimension three with its apex deleted.</p>
+<p>$$
+\dim_{\mathbb{C}}\Sigma_{10}=3,\qquad
+\dim_{\mathbb{R}}\Sigma_{10}=6 .
+$$</p>
+<p>The cone it sits in is the cone over a conic. The set $\mathcal S=\{B^{2}=0\}$ is the cone in $\mathbb{C}^{4}$ over the smooth conic $\{Q_x^{2}+Q_y^{2}+Q_z^{2}=0\}\subset\mathbb{P}^{2}$, and its vertex is the scalar line. That line is exactly the singular locus of the cone: the gradient of $B^{2}$ vanishes there and nowhere else. The stratum contains the singular locus minus the origin, since a point of the scalar line with $Q_t\neq0$ is in the stratum.</p>
+<p>The stratum is stable under every non-zero complex scalar and under no zero scalar. Multiplication by $0$ sends it to the origin, which is not in the stratum. So it is a cone whose apex has been removed, and the apex belongs to its closure: the closure of the stratum is the whole cone $\mathcal S$, and the part of the closure it does not contain is the nilpotent stratum $\Sigma_{00}$.</p>
+<p>This is where the split in §<em>The Two Regimes</em> comes from. The scalar line is the vertex of the cone and the Jordan part is the smooth part. A stratum whose interior contains a singularity has two behaviours, and this one does: the semisimple face is the vertex and the defective face is the smooth part.</p>
+<h3 id="the-split-the-predicates-cannot-see">The Split the Predicates Cannot See</h3>
+<p>A sector is a pair of truth values, and a truth value is not an interior.</p>
+<p>$$
+\Sigma_{10}=\underbrace{\Sigma_{\mathrm{s},10}}_{\text{semisimple}}\ \sqcup\ \underbrace{\Sigma_{\mathrm{J},10}}_{\text{defective}},
+\qquad
+\text{both with }N\neq0,\ B^{2}=0 .
+$$</p>
+<p>The two faces are separated by the minimal polynomial and by nothing else.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>question</th>
+<th>the scalar line</th>
+<th>the Jordan part</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>minimal polynomial</td>
+<td>$X-Q_t$</td>
+<td>$(X-Q_t)^{2}$</td>
+</tr>
+<tr>
+<td>diagonalisable</td>
+<td>yes</td>
+<td>no</td>
+</tr>
+<tr>
+<td>idempotents in the centraliser</td>
+<td>all of them</td>
+<td>$0$ and $e_t$ only</td>
+</tr>
+<tr>
+<td>diagonal matrix</td>
+<td>$Q_tI$</td>
+<td>$J_2(Q_t)$</td>
+</tr>
+<tr>
+<td>what survives instead</td>
+<td>every idempotent pair</td>
+<td>one flag</td>
+</tr>
+<tr>
+<td>dimension</td>
+<td>$1$ complex</td>
+<td>$3$ complex, open dense</td>
+</tr>
+</tbody>
+</table></div>
+<p>The pair of numbers $(N\neq0,\,B^{2}=0)$ is the same in both columns. The chain of invariants runs from the element to its spectrum and stops: the predicates see the eigenvalue and not the multiplicity of the minimal polynomial. This is the sharpest sense in which the partition entry's four names are coarse: the fourth name in the table is not one behaviour but two.</p>
+<p>$\tilde Q=e_t$ has $Q_t=1$, a repeated eigenvalue, and no defect at all. So the degenerate stratum contains the element that does nothing, and it contains it in its semisimple face. Any claim of the form <em>spectrally degenerate means non-diagonalisable</em> is refuted by one element.</p>
+<h3 id="connected-and-the-phase-loop">Connected, and the Phase Loop</h3>
+<p>The stratum is connected. It is $\mathbb{C}^{\times}$ times the punctured isotropic cone, and both factors are connected. The whole stratum is therefore one piece, in contrast with the four names, which are four pieces.</p>
+<p>It is not simply connected, and the loop that shows it is the phase of the scalar part.</p>
+<p>$$
+\tilde Q(s)=e^{2\pi is}\,Q,\qquad 0\le s\le 1,\qquad Q\in\Sigma_{10}\ \text{fixed}.
+$$</p>
+<p>Along the loop the norm is</p>
+<p>$$
+N(\tilde Q(s))=e^{4\pi is}N(Q),
+$$</p>
+<p>which is non-zero for every $s$, so the loop lies in the stratum. Its image under $N$ winds twice around the origin; a loop of non-zero winding in $\mathbb{C}^{\times}$ is not null-homotopic; hence the loop in the stratum is not null-homotopic either.</p>
+<p>The reading is that the only loop in the stratum is a phase, and that the norm sees it doubled. The scalar part is a circle, the norm is its square, and a full turn of the element is two turns of the invariant. The stratum has one circular direction and nothing else that the fundamental group can see; the open stratum $\Sigma_{11}$ had the same doubling, produced by the vector part instead of the scalar part.</p>
+<h2 id="geometry">Geometry</h2>
+<h3 id="the-centre-is-the-scalar-line">The Centre Is the Scalar Line</h3>
+<p>The semisimple face of the stratum is the first carrier.</p>
+<p>$$
+\Sigma_{10}\cap\mathbb{B}_{C}=\mathbb{B}_{C}\setminus\{0\}=\Sigma_{\mathrm{s},10},\qquad
+\mathbb{B}_{C}=\mathbb{C}e_t .
+$$</p>
+<p>The identification is two-sided. Every non-zero central element has $B^{2}=0$ and $N=Q_t^{2}\neq0$, so every one of them is in the stratum; and every element of the scalar line is central. The Jordan part is disjoint from the centre because $\vec\Pi_{\mathrm{nil}}\neq0$ is not central. So the stratum's two faces separate along the carrier, and the carrier holds the semisimple face and none of the defective one.</p>
+<p>Left multiplication on the centre is a scalar operator. For $\tilde Q=Q_te_t$ the operator $L_{\tilde Q}$ is $Q_t$ times the identity on a four-dimensional space, so its eigenspace is the whole algebra. In any idempotent basis the matrix is $Q_tI$, so $L_{\tilde Q}-Q_tI$ has rank zero and its kernel is the whole algebra.</p>
+<h3 id="the-two-regimes">The Two Regimes</h3>
+<p>The stratum splits by the vector part.</p>
+<p>$$
+\Sigma_{10}=\Sigma_{\mathrm{s},10}\sqcup\Sigma_{\mathrm{J},10},\qquad
+\Sigma_{\mathrm{s},10}=\{Q_te_t\},\qquad
+\Sigma_{\mathrm{J},10}=\{Q_te_t+\vec\Pi_{\mathrm{nil}},\ \vec\Pi_{\mathrm{nil}}\neq0\}.
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>regime</th>
+<th>dimension</th>
+<th>minimal polynomial</th>
+<th>centraliser</th>
+<th>spectral idempotent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the scalar line $\Sigma_{\mathrm{s},10}$</td>
+<td>$1$ complex</td>
+<td>$X-Q_t$</td>
+<td>all of $\mathbb{B}$</td>
+<td>$e_t$, unique; its refinement is not</td>
+</tr>
+<tr>
+<td>the Jordan part $\Sigma_{\mathrm{J},10}$</td>
+<td>$3$ complex</td>
+<td>$(X-Q_t)^{2}$</td>
+<td>the dual numbers $\mathbb{C}[\tilde Q]$</td>
+<td>none</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The split is invisible to the two predicates.</strong> Both faces have $N\neq0$ and $B^{2}=0$, so no truth value separates them. What separates them is the minimal polynomial: for the scalar line it is linear, for the Jordan part it is the square of a linear factor.</p>
+<p>The scalar line is closed in the stratum and the Jordan part is open and dense in it. A sequence of Jordan elements with $\vec\Pi_{\mathrm{nil}}\to0$ converges to a point of the scalar line, and the limit is not in the Jordan part.</p>
+<h3 id="the-element-and-what-commutes-with-it">The Element and What Commutes With It</h3>
+<p>On the scalar line the element is central and semisimple.</p>
+<p>$$
+\tilde Q=Q_te_t,\qquad
+\tilde Q\tilde X=\tilde X\tilde Q\ \text{for every }\tilde X,\qquad
+p_{\tilde Q}(X)=X-Q_t .
+$$</p>
+<p>Everything commutes with it, so its centraliser is the whole algebra. The scalar line is the centre minus the origin, and the centre is a carrier of the algebra: it is invariant and irreducible under inner conjugation, and the action on it is trivial.</p>
+<p>The element and its inverse are on the line, and so is every power.</p>
+<p>$$
+\tilde Q^{n}=Q_t^{n}e_t,\qquad
+\tilde Q^{-1}=Q_t^{-1}e_t,
+$$</p>
+<p>so the line is closed under multiplication and inversion, and it is a subgroup of the group of invertibles isomorphic to $\mathbb{C}^{\times}$. It is the only part of the stratum that is.</p>
+<h3 id="the-two-term-writing-is-not-unique">The Two-Term Writing Is Not Unique</h3>
+<p>Every complete pair of idempotents gives a two-term writing with equal coefficients.</p>
+<p>$$
+\tilde Q=Q_t\tilde\Pi_{\mathrm{id},+}+Q_{t}\tilde\Pi_{\mathrm{id},-},\qquad
+\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,\qquad
+\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0,
+$$</p>
+<p>and the pair is not determined by $\tilde Q$. The canonical corner decomposition attached to the element has one term, $\tilde Q=Q_te_t$; every two-term refinement is a choice.</p>
+<p>This is the sharpest warning in the arrangement. On the open stratum the two-term writing is unique; on the massless stratum it is unique with one coefficient zero. Here it exists, it is not unique, and both coefficients are the same number. The non-uniqueness is not a defect of the construction: it is what a repeated coefficient means.</p>
+<p>A random idempotent $e$, its complement $f=e_t-e$, and the sum $Q_t(e+f)=Q_te_t$ agree to machine precision; the diagonal matrix of $L_{\tilde Q}$ in the basis $(e,\vec X,\vec Y,f)$ is $Q_tI$ with zero remainder, and the rank of $L_{\tilde Q}-Q_tI$ is zero.</p>
+<h3 id="the-operator-is-a-scalar">The Operator Is a Scalar</h3>
+<p>The operator reading is the strongest statement available on the line.</p>
+<p>$$
+L_{\tilde Q}=Q_t\,\mathrm{id},\qquad
+\ker(L_{\tilde Q}-Q_t\,\mathrm{id})=\mathbb{B},\qquad
+\dim_{\mathbb{C}}\ker=4 .
+$$</p>
+<p>A four-dimensional eigenspace for a repeated eigenvalue means the operator is a scalar. It is not merely diagonalisable: it is blind to every basis. Every vector is an eigenvector, every basis is an eigenbasis, and no direction is selected.</p>
+<p>The same holds on the right, and for the same reason. $R_{\tilde Q}=Q_t\,\mathrm{id}$, so the two-sided reading gives nothing beyond the scalar. The stratum's semisimple face is the one place where the two one-sided operators both collapse to one number, and that is what makes it the carrier rather than a point of the stratum.</p>
+<h3 id="the-frame-is-not-a-function-of-the-momentum">The Frame Is Not a Function of the Momentum</h3>
+<p>A rest momentum is the scalar line at an imaginary point.</p>
+<p>$$
+\tilde P_\Phi=iE e_t=i\,m\,e_t,\qquad
+\vec p_\Phi=0,\qquad
+B^{2}=0,\qquad
+N=-m^{2},\qquad
+Q_t=im .
+$$</p>
+<p>The two light-cone frequencies coincide.</p>
+<p>$$
+\eta_{+}=\eta_{-}=i\,m .
+$$</p>
+<p>What survives is a scale and a phase, and neither carries an orientation. The scale is $m$, the mass; the phase is the causal label, fixed to $i$ on the positive-energy timelike slice. The element acts as one number on every module, so a state module is multiplied by that number uniformly: the rest frame carries the rest frequency and no direction.</p>
+<p><strong>The frame is therefore not a function of the momentum.</strong> A momentum at rest does not select a frame; every frame is equally available, and the two-term writing is a choice made from outside. This is stronger than the statement that the writing is not unique: the operator has no preferred basis at all, because it has all of them.</p>
+<p>The limit is continuous in the element and discontinuous in the frame. As $\vec p\to0$ the element tends to the scalar line and the two eigenvalues coalesce. The eigenbasis does not tend anywhere: on the open stratum it is built from the root $\vec Q/B$, and $B\to0$ makes the root diverge. There is a limit of elements and no limit of bases.</p>
+<h2 id="peirce-data">Peirce Data</h2>
+<h3 id="the-corner-form-is-one-block">The Corner Form Is One Block</h3>
+<p>A chosen idempotent gives a diagonal form and a block.</p>
+<p>$$
+e\tilde Qe=Q_te,\qquad
+e\tilde Qf=\vec\Pi_{\mathrm{nil}},\qquad
+f\tilde Qe=0,\qquad
+f\tilde Qf=Q_tf,\qquad f=e_t-e,
+$$</p>
+<p>so in the corner coordinates of the pair the element is</p>
+<p>$$
+\mathsf M_{Q}=\begin{pmatrix}Q_t&amp;1\\0&amp;Q_t\end{pmatrix}=J_2(Q_t).
+$$</p>
+<p>The $1$ is a normalisation, not an eigenvalue. It is the coefficient of $\vec\Pi_{\mathrm{nil}}$ in the sum $\tilde Q=Q_te+1\cdot\vec\Pi_{\mathrm{nil}}+0\cdot\vec X+Q_tf$, and it can be changed by rescaling the corner generator while the element stays fixed.</p>
+<p>The form is invariant and the fixing condition is real. The pair $(e,f)$ and the corner vector $\vec X$ are not functions of $\tilde Q$; the four products above are. Over forty random conjugations by invertibles of norm one, the transported diagonal form closed to $5.1\times10^{-14}$.</p>
+<h3 id="the-centraliser-is-the-dual-numbers">The Centraliser Is the Dual Numbers</h3>
+<p>On the Jordan part the centraliser is a plane, and it is the dual numbers.</p>
+<p>$$
+\mathbb{C}[\tilde Q]=\{ae_t+b\vec\Pi_{\mathrm{nil}}\}=\mathbb{C}[\varepsilon]/(\varepsilon^{2}),\qquad
+[X,\tilde Q]=0\iff \vec x\times\vec\Pi_{\mathrm{nil}}=0 .
+$$</p>
+<p>The plane contains two idempotents and no more. From $a^{2}=a$ and $2ab=b$ one gets $(a,b)=(0,0)$ or $(1,0)$. So $0$ and $e_t$ are the only idempotents commuting with $\tilde Q$, and no non-trivial pair summing to $e_t$ is attached to the element.</p>
+<p>Over 120 parallel tests the commutator vanished and over 60 non-parallel tests it did not, the vector part of the test element being drawn at random.</p>
+<h3 id="the-element-and-the-defect">The Element and the Defect</h3>
+<p>Off the scalar line the element is defective.</p>
+<p>$$
+\tilde Q=Q_te_t+\vec\Pi_{\mathrm{nil}},\qquad
+\vec\Pi_{\mathrm{nil}}^{2}=0,\qquad
+\vec\Pi_{\mathrm{nil}}\neq0,\qquad
+p_{\tilde Q}(X)=(X-Q_t)^{2}.
+$$</p>
+<p>The minimal polynomial is the square of a linear factor and the element is not that factor. So the element is a single Jordan block of size two: one eigenvalue, one eigendirection, and no diagonal form.</p>
+<p><strong>The defect is a direction and not a magnitude.</strong> Whether the element is defective depends on one thing only, namely whether $\vec\Pi_{\mathrm{nil}}$ vanishes; the size of $\vec\Pi_{\mathrm{nil}}$ is a datum of the element and not of its type. Two elements with the same scalar part and different defects are different elements of the same spectral type, and the type is decided by a vanishing. A quantity whose type is decided by whether it vanishes is a direction: the algebra distinguishes the line and does not distinguish the points along it.</p>
+<p>The defect is not visible to the norm. $N=Q_t^{2}$ does not depend on $\vec\Pi_{\mathrm{nil}}$ at all. An element of the Jordan part and the scalar element with the same scalar part have the same norm, the same eigenvalue, the same inverse's norm, and different minimal polynomials.</p>
+<h3 id="what-commutes-with-it-the-dual-numbers">What Commutes With It: the Dual Numbers</h3>
+<p>The centraliser is the plane spanned by the element and the unit, and it is the dual numbers.</p>
+<p>$$
+\mathbb{C}[\tilde Q]=\{ae_t+b\vec\Pi_{\mathrm{nil}}\}\cong\mathbb{C}[\varepsilon]/(\varepsilon^{2}),\qquad
+\varepsilon^{2}=0 .
+$$</p>
+<p>The computation is one cross product. For $X=x_0e_t+\vec x$,</p>
+<p>$$
+[X,\tilde Q]=2\,\vec x\times\vec\Pi_{\mathrm{nil}},
+$$</p>
+<p>so $X$ commutes with $\tilde Q$ exactly when $\vec x$ is a multiple of $\vec\Pi_{\mathrm{nil}}$. The centraliser is two-dimensional over $\mathbb{C}$ instead of four.</p>
+<p>A dual-number algebra has two idempotents. Solving $a^{2}=a$ and $2ab=b$ gives $(0,0)$ and $(1,0)$: the zero and the unit. There is no non-trivial idempotent in the centraliser, so there is no non-trivial corner decomposition attached to the element, and there is no spectral decomposition. This is the failure, stated exactly: the decomposition needs two idempotents that commute with the element, and the supply is exhausted by $0$ and $e_t$.</p>
+<p>The nilpotent is carried by the vector part, and the vector part is what the stratum constrains. $\vec\Pi_{\mathrm{nil}}$ is a pure vector with $\vec\Pi_{\mathrm{nil}}^{2}=0$, so it is a nilpotent of index two; its direction is a point of the punctured isotropic cone, which is the second factor of the parameter space in §<em>Five Descriptions of One Condition</em>.</p>
+<h3 id="the-corner-form-and-the-block">The Corner Form and the Block</h3>
+<p>A corner decomposition still exists; it is only not attached to the element.</p>
+<p>$$
+e\tilde Qe=Q_te,\qquad
+e\tilde Qf=\vec\Pi_{\mathrm{nil}},\qquad
+f\tilde Qe=0,\qquad
+f\tilde Qf=Q_tf,
+$$</p>
+<p>with $e$ an idempotent satisfying $\vec\Pi_{\mathrm{nil}}=e\vec\Pi_{\mathrm{nil}} f$ and $f=e_t-e$. In these coordinates</p>
+<p>$$
+\mathsf M_{Q}=\begin{pmatrix}Q_t&amp;1\\0&amp;Q_t\end{pmatrix}=J_2(Q_t).
+$$</p>
+<p>The semisimple part is diagonal and the nilpotent part sits in one mixed corner. Compare the open stratum, where the element is $\operatorname{diag}(\eta_{+},\eta_{-})$ and both mixed corners are filled by the corner nilpotents: here one corner holds the defect and the other holds zero. The asymmetry is the defect.</p>
+<p>The block is the same for every admissible choice of $e$. The pair is a representative and the block is the invariant; the only thing the representative moves is the scale of the corner generator, and that is the $1$ in the corner. Over forty random conjugations the four products of the transported pair agreed with the transported defect to $5.1\times10^{-14}$.</p>
+<p>The standard representative makes the choice concrete at the particular spatial direction $\vec u_{\mathrm r}=\vec e_z$ — the worked example, since every other non-zero isotropic direction is this one transported by a unit of norm one.</p>
+<p>$$
+\tilde Q=Q_te_t+(\vec e_x+i\vec e_y),\qquad
+e=\frac{1}{2}(e_t+i\vec e_z),\qquad
+f=\frac{1}{2}(e_t-i\vec e_z),\qquad
+\vec X=\frac{1}{2}(\vec e_x-i\vec e_y),
+$$</p>
+<p>and the four products close to zero remainder. Every other non-zero isotropic direction is this one transported by a unit of norm one, which is what the conjugation check confirms; the size of $\vec\Pi_{\mathrm{nil}}$ travels with the element and not with the direction.</p>
+<h3 id="the-flag-not-the-basis">The Flag, Not the Basis</h3>
+<p>What survives when the eigenbasis fails is a flag.</p>
+<p>$$
+\{0\}\subset\mathbb{C}\vec\Pi_{\mathrm{nil}}\subset\ker L_{\vec\Pi_{\mathrm{nil}}}\subset\mathbb{B},
+$$</p>
+<p>with $\vec\Pi_{\mathrm{nil}}$ spanning the line and the kernel a plane. The line is invariant under the flow, the plane is invariant, and there is no canonical complement of the line inside the plane.</p>
+<p>The flag is the invariant and the splitting of the flag is a choice. A idempotent pair $(e,f)$ chooses a complement of the line, and a change of pair changes the complement; the flag itself does not depend on the choice. This is the exact replacement for the eigenbasis: one nested pair of subspaces instead of four independent eigenvectors.</p>
+<p>The reading is that a defective element retains a nested structure and loses an unordered one. An eigenbasis is a set; a flag is a chain. A set can be permuted and a chain cannot, and the loss of the permutation is the loss of the second eigenvalue.</p>
+<h3 id="the-exchange-that-has-nothing-to-exchange">The Exchange That Has Nothing to Exchange</h3>
+<p>On the open stratum the element carried an involution of its labelling. Replacing the chosen square root $B$ by $-B$ sent $\vec{Ζ}$ to $-\vec{Ζ}$, exchanged the two idempotents and exchanged the two eigenvalues; the element was unchanged and the two names for its spectrum were swapped.</p>
+<p>Here the involution has no fixed content to act on.</p>
+<p>$$
+B^{2}=0\ \Longrightarrow\ B=0\ \Longrightarrow\
+\vec{Ζ}\ \text{is undefined},\qquad
+\eta_{+}=\eta_{-}=Q_t .
+$$</p>
+<p>What survives is the sign of the defect, and the two signs are two elements rather than one element in two names. $Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ and $Q_t(e_t-\vec\Pi_{\mathrm{nil}})$ differ; neither is a relabelling of the other, each has its own adapted pair, and each has the block $J_2(Q_t)$ relative to that pair. So the freedom that the open stratum spent on exchanging two labels is spent here on nothing, and the sign that remains is the sign of a direction on a line.</p>
+<p>The reading is that a parity needs two eigenvalues and a direction needs only one. The exchange of labels is a symmetry of a two-term writing; when the writing collapses to one term the symmetry has no object, and the object that replaces it is the sign of the nilpotent, which is a direction on a line and not a permutation of two lines.</p>
+<h3 id="the-two-annihilators">The Two Annihilators</h3>
+<p>The element is invertible, so neither multiplication has a kernel as an operator on the algebra.</p>
+<p>$$
+\ker L_{\tilde Q}=\ker R_{\tilde Q}=\{0\},\qquad
+\operatorname{rank}L_{\tilde Q}=\operatorname{rank}R_{\tilde Q}=4 .
+$$</p>
+<p>The defect is in the eigenvalue and not in the invertibility. This is the point that ideal theory cannot see: an ideal-theoretic statement about left multiplication can detect a zero divisor and cannot detect a repeated eigenvalue. On $\Sigma_{10}$ and on $\Sigma_{11}$ alike both multiplications are bijections.</p>
+<p>The nilpotent part, by contrast, does have a kernel.</p>
+<p>$$
+\ker L_{\vec\Pi_{\mathrm{nil}}}=\{X:\vec\Pi_{\mathrm{nil}} X=0\},\qquad
+\dim_{\mathbb{C}}\ker L_{\vec\Pi_{\mathrm{nil}}}=2,\qquad
+L_{\vec\Pi_{\mathrm{nil}}}^{2}=0,
+$$</p>
+<p>and the same holds on the right. So $L_{\tilde Q}=Q_t\mathrm{id}+L_{\vec\Pi_{\mathrm{nil}}}$ is a scalar plus a square-zero map of rank two: one eigenvalue, four-dimensional space, two Jordan blocks of size two.</p>
+<h3 id="no-joint-eigenbasis">No Joint Eigenbasis</h3>
+<p>The eigenbasis of the open stratum is a joint eigenbasis of the two one-sided actions, and it is exactly what fails here.</p>
+<p>$$
+L_{\tilde Q}\big|_{\text{basis}}=\operatorname{diag}(\eta_{+},\eta_{+},\eta_{-},\eta_{-}),\qquad
+R_{\tilde Q}\big|_{\text{basis}}=\operatorname{diag}(\eta_{+},\eta_{-},\eta_{+},\eta_{-}).
+$$</p>
+<p>On the Jordan part the eigenvalue is one number, so both operators are $Q_t$ on their common eigenspace, and that common eigenspace is one line:</p>
+<p>$$
+\dim_{\mathbb{C}}\bigl(\ker(L_{\vec\Pi_{\mathrm{nil}}})\cap\ker(R_{\vec\Pi_{\mathrm{nil}}})\bigr)=1,
+\qquad
+\ker L_{\vec\Pi_{\mathrm{nil}}}\cap\ker R_{\vec\Pi_{\mathrm{nil}}}=\mathbb{C}\vec\Pi_{\mathrm{nil}} .
+$$</p>
+<p>A basis of four joint eigenvectors does not exist, because there is one joint eigenvector. The eigenspaces have dimension two each and their intersection has dimension one; four independent vectors cannot be found in a plane, and the joint condition cuts the plane to a line. The numerical check gives the two dimensions as $2$ and $2$ and the intersection as $1$.</p>
+<p>The reading is precise: the two-sided structure is a spectrum with a frame, and the frame is the part that a joint basis expresses. When the two eigenvalues separate, left multiplication carries both and right multiplication carries one on each ideal, and a basis exhibits both at once. When they coincide, the two readings of the basis agree on one line and disagree elsewhere, and no basis exhibits both.</p>
+<h2 id="multiplication-and-inversion">Multiplication and Inversion</h2>
+<h3 id="the-powers-the-inverse-and-the-flow">The Powers, the Inverse and the Flow</h3>
+<p>The power is a two-term formula with a coefficient that counts.</p>
+<p>$$
+\tilde Q^{n}=Q_t^{n}e_t+nQ_t^{n-1}\vec\Pi_{\mathrm{nil}},\qquad
+\tilde Q^{-1}=\frac{1}{Q_t}e_t-\frac{1}{Q_t^{2}}\vec\Pi_{\mathrm{nil}} .
+$$</p>
+<p>The inverse stays in the stratum and the power stays in the stratum. The inverse has the same nilpotent direction and the reciprocal scalar part; the $n$-th power has the same direction and coefficient $n$. Checked to $8.0\times10^{-14}$ at $n=10$ for the power and to $5.6\times10^{-17}$ for the inverse.</p>
+<p>The flow stays and the product leaves. The exponential is the truncated kernel</p>
+<p>$$
+e^{\theta\tilde Q}=e^{\theta Q_t}\left(e_t+\theta\vec\Pi_{\mathrm{nil}}\right),
+$$</p>
+<p>which is in the stratum for every $\theta$; but a product of two elements of the Jordan part with different nilpotent directions is generically in $\Sigma_{11}$.</p>
+<h3 id="the-ladder-in-the-power">The Ladder in the Power</h3>
+<p>The powers are polynomial in the power and linear in the defect.</p>
+<p>$$
+\tilde Q^{n}=Q_t^{n}e_t+nQ_t^{n-1}\vec\Pi_{\mathrm{nil}},\qquad n\ge1 .
+$$</p>
+<p>The coefficient $n$ is the rung index and not an eigenvalue. It counts how many times the defect has been applied, and it is the same $n$ that appears in a Jordan chain. Checked at $n=2,3,4,7,10$; the error at $n=10$ was $8.0\times10^{-14}$.</p>
+<p>Squaring keeps the stratum and doubles the coefficient.</p>
+<p>$$
+\tilde Q^{2}=Q_t^{2}e_t+2Q_t\vec\Pi_{\mathrm{nil}},\qquad
+B^{2}(\tilde Q^{2})=0,\qquad
+N(\tilde Q^{2})=Q_t^{4}=N(\tilde Q)^{2}.
+$$</p>
+<p>The stratum is closed under powers and under the flow, and it is not closed under products. The powers of an element keep its nilpotent direction; a product of two elements with different directions does not.</p>
+<h3 id="the-inverse-and-the-double-pole">The Inverse and the Double Pole</h3>
+<p>The inverse is a two-term formula with a second-order coefficient.</p>
+<p>$$
+\tilde Q^{-1}=Q_t^{-1}e_t-Q_t^{-2}\vec\Pi_{\mathrm{nil}} .
+$$</p>
+<p>The two terms have different orders in the scalar part. The diagonal term is of order $Q_t^{-1}$ and the nilpotent term of order $Q_t^{-2}$, so as a function of the scalar part the inverse has a double pole at $Q_t=0$, and the residue of the second-order term is the defect itself.</p>
+<p>The inverse is in the stratum and it is checked.</p>
+<p>$$
+B^{2}(\tilde Q^{-1})=0,\qquad
+N(\tilde Q^{-1})=Q_t^{-2}=N(\tilde Q)^{-1},
+$$</p>
+<p>with $\lvert B^{2}(\tilde Q^{-1})\rvert&lt;3\times10^{-17}$, $\lvert N(\tilde Q^{-1})N(\tilde Q)-1\rvert=2.2\times10^{-16}$, and the formula agreeing with the computed inverse to $1.1\times10^{-16}$.</p>
+<p><strong>A single pole is what a projector gives and a double pole is what a defect gives.</strong> That sentence is the whole of §<em>I.10.af — The Double Pole Is the Defective Response</em> below, and it is the reason the inverse is stated here rather than with the powers.</p>
+<h3 id="squaring-and-products">Squaring and Products</h3>
+<p>Two elements with the same nilpotent direction multiply inside the stratum.</p>
+<p>$$
+(Q_te_t+\vec\Pi_{\mathrm{nil}})(Q'_te_t+\vec\Pi_{\mathrm{nil}})=QQ'_te_t+(Q_t+Q'_t)\vec\Pi_{\mathrm{nil}} .
+$$</p>
+<p>Two elements with different directions do not.</p>
+<p>$$
+\Sigma_{10}\cdot\Sigma_{10}\subseteq\Sigma_{10}\cup\Sigma_{11},
+$$</p>
+<p>and both alternatives occur. Over 500 random pairs of Jordan elements with independently drawn isotropic directions, 480 left the stratum and landed in $\Sigma_{11}$; over 200 pairs sharing a direction, none left. A pair sharing a direction produces the scalar line exactly when $Q_t+Q'_t=0$, which is the case in which the coefficient of the defect vanishes.</p>
+<p>$$
+\tilde Q_2=e_t+\vec e_x+i\vec e_y,\qquad
+\tilde Q=e_t+i\vec e_x+\vec e_y,\qquad
+\tilde Q_2\tilde Q=(1-2i)e_t+(1+i)\vec e_x+(1+i)\vec e_y+2\vec e_z,
+$$</p>
+<p>with $B^{2}(\tilde Q_2)=B^{2}(\tilde Q)=0$, $N(\tilde Q_2)=N(\tilde Q)=1$, and $B^{2}(\tilde Q_2\tilde Q)=4+4i$, $N=1$. Both factors are defective, their product is invertible with two distinct eigenvalues, and the norm is preserved throughout — the product never approaches the null cone.</p>
+<h3 id="relation-to-the-two-cones-stays-and-the-product-leaves">Relation to the Two Cones Stays and the Product Leaves</h3>
+<p>The exponential of an element of the stratum is in the stratum for every parameter.</p>
+<p>$$
+e^{\theta\tilde Q}=e^{\theta Q_t}\left(e_t+\theta\vec\Pi_{\mathrm{nil}}\right),\qquad
+B^{2}\bigl(e^{\theta\tilde Q}\bigr)=0,\qquad
+N\bigl(e^{\theta\tilde Q}\bigr)=e^{2\theta Q_t}\neq0 .
+$$</p>
+<p>At $\theta=0.3$, $1$, $5$ the computed norm was $2.181472$, $13.463738$ and $442413.392$, and each equalled $e^{2\theta Q_t}$ to the printed digits, with $B^{2}$ at machine zero throughout.</p>
+<p>So the stratum is flow-invariant and not product-invariant. A one-parameter group generated by a member stays inside; two different members composed do not. The distinction is the difference between iterating one defect and composing two.</p>
+<h2 id="relation-to-the-two-cones">Relation to the Two Cones</h2>
+<h3 id="the-truncated-exponential">The Truncated Exponential</h3>
+<p>There is no root on the stratum, and the exponential says so.</p>
+<p>$$
+e^{\theta\tilde Q}=e^{\theta Q_t}\left(e_t+\theta\vec\Pi_{\mathrm{nil}}\right)
+=e^{\theta Q_t}e_t+\theta e^{\theta Q_t}\vec\Pi_{\mathrm{nil}} .
+$$</p>
+<p>The kernel is not oscillatory. On the open stratum the root $\vec U=\vec Q/B$ exists and the exponential is a rotation by the angle $B\theta$ about that axis. Here $B=0$, the root is undefined, the axis is undefined, and the second term grows linearly in $\theta$ instead of turning.</p>
+<p>The two terms are a rate and a shear. The first term is the scalar part transported; the second is the defect transported and multiplied by the elapsed parameter. There is no frequency, because there is no second eigenvalue to differ from the first and produce one.</p>
+<p>The Fourier reading degenerates with the root. A Fourier basis attached to an element is a basis of eigenvectors of $L_{\tilde Q}$ with oscillatory characters. There is no such basis here, so the transform exists and its characters do not oscillate in the defective direction.</p>
+<h3 id="the-hermitian-norm-is-polynomial">The Hermitian Norm Is Polynomial</h3>
+<p><strong>The Hermitian norm of the flow is quadratic in the parameter.</strong></p>
+<p>$$
+\bigl\langle e^{\theta\tilde Q}\bigr\rangle_{*}
+=\lvert e^{\theta Q_t}\rvert^{2}\left(1+\lvert\theta\rvert^{2}\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2}\right),
+\qquad
+\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2}=\sum_{\imath\in\{x,y,z\}}\lvert\Pi_{\mathrm{nil},k}\rvert^{2}\ge0 .
+$$</p>
+<p>The parenthesis is exact and its form is the statement. With $Q_t=2i$ and $\vec\Pi_{\mathrm{nil}}=\vec e_x+i\vec e_y$, so that $\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2}=2$, the computed values at $\theta=0.5,1,2,4,8$ were $1.5$, $3$, $9$, $33$, $129$, and the formula $1+2\theta^{2}$ reproduces each of them exactly. For a complex scalar part the same parenthesis multiplies $\lvert e^{\theta Q_t}\rvert^{2}$, and the agreement held to $10^{-13}$ at $\theta=8$ where the norm is $1.4\times10^{11}$.</p>
+<p>The growth is polynomial, and it is polynomial even when the scalar part is imaginary. For $Q_t=2i$ the first factor is a pure phase of modulus one and the norm still grows as $1+2\theta^{2}$: the defect alone is a source of growth, and it needs no real part and no non-normality.</p>
+<p>On a material element the growth cannot occur. A material element has $B^{2}=\lvert\vec p\rvert^{2}$, which is zero only at $\vec p=0$, and there $\vec\Pi_{\mathrm{nil}}=0$ and the parenthesis is $1$. So the polynomial growth is a property of complexified elements only.</p>
+<h3 id="two-sources-of-non-unitarity">Two Sources of Non-Unitarity</h3>
+<p>The open stratum and this one fail unitarity for different reasons.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stratum</th>
+<th>source of growth</th>
+<th>form of the growth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$, complex eigenvalue</td>
+<td>non-normality, $\lVert\vec U\rVert^{2}&gt;1$</td>
+<td>exponential in the parameter</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$, Jordan part</td>
+<td>defect, $\vec\Pi_{\mathrm{nil}}\neq0$</td>
+<td>polynomial, quadratic in the parameter</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first is a tilted axis and the second is a coalesced one. On the open stratum the growth comes from the axis of the element not being aligned with its Hermitian adjoint's; the exponent is $\lVert\vec U\rVert^{2}$ and it is strictly greater than one. Here the axis does not exist and the growth comes from a term that is linear in the parameter, so the norm is a polynomial of degree two in $\theta$ and never exponential.</p>
+<p>A reader who knows only the first kind will misread the second. A growing norm is usually taken as evidence of a complex eigenvalue; on the Jordan part the eigenvalue may be pure imaginary and the norm still grows. What distinguishes the two is the shape of the growth in the parameter, not its presence.</p>
+<h2 id="the-polar-word-and-the-missing-eigenbasis">The Polar Word and the Missing Eigenbasis</h2>
+<p>The stratum has the polar word and lacks the eigenbasis.</p>
+<p>$$
+\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde Q_1,\qquad
+\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{N}\neq0,\qquad
+N(\tilde Q_1)=1,
+$$</p>
+<p>so the modulus exists and the word continues into a phase, a Hermitian factor and a real rotor, exactly as on the open stratum.</p>
+<p>What fails is the spectral word.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>description</th>
+<th>$\Sigma_{11}$, apotent</th>
+<th>$\Sigma_{10}$, scaled unipotent</th>
+<th>$\Sigma_{01}$, scaled idempotent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N$</td>
+<td>exists</td>
+<td>exists</td>
+<td>does not exist</td>
+</tr>
+<tr>
+<td>two-term spectral writing</td>
+<td>unique</td>
+<td>one term, non-unique refinement; none on the Jordan part</td>
+<td>unique, with a zero coefficient</td>
+</tr>
+<tr>
+<td>eigenbasis</td>
+<td>exists</td>
+<td>does not exist</td>
+<td>exists</td>
+</tr>
+<tr>
+<td>canonical corner decomposition attached to $\tilde Q$</td>
+<td>exists</td>
+<td>does not exist off the scalar line</td>
+<td>exists</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The two mixed strata are the two ways for a description to fail, and they fail in opposite descriptions.</strong> The massless stratum has the eigenbasis and not the modulus; this stratum has the modulus and not the eigenbasis. Neither failure is a subset of the other, which is the independence of the two predicates at the level of the descriptions rather than at the level of the element.</p>
+<p>So the stratum is the boundary of the two-mode picture in exactly one respect and not in another. It is where the two-term writing loses its uniqueness and then its existence; it is not where the algebra stops being decomposable, because the polar word survives intact.</p>
+<h2 id="the-two-regimes_1">The Two Regimes</h2>
+<p>$\Sigma_{10}$ has two regimes: the scalar line $\tilde Q=q_t e_t$, spectrally the repeated real eigenvalue, and the non-scalar Jordan part, where $B^2=0$ and the element is unipotent up to scale. The material slice meets only the scalar line.</p>
+<h2 id="comparison-with-the-other-three-strata">Comparison with the Other three strata</h2>
+<p>$\Sigma_{10}$ has real dimension $6$, against $8$ for $\Sigma_{11}$ and $4$ for $\Sigma_{00}$. It shares with $\Sigma_{11}$ the non-vanishing of $N$ and with $\Sigma_{00}$ the spectral degeneracy; it is the only sector on which the spectral decomposition exists while the polar word fails.</p>
+<h2 id="consequences">Consequences</h2>
+<p>An element of $\Sigma_{10}$ is invertible with a single repeated non-zero eigenvalue; it has no eigenbasis in the generic case, its powers grow polynomially, and its inverse exists by the truncated geometric series.</p>
+<h2 id="the-generators-the-eigenvalues-and-the-element">The Generators, the Eigenvalues, and the Element</h2>
+<p>The operators on the sector are the scalar generators plus the nilpotent Jordan part; the eigenvalues are the repeated scalar, and the Jordan coefficient is the second datum of the element.</p>
+<h2 id="the-hermitian-sector">The Hermitian Sector</h2>
+<p>In $\mathbb{B}_{\Psi}$ the element has the form</p>
+<p>$$
+\tilde Q=q_t e_t+i\vec q,\qquad q_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3,
+$$</p>
+<p>so $B^2=-|\vec q|^2$ and $N=q_t^2-|\vec q|^2$. The conditions $B^2=0$ and $N\neq0$ give $\vec q=0$ and $q_t\neq0$. Hence</p>
+<p>$$
+\Sigma_{10}\cap\mathbb{B}_{\Psi}=\mathbb{R}^{\times}e_t.
+$$</p>
+<p>A parametrisation is</p>
+<p>$$
+\tilde Q=q_t e_t,\qquad q_t\in\mathbb{R}^{\times}.
+$$</p>
+<p>The unipotent shape is $u=e_t$, the coefficient is $Q_t=q_t$, the spectrum is the repeated real eigenvalue $\{q_t\}$, and $N=q_t^2&gt;0$.</p>
+<p>Multiplication by $i$ gives $q_t e_t\mapsto i q_t e_t$. Since</p>
+<p>$$
+N(i\tilde Q)=-N(\tilde Q),\qquad B^2(i\tilde Q)=-B^2(\tilde Q),
+$$</p>
+<p>the vanishing and non-vanishing of both invariants is unchanged. Multiplication by $i$ therefore preserves $\Sigma_{10}$ as a set and swaps its Hermitian and anti-Hermitian halves; it does not permute the four strata. The inverse move is multiplication by $-i$, since $i^2=-1$.</p>
+<h2 id="the-anti-hermitian-sector">The Anti-Hermitian Sector</h2>
+<p>In $\mathbb{B}_{\Phi}$ the element has the form</p>
+<p>$$
+\tilde Q=i r_t e_t+\vec r,\qquad r_t\in\mathbb{R},\quad \vec r\in\mathbb{R}^3,
+$$</p>
+<p>so $B^2=|\vec r|^2$ and $N=|\vec r|^2-r_t^2$. The conditions $B^2=0$ and $N\neq0$ give $\vec r=0$ and $r_t\neq0$. Hence</p>
+<p>$$
+\Sigma_{10}\cap\mathbb{B}_{\Phi}=i\mathbb{R}^{\times}e_t.
+$$</p>
+<p>A parametrisation is</p>
+<p>$$
+\tilde Q=i r_t e_t,\qquad r_t\in\mathbb{R}^{\times}.
+$$</p>
+<p>The unipotent shape is $u=e_t$, the coefficient is $Q_t=ir_t$, the spectrum is the repeated eigenvalue $\{ir_t\}$, and $N=-r_t^2&lt;0$. Multiplication by $-i$ returns $i r_t e_t\mapsto r_t e_t$.</p>
+<p>The two identities $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$ again show that the sector is preserved and its two halves are swapped, not that the four strata are permuted. The inverse move is multiplication by $-i$, since $i^2=-1$.</p>
+<p>The non-scalar Jordan part of the sector has $\vec Q\neq0$ and $B^2=0$; it needs at least one real and one imaginary vector component and is therefore not in either pure sector. The two pure intersections are the real and imaginary punctured scalar axes; the remaining points of the scalar line $\mathbb{C}^{\times}e_t$, with both a real and an imaginary scalar part, are mixed.</p>
+<h2 id="the-material-slice">The Material Slice</h2>
+<p>The material part of this sector is read in <a href="the-n-regular-spectrally-degenerate-stratum-in-the-material-sector-mass-at-rest.html">The N-Regular, spectrally degenerate stratum in the Material Sector: Mass at Rest</a>.</p>
+<h2 id="the-informational-slice">The Informational Slice</h2>
+<p>The informational part of this sector is read in <a href="the-n-regular-spectrally-degenerate-stratum-in-the-informational-sector-the-maximally-mixed-state.html">The N-Regular, spectrally degenerate stratum in the Informational Sector: The Maximally Mixed State</a>.</p>
+<h2 id="the-reach-of-the-three-carriers">The Reach of the Three Carriers</h2>
+<p>The three carriers meet the stratum in three different ways.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>dimension</th>
+<th>invariant on it</th>
+<th>intersection with $\Sigma_{10}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the centre $\mathbb{C}e_t$</td>
+<td>$2$ real</td>
+<td>$B^{2}=0$ everywhere, $N=Q_t^{2}$</td>
+<td>the whole punctured line $\mathbb{C}^{\times}e_t$</td>
+</tr>
+<tr>
+<td>the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$</td>
+<td>$4$ real</td>
+<td>$N=0$ everywhere</td>
+<td>empty</td>
+</tr>
+<tr>
+<td>the material sector $\mathbb{B}_{\Phi}$</td>
+<td>$4$ real</td>
+<td>both vary</td>
+<td>the real line $\{i\,q'_te_t\}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The centre is the semisimple face and not a part of it. The identification is exact in both directions, and it is the only one of the three intersections that is a whole carrier.</p>
+<p><strong>The ideals are empty, and the reason is the norm.</strong> Every member of $S_\pm$ has $N=0$, and the stratum requires $N\neq0$; the norm is multiplicative and vanishes on every member, so no product or sum inside the carrier repairs it. So no value of a spinor is at rest: a massive spinor at rest has a rest frame, and the frame belongs to the sum $S_++S_-=\mathbb{B}$ and to neither summand.</p>
+<p>The material sector contributes one real line out of six real dimensions. The rest frame is a line in the material sector, and the exceptional point is not in the material sector at all. This is the sharpest form of the split in §<em>The Two Regimes</em>: the two faces of the stratum are separated by the predicate <em>material</em>, which is not one of the two predicates that cut the algebra.</p>
+<h2 id="the-interpretations">The Interpretations</h2>
+<h3 id="i10y-the-two-frequencies-coincide-the-beat-stops-and-the-rate-remains">I.10.y — The Two Frequencies Coincide: the Beat Stops and the Rate Remains</h3>
+<p>Read: the spectrum $\{Q_t\}$ of multiplicity two, against the pair $\{\eta_{+},\eta_{-}\}$ of the open stratum.</p>
+<p>A beat needs two frequencies and a rate needs one. On the open stratum the two eigenvalues differ by $2iB$, and their difference is the frequency of the interference between the two modes. Here $B=0$, the difference vanishes, and the beat period is infinite. What remains is the common value $Q_t$, which is the frequency of the global phase.</p>
+<p>The reading is that the stratum is one clock and not two. A single element generating a one-parameter group has one rate; two modes with different rates produce a modulation and one mode does not. The algebra states the difference as a vanishing of $B^{2}$ and not as a vanishing of $N$, so the clock survives and the modulation does not.</p>
+<p>The material case makes the reading exact. At rest the two light-cone frequencies are equal to $m$, and their difference — which is proportional to the momentum — is zero. The beat stops because the momentum stops, and the rate continues because the mass does not.</p>
+<p>The boundary. The identification uses the material chart for the frequency reading. In the full algebra $Q_t$ is a complex number with no frequency reading.</p>
+<h3 id="i10z-the-rest-frame-is-a-scalar-operator-the-frame-is-not-a-function-of-the-momentum">I.10.z — The Rest Frame Is a Scalar Operator: the Frame Is Not a Function of the Momentum</h3>
+<p>Read: $L_{\tilde P_\Phi}=im\,\mathrm{id}$ with a four-dimensional eigenspace.</p>
+<p>A rest momentum does not select a frame. The operator is a scalar, so every basis diagonalises it, and the eigenbasis is not a datum of the momentum but a choice made from outside. A motion selects a direction; rest does not.</p>
+<p>The reading is stronger than the non-uniqueness of the two-term writing and it implies it. If the operator is a scalar then every pair of complementary idempotents gives the same element, because both coefficients are the same number. So the non-uniqueness is a corollary, and the scalar operator is the cause.</p>
+<p>Read forwards, the same statement is about rotations and boosts. A rotation acts on the vector part and a boost moves it; at rest there is no vector part, so every rotation fixes the element and no rotation is distinguished, while a boost leaves the line at every non-zero rapidity. The rest frame is the only material momentum on which the rotation group acts trivially.</p>
+<p>The boundary. The reading is of the element and not of a state. A state at rest still has a spin label; the algebra's rest frames form a line, and a spin label is a datum of the module and not of the algebra.</p>
+<h3 id="i10aa-the-rest-frame-is-the-centre-of-the-algebra">I.10.aa — The Rest Frame Is the Centre of the Algebra</h3>
+<p>Read: $\Sigma_{10}\cap\mathbb{B}_{C}=\mathbb{B}_{C}\setminus\{0\}$, with the identification exact in both directions.</p>
+<p>The semisimple face of the stratum is a carrier and not a slice. So the rest frame is a property of the algebra's centre, and the centre's defining property is that it commutes with everything. An element that commutes with everything acts as one number on every module and multiplies every component of a state by the same factor.</p>
+<p>The reading is that rest is a global phase and a scale, and that both are unobservable in a single element. The scale is $m$; the phase is the causal label; a uniform phase on a state module is not observable on a ray. So the content of a rest frame is the mass and the sign of the energy, and nothing else.</p>
+<p>The centre also collects the whole singular locus of the spectral cone. The vertex of the cone is where the two eigenvalues meet and where the gradient of $B^{2}$ vanishes; that vertex is this carrier. So the stratum's only singularity and its semisimple face are the same set, which is why the split into two regimes is geometric and not arithmetic.</p>
+<p>The boundary. <em>Rest frame</em> names a point of the centre only after the material chart identifies $Q_t$ with $im$; off the two real lines of the centre the element has a complex scalar part and no mass.</p>
+<h3 id="i10ab-one-mode-is-not-two-particles-of-equal-mass">I.10.ab — One Mode Is Not Two Particles of Equal Mass</h3>
+<p>Read: a repeated eigenvalue $Q_t$ of multiplicity two, with one eigendirection on the Jordan part.</p>
+<p>Counting eigenvalues counts modes of one element. On the open stratum the two eigenvalues are two null components of one element and not two objects; here there is one eigenvalue and one mode, and a count of two would require two independent data.</p>
+<p>The algebraic test is the number of coefficients, not the multiplicity of the root. The open stratum has two coefficients, tied by the trace and the norm; the scalar line has a one-term writing with a non-unique refinement; the Jordan part has none. Multiplicity counts the root, not the writing.</p>
+<p>The reading is a warning about a common inference. A degenerate spectrum looks like two states at the same energy, and the algebra says the opposite: one state, one direction, and a defect. A degeneracy of eigenvalues in this algebra is a coalescence of eigendirections, and the number of eigendirections has gone down while the number of eigenvalues stayed at one.</p>
+<p>The boundary. The statement is about the element. A module can carry a two-dimensional degenerate subspace; the algebra constrains the operator and not the dimension of a state space.</p>
+<h3 id="i10ac-the-exceptional-point-is-where-the-eigenbasis-disappears">I.10.ac — The Exceptional Point Is Where the Eigenbasis Disappears</h3>
+<p>Read: $\vec\Pi_{\mathrm{nil}}^{2}=0$, $\vec\Pi_{\mathrm{nil}}\neq0$, and the eigenspaces $\ker L_{\vec\Pi_{\mathrm{nil}}}$ of dimension two with a one-dimensional intersection.</p>
+<p>The minimal polynomial is a square; the centraliser is the dual numbers; the two eigenspaces of the one-sided actions have dimension two each and intersect in one line; the diagonal matrix is a single block.</p>
+<p>The operational mark is the splitting law.</p>
+<p>$$
+\Delta_\Phi=\eta_{+}-\eta_{-}=2i\sqrt{B^{2}},\qquad
+B^{2}(\tilde Q+\varepsilon\tilde X)=2\varepsilon\,\tilde X\cdot\vec\Pi_{\mathrm{nil}}+\varepsilon^{2}B^{2}(\tilde X),
+$$</p>
+<p>where $\tilde X\cdot\vec\Pi_{\mathrm{nil}}=\sum_{\imath\in\{x,y,z\}}X_{\imath}\Pi_{\mathrm{nil},k}$ is the bilinear form. So the splitting is the square root of a linear function of the parameter, and it is linear only for a perturbation with $\tilde X\cdot\vec\Pi_{\mathrm{nil}}=0$, that is one tangent to the isotropic cone. Computed on $\tilde Q=1.3e_t+\vec e_x+i\vec e_y$: the generic perturbation $\varepsilon\vec e_x$ gave splittings $2.836\times10^{-1}$, $2.828\times10^{-2}$, $2.828\times10^{-3}$ at $\varepsilon=10^{-2},10^{-4},10^{-6}$, against the predicted $2\sqrt{2\varepsilon+\varepsilon^{2}}$; the tangential perturbation $\varepsilon\vec e_z$ gave $2.000\times10^{-2}$, $2.000\times10^{-4}$, $2.000\times10^{-6}$, against $2\varepsilon$.</p>
+<p>The reading is that the exceptional point is a property of the spectrum and not of the size of anything. The square-root law is a consequence of the eigenvalue map being a square root of $B^{2}$, and it is the same statement as the loss of the eigenbasis. A quantity that responds to the square root of a perturbation is responding to a defect.</p>
+<p>The boundary. The reading identifies a defective element with the object usually called an exceptional point. It is not a claim that a physical Hamiltonian is defective; it is a claim about what defectiveness costs structurally.</p>
+<h3 id="i10ad-the-defect-is-a-shear-and-the-unipotent-is-a-null-rotation">I.10.ad — The Defect Is a Shear, and the Unipotent Is a Null Rotation</h3>
+<p>Read: $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}}/Q_t)$ with $(\vec\Pi_{\mathrm{nil}}/Q_t)^{2}=0$.</p>
+<p>The element is a scale times a unipotent. The unipotent preserves the flag and moves along it: it fixes the line $\mathbb{C}\vec\Pi_{\mathrm{nil}}$ and the plane containing it, and it translates inside the plane. That is a null rotation and not a rotation.</p>
+<p>The reading is a rate with a shear. A rotation has an axis and an angle; a null rotation has a flag and a magnitude of translation. So a defective element does not say <em>turn this much about that direction</em>; it says <em>push along this direction, and preserve the direction while pushing</em>.</p>
+<p>The exponential shows the shear directly. $e^{\theta\tilde Q}=e^{\theta Q_t}(e_t+\theta\vec\Pi_{\mathrm{nil}})$: the scalar part is transported and the defect is transported and displaced by $\theta$. There is no angle anywhere in the formula, and the displacement is unbounded.</p>
+<p>The boundary. The word <em>shear</em> is a reading of the unipotent factor. No metric is used, and no deformation of a material body is implied.</p>
+<h3 id="i10ae-the-repeated-eigenvalue-is-the-critical-damping">I.10.ae — The Repeated Eigenvalue Is the Critical Damping</h3>
+<p>Read: $e^{\theta\tilde Q}=e^{\theta Q_t}(e_t+\theta\vec\Pi_{\mathrm{nil}})$, a rate times a factor linear in the parameter.</p>
+<p>The form $(a+b\theta)e^{\digamma_{\mathrm{prm}}\theta}$ is the solution of a critically damped equation. A second-order linear equation with a repeated characteristic root produces exactly this: an exponential multiplied by a linear function, and the linear term is what distinguishes the critical case from the underdamped and overdamped ones.</p>
+<p>The algebra produces the form and not the equation. What the stratum supplies is that the generator has a repeated eigenvalue and a nilpotent part; the form of the exponential follows from that and from nothing else. So a generator in this stratum produces the critical form by construction, and the coefficient of the linear term is the defect.</p>
+<p>The reading is that criticality is a spectral type and not a tuning. The usual statement is that critical damping is one value of a parameter. Here it is a stratum: an open set of elements has a repeated eigenvalue and a defect, and the whole set has the same response form. A parameter tuned to criticality lands in a stratum with real dimension six, not on a point.</p>
+<p>The boundary. The reading is of the form of the exponential. It supplies no equation of motion, no inertia, no damping constant and no identification of the parameter with time.</p>
+<h3 id="i10af-the-double-pole-is-the-defective-response">I.10.af — The Double Pole Is the Defective Response</h3>
+<p>Read: $\tilde Q^{-1}=Q_t^{-1}e_t-Q_t^{-2}\vec\Pi_{\mathrm{nil}}$.</p>
+<p>The two orders are the two halves of the element. The scalar part inverts to first order and the defect to second; as a function of the scalar part the inverse has a double pole, and the coefficient of the second-order term is the defect itself.</p>
+<p>The reading is that a resolvent inherits the defect. In a response function the pole structure is the spectrum: a simple pole belongs to a mode and its residue is a projector; a double pole belongs to a defective mode and its residue is a projector plus a nilpotent. So the defect is visible in the derivative of the response and invisible in its value.</p>
+<p>The same statement is the powers formula read backwards. $\tilde Q^{n}$ carries the coefficient $n$, so a sum over $n$ of $\tilde Q^{n}$ produces a term with a factor linear in the summation index, and the linear factor is the double pole in the transformed variable.</p>
+<p>The boundary. The reading is algebraic. It says what the pole structure of a rational function of a defective element is, and it does not assert that a physical propagator is such a function.</p>
+<h3 id="i10ag-growth-without-a-real-part-the-defect-is-a-second-source-of-non-unitarity">I.10.ag — Growth Without a Real Part: the Defect Is a Second Source of Non-Unitarity</h3>
+<p>Read: $\langle e^{\theta\tilde Q}\rangle_{*}=\lvert e^{\theta Q_t}\rvert^{2}(1+\lvert\theta\rvert^{2}\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2})$.</p>
+<p>Two strata, two mechanisms, two shapes. On $\Sigma_{11}$ the growth is exponential in the parameter, and its rate is set by the misalignment of the axis with its Hermitian adjoint, measured by $\lVert\vec U\rVert^{2}&gt;1$. On $\Sigma_{10}$ the growth is $1+\lvert\theta\rvert^{2}\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2}$, quadratic, with no exponential in it anywhere.</p>
+<p>The first is a tilted axis and the second is a coalesced one. On the open stratum the growth is exponential in the parameter and its rate is set by the misalignment of the axis and its Hermitian adjoint; here there is no axis, the growth is quadratic, and its rate is set by the size of the defect.</p>
+<p><strong>The reading is that a norm that grows is not evidence of a complex eigenvalue.</strong> The measured sequence $1.5,3,9,33,129$ at $\theta=0.5,1,2,4,8$ for a purely imaginary scalar part has no exponential in it at all, and a reader who interprets growth as amplification by a complex rate would misread every term of it.</p>
+<p>On matter the mechanism is absent. A material element has $B^{2}=\lvert\vec p\rvert^{2}&gt;0$ unless it is at rest, and at rest the defect is zero, so the parenthesis is one and the flow is unitary. The polynomial growth belongs to complexified elements.</p>
+<p>The boundary. The Hermitian norm is a norm on the algebra and not a probability. The reading is about the size of a flow on the algebra and says nothing about the size of a state.</p>
+<h3 id="i10ah-the-defect-is-a-direction-and-not-a-charge">I.10.ah — The Defect Is a Direction and Not a Charge</h3>
+<p>Read: $480$ of $500$ random pairs leave the stratum; $200$ of $200$ pairs sharing a direction stay; the flow of any member stays.</p>
+<p>The defect is carried by a line and composition does not add lines. Two elements with the same nilpotent direction compose inside the stratum; two with different directions compose into a generic element. So the defect is not a quantity that is conserved by multiplication: it is a direction, and two directions either agree or they do not.</p>
+<p>The reading is that defect is not additive and not conserved. A charge would be a number attached to an element and added under composition; there is no such number here, because $B^{2}=0$ on every member and the norm does not see the defect at all. What is preserved is the direction under powers and under the flow, and nothing under products.</p>
+<p>The consequence is that two defects can cancel. Two defective elements with different directions produce an element with two distinct eigenvalues: the two defects have cancelled and the pair is generic. Nothing in the algebra counts how many defective factors entered.</p>
+<p>The boundary. The reading is about the composition of elements. It does not say that a physical exceptional point cannot be counted, only that the algebra supplies no count.</p>
+<h2 id="the-limits">The Limits</h2>
+<p>The rest-frame reading needs the material chart. <em>Rest frame</em> is the name of a four-momentum with vanishing spatial part, and a four-momentum is a point of the material sector. In the full algebra the scalar line is the centre minus the origin, and calling it a rest frame is an identification.</p>
+<p>The exceptional-point reading is conditional on the operator reading. It says what happens to $L_{\tilde Q}$ and $R_{\tilde Q}$ when the eigenvalues coalesce. It is not a claim that a physical generator is defective, and it supplies no perturbation theory beyond the splitting law.</p>
+<p>The Jordan part is not material. A real four-momentum with $B^{2}=0$ has $\vec p=0$ and lies on the scalar line; the Jordan part needs a complex isotropic spatial vector. So the exceptional point is a complexified regime, and a construction that keeps every quantity real cannot reach it.</p>
+<p>The repeated eigenvalue is not a degeneracy of a state space. A repeated eigenvalue is one element with one eigenvalue and, off the scalar line, one eigendirection. It says nothing about the dimension of a module or about how many states share an energy.</p>
+<p>The growth is not amplification of a signal. The Hermitian norm is a norm on the algebra. Its polynomial growth is a statement about the size of the flow of one element, and it is not a statement about the growth of a probability, an amplitude or an instability.</p>
+<p><strong>The identity is in the stratum, so the stratum is not the locus of the defective.</strong> The element that does nothing has a repeated eigenvalue, no defect, and sits in this stratum. Any reading of <em>degenerate</em> as <em>pathological</em> is refuted by $e_t$.</p>
+<p>No dynamics is supplied. The entry describes one element at an instant, the two operators attached to it, its inverse, its powers and its flow. It gives no evolution equation, no rate and no count.</p>
+<p>The numerical checks are checks of identities, not of the reading. Every identity above was verified on at most a few hundred elements; the readings are arguments from the identities and stand or fall with them.</p>
+<h2 id="situation-in-case-of-a-particular-spatial-direction">Situation in Case of a Particular Spatial Direction</h2>
+<p><strong>This section is conditional.</strong> A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the rest frame's own time direction, and the projection read is the value the exceptional point pairs.</p>
+<h3 id="the-oriented-orthonormal-basis">The Oriented Orthonormal Basis</h3>
+<p>The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the statements above are read as an operator array in four complex coordinates, and the mass is the off-diagonal entry that couples the two values.</p>
+<h3 id="the-peirce-basis">The Peirce Basis</h3>
+<p><strong>This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.</strong></p>
+<p>The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec u_{\mathrm r1}\mp\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},\pm}^{2}=0$ and $\vec\Pi_{\mathrm{nil},\pm}\vec\Pi_{\mathrm{nil},\mp}=\tilde\Pi_{\mathrm{id},\pm}$, and $\{\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}\}=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$ is the sum of the two products; they cut the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.</p>
+<p><strong>Where the chain is stated.</strong> The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in <a href="the-dirac-field-in-a-particular-spatial-direction.html">the Dirac field in a particular spatial direction</a>; this section is its instance in the present article and cites it rather than re-deriving it.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\Sigma_{10}=\{N\neq0,\ B^{2}=0\}$ is the spectral cone minus the null cone: connected, of complex dimension three and real dimension six, a cone with its apex removed, not simply connected.</li>
+<li>Its elements are exactly the invertibles with a repeated eigenvalue $Q_t$, and on the cone $N=Q_t^{2}$, $\Delta_\Phi=-4B^{2}$.</li>
+<li>The stratum splits into the semisimple scalar line $\Sigma_{\mathrm{s},10}$ and the defective Jordan part $\Sigma_{\mathrm{J},10}$; the split is by the minimal polynomial and is invisible to the two predicates.</li>
+<li>The scalar line is exactly the centre minus the origin: $L_{\tilde Q}=R_{\tilde Q}=Q_t\mathrm{id}$, the eigenspace is the whole algebra, and every two-term writing is non-unique.</li>
+<li>On the Jordan part the centraliser is the dual numbers, its only idempotents are $0$ and $e_t$, and no non-trivial corner decomposition is attached to the element.</li>
+<li>A chosen idempotent gives the corner block $J_2(Q_t)$; the flag is the invariant and the splitting of the flag is the representative.</li>
+<li>The one-sided eigenspaces have dimension two each and their joint eigenspace is the line $\mathbb{C}\vec\Pi_{\mathrm{nil}}$: no joint eigenbasis exists.</li>
+<li>The powers are $Q_t^{n}e_t+nQ_t^{n-1}\vec\Pi_{\mathrm{nil}}$, the inverse is $Q_t^{-1}e_t-Q_t^{-2}\vec\Pi_{\mathrm{nil}}$, and the inverse has a double pole in the scalar part.</li>
+<li>The flow stays in the stratum for every parameter and is $e^{\theta Q_t}(e_t+\theta\vec\Pi_{\mathrm{nil}})$; the Hermitian norm is $\lvert e^{\theta Q_t}\rvert^{2}(1+\lvert\theta\rvert^{2}\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2})$.</li>
+<li>The stratum is closed under powers and under the flow, and not under products: $480$ of $500$ random pairs left it, and pairs sharing a direction never did.</li>
+<li>The material part of the stratum is the punctured real scalar line; the mass shell meets it at $\pm im\,e_t$, and the exceptional point has no material representative.</li>
+<li>The stratum has the polar word and lacks the eigenbasis, which is the exact complement of the massless stratum.</li>
+</ul>
+<h3 id="what-the-reader-should-retain">What the Reader Should Retain</h3>
+<p>Invertibility and spectral separation are independent. An element can be an invertible element, generate a flow, admit a polar word, and have no second eigenvalue. The eigenbasis is the one operation that needs two.</p>
+<p>A sector is a pair of truth values and not one behaviour. This stratum contains both the element that does nothing and the element that cannot be diagonalised, and the two predicates cannot tell them apart. Only the minimal polynomial can.</p>
+<p>The rest frame is a scalar operator, so the frame is not a function of the momentum. A rest momentum selects nothing: every basis is an eigenbasis, and the two-term writing is a choice made from outside.</p>
+<p><strong>The exceptional point is a coalescence of eigendirections, and it is complexified.</strong> Its symptoms are a square minimal polynomial, a dual-number centraliser, a flag instead of a basis, a double pole and a polynomial flow; its home is a complex isotropic momentum and not a real one.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{10}=\{N\neq0,\ B^{2}=0\}$</td>
+<td>the stratum, the third of the five parts of the section</td>
+</tr>
+<tr>
+<td>$\Sigma_{\mathrm{s},10}=\mathbb{C}^{\times}e_t$</td>
+<td>the scalar line, the semisimple face</td>
+</tr>
+<tr>
+<td>$\Sigma_{\mathrm{J},10}$</td>
+<td>the Jordan part, $\vec\Pi_{\mathrm{nil}}^{2}=0$, $\vec\Pi_{\mathrm{nil}}\neq0$</td>
+</tr>
+<tr>
+<td>$Q_t$</td>
+<td>the scalar part, the repeated eigenvalue</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil}}=\vec Q$</td>
+<td>the defect, a pure nilpotent</td>
+</tr>
+<tr>
+<td>$u=e_t+\vec\Pi_{\mathrm{nil}}$</td>
+<td>the unipotent element, $(u-e_t)^{2}=0$</td>
+</tr>
+<tr>
+<td>$N=Q_t^{2}$</td>
+<td>the norm on the stratum</td>
+</tr>
+<tr>
+<td>$\Delta_\Phi=-4B^{2}$</td>
+<td>the discriminant of the characteristic polynomial</td>
+</tr>
+<tr>
+<td>$e,f=e_t-e$</td>
+<td>a idempotent pair adapted to the defect</td>
+</tr>
+<tr>
+<td>$\mathsf M_{Q}=J_2(Q_t)$</td>
+<td>the corner block of the element</td>
+</tr>
+<tr>
+<td>$\mathbb{C}[\tilde Q]\cong\mathbb{C}[\varepsilon]/(\varepsilon^{2})$</td>
+<td>the dual-number centraliser</td>
+</tr>
+<tr>
+<td>$\tilde Q^{n}=Q_t^{n}e_t+nQ_t^{n-1}\vec\Pi_{\mathrm{nil}}$</td>
+<td>the powers</td>
+</tr>
+<tr>
+<td>$\tilde Q^{-1}=Q_t^{-1}e_t-Q_t^{-2}\vec\Pi_{\mathrm{nil}}$</td>
+<td>the inverse, with a double pole</td>
+</tr>
+<tr>
+<td>$\langle\tilde X\rangle_{*}=\operatorname{S}(\tilde X\tilde X^{*})$</td>
+<td>the Hermitian norm</td>
+</tr>
+<tr>
+<td>$\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2}=\sum_{\imath\in\{x,y,z\}}\lvert\Pi_{\mathrm{nil},k}\rvert^{2}$</td>
+<td>the size of the defect in the Hermitian norm</td>
+</tr>
+<tr>
+<td>$\tilde P_\Phi=iE e_t+\vec p_\Phi$</td>
+<td>a material four-momentum, $B^{2}=\lvert\vec p\rvert^{2}$</td>
+</tr>
+<tr>
+<td>$i\,m\,e_t$</td>
+<td>the rest frame, $Q_t=\pm im$ on the mass shell</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<p>In this category. <a href="relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes</a> is the parent entry and states the two predicates and the four strata. <a href="the-n-regular-spectrally-regular-stratum-apotent-elements.html">The N-Regular, spectrally regular stratum: Apotent Elements</a> reads the open stratum, whose boundary at $B^{2}=0$ is this entry; the boost that removes the motion lands here, and the two-mode picture stops here. <a href="the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html">The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements</a> reads the other mixed stratum, which fails in the opposite description: there the eigenbasis exists and the polar word does not. <em>The Vacuum and the Nilpotent Ladder</em> reads the intersection of the two cones, which is the part of the closure that this stratum does not contain and whose nilpotents its inverse and its flow resemble. Both are the entries that follow this one in the menu.</p>
+<p>Mathematics. <a href="../articles_maths/the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html">The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements</a> is the source; <a href="../articles_maths/the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html">The Jordan Basis of a Spectrally Degenerate Biquaternion</a> owns the flag and the Jordan basis, and <a href="../articles_maths/the-spectrum-of-a-biquaternion.html">The Spectrum</a> owns the discriminant and the repeated eigenvalue.</p>
+<p>The sources of this entry. <a href="four-vectors-and-the-interval.html">Four-Vectors and the Interval</a> owns the four-momentum chart and the frequency pair. <a href="rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html">Rotor, Spin, Pair and Carrier: A Survey of the Closure Block</a> owns the reach of the three carriers, which §<em>The Reach of the Three Carriers</em> summarises. <a href="the-exponential-and-its-three-pairings.html">The Exponential and Its Three Pairings</a> owns the polar word that survives here, together with the exponential and its degenerate boundary. The Rotations, the Boosts and the Groups owns the boost rotor used in §<em>The Rest Frame Is the Vertex of the Mass Shell</em>. <a href="norm-and-pairing-conventions.html">Norm and Pairing Conventions</a> fixes the letters and the inertias.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

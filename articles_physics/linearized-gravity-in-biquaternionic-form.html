@@ -116,7 +116,7 @@ $$</p>
 <p>$$
 \begin{aligned}
 \Gamma_{0\imath\jmath} &amp;= -\tfrac{1}{2}\left(\partial/\partial x_{\imath} h_{\jmath 0} + \partial/\partial x_{\jmath} h_{\imath 0} - \partial/\partial x_0 h_{\imath\jmath}\right),\\[2pt]
-\Gamma_{k\imath\jmath} &amp;= +\tfrac{1}{2}\left(\partial/\partial x_{\imath} h_{\jmath \imath} + \partial/\partial x_{\jmath} h_{\imath \imath} - \partial/\partial r_{\imath} h_{\imath\jmath}\right),
+\Gamma_{k\imath\jmath} &amp;= +\tfrac{1}{2}\left(\partial/\partial x_{\imath} h_{\jmath k} + \partial/\partial x_{\jmath} h_{\imath k} - \partial/\partial r_{k} h_{\imath\jmath}\right),
 \end{aligned}
 $$</p>
 <p>where the first slot is the connection's upper slot, written low in the all-low labelling of this article; the two lines are the one contraction, with the minus of the interval on the time row. The Riemann tensor is</p>
@@ -129,7 +129,7 @@ $$</p>
 \mathrm{Ric}_{\imath\jmath} &amp;= \tfrac{1}{2}\Bigl(\partial/\partial x_{\imath}\,D_{\jmath}
 +\partial/\partial x_{\jmath}\,D_{\imath}
 -\Box_\Phi h_{\imath\jmath}-\partial^2/\partial x_{\imath}\partial x_{\jmath} h\Bigr),
-\qquad D_{\jmath} = -\partial/\partial x_0 h_{0\jmath}+\sum_{\imath\in\{x,y,z\}}\partial/\partial r_{\imath} h_{k\jmath},\quad h = -h_{00}+h_{11}+h_{22}+h_{33},
+\qquad D_{\jmath} = -\partial/\partial x_0 h_{0\jmath}+\sum_{\imath\in\{x,y,z\}}\partial/\partial r_{\imath} h_{\imath\jmath},\quad h = -h_{00}+h_{11}+h_{22}+h_{33},
 \end{aligned}
 $$</p>
 <p>and the Ricci scalar is</p>
@@ -147,7 +147,7 @@ $$</p>
 <p>$$
 \begin{aligned}
 G_{00} = \mathrm{Ric}_{00} + \tfrac{1}{2}\mathrm{Ric} = \tfrac{1}{2}\Bigl(&amp;\partial/\partial x_0\,\bar{D}_0+\partial/\partial x_0\,\bar{D}_0-\Box_\Phi\bar{h}_{00}+\bar{S}\Bigr),\\[2pt]
-G_{0k} = \mathrm{Ric}_{0k} = \tfrac{1}{2}\Bigl(&amp;\partial/\partial x_0\,\bar{D}_{\imath}+\partial/\partial r_{\imath}\,\bar{D}_0-\Box_\Phi\bar{h}_{0k}\Bigr),\\[2pt]
+G_{0k} = \mathrm{Ric}_{0k} = \tfrac{1}{2}\Bigl(&amp;\partial/\partial x_0\,\bar{D}_{k}+\partial/\partial r_{k}\,\bar{D}_0-\Box_\Phi\bar{h}_{0k}\Bigr),\\[2pt]
 G_{\imath l} = \mathrm{Ric}_{\imath l} - \tfrac{1}{2}\delta_{\imath l}\mathrm{Ric} = \tfrac{1}{2}\Bigl(&amp;\partial/\partial r_{\imath}\,\bar{D}_l+\partial/\partial x_l\,\bar{D}_{\imath}-\Box_\Phi\bar{h}_{\imath l}-\delta_{\imath l}\bar{S}\Bigr).
 \end{aligned}
 $$</p>
@@ -208,7 +208,7 @@ $$</p>
 $$</p>
 <p>because the infinitesimal rotor conjugation preserves the bilinear form. This is the kernel of the map $\delta\tilde{E}_{\Phi,\imath} \mapsto h_{\imath\jmath}$, and it has dimension $6$, so $16 - 6 = 10$, the dimension of the metric. A real $e_t$ component in $\vec G$ — which the unit-norm condition forbids — shifts $h_{\imath\jmath}$ by a multiple of $\langle\varepsilon_{\imath},\varepsilon_{\jmath}\rangle_{\natural}$, a rescaling of the trace and not a Lorentz transformation; the restriction to the complex pure-vector part is what makes the kernel statement exact. Both the vanishing shift and the failure without the restriction were checked.</p>
 <h3 id="an-external-variant-frame-fields-that-carry-their-own-connection">An External Variant: Frame Fields That Carry Their Own Connection</h3>
-<p>An external construction dispenses with the vierbein altogether, and it linearises onto exactly this section's frame perturbation. J. Fredsted (<em>Spinor fields without Lorentz frames in curved spacetime using complexified quaternions</em>, arXiv:0811.1357v4 [math-ph], 2009) takes as primitive not a frame field in a fixed background but four $\mathbb{B}_{\Phi}$-valued fields $s_{\imath}$ that play the roles of basis, metric and connection data at once. In this paragraph the bar is the source's quaternion conjugate — the corpus's $\natural$ — not the corpus's complex conjugation, and $\langle\cdot,\cdot\rangle$ is the source's bilinear form. The metric is the polar form $g_{\imath\jmath} = \langle s_{\imath}, s_{\jmath}\rangle$, the local Lorentz freedom is the rotor conjugation $s_{\imath} \mapsto \Lambda s_{\imath}\bar{\Lambda}$ with $\Lambda$ in $Sp(1,\mathbb{C}) \cong SL(2,\mathbb{C})$, and — the part that has no counterpart in this article's frame route — the connection is <strong>not inserted beside the frame but determined by it</strong>, through the algebraic vielbein postulate $D_\rho s_{\jmath} \equiv 0$ with $D_\rho s_{\jmath} = \partial/\partial x_\rho s_{\jmath} + \omega_\rho s_{\jmath} + s_{\jmath}\bar{\omega}_\rho^* - \Gamma_{\imath\jmath\rho}s_{\imath}$. Solving for the coefficients gives</p>
+<p>An external construction dispenses with the vierbein altogether, and it linearises onto exactly this section's frame perturbation. J. Fredsted (<em>Spinor fields without Lorentz frames in curved spacetime using complexified quaternions</em>, arXiv:0811.1357v4 [math-ph], 2009) takes as primitive not a frame field in a fixed background but four $\mathbb{B}_{\Phi}$-valued fields $s_{\imath}$ that play the roles of basis, metric and connection data at once. In this paragraph the bar is the source's quaternion conjugate — the corpus's $\natural$ — not the corpus's complex conjugation, and $\langle\cdot,\cdot\rangle$ is the source's bilinear form. The metric is the polar form $g_{\imath\jmath} = \langle s_{\imath}, s_{\jmath}\rangle$, the local Lorentz freedom is the rotor conjugation $s_{\imath} \mapsto \Lambda s_{\imath}\bar{\Lambda}$ with $\Lambda$ in $Sp(1,\mathbb{C}) \cong SL(2,\mathbb{C})$, and — the part that has no counterpart in this article's frame route — the connection is <strong>not inserted beside the frame but determined by it</strong>, through the algebraic vielbein postulate $D_\rho s_{\jmath} \equiv 0$ with $D_\rho s_{\jmath} = \partial/\partial x_\rho s_{\jmath} + \omega_\rho s_{\jmath} + s_{\jmath}\bar{\omega}_\rho^* - \sum_\imath\Gamma_{\imath\jmath\rho}s_{\imath}$. Solving for the coefficients gives</p>
 <p>$$
 \Gamma_{\imath\jmath\rho} = \left\langle s_{\mathrm{du},\imath},\ \partial/\partial x_\rho s_{\jmath} + \omega_\rho s_{\jmath} + s_{\jmath}\bar{\omega}_\rho^*\right\rangle ,
 $$</p>
