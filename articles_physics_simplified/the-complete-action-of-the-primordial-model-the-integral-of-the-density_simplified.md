@@ -1,10 +1,9 @@
 # __The Complete Action of the Primordial Model: The Integral of the Density (simplified)__
 
-
-
-We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 ----> <a href="../articles_physics/the-complete-action-of-the-primordial-model-the-integral-of-the-density.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **Claim.** Integrating the dimension-four density over the four coordinates of the material four-position produces the action —
 

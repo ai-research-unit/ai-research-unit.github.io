@@ -2,12 +2,12 @@
 
 **Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
 
+----> <a href="../articles_physics_simplified/the-local-thermal-state-of-a-fluid_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 <!-- migration: dimensions — this article carries a varying local speed $c(x)$ (the Tolman relation
 $T(x)\,c(x)=\mathrm{const}$). The speed is a field, not the constant; the corpus rule $c=1$ holds at every
 point where $c(x)=1$ and the norm is then $-1$. -->
-
-----> <a href="../articles_physics_simplified/the-local-thermal-state-of-a-fluid_simplified.html">Simplified version of this article</a>
-<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 

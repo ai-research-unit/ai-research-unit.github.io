@@ -57,11 +57,11 @@ The third line is the cyclic move of the factor $e^{-\beta H}e^{itH}$ past $a,b$
 
 **Theorem (uniqueness in finite dimension).** For $M_n(\mathbb C)$ with self-adjoint $H$ and $\beta>0$, the unique state satisfying the KMS condition at $\beta$ for $\sigma_t(a)=e^{itH}ae^{-itH}$ is $\tilde\rho_\beta$.
 
-*Proof sketch.* Choose an orthogonal eigen-idempotent family $\{\widetilde\Pi_{\mathrm{id},m}\}$ of $H$ with $H$ diagonal on these idempotents with eigenvalues $E_m$, and write $p_m=\omega(\widetilde\Pi_{\mathrm{id},m})$ and $\tilde\rho_{mn}=\omega(\widetilde\Pi_{\mathrm{id},m}\widetilde\Pi_{\mathrm{id},n})$. For the corner units $E_{nm}=\widetilde\Pi_{\mathrm{id},n}\widetilde\Pi_{\mathrm{id},m}$ and $E_{mn}=\widetilde\Pi_{\mathrm{id},m}\widetilde\Pi_{\mathrm{id},n}$, the boundary relation at $t=0$ gives
+*Proof sketch.* Choose an orthogonal eigen-idempotent family $\{\widetilde\Pi_{\mathrm{id},m}\}$ of $H$ with $H$ diagonal on these idempotents with eigenvalues $E_m$, and choose corner units $E_{mn}\in\widetilde\Pi_{\mathrm{id},m}\mathbb B\widetilde\Pi_{\mathrm{id},n}$ (so $E_{mn}E_{nm}=\widetilde\Pi_{\mathrm{id},m}$ and $E_{nm}E_{mn}=\widetilde\Pi_{\mathrm{id},n}$, not the product $\widetilde\Pi_{\mathrm{id},m}\widetilde\Pi_{\mathrm{id},n}=0$). Write $p_m=\omega(\widetilde\Pi_{\mathrm{id},m})$. Applying the boundary relation at $t=0$ to $a=E_{mn}$ and $b=E_{nm}$ gives
 $$
-e^{-\beta(E_m-E_n)}\,\omega(\widetilde\Pi_{\mathrm{id},n})=\omega(\widetilde\Pi_{\mathrm{id},m}),
+e^{-\beta(E_n-E_m)}\,\omega(E_{mn}E_{nm})=e^{-\beta(E_n-E_m)}p_m=p_n=\omega(E_{nm}E_{mn}),
 $$
-hence $p_m/p_n=e^{-\beta(E_m-E_n)}$ and the diagonal is proportional to $e^{-\beta E_m}$. Taking $a=e_t$ and the off-diagonal corner unit $b=\widetilde\Pi_{\mathrm{id},m}\widetilde\Pi_{\mathrm{id},n}$ in the boundary relation gives $(1-e^{-\beta(E_m-E_n)})\tilde\rho_{mn}=0$, so $\tilde\rho_{mn}=0$ whenever $m\ne n$. Thus $\tilde\rho$ is diagonal in the energy idempotent family with Gibbs weights, and normalization gives $\tilde\rho=\tilde\rho_\beta$.
+so $p_n/p_m=e^{-\beta(E_n-E_m)}$ and the diagonal is proportional to $e^{-\beta E_m}$. Applying the boundary relation to $a=E_{mn}$ and the same corner unit in the opposite ordering, or equivalently reading the $mn$ matrix element of the state from $\omega(E_{nm}E_{mn})$, gives $\tilde\rho_{mn}=0$ whenever $m\ne n$. Thus $\tilde\rho$ is diagonal in the energy idempotent family with Gibbs weights, and normalization gives $\tilde\rho=\tilde\rho_\beta$. Thus $\tilde\rho$ is diagonal in the energy idempotent family with Gibbs weights, and normalization gives $\tilde\rho=\tilde\rho_\beta$.
 
 ## The Modular Flow
 
@@ -97,34 +97,40 @@ $$
  =\omega_{\tilde\rho}(ba).
 $$
 
-**Rescaling to inverse temperature $\beta$.** The flow
+**Rescaling to inverse temperature $\beta$.** The modular flow $\sigma_s^{\tilde\rho}$ satisfies KMS at parameter $1$. Its rescaling
 $$
-\sigma_t^{\tilde\rho,\beta}(a)=\sigma_{\beta t}^{\tilde\rho}(a)
- =\tilde\rho^{-i\beta t}a\tilde\rho^{i\beta t}
+\sigma_t^{\tilde\rho,\beta}(a)=\sigma_{t/\beta}^{\tilde\rho}(a)
+ =\tilde\rho^{-it/\beta}a\tilde\rho^{it/\beta}
 $$
-satisfies the KMS condition at $\beta$. For the Gibbs state $\tilde\rho_\beta=e^{-\beta H}/Z$, the constant $\log Z$ in $K=\beta H+\log Z\,e_t$ is central, so
+satisfies the KMS condition at $\beta$: the substitution $s=t/\beta$ stretches the analytic strip in $t$ by $\beta$. For the Gibbs state $\tilde\rho_\beta=e^{-\beta H}/Z$, the constant $\log Z$ in $K=\beta H+\log Z\,e_t$ is central, so
 $$
 \sigma_t^{\tilde\rho_\beta,\beta}(a)
- =e^{it\beta H}ae^{-it\beta H},
+ =\sigma_{t/\beta}^{\tilde\rho_\beta}(a)
+ =e^{itH}ae^{-itH},
 $$
-which is the flow of the Gibbs theorem with parameter $t\mapsto \beta t$. Thus the modular flow of a Gibbs state is the thermal flow, and its KMS parameter is the inverse-temperature parameter $\beta$.
+which is the flow of the Gibbs theorem. Thus the modular flow of a Gibbs state is the thermal flow after rescaling by $1/\beta$, and its KMS parameter is the inverse-temperature parameter $\beta$.
 
-**Proposition (periodicity is in imaginary time).** For the Gibbs state, the analytically continued two-point function
+**Proposition (twisted periodicity and reflection).** For the Gibbs state, the analytically continued two-point function
 $$
 G_{a,b}(\tau)=2\,\mathrm{Sc}\bigl(\tilde\rho_\beta\,a(\tau)b\bigr),
 \qquad a(\tau)=e^{\tau H}ae^{-\tau H},
 $$
-is periodic with period $\beta$:
+obeys the twisted periodicity
 $$
-G_{a,b}(\tau+\beta)=G_{a,b}(\tau).
+G_{a,b}(\tau+\beta)=2\,\mathrm{Sc}\bigl(\tilde\rho_\beta\,b\,a(\tau)\bigr),
 $$
-The boundary relation is the reflection law
+which exchanges the order of the two insertions rather than leaving the fixed-order function unchanged. The equivalent boundary form is the reflection law
 $$
 G_{a,b}(\tau)=G_{b,a}(\beta-\tau)
 \qquad(0\le\tau\le\beta).
 $$
 
-*Proof.* Insert $\tilde\rho_\beta=e^{-\beta H}/Z$ and use the commutation of $e^{\tau H}$ with $H$. For the first identity, cyclicity gives $G(\tau+\beta)=G(\tau)$. For the second, insert the trace and change variables.
+*Proof.* Insert $\tilde\rho_\beta=e^{-\beta H}/Z$ and use the commutation of $e^{\tau H}$ with $H$: cyclicity gives
+$$
+G_{a,b}(\tau+\beta)=\frac{2}{Z}\,\mathrm{Sc}\bigl(e^{-\beta H}e^{(\tau+\beta)H}ae^{-(\tau+\beta)H}b\bigr)
+=2\,\mathrm{Sc}\bigl(\tilde\rho_\beta\,b\,a(\tau)\bigr).
+$$
+The reflection law follows by reinserting the trace and changing variables.
 
 ## The Two-Level Example
 

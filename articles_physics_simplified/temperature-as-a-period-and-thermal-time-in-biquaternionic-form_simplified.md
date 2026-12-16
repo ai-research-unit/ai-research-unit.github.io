@@ -11,7 +11,7 @@
 
 ### 1. The thermal circle
 
-Compactifying imaginary time on a circle of circumference $\beta$ gives the Matsubara frequencies and the bosonic/fermionic boundary conditions. The two-level Euclidean correlator $G_A(\tau)=2\mathrm{Sc}(\tilde\rho_\beta\tilde A(\tau)\tilde A(0))$ is $\beta$-periodic.
+Compactifying imaginary time on a circle of circumference $\beta$ gives the Matsubara frequencies and the bosonic/fermionic boundary conditions. The two-level Euclidean correlator $G_A(\tau)=2\mathrm{Sc}(\tilde\rho_\beta\tilde A(\tau)\tilde A(0))$ obeys the twisted shift $G_A(\tau+\beta)=2\mathrm{Sc}(\tilde\rho_\beta\tilde A(0)\tilde A(\tau))$; fixed-order periodicity holds only when the insertions commute.
 
 ### 2. Thermal time is modular time
 

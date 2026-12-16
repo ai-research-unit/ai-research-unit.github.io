@@ -141,7 +141,11 @@ It is a channel: each term is completely positive, and
 $$
 \sum_iE_i^{1/2}\bigl(E_i^{1/2}\bigr)^*=\sum_iE_i=e_t,
 $$
-so the trace is preserved. It is unital exactly when all the effects commute with $e_t$ and $\sum_iE_i^2=e_t$, which for a projective measurement means $\sum_iE_i=e_t$ and each $E_i^2=E_i$. The last condition says that a projective measurement's Lüders channel is the pinching onto the measured projectors.
+so the trace is preserved. It is unital for every POVM, since
+$$
+\mathcal M(e_t)=\sum_i E_i^{1/2}e_tE_i^{1/2}=\sum_iE_i=e_t.
+$$
+When the measurement is projective, $E_i^{1/2}=E_i$ and the Lüders channel is the pinching onto the measured projectors, $\mathcal M(\tilde Q)=\sum_iE_i\tilde QE_i$.
 
 **Definition.** An **instrument** is a finite family $\{\mathcal I_i\}$ of completely positive maps $\mathbb B\to\mathbb B$ such that
 $$
@@ -233,7 +237,7 @@ $$
 $$
 so the three bases are pairwise mutually unbiased. The probabilities in the three bases are $p_{\pm}(\vec e_k)=\frac12(1\pm r_k)$ for a state $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$, hence $r_k=p_+(\vec e_k)-p_-(\vec e_k)$: the three coordinate measurements determine the state.
 
-For two factors the register algebra is $\mathbb B^{\otimes2}\cong M_4(\mathbb C)$, whose module has $d=4$. A complete set has $d+1=5$ mutually unbiased bases. The tensor products of the three single-factor bases give three mutually unbiased product bases, with overlaps $\frac12\cdot\frac12=\frac14$, but not five. The four Bell idempotents form another idempotent basis, and their overlap with any product idempotent is $\frac12$, not $\frac14$; thus the Bell basis is maximally entangled and maximally biased relative to the product basis, and cannot belong to the same complete MUB set. The general finite-dimensional facts are: at most $d+1$ mutually unbiased bases exist, and a complete set of $d+1$ exists when $d$ is a prime power; for $d=4$ the complete set has $5$ bases. The theorem belongs to finite-dimensional linear algebra and is not reproved here.
+For two factors the register algebra is $\mathbb B^{\otimes2}\cong M_4(\mathbb C)$, whose module has $d=4$. A complete set has $d+1=5$ mutually unbiased bases. The tensor products of the three single-factor bases give three mutually unbiased product bases, with overlaps $\frac12\cdot\frac12=\frac14$, but not five. The four Bell idempotents form another idempotent basis, and a Bell idempotent has overlap $0$ or $\tfrac12$ with a product idempotent, according to whether the product state is uncorrelated or maximally correlated with it; its overlap is not uniformly $\tfrac14$. Thus the Bell basis is maximally entangled and has no product-basis unbiasedness, and it cannot belong to the same complete MUB set. The general finite-dimensional facts are: at most $d+1$ mutually unbiased bases exist, and a complete set of $d+1$ exists when $d$ is a prime power; for $d=4$ the complete set has $5$ bases. The theorem belongs to finite-dimensional linear algebra and is not reproved here.
 
 ## The Effect Structure
 

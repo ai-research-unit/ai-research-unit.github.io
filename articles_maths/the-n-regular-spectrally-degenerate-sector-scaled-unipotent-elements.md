@@ -272,7 +272,7 @@ with $B^2=4+4i\neq0$ and $\langle\tilde Q\rangle_{\natural}=1$. So the product l
 $$
 \tilde Q^{-1}=\frac{\tilde Q^{\natural}}{\langle\tilde Q\rangle_{\natural}}
 =\frac{Q_t-\vec\Pi_{\mathrm{nil}}}{Q_t^2}
-=\frac{1}{Q_t}(e_t-\vec\Pi_{\mathrm{nil}}).
+=\frac{1}{Q_t}\left(e_t-\frac{\vec\Pi_{\mathrm{nil}}}{Q_t}\right).
 $$
 
 The element $-\vec\Pi_{\mathrm{nil}}$ is again nilpotent, so $\tilde Q^{-1}\in\Sigma_{10}$; it lies in the scalar line exactly when $\tilde Q$ does.
@@ -296,7 +296,7 @@ $$
 \nabla N=2(Q_t,\vec Q),\qquad \nabla B^2=2(0,\vec Q).
 $$
 
-On the Jordan part both are non-zero and they are proportional only if $Q_t=0$; since $Q_t\neq0$ there, the two hypersurfaces meet transversally along $\Sigma_{10}^{\mathrm{J}}$. On the scalar line $\nabla B^2=0$: the spectral cone is singular there, so transversality is not defined, and the sector runs along the vertex of $\mathcal S$. The tangency of the two cones is confined to $\Sigma_{00}$, where the two gradients coincide.
+On the Jordan part both gradients are non-zero and they are proportional only if $Q_t=0$; since $Q_t\neq0$ there, the two gradients are independent. The sector nevertheless lies on $\mathcal S$ and off $\mathcal N$, so it is disjoint from the null cone; the two cones themselves intersect only on $\Sigma_{00}$. On the scalar line $\nabla B^2=0$: the spectral cone is singular there, so transversality is not defined, and the sector runs along the vertex of $\mathcal S$. The tangency of the two cones is confined to $\Sigma_{00}$, where the two gradients coincide.
 
 **Independence witness.** Every element of the sector is a **unit with a repeated eigenvalue**. The standard examples are
 
@@ -421,7 +421,7 @@ reproduces the Peirce form and the sum: $e\tilde Qe=Q_te$, $e\tilde Qf=\vec\Pi_{
 | Peirce decomposition | the spectral pair fails on the Jordan part; there the Hermitian form selects a canonical pair and a Jordan basis (see *The Jordan Basis of a Spectrally Degenerate Biquaternion*); one-term and non-unique on the scalar line |
 | annihilators | both zero: the element is invertible |
 | multiplication | $\Sigma_{10}\cdot\Sigma_{10}\subseteq\Sigma_{10}\cup\Sigma_{11}$, with all three outcomes; inverse-closed, not product-closed |
-| relation to the cones | $\Sigma_{10}=\mathcal S\setminus\mathcal N$; transverse on the Jordan part; singular on the scalar line; tangency only on $\Sigma_{00}$ |
+| relation to the cones | $\Sigma_{10}=\mathcal S\setminus\mathcal N$; gradients independent on the Jordan part; singular on the scalar line; intersection and tangency only on $\Sigma_{00}$ |
 | place in the arrangement | the Jordan and scalar strata: units with a repeated eigenvalue |
 
 The sector is the scaled unipotent sector. It is the non-zero scalar cone over the unipotent elements, the complement of the nilpotent stratum inside the spectral-degenerate cone, and the degenerate half of the group of invertibles. Its elements are exactly the invertibles whose two eigenvalues are equal: invertibility survives, the spectral separation fails. It contains, in its scalar line, the identity and the whole singular locus of the spectral cone, and it is the sharpest reminder that spectral degeneracy and non-diagonalisability are not the same property.

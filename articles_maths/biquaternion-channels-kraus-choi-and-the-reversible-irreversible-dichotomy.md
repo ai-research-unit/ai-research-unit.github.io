@@ -191,11 +191,11 @@ $$
 \frac{1+3c}{2}\quad\text{(once)},\qquad \frac{1-c}{2}\quad\text{(three times)}.
 $$
 Therefore:
-- complete positivity holds for $c\ge-\tfrac13$, that is $f\le\tfrac43$;
+- complete positivity holds for $-\tfrac13\le c\le1$, that is $0\le f\le\tfrac43$;
 - positivity holds for $|c|\le1$, that is $0\le f\le2$;
 - the mixture reading holds for $0\le f\le1$.
 
-The Choi rank is $1$ at $f=0$ and $4$ for every $0<f\le1$; at the complete-positivity boundary $f=\tfrac43$ it is $3$. The channel leaves the reversible class at the first step and does not interpolate in rank. The covariance argument selects the family; complete positivity, positivity and the mixture reading cut it to the three nested segments above.
+The Choi rank is $1$ at $f=0$ and $4$ for every $0<f<\tfrac43$ with $f\ne1$; at $f=1$ the Choi matrix is $\tfrac12 I_4$ and the rank is $4$, and at the complete-positivity boundary $f=\tfrac43$ it is $3$. The channel leaves the reversible class at the first step and does not interpolate in rank. The covariance argument selects the family; complete positivity, positivity and the mixture reading cut it to the three nested segments above.
 
 ### What Is Conserved
 

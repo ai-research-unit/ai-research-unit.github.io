@@ -8,9 +8,6 @@
 **Symbols:** $F=\vec E+i\vec H$ the field biquaternion (a pair $(s,\vec q)$ with $s\in\mathbb{C}$, $\vec q\in\mathbb{C}^3$), $F^*$ its conjugate; $D=(\partial/\partial r_t^{\prime},\vec\nabla_\Phi)$ the gradient biquaternion, $DF$ its left product with $F$; $(F^*DF)$ the quadratic form, real-valued; $e_t=\vec\nabla_\Phi\cdot\vec E$, $g_0=\vec\nabla_\Phi\cdot\vec H$, $\vec J_0=\partial\vec E/\partial r_t^{\prime}-\vec\nabla_\Phi\times\vec H$, $\vec I_0=\partial\vec H/\partial r_t^{\prime}+\vec\nabla_\Phi\times\vec E$ the four regular currents; $W=\frac12(E^2+H^2)$ the energy density, $\vec S=\vec E\times\vec H$ the Umov–Poynting vector, $\sigma_{\alpha\beta}=E_\alpha E_\beta+H_\alpha H_\beta-\frac12\delta_{\alpha\beta}(E^2+H^2)$ the stress, $T_{\alpha\beta}=-\sigma_{\alpha\beta}$ the elastic part; $\theta_{\mathrm{pwp}}=\omega r_t^{\prime}-2\pi\vec\nu_\Phi\cdot\vec r$ the plane-wave angle; $\Omega=\vec\nabla_\Phi\times\vec S$ the twist; $f$, $\theta_{\mathrm{pha}}$ the flat normal field's amplitude and phase; $\alpha$ the Coulomb strength, $e$ the charge.
 
 
-**Charge convention in the quoted source.** The paper writes $e=4\pi\alpha$ with the rationalized coupling; the corpus uses the unrationalized charge $e$ with $e^{2}=\alpha_u=1/861.023$ (Coulomb potential $e/r$, force $e_1e_2/r^{2}$) and writes the rationalized fine-structure constant as $2\pi\alpha_u=1/137.036$. The paper's formulas below are quoted in the source's convention.
-
-
 ## The Load-Bearing Ideas
 
 ### 1. One principle, one quadratic form, four equations

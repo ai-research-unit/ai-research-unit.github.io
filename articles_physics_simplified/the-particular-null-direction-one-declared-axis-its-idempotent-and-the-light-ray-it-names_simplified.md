@@ -23,11 +23,11 @@ The orthonormal frame adapted to the axis has legs $\vec u_t\pm\vec u_{\mathrm r
 
 ### 4. Inward and outward are the two projectors
 
-A null direction is a ray, not a line. The future ray along the axis and the future ray against it are $\tilde\Pi_{\mathrm{id},-}$ and $\tilde\Pi_{\mathrm{id},+}$. When an article says "outward" or "inward" it is naming one of the two, and the whole ambiguity of the null-field example is that choice, not a convention about signs.
+A null direction is a ray, not a line. The future ray along the axis and the future ray against it are $\tilde\Pi_{\mathrm{id},-}$ and $\tilde\Pi_{\mathrm{id},+}$. Calling a null direction "outward" or "inward" names one of the two, and that choice of projector is the whole ambiguity, not a convention about signs.
 
 ### 5. A congruence is a direction field
 
-The conditional sections declare one axis, once. A congruence declares one at every point: a map $\vec u_{\mathrm r}:\text{domain}\to S^{2}$. Geodesy is the transport equation $\partial\vec n/\partial r'_t+(\vec n\cdot\vec\nabla_\Phi)\vec n=0$, and shear-freeness is the conformal distortion of the transverse metric. Both are conditions on one map, which is why the conditional sections and the null-field articles talk about the same object.
+A single declared axis fixes a direction at one point. A congruence declares one at every point: a map $\vec u_{\mathrm r}:\text{domain}\to S^{2}$. Geodesy is the transport equation $\partial\vec n/\partial r'_t+(\vec n\cdot\vec\nabla_\Phi)\vec n=0$, and shear-freeness is the conformal distortion of the transverse metric. Both are conditions on one map into $S^2$.
 
 ### 6. Chart, spinor, Bloch vector
 
@@ -49,4 +49,4 @@ The second chart $G'=1/G$ returns $(x,-y,-z)/r$, a half-turn about the $x$-axis,
 
 ## The Last Line
 
-The corpus has been carrying one datum in two languages and a sign without a reason. The datum is the declared direction; the two languages are its projectors and its rays; the sign is the choice of projector.
+One datum is written in two languages: the declared direction appears as its projectors and as its rays, and the sign is the choice of projector.

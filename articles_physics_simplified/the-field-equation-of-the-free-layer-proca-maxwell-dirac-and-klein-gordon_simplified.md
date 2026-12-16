@@ -1,9 +1,9 @@
 # __The Field Equation of the Free Layer: Proca, Maxwell, Dirac and Klein–Gordon (simplified)__
 
-We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. The speed of light is one.
-
 ----> <a href="../articles_physics/the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. The speed of light is one.
 
 **Claim.** The free layer's four equations are one operator on four carriers. Proca is
 $\tilde\nabla_\Phi\tilde F=4\pi^{2}\nu_m^{2}\tilde A_\Phi$ with $\tilde F=(\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi-\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$; Maxwell is the same equation at $\nu_m=0$; the Dirac pair is $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$ with its conjugate; Klein–Gordon is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde\Xi=0$. All four have the one shell $k^{2}=4\pi^{2}\nu_m^{2}$, and their counts — three, two, four, one — are not one list but two kernel dimensions and two carrier dimensions.

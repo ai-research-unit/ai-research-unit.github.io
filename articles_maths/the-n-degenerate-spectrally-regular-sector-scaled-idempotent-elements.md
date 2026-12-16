@@ -122,7 +122,7 @@ $$
 \boxed{\ \tilde Q=Q_t\bigl(e_t+i\vec u\bigr)=\frac{\digamma_{\mathrm{scl}}}{2}\bigl(e_t+i\vec u\bigr),\qquad \digamma_{\mathrm{scl}}=2Q_t\in\mathbb{C}^\times,\quad \vec u\in S^2.\ }
 $$
 
-These are the Hermitian idempotents rescaled: the idempotent $\tfrac12(e_t+i\vec u)$ is the member $\tilde\Pi_{\mathrm{id},+}$ of the standard pair of the imaginary root $\vec{Ζ}=i\vec u$ of *The Square Roots of One and the Idempotents of the Biquaternion Algebra*. The unit quaternions act on $\vec u$ through $SO(3)$, so the family is a single orbit up to the coefficient. Two real parameters from $Q_t$ and two from the axis $\vec u$, hence **real dimension $4$**: a codimension-two subset of the sector. The family lies in the Hermitian subspace $\mathbb{B}_{\Psi}=q_te_t+i(q'_x\vec e_x+q'_y\vec e_y+q'_z\vec e_z)$, since the scalar part is real and the vector part imaginary.
+These are the Hermitian idempotents rescaled: the idempotent $\tfrac12(e_t+i\vec u)$ is the member $\tilde\Pi_{\mathrm{id},+}$ of the standard pair of the imaginary root $\vec{Ζ}=i\vec u$ of *The Square Roots of One and the Idempotents of the Biquaternion Algebra*. The unit quaternions act on $\vec u$ through $SO(3)$, so the family is a single orbit up to the coefficient. Two real parameters from $Q_t$ and two from the axis $\vec u$, hence **real dimension $4$**: a codimension-two subset of the sector. When $Q_t\in\mathbb{R}^\times$, the family lies in the Hermitian subspace $\mathbb{B}_{\Psi}=q_te_t+i(q'_x\vec e_x+q'_y\vec e_y+q'_z\vec e_z)$; for general $Q_t\in\mathbb{C}^\times$ the scalar part is complex and the vector part is $iQ_t\vec u$, so it need not lie in $\mathbb{B}_{\Psi}$.
 
 **The non-Hermitian family.** Write the root as $\vec w=\vec\zeta+i\vec\zeta'$ with $\vec\zeta,\vec\zeta'\in\mathbb{R}^3$. Then
 
@@ -458,13 +458,13 @@ $$
 
 the light cone of each slice with its apex removed: real dimension $3$, two sheets, and on it $B^2=-q_t^2\neq0$ in $\Psi$ and $B^2=|\vec q|^2=(q'_t)^2\neq0$ in $\Phi$. These are the **lightlike elements**; the coefficient is $\digamma_{\mathrm{scl}}=2Q_t$, equal to $2q_t$ on the Hermitian slice and to $2iq'_t$ on the anti-Hermitian one, which is why the Hermitian idempotents $\tfrac12(e_t+i\vec u)$ lie in $\mathbb{B}_{\Psi}$ while $\mathbb{B}_{\Phi}$ contains no non-zero idempotent: an anti-Hermitian idempotent would have $2p\vec\Pi=\vec\Pi$ with $p$ imaginary, which forces $\vec\Pi=0$ and then $p\in\{0,1\}$, both real. The contrast with $\Sigma_{00}$ is total: the nilpotent sector meets every real slice in the origin alone, while the scaled idempotents meet the two indefinite slices in whole cones.
 
-**No tangency.** The two cones are **transverse along the sector**, not tangent. Their gradients are
+**No intersection, no tangency.** On $\Sigma_{01}$ one has $N=0$ and $B^2\neq0$, so the sector lies on $\mathcal{N}$ and is disjoint from $\mathcal{S}$. The gradients are
 
 $$
 \nabla N=2(Q_t,\vec Q),\qquad \nabla B^2=2(0,\vec Q),
 $$
 
-and they are proportional only if $Q_t=0$ or $\vec Q=0$. On $\Sigma_{01}$ one has $Q_t\neq0$ and $\vec Q\neq0$, so the gradients are independent and the intersection $\mathcal{N}\cap\mathcal S$ is nowhere dense in $\mathcal{N}$ there. The tangency of the two cones is a phenomenon of the boundary $\Sigma_{00}$, where both gradients become $2(0,\vec Q)$.
+and they are proportional only if $Q_t=0$ or $\vec Q=0$. On $\Sigma_{01}$ one has $Q_t\neq0$ and $\vec Q\neq0$, so the gradients are independent there; but this is not a transversality of the two cones, whose intersection is only $\Sigma_{00}$. The tangency of the two cones is a phenomenon of that boundary, where both gradients become $2(0,\vec Q)$.
 
 **Independence witness.** Every element of the sector is **norm-degenerate** and **non-invertible**, with **distinct eigenvalues**: $\langle\tilde Q\rangle_{\natural}=0$, so it is a zero divisor of the plain product, while $B^2=-Q_t^2\neq0$, so its two eigenvalues $0$ and $2Q_t$ are separated. The standard example is
 
@@ -593,7 +593,7 @@ $$
 | centraliser | $\mathbb{C}[\tilde\Pi_{\mathrm{id}}]\cong\mathbb{C}\oplus\mathbb{C}$, with the four idempotents $0,e_t,\tilde\Pi_{\mathrm{id}},\tilde\Pi_{\mathrm{id}}'$ |
 | annihilators | two distinct planes meeting in $\mathbb{C}\tilde\Pi_{\mathrm{id}}'$, the kernel projector; $\tilde Q$ lies in neither |
 | multiplication | $\Sigma_{01}\cdot\Sigma_{01}\subseteq\mathcal{N}$, with $\Sigma_{01}$, $0$ and $\Sigma_{00}\setminus\{0\}$ all attained |
-| relation to the cones | $\Sigma_{01}=\mathcal{N}\setminus\mathcal S$; transverse along the sector; tangency only on $\Sigma_{00}$ |
+| relation to the cones | $\Sigma_{01}=\mathcal{N}\setminus\mathcal S$; disjoint from $\mathcal S$; gradients independent on the sector; intersection and tangency only on $\Sigma_{00}$ |
 | place in the arrangement | the zero-divisor sector: non-invertibility with full spectral regularity |
 
 The sector is the scaled idempotent sector. It is the set of non-zero scalar multiples of non-trivial idempotents, the complement of the nilpotent stratum inside the null cone, and the one place in the degenerate half of the arrangement where the spectrum is as clean as it can be. Its elements are exactly those whose eigenvalues are one zero and one non-zero: the zero makes them zero divisors, the non-zero makes their spectral decomposition exist.

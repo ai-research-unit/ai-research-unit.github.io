@@ -1,10 +1,9 @@
 # __Instantons and Solitons in Biquaternionic Form__
 
-**Symbol convention.** $q_{\mathrm{top}}$ is the topological (instanton) charge density or integrated charge; the gauge charge in the connection coupling is $q$ with $\kappa=2\pi q$. Neither is the elementary electromagnetic charge $e$ with $e^{2}=\alpha_u=1/861.023$.
-
-
 ----> <a href="../articles_physics_simplified/instantons-and-solitons-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+**Symbol convention.** $q_{\mathrm{top}}$ is the topological (instanton) charge density or integrated charge; the gauge charge in the connection coupling is $q$ with $\kappa=2\pi q$. Neither is the elementary electromagnetic charge $e$ with $e^{2}=\alpha_u=1/861.023$.
 
 ## Introduction
 

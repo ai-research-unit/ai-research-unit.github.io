@@ -1,9 +1,9 @@
 # __$\varepsilon_{\mathrm{ad}}$ Is $1/\sinh\theta_{\mathrm{rap}}$: The Corner That Prints Another Corner's Number__
 
-**In the parameter.** $\varepsilon_{\mathrm{ad}}=m/p=1/\sinh\theta_{\mathrm{rap}}=\operatorname{csch}\theta_{\mathrm{rap}}$: the corner is the rapidity's own edge, $\theta_{\mathrm{rap}}\to\infty$, so the article's subject is the statement that the adiabatic ratio is the reciprocal of $\sinh$ of the boost angle and that a massless mode has no finite angle to divide by.
-
 ----> <a href="../articles_physics_simplified/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+**In the parameter.** $\varepsilon_{\mathrm{ad}}=m/p=1/\sinh\theta_{\mathrm{rap}}=\operatorname{csch}\theta_{\mathrm{rap}}$: the corner is the rapidity's own edge, $\theta_{\mathrm{rap}}\to\infty$, so the article's subject is the statement that the adiabatic ratio is the reciprocal of $\sinh$ of the boost angle and that a massless mode has no finite angle to divide by.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 

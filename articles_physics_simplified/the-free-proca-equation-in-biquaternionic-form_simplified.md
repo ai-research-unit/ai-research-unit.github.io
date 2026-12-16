@@ -1,9 +1,9 @@
 # __The Free Proca Equation in Biquaternionic Form (simplified)__
 
-We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
-
 ----> <a href="../articles_physics/the-free-proca-equation-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **Claim.** The Proca system is one biquaternion equation, $\tilde\nabla_\Phi\tilde F=4\pi^2\nu_m^2\tilde A_\Phi$ with $\tilde F=(\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi-\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$, and the mass term alone does the structural work: it makes the Lorenz condition $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)=0$ a consequence of the equation, breaks local invariance, and leaves three polarizations at each wavevector with $\omega^2=4\pi^2(\vec\nu_\Phi^2+\nu_m^2)$.
 

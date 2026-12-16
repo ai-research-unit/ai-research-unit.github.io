@@ -1,9 +1,9 @@
 # __The OZI Rule: A Theorem at $N=\infty$ and a Rule at $N=3$__
 
-We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
-
 ----> <a href="../articles_physics_simplified/the-ozi-rule-a-theorem-at-n-equals-infinity-and-a-rule-at-n-equals-three_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
 

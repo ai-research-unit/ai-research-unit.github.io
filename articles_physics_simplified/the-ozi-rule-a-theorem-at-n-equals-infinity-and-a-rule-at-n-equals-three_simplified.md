@@ -1,9 +1,9 @@
 # __The OZI Rule: A Theorem at $N=\infty$ and a Rule at $N=3$__
 
-We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
-
 ----> <a href="../articles_physics/the-ozi-rule-a-theorem-at-n-equals-infinity-and-a-rule-at-n-equals-three.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **Claim.** The OZI rule is a theorem at $N=\infty$: the disconnected colour flow dominates and the connected one carries $1/N$. At $N=3$ the theorem's number is $0.333$ while observed violations are $10^{-2}$ to $10^{-1}$: the rule works better than its derivation, because other suppressions operate. So it is a selection rule and not a theorem at the physical point.
 

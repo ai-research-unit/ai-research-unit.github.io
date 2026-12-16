@@ -136,11 +136,16 @@ $$
 2\,\mathrm{Sc}(\tilde\rho_A)=4\,\mathrm{Sc}(\tilde\rho)=1.
 $$
 
-**Corner form.** For a product Peirce family $\{\widetilde\Pi_{\mathrm{id},k}\otimes\widetilde\Pi_{\mathrm{id},l}\}$, the reduction is
+**Corner form.** Let $\{\widetilde\Pi_{\mathrm{id},k}\}$ and $\{\widetilde\Pi_{\mathrm{id},l}\}$ be complete rank-one idempotent families on the two factors, and let $\{\widetilde E_{km}\}$ and $\{\widetilde F_{ln}\}$ be the corresponding corner matrix units, with
+$\widetilde\Pi_{\mathrm{id},k}\widetilde E_{km}\widetilde\Pi_{\mathrm{id},m}=\widetilde E_{km}$ and $\widetilde\Pi_{\mathrm{id},l}\widetilde F_{ln}\widetilde\Pi_{\mathrm{id},n}=\widetilde F_{ln}$. Expand
 $$
-\operatorname{Tr}_B(\tilde\rho)=\sum_l(e_t\otimes\widetilde\Pi_{\mathrm{id},l})\,\tilde\rho\,(e_t\otimes\widetilde\Pi_{\mathrm{id},l}),
+\tilde\rho=\sum_{k,m,l,n}\rho_{kl,mn}\,\widetilde E_{km}\otimes\widetilde F_{ln}.
 $$
-which is the sum of the diagonal corners with the second index forgotten. This is proved in *The Partial Trace Is a Sum of Corners*.
+The reduction sums the diagonal corner coefficients in the second index and forgets that index:
+$$
+\operatorname{Tr}_B(\tilde\rho)=\sum_{k,m}\Bigl(\sum_l\rho_{kl,ml}\Bigr)\,\widetilde E_{km}.
+$$
+Equivalently, the pinch $\sum_l(e_t\otimes\widetilde\Pi_{\mathrm{id},l})\tilde\rho(e_t\otimes\widetilde\Pi_{\mathrm{id},l})$ retains the diagonal second-index corners on the tensor square; applying $2\,\mathrm{Sc}$ to the second factor then gives the reduction in the first factor. This is the finite-dimensional form of *The Partial Trace Is a Sum of Corners*.
 
 ## Pure States, Concurrence and Entanglement Entropy
 

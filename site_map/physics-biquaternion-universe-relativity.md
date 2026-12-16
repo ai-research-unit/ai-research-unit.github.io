@@ -240,6 +240,10 @@
 
 <a href="../articles_physics/states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a>
 
+<a href="../articles_physics/the-born-rule-from-the-hermitian-form-derivation-and-comparison.html">The Born Rule from the Hermitian Form — Derivation and Comparison</a>
+
+<a href="../articles_physics/unitarity-from-centrality-the-biquaternion-norm-preservation-theorem.html">Unitarity from Centrality: The Biquaternion Norm-Preservation Theorem</a>
+
 <a href="../articles_physics/the-lorentz-group-on-the-bloch-ball.html">The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics</a>
 
 <a href="../articles_physics/bures-isometries-of-the-bloch-ball.html">Bures Isometries of the Bloch Ball: Rotations, the Slice and the Conformal Boundary</a>

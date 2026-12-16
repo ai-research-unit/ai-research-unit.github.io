@@ -238,6 +238,10 @@
 
 <a href="../articles_physics_simplified/states-observables-and-the-born-weight_simplified.html">States, Observables and the Born Weight (simplified)</a>
 
+<a href="../articles_physics_simplified/the-born-rule-from-the-hermitian-form-derivation-and-comparison_simplified.html">The Born Rule from the Hermitian Form — Derivation and Comparison (simplified)</a>
+
+<a href="../articles_physics_simplified/unitarity-from-centrality-the-biquaternion-norm-preservation-theorem_simplified.html">Unitarity from Centrality: The Biquaternion Norm-Preservation Theorem (simplified)</a>
+
 <a href="../articles_physics_simplified/the-lorentz-group-on-the-bloch-ball_simplified.html">The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics (simplified)</a>
 
 <a href="../articles_physics_simplified/bures-isometries-of-the-bloch-ball_simplified.html">Bures Isometries of the Bloch Ball: Rotations, the Slice and the Conformal Boundary (simplified)</a>

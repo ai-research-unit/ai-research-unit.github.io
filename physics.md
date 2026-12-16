@@ -280,6 +280,12 @@
 <!-- inverse temperature as the circumference of the thermal circle; periodicity and reflection of analytically continued correlation functions; Matsubara frequencies; the modular flow normalised to the thermal parameter; adaptation of the mathematics *Biquaternion Temperature as a Period and Thermal Time*. -->
 
 
+<!-- the Lyapunov exponents of the informational sector; reversible rotor flow is neutral; channel semigroups are contractions; the dephasing spectrum; no positive exponents and zero Kolmogorov–Sinai entropy. -->
+
+<a href="articles_physics/the-lyapunov-exponent-and-information-loss-in-the-biquaternion-framework.html">The Lyapunov Exponent and Information Loss in the Biquaternion Framework</a>
+<!-- the exponent measured in the biquaternion norm; reversible rotor flow is Lyapunov-neutral; channel semigroups are contractions; the dephasing spectrum {0,-Gamma,-Gamma}; entropy production; no positive exponents and zero Kolmogorov–Sinai entropy. -->
+
+
 <!-- adaptation of the mathematics *Biquaternion Information Thermodynamics: Erasure, Work and the Demon*, with the absorbed Landauer and Maxwell-demon articles. -->
 
 <a href="articles_physics/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form.html">Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form</a>
@@ -659,6 +665,12 @@
 
 <a href="articles_physics/states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a>
 <!-- This entry is the third of section I.12, and it reads the informational sector as a state space. The sector is the Hermitian half of the algebra, four real dimensions, and it carries both of the objects that a physical theory of probability needs: the thing that is measured and the thing that is prepared. The entry states what the algebra supplies to each of them, what it refuses, and which of the standard quantum statements are theorems rather than postulates. -->
+
+<a href="articles_physics/the-born-rule-from-the-hermitian-form-derivation-and-comparison.html">The Born Rule from the Hermitian Form — Derivation and Comparison</a>
+<!-- the normalised Hermitian pairing; reality, positivity, normalisation and the spectral law; the pure-state overlap; comparison with the Hilbert-space postulate; the frequency interpretation stated as empirical. -->
+
+<a href="articles_physics/unitarity-from-centrality-the-biquaternion-norm-preservation-theorem.html">Unitarity from Centrality: The Biquaternion Norm-Preservation Theorem</a>
+<!-- norm preservation and anti-Hermitian generators; the forcing of the unit into the centre; central roots of $-e_t$; the non-central counterexample; the unitary group and its matrix image. -->
 
 <a href="articles_physics/the-lorentz-group-on-the-bloch-ball.html">The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics</a>
 <!-- One group acts on both sectors of the algebra, and the two sectors are not the same space. A unit-norm element acts by congruence on a four-momentum and on a state, and in both cases it preserves the biquaternion norm. That single fact is the whole reason the word Lorentz appears on both sides of the corpus. It is also the whole reason a careless table inverts the physics: the group preserves the norm, so the norm is the invariant in both sectors, and every quantity that runs is a coordinate of a space the group does not leave alone. -->

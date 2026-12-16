@@ -1,10 +1,8 @@
 # __The Algebrodynamical Programme: Nonlinear Cauchy–Riemann Conditions, Self-Quantized Charge, and Induced Causal Geometry__
 
-**External charge convention.** This page records the algebrodynamical programme in the source's own Gaussian normalization, where its charge parameter is $q_{\mathrm{alg}}$ and the elementary charge is $1/4$. That parameter is not the corpus elementary charge $e$ with $e^{2}=\alpha_u=1/861.023$; the conversion is $e=4\sqrt{\alpha_u}\,q_{\mathrm{alg}}$, equivalently $q_{\mathrm{alg}}=e/(4\sqrt{\alpha_u})$. Do not identify $q_{\mathrm{alg}}$ with $e$ or with the signed charge $q=Qe$.
-
-
 ----> <a href="../articles_physics_simplified/the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 

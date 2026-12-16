@@ -2,11 +2,11 @@
 
 **Charge convention.** Charges are dimensionless Original Planck charges with $\epsilon_0=1$; the elementary charge magnitude is $e^{2}=\alpha_u=1/861.023$, the Coulomb potential is $e/r$, the force is $e_1e_2/r^2$, and the electron carries $-e$. The charge/coupling letter $q$ is signed as stated on the page: $q=Qe$ where the page uses the electric-charge sign, and $q=-Qe$ where it uses the opposite coupling sign.
 
-<!-- migration: dimensions — mirror of the full article; it carries the same varying local speed $c(x)$
-and the same Tolman relation, so the norm is $-c^{2}$ rather than $-1$. -->
-
 ----> <a href="../articles_physics/the-local-thermal-state-of-a-fluid.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
+
+<!-- migration: dimensions — mirror of the full article; it carries the same varying local speed $c(x)$
+and the same Tolman relation, so the norm is $-c^{2}$ rather than $-1$. -->
 
 **Claim.** The local thermal state of the fluid is the triple $\bigl(\rho_{\mathrm{num}}(x),p_{\mathrm{th}}(x),\tilde V_\Phi(x)\bigr)$ — a density, a thermal pressure and a flow element — read at the pointwise period $\beta(x)$ ($\rho_{\mathrm{num}}$ the number density, $p_{\mathrm{th}}$ the thermal pressure, $\tilde V_\Phi$ the flow element, $x$ the event, $\beta$ the inverse-temperature period), and a *local* equation of state is not "pressure as a function of density" but three checkable requirements — determinacy, thermodynamic consistency, integrability — the first of which holds only for a rigid flow.
 

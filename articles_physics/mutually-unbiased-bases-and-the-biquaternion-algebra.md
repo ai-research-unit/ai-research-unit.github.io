@@ -217,13 +217,13 @@ and these are mutually unbiased: their overlaps are products of the single-qubit
 
 ### The Bell basis is not unbiased with respect to the product basis
 
-The Bell idempotents $\tilde\Pi_{\mathrm{id},\epsilon}$ of the companion article *The Bell Basis as the Idempotent Basis of $\mathbb{B}\otimes\mathbb{B}$* form an idempotent basis of the two-qubit algebra. Their overlap with the product (computational) idempotents is
+The Bell idempotents $\tilde\Pi_{\mathrm{id},\epsilon}$ of the companion article *The Bell Basis as the Idempotent Basis of $\mathbb{B}\otimes\mathbb{B}$* form an idempotent basis of the two-qubit algebra. Their squared overlap with a product (computational) idempotent takes one of two values,
 
 $$
-4\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},\epsilon}\,\tilde\Pi_{\mathrm{id,prod}}\bigr) = \tfrac{1}{2},
+4\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},\epsilon}\,\tilde\Pi_{\mathrm{id,prod}}\bigr) \in \{0,\tfrac{1}{2}\},
 $$
 
-not $\tfrac14$. For example $\bigl|v_{\Xi_{+}}^{\dagger}\bigl(v_{\tilde{Ξ}}\otimes v_{\tilde{Ξ}}\bigr)\bigr|^2 = \tfrac12$ for any product state. Hence **the Bell basis is not mutually unbiased with respect to the product basis**, and the two cannot belong to one complete set of MUBs. This is an instructive negative statement: the idempotent basis that the algebra singles out as maximally entangled is also the basis that is maximally *biased* with respect to the product bases. The two natural structures of $\mathbb{B}\otimes\mathbb{B}$ — maximal entanglement and mutual unbiasedness — do not coincide, and the framework exhibits both without identifying them.
+so it is $\tfrac12$ for aligned products and $0$ for orthogonal ones, and is not uniformly $\tfrac14$. Hence **the Bell basis is not mutually unbiased with respect to the product basis**, and the two cannot belong to one complete set of MUBs. This is an instructive negative statement: the idempotent basis that the algebra singles out as maximally entangled is also the basis that is maximally *biased* with respect to the product bases. The two natural structures of $\mathbb{B}\otimes\mathbb{B}$ — maximal entanglement and mutual unbiasedness — do not coincide, and the framework exhibits both without identifying them.
 
 ## What the Framework Does and Does Not Add
 

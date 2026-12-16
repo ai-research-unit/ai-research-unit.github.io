@@ -10,7 +10,7 @@ The state, entropy and relative-entropy conventions are those of *Biquaternion I
 
 **Definition.** Let $H\in\mathbb B_\Psi$ be a Hamiltonian and let $\beta>0$ be the inverse temperature. The **partition function** is
 $$
-Z(\beta)=2\,\mathrm{Sc}\bigl(e^{-\beta H}\bigr)=2\,\mathrm{Sc}(e^{-\beta H}),
+Z(\beta)=2\,\mathrm{Sc}\bigl(e^{-\beta H}\bigr),
 $$
 where the exponential is defined by the spectral calculus. The **Gibbs state** is
 $$

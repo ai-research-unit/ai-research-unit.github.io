@@ -1,9 +1,9 @@
 # __The Petiau System and the Quantisation of Mass in Biquaternionic Form (simplified)__
 
-We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
-
 ----> <a href="../articles_physics/the-petiau-system-and-the-quantisation-of-mass-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **Claim.** The Lanczos feedback makes the mass a number, the Einstein–Mayer promotion makes it a biquaternion operator acting from the right whose eigenvalues are the doublet's two mass-squareds, Petiau's third equation makes that mass field a dynamical field and so closes the system at the price of linearity — and the resulting quartic Hamiltonian $H=C_0\mu^{4}k^{2}$ is compared with Barut's leptonic formula, which is an empirical fit the algebra does not derive.
 

@@ -62,6 +62,8 @@
 
 <a href="../articles_physics_simplified/temperature-as-a-period-and-thermal-time-in-biquaternionic-form_simplified.html">Temperature as a Period and Thermal Time in Biquaternionic Form (simplified)</a>
 
+<a href="../articles_physics_simplified/the-lyapunov-exponent-and-information-loss-in-the-biquaternion-framework_simplified.html">The Lyapunov Exponent and Information Loss in the Biquaternion Framework (simplified)</a>
+
 <a href="../articles_physics_simplified/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form_simplified.html">Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form (simplified)</a>
 
 <a href="../articles_physics_simplified/maxwells-demon-and-the-informational-sector-in-biquaternionic-form_simplified.html">Maxwell's Demon and the Informational Sector in Biquaternionic Form (simplified)</a>

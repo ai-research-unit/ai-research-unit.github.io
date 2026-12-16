@@ -19,10 +19,10 @@ In ordinary quantum mechanics the inverse temperature is a parameter. In the Euc
 
 $$
 G_A(\tau)=2\,\mathrm{Sc}\bigl(\tilde\rho_\beta\,\tilde A(\tau)\tilde A(0)\bigr),
-\qquad \tilde A(\tau)=e^{-\tau \tilde H_{\Psi}}\tilde A e^{\tau \tilde H_{\Psi}},
+\qquad \tilde A(\tau)=e^{\tau \tilde H_{\Psi}}\tilde A e^{-\tau \tilde H_{\Psi}}.
 $$
 
-and $G_A(\tau)=G_A(\tau+\beta)$. Its Fourier decomposition has the Matsubara frequencies above; the finite-dimensional check is the periodicity of the two-point function.
+Its shifted form is $G_A(\tau+\beta)=2\,\mathrm{Sc}(\tilde\rho_\beta\tilde A(0)\tilde A(\tau))$: the shift exchanges the insertions, and the fixed-order function is periodic only when they commute. The Fourier decomposition of the thermal-circle correlator has the Matsubara frequencies above; the finite-dimensional check is this twisted periodicity.
 
 ## Thermal Time and Modular Time
 

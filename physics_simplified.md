@@ -300,6 +300,12 @@
 <!-- inverse temperature as the circumference of the thermal circle; periodicity and reflection of analytically continued correlation functions; Matsubara frequencies; the modular flow normalised to the thermal parameter; adaptation of the mathematics *Biquaternion Temperature as a Period and Thermal Time*. -->
 
 
+<!-- the Lyapunov exponents of the informational sector; reversible rotor flow is neutral; channel semigroups are contractions; the dephasing spectrum; no positive exponents and zero Kolmogorov–Sinai entropy. -->
+
+<a href="articles_physics_simplified/the-lyapunov-exponent-and-information-loss-in-the-biquaternion-framework_simplified.html">The Lyapunov Exponent and Information Loss in the Biquaternion Framework (simplified)</a>
+<!-- the exponent measured in the biquaternion norm; reversible rotor flow is Lyapunov-neutral; channel semigroups are contractions; the dephasing spectrum {0,-Gamma,-Gamma}; entropy production; no positive exponents and zero Kolmogorov–Sinai entropy. -->
+
+
 <!-- adaptation of the mathematics *Biquaternion Information Thermodynamics: Erasure, Work and the Demon*, with the absorbed Landauer and Maxwell-demon articles. -->
 
 <a href="articles_physics_simplified/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form_simplified.html">Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form (simplified)</a>
@@ -670,6 +676,12 @@
 
 <a href="articles_physics_simplified/states-observables-and-the-born-weight_simplified.html">States, Observables and the Born Weight (simplified)</a>
 <!-- In the informational sector $\mathbb{B}_\Psi$ (the Hermitian half of the algebra, real dimension four) the observable and the state are two elements of one cone — $\tilde H_\Psi=h_t e_t+i\vec h_\Psi$ (real weight plus imaginary direction) and $\tilde{Ϛ}_\Psi=\frac12(e_t+i\vec s_\Psi)$ at unit weight — and the Born weight is nothing but their normalised Hermitian pairing, $p=h_t+\vec s_\Psi\cdot\vec h_\Psi$. -->
+
+<a href="articles_physics_simplified/the-born-rule-from-the-hermitian-form-derivation-and-comparison_simplified.html">The Born Rule from the Hermitian Form — Derivation and Comparison (simplified)</a>
+<!-- the normalised Hermitian pairing; reality, positivity, normalisation and the spectral law; the pure-state overlap; comparison with the Hilbert-space postulate; the frequency interpretation stated as empirical. -->
+
+<a href="articles_physics_simplified/unitarity-from-centrality-the-biquaternion-norm-preservation-theorem_simplified.html">Unitarity from Centrality: The Biquaternion Norm-Preservation Theorem (simplified)</a>
+<!-- norm preservation and anti-Hermitian generators; the forcing of the unit into the centre; central roots of $-e_t$; the non-central counterexample; the unitary group and its matrix image. -->
 
 <a href="articles_physics_simplified/the-lorentz-group-on-the-bloch-ball_simplified.html">The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics (simplified)</a>
 <!-- One group acts on both sectors of the algebra because the norm $N(\tilde Q)=\tilde Q\tilde Q^{\natural}$ (the biquaternion norm — unchanged by any congruence) changes sign under multiplication by $i$ and a form shares its automorphisms with its negative — so the congruence is a Lorentz transformation on states exactly as on four-momenta, but it moves the normalisation $2\,\mathrm{Sc}$ (twice the scalar part) and therefore acts on the Bloch ball only projectively, preserving the Klein metric and not the Bures metric. -->

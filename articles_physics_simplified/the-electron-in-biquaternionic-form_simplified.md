@@ -1,9 +1,9 @@
 # __The Electron in Biquaternionic Form (simplified)__
 
-We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
-
 ----> <a href="../articles_physics/the-electron-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **Claim.** The electron is the biquaternion Dirac field $\tilde\Xi\in\mathbb B$, one element whose two value parts satisfy $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_{m_e}\tilde\Xi_L$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_{m_e}\tilde\Xi_R$ — and the framework derives the spin-$\tfrac12$ representation content, the state structure, the conserved current, the Coulomb field and $g=2$ from that element, while the mass value, the charge value and sign, and the anomalous moment are inputs or outside the classical equation.
 
