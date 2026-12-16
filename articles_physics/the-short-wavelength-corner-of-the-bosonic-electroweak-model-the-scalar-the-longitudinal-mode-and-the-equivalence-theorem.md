@@ -19,20 +19,20 @@ $$
 \mathcal M\bigl(W_{L,\pm},Z_L,h\bigr)
 =\mathcal M\bigl(\pi_{\pm},\pi_{0},h\bigr)\left[1+O\!\left(\frac{M_W}{E}\right)\right],
 \qquad
-\epsilon_{L,\imath}(p)=\frac{p_{\imath}}{M_W}+O\!\left(\frac{M_W}{E}\right).\;}
+\tilde\epsilon_{L,\Phi}=\frac{\tilde P_{\Phi}}{M_W}+O\!\left(\frac{M_W}{E}\right).\;}
 $$
 
 The equivalence theorem replaces each longitudinal massive vector by its eaten Goldstone at leading order in $M_W/E$; the residual terms are power-suppressed.
 
 ## The Equivalence Theorem
 
-A massive vector's longitudinal polarisation has the high-energy form
+A massive vector's longitudinal polarisation element has the high-energy form
 
 $$
-\epsilon_{L,\imath}(p)\simeq\frac{p_{\imath}}{M_W}
+\tilde\epsilon_{L,\Phi}\simeq\frac{\tilde P_{\Phi}}{M_W}
 $$
 
-up to terms of order $M_W/E$. In the gauge-fixing formulation the Goldstone kinetic and derivative couplings generate the same high-energy amplitude as the longitudinal vector. The precise statement is the equivalence theorem:
+up to terms of order $M_W/E$, with $\tilde P_{\Phi}=iEe_t+\vec p_{\Phi}$ the material momentum element. In the gauge-fixing formulation the Goldstone kinetic and derivative couplings generate the same high-energy amplitude as the longitudinal vector. The precise statement is the equivalence theorem:
 
 $$
 \mathcal M\bigl(W_L(p_1),\ldots\bigr)
@@ -80,13 +80,17 @@ There are no quark, lepton, neutrino, Yukawa, CKM or PMNS amplitudes at short wa
 
 ## Deriving the Equivalence Theorem
 
-The equivalence theorem can be derived from the gauge-fixed action in a general $R_\xi$ gauge. The longitudinal polarization of a massive vector of momentum $p$ and mass $M$ is
+The equivalence theorem can be derived from the gauge-fixed action in a general $R_\xi$ gauge. The longitudinal polarization element of a massive vector of momentum element $\tilde P_{\Phi}=iEe_t+\vec p_{\Phi}$ and mass $M$ is
 
 $$
-\epsilon_{L,\imath}(p)=\frac{p_{\imath}}{M}+\frac{M}{|\mathbf p|}\left(0,\hat{\mathbf p}\right)
+\tilde\epsilon_{L,\Phi}=\frac{|\vec p_{\Phi}|}{M}\,i e_t+\frac{E}{M}\,\vec u_{\mathbf p},
+\qquad
+\langle\tilde P_{\Phi},\tilde\epsilon_{L,\Phi}\rangle_{\natural}=0,
+\qquad
+\langle\tilde\epsilon_{L,\Phi}\rangle_{\natural}=1,
 $$
 
-in the frame where the vector moves with momentum $\mathbf p$, up to corrections of order $M/E$. Contracting a longitudinal polarization with a gauge-invariant amplitude gives a factor $p_\imath/M$ at leading order. In the gauge-fixed theory the Goldstone field appears in the gauge-fixing and ghost sector and couples to the conserved currents with the same momentum factor; the Slavnov–Taylor identity relates the two amplitudes. The result is
+with $\vec u_{\mathbf p}=\vec p_{\Phi}/|\vec p_{\Phi}|$ the spatial unit direction; it reduces to $\tilde P_{\Phi}/M$ up to corrections of order $M/E$. Contracting a longitudinal polarization element with a gauge-invariant amplitude gives an overall factor of the momentum element divided by $M$ at leading order. In the gauge-fixed theory the Goldstone field appears in the gauge-fixing and ghost sector and couples to the conserved currents with the same momentum factor; the Slavnov–Taylor identity relates the two amplitudes. The result is
 
 $$
 \mathcal M\left(W_{L,\pm}(p_1),Z_L(p_2),\ldots\right)
@@ -139,11 +143,11 @@ The equivalence theorem is most transparent in a gauge-fixed formulation. In $R_
 
 ## Checks on the Short-Wavelength Corner
 
-First, the high-energy limit is $E\gg M_W$ and the longitudinal polarization obeys $\epsilon_{L,\imath}\simeq p_{\imath}/M_W$. Second, the equivalence theorem equates longitudinal vector amplitudes to Goldstone amplitudes up to $O(M_W/E)$. Third, the scalar sector has one Higgs and three Goldstones, and the $E^2/v^2$ growth of Goldstone amplitudes is cancelled by Higgs and gauge exchange. Fourth, the transverse modes are weakly coupled, the photon is massless, and the $AWW$ and $AAWW$ vertices are present. Fifth, there are twelve bosonic states in both phases and there is no spin-half, colour or fermion-loop unitarity contribution. These checks show that the short-wavelength corner is the scalar–Goldstone high-energy limit of the bosonic electroweak model and that the equivalence theorem and Higgs exchange are its organising principles.
+First, the high-energy limit is $E\gg M_W$ and the longitudinal polarization element obeys $\tilde\epsilon_{L,\Phi}\simeq\tilde P_{\Phi}/M_W$. Second, the equivalence theorem equates longitudinal vector amplitudes to Goldstone amplitudes up to $O(M_W/E)$. Third, the scalar sector has one Higgs and three Goldstones, and the $E^2/v^2$ growth of Goldstone amplitudes is cancelled by Higgs and gauge exchange. Fourth, the transverse modes are weakly coupled, the photon is massless, and the $AWW$ and $AAWW$ vertices are present. Fifth, there are twelve bosonic states in both phases and there is no spin-half, colour or fermion-loop unitarity contribution. These checks show that the short-wavelength corner is the scalar–Goldstone high-energy limit of the bosonic electroweak model and that the equivalence theorem and Higgs exchange are its organising principles.
 
 ## Checks
 
-1. High-energy limit $E\gg M_W$; longitudinal polarisation $\epsilon_{L,\imath}\simeq p_{\imath}/M_W$.
+1. High-energy limit $E\gg M_W$; longitudinal polarisation element $\tilde\epsilon_{L,\Phi}\simeq\tilde P_{\Phi}/M_W$.
 2. Equivalence theorem: longitudinal $W$ amplitudes equal Goldstone amplitudes up to $O(M_W/E)$.
 3. Scalar sector has one Higgs and three Goldstones; Goldstone amplitude growth $E^2/v^2$ cancelled by Higgs and gauge exchange.
 4. Transverse modes weakly coupled; photon massless; $AWW$ and $AAWW$ vertices.
@@ -161,7 +165,7 @@ The transverse gauge modes remain weakly coupled, and the Higgs exchange cancels
 |---|---|
 | $W_L,Z_L$ | Longitudinal massive vectors |
 | $\pi_{a}$ | Eaten Goldstones |
-| $\epsilon_{L,\imath}$ | Longitudinal polarisation vector |
+| $\tilde\epsilon_{L,\Phi}$ | Longitudinal polarisation element |
 | $E$ | External energy |
 | $\lambda$ | Higgs quartic |
 

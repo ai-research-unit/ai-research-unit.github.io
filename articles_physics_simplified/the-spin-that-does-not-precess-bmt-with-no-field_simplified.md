@@ -3,15 +3,13 @@
 ----> <a href="../articles_physics/the-spin-that-does-not-precess-bmt-with-no-field.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. Spin, velocity, momentum and field strength are elements of $\mathbb{B}_{\Phi}$, with lowercase indexed symbols their labelled coefficient arrays; each component equation below is the coefficient form of an element equation.
 
-**Claim.** The Bargmann–Michel–Telegdi equation is $dS/d\tau=0$ when the field strength vanishes. The spin is one constant vector along a straight world line, helicity is conserved exactly, and the precession the slot is named for has nothing to act on. The corner prints zero — not a small frequency, a zero one.
+**Claim.** The Bargmann–Michel–Telegdi equation is $d\tilde S_{\Phi}/d\tau=0$ when the field strength element vanishes. The spin is one constant material element along a straight world line, helicity is conserved exactly, and the precession the slot is named for has nothing to act on. The corner prints zero — not a small frequency, a zero one.
 
 $$
-\boxed{\;\frac{\mathrm dS_{\imath}}{\mathrm d\tau}
-=\frac{e}{m}\left[\frac g2 F_{\imath\jmath}S_\jmath+\left(\frac g2-1\right)u_{\imath}
-\left(S_{\jmath\lambda}F_{\jmath\lambda}\right)\right]=0
-\quad\text{when}\ F=0.\;}
+\boxed{\;\frac{\mathrm d\tilde S_{\Phi}}{\mathrm d\tau}=0
+\quad\text{when}\ \tilde F_{\Phi}=0.\;}
 $$
 
 ## The Load-Bearing Ideas
@@ -19,23 +17,23 @@ $$
 ### 1. The trajectory is straight
 
 $$
-\frac{\mathrm dp_{\imath}}{\mathrm d\tau}=eF_{\imath\jmath}u_\jmath=0
+\frac{\mathrm d\tilde P_{\Phi}}{\mathrm d\tau}=0
 \quad\Longrightarrow\quad
-x_{\imath}(\tau)=x_{\imath,0}+u_{\imath}\tau .
+\tilde R_{\Phi}(\tau)=\tilde R_{\Phi,0}+\tilde U_{\Phi}\tau .
 $$
 
 With no force the momentum and the velocity are constant, and the world line is a straight line in an inertial frame.
 
 ### 2. Both BMT structures carry the field
 
-One structure multiplies $F_{\imath\jmath}S_\jmath$, the other multiplies $u_{\imath}S_{\jmath\lambda}F_{\jmath\lambda}$. At $F=0$ both are zero, so the equation is homogeneous and its solution is a constant vector. The value of $g$ is irrelevant: a coupling times zero is zero for every $g$.
+One structure multiplies $\sum_{\jmath}F_{\imath\jmath}S_{\jmath}$, the other multiplies $u_{\imath}\sum_{\jmath,\ell}S_{\jmath}F_{\jmath\ell}u_{\ell}$. At $\tilde F_{\Phi}=0$ both are zero, so the equation is homogeneous and its solution is a constant material element. The value of $g$ is irrelevant: a coupling times zero is zero for every $g$.
 
 ### 3. The constraint and the helicity survive
 
 $$
-S\cdot u=0\ \text{at every}\ \tau,
+\langle\tilde S_{\Phi},\tilde U_{\Phi}\rangle_{\natural}=0\ \text{at every}\ \tau,
 \qquad
-h=\frac{\mathbf S\cdot\mathbf p}{|\mathbf p|},
+h=\frac{\vec S_{\Phi}\cdot\vec p_{\Phi}}{|\vec S_{\Phi}|\,|\vec p_{\Phi}|},
 \qquad
 \frac{\mathrm dh}{\mathrm d\tau}=0 .
 $$
@@ -64,12 +62,14 @@ The slot is named for a force on a trajectory and for the spin's response. The l
 ### 7. A flat connection has a trivial holonomy
 
 $$
-\frac{\mathrm dS_{\imath}}{\mathrm d\tau}
-=\frac{e}{m}\left[\frac{g}{2}F_{\imath\jmath}S_{\jmath}
-+\left(\frac{g}{2}-1\right)u_{\imath}\left(S_{\alpha}F_{\alpha\beta}u_{\beta}\right)\right],
+\frac{\mathrm d\tilde S_{\Phi}}{\mathrm d\tau}
+=\frac{e}{m}\,\mathcal B_{\Phi}(\tilde F_{\Phi},\tilde S_{\Phi},\tilde U_{\Phi}),\qquad
+\left[\frac{\mathrm dS_{\imath}}{\mathrm d\tau}\right]_{\mathrm{coeff}}
+=\frac{e}{m}\left[\frac{g}{2}\sum_{\jmath}F_{\imath\jmath}S_{\jmath}
++\left(\frac{g}{2}-1\right)u_{\imath}\sum_{\jmath,\ell}S_{\jmath}F_{\jmath\ell}u_{\ell}\right],
 $$
 
-and every term on the right carries $F$. At $F=0$ the equation is $\mathrm dS_{\imath}/\mathrm d\tau=0$ exactly.
+and every term on the right carries $\tilde F_{\Phi}$. At $\tilde F_{\Phi}=0$ the equation is $\mathrm d\tilde S_{\Phi}/\mathrm d\tau=0$ exactly.
 
 A transport law is the holonomy of a connection, and the layer's connection is flat, so every holonomy is the
 identity. Both terms vanish together: Larmor and Thomas are the same order in $F$, and the corner removes them as one
@@ -92,7 +92,7 @@ object rather than keeping one and correcting the other.
 
 ## One-Sentence Version
 
-With no field the BMT equation is $dS/d\tau=0$, so the spin is a constant vector along a straight line and every precession the slot is named for is exactly zero.
+With no field the BMT equation is $d\tilde S_{\Phi}/d\tau=0$, so the spin is a constant element along a straight line and every precession the slot is named for is exactly zero.
 
 ## What This Simplification Omits
 

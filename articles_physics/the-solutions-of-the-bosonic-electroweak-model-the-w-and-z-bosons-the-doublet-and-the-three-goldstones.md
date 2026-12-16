@@ -104,17 +104,17 @@ $$
 
 each with three polarisations and the same dispersion with $M_W$. The Higgs satisfies $(\Box+m_h^2)h=0$ with one polarisation and $E^2=\mathbf p^2+m_h^2$. The total number of physical polarisations is $2+3+3+3+1=12$, matching the symmetric-phase count.
 
-For a massive vector of momentum $p_{\imath}=(E,\mathbf p)$ and mass $M$, the three polarisation vectors can be chosen as two transverse vectors perpendicular to $\mathbf p$ and one longitudinal vector
+For a massive vector of momentum element $\tilde P_{\Phi}=iEe_t+\vec p_{\Phi}\in\mathbb{B}_{\Phi}$, with $\vec u_{\mathbf p}=\vec p_{\Phi}/|\vec p_{\Phi}|$ the spatial unit direction, and mass $M$, the three polarisation elements can be chosen as two transverse material elements orthogonal to $\tilde P_{\Phi}$ and one longitudinal material element
 
 $$
-\epsilon_{L,\imath}(p)=\frac{1}{M}\left(|\mathbf p|,\ E\,\hat{\mathbf p}\right),
+\tilde\epsilon_{L,\Phi}=\frac{|\vec p_{\Phi}|}{M}\,i e_t+\frac{E}{M}\,\vec u_{\mathbf p},
 \qquad
-p_\imath\epsilon_{L,\imath}=0,
+\langle\tilde P_{\Phi},\tilde\epsilon_{L,\Phi}\rangle_{\natural}=0,
 \qquad
-\epsilon_L\cdot\epsilon_L=-1 .
+\langle\tilde\epsilon_{L,\Phi}\rangle_{\natural}=1 .
 $$
 
-In the high-energy limit $E\gg M$, $\epsilon_{L,\imath}(p)\simeq p_{\imath}/M+O(M/E)$, so amplitudes with external longitudinal vectors grow with energy unless the Goldstone and Higgs exchanges cancel the growth. The Goldstone fields $\xi_\pm,\xi_0$ are the would-be Nambu–Goldstone modes; in a general $R_\xi$ gauge their propagators carry gauge-dependent masses $\xi M_W^2$ and $\xi M_Z^2$, and they are not physical asymptotic states. The equivalence theorem makes this explicit: the amplitude for longitudinal $W$'s equals the amplitude for the corresponding Goldstone fields up to corrections of order $M_W/E$.
+In the high-energy limit $E\gg M$, $\tilde\epsilon_{L,\Phi}\simeq \tilde P_{\Phi}/M+O(M/E)$, so amplitudes with external longitudinal elements grow with energy unless the Goldstone and Higgs exchanges cancel the growth. The Goldstone fields $\xi_\pm,\xi_0$ are the would-be Nambu–Goldstone modes; in a general $R_\xi$ gauge their propagators carry gauge-dependent masses $\xi M_W^2$ and $\xi M_Z^2$, and they are not physical asymptotic states. The equivalence theorem makes this explicit: the amplitude for longitudinal $W$'s equals the amplitude for the corresponding Goldstone fields up to corrections of order $M_W/E$.
 
 The free propagators in the broken basis are
 

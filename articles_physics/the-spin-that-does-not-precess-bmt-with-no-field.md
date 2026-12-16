@@ -5,6 +5,12 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
+The spin, velocity and momentum are material-sector elements,
+$\tilde S_{\Phi}=iS_te_t+\vec S_{\Phi}$,
+$\tilde U_{\Phi}=iu_te_t+\vec u_{\Phi}$ and
+$\tilde P_{\Phi}=m\tilde U_{\Phi}$, all in $\mathbb{B}_{\Phi}$.
+The symbols $S_{\imath}$, $u_{\imath}$ and $p_{\imath}$ below are the labelled coefficients of their spatial vector parts, and $F_{\imath\jmath}$ are those of the field-strength element $\tilde F_{\Phi}$; each component display is the coefficient form of its $\mathbb{B}_{\Phi}$ equation.
+
 ## Introduction
 
 **The question.** The slot this article belongs to is the force on a trajectory, and the trajectory's equation is
@@ -18,10 +24,8 @@ named for has nothing to act on.
 **The answer.**
 
 $$
-\boxed{\;\frac{\mathrm dS_{\imath}}{\mathrm d\tau}
-=\frac{e}{m}\left[\frac g2 F_{\imath\jmath}S_\jmath+\left(\frac g2-1\right)u_{\imath}
-\left(S_{\jmath\lambda}F_{\jmath\lambda}\right)\right]=0
-\quad\text{when}\ F=0.\;}
+\boxed{\;\frac{\mathrm d\tilde S_{\Phi}}{\mathrm d\tau}=0
+\quad\text{when}\ \tilde F_{\Phi}=0.\;}
 $$
 
 **The four parts.** (1) The corner is $v\to0$; the coordinate is the carrier's speed along its trajectory, and
@@ -30,8 +34,8 @@ equation, both proportional to $F_{\imath\jmath}$; the term it deletes is the pr
 $(g/2)(eB/m)$. (3) The number it prints is $0$, exactly: the precession angle per unit proper time is zero. (4) What
 it refuses is a measurement of $g-2$: the anomaly multiplies a frequency that is zero here.
 
-**Standing.** The carrier is a Dirac field with mass $m_f$; the spin vector $S_{\imath}$ obeys $S\cdot u=0$ and has
-three independent components. The magnetic moment is $(g/2)(e/m)$ with $g=2$ at tree level and with the muon's
+**Standing.** The carrier is a Dirac field with mass $m_f$; the spin element obeys
+$\langle\tilde S_{\Phi},\tilde U_{\Phi}\rangle_{\natural}=0$ and has three independent components. The magnetic moment is $(g/2)(e/m)$ with $g=2$ at tree level and with the muon's
 anomaly $a=(g-2)/2=1.166\times10^{-3}$. The field strength is zero everywhere in the layer, so every term below is
 evaluated at $F=0$.
 
@@ -39,13 +43,16 @@ evaluated at $F=0$.
 
 The trajectory equation is the first half of the slot, and with no field it is solved once and for all.
 
-**The trajectory.** The Lorentz force is
+**The trajectory.** The Lorentz-force element law has the coefficient form
 
 $$
-\frac{\mathrm dp_{\imath}}{\mathrm d\tau}=eF_{\imath\jmath}u_\jmath .
+\frac{\mathrm d\tilde P_{\Phi}}{\mathrm d\tau}=e\,\mathcal L_{\Phi}(\tilde F_{\Phi},\tilde U_{\Phi}),
+\qquad
+\left[\frac{\mathrm dp_{\imath}}{\mathrm d\tau}\right]_{\mathrm{coeff}}
+=e\sum_{\jmath}F_{\imath\jmath}u_{\jmath} ,
 $$
 
-At $F=0$ the right-hand side is zero, so $p_{\imath}$ is constant and $u_{\imath}=p_{\imath}/m$ is constant. The world line
+with $\mathcal L_{\Phi}$ linear in its field-strength slot. At $\tilde F_{\Phi}=0$ the right-hand side is zero, so $\tilde P_{\Phi}$ is constant and $\tilde U_{\Phi}=\tilde P_{\Phi}/m$ is constant. The world line
 is a straight line, $x_{\imath}(\tau)=x_{\imath,0}+u_{\imath}\tau$, and the proper time is the affine parameter. This is
 [the force-free trajectory](../articles_physics/the-force-free-trajectory-the-guidance-equation-with-no-connection.html)
 in its shortest form.
@@ -54,21 +61,25 @@ in its shortest form.
 field the equation is homogeneous and its solution is a constant:
 
 $$
-S_{\imath}(\tau)=S_{\imath}(0).
+\tilde S_{\Phi}(\tau)=\tilde S_{\Phi}(0).
 $$
 
-The constancy is not an approximation. The equation has two structures, one multiplying $F_{\imath\jmath}S_\jmath$ and one
-multiplying $u_{\imath}S_{\jmath\lambda}F_{\jmath\lambda}$, and both vanish identically when $F=0$.
+The constancy is not an approximation. The coefficient equation has two structures, one multiplying
+$\sum_{\jmath}F_{\imath\jmath}S_{\jmath}$ and one multiplying
+$u_{\imath}\sum_{\jmath,\ell}S_{\jmath}F_{\jmath\ell}u_{\ell}$, and both vanish identically when $\tilde F_{\Phi}=0$.
 
-**The constraint.** The spin is orthogonal to the four-velocity, $S\cdot u=0$. The constraint is preserved:
+**The constraint.** The spin element is orthogonal to the four-velocity element,
+$\langle\tilde S_{\Phi},\tilde U_{\Phi}\rangle_{\natural}=0$. The constraint is preserved:
 
 $$
-\frac{\mathrm d}{\mathrm d\tau}(S\cdot u)=\frac{\mathrm dS}{\mathrm d\tau}\cdot u+S\cdot\frac{\mathrm du}{\mathrm d\tau}
+\frac{\mathrm d}{\mathrm d\tau}\langle\tilde S_{\Phi},\tilde U_{\Phi}\rangle_{\natural}
+=\left\langle\frac{\mathrm d\tilde S_{\Phi}}{\mathrm d\tau},\tilde U_{\Phi}\right\rangle_{\natural}
++\left\langle\tilde S_{\Phi},\frac{\mathrm d\tilde U_{\Phi}}{\mathrm d\tau}\right\rangle_{\natural}
 =0+0=0,
 $$
 
-because both the spin and the velocity are constant. So the three independent components of $S$ are three constants,
-and the fourth is fixed by the constraint.
+because both the spin and the velocity are constant. So the three independent spatial coefficients of $\tilde S_{\Phi}$ are three constants,
+and the time coefficient is fixed by the constraint.
 
 **The angular momentum reading.** A constant spin vector along a straight line is the statement that the carrier's
 rest frame does not rotate. The spin is not a gyroscope being carried around a bend; it is a label carried along a
@@ -91,9 +102,10 @@ $$
 The conservation is exact and does not need the massless limit. In the massless limit helicity becomes Lorentz
 invariant; here it is conserved for a simpler reason, that nothing changes the momentum.
 
-**The spin 4-vector's components.** In the rest frame $S_{\imath}=(0,\mathbf S)$ with $|\mathbf S|=\tfrac12$ for a
-spin-$\tfrac12$ carrier. In a frame where the carrier moves, $S_{\imath}$ is the boost of that vector. The boost is
-constant because the velocity is constant, so the lab-frame spin is constant as well.
+**The spin element's components.** In the rest frame the spin element is purely spatial,
+$\tilde S_{\Phi}=\vec S_{\Phi}$ with time coefficient zero and $|\vec S_{\Phi}|=\tfrac12$ for a
+spin-$\tfrac12$ carrier. In a frame where the carrier moves, $\tilde S_{\Phi}$ is the rotor conjugate of that element. The boost is
+constant because the velocity is constant, so the lab-frame spin element is constant as well.
 
 **What the solutions do not show.** They do not show precession, nutation, depolarisation, or a spin echo. Each of
 those is a response to a field, and the field is zero. The solutions show a label, conserved because nothing acts on
@@ -158,19 +170,23 @@ is about the consequence for the corner count.
 
 The BMT equation is a transport law, and a transport law with no curvature has one solution.
 
-**The equation.** With $S_{\imath}$ the spin four-vector and $u_{\imath}$ the four-velocity,
+**The equation.** With $\tilde S_{\Phi}$ the spin element and $\tilde U_{\Phi}$ the four-velocity element of $\mathbb{B}_{\Phi}$,
 
 $$
-\frac{\mathrm dS_{\imath}}{\mathrm d\tau}
-=\frac{e}{m}\left[\frac{g}{2}F_{\imath\jmath}S_{\jmath}
-+\left(\frac{g}{2}-1\right)u_{\imath}\left(S_{\alpha}F_{\alpha\beta}u_{\beta}\right)\right],
+\frac{\mathrm d\tilde S_{\Phi}}{\mathrm d\tau}
+=\frac{e}{m}\,\mathcal B_{\Phi}(\tilde F_{\Phi},\tilde S_{\Phi},\tilde U_{\Phi}),
+\qquad
+\left[\frac{\mathrm dS_{\imath}}{\mathrm d\tau}\right]_{\mathrm{coeff}}
+=\frac{e}{m}\left[\frac{g}{2}\sum_{\jmath}F_{\imath\jmath}S_{\jmath}
++\left(\frac{g}{2}-1\right)u_{\imath}\sum_{\jmath,\ell}S_{\jmath}F_{\jmath\ell}u_{\ell}\right],
 $$
 
-and every term on the right carries $F$. At $F=0$ the equation reads $\mathrm dS_{\imath}/\mathrm d\tau=0$, which is not
+where $\mathcal B_{\Phi}$ is the BMT operator and every term on the right carries $\tilde F_{\Phi}$. At
+$\tilde F_{\Phi}=0$ the equation reads $\mathrm d\tilde S_{\Phi}/\mathrm d\tau=0$, which is not
 an approximation and not a leading order: it is the whole equation.
 
-**The geometric reading.** A transport law of the form $\mathrm dS/\mathrm d\tau=\Omega\cdot S$ has a solution
-$S(\tau)=\mathcal P\exp(\int\Omega)\,S(0)$, and the path-ordered exponential is the holonomy of the connection
+**The geometric reading.** A transport law of the form $\mathrm d\tilde S_{\Phi}/\mathrm d\tau=\Omega_{\Phi}\cdot\tilde S_{\Phi}$ has a solution
+$\tilde S_{\Phi}(\tau)=\mathcal P\exp(\int\Omega_{\Phi})\,\tilde S_{\Phi}(0)$, and the path-ordered exponential is the holonomy of the connection
 $\Omega$ along the world line. In the layer the connection is flat — the frame is inertial and $F=0$ — so the
 holonomy of every loop is the identity and the holonomy of every open path is the identity as well. This is the same
 statement as [the eikonal article](../articles_physics/the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix.html)
@@ -199,10 +215,10 @@ to act on, and the refusal is exact rather than approximate.
 
 ## Checks
 
-1. The trajectory. $\mathrm dp_{\imath}/\mathrm d\tau=eF_{\imath\jmath}u_\jmath=0$, so $p_{\imath}$ and $u_{\imath}$ are constant and
+1. The trajectory. The coefficient Lorentz force $\sum_{\jmath}F_{\imath\jmath}u_{\jmath}$ vanishes at $\tilde F_{\Phi}=0$, so $\tilde P_{\Phi}$ and $\tilde U_{\Phi}$ are constant and
    the world line is straight.
-2. The spin. Both BMT structures carry $F$; at $F=0$, $\mathrm dS_{\imath}/\mathrm d\tau=0$.
-3. The constraint. $S\cdot u=0$ at $\tau=0$ and $\mathrm d(S\cdot u)/\mathrm d\tau=0$, so it holds at every $\tau$.
+2. The spin. Both BMT structures carry $\tilde F_{\Phi}$; at $\tilde F_{\Phi}=0$, $\mathrm d\tilde S_{\Phi}/\mathrm d\tau=0$.
+3. The constraint. $\langle\tilde S_{\Phi},\tilde U_{\Phi}\rangle_{\natural}=0$ at $\tau=0$ and its proper-time derivative is zero, so it holds at every $\tau$.
 4. The helicity. $h=\mathbf S\cdot\mathbf p/|\mathbf p|$ with both factors constant gives $\mathrm dh/\mathrm d\tau=0$.
 5. The deleted frequency. $\omega=(g/2)(eB/m)=2.38\times10^{-32}$ at $B=1.16\times10^{-53}$; the corner's value is $0$.
 6. The anomaly. $a=1.166\times10^{-3}$ and $\omega_a=a(eB/m)=4.05\times10^{-35}$ at $B=1.69\times10^{-53}$; the corner's
@@ -223,9 +239,9 @@ not the force, so the response is the identity: the spin that does not precess.
 
 | symbol | meaning |
 |---|---|
-| $S_{\imath}$ | the spin four-vector |
-| $u_{\imath}$ | the four-velocity |
-| $F_{\imath\jmath}$ | the field strength, zero in the layer |
+| $\tilde S_{\Phi}$ | the spin element of $\mathbb{B}_{\Phi}$ |
+| $\tilde U_{\Phi}$ | the four-velocity element of $\mathbb{B}_{\Phi}$ |
+| $\tilde F_{\Phi}$ | the field-strength element, zero in the layer |
 | $g$ | the gyromagnetic ratio, $2$ at tree level |
 | $a$ | $(g-2)/2=1.166\times10^{-3}$ for the muon |
 | $\omega$ | the precession frequency |
