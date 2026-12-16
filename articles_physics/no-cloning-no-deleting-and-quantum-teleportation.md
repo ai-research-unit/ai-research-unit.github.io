@@ -1,5 +1,8 @@
 # __No-Cloning, No-Deleting and Quantum Teleportation in Finite Dimensions__
 
+----> <a href="../articles_physics_simplified/no-cloning-no-deleting-and-quantum-teleportation_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article proves three elementary linear-algebraic facts about a finite-dimensional complex Hilbert space $H$ of dimension $d\ge2$: no linear map clones every unit vector, no isometry deletes one copy of every pure tensor, and a maximally entangled vector together with an orthonormal basis of $H\otimes H$ transfers an arbitrary vector to a second system by a unitary depending on the basis label. The objects are vectors, linear maps, inner products and traces; no physical interpretation and no model of an experiment is assumed. The biquaternion ($d=2$) case is *Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction* in Part VI.

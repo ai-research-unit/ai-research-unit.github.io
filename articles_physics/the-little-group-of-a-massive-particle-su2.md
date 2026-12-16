@@ -9,7 +9,7 @@ A massive particle's little group is the set of Lorentz transformations that lea
 
 This article identifies the little group, defines the spin label from its representations, computes the Wigner rotation that a general transformation produces, states its cocycle, and explains what the two-to-one cover does to states.
 
-The article assumes *Wigner's Classification: Two Casimirs, Three Orbits* for the orbit picture, *The Little Group of a Null Momentum: $E(2)$* for the contrast, *The Two-Sheeted Cover and the Topology of the Group* for the cover, and *Composition of Two Boosts: The Commutator Table and Non-Additivity* for the Thomas–Wigner rotation.
+The article assumes *Wigner's Classification: Two Casimirs, Three Orbits* for the orbit picture, *The Two-Sheeted Cover and the Topology of the Group* for the cover, and *Composition of Two Boosts: The Commutator Table and Non-Additivity* for the Thomas–Wigner rotation. The noncompact null case is treated in *The Little Group of a Null Momentum: $E(2)$*.
 
 ## The Rest Frame
 

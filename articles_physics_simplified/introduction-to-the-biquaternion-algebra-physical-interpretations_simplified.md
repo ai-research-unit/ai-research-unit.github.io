@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/introduction-to-the-biquaternion-algebra-physical-interpretations.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** This category is derived from the Mathematical menu and inherits its order: it takes the one hundred and fifty articles of the *Biquaternions* category in the order the menu gives them and asks of each group what the result means physically and how many articles that reading needs, answering with fifty-seven articles in three sections and eighteen subsections — and this introduction is entry 1 of the first section, the index of the other fifty-six.
+**Claim.** This category is derived from the Mathematical menu and inherits its order: it takes the two hundred and fifty-seven articles of the *Biquaternions* category in the order the menu gives them and asks of each group what the result means physically and how many articles that reading needs, answering with eighty-eight articles in five sections and sixteen subsections — and this introduction is entry 1 of the first section, the index of the other eighty-seven.
 
 The compression is a little under five to one, and the ratio is not a target but what the reading costs: a mathematics article proves one thing, and several of them prove facets of one thing that a reader of physics wants in one place, with one statement and its interpretations.
 
@@ -64,19 +64,19 @@ A field is a function with values in the closure of its carrier. The carrier is 
 
 ### 6. What the category owns, and the archive
 
-The category owns no theorem: every result it reads is proved in a mathematics article one click away, and where an interpretation needs a result the mathematics does not contain, the interpretation is not written. It predicts no number: it identifies a physical object with an algebraic structure and leaves the dynamics, the constants and the comparison with experiment to the other physics categories; an identification that would need a measurement to be true is a claim of those categories. It is complete: all fifty-seven entries are written, so no link in the menu is dead for want of an article — though the writing followed the order of dependence (vocabulary and norm first, then the spin block, then the algebra the spin block cites) and the menu was filled in behind it.
+The category owns no theorem: every result it reads is proved in a mathematics article one click away, and where an interpretation needs a result the mathematics does not contain, the interpretation is not written. It predicts no number: it identifies a physical object with an algebraic structure and leaves the dynamics, the constants and the comparison with experiment to the other physics categories; an identification that would need a measurement to be true is a claim of those categories. It is complete: all eighty-eight entries are written, so no link in the menu is dead for want of an article — though the writing followed the order of dependence (vocabulary and norm first, then the spin block, then the algebra the spin block cites) and the menu was filled in behind it.
 
-The older articles the category carried before this derivation were retired as their readings were carried into the entries; no ARCHIVE subsection remains in the menu, which carries the fifty-seven articles of the three sections, this introduction included. Two articles survive whole: *The Two Sectors: The Hermitian Split and the Four Bridges* and *Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders*; this introduction is rewritten in place. The older articles are not maintained: a factual correction goes to an entry, and an older article found wrong is retired rather than repaired, unless its readings have not yet been carried, in which case the error is recorded in the entry that carries them.
+The older articles the category carried before this derivation were retired as their readings were carried into the entries; no ARCHIVE subsection remains in the menu, which carries the eighty-eight articles of the five sections, this introduction included. Two articles survive whole: *The Two Sectors: The Hermitian Split and the Four Bridges* and *Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders*; this introduction is rewritten in place. The older articles are not maintained: a factual correction goes to an entry, and an older article found wrong is retired rather than repaired, unless its readings have not yet been carried, in which case the error is recorded in the entry that carries them.
 
-Of the eighteen subsections: *The Biquaternion Universe and Its Objects* carries eight (4, 4, 5, 2, 11, 6, 2 and 5 articles), *Biquaternion Universe Algebra in the Material Sector* carries five (1, 1, 1, 1 and 5 articles) and *Biquaternion Universe Algebra in the Informational Sector* carries five (1, 1, 1, 1 and 5 articles); the last five in each sector classify the elements by $N=0$ and $B^2=0$ as algebraic cells, not dynamics.
+Of the sixteen subsections: *The Biquaternion Universe and Its Objects* carries seven (4, 4, 4, 2, 12, 2 and 4 articles), *The Lorentz Transformation* carries five (10, 6, 6, 7 and 9 articles), *Biquaternion Universe Algebra in the Material Sector* carries two (4 and 5 articles) and *Biquaternion Universe Algebra in the Informational Sector* carries two (4 and 5 articles); the last subsection in each sector classifies the elements by $N=0$ and $B^2=0$ as algebraic cells, not dynamics.
 
 ## Five-Sentence Summary
 
-1. The category is derived from the Mathematical menu and inherits its order, compressing one hundred and fifty mathematics articles into fifty-seven physics entries in three sections and eighteen subsections.
+1. The category is derived from the Mathematical menu and inherits its order, compressing two hundred and fifty-seven mathematics articles into eighty-eight physics entries in five sections and sixteen subsections.
 2. Five rules govern the derivation, the load-bearing one being that no derived article exists without an interpretation, with three archived articles the only exceptions, plus two named multi-entry exceptions and three companions.
 3. The order is the order of dependence, so the spin comes last, after the rotations and the groups, because a spin is a weight of a representation of a rotation.
 4. Every entry links its mathematics in a source table that is a contract, states the result in brief, gives labelled interpretations that are sentences and not metaphors, and states the boundaries of each.
-5. The category owns no theorem and predicts no number, and its fifty-seven entries are all written.
+5. The category owns no theorem and predicts no number, and its eighty-eight entries are all written.
 
 ## One-Sentence Version
 
@@ -84,7 +84,7 @@ Derive the physics from the menu rather than from the algebra, one entry to one 
 
 ## What This Simplification Omits
 
-- The full source listing of the one hundred and fifty mathematics articles, the per-subsection table of all fifty-seven entries with their titles, and the Summary of Notation.
-- The Further Reading and the detailed per-subsection table of the fifty-seven entries and their cross-category pointers.
+- The full source listing of the two hundred and fifty-seven mathematics articles, the per-subsection table of all eighty-eight entries with their titles, and the Summary of Notation.
+- The Further Reading and the detailed per-subsection table of the eighty-eight entries and their cross-category pointers.
 
 Kept: the inherited order and the five-to-one compression with the part-by-part counts; all five rules with the two named exceptions and the three companions; the dependency order and the spin's last position with its reason and the fourteen-to-four block; the four-part article form, the source table as contract, the interpretation-as-sentence rule with its examples, the boundary rule with the zero-divisor cone and its two readings, and the five departing entries; the carrier-and-closure sentence with the three carriers and their dimensions; and the four limits of the category plus the archive rules and the three articles kept whole.

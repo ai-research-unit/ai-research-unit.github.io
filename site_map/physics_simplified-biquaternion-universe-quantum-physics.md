@@ -12,15 +12,15 @@
 
 <a href="../articles_physics_simplified/the-lorentz-group-on-the-bloch-ball_simplified.html">The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics (simplified)</a>
 
-<a href="../articles_physics_simplified/bures-isometries-of-the-bloch-ball_simplified.html">Bures Isometries of the Bloch Ball: Rotations, the Slice and the Conformal Boundary (simplified)</a>
+<a href="../articles_physics_simplified/the-fubini-study-geometry-and-the-biquaternion-norm_simplified.html">The Fubini–Study Geometry and the Biquaternion Norm (simplified)</a>
 
-<a href="../articles_physics_simplified/the-generalized-bloch-ball-for-spin-1-in-the-biquaternion-framework_simplified.html">The Generalized Bloch Ball for Spin 1 in the Biquaternion Framework (simplified)</a>
+<a href="../articles_physics_simplified/bures-isometries-of-the-bloch-ball_simplified.html">Bures Isometries of the Bloch Ball: Rotations, the Slice and the Conformal Boundary (simplified)</a>
 
 <a href="../articles_physics_simplified/the-qutrit-problem-three-level-systems-outside-the-biquaternion-algebra_simplified.html">The Qutrit Problem: Three-Level Systems Outside the Biquaternion Algebra (simplified)</a>
 
-<a href="../articles_physics_simplified/the-exceptional-point-of-a-boosted-state_simplified.html">The Exceptional Point of a Boosted State (simplified)</a>
+<a href="../articles_physics_simplified/the-generalized-bloch-ball-for-spin-1-in-the-biquaternion-framework_simplified.html">The Generalized Bloch Ball for Spin 1 in the Biquaternion Framework (simplified)</a>
 
-<a href="../articles_physics_simplified/the-fubini-study-geometry-and-the-biquaternion-norm_simplified.html">The Fubini–Study Geometry and the Biquaternion Norm (simplified)</a>
+<a href="../articles_physics_simplified/the-exceptional-point-of-a-boosted-state_simplified.html">The Exceptional Point of a Boosted State (simplified)</a>
 
 <a href="../articles_physics_simplified/the-berry-phase-and-geometric-phases-in-biquaternionic-form_simplified.html">The Berry Phase and Geometric Phases in Biquaternionic Form (simplified)</a>
 
@@ -30,6 +30,14 @@
 
 <a href="../articles_physics_simplified/quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier_simplified.html">Quantum Physics in the Biquaternion Framework: The Operational Core and the Frontier (simplified)</a>
 
+<a href="../articles_physics_simplified/von-neumann-entropy-and-the-biquaternion-norm_simplified.html">Von Neumann Entropy and the Biquaternion Norm (simplified)</a>
+
+<a href="../articles_physics_simplified/quantum-channels-and-the-reversible-irreversible-dichotomy_simplified.html">Quantum Channels and the Reversible/Irreversible Dichotomy (simplified)</a>
+
+<a href="../articles_physics_simplified/covariant-qubit-channels_simplified.html">Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank (simplified)</a>
+
+<a href="../articles_physics_simplified/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework_simplified.html">Quantum Relative Entropy and Data Processing in the Biquaternion Framework (simplified)</a>
+
 <a href="../articles_physics_simplified/povms-and-the-positive-cone-in-biquaternionic-form_simplified.html">POVMs and the Positive Cone in Biquaternionic Form (simplified)</a>
 
 <a href="../articles_physics_simplified/effect-algebras-orthomodular-lattices-and-glesons-theorem-in-biquaternionic-form_simplified.html">Effect Algebras, Orthomodular Lattices and Gleason's Theorem in Biquaternionic Form (simplified)</a>
@@ -37,14 +45,6 @@
 <a href="../articles_physics_simplified/the-polar-decomposition-of-a-kraus-operator-effect-backaction-and-the-measurement-boundary_simplified.html">The Polar Decomposition of a Kraus Operator: Effect, Backaction and the Measurement Boundary (simplified)</a>
 
 <a href="../articles_physics_simplified/decoherence-as-idempotent-projection_simplified.html">Decoherence as Idempotent Projection (simplified)</a>
-
-<a href="../articles_physics_simplified/von-neumann-entropy-and-the-biquaternion-norm_simplified.html">Von Neumann Entropy and the Biquaternion Norm (simplified)</a>
-
-<a href="../articles_physics_simplified/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework_simplified.html">Quantum Relative Entropy and Data Processing in the Biquaternion Framework (simplified)</a>
-
-<a href="../articles_physics_simplified/quantum-channels-and-the-reversible-irreversible-dichotomy_simplified.html">Quantum Channels and the Reversible/Irreversible Dichotomy (simplified)</a>
-
-<a href="../articles_physics_simplified/covariant-qubit-channels_simplified.html">Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank (simplified)</a>
 
 ### Multi-Qubit Biquaternion Universe Quantum Physics
 
@@ -54,13 +54,13 @@
 
 <a href="../articles_physics_simplified/the-chain-algebra-is-the-multi-qubit-algebra_simplified.html">The Chain Algebra Is the Multi-Qubit Algebra (simplified)</a>
 
+<a href="../articles_physics_simplified/bipartite-entanglement-schmidt-decomposition-and-reduced-states_simplified.html">Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound (simplified)</a>
+
 <a href="../articles_physics_simplified/the-bell-basis-as-the-idempotent-basis-of-b-tensor-b_simplified.html">The Bell Basis as the Idempotent Basis of $\mathbb{B}\otimes\mathbb{B}$ (simplified)</a>
 
 <a href="../articles_physics_simplified/entangled-subsystems-in-the-biquaternion-framework_simplified.html">Entangled Subsystems in the Biquaternion Framework (simplified)</a>
 
 <a href="../articles_physics_simplified/atoms-before-qubits-the-multi-qubit-register_simplified.html">Atoms Before Qubits: The Multi-Qubit Register (simplified)</a>
-
-<a href="../articles_physics_simplified/the-modes-are-the-factors-of-a-multi-qubit-register_simplified.html">The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register (simplified)</a>
 
 <a href="../articles_physics_simplified/entropy-inequalities-subadditivity-monogamy-and-the-cut-bound-in-biquaternionic-form_simplified.html">Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound in Biquaternionic Form (simplified)</a>
 
@@ -69,6 +69,8 @@
 <a href="../articles_physics_simplified/quantum-discord-and-correlations-beyond-entanglement-in-biquaternionic-form_simplified.html">Quantum Discord and Correlations Beyond Entanglement in Biquaternionic Form (simplified)</a>
 
 <a href="../articles_physics_simplified/no-cloning-and-the-algebraic-obstruction-in-biquaternionic-form_simplified.html">No-Cloning and the Algebraic Obstruction in Biquaternionic Form (simplified)</a>
+
+<a href="../articles_physics_simplified/no-cloning-no-deleting-and-quantum-teleportation_simplified.html">No-Cloning, No-Deleting and Quantum Teleportation in Finite Dimensions (simplified)</a>
 
 <a href="../articles_physics_simplified/no-signalling-and-the-no-communication-theorem-in-biquaternionic-form_simplified.html">No-Signalling and the No-Communication Theorem in Biquaternionic Form (simplified)</a>
 
@@ -86,8 +88,6 @@
 
 <a href="../articles_physics_simplified/temperature-as-a-period-and-thermal-time-in-biquaternionic-form_simplified.html">Temperature as a Period and Thermal Time in Biquaternionic Form (simplified)</a>
 
-<a href="../articles_physics_simplified/the-lyapunov-exponent-and-information-loss-in-the-biquaternion-framework_simplified.html">The Lyapunov Exponent and Information Loss in the Biquaternion Framework (simplified)</a>
-
 <a href="../articles_physics_simplified/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form_simplified.html">Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form (simplified)</a>
 
 <a href="../articles_physics_simplified/maxwells-demon-and-the-informational-sector-in-biquaternionic-form_simplified.html">Maxwell's Demon and the Informational Sector in Biquaternionic Form (simplified)</a>
@@ -102,11 +102,17 @@
 
 <a href="../articles_physics_simplified/codes-rate-capacity-and-the-asymptotic-picture-in-biquaternionic-form_simplified.html">Codes: Rate, Capacity and the Asymptotic Picture in Biquaternionic Form (simplified)</a>
 
+<a href="../articles_physics_simplified/the-lyapunov-exponent-and-information-loss-in-the-biquaternion-framework_simplified.html">The Lyapunov Exponent and Information Loss in the Biquaternion Framework (simplified)</a>
+
 ### Contextuality, Bell Inequalities and the Quantum–Classical Divide
 
 <a href="../articles_physics_simplified/contextuality-and-the-kochen-specker-theorem-in-biquaternionic-form_simplified.html">Contextuality and the Kochen–Specker Theorem in Biquaternionic Form (simplified)</a>
 
 <a href="../articles_physics_simplified/mutually-unbiased-bases-and-the-biquaternion-algebra_simplified.html">Mutually Unbiased Bases and the Biquaternion Algebra (simplified)</a>
+
+<a href="../articles_physics_simplified/mutually-unbiased-bases-and-the-kochen-specker-obstruction_simplified.html">Mutually Unbiased Bases and the Kochen–Specker Obstruction (simplified)</a>
+
+<a href="../articles_physics_simplified/operator-correlation-bounds-and-the-bell-inequality_simplified.html">Operator Correlation Bounds and the Bell Inequality (simplified)</a>
 
 <a href="../articles_physics_simplified/the-bell-inequality-for-continuous-variables-in-biquaternionic-form_simplified.html">The Bell Inequality for Continuous Variables in Biquaternionic Form (simplified)</a>
 

@@ -9,7 +9,7 @@ The unitary representations of the Lorentz group are almost all infinite-dimensi
 
 This article states the induction picture from which both series are built, gives the parameter ranges in which each is unitary, says where the ranges come from, identifies the exceptional parameters, and lists the labels.
 
-The article assumes *The Finite-Dimensional Representations and Their Unitarity Defect* for the contrast, *The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase* and *$P$, $T$ and the Representation Labels* for the physical labels, and *Wigner's Classification: Two Casimirs, Three Orbits* for the orbit picture that the series must reproduce.
+The article assumes *The Finite-Dimensional Representations and Their Unitarity Defect* for the contrast and *$P$, $T$ and the Representation Labels* for the physical labels. The orbit picture is not needed here; it is developed in the later Relativity article *Wigner's Classification: Two Casimirs, Three Orbits*.
 
 ## The Induction Picture
 

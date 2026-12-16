@@ -157,7 +157,7 @@
 #### The element and its displays
 
 <a href="articles_physics_simplified/introduction-to-the-biquaternion-algebra-physical-interpretations_simplified.html">Introduction to the Biquaternion Algebra Physical Interpretations (simplified)</a>
-<!-- This category is derived from the Mathematical menu and inherits its order: it takes the one hundred and fifty articles of the *Biquaternions* category in the order the menu gives them and asks of each group what the result means physically and how many articles that reading needs, answering with forty-four articles in two sections and thirteen subsections — and this introduction is entry 1 of the first section, the index of the other forty-three. -->
+<!-- This category is derived from the Mathematical menu and inherits its order: it takes the two hundred and fifty-seven articles of the *Biquaternions* category in the order the menu gives them and asks of each group what the result means physically and how many articles that reading needs, answering with eighty-eight articles in five sections and sixteen subsections — and this introduction is entry 1 of the first section, the index of the other eighty-seven. -->
 
 <a href="articles_physics_simplified/the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers_simplified.html">The Algebraic Vocabulary: Element, Conjugations, Six Subspaces and Two Ledgers (simplified)</a>
 <!-- One biquaternion element $\tilde Q$ (an element of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$) carries eight real coordinates that read as two ledgers at once — a material four-coordinate $\tilde R_\Phi$ and an informational label $\tilde H_\Psi$, which are exactly its two Hermitian projections — and the four conjugations cut the algebra into six remarkable subspaces whose inertias give the Lorentzian sign pattern, with the norm separating invertibles from zero divisors and the square and the roots adding two more readings of the same element. -->
@@ -167,6 +167,7 @@
 
 <a href="articles_physics_simplified/the-pauli-pair-and-the-gamma-frame-which-statements-survive-conjugation_simplified.html">The Pauli Pair and the Gamma Frame: Which Statements Survive Conjugation (simplified)</a>
 <!-- A root of the unit fixes a Peirce frame whose $4\times4$ display is the $2\times2$ Pauli image written twice, so every fact about the bigger picture is the smaller one doubled or squared, and the two familiar displays — Pauli and gamma — carry an unmarked spatial direction that a relabelling test exposes: a statement that does not return itself under the exchange of two spatial units is a statement about the page and not about the algebra. -->
+
 #### The idempotents, the modules and the spectra
 
 <a href="articles_physics_simplified/idempotents-ideals-and-observables_simplified.html">Idempotents, Ideals and Observables (simplified)</a>
@@ -180,6 +181,7 @@
 
 <a href="articles_physics_simplified/biorthogonal-quantum-mechanics-and-the-biquaternion-spectrum_simplified.html">Biorthogonal Quantum Mechanics and the Biquaternion Spectrum (simplified)</a>
 <!-- For $B\ne0$ a biquaternion has distinct eigenvalues $\eta_\pm=Q_t\pm iB$ and a spectral decomposition whose idempotents need not be Hermitian — so the right and left eigenvectors form two dual bases rather than one orthonormal basis, the Petermann factor $\kappa=2\mathrm{Sc}(\tilde\Pi_{\mathrm{id},\pm}^{*}\tilde\Pi_{\mathrm{id},\pm})$ measures the failure and equals one exactly for a normal element, and the Born rule is the orthogonal case of a biorthogonal probability rule. -->
+
 #### The products and the forms
 
 <a href="articles_physics_simplified/the-four-products-composition-probability-causality-and-the-indefinite-form_simplified.html">The Four Products: Composition, Probability, Causality and the Indefinite Form (simplified)</a>
@@ -193,9 +195,6 @@
 
 <a href="articles_physics_simplified/the-n-norm-mass-angle-and-the-cone_simplified.html">The N Norm: Mass, Angle and the Cone (simplified)</a>
 <!-- N-regularity and N-degeneracy, the two N sectors, the two polar decompositions, the meaning of N regularity and degeneracy; read as the norm that is the mass squared, the polar word as mass, angle and sign, the quaternion, Hamilton and Cartan pairings as the three splits of one word, the exponential and its boundary, the zero-divisor cone as the massless boundary and the massless limit as a boundary value. -->
-
-<a href="articles_physics_simplified/the-k-norm-and-the-indefinite-structure_simplified.html">The K Norm and the Indefinite Structure (simplified)</a>
-<!-- Kr-regularity and Kr-degeneracy and the two Kr sectors; read as the Krein form that is the weight of a state space keeping a time direction, the two Kr sectors as the definite and the indefinite parts, and the indefinite structure as the price of a Lorentzian state space. -->
 
 #### The two ledgers
 
@@ -240,6 +239,9 @@
 <a href="articles_physics_simplified/potency-the-n-norm-and-spectral-regularity-and-degeneracy_simplified.html">Potency, the N Norm and Spectral Regularity and Degeneracy: The Four Names and Their Physical Readings (simplified)</a>
 <!-- potency, the N norm and spectral regularity and degeneracy: the three shapes, the test on a scaled element, the four normal forms, the disjointness, the two evaluations, the two real slices; the four names as the mathematical reading of the four physical regimes. -->
 
+<a href="articles_physics_simplified/the-k-norm-and-the-indefinite-structure_simplified.html">The K Norm and the Indefinite Structure (simplified)</a>
+<!-- Kr-regularity and Kr-degeneracy and the two Kr sectors; read as the Krein form that is the weight of a state space keeping a time direction, the two Kr sectors as the definite and the indefinite parts, and the indefinite structure as the price of a Lorentzian state space. -->
+
 #### The operators
 
 <a href="articles_physics_simplified/the-operators-of-the-algebra_simplified.html">The Operators of the Algebra (simplified)</a>
@@ -247,6 +249,7 @@
 
 <a href="articles_physics_simplified/biquaternion-physical-interpretation-of-operator-chirality_simplified.html">Biquaternion Physical Interpretation of Operator Chirality (simplified)</a>
 <!-- Chirality is a side: a pure left multiplier carries the left slot, a pure right multiplier the right slot, a scalar both slots at once, and the remaining operators no single side — physics uses one basis operator $-iR_u$ (for a scalar-free $u$ with $u^2=-e_t$) which is an example of the right slot and never the definition of it, the Dirac operator is a pure left multiplier, the two therefore commute, and what carries a field from one value to the other is not the mass of the pair but a right multiplication by an element that anticommutes with $u$. -->
+
 #### The analysis, the transform and the singular sets
 
 <a href="articles_physics_simplified/the-derivative-the-field-and-the-transform_simplified.html">The Derivative, the Field and the Transform (simplified)</a>
@@ -258,15 +261,15 @@
 <a href="articles_physics_simplified/the-exponential-and-its-three-pairings_simplified.html">The Exponential and Its Three Pairings (simplified)</a>
 <!-- Every invertible-off-the-cone element has one word — $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ with $\tilde U_{\mathrm b}=\exp(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})$ and $\tilde u_{\mathrm r}=\exp(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r})$, eight real parameters in a chart on the group of invertibles — and four factors can be bracketed in exactly three ways, giving three pairings whose first factors are a complex scalar, a real quaternion and a Hermitian positive element, only one of which is total. -->
 
-<a href="articles_physics_simplified/the-quadratic-map-and-the-singular-sets_simplified.html">The Quadratic Map and the Singular Sets (simplified)</a>
-<!-- the biquaternion quadratic map, the Mandelbrot and connectedness locus, the slices, the escape radius and the Green function, the singular Julia sets, the matrix element representation, the idempotent decomposition and the split fractal, the iterated function systems, the Hausdorff dimension and the Jacobian; read as the iteration that is the discrete dynamics of the algebra, the locus of bounded orbits, the zero-divisor cone as the singular set of the map, and the dimension as the measure of the boundary. -->
-
 <a href="articles_physics_simplified/the-symplectic-form-and-the-biquaternion-norm-cone_simplified.html">The Symplectic Form and the Biquaternion Norm Cone (simplified)</a>
 <!-- the standard symplectic structure; the Hermitian pairing of the phase-space biquaternion; the symplectic potential and the biquaternion two-form; the biquaternion norm and its cone; the coadjoint orbit and the biquaternion-norm level sets; Darboux coordinates and the canonical frame. -->
 
 ### The Lorentz Transformation
 
 #### The transformation and the group
+
+<a href="articles_physics_simplified/relativity-in-biquaternionic-form_simplified.html">Relativity in Biquaternionic Form (simplified)</a>
+<!-- Relativity is already in the biquaternion algebra: a point of spacetime is an anti-Hermitian element $\tilde R_\Phi=i r'_t e_t+\vec r_\Phi$, the interval is its biquaternion norm, a change of frame is one rotor acting by conjugation $\tilde R_\Phi\mapsto\tilde U\tilde R_\Phi\tilde U^{*}$, and the Lorentz group is the group of unit-norm elements — so the minus sign of the Minkowski metric is the square of the scalar imaginary, and every invariant of a four-vector is a norm. -->
 
 <a href="articles_physics_simplified/the-lorentz-transformation-as-a-biquaternionic-rotation_simplified.html">The Lorentz Transformation as a Biquaternionic Rotation (simplified)</a>
 <!-- the $ict$ convention and the Euclidean metric; the boost biquaternion; the rotor conjugation; relating the boost biquaternion to the four-velocity; the group structure; the experimental route that fixes the transformation (aberration, Fizeau, Michelson–Morley, the FitzGerald–Lorentz contraction, the 1905 postulates), ownership marked to J. Surdej's lecture notes; the complex nature of the rotation; the local complex structure. -->
@@ -277,8 +280,14 @@
 <a href="articles_physics_simplified/the-lorentz-group-in-biquaternionic-form-structure-and-representations_simplified.html">The Lorentz Group in Biquaternionic Form: Structure and Representations (simplified)</a>
 <!-- the portal. One paragraph per topic and a link: the group of unit-norm elements, the two actions, the composition law, the Lie algebra, the two $\mathfrak{su}(2)$ halves, the finite representations, the two-to-one cover, the unitary series, the stabilisers. It keeps the tables that are used as dictionaries and loses the proofs to the articles below it. -->
 
+<a href="articles_physics_simplified/the-isomorphisms-and-their-dimensions_simplified.html">The Isomorphisms and Their Dimensions (simplified)</a>
+<!-- The biquaternion algebra is a complex algebra isomorphic to $M_2(\mathbb{C})$; its scalar-free part under the commutator is the six-dimensional real Lorentz algebra, the whole algebra under the commutator is the eight-dimensional $\mathfrak{gl}(2,\mathbb{C})$ and *not* a Lorentz algebra, and the complexified Lorentz algebra splits into two copies of the three-dimensional complex traceless algebra — four different objects with four different dimensions, and every error in this neighbourhood comes from running them into a single chain. -->
+
 <a href="articles_physics_simplified/the-group-of-unit-norm-biquaternions_simplified.html">The Group of Unit-Norm Biquaternions (simplified)</a>
 <!-- the group as a set; the inverse and the closure; the two descriptions, by unit norm and by Hermitian pairs; the real dimension three plus three; why the group is six-dimensional while the algebra is eight; the compact subgroup $\mathrm{SU}(2)$ and the non-compact direction; the exponential chart and where it stops being one-to-one. -->
+
+<a href="articles_physics_simplified/the-lorentz-group-as-biquaternion-norm-automorphisms_simplified.html">The Lorentz Group as Biquaternion Norm Automorphisms (simplified)</a>
+<!-- The biquaternion norm $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\sum_{\imath}Q_{\imath}^{2}$ is the algebra's own multiplicative quadratic form, and the Lorentz group is what the algebra forces when that form is the structure to be preserved — the complex automorphisms give $O(4,\mathbb{C})$, the automorphisms that also preserve the real material slice give $O(1,3)$, and the product-preserving automorphisms give the adjoint-inverse subfamily $SO(3,\mathbb{C})\cong PGL(2,\mathbb{C})$ which is, as a real group, the restricted Lorentz group itself. -->
 
 <a href="articles_physics_simplified/the-two-actions-of-one-group-adjoint-and-congruence_simplified.html">The Two Actions of One Group: Adjoint and Congruence (simplified)</a>
 <!-- $\mathrm{Ad}_{\tilde U}$ preserves the product; the congruence by ${}^{*}$ preserves the two Hermitian sectors and the indefinite form; the coincidence on the compact slice; the kernel; the scale; why a boost is invisible to the adjoint and visible to the congruence; which action a frame change uses and why. -->
@@ -286,14 +295,9 @@
 <a href="articles_physics_simplified/the-two-sheeted-cover-and-the-topology-of-boosts_simplified.html">The Two-Sheeted Cover and the Topology of Boosts (simplified)</a>
 <!-- the manifold of the covering group; the two-sheeted cover; the $2\pi$ loop and the belt; the topology of the boost manifold; boosts do not close and the Wigner angle; what the topology says. -->
 
-<a href="articles_physics_simplified/the-isomorphisms-and-their-dimensions_simplified.html">The Isomorphisms and Their Dimensions (simplified)</a>
-<!-- The biquaternion algebra is a complex algebra isomorphic to $M_2(\mathbb{C})$; its scalar-free part under the commutator is the six-dimensional real Lorentz algebra, the whole algebra under the commutator is the eight-dimensional $\mathfrak{gl}(2,\mathbb{C})$ and *not* a Lorentz algebra, and the complexified Lorentz algebra splits into two copies of the three-dimensional complex traceless algebra — four different objects with four different dimensions, and every error in this neighbourhood comes from running them into a single chain. -->
-
 <a href="articles_physics_simplified/the-2x2-matrix-model_simplified.html">The $2\times2$ Matrix Model: Determinant and Trace, Two-to-One on the Group (simplified)</a>
 <!-- the convention box first, because every later claim depends on it: $\det M(\tilde Q)=N=Q_t^{2}+B^{2}$ is the algebra's complex form and not the interval; the interval $\det M=q_t^{2}-\lvert\vec q\rvert^{2}$ on the Hermitian slice $Q_t=q_t$ real, $Q_j=iq_j$ real, where $M=q_tI+\vec q\cdot\vec\sigma$; the trace as twice the time; the singular values as the two scales $re^{\pm\theta_{\mathrm{rap}}/2}$; the images of the two walls; the two things the matrix cannot show, that the two walls have one image each and that the scale and the phase are both a modulus. -->
 
-<a href="articles_physics_simplified/the-lorentz-group-as-biquaternion-norm-automorphisms_simplified.html">The Lorentz Group as Biquaternion Norm Automorphisms (simplified)</a>
-<!-- The biquaternion norm $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\sum_{\imath}Q_{\imath}^{2}$ is the algebra's own multiplicative quadratic form, and the Lorentz group is what the algebra forces when that form is the structure to be preserved — the complex automorphisms give $O(4,\mathbb{C})$, the automorphisms that also preserve the real material slice give $O(1,3)$, and the product-preserving automorphisms give the adjoint-inverse subfamily $SO(3,\mathbb{C})\cong PGL(2,\mathbb{C})$ which is, as a real group, the restricted Lorentz group itself. -->
 #### The generators
 
 <a href="articles_physics_simplified/the-six-generators-and-their-commutators_simplified.html">The Six Generators and Their Commutators (simplified)</a>
@@ -313,6 +317,7 @@
 
 <a href="articles_physics_simplified/similitudes-between-biquaternion-rotors-and-hamiltonian-flow_simplified.html">Similitudes Between Biquaternion Rotors and Hamiltonian Flow (simplified)</a>
 <!-- the rotor as a group action on the algebra; the Hamiltonian flow; the resemblance at the level of generators; exact agreement on the coadjoint orbit; the rotor normalisation and its counterpart; four places where the resemblance breaks; what the similitude does and does not say. -->
+
 #### The decompositions and the kinds of transformation
 
 <a href="articles_physics_simplified/the-cartan-decomposition-every-lorentz-transformation-as-a-boost-and-a-rotation_simplified.html">The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation (simplified)</a>
@@ -332,13 +337,14 @@
 
 <a href="articles_physics_simplified/the-four-kinds-of-frame-transformation_simplified.html">The Four Kinds of Frame Transformation (simplified)</a>
 <!-- the elliptic, hyperbolic, parabolic and loxodromic kinds; the class table against $(N,B^{2})$ and against the two angles; the fixed set of each, computed: a boost with $\beta=0.6$ has eigenvalues $2$ and $1/2$ on the two null rays and $1$ on the transverse plane, a quarter turn fixes the time axis and one spatial axis, a parabolic element fixes a null hyperplane pointwise and is one Jordan block. **And a frozen frame restricts the description and not the data — two parameters go to the frame and return when it is released, and a central field takes no constraint at all.** -->
-#### The representations
 
-<a href="articles_physics_simplified/the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form_simplified.html">The Spinor Representation of the Lorentz Group in Biquaternionic Form (simplified)</a>
-<!-- The spinor representation is the action of the unit-norm biquaternions on the two-dimensional complex module $S=\mathbb{C}^{2}$ by left multiplication, $\tilde\Xi\mapsto\mathsf M_2(\tilde U_{\mathrm{lor}})\tilde\Xi$; it is irreducible, faithful and not $*$-unitary, its conjugate is the second value, the four-vector representation is their tensor product carried by the algebra under conjugation, and the algebra carries nothing beyond that. -->
+#### The representations
 
 <a href="articles_physics_simplified/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action_simplified.html">The Spinor Module in Biquaternionic Form and Its Lorentz Action (simplified)</a>
 <!-- the algebra and its simple module; the spinor module as a left ideal; the two chiral halves; the unit-norm biquaternions and the double cover; the Lorentz action on the spinor module; bilinear pairings and the vector representation; spinor action versus rotor conjugation. **And the doubling: a basis operator is at once a point and an operator — a unit rotor is a point of $SL(2,\mathbb{C})$ and the map $Q\mapsto\tilde UQ\tilde U^{*}$ — so the representation is the algebra read as a map and not an action added from outside; the Hermitian split is what separates reflection from rotation** -->
+
+<a href="articles_physics_simplified/the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form_simplified.html">The Spinor Representation of the Lorentz Group in Biquaternionic Form (simplified)</a>
+<!-- The spinor representation is the action of the unit-norm biquaternions on the two-dimensional complex module $S=\mathbb{C}^{2}$ by left multiplication, $\tilde\Xi\mapsto\mathsf M_2(\tilde U_{\mathrm{lor}})\tilde\Xi$; it is irreducible, faithful and not $*$-unitary, its conjugate is the second value, the four-vector representation is their tensor product carried by the algebra under conjugation, and the algebra carries nothing beyond that. -->
 
 <a href="articles_physics_simplified/the-majorana-representation-in-biquaternionic-form_simplified.html">The Majorana Representation in Biquaternionic Form (simplified)</a>
 <!-- the stereographic coordinate; the Majorana polynomial; rotational covariance; the multi-spin-1/2 case; the geometric phase of the star; the geometry of two stars. -->
@@ -354,6 +360,7 @@
 
 <a href="articles_physics_simplified/the-principal-series-and-the-complementary-series_simplified.html">The Principal Series and the Complementary Series (simplified)</a>
 <!-- the Borel subgroup $MAN$; the induced representation and its two parameters, one discrete and one continuous; the principal, complementary and discrete series; temperedness; why the physical modules are infinite-dimensional; where the finite carriers of the algebra sit relative to these. -->
+
 #### The larger groups
 
 <a href="articles_physics_simplified/the-conformal-group-in-biquaternionic-form_simplified.html">The Conformal Group in Biquaternionic Form (simplified)</a>
@@ -361,6 +368,9 @@
 
 <a href="articles_physics_simplified/the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate_simplified.html">The SO(4) Route to the Euclidean Frame: An Alternative to the Imaginary Time Coordinate (simplified)</a>
 <!-- The Euclidean form of the biquaternion frame can be bought either with a complex coordinate, $Q_t=iq'_t$, whose $i$ is the algebra's centre, or with a real group $\mathrm{SO}(4)$ in which no $i$ appears and the Lorentzian sign is produced by breaking the group with a field — the two routes agree on exactly two things, a two-sphere and the $\mathrm{u}(2)$ that one of its points stabilises, and on nothing else. -->
+
+<a href="articles_physics_simplified/the-quadratic-map-and-the-singular-sets_simplified.html">The Quadratic Map and the Singular Sets (simplified)</a>
+<!-- the biquaternion quadratic map, the Mandelbrot and connectedness locus, the slices, the escape radius and the Green function, the singular Julia sets, the matrix element representation, the idempotent decomposition and the split fractal, the iterated function systems, the Hausdorff dimension and the Jacobian; read as the iteration that is the discrete dynamics of the algebra, the locus of bounded orbits, the zero-divisor cone as the singular set of the map, and the dimension as the measure of the boundary. -->
 
 ### The sectors and the carriers
 
@@ -381,24 +391,19 @@
 
 <a href="articles_physics_simplified/rotor-spin-pair-and-carrier-a-survey-of-the-closure-block_simplified.html">Rotor, Spin, Pair and Carrier: A Survey of the Closure Block (simplified)</a>
 <!-- the rotor and the pair that give the three spins, then the carriers and the closures: the fixed line, the spinor plane and the vector part under the trivial action, left multiplication and the conjugation, the four closure rules, the criterion of the weight string, three and no more; read as the three numbers 1, 2 and 3 with the identity $2s+1=\dim$, the two repairs of the passage from a carrier to a subspace, and the factor of two between the two spectra. -->
+
 ### Biquaternion Universe Algebra in the Material Sector
 
-#### The Element and the Conjugations in the Material Sector
+#### The Material Sector: Element, Forms, Carriers and Analysis
 
 <a href="articles_physics_simplified/the-element-and-the-conjugations-in-the-material-sector_simplified.html">The Element and the Conjugations in the Material Sector (simplified)</a>
 <!-- The anti-Hermitian slice as a four-real-dimensional space, the Klein group of conjugations, the fixed sets, the additive imaginary scalar and the multiplicative interval. -->
 
-#### The Forms, the Norms and the Mass Shell in the Material Sector
-
 <a href="articles_physics_simplified/the-forms-the-norms-and-the-mass-shell-in-the-material-sector_simplified.html">The Forms, the Norms and the Mass Shell in the Material Sector (simplified)</a>
 <!-- The four forms restricted to the slice collapse to P, H and the signs of N; the mass shell as the level set N = -m^2 and the scalar part as the energy ledger. -->
 
-#### The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector
-
 <a href="articles_physics_simplified/the-carriers-the-operators-and-the-zero-divisor-cone-in-the-material-sector_simplified.html">The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector (simplified)</a>
 <!-- The scalar line and the spin-one carrier, the two-sided congruence by a unit-norm rotor, and the zero-divisor cone read as the light cone. -->
-
-#### The Analysis, the Transform and the Singular Sets in the Material Sector
 
 <a href="articles_physics_simplified/the-analysis-the-transform-and-the-singular-sets-in-the-material-sector_simplified.html">The Analysis, the Transform and the Singular Sets in the Material Sector (simplified)</a>
 <!-- The two-sided derivative and the d'Alembertian, the transform by carriers, the singular set of the quadratic map and the symplectic form. -->
@@ -420,25 +425,18 @@
 <a href="articles_physics_simplified/the-n-degenerate-spectrally-degenerate-stratum-in-the-material-sector-the-vacuum_simplified.html">The N-Degenerate, spectrally degenerate stratum in the Material Sector: The Vacuum (simplified)</a>
 <!-- The cell N = 0 and B^2 = 0: the origin alone. -->
 
-
 ### Biquaternion Universe Algebra in the Informational Sector
 
-#### The Element and the Conjugations in the Informational Sector
+#### The Informational Sector: Element, Forms, Carriers and Analysis
 
 <a href="articles_physics_simplified/the-element-and-the-conjugations-in-the-informational-sector_simplified.html">The Element and the Conjugations in the Informational Sector (simplified)</a>
 <!-- The Hermitian slice as a four-real-dimensional space, the collapsed group of conjugations, the real scalar normalisation and the indefinite purity. -->
 
-#### The Forms, the Norms and the State Slice in the Informational Sector
-
 <a href="articles_physics_simplified/the-forms-the-norms-and-the-state-slice-in-the-informational-sector_simplified.html">The Forms, the Norms and the State Slice in the Informational Sector (simplified)</a>
 <!-- The four forms restricted to the slice collapse to H and the signs of N; N as purity and linear entropy on the state slice 2 Sc = 1. -->
 
-#### The Carriers, the Operators and the Zero-Divisor Cone in the Informational Sector
-
 <a href="articles_physics_simplified/the-carriers-the-operators-and-the-zero-divisor-cone-in-the-informational-sector_simplified.html">The Carriers, the Operators and the Zero-Divisor Cone in the Informational Sector (simplified)</a>
 <!-- The null spin-half plane of a Hermitian idempotent, the congruence by a Hermitian rotor and the cone meeting the state slice in the pure states. -->
-
-#### The Analysis, the Transform and the Singular Sets in the Informational Sector
 
 <a href="articles_physics_simplified/the-analysis-the-transform-and-the-singular-sets-in-the-informational-sector_simplified.html">The Analysis, the Transform and the Singular Sets in the Informational Sector (simplified)</a>
 <!-- The derivative on the Hermitian slice, the transform by carriers, the singular set of the quadratic map and the symplectic form. -->
@@ -459,8 +457,6 @@
 
 <a href="articles_physics_simplified/the-n-degenerate-spectrally-degenerate-stratum-in-the-informational-sector-the-zero-element_simplified.html">The N-Degenerate, spectrally degenerate stratum in the Informational Sector: The Zero Element (simplified)</a>
 <!-- The cell N = 0 and B^2 = 0: the zero element alone. -->
-
-
 ## Biquaternion Universe Quantum Physics
 
 <!-- **The physics of the Hermitian sector.** The arena is set in *Biquaternion Universe Algebra* (the informational sector with its four spectral strata, and the Lorentz transformation): states, observables, the Born weight, the Bloch ball, the Bures and Fubini–Study metrics, the exceptional point and the Berry phase, the generalized Bloch ball and the qutrit boundary. Over that arena this category states the quantum formalism:
@@ -493,20 +489,20 @@
 <a href="articles_physics_simplified/the-lorentz-group-on-the-bloch-ball_simplified.html">The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics (simplified)</a>
 <!-- One group acts on both sectors of the algebra because the norm $N(\tilde Q)=\tilde Q\tilde Q^{\natural}$ (the biquaternion norm — unchanged by any congruence) changes sign under multiplication by $i$ and a form shares its automorphisms with its negative — so the congruence is a Lorentz transformation on states exactly as on four-momenta, but it moves the normalisation $2\,\mathrm{Sc}$ (twice the scalar part) and therefore acts on the Bloch ball only projectively, preserving the Klein metric and not the Bures metric. -->
 
+<a href="articles_physics_simplified/the-fubini-study-geometry-and-the-biquaternion-norm_simplified.html">The Fubini–Study Geometry and the Biquaternion Norm (simplified)</a>
+<!-- The biquaternion norm $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ vanishes on the pure states, so it gives them no length directly; what it gives is the length as its *second* variation there, $ds^{2}_{\mathrm{FS}}=-\langle\delta\tilde\Pi_{\mathrm{id}}\rangle_{\natural}\rvert_{\text{tangential}}=\frac14\lvert d\vec u\rvert^{2}=\frac14(d\theta^{2}+\sin^{2}\theta\,d\theta_{\mathrm{azm}}^{2})$ — the Fubini–Study metric of the projective line, one quarter of the round metric of the Bloch sphere — while the Hermitian form separately fixes the transition probability. -->
+
 <a href="articles_physics_simplified/bures-isometries-of-the-bloch-ball_simplified.html">Bures Isometries of the Bloch Ball: Rotations, the Slice and the Conformal Boundary (simplified)</a>
 <!-- A congruence $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$ preserves the normalisation $2\,\mathrm{Sc}$ (twice the scalar part) — and therefore the state slice — if and only if it is a rotation, so the Bures metric, being the metric of trace-preserving maps, is invariant under the rotations alone and blind to every boost; what survives of the boost is only the conformal class of the pure-state boundary. -->
-
-<a href="articles_physics_simplified/the-generalized-bloch-ball-for-spin-1-in-the-biquaternion-framework_simplified.html">The Generalized Bloch Ball for Spin 1 in the Biquaternion Framework (simplified)</a>
-<!-- the qubit Bloch ball as the reference point; spin one and its operators in the framework; the state space of a three-level system; the inscribed generalized Bloch ball; pure states, coherent states and the two three-balls. -->
 
 <a href="articles_physics_simplified/the-qutrit-problem-three-level-systems-outside-the-biquaternion-algebra_simplified.html">The Qutrit Problem: Three-Level Systems Outside the Biquaternion Algebra (simplified)</a>
 <!-- the defining module and its two levels; three obstructions; the adjoint representation as a Lie-algebra module; the absent dynamical algebra; three levels in the tensor square; higher spin and the general counting. -->
 
+<a href="articles_physics_simplified/the-generalized-bloch-ball-for-spin-1-in-the-biquaternion-framework_simplified.html">The Generalized Bloch Ball for Spin 1 in the Biquaternion Framework (simplified)</a>
+<!-- the qubit Bloch ball as the reference point; spin one and its operators in the framework; the state space of a three-level system; the inscribed generalized Bloch ball; pure states, coherent states and the two three-balls. -->
+
 <a href="articles_physics_simplified/the-exceptional-point-of-a-boosted-state_simplified.html">The Exceptional Point of a Boosted State (simplified)</a>
 <!-- the state's spectrum $\tfrac12(1\pm r)$ and its single degeneration at the centre $\tfrac12e_t$; the centre as the unique state fixed by every frame change up to normalisation, of no axis and of maximal entropy; the exact boost action, the rescaling by $\cosh\theta+s_\parallel\sinh\theta$, the untouched transverse vector and the axial part $s_\parallel\cosh\theta+\sinh\theta$, the renormalised radius driven to one, and the theorem that no finite boost reaches the trace-zero plane; the comparison with the material exceptional point, a Jordan defect off the real slice against a semi-simple point every frame agrees on. -->
-
-<a href="articles_physics_simplified/the-fubini-study-geometry-and-the-biquaternion-norm_simplified.html">The Fubini–Study Geometry and the Biquaternion Norm (simplified)</a>
-<!-- The biquaternion norm $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ vanishes on the pure states, so it gives them no length directly; what it gives is the length as its *second* variation there, $ds^{2}_{\mathrm{FS}}=-\langle\delta\tilde\Pi_{\mathrm{id}}\rangle_{\natural}\rvert_{\text{tangential}}=\frac14\lvert d\vec u\rvert^{2}=\frac14(d\theta^{2}+\sin^{2}\theta\,d\theta_{\mathrm{azm}}^{2})$ — the Fubini–Study metric of the projective line, one quarter of the round metric of the Bloch sphere — while the Hermitian form separately fixes the transition probability. -->
 
 <a href="articles_physics_simplified/the-berry-phase-and-geometric-phases-in-biquaternionic-form_simplified.html">The Berry Phase and Geometric Phases in Biquaternionic Form (simplified)</a>
 <!-- the adiabatic setting and the two phases; the eigenstate as a spinor, not an idempotent; the Berry connection and curvature in biquaternion form; spin-1/2 in a slowly rotating field; quantisation on a closed surface; when the eigenbundle exists — the three cross-sections $s_1$, $s_2$, $s_3$ of the spectral bundle and what each obstructs; degenerate levels and the abelian case; a second, independent occurrence of the transport factor $\sqrt{(1-w_r)/(1+w_r)}$ under a change of observer, kept apart from the Berry phase; a neighbouring, distinct sense of "geometric phase" — the Lorentz-invariant $\alpha=\arg\sigma$ of the complex 3-metric, which is a function of the point and no holonomy. -->
@@ -516,14 +512,26 @@
 
 ### The Operational Core: States, Channels and Measurements
 
-<!-- the single-system and map-level core: the operational lead, states and relative entropy, channels, and measurements with effects, decoherence and Gleason. -->
-
-<!-- the layer named once: the state space, observables, the structural form of the Born weight, evolution, measurement and composition, each read off the algebra; the frontier table axiom → algebra object → theorem / correspondence / postulate; the frontier with Algebra, Relativity and the Generic Model. -->
-
 <a href="articles_physics_simplified/quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier_simplified.html">Quantum Physics in the Biquaternion Framework: The Operational Core and the Frontier (simplified)</a>
 <!-- the layer between the arena and the model: the state space, observables, the structural form of the Born weight, evolution by the $*$-unitary congruence, measurement and composition, each read off the algebra; the frontier table axiom → algebra object → theorem / correspondence / postulate; the frontier with Algebra, Relativity and the Generic Model; the detailed one-system geometry is stated at the head of this category and is cited, not repeated. -->
 
 <!-- adaptation of the mathematics *Biquaternion Information Theory: States, Entropy and Relative Entropy*: states in $\mathbb{B}_\Psi$ normalised by $2\,\mathrm{Sc}(\tilde\rho)=1$, purity and the biquaternion norm, von Neumann entropy, Umegaki relative entropy and data processing. -->
+
+<a href="articles_physics_simplified/von-neumann-entropy-and-the-biquaternion-norm_simplified.html">Von Neumann Entropy and the Biquaternion Norm (simplified)</a>
+<!-- the state, its purity and the biquaternion norm; the spectral decomposition and the entropy; consequences of the biquaternion-norm dependence; the relation to the standard formula. -->
+
+<a href="articles_physics_simplified/quantum-channels-and-the-reversible-irreversible-dichotomy_simplified.html">Quantum Channels and the Reversible/Irreversible Dichotomy (simplified)</a>
+<!-- the state space and the Hermitian form, whose $2\times2$ reading is the trace pairing; state maps on $\mathbb{B}_{\Psi}$; the reversible case as unitary rotor conjugation; the irreversible case as general completely positive maps; dephasing in $\mathbb{B}_{\Psi}$; the dichotomy and the informational sector.  The Kraus-rank dichotomy is kept apart from the monoid's unit/zero-divisor cut and read as a map-level arrow distinct from the absent temporal arrow. -->
+
+<a href="articles_physics_simplified/covariant-qubit-channels_simplified.html">Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank (simplified)</a>
+<!-- Covariance under conjugation by every unit rotor cuts the qubit channels down to the one-parameter mixture family $\mathcal E_{\imath}(\tilde Q)=(1-\digamma_{\mathrm{mix}})\tilde Q+\digamma_{\mathrm{mix}}\mathrm{Sc}(\tilde Q)e_t$, unitality gives that family its arrow of time, and the abandoning of multiplicativity is counted by the Choi rank, which for the mixture is $4$ for every $\digamma_{\mathrm{mix}}$ greater than $0$ up to $1$. -->
+
+<!-- adaptation of the mathematics *Biquaternion Measurements: POVMs, Effects and the Positive Cone*, with the effect algebra and orthomodular lattice: effects, POVMs, instruments, backaction and decoherence. -->
+
+<a href="articles_physics_simplified/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework_simplified.html">Quantum Relative Entropy and Data Processing in the Biquaternion Framework (simplified)</a>
+<!-- the Umegaki relative entropy on $\mathbb{B}_{\Psi}$ and its tensor powers; nonnegativity; monotonicity under CPTP maps; conditional entropy and mutual information; the diagonal Shannon specialization; the mutual information as the upper term of the discord. -->
+
+<!-- adaptation of the mathematics *Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy*: completely positive trace-preserving maps, Kraus and Choi data, Stinespring dilation, unitality and the dichotomy. -->
 
 <a href="articles_physics_simplified/povms-and-the-positive-cone-in-biquaternionic-form_simplified.html">POVMs and the Positive Cone in Biquaternionic Form (simplified)</a>
 <!-- the positive cone; effects; POVMs; two worked examples; the positive cone and the meaning of a measurement; what the framework does and does not claim. -->
@@ -537,27 +545,7 @@
 <a href="articles_physics_simplified/decoherence-as-idempotent-projection_simplified.html">Decoherence as Idempotent Projection (simplified)</a>
 <!-- the idempotent and the state; the dephasing channel; from the Bloch sphere into the ball; whether decoherence is a projection; pointer basis and einselection; the relation to the quantum–classical divide; the decoherence-free singlet under collective noise. **And the measurement problem as an element count: two conditions — diagonal in the pointer basis, correct weights — select the mixture, an interior point of the pointer diameter, never an endpoint unless the state is an eigenstate; the algebra carries no index $\pm$, so the rewriting relocates the problem instead of solving it** -->
 
-<a href="articles_physics_simplified/von-neumann-entropy-and-the-biquaternion-norm_simplified.html">Von Neumann Entropy and the Biquaternion Norm (simplified)</a>
-<!-- the state, its purity and the biquaternion norm; the spectral decomposition and the entropy; consequences of the biquaternion-norm dependence; the relation to the standard formula. -->
-
-<a href="articles_physics_simplified/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework_simplified.html">Quantum Relative Entropy and Data Processing in the Biquaternion Framework (simplified)</a>
-<!-- the Umegaki relative entropy on $\mathbb{B}_{\Psi}$ and its tensor powers; nonnegativity; monotonicity under CPTP maps; conditional entropy and mutual information; the diagonal Shannon specialization; the mutual information as the upper term of the discord. -->
-
-<!-- adaptation of the mathematics *Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy*: completely positive trace-preserving maps, Kraus and Choi data, Stinespring dilation, unitality and the dichotomy. -->
-
-<a href="articles_physics_simplified/quantum-channels-and-the-reversible-irreversible-dichotomy_simplified.html">Quantum Channels and the Reversible/Irreversible Dichotomy (simplified)</a>
-<!-- the state space and the Hermitian form, whose $2\times2$ reading is the trace pairing; state maps on $\mathbb{B}_{\Psi}$; the reversible case as unitary rotor conjugation; the irreversible case as general completely positive maps; dephasing in $\mathbb{B}_{\Psi}$; the dichotomy and the informational sector.  The Kraus-rank dichotomy is kept apart from the monoid's unit/zero-divisor cut and read as a map-level arrow distinct from the absent temporal arrow. -->
-
-<a href="articles_physics_simplified/covariant-qubit-channels_simplified.html">Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank (simplified)</a>
-<!-- Covariance under conjugation by every unit rotor cuts the qubit channels down to the one-parameter mixture family $\mathcal E_{\imath}(\tilde Q)=(1-\digamma_{\mathrm{mix}})\tilde Q+\digamma_{\mathrm{mix}}\mathrm{Sc}(\tilde Q)e_t$, unitality gives that family its arrow of time, and the abandoning of multiplicativity is counted by the Choi rank, which for the mixture is $4$ for every $\digamma_{\mathrm{mix}}$ greater than $0$ up to $1$. -->
-
-<!-- adaptation of the mathematics *Biquaternion Measurements: POVMs, Effects and the Positive Cone*, with the effect algebra and orthomodular lattice: effects, POVMs, instruments, backaction and decoherence. -->
-
 ### Multi-Qubit Biquaternion Universe Quantum Physics
-
-<!-- the multi-factor layer: registers and tensor products, entanglement and the Bell basis, entropy inequalities, accessible information and discord, and the information protocols. -->
-
-<!-- adaptation of the mathematics *Biquaternion Registers: Tensor Products, Partial Trace and Entanglement*, with the absorbed multi-qubit lead and the register articles (the two-qubit exercise is in the Generic Model informational section): tensor products, partial trace, Schmidt decomposition, Bell basis, concurrence, and the single-occupancy and mode readings of a fermion field. -->
 
 <a href="articles_physics_simplified/the-informational-sector-multi-qubit-composition-entanglement-and-entropy_simplified.html">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy (simplified)</a>
 <!-- What composes is the module, not the element: one qubit has three parameters, two have fifteen, and nine of them are correlations no biquaternion element can carry. The tensor product is $M_4(\mathbb{C})$, the sector label dies there, four corners collapse to two, and the resulting entropy chain is closed-form. -->
@@ -567,6 +555,9 @@
 
 <a href="articles_physics_simplified/the-chain-algebra-is-the-multi-qubit-algebra_simplified.html">The Chain Algebra Is the Multi-Qubit Algebra (simplified)</a>
 <!-- $\mathbb{B}^{\otimes N}\cong M_{2^N}(\mathbb{C})$; the centre $\mathbb{C}^{2^{N-1}}$ and its $N-1$ bits; the string is not the central bit; what a chain adds. -->
+
+<a href="articles_physics_simplified/bipartite-entanglement-schmidt-decomposition-and-reduced-states_simplified.html">Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound (simplified)</a>
+<!-- the Schmidt decomposition of a unit vector in a finite-dimensional tensor product; Schmidt rank; reduced spectra; the cut bound and entropy inequalities. -->
 
 <a href="articles_physics_simplified/the-bell-basis-as-the-idempotent-basis-of-b-tensor-b_simplified.html">The Bell Basis as the Idempotent Basis of $\mathbb{B}\otimes\mathbb{B}$ (simplified)</a>
 <!-- the four Bell idempotents as pairwise orthogonal minimal idempotents of $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$ summing to the identity, a basis of a maximal commutative (Bell-diagonal) subalgebra and not a vector-space basis of $M_4(\mathbb{C})$; the explicit forms; the character condition $\epsilon_1\epsilon_2\epsilon_3=+1$; the singlet/triplet split; mutual unbiasedness with the product basis. -->
@@ -578,11 +569,6 @@
 
 <a href="articles_physics_simplified/atoms-before-qubits-the-multi-qubit-register_simplified.html">Atoms Before Qubits: The Multi-Qubit Register (simplified)</a>
 <!-- $\Lambda W$ of dimension $4^n$ against the stratum $2^n$; the projector $\prod_iN_i(2-N_i)$; the fermionic sign; the algebra on the sector. -->
-
-<a href="articles_physics_simplified/the-modes-are-the-factors-of-a-multi-qubit-register_simplified.html">The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register (simplified)</a>
-<!-- points supply sites, modes supply factors, and the single-occupancy projector — not exclusion — selects the sector; a thousand fermions give $2^{1000}$; curvature adds gluing and no count; the continuum needs a cutoff. -->
-
-<!-- adaptation of the mathematics *Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound*. -->
 
 <a href="articles_physics_simplified/entropy-inequalities-subadditivity-monogamy-and-the-cut-bound-in-biquaternionic-form_simplified.html">Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound in Biquaternionic Form (simplified)</a>
 <!-- subadditivity and strong subadditivity; monogamy of concurrence and tangle; replica moments and the area/cut bound for a chain; adaptation of the mathematics *Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound*. -->
@@ -600,6 +586,9 @@
 <a href="articles_physics_simplified/no-cloning-and-the-algebraic-obstruction-in-biquaternionic-form_simplified.html">No-Cloning and the Algebraic Obstruction in Biquaternionic Form (simplified)</a>
 <!-- the cloning requirement; the algebraic obstruction; the obstruction is linearity; approximate cloning; no-cloning and no-signalling; related no-go theorems. -->
 
+<a href="articles_physics_simplified/no-cloning-no-deleting-and-quantum-teleportation_simplified.html">No-Cloning, No-Deleting and Quantum Teleportation in Finite Dimensions (simplified)</a>
+<!-- linear no-cloning and no-deleting maps; linearity obstructions; teleportation with a maximally entangled vector and an orthonormal operator basis; finite-dimensional algebraic proofs. -->
+
 <a href="articles_physics_simplified/no-signalling-and-the-no-communication-theorem-in-biquaternionic-form_simplified.html">No-Signalling and the No-Communication Theorem in Biquaternionic Form (simplified)</a>
 <!-- the operational no-signalling condition; marginal invariance of the partial trace under local operations; the contrast with no-cloning, which is the linearity/inner-product obstruction; the relation to no-deleting and to the channel article. -->
 
@@ -614,10 +603,6 @@
 <!-- the Pauli group and stabilizers; the Knill–Laflamme condition; the three-qubit bit-flip code; the five-qubit perfect code; what the framework adds and what it does not. -->
 
 ### Thermality and Information Thermodynamics
-
-<!-- finite-dimensional Gibbs and KMS states, the modular Hamiltonian, temperature as a period, and the information-thermodynamic ledger: erasure, work and the demon. -->
-
-<!-- adaptation of the mathematics *Biquaternion Gibbs States and the Modular Hamiltonian*. -->
 
 <a href="articles_physics_simplified/gibbs-states-and-the-modular-hamiltonian-in-biquaternionic-form_simplified.html">Gibbs States and the Modular Hamiltonian in Biquaternionic Form (simplified)</a>
 <!-- finite-dimensional Gibbs states and free energy; the finite-dimensional KMS boundary relation; the modular Hamiltonian $K=-\log\tilde\rho$; Umegaki relative entropy; adaptation of the mathematics *Biquaternion Gibbs States and the Modular Hamiltonian*. -->
@@ -634,24 +619,16 @@
 
 <!-- the Lyapunov exponents of the informational sector; reversible rotor flow is neutral; channel semigroups are contractions; the dephasing spectrum; no positive exponents and zero Kolmogorov–Sinai entropy. -->
 
-<a href="articles_physics_simplified/the-lyapunov-exponent-and-information-loss-in-the-biquaternion-framework_simplified.html">The Lyapunov Exponent and Information Loss in the Biquaternion Framework (simplified)</a>
-<!-- the exponent measured in the biquaternion norm; reversible rotor flow is Lyapunov-neutral; channel semigroups are contractions; the dephasing spectrum {0,-Gamma,-Gamma}; entropy production; no positive exponents and zero Kolmogorov–Sinai entropy. -->
-
-<!-- adaptation of the mathematics *Biquaternion Information Thermodynamics: Erasure, Work and the Demon*, with the absorbed Landauer and Maxwell-demon articles. -->
-
 <a href="articles_physics_simplified/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form_simplified.html">Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form (simplified)</a>
 <!-- Landauer's principle; the two ledgers; erasure in biquaternionic form; the material cost and the exchange rate; reversible and irreversible operations. -->
 
 <a href="articles_physics_simplified/maxwells-demon-and-the-informational-sector-in-biquaternionic-form_simplified.html">Maxwell's Demon and the Informational Sector in Biquaternionic Form (simplified)</a>
 <!-- the demon's cycle in two sectors; measurement, correlation and the idempotent projection; extractable work; erasure and the closing of the cycle; where the demon fails. -->
+
 <a href="articles_physics_simplified/information-thermodynamics-erasure-work-and-the-demon-in-biquaternionic-form_simplified.html">Information Thermodynamics: Erasure, Work and the Demon in Biquaternionic Form (simplified)</a>
 <!-- finite-dimensional Hamiltonians and Gibbs/free energy; erasure and Landauer's $\beta^{-1}\ln 2$; work; the Szilard/demon ledger; adapted from the mathematics *Biquaternion Information Thermodynamics: Erasure, Work and the Demon*. -->
 
 ### Entropy Rates, Large Deviations and Codes
-
-<!-- the three adapted asymptotic lifts: entropy rates and tensor powers, large deviations and the rate function, and codes, rate and capacity. -->
-
-<!-- adaptation of the mathematics *Biquaternion Entropy Rates and Tensor Powers*. -->
 
 <a href="articles_physics_simplified/entropy-rates-and-tensor-powers-in-biquaternionic-form_simplified.html">Entropy Rates and Tensor Powers in Biquaternionic Form (simplified)</a>
 <!-- tensor powers of the algebra and module; consistent translation-invariant state families; subadditivity across a cut and the Fekete entropy-rate limit; the Shannon–McMillan–Breiman diagonal specialization; adaptation of the mathematics *Biquaternion Entropy Rates and Tensor Powers*. -->
@@ -666,17 +643,24 @@
 <a href="articles_physics_simplified/codes-rate-capacity-and-the-asymptotic-picture-in-biquaternionic-form_simplified.html">Codes: Rate, Capacity and the Asymptotic Picture in Biquaternionic Form (simplified)</a>
 <!-- binary Peirce block codes; Hamming, Singleton and Gilbert–Varshamov bounds; asymptotic rate; the binary symmetric channel capacity; state-valued channels and the Holevo capacity bound; adaptation of the mathematics *Biquaternion Codes: Rate, Capacity and the Asymptotic Picture*. -->
 
+<a href="articles_physics_simplified/the-lyapunov-exponent-and-information-loss-in-the-biquaternion-framework_simplified.html">The Lyapunov Exponent and Information Loss in the Biquaternion Framework (simplified)</a>
+<!-- the exponent measured in the biquaternion norm; reversible rotor flow is Lyapunov-neutral; channel semigroups are contractions; the dephasing spectrum {0,-Gamma,-Gamma}; entropy production; no positive exponents and zero Kolmogorov–Sinai entropy. -->
+
+<!-- adaptation of the mathematics *Biquaternion Information Thermodynamics: Erasure, Work and the Demon*, with the absorbed Landauer and Maxwell-demon articles. -->
+
 ### Contextuality, Bell Inequalities and the Quantum–Classical Divide
-
-<!-- the no-go and interpretive frontier: contextuality and Kochen–Specker, mutually unbiased bases, Bell inequalities and operator correlation bounds, and the quantum–classical divide. -->
-
-<!-- the foundational no-go and Bell articles not in the Information Theory series: contextuality and the Kochen–Specker theorem, mutually unbiased bases, Bell inequalities and operator correlation bounds. -->
 
 <a href="articles_physics_simplified/contextuality-and-the-kochen-specker-theorem-in-biquaternionic-form_simplified.html">Contextuality and the Kochen–Specker Theorem in Biquaternionic Form (simplified)</a>
 <!-- contexts and value assignments; the Kochen–Specker theorem; the Mermin–Peres magic square in biquaternion form; value assignments as characters; state-dependent and state-independent contextuality. -->
 
 <a href="articles_physics_simplified/mutually-unbiased-bases-and-the-biquaternion-algebra_simplified.html">Mutually Unbiased Bases and the Biquaternion Algebra (simplified)</a>
 <!-- idempotent bases of the algebra; mutual unbiasedness of the coordinate bases; reconstruction from mutually unbiased measurements; the two-qubit case. -->
+
+<a href="articles_physics_simplified/mutually-unbiased-bases-and-the-kochen-specker-obstruction_simplified.html">Mutually Unbiased Bases and the Kochen–Specker Obstruction (simplified)</a>
+<!-- mutually unbiased bases in dimension d; the d+1 bound and prime-power construction; sharp states on the projection lattice; Gleason's theorem; the Kochen–Specker obstruction. -->
+
+<a href="articles_physics_simplified/operator-correlation-bounds-and-the-bell-inequality_simplified.html">Operator Correlation Bounds and the Bell Inequality (simplified)</a>
+<!-- CHSH operator correlation bound 2 sqrt 2; bounded dichotomic observables; commutative versus noncommutative bounds; Bell inequality and Tsirelson bound. -->
 
 <a href="articles_physics_simplified/the-bell-inequality-for-continuous-variables-in-biquaternionic-form_simplified.html">The Bell Inequality for Continuous Variables in Biquaternionic Form (simplified)</a>
 <!-- two inequalities, not one; the continuous-variable arena; the correlation function and the sign check; the violation and the value of its maximum; what the framework supplies and what it does not. -->
@@ -685,7 +669,6 @@
 
 <a href="articles_physics_simplified/the-quantum-classical-divide-in-the-biquaternion-framework_simplified.html">The Quantum–Classical Divide in the Biquaternion Framework (simplified)</a>
 <!-- the operational criterion and its five consequences (wave phenomena and metrology among them); the criterion in the biquaternion language; the four subsets mapped to the framework; fundamental versus derived; what the framework adds and what remains open. -->
-
 ## Biquaternion Universe Relativity
 
 <!-- **The Lorentz group read on the two sectors.** The category carries the Lorentz transformation on the material sector — the arena and its shell, the objects on the arena, the observer's frame and measurements, what the group classifies, the motion and the exercises — and on the informational sector — the action on the ball, the Wigner rotation and the comparison of the two readings. The general Lorentz transformation is in *Biquaternion Universe Algebra*; the states, the traced pairs and the entropy used by the informational reading are in *Biquaternion Universe Quantum Physics*. -->
@@ -703,9 +686,6 @@
 <a href="articles_physics_simplified/causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form_simplified.html">Causality and the Light Cone as an Information Barrier in Biquaternionic Form (simplified)</a>
 <!-- events, displacements and the causal order; the light cone as the zero-divisor cone; the barrier that $SU(2)$ preserves; transitivity and antisymmetry of the causal order; the relative-velocity barrier; the rapidity barrier and its domain; the cone as the characteristic cone of the wave operator. -->
 
-<a href="articles_physics_simplified/the-invariant-measure-on-the-mass-shell_simplified.html">The Invariant Measure on the Mass Shell (simplified)</a>
-<!-- $d^{3}p/(2E)$ as the measure the group leaves alone; the proof from the Jacobian of a boost; the four-dimensional form $\delta(N+m^{2}c^{2})\theta(p^{0})d^{4}p$; the phase space of one particle and its invariance; where the corpus assumes the measure and never states it. -->
-
 #### The objects on the arena
 
 <a href="articles_physics_simplified/the-field-strength-as-the-sum-of-two-self-dual-halves_simplified.html">The Field Strength as the Sum of Two Self-Dual Halves: $(1,0)\oplus(0,1)$ (simplified)</a>
@@ -713,16 +693,18 @@
 
 <a href="articles_physics_simplified/the-dirac-pair-and-the-mass-term_simplified.html">The Dirac Pair and the Mass Term (simplified)</a>
 <!-- the Dirac field as $(\tfrac12,0)\oplus(0,\tfrac12)$; the mass term as the only term that couples the two halves; why parity forces the pair and forbids a single massive Weyl field; the gamma matrices as the intertwiners between the $(\tfrac12,\tfrac12)$ momentum carrier and the spinor carrier; the equation itself handed to *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*. -->
+
 #### The observer's frame
 
 <a href="articles_physics_simplified/velocity-space-as-hyperbolic-geometry-in-biquaternionic-form_simplified.html">Velocity Space as Hyperbolic Geometry in Biquaternionic Form (simplified)</a>
 <!-- the four-velocity hyperboloid and its Riemannian metric; the Weierstrass coordinates and the rapidity as geodesic distance; the Beltrami–Klein metric of velocity space; the relative velocity as a Cayley–Klein distance; the addition of velocities as hyperbolic trigonometry and the Sommerfeld spherical representation on a sphere of imaginary radius; the Wigner rotation as the curvature of the boost connection, its angle equal to the hyperbolic area of the rapidity triangle with the Euclidean area as the leading term; the light cone as the boundary at infinity and the zero divisors as the ideal points; the two sectors. -->
 
+<a href="articles_physics_simplified/the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase_simplified.html">The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase (simplified)</a>
+<!-- A massless element is a point of the celestial sphere together with a phase — the point is its direction, the phase is the little-group $\mathrm{U}(1)$ (the rotation about the propagation direction) that the helicity weights, and the norm, being zero, has removed only the scale. -->
+
 <a href="articles_physics_simplified/aberration-and-the-sky-the-boost-as-a-mobius-flow_simplified.html">Aberration and the Sky: The Boost as a Möbius Flow (simplified)</a>
 <!-- the boost acting on the sphere of null directions; the two fixed points and the circles carried to circles; the aberration formula as that flow; the three kinds read on the sky; why the sky is the spinor projective line and the boost a fractional linear map on it; the cross-ratio check. -->
 
-<a href="articles_physics_simplified/the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase_simplified.html">The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase (simplified)</a>
-<!-- A massless element is a point of the celestial sphere together with a phase — the point is its direction, the phase is the little-group $\mathrm{U}(1)$ (the rotation about the propagation direction) that the helicity weights, and the norm, being zero, has removed only the scale. -->
 #### The observer's measurements
 
 <a href="articles_physics_simplified/the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form_simplified.html">The Relativistic Exchange of Information and Clock Synchronisation in Biquaternionic Form (simplified)</a>
@@ -733,6 +715,7 @@
 
 <a href="articles_physics_simplified/length-contraction-and-time-dilation-projections-not-deformations_simplified.html">Length Contraction and Time Dilation: Projections, Not Deformations (simplified)</a>
 <!-- a rod as a pair of worldlines and a clock as a pair of events; the congruence carrying them; the contraction as the ratio of two cross-sections and not a change of the object; the two measurements that must not be conflated, the simultaneous endpoints and the passing endpoints; the table for $\beta=0.6$ and $\beta=0.8$. -->
+
 #### What the group classifies
 
 <a href="articles_physics_simplified/the-poincare-group-and-the-biquaternion-frame_simplified.html">The Poincaré Group and the Biquaternion Frame (simplified)</a>
@@ -746,6 +729,10 @@
 
 <a href="articles_physics_simplified/the-little-group-of-a-null-momentum-e2_simplified.html">The Little Group of a Null Momentum: $E(2)$ (simplified)</a>
 <!-- the stabiliser $ISO(2)$ of a null momentum and its $\mathrm{U}(1)$ part; the two null translations and the proof that they act trivially on a finite-helicity state; the helicity as the weight; the continuous-spin case and what it would require; the boundary with *Helicity in Biquaternionic Form*, which treats the label and not the group. -->
+
+<a href="articles_physics_simplified/the-invariant-measure-on-the-mass-shell_simplified.html">The Invariant Measure on the Mass Shell (simplified)</a>
+<!-- $d^{3}p/(2E)$ as the measure the group leaves alone; the proof from the Jacobian of a boost; the four-dimensional form $\delta(N+m^{2}c^{2})\theta(p^{0})d^{4}p$; the phase space of one particle and its invariance; where the corpus assumes the measure and never states it. -->
+
 #### The motion
 
 <a href="articles_physics_simplified/relativistic-mechanics-in-biquaternionic-form_simplified.html">Relativistic Mechanics in Biquaternionic Form (simplified)</a>
@@ -764,6 +751,7 @@
 
 <a href="articles_physics_simplified/the-relativistic-central-force-problem-in-biquaternionic-form_simplified.html">The Relativistic Central Force Problem in Biquaternionic Form (simplified)</a>
 <!-- the relativistic central force; the relativistic Binet equation; the inverse-square force and the precessing conic; the non-relativistic limit and consistency; the hidden symmetry and what becomes of the Runge–Lenz vector. -->
+
 #### The exercises
 
 <a href="articles_physics_simplified/exercise-boosting-a-four-velocity-and-rapidity-composition_simplified.html">Exercise: Boosting a Four-Velocity and Rapidity Composition (simplified)</a>
@@ -783,7 +771,7 @@
 
 ### The Lorentz Transformation on the Informational Sector
 
-#### The action on the ball
+#### The Wigner rotation and the informational reading
 
 <a href="articles_physics_simplified/the-wigner-rotation-in-a-single-state-and-in-a-traced-pair_simplified.html">The Wigner Rotation in a Single State and in a Traced Pair (simplified)</a>
 <!-- The unitary part $\tilde R$ of a frame change $\tilde U=\tilde L\tilde R$ (the polar split into a Hermitian boost and a unitary rotation) is registered by no single state — a rotation is an isometry of the Bloch ball that fixes $\lvert\vec s_\Psi\rvert$ and the impurity $N=\frac14(1-\lvert\vec s_\Psi\rvert^{2})$ — and only a comparison registers it, either against an object that does not rotate with it or as the variance of $\tilde R$ over a label that is then traced out. -->
@@ -793,17 +781,17 @@
 
 <a href="articles_physics_simplified/the-informational-reading-of-the-wigner-angle_simplified.html">The Informational Reading of the Wigner Angle (simplified)</a>
 <!-- the gyration as the one piece of a frame change that is a unitary channel; the boost as a congruence by a Hermitian element, its doubled scalar part $\cosh\theta+s_\parallel\sinh\theta$ and its failure on the slice; the gyration rotor real and therefore $*$-unitary, preserving $2\,\mathrm{Sc}$, the ball, both metrics and the Bures distance; the same matrix on the velocity ball and on the Bloch ball, and the coincidence theorem that makes the two actions one; what a measurement can see of a frame change, and what the reading does not give. -->
-#### The comparison and the open programme
 
-<a href="articles_physics_simplified/two-readings-of-one-transformation-a-comparison_simplified.html">Two Readings of One Transformation: A Comparison (simplified)</a>
-<!-- one group element and two congruences; the two isometry groups, the rotors of dimension six and the $*$-unitary elements of dimension four, intersecting in the rotations of dimension three; the catalogue row by row, a boost as an isometry of the interval and not a channel, a phase as a channel and not an isometry, the compact part acting identically on both readings; the exact correspondences through the sector map, and the divergences on composition, on measurement and at the exceptional locus; the agreement on the angle. -->
+#### The comparison and the open programme
 
 <a href="articles_physics_simplified/the-sector-map-and-its-exact-parts_simplified.html">The Sector Map and Its Exact Parts (simplified)</a>
 <!-- the two projections onto the Hermitian and anti-Hermitian slices, and the non-additivity of the product; the map $J(\tilde Q)=i\tilde Q$, its square $-e_t$, its commutation with the congruence, its reversal of the product and the proof that no rescaling makes it a homomorphism; the sign flip of the natural norm and the preservation of the Hermitian form; the coordinate dictionary $i r'_t e_t+\vec r\mapsto-r'_t e_t+i\vec r$ and the two inertias; what the map does not carry, a four-vector not being a state and a composition needing a sign. -->
 
+<a href="articles_physics_simplified/two-readings-of-one-transformation-a-comparison_simplified.html">Two Readings of One Transformation: A Comparison (simplified)</a>
+<!-- one group element and two congruences; the two isometry groups, the rotors of dimension six and the $*$-unitary elements of dimension four, intersecting in the rotations of dimension three; the catalogue row by row, a boost as an isometry of the interval and not a channel, a phase as a channel and not an isometry, the compact part acting identically on both readings; the exact correspondences through the sector map, and the divergences on composition, on measurement and at the exceptional locus; the agreement on the angle. -->
+
 <a href="articles_physics_simplified/the-null-cone-read-twice-the-speed-limit-and-the-third-law_simplified.html">The Null Cone Read Twice: The Speed Limit and the Third Law (simplified)</a>
 <!-- The material sector has a cone and a limit. Its null cone is the set on which the interval vanishes, the speed of light is the rate at which that set is approached, and the rapidity is the coordinate in which the approach is uniform. The informational sector has a cone too — the boundary of the ball, the locus of pure states. The question this article answers is what, if anything, plays there the part that the speed of light plays in the material sector. -->
-
 ## Biquaternion Universe Generic Model
 
 <!-- **The layer that holds at every scale, at no group and at no sector.** The category answers one question — what
@@ -2002,6 +1990,11 @@
 
 <a href="articles_physics_simplified/exercise-the-four-corners-of-a-two-qubit-state_simplified.html">Exercise: The Four Corners of a Two-Qubit State (simplified)</a>
 <!-- the corners hand you the marginals; the phase of the off-diagonal corner is the entanglement; the nuclear norm is not the concurrence. Moved out of Quantum Physics so that category carries the quantum physics only. -->
+
+<a href="articles_physics_simplified/the-modes-are-the-factors-of-a-multi-qubit-register_simplified.html">The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register (simplified)</a>
+<!-- points supply sites, modes supply factors, and the single-occupancy projector — not exclusion — selects the sector; a thousand fermions give $2^{1000}$; curvature adds gluing and no count; the continuum needs a cutoff. -->
+
+<!-- adaptation of the mathematics *Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound*. -->
 
 ### Neighbouring Objects, Deformations and Branches Not Taken
 

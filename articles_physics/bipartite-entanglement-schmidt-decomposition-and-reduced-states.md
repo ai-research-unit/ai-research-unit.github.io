@@ -1,5 +1,8 @@
 # __Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound__
 
+----> <a href="../articles_physics_simplified/bipartite-entanglement-schmidt-decomposition-and-reduced-states_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article is linear algebra on a finite-dimensional tensor product. Let $H_A$ and $H_B$ be complex Hilbert spaces of dimensions $d_A$ and $d_B$, and let $H_A\otimes H_B$ be their tensor product. A **unit vector** $\psi\in H_A\otimes H_B$ defines a **pure state** $\rho=\lvert\psi\rangle\langle\psi\rvert$ on $H_A\otimes H_B$. Nothing in the article is an interpretation: the objects are vectors, operators, traces and ranks.

@@ -9,7 +9,7 @@ The Poincaré algebra has two Casimirs: the momentum squared and the Pauli–Lub
 
 The title names the two discrete operations that act on those labels. This article states both Casimirs, computes them on the two orbits, reads them as little-group labels, and then says what parity and time reversal do to the labelling and what they do not do.
 
-The article assumes *Wigner's Classification: Two Casimirs, Three Orbits* for the orbit picture, *The Little Group of a Massive Particle: $\mathrm{SU}(2)$* and *The Little Group of a Null Momentum: $E(2)$* for the stabilisers, *The Two Casimirs of the Lorentz Algebra* for the Lorentz part, and *The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase* for the cone. The corpus's Pauli–Lubanski conventions, including the sign of the invariant, are those of *The Determination of the Possible Spins in Biquaternionic Form*, and this article follows them.
+The article assumes *The Two Casimirs of the Lorentz Algebra* for the Lorentz part and *The N Norm: Mass, Angle and the Cone* for the interval and the cone. The orbit classification and the detailed little-group identifications are left to the later Relativity articles *Wigner's Classification: Two Casimirs, Three Orbits*, *The Little Group of a Massive Particle: $\mathrm{SU}(2)$* and *The Little Group of a Null Momentum: $E(2)$*; this article states the labels directly.
 
 ## The Poincaré Algebra
 
@@ -59,7 +59,7 @@ The block treats the first two; the third is the same algebra with the sign of t
 
 The corpus writes the norm of a four-momentum in two ways because it works on two real slices.
 
-- On the **Hermitian** slice, where the norm is the interval $q_t^{2}-\lvert\vec q\rvert^{2}$ of *The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase*, a timelike momentum has norm $+m^{2}$. This is the convention this article uses for $C_1$ and $C_2$, and it is the one the other articles of the block use, so that the rest momentum is $\tilde P_{\mathrm{rest}}=m\,e_t$ and $N=+m^{2}$.
+- On the **Hermitian** slice, where the norm is the interval $q_t^{2}-\lvert\vec q\rvert^{2}$ of *The N Norm: Mass, Angle and the Cone*, a timelike momentum has norm $+m^{2}$. This is the convention this article uses for $C_1$ and $C_2$, and it is the one the other articles of the block use, so that the rest momentum is $\tilde P_{\mathrm{rest}}=m\,e_t$ and $N=+m^{2}$.
 - On the **material** slice the four-momentum has $\langle\tilde P\rangle_{\natural}=-m^{2}$, the convention of *The Determination of the Possible Spins in Biquaternionic Form*; the two readings differ by the sign of the norm.
 
 Both are statements about $N$; the difference is the sign of the norm on the slice, and a formula transplanted from one slice to the other needs a sign. Nothing in the labelling depends on which is used, because the labels are the eigenvalues of Casimirs and not the norms themselves.

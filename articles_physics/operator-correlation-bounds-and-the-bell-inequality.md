@@ -1,5 +1,8 @@
 # __Operator Correlation Bounds and the Bell Inequality__
 
+----> <a href="../articles_physics_simplified/operator-correlation-bounds-and-the-bell-inequality_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article is an exercise in operator algebra. Let $H_A,H_B$ be complex Hilbert spaces (finite-dimensional or not), let $B(H_A)$ and $B(H_B)$ be the algebras of bounded operators, and let $\omega$ be a state on the algebra of operators on $H_A\otimes H_B$: a linear functional with $\omega(I)=1$ and $\omega(X^*X)\ge0$ for every $X$. For self-adjoint operators $A\in B(H_A)$ and $B\in B(H_B)$, the number $\omega(A\otimes B)$ is the **correlation** of $A$ and $B$ in the state $\omega$.

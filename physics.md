@@ -258,6 +258,8 @@
 <a href="articles_physics/the-group-of-unit-norm-biquaternions.html">The Group of Unit-Norm Biquaternions</a>
 <!-- the group as a set; the inverse and the closure; the two descriptions, by unit norm and by Hermitian pairs; the real dimension three plus three; why the group is six-dimensional while the algebra is eight; the compact subgroup $\mathrm{SU}(2)$ and the non-compact direction; the exponential chart and where it stops being one-to-one. -->
 
+<a href="articles_physics/the-lorentz-group-as-biquaternion-norm-automorphisms.html">The Lorentz Group as Biquaternion Norm Automorphisms</a>
+<!-- The Lorentz group of the biquaternion framework has so far been introduced in two ways: as the group of unit-norm biquaternions, and as the group of Hermitian pairs they generate. Both descriptions take the group as given and derive its action. This article takes the opposite route. It asks what group the algebra *forces* when the biquaternion norm is regarded as the structure to be preserved, and shows that the answer is the Lorentz group, with the rotor description recovered as the coordinate form of the automorphisms. -->
 <a href="articles_physics/the-two-actions-of-one-group-adjoint-and-congruence.html">The Two Actions of One Group: Adjoint and Congruence</a>
 <!-- $\mathrm{Ad}_{\tilde U}$ preserves the product; the congruence by ${}^{*}$ preserves the two Hermitian sectors and the indefinite form; the coincidence on the compact slice; the kernel; the scale; why a boost is invisible to the adjoint and visible to the congruence; which action a frame change uses and why. -->
 
@@ -267,8 +269,6 @@
 <a href="articles_physics/the-2x2-matrix-model.html">The $2\times2$ Matrix Model: Determinant and Trace, Two-to-One on the Group</a>
 <!-- the convention box first, because every later claim depends on it: $\det M(\tilde Q)=N=Q_t^{2}+B^{2}$ is the algebra's complex form and not the interval; the interval $\det M=q_t^{2}-\lvert\vec q\rvert^{2}$ on the Hermitian slice $Q_t=q_t$ real, $Q_j=iq_j$ real, where $M=q_tI+\vec q\cdot\vec\sigma$; the trace as twice the time; the singular values as the two scales $re^{\pm\theta_{\mathrm{rap}}/2}$; the images of the two walls; the two things the matrix cannot show, that the two walls have one image each and that the scale and the phase are both a modulus. -->
 
-<a href="articles_physics/the-lorentz-group-as-biquaternion-norm-automorphisms.html">The Lorentz Group as Biquaternion Norm Automorphisms</a>
-<!-- The Lorentz group of the biquaternion framework has so far been introduced in two ways: as the group of unit-norm biquaternions, and as the group of Hermitian pairs they generate. Both descriptions take the group as given and derive its action. This article takes the opposite route. It asks what group the algebra *forces* when the biquaternion norm is regarded as the structure to be preserved, and shows that the answer is the Lorentz group, with the rotor description recovered as the coordinate form of the automorphisms. -->
 #### The generators
 
 <a href="articles_physics/the-six-generators-and-their-commutators.html">The Six Generators and Their Commutators</a>

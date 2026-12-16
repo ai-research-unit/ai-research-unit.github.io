@@ -1,5 +1,8 @@
 # __Mutually Unbiased Bases and the Kochen–Specker Obstruction__
 
+----> <a href="../articles_physics_simplified/mutually-unbiased-bases-and-the-kochen-specker-obstruction_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
 ## Introduction
 
 This article is pure finite-dimensional linear algebra. The setting is a complex Hilbert space $H=\mathbb C^d$ with $d\ge 2$, its standard Hermitian inner product and its projection lattice $P(H)$. Two questions about the projections of $H$ are treated: how many orthonormal bases can be pairwise **mutually unbiased**, and whether the projection lattice admits a deterministic $\{0,1\}$-valued probability assignment that is additive on orthogonal decompositions of the identity.

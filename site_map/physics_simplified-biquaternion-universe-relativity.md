@@ -12,8 +12,6 @@
 
 <a href="../articles_physics_simplified/causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form_simplified.html">Causality and the Light Cone as an Information Barrier in Biquaternionic Form (simplified)</a>
 
-<a href="../articles_physics_simplified/the-invariant-measure-on-the-mass-shell_simplified.html">The Invariant Measure on the Mass Shell (simplified)</a>
-
 #### The objects on the arena
 
 <a href="../articles_physics_simplified/the-field-strength-as-the-sum-of-two-self-dual-halves_simplified.html">The Field Strength as the Sum of Two Self-Dual Halves: $(1,0)\oplus(0,1)$ (simplified)</a>
@@ -24,9 +22,9 @@
 
 <a href="../articles_physics_simplified/velocity-space-as-hyperbolic-geometry-in-biquaternionic-form_simplified.html">Velocity Space as Hyperbolic Geometry in Biquaternionic Form (simplified)</a>
 
-<a href="../articles_physics_simplified/aberration-and-the-sky-the-boost-as-a-mobius-flow_simplified.html">Aberration and the Sky: The Boost as a Möbius Flow (simplified)</a>
-
 <a href="../articles_physics_simplified/the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase_simplified.html">The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase (simplified)</a>
+
+<a href="../articles_physics_simplified/aberration-and-the-sky-the-boost-as-a-mobius-flow_simplified.html">Aberration and the Sky: The Boost as a Möbius Flow (simplified)</a>
 
 #### The observer's measurements
 
@@ -45,6 +43,8 @@
 <a href="../articles_physics_simplified/the-little-group-of-a-massive-particle-su2_simplified.html">The Little Group of a Massive Particle: $\mathrm{SU}(2)$ (simplified)</a>
 
 <a href="../articles_physics_simplified/the-little-group-of-a-null-momentum-e2_simplified.html">The Little Group of a Null Momentum: $E(2)$ (simplified)</a>
+
+<a href="../articles_physics_simplified/the-invariant-measure-on-the-mass-shell_simplified.html">The Invariant Measure on the Mass Shell (simplified)</a>
 
 #### The motion
 
@@ -72,7 +72,7 @@
 
 ### The Lorentz Transformation on the Informational Sector
 
-#### The action on the ball
+#### The Wigner rotation and the informational reading
 
 <a href="../articles_physics_simplified/the-wigner-rotation-in-a-single-state-and-in-a-traced-pair_simplified.html">The Wigner Rotation in a Single State and in a Traced Pair (simplified)</a>
 
@@ -82,8 +82,8 @@
 
 #### The comparison and the open programme
 
-<a href="../articles_physics_simplified/two-readings-of-one-transformation-a-comparison_simplified.html">Two Readings of One Transformation: A Comparison (simplified)</a>
-
 <a href="../articles_physics_simplified/the-sector-map-and-its-exact-parts_simplified.html">The Sector Map and Its Exact Parts (simplified)</a>
+
+<a href="../articles_physics_simplified/two-readings-of-one-transformation-a-comparison_simplified.html">Two Readings of One Transformation: A Comparison (simplified)</a>
 
 <a href="../articles_physics_simplified/the-null-cone-read-twice-the-speed-limit-and-the-third-law_simplified.html">The Null Cone Read Twice: The Speed Limit and the Third Law (simplified)</a>

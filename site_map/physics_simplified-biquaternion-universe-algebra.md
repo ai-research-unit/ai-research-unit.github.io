@@ -34,8 +34,6 @@
 
 <a href="../articles_physics_simplified/the-n-norm-mass-angle-and-the-cone_simplified.html">The N Norm: Mass, Angle and the Cone (simplified)</a>
 
-<a href="../articles_physics_simplified/the-k-norm-and-the-indefinite-structure_simplified.html">The K Norm and the Indefinite Structure (simplified)</a>
-
 #### The two ledgers
 
 <a href="../articles_physics_simplified/energy-and-information-four-conservation-laws-from-one-identity_simplified.html">Energy and Information: Four Conservation Laws from One Identity (simplified)</a>
@@ -66,6 +64,8 @@
 
 <a href="../articles_physics_simplified/potency-the-n-norm-and-spectral-regularity-and-degeneracy_simplified.html">Potency, the N Norm and Spectral Regularity and Degeneracy: The Four Names and Their Physical Readings (simplified)</a>
 
+<a href="../articles_physics_simplified/the-k-norm-and-the-indefinite-structure_simplified.html">The K Norm and the Indefinite Structure (simplified)</a>
+
 #### The operators
 
 <a href="../articles_physics_simplified/the-operators-of-the-algebra_simplified.html">The Operators of the Algebra (simplified)</a>
@@ -80,13 +80,13 @@
 
 <a href="../articles_physics_simplified/the-exponential-and-its-three-pairings_simplified.html">The Exponential and Its Three Pairings (simplified)</a>
 
-<a href="../articles_physics_simplified/the-quadratic-map-and-the-singular-sets_simplified.html">The Quadratic Map and the Singular Sets (simplified)</a>
-
 <a href="../articles_physics_simplified/the-symplectic-form-and-the-biquaternion-norm-cone_simplified.html">The Symplectic Form and the Biquaternion Norm Cone (simplified)</a>
 
 ### The Lorentz Transformation
 
 #### The transformation and the group
+
+<a href="../articles_physics_simplified/relativity-in-biquaternionic-form_simplified.html">Relativity in Biquaternionic Form (simplified)</a>
 
 <a href="../articles_physics_simplified/the-lorentz-transformation-as-a-biquaternionic-rotation_simplified.html">The Lorentz Transformation as a Biquaternionic Rotation (simplified)</a>
 
@@ -94,17 +94,17 @@
 
 <a href="../articles_physics_simplified/the-lorentz-group-in-biquaternionic-form-structure-and-representations_simplified.html">The Lorentz Group in Biquaternionic Form: Structure and Representations (simplified)</a>
 
+<a href="../articles_physics_simplified/the-isomorphisms-and-their-dimensions_simplified.html">The Isomorphisms and Their Dimensions (simplified)</a>
+
 <a href="../articles_physics_simplified/the-group-of-unit-norm-biquaternions_simplified.html">The Group of Unit-Norm Biquaternions (simplified)</a>
+
+<a href="../articles_physics_simplified/the-lorentz-group-as-biquaternion-norm-automorphisms_simplified.html">The Lorentz Group as Biquaternion Norm Automorphisms (simplified)</a>
 
 <a href="../articles_physics_simplified/the-two-actions-of-one-group-adjoint-and-congruence_simplified.html">The Two Actions of One Group: Adjoint and Congruence (simplified)</a>
 
 <a href="../articles_physics_simplified/the-two-sheeted-cover-and-the-topology-of-boosts_simplified.html">The Two-Sheeted Cover and the Topology of Boosts (simplified)</a>
 
-<a href="../articles_physics_simplified/the-isomorphisms-and-their-dimensions_simplified.html">The Isomorphisms and Their Dimensions (simplified)</a>
-
 <a href="../articles_physics_simplified/the-2x2-matrix-model_simplified.html">The $2\times2$ Matrix Model: Determinant and Trace, Two-to-One on the Group (simplified)</a>
-
-<a href="../articles_physics_simplified/the-lorentz-group-as-biquaternion-norm-automorphisms_simplified.html">The Lorentz Group as Biquaternion Norm Automorphisms (simplified)</a>
 
 #### The generators
 
@@ -136,9 +136,9 @@
 
 #### The representations
 
-<a href="../articles_physics_simplified/the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form_simplified.html">The Spinor Representation of the Lorentz Group in Biquaternionic Form (simplified)</a>
-
 <a href="../articles_physics_simplified/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action_simplified.html">The Spinor Module in Biquaternionic Form and Its Lorentz Action (simplified)</a>
+
+<a href="../articles_physics_simplified/the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form_simplified.html">The Spinor Representation of the Lorentz Group in Biquaternionic Form (simplified)</a>
 
 <a href="../articles_physics_simplified/the-majorana-representation-in-biquaternionic-form_simplified.html">The Majorana Representation in Biquaternionic Form (simplified)</a>
 
@@ -156,6 +156,8 @@
 
 <a href="../articles_physics_simplified/the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate_simplified.html">The SO(4) Route to the Euclidean Frame: An Alternative to the Imaginary Time Coordinate (simplified)</a>
 
+<a href="../articles_physics_simplified/the-quadratic-map-and-the-singular-sets_simplified.html">The Quadratic Map and the Singular Sets (simplified)</a>
+
 ### The sectors and the carriers
 
 <a href="../articles_physics_simplified/the-two-sectors-the-hermitian-split-and-the-four-bridges_simplified.html">The Two Sectors: The Hermitian Split and the Four Bridges (simplified)</a>
@@ -172,19 +174,13 @@
 
 ### Biquaternion Universe Algebra in the Material Sector
 
-#### The Element and the Conjugations in the Material Sector
+#### The Material Sector: Element, Forms, Carriers and Analysis
 
 <a href="../articles_physics_simplified/the-element-and-the-conjugations-in-the-material-sector_simplified.html">The Element and the Conjugations in the Material Sector (simplified)</a>
 
-#### The Forms, the Norms and the Mass Shell in the Material Sector
-
 <a href="../articles_physics_simplified/the-forms-the-norms-and-the-mass-shell-in-the-material-sector_simplified.html">The Forms, the Norms and the Mass Shell in the Material Sector (simplified)</a>
 
-#### The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector
-
 <a href="../articles_physics_simplified/the-carriers-the-operators-and-the-zero-divisor-cone-in-the-material-sector_simplified.html">The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector (simplified)</a>
-
-#### The Analysis, the Transform and the Singular Sets in the Material Sector
 
 <a href="../articles_physics_simplified/the-analysis-the-transform-and-the-singular-sets-in-the-material-sector_simplified.html">The Analysis, the Transform and the Singular Sets in the Material Sector (simplified)</a>
 
@@ -202,19 +198,13 @@
 
 ### Biquaternion Universe Algebra in the Informational Sector
 
-#### The Element and the Conjugations in the Informational Sector
+#### The Informational Sector: Element, Forms, Carriers and Analysis
 
 <a href="../articles_physics_simplified/the-element-and-the-conjugations-in-the-informational-sector_simplified.html">The Element and the Conjugations in the Informational Sector (simplified)</a>
 
-#### The Forms, the Norms and the State Slice in the Informational Sector
-
 <a href="../articles_physics_simplified/the-forms-the-norms-and-the-state-slice-in-the-informational-sector_simplified.html">The Forms, the Norms and the State Slice in the Informational Sector (simplified)</a>
 
-#### The Carriers, the Operators and the Zero-Divisor Cone in the Informational Sector
-
 <a href="../articles_physics_simplified/the-carriers-the-operators-and-the-zero-divisor-cone-in-the-informational-sector_simplified.html">The Carriers, the Operators and the Zero-Divisor Cone in the Informational Sector (simplified)</a>
-
-#### The Analysis, the Transform and the Singular Sets in the Informational Sector
 
 <a href="../articles_physics_simplified/the-analysis-the-transform-and-the-singular-sets-in-the-informational-sector_simplified.html">The Analysis, the Transform and the Singular Sets in the Informational Sector (simplified)</a>
 

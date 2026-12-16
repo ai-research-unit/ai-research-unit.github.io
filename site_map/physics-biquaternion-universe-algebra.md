@@ -98,13 +98,13 @@
 
 <a href="../articles_physics/the-group-of-unit-norm-biquaternions.html">The Group of Unit-Norm Biquaternions</a>
 
+<a href="../articles_physics/the-lorentz-group-as-biquaternion-norm-automorphisms.html">The Lorentz Group as Biquaternion Norm Automorphisms</a>
+
 <a href="../articles_physics/the-two-actions-of-one-group-adjoint-and-congruence.html">The Two Actions of One Group: Adjoint and Congruence</a>
 
 <a href="../articles_physics/the-two-sheeted-cover-and-the-topology-of-boosts.html">The Two-Sheeted Cover and the Topology of Boosts</a>
 
 <a href="../articles_physics/the-2x2-matrix-model.html">The $2\times2$ Matrix Model: Determinant and Trace, Two-to-One on the Group</a>
-
-<a href="../articles_physics/the-lorentz-group-as-biquaternion-norm-automorphisms.html">The Lorentz Group as Biquaternion Norm Automorphisms</a>
 
 #### The generators
 

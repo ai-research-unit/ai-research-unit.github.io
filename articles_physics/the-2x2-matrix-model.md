@@ -11,7 +11,7 @@ The boundary is drawn in one paragraph and it decides everything after it. The d
 
 This article states that convention box first, proves it, and then asks two questions of the model. What does it see? It sees the trace, the determinant, the singular values and the spectrum, and those four read off the time, the modulus, the two scales and the two weights. What does it hide? It hides the separation of the scale from the central phase, because both are one modulus, and it hides the interior of each wall, because each wall collapses to one condition on the image.
 
-The article assumes *The Isomorphisms and Their Dimensions* for the map $\mathsf{M}_2$ and *Norm and Pairing Conventions* for the norm $N$ and the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}$. It leans on *The Lorentz Transformation as a Biquaternionic Rotation* for the physical meaning of the boost, and on *Paravectors and the Geometry of Spacetime* for the Hermitian slice.
+The article assumes *The Isomorphisms and Their Dimensions* for the map $\mathsf{M}_2$ and *Norm and Pairing Conventions* for the norm $N$ and the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}$. It leans on *The Lorentz Transformation as a Biquaternionic Rotation* for the physical meaning of the boost, and on *Frame and Metric Conventions* for the Hermitian slice.
 
 ## The Convention Box
 
@@ -146,7 +146,7 @@ $$
 \eta_{\pm}=Q_t\pm iB,
 $$
 
-and they are the subject of *The Two Eigenvalues Are the Two Weyl Weights*. The model does not only display them; it displays the eigenlines, because an eigenvector of $\mathsf{M}_2(\tilde Q)$ is a spinor and the eigenline is a point of the projective line. That is the one place where the matrix model shows more than the four scalar data of $\operatorname{Tr}$ and $\det$.
+and they are the subject of *The Spectrum of a Lorentz Rotor: What Two Eigenvalues Leave Undetermined*, §*The Two Eigenvalues Are the Two Weyl Weights*. The model does not only display them; it displays the eigenlines, because an eigenvector of $\mathsf{M}_2(\tilde Q)$ is a spinor and the eigenline is a point of the projective line. That is the one place where the matrix model shows more than the four scalar data of $\operatorname{Tr}$ and $\det$.
 
 ## The Images of the Two Walls
 
@@ -241,4 +241,4 @@ The matrix model's determinant is the algebra's complex form, $\det\mathsf{M}_2(
 - *Matrix Representations Conventions*, §*The $2\times2$ Pauli Representation* — the map printed here and the Hermitian slice in the corpus's own notation.
 - *Norm and Pairing Conventions* — the norm $N$, the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}$ and the vector part $B$.
 - *Frame and Metric Conventions* — the assignment of a real four-vector to an element, which is what makes the Hermitian slice the physical one.
-- *The Isomorphisms and Their Dimensions*, *The Two Eigenvalues Are the Two Weyl Weights*, *The Spectrum of a Lorentz Rotor: What Two Eigenvalues Leave Undetermined* — the articles that use this model and the ones that state its limits.
+- *The Isomorphisms and Their Dimensions* and *The Spectrum of a Lorentz Rotor: What Two Eigenvalues Leave Undetermined* — the articles that use this model, and the latter's §*The Two Eigenvalues Are the Two Weyl Weights* states its limits.

@@ -45,7 +45,7 @@ $$
 p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}},
 $$
 
-with $p_{\mathrm{th}}$ the part that a thermal state has at the local temperature and $p_{\mathrm{qnt}}$ the part that survives at zero temperature and is a gradient correction. [The Equation of State in Biquaternion Form](the-equation-of-state-in-biquaternion-form.html) owns the split; this article uses it and states the one thing it needs: $p_{\mathrm{th}}$ is the piece that satisfies the thermal identities, and $p_{\mathrm{qnt}}$ is the piece that does not, because it is a functional of the density's derivatives rather than of the density.
+with $p_{\mathrm{th}}$ the part that a thermal state has at the local temperature and $p_{\mathrm{qnt}}$ the part that survives at zero temperature and is a gradient correction. The split is given in [The Equation of State in Biquaternion Form](the-equation-of-state-in-biquaternion-form.html); this article states the one thing it needs: $p_{\mathrm{th}}$ is the piece that satisfies the thermal identities, and $p_{\mathrm{qnt}}$ is the piece that does not, because it is a functional of the density's derivatives rather than of the density.
 
 A thermal pressure satisfies the Euler relation and the Gibbs–Duhem relation at the local temperature; a gradient correction does not, and treating it as though it did is the standard error that produces a spurious entropy production in a fluid at rest. The corpus's labelling rule — one letter, one object, and the label names the object — is what prevents the error, and this article inherits the labels rather than inventing them.
 
@@ -192,7 +192,7 @@ $$
 p_{\mathrm{th}}=n_{\mathrm{num}}\left(\frac{\partial w_{\mathrm{fl}}}{\partial n_{\mathrm{num}}}\right)_{s_{\mathrm{ent}}}-w_{\mathrm{fl}},
 $$
 
-which is the standard thermodynamic identity for a one-component fluid at constant entropy, and which reduces to the radiation check above. This is the form that [The Equation of State in Biquaternion Form](the-equation-of-state-in-biquaternion-form.html) uses, and the article states it here so that the later article can use it without re-deriving it.
+which is the standard thermodynamic identity for a one-component fluid at constant entropy, and which reduces to the radiation check above. This is the form that [The Equation of State in Biquaternion Form](the-equation-of-state-in-biquaternion-form.html) takes up later, and the article states it here so that the later article need not re-derive it.
 
 Why integrability is the requirement most often skipped. It is invisible in any single relation: Euler's relation and Gibbs–Duhem's relation are both satisfied by a pressure that has no potential, as long as they are imposed as two equations. What integrability adds is that the two equations are not independent: they are the same statement about one function, and imposing both without a potential over-determines the system. A reader who checks only the two identities will not detect the over-determination; a reader who checks the Maxwell relation will.
 

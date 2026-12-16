@@ -199,4 +199,4 @@ Rung $3$ is where the ladder stops being algebraic. It assumes asymptotic separa
 - [The Functional Integral in Biquaternionic Form](the-functional-integral-in-biquaternionic-form.html), the object the ladder starts from.
 - [The Effective Action: The Legendre Transform, the 1PI Correlators and the Quantum Equation of Motion](the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion.html), rung $1$ and the Legendre transform to $\Gamma$.
 - [The $S$-Matrix in Biquaternionic Form](the-s-matrix-in-biquaternionic-form.html), rung $4$ and what follows from it.
-- [The LSZ Reduction Formula in Biquaternionic Form](the-lsz-reduction-formula-in-biquaternionic-form.html), rung $3$ and the asymptotic hypothesis it assumes.
+- [The LSZ Reduction Formula in Biquaternionic Form](the-lsz-reduction-formula-in-biquaternionic-form.html), rung $3$ and its asymptotic hypothesis.
