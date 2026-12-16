@@ -45,7 +45,7 @@ The mathematics orders its own category by dependency. The algebra comes first b
 
 The spin comes last inside the geometry. In the mathematics the carrier articles sit in *Geometry → Spin Geometry*, after the rotations, the Lorentz group, the unitary group and the Krein groups. That position is not an accident of filing. A spin is a weight of a representation of the rotation, and the rotation is a geometric object, so the spin cannot precede the rotation. Read from the algebra, the spin looks like a property of the module, which is why a physics list built from the algebra files it there.
 
-The same order now holds on this side. The carriers and the three spins sit in *The sectors and the carriers*, after the rotations, the boosts and the groups, which are stated in *Biquaternion Universe Relativity*. A reader arrives at the spin having read what a rotation is.
+The same order now holds on this side. The carriers and the three spins sit in *The sectors and the carriers*, after the rotations, the boosts and the groups, which are stated in this category in *The Lorentz Transformation*. A reader arrives at the spin having read what a rotation is.
 
 ## The Form of an Article in This Category
 
@@ -113,7 +113,7 @@ The nine articles read the Hermitian slice: four entries give the element, the f
 | The Analysis, the Transform and the Singular Sets in the Informational Sector | 1 | The Analysis, the Transform and the Singular Sets in the Informational Sector |
 | The Spectral Strata and the N Norm in the Informational Sector | 5 | Introduction to the Spectral Strata and the N Norm in the Informational Sector; The N-Regular, spectrally regular stratum in the Informational Sector: Mixed and Polarised States; The N-Regular, spectrally degenerate stratum in the Informational Sector: The Maximally Mixed State; The N-Degenerate, spectrally regular stratum in the Informational Sector: Pure States; The N-Degenerate, spectrally degenerate stratum in the Informational Sector: The Zero Element |
 
-**Cross-category pointers.** Entries that the older reading of this category carried live in the next categories after the migration: *The Rotations, the Boosts and the Groups* and *Four-Vectors and the Interval* are in *Biquaternion Universe Relativity*; *States, Observables and the Born Weight* and *The Fubini–Study Geometry and the Biquaternion Norm* are in *Biquaternion Universe Quantum Physics*. They are cited from this category as cross-category pointers and are not entries of it.
+**Cross-category pointers.** Entries that an older reading of this category carried live elsewhere: *Four-Vectors and the Interval* and the material-sector Lorentz reading are in *Biquaternion Universe Relativity*; *States, Observables and the Born Weight* and *The Fubini–Study Geometry and the Biquaternion Norm* are in *Biquaternion Universe Quantum Physics*. The general Lorentz transformation is now an entry of this category, in *The Lorentz Transformation*. The cross-category pointers are cited and are not entries of this category.
 
 ## The Mathematical Corpus
 

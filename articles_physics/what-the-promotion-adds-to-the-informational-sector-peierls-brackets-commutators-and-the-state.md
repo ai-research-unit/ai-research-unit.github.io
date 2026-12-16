@@ -17,25 +17,129 @@ realising the observables on a Hilbert space (the Fock space of the mode expansi
 
 **Status.** The promotion is standard canonical quantisation as the Generic Model states it; the finite-dimensional identification $\mathbb{B}\cong M_2(\mathbb{C})$ is the framework's. The article states the boundary and makes no new prediction.
 
-## What the Promotion Adds
-
-**The algebra.** Before promotion the observables commute and the Peierls bracket is a Poisson bracket on the covariant phase space. Promotion turns the bracket into a commutator: observables become operators on a Hilbert space, ordering matters, and the uncertainty relations follow. This is the algebra on which an information theory of a quantum system is defined.
-
-**The flow.** The promoted Hamiltonian generates the unitary time evolution; the Heisenberg picture is the derivation $i\hbar\dot{\hat A}=[\hat A,\hat H]$. The finite-dimensional counterpart is the $*$-unitary congruence of $\mathbb{B}_{\Psi}$. Without the promotion there is no quantum generator; with it, the state evolves by conjugation.
-
-**The states.** A state is a positive normalised functional on the algebra; on a finite-dimensional factor it is a density element $\tilde\rho_{\Psi}$ with $2\,\mathrm{Sc}(\tilde\rho_{\Psi})=1$. The promotion supplies the algebra; the informational sector supplies the state and its functionals.
-
-## What the Promotion Does Not Add
-
-**It does not fix the state.** The Fock vacuum is a choice of representation, not a theorem that the system is in it; a thermal state is selected by the free-energy principle, and a general state by preparation. The classical action and its promotion do not choose between them.
-
-**It does not produce the entropy.** The von Neumann entropy, the relative entropy and the mutual information are defined once the algebra and a state are given. They are not derived from the commutator; the commutator is only the kinematic structure on which they live.
-
-**It does not derive the finite-dimensional algebra from the field.** The group-theoretic reduction to the biquaternion algebra is the Mathematics Part VI and the framework's identification; the promotion of a field constructs a Fock space, not the two-dimensional matrix algebra. The finite-dimensional sector is the qubit-level shadow, cited, not derived here.
-
 ## The Finite-Dimensional Check
 
 For a single qubit the promotion's commutator is the Pauli algebra: $[\tilde\sigma_i,\tilde\sigma_j]=2i\varepsilon_{ijk}\tilde\sigma_k$ in the standard normalisation, with $\tilde\sigma_i=i\vec e_i$ represented by the Pauli matrices. The reversible flow is conjugation by $\tilde U=e^{-it\tilde H_{\Psi}}$; the state is $\tilde\rho_{\Psi}=\tfrac12(e_t+i\vec s\cdot\vec e)$; the entropy is $S=-2\,\mathrm{Sc}(\tilde\rho_{\Psi}\log\tilde\rho_{\Psi})$. The check is that the promoted algebra's irreducible two-dimensional representation is exactly the qubit sector.
+
+**What is checked and what is not.** The check verifies the algebraic identities: the commutator closes on the three Pauli directions with structure constants $2\varepsilon_{ijk}$, the unitary congruence preserves the trace and the spectrum of the state, and the entropy is a function of the two eigenvalues. It does not construct the field-theoretic Fock space from the qubit, nor the qubit from the field; that construction is the promotion declaration's, and the finite-dimensional factor is the framework's identification.
+
+## The Bracket-to-Commutator Step in Detail
+
+**The Peierls bracket.** On the covariant phase space of a classical action the Peierls bracket is the invariant antisymmetric form determined by the action's causal propagator. It is a derivation in each argument, it satisfies the Jacobi identity, and it reduces to the canonical Poisson bracket in the Hamiltonian formulation. It is defined without a choice of time and without a Hilbert space.
+
+**The deformation.** Promotion replaces the bracket by a commutator with the deformation parameter $\hbar$:
+
+$$
+[\hat A,\hat B]=i\hbar\,\{\hat A,\hat B\}_P+O(\hbar^2).
+$$
+
+The classical bracket is the leading term; the commutator is not a new classical structure but the quantum deformation of the same bracket. At $\hbar\to0$ the commutator vanishes and the classical algebra returns. The order of the deformation matters: the symmetrised products and the ordering prescriptions differ at $O(\hbar)$, and those differences are the quantum corrections.
+
+**The realising algebra.** The promoted observables act on a Hilbert space. For a free field the mode expansion gives the Fock space; the creation and annihilation operators obey the canonical commutation or anticommutation relations according to the statistics declared for the carrier. The Fock vacuum is the state annihilated by every annihilation operator; it is a choice of representation, not a consequence of the action.
+
+**The statistics.** Bosonic modes use the commutator $[a_k,a_l^\dagger]=\delta_{kl}$; fermionic modes use the anticommutator $\{a_k,a_l^\dagger\}=\delta_{kl}$. The statistics is part of the carrier declaration; it is not produced by the bracket-to-commutator step alone. The two-point function of the Fock vacuum is fixed by the mode expansion and by the choice of vacuum; neither is an entropy functional.
+
+## The Algebra of the Finite-Dimensional Sector
+
+**The Pauli closure.** On the single-qubit factor the three operators $\tilde\sigma_i=i\vec e_i$ (represented by the Pauli matrices with the factor $i$ absorbed) obey
+
+$$
+[\tilde\sigma_i,\tilde\sigma_j]=2i\varepsilon_{ijk}\tilde\sigma_k,
+\qquad
+\{\tilde\sigma_i,\tilde\sigma_j\}=2\delta_{ij}e_t.
+$$
+
+The commutator closes on the Pauli directions; the anticommutator gives the central element. This is the finite-dimensional algebra that the promotion produces in the qubit shadow. The ordering is fixed by the commutator: $\tilde\sigma_i\tilde\sigma_j$ and $\tilde\sigma_j\tilde\sigma_i$ differ by $2i\varepsilon_{ijk}\tilde\sigma_k$, and that difference is the quantum correction.
+
+**The uncertainty relation.** For any two observables the Cauchy–Schwarz inequality gives
+
+$$
+\Delta A\,\Delta B\ge\tfrac12\lvert\langle[\hat A,\hat B]\rangle\rvert.
+$$
+
+The bound is state-dependent through the expectation value; it vanishes for a state that is an eigenstate of one of the operators and is saturated by a suitable Gaussian or spin-coherent state. The inequality is a property of the promoted algebra and a state, not of the action alone.
+
+**The state on the promoted algebra.** A state is a positive normalised functional on the algebra. On the finite-dimensional factor it is represented by a density element
+
+$$
+\tilde\rho_\Psi=\tfrac12\left(e_t+i\vec s\cdot\vec e\right),
+\qquad 2\,\mathrm{Sc}(\tilde\rho_\Psi)=1,\quad \lvert\vec s\rvert\le1.
+$$
+
+The promotion supplies the algebra; the state supplies $\vec s$. The entropy
+
+$$
+S(\tilde\rho_\Psi)=-\operatorname{Tr}(\tilde\rho_\Psi\log\tilde\rho_\Psi)
+=-\sum_{\pm}\tfrac12(1\pm\lvert\vec s\rvert)\log\tfrac12(1\pm\lvert\vec s\rvert)
+$$
+
+is zero on the pure boundary and maximal at the centre. It is a functional of the state and is not derived from the commutator.
+
+**The flow.** The promoted Hamiltonian $\tilde H_\Psi$ generates
+
+$$
+\tilde\rho_\Psi(t)=\tilde U(t)\tilde\rho_\Psi(0)\tilde U(t)^{*},
+\qquad \tilde U(t)=e^{-it\tilde H_\Psi/\hbar}.
+$$
+
+The unitary congruence preserves the spectrum and therefore the entropy. It moves the Bloch vector by a rotation; the length of the vector is a constant of the flow. The Heisenberg picture is the adjoint derivation $i\hbar\dot{\hat A}=[\hat A,\hat H_\Psi]$.
+
+## What the Promotion Adds and What It Does Not
+
+**It adds the noncommutative algebra.** Before promotion the observables commute and the Peierls bracket is a classical Poisson structure. After promotion the observables are operators, ordering matters, and the commutator supplies the uncertainty relations and the deformation of the classical algebra.
+
+**It adds the representation space.** The Fock space, its modes and its two statistics are the representation on which the promoted algebra acts. For the finite-dimensional factor this space is the irreducible two-dimensional module of $M_2(\mathbb{C})$; the identification of that module with the qubit sector is the framework's.
+
+**It adds the generator of the flow.** The promoted Hamiltonian is an operator, and its exponential is the unitary acting on states. Without promotion there is no unitary flow and no quantum generator.
+
+**It does not add a state.** The Fock vacuum is a choice of representation; a thermal state is a free-energy stationary point; a general state is a preparation. The promotion does not select between them.
+
+**It does not add the entropy.** The entropy is defined once the algebra and a state are given. The commutator is the kinematic structure; the entropy is a functional on the state space of that structure. No algebraic manipulation of the commutator produces the logarithm in the von Neumann entropy.
+
+**It does not derive the finite-dimensional factor from the field.** The field promotion constructs a Fock space of modes; the finite-dimensional factor is the shadow obtained by truncating the mode content to one two-level mode. The truncation is the framework's identification, and its validity is a separate question from the promotion step.
+
+## Checks
+
+- The deformation $[\hat A,\hat B]=i\hbar\{\hat A,\hat B\}_P+O(\hbar^2)$ reduces to the classical bracket at $\hbar=0$.
+- The Pauli commutator $[\tilde\sigma_i,\tilde\sigma_j]=2i\varepsilon_{ijk}\tilde\sigma_k$ is antisymmetric and satisfies the Jacobi identity.
+- The density element $\tilde\rho_\Psi=\tfrac12(e_t+i\vec s\cdot\vec e)$ has trace one for every $\vec s$ and is positive for $\lvert\vec s\rvert\le1$.
+- The unitary congruence preserves the eigenvalues $\tfrac12(1\pm\lvert\vec s\rvert)$ and therefore the entropy; it rotates $\vec s$ without changing its length.
+- The Fock vacuum's two-point function is fixed by the mode expansion; it is not equal to an entropy and does not select a thermal state.
+
+## The Limits
+
+The promotion is stated as canonical quantisation at the Generic Model's level; it is not a derivation of quantum mechanics from classical mechanics, and it does not remove the need for a state. The finite-dimensional qubit check is a check of the algebra, not a construction of the field theory's Fock space. The identification $\mathbb{B}\cong M_2(\mathbb{C})$ and the truncation to the finite-dimensional factor are framework statements; the article cites them and does not prove them. The entropy and the thermal state belong to the informational sector; the promotion only supplies the algebra and the generator.
+
+## The Interpretations
+
+### I.18.f — Promotion Turns the Bracket Into a Commutator
+
+The Peierls bracket is the classical antisymmetric form determined by the action; promotion replaces it by the commutator with deformation parameter $\hbar$. The two agree at leading order and differ by the quantum correction. The commutator is the algebra of the promoted observables, not an additional dynamical law.
+
+### I.18.g — The Fock Space Is a Representation, Not a State
+
+The mode expansion and the two statistics give the Hilbert space on which the promoted algebra acts. The Fock vacuum is a vector in that space and a choice of representation, not a theorem that the system occupies it. A thermal or prepared state on the same algebra is equally allowed.
+
+### I.18.h — The State on the Promoted Algebra Is a Positive Functional
+
+The promotion supplies the algebra; the informational sector supplies the state as a positive normalised functional. On the qubit factor the state is $\tilde\rho_\Psi=\tfrac12(e_t+i\vec s\cdot\vec e)$ with $\lvert\vec s\rvert\le1$. The promotion does not fix $\vec s$; the preparation does.
+
+### I.18.i — Entropy Is Not Produced by the Commutator
+
+The commutator is a kinematic structure. The von Neumann entropy, the relative entropy and the mutual information are functionals of a state on that structure. No algebraic identity of the commutator yields the logarithm in the entropy; the state must be supplied first.
+
+### I.18.j — The Promoted Hamiltonian Generates a Unitary Congruence
+
+The promoted Hamiltonian is an operator, and its exponential acts on states by unitary congruence $\tilde\rho\mapsto\tilde U\tilde\rho\tilde U^{*}$. The congruence preserves the spectrum and the entropy and rotates the Bloch vector at fixed length. The generator is fixed by the action after promotion; the initial state is not.
+
+## Summary
+
+- Promotion replaces the Peierls bracket by a commutator $[\hat A,\hat B]=i\hbar\{\hat A,\hat B\}_P+O(\hbar^2)$ and realises the observables on a Fock space with bosonic or fermionic statistics.
+- The promoted Hamiltonian generates the unitary flow of the state; the Heisenberg picture is its adjoint derivation.
+- The state is a positive normalised functional on the promoted algebra; the promotion does not select it.
+- Entropy, relative entropy and mutual information are state functionals; they are not produced by the commutator.
+- The qubit factor is the irreducible two-dimensional module of the promoted Pauli algebra; the finite-dimensional identification is the framework's, cited rather than derived.
+- The finite-dimensional check confirms the Pauli algebra, unitarity, positivity and entropy, not a construction of the field Fock space.
 
 ## Status Ledger
 

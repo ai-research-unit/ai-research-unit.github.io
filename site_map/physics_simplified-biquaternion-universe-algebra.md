@@ -66,20 +66,6 @@
 
 <a href="../articles_physics_simplified/potency-the-n-norm-and-spectral-regularity-and-degeneracy_simplified.html">Potency, the N Norm and Spectral Regularity and Degeneracy: The Four Names and Their Physical Readings (simplified)</a>
 
-#### The sectors and the carriers
-
-<a href="../articles_physics_simplified/the-two-sectors-the-hermitian-split-and-the-four-bridges_simplified.html">The Two Sectors: The Hermitian Split and the Four Bridges (simplified)</a>
-
-<a href="../articles_physics_simplified/the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis_simplified.html">The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis (simplified)</a>
-
-<a href="../articles_physics_simplified/the-spin-zero-centre-subspace_simplified.html">Introduction to the Spin-Zero Centre Subspace (simplified)</a>
-
-<a href="../articles_physics_simplified/the-spin-half-spaces_simplified.html">The Spin-Half Spaces (simplified)</a>
-
-<a href="../articles_physics_simplified/the-spin-one-anti-hermitian-subspace_simplified.html">Introduction to the Spin-One Anti-Hermitian Subspace (simplified)</a>
-
-<a href="../articles_physics_simplified/rotor-spin-pair-and-carrier-a-survey-of-the-closure-block_simplified.html">Rotor, Spin, Pair and Carrier: A Survey of the Closure Block (simplified)</a>
-
 #### The operators
 
 <a href="../articles_physics_simplified/the-operators-of-the-algebra_simplified.html">The Operators of the Algebra (simplified)</a>
@@ -97,6 +83,92 @@
 <a href="../articles_physics_simplified/the-quadratic-map-and-the-singular-sets_simplified.html">The Quadratic Map and the Singular Sets (simplified)</a>
 
 <a href="../articles_physics_simplified/the-symplectic-form-and-the-biquaternion-norm-cone_simplified.html">The Symplectic Form and the Biquaternion Norm Cone (simplified)</a>
+
+### The Lorentz Transformation
+
+#### The transformation and the group
+
+<a href="../articles_physics_simplified/the-lorentz-transformation-as-a-biquaternionic-rotation_simplified.html">The Lorentz Transformation as a Biquaternionic Rotation (simplified)</a>
+
+<a href="../articles_physics_simplified/introduction-to-the-lorentz-group-in-biquaternionic-form_simplified.html">Introduction to the Lorentz Group in Biquaternionic Form (simplified)</a>
+
+<a href="../articles_physics_simplified/the-lorentz-group-in-biquaternionic-form-structure-and-representations_simplified.html">The Lorentz Group in Biquaternionic Form: Structure and Representations (simplified)</a>
+
+<a href="../articles_physics_simplified/the-group-of-unit-norm-biquaternions_simplified.html">The Group of Unit-Norm Biquaternions (simplified)</a>
+
+<a href="../articles_physics_simplified/the-two-actions-of-one-group-adjoint-and-congruence_simplified.html">The Two Actions of One Group: Adjoint and Congruence (simplified)</a>
+
+<a href="../articles_physics_simplified/the-two-sheeted-cover-and-the-topology-of-boosts_simplified.html">The Two-Sheeted Cover and the Topology of Boosts (simplified)</a>
+
+<a href="../articles_physics_simplified/the-isomorphisms-and-their-dimensions_simplified.html">The Isomorphisms and Their Dimensions (simplified)</a>
+
+<a href="../articles_physics_simplified/the-2x2-matrix-model_simplified.html">The $2\times2$ Matrix Model: Determinant and Trace, Two-to-One on the Group (simplified)</a>
+
+<a href="../articles_physics_simplified/the-lorentz-group-as-biquaternion-norm-automorphisms_simplified.html">The Lorentz Group as Biquaternion Norm Automorphisms (simplified)</a>
+
+#### The generators
+
+<a href="../articles_physics_simplified/the-six-generators-and-their-commutators_simplified.html">The Six Generators and Their Commutators (simplified)</a>
+
+<a href="../articles_physics_simplified/the-two-commuting-complex-triples_simplified.html">The Two Commuting Complex Triples (simplified)</a>
+
+<a href="../articles_physics_simplified/the-two-casimirs-of-the-lorentz-algebra_simplified.html">The Two Casimirs of the Lorentz Algebra (simplified)</a>
+
+<a href="../articles_physics_simplified/the-cartan-subalgebra-the-roots-and-the-three-real-forms_simplified.html">The Cartan Subalgebra, the Roots and the Three Real Forms (simplified)</a>
+
+<a href="../articles_physics_simplified/the-exponential-map-from-algebra-to-group_simplified.html">The Exponential Map from Algebra to Group (simplified)</a>
+
+<a href="../articles_physics_simplified/similitudes-between-biquaternion-rotors-and-hamiltonian-flow_simplified.html">Similitudes Between Biquaternion Rotors and Hamiltonian Flow (simplified)</a>
+
+#### The decompositions and the kinds of transformation
+
+<a href="../articles_physics_simplified/the-cartan-decomposition-every-lorentz-transformation-as-a-boost-and-a-rotation_simplified.html">The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation (simplified)</a>
+
+<a href="../articles_physics_simplified/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined_simplified.html">The Spectrum of a Lorentz Rotor: What Two Eigenvalues Leave Undetermined (simplified)</a>
+
+<a href="../articles_physics_simplified/boosts-and-rotations-commute-on-collinear-axes_simplified.html">Boosts and Rotations Commute on Collinear Axes: The Normal Transformations (simplified)</a>
+
+<a href="../articles_physics_simplified/composition-of-two-boosts-the-commutator-table-and-non-additivity_simplified.html">Composition of Two Boosts: The Commutator Table and Non-Additivity (simplified)</a>
+
+<a href="../articles_physics_simplified/the-wigner-angle-of-two-boosts_simplified.html">The Wigner Angle of Two Boosts: Closed Form, Axis and Composition (simplified)</a>
+
+<a href="../articles_physics_simplified/the-four-kinds-of-frame-transformation_simplified.html">The Four Kinds of Frame Transformation (simplified)</a>
+
+#### The representations
+
+<a href="../articles_physics_simplified/the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form_simplified.html">The Spinor Representation of the Lorentz Group in Biquaternionic Form (simplified)</a>
+
+<a href="../articles_physics_simplified/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action_simplified.html">The Spinor Module in Biquaternionic Form and Its Lorentz Action (simplified)</a>
+
+<a href="../articles_physics_simplified/the-majorana-representation-in-biquaternionic-form_simplified.html">The Majorana Representation in Biquaternionic Form (simplified)</a>
+
+<a href="../articles_physics_simplified/the-self-dual-and-anti-self-dual-split-spin-1-from-the-bivector-plane_simplified.html">The Self-Dual and Anti-Self-Dual Split: Spin 1 from the Bivector Plane (simplified)</a>
+
+<a href="../articles_physics_simplified/p-t-and-the-representation-labels_simplified.html">$P$, $T$ and the Representation Labels (simplified)</a>
+
+<a href="../articles_physics_simplified/the-finite-dimensional-representations-and-their-unitarity-defect_simplified.html">The Finite-Dimensional Representations and Their Unitarity Defect (simplified)</a>
+
+<a href="../articles_physics_simplified/the-principal-series-and-the-complementary-series_simplified.html">The Principal Series and the Complementary Series (simplified)</a>
+
+#### The larger groups
+
+<a href="../articles_physics_simplified/the-conformal-group-in-biquaternionic-form_simplified.html">The Conformal Group in Biquaternionic Form (simplified)</a>
+
+<a href="../articles_physics_simplified/the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate_simplified.html">The SO(4) Route to the Euclidean Frame: An Alternative to the Imaginary Time Coordinate (simplified)</a>
+
+### The sectors and the carriers
+
+<a href="../articles_physics_simplified/the-two-sectors-the-hermitian-split-and-the-four-bridges_simplified.html">The Two Sectors: The Hermitian Split and the Four Bridges (simplified)</a>
+
+<a href="../articles_physics_simplified/the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis_simplified.html">The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis (simplified)</a>
+
+<a href="../articles_physics_simplified/the-spin-zero-centre-subspace_simplified.html">Introduction to the Spin-Zero Centre Subspace (simplified)</a>
+
+<a href="../articles_physics_simplified/the-spin-half-spaces_simplified.html">The Spin-Half Spaces (simplified)</a>
+
+<a href="../articles_physics_simplified/the-spin-one-anti-hermitian-subspace_simplified.html">Introduction to the Spin-One Anti-Hermitian Subspace (simplified)</a>
+
+<a href="../articles_physics_simplified/rotor-spin-pair-and-carrier-a-survey-of-the-closure-block_simplified.html">Rotor, Spin, Pair and Carrier: A Survey of the Closure Block (simplified)</a>
 
 ### Biquaternion Universe Algebra in the Material Sector
 

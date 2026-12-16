@@ -22,11 +22,11 @@
 <a href="articles_physics/the-quantum-relativity-tension-and-the-biquaternion-framework.html">The Quantum–Relativity Tension and the Biquaternion Framework</a>
 <!-- Quantum mechanics and relativity are the two foundational theories of the twentieth century, and they do not sit comfortably together. Each is extraordinarily successful in its own domain. Neither, in its standard formulation, contains the other. The difficulties that appear when the two are combined are not technical details of calculation; they are structural, and they concern what the basic objects of the two theories are. -->
 
-<a href="articles_physics/relativity-in-biquaternionic-form.html">Relativity in Biquaternionic Form</a>
-<!-- The kinematics of a frame change is one conjugation in one algebra. The minus sign of the Minkowski interval is the square of the scalar imaginary. The Lorentz group is the group of unit-norm elements. The four-vectors are the anti-Hermitian elements, and their invariants are norms. Every one of these statements is a reading of the multiplication, not an added structure. -->
-
 <a href="articles_physics/quantum-physics-in-biquaternionic-form.html">Quantum Physics in Biquaternionic Form</a>
 <!-- Standard quantum physics presents its subject in a conventional form: states are density matrices on a complex Hilbert space, observables are Hermitian operators, dynamics is $*$-unitary, and measurement is projective. Its structural requirements, written as ten items a comprehensive quantum theory must satisfy, are the yardstick this article is measured against: a reformulation must reproduce all ten, or explain why one is not needed, or replace it with something structurally better. §*Application of the Ten-Point Checklist* is that accounting. -->
+
+<a href="articles_physics/relativity-in-biquaternionic-form.html">Relativity in Biquaternionic Form</a>
+<!-- The kinematics of a frame change is one conjugation in one algebra. The minus sign of the Minkowski interval is the square of the scalar imaginary. The Lorentz group is the group of unit-norm elements. The four-vectors are the anti-Hermitian elements, and their invariants are norms. Every one of these statements is a reading of the multiplication, not an added structure. -->
 
 <a href="articles_physics/the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory.html">The Biquaternion Universe as an Improvement of the Quaternionic Quantum Theory</a>
 <!-- Between 1962 and the end of the twentieth century a sustained attempt was made to build quantum theory on the quaternion algebra. The attempt produced a complete formalism with a name and a literature of its own. It is called quaternionic quantum theory; it was founded by David Finkelstein, Josef Jauch, Samuel Schiminovich and David Speiser in 1962, and it was developed to full length by Stephen Adler in 1995. This article is about that theory, and about what the biquaternion universe of this corpus does with it. -->
@@ -124,7 +124,7 @@
 <!-- The rule. A concept is used in this corpus only when two conditions hold together. It must be consistent with mathematics. And no result of experiment may contradict it. A concept that fails either condition is left out here. -->
 ## Biquaternion Universe Algebra
 
-<!-- **The physical reading of the algebra, before any group action, any dynamics and any quantum postulate.** The category carries the element, its displays, its idempotents and modules, its products and forms, its two ledgers, its four spectral strata, its sectors and carriers, its operators and its analysis — and, in the material sector, the spectral strata of the material slice and the four material-sector readings, which are algebraic classifications of the spectrum and not dynamics. The informational-sector spectral strata and the Lorentz group on both sectors belong to *Biquaternion Universe Quantum Physics* and *Biquaternion Universe Relativity*; the operational core, the state space, the Born weight and the channels belong to *Biquaternion Universe Quantum Physics*. -->
+<!-- **The physical reading of the algebra, before any dynamics and any quantum postulate.** The category carries the element, its displays, its idempotents and modules, its products and forms, its two ledgers, its four spectral strata, the Lorentz transformation (the rotor, the group of unit-norm elements, the generators, the decompositions, the representations and the larger groups), its sectors and carriers with the three spins, its operators and its analysis — and, in the material sector, the spectral strata of the material slice and the four material-sector readings, which are algebraic classifications of the spectrum and not dynamics. The informational-sector spectral strata belong to *Biquaternion Universe Quantum Physics*; the operational core, the state space, the Born weight and the channels belong there as well; the Lorentz transformation read on the material and on the informational sector belongs to *Biquaternion Universe Relativity*. -->
 
 ### The Biquaternion Universe and Its Objects
 
@@ -214,25 +214,6 @@
 <a href="articles_physics/potency-the-n-norm-and-spectral-regularity-and-degeneracy.html">Potency, the N Norm and Spectral Regularity and Degeneracy: The Four Names and Their Physical Readings</a>
 <!-- potency, the N norm and spectral regularity and degeneracy: the three shapes, the test on a scaled element, the four normal forms, the disjointness, the two evaluations, the two real slices; the four names as the mathematical reading of the four physical regimes. -->
 
-#### The sectors and the carriers
-
-<a href="articles_physics/the-two-sectors-the-hermitian-split-and-the-four-bridges.html">The Two Sectors: The Hermitian Split and the Four Bridges</a>
-<!-- the remarkable subspaces against the four general products, the forms and the norms, and the polar decomposition against the subspaces; read as the two sectors that are two geometries, the four bridges that are the four ways an element crosses, and the anti-isometry of the two sectors. -->
-
-<a href="articles_physics/the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis.html">The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis</a>
-<!-- The algebra is cut twice. The first cut is the sector split into the eigenspaces of Hermitian conjugation, four real dimensions against four. The second cut is a Peirce split by an idempotent and its complement, four corners of two real dimensions each. Each cut is standard and each is owned by an article. What no article owns is the pair: the two cuts are not independent, and their intersection is fixed. -->
-
-<a href="articles_physics/the-spin-zero-centre-subspace.html">Introduction to the Spin-Zero Centre Subspace</a>
-<!-- introduction to the spin-zero centre subspace, and its N norm, its spectrum and its sectors; read as the fixed line that is the carrier and the complex line that is the closure, the amplitude as one complex number per event, the phase as the one degree of freedom the closure adds, the single real weight with its multiplicity two, and the two sectors the carrier meets against the two it cannot. -->
-
-<a href="articles_physics/the-spin-half-spaces.html">The Spin-Half Spaces</a>
-<!-- introduction to the spin-half bispinor spaces, spinors and Dirac spinors, the N norm, the spectrum and the sectors; read as the spinor plane that is the carrier, and the spinor space and then the bispinor space that are its two closures, the axis that is a frame and not a datum, the two ideals that are the two chiralities, the vanishing norm of a single value and the mass as the pairing of the two, the half-integer spectrum and the exceptional point. -->
-
-<a href="articles_physics/the-spin-one-anti-hermitian-subspace.html">Introduction to the Spin-One Anti-Hermitian Subspace</a>
-<!-- introduction to the spin-one anti-hermitian subspace, and its N norm, its spectrum and its sectors; read as the vector part that is the carrier and the anti-Hermitian space, called the material sector, that is its closure, the extra direction that is the generator and not the identity, the four-vector, the interval with its signs and its null set, the integer weights, and the one carrier that reaches the region of mass in motion. -->
-
-<a href="articles_physics/rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html">Rotor, Spin, Pair and Carrier: A Survey of the Closure Block</a>
-<!-- the rotor and the pair that give the three spins, then the carriers and the closures: the fixed line, the spinor plane and the vector part under the trivial action, left multiplication and the conjugation, the four closure rules, the criterion of the weight string, three and no more; read as the three numbers 1, 2 and 3 with the identity $2s+1=\dim$, the two repairs of the passage from a carrier to a subspace, and the factor of two between the two spectra. -->
 #### The operators
 
 <a href="articles_physics/the-operators-of-the-algebra.html">The Operators of the Algebra</a>
@@ -256,90 +237,6 @@
 
 <a href="articles_physics/the-symplectic-form-and-the-biquaternion-norm-cone.html">The Symplectic Form and the Biquaternion Norm Cone</a>
 <!-- the standard symplectic structure; the Hermitian pairing of the phase-space biquaternion; the symplectic potential and the biquaternion two-form; the biquaternion norm and its cone; the coadjoint orbit and the biquaternion-norm level sets; Darboux coordinates and the canonical frame. -->
-
-### Biquaternion Universe Algebra in the Material Sector
-
-#### The Element and the Conjugations in the Material Sector
-
-<a href="articles_physics/the-element-and-the-conjugations-in-the-material-sector.html">The Element and the Conjugations in the Material Sector</a>
-<!-- The anti-Hermitian slice as a four-real-dimensional space, the Klein group of conjugations, the fixed sets, the additive imaginary scalar and the multiplicative interval. -->
-
-#### The Forms, the Norms and the Mass Shell in the Material Sector
-
-<a href="articles_physics/the-forms-the-norms-and-the-mass-shell-in-the-material-sector.html">The Forms, the Norms and the Mass Shell in the Material Sector</a>
-<!-- The four forms restricted to the slice collapse to P, H and the signs of N; the mass shell as the level set N = -m^2 and the scalar part as the energy ledger. -->
-
-#### The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector
-
-<a href="articles_physics/the-carriers-the-operators-and-the-zero-divisor-cone-in-the-material-sector.html">The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector</a>
-<!-- The scalar line and the spin-one carrier, the two-sided congruence by a unit-norm rotor, and the zero-divisor cone read as the light cone. -->
-
-#### The Analysis, the Transform and the Singular Sets in the Material Sector
-
-<a href="articles_physics/the-analysis-the-transform-and-the-singular-sets-in-the-material-sector.html">The Analysis, the Transform and the Singular Sets in the Material Sector</a>
-<!-- The two-sided derivative and the d'Alembertian, the transform by carriers, the singular set of the quadratic map and the symplectic form. -->
-
-#### The Spectral Strata and the N Norm in the Material Sector
-
-<a href="articles_physics/introduction-to-the-spectral-strata-and-the-n-norm-in-the-material-sector.html">Introduction to the Spectral Strata and the N Norm in the Material Sector</a>
-<!-- The two predicates N and B^2, the four cells of dimensions 4, 1, 3, 0, and the map to the informational slice. -->
-
-<a href="articles_physics/the-n-regular-spectrally-regular-stratum-in-the-material-sector-mass-in-motion.html">The N-Regular, spectrally regular stratum in the Material Sector: Mass in Motion</a>
-<!-- The cell N != 0 and B^2 != 0: the timelike and spacelike branches, the Doppler pair and the mass of a sum of two null momenta. -->
-
-<a href="articles_physics/the-n-regular-spectrally-degenerate-stratum-in-the-material-sector-mass-at-rest.html">The N-Regular, spectrally degenerate stratum in the Material Sector: Mass at Rest</a>
-<!-- The cell N != 0 and B^2 = 0: the punctured scalar line and the double eigenvalue. -->
-
-<a href="articles_physics/the-n-degenerate-spectrally-regular-stratum-in-the-material-sector-massless-in-motion.html">The N-Degenerate, spectrally regular stratum in the Material Sector: Massless in Motion</a>
-<!-- The cell N = 0 and B^2 != 0: the light cone without its apex, energy and direction. -->
-
-<a href="articles_physics/the-n-degenerate-spectrally-degenerate-stratum-in-the-material-sector-the-vacuum.html">The N-Degenerate, spectrally degenerate stratum in the Material Sector: The Vacuum</a>
-<!-- The cell N = 0 and B^2 = 0: the origin alone. -->
-
-
-### Biquaternion Universe Algebra in the Informational Sector
-
-#### The Element and the Conjugations in the Informational Sector
-
-<a href="articles_physics/the-element-and-the-conjugations-in-the-informational-sector.html">The Element and the Conjugations in the Informational Sector</a>
-<!-- The Hermitian slice as a four-real-dimensional space, the collapsed group of conjugations, the real scalar normalisation and the indefinite purity. -->
-
-#### The Forms, the Norms and the State Slice in the Informational Sector
-
-<a href="articles_physics/the-forms-the-norms-and-the-state-slice-in-the-informational-sector.html">The Forms, the Norms and the State Slice in the Informational Sector</a>
-<!-- The four forms restricted to the slice collapse to H and the signs of N; N as purity and linear entropy on the state slice 2 Sc = 1. -->
-
-#### The Carriers, the Operators and the Zero-Divisor Cone in the Informational Sector
-
-<a href="articles_physics/the-carriers-the-operators-and-the-zero-divisor-cone-in-the-informational-sector.html">The Carriers, the Operators and the Zero-Divisor Cone in the Informational Sector</a>
-<!-- The null spin-half plane of a Hermitian idempotent, the congruence by a Hermitian rotor and the cone meeting the state slice in the pure states. -->
-
-#### The Analysis, the Transform and the Singular Sets in the Informational Sector
-
-<a href="articles_physics/the-analysis-the-transform-and-the-singular-sets-in-the-informational-sector.html">The Analysis, the Transform and the Singular Sets in the Informational Sector</a>
-<!-- The derivative on the Hermitian slice, the transform by carriers, the singular set of the quadratic map and the symplectic form. -->
-
-#### The Spectral Strata and the N Norm in the Informational Sector
-
-<a href="articles_physics/introduction-to-the-spectral-strata-and-the-n-norm-in-the-informational-sector.html">Introduction to the Spectral Strata and the N Norm in the Informational Sector</a>
-<!-- The two predicates N and B^2 on the Hermitian slice, the four cells and the map to the material slice. -->
-
-<a href="articles_physics/the-n-regular-spectrally-regular-stratum-in-the-informational-sector-mixed-and-polarised-states.html">The N-Regular, spectrally regular stratum in the Informational Sector: Mixed and Polarised States</a>
-<!-- The cell N != 0 and B^2 != 0: the interior of the Bloch ball away from the centre. -->
-
-<a href="articles_physics/the-n-regular-spectrally-degenerate-stratum-in-the-informational-sector-the-maximally-mixed-state.html">The N-Regular, spectrally degenerate stratum in the Informational Sector: The Maximally Mixed State</a>
-<!-- The cell N != 0 and B^2 = 0: the centre of the Bloch ball alone. -->
-
-<a href="articles_physics/the-n-degenerate-spectrally-regular-stratum-in-the-informational-sector-pure-states.html">The N-Degenerate, spectrally regular stratum in the Informational Sector: Pure States</a>
-<!-- The cell N = 0 and B^2 != 0: the pure-state sphere. -->
-
-<a href="articles_physics/the-n-degenerate-spectrally-degenerate-stratum-in-the-informational-sector-the-zero-element.html">The N-Degenerate, spectrally degenerate stratum in the Informational Sector: The Zero Element</a>
-<!-- The cell N = 0 and B^2 = 0: the zero element alone. -->
-
-
-## Biquaternion Universe Relativity
-
-<!-- **The Lorentz group and its kinematics.** The category carries the general Lorentz transformation — the group, its generators, the decompositions, the representations and the larger groups — and the same transformation read on the material sector: the arena and its shell, the objects on the arena, the observer's frame and measurements, what the group classifies, the motion and the exercises. The algebra the transformation acts on is *Biquaternion Universe Algebra*; the informational-sector reading is carried here in its own section, *The Lorentz Transformation on the Informational Sector*. -->
 
 ### The Lorentz Transformation
 
@@ -442,123 +339,108 @@
 <a href="articles_physics/the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate.html">The SO(4) Route to the Euclidean Frame: An Alternative to the Imaginary Time Coordinate</a>
 <!-- The corpus sets its frame with a complex coordinate. In the $\mathbb{B}$ frame the four coefficients of an element are $Q_{\imath}\in\mathbb{C}$, the interval is A second route reaches the same form and never introduces an $i$. It takes the real four-dimensional rotation group as fundamental: the arena is $\mathbb{R}^4$ with the positive-definite metric, the symmetry is -->
 
-### The Lorentz Transformation on the Material Sector
+### The sectors and the carriers
 
-#### The arena and its shell
+<a href="articles_physics/the-two-sectors-the-hermitian-split-and-the-four-bridges.html">The Two Sectors: The Hermitian Split and the Four Bridges</a>
+<!-- the remarkable subspaces against the four general products, the forms and the norms, and the polar decomposition against the subspaces; read as the two sectors that are two geometries, the four bridges that are the four ways an element crosses, and the anti-isometry of the two sectors. -->
 
-<a href="articles_physics/paravectors-and-the-geometry-of-spacetime.html">Paravectors and the Geometry of Spacetime</a>
-<!-- The biquaternion algebra is, as a real algebra, the algebra of physical space: the real algebra $\mathrm{Cl}_{3,0}$, which is also $M_2(\mathbb{C})$. The corpus records the identification, but it works throughout in the material sector $\mathbb{B}_{\Phi}$, whose time coordinate is the imaginary $i r'_t$. This article works instead in the paravectors of the algebra of physical space: the four-dimensional real space spanned by the scalar $e_t$ and the three positive-definite generators. -->
+<a href="articles_physics/the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis.html">The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis</a>
+<!-- The algebra is cut twice. The first cut is the sector split into the eigenspaces of Hermitian conjugation, four real dimensions against four. The second cut is a Peirce split by an idempotent and its complement, four corners of two real dimensions each. Each cut is standard and each is owned by an article. What no article owns is the pair: the two cuts are not independent, and their intersection is fixed. -->
 
-<a href="articles_physics/four-vectors-and-the-interval.html">Four-Vectors and the Interval</a>
-<!-- the material sector as the home of the four-vector: the interval, the Lorentz action by rotor conjugation, the commutator as twice the cross product, and the spectral reading of a four-vector as a Doppler pair with its invariant product and its branch declared. -->
+<a href="articles_physics/the-spin-zero-centre-subspace.html">Introduction to the Spin-Zero Centre Subspace</a>
+<!-- introduction to the spin-zero centre subspace, and its N norm, its spectrum and its sectors; read as the fixed line that is the carrier and the complex line that is the closure, the amplitude as one complex number per event, the phase as the one degree of freedom the closure adds, the single real weight with its multiplicity two, and the two sectors the carrier meets against the two it cannot. -->
 
-<a href="articles_physics/causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form.html">Causality and the Light Cone as an Information Barrier in Biquaternionic Form</a>
-<!-- events, displacements and the causal order; the light cone as the zero-divisor cone; the barrier that $SU(2)$ preserves; transitivity and antisymmetry of the causal order; the relative-velocity barrier; the rapidity barrier and its domain; the cone as the characteristic cone of the wave operator. -->
+<a href="articles_physics/the-spin-half-spaces.html">The Spin-Half Spaces</a>
+<!-- introduction to the spin-half bispinor spaces, spinors and Dirac spinors, the N norm, the spectrum and the sectors; read as the spinor plane that is the carrier, and the spinor space and then the bispinor space that are its two closures, the axis that is a frame and not a datum, the two ideals that are the two chiralities, the vanishing norm of a single value and the mass as the pairing of the two, the half-integer spectrum and the exceptional point. -->
 
-<a href="articles_physics/the-invariant-measure-on-the-mass-shell.html">The Invariant Measure on the Mass Shell</a>
-<!-- $d^{3}p/(2E)$ as the measure the group leaves alone; the proof from the Jacobian of a boost; the four-dimensional form $\delta(N+m^{2}c^{2})\theta(p^{0})d^{4}p$; the phase space of one particle and its invariance; where the corpus assumes the measure and never states it. -->
+<a href="articles_physics/the-spin-one-anti-hermitian-subspace.html">Introduction to the Spin-One Anti-Hermitian Subspace</a>
+<!-- introduction to the spin-one anti-hermitian subspace, and its N norm, its spectrum and its sectors; read as the vector part that is the carrier and the anti-Hermitian space, called the material sector, that is its closure, the extra direction that is the generator and not the identity, the four-vector, the interval with its signs and its null set, the integer weights, and the one carrier that reaches the region of mass in motion. -->
 
-#### The objects on the arena
+<a href="articles_physics/rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html">Rotor, Spin, Pair and Carrier: A Survey of the Closure Block</a>
+<!-- the rotor and the pair that give the three spins, then the carriers and the closures: the fixed line, the spinor plane and the vector part under the trivial action, left multiplication and the conjugation, the four closure rules, the criterion of the weight string, three and no more; read as the three numbers 1, 2 and 3 with the identity $2s+1=\dim$, the two repairs of the passage from a carrier to a subspace, and the factor of two between the two spectra. -->
+### Biquaternion Universe Algebra in the Material Sector
 
-<a href="articles_physics/the-field-strength-as-the-sum-of-two-self-dual-halves.html">The Field Strength as the Sum of Two Self-Dual Halves: $(1,0)\oplus(0,1)$</a>
-<!-- the potential as $(\tfrac12,\tfrac12)$ and the field strength as the sum of the two self-dual triples; the transformation of each; the representative shift $\tilde A\mapsto\tilde A+\tilde\nabla\chi$ and what the group does to it; the potential as a connection and the field strength as its curvature; why the $(1,0)\oplus(0,1)$ carrier is invariant under the shift and the $(\tfrac12,\tfrac12)$ carrier is not. -->
+#### The Element and the Conjugations in the Material Sector
 
-<a href="articles_physics/the-dirac-pair-and-the-mass-term.html">The Dirac Pair and the Mass Term</a>
-<!-- the Dirac field as $(\tfrac12,0)\oplus(0,\tfrac12)$; the mass term as the only term that couples the two halves; why parity forces the pair and forbids a single massive Weyl field; the gamma matrices as the intertwiners between the $(\tfrac12,\tfrac12)$ momentum carrier and the spinor carrier; the equation itself handed to *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*. -->
-#### The observer's frame
+<a href="articles_physics/the-element-and-the-conjugations-in-the-material-sector.html">The Element and the Conjugations in the Material Sector</a>
+<!-- The anti-Hermitian slice as a four-real-dimensional space, the Klein group of conjugations, the fixed sets, the additive imaginary scalar and the multiplicative interval. -->
 
-<a href="articles_physics/velocity-space-as-hyperbolic-geometry-in-biquaternionic-form.html">Velocity Space as Hyperbolic Geometry in Biquaternionic Form</a>
-<!-- the four-velocity hyperboloid and its Riemannian metric; the Weierstrass coordinates and the rapidity as geodesic distance; the Beltrami–Klein metric of velocity space; the relative velocity as a Cayley–Klein distance; the addition of velocities as hyperbolic trigonometry and the Sommerfeld spherical representation on a sphere of imaginary radius; the Wigner rotation as the curvature of the boost connection, its angle equal to the hyperbolic area of the rapidity triangle with the Euclidean area as the leading term; the light cone as the boundary at infinity and the zero divisors as the ideal points; the two sectors. -->
+#### The Forms, the Norms and the Mass Shell in the Material Sector
 
-<a href="articles_physics/aberration-and-the-sky-the-boost-as-a-mobius-flow.html">Aberration and the Sky: The Boost as a Möbius Flow</a>
-<!-- the boost acting on the sphere of null directions; the two fixed points and the circles carried to circles; the aberration formula as that flow; the three kinds read on the sky; why the sky is the spinor projective line and the boost a fractional linear map on it; the cross-ratio check. -->
+<a href="articles_physics/the-forms-the-norms-and-the-mass-shell-in-the-material-sector.html">The Forms, the Norms and the Mass Shell in the Material Sector</a>
+<!-- The four forms restricted to the slice collapse to P, H and the signs of N; the mass shell as the level set N = -m^2 and the scalar part as the energy ledger. -->
 
-<a href="articles_physics/the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase.html">The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase</a>
-<!-- A massless element of the framework is an element of zero biquaternion norm, and its direction is the only datum its norm does not remove. The set of those directions is an object with a name and a long history in the relativity of the null cone: the celestial sphere. This article gathers the sphere, describes the two values it carries, and records the interpretation that a massless element is a point of the celestial sphere together with a phase. -->
-#### The observer's measurements
+#### The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector
 
-<a href="articles_physics/the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form.html">The Relativistic Exchange of Information and Clock Synchronisation in Biquaternionic Form</a>
-<!-- signals as null displacements; clocks and proper time; the radar method and Einstein synchronisation; the $k$-factor and the exchange of frequency; synchronising a moving frame; clock transport and the twin effect; non-transitivity and the Sagnac effect. -->
+<a href="articles_physics/the-carriers-the-operators-and-the-zero-divisor-cone-in-the-material-sector.html">The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector</a>
+<!-- The scalar line and the spin-one carrier, the two-sided congruence by a unit-norm rotor, and the zero-divisor cone read as the light cone. -->
 
-<a href="articles_physics/relational-time-from-the-sector-exchange-the-material-and-informational-clocks.html">Relational Time from the Sector Exchange: The Material and Informational Clocks</a>
-<!-- the two times in one central plane; the exchange as a quarter turn; the clock hand and its two projections; reference, period, arrow and rate; the relational reading; global and local clocks; the problem of time. -->
+#### The Analysis, the Transform and the Singular Sets in the Material Sector
 
-<a href="articles_physics/length-contraction-and-time-dilation-projections-not-deformations.html">Length Contraction and Time Dilation: Projections, Not Deformations</a>
-<!-- a rod as a pair of worldlines and a clock as a pair of events; the congruence carrying them; the contraction as the ratio of two cross-sections and not a change of the object; the two measurements that must not be conflated, the simultaneous endpoints and the passing endpoints; the table for $\beta=0.6$ and $\beta=0.8$. -->
-#### What the group classifies
+<a href="articles_physics/the-analysis-the-transform-and-the-singular-sets-in-the-material-sector.html">The Analysis, the Transform and the Singular Sets in the Material Sector</a>
+<!-- The two-sided derivative and the d'Alembertian, the transform by carriers, the singular set of the quadratic map and the symplectic form. -->
 
-<a href="articles_physics/the-poincare-group-and-the-biquaternion-frame.html">The Poincaré Group and the Biquaternion Frame</a>
-<!-- the homogeneous part recalled; pairs and the group law; translation is not a rotation; the semidirect structure; a composition checked directly; the frame reading; what the frame captures and what it does not. -->
+#### The Spectral Strata and the N Norm in the Material Sector
 
-<a href="articles_physics/wigners-classification-two-casimirs-three-orbits.html">Wigner's Classification: Two Casimirs, Three Orbits</a>
-<!-- the two Casimir operators $P^{2}$ and $W^{2}$; the three orbits $P^{2}>0$, $P^{2}=0$, $P^{2}<0$; mass as the orbit and spin as the little-group label; the part the corpus proves separated from the part it imports from the unitary representation theory of the little groups; the honest statement that the finite carriers $(1,0)$, $(0,1)$, $(\tfrac12,\tfrac12)$ are not Wigner modules, and instead which finite carrier builds a field over which orbit; the spacelike orbit as a closing subsection, with $\mathrm{SU}(1,1)$ and the disclaimer that no tachyon is observed. -->
+<a href="articles_physics/introduction-to-the-spectral-strata-and-the-n-norm-in-the-material-sector.html">Introduction to the Spectral Strata and the N Norm in the Material Sector</a>
+<!-- The two predicates N and B^2, the four cells of dimensions 4, 1, 3, 0, and the map to the informational slice. -->
 
-<a href="articles_physics/the-little-group-of-a-massive-particle-su2.html">The Little Group of a Massive Particle: $\mathrm{SU}(2)$</a>
-<!-- the rest frame as the orbit representative; the stabiliser $\mathrm{SU}(2)$; the spin label as the weight and the count $2s+1$ per momentum; the boost as the transport from the rest frame to a general momentum; the Wigner rotation as the failure of that transport to be a homomorphism; the check on two boost compositions. -->
+<a href="articles_physics/the-n-regular-spectrally-regular-stratum-in-the-material-sector-mass-in-motion.html">The N-Regular, spectrally regular stratum in the Material Sector: Mass in Motion</a>
+<!-- The cell N != 0 and B^2 != 0: the timelike and spacelike branches, the Doppler pair and the mass of a sum of two null momenta. -->
 
-<a href="articles_physics/the-little-group-of-a-null-momentum-e2.html">The Little Group of a Null Momentum: $E(2)$</a>
-<!-- the stabiliser $ISO(2)$ of a null momentum and its $\mathrm{U}(1)$ part; the two null translations and the proof that they act trivially on a finite-helicity state; the helicity as the weight; the continuous-spin case and what it would require; the boundary with *Helicity in Biquaternionic Form*, which treats the label and not the group. -->
-#### The motion
+<a href="articles_physics/the-n-regular-spectrally-degenerate-stratum-in-the-material-sector-mass-at-rest.html">The N-Regular, spectrally degenerate stratum in the Material Sector: Mass at Rest</a>
+<!-- The cell N != 0 and B^2 = 0: the punctured scalar line and the double eigenvalue. -->
 
-<a href="articles_physics/relativistic-mechanics-in-biquaternionic-form.html">Relativistic Mechanics in Biquaternionic Form</a>
-<!-- the four-position; the invariant interval; the four-velocity; the four-momentum; the mass-shell relation; the four-force; the action; the conserved current; the Klein–Gordon equation; the Dirac equation. -->
+<a href="articles_physics/the-n-degenerate-spectrally-regular-stratum-in-the-material-sector-massless-in-motion.html">The N-Degenerate, spectrally regular stratum in the Material Sector: Massless in Motion</a>
+<!-- The cell N = 0 and B^2 != 0: the light cone without its apex, energy and direction. -->
 
-<a href="articles_physics/the-non-relativistic-limit-of-relativistic-mechanics-in-biquaternionic-form.html">The Non-Relativistic Limit of Relativistic Mechanics in Biquaternionic Form</a>
-<!-- Relativistic mechanics in biquaternion form rests on one element and one constraint. The element is the four-velocity, $\tilde V_{\Phi}=\cosh\theta_{\mathrm{rap}}\left(i\,e_{t}+\vec v\right)$, a biquaternion of the material sector. The constraint is its norm, $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$, the same for every particle and in every frame. The four-momentum, the four-wave-number, the four-current and the potential of one charge are that element multiplied by a scale. -->
+<a href="articles_physics/the-n-degenerate-spectrally-degenerate-stratum-in-the-material-sector-the-vacuum.html">The N-Degenerate, spectrally degenerate stratum in the Material Sector: The Vacuum</a>
+<!-- The cell N = 0 and B^2 = 0: the origin alone. -->
 
-<a href="articles_physics/the-relativistic-two-body-problem-in-biquaternionic-form.html">The Relativistic Two-Body Problem in Biquaternionic Form</a>
-<!-- the two four-momenta in the material sector; the total four-momentum and its norm; conservation in the biquaternion formulation; the centre-of-momentum frame; the relative four-velocity and rapidity; the invariant mass of the pair; the decay configuration; reduction to the effective one-body problem; the non-relativistic limit; the Breit equation and the Dirac–Coulomb–Breit Hamiltonian; the Breit–Pauli terms and the synchronisation convention. -->
 
-<a href="articles_physics/the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time.html">The Eigenspinor: The Lorentz Rotor as a Function of Proper Time</a>
-<!-- the eigenspinor as the rotor carrying the rest frame to the laboratory, with the four-momentum its quadratic product; the two representatives and the one-sided spinor law; the linear evolution $d\tilde U/d\tau=\tfrac12\tilde\Omega\tilde U$ and the identity $d\tilde P_{\Phi}/d\tau=P_{\mathbb{B}_{\Phi}}(\tilde\Omega\tilde P_{\Phi})$; the norm condition on the rate; the field identification $\tilde\Omega=-(q/m)\tilde F^\dagger$, recovering the Lorentz four-force and agreeing with the product formula; the eigenframe as a tetrad; the closed form in a uniform field. --> 
+### Biquaternion Universe Algebra in the Informational Sector
 
-<!-- the relativistic central-force solution and the central scalar field, carried here from the classical band: the orbit and the scalar potential read on the same four-vector machinery the section states. -->
+#### The Element and the Conjugations in the Informational Sector
 
-<a href="articles_physics/the-relativistic-central-force-problem-in-biquaternionic-form.html">The Relativistic Central Force Problem in Biquaternionic Form</a>
-<!-- the relativistic central force; the relativistic Binet equation; the inverse-square force and the precessing conic; the non-relativistic limit and consistency; the hidden symmetry and what becomes of the Runge–Lenz vector. -->
-#### The exercises
+<a href="articles_physics/the-element-and-the-conjugations-in-the-informational-sector.html">The Element and the Conjugations in the Informational Sector</a>
+<!-- The Hermitian slice as a four-real-dimensional space, the collapsed group of conjugations, the real scalar normalisation and the indefinite purity. -->
 
-<a href="articles_physics/exercise-boosting-a-four-velocity-and-rapidity-composition.html">Exercise: Boosting a Four-Velocity and Rapidity Composition</a>
-<!-- five problems: the boost of a general four-velocity; collinear boosts and rapidity addition; non-collinear boosts and the Thomas–Wigner rotation; the square-root relation and the direction of the boost; a varying rapidity, with the interval identity that marks where the worldline leaves the timelike region. -->
+#### The Forms, the Norms and the State Slice in the Informational Sector
 
-<a href="articles_physics/exercise-the-thomas-precession.html">Exercise: The Thomas Precession</a>
-<!-- five problems: the rotor between two neighbouring rest frames; the Thomas precession rate; the sign, checked where it is visible; uniform circular motion, the retrograde rotation and the Thomas half; what the parents supply and where the gap is. -->
+<a href="articles_physics/the-forms-the-norms-and-the-state-slice-in-the-informational-sector.html">The Forms, the Norms and the State Slice in the Informational Sector</a>
+<!-- The four forms restricted to the slice collapse to H and the signs of N; N as purity and linear entropy on the state slice 2 Sc = 1. -->
 
-<a href="articles_physics/exercise-the-relativistic-doppler-effect.html">Exercise: The Relativistic Doppler Effect</a>
-<!-- six problems: the four-wavevector, the phase and the frequency invariant; the boost of the four-wavevector and the general formula; longitudinal Doppler and the two factors; transverse Doppler and two distinct effects; aberration and the forward cone; the non-relativistic limit; and a remark that the longitudinal factor $\sqrt{(1-\beta)/(1+\beta)}$ recurs as the null eigenvector transport factor of a field of Lorentz transformations. -->
+#### The Carriers, the Operators and the Zero-Divisor Cone in the Informational Sector
 
-<a href="articles_physics/exercise-four-momentum-conservation-in-a-collision.html">Exercise: Four-Momentum Conservation in a Collision</a>
-<!-- six problems: the conservation law as a single biquaternion equation; the invariant mass and the Mandelstam invariants; the centre-of-momentum frame of a collision; the production threshold; a numerical instance; the non-relativistic limit. -->
+<a href="articles_physics/the-carriers-the-operators-and-the-zero-divisor-cone-in-the-informational-sector.html">The Carriers, the Operators and the Zero-Divisor Cone in the Informational Sector</a>
+<!-- The null spin-half plane of a Hermitian idempotent, the congruence by a Hermitian rotor and the cone meeting the state slice in the pure states. -->
 
-<a href="articles_physics/exercise-the-relativistic-kinematics-of-a-two-body-decay.html">Exercise: The Relativistic Kinematics of a Two-Body Decay</a>
-<!-- six problems: daughter energies and momenta in the centre-of-momentum frame; the moving parent and the boost biquaternion; the invariant mass of each pair in a three-body decay; threshold and the opening angle; a numerical instance; the non-relativistic limit. -->
+#### The Analysis, the Transform and the Singular Sets in the Informational Sector
 
-### The Lorentz Transformation on the Informational Sector
+<a href="articles_physics/the-analysis-the-transform-and-the-singular-sets-in-the-informational-sector.html">The Analysis, the Transform and the Singular Sets in the Informational Sector</a>
+<!-- The derivative on the Hermitian slice, the transform by carriers, the singular set of the quadratic map and the symplectic form. -->
 
-#### The action on the ball
+#### The Spectral Strata and the N Norm in the Informational Sector
 
-<a href="articles_physics/the-wigner-rotation-in-a-single-state-and-in-a-traced-pair.html">The Wigner Rotation in a Single State and in a Traced Pair</a>
-<!-- The polar split of a frame change writes it as $\tilde U=\tilde L\tilde R$ with $\tilde L$ Hermitian and $\tilde R$ unitary. The companion establishes that $\tilde R$ is the Wigner rotation, that it is an isometry of the Bures angle while $\tilde L$ is not, and that $\tilde R$ is the part of a frame change the Bures geometry cannot see. This article takes the next step and asks what $\tilde R$ is *about*. The answer is short and it closes a door: no single state registers $\tilde R$, and only a comparison does. -->
+<a href="articles_physics/introduction-to-the-spectral-strata-and-the-n-norm-in-the-informational-sector.html">Introduction to the Spectral Strata and the N Norm in the Informational Sector</a>
+<!-- The two predicates N and B^2 on the Hermitian slice, the four cells and the map to the material slice. -->
 
-<a href="articles_physics/the-wigner-rotation-and-the-information-content-of-a-boost-in-biquaternionic-form.html">The Wigner Rotation and the Information Content of a Boost in Biquaternionic Form</a>
-<!-- the boost and its rotor; the Wigner rotation reconstructed; the boost as a controlled rotation; the information content of a boost; the holonomy of a boost path; the boost in the two sectors. -->
+<a href="articles_physics/the-n-regular-spectrally-regular-stratum-in-the-informational-sector-mixed-and-polarised-states.html">The N-Regular, spectrally regular stratum in the Informational Sector: Mixed and Polarised States</a>
+<!-- The cell N != 0 and B^2 != 0: the interior of the Bloch ball away from the centre. -->
 
-<a href="articles_physics/the-informational-reading-of-the-wigner-angle.html">The Informational Reading of the Wigner Angle</a>
-<!-- the gyration as the one piece of a frame change that is a unitary channel; the boost as a congruence by a Hermitian element, its doubled scalar part $\cosh\theta+s_\parallel\sinh\theta$ and its failure on the slice; the gyration rotor real and therefore $*$-unitary, preserving $2\,\mathrm{Sc}$, the ball, both metrics and the Bures distance; the same matrix on the velocity ball and on the Bloch ball, and the coincidence theorem that makes the two actions one; what a measurement can see of a frame change, and what the reading does not give. -->
-#### The comparison and the open programme
+<a href="articles_physics/the-n-regular-spectrally-degenerate-stratum-in-the-informational-sector-the-maximally-mixed-state.html">The N-Regular, spectrally degenerate stratum in the Informational Sector: The Maximally Mixed State</a>
+<!-- The cell N != 0 and B^2 = 0: the centre of the Bloch ball alone. -->
 
-<a href="articles_physics/two-readings-of-one-transformation-a-comparison.html">Two Readings of One Transformation: A Comparison</a>
-<!-- one group element and two congruences; the two isometry groups, the rotors of dimension six and the $*$-unitary elements of dimension four, intersecting in the rotations of dimension three; the catalogue row by row, a boost as an isometry of the interval and not a channel, a phase as a channel and not an isometry, the compact part acting identically on both readings; the exact correspondences through the sector map, and the divergences on composition, on measurement and at the exceptional locus; the agreement on the angle. -->
+<a href="articles_physics/the-n-degenerate-spectrally-regular-stratum-in-the-informational-sector-pure-states.html">The N-Degenerate, spectrally regular stratum in the Informational Sector: Pure States</a>
+<!-- The cell N = 0 and B^2 != 0: the pure-state sphere. -->
 
-<a href="articles_physics/the-sector-map-and-its-exact-parts.html">The Sector Map and Its Exact Parts</a>
-<!-- the two projections onto the Hermitian and anti-Hermitian slices, and the non-additivity of the product; the map $J(\tilde Q)=i\tilde Q$, its square $-e_t$, its commutation with the congruence, its reversal of the product and the proof that no rescaling makes it a homomorphism; the sign flip of the natural norm and the preservation of the Hermitian form; the coordinate dictionary $i r'_t e_t+\vec r\mapsto-r'_t e_t+i\vec r$ and the two inertias; what the map does not carry, a four-vector not being a state and a composition needing a sign. -->
+<a href="articles_physics/the-n-degenerate-spectrally-degenerate-stratum-in-the-informational-sector-the-zero-element.html">The N-Degenerate, spectrally degenerate stratum in the Informational Sector: The Zero Element</a>
+<!-- The cell N = 0 and B^2 = 0: the zero element alone. -->
 
-<a href="articles_physics/the-null-cone-read-twice-the-speed-limit-and-the-third-law.html">The Null Cone Read Twice: The Speed Limit and the Third Law</a>
-<!-- The material sector has a cone and a limit. Its null cone is the set on which the interval vanishes, the speed of light is the rate at which that set is approached, and the rapidity is the coordinate in which the approach is uniform. The informational sector has a cone too — the boundary of the ball, the locus of pure states. The question this article answers is what, if anything, plays there the part that the speed of light plays in the material sector. -->
 
 ## Biquaternion Universe Quantum Physics
 
-<!-- **The physics of the Hermitian sector.** The arena is set in *Biquaternion Universe Algebra in the Informational Sector* (the Hermitian slice and its four spectral strata) and *Biquaternion Universe Relativity* (the Lorentz transformation on the informational sector): states, observables, the Born weight, the Bloch ball, the Bures and Fubini–Study metrics, the exceptional point and the Berry phase, the generalized Bloch ball, the qutrit boundary, the Wigner angle and the comparison to the material sector. Over that arena this category states the quantum formalism:
+<!-- **The physics of the Hermitian sector.** The arena is set in *Biquaternion Universe Algebra* (the informational sector with its four spectral strata, and the Lorentz transformation): states, observables, the Born weight, the Bloch ball, the Bures and Fubini–Study metrics, the exceptional point and the Berry phase, the generalized Bloch ball and the qutrit boundary. Over that arena this category states the quantum formalism:
      the operational core — states, channels, measurements with effects, decoherence and Gleason — the
      multi-qubit composition and the register articles, thermality and information thermodynamics, entropy
      rates, large deviations and codes, and contextuality, Bell inequalities and the quantum–classical divide.
@@ -613,10 +495,10 @@
 
 <!-- the single-system and map-level core: the operational lead, states and relative entropy, channels, and measurements with effects, decoherence and Gleason. -->
 
-<!-- the layer named once: the state space, observables, the structural form of the Born weight, evolution, measurement and composition, each read off the algebra; the frontier table axiom → algebra object → theorem / correspondence / postulate; the frontier with Relativity and with the Generic Model. -->
+<!-- the layer named once: the state space, observables, the structural form of the Born weight, evolution, measurement and composition, each read off the algebra; the frontier table axiom → algebra object → theorem / correspondence / postulate; the frontier with Algebra, Relativity and the Generic Model. -->
 
 <a href="articles_physics/quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier.html">Quantum Physics in the Biquaternion Framework: The Operational Core and the Frontier</a>
-<!-- the layer between the arena and the model: the state space, observables, the structural form of the Born weight, evolution by the $*$-unitary congruence, measurement and composition, each read off the algebra; the frontier table axiom → algebra object → theorem / correspondence / postulate; the frontier with Relativity and with the Generic Model; the detailed one-system derivation is in Relativity and is cited, not repeated. -->
+<!-- the layer between the arena and the model: the state space, observables, the structural form of the Born weight, evolution by the $*$-unitary congruence, measurement and composition, each read off the algebra; the frontier table axiom → algebra object → theorem / correspondence / postulate; the frontier with Algebra, Relativity and the Generic Model; the detailed one-system geometry is stated at the head of this category and is cited, not repeated. -->
 
 <!-- adaptation of the mathematics *Biquaternion Information Theory: States, Entropy and Relative Entropy*: states in $\mathbb{B}_\Psi$ normalised by $2\,\mathrm{Sc}(\tilde\rho)=1$, purity and the biquaternion norm, von Neumann entropy, Umegaki relative entropy and data processing. -->
 
@@ -789,6 +671,124 @@
 
 <a href="articles_physics/the-quantum-classical-divide-in-the-biquaternion-framework.html">The Quantum–Classical Divide in the Biquaternion Framework</a>
 <!-- the operational criterion and its five consequences (wave phenomena and metrology among them); the criterion in the biquaternion language; the four subsets mapped to the framework; fundamental versus derived; what the framework adds and what remains open. -->
+
+## Biquaternion Universe Relativity
+
+<!-- **The Lorentz group read on the two sectors.** The category carries the Lorentz transformation on the material sector — the arena and its shell, the objects on the arena, the observer's frame and measurements, what the group classifies, the motion and the exercises — and on the informational sector — the action on the ball, the Wigner rotation and the comparison of the two readings. The general Lorentz transformation is in *Biquaternion Universe Algebra*; the states, the traced pairs and the entropy used by the informational reading are in *Biquaternion Universe Quantum Physics*. -->
+
+### The Lorentz Transformation on the Material Sector
+
+#### The arena and its shell
+
+<a href="articles_physics/paravectors-and-the-geometry-of-spacetime.html">Paravectors and the Geometry of Spacetime</a>
+<!-- The biquaternion algebra is, as a real algebra, the algebra of physical space: the real algebra $\mathrm{Cl}_{3,0}$, which is also $M_2(\mathbb{C})$. The corpus records the identification, but it works throughout in the material sector $\mathbb{B}_{\Phi}$, whose time coordinate is the imaginary $i r'_t$. This article works instead in the paravectors of the algebra of physical space: the four-dimensional real space spanned by the scalar $e_t$ and the three positive-definite generators. -->
+
+<a href="articles_physics/four-vectors-and-the-interval.html">Four-Vectors and the Interval</a>
+<!-- the material sector as the home of the four-vector: the interval, the Lorentz action by rotor conjugation, the commutator as twice the cross product, and the spectral reading of a four-vector as a Doppler pair with its invariant product and its branch declared. -->
+
+<a href="articles_physics/causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form.html">Causality and the Light Cone as an Information Barrier in Biquaternionic Form</a>
+<!-- events, displacements and the causal order; the light cone as the zero-divisor cone; the barrier that $SU(2)$ preserves; transitivity and antisymmetry of the causal order; the relative-velocity barrier; the rapidity barrier and its domain; the cone as the characteristic cone of the wave operator. -->
+
+<a href="articles_physics/the-invariant-measure-on-the-mass-shell.html">The Invariant Measure on the Mass Shell</a>
+<!-- $d^{3}p/(2E)$ as the measure the group leaves alone; the proof from the Jacobian of a boost; the four-dimensional form $\delta(N+m^{2}c^{2})\theta(p^{0})d^{4}p$; the phase space of one particle and its invariance; where the corpus assumes the measure and never states it. -->
+
+#### The objects on the arena
+
+<a href="articles_physics/the-field-strength-as-the-sum-of-two-self-dual-halves.html">The Field Strength as the Sum of Two Self-Dual Halves: $(1,0)\oplus(0,1)$</a>
+<!-- the potential as $(\tfrac12,\tfrac12)$ and the field strength as the sum of the two self-dual triples; the transformation of each; the representative shift $\tilde A\mapsto\tilde A+\tilde\nabla\chi$ and what the group does to it; the potential as a connection and the field strength as its curvature; why the $(1,0)\oplus(0,1)$ carrier is invariant under the shift and the $(\tfrac12,\tfrac12)$ carrier is not. -->
+
+<a href="articles_physics/the-dirac-pair-and-the-mass-term.html">The Dirac Pair and the Mass Term</a>
+<!-- the Dirac field as $(\tfrac12,0)\oplus(0,\tfrac12)$; the mass term as the only term that couples the two halves; why parity forces the pair and forbids a single massive Weyl field; the gamma matrices as the intertwiners between the $(\tfrac12,\tfrac12)$ momentum carrier and the spinor carrier; the equation itself handed to *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*. -->
+#### The observer's frame
+
+<a href="articles_physics/velocity-space-as-hyperbolic-geometry-in-biquaternionic-form.html">Velocity Space as Hyperbolic Geometry in Biquaternionic Form</a>
+<!-- the four-velocity hyperboloid and its Riemannian metric; the Weierstrass coordinates and the rapidity as geodesic distance; the Beltrami–Klein metric of velocity space; the relative velocity as a Cayley–Klein distance; the addition of velocities as hyperbolic trigonometry and the Sommerfeld spherical representation on a sphere of imaginary radius; the Wigner rotation as the curvature of the boost connection, its angle equal to the hyperbolic area of the rapidity triangle with the Euclidean area as the leading term; the light cone as the boundary at infinity and the zero divisors as the ideal points; the two sectors. -->
+
+<a href="articles_physics/aberration-and-the-sky-the-boost-as-a-mobius-flow.html">Aberration and the Sky: The Boost as a Möbius Flow</a>
+<!-- the boost acting on the sphere of null directions; the two fixed points and the circles carried to circles; the aberration formula as that flow; the three kinds read on the sky; why the sky is the spinor projective line and the boost a fractional linear map on it; the cross-ratio check. -->
+
+<a href="articles_physics/the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase.html">The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase</a>
+<!-- A massless element of the framework is an element of zero biquaternion norm, and its direction is the only datum its norm does not remove. The set of those directions is an object with a name and a long history in the relativity of the null cone: the celestial sphere. This article gathers the sphere, describes the two values it carries, and records the interpretation that a massless element is a point of the celestial sphere together with a phase. -->
+#### The observer's measurements
+
+<a href="articles_physics/the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form.html">The Relativistic Exchange of Information and Clock Synchronisation in Biquaternionic Form</a>
+<!-- signals as null displacements; clocks and proper time; the radar method and Einstein synchronisation; the $k$-factor and the exchange of frequency; synchronising a moving frame; clock transport and the twin effect; non-transitivity and the Sagnac effect. -->
+
+<a href="articles_physics/relational-time-from-the-sector-exchange-the-material-and-informational-clocks.html">Relational Time from the Sector Exchange: The Material and Informational Clocks</a>
+<!-- the two times in one central plane; the exchange as a quarter turn; the clock hand and its two projections; reference, period, arrow and rate; the relational reading; global and local clocks; the problem of time. -->
+
+<a href="articles_physics/length-contraction-and-time-dilation-projections-not-deformations.html">Length Contraction and Time Dilation: Projections, Not Deformations</a>
+<!-- a rod as a pair of worldlines and a clock as a pair of events; the congruence carrying them; the contraction as the ratio of two cross-sections and not a change of the object; the two measurements that must not be conflated, the simultaneous endpoints and the passing endpoints; the table for $\beta=0.6$ and $\beta=0.8$. -->
+#### What the group classifies
+
+<a href="articles_physics/the-poincare-group-and-the-biquaternion-frame.html">The Poincaré Group and the Biquaternion Frame</a>
+<!-- the homogeneous part recalled; pairs and the group law; translation is not a rotation; the semidirect structure; a composition checked directly; the frame reading; what the frame captures and what it does not. -->
+
+<a href="articles_physics/wigners-classification-two-casimirs-three-orbits.html">Wigner's Classification: Two Casimirs, Three Orbits</a>
+<!-- the two Casimir operators $P^{2}$ and $W^{2}$; the three orbits $P^{2}>0$, $P^{2}=0$, $P^{2}<0$; mass as the orbit and spin as the little-group label; the part the corpus proves separated from the part it imports from the unitary representation theory of the little groups; the honest statement that the finite carriers $(1,0)$, $(0,1)$, $(\tfrac12,\tfrac12)$ are not Wigner modules, and instead which finite carrier builds a field over which orbit; the spacelike orbit as a closing subsection, with $\mathrm{SU}(1,1)$ and the disclaimer that no tachyon is observed. -->
+
+<a href="articles_physics/the-little-group-of-a-massive-particle-su2.html">The Little Group of a Massive Particle: $\mathrm{SU}(2)$</a>
+<!-- the rest frame as the orbit representative; the stabiliser $\mathrm{SU}(2)$; the spin label as the weight and the count $2s+1$ per momentum; the boost as the transport from the rest frame to a general momentum; the Wigner rotation as the failure of that transport to be a homomorphism; the check on two boost compositions. -->
+
+<a href="articles_physics/the-little-group-of-a-null-momentum-e2.html">The Little Group of a Null Momentum: $E(2)$</a>
+<!-- the stabiliser $ISO(2)$ of a null momentum and its $\mathrm{U}(1)$ part; the two null translations and the proof that they act trivially on a finite-helicity state; the helicity as the weight; the continuous-spin case and what it would require; the boundary with *Helicity in Biquaternionic Form*, which treats the label and not the group. -->
+#### The motion
+
+<a href="articles_physics/relativistic-mechanics-in-biquaternionic-form.html">Relativistic Mechanics in Biquaternionic Form</a>
+<!-- the four-position; the invariant interval; the four-velocity; the four-momentum; the mass-shell relation; the four-force; the action; the conserved current; the Klein–Gordon equation; the Dirac equation. -->
+
+<a href="articles_physics/the-non-relativistic-limit-of-relativistic-mechanics-in-biquaternionic-form.html">The Non-Relativistic Limit of Relativistic Mechanics in Biquaternionic Form</a>
+<!-- Relativistic mechanics in biquaternion form rests on one element and one constraint. The element is the four-velocity, $\tilde V_{\Phi}=\cosh\theta_{\mathrm{rap}}\left(i\,e_{t}+\vec v\right)$, a biquaternion of the material sector. The constraint is its norm, $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$, the same for every particle and in every frame. The four-momentum, the four-wave-number, the four-current and the potential of one charge are that element multiplied by a scale. -->
+
+<a href="articles_physics/the-relativistic-two-body-problem-in-biquaternionic-form.html">The Relativistic Two-Body Problem in Biquaternionic Form</a>
+<!-- the two four-momenta in the material sector; the total four-momentum and its norm; conservation in the biquaternion formulation; the centre-of-momentum frame; the relative four-velocity and rapidity; the invariant mass of the pair; the decay configuration; reduction to the effective one-body problem; the non-relativistic limit; the Breit equation and the Dirac–Coulomb–Breit Hamiltonian; the Breit–Pauli terms and the synchronisation convention. -->
+
+<a href="articles_physics/the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time.html">The Eigenspinor: The Lorentz Rotor as a Function of Proper Time</a>
+<!-- the eigenspinor as the rotor carrying the rest frame to the laboratory, with the four-momentum its quadratic product; the two representatives and the one-sided spinor law; the linear evolution $d\tilde U/d\tau=\tfrac12\tilde\Omega\tilde U$ and the identity $d\tilde P_{\Phi}/d\tau=P_{\mathbb{B}_{\Phi}}(\tilde\Omega\tilde P_{\Phi})$; the norm condition on the rate; the field identification $\tilde\Omega=-(q/m)\tilde F^\dagger$, recovering the Lorentz four-force and agreeing with the product formula; the eigenframe as a tetrad; the closed form in a uniform field. --> 
+
+<!-- the relativistic central-force solution and the central scalar field, carried here from the classical band: the orbit and the scalar potential read on the same four-vector machinery the section states. -->
+
+<a href="articles_physics/the-relativistic-central-force-problem-in-biquaternionic-form.html">The Relativistic Central Force Problem in Biquaternionic Form</a>
+<!-- the relativistic central force; the relativistic Binet equation; the inverse-square force and the precessing conic; the non-relativistic limit and consistency; the hidden symmetry and what becomes of the Runge–Lenz vector. -->
+#### The exercises
+
+<a href="articles_physics/exercise-boosting-a-four-velocity-and-rapidity-composition.html">Exercise: Boosting a Four-Velocity and Rapidity Composition</a>
+<!-- five problems: the boost of a general four-velocity; collinear boosts and rapidity addition; non-collinear boosts and the Thomas–Wigner rotation; the square-root relation and the direction of the boost; a varying rapidity, with the interval identity that marks where the worldline leaves the timelike region. -->
+
+<a href="articles_physics/exercise-the-thomas-precession.html">Exercise: The Thomas Precession</a>
+<!-- five problems: the rotor between two neighbouring rest frames; the Thomas precession rate; the sign, checked where it is visible; uniform circular motion, the retrograde rotation and the Thomas half; what the parents supply and where the gap is. -->
+
+<a href="articles_physics/exercise-the-relativistic-doppler-effect.html">Exercise: The Relativistic Doppler Effect</a>
+<!-- six problems: the four-wavevector, the phase and the frequency invariant; the boost of the four-wavevector and the general formula; longitudinal Doppler and the two factors; transverse Doppler and two distinct effects; aberration and the forward cone; the non-relativistic limit; and a remark that the longitudinal factor $\sqrt{(1-\beta)/(1+\beta)}$ recurs as the null eigenvector transport factor of a field of Lorentz transformations. -->
+
+<a href="articles_physics/exercise-four-momentum-conservation-in-a-collision.html">Exercise: Four-Momentum Conservation in a Collision</a>
+<!-- six problems: the conservation law as a single biquaternion equation; the invariant mass and the Mandelstam invariants; the centre-of-momentum frame of a collision; the production threshold; a numerical instance; the non-relativistic limit. -->
+
+<a href="articles_physics/exercise-the-relativistic-kinematics-of-a-two-body-decay.html">Exercise: The Relativistic Kinematics of a Two-Body Decay</a>
+<!-- six problems: daughter energies and momenta in the centre-of-momentum frame; the moving parent and the boost biquaternion; the invariant mass of each pair in a three-body decay; threshold and the opening angle; a numerical instance; the non-relativistic limit. -->
+
+### The Lorentz Transformation on the Informational Sector
+
+#### The action on the ball
+
+<a href="articles_physics/the-wigner-rotation-in-a-single-state-and-in-a-traced-pair.html">The Wigner Rotation in a Single State and in a Traced Pair</a>
+<!-- The polar split of a frame change writes it as $\tilde U=\tilde L\tilde R$ with $\tilde L$ Hermitian and $\tilde R$ unitary. The companion establishes that $\tilde R$ is the Wigner rotation, that it is an isometry of the Bures angle while $\tilde L$ is not, and that $\tilde R$ is the part of a frame change the Bures geometry cannot see. This article takes the next step and asks what $\tilde R$ is *about*. The answer is short and it closes a door: no single state registers $\tilde R$, and only a comparison does. -->
+
+<a href="articles_physics/the-wigner-rotation-and-the-information-content-of-a-boost-in-biquaternionic-form.html">The Wigner Rotation and the Information Content of a Boost in Biquaternionic Form</a>
+<!-- the boost and its rotor; the Wigner rotation reconstructed; the boost as a controlled rotation; the information content of a boost; the holonomy of a boost path; the boost in the two sectors. -->
+
+<a href="articles_physics/the-informational-reading-of-the-wigner-angle.html">The Informational Reading of the Wigner Angle</a>
+<!-- the gyration as the one piece of a frame change that is a unitary channel; the boost as a congruence by a Hermitian element, its doubled scalar part $\cosh\theta+s_\parallel\sinh\theta$ and its failure on the slice; the gyration rotor real and therefore $*$-unitary, preserving $2\,\mathrm{Sc}$, the ball, both metrics and the Bures distance; the same matrix on the velocity ball and on the Bloch ball, and the coincidence theorem that makes the two actions one; what a measurement can see of a frame change, and what the reading does not give. -->
+#### The comparison and the open programme
+
+<a href="articles_physics/two-readings-of-one-transformation-a-comparison.html">Two Readings of One Transformation: A Comparison</a>
+<!-- one group element and two congruences; the two isometry groups, the rotors of dimension six and the $*$-unitary elements of dimension four, intersecting in the rotations of dimension three; the catalogue row by row, a boost as an isometry of the interval and not a channel, a phase as a channel and not an isometry, the compact part acting identically on both readings; the exact correspondences through the sector map, and the divergences on composition, on measurement and at the exceptional locus; the agreement on the angle. -->
+
+<a href="articles_physics/the-sector-map-and-its-exact-parts.html">The Sector Map and Its Exact Parts</a>
+<!-- the two projections onto the Hermitian and anti-Hermitian slices, and the non-additivity of the product; the map $J(\tilde Q)=i\tilde Q$, its square $-e_t$, its commutation with the congruence, its reversal of the product and the proof that no rescaling makes it a homomorphism; the sign flip of the natural norm and the preservation of the Hermitian form; the coordinate dictionary $i r'_t e_t+\vec r\mapsto-r'_t e_t+i\vec r$ and the two inertias; what the map does not carry, a four-vector not being a state and a composition needing a sign. -->
+
+<a href="articles_physics/the-null-cone-read-twice-the-speed-limit-and-the-third-law.html">The Null Cone Read Twice: The Speed Limit and the Third Law</a>
+<!-- The material sector has a cone and a limit. Its null cone is the set on which the interval vanishes, the speed of light is the rate at which that set is approached, and the rapidity is the coordinate in which the approach is uniform. The informational sector has a cone too — the boundary of the ball, the locus of pure states. The question this article answers is what, if anything, plays there the part that the speed of light plays in the material sector. -->
 
 ## Biquaternion Universe Generic Model
 

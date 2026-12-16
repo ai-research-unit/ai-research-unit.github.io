@@ -97,6 +97,60 @@ The normalisation costs one real dimension and removes one cell. The full inform
 
 **The map from states to material momenta.** The state $\tfrac12(e_t+i\vec s)$ maps under multiplication by $i$ to $\tfrac12(ie_t-\vec s)$, a material element with $p_0=\tfrac12$, $\vec p=-\tfrac12\vec s$, and $N=-\tfrac14(1-\lvert\vec s\rvert^{2})$. Inside the ball the resulting material element is timelike, of mass $m=\tfrac12\sqrt{1-\lvert\vec s\rvert^{2}}$; on the boundary it is null.
 
+## The Characteristic Polynomial
+
+**The polynomial.** For $\tilde Q=h_te_t+i\vec h$ the characteristic polynomial is
+
+$$
+p(\zeta)=\zeta^{2}-2h_t\zeta+N,
+\qquad
+N=h_t^{2}-\lvert\vec h\rvert^{2}.
+$$
+
+Its discriminant is
+
+$$
+\Delta=4h_t^{2}-4N=4\lvert\vec h\rvert^{2}.
+$$
+
+The discriminant vanishes exactly when $\vec h=0$, which is the scalar line. The roots are
+
+$$
+\eta_\pm=h_t\pm\lvert\vec h\rvert.
+$$
+
+**Reading the four cells from the polynomial.** The pair of predicates records two independent degeneracies of this polynomial:
+
+1. $\vec h=0$ gives $\Delta=0$: the two roots coincide. The element is a scalar multiple of the identity, with a double root $h_t$.
+2. $N=0$ gives a vanishing root: one of the two eigenvalues is zero. Since the product of the roots is $N$, this is the rank-one condition.
+3. Both $\vec h=0$ and $N=0$ give $h_t=0$: the polynomial is $\zeta^{2}$, the double root at zero, and the element is the zero matrix.
+4. Neither gives two distinct non-zero real roots: the open apotent cell.
+
+Thus $\Sigma_{11}$ is the cell of polynomials with two distinct non-zero roots; $\Sigma_{10}$ is the double-root line without the origin; $\Sigma_{01}$ is the simple-root cone with one zero root; $\Sigma_{00}$ is the double zero root.
+
+**Why the roots are real.** The discriminant $4\lvert\vec h\rvert^{2}$ is non-negative for every real $\vec h$; the polynomial has real coefficients and non-negative discriminant, so both roots are real. The Hermitian element is therefore diagonalisable with real spectrum at every point, including the degenerate cells. No non-diagonalisable Jordan block appears on the Hermitian slice; the exceptional points are in the complexification.
+
+**The trace and the determinant.** The sum of the roots is the trace $2h_t$, and their product is the determinant $N$. The pair (trace, determinant) is therefore a complete set of spectral invariants for a two-by-two Hermitian matrix: it fixes the unordered pair of eigenvalues, and the remaining datum is the eigenbasis (the direction of $\hat h$ when $\vec h\ne0$). The cells are read from these two invariants, while the frame is read from the eigenbasis.
+
+## The Three Readings
+
+**The algebraic reading.** The four cells are four shapes of an element of the complex algebra: the apotent element with two simple non-zero eigenvalues, the scaled unipotent with a double non-zero eigenvalue, the scaled idempotent with one simple non-zero and one zero eigenvalue, and the nilpotent with both eigenvalues zero. The names are intrinsic to the algebra and do not require a state or a slice.
+
+**The informational reading.** On the Hermitian slice the same four cells are the open dense set of Hermitian elements with two distinct non-zero eigenvalues, the punctured scalar line, the Hermitian cone minus its apex and the origin. The invariants are two real quadratic forms of signature $(1,3)$ and $(0,3)$.
+
+**The state reading.** On the positive unit-trace section the cells become the mixed polarised interior, the maximally mixed centre, the pure boundary sphere and the absent zero element. The states are the positive elements of trace one; positivity selects the ball and removes the negative and non-normalised parts of the slice. The names mixed, maximally mixed, pure and zero read the four cells through this section.
+
+**How the readings fit.** The algebraic names are the primary names; the informational and state names are readings obtained by restricting to the Hermitian slice and then to the positive unit-trace section. No reading changes the cell: the partition is the same set-theoretic partition in each case, and the dimensions and spectra in the table are algebraic facts independent of the reading.
+
+## Checks
+
+- $N=h_t^{2}-\lvert\vec h\rvert^{2}$ and $B^{2}=-\lvert\vec h\rvert^{2}$ are real quadratic forms on the four-dimensional Hermitian slice; their zero sets meet only at the origin.
+- The characteristic polynomial $\zeta^{2}-2h_t\zeta+N$ has discriminant $4\lvert\vec h\rvert^{2}\ge0$, so its roots are real on the whole Hermitian slice.
+- The discriminant vanishes on the scalar line; the determinant vanishes on the cone; both vanish at the origin.
+- The four cells have real dimensions $4,1,3,0$; the two predicates are independent on the open cell and their zero sets meet only at the origin.
+- Unit trace $h_t=\tfrac12$ meets the full slice in a three-dimensional ball; positivity cuts out the closed ball, whose interior, centre and boundary are three of the four cells.
+- Multiplication by $i$ preserves the truth values of $N\ne0$ and $B^{2}\ne0$ and reverses the signs of both invariants.
+
 ## The Interpretations
 
 ### I.16.a — The Two Predicates Are Two Squares
