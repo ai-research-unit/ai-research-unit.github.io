@@ -41,8 +41,8 @@ $j_{\imath,5}=\bar{\tilde{Ξ}}\,\vec e_{\imath}\,\tilde{Ξ}\,\vec e_z\vec e_{\ma
 anomalous moment is $a_e=F_2(0)=\alpha_u=1.1614\times10^{-3}$. The triangle's three vertices are one axial and two
 vector, or two axial and one vector; both forms carry the same closed fermion line. The normalisation is stated
 once: the coefficient $2\alpha_u$ is the one belonging to the invariant
-$F\tilde F=\tfrac14\varepsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$. With the text-book
-$\tfrac12$ normalisation of $\tilde F_{\imath\jmath}=\tfrac12\varepsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma}$ the
+$F\tilde F=\tfrac14\sum_{\imath,\jmath,\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$. With the text-book
+$\tfrac12$ normalisation of $\tilde F_{\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma}$ the
 same single-fermion triangle reads $\frac{e^{2}}{8\pi^{2}}F\tilde F=\alpha_uF\tilde F$. The
 factor is the dual's, not the loop's, and it is the only factor that separates the two writings.
 

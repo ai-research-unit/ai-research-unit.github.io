@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
+**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
 
 The spin-zero carrier is the real line $\mathbb{R}e_t$ and its closure is the centre $\mathbb{C}e_t$. This article computes the second predicate on the closure: whether the two eigenvalues of an element are separated.
 
@@ -10,7 +10,7 @@ The answer is the extreme one, and it is the opposite of the answer for the spin
 
 Two qualifications keep the result from being misread, and both are treated below. A double eigenvalue is not a defect of the element: the element satisfies a relation of degree one, so there is nothing to separate, and the multiplicity is the multiplicity of the space and not a failure. And the centre is not the whole of the degenerate cone: the cone contains noncentral elements, and the centre is the part of the cone on which the vector part vanishes.
 
-The companion article is *The Spin-Zero Centre Subspace and N Norm Regularity*, where the first predicate is computed and the answer is the opposite: the norm separates the points of the centre and vanishes only at the origin. The subspace itself is *Introduction to the Spin-Zero Centre Subspace*. The predicates and the four sectors are defined in *Relations between the N Norm and Spectral Regularity and Degeneracy*.
+The companion article is *The Spin-Zero Centre Subspace and N Norm Regularity*, where the first predicate is computed and the answer is the opposite: the norm separates the points of the centre and vanishes only at the origin. The subspace itself is *Introduction to the Spin-Zero Centre Subspace*. The predicates and the four strata are defined in *Relations between the N Norm and Spectral Regularity and Degeneracy*.
 
 Nothing below is a statement of physics. The algebra $\mathbb{B}$ is real, of dimension $8$, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t$ the identity and $\vec e_k^{2}=-e_t$, and with $i$ an element commuting with the units and $i^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu$ complex and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$.
 
@@ -126,11 +126,11 @@ $$
 
 **The two extremes again.** On the centre the second predicate fails everywhere; on the plane and on the vector part it holds everywhere except at the origin. The centre and the plane are the two extremes, and each is extreme for one predicate and not for the other.
 
-**The sector of the centre.** With the two predicates taken together, every nonzero element of the centre is norm-regular and spectrally degenerate, so the centre away from the origin lies in the scaled unipotent sector $\Sigma_{10}$. The plane away from the origin lies in the scaled idempotent sector $\Sigma_{01}$, and the vector part away from the origin in the apotent sector $\Sigma_{11}$. The fourth sector, $\Sigma_{00}$, is met by no carrier except at the origin, where all three meet.
+**The sector of the centre.** With the two predicates taken together, every nonzero element of the centre is norm-regular and spectrally degenerate, so the centre away from the origin lies in the scaled unipotent stratum $\Sigma_{10}$. The plane away from the origin lies in the scaled idempotent stratum $\Sigma_{01}$, and the vector part away from the origin in the apotent stratum $\Sigma_{11}$. The fourth sector, $\Sigma_{00}$, is met by no carrier except at the origin, where all three meet.
 
 ## Summary
 
-Every element of the centre is spectrally degenerate: its vector part vanishes, $B^{2}=0$, and its spectrum is the single value $\lambda$ with multiplicity two. The relation satisfied by a central element is of degree one, so the double eigenvalue is the multiplicity of the space and not a defect of the element. The centre is not the whole degenerate cone, since the element $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ is degenerate and noncentral; it is exactly the degenerate part on which the vector part vanishes. Away from the origin the centre lies in the sector $\Sigma_{10}$, the sector of the norm-regular and spectrally degenerate elements.
+Every element of the centre is spectrally degenerate: its vector part vanishes, $B^{2}=0$, and its spectrum is the single value $\lambda$ with multiplicity two. The relation satisfied by a central element is of degree one, so the double eigenvalue is the multiplicity of the space and not a defect of the element. The centre is not the whole degenerate cone, since the element $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ is degenerate and noncentral; it is exactly the degenerate part on which the vector part vanishes. Away from the origin the centre lies in the stratum $\Sigma_{10}$, the sector of the norm-regular and spectrally degenerate elements.
 
 ## The Boxed Summary
 
@@ -166,8 +166,8 @@ Every element of the centre is spectrally degenerate: its vector part vanishes, 
 
 - [Introduction to the Spin-Zero Centre Subspace](the-spin-zero-centre-subspace.html), for the line, the closure and the action on it
 - [The Spin-Zero Centre Subspace and N Norm Regularity](the-spin-zero-centre-subspace-and-n-norm-regularity.html), for the other predicate on the same space
-- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the definitions of the two predicates and the four sectors
+- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the definitions of the two predicates and the four strata
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the characteristic polynomial and the two eigenvalues of an element
-- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for the sector in which the centre away from the origin lies
+- [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html), for the sector in which the centre away from the origin lies
 - [Centre, Invertibles, Zero Divisors and Division Algebras](centre-invertibles-zero-divisors-and-division-algebras.html), for the centre as a division algebra inside the algebra
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers taken together

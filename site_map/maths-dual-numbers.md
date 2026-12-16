@@ -30,7 +30,7 @@
 
 <a href="../articles_maths/spectral-regularity-and-degeneracy-in-the-dual-number-algebra.html">Spectral Regularity and Degeneracy in the Dual-Number Algebra</a>
 
-<a href="../articles_maths/the-defective-sector-of-the-dual-number-algebra.html">The Defective Sector of the Dual-Number Algebra</a>
+<a href="../articles_maths/the-defective-set-of-the-dual-number-algebra.html">The defective set of the Dual-Number Algebra</a>
 
 <a href="../articles_maths/relations-between-the-dual-norm-and-spectral-degeneracy.html">Relations between the Dual Norm and Spectral Degeneracy</a>
 

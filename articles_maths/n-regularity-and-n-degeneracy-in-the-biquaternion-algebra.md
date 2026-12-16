@@ -262,9 +262,9 @@ The $\natural$-degenerate case is the null cone, with the origin at its apex and
 ## Further Reading
 
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the quadratic condition $B^2$, the spectral-degenerate cone and the behaviour on it.
-- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the comparison of the norm with the spectral condition, the four sectors and the information each invariant carries.
-- [The N-Regular Sector](the-n-regular-sector.html), for the group of invertibles as a sector, its matrix model, its topology and its two spectral sectors.
-- [The N-Degenerate Sector](the-n-degenerate-sector.html), for the null cone, its three strata, its link and its degenerate polar decomposition.
+- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the comparison of the norm with the spectral condition, the four strata and the information each invariant carries.
+- [The N-regular stratum](the-n-regular-stratum.html), for the group of invertibles as a sector, its matrix model, its topology and its two spectral strata.
+- [The N-degenerate stratum](the-n-degenerate-stratum.html), for the null cone, its three strata, its link and its degenerate polar decomposition.
 - [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the membership, the status table and the spectral split of the two strata.
 - Richard D. Schafer, *An Introduction to Nonassociative Algebras* (Academic Press, 1966), for the norm and the one-sided inverses of a non-associative algebra.
 - Nathan Jacobson, *Structure and Representations of Jordan Algebras* (American Mathematical Society, 1968), for a quadratic form defined by a product and its multiplicative law.

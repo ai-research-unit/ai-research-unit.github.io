@@ -59,7 +59,7 @@ $$
 
 ## The Enlarged Carrier and the Closed Forms for SU(3) and SU(4)
 
-The groups the algebra reaches directly are $S^3=\mathrm{Spin}(3)$, whose standard display is $SU(2)$, and the compact $\mathrm{U}(2)$ above, and the ceiling recorded in the companion article *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators* is the statement that no octet of generators with an $\mathfrak{su}(3)$ bracket sits **inside** $\mathbb{B}$. Classical closed forms for $SU(3)$ and $SU(4)$ in terms of biquaternions nevertheless exist, and they cost exactly one enlargement of the carrier: not the algebra but the matrices over the algebra.
+The groups the algebra reaches directly are $S^3=\mathrm{Spin}(3)$, whose standard display is $SU(2)$, and the compact $\mathrm{U}(2)$ above, and the ceiling recorded in the companion article *The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators* is the statement that no octet of generators with an $\mathfrak{su}(3)$ bracket sits **inside** $\mathbb{B}$. Classical closed forms for $SU(3)$ and $SU(4)$ in terms of biquaternions nevertheless exist, and they cost exactly one enlargement of the carrier: not the algebra but the matrices over the algebra.
 
 **Definition (matrices over the algebra).** Let $M_n(\mathbb{B})$ be the $\mathbb{C}$-algebra of $n\times n$ matrices with entries in $\mathbb{B}$, acting on $\mathbb{B}^n$. The identification $\mathbb{B}\cong M_2(\mathbb{C})$ extends entrywise, so
 

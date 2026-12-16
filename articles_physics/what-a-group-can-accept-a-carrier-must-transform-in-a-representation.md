@@ -7,7 +7,7 @@
 
 **The claim.** Each group decides which of the three carriers exist for it. The algebra fixes the bound — three spins and no fourth — and the group fixes the content inside that bound: $\mathrm{SU}(3)$ has a spinor and a vector and **no scalar**, $\mathrm{U}(1)$ has a vector and **nothing else**, $\mathrm{SU}(2)\times\mathrm{U}(1)$ has **all three**. A sector's spin roster is therefore a fact about its group, not a slice of a universal list. The mechanism is a matching condition — the group must have a representation of the carrier's dimension and reality type — but the output is the sector's carrier content, and that content is what this article exists to state.
 
-Why it needs stating at all. Each of the four sectors states this in its own words. The strong sector says it has no scalar gluon; the electromagnetic sector says its roster is the photon alone; the electroweak sector says the fermion is a chiral doublet and that the wall is there; the primordial sector says its scalar is a matrix and not a quartet. **Four sentences, one condition.** This article states the condition once and then reads the four sectors off it.
+Why it needs stating at all. Each of the four strata states this in its own words. The strong sector says it has no scalar gluon; the electromagnetic sector says its roster is the photon alone; the electroweak sector says the fermion is a chiral doublet and that the wall is there; the primordial sector says its scalar is a matrix and not a quartet. **Four sentences, one condition.** This article states the condition once and then reads the four strata off it.
 
 What the condition is and is not, stated exactly. The group does not extend the roster: there are three carriers and no group invents a fourth — that is [the previous article](the-carrier-roster-three-spins-and-no-fourth.html)'s bound, and it holds for every force alike. What the group decides is which of the three exist in its sector, and the difference between the two statements is the whole article. The bound is algebra, identical everywhere. The content is the group's, and it differs at every force. A sector's answer is a subset of three, and which subset is the group's decision — which is why the table below is not one table but four, and why a sector's spin roster cannot be read off another's.
 
@@ -33,7 +33,7 @@ The consequence is a finite table, and the table is the sector's spin content.
 | electroweak | $\mathrm{SU}(2)\times\mathrm{U}(1)$ | accepted, doublet | accepted, but chiral | accepted |
 | electromagnetic | $\mathrm{U}(1)$ | external — the charged scalar is another sector's | external — the electron is another sector's | accepted |
 
-Gravity is not in the table. Whether it is a force at all is a separate question; if it is read as one, its carrier is the frame and not an element, and the roster of this section does not apply to it. The table is a table of the four sectors that act on elements.
+Gravity is not in the table. Whether it is a force at all is a separate question; if it is read as one, its carrier is the frame and not an element, and the roster of this section does not apply to it. The table is a table of the four strata that act on elements.
 
 The verdicts are three, not two: **accepted**, **declined** (no irreducible representation of that dimension and reality type), and **external** (the representation exists, but the field belongs to another sector's carrier and is not written here). The electromagnetic scalar and spinor are external, not declined; the strong scalar is declined as a coloured object, while its colour-singlet actions are effective.
 
@@ -79,7 +79,7 @@ What it does decide, and this is the article's one structural claim. The sector 
 
 A carrier becomes a field only when the force's group has a representation of the carrier's dimension and reality type. The algebra supplies three carriers — dimension $1$, $2$, $3$ — and the group can only decline. That asymmetry is what makes a sector's spin content a subset of three rather than an open list.
 
-Read off the condition, the four sectors are: $\mathrm{SU}(3)$ declines the scalar and accepts the spinor and the vector, with its spin-$0$ actions effective because the chiral field is not a linear scalar; $\mathrm{U}(1)$ carries the vector alone, its matter being other sectors' fields with a charge; $\mathrm{SU}(2)\times\mathrm{U}(1)$ accepts all three and fails on the chiral fermion *after* acceptance; $\mathrm{SU}(4)$ accepts all three and takes its scalar as a matrix by a count.
+Read off the condition, the four strata are: $\mathrm{SU}(3)$ declines the scalar and accepts the spinor and the vector, with its spin-$0$ actions effective because the chiral field is not a linear scalar; $\mathrm{U}(1)$ carries the vector alone, its matter being other sectors' fields with a charge; $\mathrm{SU}(2)\times\mathrm{U}(1)$ accepts all three and fails on the chiral fermion *after* acceptance; $\mathrm{SU}(4)$ accepts all three and takes its scalar as a matrix by a count.
 
 An empty slot has four causes and only one is this filter's. Declined by the group, not admitted by invariance, not writable in the algebra, or not needed as a separate display. Conflating them turns a boundary of the algebra into a boundary of the method.
 

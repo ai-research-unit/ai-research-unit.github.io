@@ -494,7 +494,7 @@ The massless limit is an exact reduction and not an approximation. At $\nu_m=0$ 
 ## Further Reading
 
 - [Introduction to the Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html), for the material sector as the carrier of the potential, the residual identity that closes it, and the charge that it cannot carry.
-- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the massless shell as the zero-divisor cone and the limit as a boundary value of the polar word rather than an interior limit.
+- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), for the massless shell as the zero-divisor cone and the limit as a boundary value of the polar word rather than an interior limit.
 - [Conformal Invariance and the Massless Limit in Biquaternionic Form](conformal-invariance-and-the-massless-limit-in-biquaternionic-form.html), for the mass as the single scale in $\Box_\Phi-4\pi^{2}\nu_m^{2}$, the five conformal symmetries that it breaks, and the rank drop of left multiplication by the on-shell symbol.
 - [Maxwell's Equations in the Biquaternionic Formulation](maxwells-equations-in-the-biquaternionic-formulation.html), for the massless equation that the limit recovers and for the local transformation used in the reduction.
 - Alexandre Proca, "Sur la théorie ondulatoire des électrons positifs et négatifs", *Journal de Physique et le Radium* 7 (1936) 347–353, for the original massive vector field equation.

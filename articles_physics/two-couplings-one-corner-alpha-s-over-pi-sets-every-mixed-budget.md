@@ -52,7 +52,7 @@ logarithm is a sum of one term per block, and each term carries the coupling of 
 of the two numbers: one determinant, two blocks, two coefficients.
 
 **Why the corner is still one corner.** A corner is a limit, and the limit is taken once. The endpoint is $\varepsilon_{\mathrm{cls}}=0$;
-nothing is sent to zero sector by sector. What differs between the blocks is the rate at which the expansion
+nothing is sent to zero stratum by stratum. What differs between the blocks is the rate at which the expansion
 approaches the endpoint, and that rate is a property of the coupling, not of the coordinate. One coordinate, one
 corner, two rates.
 

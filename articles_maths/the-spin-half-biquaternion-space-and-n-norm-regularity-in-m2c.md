@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the plane lies in the scaled idempotent sector $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector.
+**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector.
 
 **The question.** The spin-half carrier is the plane of multiples of a rank-one projection and its closures are the minimal left ideals. What is the determinant on these spaces, and is any element of a single ideal N-regular?
 
@@ -10,7 +10,7 @@
 
 **What the article proves.** In this order. That $\det P=0$ and $\det(Y\!P)=0$ for every $Y$, so the plane and both ideals are null. That the ideals are maximal isotropic, of complex dimension two, half of four. That on the algebra the determinant is the pairing, $\det(X_++X_-)=2B(X_+,X_-)$. That the pairing is nondegenerate and that the polar form is $\sum_\mu x_\mu y_\mu$ in the coefficient basis. The comparison with the other two carriers.
 
-**What the article does not do.** It does not treat the discriminant on these spaces, which is [The Spin-Half Biquaternion Space and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-spectral-regularity-in-m2c.html); it does not treat the four sectors in full, which is [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html).
+**What the article does not do.** It does not treat the discriminant on these spaces, which is [The Spin-Half Biquaternion Space and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-spectral-regularity-in-m2c.html); it does not treat the four strata in full, which is [The Spin-Half Biquaternion Space and the strata of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-strata-of-n-and-spectral-regularity-in-m2c.html).
 
 **Conventions.** $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$, so $Q_t=\tfrac12\operatorname{tr}A$ and $N(\tilde Q)=\det A$. The coefficient basis is $(\mathrm I_2,E_x,E_y,E_z)$ with $E_k=-i\sigma_k$ and coefficient tuple $x=(x_0,x_1,x_2,x_3)$. The polar form is $B(X,Y)=\tfrac12(\det(X+Y)-\det X-\det Y)$. The Hermitian form is $\langle X,Y\rangle=\tfrac12\operatorname{tr}(X^{\dagger}Y)$, a different object.
 
@@ -86,7 +86,7 @@ because the two pure terms vanish. Verified on a hundred random pairs to $10^{-1
 | plane and ideals | $0$ | the whole space |
 | vector part $\mathfrak{su}(2)$ | $\lvert v\rvert^2$ | $\{0\}$ |
 
-**Where the carrier sits.** The plane away from the origin lies in the scaled idempotent sector $\Sigma_{01}$: singular and spectrally regular. The centre lies in the scaled unipotent sector $\Sigma_{10}$ and the vector part in the apotent sector $\Sigma_{11}$.
+**Where the carrier sits.** The plane away from the origin lies in the scaled idempotent stratum $\Sigma_{01}$: singular and spectrally regular. The centre lies in the scaled unipotent stratum $\Sigma_{10}$ and the vector part in the apotent stratum $\Sigma_{11}$.
 
 ## Worked Example
 

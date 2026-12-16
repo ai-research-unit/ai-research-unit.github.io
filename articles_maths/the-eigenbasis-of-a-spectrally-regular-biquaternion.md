@@ -575,7 +575,7 @@ $$
 D_{\tilde Q,\tilde Q''}=D_{\tilde Q,\tilde Q'}\,D_{\tilde Q',\tilde Q''}.
 $$
 
-The change is not diagonal: two different elements have different idempotents and different nilpotents, so their eigenbases are related by a general change of basis. The matrix is the biquaternion analogue of the matrix $\mathsf D_Q$ of *The Spectrally Regular Sector and Eigenbasis of a Biquaternion in Matrix Element Representations*, and the cocycle is the same.
+The change is not diagonal: two different elements have different idempotents and different nilpotents, so their eigenbases are related by a general change of basis. The matrix is the biquaternion analogue of the matrix $\mathsf D_Q$ of *The spectrally regular stratum and Eigenbasis of a Biquaternion in Matrix Element Representations*, and the cocycle is the same.
 
 ## The Frame Attached to the Direction
 
@@ -895,10 +895,10 @@ The construction of the basis fails exactly on the spectral-degenerate cone, and
 ## Further Reading
 
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the two eigenvalues, the cone and the existence of the eigenbasis.
-- [The N-Regular, Spectrally Regular Sector: Apotent Elements](the-n-regular-spectrally-regular-sector-apotent-elements.html), for the sector $\Sigma_{11}$, the Peirce corners and the spinor spaces.
-- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the sector $\Sigma_{01}$, the scaled idempotents and the same eigenbasis with a zero eigenvalue.
-- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for the scalar line and the Jordan part, where the construction stops.
-- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html), for the nilpotents and the origin.
+- [The N-Regular, spectrally regular stratum: Apotent Elements](the-n-regular-spectrally-regular-stratum-apotent-elements.html), for the stratum $\Sigma_{11}$, the Peirce corners and the spinor spaces.
+- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), for the stratum $\Sigma_{01}$, the scaled idempotents and the same eigenbasis with a zero eigenvalue.
+- [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html), for the scalar line and the Jordan part, where the construction stops.
+- [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html), for the nilpotents and the origin.
 - [The Jordan Basis of a Spectrally Degenerate Biquaternion](the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html), for the sector as a whole: the equation, the three strata, the geometry and the Jordan basis.
 - [$M_2(\mathbb{C})$ Defining Representation](m2c-defining-representation.html), for the fixed model $\mathsf M_2$ used in the displays and for its four basis images.
 - [Worked Examples of an Eigenbasis of a Biquaternion](worked-examples-of-an-eigenbasis-of-a-biquaternion.html), for computed eigenbases of the standard elements.
@@ -907,7 +907,7 @@ The construction of the basis fails exactly on the spectral-degenerate cone, and
 - [Symmetric and Antisymmetric Decomposition of the Four General Products](symmetric-and-antisymmetric-decomposition-of-the-four-general-products.html), for the codes $\tilde Q_1\wedge_{*}\tilde Q_2$ and $\tilde Q_1\wedge_{\natural*}\tilde Q_2$ and the values of the two sesquilinear antisymmetric parts at the diagonal.
 - [Peirce Carriers and Inner Conjugation](peirce-carriers-and-inner-conjugation.html), for the identification of the minimal left ideals with the spinor spaces and the two Peirce copies.
 - [The Three Levels of the Spin-Half Carrier](the-three-levels-of-the-spin-half-carrier.html), for the two definitions used here, the pair as a multiplicity, and the right multiplier whose axis doubles.
-- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four sectors and the comparison of the two cones.
+- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four strata and the comparison of the two cones.
 - [Relations between the Biquaternion Exponential and the Fourier Kernel](relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html), for the eigenbasis read in a root-adapted Fourier basis and the transverse cuts of the two decompositions.
 - [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html), for the spectral decomposition in the wider theory.
 - Roger A. Horn and Charles R. Johnson, *Matrix Analysis* (2nd edition, Cambridge University Press, 2013), for the spectral projectors, the plain pairing and the matrix models.

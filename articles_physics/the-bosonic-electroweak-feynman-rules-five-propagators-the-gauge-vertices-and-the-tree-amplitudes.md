@@ -40,7 +40,7 @@ $$
 \begin{aligned}
 \gamma_\imath W_{+,\jmath} W_{-,\rho} &: \quad i e \bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+\text{cyclic}\bigr],\\
 Z_\imath W_{+,\jmath} W_{-,\rho} &: \quad i \hat g\cos\theta_W \bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+\text{cyclic}\bigr],\\
-W_{+,\imath} W_{-,\jmath} W_{+,\rho} W_{-,\sigma} &: \quad -i\hat g^2 [2\delta_{\imath\jmath}g_{\rho\sigma}-g_{\imath\rho}g_{\jmath\sigma}-g_{\imath\sigma}g_{\jmath\rho}],\\
+W_{+,\imath} W_{-,\jmath} W_{+,\rho} W_{-,\sigma} &: \quad -i\hat g^2 [2\delta_{\imath\jmath}g_{\rho\sigma}-(g^{-1})_{\imath\rho}(g^{-1})_{\jmath\sigma}-(g^{-1})_{\imath\sigma}(g^{-1})_{\jmath\rho}],\\
 W_{+,\imath} W_{-,\jmath} A_\rho A_\sigma &: \quad -i\hat e^2 [\cdots],\\
 W_{+,\imath} W_{-,\jmath} Z_\rho Z_\sigma &: \quad -i\hat g^2\cos^2\theta_W[\cdots],\\
 W_{+,\imath} W_{-,\jmath} A_\rho Z_\sigma &: \quad -i\hat e\hat g\cos\theta_W[\cdots],

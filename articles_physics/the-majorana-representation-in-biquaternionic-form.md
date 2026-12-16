@@ -138,7 +138,7 @@ The natural extension of the construction is to $N$ spin-1/2 particles in the **
 
 The point of the constellation for many spins is that a rotationally covariant question about a symmetric state becomes a geometric question about $N$ points. This is the standard use of the Majorana representation in the study of symmetric multi-qubit states, and the algebra supplies the sphere and the rotor on which the picture rests.
 
-### The Singlet and the Antisymmetric Sector
+### The Singlet and the antisymmetric subspace
 
 The Majorana construction applies to the **symmetric** states; the antisymmetric states are a different sector. The two-spin singlet
 
@@ -146,7 +146,7 @@ $$
 v_{\mathrm{singlet}} = \frac{1}{\sqrt2}\left(v_{\uparrow\downarrow} - v_{\downarrow\uparrow}\right)
 $$
 
-has total angular momentum $s_{\mathrm{tot}} = 0$, no symmetric polynomial of positive degree, and no constellation of stars in the sense above; it is annihilated by every component of the total spin. This is why the singlet is rotationally invariant and why it plays its special role in the companion exercise *Exercise: Two Spins in the Singlet State*; the Majorana picture and the singlet are complementary descriptions of the two-spin-1/2 Hilbert space, the symmetric and antisymmetric sectors.
+has total angular momentum $s_{\mathrm{tot}} = 0$, no symmetric polynomial of positive degree, and no constellation of stars in the sense above; it is annihilated by every component of the total spin. This is why the singlet is rotationally invariant and why it plays its special role in the companion exercise *Exercise: Two Spins in the Singlet State*; the Majorana picture and the singlet are complementary descriptions of the two-spin-1/2 Hilbert space, the symmetric and antisymmetric subspaces.
 
 ## The Geometric Phase of the Star
 
@@ -243,7 +243,7 @@ The Majorana representation is a representation of **pure** states; a mixed stat
 
 1. **Constellations and entanglement.** For symmetric multi-spin-1/2 states the Majorana constellation encodes the entanglement of the constituents in a geometric way. Does the biquaternion framework's idempotent structure, which is natural for a single spin, extend to a natural multi-idempotent object for the constellation? The question borders on the informational subcategory and is left there.
 
-2. **The antisymmetric sector.** The singlet has no Majorana constellation. Is there an algebraic representation of the antisymmetric sector of $N$ spin-1/2 particles that is the counterpart of the constellation picture, and does it use the material sector $\mathbb{B}_{\Phi}$ rather than $\mathbb{B}_{\Psi}$?
+2. **The antisymmetric subspace.** The singlet has no Majorana constellation. Is there an algebraic representation of the antisymmetric subspace of $N$ spin-1/2 particles that is the counterpart of the constellation picture, and does it use the material sector $\mathbb{B}_{\Phi}$ rather than $\mathbb{B}_{\Psi}$?
 
 3. **Degenerate constellations.** When all the stars coincide the state is the coherent state along that axis, a highest-weight state of the corresponding component; for partial coincidences the polynomial has a multiple root, so the individual stars are no longer resolved by the roots on their own. How does the algebra handle the degeneration of the idempotents?
 

@@ -742,7 +742,7 @@ which is a nonzero complex multiple of a minimal idempotent when $\tilde u_{\mat
 
 ### Across the Wall
 
-Seen from the apotent sector $\Sigma_{11}$, the locus $B^2=0$ is the wall at which the two eigenvalues $\lambda_\pm=Q_t\pm iB$ coalesce. The eigenprojectors
+Seen from the apotent stratum $\Sigma_{11}$, the locus $B^2=0$ is the wall at which the two eigenvalues $\lambda_\pm=Q_t\pm iB$ coalesce. The eigenprojectors
 
 $$
 \tilde\Pi_{\mathrm{id},\pm}=\frac12\bigl(e_t\mp i\vec Q/B\bigr)
@@ -1067,7 +1067,7 @@ Read down a column for one algebra and across a row for one concept. The first t
 | $U_t=\operatorname{Sc}\tilde U$, $\vec U=\operatorname{Vect}\tilde U$ | its scalar and vector parts |
 | $\operatorname{Sc}$, $\operatorname{Vect}$ | scalar part, vector part |
 | $\operatorname{Arg}$ | the principal argument in $(-\pi,\pi]$ |
-| $\Sigma_{10}$ | the N-regular, spectrally degenerate sector, the scaled unipotent sector |
+| $\Sigma_{10}$ | the N-regular, spectrally degenerate stratum, the scaled unipotent stratum |
 | $\vec\Pi_{\mathrm{nil}}=\vec Q/Q_t$ | the null vector of the normal form, $\vec\Pi_{\mathrm{nil}}^2=0$ |
 | $\varepsilon=Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$ | the sign of the scalar part of the unit factor |
 | $\zeta,\eta$ | a Jordan chain, $\vec\Pi_{\mathrm{nil}}\zeta=0$, $\vec\Pi_{\mathrm{nil}}\eta=\zeta$ |
@@ -1078,7 +1078,7 @@ Read down a column for one algebra and across a row for one concept. The first t
 - [Worked Examples of the Complete Polar Decomposition of an N-Regular Biquaternion](worked-examples-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the numerical cases of the word, off the wall and on it.
 - [Worked Examples of the Complete Polar Decomposition in the Eigenbasis of an N-Regular Biquaternion](worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-an-n-regular-biquaternion.html), for the same cases read in the eigenbasis and in the Jordan chain.
 - [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html), §*The Eigenvalues* and §*The Eigenprojectors*, for the spectrum and the eigenprojections.
-- [The Spectrum](the-spectrum-of-a-biquaternion.html), for the four sectors, the discriminants, and the degenerate cone.
+- [The Spectrum](the-spectrum-of-a-biquaternion.html), for the four strata, the discriminants, and the degenerate cone.
 - [The Jordan Basis of a Spectrally Degenerate Biquaternion](the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html), for the chain selected by the Hermitian form.
 - [Biquaternion Elementary Functions](biquaternion-elementary-functions.html), for the exponential, the logarithm, the kernel and the principal branch.
 - [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the modulus and the unit factor.

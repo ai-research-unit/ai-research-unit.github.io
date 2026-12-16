@@ -4,7 +4,7 @@
 
 Every element of the biquaternion algebra is exactly one of four things. It is **apotent**, or a non-zero multiple of a non-trivial idempotent, or a non-zero multiple of a unipotent, or it is **square-zero** — nilpotent, the origin included. The four classes are disjoint, and their union is the algebra.
 
-The classification is not a new invariant. The four classes are the four sectors cut by the two quadratic conditions $\langle\tilde Q\rangle_{\natural}\neq0$ and $B^2\neq0$, and the content of the theorem is that the sectors and the classes coincide. The pairing is
+The classification is not a new invariant. The four classes are the four strata cut by the two quadratic conditions $\langle\tilde Q\rangle_{\natural}\neq0$ and $B^2\neq0$, and the content of the theorem is that the sectors and the classes coincide. The pairing is
 
 | class | sector | conditions |
 |---|---|---|
@@ -15,7 +15,7 @@ The classification is not a new invariant. The four classes are the four sectors
 
 Read along a line, the name says what a rescaling of the element reaches and the conditions say which of the two cones it misses. The two readings agree, and the article proves that they must.
 
-The article is a synthesis and belongs to the spectral-strata group. It repeats the short computation that makes the classification immediate, states the normal form and the coefficient of each class, proves the disjointness, and reads the classification on the two real slices. The norm $N=\langle\tilde Q\rangle_{\natural}$ and the dichotomy into potent and apotent are *N-Regularity and N-Degeneracy in the Biquaternion Algebra* and *The N-Regular, Spectrally Regular Sector: Apotent Elements*, §*The Name: Potent and Apotent*; the four sectors read through the two conditions are *Relations between the N Norm and Spectral Regularity and Degeneracy*; the shapes are *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*, *The Square Roots of One and the Idempotents of the Biquaternion Algebra* and *The Product of Two Unipotent Elements and Its Spectrum*; and each sector has its own article: *The N-Regular, Spectrally Regular Sector: Apotent Elements*, *The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements*, *The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements* and *The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements*.
+The article is a synthesis and belongs to the spectral-strata group. It repeats the short computation that makes the classification immediate, states the normal form and the coefficient of each class, proves the disjointness, and reads the classification on the two real slices. The norm $N=\langle\tilde Q\rangle_{\natural}$ and the dichotomy into potent and apotent are *N-Regularity and N-Degeneracy in the Biquaternion Algebra* and *The N-Regular, spectrally regular stratum: Apotent Elements*, §*The Name: Potent and Apotent*; the four strata read through the two conditions are *Relations between the N Norm and Spectral Regularity and Degeneracy*; the shapes are *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*, *The Square Roots of One and the Idempotents of the Biquaternion Algebra* and *The Product of Two Unipotent Elements and Its Spectrum*; and each sector has its own article: *The N-Regular, spectrally regular stratum: Apotent Elements*, *The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements*, *The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements* and *The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements*.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu\in\mathbb{C}$, and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$, and
 
@@ -63,7 +63,7 @@ The lemma is one-directional and that is all the classification needs: a shape a
 
 ## The Four Normal Forms
 
-**Theorem (the classification).** The four sectors are the four potency classes:
+**Theorem (the classification).** The four strata are the four potency classes:
 
 $$
 \Sigma_{11}=\{\text{apotent}\},\qquad
@@ -94,7 +94,7 @@ $$
 
 because $N=0$. Its scalar part is $\tfrac12$, so it is neither $0$ nor $e_t$: a non-trivial idempotent. Hence $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}=2Q_t$; and it is the only coefficient, because a second one would produce a second potency, against item 2 of the lemma at $\digamma_{\mathrm{ptc}}=1/(2Q_t)$.
 
-**$\Sigma_{11}$.** There $N\neq0$ and $B^2\neq0$. By the lemma no multiple is nilpotent, a non-trivial idempotent or unipotent, so the element has no potency and is apotent. Conversely an apotent element cannot lie in any of the other three sectors, each of which has just been shown to produce a potency; so the apotent set is exactly $\Sigma_{11}$.
+**$\Sigma_{11}$.** There $N\neq0$ and $B^2\neq0$. By the lemma no multiple is nilpotent, a non-trivial idempotent or unipotent, so the element has no potency and is apotent. Conversely an apotent element cannot lie in any of the other three strata, each of which has just been shown to produce a potency; so the apotent set is exactly $\Sigma_{11}$.
 
 The theorem is the four-way form of the dichotomy $\mathbb{B}=(\mathcal N\cup\mathcal S)\sqcup\Sigma_{11}$: the union of the two cones is the potent set, and inside it the two conditions separate the three shapes.
 
@@ -123,7 +123,7 @@ $$
 \mathbb{B}=\{\text{apotent}\}\ \sqcup\ \{\text{scaled idempotent}\}\ \sqcup\ \{\text{scaled unipotent}\}\ \sqcup\ \{\text{nilpotent}\}.
 $$
 
-*Proof.* The four sectors are disjoint by definition: each element has one truth value for $N\neq0$ and one for $B^2\neq0$, and the four combinations are the four sectors, so no element is in two of them. The classification identifies each sector with one class, and a bijection between two partitions preserves disjointness and cover; hence the four classes are disjoint and their union is $\mathbb{B}$. The definitions alone would allow a collision only at the trivial shapes, and the identification removes it: the trivial idempotent $e_t$ has $N=1$ and $B^2=0$, so it is in $\Sigma_{10}$, not in the scaled idempotent class; and $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}\neq0$ and $\tilde\Pi_{\mathrm{id}}$ non-trivial is never $0$, so the origin stays in the nilpotent class alone.
+*Proof.* The four strata are disjoint by definition: each element has one truth value for $N\neq0$ and one for $B^2\neq0$, and the four combinations are the four strata, so no element is in two of them. The classification identifies each sector with one class, and a bijection between two partitions preserves disjointness and cover; hence the four classes are disjoint and their union is $\mathbb{B}$. The definitions alone would allow a collision only at the trivial shapes, and the identification removes it: the trivial idempotent $e_t$ has $N=1$ and $B^2=0$, so it is in $\Sigma_{10}$, not in the scaled idempotent class; and $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}\neq0$ and $\tilde\Pi_{\mathrm{id}}$ non-trivial is never $0$, so the origin stays in the nilpotent class alone.
 
 ## The Overlap of the Raw Shapes
 
@@ -141,16 +141,16 @@ No third element is in two shapes. The three exclusions are one line each, and e
 - **A non-zero nilpotent is not idempotent.** If $\tilde Q^2=0$ and $\tilde Q^2=\tilde Q$, then $\tilde Q=0$.
 - **A non-zero nilpotent is not unipotent.** If $\tilde Q^2=0$ and $(\tilde Q-e_t)^2=0$, then $-2\tilde Q+e_t=0$, so $\tilde Q=\tfrac12e_t$; but $\tilde Q^2=\tfrac14e_t\neq0$, a contradiction.
 
-**The two collisions are resolved by the sectors, not by the words.** The four names of the classification are names of the four sectors, and the sectors are disjoint because each element has one truth value for $N\neq0$ and one for $B^2\neq0$. The two contested elements are assigned by those values, and by nothing else:
+**The two collisions are resolved by the sectors, not by the words.** The four names of the classification are names of the four strata, and the sectors are disjoint because each element has one truth value for $N\neq0$ and one for $B^2\neq0$. The two contested elements are assigned by those values, and by nothing else:
 
 | element | $N$ | $B^2$ | sector | name |
 |---|---|---|---|---|
 | $0$ | $0$ | $0$ | $\Sigma_{00}$ | nilpotent |
 | $e_t$ | $1$ | $0$ | $\Sigma_{10}$ | scaled unipotent |
 
-So $e_t$ is idempotent but is not in the scaled idempotent sector, because that sector requires $N=0$ and $N(e_t)=1$; and $0$ is idempotent but is not in the scaled idempotent sector either, because that sector requires $B^2\neq0$ and $B^2(0)=0$. The qualifiers do the same work on the two sides: *non-trivial* removes $0$ and $e_t$ from the idempotent shape, and *scaled* with $\digamma_{\mathrm{scl}}\neq0$ removes $0$ from every shape that carries a coefficient. The unipotent shape is the one that admits $e_t$, at $\digamma_{\mathrm{scl}}=1$, which is where the sector puts it.
+So $e_t$ is idempotent but is not in the scaled idempotent stratum, because that sector requires $N=0$ and $N(e_t)=1$; and $0$ is idempotent but is not in the scaled idempotent stratum either, because that sector requires $B^2\neq0$ and $B^2(0)=0$. The qualifiers do the same work on the two sides: *non-trivial* removes $0$ and $e_t$ from the idempotent shape, and *scaled* with $\digamma_{\mathrm{scl}}\neq0$ removes $0$ from every shape that carries a coefficient. The unipotent shape is the one that admits $e_t$, at $\digamma_{\mathrm{scl}}=1$, which is where the sector puts it.
 
-**The origin is nilpotent, and it is the only element that is nilpotent and idempotent at once.** Its square is zero, so it satisfies the definition of the nilpotent shape literally, and the same equation satisfies the idempotent definition; the pair of evaluations settles the name. The origin is also the element on which the potency stops being single-valued: $\digamma_{\mathrm{ptc}}\cdot0=0$ is nilpotent for every $\digamma_{\mathrm{ptc}}\in\mathbb{C}^\times$, so every non-zero scalar is a potency of $0$. This is why $\Sigma_{00}$ is a cone and not a bundle: on the two mixed sectors the potency is a coordinate on the fibre, with one value per element, and on the nilpotent sector the fibre collapses to a point while the potency ranges over the whole punctured scalar line. The unbounded potency at $0$ is the same statement as the coincidence $N=B^2=0$.
+**The origin is nilpotent, and it is the only element that is nilpotent and idempotent at once.** Its square is zero, so it satisfies the definition of the nilpotent shape literally, and the same equation satisfies the idempotent definition; the pair of evaluations settles the name. The origin is also the element on which the potency stops being single-valued: $\digamma_{\mathrm{ptc}}\cdot0=0$ is nilpotent for every $\digamma_{\mathrm{ptc}}\in\mathbb{C}^\times$, so every non-zero scalar is a potency of $0$. This is why $\Sigma_{00}$ is a cone and not a bundle: on the two mixed sectors the potency is a coordinate on the fibre, with one value per element, and on the nilpotent stratum the fibre collapses to a point while the potency ranges over the whole punctured scalar line. The unbounded potency at $0$ is the same statement as the coincidence $N=B^2=0$.
 
 ## Decided by Two Evaluations
 
@@ -176,7 +176,7 @@ On the material slice $\mathbb{B}_\Phi$ and the informational slice $\mathbb{B}_
 
 The real-slice table reads $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}=2Q_t$ the coefficient; the potency is $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$, imaginary on $\mathbb{B}_\Phi$ and real on $\mathbb{B}_\Psi$. The scaled idempotents are the light rays, and the halving $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$ is the map from a lightlike momentum to a state; it is the reason the idempotent is the potency name of the cone. The scaled unipotents on a slice are the scalars $\tilde Q=\digamma_{\mathrm{scl}}e_t$, the rest frames; the Jordan face of $\Sigma_{10}$ is reached only after complexifying, and the exceptional point is off both slices. The nilpotent name is the apex, where the two cones meet.
 
-**The four regimes.** The physics hub reads the four sectors as four regimes, and the table above is its algebraic side: mass in motion is apotent, the rest frame and the exceptional point are scaled unipotent, the light ray is scaled idempotent, and the vacuum and the nilpotent ladder are nilpotent. *The Partition: Two Invariants and Four Regimes* owns the identification.
+**The four regimes.** The physics hub reads the four strata as four regimes, and the table above is its algebraic side: mass in motion is apotent, the rest frame and the exceptional point are scaled unipotent, the light ray is scaled idempotent, and the vacuum and the nilpotent ladder are nilpotent. *The Partition: Two Invariants and Four Regimes* owns the identification.
 
 ## The Other Normed Algebras
 
@@ -192,13 +192,13 @@ The classification is a theorem about $\mathbb{B}$, and it transfers only where 
 | $\mathbb{B}_{\mathrm{spl}}$ | not the four of $\mathbb{B}$ | the sector partition and the potency partition do not coincide |
 | $\mathbb{B}$ | four | — |
 
-The one entry that needs a word is $\mathbb{B}_{\mathrm{spl}}$, read as the product algebra $\mathbb{H}\oplus\mathbb{H}$ — equivalently $\mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}$ — with reduced norm the product of the two half-norms. That norm is $|Q_+|^2|Q_-|^2$, so its zero set is not the square-zero set: the element with one half zero and the other the identity, $(0,e_t)$, lies in $\Sigma_{00}$ and is idempotent, not nilpotent, and $\Sigma_{01}$ is empty. The identity $\tilde Q^2=2Q_t\tilde Q-Ne_t$ is therefore not available there in the form that makes the two partitions coincide, and the names are not transferred: *The Three Sectors of the Split-Biquaternion Algebra* states its sector side and records the difference, and this article leaves the case at that. The convention matters: under the matrix identification $\mathbb{B}_{\mathrm{spl}}\cong M_2(\mathbb{C})$ the algebra would be $\mathbb{B}$ and the two partitions would coincide; it is the product structure, with its reduced norm, that the row records.
+The one entry that needs a word is $\mathbb{B}_{\mathrm{spl}}$, read as the product algebra $\mathbb{H}\oplus\mathbb{H}$ — equivalently $\mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}$ — with reduced norm the product of the two half-norms. That norm is $|Q_+|^2|Q_-|^2$, so its zero set is not the square-zero set: the element with one half zero and the other the identity, $(0,e_t)$, lies in $\Sigma_{00}$ and is idempotent, not nilpotent, and $\Sigma_{01}$ is empty. The identity $\tilde Q^2=2Q_t\tilde Q-Ne_t$ is therefore not available there in the form that makes the two partitions coincide, and the names are not transferred: *The three strata of the Split-Biquaternion Algebra* states its sector side and records the difference, and this article leaves the case at that. The convention matters: under the matrix identification $\mathbb{B}_{\mathrm{spl}}\cong M_2(\mathbb{C})$ the algebra would be $\mathbb{B}$ and the two partitions would coincide; it is the product structure, with its reduced norm, that the row records.
 
 ## Summary
 
-Every element of $\mathbb{B}$ is exactly one of apotent, scaled idempotent, scaled unipotent, nilpotent — square-zero on the last. The four classes are the four sectors: apotent is $\Sigma_{11}$, scaled idempotent is $\Sigma_{01}$, scaled unipotent is $\Sigma_{10}$, nilpotent is $\Sigma_{00}$.
+Every element of $\mathbb{B}$ is exactly one of apotent, scaled idempotent, scaled unipotent, nilpotent — square-zero on the last. The four classes are the four strata: apotent is $\Sigma_{11}$, scaled idempotent is $\Sigma_{01}$, scaled unipotent is $\Sigma_{10}$, nilpotent is $\Sigma_{00}$.
 
-The name is read from the two quadratic conditions $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ and $B^2=Q_x^2+Q_y^2+Q_z^2$, and from nothing else. The normal form is then $\tilde Q=\digamma_{\mathrm{scl}}u$ with $\digamma_{\mathrm{scl}}=Q_t$ on $\Sigma_{10}$ and $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}=2Q_t$ on $\Sigma_{01}$; the coefficient is the eigenvalue, the potency is its reciprocal $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$, and the nilpotent sector is square-zero entire.
+The name is read from the two quadratic conditions $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ and $B^2=Q_x^2+Q_y^2+Q_z^2$, and from nothing else. The normal form is then $\tilde Q=\digamma_{\mathrm{scl}}u$ with $\digamma_{\mathrm{scl}}=Q_t$ on $\Sigma_{10}$ and $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}=2Q_t$ on $\Sigma_{01}$; the coefficient is the eigenvalue, the potency is its reciprocal $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$, and the nilpotent stratum is square-zero entire.
 
 The qualifiers are part of the theorem. The origin is the trivial nilpotent of $\Sigma_{00}$ and $e_t$ is a unipotent of $\Sigma_{10}$, so the four names are disjoint and cover; without the qualifiers the trivial shapes would be in two classes at once.
 
@@ -213,7 +213,7 @@ On a real slice the four names collapse to three strata and an apex, and the two
 | $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ | the quaternionic norm |
 | $B^2=Q_x^2+Q_y^2+Q_z^2$ | the square of the vector part, $\vec Q^2=-B^2e_t$ |
 | $\mathcal N=\{N=0\}$, $\mathcal S=\{B^2=0\}$ | the null cone and the spectral cone |
-| $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ | the four sectors |
+| $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ | the four strata |
 | apotent | no non-zero multiple is nilpotent, idempotent or unipotent |
 | scaled unipotent | $\digamma_{\mathrm{scl}}u$ with $u$ unipotent, $\digamma_{\mathrm{scl}}\neq0$; the class $\Sigma_{10}$ |
 | scaled idempotent | $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent; the class $\Sigma_{01}$ |
@@ -223,14 +223,14 @@ On a real slice the four names collapse to three strata and an apex, and the two
 
 ## Further Reading
 
-- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four sectors, the two conditions and the chain of invariants.
+- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four strata, the two conditions and the chain of invariants.
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the norm, its cone and the criterion of invertibility.
-- [The N-Regular, Spectrally Regular Sector: Apotent Elements](the-n-regular-spectrally-regular-sector-apotent-elements.html), for the potency, the apotent class and the dichotomy.
-- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for $\Sigma_{10}$, the coefficient $Q_t$ and the potency $1/Q_t$.
-- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for $\Sigma_{01}$, the coefficient $2Q_t$ and the halving potency $1/(2Q_t)$.
-- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html), for $\Sigma_{00}$ and the nilpotent cone.
+- [The N-Regular, spectrally regular stratum: Apotent Elements](the-n-regular-spectrally-regular-stratum-apotent-elements.html), for the potency, the apotent class and the dichotomy.
+- [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html), for $\Sigma_{10}$, the coefficient $Q_t$ and the potency $1/Q_t$.
+- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), for $\Sigma_{01}$, the coefficient $2Q_t$ and the halving potency $1/(2Q_t)$.
+- [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html), for $\Sigma_{00}$ and the nilpotent cone.
 - [The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra](the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html), for the classification of the nilpotents.
 - [The Square Roots of One and the Idempotents of the Biquaternion Algebra](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents.
 - [The Product of Two Unipotent Elements and Its Spectrum](the-product-of-two-unipotent-elements-and-its-spectrum.html), for the unipotents $e_t+\vec\Pi_{\mathrm{nil}}$.
 - [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the two zero-divisor classes and the cone.
-- [The Three Sectors of the Split-Biquaternion Algebra](the-three-sectors-of-the-split-biquaternion-algebra.html), for the algebra where the sector partition and the potency partition disagree.
+- [The three strata of the Split-Biquaternion Algebra](the-three-strata-of-the-split-biquaternion-algebra.html), for the algebra where the sector partition and the potency partition disagree.

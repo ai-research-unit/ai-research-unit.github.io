@@ -49,7 +49,7 @@ f(D)-f(E)=\frac{\lambda_{1}}{3},
 A(D)-A(E)=\frac{1}{64\pi^{2}}\Bigl[\tfrac{14}{3}\lambda_{1}^{2}+16\lambda_{1}\lambda_{2}+8g_{4}^{4}-\tfrac43y^{4}\Bigr].
 $$
 
-**Three sectors, three answers.** The scalar bracket's sign is $\operatorname{sign}\lambda_{1}$ on the cone; the
+**Three strata, three answers.** The scalar bracket's sign is $\operatorname{sign}\lambda_{1}$ on the cone; the
 gauge term is always positive; the fermion term is always negative. So the loop prefers $D$ when
 $8g_{4}^{4}$ beats the scalar bracket plus $\tfrac43y^{4}$, and $E$ otherwise.
 

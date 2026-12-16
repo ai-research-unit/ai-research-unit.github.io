@@ -42,7 +42,7 @@ The charges are $Q_{u,c,t}=+\tfrac23$, $Q_{d,s,b}=-\tfrac13$, $Q_{e,\imath,\tau}
 There are no photon self-vertices, no mixed photon–gluon self-vertices, no scalar and no four-fermion terms at dimension four.
 
 ### 3. The twelve parameters
-$g_s$, $e$, nine masses $m_u,m_d,m_s,m_c,m_b,m_t,m_e,m_\mu,m_\tau$, and $\theta_{\mathrm{QCD}}$. With $\tilde G_{a,\imath\jmath}=\tfrac12\varepsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$, the theta normalisation makes its integral $32\pi^2$ times an integer.
+$g_s$, $e$, nine masses $m_u,m_d,m_s,m_c,m_b,m_t,m_e,m_\mu,m_\tau$, and $\theta_{\mathrm{QCD}}$. With $\tilde G_{a,\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$, the theta normalisation makes its integral $32\pi^2$ times an integer.
 
 ### 4. What is not in the density
 The gauge-fixing terms $-\frac1{2\zeta}(\partial_\imath G_{a,\imath})^2-\frac1{2\xi}(\partial_\imath A_{\imath})^2$ and the ghost term belong to the promotion, not the classical density. They depend on gauge parameters and are not physical fields.

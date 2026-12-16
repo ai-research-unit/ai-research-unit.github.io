@@ -11,7 +11,7 @@
 
 A field is a section of a bundle associated to a representation: the carrier has dimension $n$, the group $G$ has a representation $\rho$ of dimension $n$, and the field is a map into that representation's space; if no such $\rho$ exists there is no field, and the sector has not a missing action but an absent object. The dimension is $1$ for the line $\mathbb{R}e_t$, $2$ for the plane $\Sigma(\vec u)$ and $3$ for the vector part $\mathfrak{k}$, and a group with no $n$-dimensional representation cannot accept that carrier. The reality type is read off the carrier's own sector, because the three carriers do not sit in one algebra-element type: $\mathfrak{k}$ lies in the anti-Hermitian material sector $\mathbb{B}_{\Phi}$, so its representation must admit anti-Hermitian generators — which is why the corpus's connections are anti-Hermitian; the plane $\Sigma$ lies in the informational sector $\mathbb{B}_{\Psi}$, so its representation is the one-sided left action, and its reality type is what makes the electroweak fermion's chirality a problem rather than a choice; the line is the trivial carrier with the trivial representation. The one exception: the $n=3$ slot is a connection, whose value space is the group's adjoint — $\mathbf{15}$, the octet, the triplet, the singlet — and whose spin index is the frame's; the dimension rule is therefore a rule for the two matter columns, since $\mathrm{SU}(4)$ and $\mathrm{U}(1)$ have no three-dimensional irreducible representation at all and, where one exists, it is not the representation the connection uses. The naming trap: the closures are the centre, the spinor space and the material sector, of dimensions $2$, $4$ and $4$, not the carriers' $1$, $2$ and $3$ — a table writing "the material sector, dimension $3$" has put a closure's name on a carrier's dimension.
 
-### 2. The four sectors read off the condition
+### 2. The four strata read off the condition
 
 | force | group | $n=1$: the line (spin $0$) | $n=2$: the plane (spin $\frac12$) | $n=3$: the vector part (spin $1$), carried by the connection in the adjoint |
 |---|---|---|---|---|
@@ -66,6 +66,6 @@ A group can only decline a carrier: it accepts a carrier exactly when it has a r
 
 ## What This Simplification Omits
 
-- The four sectors' own phrasings quoted in the introduction, the fuller derivation of each case, the summary of notation, the summary, and the further reading.
+- The four strata' own phrasings quoted in the introduction, the fuller derivation of each case, the summary of notation, the summary, and the further reading.
 
 Kept: the condition with both matching requirements and all three reality-type readings, the closure-versus-carrier naming trap; the full four-row acceptance table with the gravity caveat; all four sector paragraphs with their dimensions, declines, effective actions, external matter, chiral wall and matrix-scalar count; the four causes of an empty slot; the necessary-not-sufficient point; and all four value statements plus the layout claim, with the disclaimers.

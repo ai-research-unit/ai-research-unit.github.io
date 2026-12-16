@@ -48,7 +48,7 @@ The Bianchi identity,
 $$
 D_\imath\widetilde F_{a,\imath\jmath}=0,
 \qquad
-\widetilde F_{a,\imath\jmath}=\tfrac12\epsilon_{\imath\jmath\rho\sigma}F_{a,\rho\sigma},
+\widetilde F_{a,\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{a,\rho\sigma},
 $$
 
 is kinematic and follows from $F=dW+gW\wedge W$.

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the plane lies in the scaled idempotent sector $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector.
+**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector.
 
 **The question.** The spin-half carrier is a null plane. Is it also spectrally degenerate, and where inside an ideal do the two eigenvalues coincide?
 
@@ -10,7 +10,7 @@
 
 **What the article proves.** In this order. That $B^2(\lambda P)=-\lambda^2/4$, so the plane is spectrally regular away from the origin. That the spectrum of $\lambda P$ is $\{0,\lambda\}$ and that of $P$ is $\{0,1\}$. That every element of an ideal has spectrum $\{0,\tau\}$, that the degenerate elements are those of trace zero, that they form a complex line, and that they are exactly the square-zero elements. The comparison with the centre and the vector part.
 
-**What the article does not do.** It does not treat the determinant on the same spaces, which is [The Spin-Half Biquaternion Space and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-n-norm-regularity-in-m2c.html); it does not treat the sector table in full, which is [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html).
+**What the article does not do.** It does not treat the determinant on the same spaces, which is [The Spin-Half Biquaternion Space and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-n-norm-regularity-in-m2c.html); it does not treat the sector table in full, which is [The Spin-Half Biquaternion Space and the strata of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-strata-of-n-and-spectral-regularity-in-m2c.html).
 
 **Conventions.** $Q_t=\tfrac12\operatorname{tr}A$, $N=\det A$, $B^2=\det A-\tfrac14(\operatorname{tr}A)^2$, $\Delta=-4B^2$. The eigenvalues are $\lambda_\pm=\tfrac12\tau\pm\tfrac12\sqrt{\Delta}$. The basis of the ideal is $(P,E_2P)$ with $E_2=-i\sigma_2$, and $E_2P$ at the axis $e_3$ is the matrix with the single entry $i$ in position $(2,1)$.
 
@@ -93,7 +93,7 @@ a real plane, verified: $\tau(\nu)=0$, $\nu^2=0$, $\det\nu=0$.
 | plane $\mathbb{C}P$ | $\lambda^2$ | $\{0\}$ |
 | skew-adjoint part $\mathfrak{su}(2)$, real $v$ | $-4\lvert v\rvert^2$ | $\{0\}$ |
 
-**Where the carriers sit.** The plane away from the origin is the scaled idempotent sector $\Sigma_{01}$, the centre is the scaled unipotent sector $\Sigma_{10}$, the vector part is the apotent sector $\Sigma_{11}$. The sector $\Sigma_{00}$ is met by no carrier except at the origin, but the degenerate line of each ideal lies in it, except at the origin.
+**Where the carriers sit.** The plane away from the origin is the scaled idempotent stratum $\Sigma_{01}$, the centre is the scaled unipotent stratum $\Sigma_{10}$, the vector part is the apotent stratum $\Sigma_{11}$. The stratum $\Sigma_{00}$ is met by no carrier except at the origin, but the degenerate line of each ideal lies in it, except at the origin.
 
 ## Worked Example
 
@@ -131,6 +131,6 @@ Inside an ideal every element has spectrum $\{0,\tau\}$; the degenerate elements
 
 - [The Spin-Half Biquaternion Space and Spectral Regularity](the-spin-half-biquaternion-space-and-spectral-regularity.html), for the source's eigenvalue computation.
 - [The Spin-Half Biquaternion Space and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-n-norm-regularity-in-m2c.html), for the determinant on the same spaces.
-- [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html), for the sector table.
+- [The Spin-Half Biquaternion Space and the strata of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-strata-of-n-and-spectral-regularity-in-m2c.html), for the sector table.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the quadratic relation in the biquaternion algebra.
 - [The Spin-Zero Centre Subspace and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-spectral-regularity-in-m2c.html), for the opposite extreme, where the whole carrier is degenerate.

@@ -59,11 +59,11 @@ which are the idempotent multiples and the nilpotents of index two. The scalar $
 
 ## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra; the law above names none. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. Here the degenerate sectors are the Peirce corners at the declared axis, and the banner is the axis they cost.
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra; the law above names none. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. Here the degenerate stratums are the Peirce corners at the declared axis, and the banner is the axis they cost.
 
 ### The Oriented Orthonormal Basis
 
-The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the equation above is an operator array and the mass is the off-diagonal entry that couples the two values. The two degenerate sectors are one corner and one nilpotent, read at the same axis.
+The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{\mathrm r2}$ are a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; in them the equation above is an operator array and the mass is the off-diagonal entry that couples the two values. The two degenerate stratums are one corner and one nilpotent, read at the same axis.
 
 ### The Peirce Basis
 
@@ -201,7 +201,7 @@ On the branch $\nu'_t=+\nu_m$ the factor vanishes, so $\tilde\Xi_{0}=A\tilde\Xi_
 
 This asymmetry belongs to the sign convention of the pair and not to the physics: the polarization is the sum of the two components, and at $+\nu_m$ the two components cancel in that sum. The hypothesis $N(A)\neq0$ of the proposition fails exactly here, and the rest frame is the one momentum at which the map $\tilde X\mapsto\tilde\Xi_{0}$ is not a bijection. The consequence is worth stating once, because it is easy to misread a table of rest-frame solutions: a rest-frame field of this corpus is a superposition of the two branches, one of each sign of the frequency, and no single-frequency rest field of the positive branch exists.
 
-## The Sector $\Sigma_{01}$: a Scaled Projection
+## The stratum $\Sigma_{01}$: a Scaled Projection
 
 ### The Condition and Its Form
 
@@ -277,7 +277,7 @@ so the massless momentum itself sits in this sector, with $\kappa$ its wave numb
 
 The sector keeps a direction and a weight and has no frame. That is what makes it the sector of a ray and not of a transformation: the idempotent says which plane survives and the weight says how much and with what phase, and neither says how the field is moving. A moving field of this sector has its frame in the momentum, and the momentum's frame is the factor $A$ that the proposition of §*The Norm of the Factor* shows to be blind to degeneracy.
 
-## The Sector $\Sigma_{00}$: a Nilpotent
+## The stratum $\Sigma_{00}$: a Nilpotent
 
 ### The Condition and Its Form for $\Sigma_{00}$
 

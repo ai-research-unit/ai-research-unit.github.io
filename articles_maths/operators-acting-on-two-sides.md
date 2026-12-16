@@ -305,7 +305,7 @@ $$
 
 *Proof.* Anti-self-adjointness is $BXA=-AXB$ for all $X$. On the matrix units, $B_{ik}A_{lj}=-A_{ik}B_{lj}$. If $A=0$ the operator is zero. Otherwise choose $(k_0,i_0)$ with $A_{k_0i_0}\neq0$ and put $\mu=-B_{k_0i_0}/A_{k_0i_0}$; then $B=\mu A$. Substituting back gives $2\mu AXA=0$ for all $X$, and $AXA$ is not identically zero for $A\neq0$, so $\mu=0$ and $B=0$. The zero operator is anti-self-adjoint.
 
-**The reading.** The plain form has a self-adjoint sector and no antisymmetric sector among the nonzero two-sided operators. The asymmetry is the asymmetry of the swap: a self-adjoint pair is a pair of proportional parameters, and the proportionality is symmetric; an antisymmetric pair would need an antisymmetric proportionality, and the only antisymmetric scalar is zero.
+**The reading.** The plain form has a self-adjoint sector and no antisymmetric subspace among the nonzero two-sided operators. The asymmetry is the asymmetry of the swap: a self-adjoint pair is a pair of proportional parameters, and the proportionality is symmetric; an antisymmetric pair would need an antisymmetric proportionality, and the only antisymmetric scalar is zero.
 
 ## Isometries and Multiplicative Members
 

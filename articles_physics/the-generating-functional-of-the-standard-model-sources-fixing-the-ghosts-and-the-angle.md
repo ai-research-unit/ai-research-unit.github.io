@@ -105,9 +105,9 @@ So in $Z$ the angle is a phase $e^{i\theta n}$ multiplying each topological sect
 **The density is a total derivative, and that is what makes the angle a parameter.** In four dimensions the pseudoscalar density is the divergence of a Chern–Simons current,
 
 $$
-F_{a,\imath\jmath}\tilde F_{a,\imath\jmath}=\partial_{\imath}K_{\imath},
+\sum_{a,\imath,\jmath}F_{a,\imath\jmath}\tilde F_{a,\imath\jmath}=\sum_{\imath}\partial_{\imath}K_{\imath},
 \qquad
-K_{\imath}=2\epsilon_{\imath\jmath\rho\sigma}\Bigl(A_{a,\jmath}\partial_{\rho}A_{a,\sigma}+\tfrac{2}{3}g_{s}f_{abc}A_{a,\jmath}A_{b,\rho}A_{c,\sigma}\Bigr),
+K_{\imath}=2\sum_{\jmath,\rho,\sigma}\sum_a\epsilon_{\imath\jmath\rho\sigma}\Bigl(A_{a,\jmath}\partial_{\rho}A_{a,\sigma}+\tfrac{2}{3}g_{s}\sum_{b,c}f_{abc}A_{a,\jmath}A_{b,\rho}A_{c,\sigma}\Bigr),
 $$
 
 so its integral over a closed manifold is zero and its integral over $\mathbb R^{4}$ is a surface term at infinity. Two consequences follow and they are the whole section: the operator adds no local dynamics, and its integral depends only on the behaviour at the boundary.

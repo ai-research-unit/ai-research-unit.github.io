@@ -44,7 +44,7 @@
 
 <a href="../articles_maths/relations-between-the-split-quaternion-norm-and-spectral-regularity-and-degeneracy.html">Relations between the Split-Quaternion Norm and Spectral Regularity and Degeneracy</a>
 
-<a href="../articles_maths/the-four-sectors-of-the-split-quaternion-algebra.html">The Four Sectors of the Split-Quaternion Algebra</a>
+<a href="../articles_maths/the-four-strata-of-the-split-quaternion-algebra.html">The four strata of the Split-Quaternion Algebra</a>
 
 #### Element Representations
 

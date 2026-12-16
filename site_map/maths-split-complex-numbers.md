@@ -70,7 +70,7 @@
 
 <a href="../articles_maths/relations-between-the-split-norm-and-spectral-regularity-and-degeneracy.html">Relations between the Split Norm and Spectral Regularity and Degeneracy</a>
 
-<a href="../articles_maths/the-four-sectors-of-the-split-complex-algebra.html">The Four Sectors of the Split-Complex Algebra</a>
+<a href="../articles_maths/the-four-strata-of-the-split-complex-algebra.html">The four strata of the Split-Complex Algebra</a>
 
 #### Element Representations
 

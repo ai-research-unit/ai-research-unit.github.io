@@ -27,7 +27,7 @@ Why eight and not six. A count that begins at the electroweak sector finds six: 
 **Three gluons, one constant.**
 
 $$
-\Gamma_{abc,\imath\jmath\rho}(k_1,k_2,k_3)=-\,g_s f_{abc}\bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+g_{\jmath\rho}(k_2-k_3)_\imath+g_{\rho\imath}(k_3-k_1)_\jmath\bigr],
+\Gamma_{abc,\imath\jmath\rho}(k_1,k_2,k_3)=-\,g_s f_{abc}\bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+(g^{-1})_{\jmath\rho}(k_2-k_3)_\imath+(g^{-1})_{\rho\imath}(k_3-k_1)_\jmath\bigr],
 $$
 
 with all momenta incoming. The colour factor is the structure constant and nothing else; the Lorentz structure is antisymmetric under the exchange of two legs, as the colour factor is.
@@ -35,7 +35,7 @@ with all momenta incoming. The colour factor is the structure constant and nothi
 **Four gluons.**
 
 $$
-\Gamma_{abcd,\imath\jmath\rho\sigma}=-\,i\,g_s^2\bigl[f_{abe}f_{cde}(g_{\imath\rho}g_{\jmath\sigma}-g_{\imath\sigma}g_{\jmath\rho})+\text{two permutations}\bigr].
+\Gamma_{abcd,\imath\jmath\rho\sigma}=-\,i\,g_s^2\bigl[f_{abe}f_{cde}((g^{-1})_{\imath\rho}(g^{-1})_{\jmath\sigma}-(g^{-1})_{\imath\sigma}(g^{-1})_{\jmath\rho})+\text{two permutations}\bigr].
 $$
 
 The two coefficients are one number squared and one number. The four-gluon vertex is the square of the three-gluon vertex's colour factor, because both come from the same commutator term. A theory with a three-gluon vertex of strength $\kappa g_s$ would have a four-gluon vertex of strength $\kappa^2g_s^2$, and the equality is the statement that the curvature is the commutator of one covariant derivative and not an independent object.
@@ -45,7 +45,7 @@ The two coefficients are one number squared and one number. The four-gluon verte
 The photon and the $Z$, each with the charged pair.
 
 $$
-\Gamma_{\gamma WW,\imath\jmath\rho}=i\hat e \bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+g_{\jmath\rho}(k_2-k_3)_\imath+g_{\rho\imath}(k_3-k_1)_\jmath\bigr],
+\Gamma_{\gamma WW,\imath\jmath\rho}=i\hat e \bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+(g^{-1})_{\jmath\rho}(k_2-k_3)_\imath+(g^{-1})_{\rho\imath}(k_3-k_1)_\jmath\bigr],
 $$
 
 and the $Z$ rule is the same with $\hat e$ replaced by $\hat g\cos\theta_W$.
@@ -63,7 +63,7 @@ Why there is no three-$W$ vertex. Charge conservation. Three $W$ fields carry ch
 Four structures, one tensor bracket, four coefficients.
 
 $$
-\Gamma_{4V}=-\,i\,c_{4V}\bigl[2\delta_{\imath\jmath}g_{\rho\sigma}-g_{\imath\rho}g_{\jmath\sigma}-g_{\imath\sigma}g_{\jmath\rho}\bigr],
+\Gamma_{4V,\imath\jmath\rho\sigma}=-\,i\,c_{4V}\bigl[2\delta_{\imath\jmath}g_{\rho\sigma}-(g^{-1})_{\imath\rho}(g^{-1})_{\jmath\sigma}-(g^{-1})_{\imath\sigma}(g^{-1})_{\jmath\rho}\bigr],
 $$
 
 with $c_{4V}$ one of the four entries of the table and the indices $\imath\jmath$ on one $W$ pair and $\rho\sigma$ on the other.
@@ -91,7 +91,7 @@ Gauge invariance is the reason, and it is a counting statement. The eight coeffi
 
 The precise form of the constraint. If the triple coupling is written $\kappa\,\hat g\cos\theta_W$ and the quartic $\hat g^2\cos^2\theta_W$, then $\kappa\ne1$ is a theory in which the curvature is not the commutator of the covariant derivative that couples to the fermions. The deviation is measurable — it changes the $W$ pair production cross section — and the measurement is a measurement of $\kappa=1$ and not of a new parameter.
 
-What the corpus's framework adds. Nothing. The eight coefficients are imported with the rest, and the algebra's role is exhausted at the $\mathrm{U}(2)$ ceiling of [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-sector-of-the-biquaternions-is-u2.html). The one structural statement the corpus makes is that the gluon pair has no algebra element to live in, and its colour factor is therefore written with indices external to $\mathbb{B}$.
+What the corpus's framework adds. Nothing. The eight coefficients are imported with the rest, and the algebra's role is exhausted at the $\mathrm{U}(2)$ ceiling of [The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-subalgebra-of-the-biquaternions-is-u2.html). The one structural statement the corpus makes is that the gluon pair has no algebra element to live in, and its colour factor is therefore written with indices external to $\mathbb{B}$.
 
 ## What the Structures Cost
 
@@ -144,5 +144,5 @@ The eight structures do not add rows to the list. They group into four families,
 - [The Lagrangian and Quantum Chromodynamics: The Triplet, the Octet and the Feynman Rules](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html). The gluon pair, derived.
 - [The Lagrangian and the W and Z Bosons](the-lagrangian-and-the-w-and-z-bosons.html). The electroweak triple and quartic, derived.
 - [The Four Field Strengths](the-four-field-strengths-one-kinetic-piece-per-gauge-field.html). The pieces these structures live in.
-- [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-sector-of-the-biquaternions-is-u2.html). Why the colour factor is written externally.
+- [The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-subalgebra-of-the-biquaternions-is-u2.html). Why the colour factor is written externally.
 - [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html). The counts, with the rule that produces each.

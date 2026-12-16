@@ -4,7 +4,7 @@
 
 **The names.** All four potency names are asserted: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$, and nilpotent $\Sigma_{00}$ — the last trivial, at the origin alone, the algebra being reduced.
 
-An element $q=t+bj$ carries two quadratic conditions. The **split norm** $q\bar q=t^2-b^2$ is the determinant of left multiplication and the product of the eigenvalues; it vanishes exactly on the non-invertibles. The **spectral condition** $b^2$ is a quarter of the discriminant and the square of half the eigenvalue difference; it vanishes exactly when the eigenvalues coincide. This article compares them, proves that neither implies the other, and reads the four combinations as four sectors. The mixed sectors are the point: a zero divisor with distinct eigenvalues, and an invertible element with a repeated one.
+An element $q=t+bj$ carries two quadratic conditions. The **split norm** $q\bar q=t^2-b^2$ is the determinant of left multiplication and the product of the eigenvalues; it vanishes exactly on the non-invertibles. The **spectral condition** $b^2$ is a quarter of the discriminant and the square of half the eigenvalue difference; it vanishes exactly when the eigenvalues coincide. This article compares them, proves that neither implies the other, and reads the four combinations as four strata. The mixed sectors are the point: a zero divisor with distinct eigenvalues, and an invertible element with a repeated one.
 
 **Notation.** An element is $q=t+bj$, its conjugate is $\bar q=t-bj$, and the idempotents are $e_\pm=\tfrac12(1\pm j)$. The idempotent coordinates are $u=t+b$ and $v=t-b$, so that $q=ue_+ +ve_-$, the eigenvalues are $\lambda_+=u$ and $\lambda_-=v$, the split norm is $q\bar q=uv$, and $b=(u-v)/2$. The split norm is indefinite and is not a length. The corpus writes the same element $Q=q+jq'$, with its $q,q'$ equal to $t,b$ here and its $\Pi_\pm$ equal to the $e_\pm$.
 
@@ -111,7 +111,7 @@ $$
 
 *Proof.* The norm is $t^2$, and $1/t$ is the inverse. The characteristic polynomial is $(X-t)^2$, whose only root is $t$; the minimal polynomial is $X-t$ because $q-t=0$.
 
-**Corollary.** The sector $\Sigma_{10}$ is exactly $\mathbb{R}^{\times}$, with the two components $\mathbb{R}_{>0}$ and $\mathbb{R}_{<0}$.
+**Corollary.** The stratum $\Sigma_{10}$ is exactly $\mathbb{R}^{\times}$, with the two components $\mathbb{R}_{>0}$ and $\mathbb{R}_{<0}$.
 
 *Proof.* The conditions are $b=0$ and $t^2-b^2=t^2\neq0$, that is $t\neq0$.
 
@@ -148,9 +148,9 @@ m_q^2, & \deg m_q=1.
 \end{cases}
 $$
 
-Consequently the minimal polynomial separates exactly the four sectors and adds no stratum.
+Consequently the minimal polynomial separates exactly the four strata and adds no stratum.
 
-*Proof.* The coefficients $2t$ and $q\bar q$ give $t$ and $b^2=t^2-q\bar q$; the eigenvalues $t\pm b$ follow up to order. If $b\neq0$, the minimal polynomial is $p_q$; if $b=0$, it is $X-t$ and its square is $p_q$. The four root patterns are two distinct non-zero roots, two distinct roots with one zero, a double non-zero root, and a double root at zero; they are the four sectors.
+*Proof.* The coefficients $2t$ and $q\bar q$ give $t$ and $b^2=t^2-q\bar q$; the eigenvalues $t\pm b$ follow up to order. If $b\neq0$, the minimal polynomial is $p_q$; if $b=0$, it is $X-t$ and its square is $p_q$. The four root patterns are two distinct non-zero roots, two distinct roots with one zero, a double non-zero root, and a double root at zero; they are the four strata.
 
 In the biquaternion algebra, as *[The Spectrum](the-spectrum-of-a-biquaternion.html)* proves, the minimal polynomial refines the degenerate cone into a scalar, a nilpotent and a unipotent stratum, and the last two are defective. In $\mathbb{C}_{\mathrm{spl}}$ no refinement exists, because the algebra is reduced and every element is semisimple.
 
@@ -166,7 +166,7 @@ In the biquaternion algebra, as *[The Spectrum](the-spectrum-of-a-biquaternion.h
 | $\mathbb{H}_{\mathrm{spl}}$ | indefinite | the cone $\langle\vec v\rangle_{\natural}=0$ | non-zero null vector part | yes |
 | $\mathbb{B}$ | $Q_t^2+B^2$, complex-valued | the cone $B^2=0$ | nilpotent and unipotent strata | yes |
 
-In $\mathbb{C}$ and $\mathbb{H}$ the norm is positive definite and vanishes only at the origin; $\Sigma_{01}$ is empty and the picture has three non-empty sectors, with $\Sigma_{00}=\{0\}$. In $\mathbb{H}_{\mathrm{spl}}$ and $\mathbb{B}$ the mixed sectors are non-empty, but the degenerate locus is a cone carrying defective elements. In $\mathbb{C}_{\mathrm{spl}}$ the norm is indefinite, the conditions are independent, the degenerate locus is a line, and every element is semisimple. The plane is therefore the unique algebra with four non-empty sectors and no defective stratum; the geometry of the sectors is *The Four Sectors of the Split-Complex Algebra*.
+In $\mathbb{C}$ and $\mathbb{H}$ the norm is positive definite and vanishes only at the origin; $\Sigma_{01}$ is empty and the picture has three non-empty sectors, with $\Sigma_{00}=\{0\}$. In $\mathbb{H}_{\mathrm{spl}}$ and $\mathbb{B}$ the mixed sectors are non-empty, but the degenerate locus is a cone carrying defective elements. In $\mathbb{C}_{\mathrm{spl}}$ the norm is indefinite, the conditions are independent, the degenerate locus is a line, and every element is semisimple. The plane is therefore the unique algebra with four non-empty sectors and no defective stratum; the geometry of the sectors is *The four strata of the Split-Complex Algebra*.
 
 The sign of $j^2$ separates the definite norm and complex spectrum of $\mathbb{C}$ from the indefinite norm and real spectrum of $\mathbb{C}_{\mathrm{spl}}$.
 
@@ -176,7 +176,7 @@ The split norm $q\bar q=t^2-b^2$ is the determinant of $L_q$ and the product of 
 
 The conditions are independent: $1+j$ has zero norm and eigenvalues $2,0$; $2$ has non-zero norm and repeated eigenvalue $2$. The null lines $t=\pm b$ are the zero divisors; the real axis minus the origin is the group of invertibles with repeated eigenvalue $t$; the origin is the unique element degenerate for both and is not a zero divisor.
 
-The four combinations are $\Sigma_{11}$, $\Sigma_{01}$, $\Sigma_{10}$ and $\Sigma_{00}$. The norm separates units from non-invertibles, the spectral condition regular from degenerate spectra, and the characteristic polynomial the four sectors. The minimal polynomial adds nothing: it reproduces the same four types, unlike the biquaternion case, where it refines the degenerate cone into three strata. The plane is the unique algebra of the table with four non-empty sectors and no defective element.
+The four combinations are $\Sigma_{11}$, $\Sigma_{01}$, $\Sigma_{10}$ and $\Sigma_{00}$. The norm separates units from non-invertibles, the spectral condition regular from degenerate spectra, and the characteristic polynomial the four strata. The minimal polynomial adds nothing: it reproduces the same four types, unlike the biquaternion case, where it refines the degenerate cone into three strata. The plane is the unique algebra of the table with four non-empty sectors and no defective element.
 
 ## Summary of Notation
 
@@ -198,7 +198,7 @@ The four combinations are $\Sigma_{11}$, $\Sigma_{01}$, $\Sigma_{10}$ and $\Sigm
 ## Further Reading
 
 - [Spectral Regularity and Degeneracy in the Split-Complex Algebra](spectral-regularity-and-degeneracy-in-the-split-complex-algebra.html), for the eigenvalue problem and the criterion.
-- [The Four Sectors of the Split-Complex Algebra](the-four-sectors-of-the-split-complex-algebra.html), for the geometry of the four sectors.
+- [The four strata of the Split-Complex Algebra](the-four-strata-of-the-split-complex-algebra.html), for the geometry of the four strata.
 - [Zero Divisors of the Split-Complex Algebra](zero-divisors-of-the-split-complex-algebra.html), for the null lines and the annihilators.
 - [Norm and Invertibility in the General Split-Complex Algebra](norm-and-invertibility-in-the-general-split-complex-algebra.html), for the split norm.
 - [Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number](eigenvalue-decomposition-and-eigenbasis-of-a-split-complex-number.html), for the spectral decomposition.

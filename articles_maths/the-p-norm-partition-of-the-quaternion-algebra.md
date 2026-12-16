@@ -107,7 +107,7 @@ $$
 
 ## The Third Cut and the Spectral Strata
 
-**Remark (the spectral strata).** The spectrum of the left multiplication by $\tilde q$ is $q_t\pm i\lvert\vec q\rvert$, and the spectral strata of [The Three Sectors of the Quaternion Algebra](the-three-sectors-of-the-quaternion-algebra.html) are the non-real quaternions, the real axis minus the origin, and the origin. The three strata answer the question of the distinctness of the eigenvalues; the three P-classes answer the question of the sign of $q_t^2-\lvert\vec q\rvert^2$. The two questions are different, and the two partitions are independent.
+**Remark (the spectral strata).** The spectrum of the left multiplication by $\tilde q$ is $q_t\pm i\lvert\vec q\rvert$, and the spectral strata of [The three strata of the Quaternion Algebra](the-three-strata-of-the-quaternion-algebra.html) are the non-real quaternions, the real axis minus the origin, and the origin. The three strata answer the question of the distinctness of the eigenvalues; the three P-classes answer the question of the sign of $q_t^2-\lvert\vec q\rvert^2$. The two questions are different, and the two partitions are independent.
 
 **Proposition (the independence).** Each spectral stratum meets each P-class: the non-real quaternions meet all three, since $e_t+\tfrac12\vec e_x$ is timelike, $e_t+\vec e_x$ is null and $e_t+2\vec e_x$ is spacelike; the real axis minus the origin lies in the timelike class; the origin is null.
 
@@ -115,7 +115,7 @@ $$
 
 **Remark (why the two cuts are kept apart).** The spectral strata are a stratification of the algebra by the discriminant $-4\lvert\vec q\rvert^2$ of the characteristic polynomial, and they are a property of the operator $L_{\tilde q}$. The P-classes are a partition by the value of a quadratic form, and they are a property of the algebra as a metric space. **A cut by a form and a cut by a spectrum are different instruments, and the quaternion algebra is the smallest algebra in which both can be made at once and disagree.** The four norms of the biquaternion block multiply the confusion by two, since the coefficient conjugation doubles the count both of the forms and of the spectra; the partition of the present article is the real case, and the comparison with the complex case is the subject of the following three articles.
 
-**Remark (the map of the chapter).** The regular part $\{P\neq0\}$ is [The P-Regular Sector of the Quaternion Algebra](the-p-regular-sector-of-the-quaternion-algebra.html), the cone $\{P=0\}$ is [The P-Degenerate Sector of the Quaternion Algebra](the-p-degenerate-sector-of-the-quaternion-algebra.html), the level sets and their hyperbolic structure are [The P Level Sets and the Hyperbolic Structure of the Quaternion Algebra](the-p-level-sets-and-the-hyperbolic-structure-of-the-quaternion-algebra.html), and the topology of the cone is [The Topology of the P-Null Cone of the Quaternion Algebra](the-topology-of-the-p-null-cone-of-the-quaternion-algebra.html). The present article is the statement of the partition; the four following are its four readings.
+**Remark (the map of the chapter).** The regular part $\{P\neq0\}$ is [The P-regular stratum of the Quaternion Algebra](the-p-regular-stratum-of-the-quaternion-algebra.html), the cone $\{P=0\}$ is [The P-degenerate stratum of the Quaternion Algebra](the-p-degenerate-stratum-of-the-quaternion-algebra.html), the level sets and their hyperbolic structure are [The P Level Sets and the Hyperbolic Structure of the Quaternion Algebra](the-p-level-sets-and-the-hyperbolic-structure-of-the-quaternion-algebra.html), and the topology of the cone is [The Topology of the P-Null Cone of the Quaternion Algebra](the-topology-of-the-p-null-cone-of-the-quaternion-algebra.html). The present article is the statement of the partition; the four following are its four readings.
 
 ## Summary
 
@@ -127,7 +127,7 @@ The null class is not the non-invertible class: every null element is invertible
 
 On the real line $P=\lambda^2\geq0$; on the vector subspace $P=-\lvert\vec q\rvert^2\leq0$; on a plane through the axis $P=\lambda^2-\mu^2$ of inertia $(1,1)$ with the cone cut into the two lines $\mathbb{R}(e_t\pm\vec n)$; on the unit sphere $P=2q_t^2-1$, so the null class is a pair of circles.
 
-The spectral strata of the three sectors are a third cut, by the discriminant and the spectrum, and the three cuts are independent: each spectral stratum meets each P-class in a non-empty set.
+The spectral strata of the three strata are a third cut, by the discriminant and the spectrum, and the three cuts are independent: each spectral stratum meets each P-class in a non-empty set.
 
 A worked line crosses the cone twice, at $s=-2\pm\sqrt3$, and two normalised null elements multiply to $e_t$: the null set is a cone of invertibles and not a set of zero divisors.
 
@@ -147,5 +147,5 @@ A worked line crosses the cone twice, at $s=-2\pm\sqrt3$, and two normalised nul
 
 - [Norm and Invertibility in the Quaternion Algebra](norm-and-invertibility-in-the-quaternion-algebra.html) for the two norms and the division property.
 - [Quaternion Metrics](quaternion-metrics.html) for the family of forms $\mathrm{Sc}(g\tilde xg\tilde x)$ to which $P$ belongs.
-- [The P-Regular Sector of the Quaternion Algebra](the-p-regular-sector-of-the-quaternion-algebra.html) and [The P-Degenerate Sector of the Quaternion Algebra](the-p-degenerate-sector-of-the-quaternion-algebra.html) for the two halves of the partition.
-- [The Three Sectors of the Quaternion Algebra](the-three-sectors-of-the-quaternion-algebra.html) for the spectral cut that this one is kept apart from.
+- [The P-regular stratum of the Quaternion Algebra](the-p-regular-stratum-of-the-quaternion-algebra.html) and [The P-degenerate stratum of the Quaternion Algebra](the-p-degenerate-stratum-of-the-quaternion-algebra.html) for the two halves of the partition.
+- [The three strata of the Quaternion Algebra](the-three-strata-of-the-quaternion-algebra.html) for the spectral cut that this one is kept apart from.

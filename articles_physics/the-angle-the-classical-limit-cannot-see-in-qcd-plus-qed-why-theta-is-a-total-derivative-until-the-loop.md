@@ -20,31 +20,31 @@ is a total derivative. In the classical limit ($\lambda\to0$ with $g_s$ fixed, w
 
 **Chern–Simons current.** For $\mathrm{SU}(3)$,
 $$
-G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}
-=2\,\partial_\imath\left[\varepsilon_{\imath\jmath\rho\sigma}
-\left(A_{a,\jmath}\partial_\rho A_{a,\sigma}+\frac{g_s}{3}f_{abc}A_{a,\jmath} A_{b,\rho} A_{c,\sigma}\right)\right],
+\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}
+=2\sum_\imath\partial_\imath\left[\sum_{\jmath,\rho,\sigma}\sum_a\varepsilon_{\imath\jmath\rho\sigma}
+\left(A_{a,\jmath}\partial_\rho A_{a,\sigma}+\frac{g_s}{3}\sum_{b,c}f_{abc}A_{a,\jmath} A_{b,\rho} A_{c,\sigma}\right)\right],
 $$
 so
 $$
-K_{\imath}=\frac{g_s^2}{16\pi^2}\varepsilon_{\imath\jmath\rho\sigma}
-\left(A_{a,\jmath}\partial_\rho A_{a,\sigma}+\frac{g_s}{3}f_{abc}A_{a,\jmath} A_{b,\rho} A_{c,\sigma}\right)
+K_{\imath}=\frac{g_s^2}{16\pi^2}\sum_{\jmath,\rho,\sigma}\sum_a\varepsilon_{\imath\jmath\rho\sigma}
+\left(A_{a,\jmath}\partial_\rho A_{a,\sigma}+\frac{g_s}{3}\sum_{b,c}f_{abc}A_{a,\jmath} A_{b,\rho} A_{c,\sigma}\right)
 $$
 (some conventions absorb a factor 2), and
 $$
-\mathcal L_\theta=\theta_{\mathrm{QCD}}\,\partial_\imath K_{\imath},
+\mathcal L_\theta=\theta_{\mathrm{QCD}}\sum_\imath\partial_\imath K_{\imath},
 \qquad
 \int\mathrm d^4x\,\mathcal L_\theta
 =\theta_{\mathrm{QCD}}\int\mathrm d^3x\,K_{0}\Big|_{\text{boundary}}.
 $$
 The integral of the topological density is the topological charge
 $$
-Q_{\mathrm{top}}=\frac{g_s^2}{32\pi^2}\int\mathrm d^4x\,G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}\in\mathbb Z.
+Q_{\mathrm{top}}=\frac{g_s^2}{32\pi^2}\int\mathrm d^4x\,\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}\in\mathbb Z.
 $$
 
 **Classical limit.** Since $\mathcal L_\theta$ is a total derivative, its variation is a boundary term: $\delta\int\mathcal L_\theta=0$ for variations vanishing at infinity. The classical equations of motion are therefore independent of $\theta_{\mathrm{QCD}}$:
 $$
-D_\jmath G_{a,\jmath\imath}=g_sJ_{a,\imath},\qquad
-\partial_\jmath F_{\jmath\imath}=eJ_{\mathrm{em},\imath},\qquad
+\sum_\jmath D_\jmath G_{a,\jmath\imath}=g_sJ_{a,\imath},\qquad
+\sum_\jmath\partial_\jmath F_{\jmath\imath}=eJ_{\mathrm{em},\imath},\qquad
 (i\not\!D-m)q=0.
 $$
 In the classical limit of [The Classical Limit of QCD+QED](the-classical-limit-of-qcd-plus-qed-two-couplings-two-loop-weights-and-one-budget.html), $\theta_{\mathrm{QCD}}$ is completely invisible. This is the "angle the classical limit cannot see": it multiplies a total derivative and affects no classical trajectory, energy, field or current.
@@ -69,9 +69,9 @@ so $\theta_{\mathrm{QCD}}$ weights the sectors and becomes a physical parameter 
 
 **The axial anomaly.** At one loop the axial current of a massless quark is not conserved:
 $$
-\partial_\imath J_{5,\imath}
-=\frac{g_s^2N_f}{16\pi^2}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}
-+\alpha_u/2\sum_fN_cQ_f^2\,F_{\imath\jmath}\tilde F_{\imath\jmath}
+\sum_\imath\partial_\imath J_{5,\imath}
+=\frac{g_s^2N_f}{16\pi^2}\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}
++\alpha_u/2\sum_fN_cQ_f^2\sum_{\imath,\jmath}F_{\imath\jmath}\tilde F_{\imath\jmath}
 +2im_q\bar q\mathsf{V}_{\mathrm{vol}}q+\cdots,
 $$
 the Adler–Bell–Jackiw anomaly, arising from the triangle diagram with two gauge fields and an axial current (one-loop). The colour term and the electromagnetic term both appear; the colour coefficient is proportional to $N_f$ (the number of massless quarks in the anomaly) and the electromagnetic coefficient to $\sum_fN_cQ_f^2$ (which in QCD+QED is $5$ for quarks; leptons contribute to the electromagnetic anomaly if their axial current is considered, with $\sum_\alpha Q_\alpha^{2}=3$; the total electromagnetic anomaly coefficient involves all charged species, while the colour anomaly involves only quarks).
@@ -80,7 +80,7 @@ the Adler–Bell–Jackiw anomaly, arising from the triangle diagram with two ga
 $$
 \mathcal Dq\,\mathcal D\bar q\to
 \mathcal Dq\,\mathcal D\bar q\,
-\exp\!\left[i2\pi\alpha_u\frac{g_s^2}{16\pi^2}\int G\tilde G+\cdots\right],
+\exp\!\left[i2\pi\alpha_u\frac{g_s^2}{16\pi^2}\int\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}+\cdots\right],
 $$
 which shifts $\theta_{\mathrm{QCD}}$ by a multiple of $2\pi\alpha_u$. Equivalently, the physical invariant is
 $$
@@ -92,15 +92,15 @@ where $M_q$ is the quark mass matrix; a rotation of the quark fields can move th
 
 ## Why There Is No Electromagnetic Theta
 
-**Abelian topology.** The electromagnetic term $e^2F_{\imath\jmath}\tilde F_{\imath\jmath}/(32\pi^2)$ is also a total derivative,
+**Abelian topology.** The electromagnetic term $e^2\sum_{\imath,\jmath}F_{\imath\jmath}\tilde F_{\imath\jmath}/(32\pi^2)$ is also a total derivative,
 $$
-F_{\imath\jmath}\tilde F_{\imath\jmath}=2\,\partial_\imath\left(\varepsilon_{\imath\jmath\rho\sigma}A_\jmath\partial_\rho A_\sigma\right),
+\sum_{\imath,\jmath}F_{\imath\jmath}\tilde F_{\imath\jmath}=2\sum_\imath\partial_\imath\left(\sum_{\jmath,\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}A_\jmath\partial_\rho A_\sigma\right),
 $$
 with $\int F\tilde F$ a surface term. For $\mathrm{U}(1)$ on $\mathbb R^4$, $\pi_3(\mathrm{U}(1))=0$: there are no finite-action instantons and no integer topological sectors; the integral of $F\tilde F$ over a compact Euclidean space vanishes (or is a boundary term), so there is no theta vacuum and no physical electromagnetic theta angle. The electromagnetic anomaly still exists in the divergence of the axial current (the $F\tilde F$ term in the anomaly equation), but with no instanton sectors it does not define an independent theta parameter; it is part of the anomaly matching of the axial current. Thus QCD+QED has exactly one theta parameter, $\theta_{\mathrm{QCD}}$, associated with the $\mathrm{SU}(3)_c$ topology; the QED case of [The Quantum Electrodynamics Case](the-quantum-electrodynamics-case-the-photon-quarks-and-charged-leptons-without-gluons.html) has none.
 
 ## Checks
 
-**Total derivative identity.** $G\tilde G=\partial_\imath(\cdots)$ identically in the gauge field; the integral is $Q_{\mathrm{top}}$ with the $g_s^2/(32\pi^2)$ normalisation; integer for finite-action configurations with $G_{\imath\jmath}\to0$ at infinity; instanton action $8\pi^2/g_s^2$.
+**Total derivative identity.** $\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}=\sum_\imath\partial_\imath(\cdots)$ identically in the gauge field; the integral is $Q_{\mathrm{top}}$ with the $g_s^2/(32\pi^2)$ normalisation; integer for finite-action configurations with $G_{\imath\jmath}\to0$ at infinity; instanton action $8\pi^2/g_s^2$.
 
 **Classical invisibility.** $\delta S_\theta=0$ for variations vanishing at infinity; the classical equations are independent of $\theta_{\mathrm{QCD}}$; the classical solutions of the category do not depend on $\theta$.
 

@@ -1540,8 +1540,8 @@ For cases 1, 6 and 8 there is no eigenbasis attached to the element: case 1 is s
 - [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html), §*The Eigenprojectors*, for the eigenvalue decomposition and the eigenprojections.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the two eigenvalues and the existence of the eigenbasis.
 - [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), for the construction of the eigenbasis, the nilpotent pair and the normalisation.
-- [The N-Regular, Spectrally Regular Sector: Apotent Elements](the-n-regular-spectrally-regular-sector-apotent-elements.html), for the generic sector $\Sigma_{11}$, the Peirce corners and the spinor spaces.
-- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for the scalar line and the Jordan part, where the construction stops.
+- [The N-Regular, spectrally regular stratum: Apotent Elements](the-n-regular-spectrally-regular-stratum-apotent-elements.html), for the generic stratum $\Sigma_{11}$, the Peirce corners and the spinor spaces.
+- [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html), for the scalar line and the Jordan part, where the construction stops.
 - [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), for the fixed model, the eigenbasis model, the diagonalising matrix and the $4\times4$ regular matrices.
 - *Worked Examples of the Complete Polar Decomposition of an N-Regular Biquaternion*, for the same eight elements read through the polar word.
 - *Worked Examples of Polar Decomposition with Eigenbasis of Biquaternions*, for the same eight cases read in the eigenbasis, with the nilpotents and the spinors.

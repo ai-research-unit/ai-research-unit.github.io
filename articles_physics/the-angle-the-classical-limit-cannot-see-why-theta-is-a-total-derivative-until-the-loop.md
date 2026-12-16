@@ -37,7 +37,7 @@ $$
 $$
 
 **Standing.** $\theta$ is one of the eight parameters. The measured bound is $|\theta|<10^{-10}$, from the neutron's
-electric dipole moment. $\tilde G_{a,\imath\jmath}=\tfrac12\epsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$, and the $32\pi^2$ is
+electric dipole moment. $\tilde G_{a,\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$, and the $32\pi^2$ is
 the normalisation that makes the integral an integer multiple of $32\pi^2/g_s^2$.
 
 ## The Density and the Action from the Force
@@ -205,7 +205,7 @@ loop-induced matrix element, and the corner can neither produce it nor see it.
 |---|---|
 | $\theta$ | the vacuum angle, one of the eight parameters |
 | $\bar\theta$ | the invariant $\theta+\arg\det M$, bounded below $10^{-10}$ |
-| $\tilde G_{a,\imath\jmath}$ | the dual field strength, $\tfrac12\epsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$ |
+| $\tilde G_{a,\imath\jmath}$ | the dual field strength, $\tfrac12\sum_{\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$ |
 | $K_{\imath}$ | the Chern–Simons current, with $G\tilde G=\partial_\imath K_{\imath}$ |
 | $\nu$ | the winding number, an integer |
 | $32\pi^2/g_s^2$ | the normalisation of $\int G\tilde G$ per unit winding |

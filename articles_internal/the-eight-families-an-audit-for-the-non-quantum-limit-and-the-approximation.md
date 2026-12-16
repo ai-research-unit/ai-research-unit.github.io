@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The scope.** Fifty-six articles, in eight families of seven. The families are the four sectors — Schrödinger, Klein–Gordon, Dirac, Proca — each taken free and taken coupled to an electromagnetic connection. The seven slots of a family are the element form, the polar form, the two Lagrangian articles, the two Fourier articles, and the Fourier-plus-variational element article.
+**The scope.** Fifty-six articles, in eight families of seven. The families are the four strata — Schrödinger, Klein–Gordon, Dirac, Proca — each taken free and taken coupled to an electromagnetic connection. The seven slots of a family are the element form, the polar form, the two Lagrangian articles, the two Fourier articles, and the Fourier-plus-variational element article.
 
 **The question.** Which of the seven carry something a non-quantum limit or a non-quantum approximation can use. The answer is a ranking, and the ranking differs from family to family.
 

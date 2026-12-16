@@ -328,7 +328,7 @@ So the derivative of a curve is a zero divisor exactly at its tangencies with th
 
 ### Path Independence Within a Sector
 
-By the primitive theorem $f\,dQ$ is exact on *every* domain, so path independence is a global property of the integrand and needs no hypothesis at all. The null cone therefore does not enter by creating a period; it enters by removing paths from the domain. A domain that omits the cone through $Q_0$ falls into the four sectors bounded by the two null lines through $Q_0$, and within one sector any two points can still be joined, so the integral between them is again independent of the route taken inside that sector.
+By the primitive theorem $f\,dQ$ is exact on *every* domain, so path independence is a global property of the integrand and needs no hypothesis at all. The null cone therefore does not enter by creating a period; it enters by removing paths from the domain. A domain that omits the cone through $Q_0$ falls into the four strata bounded by the two null lines through $Q_0$, and within one sector any two points can still be joined, so the integral between them is again independent of the route taken inside that sector.
 
 **Proposition.** Let $f$ be split complex differentiable on a domain $\Omega$, let $P, Q \in \Omega$, and let $\gamma_1, \gamma_2$ be piecewise $C^1$ paths in $\Omega$ from $P$ to $Q$. Then
 

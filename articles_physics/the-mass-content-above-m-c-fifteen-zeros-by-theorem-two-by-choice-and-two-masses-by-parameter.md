@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The question.** The phase has three sectors: fifteen connections, eight Weyl fields, and one Hermitian $4\times4$ scalar carrying sixteen real components. Which of them carries a mass, and on whose authority?
+**The question.** The phase has three strata: fifteen connections, eight Weyl fields, and one Hermitian $4\times4$ scalar carrying sixteen real components. Which of them carries a mass, and on whose authority?
 
 **The answer.**
 
@@ -23,7 +23,7 @@ Three verdicts of three different kinds, and the difference of kinds matters mor
 
 What this article does not do. It says nothing about the phase below $M_{\mathrm{VR}}$. There is no vacuum here, no condensate, no eaten component and no mass made at a lower scale. Every statement in this article holds at $E>M_{\mathrm{VR}}$, where the group is $\mathrm{SU}(4)$ and the vacuum is $\Xi=0$. What a vacuum would do to these numbers is the restructuring's subject and not this article's.
 
-## The Content, in Three Sectors
+## The Content, in three strata
 
 Seventy-eight real degrees of freedom, and the split is a count of propagating modes.
 
@@ -222,7 +222,7 @@ And it does not say the masses are natural. The hierarchy question of this phase
 
 ## Summary
 
-Three sectors, three kinds of answer. The fifteen connections are massless because a mass term for a connection is not gauge invariant: a theorem. The eight Weyl fields are massless because two masses are set to zero: a choice the group permits and does not protect. The sixteen scalars are massive because two quadratic invariants exist and nothing excludes them: a parameter.
+Three strata, three kinds of answer. The fifteen connections are massless because a mass term for a connection is not gauge invariant: a theorem. The eight Weyl fields are massless because two masses are set to zero: a choice the group permits and does not protect. The sixteen scalars are massive because two quadratic invariants exist and nothing excludes them: a parameter.
 
 The scalar's two masses are one number repeated fifteen times and one number of its own. The fifteen traceless directions sit at $\mu_{\Xi}$ by the group's degeneracy; the trace sits at $\mu_{\Xi}+4\mu_{s}$, with the four equal to $\operatorname{tr}\mathbb 1$. Two numbers, one ratio $\rho=\mu_{s}/\mu_{\Xi}$, and $m_{2}>m_{1}$ by $\rho>0$.
 
@@ -245,7 +245,7 @@ No number in this article is predicted. The two constants are free, the scale is
 
 ## Further Reading
 
-- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html). The three sectors, their counts and the $62$ degrees of freedom.
+- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html). The three strata, their counts and the $62$ degrees of freedom.
 - [The Two Masses Above $M_{\mathrm{VR}}$](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html). The quadratic form, the two blocks and the origin of the four.
 - [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-eight-weyl-fields-above-m-c.html). Why the fermion zero is a choice and the vector zero is a theorem.
 - [The Scalar's Two Indices](the-scalars-two-indices-and-the-count-sixteen.html). Why the scalar is a matrix, and why the count is sixteen.

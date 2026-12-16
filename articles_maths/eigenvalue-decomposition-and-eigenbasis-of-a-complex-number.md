@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{11}$ apotent and $\Sigma_{10}$ scaled unipotent. The idempotent name is not asserted, $\Sigma_{01}$ being empty, and the nilpotent name is the trivial one, $\Sigma_{00}=\{0\}$.
+**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{11}$ apotent and $\Sigma_{10}$ scaled unipotent. The idempotent name is not asserted, $\Sigma_{01}$ being empty, and the nilpotent name is the trivial one, $\Sigma_{00}=\{0\}$.
 
 The complex algebra $\mathbb{C}=\mathbb{R}[i]/(i^2+1)$ is a field, so an element of $\mathbb{C}$ alone cannot be split into two idempotents: the only idempotents of a field are $0$ and $1$. The splitting appears after complexification. The algebra
 
@@ -12,7 +12,7 @@ $$
 
 is a two-dimensional complex algebra isomorphic to $\mathbb{C}\oplus\mathbb{C}$, and in it every complex number has a two-term spectral decomposition. Off the real axis the decomposition is unique, the two spectral idempotents are the two minimal idempotents of $A_{\mathbb{C}}$, and the eigenvectors are proportional to the two idempotents themselves.
 
-This article constructs that decomposition. It gives the eigenbasis $(1,-i),(1,i)$ of the regular representation, the diagonal form of the Cayley matrix, the idempotents $e_\pm$ and the isomorphism $A_{\mathbb{C}}\cong\mathbb{C}\oplus\mathbb{C}$, the degenerate case of the real axis, the matrix picture and the relation to the polar decomposition. It is the companion of *Spectral Regularity and Degeneracy in the Complex Algebra*, which proves the criterion $b\neq0$, and of *The Three Sectors of the Complex Algebra*, which counts the sectors.
+This article constructs that decomposition. It gives the eigenbasis $(1,-i),(1,i)$ of the regular representation, the diagonal form of the Cayley matrix, the idempotents $e_\pm$ and the isomorphism $A_{\mathbb{C}}\cong\mathbb{C}\oplus\mathbb{C}$, the degenerate case of the real axis, the matrix picture and the relation to the polar decomposition. It is the companion of *Spectral Regularity and Degeneracy in the Complex Algebra*, which proves the criterion $b\neq0$, and of *The three strata of the Complex Algebra*, which counts the sectors.
 
 **Conventions.** The element is $z=t+bi$ with $t,b\in\mathbb{R}$, the conjugation is $\bar z=t-bi$, the modulus squared is $|z|^2=z\bar z=t^2+b^2$, and the modulus is $|z|=\sqrt{t^2+b^2}$. The regular representation is $L_z(v)=zv$ on $\mathbb{C}$, with matrix $A=\begin{pmatrix}t&-b\\ b&t\end{pmatrix}=tI+bJ$, $J^2=-I$, in the basis $1,i$. The complexification is $V_{\mathbb{C}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$, with scalars acting on the first factor. The companion articles write the same element $Q=q+iq'$ and the same norm $\langle Q\rangle_*=Q\bar Q$; the translation is $t=q$, $b=q'$, $|z|^2=\langle Q\rangle_*$. The eigenvalue criterion, the discriminant and semisimplicity are those of *Spectral Regularity and Degeneracy in the Complex Algebra*; the polar decomposition is *Modulus–Unit Polar Decomposition of Complex Numbers*.
 
@@ -211,7 +211,7 @@ The matrix $A=tI+bJ$ is normal, $A^{\mathsf{T}}A=|z|^2I$, and, for $z\neq0$, $A/
 
 - [Spectral Regularity and Degeneracy in the Complex Algebra](spectral-regularity-and-degeneracy-in-the-complex-algebra.html), for the eigenvalue criterion, the discriminant, the eigenspaces and semisimplicity.
 - [Relations between the Modulus and Spectral Regularity and Degeneracy](relations-between-the-modulus-and-spectral-regularity-and-degeneracy.html), for the comparison of $|z|^2$ and $b^2$ and the place of the unit circle.
-- [The Three Sectors of the Complex Algebra](the-three-sectors-of-the-complex-algebra.html), for the partition into $\Sigma_{11},\Sigma_{10},\Sigma_{00}$ and the empty $\Sigma_{01}$.
+- [The three strata of the Complex Algebra](the-three-strata-of-the-complex-algebra.html), for the partition into $\Sigma_{11},\Sigma_{10},\Sigma_{00}$ and the empty $\Sigma_{01}$.
 - [Complex Algebra](complex-algebra.html), for the algebra, its conjugation and its two distinguished subspaces.
 - [$M_2(\mathbb{R})$ Cayley Representation](m2r-cayley-representation.html), for the Cayley matrix, its multiplicativity and its determinant.
 - [Modulus–Unit Polar Decomposition of Complex Numbers](modulus-unit-polar-decomposition-of-complex-numbers.html), for the polar decomposition, the unit circle and the modulus.

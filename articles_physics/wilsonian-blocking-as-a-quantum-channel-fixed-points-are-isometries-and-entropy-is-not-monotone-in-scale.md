@@ -173,7 +173,7 @@ the statement that no physical process can make two states more distinguishable.
 
 3. **The diagnostic, computed.** Can the inter-scale entanglement of the corpus's own free vacuum be computed on a small chain, and does it vanish where the beta functions vanish? A four-mode chain would settle whether the diagnostic is empty or not.
 
-4. **The relation to the two sectors.** The step is a reduction over modes and says nothing about the material and informational sectors. Whether a reduction can be defined sector by sector, and whether the answer bears on the question of two scales $\Lambda_+\ne\Lambda_-$, is not addressed here.
+4. **The relation to the two sectors.** The step is a reduction over modes and says nothing about the material and informational sectors. Whether a reduction can be defined stratum by stratum, and whether the answer bears on the question of two scales $\Lambda_+\ne\Lambda_-$, is not addressed here.
 
 5. **Empirical content.** As everywhere in the framework, the question is whether any of this distinguishes the framework from standard quantum field theory. The channel structure is standard; the vocabulary is the framework's; the diagnostic is a standard quantity under another name.
 

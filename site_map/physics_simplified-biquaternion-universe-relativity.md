@@ -50,13 +50,13 @@
 
 <a href="../articles_physics_simplified/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles_simplified.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-regular-spectrally-regular-sector-apotent-elements_simplified.html">The N-Regular, Spectrally Regular Sector: Apotent Elements (simplified)</a>
+<a href="../articles_physics_simplified/the-n-regular-spectrally-regular-stratum-apotent-elements_simplified.html">The N-Regular, spectrally regular stratum: Apotent Elements (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements_simplified.html">The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements (simplified)</a>
+<a href="../articles_physics_simplified/the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements_simplified.html">The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements_simplified.html">The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements (simplified)</a>
+<a href="../articles_physics_simplified/the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements_simplified.html">The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements_simplified.html">The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements (simplified)</a>
+<a href="../articles_physics_simplified/the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements_simplified.html">The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements (simplified)</a>
 
 <a href="../articles_physics_simplified/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone_simplified.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Null Field and the Ladder (simplified)</a>
 
@@ -176,13 +176,13 @@
 
 <a href="../articles_physics_simplified/introduction-to-the-spectral-strata-and-the-n-norm-in-the-material-sector_simplified.html">Introduction to the Spectral Strata and the N Norm in the Material Sector (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-regular-spectrally-regular-sector-in-the-material-sector-mass-in-motion_simplified.html">The N-Regular, Spectrally Regular Sector in the Material Sector: Mass in Motion (simplified)</a>
+<a href="../articles_physics_simplified/the-n-regular-spectrally-regular-stratum-in-the-material-sector-mass-in-motion_simplified.html">The N-Regular, spectrally regular stratum in the Material Sector: Mass in Motion (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-regular-spectrally-degenerate-sector-in-the-material-sector-mass-at-rest_simplified.html">The N-Regular, Spectrally Degenerate Sector in the Material Sector: Mass at Rest (simplified)</a>
+<a href="../articles_physics_simplified/the-n-regular-spectrally-degenerate-stratum-in-the-material-sector-mass-at-rest_simplified.html">The N-Regular, spectrally degenerate stratum in the Material Sector: Mass at Rest (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-degenerate-spectrally-regular-sector-in-the-material-sector-massless-in-motion_simplified.html">The N-Degenerate, Spectrally Regular Sector in the Material Sector: Massless in Motion (simplified)</a>
+<a href="../articles_physics_simplified/the-n-degenerate-spectrally-regular-stratum-in-the-material-sector-massless-in-motion_simplified.html">The N-Degenerate, spectrally regular stratum in the Material Sector: Massless in Motion (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-degenerate-spectrally-degenerate-sector-in-the-material-sector-the-vacuum_simplified.html">The N-Degenerate, Spectrally Degenerate Sector in the Material Sector: The Vacuum (simplified)</a>
+<a href="../articles_physics_simplified/the-n-degenerate-spectrally-degenerate-stratum-in-the-material-sector-the-vacuum_simplified.html">The N-Degenerate, spectrally degenerate stratum in the Material Sector: The Vacuum (simplified)</a>
 
 #### The Lorentz Transformation on the Material Sector
 
@@ -258,13 +258,13 @@
 
 <a href="../articles_physics_simplified/introduction-to-the-spectral-strata-and-the-n-norm-in-the-informational-sector_simplified.html">Introduction to the Spectral Strata and the N Norm in the Informational Sector (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-regular-spectrally-regular-sector-in-the-informational-sector-mixed-and-polarised-states_simplified.html">The N-Regular, Spectrally Regular Sector in the Informational Sector: Mixed and Polarised States (simplified)</a>
+<a href="../articles_physics_simplified/the-n-regular-spectrally-regular-stratum-in-the-informational-sector-mixed-and-polarised-states_simplified.html">The N-Regular, spectrally regular stratum in the Informational Sector: Mixed and Polarised States (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-regular-spectrally-degenerate-sector-in-the-informational-sector-the-maximally-mixed-state_simplified.html">The N-Regular, Spectrally Degenerate Sector in the Informational Sector: The Maximally Mixed State (simplified)</a>
+<a href="../articles_physics_simplified/the-n-regular-spectrally-degenerate-stratum-in-the-informational-sector-the-maximally-mixed-state_simplified.html">The N-Regular, spectrally degenerate stratum in the Informational Sector: The Maximally Mixed State (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-degenerate-spectrally-regular-sector-in-the-informational-sector-pure-states_simplified.html">The N-Degenerate, Spectrally Regular Sector in the Informational Sector: Pure States (simplified)</a>
+<a href="../articles_physics_simplified/the-n-degenerate-spectrally-regular-stratum-in-the-informational-sector-pure-states_simplified.html">The N-Degenerate, spectrally regular stratum in the Informational Sector: Pure States (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-degenerate-spectrally-degenerate-sector-in-the-informational-sector-the-zero-element_simplified.html">The N-Degenerate, Spectrally Degenerate Sector in the Informational Sector: The Zero Element (simplified)</a>
+<a href="../articles_physics_simplified/the-n-degenerate-spectrally-degenerate-stratum-in-the-informational-sector-the-zero-element_simplified.html">The N-Degenerate, spectrally degenerate stratum in the Informational Sector: The Zero Element (simplified)</a>
 
 #### The Lorentz Transformation on the Informational Sector
 

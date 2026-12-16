@@ -8,7 +8,7 @@
 
 **The article** defines the subspace and splits it into the torus and the twelve root families, proves the closed form, the surjectivity and the compactness of the exponential, computes the action of the fifteen on the carrier, on the bivector space and on the symmetric square, proves $\mathfrak{su}(4)\cong\mathfrak{so}(6)$ and reads the fifteen as three angles plus twelve planes, describes the adjoint orbits and the chiral split $15=7+8$, and states what the two conditions forbid.
 
-**The subspace** is *The Involution and the Hermitian Structure of $M_4(\mathbb{C})$*; the exponential of the whole algebra is *The Exponential and the Lie Group of $M_4(\mathbb{C})$*; the form on the bivector space is *The Antisymmetric Sector, the Pfaffian and the Klein Quadric of $M_4(\mathbb{C})$*; the rotations of four-space and their two angles are *Simple and Non-Simple Rotations at $n=4$: the Two Angles and the Isoclinic Families*; the order-two statement of the same theorem is *The Exponential of the Traceless Anti-Hermitian Part: Determinant One, Unitarity and the Rotation*.
+**The subspace** is *The Involution and the Hermitian Structure of $M_4(\mathbb{C})$*; the exponential of the whole algebra is *The Exponential and the Lie Group of $M_4(\mathbb{C})$*; the form on the bivector space is *The antisymmetric subspace, the Pfaffian and the Klein Quadric of $M_4(\mathbb{C})$*; the rotations of four-space and their two angles are *Simple and Non-Simple Rotations at $n=4$: the Two Angles and the Isoclinic Families*; the order-two statement of the same theorem is *The Exponential of the Traceless Anti-Hermitian Part: Determinant One, Unitarity and the Rotation*.
 
 ## The Traceless Anti-Hermitian Part
 
@@ -152,7 +152,7 @@ the six by six matrix of the two by two minors, the Plücker matrix.
 
 **Proof.** The derivative of a determinant in the direction $K$ is the trace of $K$ on the two by two block, which is the displayed expression. If $K\wedge=0$ then for every pair $\{i,j\}$ the restriction of $K$ to that plane vanishes, so all the two by two principal minors of $K$ vanish; the off-diagonal entries vanish from the pairs and the diagonal differences vanish from the pairs, so $K$ is diagonal with all entries equal, and tracelessness makes it zero.
 
-**Proposition (the image is $\mathfrak{so}(6)$).** Let $\langle\cdot,\cdot\rangle$ be the symmetric form of *The Antisymmetric Sector, the Pfaffian and the Klein Quadric of $M_4(\mathbb{C})$*, defined by $\omega\wedge\eta=\langle\omega,*\eta\rangle\,e_1\wedge e_2\wedge e_3\wedge e_4$. Then every image $K\wedge$ satisfies
+**Proposition (the image is $\mathfrak{so}(6)$).** Let $\langle\cdot,\cdot\rangle$ be the symmetric form of *The antisymmetric subspace, the Pfaffian and the Klein Quadric of $M_4(\mathbb{C})$*, defined by $\omega\wedge\eta=\langle\omega,*\eta\rangle\,e_1\wedge e_2\wedge e_3\wedge e_4$. Then every image $K\wedge$ satisfies
 
 $$
 (K\wedge)^{\mathsf T}Q+Q\,(K\wedge)=0,\qquad (K\wedge)^*+(K\wedge)=0,
@@ -315,7 +315,7 @@ $$
 - Roger A. Horn and Charles R. Johnson, *Matrix Analysis* (Cambridge, 2013), for the polar decomposition and the minors of the second exterior power.
 - [The Involution and the Hermitian Structure of $M_4(\mathbb{C})$](../articles_maths/the-involution-and-the-hermitian-structure-of-m4c.html), for the subspace, its dimension and the compact real forms.
 - [The Exponential and the Lie Group of $M_4(\mathbb{C})$](../articles_maths/the-exponential-and-the-lie-group-of-m4c.html), for the exponential of the whole algebra and the table of the classical subgroups.
-- [The Antisymmetric Sector, the Pfaffian and the Klein Quadric of $M_4(\mathbb{C})$](../articles_maths/the-antisymmetric-sector-the-pfaffian-and-the-klein-quadric-of-m4c.html), for the Hodge star and the symmetric form on the bivector space.
+- [The antisymmetric subspace, the Pfaffian and the Klein Quadric of $M_4(\mathbb{C})$](../articles_maths/the-antisymmetric-subspace-the-pfaffian-and-the-klein-quadric-of-m4c.html), for the Hodge star and the symmetric form on the bivector space.
 - [Rotors Acting on the Bivector Space: the Adjoint Action at $n=4$](../articles_maths/rotors-acting-on-the-bivector-space-at-n-4-the-adjoint-action.html), for the six-dimensional $\mathfrak{so}(4)$ image and the self-dual split.
 - [Simple and Non-Simple Rotations at $n=4$: the Two Angles and the Isoclinic Families](../articles_maths/simple-and-non-simple-rotations-at-n-4-two-angles-and-the-isoclinic-families.html), for the two angles of a rotation of four-space.
 - [The Peirce $\mathfrak{su}_2$ and the Grading $\mathfrak{su}_2\times\mathfrak{su}_2$ of $M_4(\mathbb{C})$](../articles_maths/the-peirce-su2-and-the-grading-su2-su2-of-m4c.html), for the chiral block.

@@ -6,7 +6,7 @@ The null cone of the plain algebraic norm is the only set in the algebra whose t
 
 The article proves these statements, computes the trace of the cone on the unit sphere and reads the Hopf fibration on it, and compares the topology with the empty zero-divisor set of the same algebra and with the zero-divisor cone of the biquaternion block, which is the same cone with two planes through every one of its points. The reason the comparison matters is that the cone is the only non-trivial singular locus the algebra carries: everything else is smooth, and the one singular point is the origin, at which the nullity and the non-invertibility coincide for the last time.
 
-The set is described in [The P-Degenerate Sector of the Quaternion Algebra](the-p-degenerate-sector-of-the-quaternion-algebra.html), and its two halves in [The P-Regular Sector of the Quaternion Algebra](the-p-regular-sector-of-the-quaternion-algebra.html).
+The set is described in [The P-degenerate stratum of the Quaternion Algebra](the-p-degenerate-stratum-of-the-quaternion-algebra.html), and its two halves in [The P-regular stratum of the Quaternion Algebra](the-p-regular-stratum-of-the-quaternion-algebra.html).
 
 ## The Cone Minus the Apex
 
@@ -58,7 +58,7 @@ the disjoint union of two two-spheres, exchanged by the antipodal map of $S^3$.
 
 **Theorem (the complement is two open components).** The complement of the cone is the union of the two open classes $\{P>0\}$ and $\{P<0\}$, of real dimension four, and these are its two connected components.
 
-*Proof.* The complement of the zero set of a continuous function is the union of the two sets of constant sign, and the sign is locally constant; the connectedness of each of the two is the theorem of [The P-Regular Sector of the Quaternion Algebra](the-p-regular-sector-of-the-quaternion-algebra.html). Verified on paths between witnesses.
+*Proof.* The complement of the zero set of a continuous function is the union of the two sets of constant sign, and the sign is locally constant; the connectedness of each of the two is the theorem of [The P-regular stratum of the Quaternion Algebra](the-p-regular-stratum-of-the-quaternion-algebra.html). Verified on paths between witnesses.
 
 **Remark (the cone separates).** So the cone is a closed set of empty interior whose complement has two components: it separates the algebra, and every path from $e_t$ to $\vec e_x$ meets it. **The null cone is a genuine wall in the algebra, and the wall is crossed exactly when the scalar part of the path becomes comparable to its vector part; the crossing is the event that the norm changes sign.**
 
@@ -116,7 +116,7 @@ whose $\vec n_0$-component is $(\vec w\cdot\vec n_0)^2\geq0$, so the image is co
 
 *Proof.* The algebra is a vector space; the sphere is the preimage of a regular value of $N$; the level sets are the preimages of regular values of $P$ away from the zero level; the zero level has the origin as its only critical point, since $\nabla P=2(q_t,-\vec q)$ vanishes only there. Verified by the ranks of the differentials.
 
-**Remark (the last coincidence).** At the apex the three phenomena of the chapter coincide: the norm $P$ vanishes, the quaternion norm $N$ vanishes, and the element is the only non-invertible one. Away from it the nullity of $P$ and the invertibility are independent, as [The P-Degenerate Sector of the Quaternion Algebra](the-p-degenerate-sector-of-the-quaternion-algebra.html) states. **The cone is the only non-trivial singular locus of the algebra, and its apex is the only point at which the singular locus and the non-invertible set meet.**
+**Remark (the last coincidence).** At the apex the three phenomena of the chapter coincide: the norm $P$ vanishes, the quaternion norm $N$ vanishes, and the element is the only non-invertible one. Away from it the nullity of $P$ and the invertibility are independent, as [The P-degenerate stratum of the Quaternion Algebra](the-p-degenerate-stratum-of-the-quaternion-algebra.html) states. **The cone is the only non-trivial singular locus of the algebra, and its apex is the only point at which the singular locus and the non-invertible set meet.**
 
 ## Summary
 
@@ -145,8 +145,8 @@ The zero-divisor set of the algebra is empty, and the biquaternion null cone is 
 
 ## Further Reading
 
-- [The P-Degenerate Sector of the Quaternion Algebra](the-p-degenerate-sector-of-the-quaternion-algebra.html) for the cone itself.
-- [The P-Regular Sector of the Quaternion Algebra](the-p-regular-sector-of-the-quaternion-algebra.html) for the two components of the complement.
+- [The P-degenerate stratum of the Quaternion Algebra](the-p-degenerate-stratum-of-the-quaternion-algebra.html) for the cone itself.
+- [The P-regular stratum of the Quaternion Algebra](the-p-regular-stratum-of-the-quaternion-algebra.html) for the two components of the complement.
 - [Quaternion Topology](quaternion-topology.html) for the topology of the whole algebra and of its unit sphere.
 - [Zero Divisors of the Quaternion Algebra](zero-divisors-of-the-quaternion-algebra.html) for the empty zero-divisor set.
 - [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html) for the complex comparison.

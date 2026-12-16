@@ -12,7 +12,7 @@ The article computes the three kinds of set, the inertia of the induced form, th
 
 ## The Three Kinds of Level Set
 
-**Theorem (the classification).** For $c>0$, $\Sigma_c$ has exactly two connected components, the sheets $q_t>\lvert\vec q\rvert$ and $q_t<-\lvert\vec q\rvert$, each closed, smooth, of dimension three and diffeomorphic to $\mathbb{R}^3$. For $c<0$, $\Sigma_c$ is connected, closed, smooth, of dimension three and diffeomorphic to $\mathbb{R}\times S^2$. For $c=0$, $\Sigma_0$ is the cone of [The P-Degenerate Sector of the Quaternion Algebra](the-p-degenerate-sector-of-the-quaternion-algebra.html), smooth off the apex.
+**Theorem (the classification).** For $c>0$, $\Sigma_c$ has exactly two connected components, the sheets $q_t>\lvert\vec q\rvert$ and $q_t<-\lvert\vec q\rvert$, each closed, smooth, of dimension three and diffeomorphic to $\mathbb{R}^3$. For $c<0$, $\Sigma_c$ is connected, closed, smooth, of dimension three and diffeomorphic to $\mathbb{R}\times S^2$. For $c=0$, $\Sigma_0$ is the cone of [The P-degenerate stratum of the Quaternion Algebra](the-p-degenerate-stratum-of-the-quaternion-algebra.html), smooth off the apex.
 
 *Proof.* $P$ is a non-zero quadratic form of inertia $(1,3)$, and the level sets of a non-degenerate form are classified by the sign of the level and the inertia of the form: the level sets of positive value are the two-sheeted hyperboloids of the timelike vectors, those of negative value the one-sheeted hyperboloids of the spacelike vectors, and the zero level is the cone. The gradient $2(q_t,-\vec q)$ does not vanish off the origin, and on $\Sigma_c$ with $c\neq0$ the origin is absent, so the level sets are smooth. The diffeomorphism types are read on the graphs: $\Sigma_c$ for $c>0$ is the graph $q_t=\pm\sqrt{c+\lvert\vec q\rvert^2}$ over $\mathbb{R}^3$, and $\Sigma_c$ for $c<0$ is $\{(\vec m,s,q_t):\ s=\sqrt{q_t^2-c}\}$ over $\mathbb{R}\times S^2$. Verified on the parametrisations.
 
@@ -145,7 +145,7 @@ The spheres of $N$ are compact of positive curvature with the circular exponenti
 ## Further Reading
 
 - [The P-Norm Partition of the Quaternion Algebra](the-p-norm-partition-of-the-quaternion-algebra.html) for the three classes the level sets bound.
-- [The P-Regular Sector of the Quaternion Algebra](the-p-regular-sector-of-the-quaternion-algebra.html) for the sector and its retraction onto the level sets.
-- [The P-Degenerate Sector of the Quaternion Algebra](the-p-degenerate-sector-of-the-quaternion-algebra.html) for the degenerate level $c=0$.
+- [The P-regular stratum of the Quaternion Algebra](the-p-regular-stratum-of-the-quaternion-algebra.html) for the sector and its retraction onto the level sets.
+- [The P-degenerate stratum of the Quaternion Algebra](the-p-degenerate-stratum-of-the-quaternion-algebra.html) for the degenerate level $c=0$.
 - [The P Isometry Group and Its Cartan Decomposition](the-p-isometry-group-and-its-cartan-decomposition.html) for the group that acts.
 - [Quaternion Exponential and Lie Group Structure](quaternion-exponential-and-lie-group-structure.html) for the exponential and the hyperbolic versor.

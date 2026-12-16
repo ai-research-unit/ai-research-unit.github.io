@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** $\varepsilon=\Xi_t/(\varrho e^{i\theta_{\mathrm{pha}}})$ (the scalar part over the modulus of the norm) is a derived complex number and not a branch label, and the spectrally degenerate sector is exactly the locus $\varepsilon=\pm1$ — a theorem, not a convention — so on $\Sigma_{10}$ the two frame angles are tied, $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$: the rigidity constraint *defines* the sector rather than following from any equation.
+**Claim.** $\varepsilon=\Xi_t/(\varrho e^{i\theta_{\mathrm{pha}}})$ (the scalar part over the modulus of the norm) is a derived complex number and not a branch label, and the spectrally degenerate stratum is exactly the locus $\varepsilon=\pm1$ — a theorem, not a convention — so on $\Sigma_{10}$ the two frame angles are tied, $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$: the rigidity constraint *defines* the sector rather than following from any equation.
 
 **The potency name.** The stratum is the **scaled unipotent** class: $\tilde Q/Q_t-e_t$ is nilpotent, so a non-zero multiple of the element is $e_t$ plus a nilpotent.
 
@@ -98,7 +98,7 @@ Not the sign of the energy: in the standard treatment that is the sign of a Hami
 
 ## One-Sentence Version
 
-In biquaternion form the "sign" $\varepsilon$ is a derived complex coordinate whose two special values $\pm1$ are precisely the spectrally degenerate sector, where the constraint $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\pm1$ ties the frame angles because that tie is what degeneracy means.
+In biquaternion form the "sign" $\varepsilon$ is a derived complex coordinate whose two special values $\pm1$ are precisely the spectrally degenerate stratum, where the constraint $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\pm1$ ties the frame angles because that tie is what degeneracy means.
 
 ## What This Simplification Omits
 

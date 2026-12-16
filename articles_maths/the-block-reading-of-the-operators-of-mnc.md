@@ -12,7 +12,7 @@ of dimensions $k^2,k(n-k),(n-k)k,(n-k)^2$; a one-sided operator preserves the co
 
 **Why the article is needed.** At $n=2$ with $k=1$ the four corners are one-dimensional, so every operator is a $2\times2$ block matrix and the mixing is invisible. At general $n$ the corners have different sizes and the mixing pattern is the content: it is what the Peirce decomposition of the algebra becomes in the operator picture, and it is where the half-integer labels of $n=4$ come from.
 
-**Boundaries.** The Peirce decomposition of the algebra is *The Peirce Decomposition and the Corner Recursion of $M_n(\mathbb{C})$*; the chirality split is *Operator Chirality on $M_n(\mathbb{C})$*; the four sectors of the biquaternion algebra are *The Operators on the Four Sectors of $M_n(\mathbb{C})$*.
+**Boundaries.** The Peirce decomposition of the algebra is *The Peirce Decomposition and the Corner Recursion of $M_n(\mathbb{C})$*; the chirality split is *Operator Chirality on $M_n(\mathbb{C})$*; the four strata of the biquaternion algebra are *The Operators on the four strata of $M_n(\mathbb{C})$*.
 
 **Conventions.** $E$ is a projection of rank $k$, $F=\mathrm I-E$, and a matrix $X$ is written as the block matrix $\begin{pmatrix}X_{11}&X_{12}\\X_{21}&X_{22}\end{pmatrix}$ with $X_{11}=EXE$, $X_{12}=EXF$, $X_{21}=FXE$, $X_{22}=FXF$.
 
@@ -145,7 +145,7 @@ A splitting into $U\oplus W$ splits $M_n$ into four corners of dimensions $k^2,k
 ## Further Reading
 - [The Peirce Decomposition and the Corner Recursion of $M_n(\mathbb{C})$](the-peirce-decomposition-and-the-corner-recursion-of-mnc.html), for the algebra-level decomposition.
 - [Operator Chirality on $M_n(\mathbb{C})$](operator-chirality-on-mnc.html), for the symmetric and antisymmetric split.
-- [The Operators on the Four Sectors of $M_n(\mathbb{C})$](the-operators-on-the-four-sectors-of-mnc.html), for the sector reading.
+- [The Operators on the four strata of $M_n(\mathbb{C})$](the-operators-on-the-four-strata-of-mnc.html), for the sector reading.
 - [Integer Labels on the Algebra, a Half-Integer on the Module: The Carrier Condition](integer-labels-on-the-algebra-a-half-integer-on-the-module.html), for the half-integer labels.
 - [The Spin Content of $M_4(\mathbb{C})$](the-spin-content-of-m4c.html), for the case $n=4$.
 - [Operators Acting on Two Sides](operators-acting-on-two-sides.html), for the case $n=2$.

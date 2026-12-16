@@ -75,7 +75,7 @@ $$
 
 with $F_1(0)=1+\frac{2\pi\alpha_u}{3\pi}(\ln\frac{m}{\mu_{\mathrm{IR}}}+\cdots)$ and $F_2(0)=\alpha_u$. $F_1$ multiplies the structure the tree vertex already has, so it is the charge's correction and its value at $q^{2}=0$ is the wavefunction renormalisation, tied to $Z_2$; $F_2$ multiplies $S_{\imath\jmath}q_\jmath$, a structure the tree vertex does not have, so its value at $q^{2}=0$ is a new number — which is why the moment is the cleaner test. It is $a=(g-2)/2=\alpha_u=1.1614\times10^{-3}$, with the two-loop term $-0.328\,478\,965(2\alpha_u)^{2}$ smaller by $2\alpha_u\approx2.3\times10^{-3}$ and the three-loop term smaller again. The infrared logarithm in $F_1$ cancels against bremsstrahlung's when the two are added, by Bloch–Nordsieck, and only the sum has a limit as $\mu_{\mathrm{IR}}\to0$.
 
-### 4. Three structures, three sectors
+### 4. Three structures, three strata
 
 The division of labour has a reason in the algebra, and it is not a convention. A vertex is built from the product of two directions, and that product splits **exactly**, with no third term, into a symmetric part (the metric — the **convection** term, which the charge multiplies) and an antisymmetric part (the **bivector** — which the moment multiplies). The Gordon identity is that split written on an on-shell pair.
 

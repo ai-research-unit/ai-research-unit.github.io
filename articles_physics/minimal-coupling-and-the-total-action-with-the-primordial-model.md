@@ -72,9 +72,9 @@ $$
 
 thirty-nine contributions — fifteen from the connections, eight from the Weyl fields, sixteen from the real scalar components — and the number is not the forty-seven of the broken-phase census, which counts invariant terms and not copies of a source. The two are different objects and are not to be added.
 
-What blindness does not mean. It does not mean the three sectors look alike. The scalar's is a matrix-valued source, the fermion's carries the antisymmetric part, and the connection's is the Maxwell expression fifteen times; the blindness is that none of them depends on $a$, $f$ or the internal index, and it is not that they agree.
+What blindness does not mean. It does not mean the three strata look alike. The scalar's is a matrix-valued source, the fermion's carries the antisymmetric part, and the connection's is the Maxwell expression fifteen times; the blindness is that none of them depends on $a$, $f$ or the internal index, and it is not that they agree.
 
-## The Three Entries, Sector by Sector
+## The Three Entries, stratum by stratum
 
 *Matter Into the Frame* separates the three ways a frame enters an action. Applied to this content, the table is the same table as the Standard Model's, with one row changed. The measure itself — the one factor $\sqrt{|g|}$, its neutrality, and the boundary term it forces — is [The Action From the Density on a Frame: The Measure, the Boundary and the Dimension](the-action-from-the-density-on-a-frame-the-measure-the-boundary-and-the-dimension.html), and the table's first column is that article's display read per sector.
 

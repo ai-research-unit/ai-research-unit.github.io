@@ -12,7 +12,7 @@ $$
 
 so it is norm-degenerate, non-invertible, and a two-sided zero divisor; it therefore lies in the null cone $\mathcal{N}=\{N=0\}$. The two classes differ in the vector square. A non-trivial idempotent has $B^2=-\tfrac14\neq0$ and is spectrally regular, with spectrum $\{1,0\}$. A non-zero nilpotent has $B^2=0$ and is spectrally degenerate, with spectrum $\{0\}$.
 
-The article is a synthesis. It repeats the short proofs that make the membership immediate, collects the status of the two classes in one table, and points to the articles that own each object. It belongs to the spectral-strata group: the spectral condition $B^2\neq0$, the characteristic polynomial and the spectral-degenerate cone are *The Spectrum of a Biquaternion*, and the four sectors $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ with the two conditions read together are *Relations between the N Norm and Spectral Regularity and Degeneracy*. The norm criterion is *N-Regularity and N-Degeneracy in the Biquaternion Algebra*; the idempotents are *The Square Roots of One and the Idempotents of the Biquaternion Algebra*; the nilpotents are *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*; and the cone is *The N-Degenerate Sector*. The two classes are also two of the four *potency* names: the four sectors are named after the shape an element reaches by rescaling, the nilpotent, the scaled idempotent, the scaled unipotent and, where no rescaling reaches any of the three, the apotent; the definition and the dichotomy are in *The N-Regular, Spectrally Regular Sector: Apotent Elements*, §*The Name: Potent and Apotent*. This article treats the two strata that lie in the null cone; the scaled unipotent sector $\Sigma_{10}$ and the apotent sector $\Sigma_{11}$ are outside it.
+The article is a synthesis. It repeats the short proofs that make the membership immediate, collects the status of the two classes in one table, and points to the articles that own each object. It belongs to the spectral-strata group: the spectral condition $B^2\neq0$, the characteristic polynomial and the spectral-degenerate cone are *The Spectrum of a Biquaternion*, and the four strata $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ with the two conditions read together are *Relations between the N Norm and Spectral Regularity and Degeneracy*. The norm criterion is *N-Regularity and N-Degeneracy in the Biquaternion Algebra*; the idempotents are *The Square Roots of One and the Idempotents of the Biquaternion Algebra*; the nilpotents are *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*; and the cone is *The N-degenerate stratum*. The two classes are also two of the four *potency* names: the four strata are named after the shape an element reaches by rescaling, the nilpotent, the scaled idempotent, the scaled unipotent and, where no rescaling reaches any of the three, the apotent; the definition and the dichotomy are in *The N-Regular, spectrally regular stratum: Apotent Elements*, §*The Name: Potent and Apotent*. This article treats the two strata that lie in the null cone; the scaled unipotent stratum $\Sigma_{10}$ and the apotent stratum $\Sigma_{11}$ are outside it.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$, with $Q_\mu\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$. The **quaternionic norm** is
 
@@ -134,7 +134,7 @@ The classes are collected below. The last two rows are the unit $e_t$ and the or
 
 The two zero-divisor rows agree in the failure columns — $N=0$, in the null cone, a zero divisor, not invertible — and differ in the spectral columns — $Q_t$, $B^2$, the spectrum, the minimal polynomial and the sector. That difference is the whole content of the article.
 
-The unit $e_t$ sits in $\Sigma_{10}$, the sector $N\neq0$, $B^2=0$, whose generic member is defective, with minimal polynomial $(X-Q_t)^2$. The unit is the scalar member of that sector, with minimal polynomial $X-1$; the sector does not consist of defective elements only.
+The unit $e_t$ sits in $\Sigma_{10}$, the stratum $N\neq0$, $B^2=0$, whose generic member is defective, with minimal polynomial $(X-Q_t)^2$. The unit is the scalar member of that sector, with minimal polynomial $X-1$; the sector does not consist of defective elements only.
 
 ## The Two Strata
 
@@ -170,7 +170,7 @@ $$
 
 *Proof.* On the cone, $Q_t=0$ is equivalent to $B^2=0$, by $Q_t^2=-B^2$. The pure stratum is therefore the part of the cone with $B^2=0$, which is $\Sigma_{00}$ minus the origin, and the non-pure stratum is the part with $B^2\neq0$, which is $\Sigma_{01}$.
 
-So the two classes are not merely zero divisors: they are the two strata of the punctured cone, and the stratum split is the spectral split. In the naming of the four sectors this is the statement that the null cone carries the two potency names that involve no inversion — the nilpotent one literally and the idempotent one up to a single scale — while the unipotent name belongs to the other mixed sector and the apotent name to the complement of the cone entirely.
+So the two classes are not merely zero divisors: they are the two strata of the punctured cone, and the stratum split is the spectral split. In the naming of the four strata this is the statement that the null cone carries the two potency names that involve no inversion — the nilpotent one literally and the idempotent one up to a single scale — while the unipotent name belongs to the other mixed sector and the apotent name to the complement of the cone entirely.
 
 ## The Two Cones
 
@@ -234,7 +234,7 @@ The biquaternion case is the one where the two conditions separate. The comparis
 | $\mathbb{B}$ (over $\mathbb{C}$) | $Q_t^2+B^2$ indefinite | the punctured cone | yes | yes | non-empty |
 | $\mathbb{B}_{\mathrm{spl}}$ | $\lvert Q_+\rvert^2\lvert Q_-\rvert^2$ | a half vanishes | yes | none | empty |
 
-Over $\mathbb{C}$ and $\mathbb{H}$ read over $\mathbb{R}$, the norm is definite, so every non-zero element is a unit. The biquaternion algebra, read over $\mathbb{C}$, has an indefinite complex norm, and both classes appear. The split-biquaternion algebra is $\mathbb{B}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}\cong\mathbb{H}\oplus\mathbb{H}$, the split complex unit $j$ with $j^2=1$, an element $\tilde Q=Q_+\tilde\Pi_{\mathrm{id},1}+Q_-\tilde\Pi_{\mathrm{id},2}$, and the reduced norm $\Delta(\tilde Q)=|Q_+|^2|Q_-|^2$. Its reduced norm is a product, and a vanishing factor forces a whole half to vanish, hence a scalar half and a degenerate spectrum. There the idempotents are norm-degenerate and spectrally *degenerate*, so the sector $\Sigma_{01}$ is empty. The statement is made with the *reduced* norm $\Delta$ and the *reduced* characteristic polynomial, the two invariants of $\mathbb{H}\oplus\mathbb{H}$ used in *The Reduced Norm and Spectral Degeneracy in the Split-Biquaternion Algebra*, which also proves the emptiness; it is not a statement about the form $Q_t^2+B^2$ on the eight real coordinates, under which a half-vanishing element need not be norm-degenerate. The biquaternion algebra is the case where the norm is a sum, and that is exactly what allows a norm-degenerate, spectrally regular idempotent.
+Over $\mathbb{C}$ and $\mathbb{H}$ read over $\mathbb{R}$, the norm is definite, so every non-zero element is a unit. The biquaternion algebra, read over $\mathbb{C}$, has an indefinite complex norm, and both classes appear. The split-biquaternion algebra is $\mathbb{B}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}\cong\mathbb{H}\oplus\mathbb{H}$, the split complex unit $j$ with $j^2=1$, an element $\tilde Q=Q_+\tilde\Pi_{\mathrm{id},1}+Q_-\tilde\Pi_{\mathrm{id},2}$, and the reduced norm $\Delta(\tilde Q)=|Q_+|^2|Q_-|^2$. Its reduced norm is a product, and a vanishing factor forces a whole half to vanish, hence a scalar half and a degenerate spectrum. There the idempotents are norm-degenerate and spectrally *degenerate*, so the stratum $\Sigma_{01}$ is empty. The statement is made with the *reduced* norm $\Delta$ and the *reduced* characteristic polynomial, the two invariants of $\mathbb{H}\oplus\mathbb{H}$ used in *The Reduced Norm and Spectral Degeneracy in the Split-Biquaternion Algebra*, which also proves the emptiness; it is not a statement about the form $Q_t^2+B^2$ on the eight real coordinates, under which a half-vanishing element need not be norm-degenerate. The biquaternion algebra is the case where the norm is a sum, and that is exactly what allows a norm-degenerate, spectrally regular idempotent.
 
 ## Summary
 
@@ -262,9 +262,9 @@ The qualifiers matter. The origin is in the cone but is not a zero divisor; $e_t
 | $\tilde\Pi_{\mathrm{id}}$ | a non-trivial idempotent, $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ |
 | $\vec{Ζ}$ | a pure root of $1$, $\vec{Ζ}^2=e_t$, $B^2=-1$, and $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+\vec{Ζ})$ |
 | $\tilde\Pi_{\mathrm{nil}}$ | a non-zero nilpotent, $\tilde\Pi_{\mathrm{nil}}^2=0$ |
-| $\Sigma_{01}=\{N=0,\ B^2\neq0\}$ | the norm-degenerate, spectrally regular sector, the scaled idempotent sector |
-| $\Sigma_{00}=\{N=0,\ B^2=0\}$ | the doubly degenerate sector, the nilpotent sector |
-| $\Sigma_{10}=\{N\neq0,\ B^2=0\}$, $\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$ | the scaled unipotent and apotent sectors, outside the cone |
+| $\Sigma_{01}=\{N=0,\ B^2\neq0\}$ | the norm-degenerate, spectrally regular stratum, the scaled idempotent stratum |
+| $\Sigma_{00}=\{N=0,\ B^2=0\}$ | the doubly degenerate stratum, the nilpotent stratum |
+| $\Sigma_{10}=\{N\neq0,\ B^2=0\}$, $\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$ | the scaled unipotent and apotent stratums, outside the cone |
 
 ## Further Reading
 
@@ -273,13 +273,13 @@ The qualifiers matter. The origin is in the cone but is not a zero divisor; $e_t
 - [Zero Divisors and Invertibles in the Biquaternion Algebra](zero-divisors-and-invertibles-in-the-biquaternion-algebra.html), for the annihilators and the form-free proof of the criterion.
 - [The Square Roots of One and the Idempotents of the Biquaternion Algebra](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents.
 - [The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra](the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html), for the nilpotent cone.
-- [The N-Regular, Spectrally Regular Sector: Apotent Elements](the-n-regular-spectrally-regular-sector-apotent-elements.html), for $\Sigma_{11}$ and the units with distinct eigenvalues.
-- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for $\Sigma_{10}$ and the units with a repeated eigenvalue.
-- [The N-Degenerate Sector](the-n-degenerate-sector.html), for the cone as a set, its geometry and its topology.
-- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for $\Sigma_{01}$ and the scaled idempotents.
-- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html), for $\Sigma_{00}$ and the nilpotents.
+- [The N-Regular, spectrally regular stratum: Apotent Elements](the-n-regular-spectrally-regular-stratum-apotent-elements.html), for $\Sigma_{11}$ and the units with distinct eigenvalues.
+- [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html), for $\Sigma_{10}$ and the units with a repeated eigenvalue.
+- [The N-degenerate stratum](the-n-degenerate-stratum.html), for the cone as a set, its geometry and its topology.
+- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), for $\Sigma_{01}$ and the scaled idempotents.
+- [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html), for $\Sigma_{00}$ and the nilpotents.
 - [The Product of Two Unipotent Elements and Its Spectrum](the-product-of-two-unipotent-elements-and-its-spectrum.html), for the unipotents $e_t+\vec\Pi_{\mathrm{nil}}$, the unit shift of the nilpotents.
-- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four sectors and the chain of invariants.
+- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four strata and the chain of invariants.
 - [The Reduced Norm and Spectral Degeneracy in the Split-Biquaternion Algebra](the-reduced-norm-and-spectral-degeneracy-in-the-split-biquaternion-algebra.html), for the contrast in the split case.
 - S. J. Sangwine and D. Alfsmann, "Determination of the biquaternion divisors of zero, including the idempotents and nilpotents", *Advances in Applied Clifford Algebras* **20** (2010) 401--416.
 - [Potency, the N Norm and Spectral Regularity and Degeneracy](potency-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four-way partition in which these two strata are the two norm-degenerate classes.

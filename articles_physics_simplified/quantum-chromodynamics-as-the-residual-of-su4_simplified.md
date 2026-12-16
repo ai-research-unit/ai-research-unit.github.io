@@ -100,7 +100,7 @@ A further, distinct obstacle is the global chiral sector: the quarks carry an ap
 The anomaly is now partly supplied: the companion anomaly article writes the Adler–Bell–Jackiw divergence in the framework's own objects,
 
 $$
-\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}=\sum_{\imath}\frac{\partial j_{5\imath}}{\partial R_{\imath}}=2im\,\operatorname{Sc}(\tilde\Xi^*\tilde\Xi\,\vec e_y)-\alpha_u/2\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma},
+\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}=\sum_{\imath}\frac{\partial j_{5\imath}}{\partial R_{\imath}}=2im\,\operatorname{Sc}(\tilde\Xi^*\tilde\Xi\,\vec e_y)-\alpha_u/2\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma},
 $$
 
 identifies the anomaly density with the second invariant $I_2=\vec E\cdot\vec B$, exhibits the 't Hooft vertex, and verifies the Standard Model's cancellation conditions generation by generation — while the coefficient is imported, quoted from standard field theory rather than derived, and the triangle coefficient $\operatorname{Tr}_R[T_a\{T_b,T_c\}]$ runs over the representation of whatever symmetry group is supplied, which for the strong group the framework does not own.

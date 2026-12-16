@@ -313,7 +313,7 @@ $$
 
 so a connection with values in $\mathfrak{su}(2)$ is a connection on the algebra itself, and instantons and solitons follow from the same product ([Non-Abelian Connections in Biquaternionic Form](non-abelian-connections-in-biquaternionic-form.html), [Instantons and Solitons in Biquaternionic Form](instantons-and-solitons-in-biquaternionic-form.html)).
 
-The ceiling is exact and it is stated as a result rather than a hope. The algebra reaches $\mathrm{SU}(2)$ and not $\mathrm{SU}(3)$, so a three-valued index is outside the carrier ([The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-sector-of-the-biquaternions-is-u2.html)). The weak isospin fits; the strong interaction does not, and no construction inside the algebra supplies the third line.
+The ceiling is exact and it is stated as a result rather than a hope. The algebra reaches $\mathrm{SU}(2)$ and not $\mathrm{SU}(3)$, so a three-valued index is outside the carrier ([The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-subalgebra-of-the-biquaternions-is-u2.html)). The weak isospin fits; the strong interaction does not, and no construction inside the algebra supplies the third line.
 
 ### Antimatter
 
@@ -458,7 +458,7 @@ The corpus articles, in the order in which this article uses them:
 - [The Schrödinger Equation in Biquaternionic Form](the-schrodinger-equation-in-biquaternionic-form.html). The two writings of the dynamics.
 - [The Gordon Decomposition of the Dirac Current in Biquaternionic Form](the-current-algebra-of-electrodynamics-the-vector-the-axial-and-the-charge-in-the-polar-chart.html). The convection and spin parts, and $g=2$.
 - [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused). The direction an array display writes, and the axis-free display.
-- [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-sector-of-the-biquaternions-is-u2.html). $\mathrm{SU}(2)$ from the vector units, and why the strong group is outside.
+- [The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-subalgebra-of-the-biquaternions-is-u2.html). $\mathrm{SU}(2)$ from the vector units, and why the strong group is outside.
 - [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html). Imaginary time as a coordinate.
 - [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html). States, entropy, and the null cone.
 - [The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html). The anticommutator and the antiparticles.

@@ -322,7 +322,7 @@ Two further objections are independent of the sign and of the dimension. The equ
 
 Section 11 derives a wave equation for the torsion, $\Box_\Phi T_{k\imath\jmath}=0$, by acting twice with the covariant derivative on the Dirac equation and imposing the teleparallel condition $\mathrm{Riem}_{\imath\jmath ab}=0$. It then introduces the pseudo-vector
 $$
-J_{S\imath}=\alpha\,\epsilon_{\imath\jmath\rho\sigma}T_{\jmath\rho\sigma},
+J_{S\imath}=\alpha\,\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}T_{\jmath\rho\sigma},
 \qquad
 \alpha=\frac{1}{3\cdot8\pi G} ,
 $$

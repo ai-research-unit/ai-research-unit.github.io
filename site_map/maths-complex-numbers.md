@@ -50,7 +50,7 @@
 
 <a href="../articles_maths/relations-between-the-modulus-and-spectral-regularity-and-degeneracy.html">Relations between the Modulus and Spectral Regularity and Degeneracy</a>
 
-<a href="../articles_maths/the-three-sectors-of-the-complex-algebra.html">The Three Sectors of the Complex Algebra</a>
+<a href="../articles_maths/the-three-strata-of-the-complex-algebra.html">The three strata of the Complex Algebra</a>
 
 #### Element Representations
 

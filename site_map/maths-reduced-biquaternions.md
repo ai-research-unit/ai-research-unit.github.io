@@ -64,7 +64,7 @@
 
 <a href="../articles_maths/relations-between-the-reduced-norm-and-spectral-regularity-and-degeneracy.html">Relations between the Reduced Norm and Spectral Regularity and Degeneracy</a>
 
-<a href="../articles_maths/the-four-sectors-of-the-reduced-biquaternion-algebra.html">The Four Sectors of the Reduced Biquaternion Algebra</a>
+<a href="../articles_maths/the-four-strata-of-the-reduced-biquaternion-algebra.html">The four strata of the Reduced Biquaternion Algebra</a>
 
 #### Remarkable Subspaces
 

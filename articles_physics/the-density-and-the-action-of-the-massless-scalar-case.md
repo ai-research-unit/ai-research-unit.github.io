@@ -48,7 +48,7 @@ with $F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}-i
 $D_{\imath}=\partial_{\imath}-ig_{4}A_{\imath}$ on the adjoint and on the quartet,
 $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$, and
 $\mathcal L_{\mathrm{gf}}=-\tfrac{1}{2\zeta}\operatorname{tr}(\partial_{\imath}A_{\imath})^{2}$ with its ghost pair
-and $\mathcal L_{\theta_{4}}=\theta_{4}\,\epsilon_{\imath\jmath\rho\sigma}\operatorname{tr}F_{\imath\jmath}F_{\rho\sigma}$.
+and $\mathcal L_{\theta_{4}}=\theta_{4}\,\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}\operatorname{tr}F_{\imath\jmath}F_{\rho\sigma}$.
 
 **The one-line difference from the parent.** The parent's $\mathcal L_{0}$ begins with
 $-\mu_{\Xi}\operatorname{tr}\Xi^{2}-\mu_{s}(\operatorname{tr}\Xi)^{2}$; the case's begins with the first

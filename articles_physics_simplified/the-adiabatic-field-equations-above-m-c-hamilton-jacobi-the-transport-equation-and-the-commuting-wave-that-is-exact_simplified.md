@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** In the corner's variables each of the three sectors gives a Hamilton–Jacobi equation, a transport equation and a statement about exactness — and the corner is exact where the field is free and approximate where it is not, with the dividing line being the commutator.
+**Claim.** In the corner's variables each of the three strata gives a Hamilton–Jacobi equation, a transport equation and a statement about exactness — and the corner is exact where the field is free and approximate where it is not, with the dividing line being the commutator.
 
 | sector | the phase's equation | the amplitude's equation | exact? |
 |---|---|---|---|

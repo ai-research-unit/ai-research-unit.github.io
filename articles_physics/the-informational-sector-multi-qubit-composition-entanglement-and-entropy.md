@@ -12,7 +12,7 @@
 **The claim, in three parts.**
 
 1. **Composition is a module operation, not an element operation.** The state of one qubit is an element of $\mathbb{B}$ with three real parameters. The state of two is an element of $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$ with fifteen, and the algebra's own Hermitian slice has four. So two systems leave the algebra for its tensor power, and the *module* is what composes.
-2. **Three obstructions survive the product, and they are the whole of the structure.** The partial star does not descend to the quotient, so no per-subsystem sector label exists; the four sectors collapse to a single global distinction ($2^{n-1}$ for $n$ factors); the positivity of a two-qubit state is selected by the character condition $\epsilon_1\epsilon_2\epsilon_3=+1$; and the bit that the label would have carried is frozen rather than lost, as the central involution $\mathsf J=i\otimes i$.
+2. **Three obstructions survive the product, and they are the whole of the structure.** The partial star does not descend to the quotient, so no per-subsystem sector label exists; the four strata collapse to a single global distinction ($2^{n-1}$ for $n$ factors); the positivity of a two-qubit state is selected by the character condition $\epsilon_1\epsilon_2\epsilon_3=+1$; and the bit that the label would have carried is frozen rather than lost, as the central involution $\mathsf J=i\otimes i$.
 3. **Entropy is then the measure of the reduction.** The partial trace is blind to the sign; the concurrence is a quadratic form of inertia $(2,2)$ and not an expectation; monogamy is the statement that the entanglement of one marginal plus its mixedness fills the unit Bloch ball; strong subadditivity is strict by one bit on GHZ; and the area law is the statement that the cut, not the region, sets the count.
 
 **What is used and what is new.** The one-system construction — states, observables, the Born weight, the two sectors — is the corpus's. The tensor product $\mathbb{B}\otimes_{\mathbb{R}}\mathbb{B}=\bigoplus$ of two matrix algebras is the mathematics corpus's. What this article does is put the two together in one place, at the address where a reader meets the many-system question for the first time, and state which of the resulting facts are the framework's and which are standard quantum information restated.
@@ -79,7 +79,7 @@ $$
 
 **The parity rule.** For $n$ factors, the $2^n$ sign patterns of the corner labels collapse in pairs, and the surviving space is the pair (Hermitian, anti-Hermitian) of $M_{2^n}(\mathbb{C})$: $2^{n-1}$ distinctions, not $2^n$. The rank computation confirms it as an equality and not a containment, because the collapsed elements span.
 
-**What the collapse says.** A tensor product of two sector pictures does not give four sectors. It gives one global bit, and that bit is the same bit for every corner. Any claim in the corpus that reads a product of two sector labels as four independent labels is read here as wrong, and this identity is why.
+**What the collapse says.** A tensor product of two sector pictures does not give four strata. It gives one global bit, and that bit is the same bit for every corner. Any claim in the corpus that reads a product of two sector labels as four independent labels is read here as wrong, and this identity is why.
 
 ### The Sign Condition
 

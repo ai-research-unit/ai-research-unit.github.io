@@ -16,13 +16,13 @@ $$
 1\to\sqrt{|g|}\ (\text{on the measure})\;}
 $$
 
-The article's work is to write the substitution once, sector by sector, and then to say precisely what it does not determine.
+The article's work is to write the substitution once, stratum by stratum, and then to say precisely what it does not determine.
 
 Three results, and they are of three different kinds.
 
 The coupling is blind to the internal group, exactly. A frame carries no internal index. The measure, the inverse Gram matrix and the frame legs are all internal singlets, so the gravitational coupling of a gauge multiplet is the coupling of one field times a sum over the multiplet's dimension. Consequently one article covers the unbroken content and the broken content, and the difference between them is a count and not a structure. This is exact and it needs no computation.
 
-The sectoral Lagrangians, and the one structural gain. A transcription, with the three entry routes tabulated sector by sector, and with the observation that pays for the article: *the vierbein is the one object ordinary general relativity has to bolt on before a spinor can be written, and in this framework it is the primitive.* Nothing is bolted on, because the frame is what $g$ was made from.
+The sectoral Lagrangians, and the one structural gain. A transcription, with the three entry routes tabulated stratum by stratum, and with the observation that pays for the article: *the vierbein is the one object ordinary general relativity has to bolt on before a spinor can be written, and in this framework it is the primitive.* Nothing is bolted on, because the frame is what $g$ was made from.
 
 The ledger of what the substitution does not fix: four couplings and one ambiguity. $\xi R\,\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$, the three curvature-square coefficients, and the cosmological constant are all dimension-four operators the content admits and minimal coupling does not select. And the ambiguity is sharper than "a total derivative": the improvement term is a spatial divergence, so all ten total charges are unchanged exactly while the local density moves by about half its own magnitude, and at exactly one value of the free coupling the trace stops measuring the field's motion and reduces to the potential's own trace — zero for a scale-invariant potential, the mass term when the potential is not. Verified below: the divergence vanishes identically in all four components, $\int\Delta\Theta_{00}=5.6\times10^{-15}$ against $\int\Theta_{00}=2.51$ on a grid, and the period-averaged $\int|\Delta\Theta_{00}|/\int|\Theta_{00}|$ is $0.50$ at the conformal value. The conclusion is the article's single physical claim: *"the stress–energy tensor of the Standard Model" is not a well-defined object* until four numbers are supplied, and the Standard Model supplies none of them.
 
@@ -58,7 +58,7 @@ and the twelve connections contribute twelve times one expression, the sixteen W
 
 What blindness does not mean. It does not mean the coupling is uninformative. The *number* of fields sets the size of the source, and the sizes are wildly different: the trace of the assembled $\Theta$ is not the sum of the masses but the sum of the masses plus the anomalies, and the anomaly is where the strong sector's contribution hides. That is treated below, and it is the one place the internal group is visible in the gravitational coupling.
 
-## The Three Entries, Sector by Sector
+## The Three Entries, stratum by stratum
 
 *Matter Into the Frame* separates the three ways a frame enters an action. Applied to the content, the separation is a table, and the table is the article's transcription.
 

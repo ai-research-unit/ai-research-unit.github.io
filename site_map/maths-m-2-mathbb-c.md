@@ -172,17 +172,17 @@
 
 <a href="../articles_maths/classification-of-the-complex-structures-of-the-operators-of-the-biquaternion-algebra-in-m2c.html">Classification of the Complex Structures of the Operators of the Biquaternion Algebra, including Lie Algebras and Lie Groups in $M_2(\mathbb{C})$</a>
 
-##### Operators on the Four Sectors
+##### Operators on the four strata
 
-<a href="../articles_maths/introduction-to-the-operators-on-the-four-sectors-in-m2c.html">Introduction to the Operators on the Four Sectors in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/introduction-to-the-operators-on-the-four-strata-in-m2c.html">Introduction to the Operators on the four strata in $M_2(\mathbb{C})$</a>
 
-<a href="../articles_maths/one-sided-operators-on-the-n-regular-sector-in-m2c.html">One-Sided Operators on the N-Regular Sector in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/one-sided-operators-on-the-n-regular-stratum-in-m2c.html">One-Sided Operators on the N-regular stratum in $M_2(\mathbb{C})$</a>
 
-<a href="../articles_maths/two-sided-operators-on-the-n-regular-sector-in-m2c.html">Two-Sided Operators on the N-Regular Sector in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/two-sided-operators-on-the-n-regular-stratum-in-m2c.html">Two-Sided Operators on the N-regular stratum in $M_2(\mathbb{C})$</a>
 
-<a href="../articles_maths/one-sided-operators-on-the-n-degenerate-sector-in-m2c.html">One-Sided Operators on the N-Degenerate Sector in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/one-sided-operators-on-the-n-degenerate-stratum-in-m2c.html">One-Sided Operators on the N-degenerate stratum in $M_2(\mathbb{C})$</a>
 
-<a href="../articles_maths/two-sided-operators-on-the-n-degenerate-sector-in-m2c.html">Two-Sided Operators on the N-Degenerate Sector in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/two-sided-operators-on-the-n-degenerate-stratum-in-m2c.html">Two-Sided Operators on the N-degenerate stratum in $M_2(\mathbb{C})$</a>
 
 ##### Rotors, Spins, Carriers and Closures
 
@@ -202,7 +202,7 @@
 
 <a href="../articles_maths/the-spin-zero-centre-subspace-and-spectral-regularity-in-m2c.html">The Spin-Zero Centre Subspace and Spectral Regularity in $M_2(\mathbb{C})$</a>
 
-<a href="../articles_maths/the-spin-zero-centre-subspace-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html">The Spin-Zero Centre Subspace and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/the-spin-zero-centre-subspace-and-the-strata-of-n-and-spectral-regularity-in-m2c.html">The Spin-Zero Centre Subspace and the strata of N and Spectral Regularity in $M_2(\mathbb{C})$</a>
 
 ###### The Spin-Half Biquaternion Space
 
@@ -216,7 +216,7 @@
 
 <a href="../articles_maths/the-spin-half-biquaternion-space-and-spectral-regularity-in-m2c.html">The Spin-Half Biquaternion Space and Spectral Regularity in $M_2(\mathbb{C})$</a>
 
-<a href="../articles_maths/the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html">The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/the-spin-half-biquaternion-space-and-the-strata-of-n-and-spectral-regularity-in-m2c.html">The Spin-Half Biquaternion Space and the strata of N and Spectral Regularity in $M_2(\mathbb{C})$</a>
 
 ###### The Spin-One Anti-Hermitian Subspace
 
@@ -226,7 +226,7 @@
 
 <a href="../articles_maths/the-spin-one-anti-hermitian-subspace-and-spectral-regularity-in-m2c.html">The Spin-One Anti-Hermitian Subspace and Spectral Regularity in $M_2(\mathbb{C})$</a>
 
-<a href="../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$</a>
+<a href="../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-strata-of-n-and-spectral-regularity-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the strata of N and Spectral Regularity in $M_2(\mathbb{C})$</a>
 
 ### Topology
 

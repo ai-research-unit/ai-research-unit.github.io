@@ -32,7 +32,7 @@ where $U=\exp(2i\Phi/f_\pi)$ collects the pseudoscalar fields, $M_q=\mathrm{diag
 
 **Charged and neutral states.** With $Q=\mathrm{diag}(Q_u,Q_d,Q_s)$, the charged combinations $\pi_{\pm},K_{\pm}$ couple to $A_\imath$; the neutral $\pi_{0},K_{0},\bar K_{0},\eta$ do not at leading order but receive two-photon couplings through the Wess–Zumino–Witten term, fixed by the axial anomaly:
 $$
-\mathcal L_{\mathrm{WZW}}\supset\frac{N_c e^2}{48\pi^2 f_\pi}\pi_{0}\varepsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma},
+\mathcal L_{\mathrm{WZW}}\supset\frac{N_c e^2}{48\pi^2 f_\pi}\pi_{0}\sum_{\imath,\jmath,\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma},
 $$
 which reproduces the $\pi_{0}\to\gamma\gamma$ amplitude with $N_c=3$. This is the same axial anomaly that gives the theta term its status.
 

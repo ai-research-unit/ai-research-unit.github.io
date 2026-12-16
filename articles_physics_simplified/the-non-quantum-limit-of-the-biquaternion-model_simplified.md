@@ -41,7 +41,7 @@ For a Gaussian waist $A=\exp(-x^{2}/4\sigma^{2})$ with $\epsilon=1/(2\pi\nu_\Phi
 
 ### 8. Where the limit exists
 
-Four sectors, with the free Proca field the one that refuses: the limit needs a phase to differentiate and an amplitude to transport, and a real field whose word is a scale and a boost has neither, so no substitution produces $S$ and $A$. The refusal is structural, not a gap in a derivation: the free Proca word has no phase slot, so the criterion has nothing to size and no order can be collected; coupled to a connection the phase comes from the connection and the limit exists. Schrödinger, Klein–Gordon and Dirac all admit the limit, the Dirac one on the square.
+Four strata, with the free Proca field the one that refuses: the limit needs a phase to differentiate and an amplitude to transport, and a real field whose word is a scale and a boost has neither, so no substitution produces $S$ and $A$. The refusal is structural, not a gap in a derivation: the free Proca word has no phase slot, so the criterion has nothing to size and no order can be collected; coupled to a connection the phase comes from the connection and the limit exists. Schrödinger, Klein–Gordon and Dirac all admit the limit, the Dirac one on the square.
 
 | $L$ | $\epsilon$ | $1/(\nu_mL)$ | The limit |
 | --- | --- | --- | --- |

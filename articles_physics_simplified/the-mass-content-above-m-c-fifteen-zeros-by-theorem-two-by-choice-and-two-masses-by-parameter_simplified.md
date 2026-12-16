@@ -5,7 +5,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** Of the phase's three sectors the fifteen connections are massless by theorem, the eight Weyl fields are massless by choice, and the sixteen-component scalar carries two masses by parameter — three verdicts of three different kinds, and the difference of kinds matters more than the numbers.
+**Claim.** Of the phase's three strata the fifteen connections are massless by theorem, the eight Weyl fields are massless by choice, and the sixteen-component scalar carries two masses by parameter — three verdicts of three different kinds, and the difference of kinds matters more than the numbers.
 
 | sector | count | spin | mass | why |
 |---|---|---|---|---|
@@ -93,7 +93,7 @@ Every statement holds at $E>M_{\mathrm{VR}}$, where the group is $\mathrm{SU}(4)
 
 ## Five-Sentence Summary
 
-1. The phase has sixty-two real degrees of freedom — thirty from the fifteen connections, sixteen from the eight Weyl fields, sixteen from the scalar — and the three sectors answer the mass question in three different kinds of way.
+1. The phase has sixty-two real degrees of freedom — thirty from the fifteen connections, sixteen from the eight Weyl fields, sixteen from the scalar — and the three strata answer the mass question in three different kinds of way.
 2. The fifteen are massless by theorem, since the shift in the gauge transformation contributes a term linear in $A_{\imath}$ that no quadratic can cancel, and the degeneracy at zero is exact because the symmetry protects all fifteen at once.
 3. The sixteen are massless by choice: $\mathbf{4}\otimes\bar{\mathbf{4}}$ contains a singlet, so an invariant mass with two physical values exists, and it is set to zero — as is the Yukawa contribution, the vacuum being zero — with vector-like content the reason no symmetry forbids it.
 4. The scalar has exactly two quadratic invariants, giving the traceless fifteen a mass squared $\mu_\Xi$ and the trace field $\tau$ a mass squared $\mu_\Xi+4\mu_s$, with $m_2=m_1\sqrt{1+4\rho}$ and $m_2>m_1$ a theorem because $\mu_s>0$.

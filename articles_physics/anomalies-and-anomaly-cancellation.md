@@ -60,7 +60,7 @@ The framework results used here are those of the companion articles:
 - Companion article *Instantons and Solitons in Biquaternionic Form*, for the topological density and its identification with the invariant $I_2$.
 - Companion article *The Field-Strength Biquaternion and Its Invariants*, for the field strength, the invariants $I_1$ and $I_2$, and the biquaternion norm.
 - Companion article *Chiral Fermions in the Biquaternion Framework*, for the chiral classification, the Dirac pair, and the symmetry quantum numbers of the left- and right-handed fields.
-- Companion article *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$*, for the multiplet structure whose charge sums are the cancellation conditions.
+- Companion article *The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$*, for the multiplet structure whose charge sums are the cancellation conditions.
 
 **The conditions this article cancels are vacuous:** with $Y=T_{3R}+\tfrac12(B-L)$ there are **four rows and no free charge to adjust**, and the cubic one cancels between the quartet and its conjugate as $-\tfrac29+\tfrac29=0$. The row that mixed the two factors, $\operatorname{tr}(T_{3L}^2Y)$, reduces to $\tfrac12\operatorname{tr}_{\mathbf4}(B-L)$, which vanishes because the quartet's eigenvalues sum to $3\cdot\tfrac13-1=0$. **The triangle coefficients computed below stand, and no choice remains to be made.** The tier is T3.
 
@@ -125,7 +125,7 @@ where the $i$ of the frame basis operator and the $-i$ of the basis operator hav
 **The result.** For a Dirac fermion of electric charge $e$ in four dimensions, with $\tilde J_{\Phi,5}=\sum_{\imath} j_{5\imath}e_{\imath}$ and with $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}=\sum_{\imath}\partial j_{5\imath}/\partial R_{\imath}$ the divergence — the plain sum, because the metric is already spent inside the frame basis operators, each of which squares to $\varepsilon_{\imath}$ times the identity, the plain weight of *Frame and Metric Conventions*, §*The Rules*, so an extra sign vector would apply it a second time —
 
 $$
-\boxed{\;\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural} \;=\; 2m\,\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}\bigl(\tilde{Ξ}\,\vec e_z\bigr) \;-\; \alpha_u/2\,\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}\;}
+\boxed{\;\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural} \;=\; 2m\,\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}\bigl(\tilde{Ξ}\,\vec e_z\bigr) \;-\; \alpha_u/2\,\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}\;}
 $$
 
 where the mass term has been reduced in the same way, $2im\,\mathsf{V}_{\mathrm{vol}}\tilde{Ξ}=2im(-i\tilde{Ξ}\vec e_z)=2m\,\tilde{Ξ}\vec e_z$. The first term is the classical explicit breaking by the mass; the second is the anomaly, present even at $m=0$, and its coefficient is the standard Adler–Bell–Jackiw one, quoted from the standard literature rather than derived. The minus in front of it is bookkeeping, not physics: the standard statement carries the contraction with the upper-index symbol, and the corpus writes every index low. The next paragraph does that bookkeeping once.
@@ -133,13 +133,13 @@ where the mass term has been reduced in the same way, $2im\,\mathsf{V}_{\mathrm{
 **The density, with its sign and its coefficient.** With $F_{r'_t i}=E_i$ and $F_{ij}=\epsilon_{\imath\jmath\ell}B_{\imath}$ the contraction evaluates exactly,
 
 $$
-\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}=8\,\vec E\cdot\vec B ,
+\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}=8\,\vec E\cdot\vec B ,
 $$
 
 so the anomaly term is
 
 $$
--\alpha_u/2\,\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}=-\frac{e^2}{2\pi^2}\,\vec E\cdot\vec B ,
+-\alpha_u/2\,\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}=-\frac{e^2}{2\pi^2}\,\vec E\cdot\vec B ,
 $$
 
 a negative multiple of the framework's second field invariant:
@@ -151,18 +151,18 @@ $$
 **The sign, and the textbook minus.** The series writes the alternating symbol all-low, $\epsilon_{0123}=+1$, and raises no index, so its contraction of two field strengths is $+8\vec E\cdot\vec B$. The standard Adler–Bell–Jackiw equation is written with the upper-index symbol, and raising all four indices multiplies it by the product of the four weights, $\prod_{\imath}\varepsilon_{\imath}=-1$, so that contraction is $-8\vec E\cdot\vec B$. Term by term, then,
 
 $$
--\alpha_u/2\,\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}
+-\alpha_u/2\,\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}
 =+\alpha_u/2\,\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma},
 $$
 
 so the boxed equation with its minus in the lower-index notation *is* the standard equation, with its plus in the upper-index notation. The density $-\frac{e^2}{2\pi^2}I_2$ is the textbook value, and what does not depend on the notation is the physics: the magnitude, the parity, and the proportionality to $I_2$ hold either way, and the overall sign is fixed by the convention that the basis operator calls the value $+1$ right-handed.
 
-**The biquaternion form of the density.** The companion article on instantons computes the same density and finds it a function of $I_2$ alone. Its quoted values are $2iI_2$ in the $i r'_t$ frame and $2I_2$ in the Euclidean continuation, for the quarter-density $\frac14\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$; the real-time value here is $2I_2$, and the $i r'_t$ value follows from it by the single factor $i$ that the substitution $F_{r'_tk}=iE_{\imath}$ contributes — each nonzero term of the contraction carries exactly one time index. The proportionality to $I_2$ is therefore the same statement in the three frames, and it is frame-independent: the anomalous divergence carries the axial current into the framework's own pseudoscalar invariant.
+**The biquaternion form of the density.** The companion article on instantons computes the same density and finds it a function of $I_2$ alone. Its quoted values are $2iI_2$ in the $i r'_t$ frame and $2I_2$ in the Euclidean continuation, for the quarter-density $\frac14\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$; the real-time value here is $2I_2$, and the $i r'_t$ value follows from it by the single factor $i$ that the substitution $F_{r'_tk}=iE_{\imath}$ contributes — each nonzero term of the contraction carries exactly one time index. The proportionality to $I_2$ is therefore the same statement in the three frames, and it is frame-independent: the anomalous divergence carries the axial current into the framework's own pseudoscalar invariant.
 
 Three structural remarks follow. First, the density is a **pseudoscalar** — parity-odd, as $I_2$ is — which is why it can stand on the right-hand side of the divergence of an axial, parity-odd current. Second, it is a **total derivative** in the abelian case,
 
 $$
-\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}=2\,\langle\tilde\nabla_\Phi,\tilde J_{\Phi,\mathrm{CS}}\rangle_{\natural},
+\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}=2\,\langle\tilde\nabla_\Phi,\tilde J_{\Phi,\mathrm{CS}}\rangle_{\natural},
 \qquad
 J_{\mathrm{CS},\imath}=\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath} F_{\rho\sigma},
 $$
@@ -289,7 +289,7 @@ The consequence is worth stating plainly: **the biquaternion framework's own con
 **The density is a total derivative.** In four dimensions the abelian anomaly density is the divergence of a Chern–Simons current, in the normalisation of the companion article on instantons,
 
 $$
-\langle\tilde\nabla_\Phi,\tilde J_{\Phi,\mathrm{CS}}\rangle_{\natural} = \tfrac12\,\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma} ,
+\langle\tilde\nabla_\Phi,\tilde J_{\Phi,\mathrm{CS}}\rangle_{\natural} = \tfrac12\,\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma} ,
 \qquad
 J_{\mathrm{CS},\imath} = \sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath} F_{\rho\sigma} ,
 $$
@@ -298,13 +298,13 @@ so the anomaly is invisible in the local equations of motion of the connection a
 
 $$
 \delta Q_5=\int d^4r\,\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}
-=-\alpha_u/2\int d^4r\,\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}
+=-\alpha_u/2\int d^4r\,\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}
 =-\frac{e^2}{8\pi^2}\,\delta N_{\mathrm{CS}},
 \qquad
 N_{\mathrm{CS}}=\int d^3r\,J_{\mathrm{CS},r'_t} .
 $$
 
-The coefficient and the two minus signs are one chain: the boxed divergence carries the minus of the all-low notation, and $\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}=2\,\partial\cdot J_{\mathrm{CS}}$ turns the density into a divergence, so the axial charge is minus $\frac{e^2}{8\pi^2}$ times the change in Chern–Simons number. The magnitude is the standard one; only the sign of $J_{\mathrm{CS}}$ is a convention, and the article fixes it once here.
+The coefficient and the two minus signs are one chain: the boxed divergence carries the minus of the all-low notation, and $\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}=2\,\partial\cdot J_{\mathrm{CS}}$ turns the density into a divergence, so the axial charge is minus $\frac{e^2}{8\pi^2}$ times the change in Chern–Simons number. The magnitude is the standard one; only the sign of $J_{\mathrm{CS}}$ is a convention, and the article fixes it once here.
 
 The axial charge therefore follows the Chern–Simons charge and changes only when the latter does — by a large local transformation, which in the Euclidean continuation is an instanton. This is the standard topological interpretation of the anomaly, and the companion article on instantons supplies the framework's form of the topological charge: its density is the invariant $I_2=\vec E\cdot\vec B$, whose integral over a configuration is the instanton number. In the biquaternion language the anomaly transports axial charge into the winding of the material-sector connection; both are framework objects, and neither needs an object beyond the algebra.
 
@@ -316,7 +316,7 @@ $$
 \mathrm{ind}(D)=n_R-n_L ,
 $$
 
-where $D$ is the massless Dirac operator of the pair above, the representative of $\tilde\nabla_\Phi$ on the state, taken on the Euclidean continuation so that the index is defined on a compact manifold, and $n_R$ and $n_L$ are the numbers of right- and left-handed zero modes of $D$ in the background. The general statement is the Atiyah–Singer theorem, and the zero-mode count and the index theorem belong to the corpus's general connection apparatus rather than to the fermion sector. The two facts the fermion sector uses are immediate consequences and are all that is needed here: the **integrated** anomaly is an integer, which is why the coefficient cannot be renormalised — no continuous parameter interpolates between integers. The integer is the charge normalised with the coupling, $N=\frac{e^2}{32\pi^2}\int d^4r\,\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$, which is what charge quantisation makes integral; the unnormalised Chern–Simons number above is related to it by $N=\alpha_u/2N_{\mathrm{CS}}$. The boxed coefficient then reads $\delta Q_5=-2\delta N$, so a unit of topological charge violates the axial charge by **two** units per fermion flavour — the factor two being the two values the index counts as $n_R-n_L$. The divergence identity, the density, and the integer are one statement.
+where $D$ is the massless Dirac operator of the pair above, the representative of $\tilde\nabla_\Phi$ on the state, taken on the Euclidean continuation so that the index is defined on a compact manifold, and $n_R$ and $n_L$ are the numbers of right- and left-handed zero modes of $D$ in the background. The general statement is the Atiyah–Singer theorem, and the zero-mode count and the index theorem belong to the corpus's general connection apparatus rather than to the fermion sector. The two facts the fermion sector uses are immediate consequences and are all that is needed here: the **integrated** anomaly is an integer, which is why the coefficient cannot be renormalised — no continuous parameter interpolates between integers. The integer is the charge normalised with the coupling, $N=\frac{e^2}{32\pi^2}\int d^4r\,\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$, which is what charge quantisation makes integral; the unnormalised Chern–Simons number above is related to it by $N=\alpha_u/2N_{\mathrm{CS}}$. The boxed coefficient then reads $\delta Q_5=-2\delta N$, so a unit of topological charge violates the axial charge by **two** units per fermion flavour — the factor two being the two values the index counts as $n_R-n_L$. The divergence identity, the density, and the integer are one statement.
 
 **The consistency of the picture.** The three interpretations of the anomaly — the triangle diagram with its trace, the Chern–Simons divergence with its boundary charge, and the index of the Dirac operator — are three faces of one object. The triangle gives the coefficient; the total-derivative form gives its topological character; the index gives its integrality. In the framework the coefficient is the standard spinor trace weighted by the basis operator, the density is a field invariant ($I_2$), and the integral is a winding number of the material-sector connection. The article has stated the weight and the density and referred the integral to the general apparatus.
 
@@ -373,7 +373,7 @@ the identity that keeps the grading-weighted trace free of an identity term, so 
 An anomaly is a quantum breaking of a classical symmetry. The axial anomaly is the failure of the chiral rotation to preserve the measure; for a charged Dirac fermion its divergence is the standard Adler–Bell–Jackiw result,
 
 $$
-\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural} = 2m\,\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}\bigl(\tilde{Ξ}\,\vec e_z\bigr) - \alpha_u/2\,\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma},
+\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural} = 2m\,\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}\bigl(\tilde{Ξ}\,\vec e_z\bigr) - \alpha_u/2\,\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma},
 $$
 
 where the two imaginary units of the mass term have been reduced by $i(-i)=+1$. The contraction in it evaluates to $+8\,\vec E\cdot\vec B$ all-low, so the anomaly density is $-\frac{e^2}{2\pi^2}\,I_2$, the textbook value, a fixed multiple of the framework's second field invariant $I_2=\vec E\cdot\vec B$: the anomaly's pseudoscalar density is the biquaternion field's own pseudoscalar invariant. The $\epsilon$ tensor of the anomaly is the standard spinor trace and is transcribed, not re-derived. What the framework supplies is the chirality of the algebra as the anomaly's chiral weight, $\mathsf{V}_{\mathrm{vol}}$ being the basis operator the mass applies and $i$ times the fifth basis operator, so that the anomaly's pseudoscalar density is the algebra's own invariant $I_2$.
@@ -402,7 +402,7 @@ The framework's **own** structure is anomaly-free identically: the central $\mat
 | $\mathrm{tr}$, $\mathrm{Tr}_R$ | The diagonal sum of a $4\times4$ matrix standing in the same display, and of the matrix of the symmetry representation |
 | $\epsilon_{\imath\jmath\rho\sigma}$ | Alternating symbol, written all-low with $\epsilon_{0123}=+1$; raising all four indices multiplies it by the product of the four weights, $\prod_{\imath}\varepsilon_{\imath}=-1$, so the textbook's upper-index contraction is the negative of the all-low one, and the anomaly term carries an explicit minus in this notation |
 | $j_{\imath}=\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}\,(ie_{\imath}\tilde{Ξ}\vec e_{\mathrm{spt}(\imath)})$, $j_{5\imath}=\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}\,(e_{\imath}\tilde{Ξ}\vec e_z\vec e_{\mathrm{spt}(\imath)})$ | Vector and axial currents; the axial current is the basis operator inserted between the frame basis operator and the state, the right multiplier being $\vec e_z\vec e_{\mathrm{spt}(\imath)}$ in that order |
-| $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}=\sum_{\imath}\partial j_{5\imath}/\partial R_{\imath}=2m\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}(\tilde{Ξ}\vec e_z)-\dfrac{e^2}{16\pi^2}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$ | Axial anomaly (ABJ), with the mass term reduced by $i(-i)=+1$; the minus is the lower-index notation, and the divergence is the plain sum, the metric being inside the frame basis operators |
+| $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}=\sum_{\imath}\partial j_{5\imath}/\partial R_{\imath}=2m\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}(\tilde{Ξ}\vec e_z)-\dfrac{e^2}{16\pi^2}\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$ | Axial anomaly (ABJ), with the mass term reduced by $i(-i)=+1$; the minus is the lower-index notation, and the divergence is the plain sum, the metric being inside the frame basis operators |
 | $F_{\imath\jmath}=\partial \mathcal{A}_{\jmath}/\partial x_{\imath}-\partial \mathcal{A}_{\imath}/\partial x_{\jmath}+i\kappa[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}]$, $\kappa=2\pi q$ | Non-abelian field strength, in components |
 | $I_1=\vec E^2-\vec B^2$, $I_2=\vec E\cdot\vec B$ | Biquaternion field invariants |
 | $\tilde{F}=i\vec E-\vec B$ | Biquaternion field strength |
@@ -411,7 +411,7 @@ The framework's **own** structure is anomaly-free identically: the central $\mat
 | $T_a$ | $SU(2)$ generators; the symmetrised trace of three vanishes for every representation |
 | $Y=q-T_3$ | Hypercharge convention |
 | $D$, $\mathrm{ind}(D)=n_R-n_L$ | Massless Dirac operator of the pair; representative of $\tilde\nabla_\Phi$ on the state; its index, with $\int d^4r\,\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}=2\,\mathrm{ind}(D)$ |
-| $N=\frac{e^2}{32\pi^2}\int d^4r\,\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$, $N_{\mathrm{CS}}=\int d^3r\,J_{\mathrm{CS},r'_t}$ | Topological charge, integral by charge quantisation; $N=\alpha_u/2N_{\mathrm{CS}}$ and $\delta Q_5=-2\delta N$ |
+| $N=\frac{e^2}{32\pi^2}\int d^4r\,\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$, $N_{\mathrm{CS}}=\int d^3r\,J_{\mathrm{CS},r'_t}$ | Topological charge, integral by charge quantisation; $N=\alpha_u/2N_{\mathrm{CS}}$ and $\delta Q_5=-2\delta N$ |
 | $SU(3)_c\times SU(2)_L\times \mathrm{U}(1)_Y$ | Standard-model symmetry group (standard notation, not framework objects) |
 | $a,b,c$; ${\imath},\jmath$ | Internal triplet and spacetime indices, both written low; every contraction over them is an explicit sum |
 

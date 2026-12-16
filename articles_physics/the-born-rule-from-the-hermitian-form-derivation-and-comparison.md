@@ -148,7 +148,7 @@ Three points of the comparison are worth separating.
 
 **"Positivity of the form does not derive the Born rule."** It does not derive the frequency interpretation. It derives the form of a positive normalised assignment on the effect interval. The distinction is stated in the table: the algebra supplies the assignment, and observation supplies the realisation.
 
-**"Gleason's theorem is missing."** For a single qubit the dimension is two, where Gleason's theorem has no room to constrain a probability measure in the way it does for dimension at least three. The biquaternion derivation is not a replacement for Gleason's theorem in higher dimensions; it is the finite-dimensional algebraic derivation for the sector $\mathbb B_\Psi$. The quantum-information articles of Quantum Foundations extend the state space to tensor powers and to higher matrix degrees in their own articles.
+**"Gleason's theorem is missing."** For a single qubit the dimension is two, where Gleason's theorem has no room to constrain a probability measure in the way it does for dimension at least three. The biquaternion derivation is not a replacement for Gleason's theorem in higher dimensions; it is the finite-dimensional algebraic derivation for the stratum $\mathbb B_\Psi$. The quantum-information articles of Quantum Foundations extend the state space to tensor powers and to higher matrix degrees in their own articles.
 
 ## The Source Table
 

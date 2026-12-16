@@ -69,7 +69,7 @@ The gauge entry is a rule of sense and not a refusal: the word keeps one meaning
 - [Common Elements Conventions](../articles_physics/common-elements-conventions.html). The common glyphs.
 - [Index and Notation Conventions](../articles_physics/index-and-notation-conventions.html). The marks and the subscripts.
 - [Conceptual Conventions](../articles_physics/conceptual-conventions.html). The same rule at the algebraic layer, where the three kinds of defect are stated in full.
-- [The Differentiable Field: One Primary Equation and the Linear Sector](../articles_physics/the-differentiable-field-one-primary-equation-and-the-linear-sector.html). The ledger of the postulated, the derived and the imported, which classifies claims and not concepts.
+- [The Differentiable Field: One Primary Equation and the linear part](../articles_physics/the-differentiable-field-one-primary-equation-and-the-linear-part.html). The ledger of the postulated, the derived and the imported, which classifies claims and not concepts.
 - [Gauge, Frame and Total Derivative](../articles_physics/gauge-frame-and-total-derivative-the-moves-that-change-no-theory.html). The move that changes no theory, its ledger signature, and the declared addition.
 - [The AXF Matrices: Axis-Free, Integer Entries](../articles_physics/the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused). The defect in full, the covariance test, and the frames that are not defects.
 - [Biquaternion Physical Interpretation of Operator Chirality](../articles_physics/biquaternion-physical-interpretation-of-operator-chirality.html). The objects the physics does not need, and the limit of the copies.

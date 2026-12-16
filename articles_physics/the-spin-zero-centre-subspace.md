@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
+**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
 
 This entry reads the first of the three carriers in detail: the fixed line, the centre, and the complex number that a scalar field carries at each event. The mathematics is one short article and its two companions, and it answers four questions. Which subspace is fixed by every rotation. How many real dimensions it has and how many its closure has. What the norm does on it. What its spectrum is. The answers are the smallest numbers in the whole classification, and they are also the sharpest: the carrier has one real dimension, its closure two, the norm vanishes at one point only, and the spectrum has one value with multiplicity two.
 
@@ -29,7 +29,7 @@ The third objection is that spin zero is a gap in the classification rather than
 
 The letters. The algebra is $\mathbb{B}$, real of dimension eight, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t$ the identity and $\vec e_{\imath}^{2}=-e_t$. The central imaginary is $i$, commuting with the units and satisfying $i^{2}=-e_t$; an element is $\tilde Q=Q_te_t+\vec Q$ with $Q_{\imath}$ complex. The star is ${}^{*}$, the natural conjugation is ${}^{\natural}$, the norm is $N(\tilde Q)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, and $\mathrm{Sc}$ is the scalar part. The centre is $\mathbb{B}_C=\mathbb{C}e_t$; the carrier is the real line $\mathbb{R}e_t$; the sectors are $\mathbb{B}_\Psi=\{X^{*}=X\}$ and $\mathbb{B}_\Phi=\{X^{*}=-X\}$, the second being the material sector. The group of invertibles is $G=\{u:uu^{*}=e_t\}\cong\mathrm{U}(2)$, a unit real axis is $\vec u$, the generator is $A(\vec u)=\tfrac12\vec u$, and a rotor is $\tilde u=\cos\tfrac\theta2\,e_t+\sin\tfrac\theta2\,\vec u$. A scalar field value is $\Xi_t e_t$ with $\Xi_t$ complex, and its polar form is $\Xi_t=\varrho e^{i\theta_{\mathrm{pha}}}$.
 
-Boundaries. The carrier, the closure, the character theorem, the two numbers and the multiplicity are *Introduction to the Spin-Zero Centre Subspace*; the norm, the two real forms, the isotropic lines and the polar form are *The Spin-Zero Centre Subspace and N Norm Regularity*; the double eigenvalue, the degenerate cone and the sector placement are *The Spin-Zero Centre Subspace and Spectral Regularity*; the list of three carriers and the four closure rules are *From the Spin to the Carriers and the Closures*; the two predicates and the four sectors are *Relations between the N Norm and Spectral Regularity and Degeneracy*; the multiplicativity of the norm and its vanishing on the non-invertible elements are *N-Regularity and N-Degeneracy in the Biquaternion Algebra*. The physics is read from *Spin Zero and the Centre: Why the Scalar Field Lies Outside the State Module*, *The Central Scalar Field: Classical Dynamics in the Biquaternion Centre*, *The Centre of the Biquaternion Algebra as the Classical Sector*, *The Extension of the Central Phase: The Centre Bounds the Symmetry Group* and *The Higgs Mechanism in Biquaternionic Form*. The other two carriers are read in *The Spin-Half Spaces* and *Introduction to the Spin-One Anti-Hermitian Subspace*, and the doubling of the phase belongs to *The Quadratic Map and the Singular Sets*. No dynamics, no potential, no mass value and no quantum postulate appear below.
+Boundaries. The carrier, the closure, the character theorem, the two numbers and the multiplicity are *Introduction to the Spin-Zero Centre Subspace*; the norm, the two real forms, the isotropic lines and the polar form are *The Spin-Zero Centre Subspace and N Norm Regularity*; the double eigenvalue, the degenerate cone and the sector placement are *The Spin-Zero Centre Subspace and Spectral Regularity*; the list of three carriers and the four closure rules are *From the Spin to the Carriers and the Closures*; the two predicates and the four strata are *Relations between the N Norm and Spectral Regularity and Degeneracy*; the multiplicativity of the norm and its vanishing on the non-invertible elements are *N-Regularity and N-Degeneracy in the Biquaternion Algebra*. The physics is read from *Spin Zero and the Centre: Why the Scalar Field Lies Outside the State Module*, *The Central Scalar Field: Classical Dynamics in the Biquaternion Centre*, *The Centre of the Biquaternion Algebra as the Classical Sector*, *The Extension of the Central Phase: The Centre Bounds the Symmetry Group* and *The Higgs Mechanism in Biquaternionic Form*. The other two carriers are read in *The Spin-Half Spaces* and *Introduction to the Spin-One Anti-Hermitian Subspace*, and the doubling of the phase belongs to *The Quadratic Map and the Singular Sets*. No dynamics, no potential, no mass value and no quantum postulate appear below.
 
 ## The Source Table
 
@@ -37,9 +37,9 @@ Boundaries. The carrier, the closure, the character theorem, the two numbers and
 | --- | --- |
 | the fixed line, the two propositions on the fixed space, the character theorem, the trivial action and the two numbers, the multiplicity two, the exclusion of a corner | [Introduction to the Spin-Zero Centre Subspace](../articles_maths/the-spin-zero-centre-subspace.html) |
 | the norm $Q_t^{2}$ on the centre, the null locus, the two real forms of inertia $(1,1)$, the isotropic lines, the polar form $Q_t\mu$ | [The Spin-Zero Centre Subspace and N Norm Regularity](../articles_maths/the-spin-zero-centre-subspace-and-n-norm-regularity.html) |
-| the double eigenvalue, the degenerate cone, the centre as the part of the cone with vanishing vector part, the sector $\Sigma_{10}$ | [The Spin-Zero Centre Subspace and Spectral Regularity](../articles_maths/the-spin-zero-centre-subspace-and-spectral-regularity.html) |
+| the double eigenvalue, the degenerate cone, the centre as the part of the cone with vanishing vector part, the stratum $\Sigma_{10}$ | [The Spin-Zero Centre Subspace and Spectral Regularity](../articles_maths/the-spin-zero-centre-subspace-and-spectral-regularity.html) |
 | the list of three carriers, the criterion of the weight string, the four closure rules | [From the Spin to the Carriers and the Closures](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html) |
-| the two predicates, the four sectors and the placement of the carriers among them | [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) |
+| the two predicates, the four strata and the placement of the carriers among them | [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) |
 | the multiplicativity of the norm and its vanishing exactly on the elements without an inverse | [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) |
 | the simple module $\mathbb{C}^{2}$, every module a sum of copies of it, the multiplicity as the complex dimension | [The Category of Modules](../articles_maths/the-category-of-modules-in-the-biquaternion-algebra.html) |
 
@@ -59,7 +59,7 @@ The norm. $N(Q_te_t)=Q_t^{2}$, whose zero locus in the centre is the origin alon
 
 The spectrum predicate. $B^{2}(Q_te_t)=0$ identically, so $\eta_{\pm}=Q_t$ and the whole centre lies in the spectrally degenerate cone.
 
-The sector. Away from the origin the carrier lies in $\Sigma_{10}$, the scaled unipotent sector: norm-regular and spectrally degenerate. It meets the nilpotent sector $\Sigma_{00}$ at the origin and meets neither the scaled idempotent sector $\Sigma_{01}$ nor the apotent sector $\Sigma_{11}$.
+The sector. Away from the origin the carrier lies in $\Sigma_{10}$, the scaled unipotent stratum: norm-regular and spectrally degenerate. It meets the nilpotent stratum $\Sigma_{00}$ at the origin and meets neither the scaled idempotent stratum $\Sigma_{01}$ nor the apotent stratum $\Sigma_{11}$.
 
 The polar form. $Q_t=\varrho e^{i\theta_{\mathrm{pha}}}$ gives $N=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$, so the amplitude is the square root of $\lvert N\rvert$ and the phase is half the argument of $N$.
 
@@ -430,7 +430,7 @@ Spin zero forbids an internal vector and everything built from one: the intrinsi
 | $\tilde u$ | a rotor, $\cos\tfrac\theta2 e_t+\sin\tfrac\theta2\,\vec u$ |
 | $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the discriminant, $B^{2}=0$ being spectral degeneracy |
 | $\eta_{\pm}=Q_t\pm iB$ | the two eigenvalues of an element |
-| $\Sigma_{ij}$ | the four sectors of the two predicates |
+| $\Sigma_{ij}$ | the four strata of the two predicates |
 | $\Xi_t=\varrho e^{i\theta_{\mathrm{pha}}}$ | the value of a scalar field and its polar form |
 | $\tilde\Xi=\Xi_t e_t$ | the field, an element of the closure |
 | $\varrho$, $\theta_{\mathrm{pha}}$ | the scale and the phase, the two live slots of the polar word |
@@ -442,7 +442,7 @@ Spin zero forbids an internal vector and everything built from one: the intrinsi
 - [The Spin-Zero Centre Subspace and N Norm Regularity](../articles_maths/the-spin-zero-centre-subspace-and-n-norm-regularity.html), for the norm on the centre, the two real forms and the polar form.
 - [The Spin-Zero Centre Subspace and Spectral Regularity](../articles_maths/the-spin-zero-centre-subspace-and-spectral-regularity.html), for the double eigenvalue and the degenerate cone.
 - [From the Spin to the Carriers and the Closures](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html), for the list of three and the four closure rules.
-- [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four sectors and the placement of the carriers among them.
+- [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four strata and the placement of the carriers among them.
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the multiplicativity of the norm and its vanishing on the non-invertible elements.
 - [Rotor, Spin, Pair and Carrier: A Survey of the Closure Block](rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html), for the article this one is the first case of.
 - [The Centre of the Biquaternion Algebra as the Classical Sector](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), for the real line as the classical limit.

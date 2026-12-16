@@ -62,7 +62,7 @@ is what makes the bridge possible. Put $L=\bar\lambda_C$ and $\varepsilon_{\math
 
 ## Why the Scalars Are the Only Field With a Ruler
 
-A corner can only be stated on a field that has something to measure with. The phase's three sectors answer
+A corner can only be stated on a field that has something to measure with. The phase's three strata answer
 differently.
 
 | sector | count | mass | intrinsic length | $\varepsilon_{\mathrm{ad}}$ defined? |

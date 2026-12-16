@@ -13,7 +13,7 @@
 
 A frame is a quadruple of elements of $\mathbb B_\Phi$, an internal index labels a copy of the field, and the two structures are a tensor product, so every term of the matter Lagrangian is an internal singlet and the gravitational coupling of a gauge multiplet is the coupling of its spin and nothing else. The claim follows: the gravitational coupling of a field depends on the field's spin alone, and its gauge representation, colour, hypercharge and generation number are invisible to the frame — so one article serves both phases of the content, and $\Theta$ is a sum over spin structures, not over particles.
 
-### 2. The three entries, sector by sector
+### 2. The three entries, stratum by stratum
 
 The preceding article separates the three ways a frame enters an action; applied to the content, the separation is the article's transcription.
 

@@ -82,7 +82,7 @@ so the one-sided limits as $h\to0_{\pm}$ are $\pm0.7104118$, and the state at ex
 - **No construction is repeated.** The tensor product, the partial trace, the three obstructions and the entropy chain are the Generic slot's, and this article cites rather than restates them.
 - **The phase structure is imported from a model, not derived from the category.** The mean-field magnet is the smallest demonstration that the limits do not commute; it is not a claim about the primordial vacuum.
 - **The infinite-volume limit is subsequential.** The cluster points are the phases; the limit itself need not exist, and nothing here asserts that it does.
-- **No claim that the three species are three sectors.** The three densities are three carriers in one algebra, and the algebra has one irreducible module.
+- **No claim that the three species are three strata.** The three densities are three carriers in one algebra, and the algebra has one irreducible module.
 
 ## Summary
 

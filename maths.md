@@ -5373,8 +5373,8 @@
 <a href="articles_maths/relations-between-the-modulus-and-spectral-regularity-and-degeneracy.html">Relations between the Modulus and Spectral Regularity and Degeneracy</a>
 <!-- the two invariants $|z|^2$ and $b^2$; their independence; the unit circle meeting the real axis at $\pm1$; the origin as the only doubly degenerate point; the place of the relation in the chain of invariants. -->
 
-<a href="articles_maths/the-three-sectors-of-the-complex-algebra.html">The Three Sectors of the Complex Algebra</a>
-<!-- the sectors cut by the two conditions; the modulus-regular and spectrally regular sector; the real axis minus the origin, modulus-regular and spectrally degenerate; the origin; the absence of a nonzero modulus-degenerate sector. -->
+<a href="articles_maths/the-three-strata-of-the-complex-algebra.html">The three strata of the Complex Algebra</a>
+<!-- the sectors cut by the two conditions; the modulus-regular and spectrally regular stratum; the real axis minus the origin, modulus-regular and spectrally degenerate; the origin; the absence of a nonzero modulus-degenerate stratum. -->
 
 #### Element Representations
 
@@ -5570,8 +5570,8 @@
 <a href="articles_maths/relations-between-the-split-norm-and-spectral-regularity-and-degeneracy.html">Relations between the Split Norm and Spectral Regularity and Degeneracy</a>
 <!-- the split norm $t^2-b^2$ and the discriminant $4b^2$; their independence; the null lines as the zero divisors with distinct eigenvalues; the real axis minus the origin as the norm-regular and spectrally degenerate set. -->
 
-<a href="articles_maths/the-four-sectors-of-the-split-complex-algebra.html">The Four Sectors of the Split-Complex Algebra</a>
-<!-- the four sectors cut by the two conditions; all four nonempty; the null lines, the real half-lines and the origin; the absence of a defective stratum. -->
+<a href="articles_maths/the-four-strata-of-the-split-complex-algebra.html">The four strata of the Split-Complex Algebra</a>
+<!-- the four strata cut by the two conditions; all four nonempty; the null lines, the real half-lines and the origin; the absence of a defective stratum. -->
 
 #### Element Representations
 
@@ -5720,7 +5720,7 @@
 <a href="articles_maths/spectral-regularity-and-degeneracy-in-the-dual-number-algebra.html">Spectral Regularity and Degeneracy in the Dual-Number Algebra</a>
 <!-- every element has the repeated eigenvalue $a$; the whole algebra is spectrally degenerate; the minimal polynomial $(\lambda-a)^2$ off the real axis and $\lambda-a$ on it; the characteristic polynomial. -->
 
-<a href="articles_maths/the-defective-sector-of-the-dual-number-algebra.html">The Defective Sector of the Dual-Number Algebra</a>
+<a href="articles_maths/the-defective-set-of-the-dual-number-algebra.html">The defective set of the Dual-Number Algebra</a>
 <!-- the maximal ideal minus the origin as the defective set; the real axis as the semisimple degenerate stratum; the Jordan form; the failure of an eigenbasis off the real axis. -->
 
 <a href="articles_maths/relations-between-the-dual-norm-and-spectral-degeneracy.html">Relations between the Dual Norm and Spectral Degeneracy</a>
@@ -5949,7 +5949,7 @@
 #### Spectral Algebra with the Reduced Norm
 
 <a href="articles_maths/spectral-regularity-and-degeneracy-in-the-reduced-biquaternion-algebra.html">Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra</a>
-<!-- the eigenvalues $Q_+$ and $Q_-$ in idempotent coordinates; repeated eigenvalues exactly when $Q_+=Q_-$; every element semisimple; the absence of a defective sector; the comparison with the biquaternion cone. -->
+<!-- the eigenvalues $Q_+$ and $Q_-$ in idempotent coordinates; repeated eigenvalues exactly when $Q_+=Q_-$; every element semisimple; the absence of a defective set; the comparison with the biquaternion cone. -->
 
 <a href="articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html">Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion</a>
 <!-- the eigenvalue decomposition along the two fixed central idempotents, with the spectrum, the eigenprojections, the Peirce reading, the eigenbasis $(\Pi_+,\Pi_-)$ with the matrix of $L_{\breve Q}$ diagonal, the two spinor spaces as the two columns, the matrix reading in *Eigenbasis of a Reduced Biquaternion in Matrix Elements Representations*, and the degenerate regimes. -->
@@ -5960,8 +5960,8 @@
 <a href="articles_maths/relations-between-the-reduced-norm-and-spectral-regularity-and-degeneracy.html">Relations between the Reduced Norm and Spectral Regularity and Degeneracy</a>
 <!-- the reduced norm $Q_+Q_-$ and the discriminant $(Q_+-Q_-)^2$; their independence; the zero divisors $Q_+=0$ or $Q_-=0$ are spectrally regular; the central line as the norm-regular and spectrally degenerate set. -->
 
-<a href="articles_maths/the-four-sectors-of-the-reduced-biquaternion-algebra.html">The Four Sectors of the Reduced Biquaternion Algebra</a>
-<!-- the four sectors in idempotent coordinates; all four nonempty; the two punctured hyperplanes, the central line and the origin; the absence of a defective stratum. -->
+<a href="articles_maths/the-four-strata-of-the-reduced-biquaternion-algebra.html">The four strata of the Reduced Biquaternion Algebra</a>
+<!-- the four strata in idempotent coordinates; all four nonempty; the two punctured hyperplanes, the central line and the origin; the absence of a defective stratum. -->
 
 #### Remarkable Subspaces
 
@@ -6254,10 +6254,10 @@
 <a href="articles_maths/the-p-norm-partition-of-the-quaternion-algebra.html">The P-Norm Partition of the Quaternion Algebra</a>
 <!-- The algebra is that of Norm and Invertibility in the Quaternion Algebra, and the form is the one of Quaternion Metrics, where it appears as the member $g=e_t$ of the one-parameter family $\mathrm{Sc}(g\tilde xg\tilde x)$. The sectors it cuts are the subject of the four following articles. -->
 
-<a href="articles_maths/the-p-regular-sector-of-the-quaternion-algebra.html">The P-Regular Sector of the Quaternion Algebra</a>
-<!-- the non-null half $\{P\neq0\}$: its two connected components, the positive one and the negative one, of real dimension four, open and dense, and the description of each by the sign of $q_t^2-|\vec q|^2$; the hyperbolic reading of each; the level set $P=\pm1$ as a two-sheeted and a one-sheeted hyperboloid and the group acting on it; the intersection with the group of invertibles, which is the whole sector; the intersection with the spectral strata; the retraction onto the level sets; and the comparison with the N-regular sector, which is the complement of a single point where this is the complement of a cone. -->
+<a href="articles_maths/the-p-regular-stratum-of-the-quaternion-algebra.html">The P-regular stratum of the Quaternion Algebra</a>
+<!-- the non-null half $\{P\neq0\}$: its two connected components, the positive one and the negative one, of real dimension four, open and dense, and the description of each by the sign of $q_t^2-|\vec q|^2$; the hyperbolic reading of each; the level set $P=\pm1$ as a two-sheeted and a one-sheeted hyperboloid and the group acting on it; the intersection with the group of invertibles, which is the whole sector; the intersection with the spectral strata; the retraction onto the level sets; and the comparison with the N-regular stratum, which is the complement of a single point where this is the complement of a cone. -->
 
-<a href="articles_maths/the-p-degenerate-sector-of-the-quaternion-algebra.html">The P-Degenerate Sector of the Quaternion Algebra</a>
+<a href="articles_maths/the-p-degenerate-stratum-of-the-quaternion-algebra.html">The P-degenerate stratum of the Quaternion Algebra</a>
 <!-- The null set of the plain algebraic norm, The article proves the dimension and the smoothness, exhibits the ruling and the parametrisation, computes the quaternion norm on the cone, and separates the two readings of the same set: as the sector between the two open halves, and as the zero level set of an indefinite form, whose induced metric is degenerate along the rulings. -->
 
 <a href="articles_maths/the-p-level-sets-and-the-hyperbolic-structure-of-the-quaternion-algebra.html">The P Level Sets and the Hyperbolic Structure of the Quaternion Algebra</a>
@@ -6274,7 +6274,7 @@
 <a href="articles_maths/relations-between-the-quaternion-norm-and-spectral-regularity-and-degeneracy.html">Relations between the Quaternion Norm and Spectral Regularity and Degeneracy</a>
 <!-- the norm $t^2+|\vec q|^2$ and the discriminant $-4|\vec q|^2$; their independence; the real axis minus the origin; the origin as the only doubly degenerate point; the absence of a nonzero norm-degenerate set. -->
 
-<a href="articles_maths/the-three-sectors-of-the-quaternion-algebra.html">The Three Sectors of the Quaternion Algebra</a>
+<a href="articles_maths/the-three-strata-of-the-quaternion-algebra.html">The three strata of the Quaternion Algebra</a>
 <!-- the sectors cut by the two conditions; the non-real quaternions; the real axis minus the origin; the origin; the absence of a norm-degenerate nonzero sector and of a defective stratum. -->
 
 #### Remarkable Subspaces
@@ -6518,8 +6518,8 @@
 <a href="articles_maths/relations-between-the-split-quaternion-norm-and-spectral-regularity-and-degeneracy.html">Relations between the Split-Quaternion Norm and Spectral Regularity and Degeneracy</a>
 <!-- the norm $t^2-S$ and the discriminant $4S$; their independence; the zero divisors with $t^2=S\neq0$ are spectrally regular; the chain of invariants. -->
 
-<a href="articles_maths/the-four-sectors-of-the-split-quaternion-algebra.html">The Four Sectors of the Split-Quaternion Algebra</a>
-<!-- the four sectors cut by the norm and the spectrum; the defective part of the spectral cone; the units on the norm cone; the absence of a globally valid eigenbasis. -->
+<a href="articles_maths/the-four-strata-of-the-split-quaternion-algebra.html">The four strata of the Split-Quaternion Algebra</a>
+<!-- the four strata cut by the norm and the spectrum; the defective part of the spectral cone; the units on the norm cone; the absence of a globally valid eigenbasis. -->
 
 #### Element Representations
 
@@ -6732,7 +6732,7 @@
 <!-- This article computes the eigenvalue decomposition, the eigenbasis, the nilpotents and the spinors of eight biquaternions, one after another. The eight elements are those of *Worked Examples of the Complete Polar Decomposition of an N-Regular Biquaternion*, so that the spectral data and the polar data can be read side by side. The decomposition and the eigenprojections are those of *The Biquaternion Eigenvalue Decomposition*, §*The Eigenprojectors*; the existence of the eigenbasis is proved in *The Spectrum of a Biquaternion*;… -->
 
 <a href="articles_maths/the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html">The Jordan Basis of a Spectrally Degenerate Biquaternion</a>
-<!-- The names. $\Sigma_{10}$ is the scaled unipotent sector: $\tilde Q=Q_tu$ with $u=e_t+\vec\Pi_{\mathrm{nil}}$ unipotent, and the Jordan basis below is the basis in which $u$ is a single Jordan block. The biquaternion algebra carries many quadratic conditions. Two of them organise this article. The first is the determinant $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$, whose zero set is the null cone. The second is the square of the vector part, -->
+<!-- The names. $\Sigma_{10}$ is the scaled unipotent stratum: $\tilde Q=Q_tu$ with $u=e_t+\vec\Pi_{\mathrm{nil}}$ unipotent, and the Jordan basis below is the basis in which $u$ is a single Jordan block. The biquaternion algebra carries many quadratic conditions. Two of them organise this article. The first is the determinant $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$, whose zero set is the null cone. The second is the square of the vector part, -->
 
 #### The Four General Products
 
@@ -6813,14 +6813,14 @@
 <a href="articles_maths/zero-divisors-in-the-algebraic-structures-over-the-biquaternion-c-space.html">Zero Divisors in the Algebraic Structures over the Biquaternion $\mathbb{C}$ Space</a>
 <!-- Let $\star$ be a product on the biquaternion algebra $\mathbb{B}$. A nonzero $\tilde Q_2\in\mathbb{B}$ is a zero divisor of $\star$ when it kills a nonzero partner: when $\tilde Q_2\star\tilde Q_1=0$ or $\tilde Q_1\star\tilde Q_2=0$ for some nonzero $\tilde Q_1$. The first case makes it a left zero divisor, the second a right zero divisor, and an element of both kinds a two-sided zero divisor. -->
 
-<a href="articles_maths/the-n-regular-sector.html">The N-Regular Sector</a>
+<a href="articles_maths/the-n-regular-stratum.html">The N-regular stratum</a>
 <!-- the non-zero half of the norm partition: the group of invertibles $\mathbb{B}^{\times}=\{N\neq0\}$, open and dense of real dimension eight, the matrix model $GL_2(\mathbb{C})$, the determinant sequence and the norm-one group $SL_2(\mathbb{C})$, the polar retraction onto $\mathrm{U}(2)$, and the two spectral cells inside the sector -->
 
-<a href="articles_maths/the-n-degenerate-sector.html">The N-Degenerate Sector</a>
+<a href="articles_maths/the-n-degenerate-stratum.html">The N-degenerate stratum</a>
 <!-- the zero half of the norm partition: the null cone $\mathcal{N}=\{N=0\}$, real dimension six and real codimension two, the origin, the pure nilpotents and the non-pure idempotent multiples, the link $S^2\times S^3$, the rank-one matrix model, the degenerate polar decomposition, and the coincidence of the algebraic and spectral splits on the cone -->
 
 <a href="articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html">The Complete Polar Decomposition of an N-Regular Biquaternion</a>
-<!-- The names. The article works on $\Sigma_{11}\cup\Sigma_{10}$, the apotent and the scaled unipotent sectors, the two on which the element is invertible. The general polar decomposition writes every biquaternion as a Hermitian positive factor times a partial isometry, and it is the subject of *The Polar Decomposition of a Biquaternion*: -->
+<!-- The names. The article works on $\Sigma_{11}\cup\Sigma_{10}$, the apotent and the scaled unipotent stratums, the two on which the element is invertible. The general polar decomposition writes every biquaternion as a Hermitian positive factor times a partial isometry, and it is the subject of *The Polar Decomposition of a Biquaternion*: -->
 
 <a href="articles_maths/worked-examples-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html">Worked Examples of the Complete Polar Decomposition of an N-Regular Biquaternion</a>
 <!-- sixteen cases with the recipe, the checks and the tables: off the wall the rotor, the boost, the parallel complex angle, the quarter-turn, the two non-normal elements, the phase times a rotor and the pure vector, with the true and formal logarithms and the spectral gap; on the wall the three scalar cases and the five Jordan cases, with the exact logarithms, the orthogonal frames, the constraints and the cross-term defects. -->
@@ -6841,24 +6841,24 @@
 <!-- the same sixteen cases in the spectral basis: off the wall $\lambda_\pm$, $\vec{Ζ}=-i\vec Q/B$, $\tilde\Pi_\pm$, the unit eigenvalues $\mu_\pm=\lambda_\pm/\Rho$, the normal factorisation and the non-normal spectral gap; on the wall the Jordan chain, the block $Q_t\begin{pmatrix}1&1\\0&1\end{pmatrix}$, the chain $v=Nw$ and the full matrices of the polar factors. -->
 
 <a href="articles_maths/the-polar-decomposition-of-an-n-degenerate-biquaternion.html">The Polar Decomposition of an N-Degenerate Biquaternion</a>
-<!-- the polar decomposition on the null cone $N(\tilde Q)=0$, where the modulus vanishes and the modulus–unit form and the four-factor word do not exist: the surviving two-factor decomposition $\tilde Q=\tilde Q_H\tilde Q_0$ with $\tilde Q_H$ Hermitian positive semidefinite of rank at most one and $\tilde Q_0$ a partial isometry; the closed formulas $\tilde Q_H=a e_t+i\vec W/(2a)$, $\tilde Q_H^{+}=\tilde Q_H/(4a^{2})$ and $\tilde Q_0=\tilde Q_H\tilde Q/(4a^{2})$ with $a=\sqrt{\langle\tilde Q\rangle_{*}/2}$ and $\lvert\vec W\rvert=2a^{2}$; the two sectors $\Sigma_{01}$ and $\Sigma_{00}$, the latter split into the origin and the nilpotents; and the four worked examples. -->
+<!-- the polar decomposition on the null cone $N(\tilde Q)=0$, where the modulus vanishes and the modulus–unit form and the four-factor word do not exist: the surviving two-factor decomposition $\tilde Q=\tilde Q_H\tilde Q_0$ with $\tilde Q_H$ Hermitian positive semidefinite of rank at most one and $\tilde Q_0$ a partial isometry; the closed formulas $\tilde Q_H=a e_t+i\vec W/(2a)$, $\tilde Q_H^{+}=\tilde Q_H/(4a^{2})$ and $\tilde Q_0=\tilde Q_H\tilde Q/(4a^{2})$ with $a=\sqrt{\langle\tilde Q\rangle_{*}/2}$ and $\lvert\vec W\rvert=2a^{2}$; the two strata $\Sigma_{01}$ and $\Sigma_{00}$, the latter split into the origin and the nilpotents; and the four worked examples. -->
 
 #### The Spectral Strata and the N Norm
 
 <a href="articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html">Relations between the N Norm and Spectral Regularity and Degeneracy</a>
 <!-- The biquaternion algebra carries many quadratic conditions on one element; this article compares two of them. The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, is multiplicative; it vanishes exactly on the non-invertibles, and its zero locus is the null cone $\mathcal{N}$. The square of the vector part $B^2$ carries no scalar term and is not multiplicative; it vanishes exactly when the two eigenvalues of $\tilde Q$ coincide, and its zero locus is the spectral-degenerate cone $\mathcal S$. -->
 
-<a href="articles_maths/the-n-regular-spectrally-regular-sector-apotent-elements.html">The N-Regular, Spectrally Regular Sector: Apotent Elements</a>
-<!-- This is sector $11$ of the four-sector arrangement of the two quadratic conditions Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. -->
+<a href="articles_maths/the-n-regular-spectrally-regular-stratum-apotent-elements.html">The N-Regular, spectrally regular stratum: Apotent Elements</a>
+<!-- This is stratum $11$ of the four-stratum arrangement of the two quadratic conditions Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. -->
 
-<a href="articles_maths/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html">The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements</a>
-<!-- This is sector $10$ of the four-sector arrangement of the two quadratic conditions Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. -->
+<a href="articles_maths/the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html">The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements</a>
+<!-- This is stratum $10$ of the four-stratum arrangement of the two quadratic conditions Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. -->
 
-<a href="articles_maths/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html">The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements</a>
-<!-- This is sector $01$ of the four-sector arrangement of the two quadratic conditions Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. The null cone is $\mathcal{N}=\{N=0\}$; the spectral-degenerate cone is $\mathcal S=\{B^2=0\}$; spectrally regular means $B^2\neq0$. -->
+<a href="articles_maths/the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html">The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements</a>
+<!-- This is stratum $01$ of the four-stratum arrangement of the two quadratic conditions Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. The null cone is $\mathcal{N}=\{N=0\}$; the spectral-degenerate cone is $\mathcal S=\{B^2=0\}$; spectrally regular means $B^2\neq0$. -->
 
-<a href="articles_maths/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html">The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements</a>
-<!-- The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries many quadratic conditions. Two of them cut the algebra into four sectors. The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, vanishes exactly on the non-invertibles; its zero locus is the null cone $\mathcal{N}$. The square $B^2$ of the vector part vanishes exactly when the two eigenvalues of $\tilde Q$ coincide; its zero locus is the spectral-degenerate cone $\mathcal S$. -->
+<a href="articles_maths/the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html">The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements</a>
+<!-- The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries many quadratic conditions. Two of them cut the algebra into four strata. The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, vanishes exactly on the non-invertibles; its zero locus is the null cone $\mathcal{N}$. The square $B^2$ of the vector part vanishes exactly when the two eigenvalues of $\tilde Q$ coincide; its zero locus is the spectral-degenerate cone $\mathcal S$. -->
 
 <a href="articles_maths/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra</a>
 <!-- Two element classes produce the zero divisors of the biquaternion algebra: the non-trivial idempotents and the non-zero nilpotents. They look unrelated, one satisfying $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ and the other $\tilde\Pi_{\mathrm{nil}}^2=0$. This article shows that they are the two strata of one cone and that they are separated by one spectral condition. -->
@@ -6874,11 +6874,11 @@
 <a href="articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html">Kr-Regularity and Degeneracy in the Biquaternion Algebra</a>
 <!-- The biquaternion algebra carries four norms; the Krein norm is the indefinite one, the general quaternionic sesquilinear form read at its two equal arguments. It is real-valued, it is not multiplicative, and it does not decide invertibility. Its zero set is a real cone of codimension one on which units and zero divisors both occur, and its sign is not a ring-theoretic invariant. -->
 
-<a href="articles_maths/the-kr-regular-sector.html">The Kr-Regular Sector</a>
+<a href="articles_maths/the-kr-regular-stratum.html">The Kr-regular stratum</a>
 <!-- This is the non-zero half of the Krein partition of the biquaternion algebra: the set on which the Krein norm does not vanish. It is the complement of the null set, Conventions. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, of complex dimension four and real dimension eight, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. -->
 
-<a href="articles_maths/the-kr-degenerate-sector.html">The Kr-Degenerate Sector</a>
-<!-- This is the zero half of the Krein partition of the biquaternion algebra: the set on which the Krein norm vanishes, the null set It is a real cone of real codimension one, smooth off its apex, and its partner is *The Kr-Regular Sector*. The two articles carry the partition of *Kr-Regularity and Degeneracy in the Biquaternion Algebra*; the spectral condition is not used as a subdivision, and §*Why There Is No Spectral Split* of that article gives the four reasons. -->
+<a href="articles_maths/the-kr-degenerate-stratum.html">The Kr-degenerate stratum</a>
+<!-- This is the zero half of the Krein partition of the biquaternion algebra: the set on which the Krein norm vanishes, the null set It is a real cone of real codimension one, smooth off its apex, and its partner is *The Kr-regular stratum*. The two articles carry the partition of *Kr-Regularity and Degeneracy in the Biquaternion Algebra*; the spectral condition is not used as a subdivision, and §*Why There Is No Spectral Split* of that article gives the four reasons. -->
 
 #### Remarkable Subspaces and the Forms
 
@@ -7008,21 +7008,21 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/classification-of-the-complex-structures-of-the-operators-of-the-biquaternion-algebra.html">Classification of the Complex Structures of the Operators of the Biquaternion Algebra, including Lie Algebras and Lie Groups</a>
 <!-- The article Classification of the Structures of the Operators of the Biquaternion Algebra classified the structures that change the ground field at the operator level. It developed the two operator algebras, $\mathcal{E}_{\mathbb{C}}=\operatorname{End}_{\mathbb{C}}(\mathbb{B})=M_4(\mathbb{C})$ and $\mathcal{E}_{\mathbb{R}}=\operatorname{End}_{\mathbb{R}}(\mathbb{B})=M_8(\mathbb{R})$, proved that $M_4(\mathbb{C})$ has exactly two real forms, the split $M_4(\mathbb{R})$ and the quaternionic $M_2(\mathbb{H})$, separated by the trace-form inertias $(10,6)$ and $(6,10)$, proved the double… -->
 
-##### Operators on the Four Sectors
+##### Operators on the four strata
 
-<a href="articles_maths/introduction-to-the-operators-on-the-four-sectors.html">Introduction to the Operators on the Four Sectors</a>
-<!-- The names. In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the four sectors are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. -->
+<a href="articles_maths/introduction-to-the-operators-on-the-four-strata.html">Introduction to the Operators on the four strata</a>
+<!-- The names. In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. -->
 
-<a href="articles_maths/one-sided-operators-on-the-n-regular-sector.html">One-Sided Operators on the N-Regular Sector</a>
+<a href="articles_maths/one-sided-operators-on-the-n-regular-stratum.html">One-Sided Operators on the N-regular stratum</a>
 <!-- The two projectors of the algebra. Two endomorphisms of $\mathbb{B}$ are not of the polar family and are worth naming at the start, because they act on every sector: $P_{0}=\tfrac12(\mathrm{id}+\natural)$ and $P_{1}=\tfrac12(\mathrm{id}-\natural)$, with $P_{0}^{2}=P_{0}$, $P_{1}^{2}=P_{1}$, $P_{0}P_{1}=0$ and $P_{0}+P_{1}=\mathrm{id}$. Their images are the centre $\mathbb{C}e_t$ and the complexified vector part $\mathbb{C}\mathfrak{k}$, the two summands of the Clebsch–Gordan series $V_{1/2}\otimes V_{1/2}=V_{1}\oplus V_{0}$ of the algebra. -->
 
-<a href="articles_maths/two-sided-operators-on-the-n-regular-sector.html">Two-Sided Operators on the N-Regular Sector</a>
+<a href="articles_maths/two-sided-operators-on-the-n-regular-stratum.html">Two-Sided Operators on the N-regular stratum</a>
 <!-- The two projectors of the algebra. Two endomorphisms of $\mathbb{B}$ are not of the polar family and are worth naming at the start, because they act on every sector: $P_{0}=\tfrac12(\mathrm{id}+\natural)$ and $P_{1}=\tfrac12(\mathrm{id}-\natural)$, with $P_{0}^{2}=P_{0}$, $P_{1}^{2}=P_{1}$, $P_{0}P_{1}=0$ and $P_{0}+P_{1}=\mathrm{id}$. Their images are the centre $\mathbb{C}e_t$ and the complexified vector part $\mathbb{C}\mathfrak{k}$, the two summands of the Clebsch–Gordan series $V_{1/2}\otimes V_{1/2}=V_{1}\oplus V_{0}$ of the algebra. -->
 
-<a href="articles_maths/one-sided-operators-on-the-n-degenerate-sector.html">One-Sided Operators on the N-Degenerate Sector</a>
+<a href="articles_maths/one-sided-operators-on-the-n-degenerate-stratum.html">One-Sided Operators on the N-degenerate stratum</a>
 <!-- The names. The sector is the union of two potency names: $\Sigma_{01}$, the scaled idempotents $\tilde Q=2Q_t\tilde\Pi$, and $\Sigma_{00}$, the nilpotents. The operators below are computed on both. Where a scalar multiple of a shape is written, the scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$. -->
 
-<a href="articles_maths/two-sided-operators-on-the-n-degenerate-sector.html">Two-Sided Operators on the N-Degenerate Sector</a>
+<a href="articles_maths/two-sided-operators-on-the-n-degenerate-stratum.html">Two-Sided Operators on the N-degenerate stratum</a>
 <!-- the two-sided operator on the null cone: the closed form $\lvert c\rvert^2\mathrm{Sd}_{\tilde\Pi}$, the rank one, the image the null line $\mathbb{C}P$ and the kernel hyperplane, the scalar collapse $\mathrm{Sd}_{\tilde Q}=4a^2\mathrm{Sd}_{\tilde Q_0}$ and the cancellation of the phase; on $\Sigma_{01}$ the spectrum $\{\lvert c\rvert^2,0,0,0\}$ and the ratio $\cos^2\theta$; on $\Sigma_{00}$ the square-zero operator, the single chain $\tilde\Pi_-\mapsto4a^2\tilde\Pi_+\mapsto0$, the Jordan form $J_2(0)\oplus0\oplus0$ and the unipotent Lorentz flow. -->
 
 ##### Rotors, Spins, Carriers and Closures
@@ -7053,10 +7053,10 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- the $N$ norm on the centre $\mathbb{C}e_t$, $N(\lambda e_t)=\lambda^{2}$, with $\lambda=a+ib$: the square, the null cone meeting the centre at the origin alone, and every nonzero element norm-regular and invertible with inverse $\lambda^{-1}e_t$; the two real forms $(a^{2}-b^{2})+2iab$ of inertia $(1,1)$ with the two isotropic lines $\mathbb{R}(e_t\pm ie_t)$, on which the norm is $\pm2i$ and not zero; the polar form $\lambda\mu$, complex-bilinear and nondegenerate, so that $B(\lambda e_t,\lambda e_t)=\lambda^{2}$ is not a squared modulus; and the centre against the plane and the vector part, where the norm separates nothing and separates positively. -->
 
 <a href="articles_maths/the-spin-zero-centre-subspace-and-spectral-regularity.html">The Spin-Zero Centre Subspace and Spectral Regularity</a>
-<!-- The names. In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone. -->
+<!-- The names. In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone. -->
 
-<a href="articles_maths/the-spin-zero-centre-subspace-and-the-sectors-of-n-and-spectral-regularity.html">The Spin-Zero Centre Subspace and the Sectors of N and Spectral Regularity</a>
-<!-- The spin-zero carrier is the real line $\mathbb{R}e_t$, and its closure is the centre $\mathbb{C}e_t$. This article places the centre in the four sectors cut by the two predicates $N\neq0$ and $B^{2}\neq0$. -->
+<a href="articles_maths/the-spin-zero-centre-subspace-and-the-strata-of-n-and-spectral-regularity.html">The Spin-Zero Centre Subspace and the strata of N and Spectral Regularity</a>
+<!-- The spin-zero carrier is the real line $\mathbb{R}e_t$, and its closure is the centre $\mathbb{C}e_t$. This article places the centre in the four strata cut by the two predicates $N\neq0$ and $B^{2}\neq0$. -->
 
 ###### The Spin-Half Biquaternion Space
 
@@ -7064,19 +7064,19 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- The carrier of spin $\tfrac12$ is a plane, of real dimension $2$, and its closure is not one subspace but a family. This article introduces that family: the plane, the two minimal left ideals that contain it, and the algebra that is their sum. -->
 
 <a href="articles_maths/the-three-levels-of-the-spin-half-carrier.html">The Three Levels of the Spin-Half Carrier</a>
-<!-- The names. The plane of this article lies in the scaled idempotent sector $\Sigma_{01}$: $B^{2}=-\digamma_{\mathrm{scl}}^{2}/4$ on it, and every element of it is a non-zero multiple of a projector. The carrier of spin $\tfrac12$ is read at three levels, and they are the levels of one chain: a plane, the closure of that plane, and the sum of two copies of the closure. The conventions of this section give each level a name, and the article fixes them. -->
+<!-- The names. The plane of this article lies in the scaled idempotent stratum $\Sigma_{01}$: $B^{2}=-\digamma_{\mathrm{scl}}^{2}/4$ on it, and every element of it is a non-zero multiple of a projector. The carrier of spin $\tfrac12$ is read at three levels, and they are the levels of one chain: a plane, the closure of that plane, and the sum of two copies of the closure. The conventions of this section give each level a name, and the article fixes them. -->
 
 <a href="articles_maths/the-fierz-kofink-identities-and-the-classification-by-the-bilinear-covariants.html">The Fierz–Kofink Identities and the Classification by the Bilinear Covariants</a>
 <!-- An element of the algebra carries, besides itself, a collection of tensor components built from it and from the Hermitian form: a scalar, a pseudoscalar, a vector, an axial vector and an antisymmetric tensor. These are the bilinear covariants, sixteen real components in all. They are not independent. They satisfy a system of quadratic relations — the Fierz–Kofink identities, also called the Fierz–Penrose–Kofink or FPK identities — which are the four-dimensional completion of the internal Fierz identity of *Bilinear Operators on the General Plain Sesqualgebra of Biquaternions*. -->
 
 <a href="articles_maths/the-spin-half-biquaternion-space-and-n-norm-regularity.html">The Spin-Half Biquaternion Space and N Norm Regularity</a>
-<!-- The names. In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the plane lies in the scaled idempotent sector $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
+<!-- The names. In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
 
 <a href="articles_maths/the-spin-half-biquaternion-space-and-spectral-regularity.html">The Spin-Half Biquaternion Space and Spectral Regularity</a>
-<!-- The names. In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the plane lies in the scaled idempotent sector $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
+<!-- The names. In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
 
-<a href="articles_maths/the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity.html">The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity</a>
-<!-- The first index of the sector is the vanishing or the non-vanishing of the pairing of the two components, and the second is the vanishing or the non-vanishing of $B^{2}$. Neither index refers to the other, and the four combinations are the four sectors. -->
+<a href="articles_maths/the-spin-half-biquaternion-space-and-the-strata-of-n-and-spectral-regularity.html">The Spin-Half Biquaternion Space and the strata of N and Spectral Regularity</a>
+<!-- The first index of the sector is the vanishing or the non-vanishing of the pairing of the two components, and the second is the vanishing or the non-vanishing of $B^{2}$. Neither index refers to the other, and the four combinations are the four strata. -->
 
 <a href="articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences</a>
 <!-- A particular spatial direction is not a property of the algebra. It is a datum: one direction, declared once, for one reading. The algebra is isotropic, a rotation carries any spatial unit to any other, and no line in it is marked. What the algebra does do is repay the declaration generously, and this article states the repayment in one chain and follows the chain to its consequences. -->
@@ -7087,13 +7087,13 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- The carrier of spin $1$ is the vector part of the algebra, of real dimension $3$, and its closure is the anti-Hermitian half, of real dimension $4$. This article introduces both: the triple, the action on it, the three weights, and the reason the closure is the anti-Hermitian half and not the Hermitian one. -->
 
 <a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-n-norm-regularity.html">The Spin-One Anti-Hermitian Subspace and N Norm Regularity</a>
-<!-- The names. In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the anti-Hermitian space meets all four sectors: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
+<!-- The names. In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
 
 <a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-spectral-regularity.html">The Spin-One Anti-Hermitian Subspace and Spectral Regularity</a>
-<!-- The names. In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the anti-Hermitian space meets all four sectors: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
+<!-- The names. In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
 
-<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-sectors-of-n-and-spectral-regularity.html">The Spin-One Anti-Hermitian Subspace and the Sectors of N and Spectral Regularity</a>
-<!-- The spin-one carrier is the vector part $\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$, of real dimension $3$, and its closure is the anti-Hermitian space $\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\mathfrak{k}$, of real dimension $4$. This article places both in the four sectors cut by the two predicates $N\neq0$ and $B^{2}\neq0$. -->
+<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-strata-of-n-and-spectral-regularity.html">The Spin-One Anti-Hermitian Subspace and the strata of N and Spectral Regularity</a>
+<!-- The spin-one carrier is the vector part $\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$, of real dimension $3$, and its closure is the anti-Hermitian space $\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\mathfrak{k}$, of real dimension $4$. This article places both in the four strata cut by the two predicates $N\neq0$ and $B^{2}\neq0$. -->
 
 <a href="articles_maths/the-peirce-coordinates-of-the-vector-part.html">The Peirce Coordinates of the Vector Part</a>
 <!-- A Peirce decomposition is a decomposition of the algebra into four lines. What does it say about an *element* of the spin-one carrier? The carrier is $\mathfrak{k}$, of real dimension three; the decomposition is a basis of the algebra, of complex dimension four. The element has to fall somewhere, and the question is where. -->
@@ -7354,7 +7354,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/biquaternion-regular-functions.html">Biquaternion Regular Functions</a>
 <!-- This article studies regular (equivalently monogenic) biquaternion-valued functions. It follows the articles on biquaternion analysis, biquaternion integration, and biquaternion analysis on subspaces, and assumes the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, its four conjugations, its biquaternion norm $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural} = \sum_\mu Q_\mu^2$, its Euclidean norm, and its zero divisors. -->
 
-<a href="articles_maths/the-two-sided-derivative-over-the-biquaternion-algebra.html">The Two-Sided Derivative over the Biquaternion Algebra: Rank-One Gradients, the Complex Eikonal and the Linear Sector</a>
+<a href="articles_maths/the-two-sided-derivative-over-the-biquaternion-algebra.html">The Two-Sided Derivative over the Biquaternion Algebra: Rank-One Gradients, the Complex Eikonal and the linear part</a>
 <!-- The corpus differentiates a biquaternion-valued function in one way only. It writes the element-valued operator $\tilde\nabla_\Phi=\sum_{\mu}e_\mu\,\partial/\partial Q_\mu$, imposes $\tilde\nabla_\Phi F=0$, and calls the solutions regular; the definitions, the integral theory and the Fueter comparison are *Biquaternion Regular Functions*, *Fueter Theory for Biquaternions* and *Biquaternion Analysis*. -->
 
 <a href="articles_maths/fueter-theory-for-biquaternions.html">Fueter Theory for Biquaternions</a>
@@ -7586,8 +7586,8 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-reduced-norm-and-spectral-degeneracy-in-the-split-biquaternion-algebra.html">The Reduced Norm and Spectral Degeneracy in the Split-Biquaternion Algebra</a>
 <!-- the reduced norm $|Q_+|^2|Q_-|^2$ and the component spectra; a reduced-norm-degenerate element has a scalar zero half, hence is spectrally degenerate; the absence of the mixed sector; the chain of invariants. -->
 
-<a href="articles_maths/the-three-sectors-of-the-split-biquaternion-algebra.html">The Three Sectors of the Split-Biquaternion Algebra</a>
-<!-- the three nonempty sectors; the reduced-norm-regular and spectrally regular sector; the reduced-norm-regular and spectrally degenerate sector; the reduced-norm-degenerate and spectrally degenerate sector; the empty fourth sector and its cause. -->
+<a href="articles_maths/the-three-strata-of-the-split-biquaternion-algebra.html">The three strata of the Split-Biquaternion Algebra</a>
+<!-- the three nonempty sectors; the reduced-norm-regular and spectrally regular stratum; the reduced-norm-regular and spectrally degenerate stratum; the reduced-norm-degenerate and spectrally degenerate stratum; the empty fourth sector and its cause. -->
 
 #### Element Representations
 
@@ -8131,10 +8131,10 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-complex-structures-of-the-operators-of-mnc.html">The Complex Structures of the Operators of $M_n(\mathbb{C})$, including Lie Algebras and Lie Groups</a>
 <!-- the $2n^{8}$ complex structures on the $2n^{4}$-dimensional real space and the $n^{4}(n^{4}-1)$ orthogonal ones, with the ratio tending to one half; the central structure; the two real forms at $n=2$; the Lie algebra and group reading of the structures. -->
 
-<a href="articles_maths/the-operators-on-the-four-sectors-of-mnc.html">The Operators on the Four Sectors of $M_n(\mathbb{C})$</a>
-<!-- the four sectors defined by invertibility and spectral regularity, all four nonempty for $n\ge2$ with dimensions $n^{2},n^{2}-1,n^{2}-1,n^{2}-2$; the determination of each sector by the other; the operators that preserve or move between them; why the picture needs no norm at general $n$. -->
+<a href="articles_maths/the-operators-on-the-four-strata-of-mnc.html">The Operators on the four strata of $M_n(\mathbb{C})$</a>
+<!-- the four strata defined by invertibility and spectral regularity, all four nonempty for $n\ge2$ with dimensions $n^{2},n^{2}-1,n^{2}-1,n^{2}-2$; the determination of each sector by the other; the operators that preserve or move between them; why the picture needs no norm at general $n$. -->
 
-<a href="articles_maths/the-spectral-sectors-and-the-operators-of-mnc.html">The Spectral Sectors and the Operators of $M_n(\mathbb{C})$</a>
+<a href="articles_maths/the-spectral-strata-and-the-operators-of-mnc.html">The spectral strata and the Operators of $M_n(\mathbb{C})$</a>
 <!-- the strata $S_\mu$ of $M_n$ by eigenvalue multiplicity; the discriminant as the single equation; the Zariski openness of the regular stratum and the frontier condition; the poset of partitions of $n$ with its two maximal chains at $n=4$; the five dimensions at $n=4$; the operators that preserve the stratification. -->
 
 #### The Representations and the Spin Content
@@ -8453,21 +8453,21 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/classification-of-the-complex-structures-of-the-operators-of-the-biquaternion-algebra-in-m2c.html">Classification of the Complex Structures of the Operators of the Biquaternion Algebra, including Lie Algebras and Lie Groups in $M_2(\mathbb{C})$</a>
 <!-- Two scalar extensions act on the operator algebra: $\mathcal{E}_{\mathbb{C}}\otimes_{\mathbb{R}}\mathbb{C}\cong M_4(\mathbb{C})\oplus M_4(\mathbb{C})$ and $\mathcal{E}_{\mathbb{R}}\otimes_{\mathbb{R}}\mathbb{C}\cong M_8(\mathbb{C})$. This article classifies their real structures and real forms, and describes the layers above them. -->
 
-##### Operators on the Four Sectors
+##### Operators on the four strata
 
-<a href="articles_maths/introduction-to-the-operators-on-the-four-sectors-in-m2c.html">Introduction to the Operators on the Four Sectors in $M_2(\mathbb{C})$</a>
-<!-- The names. In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the four sectors are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. -->
+<a href="articles_maths/introduction-to-the-operators-on-the-four-strata-in-m2c.html">Introduction to the Operators on the four strata in $M_2(\mathbb{C})$</a>
+<!-- The names. In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. -->
 
-<a href="articles_maths/one-sided-operators-on-the-n-regular-sector-in-m2c.html">One-Sided Operators on the N-Regular Sector in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/one-sided-operators-on-the-n-regular-stratum-in-m2c.html">One-Sided Operators on the N-regular stratum in $M_2(\mathbb{C})$</a>
 <!-- On the invertible locus $\det A\neq0$ the two one-sided operators $L_A(Y)=AY$ and $R_A(Y)=YA$ are bijections of $M_2(\mathbb{C})$. What are their arrays, their spectra, their behaviour on the two Hermitian sectors, and their one-parameter groups? -->
 
-<a href="articles_maths/two-sided-operators-on-the-n-regular-sector-in-m2c.html">Two-Sided Operators on the N-Regular Sector in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/two-sided-operators-on-the-n-regular-stratum-in-m2c.html">Two-Sided Operators on the N-regular stratum in $M_2(\mathbb{C})$</a>
 <!-- On the invertible locus the operator $\mathrm{Sd}_A(Y)=AYA^{\dagger}$ is a bijection of $M_2(\mathbb{C})$. What is its array, what is its spectrum, what does each factor of the polar word do to it, and what is its group of images? -->
 
-<a href="articles_maths/one-sided-operators-on-the-n-degenerate-sector-in-m2c.html">One-Sided Operators on the N-Degenerate Sector in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/one-sided-operators-on-the-n-degenerate-stratum-in-m2c.html">One-Sided Operators on the N-degenerate stratum in $M_2(\mathbb{C})$</a>
 <!-- The names. The sector is the union of the scaled idempotents $\Sigma_{01}$ and the nilpotents $\Sigma_{00}$; in the matrix picture they are the rank-one projections at scale and the square-zero matrices. The scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$. -->
 
-<a href="articles_maths/two-sided-operators-on-the-n-degenerate-sector-in-m2c.html">Two-Sided Operators on the N-Degenerate Sector in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/two-sided-operators-on-the-n-degenerate-stratum-in-m2c.html">Two-Sided Operators on the N-degenerate stratum in $M_2(\mathbb{C})$</a>
 <!-- read in the $2\times2$ display: the two-sided operator on the null cone: the closed form $\lvert c\rvert^2\mathrm{Sd}_{\tilde\Pi}$, the rank one, the image the null line $\mathbb{C}P$ and the kernel hyperplane, the scalar collapse $\mathrm{Sd}_{\tilde Q}=4a^2\mathrm{Sd}_{\tilde Q_0}$ and the cancellation of the phase; on $\Sigma_{01}$ the spectrum $\{\lvert c\rvert^2,0,0,0\}$ and the ratio $\cos^2\theta$; on $\Sigma_{00}$ the square-zero operator, the single chain $\tilde\Pi_-\mapsto4a^2\tilde\Pi_+\mapsto0$, the Jordan form $J_2(0)\oplus0\oplus0$ and the unipotent Lorentz flow. -->
 
 ##### Rotors, Spins, Carriers and Closures
@@ -8493,9 +8493,9 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- read in the $2\times2$ display: the $N$ norm on the centre $\mathbb{C}e_t$, $N(\lambda e_t)=\lambda^{2}$, with $\lambda=a+ib$: the square, the null cone meeting the centre at the origin alone, and every nonzero element norm-regular and invertible with inverse $\lambda^{-1}e_t$; the two real forms $(a^{2}-b^{2})+2iab$ of inertia $(1,1)$ with the two isotropic lines $\mathbb{R}(e_t\pm ie_t)$, on which the norm is $\pm2i$ and not zero; the polar form $\lambda\mu$, complex-bilinear and nondegenerate, so that $B(\lambda e_t,\lambda e_t)=\lambda^{2}$ is not a squared modulus; and the centre against the plane and the vector part, where the norm separates nothing and separates positively. -->
 
 <a href="articles_maths/the-spin-zero-centre-subspace-and-spectral-regularity-in-m2c.html">The Spin-Zero Centre Subspace and Spectral Regularity in $M_2(\mathbb{C})$</a>
-<!-- The names. In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone. -->
+<!-- The names. In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone. -->
 
-<a href="articles_maths/the-spin-zero-centre-subspace-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html">The Spin-Zero Centre Subspace and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/the-spin-zero-centre-subspace-and-the-strata-of-n-and-spectral-regularity-in-m2c.html">The Spin-Zero Centre Subspace and the strata of N and Spectral Regularity in $M_2(\mathbb{C})$</a>
 <!-- $\mathbb{C}\mathrm I_2\cap\Sigma_{11}=\varnothing$, since $\Delta=0$ at every central matrix, the identity included. The identity of the algebra is not a generic element: it has a double eigenvalue. $\mathbb{C}\mathrm I_2\cap\Sigma_{10}=\mathbb{C}^{\times}\mathrm I_2$. -->
 
 ###### The Spin-Half Biquaternion Space
@@ -8510,12 +8510,12 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- An element of the algebra here is a matrix. Which operators of the module does it see, how many real numbers do they produce, which identities do those numbers satisfy, and how many types of element do the identities allow? -->
 
 <a href="articles_maths/the-spin-half-biquaternion-space-and-n-norm-regularity-in-m2c.html">The Spin-Half Biquaternion Space and N Norm Regularity in $M_2(\mathbb{C})$</a>
-<!-- The names. In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the plane lies in the scaled idempotent sector $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
+<!-- The names. In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
 
 <a href="articles_maths/the-spin-half-biquaternion-space-and-spectral-regularity-in-m2c.html">The Spin-Half Biquaternion Space and Spectral Regularity in $M_2(\mathbb{C})$</a>
-<!-- The names. In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the plane lies in the scaled idempotent sector $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
+<!-- The names. In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
 
-<a href="articles_maths/the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html">The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/the-spin-half-biquaternion-space-and-the-strata-of-n-and-spectral-regularity-in-m2c.html">The Spin-Half Biquaternion Space and the strata of N and Spectral Regularity in $M_2(\mathbb{C})$</a>
 <!-- The first index is $\det X=2B(X_+,X_-)$ and the second is $\Delta(X)$. Three pairs of witnesses. $P$ and $3\nu$ have the same first index (zero) and different second ($1$ and $0$). $\mathrm I_2$ and $\mathrm I_2+2E_1$ have the same first index (non-zero) and different second ($0$ and $-16$). -->
 
 ###### The Spin-One Anti-Hermitian Subspace
@@ -8524,13 +8524,13 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- Which three-dimensional real subspace of $M_2(\mathbb{C})$ is carried onto itself by every unitary conjugation, which four-dimensional space contains it, and why is that space the skew-adjoint half rather than the Hermitian one? -->
 
 <a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-n-norm-regularity-in-m2c.html">The Spin-One Anti-Hermitian Subspace and N Norm Regularity in $M_2(\mathbb{C})$</a>
-<!-- The names. In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the anti-Hermitian space meets all four sectors: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
+<!-- The names. In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
 
 <a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-spectral-regularity-in-m2c.html">The Spin-One Anti-Hermitian Subspace and Spectral Regularity in $M_2(\mathbb{C})$</a>
 <!-- On the skew space the singular locus is $|v|=|\lambda|$ and the degenerate locus is $v=0$: $$ \{|v|=|\lambda|\}\cap\{v=0\}=\{0\}. $$ The reading. The singular elements of the skew space are the rank-one skew matrices with a non-zero trace $2i\lambda$; the spectrally degenerate ones are the multiples of $i\mathrm I_2$. The two families meet only at the origin. -->
 
-<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$</a>
-<!-- Which of the four sectors does the carrier $\mathfrak{su}(2)$ meet, and which does its closure $\mathfrak{u}(2)$ meet? Why it is the same statement. This is the in-depth matrix reading of The Spin-One Anti-Hermitian Subspace and the Sectors of N and Spectral Regularity. There the closures are $\mathfrak{k}$ and $\mathbb{R}(ie_t)\oplus\mathfrak{k}$ with the predicates $N$ and $B^2$; here they are $\mathfrak{su}(2)$ and $\mathfrak{u}(2)$ with the predicates $\det$ and $\Delta$. The statements are the same statements, and only the writing is new. -->
+<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-strata-of-n-and-spectral-regularity-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the strata of N and Spectral Regularity in $M_2(\mathbb{C})$</a>
+<!-- Which of the four strata does the carrier $\mathfrak{su}(2)$ meet, and which does its closure $\mathfrak{u}(2)$ meet? Why it is the same statement. This is the in-depth matrix reading of The Spin-One Anti-Hermitian Subspace and the strata of N and Spectral Regularity. There the closures are $\mathfrak{k}$ and $\mathbb{R}(ie_t)\oplus\mathfrak{k}$ with the predicates $N$ and $B^2$; here they are $\mathfrak{su}(2)$ and $\mathfrak{u}(2)$ with the predicates $\det$ and $\Delta$. The statements are the same statements, and only the writing is new. -->
 ### Topology
 
 <a href="articles_maths/the-topology-of-m2c.html">The Topology of $M_2(\mathbb{C})$</a>
@@ -8668,7 +8668,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <div id="m4c"></div>
 ## $M_4(\mathbb{C})$
 
-<!-- the same spine as $M_n(\mathbb{C})$, instantiated at $n=4$, together with the articles that exist only at this dimension: the Kronecker factorisation into $M_2\otimes M_2$, the gamma frame and the complexified Dirac algebra, the two graded halves and the Peirce $\mathfrak{su}_2$, the Pfaffian and the Klein quadric on the antisymmetric sector, the extraspecial group of the two-sided matrices. The entries marked NEW are planned and not yet written; each becomes an anchor line with its own comment when the article exists. -->
+<!-- the same spine as $M_n(\mathbb{C})$, instantiated at $n=4$, together with the articles that exist only at this dimension: the Kronecker factorisation into $M_2\otimes M_2$, the gamma frame and the complexified Dirac algebra, the two graded halves and the Peirce $\mathfrak{su}_2$, the Pfaffian and the Klein quadric on the antisymmetric subspace, the extraspecial group of the two-sided matrices. The entries marked NEW are planned and not yet written; each becomes an anchor line with its own comment when the article exists. -->
 
 ### Algebra
 
@@ -8748,7 +8748,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- the antisymmetric matrices as a six-dimensional Lie algebra isomorphic to $\mathfrak{so}(4)$ and to the two-forms on four-space, with the trace pairing negative definite and the Pfaffian as the square root of the determinant; the split into two three-dimensional ideals at order four, each a copy of $\mathfrak{sl}_2$, given by the self-dual and the anti-self-dual forms, commuting and orthogonal for the Killing form $8\operatorname{tr}(XY)$; the two ideals carrying the two independent invariants and the two angles; the axis-free frame, where they are the spans of the left and of the right multiplications by the three vector units; and the exponential onto $\mathrm{SO}(4,\mathbb{C})$. -->
 
 <a href="articles_maths/the-lie-algebra-gl4c-and-sl4c-of-m4c.html">The Lie Algebra $\mathfrak{gl}_4(\mathbb{C})$ and $\mathfrak{sl}_4(\mathbb{C})$ of $M_4(\mathbb{C})$</a>
-<!-- The algebra $M_4(\mathbb{C})$ is a Lie algebra under the commutator This article states the bracket, the centre and the derived algebra, the root space decomposition of $\mathfrak{sl}_4$, the Killing form, the five real forms with their maximal compact subalgebras and inertias, and the subalgebras that the frame and the antisymmetric sector provide. -->
+<!-- The algebra $M_4(\mathbb{C})$ is a Lie algebra under the commutator This article states the bracket, the centre and the derived algebra, the root space decomposition of $\mathfrak{sl}_4$, the Killing form, the five real forms with their maximal compact subalgebras and inertias, and the subalgebras that the frame and the antisymmetric subspace provide. -->
 
 <a href="articles_maths/the-derivation-commutator-and-its-anti-self-adjointness-for-the-trace-form-at-n-4.html">The Derivation $X\mapsto[A,X]$ and Its Anti-Self-Adjointness for the Trace Form at $n=4$</a>
 <!-- Every commutator map $\operatorname{ad}_A(X)=[A,X]$ is a derivation of $M_4(\mathbb{C})$, every derivation is of this form because the algebra is central simple, and the space of them is $\mathfrak{sl}_4$ of dimension $15$; the map is anti-self-adjoint for the trace form for every $A$ and anti-self-adjoint for the Hilbert–Schmidt form only when $A$ is anti-Hermitian, and the difference between the two statements is the involution, not the derivation. -->
@@ -8785,8 +8785,8 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-numerical-range-and-the-field-of-values-of-m4c.html">The Numerical Range and the Field of Values of $M_4(\mathbb{C})$</a>
 <!-- For $A\in M_4(\mathbb{C})$ the field of values, or numerical range, is the set The spectrum and the resolvent are *Spectral Theory and the Spectral Projectors of $M_4(\mathbb{C})$*; the singular values and the operator norm are *The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$* and *The Polar Decomposition of $M_4(\mathbb{C})$*; the Hermitian structure is *The Involution and the Hermitian Structure of $M_4(\mathbb{C})$*; the biquaternion matrix is *$M_4(\mathbb{C})$ Axis-Free Representation*;… -->
 
-<a href="articles_maths/the-antisymmetric-sector-the-pfaffian-and-the-klein-quadric-of-m4c.html">The Antisymmetric Sector, the Pfaffian and the Klein Quadric of $M_4(\mathbb{C})$</a>
-<!-- the antisymmetric sector $\mathfrak{so}(4,\mathbb{C})$ of dimension $6$; the Pfaffian $\mathrm{Pf}(A)=a_{12}a_{34}-a_{13}a_{24}+a_{14}a_{23}$ and the identity $\mathrm{Pf}(A)^2=\det A$; the invariance $\mathrm{Pf}(UAU^{\mathsf T})=\det(U)\mathrm{Pf}(A)$; the ranks $0,2,4$ of an antisymmetric matrix and the criterion $\operatorname{rank}A=2\iff\mathrm{Pf}(A)=0$; the Hodge star on $\Lambda^2\mathbb{C}^4$ with $*^2=I$ and the self-dual and anti-self-dual three-spaces; the Pfaffian quadric in $\mathbb{P}^5$, the Plücker relation and the Klein quadric $\operatorname{Gr}(2,4)$; the two rulings and their incidence; the two chiral conics $\mathbb{P}(\Lambda^2_\pm)\cap Q$. -->
+<a href="articles_maths/the-antisymmetric-subspace-the-pfaffian-and-the-klein-quadric-of-m4c.html">The antisymmetric subspace, the Pfaffian and the Klein Quadric of $M_4(\mathbb{C})$</a>
+<!-- the antisymmetric subspace $\mathfrak{so}(4,\mathbb{C})$ of dimension $6$; the Pfaffian $\mathrm{Pf}(A)=a_{12}a_{34}-a_{13}a_{24}+a_{14}a_{23}$ and the identity $\mathrm{Pf}(A)^2=\det A$; the invariance $\mathrm{Pf}(UAU^{\mathsf T})=\det(U)\mathrm{Pf}(A)$; the ranks $0,2,4$ of an antisymmetric matrix and the criterion $\operatorname{rank}A=2\iff\mathrm{Pf}(A)=0$; the Hodge star on $\Lambda^2\mathbb{C}^4$ with $*^2=I$ and the self-dual and anti-self-dual three-spaces; the Pfaffian quadric in $\mathbb{P}^5$, the Plücker relation and the Klein quadric $\operatorname{Gr}(2,4)$; the two rulings and their incidence; the two chiral conics $\mathbb{P}(\Lambda^2_\pm)\cap Q$. -->
 
 #### The Idempotents and the Peirce Decomposition
 
@@ -9065,7 +9065,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- the spectrum of an element of $V_1$ as three numbers; the discriminant of its cubic characteristic polynomial restricted to the carrier; the regular and the singular points; the eigenvalue coincidences that the copy can and cannot remove; the comparison with the generic element of the algebra, whose quartic has four roots; and the reading that inside the triplet the spectrum is the adjoint weight string up to an additive constant. -->
 
 <a href="articles_maths/the-spin-one-carrier-and-the-rank-strata-at-n-4.html">The Spin-One Carrier and the Rank Strata at $n=4$</a>
-<!-- the rank of an element of $V_1$ taking the values two and three; the traceless part having no rank-one element; the nilpotent triad of the copy, $J_+$, $J_-$ and their brackets; the Jordan type of each stratum; the comparison with the antisymmetric sector, where rank two is the Pfaffian stratum; and the reading that the triplet carries no invertible-to-singular dichotomy of the kind the centre has. -->
+<!-- the rank of an element of $V_1$ taking the values two and three; the traceless part having no rank-one element; the nilpotent triad of the copy, $J_+$, $J_-$ and their brackets; the Jordan type of each stratum; the comparison with the antisymmetric subspace, where rank two is the Pfaffian stratum; and the reading that the triplet carries no invertible-to-singular dichotomy of the kind the centre has. -->
 
 ###### The Spin-Two Carrier
 

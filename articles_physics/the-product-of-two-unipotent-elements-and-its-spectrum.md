@@ -18,7 +18,7 @@ with discriminant $\Delta=t(t+4)$, scalar part $Q_t=1+t/2$ and vector square $B^
 
 The two examples show two of the regular types. With $t=-1$ the product has eigenvalues $e^{\pm i\pi/3}$; with $t=1$ it has eigenvalues $(3\pm\sqrt5)/2$. The two values differ only in the pairing of the two nilpotent parts. The article also proves that every element of the norm-one group except $-e_t$ is a product of two non-trivial unipotent elements, and that every element of the group of invertibles is a central scalar times an element of the norm-one slice.
 
-The product law on the spectral-degenerate sector, which uses the pairing $s=\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}$, is *The Complete Polar Decomposition of an N-Regular Biquaternion*, §*The Group Law*; the spectral criterion, the characteristic polynomial and the cone are *The Spectrum of a Biquaternion*; the norm, the norm-one group and the matrix model are *The N-Regular Sector* and *$M_2(\mathbb{C})$ Pauli Representation*. The relation $t=-2s$ is the bridge between the two computations, and nothing of the cited articles is reproved here.
+The product law on the spectral-degenerate stratum, which uses the pairing $s=\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}$, is *The Complete Polar Decomposition of an N-Regular Biquaternion*, §*The Group Law*; the spectral criterion, the characteristic polynomial and the cone are *The Spectrum of a Biquaternion*; the norm, the norm-one group and the matrix model are *The N-regular stratum* and *$M_2(\mathbb{C})$ Pauli Representation*. The relation $t=-2s$ is the bridge between the two computations, and nothing of the cited articles is reproved here.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x\vec e_y=\vec e_z$, $\vec e_y\vec e_z=\vec e_x$, $\vec e_z\vec e_x=\vec e_y$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\imath\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The **quaternionic norm**, written $N$, is
 
@@ -353,7 +353,7 @@ $$
 \tilde Q_2=c\,U,\qquad c\in\mathbb{C}^{\times},\quad U=e_t+\vec\Pi_{\mathrm{nil}},\quad \vec\Pi_{\mathrm{nil}}^2=0,\quad\vec\Pi_{\mathrm{nil}}\neq0,
 $$
 
-by *The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements*, §*Definition and Characterisation*. For two such elements $\tilde Q_{2,i}=c_iU_i$,
+by *The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements*, §*Definition and Characterisation*. For two such elements $\tilde Q_{2,i}=c_iU_i$,
 
 $$
 \tilde Q_{2,1}\tilde Q_{2,2}=c_1c_2\,T,
@@ -436,11 +436,11 @@ So the shear set generates the group except at one point. The exception is the e
 
 ## The Material Slice
 
-The material part of this sector is read in [The N-Regular, Spectrally Degenerate Sector in the Material Sector: Mass at Rest](the-n-regular-spectrally-degenerate-sector-in-the-material-sector-mass-at-rest.html).
+The material part of this sector is read in [The N-Regular, spectrally degenerate stratum in the Material Sector: Mass at Rest](the-n-regular-spectrally-degenerate-stratum-in-the-material-sector-mass-at-rest.html).
 
 ## The Informational Slice
 
-The informational part of this sector is read in [The N-Regular, Spectrally Degenerate Sector in the Informational Sector: The Maximally Mixed State](the-n-regular-spectrally-degenerate-sector-in-the-informational-sector-the-maximally-mixed-state.html).
+The informational part of this sector is read in [The N-Regular, spectrally degenerate stratum in the Informational Sector: The Maximally Mixed State](the-n-regular-spectrally-degenerate-stratum-in-the-informational-sector-the-maximally-mixed-state.html).
 
 ## The Interpretations
 
@@ -478,15 +478,15 @@ Every element of the norm-one group except $-e_t$ is a product of two non-trivia
 
 ## Further Reading
 
-- [The N-Regular Sector](the-n-regular-sector.html), for the norm-one group, the matrix identification $\mathbb{B}^{\times}_1\cong SL_2(\mathbb{C})$ and the polar retraction.
+- [The N-regular stratum](../articles_maths/the-n-regular-stratum.html), for the norm-one group, the matrix identification $\mathbb{B}^{\times}_1\cong SL_2(\mathbb{C})$ and the polar retraction.
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the quaternionic norm, its zero locus and the two norm cases.
-- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for the unipotent elements, the scalar line and the Jordan part.
+- [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html), for the unipotent elements, the scalar line and the Jordan part.
 - [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the group law on the sector, the product formula $B^2=Q_{t1}^2Q_{t2}^2s(2-s)$ and the two roots $s=0$ and $s=2$.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the characteristic polynomial, the discriminant, the cone and the similarity classification.
-- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four sectors and the place of the defective elements in them.
+- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four strata and the place of the defective elements in them.
 - [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the nilpotents whose shift by $e_t$ these unipotents are, and their place in the null cone.
 - [$M_2(\mathbb{C})$ Pauli Representation](m2c-pauli-representation.html), for the matrix model, the basis images and the isomorphism $\mathbb{B}\cong M_2(\mathbb{C})$.
 - [The $M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for $\operatorname{Tr}\mathsf{M}_2(\tilde Q)=2Q_t$ and $\det\mathsf{M}_2(\tilde Q)=N(\tilde Q)$.
-- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html), for the pure nilpotents and the nilpotent stratum.
+- [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html), for the pure nilpotents and the nilpotent stratum.
 - [The Jordan Basis of a Spectrally Degenerate Biquaternion](the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html), for the defective elements, their Jordan form and their centraliser.
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra, the conjugation and the remarkable subspaces.

@@ -4,7 +4,7 @@
 
 **The names.** All four potency names are asserted: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$, and nilpotent $\Sigma_{00}$, the last with the non-zero nilpotents of $\vec e_x+\vec e_y$ and its multiples.
 
-The split-quaternion algebra carries two quadratic conditions on one element. The split-quaternion norm is $q\bar q=t^2-S$, and the square of the vector part is $S=\vec v^2=-q_x^2+q_y^2+q_z^2$. The first is multiplicative and detects zero divisors; the second is the spectral discriminant and detects repeated eigenvalues. The two conditions are different. Neither implies the other, and neither is a function of the other. This article compares them, proves their independence, identifies their zero sets and their intersection, and shows how the norm, the characteristic polynomial and the minimal polynomial form a chain of invariants with two, four and six types. The spectral theory itself is *Spectral Regularity and Degeneracy in the Split-Quaternion Algebra*; the four combinations are *The Four Sectors of the Split-Quaternion Algebra*.
+The split-quaternion algebra carries two quadratic conditions on one element. The split-quaternion norm is $q\bar q=t^2-S$, and the square of the vector part is $S=\vec v^2=-q_x^2+q_y^2+q_z^2$. The first is multiplicative and detects zero divisors; the second is the spectral discriminant and detects repeated eigenvalues. The two conditions are different. Neither implies the other, and neither is a function of the other. This article compares them, proves their independence, identifies their zero sets and their intersection, and shows how the norm, the characteristic polynomial and the minimal polynomial form a chain of invariants with two, four and six types. The spectral theory itself is *Spectral Regularity and Degeneracy in the Split-Quaternion Algebra*; the four combinations are *The four strata of the Split-Quaternion Algebra*.
 
 **Notation.** A general element is $q=t+\vec v$, with $t\in\mathbb R$ and $\vec v=q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$. The basis is $e_t=1,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x^2=-e_t$, $\vec e_y^2=\vec e_z^2=+e_t$ and $\vec e_x\vec e_y=\vec e_z$. Conjugation is $\bar q=t-\vec v$, and
 
@@ -75,7 +75,7 @@ so $q^2=0$ exactly when $t^2+S=0$ and $t\vec v=0$. If $\vec v\neq0$ this gives $
 
 *Proof.* The gradients of $t^2-S$ and $S$ are displayed above. The gradient of $t^2-S$ vanishes only at the origin, so $\mathcal Z$ is smooth off the origin; the gradient of $S$ vanishes exactly when $\vec v=0$, so $\mathcal C$ is smooth off the scalar line and singular along it. Both have dimension $3$. The intersection is one equation $q_x^2=q_y^2+q_z^2$ in $V$, with non-zero gradient off the origin, so it has dimension $2$. On $N_V\setminus\{0\}$ we have $t=0$, and the two gradients are $(0,2q_x,-2q_y,-2q_z)$ and $(0,-2q_x,2q_y,2q_z)$, which are opposite; hence the tangent planes coincide.
 
-The intersection is not the origin, so the cones are not disjoint. They meet along the whole nilpotent cone, a two-dimensional subset of $\mathbb R^4$. The complement of their union is the open dense set $\Sigma_{11}$ of *The Four Sectors of the Split-Quaternion Algebra*; the union has empty interior, because it is a finite union of zero sets of non-zero polynomials.
+The intersection is not the origin, so the cones are not disjoint. They meet along the whole nilpotent cone, a two-dimensional subset of $\mathbb R^4$. The complement of their union is the open dense set $\Sigma_{11}$ of *The four strata of the Split-Quaternion Algebra*; the union has empty interior, because it is a finite union of zero sets of non-zero polynomials.
 
 ## Zero Divisors with Non-Zero Trace
 
@@ -122,11 +122,11 @@ $$
 \Sigma_{00}=\{t^2=S,\ S=0\}.
 $$
 
-The index $i$ records the norm: $i=1$ on the complement of $\mathcal Z$, $i=0$ on $\mathcal Z$. The index $j$ records the spectrum: $j=1$ on the complement of $\mathcal C$, $j=0$ on $\mathcal C$. The four sectors are studied in *The Four Sectors of the Split-Quaternion Algebra*.
+The index $i$ records the norm: $i=1$ on the complement of $\mathcal Z$, $i=0$ on $\mathcal Z$. The index $j$ records the spectrum: $j=1$ on the complement of $\mathcal C$, $j=0$ on $\mathcal C$. The four strata are studied in *The four strata of the Split-Quaternion Algebra*.
 
 **Theorem (the chain).** The norm, the reduced characteristic polynomial and the minimal polynomial give, respectively, two, four and six degeneration types. The chain is strict.
 
-*Proof.* The norm is either zero or non-zero, giving two types. The reduced characteristic polynomial is $p_q(\lambda)=(\lambda-t)^2-S$; its coefficient $-2t$ determines $t$, and its constant term $t^2-S$ then determines $S$, so it determines the signs of $S$ and of $t^2-S$, that is the sector. The four sectors are non-empty: $2+\vec e_x\in\Sigma_{11}$, $1+\vec e_x+\vec e_y\in\Sigma_{10}$, $1+\vec e_y\in\Sigma_{01}$ and $\vec e_x+\vec e_y\in\Sigma_{00}$; so there are four types. The minimal polynomial refines the sectors as follows.
+*Proof.* The norm is either zero or non-zero, giving two types. The reduced characteristic polynomial is $p_q(\lambda)=(\lambda-t)^2-S$; its coefficient $-2t$ determines $t$, and its constant term $t^2-S$ then determines $S$, so it determines the signs of $S$ and of $t^2-S$, that is the sector. The four strata are non-empty: $2+\vec e_x\in\Sigma_{11}$, $1+\vec e_x+\vec e_y\in\Sigma_{10}$, $1+\vec e_y\in\Sigma_{01}$ and $\vec e_x+\vec e_y\in\Sigma_{00}$; so there are four types. The minimal polynomial refines the sectors as follows.
 
 | stratum | condition | minimal polynomial | characteristic polynomial | Jordan type over $\mathbb C$ |
 |---|---|---|---|---|
@@ -139,7 +139,7 @@ The index $i$ records the norm: $i=1$ on the complement of $\mathcal Z$, $i=0$ o
 
 The rows are distinct, so the minimal polynomial separates six strata. The count is of types. The chain is strict: $2<4<6$.
 
-**Corollary (what each invariant forgets).** The norm separates units from zero divisors but not the four sectors; the characteristic polynomial separates the four sectors but not the defect; the minimal polynomial separates all six strata. The norm cuts across the chain, with zero set $\Sigma_{01}\cup\Sigma_{00}$ and non-zero set $\Sigma_{11}\cup\Sigma_{10}$.
+**Corollary (what each invariant forgets).** The norm separates units from zero divisors but not the four strata; the characteristic polynomial separates the four strata but not the defect; the minimal polynomial separates all six strata. The norm cuts across the chain, with zero set $\Sigma_{01}\cup\Sigma_{00}$ and non-zero set $\Sigma_{11}\cup\Sigma_{10}$.
 
 *Proof.* This follows from the table.
 
@@ -149,7 +149,7 @@ The norm $t^2-S$ and the spectral form $S$ are independent: $1+\vec e_y$ has nor
 
 On $\mathcal Z$ with $t\neq0$, the element is semisimple and spectrally regular, with eigenvalues $0$ and $2t$ and $q=2t e$, where $e=q/(2t)$ is an idempotent. On $\mathcal C$, an element is invertible exactly when $t\neq0$; an invertible element is defective exactly when $\vec v\neq0$, and the scalar units are semisimple.
 
-The norm, the characteristic polynomial and the minimal polynomial form a strict chain of two, four and six types: the norm separates units from zero divisors, the characteristic polynomial separates the four sectors, and the minimal polynomial separates the six strata.
+The norm, the characteristic polynomial and the minimal polynomial form a strict chain of two, four and six types: the norm separates units from zero divisors, the characteristic polynomial separates the four strata, and the minimal polynomial separates the six strata.
 
 ## Summary of Notation
 
@@ -171,7 +171,7 @@ The norm, the characteristic polynomial and the minimal polynomial form a strict
 ## Further Reading
 
 - [Spectral Regularity and Degeneracy in the Split-Quaternion Algebra](spectral-regularity-and-degeneracy-in-the-split-quaternion-algebra.html), for the spectral polynomials, the spectral cone and the defective stratum.
-- [The Four Sectors of the Split-Quaternion Algebra](the-four-sectors-of-the-split-quaternion-algebra.html), for the definitions, the non-emptiness and the dimensions of the sectors.
+- [The four strata of the Split-Quaternion Algebra](the-four-strata-of-the-split-quaternion-algebra.html), for the definitions, the non-emptiness and the dimensions of the sectors.
 - [Split-Quaternion Norm and Invertibility](split-quaternion-norm-and-invertibility.html), for the norm, its isotropy and the zero divisors.
 - [Split-Quaternion Zero Divisors](split-quaternion-zero-divisors.html), for the zero-divisor cone, the minimal ideals and the nilpotents.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the complex analogue, where the two cones are both complex.

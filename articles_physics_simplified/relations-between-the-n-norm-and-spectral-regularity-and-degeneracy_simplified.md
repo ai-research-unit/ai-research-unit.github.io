@@ -5,7 +5,7 @@
 
 **Claim.** Two quadratic conditions — $N\neq0$ (the quaternionic norm, so the element is invertible) and $B^{2}\neq0$ (the square of the vector part, so the two eigenvalues are distinct) — cut the algebra into four regimes $\Sigma_{11}$, $\Sigma_{10}$, $\Sigma_{01}$, $\Sigma_{00}$, and these are exactly the four degeneration patterns a quadratic can show, since the characteristic polynomial is $p_{\tilde Q}(X)=X^{2}-2Q_tX+N$ with discriminant $-4B^{2}$: the norm is the constant term and the vector square is the discriminant.
 
-**The potency names.** One per regime, in the order of the sectors $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$: **apotent**, **scaled idempotent**, **scaled unipotent**, **nilpotent**.
+**The potency names.** One per regime, in the order of the strata $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$: **apotent**, **scaled idempotent**, **scaled unipotent**, **nilpotent**.
 
 ## The Load-Bearing Ideas
 

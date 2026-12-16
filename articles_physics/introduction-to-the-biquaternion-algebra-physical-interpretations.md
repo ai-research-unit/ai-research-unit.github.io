@@ -197,26 +197,26 @@ The headings are the menu's headings, not this category's. Where a menu section 
 #### Algebra with the N Norm
 
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html)
-- [The N-Regular Sector](../articles_maths/the-n-regular-sector.html)
-- [The N-Degenerate Sector](../articles_maths/the-n-degenerate-sector.html)
+- [The N-regular stratum](../articles_maths/the-n-regular-stratum.html)
+- [The N-degenerate stratum](../articles_maths/the-n-degenerate-stratum.html)
 - [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html)
 - [The Polar Decomposition of an N-Degenerate Biquaternion](../articles_maths/the-polar-decomposition-of-an-n-degenerate-biquaternion.html)
 
 #### The Spectral Strata and the N Norm
 
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html)
-- [The N-Regular, Spectrally Regular Sector: Apotent Elements](../articles_maths/the-n-regular-spectrally-regular-sector-apotent-elements.html)
-- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](../articles_maths/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html)
-- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](../articles_maths/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html)
-- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](../articles_maths/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html)
+- [The N-Regular, spectrally regular stratum: Apotent Elements](../articles_maths/the-n-regular-spectrally-regular-stratum-apotent-elements.html)
+- [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](../articles_maths/the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html)
+- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](../articles_maths/the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html)
+- [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](../articles_maths/the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html)
 - [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](../articles_maths/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html)
 - [The Product of Two Unipotent Elements and Its Spectrum](../articles_maths/the-product-of-two-unipotent-elements-and-its-spectrum.html)
 
 #### Algebra with the K Norm
 
 - [Kr-Regularity and Degeneracy in the Biquaternion Algebra](../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html)
-- [The Kr-Regular Sector](../articles_maths/the-kr-regular-sector.html)
-- [The Kr-Degenerate Sector](../articles_maths/the-kr-degenerate-sector.html)
+- [The Kr-regular stratum](../articles_maths/the-kr-regular-stratum.html)
+- [The Kr-degenerate stratum](../articles_maths/the-kr-degenerate-stratum.html)
 
 #### Remarkable Subspaces and the Forms
 
@@ -263,13 +263,13 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [$M_4(\mathbb{C})$ Pauli Representation : Operators](../articles_maths/m4c-pauli-representation-operators.html)
 - [$M_2(\mathbb{C})$ Pauli Representation : Operators](../articles_maths/m2c-pauli-representation-operators.html)
 
-##### Operators on the Four Sectors
+##### Operators on the four strata
 
-- [Introduction to the Operators on the Four Sectors](../articles_maths/introduction-to-the-operators-on-the-four-sectors.html)
-- [One-Sided Operators on the N-Regular Sector](../articles_maths/one-sided-operators-on-the-n-regular-sector.html)
-- [Two-Sided Operators on the N-Regular Sector](../articles_maths/two-sided-operators-on-the-n-regular-sector.html)
-- [One-Sided Operators on the N-Degenerate Sector](../articles_maths/one-sided-operators-on-the-n-degenerate-sector.html)
-- [Two-Sided Operators on the N-Degenerate Sector](../articles_maths/two-sided-operators-on-the-n-degenerate-sector.html)
+- [Introduction to the Operators on the four strata](../articles_maths/introduction-to-the-operators-on-the-four-strata.html)
+- [One-Sided Operators on the N-regular stratum](../articles_maths/one-sided-operators-on-the-n-regular-stratum.html)
+- [Two-Sided Operators on the N-regular stratum](../articles_maths/two-sided-operators-on-the-n-regular-stratum.html)
+- [One-Sided Operators on the N-degenerate stratum](../articles_maths/one-sided-operators-on-the-n-degenerate-stratum.html)
+- [Two-Sided Operators on the N-degenerate stratum](../articles_maths/two-sided-operators-on-the-n-degenerate-stratum.html)
 
 ### Topology
 
@@ -290,7 +290,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [Biquaternion Analysis](../articles_maths/biquaternion-analysis.html)
 - [The First-Order Root of the Biquaternion D'Alembertian](../articles_maths/the-first-order-root-of-the-biquaternion-d-alembertian.html)
 - [Biquaternion Regular Functions](../articles_maths/biquaternion-regular-functions.html)
-- [The Two-Sided Derivative over the Biquaternion Algebra: Rank-One Gradients, the Complex Eikonal and the Linear Sector](../articles_maths/the-two-sided-derivative-over-the-biquaternion-algebra.html)
+- [The Two-Sided Derivative over the Biquaternion Algebra: Rank-One Gradients, the Complex Eikonal and the linear part](../articles_maths/the-two-sided-derivative-over-the-biquaternion-algebra.html)
 - [Fueter Theory for Biquaternions](../articles_maths/fueter-theory-for-biquaternions.html)
 - [Biquaternion Integration](../articles_maths/biquaternion-integration.html)
 - [Remarkable Subspaces and the Analysis](../articles_maths/remarkable-subspaces-and-the-analysis.html)
@@ -318,8 +318,8 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Cartan Hermitian Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html)
 - [Relations between the Complete Polar Decomposition and Eigenbasis of an N-Regular Biquaternion](../articles_maths/relations-between-the-complete-polar-decomposition-and-eigenbasis-of-an-n-regular-biquaternion.html)
 - [Worked Examples of the Complete Polar Decomposition in the Eigenbasis of an N-Regular Biquaternion](../articles_maths/worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-an-n-regular-biquaternion.html)
-- [One-Sided Operators on the N-Regular Sector](../articles_maths/one-sided-operators-on-the-n-regular-sector.html)
-- [Two-Sided Operators on the N-Regular Sector](../articles_maths/two-sided-operators-on-the-n-regular-sector.html)
+- [One-Sided Operators on the N-regular stratum](../articles_maths/one-sided-operators-on-the-n-regular-stratum.html)
+- [Two-Sided Operators on the N-regular stratum](../articles_maths/two-sided-operators-on-the-n-regular-stratum.html)
 
 ### Geometry
 
@@ -339,7 +339,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [Introduction to the Spin-Zero Centre Subspace](../articles_maths/the-spin-zero-centre-subspace.html)
 - [The Spin-Zero Centre Subspace and N Norm Regularity](../articles_maths/the-spin-zero-centre-subspace-and-n-norm-regularity.html)
 - [The Spin-Zero Centre Subspace and Spectral Regularity](../articles_maths/the-spin-zero-centre-subspace-and-spectral-regularity.html)
-- [The Spin-Zero Centre Subspace and the Sectors of N and Spectral Regularity](../articles_maths/the-spin-zero-centre-subspace-and-the-sectors-of-n-and-spectral-regularity.html)
+- [The Spin-Zero Centre Subspace and the strata of N and Spectral Regularity](../articles_maths/the-spin-zero-centre-subspace-and-the-strata-of-n-and-spectral-regularity.html)
 
 ##### The Spin-Half Spaces
 
@@ -347,14 +347,14 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Three Levels of the Spin-Half Carrier](../articles_maths/the-three-levels-of-the-spin-half-carrier.html)
 - [The Spin-Half Biquaternion Space and N Norm Regularity](../articles_maths/the-spin-half-biquaternion-space-and-n-norm-regularity.html)
 - [The Spin-Half Biquaternion Space and Spectral Regularity](../articles_maths/the-spin-half-biquaternion-space-and-spectral-regularity.html)
-- [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity](../articles_maths/the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity.html)
+- [The Spin-Half Biquaternion Space and the strata of N and Spectral Regularity](../articles_maths/the-spin-half-biquaternion-space-and-the-strata-of-n-and-spectral-regularity.html)
 
 ##### The Spin-One Anti-Hermitian Subspace
 
 - [Introduction to the Spin-One Anti-Hermitian Subspace](../articles_maths/the-spin-one-anti-hermitian-subspace.html)
 - [The Spin-One Anti-Hermitian Subspace and N Norm Regularity](../articles_maths/the-spin-one-anti-hermitian-subspace-and-n-norm-regularity.html)
 - [The Spin-One Anti-Hermitian Subspace and Spectral Regularity](../articles_maths/the-spin-one-anti-hermitian-subspace-and-spectral-regularity.html)
-- [The Spin-One Anti-Hermitian Subspace and the Sectors of N and Spectral Regularity](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-sectors-of-n-and-spectral-regularity.html)
+- [The Spin-One Anti-Hermitian Subspace and the strata of N and Spectral Regularity](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-strata-of-n-and-spectral-regularity.html)
 
 #### Fractal Geometry
 

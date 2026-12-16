@@ -30,7 +30,7 @@ it is.
    warning, not a number. This corner is untouched because it is the one limit that does not live in the scalar
    sector.
 
-3. **The case's coefficient has three sectors.** $\operatorname{tr}H^{2}$ from the scalars,
+3. **The case's coefficient has three strata.** $\operatorname{tr}H^{2}$ from the scalars,
    $3g_{4}^{4}\sum_{a}w_{a}^{2}$ from the connections, and $-4\sum_{i}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}})^{4}$
    from the four Dirac fields — all over $64\pi^{2}$.
 

@@ -18,7 +18,7 @@ $$
 
 Why there are two counts of the fermions. A species is one object with a mass; a field is one chirality. Nine species have a mass and two slots each, and three neutrinos have no mass and one filled slot each, so the slots are twenty-four and the filled ones are twenty-one. Colour multiplies the six quark species by three and leaves the leptons alone, which raises the filled count from twenty-one to forty-five. A reader who says "twelve species" and a reader who says "forty-five fields" are both right.
 
-**The standing.** The content is an input. Nothing here selects it; the selection is the subject of [The Standard Model: Content, Quantum Numbers and the Nineteen Parameters](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html), and the parts of it the corpus can and cannot reach are the subject of [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-sector-of-the-biquaternions-is-u2.html). What this article does is fix the letters the twenty-three companions use.
+**The standing.** The content is an input. Nothing here selects it; the selection is the subject of [The Standard Model: Content, Quantum Numbers and the Nineteen Parameters](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html), and the parts of it the corpus can and cannot reach are the subject of [The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-subalgebra-of-the-biquaternions-is-u2.html). What this article does is fix the letters the twenty-three companions use.
 
 ## The Gauge Fields
 

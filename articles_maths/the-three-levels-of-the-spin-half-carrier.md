@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** The plane of this article lies in the scaled idempotent sector $\Sigma_{01}$: $B^{2}=-\digamma_{\mathrm{scl}}^{2}/4$ on it, and every element of it is a non-zero multiple of a projector.
+**The names.** The plane of this article lies in the scaled idempotent stratum $\Sigma_{01}$: $B^{2}=-\digamma_{\mathrm{scl}}^{2}/4$ on it, and every element of it is a non-zero multiple of a projector.
 
 The carrier of spin $\tfrac12$ is read at three levels, and they are the levels of one chain: a plane, the closure of that plane, and the sum of two copies of the closure. The conventions of this section give each level a name, and the article fixes them.
 
@@ -35,7 +35,7 @@ $X\mapsto uXu^{-1}$, which on $G$ reads $X\mapsto uXu^{*}$.
 
 **The particular-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
 
-## The Two Predicates and the Four Sectors
+## The Two Predicates and the four strata
 
 **Definition (the norm and the square of the vector part).** For $\tilde Q=Q_te_t+\vec Q$,
 
@@ -60,9 +60,9 @@ and substituting $N=Q_t^{2}+B^{2}$ gives $4Q_t^{2}-4Q_t^{2}-4B^{2}$.
 
 **Corollary (the spectral predicate is the coincidence of the eigenvalues).** $B^{2}(\tilde Q)=0$ exactly when the two eigenvalues coincide.
 
-**Definition (the two predicates and the four sectors).** An element is **norm-regular** when $N(\tilde Q)\neq0$ and **spectrally regular** when
+**Definition (the two predicates and the four strata).** An element is **norm-regular** when $N(\tilde Q)\neq0$ and **spectrally regular** when
 $B^{2}(\tilde Q)\neq0$. The zero loci are the **null cone** $\mathcal N=\{N=0\}$ and the **spectral-degenerate cone** $\mathcal S=\{B^{2}=0\}$. For
-$i,j\in\{0,1\}$ the sector $\Sigma_{ij}$ is the set of elements with $N\neq0$ if $i=1$, and with $B^{2}\neq0$ if $j=1$.
+$i,j\in\{0,1\}$ the stratum $\Sigma_{ij}$ is the set of elements with $N\neq0$ if $i=1$, and with $B^{2}\neq0$ if $j=1$.
 
 | sector | conditions | name |
 |---|---|---|
@@ -173,7 +173,7 @@ $\Sigma_{11}$ or in $\Sigma_{10}$.
 
 *Proof.* An invertible element has $N\neq0$, and a unit element has $N=1$; the norm of every element of the plane vanishes.
 
-### The Sector $\Sigma_{01}$ of the Plane
+### The stratum $\Sigma_{01}$ of the Plane
 
 **Theorem.** The punctured plane lies in the sector:
 
@@ -186,7 +186,7 @@ $$
 **Corollary (the spectrum of a plane element).** For $\lambda\neq0$ the spectrum is $\{0,\lambda\}$, with distinct eigenvalues, and the eigenvector of the
 eigenvalue $\lambda$ is the element itself, since $\tilde\Pi_{\mathrm{id},+}^{2}=\tilde\Pi_{\mathrm{id},+}$.
 
-### The Sector $\Sigma_{00}$ of the Plane
+### The stratum $\Sigma_{00}$ of the Plane
 
 **Theorem.** $\Sigma(\vec u_{\mathrm r})\cap\Sigma_{00}=\{0\}$, and the origin is the only point of the plane at which the second predicate fails.
 
@@ -227,7 +227,7 @@ So the ideal meets $\Sigma_{01}$ where $\alpha\neq0$ and $\Sigma_{00}$ where $\a
 *Proof.* The ideal is $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ and the norm is multiplicative, so the norm vanishes. The spectrum of $Y$ is $\{0,2Q_t(Y)\}$ by the
 quadratic relation $Y^{2}-2Q_t(Y)Y+N(Y)e_t=0$ together with $N(Y)=0$, so the difference of the two eigenvalues is $-2Q_t(Y)$ and $B^{2}=-Q_t^{2}$.
 
-### The Sector $\Sigma_{01}$ of the Ideal
+### The stratum $\Sigma_{01}$ of the Ideal
 
 **Theorem.** The intersection is the ideal minus a real plane:
 
@@ -237,7 +237,7 @@ $$
 
 *Proof.* On the ideal the first index is zero and the second is decided by $Q_t$, which is nonzero exactly when $\alpha\neq0$.
 
-### The Sector $\Sigma_{00}$ of the Ideal
+### The stratum $\Sigma_{00}$ of the Ideal
 
 **Theorem (the doubly degenerate part of the ideal is a real plane).**
 
@@ -296,7 +296,7 @@ the second is the vanishing of $B^{2}$. Neither is a function of the other, and 
 *Proof.* The first index is $N=2B(X_+,X_-)$ by the theorem above and the second is $B^{2}$ by definition; the witnesses below supply one element of
 each sector.
 
-### The Sector $\Sigma_{11}$
+### The stratum $\Sigma_{11}$
 
 **Theorem.** The intersection is
 
@@ -311,7 +311,7 @@ real dimension is $8$.
 
 **Witness.** $X=e_t+2\vec e_x$ has $N=5$ and $B^{2}=4$.
 
-### The Sector $\Sigma_{10}$
+### The stratum $\Sigma_{10}$
 
 **Theorem.** The intersection is
 
@@ -326,7 +326,7 @@ the criterion of the spectral predicate.
 
 **Witness.** $X=e_t=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}$ has $N=1$ and $B^{2}=0$, and its two parts pair to $\tfrac12$.
 
-### The Sector $\Sigma_{01}$ of an Element
+### The stratum $\Sigma_{01}$ of an Element
 
 **Theorem.** The intersection is the null cone without its apex:
 
@@ -340,7 +340,7 @@ of real dimension $6$. It contains the punctured plane of each ideal and the two
 
 **Witness.** $X=\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ has $N=0$ and $B^{2}=-\tfrac14$.
 
-### The Sector $\Sigma_{00}$ of an Element
+### The stratum $\Sigma_{00}$ of an Element
 
 **Theorem.** The intersection is the nilpotent cone:
 
@@ -419,7 +419,7 @@ $\Sigma_{01}$ is carried to $\Sigma_{00}$. The sector of an algebra element is n
 
 **Theorem (the conjugation carries one axis to another).** Let $u$ be a unitary element with $\operatorname{Ad}_u(\vec u_{\mathrm r})=\vec u_{\mathrm r}'$. Then
 $\operatorname{Ad}_u$ carries $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$ to $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r}')$, the plane to the plane, each ideal to the
-corresponding ideal, and each of the four sectors to itself.
+corresponding ideal, and each of the four strata to itself.
 
 *Proof.* The conjugation by a unitary element is an automorphism of the algebra; it carries $\vec u_{\mathrm r}$ to $\vec u_{\mathrm r}'$ and hence
 the idempotent to the idempotent, a complex line to a complex line and a left ideal to a left ideal. Both predicates are invariant: the norm is
@@ -464,7 +464,7 @@ $\cos\tfrac{\theta}{2}e_t+\sin\tfrac{\theta}{2}\vec u_{\mathrm r}$, which return
 
 The sector question has one answer on the plane and on the ideal and another on the pair. The plane and the ideal are null, so an element of the plane lies in
 $\Sigma_{01}$ away from the origin and in $\Sigma_{00}$ at it, and the doubly degenerate part of the ideal is the real plane
-$\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$ of square-zero elements. An algebra element lies in any of the four sectors, because its norm is the pairing of its two
+$\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$ of square-zero elements. An algebra element lies in any of the four strata, because its norm is the pairing of its two
 parts, $N(X)=2B(X_+,X_-)$, so the first index asks whether the parts pair and the second whether $B^{2}$ survives; the witnesses are
 $e_t+2\vec e_x$, $e_t$, $\tilde\Pi_{\mathrm{id},+}$ and $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$.
 
@@ -487,7 +487,7 @@ the norm and not $B^{2}$, so it moves elements between sectors.
 | $\Sigma_{ij}$ | the sector with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
 | $\vec u_{\mathrm r}$, $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ | a unit real axis and an oriented orthonormal pair completing it |
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ | the idempotents of the axis |
-| $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ | the plane, the carrier, real dimension $2$; the letter takes the axis as argument, while a sector $\Sigma_{ij}$ takes subscripts |
+| $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$ | the plane, the carrier, real dimension $2$; the letter takes the axis as argument, while a stratum $\Sigma_{ij}$ takes subscripts |
 | $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})$ | the minimal left ideals, real dimension $4$ |
 | $\mathbb{B}=S_+\oplus S_-$ | the algebra with its splitting, real dimension $8$ |
 | $\tilde S_k=\tfrac12 i\vec e_k$ | the spin generators, $\vec u_{\mathrm r}\cdot\vec S=\tfrac12 i\vec u_{\mathrm r}$ |
@@ -504,17 +504,17 @@ splittings.
 the ideals, and the pairing of the two halves.
 - [The Spin-Half Biquaternion Space and Spectral Regularity](the-spin-half-biquaternion-space-and-spectral-regularity.html), for the spectrum $\{0,\lambda\}$
 of the plane and the degenerate plane inside an ideal.
-- [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity.html),
+- [The Spin-Half Biquaternion Space and the strata of N and Spectral Regularity](the-spin-half-biquaternion-space-and-the-strata-of-n-and-spectral-regularity.html),
 for the four intersections of the algebra with the sectors, with their dimensions.
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the definition of
 spin as a maximal weight, the two identities from which the spectra are read, and the double cover.
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html),
-for the two predicates, the four sectors and the strata.
+for the two predicates, the four strata and the strata.
 - [Introduction to the Spin-Zero Centre Subspace](the-spin-zero-centre-subspace.html), for the carrier of spin $0$ and the degenerate case of the
 same construction.
 - [Introduction to the Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html), for the carrier of spin $1$ and the closure in
 the anti-Hermitian space.
-- [The Spin-Zero Centre Subspace and the Sectors of N and Spectral Regularity](the-spin-zero-centre-subspace-and-the-sectors-of-n-and-spectral-regularity.html),
+- [The Spin-Zero Centre Subspace and the strata of N and Spectral Regularity](the-spin-zero-centre-subspace-and-the-strata-of-n-and-spectral-regularity.html),
 for the sector count at the smallest carrier.
-- [The Spin-One Anti-Hermitian Subspace and the Sectors of N and Spectral Regularity](the-spin-one-anti-hermitian-subspace-and-the-sectors-of-n-and-spectral-regularity.html),
+- [The Spin-One Anti-Hermitian Subspace and the strata of N and Spectral Regularity](the-spin-one-anti-hermitian-subspace-and-the-strata-of-n-and-spectral-regularity.html),
 for the sector count at the largest of the three carriers.

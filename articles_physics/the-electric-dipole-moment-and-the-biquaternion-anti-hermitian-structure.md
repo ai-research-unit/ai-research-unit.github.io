@@ -310,9 +310,9 @@ so that the two coefficients are the form factors at zero momentum transfer, mul
 - **The $\theta$ parameter.** Quantum chromodynamics admits a CP-odd topological term
 
     $$
-    \theta\,\frac{\alpha_s}{16\pi}\,\epsilon_{\imath\jmath\rho\sigma}G_{a\imath\jmath}G_{a\rho\sigma}
+    \theta\,\frac{\alpha_s}{16\pi}\,\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}G_{a\imath\jmath}G_{a\rho\sigma}
     \;=\;\theta\,\frac{g_s^{2}}{32\pi^{2}}\,G_{a\imath\jmath}\tilde{G}_{a\imath\jmath},
-    \qquad \tilde{G}_{a\imath\jmath}=\tfrac12\epsilon_{\imath\jmath\rho\sigma}G_{a\rho\sigma},
+    \qquad \tilde{G}_{a\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}G_{a\rho\sigma},
     $$
 
     whose contribution to the neutron EDM is of order $d_n/e\sim\theta\times2.46\times10^{16}$; the bound on $d_n$ forces $|\theta|\lesssim10^{-10}$. The $\theta$ parameter belongs to the corpus's general connection apparatus and is not developed here; the fermion-sector statement is that the EDM is where the $\theta$ problem is measured.

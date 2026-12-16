@@ -155,7 +155,7 @@ The terms the category cannot write, with the reason for each. The distinction b
 - **The scalar's $\Xi^{6}$ and $|\Xi|^{6}$.** Dimension six.
 
 **The one term that is neither.** $F\tilde F$ is gauge invariant, Lorentz invariant and dimension four, so the group
-does not forbid it. It is a total derivative, $\partial_\imath(\epsilon_{\imath\jmath\rho\sigma}A_\jmath F_{\rho\sigma})$, so it
+does not forbid it. It is a total derivative, $\sum_\imath\partial_\imath(\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_\jmath F_{\rho\sigma})$, so it
 contributes nothing to the equations of motion in a topologically trivial sector. Its coefficient is the $\theta$
 angle, which the projection omits, and the omission is recorded rather than denied; the corpus states the same
 omission in [The Electromagnetic Projection](the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html).

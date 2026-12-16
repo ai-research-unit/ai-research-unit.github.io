@@ -327,14 +327,14 @@ both values are non-zero by definiteness, and their product cannot be zero. No c
 
 **The obstruction is not the failure of commutativity, and the examples say so.** The quaternions are not commutative, and $q\mapsto q\bar q$ is definite and multiplicative, because they have no zero divisors. The dual numbers $\mathbb{C}[\varepsilon]/(\varepsilon^{2})$ are commutative, and they admit no definite multiplicative function, since $g(\varepsilon)^{2}=g(\varepsilon^{2})=g(0)=0$ forces $g(\varepsilon)=0$ on a non-zero element. The obstruction is the zero divisor.
 
-The four sectors. The quaternionic norm is multiplicative and not definite: it is complex-valued and vanishes on the whole zero-divisor cone. The Hermitian norm is definite and not multiplicative. The plain norm is neither: it is complex-valued, indefinite, and $P(\vec e_x\vec e_y)=-1$ while $P(\vec e_x)P(\vec e_y)=1$. The Krein norm is neither: it is real and indefinite, and $\mathrm{Kr}(e_t+\vec e_x)=0$ while $(e_t+\vec e_x)^{2}=2\vec e_x$ has value $-4$. The two-by-two table is therefore
+The four strata. The quaternionic norm is multiplicative and not definite: it is complex-valued and vanishes on the whole zero-divisor cone. The Hermitian norm is definite and not multiplicative. The plain norm is neither: it is complex-valued, indefinite, and $P(\vec e_x\vec e_y)=-1$ while $P(\vec e_x)P(\vec e_y)=1$. The Krein norm is neither: it is real and indefinite, and $\mathrm{Kr}(e_t+\vec e_x)=0$ while $(e_t+\vec e_x)^{2}=2\vec e_x$ has value $-4$. The two-by-two table is therefore
 
 | | definite | not definite |
 |---|---|---|
 | **multiplicative** | empty | $N$ |
 | **not multiplicative** | $H$ | $P$ and $\mathrm{Kr}$ |
 
-The empty sector is the proposition. The other three sectors are the two single-property survivors and the pair that keeps neither.
+The empty sector is the proposition. The other three strata are the two single-property survivors and the pair that keeps neither.
 
 The Hurwitz comparison. In $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$ and $\mathbb{O}$ the norm form is definite and multiplicative at once, because there are no zero divisors, and the two senses of *norm* coincide. In $\mathbb{B}$ the complexification creates zero divisors, and the quaternion norm complexifies to $N$, which keeps multiplicativity and loses definiteness, while the Euclidean norm of the coefficient space is the square root of $H$, which keeps definiteness and loses multiplicativity. The split is the failure of $\mathbb{B}$ to be a normed division algebra, and the zero divisors are its mechanism.
 

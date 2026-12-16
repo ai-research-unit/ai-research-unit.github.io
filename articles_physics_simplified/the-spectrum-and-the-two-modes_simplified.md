@@ -89,7 +89,7 @@ The cone contains units: on it the quaternionic norm is the square of the scalar
 
 ### 6. Object and reading: norm and spectrum are independent
 
-The four sectors of the two conditions make the independence explicit, with $\langle\cdot\rangle_{\natural}$ the quaternionic norm:
+The four strata of the two conditions make the independence explicit, with $\langle\cdot\rangle_{\natural}$ the quaternionic norm:
 
 | Sector | $\langle\cdot\rangle_{\natural}$ | $B^{2}$ | Description |
 |---|---|---|---|
@@ -123,7 +123,7 @@ Two readings of these numbers: the eigenvalue is a complex frequency, and in the
 2. $B^{2}\neq0$ is equivalent to distinct eigenvalues, semisimplicity and diagonalisability, while $B^{2}=0$ is the cone on which the eigenvalues coalesce; the condition is preserved by multiplication in neither direction.
 3. Off the cone the root $\vec Z=-i\vec Q/B$ gives unique Lagrange idempotents and a four-corner eigenbasis diagonalising both actions, attached to the direction of the vector part rather than to the element.
 4. The centraliser is $\mathbb{C}[\tilde Q]$ off the centre, the semisimple–nilpotent split is unique, and on the cone the norm is $Q_t^{2}$, the basis becomes a Jordan pair, and the exponential truncates with no frequency.
-5. Norm and spectrum are independent — four sectors $\Sigma_{11}$, $\Sigma_{10}$, $\Sigma_{01}$, $\Sigma_{00}$ — reality of the eigenvalues is a sector sign, and the Hermitian sector admits only diabolic degeneracies with their linear response.
+5. Norm and spectrum are independent — four strata $\Sigma_{11}$, $\Sigma_{10}$, $\Sigma_{01}$, $\Sigma_{00}$ — reality of the eigenvalues is a sector sign, and the Hermitian sector admits only diabolic degeneracies with their linear response.
 
 ## One-Sentence Version
 
@@ -133,7 +133,7 @@ One equation $(\eta-Q_t)^{2}+B^{2}=0$ carries the whole spectrum, and its discri
 
 - The worked cases table of eight elements, the Peirce multiplication table and the label table, the detailed similarity classification, the readings I.5.f to I.5.i as separate sections, the Summary of Notation and Further Reading.
 
-Kept: the criterion with its matrix-free proof and conjugate product; the characteristic polynomial, eigenvalue identities, Cayley–Hamilton inverse and eigenspaces as right ideals; the two-branch table with its four equivalences and both non-multiplicativity witnesses; the minimal-polynomial separation; the operator forms with $J^{2}=-\mathrm{id}$ and $\mathrm{ad}^{3}=-4B^{2}\mathrm{ad}$; the root, the Lagrange idempotents, the eigenspace dimensions and the two diagonal forms; the reciprocal rescaling; the direction-versus-element reading with $a\tilde Q+be_t$; the centraliser trichotomy and nonderogatory statement; the semisimple–nilpotent split; the cone with all three dimensions, three strata, $N=Q_t^{2}$, the inverse, the flag, the Jordan blocks and the truncated exponential; the four-sector table; the sector sign table with both physical cases and the complex-$B$ caveat; the diabolic/exceptional contrast with the $\sqrt{\epsilon}$ law and its direction caveat; the frame-blindness with its parameter count and two-class statement on the cone; the copy-blindness; and both readings with the $iB$ half-gap and the multiplicity-two caution.
+Kept: the criterion with its matrix-free proof and conjugate product; the characteristic polynomial, eigenvalue identities, Cayley–Hamilton inverse and eigenspaces as right ideals; the two-branch table with its four equivalences and both non-multiplicativity witnesses; the minimal-polynomial separation; the operator forms with $J^{2}=-\mathrm{id}$ and $\mathrm{ad}^{3}=-4B^{2}\mathrm{ad}$; the root, the Lagrange idempotents, the eigenspace dimensions and the two diagonal forms; the reciprocal rescaling; the direction-versus-element reading with $a\tilde Q+be_t$; the centraliser trichotomy and nonderogatory statement; the semisimple–nilpotent split; the cone with all three dimensions, three strata, $N=Q_t^{2}$, the inverse, the flag, the Jordan blocks and the truncated exponential; the four-stratum table; the sector sign table with both physical cases and the complex-$B$ caveat; the diabolic/exceptional contrast with the $\sqrt{\epsilon}$ law and its direction caveat; the frame-blindness with its parameter count and two-class statement on the cone; the copy-blindness; and both readings with the $iB$ half-gap and the multiplicity-two caution.
 
 *The residual names printed above — the Peirce basis, the minimal left ideals, the bispinor and the $2+2$ — are a reading of these results in the older coordinates: they are an example of a basis and not part of the argument, and nothing above depends on them.*
 

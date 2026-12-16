@@ -513,7 +513,7 @@ $$
 \mathcal S=\Sigma_{10}\sqcup\Sigma_{00},\qquad \Sigma_{10}=\{Q_t\neq0\},\qquad \Sigma_{00}=\{Q_t=0\},\qquad \langle\tilde Q\rangle_{\natural}=Q_t^2\ \text{on}\ \mathcal S .
 $$
 
-The four sectors of the two conditions make the independence explicit.
+The four strata of the two conditions make the independence explicit.
 
 | sector | $\langle\cdot\rangle_{\natural}$ | $B^2$ | description |
 | --- | --- | --- | --- |
@@ -624,7 +624,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 | $\mathcal{J}(\tilde Q)$ | the Jordan basis $(\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-},\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-})$ |
 | $\mathcal S=\{B^2=0\}$ | the spectral-degenerate cone |
 | $\mathcal S_{\mathrm{s}},\mathcal S_{\mathrm{n}},\mathcal S_{\mathrm{u}}$ | the scalar, nilpotent and unipotent strata |
-| $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ | the four sectors of $(\langle\cdot\rangle_{\natural},B^2)$ |
+| $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ | the four strata of $(\langle\cdot\rangle_{\natural},B^2)$ |
 | $C(\tilde Q)$ | the centraliser |
 | $\tilde Q_s$, $\vec\Pi_{\mathrm{nil}}$ | the semisimple and nilpotent parts |
 | $J_2(Q_t)$ | the Jordan block $\begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}$ |

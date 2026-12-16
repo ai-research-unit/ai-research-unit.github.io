@@ -14,7 +14,7 @@ $$
 \qquad
 \delta(\breve Q)^{2}=(Q_+-Q_-)^{2}=4Q_\blacktriangledown^{2}.
 $$
-The first is the reduced norm; it is multiplicative, vanishes on the two hyperplanes $Q_+=0$ and $Q_-=0$, whose nonzero points are the zero divisors, and decides invertibility. The second is the square of the eigenvalue difference, the discriminant of the characteristic polynomial; it vanishes on the scalar line $Q_+=Q_-$ and decides whether the two eigenvalues can be told apart. This article compares the two, proves that the conditions are independent, shows that the zero divisors are spectrally regular and that the punctured scalar line is norm-regular and spectrally degenerate, identifies the origin as doubly degenerate, and records the chain of invariants. The spectral criterion is *Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra*; the four combinations are *The Four Sectors of the Reduced Biquaternion Algebra*.
+The first is the reduced norm; it is multiplicative, vanishes on the two hyperplanes $Q_+=0$ and $Q_-=0$, whose nonzero points are the zero divisors, and decides invertibility. The second is the square of the eigenvalue difference, the discriminant of the characteristic polynomial; it vanishes on the scalar line $Q_+=Q_-$ and decides whether the two eigenvalues can be told apart. This article compares the two, proves that the conditions are independent, shows that the zero divisors are spectrally regular and that the punctured scalar line is norm-regular and spectrally degenerate, identifies the origin as doubly degenerate, and records the chain of invariants. The spectral criterion is *Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra*; the four combinations are *The four strata of the Reduced Biquaternion Algebra*.
 
 **Notation.** The element is $\breve Q=Q_\blacktriangle+jQ_\blacktriangledown$ with $j^{2}=+1$, $ij=ji$ and $i^{2}=-1$; $\Pi_\pm=\tfrac12(1\pm j)$; $Q_\pm=Q_\blacktriangle\pm Q_\blacktriangledown$; and $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$. The reduced norm and the unit criterion are *Norm and Invertibility in the Algebra of the Reduced Biquaternions*; the zero divisors are *Zero Divisors of the Algebra of the Reduced Biquaternions*; the spectrum and the spectral decomposition are *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*.
 
@@ -81,7 +81,7 @@ $$
 
 *Proof.* If $Q_+=Q_-$, then $Q_+Q_-=Q_+^{2}$; it vanishes only when $Q_+=0$, hence also $Q_-=0$. The origin lies in both sets.
 
-**Remark (the geometric form of independence).** In idempotent coordinates the norm-zero set is the union of the two coordinate axes and the spectral-degenerate set is the diagonal; the diagonal meets each axis only at the origin. The four sectors are the four regions cut by these three lines, and the two conditions are transverse at their only common point.
+**Remark (the geometric form of independence).** In idempotent coordinates the norm-zero set is the union of the two coordinate axes and the spectral-degenerate set is the diagonal; the diagonal meets each axis only at the origin. The four strata are the four regions cut by these three lines, and the two conditions are transverse at their only common point.
 
 ## The Zero Divisors Are Spectrally Regular
 
@@ -121,7 +121,7 @@ $$
 \sigma_0(\breve Q)=
 \begin{cases}1,&\delta(\breve Q)\neq0,\\0,&\delta(\breve Q)=0.\end{cases}
 $$
-Then the four sectors are
+Then the four strata are
 $$
 \Sigma_{ij}=\{\breve Q:\nu_0(\breve Q)=i,\ \sigma_0(\breve Q)=j\},
 \qquad i,j\in\{0,1\}.
@@ -137,10 +137,10 @@ and the types are counted in the table.
 |---|---|---|
 | reduced norm | $\nu=Q_+Q_-$ | $2$: $\nu\neq0$ (units) and $\nu=0$ (zero divisors and origin) |
 | eigenvalue difference | $\delta=Q_+-Q_-$ | $2$: $\delta\neq0$ (regular) and $\delta=0$ (degenerate) |
-| pair | $(\nu,\delta)$ | $4$: the four sectors |
+| pair | $(\nu,\delta)$ | $4$: the four strata |
 | element | $(Q_+,Q_-)$ | continuum: all values |
 
-*Proof.* The element determines $\nu$ and $\delta$ by their definitions, and the pair determines the two binary invariants. The four combinations of the binary invariants are the four sectors, and all four occur by the witness table of §*Independence of the Two Conditions*. The element has two complex degrees of freedom, so it is not determined by the two invariants; the pair $(\nu,\delta)$ determines the trace only up to sign, since $(Q_++Q_-)^{2}=\delta^{2}+4\nu$.
+*Proof.* The element determines $\nu$ and $\delta$ by their definitions, and the pair determines the two binary invariants. The four combinations of the binary invariants are the four strata, and all four occur by the witness table of §*Independence of the Two Conditions*. The element has two complex degrees of freedom, so it is not determined by the two invariants; the pair $(\nu,\delta)$ determines the trace only up to sign, since $(Q_++Q_-)^{2}=\delta^{2}+4\nu$.
 
 **Corollary (the characteristic polynomial reads the chain).** The characteristic polynomial is
 $$
@@ -148,7 +148,7 @@ p_{\breve Q}(X)=X^{2}-(Q_++Q_-)X+\nu(\breve Q),
 $$
 of discriminant $\Delta(\breve Q)=\delta(\breve Q)^{2}$. The constant term is the reduced norm, the discriminant is the square of the eigenvalue difference, and twice the scalar part is the coefficient that the pair $(\nu,\delta)$ retains only up to sign.
 
-**Remark (the minimal polynomial does not refine the chain).** The minimal polynomial is $X-Q_+$ on the scalar line $\Sigma_{10}\cup\Sigma_{00}$ and $(X-Q_+)(X-Q_-)$ on its complement $\Sigma_{11}\cup\Sigma_{01}$. It therefore separates two types, not four, and it does not split any sector. This is the effect of semisimplicity: the biquaternion algebra refines the four sectors into six strata by the minimal polynomial, because its scalar line splits into a scalar and a Jordan part and its origin splits into the origin and the nonzero nilpotents (*Relations between the N Norm and Spectral Regularity and Degeneracy*, §*The Chain of Invariants*). In the reduced algebra those defective parts are empty.
+**Remark (the minimal polynomial does not refine the chain).** The minimal polynomial is $X-Q_+$ on the scalar line $\Sigma_{10}\cup\Sigma_{00}$ and $(X-Q_+)(X-Q_-)$ on its complement $\Sigma_{11}\cup\Sigma_{01}$. It therefore separates two types, not four, and it does not split any sector. This is the effect of semisimplicity: the biquaternion algebra refines the four strata into six strata by the minimal polynomial, because its scalar line splits into a scalar and a Jordan part and its origin splits into the origin and the nonzero nilpotents (*Relations between the N Norm and Spectral Regularity and Degeneracy*, §*The Chain of Invariants*). In the reduced algebra those defective parts are empty.
 
 **Remark (the chain is not multiplicative).** The reduced norm is multiplicative, but the sector is not. The group of invertibles $\Sigma_{11}\cup\Sigma_{10}$ is closed under multiplication. In $\Sigma_{01}$, $\Pi_+^{2}=\Pi_+$ stays in the sector while $\Pi_+\Pi_-=0$ falls in $\Sigma_{00}$. Two elements of $\Sigma_{11}$ can multiply into $\Sigma_{10}$:
 $$
@@ -168,7 +168,7 @@ The first is multiplicative, vanishes on the two hyperplanes $Q_+=0$ and $Q_-=0$
 
 The conditions are independent: all four combinations occur, and the two zero sets meet only at the origin. The zero divisors $\Sigma_{01}$ are spectrally regular, with spectrum $\{0,\lambda\}$, $\lambda\neq0$, and a two-term decomposition with one zero eigenvalue. The punctured scalar line $\Sigma_{10}$ is norm-regular and spectrally degenerate, with reduced norm $Q_+^{2}\neq0$, spectrum $\{Q_+\}$ and linear minimal polynomial. The origin $\Sigma_{00}$ is doubly degenerate and is the only element in both zero sets.
 
-The chain runs from the element to $(\nu,\delta)$, then to the binary pair $(\nu_0,\sigma_0)$, which is the sector. The pair forgets the sign of the trace, and the minimal polynomial separates only two types, not four: every element is semisimple, so the defective strata of the biquaternion algebra are absent. The chain is not multiplicative; the four sectors are studied in *The Four Sectors of the Reduced Biquaternion Algebra*.
+The chain runs from the element to $(\nu,\delta)$, then to the binary pair $(\nu_0,\sigma_0)$, which is the sector. The pair forgets the sign of the trace, and the minimal polynomial separates only two types, not four: every element is semisimple, so the defective strata of the biquaternion algebra are absent. The chain is not multiplicative; the four strata are studied in *The four strata of the Reduced Biquaternion Algebra*.
 
 ## Summary of Notation
 
@@ -188,7 +188,7 @@ The chain runs from the element to $(\nu,\delta)$, then to the binary pair $(\nu
 ## Further Reading
 
 - [Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra](spectral-regularity-and-degeneracy-in-the-reduced-biquaternion-algebra.html), for the spectral criterion, the eigenspaces and the scalar stratum.
-- [The Four Sectors of the Reduced Biquaternion Algebra](the-four-sectors-of-the-reduced-biquaternion-algebra.html), for the four sectors, their dimensions and their closures.
+- [The four strata of the Reduced Biquaternion Algebra](the-four-strata-of-the-reduced-biquaternion-algebra.html), for the four strata, their dimensions and their closures.
 - [Norm and Invertibility in the Algebra of the Reduced Biquaternions](norm-and-invertibility-in-the-algebra-of-the-reduced-biquaternions.html), for the reduced norm and the unit criterion.
 - [Zero Divisors of the Algebra of the Reduced Biquaternions](zero-divisors-of-the-algebra-of-the-reduced-biquaternions.html), for the two punctured idempotent lines.
 - [Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion](eigenvalue-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html), for the spectrum and the spectral decomposition.

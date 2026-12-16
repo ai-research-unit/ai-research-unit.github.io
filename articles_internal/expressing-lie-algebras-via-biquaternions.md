@@ -497,6 +497,6 @@ In the third sense the algebra is the set of endomorphisms of its own carrier. T
 - [The Adjoint Action of a Lie Algebra](../articles_maths/the-adjoint-action-of-a-lie-algebra.html), for $\operatorname{ad}$, its kernel and its image.
 - [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html), for the exponential, the subgroups and the spin cover.
 - [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html), for the Lorentz algebra in the corpus's own coordinates.
-- [Coda: $n=2$ and the Biquaternion Algebra](../articles_maths/coda-n-2-and-the-biquaternion-algebra.html), for the dimensions and signatures of the four sectors.
+- [Coda: $n=2$ and the Biquaternion Algebra](../articles_maths/coda-n-2-and-the-biquaternion-algebra.html), for the dimensions and signatures of the four strata.
 - [The Exponential and the Lie Group of $M_4(\mathbb{C})$](../articles_maths/the-exponential-and-the-lie-group-of-m4c.html), for the algebras of size four that the arrays over $\mathbb{B}$ become.
 - [The Clifford Algebra as a Lie Algebra](../articles_maths/the-clifford-algebra-as-a-lie-algebra.html), for the same brackets read in the Clifford language.

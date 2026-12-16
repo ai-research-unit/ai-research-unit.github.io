@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
+**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
 
 **The question.** On the centre of $M_2(\mathbb{C})$, what is the determinant, where does it vanish, and is the whole centre N-regular?
 
@@ -10,7 +10,7 @@
 
 **What the article proves.** In this order. That $\det(\lambda\mathrm I_2)=\lambda^2$ and that the null locus on the centre is the origin alone. That every non-zero central element is invertible with a central inverse. That the real part of the determinant is an indefinite form of inertia $(1,1)$ with isotropic lines $\mathbb{R}(\mathrm I_2\pm i\mathrm I_2)$, on which the determinant is $\pm2i$. That the polar form on the centre is $\lambda\mu$ and is nondegenerate. The comparison with the other two carriers.
 
-**What the article does not do.** It does not treat spectral regularity on the centre, which is [The Spin-Zero Centre Subspace and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-spectral-regularity-in-m2c.html); it does not treat the sectors, which is [The Spin-Zero Centre Subspace and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html).
+**What the article does not do.** It does not treat spectral regularity on the centre, which is [The Spin-Zero Centre Subspace and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-spectral-regularity-in-m2c.html); it does not treat the sectors, which is [The Spin-Zero Centre Subspace and the strata of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-strata-of-n-and-spectral-regularity-in-m2c.html).
 
 **Conventions.** $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$, so $Q_t=\tfrac12\operatorname{tr}A$ and $N(\tilde Q)=\det A$. The centre is $\mathbb{C}\mathrm I_2$; a central element is written $\lambda\mathrm I_2$ with $\lambda=a+ib$ real $a,b$. The predicate is $\det A\neq0$ for N-regular and $\det A=0$ for N-degenerate.
 

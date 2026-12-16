@@ -160,7 +160,7 @@ Thirty-eight of the sixty are the four parents' charts. That number is the answe
 - *The Lagrangian and the Skyrme Model*, *The Lagrangian and the Axion*, *The Chiral Theory and the Lagrangian* — the other three scalars.
 - *The Lagrangian and Quantum Chromodynamics* — the transcription, with colour flagged as input.
 - *The Lagrangian and the Rarita–Schwinger Equation* — the action named and not derived, and the only article of its kind.
-- *What a Group Can Accept* — the same boundary stated sector by sector; its "no action" for the strong sector is about the gluon, and the chiral scalars are the other half of the picture.
+- *What a Group Can Accept* — the same boundary stated stratum by stratum; its "no action" for the strong sector is about the gluon, and the chiral scalars are the other half of the picture.
 - *Electroweak Theory in the Biquaternion Framework: The U(2) Reach and the Chiral Wall*, and *Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$: The Colour Wall, Restated* — the two exclusions in their own words.
 - `articles_internal/internal-note-on-the-electroweak-interaction-in-the-corpus.md`, §*Three Spins in One Force* — the three-spin reading of one sector.
 - `articles_internal/internal-note-on-the-strong-interaction-in-the-corpus.md`, §*Three Spins in One Part* — the same for the other.

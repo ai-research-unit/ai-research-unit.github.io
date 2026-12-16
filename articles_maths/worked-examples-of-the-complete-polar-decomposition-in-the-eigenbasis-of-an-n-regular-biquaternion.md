@@ -10,7 +10,7 @@ The numbering is the one of that article: cases $1$ to $8$ off the wall, cases $
 
 ## The Spectral Setup
 
-On the N-regular, spectrally regular sector $N\neq0$ and $B^2\neq0$. The eigenvalues are distinct and nonzero,
+On the N-regular, spectrally regular stratum $N\neq0$ and $B^2\neq0$. The eigenvalues are distinct and nonzero,
 
 $$
 \lambda_\pm=Q_t\pm iB,

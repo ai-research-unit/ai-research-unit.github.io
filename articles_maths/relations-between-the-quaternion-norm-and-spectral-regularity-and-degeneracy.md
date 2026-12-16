@@ -2,11 +2,11 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{11}$ apotent and $\Sigma_{10}$ scaled unipotent. The idempotent name is not asserted, $\Sigma_{01}$ being empty, and the nilpotent name is the trivial one, $\Sigma_{00}=\{0\}$.
+**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{11}$ apotent and $\Sigma_{10}$ scaled unipotent. The idempotent name is not asserted, $\Sigma_{01}$ being empty, and the nilpotent name is the trivial one, $\Sigma_{00}=\{0\}$.
 
 Two quadratic conditions single out the spectral behaviour of a quaternion. The first is the quaternion norm $|\tilde q|^2=\tilde q\tilde q^{\natural}=q_t^2+|\vec q|^2$, which is multiplicative and positive definite. The second is the squared length $|\vec q|^2$ of the vector part, which is the discriminant of the eigenvalue problem. This article compares the two forms, proves that they are independent, identifies the sectors they cut in $\mathbb H$, and shows that the real axis minus the origin is precisely the set where norm regularity and spectral degeneracy coexist. The origin is the only doubly degenerate point, and the norm-degenerate set is $\{0\}$, which contains no zero divisor.
 
-The algebra is [Quaternion Algebra](quaternion-algebra.html); the norm and invertibility are [Norm and Invertibility in the Quaternion Algebra](norm-and-invertibility-in-the-quaternion-algebra.html); the spectral criterion is [Spectral Regularity and Degeneracy in the Quaternion Algebra](spectral-regularity-and-degeneracy-in-the-quaternion-algebra.html); the sectors are [The Three Sectors of the Quaternion Algebra](the-three-sectors-of-the-quaternion-algebra.html); the comparison of the eight algebras is [Comparison of the Algebras](comparison-of-the-algebras.html).
+The algebra is [Quaternion Algebra](quaternion-algebra.html); the norm and invertibility are [Norm and Invertibility in the Quaternion Algebra](norm-and-invertibility-in-the-quaternion-algebra.html); the spectral criterion is [Spectral Regularity and Degeneracy in the Quaternion Algebra](spectral-regularity-and-degeneracy-in-the-quaternion-algebra.html); the sectors are [The three strata of the Quaternion Algebra](the-three-strata-of-the-quaternion-algebra.html); the comparison of the eight algebras is [Comparison of the Algebras](comparison-of-the-algebras.html).
 
 **Notation.** $\tilde q=q_t+\vec q=q_t e_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$, $\vec q^2=-|\vec q|^2e_t$, $\tilde q^{\natural}=q_t-\vec q$, $\langle\tilde q\rangle_{\natural}=q_t^2+|\vec q|^2$, $|\tilde q|=\sqrt{\langle\tilde q\rangle_{\natural}}$, $s=|\vec q|$.
 
@@ -117,15 +117,15 @@ The failure of the reverse implication is exactly $\Sigma_{10}=\mathbb R^\times$
 
 **The invariants.** The norm $|\tilde q|^2$ decides invertibility; the spectral form $s^2$ decides the separation of the eigenvalues; the scalar part $q_t$ locates the centre of the spectrum and separates the positive and negative components of $\Sigma_{10}$. The pair $(q_t,s)$ gives the spectrum $q_t\pm is$ and the polar angle.
 
-**Corollary (the four sectors).** The truth values of the two conditions partition $\mathbb H$ into
+**Corollary (the four strata).** The truth values of the two conditions partition $\mathbb H$ into
 $$\Sigma_{11}=\mathbb H\setminus\mathbb R,\qquad \Sigma_{10}=\mathbb R^\times,\qquad \Sigma_{01}=\varnothing,\qquad \Sigma_{00}=\{0\}.$$
-The partition, its dimensions and its closures are the subject of [The Three Sectors of the Quaternion Algebra](the-three-sectors-of-the-quaternion-algebra.html).
+The partition, its dimensions and its closures are the subject of [The three strata of the Quaternion Algebra](the-three-strata-of-the-quaternion-algebra.html).
 
 ## Summary
 
 The quaternion norm $q_t^2+s^2$ and the spectral form $s^2$ are independent quadratic forms: neither is proportional to the other, and neither determines the other. The norm is positive definite with radical $\{0\}$; the spectral form is positive semidefinite of rank three with radical the real axis. Hence the norm-degenerate set is $\{0\}$ and the spectral-degenerate set is $\mathbb R$, with $\{0\}\subsetneq\mathbb R$. The real axis minus the origin is exactly the set of norm-regular, spectrally degenerate elements; these are the nonzero real scalars, all units and all semisimple. The origin is the only doubly degenerate point, the only non-invertible and the only element of the norm-degenerate set, which contains no zero divisor.
 
-Among the eight, $\mathbb H$ is the only noncommutative division algebra with both forms positive definite. The sector $\Sigma_{01}$ is empty for $\mathbb R,\mathbb C,\mathbb{C}_{\mathrm{dln}},\mathbb H$ and nonempty for $\mathbb{C}_{\mathrm{spl}},\mathbb{H}_{\mathrm{spl}},\mathbb B$. The chain
+Among the eight, $\mathbb H$ is the only noncommutative division algebra with both forms positive definite. The stratum $\Sigma_{01}$ is empty for $\mathbb R,\mathbb C,\mathbb{C}_{\mathrm{dln}},\mathbb H$ and nonempty for $\mathbb{C}_{\mathrm{spl}},\mathbb{H}_{\mathrm{spl}},\mathbb B$. The chain
 $$\tilde q=0\iff|\tilde q|^2=0\implies s^2=0\iff\tilde q\in\mathbb R$$
 has one strict implication, whose failure is $\mathbb R^\times$.
 
@@ -149,8 +149,8 @@ has one strict implication, whose failure is $\mathbb R^\times$.
 - [Quaternion Algebra](quaternion-algebra.html), for the multiplication and the scalar–vector decomposition.
 - [Norm and Invertibility in the Quaternion Algebra](norm-and-invertibility-in-the-quaternion-algebra.html), for the norm, its multiplicativity and the group of invertibles.
 - [Spectral Regularity and Degeneracy in the Quaternion Algebra](spectral-regularity-and-degeneracy-in-the-quaternion-algebra.html), for the spectral criterion and the minimal polynomial.
-- [The Three Sectors of the Quaternion Algebra](the-three-sectors-of-the-quaternion-algebra.html), for the partition, dimensions and closures.
+- [The three strata of the Quaternion Algebra](the-three-strata-of-the-quaternion-algebra.html), for the partition, dimensions and closures.
 - [Comparison of Norms and Invertibility](comparison-of-norms-and-invertibility.html), for the norms and inertias of the eight algebras.
 - [Comparison of the Algebras](comparison-of-the-algebras.html), for the master table of the eight.
-- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the biquaternion norm, its null cone and the four sectors.
+- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the biquaternion norm, its null cone and the four strata.
 - [Split-Quaternion Norm and Invertibility](split-quaternion-norm-and-invertibility.html), for the indefinite norm and its null cone.

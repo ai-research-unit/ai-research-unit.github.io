@@ -29,7 +29,7 @@ A second objection is that the three readings are standard. A conjugation is a c
 
 The letters. The argument is $\tilde X$. The parameters are $\tilde Q$ and $\tilde P$; the second parameter of a two-sided operator is written $\tilde P$ when the two are unrelated and $\tilde Q^{*}$ when the pair is Hermitian. The operators are $L_{\tilde Q}$, $R_{\tilde Q}$, $T_{\tilde Q,\tilde P}$, and the Hermitian pair is abbreviated $\mathrm{Sd}_{\tilde Q}=T_{\tilde Q,\tilde Q^{*}}$. The sets are $\operatorname{End}_L(\mathbb{B})$, $\operatorname{End}_R(\mathbb{B})$, $\operatorname{End}_{LR}(\mathbb{B})$ and $\operatorname{End}_{LR*}(\mathbb{B})$, abbreviated $L(\mathbb{B})$, $R(\mathbb{B})$ and so on where a set is used in an identity. The prime is the commutant. The swap of the two slots is $\sigma$, the quaternion conjugation is $\natural$, and the Hermitian conjugation is $*$. The four adjoints carry the marks $\approx$, $\natural$, $*$ and $\natural*$. The conventions are *Operator Family Conventions* and *Operator and Calculus Conventions*; this entry uses them and defines none of them.
 
-Boundaries. The algebra and its centre are *Introduction to the Algebra of Biquaternions*; the ambient operator space is *The Endomorphisms of the Biquaternion Algebra*; the four forms and the four norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the idempotents and the corner decomposition are *The Square Roots of One and the Idempotents of the Biquaternion Algebra*, *The Peirce Decomposition* and *Special Element and Peirce Conventions*; the sectors $\Sigma_{\varepsilon\varsigma_{\mathrm{sct}}}$ are *The Spectral Strata*; the matrix models are the three representation articles. No topology, no derivative and no dynamics appear.
+Boundaries. The algebra and its centre are *Introduction to the Algebra of Biquaternions*; the ambient operator space is *The Endomorphisms of the Biquaternion Algebra*; the four forms and the four norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the idempotents and the corner decomposition are *The Square Roots of One and the Idempotents of the Biquaternion Algebra*, *The Peirce Decomposition* and *Special Element and Peirce Conventions*; the strata $\Sigma_{\varepsilon\varsigma_{\mathrm{sct}}}$ are *The Spectral Strata*; the matrix models are the three representation articles. No topology, no derivative and no dynamics appear.
 
 **The display is cited, not built.** The one display here that names the idempotents and the nilpotents is read through the passage stated once in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); the list of operators is not a derivation of that family.
 
@@ -45,8 +45,8 @@ Boundaries. The algebra and its centre are *Introduction to the Algebra of Biqua
 | the four adjoints, the five families, the self-adjointness table, the sector criterion and the failure of the four non-Hermitian families | [Adjoint Pair of $L$ and $R$ Operators](../articles_maths/adjoint-pair-of-l-and-r-operators.html) |
 | the Hermitian pair as two equations on one unknown, the transposition of the right member, the one-side pair and its second-order closure | [The Hermitian Pair of Operators Acting on One Side](../articles_maths/the-hermitian-pair-of-operators-acting-on-one-side.html) |
 | the real cone $\mathrm{Hp}_{\tilde Q}$, its multiplicativity, its spectrum $\eta_i\bar\eta_j$, its image $CO_{+}(1,3)$ | [The Hermitian Pair of Operators Acting on Two Sides](../articles_maths/the-hermitian-pair-of-operators-acting-on-two-sides.html) |
-| the three operators of the polar word, the doubling rule, the four-sector table of rank, spectrum, Jordan type and image | [Introduction to the Operators on the Four Sectors](../articles_maths/introduction-to-the-operators-on-the-four-sectors.html) |
-| the case-by-case computation of the eight sectors, one one-sided and one two-sided for each | [One-Sided Operators on the N-Regular Sector](../articles_maths/one-sided-operators-on-the-n-regular-sector.html) and its seven companions |
+| the three operators of the polar word, the doubling rule, the four-stratum table of rank, spectrum, Jordan type and image | [Introduction to the Operators on the four strata](../articles_maths/introduction-to-the-operators-on-the-four-strata.html) |
+| the case-by-case computation of the eight sectors, one one-sided and one two-sided for each | [One-Sided Operators on the N-regular stratum](../articles_maths/one-sided-operators-on-the-n-regular-stratum.html) and its seven companions |
 | the pair $(A,B)$ of matrices, the Kronecker display $B^{\mathsf T}\otimes A$, the rank formula, the composition and the inverse | [$M_2(\mathbb{C})$ Pauli Representation : Operators](../articles_maths/m2c-pauli-representation-operators.html) |
 | the sixteen products as a basis, the length theorem, the coefficient matrix and its rank | [The Two-Sided Operators Method to Build $M_4(\mathbb{C})$](../articles_maths/the-two-sided-operators-method-to-build-m4c.html) and [The Coefficient Matrix of a Two-Sided Operator: A Worked Computation](../articles_maths/the-coefficient-matrix-of-a-two-sided-operator-a-worked-computation.html) |
 | the operator basis of the idempotent frame and the sixteen matrix units of the operator space | [The Operators of the Peirce Decomposition of $M_4(\mathbb{C})$](../articles_maths/the-operators-of-the-peirce-decomposition-of-m4c.html) |
@@ -78,7 +78,7 @@ The Hermitian pair. $\mathrm{Hp}_{\tilde Q}=T_{\tilde Q,\tilde Q^{*}}$ is multip
 
 The matrix image. In the two-dimensional model a two-sided operator is the single Kronecker product $B^{\mathsf T}\otimes A$; the second slot enters transposed because the opposite algebra is the transposed one; the spectrum is the pairwise product of the two slot spectra; and the swap of the slots is the flip of the two factors.
 
-The regimes. On the four sectors the operators have rank $4$ with a doubled spectrum, rank $4$ with a Jordan block, rank $2$, and rank $2$ with a square-zero image; the two-sided operator replaces $\eta_i$ by $\eta_i\bar\eta_j$ and drops to rank $1$ on the cone.
+The regimes. On the four strata the operators have rank $4$ with a doubled spectrum, rank $4$ with a Jordan block, rank $2$, and rank $2$ with a square-zero image; the two-sided operator replaces $\eta_i$ by $\eta_i\bar\eta_j$ and drops to rank $1$ on the cone.
 
 ## The Ambient Space
 
@@ -426,7 +426,7 @@ The singularity and the image. The pair is singular exactly on the zero-divisor 
 
 ## The Sectors of an Operator
 
-The four sectors of an element. The two invariants are the algebraic norm $N=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+B^{2}$ and the square of the vector part $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$. They are independent, so the algebra splits into four cells,
+The four strata of an element. The two invariants are the algebraic norm $N=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+B^{2}$ and the square of the vector part $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$. They are independent, so the algebra splits into four cells,
 
 $$
 \Sigma_{11}=\{N\neq0,\ B^{2}\neq0\},\quad
@@ -494,7 +494,7 @@ $$
 
 has rank one and image the single line $\mathbb{C}\tilde\Pi_{\mathrm{id}}$ on the cone.
 
-The warrant. On the sector $\Sigma_{01}$ the element is $\tilde\Pi_{\mathrm{id}}$ itself, the rank is one by the table of §*The Sectors of an Operator*, and the image is the line spanned by the idempotent. The square of the operator is itself, $T_{\tilde\Pi_{\mathrm{id}},\tilde\Pi_{\mathrm{id}}}^{2}=T_{\tilde\Pi_{\mathrm{id}}^{2},\tilde\Pi_{\mathrm{id}}^{2}}=T_{\tilde\Pi_{\mathrm{id}},\tilde\Pi_{\mathrm{id}}}$, so it is a projection of the operator space onto a one-dimensional image.
+The warrant. On the stratum $\Sigma_{01}$ the element is $\tilde\Pi_{\mathrm{id}}$ itself, the rank is one by the table of §*The Sectors of an Operator*, and the image is the line spanned by the idempotent. The square of the operator is itself, $T_{\tilde\Pi_{\mathrm{id}},\tilde\Pi_{\mathrm{id}}}^{2}=T_{\tilde\Pi_{\mathrm{id}}^{2},\tilde\Pi_{\mathrm{id}}^{2}}=T_{\tilde\Pi_{\mathrm{id}},\tilde\Pi_{\mathrm{id}}}$, so it is a projection of the operator space onto a one-dimensional image.
 
 The reading. A measurement of a sharp effect collapses the algebra to a single ray, and the collapse is a rank drop from four to one. The two outcomes of a complete measurement give two such operators, and their sum
 
@@ -668,7 +668,7 @@ One operator, three tasks. A change of frame when the second slot holds the inve
 | the length | $\ell(F)$ | $\operatorname{rank}c(F)\in\{0,1,2,3,4\}$ |
 | the algebraic norm | $N=\langle\tilde Q\rangle_{\natural}$ | $Q_t^{2}+B^{2}$ |
 | the vector form | $B^{2}$ | $Q_x^{2}+Q_y^{2}+Q_z^{2}$ |
-| the spectral sectors | $\Sigma_{\varepsilon\varsigma_{\mathrm{sct}}}$ | $\varepsilon=1$ if $N\neq0$, $\varsigma_{\mathrm{sct}}=1$ if $B^{2}\neq0$ |
+| the spectral strata | $\Sigma_{\varepsilon\varsigma_{\mathrm{sct}}}$ | $\varepsilon=1$ if $N\neq0$, $\varsigma_{\mathrm{sct}}=1$ if $B^{2}\neq0$ |
 | the element's eigenvalues | $\eta_{\pm}$ | $Q_t\pm iB$ on $\Sigma_{11}$ |
 | the informational sector | $\mathbb{B}_{\Psi}$ | the Hermitian half, $\mathrm{span}_{\mathbb{R}}\{e_t,i\vec e_x,i\vec e_y,i\vec e_z\}$ |
 | the material sector | $\mathbb{B}_{\Phi}$ | the anti-Hermitian half, $\mathrm{span}_{\mathbb{R}}\{i e_t,\vec e_x,\vec e_y,\vec e_z\}$ |
@@ -690,7 +690,7 @@ The side. [Operator Chirality on the Biquaternion Algebra](../articles_maths/ope
 
 The adjoints. [Adjoint Pair of $L$ and $R$ Operators](../articles_maths/adjoint-pair-of-l-and-r-operators.html) works one operator through all four adjoints and gives the self-adjointness table; [The Hermitian Pair of Operators Acting on Two Sides](../articles_maths/the-hermitian-pair-of-operators-acting-on-two-sides.html) treats the congruence family, its spectrum $\eta_i\bar\eta_j$ and its image.
 
-The sectors. [Introduction to the Operators on the Four Sectors](../articles_maths/introduction-to-the-operators-on-the-four-sectors.html) states the three operators, the doubling rule and the four-sector table; the eight sector articles carry the case-by-case computation.
+The sectors. [Introduction to the Operators on the four strata](../articles_maths/introduction-to-the-operators-on-the-four-strata.html) states the three operators, the doubling rule and the four-stratum table; the eight sector articles carry the case-by-case computation.
 
 The physics siblings. [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) reads the partition of the algebra by the two invariants, and its four entries *Mass in Motion*, *The Rest Frame and the Exceptional Point*, *The Massless Regime* and *The Vacuum and the Nilpotent Ladder* are the physical content of the four rows of I.13.l. [The Two Sectors: The Hermitian Split and the Four Bridges](the-two-sectors-the-hermitian-split-and-the-four-bridges.html) reads the two sectors and the operations that cross them, which is the background of I.13.g. [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) reads the Hermitian sector as a state space, and its flow is the conjugation of I.13.c read on the slice.
 

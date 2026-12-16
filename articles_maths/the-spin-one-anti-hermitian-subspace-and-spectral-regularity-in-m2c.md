@@ -2,15 +2,15 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the anti-Hermitian space meets all four sectors: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
+**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
 
 **The question.** Where on the skew-adjoint space $\mathfrak{u}(2)$, and on its carrier $\mathfrak{su}(2)$, do the two eigenvalues of a matrix coincide?
 
 **Why it is the same statement.** This is the in-depth matrix reading of [The Spin-One Anti-Hermitian Subspace and Spectral Regularity](the-spin-one-anti-hermitian-subspace-and-spectral-regularity.html). The source's predicate is $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$; in the display it is $\Delta=\tau^2-4\det\neq0$, and on the skew space $\Delta=-4|v|^2$. The statements are the same statements, and only the writing is new.
 
-**What the article proves.** In this order. That $B^2(i\lambda\mathrm I_2+v\cdot E)=|v|^2$, so the degenerate locus of the space is the trace line. That the spectrum is the purely imaginary pair $i(\lambda\pm|v|)$. That the carrier is spectrally regular away from the origin. That the degenerate and the singular loci of the space meet only at the origin. That the space meets all four sectors while no carrier meets more than one. The comparison with the Hermitian half.
+**What the article proves.** In this order. That $B^2(i\lambda\mathrm I_2+v\cdot E)=|v|^2$, so the degenerate locus of the space is the trace line. That the spectrum is the purely imaginary pair $i(\lambda\pm|v|)$. That the carrier is spectrally regular away from the origin. That the degenerate and the singular loci of the space meet only at the origin. That the space meets all four strata while no carrier meets more than one. The comparison with the Hermitian half.
 
-**What the article does not do.** It does not treat the determinant on the same space, which is [The Spin-One Anti-Hermitian Subspace and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-n-norm-regularity-in-m2c.html); it does not treat the sectors in full, which is [The Spin-One Anti-Hermitian Subspace and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html).
+**What the article does not do.** It does not treat the determinant on the same space, which is [The Spin-One Anti-Hermitian Subspace and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-n-norm-regularity-in-m2c.html); it does not treat the sectors in full, which is [The Spin-One Anti-Hermitian Subspace and the strata of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-strata-of-n-and-spectral-regularity-in-m2c.html).
 
 **Conventions.** $A=i\lambda\mathrm I_2+v\cdot E$, $\lambda\in\mathbb{R}$, $v\in\mathbb{R}^3$, $E_k=-i\sigma_k$, $|v|^2=v_1^2+v_2^2+v_3^2$. Then $\tau=2i\lambda$ and $B^2=\det A-\tfrac14\tau^2$.
 
@@ -68,7 +68,7 @@ $$
 
 **The contrast with the plane.** On the plane the two loci are the whole plane and the origin, so one contains the other. On the skew space they are a cone and a line, and neither contains the other.
 
-## The Four Sectors Inside the Space
+## The four strata Inside the Space
 
 **The partition.** On $\mathfrak{u}(2)$ the two predicates are $\det=|v|^2-\lambda^2$ and $\Delta=-4|v|^2$:
 $$
@@ -79,7 +79,7 @@ $$
 $$
 Verified on witnesses: $i\mathrm I_2+2E_1$ is in $\Sigma_{11}$, $i\mathrm I_2$ in $\Sigma_{10}$, $i\mathrm I_2+E_1$ in $\Sigma_{01}$, and the origin in $\Sigma_{00}$.
 
-**The reading.** The space meets all four sectors, which no single carrier does.
+**The reading.** The space meets all four strata, which no single carrier does.
 
 ## The Partner Half
 
@@ -115,7 +115,7 @@ verified to $3.6\cdot10^{-15}$. The spectrum is real and symmetric about $\lambd
 
 On the skew-adjoint space $B^2=|v|^2$ and $\Delta=-4|v|^2$, so the degenerate locus is the trace line $\mathbb{R}(i\mathrm I_2)$ and the spectrum of $i\lambda\mathrm I_2+v\cdot E$ is the purely imaginary pair $i(\lambda\pm|v|)$. On the carrier the spectrum is $\pm i|v|$, distinct for every non-zero $v$, so the carrier is spectrally regular away from the origin.
 
-The singular locus $|v|=|\lambda|$ and the degenerate locus $v=0$ of the space meet only at the origin, and the space meets all four sectors while no carrier meets more than one.
+The singular locus $|v|=|\lambda|$ and the degenerate locus $v=0$ of the space meet only at the origin, and the space meets all four strata while no carrier meets more than one.
 
 ## Summary of Notation
 
@@ -130,6 +130,6 @@ The singular locus $|v|=|\lambda|$ and the degenerate locus $v=0$ of the space m
 
 - [The Spin-One Anti-Hermitian Subspace and Spectral Regularity](the-spin-one-anti-hermitian-subspace-and-spectral-regularity.html), for the source's eigenvalue computation.
 - [The Spin-One Anti-Hermitian Subspace and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-n-norm-regularity-in-m2c.html), for the determinant on the same space.
-- [The Spin-One Anti-Hermitian Subspace and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html), for the sector table.
+- [The Spin-One Anti-Hermitian Subspace and the strata of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-strata-of-n-and-spectral-regularity-in-m2c.html), for the sector table.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the quadratic relation.
-- [The N-Regular, Spectrally Regular Sector: Apotent Elements](the-n-regular-spectrally-regular-sector-apotent-elements.html), for the sector in which the carrier lies.
+- [The N-Regular, spectrally regular stratum: Apotent Elements](the-n-regular-spectrally-regular-stratum-apotent-elements.html), for the sector in which the carrier lies.

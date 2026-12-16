@@ -74,7 +74,7 @@ The asymmetry, stated once, because it is easy to lose.
 | the eight | $m\,\bar\xi\xi$ | yes | assumed |
 | the scalar | $m^{2}\operatorname{tr}Ξ^{2}$ | yes | assumed |
 
-Two of the three sectors have an assumed masslessness and only one has a protected one. The boson sector is the exception because a connection's mass term breaks the symmetry that defines it, and that is the only structural protection in the model. A reader who takes "all fifteen directions are massless above $M_{\mathrm{VR}}$" as a theorem should take "the eight are massless" as an assumption, and the two sentences sit in the same paragraph of the declaration article without that distinction being drawn.
+Two of the three strata have an assumed masslessness and only one has a protected one. The boson sector is the exception because a connection's mass term breaks the symmetry that defines it, and that is the only structural protection in the model. A reader who takes "all fifteen directions are massless above $M_{\mathrm{VR}}$" as a theorem should take "the eight are massless" as an assumption, and the two sentences sit in the same paragraph of the declaration article without that distinction being drawn.
 
 ## Vector-Like, and What the Anomaly Count Buys
 

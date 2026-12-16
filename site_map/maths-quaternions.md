@@ -78,9 +78,9 @@
 
 <a href="../articles_maths/the-p-norm-partition-of-the-quaternion-algebra.html">The P-Norm Partition of the Quaternion Algebra</a>
 
-<a href="../articles_maths/the-p-regular-sector-of-the-quaternion-algebra.html">The P-Regular Sector of the Quaternion Algebra</a>
+<a href="../articles_maths/the-p-regular-stratum-of-the-quaternion-algebra.html">The P-regular stratum of the Quaternion Algebra</a>
 
-<a href="../articles_maths/the-p-degenerate-sector-of-the-quaternion-algebra.html">The P-Degenerate Sector of the Quaternion Algebra</a>
+<a href="../articles_maths/the-p-degenerate-stratum-of-the-quaternion-algebra.html">The P-degenerate stratum of the Quaternion Algebra</a>
 
 <a href="../articles_maths/the-p-level-sets-and-the-hyperbolic-structure-of-the-quaternion-algebra.html">The P Level Sets and the Hyperbolic Structure of the Quaternion Algebra</a>
 
@@ -92,7 +92,7 @@
 
 <a href="../articles_maths/relations-between-the-quaternion-norm-and-spectral-regularity-and-degeneracy.html">Relations between the Quaternion Norm and Spectral Regularity and Degeneracy</a>
 
-<a href="../articles_maths/the-three-sectors-of-the-quaternion-algebra.html">The Three Sectors of the Quaternion Algebra</a>
+<a href="../articles_maths/the-three-strata-of-the-quaternion-algebra.html">The three strata of the Quaternion Algebra</a>
 
 #### Remarkable Subspaces
 

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** $\Sigma_{10}$ is the scaled unipotent sector: $\tilde Q=Q_tu$ with $u=e_t+\vec\Pi_{\mathrm{nil}}$ unipotent, and the Jordan basis below is the basis in which $u$ is a single Jordan block.
+**The names.** $\Sigma_{10}$ is the scaled unipotent stratum: $\tilde Q=Q_tu$ with $u=e_t+\vec\Pi_{\mathrm{nil}}$ unipotent, and the Jordan basis below is the basis in which $u$ is a single Jordan block.
 
 The biquaternion algebra carries many quadratic conditions. Two of them organise this article. The first is the determinant $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$, whose zero set is the null cone. The second is the square of the vector part,
 
@@ -10,7 +10,7 @@ $$
 B^2=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-whose zero set is the **spectrally degenerate sector**
+whose zero set is the **spectrally degenerate stratum**
 
 $$
 \mathcal S=\{B^2=0\}.
@@ -28,13 +28,13 @@ listed chain by chain, is then a basis of the algebra, a **Jordan basis**, in wh
 
 **Place among the Peirce decompositions.** This article is the degenerate particular case of *Peirce Decompositions of the Biquaternion Algebra*. That article attaches a Peirce basis to any complete orthogonal pair of idempotents, and shows that the four basis vectors split into the two couples $\mathcal{C}_+=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ and $\mathcal{C}_-=(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$, on which left multiplication acts by the same Peirce matrix. Here the pair is an adapted frame of §*The Frame on the Sector*: complete, orthogonal and primitive, so the four corners and the basis are the general Peirce data. What is special is the matrix of the element: $\mathsf M_{\tilde\Pi_{\mathrm{id}}}(\tilde Q)=J_2(Q_t)$, so each couple is a Jordan chain rather than a pair of eigenvectors. The reciprocal $\mathbb{C}^\times$ of the general theory is fixed here by $\vec\Pi_{\mathrm{nil},-}=\vec Q$, not by a normalisation convention.
 
-The sector is the union of two sectors of the four-sector arrangement,
+The stratum is the union of two strata of the four-stratum arrangement,
 
 $$
 \mathcal S=\Sigma_{10}\sqcup\Sigma_{00},
 $$
 
-and each sector has its own article: *The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements* for $\Sigma_{10}$ and *The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements* for $\Sigma_{00}$. The sector articles compute the Peirce data, the generators and the comparison with the other sectors. This article treats what the two sectors have in common: the equation, the strata, the geometry, the matrix form, the construction of the Jordan basis, the multiplicative behaviour, and the way the sector sits inside the spectral partition.
+and each sector has its own article: *The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements* for $\Sigma_{10}$ and *The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements* for $\Sigma_{00}$. The sector articles compute the Peirce data, the generators and the comparison with the other sectors. This article treats what the two sectors have in common: the equation, the strata, the geometry, the matrix form, the construction of the Jordan basis, the multiplicative behaviour, and the way the sector sits inside the spectral partition.
 
 **The word degenerate refers to the spectrum only.** It says that the two eigenvalues coincide, not that the element is a zero divisor and not that the element fails to be diagonalisable. Two warnings fix the reading. The scalar line $\mathbb C e_t$ lies in the sector, and its points are central, hence semisimple; the origin is diagonalisable as well. The defective elements form the **Jordan part** $\mathcal S^{\mathrm n}\cup\mathcal S^{\mathrm u}$ of the sector, a proper subset. Conversely, an element outside the sector can be a zero divisor: the Hermitian idempotent $\tfrac12(e_t+i\vec u)$ with $\vec u\cdot\vec u=1$ has $B^2=-\tfrac14$ and $\det\mathsf{M}_2(\tilde Q)=0$. Spectral degeneracy and degeneracy of the product are independent conditions.
 
@@ -42,13 +42,13 @@ and each sector has its own article: *The N-Regular, Spectrally Degenerate Secto
 
 ## Definition and Characterisation
 
-**Definition.** The **spectrally degenerate sector** is
+**Definition.** The **spectrally degenerate stratum** is
 
 $$
 \mathcal S=\{\tilde Q\in\mathbb{B}:B^2=0\}=\{\tilde Q\in\mathbb{B}:\vec Q^2=0\},
 $$
 
-the zero set of the square of the vector part. Its complement $\mathbb{B}\setminus\mathcal S=\{B^2\neq0\}$ is the **spectrally regular sector**.
+the zero set of the square of the vector part. Its complement $\mathbb{B}\setminus\mathcal S=\{B^2\neq0\}$ is the **spectrally regular stratum**.
 
 **Theorem (five descriptions).** For $\tilde Q\in\mathbb{B}$ the following are equivalent:
 
@@ -209,7 +209,7 @@ Under $\mathsf{M}_2$ of *$M_2(\mathbb{C})$ Pauli Representation* the sector beco
 
 **Proposition (diagonalisability).** An element of the sector is diagonalisable exactly when it lies on the scalar line. Off that line the minimal polynomial is $(X-Q_t)^2$, of degree two, while the characteristic polynomial has the same two roots; the matrix is a single Jordan block.
 
-**Remark (not a determinantal variety).** The null cone is the determinantal variety of rank at most one, so the rank is a complete invariant of it. The spectral-degenerate sector is not of that kind: it contains matrices of rank two (the invertibles of $\Sigma_{10}$), of rank one (the nilpotents) and of rank zero (the origin). Its defining equation is the discriminant, not a rank condition, and its strata are distinguished by the minimal polynomial and the scalar part rather than by the rank alone.
+**Remark (not a determinantal variety).** The null cone is the determinantal variety of rank at most one, so the rank is a complete invariant of it. The spectral-degenerate stratum is not of that kind: it contains matrices of rank two (the invertibles of $\Sigma_{10}$), of rank one (the nilpotents) and of rank zero (the origin). Its defining equation is the discriminant, not a rank condition, and its strata are distinguished by the minimal polynomial and the scalar part rather than by the rank alone.
 
 ## The Frame on the Sector
 
@@ -616,7 +616,7 @@ $$
 u_1u_2=e_t+\bigl(2\vec e_x+i\vec e_y+i\vec e_z\bigr)+\bigl(-e_t-\vec e_x-i\vec e_y-i\vec e_z\bigr)=\vec e_x,
 $$
 
-which has $B^2=1$ and $\det\mathsf{M}_2(\tilde Q)=1$: it lies in the doubly regular sector $\Sigma_{11}$, outside the sector. ∎
+which has $B^2=1$ and $\det\mathsf{M}_2(\tilde Q)=1$: it lies in the doubly regular stratum $\Sigma_{11}$, outside the sector. ∎
 
 **Remark (the unit half is not a group).** The product of two unipotents need not be unipotent, as the proposition shows. The unit half $\Sigma_{10}$ is therefore a union of similarity orbits closed under inversion, not a subgroup of $\mathbb{B}^\times$. The scalar line minus the origin is a subgroup, and the unipotent stratum is a single orbit for each scalar part, but the two do not compose within the sector.
 
@@ -634,9 +634,9 @@ $$
 
 **Remark (no oscillation).** On the sector the exponential is polynomial in $\theta$: there is no frequency and no periodic term. The root-parametrised form $e^{\theta Q_t}(\cos(B\theta)e_t+\sin(B\theta)\rho)$ of the regular sector does not extend to $B=0$ as a formula in $\rho$, because the root $\rho=\vec Q/B$ does not exist; the entire form in $B$ does extend, and its value is the truncated expression above.
 
-## Relation to the Spectrally Regular Sector
+## Relation to the spectrally regular stratum
 
-The spectrally regular sector is the complement $\mathbb{B}\setminus\mathcal S=\{B^2\neq0\}$. It is open and dense, and it splits into the two sectors
+The spectrally regular stratum is the complement $\mathbb{B}\setminus\mathcal S=\{B^2\neq0\}$. It is open and dense, and it splits into the two sectors
 
 $$
 \Sigma_{11}=\{\det\mathsf{M}_2(\tilde Q)\neq0,\ B^2\neq0\},\qquad
@@ -647,7 +647,7 @@ On it the eigenvalues are distinct, the discriminant is non-zero, the root $\vec
 
 The regular article reads its basis in a root-adapted Fourier form. There is no such reading here: the Fourier form needs the pure root $\rho=i\vec{Ζ}$ with $\rho^2=-1$, and the degenerate vector part is nilpotent. The counterpart is the truncated exponential, $e^{\theta\tilde Q}=e^{\theta Q_t}(e_t+\theta\vec Q)$, of §*Multiplication, Inversion, and the Exponential*.
 
-The four sectors are collected in the table.
+The four strata are collected in the table.
 
 | sector | $\det\mathsf{M}_2$ | $B^2$ | complex dimension | description |
 |---|---|---|---|---|
@@ -656,7 +656,7 @@ The four sectors are collected in the table.
 | $\Sigma_{01}$ | $=0$ | $\neq0$ | $3$ | the zero divisor with distinct eigenvalues, one of them zero |
 | $\Sigma_{00}$ | $=0$ | $=0$ | $2$ | the nilpotents, with the origin adjoined |
 
-**Remark (density and boundary).** The sector is closed with empty interior, so every point of it is a limit of points of the spectrally regular sector; it is the boundary of the open set on which the eigenbasis exists. The two conditions are independent, and the sectors $\Sigma_{10}$ and $\Sigma_{01}$ are the witnesses: each is a non-empty open part of one cone on which the other condition is non-zero. The comparison of the two cones is *Relations between the N Norm and Spectral Regularity and Degeneracy*.
+**Remark (density and boundary).** The sector is closed with empty interior, so every point of it is a limit of points of the spectrally regular stratum; it is the boundary of the open set on which the eigenbasis exists. The two conditions are independent, and the strata $\Sigma_{10}$ and $\Sigma_{01}$ are the witnesses: each is a non-empty open part of one cone on which the other condition is non-zero. The comparison of the two cones is *Relations between the N Norm and Spectral Regularity and Degeneracy*.
 
 ## Consequences
 
@@ -665,7 +665,7 @@ The four sectors are collected in the table.
 - **A flag survives, and a complement is chosen.** The canonical objects are the line $\mathbb{C}\vec Q$, the plane $\vec Q^{\perp}$, the kernel–image space $\ker L_{\vec Q}=\operatorname{im}L_{\vec Q}$, and the two flags they form. A complement of the line inside the kernel is not canonical; an adapted frame supplies one.
 - **A Jordan basis replaces the eigenbasis.** An adapted frame supplies two idempotents and two generators, and the quadruple $\mathcal{J}(\tilde Q)$ is determined by the frame. In it the left and the right actions are each two Jordan blocks $J_2(Q_t)$, with different pairings, and every biquaternion has a unique expansion.
 - **The truncated exponential survives.** On the sector the exponential is polynomial, $e^{\theta\tilde Q}=e^{\theta Q_t}(e_t+\theta\vec Q)$, and it maps the whole sector into its unit half $\Sigma_{10}$.
-- **The determinant is the square of the eigenvalue.** On the sector $\det\mathsf{M}_2(\tilde Q)=Q_t^2$, so the determinant restricted to the sector is the partition by the scalar part, and the sector is split into an invertible element half and a zero-divisor half by one complex number.
+- **The determinant is the square of the eigenvalue.** On the stratum $\det\mathsf{M}_2(\tilde Q)=Q_t^2$, so the determinant restricted to the sector is the partition by the scalar part, and the sector is split into an invertible element half and a zero-divisor half by one complex number.
 - **Spectral degeneracy is not non-invertibility.** $\Sigma_{10}$ consists of invertibles; the scalar line is semisimple; only the Jordan part is defective. The sector is the discriminant locus, not the zero-divisor set and not the set of non-diagonalisable elements.
 - **The sector is not a subalgebra.** It is a cone closed under scalars and, on its unit half, under inversion; it is closed under neither addition nor multiplication, and the exponential of a nilpotent is a unipotent outside the zero-divisor half.
 
@@ -706,7 +706,7 @@ Here $\lambda_\pm=Q_t\pm iB$ are the two eigenvalues, $J_2(Q_t)=\begin{pmatrix}Q
 
 ## Summary
 
-The spectrally degenerate sector is the set $\mathcal S=\{B^2=0\}$ on which the two eigenvalues of a biquaternion coincide. It is a complex cone of complex dimension three and real dimension six, the product of the scalar line and the isotropic cone of the vector subspace, singular exactly along the scalar line and smooth off it. It is connected, closed, of empty interior, and it is the boundary of the sector on which the eigenbasis exists; it is also the domain of the Jordan basis.
+The spectrally degenerate stratum is the set $\mathcal S=\{B^2=0\}$ on which the two eigenvalues of a biquaternion coincide. It is a complex cone of complex dimension three and real dimension six, the product of the scalar line and the isotropic cone of the vector subspace, singular exactly along the scalar line and smooth off it. It is connected, closed, of empty interior, and it is the boundary of the sector on which the eigenbasis exists; it is also the domain of the Jordan basis.
 
 The determinant restricted to the sector is the square of the scalar part, $\det\mathsf{M}_2(\tilde Q)=Q_t^2$. This one identity splits the sector into the unit half $\Sigma_{10}=\{Q_t\neq0\}$ and the zero-divisor half $\Sigma_{00}=\{Q_t=0\}$, and it shows that spectral degeneracy and degeneracy of the product are independent: the unipotent stratum consists of invertibles with a repeated eigenvalue, while the idempotent $\tfrac12(e_t+i\vec u)$ is a zero divisor with distinct eigenvalues.
 
@@ -735,8 +735,8 @@ The Jordan basis is not the limit of the eigenbasis. The spectral idempotents di
 | $\tilde Q=Q_te_t+\vec Q$ | an element and its scalar–vector split |
 | $B^2=Q_x^2+Q_y^2+Q_z^2$ | the square of the vector part |
 | $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$ | the determinant of the image |
-| $\mathcal S=\{B^2=0\}$ | the spectrally degenerate sector |
-| $\mathbb{B}\setminus\mathcal S=\{B^2\neq0\}$ | the spectrally regular sector |
+| $\mathcal S=\{B^2=0\}$ | the spectrally degenerate stratum |
+| $\mathbb{B}\setminus\mathcal S=\{B^2\neq0\}$ | the spectrally regular stratum |
 | $\mathcal N=\{\det\mathsf{M}_2(\tilde Q)=0\}$ | the null cone, the zero-divisor set |
 | $\Sigma_{ij}$ | the sector with $\det\mathsf{M}_2(\tilde Q)\neq0$ for $i=1$ and $B^2\neq0$ for $j=1$ |
 | $\Sigma_{10}=\{Q_t\neq0\}$ | the unit half of the sector |
@@ -762,15 +762,15 @@ The Jordan basis is not the limit of the eigenbasis. The spectral idempotents di
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the cone, the three strata and the similarity classification
 - [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), for the complementary sector and the eigenbasis construction
 - [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), for the matrix reading of the eigenbasis
-- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), for the unit half as a sector, with the Peirce data and the degenerate limits of the eigenbasis
-- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html), for the nilpotent half as a sector, with the same Peirce data
+- [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html), for the unit half as a sector, with the Peirce data and the degenerate limits of the eigenbasis
+- [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html), for the nilpotent half as a sector, with the same Peirce data
 - [Relations between the Complete Polar Decomposition and Eigenbasis of an N-Regular Biquaternion](relations-between-the-complete-polar-decomposition-and-eigenbasis-of-an-n-regular-biquaternion.html), for the chain as the limit of a rescaled eigenbasis
 - [Worked Examples of an Eigenbasis of a Biquaternion](worked-examples-of-an-eigenbasis-of-a-biquaternion.html), for the explicit constructions in coordinates
-- [One-Sided Operators on the N-Regular Sector](one-sided-operators-on-the-n-regular-sector.html), for the degenerate operator on the two-sided module
+- [One-Sided Operators on the N-regular stratum](one-sided-operators-on-the-n-regular-stratum.html), for the degenerate operator on the two-sided module
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the norm and its partition
-- [The N-Regular Sector](the-n-regular-sector.html) and [The N-Degenerate Sector](the-n-degenerate-sector.html), for the two halves of the norm partition
+- [The N-regular stratum](the-n-regular-stratum.html) and [The N-degenerate stratum](the-n-degenerate-stratum.html), for the two halves of the norm partition
 - [The Polar Decomposition of an N-Degenerate Biquaternion](the-polar-decomposition-of-an-n-degenerate-biquaternion.html), for the vanishing modulus and the partial isometry
-- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four sectors and the independence of the two cones
+- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four strata and the independence of the two cones
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra, its coordinates and its conjugations
 - [The $M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the matrix model, the determinant and the trace
 - [Biquaternion Elementary Functions](biquaternion-elementary-functions.html), for the exponential and its truncated form

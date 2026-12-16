@@ -11,7 +11,7 @@ The three choices are independent and each has a literature. The density can be 
 
 None of the three is arbitrary, and that is the article's second point. Each choice is constrained: the density must be the one the conservation law conserves, the split must reproduce the current, and the subsidiary condition must be compatible with the field equation. The freedom is a freedom of parametrisation inside a constraint, not a licence.
 
-The sign $\varepsilon$ that the polar articles carry looks like a choice and is not one: it is a function of four of the word's parameters, it is $\pm1$ exactly on the degenerate sector, a statement [The Sign ε and the Rigidity Constraint on Σ₁₀](the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10.html)
+The sign $\varepsilon$ that the polar articles carry looks like a choice and is not one: it is a function of four of the word's parameters, it is $\pm1$ exactly on the degenerate stratum, a statement [The Sign ε and the Rigidity Constraint on Σ₁₀](the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10.html)
 turns into a theorem, and the continuous word does not carry it as data. The last section states this because a reader who has met the sign in the Dirac literature will expect it to be a branch label that a formulation may choose.
 
 ## The Map and the Section
@@ -123,7 +123,7 @@ $$
 \kappa=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r},
 $$
 
-so it is complex off the orthogonal locus, it vanishes at a rotor angle of a half turn with orthogonal axes, and it is $\pm1$ exactly on the degenerate sector.
+so it is complex off the orthogonal locus, it vanishes at a rotor angle of a half turn with orthogonal axes, and it is $\pm1$ exactly on the degenerate stratum.
 
 A reader who expects a branch label is not wrong, and the label has moved. In the standard spinor treatment the sign of the energy is a label of the solution, carried outside the spinor and chosen by the representation. Here the amplitude is positive and the phase's range is a half turn, so the sign has no separate slot: it appears as the sign of the scalar part relative to the modulus, which is $\varepsilon$. The word's ranges are what put it there.
 
@@ -157,7 +157,7 @@ The word is a section of a map from eight parameters to one element. The map is 
 
 The ranges do real work: a signed amplitude would identify $(\varrho,\theta_{\mathrm{pha}})$ with $(-\varrho,\theta_{\mathrm{pha}}+\pi)$, and the corpus's choice of a positive amplitude and a half-turn phase range removes that identification.
 
-On top of the word a fluid needs three choices: which density is conserved, how the current is split into a transport and a bound part, and which subsidiary condition closes the spin's transport. Each choice is constrained and none is forced. The sign $\varepsilon$ is not a fourth choice; it is a function of four parameters, and it is $\pm1$ only on the degenerate sector.
+On top of the word a fluid needs three choices: which density is conserved, how the current is split into a transport and a bound part, and which subsidiary condition closes the spin's transport. Each choice is constrained and none is forced. The sign $\varepsilon$ is not a fourth choice; it is a function of four parameters, and it is $\pm1$ only on the degenerate stratum.
 
 ## Summary of Notation
 

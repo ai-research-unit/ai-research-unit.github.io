@@ -182,7 +182,7 @@ The rule: a forced coefficient is reported as forced, a required one with its re
 ## Further Reading
 
 - [The Invariant Density: Which Pairing the Action Can Integrate](the-invariant-density-which-pairing-the-action-can-integrate.html), the pairing, the forced coefficients, and this filter applied to the curvature alone.
-- [One Obstruction, Four Groups: The Gauge Mass That Is Never Admitted](one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.html), the exclusion, stated once for four sectors.
+- [One Obstruction, Four Groups: The Gauge Mass That Is Never Admitted](one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.html), the exclusion, stated once for four strata.
 - [The Closure of the Term List: Dimension, Locality and the Count That Ends the Search](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html), the finite candidate list, and the count against which a declaration is visible.
 - [Two Filters That Never Meet: Invariance and Helmholtz's Conditions](two-filters-that-never-meet-invariance-and-helmholtz.html), what the filter cannot decide about the equation it produces.
 - [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html), the four-of-five quartics and the sentence this article generalises.

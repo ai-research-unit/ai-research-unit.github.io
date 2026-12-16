@@ -150,7 +150,7 @@ The rule is applied in the corpus before it is stated. The Dirac limit is taken 
 
 ## Where the Limit Exists
 
-Four sectors, and the free Proca field is the one that refuses. The limit needs a phase to differentiate and an amplitude to transport. A real field whose word is a scale and a boost has neither, so no substitution produces $S$ and $A$ and no order can be collected.
+Four strata, and the free Proca field is the one that refuses. The limit needs a phase to differentiate and an amplitude to transport. A real field whose word is a scale and a boost has neither, so no substitution produces $S$ and $A$ and no order can be collected.
 
 | sector | free | coupled |
 |---|---|---|

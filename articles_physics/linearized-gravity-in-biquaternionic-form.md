@@ -65,7 +65,7 @@ At linear order the Christoffel symbols are
 $$
 \begin{aligned}
 \Gamma_{0\imath\jmath} &= -\tfrac{1}{2}\left(\partial/\partial x_{\imath} h_{\jmath 0} + \partial/\partial x_{\jmath} h_{\imath 0} - \partial/\partial x_0 h_{\imath\jmath}\right),\\[2pt]
-\Gamma_{k\imath\jmath} &= +\tfrac{1}{2}\left(\partial/\partial x_{\imath} h_{\jmath \imath} + \partial/\partial x_{\jmath} h_{\imath \imath} - \partial/\partial r_{\imath} h_{\imath\jmath}\right),
+\Gamma_{k\imath\jmath} &= +\tfrac{1}{2}\left(\partial/\partial x_{\imath} h_{\jmath k} + \partial/\partial x_{\jmath} h_{\imath k} - \partial/\partial r_{k} h_{\imath\jmath}\right),
 \end{aligned}
 $$
 
@@ -82,7 +82,7 @@ $$
 \mathrm{Ric}_{\imath\jmath} &= \tfrac{1}{2}\Bigl(\partial/\partial x_{\imath}\,D_{\jmath}
 +\partial/\partial x_{\jmath}\,D_{\imath}
 -\Box_\Phi h_{\imath\jmath}-\partial^2/\partial x_{\imath}\partial x_{\jmath} h\Bigr),
-\qquad D_{\jmath} = -\partial/\partial x_0 h_{0\jmath}+\sum_{\imath\in\{x,y,z\}}\partial/\partial r_{\imath} h_{k\jmath},\quad h = -h_{00}+h_{11}+h_{22}+h_{33},
+\qquad D_{\jmath} = -\partial/\partial x_0 h_{0\jmath}+\sum_{\imath\in\{x,y,z\}}\partial/\partial r_{\imath} h_{\imath\jmath},\quad h = -h_{00}+h_{11}+h_{22}+h_{33},
 \end{aligned}
 $$
 
@@ -108,7 +108,7 @@ so that the map is its own inverse, $\bar{\bar h}_{\imath\jmath} = h_{\imath\jma
 $$
 \begin{aligned}
 G_{00} = \mathrm{Ric}_{00} + \tfrac{1}{2}\mathrm{Ric} = \tfrac{1}{2}\Bigl(&\partial/\partial x_0\,\bar{D}_0+\partial/\partial x_0\,\bar{D}_0-\Box_\Phi\bar{h}_{00}+\bar{S}\Bigr),\\[2pt]
-G_{0k} = \mathrm{Ric}_{0k} = \tfrac{1}{2}\Bigl(&\partial/\partial x_0\,\bar{D}_{\imath}+\partial/\partial r_{\imath}\,\bar{D}_0-\Box_\Phi\bar{h}_{0k}\Bigr),\\[2pt]
+G_{0k} = \mathrm{Ric}_{0k} = \tfrac{1}{2}\Bigl(&\partial/\partial x_0\,\bar{D}_{k}+\partial/\partial r_{k}\,\bar{D}_0-\Box_\Phi\bar{h}_{0k}\Bigr),\\[2pt]
 G_{\imath l} = \mathrm{Ric}_{\imath l} - \tfrac{1}{2}\delta_{\imath l}\mathrm{Ric} = \tfrac{1}{2}\Bigl(&\partial/\partial r_{\imath}\,\bar{D}_l+\partial/\partial x_l\,\bar{D}_{\imath}-\Box_\Phi\bar{h}_{\imath l}-\delta_{\imath l}\bar{S}\Bigr).
 \end{aligned}
 $$
@@ -202,7 +202,7 @@ because the infinitesimal rotor conjugation preserves the bilinear form. This is
 
 ### An External Variant: Frame Fields That Carry Their Own Connection
 
-An external construction dispenses with the vierbein altogether, and it linearises onto exactly this section's frame perturbation. J. Fredsted (*Spinor fields without Lorentz frames in curved spacetime using complexified quaternions*, arXiv:0811.1357v4 [math-ph], 2009) takes as primitive not a frame field in a fixed background but four $\mathbb{B}_{\Phi}$-valued fields $s_{\imath}$ that play the roles of basis, metric and connection data at once. In this paragraph the bar is the source's quaternion conjugate — the corpus's $\natural$ — not the corpus's complex conjugation, and $\langle\cdot,\cdot\rangle$ is the source's bilinear form. The metric is the polar form $g_{\imath\jmath} = \langle s_{\imath}, s_{\jmath}\rangle$, the local Lorentz freedom is the rotor conjugation $s_{\imath} \mapsto \Lambda s_{\imath}\bar{\Lambda}$ with $\Lambda$ in $Sp(1,\mathbb{C}) \cong SL(2,\mathbb{C})$, and — the part that has no counterpart in this article's frame route — the connection is **not inserted beside the frame but determined by it**, through the algebraic vielbein postulate $D_\rho s_{\jmath} \equiv 0$ with $D_\rho s_{\jmath} = \partial/\partial x_\rho s_{\jmath} + \omega_\rho s_{\jmath} + s_{\jmath}\bar{\omega}_\rho^* - \Gamma_{\imath\jmath\rho}s_{\imath}$. Solving for the coefficients gives
+An external construction dispenses with the vierbein altogether, and it linearises onto exactly this section's frame perturbation. J. Fredsted (*Spinor fields without Lorentz frames in curved spacetime using complexified quaternions*, arXiv:0811.1357v4 [math-ph], 2009) takes as primitive not a frame field in a fixed background but four $\mathbb{B}_{\Phi}$-valued fields $s_{\imath}$ that play the roles of basis, metric and connection data at once. In this paragraph the bar is the source's quaternion conjugate — the corpus's $\natural$ — not the corpus's complex conjugation, and $\langle\cdot,\cdot\rangle$ is the source's bilinear form. The metric is the polar form $g_{\imath\jmath} = \langle s_{\imath}, s_{\jmath}\rangle$, the local Lorentz freedom is the rotor conjugation $s_{\imath} \mapsto \Lambda s_{\imath}\bar{\Lambda}$ with $\Lambda$ in $Sp(1,\mathbb{C}) \cong SL(2,\mathbb{C})$, and — the part that has no counterpart in this article's frame route — the connection is **not inserted beside the frame but determined by it**, through the algebraic vielbein postulate $D_\rho s_{\jmath} \equiv 0$ with $D_\rho s_{\jmath} = \partial/\partial x_\rho s_{\jmath} + \omega_\rho s_{\jmath} + s_{\jmath}\bar{\omega}_\rho^* - \sum_\imath\Gamma_{\imath\jmath\rho}s_{\imath}$. Solving for the coefficients gives
 
 $$
 \Gamma_{\imath\jmath\rho} = \left\langle s_{\mathrm{du},\imath},\ \partial/\partial x_\rho s_{\jmath} + \omega_\rho s_{\jmath} + s_{\jmath}\bar{\omega}_\rho^*\right\rangle ,

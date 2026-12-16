@@ -43,7 +43,7 @@ the order of the two cuts, and the anomaly that the order buys or manufactures.
 
 **Standing.** The cutoff is $\Lambda=m_e$, the derivative expansion's parameter is $p/m_e$, and the anomaly's
 coefficient is $2\alpha_u=2\alpha_u=2.32\times10^{-3}$ in the normalisation of the corner-2 article, where
-$F\tilde F=\tfrac14\varepsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$. The regulator's coefficient
+$F\tilde F=\tfrac14\sum_{\imath,\jmath,\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$. The regulator's coefficient
 $c_{\mathrm{reg}}$ is zero for a symmetry-preserving regulator and non-zero for a hard cutoff.
 
 ## The Regulator and the Subtraction

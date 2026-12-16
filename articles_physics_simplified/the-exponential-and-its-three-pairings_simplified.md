@@ -11,7 +11,7 @@
 
 ### 1. The word: a scale, a phase, a boost, a rotor
 
-The parameter count is $1+1+(1+2)+(1+2)=8$, the real dimension of the group of invertibles, so the word is a chart on that group and not on the algebra: it says what an element is at one instant, not how it got there. The seven data are $\varrho=\sqrt{\lvert N\rvert}$ (the scale, with $N=Q_t^{2}+B^{2}$ the norm and $B^{2}$ the square of the vector part), $\theta_{\mathrm{pha}}=\tfrac12\operatorname{Arg}N$ (the phase), $\cosh\theta_{\mathrm{rap}}=\lVert\tilde Q\rVert^{2}/\lvert N\rvert$ (the rapidity), the boost axis from the imaginary parts of the cross products, and the rotor recovered from the rest. Verified: on three random elements of $\Sigma_{11}$ (the apotent sector) ($N\neq0$, $B^{2}\neq0$) the reconstruction differs from the original by at most $1.5\times10^{-16}$, and the two unit factors have norm one to $1\times10^{-16}$. The word is unique up to the directions where an axis is undefined. The eigenvalues are $\eta_\pm=Q_t\pm iB$, distinct and nonzero exactly on $\Sigma_{11}$, coalescent on $\Sigma_{10}$ ($N\neq0$, $B^{2}=0$); their product is the norm and their sum twice the trace.
+The parameter count is $1+1+(1+2)+(1+2)=8$, the real dimension of the group of invertibles, so the word is a chart on that group and not on the algebra: it says what an element is at one instant, not how it got there. The seven data are $\varrho=\sqrt{\lvert N\rvert}$ (the scale, with $N=Q_t^{2}+B^{2}$ the norm and $B^{2}$ the square of the vector part), $\theta_{\mathrm{pha}}=\tfrac12\operatorname{Arg}N$ (the phase), $\cosh\theta_{\mathrm{rap}}=\lVert\tilde Q\rVert^{2}/\lvert N\rvert$ (the rapidity), the boost axis from the imaginary parts of the cross products, and the rotor recovered from the rest. Verified: on three random elements of $\Sigma_{11}$ (the apotent stratum) ($N\neq0$, $B^{2}\neq0$) the reconstruction differs from the original by at most $1.5\times10^{-16}$, and the two unit factors have norm one to $1\times10^{-16}$. The word is unique up to the directions where an axis is undefined. The eigenvalues are $\eta_\pm=Q_t\pm iB$, distinct and nonzero exactly on $\Sigma_{11}$, coalescent on $\Sigma_{10}$ ($N\neq0$, $B^{2}=0$); their product is the norm and their sum twice the trace.
 
 ### 2. Two walls, and only one is fatal
 
@@ -35,7 +35,7 @@ The two Cartan exponents lie in the two sectors — $\ln\tilde Q_H=\ln\varrho\,e
 
 In general the two polar factors do not commute with the element, so they are not diagonal in its eigenbasis, and the eigenbasis is not a polar basis. The spectrum still determines the eigenvalues of the unit factor and stops there: it gives one complex equation for three real unknowns — the rapidity, the angle and the axes. Exactly on the normal set the two frames coincide and the word collapses to a single exponential. Verified: for a normal element both commutators vanish at $4.5\times10^{-16}$; for the non-normal example they are $1.7$ and $1.0$ in Euclidean norm, and the normal-case formula would give a rapidity of $1.466$ where the true rapidity is $1.763$; the worked example exhibits two different words with the same spectrum.
 
-### 5. The degenerate sector is rigid, not a limit
+### 5. The degenerate stratum is rigid, not a limit
 
 On $\Sigma_{10}$ the normal form is $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}^{2}=0$, the unit factor is $\varepsilon(e_t+\vec\Pi_{\mathrm{nil}})$, the two angles are tied by one equation, $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$, the two axes are orthogonal on the Jordan part, and the closed form reduces the four word parameters to one complex number, one angle and a frame. The logarithm is exact and truncated: $\operatorname{Log}\tilde Q=\log Q_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}^{2}=0$. This is the flow that cannot be split, and the impossibility is algebraic rather than numerical — a sector with one angle of freedom instead of two is a sector with a prediction.
 
@@ -48,7 +48,7 @@ A one-sided operator is a representation, so its exponential is the exponential 
 - No dynamics: the entry decomposes an element and says nothing about its evolution; a chart does not supply a vector field, and the word is not claimed to be conserved.
 - No preferred pairing: the three are three dictionaries with three domains, and the entry refuses to name a fundamental one.
 - The gap is not removable: off the normal set the spectrum does not determine the word, and no additional spectral data repairs it, because the missing data are the relative orientation of two frames and not a spectral quantity.
-- The degenerate sector is rigid, not approximate: the locking relation is an equality, nothing is a limit of the regular case, and the closed form on $\Sigma_{10}$ is exact.
+- The degenerate stratum is rigid, not approximate: the locking relation is an equality, nothing is a limit of the regular case, and the closed form on $\Sigma_{10}$ is exact.
 - The exponentials are two objects: the one-sided one is the exponential of the element, the two-sided one is not, and its determinant involves $\lvert Q_t\rvert^{2}$ rather than $Q_t$ — any formula transferred between them must be checked, the central element being where the difference is smallest and still visible.
 - The readings are the archive's, each labelled, bounded and carried at length elsewhere.
 
@@ -58,7 +58,7 @@ A one-sided operator is a representation, so its exponential is the exponential 
 2. At the null cone the scale collapses with a diverging rapidity, while at the spectral cone the word has a finite limit and the eigenbasis does not, an asymmetry between the polar and the spectral decomposition.
 3. Four factors bracket three ways, giving the Hamilton, quaternion and Cartan pairings, of which the Cartan is total on the complement of the null cone and the other two fail on the spectral cone or on a vanishing real part.
 4. Normality is exactly where the rate and the frame separate, the spectrum otherwise giving one complex equation for three real unknowns, with a measured rapidity gap of $1.466$ against $1.763$.
-5. The degenerate sector is rigid with a truncated logarithm, and the one-slot exponential sees half-angles where the two-slot exponential sees full angles, with a determinant in $\lvert Q_t\rvert^{2}$.
+5. The degenerate stratum is rigid with a truncated logarithm, and the one-slot exponential sees half-angles where the two-slot exponential sees full angles, with a determinant in $\lvert Q_t\rvert^{2}$.
 
 ## One-Sentence Version
 
@@ -66,6 +66,6 @@ An invertible element is a scale, a phase and two exponentials whose four factor
 
 ## What This Simplification Omits
 
-- The sixteen-article source table, the derivation of the seven data, the non-normal worked example in full, the closed-form algebra of the degenerate sector, the eight interpretation notes individually, the Summary of Notation and Further Reading.
+- The sixteen-article source table, the derivation of the seven data, the non-normal worked example in full, the closed-form algebra of the degenerate stratum, the eight interpretation notes individually, the Summary of Notation and Further Reading.
 
 Kept: the word with all four factors and all eight parameters; the uniqueness caveat; the reconstruction and unit-factor residuals; the eigenpair statement with both sectors; both walls and the continuity asymmetry; the three-pairing table with norms; the dimension count $4+2+4=10$ against $8$; the no-summation and no-conservation statement; the three domains with their conditions and the five witnesses; all four verification residuals; the two Cartan exponents and the involution typology; the normality criterion with both commutator numbers and the $1.466$/$1.763$ gap; the two-words-one-spectrum example; the degenerate normal form, the angle lock, orthogonal axes, the truncated logarithm and the rigidity; the one-slot formula and its determinant and trace; the two-slot spectrum and determinant; the doubling rule with the half-angle/full-angle statement; the log's image and fibre; every listed limit.

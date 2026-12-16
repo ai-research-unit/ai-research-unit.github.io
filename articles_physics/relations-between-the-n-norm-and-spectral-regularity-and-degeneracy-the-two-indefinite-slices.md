@@ -5,9 +5,9 @@
 
 ## Introduction
 
-The partition of the biquaternion algebra by two quadratic conditions is a statement about the complex algebra. There the two conditions are complex equations, the four sectors have real dimensions $8$, $6$, $6$ and $4$, and the sectors are not comparable rooms. Physics is not done on the algebra. A four-momentum is an element of one real four-dimensional slice, and a state is an element of a three-dimensional subset of the other. This entry restricts the partition to the two indefinite slices and counts what is left.
+The partition of the biquaternion algebra by two quadratic conditions is a statement about the complex algebra. There the two conditions are complex equations, the four strata have real dimensions $8$, $6$, $6$ and $4$, and the sectors are not comparable rooms. Physics is not done on the algebra. A four-momentum is an element of one real four-dimensional slice, and a state is an element of a three-dimensional subset of the other. This entry restricts the partition to the two indefinite slices and counts what is left.
 
-The first result is the count. On the material slice the four sectors have real dimensions $4$, $3$, $1$ and $0$, in the order $\Sigma_{11}$, $\Sigma_{01}$, $\Sigma_{10}$, $\Sigma_{00}$ that this entry keeps throughout. On the informational slice the same four numbers occur. On the fully real quaternion slice $\Sigma_{01}$ is empty. The dimensions fall because one complex equation becomes one real polynomial where the norm is real. That is the whole mechanism, and it decides which cells are open, which are walls, and which is a single point.
+The first result is the count. On the material slice the four strata have real dimensions $4$, $3$, $1$ and $0$, in the order $\Sigma_{11}$, $\Sigma_{01}$, $\Sigma_{10}$, $\Sigma_{00}$ that this entry keeps throughout. On the informational slice the same four numbers occur. On the fully real quaternion slice $\Sigma_{01}$ is empty. The dimensions fall because one complex equation becomes one real polynomial where the norm is real. That is the whole mechanism, and it decides which cells are open, which are walls, and which is a single point.
 
 The second result is the dictionary. The first predicate is invertibility, and on the material slice its failure is the light cone. The second predicate is not motion in general. It is the presence of a direction: on the material slice the direction is the momentum, on the state slice it is the Bloch vector. So $\Sigma_{11}$ is not the word *massive*, and $\Sigma_{01}$ is not the word *photon*. The first is *off the cone and moving*, the second is *on the cone and moving*.
 
@@ -23,17 +23,17 @@ Nothing below is new mathematics, and the entry is self-contained for the dimens
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
-| the two predicates, the four sectors, the interaction of the two conditions, and the material share of each sector | [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) |
-| the shape, the coefficient and the spectrum of each class, one article per class | [The N-Regular, Spectrally Regular Sector: Apotent Elements](../articles_maths/the-n-regular-spectrally-regular-sector-apotent-elements.html), [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](../articles_maths/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](../articles_maths/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](../articles_maths/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html) |
-| the classification of the four classes, the coefficient and the potency kept apart, and the disjointness of the four sectors | [Potency, the N Norm and Spectral Regularity and Degeneracy](../articles_maths/potency-the-n-norm-and-spectral-regularity-and-degeneracy.html) |
-| the restriction of the two conditions to the anti-Hermitian space, with the four intersections of real dimensions $4$, $3$, $1$ and $0$, listed there in the order $\Sigma_{11}$, $\Sigma_{10}$, $\Sigma_{01}$, $\Sigma_{00}$ | [The Spin-One Anti-Hermitian Subspace and the Sectors of N and Spectral Regularity](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-sectors-of-n-and-spectral-regularity.html) |
+| the two predicates, the four strata, the interaction of the two conditions, and the material share of each sector | [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) |
+| the shape, the coefficient and the spectrum of each class, one article per class | [The N-Regular, spectrally regular stratum: Apotent Elements](../articles_maths/the-n-regular-spectrally-regular-stratum-apotent-elements.html), [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](../articles_maths/the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html), [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](../articles_maths/the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](../articles_maths/the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html) |
+| the classification of the four classes, the coefficient and the potency kept apart, and the disjointness of the four strata | [Potency, the N Norm and Spectral Regularity and Degeneracy](../articles_maths/potency-the-n-norm-and-spectral-regularity-and-degeneracy.html) |
+| the restriction of the two conditions to the anti-Hermitian space, with the four intersections of real dimensions $4$, $3$, $1$ and $0$, listed there in the order $\Sigma_{11}$, $\Sigma_{10}$, $\Sigma_{01}$, $\Sigma_{00}$ | [The Spin-One Anti-Hermitian Subspace and the strata of N and Spectral Regularity](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-strata-of-n-and-spectral-regularity.html) |
 | the group of invertibles, the cone as its boundary, and the two strata of the cone | [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) |
 | the four-factor word on the invertibles, the modulus and its branch, and the spectrum read through the pair of eigenvalues | [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) |
 
 ## The Results in Brief
 
 - On the material slice, with $\tilde P_\Phi=i p_0e_t+\vec p$ and real $p_0,\vec p$, the invariants are $N=-p_0^{2}+\lvert\vec p\rvert^{2}$ and $B^{2}=\lvert\vec p\rvert^{2}$; the general identity $N-B^{2}=Q_t^{2}$ reads $N-B^{2}=-p_0^{2}$.
-- The four sectors meet the material slice in sets of real dimension $4$, $3$, $1$ and $0$, in the order $\Sigma_{11}$, $\Sigma_{01}$, $\Sigma_{10}$, $\Sigma_{00}$.
+- The four strata meet the material slice in sets of real dimension $4$, $3$, $1$ and $0$, in the order $\Sigma_{11}$, $\Sigma_{01}$, $\Sigma_{10}$, $\Sigma_{00}$.
 - The same four dimensions occur on the informational slice $\mathbb{B}_{\Psi}$, where $N=h_t^{2}-\lvert\vec h\rvert^{2}$ and $B^{2}=-\lvert\vec h\rvert^{2}$. On the fully real quaternion slice $\mathbb{B}_{H}$ the norm is a sum of four real squares, so it vanishes only at the origin: the count is $4$, $0$, $1$, $0$, with $\Sigma_{01}$ empty.
 - The dimensions fall by the number of real equations: $N=0$ is two real equations on the algebra and one on a slice where $N$ is real.
 - $\Sigma_{11}$ is the complement in the slice of a cone and a line. It is open and dense, and it contains both the timelike branch $N<0$ and the spacelike branch $N>0$.
@@ -56,7 +56,7 @@ N(\tilde Q)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2},\qquad
 B^{2}(\tilde Q)=Q_x^{2}+Q_y^{2}+Q_z^{2}.
 $$
 
-**Definition (the four sectors).** For $i,j\in\{0,1\}$ the sector $\Sigma_{ij}$ is the set of elements with $N\neq0$ if $i=1$ and $N=0$ if $i=0$, and with $B^{2}\neq0$ if $j=1$ and $B^{2}=0$ if $j=0$.
+**Definition (the four strata).** For $i,j\in\{0,1\}$ the stratum $\Sigma_{ij}$ is the set of elements with $N\neq0$ if $i=1$ and $N=0$ if $i=0$, and with $B^{2}\neq0$ if $j=1$ and $B^{2}=0$ if $j=0$.
 
 The two conditions differ by the square of the scalar part,
 
@@ -102,11 +102,11 @@ The same count runs through the other sector, and it needs the same care. One eq
 
 ## The Four Strata on the Material Slice
 
-The material partition is read in [Introduction to the Spectral Strata and the N Norm in the Material Sector](introduction-to-the-spectral-strata-and-the-n-norm-in-the-material-sector.html). The four companion articles read the four cells: [the open stratum](the-n-regular-spectrally-regular-sector-in-the-material-sector-mass-in-motion.html), [the rest line](the-n-regular-spectrally-degenerate-sector-in-the-material-sector-mass-at-rest.html), [the light cone](the-n-degenerate-spectrally-regular-sector-in-the-material-sector-massless-in-motion.html) and [the apex](the-n-degenerate-spectrally-degenerate-sector-in-the-material-sector-the-vacuum.html).
+The material partition is read in [Introduction to the Spectral Strata and the N Norm in the Material Sector](introduction-to-the-spectral-strata-and-the-n-norm-in-the-material-sector.html). The four companion articles read the four cells: [the open stratum](the-n-regular-spectrally-regular-stratum-in-the-material-sector-mass-in-motion.html), [the rest line](the-n-regular-spectrally-degenerate-stratum-in-the-material-sector-mass-at-rest.html), [the light cone](the-n-degenerate-spectrally-regular-stratum-in-the-material-sector-massless-in-motion.html) and [the apex](the-n-degenerate-spectrally-degenerate-stratum-in-the-material-sector-the-vacuum.html).
 
 ## The State Slice: The Same Cells Inside the Bloch Ball
 
-The informational partition is read in [Introduction to the Spectral Strata and the N Norm in the Informational Sector](introduction-to-the-spectral-strata-and-the-n-norm-in-the-informational-sector.html). The four companion articles read the four cells: [the interior](the-n-regular-spectrally-regular-sector-in-the-informational-sector-mixed-and-polarised-states.html), [the centre](the-n-regular-spectrally-degenerate-sector-in-the-informational-sector-the-maximally-mixed-state.html), [the boundary](the-n-degenerate-spectrally-regular-sector-in-the-informational-sector-pure-states.html) and [the apex](the-n-degenerate-spectrally-degenerate-sector-in-the-informational-sector-the-zero-element.html).
+The informational partition is read in [Introduction to the Spectral Strata and the N Norm in the Informational Sector](introduction-to-the-spectral-strata-and-the-n-norm-in-the-informational-sector.html). The four companion articles read the four cells: [the interior](the-n-regular-spectrally-regular-stratum-in-the-informational-sector-mixed-and-polarised-states.html), [the centre](the-n-regular-spectrally-degenerate-stratum-in-the-informational-sector-the-maximally-mixed-state.html), [the boundary](the-n-degenerate-spectrally-regular-stratum-in-the-informational-sector-pure-states.html) and [the apex](the-n-degenerate-spectrally-degenerate-stratum-in-the-informational-sector-the-zero-element.html).
 
 ## The Two Readings in One Table
 
@@ -161,7 +161,7 @@ The word *null* is used for two objects, and the sector table separates them.
 
 ### I.14.a — The Count Is a Property of the Slice
 
-Read: the four sectors have real dimensions $8$, $6$, $6$, $4$ on the algebra and $4$, $3$, $1$, $0$ on the material slice, in the order $\Sigma_{11}$, $\Sigma_{01}$, $\Sigma_{10}$, $\Sigma_{00}$.
+Read: the four strata have real dimensions $8$, $6$, $6$, $4$ on the algebra and $4$, $3$, $1$, $0$ on the material slice, in the order $\Sigma_{11}$, $\Sigma_{01}$, $\Sigma_{10}$, $\Sigma_{00}$.
 
 A sector is cut by equations, and an equation has as many real consequences as the ambient space allows. On the algebra the norm is complex, so its vanishing is two real conditions; on the slice it is real, so its vanishing is one. The count is a property of the pair, the partition and the slice, and a statement about a sector that does not name its space is incomplete.
 
@@ -307,7 +307,7 @@ The cells of a slice are not the cells of the algebra. The norm is one real poly
 
 ### What the Reader Should Retain
 
-The four sectors of the material slice have dimensions $4$, $3$, $1$ and $0$, in the order $\Sigma_{11}$, $\Sigma_{01}$, $\Sigma_{10}$, $\Sigma_{00}$; the second predicate is *has a direction* and not *is massive*; the light cone is a three-dimensional stratum whose apex is the zero momentum; and the same table, read on the state slice, is the Bloch ball with its interior, its boundary and its centre, the fourth cell lying outside the normalization.
+The four strata of the material slice have dimensions $4$, $3$, $1$ and $0$, in the order $\Sigma_{11}$, $\Sigma_{01}$, $\Sigma_{10}$, $\Sigma_{00}$; the second predicate is *has a direction* and not *is massive*; the light cone is a three-dimensional stratum whose apex is the zero momentum; and the same table, read on the state slice, is the Bloch ball with its interior, its boundary and its centre, the fourth cell lying outside the normalization.
 
 ## Summary of Notation
 
@@ -329,12 +329,12 @@ The four sectors of the material slice have dimensions $4$, $3$, $1$ and $0$, in
 ## Further Reading
 
 - [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the partition on the complex algebra, the dimensions $8$, $6$, $6$, $4$ and the material share of each sector.
-- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the stratum $\Sigma_{01}$ on the material slice, its real dimension three and the Hermitian projector of a null momentum.
+- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), for the stratum $\Sigma_{01}$ on the material slice, its real dimension three and the Hermitian projector of a null momentum.
 - [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html), for the norm as the modulus, the branch of the square root and the invertibility wall.
 - [Four-Vectors and the Interval](four-vectors-and-the-interval.html), for the four-momentum on the material slice, its spectrum and the eigenprojectors in the other sector.
 - [The Mass Shell and the Scalar Part](the-mass-shell-and-the-scalar-part.html), for one polynomial read as a mass on one slice and as an impurity on the other.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the state slice, the Bloch ball and the linear entropy as the norm.
-- [The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html), for the nilpotent cone, the apex and the separation of nullness from radiation.
+- [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html), for the nilpotent cone, the apex and the separation of nullness from radiation.
 - [The Photon in Biquaternionic Form](the-photon-in-biquaternionic-form.html), for what the algebra supplies of the photon and what it does not.
 - [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Light Cone as a Zero-Divisor Cone](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone-in-the-biquaternion-algebra-the-light-cone.html), for the cone as the boundary of invertibility on the material slice.
 - [The Biquaternion Algebra as a JB-Algebra](../articles_maths/the-biquaternion-algebra-as-a-jb-algebra.html), for the cone of squares of the Hermitian sector and the positivity that the state slice uses.

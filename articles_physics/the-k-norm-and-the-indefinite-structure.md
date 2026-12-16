@@ -36,8 +36,8 @@ The readings are readings. Every physical name below is attached to an algebraic
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the norm, its homogeneity, its non-multiplicativity, the two sectors, the null set, the two partitions, the six restrictions, and the four reasons against a spectral split | [Kr-Regularity and Degeneracy in the Biquaternion Algebra](../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) |
-| the positive and the negative regions, their parametrisations, their topologies, their products and their inversion | [The Kr-Regular Sector](../articles_maths/the-kr-regular-sector.html) |
-| the null set, the doubly null corner lines, the isotropic units, the Witt index and the products of null elements | [The Kr-Degenerate Sector](../articles_maths/the-kr-degenerate-sector.html) |
+| the positive and the negative regions, their parametrisations, their topologies, their products and their inversion | [The Kr-regular stratum](../articles_maths/the-kr-regular-stratum.html) |
+| the null set, the doubly null corner lines, the isotropic units, the Witt index and the products of null elements | [The Kr-degenerate stratum](../articles_maths/the-kr-degenerate-stratum.html) |
 | the four forms, their Gram matrices, their inertia and the four algebraic norms | [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) |
 | the fundamental symmetry $J={}^{\natural}$ and the bridge to the definite form | [The Fundamental Symmetry of the Form](../articles_maths/the-fundamental-symmetry-of-the-form.html) |
 | the level sets, the complex hyperbolic ball, the real hyperbolic slice and the boundary | [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) |
@@ -719,7 +719,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 
 ## Further Reading
 
-The mathematics of this entry. [Kr-Regularity and Degeneracy in the Biquaternion Algebra](../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) carries the partition and the four reasons against a spectral split. [The Kr-Regular Sector](../articles_maths/the-kr-regular-sector.html) carries the two non-zero regions with their parametrisations, products and inversion. [The Kr-Degenerate Sector](../articles_maths/the-kr-degenerate-sector.html) carries the wall, its two strata and the corner lines.
+The mathematics of this entry. [Kr-Regularity and Degeneracy in the Biquaternion Algebra](../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) carries the partition and the four reasons against a spectral split. [The Kr-regular stratum](../articles_maths/the-kr-regular-stratum.html) carries the two non-zero regions with their parametrisations, products and inversion. [The Kr-degenerate stratum](../articles_maths/the-kr-degenerate-stratum.html) carries the wall, its two strata and the corner lines.
 
 The form itself. [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) places the K norm among the four. [The Fundamental Symmetry of the Form](../articles_maths/the-fundamental-symmetry-of-the-form.html) carries the operator $J$ and the bridge to the definite form. Remarkable Subspaces under the General Quaternionic Sesqualgebra carries the six restrictions.
 

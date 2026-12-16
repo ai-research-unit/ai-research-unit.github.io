@@ -396,7 +396,7 @@ $$
 $$
 which is a scalar operator only when the two moduli agree, and which is the operator behind the modulus–unit polar decomposition. The two are two slots of the table of the four products filled on both sides, and the second is the one that produces a cone of operators: its image is the quadrant $(|Q_{+}|^{2},|Q_{-}|^{2})$, of real dimension two.
 
-**The invertibles and the four sectors.** The group of invertibles is $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ in the frame, of four contractible components distinguished by the signs of the two idempotent coordinates, and it retracts onto $T^{2}$; the four sectors of *The Four Sectors of the Reduced Biquaternion Algebra* are the four sign patterns, read in the frame as the four quadrants of $\mathbb{R}^{2}$ and in the model as the four diagonal forms with positive or negative real entries. This is the difference from the split-complex category, where the four sectors were four quadrants of a plane: here each sector is a product of two half-planes of a complex line.
+**The invertibles and the four strata.** The group of invertibles is $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ in the frame, of four contractible components distinguished by the signs of the two idempotent coordinates, and it retracts onto $T^{2}$; the four strata of *The four strata of the Reduced Biquaternion Algebra* are the four sign patterns, read in the frame as the four quadrants of $\mathbb{R}^{2}$ and in the model as the four diagonal forms with positive or negative real entries. This is the difference from the split-complex category, where the four strata were four quadrants of a plane: here each sector is a product of two half-planes of a complex line.
 
 ## Summary
 

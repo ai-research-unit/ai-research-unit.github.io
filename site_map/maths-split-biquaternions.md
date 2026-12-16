@@ -48,7 +48,7 @@
 
 <a href="../articles_maths/the-reduced-norm-and-spectral-degeneracy-in-the-split-biquaternion-algebra.html">The Reduced Norm and Spectral Degeneracy in the Split-Biquaternion Algebra</a>
 
-<a href="../articles_maths/the-three-sectors-of-the-split-biquaternion-algebra.html">The Three Sectors of the Split-Biquaternion Algebra</a>
+<a href="../articles_maths/the-three-strata-of-the-split-biquaternion-algebra.html">The three strata of the Split-Biquaternion Algebra</a>
 
 #### Element Representations
 

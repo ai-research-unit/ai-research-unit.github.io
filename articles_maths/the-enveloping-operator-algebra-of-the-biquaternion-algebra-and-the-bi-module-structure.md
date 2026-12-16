@@ -2,7 +2,7 @@
 
 ## Introduction
 
-An algebra acts on itself in two ways at once: from the left, $\tilde Q_3\mapsto \tilde Q_1\tilde Q_3$, and from the right, $\tilde Q_3\mapsto \tilde Q_3\tilde Q_2$. The corpus studies the two families of operators in *Operators Acting on One Side*, and their products in *Operators Acting on Two Sides*, for the indefinite general plain form, and it uses their commuting product in *Two-Sided Operators on the N-Regular Sector*, §*The Eigenbasis and the Two Spinor Slots*. What the corpus does not yet carry is the **algebra** in which the pair of actions naturally lives. That algebra is the **enveloping algebra**
+An algebra acts on itself in two ways at once: from the left, $\tilde Q_3\mapsto \tilde Q_1\tilde Q_3$, and from the right, $\tilde Q_3\mapsto \tilde Q_3\tilde Q_2$. The corpus studies the two families of operators in *Operators Acting on One Side*, and their products in *Operators Acting on Two Sides*, for the indefinite general plain form, and it uses their commuting product in *Two-Sided Operators on the N-regular stratum*, §*The Eigenbasis and the Two Spinor Slots*. What the corpus does not yet carry is the **algebra** in which the pair of actions naturally lives. That algebra is the **enveloping algebra**
 
 $$
 \mathbb B^{\mathrm e} = \mathbb B\otimes_{\mathbb C}\mathbb B_{\mathrm{opp}},
@@ -22,7 +22,7 @@ $$
 
 so that the left action of $\mathbb B^{\mathrm e}$ on $\mathbb B$ is faithful and exhausts the linear operators. The second is the reading that follows: the left multiplications $L_{\tilde Q_1}=\tilde Q_1\otimes\mathbb 1_{\mathrm{opp}}$ and the right multiplications $R_{\tilde Q_2}=\mathbb 1\otimes \tilde Q_{\mathrm{opp},2}$ are **two commuting copies of $\mathbb B$ and $\mathbb B_{\mathrm{opp}}$ inside one endomorphism algebra**, of the same algebraic type, and the biquaternion algebra is a **bi-module** over the pair. The corpus's recorded question of which of the two actions is the physical matter representation then has a precise algebraic location: the question is not about the existence of one action or the other, since both are present and of the same type, but about which factor of the enveloping algebra a given physical degree of freedom uses.
 
-The article is pure algebra. The one-sided operators are *Operators Acting on One Side*; the two-sided operators are *Operators Acting on Two Sides*; the general operator theory of an algebra is *The Operators on an Algebra*, whose left and right multiplications and whose double centraliser are the starting point here; the modules and the standard bi-module $_{\mathbb B}S_{\mathbb C}$ are *The Category of Modules in the Biquaternion Algebra*; and the spectral consequences of the Kronecker-product form of the two actions are *The Spectrally Regular Sector and Eigenbasis of a Biquaternion in Matrix Element Representations*, §*The Diagonal Form*.
+The article is pure algebra. The one-sided operators are *Operators Acting on One Side*; the two-sided operators are *Operators Acting on Two Sides*; the general operator theory of an algebra is *The Operators on an Algebra*, whose left and right multiplications and whose double centraliser are the starting point here; the modules and the standard bi-module $_{\mathbb B}S_{\mathbb C}$ are *The Category of Modules in the Biquaternion Algebra*; and the spectral consequences of the Kronecker-product form of the two actions are *The spectrally regular stratum and Eigenbasis of a Biquaternion in Matrix Element Representations*, §*The Diagonal Form*.
 
 ## The Two Regular Representations
 

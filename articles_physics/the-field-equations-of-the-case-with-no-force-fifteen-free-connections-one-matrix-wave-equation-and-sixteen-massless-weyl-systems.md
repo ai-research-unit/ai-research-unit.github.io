@@ -198,7 +198,7 @@ The fermions in a prescribed $\Xi$. Take $\Xi$ a fixed solution of the scalar eq
 
 ## Plane Waves and Dispersions
 
-Every linear sector has a plane-wave basis, and the three dispersions are the three masses. With $\Box=\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}^{2}$ in the frame's convention and $k^{2}\equiv\sum_{\imath}\varepsilon_{\imath}k_{\imath}^{2}$, a mode $e^{ik\cdot x}$ satisfies:
+Every linear part has a plane-wave basis, and the three dispersions are the three masses. With $\Box=\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}^{2}$ in the frame's convention and $k^{2}\equiv\sum_{\imath}\varepsilon_{\imath}k_{\imath}^{2}$, a mode $e^{ik\cdot x}$ satisfies:
 
 | sector | amplitude | on-shell condition | multiplicity |
 |---|---|---|---|

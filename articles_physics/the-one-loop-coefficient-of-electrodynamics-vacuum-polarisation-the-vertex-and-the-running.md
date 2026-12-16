@@ -188,7 +188,7 @@ $$
 
 and **there is no third term**: the momentum sum multiplies the central direction and is what the charge multiplies, the momentum difference multiplies a bivector and is what the moment multiplies. The split is a property of the product of two directions and not an approximation.
 
-**The three structures land in three sectors, and the assignment is forced.** A rotation-type bivector acts as a left multiplication by $i\vec e_m$, which the star fixes, $(i\vec e_m)^{*}=i\vec e_m$; it is therefore Hermitian and lies in the **informational** sector $\mathbb{B}_{\Psi}$. A boost-type bivector is two-sided, $i\vec e_{\imath}(\cdot)\vec e_z$, and the star reverses the order and conjugates each factor, $(aQb)^{*}=b^{*}Q^{*}a^{*}$; with $(i\vec e_{\imath})^{*}=i\vec e_{\imath}$ and $\vec e_z^{*}=-\vec e_z$ the two factors' classes are opposite, so the insertion is anti-Hermitian and lies in the **material** sector $\mathbb{B}_{\Phi}$. The convection term is central, in neither.
+**The three structures land in three strata, and the assignment is forced.** A rotation-type bivector acts as a left multiplication by $i\vec e_m$, which the star fixes, $(i\vec e_m)^{*}=i\vec e_m$; it is therefore Hermitian and lies in the **informational** sector $\mathbb{B}_{\Psi}$. A boost-type bivector is two-sided, $i\vec e_{\imath}(\cdot)\vec e_z$, and the star reverses the order and conjugates each factor, $(aQb)^{*}=b^{*}Q^{*}a^{*}$; with $(i\vec e_{\imath})^{*}=i\vec e_{\imath}$ and $\vec e_z^{*}=-\vec e_z$ the two factors' classes are opposite, so the insertion is anti-Hermitian and lies in the **material** sector $\mathbb{B}_{\Phi}$. The convection term is central, in neither.
 
 $$
 \boxed{\;\text{magnetic: }i\vec e_m\in\mathbb{B}_{\Psi}\ \text{(Hermitian)},\qquad

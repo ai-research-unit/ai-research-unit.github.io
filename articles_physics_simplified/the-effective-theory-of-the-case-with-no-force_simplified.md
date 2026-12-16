@@ -7,7 +7,7 @@
 
 ## The Load-Bearing Ideas
 
-### 1. Three sectors, one deleted
+### 1. Three strata, one deleted
 
 | sector | contribution | at the value |
 |---|---|---|

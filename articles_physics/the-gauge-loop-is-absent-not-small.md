@@ -158,7 +158,7 @@ should produce. The parent's $\alpha_{4}/\pi$ is defined because a gauge loop ex
 case has none, and a percentage for it would price a term that is not in the effective action.
 
 **What the corner keeps.** The small parameter $\frac{1}{2\pi}$ and the series in it are intact, and the first neglected term
-is still named. What the corner loses is one of its three sectors and its error bar's currency.
+is still named. What the corner loses is one of its three strata and its error bar's currency.
 
 ## Three Ways a Coupling Leaves a Formula
 

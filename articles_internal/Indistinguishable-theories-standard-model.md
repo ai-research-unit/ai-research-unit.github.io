@@ -35,7 +35,7 @@ $$
 
 **The three caveats, and each narrows the theorem.**
 
-- The theorem assumes a **mass gap**, so that one-particle states are isolated and asymptotic fields exist. In a theory with only massless particles, Haag's theorem and the infraparticle structure of QED make the statement about "the same S-matrix" harder to even state. The Standard Model has both regimes, so the criterion is applied sector by sector.
+- The theorem assumes a **mass gap**, so that one-particle states are isolated and asymptotic fields exist. In a theory with only massless particles, Haag's theorem and the infraparticle structure of QED make the statement about "the same S-matrix" harder to even state. The Standard Model has both regimes, so the criterion is applied stratum by stratum.
 - The theorem assumes the **same asymptotic spectrum**. A completion that adds an exactly stable particle with non-zero coupling changes the S-matrix at every order, and no rewriting removes it.
 - The theorem is **perturbative**. It does not forbid a non-perturbative difference in the vacuum structure, in the spectrum of line operators, or in the $\theta$ periods. Those are the subject of §3.
 

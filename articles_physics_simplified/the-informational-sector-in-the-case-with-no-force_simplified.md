@@ -13,7 +13,7 @@ The material/informational split is the $\pm1$ eigenspace decomposition of the i
 
 What changes is the *dynamics*: the fifteen connections interact with nothing, so the density's evolution simplifies while its structure does not.
 
-The three densities remain three carriers in one algebra, not three sectors.
+The three densities remain three carriers in one algebra, not three strata.
 
 ### 2. Additive entropy, and what it means
 

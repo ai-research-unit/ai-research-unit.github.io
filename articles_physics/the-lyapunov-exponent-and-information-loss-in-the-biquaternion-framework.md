@@ -246,7 +246,7 @@ The last point locates the boundary precisely. Positive Lyapunov exponents are a
 
 **Imported from standard dynamical-systems theory.** The definition of the Lyapunov exponent and the multiplicative ergodic theorem; the divergence identity $\sum_{\imath\in\{x,y,z\}}\varkappa_{\mathrm{lyp},\imath} = \langle\vec\nabla_\Phi\cdot f\rangle_{*}$; Pesin's formula $h_{\rm KS} = \sum_{\varkappa_{\mathrm{lyp},\imath}>0}\varkappa_{\mathrm{lyp},\imath}$; the integrability of two-dimensional Hamiltonian flows; and the trace-distance contractivity of completely positive trace-preserving maps. These are transcribed as standard.
 
-**Not supplied.** The framework does not derive the dephasing rate $\Gamma$; it does not select which channel is realised; it has no positive exponent and therefore no chaos in its linear sector; and it makes no prediction that differs from the standard Lyapunov analysis of a two-level system. What it supplies is the geometric quantity — the biquaternion norm — in terms of which the exponents and the entropy production are one accounting.
+**Not supplied.** The framework does not derive the dephasing rate $\Gamma$; it does not select which channel is realised; it has no positive exponent and therefore no chaos in its linear part; and it makes no prediction that differs from the standard Lyapunov analysis of a two-level system. What it supplies is the geometric quantity — the biquaternion norm — in terms of which the exponents and the entropy production are one accounting.
 
 ## Summary
 

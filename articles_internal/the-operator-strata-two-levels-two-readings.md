@@ -2,7 +2,7 @@
 
 ## The Plan
 
-**One grid: four strata, four levels.** The strata are the corpus's own four sectors, named by the two bits $\langle\tilde Q\rangle_{\natural}$ (N-regular or N-degenerate) and $B^{2}$ (spectrally regular or spectrally degenerate). The levels are the four readings of an operator: the algebra of its matrix (§1), the same with derivative entries (§2), the physics of the element (§3), the physics of the gradient (§4).
+**One grid: four strata, four levels.** The strata are the corpus's own four strata, named by the two bits $\langle\tilde Q\rangle_{\natural}$ (N-regular or N-degenerate) and $B^{2}$ (spectrally regular or spectrally degenerate). The levels are the four readings of an operator: the algebra of its matrix (§1), the same with derivative entries (§2), the physics of the element (§3), the physics of the gradient (§4).
 
 **The two bits are a determinant and a discriminant.**
 
@@ -53,7 +53,7 @@ $$
 
 The scale is the modulus, $\varrho=\sqrt{\lvert\langle\tilde Q\rangle_{\natural}\rvert}$, the phase is half the argument of the norm, $\alpha=\tfrac12\operatorname{Arg}\langle\tilde Q\rangle_{\natural}$, the boost has a free rapidity and a free axis, the rotor has a free angle and a free axis. Everything is computed from $Q_{t},Q_{x},Q_{y},Q_{z}$ by closed formulas — *The Complete Polar Decomposition of an N-Regular Biquaternion*, §*The Result in Terms of the Coordinates*, where the two unit factors are boxed exactly as above.
 
-**What it costs.** Nothing. The stratum is the only one where the polar word and the spectral decomposition are both available; *The N-Regular, Spectrally Regular Sector: Apotent Elements*, §*Consequences*: "in $\Sigma_{01}$ the polar word fails while the spectral decomposition survives, and in $\Sigma_{10}$ the spectral decomposition fails while the polar word survives."
+**What it costs.** Nothing. The stratum is the only one where the polar word and the spectral decomposition are both available; *The N-Regular, spectrally regular stratum: Apotent Elements*, §*Consequences*: "in $\Sigma_{01}$ the polar word fails while the spectral decomposition survives, and in $\Sigma_{10}$ the spectral decomposition fails while the polar word survives."
 
 **Its dimension.** Eight real, that is four complex: the stratum is an open set of $\mathbb{C}^{4}$.
 
@@ -73,7 +73,7 @@ $$
 \mathrm{rank}\bigl(L_{\tilde Q}-Q_{t}\bigr)=2,\qquad \bigl(L_{\tilde Q}-Q_{t}\bigr)^{2}=0 .
 $$
 
-Two Jordan blocks of size two, no eigenbasis, minimal polynomial $(x-Q_{t})^{2}$. *One-Sided Operators on the N-Regular Sector*, §*The Exponential at the Wall*: "Their product has the single eigenvalue $Q_{t}$, with two Jordan blocks of size two, and its spectrum carries no angle at all." On the scalar line $L_{\tilde Q}=Q_{t}$ exactly, which is diagonalisable, and the second bit is the only thing that keeps it out of $\Sigma_{11}$.
+Two Jordan blocks of size two, no eigenbasis, minimal polynomial $(x-Q_{t})^{2}$. *One-Sided Operators on the N-regular stratum*, §*The Exponential at the Wall*: "Their product has the single eigenvalue $Q_{t}$, with two Jordan blocks of size two, and its spectrum carries no angle at all." On the scalar line $L_{\tilde Q}=Q_{t}$ exactly, which is diagonalisable, and the second bit is the only thing that keeps it out of $\Sigma_{11}$.
 
 **The polar representation.** The word survives with the same four factors, and it is rigid.
 
@@ -117,7 +117,7 @@ $$
 \mathrm{spec}\,L_{\tilde Q}=\{c,c,0,0\},\qquad L_{\tilde Q}^{2}=c\,L_{\tilde Q},\qquad \text{minimal polynomial } x(x-c).
 $$
 
-The spectrum is $\{c,0\}$ for the element and $\{c,c,0,0\}$ for the matrix, because each eigenvalue is carried twice. The minimal polynomial is square-free, so **the operator is diagonalisable despite being singular**: image and kernel are complementary, each of dimension two, and there is no Jordan defect. *The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements*, §*Spectrum and Minimal Polynomial*: "The spectrum is $\{c,0\}$, with distinct roots, and the minimal polynomial is $X(X-c)$. The element is semisimple"; §*The One-Sided Operators*: "Both operators have complex rank $2$, with images the minimal left and right ideals $\mathbb{B}\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}\mathbb{B}$".
+The spectrum is $\{c,0\}$ for the element and $\{c,c,0,0\}$ for the matrix, because each eigenvalue is carried twice. The minimal polynomial is square-free, so **the operator is diagonalisable despite being singular**: image and kernel are complementary, each of dimension two, and there is no Jordan defect. *The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements*, §*Spectrum and Minimal Polynomial*: "The spectrum is $\{c,0\}$, with distinct roots, and the minimal polynomial is $X(X-c)$. The element is semisimple"; §*The One-Sided Operators*: "Both operators have complex rank $2$, with images the minimal left and right ideals $\mathbb{B}\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}\mathbb{B}$".
 
 **The polar representation.** The four-factor word fails, and it fails at the modulus, not at the angles:
 
@@ -151,7 +151,7 @@ $$
 L_{\tilde Q}\neq0,\qquad L_{\tilde Q}^{2}=0,\qquad \mathrm{rank}\,L_{\tilde Q}=2,
 $$
 
-with minimal polynomial $x^{2}$, not $x$. The image lies inside the kernel and there is no eigenbasis. *The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements*, §*The One-Sided Operators*: "Left and right multiplication by $\tilde Q$ both have complex rank $2$, with kernels $A(\tilde Q)$ and $B(\tilde Q)$. Both are square-zero operators"; §*Spectrum and Minimal Polynomial*: "The spectrum is $\{0\}$ and the minimal polynomial is $X^2$, not $X$".
+with minimal polynomial $x^{2}$, not $x$. The image lies inside the kernel and there is no eigenbasis. *The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements*, §*The One-Sided Operators*: "Left and right multiplication by $\tilde Q$ both have complex rank $2$, with kernels $A(\tilde Q)$ and $B(\tilde Q)$. Both are square-zero operators"; §*Spectrum and Minimal Polynomial*: "The spectrum is $\{0\}$ and the minimal polynomial is $X^2$, not $X$".
 
 **The polar representation.** There is no word. The modulus–unit form and the four-factor word both fail, since there is no scalar part to carry a scale or a phase, and *the same article* records it: "The modulus is $\Rho=\sqrt{\langle\tilde Q\rangle_{\natural}}=0$, so the modulus–unit polar decomposition ... has no value on the sector: there is no unit factor of norm one."
 

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{10}$ scaled unipotent and $\Sigma_{00}$ nilpotent. The nilpotent name is the literal one and not the trivial one, since $\Sigma_{00}=\mathrm{M}$ is the whole square-zero line; the other two names are not asserted, $\Sigma_{11}$ and $\Sigma_{01}$ being empty.
+**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{10}$ scaled unipotent and $\Sigma_{00}$ nilpotent. The nilpotent name is the literal one and not the trivial one, since $\Sigma_{00}=\mathrm{M}$ is the whole square-zero line; the other two names are not asserted, $\Sigma_{11}$ and $\Sigma_{01}$ being empty.
 
 The dual-number algebra $\mathbb{C}_{\mathrm{dln},R} = R[\varepsilon]/(\varepsilon^2)$ is the simplest algebra over a field in which the characteristic polynomial of every element is a square. For $Q=a+b\varepsilon$, left multiplication has characteristic polynomial $(X-a)^2$, so the spectrum is the singleton $\{a\}$: the two eigenvalues of a quadratic have coalesced before any condition is imposed. This article defines the eigenvalue problem, proves the coalescence, and separates two notions that the coalescence puts at risk of being confused. **Spectral degeneracy** is the repetition of the eigenvalue; it holds for every element. **Defect** is the absence of an eigenbasis; it holds exactly when $b\neq0$. The first is universal, the second is a proper subset of the algebra, and the whole of the spectral theory of $\mathbb{C}_{\mathrm{dln},R}$ is the distance between them.
 
@@ -18,7 +18,7 @@ $$
 \langle Q\rangle = Q\bar Q = (a + b\varepsilon)(a - b\varepsilon) = a^2,
 $$
 
-where $\bar Q = a - b\varepsilon$ is dual conjugation. The norm is a degenerate quadratic form of rank one, multiplicative, with radical the maximal ideal $\mathrm{M} = (\varepsilon) = \{a = 0\}$; it vanishes exactly on $\mathrm{M}$ and is non-zero exactly on the invertibles. These facts are those of *Dual-Numbers Norm and Invertibility*. The **characteristic polynomial** of $Q$ is the characteristic polynomial of $L_Q$; it is computed below. The matrix-element representation $\mathsf{M}_2$ of *Dual-Numbers Matrix Element Representation* is used only to compare conventions, and the eigenvalue decomposition of a general element is *The Eigenvalue Decomposition of an Element*. The companion articles *The Defective Sector of the Dual-Number Algebra* and *Relations between the Dual Norm and Spectral Degeneracy* take up the defect and the comparison with the norm.
+where $\bar Q = a - b\varepsilon$ is dual conjugation. The norm is a degenerate quadratic form of rank one, multiplicative, with radical the maximal ideal $\mathrm{M} = (\varepsilon) = \{a = 0\}$; it vanishes exactly on $\mathrm{M}$ and is non-zero exactly on the invertibles. These facts are those of *Dual-Numbers Norm and Invertibility*. The **characteristic polynomial** of $Q$ is the characteristic polynomial of $L_Q$; it is computed below. The matrix-element representation $\mathsf{M}_2$ of *Dual-Numbers Matrix Element Representation* is used only to compare conventions, and the eigenvalue decomposition of a general element is *The Eigenvalue Decomposition of an Element*. The companion articles *The defective set of the Dual-Number Algebra* and *Relations between the Dual Norm and Spectral Degeneracy* take up the defect and the comparison with the norm.
 
 ## The Eigenvalue Problem
 
@@ -295,10 +295,10 @@ The comparison with the neighbouring algebras is the comparison of discriminants
 - [Dual-Numbers Norm and Invertibility](dual-numbers-norm-and-invertibility.html), for the norm, its degeneracy, the Euclidean form and the invertibility criterion.
 - [$M_2(R)$ Triangular Representation](m2r-triangular-representation.html), for the matrix model, the characteristic polynomial and the transpose convention.
 - [Dual-Numbers Linear Representations](dual-numbers-linear-representations.html), for the regular representation in the basis $(1,\varepsilon)$.
-- [The Defective Sector of the Dual-Number Algebra](the-defective-sector-of-the-dual-number-algebra.html), for the defect, its two strata, the module picture and the polar decomposition.
+- [The defective set of the Dual-Number Algebra](the-defective-set-of-the-dual-number-algebra.html), for the defect, its two strata, the module picture and the polar decomposition.
 - [Relations between the Dual Norm and Spectral Degeneracy](relations-between-the-dual-norm-and-spectral-degeneracy.html), for the comparison of the norm and the defect and the chain of invariants.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the same distinction on the biquaternion spectral-degenerate cone.
-- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four sectors in the biquaternion algebra.
+- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four strata in the biquaternion algebra.
 - [Nilpotent Elements and the Jordan–Chevalley Decomposition](nilpotent-elements-and-the-jordan-chevalley-decomposition.html), for the additive decomposition $Q=a\cdot1+b\varepsilon$.
 - [Modules over $k[x]$ and the Jordan Form](modules-over-kx-and-the-jordan-form.html), for the Jordan block and the module picture of the defect.
 - [The Eigenvalue Decomposition of an Element](the-eigenvalue-decomposition-of-an-element.html), for the spectral decomposition in the general theory.

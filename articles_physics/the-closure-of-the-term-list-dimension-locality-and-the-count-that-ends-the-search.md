@@ -60,7 +60,7 @@ Third, the count is silent about terms built from objects the corpus has not int
 
 Because a filter without a finite domain is not a procedure. The invariance test is linear and computable, but *computable over what* has to be answered first. **The count answers it**: the candidate space is finite at dimension four, so the filter runs to completion, and the short list of admitted terms is a result rather than an impression.
 
-This is the sense in which the two filters are ordered. The count and the carrier fix the domain; invariance selects inside it. **Neither can substitute for the other**: a count without invariance gives every admissible-dimension contraction, and invariance without a count has nothing finite to run on. The corpus's *one action per force* is the composition of the two, and it is why four sectors with four groups arrive at the same short list — the domain is the same, and the selection is the same.
+This is the sense in which the two filters are ordered. The count and the carrier fix the domain; invariance selects inside it. **Neither can substitute for the other**: a count without invariance gives every admissible-dimension contraction, and invariance without a count has nothing finite to run on. The corpus's *one action per force* is the composition of the two, and it is why four strata with four groups arrive at the same short list — the domain is the same, and the selection is the same.
 
 **And the honest ceiling.** The count proves finiteness and not uniqueness. Several admitted terms of the same dimension remain, and their coefficients are declared — which is the next article's subject, and the reason this article's title says *the count that ends the search* and not *the count that fixes the answer*.
 

@@ -144,7 +144,7 @@
 
 <a href="../articles_physics/wave-particle-duality-and-the-weight-of-a-level-set.html">Wave–Particle Duality and the Weight of a Level Set</a>
 
-<a href="../articles_physics/the-differentiable-field-one-primary-equation-and-the-linear-sector.html">The Differentiable Field: One Primary Equation and the Linear Sector</a>
+<a href="../articles_physics/the-differentiable-field-one-primary-equation-and-the-linear-part.html">The Differentiable Field: One Primary Equation and the linear part</a>
 
 <a href="../articles_physics/the-three-wavenumbers-of-a-particle.html">The Three Wavenumbers of a Particle</a>
 

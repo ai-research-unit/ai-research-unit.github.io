@@ -51,7 +51,7 @@ the pion constants $m_\pi=4.41\times10^{-21}$ and $f_\pi=3.02\times10^{-21}$ giv
 
 ### 4. The theta term is this anomaly read backwards
 
-A term $\theta\,\frac{\alpha_u}{2}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$ and the axial anomaly carry the **same coefficient**, because an axial rotation shifts $\theta$ by $4\pi\alpha_u$. **The anomaly says the rotation moves a parameter; the theta term says the parameter is observable** — one structure from its two sides.
+A term $\theta\,\frac{\alpha_u}{2}\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}$ and the axial anomaly carry the **same coefficient**, because an axial rotation shifts $\theta$ by $4\pi\alpha_u$. **The anomaly says the rotation moves a parameter; the theta term says the parameter is observable** — one structure from its two sides.
 
 A total derivative is invisible in the **equations** and visible in the **measure** (Fujikawa's Jacobian), so what it changes is the physics of boundary data: transported axial charge, instanton number, vacuum $\theta$-dependence. **The census's four terms omit $\theta\epsilon FF$ as a choice**, and the anomaly is what makes the omission physical: an irreducible coefficient is a parameter.
 

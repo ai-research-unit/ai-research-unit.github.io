@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-regulator-and-the-subtraction-of-the-no-scalar-case.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Dimensional regularisation over three sectors — connection, ghost, fermion — and five counterterms:
+**Claim.** Dimensional regularisation over three strata — connection, ghost, fermion — and five counterterms:
 $Z_{3}$, $Z_{2}$, $Z_{1}$, $Z_{g}$, $Z_{\zeta}$. No scalar counterterm of any kind.
 
 ## The Load-Bearing Ideas

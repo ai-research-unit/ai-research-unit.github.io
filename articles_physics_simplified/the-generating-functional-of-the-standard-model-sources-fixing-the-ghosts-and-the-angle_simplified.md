@@ -60,7 +60,7 @@ The axial rotation is anomalous and moves $\theta$ while rotating the mass matri
 
 Three checks: $\theta$ is periodic, $\theta$ does not run (a dimensionless coefficient of a dimension-four total derivative), and $\theta\to-\theta$ under $CP$ so its observable is an electric dipole moment.
 
-The density is a divergence of a Chern–Simons current, $F\tilde F=\partial_{\imath}K_{\imath}$ with $K_{\imath}=2\epsilon_{\imath\jmath\rho\sigma}(A_{a,\jmath}\partial_{\rho}A_{a,\sigma}+\tfrac23g_{s}f_{abc}A_{a,\jmath}A_{b,\rho}A_{c,\sigma})$, so the operator adds no local dynamics and its integral is a surface term. That is why the parameter is topological and why the vacuum splits into sectors instead of acquiring a term.
+The density is a divergence of a Chern–Simons current, $F\tilde F=\partial_{\imath}K_{\imath}$ with $K_{\imath}=2\sum_{\jmath,\rho,\sigma}\sum_a\epsilon_{\imath\jmath\rho\sigma}(A_{a,\jmath}\partial_{\rho}A_{a,\sigma}+\tfrac23g_{s}\sum_{b,c}f_{abc}A_{a,\jmath}A_{b,\rho}A_{c,\sigma})$, so the operator adds no local dynamics and its integral is a surface term. That is why the parameter is topological and why the vacuum splits into sectors instead of acquiring a term.
 
 ### 6. The chiral measure and the four conditions
 

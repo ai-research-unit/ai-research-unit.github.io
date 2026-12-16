@@ -130,7 +130,7 @@
 
 <a href="../articles_physics_simplified/wave-particle-duality-and-the-weight-of-a-level-set_simplified.html">Wave–Particle Duality and the Weight of a Level Set (simplified)</a>
 
-<a href="../articles_physics_simplified/the-differentiable-field-one-primary-equation-and-the-linear-sector_simplified.html">The Differentiable Field: One Primary Equation and the Linear Sector (simplified)</a>
+<a href="../articles_physics_simplified/the-differentiable-field-one-primary-equation-and-the-linear-part_simplified.html">The Differentiable Field: One Primary Equation and the linear part (simplified)</a>
 
 <a href="../articles_physics_simplified/the-three-wavenumbers-of-a-particle_simplified.html">The Three Wavenumbers of a Particle (simplified)</a>
 

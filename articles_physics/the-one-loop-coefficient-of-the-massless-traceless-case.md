@@ -28,10 +28,10 @@ minimum are a second derivative of a different object.
 **The scope.** Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$, at one loop, in minimal subtraction.
 
 **Position.** The coefficient article of *Biquaternion Universe Primordial Model Massless-Traceless*. It
-assembles $A$ from the three sectors and separates it from the two other computations the corpus calls by the
+assembles $A$ from the three strata and separates it from the two other computations the corpus calls by the
 same name; the minimisation is §*The Effective Theory*'s.
 
-## The Three Sectors
+## The three strata
 
 The one-loop potential's logarithm is a sum over every field of $\pm\tfrac14 m^{4}\ln(m^{2}/\mu^{2})$, rewritten
 in the background $\Xi=\xi\mathsf U_{\mathrm{dir}}$ with $m^{2}=\xi^{2}k$:
@@ -88,7 +88,7 @@ and its sign is $\operatorname{sign}\lambda_{1}$ on the whole bounded cone: for 
 $\lambda_{1}\lambda_{2}$ term is bounded below by $-\tfrac14\lambda_{1}^{2}$ and the bracket is at least
 $\tfrac23\lambda_{1}^{2}$, while for $\lambda_{1}<0$ it is at most $-\tfrac{34}{3}\lambda_{1}^{2}$. So the
 scalar determinant **always prefers the direction the tree disprefers** — $D$ when $\lambda_{1}>0$ and the even
-split when $\lambda_{1}<0$. That is the first of the three sectors' statements, and it is the one a reader is
+split when $\lambda_{1}<0$. That is the first of the three strata' statements, and it is the one a reader is
 most likely to get backwards.
 
 **The connection term.** The masses are $g_{4}^{2}\xi^{2}w_{a}$ with $w_{a}$ the eigenvalues of
@@ -194,7 +194,7 @@ quartics do. That is why the case's coefficient has a different *shape* and the 
 
 ## Checks
 
-1. $A$ is the sum of three sectors with $n=+1,+3,-4$ and no other field.
+1. $A$ is the sum of three strata with $n=+1,+3,-4$ and no other field.
 2. $\operatorname{tr}H^{2}$ at $D$, $E$ and the identity is $\tfrac{269}{12}\lambda_{1}^{2}+86\lambda_{1}\lambda_{2}+92\lambda_{2}^{2}$,
    $\tfrac{71}{4}\lambda_{1}^{2}+70\lambda_{1}\lambda_{2}+92\lambda_{2}^{2}$ and
    $36\lambda_{1}^{2}+108\lambda_{1}\lambda_{2}+96\lambda_{2}^{2}$.
@@ -210,7 +210,7 @@ quartics do. That is why the case's coefficient has a different *shape* and the 
 
 ## Summary
 
-The one-loop coefficient of the case is a sum of three sectors: the fifteen's Hessian squared, the fifteen
+The one-loop coefficient of the case is a sum of three strata: the fifteen's Hessian squared, the fifteen
 connections' mass-squared eigenvalues squared, and the fermion trace. Its value depends on the direction through
 $\operatorname{tr}H^{2}(\mathsf U_{\mathrm{dir}})$, $\sum w_{a}^{2}$ and $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$; the scalar determinant
 always prefers the direction the tree disprefers, the gauge determinant always prefers the one-against-three,

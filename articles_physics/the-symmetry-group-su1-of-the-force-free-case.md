@@ -30,7 +30,7 @@ The rest of the article does four things. It says what the category's group inde
 - Companion article [*The Primordial Model: Four Lines, Fifteen Generators, One Declaration*](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), for the top rung and its count.
 - Companion article [*Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$: The $\mathrm{SU}(3)$ Wall, Restated*](quantum-chromodynamics-as-the-residual-of-su4.html), for the strong rung as a stabiliser of the rung above it.
 - Companion article [*Rank Five From Three: The Weak Factors as a Condensate Index*](rank-five-from-three-the-weak-factors-as-a-condensate-index.html) and [*The Photon as the Unbroken Mixture*](the-photon-as-the-unbroken-mixture.html), for the intermediate rungs.
-- Companion article [*The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators*](the-compact-sector-of-the-biquaternions-is-u2.html), for the stage's compact group and the ceiling that keeps the upper rungs outside the algebra.
+- Companion article [*The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators*](the-compact-subalgebra-of-the-biquaternions-is-u2.html), for the stage's compact group and the ceiling that keeps the upper rungs outside the algebra.
 - Companion article [*The Lorentz Group as Biquaternion Norm Automorphisms*](the-lorentz-group-as-biquaternion-norm-automorphisms.html), for the stage's kinematic group, which is common to all rungs.
 - Companion article [*The Minimal Coupling in Biquaternionic Form*](the-minimal-coupling-in-biquaternionic-form.html), for the coupling whose vanishing defines this category.
 
@@ -148,7 +148,7 @@ The ladder is nested, $\mathrm{SU}(1)\subset\mathrm{SU}(2)\subset\mathrm{SU}(3)\
 - [*Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$*](quantum-chromodynamics-as-the-residual-of-su4.html), for the strong rung as a stabiliser.
 - [*Rank Five From Three*](rank-five-from-three-the-weak-factors-as-a-condensate-index.html) and [*The Photon as the Unbroken Mixture*](the-photon-as-the-unbroken-mixture.html), for the intermediate rungs.
 - [*The Restructuring of the Primordial Model*](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html), for the descent between rungs.
-- [*The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$*](the-compact-sector-of-the-biquaternions-is-u2.html), for the stage's compact group and the ceiling on the upper rungs.
+- [*The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$*](the-compact-subalgebra-of-the-biquaternions-is-u2.html), for the stage's compact group and the ceiling on the upper rungs.
 - [*The Lorentz Group as Biquaternion Norm Automorphisms*](the-lorentz-group-as-biquaternion-norm-automorphisms.html), for the stage's kinematic group.
 - [*The Minimal Coupling in Biquaternionic Form*](the-minimal-coupling-in-biquaternionic-form.html), for the coupling whose vanishing defines this category.
 - [*Algebra and Element Conventions*](../articles_maths/algebra-and-element-conventions.html), for the norm and the conjugation.

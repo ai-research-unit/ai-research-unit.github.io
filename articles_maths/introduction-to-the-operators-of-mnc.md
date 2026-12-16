@@ -54,7 +54,7 @@ they satisfy $T_{A,B}=L_AR_B=R_BL_A$, and every other object of the series is on
 
 **Half-integers.** At $n=2$ the module has spin $\tfrac12$ and the algebra has spins $0,1$. At general $n$ the module has spin $\tfrac{(n-1)}{2}$, half-integral exactly when $n$ is even, while the algebra always carries integer spins only. The biquaternion half-integral carriers are therefore a property of the module, not of the algebra.
 
-**The four sectors.** The reduced biquaternion algebra has four sectors and one of them is the origin. In $M_n$ the four sectors still exist as a partition, but the degenerate one is no longer a point for $n\ge3$. *The Operators on the Four Sectors of $M_n(\mathbb{C})$* states which parts survive.
+**The four strata.** The reduced biquaternion algebra has four strata and one of them is the origin. In $M_n$ the four strata still exist as a partition, but the degenerate one is no longer a point for $n\ge3$. *The Operators on the four strata of $M_n(\mathbb{C})$* states which parts survive.
 
 ## The Metric Layer
 
@@ -74,7 +74,7 @@ the first because the Frobenius norm of a Kronecker product is the product of th
 
 **The real Lie algebra.** The exponentials of $L_A$ and $R_B$ generate $(GL_n\times GL_n)/\mathbb{C}^{\times}$, of complex dimension $2n^2-1$. Its compact real form is $(U(n)\times U(n))/U(1)$, of real dimension $2n^2-1$.
 
-**The four sectors.** With $N$-regular meaning invertible and spectrally regular meaning $n$ distinct eigenvalues, the four sectors have complex dimensions
+**The four strata.** With $N$-regular meaning invertible and spectrally regular meaning $n$ distinct eigenvalues, the four strata have complex dimensions
 $$
 n^2,\qquad n^2-1,\qquad n^2-1,\qquad n^2-2 ,
 $$
@@ -103,7 +103,7 @@ the last at any $n\ge2$. The fourth is never a point in $M_n$: at $n=2$ it is th
 
 **Then the structures.** *The Classification of the Structures of the Operators*, then the real and the complex volumes, each with its Lie algebras and Lie groups.
 
-**Then the sectors.** *The Operators on the Four Sectors* and *The Spectral Sectors and the Operators*.
+**Then the sectors.** *The Operators on the four strata* and *The spectral strata and the Operators*.
 
 **Then the spin.** *From the Spin of a Pair of Operators to the Spin of $M_n(\mathbb{C})$*, *The Spin-Zero Carrier*, *Integer Labels on the Algebra, a Half-Integer on the Module: The Carrier Condition*, *The Spin-One Carrier*, *The Carriers, the Closures and the Spin*, *The $SU(2)$ of $M_n(\mathbb{C})$ Acting on $n^2$ Dimensions*, and *The Odd Rows*.
 

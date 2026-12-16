@@ -220,7 +220,7 @@ The claim, in one line. The algebra's alphabet is $\mathrm{SU}(2)$ and a circle,
 | $\mathrm{SU}(3)\times\mathrm{SU}(2)\times\mathrm{U}(1)$ | $12$ | $4$ | $A_2\oplus A_1$ does not sit in $A_3$ | over budget |
 | $\mathrm{SO}(10)$ | $45$ | $5$ | exceeds $\mathfrak{u}(4)\oplus\mathfrak{u}(4)$, of dimension $32$ | not available |
 
-The reading, in three steps. The element layer's compact sector is $\mathfrak{u}(2)=\mathfrak{su}(2)\oplus\mathfrak{u}(1)$, of dimension four: one $\mathrm{SU}(2)$ and one circle. **Two sides give two $\mathrm{SU}(2)$'s**, because the second is the other family and costs nothing extra, and that doubling is the whole reason the group is free. **The spatial block costs a layer**, because $\mathfrak{su}(3)$ needs dimension eight against the four available at the element level, and it then comes only as a subgroup of $\mathfrak{su}(4)$. Above dimension fifteen the budget is exhausted. This ledger is the frame article's §*Why This Group and Not a Larger One* seen as an account statement; the ceiling that makes the second $\mathrm{SU}(2)$ free is the same computation that forces the frame to be a tensor product.
+The reading, in three steps. The element layer's compact subalgebra is $\mathfrak{u}(2)=\mathfrak{su}(2)\oplus\mathfrak{u}(1)$, of dimension four: one $\mathrm{SU}(2)$ and one circle. **Two sides give two $\mathrm{SU}(2)$'s**, because the second is the other family and costs nothing extra, and that doubling is the whole reason the group is free. **The spatial block costs a layer**, because $\mathfrak{su}(3)$ needs dimension eight against the four available at the element level, and it then comes only as a subgroup of $\mathfrak{su}(4)$. Above dimension fifteen the budget is exhausted. This ledger is the frame article's §*Why This Group and Not a Larger One* seen as an account statement; the ceiling that makes the second $\mathrm{SU}(2)$ free is the same computation that forces the frame to be a tensor product.
 
 Why the doubling is not an accident of naming. The two factors are not two copies chosen for convenience. One is the self-dual half of a four-dimensional rotation and the other is the anti-self-dual half, and the carrier's dimension is four, so the split is canonical. A reader who wants one structural fact from this article should take that one.
 
@@ -261,7 +261,7 @@ Native is not made local. The group's presence at the element level is a fact ab
 
 Spacetime is not internal. The same group is $\mathrm{Spin}(4)_{E}$ on the carrier and an internal factor on the tensor factors, and the left–right model needs the second (*One Group, Two Modules*).
 
-Parity is broken by the module and not by the charges. The multiplet assignment is what breaks it; a charge bookkeeping symmetric under $L\leftrightarrow R$ is compatible with either choice, which is the point [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-sector-of-the-biquaternions-is-u2.html) makes about the observed spectrum.
+Parity is broken by the module and not by the charges. The multiplet assignment is what breaks it; a charge bookkeeping symmetric under $L\leftrightarrow R$ is compatible with either choice, which is the point [The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-subalgebra-of-the-biquaternions-is-u2.html) makes about the observed spectrum.
 
 Broken is not absent. A factor that is no longer made local below a scale has not left the algebra; the breaking chain is the Standard Model's chapter, and it is where the survivor is identified.
 
@@ -279,7 +279,7 @@ What it is in the algebra. The two one-sided families of the vector part, $L(\ma
 
 **The four roles.** Spacetime rotations, exact; the chiral symmetry of the strong sector, approximate and spontaneously broken; the custodial symmetry of the scalar sector, approximate and giving $\rho=1$; the local left–right symmetry, not observed.
 
-Where the fourth role is decided. Not here. Whether nature makes the local group, and why the low-energy theory makes one local factor of it, are questions about hypercharge, about the multiplet assignment and about a breaking; [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-sector-of-the-biquaternions-is-u2.html) takes them up, and this article stops at the group the algebra supplies.
+Where the fourth role is decided. Not here. Whether nature makes the local group, and why the low-energy theory makes one local factor of it, are questions about hypercharge, about the multiplet assignment and about a breaking; [The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-subalgebra-of-the-biquaternions-is-u2.html) takes them up, and this article stops at the group the algebra supplies.
 
 **The cost.** Two $\mathrm{SU}(2)$'s and a circle are free, because the alphabet is $\mathrm{SU}(2)$; the spatial block costs a layer; a group needing a separate $\mathrm{SU}(3)$ with a commuting $\mathrm{SU}(2)$ is over budget.
 

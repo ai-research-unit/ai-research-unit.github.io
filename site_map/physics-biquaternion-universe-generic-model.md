@@ -34,7 +34,7 @@
 
 <a href="../articles_physics/one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.html">One Obstruction, Four Groups: The Gauge Mass That Is Never Admitted</a>
 
-<a href="../articles_physics/the-compact-sector-of-the-biquaternions-is-u2.html">The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators</a>
+<a href="../articles_physics/the-compact-subalgebra-of-the-biquaternions-is-u2.html">The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators</a>
 
 <a href="../articles_physics/the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html">The Closure of the Term List: Dimension, Locality and the Count That Ends the Search</a>
 
@@ -270,7 +270,7 @@
 
 <a href="../articles_physics/the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10.html">The Sign ε and the Rigidity Constraint on Σ₁₀</a>
 
-<a href="../articles_physics/spin-velocity-locking-on-the-degenerate-sector.html">Spin-Velocity Locking on the Degenerate Sector</a>
+<a href="../articles_physics/spin-velocity-locking-on-the-degenerate-stratum.html">Spin-Velocity Locking on the degenerate stratum</a>
 
 <a href="../articles_physics/the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone.html">The Domain of the Polar Decomposition: Invertible Elements and the Zero-Divisor Cone</a>
 

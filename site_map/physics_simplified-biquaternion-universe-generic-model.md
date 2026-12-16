@@ -34,7 +34,7 @@
 
 <a href="../articles_physics_simplified/one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted_simplified.html">One Obstruction, Four Groups: The Gauge Mass That Is Never Admitted (simplified)</a>
 
-<a href="../articles_physics_simplified/the-compact-sector-of-the-biquaternions-is-u2_simplified.html">The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators (simplified)</a>
+<a href="../articles_physics_simplified/the-compact-subalgebra-of-the-biquaternions-is-u2_simplified.html">The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators (simplified)</a>
 
 <a href="../articles_physics_simplified/the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search_simplified.html">The Closure of the Term List: Dimension, Locality and the Count That Ends the Search (simplified)</a>
 
@@ -282,7 +282,7 @@
 
 <a href="../articles_physics_simplified/the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10_simplified.html">The Sign ε and the Rigidity Constraint on Σ₁₀ (simplified)</a>
 
-<a href="../articles_physics_simplified/spin-velocity-locking-on-the-degenerate-sector_simplified.html">Spin-Velocity Locking on the Degenerate Sector (simplified)</a>
+<a href="../articles_physics_simplified/spin-velocity-locking-on-the-degenerate-stratum_simplified.html">Spin-Velocity Locking on the degenerate stratum (simplified)</a>
 
 <a href="../articles_physics_simplified/the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone_simplified.html">The Domain of the Polar Decomposition: Invertible Elements and the Zero-Divisor Cone (simplified)</a>
 

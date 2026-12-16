@@ -10,7 +10,7 @@
 
 ## Introduction
 
-**The claim.** The Standard Model has nineteen parameters. Written in the symmetric phase it displays sixty numbers and nineteen survive; written in the broken phase it displays nineteen and none is redundant. The two counts agree, and this article shows the agreement sector by sector rather than asserting it.
+**The claim.** The Standard Model has nineteen parameters. Written in the symmetric phase it displays sixty numbers and nineteen survive; written in the broken phase it displays nineteen and none is redundant. The two counts agree, and this article shows the agreement stratum by stratum rather than asserting it.
 
 **The answer.**
 

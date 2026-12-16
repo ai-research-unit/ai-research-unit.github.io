@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the plane lies in the scaled idempotent sector $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector.
+**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector.
 
 The spin-half carrier is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, and its closures are the two ideals and their sum. This article computes the second predicate on all of them, and the answer is the opposite of the answer for the norm.
 
@@ -12,7 +12,7 @@ The two eigenvalues of an element of the plane are $0$ and $\lambda$, so the spe
 
 Inside the ideal the statement is finer. Every element has a vanishing eigenvalue, because the norm vanishes and the product of the two eigenvalues is the norm. The other eigenvalue is twice the scalar coordinate, and the degenerate elements are those whose scalar coordinate vanishes. They form a real plane inside the ideal, and they are exactly the elements of the ideal whose square vanishes. So the degenerate locus inside an ideal is neither empty nor the whole space: it is a plane of square-zero elements.
 
-The companion article is *The Spin-Half Biquaternion Space and N Norm Regularity*, where the first predicate is computed and the answer is degenerate everywhere. The spaces themselves are *Introduction to the Spin-Half Biquaternion Space*. The predicates and the four sectors are defined in *Relations between the N Norm and Spectral Regularity and Degeneracy*.
+The companion article is *The Spin-Half Biquaternion Space and N Norm Regularity*, where the first predicate is computed and the answer is degenerate everywhere. The spaces themselves are *Introduction to the Spin-Half Biquaternion Space*. The predicates and the four strata are defined in *Relations between the N Norm and Spectral Regularity and Degeneracy*.
 
 Nothing below is a statement of physics. The algebra $\mathbb{B}$ is real, of dimension $8$, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t$ the identity and $\vec e_k^{2}=-e_t$, and with $i$ an element commuting with the units and $i^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu$ complex. A unit real axis is written $\vec u_{\mathrm r}$, and $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ is an oriented orthonormal pair completing it.
 
@@ -60,7 +60,7 @@ and the two eigenvalues are distinct.
 
 *Proof.* The two eigenvalues are $Q_t\pm iB$ with $Q_t=\tfrac12\lambda$ and $iB=\pm\tfrac12\lambda$, so the pair is $\{\lambda,0\}$.
 
-**Corollary (the plane is null and spectrally regular).** Every nonzero element of the carrier is norm-degenerate and spectrally regular, so the plane away from the origin lies in the sector $\Sigma_{01}$.
+**Corollary (the plane is null and spectrally regular).** Every nonzero element of the carrier is norm-degenerate and spectrally regular, so the plane away from the origin lies in the stratum $\Sigma_{01}$.
 
 **Remark (why this is the sharp case).** On the centre the norm separated and the spectrum did not. On the plane the spectrum separates and the norm does not, and the two failures are at the same elements. Neither predicate controls the other, and the plane is the cleanest demonstration of it.
 
@@ -132,11 +132,11 @@ $$
 | plane $\Sigma$ | $-\lambda^{2}/4$ | $\{0\}$ |
 | vector part $\mathfrak{k}$ | $\lvert\vec v\rvert^{2}$ | $\{0\}$ |
 
-**Where the carrier sits.** The plane away from the origin is norm-degenerate and spectrally regular, hence in the scaled idempotent sector $\Sigma_{01}$; the centre is in the scaled unipotent sector $\Sigma_{10}$; the vector part is in the apotent sector $\Sigma_{11}$. The fourth sector $\Sigma_{00}$ is met by no carrier except at the origin, though the closure of the plane meets it on the degenerate plane of the ideal.
+**Where the carrier sits.** The plane away from the origin is norm-degenerate and spectrally regular, hence in the scaled idempotent stratum $\Sigma_{01}$; the centre is in the scaled unipotent stratum $\Sigma_{10}$; the vector part is in the apotent stratum $\Sigma_{11}$. The fourth stratum $\Sigma_{00}$ is met by no carrier except at the origin, though the closure of the plane meets it on the degenerate plane of the ideal.
 
 ## Summary
 
-The square of the vector part on the plane is $-\lambda^{2}/4$, so the plane is spectrally regular at every point except the origin, while its norm vanishes everywhere. The spectrum of $\lambda\tilde\Pi_{\mathrm{id},+}$ is $\{0,\lambda\}$, and the idempotent itself has spectrum $\{0,1\}$. Inside the ideal every element has spectrum $\{0,2Q_t\}$, the degenerate elements are those with vanishing scalar coordinate, they form the real plane $\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, and they are exactly the elements whose square vanishes. The plane away from the origin lies in the sector $\Sigma_{01}$: null and spectrally regular.
+The square of the vector part on the plane is $-\lambda^{2}/4$, so the plane is spectrally regular at every point except the origin, while its norm vanishes everywhere. The spectrum of $\lambda\tilde\Pi_{\mathrm{id},+}$ is $\{0,\lambda\}$, and the idempotent itself has spectrum $\{0,1\}$. Inside the ideal every element has spectrum $\{0,2Q_t\}$, the degenerate elements are those with vanishing scalar coordinate, they form the real plane $\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, and they are exactly the elements whose square vanishes. The plane away from the origin lies in the stratum $\Sigma_{01}$: null and spectrally regular.
 
 ## The Boxed Summary
 
@@ -173,8 +173,8 @@ The square of the vector part on the plane is $-\lambda^{2}/4$, so the plane is 
 
 - [Introduction to the Spin-Half Biquaternion Space](the-spin-half-biquaternion-space.html), for the plane, the two ideals and the family of splittings of the algebra
 - [The Spin-Half Biquaternion Space and N Norm Regularity](the-spin-half-biquaternion-space-and-n-norm-regularity.html), for the other predicate on the same spaces
-- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the definitions of the two predicates and the four sectors
-- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the sector in which the plane away from the origin lies
+- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the definitions of the two predicates and the four strata
+- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), for the sector in which the plane away from the origin lies
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the two eigenvalues of an element and the quadratic relation
 - [The Minimal Left Ideals of the Biquaternion Algebra](the-minimal-left-ideals-of-the-biquaternion-algebra.html), for the idempotents, the ideals and the splitting
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers taken together

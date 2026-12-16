@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/potency-the-n-norm-and-spectral-regularity-and-degeneracy.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The four sectors carry four names read from the power of an element: apotent, scaled unipotent, scaled idempotent, nilpotent. Each is the normal form reached by one rescaling, and the names are disjoint.
+**Claim.** The four strata carry four names read from the power of an element: apotent, scaled unipotent, scaled idempotent, nilpotent. Each is the normal form reached by one rescaling, and the names are disjoint.
 
 ## The Load-Bearing Ideas
 

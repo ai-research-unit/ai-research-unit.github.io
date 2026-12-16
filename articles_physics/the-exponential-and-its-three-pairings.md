@@ -21,7 +21,7 @@ The third claim is that there are exactly three pairings because there are exact
 
 The fourth claim is that normality is the condition under which the split into rate and frame is itself splittable. In general the two polar factors do not commute with the element, so they are not diagonal in its eigenbasis, and the eigenbasis is not a polar basis. The spectrum still determines the eigenvalues of the unit factor and stops there: it gives one complex equation for three real unknowns. Exactly on the normal set the two frames coincide and the word collapses to a single exponential. The gap is measurable and the mathematics measures it: for one worked element the normal-case formula would give a rapidity of $1.466$ where the true rapidity is $1.763$.
 
-The fifth claim is that the degenerate sector is not a limit case but a rigid structure. On $B^{2}=0$ with $N\neq0$ the unit factor is $\pm$unipotent, its two angles are tied by one equation, its two axes are orthogonal, and the closed form reduces the four word parameters to one complex number, one angle and a frame. The logarithm is exact and truncated: $\operatorname{Log}\tilde Q=\log Q_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}^{2}=0$. This is the flow that cannot be split, and the impossibility is algebraic rather than numerical.
+The fifth claim is that the degenerate stratum is not a limit case but a rigid structure. On $B^{2}=0$ with $N\neq0$ the unit factor is $\pm$unipotent, its two angles are tied by one equation, its two axes are orthogonal, and the closed form reduces the four word parameters to one complex number, one angle and a frame. The logarithm is exact and truncated: $\operatorname{Log}\tilde Q=\log Q_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}^{2}=0$. This is the flow that cannot be split, and the impossibility is algebraic rather than numerical.
 
 The sixth claim is that one slot carries half the angle and two slots carry the full angle. A one-sided operator is a representation, so its exponential is the exponential of the element, and its eigenvalues are $\eta_{\pm}=Q_t\pm iB$ twice each. The two-sided operator is quadratic, its exponential is not the exponential of an element, and its eigenvalues are the four products $\eta_i\bar\eta_j$. The spinor therefore sees $e^{\pm\theta_{\mathrm{rap}}/2}$ and the vector sees $e^{\pm\theta_{\mathrm{rap}}}$, and the factor two between them is the whole of the bookkeeping that separates the two actions. The mathematics states it as a doubling rule with three cases, one for each kind of generator.
 
@@ -29,9 +29,9 @@ The first objection is that this is a coordinate change dressed as a decompositi
 
 The second objection is that three pairings of one word cannot all be physical. They cannot, and the entry does not claim it. Each pairing is a dictionary with a different reach: the Cartan pairing is defined on the largest set, the Hamilton pairing carries the invariant, the quaternion pairing carries the frame. A physical statement is attached to a pairing and inherits that pairing's domain, and the entry states the domain with the statement.
 
-The third objection is that the degenerate sector is empty of content because it has no eigenbasis. It has no eigenbasis and it has a lock. On $\Sigma_{10}$ the rapidity is a function of the spin angle, the two axes are orthogonal, and the element is the scalar part times a unipotent written in an orthogonal frame. A sector with one angle of freedom instead of two is a sector with a prediction, and the corpus reads that prediction as the rest frame and the exceptional point.
+The third objection is that the degenerate stratum is empty of content because it has no eigenbasis. It has no eigenbasis and it has a lock. On $\Sigma_{10}$ the rapidity is a function of the spin angle, the two axes are orthogonal, and the element is the scalar part times a unipotent written in an orthogonal frame. A sector with one angle of freedom instead of two is a sector with a prediction, and the corpus reads that prediction as the rest frame and the exceptional point.
 
-The letters. The algebra is $\mathbb{B}$; the element is $\tilde Q=Q_te_t+\vec Q$; the norms are $N=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+B^{2}$ and $B^{2}=\langle\vec Q,\vec Q\rangle_{\natural}$; the modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N=\varrho e^{i\theta_{\mathrm{pha}}}$; the unit factor is $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$. The two unit factors are the boost $\tilde U_{\mathrm b}$ of rapidity $\theta_{\mathrm{rap}}$ and the rotor $\tilde u_{\mathrm r}$ of angle $\theta_{\mathrm{rot}}$. The eigenvalues are $\eta_{\pm}=Q_t\pm iB$. The sectors are $\Sigma_{11}$ (the apotent sector) for $N\neq0$, $B^{2}\neq0$ and $\Sigma_{10}$ for $N\neq0$, $B^{2}=0$. The three pairings are named by their first factor: quaternion, Hamilton, Cartan.
+The letters. The algebra is $\mathbb{B}$; the element is $\tilde Q=Q_te_t+\vec Q$; the norms are $N=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+B^{2}$ and $B^{2}=\langle\vec Q,\vec Q\rangle_{\natural}$; the modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N=\varrho e^{i\theta_{\mathrm{pha}}}$; the unit factor is $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$. The two unit factors are the boost $\tilde U_{\mathrm b}$ of rapidity $\theta_{\mathrm{rap}}$ and the rotor $\tilde u_{\mathrm r}$ of angle $\theta_{\mathrm{rot}}$. The eigenvalues are $\eta_{\pm}=Q_t\pm iB$. The sectors are $\Sigma_{11}$ (the apotent stratum) for $N\neq0$, $B^{2}\neq0$ and $\Sigma_{10}$ for $N\neq0$, $B^{2}=0$. The three pairings are named by their first factor: quaternion, Hamilton, Cartan.
 
 Boundaries. The complete polar decomposition, with its four factors, is the subject of *The Complete Polar Decomposition of an N-Regular Biquaternion*; the exponential and the logarithm are *Biquaternion Elementary Functions*; the spectrum is *Spectral Regularity and Degeneracy in the Biquaternion Algebra*; the sectors are the four sector articles. The physical dictionary of the pairings is the companion entry *The Polar Decomposition and Its Three Pairings*, and the readings below are carried at length in the archived articles named with each. This entry states the decomposition, its two sectors, its three pairings and its two actions. It does not select a pairing, it does not derive a dynamics, and it does not claim that the word is conserved.
 
@@ -50,7 +50,7 @@ The seven articles cover one sector, $N\neq0$, in both of its spectral halves: e
 | [Worked Examples of the Complete Polar Decomposition in the Eigenbasis of an N-Regular Biquaternion](../articles_maths/worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-an-n-regular-biquaternion.html) | the numerical cases of the comparison and of the failure of the eigenbasis |
 
 
-The shape of the table is the shape of the section. Seven articles for the sector with two eigenvalues and nine for the sector with one, and the two sets are parallel in their core: the word, its relation to the eigenbasis, its numbers with the eigenbasis, and the three pairings. The two actions are no longer separate articles: the one-sided and the two-sided exponentials are §*The Exponential of the One-Sided Operator* of *One-Sided Operators on the N-Regular Sector* and §*The Exponential of the Two-Sided Operator* of *Two-Sided Operators on the N-Regular Sector*. The parallelism is the section's claim: the polar decomposition does not care whether the element is semisimple, and every other decomposition in the algebra does.
+The shape of the table is the shape of the section. Seven articles for the sector with two eigenvalues and nine for the sector with one, and the two sets are parallel in their core: the word, its relation to the eigenbasis, its numbers with the eigenbasis, and the three pairings. The two actions are no longer separate articles: the one-sided and the two-sided exponentials are §*The Exponential of the One-Sided Operator* of *One-Sided Operators on the N-regular stratum* and §*The Exponential of the Two-Sided Operator* of *Two-Sided Operators on the N-regular stratum*. The parallelism is the section's claim: the polar decomposition does not care whether the element is semisimple, and every other decomposition in the algebra does.
 
 The two articles that carry the most weight are the first of each block, which prove the word and its uniqueness. Everything else in the section is either a reading of the word (the three pairings), a comparison of the word with another structure (the eigenbasis relations), or an analytic consequence of it (the two exponentials, now read inside the operator articles). The worked examples exist because the gap between the polar frame and the eigenframe is numerical before it is conceptual.
 
@@ -82,7 +82,7 @@ The logarithm. The exponential is onto the group of invertibles and its image ex
 
 ## The Word and Its Domain
 
-### The Two Invariants and the Four Sectors
+### The Two Invariants and the four strata
 
 Two complex numbers decide everything.
 
@@ -90,7 +90,7 @@ $$
 N=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2},\qquad B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}.
 $$
 
-The first is the reduced product $\tilde Q\tilde Q^{\natural}$ and the second is the quadratic form of the vector part. Each carries one complex condition, so the pair cuts the algebra into four sectors, and the word behaves differently in each. The two conditions are independent: $e_t+i\vec e_x$ has $N=0$ and $B^{2}=-1$, and $e_t+\vec e_x+i\vec e_y$ has $N=2$ and $B^{2}=0$.
+The first is the reduced product $\tilde Q\tilde Q^{\natural}$ and the second is the quadratic form of the vector part. Each carries one complex condition, so the pair cuts the algebra into four strata, and the word behaves differently in each. The two conditions are independent: $e_t+i\vec e_x$ has $N=0$ and $B^{2}=-1$, and $e_t+\vec e_x+i\vec e_y$ has $N=2$ and $B^{2}=0$.
 
 The sector of this entry is the union of two of the four. On $\Sigma_{11}$ and $\Sigma_{10}$ the norm does not vanish, so the element is invertible and a modulus exists; the two sectors differ in whether the vector part is null. The other two sectors have $N=0$: the element is a zero divisor, there is no modulus, and no word exists. The entry's boundary is therefore the null cone, and the spectral cone $B^{2}=0$ is an internal wall.
 
@@ -118,8 +118,8 @@ The word is a chart, so it says nothing about time. A chart of a group describes
 
 | wall | equation | stratum | what happens to the word | what happens to the eigenbasis |
 | --- | --- | --- | --- | --- |
-| null cone | $N=0$ | $\Sigma_{01}\cup\Sigma_{00}$, the scaled idempotent and the nilpotent sectors | $\varrho\to0$, $\theta_{\mathrm{rap}}\to\infty$ | none exists |
-| spectral cone | $B^{2}=0$ | $\Sigma_{10}\cup\Sigma_{00}$, the scaled unipotent and the nilpotent sectors | finite limit, the word of the limit | idempotents diverge |
+| null cone | $N=0$ | $\Sigma_{01}\cup\Sigma_{00}$, the scaled idempotent and the nilpotent stratums | $\varrho\to0$, $\theta_{\mathrm{rap}}\to\infty$ | none exists |
+| spectral cone | $B^{2}=0$ | $\Sigma_{10}\cup\Sigma_{00}$, the scaled unipotent and the nilpotent stratums | finite limit, the word of the limit | idempotents diverge |
 
 The two walls fail in opposite directions. Approaching the null cone along the standard family
 
@@ -199,7 +199,7 @@ and the writing is unique because $Q_t$ is the scalar part. The unipotent factor
 
 The sector splits into two strata. The scalar line $\vec\Pi_{\mathrm{nil}}=0$ is the set of nonzero complex scalars, closed in the sector and of measure zero. The Jordan part $\vec\Pi_{\mathrm{nil}}\neq0$ is open and dense, with minimal polynomial $(X-Q_t)^{2}$ and geometric multiplicity one. The two strata are the two possible Jordan forms of an element with a single eigenvalue.
 
-In the potency vocabulary $\Sigma_{10}$ is the scaled unipotent sector and the normal form is its definition read backwards: $e_t+\vec\Pi_{\mathrm{nil}}$ is the unipotent $u$, $Q_t$ the scale, and $\vec\Pi_{\mathrm{nil}}=0$ is the trivial unipotent $e_t$. The exponential map is injective on neither stratum, because the exponential is onto the scalars only up to the period of $\theta_{\mathrm{pha}}$, and the unipotent factor is what remains single-valued.
+In the potency vocabulary $\Sigma_{10}$ is the scaled unipotent stratum and the normal form is its definition read backwards: $e_t+\vec\Pi_{\mathrm{nil}}$ is the unipotent $u$, $Q_t$ the scale, and $\vec\Pi_{\mathrm{nil}}=0$ is the trivial unipotent $e_t$. The exponential map is injective on neither stratum, because the exponential is onto the scalars only up to the period of $\theta_{\mathrm{pha}}$, and the unipotent factor is what remains single-valued.
 
 The unit factor is $\pm$unipotent. With $\varrho\,e^{i\theta_{\mathrm{pha}}}=\pm Q_t$ the principal square root,
 
@@ -257,7 +257,7 @@ and the exponential inverts it: $\exp(Q_t(e_t+\vec\Pi_{\mathrm{nil}}))=e^{Q_t}(e
 
 There is no eigenbasis. The minimal polynomial is a square, the geometric multiplicity is one, and the two eigenvalues coincide. The root $\vec Z=-i\vec Q/B$ does not exist because $B=0$, and the idempotents do not exist either. What replaces them is the pair $(Q_t,\vec\Pi_{\mathrm{nil}})$, which is a Jordan datum and not a spectral one.
 
-The flow is a polynomial and not a periodic function. On the cone the exponentiation truncates at first order, so a one-parameter family generated by a nilpotent element grows linearly in the parameter and never returns. A flow that never returns has no period and no frequency, which is the same statement as the absence of a root. The degenerate sector is therefore not a small perturbation of the regular one: the two regimes differ in kind, and the difference is visible in the series.
+The flow is a polynomial and not a periodic function. On the cone the exponentiation truncates at first order, so a one-parameter family generated by a nilpotent element grows linearly in the parameter and never returns. A flow that never returns has no period and no frequency, which is the same statement as the absence of a root. The degenerate stratum is therefore not a small perturbation of the regular one: the two regimes differ in kind, and the difference is visible in the series.
 
 **The rigidity is the sector's content.** A generic element has two angles; here the rapidity is a function of the angle. A field that fixes its spin angle has no freedom left in its rapidity, and the velocity is locked to the spin. That lock is not imposed: it is the condition $B^{2}=0$ read in the word.
 
@@ -441,7 +441,7 @@ The two regimes of the closed form are the two sectors.
 | oscillatory | $B\neq0$ | $e^{Q_t}(\cos B\,e_t+\sin B\,\vec U)$ |
 | nilpotent or scalar | $B=0$ | $e^{Q_t}(e_t+\vec Q)$ |
 
-The second row is the truncation, and it is the reason the degenerate sector has an exact logarithm: the exponential is affine there and its inverse is elementary.
+The second row is the truncation, and it is the reason the degenerate stratum has an exact logarithm: the exponential is affine there and its inverse is elementary.
 
 ### The Fibre
 
@@ -509,7 +509,7 @@ The object. $\Sigma_{10}$ with the normal form $Q_t(e_t+\vec\Pi_{\mathrm{nil}})$
 
 The warrant. The minimal polynomial is a square, the eigenvalues coincide, the root does not exist, and the two angles of the word satisfy one equation instead of being free.
 
-The reading. A flow that cannot be split into rate and frame is a flow with one freedom instead of two. On this sector the rapidity is a function of the spin angle, the two axes are orthogonal, and the element is a scalar times a unipotent written in an orthogonal frame. The physical content is a lock: fixing the spin angle fixes the speed, and the lock is not a choice but the condition $B^{2}=0$. At one end of the range the field is at rest; at the other the rapidity diverges and the velocity tends to the speed of light. *Spin-Velocity Locking on the Degenerate Sector* reads the lock for a fluid, and *The Rest Frame and the Exceptional Point* reads the two strata as a rest frame and an exceptional point.
+The reading. A flow that cannot be split into rate and frame is a flow with one freedom instead of two. On this sector the rapidity is a function of the spin angle, the two axes are orthogonal, and the element is a scalar times a unipotent written in an orthogonal frame. The physical content is a lock: fixing the spin angle fixes the speed, and the lock is not a choice but the condition $B^{2}=0$. At one end of the range the field is at rest; at the other the rapidity diverges and the velocity tends to the speed of light. *Spin-Velocity Locking on the degenerate stratum* reads the lock for a fluid, and *The Rest Frame and the Exceptional Point* reads the two strata as a rest frame and an exceptional point.
 
 The limit. The lock holds exactly on $B^{2}=0$ and on no neighbourhood of it, because the two conditions that produce it are equalities. A statement about an approximate lock is a statement about a perturbation and requires an estimate that the sector does not supply.
 
@@ -541,7 +541,7 @@ No preferred pairing. The three pairings are three dictionaries with three domai
 
 **The gap is not removable.** Off the normal set the spectrum does not determine the word, and no additional spectral data repairs it, because the missing data are the relative orientation of two frames and not a spectral quantity.
 
-The degenerate sector is rigid, not approximate. The locking relation is an equality. Nothing in the entry is a limit of the regular case, and the closed form on $\Sigma_{10}$ is exact.
+The degenerate stratum is rigid, not approximate. The locking relation is an equality. Nothing in the entry is a limit of the regular case, and the closed form on $\Sigma_{10}$ is exact.
 
 The exponentials are two objects. The one-sided exponential is the exponential of the element; the two-sided one is not, and its determinant involves $|Q_t|^{2}$ rather than $Q_t$. Any statement that transfers a formula from one to the other must be checked, and the central element is where the difference is smallest and still visible.
 
@@ -565,7 +565,7 @@ One slot carries half the angle. $\exp(tL_{\tilde Q})=L_{\exp(t\tilde Q)}$ with 
 
 The doubling rule governs every factor. The scale doubles, the phase cancels, the boost and the rotor double. A boost of rapidity $0.9$ has one-slot eigenvalues $1.568312$ and $0.637628$ and two-slot eigenvalues $2.459603$, $0.406570$, $1$, $1$.
 
-The logarithm exists on the invertibles and nowhere else. The exponential is onto the group of invertibles with the null cone excluded, the fibre is the kernel, a lattice only on the diagonal part, and on the degenerate sector the logarithm is exact and truncated.
+The logarithm exists on the invertibles and nowhere else. The exponential is onto the group of invertibles with the null cone excluded, the fibre is the kernel, a lattice only on the diagonal part, and on the degenerate stratum the logarithm is exact and truncated.
 
 Eight readings, each with a boundary. The word is a flow split into rate and frame; the two modes are the two directions of one flow; the mass is the modulus and the only invariant; the amplitude is the Hermitian factor; the quaternion modulus is the spatial frame; the degenerate case is the flow that cannot be split; the half-angle is the spinor and the full angle is the vector; the factor of two is where the errors live. Each is the archive's, each is bounded, and none is a new physical claim.
 
@@ -586,7 +586,7 @@ Eight readings, each with a boundary. The word is a flow split into rate and fra
 | the rotor angle | $\theta_{\mathrm{rot}}$ | in $[0,2\pi]$, with axis $\vec u_{\mathrm r}\in S^{2}$ |
 | the eigenvalues | $\eta_{\pm}$ | $Q_t\pm iB$, distinct and nonzero on $\Sigma_{11}$ |
 | the regular sector | $\Sigma_{11}$ | $N\neq0$ and $B^{2}\neq0$ |
-| the degenerate sector | $\Sigma_{10}$ | $N\neq0$ and $B^{2}=0$ |
+| the degenerate stratum | $\Sigma_{10}$ | $N\neq0$ and $B^{2}=0$ |
 | the null vector | $\vec\Pi_{\mathrm{nil}}$ | $\vec Q/Q_t$ on $\Sigma_{10}$, with $\vec\Pi_{\mathrm{nil}}^{2}=0$ |
 | the sign | $\varepsilon$ | $Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$ on $\Sigma_{10}$ |
 | the quaternion modulus | $\tilde q$ | $\varrho\tilde u_{\mathrm r}$, a real quaternion |
@@ -604,12 +604,12 @@ Eight readings, each with a boundary. The word is a flow split into rate and fra
 - [The Hamilton Root Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-hamilton-root-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), the scale-with-phase bracketing and the eigenbasis.
 - [The Cartan Hermitian Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), the scale-with-boost bracketing and its total domain.
 - [Relations between the Complete Polar Decomposition and Eigenbasis of an N-Regular Biquaternion](../articles_maths/relations-between-the-complete-polar-decomposition-and-eigenbasis-of-an-n-regular-biquaternion.html), the normal case and the gap.
-- [One-Sided Operators on the N-Regular Sector](../articles_maths/one-sided-operators-on-the-n-regular-sector.html), §*The Exponential of the One-Sided Operator*, the representation identity and the half-angle.
-- [Two-Sided Operators on the N-Regular Sector](../articles_maths/two-sided-operators-on-the-n-regular-sector.html), §*The Exponential of the Two-Sided Operator* and §*The Doubling Rule*, the four products and the doubling.
+- [One-Sided Operators on the N-regular stratum](../articles_maths/one-sided-operators-on-the-n-regular-stratum.html), §*The Exponential of the One-Sided Operator*, the representation identity and the half-angle.
+- [Two-Sided Operators on the N-regular stratum](../articles_maths/two-sided-operators-on-the-n-regular-stratum.html), §*The Exponential of the Two-Sided Operator* and §*The Doubling Rule*, the four products and the doubling.
 - [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html), the reading of the central modulus.
 - [The H Norm: Amplitude and Frame](the-h-norm-amplitude-and-frame.html), the amplitude as the measure that survives the largest group of motions.
-- [Spin-Velocity Locking on the Degenerate Sector](spin-velocity-locking-on-the-degenerate-sector.html), the lock read for a fluid.
-- [The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html), the two strata as two physical situations.
+- [Spin-Velocity Locking on the degenerate stratum](spin-velocity-locking-on-the-degenerate-stratum.html), the lock read for a fluid.
+- [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html), the two strata as two physical situations.
 - [The Eigenspinor: The Lorentz Rotor as a Function of Proper Time](the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time.html), the half-angle attached to a worldline.
 - [Similitudes Between Biquaternion Rotors and Hamiltonian Flow](similitudes-between-biquaternion-rotors-and-hamiltonian-flow.html), the rotor's conjugation read as a flow.
 - [Norm and Pairing Conventions](norm-and-pairing-conventions.html), §*The Four Objects Called a Boost*, the bookkeeping of the factor two.

@@ -91,7 +91,7 @@ $-8/3$'s origin.
 self-energy and its Yukawa triangle have no counterpart. The case's divergence list is the parent's gauge and
 ghost list plus the fermion's, and nothing else.
 
-## The Three Sectors' Contributions
+## The three strata' Contributions
 
 **The split.** The pole's residue separates into the three regulated sectors:
 
@@ -153,7 +153,7 @@ smaller coefficient.
 mass to absorb one. That is a check on the content and not on the algebra: a quadratic divergence would require a
 dimension-two operator, and the case's admissible list has none.
 
-**The total.** $40/3+4/3-8/3=12$, and the arithmetic must close sector by sector. The closure is the article's
+**The total.** $40/3+4/3-8/3=12$, and the arithmetic must close stratum by stratum. The closure is the article's
 last check and the coefficient article's first input.
 
 ## The Ward Identity
@@ -215,7 +215,7 @@ the corpus does not compute.
 
 ## Summary
 
-The case is regulated by dimensional regularisation over three sectors — connection, ghost and fermion — and
+The case is regulated by dimensional regularisation over three strata — connection, ghost and fermion — and
 subtracted with five counterterms: the gauge wave function, the fermion wave function, the vertex, the coupling
 and the gauge parameter. The scalar's four counterterms are absent with the scalar, and with them the quadratic
 divergence that would have made a hierarchy problem. The fermion self-energy and the fermion–gauge vertex are the

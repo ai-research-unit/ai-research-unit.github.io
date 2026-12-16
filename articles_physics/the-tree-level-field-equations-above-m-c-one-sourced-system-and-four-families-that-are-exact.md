@@ -62,7 +62,7 @@ $$
 =-g_{4}\sum_{\imath}\varepsilon_{\imath}f_{abc}A_{b,\imath}F_{c,\imath\jmath}+g_{4}j_{a,\jmath}.
 $$
 
-The middle term is the transport and it is the reason no superposition holds. A sum of two solutions fails to be a solution because the transport term is quadratic in the fields; a theory whose vorticity is transported by its own potential has no linear sector outside $g_{4}=0$.
+The middle term is the transport and it is the reason no superposition holds. A sum of two solutions fails to be a solution because the transport term is quadratic in the fields; a theory whose vorticity is transported by its own potential has no linear part outside $g_{4}=0$.
 
 The temporal component is the Gauss law and it is a constraint, fifteen times. $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath t}=g_{4}j_{a,t}$ has no second time derivative of $A_{a,t}$, so it constrains the canonical data rather than propagating; fifteen first-class constraints, each generating one gauge transformation, each removing one canonical pair. The count of physical polarisations follows: $2$ per label, $30$ in all.
 

@@ -1,4 +1,4 @@
-# __The Two-Sided Derivative over the Biquaternion Algebra: Rank-One Gradients, the Complex Eikonal and the Linear Sector__
+# __The Two-Sided Derivative over the Biquaternion Algebra: Rank-One Gradients, the Complex Eikonal and the Linear Part__
 
 ## Introduction
 
@@ -14,7 +14,7 @@ This is Scheffers' invariant-differential condition with a factor allowed on eac
 
 This article states the third definition, proves the two propositions and the corollary that make it usable, and fixes its exact relation to the corpus's own operator. The relation is sharper than "a second convention". The two conditions ask for the **same number of equations**, have the **same characteristic cone**, and differ in **degree**: one is linear in the first derivatives of the field, the other is quadratic. They are two representatives of one characteristic class, and neither contains the other. The degree difference is also less absolute than it looks, because the quadratic condition, restricted to the class the programme actually constructs, comes with a linear equation satisfied by the same functions; that is the central finding of the article and it is what makes the word *sector* in the title honest.
 
-The article is mathematics throughout. The reading of the condition as a primary field equation, and the reason its degree matters physically, belong to the companion article *The Differentiable Field: One Primary Equation and the Linear Sector of the Biquaternion Universe*.
+The article is mathematics throughout. The reading of the condition as a primary field equation, and the reason its degree matters physically, belong to the companion article *The Differentiable Field: One Primary Equation and the linear part of the Biquaternion Universe*.
 
 ## Three Definitions of the Derivative
 
@@ -286,11 +286,11 @@ The class is large in one direction and narrow in another, and the difference is
 
 Of the three non-examples, one is checked and two are immediate. The component $\upsilon^2+wp$ of $Z^2$ was checked on 100 random points against the closed form $-wp$, with a largest residual of $1.4\times10^{-9}$; the determinant of $\upsilon v$ is $\upsilon v$ by inspection; and the determinant $z_0^2-z_1^2$ of the single-plane witness vanishes exactly on the two planes $z_0=\pm z_1$. The four coordinate entries need no check, their gradients being constant. The class is not closed under multiplication: the product of two functions of $G$ is a function of $G$ and stays in, but the product $\upsilon v$ of two coordinate entries from different rows does not. What the class contains is an arbitrary function of three projective arguments, carrying a coordinate that solves an algebraic equation — not a ring of functions.
 
-## The Linear Sector
+## The linear part
 
 ### Three Things Called Linear
 
-The word linear is used of three different objects in this neighbourhood, and they are not the same object. The distinction is the reason the phrase "the linear sector" needs a definition rather than an appeal to intuition.
+The word linear is used of three different objects in this neighbourhood, and they are not the same object. The distinction is the reason the phrase "the linear part" needs a definition rather than an appeal to intuition.
 
 **Linear multipliers.** If $L$ and $R$ are constrained to be constants, the condition $dF=L\,dZ\,R$ is solved by the affine maps $F=L\,\tilde Z\,R+\tilde C$ and by nothing else, since the differential of any other function depends on $\tilde Z$. The constant-multiplier case is a finite-dimensional family, not a solution space of a differential equation, and it is not the corpus's linear theory.
 

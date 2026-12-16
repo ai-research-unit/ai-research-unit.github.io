@@ -11,7 +11,7 @@ $$
 
 with the quark $\Xi_{\mathrm{wfn},f}$ a triplet, one per flavour $f$; the gluon $G_{a,\imath}$ an octet; and the vertices the quark–gluon, the three-gluon, the four-gluon and the ghost–gluon, which exhaust the tree-level content. The $\theta$ term is a fifth piece, a total derivative in perturbation theory, named here and left to its own article.
 
-The standing of the article: everything below is standard theory written in the corpus's coordinates, standard input and not a framework result — the strong group is the sharpest boundary in the corpus, since the compact sector of the biquaternions does not contain $\mathfrak{su}(3)$.
+The standing of the article: everything below is standard theory written in the corpus's coordinates, standard input and not a framework result — the strong group is the sharpest boundary in the corpus, since the compact subalgebra of the biquaternions does not contain $\mathfrak{su}(3)$.
 
 ## The Load-Bearing Ideas
 

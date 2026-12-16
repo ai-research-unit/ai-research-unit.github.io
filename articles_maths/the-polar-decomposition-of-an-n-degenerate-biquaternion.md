@@ -158,21 +158,21 @@ The factor $\tilde Q_0$ is not $*$-unitary: its product with its conjugate is th
 
 The null cone splits into the two sectors of the spectral problem, $\Sigma_{01}$ and $\Sigma_{00}$.
 
-### The sector $\Sigma_{01}$
+### The stratum $\Sigma_{01}$
 
 $$
 \Sigma_{01}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}\neq0\},\qquad B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}.
 $$
 
-It is *The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements*. The characteristic polynomial is $X^{2}-2Q_tX$, with the two distinct roots $0$ and $2Q_t\neq0$, and the element has the spectral decomposition $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}\neq0$ and $\tilde\Pi_{\mathrm{id}}$ an idempotent different from $0$ and $e_t$. The idempotent need not be Hermitian. The Hermitian factor is positive semidefinite of rank one, the isometry factor is a partial isometry of rank one, and both are computed by the formulas above.
+It is *The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements*. The characteristic polynomial is $X^{2}-2Q_tX$, with the two distinct roots $0$ and $2Q_t\neq0$, and the element has the spectral decomposition $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}\neq0$ and $\tilde\Pi_{\mathrm{id}}$ an idempotent different from $0$ and $e_t$. The idempotent need not be Hermitian. The Hermitian factor is positive semidefinite of rank one, the isometry factor is a partial isometry of rank one, and both are computed by the formulas above.
 
-### The sector $\Sigma_{00}$
+### The stratum $\Sigma_{00}$
 
 $$
 \Sigma_{00}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}=0\}.
 $$
 
-It is *The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements*. The two conditions give $Q_t=0$ and $Q_x^{2}+Q_y^{2}+Q_z^{2}=0$, so the element is pure and square-zero:
+It is *The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements*. The two conditions give $Q_t=0$ and $Q_x^{2}+Q_y^{2}+Q_z^{2}=0$, so the element is pure and square-zero:
 
 $$
 \tilde Q=\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad \tilde Q^{2}=0 .
@@ -184,7 +184,7 @@ The two sectors are disjoint. The origin lies in $\Sigma_{00}$, and it is the on
 
 ## Examples
 
-### Example 1: the sector $\Sigma_{01}$
+### Example 1: the stratum $\Sigma_{01}$
 
 $$
 \tilde Q=e_t+i\vec e_x .
@@ -206,7 +206,7 @@ $$
 
 The factor $\tilde Q_0$ is a projection, hence a partial isometry, but not $*$-unitary: $\tilde Q_0\tilde Q_0^{*}=\tilde Q_0$ is a rank-one projection, not the identity.
 
-### Example 2: the sector $\Sigma_{01}$
+### Example 2: the stratum $\Sigma_{01}$
 
 $$
 \tilde Q=e_t+\vec e_x+i\vec e_y+i\vec e_z .
@@ -228,7 +228,7 @@ $$
 
 The factor $\tilde Q_0$ is a partial isometry of rank one, not $*$-unitary.
 
-### Example 3: the sector $\Sigma_{00}$, a nonzero nilpotent
+### Example 3: the stratum $\Sigma_{00}$, a nonzero nilpotent
 
 $$
 \tilde Q=\vec e_x+i\vec e_y .

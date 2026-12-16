@@ -423,7 +423,7 @@ constants at one they are the identity.** The fourteen below are the arithmetic 
     perturbative vertex must be.
 12. **Koide is unchanged.** In ratios the value is $0.666\,660\,5$; in masses it is $0.666\,660\,5$. The anchor
     cancels, which is the statement that the relation is a statement about numbers.
-13. **The ratio is the coupling in three sectors, up to the running.** With the couplings at $M_Z$, $g/2=0.3259$
+13. **The ratio is the coupling in three strata, up to the running.** With the couplings at $M_Z$, $g/2=0.3259$
     against $n_W=0.32644$, a gap of $0.13\%$; $\sqrt{g^{2}+g'{}^{2}}/2=0.3715$ against $n_Z=0.37035$, a gap of
     $0.32\%$; $\sqrt{2\digamma_{\mathrm{qtc}}}=\sqrt{0.2582}=0.5081$ against $n_H=0.50869$, a gap of $0.11\%$. With $g$
     at $M_W$, $g/2=0.6529/2=0.32644$ and the $W$ row is exact, because the relation defines $g$ there. A gap of a part

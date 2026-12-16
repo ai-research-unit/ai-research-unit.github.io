@@ -87,7 +87,7 @@ by three.
 Each slot is filled by the unique invariant it admits, with the charge matrix inserted where the field is charged.
 
 **The curvature.** $F_{\imath\jmath}F_{\imath\jmath}$ is the only invariant square: two antisymmetric objects with both
-indices contracted give a scalar, and the other contraction, $\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath} F_{\rho\sigma}$,
+indices contracted give a scalar, and the other contraction, $\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath} F_{\rho\sigma}$,
 is the total derivative the completeness article removes.
 
 **The fermion's kinetic term.** $+\sum_{\imath}i\bar{\tilde{Ξ}}\,\vec e_{\imath}\,(D_{\imath}\tilde{Ξ})\,\vec e_{\mathrm{spt}(\imath)}$ with

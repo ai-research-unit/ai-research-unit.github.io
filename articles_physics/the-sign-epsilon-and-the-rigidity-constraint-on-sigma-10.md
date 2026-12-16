@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The sign $\varepsilon$ is a derived number and not a label, and the sector $\Sigma_{10}$ is exactly the locus where it is $\pm1$. The number is the scalar part of the element of [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html) divided by the modulus of its norm. It is complex in general, it vanishes on a set of its own, and it takes the values $\pm1$ precisely on the spectrally degenerate sector. The second statement is a theorem and this article proves it.
+The sign $\varepsilon$ is a derived number and not a label, and the stratum $\Sigma_{10}$ is exactly the locus where it is $\pm1$. The number is the scalar part of the element of [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html) divided by the modulus of its norm. It is complex in general, it vanishes on a set of its own, and it takes the values $\pm1$ precisely on the spectrally degenerate stratum. The second statement is a theorem and this article proves it.
 
 The level set $\lvert\varepsilon\rvert=1$ is strictly larger than the sector, and that is where a careless reading goes wrong. $\lvert\varepsilon\rvert=1$ is one real equation and selects a seven-dimensional set; the sector is six-dimensional. The difference is a phase: on the level set $\varepsilon$ may be any point of the unit circle, and the sector is the two points of that circle where the phase is a multiple of $\pi$.
 
@@ -19,7 +19,7 @@ $$
 
 so $\lvert\varepsilon\rvert=1$ kills the real part and leaves the imaginary part standing. The sector needs both to vanish. That single display is the article's technical core and every other statement here is its consequence.
 
-The constraint has a name and the name is earned. On the sector the two angles are tied by $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$. This is the rigidity constraint: the rapidity is a function of the rotor's angle and not an independent variable. What follows for the fluid — a speed locked to a spin angle — is the next article's subject, [Spin-Velocity Locking on the Degenerate Sector](spin-velocity-locking-on-the-degenerate-sector.html); this article treats the algebraic side, the range of the sign, and the sense in which the constraint *defines* the sector rather than following from it.
+The constraint has a name and the name is earned. On the sector the two angles are tied by $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$. This is the rigidity constraint: the rapidity is a function of the rotor's angle and not an independent variable. What follows for the fluid — a speed locked to a spin angle — is the next article's subject, [Spin-Velocity Locking on the degenerate stratum](spin-velocity-locking-on-the-degenerate-stratum.html); this article treats the algebraic side, the range of the sign, and the sense in which the constraint *defines* the sector rather than following from it.
 
 In the potency vocabulary $\Sigma_{10}$ is the **scaled unipotent** sector: every element is $Q_tu$ with $u$ unipotent and $Q_t$ the scale, so the constraint is a statement about the single shape the sector carries.
 
@@ -204,7 +204,7 @@ The sign $\varepsilon$ is the element's scalar part divided by the modulus of it
 
 The square of the vector part obeys $B^{2}/(\varrho^{2}e^{2i\theta_{\mathrm{pha}}})=1-\lvert\varepsilon\rvert^{2}+2i\kappa c_bc_as_bs_a$, so the modulus of the sign controls the real part and the frames' orientation controls the imaginary part.
 
-The sector $\Sigma_{10}$ is exactly the locus $\varepsilon=\pm1$, equivalently the orthogonal locus with $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\pm1$. The surface $\lvert\varepsilon\rvert=1$ is strictly larger: it is seven-dimensional against the sector's six, and on it the sign's phase is free while the sector is where that phase is a multiple of $\pi$.
+The stratum $\Sigma_{10}$ is exactly the locus $\varepsilon=\pm1$, equivalently the orthogonal locus with $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\pm1$. The surface $\lvert\varepsilon\rvert=1$ is strictly larger: it is seven-dimensional against the sector's six, and on it the sign's phase is free while the sector is where that phase is a multiple of $\pi$.
 
 The rigidity constraint is therefore the sector's definition and not a consequence of an equation: the sector is the defective unit, and the tie between the rapidity and the rotor angle is what the defect looks like in the word.
 
@@ -226,4 +226,4 @@ The rigidity constraint is therefore the sector's definition and not a consequen
 - Paul A. M. Dirac, "The quantum theory of the electron," *Proceedings of the Royal Society A* 117 (1928) 610–624, for the sign of the frequency in the spinor treatment that the name inherits.
 - David Hestenes, "Space–time structure of the Dirac theory," in *Clifford Algebras and their Applications in Mathematical Physics* (Reidel, 1986), for the spinor as a rotor and the role of the scalar part.
 - Roger Penrose and Wolfgang Rindler, *Spinors and Space-Time*, vol. 1 (Cambridge University Press, 1984), for the two-component spinor and its flag, whose degeneracies are the sector's kin.
-- The companion articles: The Dirac Equation in Biquaternionic Polar Variables, [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html), [Spin-Velocity Locking on the Degenerate Sector](spin-velocity-locking-on-the-degenerate-sector.html), [The Non-Uniqueness of the Spin-Half Fluid](the-non-uniqueness-of-the-spin-half-fluid.html), [The Current Algebra](the-current-algebra.html).
+- The companion articles: The Dirac Equation in Biquaternionic Polar Variables, [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html), [Spin-Velocity Locking on the degenerate stratum](spin-velocity-locking-on-the-degenerate-stratum.html), [The Non-Uniqueness of the Spin-Half Fluid](the-non-uniqueness-of-the-spin-half-fluid.html), [The Current Algebra](the-current-algebra.html).

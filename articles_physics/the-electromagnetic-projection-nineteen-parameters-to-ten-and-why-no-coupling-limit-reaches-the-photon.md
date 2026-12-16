@@ -147,7 +147,7 @@ One angle, three statuses, and a table is the only way to keep them from merging
 
 The three are genuinely distinct and none is a refinement of another. The free layer's angle is a *function of two surviving parameters*; this sector's angle is *not a parameter and not a function of one*, because the pair that would determine it has been decoupled. A reader who carries "$\theta_W$ survives determined" from the de-gauging article into this one will be wrong, and the table is here so that the carry-over fails visibly rather than silently.
 
-The same distinction applies to $e$ in the opposite direction, and it is the sharper one. In the display $e$ is *derived* — it is $g\sin\theta_W$, and the two numbers on the symmetric side are the primitive ones. In this sector $e$ is *primitive*, because $g$ and $\theta_W$ are both gone and there is nothing to derive it from. The projection does not merely select parameters; it promotes one of them from derived to fundamental, and that is a change of the theory's structure rather than a change of its numbers.
+The same distinction applies to $e$ in the opposite direction, and it is the sharper one. In the display $e$ is *derived* — it is $g\sin\theta_W$, and the two numbers on the symmetric side are the primitive ones. In this stratum $e$ is *primitive*, because $g$ and $\theta_W$ are both gone and there is nothing to derive it from. The projection does not merely select parameters; it promotes one of them from derived to fundamental, and that is a change of the theory's structure rather than a change of its numbers.
 
 ## Composition With Each Corner
 

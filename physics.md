@@ -389,22 +389,22 @@
 <!-- the relations between the N norm and spectral regularity, the two invariants and the four regimes read together; the independence of the two conditions, the walls and the chain, the two decompositions and the two operators; the four regimes named with their four potency names: mass in motion apotent, the light ray a scaled idempotent, the rest frame a scaled unipotent, the vacuum and the ladder a nilpotent. -->
 
 <a href="articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Two Indefinite Slices, Dimensions, Mass and Purity</a>
-<!-- The partition of the biquaternion algebra by two quadratic conditions is a statement about the complex algebra. There the two conditions are complex equations, the four sectors have real dimensions $8$, $6$, $6$ and $4$, and the sectors are not comparable rooms. Physics is not done on the algebra. A four-momentum is an element of one real four-dimensional slice, and a state is an element of a three-dimensional subset of the other. This entry restricts the partition to the two indefinite slices and counts what is left. -->
+<!-- The partition of the biquaternion algebra by two quadratic conditions is a statement about the complex algebra. There the two conditions are complex equations, the four strata have real dimensions $8$, $6$, $6$ and $4$, and the sectors are not comparable rooms. Physics is not done on the algebra. A four-momentum is an element of one real four-dimensional slice, and a state is an element of a three-dimensional subset of the other. This entry restricts the partition to the two indefinite slices and counts what is left. -->
 
 <a href="articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders</a>
 <!-- The multiplication of the biquaternion algebra is defined on the whole algebra, but it is a group operation only on the invertible elements. Those elements form the group of invertibles, the $N$-regular set; their complement is the $N$-degenerate set, the zero-divisor cone. The pair is the algebraic form of a distinction physics uses everywhere: the operations that can be undone and the operations that cannot. -->
 
-<a href="articles_physics/the-n-regular-spectrally-regular-sector-apotent-elements.html">The N-Regular, Spectrally Regular Sector: Apotent Elements</a>
-<!-- the N-regular, spectrally regular sector, the apotent sector; read as the region a massive particle occupies, the open dense core of the material closure, the two modes with their Doppler pair, and the pair sum that produces a mass from two massless addends. -->
+<a href="articles_physics/the-n-regular-spectrally-regular-stratum-apotent-elements.html">The N-Regular, spectrally regular stratum: Apotent Elements</a>
+<!-- the N-regular, spectrally regular stratum, the apotent stratum; read as the region a massive particle occupies, the open dense core of the material closure, the two modes with their Doppler pair, and the pair sum that produces a mass from two massless addends. -->
 
-<a href="articles_physics/the-n-regular-spectrally-degenerate-sector-scaled-unipotent-elements.html">The N-Regular, Spectrally Degenerate Sector: Scaled Unipotent Elements</a>
-<!-- the N-regular, spectrally degenerate sector, the scaled unipotent sector; read as the frame in which the clock is the mass, the coincidence of the two eigenvalues as the boundary of the two-mode picture, the exceptional point as a parity of the spectrum and not a condition on the mass, and the frame in which no simultaneous basis exists. -->
+<a href="articles_physics/the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html">The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements</a>
+<!-- the N-regular, spectrally degenerate stratum, the scaled unipotent stratum; read as the frame in which the clock is the mass, the coincidence of the two eigenvalues as the boundary of the two-mode picture, the exceptional point as a parity of the spectrum and not a condition on the mass, and the frame in which no simultaneous basis exists. -->
 
-<a href="articles_physics/the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html">The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements</a>
-<!-- the N-degenerate, spectrally regular sector, the scaled idempotent sector; read as the light ray, the absence of a rest frame, the one-term writing, the ideal that has vanishing norm at every point, and the massless limit as a boundary value of the polar word. -->
+<a href="articles_physics/the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html">The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements</a>
+<!-- the N-degenerate, spectrally regular stratum, the scaled idempotent stratum; read as the light ray, the absence of a rest frame, the one-term writing, the ideal that has vanishing norm at every point, and the massless limit as a boundary value of the polar word. -->
 
-<a href="articles_physics/the-n-degenerate-spectrally-degenerate-sector-nilpotent-elements.html">The N-Degenerate, Spectrally Degenerate Sector: Nilpotent Elements</a>
-<!-- the N-degenerate, spectrally degenerate sector, the nilpotent sector; read as the vacuum, the scalar line, the nilpotent stratum, the unipotent stratum with its shear, the ladder with its two rungs, and the correction that the apex is the only square-zero element of the material closure. -->
+<a href="articles_physics/the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html">The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements</a>
+<!-- the N-degenerate, spectrally degenerate stratum, the nilpotent stratum; read as the vacuum, the scalar line, the nilpotent stratum, the unipotent stratum with its shear, the ladder with its two rungs, and the correction that the apex is the only square-zero element of the material closure. -->
 
 <a href="articles_physics/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Null Field and the Ladder</a>
 <!-- the two strata of one cone and the one condition that separates them: the non-trivial idempotents with $B^{2}\neq0$ and the non-zero nilpotents with $B^{2}=0$; the norm criterion; the null field as the field reading of the nilpotent stratum, with $\lvert\vec E\rvert=\lvert\vec B\rvert$ and $\vec E\cdot\vec B=0$; the ladder with its two rungs. -->
@@ -440,7 +440,7 @@
 #### The operators
 
 <a href="articles_physics/the-operators-of-the-algebra.html">The Operators of the Algebra</a>
-<!-- the endomorphisms, the one-sided and two-sided operators, the chirality, the adjoint pairs, the hermitian pairs, the matrix images of the operators and the operators on the four sectors; read as the operator that is a change of frame, a measurement and a flow, chirality as the two ideals, the adjoint pairs as the reality conditions, and the sector operators as the four regimes of one action. -->
+<!-- the endomorphisms, the one-sided and two-sided operators, the chirality, the adjoint pairs, the hermitian pairs, the matrix images of the operators and the operators on the four strata; read as the operator that is a change of frame, a measurement and a flow, chirality as the two ideals, the adjoint pairs as the reality conditions, and the sector operators as the four regimes of one action. -->
 
 <a href="articles_physics/biquaternion-physical-interpretation-of-operator-chirality.html">Biquaternion Physical Interpretation of Operator Chirality</a>
 <!-- What does the operator chirality of the biquaternion algebra predict, and what does it leave to physics? The answer in one line. Chirality is a side. A pure left multiplier carries the left slot, a pure right multiplier the right slot, a scalar both slots at once, and the remaining operators no single side. Physics uses one basis operator, $-iR_u$ for a scalar-free $u$ with $u^2=-e_t$, and that basis operator is a pure right multiplier: it is an example of the right slot, never the definition of it. -->
@@ -567,16 +567,16 @@
 <a href="articles_physics/introduction-to-the-spectral-strata-and-the-n-norm-in-the-material-sector.html">Introduction to the Spectral Strata and the N Norm in the Material Sector</a>
 <!-- The material slice, the interval and the momentum squared as the two predicates, the four cells with dimensions 4, 1, 3, 0, the absence of a Jordan face and of a ladder, and the map by multiplication by i to the informational slice. -->
 
-<a href="articles_physics/the-n-regular-spectrally-regular-sector-in-the-material-sector-mass-in-motion.html">The N-Regular, Spectrally Regular Sector in the Material Sector: Mass in Motion</a>
+<a href="articles_physics/the-n-regular-spectrally-regular-stratum-in-the-material-sector-mass-in-motion.html">The N-Regular, spectrally regular stratum in the Material Sector: Mass in Motion</a>
 <!-- The cell N != 0 and B^2 != 0: the timelike and spacelike branches, the Doppler pair, the boost endpoint at rest, and the mass of a sum of two null momenta. -->
 
-<a href="articles_physics/the-n-regular-spectrally-degenerate-sector-in-the-material-sector-mass-at-rest.html">The N-Regular, Spectrally Degenerate Sector in the Material Sector: Mass at Rest</a>
+<a href="articles_physics/the-n-regular-spectrally-degenerate-stratum-in-the-material-sector-mass-at-rest.html">The N-Regular, spectrally degenerate stratum in the Material Sector: Mass at Rest</a>
 <!-- The cell N != 0 and B^2 = 0: the punctured scalar line, the double eigenvalue, the mass-shell points and the absence of the Jordan face. -->
 
-<a href="articles_physics/the-n-degenerate-spectrally-regular-sector-in-the-material-sector-massless-in-motion.html">The N-Degenerate, Spectrally Regular Sector in the Material Sector: Massless in Motion</a>
+<a href="articles_physics/the-n-degenerate-spectrally-regular-stratum-in-the-material-sector-massless-in-motion.html">The N-Degenerate, spectrally regular stratum in the Material Sector: Massless in Motion</a>
 <!-- The cell N = 0 and B^2 != 0: the light cone without its apex, energy and direction, the Hermitian idempotent attached to a null momentum, and the massless regime. -->
 
-<a href="articles_physics/the-n-degenerate-spectrally-degenerate-sector-in-the-material-sector-the-vacuum.html">The N-Degenerate, Spectrally Degenerate Sector in the Material Sector: The Vacuum</a>
+<a href="articles_physics/the-n-degenerate-spectrally-degenerate-stratum-in-the-material-sector-the-vacuum.html">The N-Degenerate, spectrally degenerate stratum in the Material Sector: The Vacuum</a>
 <!-- The cell N = 0 and B^2 = 0: the origin alone, the material share of the nilpotent stratum, and the exclusion of the ladder. -->
 
 #### The Lorentz Transformation on the Material Sector
@@ -676,16 +676,16 @@
 <a href="articles_physics/introduction-to-the-spectral-strata-and-the-n-norm-in-the-informational-sector.html">Introduction to the Spectral Strata and the N Norm in the Informational Sector</a>
 <!-- The Hermitian slice, the two squares as the predicates, the four cells, the state slice and the three cells it carries. -->
 
-<a href="articles_physics/the-n-regular-spectrally-regular-sector-in-the-informational-sector-mixed-and-polarised-states.html">The N-Regular, Spectrally Regular Sector in the Informational Sector: Mixed and Polarised States</a>
+<a href="articles_physics/the-n-regular-spectrally-regular-stratum-in-the-informational-sector-mixed-and-polarised-states.html">The N-Regular, spectrally regular stratum in the Informational Sector: Mixed and Polarised States</a>
 <!-- The open cell on the state slice: the interior of the Bloch ball, the two weights, the radius and the direction, and the linear entropy. -->
 
-<a href="articles_physics/the-n-regular-spectrally-degenerate-sector-in-the-informational-sector-the-maximally-mixed-state.html">The N-Regular, Spectrally Degenerate Sector in the Informational Sector: The Maximally Mixed State</a>
+<a href="articles_physics/the-n-regular-spectrally-degenerate-stratum-in-the-informational-sector-the-maximally-mixed-state.html">The N-Regular, spectrally degenerate stratum in the Informational Sector: The Maximally Mixed State</a>
 <!-- The scalar line on the state slice: the centre of the Bloch ball, the double eigenvalue and the unique rotation-fixed state. -->
 
-<a href="articles_physics/the-n-degenerate-spectrally-regular-sector-in-the-informational-sector-pure-states.html">The N-Degenerate, Spectrally Regular Sector in the Informational Sector: Pure States</a>
+<a href="articles_physics/the-n-degenerate-spectrally-regular-stratum-in-the-informational-sector-pure-states.html">The N-Degenerate, spectrally regular stratum in the Informational Sector: Pure States</a>
 <!-- The cone without its apex on the state slice: the pure states as Hermitian idempotents, the boundary sphere and zero linear entropy. -->
 
-<a href="articles_physics/the-n-degenerate-spectrally-degenerate-sector-in-the-informational-sector-the-zero-element.html">The N-Degenerate, Spectrally Degenerate Sector in the Informational Sector: The Zero Element</a>
+<a href="articles_physics/the-n-degenerate-spectrally-degenerate-stratum-in-the-informational-sector-the-zero-element.html">The N-Degenerate, spectrally degenerate stratum in the Informational Sector: The Zero Element</a>
 <!-- The origin alone: the zero element, its absence from the state slice, and the absence of a non-zero Hermitian nilpotent. -->
 
 #### The Lorentz Transformation on the Informational Sector
@@ -877,7 +877,7 @@
 <a href="articles_physics/one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted.html">One Obstruction, Four Groups: The Gauge Mass That Is Never Admitted</a>
 <!-- the argument once, in the invariants, the cross term of the inhomogeneous transformation having no partner; the infinitesimal form whose variation vanishes only at zero mass; the four cases with their index ranges $1$, $3$, $8$, $15$ and the corpus's four sentences including the gluon's masslessness as a consequence of the action and "No mass for the fifteen"; Proca as the contrast, a tensor rather than a connection, its mass term admitted and imposing the Lorenz condition, so that the Proca action is the anti-gauge action. -->
 
-<a href="articles_physics/the-compact-sector-of-the-biquaternions-is-u2.html">The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators</a>
+<a href="articles_physics/the-compact-subalgebra-of-the-biquaternions-is-u2.html">The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators</a>
 <!-- the algebra's own compact structure; why $SU(3)$ cannot fit; the Cartan decomposition and the maximal compact subalgebra; what would be needed to pass the ceiling, the matrix enlargement $M_n(\mathbb{B})\cong M_{2n}(\mathbb{C})$-where the embedded $\mathrm{SU}(3)$ elements have explicit closed forms in biquaternion parameters; the ceiling and the Standard Model. -->
 
 <a href="articles_physics/the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html">The Closure of the Term List: Dimension, Locality and the Count That Ends the Search</a>
@@ -1579,10 +1579,10 @@
 <!-- The word is a section of a map and not the map, and "the spin-half fluid" is three choices made on top of it. The map takes eight parameters to one element. The word chooses the ranges that make the map injective, and it chooses nothing else: every fluid variable is a function of the element and none of the element. That is what makes the reading a re-coordinatisation. What it does not do is fix the fluid, because a fluid also needs a density normalisation, a split of the current into a transport and a bound part, and a transport equation for the spin. -->
 
 <a href="articles_physics/the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10.html">The Sign ε and the Rigidity Constraint on Σ₁₀</a>
-<!-- The sign $\varepsilon$ is a derived number and not a label, and the sector $\Sigma_{10}$ is exactly the locus where it is $\pm1$. The number is the scalar part of the element of The Relativistic Quantum Space as a Fluid divided by the modulus of its norm. It is complex in general, it vanishes on a set of its own, and it takes the values $\pm1$ precisely on the spectrally degenerate sector. The second statement is a theorem and this article proves it. -->
+<!-- The sign $\varepsilon$ is a derived number and not a label, and the stratum $\Sigma_{10}$ is exactly the locus where it is $\pm1$. The number is the scalar part of the element of The Relativistic Quantum Space as a Fluid divided by the modulus of its norm. It is complex in general, it vanishes on a set of its own, and it takes the values $\pm1$ precisely on the spectrally degenerate stratum. The second statement is a theorem and this article proves it. -->
 
-<a href="articles_physics/spin-velocity-locking-on-the-degenerate-sector.html">Spin-Velocity Locking on the Degenerate Sector</a>
-<!-- On the spectrally degenerate sector the fluid's speed is a function of its spin angle, and the function is fixed by the algebra. That is the article's whole result. The sector is defined by $B^{2}=0$ with $N\neq0$; on it the two axes of the two frames are orthogonal and the two angles satisfy -->
+<a href="articles_physics/spin-velocity-locking-on-the-degenerate-stratum.html">Spin-Velocity Locking on the degenerate stratum</a>
+<!-- On the spectrally degenerate stratum the fluid's speed is a function of its spin angle, and the function is fixed by the algebra. That is the article's whole result. The sector is defined by $B^{2}=0$ with $N\neq0$; on it the two axes of the two frames are orthogonal and the two angles satisfy -->
 
 <a href="articles_physics/the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone.html">The Domain of the Polar Decomposition: Invertible Elements and the Zero-Divisor Cone</a>
 <!-- Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction. -->
@@ -2172,7 +2172,7 @@ edge of a census that stops at four. -->
 #### The General Pieces
 
 <a href="articles_physics/the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html">The Mass Content Above $M_{\mathrm{VR}}$: Fifteen Zeros by Theorem, Two by Choice, and Two Masses by Parameter</a>
-<!-- The phase has three sectors: fifteen connections, eight Weyl fields, and one Hermitian $4\times4$ scalar carrying sixteen real components. Which of them carries a mass, and on whose authority? Three verdicts of three different kinds, and the difference of kinds matters more than the numbers. A vector's zero is forced: no coefficient makes the mass term admissible. A fermion's zero is chosen: every coefficient would turn it into one. A scalar's mass is permitted, twice, and forbidden nowhere. So the phase has one sector that cannot be massive, one that could be and is not, and one that is. -->
+<!-- The phase has three strata: fifteen connections, eight Weyl fields, and one Hermitian $4\times4$ scalar carrying sixteen real components. Which of them carries a mass, and on whose authority? Three verdicts of three different kinds, and the difference of kinds matters more than the numbers. A vector's zero is forced: no coefficient makes the mass term admissible. A fermion's zero is chosen: every coefficient would turn it into one. A scalar's mass is permitted, twice, and forbidden nowhere. So the phase has one sector that cannot be massive, one that could be and is not, and one that is. -->
 
 <a href="articles_physics/the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants.html">The Canonical Basis Above $M_{\mathrm{VR}}$: One Rescaling, Three Costs and the Numbers That Are Not Invariants</a>
 <!-- The census quotes eleven structures with fifteen coefficients. This article states the coordinates they are quoted in. Under the shift, $\Xi_{0}$ is unchanged and The redefinition is invertible for $1+4b\neq0$ and changes no path integral. Anything that moves under it was never physical; only its count survives. -->
@@ -2475,7 +2475,7 @@ $\mu_{\Xi}=0$. -->
      would need a factor and the split is a direct sum; so the composition rule here is a direct sum over
      phases, each carrying a tensor power of the module, and not one tensor product over one algebra.
      **What the section does not do**: it does not restate the construction, and it does not claim that the
-     three species are three sectors. -->
+     three species are three strata. -->
 
 <a href="articles_physics/the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities.html">The Informational Sector in the Primordial Model: The Grading, the Gelfand Route, and the Three Densities</a>
 <!-- This category's instance of *The Informational Sector*. The construction — the tensor product, the partial trace, the three obstructions, the entropy chain — is stated once, in *Biquaternion Universe Quantum Foundations*, §*Registers: Tensor Products, Partial Trace and Entanglement*, and is not restated here. What this category adds is the one place in the series where the split between material and informational is not a choice of factorisation, and the consequence is that reduction here is not a partial trace at all. -->
@@ -2535,7 +2535,7 @@ $\mu_{\Xi}=0$. -->
 <!-- The adiabatic corner states its three products and its three refusals. Which action is being approximated, and what does the approximation produce as a functional? The adiabatic corner replaces one field equation by two equations, and the two are the real and imaginary parts of one substituted action. The first is the eikonal equation: the phase's gradient is the local mass shell, and the potential enters it because $V'(A)/A$ is an effective mass. The second is the transport of the amplitude squared, and it is the current's conservation written in the corner's variables. -->
 
 <a href="articles_physics/the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact.html">The Adiabatic Field Equations Above $M_{\mathrm{VR}}$: Hamilton–Jacobi, the Transport Equation and the Commuting Wave That Is Exact</a>
-<!-- The adiabatic action gives the corner's two equations for one real scalar. What are the field equations of all three sectors in the corner's variables, and where is the corner exact? The answer, in one table. Each sector gives a Hamilton–Jacobi equation, a transport equation, and a statement about exactness. -->
+<!-- The adiabatic action gives the corner's two equations for one real scalar. What are the field equations of all three strata in the corner's variables, and where is the corner exact? The answer, in one table. Each sector gives a Hamilton–Jacobi equation, a transport equation, and a statement about exactness. -->
 #### The low-energy limit: p/Λ→0
 
 <a href="articles_physics/the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html">The Truncated Action Above $M_{\mathrm{VR}}$: Eleven Rows as a Ceiling, Four Operators Above It and Three Kinds of Absence</a>
@@ -2773,7 +2773,7 @@ $\mu_{\Xi}=0$. -->
 <!-- **The three parts above, with the derivation of the field-independent determinant** — the ghost operator
      is $\sum_{a}\bar c_{a}\Box c_{a}$ with no $A$ in it, so the determinant multiplies every correlator by a
      constant; the mode expansions of the three carriers; the two statistics; and the one point the slot owns,
-     that the four sectors' Fock spaces are independent *because* the vertices that would couple them are
+     that the four strata' Fock spaces are independent *because* the vertices that would couple them are
      zero, so the tensor product is exact. -->
 
 ### The Chain
@@ -3475,7 +3475,7 @@ display with no remainder and no error bar. -->
      connection masses is not. -->
 
 <a href="articles_physics/the-one-loop-coefficient-of-the-massless-traceless-case.html">The One-Loop Coefficient of the Massless-Traceless Case: $A(\hat U)$ and the Three Computations It Is Confused With</a>
-<!-- the coefficient as three sectors, its values at $D$ and $E$, and the identity-background ceiling. -->
+<!-- the coefficient as three strata, its values at $D$ and $E$, and the identity-background ceiling. -->
 ### What the Coefficient Is For
 
 <!-- a **connector**: the coefficient is the denominator of the exponent that turns a ratio of couplings into a
@@ -4387,7 +4387,7 @@ columns: ten masses, one scale, eight dimensionless. The vacuum angle, absent as
 a parameter. -->
 
 <a href="articles_physics/nineteen-and-nineteen-the-parameter-count-before-and-after-the-rotation.html">Nineteen and Nineteen: The Parameter Count Before and After the Rotation</a>
-<!-- sector by sector, in two tables: $60\to19$, with the removal graded $26$ in the quark sector and $15$
+<!-- stratum by stratum, in two tables: $60\to19$, with the removal graded $26$ in the quark sector and $15$
 in the lepton sector. Why the count cannot drift, and the CKM parameters as what survives the mismatch
 of two diagonalisations. -->
 
@@ -4677,7 +4677,7 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 <!-- The standing of this article. Everything quantitative below is standard theory, written in the corpus's coordinates and notation. It is standard input, not a framework result. The one thing that is different about this article. Elsewhere in this series the corpus imports *numbers*: the coupling at one scale, the value of $N_c$, the mass of the top. Here it imports *functions*. -->
 
 <a href="articles_physics/jets-the-qcd-cross-section-and-the-infrared-structure.html">Jets, the QCD Cross Section and the Infrared Structure</a>
-<!-- The standing of this article. Everything below is standard theory, written in the corpus's coordinates and notation. It is standard input, not a framework result. The strong group is the sharpest boundary in this corpus: by The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators, no compact algebra inside $\mathbb{B}$ has real dimension above four and no $\mathbb{B}$-module has odd complex dimension, so neither $SU(3)$ nor a triplet is available. -->
+<!-- The standing of this article. Everything below is standard theory, written in the corpus's coordinates and notation. It is standard input, not a framework result. The strong group is the sharpest boundary in this corpus: by The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators, no compact algebra inside $\mathbb{B}$ has real dimension above four and no $\mathbb{B}$-module has odd complex dimension, so neither $SU(3)$ nor a triplet is available. -->
 
 <a href="articles_physics/the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.html">The Chiral Condensate and Dynamical Symmetry Breaking in Biquaternionic Form</a>
 <!-- the chiral symmetry of the linear mass term; the condensate as an order parameter; the gap equation and the critical coupling; the effective potential and the physical mass shell; Goldstone counting and where the pion lives. -->
@@ -4695,7 +4695,7 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 <!-- the accounting stated once: derived (the pair, the square, the chirality as a right multiplication and $g=2$ at tree level); represented (the spin as a normalised representation); imported (the mass value, the charge value and the electroweak structure). -->
 
 <a href="articles_physics/hadron-structure-from-qcd-the-bound-state-problem.html">Hadron Structure from QCD: the Bound-State Problem</a>
-<!-- The standing of this article. Everything below is standard theory, written in the corpus's coordinates and notation. It is standard input, not a framework result. The strong group is the sharpest declared boundary in this corpus: by The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators, no compact algebra inside $\mathbb{B}$ has real dimension above four and no $\mathbb{B}$-module has odd complex dimension, so neither $SU(3)$ nor a triplet is available. The strong sector is transcribed, and the article says so before it computes anything. -->
+<!-- The standing of this article. Everything below is standard theory, written in the corpus's coordinates and notation. It is standard input, not a framework result. The strong group is the sharpest declared boundary in this corpus: by The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators, no compact algebra inside $\mathbb{B}$ has real dimension above four and no $\mathbb{B}$-module has odd complex dimension, so neither $SU(3)$ nor a triplet is available. The strong sector is transcribed, and the article says so before it computes anything. -->
 
 <a href="articles_physics/the-proton-in-biquaternionic-form.html">The Proton in Biquaternionic Form</a>
 <!-- the proton as a spin-half biquaternion Dirac field; the charge operator on the field; which generator carries the electric charge; what the framework does not supply, compositeness and the strong group; spin, statistics and the magnetic moment. -->
@@ -4875,7 +4875,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
      the five are transcribed standard input** and each comment says so. -->
 
 <a href="articles_physics/the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html">The Lagrangian and Quantum Chromodynamics: The Triplet, the Octet and the Feynman Rules</a>
-<!-- The standing of this article. Everything below is standard theory, written in the corpus's coordinates and notation. It is standard input, not a framework result. The strong group is the sharpest boundary in this corpus: by The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators, any compact algebra inside $\mathbb{B}$ has real dimension at most four and every $\mathbb{B}$-module has even complex dimension, so neither $SU(3)$ nor a triplet is available in the algebra. -->
+<!-- The standing of this article. Everything below is standard theory, written in the corpus's coordinates and notation. It is standard input, not a framework result. The strong group is the sharpest boundary in this corpus: by The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators, any compact algebra inside $\mathbb{B}$ has real dimension at most four and every $\mathbb{B}$-module has even complex dimension, so neither $SU(3)$ nor a triplet is available in the algebra. -->
 
 <a href="articles_physics/the-lagrangian-and-the-nonlinear-sigma-model.html">The Lagrangian and the Nonlinear Sigma Model</a>
 <!-- This article writes the nonlinear sigma model as an extremum of an action in the algebra, and reads what the action's structure gives. It is the action-first companion of *The Nonlinear Sigma Model in Biquaternionic Form*, which states the target geometry and the power counting as facts about a known model; this article asks the prior question, what functional has the sigma-model equation as its stationary condition, and what the algebra contributes to the answer. -->
@@ -5503,7 +5503,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <!-- the set and its measure, the weight of a level set, the three shapes of symbol and their weights, where
      the weight becomes infinite, the reach of a state, the cut that cannot be sharp and the tail it forces. -->
 
-<a href="articles_physics/the-differentiable-field-one-primary-equation-and-the-linear-sector.html">The Differentiable Field: One Primary Equation and the Linear Sector</a>
+<a href="articles_physics/the-differentiable-field-one-primary-equation-and-the-linear-part.html">The Differentiable Field: One Primary Equation and the linear part</a>
 <!-- what the corpus takes as input, the primary equation, the three corpus objects the gradient meets, what
      the derivation buys and what it costs, the fork between product-first and conjugation-first, and where
      the two agree. -->
@@ -6737,7 +6737,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
      places. -->
 
 <a href="articles_physics/the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html">The One-Loop Coefficient of Electrodynamics: Vacuum Polarisation, the Vertex, and the Running</a>
-<!-- three diagrams, two independent constants, and the Ward identity tying them: the bubble's $\alpha/3\pi(\ln-5/3)$, the triangle's $F_1$ and $F_2(0)=\alpha/2\pi$, the self-energy and the mass anomalous dimension; **the three vertex structures in their three sectors — convection central, rotation $\mathbb{B}_{\Psi}$, boost $\mathbb{B}_{\Phi}$ — and why the charge's correction is absorbable because it is central while the moment's is a prediction because it is not**; the infrared logarithm and Bloch–Nordsieck -->
+<!-- three diagrams, two independent constants, and the Ward identity tying them: the bubble's $\alpha/3\pi(\ln-5/3)$, the triangle's $F_1$ and $F_2(0)=\alpha/2\pi$, the self-energy and the mass anomalous dimension; **the three vertex structures in their three strata — convection central, rotation $\mathbb{B}_{\Psi}$, boost $\mathbb{B}_{\Phi}$ — and why the charge's correction is absorbable because it is central while the moment's is a prediction because it is not**; the infrared logarithm and Bloch–Nordsieck -->
 
 <a href="articles_physics/the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling.html">The Running of the Charge: The Thresholds and the Piecewise Coupling</a>
 <!-- $1/\alpha$ decreases linearly in $\ln\mu$, with the slope $-\frac{2}{3\pi}\sum_fQ_f^{2}$ over the species lighter than the scale. Each threshold bends the line, and the coupling is piecewise. The value runs from $137.036$ at zero momentum to $127.952$ at the $Z$ scale. -->

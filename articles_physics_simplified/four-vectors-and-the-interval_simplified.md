@@ -112,7 +112,7 @@ The strongest objection is that this is the standard four-vector formalism with 
 - The algebra does not contain spacetime: the sector has no metric field, connection or equation of motion.
 - No dynamics, field equation, statistics, curved metric, particle content or absolute scale is supplied.
 - The readings are readings: every physical name attaches to an object defined without it.
-- The indefinite forms are not two geometries: on this sector $N=-\mathrm{Kr}$ and $H=-P$, and each statement names its chart.
+- The indefinite forms are not two geometries: on this stratum $N=-\mathrm{Kr}$ and $H=-P$, and each statement names its chart.
 
 ## Five-Sentence Summary
 

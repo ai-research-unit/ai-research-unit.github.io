@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Throughout this article $\tilde Q$ lies in the N-regular sector, so $N\neq0$. In the potency vocabulary the two sectors it uses are the apotent one, $\Sigma_{11}$, and the scaled unipotent one, $\Sigma_{10}$, the two on which the element is invertible. Off the wall, $B^2\neq0$, the element lies in $\Sigma_{11}$ and the eigenbasis is available; on the wall, $B^2=0$, it lies in $\Sigma_{10}$ and a Jordan chain replaces the eigenbasis. The body of the article reads the pairing off the wall, and §*On the Wall* carries the same regrouping to $\Sigma_{10}$.
+Throughout this article $\tilde Q$ lies in the N-regular stratum, so $N\neq0$. In the potency vocabulary the two sectors it uses are the apotent one, $\Sigma_{11}$, and the scaled unipotent one, $\Sigma_{10}$, the two on which the element is invertible. Off the wall, $B^2\neq0$, the element lies in $\Sigma_{11}$ and the eigenbasis is available; on the wall, $B^2=0$, it lies in $\Sigma_{10}$ and a Jordan chain replaces the eigenbasis. The body of the article reads the pairing off the wall, and §*On the Wall* carries the same regrouping to $\Sigma_{10}$.
 
 Every element of $\Sigma_{11}$ carries the complete polar decomposition, the ordered product of a positive real scale, a central phase and two unit factors,
 
@@ -443,7 +443,7 @@ as the construction requires. The modulus and the vector part of the exponent ar
 
 ### What the Wall Changes
 
-| Property | Regular sector | Degenerate sector |
+| Property | Regular sector | Degenerate stratum |
 |---|---|---|
 | axes | not orthogonal in general | orthogonal on the Jordan part |
 | modulus and exponent | no orthogonality in general | $\tilde q\perp\operatorname{Vect}\tilde{Ξ}$ |

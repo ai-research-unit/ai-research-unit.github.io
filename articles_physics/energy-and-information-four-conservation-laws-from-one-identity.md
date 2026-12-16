@@ -849,7 +849,7 @@ The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\
 
 - [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html), for the factorisation, the modulus and the section *Mass, Not Energy*.
 - [The Temporal Dimension: Why the Temporal Unit Is the Identity](the-temporal-dimension-why-the-temporal-unit-is-the-identity.html), for $e_t=1$, the scalar part as the temporal coefficient, and the boost as a unit element that is not $*$-unitary.
-- [The N-Regular, Spectrally Regular Sector: Apotent Elements](the-n-regular-spectrally-regular-sector-apotent-elements.html), for mass as the product, energy as the sum, momentum as the difference and rapidity as the ratio.
+- [The N-Regular, spectrally regular stratum: Apotent Elements](the-n-regular-spectrally-regular-stratum-apotent-elements.html), for mass as the product, energy as the sum, momentum as the difference and rapidity as the ratio.
 - [Four-Vectors and the Interval](four-vectors-and-the-interval.html), for the interval and the Lorentz congruence.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the scalar part, the Born pairing and the Bloch ball.
 - [The Unstable State and the Complex Energy Pole in Biquaternionic Form](the-unstable-state-and-the-complex-energy-pole-in-biquaternionic-form.html), for the generator $G_\star=-iz_\star$ and the split into Hermitian damping and anti-Hermitian energy.

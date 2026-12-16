@@ -75,7 +75,7 @@ A(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}(\mat
 -4\sum_{\imath=1}^{4}\bigl(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}\bigr)^{4}\Bigr).
 $$
 
-**The three sectors, additively.** $\operatorname{tr}H^{2}$ is the scalar Hessian's spectrum in the background;
+**The three strata, additively.** $\operatorname{tr}H^{2}$ is the scalar Hessian's spectrum in the background;
 $3g_{4}^{4}\sum_{a}w_{a}^{2}$ is the connection determinant with the weights of $\mathrm{ad}(\mathsf U_{\mathrm{dir}})$; the last term is
 the Yukawa determinant with the four fermion masses in units of $\xi$. Every sector the case has contributes, and
 they contribute with different signs.

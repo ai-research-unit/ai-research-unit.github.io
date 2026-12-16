@@ -18,7 +18,7 @@ $$
 \boxed{\;
 v_{\imath}=\frac{j_{\imath}}{\rho},\qquad
 m\frac{d^2x_{\imath}}{d\tau^2}=qF_{\imath\jmath}u_\jmath
-+\frac{g}{\cos\theta_W}\big(g_V F_{Z,\imath\jmath}+g_A\epsilon_{\imath\jmath\rho\sigma}u_\rho\partial_\sigma\big)u_\jmath+\cdots
++\frac{g}{\cos\theta_W}\big(g_V F_{Z,\imath\jmath}+g_A\sum_{\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}u_\rho\partial_\sigma\big)u_\jmath+\cdots
 \;}
 $$
 
@@ -64,7 +64,7 @@ $$
 \boxed{\;
 v_{\imath}=\frac{j_{\imath}}{\rho},\qquad
 m\frac{d^2x_{\imath}}{d\tau^2}=qF_{\imath\jmath}u_\jmath
-+\frac{g}{\cos\theta_W}\big(g_V F_{Z,\imath\jmath}+g_A\epsilon_{\imath\jmath\rho\sigma}u_\rho\partial_\sigma\big)u_\jmath+\cdots
++\frac{g}{\cos\theta_W}\big(g_V F_{Z,\imath\jmath}+g_A\sum_{\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}u_\rho\partial_\sigma\big)u_\jmath+\cdots
 \;}
 $$
 

@@ -90,7 +90,7 @@ so $X\in\mathfrak{H}$ gives an image in $\mathfrak{H}$ and $X\in\mathfrak{K}$ gi
 
 **The one-sided contrast.** A single $L_A$ preserves $\mathfrak{H}$ exactly when $A$ is a real scalar. The two-sided shape is what makes the sector preservation free.
 
-**The ambient count.** The $\mathbb{C}$-linear sector-preserving maps form the real space $\operatorname{End}_{\mathbb{R}}(\mathfrak{H})$ of real dimension sixteen. The Hermitian-pair cone sits inside it as a seven-dimensional cone.
+**The ambient count.** The $\mathbb{C}$-linear part-preserving maps form the real space $\operatorname{End}_{\mathbb{R}}(\mathfrak{H})$ of real dimension sixteen. The Hermitian-pair cone sits inside it as a seven-dimensional cone.
 
 ## The Span of the Family
 

@@ -30,7 +30,7 @@ For the mean-field magnet $m=\tanh((m+h)/T)$ at $T=0.8<1$: at $h=10^{-6}$, $m=0.
 - It does not restate the tensor product, the partial trace or the entropy chain: those are the Generic slot's.
 - The mean-field magnet is a demonstration that the limits fail to commute, not a claim about the primordial vacuum.
 - The infinite-volume limit is subsequential; nothing here asserts that it exists.
-- The three densities are three carriers in one algebra, not three sectors.
+- The three densities are three carriers in one algebra, not three strata.
 
 ## Five-Sentence Summary
 

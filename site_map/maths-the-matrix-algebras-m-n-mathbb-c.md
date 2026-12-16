@@ -158,9 +158,9 @@
 
 <a href="../articles_maths/the-complex-structures-of-the-operators-of-mnc.html">The Complex Structures of the Operators of $M_n(\mathbb{C})$, including Lie Algebras and Lie Groups</a>
 
-<a href="../articles_maths/the-operators-on-the-four-sectors-of-mnc.html">The Operators on the Four Sectors of $M_n(\mathbb{C})$</a>
+<a href="../articles_maths/the-operators-on-the-four-strata-of-mnc.html">The Operators on the four strata of $M_n(\mathbb{C})$</a>
 
-<a href="../articles_maths/the-spectral-sectors-and-the-operators-of-mnc.html">The Spectral Sectors and the Operators of $M_n(\mathbb{C})$</a>
+<a href="../articles_maths/the-spectral-strata-and-the-operators-of-mnc.html">The spectral strata and the Operators of $M_n(\mathbb{C})$</a>
 
 #### The Representations and the Spin Content
 

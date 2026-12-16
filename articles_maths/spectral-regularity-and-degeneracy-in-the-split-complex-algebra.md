@@ -188,7 +188,7 @@ The split-complex algebra $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[j]/(j^2-1)$ is c
 
 The spectral criterion is $b\neq0$: the spectrum has two elements exactly when the element is not scalar, the discriminant does not vanish, and the minimal polynomial has degree two. The regular locus is the plane minus the real axis; the degenerate locus is the real axis, and each of its elements is scalar. Every element is semisimple. The eigenbasis is $(e_+,e_-)$ for $b\neq0$, unique up to scaling and order, and every basis for $b=0$. The spectral decomposition is $q=(t+b)e_++(t-b)e_-$ for $b\neq0$ and the one-term writing $q=t\cdot1$ for $b=0$.
 
-The comparison isolates the plane: in $\mathbb{C}$ the eigenvalues leave $\mathbb{R}$ when $b\neq0$; in $\mathbb{H}_{\mathrm{spl}}$ and $\mathbb{B}$ the degenerate locus is a cone with defective strata; in $\mathbb{C}_{\mathrm{spl}}$ it is the real axis, and its elements are scalars. The two conditions are compared in *Relations between the Split Norm and Spectral Regularity and Degeneracy*, and their four combinations are the subject of *The Four Sectors of the Split-Complex Algebra*.
+The comparison isolates the plane: in $\mathbb{C}$ the eigenvalues leave $\mathbb{R}$ when $b\neq0$; in $\mathbb{H}_{\mathrm{spl}}$ and $\mathbb{B}$ the degenerate locus is a cone with defective strata; in $\mathbb{C}_{\mathrm{spl}}$ it is the real axis, and its elements are scalars. The two conditions are compared in *Relations between the Split Norm and Spectral Regularity and Degeneracy*, and their four combinations are the subject of *The four strata of the Split-Complex Algebra*.
 
 ## Summary of Notation
 
@@ -217,7 +217,7 @@ The comparison isolates the plane: in $\mathbb{C}$ the eigenvalues leave $\mathb
 - [$M_2(\mathbb{R})$ Hyperbolic Representation](m2r-hyperbolic-representation.html), for the matrix models.
 - [Worked Examples of Eigenbasis of a Split-Complex Number](worked-examples-of-eigenbasis-of-a-split-complex-number.html), for the eight cases.
 - [Relations between the Split Norm and Spectral Regularity and Degeneracy](relations-between-the-split-norm-and-spectral-regularity-and-degeneracy.html), for the two conditions.
-- [The Four Sectors of the Split-Complex Algebra](the-four-sectors-of-the-split-complex-algebra.html), for the four combinations.
+- [The four strata of the Split-Complex Algebra](the-four-strata-of-the-split-complex-algebra.html), for the four combinations.
 - [Split-Complex Algebra](split-complex-algebra.html), for the product and the idempotents.
 - [Norm and Invertibility in the General Split-Complex Algebra](norm-and-invertibility-in-the-general-split-complex-algebra.html), for the split norm.
 - [Zero Divisors of the Split-Complex Algebra](zero-divisors-of-the-split-complex-algebra.html), for the null lines.

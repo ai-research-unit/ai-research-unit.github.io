@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{10}$ scaled unipotent and $\Sigma_{00}$ nilpotent. The nilpotent name is the literal one and not the trivial one, since $\Sigma_{00}=\mathrm{M}$ is the whole square-zero line; the other two names are not asserted, $\Sigma_{11}$ and $\Sigma_{01}$ being empty.
+**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{10}$ scaled unipotent and $\Sigma_{00}$ nilpotent. The nilpotent name is the literal one and not the trivial one, since $\Sigma_{00}=\mathrm{M}$ is the whole square-zero line; the other two names are not asserted, $\Sigma_{11}$ and $\Sigma_{01}$ being empty.
 
 The dual-number algebra $\mathbb{C}_{\mathrm{dln},R}=R[\varepsilon]/(\varepsilon^2)$ carries two invariants that are easy to confuse because both are degenerate. The **norm** is $\langle Q\rangle=Q\bar Q=a^2$; it is multiplicative, of rank one, and it vanishes exactly on the maximal ideal $\mathrm{M}=\{a=0\}$. **Spectral degeneracy** is the repetition of the eigenvalue; for $Q=a+b\varepsilon$ the characteristic polynomial is $(X-a)^2$, so it holds for every element and carries no information at all. The informative companion of the norm is therefore not spectral degeneracy but **defect**, the failure of an eigenbasis: the minimal polynomial is $X-a$ on the real axis and $(X-a)^2$ off it, so the defective set is
 
@@ -12,7 +12,7 @@ $$
 
 This article compares the norm and the defect. The comparison has a sharp answer. An invertible element can be defective: every $a+b\varepsilon$ with $a\neq0$ and $b\neq0$ is invertible and has minimal polynomial $(X-a)^2$. The only semisimple non-invertible is the origin. Consequently the two invariants are independent only in the direction of the group of invertibles: the combination "unit and defective" is open and dense, while the combination "non-invertible and semisimple" is a single point. The sector table has three non-empty sectors and one empty one when read on the non-zero elements, the empty sector being the origin. The chain of invariants runs from the element through the minimal polynomial and the characteristic polynomial to the norm, and each step forgets something: the minimal polynomial forgets the value of the infinitesimal part, the characteristic polynomial forgets the defect, and the norm forgets the sign of the eigenvalue.
 
-**Notation and scope.** The algebra is $\mathbb{C}_{\mathrm{dln},R}$ over a real closed field $R$, with the geometric case $R=\mathbb{R}$; a general element is $Q=a+b\varepsilon$ with $a=\operatorname{Re}Q$ and $b=\operatorname{Inf}Q$, equal to $q+\varepsilon q'$ in the prime notation of *Dual-Numbers Algebra*. The norm is $\langle Q\rangle=Q\bar Q=a^2$, the conjugation is $\bar Q=a-b\varepsilon$, and $\mathrm{M}=(\varepsilon)=\{a=0\}$. The spectral theory is *Spectral Regularity and Degeneracy in the Dual-Number Algebra*, the defect is *The Defective Sector of the Dual-Number Algebra*, and the norm is *Dual-Numbers Norm and Invertibility*. The four sectors of the biquaternion algebra, used only for comparison at the end, are *Relations between the N Norm and Spectral Regularity and Degeneracy*.
+**Notation and scope.** The algebra is $\mathbb{C}_{\mathrm{dln},R}$ over a real closed field $R$, with the geometric case $R=\mathbb{R}$; a general element is $Q=a+b\varepsilon$ with $a=\operatorname{Re}Q$ and $b=\operatorname{Inf}Q$, equal to $q+\varepsilon q'$ in the prime notation of *Dual-Numbers Algebra*. The norm is $\langle Q\rangle=Q\bar Q=a^2$, the conjugation is $\bar Q=a-b\varepsilon$, and $\mathrm{M}=(\varepsilon)=\{a=0\}$. The spectral theory is *Spectral Regularity and Degeneracy in the Dual-Number Algebra*, the defect is *The defective set of the Dual-Number Algebra*, and the norm is *Dual-Numbers Norm and Invertibility*. The four strata of the biquaternion algebra, used only for comparison at the end, are *Relations between the N Norm and Spectral Regularity and Degeneracy*.
 
 **A word on the two tables.** The **norm/spectrum** table of article 1 has two empty sectors, $\Sigma_{11}$ and $\Sigma_{01}$, because spectral regularity is impossible in $\mathbb{C}_{\mathrm{dln},R}$. The table of this article that has three non-empty sectors and one empty one is the **norm/defect** table, not the norm/spectrum table. The two tables are distinguished in §*The Sector Tables*.
 
@@ -70,7 +70,7 @@ m_Q(X)=\begin{cases}X-a,&b=0,\\ (X-a)^2,&b\neq0,\end{cases}
 D=\{a+b\varepsilon : b\neq0\}=\mathbb{C}_{\mathrm{dln},R}\setminus R\cdot1.
 $$
 
-*Proof.* This is *The Defective Sector of the Dual-Number Algebra*, §*The Defective Set*: $Q-a=b\varepsilon$ has square zero and is non-zero exactly when $b\neq0$.
+*Proof.* This is *The defective set of the Dual-Number Algebra*, §*The Defective Set*: $Q-a=b\varepsilon$ has square zero and is non-zero exactly when $b\neq0$.
 
 **Corollary (the defect is blind to the real part).** For every $a\in R$ and every non-zero $b$,
 
@@ -148,7 +148,7 @@ and the two invariants are the two coordinates of this decomposition: the norm d
 
 **The norm/spectrum table has two empty sectors; the norm/defect table has three non-empty sectors and one empty one on the non-zero elements.**
 
-**Definition (the norm/spectrum sectors).** For $i,j\in\{0,1\}$, the sector $\Sigma_{ij}$ is the set of elements with $\langle Q\rangle\neq0$ if $i=1$ and $\langle Q\rangle=0$ if $i=0$, and with $Q$ spectrally regular if $j=1$ and spectrally degenerate if $j=0$.
+**Definition (the norm/spectrum sectors).** For $i,j\in\{0,1\}$, the stratum $\Sigma_{ij}$ is the set of elements with $\langle Q\rangle\neq0$ if $i=1$ and $\langle Q\rangle=0$ if $i=0$, and with $Q$ spectrally regular if $j=1$ and spectrally degenerate if $j=0$.
 
 **Theorem (the norm/spectrum table).** In $\mathbb{C}_{\mathrm{dln},R}$,
 
@@ -274,16 +274,16 @@ The chain is $(a,b)\mapsto m_Q\mapsto p_Q\mapsto\langle Q\rangle$. The minimal p
 | $T_{ij}$ | the norm/defect sectors: $i$ for the norm, $j$ for semisimplicity |
 | $p_Q(X)=(X-a)^2$ | the characteristic polynomial |
 | $\operatorname{tr}L_Q=2a$ | the trace; $\langle Q\rangle=(\operatorname{tr}L_Q/2)^2$ |
-| $J_2(a)$ | the Jordan block of the defective sector |
+| $J_2(a)$ | the Jordan block of the defective set |
 
 ## Further Reading
 
 - [Dual-Numbers Algebra](dual-numbers-algebra.html), for the algebra, the maximal ideal and the two conjugations.
 - [Dual-Numbers Norm and Invertibility](dual-numbers-norm-and-invertibility.html), for the norm, its rank, its radical and the unit criterion.
 - [Dual-Numbers Zero Divisors](dual-numbers-zero-divisors.html), for the nilpotent stratum and the zero-divisor set.
-- [The Defective Sector of the Dual-Number Algebra](the-defective-sector-of-the-dual-number-algebra.html), for the defect, its two strata and the module picture.
+- [The defective set of the Dual-Number Algebra](the-defective-set-of-the-dual-number-algebra.html), for the defect, its two strata and the module picture.
 - [Spectral Regularity and Degeneracy in the Dual-Number Algebra](spectral-regularity-and-degeneracy-in-the-dual-number-algebra.html), for the characteristic polynomial, the universal degeneracy and the norm/spectrum sectors.
-- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four sectors and the chain of invariants in the biquaternion algebra.
+- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four strata and the chain of invariants in the biquaternion algebra.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the defect on the biquaternion spectral-degenerate cone.
 - [Nilpotent Elements and the Jordan–Chevalley Decomposition](nilpotent-elements-and-the-jordan-chevalley-decomposition.html), for semisimplicity and the additive decomposition.
 - [Modules over $k[x]$ and the Jordan Form](modules-over-kx-and-the-jordan-form.html), for the Jordan type and the module picture.

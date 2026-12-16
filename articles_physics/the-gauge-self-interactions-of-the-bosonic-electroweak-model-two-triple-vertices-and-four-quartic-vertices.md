@@ -25,7 +25,7 @@ The six are all the gauge self-interactions of the model. There is no colour fac
 The photon and the $Z$, each with the charged pair:
 
 $$
-\Gamma_{\gamma WW,\imath\jmath\rho}=i\hat e \bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+g_{\jmath\rho}(k_2-k_3)_\imath+g_{\rho\imath}(k_3-k_1)_\jmath\bigr],
+\Gamma_{\gamma WW,\imath\jmath\rho}=i\hat e \bigl[\delta_{\imath\jmath}(k_1-k_2)_\rho+(g^{-1})_{\jmath\rho}(k_2-k_3)_\imath+(g^{-1})_{\rho\imath}(k_3-k_1)_\jmath\bigr],
 $$
 
 and the $Z$ rule is the same tensor structure with $\hat e$ replaced by $\hat g\cos\theta_W$. The ratio is
@@ -41,7 +41,7 @@ There is no three-$W$ vertex. Charge conservation forbids three charged fields w
 One tensor bracket, four coefficients:
 
 $$
-\Gamma_{4V}=-i\,c_{4V}\bigl[2\delta_{\imath\jmath}g_{\rho\sigma}-g_{\imath\rho}g_{\jmath\sigma}-g_{\imath\sigma}g_{\jmath\rho}\bigr],
+\Gamma_{4V,\imath\jmath\rho\sigma}=-i\,c_{4V}\bigl[2\delta_{\imath\jmath}g_{\rho\sigma}-(g^{-1})_{\imath\rho}(g^{-1})_{\jmath\sigma}-(g^{-1})_{\imath\sigma}(g^{-1})_{\jmath\rho}\bigr],
 $$
 
 with $c_{4V}$ one of the four entries below and the indices paired on the two $W$ legs and the two neutral legs.

@@ -3,19 +3,19 @@
 ----> <a href="../articles_physics/the-angle-the-classical-limit-cannot-see-in-qcd-plus-qed-why-theta-is-a-total-derivative-until-the-loop.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The QCD theta term $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$ is a total derivative $\theta\partial_\imath K_{\imath}$ and integrates to $\theta Q_{\mathrm{top}}\in 2\pi\mathbb Z$-valued topological charge; it is invisible classically and perturbatively in the trivial sector, becoming physical through instantons and the one-loop axial anomaly, while there is no electromagnetic theta angle and no weak CKM phase.
+**Claim.** The QCD theta term $\theta_{\mathrm{QCD}}g_s^2\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}/(32\pi^2)$ is a total derivative $\theta\partial_\imath K_{\imath}$ and integrates to $\theta Q_{\mathrm{top}}\in 2\pi\mathbb Z$-valued topological charge; it is invisible classically and perturbatively in the trivial sector, becoming physical through instantons and the one-loop axial anomaly, while there is no electromagnetic theta angle and no weak CKM phase.
 
 ## The Load-Bearing Ideas
 
 ### 1. Total derivative
 $$
-G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}=2\partial_\imath K_{\imath},
+\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}=2\sum_\imath\partial_\imath K_{\imath},
 \qquad
-\mathcal L_\theta=\theta_{\mathrm{QCD}}\partial_\imath K_{\imath},
+\mathcal L_\theta=\theta_{\mathrm{QCD}}\sum_\imath\partial_\imath K_{\imath},
 \qquad
-Q_{\mathrm{top}}=\frac{g_s^2}{32\pi^2}\int d^4x\,G\tilde G\in\mathbb Z.
+Q_{\mathrm{top}}=\frac{g_s^2}{32\pi^2}\int d^4x\,\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}\in\mathbb Z.
 $$
-The variation is a boundary term, so the classical equations of motion ($D_\jmath G_{a,\jmath\imath}=g_sJ_{a,\imath}$, $\partial_\jmath F_{\jmath\imath}=eJ_{\mathrm{em},\imath}$, Dirac equations) do not depend on $\theta_{\mathrm{QCD}}$. The theta vertex is a total derivative and gives no on-shell perturbative amplitude in the trivial topological sector; the classical limit cannot see $\theta$.
+The variation is a boundary term, so the classical equations of motion ($\sum_\jmath D_\jmath G_{a,\jmath\imath}=g_sJ_{a,\imath}$, $\sum_\jmath\partial_\jmath F_{\jmath\imath}=eJ_{\mathrm{em},\imath}$, Dirac equations) do not depend on $\theta_{\mathrm{QCD}}$. The theta vertex is a total derivative and gives no on-shell perturbative amplitude in the trivial topological sector; the classical limit cannot see $\theta$.
 
 ### 2. Instantons and theta vacuum
 Finite-action Euclidean instantons have integer $Q_{\mathrm{top}}$ and action
@@ -33,9 +33,9 @@ so $\theta_{\mathrm{QCD}}$ weights topological sectors and becomes physical. Ins
 ### 3. The one-loop axial anomaly
 The Adler–Bell–Jackiw anomaly:
 $$
-\partial_\imath J_{5,\imath}
-=\frac{g_s^2N_f}{16\pi^2}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}
-+\alpha_u/2\sum_fN_cQ_f^2\,F_{\imath\jmath}\tilde F_{\imath\jmath}
+\sum_\imath\partial_\imath J_{5,\imath}
+=\frac{g_s^2N_f}{16\pi^2}\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}
++\alpha_u/2\sum_fN_cQ_f^2\sum_{\imath,\jmath}F_{\imath\jmath}\tilde F_{\imath\jmath}
 +2im_q\bar q\mathsf{V}_{\mathrm{vol}}q+\cdots.
 $$
 It comes from the one-loop triangle diagram. A chiral rotation $q\to e^{i2\pi\alpha_u\mathsf{V}_{\mathrm{vol}}}q$ shifts $\theta_{\mathrm{QCD}}$ through the non-invariant fermion measure, and the invariant physical combination is
@@ -46,7 +46,7 @@ $$
 With no weak sector there is no CKM phase; $\bar\theta$ is the only strong CP-odd parameter. Consequences of the anomaly include $\pi_{0}\to\gamma\gamma$, the $\eta'$ mass, and the Wess–Zumino–Witten term.
 
 ### 4. No electromagnetic theta
-$F_{\imath\jmath}\tilde F_{\imath\jmath}=2\partial_\imath(\epsilon_{\imath\jmath\rho\sigma}A_\jmath\partial_\rho A_\sigma)$ is also a total derivative, but $\pi_3(\mathrm{U}(1))=0$: no finite-action instantons and no integer topological sectors, so no theta vacuum and no physical $\theta_{\mathrm{em}}$. The electromagnetic anomaly term exists in $\partial_\imath J_{5,\imath}$ but does not define a separate parameter. QCD+QED has exactly one theta angle, $\theta_{\mathrm{QCD}}$; the QED case has none.
+$\sum_{\imath,\jmath}F_{\imath\jmath}\tilde F_{\imath\jmath}=2\sum_\imath\partial_\imath(\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_\jmath\partial_\rho A_\sigma)$ is also a total derivative, but $\pi_3(\mathrm{U}(1))=0$: no finite-action instantons and no integer topological sectors, so no theta vacuum and no physical $\theta_{\mathrm{em}}$. The electromagnetic anomaly term exists in $\partial_\imath J_{5,\imath}$ but does not define a separate parameter. QCD+QED has exactly one theta angle, $\theta_{\mathrm{QCD}}$; the QED case has none.
 
 ### 5. Checks
 Total derivative identity and instanton action $8\pi^2/g_s^2$; classical equations independent of $\theta$; perturbative amplitudes in the trivial sector vanish; colour anomaly coefficient $N_f$, electromagnetic coefficient $\sum_fN_cQ_f^2=5$ (quark part; leptons add if included); $\bar\theta$ invariant; no electromagnetic theta, weak phase, CKM, axion or scalar.

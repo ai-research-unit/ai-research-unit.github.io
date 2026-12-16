@@ -11,7 +11,7 @@
 
 ### 1. Two equations, four cells, one identity
 
-$N$ and $B^{2}$ differ by the square of the scalar part, $N-B^{2}=Q_t^{2}$, so they are independent exactly where $Q_t\neq0$. The four combinations of their vanishing are the four sectors. On $\mathbb{B}_{\Phi}$ the scalar is $Q_t=i p_0$, so $N=-p_0^{2}+\lvert\vec p\rvert^{2}$ and $B^{2}=\lvert\vec p\rvert^{2}$; on $\mathbb{B}_{\Psi}$ the scalar is real, $Q_t=h_t$, and $Q_{\imath}=i h_{\imath}$, so $N=h_t^{2}-\lvert\vec h\rvert^{2}$ and $B^{2}=-\lvert\vec h\rvert^{2}$.
+$N$ and $B^{2}$ differ by the square of the scalar part, $N-B^{2}=Q_t^{2}$, so they are independent exactly where $Q_t\neq0$. The four combinations of their vanishing are the four strata. On $\mathbb{B}_{\Phi}$ the scalar is $Q_t=i p_0$, so $N=-p_0^{2}+\lvert\vec p\rvert^{2}$ and $B^{2}=\lvert\vec p\rvert^{2}$; on $\mathbb{B}_{\Psi}$ the scalar is real, $Q_t=h_t$, and $Q_{\imath}=i h_{\imath}$, so $N=h_t^{2}-\lvert\vec h\rvert^{2}$ and $B^{2}=-\lvert\vec h\rvert^{2}$.
 
 ### 2. The count falls because one complex equation becomes one real equation
 
@@ -63,7 +63,7 @@ A massless momentum is in $\Sigma_{01}$: $N=0$, $B^{2}\neq0$, spectrum $\{2ip_0,
 
 ## What the Algebra Supplies and What Is Standard
 
-Supplied by the algebra: the two invariants and their independence, the four sectors, the spectra, the restriction to the anti-Hermitian space with the dimensions $4$, $1$, $3$ and $0$, the idempotent and unipotent normal forms, and the identity $N-B^{2}=Q_t^{2}$ that turns into the exchange of the slices under multiplication by $i$. Standard physics transcribed: the four-momentum and its mass shell, the light cone, the rest frame, the Bloch ball, the linear entropy and the Gibbs state. Interpretation: reading $N$ as minus a mass squared on one branch and as half the linear entropy on the other, and reading $B^{2}$ as momentum or polarisation, is the framework's structural hypothesis. The masslessness of a momentum and the nullness of a field are inserted conditions, not consequences of the algebra.
+Supplied by the algebra: the two invariants and their independence, the four strata, the spectra, the restriction to the anti-Hermitian space with the dimensions $4$, $1$, $3$ and $0$, the idempotent and unipotent normal forms, and the identity $N-B^{2}=Q_t^{2}$ that turns into the exchange of the slices under multiplication by $i$. Standard physics transcribed: the four-momentum and its mass shell, the light cone, the rest frame, the Bloch ball, the linear entropy and the Gibbs state. Interpretation: reading $N$ as minus a mass squared on one branch and as half the linear entropy on the other, and reading $B^{2}$ as momentum or polarisation, is the framework's structural hypothesis. The masslessness of a momentum and the nullness of a field are inserted conditions, not consequences of the algebra.
 
 ## Five-Sentence Summary
 
@@ -75,7 +75,7 @@ Supplied by the algebra: the two invariants and their independence, the four sec
 
 ## One-Sentence Version
 
-The four sectors of the partition, restricted to an indefinite slice, are four cells of dimensions $4$, $3$, $1$ and $0$, read as mass and motion on matter and as mixedness and purity on states.
+The four strata of the partition, restricted to an indefinite slice, are four cells of dimensions $4$, $3$, $1$ and $0$, read as mass and motion on matter and as mixedness and purity on states.
 
 ## What This Simplification Omits
 

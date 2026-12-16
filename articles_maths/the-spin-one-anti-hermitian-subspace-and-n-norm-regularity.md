@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the anti-Hermitian space meets all four sectors: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
+**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
 
 The spin-one carrier is the vector part $\mathfrak{k}=\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$, and its closure is the anti-Hermitian subspace $\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{k}$. This article computes the $N$ norm on the closure and on the carrier.
 
@@ -126,13 +126,13 @@ which is the negative of the norm on the closure at the corresponding coordinate
 | spinor plane $\Sigma$ | $0$ | the whole plane |
 | vector part $\mathfrak{k}$ | $\lvert\vec v\rvert^{2}$ | $\{0\}$ |
 
-**Where the carrier sits.** The carrier is norm-regular away from the origin and, as the companion article shows, spectrally regular there too, so $\mathfrak{k}$ away from the origin lies in the sector $\Sigma_{11}$, the sector of the fully regular elements. The centre lies in $\Sigma_{10}$ and the plane in $\Sigma_{01}$.
+**Where the carrier sits.** The carrier is norm-regular away from the origin and, as the companion article shows, spectrally regular there too, so $\mathfrak{k}$ away from the origin lies in the stratum $\Sigma_{11}$, the sector of the fully regular elements. The centre lies in $\Sigma_{10}$ and the plane in $\Sigma_{01}$.
 
 **The positive carrier.** Among the three carriers the vector part is the only one on which the norm is positive definite. The centre carries a complex square, whose real part is indefinite; the plane carries zero. The positivity of the vector part is what makes it the natural home of a length, and it is the reason the cone of the closure is a cone over a sphere rather than a pair of lines.
 
 ## Summary
 
-On the closure the norm is $N(i\lambda+\vec v)=\lvert\vec v\rvert^{2}-\lambda^{2}$, a real form of inertia $(3,1)$ that vanishes on a cone of real dimension $3$ with two nappes. The line $\mathbb{R}(ie_t)$ is negative definite and the triple $\mathfrak{k}$ is positive definite, the two are orthogonal for the polar form, and the carrier is norm-regular at every point except the origin. The norm is invariant under the conjugation action of the group and is constant on the orbits, which are labelled by the pair $(\lambda,\lvert\vec v\rvert)$; the norm is the difference of the two squares and does not separate the orbits. The carrier away from the origin lies in the sector $\Sigma_{11}$.
+On the closure the norm is $N(i\lambda+\vec v)=\lvert\vec v\rvert^{2}-\lambda^{2}$, a real form of inertia $(3,1)$ that vanishes on a cone of real dimension $3$ with two nappes. The line $\mathbb{R}(ie_t)$ is negative definite and the triple $\mathfrak{k}$ is positive definite, the two are orthogonal for the polar form, and the carrier is norm-regular at every point except the origin. The norm is invariant under the conjugation action of the group and is constant on the orbits, which are labelled by the pair $(\lambda,\lvert\vec v\rvert)$; the norm is the difference of the two squares and does not separate the orbits. The carrier away from the origin lies in the stratum $\Sigma_{11}$.
 
 ## The Boxed Summary
 
@@ -168,7 +168,7 @@ On the closure the norm is $N(i\lambda+\vec v)=\lvert\vec v\rvert^{2}-\lambda^{2
 - [Introduction to the Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html), for the carrier, the closure and the action on it
 - [The Spin-One Anti-Hermitian Subspace and Spectral Regularity](the-spin-one-anti-hermitian-subspace-and-spectral-regularity.html), for the other predicate on the same space
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the norm, its multiplicativity and its zero locus
-- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the definitions of the two predicates and the four sectors
-- [The N-Regular Sector](the-n-regular-sector.html), for the open set on which the norm does not vanish
+- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the definitions of the two predicates and the four strata
+- [The N-regular stratum](the-n-regular-stratum.html), for the open set on which the norm does not vanish
 - [The Topology of the Zero Divisor Cone](the-topology-of-the-zero-divisor-cone.html), for the cone as a union of null lines
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers taken together

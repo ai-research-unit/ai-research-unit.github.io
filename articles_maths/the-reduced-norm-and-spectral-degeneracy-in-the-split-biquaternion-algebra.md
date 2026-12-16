@@ -2,13 +2,13 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the mixed sector $\Sigma_{01}$ is empty here, so the tetrad has three members: apotent $\Sigma_{11}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$, the last with the non-zero nilpotents of the algebra and not with the origin alone. No idempotent name is asserted.
+**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the mixed stratum $\Sigma_{01}$ is empty here, so the tetrad has three members: apotent $\Sigma_{11}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$, the last with the non-zero nilpotents of the algebra and not with the origin alone. No idempotent name is asserted.
 
 The split-biquaternion algebra $\mathbb{B}_{\mathrm{spl}}\cong\mathbb{H}\oplus\mathbb{H}$ carries two quadratic conditions on one element. The **reduced norm** $\Delta(\tilde Q)=|Q_+|^2|Q_-|^2$ is real, non-negative, multiplicative, and vanishes exactly when a half vanishes. The **component invariants** $|\vec q_\pm|^2$ are the squared lengths of the two vector parts; each vanishes exactly when its half is scalar. The first decides invertibility, the second detects scalar halves. The **spectrum** is regular when the reduced characteristic polynomial has no repeated root.
 
 This article compares these invariants. Spectral regularity forces $\Delta\neq0$, but $\Delta\neq0$ does not force spectral regularity. Hence the sector "reduced-norm-degenerate, spectrally regular" is empty, while its opposite is not: a vanishing reduced norm forces a whole half to vanish, and a vanishing half is scalar, hence spectrally degenerate. The biquaternion algebra differs: its norm is a sum, not a product, and its Hermitian idempotents are norm-degenerate with simple spectra.
 
-**Conventions.** The split complex unit is $j$, with $j^2=1$, and the idempotents are $\tilde\Pi_{\mathrm{id},1,2}=\tfrac12(1\pm j)$. An element is $\tilde Q=Q_+\tilde\Pi_{\mathrm{id},1}+Q_{-}\tilde\Pi_{\mathrm{id},2}$ with $Q_\pm=t_\pm+\vec q_\pm$, $t_\pm\in\mathbb{R}$, $\vec q_\pm=\sum_k q_{\pm k}\vec e_k$, and $|\vec q_\pm|^2=\sum_k q_{\pm k}^2$. The quaternion norm is $|Q_\pm|^2=t_\pm^2+|\vec q_\pm|^2$. The split-biquaternion norm is $\langle\tilde Q\rangle_{\natural}=|Q_+|^2\tilde\Pi_{\mathrm{id},1+}|Q_-|^2\tilde\Pi_{\mathrm{id},2}=\sum_\mu Q_\mu^2$, where $Q_\mu$ are the coefficients in the basis $e_\mu$. The reduced norm is $\Delta=|Q_+|^2|Q_-|^2=\langle\tilde Q\rangle_{\natural}\langle\tilde Q\rangle_{\natural}^{*}$. The spectral classification is *[Spectral Regularity and Degeneracy in the Split-Biquaternion Algebra](spectral-regularity-and-degeneracy-in-the-split-biquaternion-algebra.html)*; the sectors are *[The Three Sectors of the Split-Biquaternion Algebra](the-three-sectors-of-the-split-biquaternion-algebra.html)*; the algebra and norm are *[Split-Biquaternion Algebra](split-biquaternion-algebra.html)* and *[Split-Biquaternion Norm and Invertibility](split-biquaternion-norm-and-invertibility.html)*.
+**Conventions.** The split complex unit is $j$, with $j^2=1$, and the idempotents are $\tilde\Pi_{\mathrm{id},1,2}=\tfrac12(1\pm j)$. An element is $\tilde Q=Q_+\tilde\Pi_{\mathrm{id},1}+Q_{-}\tilde\Pi_{\mathrm{id},2}$ with $Q_\pm=t_\pm+\vec q_\pm$, $t_\pm\in\mathbb{R}$, $\vec q_\pm=\sum_k q_{\pm k}\vec e_k$, and $|\vec q_\pm|^2=\sum_k q_{\pm k}^2$. The quaternion norm is $|Q_\pm|^2=t_\pm^2+|\vec q_\pm|^2$. The split-biquaternion norm is $\langle\tilde Q\rangle_{\natural}=|Q_+|^2\tilde\Pi_{\mathrm{id},1+}|Q_-|^2\tilde\Pi_{\mathrm{id},2}=\sum_\mu Q_\mu^2$, where $Q_\mu$ are the coefficients in the basis $e_\mu$. The reduced norm is $\Delta=|Q_+|^2|Q_-|^2=\langle\tilde Q\rangle_{\natural}\langle\tilde Q\rangle_{\natural}^{*}$. The spectral classification is *[Spectral Regularity and Degeneracy in the Split-Biquaternion Algebra](spectral-regularity-and-degeneracy-in-the-split-biquaternion-algebra.html)*; the sectors are *[The three strata of the Split-Biquaternion Algebra](the-three-strata-of-the-split-biquaternion-algebra.html)*; the algebra and norm are *[Split-Biquaternion Algebra](split-biquaternion-algebra.html)* and *[Split-Biquaternion Norm and Invertibility](split-biquaternion-norm-and-invertibility.html)*.
 
 ## The Reduced Norm and the Component Invariants
 
@@ -94,7 +94,7 @@ A vanishing component invariant means only that one half is scalar; the half may
 
 For the converse, take $Q_+=1$ and $Q_-=\vec e_z$. Then $\Delta=1$ but $p_+=(\lambda-1)^2$ has a repeated root, so the element is spectrally degenerate.
 
-**Corollary (the mixed sectors).** The sector $\{\Delta\neq0,\ \text{spectrally degenerate}\}$ is non-empty, and the sector $\{\Delta=0,\ \text{spectrally regular}\}$ is empty.
+**Corollary (the mixed sectors).** The sector $\{\Delta\neq0,\ \text{spectrally degenerate}\}$ is non-empty, and the stratum $\{\Delta=0,\ \text{spectrally regular}\}$ is empty.
 
 The only independence available is the failure of the converse: An invertible element can have a repeated root, but a zero divisor cannot have a simple spectrum. In logical form,
 
@@ -120,7 +120,7 @@ $$
 
 The zero-divisor half is the **zero** scalar, so its reduced polynomial is $\lambda^2$, a double root at $0$. The other half may have a simple spectrum, but the double root already makes the element degenerate. A product of non-negative factors vanishes only through a zero factor.
 
-**Corollary (no norm-degenerate regular element).** The empty sector is the failure of the converse. The non-empty sectors are $\Sigma_{11}=\{\Delta\neq0,\ \text{spectrally regular}\}$, $\Sigma_{10}=\{\Delta\neq0,\ \text{spectrally degenerate}\}$ and $\Sigma_{00}=\{\Delta=0\}$; their geometry is *[The Three Sectors of the Split-Biquaternion Algebra](the-three-sectors-of-the-split-biquaternion-algebra.html)*.
+**Corollary (no norm-degenerate regular element).** The empty sector is the failure of the converse. The non-empty sectors are $\Sigma_{11}=\{\Delta\neq0,\ \text{spectrally regular}\}$, $\Sigma_{10}=\{\Delta\neq0,\ \text{spectrally degenerate}\}$ and $\Sigma_{00}=\{\Delta=0\}$; their geometry is *[The three strata of the Split-Biquaternion Algebra](the-three-strata-of-the-split-biquaternion-algebra.html)*.
 
 ## The Chain of Invariants
 
@@ -161,7 +161,7 @@ $$
 \eta=Q_t^2+B^2,\qquad B^2=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-with $Q_\mu\in\mathbb{C}$. It is a **sum**, not a product. The norm-degenerate set is the complex cone $\{Q_t^2+B^2=0\}$, and the spectral-degenerate set is $\{B^2=0\}$. The mixed sector $\Sigma_{01}$ is non-empty; the witnesses are the Hermitian idempotents.
+with $Q_\mu\in\mathbb{C}$. It is a **sum**, not a product. The norm-degenerate set is the complex cone $\{Q_t^2+B^2=0\}$, and the spectral-degenerate set is $\{B^2=0\}$. The mixed stratum $\Sigma_{01}$ is non-empty; the witnesses are the Hermitian idempotents.
 
 Let $\vec u\in\mathbb{R}^3$ with $\vec u\cdot\vec u=1$ and put
 
@@ -219,5 +219,5 @@ The biquaternion algebra has a sum, not a product. Its Hermitian idempotents $\t
 - [Split-Biquaternion Zero Divisors](split-biquaternion-zero-divisors.html), for the two ideals and the zero-divisor set.
 - [Spectral Regularity and Degeneracy in the Split-Biquaternion Algebra](spectral-regularity-and-degeneracy-in-the-split-biquaternion-algebra.html), for the repeated-root criterion.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the complex cone and the comparison with the split case.
-- [The N-Degenerate, Spectrally Regular Sector: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-sector-scaled-idempotent-elements.html), for the biquaternion $\Sigma_{01}$ and the Hermitian idempotents.
-- [The Three Sectors of the Split-Biquaternion Algebra](the-three-sectors-of-the-split-biquaternion-algebra.html), for the three non-empty sectors and their dimensions.
+- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), for the biquaternion $\Sigma_{01}$ and the Hermitian idempotents.
+- [The three strata of the Split-Biquaternion Algebra](the-three-strata-of-the-split-biquaternion-algebra.html), for the three non-empty sectors and their dimensions.

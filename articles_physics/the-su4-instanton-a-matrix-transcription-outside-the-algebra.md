@@ -185,4 +185,4 @@ And the whole construction is transcribed. Winding numbers need a group with a t
 - [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-eight-weyl-fields-above-m-c.html). The masslessness that makes $\theta_4$ removable, and the $m=0$ the removability is a statement about.
 - [The Axion and the Peccei–Quinn Mechanism](the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.html). The parameter $\theta_4$ is not.
 - [No Confinement Above $M_{\mathrm{VR}}$: Nine E-Folds of Perturbative Coupling](no-confinement-above-m-c.html). The perturbative phase this non-perturbative sector sits in without changing.
-- [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-sector-of-the-biquaternions-is-u2.html). The ceiling this article places the instanton under.
+- [The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-subalgebra-of-the-biquaternions-is-u2.html). The ceiling this article places the instanton under.

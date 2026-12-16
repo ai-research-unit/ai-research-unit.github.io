@@ -82,7 +82,7 @@
 
 <a href="../articles_maths/the-numerical-range-and-the-field-of-values-of-m4c.html">The Numerical Range and the Field of Values of $M_4(\mathbb{C})$</a>
 
-<a href="../articles_maths/the-antisymmetric-sector-the-pfaffian-and-the-klein-quadric-of-m4c.html">The Antisymmetric Sector, the Pfaffian and the Klein Quadric of $M_4(\mathbb{C})$</a>
+<a href="../articles_maths/the-antisymmetric-subspace-the-pfaffian-and-the-klein-quadric-of-m4c.html">The antisymmetric subspace, the Pfaffian and the Klein Quadric of $M_4(\mathbb{C})$</a>
 
 #### The Idempotents and the Peirce Decomposition
 

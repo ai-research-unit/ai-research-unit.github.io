@@ -28,13 +28,13 @@ Both star signs were recomputed directly from $(\star F)_{\imath\jmath}=\tfrac12
 ### 1. The topological charge and its density
 
 $$
-\varrho=\frac{1}{8\pi^2}\int_{\mathbb{R}^4}\operatorname{Tr}(F\wedge F)=\frac{1}{8\pi^2}\int_{\mathbb{R}^4}d^4r\,\tfrac14\epsilon_{\imath\jmath\rho\sigma}\operatorname{Tr}(F_{\imath\jmath}F_{\rho\sigma}),\qquad \varrho\in\mathbb{Z},
+\varrho=\frac{1}{8\pi^2}\int_{\mathbb{R}^4}\operatorname{Tr}(F\wedge F)=\frac{1}{8\pi^2}\int_{\mathbb{R}^4}d^4r\,\tfrac14\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}\operatorname{Tr}(F_{\imath\jmath}F_{\rho\sigma}),\qquad \varrho\in\mathbb{Z},
 $$
 
 with $F=d\mathcal{A}+i\kappa\mathcal{A}\wedge\mathcal{A}$ the curvature, $\operatorname{Tr}$ the matrix trace on the group factor, and finite action assumed. The density is
 
 $$
-\varrho(x)=\tfrac14\epsilon_{\imath\jmath\rho\sigma}\operatorname{Tr}(F_{\imath\jmath}F_{\rho\sigma})=\tfrac12\operatorname{Tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}\Bigr).
+\varrho(x)=\tfrac14\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}\operatorname{Tr}(F_{\imath\jmath}F_{\rho\sigma})=\tfrac12\operatorname{Tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}\Bigr).
 $$
 
 The trace is the *matrix* trace on the $\mathrm{SU}(2)$ factor, not the informational reduction $2\,\mathrm{S}(\tilde Q_1\tilde Q_2)$, which pairs a Hermitian state with a Hermitian observable and not two algebra elements. The integrality is the statement $\pi_3(\mathrm{SU}(2))=\mathbb{Z}$: a finite-action connection on $\mathbb{R}^4$ is classified at infinity by a map from the three-sphere to the symmetry group, and the density's integral is the degree of that map.
@@ -47,7 +47,7 @@ $$
 
 recomputed symbolically from the component matrix in both cases. So in the Maxwell sector the topological density *is* a function of the framework's invariant $I_2$ alone and no new invariant is required — while the non-abelian density is not a function of $I_2$, needs the matrix trace, and has no biquaternion-norm expression.
 
-The parity is worth recording: $\epsilon_{\imath\jmath\rho\sigma}\operatorname{Tr}(F_{\imath\jmath}F_{\rho\sigma})$ is a pseudoscalar under the Lorentz group, and in the abelian case it is proportional to $I_2=\vec E\cdot\vec B$, the parity-odd invariant (with $I_1$ parity-even). The charge is therefore the integral of a pseudoscalar density, changes sign under parity, and labels an orientation as well as a bundle — which is why the self-dual and anti-self-dual sectors have charges $+1$ and $-1$.
+The parity is worth recording: $\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}\operatorname{Tr}(F_{\imath\jmath}F_{\rho\sigma})$ is a pseudoscalar under the Lorentz group, and in the abelian case it is proportional to $I_2=\vec E\cdot\vec B$, the parity-odd invariant (with $I_1$ parity-even). The charge is therefore the integral of a pseudoscalar density, changes sign under parity, and labels an orientation as well as a bundle — which is why the self-dual and anti-self-dual sectors have charges $+1$ and $-1$.
 
 ### 2. The density is a total derivative
 

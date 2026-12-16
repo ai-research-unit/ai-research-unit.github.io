@@ -44,7 +44,7 @@ which implies the Ward identities for the electromagnetic current and the Slavno
 The perturbative gauge anomaly is the failure of the regularised measure to be invariant under $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$. It is local and dimension four:
 
 $$
-\mathcal A\propto\epsilon_{\imath\jmath\rho\sigma}
+\mathcal A\propto\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}
 \left[A_2\operatorname{tr}(W_{\imath\jmath}W_{\rho\sigma})+B\,B_{\imath\jmath}B_{\rho\sigma}
 +C\operatorname{tr}(\tau_{a}W_{\imath\jmath})B_{\rho\sigma}\right],
 $$

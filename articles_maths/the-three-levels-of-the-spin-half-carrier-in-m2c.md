@@ -18,7 +18,7 @@ of real dimensions $2,4,8$, and the two predicates are $\det A$ and $\Delta=-4B^
 
 **Conventions.** $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$; the spin generators are $S_k=\tfrac12 iE_k=\tfrac12\sigma_k$, Hermitian, and the axis generator is $S\cdot n=\tfrac12n\cdot\sigma$. The projection is $P=\tfrac12(\mathrm I_2+n\cdot\sigma)$ and $P_{\perp}=\mathrm I_2-P$. $N=\det$, $B^2=\det-\tfrac14\tau^2$, $\Delta=-4B^2$.
 
-**Boundaries.** The predicates and the sectors are defined in [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html). The carriers are [From the Spin to the Carriers and the Closures in $M_2(\mathbb{C})$](from-the-spin-to-the-carriers-and-the-closures-in-m2c.html). The sectors on the ideal are [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
+**Boundaries.** The predicates and the sectors are defined in [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html). The carriers are [From the Spin to the Carriers and the Closures in $M_2(\mathbb{C})$](from-the-spin-to-the-carriers-and-the-closures-in-m2c.html). The sectors on the ideal are [The Spin-Half Biquaternion Space and the strata of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-strata-of-n-and-spectral-regularity-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
 
 **Letters.** $P$ a rank-one projection, $\lambda$ a complex number, $\nu$ the companion nilpotent, $X_\pm$ the two parts of a Dirac spinor, $M$ the multiplier of an exchange.
 
@@ -126,7 +126,7 @@ $$
 $$
 verified: $PM$ lies in the other ideal. So $X\mapsto XM$ carries $S_+$ to $S_-$ bijectively and squares to $-\mathrm{id}$.
 
-**The exchange preserves the determinant and not the discriminant.** $\det(XM)=\det X\det M=\det X$, so the null cone is preserved; but $\Delta$ is not preserved. With $X=\mathrm I_2$ (sector $\Sigma_{10}$), the image $M$ has $\tau=0$, $\det=1$, $\Delta=-4$: the sector $\Sigma_{11}$. So the first index is exchange-invariant and the second is not.
+**The exchange preserves the determinant and not the discriminant.** $\det(XM)=\det X\det M=\det X$, so the null cone is preserved; but $\Delta$ is not preserved. With $X=\mathrm I_2$ (stratum $\Sigma_{10}$), the image $M$ has $\tau=0$, $\det=1$, $\Delta=-4$: the stratum $\Sigma_{11}$. So the first index is exchange-invariant and the second is not.
 
 **The exchanges form a complex line.** A left-linear map $S_+\to S_-$ that is a right multiplication by $M$ requires $PMP=0$, and two multipliers give the same map exactly when their difference is killed by $P$ on the left. The maps are therefore the maps $X\mapsto XE$ with $E$ in the corner $PM_2P_{\perp}$, a complex line. Every such $E$ has rank one and square zero: it is a multiple of $\nu$.
 
@@ -147,7 +147,7 @@ $$
 
 **A spinor.** $X=3P$: $\det=0$, $\tau=3$, eigenvalues $3,0$, $B^2=-\tfrac94$.
 
-**A Dirac spinor.** $X=3P+2P_{\perp}=\operatorname{diag}(3,2)$: $\det=6$, $\Delta=1$, sector $\Sigma_{11}$.
+**A Dirac spinor.** $X=3P+2P_{\perp}=\operatorname{diag}(3,2)$: $\det=6$, $\Delta=1$, stratum $\Sigma_{11}$.
 
 **An exchange.** Right multiplication by $M=-i\sigma_2$: the image has determinant $6$ still and trace $0$, so $B^2=6$ and $\Delta=-24$, verified.
 
@@ -163,7 +163,7 @@ $$
 
 The three levels are $\mathbb{C}P\subset M_2P\subset M_2$, of real dimensions $2,4,8$. The generator $S\cdot n=\tfrac12n\cdot\sigma$ acts on the plane as $+\tfrac12$ and on the companion nilpotent $\nu=P_{\perp}E_2P$ as $-\tfrac12$, so the string of the ideal is $(+\tfrac12,-\tfrac12)$.
 
-A spinor is null: $\det(\lambda P)=0$ and $B^2=-\lambda^2/4$, so the punctured plane lies in $\Sigma_{01}$ and the origin in $\Sigma_{00}$. A Dirac spinor is a pair $X=X_++X_-$ with $\det X=2B(X_+,X_-)$, and its four sectors are the open dense $\Sigma_{11}$, the invertible-degenerate $\Sigma_{10}$, the null cone $\Sigma_{01}$ and the nilpotent cone $\Sigma_{00}=\{X^2=0\}$, of real dimensions $8,6,6,4$.
+A spinor is null: $\det(\lambda P)=0$ and $B^2=-\lambda^2/4$, so the punctured plane lies in $\Sigma_{01}$ and the origin in $\Sigma_{00}$. A Dirac spinor is a pair $X=X_++X_-$ with $\det X=2B(X_+,X_-)$, and its four strata are the open dense $\Sigma_{11}$, the invertible-degenerate $\Sigma_{10}$, the null cone $\Sigma_{01}$ and the nilpotent cone $\Sigma_{00}=\{X^2=0\}$, of real dimensions $8,6,6,4$.
 
 Right multiplication by a transverse axis exchanges the two ideals, preserves the determinant and changes the discriminant; the exchanges are the maps $X\mapsto XE$ with $E$ in the corner $PM_2P_{\perp}$, a complex line.
 
@@ -184,4 +184,4 @@ Right multiplication by a transverse axis exchanges the two ideals, preserves th
 - [The Fierz–Kofink Identities and the Classification by the Bilinear Covariants in $M_2(\mathbb{C})$](the-fierz-kofink-identities-and-the-classification-by-the-bilinear-covariants-in-m2c.html), for the classification of spinors by the invariants.
 - [Introduction to the Spin-Half Biquaternion Space in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-in-m2c.html), for the family of planes and ideals.
 - [The Spin-Half Biquaternion Space and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-spectral-regularity-in-m2c.html), for the eigenvalues of an ideal element.
-- [The Spin-Half Biquaternion Space and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html), for the sector table read in full.
+- [The Spin-Half Biquaternion Space and the strata of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-strata-of-n-and-spectral-regularity-in-m2c.html), for the sector table read in full.

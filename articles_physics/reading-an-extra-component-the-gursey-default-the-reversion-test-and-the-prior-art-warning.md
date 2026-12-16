@@ -93,7 +93,7 @@ They do not select between plural readings. The default reading says that an ext
 
 **They do not turn a reformulation into a prediction.** A formulation that passes the legitimacy test is well formed; nothing in the test compares it with experiment. The framework's empirical position, stated in [The Empirical Status of the Biquaternion Framework](what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html), is agreement with the standard theory on every domain developed, and no criterion here changes that.
 
-They do not license a new sector. The Einstein–Mayer instance shows that a scalar sector can be written on paper, not that the framework supplies one. The corpus records the paper route and its verdict side by side, and the article that needs the scalar — [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-sector-of-the-biquaternions-is-u2.html) — marks the sector as *no route yet* even while citing the paper route.
+They do not license a new sector. The Einstein–Mayer instance shows that a scalar sector can be written on paper, not that the framework supplies one. The corpus records the paper route and its verdict side by side, and the article that needs the scalar — [The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$](the-compact-subalgebra-of-the-biquaternions-is-u2.html) — marks the sector as *no route yet* even while citing the paper route.
 
 ## Summary
 

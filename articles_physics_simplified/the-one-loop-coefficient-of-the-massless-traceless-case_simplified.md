@@ -9,12 +9,12 @@ $$
 A(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}+3g_{4}^{4}\sum_{a}w_{a}^{2}-4y^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\Bigr),
 $$
 
-a sum of three sectors' fourth powers of masses. It is not $0.0570\lambda_{1}^{2}$ (a ceiling), not the
+a sum of three strata' fourth powers of masses. It is not $0.0570\lambda_{1}^{2}$ (a ceiling), not the
 direction rule, and not the spectrum at the minimum — three different computations with one name.
 
 ## The Load-Bearing Ideas
 
-### 1. The three sectors
+### 1. The three strata
 
 | sector | $n$ | $k_{i}$ | term |
 |---|---|---|---|
@@ -62,7 +62,7 @@ $$
 A(D)-A(E)=\frac{1}{64\pi^{2}}\Bigl[\tfrac{14}{3}\lambda_{1}^{2}+16\lambda_{1}\lambda_{2}+8g_{4}^{4}-\tfrac43y^{4}\Bigr] .
 $$
 
-Three sectors, three answers: the scalar prefers $D$ when $\lambda_{1}>0$ and $E$ when $\lambda_{1}<0$; the
+Three strata, three answers: the scalar prefers $D$ when $\lambda_{1}>0$ and $E$ when $\lambda_{1}<0$; the
 gauge always prefers $D$; the fermion always prefers $E$. So the loop prefers $D$ when $8g_{4}^{4}$ beats the
 scalar bracket plus $\tfrac43y^{4}$ — at $g_{4}=0.854$ that is $4.25$ against a few tenths.
 
@@ -84,7 +84,7 @@ scalar bracket plus $\tfrac43y^{4}$ — at $g_{4}=0.854$ that is $4.25$ against 
 
 ## Checks
 
-1. Three sectors, $n=+1,+3,-4$, nothing else.
+1. Three strata, $n=+1,+3,-4$, nothing else.
 2. Traces of $H^{2}$ at $D$, $E$, $\mathbb 1$ as above.
 3. $\sum w^{2}=32/3$ at $D$, $8$ at $E$; $\sum w=8$ at both, $0$ at the identity.
 4. Fermion term $-\tfrac73y^{4}$ at $D$, $-y^{4}$ at $E$: it prefers $E$.
@@ -93,7 +93,7 @@ scalar bracket plus $\tfrac43y^{4}$ — at $g_{4}=0.854$ that is $4.25$ against 
 
 ## One-Sentence Version
 
-$A$ is the sum of three sectors' mass-fourth-powers, direction-dependent through the Hessian, the connection
+$A$ is the sum of three strata' mass-fourth-powers, direction-dependent through the Hessian, the connection
 sum of squares and the fermion trace, scheme-independent, and regularly confused with a ceiling, a rule and a
 spectrum — and the fact that the scalar prefers the direction the tree disprefers while the gauge prefers the
 other one is the origin of the case's whole difficulty.

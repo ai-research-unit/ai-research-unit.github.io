@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/degenerate-solutions-of-the-biquaternionic-dirac-equation.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Degeneracy — $N(\tilde\Xi)=0$, the vanishing of the quaternionic norm — is not excluded by the Dirac pair: for a massive plane wave every element of $\mathbb{B}$ is the polarization of exactly one solution and the pair fixes only the split, while at $\nu_m=0$ every non-zero one-sided solution is degenerate, the cone carries exactly two non-zero sectors $\Sigma_{01}$ (a scaled projection) and $\Sigma_{00}$ (a nilpotent), and the polar word is absent on both.
+**Claim.** Degeneracy — $N(\tilde\Xi)=0$, the vanishing of the quaternionic norm — is not excluded by the Dirac pair: for a massive plane wave every element of $\mathbb{B}$ is the polarization of exactly one solution and the pair fixes only the split, while at $\nu_m=0$ every non-zero one-sided solution is degenerate, the cone carries exactly two non-zero strata $\Sigma_{01}$ (a scaled projection) and $\Sigma_{00}$ (a nilpotent), and the polar word is absent on both.
 
 **The potency names.** The lightlike solutions are the **scaled idempotents** of $\Sigma_{01}$, with coefficient $\digamma_{\mathrm{scl}}=2Q_t$, and the **nilpotents** of $\Sigma_{00}$.
 
@@ -91,6 +91,6 @@ The Dirac pair does not forbid degenerate fields but only transports the cone �
 
 ## What This Simplification Omits
 
-- The sector $\Sigma_{00}$ derivations and its physical-interpretation paragraph, the sector-comparison commentary beyond the table, the summary, the notation table and the further reading.
+- The stratum $\Sigma_{00}$ derivations and its physical-interpretation paragraph, the sector-comparison commentary beyond the table, the summary, the notation table and the further reading.
 
 Kept: the claim; the symbol list; the three-fold ambiguity of $L$ and $R$ with the separation theorem and its one-line proof; the corollary and the five-split check; the two-sided exception; the massive polarization proposition with both directions and the bijection; the norm $N(A)=2(1-\gamma)$ and its corollary; the codimension-two count; the rest-frame factor and the $+\nu_m$ cancellation with its sign-convention reading; the full twelve-row sector table; the $\Sigma_{01}$ component form with $\vec Z$ and $\tilde\Pi_{\mathrm{id}}$; the no-third-sector argument; the worked split with $1\pm\sqrt3$ weights and the left ideal; the trace-level reading of amplitude and phase; the ray reading with $\tilde\Pi_{\mathrm{id}}(\pm\vec u)$ and the null momentum identity; the massless kernel conditions and nullness; the every-one-sided-solution-is-degenerate proposition; the two-span kernel example; the right ideal; the invertible sum and the interference cross term; the lesson contrasting the two regimes; and the four things degeneracy is not with the definite norm $2$ for $\vec e_x+i\vec e_y$.

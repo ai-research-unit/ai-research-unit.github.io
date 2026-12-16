@@ -20,7 +20,7 @@ $\Lambda^{n}W$ is *not* the register: it allows both fermions at one site and no
 
 ### 2. The projector
 
-The occupation number $N_{i}=\sum_{\epsilon}a_{i,\epsilon}^{\dagger}a_{i,\epsilon}$ defines the sector $\mathcal{H}_{\mathrm{reg}}=\{\psi:N_{i}\psi=\psi\ \forall i\}$, with projector $\prod_{i}N_{i}(2-N_{i})$ — not $\prod_{i}N_{i}$, which annihilates an empty site but doubles a doubly occupied one. On the sector the creators $a_{i,0}^{\dagger},a_{i,1}^{\dagger}$ give $2^{n}$ independent vectors, so $\mathcal{H}_{\mathrm{reg}}\cong S^{\otimes n}$ as vector spaces.
+The occupation number $N_{i}=\sum_{\epsilon}a_{i,\epsilon}^{\dagger}a_{i,\epsilon}$ defines the stratum $\mathcal{H}_{\mathrm{reg}}=\{\psi:N_{i}\psi=\psi\ \forall i\}$, with projector $\prod_{i}N_{i}(2-N_{i})$ — not $\prod_{i}N_{i}$, which annihilates an empty site but doubles a doubly occupied one. On the sector the creators $a_{i,0}^{\dagger},a_{i,1}^{\dagger}$ give $2^{n}$ independent vectors, so $\mathcal{H}_{\mathrm{reg}}\cong S^{\otimes n}$ as vector spaces.
 
 ### 3. The sign
 

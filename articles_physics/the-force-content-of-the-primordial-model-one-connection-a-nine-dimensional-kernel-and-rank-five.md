@@ -220,7 +220,7 @@ What exists and what does not. The quadratic action exists, as the second variat
 
 *Gravity has a spin-two quantum, so it is a force.* That is a statement about a quantisation programme, not about this model. The corpus has a canonical quantisation of a biquaternion graviton field, and it is a separate construction that imports its own promotion. The model does not claim to derive it, and it does not claim to forbid it.
 
-The four sectors, in one table.
+The four strata, in one table.
 
 | sector | action in the family | carried by the algebra | quantised in the family |
 | --- | --- | --- | --- |

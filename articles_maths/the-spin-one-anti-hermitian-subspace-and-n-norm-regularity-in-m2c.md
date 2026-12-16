@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, Spectrally Regular Sector: Apotent Elements*, the anti-Hermitian space meets all four sectors: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
+**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
 
 **The question.** What does the determinant give on the skew-adjoint space $\mathfrak{u}(2)$ and on the three-dimensional carrier inside it?
 
@@ -10,7 +10,7 @@
 
 **What the article proves.** In this order. That $\det(i\lambda\mathrm I_2+v\cdot E)=|v|^2-\lambda^2$, a real form of inertia $(3,1)$. That the two summands are orthogonal and definite. That the null locus is a cone of real dimension three with two nappes. That the carrier is positive definite, hence norm-regular away from the origin. That the norm is invariant under unitary conjugation and constant on the orbits. The comparison with the Hermitian half.
 
-**What the article does not do.** It does not treat the discriminant on the same space, which is [The Spin-One Anti-Hermitian Subspace and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-spectral-regularity-in-m2c.html); it does not treat the sectors in full, which is [The Spin-One Anti-Hermitian Subspace and the Sectors of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-sectors-of-n-and-spectral-regularity-in-m2c.html).
+**What the article does not do.** It does not treat the discriminant on the same space, which is [The Spin-One Anti-Hermitian Subspace and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-spectral-regularity-in-m2c.html); it does not treat the sectors in full, which is [The Spin-One Anti-Hermitian Subspace and the strata of N and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-strata-of-n-and-spectral-regularity-in-m2c.html).
 
 **Conventions.** $A=i\lambda\mathrm I_2+v\cdot E$ with $\lambda\in\mathbb{R}$ and $v\in\mathbb{R}^3$, $E_k=-i\sigma_k$, and $|v|^2=v_1^2+v_2^2+v_3^2$. Then $Q_t=i\lambda$ and $N=\det A$. The adjoint is $A^{\dagger}=\bar A^{\mathsf T}$.
 

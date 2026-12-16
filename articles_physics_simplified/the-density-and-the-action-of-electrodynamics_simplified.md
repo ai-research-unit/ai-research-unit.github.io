@@ -51,7 +51,7 @@ Fixing $a=1$ fixes the charge's unit, not a coupling: $a=2$ with half the charge
 
 Two field strengths give two invariants,
 $$
-F_{\imath\jmath}F_{\imath\jmath}=2\bigl(\vec B^{2}-\vec E^{2}\bigr),\qquad F_{\imath\jmath}\tilde F_{\imath\jmath}\propto\vec E\cdot\vec B,\qquad \tilde F_{\imath\jmath}=\tfrac12\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma}.
+F_{\imath\jmath}F_{\imath\jmath}=2\bigl(\vec B^{2}-\vec E^{2}\bigr),\qquad F_{\imath\jmath}\tilde F_{\imath\jmath}\propto\vec E\cdot\vec B,\qquad \tilde F_{\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma}.
 $$
 The first is kept; the second is omitted as a total derivative, whose integral is the instanton number (zero on the trivial bundle), and parity-odd. On a plane wave $|\vec E|=|\vec B|$ and $\vec E\perp\vec B$, so both invariants vanish and $\mathcal L_{\mathrm{em}}=0$. The second invariant is omitted for three reasons that agree: it is a total derivative, so it contributes nothing to the equation of motion; its integral is the instanton number, which vanishes on the trivial bundle of this category; and it is parity-odd, so a nonzero coefficient would be a parity-violating coupling of the photon to the vacuum that the content does not supply. The energy is not the density: $\tfrac12(\vec E^{2}+\vec B^{2})$ is $T_{00}$, while the density is $-\tfrac12(\vec E^{2}-\vec B^{2})$ plus matter, so a wave has zero density and nonzero energy; the density is bounded below by $-\tfrac12(\vec E^{2}+\vec B^{2})$.
 

@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** [The adiabatic action](the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html) gives the corner's two equations for one real scalar. What are the field equations of all three sectors in the corner's variables, and where is the corner exact?
+**The question.** [The adiabatic action](the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html) gives the corner's two equations for one real scalar. What are the field equations of all three strata in the corner's variables, and where is the corner exact?
 
 The answer, in one table. Each sector gives a Hamilton–Jacobi equation, a transport equation, and a statement about exactness.
 

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article works sixteen numerical cases of the exponential form of the complete polar decomposition in the N-regular sector. Eight are off the wall, with $B^2\neq0$; eight are on it, with $B^2=0$. Every case is an element
+This article works sixteen numerical cases of the exponential form of the complete polar decomposition in the N-regular stratum. Eight are off the wall, with $B^2\neq0$; eight are on it, with $B^2=0$. Every case is an element
 
 $$
 \tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,

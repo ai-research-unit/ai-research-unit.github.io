@@ -230,7 +230,7 @@ $f_\pi$ is measured the rate is not free.
 **Two names for one coefficient.** A term
 
 $$
-\theta\,\frac{\alpha_u}{2}\,\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}
+\theta\,\frac{\alpha_u}{2}\,\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}
 $$
 
 in the functional, with $\theta$ a parameter, and the axial anomaly above carry the **same coefficient**, and the reason is not a coincidence of normalisation: an axial rotation $\tilde{Ξ}\mapsto\tilde{Ξ}\,e^{2\pi\alpha_u\vec e_z}$ **shifts** $\theta$ by $4\pi\alpha_u$. The anomaly is the statement that the axial rotation is not a symmetry because it **moves a parameter**; the $\theta$ term is the statement that the parameter it moves is **observable**. **One structure, seen from its two sides** — from the transformation, and from the functional.
@@ -384,7 +384,7 @@ $14e^{2}/9$ for $\sum Q^{2}=\tfrac{14}{3}$, are the numbers it fixes.
 | $S(p)$ | the fermion propagator |
 | $c,\bar c,B$ | ghost, antighost, auxiliary field |
 | $j^{5}_\imath$ | the axial current |
-| $\tilde F_{\imath\jmath}$ | $\tfrac12\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma}$ |
+| $\tilde F_{\imath\jmath}$ | $\tfrac12\sum_{\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma}$ |
 | $T_{\imath\jmath}$ | the stress tensor |
 | $Z_1,Z_2,Z_3$ | vertex, fermion and photon renormalisation constants |
 | $F_1,F_2$ | the charge and magnetic form factors |

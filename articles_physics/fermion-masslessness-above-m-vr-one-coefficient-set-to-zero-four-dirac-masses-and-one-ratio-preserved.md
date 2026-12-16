@@ -213,7 +213,7 @@ What it buys is one exact ratio and one parameter. What it costs is that the pha
 ## Further Reading
 
 - [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](the-eight-weyl-fields-above-m-c.html). The same content, with the vector-like pairing and the assumption of masslessness stated as a ledger row.
-- [The Mass Content Above $M_{\mathrm{VR}}$](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html). The three sectors' verdicts side by side.
+- [The Mass Content Above $M_{\mathrm{VR}}$](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html). The three strata' verdicts side by side.
 - [Classification of the Fermions in the Primordial Model](classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.html). Why the content is closed under $C$ and $CP$.
 - [The Closure of the Term List](the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html). Why one bilinear of dimension three exists and not two.
 - [The Yukawa Sector of the Primordial Model](the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.html). The one number, the ratio $3:1:1:1$, and the factor $27$.

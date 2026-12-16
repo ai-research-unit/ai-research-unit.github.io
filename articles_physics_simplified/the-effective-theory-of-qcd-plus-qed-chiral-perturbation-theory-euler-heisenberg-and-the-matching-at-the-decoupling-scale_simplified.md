@@ -18,7 +18,7 @@ D_\imath U=\partial_\imath U-i e A_\imath[Q,U].
 $$
 Because $Q=\mathrm{diag}(+\tfrac23,-\tfrac13,-\tfrac13)$ is not proportional to the identity, the photon couples to charged pions and kaons and splits electric-charge multiplets. The axial anomaly is carried by the Wess–Zumino–Witten term with the colour factor $N_c=3$:
 $$
-\mathcal L_{\mathrm{WZW}}\supset\frac{N_ce^2}{48\pi^2f_\pi}\pi_{0}\varepsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}.
+\mathcal L_{\mathrm{WZW}}\supset\frac{N_ce^2}{48\pi^2f_\pi}\pi_{0}\sum_{\imath,\jmath,\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}.
 $$
 Validity: momenta/masses well below $\sim4\pi f_\pi\sim3.2676\times10^{-20}$ and below integrated-out heavy-quark masses.
 
