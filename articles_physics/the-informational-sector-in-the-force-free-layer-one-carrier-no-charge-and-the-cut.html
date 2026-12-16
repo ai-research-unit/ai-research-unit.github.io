@@ -80,6 +80,33 @@
 <p><strong>The claim.</strong> What the slot can hold in this layer is not a composition but a <strong>cut</strong>. The state of a free carrier is Gaussian, its entropy across a division is fixed by the two-point function evaluated on the two sides of that division, and the only content of the area law available here is the statement that the entropy is proportional to the number of bonds crossing the cut and not to the number of sites inside it. <strong>The carrier supplies the bond dimension; the cut supplies the count.</strong></p>
 <p><strong>Why the slot is not empty.</strong> A layer with no interaction still has a vacuum, and a vacuum of a local theory is entangled across every division. The area law is a statement about that entanglement, and it is the one informational object that survives de-gauging: no charge, no diagram, no running, but an entropy per bond.</p>
 <p><strong>What is used.</strong> The de-gauging move and the four free types are this category's; the discrete area law, its bound and its attainment are <em>The Area Law of Entanglement Entropy in Biquaternionic Form</em>, which is the Generic slot's instance of the same statement; the construction is the Generic slot's.</p>
+<h2 id="the-source-table">The Source Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Mathematical Content</th>
+<th>Source Mathematical Article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the discrete area law, its bound and its attainment</td>
+<td><a href="the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">The Area Law of Entanglement Entropy in Biquaternionic Form</a></td>
+</tr>
+<tr>
+<td>the cut bound under the cut-factorized hypothesis</td>
+<td><a href="../articles_maths/biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a></td>
+</tr>
+<tr>
+<td>the Gaussian state and its reduction</td>
+<td><a href="the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</a></td>
+</tr>
+<tr>
+<td>the free carrier and its polar fluid</td>
+<td><a href="schrodinger-fluid-equations-from-the-polar-action.html">The Schrodinger Fluid</a></td>
+</tr>
+</tbody>
+</table></div>
 <h2 id="one-carrier-no-charge">One Carrier, No Charge</h2>
 <p><strong>What de-gauging removes.</strong> The move takes the couplings to zero along the ray that holds the masses fixed. The carrier keeps its mass and loses its charge, and the loss is not decoration:</p>
 <div class="table-scroll"><table>
@@ -136,6 +163,92 @@
 <li><strong>No claim about geometry.</strong> The layer has no metric, no dimension and no cutoff; the "area" is a number of bonds.</li>
 <li><strong>No vacuum entanglement computation beyond the free case.</strong> What is written is the structure, and the number per bond.</li>
 </ul>
+<h2 id="the-de-gauging-move-in-detail">The De-Gauging Move in Detail</h2>
+<p><strong>What the move changes.</strong> The de-gauging map takes the gauge coupling to zero along the ray that holds the masses fixed. The covariant derivative becomes an ordinary derivative, the connection decouples, and every vertex with a gauge leg is deleted. The carrier retains its mass, its spin and its mode content; it loses its charge and every process that exchanged charge.</p>
+<p><strong>What the move leaves intact.</strong> The algebra, the module and the free wave operator. The representation content of the free carrier is unchanged: a massive spin-half mode still has two spin states, a massive vector still has three polarisation states, and the one-particle module is still the same finite-dimensional space. The cut count uses this module, not the interaction.</p>
+<p><strong>Why the loss of the vertex is the loss of the source.</strong> In the interacting theory the gauge field is sourced by a current built from the matter fields. Setting the coupling to zero sets the source current to zero, so the gauge field becomes free and decouples. The division of the configuration into field and source, which in the interacting theory is gauge-invariant, is no longer available: there is no source to divide off. What remains is one free carrier and its vacuum.</p>
+<p><strong>The consequence for entanglement.</strong> Entanglement requires two systems or two regions with correlations. In the de-gauged layer there is no second carrier coupled by a vertex, so the only correlations are those of the free vacuum across a division of space. The question is not how this system entangles with another, but how much entanglement is carried by the bonds crossing a cut. The answer is set by the bond dimension and the cut geometry.</p>
+<h2 id="the-gaussian-state-and-the-cut">The Gaussian State and the Cut</h2>
+<p><strong>The covariance matrix.</strong> For a free bosonic carrier the state is Gaussian and is determined by the two-point function. In a lattice or mode discretisation, let $\phi_i$ and $\pi_i$ be the field and momentum on site $i$. The covariance matrix is</p>
+<p>$$
+C_{ij}=\begin{pmatrix}
+\langle\phi_i\phi_j\rangle &amp; \langle\{\phi_i,\pi_j\}\rangle\\
+\langle\{\pi_i,\phi_j\}\rangle &amp; \langle\pi_i\pi_j\rangle
+\end{pmatrix}.
+$$</p>
+<p>Every Gaussian state is specified by $C$; every quadratic Hamiltonian generates a Gaussian evolution, so the class is closed under free evolution.</p>
+<p><strong>The reduced state.</strong> Divide the sites into a region $A$ and its complement. The reduced covariance matrix $C_A$ is the restriction of $C$ to the sites in $A$. The reduced state is Gaussian and is determined by $C_A$. Its von Neumann entropy is the sum over the symplectic eigenvalues $\nu_k$ of</p>
+<p>$$
+S_A=\sum_k\left[\left(\nu_k+\tfrac12\right)\log\left(\nu_k+\tfrac12\right)
+-\left(\nu_k-\tfrac12\right)\log\left(\nu_k-\tfrac12\right)\right].
+$$</p>
+<p>The formula is exact for a Gaussian state; it is the sense in which the free layer's reduction is closed-form.</p>
+<p><strong>The area law in the free case.</strong> For a gapped free carrier the correlations decay exponentially, so the entanglement across a cut is carried by bonds within a correlation length of the boundary. The entropy is proportional to the number of bonds crossing the cut, $S_A\propto\lvert\partial A\rvert$. For a critical free carrier the correlations decay as a power and the entropy can acquire a logarithmic correction; the cut bound is the universal combinatorial statement, not a claim that the coefficient is universal.</p>
+<p><strong>Bonds and sites.</strong> The distinction between the number of bonds crossing the cut and the number of sites inside the region is the difference between an area law and a volume law. A state built by local operations can correlate sites only through the bonds that connect them; the number of independent channels across a cut is the number of crossing bonds times the bond dimension. That is the combinatorial content of the cut bound.</p>
+<h2 id="the-bond-dimension-and-the-cut-bound">The Bond Dimension and the Cut Bound</h2>
+<p><strong>The one-particle module.</strong> In the biquaternion framework the one-particle module of the free carrier is $\mathbb{C}^2$ for a spin-half mode. A $\mathbb{C}^2$ bond can carry at most one qubit of correlation across a cut, so the bond dimension is $2$ and the maximum entropy per bond is $\ln2$.</p>
+<p><strong>The cut bound.</strong> Under the cut-factorized hypothesis — each crossing bond supports at most one maximally entangled pair and all other correlations are absent — the entanglement entropy satisfies</p>
+<p>$$
+S_A\le\lvert\partial A\rvert\ln2.
+$$</p>
+<p>The bound is combinatorial: it counts the channels across the cut and multiplies by the maximal entropy per channel. It does not use the Hamiltonian, the mass or the coupling. It applies to the de-gauged layer because the free carrier's module supplies the bond dimension and the cut supplies the count.</p>
+<p><strong>The hypothesis, stated precisely.</strong> Without the cut-factorized hypothesis the only universal bound is the volume bound: the entropy is at most the number of sites times $\ln d$, with $d$ the local dimension. The linear-in-boundary bound requires the additional assumption that each crossing bond is a single maximally entangled pair and that correlations between different bonds are absent. The article states this hypothesis rather than hiding it: the cut bound is a theorem about a class of states, not about every local state.</p>
+<p><strong>Attainment.</strong> A product of Bell pairs across the cut saturates the bound: each crossing bond carries exactly one bit, the reduced state on $A$ has entropy $\lvert\partial A\rvert\ln2$, and the correlations between different bonds vanish. The free Gaussian vacuum attains the bound only in the special case where the two-point function factorises across the cut into independent maximally entangled pairs; in general it saturates the area law with a coefficient fixed by the free theory, not by the algebra.</p>
+<h2 id="checks">Checks</h2>
+<ul>
+<li>De-gauging sets the coupling to zero while holding the masses fixed; the free carrier's spectrum is unchanged and its charge and vertices vanish.</li>
+<li>The reduced state across a cut is Gaussian and is determined by the restricted covariance matrix $C_A$.</li>
+<li>The von Neumann entropy of a Gaussian state is the sum over its symplectic eigenvalues; it is non-negative and vanishes for a pure product state.</li>
+<li>A $\mathbb{C}^2$ bond carries at most $\ln2$ of entropy; a product of Bell pairs across $\lvert\partial A\rvert$ bonds saturates $S_A=\lvert\partial A\rvert\ln2$.</li>
+<li>Without the cut-factorized hypothesis the linear-in-boundary bound does not hold for arbitrary local states; the volume bound holds universally.</li>
+<li>No charge current exists in the de-gauged layer, so no source can be entangled with the carrier through a gauge vertex.</li>
+</ul>
+<h2 id="the-limits">The Limits</h2>
+<p>The layer has no second carrier coupled through a vertex, so no composition, no partial trace over a second factor and no inter-sector reduced state exists. The area law's coefficient, the divergence structure and the universal subleading terms are field-theoretic and not derived from the algebra. The bond dimension gives $\ln2$ per cut for a $\mathbb{C}^2$ bond; the coefficient of the area law is imported. The free Gaussian computation is exact only for the free carrier; an interacting carrier is outside the layer. No claim is made about geometry, metric, dimension or a cutoff: the area is a number of bonds.</p>
+<h2 id="the-interpretations">The Interpretations</h2>
+<h3 id="i19a-de-gauging-removes-the-source-and-the-vertex">I.19.a — De-Gauging Removes the Source and the Vertex</h3>
+<p>Setting the coupling to zero removes the charge, the gauge constraint, the source current and every gauge vertex. The carrier keeps its mass and its module. The loss of the source is structural: the division into field and source, which the interacting gauge theory makes gauge-invariant, is no longer available, so the two sides of a cut are two regions of one free field and not two systems.</p>
+<h3 id="i19b-the-cut-bound-is-combinatorial-and-needs-the-cut-factorized-hypothesis">I.19.b — The Cut Bound Is Combinatorial and Needs the Cut-Factorized Hypothesis</h3>
+<p>The statement $S_A\le\lvert\partial A\rvert\ln2$ counts the bonds crossing the cut and the entropy per bond of a $\mathbb{C}^2$ channel. It does not use the Hamiltonian or the vacuum. Under the cut-factorized hypothesis each crossing bond carries at most one maximally entangled pair; without that hypothesis only the volume bound is universal.</p>
+<h3 id="i19c-the-free-vacuum-entangles-across-every-cut">I.19.c — The Free Vacuum Entangles Across Every Cut</h3>
+<p>A free local vacuum is entangled across every division of the carrier's region into two parts. The entanglement is fixed by the two-point function restricted to the cut and is the one informational object that survives de-gauging. The carrier supplies the bond dimension; the cut supplies the count.</p>
+<h3 id="i19d-the-coefficient-is-imported-the-bond-dimension-is-the-algebras">I.19.d — The Coefficient Is Imported, the Bond Dimension Is the Algebra's</h3>
+<p>The framework supplies the one-particle module $\mathbb{C}^2$ and hence the maximal entropy $\ln2$ per bond. The area-law coefficient, the divergence terms and the universal subleading corrections are field-theoretic and are not derived here. The layer states exactly what it proves: the combinatorial bound and the free Gaussian reduction, not a coefficient.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$C_{ij}$</td>
+<td>the two-point covariance matrix of the free carrier</td>
+</tr>
+<tr>
+<td>$C_A$</td>
+<td>its restriction to a region $A$ of the cut</td>
+</tr>
+<tr>
+<td>$S_A$</td>
+<td>the entanglement entropy across the cut</td>
+</tr>
+<tr>
+<td>$\lvert\partial A\rvert$</td>
+<td>the number of bonds crossing the cut</td>
+</tr>
+<tr>
+<td>$\ln2$</td>
+<td>the maximal entropy per $\mathbb{C}^2$ bond</td>
+</tr>
+<tr>
+<td>cut-factorized</td>
+<td>each crossing bond carries at most one maximally entangled pair</td>
+</tr>
+</tbody>
+</table></div>
 <h2 id="summary">Summary</h2>
 <ul>
 <li>De-gauging removes the charge, the constraint, the source and the vertex, so no two carriers here are coupled by anything.</li>

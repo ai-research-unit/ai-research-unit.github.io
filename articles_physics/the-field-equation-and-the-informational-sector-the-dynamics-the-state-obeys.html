@@ -95,6 +95,83 @@ $$</p>
 <p><strong>The quantum potential.</strong> The term that distinguishes the fluid from a classical Euler system is the quantum potential; it is the finite-dimensional noncommutativity written in the polar variables. It is not an entropy term and does not change the informational-thermodynamic ledger.</p>
 <h2 id="the-boundary-with-the-finite-dimensional-theory">The Boundary with the Finite-Dimensional Theory</h2>
 <p>The field equation is a differential equation on the carrier; the state equation is a linear equation on the density cone of the finite-dimensional algebra. The promotion is the bridge, and the finite-dimensional sector is the qubit-level shadow. The article's boundary: the field equation does not select the state; the state does not modify the field equation; the two are joined by the promoted Hamiltonian.</p>
+<p><strong>Why the relation is not a reduction.</strong> Neither side reduces to the other. The field equation is a statement about the carrier in spacetime; the state equation is a statement about a density element on the finite-dimensional or field algebra. The promotion maps one to the other as a generator, but the map is many-to-one on states and one-to-many on solutions: the same generator admits many states, and the same state can be represented on many carriers. The two descriptions are layered, not identical.</p>
+<h2 id="the-derivation-in-detail">The Derivation in Detail</h2>
+<p><strong>From the action to the field equation.</strong> Write the action $S[\Phi]=\int d^4x\,\mathcal L(\Phi,\partial\Phi)$. Variation with respect to $\Phi$ gives the Euler–Lagrange equation</p>
+<p>$$
+\frac{\delta S}{\delta\Phi}
+=\frac{\partial\mathcal L}{\partial\Phi}
+-\partial_\mu\frac{\partial\mathcal L}{\partial(\partial_\mu\Phi)}=0.
+$$</p>
+<p>For a quadratic kinetic term the equation is a wave equation with a mass term; for a gauge field it is a Yang–Mills equation with a current; for a fermion it is a Dirac equation. The equation is local, causal and independent of any state.</p>
+<p><strong>From the field equation to the Hamiltonian.</strong> The canonical Hamiltonian is</p>
+<p>$$
+H[\Phi,\Pi]=\int d^3x\left(\Pi\,\dot\Phi-\mathcal L\right),
+$$</p>
+<p>with $\Pi$ the momentum conjugate to $\Phi$. The Hamiltonian generates classical evolution by the Poisson bracket and, after promotion, by the commutator. The promoted Hamiltonian $\hat H$ is the operator that appears in the state equation.</p>
+<p><strong>From the promoted Hamiltonian to the state equation.</strong> On a density element the unitary flow is</p>
+<p>$$
+\tilde\rho(t)=\tilde U(t)\tilde\rho(0)\tilde U(t)^{*},
+\qquad
+\tilde U(t)=e^{-it\hat H/\hbar},
+$$</p>
+<p>which is equivalent to the von Neumann equation</p>
+<p>$$
+\partial_t\tilde\rho=-\frac{i}{\hbar}[\hat H,\tilde\rho].
+$$</p>
+<p>The equivalence is exact on any finite-dimensional factor and on a suitable domain for a field theory. The equation is linear in $\tilde\rho$ and preserves trace, positivity and the spectrum.</p>
+<h2 id="the-finite-dimensional-evolution">The Finite-Dimensional Evolution</h2>
+<p><strong>The Bloch picture.</strong> Write the state on the qubit factor as $\tilde\rho=\tfrac12(e_t+i\vec s\cdot\vec e)$. For a Hamiltonian $\tilde H_\Psi=\tfrac12(h_0 e_t+\vec h\cdot\vec e)$ the von Neumann equation is equivalent to</p>
+<p>$$
+\dot{\vec s}=\frac{1}{\hbar}\,\vec h\times\vec s.
+$$</p>
+<p>The Bloch vector precesses about the Hamiltonian axis $\vec h$ at angular frequency $\lvert\vec h\rvert/\hbar$, with $\lvert\vec s\rvert$ and the entropy constant. The equation is linear in $\vec s$ and is the exact finite-dimensional shadow of the unitary flow.</p>
+<p><strong>What the field equation fixes here.</strong> The operator $\tilde H_\Psi$: its axis, its gap and its zero of energy. Two Hamiltonians with the same spectrum and different axes give different rotations of the same state; the state's initial $\vec s$ is not fixed by the Hamiltonian.</p>
+<p><strong>What the state fixes.</strong> The initial vector $\vec s(0)$ and therefore the orbit. The field equation supplies the generator; the state supplies the point on which the generator acts. The entropy is a function of $\lvert\vec s\rvert$, so it is a constant of the flow and is not determined by the generator's spectrum alone.</p>
+<h2 id="the-fluid-form-in-detail">The Fluid Form in Detail</h2>
+<p><strong>Density and phase.</strong> Write the carrier in polar variables $\Phi=\sqrt{\rho}\,e^{i\theta}$. The real and imaginary parts of the field equation give the continuity equation and the Hamilton–Jacobi equation:</p>
+<p>$$
+\partial_t\rho+\nabla\cdot(\rho\nabla\theta)=0,
+\qquad
+\partial_t\theta+\tfrac12\lvert\nabla\theta\rvert^2+V+Q=0,
+$$</p>
+<p>where $Q$ is the quantum potential. The continuity equation conserves the number current $j=\rho\nabla\theta$; the Hamilton–Jacobi equation governs the phase.</p>
+<p><strong>The quantum potential.</strong> The term $Q$ is proportional to $\hbar^2$ and contains derivatives of $\sqrt{\rho}$:</p>
+<p>$$
+Q=-\frac{\hbar^2}{2m}\frac{\nabla^2\sqrt{\rho}}{\sqrt{\rho}}.
+$$</p>
+<p>It is the noncommutativity of the promoted algebra written in the polar variables. It is not an entropy term, and its presence does not change the informational-thermodynamic ledger; it modifies the phase dynamics, not the definition of entropy.</p>
+<p><strong>The entropy current.</strong> The local state on a slice has an entropy density $s$; the associated current is $s_\mu=s u_\mu$ with $u_\mu$ the fluid four-velocity. Its divergence is the entropy production $\sigma\ge0$, with equality for reversible flow. The global entropy is the integral of $s$ over a slice; in the finite-dimensional case the same quantity is $S(\tilde\rho)=-\operatorname{Tr}(\tilde\rho\log\tilde\rho)$.</p>
+<p><strong>What the fluid adds and what it does not.</strong> The fluid formulation localises the state, attaches the entropy to a current and writes the second law as a divergence inequality. It does not supply a new state functional: the entropy density is the local value of the same state entropy, and the production is fixed by the dissipative terms of the state. The quantum potential modifies the fluid's equations but not its entropy definition.</p>
+<h2 id="checks">Checks</h2>
+<ul>
+<li>The Euler–Lagrange equation is local and independent of the state; changing $\tilde\rho$ does not change it.</li>
+<li>The promoted Hamiltonian is Hermitian; the von Neumann equation preserves trace, positivity and the spectrum.</li>
+<li>In the qubit shadow the Bloch equation $\dot{\vec s}=\vec h\times\vec s/\hbar$ preserves $\lvert\vec s\rvert$ and hence the entropy.</li>
+<li>The continuity equation conserves the number current; the stress-energy tensor is conserved by the Noether argument for translations.</li>
+<li>The entropy production $\sigma$ is non-negative for dissipative flow and vanishes for reversible flow.</li>
+<li>The quantum potential vanishes as $\hbar\to0$, recovering the classical Hamilton–Jacobi equation.</li>
+</ul>
+<h2 id="the-limits">The Limits</h2>
+<p>The field equation does not select a state, and the state does not modify the field equation. The finite-dimensional shadow is a qubit truncation and not the field theory's Hilbert space. The fluid form is a rewriting of the field equation and not a new theory; the quantum potential is not an entropy. The entropy current requires a local thermal state and a thermodynamic closure; without them the state's entropy has no local current. The article states the relation between the two equations and does not claim that one derives the other.</p>
+<h2 id="the-interpretations">The Interpretations</h2>
+<h3 id="i18k-the-field-equation-fixes-the-generator-not-the-state">I.18.k — The Field Equation Fixes the Generator, Not the State</h3>
+<p>Variation of the action gives the field equation; the canonical and promotion steps turn its Hamiltonian into the generator $\hat H$ of the state's flow. The field equation and $\hat H$ are fixed by the carrier. The state is the initial condition and the occupation; it is not an input to the field equation and does not change its form.</p>
+<h3 id="i18l-the-state-equation-is-the-unitary-flow-of-a-density-element">I.18.l — The State Equation Is the Unitary Flow of a Density Element</h3>
+<p>The state obeys the von Neumann equation $\partial_t\tilde\rho=-i[\hat H,\tilde\rho]/\hbar$, equivalently the unitary congruence $\tilde\rho\mapsto\tilde U\tilde\rho\tilde U^{*}$. On the qubit factor this is precession of the Bloch vector at constant length. The flow is linear in the state and preserves trace, positivity and the spectrum.</p>
+<h3 id="i18m-the-quantum-potential-is-noncommutativity-in-polar-variables">I.18.m — The Quantum Potential Is Noncommutativity in Polar Variables</h3>
+<p>The quantum potential in the Schrödinger fluid form is proportional to $\hbar^2$ and vanishes in the classical limit. It is the promoted algebra's noncommutativity written in density and phase. It is not an entropy term and does not alter the informational-thermodynamic ledger.</p>
+<h3 id="i18n-the-entropy-is-conserved-by-the-unitary-flow-and-is-a-state-functional">I.18.n — The Entropy Is Conserved by the Unitary Flow and Is a State Functional</h3>
+<p>The unitary congruence preserves the eigenvalues of the state and therefore its entropy. The entropy is a function of the state, not of the generator; the field equation fixes the generator. The entropy current of the fluid is the local form of the same state functional and its production is non-negative.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The field equation follows from variation of the action and fixes the carrier dynamics, the wave operator and the interactions.</li>
+<li>After promotion its Hamiltonian $\hat H$ generates the unitary flow of the state; the finite-dimensional shadow is the von Neumann equation and Bloch precession.</li>
+<li>The field equation does not select the state; the state does not modify the field equation; the two meet at the promoted Hamiltonian.</li>
+<li>The polar rewriting gives continuity plus Hamilton–Jacobi with a quantum potential proportional to $\hbar^2$; the entropy current is the local flux of the state entropy.</li>
+<li>The unitary flow preserves the spectrum and the entropy, so the entropy is a state functional and not a dynamical output of the generator.</li>
+<li>The finite-dimensional and fluid descriptions are shadows and rewritings, not derivations of one another.</li>
+</ul>
 <h2 id="status-ledger">Status Ledger</h2>
 <div class="table-scroll"><table>
 <thead>

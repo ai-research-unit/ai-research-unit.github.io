@@ -115,7 +115,7 @@
    by weight, 700 against 600.
    White on the accent measures 8.8 to 1, so the inverted chapter keeps its
    contrast without a heavier weight.
-   A chapter also gets the widest margin (5rem above,
+   A chapter also gets the widest margin (3.5rem above,
    against 2.2rem for a category), so its band never sits as close to the text
    above it as the next level down.
    A heading is a label and nothing else: every `##`, `###`, `####`, `#####` and
@@ -158,7 +158,7 @@
   border-bottom: none;
   border-left: 8px solid #14243c;
   padding: 0.9rem 1.1rem;
-  margin-top: 5rem;
+  margin-top: 3.5rem;
   margin-bottom: 1.6rem;
 }
 /* Level 3 — the category band, one notch softer than the chapter: a pale tint
