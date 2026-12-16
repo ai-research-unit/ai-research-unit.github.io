@@ -12,8 +12,6 @@
 
 <a href="../articles_physics/causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form.html">Causality and the Light Cone as an Information Barrier in Biquaternionic Form</a>
 
-<a href="../articles_physics/the-invariant-measure-on-the-mass-shell.html">The Invariant Measure on the Mass Shell</a>
-
 #### The objects on the arena
 
 <a href="../articles_physics/the-field-strength-as-the-sum-of-two-self-dual-halves.html">The Field Strength as the Sum of Two Self-Dual Halves: $(1,0)\oplus(0,1)$</a>
@@ -45,6 +43,8 @@
 <a href="../articles_physics/the-little-group-of-a-massive-particle-su2.html">The Little Group of a Massive Particle: $\mathrm{SU}(2)$</a>
 
 <a href="../articles_physics/the-little-group-of-a-null-momentum-e2.html">The Little Group of a Null Momentum: $E(2)$</a>
+
+<a href="../articles_physics/the-invariant-measure-on-the-mass-shell.html">The Invariant Measure on the Mass Shell</a>
 
 #### The motion
 
@@ -82,8 +82,8 @@
 
 #### The comparison and the open programme
 
-<a href="../articles_physics/two-readings-of-one-transformation-a-comparison.html">Two Readings of One Transformation: A Comparison</a>
-
 <a href="../articles_physics/the-sector-map-and-its-exact-parts.html">The Sector Map and Its Exact Parts</a>
+
+<a href="../articles_physics/two-readings-of-one-transformation-a-comparison.html">Two Readings of One Transformation: A Comparison</a>
 
 <a href="../articles_physics/the-null-cone-read-twice-the-speed-limit-and-the-third-law.html">The Null Cone Read Twice: The Speed Limit and the Third Law</a>

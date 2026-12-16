@@ -34,8 +34,6 @@
 
 <a href="../articles_physics/the-n-norm-mass-angle-and-the-cone.html">The N Norm: Mass, Angle and the Cone</a>
 
-<a href="../articles_physics/the-k-norm-and-the-indefinite-structure.html">The K Norm and the Indefinite Structure</a>
-
 #### The two ledgers
 
 <a href="../articles_physics/energy-and-information-four-conservation-laws-from-one-identity.html">Energy and Information: Four Conservation Laws from One Identity</a>
@@ -66,6 +64,8 @@
 
 <a href="../articles_physics/potency-the-n-norm-and-spectral-regularity-and-degeneracy.html">Potency, the N Norm and Spectral Regularity and Degeneracy: The Four Names and Their Physical Readings</a>
 
+<a href="../articles_physics/the-k-norm-and-the-indefinite-structure.html">The K Norm and the Indefinite Structure</a>
+
 #### The operators
 
 <a href="../articles_physics/the-operators-of-the-algebra.html">The Operators of the Algebra</a>
@@ -79,8 +79,6 @@
 <a href="../articles_physics/the-harmonic-analysis-a-change-of-description.html">The Harmonic Analysis: The Transform as a Change of Description</a>
 
 <a href="../articles_physics/the-exponential-and-its-three-pairings.html">The Exponential and Its Three Pairings</a>
-
-<a href="../articles_physics/the-quadratic-map-and-the-singular-sets.html">The Quadratic Map and the Singular Sets</a>
 
 <a href="../articles_physics/the-symplectic-form-and-the-biquaternion-norm-cone.html">The Symplectic Form and the Biquaternion Norm Cone</a>
 
@@ -138,9 +136,9 @@
 
 #### The representations
 
-<a href="../articles_physics/the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form.html">The Spinor Representation of the Lorentz Group in Biquaternionic Form</a>
-
 <a href="../articles_physics/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html">The Spinor Module in Biquaternionic Form and Its Lorentz Action</a>
+
+<a href="../articles_physics/the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form.html">The Spinor Representation of the Lorentz Group in Biquaternionic Form</a>
 
 <a href="../articles_physics/the-majorana-representation-in-biquaternionic-form.html">The Majorana Representation in Biquaternionic Form</a>
 
@@ -158,6 +156,8 @@
 
 <a href="../articles_physics/the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate.html">The SO(4) Route to the Euclidean Frame: An Alternative to the Imaginary Time Coordinate</a>
 
+<a href="../articles_physics/the-quadratic-map-and-the-singular-sets.html">The Quadratic Map and the Singular Sets</a>
+
 ### The sectors and the carriers
 
 <a href="../articles_physics/the-two-sectors-the-hermitian-split-and-the-four-bridges.html">The Two Sectors: The Hermitian Split and the Four Bridges</a>
@@ -174,19 +174,13 @@
 
 ### Biquaternion Universe Algebra in the Material Sector
 
-#### The Element and the Conjugations in the Material Sector
+#### The Material Sector: Element, Forms, Carriers and Analysis
 
 <a href="../articles_physics/the-element-and-the-conjugations-in-the-material-sector.html">The Element and the Conjugations in the Material Sector</a>
 
-#### The Forms, the Norms and the Mass Shell in the Material Sector
-
 <a href="../articles_physics/the-forms-the-norms-and-the-mass-shell-in-the-material-sector.html">The Forms, the Norms and the Mass Shell in the Material Sector</a>
 
-#### The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector
-
 <a href="../articles_physics/the-carriers-the-operators-and-the-zero-divisor-cone-in-the-material-sector.html">The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector</a>
-
-#### The Analysis, the Transform and the Singular Sets in the Material Sector
 
 <a href="../articles_physics/the-analysis-the-transform-and-the-singular-sets-in-the-material-sector.html">The Analysis, the Transform and the Singular Sets in the Material Sector</a>
 
@@ -204,19 +198,13 @@
 
 ### Biquaternion Universe Algebra in the Informational Sector
 
-#### The Element and the Conjugations in the Informational Sector
+#### The Informational Sector: Element, Forms, Carriers and Analysis
 
 <a href="../articles_physics/the-element-and-the-conjugations-in-the-informational-sector.html">The Element and the Conjugations in the Informational Sector</a>
 
-#### The Forms, the Norms and the State Slice in the Informational Sector
-
 <a href="../articles_physics/the-forms-the-norms-and-the-state-slice-in-the-informational-sector.html">The Forms, the Norms and the State Slice in the Informational Sector</a>
 
-#### The Carriers, the Operators and the Zero-Divisor Cone in the Informational Sector
-
 <a href="../articles_physics/the-carriers-the-operators-and-the-zero-divisor-cone-in-the-informational-sector.html">The Carriers, the Operators and the Zero-Divisor Cone in the Informational Sector</a>
-
-#### The Analysis, the Transform and the Singular Sets in the Informational Sector
 
 <a href="../articles_physics/the-analysis-the-transform-and-the-singular-sets-in-the-informational-sector.html">The Analysis, the Transform and the Singular Sets in the Informational Sector</a>
 

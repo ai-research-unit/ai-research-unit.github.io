@@ -24,8 +24,8 @@ $$
 with $\theta_{\mathrm{rap}}$ the rapidity and $\vec u_{\mathrm b}$ the boost direction; the four-velocity of a particle boosted from rest is $\tilde{V}_{\Phi} = ic\,\tilde U_{\Psi,\mathrm b}^{-1}\tilde U_{\Psi,\mathrm b}^{-1{}^{*}}$. The Wigner rotation is $\tilde U_{\mathrm{Wig}}(\tilde U_{\Psi,\mathrm b},\tilde{V}_{\Phi}) = \tilde U_{\tilde{V}_{\Phi,2}}\tilde U_{\Psi,\mathrm b}\tilde U_{\tilde{V}_{\Phi}}^{-1}\in SU(2)$ with $\tilde{V}_{\Phi,2} = \tilde U_{\Psi,\mathrm b}\tilde{V}_{\Phi}\tilde U_{\Psi,\mathrm b}^{*}$.
 
 The companion articles supply the pieces:
-- Companion article *The Relativistic Qubit in Biquaternionic Form*, for the little group, the Wigner rotation, and the two actions of the unit-norm group.
-- Companion article *Frame-Dependent Entanglement and Relativistic Quantum Information in Biquaternionic Form*, for the channel induced by a boost on a momentum superposition.
+- Companion article *The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence*, for the little group, the Wigner rotation, and the two actions of the unit-norm group.
+- Companion article *The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence*, for the channel induced by a boost on a momentum superposition.
 - Companion article *Exercise: Boosting a Four-Velocity and Rapidity Composition*, for the composition of boosts and the frame four-velocity.
 - Companion article *Exercise: The Thomas Precession*, for the precession of a spin in an accelerated frame.
 - Companion article *Four-Vectors and the Interval*, for four-vectors and the biquaternion norm.

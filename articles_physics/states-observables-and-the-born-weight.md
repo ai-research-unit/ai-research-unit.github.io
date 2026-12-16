@@ -87,7 +87,7 @@ The interpretation labels continue the category's sequence. The third and last e
 | the K norm and the coincidence of the two null sets on the material sector | [Kr-Regularity and Degeneracy in the Biquaternion Algebra](../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) |
 | the topology of the null set and its two components | [The Topology of the Zero-Divisor Cone](../articles_maths/the-topology-of-the-zero-divisor-cone.html) |
 
-Four physics companions are quoted and not rebuilt. The derivation of the weight from the Hermitian form, with the comparison against the Hilbert-space statement, is *The Born Rule from the Hermitian Form*. The geometry of the slice is *The Bloch Ball as the Normalised Slice of the Future Light Cone* and *The Fubini–Study Geometry and the Biquaternion Norm*. The norm-preservation theorem and its flow form are *Unitarity from Centrality*. What this entry adds to those four is the position of the sector in the category: which properties are inherited from the algebra, which from the involution that defines the sector, and which are the sector's alone. It also states the correspondence with the material sector, which is the previous entry of this section.
+Four physics companions are quoted and not rebuilt. The derivation of the weight from the Hermitian form, with the comparison against the Hilbert-space statement, is *The Born Rule from the Hermitian Form*. The geometry of the slice is *States, Observables and the Born Weight* and *The Fubini–Study Geometry and the Biquaternion Norm*. The norm-preservation theorem and its flow form are *Unitarity from Centrality*. What this entry adds to those four is the position of the sector in the category: which properties are inherited from the algebra, which from the involution that defines the sector, and which are the sector's alone. It also states the correspondence with the material sector, which is the previous entry of this section.
 
 ## The Results in Brief
 
@@ -968,7 +968,7 @@ The cone of squares. [The Biquaternion Algebra as a JB-Algebra](../articles_math
 
 The previous entry of the section. [Four-Vectors and the Interval](four-vectors-and-the-interval.html) is the material sector read as spacetime, and its §*The Lorentz Action* is the action that the last section of this entry reads on the ball.
 
-The relativistic qubit. [The Relativistic Qubit in Biquaternionic Form](the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence.html) treats the module, the rays, the celestial sphere and the little group, and it states the failure of the state space to be Lorentz-invariant.
+The relativistic qubit. [The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence](the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence.html) treats the module, the rays, the celestial sphere and the little group, and it states the failure of the state space to be Lorentz-invariant.
 
 The measurement. [The Polar Decomposition of a Kraus Operator: Effect, Backaction and the Measurement Boundary](the-polar-decomposition-of-a-kraus-operator-effect-backaction-and-the-measurement-boundary.html) is where the update that the interval does not supply is constructed.
 

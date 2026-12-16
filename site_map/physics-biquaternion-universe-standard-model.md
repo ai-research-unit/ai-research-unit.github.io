@@ -319,6 +319,7 @@
 <a href="../articles_physics/asymptotic-freedom-and-the-running-of-the-strong-coupling.html">Asymptotic Freedom and the Running of the Strong Coupling: One Coefficient, One Line, One Scale</a>
 
 ### What the Coefficient Is For
+
 <a href="../articles_physics/the-coefficient-at-work-the-strong-running-the-landau-pole-and-the-content-meter.html">The Coefficient at Work: The Strong Running, the Landau Pole and the Content Meter</a>
 
 <a href="../articles_physics/the-landau-pole-triviality-and-vacuum-stability.html">The Landau Pole, Triviality and Vacuum Stability</a>

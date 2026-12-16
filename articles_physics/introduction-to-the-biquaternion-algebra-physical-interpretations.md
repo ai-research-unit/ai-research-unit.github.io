@@ -5,19 +5,19 @@
 
 ## Introduction
 
-This category is derived from the Mathematical menu and inherits its order. It takes the one hundred and fifty articles of the *Biquaternions* category in the order the menu gives them, and asks one question of each group: what does this result mean physically, and how many articles does the reading need. The answer is fifty-seven articles in three sections and eighteen subsections: thirty-nine in *The Biquaternion Universe and Its Objects*, nine in *Biquaternion Universe Algebra in the Material Sector* and nine in *Biquaternion Universe Algebra in the Informational Sector*. This introduction is entry 1 of the first section and it is the index of the other fifty-six.
+This category is derived from the Mathematical menu and inherits its order. It takes the two hundred and fifty-seven articles of the *Biquaternions* category in the order the menu gives them, and asks one question of each group: what does this result mean physically, and how many articles does the reading need. The answer is eighty-eight articles in five sections and sixteen subsections: thirty-three in *The Biquaternion Universe and Its Objects*, thirty-one in *The Lorentz Transformation*, six in *The sectors and the carriers*, nine in *Biquaternion Universe Algebra in the Material Sector* and nine in *Biquaternion Universe Algebra in the Informational Sector*. This introduction is entry 1 of the first section and it is the index of the other eighty-seven.
 
 The direction of the derivation is the whole point. An article list assembled from the physics side inherits the history of the physics. That history put the spin at the head of the algebra, among the modules, and it put the spectral reading in the same block. The mathematics places the spin at the end of the geometry, after the rotations and the Lorentz group, in a section of its own. A list built from the algebra first and corrected afterwards keeps the spin in the wrong place, and no amount of vocabulary repair moves it. A list built from the menu puts it where the mathematics puts it, by construction, and needs no correction.
 
-The compression is a little under five to one. One hundred and fifty mathematics articles become the derived entries of the category. The ratio is not a target. It is what the reading costs: a mathematics article proves one thing, and several of them prove facets of one thing that a reader of physics wants in one place, with one statement and its interpretations.
+The compression is a little under three to one. Two hundred and fifty-seven mathematics articles become the derived entries of the category. The ratio is not a target. It is what the reading costs: a mathematics article proves one thing, and several of them prove facets of one thing that a reader of physics wants in one place, with one statement and its interpretations.
 
-| mathematics part | mathematics articles | derived entries |
-| --- | --- | --- |
-| Algebra | $80$ | $22$ |
-| Topology | $4$ | $1$ |
-| Analysis | $36$ | $4$ |
-| Geometry | $30$ | $6$ |
-| total | $150$ | $33$ |
+| mathematics part | mathematics articles |
+| --- | --- |
+| Algebra | $197$ |
+| Topology | $4$ |
+| Analysis | $39$ |
+| Geometry | $17$ |
+| total | $257$ |
 
 **Where the chain is.** The passage from one declared direction to the oriented orthonormal basis and the Peirce basis is stated once in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this introduction names the objects and does not derive them.
 
@@ -33,9 +33,9 @@ Five rules, and the last one is the load-bearing one.
 | R4 | every mathematics article of the section is visible in the physics article: as a link, as a stated result, or as an interpretation |
 | R5 | no derived article exists without at least one interpretation; the three articles taken whole from the archive are the only exceptions |
 
-**The two exceptions, named.** *The Spectral Strata* takes five entries and *The Remarkable Subspaces* takes three. The first is four regimes that a physicist names and uses: mass in motion, the rest frame, the light ray, the vacuum. Folding them into one article would put four dispersion relations in one file and lose the naming the rest of the menu relies on. The second is a state space — the split of the algebra into two geometries, the four-vector, and the state–observable–probability triple — and that triple is a reading the mathematics does not contain at all, because it is a reading and not a theorem.
+**The exception, named.** *The Spectral Strata* takes five entries. It is four regimes that a physicist names and uses: mass in motion, the rest frame, the light ray, the vacuum. Folding them into one article would put four dispersion relations in one file and lose the naming the rest of the menu relies on.
 
-Three companions sit beside an entry, and a companion is not an exception. A companion reads a construction or a general statement that belongs to an entry but is not a section of the mathematics, so it takes no subsection of its own and changes no count of sections. There are three: the Fubini–Study geometry, the operator chirality, and the wave–particle duality.
+One companion sits beside an entry, and a companion is not an exception. A companion reads a construction or a general statement that belongs to an entry but is not a section of the mathematics, so it takes no subsection of its own and changes no count of sections. It is *Biquaternion Physical Interpretation of Operator Chirality*.
 
 Every other section takes one entry, and the entry reads all of its mathematics. A section of eight mathematics articles does not become eight entries. It becomes one entry that states the section's result in brief, links the articles, and gives the readings. The reader who wants a proof follows the link; the reader who wants the meaning reads the entry.
 
@@ -72,9 +72,9 @@ Labels are used where an entry is long enough to need them. The long algebra ent
 
 ## The Structure of the Category
 
-Three sections and eighteen subsections. The category holds fifty-seven articles, this introduction included: the physical reading of the algebra in the first section, and the readings of the algebraic strata on the material slice and on the informational slice in the second and third.
+Five sections and sixteen subsections. The category holds eighty-eight articles, this introduction included: the physical reading of the algebra in the first three sections, and the readings of the algebraic strata on the material slice and on the informational slice in the last two.
 
-### The Biquaternion Universe and Its Objects — 39 articles
+### The Biquaternion Universe and Its Objects — 33 articles
 
 Eight subsections, in the order the menu gives them.
 
@@ -95,10 +95,7 @@ The nine articles read the anti-Hermitian slice: four entries give the element, 
 
 | subsection | articles | the entries |
 | --- | ---: | --- |
-| The Element and the Conjugations in the Material Sector | 1 | The Element and the Conjugations in the Material Sector |
-| The Forms, the Norms and the Mass Shell in the Material Sector | 1 | The Forms, the Norms and the Mass Shell in the Material Sector |
-| The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector | 1 | The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector |
-| The Analysis, the Transform and the Singular Sets in the Material Sector | 1 | The Analysis, the Transform and the Singular Sets in the Material Sector |
+| The Material Sector: Element, Forms, Carriers and Analysis | 4 | The Element and the Conjugations in the Material Sector; The Forms, the Norms and the Mass Shell in the Material Sector; The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector; The Analysis, the Transform and the Singular Sets in the Material Sector |
 | The Spectral Strata and the N Norm in the Material Sector | 5 | Introduction to the Spectral Strata and the N Norm in the Material Sector; The N-Regular, spectrally regular stratum in the Material Sector: Mass in Motion; The N-Regular, spectrally degenerate stratum in the Material Sector: Mass at Rest; The N-Degenerate, spectrally regular stratum in the Material Sector: Massless in Motion; The N-Degenerate, spectrally degenerate stratum in the Material Sector: The Vacuum |
 
 ### Biquaternion Universe Algebra in the Informational Sector — 9 articles
@@ -107,17 +104,14 @@ The nine articles read the Hermitian slice: four entries give the element, the f
 
 | subsection | articles | the entries |
 | --- | ---: | --- |
-| The Element and the Conjugations in the Informational Sector | 1 | The Element and the Conjugations in the Informational Sector |
-| The Forms, the Norms and the State Slice in the Informational Sector | 1 | The Forms, the Norms and the State Slice in the Informational Sector |
-| The Carriers, the Operators and the Zero-Divisor Cone in the Informational Sector | 1 | The Carriers, the Operators and the Zero-Divisor Cone in the Informational Sector |
-| The Analysis, the Transform and the Singular Sets in the Informational Sector | 1 | The Analysis, the Transform and the Singular Sets in the Informational Sector |
+| The Informational Sector: Element, Forms, Carriers and Analysis | 4 | The Element and the Conjugations in the Informational Sector; The Forms, the Norms and the State Slice in the Informational Sector; The Carriers, the Operators and the Zero-Divisor Cone in the Informational Sector; The Analysis, the Transform and the Singular Sets in the Informational Sector |
 | The Spectral Strata and the N Norm in the Informational Sector | 5 | Introduction to the Spectral Strata and the N Norm in the Informational Sector; The N-Regular, spectrally regular stratum in the Informational Sector: Mixed and Polarised States; The N-Regular, spectrally degenerate stratum in the Informational Sector: The Maximally Mixed State; The N-Degenerate, spectrally regular stratum in the Informational Sector: Pure States; The N-Degenerate, spectrally degenerate stratum in the Informational Sector: The Zero Element |
 
 **Cross-category pointers.** Entries that an older reading of this category carried live elsewhere: *Four-Vectors and the Interval* and the material-sector Lorentz reading are in *Biquaternion Universe Relativity*; *States, Observables and the Born Weight* and *The Fubini–Study Geometry and the Biquaternion Norm* are in *Biquaternion Universe Quantum Physics*. The general Lorentz transformation is now an entry of this category, in *The Lorentz Transformation*. The cross-category pointers are cited and are not entries of this category.
 
 ## The Mathematical Corpus
 
-This is the whole of the source corpus, in the order of the Mathematical menu. One hundred and fifty articles of the *Biquaternions* category, each linked to its own page. The list is the map from every entry of this category to the articles it reads: the entries draw on the *Algebra* block, then *Topology*, *Analysis* and *Geometry*, in the menu's order, and the material-sector entries read the same spectral strata on the real slice.
+This is the whole of the source corpus, in the order of the Mathematical menu. Two hundred and fifty-seven articles of the *Biquaternions* category, each linked to its own page. The list is the map from every entry of this category to the articles it reads: the entries draw on the *Algebra* block, then *Topology*, *Analysis* and *Geometry*, in the menu's order, and the material-sector entries read the same spectral strata on the real slice.
 
 The headings are the menu's headings, not this category's. Where a menu section carries more articles than one entry can state, the entry names the ones it uses and links them at its own source table; the rest are here for the reader who wants the whole of a section before reading the entry.
 
@@ -359,7 +353,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 
 ## The Older Articles
 
-The articles that the category carried before this derivation were retired as their readings were carried into the entries. No ARCHIVE subsection remains in the menu: the menu carries the fifty-seven articles of the three sections above, this introduction included.
+The articles that the category carried before this derivation were retired as their readings were carried into the entries. No ARCHIVE subsection remains in the menu: the menu carries the eighty-eight articles of the five sections above, this introduction included.
 
 Two articles survive whole: *The Two Sectors: The Hermitian Split and the Four Bridges*, in *The sectors and the carriers*, and *Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders*, in *The Spectral Strata and the N Norm*. This introduction is rewritten in place, because its subject is unchanged and its content is the new structure.
 
@@ -369,7 +363,7 @@ The category owns no theorem. Every result it reads is proved in a mathematics a
 
 The category predicts no number. It identifies a physical object with an algebraic structure and leaves the dynamics, the constants and the comparison with experiment to the other physics categories. An identification that would need a measurement to be true is a claim of those categories, not of this one.
 
-**The category is complete.** Every one of the fifty-seven entries is written and sits in the folder, so no link in the menu is dead for want of an article. The writing did not follow the order of the menu; it followed the order of dependence — the vocabulary of the carrier and the norm first, then the spin block, then the algebra that the spin block cites — and the menu was filled in behind it.
+**The category is complete.** Every one of the eighty-eight entries is written and sits in the folder, so no link in the menu is dead for want of an article. The writing did not follow the order of the menu; it followed the order of dependence — the vocabulary of the carrier and the norm first, then the spin block, then the algebra that the spin block cites — and the menu was filled in behind it.
 
 The older articles are not maintained. A factual correction is made to an entry. An older article that is found to be wrong is retired rather than repaired, unless its readings have not yet been carried, in which case the error is recorded in the entry that carries them.
 
@@ -393,12 +387,12 @@ The older articles are not maintained. A factual correction is made to an entry.
 
 ## Summary
 
-- The category is derived from the Mathematical menu and inherits its order. One hundred and fifty mathematics articles become fifty-seven physics entries in three sections and eighteen subsections.
+- The category is derived from the Mathematical menu and inherits its order. Two hundred and fifty-seven mathematics articles become eighty-eight physics entries in five sections and sixteen subsections.
 - The rule is one entry to one section, with two named exceptions: the spectral strata and the remarkable subspaces, and with three companions that sit beside an entry rather than replacing one.
 - Every entry links its mathematics, states the result in brief, gives labelled interpretations, and states the limits of each.
 - The spin is the last part of the geometry, after the rotations and the groups, because a spin is a weight of a representation of the rotation.
 - The forty superseded articles are kept in the archive as sources, and are retired one at a time as their readings are carried. Three articles are kept whole instead: this introduction, the two sectors and the group of invertibles.
-- All fifty-seven entries are written; none of the menu's links is dead for want of an article.
+- All eighty-eight entries are written; none of the menu's links is dead for want of an article.
 
 ## Further Reading
 

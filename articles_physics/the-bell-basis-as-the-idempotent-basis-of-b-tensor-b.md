@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The companion article *Entangled Subsystems in the Biquaternion Framework* fixed the two-qubit arena used here. It introduced the tensor-product algebra $\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$, the scalar part $\mathrm{Sc}(x\otimes y)=\mathrm{Sc}(x)\cdot\mathrm{Sc}(y)$, the partial scalar parts $\mathrm{Sc}_1$ and $\mathrm{Sc}_2$ with their reductions, and the singlet idempotent
+The two-qubit arena used here is fixed in *Bipartite Entanglement: Schmidt Decomposition, Reduced States and the Cut Bound* and *The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy*. Those articles introduced the tensor-product algebra $\mathbb{B}\otimes\mathbb{B}\cong M_4(\mathbb{C})$, the scalar part $\mathrm{Sc}(x\otimes y)=\mathrm{Sc}(x)\cdot\mathrm{Sc}(y)$, the partial scalar parts $\mathrm{Sc}_1$ and $\mathrm{Sc}_2$ with their reductions, and the singlet idempotent
 
 $$
 \tilde\Pi_{\mathrm{id,singlet}}=\tfrac{1}{4}\left(e_t\otimes e_t+\vec e_x\otimes \vec e_x+\vec e_y\otimes \vec e_y+\vec e_z\otimes \vec e_z\right).

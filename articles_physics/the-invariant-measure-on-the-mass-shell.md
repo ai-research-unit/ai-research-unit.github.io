@@ -9,7 +9,7 @@ A mass shell is a homogeneous space, and a homogeneous space of a unimodular gro
 
 This article constructs the measure, verifies its invariance, writes it in three coordinate systems, states the invariant integral and its delta-function form, fixes the normalisation, and treats the cases in which the construction degenerates.
 
-The article assumes *Wigner's Classification: Two Casimirs, Three Orbits* for the orbits, *The Little Group of a Massive Particle: $\mathrm{SU}(2)$* and *The Little Group of a Null Momentum: $E(2)$* for the stabilisers, *The Null Cone: The Massless Boundary* for the cone, and *Aberration and the Sky: The Boost as a Möbius Flow* for the sphere of directions.
+The article assumes *Wigner's Classification: Two Casimirs, Three Orbits* for the orbits, *The Little Group of a Massive Particle: $\mathrm{SU}(2)$* and *The Little Group of a Null Momentum: $E(2)$* for the stabilisers, *The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase* for the cone, and *Aberration and the Sky: The Boost as a Möbius Flow* for the sphere of directions.
 
 ## The Orbit as a Homogeneous Space
 

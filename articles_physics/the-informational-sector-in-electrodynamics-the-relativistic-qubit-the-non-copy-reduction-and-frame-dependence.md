@@ -13,7 +13,7 @@
 2. **The two sides of a joint state here are not copies.** The electron's factor is the spinor module; the photon's is the two-dimensional transverse polarisation space, which is a **quotient of the vector carrier by the gauge direction**. Both are $\mathbb{C}^2$, and they are not the same object: one is a spin index, the other a helicity index. So the reduction is over a factor that is not a copy of the first, and the count $3+3+9$ has a different meaning than it does for two electrons.
 3. **Frame dependence is the little group and nothing else.** At sharp momenta a boost acts on the spin factor by the two little-group rotations $\tilde U_{\mathrm{Wig},1}\otimes\tilde U_{\mathrm{Wig},2}$, which are local unitaries, so the Schmidt coefficients, the concurrence and the entanglement entropy are **invariant**. With momentum superposition the reduced entropy is **frame-dependent**, and the Wigner angle's momentum dependence is the whole of the effect.
 
-**What is used.** The qubit as the defining module is the corpus's; the $*$-unitarity failure of the Lorentz action on $S$ is *The Relativistic Qubit in Biquaternionic Form*; the boost action and the Wigner angle are *Frame-Dependent Entanglement and Relativistic Quantum Information in Biquaternionic Form*; the entropy of a spin state is *Spin Entropy and the Lorentz Group in Biquaternionic Form*. The construction is the Generic slot's.
+**What is used.** The qubit as the defining module is the corpus's; the $*$-unitarity failure of the Lorentz action on $S$ is *The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence*; the boost action and the Wigner angle are *The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence*; the entropy of a spin state is *Spin Entropy and the Lorentz Group in Biquaternionic Form*. The construction is the Generic slot's.
 
 ## The Relativistic Qubit
 
@@ -77,8 +77,8 @@ and this is what makes the two regimes legible. The entropy is a function of the
 
 ## Further Reading
 
-- [The Relativistic Qubit in Biquaternionic Form](the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence.html). The module, the non-unitary action, the celestial sphere and the little group.
-- [Frame-Dependent Entanglement and Relativistic Quantum Information in Biquaternionic Form](the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence.html). The boost action and the Wigner angle.
+- [The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence](the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence.html). The module, the non-unitary action, the celestial sphere and the little group.
+- [The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence](the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence.html). The boost action and the Wigner angle.
 - [Spin Entropy and the Lorentz Group in Biquaternionic Form](the-wigner-rotation-and-the-information-content-of-a-boost-in-biquaternionic-form.html). The entropy as a function of the Bloch radius.
 - [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html). The construction this category instantiates.
 - [The Field-Strength Biquaternion and Its Invariants](the-field-strength-biquaternion-and-its-invariants.html). The carrier whose gauge quotient is the polarisation space.

@@ -247,7 +247,7 @@ In $\mathfrak{so}(2,2)$ the two time-like directions of the metric (2,2) mean th
 
 $\mathfrak{so}(1,3)$ is the mixed case: one compact triple and one non-compact. The physics lives here because there is exactly one time direction, and that single fact has three consequences that the block uses constantly.
 
-- There is a light cone: a non-degenerate null cone in the four-vector module, of *The Null Cone: The Massless Boundary*.
+- There is a light cone: a non-degenerate null cone in the four-vector module, of *The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase*.
 - There is a compact maximal subgroup: the rotations, so that angular momentum has discrete spectrum.
 - There is a non-compact direction: the boosts, so that a boost has no periodic return and rapidity is unbounded.
 

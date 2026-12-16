@@ -434,6 +434,8 @@
 
 <a href="../articles_physics/exercise-the-four-corners-of-a-two-qubit-state.html">Exercise: The Four Corners of a Two-Qubit State</a>
 
+<a href="../articles_physics/the-modes-are-the-factors-of-a-multi-qubit-register.html">The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register</a>
+
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
 #### Neighbouring Objects

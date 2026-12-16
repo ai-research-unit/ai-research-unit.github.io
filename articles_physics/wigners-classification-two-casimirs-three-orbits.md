@@ -9,7 +9,7 @@ A relativistic particle is an irreducible unitary representation of the Poincar√
 
 This article sets out the orbit picture, states how the two Casimirs enter, and derives the labels. It states carefully what the Casimirs do and do not classify, because the standard sentence "the two Casimirs label the orbit" is only half true.
 
-The article assumes *$P$, $T$ and the Representation Labels* for the Casimirs' definition, *The Little Group of a Massive Particle: $\mathrm{SU}(2)$* and *The Little Group of a Null Momentum: $E(2)$* for the stabilisers, *The Null Cone: The Massless Boundary* for the cone, and *The Principal Series and the Complementary Series* for the Lorentz modules that appear as fibres.
+The article assumes *$P$, $T$ and the Representation Labels* for the Casimirs' definition, *The Little Group of a Massive Particle: $\mathrm{SU}(2)$* and *The Little Group of a Null Momentum: $E(2)$* for the stabilisers, *The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase* for the cone, and *The Principal Series and the Complementary Series* for the Lorentz modules that appear as fibres.
 
 ## The Orbits
 

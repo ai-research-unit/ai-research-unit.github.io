@@ -9,7 +9,7 @@ The sky is the sphere of light directions. A boost does not deform it: it moves 
 
 This article states the sky's geometry, derives the aberration formula from the block's congruence action, exhibits the boost as a one-parameter Möbius flow, computes the conformal factor, and takes the two limits.
 
-The article assumes *The Null Cone: The Massless Boundary* for the sky, *The $2\times2$ Matrix Model: Determinant and Trace, Two-to-One on the Group* for the spinor coordinates, *The Group of Unit-Norm Biquaternions* for the congruence action, and *Velocity Space as Hyperbolic Geometry in Biquaternionic Form* for the related hyperbolic picture on the other side of the correspondence.
+The article assumes *The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase* for the sky, *The $2\times2$ Matrix Model: Determinant and Trace, Two-to-One on the Group* for the spinor coordinates, *The Group of Unit-Norm Biquaternions* for the congruence action, and *Velocity Space as Hyperbolic Geometry in Biquaternionic Form* for the related hyperbolic picture on the other side of the correspondence.
 
 ## The Sky
 
@@ -267,5 +267,5 @@ The sky is the sphere of null directions, coordinatised by $z=\cot(\theta/2)e^{i
 - R. Penrose and W. Rindler, *Spinors and Space-Time*, Vol. 1, Cambridge University Press, 1984 — the sky as $\mathbb{CP}^{1}$ and the Möbius action of the Lorentz group.
 - C. W. Misner, K. S. Thorne and J. A. Wheeler, *Gravitation*, Freeman, 1973, §6.6 — the aberration formula and the conformal rescaling of the sky.
 - W. Pauli, *Theory of Relativity*, Pergamon, 1958, §21 and its appendix — aberration, stellar and terrestrial, with the historical references.
-- *The Null Cone: The Massless Boundary* — the sky and its relation to the cone.
+- *The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase* — the sky and its relation to the cone.
 - *Velocity Space as Hyperbolic Geometry in Biquaternionic Form* — the boost's action on the other space of directions.

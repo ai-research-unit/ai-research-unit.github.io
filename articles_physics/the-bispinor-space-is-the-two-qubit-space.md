@@ -33,7 +33,7 @@ $$
 
 and the two actions together generate $\mathbb{B}\otimes\mathbb{B}_{\mathrm{op}}$, of complex dimension sixteen. With $\mathbb{B}_{\mathrm{op}}\cong\mathbb{B}$ this is $M_{2}\otimes M_{2}\cong M_{4}$, which is the whole endomorphism algebra of the four-dimensional complex space $\mathbb{B}$.
 
-**The identification.** $\mathbb{B}\cong S\otimes\bar S$ as a bimodule: the left action on the first factor, the right action on the second. The two factors are the two *indices*, and the identification of the bispinor space with a tensor product is the statement that the two actions are independent. This is the two-index family stated in the tensor-power section of [Quantum Gates and Circuits in Biquaternionic Form](quantum-gates-and-circuits-in-biquaternionic-form.html), read here as a statement about subsystems.
+**The identification.** $\mathbb{B}\cong S\otimes\bar S$ as a bimodule: the left action on the first factor, the right action on the second. The two factors are the two *indices*, and the identification of the bispinor space with a tensor product is the statement that the two actions are independent. This is the two-index family stated in [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), read here as a statement about subsystems.
 
 **The exchange.** The transposition of the two indices is the flip $S\otimes\bar S\to\bar S\otimes S$. On the algebra $M_{2}\otimes M_{2}$ it is the exchange automorphism $a\otimes b\mapsto b\otimes a$, which is inner, implemented by the swap operator. It maps the left family onto the right family and back, and it is the algebraic form of exchanging the two subsystems.
 

@@ -150,4 +150,4 @@ Frame-dependent entanglement is a statement about the trace. The frame supplies 
 - *The Wigner Angle of Two Boosts* — the Wigner angle, its axis and the two readings
 - *Bures Isometries of the Bloch Ball: Rotations, the Slice and the Conformal Boundary* — the polar split and $\tilde R$ as the Bures isometry
 - *Impurity in a Boosted Frame: The Invariant and the Read Value* — the trace condition, the projection and the read impurity
-- *Frame-Dependent Entanglement and Relativistic Quantum Information in Biquaternionic Form* — the corpus's treatment of the boosted pair
+- *The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence* — the corpus's treatment of the boosted pair

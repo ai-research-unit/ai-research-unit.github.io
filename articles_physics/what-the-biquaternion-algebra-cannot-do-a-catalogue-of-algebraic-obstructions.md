@@ -73,7 +73,7 @@ so the solutions are exactly $0$ and $e_t$. A direct sum decomposition would nee
 
 **Consequence.** The global phase and the overall scale of the state carry no information in this framework. The relevant symmetry group on states is the projective group $PGL(2,\mathbb{C})$, or $SO(3)$ on the Bloch sphere after restriction to unitaries, and the centre is not represented.
 
-**Remedy.** None is needed, and none is possible: the unobservability of the global phase is a physical requirement, not a defect, and the companion article *The Bloch Ball as the Normalised Slice of the Future Light Cone* uses exactly this fact when it identifies states with lines. The obstruction is recorded to make precise *why* the phase is unobservable: it is central.
+**Remedy.** None is needed, and none is possible: the unobservability of the global phase is a physical requirement, not a defect, and the companion article *States, Observables and the Born Weight* uses exactly this fact when it identifies states with lines. The obstruction is recorded to make precise *why* the phase is unobservable: it is central.
 
 ### O4. The algebra cannot determine its own parameters
 

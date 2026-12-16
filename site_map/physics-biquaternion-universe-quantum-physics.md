@@ -12,15 +12,15 @@
 
 <a href="../articles_physics/the-lorentz-group-on-the-bloch-ball.html">The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics</a>
 
-<a href="../articles_physics/bures-isometries-of-the-bloch-ball.html">Bures Isometries of the Bloch Ball: Rotations, the Slice and the Conformal Boundary</a>
+<a href="../articles_physics/the-fubini-study-geometry-and-the-biquaternion-norm.html">The Fubini–Study Geometry and the Biquaternion Norm</a>
 
-<a href="../articles_physics/the-generalized-bloch-ball-for-spin-1-in-the-biquaternion-framework.html">The Generalized Bloch Ball for Spin 1 in the Biquaternion Framework</a>
+<a href="../articles_physics/bures-isometries-of-the-bloch-ball.html">Bures Isometries of the Bloch Ball: Rotations, the Slice and the Conformal Boundary</a>
 
 <a href="../articles_physics/the-qutrit-problem-three-level-systems-outside-the-biquaternion-algebra.html">The Qutrit Problem: Three-Level Systems Outside the Biquaternion Algebra</a>
 
-<a href="../articles_physics/the-exceptional-point-of-a-boosted-state.html">The Exceptional Point of a Boosted State</a>
+<a href="../articles_physics/the-generalized-bloch-ball-for-spin-1-in-the-biquaternion-framework.html">The Generalized Bloch Ball for Spin 1 in the Biquaternion Framework</a>
 
-<a href="../articles_physics/the-fubini-study-geometry-and-the-biquaternion-norm.html">The Fubini–Study Geometry and the Biquaternion Norm</a>
+<a href="../articles_physics/the-exceptional-point-of-a-boosted-state.html">The Exceptional Point of a Boosted State</a>
 
 <a href="../articles_physics/the-berry-phase-and-geometric-phases-in-biquaternionic-form.html">The Berry Phase and Geometric Phases in Biquaternionic Form</a>
 
@@ -30,6 +30,14 @@
 
 <a href="../articles_physics/quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier.html">Quantum Physics in the Biquaternion Framework: The Operational Core and the Frontier</a>
 
+<a href="../articles_physics/von-neumann-entropy-and-the-biquaternion-norm.html">Von Neumann Entropy and the Biquaternion Norm</a>
+
+<a href="../articles_physics/quantum-channels-and-the-reversible-irreversible-dichotomy.html">Quantum Channels and the Reversible/Irreversible Dichotomy</a>
+
+<a href="../articles_physics/covariant-qubit-channels.html">Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank</a>
+
+<a href="../articles_physics/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework.html">Quantum Relative Entropy and Data Processing in the Biquaternion Framework</a>
+
 <a href="../articles_physics/povms-and-the-positive-cone-in-biquaternionic-form.html">POVMs and the Positive Cone in Biquaternionic Form</a>
 
 <a href="../articles_physics/effect-algebras-orthomodular-lattices-and-glesons-theorem-in-biquaternionic-form.html">Effect Algebras, Orthomodular Lattices and Gleason's Theorem in Biquaternionic Form</a>
@@ -37,14 +45,6 @@
 <a href="../articles_physics/the-polar-decomposition-of-a-kraus-operator-effect-backaction-and-the-measurement-boundary.html">The Polar Decomposition of a Kraus Operator: Effect, Backaction and the Measurement Boundary</a>
 
 <a href="../articles_physics/decoherence-as-idempotent-projection.html">Decoherence as Idempotent Projection</a>
-
-<a href="../articles_physics/von-neumann-entropy-and-the-biquaternion-norm.html">Von Neumann Entropy and the Biquaternion Norm</a>
-
-<a href="../articles_physics/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework.html">Quantum Relative Entropy and Data Processing in the Biquaternion Framework</a>
-
-<a href="../articles_physics/quantum-channels-and-the-reversible-irreversible-dichotomy.html">Quantum Channels and the Reversible/Irreversible Dichotomy</a>
-
-<a href="../articles_physics/covariant-qubit-channels.html">Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank</a>
 
 ### Multi-Qubit Biquaternion Universe Quantum Physics
 
@@ -61,8 +61,6 @@
 <a href="../articles_physics/entangled-subsystems-in-the-biquaternion-framework.html">Entangled Subsystems in the Biquaternion Framework</a>
 
 <a href="../articles_physics/atoms-before-qubits-the-multi-qubit-register.html">Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register</a>
-
-<a href="../articles_physics/the-modes-are-the-factors-of-a-multi-qubit-register.html">The Modes Are the Factors: A Fermion Field as a Multi-Qubit Register</a>
 
 <a href="../articles_physics/entropy-inequalities-subadditivity-monogamy-and-the-cut-bound-in-biquaternionic-form.html">Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound in Biquaternionic Form</a>
 
@@ -90,8 +88,6 @@
 
 <a href="../articles_physics/temperature-as-a-period-and-thermal-time-in-biquaternionic-form.html">Temperature as a Period and Thermal Time in Biquaternionic Form</a>
 
-<a href="../articles_physics/the-lyapunov-exponent-and-information-loss-in-the-biquaternion-framework.html">The Lyapunov Exponent and Information Loss in the Biquaternion Framework</a>
-
 <a href="../articles_physics/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form.html">Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form</a>
 
 <a href="../articles_physics/maxwells-demon-and-the-informational-sector-in-biquaternionic-form.html">Maxwell's Demon and the Informational Sector in Biquaternionic Form</a>
@@ -106,6 +102,8 @@
 
 <a href="../articles_physics/codes-rate-capacity-and-the-asymptotic-picture-in-biquaternionic-form.html">Codes: Rate, Capacity and the Asymptotic Picture in Biquaternionic Form</a>
 
+<a href="../articles_physics/the-lyapunov-exponent-and-information-loss-in-the-biquaternion-framework.html">The Lyapunov Exponent and Information Loss in the Biquaternion Framework</a>
+
 ### Contextuality, Bell Inequalities and the Quantum–Classical Divide
 
 <a href="../articles_physics/contextuality-and-the-kochen-specker-theorem-in-biquaternionic-form.html">Contextuality and the Kochen–Specker Theorem in Biquaternionic Form</a>
@@ -114,8 +112,8 @@
 
 <a href="../articles_physics/mutually-unbiased-bases-and-the-kochen-specker-obstruction.html">Mutually Unbiased Bases and the Kochen–Specker Obstruction</a>
 
-<a href="../articles_physics/the-bell-inequality-for-continuous-variables-in-biquaternionic-form.html">The Bell Inequality for Continuous Variables in Biquaternionic Form</a>
-
 <a href="../articles_physics/operator-correlation-bounds-and-the-bell-inequality.html">Operator Correlation Bounds and the Bell Inequality</a>
+
+<a href="../articles_physics/the-bell-inequality-for-continuous-variables-in-biquaternionic-form.html">The Bell Inequality for Continuous Variables in Biquaternionic Form</a>
 
 <a href="../articles_physics/the-quantum-classical-divide-in-the-biquaternion-framework.html">The Quantum–Classical Divide in the Biquaternion Framework</a>

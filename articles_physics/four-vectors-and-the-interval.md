@@ -5,7 +5,7 @@
 
 ## Introduction
 
-This entry reads the second article of the fourth section of the category: the material sector as the home of the four-vector. The sector is the anti-Hermitian half of the algebra, four real dimensions, and it is the only part of the algebra in which the order of events is written. The entry states what the algebra supplies to a four-vector, what it refuses, and which of the standard relativistic statements are theorems rather than conventions.
+This entry reads the second article of the first section of the category: the material sector as the home of the four-vector. The sector is the anti-Hermitian half of the algebra, four real dimensions, and it is the only part of the algebra in which the order of events is written. The entry states what the algebra supplies to a four-vector, what it refuses, and which of the standard relativistic statements are theorems rather than conventions.
 
 $$
 \mathbb{B}_{\Phi}=\{\tilde Q\in\mathbb{B}:\tilde Q^{*}=-\tilde Q\},
