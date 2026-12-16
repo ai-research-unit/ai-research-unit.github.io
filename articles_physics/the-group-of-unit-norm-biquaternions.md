@@ -80,7 +80,7 @@ $$
 
 and the pair is unique. The Hermitian factor is a positive Hermitian matrix of determinant one; the unitary factor is a $*$-unitary biquaternion of determinant one, which is to say a unitary $2\times2$ matrix of determinant one.
 
-Three facts about this description are needed later, and each is proved in *The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation*.
+Three facts about this description are needed later; their proofs belong to the corpus article *The Cartan Decomposition: Every Lorentz Transformation as a Boost and a Rotation* and are not repeated here.
 
 - The Hermitian factor is a pure boost: it is $\tilde U_{\mathrm b}=\exp(i\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b})$.
 - The unitary factor is a pure rotation: it is $\tilde u_{\mathrm r}=\exp(\tfrac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r})$.

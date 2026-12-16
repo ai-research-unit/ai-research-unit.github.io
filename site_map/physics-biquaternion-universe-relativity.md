@@ -22,9 +22,9 @@
 
 <a href="../articles_physics/velocity-space-as-hyperbolic-geometry-in-biquaternionic-form.html">Velocity Space as Hyperbolic Geometry in Biquaternionic Form</a>
 
-<a href="../articles_physics/aberration-and-the-sky-the-boost-as-a-mobius-flow.html">Aberration and the Sky: The Boost as a Möbius Flow</a>
-
 <a href="../articles_physics/the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase.html">The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase</a>
+
+<a href="../articles_physics/aberration-and-the-sky-the-boost-as-a-mobius-flow.html">Aberration and the Sky: The Boost as a Möbius Flow</a>
 
 #### The observer's measurements
 
@@ -72,7 +72,7 @@
 
 ### The Lorentz Transformation on the Informational Sector
 
-#### The action on the ball
+#### The Wigner rotation and the informational reading
 
 <a href="../articles_physics/the-wigner-rotation-in-a-single-state-and-in-a-traced-pair.html">The Wigner Rotation in a Single State and in a Traced Pair</a>
 
