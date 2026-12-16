@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mutually Unbiased Bases and the Kochen–Specker Obstruction (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In there are at most pairwise mutually unbiased orthonormal bases, a complete set of exists when is a prime power by the Weyl–Heisenberg…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="mutually-unbiased-bases-and-the-kochenspecker-obstruction-simplified"><strong>Mutually Unbiased Bases and the Kochen–Specker Obstruction (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/mutually-unbiased-bases-and-the-kochen-specker-obstruction.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> In $\mathbb C^d$ there are at most $d+1$ pairwise mutually unbiased orthonormal bases, a complete set of $d+1$ exists when $d$ is a prime power by the Weyl–Heisenberg construction, and the projection lattice $P(\mathbb C^d)$ admits a $\{0,1\}$-valued additive state in dimension $2$ but none in dimension $d\ge3$ (by Gleason's theorem).</p>
+<h2 id="symbols">Symbols</h2>
+<ul>
+<li>$H=\mathbb C^d$: finite-dimensional complex Hilbert space, $d\ge2$.</li>
+<li>$P(H)$: projection lattice; $P_i=\lvert e_i\rangle\langle e_i\rvert$: rank-one projection.</li>
+<li>$B=\{e_1,\dots,e_d\}$, $C=\{f_1,\dots,f_d\}$: orthonormal bases.</li>
+<li>$v:P(\mathbb C^d)\to\{0,1\}$: sharp state; $\rho$: density matrix; $\operatorname{tr}$: matrix trace.</li>
+</ul>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-mutually-unbiased-bases-and-the-math17-bound">1. Mutually unbiased bases and the $d+1$ bound</h3>
+<p>Two orthonormal bases $B=\{e_1,\dots,e_d\}$ and $C=\{f_1,\dots,f_d\}$ are mutually unbiased if</p>
+<p>$$
+\lvert\langle e_i,f_j\rangle\rvert^2=\frac1d
+\qquad\text{for all }i,j,
+$$</p>
+<p>equivalently $\operatorname{tr}(P_iQ_j)=1/d$ for the rank-one projections $P_i=\lvert e_i\rangle\langle e_i\rvert$ and $Q_j=\lvert f_j\rangle\langle f_j\rvert$. A pairwise mutually unbiased family of $m$ bases is a MUB family; $d+1$ bases form a complete set.</p>
+<p><strong>Theorem.</strong> If $B_1,\dots,B_m$ are pairwise mutually unbiased, then $m\le d+1$.</p>
+<p>For each basis $B_b$ and each $i$, put</p>
+<p>$$
+A_{b,i}=P_{b,i}-\frac{I}{d}.
+$$</p>
+<p>Each $A_{b,i}$ is Hermitian traceless, $\sum_i A_{b,i}=0$, and the $d$ operators span a space $V_b$ of dimension $d-1$. For $b\ne c$,</p>
+<p>$$
+\operatorname{tr}(A_{b,i}A_{c,j})
+=\operatorname{tr}(P_{b,i}P_{c,j})-\frac1d-\frac1d+\frac1d
+=\frac1d-\frac1d=0.
+$$</p>
+<p>The real vector space of traceless Hermitian $d\times d$ matrices has dimension $d^2-1$, and the $V_b$ are pairwise orthogonal, so</p>
+<p>$$
+m(d-1)=\sum_{b=1}^m\dim V_b\le d^2-1=(d-1)(d+1),
+$$</p>
+<p>hence $m\le d+1$. For $d=2$ the three eigenbases of the Pauli matrices $\sigma_x,\sigma_y,\sigma_z$ attain the bound $d+1=3$.</p>
+<h3 id="2-existence-for-prime-powers">2. Existence for prime powers</h3>
+<p>If $d=p^k$ is a prime power, there exists a complete set of $d+1$ mutually unbiased bases in $\mathbb C^d$. The construction identifies the standard basis with the additive group of $\mathbb F_d$, uses an additive character $\psi:\mathbb F_d\to\mathbb C^\times$ and the Weyl operators</p>
+<p>$$
+X_a\lvert b\rangle=\lvert b+a\rangle,\qquad
+Z_c\lvert b\rangle=\psi(cb)\lvert b\rangle,\qquad
+T_{a,c}=X_aZ_c,
+$$</p>
+<p>which satisfy $Z_cX_a=\psi(ca)X_aZ_c$ and form an orthogonal basis of $M_d(\mathbb C)$ with $\operatorname{tr}(T_{a,c}^*T_{a',c'})=d\,\delta_{aa'}\delta_{cc'}$ for $(a,c)\ne(a',c')$. The $d+1$ lines of $\mathbb F_d^2$ give $d+1$ commuting families and their common eigenbases are pairwise mutually unbiased, with all cross overlaps equal to $1/d$.</p>
+<p>For a composite dimension the exact maximal number is not settled in general. For $d=6$ the bound gives $m\le7$, and both the existence of a complete set of seven bases and the exact maximum are open; for prime powers the construction gives the value $d+1$.</p>
+<h3 id="3-sharp-states-on-the-projection-lattice">3. Sharp states on the projection lattice</h3>
+<p>A <strong>sharp state</strong> on $P(\mathbb C^d)$ is a function $v:P(\mathbb C^d)\to\{0,1\}$ such that</p>
+<ol>
+<li>$v(I)=1$;</li>
+<li>whenever $P_1,\dots,P_r$ are pairwise orthogonal projections with $P_1+\dots+P_r=I$, one has $v(P_1)+\dots+v(P_r)=1$.</li>
+</ol>
+<p>For every orthonormal basis, the rank-one projections form an orthogonal decomposition of $I$, so a sharp state selects exactly one vector in each basis.</p>
+<p><strong>Dimension 2.</strong> On $P(\mathbb C^2)$ a sharp state exists. Identifying a ray with its Bloch vector $b(u)\in S^2$ and orthogonal rays with antipodal points, define $f:S^2\to\{0,1\}$ by $f(b)=1$ when $b_3&gt;0$ and $f(b)=0$ when $b_3&lt;0$, extending on the equator by the first nonzero coordinate among $(b_1,b_2)$; then $f(-b)=1-f(b)$, and every orthogonal decomposition of $I$ has at most two nonzero complementary rank-one terms, so additivity holds.</p>
+<p><strong>Dimension at least 3.</strong> For every $d\ge3$, $P(\mathbb C^d)$ has no sharp state. If $v$ were one, Gleason's theorem (proved in <em>Effect Algebras and Orthomodular Lattices</em>) would give a density matrix $\rho$ with $v(P)=\operatorname{tr}(\rho P)$ for every projection. If $\rho$ has rank at least two, take two orthonormal eigenvectors $e_1,e_2$ with positive eigenvalues $\lambda_1,\lambda_2$ and let $P$ be the rank-one projection onto $(e_1+e_2)/\sqrt2$; then</p>
+<p>$$
+\operatorname{tr}(\rho P)=\frac{\lambda_1+\lambda_2}{2}\in(0,1).
+$$</p>
+<p>If $\rho$ has rank one, $\rho=\lvert\psi\rangle\langle\psi\rvert$, choose a unit vector $\varphi$ orthogonal to $\psi$; the projection onto $(\psi+\varphi)/\sqrt2$ has trace $\frac12$. In either case $v(P)\notin\{0,1\}$, a contradiction.</p>
+<h3 id="4-relation-between-the-two-statements">4. Relation between the two statements</h3>
+<p>A complete set of $d+1$ mutually unbiased bases gives $d+1$ maximal Boolean blocks of $P(\mathbb C^d)$, each a family of $d$ orthogonal rank-one projections summing to $I$. A sharp state would select exactly one projection in each block, and overlaps between different blocks are all $1/d$. The obstruction is stronger and independent of the existence of a complete set: no sharp state exists on the full projection lattice for any $d\ge3$, while the MUB bound $d+1$ bounds the number of orthogonal maximal Boolean blocks.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Two orthonormal bases of $\mathbb C^d$ are mutually unbiased when all cross overlaps have squared modulus $1/d$, equivalently $\operatorname{tr}(P_iQ_j)=1/d$.</li>
+<li>Pairwise mutually unbiased bases satisfy $m\le d+1$, from the dimension count $m(d-1)\le d^2-1$ of pairwise orthogonal subspaces of traceless Hermitian matrices.</li>
+<li>A complete set of $d+1$ mutually unbiased bases exists when $d$ is a prime power by the Weyl–Heisenberg construction; for $d=6$ the bound is $m\le7$, but existence of seven and the exact maximum are open.</li>
+<li>A sharp state is a $\{0,1\}$-valued additive assignment on the projection lattice; one exists for $d=2$ and none exists for $d\ge3$, the latter by Gleason's theorem.</li>
+<li>Both statements are pure finite-dimensional linear algebra requiring no physical interpretation, and the sharp-state obstruction does not depend on the existence of a complete set of mutually unbiased bases.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The projection lattice of $\mathbb C^d$ has at most $d+1$ mutually unbiased bases, a complete set for prime-power $d$, and a $\{0,1\}$-valued additive state only in dimension $2$ and never for $d\ge3$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The introductory pointer to <em>Effect Algebras and Orthomodular Lattices</em>; the full Weyl–Heisenberg construction with the character trace calculation; the proof that the $d+1$ line eigenbases are mutually unbiased; the Bloch-sphere equator details of the $d=2$ sharp state; the relation-with-other-articles discussion; the summary of notation and further reading. Kept: the definitions and displayed bounds, the $d=2$ Pauli example, the prime-power result, the $d=6$ open case with $m\le7$, the sharp-state axioms, the $d=2$ existence and $d\ge3$ obstruction with the $\frac{\lambda_1+\lambda_2}{2}$ and $\frac12$ checks, and the independence qualification.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
