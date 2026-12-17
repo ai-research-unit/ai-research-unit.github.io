@@ -140,7 +140,7 @@ $$</p>
 <h3 id="step-2-the-hamiltonian-biquaternion">Step 2: The Hamiltonian (Biquaternion)</h3>
 <p>The spin observable along $z$ is $\tilde{S}_{\Psi,z} =\frac{1}{4\pi}\,i \vec e_z$. The Hamiltonian is therefore the Hermitian element of $\mathbb{B}_{\Psi}$</p>
 <p>$$
-\tilde H_\Psi = -\gamma B_0 \tilde{S}_{\Psi,z} = -\frac{f_{\mathrm{frq},L}}{2}\,i \vec e_z,
+\tilde H_{\Psi,\mathrm{ham}} = -\gamma B_0 \tilde{S}_{\Psi,z} = -\frac{f_{\mathrm{frq},L}}{2}\,i \vec e_z,
 $$</p>
 <p>with $\omega_L = \gamma B_0$.</p>
 <h3 id="step-3-the-evolution-biquaternion">Step 3: The Evolution (Biquaternion)</h3>
@@ -183,10 +183,10 @@ $$</p>
 <h2 id="what-the-biquaternion-solution-illustrates">What the Biquaternion Solution Illustrates</h2>
 <ol>
 <li>
-<p>The Hamiltonian is a Hermitian element of $\mathbb{B}_{\Psi}$. The observable $\tilde{S}_{\Psi,z} =\frac{1}{4\pi}i \vec e_z$ is an element of $\mathbb{B}_{\Psi}$, and the Hamiltonian $\tilde H_\Psi = -\gamma B_0 \tilde{S}_{\Psi,z}$ inherits this property. The Hamiltonian is a Hermitian element of the same subspace as the observables and the states.</p>
+<p>The Hamiltonian is a Hermitian element of $\mathbb{B}_{\Psi}$. The observable $\tilde{S}_{\Psi,z} =\frac{1}{4\pi}i \vec e_z$ is an element of $\mathbb{B}_{\Psi}$, and the Hamiltonian $\tilde H_{\Psi,\mathrm{ham}} = -\gamma B_0 \tilde{S}_{\Psi,z}$ inherits this property. The Hamiltonian is a Hermitian element of the same subspace as the observables and the states.</p>
 </li>
 <li>
-<p>The evolution operator is a unit-norm biquaternion. The exponential $\tilde{U}(r'_t) = \exp(-i\theta_{\mathrm{evo}}\sigma_3/2)$ is a unit-norm element of $\mathbb{B}$, lying in the real quaternion subspace $\mathbb{H}_\mathbb{B}$ for this particular Hamiltonian (because $\tilde H_\Psi$ is proportional to $i \vec e_z$, and the exponential of $\vec e_z$ is a real quaternion). The evolution is a rotor in the sense of geometric algebra.</p>
+<p>The evolution operator is a unit-norm biquaternion. The exponential $\tilde{U}(r'_t) = \exp(-i\theta_{\mathrm{evo}}\sigma_3/2)$ is a unit-norm element of $\mathbb{B}$, lying in the real quaternion subspace $\mathbb{H}_\mathbb{B}$ for this particular Hamiltonian (because $\tilde H_{\Psi,\mathrm{ham}}$ is proportional to $i \vec e_z$, and the exponential of $\vec e_z$ is a real quaternion). The evolution is a rotor in the sense of geometric algebra.</p>
 </li>
 </ol>
 <p>The angle is $\theta_{\mathrm{evo}}=-\omega_L r'_t$. It is real because a real frequency and a real interval form it, and it is dimensionless because a frequency times a length is a number. The minus sign records the sign of the Hamiltonian, $-\frac{f_{\mathrm{frq},L}}{2}i\vec e_z$; the generator $\sigma_3/2$ is dimensionless, so it adds no dimension to the exponent.</p>
@@ -254,7 +254,7 @@ $$</p>
 <h2 id="summary">Summary</h2>
 <p>We have solved a second exercise in quantum physics — the Larmor precession of a spin in a magnetic field — in two parallel presentations.</p>
 <p>In the standard formulation, the solution proceeds through ket vectors, Pauli matrices, the Hamiltonian, the evolution operator, and the expectation value, giving $\langle  S_x\rangle(r'_t) =\frac{1}{4\pi}\cos(\omega_L r'_t)$.</p>
-<p>In the biquaternion formulation, the solution proceeds through the idempotent $\tilde\Pi_{\mathrm{id},x}$, the Hermitian Hamiltonian $\tilde H_\Psi$, the unit-norm evolution biquaternion $\tilde{U}(r'_t)$, the evolved state $\tilde{Ϛ}_{\Psi}(r'_t)$, and the pairing formula, giving the same result.</p>
+<p>In the biquaternion formulation, the solution proceeds through the idempotent $\tilde\Pi_{\mathrm{id},x}$, the Hermitian Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}$, the unit-norm evolution biquaternion $\tilde{U}(r'_t)$, the evolved state $\tilde{Ϛ}_{\Psi}(r'_t)$, and the pairing formula, giving the same result.</p>
 <p>The two formulations agree, as they must. The biquaternion formulation makes explicit the algebraic structure of the evolution: the Hamiltonian is a Hermitian element of $\mathbb{B}_{\Psi}$, the evolution operator is a unit-norm biquaternion, the evolved state is the rotor conjugate of the initial state, and the expectation value is the normalised Hermitian form, read through the trace.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -306,7 +306,7 @@ $$</p>
 <td>Spin observable along $x$</td>
 </tr>
 <tr>
-<td>$\tilde H_\Psi = -\frac{f_{\mathrm{frq},L}}{2} i\vec e_z$</td>
+<td>$\tilde H_{\Psi,\mathrm{ham}} = -\frac{f_{\mathrm{frq},L}}{2} i\vec e_z$</td>
 <td>Hamiltonian</td>
 </tr>
 <tr>

@@ -134,20 +134,20 @@ The Hermitian elements span $\mathbb B$ over $\mathbb C$: every $X\in\mathbb B$ 
 <p>Conversely, if $Z=\pm i e_t$ is central, then for Hermitian $H$, $(ZH)^{*}=HZ^{*}=-HZ=-ZH$ because $Z$ is central. Thus $ZH$ is anti-Hermitian and $\exp(tZH)$ is $*$-unitary for every $t$; the norm is preserved for every $H$ and every state. $\square$</p>
 <p><strong>What the theorem says in one sentence.</strong> A uniform norm-preserving first-order dynamics on the biquaternion algebra has no choice of unit but the centre, and the centre is the complex line $\mathbb C e_t$.</p>
 <h2 id="the-non-central-counterexample">The Non-Central Counterexample</h2>
-<p>The hypothesis "for every Hermitian generator" is load-bearing. Let $Z=\vec e_z$, which is a non-central root of $-e_t$ since $\vec e_z^{\,2}=-e_t$, and take the Hermitian element $\tilde H_\Psi=i\vec e_x$. The generator is
+<p>The hypothesis "for every Hermitian generator" is load-bearing. Let $Z=\vec e_z$, which is a non-central root of $-e_t$ since $\vec e_z^{\,2}=-e_t$, and take the Hermitian element $\tilde H_{\Psi,\mathrm{ham}}=i\vec e_x$. The generator is
 $$
-\tilde H_\Psi Z=(i\vec e_x)\vec e_z=i(\vec e_x\vec e_z)=-i\vec e_y.
+\tilde H_{\Psi,\mathrm{ham}} Z=(i\vec e_x)\vec e_z=i(\vec e_x\vec e_z)=-i\vec e_y.
 $$
 Now $(-i\vec e_y)^{*}=i(-\vec e_y)=-i\vec e_y$, so the generator is <strong>Hermitian</strong>, not anti-Hermitian. Its exponential $\exp(t(-i\vec e_y))$ has the eigenvalues $e^{\pm t}$ and does not preserve the Hermitian norm; the norm of a vector in the growing eigenline increases. The non-central root $\vec e_z$ therefore works, if at all, only for the Hermitian elements that commute with it, and it fails for the complementary ones. The same argument applies to any pure unit quaternion $\vec n$ and any Hermitian element with a component perpendicular to $\vec n$.</p>
 <p>If one restricts the allowed generators to the commutant of a chosen non-central $\vec n$, a subtheory can be built in which $\vec n$ plays the role of a complex structure. That subtheory is not uniform over the full Hermitian sector, and it breaks the rotational symmetry of $\mathbb B_\Psi$. The framework's own choice is the uniform one: accept the centre and read $\mathbb B$ as an algebra of operators over $\mathbb C$.</p>
 <h2 id="the-unitary-group-the-flow-and-the-matrix-image">The Unitary Group, the Flow and the Matrix Image</h2>
-<p>For a fixed Hermitian Hamiltonian $\tilde H_\Psi$, the exponential
+<p>For a fixed Hermitian Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}$, the exponential
 $$
-U(t)=\exp\bigl(it\tilde H_\Psi\bigr)
+U(t)=\exp\bigl(it\tilde H_{\Psi,\mathrm{ham}}\bigr)
 $$
 is $*$-unitary for every real $t$, and its infinitesimal action on the algebra is the inner derivation
 $$
-\frac{d}{dt}\Bigl|_{0}U(t)\tilde Q U(t)^{*}=i\bigl[\tilde H_\Psi,\tilde Q\bigr].
+\frac{d}{dt}\Bigl|_{0}U(t)\tilde Q U(t)^{*}=i\bigl[\tilde H_{\Psi,\mathrm{ham}},\tilde Q\bigr].
 $$
 In the $\mathsf M_2(\mathbb C)$ image this is the ordinary Schrödinger evolution. The group of all $*$-unitary elements is $\mathrm U(2)$; every element of $\mathrm U(2)$ is $\exp(iH)$ for some Hermitian $H$, so the exponential of Hermitian generators fills the compact group. The central phase $e^{i\varphi}$ acts trivially on states, because $\operatorname{Ad}_{e^{i\varphi}e_t}$ is the identity conjugation; the physical group is $\mathrm U(2)/\mathrm U(1)\cong\mathrm{SO}(3)$ acting on the Bloch ball by rotations.</p>
 <p>The Hermitian norm is the norm of the <strong>algebra</strong>, not directly the norm of a state: on a state $\tilde\varrho_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ it takes the value $\tfrac14(1+\lvert\vec s_\Psi\rvert^{2})$, which varies across the Bloch ball. The state's normalisation is the scalar condition $2\,\mathrm{Sc}(\tilde\varrho_\Psi)=1$, and the probability weight is $2\,\mathrm{Sc}(\tilde\varrho_\Psi\tilde E_\Psi)$ as in <a href="the-born-rule-from-the-hermitian-form-derivation-and-comparison.html">The Born Rule from the Hermitian Form — Derivation and Comparison</a>. Norm preservation of the evolution means that $U$ is $*$-unitary and that the conjugation leaves the Hermitian form on the algebra invariant; it is not a claim that the scalar normalisation of an arbitrary element is preserved by the element itself.</p>

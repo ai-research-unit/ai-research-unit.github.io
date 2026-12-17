@@ -84,7 +84,7 @@ $$</p>
 <p>realising the observables on a Hilbert space (the Fock space of the mode expansion) with bosonic or fermionic statistics. In the finite-dimensional sector the algebra of a qubit is $\mathbb{B}_{\Psi}$; its observables satisfy the Pauli commutation relations, the reversible flow is the $*$-unitary congruence, and the state is a positive functional on the algebra. Entropy, relative entropy and the Gibbs state are functionals of the state on the promoted algebra; they are not produced by the promotion.</p>
 <p><strong>Status.</strong> The promotion is standard canonical quantisation as the Generic Model states it; the finite-dimensional identification $\mathbb{B}\cong M_2(\mathbb{C})$ is the framework's. The article states the boundary and makes no new prediction.</p>
 <h2 id="the-finite-dimensional-check">The Finite-Dimensional Check</h2>
-<p>For a single qubit the promotion's commutator is the Pauli algebra: $[\tilde\sigma_i,\tilde\sigma_j]=2i\varepsilon_{ijk}\tilde\sigma_k$ in the standard normalisation, with $\tilde\sigma_i=i\vec e_i$ represented by the Pauli matrices. The reversible flow is conjugation by $\tilde U=e^{-it\tilde H_{\Psi}}$; the state is $\tilde\rho_{\Psi}=\tfrac12(e_t+i\vec s\cdot\vec e)$; the entropy is $S=-2\,\mathrm{Sc}(\tilde\rho_{\Psi}\log\tilde\rho_{\Psi})$. The check is that the promoted algebra's irreducible two-dimensional representation is exactly the qubit sector.</p>
+<p>For a single qubit the promotion's commutator is the Pauli algebra: $[\tilde\sigma_i,\tilde\sigma_j]=2i\varepsilon_{ijk}\tilde\sigma_k$ in the standard normalisation, with $\tilde\sigma_i=i\vec e_i$ represented by the Pauli matrices. The reversible flow is conjugation by $\tilde U=e^{-it\tilde H_{\Psi,\mathrm{ham}}}$; the state is $\tilde\rho_{\Psi}=\tfrac12(e_t+i\vec s\cdot\vec e)$; the entropy is $S=-2\,\mathrm{Sc}(\tilde\rho_{\Psi}\log\tilde\rho_{\Psi})$. The check is that the promoted algebra's irreducible two-dimensional representation is exactly the qubit sector.</p>
 <p><strong>What is checked and what is not.</strong> The check verifies the algebraic identities: the commutator closes on the three Pauli directions with structure constants $2\varepsilon_{ijk}$, the unitary congruence preserves the trace and the spectrum of the state, and the entropy is a function of the two eigenvalues. It does not construct the field-theoretic Fock space from the qubit, nor the qubit from the field; that construction is the promotion declaration's, and the finite-dimensional factor is the framework's identification.</p>
 <h2 id="the-bracket-to-commutator-step-in-detail">The Bracket-to-Commutator Step in Detail</h2>
 <p><strong>The Peierls bracket.</strong> On the covariant phase space of a classical action the Peierls bracket is the invariant antisymmetric form determined by the action's causal propagator. It is a derivation in each argument, it satisfies the Jacobi identity, and it reduces to the canonical Poisson bracket in the Hamiltonian formulation. It is defined without a choice of time and without a Hilbert space.</p>
@@ -119,10 +119,10 @@ S(\tilde\rho_\Psi)=-\operatorname{Tr}(\tilde\rho_\Psi\log\tilde\rho_\Psi)
 =-\sum_{\pm}\tfrac12(1\pm\lvert\vec s\rvert)\log\tfrac12(1\pm\lvert\vec s\rvert)
 $$</p>
 <p>is zero on the pure boundary and maximal at the centre. It is a functional of the state and is not derived from the commutator.</p>
-<p><strong>The flow.</strong> The promoted Hamiltonian $\tilde H_\Psi$ generates</p>
+<p><strong>The flow.</strong> The promoted Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}$ generates</p>
 <p>$$
 \tilde\rho_\Psi(t)=\tilde U(t)\tilde\rho_\Psi(0)\tilde U(t)^{*},
-\qquad \tilde U(t)=e^{-it\tilde H_\Psi/\hbar}.
+\qquad \tilde U(t)=e^{-it\tilde H_{\Psi,\mathrm{ham}}/\hbar}.
 $$</p>
 <p>The unitary congruence preserves the spectrum and therefore the entropy. It moves the Bloch vector by a rotation; the length of the vector is a constant of the flow. The Heisenberg picture is the adjoint derivation $i\hbar\dot{\hat A}=[\hat A,\hat H_\Psi]$.</p>
 <h2 id="what-the-promotion-adds-and-what-it-does-not">What the Promotion Adds and What It Does Not</h2>
@@ -219,7 +219,7 @@ $$</p>
 <td>state on the finite-dimensional algebra</td>
 </tr>
 <tr>
-<td>$\tilde U=e^{-it\tilde H_{\Psi}}$</td>
+<td>$\tilde U=e^{-it\tilde H_{\Psi,\mathrm{ham}}}$</td>
 <td>unitary evolution</td>
 </tr>
 </tbody>

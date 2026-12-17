@@ -77,7 +77,7 @@
 
 <h2 id="introduction">Introduction</h2>
 <p>Information thermodynamics is the finite-dimensional accounting between entropy, work and measurement. Its two laws are Landauer's principle — erasing one bit costs at least $\beta^{-1}\ln2$ of work — and the Szilard/demon ledger, in which the work extracted by a feedback protocol is bounded by the information the record holds about the system. This article states the finite-dimensional quantum-information version on $\mathbb{B}_{\Psi}$; the companion Landauer and Maxwell articles state the material bridge in the biquaternion framework, and the Generic Model's thermodynamic section owns the field-level closure.</p>
-<p><strong>Statement.</strong> Let $\tilde H_{\Psi}$ be a finite-dimensional Hamiltonian and $\tilde\rho_\beta$ its Gibbs state. For a state $\tilde\rho$ with free energy $F(\tilde\rho)=2\,\mathrm{Sc}(\tilde\rho\tilde H_{\Psi})-\beta^{-1}S(\tilde\rho)$, the work extracted in a process ending in the Gibbs state is bounded by $W\le F(\tilde\rho)-F(\tilde\rho_\beta)$. Erasing a qubit in the maximally mixed state to a pure state costs $W_{\mathrm{erase}}\ge \beta^{-1}S(\tfrac12 e_t)=\beta^{-1}\ln2$. For a measurement record $X$ correlated with the system $S$, the work extractable by feedback is bounded by $W\le \beta^{-1}I(X:S)+\Delta F$.</p>
+<p><strong>Statement.</strong> Let $\tilde H_{\Psi,\mathrm{ham}}$ be a finite-dimensional Hamiltonian and $\tilde\rho_\beta$ its Gibbs state. For a state $\tilde\rho$ with free energy $F(\tilde\rho)=2\,\mathrm{Sc}(\tilde\rho\tilde H_{\Psi,\mathrm{ham}})-\beta^{-1}S(\tilde\rho)$, the work extracted in a process ending in the Gibbs state is bounded by $W\le F(\tilde\rho)-F(\tilde\rho_\beta)$. Erasing a qubit in the maximally mixed state to a pure state costs $W_{\mathrm{erase}}\ge \beta^{-1}S(\tfrac12 e_t)=\beta^{-1}\ln2$. For a measurement record $X$ correlated with the system $S$, the work extractable by feedback is bounded by $W\le \beta^{-1}I(X:S)+\Delta F$.</p>
 <p><strong>Status.</strong> Standard finite-dimensional quantum thermodynamics (Landauer, Szilard, Sagawa–Ueda information–work relation), transcribed. The biquaternion reading is the transcription of the trace and of the Gibbs state; the companion Landauer and Maxwell articles provide the material-bridge reading.</p>
 <h2 id="erasure-and-landauers-principle">Erasure and Landauer's Principle</h2>
 <p><strong>The finite-dimensional erasure map.</strong> Erasure resets a qubit to a fixed pure state, a CPTP map $\tilde\rho\mapsto\tfrac12(e_t\pm i\vec u)$. The map is not unitary on the system alone: the entropy $S(\tilde\rho)$ must go somewhere. Coupling to a bath at inverse temperature $\beta$ and demanding the total process be unitary and the bath return to Gibbs makes the work cost at least the free-energy difference, $W\ge \beta^{-1}S(\tilde\rho)-\beta^{-1}S(\text{final})$.</p>
@@ -92,18 +92,18 @@ $$</p>
 <p>with $I(X:S)$ the mutual information of the record and the system. If the record is erased and not reset, its own entropy cost balances the extracted work; if the record is retained, the memory's entropy is the price. The demon is an accountant, not an exception to the second law.</p>
 <p><strong>The demon in the framework.</strong> The companion <em>Maxwell's Demon and the Informational Sector</em> states the material reading: the demon's action is a measurement and a feedback operation, both channels in the sense of the channel article; the ledger is the mutual information between the record and the system. The companion <em>Landauer's Principle and the Material Informational Exchange</em> states the erasure side in biquaternionic form.</p>
 <h2 id="the-free-energy-bound-in-detail">The Free-Energy Bound in Detail</h2>
-<p>The finite-dimensional accounting rests on one inequality applied to the system, the bath and the memory together. Let the system start in $\tilde\rho$ and end in $\tilde\sigma$, let its Hamiltonian be $\tilde H_{\Psi}$, and let the bath be at inverse temperature $\beta$ with Gibbs state $\tilde\rho_\beta^{\mathrm{bath}}$. For a unitary process on system plus bath, the total entropy is conserved, while the entropy of the bath changes by at least the negative of the entropy change of the system:
+<p>The finite-dimensional accounting rests on one inequality applied to the system, the bath and the memory together. Let the system start in $\tilde\rho$ and end in $\tilde\sigma$, let its Hamiltonian be $\tilde H_{\Psi,\mathrm{ham}}$, and let the bath be at inverse temperature $\beta$ with Gibbs state $\tilde\rho_\beta^{\mathrm{bath}}$. For a unitary process on system plus bath, the total entropy is conserved, while the entropy of the bath changes by at least the negative of the entropy change of the system:
 $$
 \Delta S_{\mathrm{bath}}\ge -\bigl(S(\tilde\sigma)-S(\tilde\rho)\bigr).
 $$
 If the bath is large and returns to its reference state up to the absorbed heat, the heat delivered to it is $\beta^{-1}\Delta S_{\mathrm{bath}}$ at leading order, and the first law identifies the work supplied to the system with the energy change minus the heat:
 $$
 W_{\mathrm{cost}}
-\ge \bigl(\langle\tilde H_{\Psi}\rangle_{\tilde\sigma}-\langle\tilde H_{\Psi}\rangle_{\tilde\rho}\bigr)
+\ge \bigl(\langle\tilde H_{\Psi,\mathrm{ham}}\rangle_{\tilde\sigma}-\langle\tilde H_{\Psi,\mathrm{ham}}\rangle_{\tilde\rho}\bigr)
 -\beta^{-1}\bigl(S(\tilde\sigma)-S(\tilde\rho)\bigr)
 =F_\beta(\tilde\sigma)-F_\beta(\tilde\rho).
 $$
-The last equality is the definition $F_\beta(\tilde\rho)=\langle\tilde H_{\Psi}\rangle_{\tilde\rho}-\beta^{-1}S(\tilde\rho)$. The bound is tight in the quasistatic limit: a sequence of protocols that keeps the joint state close to equilibrium at each step approaches equality, while a finite-rate protocol produces extra entropy and raises the cost. The sign convention is important: $W_{\mathrm{cost}}$ is the work supplied to the system; if the system releases energy, the right-hand side may be negative and the inequality still holds.</p>
+The last equality is the definition $F_\beta(\tilde\rho)=\langle\tilde H_{\Psi,\mathrm{ham}}\rangle_{\tilde\rho}-\beta^{-1}S(\tilde\rho)$. The bound is tight in the quasistatic limit: a sequence of protocols that keeps the joint state close to equilibrium at each step approaches equality, while a finite-rate protocol produces extra entropy and raises the cost. The sign convention is important: $W_{\mathrm{cost}}$ is the work supplied to the system; if the system releases energy, the right-hand side may be negative and the inequality still holds.</p>
 <p><strong>Why the bound is a variational statement.</strong> The same inequality can be written as
 $$
 \Delta S_{\mathrm{tot}}
@@ -111,7 +111,7 @@ $$
 +\text{terms higher order in the deviation},
 $$
 so the irreversible work is the relative entropy of the final bath state against its equilibrium state. In the finite-dimensional model the bath is a reference system; the theorem is the nonnegativity of relative entropy, which is the same inequality that selects the Gibbs state in the preceding article. Landauer's principle is therefore not an independent law; it is the Gibbs variational principle applied to the system-plus-bath process and to the reset map.</p>
-<p><strong>Degenerate and nondegenerate Hamiltonians.</strong> If $\tilde H_{\Psi}$ is a multiple of $e_t$ on the support of the reset, the energy terms cancel and the bound reduces to
+<p><strong>Degenerate and nondegenerate Hamiltonians.</strong> If $\tilde H_{\Psi,\mathrm{ham}}$ is a multiple of $e_t$ on the support of the reset, the energy terms cancel and the bound reduces to
 $$
 W_{\mathrm{cost}}\ge \beta^{-1}\bigl(S(\tilde\rho)-S(\tilde\sigma)\bigr).
 $$
@@ -251,7 +251,7 @@ where the bracket is the mutual information $I(S:M)$ for a classical memory and 
 </tbody>
 </table></div>
 <p>At $r=0$ the state is maximally mixed and the cost is the full one-bit value; at $r=1$ the state is pure and no reset cost is required. The values are symmetric under $r\mapsto-r$ and match the Shannon expression; the table is the direct numerical check of $S(\tilde\rho)=h((1+r)/2)$.</p>
-<p><strong>Erasure of a thermal qubit.</strong> Take $\tilde H_{\Psi}=\omega\widetilde\Pi_{\mathrm{id},-}$ and $\beta\omega=\log3$, so $p_0=3/4$, $p_1=1/4$, $S=0.562335$ nats. Erasing to the ground state $\widetilde\Pi_{\mathrm{id},+}$ has free-energy cost
+<p><strong>Erasure of a thermal qubit.</strong> Take $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\mathrm{id},-}$ and $\beta\omega=\log3$, so $p_0=3/4$, $p_1=1/4$, $S=0.562335$ nats. Erasing to the ground state $\widetilde\Pi_{\mathrm{id},+}$ has free-energy cost
 $$
 F_\beta(\widetilde\Pi_{\mathrm{id},+})-F_\beta(\tilde\rho_\beta)
 =0-\bigl(\omega/4-\beta^{-1}0.562335\bigr)
@@ -361,7 +361,7 @@ where $W_{\mathrm{rev}}=F_\beta(\tilde\sigma)-F_\beta(\tilde\rho)$ is the revers
 </thead>
 <tbody>
 <tr>
-<td>$\tilde H_{\Psi}$</td>
+<td>$\tilde H_{\Psi,\mathrm{ham}}$</td>
 <td>finite-dimensional Hamiltonian</td>
 </tr>
 <tr>
