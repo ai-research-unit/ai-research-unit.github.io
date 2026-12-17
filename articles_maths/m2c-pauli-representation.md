@@ -46,7 +46,7 @@ $$
 
 **The order of the article.** The definition and the verification of the multiplication rules come first (§*The Definition and the Constatation*). The matrix-unit basis and its coordinates follow (§*The Matrix-Unit Basis*). The left and the right matrices are read on the coordinate pairs (§*The Left and Right Matrices*), then the images of the four units (§*The Images of the Four Units*) and the stitch between the two sides (§*The Stitch Between the Left and the Right*). The compression maps and the surviving switch follow (§*The Compression and the Switch*), and then the entry-size quantities: the product, the trace and the determinant (§*The Product*, §*The Trace*, §*The Determinant*). The spectral projectors, the diagonalising matrix, the adjugate and the inverse, and the four norms are new at the element size (§*The Spectral Projectors*, §*The Adjugate and the Inverse*, §*The Four Norms*).
 
-**Boundaries.** This article is the $2\times2$ primary model; *$M_4(\mathbb{C})$ Pauli Representation* is its $4\times4$ regular version. The algebra and the multiplication table are *Introduction to the Algebra of Biquaternions*; the element, its coordinates and the four conjugations are *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*. The general theory of the two families is *Families of Matrix Representations*, and the matrix-unit tensor display is *Matrix Representations Conventions*.
+**Boundaries.** This article is the $2\times2$ primary model; *$M_4(\mathbb{C})$ Pauli Representation* is its $4\times4$ regular version. The algebra and the multiplication table are *The Plain Product*; the element, its coordinates and the four conjugations are *The Four Conjugations*. The general theory of the two families is *Families of Matrix Representations*, and the matrix-unit tensor display is *Matrix Representations Conventions*.
 
 ## The Definition and the Constatation
 
@@ -717,5 +717,5 @@ The compression keeps the product, the trace and the determinant. The normal for
 - [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html), for the operators on the algebra, the one-matrix and pair descriptions, and the Kronecker display.
 - [$M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the same element in the axis-free basis.
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra and the multiplication table.
-- [The Element, the Coordinates and the Conjugations](the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html), for the coefficient form of the element and the four conjugations.
+- [The Four Conjugations](the-four-conjugations.html), for the coefficient form of the element and the four conjugations.
 - [Matrix Representations Conventions](matrix-representations-conventions.html), for the fixed model and the conventions of the matrix models.

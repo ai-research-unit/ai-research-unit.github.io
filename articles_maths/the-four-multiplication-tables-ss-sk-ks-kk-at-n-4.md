@@ -6,7 +6,7 @@
 
 The article writes the four tables, states the image of each as a bilinear map, records the closures that hold and the ones that fail, shows $SK\neq KS$ with an explicit pair, and identifies the four tables with the four general products of the biquaternion algebra: each general product is a signed sum of the four tables, the sign being the insertion of the conjugation in a slot.
 
-It assumes *The Symmetric and Antisymmetric Parts of a Product at $n=4$* for the parity rule and *The Two Halves over $\mathbb{R}$: Symmetric and Antisymmetric at $n=4$* for the halves. The biquaternion partner is *The Four General Products and Their Relations over the Biquaternion Algebra*; the case $n=2$ is *The Four Multiplication Tables $SS$, $SK$, $KS$, $KK$ at $n=2$*.
+It assumes *The Symmetric and Antisymmetric Parts of a Product at $n=4$* for the parity rule and *The Two Halves over $\mathbb{R}$: Symmetric and Antisymmetric at $n=4$* for the halves. The biquaternion partner is *The Relations of the Four Products*; the case $n=2$ is *The Four Multiplication Tables $SS$, $SK$, $KS$, $KK$ at $n=2$*.
 
 ## The Four Tables
 
@@ -107,7 +107,7 @@ and the doubly conjugated product carries a minus on both odd slots, that is $SS
 
 **Proof.** The two slots are independent in both constructions, and the sign rule is the same in each: the odd part changes sign under the insertion.
 
-**Why this article is the matrix-side partner.** *The Four General Products and Their Relations over the Biquaternion Algebra* reads the four products on the coordinates of the algebra, with the two conjugations $\natural$ and $\ast$, and finds that no two agree on every pair. This article reads the same four on the matrix side, with the transpose in place of $\natural$ and the conjugation in place of $\ast$, and the four tables are its unsigned skeleton. In the axis-free frame the transpose **is** the quaternion conjugation, so the two readings coincide there, and the dictionary between the two articles is exact in that frame and carries a correction matrix in the Peirce frame.
+**Why this article is the matrix-side partner.** *The Relations of the Four Products* reads the four products on the coordinates of the algebra, with the two conjugations $\natural$ and $\ast$, and finds that no two agree on every pair. This article reads the same four on the matrix side, with the transpose in place of $\natural$ and the conjugation in place of $\ast$, and the four tables are its unsigned skeleton. In the axis-free frame the transpose **is** the quaternion conjugation, so the two readings coincide there, and the dictionary between the two articles is exact in that frame and carries a correction matrix in the Peirce frame.
 
 ## Summary
 
@@ -131,7 +131,7 @@ The four tables are the unsigned blocks of the multiplication in the grading by 
 ## Further Reading
 
 - Richard S. Pierce, *Associative Algebras* (Springer, 1982), for gradings by a group and the block decomposition of a product.
-- [The Four General Products and Their Relations over the Biquaternion Algebra](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the same four choices read on the coordinates.
+- [The Relations of the Four Products](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the same four choices read on the coordinates.
 - [The Symmetric and Antisymmetric Parts of a Product at $n=4$](the-symmetric-and-antisymmetric-parts-of-a-product-at-n-4.html), for the parity rule behind every table.
 - [The Jordan Algebra $\operatorname{Sym}_4$](the-jordan-algebra-sym-4.html), for the symmetrised product of the diagonal table.
 - [The Four Multiplication Tables $SS$, $SK$, $KS$, $KK$ at $n=2$](the-four-multiplication-tables-ss-sk-ks-kk-at-n-2.html), for the same four tables at order two.

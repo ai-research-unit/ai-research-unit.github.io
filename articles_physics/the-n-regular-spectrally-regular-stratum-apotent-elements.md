@@ -42,7 +42,7 @@ Nothing below is a model of a particle. The region is cut on the algebra by two 
 | the spectral criterion, the eigenvalues and the spectral-degenerate cone | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the two predicates, the independence of the cones, the chain of invariants | [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) |
 | the modulus, the unit factor and the three pairings of the complete polar decomposition | [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) |
-| the rank of left multiplication, the annihilators and the two-sided operator | [The Four General Products and Their Relations over the Biquaternion Algebra](../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html) |
+| the rank of left multiplication, the annihilators and the two-sided operator | [The Relations of the Four Products](../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html) |
 | the scalar line and the Jordan part, which are the wall $B^{2}=0$ | [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](../articles_maths/the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html) |
 | the scaled idempotents, which are the wall $N=0$ | [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](../articles_maths/the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html) |
 

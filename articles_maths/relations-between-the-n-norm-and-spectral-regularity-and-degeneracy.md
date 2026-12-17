@@ -14,7 +14,7 @@ $$
 B^2=Q_x^2+Q_y^2+Q_z^2,\qquad \vec Q^2=-B^2e_t,\qquad \langle\tilde Q\rangle_{\natural}e_t=\tilde Q^{\natural}\tilde Q=\tilde Q\tilde Q^{\natural}=(Q_t^2+B^2)e_t.
 $$
 
-The number $B$ is a fixed complex square root of $B^2$; the other root only exchanges the two eigenvalues. The algebra and its conventions are *Introduction to the Algebra of Biquaternions*.
+The number $B$ is a fixed complex square root of $B^2$; the other root only exchanges the two eigenvalues. The algebra and its conventions are *The Plain Product*.
 
 ## The four strata
 
@@ -256,7 +256,7 @@ with $\tilde\Pi_{\mathrm{id},\pm}$ orthogonal idempotents, $\tilde\Pi_{\mathrm{i
 
 **Theorem (the rank of left multiplication).** The left multiplication $L_{\tilde Q}(\tilde X)=\tilde Q\tilde X$ has complex rank $4$ on $\Sigma_{11}\cup\Sigma_{10}$, rank $2$ on $\Sigma_{01}$ and on $\Sigma_{00}\setminus\{0\}$, and rank $0$ at the origin.
 
-*Proof.* If $N\neq0$ then $\tilde Q$ is invertible and $L_{\tilde Q}$ is invertible. If $N=0$ and $\tilde Q\neq0$, the rank is $2$ by *The Four General Products and Their Relations over the Biquaternion Algebra*, §*The Annihilators*. At the origin the map is zero.
+*Proof.* If $N\neq0$ then $\tilde Q$ is invertible and $L_{\tilde Q}$ is invertible. If $N=0$ and $\tilde Q\neq0$, the rank is $2$ by *The Relations of the Four Products*, §*The Annihilators*. At the origin the map is zero.
 
 **Definition (the two-sided operator).** The **two-sided operator** of $\tilde Q$ is the $\mathbb{C}$-linear operator
 

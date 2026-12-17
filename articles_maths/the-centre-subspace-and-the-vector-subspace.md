@@ -17,7 +17,7 @@ $$
 
 the **scalar–vector decomposition** of the algebra. The centre subspace is the centre $Z(\mathbb{B})$ viewed as a real vector space; the vector subspace is the kernel of the scalar-part map and the vector part of the algebra. This article defines the two spaces, their bases and roles, the scalar–vector complementary decomposition, the four coordinate blocks and the three decompositions into which they enter, the sign patterns of the involutions, and the particular forms of the matrices in each of the three matrix representations of $\mathbb{B}$.
 
-The algebra and its conjugations are *Introduction to the Algebra of Biquaternions*, *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra* and *The Group of Involutions of the Biquaternion Algebra*. The other two pairs are *The Hermitian Subspace and the Anti-Hermitian Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
+The algebra and its conjugations are *The Plain Product* and *The Four Conjugations*. The other two pairs are *The Hermitian Subspace and the Anti-Hermitian Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
 
 ## Definitions and Bases
 
@@ -45,7 +45,7 @@ $$
 
 and $\dim_{\mathbb{R}}\mathbb{B}_{C}=2$. Over $\mathbb{C}$ the line has complex dimension one.
 
-**Role.** The subspace is the centre of the algebra, $Z(\mathbb{B})=\mathbb{B}_{C}$, and a commutative subalgebra isomorphic to the field $\mathbb{C}$. It is a two-sided ideal of $\mathbb{B}$. The algebra-theoretic centre, its structure map and its central simplicity are in *Introduction to the Algebra of Biquaternions*; here the same line is read as the two-dimensional real subspace fixed by ${}^{\natural}$. It is the only remarkable subspace of real dimension two.
+**Role.** The subspace is the centre of the algebra, $Z(\mathbb{B})=\mathbb{B}_{C}$, and a commutative subalgebra isomorphic to the field $\mathbb{C}$. It is a two-sided ideal of $\mathbb{B}$. The algebra-theoretic centre, its structure map and its central simplicity are in *The Plain Product*; here the same line is read as the two-dimensional real subspace fixed by ${}^{\natural}$. It is the only remarkable subspace of real dimension two.
 
 ### The Vector Subspace
 
@@ -113,70 +113,7 @@ $$
 \boxed{\; \mathbb{B}_{iH}=\text{grade }1\oplus\text{grade }3, \quad \mathbb{B}_{\Psi}=\text{grade }0\oplus\text{grade }1, \quad \mathbb{B}_{\Phi}=\text{grade }2\oplus\text{grade }3 \;}.
 $$
 
-Each block is the intersection of the three subspaces that contain it:
-
-| block | basis | $\dim_{\mathbb{R}}$ | it is the intersection |
-|---|---|---|---|
-| $A_1$ | $e_t$ | $1$ | $\mathbb{B}_{C}\cap\mathbb{B}_{H}\cap\mathbb{B}_{\Psi}$ |
-| $A_2$ | $ie_t$ | $1$ | $\mathbb{B}_{C}\cap\mathbb{B}_{iH}\cap\mathbb{B}_{\Phi}$ |
-| $B_1$ | $\vec e_x,\vec e_y,\vec e_z$ | $3$ | $\mathbb{B}_{V}\cap\mathbb{B}_{H}\cap\mathbb{B}_{\Phi}$ |
-| $B_2$ | $i\vec e_x,i\vec e_y,i\vec e_z$ | $3$ | $\mathbb{B}_{V}\cap\mathbb{B}_{iH}\cap\mathbb{B}_{\Psi}$ |
-
-**Theorem (each remarkable subspace is a sum of two blocks).**
-
-| subspace | blocks | $\dim_{\mathbb{R}}$ |
-|---|---|---|
-| $\mathbb{B}_{C}$ | $A_1\oplus A_2$ | $2$ |
-| $\mathbb{B}_{V}$ | $B_1\oplus B_2$ | $6$ |
-| $\mathbb{B}_{H}$ | $A_1\oplus B_1$ | $4$ |
-| $\mathbb{B}_{iH}$ | $A_2\oplus B_2$ | $4$ |
-| $\mathbb{B}_{\Psi}$ | $A_1\oplus B_2$ | $4$ |
-| $\mathbb{B}_{\Phi}$ | $A_2\oplus B_1$ | $4$ |
-
-*Proof.* Each subspace is defined by conditions on the real coordinates: the centre by the vanishing of the six vector coordinates, the vector subspace by the vanishing of the two scalar ones, the quaternion subspace by the vanishing of the three imaginary parts of the vector coordinates and of the imaginary part of the scalar one, and the other three by the corresponding sign choices. Reading the conditions block by block gives the table.
-
-The intersections with the four four-dimensional subspaces are
-
-$$
-\mathbb{B}_{C}\cap\mathbb{B}_{H}=A_1,\qquad
-\mathbb{B}_{C}\cap\mathbb{B}_{iH}=A_2,\qquad
-\mathbb{B}_{C}\cap\mathbb{B}_{\Psi}=A_1,\qquad
-\mathbb{B}_{C}\cap\mathbb{B}_{\Phi}=A_2,
-$$
-
-and
-
-$$
-\mathbb{B}_{V}\cap\mathbb{B}_{H}=B_1,\qquad
-\mathbb{B}_{V}\cap\mathbb{B}_{iH}=B_2,\qquad
-\mathbb{B}_{V}\cap\mathbb{B}_{\Psi}=B_2,\qquad
-\mathbb{B}_{V}\cap\mathbb{B}_{\Phi}=B_1.
-$$
-
-Every intersection of the centre with a four-dimensional subspace has dimension $1$, and every intersection of the vector subspace with a four-dimensional subspace has dimension $3$. The dimensions of the intersections and sums are collected below.
-
-| | $\mathbb{B}_{C}$ | $\mathbb{B}_{V}$ | $\mathbb{B}_{H}$ | $\mathbb{B}_{iH}$ | $\mathbb{B}_{\Psi}$ | $\mathbb{B}_{\Phi}$ |
-|---|---|---|---|---|---|---|
-| $\mathbb{B}_{C}\cap\cdot$ | $2$ | $0$ | $1$ | $1$ | $1$ | $1$ |
-| $\mathbb{B}_{C}+\cdot$ | $2$ | $8$ | $5$ | $5$ | $5$ | $5$ |
-| $\mathbb{B}_{V}\cap\cdot$ | $0$ | $6$ | $3$ | $3$ | $3$ | $3$ |
-| $\mathbb{B}_{V}+\cdot$ | $8$ | $6$ | $7$ | $7$ | $7$ | $7$ |
-
-**Theorem (intersections).** Two distinct remarkable subspaces meet in the blocks they have in common. Consequently the dimension of their intersection is $0$, $1$ or $3$, and never $2$, $4$, $5$ or $6$.
-
-*Proof.* Each subspace is a sum of two blocks, and two of them share either no block, one scalar block, or one vector block. Sharing no block gives intersection $\{0\}$ and dimension $0$; sharing one scalar block gives dimension $1$; sharing one vector block gives dimension $3$. Two distinct subspaces cannot share two blocks, since two blocks determine a subspace of the list. ∎
-
-The complete dimension table, obtained by applying this to the six subspaces, is distributed over the three subspaces articles: the present article gives the rows for $\mathbb{B}_{C}$ and $\mathbb{B}_{V}$, *The Hermitian Subspace and the Anti-Hermitian Subspace* gives the rows for $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, and *The Quaternion Subspace and the Anti-Quaternion Subspace* gives the rows for $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$.
-
-Three features of the table are used throughout the subspace articles:
-
-- The two members of a decomposition meet in the origin. The entries $0$ are exactly the three pairs $(\mathbb{B}_{C},\mathbb{B}_{V})$, $(\mathbb{B}_{H},\mathbb{B}_{iH})$ and $(\mathbb{B}_{\Psi},\mathbb{B}_{\Phi})$, and no other pair meets in the origin.
-- The centre meets each of the other four subspaces in a scalar line: $A_1=\mathbb{R}e_t$ with the quaternion and Hermitian subspaces, and $A_2=\mathbb{R}(ie_t)$ with the anti-quaternion and anti-Hermitian subspaces.
-- The vector subspace meets each of the other four in a vector triple: $B_1$ with the quaternion and anti-Hermitian subspaces, and $B_2$ with the anti-quaternion and Hermitian subspaces.
-
-No two remarkable subspaces are equal, since equal subspaces would meet in their common dimension, and no off-diagonal entry of the intersection table is $2$, $4$ or $6$.
-
-The dimension of a sum is the sum of the dimensions minus the dimension of the intersection. Exactly three pairs have sum $8$, that is, span the whole algebra, and they are the three complementary pairs of the three decompositions. Every other pair spans a proper subspace. A pair involving the centre has intersection a scalar line and sum $5$; a pair involving the vector subspace has intersection a vector triple and sum $7$. Among the four-dimensional subspaces, two that share a vector block have sum $5$, and two that share a scalar block have sum $7$. A reader who wants to write an element of $\mathbb{B}$ as the sum of one element of each of two prescribed subspaces therefore has exactly three pairs to choose from, and cannot do it with any other pair.
+The pairwise block table, the intersections, the sums and the full dimension tables of the six remarkable subspaces are in *Relations Between the Subspaces of the Biquaternion Algebra*. There the four blocks are the common intersections of the subspaces that contain them, each remarkable subspace is the sum of one scalar block and one vector block, and two subspaces meet in the blocks they share.
 
 ## The Complementary Decomposition
 
@@ -469,8 +406,8 @@ The centre subspace $\mathbb{B}_{C}$ is the fixed space of the quaternion conjug
 
 - [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html), for the Hermitian pair and its decomposition
 - [The Quaternion Subspace and the Anti-Quaternion Subspace](the-quaternion-subspace-and-the-anti-quaternion-subspace.html), for the quaternion pair and its decomposition
-- [The Element, the Coordinates and the Conjugations in the Biquaternion Algebra](the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html), for the definitions of the conjugations
-- [The Group of Involutions of the Biquaternion Algebra](the-group-of-involutions-of-the-biquaternion-algebra.html), for the group generated by the conjugations
+- [The Four Conjugations](the-four-conjugations.html), for the definitions of the conjugations, the group they generate and the three splittings.
+- [Relations Between the Subspaces of the Biquaternion Algebra](relations-between-the-subspaces-of-the-biquaternion-algebra.html), for the intersection and sum tables.
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra, its centre and its basis
 - [Remarkable Subspaces and the Four General Products, Forms and Norms](remarkable-subspaces-and-the-four-general-products-forms-and-norms.html), for the algebraic products on the subspaces
 - [$M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the axis-free matrices

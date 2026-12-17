@@ -11,7 +11,7 @@ $$
 
 An element is **N-regular** when $N\neq0$. This article proves that the N-regular elements are exactly the invertible elements of the algebra, gives the inverse in closed form, describes the group of invertibles, and records the criterion on the vector subspace, on the Hermitian and anti-Hermitian subspaces, and in the matrix representations.
 
-The scalar $N$, its identity $\tilde Q\tilde Q^{\natural}=Ne_t$ and the annihilators are *The Scalar $N$ and the Annihilators in the Biquaternion Algebra*. The complementary case $N=0$ and the zero divisors are *N-Degenerate Elements in the Biquaternion Algebra*. The algebra and its coordinates are *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*.
+The scalar $N$, its identity $\tilde Q\tilde Q^{\natural}=Ne_t$ and the annihilators are *The Scalar $N$ and the Annihilators in the Biquaternion Algebra*. The complementary case $N=0$ and the zero divisors are *N-Degenerate Elements in the Biquaternion Algebra*. The algebra and its coordinates are *The Four Conjugations*.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the unit, $\vec e_x^2=\vec e_y^2=\vec e_z^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclically. An element is
 

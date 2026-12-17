@@ -29,7 +29,7 @@ $$
 $$
 The central scalar imaginary is $i$, and $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ with $Q_\mu\in\mathbb{C}$.
 
-**Boundaries.** The algebra and its conjugations are *Introduction to the Algebra of Biquaternions* and *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*. The general Peirce decomposition is *Peirce Decompositions of the Biquaternion Algebra*, and the general basis at an axis is *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*. The arbitrary-direction reading of the same chain is *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences*. The matrix display without the Peirce reading is *$M_4(\mathbb{C})$ Pauli Representation*, and its companion operators are *$M_4(\mathbb{C})$ Pauli Representation : Operators*. The block at element size is *$M_2(\mathbb{C})$ Pauli Representation*.
+**Boundaries.** The algebra and its conjugations are *The Plain Product* and *The Four Conjugations*. The general Peirce decomposition is *Peirce Decompositions of the Biquaternion Algebra*, and the general basis at an axis is *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*. The arbitrary-direction reading of the same chain is *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences*. The matrix display without the Peirce reading is *$M_4(\mathbb{C})$ Pauli Representation*, and its companion operators are *$M_4(\mathbb{C})$ Pauli Representation : Operators*. The block at element size is *$M_2(\mathbb{C})$ Pauli Representation*.
 
 ## The Axis and the Two Idempotents
 

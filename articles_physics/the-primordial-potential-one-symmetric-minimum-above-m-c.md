@@ -101,7 +101,7 @@ The two conditions are one cone, and neither half suffices. The rank-one directi
 
 ### The Trace Channel, in the Cone
 
-These are the conditions of the potential with $\lambda_{5}=0$, and the scope is stated because it is not automatic. The fifth quartic $\operatorname{tr}Ξ^{3}\operatorname{tr}Ξ$ is allowed by the group and set to zero by declaration, so it is absent from every row below; a nonzero $\lambda_{5}$ would need its own row, and the four conditions here would not bound the potential on their own. On the traceless hyperplane it vanishes identically, so nothing in the vacuum comparison depends on the omission.
+These are the conditions of the potential with $\lambda_{5}=0$, and the scope is stated because it is not automatic. The fifth quartic $\operatorname{tr}Ξ^{3}\operatorname{tr}Ξ$ is allowed by the group and set to zero by declaration, so it is absent from every row below; a nonzero $\lambda_{5}$ would need its own row, and the four conditions here would not bound the potential on their own. On the traceless hyperplane it vanishes identically, so nothing in the vacuum comparison depends on the omission. The declaration is at one scale only: the scalar one-loop running generates it, $16\pi^2\beta_{\lambda_5}=32\lambda_1^2+96\lambda_1\lambda_3+96\lambda_1\lambda_5+96\lambda_2\lambda_5+96\lambda_3\lambda_5+36\lambda_5^2$, so $\lambda_5=0$ is not preserved unless $\lambda_1=0$ as well.
 
 The two conditions above are the traceless slice, and the trace channel adds two more. Write $y=\operatorname{tr}Ξ$ and $x=\operatorname{tr}Ξ^{2}$. $y$ is not a function of $Ξ^{2}$, since $\operatorname{tr}Ξ$ and $\operatorname{tr}Ξ^{2}$ are independent invariants, so the quartic
 

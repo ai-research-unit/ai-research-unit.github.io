@@ -27,7 +27,7 @@ The four potency classes are read from the two quantities $N$ and $B^2$:
 
 This article treats the **scaled unipotent elements**: the non-zero complex multiples of the unipotents. It gives their characterisation and normal form, their parametrisation, their description in the Hermitian and anti-Hermitian subspaces, and their three matrix representations in those two subspaces.
 
-**Scope.** The product is the plain product of *Introduction to the Algebra of Biquaternions*; the coordinates and the conjugations are those of *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*; the square of an element is *The Square of an Element in the Biquaternion Algebra*. The matrix models are *Matrix Representations Conventions*, *$M_4(\mathbb{C})$ Axis-Free Representation*, *$M_2(\mathbb{C})$ Pauli Representation* and *$M_4(\mathbb{C})$ Pauli Representation*.
+**Scope.** The product is the plain product of *The Plain Product*; the coordinates and the conjugations are those of *The Four Conjugations*; the square of an element is *The Square of an Element in the Biquaternion Algebra*. The matrix models are *Matrix Representations Conventions*, *$M_4(\mathbb{C})$ Axis-Free Representation*, *$M_2(\mathbb{C})$ Pauli Representation* and *$M_4(\mathbb{C})$ Pauli Representation*.
 
 ## Definition and Characterisation
 
@@ -317,8 +317,8 @@ They have eigenvalue $i r_t$ and minimal polynomial $X-i r_t$. In the general an
 
 ## Further Reading
 
-- [Introduction to the Algebra of Biquaternions](introduction-to-the-algebra-of-biquaternions.html), for the algebra, its basis and its multiplication table.
-- [The Element, the Coordinates and the Conjugations in the Biquaternion Algebra](the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html), for the coordinates and the conjugations ${}^{\natural}$ and ${}^{*}$.
+- [The Plain Product](introduction-to-the-algebra-of-biquaternions.html), for the algebra, its basis and its multiplication table.
+- [The Four Conjugations](the-four-conjugations.html), for the coordinates and the conjugations ${}^{\natural}$ and ${}^{*}$.
 - [The Square of an Element in the Biquaternion Algebra](the-square-of-an-element-in-the-biquaternion-algebra.html), for the identity $\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$.
 - [Nilpotent Elements in the Biquaternion Algebra](nilpotent-elements-in-the-biquaternion-algebra.html), for the vector nilpotents $r(\vec u+i\vec u_\perp)$ and their annihilators.
 - [N-Degenerate Elements in the Biquaternion Algebra](n-degenerate-elements-in-the-biquaternion-algebra.html), for the inverse of an invertible element and the zero divisors.

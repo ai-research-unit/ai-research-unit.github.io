@@ -1,151 +1,27 @@
-# __The Four General Products and Their Relations over the Biquaternion Algebra__
+# __The Relations of the Four Products__
 
 ## Introduction
 
 The underlying complex vector space of $\mathbb{B}$ carries **four general products**, one to each choice of the two slots: the first factor is read as it stands or through the quaternion conjugation ${}^{\natural}$, the second as it stands or through the Hermitian conjugation ${}^{*}$, and the two choices are independent. The four are the general plain bilinear product $\tilde Q_1\tilde Q_2$, the general quaternionic bilinear product $\tilde Q_1^{\natural}\tilde Q_2$, the general plain sesquilinear product $\tilde Q_1\tilde Q_2^{*}$ and the general quaternionic sesquilinear product $\tilde Q_1^{\natural}\tilde Q_2^{*}$. No two of the four agree on every pair.
 
-This article does three things. It defines the four on the coordinates, each with its scalar–vector form, and reads the two decisions on the pair: the block of scalar parts and the block of vector parts. Each case closes with the conjugation it inserts, its fixed subspaces and the form that follows; the fourth carries the quaternion conjugation as the fundamental symmetry of the Krein form. It collects the identities that link the four — how each conjugation in a slot separates a factor into scalar and vector parts, how a product conjugates, how the four scalar parts and the four vector parts are related, how the left multiplications of the four are the plain ones read through the conjugations, and how the four collapse on the real quaternion subspace. It then compares the four by their algebraic properties: the property table, bilinearity, associativity, the invertibles, the alternative and flexible identities, the degree-three identity, the left multiplications, and the question of which of the four is a multiplication in the sense of algebra.
+This article does three things. It compares the four, which are defined each in its own article, and reads the two decisions on the pair: the block of scalar parts and the block of vector parts. Each case closes with the conjugation it inserts, its fixed subspaces and the form that follows; the fourth carries the quaternion conjugation as the fundamental symmetry of the Krein form. It collects the identities that link the four — how each conjugation in a slot separates a factor into scalar and vector parts, how a product conjugates, how the four scalar parts and the four vector parts are related, how the left multiplications of the four are the plain ones read through the conjugations, and how the four collapse on the real quaternion subspace. It then compares the four by their algebraic properties: the property table, bilinearity, associativity, the invertibles, the alternative and flexible identities, the degree-three identity, the left multiplications, and the question of which of the four is a multiplication in the sense of algebra.
 
 The four are also one rule with a conjugation inserted in each slot. The two insertions commute, the four readings form a group $\mathbb{Z}_2\times\mathbb{Z}_2$, and the reading of the group on a general algebra gives the slot family, whose second slot governs the composition and whose first slot governs the form. That construction, the group and the table of the slots are *Introduction to the Operators of the Biquaternion Algebra*, §*The Four Readings and Their Group*.
 
-The article assumes the algebra, the element, the basis and the four conjugations from *Introduction to the Algebra of Biquaternions*. The forms and the algebraic norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the split of each general product into a symmetric and an antisymmetric part is *Symmetric and Antisymmetric Decomposition of the Four General Products*; the restrictions to the remarkable subspaces are *Remarkable Subspaces and the Four General Products, Forms and Norms*.
+The article assumes the algebra, the element, the basis and the four conjugations from *The Plain Product*. The forms and the algebraic norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the split of each general product into a symmetric and an antisymmetric part is *Symmetric and Antisymmetric Decomposition of the Four General Products*; the restrictions to the remarkable subspaces are *Remarkable Subspaces and the Four General Products, Forms and Norms*.
 
-## The Four General Products
+## The Four Products
 
-Each rule is written on the coordinates of a pair, with its scalar–vector form, and the conjugation of each slot is read independently.
+The four general products of the complex four-dimensional space are one and the same plain product of *The Plain Product* read with or without the two conjugations placed in the slots. Each is defined, with its sixteen-entry table and its scalar–vector form, in an article of its own:
 
-### The General Plain Bilinear Product $\tilde Q_1\tilde Q_2$
+| product | plain product with | article |
+|---|---|---|
+| $\tilde Q_1\tilde Q_2$ | no insertion | *The Plain Product* |
+| $\tilde Q_1^{\natural}\tilde Q_2$ | ${}^{\natural}$ in the first slot | *The Quaternionic Product* |
+| $\tilde Q_1\tilde Q_2^{*}$ | ${}^{*}$ in the second slot | *The Plain Sesquilinear Product* |
+| $\tilde Q_1^{\natural}\tilde Q_2^{*}$ | ${}^{\natural}$ in the first slot and ${}^{*}$ in the second | *The Quaternionic Sesquilinear Product* |
 
-**Definition.** The **general plain bilinear product** multiplies the coordinates of the two elements on the basis,
-$$
-\tilde Q_1\tilde Q_2=\sum_{\mu\in\{t,x,y,z\}}\sum_{\nu\in\{t,x,y,z\}}Q_{1\mu} Q_{2\nu}\,e_\mu e_\nu .
-$$
-
-Written on the four units, the product is
-$$
-\tilde Q_1\tilde Q_2=\bigl(Q_{1t}Q_{2t}-Q_{1x}Q_{2x}-Q_{1y}Q_{2y}-Q_{1z}Q_{2z}\bigr)
-+\bigl(Q_{1t}Q_{2x}+Q_{1x}Q_{2t}+Q_{1y}Q_{2z}-Q_{1z}Q_{2y}\bigr)\vec e_x
-+\bigl(Q_{1t}Q_{2y}-Q_{1x}Q_{2z}+Q_{1y}Q_{2t}+Q_{1z}Q_{2x}\bigr)\vec e_y
-+\bigl(Q_{1t}Q_{2z}+Q_{1x}Q_{2y}-Q_{1y}Q_{2x}+Q_{1z}Q_{2t}\bigr)\vec e_z .
-$$
-
-The rule is linear in the coordinates $Q_{1t},\dots,Q_{1z}$ and linear in the coordinates $Q_{2t},\dots,Q_{2z}$.
-
-**The scalar–vector form.** Collecting the scalar part and the vector part of the two elements,
-$$
-\boxed{\;
-\tilde Q_1\tilde Q_2=\bigl(Q_{1t}Q_{2t}-(\vec Q_1,\vec Q_2)\bigr)+Q_{1t}\vec Q_2+Q_{2t}\vec Q_1+\vec Q_1\times\vec Q_2
-\;}.
-$$
-
-The scalar part is $\mathrm{Sc}(\tilde Q_1\tilde Q_2)=\sum_{\mu\in\{t,x,y,z\}}\varepsilon_\mu Q_{1\mu} Q_{2\mu}$ with $\varepsilon=(1,-1,-1,-1)$, and the vector part is the one displayed.
-
-**Neither slot is conjugated.** Both factors enter as they stand, so the case carries no involution and no eigenspace splitting; its symmetry is the associativity of the multiplication. The product is the multiplication of the algebra and the only one of the four that is associative, and its scalar part, the plain form, is the only one of the four that is the scalar part of a unital associative product.
-
-### The General Quaternionic Bilinear Product $\tilde Q_1^{\natural}\tilde Q_2$
-
-**Definition.** The **general quaternionic bilinear product** reads the first element through the conjugation ${}^{\natural}$ and leaves the second as it is. The coordinates of the first element enter as
-$$
-(Q_1^{\natural})_t=Q_{1t} , \qquad (Q_1^{\natural})_x=-Q_{1x} , \qquad (Q_1^{\natural})_y=-Q_{1y} , \qquad (Q_1^{\natural})_z=-Q_{1z} ,
-$$
-and the product is
-$$
-\tilde Q_1^{\natural}\tilde Q_2=\sum_{\mu\in\{t,x,y,z\}}\sum_{\nu\in\{t,x,y,z\}}(Q_1^{\natural})_\mu Q_{2\nu}\,e_\mu e_\nu
-=\sum_{\mu\in\{t,x,y,z\}}\sum_{\nu\in\{t,x,y,z\}}\varepsilon_\mu Q_{1\mu} Q_{2\nu}\,e_\mu e_\nu .
-$$
-
-Written on the four units, the product is
-$$
-\tilde Q_1^{\natural}\tilde Q_2=\bigl(Q_{1t}Q_{2t}+Q_{1x}Q_{2x}+Q_{1y}Q_{2y}+Q_{1z}Q_{2z}\bigr)
-+\bigl(Q_{1t}Q_{2x}-Q_{1x}Q_{2t}-Q_{1y}Q_{2z}+Q_{1z}Q_{2y}\bigr)\vec e_x
-+\bigl(Q_{1t}Q_{2y}+Q_{1x}Q_{2z}-Q_{1y}Q_{2t}-Q_{1z}Q_{2x}\bigr)\vec e_y
-+\bigl(Q_{1t}Q_{2z}-Q_{1x}Q_{2y}+Q_{1y}Q_{2x}-Q_{1z}Q_{2t}\bigr)\vec e_z .
-$$
-
-The rule is linear in the coordinates $Q_{1t},\dots,Q_{1z}$ and linear in the coordinates $Q_{2t},\dots,Q_{2z}$.
-
-**The scalar–vector form.** The scalar part of the first factor stays $Q_{1t}$ and its vector part becomes $-\vec Q_1$, so the two pairings change sign where that vector part enters,
-$$
-\boxed{\;
-\tilde Q_1^{\natural}\tilde Q_2=\bigl(Q_{1t}Q_{2t}+(\vec Q_1,\vec Q_2)\bigr)+Q_{1t}\vec Q_2-Q_{2t}\vec Q_1-\vec Q_1\times\vec Q_2
-\;}.
-$$
-
-The scalar part is $\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2)=\sum_{\mu\in\{t,x,y,z\}}Q_{1\mu} Q_{2\mu}$, and the vector part is the one displayed.
-
-**The quaternion sign in the first slot.** The first factor is read through ${}^{\natural}$, which is a $\mathbb{C}$-linear anti-automorphism and an involution, with $+1$-eigenspace the centre $\mathbb{B}_{C}$ and $-1$-eigenspace the vector subspace $\mathbb{V}_{\mathbb{B}}$; in the coefficient basis it is $\operatorname{diag}(1,-1,-1,-1)$. The insertion separates the scalar part of the first factor from its vector part, $\tilde Q_1^{\natural}\tilde Q_2=(Q_{1t}e_t)\tilde Q_2-\vec Q_1\tilde Q_2$, and it is the whole difference from the plain case, which differs by the vector part of the first factor alone. The case is $\mathbb{C}$-bilinear and has $e_t$ as a left unit alone.
-
-### The General Plain Sesquilinear Product $\tilde Q_1\tilde Q_2^{*}$
-
-**Definition.** The **general plain sesquilinear product** leaves the first element as it is and reads the second through the conjugation ${}^{*}$. The coordinates of the second element enter as
-$$
-Q^{*}_0=\overline{Q_t} , \qquad Q^{*}_1=-\overline{Q_x} , \qquad Q^{*}_2=-\overline{Q_y} , \qquad Q^{*}_3=-\overline{Q_z} ,
-$$
-and the product is
-$$
-\tilde Q_1\tilde Q_2^{*}=\sum_{\mu\in\{t,x,y,z\}}\sum_{\nu\in\{t,x,y,z\}}Q_{1\mu} (Q_2^{*})_\nu\,e_\mu e_\nu
-=\sum_{\mu\in\{t,x,y,z\}}\sum_{\nu\in\{t,x,y,z\}}\varepsilon_\nu Q_{1\mu} \overline{Q_{2\nu}}\,e_\mu e_\nu .
-$$
-
-Written on the four units, the product is
-$$
-\tilde Q_1\tilde Q_2^{*}=\bigl(Q_{1t}\overline{Q_{2t}}+Q_{1x}\overline{Q_{2x}}+Q_{1y}\overline{Q_{2y}}+Q_{1z}\overline{Q_{2z}}\bigr)
-+\bigl(-Q_{1t}\overline{Q_{2x}}+Q_{1x}\overline{Q_{2t}}-Q_{1y}\overline{Q_{2z}}+Q_{1z}\overline{Q_{2y}}\bigr)\vec e_x
-+\bigl(-Q_{1t}\overline{Q_{2y}}+Q_{1x}\overline{Q_{2z}}+Q_{1y}\overline{Q_{2t}}-Q_{1z}\overline{Q_{2x}}\bigr)\vec e_y
-+\bigl(-Q_{1t}\overline{Q_{2z}}-Q_{1x}\overline{Q_{2y}}+Q_{1y}\overline{Q_{2x}}+Q_{1z}\overline{Q_{2t}}\bigr)\vec e_z .
-$$
-
-The rule is linear in the coordinates $Q_{1t},\dots,Q_{1z}$ and conjugate-linear in the coordinates $Q_{2t},\dots,Q_{2z}$, conjugation of the coefficients happening inside the product.
-
-**The scalar–vector form.** The scalar part of the second factor becomes $\overline{Q_t}$ and its vector part becomes $-\overline{\vec Q}$, so the two pairings change sign and are read against the conjugate vector,
-$$
-\boxed{\;
-\tilde Q_1\tilde Q_2^{*}=\bigl(Q_{1t}\overline{Q_{2t}}+(\vec Q_1,\overline{\vec Q_2})\bigr)-Q_{1t}\overline{\vec Q_2}+\overline{Q_{2t}}\vec Q_1-\vec Q_1\times\overline{\vec Q_2}
-\;}.
-$$
-
-The scalar part is $\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})=\sum_{\mu\in\{t,x,y,z\}}Q_{1\mu}\overline{Q_{2\mu}}$, conjugate-linear in the coordinates of the second element; the vector part is the one displayed.
-
-**The star in the second slot.** The second factor is read through ${}^{*}$, which is conjugate-linear over $\mathbb{C}$ and an anti-automorphism, with $+1$-eigenspace the Hermitian subspace $\mathbb{B}_{\Psi}$ and $-1$-eigenspace the anti-Hermitian subspace $\mathbb{B}_{\Phi}$. The insertion makes the rule conjugate-linear in the second argument, so the case is sesquilinear and not bilinear; it is the **derived operation** of $\mathbb{B}$ with its involution, and $e_t$ is a right unit alone. Its scalar part is the Hermitian form, the one definite form of the four.
-
-### The General Quaternionic Sesquilinear Product $\tilde Q_1^{\natural}\tilde Q_2^{*}$
-
-**Definition.** The **general quaternionic sesquilinear product** reads the first element through ${}^{\natural}$ and the second through ${}^{*}$, the two being read independently. The coordinates enter as $(Q_1^{\natural})_\mu$ in the first factor and $(Q_2^{*})_\nu$ in the second, and the product is
-$$
-\tilde Q_1^{\natural}\tilde Q_2^{*}=\sum_{\mu\in\{t,x,y,z\}}\sum_{\nu\in\{t,x,y,z\}}(Q_1^{\natural})_\mu (Q_2^{*})_\nu\,e_\mu e_\nu
-=\sum_{\mu\in\{t,x,y,z\}}\sum_{\nu\in\{t,x,y,z\}}\varepsilon_\mu\varepsilon_\nu Q_{1\mu} \overline{Q_{2\nu}}\,e_\mu e_\nu .
-$$
-
-Written on the four units, the product is
-$$
-\tilde Q_1^{\natural}\tilde Q_2^{*}=\bigl(Q_{1t}\overline{Q_{2t}}-Q_{1x}\overline{Q_{2x}}-Q_{1y}\overline{Q_{2y}}-Q_{1z}\overline{Q_{2z}}\bigr)
-+\bigl(-Q_{1t}\overline{Q_{2x}}-Q_{1x}\overline{Q_{2t}}+Q_{1y}\overline{Q_{2z}}-Q_{1z}\overline{Q_{2y}}\bigr)\vec e_x
-+\bigl(-Q_{1t}\overline{Q_{2y}}-Q_{1x}\overline{Q_{2z}}-Q_{1y}\overline{Q_{2t}}+Q_{1z}\overline{Q_{2x}}\bigr)\vec e_y
-+\bigl(-Q_{1t}\overline{Q_{2z}}+Q_{1x}\overline{Q_{2y}}-Q_{1y}\overline{Q_{2x}}-Q_{1z}\overline{Q_{2t}}\bigr)\vec e_z .
-$$
-
-The rule is linear in the coordinates $Q_{1t},\dots,Q_{1z}$ and conjugate-linear in the coordinates $Q_{2t},\dots,Q_{2z}$.
-
-**The scalar–vector form.** The scalar part of the first factor is $Q_{1t}$ and its vector part is $-\vec Q_1$; the scalar part of the second is $\overline{Q_{2t}}$ and its vector part is $-\overline{\vec Q_2}$, so the dot product enters with a negative sign and the cross product with a positive one, read against the conjugate vector,
-$$
-\boxed{\;
-\tilde Q_1^{\natural}\tilde Q_2^{*}=\bigl(Q_{1t}\overline{Q_{2t}}-(\vec Q_1,\overline{\vec Q_2})\bigr)-Q_{1t}\overline{\vec Q_2}-\overline{Q_{2t}}\vec Q_1+\vec Q_1\times\overline{\vec Q_2}
-\;}.
-$$
-
-The scalar part is $\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2^{*})=\sum_{\mu\in\{t,x,y,z\}}\varepsilon_\mu Q_{1\mu}\overline{Q_{2\mu}}$, conjugate-linear in the coordinates of the second element; the vector part is the one displayed.
-
-**The two insertions together, and the fundamental symmetry.** The scalar part is the Krein form, $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2^{*})$, with the definite companion $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$; the quaternion conjugation $J={}^{\natural}$ is its **fundamental symmetry**:
-$$
-J^2=\mathrm{id},\qquad
-\langle\tilde Q_2,J\tilde Q_1\rangle_{\natural*}=\langle J\tilde Q_2,\tilde Q_1\rangle_{\natural*},\qquad
-\langle\tilde Q_1,J\tilde Q_1\rangle_{\natural*}=\lVert\tilde Q_1\rVert^2>0\quad(\tilde Q_1\neq0).
-$$
-The bridge between the indefinite and the definite form is
-$$
-\boxed{\;\langle\tilde Q_2,\tilde Q_1\rangle_{\natural*}=\langle\tilde Q_2,J\tilde Q_1\rangle_{*}=\langle\tilde Q_2,\tilde Q_1^{\natural}\rangle_{*}\;}
-$$
-The eigenspaces of $J$ are the centre and the vector subspace, of complex dimensions $1$ and $3$; they are definite of the two signs and Krein-orthogonal, so $\mathbb{B}=\mathbb{B}_{C}\oplus\mathbb{V}_{\mathbb{B}}$ is a fundamental decomposition. Among the fundamental symmetries, $J$ is the unique one that is a unital $\mathbb{C}$-algebra anti-automorphism: such a symmetry fixes $e_t$, so its $+1$-eigenspace is a positive line containing $e_t$, of complex dimension one, and is therefore the centre; it is ${}^{\natural}$. It is not the only fundamental symmetry: every positive definite line $\mathbb{C}(e_t+\tilde V)$ gives the reflection in it, and $J$ is the member $\tilde V=0$.
+This article compares the four: the choices of the slots, how each factor enters, the conjugate of a product, the four scalar parts and vector parts, the left multiplications, the annihilators, the restriction to the real quaternion subspace, the property table and the identities.
 
 ## The Two Choices and the Remaining Conjugations
 
@@ -489,7 +365,7 @@ $$
 \tilde Q_1^{\natural}\tilde Q_2^{*} = \natural(\tilde Q_1)\,\natural(\bar{\tilde Q}_2) ,
 $$
 
-the general plain bilinear product itself being read with no insertion. Here the complex conjugation $\bar{\cdot}$ conjugates the coefficients, ${}^{\natural}$ negates the vector units, the two commute, and $\tilde Q_2^{*} = \natural(\bar{\tilde Q}_2) = \bar{\tilde Q_2^{\natural}}$. The map ${}^{\natural}$ is a $\mathbb{C}$-linear anti-automorphism of $\mathbb{B}$, and $\bar{\cdot}$ is an automorphism of its underlying real algebra that is conjugate-linear over $\mathbb{C}$ (*The Group of Involutions of the Biquaternion Algebra*). Two rows of the table are read off from the insertion: the reversed order in which the left multiplications of the $\natural$-product compose follows from the anti-automorphism, $\natural(\tilde Q_1\tilde Q_2) = \natural(\tilde Q_2)\natural(\tilde Q_1)$, and the conjugate-linearity in the second argument of the two star-products follows from the conjugate-linearity of $\bar{\cdot}$.
+the general plain bilinear product itself being read with no insertion. Here the complex conjugation $\bar{\cdot}$ conjugates the coefficients, ${}^{\natural}$ negates the vector units, the two commute, and $\tilde Q_2^{*} = \natural(\bar{\tilde Q}_2) = \bar{\tilde Q_2^{\natural}}$. The map ${}^{\natural}$ is a $\mathbb{C}$-linear anti-automorphism of $\mathbb{B}$, and $\bar{\cdot}$ is an automorphism of its underlying real algebra that is conjugate-linear over $\mathbb{C}$ (*The Four Conjugations*). Two rows of the table are read off from the insertion: the reversed order in which the left multiplications of the $\natural$-product compose follows from the anti-automorphism, $\natural(\tilde Q_1\tilde Q_2) = \natural(\tilde Q_2)\natural(\tilde Q_1)$, and the conjugate-linearity in the second argument of the two star-products follows from the conjugate-linearity of $\bar{\cdot}$.
 
 Only the general plain bilinear product is a multiplication in the sense of algebra. It is $\mathbb{C}$-bilinear in both arguments, associative, commutative in its scalar part alone, and unital with a two-sided unit; it is the product that makes $\mathbb{B}$ an associative algebra with unit over $\mathbb{C}$, and it is the one whose associated structures — the remarkable subspaces, the Jordan and the Lie structures of *Symmetric and Antisymmetric Decomposition of the Four General Products*, the zero divisors and the idempotents — the rest of the category develops.
 
@@ -499,7 +375,7 @@ The two products carrying the star are not multiplications of a bilinear $\mathb
 
 The order of the four general products is the order of the two slots: the first slot is read plain or through ${}^{\natural}$ and runs the outer loop, the second plain or through ${}^{*}$ and runs the inner loop, so the quaternionic bilinear product is the second case and the plain sesquilinear product the third. The general plain bilinear product is the multiplication of the associative unital algebra; the general quaternionic bilinear product is the same multiplication with ${}^{\natural}$ in the first slot, non-associative and unital on the left alone; the general plain sesquilinear product is the derived operation, the multiplication the sesqualgebra takes; and the general quaternionic sesquilinear product is the same derived operation with ${}^{\natural}$ in the first slot, with no unit at all.
 
-Each of the four general products is read as a multiplication in an article of its own: the general plain bilinear product in *Introduction to the Algebra of Biquaternions*, the general quaternionic bilinear product in *Introduction to the General Quaternionic Algebra*, the general plain sesquilinear product in *Introduction to the General Plain Sesqualgebra*, and the general quaternionic sesquilinear product in *Introduction to the General Quaternionic Sesqualgebra*; the entries of the table above are the statements those four articles prove or quote.
+Each of the four general products is read as a multiplication in an article of its own: the general plain bilinear product in *The Plain Product*, the general quaternionic bilinear product in *Introduction to the General Quaternionic Algebra*, the general plain sesquilinear product in *Introduction to the General Plain Sesqualgebra*, and the general quaternionic sesquilinear product in *Introduction to the General Quaternionic Sesqualgebra*; the entries of the table above are the statements those four articles prove or quote.
 
 The four rules are also one rule with a conjugation inserted in each slot. The two insertions commute, the four readings form a group $\mathbb{Z}_2\times\mathbb{Z}_2$, and read on a general algebra with its two anti-involutions they give the slot family: the second slot carries the $\mathbb{C}$-bilinearity in the second argument, the left unit and the monoid of left multiplications, the first slot carries the right unit, and associativity and the scalar square are decided by the counterexamples above. That construction, the group of the readings and the table of the slots are *Introduction to the Operators of the Biquaternion Algebra*, §*The Four Readings and Their Group*.
 
@@ -579,7 +455,7 @@ The four are told apart on one element by the square: $\mathrm{Sc}(\tilde Q\tild
 
 ## Further Reading
 
-- [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra, the element, the basis and the four conjugations.
+- [The Plain Product](introduction-to-the-algebra-of-biquaternions.html), for the algebra and its table; [The Quaternionic Product](the-quaternionic-product.html), [The Plain Sesquilinear Product](the-plain-sesquilinear-product.html) and [The Quaternionic Sesquilinear Product](the-quaternionic-sesquilinear-product.html), for the definitions of the other three; [The Complex Four-Dimensional Space](the-complex-four-dimensional-space.html), [The Four Conjugations](the-four-conjugations.html) and [The Four Conjugations](the-four-conjugations.html), for the element and the conjugations.
 - [Introduction to the Operators of the Biquaternion Algebra](introduction-to-the-operators-of-the-biquaternion-algebra.html), for the four readings, the group they form, the slot family and the table of the slots.
 - [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the four scalar parts as forms and their diagonals as algebraic norms.
 - [Symmetric and Antisymmetric Decomposition of the Four General Products](symmetric-and-antisymmetric-decomposition-of-the-four-general-products.html), for the twelve products and the two halves of each general product.

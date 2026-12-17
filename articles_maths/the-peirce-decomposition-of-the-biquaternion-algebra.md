@@ -72,7 +72,7 @@ $$
 =\sum_{s,t}\tilde\Pi_{\mathrm{id},s}\tilde Q\tilde\Pi_{\mathrm{id},t}
 $$
 
-for every $\tilde Q\in\mathbb{B}$. Each corner is nonzero: the diagonal corner contains $\tilde\Pi_{\mathrm{id},s}$, and the mixed corners are nonzero by the lemma, since $\mathbb{B}$ is simple (*Introduction to the Algebra of Biquaternions*). The algebra has complex dimension four, the sum is direct, and it has four nonzero summands; hence each summand is one-dimensional.
+for every $\tilde Q\in\mathbb{B}$. Each corner is nonzero: the diagonal corner contains $\tilde\Pi_{\mathrm{id},s}$, and the mixed corners are nonzero by the lemma, since $\mathbb{B}$ is simple (*The Plain Product*). The algebra has complex dimension four, the sum is direct, and it has four nonzero summands; hence each summand is one-dimensional.
 
 ### The Biquaternion Case
 

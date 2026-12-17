@@ -44,7 +44,7 @@ The readings are readings and not a model. The stratum is cut on the algebra by 
 | the minimal left and right ideals, the idempotents and the projective structure of the module | [The Polarized Module of the Biquaternion Algebra](../articles_maths/the-polarized-module-of-the-biquaternion-algebra.html) |
 | the exponential, its degenerate boundary and the truncation of the series | [Biquaternion Elementary Functions](../articles_maths/biquaternion-elementary-functions.html) |
 | the place of $B^{2}$ outside the four norms, and the multiplicativity of the quaternionic one | [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) |
-| the rank of the two one-sided multiplications, the annihilators and the two-sided operator | [The Four General Products and Their Relations over the Biquaternion Algebra](../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html) |
+| the rank of the two one-sided multiplications, the annihilators and the two-sided operator | [The Relations of the Four Products](../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html) |
 
 The first row owns everything structural. The remaining rows supply what the entry uses and does not build: the Jordan basis, the spectral criterion, the corners, the ideal calculus of the module, and the exponential with its truncated boundary.
 

@@ -11,7 +11,7 @@ $$
 
 An element is **N-degenerate** when $N=0$. This article studies the zero cone, separates its punctured part into the pure family and the non-pure family, gives explicit parametrisations and annihilator bases, proves the closure properties under products and scalar multiples, and records the restrictions to the Hermitian and anti-Hermitian subspaces and the matrix readings.
 
-A non-zero N-degenerate element is exactly a **zero divisor** of the algebra. The scalar $N$, the identity $\tilde Q\tilde Q^{\natural}=Ne_t$ and the annihilators are *The Scalar $N$ and the Annihilators in the Biquaternion Algebra*. The complementary case $N\neq0$ and the invertibles are *N-Regular Elements in the Biquaternion Algebra*. The algebra and its coordinates are *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*.
+A non-zero N-degenerate element is exactly a **zero divisor** of the algebra. The scalar $N$, the identity $\tilde Q\tilde Q^{\natural}=Ne_t$ and the annihilators are *The Scalar $N$ and the Annihilators in the Biquaternion Algebra*. The complementary case $N\neq0$ and the invertibles are *N-Regular Elements in the Biquaternion Algebra*. The algebra and its coordinates are *The Four Conjugations*.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the unit, $\vec e_x^2=\vec e_y^2=\vec e_z^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclically. An element is
 

@@ -16,11 +16,11 @@ with $a=1,2$ and complex coefficients, and
 $$
 B_a^2=Q_{ax}^2+Q_{ay}^2+Q_{az}^2,\qquad \langle\tilde Q_a\rangle_{\natural}=Q_{at}^2+B_a^2 .
 $$
-The scalar part is $\mathrm{Sc}$, the complex bilinear products of the vector parts are $(\vec Q_1,\vec Q_2)$ and $\vec Q_1\times\vec Q_2$, and the three conjugations are ${}^{\natural}$ (quaternion conjugation), the overbar (coefficient conjugation) and ${}^{*}$ (Hermitian conjugation), as in *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*.
+The scalar part is $\mathrm{Sc}$, the complex bilinear products of the vector parts are $(\vec Q_1,\vec Q_2)$ and $\vec Q_1\times\vec Q_2$, and the three conjugations are ${}^{\natural}$ (quaternion conjugation), the overbar (coefficient conjugation) and ${}^{*}$ (Hermitian conjugation), as in *The Four Conjugations*.
 
 **The result in one line.** In this frame the four forms are the four quarter-traces $\tfrac14\operatorname{Tr}(L_1L_2)$, $\tfrac14\operatorname{Tr}(L_1^{\mathsf T}L_2)$, $\tfrac14\operatorname{Tr}(L_1L_2^{\dagger})$ and $\tfrac14\operatorname{Tr}(L_1^{\mathsf T}L_2^{\dagger})$; the symmetric part of the plain product is the anticommutator and the antisymmetric part is the commutator, which is traceless; and the symmetric part of the quaternionic product is the quaternionic form times the identity, so that $L_1^{\mathsf T}L_2+L_2^{\mathsf T}L_1$ is a scalar matrix.
 
-**Boundaries.** The frame, the two families and the switch are *$M_4(\mathbb{C})$ Axis-Free Representation*; this article takes the matrices from there and never rebuilds them. The general theory of the change of frame is *Families of Matrix Representations*. The four general products and the twelve products are *The Four General Products and Their Relations over the Biquaternion Algebra* and *Symmetric and Antisymmetric Decomposition of the Four General Products*. The four forms and the four norms, on the algebra and without matrices, are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*. The same content at the element size is *$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms*, and in the matrix-unit basis it is *$M_4(\mathbb{C})$ Pauli Representation : Products, Forms and Norms*.
+**Boundaries.** The frame, the two families and the switch are *$M_4(\mathbb{C})$ Axis-Free Representation*; this article takes the matrices from there and never rebuilds them. The general theory of the change of frame is *Families of Matrix Representations*. The four general products and the twelve products are *The Relations of the Four Products* and *Symmetric and Antisymmetric Decomposition of the Four General Products*. The four forms and the four norms, on the algebra and without matrices, are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*. The same content at the element size is *$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms*, and in the matrix-unit basis it is *$M_4(\mathbb{C})$ Pauli Representation : Products, Forms and Norms*.
 
 ## The Two Elements and Their Three Companion Matrices
 
@@ -421,7 +421,7 @@ The frame's contribution is one line: the transpose is the quaternion conjugatio
 - [$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms](m2c-pauli-representation-products-forms-norms.html), for the same content at the element size.
 - [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the four forms and the four norms without matrices.
 - [Symmetric and Antisymmetric Decomposition of the Four General Products](symmetric-and-antisymmetric-decomposition-of-the-four-general-products.html), for the two exchanges and the twelve products.
-- [The Four General Products and Their Relations over the Biquaternion Algebra](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the four products.
+- [The Relations of the Four Products](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the four products.
 - [Families of Matrix Representations](families-of-matrix-representations.html), for the change of frame and the general theory of the two families.
-- [The Element, the Coordinates and the Conjugations in the Biquaternion Algebra](the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html), for the four conjugations.
+- [The Four Conjugations](the-four-conjugations.html), for the four conjugations.
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra and the multiplication table.

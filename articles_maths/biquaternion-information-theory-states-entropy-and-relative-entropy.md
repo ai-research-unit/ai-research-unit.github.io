@@ -19,7 +19,7 @@ This is the lead article of the Biquaternion Information Theory sub-subcategory.
 | Relative entropy | Umegaki form $2\,\mathrm{Sc}\,\tilde\rho(\log\tilde\rho-\log\sigma)$ in nats |
 | Informational sector | The Hermitian slice $\mathbb B_\Psi$ when the algebra is meant; the physics construction and menu subsection also use the phrase, and the two uses are distinguished by context |
 
-The convention of the algebra is that of *Introduction to the Algebra of Biquaternions* and *The Biquaternion Algebra as a JB-Algebra*. Thus
+The convention of the algebra is that of *The Plain Product* and *The Biquaternion Algebra as a JB-Algebra*. Thus
 $$
 \mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H,\qquad
 \mathbb B_\Psi=\{Q\in\mathbb B:Q^*=Q\}
@@ -246,7 +246,7 @@ $$
 
 ## Further Reading
 
-- [Introduction to the Algebra of Biquaternions](introduction-to-the-algebra-of-biquaternions.html). The algebra, its star and the basis.
+- [The Plain Product](introduction-to-the-algebra-of-biquaternions.html). The algebra, its star and the basis.
 - [The Biquaternion Algebra as a JB-Algebra](the-biquaternion-algebra-as-a-jb-algebra.html). The positive cone, order unit and state space.
 - [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html). The spectral projectors used above.
 - [Gibbs States and the Modular Hamiltonian](gibbs-states-and-the-modular-hamiltonian.html). The same relative entropy in the general Part III setting.

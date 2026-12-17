@@ -23,7 +23,7 @@ The corpus is not uniform about what it postulates, and the distinction between 
 
 | Item | Status in the corpus | Owner |
 |---|---|---|
-| The algebra $\mathbb{B}$, its product and its conjugations | postulated | *Introduction to the Algebra of Biquaternions* |
+| The algebra $\mathbb{B}$, its product and its conjugations | postulated | *The Plain Product* |
 | The interval and the four-vectors of relativity | derived from $\mathbb{B}_{\Phi}$ | *Four-Vectors and the Interval* |
 | The Lorentz group and its action | derived as the norm-one group | *The Lorentz Group as Biquaternion Norm Automorphisms* |
 | The state space and the Born form | derived from $\mathbb{B}_{\Psi}$ | *States, Observables and the Born Weight* |

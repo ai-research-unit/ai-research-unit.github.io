@@ -291,7 +291,7 @@ The four of this article is not the four of the singular decomposition. The two 
 | $c(M)$ | the coefficient array, $c_{\mu\nu}=\tfrac14\operatorname{tr}(T_{\mu\nu}^{\dagger}M)$ | *The Length and the Two Ranks on $M_n(\mathbb{C})$* |
 | $c_{\tilde Q}$ | the coefficient vector of an element, so that $c(L_{\tilde Q_1}R_{\tilde Q_2})=c_{\tilde Q_1}c_{\tilde Q_2}^{\mathsf T}$ | this article |
 | $\ell(M)$ | the length, the least number of products | *The Length and the Two Ranks on $M_n(\mathbb{C})$* |
-| $\natural$ | the quaternion conjugation | *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra* |
+| $\natural$ | the quaternion conjugation | *The Four Conjugations* |
 | $\operatorname{Sc}$ | the scalar part | *Algebra and Element Conventions* |
 | $\operatorname{rank}$ | the rank of a family of vectors, hence of an array | *Algebra and Element Conventions* |
 | $\mathcal P_{\tilde U,\tilde V}$ | the unweighted rank-one endomorphism of the singular decomposition | *The SVD Decomposition of Endomorphisms of the Biquaternion Algebra* |

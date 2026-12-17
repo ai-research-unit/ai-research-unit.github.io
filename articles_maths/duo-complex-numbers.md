@@ -12,7 +12,7 @@ The article states the definitions and the elementary propositions that every la
 
 One warning is stated at once. **The number that measures the size of $\mathbb{C}^2$ is not a property of the set: it is $2$ over $\mathbb{C}$ and $4$ over $\mathbb{R}$.** The two numbers are both correct, they count different things, and no statement in this category is allowed to leave the field implicit.
 
-The space is also the natural module of the matrix algebra. The algebra $M_2(\mathbb{C})$ acts on $\mathbb{C}^2$ by $TQ$, and $M_2(\mathbb{C})$ is the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$; the space is therefore the simple module, or the spinor module, of the biquaternion algebra (*The Endomorphisms of $\mathbb{C}^2$*, and *Introduction to the Algebra of Biquaternions*). Nothing of that reading is used below: the space is fixed first, and the operators come after.
+The space is also the natural module of the matrix algebra. The algebra $M_2(\mathbb{C})$ acts on $\mathbb{C}^2$ by $TQ$, and $M_2(\mathbb{C})$ is the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$; the space is therefore the simple module, or the spinor module, of the biquaternion algebra (*The Endomorphisms of $\mathbb{C}^2$*, and *The Plain Product*). Nothing of that reading is used below: the space is fixed first, and the operators come after.
 
 ## The Set and the Two Scalar Structures
 

@@ -40,7 +40,7 @@ so that $\mathsf M_2(\vec e_k)=-i\sigma_k$. The representation is called Pauli b
 
 **What this article leaves out.** The sixteen products $L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu}$ are a basis of the whole algebra $M_4(\mathbb{C})$, not only of the two copies, so every endomorphism has a coefficient matrix $c(M)$ in that basis and a length $\ell(M)=\operatorname{rank}c(M)$. That chain is the subject of the companion article *$M_4(\mathbb{C})$ Pauli Representation : Operators*. This article stops at the two families and at the algebra they generate.
 
-**Boundaries.** The algebra, the multiplication table and the four conjugations are *Introduction to the Algebra of Biquaternions* and *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*. The general theory of the two families, of the stitch and of the change of frame is *Families of Matrix Representations*; this article is one instance of it, worked out in full. The same element in the coefficient basis is *$M_4(\mathbb{C})$ Axis-Free Representation*, and at the element size the block is *$M_2(\mathbb{C})$ Pauli Representation*.
+**Boundaries.** The algebra, the multiplication table and the four conjugations are *The Plain Product* and *The Four Conjugations*. The general theory of the two families, of the stitch and of the change of frame is *Families of Matrix Representations*; this article is one instance of it, worked out in full. The same element in the coefficient basis is *$M_4(\mathbb{C})$ Axis-Free Representation*, and at the element size the block is *$M_2(\mathbb{C})$ Pauli Representation*.
 
 ## The Matrix-Unit Basis
 
@@ -320,7 +320,7 @@ $$
 L(\tilde Q)^{\dagger}=L(\tilde Q^{*}),\qquad
 R(\tilde Q)^{\dagger}=R(\tilde Q^{*}),
 $$
-with $\tilde Q^{*}=\bar Q_te_t-\overline{\vec Q}$ the Hermitian conjugation of *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*.
+with $\tilde Q^{*}=\bar Q_te_t-\overline{\vec Q}$ the Hermitian conjugation of *The Four Conjugations*.
 
 **Why the two matrices differ.** The transpose acts on the tensor factor that carries the element: $C_L$ acts on the second factor, where $A$ sits in $L$, and $C_R$ acts on the first, where $A^{\mathsf T}$ sits in $R$. The conjugation $\natural$ is the transpose composed with the two copies of $\sigma_2$ in that factor, which is why a transposition costs a sign change of the vector part and nothing else.
 
@@ -902,7 +902,7 @@ The trace, the determinant, the spectrum and the rank are the same in every basi
 **Families of Matrix Representations** and the general theory:
 
 - [Families of Matrix Representations](families-of-matrix-representations.html), for the two families, the stitch and the change of frame in general.
-- [The Element, the Coordinates and the Conjugations in the Biquaternion Algebra](the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html), for the four conjugations and the coordinate systems.
+- [The Four Conjugations](the-four-conjugations.html), for the four conjugations and the coordinate systems.
 - [$M_2(\mathbb{C})$ Pauli Representation](m2c-pauli-representation.html), for this article continued at the element size: the block $A$ read on its own, with the trace $2Q_t$, the determinant $\langle\tilde Q\rangle_{\natural}$ and the four norms.
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra and the multiplication table.
 - [Matrix Representations Conventions](matrix-representations-conventions.html), for the canonical frame and the tensor displays of the two copies.

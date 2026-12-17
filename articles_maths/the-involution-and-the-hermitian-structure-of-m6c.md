@@ -22,7 +22,7 @@ $$
 
 The anti-Hermitian matrices form the real Lie algebra $\mathfrak{u}(6)$ of dimension $36$; the traceless anti-Hermitian matrices form $\mathfrak{su}(6)$ of dimension $35$. The form is definite, so its only isotropic vector is $0$. This is the sharp contrast with the biquaternion algebra, whose conjugation is $\mathbb{C}$-linear and whose trace form has a nonzero null cone.
 
-The article assumes the coordinates and the trace pairing of *The Element, the Coordinates and the Trace of $M_6(\mathbb{C})$*. It uses no topology beyond the finite-dimensional metric. The polar decomposition is *The Polar Decomposition of $M_6(\mathbb{C})$*; the $*$-unitary group is *The Exponential and the Lie Group of $M_6(\mathbb{C})$*; the real forms of the biquaternion algebra are *Introduction to the Algebra of Biquaternions*.
+The article assumes the coordinates and the trace pairing of *The Element, the Coordinates and the Trace of $M_6(\mathbb{C})$*. It uses no topology beyond the finite-dimensional metric. The polar decomposition is *The Polar Decomposition of $M_6(\mathbb{C})$*; the $*$-unitary group is *The Exponential and the Lie Group of $M_6(\mathbb{C})$*; the real forms of the biquaternion algebra are *The Plain Product*.
 
 ## The Conjugate Transpose
 

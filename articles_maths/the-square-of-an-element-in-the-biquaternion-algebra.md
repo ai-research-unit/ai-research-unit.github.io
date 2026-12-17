@@ -4,7 +4,7 @@
 
 The square is the first operation of the algebra that is not linear. This article computes it on the general element, in the coordinates of that element, and reads the two parts of the result. It then reads the square as a condition: when the square is central, when it vanishes, and when it equals the element again.
 
-The article is form-free. It uses the product, the coefficients and the scalar–vector split of *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*, and it pairs no two different elements. No norm and no form appears.
+The article is form-free. It uses the product, the coefficients and the scalar–vector split of *The Complex Four-Dimensional Space*, and it pairs no two different elements. No norm and no form appears.
 
 ## The Formula
 
@@ -133,7 +133,7 @@ The quantity $B^2$ is the scalar of the square of the pure part, $\vec Q^2=-B^2e
 
 ## Further Reading
 
-- [The Element, the Coordinates and the Conjugations](the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html), for the split and the coefficients.
+- [The Complex Four-Dimensional Space](the-complex-four-dimensional-space.html), for the split and the coefficients.
 - [Nilpotents](the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html), for the elements whose square vanishes.
 - [Idempotents](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the elements fixed by their square.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the degenerate cone.

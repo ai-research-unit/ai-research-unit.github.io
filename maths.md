@@ -6609,10 +6609,21 @@
 
 ### Algebra
 
-#### The Algebra of Biquaternions
+#### The Four-Dimensional Complex Space
 
-<a href="articles_maths/introduction-to-the-algebra-of-biquaternions.html">Introduction to the Algebra of Biquaternions</a>
-<!-- the construction $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ and the basis; the multiplication, its table and its coordinate rule; the algebra axioms, left alternativity and the isolation among the twelve products; the multiplication as a scalar extension; the structure map, the centre and central simplicity; the two-generator presentation; the absence of division, proved by $(e_t+i\vec e_x)(e_t-i\vec e_x)=0$. No form and no norm are used; the element, the coordinates, the conjugations and the matrix model are the companion articles. -->
+<a href="articles_maths/the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>
+<!-- the complex vector space $\mathbb{C}^{4}$ with basis $e_t,\vec e_x,\vec e_y,\vec e_z$ and the scalar imaginary $i$; the generic element $\tilde Q=Q_te_t+\vec Q$ and its real, complex and quaternionic coordinate systems; the eight real coordinates and the four complex ones; the scalar–vector split; the labels of the four directions and the two free bits, the cyclic order of $x,y,z$ and the sign of $i$; no product and no table. -->
+
+<a href="articles_maths/the-complex-structure-j.html">The Complex Structure $J$</a>
+<!-- the operator $J(\tilde Q)=i\tilde Q$; $J^2=-I$; a real-linear map is $\mathbb{C}$-linear if and only if $TJ=JT$ and $\mathbb{C}$-antilinear if and only if $TJ=-JT$; the linear–antilinear decomposition of a real-linear map; the real reading of the space and its real form. No product is used. -->
+
+<a href="articles_maths/the-four-conjugations.html">The Four Conjugations</a>
+<!-- the four maps ${}^{\natural}$, $\bar{\cdot}$, ${}^{*}=\bar{\cdot}\circ{}^{\natural}$, $\flat=-{}^{*}$; their sign patterns on the eight real coordinates; the linear or antilinear class of each; the involutions and their composites; the Klein four-group $V_4$, its Cayley table, its three subgroups and the three splittings; the orbits; the anti-Hermitian conjugation outside the group. No product is used. -->
+
+#### The Four Products (first approach)
+
+<a href="articles_maths/introduction-to-the-algebra-of-biquaternions.html">The Plain Product</a>
+<!-- the plain product $\tilde Q_1\tilde Q_2$: the rule on the basis, the sixteen-entry table and the scalar–vector form; associativity, the unit and the algebra axioms; $\mathbb{B}\cong\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$; the centre, central simplicity and the two-generator presentation; the absence of division by $(e_t+i\vec e_x)(e_t-i\vec e_x)=0$. -->
 
 <a href="articles_maths/the-axis-free-construction-of-the-biquaternion-algebra.html">The Axis-Free Construction of the Biquaternion Algebra</a>
 <!-- The biquaternion algebra is fixed by the same four units as the quaternion algebra, one central imaginary $i$, and the same ten statements on the units, read with complex coefficients. The three vector units enter the data in the same way, the scalar $i$ is central and names no direction, and the construction therefore names no axis. -->
@@ -6620,11 +6631,20 @@
 <a href="articles_maths/the-cayley-dickson-construction-of-the-biquaternion-algebra.html">The Cayley–Dickson Construction of the Biquaternion Algebra</a>
 <!-- A note on the order of the corpus. This article is not the preferred construction of the algebra, and it is kept for the questions only it can answer. It reads the ladder in three layers, and two of the three spend a vector unit on a field: the first rung makes $\vec e_z$ the imaginary unit of $\mathbb{C}$, the second makes $\vec e_x$ the adjoined unit and computes $\vec e_y=\vec e_z\vec e_x$, and the third adds the central scalar $i$ to a construction that already carries a direction. -->
 
-<a href="articles_maths/the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html">The Element, the Coordinates and the Conjugations in the Biquaternion Algebra</a>
-<!-- the element $\tilde Q=Q_te_t+\vec Q$, its coefficients and its scalar-vector split; the real, complex and quaternionic coordinate systems; the complex structure $J$ and the linear and antilinear maps; the four conjugations, their definitions and the split by commutation with $J$; and the real reading of the algebra. No form is used. -->
+<a href="articles_maths/the-quaternionic-product.html">The Quaternionic Product</a>
+<!-- the product $\tilde Q_1^{\natural}\tilde Q_2$, the plain product with ${}^{\natural}$ in the first slot; the sixteen-entry table with the three vector rows negated; the scalar–vector form; $\mathbb{C}$-bilinear, left unit, not associative. -->
 
-<a href="articles_maths/the-group-of-involutions-of-the-biquaternion-algebra.html">The Group of Involutions of the Biquaternion Algebra</a>
-<!-- The biquaternion algebra carries two conjugations. The quaternion conjugation ${}^{\natural}$ is $\mathbb{C}$-linear and changes the sign of the vector part. The Hermitian conjugation ${}^{*}$ is antilinear and conjugates the coefficients as well. Both are involutions, both reverse the order of a product, and they commute. The identity, the two maps and their composite therefore make a set of four that is closed under composition. That set is the Klein four-group $V_{4}\cong\mathbb{Z}_{2}\times\mathbb{Z}_{2}$. -->
+<a href="articles_maths/the-plain-sesquilinear-product.html">The Plain Sesquilinear Product</a>
+<!-- the product $\tilde Q_1\tilde Q_2^{*}$, the plain product with ${}^{*}$ in the second slot; the sixteen-entry table with the three vector columns negated; the scalar–vector form; $\mathbb{C}$-linear in the first argument and conjugate-linear in the second; right unit, not associative. -->
+
+<a href="articles_maths/the-quaternionic-sesquilinear-product.html">The Quaternionic Sesquilinear Product</a>
+<!-- the product $\tilde Q_1^{\natural}\tilde Q_2^{*}$, the plain product with ${}^{\natural}$ in the first slot and ${}^{*}$ in the second; the sixteen-entry table with the three vector rows and the three vector columns negated; the scalar–vector form; no unit. -->
+
+<a href="articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html">The Relations of the Four Products</a>
+<!-- the four products compared: the two slot choices and the remaining conjugations; how each factor enters; the conjugate of a product; the four scalar parts and the four vector parts; the left multiplications, the annihilators and the restriction to the quaternion subspace; the property table, the failure of associativity, the alternative, flexible and degree-three identities and which of the four is a multiplication; the hyperbolic basis of the plain product. -->
+
+<a href="articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra</a>
+<!-- the four forms are the scalar parts of the four general products, $\langle\tilde Q_1,\tilde Q_2\rangle=\mathrm{Sc}(K_1(\tilde Q_1)K_2(\tilde Q_2))$ with $K_1$ the identity or ${}^{\natural}$ and $K_2$ the identity or ${}^{*}$, and at equal arguments they give four algebraic norms. -->
 
 #### Matrix Representations
 
@@ -6643,13 +6663,16 @@
 #### Subspaces of the Biquaternion Algebra
 
 <a href="articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>
-<!-- The Hermitian and anti-Hermitian subspaces of the biquaternion algebra, their complementary decomposition and the block intersections, with the particular matrix forms in the axis-free, compressed Pauli 2x2 and Pauli 4x4 representations. -->
+<!-- The Hermitian and anti-Hermitian subspaces of the biquaternion algebra, their defining conditions and bases, the complementary decomposition and the coordinate blocks, with the particular matrix forms in the axis-free, compressed Pauli 2x2 and Pauli 4x4 representations. -->
 
 <a href="articles_maths/the-centre-subspace-and-the-vector-subspace.html">The Centre Subspace and the Vector Subspace</a>
-<!-- The centre and the vector subspace of the biquaternion algebra, the scalar-vector decomposition, the coordinate blocks and the intersection and sum tables, with the matrix forms in the three representations. -->
+<!-- The centre and the vector subspace of the biquaternion algebra, the scalar-vector decomposition, the coordinate blocks and the Clifford grades, with the matrix forms in the three representations. -->
 
 <a href="articles_maths/the-quaternion-subspace-and-the-anti-quaternion-subspace.html">The Quaternion Subspace and the Anti-Quaternion Subspace</a>
-<!-- The quaternion and anti-quaternion subspaces of the biquaternion algebra, the real-imaginary decomposition, their coordinate blocks and intersections, and the matrix shapes in the three representations. -->
+<!-- The quaternion and anti-quaternion subspaces of the biquaternion algebra, the real-imaginary decomposition, their coordinate blocks and the basis of each, and the matrix shapes in the three representations. -->
+
+<a href="articles_maths/relations-between-the-subspaces-of-the-biquaternion-algebra.html">Relations Between the Subspaces of the Biquaternion Algebra</a>
+<!-- The three decompositions of the six remarkable subspaces; the four real coordinate blocks $A_1,A_2,B_1,B_2$ as common intersections; each subspace as the sum of one scalar and one vector block; the full intersection and sum tables, with the dimension features, and the involutions on the subspaces. No product is used. -->
 
 #### Spectrality in the Biquaternion Algebra (first approach)
 
@@ -6696,10 +6719,10 @@
 <!-- This article solves the square-root problem in the biquaternion algebra $\mathbb{B}$: given $\tilde Q\in\mathbb{B}$, find every $\tilde{Ζ}\in\mathbb{B}$ with The method needs no Clifford algebra, no norm and no form. It is the same vector–scalar split that solves the three central cases $\tilde{Ζ}^2=-1,0,+1$ in *The Square Roots of One and the Idempotents of the Biquaternion Algebra* and *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*, carried one step further:… -->
 
 <a href="articles_maths/the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html">The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</a>
-<!-- Of the four general products of *The Four General Products and Their Relations over the Biquaternion Algebra*, exactly one makes the underlying complex space of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ an associative unital $\mathbb{C}$-algebra; the algebra is *Introduction to the Algebra of Biquaternions*, and its multiplication is the general plain bilinear product of two biquaternions, $\tilde Q_1\tilde Q_2$, the product being the one of the algebra. That product is the one read throughout this article. -->
+<!-- Of the four general products of *The Relations of the Four Products*, exactly one makes the underlying complex space of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ an associative unital $\mathbb{C}$-algebra; the algebra is *The Plain Product*, and its multiplication is the general plain bilinear product of two biquaternions, $\tilde Q_1\tilde Q_2$, the product being the one of the algebra. That product is the one read throughout this article. -->
 
 <a href="articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html">The Square Roots of One and the Idempotents of the Biquaternion Algebra</a>
-<!-- The multiplication of the algebra $\mathbb{B}$ is the plain product $\tilde Q_1\tilde Q_2$ of *Introduction to the Algebra of Biquaternions*, and that product is the one read throughout this article. The article treats two subjects, and in this order. The first is the square roots of the central value $+1$, the elements $\tilde{Ζ}\in\mathbb{B}$ with -->
+<!-- The multiplication of the algebra $\mathbb{B}$ is the plain product $\tilde Q_1\tilde Q_2$ of *The Plain Product*, and that product is the one read throughout this article. The article treats two subjects, and in this order. The first is the square roots of the central value $+1$, the elements $\tilde{Ζ}\in\mathbb{B}$ with -->
 
 #### The Idempotents, the Ideals and the Peirce Decomposition
 
@@ -6769,7 +6792,7 @@
 
 #### The Four General Products
 
-<a href="articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html">The Four General Products and Their Relations over the Biquaternion Algebra</a>
+<a href="articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html">The Relations of the Four Products</a>
 <!-- The underlying complex vector space of $\mathbb{B}$ carries four general products, one to each choice of the two slots: the first factor is read as it stands or through the quaternion conjugation ${}^{\natural}$, the second as it stands or through the Hermitian conjugation ${}^{*}$, and the two choices are independent. The four are the general plain bilinear product $\tilde Q_1\tilde Q_2$, the general quaternionic bilinear product $\tilde Q_1^{\natural}\tilde Q_2$, the general plain sesquilinear product $\tilde Q_1\tilde Q_2^{*}$ and the general quaternionic sesquilinear product $\tilde… -->
 
 <a href="articles_maths/symmetric-and-antisymmetric-decomposition-of-the-four-general-products.html">Symmetric and Antisymmetric Decomposition of the Four General Products</a>
@@ -6827,11 +6850,6 @@
 
 <a href="articles_maths/the-lie-structure-of-the-antisymmetric-quaternionic-sesquilinear-product.html">The Lie Structure of the Antisymmetric Quaternionic Sesquilinear Product</a>
 <!-- the antisymmetrisation of $\tilde Q_1^{\natural}\tilde Q_2^{*}$ read as a Lie-type bracket: the coordinate rule; the Jacobi identity, which fails with the defect of three-dimensional span; the bracket on the vector subspace, where it is the cross product and Jacobi holds, so the failure is again a defect of the scalar part; the table of the twelve brackets and its collisions with the antisymmetric plain product; the Killing form and the radical; the exponential; the closing table of the four antisymmetrisations, the images, the defects and the one that is a Lie algebra; and the place among the four. -->
-
-#### The Four Forms and Their Algebraic Norms
-
-<a href="articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra</a>
-<!-- The four forms are the scalar parts of the four general products, one line read at two arities: $\langle\tilde Q_1,\tilde Q_2\rangle=\mathrm{Sc}\bigl(K_1(\tilde Q_1)K_2(\tilde Q_2)\bigr)$ with $K_1$ the identity or ${}^{\natural}$ and $K_2$ the identity or ${}^{*}$, and at two equal arguments they give four algebraic norms, $\langle\tilde Q\rangle=\langle\tilde Q,\tilde Q\rangle$. -->
 
 #### Algebra with the H Norm
 

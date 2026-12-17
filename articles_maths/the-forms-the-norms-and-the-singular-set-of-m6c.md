@@ -20,7 +20,7 @@ a complex hypersurface of complex dimension $35$ and real codimension two. The s
 
 The Hermitian form is definite, so there is no null cone: the only isotropic vector is $0$. The singular set is a cone, but it is not the isotropic cone of the form. This is the contrast with the biquaternion algebra, whose trace form is indefinite, whose null cone is the zero-divisor cone, and whose link is a five-dimensional manifold.
 
-The article assumes the Hermitian form of *The Involution and the Hermitian Structure of $M_6(\mathbb{C})$* and the rank strata of *The Rank-Two and Rank-Three Splits of $M_6(\mathbb{C})$*. It uses no topology beyond the finite-dimensional metric. The singular values of a matrix are also used in *The Polar Decomposition of $M_6(\mathbb{C})$*; the biquaternion comparison is *Introduction to the Algebra of Biquaternions*.
+The article assumes the Hermitian form of *The Involution and the Hermitian Structure of $M_6(\mathbb{C})$* and the rank strata of *The Rank-Two and Rank-Three Splits of $M_6(\mathbb{C})$*. It uses no topology beyond the finite-dimensional metric. The singular values of a matrix are also used in *The Polar Decomposition of $M_6(\mathbb{C})$*; the biquaternion comparison is *The Plain Product*.
 
 ## The Forms
 

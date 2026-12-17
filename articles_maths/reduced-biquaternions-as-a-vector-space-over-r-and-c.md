@@ -118,7 +118,7 @@ and the passage is exactly the reading of the complex basis $\{1,j\}$ on the rea
 | complex | $1,j$ | $2$ | $\mathbb{C}$ | $(Q_{\blacktriangle},Q_{\blacktriangledown})$ |
 | idempotent | $\Pi_+,\Pi_-$ | $2$ | $\mathbb{C}$ | $(Q_{+},Q_{-})$ |
 
-The first and the third are real- or complex-based readings of the same four real coordinates; the second and the third are two complex bases of the same two-dimensional complex space. The table is the reduced biquaternion instance of the coordinate table of *Introduction to the Algebra of Biquaternions*, with the quaternionic coordinate system absent because the algebra has no quaternionic factor.
+The first and the third are real- or complex-based readings of the same four real coordinates; the second and the third are two complex bases of the same two-dimensional complex space. The table is the reduced biquaternion instance of the coordinate table of *The Plain Product*, with the quaternionic coordinate system absent because the algebra has no quaternionic factor.
 
 ## Linear and Antilinear Maps
 

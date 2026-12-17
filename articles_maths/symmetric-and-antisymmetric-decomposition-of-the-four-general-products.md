@@ -2,13 +2,13 @@
 
 ## Introduction
 
-The complex space of the biquaternion algebra carries four multiplications, the four general products of *The Four General Products and Their Relations over the Biquaternion Algebra*. Each of the four is split into a **symmetric part** and an **antisymmetric part**, and the two parts are operations of the same class as the product they split, so the space carries the **twelve products**. This article writes each of the twelve out, reads the laws that separate them, fixes the operator each carries, and gives the construction, the table and the counts.
+The complex space of the biquaternion algebra carries four multiplications, the four general products of *The Relations of the Four Products*. Each of the four is split into a **symmetric part** and an **antisymmetric part**, and the two parts are operations of the same class as the product they split, so the space carries the **twelve products**. This article writes each of the twelve out, reads the laws that separate them, fixes the operator each carries, and gives the construction, the table and the counts.
 
 The split is a different operation in the two families. For the two $\mathbb{C}$-bilinear products the exchange is the interchange of the two arguments; for the two sesquilinear products the interchange alone returns a product of the opposite type, and the exchange is the interchange followed by the coefficientwise conjugation of the value. The two definitions are stated in §*The Method of the Decomposition*, below, and developed in *The Symmetric and Antisymmetric Parts of an Algebra Product* and *The Symmetric and Antisymmetric Parts of a Sesqualgebra Product*.
 
-The article assumes the four general products from *The Four General Products and Their Relations over the Biquaternion Algebra* and the element, the basis and the four conjugations from *Introduction to the Algebra of Biquaternions*.
+The article assumes the four general products from *The Relations of the Four Products* and the element, the basis and the four conjugations from *The Plain Product*.
 
-Throughout, the element $\tilde Q_1 = Q_{1t} + \vec Q_1$ separates the complex scalar part $Q_{1t}$ from the complex vector part $\vec Q_1 = Q_{1x}\vec e_x+Q_{1y}\vec e_y+Q_{1z}\vec e_z$; $\overline{\vec Q_1}$ is the coefficientwise conjugate of the vector part, $(\vec Q_1,\vec Q_2)$ the complex bilinear dot product and $\vec Q_1\times\vec Q_2$ the complex bilinear cross product, as in *Introduction to the Algebra of Biquaternions*.
+Throughout, the element $\tilde Q_1 = Q_{1t} + \vec Q_1$ separates the complex scalar part $Q_{1t}$ from the complex vector part $\vec Q_1 = Q_{1x}\vec e_x+Q_{1y}\vec e_y+Q_{1z}\vec e_z$; $\overline{\vec Q_1}$ is the coefficientwise conjugate of the vector part, $(\vec Q_1,\vec Q_2)$ the complex bilinear dot product and $\vec Q_1\times\vec Q_2$ the complex bilinear cross product, as in *The Plain Product*.
 
 **The operator.** A product is written by its two slots and the conjugation each one carries. The first slot is read as it stands or through the quaternion conjugation, which separates the plain family from the quaternionic one; the second as it stands or through the Hermitian conjugation, which separates the bilinear class from the sesquilinear one. A symmetric part is taken with the full dot $\bullet$ and an antisymmetric part with the wedge $\wedge$, and the class of the exchange is carried by the subscript, ${}_{*}$ for the plain sesquilinear product, ${}_{\natural}$ for the quaternionic bilinear one and ${}_{\natural*}$ for the quaternionic sesquilinear one. The twelve are $\tilde Q_1\tilde Q_2$, $\tilde Q_1^{\natural}\tilde Q_2$, $\tilde Q_1\tilde Q_2^{*}$, $\tilde Q_1^{\natural}\tilde Q_2^{*}$, $\tilde Q_1\bullet\tilde Q_2$, $\tilde Q_1\bullet_{\natural}\tilde Q_2$, $\tilde Q_1\bullet_{*}\tilde Q_2$, $\tilde Q_1\bullet_{\natural*}\tilde Q_2$, $\tilde Q_1\wedge\tilde Q_2$, $\tilde Q_1\wedge_{\natural}\tilde Q_2$, $\tilde Q_1\wedge_{*}\tilde Q_2$ and $\tilde Q_1\wedge_{\natural*}\tilde Q_2$.
 
@@ -125,7 +125,7 @@ $$
 \tfrac12\bigl(\tilde Q_1^{\natural}\tilde Q_2+\tilde Q_2^{\natural}\tilde Q_1\bigr)=\bigl[Q_{1t}Q_{2t}+(\vec Q_1,\vec Q_2)\bigr].
 $$
 
-The quaternion form $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=Q_{1t}Q_{2t}+(\vec Q_1,\vec Q_2)$ of *The Four General Products and Their Relations over the Biquaternion Algebra* read as a product; its scalar part is $\langle\cdot\rangle$ and its vector part is zero. It is commutative, its values lie in the centre $\mathbb{B}_{C}$ — it compares two elements and returns a multiple of $e_t$ — and it has no unit. It is **not** a Jordan product.
+The quaternion form $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=Q_{1t}Q_{2t}+(\vec Q_1,\vec Q_2)$ of *The Relations of the Four Products* read as a product; its scalar part is $\langle\cdot\rangle$ and its vector part is zero. It is commutative, its values lie in the centre $\mathbb{B}_{C}$ — it compares two elements and returns a multiple of $e_t$ — and it has no unit. It is **not** a Jordan product.
 
 ### The Symmetric Plain Sesquilinear Product (sps)
 
@@ -354,7 +354,7 @@ The six operations of the two bilinear families are $\mathbb{C}$-bilinear and th
 ## Further Reading
 
 - [Idempotents](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), [Nilpotents](the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html) and [Square Roots of an Element](the-square-roots-of-a-general-element-in-the-biquaternion-algebra.html), for the root problems of the algebra product.
-- [The Four General Products and Their Relations over the Biquaternion Algebra](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the four general products, their developed forms, the identities that link them and their comparison.
+- [The Relations of the Four Products](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the four general products, their developed forms, the identities that link them and their comparison.
 - [The Vector Parts of the Products over the Biquaternion Algebra](the-vector-parts-of-the-products-over-the-biquaternion-algebra.html), for the vector half of the twelve, the two-bit rule, the twelve vector parts and their three coincidences, and the component forms.
 - [The Symmetric and Antisymmetric Parts of an Algebra Product](the-symmetric-and-antisymmetric-parts-of-an-algebra-product.html) and [The Symmetric and Antisymmetric Parts of a Sesqualgebra Product](the-symmetric-and-antisymmetric-parts-of-a-sesqualgebra-product.html), for the two definitions of the split, the obstruction of the class and the two admissibility conditions.
 - [The Conjugate-Symmetric and Anti-Conjugate-Symmetric Parts of a Sesquilinear Product](the-conjugate-symmetric-and-anti-conjugate-symmetric-parts-of-a-sesquilinear-product.html), for the adapted exchange that keeps the class.

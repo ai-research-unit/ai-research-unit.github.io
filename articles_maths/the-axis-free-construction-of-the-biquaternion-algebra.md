@@ -10,13 +10,13 @@
 
 **What is left over, and what it costs.** One bit, the same one as for the quaternion algebra: the table needs a cyclic order of the three vector units, and a cyclic order is an orientation and not a direction. The central imaginary adds a second two-element choice, the sign of $i$, and that one is absorbed by the coefficientwise conjugation, which is an automorphism of the algebra and exchanges $i$ with $-i$. Neither bit costs anything. §*What Is Free and What Is Fixed* proves both absorptions.
 
-**The tensor product becomes a theorem.** The base article *Introduction to the Algebra of Biquaternions* defines $\mathbb{B}$ as $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ and derives the table from the tensor product. This article runs the argument the other way: it declares the table, proves the algebra axioms, and then derives the tensor product from the coefficient rule. The two routes reach the same object, and the second shows that the tensor product is a consequence of the coefficient field and not a construction step.
+**The tensor product becomes a theorem.** The base article *The Plain Product* defines $\mathbb{B}$ by its table and proves $\mathbb{B}\cong\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$. This article runs the argument the other way: it declares the table, proves the algebra axioms, and then derives the tensor product from the coefficient rule. The two routes reach the same object, and the second shows that the tensor product is a consequence of the coefficient field and not a construction step.
 
 **What the article contains.** §*The Data* states the four units and the central scalar. §*The Product* gives the rule and shows that complex bilinearity is the whole of the difference from the quaternion algebra. §*The Table* prints the sixteen products. §*The Tensor Product as a Theorem* derives the tensor product. §*Associativity* proves associativity from the four left multipliers, now complex matrices, and records what that display says about the algebra. §*The First Properties* gives the centre, the four conjugations, the norm, the zero divisors, the idempotents and the commutator. §*What Is Free and What Is Fixed* accounts for the two bits. §*The Contrast with the Stack* sets the two constructions side by side.
 
-**The overlap, declared.** The table, the ten statements and several of the properties below overlap *Introduction to the Algebra of Biquaternions* and the doubling article. A construction must produce the object those articles use. What this article adds is the order of the argument, the associativity proof inside the coefficient display, the derivation of the tensor product, and the accounting of what is chosen and what is forced.
+**The overlap, declared.** The table, the ten statements and several of the properties below overlap *The Plain Product* and the doubling article. A construction must produce the object those articles use. What this article adds is the order of the argument, the associativity proof inside the coefficient display, the derivation of the tensor product, and the accounting of what is chosen and what is forced.
 
-**Boundaries.** The algebra as a structure, with its scalar extension, its centre, its structure map and the absence of division, is *Introduction to the Algebra of Biquaternions*, above this article in this category. The stack of three layers is *The Cayley–Dickson Construction of the Biquaternion Algebra*, beside this one. The element, its three coordinate systems and the four conjugations are *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*; the annihilators and the unit criterion are *N-Degenerate Elements in the Biquaternion Algebra*; the forms and their algebraic norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the square of an element and its roots are *The Square of an Element in the Biquaternion Algebra*. The real case of this construction is *The Axis-Free Construction of the Quaternion Algebra*, in the Quaternions category.
+**Boundaries.** The algebra as a structure, with its scalar extension, its centre, its structure map and the absence of division, is *The Plain Product*, above this article in this category. The stack of three layers is *The Cayley–Dickson Construction of the Biquaternion Algebra*, beside this one. The element and its three coordinate systems are *The Complex Four-Dimensional Space*; the four conjugations are *The Four Conjugations*; the annihilators and the unit criterion are *N-Degenerate Elements in the Biquaternion Algebra*; the forms and their algebraic norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the square of an element and its roots are *The Square of an Element in the Biquaternion Algebra*. The real case of this construction is *The Axis-Free Construction of the Quaternion Algebra*, in the Quaternions category.
 
 **The particular-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
 
@@ -160,7 +160,7 @@ with all terms complex.
 
 ### The Table Is the Quaternion Table
 
-**The statement.** Every entry is invertible with a real sign. The table is the table of *The Axis-Free Construction of the Quaternion Algebra* and of *Introduction to the Algebra of Biquaternions*, entry for entry.
+**The statement.** Every entry is invertible with a real sign. The table is the table of *The Axis-Free Construction of the Quaternion Algebra* and of *The Plain Product*, entry for entry.
 
 **Why this is the central fact of the construction.** A complex algebra of dimension four needs a table of sixteen complex numbers. This one needs sixteen integers. The coefficient field has enlarged and the multiplication has not changed, which is possible only because the new scalar is central. A reader who wants one sentence for the whole construction has it: the biquaternion algebra is the quaternion algebra with complex coefficients.
 
@@ -188,30 +188,30 @@ and the anti-cyclic triple product is $+e_t$. The identities are those of the qu
 
 **Theorem.** The algebra built above is isomorphic, as an $\mathbb{R}$-algebra, to $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, and the isomorphism carries $i$ to $i\otimes1$.
 
-*Proof.* Write every element as $\tilde Q=\tilde q+i\tilde p$ with $\tilde q,\tilde p\in\mathbb{H}$, the quaternion algebra of real coefficients in the same four units; the decomposition is unique because the four units are $\mathbb{C}$-linearly independent. The map
+*Proof.* Write every element as $\tilde Q=\tilde q+i\tilde q'$ with $\tilde q,\tilde q'\in\mathbb{H}$, the quaternion algebra of real coefficients in the same four units; the decomposition is unique because the four units are $\mathbb{C}$-linearly independent. The map
 
 $$
-\tilde q+i\tilde p\longmapsto \tilde q\otimes1+\tilde p\otimes i
+\tilde q+i\tilde q'\longmapsto \tilde q\otimes1+\tilde q'\otimes i
 $$
 
 is $\mathbb{R}$-linear and bijective, both sides being of real dimension eight. It is multiplicative: on the left,
 
 $$
-(\tilde q_1+i\tilde p_1)(\tilde q_2+i\tilde p_2)=\tilde q_1\tilde q_2-\tilde p_1\tilde p_2+i(\tilde q_1\tilde p_2+\tilde p_1\tilde q_2),
+(\tilde q_1+i\tilde q_1')(\tilde q_2+i\tilde q_2')=\tilde q_1\tilde q_2-\tilde q_1'\tilde q_2'+i(\tilde q_1\tilde q_2'+\tilde q_1'\tilde q_2),
 $$
 
 using the centrality of $i$ and $i^2=-e_t$; on the right, the tensor rule $(a\otimes b)(a'\otimes b')=aa'\otimes bb'$ with $b,b'\in\{1,i\}$ gives
 
 $$
-(\tilde q_1\otimes1+\tilde p_1\otimes i)(\tilde q_2\otimes1+\tilde p_2\otimes i)
-=\tilde q_1\tilde q_2\otimes1+\tilde q_1\tilde p_2\otimes i+\tilde p_1\tilde q_2\otimes i-\tilde p_1\tilde p_2\otimes1 ,
+(\tilde q_1\otimes1+\tilde q_1'\otimes i)(\tilde q_2\otimes1+\tilde q_2'\otimes i)
+=\tilde q_1\tilde q_2\otimes1+\tilde q_1\tilde q_2'\otimes i+\tilde q_1'\tilde q_2\otimes i-\tilde q_1'\tilde q_2'\otimes1 ,
 $$
 
 and the two agree term by term. ∎
 
 **The check.** The two expansions were compared on one hundred random complex pairs, largest residual $2.0\times10^{-15}$.
 
-**The reading.** The tensor product is a theorem here and a definition in *Introduction to the Algebra of Biquaternions*. Both statements are true and they are not rivals: the definition there answers the question what the algebra is made of, and the theorem here answers the question what the algebra built from the table turns out to be. The reverse reading is the useful one for this article, because a construction that begins with a tensor product has already chosen which factor is a field.
+**The reading.** The tensor product is a theorem here and a definition in *The Plain Product*. Both statements are true and they are not rivals: the definition there answers the question what the algebra is made of, and the theorem here answers the question what the algebra built from the table turns out to be. The reverse reading is the useful one for this article, because a construction that begins with a tensor product has already chosen which factor is a field.
 
 **What the theorem does not say.** It does not say that $\mathbb{H}$ is the important factor or that $\mathbb{C}$ is an added layer. The tensor product is symmetric as a set of data, and the choice of the quaternion factor as the one with the vector units is a description, not a construction step.
 
@@ -485,7 +485,7 @@ Two bits are left over and both are absorbed: the orientation of the three vecto
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra as a tensor product, its table, its axioms, its centre and the absence of division.
 - [The Cayley–Dickson Construction of the Biquaternion Algebra](the-cayley-dickson-construction-of-the-biquaternion-algebra.html), for the stack of three layers and the proof that the third is a scalar extension.
 - [The Axis-Free Construction of the Quaternion Algebra](the-axis-free-construction-of-the-quaternion-algebra.html), for the real case, the ten statements and the associativity proof this article repeats.
-- [The Element, the Coordinates and the Conjugations](the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html), for the four conjugations, their group and the three coordinate systems.
+- [The Four Conjugations](the-four-conjugations.html), for the four conjugations, their group and the three coordinate systems.
 - [Zero Divisors and Invertibles](n-degenerate-elements-in-the-biquaternion-algebra.html), for the annihilators, their dimension two, and the unit criterion.
 - [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the norm as a form, its conjugates and its vanishing set.
 - [The Square of an Element](the-square-of-an-element-in-the-biquaternion-algebra.html), for the roots of a general element and the full classification of the idempotents.

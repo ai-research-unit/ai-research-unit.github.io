@@ -4,17 +4,31 @@
 
 ### Algebra
 
-#### The Algebra of Biquaternions
+#### The Four-Dimensional Complex Space
 
-<a href="../articles_maths/introduction-to-the-algebra-of-biquaternions.html">Introduction to the Algebra of Biquaternions</a>
+<a href="../articles_maths/the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>
+
+<a href="../articles_maths/the-complex-structure-j.html">The Complex Structure $J$</a>
+
+<a href="../articles_maths/the-four-conjugations.html">The Four Conjugations</a>
+
+#### The Four Products (first approach)
+
+<a href="../articles_maths/introduction-to-the-algebra-of-biquaternions.html">The Plain Product</a>
 
 <a href="../articles_maths/the-axis-free-construction-of-the-biquaternion-algebra.html">The Axis-Free Construction of the Biquaternion Algebra</a>
 
 <a href="../articles_maths/the-cayley-dickson-construction-of-the-biquaternion-algebra.html">The Cayley–Dickson Construction of the Biquaternion Algebra</a>
 
-<a href="../articles_maths/the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html">The Element, the Coordinates and the Conjugations in the Biquaternion Algebra</a>
+<a href="../articles_maths/the-quaternionic-product.html">The Quaternionic Product</a>
 
-<a href="../articles_maths/the-group-of-involutions-of-the-biquaternion-algebra.html">The Group of Involutions of the Biquaternion Algebra</a>
+<a href="../articles_maths/the-plain-sesquilinear-product.html">The Plain Sesquilinear Product</a>
+
+<a href="../articles_maths/the-quaternionic-sesquilinear-product.html">The Quaternionic Sesquilinear Product</a>
+
+<a href="../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html">The Relations of the Four Products</a>
+
+<a href="../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra</a>
 
 #### Matrix Representations
 
@@ -33,6 +47,8 @@
 <a href="../articles_maths/the-centre-subspace-and-the-vector-subspace.html">The Centre Subspace and the Vector Subspace</a>
 
 <a href="../articles_maths/the-quaternion-subspace-and-the-anti-quaternion-subspace.html">The Quaternion Subspace and the Anti-Quaternion Subspace</a>
+
+<a href="../articles_maths/relations-between-the-subspaces-of-the-biquaternion-algebra.html">Relations Between the Subspaces of the Biquaternion Algebra</a>
 
 #### Spectrality in the Biquaternion Algebra (first approach)
 
@@ -118,7 +134,7 @@
 
 #### The Four General Products
 
-<a href="../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html">The Four General Products and Their Relations over the Biquaternion Algebra</a>
+<a href="../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html">The Relations of the Four Products</a>
 
 <a href="../articles_maths/symmetric-and-antisymmetric-decomposition-of-the-four-general-products.html">Symmetric and Antisymmetric Decomposition of the Four General Products</a>
 
@@ -159,10 +175,6 @@
 <a href="../articles_maths/the-lie-structure-of-the-antisymmetric-plain-sesquilinear-product.html">The Lie Structure of the Antisymmetric Plain Sesquilinear Product</a>
 
 <a href="../articles_maths/the-lie-structure-of-the-antisymmetric-quaternionic-sesquilinear-product.html">The Lie Structure of the Antisymmetric Quaternionic Sesquilinear Product</a>
-
-#### The Four Forms and Their Algebraic Norms
-
-<a href="../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra</a>
 
 #### Algebra with the H Norm
 

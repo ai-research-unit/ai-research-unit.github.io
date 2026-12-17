@@ -8,11 +8,11 @@
 
 The biquaternion algebra is the complexification of the quaternion algebra, and this article builds it as a stack of three layers. The first two are the rungs of the Cayley–Dickson doubling that carry the real numbers to the quaternions: the unit $\vec e_z$ adjoined to $\mathbb{R}$ gives $\mathbb{C}$, and the unit $\vec e_x$ adjoined to $\mathbb{C}$ under the twisting rule gives $\mathbb{H}$. The third layer is the scalar imaginary $i$, adjoined to $\mathbb{H}$ as a central element.
 
-The article asks one question about the third layer and answers it: whether it is a fourth rung of the same ladder. It is not. The Cayley–Dickson double of an associative algebra is associative exactly when that algebra is commutative, so no double of $\mathbb{H}$ is associative, while $\mathbb{B}$ is associative. The move that produces $\mathbb{B}$ is the **scalar extension**: it adjoins a central element, which *Introduction to the Algebra of Biquaternions* calls the gate, and it leaves the four units of $\mathbb{H}$, their squares and their products untouched.
+The article asks one question about the third layer and answers it: whether it is a fourth rung of the same ladder. It is not. The Cayley–Dickson double of an associative algebra is associative exactly when that algebra is commutative, so no double of $\mathbb{H}$ is associative, while $\mathbb{B}$ is associative. The move that produces $\mathbb{B}$ is the **scalar extension**: it adjoins a central element, which *The Plain Product* calls the gate, and it leaves the four units of $\mathbb{H}$, their squares and their products untouched.
 
 The rest follows from reading the third layer against the first two. It keeps the multiplication table, the associativity and the non-commutativity of the quaternion layer, it changes the centre from the real line to the complex line, and it destroys the division property. The mechanism of the last is short: every unit direction of the quaternion layer, multiplied by $i$, has square $+e_t$, so the layer carries the idempotents $\tfrac12(e_t\pm i\vec u)$ and the zero divisors $(e_t+i\vec e_x)(e_t-i\vec e_x)$.
 
-**The boundaries.** The full Cayley–Dickson construction of $\mathbb{H}$, with the nine derivations of Hamilton's rules and the argument that fixes the twist, is *The Cayley–Dickson Construction of the Quaternion Algebra*, in the Quaternion Algebra category. The algebra $\mathbb{B}$, its table, its axioms and the proof that it is not a division algebra are *Introduction to the Algebra of Biquaternions*, above this article in this category. The element, its three coordinate systems and the four conjugations are *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*; the algebraic norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the zero divisors and the unit criterion are *N-Degenerate Elements in the Biquaternion Algebra*; the general doubling and its associativity criterion are *Quadratic Forms over Algebras and Norms*; the tensor product is *Tensor Products of Algebras*.
+**The boundaries.** The full Cayley–Dickson construction of $\mathbb{H}$, with the nine derivations of Hamilton's rules and the argument that fixes the twist, is *The Cayley–Dickson Construction of the Quaternion Algebra*, in the Quaternion Algebra category. The algebra $\mathbb{B}$, its table, its axioms and the proof that it is not a division algebra are *The Plain Product*, above this article in this category. The element and its three coordinate systems are *The Complex Four-Dimensional Space*; the four conjugations are *The Four Conjugations*; the algebraic norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the zero divisors and the unit criterion are *N-Degenerate Elements in the Biquaternion Algebra*; the general doubling and its associativity criterion are *Quadratic Forms over Algebras and Norms*; the tensor product is *Tensor Products of Algebras*.
 
 **What the construction uses.** One unit for the first rung, $\vec e_z$; one unit for the second, $\vec e_x$; one scalar for the third, $i$. The third vector direction, $\vec e_y$, is computed and not adjoined, $\vec e_y=\vec e_z\vec e_x$. The letters j and k are not used at any layer: the three directions keep the letters $x$, $y$ and $z$, and the remaining letter is the scalar $i$.
 
@@ -110,7 +110,7 @@ $$
 i^2=-e_t,\qquad i\,\tilde q=\tilde q\,i\quad\text{for every }\tilde q\in\mathbb{H} .
 $$
 
-The first is the square; the second says that $i$ is **central**, and it is the property that separates this layer from the two rungs below it. A central element of square $-e_t$ is what *Introduction to the Algebra of Biquaternions* calls a gate: it is the same datum as a complex algebra structure on a real algebra, with the scalar action $(a+ib)\tilde Q=a\tilde Q+b\,i\tilde Q$. Multiplication by $i$, the map $J(\tilde Q)=i\tilde Q$, is therefore the complex structure of the algebra, and it is the one of *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*.
+The first is the square; the second says that $i$ is **central**, and it is the property that separates this layer from the two rungs below it. A central element of square $-e_t$ is what *The Plain Product* calls a gate: it is the same datum as a complex algebra structure on a real algebra, with the scalar action $(a+ib)\tilde Q=a\tilde Q+b\,i\tilde Q$. Multiplication by $i$, the map $J(\tilde Q)=i\tilde Q$, is therefore the complex structure of the algebra, and it is the one of *The Four Conjugations*.
 
 **The space.** Every element of the layer is written uniquely as
 
@@ -118,7 +118,7 @@ $$
 \tilde Q=\tilde q+i\tilde q',\qquad \tilde q,\tilde q'\in\mathbb{H} ,
 $$
 
-and the eight elements $e_t,\vec e_x,\vec e_y,\vec e_z,i,i\vec e_x,i\vec e_y,i\vec e_z$ are a real basis. The real dimension is eight and the complex dimension, with $i$ as the scalar, is four. The algebra is the tensor product $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ of the complex algebra and the quaternion algebra, by *Tensor Products of Algebras* and by §*The Tensor Product of the Two Multiplications* of *Introduction to the Algebra of Biquaternions*.
+and the eight elements $e_t,\vec e_x,\vec e_y,\vec e_z,i,i\vec e_x,i\vec e_y,i\vec e_z$ are a real basis. The real dimension is eight and the complex dimension, with $i$ as the scalar, is four. The algebra is the tensor product $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ of the complex algebra and the quaternion algebra, by *Tensor Products of Algebras* and by §*The Tensor Product of the Two Multiplications* of *The Plain Product*.
 
 **The product rule.** For two elements,
 
@@ -130,7 +130,7 @@ $$
 
 **The table does not change.** The sixteen products of $e_t,\vec e_x,\vec e_y,\vec e_z$ are those of §*Rung Two: The Quaternion Algebra*, unchanged, because $i$ is never a factor of a product of two units: it is central, so it moves to the front of every term. This is why the table of a complex quaternion algebra is a table of real quaternions.
 
-**The scalar-vector split.** The element splits as $\tilde Q=Q_te_t+\vec Q$ with the complex scalar $Q_t$ and the complex vector part $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, as in *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*. The two halves are recovered from the element by
+**The scalar-vector split.** The element splits as $\tilde Q=Q_te_t+\vec Q$ with the complex scalar $Q_t$ and the complex vector part $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, as in *The Four Conjugations*. The two halves are recovered from the element by
 
 $$
 \tilde q=\tfrac12\bigl(\tilde Q+\bar{\tilde Q}\bigr),\qquad \tilde q'=\tfrac{1}{2i}\bigl(\tilde Q-\bar{\tilde Q}\bigr),
@@ -188,7 +188,7 @@ $$
 Z(\mathbb{B})=\{Q_te_t\}=\mathbb{C}e_t ,
 $$
 
-of real dimension two. *Proof.* The commutator $[X,Y]=XY-YX$ with a vector unit reads $[\tilde Q,\vec e_x]=2Q_z\vec e_y-2Q_y\vec e_z$, which vanishes exactly when $Q_y=Q_z=0$, and the two other commutators are its cyclic permutations. So centrality forces the three vector coefficients to vanish, and conversely every $Q_te_t$ is central because $i$ commutes with the four units. This is §*The Scalars Are the Centre* of *Introduction to the Algebra of Biquaternions*, read in the coordinates of the construction.
+of real dimension two. *Proof.* The commutator $[X,Y]=XY-YX$ with a vector unit reads $[\tilde Q,\vec e_x]=2Q_z\vec e_y-2Q_y\vec e_z$, which vanishes exactly when $Q_y=Q_z=0$, and the two other commutators are its cyclic permutations. So centrality forces the three vector coefficients to vanish, and conversely every $Q_te_t$ is central because $i$ commutes with the four units. This is §*The Scalars Are the Centre* of *The Plain Product*, read in the coordinates of the construction.
 
 **The centre across the layers.** The centre grows at the first rung, shrinks at the second and grows again at the third.
 
@@ -231,7 +231,7 @@ $$
 (e_t+i\vec e_x)(e_t-i\vec e_x)=e_t^2-(i\vec e_x)^2=e_t-e_t=0 .
 $$
 
-This is the witness of §*Central Simplicity and the Absence of Division* of *Introduction to the Algebra of Biquaternions*, and the two accounts agree.
+This is the witness of §*Central Simplicity and the Absence of Division* of *The Plain Product*, and the two accounts agree.
 
 **The division property is gone.** In $\mathbb{H}$ the only idempotents are $0$ and $e_t$, because $x^2=x$ gives $x(x-e_t)=0$ and the algebra has no zero divisors. In $\mathbb{B}$ every $\Pi_+$ of the family is a non-zero idempotent which is not the unit, so no such element is invertible, and the algebra is not a division algebra. The layer has kept the table and the associativity of $\mathbb{H}$ and has lost the property that made the table a division table.
 
@@ -268,7 +268,7 @@ $$
 
 **What each does.** All three are involutions. The conjugation $\natural$ is $\mathbb{C}$-linear, it fixes the scalar $i$ and the scalar line, and it reverses the three directions. The coefficient conjugation is conjugate-linear, it fixes the quaternion layer and it sends $i$ to $-i$. The star is conjugate-linear.
 
-**Which ones reverse the order.** The conjugation and the star reverse the order of a product, $(\tilde Q_1\tilde Q_2)^{\natural}=\tilde Q_2^{\natural}\tilde Q_1^{\natural}$ and $(\tilde Q_1\tilde Q_2)^{*}=\tilde Q_2^{*}\tilde Q_1^{*}$, and the coefficient conjugation does not: it is an automorphism, $\overline{\tilde Q_1\tilde Q_2}=\bar{\tilde Q_1}\,\bar{\tilde Q_2}$. The reason is that it conjugates the scalar field alone and fixes the quaternion factor, and a field is commutative. The composite of the star and the conjugation is the coefficient conjugation, an automorphism and not an anti-automorphism, and this is the identity $\bar{\cdot}={}^{\natural}{}^{*}$ of *The Group of Involutions of the Biquaternion Algebra*.
+**Which ones reverse the order.** The conjugation and the star reverse the order of a product, $(\tilde Q_1\tilde Q_2)^{\natural}=\tilde Q_2^{\natural}\tilde Q_1^{\natural}$ and $(\tilde Q_1\tilde Q_2)^{*}=\tilde Q_2^{*}\tilde Q_1^{*}$, and the coefficient conjugation does not: it is an automorphism, $\overline{\tilde Q_1\tilde Q_2}=\bar{\tilde Q_1}\,\bar{\tilde Q_2}$. The reason is that it conjugates the scalar field alone and fixes the quaternion factor, and a field is commutative. The composite of the star and the conjugation is the coefficient conjugation, an automorphism and not an anti-automorphism, and this is the identity $\bar{\cdot}={}^{\natural}{}^{*}$ of *The Four Conjugations*.
 
 **The norm.** For every element,
 
@@ -334,15 +334,15 @@ two-sided, because $\tilde Q^{\natural}\tilde Q=N(\tilde Q)e_t$ by the same comp
 | $i$ | the central scalar imaginary, $i^2=-e_t$ | this article, the third layer |
 | $w=u+v\vec e_z$ | the generic element of the base $\mathbb{C}$ | this article, rung one |
 | $\tilde q$ | the generic element of $\mathbb{H}$, $w_1+w_2\vec e_x$ | this article, rung two |
-| $\tilde Q=\tilde q+i\tilde q'$ | the generic element of $\mathbb{B}$ | *Introduction to the Algebra of Biquaternions* |
-| $Q_\mu=q_\mu+iq'_\mu$ | a complex coefficient and its two real parts | *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra* |
-| $\vec Q$ | the vector part, $Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ | *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra* |
-| $\natural$ | the quaternion conjugation, $\mathbb{C}$-linear | *The Group of Involutions of the Biquaternion Algebra* |
-| $\bar{\cdot}$ | the coefficient conjugation, $i\mapsto-i$ | *The Group of Involutions of the Biquaternion Algebra* |
-| ${}^{*}$ | the composite $\bar{\cdot}\circ\natural$, the Hermitian conjugation | *The Group of Involutions of the Biquaternion Algebra* |
+| $\tilde Q=\tilde q+i\tilde q'$ | the generic element of $\mathbb{B}$ | *The Plain Product* |
+| $Q_\mu=q_\mu+iq'_\mu$ | a complex coefficient and its two real parts | *The Four Conjugations* |
+| $\vec Q$ | the vector part, $Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ | *The Four Conjugations* |
+| $\natural$ | the quaternion conjugation, $\mathbb{C}$-linear | *The Four Conjugations* |
+| $\bar{\cdot}$ | the coefficient conjugation, $i\mapsto-i$ | *The Four Conjugations* |
+| ${}^{*}$ | the composite $\bar{\cdot}\circ\natural$, the Hermitian conjugation | *The Four Conjugations* |
 | $N(\tilde Q)$ | $Q_t^2+Q_x^2+Q_y^2+Q_z^2$, the scalar of $\tilde Q\tilde Q^{\natural}$ | *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra* |
 | $\Pi_\pm$ | $\tfrac12(e_t\pm i\vec u)$, the idempotents of the layer | this article |
-| $J$ | the complex structure $\tilde Q\mapsto i\tilde Q$ | *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra* |
+| $J$ | the complex structure $\tilde Q\mapsto i\tilde Q$ | *The Four Conjugations* |
 
 ## Further Reading
 

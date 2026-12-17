@@ -114,7 +114,15 @@ Two checks fix the normalisation: the pole coefficient is $\tfrac13$ per complex
 
 **The constant for a heavy fermion multiplet.** The same transverse coefficient for a Dirac fermion is $\tfrac23 T(R)\ln(M^2/\mu^2)$ with no additive constant at one loop in MS-bar (the tensor reduction uses only $B_0$-type integrals, whose finite part is a pure logarithm); a Weyl or Majorana field is half this. At $\mu=M$ it is zero too.
 
-**What this leaves at $M_{\mathrm{VR}}$.** The heavy content is scalar multiplets (the sextet of $\Xi$, the sixteen real components of $\Delta_R$), one Majorana neutrino (a fermion), and the right vector triplet $W_R{}^\pm,Z_R$. The scalars and the fermion give $\Delta_i=0$ at one loop at $\mu=M_{\mathrm{VR}}$; their threshold effect is entirely logarithmic and is carried by the finite decoupling shift of the couplings below the threshold. The vector triplet's constant — the transverse coefficient of a massive vector multiplet (gauge, ghost and quartic diagrams) — is the one finite constant at this threshold that is not computed here, and it is proportional to $C_2$ of the gauge group the heavy vector transforms under.
+**The constant for a heavy vector multiplet.** A massive vector in a background gauge field: in the background-field gauge the multiplet's one-loop effective action is a sum of determinants of second-order operators, all with mass $M$ — the vector ($-D^2 g_{\mu\nu}+M^2 g_{\mu\nu}+2ieF_{\mu\nu}$), the Goldstone and the ghost ($-D^2+M^2$). The coefficient of $F_{\mu\nu}F^{\mu\nu}$ at zero momentum is the $a_2$ heat-kernel coefficient of those operators, and its proper-time integral is
+
+$$
+\int_0^\infty ds\,s^{-1}e^{-M^2s}=\frac1\epsilon+\ln\frac{\mu^2}{M^2}+\dots
+$$
+
+in $\overline{\mathrm{MS}}$: a pure logarithm, no additive constant, for the vector as for the Goldstone and the ghost. The vector's constant vanishes at one loop too, and its log coefficient is the multiplet's $b$: the adjoint value $\tfrac{11}{3}C_2$ for the gauge part, $C_2=2$ for the $\mathrm{SU}(2)_R$ triplet, $22/3$.
+
+**What this leaves at $M_{\mathrm{VR}}$.** The heavy content is scalar multiplets (the sextet of $\Xi$, the sixteen real components of $\Delta_R$), one Majorana neutrino (a fermion), and the right vector triplet $W_R{}^\pm,Z_R$. Every heavy multiplet — scalar, fermion, vector — gives $\Delta_i=0$ at one loop at $\mu=M_{\mathrm{VR}}$; the threshold matching is purely logarithmic at one loop, and the first non-zero constant is a two-loop one (not computed).
 
 4.3 What "the running" then means. Between thresholds the couplings evolve with the beta functions of the fields present. The beta coefficients are the content of the thresholds: at each stage the coefficient changes when a field leaves. The one-loop coefficients are
 

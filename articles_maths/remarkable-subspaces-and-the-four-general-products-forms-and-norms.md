@@ -14,7 +14,7 @@ The chain decides what each level can see. The **product** is the finest object:
 
 Two facts organise the article. First, the four products have the **same value set** on each subspace, because the two conjugations that distinguish them preserve every subspace of the list; the four differ in the structure they leave on the value, not in where they send a pair. Second, the symmetrisation and the bracket close on more subspaces than the product; the symmetrisation closes on the same subspaces for all four products, while the bracket closure depends on the product, and the Jordan and Jacobi identities decide which closures are algebras. The result is a small table of algebras, carried by six subspaces and four products, and it is stated in $\S$*The Four General Products* and justified subspace by subspace.
 
-The article assumes the algebra and the conjugations of *Introduction to the Algebra of Biquaternions* and the subspaces, their bases and dimensions, and the coordinate blocks of *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*. The products, their relations and their comparison are *The Four General Products and Their Relations over the Biquaternion Algebra*; the forms and the algebraic norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the two halves of a product are *Symmetric and Antisymmetric Decomposition of the Four General Products*. None of that is restated. What the article adds is the reading of the chain on the six subspaces, the common value set, the collapse patterns, the real and imaginary parts of the restrictions, the inertias, and the separation the subspaces impose on the four norms. The physical interpretation of the two sectors is deferred to *States, Observables and the Born Weight* and *Four-Vectors and the Interval*, and is recalled only in $\S$*The Material Interpretation*. The article replaces the three earlier articles that treated the four general products, the four forms and the four algebraic norms on the remarkable subspaces separately.
+The article assumes the algebra and the conjugations of *The Plain Product* and the subspaces, their bases and dimensions, and the coordinate blocks of *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*. The products, their relations and their comparison are *The Relations of the Four Products*; the forms and the algebraic norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the two halves of a product are *Symmetric and Antisymmetric Decomposition of the Four General Products*. None of that is restated. What the article adds is the reading of the chain on the six subspaces, the common value set, the collapse patterns, the real and imaginary parts of the restrictions, the inertias, and the separation the subspaces impose on the four norms. The physical interpretation of the two sectors is deferred to *States, Observables and the Born Weight* and *Four-Vectors and the Interval*, and is recalled only in $\S$*The Material Interpretation*. The article replaces the three earlier articles that treated the four general products, the four forms and the four algebraic norms on the remarkable subspaces separately.
 
 ## Notational Conventions
 
@@ -89,7 +89,7 @@ For a complex-valued form $\digamma_{\mathrm{map}}$ on a real subspace $U$ the r
 
 ## The Four General Products
 
-Every subspace is a fixed or anti-fixed space of one of the four conjugations of *The Group of Involutions of the Biquaternion Algebra*, and the two conjugations ${}^{\natural}$ and ${}^{*}$ preserve every subspace of the list. This one observation settles the value set of the four products before any coordinate is written.
+Every subspace is a fixed or anti-fixed space of one of the four conjugations of *The Four Conjugations*, and the two conjugations ${}^{\natural}$ and ${}^{*}$ preserve every subspace of the list. This one observation settles the value set of the four products before any coordinate is written.
 
 ### The common value set
 
@@ -457,7 +457,7 @@ $$
 \mathbb{B}_{H}^{\natural}\mathbb{B}_{H}^{*}=\mathbb{B}_{H}\;}.
 $$
 
-It is therefore closed under all four products at once, and it is an associative subalgebra for exactly one of them, the general plain bilinear product; under that product it is the division algebra of the real quaternions, since the norm is a sum of four real squares and vanishes only at the origin. The other three products are not associative there: their counterexamples in *The Four General Products and Their Relations over the Biquaternion Algebra* §*The Failure of Associativity* are triples of the quaternion subspace, so each of them fails associativity inside the subspace already.
+It is therefore closed under all four products at once, and it is an associative subalgebra for exactly one of them, the general plain bilinear product; under that product it is the division algebra of the real quaternions, since the norm is a sum of four real squares and vanishes only at the origin. The other three products are not associative there: their counterexamples in *The Relations of the Four Products* §*The Failure of Associativity* are triples of the quaternion subspace, so each of them fails associativity inside the subspace already.
 
 **The symmetrisation.** Only the general plain bilinear symmetrisation gives a **Jordan algebra**:
 
@@ -849,7 +849,7 @@ So the corpus's four forms are, on the two complex subspaces, **four intervals a
 
 ## Further Reading
 
-- [The Four General Products and Their Relations over the Biquaternion Algebra](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the four products, their coordinate rules, their relations and their comparison.
+- [The Relations of the Four Products](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the four products, their coordinate rules, their relations and their comparison.
 - [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the forms and the algebraic norms themselves, their Gram matrices, their isometry groups and their separation.
 - [Symmetric and Antisymmetric Decomposition of the Four General Products](symmetric-and-antisymmetric-decomposition-of-the-four-general-products.html), for the twelve operations, the two exchanges and the Jordan and Jacobi failures used here.
 - [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), for the six subspaces, their defining conditions, their bases, their dimensions and their role.

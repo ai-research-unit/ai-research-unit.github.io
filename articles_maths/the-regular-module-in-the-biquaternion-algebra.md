@@ -199,7 +199,7 @@ An additive subgroup closed under left multiplication by $\mathbb{B}$ is automat
 
 **Proposition.** $\operatorname{End}_{\mathbb{B}\text{-}\mathbb{B}}(\mathbb{B})\cong Z(\mathbb{B})=\mathbb{C}e_t$, of complex dimension one.
 
-*Proof.* A bimodule endomorphism is both a left and a right multiplication, $L_{\tilde Q_1}=R_{\tilde Q_2}$; evaluating at $e_t$ gives $\tilde Q_1=\tilde Q_2$, so the multiplier is central. Conversely a central multiplier is a bimodule map, since $L_{\tilde Q}=R_{\tilde Q}$ commutes with both actions. The centre is $\mathbb{C}e_t$ by *Introduction to the Algebra of Biquaternions*.
+*Proof.* A bimodule endomorphism is both a left and a right multiplication, $L_{\tilde Q_1}=R_{\tilde Q_2}$; evaluating at $e_t$ gives $\tilde Q_1=\tilde Q_2$, so the multiplier is central. Conversely a central multiplier is a bimodule map, since $L_{\tilde Q}=R_{\tilde Q}$ commutes with both actions. The centre is $\mathbb{C}e_t$ by *The Plain Product*.
 
 The simple module $S=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, its basis, its left action and its endomorphism ring are constructed in *The Polarized Module of the Biquaternion Algebra*; the regular module is the direct sum $S\oplus S$ of two copies.
 

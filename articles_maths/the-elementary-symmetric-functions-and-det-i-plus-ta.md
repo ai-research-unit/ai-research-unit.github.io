@@ -146,7 +146,7 @@ $$
 
 separating the two distinct eigenvalues from the double one. The orbits are the strata of *The Minimal Polynomial and the Jordan Form*: two distinct eigenvalues, one eigenvalue with a diagonalisable matrix, and one eigenvalue with a nontrivial Jordan block, the last being the single orbit of $A\ne\lambda\mathrm{I}$ with $\Delta=0$.
 
-**The biquaternion norm is not the determinant.** At $n=2$ the algebra is the biquaternion algebra $\mathbb{B}$, and the article *Introduction to the Algebra of Biquaternions* attaches to each element a real norm $N$. That norm is real-valued and indefinite, while $\det$ is complex-valued and multiplicative; the two agree in neither inertia nor domain. The determinant of the matrix of $q$ is the complex number $\det q$, and the statement $N(q)=\det q$ is false for a biquaternion. What survives is the trace: $\operatorname{tr}$ is complex-linear on $\mathbb{B}$, and its real part is the real part of the biquaternion trace.
+**The biquaternion norm is not the determinant.** At $n=2$ the algebra is the biquaternion algebra $\mathbb{B}$, and the article *The Plain Product* attaches to each element a real norm $N$. That norm is real-valued and indefinite, while $\det$ is complex-valued and multiplicative; the two agree in neither inertia nor domain. The determinant of the matrix of $q$ is the complex number $\det q$, and the statement $N(q)=\det q$ is false for a biquaternion. What survives is the trace: $\operatorname{tr}$ is complex-linear on $\mathbb{B}$, and its real part is the real part of the biquaternion trace.
 
 ## Summary
 

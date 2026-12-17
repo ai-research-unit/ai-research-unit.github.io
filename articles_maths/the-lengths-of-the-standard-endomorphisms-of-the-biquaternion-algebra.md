@@ -15,7 +15,7 @@
 **Boundaries.** The theorem, the array and the strata are *The Length of an Endomorphism of the Biquaternion Algebra: Four Two-Sided Products*. The rest is carried by five articles, and each contributes one object of this one:
 
 - *Operators Acting on One Side* and *Operators Acting on Two Sides*, the four families and their laws;
-- *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*, the basis and $\natural$;
+- *The Four Conjugations*, the basis and $\natural$;
 - *The Transposition of the Two Sides*, the transpose of the model;
 - *The Hermitian Pair of Operators Acting on Two Sides*, the pair $\Theta_{\tilde Q}$;
 - *The Sylvester Operator and the Kronecker Sum of $M_4(\mathbb{C})$*, the derivation.
@@ -229,7 +229,7 @@ The length is not a function of the rank of the operator. Two rank-one projectio
 | $D_a$ | the diagonal scaling $\sum_\mu a_\mu x_\mu e_\mu$ | this article |
 | $b_t,b_x,b_y,b_z$ | the four signed averages of $a$ | this article |
 | $\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2}$ | a complete orthogonal pair of idempotents | *Special Element and Peirce Conventions* |
-| $\natural$ | the quaternion conjugation | *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra* |
+| $\natural$ | the quaternion conjugation | *The Four Conjugations* |
 
 ## Further Reading
 

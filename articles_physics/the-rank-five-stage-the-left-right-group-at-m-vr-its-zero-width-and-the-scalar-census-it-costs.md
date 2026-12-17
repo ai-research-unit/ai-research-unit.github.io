@@ -238,7 +238,7 @@ The word needs a section, because in standard field theory it has no referent. A
 
 What the corpus actually does, stated plainly. The primordial model has one gauge group, $\mathrm{SU}(4)$, one coupling and one declaration above $M_{\mathrm{VR}}$, and it recovers the Standard Model below $M_{\mathrm{VR}}$. It does not claim that a factor is created dynamically by breaking the fifteen alone. It claims that the effective description at $M_{\mathrm{VR}}$ has fifteen generators, of which nine are the kernel and six are borne by an index — and that this fifteen is not a subalgebra of the old fifteen but a rearrangement of them. The rank arithmetic $3+1+1=5$ is a statement about the description at the scale. The arrival is licensed by one postulate, the representation of $\Xi$ carrying the right index, and it is the corpus's construction of the weak sector: with the breaking $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ at the same scale, the stage is the left–right group, then $Y=T_{3R}+\tfrac12(B-L)$ leaves the Standard Model at rank four, and the electroweak vacuum at $v$ leaves rank three.
 
-The honest status is therefore this: the recovery of the Standard Model from the primordial $\mathrm{SU}(4)$ model is the corpus's construction, and the one structural postulate is the doublet index carried by $\Delta_R$; the further choices are parameters of the threshold sector, $g_L$, $g_R$, $v_R$, $\lambda_R$, $\lambda_R'$, $\kappa$, $\lambda_X$, listed in the threshold ledger. A reader who dislikes the postulate is entitled to; what is not available is an arrival without one, and the corpus says so in the article that introduces it.
+The honest status is therefore this: the recovery of the Standard Model from the primordial $\mathrm{SU}(4)$ model is the corpus's construction, and the one structural postulate is the doublet index carried by $\Delta_R$; the further choices are parameters of the threshold sector, $g_L$, $g_R$, $v_R$, $\lambda_R$, $\lambda_R'$, $\kappa$, $\lambda_X$, $\lambda_t$, $\lambda_s$, listed in the threshold ledger. A reader who dislikes the postulate is entitled to; what is not available is an arrival without one, and the corpus says so in the article that introduces it.
 
 What the arrival would have to look like to be a dynamical derivation of the weak couplings rather than a construction of the weak sector from the one postulated index. Three things, and the corpus has none of them: **a dynamics** in which the weak couplings are generated rather than inserted; **a criterion** distinguishing a factor that arrived at $M_{\mathrm{VR}}$ from one that was always there with all its bosons at that scale; and **a prediction** at a scale where the two differ. The corpus's own review states the consequence without softening it: *no experiment today separates it from the Standard Model.*
 
@@ -420,7 +420,169 @@ with dimensionless coefficients. The first is the one that splits the lines: on 
 
 **Naturalness of $\kappa$.** $\kappa$ has mass dimension one and no symmetry protects it, since nothing forbids the cubic and no parity takes $\Delta_R\to-\Delta_R$ while leaving $\Xi$ fixed. Its natural size is the largest scale in the sector, $\kappa\sim v_C$ or $\kappa\sim M_{\mathrm{VR}}$; a value far below $v_C$ is a tuning and is stated as one. No relation between $\kappa$ and the other couplings is assumed.
 
-**The threshold ledger.** Relative to the one-group phase the threshold sector adds seven parameters — $g_L$, $g_R$, $v_R$ (equivalently $\mu_R$), $\lambda_R$, $\lambda_R'$ and the cross-coupling coefficients $\kappa$, $\lambda_X$ (with $\lambda_t,\lambda_s$ shifting depth only) — beside the one structural postulate, the weak index; the electroweak doublet $H$ and its potential are the Standard Model's own. The assumptions, listed once: (i) the weak index on $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$; (ii) the stage doublet placed at $M_{\mathrm{VR}}$ with $v_R\simeq v_C$; (iii) $g_L,g_R$ free at the threshold; (iv) $\kappa\sim v_C$ by naturalness, not by symmetry; (v) $\lambda_X$ of natural size, $\lambda_X=O(1)$.
+**The threshold ledger.** Relative to the one-group phase the threshold sector adds nine parameters — $g_L$, $g_R$, $v_R$ (equivalently $\mu_R$), $\lambda_R$, $\lambda_R'$, and the four cross-coupling coefficients $\kappa$ (dimension one) and $\lambda_X$, $\lambda_t$, $\lambda_s$ (dimensionless; $\lambda_t$ and $\lambda_s$ shift the depth only and do not split the lines) — beside the one structural postulate, the weak index; the electroweak doublet $H$ and its potential are the Standard Model's own. The assumptions, listed once: (i) the weak index on $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$; (ii) the stage doublet placed at $M_{\mathrm{VR}}$ with $v_R\simeq v_C$; (iii) no relation between $g_L,g_R$ beyond matching; (iv) $\kappa\sim v_C$ by naturalness, not by symmetry; (v) $\lambda_X$ of natural size, $\lambda_X=O(1)$. Three of the nine are fixed by the Standard Model data once the threshold scale is chosen: $g_L(M_{\mathrm{VR}})=g_2(M_{\mathrm{VR}})$ and $g_R(M_{\mathrm{VR}})$ from $g_Y^{-2}=g_R^{-2}+(2g_4)^{-2}$ with $g_4=g_3(M_{\mathrm{VR}})$, and $v_R=v_C$ by assumption (ii). The threshold sector therefore adds six free couplings — $\lambda_R$, $\lambda_R'$, $\kappa$, $\lambda_X$, $\lambda_t$, $\lambda_s$ — and the scale $M_{\mathrm{VR}}$, which the data bound below and do not predict; no gauge coupling is independent at fixed $M_{\mathrm{VR}}$.
+
+**One-loop running of the threshold couplings, closed scalar system.** In the $\mathrm{SU}(4)$-invariant operator basis (a strict subspace of the full stage-invariant space: see *The stage-invariant basis* below) the scalar potential is
+
+$$
+V_{\mathrm{quartic}}=\sum_{a=1}^{11}\lambda_a\,Q_a,\qquad
+V_{\mathrm{cubic}}=\sum_{b=1}^{5}h_b\,C_b,
+$$
+
+with the eleven quartics
+
+$$
+\begin{aligned}
+Q_1&=\operatorname{tr}\Xi^4,& Q_2&=(\operatorname{tr}\Xi^2)^2,& Q_3&=(\operatorname{tr}G)^2,& Q_4&=\operatorname{tr}G^2,\\
+Q_5&=\operatorname{tr}(X\Xi^2),& Q_6&=\operatorname{tr}G\,\operatorname{tr}\Xi^2,& Q_7&=\operatorname{tr}G\,(\operatorname{tr}\Xi)^2,& Q_8&=(\operatorname{tr}\Xi)^2\operatorname{tr}\Xi^2,\\
+Q_9&=(\operatorname{tr}\Xi)^4,& Q_{10}&=\operatorname{tr}\Xi^3\,\operatorname{tr}\Xi,& Q_{11}&=\operatorname{tr}(X\Xi)\,\operatorname{tr}\Xi,
+\end{aligned}
+$$
+
+with couplings \((\lambda_1,\lambda_2,\lambda_R,\lambda_R',\lambda_X,\lambda_t,\lambda_s,\lambda_3,\lambda_4,\lambda_5,\lambda_{tX})\), and the five cubics
+
+$$
+C_1=\operatorname{tr}(X\Xi),\quad C_2=\operatorname{tr}\Xi^3,\quad C_3=\operatorname{tr}\Xi\,\operatorname{tr}\Xi^2,\quad C_4=(\operatorname{tr}\Xi)^3,\quad C_5=\operatorname{tr}G\,\operatorname{tr}\Xi,
+$$
+
+with couplings \((\kappa,h_3,h_2,h_1,h_G)\). Here \(X=\Delta_R\Delta_R^\dagger\), \(G=\Delta_R^\dagger\Delta_R\); the threshold potential used in this article (traceless \(\Xi\), minimal cross-coupling, no cubics) is the slice \(\lambda_3=\lambda_4=\lambda_5=\lambda_{tX}=0\), \(h_3=h_2=h_1=h_G=0\). In the scalar sector only, the one-loop beta functions are \(16\pi^2\beta=\frac12\operatorname{Tr}M^2\) for the quartics and \(16\pi^2\beta=\frac12\operatorname{Tr}(M_4M_3)\) for the cubics, with \(M_4,M_3\) the Hessians in the 32 real components (16 for \(\Xi\), 16 for \(\Delta_R\)); the coefficient vector is projected back on the invariant basis. All coefficients are integers:
+
+$$
+\begin{aligned}
+16\pi^2\beta_{\lambda_1}&=64\lambda_1^2+96\lambda_1\lambda_2+72\lambda_1\lambda_5+8\lambda_X^2+36\lambda_5^2,\\
+16\pi^2\beta_{\lambda_2}&=24\lambda_1^2+128\lambda_1\lambda_2+24\lambda_1\lambda_3+192\lambda_2^2+32\lambda_2\lambda_3+24\lambda_2\lambda_5+16\lambda_X\lambda_t+32\lambda_t^2\\
+&\quad+32\lambda_3^2+48\lambda_3\lambda_5+9\lambda_5^2,\\
+16\pi^2\beta_{\lambda_R}&=192\lambda_R^2+192\lambda_R\lambda_R'+48\lambda_R'^2+\lambda_X^2+16\lambda_X\lambda_t+4\lambda_X\lambda_s+32\lambda_t^2+16\lambda_t\lambda_s\\
+&\quad+4\lambda_t\lambda_{tX}+32\lambda_s^2+16\lambda_s\lambda_{tX}+\lambda_{tX}^2,\\
+16\pi^2\beta_{\lambda_R'}&=96\lambda_R\lambda_R'+96\lambda_R'^2+4\lambda_X^2+4\lambda_X\lambda_{tX}+4\lambda_{tX}^2,\\
+16\pi^2\beta_{\lambda_X}&=32\lambda_1\lambda_X+24\lambda_1\lambda_{tX}+16\lambda_2\lambda_X+16\lambda_R\lambda_X+32\lambda_R'\lambda_X+16\lambda_X^2+32\lambda_X\lambda_t\\
+&\quad+12\lambda_X\lambda_5+16\lambda_X\lambda_{tX}+24\lambda_5\lambda_{tX}+16\lambda_{tX}^2,\\
+16\pi^2\beta_{\lambda_t}&=8\lambda_1\lambda_X+64\lambda_1\lambda_t+24\lambda_1\lambda_s+32\lambda_2\lambda_X+144\lambda_2\lambda_t+32\lambda_2\lambda_s+8\lambda_2\lambda_{tX}\\
+&\quad+32\lambda_R\lambda_X+144\lambda_R\lambda_t+16\lambda_R'\lambda_X+96\lambda_R'\lambda_t+4\lambda_X^2+4\lambda_X\lambda_3\\
+&\quad+16\lambda_t^2+16\lambda_t\lambda_3+12\lambda_t\lambda_5+64\lambda_s\lambda_3+48\lambda_s\lambda_5+16\lambda_3\lambda_{tX}+6\lambda_5\lambda_{tX},\\
+16\pi^2\beta_{\lambda_s}&=8\lambda_1\lambda_t+16\lambda_2\lambda_s+144\lambda_R\lambda_s+32\lambda_R\lambda_{tX}+96\lambda_R'\lambda_s+16\lambda_R'\lambda_{tX}\\
+&\quad+16\lambda_X\lambda_3+24\lambda_X\lambda_4+6\lambda_X\lambda_5+8\lambda_X\lambda_{tX}+32\lambda_t\lambda_s+80\lambda_t\lambda_3+96\lambda_t\lambda_4\\
+&\quad+48\lambda_t\lambda_5+64\lambda_s^2+80\lambda_s\lambda_3+384\lambda_s\lambda_4+12\lambda_s\lambda_5+16\lambda_s\lambda_{tX}+12\lambda_3\lambda_{tX}\\
+&\quad+96\lambda_4\lambda_{tX}+16\lambda_{tX}^2,\\
+16\pi^2\beta_{\lambda_3}&=16\lambda_1\lambda_2+64\lambda_1\lambda_3+144\lambda_1\lambda_4+48\lambda_1\lambda_5+256\lambda_2\lambda_3+192\lambda_2\lambda_4+96\lambda_2\lambda_5\\
+&\quad+16\lambda_X\lambda_s+64\lambda_t\lambda_s+16\lambda_t\lambda_{tX}+144\lambda_3^2+384\lambda_3\lambda_4+96\lambda_3\lambda_5\\
+&\quad+288\lambda_4\lambda_5+36\lambda_5^2+8\lambda_{tX}^2,\\
+16\pi^2\beta_{\lambda_4}&=8\lambda_1\lambda_3+96\lambda_2\lambda_4+32\lambda_s^2+16\lambda_s\lambda_{tX}+64\lambda_3^2+480\lambda_3\lambda_4+48\lambda_3\lambda_5\\
+&\quad+1152\lambda_4^2+72\lambda_4\lambda_5+9\lambda_5^2,\\
+16\pi^2\beta_{\lambda_5}&=32\lambda_1^2+96\lambda_1\lambda_3+96\lambda_1\lambda_5+96\lambda_2\lambda_5+16\lambda_X\lambda_{tX}+96\lambda_3\lambda_5+36\lambda_5^2,\\
+16\pi^2\beta_{\lambda_{tX}}&=8\lambda_1\lambda_X+16\lambda_2\lambda_{tX}+16\lambda_R\lambda_{tX}+32\lambda_R'\lambda_{tX}+8\lambda_X^2+32\lambda_X\lambda_s+16\lambda_X\lambda_3\\
+&\quad+24\lambda_X\lambda_5+32\lambda_X\lambda_{tX}+32\lambda_t\lambda_{tX}+64\lambda_s\lambda_{tX}+32\lambda_3\lambda_{tX}+12\lambda_5\lambda_{tX}+8\lambda_{tX}^2.
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+16\pi^2\beta_{\kappa}&=16\lambda_R\kappa+32\lambda_R'\kappa+32\lambda_X\kappa+24\lambda_Xh_3+8\lambda_Xh_2+16\lambda_Xh_G+16\lambda_t\kappa\\
+&\quad+8\lambda_{tX}\kappa+12\lambda_{tX}h_3+16\lambda_{tX}h_2+32\lambda_{tX}h_G,\\
+16\pi^2\beta_{h_3}&=96\lambda_1h_3+48\lambda_1h_2+48\lambda_2h_3+16\lambda_X\kappa+36\lambda_5h_3+48\lambda_5h_2,\\
+16\pi^2\beta_{h_2}&=48\lambda_1h_3+64\lambda_1h_2+72\lambda_1h_1+96\lambda_2h_3+192\lambda_2h_2+96\lambda_2h_1+16\lambda_Xh_G+16\lambda_t\kappa\\
+&\quad+64\lambda_th_G+60\lambda_3h_3+112\lambda_3h_2+192\lambda_3h_1+72\lambda_5h_3+48\lambda_5h_2+144\lambda_5h_1+16\lambda_{tX}\kappa,\\
+16\pi^2\beta_{h_1}&=8\lambda_1h_2+48\lambda_2h_1+16\lambda_s\kappa+64\lambda_sh_G+48\lambda_3h_3+104\lambda_3h_2+240\lambda_3h_1\\
+&\quad+72\lambda_4h_3+288\lambda_4h_2+1152\lambda_4h_1+18\lambda_5h_3+48\lambda_5h_2+36\lambda_5h_1+16\lambda_{tX}h_G,\\
+16\pi^2\beta_{h_G}&=32\lambda_R\kappa+144\lambda_Rh_G+16\lambda_R'\kappa+96\lambda_R'h_G+8\lambda_X\kappa+6\lambda_Xh_3+16\lambda_Xh_2+12\lambda_Xh_1\\
+&\quad+48\lambda_th_3+72\lambda_th_2+48\lambda_th_1+16\lambda_th_G+16\lambda_s\kappa+12\lambda_sh_3+48\lambda_sh_2+192\lambda_sh_1\\
+&\quad+64\lambda_sh_G+32\lambda_{tX}\kappa+8\lambda_{tX}h_2+48\lambda_{tX}h_1+8\lambda_{tX}h_G.
+\end{aligned}
+$$
+
+The scalar truncation is closed under scalar loops: with these sixteen operators scalar loops generate no invariant outside the basis. Gauge loops close in the stage-invariant basis of 44 quartics and 17 cubics derived below; there are no Yukawa couplings of $\Xi$ or $\Delta_R$ in the content (the fermion Yukawas are the Standard Model Higgs's own and enter only the Higgs running), so no Yukawa term enters this threshold potential. The running is not substituted into the boundedness or global-minimum conditions. Setting the seven threshold couplings to their previous values and the generated ones to zero reproduces the earlier seven-coupling set exactly.
+
+**Gauge contributions.** In the scalar-gauge sector the one-loop functional beta is, in the $16\pi^2$ normalization,
+
+$$
+16\pi^2\Delta_g\beta_{V_4}=\frac32\operatorname{Tr}\bigl[\mathcal M^2\bigr]-\sum_f 3g_f^2\,(G_f\phi)\cdot\partial_\phi V_4,\qquad
+16\pi^2\Delta_g\beta_{V_3}=-\sum_f 3g_f^2\,(G_f\phi)\cdot\partial_\phi V_3,
+$$
+
+with $\mathcal M_{AB}=g_Ag_B(L_A\phi)\cdot(L_B\phi)$ the gauge-boson mass-squared matrix built from the real generators $L_A$ on the 32 scalar components and $G_f=\sum_{A\in f}L_A^TL_A$. The cubic row is $\operatorname{Tr}(H_3H_4)$, the cross term of $\tfrac12\operatorname{Tr}(H_3+H_4)^2$; $H_3,H_4$ are the Hessians of $V_3,V_4$.
+
+Above $M_{\mathrm{VR}}$, where the gauge group is $\mathrm{SU}(4)$ and the scalar is $\Xi=\mathbf{15}\oplus\mathbf1$ alone, the $g_4^2$ and $g_4^4$ contributions to the five quartics and three cubics are
+
+$$
+\begin{aligned}
+16\pi^2\Delta_g\beta_{\lambda_1}&=3g_4^4-48g_4^2\lambda_1,&
+16\pi^2\Delta_g\beta_{\lambda_2}&=\tfrac94g_4^4-48g_4^2\lambda_2,\\
+16\pi^2\Delta_g\beta_{\lambda_3}&=g_4^2(12\lambda_2-24\lambda_3+9\lambda_5),&
+16\pi^2\Delta_g\beta_{\lambda_4}&=6g_4^2\lambda_3,\\
+16\pi^2\Delta_g\beta_{\lambda_5}&=-3g_4^4+g_4^2(12\lambda_1-36\lambda_5),\\
+16\pi^2\Delta_g\beta_{h_3}&=-36g_4^2h_3,&
+16\pi^2\Delta_g\beta_{h_2}&=g_4^2(9h_3-24h_2),&
+16\pi^2\Delta_g\beta_{h_1}&=6g_4^2h_2.
+\end{aligned}
+$$
+
+Below $M_{\mathrm{VR}}$, the $\mathrm{SU}(2)_R$ factor stays inside the eleven-quartic, five-cubic basis because it does not distinguish the $3\times3$ block from the fourth line. Its contributions are
+
+$$
+\begin{aligned}
+16\pi^2\Delta_g\beta_{\lambda_R}&=\tfrac{9}{32}g_R^4-9g_R^2\lambda_R,&
+16\pi^2\Delta_g\beta_{\lambda_R'}&=-9g_R^2\lambda_R',\\
+16\pi^2\Delta_g\beta_{\lambda_X}&=-\tfrac92g_R^2\lambda_X,&
+16\pi^2\Delta_g\beta_{\lambda_t}&=-\tfrac92g_R^2\lambda_t,&
+16\pi^2\Delta_g\beta_{\lambda_s}&=-\tfrac92g_R^2\lambda_s,\\
+16\pi^2\Delta_g\beta_{\lambda_{tX}}&=-\tfrac92g_R^2\lambda_{tX},&
+16\pi^2\Delta_g\beta_{\kappa}&=-\tfrac92g_R^2\kappa,&
+16\pi^2\Delta_g\beta_{h_G}&=-\tfrac92g_R^2h_G.
+\end{aligned}
+$$
+
+**The stage-invariant invariant basis.** The $\mathrm{SU}(3)_c$ and $\mathrm{U}(1)_{B-L}$ generators do not close in the eleven-quartic five-cubic basis: the stage group is smaller than $\mathrm{SU}(4)$, and the stage-invariant operators include ones that are not $\mathrm{SU}(4)$-invariant. Numerical projection of the gauge profiles on random backgrounds gives residuals against the eleven-invariant basis of $19.7\%$ ($\mathrm{SU}(3)^2$), $39.1\%$ ($\mathrm{SU}(3)\times B-L$), $36.6\%$ ($(B-L)^2$), $30.2\%$ ($\mathrm{SU}(3)\times\mathrm{SU}(2)_R$), $73.5\%$ ($B-L\times\mathrm{SU}(2)_R$), and zero for $\mathrm{SU}(2)_R^2$. The minimal gauge-closed object at the stage is the full $G_{\mathrm{int}}$-invariant operator space on the 32 real components, $G_{\mathrm{int}}=\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_R$ ($\mathrm{SU}(2)_L$ is trivial on the scalars; the colour–$B-L$ factor sits in $\mathrm{SU}(4)$ as $\mathrm{U}(3)\subset\mathrm{SU}(4)$ with block $V\in\mathrm{U}(3)$ and $\det V^{-1}$ in the fourth entry). Its dimensions by degree, from the Weyl character integral (exact quadrature; integer values stable from $M=20$ to $36$),
+
+| degree | 1 | 2 | 3 | 4 |
+| --- | --- | --- | --- | --- |
+| $G_{\mathrm{int}}$-invariants | 2 | 7 | 17 | 44 |
+| $\mathrm{SU}(4)$-invariants | 1 | 2 | 5 ($\Xi$ only: 3) | 11 ($\Xi$ only: 5) |
+
+so the stage-invariant potential carries 44 quartics and 17 cubics, with the eleven-quartic five-cubic basis used above as its $\mathrm{SU}(4)$-invariant subset. Every gauge beta functional is by construction a $G_{\mathrm{int}}$-invariant homogeneous polynomial of the same degree — $\frac32\operatorname{Tr}[\mathcal M^2]$ and $-3g_f^2(G_f\phi)\cdot\partial_\phi V$ are invariant, hence expand in the 44+17 space — so the gauge running closes there. The Casimirs check the decomposition: on the 32 real components $\mathrm{SU}(3)$ has $3$ on the eight of the $3\times3$ block, $\tfrac43$ on $c$ and on the triplet part of $\Delta_R$ (18 real), $0$ on the rest; $\mathrm{U}(1)_{B-L}$ has $\tfrac{16}{9}$ on $c$ (6), $\tfrac19$ on the triplet part of $\Delta_R$ (12), $1$ on the singlet part (4), $0$ on the diagonal parts of $\Xi$ (10); $\mathrm{SU}(2)_R$ has $\tfrac34$ on all 16 real components of $\Delta_R$. There are no Yukawa couplings of $\Xi$ or $\Delta_R$ in the content, so no Yukawa term enters this threshold potential.
+
+**The gauge coefficients in that basis.** Write $A=\Xi|_{3\times3}$, $x=\Xi_{44}$, $z_i=\Xi_{i4}$, $B=\Delta_R|_{3\times2}$ (top three rows) and $w=\Delta_R|_{4}$ (fourth row). The invariant atoms, by degree, are: degree 1, $x$, $s=\operatorname{tr}A$; degree 2, $A_2=\operatorname{tr}A^2$, $z_2=z^\dagger z$, $B_2=\operatorname{tr}(B^\dagger B)$, $w_2=w^\dagger w$; degree 3, $A_3=\operatorname{tr}A^3$, $z_A=z^\dagger A z$, the complex $z_B=z_i w_\alpha B^*_{i\alpha}$ split into $z_B^+,z_B^-$, and $T=\operatorname{tr}(A B B^\dagger)$; degree 4, $A_4=\operatorname{tr}A^4$, $z_{A2}=z^\dagger A^2z$, $Z_B=z^\dagger B B^\dagger z$, $B_{22}=\operatorname{tr}((B^\dagger B)^2)$, $W_2=|wB^\dagger|^2$, the complex $z_{A'}=z_i(A^*)_{ij}w_\alpha B^*_{j\alpha}$ split into $z_{A'}^+,z_{A'}^-$, and $A^2_{BB}=\operatorname{tr}(A^2BB^\dagger)$.
+
+ The 44 quartics are all degree-4 monomials in these atoms except $s^2A_2$, related by the $3\times3$ Cayley--Hamilton trace identity $s^2A_2=\tfrac16 s^4+\tfrac43 sA_3+\tfrac12 A_2^2-A_4$; the 17 cubics are all degree-3 monomials. In this basis $V_4=\sum_a\lambda_aQ_a$, $V_3=\sum_a h_aC_a$, and
+
+$$16\pi^2\Delta_g\beta_{V_4}=\sum_f g_f^4 C^{(f)}+\sum_{f<g}g_fg_g C^{(fg)}+\sum_f g_f^2 M^{(f)}\lambda,\qquad 16\pi^2\Delta_g\beta_{V_3}=\sum_f g_f^2 N^{(f)}h,$$
+
+with $C$ vectors from $\tfrac32\operatorname{Tr}[\mathcal M^2]$, and $M,N$ from $-3(G_f\phi)\cdot\partial_\phi V$; a row $\text{out}\leftarrow\text{in}$ below is the coefficient of the `out` operator produced by the `in` coupling.
+
+**SU(3) quartic:** $x^2 s^2 \leftarrow x^2 A_2: 6;\quad x^2 A_2 \leftarrow x^2 A_2: -18;\quad x^2 z_2 \leftarrow x^2 z_2: -8;\quad x^2 B_2 \leftarrow x^2 B_2: -8;\quad x s^3 \leftarrow x s A_2: 6;\quad x s A_2 \leftarrow x s A_2: -18;\quad x s A_2 \leftarrow x A_3: 9;\quad x s z_2 \leftarrow x s z_2: -8;\quad x s z_2 \leftarrow x z_A: 3;\quad x s B_2 \leftarrow x s B_2: -8;\quad x s B_2 \leftarrow x T: 3;\quad x A_3 \leftarrow x A_3: -27;\quad x z_A \leftarrow x z_A: -17;\quad x z_B^+ \leftarrow x z_B^+: -8;\quad x z_B^- \leftarrow x z_B^-: -8;\quad x T \leftarrow x T: -17;\quad s^4 \leftarrow s A_3: 3/2;\quad s^4 \leftarrow (A_2)^2: 2;\quad s^2 z_2 \leftarrow s^2 z_2: -8;\quad s^2 z_2 \leftarrow s z_A: 3;\quad s^2 z_2 \leftarrow A_2 z_2: 6;\quad s^2 B_2 \leftarrow s^2 B_2: -8;\quad s^2 B_2 \leftarrow s T: 3;\quad s^2 B_2 \leftarrow A_2 B_2: 6;\quad s^2 w_2 \leftarrow A_2 w_2: 6;\quad s A_3 \leftarrow s A_3: -15;\quad s A_3 \leftarrow (A_2)^2: 16;\quad s A_3 \leftarrow A_4: 12;\quad s z_A \leftarrow s z_A: -17;\quad s z_A \leftarrow z_{A2}: 6;\quad s z_B^+ \leftarrow s z_B^+: -8;\quad s z_B^+ \leftarrow z_{A'}^+: 3;\quad s z_B^- \leftarrow s z_B^-: -8;\quad s z_B^- \leftarrow z_{A'}^-: 3;\quad s T \leftarrow s T: -17;\quad s T \leftarrow A^2_{BB}: 6;\quad (A_2)^2 \leftarrow s A_3: 9/2;\quad (A_2)^2 \leftarrow (A_2)^2: -30;\quad A_2 z_2 \leftarrow A_2 z_2: -26;\quad A_2 B_2 \leftarrow A_2 B_2: -26;\quad A_2 w_2 \leftarrow A_2 w_2: -18;\quad (z_2)^2 \leftarrow (z_2)^2: -16;\quad z_2 B_2 \leftarrow z_2 B_2: -16;\quad z_2 w_2 \leftarrow z_2 w_2: -8;\quad (B_2)^2 \leftarrow (B_2)^2: -16;\quad B_2 w_2 \leftarrow B_2 w_2: -8;\quad A_4 \leftarrow s A_3: -9;\quad A_4 \leftarrow (A_2)^2: -12;\quad A_4 \leftarrow A_4: -36;\quad z_{A2} \leftarrow z_{A2}: -26;\quad Z_B \leftarrow Z_B: -16;\quad B_{22} \leftarrow B_{22}: -16;\quad W_2 \leftarrow W_2: -8;\quad z_{A'}^+ \leftarrow z_{A'}^+: -17;\quad z_{A'}^- \leftarrow z_{A'}^-: -17;\quad A^2_{BB} \leftarrow A^2_{BB}: -26$
+
+**SU(3) cubic:** $x s^2 \leftarrow x A_2: 6;\quad x A_2 \leftarrow x A_2: -18;\quad x z_2 \leftarrow x z_2: -8;\quad x B_2 \leftarrow x B_2: -8;\quad s^3 \leftarrow s A_2: 6;\quad s A_2 \leftarrow s A_2: -18;\quad s A_2 \leftarrow A_3: 9;\quad s z_2 \leftarrow s z_2: -8;\quad s z_2 \leftarrow z_A: 3;\quad s B_2 \leftarrow s B_2: -8;\quad s B_2 \leftarrow T: 3;\quad A_3 \leftarrow A_3: -27;\quad z_A \leftarrow z_A: -17;\quad z_B^+ \leftarrow z_B^+: -8;\quad z_B^- \leftarrow z_B^-: -8;\quad T \leftarrow T: -17$
+
+**U(1)$_{B-L}$ quartic:** $x^2 z_2 \leftarrow x^2 z_2: -32/3;\quad x^2 B_2 \leftarrow x^2 B_2: -2/3;\quad x^2 w_2 \leftarrow x^2 w_2: -6;\quad x s z_2 \leftarrow x s z_2: -32/3;\quad x s B_2 \leftarrow x s B_2: -2/3;\quad x s w_2 \leftarrow x s w_2: -6;\quad x z_A \leftarrow x z_A: -32/3;\quad x z_B^+ \leftarrow x z_B^+: -26/3;\quad x z_B^- \leftarrow x z_B^-: -26/3;\quad x T \leftarrow x T: -2/3;\quad s^2 z_2 \leftarrow s^2 z_2: -32/3;\quad s^2 B_2 \leftarrow s^2 B_2: -2/3;\quad s^2 w_2 \leftarrow s^2 w_2: -6;\quad s z_A \leftarrow s z_A: -32/3;\quad s z_B^+ \leftarrow s z_B^+: -26/3;\quad s z_B^- \leftarrow s z_B^-: -26/3;\quad s T \leftarrow s T: -2/3;\quad A_2 z_2 \leftarrow A_2 z_2: -32/3;\quad A_2 B_2 \leftarrow A_2 B_2: -2/3;\quad A_2 w_2 \leftarrow A_2 w_2: -6;\quad (z_2)^2 \leftarrow (z_2)^2: -64/3;\quad z_2 B_2 \leftarrow z_2 B_2: -34/3;\quad z_2 w_2 \leftarrow z_2 w_2: -50/3;\quad (B_2)^2 \leftarrow (B_2)^2: -4/3;\quad B_2 w_2 \leftarrow B_2 w_2: -20/3;\quad (w_2)^2 \leftarrow (w_2)^2: -12;\quad z_{A2} \leftarrow z_{A2}: -32/3;\quad Z_B \leftarrow Z_B: -34/3;\quad B_{22} \leftarrow B_{22}: -4/3;\quad W_2 \leftarrow W_2: -20/3;\quad z_{A'}^+ \leftarrow z_{A'}^+: -26/3;\quad z_{A'}^- \leftarrow z_{A'}^-: -26/3;\quad A^2_{BB} \leftarrow A^2_{BB}: -2/3$
+
+**U(1)$_{B-L}$ cubic:** $x z_2 \leftarrow x z_2: -32/3;\quad x B_2 \leftarrow x B_2: -2/3;\quad x w_2 \leftarrow x w_2: -6;\quad s z_2 \leftarrow s z_2: -32/3;\quad s B_2 \leftarrow s B_2: -2/3;\quad s w_2 \leftarrow s w_2: -6;\quad z_A \leftarrow z_A: -32/3;\quad z_B^+ \leftarrow z_B^+: -26/3;\quad z_B^- \leftarrow z_B^-: -26/3;\quad T \leftarrow T: -2/3$
+
+**Pure-gauge $SU(3)^4$:** $s A_3: -3;\quad s z_A: -3;\quad s T: -3/2;\quad (A_2)^2: 9/4;\quad A_2 z_2: 3/2;\quad A_2 B_2: 3/4;\quad (z_2)^2: 13/6;\quad z_2 B_2: 11/12;\quad (B_2)^2: 11/48;\quad A_4: 9/4;\quad z_{A2}: 9/2;\quad Z_B: 5/4;\quad B_{22}: 5/16;\quad A^2_{BB}: 9/4$
+
+**Pure-gauge $(B-L)^4$:** $(z_2)^2: 512/27;\quad z_2 B_2: 32/27;\quad z_2 w_2: 32/3;\quad (B_2)^2: 1/54;\quad B_2 w_2: 1/3;\quad (w_2)^2: 3/2$
+
+**Pure-gauge $SU(2)_R^4$:** $(B_2)^2: 9/32;\quad B_2 w_2: 9/16;\quad (w_2)^2: 9/32$
+
+**Pure-gauge $SU(3)\times(B-L)$:** $(z_2)^2: 64/9;\quad z_2 B_2: -8/9;\quad (B_2)^2: -1/18;\quad Z_B: 8/3;\quad B_{22}: 1/6$
+
+**Pure-gauge $SU(3)\times SU(2)_R$:** $(B_2)^2: 7/8;\quad B_{22}: -5/8$
+
+**Pure-gauge $(B-L)\times SU(2)_R$:** $(B_2)^2: -1/12;\quad B_2 w_2: 1/2;\quad (w_2)^2: 3/4;\quad B_{22}: 1/6;\quad W_2: -1$
+
+**Boundedness with running.** At scale $\mu$ the quartic coefficients $\lambda_a(\mu)$ are the solution of the 44+17 system. The RG-improved boundedness condition is $V_4(\mu;\phi)\ge0$ for every nonzero $\phi$ at every $\mu$; in the $\mathrm{SU}(4)$-invariant slice this reduces to the endpoint criterion above with $\lambda_i\to\lambda_i(\mu)$.
+**Benchmark run of the 44+17 system.** The boundary values at $M_{\mathrm{VR}}$ are parameters of the model, so the running is illustrated on a benchmark: the 44-quartic boundary vector is the embedding of the $\mathrm{SU}(4)$ threshold slice $(\lambda_1,\lambda_2,\lambda_R,\lambda_R',\lambda_X,\lambda_t,\lambda_s,\lambda_3,\lambda_4,\lambda_5,\lambda_{tX})=(-0.05,0.10,1.0,-0.5,0.10,0,0,0,0,0,0)$, the 17 cubics are zero (with $h=0$ the one-loop cubic beta is bilinear in $h$ and $\lambda$, so $h$ stays zero), and the gauge couplings are held at $g_3=1$, $g_{B-L}=g_R=0.5$. The scalar one-loop coefficient is obtained from $16\pi^2\beta_{V_4}=\tfrac12\operatorname{Tr}H_4^2$ numerically in the 32 real components and projected on the 44-quartic basis (it reproduces the printed eleven-invariant beta functions to $10^{-8}$), and the gauge terms are the printed matrices. Integrating with RK4 in $t=\ln(\mu/M_{\mathrm{VR}})$ from $t=0$ to $t=-2$ gives:
+
+$$
+\begin{array}{c|ccccc}
+t & 0 & -0.5 & -1.0 & -1.5 & -2.0\\ \hline
+\min_{|\phi|=1}V_4(\mu;\phi) & 0.0696 & 0.0605 & 0.0502 & 0.0420 & 0.0351\\
+b & 10.20 & 9.45 & 8.65 & 7.80 & 6.87\\
+e & 0.90 & 0.82 & 0.76 & 0.73 & 0.71\\
+d & 0.50 & 0.33 & 0.23 & 0.16 & 0.10\\
+\kappa_c & 3.61 & 2.89 & 2.37 & 1.96 & 1.59
+\end{array}
+$$
+
+The quartic stays positive on the whole unit sphere throughout the run (the sampled minimum decreases but does not approach zero), the aligned ratios stay in the cone $b>0,d>0,e>-2\sqrt{bd}$, and the global-minimum boundary $\kappa_c(\mu)$ of the aligned slice, evaluated with the running $b,d,e$ in the closed form above, moves smoothly from $3.61$ to $1.59$. No scale in this range loses stability and no second minimum appears. The same integration upward in $t$ (beyond $M_{\mathrm{VR}}$, outside the model's domain) hits a quartic blow-up near $t\simeq1.5$; this is not part of the interval.
 
 ### The Alignment of the Two Vacua
 
@@ -448,7 +610,52 @@ $$
 b>0,\qquad d>0,\qquad e>-2\sqrt{b d},\qquad d\equiv\lambda_R+\lambda_R',
 $$
 
-which is the mixed condition; the other relative orientations give $\operatorname{tr}_2(\Delta_R^\dagger\Xi^2\Delta_R)=a^2(9\cos^2\theta+\sin^2\theta)$ between $a^2$ and $9a^2$, so the aligned ray is the strongest constraint for $\lambda_X>0$. With the quartic positive on every ray the cubic is dominated at infinity and $V$ is bounded below.
+which is the mixed condition. Over the full orbit space the mixed ray is not the aligned one: rotating $\Delta_R$ at fixed $\Xi=v_C\operatorname{diag}(-3,1,1,1)$ gives $\operatorname{tr}_2(\Delta_R^\dagger\Xi^2\Delta_R)=a^2(9\cos^2\theta+\sin^2\theta)$, and letting $\Xi$ vary as well takes the ratio between $0$ and $1$ (below).
+
+**Boundedness on the whole orbit space.** Put $X=\Delta_R\Delta_R^\dagger$, $G=\Delta_R^\dagger\Delta_R$, $g=\operatorname{tr}G=\operatorname{tr}X$, $u=\operatorname{tr}(\Xi^2)$. The quartic is
+
+$$
+V_4=u^2(\lambda_1 r_1+\lambda_2)+g u\,(\lambda_X r_2+\lambda_t+\lambda_s r_3)+g^2(\lambda_R+\lambda_R' r_4),
+$$
+
+with the ratios
+
+$$
+r_1=\frac{\operatorname{tr}\Xi^4}{u^2}\in\bigl[\tfrac14,1\bigr],\quad
+r_2=\frac{\operatorname{tr}(X\Xi^2)}{g u}\in[0,1],\quad
+r_3=\frac{(\operatorname{tr}\Xi)^2}{u}\in[0,4],\quad
+r_4=\frac{\operatorname{tr}(G^2)}{g^2}\in\bigl[\tfrac12,1\bigr].
+$$
+
+The ranges: $\operatorname{tr}\Xi^4\ge u^2/4$ and $\le u^2$ for Hermitian $\Xi$ ($\operatorname{rank}\Xi=1$ attains $1$; two equal pairs attain $1/4$); $\operatorname{tr}(X\Xi^2)\le\lambda_{\max}(\Xi^2)\operatorname{tr}X\le u g$ with equality at $\Xi$ rank one and $X$ along it, and $0$ for $X$ on the kernel of $\Xi$; $(\operatorname{tr}\Xi)^2\le4u$; and $G$ is $2\times2$, so $\operatorname{tr}(G^2)\ge g^2/2$ with equality at $G$ of rank one. Positivity on all rays follows if the quadratic form in $(u,g)$ is positive for every allowed $(r_1,\dots,r_4)$, which is implied by the endpoint conditions
+
+$$
+\lambda_1+\lambda_2>0,\quad \tfrac14\lambda_1+\lambda_2>0,\quad \lambda_R+\tfrac12\lambda_R'>0,\quad d=\lambda_R+\lambda_R'>0,
+$$
+
+and the mixed inequality
+
+$$
+\lambda_t+\min(0,\lambda_X)+4\min(0,\lambda_s)\;>\;-2\sqrt{A_-\,D_-},
+$$
+
+where $A_-=\min(\lambda_1+\lambda_2,\,\tfrac14\lambda_1+\lambda_2)$ and $D_-=\min(\lambda_R+\lambda_R',\,\lambda_R+\tfrac12\lambda_R')$: the endpoint combination uses $r_1=1$ when $\lambda_1<0$ and $r_1=\tfrac14$ when $\lambda_1>0$, $r_4=1$ when $\lambda_R'<0$ and $r_4=\tfrac12$ when $\lambda_R'>0$, $r_2=0$ for $\lambda_X>0$ and $r_2=1$ for $\lambda_X<0$, and $r_3=4$ for $\lambda_s<0$ and $r_3=0$ for $\lambda_s>0$. For the corpus signs ($\lambda_1<0$, $\lambda_R'<0$) this is $A_-=\lambda_1+\lambda_2$, $D_-=d$; the extremal endpoint is $\Xi$ rank one for $\lambda_s\ge0$ and $\Xi\propto\mathbb1$ for $\lambda_s<0$ in the $\lambda_1>0$ case.
+
+**Tightness of the endpoint bound.** The endpoint combination treats the ratios as independent, and they are not. The exact condition is positivity of the $2\times2$ form for every orbit. The worst ray depends on $\Xi$ only through its eigenvalues $h$; the stationary shapes reduce to the two families $h=(1,1,1,t)$ and $h=(1,1,t,t)$ (checked against the spherical maximisation numerically at the sample points below). Hence the exact threshold is
+
+$$
+\lambda_t>\max_{t\in\mathbb R}\;\max\Bigl\{L_{111t}(t),\,L_{11tt}(t)\Bigr\},
+\qquad
+L_h(h)=-2\sqrt{A(h)D_-(h)}-\lambda_X r_2^{\mathrm{ext}}(h)-\lambda_s r_3(h),
+$$
+
+with $r_2^{\mathrm{ext}}=r_2^{\min}$ for $\lambda_X>0$ and $r_2^{\max}$ for $\lambda_X<0$. For $\lambda_s=0$ the endpoint bound is attained (the rank-one ray with $X$ on the kernel for $\lambda_X>0$, or along it for $\lambda_X<0$), so it is tight. For $\lambda_s\ne0$ it is conservative, not tight: $r_1=1$ (rank one) forces $r_3=1$, while $r_3=4$ (the identity) forces $r_1=\tfrac14$, so the endpoint combination $r_1=1,r_3=4$ is not attained. With $\lambda_1=-\tfrac15$, $\lambda_2=\tfrac14$, $d=1$, $\lambda_X=\tfrac1{10}$, the endpoint bound gives $\lambda_t>-0.4472$, while the exact two-family maximum gives $\lambda_t>-0.4933$ at $\lambda_s=0.05$, $-0.3928$ at $\lambda_s=-0.05$, $-0.5917$ at $\lambda_s=0.2$ and $-0.1153$ at $\lambda_s=-0.2$; in these examples the maximiser is on $h=(1,1,1,t)$ (the $(1,1,t,t)$ family attains a lower maximum). On each family the maximisation is algebraic. With $u=\sum h^2$, $N=\lambda_1\sum h^4+\lambda_2u^2$ and $M=N'u-2Nu'$, stationarity of $L_h(t)$ on a branch with rational $r_2(t),r_3(t)$ is
+
+$$
+D_-\,M^2=N\,u^4\bigl(\lambda_Xr_2'(t)+\lambda_sr_3'(t)\bigr)^2,
+$$
+
+with the sign condition $\sqrt{D_-}\,M=-\sqrt N\,u^2(\lambda_Xr_2'+\lambda_sr_3')$, a polynomial equation of degree eight in $t$. For $h=(1,1,1,t)$ ($u=3+t^2$, $N=\lambda_1(3+t^4)+\lambda_2u^2$, $M=N'u-4tN$) the branches are $r_2=1/u$, $D_-M^2=4N[-\lambda_Xt+3\lambda_s(3+t)(1-t)]^2$, and $r_2=t^2/u$, $D_-M^2=36N[\lambda_Xt+\lambda_s(3+t)(1-t)]^2$; for $h=(1,1,t,t)$ ($u=2+2t^2$, $N=\lambda_1(2+2t^4)+\lambda_2u^2$, $M=N'u-8tN$) they are $D_-M^2=4N[-\lambda_Xt+8\lambda_s(1+t)(1-t)]^2$ and $D_-M^2=16N[\lambda_Xt+4\lambda_s(1+t)(1-t)]^2$. The exact threshold is therefore the largest value of $L$ at the real roots of these polynomials with the sign condition: an algebraic number, the largest real root of an explicit degree-eight equation. In the example $-0.4933$ is the root $t=-38.1344$ of the $h=(1,1,1,t)$, $r_2=1/u$ equation. The aligned ray ($r_1=\tfrac7{12}$, $r_2=\tfrac34$) is never the extremal ray. With the quartic positive on every ray the cubic is dominated at infinity and $V$ is bounded below.
 
 **Local minimum.** Along the aligned slice $\Xi=s\operatorname{diag}(-3,1,1,1)$, $\Delta_R=t\,e_\ell\otimes e_2^{\mathsf T}$ the potential is
 
@@ -464,9 +671,17 @@ V_{tt}=-2c+12d t^2+2e s^2-6\kappa s,\qquad
 V_{st}=t(4es-6\kappa),
 $$
 
-so the two conditions besides $V_{ss}>0$ are $V_{tt}>0$ and $V_{ss}V_{tt}>V_{st}^2$; the second is the radial-mode mixing, and at $\kappa=O(v_C)$ its condition is the positivity of the quartic cone plus $9\kappa^2<4bd$ in order of magnitude. The six relative modes get $m^2=8\kappa v_C>0$ for $\kappa>0$.
+so the two conditions besides $V_{ss}>0$ are $V_{tt}>0$ and $V_{ss}V_{tt}>V_{st}^2$. In units $v_C=v_R=1$ the entries at the stage vacuum are $V_{ss}=8b+3\kappa$, $V_{tt}=8d$, $V_{st}=4e-6\kappa$ (the $V_{tt}$ entry is $8d$ for every $\kappa$ and $e$), so the Hessian is positive definite iff
 
-**Depth and the global minimum.** With the cubic the stage depth acquires $-3\kappa v_Cv_R^2$; the potential stays bounded and the stage vacuum remains a local minimum for $\kappa$ not larger than the quartic scale $\sqrt{bd}\,v_C$. The global question is whether the cubic creates a second, deeper minimum: minimising over $t$ gives
+$$
+8b+3\kappa>0,\qquad 8d\,(8b+3\kappa)>(4e-6\kappa)^2
+\iff \kappa\in\bigl(\kappa_-,\kappa_+\bigr),\quad
+\kappa_\pm=\tfrac13\Bigl(d+2e\pm\sqrt{d^2+4de+16bd}\Bigr),
+$$
+
+the lower root satisfies $8b+3\kappa_->0$ for $e\ge-2b$ (since $\sqrt{d^2+4de+16bd}<d+2e+8b$ there), so the interval is exactly the local-minimum window. At $(b,d,e)=(1,1,0.1)$ the upper root is $1.792$ against $\sqrt{bd}=1$: the order-of-magnitude estimate $\kappa\lesssim\sqrt{bd}\,v_C$ is conservative there, but $\kappa_+\ge\sqrt{bd}$ is not an inequality in general (it fails for $e$ close to $-2b$). The six relative modes get $m^2=8\kappa v_C>0$ for $\kappa>0$.
+
+**Depth and the global minimum.** With the cubic the stage depth acquires $-3\kappa v_Cv_R^2$; the potential stays bounded and the stage vacuum is a local minimum precisely in the window $\kappa\in(\kappa_-,\kappa_+)$ derived above. The global question is whether the cubic creates a second, deeper minimum: minimising over $t$ gives
 
 $$
 V_{\min}(s)=\begin{cases}
@@ -475,9 +690,33 @@ V_{\min}(s)=\begin{cases}
 \end{cases}
 $$
 
-a quartic with a cubic term of size $3e\kappa/(2d)$ and a quadratic shift $-9\kappa^2/(4d)$. The global condition is that the lowest minimum of $V_{\min}$ is at $s=v_C$; it is a numerical check on $V_{\min}$, not an inequality, and for $\kappa$ natural the cubic is a small perturbation, its relative size $\kappa v_R^2/(b v_C^3)$, so no second minimum appears. No symmetry protects $\kappa$; a value large enough to create a second minimum is excluded by requiring $V_{\min}$'s deepest well at $v_C$.
+a quartic with a cubic term of size $3e\kappa/(2d)$ and a quadratic shift $-9\kappa^2/(4d)$. The global condition is that the lowest minimum of $V_{\min}$ is at $s=v_C$; it is a condition on $V_{\min}$, not an inequality, and for $\kappa$ natural the cubic is a small perturbation, its relative size $\kappa v_R^2/(b v_C^3)$, so no second minimum appears. No symmetry protects $\kappa$; a value large enough to create a second minimum is excluded by requiring $V_{\min}$'s deepest well at $v_C$.
 
-**The numerical check, done.** In units $v_C=v_R=1$ the sweep runs as follows. At $(b,d,e)=(1,1,0.1)$ the stage vacuum is the global minimum for $\kappa<1.400$ and is not at $\kappa=1.5$, where the deepest well sits at $s=0$; at $(2,1,0)$ the crossing is at $\kappa=1.886$, where a second interior minimum ($s\simeq0.54$) becomes degenerate — a level crossing, not a spinodal, so $\kappa_c$ has no closed form in $(b,d,e)$; the other sampled points give $\kappa_c=1.000$ at $(0.5,1,0)$ and $2.733$ at $(1,3,0.1)$. All are $O(1)$, so $\kappa$ of its natural size $\kappa\sim v_C$ keeps the stage vacuum global, and a value $\kappa\gtrsim(2\text{--}3)\,v_C$ is excluded.
+**The boundary in closed form.** In units $v_C=v_R=1$ the aligned slice is
+
+$$
+V(s,t)=-a s^2+b s^4-c t^2+d t^4+e s^2t^2-3\kappa s t^2,
+$$
+
+with stationarity at $(s,t)=(1,1)$ giving $a=\tfrac12(4b+2e-3\kappa)$, $c=2d+e-3\kappa$, and with the quartic cone $b>0$, $d>0$, $e>-2\sqrt{bd}$. Since $V$ is quadratic in $t^2$, minimising over $t^2$ gives the piecewise $V_{\min}(s)$ above; the boundary is where a second stationary point reaches equal depth with $s=1$. Three candidates arise and each is exact on its domain:
+
+$$
+\kappa_c=\begin{cases}
+\dfrac{4bd-e^2}{6b}, & e<-2b,\[6pt]
+\tfrac23(b+d+e), & e\ge-2b,\ b\le d,\[4pt]
+\tfrac23 e+\tfrac43\sqrt{bd}, & e\ge-2b,\ b\ge d.
+\end{cases}
+$$
+
+Derivation. On the branch $A(s)=c-e s^2+3\kappa s>0$ the difference $P(s)=V_{\min}(s)-V_{\min}(1)$ has a double zero at $s=1$ and factors as $P=(s-1)^2Q(s)$ with
+
+$$
+Q(s)=\frac{(4bd-e^2)s^2+2(4bd-e^2+3e\kappa)s+(4bd+6d\kappa-e^2+6e\kappa-9\kappa^2)}{4d}.
+$$
+
+A second stationary point at equal depth is a double root of $Q$: $\operatorname{disc}_s Q=-\tfrac{3\kappa}{2d}(4bd-6b\kappa-e^2)=0$ gives $\kappa=(4bd-e^2)/(6b)$, and the double root $s^*=-(4bd-e^2+3e\kappa)/(4bd-e^2)$ is positive iff $e<-2b$. The origin $s=0$ on the $t=0$ branch is degenerate with the stage when $V(0,0)=0=V(1,1)$, i.e. $\kappa=\tfrac23(b+d+e)$; the origin is a local minimum there iff $a=b-d\le0$ and $c=-2b-e\le0$, i.e. $b\le d$ and $e\ge-2b$. The interior minimum of $V(s,0)=-as^2+bs^4$ at $s_*^2=a/(2b)$ (real only when $a>0$, i.e. $b>d$) is degenerate with the stage when $-a^2/(4b)=V(1,1)$, a quadratic with roots $\kappa=\tfrac23e\pm\tfrac43\sqrt{bd}$; the first to appear is $\kappa=\tfrac23e+\tfrac43\sqrt{bd}$. At the seams the branches agree: $e=-2b$ gives $\tfrac23(d-b)$ on both sides, and $b=d$ gives $\tfrac23(2b+e)$ on both. Checked against a numerical sweep: $(1,1,0.1)\to1.400$, $(2,1,0)\to1.886$, $(0.5,1,0)\to1.000$, $(1,3,0.1)\to2.733$, $(0.5,2,-1.2)\to0.8533$ — all equal to the formula. All are $O(1)$: $\kappa$ of its natural size $\kappa\sim v_C$ keeps the stage vacuum the global one, and $\kappa>\kappa_c$ is excluded.
+
+**The full orbit space.** The boundary above is derived in the aligned slice. A multi-start numerical minimisation of $V$ over the full orbit space of the traceless Hermitian $\Xi$ (15 real directions) and a general $\Delta_R$ (16 real), 31 real directions, was carried out at four parameter sets with $\lambda_1<0$, $\lambda_R'<0$: $(\lambda_1,\lambda_2,\lambda_R,\lambda_R',\lambda_X,\lambda_t,\lambda_s)=(-0.05,0.10,1.0,-0.5,0.10,0,0)$ and three further sets with $(-0.20,0.25,2.0,-1.0,0.20,0,0)$, $(-0.20,0.25,2.0,-1.0,0.10,-0.075,0)$ and $(-0.20,0.25,0.50,0.10,0.30,0,0)$. At each set the global minimum equals the stage vacuum for $\kappa<\kappa_c$ and a deeper minimum appears for $\kappa>\kappa_c$ at the aligned $D$-shape with $\Delta_R=0$ or along the mixed aligned branch; no off-aligned direction lowers the boundary. The aligned $\kappa_c$ is therefore the global boundary in the traceless-$\Xi$ sector. The trace direction was checked separately by including $\mu_s(\operatorname{tr}\Xi)^2$ with finite $\mu_s$ and the full Hermitian $\Xi$: at $\mu_s=100,300,1000$ in units of $v_C^2$, the trace shifts the stage by $O(1/\mu_s)$ (a tadpole $-96\lambda_1v_C^3\operatorname{tr}\Xi$ from $\operatorname{tr}\Xi^4$ for $\lambda_5=0$), and the boundary stays at the aligned $\kappa_c$; the shift tends to zero as $\mu_s\to\infty$. The corpus potential is the decoupling limit $\mu_s/\mu_\Xi\to\infty$ of [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html).
 
 ### What the potential would look like if $\Xi$ were a $(\mathbf4,\mathbf1,\mathbf2)$
 

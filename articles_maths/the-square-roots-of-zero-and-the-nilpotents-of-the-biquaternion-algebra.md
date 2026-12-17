@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Of the four general products of *The Four General Products and Their Relations over the Biquaternion Algebra*, exactly one makes the underlying complex space of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ an associative unital $\mathbb{C}$-algebra; the algebra is *Introduction to the Algebra of Biquaternions*, and its multiplication is the general plain bilinear product of two biquaternions, $\tilde Q_1\tilde Q_2$, the product being the one of the algebra. That product is the one read throughout this article.
+Of the four general products of *The Relations of the Four Products*, exactly one makes the underlying complex space of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ an associative unital $\mathbb{C}$-algebra; the algebra is *The Plain Product*, and its multiplication is the general plain bilinear product of two biquaternions, $\tilde Q_1\tilde Q_2$, the product being the one of the algebra. That product is the one read throughout this article.
 
 The article treats two subjects, and in this order. The first is the square roots of the central value $0$, the elements $\tilde{Ζ}\in\mathbb{B}$ with
 
@@ -302,7 +302,7 @@ The entries are forced: the centre, the quaternion subspace and the anti-quatern
 
 ## Summary
 
-The general plain bilinear product of *The Four General Products and Their Relations over the Biquaternion Algebra* is the multiplication of the algebra $\mathbb{B}$ of *Introduction to the Algebra of Biquaternions*. The square roots of $0$ in that product are the origin together with the nilpotent cone, the pure biquaternions $\tilde{Ζ}=Ζ_x\vec e_x+Ζ_y\vec e_y+Ζ_z\vec e_z$ with $Ζ_x^2+Ζ_y^2+Ζ_z^2=0$, a four-real-parameter family; writing $Ζ_k=\zeta_k+i\zeta'_k$, the two real equations are $\zeta_x^2+\zeta_y^2+\zeta_z^2-(\zeta'_x)^2-(\zeta'_y)^2-(\zeta'_z)^2=0$ and $\zeta_x\zeta'_x+\zeta_y\zeta'_y+\zeta_z\zeta'_z=0$, and a worked instance is $\vec e_x+i\vec e_y$.
+The general plain bilinear product of *The Relations of the Four Products* is the multiplication of the algebra $\mathbb{B}$ of *The Plain Product*. The square roots of $0$ in that product are the origin together with the nilpotent cone, the pure biquaternions $\tilde{Ζ}=Ζ_x\vec e_x+Ζ_y\vec e_y+Ζ_z\vec e_z$ with $Ζ_x^2+Ζ_y^2+Ζ_z^2=0$, a four-real-parameter family; writing $Ζ_k=\zeta_k+i\zeta'_k$, the two real equations are $\zeta_x^2+\zeta_y^2+\zeta_z^2-(\zeta'_x)^2-(\zeta'_y)^2-(\zeta'_z)^2=0$ and $\zeta_x\zeta'_x+\zeta_y\zeta'_y+\zeta_z\zeta'_z=0$, and a worked instance is $\vec e_x+i\vec e_y$.
 
 The nonzero roots of $0$ are exactly the nilpotents of the algebra, the nonzero elements of vanishing square. The criterion is $Q_{1t}=0$ and $(\vec Q_1,\vec Q_1)=0$, so every nilpotent is pure and its vector part is isotropic for the complex dot product $\vec Q\cdot\vec Q$; the class is the nilpotent cone, a complex cone of complex dimension two and real dimension four, parametrised as $r(\vec u_p+i\vec u_{p'})$ over pairs of real vectors with $\vec u_p\cdot\vec u_{p'}=0$ and $\vec u_p\cdot\vec u_p=\vec u_{p'}\cdot\vec u_{p'}=1$. The algebra has no nilpotent of index three: $\tilde Q_1^3=0$ exactly when $\tilde Q_1^2=0$, so index two is the only index, and the powers of a nilpotent stop at the second.
 

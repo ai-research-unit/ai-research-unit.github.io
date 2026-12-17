@@ -150,7 +150,7 @@ $$
 
 **The corpus organises the same sixteen products differently.** In the biquaternion algebra the four general products are the products of two elements taken with or without the conjugation, and the two halves are the corners $\mathbb{B}_{st}$ rather than the symmetric and antisymmetric parts.
 
-**The translation.** Under the identification of the biquaternion algebra with $M_2(\mathbb{C})$, the biquaternion conjugation corresponds to the conjugate transpose, so the four general products of *The Four General Products and Their Relations over the Biquaternion Algebra* correspond to the four tables of this article with the Hermitian and anti-Hermitian halves in place of the symmetric and antisymmetric ones.
+**The translation.** Under the identification of the biquaternion algebra with $M_2(\mathbb{C})$, the biquaternion conjugation corresponds to the conjugate transpose, so the four general products of *The Relations of the Four Products* correspond to the four tables of this article with the Hermitian and anti-Hermitian halves in place of the symmetric and antisymmetric ones.
 
 **Proof.** Conjugation in the biquaternion algebra reverses the order of a product, and the conjugate transpose does the same, $(XY)^{*}=Y^{*}X^{*}$; the correspondence of the halves follows.
 
@@ -179,4 +179,4 @@ The symmetrised $SS$ table is closed and gives the anticommutator table $\{u,v\}
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge University Press, 2001), for the multiplication table of the Pauli matrices and the quaternion units.
 - [The Symmetric and Antisymmetric Parts of a Product at $n=2$](the-symmetric-and-antisymmetric-parts-of-a-product-at-n-2.html), for the rules that produce these tables.
 - [The Two Halves over $\mathbb{R}$: Symmetric and Antisymmetric at $n=2$](the-two-halves-over-r-symmetric-and-antisymmetric-at-n-2.html), for the two halves and their closure properties.
-- [The Four General Products and Their Relations over the Biquaternion Algebra](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the same four tables on the biquaternion side.
+- [The Relations of the Four Products](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the same four tables on the biquaternion side.
