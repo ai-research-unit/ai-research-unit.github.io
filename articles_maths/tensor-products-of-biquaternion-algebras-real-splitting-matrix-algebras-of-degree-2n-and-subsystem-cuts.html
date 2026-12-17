@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Tensor Product of Two Biquaternion Algebras — Biquaternion Universe</title>
+  <title>Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts — Biquaternion Universe</title>
   <meta name="description" content="The tensor product of two copies of is not a biquaternion algebra, and there are two tensor products to compute. This article computes both: the complex…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
@@ -71,11 +71,11 @@
   <div class="page-wrap">
     <main class="article">
       <div class="article-body">
-        <h1 id="the-tensor-product-of-two-biquaternion-algebras"><strong>The Tensor Product of Two Biquaternion Algebras</strong></h1>
+        <h1 id="tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-math0-and-subsystem-cuts"><strong>Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>The tensor product of two copies of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is not a biquaternion algebra, and there are two tensor products to compute. This article computes both: the complex one, $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$, of complex dimension sixteen, and the real one, $\mathbb{B}\otimes_{\mathbb{R}}\mathbb{B}\cong M_4(\mathbb{C})\oplus M_4(\mathbb{C})$, of real dimension sixty-four. It also computes what happens to the two structures the algebra carries: the star, which survives only in its total form, and the sector splitting, which does not survive at all but leaves a parity rule behind.</p>
-<p>The article is the algebra behind the multi-factor extension: it supplies the two routes, the obstruction and the collapse, and the central bit. The algebra is in <a href="introduction-to-the-algebra-of-biquaternions.html">The Biquaternion Algebra</a>; the star is in <a href="the-group-of-involutions-of-the-biquaternion-algebra.html">The Group of Involutions</a>; the decompositions are in <a href="subspaces-and-decompositions-of-the-biquaternion-algebra.html">Subspaces and Decompositions of the Biquaternion Algebra</a>; the modules are in <a href="the-category-of-modules-in-the-biquaternion-algebra.html">The Category of Modules in the Biquaternion Algebra</a>.</p>
-<p><strong>The four results.</strong> First, the complex tensor product is a full matrix algebra of degree four, central simple with no non-trivial two-sided ideal, and not isomorphic to $\mathbb{B}$. Second, the partial star does not descend to it, so there is no per-factor sector label; the total star does descend, so one global label survives. Third, in the complex tensor product the four sector corners collapse pairwise, because a material unit of one factor is $i$ times an informational unit and $i\otimes i=-1$. Fourth, over $\mathbb{R}$ the algebra doubles and a central involution splits it into two matrix algebras, which is where the central bit of the physical description comes from.</p>
+<p><strong>The tensor product of two copies of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is not a biquaternion algebra, and there are two tensor products to compute.</strong> This article computes both: the complex one, $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$, of complex dimension sixteen, and the real one, $\mathbb{B}\otimes_{\mathbb{R}}\mathbb{B}\cong M_4(\mathbb{C})\oplus M_4(\mathbb{C})$, of real dimension sixty-four. It then passes to the $n$-fold complex tensor power $\mathbb{B}^{\otimes n}\cong M_{2^{n}}(\mathbb{C})$ on $S^{\otimes n}=\mathbb{C}^{2^{n}}$, gives the degree table, and states why the biquaternion reading stops at $n=1$. It also computes what happens to the two structures the algebra carries: the star, which survives only in its total form, and the sector splitting, which does not survive at all but leaves a parity rule and a central bit behind.</p>
+<p>The article is the algebra behind the multi-factor extension: it supplies the two routes, the obstruction and the collapse, the central bit, and the count of subsystems. The algebra is in <a href="introduction-to-the-algebra-of-biquaternions.html">The Biquaternion Algebra</a>; the star is in <a href="the-group-of-involutions-of-the-biquaternion-algebra.html">The Group of Involutions</a>; the decompositions are in <a href="subspaces-and-decompositions-of-the-biquaternion-algebra.html">Subspaces and Decompositions of the Biquaternion Algebra</a>; the modules are in <a href="the-category-of-modules-in-the-biquaternion-algebra.html">The Category of Modules in the Biquaternion Algebra</a>.</p>
+<p><strong>The results.</strong> First, the complex tensor product is a full matrix algebra of degree four, central simple with no non-trivial two-sided ideal, and not isomorphic to $\mathbb{B}$. Second, the partial star does not descend to it, so there is no per-factor sector label; the total star does descend, so one global label survives. Third, in the complex tensor product the four sector corners collapse pairwise, because a material unit of one factor is $i$ times an informational unit and $i\otimes i=-1$. Fourth, over $\mathbb{R}$ the algebra doubles and a central involution splits it into two matrix algebras, which is where the central bit of the physical description comes from. At $n$ factors the complex algebra is $M_{2^{n}}(\mathbb{C})$, a subsystem is a cut of the index set, and the tensor decomposition is part of the structure and not a consequence of the isomorphism type.</p>
 <h2 id="the-two-tensor-products">The Two Tensor Products</h2>
 <p><strong>Over $\mathbb{R}$.</strong> $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is a real algebra of dimension eight, with centre $\mathbb{C}e_t$ of real dimension two. The real tensor product $\mathbb{B}\otimes_{\mathbb{R}}\mathbb{B}$ has real dimension sixty-four and centre of real dimension four.</p>
 <p><strong>Over $\mathbb{C}$.</strong> The complex tensor product is the quotient</p>
@@ -192,7 +192,7 @@ $$</p>
 \bigoplus_{k\ \mathrm{even}}C_k=\mathrm{Herm}\bigl(M_{2^{n}}(\mathbb{C})\bigr),\qquad
 \bigoplus_{k\ \mathrm{odd}}C_k=\operatorname{anti\text{-}Herm}\bigl(M_{2^{n}}(\mathbb{C})\bigr),
 $$</p>
-<p>of real dimension $2^{2n-1}$ each.</p>
+<p>of real dimension $2^{2n}$ each.</p>
 <p><strong>A basis check at $n=2$.</strong> The sixteen tensors $e_\mu\otimes e_\nu$ with $e_\mu\in\{e_t,i\vec e_x,i\vec e_y,i\vec e_z\}$ are Hermitian and independent, since in the Pauli model they are the products of two real bases of $\mathrm{Herm}(2)$, which form a real basis of $\mathrm{Herm}(2)\otimes_{\mathbb{R}}\mathrm{Herm}(2)\cong\mathrm{Herm}(4)$. So the corner has the dimension the count gives, and the equality of the two aligned corners is an equality of sixteen-dimensional spaces and not a containment.</p>
 <h2 id="the-star-on-each-summand">The Star on Each Summand</h2>
 <p><strong>The star preserves the summands.</strong> Since $\mathsf J^{*}=\mathsf J$ — each $i$ changes sign and there are two of them — the idempotents satisfy $u^{*}=u$ and $v^{*}=v$, so the total star restricts to each summand.</p>
@@ -203,8 +203,138 @@ $$</p>
 <p><strong>It has no sector decomposition.</strong> By simplicity there is no non-trivial central idempotent, hence no splitting into two-sided ideals. The corners exist as real subspaces and collapse; they are not ideals, and they are not stable under multiplication by $i$.</p>
 <p><strong>It has no per-factor star.</strong> By the non-descent theorem there is no involution of the quotient that acts as the star on one factor. So the object that a two-system sector structure would need does not exist, and the failure is a statement about the quotient and not about a choice of basis.</p>
 <p><strong>What it does have, and this is not nothing.</strong> It has the total star, hence one global label; it has the corners, hence a parity rule; and over $\mathbb{R}$ it has the central involution, hence a bit. The three are the exact residues of the sector structure, and each is computed above.</p>
+<h2 id="the-two-spaces">The Two Spaces</h2>
+<p><strong>The module.</strong> $S=\mathbb{C}^{2}$ is the defining module of $\mathbb{B}\cong M_{2}(\mathbb{C})$. The tensor power $S^{\otimes n}$ is the $n$-fold tensor product over $\mathbb{C}$, of complex dimension $2^{n}$, with the product basis</p>
+<p>$$
+\{e_{\epsilon_{1}}\otimes\cdots\otimes e_{\epsilon_{n}}:\epsilon_{j}\in\{0,1\}\},
+$$</p>
+<p>one basis vector for each binary string of length $n$. There are $2^{n}$ strings, and each is read as one value per index.</p>
+<p><strong>The algebra.</strong> $\operatorname{End}_{\mathbb{C}}(S^{\otimes n})=\operatorname{End}_{\mathbb{C}}(S)^{\otimes n}$ because the endomorphisms of a tensor product of finite-dimensional spaces are the tensor product of the endomorphism algebras. With $\operatorname{End}_{\mathbb{C}}(S)=\mathbb{B}$ the algebra is $\mathbb{B}^{\otimes n}$.</p>
+<p><strong>The isomorphism.</strong> $\mathbb{B}^{\otimes n}\cong M_{2}(\mathbb{C})^{\otimes n}\cong M_{2^{n}}(\mathbb{C})$ by the matrix tensor-product rule, proved in <a href="tensor-products-of-algebras.html">Tensor Products of Algebras</a>: $M_{m}(\mathbb{C})\otimes_{\mathbb{C}}M_{n}(\mathbb{C})\cong M_{mn}(\mathbb{C})$ through the Kronecker product, applied $n-1$ times with all factors equal to two.</p>
+<p><strong>The trace.</strong> The trace on the tensor power is the tensor product of the traces, $\operatorname{Tr}=\operatorname{Tr}_{\mathbb{B}}^{\otimes n}$, with $\operatorname{Tr}_{\mathbb{B}}(e_{t})=2$ and $\operatorname{Tr}_{\mathbb{B}}(\vec e_{\imath})=0$. On a product basis vector this gives $2^{n}$, the dimension, as it must for the trace of the identity. This normalisation is the one used throughout the informational sector; the choice of $\operatorname{Tr}_{\mathbb{B}}(e_{t})=2$ rather than $1$ is what supplies the factor $\tfrac12$ in the state normalisation.</p>
+<h2 id="the-degree-table">The Degree Table</h2>
+<p><strong>One column per $n$, and the degree is the exponent.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$n$</th>
+<th>$d=2^{n}$</th>
+<th>$\dim_{\mathbb{C}}S^{\otimes n}$</th>
+<th>$\dim_{\mathbb{C}}\mathbb{B}^{\otimes n}$</th>
+<th>$\dim_{\mathbb{R}}\mathbb{B}^{\otimes n}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>$4$</td>
+<td>$8$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$4$</td>
+<td>$4$</td>
+<td>$16$</td>
+<td>$32$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$8$</td>
+<td>$8$</td>
+<td>$64$</td>
+<td>$128$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$16$</td>
+<td>$16$</td>
+<td>$256$</td>
+<td>$512$</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$32$</td>
+<td>$32$</td>
+<td>$1024$</td>
+<td>$2048$</td>
+</tr>
+<tr>
+<td>$n$</td>
+<td>$2^{n}$</td>
+<td>$2^{n}$</td>
+<td>$4^{n}$</td>
+<td>$2\cdot4^{n}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Reading the table.</strong> The two middle columns are equal at every $n$: the module and the algebra have the same complex dimension, because the algebra is the full endomorphism algebra of the module. The right-hand column is twice the one before it, because the real dimension of $\mathbb{B}$ is twice its complex dimension and the tensor product multiplies that factor. At $n=2$ the algebra is $M_{4}(\mathbb{C})$ of real dimension thirty-two, which is the quotient $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}$ of §<em>The Complex Tensor Product</em>.</p>
+<p><strong>The failure of a naive count.</strong> The dimension $4^{n}$ of the algebra is not the number of parameters of a state; that number is $4^{n}-1$, the real dimension of the trace-one hyperplane. The number of <em>subsystems</em> is neither: it is $n$. Three different numbers, one per column and one per question.</p>
+<h2 id="what-the-biquaternion-reading-stops-at">What the Biquaternion Reading Stops At</h2>
+<p><strong>The algebra at $n=1$ is $\mathbb{B}$, of degree two.</strong> At $n\ge 2$ the degree is $2^{n}\ge 4$, and no relabelling of the basis changes a degree. So:</p>
+<ul>
+<li>$\mathbb{B}^{\otimes 2}\cong M_{4}(\mathbb{C})$ is not isomorphic to $\mathbb{B}$, and it is not a biquaternion algebra;</li>
+<li>$\mathbb{B}^{\otimes n}\cong M_{2^{n}}(\mathbb{C})$ is not a biquaternion algebra for any $n\ge 2$;</li>
+<li>the biquaternion <em>reading</em> — the identification of the algebra with a complexified quaternion algebra, with its real structure and its centre — is available at $n=1$ and nowhere else.</li>
+</ul>
+<p><strong>This is not an obstruction.</strong> Composition is carried on the module and on the endomorphism algebra, and $M_{d}(\mathbb{C})$ is the object the whole informational sector uses. The sentence to keep is: <em>the composition of $n$ systems is $M_{2^{n}}(\mathbb{C})$, and the biquaternion reading stops at $n=1$.</em> An article that concludes from this that two systems cannot be composed has confused the failure of one <em>description</em> with the failure of the <em>object</em>.</p>
+<p><strong>The one thing that does survive.</strong> The real tensor power $\mathbb{B}^{\otimes_{\mathbb{R}} n}$ is a real algebra of dimension $8^{n}$, a direct sum of $2^{n-1}$ copies of $M_{2^{n}}(\mathbb{C})$ read over $\mathbb{R}$; the complex tensor power is one of those summands, the one in which all central scalars agree. The star, the Hermitian part, and the material/informational split of the one-system case are properties of the real tensor power. What does not survive is the <em>splitting</em> of the star into a part per factor.</p>
+<h2 id="a-subsystem-is-a-cut-of-the-index-set">A Subsystem Is a Cut of the Index Set</h2>
+<p><strong>Definition.</strong> Let $I=\{1,\dots,n\}$ be the index set. A <em>bipartition</em> is a decomposition $I=I_{1}\sqcup I_{2}$ into two disjoint nonempty parts. To a bipartition with $|I_{1}|=k$ assign the tensor factorization</p>
+<p>$$
+S^{\otimes n}\cong S^{\otimes k}\otimes S^{\otimes(n-k)},\qquad \mathbb{B}^{\otimes n}\cong \mathbb{B}^{\otimes k}\otimes\mathbb{B}^{\otimes(n-k)}.
+$$</p>
+<p>The two factors are the two subsystems; the algebra of each is a full matrix algebra of degree $2^{k}$ and $2^{n-k}$; and the state space of the pair is the tensor product of the two.</p>
+<p><strong>The count.</strong> The number of bipartitions of an $n$-element set into two nonempty unordered parts is $2^{n-1}-1$: the number of subsets, $2^{n}$, halved for the complement and corrected for the two excluded improper cuts.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$n$</th>
+<th>bipartitions $2^{n-1}-1$</th>
+<th>cuts by size $k$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$2$</td>
+<td>$1$</td>
+<td>$1\mid 1$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$3$</td>
+<td>$1\mid 2$ (three ways)</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$7$</td>
+<td>$1\mid 3$ (four), $2\mid 2$ (three)</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$15$</td>
+<td>$1\mid 4$ (five), $2\mid 3$ (ten)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the count is for.</strong> Each bipartition is one way of asking for a reduced state, a partial trace, or an entanglement measure. At $n=2$ there is exactly one question, which is why the two-factor literature never has to say <em>which</em> cut it means. At $n=3$ there are three, and the three reduced states of a three-factor state are three different objects. Nothing in the algebra chooses among them.</p>
+<p><strong>Tripartitions.</strong> For three subsystems the count is the number of partitions of $I$ into three nonempty parts, the Stirling number $S(n,3)$: at $n=3$ it is one, at $n=4$ it is six, at $n=5$ it is twenty-five. The growth is the same combinatorial growth that makes the multi-partite classification proliferate, and it has nothing to do with the algebra.</p>
+<h2 id="the-decomposition-is-data-not-a-consequence">The Decomposition Is Data, Not a Consequence</h2>
+<p><strong>The point.</strong> An isomorphism $\mathbb{B}^{\otimes n}\cong M_{2^{n}}(\mathbb{C})$ does not exhibit a tensor decomposition: it exhibits <em>one</em>, and there are others. A tensor decomposition of a matrix algebra is a pair of commuting subalgebras $A,B$ with $A\cong M_{d_{1}}$, $B\cong M_{d_{2}}$, $A\otimes B=M_{d_{1}d_{2}}$ and $d_{1}d_{2}=d$. The algebra $M_{d}(\mathbb{C})$ alone does not name its factors.</p>
+<p><strong>The sharp counterexample.</strong> $M_{6}(\mathbb{C})\cong M_{2}(\mathbb{C})\otimes M_{3}(\mathbb{C})$. The factorization is genuine, and the degree six is not a power of two: there is no number of two-level factors whose register is a six-dimensional algebra. The factorization is therefore not a two-level decomposition, and no amount of algebra turns it into one. A register of two-level factors is a decomposition into factors of degree two, and that is an extra condition on the decomposition, not on the algebra.</p>
+<p><strong>The consequence for the reading.</strong> A statement about a multi-factor system is a statement about a <em>decorated</em> algebra: the algebra together with a decomposition into $n$ factors of degree two. Equivalently, it is a statement about the index set $I$ and the tensor product over it. This is why the present article is written about the index and not only about $M_{2^{n}}(\mathbb{C})$.</p>
+<p><strong>Two decompositions are related by a basis change.</strong> If $\mathbb{B}^{\otimes n}=A\otimes B=A'\otimes B'$ are two decompositions with the same factor degrees, the two are related by a change of basis of $S^{\otimes n}$, and that change is in general not a product of changes in the two factors. The set of decompositions is a homogeneous space under the unitary group, of real dimension $2d^{2}-2(d_{1}^{2}+d_{2}^{2})$ at degree $d=d_{1}d_{2}$; at $d=4$, $d_{1}=d_{2}=2$, the dimension is $32-16=16$. Sixteen real parameters of ambiguity, and no experiment fixes them without a convention. The convention is the declared basis.</p>
+<h2 id="limits">Limits</h2>
+<ul>
+<li>It does not introduce states, weights, or the trace-one condition.</li>
+<li>It does not prove that the partial trace is blind to correlations.</li>
+<li>It does not choose a basis; the Peirce reading of the same structure is <a href="registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html">Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners</a>.</li>
+<li>It does not assert that the tensor decomposition is canonical. It asserts the opposite, and states what has to be added to fix one.</li>
+</ul>
 <h2 id="summary">Summary</h2>
-<p>The complex tensor product is $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$, central simple of degree four, with centre $\mathbb{C}\mathrm I_4$; it is not a biquaternion algebra, and it has no non-trivial two-sided ideal, hence no sector decomposition. The partial star $\sigma_1={}^{*}\otimes\mathrm{id}$ does not descend, since it sends the relation $i\otimes e_t-e_t\otimes i$ to $-2i\mathrm I_4\neq0$; the total star ${}^{*}\otimes{}^{*}$ does descend, and is the Hermitian adjoint with fixed space of real dimension sixteen. In the quotient the corner identity $(i\vec e_\mu)\otimes(i\vec e_\mu)=-\vec e_\mu\otimes\vec e_\mu$ collapses the four corners onto two spaces of real dimension sixteen, and the parity rule generalises this to $n$ factors, where the $2^{n}$ corners collapse onto the Hermitian and anti-Hermitian parts of $M_{2^{n}}(\mathbb{C})$, of real dimension $2^{2n-1}$ each. Over $\mathbb{R}$ the algebra is $M_4(\mathbb{C})\oplus M_4(\mathbb{C})$, split by the central involution $\mathsf J=i\otimes i$, which is $-1$ on the summand where the two scalars agree and $+1$ on the summand where they are conjugate; the complex tensor product is the summand with $\mathsf J=-1$, cut by $v=\tfrac12(e_t\otimes e_t-\mathsf J)$. For $n$ factors there are $2^{n-1}$ summands.</p>
+<p>The complex tensor product is $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$, central simple of degree four, with centre $\mathbb{C}\mathrm I_4$; it is not a biquaternion algebra, and it has no non-trivial two-sided ideal, hence no sector decomposition. The partial star $\sigma_1={}^{*}\otimes\mathrm{id}$ does not descend, since it sends the relation $i\otimes e_t-e_t\otimes i$ to $-2i\mathrm I_4\neq0$; the total star ${}^{*}\otimes{}^{*}$ does descend, and is the Hermitian adjoint with fixed space of real dimension sixteen. In the quotient the corner identity $(i\vec e_\mu)\otimes(i\vec e_\mu)=-\vec e_\mu\otimes\vec e_\mu$ collapses the four corners onto two spaces of real dimension sixteen, and the parity rule generalises this to $n$ factors, where the $2^{n}$ corners collapse onto the Hermitian and anti-Hermitian parts of $M_{2^{n}}(\mathbb{C})$, of real dimension $2^{2n}$ each. Over $\mathbb{R}$ the algebra is $M_4(\mathbb{C})\oplus M_4(\mathbb{C})$, split by the central involution $\mathsf J=i\otimes i$, which is $-1$ on the summand where the two scalars agree and $+1$ on the summand where they are conjugate; the complex tensor product is the summand with $\mathsf J=-1$, cut by $v=\tfrac12(e_t\otimes e_t-\mathsf J)$. For $n$ factors there are $2^{n-1}$ summands.</p>
+<p>For $n$ factors the complex tensor product is $\mathbb{B}^{\otimes n}\cong M_{2^{n}}(\mathbb{C})$ on $S^{\otimes n}=\mathbb{C}^{2^{n}}$, of complex dimension $4^{n}$, and the biquaternion reading stops at $n=1$ because the degree $2^{n}$ is not two for $n\ge2$. A subsystem is a cut of the $n$-element index set: there are $2^{n-1}-1$ bipartitions, and nothing in the algebra chooses among them. The tensor decomposition is data and not a consequence of the isomorphism type; $M_6(\mathbb{C})\cong M_2(\mathbb{C})\otimes M_3(\mathbb{C})$ exhibits a factorization with no two-level reading.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -251,12 +381,40 @@ $$</p>
 <td>the eigenvalue of ${}^{*\otimes n}$ on a tensor with $k$ material factors</td>
 </tr>
 <tr>
-<td>$2^{2n-1}$</td>
+<td>$2^{2n}$</td>
 <td>the real dimension of each surviving space at $n$ factors</td>
 </tr>
 <tr>
 <td>$2^{n-1}$</td>
 <td>the number of summands of $\mathbb{B}^{\otimes_{\mathbb{R}}n}$</td>
+</tr>
+<tr>
+<td>$n$</td>
+<td>number of two-level factors, of tensor factors, of subsystems</td>
+</tr>
+<tr>
+<td>$d=2^{n}$</td>
+<td>degree of the matrix algebra</td>
+</tr>
+<tr>
+<td>$S=\mathbb{C}^{2}$</td>
+<td>the defining module of $\mathbb{B}$</td>
+</tr>
+<tr>
+<td>$S^{\otimes n}$</td>
+<td>the register's state space, complex dimension $2^{n}$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}^{\otimes n}\cong M_{2^{n}}(\mathbb{C})$</td>
+<td>the register's algebra</td>
+</tr>
+<tr>
+<td>$I$</td>
+<td>the index set, one index per factor</td>
+</tr>
+<tr>
+<td>$\operatorname{Tr}_{\mathbb{B}}$</td>
+<td>the algebra trace, $\operatorname{Tr}_{\mathbb{B}}(e_{t})=2$</td>
 </tr>
 </tbody>
 </table></div>
@@ -268,6 +426,9 @@ $$</p>
 <li><a href="the-category-of-modules-in-the-biquaternion-algebra.html">The Category of Modules in the Biquaternion Algebra</a>, for the module theory, including the fact that every module over $M_4(\mathbb{C})$ is a sum of copies of $\mathbb{C}^4$.</li>
 <li><a href="families-of-matrix-representations.html">Families of Matrix Representations</a>, for the left and right families behind the explicit isomorphism.</li>
 <li><a href="the-three-canonical-forms-on-c2.html">The Three Canonical Forms on $\mathbb{C}^2$</a>, for the forms on the space the tensor product acts on.</li>
+<li><a href="tensor-products-of-algebras.html">Tensor Products of Algebras</a>, for $M_{m}\otimes M_{n}\cong M_{mn}$ and the Kronecker product.</li>
+<li><a href="registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html">Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners</a>, for the same structure read in an idempotent basis.</li>
+<li><a href="spinors-as-peirce-coordinates-in-n-dimensions.html">Spinors as Peirce Coordinates in $n$ Dimensions</a>, for the coordinates of a vector in the register.</li>
 </ul>
       </div>
     </main>
