@@ -257,8 +257,8 @@ It does not fix a coupling. $g_L$, $g_R$ and $g_Y$ are symbolic, and so is the m
 
 It does not compute the masses beyond tree level. Threshold corrections at $M_{\mathrm{VR}}$ are the effective-potential article's.
 
-It does not derive the weak factors. That they arrive with the doublet index rather than emerge from the breaking is [Rank Five From
-Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html)'s one postulate, and this article uses it.
+It does not derive the weak factors from the fifteen. The corpus's construction of them is their arrival at $M_{\mathrm{VR}}$ with the stage doublet's right index rather than their emergence from the breaking — [Rank Five From
+Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html)'s one postulate — and this article uses that arrival: the primordial $\mathrm{SU}(4)$ model recovers the weak sector of the Standard Model this way.
 
 It does not claim these seven vectors are generators of the model. They are not: the fifteen are nine massless and six at $32v_C^2$, and every field
 here is counted below the restructuring.

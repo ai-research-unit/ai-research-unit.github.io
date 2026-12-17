@@ -44,7 +44,7 @@ is a right ideal.
 
 **Proof.** A left ideal of dimension $2$ contains no nonzero left ideal of smaller dimension, since the dimensions are $0,2,4$. The hyperplanes of a two-dimensional space form a projective line.
 
-**The lattice at order two is thin.** At order $n$ the left ideals correspond to the subspaces of $\mathbb{C}^{n}$ and the lattice has $n+1$ levels; at order two there are three, and only the middle one is nontrivial. That lattice is what the biquaternion article *Subspaces and Decompositions of the Biquaternion Algebra* reads as the lattice of the algebra's subspaces.
+**The lattice at order two is thin.** At order $n$ the left ideals correspond to the subspaces of $\mathbb{C}^{n}$ and the lattice has $n+1$ levels; at order two there are three, and only the middle one is nontrivial. That lattice is what the biquaternion article *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace* reads as the lattice of the algebra's subspaces.
 
 ## The Minimal Left Ideals and the Two Columns
 

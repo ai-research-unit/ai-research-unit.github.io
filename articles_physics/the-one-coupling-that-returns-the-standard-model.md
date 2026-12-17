@@ -25,7 +25,7 @@ $$
 
 **One thing.** It is worth separating from two things it does not mean.
 
-1.1 A recovery, not a derivation. Below $M_{\mathrm{VR}}$ the group is $\mathrm{SU}(3)\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, the fields are the Standard Model's, and the couplings are the measured ones. The recovery says: given the group above, the measured numbers below are mutually consistent at one scale, through one relation. It does not say why the numbers have the values they have.
+1.1 A recovery of the group and content, not a derivation of the coupling values. Below $M_{\mathrm{VR}}$ the group is $\mathrm{SU}(3)\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, the fields are the Standard Model's, and the couplings are the measured ones — the low-energy reading of the one-$\mathrm{SU}(4)$ primordial model, whose weak pair arrives at $M_{\mathrm{VR}}$ on the stage doublet's right index. The recovery says: given the group above, the measured numbers below are mutually consistent at one scale, through one relation. It does not say why the numbers have the values they have.
 
 1.2 It fixes no number by itself. The equation has two unknowns, $g_R$ and $g_{B-L}$, against one measured $g_Y$, and one further relation above supplies the second: the normalisation
 
@@ -249,7 +249,7 @@ The last column is where the scale enters, and it enters twice: once in the rati
 
 ## Distinctions That Are Easy to Lose
 
-The recovery is not a derivation: it shows that the measured numbers below are consistent at one scale, and it does not explain their values (*What "Returns the Standard Model" Means*).
+The recovery of the measured *values* is not a derivation: the group and content below $M_{\mathrm{VR}}$ are the Standard Model's as the low-energy reading of the primordial $\mathrm{SU}(4)$ model, while the equation shows that the measured coupling numbers are consistent at one scale and does not explain their values (*What "Returns the Standard Model" Means*).
 
 The output is not a prediction: $g_R$ moves with the chosen scales, between $0.62$ and $0.73$ of $g_L$ (*The One Scale*).
 

@@ -78,7 +78,7 @@ $$
 \mathbb{B}_{\Psi}\cong\mathbb{B}_{\Phi}\cong\mathbb{R}^{4} \;}.
 $$
 
-**Proof.** Each is a linear subspace of $\mathbb{B}$, and the homotopy above preserves it. The dimensions are those of *Subspaces and Decompositions*.
+**Proof.** Each is a linear subspace of $\mathbb{B}$, and the homotopy above preserves it. The dimensions are those of *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*.
 
 **Corollary.** Every map into $\mathbb{B}$ is null-homotopic, and $\mathbb{B}$ carries no topological obstruction of its own; the topology of the algebra is entirely the topology of its distinguished subsets — the group of invertibles, the null cone and the spheres.
 

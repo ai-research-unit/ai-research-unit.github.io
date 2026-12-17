@@ -8,7 +8,7 @@
 ----> <a href="../articles_physics/electroweak-theory-in-the-biquaternion-framework-the-u2-reach-and-the-chiral-wall.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The framework reaches the *algebra* of electroweak theory — $\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\mathrm{SU}(2)$ gives the compact algebra $\mathrm{U}(2)$ of real dimension $4$, exactly the dimension count of $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ — and it does not reach the *theory*, because its non-abelian action is vector-like and nothing derives weak hypercharge.
+**Claim.** The framework reaches the *algebra* of electroweak theory — $\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\mathrm{SU}(2)$ gives the compact algebra $\mathrm{U}(2)$ of real dimension $4$, exactly the dimension count of $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ — and its own carrier does not reach the *theory*, because its non-abelian action is vector-like and nothing in the algebra derives weak hypercharge. The electroweak sector is constructed elsewhere in the corpus, by the primordial model: one gauge group $\mathrm{SU}(4)$, one coupling, one declaration, with the Standard Model recovered below $M_{\mathrm{VR}}$ — the breaking gives $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, the weak pair $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ arrives on the right index of the stage doublet, hypercharge $Y=T_{3R}+\tfrac12(B-L)$ leaves $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ in the interval, and the electroweak vacuum at $v$ leaves rank three (rank chain $3\to5\to4\to3$).
 
 The discipline this forces: an article that quietly assumes hypercharge or chirality has fabricated its own premise, so both are carried as open items throughout and never as working assumptions — wherever a standard statement is written (the group, the hypercharge values, the Weinberg angle, the Higgs doublet, the $W$ and $Z$ masses) it is flagged as standard input, not as a framework result.
 
@@ -91,7 +91,7 @@ Two items are upstream of everything else. A chiral matter representation, and a
 2. That dimension match is a coincidence of counting and not an identification, because the non-abelian action is left multiplication, which gives both chiral letters the same rotor and is therefore vector-like.
 3. The chiral obstacle is known-route but outside the $\mathbb{B}$-valued construction: it needs a two-slot action $\tilde\Xi\mapsto T_a\tilde\Xi_L$ on a declared carrier, since $\mathbb{B}\cong M_2(\mathbb{C})$ has only modules of complex dimension $2k$.
 4. Weak hypercharge has no route yet: the centre is scalar and so vector-like, the chiral charges $q_L$, $q_R$ are free parameters with selection rule $q_L=q_R$, the factor's character is undecided, and the two couplings fix no angle $\tan\theta_W=g_{\mathrm{Y}}/g$.
-5. The scalar sector is known-route but blocked behind the value split and hypercharge, and the representative-fixing problem has no route, so the framework has the algebra of the electroweak theory and not the theory.
+5. The scalar sector is known-route but blocked behind the value split and hypercharge, and the representative-fixing problem has no route, so the framework's own algebra has the algebra of the electroweak theory and not the theory — while the primordial $\mathrm{SU}(4)$ model recovers the electroweak sector below $M_{\mathrm{VR}}$ by the arrival of the weak pair on the stage doublet's right index.
 
 ## One-Sentence Version
 

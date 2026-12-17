@@ -35,13 +35,13 @@ Read down the table, the imports accumulate: nothing before row 4 needs a state,
 
 ### 5. What the sixteen do not do
 
-No native ladder: no pair in $\mathbb{B}$ satisfies $[a,a^{\dagger}]=e_{t}$, because the scalar part of a commutator vanishes, so the scalar and Maxwell ladders are imported and act on a module. No native interaction: the quartic vertex is imported, and the corpus has the interacting scalar action and not its $S$-matrix, for the same reason. No derivation of the Standard Model: the algebra's compact group is $\mathrm{U}(2)$, and the strong group, weak isospin and the nineteen parameters are outside it.
+No native ladder: no pair in $\mathbb{B}$ satisfies $[a,a^{\dagger}]=e_{t}$, because the scalar part of a commutator vanishes, so the scalar and Maxwell ladders are imported and act on a module. No native interaction: the quartic vertex is imported, and the corpus has the interacting scalar action and not its $S$-matrix, for the same reason. No derivation of the Standard Model from the algebra alone: the algebra's compact group is $\mathrm{U}(2)$, and the strong group, weak isospin and the nineteen parameters are outside it. The Standard Model is recovered separately by the primordial model — one gauge group $\mathrm{SU}(4)$, one coupling, one declaration — below $M_{\mathrm{VR}}$, with the weak pair arriving on the stage doublet's right index.
 
 ## What the Page Does Not Claim
 
 - It does not derive the promotion, and does not present the import as a derivation: the postulate is standard and imported.
 - It does not claim the sixteen are a block or a section of their own; they are distributed across five sections of the corpus.
-- It does not claim a native ladder, a native vertex, or a derivation of the Standard Model.
+- It does not claim a native ladder, a native vertex, or a derivation of the Standard Model from the algebra alone; the primordial $\mathrm{SU}(4)$ model's recovery of the Standard Model below $M_{\mathrm{VR}}$ is a separate construction.
 - It does not claim the section's rows are all of one kind: four import nothing and carry the algebra's own content.
 
 ## Five-Sentence Summary
@@ -50,7 +50,7 @@ No native ladder: no pair in $\mathbb{B}$ satisfies $[a,a^{\dagger}]=e_{t}$, bec
 2. They are read in one order: the bracket, then the ladder, then the vacuum and the state space, then the objects built on them.
 3. The postulate itself sits only in the six canonical quantisations, which write the commutator; the other ten use the result.
 4. The twelve-article section maps into five slots, and four of its rows import nothing, carrying the algebra's own content instead.
-5. What the sixteen cannot do is supply a native ladder, a native interaction or a derivation of the Standard Model — the compact group is $\mathrm{U}(2)$ and the rest is outside it.
+5. What the sixteen cannot do is supply a native ladder, a native interaction or a derivation of the Standard Model from the algebra alone — the compact group is $\mathrm{U}(2)$ and the rest is outside it; the Standard Model is recovered by the primordial $\mathrm{SU}(4)$ model below $M_{\mathrm{VR}}$.
 
 ## One-Sentence Version
 

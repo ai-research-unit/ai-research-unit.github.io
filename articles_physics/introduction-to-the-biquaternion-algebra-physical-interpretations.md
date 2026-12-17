@@ -122,9 +122,9 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [Introduction to the Algebra of Biquaternions](../articles_maths/introduction-to-the-algebra-of-biquaternions.html)
 - [The Element, the Coordinates and the Conjugations in the Biquaternion Algebra](../articles_maths/the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html)
 - [The Group of Involutions of the Biquaternion Algebra](../articles_maths/the-group-of-involutions-of-the-biquaternion-algebra.html)
-- [Subspaces and Decompositions of the Biquaternion Algebra](../articles_maths/subspaces-and-decompositions-of-the-biquaternion-algebra.html)
+- [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html)
 - [The Square of an Element in the Biquaternion Algebra](../articles_maths/the-square-of-an-element-in-the-biquaternion-algebra.html)
-- [Zero Divisors and Invertibles in the Biquaternion Algebra](../articles_maths/zero-divisors-and-invertibles-in-the-biquaternion-algebra.html)
+- [N-Degenerate Elements in the Biquaternion Algebra](../articles_maths/n-degenerate-elements-in-the-biquaternion-algebra.html)
 - [The Square Roots of a General Element in the Biquaternion Algebra](../articles_maths/the-square-roots-of-a-general-element-in-the-biquaternion-algebra.html)
 
 #### Matrix Representations
@@ -204,6 +204,13 @@ The headings are the menu's headings, not this category's. Where a menu section 
 
 - [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html)
 - [The Complete Polar Decomposition and Remarkable Subspaces](../articles_maths/the-complete-polar-decomposition-and-remarkable-subspaces.html)
+
+#### Potency in the Biquaternion Algebra (first approach)
+
+- [Nilpotent Elements in the Biquaternion Algebra](../articles_maths/nilpotent-elements-in-the-biquaternion-algebra.html)
+- [Scaled Idempotent Elements in the Biquaternion Algebra](../articles_maths/scaled-idempotent-elements-in-the-biquaternion-algebra.html)
+- [Scaled Unipotent Elements in the Biquaternion Algebra](../articles_maths/scaled-unipotent-elements-in-the-biquaternion-algebra.html)
+- [Apotent Elements in the Biquaternion Algebra](../articles_maths/apotent-elements-in-the-biquaternion-algebra.html)
 
 #### Operators of the Quaternion Algebra
 

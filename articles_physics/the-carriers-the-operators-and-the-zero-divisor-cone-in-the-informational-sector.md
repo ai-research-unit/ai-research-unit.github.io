@@ -25,9 +25,9 @@ Three things are collected in this article, and they are the three that decide h
 | the spectrum of the plane and the square-zero elements | [The Spin-Half Biquaternion Space and Spectral Regularity](../articles_maths/the-spin-half-biquaternion-space-and-spectral-regularity.html) |
 | the two-sided operators, their composition, adjoint and isometries | [Operators Acting on Two Sides](../articles_maths/operators-acting-on-two-sides.html) |
 | the one-sided operators and their adjoints | [Operators Acting on One Side](../articles_maths/operators-acting-on-one-side.html) |
-| the zero divisors, the annihilators and the invertibles | [Zero Divisors and Invertibles in the Biquaternion Algebra](../articles_maths/zero-divisors-and-invertibles-in-the-biquaternion-algebra.html) |
+| the zero divisors, the annihilators and the invertibles | [N-Degenerate Elements in the Biquaternion Algebra](../articles_maths/n-degenerate-elements-in-the-biquaternion-algebra.html) |
 | the norm, N-regularity and the criterion for invertibility | [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) |
-| the involution group and the block decomposition | [Subspaces and Decompositions of the Biquaternion Algebra](../articles_maths/subspaces-and-decompositions-of-the-biquaternion-algebra.html) |
+| the involution group and the block decomposition | [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
 
 ## The Three Carriers and the Carrier of the Informational Sector
 

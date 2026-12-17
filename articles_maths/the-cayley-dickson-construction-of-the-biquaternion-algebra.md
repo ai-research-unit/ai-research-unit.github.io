@@ -12,9 +12,9 @@ The article asks one question about the third layer and answers it: whether it i
 
 The rest follows from reading the third layer against the first two. It keeps the multiplication table, the associativity and the non-commutativity of the quaternion layer, it changes the centre from the real line to the complex line, and it destroys the division property. The mechanism of the last is short: every unit direction of the quaternion layer, multiplied by $i$, has square $+e_t$, so the layer carries the idempotents $\tfrac12(e_t\pm i\vec u)$ and the zero divisors $(e_t+i\vec e_x)(e_t-i\vec e_x)$.
 
-**The boundaries.** The full Cayley–Dickson construction of $\mathbb{H}$, with the nine derivations of Hamilton's rules and the argument that fixes the twist, is *The Cayley–Dickson Construction of the Quaternion Algebra*, in the Quaternion Algebra category. The algebra $\mathbb{B}$, its table, its axioms and the proof that it is not a division algebra are *Introduction to the Algebra of Biquaternions*, above this article in this category. The element, its three coordinate systems and the four conjugations are *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*; the algebraic norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the zero divisors and the unit criterion are *Zero Divisors and Invertibles in the Biquaternion Algebra*; the general doubling and its associativity criterion are *Quadratic Forms over Algebras and Norms*; the tensor product is *Tensor Products of Algebras*.
+**The boundaries.** The full Cayley–Dickson construction of $\mathbb{H}$, with the nine derivations of Hamilton's rules and the argument that fixes the twist, is *The Cayley–Dickson Construction of the Quaternion Algebra*, in the Quaternion Algebra category. The algebra $\mathbb{B}$, its table, its axioms and the proof that it is not a division algebra are *Introduction to the Algebra of Biquaternions*, above this article in this category. The element, its three coordinate systems and the four conjugations are *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*; the algebraic norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the zero divisors and the unit criterion are *N-Degenerate Elements in the Biquaternion Algebra*; the general doubling and its associativity criterion are *Quadratic Forms over Algebras and Norms*; the tensor product is *Tensor Products of Algebras*.
 
-**What the construction uses.** One unit for the first rung, $\vec e_z$; one unit for the second, $\vec e_x$; one scalar for the third, $i$. The third direction of the vector subspace, $\vec e_y$, is computed and not adjoined, $\vec e_y=\vec e_z\vec e_x$. The letters j and k are not used at any layer: the three directions keep the letters $x$, $y$ and $z$, and the remaining letter is the scalar $i$.
+**What the construction uses.** One unit for the first rung, $\vec e_z$; one unit for the second, $\vec e_x$; one scalar for the third, $i$. The third vector direction, $\vec e_y$, is computed and not adjoined, $\vec e_y=\vec e_z\vec e_x$. The letters j and k are not used at any layer: the three directions keep the letters $x$, $y$ and $z$, and the remaining letter is the scalar $i$.
 
 **The particular-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
 
@@ -185,7 +185,7 @@ $$
 **The centre.** The centre of the layer is the complex line of the scalar multiples of the unit,
 
 $$
-Z(\mathbb{B})=\{Q_te_t\}=\mathbb{C}e_t=\mathbb{B}_{C} ,
+Z(\mathbb{B})=\{Q_te_t\}=\mathbb{C}e_t ,
 $$
 
 of real dimension two. *Proof.* The commutator $[X,Y]=XY-YX$ with a vector unit reads $[\tilde Q,\vec e_x]=2Q_z\vec e_y-2Q_y\vec e_z$, which vanishes exactly when $Q_y=Q_z=0$, and the two other commutators are its cyclic permutations. So centrality forces the three vector coefficients to vanish, and conversely every $Q_te_t$ is central because $i$ commutes with the four units. This is §*The Scalars Are the Centre* of *Introduction to the Algebra of Biquaternions*, read in the coordinates of the construction.
@@ -199,7 +199,7 @@ of real dimension two. *Proof.* The commutator $[X,Y]=XY-YX$ with a vector unit 
 | $\mathbb{H}$ | $\mathbb{R}e_t$ | 1 |
 | $\mathbb{B}$ | $\mathbb{C}e_t$ | 2 |
 
-**Why a rung does not enlarge the centre.** Beyond the first rung, the unit adjoined is not central: the twist makes $\vec e_x$ anticommute with $\vec e_z$, and the same twist inside the double makes the new unit of a rung above $\mathbb{H}$ non-central. What a later rung does to the centre is to carry the previous scalar direction into the vector subspace: $\vec e_z$ is a scalar at rung one and a direction at rung two. The scalar extension does the opposite. It adjoins an identity that is central by construction, so the centre grows by one real dimension and the vector subspace does not move, and that is the structural difference between the two moves.
+**Why a rung does not enlarge the centre.** Beyond the first rung, the unit adjoined is not central: the twist makes $\vec e_x$ anticommute with $\vec e_z$, and the same twist inside the double makes the new unit of a rung above $\mathbb{H}$ non-central. What a later rung does to the centre is to carry the previous scalar direction into the vector part: $\vec e_z$ is a scalar at rung one and a direction at rung two. The scalar extension does the opposite. It adjoins an identity that is central by construction, so the centre grows by one real dimension and the vector part does not move, and that is the structural difference between the two moves.
 
 ## What the Layer Loses
 
@@ -209,7 +209,7 @@ $$
 (i\vec u)^2=i^2\vec u^2=(-e_t)(-e_t)=e_t ,
 $$
 
-for every $\vec u$ in the vector subspace with $\vec u^2=-e_t$, the three coordinate directions included.
+for every pure vector $\vec u$ with $\vec u^2=-e_t$, the three coordinate directions included.
 
 **The idempotents.** For every such $\vec u$ the two elements
 
@@ -243,11 +243,11 @@ The layer contains three copies of a two-dimensional real algebra, and they are 
 
 | Subalgebra | Unit | Square of the unit | Central | Role |
 |---|---|---|---|---|
-| $\mathbb{R}[\vec e_z]$ | $\vec e_z$ | $-e_t$ | no | the first rung, inside the vector subspace |
+| $\mathbb{R}[\vec e_z]$ | $\vec e_z$ | $-e_t$ | no | the first rung, inside the vector part |
 | $\mathbb{R}[i]$ | $i$ | $-e_t$ | yes | the scalar field, the centre |
 | $\mathbb{R}[i\vec e_z]$ | $i\vec e_z$ | $+e_t$ | no | the split line |
 
-**Two copies of the complex algebra.** The first rung $\mathbb{R}[\vec e_z]$ and the coefficient field $\mathbb{R}[i]$ are both isomorphic to $\mathbb{C}$ and they are different subalgebras of $\mathbb{B}$. The first is contained in the vector subspace and is not central, since $\vec e_z\vec e_x=-\vec e_x\vec e_z$; the second is the centre. Their intersection is $\mathbb{R}e_t$. The first rung of the ladder therefore survives inside the third layer as a non-central copy, and the scalar of the third layer is a second copy, central.
+**Two copies of the complex algebra.** The first rung $\mathbb{R}[\vec e_z]$ and the coefficient field $\mathbb{R}[i]$ are both isomorphic to $\mathbb{C}$ and they are different subalgebras of $\mathbb{B}$. The first is contained in the vector part and is not central, since $\vec e_z\vec e_x=-\vec e_x\vec e_z$; the second is the centre. Their intersection is $\mathbb{R}e_t$. The first rung of the ladder therefore survives inside the third layer as a non-central copy, and the scalar of the third layer is a second copy, central.
 
 **The split line.** The third subalgebra has a unit of square $+e_t$ and is the split-complex algebra of *Split-Complex Algebra*. It is the one that carries the idempotents of §*What the Layer Loses*, since $\tfrac12(e_t\pm i\vec e_z)$ are its two idempotents, and it is not central either, since $i\vec e_z$ inherits the non-centrality of $\vec e_z$ from the central factor $i$.
 
@@ -266,7 +266,7 @@ $$
 \tilde Q^{*}=\bar Q_te_t-\bar Q_x\vec e_x-\bar Q_y\vec e_y-\bar Q_z\vec e_z .
 $$
 
-**What each does.** All three are involutions. The conjugation $\natural$ is $\mathbb{C}$-linear, it fixes the scalar $i$ and the scalar line, and it reverses the three directions. The coefficient conjugation is conjugate-linear, it fixes the quaternion layer and it sends $i$ to $-i$. The star is conjugate-linear, and its fixed space is the Hermitian subspace of *Subspaces and Decompositions of the Biquaternion Algebra*, of real basis $e_t,i\vec e_x,i\vec e_y,i\vec e_z$.
+**What each does.** All three are involutions. The conjugation $\natural$ is $\mathbb{C}$-linear, it fixes the scalar $i$ and the scalar line, and it reverses the three directions. The coefficient conjugation is conjugate-linear, it fixes the quaternion layer and it sends $i$ to $-i$. The star is conjugate-linear.
 
 **Which ones reverse the order.** The conjugation and the star reverse the order of a product, $(\tilde Q_1\tilde Q_2)^{\natural}=\tilde Q_2^{\natural}\tilde Q_1^{\natural}$ and $(\tilde Q_1\tilde Q_2)^{*}=\tilde Q_2^{*}\tilde Q_1^{*}$, and the coefficient conjugation does not: it is an automorphism, $\overline{\tilde Q_1\tilde Q_2}=\bar{\tilde Q_1}\,\bar{\tilde Q_2}$. The reason is that it conjugates the scalar field alone and fixes the quaternion factor, and a field is commutative. The composite of the star and the conjugation is the coefficient conjugation, an automorphism and not an anti-automorphism, and this is the identity $\bar{\cdot}={}^{\natural}{}^{*}$ of *The Group of Involutions of the Biquaternion Algebra*.
 
@@ -294,7 +294,7 @@ $$
 \tilde Q^{-1}=\frac{\tilde Q^{\natural}}{N(\tilde Q)} ,
 $$
 
-two-sided, because $\tilde Q^{\natural}\tilde Q=N(\tilde Q)e_t$ by the same computation on the other side. If $N(\tilde Q)=0$ and $\tilde Q\neq0$, then $\tilde Q\tilde Q^{\natural}=0$ with $\tilde Q^{\natural}\neq0$, so $\tilde Q$ is a zero divisor. Hence **an element is invertible exactly when its norm is non-zero**, which is the criterion of *Zero Divisors and Invertibles in the Biquaternion Algebra*, and the vanishing set of the norm is the set of the zero divisors of the layer.
+two-sided, because $\tilde Q^{\natural}\tilde Q=N(\tilde Q)e_t$ by the same computation on the other side. If $N(\tilde Q)=0$ and $\tilde Q\neq0$, then $\tilde Q\tilde Q^{\natural}=0$ with $\tilde Q^{\natural}\neq0$, so $\tilde Q$ is a zero divisor. Hence **an element is invertible exactly when its norm is non-zero**, which is the criterion of *N-Degenerate Elements in the Biquaternion Algebra*, and the vanishing set of the norm is the set of the zero divisors of the layer.
 
 ## The Place of the Layer
 

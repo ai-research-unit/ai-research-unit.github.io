@@ -2,207 +2,165 @@
 
 ## Introduction
 
-**The question.** *$M_4(\mathbb{C})$ Pauli Representation* writes the two regular matrices of an element in the standard Peirce frame and finds the same $2\times2$ block twice in each:
+**The question.** This article defines the $2\times2$ Pauli representation of the biquaternion algebra and reads its consequences. It is the primary matrix model of the algebra: the $4\times4$ Pauli representation is the regular representation built from this one, and the constatation on which it rests is that the four Pauli images obey the multiplication rules of the four units.
+
+**The definition in one line.** The scalar unit goes to the identity and the three spatial units go to $-i$ times the three Pauli matrices,
+$$
+\mathsf M_2(e_t)=\mathrm I_2,\qquad
+\mathsf M_2(\vec e_x)=-i\sigma_1,\qquad
+\mathsf M_2(\vec e_y)=-i\sigma_2,\qquad
+\mathsf M_2(\vec e_z)=-i\sigma_3,
+$$
+and $\mathsf M_2$ is extended $\mathbb C$-linearly to all of $\mathbb{B}$. Since the four images form a basis of $M_2(\mathbb{C})$, this linear map is bijective; §*The Definition and the Constatation* verifies that it respects the biquaternion product, so it is an algebra isomorphism
+$$
+\mathsf M_2:\mathbb{B}\longrightarrow M_2(\mathbb{C}).
+$$
+
+**What one block says.** The $4\times4$ regular matrices of an element are
 $$
 L(\tilde Q)=\mathrm I_2\otimes A,\qquad
 R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2,\qquad
-A=\mathsf M_2(\tilde Q),
+A=\mathsf M_2(\tilde Q).
 $$
-with the same block $A$ twice on the diagonal of $L$ and $A^{\mathsf T}$ twice on the diagonal of $R$, in the order that pairs the two nilpotents (§*The Left Family* and §*The Right Family* of that article). The second block is a copy of the first, so the $4\times4$ display says nothing that one block does not say. This article asks what one block says on its own: which statements of the $4\times4$ article are statements about $A$, and which are statements about the repetition.
+The block $A$ occurs twice in $L$ and $A^{\mathsf T}$ twice in $R$, so the $4\times4$ display repeats the information of one $2\times2$ matrix. This article reads that matrix on its own: the trace $2Q_t$, the determinant $\langle\tilde Q\rangle_{\natural}$, the eigenvalues $Q_t\pm iB$, the spectral projectors, the adjugate and the four norms.
 
-**The compression.** Keeping the block and dropping the repetition gives the $2\times2$ model of the algebra itself. It is not a smaller regular representation: the regular matrices act on the four-dimensional algebra, while the $2\times2$ matrices act on one Peirce plane. The compression is the reading of each action on one plane, and it is exact because the two planes of a copy carry the same matrix.
+**The left and the right.** The two sides are read on the coordinate pairs of the matrix-unit basis. Put $F_{ij}=\mathsf M_2^{-1}(E_{ij})$, and write $F_1=F_{11}$, $F_2=F_{21}$, $F_3=F_{12}$, $F_4=F_{22}$. In the pair $(F_1,F_2)$ left multiplication by $\tilde Q$ has matrix $A$; in the pair $(F_3,F_4)$ it has the same matrix. In the pair $(F_1,F_3)$ right multiplication has matrix $A^{\mathsf T}$; in the pair $(F_2,F_4)$ it has the same matrix. The two matrices are transposes, and the transpose is the stitch. The left and the right actions live on different pairs, so there is no statement that $A$ and $A^{\mathsf T}$ commute.
 
-**The left and the right.** The left/right split survives, but not as two commuting families on one space. The left action on the left ideal
-$$
-S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+}
-$$
-has matrix $A$ in the basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$. The right action on the right ideal
-$$
-T_+=\tilde\Pi_{\mathrm{id},+}\mathbb{B}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-}
-$$
-has matrix $A^{\mathsf T}$ in the basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-})$. The two matrices are transposes, and the transpose is the stitch. The two actions live on two different planes, so there is no statement that $A$ and $A^{\mathsf T}$ commute.
-
-**What is kept and what is lost.** The root, the two idempotents, the Peirce frame, the two ideals, the left and right matrices, the stitch, the product, the trace, the determinant and the six subspaces all compress. The axis-free basis switch of the $4\times4$ article does not: the $2\times2$ model is already the matrix-unit frame, so the surviving switch is the identity. The sign matrix of the axis-free basis stitch and the swap matrix of the Peirce stitch are invisible on one block; the swap only exchanges the two nilpotent labels. The commutation of the two $4\times4$ families and the mixed trace $4Q_{1t}Q_{2t}$ do not compress, because they are statements about the two tensor factors at once.
+**What is kept and what is lost.** The matrix-unit basis, the two pairs of coordinate planes, the left and right matrices, the stitch, the product, the trace and the determinant all pass to the $2\times2$ model. The axis-free basis switch of the $4\times4$ article becomes the identity: the $2\times2$ model is already in the matrix-unit basis. The sign matrix of the axis-free basis stitch and the swap matrix of the $4\times4$ display are invisible on one block.
 
 **The algebra.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$, with $\vec e_k^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$, $\vec e_y\vec e_z=\vec e_x$, $\vec e_z\vec e_x=\vec e_y$; the central scalar imaginary is $i$. Write $Q_\mu=q_\mu+iq'_\mu$ with $q_\mu,q'_\mu\in\mathbb{R}$, and put $B^2=Q_x^2+Q_y^2+Q_z^2$ and $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2=Q_t^2+Q_x^2+Q_y^2+Q_z^2$.
 
-**The result in one line.** The left matrix is the $2\times2$ image, $L(\tilde Q)=\mathsf M_2(\tilde Q)=A$; the right matrix is its transpose, $R(\tilde Q)=A^{\mathsf T}$. The trace is $2Q_t$. The determinant is $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$. The eigenvalues are $Q_t\pm iB$.
-
-The standard pair and the mixed units are
+**The matrix-unit preimages.** The four elements
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z),\qquad
-\vec\Pi_{\mathrm{nil},+}=\tfrac12(i\vec e_x+\vec e_y),\qquad
-\vec\Pi_{\mathrm{nil},-}=\tfrac12(i\vec e_x-\vec e_y).
+F_1=\tfrac12(e_t+i\vec e_z),\qquad
+F_2=\tfrac12(i\vec e_x+\vec e_y),\qquad
+F_3=\tfrac12(i\vec e_x-\vec e_y),\qquad
+F_4=\tfrac12(e_t-i\vec e_z),
 $$
-The labels of the Peirce-coordinates article are $\vec\Pi_{\mathrm{nil},+}=\vec\Pi_{\mathrm{nil},-}$ and $\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},+}$. The matrix units are $E_{ij}$, $\operatorname{Tr}$ is the $2\times2$ trace, and the Pauli matrices are the three arrays fixed in §*The Two Tensor Factors* of *Matrix Representations Conventions*,
+are the preimages under $\mathsf M_2$ of the four matrix units $E_{11},E_{21},E_{12},E_{22}$. The matrix units are $E_{ij}$, $\operatorname{Tr}$ is the $2\times2$ trace, and the Pauli matrices are
 $$
 \sigma_1=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
 \sigma_2=\begin{pmatrix}0&-i\\ i&0\end{pmatrix},\qquad
-\sigma_3=\begin{pmatrix}1&0\\0&-1\end{pmatrix},
+\sigma_3=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
 $$
-which are printed here once because the display of this article is built from them and the article is named after them.
 
-**The order of the article.** The article follows the $4\times4$ one step by step, at the size of one block. The root and its two idempotents come first, as the compression of §*The Root and the Peirce Frame* of the $4\times4$ article (§*The Root and the Two Idempotents*), then the Peirce basis in the two orders that the two sides need (§*The Peirce Basis and the Two Orders*). The left and the right matrices are read on the two ideals (§*The Left and Right Matrices*, against §*The Left Family* and §*The Right Family*), then the images of the four units (§*The Images of the Four Units*) and the stitch between the two sides (§*The Stitch Between the Left and the Right*, against §*The Stitch Between the Two Families*). The compression maps and the surviving switch follow (§*The Compression and the Switch*, against §*Every Frame Is a Conjugate of This One*), and then the entry-size quantities: the product, the trace and the determinant (§*The Product*, §*The Trace*, §*The Determinant*). The spectral projectors, the diagonalising matrix, the adjugate and the inverse, and the four norms are new at the element size, with no section of their own in the $4\times4$ article (§*The Spectral Projectors*, §*The Adjugate and the Inverse*, §*The Four Norms*). The six subspaces close the article in their compressed form (§*The Six Subspaces*), and what fails to compress is named at the end of §*The Compression and the Switch*.
+**The order of the article.** The definition and the verification of the multiplication rules come first (§*The Definition and the Constatation*). The matrix-unit basis and its coordinates follow (§*The Matrix-Unit Basis*). The left and the right matrices are read on the coordinate pairs (§*The Left and Right Matrices*), then the images of the four units (§*The Images of the Four Units*) and the stitch between the two sides (§*The Stitch Between the Left and the Right*). The compression maps and the surviving switch follow (§*The Compression and the Switch*), and then the entry-size quantities: the product, the trace and the determinant (§*The Product*, §*The Trace*, §*The Determinant*). The spectral projectors, the diagonalising matrix, the adjugate and the inverse, and the four norms are new at the element size (§*The Spectral Projectors*, §*The Adjugate and the Inverse*, §*The Four Norms*).
 
-**Boundaries.** This article is the continuation of *$M_4(\mathbb{C})$ Pauli Representation*: it takes the block of §*The Left Family* and §*The Right Family* there and follows it to the end. The algebra and the multiplication table are *Introduction to the Algebra of Biquaternions*; the element, its coordinates and the four conjugations are *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*. The matrix units and the two Peirce planes are *The Polarized Module of the Biquaternion Algebra*. The six subspaces are defined in *Subspaces and Decompositions of the Biquaternion Algebra* and tabulated here in §*The Six Subspaces*.
+**Boundaries.** This article is the $2\times2$ primary model; *$M_4(\mathbb{C})$ Pauli Representation* is its $4\times4$ regular version. The algebra and the multiplication table are *Introduction to the Algebra of Biquaternions*; the element, its coordinates and the four conjugations are *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*. The general theory of the two families is *Families of Matrix Representations*, and the matrix-unit tensor display is *Matrix Representations Conventions*.
 
-## The Root and the Two Idempotents
+## The Definition and the Constatation
 
-**The root.** The element
+**The four images.** Define the $\mathbb C$-linear map $\mathsf M_2$ on the four units by
 $$
-\vec{Ζ}=i\vec e_z
+\mathsf M_2(e_t)=\mathrm I_2,\qquad
+\mathsf M_2(\vec e_x)=-i\sigma_1,\qquad
+\mathsf M_2(\vec e_y)=-i\sigma_2,\qquad
+\mathsf M_2(\vec e_z)=-i\sigma_3,
 $$
-is a vector, and its square is the unit,
+so that for $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$,
 $$
-\vec{Ζ}^2=i^2\vec e_z^2=(-1)(-e_t)=e_t .
+\mathsf M_2(\tilde Q)
+=Q_t\mathrm I_2-i\bigl(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3\bigr)
+=\begin{pmatrix}
+Q_t-iQ_z&-iQ_x-Q_y\\
+-iQ_x+Q_y&Q_t+iQ_z
+\end{pmatrix}.
 $$
-The two idempotents are the two spectral projections of the root,
-$$
-\tilde\Pi_{\mathrm{id},\pm}=\frac{e_t\pm\vec{Ζ}}{2}=\tfrac12(e_t\pm i\vec e_z),
-$$
-with
-$$
-\tilde\Pi_{\mathrm{id},+}^2=\tilde\Pi_{\mathrm{id},+},\qquad
-\tilde\Pi_{\mathrm{id},-}^2=\tilde\Pi_{\mathrm{id},-},\qquad
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0,\qquad
-\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,\qquad
-\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}=\vec{Ζ} .
-$$
-The root is not central, and the choice of the $z$ direction is a genuine choice.
 
-**The images.** The compression sends the root and the two idempotents to the grading matrix and the two coordinate projections:
+**The constatation.** The Pauli images satisfy the same relations as the units:
 $$
-\mathsf M_2(\vec{Ζ})=\sigma_3=\begin{pmatrix}1&0\\0&-1\end{pmatrix},\qquad
-\mathsf M_2(\tilde\Pi_{\mathrm{id},+})=E_{11}=\begin{pmatrix}1&0\\0&0\end{pmatrix},\qquad
-\mathsf M_2(\tilde\Pi_{\mathrm{id},-})=E_{22}=\begin{pmatrix}0&0\\0&1\end{pmatrix}.
+\mathsf M_2(\vec e_k)^2=-\mathrm I_2=\mathsf M_2(-e_t)\qquad(k=x,y,z),
 $$
-The Peirce decomposition is therefore the spectral decomposition of $\sigma_3$: the abstract pair becomes the row/column pair of $\mathbb{C}^2$. This is the first sense in which the $2\times2$ model is the compressed Pauli representation.
+and
+$$
+\mathsf M_2(\vec e_x)\mathsf M_2(\vec e_y)=\mathsf M_2(\vec e_z),\qquad
+\mathsf M_2(\vec e_y)\mathsf M_2(\vec e_z)=\mathsf M_2(\vec e_x),\qquad
+\mathsf M_2(\vec e_z)\mathsf M_2(\vec e_x)=\mathsf M_2(\vec e_y).
+$$
+The first line is direct: $\sigma_k^2=\mathrm I_2$ and $(-i)^2=-1$, so $(-i\sigma_k)^2=-\mathrm I_2$. For the second, $\sigma_1\sigma_2=i\sigma_3$ gives
+$(-i\sigma_1)(-i\sigma_2)=(-1)\sigma_1\sigma_2=-i\sigma_3=\mathsf M_2(\vec e_z)$, and the cyclic permutations give the other two. Equivalently, the four matrices obey the multiplication table of the four units; therefore, by linearity,
+$$
+\mathsf M_2(\tilde Q_1\tilde Q_2)=\mathsf M_2(\tilde Q_1)\mathsf M_2(\tilde Q_2)
+$$
+for all $\tilde Q_1,\tilde Q_2\in\mathbb B$.
 
-**The two planes.** Put
-$$
-S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm},\qquad
-T_\pm=\tilde\Pi_{\mathrm{id},\pm}\mathbb{B}.
-$$
-The $S_\pm$ are the minimal left ideals, the $T_\pm$ are the minimal right ideals, and
-$$
-S_+\oplus S_-=\mathbb{B}=T_+\oplus T_-.
-$$
-Left multiplication preserves each $S_\pm$; right multiplication preserves each $T_\pm$. The star maps $S_\pm$ to $T_\pm$,
-$$
-S_\pm^{*}=T_\pm,
-$$
-as in *The Polarized Module of the Biquaternion Algebra*, §*The Two Spinor Spaces*.
+**The isomorphism.** The four matrices $\mathrm I_2,\sigma_1,\sigma_2,\sigma_3$ are linearly independent over $\mathbb C$ and span $M_2(\mathbb C)$, so $\mathsf M_2$ is a bijective algebra homomorphism. Its inverse sends $E_{11},E_{21},E_{12},E_{22}$ back to $F_1,F_2,F_3,F_4$.
 
-**The two blocks.** The left action on $S_+$ and the left action on $S_-$ have the same matrix; these are the two diagonal blocks of $L$. The right action on $T_+$ and the right action on $T_-$ have the same matrix; these are the two diagonal blocks of $R$. Keeping one block from each copy gives the $2\times2$ model. The other block is a copy, and no information is lost.
+## The Matrix-Unit Basis
 
-## The Peirce Basis and the Two Orders
+**The preimage basis.** The four matrix units $E_{ij}=e_ie_j^{\mathsf T}$ satisfy
+$$
+E_{ij}E_{kl}=\delta_{jk}E_{il}.
+$$
+Since $\mathsf M_2$ is an algebra isomorphism, the preimages $F_{ij}=\mathsf M_2^{-1}(E_{ij})$ satisfy the same rule, and the ordered quadruple
+$$
+\mathcal{F}=(F_1,F_2,F_3,F_4)=(F_{11},F_{21},F_{12},F_{22})
+$$
+is a $\mathbb{C}$-basis of $\mathbb{B}$. The four vectors are
+$$
+F_1=\tfrac12(e_t+i\vec e_z),\qquad
+F_2=\tfrac12(i\vec e_x+\vec e_y),\qquad
+F_3=\tfrac12(i\vec e_x-\vec e_y),\qquad
+F_4=\tfrac12(e_t-i\vec e_z),
+$$
+the preimages of $E_{11},E_{21},E_{12},E_{22}$. No other property of the four basis vectors is used below.
 
-**The frame.** The standard Peirce frame is the ordered basis
+**The coordinates.** An element written in the basis $\mathcal{F}$ is
 $$
-\mathcal{P}=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-}),
-\qquad
-\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec e_x\pm\vec e_y).
+\tilde Q=aF_1+cF_2+bF_3+dF_4,\qquad a,b,c,d\in\mathbb{C},
 $$
-The multiplication table is
+and its image is
 $$
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+},\qquad
-\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-},\qquad
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0,
+\mathsf M_2(\tilde Q)=\begin{pmatrix}a&b\\c&d\end{pmatrix}.
 $$
+Comparing with the Pauli display gives
 $$
-\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},-},\qquad
-\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},+}=\vec\Pi_{\mathrm{nil},+},\qquad
-\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},-}=0,
+a=Q_t-iQ_z,\qquad b=-iQ_x-Q_y,\qquad c=-iQ_x+Q_y,\qquad d=Q_t+iQ_z .
 $$
-$$
-\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-},\qquad
-\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+},\qquad
-\vec\Pi_{\mathrm{nil},+}^2=\vec\Pi_{\mathrm{nil},-}^2=0,
-$$
-$$
-\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},+},\qquad
-\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-},\qquad
-\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},+}=0 .
-$$
-The two mixed units are nilpotent, and each pair multiplies to one of the idempotents.
 
-**The coordinates.** An element written in the frame is
+**The four coordinate planes.** The left action preserves the two planes
 $$
-\tilde Q=P_+\tilde\Pi_{\mathrm{id},+}+X_{+}\vec\Pi_{\mathrm{nil},+}+X_{-}\vec\Pi_{\mathrm{nil},-}+P_{-}\tilde\Pi_{\mathrm{id},-},
-\qquad P_\pm,X_\pm\in\mathbb{C},
+U_1=\mathbb{C}F_1\oplus\mathbb{C}F_2,\qquad
+U_2=\mathbb{C}F_3\oplus\mathbb{C}F_4,
 $$
-with
+and the right action preserves the two planes
 $$
-P_+=Q_t-iQ_z,\qquad
-X_+=-iQ_x+Q_y,\qquad
-X_-=-iQ_x-Q_y,\qquad
-P_-=Q_t+iQ_z .
+V_1=\mathbb{C}F_1\oplus\mathbb{C}F_3,\qquad
+V_2=\mathbb{C}F_2\oplus\mathbb{C}F_4.
 $$
-The four coordinates are the four entries of the $2\times2$ image,
-$$
-A=\begin{pmatrix}P_+&X_-\\X_+&P_-\end{pmatrix}=\mathsf M_2(\tilde Q).
-$$
-This is the coordinate identity, read in the standard pair.
-
-**The matrix-unit order.** The second order is
-$$
-\mathcal{P}'=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-}).
-$$
-The images of the four frame vectors are the four matrix units:
-$$
-\mathsf M_2(\tilde\Pi_{\mathrm{id},+})=E_{11},\qquad
-\mathsf M_2(\vec\Pi_{\mathrm{nil},-})=E_{12},\qquad
-\mathsf M_2(\vec\Pi_{\mathrm{nil},+})=E_{21},\qquad
-\mathsf M_2(\tilde\Pi_{\mathrm{id},-})=E_{22}.
-$$
-In the order $\mathcal{P}$ the images are $(E_{11},E_{21},E_{12},E_{22})$; in the order $\mathcal{P}'$ they are $(E_{11},E_{12},E_{21},E_{22})$, the standard matrix-unit order. The two orders differ by the swap of the two nilpotents,
-$$
-\vec\Pi_{\mathrm{nil},+}\longleftrightarrow\vec\Pi_{\mathrm{nil},-},
-$$
-which is the swap $\mathsf P$ of the $4\times4$ stitch. This is the only frame exchange that survives the compression.
-
-**The two ideal bases.** The left ideals and the right ideals have the bases
-$$
-S_+=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+},\qquad
-S_-=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-},
-$$
-$$
-T_+=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},-},\qquad
-T_-=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}.
-$$
-The left bases are the two pairs of $\mathcal{P}$; the right bases are the two pairs of $\mathcal{P}'$. This is the origin of the transpose: the left matrix is read in the $\mathcal{P}$ pairing, the right matrix in the $\mathcal{P}'$ pairing, and the two pairings differ by the exchange of the nilpotents.
+The pairs $(F_1,F_2)$ and $(F_3,F_4)$ are the left bases; the pairs $(F_1,F_3)$ and $(F_2,F_4)$ are the right bases. The left action on each $U_i$ has the same matrix, and the right action on each $V_i$ has the same matrix; the two matrices are read in the next section.
 
 ## The Left and Right Matrices
 
-**The left matrix.** On $S_+$, in the basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$, left multiplication by $\tilde Q$ has the matrix $A$. On $S_-$, in the basis $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$, it has the same matrix. The two columns in the first basis are
+**The left matrix.** On $U_1$, in the basis $(F_1,F_2)$, left multiplication by $\tilde Q$ has the matrix $A$. On $U_2$, in the basis $(F_3,F_4)$, it has the same matrix. The two columns in the first basis are
 $$
-\tilde Q\tilde\Pi_{\mathrm{id},+}=P_+\tilde\Pi_{\mathrm{id},+}+X_{+}\vec\Pi_{\mathrm{nil},+},\qquad
-\tilde Q\vec\Pi_{\mathrm{nil},+}=X_-\tilde\Pi_{\mathrm{id},+}+P_{-}\vec\Pi_{\mathrm{nil},+},
+\tilde QF_1=aF_1+cF_2,\qquad
+\tilde QF_2=bF_1+dF_2,
 $$
 and the two columns in the second are
 $$
-\tilde Q\vec\Pi_{\mathrm{nil},-}=P_+\vec\Pi_{\mathrm{nil},-}+X_{+}\tilde\Pi_{\mathrm{id},-},\qquad
-\tilde Q\tilde\Pi_{\mathrm{id},-}=X_-\vec\Pi_{\mathrm{nil},-}+P_{-}\tilde\Pi_{\mathrm{id},-} .
+\tilde QF_3=aF_3+cF_4,\qquad
+\tilde QF_4=bF_3+dF_4 .
 $$
-In both bases the columns are $(P_+,X_+)$ and $(X_-,P_-)$, so
+In both bases the columns are $(a,c)$ and $(b,d)$, so
 $$
-L(\tilde Q)=\begin{pmatrix}P_+&X_-\\X_+&P_-\end{pmatrix}=A.
+L(\tilde Q)=\begin{pmatrix}a&b\\c&d\end{pmatrix}=A.
 $$
-The computation in the first basis is the left action on a couple; the second basis repeats it.
+The computation in the first basis is the left action on a pair; the second basis repeats it.
 
-**The right matrix.** On $T_+$, in the basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-})$, right multiplication by $\tilde Q$ has the matrix $A^{\mathsf T}$. On $T_-$, in the basis $(\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$, it has the same matrix. The two columns in the first basis are
+**The right matrix.** On $V_1$, in the basis $(F_1,F_3)$, right multiplication by $\tilde Q$ has the matrix $A^{\mathsf T}$. On $V_2$, in the basis $(F_2,F_4)$, it has the same matrix. The two columns in the first basis are
 $$
-\tilde\Pi_{\mathrm{id},+}\tilde Q=P_+\tilde\Pi_{\mathrm{id},+}+X_{-}\vec\Pi_{\mathrm{nil},-},\qquad
-\vec\Pi_{\mathrm{nil},-}\tilde Q=X_+\tilde\Pi_{\mathrm{id},+}+P_{-}\vec\Pi_{\mathrm{nil},-},
+F_1\tilde Q=aF_1+bF_3,\qquad
+F_3\tilde Q=cF_1+dF_3,
 $$
 and the two columns in the second are
 $$
-\vec\Pi_{\mathrm{nil},+}\tilde Q=P_+\vec\Pi_{\mathrm{nil},+}+X_{-}\tilde\Pi_{\mathrm{id},-},\qquad
-\tilde\Pi_{\mathrm{id},-}\tilde Q=X_+\vec\Pi_{\mathrm{nil},+}+P_{-}\tilde\Pi_{\mathrm{id},-} .
+F_2\tilde Q=aF_2+bF_4,\qquad
+F_4\tilde Q=cF_2+dF_4 .
 $$
-In both bases the columns are $(P_+,X_-)$ and $(X_+,P_-)$, so
+In both bases the columns are $(a,b)$ and $(c,d)$, so
 $$
-R(\tilde Q)=\begin{pmatrix}P_+&X_+\\X_-&P_-\end{pmatrix}=A^{\mathsf T}.
+R(\tilde Q)=\begin{pmatrix}a&c\\b&d\end{pmatrix}=A^{\mathsf T}.
 $$
 The right matrix is the transpose of the left matrix. This is the whole content of the compression: the left action reads the columns of $A$, the right action reads the rows, and a row written as a column is the transpose.
 
@@ -220,9 +178,9 @@ $$
 (2+i)^2+(1-i)^2+3^2+i^2=(3+4i)+(-2i)+9-1=11+2i=\langle\tilde Q\rangle_{\natural}.
 $$
 
-**A note on the element.** The matrix $A$ is the matrix of the element itself, not a regular matrix on a larger space. The left action is the multiplication by $A$ on the column space of the left ideal; the right action is the multiplication by $A^{\mathsf T}$ on the row space of the right ideal. There is no ambient $4\times4$ space in the compressed model, and the two actions are not two operators on one space.
+**A note on the element.** The matrix $A$ is the matrix of the element itself, not a regular matrix on a larger space. The left action is multiplication by $A$ on the coordinate plane $U_1$; the right action is multiplication by $A^{\mathsf T}$ on the coordinate plane $V_1$. There is no ambient $4\times4$ space in the compressed model, and the two actions are not two operators on one space.
 
-**Against the $4\times4$ article.** There the same two matrices are §*The Left Family* and §*The Right Family*, displayed as the Kronecker products $\mathrm I_2\otimes A$ and $A^{\mathsf T}\otimes\mathrm I_2$. The compression keeps the block and drops the identity factor. The two bases used above are the two columns of that repeated block: the first block acts on $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$, the second on $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$, and the two orders $\mathcal{P}$ and $\mathcal{P}'$ of §*The Peirce Basis and the Two Orders* differ by the swap of the two nilpotents.
+**Against the $4\times4$ article.** There the same two matrices are §*The Left Family* and §*The Right Family*, displayed as the Kronecker products $\mathrm I_2\otimes A$ and $A^{\mathsf T}\otimes\mathrm I_2$. The compression keeps the block and drops the identity factor. The two bases used above are the two columns of that repeated block: the first block acts on $(F_1,F_2)$, the second on $(F_3,F_4)$, and the right action uses the pairs $(F_1,F_3)$ and $(F_2,F_4)$.
 
 ## The Images of the Four Units
 
@@ -265,7 +223,7 @@ $$
 $$
 The matrices $\sigma_1$ and $\sigma_3$ are symmetric, and $\sigma_2$ is antisymmetric, so transposition fixes $\mathrm I_2$, $-i\sigma_1$ and $-i\sigma_3$ and negates $-i\sigma_2$. The right family differs from the left by the sign of the second matrix alone. Each has determinant $1$; the identity has trace $2$ and the three others trace $0$. The four are a basis of $M_2(\mathbb{C})$.
 
-**The two families in one space.** In the $4\times4$ article the left and right families are bases of two different four-dimensional subspaces of $M_4(\mathbb{C})$. In the compressed model both are bases of the same space $M_2(\mathbb{C})$. This is not an identification of the two copies: the left family is read on $S_\pm$, the right family on $T_\pm$, and the two actions remain different. It is the compression of the two copies to the one algebra that carries both.
+**The two families in one space.** In the $4\times4$ article the left and right families are bases of two different four-dimensional subspaces of $M_4(\mathbb{C})$. In the compressed model both are bases of the same space $M_2(\mathbb{C})$. This is not an identification of the two copies: the left family is read on $U_1,U_2$, the right family on $V_1,V_2$, and the two actions remain different. It is the compression of the two copies to the one algebra that carries both.
 
 **The products.** The four left matrices multiply as the four units do,
 $$
@@ -299,13 +257,13 @@ $$
 A=\begin{pmatrix}a&b\\c&d\end{pmatrix},\qquad
 A^{\mathsf T}=\begin{pmatrix}a&c\\b&d\end{pmatrix}.
 $$
-The diagonal entries are fixed, and the two off-diagonal entries are exchanged. In the Peirce coordinates $a=P_+$, $d=P_-$, $b=X_-$, $c=X_+$, so the exchange is
+The diagonal entries are fixed, and the two off-diagonal entries are exchanged. In the coordinates of §*The Matrix-Unit Basis* the exchange is
 $$
-X_+\longleftrightarrow X_- .
+b\longleftrightarrow c,
 $$
-The transpose is the exchange of the two nilpotent coordinates, with the two idempotent coordinates fixed.
+with $a$ and $d$ fixed.
 
-**Why the transpose.** The left ideal is a space of columns: the first column of $A$ is the image of $\tilde\Pi_{\mathrm{id},+}$, the second the image of $\vec\Pi_{\mathrm{nil},+}$. The right ideal is a space of rows: the first row of $A$ is the image of $\tilde\Pi_{\mathrm{id},+}$, the second the image of $\vec\Pi_{\mathrm{nil},-}$. Writing a row as a column transposes the matrix. The two bases differ by the exchange of $\vec\Pi_{\mathrm{nil},+}$ and $\vec\Pi_{\mathrm{nil},-}$, and the exchange of the two nilpotents is exactly the exchange of the row index and the column index.
+**Why the transpose.** The left action is read by columns on the pairs $(F_1,F_2)$ and $(F_3,F_4)$: the first column of $A$ is the image of $F_1$, the second the image of $F_2$. The right action is read by rows on the pairs $(F_1,F_3)$ and $(F_2,F_4)$: the first row of $A$ is the image of $F_1$, the second the image of $F_3$. Writing a row as a column transposes the matrix. The two pairings differ by the exchange $F_2\leftrightarrow F_3$, and that exchange is exactly the exchange of the column index with the row index.
 
 **Against the $4\times4$ article.** There the stitch is
 $$
@@ -337,26 +295,26 @@ The map $\varrho$ is an anti-automorphism, not an automorphism, and it is not th
 $$
 R(\tilde Q)=\mathsf P\,L(\tilde Q)^{\mathsf T}\mathsf P,
 $$
-with $\mathsf P$ the swap of the two nilpotents. The compression keeps one block from each tensor factor. On that block the swap $\mathsf P$ exchanges the two nilpotent labels, and the two labels index the row and the column of the block; the block of the stitched matrix is therefore the transpose of the block of $L$. The sign matrix of the axis-free basis stitch and the swap matrix of the Peirce stitch have no separate $2\times2$ image: the axis-free basis display is not compressed, and the swap acts on the tensor factors, of which the block keeps one at a time. The only trace of the swap is the exchange $X_+\leftrightarrow X_-$.
+with $\mathsf P$ the swap of the two middle basis vectors $F_2\leftrightarrow F_3$. The compression keeps one block from each tensor factor. On that block the swap $\mathsf P$ exchanges the two middle basis vectors, and they index the row and the column of the block; the block of the stitched matrix is therefore the transpose of the block of $L$. The sign matrix of the axis-free basis stitch and the swap matrix of the matrix-unit stitch have no separate $2\times2$ image: the axis-free basis display is not compressed, and the swap acts on the tensor factors, of which the block keeps one at a time. The only trace of the swap is the exchange $b\leftrightarrow c$.
 
 ## The Compression and the Switch
 
-**The two blocks.** In the order $\mathcal{P}$,
+**The two blocks.** In the order $\mathcal{F}$,
 $$
 L(\tilde Q)=\mathrm I_2\otimes A,\qquad
 R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2 .
 $$
-In the order $\mathcal{P}'$,
+In the order $\mathcal{F}'=(F_1,F_3,F_2,F_4)$,
 $$
 L(\tilde Q)=A\otimes\mathrm I_2,\qquad
 R(\tilde Q)=\mathrm I_2\otimes A^{\mathsf T}.
 $$
-The left copy is block diagonal in $\mathcal{P}$ with the block $A$ twice; the right copy is block diagonal in $\mathcal{P}'$ with the block $A^{\mathsf T}$ twice. The two orders differ by the swap of the nilpotents. Each copy therefore has one block, repeated twice, and the compression keeps one copy of it.
+The left copy is block diagonal in $\mathcal{F}$ with the block $A$ twice; the right copy is block diagonal in $\mathcal{F}'$ with the block $A^{\mathsf T}$ twice. The two orders differ by the swap $F_2\leftrightarrow F_3$. Each copy therefore has one block, repeated twice, and the compression keeps one copy of it.
 
 **The compression maps.** Define the inflations
 $$
-\iota_L(A)=\mathrm I_2\otimes A\quad\text{in }\mathcal{P},\qquad
-\iota_R(B)=\mathrm I_2\otimes B\quad\text{in }\mathcal{P}'.
+\iota_L(A)=\mathrm I_2\otimes A\quad\text{in }\mathcal{F},\qquad
+\iota_R(B)=\mathrm I_2\otimes B\quad\text{in }\mathcal{F}'.
 $$
 They are algebra isomorphisms onto the left and right copies. Their inverses on the copies are the compressions $\kappa_L$ and $\kappa_R$. Then
 $$
@@ -370,9 +328,9 @@ $$
 $$
 where $\mathrm{J}(A)=A^{\mathsf T}$. The first composition is an algebra isomorphism; the second is an anti-isomorphism, because $R$ is anti-multiplicative and $\mathrm{J}$ is an anti-automorphism.
 
-**The fixed-order extraction is not multiplicative.** The block extraction in a fixed order is not an algebra map on the ambient $M_4(\mathbb{C})$. Let $\kappa_0$ be the extraction of the block in rows and columns $1,2$ of the matrix-unit order, and let $F_{ij}$ be the $4\times4$ matrix units. Then $\kappa_0(F_{13})=\kappa_0(F_{31})=0$, while $F_{13}F_{31}=F_{11}$ has block $E_{11}$:
+**The fixed-order extraction is not multiplicative.** The block extraction in a fixed order is not an algebra map on the ambient $M_4(\mathbb{C})$. Let $\kappa_0$ be the extraction of the block in rows and columns $1,2$ of the matrix-unit order, and let $G_{ij}$ be the $4\times4$ matrix units. Then $\kappa_0(G_{13})=\kappa_0(G_{31})=0$, while $G_{13}G_{31}=G_{11}$ has block $E_{11}$:
 $$
-\kappa_0(F_{13}F_{31})=E_{11}\neq0=\kappa_0(F_{13})\kappa_0(F_{31}).
+\kappa_0(G_{13}G_{31})=E_{11}\neq0=\kappa_0(G_{13})\kappa_0(G_{31}).
 $$
 The compression is defined on the two copies, in their own orders, not on the ambient.
 
@@ -392,13 +350,13 @@ $$
 $$
 The factors $2$ and the square are the only changes from the $2\times2$ invariants.
 
-**No axis-free basis switch remains.** The $4\times4$ article has a change matrix $C_{\Pi}$ between the Peirce frame and the axis-free basis,
+**No axis-free basis switch remains.** The $4\times4$ article has a change matrix $C_{\mathrm{mu}}$ between the matrix-unit basis and the axis-free basis,
 $$
-C_{\Pi}=\frac12\begin{pmatrix}1&0&0&1\\0&i&i&0\\0&1&-1&0\\i&0&0&-i\end{pmatrix},
+C_{\mathrm{mu}}=\frac12\begin{pmatrix}1&0&0&1\\0&i&i&0\\0&1&-1&0\\i&0&0&-i\end{pmatrix},
 \qquad
-\det C_{\Pi}=-\tfrac14 .
+\det C_{\mathrm{mu}}=-\tfrac14 .
 $$
-The matrix $C_{\Pi}$ mixes the two Peirce pairs: its columns are the four frame vectors, and the compression keeps one pair, so $C_{\Pi}$ has no $2\times2$ image. The $2\times2$ model is already in the matrix-unit frame: $\mathsf M_2(\tilde Q)$ is the matrix of the left action in the basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$, and its transpose is the matrix of the right action in the basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-})$. The switch of the compressed model is the identity. The only surviving exchange is the swap of the two nilpotents, $\mathcal{P}\leftrightarrow\mathcal{P}'$, which is what makes the right block the transpose of the left; that transpose is already the stitch.
+The matrix $C_{\mathrm{mu}}$ mixes the four basis vectors across the two coordinate planes: its columns are the four basis vectors, and the compression keeps one pair, so $C_{\mathrm{mu}}$ has no $2\times2$ image. The $2\times2$ model is already in the matrix-unit basis: $\mathsf M_2(\tilde Q)$ is the matrix of the left action in the basis $(F_1,F_2)$, and its transpose is the matrix of the right action in the basis $(F_1,F_3)$. The switch of the compressed model is the identity. The only surviving exchange is the swap $F_2\leftrightarrow F_3$, which is what makes the right block the transpose of the left; that transpose is already the stitch.
 
 **What does not compress.** The two $4\times4$ families commute, $L(\tilde Q_1)R(\tilde Q_2)=R(\tilde Q_2)L(\tilde Q_1)$, because they act on the two tensor factors. The two $2\times2$ matrices need not commute, and they are not operators on one space. The mixed trace
 $$
@@ -424,7 +382,7 @@ R(\tilde Q^{-1})=R(\tilde Q)^{-1}.
 $$
 The reversal is the reversal of the order of the factors in the product $X\tilde Q$.
 
-**No commutation.** The matrices $A$ and $A^{\mathsf T}$ need not commute. For $\tilde Q=\vec\Pi_{\mathrm{nil},+}$,
+**No commutation.** The matrices $A$ and $A^{\mathsf T}$ need not commute. For $\tilde Q=F_2$,
 $$
 A=E_{21}=\begin{pmatrix}0&0\\1&0\end{pmatrix},\qquad
 A^{\mathsf T}=E_{12}=\begin{pmatrix}0&1\\0&0\end{pmatrix},
@@ -433,7 +391,7 @@ and
 $$
 AA^{\mathsf T}=E_{22}\neq E_{11}=A^{\mathsf T}A .
 $$
-The two matrices are the left and right matrices of the same element, but they act on the two different planes $S_+$ and $T_+$. There is no product of the two actions in the compressed model, and no commutation theorem to state.
+The two matrices are the left and right matrices of the same element, but they act on the two different planes $U_1$ and $V_1$. There is no product of the two actions in the compressed model, and no commutation theorem to state.
 
 **Against the $4\times4$ article.** The three identities above are §*The Product* of the $4\times4$ article with the identity factor removed: $\mathrm I_2\otimes A$ makes the left product a product of blocks, and $A^{\mathsf T}\otimes\mathrm I_2$ makes the right product the reversed product of blocks. The reversal is the reversal of the element order in both sizes; the only difference is that the $4\times4$ display carries the identity factor and this one does not.
 
@@ -454,7 +412,7 @@ $$
 \operatorname{Tr}A=2Q_t,\qquad
 Q_t=\tfrac12\operatorname{Tr}A .
 $$
-The trace kills the vector part. A matrix is traceless exactly when $Q_t=0$, and the traceless matrices are the image of the vector subspace.
+The trace kills the vector part. A matrix is traceless exactly when $Q_t=0$.
 
 **The trace of a product.** For two elements,
 $$
@@ -478,10 +436,7 @@ $$
 $$
 which is the $4Q_t$ of §*The Trace* of the $4\times4$ article. The factor $2$ is the number of blocks.
 
-**The trace is not the norm.** The trace is additive and complex-valued; it does not detect the vector part. The statement is the matrix form of the split
-$$
-\mathbb{B}=\mathbb{B}_{C}\oplus\mathbb{B}_{V}.
-$$
+**The trace is not the norm.** The trace is additive and complex-valued; it does not detect the vector part.
 
 ## The Determinant
 
@@ -541,11 +496,11 @@ of complex dimension two, so every polynomial in $A$ of degree at least two is a
 
 ## The Spectral Projectors
 
-**The element's own root.** The root of §*The Root and the Two Idempotents* is fixed, $\vec{Ζ}=i\vec e_z$, and the standard frame is adapted to it. A general element carries its own root, in the direction of its vector part, and its own pair of idempotents. The construction is the one already given, with the axis replaced by the element.
+**The element's own projectors.** The matrix-unit basis of §*The Matrix-Unit Basis* is adapted to one fixed direction, $\vec e_z$. A general element has its own pair of spectral projectors, built from the direction of its vector part; no coordinate direction is needed.
 
 ### The Two Projectors of an Element
 
-**The root.** Let $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and let $B$ be a square root. Then
+**The square root.** Let $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and let $B$ be a square root. Then
 $$
 \vec{Ζ}=-\frac{i}{B}\vec Q,\qquad
 \vec{Ζ}^2=\frac{i^2}{B^2}\vec Q^2=\frac{(-1)(-B^2e_t)}{B^2}=e_t ,
@@ -566,7 +521,7 @@ $$
 
 The choice of square root $B$ exchanges the two labels, since $\vec{Ζ}$ changes sign with $B$.
 
-**Proposition.** The two matrices are idempotents of rank one and trace one, they are complementary, they annihilate one another, and they commute with $A$:
+**Proposition.** The two matrices satisfy $\rho_\pm^2=\rho_\pm$, are complementary, annihilate one another, each has rank one and trace one, and they commute with $A$:
 $$
 \rho_+^2=\rho_+,\quad
 \rho_-^2=\rho_-,\quad
@@ -577,7 +532,7 @@ $$
 A\rho_\pm=\rho_\pm A .
 $$
 
-*Proof.* The element $\vec{Ζ}$ squares to the unit, so $\tfrac12(e_t\pm\vec{Ζ})$ are idempotent, complementary and orthogonal; applying the isomorphism $\mathsf M_2$ gives the first four identities. The trace of $\rho_\pm$ is $\tfrac12(2\pm0)=1$, and an idempotent of trace one has rank one, hence determinant zero. For the commutation, use
+*Proof.* The element $\vec{Ζ}$ squares to the unit, so $\tfrac12(e_t\pm\vec{Ζ})$ are complementary orthogonal projections; applying the isomorphism $\mathsf M_2$ gives the first four identities. The trace of $\rho_\pm$ is $\tfrac12(2\pm0)=1$, and a projection of trace one has rank one, hence determinant zero. For the commutation, use
 $$
 A=Q_t\mathrm I_2+\mathsf M_2(\vec Q)=Q_t\mathrm I_2+iB\,\mathsf M_2(\vec{Ζ}),
 $$
@@ -600,9 +555,9 @@ A=\lambda_+\rho_++\lambda_-\rho_-,\qquad
 $$
 The trace and the determinant of §*The Trace* and §*The Determinant* are the symmetric functions of the pair: $\operatorname{Tr}A=\lambda_++\lambda_-=2Q_t$ and $\det A=\lambda_+\lambda_-=\langle\tilde Q\rangle_{\natural}$. The two sections are therefore the spectral theorem of this article, read without naming the projectors.
 
-**The standard pair is one case.** On the axis $\vec Q=-B\vec e_z$, that is $Q_x=Q_y=0$ and $Q_z=-B$, the root is $\vec{Ζ}=i\vec e_z$ and the two projectors are $E_{11}$ and $E_{22}$. The standard pair is the spectral pair of the element $Q_te_t-B\vec e_z$; for $Q_z=+B$ the two labels are exchanged. The fixed root of the Peirce frame is one point of the family, not a separate construction.
+**The coordinate projections are one case.** On the axis $\vec Q=-B\vec e_z$, that is $Q_x=Q_y=0$ and $Q_z=-B$, the square root is $\vec{Ζ}=i\vec e_z$ and the two projectors are $E_{11}$ and $E_{22}$. The coordinate pair of the matrix-unit basis is the spectral pair of the element $Q_te_t-B\vec e_z$; for $Q_z=+B$ the two labels are exchanged. That coordinate pair is one point of the family, not a separate construction.
 
-**When they are Hermitian.** The projectors satisfy $\rho_\pm^{\dagger}=\rho_\pm$ exactly when $\mathsf M_2(\vec{Ζ})$ is Hermitian. This holds on the Hermitian strata: if $\tilde Q^{*}=\tilde Q$ then $A=A^{\dagger}$ and $B^2=-\lvert\vec q'\rvert^2$, so $iB$ is real and $\mathsf M_2(\vec{Ζ})=(A-Q_t\mathrm I_2)/(iB)$ is Hermitian. There the two projectors are the orthogonal projectors of the Hermitian matrix. For a general complex element they are not, and $\rho_\pm^{\dagger}$ is the projector of the conjugate direction: the spectral projectors of a complex element are not orthogonal projectors.
+**When they are Hermitian.** The projectors satisfy $\rho_\pm^{\dagger}=\rho_\pm$ exactly when $\mathsf M_2(\vec{Ζ})$ is Hermitian. This holds when $A$ is Hermitian: if $A=A^{\dagger}$ then $B^2=-\lvert\vec q'\rvert^2$, so $iB$ is real and $\mathsf M_2(\vec{Ζ})=(A-Q_t\mathrm I_2)/(iB)$ is Hermitian. There the two projectors are the orthogonal projectors of the Hermitian matrix. For a general complex element they are not, and $\rho_\pm^{\dagger}$ is the projector of the conjugate direction: the spectral projectors of a complex element are not orthogonal projectors.
 
 **The degenerate case.** When $B^2=0$ the two eigenvalues coincide and the formula has no limit. The element is then either scalar, with minimal polynomial $t-Q_t$, or non-scalar with a single eigenvalue and a nontrivial Jordan block, and the two projectors do not exist. The rest of this section is about the regular case $B^2\neq0$.
 
@@ -644,7 +599,7 @@ $$
 $$
 because a diagonal matrix commutes with a diagonal matrix. The scalar $\lambda$ cancels from $\mathsf C_Q^{-1}A\mathsf C_Q$, so the freedom is the two parameters of $D$.
 
-**Not the frame change of this article.** The matrix $\mathsf C_Q$ is not the change between the axis-free basis and the Peirce frame of §*The Peirce Basis and the Two Orders*; that change is fixed by the algebra, while $\mathsf C_Q$ moves inside the element. The first is a change of basis of the algebra, the second a change of basis adapted to one element, and only the second depends on $\tilde Q$.
+**Not the basis change of this article.** The matrix $\mathsf C_Q$ is not the change between the axis-free basis and the matrix-unit basis of §*The Compression and the Switch*; that change is fixed by the algebra, while $\mathsf C_Q$ moves inside the element. The first is a change of basis of the algebra, the second a change of basis adapted to one element, and only the second depends on $\tilde Q$.
 
 ## The Adjugate and the Inverse
 
@@ -716,105 +671,18 @@ $$
 \tfrac12\operatorname{Tr}(\operatorname{adj}(A)A^{\dagger})
 =\lvert Q_t\rvert^2-\sum_k\lvert Q_k\rvert^2=K .
 $$
-It is positive on the centre and negative on the vector subspace, of inertia $(2,6)$ on the real algebra.
+It is of inertia $(2,6)$ on the real algebra.
 
 **Two pairings, not one.** The trace pairing of §*The Trace* is $\tfrac12\operatorname{Tr}(A_PA_Q)$, the plain word; the Hermitian product is $\tfrac12\operatorname{Tr}(A_P^{\dagger}A_Q)$. The first is complex bilinear and indefinite, the second is a Hilbert–Schmidt product and positive definite, and the four norms are the four ways of reading one element against the two.
 
-## The Six Subspaces
-
-**The table.** The six subspaces are defined in *Subspaces and Decompositions of the Biquaternion Algebra*. In the $2\times2$ model each condition is a condition on $A$ alone. Put
-$$
-A_{\mathbb{H}}(a,b)=\begin{pmatrix}a&b\\-\bar b&\bar a\end{pmatrix},\qquad
-A_{i\mathbb{H}}(a,b)=\begin{pmatrix}a&b\\ \bar b&-\bar a\end{pmatrix},
-$$
-and write $\vec q=(q_x,q_y,q_z)$, $\vec q'=(q'_x,q'_y,q'_z)$. In the first row $\lambda=Q_t$. In the quaternion row $a=q_t-iq_z$, $b=-iq_x-q_y$; in the anti-quaternion row $a=q'_z+iq'_t$, $b=q'_x-iq'_y$.
-
-| Subspace | Defining condition | Condition on $A$ | Real dim. | Trace | $\det A$ |
-|---|---|---|---|---|---|
-| $\mathbb{B}_{C}$ | $\tilde Q^{\natural}=\tilde Q$ | $A=\lambda\mathrm I_2$ | $2$ | $2Q_t$ | $Q_t^2$ |
-| $\mathbb{B}_{V}$ | $\tilde Q^{\natural}=-\tilde Q$ | $\operatorname{Tr}A=0$ | $6$ | $0$ | $B^2$ |
-| $\mathbb{B}_{H}$ | $\overline{\tilde Q}=\tilde Q$ | $A=A_{\mathbb{H}}(a,b)$ | $4$ | $2q_t$ | $\sum q_\mu^2$ |
-| $\mathbb{B}_{iH}$ | $\overline{\tilde Q}=-\tilde Q$ | $A=A_{i\mathbb{H}}(a,b)$ | $4$ | $2iq'_t$ | $-\sum(q'_\mu)^2$ |
-| $\mathbb{B}_{\Psi}$ | $\tilde Q^{*}=\tilde Q$ | $A=A^{\dagger}$ | $4$ | $2q_t$ | $q_t^2-\lvert\vec q'\rvert^2$ |
-| $\mathbb{B}_{\Phi}$ | $\tilde Q^{\flat}=\tilde Q$ | $A=-A^{\dagger}$ | $4$ | $2iq'_t$ | $-(q'_t)^2+\lvert\vec q\rvert^2$ |
-
-**No warning is needed.** In the $4\times4$ article the conditions in the third column are exact only inside the image, because the ambient $M_4(\mathbb{C})$ contains matrices that are not left regular matrices. In the $2\times2$ model the image is the whole of $M_2(\mathbb{C})$, so every condition is exact on the whole matrix algebra. The table is the compression of the $4\times4$ table, and the warning of the $4\times4$ article disappears.
-
-### The Centre Subspace
-
-**The scalar line.** The centre is the line of scalar matrices, of real dimension $2$. The image of the centre is the commutative line $\mathbb{C}\mathrm I_2$.
-
-### The Vector Subspace
-
-**The traceless matrices.** The vector subspace is the trace-zero matrices, a complex subspace of dimension $3$ and real dimension $6$. The trace is the only condition, and the determinant is $B^2$. The image of the vector subspace is closed under the commutator and not under the product.
-
-### The Quaternion Subspace
-
-**The quaternion-shaped matrices.** The quaternion subspace is the space of matrices
-$$
-A_{\mathbb{H}}(a,b)=\begin{pmatrix}a&b\\-\bar b&\bar a\end{pmatrix},
-\qquad a=q_t-iq_z,\quad b=-iq_x-q_y,
-$$
-of real dimension $4$. The determinant of the matrix is $\sum q_\mu^2$, positive definite, and vanishes only at $\tilde Q=0$; the subspace is a division algebra.
-
-### The Anti-Quaternion Subspace
-
-**The anti-quaternion-shaped matrices.** The anti-quaternion subspace is
-$$
-A_{i\mathbb{H}}(a,b)=\begin{pmatrix}a&b\\ \bar b&-\bar a\end{pmatrix},
-\qquad a=q'_z+iq'_t,\quad b=q'_x-iq'_y,
-$$
-also of real dimension $4$. Its determinant is $-\sum(q'_\mu)^2$, non-positive and vanishing only at $\tilde Q=0$; it is not closed under multiplication, and the product of two anti-quaternion matrices is quaternion-shaped.
-
-### The Hermitian Subspace
-
-**The Hermitian matrices.** The Hermitian subspace is the set of matrices $A=A^{\dagger}$, of real dimension $4$. For
-$$
-\tilde Q=q_te_t+iq'_x\vec e_x+iq'_y\vec e_y+iq'_z\vec e_z,
-$$
-the matrix is
-$$
-A=\begin{pmatrix}q_t+q'_z&q'_x-iq'_y\\ q'_x+iq'_y&q_t-q'_z\end{pmatrix},
-\qquad
-\det A=q_t^2-\lvert\vec q'\rvert^2 .
-$$
-The determinant is indefinite.
-
-### The Anti-Hermitian Subspace
-
-**The anti-Hermitian matrices.** The anti-Hermitian subspace is the set of matrices $A=-A^{\dagger}$, also of real dimension $4$. For
-$$
-\tilde Q=iq'_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z,
-$$
-the matrix is
-$$
-A=\begin{pmatrix}i(q'_t-q_z)&-iq_x-q_y\\ -iq_x+q_y&i(q'_t+q_z)\end{pmatrix},
-\qquad
-\det A=-(q'_t)^2+\lvert\vec q\rvert^2 .
-$$
-The determinant is indefinite with the opposite sign. Neither subspace is a subalgebra; the anti-Hermitian subspace is a Lie algebra under the commutator.
-
-### The Three Splits
-
-**The three decompositions.** The six subspaces pair into
-$$
-\mathbb{B}=\mathbb{B}_{C}\oplus\mathbb{B}_{V}
-=\mathbb{B}_{H}\oplus \mathbb{B}_{iH}
-=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi},
-$$
-of real dimensions $2+6$, $4+4$ and $4+4$. The first is the scalar–vector split, the second the real–imaginary split, the third the Hermitian–anti-Hermitian split. No one refines another.
-
-**The intersections.** The centre meets $\mathbb{B}_{\Psi}$ in the real line $\mathbb{R}\mathrm I_2$ and $\mathbb{B}_{\Phi}$ in the imaginary line $i\mathbb{R}\mathrm I_2$. The vector subspace meets $\mathbb{B}_{H}$ in the real pure quaternions, of real dimension $3$, and $\mathbb{B}_{iH}$ in the imaginary pure quaternions, of real dimension $3$. It meets $\mathbb{B}_{\Psi}$ in $i$ times the real vector triple and $\mathbb{B}_{\Phi}$ in the real vector triple. The quaternion and anti-quaternion subspaces meet only at $0$, and so do the Hermitian and anti-Hermitian subspaces.
-
-**The closure.** The centre and the quaternion subspace are subalgebras. The vector subspace is a Lie subalgebra under the commutator, not a subalgebra under the product. The anti-quaternion subspace and the two Hermitian subspaces are neither. Multiplication by $i$ exchanges $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$, and it exchanges $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$.
 
 ## Summary
 
-The $2\times2$ Pauli representation is the compression of the $4\times4$ one, and its continuation at the element size. The left regular matrix is $\mathrm I_2\otimes A$ and the right regular matrix is $A^{\mathsf T}\otimes\mathrm I_2$; the block $A=\mathsf M_2(\tilde Q)$ occurs twice in the left and the block $A^{\mathsf T}$ occurs twice in the right, and the second block is a copy. Keeping one block gives the $2\times2$ model.
+The $2\times2$ Pauli representation is the primary model of the algebra, defined by the four Pauli images and the constatation that they respect the biquaternion product; the $4\times4$ Pauli representation is its regular version. The left regular matrix is $\mathrm I_2\otimes A$ and the right regular matrix is $A^{\mathsf T}\otimes\mathrm I_2$; the block $A=\mathsf M_2(\tilde Q)$ occurs twice in the left and the block $A^{\mathsf T}$ occurs twice in the right, and the second block is a copy. Keeping one block gives the $2\times2$ model.
 
-The left/right split survives on two different planes. The left action on $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, in the basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$, has matrix $A$; the right action on $T_+=\tilde\Pi_{\mathrm{id},+}\mathbb{B}$, in the basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-})$, has matrix $A^{\mathsf T}$. The stitch is the transpose. The two matrices need not commute, because they are not operators on one space.
+The left/right split survives on two different planes. The left action on $U_1=\mathbb{C}F_1\oplus\mathbb{C}F_2$, in the basis $(F_1,F_2)$, has matrix $A$; the right action on $V_1=\mathbb{C}F_1\oplus\mathbb{C}F_3$, in the basis $(F_1,F_3)$, has matrix $A^{\mathsf T}$. The stitch is the transpose. The two matrices need not commute, because they are not operators on one space.
 
-The compression keeps the product, the trace, the determinant and the six subspaces. The normal forms of this article are entry-size statements: the spectral projectors $\rho_\pm$ and the diagonalising matrix $\mathsf C_Q$ of the element, the adjugate and the inverse, and the four norms, each of them the $2\times2$ form of a $4\times4$ object. The left product is multiplicative, the right product is anti-multiplicative, the trace is $2Q_t$, the determinant is $\langle\tilde Q\rangle_{\natural}$, and the eigenvalues are $Q_t\pm iB$, each once. The $4\times4$ quantities are the doubled ones: trace $4Q_t$, determinant $\langle\tilde Q\rangle_{\natural}^2$, each eigenvalue twice, rank twice. The axis-free basis switch does not compress: the $2\times2$ model is already the matrix-unit frame, and the switch is the identity. The only surviving exchange is the swap of the two nilpotents, which is what makes the right block the transpose of the left.
+The compression keeps the product, the trace and the determinant. The normal forms of this article are entry-size statements: the spectral projectors $\rho_\pm$ and the diagonalising matrix $\mathsf C_Q$ of the element, the adjugate and the inverse, and the four norms, each of them the $2\times2$ form of a $4\times4$ object. The left product is multiplicative, the right product is anti-multiplicative, the trace is $2Q_t$, the determinant is $\langle\tilde Q\rangle_{\natural}$, and the eigenvalues are $Q_t\pm iB$, each once. The $4\times4$ quantities are the doubled ones: trace $4Q_t$, determinant $\langle\tilde Q\rangle_{\natural}^2$, each eigenvalue twice, rank twice. The axis-free basis switch does not compress: the $2\times2$ model is already in the matrix-unit basis, and the switch is the identity. The only surviving exchange is the swap of the two middle basis vectors $F_2\leftrightarrow F_3$, which is what makes the right block the transpose of the left.
 
 ## Summary of Notation
 
@@ -824,15 +692,12 @@ The compression keeps the product, the trace, the determinant and the six subspa
 | $e_t,\vec e_x,\vec e_y,\vec e_z$ | the basis; $e_t$ the unit, $\vec e_k^2=-e_t$ |
 | $\tilde Q=Q_te_t+\vec Q$ | an element, $Q_\mu=q_\mu+iq'_\mu$ |
 | $B^2$, $\langle\tilde Q\rangle_{\natural}$ | $Q_x^2+Q_y^2+Q_z^2$ and $Q_t^2+B^2$ |
-| $\vec{Ζ}=i\vec e_z$ | the root, $\vec{Ζ}^2=e_t$ |
-| $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$ | the standard idempotents |
-| $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec e_x\pm\vec e_y)$ | the standard nilpotents |
-| $\mathcal{P}=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ | the Peirce frame |
-| $\mathcal{P}'=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$ | the matrix-unit order |
-| $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the minimal left ideals |
-| $T_\pm=\tilde\Pi_{\mathrm{id},\pm}\mathbb{B}$ | the minimal right ideals |
-| $P_\pm,X_\pm$ | the Peirce coordinates |
-| $A=\mathsf M_2(\tilde Q)=\begin{pmatrix}P_+&X_-\\X_+&P_-\end{pmatrix}$ | the $2\times2$ image |
+| $F_{ij}=\mathsf M_2^{-1}(E_{ij})$ | the matrix-unit preimages |
+| $\mathcal{F}=(F_1,F_2,F_3,F_4)=(F_{11},F_{21},F_{12},F_{22})$ | the matrix-unit basis |
+| $\mathcal{F}'=(F_1,F_3,F_2,F_4)$ | the swapped basis order |
+| $U_1,U_2$, $V_1,V_2$ | the left and right coordinate planes |
+| $a,b,c,d$ | the coordinates of $\tilde Q$ in $\mathcal{F}$ |
+| $A=\mathsf M_2(\tilde Q)=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ | the $2\times2$ image |
 | $L(\tilde Q)=A$, $R(\tilde Q)=A^{\mathsf T}$ | the left and right matrices |
 | $\mathsf M_2(e_\mu)$ | the images of the four units: $\mathrm I_2$ and $-i\sigma_k$ |
 | $\sigma_1,\sigma_2,\sigma_3$ | the Pauli matrices, $\mathsf M_2(\vec e_k)=-i\sigma_k$ |
@@ -853,5 +718,4 @@ The compression keeps the product, the trace, the determinant and the six subspa
 - [$M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the same element in the axis-free basis.
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra and the multiplication table.
 - [The Element, the Coordinates and the Conjugations](the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html), for the coefficient form of the element and the four conjugations.
-- [Subspaces and Decompositions of the Biquaternion Algebra](subspaces-and-decompositions-of-the-biquaternion-algebra.html), for the six subspaces and the three splits.
 - [Matrix Representations Conventions](matrix-representations-conventions.html), for the fixed model and the conventions of the matrix models.

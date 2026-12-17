@@ -4,7 +4,7 @@
 
 **The subject.** The matrix expression, in the Peirce frame, of every quantity of the algebra that involves two elements: the product, the symmetric and the antisymmetric part of a product, the four forms, the four norms, the trace and the determinant.
 
-**Why two elements.** *$M_4(\mathbb{C})$ Pauli Representation* reads one element: the block $A=\mathsf M_2(\tilde Q)$, the tensor display $L=\mathrm I_2\otimes A$ and $R=A^{\mathsf T}\otimes\mathrm I_2$, the trace, the determinant, the eigenvalues and the six subspaces. It never writes a word in two matrices. This article does, and its one subject is what an operation on two elements becomes as an operation on their two blocks.
+**Why two elements.** *$M_4(\mathbb{C})$ Pauli Representation* reads one element: the block $A=\mathsf M_2(\tilde Q)$, the tensor display $L=\mathrm I_2\otimes A$ and $R=A^{\mathsf T}\otimes\mathrm I_2$, the trace, the determinant and the eigenvalues. It never writes a word in two matrices. This article does, and its one subject is what an operation on two elements becomes as an operation on their two blocks.
 
 **The order of the article.** The frame, the block and the three companion words come first (§*The Two Elements in the Peirce Frame*). The product and the split of a product into its two parts follow (§*The Product*, §*The Symmetric and the Antisymmetric Part*), then the twelve products in one table (§*The Twelve Products*). The four forms are read next, with their Gram matrices in this frame, which are not the Gram matrices of the axis-free frame (§*The Four Forms*). The trace, the determinant and the four norms follow (§*The Trace*, §*The Determinant*, §*The Four Norms*), the constants are counted (§*The Factors*), and what this frame gives and what it costs closes the article (§*What the Peirce Frame Gives*).
 
@@ -280,7 +280,7 @@ The first is the quaternionic product read again, since the congruence $\sigma_2
 
 **The determinant is the only word that factors.** Of the four quadratic words of the four norms, $\tfrac14\operatorname{Tr}(L^{\mathsf T}L)$ is the only one that is a scalar matrix, and its scalar is $N$; $\det L=N^2$ is the only one that factors across a product with no conjugate. The plain word $\tfrac14\operatorname{Tr}(L^2)$ factors on no pair and is the subject of §*The Four Norms*.
 
-**The rank.** The rank of $L$ is twice that of $A$, and the possible values are $0$, $2$ and $4$. The rank drops exactly when $N(\tilde Q)=0$, that is on the zero-divisor cone of *Zero Divisors and Invertibles in the Biquaternion Algebra*, and the two tensor factors explain why an odd rank never occurs.
+**The rank.** The rank of $L$ is twice that of $A$, and the possible values are $0$, $2$ and $4$. The rank drops exactly when $N(\tilde Q)=0$, that is on the zero-divisor cone of *N-Degenerate Elements in the Biquaternion Algebra*, and the two tensor factors explain why an odd rank never occurs.
 
 ## The Four Norms
 
@@ -414,5 +414,5 @@ The Gram matrices of the four forms in this frame are half-integer arrays, of wh
 - [Symmetric and Antisymmetric Decomposition of the Four General Products](symmetric-and-antisymmetric-decomposition-of-the-four-general-products.html), for the two exchanges and the twelve products.
 - [Families of Matrix Representations](families-of-matrix-representations.html), for the change of frame and the congruence of the Gram matrices.
 - [The Element, the Coordinates and the Conjugations in the Biquaternion Algebra](the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html), for the three conjugations.
-- [Zero Divisors and Invertibles in the Biquaternion Algebra](zero-divisors-and-invertibles-in-the-biquaternion-algebra.html), for the cone $\langle\tilde Q\rangle_{\natural}=0$ and the rank.
+- [N-Degenerate Elements in the Biquaternion Algebra](n-degenerate-elements-in-the-biquaternion-algebra.html), for the cone $\langle\tilde Q\rangle_{\natural}=0$ and the rank.
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra and the multiplication table.

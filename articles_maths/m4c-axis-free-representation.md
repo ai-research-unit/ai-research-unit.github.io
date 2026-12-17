@@ -4,7 +4,7 @@
 
 **The subject.** The two families of matrices of the biquaternion algebra in the coefficient basis, and the reason this basis alone gives the sixteen matrices a shape no other basis gives.
 
-**The order of the article.** The left family is built first, from the multiplication of the algebra and from nothing else: §*The Left Family* writes the columns of the matrix as the products $\tilde Qe_\nu$, reads the multiplicativity off associativity, and displays the four matrices of the invertibles. The right family is built second, by the same construction read on the other side (§*The Right Family*). The matrix that carries the left family onto the right one is then read off the transpose of the first (§*The Stitch Between the Two Families*). Every other frame is a conjugate of this one (§*Every Family Is a Conjugate of This One*), and the properties that this frame has and the others lack are listed, counted and weighed: the ten properties, the subring of the entries and the meaning of realness (§*What the Axis-Free Family Makes Simple*, §*The Real-Coefficient Question*), then the uniqueness of the frame among the frames with the same sparsity, and the difference between the unique operator and the conjugacy class of its matrices (§*No Other Basis Does the Same*, §*The Operator Is Unique, the Matrix Is a Class*). The product, the trace, the determinant and the six subspaces follow (§*The Product*, §*The Trace*, §*The Determinant*, §*The Six Subspaces*).
+**The order of the article.** The left family is built first, from the multiplication of the algebra and from nothing else: §*The Left Family* writes the columns of the matrix as the products $\tilde Qe_\nu$, reads the multiplicativity off associativity, and displays the four matrices of the invertibles. The right family is built second, by the same construction read on the other side (§*The Right Family*). The matrix that carries the left family onto the right one is then read off the transpose of the first (§*The Stitch Between the Two Families*). Every other frame is a conjugate of this one (§*Every Family Is a Conjugate of This One*), and the properties that this frame has and the others lack are listed, counted and weighed: the ten properties, the subring of the entries and the meaning of realness (§*What the Axis-Free Family Makes Simple*, §*The Real-Coefficient Question*), then the uniqueness of the frame among the frames with the same sparsity, and the difference between the unique operator and the conjugacy class of its matrices (§*No Other Basis Does the Same*, §*The Operator Is Unique, the Matrix Is a Class*). The product, the trace and the determinant follow (§*The Product*, §*The Trace*, §*The Determinant*).
 
 **The basis and the label.** The article works in the basis $\mathcal{E}=(e_t,\vec e_x,\vec e_y,\vec e_z)$ of *Introduction to the Algebra of Biquaternions*, the one the other articles call the coefficient basis. An element is
 $$
@@ -16,7 +16,7 @@ and the entries of its matrices are these coefficients with the signs of the mul
 
 **The result in one line.** The four left matrices $L_{\mathrm{axf},e_\mu}$ and the four right matrices $R_{\mathrm{axf},e_\mu}$ are signed permutation matrices, with entries $0$ and $\pm1$ only, and each four is a basis of a four-dimensional subalgebra of $M_4(\mathbb{C})$. The left matrix of a general element is displayed in §*The Left Family*, the right matrix in §*The Right Family*, and the switch between them is the real sign matrix $D=\operatorname{diag}(1,-1,-1,-1)$. The trace is $4Q_t$, the determinant is $\langle\tilde Q\rangle_{\natural}^2=(Q_t^2+B^2)^2$, and the eigenvalues are $Q_t\pm iB$, each twice. Every other frame is $C^{-1}$ times this one times $C$, and this frame is the only one, up to relabelling the three directions and changing their signs, in which the sixteen matrices are real, integer-valued, signed permutations.
 
-**Boundaries.** The algebra, the multiplication table and the four conjugations are *Introduction to the Algebra of Biquaternions* and *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*. The general theory of the two families, of the change of frame and of the switch is *Families of Matrix Representations*; this article is one instance of it, worked out in full. The six subspaces are defined and decomposed in *Subspaces and Decompositions of the Biquaternion Algebra*; this article reads their images in the axis-free basis. The same element in the tensor-product display is *$M_4(\mathbb{C})$ Pauli Representation*, and at the element size it is *$M_2(\mathbb{C})$ Pauli Representation*.
+**Boundaries.** The algebra, the multiplication table and the four conjugations are *Introduction to the Algebra of Biquaternions* and *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*. The general theory of the two families, of the change of frame and of the switch is *Families of Matrix Representations*; this article is one instance of it, worked out in full. The same element at the element size is *$M_2(\mathbb{C})$ Pauli Representation*, and in the tensor-product display it is *$M_4(\mathbb{C})$ Pauli Representation*.
 
 ## The Axis-Free Basis
 
@@ -131,7 +131,7 @@ The entries in the $x$, $y$ and $z$ positions have the same shape: one coefficie
 
 **The symmetry is the cyclic one.** A cyclic permutation of the three directions, $x\mapsto y\mapsto z\mapsto x$, preserves the quaternion relations and is an algebra automorphism; the permutation matrix of that relabelling conjugates $L_{\mathrm{axf}}(\tilde Q)$ into itself. A transposition reverses the orientation: it sends $\vec e_x\vec e_y=\vec e_z$ to $\vec e_y\vec e_x=-\vec e_z$, so it changes the signs of the table. That sign is a property of the quaternion algebra, not a preference of the axis-free basis. The basis treats the three directions equally; the algebra itself has the cyclic orientation of the quaternion product.
 
-**No axis is chosen.** The three vector units enter the display by the same rule, so no one of them is singled out by the construction. The basis names no direction as preferred, and the multiplication table is the only structure used. This is why the six subspaces are read entrywise in §*The Six Subspaces*: the real, imaginary, Hermitian and anti-Hermitian conditions do not depend on a choice of axis.
+**No axis is chosen.** The three vector units enter the display by the same rule, so no one of them is singled out by the construction. The basis names no direction as preferred, and the multiplication table is the only structure used. This is why no direction is singled out by a coordinate condition written in this frame.
 
 ## The Right Family
 
@@ -532,105 +532,10 @@ It is a quarter of the square of the Hilbert–Schmidt norm of the $4\times4$ ma
 $$
 \operatorname{Tr}(M^{\mathsf T}M^{\dagger})=\operatorname{Tr}\bigl(M(\tilde Q^{\natural})M(\tilde Q^{*})\bigr)=4K,
 $$
-because the product of the two conjugates has scalar part $K$. The norm is positive on the centre and negative on the vector subspace, of inertia $(2,6)$ on the real algebra.
+because the product of the two conjugates has scalar part $K$. The norm is of inertia $(2,6)$ on the real algebra.
 
 **The basis again.** The second and fourth rows use $M^{\mathsf T}=M^{\natural}$, which is a property of the axis-free basis and not of the algebra. In a frame where the transpose is another word, the two words must be written with the conjugation, and $\tfrac14\operatorname{Tr}(M^{\mathsf T}M)$ is then none of the four norms: the entries of the transposed matrix are not the coefficients of the conjugate element, and the quarter-trace is a different quadratic form.
 
-## The Six Subspaces
-
-**The table.** The six remarkable subspaces are defined in *Subspaces and Decompositions of the Biquaternion Algebra*. On the image of the axis-free representation they become the conditions of the table. Write $\vec q=(q_x,q_y,q_z)$ and $\vec q'=(q'_x,q'_y,q'_z)$ for the split $Q_\mu=q_\mu+iq'_\mu$, and recall $B^2=Q_x^2+Q_y^2+Q_z^2$. In the third column, $\overline M$ is the entrywise complex conjugate of $M$ and $M^{\dagger}=\overline M^{\mathsf T}$; $\mathsf M_2(\tilde Q)$ is the $2\times2$ image of $\tilde Q$. The table gives the condition on $M=L_{\mathrm{axf}}(\tilde Q)$ inside the image $\mathbb{B}_L$, the real dimension of the subspace, the trace of $M$, and the determinant of the $2\times2$ image. In the first row, $\lambda=Q_t$.
-
-| Subspace | Defining condition | Condition on $M$ in the image | Real dim. | Trace | $\det\mathsf M_2(\tilde Q)$ |
-|---|---|---|---|---|---|
-| $\mathbb{B}_{C}$ | $\tilde Q^{\natural}=\tilde Q$ | $M=\lambda\mathrm I_4$ | $2$ | $4Q_t$ | $Q_t^2$ |
-| $\mathbb{B}_{V}$ | $\tilde Q^{\natural}=-\tilde Q$ | $\operatorname{Tr}M=0$ | $6$ | $0$ | $B^2$ |
-| $\mathbb{B}_{H}$ | $\overline{\tilde Q}=\tilde Q$ | $M=\overline M$ | $4$ | $4q_t$ | $\sum q_\mu^2$ |
-| $\mathbb{B}_{iH}$ | $\overline{\tilde Q}=-\tilde Q$ | $M=-\overline M$ | $4$ | $4iq'_t$ | $-\sum(q'_\mu)^2$ |
-| $\mathbb{B}_{\Psi}$ | $\tilde Q^{*}=\tilde Q$ | $M=M^{\dagger}$ | $4$ | $4q_t$ | $q_t^2-\lvert\vec q'\rvert^2$ |
-| $\mathbb{B}_{\Phi}$ | $\tilde Q^{\flat}=\tilde Q$ | $M=-M^{\dagger}$ | $4$ | $4iq'_t$ | $-(q'_t)^2+\lvert\vec q\rvert^2$ |
-
-**The determinant of $M$.** On every row the determinant of the $4\times4$ matrix is the square of the last column, $\det M=(\det\mathsf M_2(\tilde Q))^2$. The last column is the quadratic determinant of the $2\times2$ image; the determinant of the $4\times4$ matrix is the quartic obtained by squaring it.
-
-**The warning.** Apart from the centre, the conditions in the third column are not sufficient in the ambient $M_4(\mathbb{C})$. The real matrices form a real space of dimension $16$, the purely imaginary matrices another, the Hermitian matrices another and the anti-Hermitian matrices another; the traceless matrices form a complex space of dimension $15$, of real dimension $30$. The image selects a four-dimensional real subspace in each of the real, purely imaginary, Hermitian and anti-Hermitian cases, and a three-dimensional complex subspace in the traceless case. The conditions are exact only inside the image.
-
-### The Centre Subspace
-
-**The scalar matrices.** For $\tilde Q=Q_te_t$,
-$$
-L_{\mathrm{axf}}(Q_te_t)=Q_t\mathrm I_4,\qquad
-\operatorname{Tr}M=4Q_t,\qquad
-\det M=Q_t^4,\qquad
-\det\mathsf M_2(\tilde Q)=Q_t^2.
-$$
-The image is the complex line $\mathbb{C}\mathrm I_4$, of real dimension $2$. It meets $\mathbb{B}_{\Psi}$ in the real line $\mathbb{R}\mathrm I_4$ and $\mathbb{B}_{\Phi}$ in the imaginary line $i\mathbb{R}\mathrm I_4$. It is the only subspace of real dimension $2$ and the only commutative one.
-
-### The Vector Subspace
-
-**The traceless matrices.** For $\tilde Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$,
-$$
-L_{\mathrm{axf}}(\tilde Q)=
-\begin{pmatrix}
-0&-Q_x&-Q_y&-Q_z\\
-Q_x&0&-Q_z&Q_y\\
-Q_y&Q_z&0&-Q_x\\
-Q_z&-Q_y&Q_x&0
-\end{pmatrix}.
-$$
-The matrix is traceless and antisymmetric, $M^{\mathsf T}=-M$. The image is the complex span of $L_{\mathrm{axf},\vec e_x},L_{\mathrm{axf},\vec e_y},L_{\mathrm{axf},\vec e_z}$, of real dimension $6$. The trace is $0$, the determinant of the $2\times2$ image is $B^2$, and the determinant of $M$ is $B^4$. Inside the image, the trace condition is equivalent to antisymmetry, because the transpose is quaternion conjugation and $\tilde Q^{\natural}=-\tilde Q$ exactly when $Q_t=0$. The image is closed under the commutator and not under the product.
-
-### The Quaternion Subspace
-
-**The real matrices.** For $\tilde Q=q_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$ with real coefficients,
-$$
-L_{\mathrm{axf}}(\tilde Q)=\overline{L_{\mathrm{axf}}(\tilde Q)},\qquad
-\operatorname{Tr}M=4q_t,\qquad
-\det\mathsf M_2(\tilde Q)=\sum_{\mu}q_\mu^2=q_t^2+q_x^2+q_y^2+q_z^2 .
-$$
-The image is the space of real matrices of this form, of real dimension $4$. The quadratic determinant of the matrix is positive definite, and it vanishes only at $\tilde Q=0$. The image is closed under multiplication and is a division algebra.
-
-### The Anti-Quaternion Subspace
-
-**The purely imaginary matrices.** For $\tilde Q=iq'_te_t+iq'_x\vec e_x+iq'_y\vec e_y+iq'_z\vec e_z$,
-$$
-L_{\mathrm{axf}}(\tilde Q)=-\overline{L_{\mathrm{axf}}(\tilde Q)},\qquad
-\operatorname{Tr}M=4iq'_t,\qquad
-\det\mathsf M_2(\tilde Q)=-\sum_{\mu}(q'_\mu)^2 .
-$$
-The image is the space of purely imaginary matrices of this form, of real dimension $4$. The quadratic determinant of the matrix is non-positive, and it vanishes only at $\tilde Q=0$. The image is not closed under multiplication: the product of two purely imaginary matrices is real.
-
-### The Hermitian Subspace
-
-**The Hermitian matrices.** For $\tilde Q=q_te_t+iq'_x\vec e_x+iq'_y\vec e_y+iq'_z\vec e_z$,
-$$
-L_{\mathrm{axf}}(\tilde Q)=L_{\mathrm{axf}}(\tilde Q)^{\dagger},\qquad
-\operatorname{Tr}M=4q_t,\qquad
-\det\mathsf M_2(\tilde Q)=q_t^2-\lvert\vec q'\rvert^2 .
-$$
-The image is the space of Hermitian matrices of this form, of real dimension $4$. The condition is exact inside the image because $L_{\mathrm{axf}}(\tilde Q)^{\dagger}=L_{\mathrm{axf}}(\tilde Q^{*})$ and $L_{\mathrm{axf}}$ is injective. The quadratic determinant of the matrix is indefinite: it is positive when $q_t^2>\lvert\vec q'\rvert^2$ and negative when $q_t^2<\lvert\vec q'\rvert^2$. The image is not a subalgebra.
-
-### The Anti-Hermitian Subspace
-
-**The anti-Hermitian matrices.** For $\tilde Q=iq'_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$,
-$$
-L_{\mathrm{axf}}(\tilde Q)=-L_{\mathrm{axf}}(\tilde Q)^{\dagger},\qquad
-\operatorname{Tr}M=4iq'_t,\qquad
-\det\mathsf M_2(\tilde Q)=-(q'_t)^2+\lvert\vec q\rvert^2 .
-$$
-The image is the space of anti-Hermitian matrices of this form, of real dimension $4$. The condition is $\tilde Q^{\flat}=\tilde Q$, that is $\tilde Q^{*}=-\tilde Q$. The quadratic determinant of the matrix is indefinite, with the sign opposite to the Hermitian determinant. The image is a Lie algebra under the commutator, not a subalgebra under the product.
-
-### The Three Splits
-
-**The three decompositions.** The six subspaces pair into the three decompositions
-$$
-\mathbb{B}=\mathbb{B}_{C}\oplus\mathbb{B}_{V}
-=\mathbb{B}_{H}\oplus \mathbb{B}_{iH}
-=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi},
-$$
-of real dimensions $2+6$, $4+4$ and $4+4$. The first is the scalar–vector split. The second is the real–imaginary split. The third is the Hermitian–anti-Hermitian split. No one of the three refines another.
-
-**The intersections.** The centre meets $\mathbb{B}_{\Psi}$ in $\mathbb{R}\mathrm I_4$ and $\mathbb{B}_{\Phi}$ in $i\mathbb{R}\mathrm I_4$. The vector subspace meets $\mathbb{B}_{H}$ in the real pure quaternions, of real dimension $3$, and $\mathbb{B}_{iH}$ in the imaginary pure quaternions, of real dimension $3$. It meets $\mathbb{B}_{\Psi}$ in $i$ times the real vector triple, and $\mathbb{B}_{\Phi}$ in the real vector triple. The quaternion and anti-quaternion subspaces meet only at $0$, and so do the Hermitian and anti-Hermitian subspaces.
-
-**The closure.** The centre and the quaternion subspace are subalgebras. The vector subspace is a Lie subalgebra under the commutator, not a subalgebra under the product. The anti-quaternion subspace and the two Hermitian subspaces are neither. Multiplication by $i$ exchanges $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$, and it exchanges $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$.
 
 ## Summary
 
@@ -642,7 +547,7 @@ Every other frame is a conjugate of this one, $L'=\mathsf C^{-1}L\mathsf C$, $R'
 
 This frame is the only one in which the sixteen matrices are at once real, integer-valued, signed permutations, orthogonal, and read off the multiplication table. Its entries lie in $\mathbb{Z}$, the smallest subring of $\mathbb{C}$ that can carry the table; a frame built for the tensor display trades the integers for $\mathbb{Z}[i]$ and keeps a tensor-product display; a generic frame has none of them. The signed-permutation frames are exactly the signed permutations of the axis-free basis, so this frame is unique up to relabelling the three directions and changing their signs, and the count is $3!\cdot2^4=96$ with the scalar unit first, or $48$ with the scalar unit fixed at $+e_t$. Realness alone gives nothing, since every real change of basis gives another real frame; realness with sparsity characterises it. The operator is unique and its matrix is a conjugacy class; this frame is the canonical representative of the class, the one in which the structure constants are the entries.
 
-The six subspaces are the scalar, traceless, real, purely imaginary, Hermitian and anti-Hermitian matrices of the image, of real dimensions $2,6,4,4,4,4$, with the traces and determinants of the table, and the four norms are the four quarter-traces of the words in the matrix.
+The four norms are the four quarter-traces of the words in the matrix.
 
 ## Summary of Notation
 
@@ -668,7 +573,6 @@ The six subspaces are the scalar, traceless, real, purely imaginary, Hermitian a
 
 - [Families of Matrix Representations](families-of-matrix-representations.html), for the general theory of the two families, of the change of frame and of the switch.
 - [Matrix Representations Conventions](matrix-representations-conventions.html), for the conventions used across the category.
-- [Subspaces and Decompositions of the Biquaternion Algebra](subspaces-and-decompositions-of-the-biquaternion-algebra.html), for the six subspaces and the three decompositions.
 - [The Element, the Coordinates and the Conjugations in the Biquaternion Algebra](the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html), for the four conjugations and the coordinate systems.
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra and the multiplication table.
 - [$M_4(\mathbb{C})$ Pauli Representation](m4c-pauli-representation.html), for the same content in another frame, with the tensor-product display and the pure swap.

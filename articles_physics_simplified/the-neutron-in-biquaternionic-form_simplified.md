@@ -45,7 +45,7 @@ So the neutron's defining structural facts — baryon number one, three constitu
 
 Applying the Dirac equation's $1/2m$ coefficient under minimal coupling to a neutral structureless fermion gives $\vec{\mu}=(g\varkappa/2m)\vec{S}=0$ for $\varkappa=0$, for any $g$ — and the electron article's tree-level result is $g=2$. The measured value is $\mu_n=-1.9130427\,\mu_N\neq0$, with negative sign; the nonzero value is direct evidence that the neutron is not structureless, arising in standard physics from the charged quarks and their spin and orbital motion inside the singlet, and the framework has neither the charged constituents nor the binding.
 
-The same boundary shows in the decay: the free neutron beta-decays with a mean lifetime of about $6.512\times10^{45}$, and the framework contains no weak chiral structure — its centre is vector-like, and no chiral symmetry group is derived.
+The same boundary shows in the decay: the free neutron beta-decays with a mean lifetime of about $6.512\times10^{45}$, and the framework's own algebra contains no weak chiral structure — its centre is vector-like, and no chiral symmetry group is derived there; in the primordial model the weak chiral structure is carried below $M_{\mathrm{VR}}$ by the right index of the stage doublet on which $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ arrives.
 
 ### 4. The ledger: derived, represented, outside
 

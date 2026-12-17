@@ -97,7 +97,7 @@ The contrast with the biquaternion group of invertibles is the point: there the 
 
 **The invertibles and the zero divisors are distributed over the remarkable subspaces as follows: every nonzero element of the scalar line, the $j$-line, the Hermitian plane and the anti-Hermitian plane is invertible, the two split planes carry the two real zero-divisor lines $\mathbb{R}\Pi_+$, $\mathbb{R}\Pi_-$ beside their units, and every zero divisor of the algebra lies on one of the two idempotent lines.**
 
-**Theorem (the distribution).** For the remarkable subspaces of *Subspaces and Decompositions*:
+**Theorem (the distribution).** For the remarkable subspaces of *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*:
 
 | subspace | definition | norm $\langle\cdot\rangle_{\mathrm{ts}}$ | elements |
 |---|---|---|---|

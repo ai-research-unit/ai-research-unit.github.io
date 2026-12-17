@@ -23,7 +23,7 @@ The algebra carries four maps that permute the coordinates: the identity, the qu
 
 **The result in one line.** All four maps preserve $\mathbb{B}_\Psi$; on the slice ${}^{*}$ is the identity and $\bar{\cdot}$ and ${}^{\natural}$ coincide, so the group acts through its two-element quotient with kernel $\{1,{}^{*}\}$; the fixed set of the surviving involution is the real line $\mathbb{R}e_t$; the orbits have size $2$ off that line and size $1$ on it; the slice is closed under the anticommutator and not under the commutator; it is a Jordan algebra, contains idempotents (the pure states) and no non-zero square-zero element; and its two ledgers are the real scalar $2\,\mathrm{Sc}(\tilde Q_\Psi)=2s_0$ and the indefinite norm $N=s_0^{2}-\lvert\vec s\rvert^{2}$.
 
-**Why a separate article is needed.** The group of involutions, the six subspaces and the coordinate rules are established once, on the complex algebra, in *The Group of Involutions of the Biquaternion Algebra* and *Subspaces and Decompositions of the Biquaternion Algebra*. What those articles do not state is the restriction to this particular real form: which involution acts as the identity here, which fixed sets collapse, which products stay inside, and where the intuition from the complex algebra fails. On the Hermitian slice the collapse is the opposite of the material one: there the group is faithful, here it is not. The material counterpart is [The Element and the Conjugations in the Material Sector](the-element-and-the-conjugations-in-the-material-sector.html); the two tables are not the same table with a sign changed.
+**Why a separate article is needed.** The group of involutions, the six subspaces and the coordinate rules are established once, on the complex algebra, in *The Group of Involutions of the Biquaternion Algebra* and *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*. What those articles do not state is the restriction to this particular real form: which involution acts as the identity here, which fixed sets collapse, which products stay inside, and where the intuition from the complex algebra fails. On the Hermitian slice the collapse is the opposite of the material one: there the group is faithful, here it is not. The material counterpart is [The Element and the Conjugations in the Material Sector](the-element-and-the-conjugations-in-the-material-sector.html); the two tables are not the same table with a sign changed.
 
 ## The Source Table
 
@@ -31,7 +31,7 @@ The algebra carries four maps that permute the coordinates: the identity, the qu
 | --- | --- |
 | the element, the coordinates and the four conjugations | [The Element, the Coordinates and the Conjugations in the Biquaternion Algebra](../articles_maths/the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html) |
 | the two conjugations, the Klein four-group, the three splittings and the orbits | [The Group of Involutions of the Biquaternion Algebra](../articles_maths/the-group-of-involutions-of-the-biquaternion-algebra.html) |
-| the six remarkable subspaces, the four coordinate blocks and the three decompositions | [Subspaces and Decompositions of the Biquaternion Algebra](../articles_maths/subspaces-and-decompositions-of-the-biquaternion-algebra.html) |
+| the six remarkable subspaces, the four coordinate blocks and the three decompositions | [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
 | the restriction of the general products, forms and norms to the six subspaces | [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html) |
 | the multiplicative norm and the criterion for invertibility | [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) |
 | the square of an element, its nilpotent and idempotent strata | [The Square of an Element in the Biquaternion Algebra](../articles_maths/the-square-of-an-element-in-the-biquaternion-algebra.html) |
@@ -58,7 +58,7 @@ $$
 A_1=\mathbb{R}e_t,\qquad B_2=\operatorname{span}_{\mathbb{R}}\{i\vec e_x,i\vec e_y,i\vec e_z\}.
 $$
 
-Then $\mathbb{B}_\Psi=A_1\oplus B_2$ as real vector spaces, of real dimensions $1$ and $3$. The four coordinate blocks of *Subspaces and Decompositions* are
+Then $\mathbb{B}_\Psi=A_1\oplus B_2$ as real vector spaces, of real dimensions $1$ and $3$. The four coordinate blocks of *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace* are
 
 $$
 A_1=\mathbb{R}e_t,\qquad A_2=\mathbb{R}(ie_t),\qquad B_1=\operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\},\qquad B_2=\operatorname{span}_{\mathbb{R}}\{i\vec e_x,i\vec e_y,i\vec e_z\},

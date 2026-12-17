@@ -4,7 +4,7 @@
 
 The algebra acts on itself by left and right multiplication. This article reads that action as a module, identifies its submodules with the ideals, and states the structure of the algebra as a module over itself: simple as an algebra, of length two as a left module, with zero radical.
 
-The article assumes the Peirce frame of *Peirce Decompositions of the Biquaternion Algebra* and the count of the zero divisors of *Zero Divisors and Invertibles in the Biquaternion Algebra*.
+The article assumes the Peirce frame of *Peirce Decompositions of the Biquaternion Algebra* and the count of the zero divisors of *N-Degenerate Elements in the Biquaternion Algebra*.
 
 The distinction on which the article turns is the one between the two-sided and the one-sided reading. A two-sided ideal is a sub-bimodule, and the algebra has only the two trivial ones. A left ideal is a left submodule, and the algebra has many; the minimal ones are the spinor spaces of the next article.
 
@@ -71,7 +71,7 @@ All simple left $\mathbb{B}$-modules are isomorphic, since a simple artinian rin
 
 ## The Ideals in the Remarkable Subspaces
 
-The notions of one-sided ideal are those of §*Ideals* and §*The Two-Sided Ideals* above, and the six subspaces are those of *Subspaces and Decompositions*. An idempotent splits the algebra as
+The notions of one-sided ideal are those of §*Ideals* and §*The Two-Sided Ideals* above, and the six subspaces are those of *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*. An idempotent splits the algebra as
 
 $$
 \mathbb{B} = \mathbb{B}\tilde\Pi_{\mathrm{id}} \oplus \mathbb{B}(e_t - \tilde\Pi_{\mathrm{id}}) ,
@@ -97,7 +97,7 @@ $$
 
 **Proof of the nilpotent case.** If $\vec P^2 = 0$ then $(\tilde Q_3\vec P)\vec P = \tilde Q_3\vec P^2 = 0$ for every $\tilde Q_3$, so $\mathbb{B}\vec P \subseteq I_{\vec P}$, and $\mathbb{B}\vec P$ contains $\vec P \neq 0$ while $I_{\vec P}$ is proper, so both are nonzero proper left ideals; by the length-two statement they are both minimal of real dimension $4$, hence equal. The right-hand statement is the mirror image, using $(\vec P\tilde Q_3)\vec P = 0$ on the left instead.
 
-The subspaces that carry a zero divisor are the vector subspace, $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, by *Subspaces and Decompositions*; the other three — the centre, the quaternion subspace and the anti-quaternion subspace — consist of $0$ and units, and determine no minimal ideal at all. So the ideal content of the remarkable subspaces is carried by three of them:
+The subspaces that carry a zero divisor are the vector subspace, $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, by *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*; the other three — the centre, the quaternion subspace and the anti-quaternion subspace — consist of $0$ and units, and determine no minimal ideal at all. So the ideal content of the remarkable subspaces is carried by three of them:
 
 | subspace | left ideal generated | units in it | minimal one-sided ideals determined |
 |---|---|---|---|

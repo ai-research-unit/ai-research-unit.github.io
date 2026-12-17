@@ -6,7 +6,7 @@
 
 The article equips the halves with their smooth structures, examines the smoothness of the elementary functions, computes the critical set of the determinant, describes the smooth manifolds inside the matrix algebra, and tests the Frobenius condition for the distribution carried by a half. It assumes *The Two Halves and Their Topology at $n=2$*, *The Analysis on $M_2(\mathbb{C})$* and *The Space of Idempotents and the Flag Variety $\mathbb{P}^1$*.
 
-It follows the biquaternion article *Subspaces and Decompositions of the Biquaternion Algebra* for the same submanifolds in the eight real coordinates.
+It follows the biquaternion article *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace* for the same submanifolds in the eight real coordinates.
 
 ## The Halves as Smooth Manifolds
 

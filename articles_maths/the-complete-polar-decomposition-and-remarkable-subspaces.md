@@ -14,7 +14,7 @@ with the positive real scale $\varrho$, the central phase $e^{i\theta_{\mathrm{p
 
 The pair is defined on the whole algebra, with a Hermitian positive semidefinite factor and a partial isometry. On the elements of non-vanishing norm the partial isometry is $*$-unitary and splits into the phase and the rotor, which is the word above; on the null cone it does not split, and the pair is computed there in *The Polar Decomposition of an N-Degenerate Biquaternion*.
 
-The algebra carries six **remarkable subspaces**, defined in *Subspaces and Decompositions*: the centre $\mathbb{B}_{C}$, the vector subspace $\mathbb{B}_{V}$, the quaternion and anti-quaternion subspaces $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$, and the Hermitian and anti-Hermitian subspaces $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$.
+The algebra carries six **remarkable subspaces**, defined in *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*: the centre $\mathbb{B}_{C}$, the vector subspace $\mathbb{B}_{V}$, the quaternion and anti-quaternion subspaces $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$, and the Hermitian and anti-Hermitian subspaces $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$.
 
 **The approach.** The article establishes four things, in this order. The four blocks and the exponent of each factor are identified. The blocks are put against the Clifford grades and against the six subspaces, which are their sums two by two. The incidence of the exponents with the subspaces is tabulated, with the polar data each subspace carries. The two products of the series — of two boosts, and of the word of a pure vector — are computed, and the domain and the conjugations of the word close the account.
 
@@ -24,7 +24,7 @@ Four conjugations are used. The quaternion conjugation is $\tilde{Q}^{\natural} 
 
 The norm is $\langle\tilde{Q},\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural} = \sum_\mu Q_\mu^{2} = \det\mathsf{M}_2(\tilde{Q})$, complex in general, and the domain of the complete polar decomposition is $\langle\tilde{Q},\tilde{Q}\rangle_{\natural}\neq0$.
 
-The symbols $\varrho$, $\omega$, $\theta_{\mathrm{pha}}$, $\tilde U_{\mathrm b}$, $\tilde u_{\mathrm r}$, $\varrho\,e^{i\theta_{\mathrm{pha}}} = \varrho\omega$, $\theta_{\mathrm{bst}}$, $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm b}$, $\vec u_{\mathrm r}$, $\mathcal{A}$ and $N$ are those of the companion article *The Complete Polar Decomposition of an N-Regular Biquaternion*. The subspaces $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, $\mathbb{B}_{V}$, $\mathbb{B}_{H}$, $\mathbb{B}_{iH}$, $\mathbb{B}_{C}$ are the remarkable subspaces of *Subspaces and Decompositions*, which also defines the four coordinate blocks $A_1$, $A_2$, $B_1$, $B_2$.
+The symbols $\varrho$, $\omega$, $\theta_{\mathrm{pha}}$, $\tilde U_{\mathrm b}$, $\tilde u_{\mathrm r}$, $\varrho\,e^{i\theta_{\mathrm{pha}}} = \varrho\omega$, $\theta_{\mathrm{bst}}$, $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm b}$, $\vec u_{\mathrm r}$, $\mathcal{A}$ and $N$ are those of the companion article *The Complete Polar Decomposition of an N-Regular Biquaternion*. The subspaces $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, $\mathbb{B}_{V}$, $\mathbb{B}_{H}$, $\mathbb{B}_{iH}$, $\mathbb{B}_{C}$ are the remarkable subspaces of *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*, which also defines the four coordinate blocks $A_1$, $A_2$, $B_1$, $B_2$.
 
 No physics is invoked; the physical interpretation is cited where it clarifies the algebra.
 
@@ -53,7 +53,7 @@ The two axes are unit elements of the algebra as well: $\vec u_{\mathrm b}$ and 
 
 ## The Four Coordinate Blocks
 
-The four **coordinate blocks** of the algebra are the pieces into which the eight real coordinates group (*Subspaces and Decompositions*, §*Remarkable Subspaces and the Coordinate Blocks*):
+The four **coordinate blocks** of the algebra are the pieces into which the eight real coordinates group (*The Centre Subspace and the Vector Subspace*, §*The Four Coordinate Blocks*):
 
 $$
 A_1 = \mathbb{R}e_t , \qquad A_2 = \mathbb{R}(ie_t) , \qquad B_1 = \operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\} , \qquad B_2 = \operatorname{span}_{\mathbb{R}}\{i\vec e_x,i\vec e_y,i\vec e_z\} .
@@ -86,7 +86,7 @@ Because the four exponents lie in the four blocks and the four blocks add to the
 
 ## The Blocks and the Four Grades
 
-Under the identification $\mathbb{B}\cong\mathrm{Cl}_{3,0}$ in which $i\vec e_x,i\vec e_y,i\vec e_z$ are the three generators (*Subspaces and Decompositions*, §*Remarkable Subspaces and the Coordinate Blocks*), the four blocks are the four Clifford grades.
+Under the identification $\mathbb{B}\cong\mathrm{Cl}_{3,0}$ in which $i\vec e_x,i\vec e_y,i\vec e_z$ are the three generators (*The Centre Subspace and the Vector Subspace*, §*The Four Coordinate Blocks*), the four blocks are the four Clifford grades.
 
 | block | $A_1$ | $B_2$ | $B_1$ | $A_2$ |
 |---|---|---|---|---|
@@ -123,7 +123,7 @@ The naming of the two vector blocks is the trap the comparison article records: 
 
 ## The Six Subspaces as Sums of the Blocks
 
-Every remarkable subspace is a sum of two of the four blocks (*Subspaces and Decompositions*, §*Remarkable Subspaces and the Coordinate Blocks* and §*The Lattice of the Fixed Spaces*), and the sums are the following.
+Every remarkable subspace is a sum of two of the four blocks (*The Centre Subspace and the Vector Subspace*, §*The Four Coordinate Blocks* and §*The Lattice of the Fixed Spaces*), and the sums are the following.
 
 | subspace | defining condition | blocks | real dimension |
 |---|---|---|---|
@@ -314,7 +314,7 @@ The domain of the polar decomposition is the complement of the null cone $\{\lan
 
 **Proof.** By the table, the norm of an element of each of the centre, $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$ vanishes only at the origin: the centre is a field, the quaternion subspace is a division algebra, and the anti-quaternion subspace is its purely imaginary copy, where the norm is minus a sum of squares. On the other three subspaces the vanishing of the norm is one complex equation on the vector subspace and two real equations on each sector, defining the isotropic cone and the two null cones, and $\langle\tilde Q\rangle_{\natural}=0$ with $\tilde Q\neq0$ is exactly the zero-divisor condition.
 
-The three subspaces on which the polar word fails only at the origin are exactly the three that carry no nonzero zero divisor, which is the statement of *Subspaces and Decompositions* read through the polar decomposition. The intersection of the domain with the algebra is thus the complement of a single cone, and the trace of that cone on the subspaces is a single point on each of the centre, the quaternion subspace and the anti-quaternion subspace, the four-dimensional complex isotropic cone on the vector subspace, and a three-dimensional null cone on each sector.
+The three subspaces on which the polar word fails only at the origin are exactly the three that carry no nonzero zero divisor, which is the statement of *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace* read through the polar decomposition. The intersection of the domain with the algebra is thus the complement of a single cone, and the trace of that cone on the subspaces is a single point on each of the centre, the quaternion subspace and the anti-quaternion subspace, the four-dimensional complex isotropic cone on the vector subspace, and a three-dimensional null cone on each sector.
 
 The behaviour of the word at the boundary completes the picture: along a path to the cone of $\mathbb{B}_{\Psi}$ the scale collapses and the word tends to the minimal idempotent $\tfrac{1}{2}(e_t+\vec{Ζ} i)$ with $\vec{Ζ}$ a unit real vector, Hermitian, of norm zero and idempotent. The boundary of the family of boosts is the family of minimal idempotents of the Hermitian subspace, and within $\mathbb{B}_{\Psi}$ the null cone is the cone over that family: every nonzero null element of the Hermitian half is a real multiple of a Hermitian minimal idempotent.
 
@@ -582,9 +582,9 @@ The two products of the series are the product of two boosts, which is a boost t
 - *The Polar Decomposition in Subspaces*, for the same restriction read stratum by stratum in the companion series: the norm of each subspace, the criteria for a trivial boost and a trivial rotor, and the worked examples of every sector. Its boost has rapidity $\theta_{\mathrm{bst}}$ and the sign $-i$, where the maths series has rapidity $\tfrac{\theta_{\mathrm{bst}}}{2}$ and the sign $+i$ in the same closed form, so for the same element the parameter of the maths series is twice the one used there; the sign of the imaginary unit is the orientation of the axis and carries nothing more.
 - *The Cartan Hermitian Pairing of the Polar Decomposition of Biquaternions*, for the Hermitian positive and $*$-unitary factors, and for the split of the exponents into $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ that the incidence of this article reproduces.
 - *The Hamilton Root Pairing of the Polar Decomposition of Biquaternions* and *The Quaternion Pairing of the Polar Decomposition of Biquaternions*, for the two partial pairings of the same four factors and their domains, which are the two regroupings the incidence of this article does not see.
-- [Subspaces and Decompositions](subspaces-and-decompositions-of-the-biquaternion-algebra.html), for the six subspaces one by one, their bases, their dimensions, their elements and their ideals.
-- [Subspaces and Decompositions](subspaces-and-decompositions-of-the-biquaternion-algebra.html), for the four coordinate blocks, the intersections, the lattice of the fixed spaces and the action of the conjugations on the subspaces.
-- [Subspaces and Decompositions](subspaces-and-decompositions-of-the-biquaternion-algebra.html), for the three decompositions the conjugations cut out.
+- [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), [The Quaternion Subspace and the Anti-Quaternion Subspace](the-quaternion-subspace-and-the-anti-quaternion-subspace.html) and [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html), for the six subspaces one by one, their bases, their dimensions, their elements and their ideals.
+- [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), for the four coordinate blocks, the intersections, the lattice of the fixed spaces and the action of the conjugations on the subspaces.
+- [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), [The Quaternion Subspace and the Anti-Quaternion Subspace](the-quaternion-subspace-and-the-anti-quaternion-subspace.html) and [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html), for the three decompositions the conjugations cut out.
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra, the four conjugations and the norm.
 - [Two-Sided Operators on the N-regular stratum](two-sided-operators-on-the-n-regular-stratum.html), for the two-sided operator as an operator, its kernel $U(1)$, its image $CO^{+}(1,3)$ and the factor-by-factor word.
 - [Biquaternion Rotations and Lorentz Transformations](biquaternion-rotations-and-lorentz-transformations.html), for the Lorentz group, its double cover and the reflections.

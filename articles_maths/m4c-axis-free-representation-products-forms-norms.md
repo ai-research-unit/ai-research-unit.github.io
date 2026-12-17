@@ -4,7 +4,7 @@
 
 **The subject.** The matrix expression, in the axis-free frame, of every quantity of the algebra that involves two elements: the product, the symmetric and the antisymmetric part of a product, the four forms, the four norms, the trace and the determinant.
 
-**Why two elements.** The three companion articles read one element at a time. *$M_4(\mathbb{C})$ Axis-Free Representation* builds the left and the right matrices of $\tilde Q$, and reads the trace, the determinant, the four norms and the six subspaces of the single matrix $L_{\mathrm{axf}}(\tilde Q)$. *$M_4(\mathbb{C})$ Pauli Representation* and *$M_2(\mathbb{C})$ Pauli Representation* do the same in the Peirce frame and at the element size. None of them writes a word in two matrices. This article writes such words, and that is its whole content: what an operation on two elements becomes as an operation on their two matrices.
+**Why two elements.** The three companion articles read one element at a time. *$M_4(\mathbb{C})$ Axis-Free Representation* builds the left and the right matrices of $\tilde Q$, and reads the trace, the determinant and the four norms of the single matrix $L_{\mathrm{axf}}(\tilde Q)$. *$M_2(\mathbb{C})$ Pauli Representation* and *$M_4(\mathbb{C})$ Pauli Representation* do the same at the element size and in the matrix-unit basis. None of them writes a word in two matrices. This article writes such words, and that is its whole content: what an operation on two elements becomes as an operation on their two matrices.
 
 **The order of the article.** The two elements and their three companion matrices come first, since every word below is written in them (§*The Two Elements and Their Three Companion Matrices*). The product follows (§*The Product*), then the split of a product into a symmetric and an antisymmetric part, which is the place where the bilinear and the sesquilinear families part company (§*The Symmetric and the Antisymmetric Part*). The twelve products are collected in one table with their matrix words and their traces (§*The Twelve Products*). The four forms, the trace and the determinant follow (§*The Four Forms*, §*The Trace*, §*The Determinant*), then the four norms and the defect of the plain one (§*The Four Norms*). The bookkeeping of the constants closes the mathematical part (§*The Factors*), and what this frame alone gives is stated last (§*What the Axis-Free Frame Gives*).
 
@@ -20,7 +20,7 @@ The scalar part is $\mathrm{Sc}$, the complex bilinear products of the vector pa
 
 **The result in one line.** In this frame the four forms are the four quarter-traces $\tfrac14\operatorname{Tr}(L_1L_2)$, $\tfrac14\operatorname{Tr}(L_1^{\mathsf T}L_2)$, $\tfrac14\operatorname{Tr}(L_1L_2^{\dagger})$ and $\tfrac14\operatorname{Tr}(L_1^{\mathsf T}L_2^{\dagger})$; the symmetric part of the plain product is the anticommutator and the antisymmetric part is the commutator, which is traceless; and the symmetric part of the quaternionic product is the quaternionic form times the identity, so that $L_1^{\mathsf T}L_2+L_2^{\mathsf T}L_1$ is a scalar matrix.
 
-**Boundaries.** The frame, the two families and the switch are *$M_4(\mathbb{C})$ Axis-Free Representation*; this article takes the matrices from there and never rebuilds them. The general theory of the change of frame is *Families of Matrix Representations*. The four general products and the twelve products are *The Four General Products and Their Relations over the Biquaternion Algebra* and *Symmetric and Antisymmetric Decomposition of the Four General Products*. The four forms and the four norms, on the algebra and without matrices, are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*. The same content in the Peirce frame is *$M_4(\mathbb{C})$ Pauli Representation : Products, Forms and Norms*, and at the element size it is *$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms*.
+**Boundaries.** The frame, the two families and the switch are *$M_4(\mathbb{C})$ Axis-Free Representation*; this article takes the matrices from there and never rebuilds them. The general theory of the change of frame is *Families of Matrix Representations*. The four general products and the twelve products are *The Four General Products and Their Relations over the Biquaternion Algebra* and *Symmetric and Antisymmetric Decomposition of the Four General Products*. The four forms and the four norms, on the algebra and without matrices, are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*. The same content at the element size is *$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms*, and in the matrix-unit basis it is *$M_4(\mathbb{C})$ Pauli Representation : Products, Forms and Norms*.
 
 ## The Two Elements and Their Three Companion Matrices
 
@@ -124,7 +124,7 @@ $$
 \tilde Q_1\bullet\tilde Q_2=(s_1s_2-(\vec Q_1,\vec Q_2))+(s_1\vec Q_2+s_2\vec Q_1),\qquad
 \tilde Q_1\wedge\tilde Q_2=\vec Q_1\times\vec Q_2 .
 $$
-The antisymmetric part is a pure vector, never a scalar. Its matrix is therefore traceless, since the image of the vector subspace is the traceless part, and its square has a sign: $(\vec Q_1\times\vec Q_2)^2=-(\vec Q_1\times\vec Q_2,\vec Q_1\times\vec Q_2)e_t$.
+The antisymmetric part is a pure vector, never a scalar. Its matrix is therefore traceless, because its scalar part vanishes, and its square has a sign: $(\vec Q_1\times\vec Q_2)^2=-(\vec Q_1\times\vec Q_2,\vec Q_1\times\vec Q_2)e_t$.
 
 **The quaternionic bilinear split.** The same two steps with the first slot read through ${}^{\natural}$, that is with $\vec Q_1$ replaced by $-\vec Q_1$:
 $$
@@ -322,7 +322,7 @@ and the quarter is the price of the four-dimensional carrier, as in the companio
 $$
 \tfrac14\operatorname{Tr}(L^{\mathsf T}L^{\dagger})=\tfrac14\operatorname{Tr}\bigl(L(\tilde Q^{\natural})L(\tilde Q^{*})\bigr)=\mathrm{Kr}(\tilde Q),
 $$
-which is positive on the centre and negative on the vector subspace, of inertia $(2,6)$ on the real algebra.
+which is of inertia $(2,6)$ on the real algebra.
 
 **The multiplicativity table.**
 
@@ -424,5 +424,4 @@ The frame's contribution is one line: the transpose is the quaternion conjugatio
 - [The Four General Products and Their Relations over the Biquaternion Algebra](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the four products.
 - [Families of Matrix Representations](families-of-matrix-representations.html), for the change of frame and the general theory of the two families.
 - [The Element, the Coordinates and the Conjugations in the Biquaternion Algebra](the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html), for the four conjugations.
-- [Subspaces and Decompositions of the Biquaternion Algebra](subspaces-and-decompositions-of-the-biquaternion-algebra.html), for the six subspaces and the scalar-free part.
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra and the multiplication table.

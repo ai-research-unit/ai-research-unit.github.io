@@ -20,6 +20,8 @@ The strongest objection, stated first: the $\mathrm{SU}(4)$ action is a transcri
 
 And *one* does not mean one parameter: the scalar's six coefficients, the Yukawa matrix, the parameter $\zeta$ and the topological angle $\theta_4$ are nine more numbers, and the group fixes none of them; *one force* names the number of connection couplings and nothing else.
 
+**What the model recovers.** The primordial model — one $\mathrm{SU}(4)$, one coupling, one declaration — recovers the Standard Model below $M_{\mathrm{VR}}$: the strong group and $B-L$ are the kernel of $\operatorname{ad}(iD)$, the weak pair arrives at $M_{\mathrm{VR}}$ on the right index of the stage doublet $\Delta_R\in(\mathbf{4},\mathbf{1},\mathbf{2})$ whose copy structure gives $\mathrm{SU}(2)_L$, hypercharge $Y=T_{3R}+\tfrac12(B-L)$ leaves the Standard Model in the interval, and the electroweak vacuum at $v$ leaves rank three. The rank chain is $3\to5\to4\to3$; the arrival is the weak half of the recovery, and the doublet index is its one postulate.
+
 ## The Load-Bearing Ideas
 
 ### 1. The display, and what *one* means in it
@@ -195,7 +197,7 @@ What the ledger says in one sentence: one connection is written; the breaking le
 1. $\mathrm{SU}(4)$ is not derived from $\mathbb{B}$ — the compact group is $\mathrm{U}(2)$ and the fifteen are transcribed.
 2. The scalar potential is not derived, so the condensation is not derived; the article establishes what follows once the condensate exists.
 3. The doublet index is a postulate — the one new assumption of the migration, and what makes the weak pair an arrival.
-4. $\mathrm{SU}(2)_L$ as a chiral group is not built; the framework's own symmetry group is central and therefore vector-like, and a chiral group needs a non-central action.
+4. $\mathrm{SU}(2)_L$ as a chiral group is not built from the framework's own algebra alone; the framework's symmetry group is central and therefore vector-like, and a chiral group needs a non-central action. In the primordial model the left factor is the copy structure of the stage doublet's right index at $M_{\mathrm{VR}}$, which is how the chiral weak interaction is recovered.
 5. Gravity's dynamics and its coupling are not derived — the quadratic action is transcribed and the frame route supplies no field equation.
 
 Why the statuses survive these gaps: the kernel, the rank, the charge theorem and the frame counting are statements about a spectrum and an inclusion, and they do not depend on the dynamics that produced the vacuum.

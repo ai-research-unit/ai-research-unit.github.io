@@ -12,11 +12,11 @@
 
 **The tensor product becomes a theorem.** The base article *Introduction to the Algebra of Biquaternions* defines $\mathbb{B}$ as $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ and derives the table from the tensor product. This article runs the argument the other way: it declares the table, proves the algebra axioms, and then derives the tensor product from the coefficient rule. The two routes reach the same object, and the second shows that the tensor product is a consequence of the coefficient field and not a construction step.
 
-**What the article contains.** §*The Data* states the four units and the central scalar. §*The Product* gives the rule and shows that complex bilinearity is the whole of the difference from the quaternion algebra. §*The Table* prints the sixteen products. §*The Tensor Product as a Theorem* derives the tensor product. §*Associativity* proves associativity from the four left multipliers, now complex matrices, and records what that display says about the algebra. §*The First Properties* gives the centre, the four conjugations, the two sectors, the norm, the zero divisors, the idempotents and the commutator. §*What Is Free and What Is Fixed* accounts for the two bits. §*The Contrast with the Stack* sets the two constructions side by side.
+**What the article contains.** §*The Data* states the four units and the central scalar. §*The Product* gives the rule and shows that complex bilinearity is the whole of the difference from the quaternion algebra. §*The Table* prints the sixteen products. §*The Tensor Product as a Theorem* derives the tensor product. §*Associativity* proves associativity from the four left multipliers, now complex matrices, and records what that display says about the algebra. §*The First Properties* gives the centre, the four conjugations, the norm, the zero divisors, the idempotents and the commutator. §*What Is Free and What Is Fixed* accounts for the two bits. §*The Contrast with the Stack* sets the two constructions side by side.
 
 **The overlap, declared.** The table, the ten statements and several of the properties below overlap *Introduction to the Algebra of Biquaternions* and the doubling article. A construction must produce the object those articles use. What this article adds is the order of the argument, the associativity proof inside the coefficient display, the derivation of the tensor product, and the accounting of what is chosen and what is forced.
 
-**Boundaries.** The algebra as a structure, with its scalar extension, its centre, its structure map and the absence of division, is *Introduction to the Algebra of Biquaternions*, above this article in this category. The stack of three layers is *The Cayley–Dickson Construction of the Biquaternion Algebra*, beside this one. The element, its three coordinate systems and the four conjugations are *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*; the annihilators and the unit criterion are *Zero Divisors and Invertibles in the Biquaternion Algebra*; the forms and their algebraic norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the square of an element and its roots are *The Square of an Element in the Biquaternion Algebra*. The real case of this construction is *The Axis-Free Construction of the Quaternion Algebra*, in the Quaternions category.
+**Boundaries.** The algebra as a structure, with its scalar extension, its centre, its structure map and the absence of division, is *Introduction to the Algebra of Biquaternions*, above this article in this category. The stack of three layers is *The Cayley–Dickson Construction of the Biquaternion Algebra*, beside this one. The element, its three coordinate systems and the four conjugations are *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*; the annihilators and the unit criterion are *N-Degenerate Elements in the Biquaternion Algebra*; the forms and their algebraic norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*; the square of an element and its roots are *The Square of an Element in the Biquaternion Algebra*. The real case of this construction is *The Axis-Free Construction of the Quaternion Algebra*, in the Quaternions category.
 
 **The particular-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction; the reader who wants the chain reads it there.
 
@@ -273,7 +273,7 @@ $$
 
 **The centre of the display.** The matrix $L(\tilde Q)$ has trace $4Q_t$ and determinant $\langle\tilde Q\rangle_{\natural}^{2}$, the square of the norm of §*The Norm*, so the display separates the scalar part from the rest by its trace and detects the zero divisors by its determinant.
 
-**The check.** The trace identity held exactly on one hundred random complex elements, and the determinant identity to $7.7\times10^{-14}$. The rank of $L(\tilde Q)$ was $4$ on an invertible element and $2$ on the zero divisor $e_t+i\vec e_x$, which is the rank statement behind the annihilator dimension of *Zero Divisors and Invertibles in the Biquaternion Algebra*.
+**The check.** The trace identity held exactly on one hundred random complex elements, and the determinant identity to $7.7\times10^{-14}$. The rank of $L(\tilde Q)$ was $4$ on an invertible element and $2$ on the zero divisor $e_t+i\vec e_x$, which is the rank statement behind the annihilator dimension of *N-Degenerate Elements in the Biquaternion Algebra*.
 
 ## The First Properties
 
@@ -310,24 +310,6 @@ and the identity. The first negates the vector part and fixes the coefficients; 
 
 **What the coefficient field buys.** In the quaternion algebra only one of the four is an anti-automorphism. Here two are, and the coefficientwise conjugation is an automorphism. That is the exact sense in which the complex scalar doubles the symmetries of the algebra: the field contributes a map, and the product respects it because the coefficients are central.
 
-### The Two Sectors
-
-**Definition.** The two sectors are the eigenspaces of the Hermitian conjugation,
-
-$$
-\mathbb{B}_{\Psi}=\{\tilde Q:\tilde Q^{\ast}=\tilde Q\},\qquad
-\mathbb{B}_{\Phi}=\{\tilde Q:\tilde Q^{\ast}=-\tilde Q\},
-$$
-
-with projections $\tilde Q_{\Psi}=\tfrac12(\tilde Q+\tilde Q^{\ast})$ and $\tilde Q_{\Phi}=\tfrac12(\tilde Q-\tilde Q^{\ast})$.
-
-**Proposition.** Both sectors are real subspaces of real dimension four, and $\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$ as a real space, not as a complex one.
-
-*Proof.* The map ${}^{\ast}$ is $\mathbb{C}$-antilinear and involutive, so its eigenspaces are real subspaces and their direct sum is the whole real space. In coordinates, $\mathbb{B}_{\Psi}$ is carried by $e_t$ and $i\vec e_x$, $i\vec e_y$, $i\vec e_z$, which are four real parameters, and $\mathbb{B}_{\Phi}$ by $ie_t$ and $\vec e_x$, $\vec e_y$, $\vec e_z$. ∎
-
-**The check.** The two projections sum to the identity and land in the two sectors, with residual $0$ on one hundred random elements.
-
-**The reading.** The splitting is not a splitting over $\mathbb{C}$: an element of a sector multiplied by $i$ passes to the other sector. The two sectors are therefore the real halves of the algebra, and no vector unit is needed to define them, since ${}^{\ast}$ uses the coefficient conjugation and the vector part and nothing else.
 
 ### The Norm
 
@@ -473,7 +455,7 @@ with $\lambda,\mu$ complex and the form complex bilinear. Complex bilinearity is
 
 Associativity is proved inside the coefficient display, whose four generators are integer signed permutations with zero diagonal and determinant one; the complex scalars enter only through the combination. The tensor product with $\mathbb{C}$ is a theorem of this route and a definition of the base article, and the two readings agree term by term.
 
-The first properties follow in a few lines each: the centre is the complex line; four involutions form a Klein group, with two $\mathbb{C}$-linear maps and two antilinear ones, two of them reversing the order; the two sectors are real four-dimensional halves given by the Hermitian conjugation; the norm is a complex central quadratic form, multiplicative and vanishing on a cone, so the algebra is not a division algebra and its units are the complement of the cone; the zero divisors include the whole sphere $(e_t+i\vec u)(e_t-i\vec u)=0$ over the real unit vectors; the Hermitian idempotents are the same sphere, $\tfrac12(e_t+i\vec u)$; the roots of $\pm e_t$ are a central pair and a complex quadric each; and the commutator of two elements is twice the complex cross product of their vector parts.
+The first properties follow in a few lines each: the centre is the complex line; four involutions form a Klein group, with two $\mathbb{C}$-linear maps and two antilinear ones, two of them reversing the order; the norm is a complex central quadratic form, multiplicative and vanishing on a cone, so the algebra is not a division algebra and its units are the complement of the cone; the zero divisors include the whole sphere $(e_t+i\vec u)(e_t-i\vec u)=0$ over the real unit vectors; the Hermitian idempotents are the same sphere, $\tfrac12(e_t+i\vec u)$; the roots of $\pm e_t$ are a central pair and a complex quadric each; and the commutator of two elements is twice the complex cross product of their vector parts.
 
 Two bits are left over and both are absorbed: the orientation of the three vector units by the natural conjugation, and the sign of $i$ by the coefficientwise conjugation. No direction is named, no vector unit is spent on a field, and no layer is stacked.
 
@@ -493,7 +475,6 @@ Two bits are left over and both are absorbed: the orientation of the three vecto
 | $^{\natural}$ | the natural conjugation, $\mathbb{C}$-linear, order reversing |
 | $\bar{\ }$ | the coefficientwise conjugation, antilinear, order preserving |
 | ${}^{\ast}={}^{\natural}\bar{\ }$ | the Hermitian conjugation, antilinear, order reversing |
-| $\mathbb{B}_{\Psi},\mathbb{B}_{\Phi}$ | the two sectors, the eigenspaces of ${}^{\ast}$ |
 | $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\sum_\mu Q_\mu^2$ | the quaternionic norm, complex and central |
 | $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}$ | the complex-bilinear form $\mathrm{Sc}(\tilde Q_1\tilde Q_2^{\natural})$ |
 | $L(\tilde Q)$, $L_x,L_y,L_z$ | left multiplication and its four generators, the axis-free display |
@@ -505,7 +486,7 @@ Two bits are left over and both are absorbed: the orientation of the three vecto
 - [The Cayley–Dickson Construction of the Biquaternion Algebra](the-cayley-dickson-construction-of-the-biquaternion-algebra.html), for the stack of three layers and the proof that the third is a scalar extension.
 - [The Axis-Free Construction of the Quaternion Algebra](the-axis-free-construction-of-the-quaternion-algebra.html), for the real case, the ten statements and the associativity proof this article repeats.
 - [The Element, the Coordinates and the Conjugations](the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html), for the four conjugations, their group and the three coordinate systems.
-- [Zero Divisors and Invertibles](zero-divisors-and-invertibles-in-the-biquaternion-algebra.html), for the annihilators, their dimension two, and the unit criterion.
+- [Zero Divisors and Invertibles](n-degenerate-elements-in-the-biquaternion-algebra.html), for the annihilators, their dimension two, and the unit criterion.
 - [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the norm as a form, its conjugates and its vanishing set.
 - [The Square of an Element](the-square-of-an-element-in-the-biquaternion-algebra.html), for the roots of a general element and the full classification of the idempotents.
 - [Matrix Representations Conventions](matrix-representations-conventions.html), for the axis-free array and the reason the coefficient basis is the one that names no direction.

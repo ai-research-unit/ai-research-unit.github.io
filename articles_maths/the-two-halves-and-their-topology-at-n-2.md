@@ -6,7 +6,7 @@
 
 The article computes the dimensions and the contractibility of the four halves, studies the quadratic form given by the determinant on the symmetric and the Hermitian halves, describes the positive semidefinite cone and its boundary, and lists the strata of the halves by rank. It assumes *The Topology of $M_2(\mathbb{C})$*, *The Two Halves over $\mathbb{R}$: Symmetric and Antisymmetric at $n=2$* and *The Two Halves over $\mathbb{C}$: Hermitian and Anti-Hermitian at $n=2$*.
 
-It follows the biquaternion article *Subspaces and Decompositions of the Biquaternion Algebra* for the same subspaces in the eight real coordinates.
+It follows the biquaternion article *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace* for the same subspaces in the eight real coordinates.
 
 ## The Four Halves as Vector Spaces
 

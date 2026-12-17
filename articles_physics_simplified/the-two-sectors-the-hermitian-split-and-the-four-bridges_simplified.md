@@ -68,10 +68,16 @@ Rigidity and coupling are two halves that quantify over different classes: "no c
 
 The thermal faces belong to the same split and add no fifth kind: the material and informational ledgers are exchanged by the central $i$, which reverses the norm, the temperature is the rate at which one ledger is converted into the other, and erasure is the non-invertible operation that pays in the material ledger, $T\log 2$ per bit; the arrow ordering the exchange is the split of the acting monoid into invertibles and non-invertibles, not the invertible central $i$. The thermal reading is not a Wick rotation: the Matsubara formalism complexifies the material time inside $\mathbb{B}_\Phi$, while the exchange here is thermodynamic bookkeeping of two ledgers.
 
+### 6. Why there is no cross-sector dynamics
+
+The catalogue is not a list of pieces from which a dynamics is still missing. The two sectors are different kinds of object, not two substances. The material sector is where the forces and the Lagrangian live: the connections live in the anti-Hermitian subspace, the fields are read at the material point, and the action integrates the four material coordinates. The informational sector is not a second set of fields to couple to; it is the sector of states, observables and the Born weight — the second sector is not a second particle. A cross-sector dynamics would be a force between the sector of fields and the sector of states, and there is no such second thing to act on: there is one dynamics, in the material sector.
+
+What crosses the split is shared algebraic structure, not a force: the Lorentz group acts on both sectors (the congruence preserves both; a rotation rotor is a channel, a boost rotor moves the slice), the null cone is one locus read twice (the light cone and the pure-state locus of the zero-divisor cone), the conjugations preserve both, and the doubled scalar part and the norm give four conservation laws, two per sector. None is a vertex and none has a coupling constant. An inserted sector-mixing coupling would be a new force with an undetermined strength — a dimensionless algebra fixes no scale — so it would test the insertion, not the algebra.
+
 ## What the Article Does Not Claim
 
 - No coupling constant: the catalogue names operations, not strengths, and the algebra has no parameter to give.
-- No dynamics: every entry is a map, a bijection, an action or a pairing; none is an equation of motion, and the arrow of time is not among them.
+- No dynamics: every entry is a map, a bijection, an action or a pairing; none is an equation of motion, and the arrow of time is not among them. The absence is structural and not an omission: the dynamics lives in the material sector and the informational sector carries the states.
 - No tensor product: composite systems are outside the scope.
 - The scalar product is one of four: the off-sector pairing uses the plain product; the quaternionic product gives $i$ times the Euclidean pairing and the sesquilinear ones give $i$ times the Minkowski pairing up to sign, and the article does not compare them.
 - The computational split is a grading and not the sector split; the central scalar is a $c$-number background value, not an operator, a projector or an order parameter — no Higgs mechanism, no symmetry-breaking scale, no potential.

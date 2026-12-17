@@ -16,29 +16,61 @@
 
 <a href="../articles_maths/the-group-of-involutions-of-the-biquaternion-algebra.html">The Group of Involutions of the Biquaternion Algebra</a>
 
-<a href="../articles_maths/subspaces-and-decompositions-of-the-biquaternion-algebra.html">Subspaces and Decompositions of the Biquaternion Algebra</a>
-
-<a href="../articles_maths/the-square-of-an-element-in-the-biquaternion-algebra.html">The Square of an Element in the Biquaternion Algebra</a>
-
-<a href="../articles_maths/zero-divisors-and-invertibles-in-the-biquaternion-algebra.html">Zero Divisors and Invertibles in the Biquaternion Algebra</a>
-
-<a href="../articles_maths/the-square-roots-of-a-general-element-in-the-biquaternion-algebra.html">The Square Roots of a General Element in the Biquaternion Algebra</a>
-
 #### Matrix Representations
 
 <a href="../articles_maths/families-of-matrix-representations.html">Families of Matrix Representations</a>
 
 <a href="../articles_maths/m4c-axis-free-representation.html">$M_4(\mathbb{C})$ Axis-Free Representation</a>
 
-<a href="../articles_maths/m4c-pauli-representation.html">$M_4(\mathbb{C})$ Pauli Representation</a>
-
 <a href="../articles_maths/m2c-pauli-representation.html">$M_2(\mathbb{C})$ Pauli Representation</a>
 
-#### The Idempotents, the Ideals and the Peirce Decomposition
+<a href="../articles_maths/m4c-pauli-representation.html">$M_4(\mathbb{C})$ Pauli Representation</a>
+
+#### Subspaces of the Biquaternion Algebra
+
+<a href="../articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>
+
+<a href="../articles_maths/the-centre-subspace-and-the-vector-subspace.html">The Centre Subspace and the Vector Subspace</a>
+
+<a href="../articles_maths/the-quaternion-subspace-and-the-anti-quaternion-subspace.html">The Quaternion Subspace and the Anti-Quaternion Subspace</a>
+
+#### Spectrality in the Biquaternion Algebra (first approach)
+
+<a href="../articles_maths/the-discriminant-b-of-the-biquaternion-algebra.html">The Discriminant $B$ of the Biquaternion Algebra</a>
+
+<a href="../articles_maths/spectrally-regular-elements-in-the-biquaternion-algebra.html">Spectrally Regular Elements in the Biquaternion Algebra</a>
+
+<a href="../articles_maths/spectrally-degenerate-elements-in-the-biquaternion-algebra.html">Spectrally Degenerate Elements in the Biquaternion Algebra</a>
+
+#### Invertibility in the Biquaternion Algebra (first approach)
+
+<a href="../articles_maths/the-scalar-n-and-the-annihilators-in-the-biquaternion-algebra.html">The Scalar $N$ and the Annihilators in the Biquaternion Algebra</a>
+
+<a href="../articles_maths/n-regular-elements-in-the-biquaternion-algebra.html">N-Regular Elements in the Biquaternion Algebra</a>
+
+<a href="../articles_maths/n-degenerate-elements-in-the-biquaternion-algebra.html">N-Degenerate Elements in the Biquaternion Algebra</a>
+
+#### Potency in the Biquaternion Algebra (first approach)
+
+<a href="../articles_maths/nilpotent-elements-in-the-biquaternion-algebra.html">Nilpotent Elements in the Biquaternion Algebra</a>
+
+<a href="../articles_maths/scaled-idempotent-elements-in-the-biquaternion-algebra.html">Scaled Idempotent Elements in the Biquaternion Algebra</a>
+
+<a href="../articles_maths/scaled-unipotent-elements-in-the-biquaternion-algebra.html">Scaled Unipotent Elements in the Biquaternion Algebra</a>
+
+<a href="../articles_maths/apotent-elements-in-the-biquaternion-algebra.html">Apotent Elements in the Biquaternion Algebra</a>
+
+#### Squares and Square roots in the Biquaternion algebra
+
+<a href="../articles_maths/the-square-of-an-element-in-the-biquaternion-algebra.html">The Square of an Element in the Biquaternion Algebra</a>
+
+<a href="../articles_maths/the-square-roots-of-a-general-element-in-the-biquaternion-algebra.html">The Square Roots of a General Element in the Biquaternion Algebra</a>
 
 <a href="../articles_maths/the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html">The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</a>
 
 <a href="../articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html">The Square Roots of One and the Idempotents of the Biquaternion Algebra</a>
+
+#### The Idempotents, the Ideals and the Peirce Decomposition
 
 <a href="../articles_maths/the-minimal-left-ideals-of-the-biquaternion-algebra.html">The Minimal Left Ideals of the Biquaternion Algebra</a>
 
@@ -49,6 +81,8 @@
 <a href="../articles_maths/the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html">The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra</a>
 
 <a href="../articles_maths/worked-examples-of-the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html">Worked Examples of the Peirce Basis at a Root of One in the Biquaternion Algebra</a>
+
+<a href="../articles_maths/the-peirce-basis-at-the-direction-ez-and-the-pauli-matrix-representation.html">The Peirce Basis at the Direction $\vec e_z$ and the Pauli Matrix Representation</a>
 
 <a href="../articles_maths/the-companion-nilpotents-of-the-biquaternion-algebra.html">The Companion Nilpotents of the Biquaternion Algebra</a>
 
@@ -196,9 +230,9 @@
 
 <a href="../articles_maths/m4c-axis-free-representation-products-forms-norms.html">$M_4(\mathbb{C})$ Axis-Free Representation : Products, Forms and Norms</a>
 
-<a href="../articles_maths/m4c-pauli-representation-products-forms-norms.html">$M_4(\mathbb{C})$ Pauli Representation : Products, Forms and Norms</a>
-
 <a href="../articles_maths/m2c-pauli-representation-products-forms-norms.html">$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms</a>
+
+<a href="../articles_maths/m4c-pauli-representation-products-forms-norms.html">$M_4(\mathbb{C})$ Pauli Representation : Products, Forms and Norms</a>
 
 #### The Structures of the Biquaternion Algebra
 
@@ -252,9 +286,9 @@
 
 <a href="../articles_maths/m4c-axis-free-representation-operators.html">$M_4(\mathbb{C})$ Axis-Free Representation : Operators</a>
 
-<a href="../articles_maths/m4c-pauli-representation-operators.html">$M_4(\mathbb{C})$ Pauli Representation : Operators</a>
-
 <a href="../articles_maths/m2c-pauli-representation-operators.html">$M_2(\mathbb{C})$ Pauli Representation : Operators</a>
+
+<a href="../articles_maths/m4c-pauli-representation-operators.html">$M_4(\mathbb{C})$ Pauli Representation : Operators</a>
 
 <a href="../articles_maths/the-gamma-matrices-five-operators-two-displays-and-one-direction.html">The Gamma Matrices: Five Operators, Two Displays, and One Direction</a>
 

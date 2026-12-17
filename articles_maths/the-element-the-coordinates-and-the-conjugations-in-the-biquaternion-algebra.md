@@ -6,7 +6,7 @@ This article reads one element of the biquaternion algebra and the coordinates i
 
 The first two sections give the element and its three readings: the scalar-vector split $\tilde Q=Q_te_t+\vec Q$, the real, complex and hyperbolic coordinate systems, and the complex structure $J$ that carries the difference between the real and the complex readings. The third section defines the four conjugations and separates them by their relation to $J$. The last two sections read the same element over the real scalars and through $J$.
 
-The four conjugations are defined here and used throughout the block. Their group, its table, its orbits and the six fixed and anti-fixed subspaces are *The Group of Involutions of the Biquaternion Algebra*; the subspaces themselves are *Subspaces and Decompositions*.
+The four conjugations are defined here and used throughout the block. Their group, its table and its orbits are *The Group of Involutions of the Biquaternion Algebra*.
 
 Nothing in this article pairs two different elements and takes a scalar part. The hyperbolic basis of the plain scalar part is a form statement and is filed with the plain product, after the forms; the matrices of the two models are *$M_2(\mathbb{C})$ Pauli Representation* and *$M_4(\mathbb{C})$ Axis-Free Representation*.
 
@@ -72,7 +72,7 @@ $$
 \tilde Q^{*}=\bar Q_te_t-\overline{\vec Q} ,
 $$
 
-with $\tilde Q^{\flat}=-\tilde Q^{*}$ the **anti-Hermitian** one. They are involutions, ${}^{*}=\bar{\cdot}\circ{}^{\natural}$, and $\{\mathrm{id},\natural,\bar{\cdot},{}^{*}\}\cong\mathbb{Z}_2\times\mathbb{Z}_2$; the group, its table, its orbits and the six fixed and anti-fixed subspaces are *The Group of Involutions of the Biquaternion Algebra*.
+with $\tilde Q^{\flat}=-\tilde Q^{*}$ the **anti-Hermitian** one. They are involutions, ${}^{*}=\bar{\cdot}\circ{}^{\natural}$, and $\{\mathrm{id},\natural,\bar{\cdot},{}^{*}\}\cong\mathbb{Z}_2\times\mathbb{Z}_2$; the group, its table and its orbits are *The Group of Involutions of the Biquaternion Algebra*.
 
 ## The Real Scalars
 
@@ -136,11 +136,10 @@ A real subspace of $\mathbb{B}$ of real dimension four need not be closed under 
 
 **Proof.** If $\mathbb{B} = V \oplus JV$, then $V \cap JV = 0$ by the directness of the sum. Conversely let $V \cap JV = 0$. If $v + Jw = 0$ with $v, w \in V$, then $v = -Jw$ lies in $V \cap JV$, so $v = 0$ and $Jw = 0$, hence $w = 0$; the map $V \oplus JV \to \mathbb{B}$, $v + Jw \mapsto v + Jw$, is therefore injective, and since both sides have real dimension eight it is an isomorphism, $\mathbb{B} = V \oplus JV$. The map $\mathbb{C}\otimes_\mathbb{R}V \to \mathbb{B}$, $z \otimes v \mapsto zv$, is then $\mathbb{C}$-linear and surjective, because its image contains $V$ and $JV$, hence all of $\mathbb{B}$, and both spaces have complex dimension four, so it is an isomorphism.
 
-**Example.** The elements with real coefficients, spanned by $e_t, \vec e_x, \vec e_y, \vec e_z$, form a real form; its image under $J$ is the subspace of elements with purely imaginary coefficients, the two meet at zero and their sum is $\mathbb{B}$. Real forms are not unique, and the choice of one is data beyond the real reading.
+**Example.** The elements with real coefficients, spanned by $e_t, \vec e_x, \vec e_y, \vec e_z$, form a real form; its image under $J$ is the set of elements with purely imaginary coefficients, the two meet at zero and their sum is $\mathbb{B}$. Real forms are not unique, and the choice of one is data beyond the real reading.
 
 **Remark (the two real spaces, of dimensions eight and four).** The two dimensions must not be confused. The restriction of scalars of the complex reading is the eight-dimensional space above, whose extension of scalars back to $\mathbb{C}$ has complex dimension eight; the extension of scalars of a real form is the four-dimensional complex space $\mathbb{B}$ itself. What returns the complex reading from the eight-dimensional space is the operator $J$, not a scalar extension. The version of this caution for the algebra and its base rings, where $\mathbb{C}\otimes_\mathbb{R}\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$, is *The Realification and the Effect of the Change of Scalars*.
 
-**Remark (the remarkable subspaces in the real reading).** The remarkable subspaces are real subspaces, and the complex structure sorts them: the centre and the vector subspace are carried to themselves by $J$ and are the only two that are complex subspaces, of complex dimensions one and three, while the other four are real forms, exchanged in two pairs by $J$. The remarkable subspaces are defined in *Subspaces and Decompositions*, which also records the action of the central imaginary unit upon them.
 
 ### What the View Adds
 
@@ -168,4 +167,3 @@ The marks and their case rules are those of *Algebra and Element Conventions*.
 
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the product and the axioms.
 - [The Group of Involutions](the-group-of-involutions-of-the-biquaternion-algebra.html), for the Klein group and the orbits.
-- [Subspaces and Decompositions](subspaces-and-decompositions-of-the-biquaternion-algebra.html), for the fixed spaces.

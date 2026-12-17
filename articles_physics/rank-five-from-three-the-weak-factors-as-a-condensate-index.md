@@ -36,7 +36,7 @@ Three statements carry the construction, and they have three different statuses.
 
 **Not established.** Why a stage doublet carries a right index at all. That is a postulate, and it is the only one. Why the index splits into two chiral factors rather than a single one. That is a second assumption, inherited from the corpus rather than invented here. And the dynamics of the condensation itself, which the corpus does not derive for any sector.
 
-What this article is not. It is not a derivation of the weak force from $\mathrm{SU}(4)$. It is a proof that the weak force cannot come from inside $\mathrm{SU}(4)$, together with a construction in which it comes from the outside at the restructuring. The difference between those two sentences is the whole content of the migration.
+**What this article is — and is not.** It is not a claim that the weak pair is a subalgebra of the fifteen: the rank lemma proves that the weak pair cannot come from inside $\mathfrak{su}(4)$ by breaking. It is the construction by which the primordial $\mathrm{SU}(4)$ model recovers the weak sector of the Standard Model. In the vacuum restructuring at $M_{\mathrm{VR}}$, the matrix $\Xi\in(\mathbf{15}\oplus\mathbf1)$ breaks $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ (rank $3\to3$, the sextet eaten); the separate stage doublet $\Delta_R\in(\mathbf{4},\mathbf{1},\mathbf{2})$ at the same scale carries the right index $\mathrm{SU}(2)_R$, whose copy structure gives $\mathrm{SU}(2)_L$ (rank $3\to5$). With $Y=T_{3R}+\tfrac12(B-L)$ the interval is the Standard Model of rank four, and the electroweak vacuum at $v$ leaves rank three. The rank lemma is not an obstacle to the recovery of the Standard Model from the primordial $\mathrm{SU}(4)$ model: it is the reason the weak factors arrive through the doublet index rather than as debris. The index is the one named postulate.
 
 **Where the rest is.** The breaking that this article interprets is [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The sextet whose closures are proved here is [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) and [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html). The grammar of *survives*, *breaks* and *arrives* is [The Centraliser, the Complement, and the Index](the-centraliser-the-complement-and-the-index-dimension-and-rank.html). The scales are [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html). The internal working note with the full arithmetic is Rank Five From Three.
 
@@ -122,8 +122,10 @@ The barrier has two readings, and the migration takes the second.
 
 | reading | sentence | status |
 | --- | --- | --- |
-| the wall | the weak force is not inside $\mathrm{SU}(4)$ | true, and it is a dead end |
-| the door | therefore the weak force must arrive from beside $\mathrm{SU}(4)$ | true, and it is a construction |
+| the wall | the weak pair is not among the fifteen of $\mathrm{SU}(4)$ | true, and it is a dead end |
+| the door | therefore the weak pair must arrive beside the fifteen, on the stage doublet's index | true, and it is the construction that recovers the Standard Model from the primordial model |
+
+Reading the lemma as a wall says only that the weak pair is not a subalgebra of the fifteen. Reading it as a door gives the corpus's actual construction: the weak factors arrive at $M_{\mathrm{VR}}$ with the doublet index, and the primordial $\mathrm{SU}(4)$ model recovers the Standard Model below that scale.
 
 Read as a wall, the lemma refutes one sentence. Read as a door, it *proves that any successful story must have the weak force arriving at the restructuring*, because arriving is the only thing left. The word for a factor that arrives beside rather than emerging from within is "arrival", and it is the right word.
 
@@ -251,9 +253,9 @@ Two theorems and not one, because they are independent. A repair of the charge p
 
 Four boundaries, each one line, because a construction that overstates itself is worth less than one that does not.
 
-It does not derive the weak force. It derives its *rank* — five, which is a theorem — and postulates its *birth* — the doublet index.
+The weak sector is not a subalgebra of the fifteen — that is the theorem — but the primordial $\mathrm{SU}(4)$ model does recover the Standard Model, weak sector included: the strong group and $B-L$ from the breaking, the weak pair from the stage doublet's right index at the same scale, and hypercharge $Y=T_{3R}+\tfrac12(B-L)$ from the right-doublet vacuum. The article derives the weak pair's *rank* — five, a theorem — and carries its *birth* in the doublet index, the one postulated representation. Neither the rank lemma nor the postulate removes the recovery; together they state how it is done.
 
-It does not touch the electroweak couplings. $g$ is the Standard Model's, and this model does not derive it.
+It does not fix the numerical values of the electroweak couplings: $g$, $g_L$, $g_R$ are the Standard Model's values, and the arrival predicts no number for them.
 
 It does not explain value. That the copy index splits into two factors rather than one is inherited from the corpus, which has the split as a fact and not as a derivation.
 
@@ -291,7 +293,7 @@ Two theorems are not one theorem twice. Charge closes the composite by quantum n
 
 ## Summary
 
-The weak force can be born at the restructuring, and the birth certificate is the right index of the stage doublet that arrives with the breaking.
+The weak force is born at the restructuring, and the birth certificate is the right index of the stage doublet that arrives with the breaking. This is the second operation of the corpus's recovery of the Standard Model from the primordial $\mathrm{SU}(4)$ model; the first is the breaking $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ by the matrix $\Xi$, and the chain below $M_{\mathrm{VR}}$ is the Standard Model's.
 
 The rank lemma is why it must be so. $\operatorname{rank}\mathfrak{su}(4)=3$, the endpoint costs $5$, and a subalgebra never outranks its algebra. So the weak factors are not pieces of $\mathrm{SU}(4)$; they arrive beside it — which is what "arrival" means here, and what $3+1+1=5$ certifies.
 

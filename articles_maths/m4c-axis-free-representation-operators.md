@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The question.** The axis-free article computes the left matrix $L_{\mathrm{axf}}(\tilde Q)$ and the right matrix $R_{\mathrm{axf}}(\tilde Q_2)$ of a biquaternion, their product, their trace, their determinant and their values on the six subspaces. This article asks the operator question that follows: which endomorphisms of $\mathbb{B}$ arise from multiplication, what are their matrices in the axis-free basis, and how is the matrix algebra organised by the two-sided products?
+**The question.** The axis-free article computes the left matrix $L_{\mathrm{axf}}(\tilde Q)$ and the right matrix $R_{\mathrm{axf}}(\tilde Q_2)$ of a biquaternion, their product, their trace and their determinant. This article asks the operator question that follows: which endomorphisms of $\mathbb{B}$ arise from multiplication, what are their matrices in the axis-free basis, and how is the matrix algebra organised by the two-sided products?
 
 **The three answers.** The answers sit at three levels.
 
@@ -911,7 +911,7 @@ In one line: every two-sided operator is a single product of one left and one ri
 
 ## Further Reading
 
-- [$M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the frame, the left and right matrices and the six subspaces.
+- [$M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the frame and the left and right matrices.
 - [$M_4(\mathbb{C})$ Pauli Representation : Operators](m4c-pauli-representation-operators.html), for the same operators in the standard Peirce frame.
 - [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html), for the Peirce frame where a two-sided operator is a pair of $2\times2$ matrices and the display is $B^{\mathsf T}\otimes A$.
 - [$M_4(\mathbb{C})$ Pauli Representation](m4c-pauli-representation.html), for the frame, the pure swap stitch and the tensor displays.

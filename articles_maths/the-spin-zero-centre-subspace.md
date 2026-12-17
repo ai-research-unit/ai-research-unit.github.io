@@ -165,4 +165,4 @@ The carrier of spin $0$ is the real line $\mathbb{R}e_t$, of real dimension $1$.
 - [The Spin-Zero Centre Subspace and Spectral Regularity](the-spin-zero-centre-subspace-and-spectral-regularity.html), for the double eigenvalue of a central element and the degenerate cone
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers, the completeness of the list, the spin table and the four closures
 - [The Centre and the Zero Divisors of a Sesqualgebra](the-centre-and-the-zero-divisors-of-a-sesqualgebra.html), for the centre of a related algebra
-- [Subspaces and Decompositions of the Biquaternion Algebra](subspaces-and-decompositions-of-the-biquaternion-algebra.html), for the centre and the pure part among the subspaces of the algebra
+- [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), for the centre and the pure part among the subspaces of the algebra

@@ -96,7 +96,7 @@ Established: the algebra $\mathfrak{u}(2)=\mathbb{R}(ie_t)\oplus\mathfrak{su}(2)
 
 ## One-Sentence Version
 
-The framework owns the electroweak algebra and only the quotient of its group, so the parity lock $q\equiv2j\pmod2$ comes out of the kernel lattice and the observed hypercharge table passes it as the statement $3Q\in\mathbb{Z}$ — while the charge values, the chiral action, the mixing angle and the scalar remain outside.
+The framework owns the electroweak algebra and only the quotient of its group, so the parity lock $q\equiv2j\pmod2$ comes out of the kernel lattice and the observed hypercharge table passes it as the statement $3Q\in\mathbb{Z}$ — while the charge values, the chiral action, the mixing angle and the scalar remain outside. This concerns the framework's own carrier alone; in the primordial model — one $\mathrm{SU}(4)$, one coupling, one declaration — the electroweak factors are recovered below $M_{\mathrm{VR}}$: the breaking gives $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, the weak pair arrives at $M_{\mathrm{VR}}$ on the stage doublet's right index, and hypercharge $Y=T_{3R}+\tfrac12(B-L)$ leaves the Standard Model in the interval.
 
 ## What This Simplification Omits
 

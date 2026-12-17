@@ -70,7 +70,7 @@ Equivalence destroys the second and leaves the first intact. If the prediction s
 
 1. **A map that fails** — a domain where no bijection preserves the pairing.
 2. **A derived deviation** — a number the algebra fixes and the standard theory does not. None is on record; the particle model's extra states sit above an unbounded scale.
-3. **A coupling with a coefficient** — an action joining the sectors beyond the rotor. None exists.
+3. **A coupling with a coefficient** — an action joining the sectors beyond the rotor. None exists. The corpus records the structural reason: the material sector is where the forces and the Lagrangian live, and the informational sector is where the states, observables and the Born weight live, not a second set of fields to couple to; a cross-sector dynamics would be a force between the sector of fields and the sector of states. What crosses the split is shared algebraic structure (the Lorentz group acting on both, the null cone read twice, the conjugations, the four conservation laws), not a force; an inserted coupling would carry an undetermined strength and would test the insertion, not the algebra.
 
 ## What the Article Does Not Claim
 

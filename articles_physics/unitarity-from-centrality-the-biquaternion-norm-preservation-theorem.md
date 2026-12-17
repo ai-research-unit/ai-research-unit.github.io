@@ -119,7 +119,7 @@ The Hermitian norm is the norm of the **algebra**, not directly the norm of a st
 
 | mathematical content | source article |
 |---|---|
-| the star, the Hermitian sector and the involution | [Subspaces and Decompositions of the Biquaternion Algebra](../articles_maths/subspaces-and-decompositions-of-the-biquaternion-algebra.html) |
+| the star, the Hermitian sector and the involution | [The Hermitian Subspace and the Anti-Hermitian Subspace](../articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html) |
 | the four forms and their inertias | [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) |
 | the unitary group of the algebra | [The Unitary Group of the Biquaternion Algebra](../articles_maths/the-unitary-group-of-the-biquaternion-algebra.html) |
 | Hermitian forms and unitary geometry | [Hermitian Forms and Unitary Geometry](../articles_maths/hermitian-forms-and-unitary-geometry.html) |

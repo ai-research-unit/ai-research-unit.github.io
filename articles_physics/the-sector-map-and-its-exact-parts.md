@@ -144,6 +144,12 @@ The Born weight is not the interval. The weight of an observable $\tilde A$ in a
 | a four-vector | an element, not a state |
 | a composition of two maps | requires a sign |
 
+### Why the Map Is Not a Dynamics
+
+A map that reverses the product cannot carry a statement about composition, and composition is what a dynamics is. The absence is structural and not a missing construction: the two sectors are different kinds of object, not two substances. The material sector is where the forces and the Lagrangian live — the connections live in the anti-Hermitian subspace, the fields are read at the material point, and the action integrates the four material coordinates; the informational sector is not a second set of fields to couple to but the sector of states, observables and the Born weight, and the second sector is not a second particle. A cross-sector dynamics would be a force between the sector of fields and the sector of states, and there is no such second thing to act on: there is one dynamics, in the material sector, and the informational sector enters it as the Hilbert-space structure of the states.
+
+What crosses the split is shared algebraic structure — identities of the one algebra, not couplings between two. The Lorentz group acts on both sectors; the null cone is one locus read twice, the light cone and the pure-state locus of the zero-divisor cone; the conjugations preserve both; and the doubled scalar part and the norm give four conservation laws, two per sector: energy and mass on the material side, normalisation and information on the informational one. None is a vertex and none has a coupling constant. An inserted sector-mixing coupling would be a new force with an undetermined strength, a dimensionless algebra fixing no scale, and so would test the insertion rather than the algebra.
+
 ## The Mirror and the Vacuum Energy
 
 **The question this ledger answers.** The three exact statements and the one that is not are a list of what $J$ preserves and what it costs, and one use of that list has been proposed and not tried: since the informational sector is the mirror image of the material one, does it act as a counterweight, and cancel or reinterpret the material sector's vacuum energy? The ledger answers it, and the answer is no. The reasons are the article's own rows.

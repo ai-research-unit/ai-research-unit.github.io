@@ -9,6 +9,8 @@
 
 **The question.** What exactly does the condensation do to $\mathrm{SU}(4)$, which generators does it remove from the spectrum, and what do those generators weigh once they are gone?
 
+**Where this sits in the recovery of the Standard Model.** The primordial model has one gauge group, $\mathrm{SU}(4)$, one coupling and one declaration, and it recovers the Standard Model below $M_{\mathrm{VR}}$ in two operations at one scale. This article states the first: the breaking $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, which gives the strong group and $B-L$ and eats the sextet (rank $3\to3$). The second is the arrival of $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ on the right index of the stage doublet $\Delta_R\in(\mathbf{4},\mathbf{1},\mathbf{2})$ at the same scale (rank $3\to5$), after which hypercharge $Y=T_{3R}+\tfrac12(B-L)$ leaves $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ of rank four in the interval, and the electroweak breaking at $v$ leaves rank three (rank chain $3\to5\to4\to3$). The rank lemma forbids a single breaking inside $\mathfrak{su}(4)$ from reaching the endpoint; it is not a denial that the one-$\mathrm{SU}(4)$ model gives the Standard Model.
+
 **The answer.**
 
 $$
@@ -260,7 +262,7 @@ $$
 \operatorname{rank}\mathfrak{su}(4)=3\ \longrightarrow\ \operatorname{rank}\mathfrak{u}(3)=3 .
 $$
 
-The breaking costs dimension and not rank. A condensate chooses a direction inside the maximal torus, so the torus survives; that is why the strong group plus one abelian factor is available as an endpoint and the block plus two weak factors is not. The second is a rank-five statement, and rank five is not reachable from rank three by any breaking at all — which is the content of the next two articles, and the reason the weak force cannot be a fragment of what breaks here.
+The breaking costs dimension and not rank. A condensate chooses a direction inside the maximal torus, so the torus survives; that is why the strong group plus one abelian factor is available as an endpoint and the block plus two weak factors is not. The second is a rank-five statement, and rank five is not reachable from rank three by any breaking at all — which is the content of the next two articles, and the reason the weak force is not a fragment of what breaks here: it arrives on the stage doublet's right index at the same scale, and that arrival is how the one-$\mathrm{SU}(4)$ model recovers the weak sector of the Standard Model.
 
 ## What Breaks and What Does Not
 
@@ -330,7 +332,7 @@ The six are eaten and heavy at once. Six real scalar components become longitudi
 
 **The nine survive exactly.** Eight gluons and $B'$, the centraliser of the vacuum, massless and untouched.
 
-The rank does not move. $3\to3$: the breaking costs dimension and not rank. That single line is why the weak force cannot come from here, and it is where the next article begins.
+The rank does not move. $3\to3$: the breaking costs dimension and not rank. That single line is why the weak pair is not debris of this breaking; the weak factors arrive at the same scale on the stage doublet's right index, which is where the next article begins — and that arrival is how the one-$\mathrm{SU}(4)$ model recovers the weak sector of the Standard Model.
 
 ## Summary of Notation
 

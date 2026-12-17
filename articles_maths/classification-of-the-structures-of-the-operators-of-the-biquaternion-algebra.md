@@ -370,7 +370,7 @@ of real dimension four each. The same holds for $R(\mathbb{B})$, with $R(\mathbb
 
 ### The Six-Subspace Analogue
 
-**Definition (the images of the six subspaces).** For each of the six remarkable subspaces $B_j$ of [Subspaces and Decompositions of the Biquaternion Algebra](subspaces-and-decompositions-of-the-biquaternion-algebra.html), put
+**Definition (the images of the six subspaces).** For each of the six remarkable subspaces $B_j$ of [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), put
 
 $$
 L(B_j)=\{L_{\tilde Q}:\tilde Q\in B_j\},\qquad R(B_j)=\{R_{\tilde Q}:\tilde Q\in B_j\}.

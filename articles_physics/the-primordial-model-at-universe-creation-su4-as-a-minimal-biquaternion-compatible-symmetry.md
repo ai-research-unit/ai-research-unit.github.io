@@ -11,6 +11,8 @@
 
 **What the article does.** It states the assumption; separates the three field carriers from the internal quartet; constructs the group from the carrier and the operator algebra; and states the content the group accepts. It cites the articles that prove the content counts and does not re-derive them.
 
+**What the companion works deliver.** The transition out of this phase is the vacuum restructuring at $M_{\mathrm{VR}}$, and it is the corpus's recovery of the Standard Model from this one-$\mathrm{SU}(4)$ model: the breaking $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ by $\Xi$, the arrival of $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ at the same scale on the right index of the stage doublet $\Delta_R$, hypercharge $Y=T_{3R}+\tfrac12(B-L)$ leaving the Standard Model in the interval, and the electroweak breaking at $v$ (rank chain $3\to5\to4\to3$). The primordial model of this article is the ultraviolet origin of the Standard Model, weak sector included; the rank lemma forbids only a single breaking inside $\mathfrak{su}(4)$ from reaching the endpoint, not the recovery.
+
 **Dependence on the corpus.** The content counts, the anomaly check, the scalar indices and the fermion classification are proved in the cited articles. This article is a framework note; it states those results and does not re-derive them. A reader who wants the article self-contained should read the four content articles in Further Reading first.
 
 ## The Primordial Phase

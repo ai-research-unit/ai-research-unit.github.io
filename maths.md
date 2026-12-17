@@ -6626,18 +6626,6 @@
 <a href="articles_maths/the-group-of-involutions-of-the-biquaternion-algebra.html">The Group of Involutions of the Biquaternion Algebra</a>
 <!-- The biquaternion algebra carries two conjugations. The quaternion conjugation ${}^{\natural}$ is $\mathbb{C}$-linear and changes the sign of the vector part. The Hermitian conjugation ${}^{*}$ is antilinear and conjugates the coefficients as well. Both are involutions, both reverse the order of a product, and they commute. The identity, the two maps and their composite therefore make a set of four that is closed under composition. That set is the Klein four-group $V_{4}\cong\mathbb{Z}_{2}\times\mathbb{Z}_{2}$. -->
 
-<a href="articles_maths/subspaces-and-decompositions-of-the-biquaternion-algebra.html">Subspaces and Decompositions of the Biquaternion Algebra</a>
-<!-- The biquaternion algebra $\mathbb{B}$ carries four conjugations, and each of them is an involution. Each one splits $\mathbb{B}$ into the elements it fixes and the elements it reverses, and the eight spaces so obtained reduce to six distinct subspaces, the remarkable subspaces of $\mathbb{B}$. Three of the four conjugations give decompositions distinct in the sense that no one reproduces another, and each of the three pairs two of the six: the halves have real dimensions $2+6$, $4+4$ and $4+4$. -->
-
-<a href="articles_maths/the-square-of-an-element-in-the-biquaternion-algebra.html">The Square of an Element in the Biquaternion Algebra</a>
-<!-- the square $\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$ in the coordinates of the element, with the complex length $B^2=Q_x^2+Q_y^2+Q_z^2$; its two parts, the scalar $Q_t^2-B^2$ and the vector $2Q_t\vec Q$; the central square; the vanishing square $Q_t=0$, $B^2=0$; the square equal to the element, $\tilde Q\in\{0,e_t\}$ or $Q_t=\tfrac12$, $B^2=-\tfrac14$; and the isotropic cone of real dimension four. No form is used. -->
-
-<a href="articles_maths/zero-divisors-and-invertibles-in-the-biquaternion-algebra.html">Zero Divisors and Invertibles in the Biquaternion Algebra</a>
-<!-- the annihilators of an element as the kernels of left and right multiplication; the explicit bases, of dimension 0 for a unit and 2 for a zero divisor; the two-sided annihilator as the common line $\mathbb{C}\tilde Q^{\natural}$; the zero divisors as the non-zero solutions of $Q_t^2+B_1^2=0$, split into the pure isotropic family and the non-pure family, with the cone of complex dimension 3; the closure under products; and the unit criterion, a trivial annihilator. No form is used. -->
-
-<a href="articles_maths/the-square-roots-of-a-general-element-in-the-biquaternion-algebra.html">The Square Roots of a General Element in the Biquaternion Algebra</a>
-<!-- This article solves the square-root problem in the biquaternion algebra $\mathbb{B}$: given $\tilde Q\in\mathbb{B}$, find every $\tilde{Ζ}\in\mathbb{B}$ with The method needs no Clifford algebra, no norm and no form. It is the same vector–scalar split that solves the three central cases $\tilde{Ζ}^2=-1,0,+1$ in *The Square Roots of One and the Idempotents of the Biquaternion Algebra* and *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*, carried one step further:… -->
-
 #### Matrix Representations
 
 <a href="articles_maths/families-of-matrix-representations.html">Families of Matrix Representations</a>
@@ -6646,19 +6634,74 @@
 <a href="articles_maths/m4c-axis-free-representation.html">$M_4(\mathbb{C})$ Axis-Free Representation</a>
 <!-- Let $\mathcal{F}$ be a basis of $\mathbb{B}$ in which all sixteen matrices of the four units are signed permutations. Then, after a relabelling of the indices, $$ f_t=\pm e_t,\qquad f_k=\pm e_{\sigma(k)}\quad(k=x,y,z),\qquad \sigma\in S_3 . $$ So such a basis is the axis-free basis up to a permutation of the three vector directions and a sign change of each basis element. -->
 
-<a href="articles_maths/m4c-pauli-representation.html">$M_4(\mathbb{C})$ Pauli Representation</a>
-<!-- The subject. The left and right regular matrices of a biquaternion, written in the Peirce frame that the root $\vec{Ζ}=i\vec e_z$ generates, and what that frame makes easy: the tensor display of the two matrices, the idempotents among the frame vectors, the pure swap that carries one matrix to the other, and the six subspaces as matrix conditions. The products, the coefficient matrix and the length are the subject of its companion, *$M_4(\mathbb{C})$ Pauli Representation : Operators*. -->
-
 <a href="articles_maths/m2c-pauli-representation.html">$M_2(\mathbb{C})$ Pauli Representation</a>
-<!-- *$M_4(\mathbb{C})$ Pauli Representation* writes the two regular matrices of an element in the standard Peirce frame and finds the same $2\times2$ block twice in each: The compression. Keeping the block and dropping the repetition gives the $2\times2$ model of the algebra itself. It is not a smaller regular representation: the regular matrices act on the four-dimensional algebra, while the $2\times2$ matrices act on one Peirce plane. The compression is the reading of each action on one plane, and it is exact because the two planes of a copy carry the same matrix. -->
+<!-- The $2\times2$ Pauli representation. The four Pauli matrices $\mathrm I_2,-i\sigma_1,-i\sigma_2,-i\sigma_3$ are the images of the four units $e_t,\vec e_x,\vec e_y,\vec e_z$, and the constatation is that they obey the multiplication table of the biquaternion algebra: the linear map so defined satisfies $\mathsf M_2(\tilde Q_1\tilde Q_2)=\mathsf M_2(\tilde Q_1)\mathsf M_2(\tilde Q_2)$, and since the four images are a basis of $M_2(\mathbb{C})$, it is an isomorphism $\mathbb{B}\cong M_2(\mathbb{C})$. The left and right actions, the stitch as the transpose, the trace $2Q_t$, the determinant $\langle\tilde Q\rangle_{\natural}$, the eigenvalues $Q_t\pm iB$, the spectral projectors, the adjugate and the four norms follow. -->
 
-#### The Idempotents, the Ideals and the Peirce Decomposition
+<a href="articles_maths/m4c-pauli-representation.html">$M_4(\mathbb{C})$ Pauli Representation</a>
+<!-- The $4\times4$ version of the Pauli representation: the left and right regular matrices of a biquaternion built from the $2\times2$ Pauli image $A=\mathsf M_2(\tilde Q)$ by the regular representation on the matrix-unit basis of $M_2(\mathbb{C})$. The left matrix is $L(\tilde Q)=\mathrm I_2\otimes A$ and the right matrix is $R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2$. The tensor display, the pure swap carrying one matrix to the other, the switch to the axis-free basis and the invariants follow. The products, the coefficient matrix and the length are the subject of its companion, *$M_4(\mathbb{C})$ Pauli Representation : Operators*. -->
+
+#### Subspaces of the Biquaternion Algebra
+
+<a href="articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>
+<!-- The Hermitian and anti-Hermitian subspaces of the biquaternion algebra, their complementary decomposition and the block intersections, with the particular matrix forms in the axis-free, compressed Pauli 2x2 and Pauli 4x4 representations. -->
+
+<a href="articles_maths/the-centre-subspace-and-the-vector-subspace.html">The Centre Subspace and the Vector Subspace</a>
+<!-- The centre and the vector subspace of the biquaternion algebra, the scalar-vector decomposition, the coordinate blocks and the intersection and sum tables, with the matrix forms in the three representations. -->
+
+<a href="articles_maths/the-quaternion-subspace-and-the-anti-quaternion-subspace.html">The Quaternion Subspace and the Anti-Quaternion Subspace</a>
+<!-- The quaternion and anti-quaternion subspaces of the biquaternion algebra, the real-imaginary decomposition, their coordinate blocks and intersections, and the matrix shapes in the three representations. -->
+
+#### Spectrality in the Biquaternion Algebra (first approach)
+
+<a href="articles_maths/the-discriminant-b-of-the-biquaternion-algebra.html">The Discriminant $B$ of the Biquaternion Algebra</a>
+<!-- The scalar $B$ whose square is $Q_x^2+Q_y^2+Q_z^2$, with its coordinate and vector forms, the identity $\vec Q^2=-B^2e_t$, the characteristic polynomial $X^2-2Q_tX+Q_t^2+B^2$ and its discriminant $-4B^2$, the eigenvalues $Q_t\pm iB$, the zero set and its parametrisation, the restrictions to the Hermitian and anti-Hermitian subspaces, and the readings in the Pauli representations. -->
+
+<a href="articles_maths/spectrally-regular-elements-in-the-biquaternion-algebra.html">Spectrally Regular Elements in the Biquaternion Algebra</a>
+<!-- The condition $B\neq0$, equivalently $Q_x^2+Q_y^2+Q_z^2\neq0$, with two distinct eigenvalues $Q_t\pm iB$, characteristic polynomial equal to the minimal polynomial, diagonalisable left multiplication, the two spectral projectors, the parametrisation $Q_te_t+B\vec\zeta$ with $\zeta_x^2+\zeta_y^2+\zeta_z^2=1$, the Hermitian and anti-Hermitian slices, and the matrix readings. -->
+
+<a href="articles_maths/spectrally-degenerate-elements-in-the-biquaternion-algebra.html">Spectrally Degenerate Elements in the Biquaternion Algebra</a>
+<!-- The condition $B=0$, equivalently $Q_x^2+Q_y^2+Q_z^2=0$, with the characteristic polynomial $(X-Q_t)^2$, the scalar line and the defective cone, the parametrisation of the isotropic cone, the minimal polynomial $X-Q_t$ or $(X-Q_t)^2$, the non-diagonalisable left multiplication off the scalar line, the Hermitian and anti-Hermitian slices, and the matrix readings. -->
+
+#### Invertibility in the Biquaternion Algebra (first approach)
+
+<a href="articles_maths/the-scalar-n-and-the-annihilators-in-the-biquaternion-algebra.html">The Scalar $N$ and the Annihilators in the Biquaternion Algebra</a>
+<!-- The scalar $N=Q_t^2+B^2=Q_t^2+Q_x^2+Q_y^2+Q_z^2$, its identity $\tilde Q\tilde Q^{\natural}=\tilde Q^{\natural}\tilde Q=Ne_t$, its multiplicativity and scaling, its zero cone, the right and left annihilators, their explicit bases in all cases, their dimensions $0$ or $2$, the two-sided annihilator, and the relation between the two one-sided annihilators. -->
+
+<a href="articles_maths/n-regular-elements-in-the-biquaternion-algebra.html">N-Regular Elements in the Biquaternion Algebra</a>
+<!-- The condition $N\neq0$, equivalently $Q_t^2+B^2\neq0$, with the invertibility criterion, the inverse $\tilde Q^{-1}=\tilde Q^{\natural}/N$, the group of invertibles, products and sums, the Hermitian and anti-Hermitian slices, and the readings in the matrix representations. -->
+
+<a href="articles_maths/n-degenerate-elements-in-the-biquaternion-algebra.html">N-Degenerate Elements in the Biquaternion Algebra</a>
+<!-- The condition $N=0$, equivalently $Q_t^2+B^2=0$, with the origin and the zero divisors, the pure and non-pure families, their parametrisations, annihilators, dimensions and products, the zero cone, the Hermitian and anti-Hermitian slices, and the matrix readings. -->
+
+#### Potency in the Biquaternion Algebra (first approach)
+
+<a href="articles_maths/nilpotent-elements-in-the-biquaternion-algebra.html">Nilpotent Elements in the Biquaternion Algebra</a>
+<!-- The nilpotent elements $\tilde Q^2=0$, characterised by $Q_t=0$ and $B^2=0$, equivalently $N=0$ and $B^2=0$; index two off the origin; parametrisation $r(\vec u+i\vec u_\perp)$ with real orthonormal $\vec u,\vec u_\perp$; the sole nilpotent in the Hermitian and anti-Hermitian subspaces is zero; annihilators, centraliser and products; and the three matrix representations, general and in the two subspaces. -->
+
+<a href="articles_maths/scaled-idempotent-elements-in-the-biquaternion-algebra.html">Scaled Idempotent Elements in the Biquaternion Algebra</a>
+<!-- The non-zero complex multiples of non-trivial idempotents, characterised by $N=0$ and $B^2\neq0$, equivalently $N=0$ and $Q_t\neq0$, with $\tilde Q^2=2Q_t\tilde Q$; normal form $Q_t(e_t+\vec w)$ with $\vec w^2=e_t$; parametrisation of $\vec w$ and its real components; Hermitian slice $q_t(e_t+i\vec u)$ and anti-Hermitian slice $r_t(i e_t+\vec u)$; normal form, eigenvalues, powers and annihilators; and the three matrix representations with their Hermitian and anti-Hermitian forms. -->
+
+<a href="articles_maths/scaled-unipotent-elements-in-the-biquaternion-algebra.html">Scaled Unipotent Elements in the Biquaternion Algebra</a>
+<!-- The non-zero complex multiples of unipotents, characterised by $N\neq0$ and $B^2=0$, equivalently $Q_t\neq0$ and $B^2=0$, with $\tilde Q=Q_t(e_t+n)$ and $n^2=0$; parametrisation $Q_te_t+r(\vec u+i\vec u_\perp)$; reduction to the scalar lines $q_te_t$ and $i r_te_t$ in the Hermitian and anti-Hermitian subspaces; eigenvalues, powers, inverse, centraliser and scalar-plus-square-zero shift; and the three matrix representations with their Hermitian and anti-Hermitian forms. -->
+
+<a href="articles_maths/apotent-elements-in-the-biquaternion-algebra.html">Apotent Elements in the Biquaternion Algebra</a>
+<!-- The elements with no potency, characterised by $N\neq0$ and $B^2\neq0$; the partition of the algebra into nilpotent, scaled idempotent, scaled unipotent and apotent classes by the vanishing of $N$ and $B^2$; coordinate, eigenvalue and root parametrisations with $\tilde Q=\lambda_+\Pi_++\lambda_-\Pi_-$; Hermitian slice $q_te_t+i q\vec u$ with $q_t\neq\pm q$ and anti-Hermitian slice $i r_te_t+r\vec u$ with $r_t\neq\pm r$; eigenvalues, powers, inverse, centraliser and products; and the three matrix representations with their Hermitian and anti-Hermitian forms. -->
+
+#### Squares and Square roots in the Biquaternion algebra
+
+<a href="articles_maths/the-square-of-an-element-in-the-biquaternion-algebra.html">The Square of an Element in the Biquaternion Algebra</a>
+<!-- the square $\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$ in the coordinates of the element, with the complex length $B^2=Q_x^2+Q_y^2+Q_z^2$; its two parts, the scalar $Q_t^2-B^2$ and the vector $2Q_t\vec Q$; the central square; the vanishing square $Q_t=0$, $B^2=0$; the square equal to the element, $\tilde Q\in\{0,e_t\}$ or $Q_t=\tfrac12$, $B^2=-\tfrac14$; and the isotropic cone of real dimension four. No form is used. -->
+
+<a href="articles_maths/the-square-roots-of-a-general-element-in-the-biquaternion-algebra.html">The Square Roots of a General Element in the Biquaternion Algebra</a>
+<!-- This article solves the square-root problem in the biquaternion algebra $\mathbb{B}$: given $\tilde Q\in\mathbb{B}$, find every $\tilde{Ζ}\in\mathbb{B}$ with The method needs no Clifford algebra, no norm and no form. It is the same vector–scalar split that solves the three central cases $\tilde{Ζ}^2=-1,0,+1$ in *The Square Roots of One and the Idempotents of the Biquaternion Algebra* and *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*, carried one step further:… -->
 
 <a href="articles_maths/the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html">The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</a>
 <!-- Of the four general products of *The Four General Products and Their Relations over the Biquaternion Algebra*, exactly one makes the underlying complex space of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ an associative unital $\mathbb{C}$-algebra; the algebra is *Introduction to the Algebra of Biquaternions*, and its multiplication is the general plain bilinear product of two biquaternions, $\tilde Q_1\tilde Q_2$, the product being the one of the algebra. That product is the one read throughout this article. -->
 
 <a href="articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html">The Square Roots of One and the Idempotents of the Biquaternion Algebra</a>
 <!-- The multiplication of the algebra $\mathbb{B}$ is the plain product $\tilde Q_1\tilde Q_2$ of *Introduction to the Algebra of Biquaternions*, and that product is the one read throughout this article. The article treats two subjects, and in this order. The first is the square roots of the central value $+1$, the elements $\tilde{Ζ}\in\mathbb{B}$ with -->
+
+#### The Idempotents, the Ideals and the Peirce Decomposition
 
 <a href="articles_maths/the-minimal-left-ideals-of-the-biquaternion-algebra.html">The Minimal Left Ideals of the Biquaternion Algebra</a>
 <!-- An idempotent $\tilde\Pi_{\mathrm{id}}$ cuts the algebra into $\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id}}\oplus\mathbb{B}(e_t-\tilde\Pi_{\mathrm{id}})$, and the two summands are left ideals. For the biquaternion algebra the idempotents come in a sphere of pairs, one pair for each unit real axis $\vec u$, and each of the two summands is as small as a left ideal can be: it contains no nonzero proper left subideal. -->
@@ -6674,6 +6717,9 @@
 
 <a href="articles_maths/worked-examples-of-the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html">Worked Examples of the Peirce Basis at a Root of One in the Biquaternion Algebra</a>
 <!-- The purpose. This article computes the Peirce basis of eleven roots of $+1$ and checks the result. Six roots are purely imaginary and five are non-Hermitian, and for each the two mixed units are written in full and the twenty-two conditions of §*The Checks* are evaluated. The two closed forms are *The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra*, §*The Basis at a Purely Imaginary Root* and §*The Basis at a Non-Hermitian Root*. This article is the computation that accompanies them. -->
+
+<a href="articles_maths/the-peirce-basis-at-the-direction-ez-and-the-pauli-matrix-representation.html">The Peirce Basis at the Direction $\vec e_z$ and the Pauli Matrix Representation</a>
+<!-- The worked example at the direction $\vec e_z$: the root $i\vec e_z$, the two idempotents, the standard pair of nilpotents, the four one-dimensional Peirce corners, the two minimal left ideals $S_\pm$, and the identification of the Peirce basis with the matrix-unit basis $(E_{11},E_{21},E_{12},E_{22})$. The regular matrices in this basis are $\mathrm I_2\otimes\mathsf M_2(\tilde Q)$ and $\mathsf M_2(\tilde Q)^{\mathsf T}\otimes\mathrm I_2$, the same four matrices as in *$M_4(\mathbb{C})$ Pauli Representation*; the change to the coefficient basis is the matrix $C_{\mathrm{mu}}$ and its inverse, and a worked element is carried through both. -->
 
 <a href="articles_maths/the-companion-nilpotents-of-the-biquaternion-algebra.html">The Companion Nilpotents of the Biquaternion Algebra</a>
 <!-- An idempotent $\tilde\Pi_{\mathrm{id}}$ cuts the algebra into four corners, and two of them are made of elements whose square is zero. For the biquaternion algebra at a unit real axis the two square-zero corners are one-dimensional, and the elements that span them are the companion nilpotents. They are the off-diagonal parts of a biquaternion written in the Peirce basis, they multiply the two idempotents into each other, and they carry the whole of the vector information that the idempotents do not carry. -->
@@ -6880,11 +6926,11 @@
 <a href="articles_maths/m4c-axis-free-representation-products-forms-norms.html">$M_4(\mathbb{C})$ Axis-Free Representation : Products, Forms and Norms</a>
 <!-- The subject. The matrix expression, in the axis-free frame, of every quantity of the algebra that involves two elements: the product, the symmetric and the antisymmetric part of a product, the four forms, the four norms, the trace and the determinant. -->
 
-<a href="articles_maths/m4c-pauli-representation-products-forms-norms.html">$M_4(\mathbb{C})$ Pauli Representation : Products, Forms and Norms</a>
-<!-- The subject. The matrix expression, in the Peirce frame, of every quantity of the algebra that involves two elements: the product, the symmetric and the antisymmetric part of a product, the four forms, the four norms, the trace and the determinant. -->
-
 <a href="articles_maths/m2c-pauli-representation-products-forms-norms.html">$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms</a>
 <!-- The subject. The matrix expression, at the element size, of every quantity of the algebra that involves two elements: the product, the symmetric and the antisymmetric part of a product, the four forms, the four norms, the trace and the determinant. -->
+
+<a href="articles_maths/m4c-pauli-representation-products-forms-norms.html">$M_4(\mathbb{C})$ Pauli Representation : Products, Forms and Norms</a>
+<!-- The subject. The matrix expression, at the $4\times4$ size, of every quantity of the algebra that involves two elements: the product, the symmetric and the antisymmetric part of a product, the four forms, the four norms, the trace and the determinant. -->
 
 #### The Structures of the Biquaternion Algebra
 
@@ -6975,11 +7021,11 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/m4c-axis-free-representation-operators.html">$M_4(\mathbb{C})$ Axis-Free Representation : Operators</a>
 <!-- The axis-free article computes the left matrix $L_{\mathrm{axf}}(\tilde Q)$ and the right matrix $R_{\mathrm{axf}}(\tilde Q_2)$ of a biquaternion, their product, their trace, their determinant and their values on the six subspaces. This article asks the operator question that follows: which endomorphisms of $\mathbb{B}$ arise from multiplication, what are their matrices in the axis-free basis, and how is the matrix algebra organised by the two-sided products? -->
 
-<a href="articles_maths/m4c-pauli-representation-operators.html">$M_4(\mathbb{C})$ Pauli Representation : Operators</a>
-<!-- In the Peirce frame every matrix unit is a single product: $$ \ell(E_{ij})=1,\qquad 1\le i,j\le4 . $$ The worked case §*$E_{11}$ as a Worked Case*, above, is therefore typical, and the sixteen units are the shortest matrices of their size class rather than the longest. -->
-
 <a href="articles_maths/m2c-pauli-representation-operators.html">$M_2(\mathbb{C})$ Pauli Representation : Operators</a>
-<!-- The $M_2(\mathbb{C})$ Pauli Representation article compresses the two regular matrices of an element to one block: $L(\tilde Q)=\mathrm I_2\otimes A$ compresses to $A$, and $R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2$ compresses to $A^{\mathsf T}$. The compression says what one block of each regular matrix is. This article asks the question that follows: on the compressed side, which maps of $M_2(\mathbb{C})$ arise from multiplication, and how many $2\times2$ matrices does each need? -->
+<!-- On the $2\times2$ side, which maps of $M_2(\mathbb{C})$ arise from multiplication, and how many $2\times2$ matrices does each need? The pair description of the operators on the algebra, the one-matrix and pair descriptions, and the Kronecker display. -->
+
+<a href="articles_maths/m4c-pauli-representation-operators.html">$M_4(\mathbb{C})$ Pauli Representation : Operators</a>
+<!-- The left and right matrices are the $4\times4$ regular matrices built from the $2\times2$ Pauli image; this article asks which endomorphisms of $\mathbb{B}$ arise from multiplication, writes the sixteen words in the matrix-unit basis, and reads the coefficient matrix and the length. -->
 
 <a href="articles_maths/the-gamma-matrices-five-operators-two-displays-and-one-direction.html">The Gamma Matrices: Five Operators, Two Displays, and One Direction</a>
 <!-- The corpus writes the Dirac gamma matrices in the physics pages and in the Clifford pages of the maths category, and it writes them in two different arrays. It never collected them in one place, and the two pages that own them state opposite-sounding things about them: one calls the fifth an operator fixed by the other four, the other calls the set of five a frame tied to a labelling of the three spatial units. Both sentences are true, and the gap between them is the subject of this article. -->

@@ -48,7 +48,7 @@ $1+6+9=16$. The generator count of the same three blocks is $1+6+8=15$, because 
 
 Why the cells are counted at all. The cell count says how many amplitudes a generator moves: two for an off-diagonal array, none for a diagonal one. The mass articles say "one entry per plane" and the classification says "one name in every cell", and both are statements about cells.
 
-The identity of this register. $16=1+15$: sixteen cells, one trace, fifteen generators. That single line replaces the old $24=16+4+4$, and the four that is missing twice is the two weak factors that are not in the model.
+The identity of this register. $16=1+15$: sixteen cells, one trace, fifteen generators. That single line replaces the old $24=16+4+4$, and the four that is missing twice is the two weak factors that are not in the fifteen above $M_{\mathrm{VR}}$: they arrive at $M_{\mathrm{VR}}$ on the stage doublet's right index, which is how the primordial $\mathrm{SU}(4)$ model recovers the weak sector of the Standard Model.
 
 ## The Pair and the Plane: Six Geometric Pairs, Twelve Arrays
 

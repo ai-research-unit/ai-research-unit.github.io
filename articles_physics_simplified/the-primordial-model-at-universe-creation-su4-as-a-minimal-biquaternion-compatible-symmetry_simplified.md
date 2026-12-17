@@ -7,6 +7,8 @@
 
 **Status.** The model is a premise, not a derivation of nature. The hypothesis is that nature uses this structure; if it does, the model describes that phase. The article constructs the group from the copy and the operator algebra; it does not prove the hypothesis, that $\mathrm{SU}(4)$ is the unique group of nature, or that the coefficients are fixed. *Probably* belongs to the premise: the model is the most economical fill the construction suggests. The group is fixed by three conditions.
 
+**What the companion works deliver.** The transition out of this phase is the vacuum restructuring at $M_{\mathrm{VR}}$, and it is the corpus's recovery of the Standard Model from this one-$\mathrm{SU}(4)$ model: the breaking gives $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, the weak pair $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ arrives at $M_{\mathrm{VR}}$ on the stage doublet's right index, hypercharge $Y=T_{3R}+\tfrac12(B-L)$ leaves the Standard Model in the interval, and the electroweak breaking at $v$ leaves rank three (rank chain $3\to5\to4\to3$). The primordial model is the ultraviolet origin of the Standard Model, weak sector included.
+
 ## 1. The assumption
 
 The model describes an unbroken primordial phase. The title's *universe creation* names that phase, not an event this article computes. Read on the standard cosmological clock, the phase is over in a fraction of a second after the Big Bang; *The Duration of the Primordial Phase* puts its clock at $4.29\times10^{25}$ Planck times, or $5.8\times10^{-18}$ s, conditional on a bath and radiation domination. The assumption has four parts:

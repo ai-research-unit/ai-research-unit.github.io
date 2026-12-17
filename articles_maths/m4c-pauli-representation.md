@@ -2,15 +2,23 @@
 
 ## Introduction
 
-**The subject.** The left and right regular matrices of a biquaternion, written in the Peirce frame that the root $\vec{Ζ}=i\vec e_z$ generates, and what that frame makes easy: the tensor display of the two matrices, the idempotents among the frame vectors, the pure swap that carries one matrix to the other, and the six subspaces as matrix conditions. The products, the coefficient matrix and the length are the subject of its companion, *$M_4(\mathbb{C})$ Pauli Representation : Operators*.
-
-**The method.** One element generates the frame. The root is a vector whose square is the unit, $\vec{Ζ}^2=e_t$; its two spectral halves $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$ are idempotents, and the two mixed units $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec e_x\pm\vec e_y)$ fill the off-diagonal slots of the Peirce decomposition. The frame is
+**The subject.** The $4\times4$ Pauli representation of a biquaternion: the left and right regular matrices built from the $2\times2$ Pauli image $\mathsf M_2(\tilde Q)$ by the regular representation of $M_2(\mathbb{C})$ on its matrix-unit basis. The left matrix is
 $$
-\mathcal{P}=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-}),
+L(\tilde Q)=\mathrm I_2\otimes\mathsf M_2(\tilde Q),
 $$
-and the root is the only choice made in the article: the frame, the four coordinates, the $2\times2$ block and both matrices follow from it. §*The Root and the Peirce Frame* performs the construction.
+and the right matrix is
+$$
+R(\tilde Q)=\mathsf M_2(\tilde Q)^{\mathsf T}\otimes\mathrm I_2.
+$$
+The tensor display, the pure swap that carries one matrix to the other, the switch to the axis-free basis and the invariants are read in this article on the matrix-unit basis alone. The products, the coefficient matrix and the length are the subject of its companion, *$M_4(\mathbb{C})$ Pauli Representation : Operators*.
 
-**The order of the article.** The frame is built first, from a root and the multiplication table (§*The Root and the Peirce Frame*). The left family is then read by columns (§*The Left Family*), the right family by the same construction on the other side (§*The Right Family*), and the matrix that carries one to the other is a swap of two tensor slots (§*The Stitch Between the Two Families*). Every other frame is a conjugate of this one (§*Every Frame Is a Conjugate of This One*), and the conjugation that reaches the axis-free frame is computed in full, one entry at a time, in §*The Switch to the Axis-Free Matrices*: the two matrices $C_{\Pi}$ and $C_{\Pi}^{-1}$, their four columns, the two $2\times2$ blocks they split into, the recipe $L=C_{\Pi}^{-1}L_{\mathrm{axf}}C_{\Pi}$ and a worked element shown in both frames. The properties of this frame are listed next, and the roots that produce such frames are counted (§*What the Peirce Frame Makes Simple*, §*Which Roots Give a Peirce Frame*). The product, the trace, the determinant and the six subspaces follow (§*The Product*, §*The Trace*, §*The Determinant*, §*The Six Subspaces*), and the comparison with the coefficient basis and with a generic frame closes the article (§*The Comparison Table*).
+**The method.** The $2\times2$ Pauli map $\mathsf M_2:\mathbb{B}\to M_2(\mathbb{C})$ is an isomorphism (§*The Definition and the Constatation* of *$M_2(\mathbb{C})$ Pauli Representation*). Take the matrix-unit basis
+$$
+\mathcal{E}=(E_{11},E_{21},E_{12},E_{22})
+$$
+of $M_2(\mathbb{C})$. Left multiplication by $A=\mathsf M_2(\tilde Q)$ on this basis is the block diagonal matrix $\mathrm I_2\otimes A$, and right multiplication is $A^{\mathsf T}\otimes\mathrm I_2$; pulling the basis back to $\mathbb{B}$ gives the two regular matrices of this article. Nothing else is chosen.
+
+**The order of the article.** The matrix-unit basis and its preimage in $\mathbb{B}$ are fixed first (§*The Matrix-Unit Basis*). The left family is read by columns (§*The Left Family*), the right family by the same construction on the other side (§*The Right Family*), and the matrix that carries one to the other is a swap of two tensor slots (§*The Stitch Between the Two Families*). A general change of basis is a conjugation (§*Every Frame Is a Conjugate of This One*), and the conjugation that reaches the axis-free basis is computed in full in §*The Switch to the Axis-Free Matrices*: the two matrices $C_{\mathrm{mu}}$ and $C_{\mathrm{mu}}^{-1}$, their four columns, the two $2\times2$ blocks they split into, the recipe and a worked element shown in both bases. The properties of the display are listed next (§*What the Matrix-Unit Basis Makes Simple*), and the product, the trace and the determinant follow (§*The Product*, §*The Trace*, §*The Determinant*). The comparison with the coefficient basis closes the article.
 
 **The algebra.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$, with $\vec e_k^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$, $\vec e_y\vec e_z=\vec e_x$, $\vec e_z\vec e_x=\vec e_y$; the central scalar imaginary is $i$. Write $Q_\mu=q_\mu+iq'_\mu$ with $q_\mu,q'_\mu\in\mathbb{R}$, and put $B^2=Q_x^2+Q_y^2+Q_z^2$ and $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2=Q_t^2+Q_x^2+Q_y^2+Q_z^2$.
 
@@ -24,110 +32,61 @@ are the Pauli matrices, and the $2\times2$ image is written in them,
 $$
 \mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i\bigl(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3\bigr),
 $$
-so that $\mathsf M_2(\vec e_k)=-i\sigma_k$. The representation is called Pauli because its block is the Pauli combination of the element; the $4\times4$ matrices are the two Kronecker products of that block with $\mathrm I_2$, read in the Peirce frame.
+so that $\mathsf M_2(\vec e_k)=-i\sigma_k$. The representation is called Pauli because its block is the Pauli combination of the element; the $4\times4$ matrices are the two Kronecker products of that block with $\mathrm I_2$.
 
 **The result in one line.** The left matrix is the $2\times2$ image taken twice, $L(\tilde Q)=\mathrm I_2\otimes\mathsf M_2(\tilde Q)$; the right matrix is the transposed image taken twice, $R(\tilde Q)=\mathsf M_2(\tilde Q)^{\mathsf T}\otimes\mathrm I_2$. The product is multiplicative on the left and anti-multiplicative on the right. The trace is $4Q_t$. The determinant is $\langle\tilde Q\rangle_{\natural}^2=(Q_t^2+B^2)^2$. The eigenvalues are $Q_t\pm iB$, each twice.
 
 **The two copies.** The left copy is $\mathbb{B}_L=\rho_L(\mathbb{B})$, the right copy is $\mathbb{B}_R=\rho_R(\mathbb{B})$, and both are four-dimensional subalgebras of the ambient $M_4(\mathbb{C})=\operatorname{End}_{\mathbb{C}}(\mathbb{B})$. The left multiplication is $\rho_L(\tilde Q)(\tilde X)=\tilde Q\tilde X$; the right multiplication is $\rho_R(\tilde Q)(\tilde X)=\tilde X\tilde Q$.
 
-**What this article leaves out.** The sixteen products $L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu}$ are a basis of the whole algebra $M_4(\mathbb{C})$, not only of the two copies, so every endomorphism has a coefficient matrix $c(M)$ in that basis and a length $\ell(M)=\operatorname{rank}c(M)$, the least number of products summing to it. That chain is the subject of the companion article *$M_4(\mathbb{C})$ Pauli Representation : Operators*, together with the congruence that makes the length survive a change of element basis. This article stops at the two families and at the algebra they generate.
+**What this article leaves out.** The sixteen products $L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu}$ are a basis of the whole algebra $M_4(\mathbb{C})$, not only of the two copies, so every endomorphism has a coefficient matrix $c(M)$ in that basis and a length $\ell(M)=\operatorname{rank}c(M)$. That chain is the subject of the companion article *$M_4(\mathbb{C})$ Pauli Representation : Operators*. This article stops at the two families and at the algebra they generate.
 
-**Boundaries.** The algebra, the multiplication table and the four conjugations are *Introduction to the Algebra of Biquaternions* and *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*. The idempotents and the Peirce decomposition are *Peirce Decompositions of the Biquaternion Algebra* and *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*. The general theory of the two families, of the stitch and of the change of frame is *Families of Matrix Representations*; this article is one instance of it, worked out in full, and the frame below is the canonical frame of *Matrix Representations Conventions*, §*The Matrix Models*. The six subspaces are defined and decomposed in *Subspaces and Decompositions of the Biquaternion Algebra*; this article reads their images in the Peirce frame. The same element in the coefficient basis is *$M_4(\mathbb{C})$ Axis-Free Representation*, and at the element size the block is *$M_2(\mathbb{C})$ Pauli Representation*.
+**Boundaries.** The algebra, the multiplication table and the four conjugations are *Introduction to the Algebra of Biquaternions* and *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*. The general theory of the two families, of the stitch and of the change of frame is *Families of Matrix Representations*; this article is one instance of it, worked out in full. The same element in the coefficient basis is *$M_4(\mathbb{C})$ Axis-Free Representation*, and at the element size the block is *$M_2(\mathbb{C})$ Pauli Representation*.
 
-## The Root and the Peirce Frame
+## The Matrix-Unit Basis
 
-**The root.** The element
+**The matrix units.** In $M_2(\mathbb{C})$ take the four matrix units in the order
 $$
-\vec{Ζ}=i\vec e_z
-$$
-is a vector, not a scalar: it lies in the vector subspace $\mathbb{B}_{V}$. Its square is the unit,
-$$
-\vec{Ζ}^2=i^2\vec e_z^2=(-1)(-e_t)=e_t,
-$$
-so it is a pure square root of $e_t$. It is one of the three coordinate directions, with either sign: $\pm i\vec e_x$, $\pm i\vec e_y$, $\pm i\vec e_z$. The standard frame uses the $z$ root. The root is not central, and the choice of $z$ is a genuine choice of direction. Everything in this article is generated by it.
-
-**The idempotents.** Put
-$$
-\tilde\Pi_{\mathrm{id},\pm}=\frac{e_t\pm\vec{Ζ}}{2}=\frac12(e_t\pm i\vec e_z).
-$$
-Then
-$$
-\tilde\Pi_{\mathrm{id},+}^2=\frac14(e_t+2\vec{Ζ}+\vec{Ζ}^2)=\frac14(2e_t+2\vec{Ζ})=\tilde\Pi_{\mathrm{id},+},
-$$
-and the same computation with $-\vec{Ζ}$ gives $\tilde\Pi_{\mathrm{id},-}^2=\tilde\Pi_{\mathrm{id},-}$. The two are orthogonal,
-$$
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\frac14(e_t-\vec{Ζ}^2)=0,
-$$
-and they sum to the unit and differ by the root:
-$$
-\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t,\qquad
-\tilde\Pi_{\mathrm{id},+}-\tilde\Pi_{\mathrm{id},-}=\vec{Ζ} .
-$$
-Each is a non-central idempotent, and the pair is the standard pair of the matrix model.
-
-**Why the root produces the frame.** An idempotent of the form $(e_t+\vec{Ζ})/2$ with $\vec{Ζ}^2=e_t$ is determined by its root. The two idempotents are the two spectral projections of the root, and the root is recovered as their difference. The construction uses only the multiplication table and the choice of the square root; it uses no coordinates beyond that choice. The direction of the root is the only asymmetry in the frame.
-
-**The frame.** The standard Peirce frame is the ordered basis
-$$
-\mathcal{P}=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-}),
+\mathcal{E}=(E_{11},E_{21},E_{12},E_{22}),
 \qquad
-\vec\Pi_{\mathrm{nil},\pm}=\frac12(i\vec e_x\pm\vec e_y).
+E_{ij}=e_i e_j^{\mathsf T},
 $$
-The order is the one fixed above, and it is the order used for every matrix in this article. The frame is the canonical frame of *Matrix Representations Conventions*, §*The Matrix Models*, where the two displays $L=\mathrm I_2\otimes\mathsf M_2$ and $R=\mathsf M_2^{\mathsf T}\otimes\mathrm I_2$ are quoted; §*The Left Family* and §*The Right Family* derive them here from the frame.
+where $(e_1,e_2)$ is the standard basis of $\mathbb{C}^2$. In this order the matrix of left multiplication by $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ and the matrix of right multiplication by $A$ are displayed in §*The Left Family* and §*The Right Family* below.
 
-**The name.** The frame is called Peirce because it is adapted to the two-sided Peirce decomposition of the algebra by the pair $(\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-})$: each frame vector lies in one of the four components $\tilde\Pi_{\mathrm{id},\pm}\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$, the two off-diagonal components are complex lines, and the frame takes one vector from each. A coordinate in this frame is a component of the decomposition, and the four components are the four entries of the $2\times2$ block of §*The Left Family*. The word Peirce names the frame; the word Pauli names the block.
+**The preimage basis.** Pull the four matrix units back through the isomorphism $\mathsf M_2$. The four elements of $\mathbb{B}$ are
+$$
+F_1=\mathsf M_2^{-1}(E_{11})=\tfrac12(e_t+i\vec e_z),\qquad
+F_2=\mathsf M_2^{-1}(E_{21})=\tfrac12(i\vec e_x+\vec e_y),
+$$
+$$
+F_3=\mathsf M_2^{-1}(E_{12})=\tfrac12(i\vec e_x-\vec e_y),\qquad
+F_4=\mathsf M_2^{-1}(E_{22})=\tfrac12(e_t-i\vec e_z).
+$$
+They form a $\mathbb C$-basis of $\mathbb{B}$, and $\mathcal{F}=(F_1,F_2,F_3,F_4)$ is the basis in which the left and right regular matrices are written. Since $\mathsf M_2$ is an algebra isomorphism, the multiplication of the $F_\mu$ is the multiplication of the matrix units, and no other property of these four elements is used in this article.
 
-**The multiplication table.** The four basis elements multiply as
+**The coordinates.** An element written in the basis $\mathcal{F}$ is
 $$
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+},\qquad
-\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-},\qquad
-\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0,
+\tilde Q=P_+F_1+X_+F_2+X_-F_3+P_-F_4,
 $$
-and
+and its image is
 $$
-\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},-},\qquad
-\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},+}=\vec\Pi_{\mathrm{nil},+},\qquad
-\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},-}=0,
+\mathsf M_2(\tilde Q)=
+\begin{pmatrix}P_+&X_-\\X_+&P_-\end{pmatrix}.
 $$
+Comparing with the Pauli display gives
 $$
-\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-},\qquad
-\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+},\qquad
-\vec\Pi_{\mathrm{nil},+}^2=\vec\Pi_{\mathrm{nil},-}^2=0,
+P_+=Q_t-iQ_z,\quad X_+=-iQ_x+Q_y,\quad X_-=-iQ_x-Q_y,\quad P_-=Q_t+iQ_z .
 $$
-and
-$$
-\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},+},\qquad
-\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-},\qquad
-\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},-}=\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},+}=0 .
-$$
-The two mixed units are nilpotent, and each pair multiplies to one of the idempotents. No coefficient and no imaginary unit appears in the table: it is the Peirce table of the standard pair, in the order above, and it is the only input of the two families below.
-
-**The coordinates.** An element written in the frame is
-$$
-\tilde Q=P_+\tilde\Pi_{\mathrm{id},+}+X_{+}\vec\Pi_{\mathrm{nil},+}+X_{-}\vec\Pi_{\mathrm{nil},-}+P_{-}\tilde\Pi_{\mathrm{id},-},
-\qquad P_\pm,X_\pm\in\mathbb{C}.
-$$
-The four Peirce coordinates are the entries of the $2\times2$ image,
-$$
-A=\begin{pmatrix}P_+&X_-\\X_+&P_-\end{pmatrix},
-\qquad
-P_+=Q_t-iQ_z,\quad
-X_+=-iQ_x+Q_y,\quad
-X_-=-iQ_x-Q_y,\quad
-P_-=Q_t+iQ_z,
-$$
-so the change from the coefficients $Q_\mu$ to the Peirce coordinates is the linear map displayed in §*The Switch to the Axis-Free Matrices*.
 
 ## The Left Family
 
-**The operator.** The matrix $L(\tilde Q)$ is the matrix of $\rho_L(\tilde Q)$ in the frame $\mathcal{P}$. The map $\rho_L$ is injective and multiplicative, so its image is the four-dimensional subalgebra $\mathbb{B}_L\subset M_4(\mathbb{C})$, and the four matrices $L_{\mathrm{pau},e_\mu}$ are a basis of it.
+**The operator.** The matrix $L(\tilde Q)$ is the matrix of $\rho_L(\tilde Q)(\tilde X)=\tilde Q\tilde X$ in the basis $\mathcal{F}$, or equivalently in the matrix-unit basis of $M_2(\mathbb{C})$. The map $\rho_L$ is injective and multiplicative, so its image is the four-dimensional subalgebra $\mathbb{B}_L\subset M_4(\mathbb{C})$, and the four matrices $L_{\mathrm{pau},e_\mu}$ are a basis of it.
 
-**The definition.** The $\nu$-th column of the left matrix is the coordinate column of the product of $\tilde Q$ with the $\nu$-th frame vector:
+**The definition.** The $\nu$-th column of the left matrix is the coordinate column of the product of $\tilde Q$ with the $\nu$-th basis vector:
 $$
-L(\tilde Q)_{\mu\nu}=\bigl[\tilde Qf_\nu\bigr]_{\mu},\qquad
-L(\tilde Q)=\bigl(\bigl[\tilde Q\tilde\Pi_{\mathrm{id},+}\bigr]\;\bigl[\tilde Q\vec\Pi_{\mathrm{nil},+}\bigr]\;\bigl[\tilde Q\vec\Pi_{\mathrm{nil},-}\bigr]\;\bigl[\tilde Q\tilde\Pi_{\mathrm{id},-}\bigr]\bigr).
+L(\tilde Q)_{\mu\nu}=\bigl[\tilde QF_\nu\bigr]_\mu,\qquad
+L(\tilde Q)=\bigl(\bigl[\tilde QF_1\bigr]\;\bigl[\tilde QF_2\bigr]\;\bigl[\tilde QF_3\bigr]\;\bigl[\tilde QF_4\bigr]\bigr).
 $$
-This is the definition of §*The Two Sides* of *Families of Matrix Representations*, read in the frame $\mathcal{P}$. Only the multiplication table of §*The Root and the Peirce Frame* enters, and no further choice is made.
+In the matrix-unit basis of $M_2(\mathbb{C})$ this is left multiplication by $A=\mathsf M_2(\tilde Q)$.
 
 **The display.** Write
 $$
@@ -142,7 +101,14 @@ Q_t-iQ_z&-iQ_x-Q_y\\
 -iQ_x+Q_y&Q_t+iQ_z
 \end{pmatrix}.
 $$
-Then
+For the basis $\mathcal{E}$ of §*The Matrix-Unit Basis*,
+$$
+A E_{11}=aE_{11}+cE_{21},\qquad
+A E_{21}=bE_{11}+dE_{21},\qquad
+A E_{12}=aE_{12}+cE_{22},\qquad
+A E_{22}=bE_{12}+dE_{22},
+$$
+so the four columns give
 $$
 L_{\mathrm{pau}}(\tilde Q)=\mathrm I_2\otimes A=
 \begin{pmatrix}
@@ -152,9 +118,9 @@ c&d&0&0\\
 0&0&c&d
 \end{pmatrix}.
 $$
-The matrix is block diagonal with two equal blocks. The first block acts on the pair $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ and the second on the pair $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$. One block on its own is §*The Left and Right Matrices* of *$M_2(\mathbb{C})$ Pauli Representation*, which continues this article at the element size. The sum of the first and fourth columns is the coordinate column of $\tilde Q$ in the Peirce frame, $(a,c,b,d)^{\mathsf T}$; neither column alone recovers the element.
+The matrix is block diagonal with two equal blocks, because left multiplication by $A$ acts identically on the two rows of $M_2(\mathbb{C})$. One block on its own is §*The Left and Right Matrices* of *$M_2(\mathbb{C})$ Pauli Representation*. The sum of the first and fourth columns is the coordinate column $(a,c,b,d)^{\mathsf T}$ of $\tilde Q$ in the basis $\mathcal{F}$; neither column alone recovers the element.
 
-**Why the block repeats.** The left action preserves the splitting $\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{B}\tilde\Pi_{\mathrm{id},-}$, because $\tilde Q\tilde X\tilde\Pi_{\mathrm{id},+}=\tilde Q(\tilde X\tilde\Pi_{\mathrm{id},+})$ stays in the first summand and likewise for the second. Each summand has complex dimension two, and on each the action is the same block $A$, written in the pairs $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ and $(\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$. The two blocks are therefore equal, and their equality is the statement $L(\tilde Q)=\mathrm I_2\otimes\mathsf M_2(\tilde Q)$.
+**Why the block repeats.** In the basis $\mathcal{E}$ the space $M_2(\mathbb{C})$ splits into the two column planes $M_2(\mathbb{C})E_{11}\oplus M_2(\mathbb{C})E_{21}$ and $M_2(\mathbb{C})E_{12}\oplus M_2(\mathbb{C})E_{22}$, and left multiplication preserves each because it preserves both rows. Each plane has complex dimension two, and on each the action is the same block $A$, written in the pairs $(E_{11},E_{21})$ and $(E_{12},E_{22})$. The two blocks are therefore equal, and their equality is the statement $L(\tilde Q)=\mathrm I_2\otimes\mathsf M_2(\tilde Q)$.
 
 **The four left matrices.** The four matrices are the images of the invertibles under the left matrix map,
 $$
@@ -201,14 +167,21 @@ A sum of basis matrices need not be invertible: $L_{\mathrm{pau},\vec e_x}+R_{\m
 
 ## The Right Family
 
-**The definition.** The $\nu$-th column of the right matrix is the coordinate column of the product of the $\nu$-th frame vector with $\tilde Q$, the element on the other side:
+**The definition.** The $\nu$-th column of the right matrix is the coordinate column of the product of the $\nu$-th basis vector with $\tilde Q$, the element on the other side:
 $$
-R(\tilde Q)_{\mu\nu}=\bigl[f_\nu\tilde Q\bigr]_{\mu},\qquad
-R(\tilde Q)=\bigl(\bigl[\tilde\Pi_{\mathrm{id},+}\tilde Q\bigr]\;\bigl[\vec\Pi_{\mathrm{nil},+}\tilde Q\bigr]\;\bigl[\vec\Pi_{\mathrm{nil},-}\tilde Q\bigr]\;\bigl[\tilde\Pi_{\mathrm{id},-}\tilde Q\bigr]\bigr).
+R(\tilde Q)_{\mu\nu}=\bigl[F_\nu\tilde Q\bigr]_\mu,\qquad
+R(\tilde Q)=\bigl(\bigl[F_1\tilde Q\bigr]\;\bigl[F_2\tilde Q\bigr]\;\bigl[F_3\tilde Q\bigr]\;\bigl[F_4\tilde Q\bigr]\bigr).
 $$
-The construction is the same as the left one with the order of the two factors exchanged, and it uses the same table. The map $\rho_R$ is injective, and its image $\mathbb{B}_R$ is a four-dimensional subalgebra of $M_4(\mathbb{C})$.
+The construction is the same as the left one with the order of the two factors exchanged, and it uses the same basis. The map $\rho_R$ is injective, and its image $\mathbb{B}_R$ is a four-dimensional subalgebra of $M_4(\mathbb{C})$.
 
-**The display.** In the same frame, with $A=\mathsf M_2(\tilde Q)$ and its entries $a,b,c,d$ as in §*The Left Family*,
+**The display.** In the matrix-unit basis, right multiplication by $A$ is read from
+$$
+E_{11}A=aE_{11}+bE_{12},\qquad
+E_{21}A=aE_{21}+bE_{22},\qquad
+E_{12}A=cE_{11}+dE_{12},\qquad
+E_{22}A=cE_{21}+dE_{22},
+$$
+so
 $$
 R_{\mathrm{pau}}(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2=
 \begin{pmatrix}
@@ -218,7 +191,7 @@ b&0&d&0\\
 0&b&0&d
 \end{pmatrix}.
 $$
-The transpose is what makes the right action land on the first tensor factor: the block is transposed because its column index now names the frame vector on the left of the element. The right matrix is anti-multiplicative, and it commutes with the left matrix:
+The transpose is what makes the right action land on the first tensor factor: the block is transposed because its column index now names the basis vector on the left of the element. The right matrix is anti-multiplicative, and it commutes with the left matrix:
 $$
 R(\tilde Q_1\tilde Q_2)=R(\tilde Q_2)R(\tilde Q_1),\qquad
 L(\tilde Q_1)R(\tilde Q_2)=R(\tilde Q_2)L(\tilde Q_1).
@@ -282,7 +255,7 @@ $$
 \qquad
 \mathsf P^2=\mathrm I_4 .
 $$
-The matrix is symmetric, and it is the exchange of the second and third coordinates of the frame.
+The matrix is symmetric, and it is the exchange of the second and third coordinates of the basis.
 
 **The stitch.** The right matrix is obtained from the left by transposition and the swap:
 $$
@@ -328,11 +301,11 @@ $$
 $$
 since neither transposition nor conjugation by a fixed matrix changes them.
 
-**No signs in this stitch.** The axis-free basis stitch carries the sign matrix $D=\operatorname{diag}(1,-1,-1,-1)$ on both sides. In the Peirce frame the signs are absorbed into the frame vectors, and the stitch is a pure swap. The two stitches describe the same exchange of the left and right copies in two frames.
+**No signs in this stitch.** The axis-free basis stitch carries the sign matrix $D=\operatorname{diag}(1,-1,-1,-1)$ on both sides. In the matrix-unit basis the signs are absorbed into the basis vectors, and the stitch is a pure swap. The two stitches describe the same exchange of the left and right copies in two bases.
 
 ### The Transpose Is Not the Conjugation
 
-**The dictionary.** In the Peirce frame the transpose is not the quaternion conjugation. With the Pauli matrix $\sigma_2$ and
+**The dictionary.** In the matrix-unit basis the transpose is not the quaternion conjugation. With the Pauli matrix $\sigma_2$ and
 $$
 C_L=\mathrm I_2\otimes\sigma_2,\qquad
 C_R=\sigma_2\otimes\mathrm I_2,
@@ -351,56 +324,56 @@ with $\tilde Q^{*}=\bar Q_te_t-\overline{\vec Q}$ the Hermitian conjugation of *
 
 **Why the two matrices differ.** The transpose acts on the tensor factor that carries the element: $C_L$ acts on the second factor, where $A$ sits in $L$, and $C_R$ acts on the first, where $A^{\mathsf T}$ sits in $R$. The conjugation $\natural$ is the transpose composed with the two copies of $\sigma_2$ in that factor, which is why a transposition costs a sign change of the vector part and nothing else.
 
-**Why the adjoint is the conjugate transpose.** The adjoint identities hold for the Hermitian form $\langle X,Y\rangle_*=\operatorname{Sc}(XY^{*})$ because the four frame vectors are orthogonal and have the same norm,
+**Why the adjoint is the conjugate transpose.** The adjoint identities hold for the Hermitian form $\langle X,Y\rangle_*=\operatorname{Sc}(XY^{*})$ because the four basis vectors are orthogonal and have the same norm,
 $$
-\langle\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},+}\rangle_*=\langle\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},+}\rangle_*
-=\langle\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},-}\rangle_*=\langle\tilde\Pi_{\mathrm{id},-},\tilde\Pi_{\mathrm{id},-}\rangle_*=\tfrac12,
+\langleF_1,F_1\rangle_*=\langleF_2,F_2\rangle_*
+=\langleF_3,F_3\rangle_*=\langleF_4,F_4\rangle_*=\tfrac12,
 $$
-and all the cross products vanish. A frame orthogonal with equal norms gives the same adjoint as an orthonormal one, up to the common factor, so the adjoint in the frame is the conjugate transpose.
+and all the cross products vanish. A frame orthogonal with equal norms gives the same adjoint as an orthonormal one, up to the common factor, so the adjoint in the basis is the conjugate transpose.
 
 ## Every Frame Is a Conjugate of This One
 
-**Every frame at once.** Let $\mathcal{F}'$ be any frame, with change matrix $C$ whose columns are its four vectors written in $\mathcal{P}$. A vector whose Peirce coordinate column is $p$ has the column $Cp$ in $\mathcal{F}'$, so the two matrices are
+**Every frame at once.** Let $\mathcal{F}'$ be any basis, with change matrix $C$ whose columns are its four vectors written in $\mathcal{E}$. A vector whose matrix-unit coordinate column is $p$ has the column $Cp$ in $\mathcal{F}'$, so the two matrices are
 $$
 L'(\tilde Q)=C^{-1}L(\tilde Q)C,\qquad R'(\tilde Q)=C^{-1}R(\tilde Q)C .
 $$
-One matrix serves both families, because the frame is a property of the carrier and the side is a property of the action.
+One matrix serves both families, because the basis is a property of the carrier and the side is a property of the action.
 
-**One orbit.** Every frame arises this way from one $C\in GL_4(\mathbb{C})$, so the frames form a single orbit, and what changes from frame to frame is the array: its entries, its sparsity, the subring of $\mathbb{C}$ in which they lie, its blocks. What does not change is the element, and the trace $4Q_t$, the determinant $\langle\tilde Q\rangle_{\natural}^{2}$, the characteristic polynomial $((\lambda-Q_t)^2+B^2)^2$, the spectrum and the rank are the same in every frame.
+**One orbit.** Every frame arises this way from one $C\in GL_4(\mathbb{C})$, so the bases form a single orbit, and what changes from basis to basis is the array: its entries, its sparsity, the subring of $\mathbb{C}$ in which they lie, its blocks. What does not change is the element, and the trace $4Q_t$, the determinant $\langle\tilde Q\rangle_{\natural}^{2}$, the characteristic polynomial $((\lambda-Q_t)^2+B^2)^2$, the spectrum and the rank are the same in every basis.
 
-**A change of frame, not of operator.** The conjugation leaves the trace, the determinant and the characteristic polynomial untouched. It is not a change of the element and not a change of the side; it is the same action written in another basis. An identity that holds in one frame may therefore fail in another, and the transpose identity of §*The Transpose Is Not the Conjugation* is the example.
+**A change of frame, not of operator.** The conjugation leaves the trace, the determinant and the characteristic polynomial untouched. It is not a change of the element and not a change of the side; it is the same action written in another basis. An identity that holds in one basis may therefore fail in another, and the transpose identity of §*The Transpose Is Not the Conjugation* is the example.
 
-**The axis-free frame on the orbit.** It is reached from the Peirce frame by the matrix $C_{\Pi}$ of the next section, whose four columns are the frame vectors written in the axis-free basis. The matrix, its inverse, the two dictionaries they carry and the conjugations performed entry by entry are the subject of that section.
+**The axis-free frame on the orbit.** It is reached from the matrix-unit basis by the matrix $C_{\mathrm{mu}}$ of the next section, whose four columns are the basis vectors written in the axis-free basis. The matrix, its inverse, the two dictionaries they carry and the conjugations performed entry by entry are the subject of that section.
 
 ## The Switch to the Axis-Free Matrices
 
-**What the switch is.** One matrix and its inverse. The columns of the first are the four frame vectors written in the axis-free basis, the columns of the second are the four axis-free units written in the frame. Everything below is those two arrays, the two $2\times2$ blocks they split into, the eight unit matrices of the two families each displayed in both frames, one of the sixteen products, and a worked element.
+**What the switch is.** One matrix and its inverse. The columns of the first are the four basis vectors written in the axis-free basis, the columns of the second are the four axis-free units written in the basis. Everything below is those two arrays, the two $2\times2$ blocks they split into, the eight unit matrices of the two families each displayed in both bases, one of the sixteen products, and a worked element.
 
 ### The Two Basis Matrices
 
-**The notation of the switch.** Write $\tau_\mu$ for the four frame vectors in the order $\mathcal{P}$ and $e_\mu$ for the four units in the order of the coefficient basis:
+**The notation of the switch.** Write $\tau_\mu$ for the four basis vectors in the order $\mathcal{E}$ and $e_\mu$ for the four units in the order of the coefficient basis:
 $$
-\tau_1=\tilde\Pi_{\mathrm{id},+},\quad \tau_2=\vec\Pi_{\mathrm{nil},+},\quad \tau_3=\vec\Pi_{\mathrm{nil},-},\quad \tau_4=\tilde\Pi_{\mathrm{id},-},
+\tau_1=F_1,\quad \tau_2=F_2,\quad \tau_3=F_3,\quad \tau_4=F_4,
 \qquad
 e_1=e_t,\quad e_2=\vec e_x,\quad e_3=\vec e_y,\quad e_4=\vec e_z .
 $$
 The switch is then two arrays of coordinate columns,
 $$
-C_{\Pi}=\bigl([\tau_1]_e,\dots,[\tau_4]_e\bigr),
+C_{\mathrm{mu}}=\bigl([\tau_1]_e,\dots,[\tau_4]_e\bigr),
 \qquad
-C_{\Pi}^{-1}=\bigl([e_1]_\tau,\dots,[e_4]_\tau\bigr),
+C_{\mathrm{mu}}^{-1}=\bigl([e_1]_\tau,\dots,[e_4]_\tau\bigr),
 $$
 and the two expansions they carry are
 $$
-\tau_\mu=\sum_{\nu=1}^{4}\bigl(C_{\Pi}\bigr)_{\nu\mu}e_\nu,
+\tau_\mu=\sum_{\nu=1}^{4}\bigl(C_{\mathrm{mu}}\bigr)_{\nu\mu}e_\nu,
 \qquad
-e_\mu=\sum_{\nu=1}^{4}\bigl(C_{\Pi}^{-1}\bigr)_{\nu\mu}\tau_\nu .
+e_\mu=\sum_{\nu=1}^{4}\bigl(C_{\mathrm{mu}}^{-1}\bigr)_{\nu\mu}\tau_\nu .
 $$
 The first array is the matrix of the $\tau$ basis in terms of the axis-free basis, the second is the matrix of the axis-free basis in terms of the $\tau$ basis; each lists four vectors, one per column.
 
-**The $\tau$ basis over the axf basis.** The columns are the four frame vectors, in the order $\mathcal{P}$:
+**The $\tau$ basis over the axf basis.** The columns are the four basis vectors, in the order $\mathcal{E}$:
 $$
-C_{\Pi}=
+C_{\mathrm{mu}}=
 \begin{pmatrix}
 \tfrac12&0&0&\tfrac12\\[2pt]
 0&\tfrac{i}{2}&\tfrac{i}{2}&0\\[2pt]
@@ -409,19 +382,19 @@ C_{\Pi}=
 \end{pmatrix},
 \qquad
 \begin{array}{l}
-\tilde\Pi_{\mathrm{id},+}=\tfrac12\bigl(e_t+i\vec e_z\bigr),\\[2pt]
-\vec\Pi_{\mathrm{nil},+}=\tfrac12\bigl(i\vec e_x+\vec e_y\bigr),\\[2pt]
-\vec\Pi_{\mathrm{nil},-}=\tfrac12\bigl(i\vec e_x-\vec e_y\bigr),\\[2pt]
-\tilde\Pi_{\mathrm{id},-}=\tfrac12\bigl(e_t-i\vec e_z\bigr).
+F_1=\tfrac12\bigl(e_t+i\vec e_z\bigr),\\[2pt]
+F_2=\tfrac12\bigl(i\vec e_x+\vec e_y\bigr),\\[2pt]
+F_3=\tfrac12\bigl(i\vec e_x-\vec e_y\bigr),\\[2pt]
+F_4=\tfrac12\bigl(e_t-i\vec e_z\bigr).
 \end{array}
 $$
-The four vectors are printed at the frame's root $i\vec e_z$, and that is the frame's choice: at a state's own axis, the particular spatial direction $\vec u_{\mathrm r}$, they are $\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and $\tfrac12(i\vec u_{\mathrm{r}1}\mp\vec u_{\mathrm{r}2})$, with $\vec e_z,\vec e_x,\vec e_y$ the worked example.
+The four vectors are displayed at the coordinate direction $\vec e_z$. At another direction $\vec u_{\mathrm r}$ the same construction gives $\tfrac12(e_t\pm i\vec u_{\mathrm r})$ and $\tfrac12(i\vec u_{\mathrm{r}1}\mp\vec u_{\mathrm{r}2})$.
 
-The $k$-th column of $C_{\Pi}$ is the coordinate column of the $k$-th frame vector: $(1,0,0,i)/2$ for $\tilde\Pi_{\mathrm{id},+}$, $(0,i,1,0)/2$ for $\vec\Pi_{\mathrm{nil},+}$, $(0,i,-1,0)/2$ for $\vec\Pi_{\mathrm{nil},-}$ and $(1,0,0,-i)/2$ for $\tilde\Pi_{\mathrm{id},-}$.
+The $k$-th column of $C_{\mathrm{mu}}$ is the coordinate column of the $k$-th basis vector: $(1,0,0,i)/2$ for $F_1$, $(0,i,1,0)/2$ for $F_2$, $(0,i,-1,0)/2$ for $F_3$ and $(1,0,0,-i)/2$ for $F_4$.
 
 **The axf basis over the $\tau$ basis.** The columns are the four units, in the axis-free order:
 $$
-C_{\Pi}^{-1}=
+C_{\mathrm{mu}}^{-1}=
 \begin{pmatrix}
 1&0&0&-i\\
 0&-i&1&0\\
@@ -430,40 +403,40 @@ C_{\Pi}^{-1}=
 \end{pmatrix},
 \qquad
 \begin{array}{l}
-e_t=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-},\\[2pt]
-\vec e_x=-i\vec\Pi_{\mathrm{nil},+}-i\vec\Pi_{\mathrm{nil},-},\\[2pt]
-\vec e_y=\vec\Pi_{\mathrm{nil},-}-\vec\Pi_{\mathrm{nil},+},\\[2pt]
-\vec e_z=-i\tilde\Pi_{\mathrm{id},+}+i\tilde\Pi_{\mathrm{id},-}.
+e_t=F_1+F_4,\\[2pt]
+\vec e_x=-iF_2-iF_3,\\[2pt]
+\vec e_y=F_3-F_2,\\[2pt]
+\vec e_z=-iF_1+iF_4.
 \end{array}
 $$
-The $k$-th column of $C_{\Pi}^{-1}$ is the coordinate column of the $k$-th unit: $(1,0,0,1)$ for $e_t$, $(0,-i,-i,0)$ for $\vec e_x$, $(0,1,-1,0)$ for $\vec e_y$ and $(-i,0,0,i)$ for $\vec e_z$. Each unit is a combination of two frame vectors and each frame vector a combination of two units, so the two arrays have two nonzeros in every row and in every column.
+The $k$-th column of $C_{\mathrm{mu}}^{-1}$ is the coordinate column of the $k$-th unit: $(1,0,0,1)$ for $e_t$, $(0,-i,-i,0)$ for $\vec e_x$, $(0,1,-1,0)$ for $\vec e_y$ and $(-i,0,0,i)$ for $\vec e_z$. Each unit is a combination of two basis vectors and each basis vector a combination of two units, so the two arrays have two nonzeros in every row and in every column.
 
 **The two dictionaries, side by side.** Reading the two arrays column by column gives the whole switch:
 
-| frame vector | its column over axf | unit | its column over $\tau$ |
+| basis vector | its column over axf | unit | its column over $\tau$ |
 |---|---|---|---|
-| $\tilde\Pi_{\mathrm{id},+}$ | $\tfrac12(1,0,0,i)^{\mathsf T}$ | $e_t$ | $(1,0,0,1)^{\mathsf T}$ |
-| $\vec\Pi_{\mathrm{nil},+}$ | $\tfrac12(0,i,1,0)^{\mathsf T}$ | $\vec e_x$ | $(0,-i,-i,0)^{\mathsf T}$ |
-| $\vec\Pi_{\mathrm{nil},-}$ | $\tfrac12(0,i,-1,0)^{\mathsf T}$ | $\vec e_y$ | $(0,1,-1,0)^{\mathsf T}$ |
-| $\tilde\Pi_{\mathrm{id},-}$ | $\tfrac12(1,0,0,-i)^{\mathsf T}$ | $\vec e_z$ | $(-i,0,0,i)^{\mathsf T}$ |
+| $F_1$ | $\tfrac12(1,0,0,i)^{\mathsf T}$ | $e_t$ | $(1,0,0,1)^{\mathsf T}$ |
+| $F_2$ | $\tfrac12(0,i,1,0)^{\mathsf T}$ | $\vec e_x$ | $(0,-i,-i,0)^{\mathsf T}$ |
+| $F_3$ | $\tfrac12(0,i,-1,0)^{\mathsf T}$ | $\vec e_y$ | $(0,1,-1,0)^{\mathsf T}$ |
+| $F_4$ | $\tfrac12(1,0,0,-i)^{\mathsf T}$ | $\vec e_z$ | $(-i,0,0,i)^{\mathsf T}$ |
 
 **They are inverse, and normalised.** The two arrays satisfy
 $$
-C_{\Pi}C_{\Pi}^{-1}=\mathrm I_4,\qquad
-\det C_{\Pi}=-\tfrac14,\qquad
-C_{\Pi}^{\dagger}C_{\Pi}=\tfrac12\mathrm I_4,\qquad
-C_{\Pi}^{-1}=2C_{\Pi}^{\dagger}.
+C_{\mathrm{mu}}C_{\mathrm{mu}}^{-1}=\mathrm I_4,\qquad
+\det C_{\mathrm{mu}}=-\tfrac14,\qquad
+C_{\mathrm{mu}}^{\dagger}C_{\mathrm{mu}}=\tfrac12\mathrm I_4,\qquad
+C_{\mathrm{mu}}^{-1}=2C_{\mathrm{mu}}^{\dagger}.
 $$
-The factor $\tfrac12$ is the common squared norm of the four frame vectors, so the determinant $-\tfrac14$ is that normalisation and not an invariant of the algebra. The letter is the one of *Matrix Representations Conventions*, §*The $M_4(\mathbb{C})$ Axis-Free Representation*, where this array is called the Peirce change.
+The factor $\tfrac12$ is the common squared norm of the four basis vectors, so the determinant $-\tfrac14$ is that normalisation and not an invariant of the algebra. The array is the one of *Matrix Representations Conventions*, §*The $M_4(\mathbb{C})$ Axis-Free Representation*, where it is the change from the coefficient basis to the standard frame.
 
 **Two blocks, and no mixing.** Both arrays vanish in the two blocks that join $\{e_t,\vec e_z\}$ to $\{\vec e_x,\vec e_y\}$, so the switch is two independent $2\times2$ switches:
 $$
-\begin{pmatrix}\tilde\Pi_{\mathrm{id},+}\\ \tilde\Pi_{\mathrm{id},-}\end{pmatrix}
+\begin{pmatrix}F_1\\ F_4\end{pmatrix}
 =\tfrac12
 \begin{pmatrix}1&i\\ 1&-i\end{pmatrix}
 \begin{pmatrix}e_t\\ \vec e_z\end{pmatrix},
 \qquad
-\begin{pmatrix}\vec\Pi_{\mathrm{nil},+}\\ \vec\Pi_{\mathrm{nil},-}\end{pmatrix}
+\begin{pmatrix}F_2\\ F_3\end{pmatrix}
 =\tfrac12
 \begin{pmatrix}i&1\\ i&-1\end{pmatrix}
 \begin{pmatrix}\vec e_x\\ \vec e_y\end{pmatrix}.
@@ -474,13 +447,13 @@ $$
 \qquad
 \begin{pmatrix}-i&-i\\1&-1\end{pmatrix},
 $$
-which are the two blocks of $C_{\Pi}^{-1}$, read transposed: that array lists the invertibles by columns and not by rows. This is why the two arrays have four zeros in each off-block position: the idempotents never mix with the nilpotents.
+which are the two blocks of $C_{\mathrm{mu}}^{-1}$, read transposed: that array lists the invertibles by columns and not by rows. This is why the two arrays have four zeros in each off-block position: the two planes never mix.
 
 **The same dictionary on a column.** A coordinate column changes by the same two arrays,
 $$
-q_e=C_{\Pi}\,p,\qquad p=C_{\Pi}^{-1}q_e,
+q_e=C_{\mathrm{mu}}\,p,\qquad p=C_{\mathrm{mu}}^{-1}q_e,
 $$
-where $q_e=(Q_t,Q_x,Q_y,Q_z)^{\mathsf T}$ and $p=(P_+,X_+,X_-,P_-)^{\mathsf T}$. Written out, $q_e=C_{\Pi}p$ is
+where $q_e=(Q_t,Q_x,Q_y,Q_z)^{\mathsf T}$ and $p=(P_+,X_+,X_-,P_-)^{\mathsf T}$. Written out, $q_e=C_{\mathrm{mu}}p$ is
 $$
 \begin{pmatrix}Q_t\\ Q_x\\ Q_y\\ Q_z\end{pmatrix}
 =\frac12
@@ -491,38 +464,38 @@ X_+-X_-\\
 iP_+-iP_-
 \end{pmatrix},
 $$
-which is the inverse of the four formulas of §*The Root and the Peirce Frame*: half the sum of the two idempotent coordinates is $Q_t$, half their difference multiplied by $i$ is $Q_z$, half the sum of the two mixed coordinates is $-iQ_x$, and half their difference is $Q_y$.
+which is the inverse of the coordinate formulas of §*The Matrix-Unit Basis*: half the sum of the first and fourth coordinates is $Q_t$, half their difference multiplied by $i$ is $Q_z$, half the sum of the middle two times $i$ is $Q_x$, and half their difference is $Q_y$.
 
 ### The Eight Unit Matrices in Both Displays
 
 **The rule.** The two families are conjugated by the same two arrays,
 $$
-L_{\mathrm{axf}}(\tilde Q)=C_{\Pi}\,L(\tilde Q)\,C_{\Pi}^{-1},
+L_{\mathrm{axf}}(\tilde Q)=C_{\mathrm{mu}}\,L(\tilde Q)\,C_{\mathrm{mu}}^{-1},
 \qquad
-L(\tilde Q)=C_{\Pi}^{-1}L_{\mathrm{axf}}(\tilde Q)\,C_{\Pi},
+L(\tilde Q)=C_{\mathrm{mu}}^{-1}L_{\mathrm{axf}}(\tilde Q)\,C_{\mathrm{mu}},
 $$
 $$
-R_{\mathrm{axf}}(\tilde Q)=C_{\Pi}\,R(\tilde Q)\,C_{\Pi}^{-1},
+R_{\mathrm{axf}}(\tilde Q)=C_{\mathrm{mu}}\,R(\tilde Q)\,C_{\mathrm{mu}}^{-1},
 \qquad
-R(\tilde Q)=C_{\Pi}^{-1}R_{\mathrm{axf}}(\tilde Q)\,C_{\Pi}.
+R(\tilde Q)=C_{\mathrm{mu}}^{-1}R_{\mathrm{axf}}(\tilde Q)\,C_{\mathrm{mu}}.
 $$
-One pair of arrays serves both families, because the frame is a property of the carrier and the side is a property of the action.
+One pair of arrays serves both families, because the basis is a property of the carrier and the side is a property of the action.
 
-**The scalar unit.** $L_{\mathrm{axf},e_t}=C_{\Pi}^{-1}\mathrm I_4C_{\Pi}=L_{\mathrm{pau},e_t}=\mathrm I_4$, and the same on the right. The identity is fixed by every change of frame, so it has no display of its own.
+**The scalar unit.** $L_{\mathrm{axf},e_t}=C_{\mathrm{mu}}^{-1}\mathrm I_4C_{\mathrm{mu}}=L_{\mathrm{pau},e_t}=\mathrm I_4$, and the same on the right. The identity is fixed by every change of frame, so it has no display of its own.
 
 **The unit $\vec e_x$.**
 $$
 L_{\mathrm{axf},\vec e_x}=
 \begin{pmatrix}0&-1&0&0\\1&0&0&0\\0&0&0&-1\\0&0&1&0\end{pmatrix},
 \qquad
-L_{\mathrm{pau},\vec e_x}=C_{\Pi}^{-1}L_{\mathrm{axf},\vec e_x}C_{\Pi}=
+L_{\mathrm{pau},\vec e_x}=C_{\mathrm{mu}}^{-1}L_{\mathrm{axf},\vec e_x}C_{\mathrm{mu}}=
 \begin{pmatrix}0&-i&0&0\\-i&0&0&0\\0&0&0&-i\\0&0&-i&0\end{pmatrix},
 $$
 $$
 R_{\mathrm{axf},\vec e_x}=
 \begin{pmatrix}0&-1&0&0\\1&0&0&0\\0&0&0&1\\0&0&-1&0\end{pmatrix},
 \qquad
-R_{\mathrm{pau},\vec e_x}=C_{\Pi}^{-1}R_{\mathrm{axf},\vec e_x}C_{\Pi}=
+R_{\mathrm{pau},\vec e_x}=C_{\mathrm{mu}}^{-1}R_{\mathrm{axf},\vec e_x}C_{\mathrm{mu}}=
 \begin{pmatrix}0&0&-i&0\\0&0&0&-i\\-i&0&0&0\\0&-i&0&0\end{pmatrix}.
 $$
 
@@ -531,14 +504,14 @@ $$
 L_{\mathrm{axf},\vec e_y}=
 \begin{pmatrix}0&0&-1&0\\0&0&0&1\\1&0&0&0\\0&-1&0&0\end{pmatrix},
 \qquad
-L_{\mathrm{pau},\vec e_y}=C_{\Pi}^{-1}L_{\mathrm{axf},\vec e_y}C_{\Pi}=
+L_{\mathrm{pau},\vec e_y}=C_{\mathrm{mu}}^{-1}L_{\mathrm{axf},\vec e_y}C_{\mathrm{mu}}=
 \begin{pmatrix}0&-1&0&0\\1&0&0&0\\0&0&0&-1\\0&0&1&0\end{pmatrix},
 $$
 $$
 R_{\mathrm{axf},\vec e_y}=
 \begin{pmatrix}0&0&-1&0\\0&0&0&-1\\1&0&0&0\\0&1&0&0\end{pmatrix},
 \qquad
-R_{\mathrm{pau},\vec e_y}=C_{\Pi}^{-1}R_{\mathrm{axf},\vec e_y}C_{\Pi}=
+R_{\mathrm{pau},\vec e_y}=C_{\mathrm{mu}}^{-1}R_{\mathrm{axf},\vec e_y}C_{\mathrm{mu}}=
 \begin{pmatrix}0&0&1&0\\0&0&0&1\\-1&0&0&0\\0&-1&0&0\end{pmatrix}.
 $$
 
@@ -547,48 +520,48 @@ $$
 L_{\mathrm{axf},\vec e_z}=
 \begin{pmatrix}0&0&0&-1\\0&0&-1&0\\0&1&0&0\\1&0&0&0\end{pmatrix},
 \qquad
-L_{\mathrm{pau},\vec e_z}=C_{\Pi}^{-1}L_{\mathrm{axf},\vec e_z}C_{\Pi}=
+L_{\mathrm{pau},\vec e_z}=C_{\mathrm{mu}}^{-1}L_{\mathrm{axf},\vec e_z}C_{\mathrm{mu}}=
 \begin{pmatrix}-i&0&0&0\\0&i&0&0\\0&0&-i&0\\0&0&0&i\end{pmatrix},
 $$
 $$
 R_{\mathrm{axf},\vec e_z}=
 \begin{pmatrix}0&0&0&-1\\0&0&1&0\\0&-1&0&0\\1&0&0&0\end{pmatrix},
 \qquad
-R_{\mathrm{pau},\vec e_z}=C_{\Pi}^{-1}R_{\mathrm{axf},\vec e_z}C_{\Pi}=
+R_{\mathrm{pau},\vec e_z}=C_{\mathrm{mu}}^{-1}R_{\mathrm{axf},\vec e_z}C_{\mathrm{mu}}=
 \begin{pmatrix}-i&0&0&0\\0&-i&0&0\\0&0&i&0\\0&0&0&i\end{pmatrix}.
 $$
 
-**What the twelve arrays say.** In each pair the axis-free array is a signed permutation with entries $0,\pm1$, and the Peirce array is monomial with entries $0,\pm1,\pm i$. The positions differ, and the imaginary unit appears in the Peirce array because the switch carries it. One coincidence marks the relation: the Peirce matrix of $\vec e_y$ is the axis-free matrix of $\vec e_x$, so the two displays are two orders of the same four arrays and not two sets of objects.
+**What the twelve arrays say.** In each pair the axis-free array is a signed permutation with entries $0,\pm1$, and the matrix-unit array is monomial with entries $0,\pm1,\pm i$. The positions differ, and the imaginary unit appears in the matrix-unit array because the switch carries it. One coincidence marks the relation: the matrix-unit matrix of $\vec e_y$ is the axis-free matrix of $\vec e_x$, so the two displays are two orders of the same four arrays and not two sets of objects.
 
 **One step in full.** The two multiplications of the same vector are separated, starting from $L_{\mathrm{axf},\vec e_x}$ displayed above:
 $$
-C_{\Pi}^{-1}L_{\mathrm{axf},\vec e_x}=
+C_{\mathrm{mu}}^{-1}L_{\mathrm{axf},\vec e_x}=
 \begin{pmatrix}0&-1&-i&0\\-i&0&0&-1\\-i&0&0&1\\0&-1&i&0\end{pmatrix},
 \qquad
-C_{\Pi}^{-1}L_{\mathrm{axf},\vec e_x}C_{\Pi}=
+C_{\mathrm{mu}}^{-1}L_{\mathrm{axf},\vec e_x}C_{\mathrm{mu}}=
 \begin{pmatrix}0&-i&0&0\\-i&0&0&0\\0&0&0&-i\\0&0&-i&0\end{pmatrix}.
 $$
-The first factor rewrote the four columns in the frame, the second recombined them into the columns of the Peirce display. Every entry of the result is a sum of two entries of the middle array with coefficients $\pm\tfrac12$ and $\pm\tfrac i2$; the $(1,2)$ entry, for instance, is $\tfrac12(-1)i+\tfrac12(-i)1=-i$.
+The first factor rewrote the four columns in the basis, the second recombined them into the columns of the matrix-unit display. Every entry of the result is a sum of two entries of the middle array with coefficients $\pm\tfrac12$ and $\pm\tfrac i2$; the $(1,2)$ entry, for instance, is $\tfrac12(-1)i+\tfrac12(-i)1=-i$.
 
 **The entry rule.** Behind the conjugation of any array is
 $$
-L(\tilde Q)_{\mu\nu}=\sum_{\rho,\sigma}\bigl(C_{\Pi}^{-1}\bigr)_{\mu\rho}\,L_{\mathrm{axf}}(\tilde Q)_{\rho\sigma}\,\bigl(C_{\Pi}\bigr)_{\sigma\nu},
+L(\tilde Q)_{\mu\nu}=\sum_{\rho,\sigma}\bigl(C_{\mathrm{mu}}^{-1}\bigr)_{\mu\rho}\,L_{\mathrm{axf}}(\tilde Q)_{\rho\sigma}\,\bigl(C_{\mathrm{mu}}\bigr)_{\sigma\nu},
 $$
-a sum of four terms, because each row of $C_{\Pi}^{-1}$ and each column of $C_{\Pi}$ has two nonzero entries. For $\mu=\nu=1$ the first row of $C_{\Pi}^{-1}$ is $(1,0,0,-i)$ and the first column of $C_{\Pi}$ is $(1,0,0,i)/2$, so only $\rho,\sigma\in\{1,4\}$ contribute and
+a sum of four terms, because each row of $C_{\mathrm{mu}}^{-1}$ and each column of $C_{\mathrm{mu}}$ has two nonzero entries. For $\mu=\nu=1$ the first row of $C_{\mathrm{mu}}^{-1}$ is $(1,0,0,-i)$ and the first column of $C_{\mathrm{mu}}$ is $(1,0,0,i)/2$, so only $\rho,\sigma\in\{1,4\}$ contribute and
 $$
 L_{11}(\tilde Q)=\tfrac12\bigl(Q_t-iQ_z-iQ_z+Q_t\bigr)=Q_t-iQ_z=a,
 $$
-the entry $a$ of §*The Left Family*. The same computation gives $b=-iQ_x-Q_y$, $c=-iQ_x+Q_y$ and $d=Q_t+iQ_z$; and an entry that vanishes in the Peirce display, such as the $(1,3)$, is a sum of four terms cancelling in pairs, $\tfrac12(-iQ_x+Q_y-Q_y+iQ_x)=0$.
+the entry $a$ of §*The Left Family*. The same computation gives $b=-iQ_x-Q_y$, $c=-iQ_x+Q_y$ and $d=Q_t+iQ_z$; and an entry that vanishes in the matrix-unit display, such as the $(1,3)$, is a sum of four terms cancelling in pairs, $\tfrac12(-iQ_x+Q_y-Q_y+iQ_x)=0$.
 
 ### The Sixteen Products
 
 **The conjugation passes through the products.** An endomorphism written in the basis of the sixteen products switches with the same coefficients:
 $$
-C_{\Pi}^{-1}MC_{\Pi}
-=\sum_{\mu,\nu}c_{\mu\nu}\,C_{\Pi}^{-1}L_{\mathrm{pau},e_\mu}C_{\Pi}\,C_{\Pi}^{-1}R_{\mathrm{pau},e_\nu}C_{\Pi}
+C_{\mathrm{mu}}^{-1}MC_{\mathrm{mu}}
+=\sum_{\mu,\nu}c_{\mu\nu}\,C_{\mathrm{mu}}^{-1}L_{\mathrm{pau},e_\mu}C_{\mathrm{mu}}\,C_{\mathrm{mu}}^{-1}R_{\mathrm{pau},e_\nu}C_{\mathrm{mu}}
 =\sum_{\mu,\nu}c_{\mu\nu}\,L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu},
 $$
-so the coefficient column $c$ is the same in the two frames, and only the sixteen arrays that carry it change. The two bases of the ambient are therefore one basis written twice, and the companion article works with either.
+so the coefficient column $c$ is the same in the two bases, and only the sixteen arrays that carry it change. The two bases of the ambient are therefore one basis written twice, and the companion article works with either.
 
 **One product in both displays.** For $\mu=\nu=x$ the product is
 $$
@@ -598,15 +571,15 @@ L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_x}=
 L_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_x}=
 \begin{pmatrix}-1&0&0&0\\0&-1&0&0\\0&0&1&0\\0&0&0&1\end{pmatrix},
 $$
-the second the conjugate of the first. The Peirce display reverses the two ends of the diagonal, the axis-free display is diagonal, and the trace $0$ and the rank $4$ are common to the two. The shape is general: each of the sixteen products is monomial in the frame, with entries $0,\pm1,\pm i$, and a signed permutation in the axis-free basis, with entries $0,\pm1$.
+the second the conjugate of the first. The matrix-unit display reverses the two ends of the diagonal, the axis-free display is diagonal, and the trace $0$ and the rank $4$ are common to the two. The shape is general: each of the sixteen products is monomial in the basis, with entries $0,\pm1,\pm i$, and a signed permutation in the axis-free basis, with entries $0,\pm1$.
 
 ### The Worked Element, Both Ways
 
 **The two coordinate columns.**
 $$
-q_e=\begin{pmatrix}2+i\\ 1-i\\ 3\\ i\end{pmatrix}=C_{\Pi}p,
+q_e=\begin{pmatrix}2+i\\ 1-i\\ 3\\ i\end{pmatrix}=C_{\mathrm{mu}}p,
 \qquad
-p=\begin{pmatrix}3+i\\ 2-i\\ -4-i\\ 1+i\end{pmatrix}=C_{\Pi}^{-1}q_e .
+p=\begin{pmatrix}3+i\\ 2-i\\ -4-i\\ 1+i\end{pmatrix}=C_{\mathrm{mu}}^{-1}q_e .
 $$
 
 **The two matrices.**
@@ -627,13 +600,13 @@ L_{\mathrm{axf}}(\tilde Q)=
 i&-3&1-i&2+i
 \end{pmatrix},
 $$
-and $C_{\Pi}^{-1}L_{\mathrm{axf}}(\tilde Q)C_{\Pi}$ returns the first. The block structure is gone in the axis-free array; the trace $8+4i=4Q_t$ and the determinant $117+44i=\langle\tilde Q\rangle_{\natural}^{2}$ are common to the two.
+and $C_{\mathrm{mu}}^{-1}L_{\mathrm{axf}}(\tilde Q)C_{\mathrm{mu}}$ returns the first. The block structure is gone in the axis-free array; the trace $8+4i=4Q_t$ and the determinant $117+44i=\langle\tilde Q\rangle_{\natural}^{2}$ are common to the two.
 
-**What the switch costs, and what it buys.** The two blocks of the left matrix merge into one dense array, and the eight zeros of the Peirce display are lost. What is gained is the transpose dictionary, real entries for real elements and the cyclic symmetry of the three directions; the four rows of §*The Comparison Table* that record these trades are the ones named real matrices, cyclic symmetry, transpose and tensor display.
+**What the switch costs, and what it buys.** The two blocks of the left matrix merge into one dense array, and the eight zeros of the matrix-unit display are lost. What is gained is the transpose dictionary, real entries for real elements and the cyclic symmetry of the three directions; the four rows of §*The Comparison Table* that record these trades are the ones named real matrices, cyclic symmetry, transpose and tensor display.
 
-## What the Peirce Frame Makes Simple
+## What the Matrix-Unit Basis Makes Simple
 
-**The ten properties.** In the Peirce frame the sixteen matrices $L_{\mathrm{pau},e_\mu}$ and $R_{\mathrm{pau},e_\nu}$ have all of the following at once.
+**The eight properties.** In the matrix-unit basis the sixteen matrices $L_{\mathrm{pau},e_\mu}$ and $R_{\mathrm{pau},e_\nu}$ have all of the following at once.
 
 **(a) They are monomial.** Exactly one nonzero entry in each row and in each column, of modulus one.
 
@@ -643,51 +616,17 @@ and $C_{\Pi}^{-1}L_{\mathrm{axf}}(\tilde Q)C_{\Pi}$ returns the first. The block
 
 **(d) The display is a tensor product.** $L(\tilde Q)=\mathrm I_2\otimes\mathsf M_2(\tilde Q)$ and $R(\tilde Q)=\mathsf M_2(\tilde Q)^{\mathsf T}\otimes\mathrm I_2$, the left action on the second factor and the right action on the first.
 
-**(e) The idempotents are frame vectors.** $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$ are the first and the fourth vectors, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$; the frame is adapted to the decomposition that the element itself produces.
+**(e) The stitch is a pure swap.** $R(\tilde Q)=\mathsf P L(\tilde Q)^{\mathsf T}\mathsf P$ with $\mathsf P^2=\mathrm I_4$: no signs and no diagonal factor.
 
-**(f) The off-diagonal slots are lines.** $\vec\Pi_{\mathrm{nil},+}$ spans the one-dimensional space $\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},-}$ spans $\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}$, and both are nilpotent.
+**(f) The switch is half a swap.** The Gram matrix of the plain product in this basis is $\tfrac12\mathsf P$, so $C_{\mathrm{mu}}^{\mathsf T}DC_{\mathrm{mu}}=\tfrac12\mathsf P$ and the two bases differ by a swap and a factor two.
 
-**(g) The stitch is a pure swap.** $R(\tilde Q)=\mathsf P L(\tilde Q)^{\mathsf T}\mathsf P$ with $\mathsf P^2=\mathrm I_4$: no signs and no diagonal factor.
+**(g) The invariants of an invertible element are trivial.** $\operatorname{Tr}L_{\mathrm{pau},e_\mu}=4\delta_{\mu t}$ and $\det L_{\mathrm{pau},e_\mu}=1$, and the same on the right.
 
-**(h) The switch is half a swap.** The Gram matrix of the plain product in this frame is $\tfrac12\mathsf P$, so $C_{\Pi}^{\mathsf T}DC_{\Pi}=\tfrac12\mathsf P$ and the two frames differ by a swap and a factor two.
+**(h) The transpose is two copies of $\sigma_2$.** $L(\tilde Q)^{\mathsf T}=C_LL(\tilde Q^{\natural})C_L$ and $R(\tilde Q)^{\mathsf T}=C_RR(\tilde Q^{\natural})C_R$.
 
-**(i) The invariants of an invertible element are trivial.** $\operatorname{Tr}L_{\mathrm{pau},e_\mu}=4\delta_{\mu t}$ and $\det L_{\mathrm{pau},e_\mu}=1$, and the same on the right.
+**One block, eight readings.** Property (d) is the reason the block repeats: left multiplication by $A$ acts on the two rows of $M_2(\mathbb{C})$ alike. Properties (a), (b), (c) and (g) are one fact about the block, that $\mathsf M_2$ is a unitary monomial array of determinant one. Properties (e) and (f) are the same swap, read on the two matrices. Property (h) is $\sigma_2$, the only Pauli matrix that is imaginary and antisymmetric. The eight are one basis seen eight ways.
 
-**(j) The transpose is two copies of $\sigma_2$.** $L(\tilde Q)^{\mathsf T}=C_LL(\tilde Q^{\natural})C_L$ and $R(\tilde Q)^{\mathsf T}=C_RR(\tilde Q^{\natural})C_R$.
-
-**One root, ten readings.** Properties (d) and (e) are the root: the idempotents are its two halves, and the split $\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{B}\tilde\Pi_{\mathrm{id},-}$ is the reason the block repeats. Properties (a), (b), (c) and (i) are one fact about the block, that $\mathsf M_2$ is a unitary monomial array of determinant one. Property (f) is the Peirce table of §*The Root and the Peirce Frame*. Properties (g) and (h) are the same swap, read on the two matrices. Property (j) is $\sigma_2$, the only Pauli matrix that is imaginary and antisymmetric. The ten are one frame seen ten ways.
-
-**What the entries cannot be.** No entry of the sixteen is real except $0$ and $\pm1$, and those occur only in $L_{\mathrm{pau},\vec e_y}$ and $R_{\mathrm{pau},\vec e_y}$. The frame vectors are complex, so the display of a real element is not real: the real slice $\mathbb{H}\subset\mathbb{B}$ does not land in $M_4(\mathbb{R})$ here, and the quaternion block of §*The Six Subspaces* is the shape $A_{\mathbb{H}}(a,b)$ and not the entrywise real shape. This is the price of the tensor display, and the coefficient basis pays it in the other currency: it keeps the entries real and gives up the idempotents.
-
-## Which Roots Give a Peirce Frame
-
-**The roots of the unit.** A root is a vector $\vec{Ζ}=\sum_k a_k\vec e_k$ with $\vec{Ζ}^2=e_t$. The cross terms vanish, since $\vec e_k\vec e_l+\vec e_l\vec e_k=0$ for $k\neq l$, and $\vec e_k^2=-e_t$, so
-$$
-\vec{Ζ}^2=-\Bigl(a_x^2+a_y^2+a_z^2\Bigr)e_t .
-$$
-The roots are therefore the solutions of
-$$
-a_x^2+a_y^2+a_z^2=-1,
-$$
-one complex equation in three complex unknowns: a two-parameter family, of real dimension four. The root $i\vec e_z$ is one point of it, and so are $i(\vec e_x+\vec e_y)/\sqrt2$ and $i(0.6\,\vec e_y+0.8\,\vec e_z)$, since $0.36+0.64=1$.
-
-**The root fixes the frame.** The two idempotents are the two halves of the root and the root is their difference, so the root and the pair are one datum. The off-diagonal component $\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}$ is a complex line, so $\vec\Pi_{\mathrm{nil},-}$ is fixed up to a scalar; $\vec\Pi_{\mathrm{nil},+}$ is then fixed by $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$. The frame is therefore fixed by the root up to that scalar and up to the exchange of the two idempotents.
-
-**The six coordinate roots.** The roots with a single nonzero coordinate are $\pm i\vec e_x$, $\pm i\vec e_y$, $\pm i\vec e_z$. They give the three coordinate frames and their two readings: the root $-\vec{Ζ}$ has the idempotents of $\vec{Ζ}$ exchanged, so its frame is the same one with the first and fourth vectors interchanged. The frames of $i\vec e_x$, $i\vec e_y$ and $i\vec e_z$ are carried into each other by the cyclic relabelling $x\mapsto y\mapsto z\mapsto x$, which preserves the relations $\vec e_x\vec e_y=\vec e_z$, $\vec e_y\vec e_z=\vec e_x$, $\vec e_z\vec e_x=\vec e_y$ and is therefore an automorphism of the algebra. So the six coordinate roots give one frame up to a cyclic relabelling and the exchange of the two idempotents.
-
-**Any other root loses the sparsity.** Take a root with two nonzero coordinates, for example $i(\vec e_x+\vec e_y)/\sqrt2$. Its idempotent $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i(a_x\vec e_x+a_y\vec e_y+a_z\vec e_z))$ has three nonzero coordinates in the coefficient basis, so the change matrix $C$ from the standard frame to this one is not monomial, and neither is its inverse. The sixteen arrays are then $C^{-1}L_{\mathrm{pau},e_\mu}C$ and $C^{-1}R_{\mathrm{pau},e_\nu}C$, and their entries leave $\{0,\pm1,\pm i\}$: the coefficients of $C$ and of $C^{-1}$ are carried into the product. The sparsity of §*What the Peirce Frame Makes Simple* therefore belongs to the six coordinate roots and not to the Peirce construction itself.
-
-**Every frame with two idempotents is a root frame.** Suppose a frame contains two orthogonal idempotents summing to $e_t$. Their difference is
-$$
-\vec{Ζ}=2\tilde\Pi_{\mathrm{id},+}-e_{t},
-$$
-whose scalar part is $2\cdot\tfrac12-1=0$, so it is a vector, and
-$$
-\vec{Ζ}^2=4\tilde\Pi_{\mathrm{id},+}-4\tilde\Pi_{\mathrm{id},+}+e_{t}=e_t,
-$$
-so it is a root. Hence such a frame is a Peirce frame of some root, and no frame outside this family carries the idempotents of the element. The choice of the frame is the choice of a root, and there is nothing else to choose.
-
-**What the choice costs.** The root picks a direction, and the frame is not unique: there are as many Peirce frames as roots, and they are all conjugate to one another (§*Every Frame Is a Conjugate of This One*). What singles out $i\vec e_z$ is not the algebra but the display: the coordinate roots are the ones whose frames have the monomial left matrices, the six of them give one frame up to relabelling, and $i\vec e_z$ is the one that *Matrix Representations Conventions* fixes.
+**What the entries cannot be.** No entry of the sixteen is real except $0$ and $\pm1$, and those occur only in $L_{\mathrm{pau},\vec e_y}$ and $R_{\mathrm{pau},\vec e_y}$. The basis vectors are complex, so the display of a real element is not real: the real slice $\mathbb{H}\subset\mathbb{B}$ does not land in $M_4(\mathbb{R})$ here. This is the price of the tensor display, and the coefficient basis pays it in the other currency: it keeps the entries real.
 
 ## The Product
 
@@ -715,7 +654,7 @@ The identity is the associativity of the product, read on the two sides. It says
 
 **The product of a left and a right basis matrix.** The product $L_{\mathrm{pau},e_\mu} R_{\mathrm{pau},e_\nu}$ is a monomial matrix with entries $0,\pm1,\pm i$; it need not lie in either copy. A left matrix and a right matrix commute, and this commutation is the defining property of the two copies.
 
-**The sixteen words.** A product of one left array with one right array is a **word**, $W_{\mu\nu}=L_{\mathrm{pau}}(e_\mu)R_{\mathrm{pau}}(e_\nu)$, and in this frame the word is the Kronecker product $\mathsf M_2(e_\nu)^{\mathsf T}\otimes\mathsf M_2(e_\mu)$: a pair of units read in the two slots, the right unit in the first slot. The sixteen are orthogonal with $\operatorname{tr}(W_{\mu\nu}^{*}W_{\rho\sigma})=4\,\delta_{\mu\rho}\delta_{\nu\sigma}$, because $\operatorname{tr}\bigl((L_AR_B)^{*}L_CR_D\bigr)=\operatorname{tr}(A^{*}C)\operatorname{tr}(B^{*}D)$ and $\operatorname{tr}\bigl(\mathsf M_2(e_\mu)^{*}\mathsf M_2(e_\nu)\bigr)=2\delta_{\mu\nu}$. The constant is the same four as in the axis-free frame, and the sixteen arrays are the same sixteen operators in the other frame.
+**The sixteen words.** A product of one left array with one right array is a **word**, $W_{\mu\nu}=L_{\mathrm{pau}}(e_\mu)R_{\mathrm{pau}}(e_\nu)$, and in this basis the word is the Kronecker product $\mathsf M_2(e_\nu)^{\mathsf T}\otimes\mathsf M_2(e_\mu)$: a pair of units read in the two slots, the right unit in the first slot. The sixteen are orthogonal with $\operatorname{tr}(W_{\mu\nu}^{*}W_{\rho\sigma})=4\,\delta_{\mu\rho}\delta_{\nu\sigma}$, because $\operatorname{tr}\bigl((L_AR_B)^{*}L_CR_D\bigr)=\operatorname{tr}(A^{*}C)\operatorname{tr}(B^{*}D)$ and $\operatorname{tr}\bigl(\mathsf M_2(e_\mu)^{*}\mathsf M_2(e_\nu)\bigr)=2\delta_{\mu\nu}$. The constant is the same four as in the axis-free frame, and the sixteen arrays are the same sixteen operators in the other basis.
 
 **One word carries the trace.** Only $W_{tt}=\mathrm I_4$ has a nonzero trace, $4$; the other fifteen have trace $0$. Deleting the trace is therefore the deletion of the pair $(t,t)$, and the fifteen left are the six $\ell_k=L_{\mathrm{pau},\vec e_k}$ and $r_k=R_{\mathrm{pau},\vec e_k}$ with one index $t$, and the nine $N_{jk}=\ell_jr_k$ with none. The statement in the real frame, with the table of names, is §*The Sixteen Words, and Their Names* of [$M_4(\mathbb{C})$ Axis-Free Representation: Operators](m4c-axis-free-representation-operators.html).
 
@@ -778,9 +717,10 @@ The determinant of a sum is not the sum of the determinants; a sum of two invert
 
 **The invertibility and the rank.** The following are equivalent: $\tilde Q$ is invertible; $\langle\tilde Q\rangle_{\natural}\neq0$; $\mathsf M_2(\tilde Q)$ is invertible; $L(\tilde Q)$ is invertible; $R(\tilde Q)$ is invertible. When $\langle\tilde Q\rangle_{\natural}=0$, the rank of the regular matrix is $0$, $2$ or $4$, never $1$ or $3$, because the matrix is two equal copies of the $2\times2$ image. The rank is twice the rank of $\mathsf M_2(\tilde Q)$.
 
+
 ## The Six Subspaces
 
-**The table.** The six remarkable subspaces are defined in *Subspaces and Decompositions of the Biquaternion Algebra*. On the image of the Pauli representation they become the conditions of the table. Write $A$ for the $2\times2$ block, so $M=L(\tilde Q)=\mathrm I_2\otimes A$, and put
+**The table.** The six remarkable subspaces are defined in *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*. On the image of the Pauli representation they become the conditions of the table. Write $A$ for the $2\times2$ block, so $M=L(\tilde Q)=\mathrm I_2\otimes A$, and put
 $$
 A_{\mathbb{H}}(a,b)=\begin{pmatrix}a&b\\-\bar b&\bar a\end{pmatrix},\qquad
 A_{i\mathbb{H}}(a,b)=\begin{pmatrix}a&b\\ \bar b&-\bar a\end{pmatrix}.
@@ -798,7 +738,7 @@ Write $\vec q=(q_x,q_y,q_z)$ and $\vec q'=(q'_x,q'_y,q'_z)$, and recall $Q_\mu=q
 
 **The determinant of $M$.** On every row the determinant of the $4\times4$ matrix is the square of the last column, $\det M=(\det\mathsf M_2(\tilde Q))^2$. The last column is the quadratic determinant of the $2\times2$ image; the determinant of the regular matrix is the quartic obtained by squaring it.
 
-**The warning.** Apart from the centre, the conditions in the third column are exact only inside the image. The Hermitian matrices of the ambient $M_4(\mathbb{C})$ form a real space of dimension $16$, the anti-Hermitian another, the traceless matrices a complex space of dimension $15$. The real form $\mathbb{B}_{H}$ is not the space of entrywise real matrices in this frame: the frame vectors are complex, and the quaternion-shaped block $A_{\mathbb{H}}(a,b)$ is the correct condition. The conditions select the correct subspaces only when read on $M=L(\tilde Q)$.
+**The warning.** Apart from the centre, the conditions in the third column are exact only inside the image. The Hermitian matrices of the ambient $M_4(\mathbb{C})$ form a real space of dimension $16$, the anti-Hermitian another, the traceless matrices a complex space of dimension $15$. The real form $\mathbb{B}_{H}$ is not the space of entrywise real matrices in this basis: the basis vectors are complex, and the quaternion-shaped block $A_{\mathbb{H}}(a,b)$ is the correct condition. The conditions select the correct subspaces only when read on $M=L(\tilde Q)$.
 
 ### The Centre Subspace
 
@@ -818,7 +758,7 @@ $$
 A=\begin{pmatrix}-iQ_z&-iQ_x-Q_y\\-iQ_x+Q_y&iQ_z\end{pmatrix},\qquad
 L(\tilde Q)=\mathrm I_2\otimes A .
 $$
-The block $A$ is traceless, and so is $M$. The image is the complex span of $L_{\mathrm{pau},\vec e_x},L_{\mathrm{pau},\vec e_y},L_{\mathrm{pau},\vec e_z}$, of real dimension $6$. The trace is $0$, the determinant of the $2\times2$ image is $B^2$, and the determinant of $M$ is $B^4$. Inside the image, the trace condition is equivalent to $Q_t=0$. The image is closed under the commutator and not under the product. It is not the space of antisymmetric matrices in this frame; the transpose dictionary of the axis-free basis does not carry over to this frame without the matrices $C_L$ and $C_R$.
+The block $A$ is traceless, and so is $M$. The image is the complex span of $L_{\mathrm{pau},\vec e_x},L_{\mathrm{pau},\vec e_y},L_{\mathrm{pau},\vec e_z}$, of real dimension $6$. The trace is $0$, the determinant of the $2\times2$ image is $B^2$, and the determinant of $M$ is $B^4$. Inside the image, the trace condition is equivalent to $Q_t=0$. The image is closed under the commutator and not under the product. It is not the space of antisymmetric matrices in this basis; the transpose dictionary of the axis-free basis does not carry over to this basis without the matrices $C_L$ and $C_R$.
 
 ### The Quaternion Subspace
 
@@ -833,7 +773,7 @@ $$
 \operatorname{Tr}M=4q_t,\qquad
 \det\mathsf M_2(\tilde Q)=\sum_{\mu}q_\mu^2=q_t^2+q_x^2+q_y^2+q_z^2 .
 $$
-The image is the space of quaternion-shaped blocks, of real dimension $4$. The quadratic determinant of the matrix is positive definite, and it vanishes only at $\tilde Q=0$. The image is closed under multiplication and is a division algebra. The block display is the usual quaternion matrix $\begin{pmatrix}a&b\\-\bar b&\bar a\end{pmatrix}$, written in the Peirce frame.
+The image is the space of quaternion-shaped blocks, of real dimension $4$. The quadratic determinant of the matrix is positive definite, and it vanishes only at $\tilde Q=0$. The image is closed under multiplication and is a division algebra. The block display is the usual quaternion matrix $\begin{pmatrix}a&b\\-\bar b&\bar a\end{pmatrix}$, written in the matrix-unit basis.
 
 ### The Anti-Quaternion Subspace
 
@@ -896,9 +836,9 @@ of real dimensions $2+6$, $4+4$ and $4+4$. The first is the scalar–vector spli
 
 ## The Comparison Table
 
-**The three frames.** The table sets the Peirce frame beside the coefficient basis, which is the frame of *$M_4(\mathbb{C})$ Axis-Free Representation*, and beside a generic frame $C^{-1}L(\tilde Q)C$ with $C\in GL_4(\mathbb{C})$. It is stated here, at the end of this article, because the Peirce frame is the one this article builds; the coefficient article lists its own properties and does not compare them.
+**The three bases.** The table sets the matrix-unit basis beside the coefficient basis, which is the basis of *$M_4(\mathbb{C})$ Axis-Free Representation*, and beside a generic basis $C^{-1}L(\tilde Q)C$ with $C\in GL_4(\mathbb{C})$. It is stated here, at the end of this article, because the matrix-unit basis is the one this article builds; the coefficient article lists its own properties and does not compare them.
 
-| Property | Peirce (this frame) | Coefficient (axis-free) | Generic |
+| Property | matrix-unit (this basis) | Coefficient (axis-free) | Generic |
 |---|---|---|---|
 | entries in $\{0,\pm1,\pm i\}$ | yes | yes | no |
 | entries in $\{0,\pm1\}$ | no | yes | no |
@@ -909,50 +849,49 @@ of real dimensions $2+6$, $4+4$ and $4+4$. The first is the scalar–vector spli
 | unitary over $\mathbb{C}$ | yes | yes | no |
 | the entries are the signs of the multiplication table | no | yes | no |
 | tensor-product display | yes | no | no |
-| idempotents adapted to the frame | yes | no | no |
 | cyclic symmetry of $x,y,z$ | no | yes | no |
 | the stitch is a sign matrix $\operatorname{diag}(\pm1)$ | no | yes | no |
 | transpose is the conjugation | no | yes | no |
 | $Q_8$ acting on $\mathbb{R}^4$ | no | yes | no |
 
-**The reading of the table.** No column says yes in every row. The two computed frames trade one bundle of properties for the other, and neither is a defect of the other: the Peirce frame keeps the tensor display, the idempotents and the unitary entries, and gives up realness, integrality and sparsity; the coefficient basis keeps the real integers and the signed permutations, and gives up the idempotents and the tensor display. The generic column has none of the properties, and it is the column of almost every frame.
+**The reading of the table.** No column says yes in every row. The two computed bases trade one bundle of properties for the other, and neither is a defect of the other: the matrix-unit basis keeps the tensor display and the unitary entries, and gives up realness, integrality and sparsity; the coefficient basis keeps the real integers and the signed permutations, and gives up the tensor display. The generic column has none of the properties, and it is the column of almost every basis.
 
-**The invariants are common to all three columns.** Trace $4Q_t$, determinant $\langle\tilde Q\rangle_{\natural}^2$, characteristic polynomial $((\lambda-Q_t)^2+B^2)^2$, spectrum $Q_t\pm iB$ twice, rank in $\{0,2,4\}$: none of these is a row of the table, because none of them distinguishes the frames. They are properties of the element, and the element is the same in all of them.
+**The invariants are common to all three columns.** Trace $4Q_t$, determinant $\langle\tilde Q\rangle_{\natural}^2$, characteristic polynomial $((\lambda-Q_t)^2+B^2)^2$, spectrum $Q_t\pm iB$ twice, rank in $\{0,2,4\}$: none of these is a row of the table, because none of them distinguishes the bases. They are properties of the element, and the element is the same in all of them.
 
-**What the table does not decide.** It does not name a preferred representation and it does not compare elements: a row is a property of an array, and an array is a display of an operator in a frame. The two frames display the same operators, related by the Peirce change $C_{\Pi}$ of §*The Switch to the Axis-Free Matrices*, and each row says what one display makes visible and the other does not.
+**What the table does not decide.** It does not name a preferred representation and it does not compare elements: a row is a property of an array, and an array is a display of an operator in a basis. The two bases display the same operators, related by the matrix-unit change $C_{\mathrm{mu}}$ of §*The Switch to the Axis-Free Matrices*, and each row says what one display makes visible and the other does not.
+
 
 ## Summary
 
-The standard Peirce frame is built from the root $\vec{Ζ}=i\vec e_z$, whose square is $e_t$. The two idempotents are $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\vec{Ζ})/2$, the two mixed units are $\vec\Pi_{\mathrm{nil},\pm}=(i\vec e_x\pm\vec e_y)/2$, and the frame is $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$. The root is the only choice made: it fixes the idempotents, the frame is fixed by them up to the scale of the mixed units, and the roots form a two-parameter family, of which the six coordinate roots give the three coordinate frames up to relabelling and the exchange of the idempotents.
+The $4\times4$ Pauli representation is the regular representation of the biquaternion algebra built from the $2\times2$ Pauli image. The matrix-unit basis $\mathcal{E}=(E_{11},E_{21},E_{12},E_{22})$ of $M_2(\mathbb{C})$ has preimage $\mathcal{F}=(F_1,F_2,F_3,F_4)$ under the isomorphism $\mathsf M_2$, and in this basis left multiplication by $A=\mathsf M_2(\tilde Q)$ is $\mathrm I_2\otimes A$ while right multiplication is $A^{\mathsf T}\otimes\mathrm I_2$.
 
-The left matrix is $\mathrm I_2\otimes\mathsf M_2(\tilde Q)$ and the right matrix is $\mathsf M_2(\tilde Q)^{\mathsf T}\otimes\mathrm I_2$. The four left matrices and the four right matrices are monomial, with entries $0,\pm1,\pm i$, unitary, of determinant one; each family is a basis of its copy. The stitch between the two matrices is $R(\tilde Q)=\mathsf P L(\tilde Q)^{\mathsf T}\mathsf P$, a pure swap with no signs, and the switch from the coefficient basis is $L=C_{\Pi}^{-1}L_{\mathrm{axf}}C_{\Pi}$, $R=C_{\Pi}^{-1}R_{\mathrm{axf}}C_{\Pi}$, with $\det C_{\Pi}=-\tfrac14$ and $C_{\Pi}^{\mathsf T}DC_{\Pi}=\tfrac12\mathsf P$. The switch itself is one matrix and its inverse, in four columns each, and it splits into two $2\times2$ blocks: the idempotents in the plane of $e_t,\vec e_z$, the nilpotents in the plane of $\vec e_x,\vec e_y$, the two planes never mixed. The columns of $C_{\Pi}^{-1}$ read the other way give $e_t=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}$, $\vec e_x=-i(\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-})$, $\vec e_y=\vec\Pi_{\mathrm{nil},-}-\vec\Pi_{\mathrm{nil},+}$, $\vec e_z=i(\tilde\Pi_{\mathrm{id},-}-\tilde\Pi_{\mathrm{id},+})$, and the coefficient columns change by $q_e=C_{\Pi}p$, $p=C_{\Pi}^{-1}q_e$.
+The left matrix is $\mathrm I_2\otimes\mathsf M_2(\tilde Q)$ and the right matrix is $\mathsf M_2(\tilde Q)^{\mathsf T}\otimes\mathrm I_2$. The four left matrices and the four right matrices are monomial, with entries $0,\pm1,\pm i$, unitary, of determinant one; each family is a basis of its copy. The stitch between the two matrices is $R(\tilde Q)=\mathsf P L(\tilde Q)^{\mathsf T}\mathsf P$, a pure swap with no signs, and the switch from the coefficient basis is $L=C_{\mathrm{mu}}^{-1}L_{\mathrm{axf}}C_{\mathrm{mu}}$, $R=C_{\mathrm{mu}}^{-1}R_{\mathrm{axf}}C_{\mathrm{mu}}$, with $\det C_{\mathrm{mu}}=-\tfrac14$ and $C_{\mathrm{mu}}^{\mathsf T}DC_{\mathrm{mu}}=\tfrac12\mathsf P$. The switch itself is one matrix and its inverse, in four columns each, and it splits into two $2\times2$ blocks: the first two basis vectors lie in the plane of $e_t,\vec e_z$, the last two in the plane of $\vec e_x,\vec e_y$, and the two planes are never mixed.
 
-The trace is $4Q_t$, the determinant is $\langle\tilde Q\rangle_{\natural}^2$, and the eigenvalues are $Q_t\pm iB$, each twice. The six subspaces are the scalar, traceless, quaternion-shaped, anti-quaternion-shaped, Hermitian and anti-Hermitian matrices of the image, of real dimensions $2,6,4,4,4,4$, with the traces and determinants of the table of §*The Six Subspaces*.
+The trace is $4Q_t$, the determinant is $\langle\tilde Q\rangle_{\natural}^2$, and the eigenvalues are $Q_t\pm iB$, each twice.
 
 The sixteen products $L_{\mathrm{pau},e_\mu}R_{\mathrm{pau},e_\nu}$, the coefficient matrix $c(M)$ and the length $\ell(M)=\operatorname{rank}c(M)$ are the subject of the companion article *$M_4(\mathbb{C})$ Pauli Representation : Operators*, together with the congruence that makes the length survive a change of element basis.
 
-The comparison of §*The Comparison Table* closes the article: no frame says yes in every row, the Peirce frame trades realness and sparsity for the tensor display and the idempotents, and the trace, the determinant, the spectrum and the rank are the same in every frame because they are properties of the element.
+The trace, the determinant, the spectrum and the rank are the same in every basis because they are properties of the element.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\mathcal{P}=(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ | the standard Peirce frame |
-| $\vec{Ζ}=i\vec e_z$ | the root, $\vec{Ζ}^2=e_t$ |
-| $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$ | the two idempotents |
-| $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec e_x\pm\vec e_y)$ | the two mixed units |
+| $\mathcal{E}=(E_{11},E_{21},E_{12},E_{22})$ | the matrix-unit basis of $M_2(\mathbb{C})$ |
+| $F_1,\dots,F_4$ | their preimages in $\mathbb{B}$ under $\mathsf M_2$ |
+| $\mathcal{F}=(F_1,F_2,F_3,F_4)$ | the matrix-unit basis of $\mathbb{B}$ |
 | $L_{\mathrm{pau},e_\mu}$, $R_{\mathrm{pau},e_\mu}$ | the left and right matrices of the four units |
 | $L(\tilde Q)$, $R(\tilde Q)$ | the left and right matrices of $\tilde Q$ |
 | $A=\mathsf M_2(\tilde Q)$ | the $2\times2$ image, the block of $L(\tilde Q)$ |
 | $\sigma_1,\sigma_2,\sigma_3$ | the Pauli matrices, $\mathsf M_2(\vec e_k)=-i\sigma_k$ |
-| $C_{\Pi}$ | the Peirce change, columns the frame vectors in the coefficient basis |
-| $\tau_1,\dots,\tau_4$ | the four frame vectors $\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-}$ |
+| $C_{\mathrm{mu}}$ | the change matrix, columns the basis vectors in the coefficient basis |
+| $\tau_1,\dots,\tau_4$ | the four basis vectors $F_1,F_2,F_3,F_4$ |
 | $e_1,\dots,e_4$ | the four units $e_t,\vec e_x,\vec e_y,\vec e_z$ |
-| $q_e$, $p$ | the coefficient column and the Peirce column of an element, $q_e=C_{\Pi}p$ |
-| $D=\operatorname{diag}(1,-1,-1,-1)$ | the Gram matrix of the plain product in the coefficient basis, $C_{\Pi}^{\mathsf T}DC_{\Pi}=\tfrac12\mathsf P$ |
+| $q_e$, $p$ | the coefficient column and the matrix-unit column, $q_e=C_{\mathrm{mu}}p$ |
+| $D=\operatorname{diag}(1,-1,-1,-1)$ | the Gram matrix of the plain product in the coefficient basis, $C_{\mathrm{mu}}^{\mathsf T}DC_{\mathrm{mu}}=\tfrac12\mathsf P$ |
 | $\mathbb{B}_L,\mathbb{B}_R$ | the two four-dimensional copies, $\rho_L(\mathbb{B})$ and $\rho_R(\mathbb{B})$ |
 | $\mathsf P$ | the swap matrix, $\mathsf P(A\otimes B)\mathsf P=B\otimes A$ |
-| $C_L=\mathrm I_2\otimes\sigma_2$, $C_R=\sigma_2\otimes\mathrm I_2$ | the transpose dictionaries of the Peirce frame |
+| $C_L=\mathrm I_2\otimes\sigma_2$, $C_R=\sigma_2\otimes\mathrm I_2$ | the transpose dictionaries |
 | $\langle\tilde Q\rangle_{\natural}$ | $Q_t^2+Q_x^2+Q_y^2+Q_z^2$ |
 | $\langle X,Y\rangle_*=\operatorname{Sc}(XY^{*})$ | the Hermitian form on $\mathbb{B}$ |
 | $B^2$ | $Q_x^2+Q_y^2+Q_z^2$ |
@@ -963,7 +902,6 @@ The comparison of §*The Comparison Table* closes the article: no frame says yes
 **Families of Matrix Representations** and the general theory:
 
 - [Families of Matrix Representations](families-of-matrix-representations.html), for the two families, the stitch and the change of frame in general.
-- [Subspaces and Decompositions of the Biquaternion Algebra](subspaces-and-decompositions-of-the-biquaternion-algebra.html), for the six subspaces and the three decompositions.
 - [The Element, the Coordinates and the Conjugations in the Biquaternion Algebra](the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html), for the four conjugations and the coordinate systems.
 - [$M_2(\mathbb{C})$ Pauli Representation](m2c-pauli-representation.html), for this article continued at the element size: the block $A$ read on its own, with the trace $2Q_t$, the determinant $\langle\tilde Q\rangle_{\natural}$ and the four norms.
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra and the multiplication table.

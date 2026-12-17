@@ -47,7 +47,7 @@ The section is twelve articles in five subsections. The six canonical quantisati
 |---|---|---|---|---|
 | 1 | [The Mode Expansion](the-mode-expansion-peter-weyl-the-fourier-transform-and-the-character-expansion.html) | the basis | Peter–Weyl, the orthogonality relations, Plancherel | the two groups of a field, the translations always abelian; the abelian degeneration to Fourier, with the biquaternion kernel as the character of the additive group and the shell as the zero set of a polynomial; the class-function degeneration, and the obstruction that a simple group has only the trivial character |
 | 2 | [The Lagrangian and the Second Quantisation](the-lagrangian-and-the-second-quantisation.html) | the postulate's ledger | the four steps of a second quantisation | the Peierls bracket from the Green functions, the Dirac bracket for the constrained cases, the promotion, the representation on a Fock space; which of the four the corpus performs, which it assumes, and that the promotion is a postulate |
-| 3 | this page | the index | nothing | the sixteen, in order, and where each sits; no native ladder, no native vertex, no derivation of the Standard Model |
+| 3 | this page | the index | nothing | the sixteen, in order, and where each sits; no native ladder, no native vertex, no derivation of the Standard Model from the algebra alone (the primordial $\mathrm{SU}(4)$ model recovers it below $M_{\mathrm{VR}}$) |
 | 4 | [The Biquaternion Vacuum as a Minimal Idempotent](the-biquaternion-vacuum-as-a-minimal-idempotent.html) | the state | the algebra's own idempotents | the vacuum as a zero divisor; the minimal left ideal as the one-particle module; the vacuum manifold; the field vacuum is not an idempotent |
 | 5 | [Fock Space and Creation/Annihilation Operators](fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html) | the ladder | the symmetric or exterior algebra of the module | the one-particle space, the field expansions, the creators from the two quantisations, the number operator; three gradings; one fermionic mode inside the algebra and what its creator creates |
 | 6 | [The Grading, Fermion Parity and the Two Sectors](the-grading-fermion-parity-and-the-two-sectors-in-biquaternionic-form.html) | the ladder | the ambient Clifford algebra $\mathrm{Cl}_{1,3}$ | $\mathbb{B}=\mathrm{Cl}_{0}$ as the bosonic sector; parity as a scalar sign and never a factor of the operator; the twist as conjugation by the volume element |
@@ -72,7 +72,7 @@ What the rows make visible about order. Read down the table, the imports accumul
 
 **No native interaction.** The quartic vertex is imported. The corpus has the interacting scalar action and not its $S$-matrix, and the reason is the same one.
 
-No derivation of the Standard Model. The algebra's compact group is $\mathrm{U}(2)$; the strong group, weak isospin and the nineteen parameters are outside it.
+No derivation of the Standard Model from the algebra's own carrier. The algebra's compact group is $\mathrm{U}(2)$; the strong group, weak isospin and the nineteen parameters are outside it. The Standard Model is recovered separately, by the primordial model — one gauge group $\mathrm{SU}(4)$, one coupling, one declaration — below $M_{\mathrm{VR}}$: the breaking gives $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the weak pair arrives at $M_{\mathrm{VR}}$ on the stage doublet's right index.
 
 ## Situation in Case of a Particular Spatial Direction
 

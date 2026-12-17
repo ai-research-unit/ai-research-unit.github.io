@@ -10,7 +10,7 @@ $$
 
 the four quaternion units $e_t, \vec e_x, \vec e_y, \vec e_z$ kept and the new scalar imaginary $i$ adjoined as a **central** element. This article fixes the algebra: the construction by the tensor product, the multiplication and its table, the algebra axioms, the multiplication as a scalar extension, the centre and the structure map, the presentation by generators and relations, and the absence of division. The element, its three coordinate systems, the two scalar readings and the complex structure $J$ are *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*; the matrix model is *$M_2(\mathbb{C})$ Pauli Representation*; the hyperbolic basis of the plain scalar part is filed with the plain product, after the forms.
 
-The multiplication is stated here at the level of the basis, the table and bilinearity. Its scalar–vector form, the four general products, their relations and their comparison are *The Four General Products and Their Relations over the Biquaternion Algebra*. The four conjugations, their group, their fixed spaces and the lattice they form are *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*, *The Group of Involutions of the Biquaternion Algebra* and *Subspaces and Decompositions*. The algebra read over the real scalars is in *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*. No form appears here: the forms and their algebraic norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*.
+The multiplication is stated here at the level of the basis, the table and bilinearity. Its scalar–vector form, the four general products, their relations and their comparison are *The Four General Products and Their Relations over the Biquaternion Algebra*. The four conjugations and their group are *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra* and *The Group of Involutions of the Biquaternion Algebra*. The algebra read over the real scalars is in *The Element, the Coordinates and the Conjugations in the Biquaternion Algebra*. No form appears here: the forms and their algebraic norms are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*.
 
 This article opens the group *The Algebra and Its Vector Spaces* and the Biquaternions category. It is self-contained up to the quaternion algebra $\mathbb{H}$, whose basis, multiplication and conjugation are assumed. The construction of $\mathbb{B}$ taken as a stack of three layers, with the proof that the third layer is a scalar extension and not a rung of the Cayley–Dickson doubling, is *The Cayley–Dickson Construction of the Biquaternion Algebra*, below this article in this category; the same algebra declared from the four units and the central scalar, without a base field inside the vector part, is *The Axis-Free Construction of the Biquaternion Algebra*, before it.
 
@@ -137,7 +137,7 @@ $$
 \mathbb{H} \longrightarrow \mathbb{B}, \quad h \longmapsto 1 \otimes h ,
 $$
 
-are unital algebra homomorphisms over $\mathbb{R}$ with commuting images (*Tensor Products of Algebras*); the commuting of the images is the statement that the scalars are central, used in the next section. The second image is the real quaternion subspace $\mathbb{B}_{H} = \mathbb{R}e_t + \mathbb{R}\vec e_x + \mathbb{R}\vec e_y + \mathbb{R}\vec e_z$, and on it the multiplication is the quaternion product of *Quaternion Algebra*.
+are unital algebra homomorphisms over $\mathbb{R}$ with commuting images (*Tensor Products of Algebras*); the commuting of the images is the statement that the scalars are central, used in the next section. The second image is the real quaternion subalgebra $\mathbb{H}\subset\mathbb{B}$, spanned over $\mathbb{R}$ by $e_t,\vec e_x,\vec e_y,\vec e_z$, and on it the multiplication is the quaternion product of *Quaternion Algebra*.
 
 ## The Scalars, the Centre and the Structure Map
 
@@ -149,7 +149,7 @@ $$
 \digamma_{\mathrm{map}} : \mathbb{C} \longrightarrow Z(\mathbb{B}) , \qquad \digamma_{\mathrm{map}}(A) = Ae_t ,
 $$
 
-with image the scalar line $\mathbb{C}e_t = \mathbb{B}_{C}$, and the scalar action is $A \tilde Q = \digamma_{\mathrm{map}}(A)\tilde Q$, applied to the four complex coefficients. The image is central, so the action is compatible with the product,
+with image the scalar line $\mathbb{C}e_t$, and the scalar action is $A \tilde Q = \digamma_{\mathrm{map}}(A)\tilde Q$, applied to the four complex coefficients. The image is central, so the action is compatible with the product,
 
 $$
 A(\tilde Q_1 \tilde Q_2) = (A \tilde Q_1)\tilde Q_2 = \tilde Q_1(A \tilde Q_2) , \qquad A \in \mathbb{C} ,
@@ -172,7 +172,7 @@ the compatibility demanded at the product being exactly the formula above. Centr
 **Proposition.** The centre of $\mathbb{B}$ is the complex line spanned by $e_t$:
 
 $$
-Z(\mathbb{B}) = \mathbb{C} \otimes_{\mathbb{R}} Z(\mathbb{H}) = \mathbb{C} \otimes_{\mathbb{R}} \mathbb{R} = \mathbb{C} = \mathbb{B}_{C} .
+Z(\mathbb{B}) = \mathbb{C} \otimes_{\mathbb{R}} Z(\mathbb{H}) = \mathbb{C} \otimes_{\mathbb{R}} \mathbb{R} = \mathbb{C} .
 $$
 
 **Proof.** The centre of a tensor product of algebras over a field is the tensor product of their centres, and $Z(\mathbb{C}) = \mathbb{C}$ while $Z(\mathbb{H}) = \mathbb{R}$. In coordinates, $[\tilde Q, \vec e_x] = 2Q_z \vec e_y - 2Q_y \vec e_z$ vanishes exactly when $Q_y = Q_z = 0$, and $[\tilde Q, \vec e_y]$ vanishes exactly when $Q_x = Q_z = 0$, so centrality forces $Q_x = Q_y = Q_z = 0$; conversely every $Q_t e_t$ is central because $i$ commutes with the units.
@@ -271,8 +271,7 @@ The algebra is central simple of dimension four. The element, its three coordina
 | $(\vec Q_1, \vec Q_2) = \sum_k Q_{1k} Q_{2k}$ | complex bilinear dot product of the vector parts |
 | $\vec Q_1 \times \vec Q_2$ | complex bilinear cross product of the vector parts |
 | $\digamma_{\mathrm{map}} : \mathbb{C} \to Z(\mathbb{B})$, $A \mapsto Ae_t$ | the structure map of the complex algebra |
-| $\mathbb{B}_{C} = \mathbb{C}e_t$ | the centre, equal to the scalar line |
-| $\mathbb{B}_{H} = \mathbb{R}e_t + \mathbb{R}\vec e_x + \mathbb{R}\vec e_y + \mathbb{R}\vec e_z$ | the quaternion subspace |
+| $\mathbb{H}\subset\mathbb{B}$ | the real quaternion subalgebra, spanned over $\mathbb{R}$ by $e_t,\vec e_x,\vec e_y,\vec e_z$ |
 | ${}^{\natural}$, $\bar{\cdot}$ | the quaternion and the coefficient conjugation |
 | ${}^{*} = \bar{\cdot} \circ {}^{\natural} = \natural \circ \bar{\cdot}$ | the Hermitian conjugation |
 | ${}^{\flat} = -{}^{*}$ | the anti-Hermitian conjugation, outside the Klein group |
@@ -288,7 +287,6 @@ The algebra is central simple of dimension four. The element, its three coordina
 - Richard S. Pierce, *Associative Algebras* (Springer, 1982), for the presentation of an algebra by generators and relations and for central simplicity.
 - [The Four General Products and Their Relations over the Biquaternion Algebra](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the scalar–vector form of the multiplication, the four general products and their comparison.
 - [The Group of Involutions](the-group-of-involutions-of-the-biquaternion-algebra.html), for the four conjugations, their Cayley table and their orbits.
-- [Subspaces and Decompositions](subspaces-and-decompositions-of-the-biquaternion-algebra.html), for the subspaces the conjugations single out.
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the quaternionic norm, the invertibility criterion and the zero-divisor cone.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the idempotents, the Peirce decomposition and the matrix model $M_2(\mathbb{C})$.
 - [The $M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the matrix model in full.

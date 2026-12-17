@@ -136,27 +136,17 @@ $$
 \sigma\!\left(\frac{\tilde Q-\sigma\tilde Q}{2}\right)=-\frac{\tilde Q-\sigma\tilde Q}{2}.
 $$
 
-The two subspaces meet only in $0$, and their sum is $\mathbb{B}$.
+The two parts meet only in $0$, and their sum is $\mathbb{B}$.
 
-*Proof.* The identities follow from $\sigma^{2}=\mathrm{id}$ and the real-linearity of $\sigma$; an element of the intersection satisfies $\tilde Q=-\tilde Q$, hence $\tilde Q=0$. The two parts are the fixed and the anti-fixed subspace of $\sigma$.
-
-The fixed space and the anti-fixed space of each of the three are the six subspaces that *Subspaces and Decompositions* takes one by one:
-
-| subgroup | involution | fixed space | anti-fixed space |
-|---|---|---|---|
-| $\{\mathrm{id},{}^{\natural}\}$ | ${}^{\natural}$ | the centre $\mathbb{B}_{C}=\mathbb{C}e_t$ | the vector part |
-| $\{\mathrm{id},{}^{\natural}{}^{*}\}$ | ${}^{\natural}{}^{*}$ | the quaternion subspace $\mathbb{B}_{H}=\mathbb{R}e_t+\mathbb{R}\vec e_x+\mathbb{R}\vec e_y+\mathbb{R}\vec e_z$ | the anti-quaternion subspace $\mathbb{B}_{iH}$ |
-| $\{\mathrm{id},{}^{*}\}$ | ${}^{*}$ | the Hermitian elements | the anti-Hermitian elements |
-
-The Hermitian elements are those with real scalar coefficient and purely imaginary vector coefficients; the anti-Hermitian ones have purely imaginary scalar coefficient and real vector coefficients. The three fixed spaces meet pairwise in the real line $\mathbb{R}e_t$.
+*Proof.* The identities follow from $\sigma^{2}=\mathrm{id}$ and the real-linearity of $\sigma$; an element of the intersection satisfies $\tilde Q=-\tilde Q$, hence $\tilde Q=0$. The two parts are the fixed and the anti-fixed parts of $\sigma$.
 
 ## The Orbits
 
 The group acts on the algebra through its four maps, and the orbit of an element is the set of its four images.
 
-**Theorem.** The orbit of $\tilde Q$ under $G$ has size $1$, $2$ or $4$. The size is $1$ on the real line $\mathbb{R}e_t$; it is $2$ on the elements of the centre, of the quaternion subspace or of the Hermitian elements that are not on that line; and it is $4$ on all other elements.
+**Theorem.** The orbit of $\tilde Q$ under $G$ has size $1$, $2$ or $4$. The size is $1$ on the real line $\mathbb{R}e_t$, it is $2$ when the element is fixed by exactly one of the three non-identity maps, and it is $4$ on all other elements.
 
-*Proof.* The stabilizer of $\tilde Q$ is the set of maps of $G$ fixing it, a subgroup, so its order is $1$, $2$ or $4$ and the orbit has size $4$, $2$ or $1$ by orbit–stabilizer. The element is fixed by the whole group exactly when it is fixed by ${}^{\natural}$ and by ${}^{\natural}{}^{*}$, since ${}^{*}$ is their composite; that intersection is $\mathbb{B}_{C}\cap\mathbb{B}_{H}=\mathbb{R}e_t$, which gives orbit size $1$. The stabilizer has order two exactly when the element is fixed by one of the three non-identity maps and by no second one; the three fixed spaces are $\mathbb{B}_{C}$, $\mathbb{B}_{H}$ and the Hermitian elements, and their pairwise intersections are all $\mathbb{R}e_t$. This gives orbit size $2$ on the stated set and orbit size $4$ on its complement.
+*Proof.* The stabilizer of $\tilde Q$ is the set of maps of $G$ fixing it, a subgroup, so its order is $1$, $2$ or $4$ and the orbit has size $4$, $2$ or $1$ by orbit–stabilizer. The element is fixed by the whole group exactly when it is fixed by ${}^{\natural}$ and by ${}^{\natural}{}^{*}$, since ${}^{*}$ is their composite; that intersection is $\mathbb{R}e_t$, which gives orbit size $1$. The stabilizer has order two exactly when the element is fixed by one of the three non-identity maps and by no second one; the three pairwise intersections of their fixed sets are all $\mathbb{R}e_t$. This gives orbit size $2$ on the stated set and orbit size $4$ on its complement.
 
 **Example.** For $\tilde Q=e_t+2\vec e_x+3i\vec e_x+4i\vec e_y$ the images are
 
@@ -192,7 +182,7 @@ in which $\flat=-{}^{*}$ is one of the new elements; the factor $\pm1$ is centra
 
 ## Summary
 
-The algebra carries the quaternion conjugation ${}^{\natural}$, $\mathbb{C}$-linear, and the Hermitian conjugation ${}^{*}$, antilinear; both are involutions, both reverse the product, and they commute. With the identity and the composite ${}^{\natural}{}^{*}=\bar{\cdot}$ they form the Klein four-group $G=\{\mathrm{id},{}^{\natural},{}^{*},{}^{\natural}{}^{*}\}$, abelian, of exponent two. The four are the four combinations of the two factor conjugations of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, one per tensor factor, which is why there are four. The group has three subgroups of order two, and each gives a splitting of the algebra into a fixed space and an anti-fixed space: the centre and the vector subspace, the quaternion and anti-quaternion subspaces, the Hermitian and anti-Hermitian elements. The orbits have size one, two or four, according as the element lies on the real line, in one of the three fixed spaces off that line, or nowhere. The sign-twisted adjoint $\flat=-{}^{*}$ is not in the group: it reverses the product only up to the central sign.
+The algebra carries the quaternion conjugation ${}^{\natural}$, $\mathbb{C}$-linear, and the Hermitian conjugation ${}^{*}$, antilinear; both are involutions, both reverse the product, and they commute. With the identity and the composite ${}^{\natural}{}^{*}=\bar{\cdot}$ they form the Klein four-group $G=\{\mathrm{id},{}^{\natural},{}^{*},{}^{\natural}{}^{*}\}$, abelian, of exponent two. The four are the four combinations of the two factor conjugations of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, one per tensor factor, which is why there are four. The group has three subgroups of order two, and each gives a splitting of the algebra into a fixed part and an anti-fixed part. The orbits have size one, two or four, according as the element lies on the real line, is fixed by exactly one of the three non-identity maps off that line, or is fixed by none. The sign-twisted adjoint $\flat=-{}^{*}$ is not in the group: it reverses the product only up to the central sign.
 
 ## Summary of Notation
 
@@ -203,7 +193,7 @@ The algebra carries the quaternion conjugation ${}^{\natural}$, $\mathbb{C}$-lin
 | $\bar{\cdot}={}^{\natural}{}^{*}$ | coefficient conjugation, $\bar Q_te_t+\bar Q_x\vec e_x+\bar Q_y\vec e_y+\bar Q_z\vec e_z$ |
 | $G=\{\mathrm{id},{}^{\natural},{}^{*},{}^{\natural}{}^{*}\}$ | the group of the two conjugations, the Klein four-group |
 | $\{\mathrm{id},{}^{\natural}\}$, $\{\mathrm{id},{}^{*}\}$, $\{\mathrm{id},{}^{\natural}{}^{*}\}$ | the three subgroups of order two |
-| fixed, anti-fixed | the subspaces where an involution acts as $+1$ and as $-1$ |
+| fixed, anti-fixed | the parts where an involution acts as $+1$ and as $-1$ |
 | $\flat=-{}^{*}$ | the sign-twisted adjoint, outside $G$ |
 | orbit | the set of the four images of an element, of size $1$, $2$ or $4$ |
 
@@ -211,6 +201,4 @@ The algebra carries the quaternion conjugation ${}^{\natural}$, $\mathbb{C}$-lin
 
 - [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra, its basis and its tensor product
 - [The Element, the Coordinates and the Conjugations](the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html), for the four maps and the scalar–vector form of the product
-- [Subspaces and Decompositions](subspaces-and-decompositions-of-the-biquaternion-algebra.html), for the six subspaces of the three splittings, one to a section
-- [Subspaces and Decompositions](subspaces-and-decompositions-of-the-biquaternion-algebra.html), for the relations between the six and the lattice they form
 - [Adjoint Pair of $L$ and $R$ Operators](adjoint-pair-of-l-and-r-operators.html), for the matrix images of the four maps

@@ -34,7 +34,7 @@ The entropy functional was "not a test because unverified". It is now verified a
 
 ### 6. The one word that judges a route
 
-A scale, a dynamics or a selection principle can break equivalence. For each, ask: **forced or inserted?** Every route so far is inserted — the Dirac mass term, the Maxwell representative and the frame field were chosen, not forced.
+A scale, a dynamics or a selection principle can break equivalence. For each, ask: **forced or inserted?** Every route so far is inserted — the Dirac mass term, the Maxwell representative and the frame field were chosen, not forced. On the dynamics route the corpus records why no action is written: the material sector is where the forces and the Lagrangian live and the informational sector is where the states, observables and the Born weight live, not a second set of fields to couple to, so a cross-sector dynamics would be a force between the sector of fields and the sector of states; what crosses the split is shared algebraic structure — the Lorentz group acting on both, the null cone read twice, the conjugations, the four conservation laws — none of it a vertex and none with a coupling constant. An inserted sector-mixing coupling would carry an undetermined strength, and that is the insertion the test of a route rejects.
 
 ## What the Article Does Not Claim
 
