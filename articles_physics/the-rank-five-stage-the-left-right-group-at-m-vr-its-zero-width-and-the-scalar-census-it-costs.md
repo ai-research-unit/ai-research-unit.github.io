@@ -238,7 +238,7 @@ The word needs a section, because in standard field theory it has no referent. A
 
 What the corpus actually does, stated plainly. The primordial model has one gauge group, $\mathrm{SU}(4)$, one coupling and one declaration above $M_{\mathrm{VR}}$, and it recovers the Standard Model below $M_{\mathrm{VR}}$. It does not claim that a factor is created dynamically by breaking the fifteen alone. It claims that the effective description at $M_{\mathrm{VR}}$ has fifteen generators, of which nine are the kernel and six are borne by an index — and that this fifteen is not a subalgebra of the old fifteen but a rearrangement of them. The rank arithmetic $3+1+1=5$ is a statement about the description at the scale. The arrival is licensed by one postulate, the representation of $\Xi$ carrying the right index, and it is the corpus's construction of the weak sector: with the breaking $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ at the same scale, the stage is the left–right group, then $Y=T_{3R}+\tfrac12(B-L)$ leaves the Standard Model at rank four, and the electroweak vacuum at $v$ leaves rank three.
 
-The honest status is therefore this: the recovery of the Standard Model from the primordial $\mathrm{SU}(4)$ model is the corpus's construction, and the one place it spends a postulate is the doublet index carried by $\Delta_R$. A reader who dislikes the postulate is entitled to; what is not available is an arrival without one, and the corpus says so in the article that introduces it.
+The honest status is therefore this: the recovery of the Standard Model from the primordial $\mathrm{SU}(4)$ model is the corpus's construction, and the one structural postulate is the doublet index carried by $\Delta_R$; the further choices are parameters of the threshold sector, $g_L$, $g_R$, $v_R$, $\lambda_R$, $\lambda_R'$, $\kappa$, $\lambda_X$, listed in the threshold ledger. A reader who dislikes the postulate is entitled to; what is not available is an arrival without one, and the corpus says so in the article that introduces it.
 
 What the arrival would have to look like to be a dynamical derivation of the weak couplings rather than a construction of the weak sector from the one postulated index. Three things, and the corpus has none of them: **a dynamics** in which the weak couplings are generated rather than inserted; **a criterion** distinguishing a factor that arrived at $M_{\mathrm{VR}}$ from one that was always there with all its bosons at that scale; and **a prediction** at a scale where the two differ. The corpus's own review states the consequence without softening it: *no experiment today separates it from the Standard Model.*
 
@@ -398,9 +398,45 @@ The sixteen components around this vacuum split as follows.
 | coloured $(\mathbf3,\mathbf1,\mathbf2)$, a=1 slot | $6$ | $-2\lambda_R' v_R^2$ |
 | coloured $(\mathbf3,\mathbf1,\mathbf2)$, a=2 (vev) slot | $6$ | flat in $V(\Delta_R)$; lifted by the $\Xi$–$\Delta_R$ cross-coupling |
 
-Two rows need a word. The six components in the a=1 slot are massive from the quartic alone, with $m^2=-2\lambda_R'v_R^2$, as long as $\lambda_R'\neq0$. The six in the a=2 slot are the rotations of the stage doublet's lepton-line vacuum into the spatial lines: the same six $\mathrm{SU}(4)\to\mathrm{U}(3)$ directions in which $\Xi$'s sextet is flat, so $V(\Delta_R)$ by itself leaves them massless. In the combined potential six combinations of the twelve real modes (the sextet of $\Xi$ and these six) are the longitudinal modes of the six leptoquarks; the orthogonal six need a cross-coupling between the two scalars, which the gauge group allows (terms such as $\operatorname{tr}(\Delta_R^\dagger\Xi\Delta_R)$ and its squares). With such a coupling the relative orientation of the two vacuum lines gets a mass at the stage's scale and all twelve decouple; without it six colour-triplet scalars remain massless and the model is excluded. The corpus does not yet write that cross-coupling or its coefficient.
+Two rows need a word. The six components in the a=1 slot are massive from the quartic alone, with $m^2=-2\lambda_R'v_R^2$, for $\lambda_R'\neq0$. The six in the a=2 slot are the rotations of the stage doublet's lepton-line vacuum into the spatial lines: the same six $\mathrm{SU}(4)\to\mathrm{U}(3)$ directions in which the matrix's sextet is a would-be Goldstone, so $V(\Delta_R)$ by itself leaves them flat. In the combined potential six combinations of the twelve real modes are the longitudinal modes of the six leptoquarks; the orthogonal six are lifted by the cross-coupling the gauge group allows, and its leading term is the cubic
 
-The price is two new parameters, $\lambda_R$ and $\lambda_R'$ (with $\mu_R$ fixed by $v_R$), in a second potential beside the corpus's potential for $\Xi$, plus the coefficient of the cross-coupling.
+$$
+V_{\mathrm{cross}}=\kappa\operatorname{tr}_2\bigl(\Delta_R^{\dagger}\,\Xi\,\Delta_R\bigr),
+$$
+
+with $\kappa$ of mass dimension one and the trace over the $\mathrm{SU}(2)_R$ indices. On a rotation $u$ of the lepton line, with $\Xi=v_C\operatorname{diag}(-3,1,1,1)$ and $\Delta_R=v_R\,u\otimes(0,1)^{\mathsf T}$, the term is $\kappa v_R^2v_C(1-4\cos^2\theta)$: it is $-3\kappa v_R^2v_C$ on the lepton line and $+\kappa v_R^2v_C$ on a spatial line, it selects the lepton line for $\kappa>0$, and its second derivative at $\theta=0$ is $8\kappa v_R^2v_C$; with the canonical kinetic term the six flat real components get
+
+$$
+m^2=8\kappa v_C
+$$
+
+at leading order. Two quartic cross-couplings are renormalisable and also lift: with $G=\Delta_R^\dagger\Delta_R$,
+
+$$
+V_{\mathrm{cross}}^{\prime}=\lambda_X\operatorname{tr}_2\bigl(\Delta_R^\dagger\Xi^2\Delta_R\bigr)+\lambda_t\operatorname{tr}G\;\operatorname{tr}(\Xi^2)+\lambda_s\operatorname{tr}G\;(\operatorname{tr}\Xi)^2,
+$$
+
+with dimensionless coefficients. The first is the one that splits the lines: on the lepton line $\operatorname{tr}_2(\Delta_R^\dagger\Xi^2\Delta_R)=9v_R^2v_C^2$, on a spatial line $v_R^2v_C^2$, an $8\lambda_Xv_R^2v_C^2$ difference; the other two are proportional to $\operatorname{tr}G$ and shift the depth without splitting. Both the cubic and the quartics correct the matrix's vacuum eigenvalue and the sextet mass: the relative size is $\kappa v_R^2/\mu_X^2$ for the cubic and $\lambda_X v_R^2v_C^2/\mu_X^2$ for the quartic, each a fraction of the sextet mass. At $\kappa=\lambda_X=0$ six colour-triplet scalars remain massless and the model is excluded.
+
+**Naturalness of $\kappa$.** $\kappa$ has mass dimension one and no symmetry protects it, since nothing forbids the cubic and no parity takes $\Delta_R\to-\Delta_R$ while leaving $\Xi$ fixed. Its natural size is the largest scale in the sector, $\kappa\sim v_C$ or $\kappa\sim M_{\mathrm{VR}}$; a value far below $v_C$ is a tuning and is stated as one. No relation between $\kappa$ and the other couplings is assumed.
+
+**The threshold ledger.** Relative to the one-group phase the threshold sector adds seven parameters — $g_L$, $g_R$, $v_R$ (equivalently $\mu_R$), $\lambda_R$, $\lambda_R'$ and the cross-coupling coefficients $\kappa$, $\lambda_X$ (with $\lambda_t,\lambda_s$ shifting depth only) — beside the one structural postulate, the weak index; the electroweak doublet $H$ and its potential are the Standard Model's own. The assumptions, listed once: (i) the weak index on $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$; (ii) the stage doublet placed at $M_{\mathrm{VR}}$ with $v_R\simeq v_C$; (iii) $g_L,g_R$ free at the threshold; (iv) $\kappa\sim v_C$ by naturalness, not by symmetry; (v) $\lambda_X$ of natural size, $\lambda_X=O(1)$.
+
+### The Alignment of the Two Vacua
+
+The two scales are set by two unrelated potentials. The matrix's is
+
+$$
+v_C^2=\frac{\mu_\Xi^2}{4c},\qquad c=\tfrac{7}{12}\lambda_1+\lambda_2,
+$$
+
+and the stage doublet's is
+
+$$
+v_R^2=\frac{\mu_R^2}{2(\lambda_R+\lambda_R')}.
+$$
+
+No symmetry relates $\lambda_1,\lambda_2$ to $\lambda_R,\lambda_R'$ or $\mu_\Xi$ to $\mu_R$: the two potentials are invariants of different fields, and nothing in $\mathrm{SU}(4)$ connects them. Equality $v_R=v_C$ is therefore one equation on the threshold parameters, not a result. There are two readings. If the stage is a point, the two breakings occur at one scale by definition and the equality defines the matching scale; that is the corpus's reading and assumption (ii). If the equality is relaxed, $v_R\neq v_C$, the right triplet and the stage doublet sit at different scales, the stage is a band of width $|v_R-v_C|$, and the census $32=9+23$ is unchanged while the zero-width reading fails. A derivation would need a symmetry or a UV completion tying the quartics; the model has neither, and the assumption is stated wherever the stage is used.
 
 ### What the potential would look like if $\Xi$ were a $(\mathbf4,\mathbf1,\mathbf2)$
 

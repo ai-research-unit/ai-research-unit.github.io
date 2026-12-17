@@ -66,7 +66,7 @@ g_4(M_{\mathrm{VR}})\ \longrightarrow\ \bigl(g_3(M_{\mathrm{VR}}),\,g_{B-L}(M_{\
 g_L(M_{\mathrm{VR}}),\ g_R(M_{\mathrm{VR}})\ \text{free}.
 $$
 
-The first two are inheritance; the last two are matched only by the corpus's threshold assumption. Hypercharge is then the combination $Y=T_{3R}+\tfrac12(B-L)$, so $g_Y$ is fixed by $g_R$ and $g_{B-L}$.
+The first two are inheritance; the last two are matched only by the corpus's threshold assumption. Hypercharge is then the combination $Y_{\mathrm{interval}}=T_{3R}+\tfrac12(B-L)$ (the stage rung has $Y_{\mathrm{stage}}=\tfrac12(B-L)$), so $g_Y$ is fixed by $g_R$ and $g_{B-L}$.
 
 The corpus's condition and its failure, stated once: the natural boundary condition is equal couplings at the restructuring, $g_3=g_{B-L}=g_4$ — that condition fixes one number, the normalisation $\sin^2\theta_W=\tfrac38$ at $M_{\mathrm{VR}}$, and the corpus computes that the measured couplings are met four decades apart, $3.33\times10^{-7}$ and $3.20\times10^{-3}$, that is $3.27\times10^{-7}$ and $3.20\times10^{-3}$ — no single threshold satisfies it.
 

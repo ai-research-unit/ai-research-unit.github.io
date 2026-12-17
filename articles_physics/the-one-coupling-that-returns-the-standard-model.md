@@ -47,7 +47,7 @@ $$
 g_3=g_4,\qquad g_{B-L}^2=\tfrac38g_4^2 .
 $$
 
-2.2 At the same threshold, the second step. Hypercharge is the combination $Y=T_{3R}+\tfrac12(B-L)$, so its field is a mixture and its coupling is the harmonic sum, with the coefficient $\tfrac12$ squared:
+2.2 At the same threshold, the second step. Hypercharge is the combination $Y_{\mathrm{interval}}=T_{3R}+\tfrac12(B-L)$, so its field is a mixture and its coupling is the harmonic sum, with the coefficient $\tfrac12$ squared:
 
 $$
 \frac{1}{g_Y^2}=\frac{1}{g_R^2}+\frac{1}{4g_{B-L}^2} .

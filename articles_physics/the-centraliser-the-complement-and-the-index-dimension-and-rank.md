@@ -192,7 +192,7 @@ A scalar multiplet can, and only a multiplet can. A multiplet is specified by it
 
 This is the precise content of the phrase "arrives with the index". The weak force is not manufactured; it was never absent from the *representation theory*, only from the *algebra*. The restructuring is the moment the difference stops mattering, because the object carrying the index is the object doing the breaking.
 
-And it is why the word is "index" and not "sector". A new sector would be new fields with new couplings — a new group, a new scale, a new dynamics. An index is a property of a field the model already has. The whole economy of the construction is in that distinction, and it is the distinction the earlier version of this work lost when it proposed a confining sector.
+And it is why the word is "index" and not "sector". A new sector would be new fields with new couplings — a new group, a new scale, a new dynamics. An index is a property of a field the spectrum contains at that scale: at $M_{\mathrm{VR}}$ the field is the stage doublet $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$, sixteen real components, added at the threshold. The whole economy of the construction is in that distinction, and it is the distinction the earlier version of this work lost when it proposed a confining sector. The naming is kept: three objects are called a copy index and only the last is gauged — the carrier copy (the two-ideal structure, on which no generator acts), a multiplicity (an inert label above the stage), and the weak index (the two-valued slot of $\Delta_R$).
 
 ## Where the Word "Emergent" Went Wrong
 
@@ -218,7 +218,7 @@ The ledger, side by side.
 
 | | the breaking | the birth |
 | --- | --- | --- |
-| object acted on | the algebra $\mathfrak{su}(4)$ | the representation of $Ξ$ |
+| object acted on | the algebra $\mathfrak{su}(4)$ | the representation of $\Delta_R$ |
 | operation | centraliser of $iD$ | the $\mathbf 2$ index |
 | rank change | $3\to3$ | $3\to5$ |
 | dimension change | $15\to9$ | $9\to15$ |
@@ -284,7 +284,8 @@ Six appears twice and means two different things. Nine plus six open is the alge
 | $\mathfrak s(\mathfrak u(2)\oplus\mathfrak u(2))$ | the weak pair plus $B-L$, dimension $7$ |
 | $\operatorname{Ad}_g$ | conjugation by $g$, which preserves brackets and closure dimensions |
 | $[\mathfrak a,\mathfrak a]$ | the span of all brackets of elements of $\mathfrak a$ |
-| $Ξ$ | the restructuring's scalar, whose $\mathbf 2$ index is the arriving factor |
+| $Ξ$ | the restructuring's matrix scalar, $(\mathbf{15}\oplus\mathbf1)$, sixteen real components; it supplies six Goldstones |
+| $\Delta_R$ | the stage doublet $(\mathbf4,\mathbf1,\mathbf2)$, sixteen real components; its $\mathbf 2$ index is the arriving factor and it supplies three Goldstones |
 | $\lambda$ | the index of a multiplet, the object that can carry a factor |
 
 ## Further Reading

@@ -117,7 +117,7 @@ And the vacuum is a vector, not a line. $T_{3R}$ gives $+\tfrac12$ on $v_C e_\up
 4.3 $Q$, which is a combination of a combination. The electric charge is the span of
 
 $$
-T_{3L}+Y=T_{3L}+T_{3R}+\tfrac12(B-L).
+T_{3L}+Y_{\mathrm{interval}}=T_{3L}+T_{3R}+\tfrac12(B-L).
 $$
 
 It is the unique direction annihilated by both vacuum lines, which is why it survives: the two conditions $QΞ_0=0$ and $QH_0=0$ leave exactly one dimension among the five Cartan directions of $B-L$, $T_{3L}$ and $T_{3R}$.
@@ -175,7 +175,7 @@ Six dimensions at the first step, six at the second and third. The losses are no
 
 **The dimensions.** $15$ before and after the first step, then $12$, then $9$, with the rank $3\to5\to4\to3$: six leptoquarks leave as six weak generators arrive.
 
-**The two derived charges.** $Y=T_{3R}+\tfrac12(B-L)$ and $Q=T_{3L}+Y$, each a one-dimensional subspace of the algebra above it.
+**The two derived charges.** $Y_{\mathrm{interval}}=T_{3R}+\tfrac12(B-L)$ and $Q=T_{3L}+Y_{\mathrm{interval}}$, each a one-dimensional subspace of the algebra above it.
 
 **The photon.** A one-dimensional algebra acting on a one-dimensional module, realised by a particular direction in the three-dimensional neutral block.
 

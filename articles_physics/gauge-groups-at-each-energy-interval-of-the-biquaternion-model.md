@@ -96,13 +96,13 @@ The factor $32=2\cdot(1-(-3))^{2}$ is the vacuum's spread of eigenvalues, and $4
 
 **Six are supplied by the matrix.** The sixteen real components of $\Xi$ split as $16=6+10$: six are eaten, ten survive as an octet, a singlet and a radial mode.
 
-**Three are not.** The remaining three belong to the $\mathrm{SU}(2)_R$ that arrives at the point, and no component of $\Xi$ carries its index. A stage doublet in $(\mathbf4,\mathbf1,\mathbf2)$ supplies them: sixteen real components, of which the lepton-line doublet breaks $\mathrm{SU}(2)_R$ and the $B-L$ direction and the coloured twelve are heavy at the same scale. It carries an index that does not exist above $M_{\mathrm{VR}}$, so it is stage content: it changes the census to $32=9+23$ and leaves $b_0=34/3$ untouched.
+**Three are not.** The remaining three belong to the $\mathrm{SU}(2)_R$ that arrives at the point, and no component of $\Xi$ carries its index. A stage doublet in $(\mathbf4,\mathbf1,\mathbf2)$ supplies them: sixteen real components, of which the lepton-line doublet breaks $\mathrm{SU}(2)_R$ and the $B-L$ direction and the coloured twelve are heavy at the same scale. It carries an index that does not exist above $M_{\mathrm{VR}}$, so it is stage content: it changes the census to $32=9+23$ and leaves $b_0=34/3$ untouched. Since the point has zero width the stage content gets no interval of its own: below $M_{\mathrm{VR}}$ the sixteen components are heavy and enter the matching as finite threshold shifts, not as a term in any $b$; the one-loop coefficients in the band below are the Standard Model's.
 
 ### The Charges That Change
 
 **Lost at the point.** $T_{3R}$ and $B-L$. The right-handed factor is broken, and $B-L$ goes with it: its generator is proportional to the vacuum's own direction $iD$, so the vacuum commutes with it without being annihilated by it.
 
-**Kept as a mixture.** Hypercharge, $Y=\tfrac12(B-L)+T_{3R}$. The surviving abelian vector is that combination, and the orthogonal one, $Z_R$, is heavy. The band below therefore has one abelian factor and not two.
+**Kept as a mixture.** Hypercharge, $Y_{\mathrm{interval}}=\tfrac12(B-L)+T_{3R}$ (the stage rung carries $Y_{\mathrm{stage}}=\tfrac12(B-L)$). The surviving abelian vector is that combination, and the orthogonal one, $Z_R$, is heavy. The band below therefore has one abelian factor and not two.
 
 **Fixed but broken.** The eigenvalue of $B-L$ is the same at every scale, because $[iD,\Xi_0]=0$, but the charge is not conserved below the point. An eigenvalue is a number; a charge is a symmetry.
 

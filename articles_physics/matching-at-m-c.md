@@ -128,7 +128,26 @@ g_{B-L}(M_{\mathrm{VR}})=g_4(M_{\mathrm{VR}}),\qquad
 g_L(M_{\mathrm{VR}}),\ g_R(M_{\mathrm{VR}})\ \text{free}.
 $$
 
-The first two are inheritance; the last two are matched only by the corpus's threshold assumption. The same assumption aligns the stage doublet's vacuum $v_R$ with $v_C$: nothing in the two potentials ties them. Hypercharge is then the combination $Y=T_{3R}+\tfrac12(B-L)$, so $g_Y$ is fixed by $g_R$ and $g_{B-L}$.
+The first two are inheritance; the last two are matched only by the corpus's threshold assumption. The same assumption aligns the stage doublet's vacuum $v_R$ with $v_C$: nothing in the two potentials ties them. Hypercharge is then the combination $Y_{\mathrm{interval}}=T_{3R}+\tfrac12(B-L)$, so $g_Y$ is fixed by $g_R$ and $g_{B-L}$ (the stage rung has $Y_{\mathrm{stage}}=\tfrac12(B-L)$; see the stage article's naming section).
+
+**What sits at the threshold and what it contributes.** The threshold sector is six weak connections with $g_L,g_R$, the stage doublet $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$ of sixteen real components, and the electroweak doublet $H$. Above $M_{\mathrm{VR}}$ none of it is present, so $b_0=34/3$ stands. Below $M_{\mathrm{VR}}$ $\Delta_R$ is heavy at its own scale and contributes no logarithm: it enters the matching as a finite one-loop shift of the light couplings, not as a term in any $b$. Under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_R$ it decomposes as $(\mathbf3,\mathbf1,\mathbf2)_{1/3}\oplus(\mathbf1,\mathbf1,\mathbf2)_{-1}$, so its twelve coloured components and its four lepton-line components carry colour and $B-L$ and both are at $M_{\mathrm{VR}}$. The corpus writes the content and its quantum numbers; the finite shift itself is not computed.
+
+**Running between the two scales.** Above $M_{\mathrm{VR}}$ the coefficient is the $\mathrm{SU}(4)$ one, $b_0=34/3$. Below $M_{\mathrm{VR}}$ the group is $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ with $g_2=g_L$ and $g_Y$ the harmonic combination above, and the coefficients are the Standard Model's for the content of the band, the right-handed neutrino inert under all three factors. With $n_g$ generations — the model has $n_g=1$ and the measured world $n_g=3$ — and one electroweak doublet,
+
+$$
+b_3=11-\tfrac{4}{3}n_g,\qquad b_2=\tfrac{22}{3}-\tfrac{4}{3}n_g-\tfrac16,\qquad b_Y=-\tfrac{20}{9}n_g-\tfrac16,
+$$
+
+the last negative because $g_Y$ grows upward. With this sign convention $\alpha_i^{-1}(\mu')=\alpha_i^{-1}(\mu)+\frac{b_i}{2\pi}\ln(\mu'/\mu)$, so a positive $b$ is a coupling that falls upward. The numbers for $n_g=3$ are $b_3=7$, $b_2=19/6$, $b_Y=-41/6$; for the model's own $n_g=1$ they are $b_3=29/3$, $b_2=35/6$, $b_Y=-43/18$.
+
+**What matching fixes at a chosen scale.** The two arriving couplings are free above, and data fix them once $M_{\mathrm{VR}}$ and $g_4$ are chosen: run the measured $g_2$ and $g_Y$ up with the coefficients above, then
+
+$$
+g_L(M_{\mathrm{VR}})=g_2(M_{\mathrm{VR}}),\qquad
+\frac{1}{g_R(M_{\mathrm{VR}})^2}=\frac{1}{g_Y(M_{\mathrm{VR}})^2}-\frac{1}{4g_4(M_{\mathrm{VR}})^2},
+$$
+
+the second from $g_Y^{-2}=g_R^{-2}+(2g_{B-L})^{-2}$ with $g_{B-L}=g_4$. There is no free coupling at a fixed threshold; what the corpus cannot do is predict $M_{\mathrm{VR}}$, and so cannot predict the pair before the scale is measured. The equal-coupling condition $g_L=g_R=g_4$ is a separate assumption and remains the one the running fails by four decades.
 
 The corpus's condition, and its failure, stated once. The natural boundary condition is equal couplings at the restructuring, $g_3=g_{B-L}=g_4$. That condition fixes one number, the normalisation $\sin^{2}\theta_W=\tfrac38$ at $M_{\mathrm{VR}}$, and the corpus computes that the measured couplings are met four decades apart: $3.33\times10^{-7}$ and $3.20\times10^{-3}$, that is $3.27\times10^{-7}$ and $3.20\times10^{-3}$. **No single threshold satisfies it.**
 

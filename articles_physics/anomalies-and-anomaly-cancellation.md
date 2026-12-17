@@ -62,7 +62,7 @@ The framework results used here are those of the companion articles:
 - Companion article *Chiral Fermions in the Biquaternion Framework*, for the chiral classification, the Dirac pair, and the symmetry quantum numbers of the left- and right-handed fields.
 - Companion article *The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$*, for the multiplet structure whose charge sums are the cancellation conditions.
 
-**The conditions this article cancels are vacuous:** with $Y=T_{3R}+\tfrac12(B-L)$ there are **four rows and no free charge to adjust**, and the cubic one cancels between the quartet and its conjugate as $-\tfrac29+\tfrac29=0$. The row that mixed the two factors, $\operatorname{tr}(T_{3L}^2Y)$, reduces to $\tfrac12\operatorname{tr}_{\mathbf4}(B-L)$, which vanishes because the quartet's eigenvalues sum to $3\cdot\tfrac13-1=0$. **The triangle coefficients computed below stand, and no choice remains to be made.** The tier is T3.
+**The conditions this article cancels are vacuous:** with $Y_{\mathrm{interval}}=T_{3R}+\tfrac12(B-L)$ there are **four rows and no free charge to adjust**, and the cubic one cancels between the quartet and its conjugate as $-\tfrac29+\tfrac29=0$. The row that mixed the two factors, $\operatorname{tr}(T_{3L}^2Y)$, reduces to $\tfrac12\operatorname{tr}_{\mathbf4}(B-L)$, which vanishes because the quartet's eigenvalues sum to $3\cdot\tfrac13-1=0$. **The triangle coefficients computed below stand, and no choice remains to be made.** The tier is T3.
 
 ## The Classical Symmetry and its Quantum Failure
 

@@ -86,7 +86,7 @@ g_4\,B\,T_{15}+g_R\,V_{3}\frac{\sigma_{3}}{2}\ \longrightarrow\
 g_Y\,B'\,Y+g_R\,(\text{heavy neutral}),
 $$
 
-with $Y=T_{3R}+\tfrac12(B-L)$, $B'$ the hypercharge field, and the heavy neutral the combination orthogonal to it. The mixing angle is fixed by the two couplings, not chosen.
+with $Y_{\mathrm{interval}}=T_{3R}+\tfrac12(B-L)$, $B'$ the hypercharge field, and the heavy neutral the combination orthogonal to it. The mixing angle is fixed by the two couplings, not chosen.
 
 **2.3 After $M_W$.** The left triplet splits into the surviving $\mathrm{U}(1)$ and two heavy directions, and the neutral fields mix again:
 
@@ -95,7 +95,7 @@ g\,W_{3}\frac{\tau_{3}}{2}+g_Y\,B'\,Y\ \longrightarrow\
 e\,A\,Q+g\,(\text{heavy neutral}),
 $$
 
-with $Q=T_{3L}+Y$ and $A$ the photon. The angle here is $\theta_W$.
+with $Q=T_{3L}+Y_{\mathrm{interval}}$ and $A$ the photon. The angle here is $\theta_W$.
 
 **2.4 The observation.** In all three lines the heavy field is written in the same bracket as the light one, because both come from the same derivative. The difference between them is not their origin but whether they annihilate the vacuum, and that is [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html).
 
@@ -123,7 +123,7 @@ Where the factors of two come from. This is the section that most often goes wro
 
 4.1 The one relation that is an equality. $g_s=g_{B-L}=g_4$ at the matching scale, because $\mathfrak{su}(3)$ and the $B-L$ direction are subalgebras of $\mathfrak{su}(4)$: the generators are literally the same generators, so no normalisation enters. The weak pair is not in this class. $\mathrm{SU}(2)_L$ and $\mathrm{SU}(2)_R$ are not subalgebras of $\mathrm{SU}(4)$ — they arrive with the index — so $g=g_L$ below $M_{\mathrm{VR}}$ names a free parameter, and its equality to $g_4$ is the threshold assumption of §4.5.
 
-4.2 The second relation is a combination. Hypercharge is $Y=T_{3R}+\tfrac12(B-L)$, so the field $B'$ is a unit vector in the plane of the two neutral fields, and its component along each is fixed by the coupling:
+4.2 The second relation is a combination. Hypercharge is $Y_{\mathrm{interval}}=T_{3R}+\tfrac12(B-L)$, so the field $B'$ is a unit vector in the plane of the two neutral fields, and its component along each is fixed by the coupling:
 
 $$
 A_R=\frac{g_Y}{g_R}B',
@@ -141,7 +141,7 @@ $$
 \frac{1}{g_Y^{2}}=\frac{1}{g_R^{2}}+\frac{1}{(2g_{B-L})^{2}}.
 $$
 
-4.3 The factor of two is the same $\tfrac12$. It is the $\tfrac12$ in $Y=T_{3R}+\tfrac12(B-L)$, passing through the orthogonality of the two fields. A reader who writes $g_Y^{-2}=g_R^{-2}+g_{B-L}^{-2}$ has normalised $B-L$ by its half-charge; both conventions are in use, and the corpus states which one it uses in the notation table.
+4.3 The factor of two is the same $\tfrac12$. It is the $\tfrac12$ in $Y_{\mathrm{interval}}=T_{3R}+\tfrac12(B-L)$, passing through the orthogonality of the two fields. A reader who writes $g_Y^{-2}=g_R^{-2}+g_{B-L}^{-2}$ has normalised $B-L$ by its half-charge; both conventions are in use, and the corpus states which one it uses in the notation table.
 
 **4.4 The electromagnetic relation.** The same construction one step later gives
 

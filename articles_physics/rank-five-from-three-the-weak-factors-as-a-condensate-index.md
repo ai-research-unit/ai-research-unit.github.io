@@ -48,7 +48,7 @@ Three things, and they are separate deliverables with separate status.
 | --- | --- | --- |
 | $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ | theorem, already in the corpus | the adjoint mass matrix |
 | the sextet is exactly what is eaten | theorem, already in the corpus | $\operatorname{ad}(iD)$ on the fifteen |
-| $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ appears | postulate, new — one postulate, the doublet index | not derivable inside $\mathrm{SU}(4)$, and it does not have to be |
+| $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ appears | postulate, new — the doublet index; the threshold sector's seven parameters ($g_L$, $g_R$, $v_R$, $\lambda_R$, $\lambda_R'$, $\kappa$, $\lambda_X$) are counted in the stage article's ledger | not derivable inside $\mathrm{SU}(4)$, and it does not have to be |
 
 The first two are free. The corpus's mass matrix article already states them: $M^{2}=2v^{2}[D,[D,\cdot\,]]$ is diagonal in the plane basis with $32v^{2}$ on the six planes through the lepton line and $0$ on the nine that avoid it. Equivalently, on the vacuum $\operatorname{diag}(-3,1,1,1)$,
 
@@ -301,7 +301,7 @@ The mechanism is two fields at one scale. $Ξ\in(\mathbf{15}\oplus\mathbf1)$ bre
 
 The sextet cannot do it, twice over. Charge: $Q=\pm\tfrac23$ sums to $\{0,\pm\tfrac43\}$ and never to $\pm1$, and the singlet is neutral identically. Mass: a bound state weighs at least its confinement scale, and that scale is $8.1691\times10^{-15}$. Both proofs are [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html)'s. Neither closure can be repaired by dynamics.
 
-The price is one postulate, paid in a currency the corpus already spends, and the energy ledger stays the corpus's: $M_{\mathrm{VR}}>v$, with the sextet at $M_{\mathrm{VR}}$ and $W$ at $v$.
+The price is one structural postulate, the doublet index, plus the threshold sector's seven parameters ($g_L$, $g_R$, $v_R$, $\lambda_R$, $\lambda_R'$, $\kappa$, $\lambda_X$), ledged in the stage article; the energy ledger stays the corpus's: $M_{\mathrm{VR}}>v$, with the sextet at $M_{\mathrm{VR}}$ and $W$ at $v$.
 
 ## Summary of Notation
 

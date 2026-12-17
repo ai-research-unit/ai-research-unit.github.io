@@ -111,6 +111,8 @@ $$
 
 with $n_f$ and $n_s$ the number of Dirac fermions and real scalars in the representation, and $C_2(G)$ the Casimir of the group.
 
+The stage content at $M_{\mathrm{VR}}$ has no interval of its own, so it adds no $b$: the right triplet is eaten into the sextet's scale, and the stage doublet $\Delta_R$ (sixteen real components, heavy at $M_{\mathrm{VR}}$) and the electroweak doublet $H$ enter as finite threshold shifts of the light couplings. Below the point the coefficients are the Standard Model's; above it the coefficient is the $\mathrm{SU}(4)$ one, $b_0=34/3$, computed from the eight Weyl fields and the one real adjoint scalar $\Xi$.
+
 **4.4 The composition.** Running from $M_W$ to $M_{\mathrm{VR}}$ with the Standard Model's coefficients, matching at $M_{\mathrm{VR}}$, running above it with the $\mathrm{SU}(4)$ content: the composition is the prediction. Each of the three steps is exact at its order, and the prediction's accuracy is limited by the order kept, not by the truncations.
 
 4.5 The assumption that is not a computation. $g_4=g_L=g_R$ at one scale is an assumption of the model, not a result of the matching. It is what turns three independent couplings into one, and it is the statement the running then tests.
