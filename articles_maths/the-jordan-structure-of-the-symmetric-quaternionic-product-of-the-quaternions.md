@@ -8,7 +8,7 @@ $$
 $$
 a commutative product with a one-dimensional image. It is as close to a scalar product as an algebra can be, and for that very reason it is as far from a Jordan algebra: it has no unit, its multiplication operators are rank one, and it fails the Jordan identity by a defect of one dimension. The failure is not an accident of the quaternions; it is the exact statement that the vector subspace multiplies into the scalar line.
 
-The article is the real mirror of [The Jordan Structure of the Symmetric Quaternionic Product](the-jordan-structure-of-the-symmetric-quaternionic-product.html): the symmetrisation, the closed form, the absent unit, the identity $L_{\tilde X}^2=X_0L_{\tilde X}$, the failure of the Jordan identity and its closed defect, the cone of squares, the Peirce theory, the operators, and the radical and the isotropic set, which are trivial here because the form is definite and are not trivial in the biquaternion block.
+The article is the real mirror of [The Jordan Structure of the Symmetric Quaternionic Product](the-quaternionic-bilinear-product.html#the-jordan-structure-of-the-symmetric-quaternionic-product): the symmetrisation, the closed form, the absent unit, the identity $L_{\tilde X}^2=X_0L_{\tilde X}$, the failure of the Jordan identity and its closed defect, the cone of squares, the Peirce theory, the operators, and the radical and the isotropic set, which are trivial here because the form is definite and are not trivial in the biquaternion block.
 
 The parent is [The General Quaternionic Bilinear Product of the Quaternions](the-general-quaternionic-bilinear-product-of-the-quaternions.html); the product read as a form is the symmetrisation of the quaternionic form, whose matrix is $I_4$, cited and not restated.
 
@@ -178,5 +178,5 @@ The trace form is the quaternion form, positive definite, with radical $\{0\}$ a
 
 - [The General Quaternionic Bilinear Product of the Quaternions](the-general-quaternionic-bilinear-product-of-the-quaternions.html), for the parent product.
 - [The Jordan Structure of the Symmetric Plain Product of the Quaternions](the-jordan-structure-of-the-symmetric-plain-product-of-the-quaternions.html), for the other symmetrisation, which satisfies the identity.
-- [The Jordan Structure of the Symmetric Quaternionic Product](the-jordan-structure-of-the-symmetric-quaternionic-product.html), for the biquaternion counterpart and its isotropic structure.
+- [The Jordan Structure of the Symmetric Quaternionic Product](the-quaternionic-bilinear-product.html#the-jordan-structure-of-the-symmetric-quaternionic-product), for the biquaternion counterpart and its isotropic structure.
 - [The Lie Structure of the Antisymmetric Quaternionic Product of the Quaternions](the-lie-structure-of-the-antisymmetric-quaternionic-product-of-the-quaternions.html), for the other half of the same parent.

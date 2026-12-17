@@ -225,4 +225,4 @@ Its two halves are the scalar form $\langle\tilde q_1,\tilde q_2\rangle_{\natura
 - [The General Plain Bilinear Product of the Quaternions](the-general-plain-bilinear-product-of-the-quaternions.html), for the first of the two general products.
 - [The Jordan Structure of the Symmetric Quaternionic Product of the Quaternions](the-jordan-structure-of-the-symmetric-quaternionic-product-of-the-quaternions.html), for the first half.
 - [The Lie Structure of the Antisymmetric Quaternionic Product of the Quaternions](the-lie-structure-of-the-antisymmetric-quaternionic-product-of-the-quaternions.html), for the second half.
-- [The General Quaternionic Bilinear Product](the-general-quaternionic-bilinear-product.html), for the biquaternion counterpart.
+- [The General Quaternionic Bilinear Product](the-quaternionic-bilinear-product.html#the-general-quaternionic-bilinear-product), for the biquaternion counterpart.

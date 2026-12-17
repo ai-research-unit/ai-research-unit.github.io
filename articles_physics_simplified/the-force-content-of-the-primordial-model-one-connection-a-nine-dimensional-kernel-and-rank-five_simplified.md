@@ -6,7 +6,7 @@
 ----> <a href="../articles_physics/the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The model writes exactly one connection — fifteen generators, one bracket, one coupling $g_4$, the same $g_4$ multiplying the representative, the fermion and the scalar — and of the interactions physics calls forces, the strong group is what the vacuum commutes with, the weak pair arrives with the breaking on a doublet index, and gravity was never in the connection at all.
+**Claim.** The model writes exactly one connection — fifteen generators, one bracket, one coupling $g_4$, the same $g_4$ multiplying the representative, the fermion and the scalar — and of the interactions physics calls forces, the strong group is what the vacuum commutes with, the weak factors arrive with the breaking — the right on a doublet index, the left by the separate chiral assumption — and gravity was never in the connection at all.
 
 | object | where it lives | status | test |
 | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ The strongest objection, stated first: the $\mathrm{SU}(4)$ action is a transcri
 
 And *one* does not mean one parameter: the scalar's six coefficients, the Yukawa matrix, the parameter $\zeta$ and the topological angle $\theta_4$ are nine more numbers, and the group fixes none of them; *one force* names the number of connection couplings and nothing else.
 
-**What the model recovers.** The primordial model — one $\mathrm{SU}(4)$, one coupling, one declaration above $M_{\mathrm{VR}}$ — recovers the Standard Model below $M_{\mathrm{VR}}$: the strong group and $B-L$ are the kernel of $\operatorname{ad}(iD)$, the weak pair arrives at $M_{\mathrm{VR}}$ on the right index of the stage doublet $\Delta_R\in(\mathbf{4},\mathbf{1},\mathbf{2})$ whose copy structure gives $\mathrm{SU}(2)_L$, hypercharge $Y=T_{3R}+\tfrac12(B-L)$ leaves the Standard Model in the interval, and the electroweak vacuum at $v$ leaves rank three. The rank chain is $3\to5\to4\to3$; the arrival is the weak half of the recovery, and the doublet index is its one postulate.
+**What the model recovers.** The primordial model — one $\mathrm{SU}(4)$, one coupling, one declaration above $M_{\mathrm{VR}}$ — recovers the Standard Model below $M_{\mathrm{VR}}$: the strong group and $B-L$ are the kernel of $\operatorname{ad}(iD)$, the weak factors arrive at $M_{\mathrm{VR}}$ — the right on the right index of the stage doublet $\Delta_R\in(\mathbf{4},\mathbf{1},\mathbf{2})$, the left by the separate chiral assumption that splits the index into two — and hypercharge $Y=T_{3R}+\tfrac12(B-L)$ leaves the Standard Model in the interval, and the electroweak vacuum at $v$ leaves rank three. The rank chain is $3\to5\to4\to3$; the arrival is the weak half of the recovery, and the doublet index is its one postulate.
 
 ## The Load-Bearing Ideas
 
@@ -197,7 +197,7 @@ What the ledger says in one sentence: one connection is written; the breaking le
 1. $\mathrm{SU}(4)$ is not derived from $\mathbb{B}$ — the compact group is $\mathrm{U}(2)$ and the fifteen are transcribed.
 2. The scalar potential is not derived, so the condensation is not derived; the article establishes what follows once the condensate exists.
 3. The doublet index is a postulate — the one new assumption of the migration, and what makes the weak pair an arrival.
-4. $\mathrm{SU}(2)_L$ as a chiral group is not built from the framework's own algebra alone; the framework's symmetry group is central and therefore vector-like, and a chiral group needs a non-central action. In the primordial model the left factor is the copy structure of the stage doublet's right index at $M_{\mathrm{VR}}$, which is how the chiral weak interaction is recovered.
+4. $\mathrm{SU}(2)_L$ as a chiral group is not built from the framework's own algebra alone; the framework's symmetry group is central and therefore vector-like, and a chiral group needs a non-central action. In the primordial model the left factor follows from the separate chiral assumption (the corpus's copy structure of the stage doublet's right index) at $M_{\mathrm{VR}}$, which is how the chiral weak interaction is recovered.
 5. Gravity's dynamics and its coupling are not derived — the quadratic action is transcribed and the frame route supplies no field equation.
 
 Why the statuses survive these gaps: the kernel, the rank, the charge theorem and the frame counting are statements about a spectrum and an inclusion, and they do not depend on the dynamics that produced the vacuum.
@@ -207,12 +207,12 @@ Why the statuses survive these gaps: the kernel, the rank, the charge theorem an
 1. One connection with one $g_4$ in three kinetic terms is the whole force content of the model, and *one force* names the number of connection couplings and nothing else.
 2. The strong group is the kernel of $\operatorname{ad}(iD)$, $\mathfrak{u}(3)$ of dimension nine, a stabiliser of the lepton line rather than a second connection.
 3. The weak pair cannot be debris: the rank lemma forbids reaching rank five from rank three, and the charge theorem leaves no sextet combination at $Q=\pm1$.
-4. It arrives instead on a doublet index, $\Xi_{\mathrm{dbl}}\in(\mathbf{4},\mathbf{1},\mathbf{2})$, giving rank five with no width, at the price of a postulate.
+4. The right factor arrives instead on a doublet index, $\Xi_{\mathrm{dbl}}\in(\mathbf{4},\mathbf{1},\mathbf{2})$, with the left factor by the separate chiral assumption, giving rank five with no width, at the price of a postulate.
 5. Gravity has no slot, since curvature is carried by a frame and not by an element, and the rank chain reads $3\to5\to4\to3$.
 
 ## One-Sentence Version
 
-One connection, one coupling: the strong force is its nine-dimensional kernel, the weak pair arrives on a postulated doublet index to rank five, and gravity is a frame that was never in the fifteen.
+One connection, one coupling: the strong force is its nine-dimensional kernel, the weak factors arrive via the postulated doublet index and the separate chiral assumption to rank five, and gravity is a frame that was never in the fifteen.
 
 ## What This Simplification Omits
 

@@ -131,7 +131,7 @@ The four tables are the unsigned blocks of the multiplication in the grading by 
 ## Further Reading
 
 - Richard S. Pierce, *Associative Algebras* (Springer, 1982), for gradings by a group and the block decomposition of a product.
-- [The Relations of the Four Products](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the same four choices read on the coordinates.
+- [The Relations of the Four Products](the-plain-bilinear-product.html), for the same four choices read on the coordinates.
 - [The Symmetric and Antisymmetric Parts of a Product at $n=4$](the-symmetric-and-antisymmetric-parts-of-a-product-at-n-4.html), for the parity rule behind every table.
 - [The Jordan Algebra $\operatorname{Sym}_4$](the-jordan-algebra-sym-4.html), for the symmetrised product of the diagonal table.
 - [The Four Multiplication Tables $SS$, $SK$, $KS$, $KK$ at $n=2$](the-four-multiplication-tables-ss-sk-ks-kk-at-n-2.html), for the same four tables at order two.

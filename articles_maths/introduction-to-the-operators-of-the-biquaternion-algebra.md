@@ -301,7 +301,7 @@ $$
 
 ## Rotation, Reflection, and Where the Sign Is Read
 
-### The Plain Product Gives Minus the Reflection
+### The Plain Bilinear Product Gives Minus the Reflection
 
 **Theorem (the reflection is reached only through the sign).** Let $\tilde Q_4\in V$ be a vector with $\langle\tilde Q_4\rangle_{\natural}\ne0$, and let $\rho_{\tilde Q_4}$ be the reflection of $V$ in the hyperplane $\tilde Q_4^{\perp}$ for the polar form of $q=-\sum_kQ_k^{2}$, which on $V$ is the general plain bilinear form $\langle\tilde Q_1,\tilde Q_2\rangle=\mathrm{Sc}(\tilde Q_1\tilde Q_2)$,
 
@@ -401,7 +401,7 @@ The same two switches are read on one operator, with the conjugation in the righ
 
 - [The Endomorphisms of the Biquaternion Algebra](the-endomorphisms-of-the-biquaternion-algebra.html), for the operator space $\operatorname{End}_{\mathbb{C}}(\mathbb{B})$ and its matrix form, which this article presupposes
 - [Operator Chirality on the Biquaternion Algebra](operator-chirality-on-the-biquaternion-algebra.html), for the two multipliers $L$ and $R$, the two images and their intersection
-- [The Relations of the Four Products](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the four rules, the statement that they differ in one insertion alone, and the table of the four side by side
+- [The Relations of the Four Products](the-plain-bilinear-product.html), for the four rules, the statement that they differ in one insertion alone, and the table of the four side by side
 - [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the four forms, their Gram matrices, their inertias and their isometry groups
 - [Adjoint Pair of $L$ and $R$ Operators](adjoint-pair-of-l-and-r-operators.html), for the four adjoints on explicit operators and the naming rule of the operator families
 - [The Four Conjugations](the-four-conjugations.html), for the four conjugations and their group

@@ -119,7 +119,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 
 #### The Algebra of Biquaternions
 
-- [The Plain Product](../articles_maths/introduction-to-the-algebra-of-biquaternions.html)
+- [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html)
 - [The Four Conjugations](../articles_maths/the-four-conjugations.html)
 - [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html)
 - [The Square of an Element in the Biquaternion Algebra](../articles_maths/the-square-of-an-element-in-the-biquaternion-algebra.html)
@@ -163,9 +163,9 @@ The headings are the menu's headings, not this category's. Where a menu section 
 
 #### The Four General Products
 
-- [The Relations of the Four Products](../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html)
-- [Symmetric and Antisymmetric Decomposition of the Four General Products](../articles_maths/symmetric-and-antisymmetric-decomposition-of-the-four-general-products.html)
-- [The Vector Parts of the Products over the Biquaternion Algebra](../articles_maths/the-vector-parts-of-the-products-over-the-biquaternion-algebra.html)
+- [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html)
+- [Symmetric and Antisymmetric Decomposition of the Four General Products](../articles_maths/the-plain-bilinear-product.html)
+- [The Vector Parts of the Products over the Biquaternion Algebra](../articles_maths/the-plain-bilinear-product.html)
 
 #### The Four Forms and Their Algebraic Norms
 
@@ -204,8 +204,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html)
 - [The Complete Polar Decomposition and Remarkable Subspaces](../articles_maths/the-complete-polar-decomposition-and-remarkable-subspaces.html)
 
-#### Potency in the Biquaternion Algebra (first approach)
-
+#### Potency in the Biquaternion Algebra
 - [Nilpotent Elements in the Biquaternion Algebra](../articles_maths/nilpotent-elements-in-the-biquaternion-algebra.html)
 - [Scaled Idempotent Elements in the Biquaternion Algebra](../articles_maths/scaled-idempotent-elements-in-the-biquaternion-algebra.html)
 - [Scaled Unipotent Elements in the Biquaternion Algebra](../articles_maths/scaled-unipotent-elements-in-the-biquaternion-algebra.html)

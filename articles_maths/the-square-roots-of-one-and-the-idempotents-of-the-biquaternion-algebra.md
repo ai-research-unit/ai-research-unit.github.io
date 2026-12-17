@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The multiplication of the algebra $\mathbb{B}$ is the plain product $\tilde Q_1\tilde Q_2$ of *The Plain Product*, and that product is the one read throughout this article.
+The multiplication of the algebra $\mathbb{B}$ is the plain product $\tilde Q_1\tilde Q_2$ of *The Plain Bilinear Product*, and that product is the one read throughout this article.
 
 The article treats two subjects, and in this order. The first is the square roots of the central value $+1$, the elements $\tilde{Ζ}\in\mathbb{B}$ with
 

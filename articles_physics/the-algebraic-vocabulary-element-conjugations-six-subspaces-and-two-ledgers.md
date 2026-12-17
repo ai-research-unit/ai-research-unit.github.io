@@ -15,7 +15,7 @@ The single idea is that one element carries two ledgers. The eight real coordina
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
-| the algebra as a tensor product, the basis, the multiplication table, associativity, the unit, the centre | [The Plain Product](../articles_maths/introduction-to-the-algebra-of-biquaternions.html) |
+| the algebra as a tensor product, the basis, the multiplication table, associativity, the unit, the centre | [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html) |
 | the general element, the three coordinate writings, the scalar–vector split, the four conjugations, the real form, the central complex structure | [The Four Conjugations](../articles_maths/the-four-conjugations.html) |
 | the two conjugations, the Klein four-group, the three splittings, the orbits, the sign-twisted adjoint | [The Four Conjugations](../articles_maths/the-four-conjugations.html) |
 | the six remarkable subspaces, the four coordinate blocks, the three decompositions, and why there are exactly three | [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |

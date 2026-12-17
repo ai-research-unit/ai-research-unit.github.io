@@ -16,7 +16,7 @@ $$
 
 with the two primitive idempotents $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm\vec{Ζ})$ of the pure root $\vec{Ζ}=-i\vec Q/B$. In the Clifford reading, $i$ is the volume element $\omega$, the biquaternion vector part $\vec Q$ is a bivector, the root $\vec{Ζ}$ is a unit vector, and the idempotents are the standard vector idempotents of grades $0$ and $1$. The eigenvalues are central elements of grades $0$ and $3$. The article develops this reading, records the Peirce and spinor structure that it makes visible, and treats the two degenerate regimes.
 
-The algebra and its four conjugations are from *The Plain Product*; the spectrum and the characteristic polynomial are *The Spectrum of a Biquaternion*, §*The Spectral Criterion*; the normality criterion and the spectral theorem are §*The Hermitian Case* below; the roots of one and the idempotents are *The Square Roots of One and the Idempotents of the Biquaternion Algebra*; the Peirce decomposition is *Peirce Decompositions of the Biquaternion Algebra*; the eigenvalue decomposition in coordinates is §*The Eigenprojectors* below; the Clifford dictionary is *The Number Systems as Clifford Algebras*, §*The Plain Product*; the general Clifford theory is *The Eigenvalue Decomposition in a Clifford Algebra*; and the grade decomposition is *The Geometric Product and the Grade Decomposition*.
+The algebra and its four conjugations are from *The Plain Bilinear Product*; the spectrum and the characteristic polynomial are *The Spectrum of a Biquaternion*, §*The Spectral Criterion*; the normality criterion and the spectral theorem are §*The Hermitian Case* below; the roots of one and the idempotents are *The Square Roots of One and the Idempotents of the Biquaternion Algebra*; the Peirce decomposition is *Peirce Decompositions of the Biquaternion Algebra*; the eigenvalue decomposition in coordinates is §*The Eigenprojectors* below; the Clifford dictionary is *The Number Systems as Clifford Algebras*, §*The Plain Bilinear Product*; the general Clifford theory is *The Eigenvalue Decomposition in a Clifford Algebra*; and the grade decomposition is *The Geometric Product and the Grade Decomposition*.
 
 ## The Clifford Dictionary
 
@@ -34,7 +34,7 @@ $$
 \omega=\eta_{1}\eta_{2}\eta_{3}, \qquad \omega^{2}=-1,
 $$
 
-and it is central because the dimension is odd. The isomorphism of *The Number Systems as Clifford Algebras*, §*The Plain Product*, is
+and it is central because the dimension is odd. The isomorphism of *The Number Systems as Clifford Algebras*, §*The Plain Bilinear Product*, is
 
 $$
 \eta_{\mu}\longmapsto i\vec e_{\mu},
@@ -263,7 +263,7 @@ $$
 \tilde\Pi_{\mathrm{id},\pm}=\frac{\tilde Q-\lambda_{\mp}e_t}{\lambda_+-\lambda_-}=\tfrac12\Bigl(e_t\pm i\,\frac{\vec q'}{\lvert\vec q'\rvert}\Bigr),
 $$
 
-so the interpolation between the eigenvalues is a two-point formula and the whole functional calculus follows, $f(\tilde Q)=f(\lambda_+)\tilde\Pi_{\mathrm{id},+} + f(\lambda_-)\tilde\Pi_{\mathrm{id},-}$. The Clifford route above reaches the same objects by the pure root and the normality criterion, and the pure root $\vec Z=-i\vec u$ of this article is $\mp i\vec q'/\lvert\vec q'\rvert$ in the formula, the choice of sign naming which of the two projectors is called $\tilde\Pi_{\mathrm{id},+}$. The Jordan reading of the identity, with the cone it brings and the order-unit norm, is [The Biquaternion Algebra as a JB-Algebra](the-biquaternion-algebra-as-a-jb-algebra.html), §*The Functional Calculus*; the point worth carrying here is that the closed form belongs to the algebra and not to the display, so it is invariant under every change of representation of $\mathbb{B}$.
+so the interpolation between the eigenvalues is a two-point formula and the whole functional calculus follows, $f(\tilde Q)=f(\lambda_+)\tilde\Pi_{\mathrm{id},+} + f(\lambda_-)\tilde\Pi_{\mathrm{id},-}$. The Clifford route above reaches the same objects by the pure root and the normality criterion, and the pure root $\vec Z=-i\vec u$ of this article is $\mp i\vec q'/\lvert\vec q'\rvert$ in the formula, the choice of sign naming which of the two projectors is called $\tilde\Pi_{\mathrm{id},+}$. The Jordan reading of the identity, with the cone it brings and the order-unit norm, is [The Biquaternion Algebra as a JB-Algebra](the-plain-bilinear-product.html#the-biquaternion-algebra-as-a-jb-algebra), §*The Functional Calculus*; the point worth carrying here is that the closed form belongs to the algebra and not to the display, so it is invariant under every change of representation of $\mathbb{B}$.
 
 ### The Grade Reading of the Hermitian Case
 
@@ -315,5 +315,5 @@ The spectrum and the similarity classification are *The Spectrum of a Biquaterni
 
 - Ian R. Porteous, *Clifford Algebras and the Classical Groups* (Cambridge University Press, 1995), for the identification of the biquaternions with $\mathrm{Cl}_{3,0}$ and the volume element.
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge University Press, 2001), for the bivectors, the volume element and the spinor ideals.
-- The biquaternion articles of this corpus: *The Plain Product*, *The Spectrum of a Biquaternion*, *The Square Roots of One and the Idempotents of the Biquaternion Algebra*, and *Peirce Decompositions of the Biquaternion Algebra*.
+- The biquaternion articles of this corpus: *The Plain Bilinear Product*, *The Spectrum of a Biquaternion*, *The Square Roots of One and the Idempotents of the Biquaternion Algebra*, and *Peirce Decompositions of the Biquaternion Algebra*.
 - Richard S. Pierce, *Associative Algebras* (Springer, 1982), for the Peirce decomposition and the matrix model.

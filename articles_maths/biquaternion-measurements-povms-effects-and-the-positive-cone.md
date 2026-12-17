@@ -257,7 +257,7 @@ Effects are partially ordered by $E\le F$ iff $F-E$ is positive. They form the [
 ## Further Reading
 
 - [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The trace pairing and the state cone.
-- [The Biquaternion Algebra as a JB-Algebra](the-biquaternion-algebra-as-a-jb-algebra.html). Positive cone, projections and the spectral resolution.
+- [The Biquaternion Algebra as a JB-Algebra](the-plain-bilinear-product.html#the-biquaternion-algebra-as-a-jb-algebra). Positive cone, projections and the spectral resolution.
 - [Effect Algebras and Orthomodular Lattices](effect-algebras-and-orthomodular-lattices.html). The abstract effect structure.
 - [Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint](completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html). Instruments and CP maps in general.
 - [The Polar Decomposition of a Biquaternion](the-polar-decomposition-of-a-biquaternion.html). Existence and uniqueness of the generalized polar factors.

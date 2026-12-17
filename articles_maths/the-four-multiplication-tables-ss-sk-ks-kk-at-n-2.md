@@ -179,4 +179,4 @@ The symmetrised $SS$ table is closed and gives the anticommutator table $\{u,v\}
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge University Press, 2001), for the multiplication table of the Pauli matrices and the quaternion units.
 - [The Symmetric and Antisymmetric Parts of a Product at $n=2$](the-symmetric-and-antisymmetric-parts-of-a-product-at-n-2.html), for the rules that produce these tables.
 - [The Two Halves over $\mathbb{R}$: Symmetric and Antisymmetric at $n=2$](the-two-halves-over-r-symmetric-and-antisymmetric-at-n-2.html), for the two halves and their closure properties.
-- [The Relations of the Four Products](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the same four tables on the biquaternion side.
+- [The Relations of the Four Products](the-plain-bilinear-product.html), for the same four tables on the biquaternion side.

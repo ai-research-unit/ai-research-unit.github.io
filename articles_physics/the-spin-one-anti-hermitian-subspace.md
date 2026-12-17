@@ -41,7 +41,7 @@ Boundaries. The subspace, the closure and the weights are *Introduction to the S
 | the four strata inside the closure and the reach of the carrier | [The Spin-One Anti-Hermitian Subspace and the strata of N and Spectral Regularity](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-strata-of-n-and-spectral-regularity.html) |
 | the list of three carriers, the criterion of the weight string and the four closure rules | [From the Spin to the Carriers and the Closures](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html) |
 | the bracket, the Lie algebra $\mathfrak{u}(2)=\mathfrak{u}(1)\oplus\mathfrak{su}(2)$ and the abelian ideal | [Lie Algebras of Sesqualgebras](../articles_maths/lie-algebras-of-sesqualgebras.html) |
-| the commutator and the anticommutator of two pure products, and the split of the product | [The Vector Parts of the Products over the Biquaternion Algebra](../articles_maths/the-vector-parts-of-the-products-over-the-biquaternion-algebra.html) |
+| the commutator and the anticommutator of two pure products, and the split of the product | [The Vector Parts of the Products over the Biquaternion Algebra](../articles_maths/the-plain-bilinear-product.html) |
 | the rotor, the two-to-one cover and the action on the pure part | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
 
 The four rows that own the carrier. The first three state the subspace, the two predicates and the weights. The rest supply the structure that the physics uses: the place of the carrier in the list of three, the Lie algebra that makes it the algebra of the action, the split of a product into two halves, and the rotor.
@@ -587,7 +587,7 @@ The readings. Spin one is the adjoint representation, so the carrier is the alge
 - [The Spin-One Anti-Hermitian Subspace and the strata of N and Spectral Regularity](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-strata-of-n-and-spectral-regularity.html), for the four regions inside the closure.
 - [From the Spin to the Carriers and the Closures](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html), for the list of three and the closure rules.
 - [Lie Algebras of Sesqualgebras](../articles_maths/lie-algebras-of-sesqualgebras.html), for the Lie algebra of the closure.
-- [The Vector Parts of the Products over the Biquaternion Algebra](../articles_maths/the-vector-parts-of-the-products-over-the-biquaternion-algebra.html), for the split of a product into its two halves.
+- [The Vector Parts of the Products over the Biquaternion Algebra](../articles_maths/the-plain-bilinear-product.html), for the split of a product into its two halves.
 - [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html), for the rotor and the two-to-one cover.
 - [Introduction to the Spin-Zero Centre Subspace](the-spin-zero-centre-subspace.html), for the first of the three carriers.
 - [The Spin-Half Spaces](the-spin-half-spaces.html), for the second of the three carriers.

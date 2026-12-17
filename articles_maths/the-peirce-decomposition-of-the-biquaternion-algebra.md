@@ -72,7 +72,7 @@ $$
 =\sum_{s,t}\tilde\Pi_{\mathrm{id},s}\tilde Q\tilde\Pi_{\mathrm{id},t}
 $$
 
-for every $\tilde Q\in\mathbb{B}$. Each corner is nonzero: the diagonal corner contains $\tilde\Pi_{\mathrm{id},s}$, and the mixed corners are nonzero by the lemma, since $\mathbb{B}$ is simple (*The Plain Product*). The algebra has complex dimension four, the sum is direct, and it has four nonzero summands; hence each summand is one-dimensional.
+for every $\tilde Q\in\mathbb{B}$. Each corner is nonzero: the diagonal corner contains $\tilde\Pi_{\mathrm{id},s}$, and the mixed corners are nonzero by the lemma, since $\mathbb{B}$ is simple (*The Plain Bilinear Product*). The algebra has complex dimension four, the sum is direct, and it has four nonzero summands; hence each summand is one-dimensional.
 
 ### The Biquaternion Case
 
@@ -287,7 +287,7 @@ A nondegenerate complete family $\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id
 
 ## Further Reading
 
-- [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the units, the product table, the centre and simplicity.
+- [The Biquaternion Algebra](the-plain-bilinear-product.html), for the units, the product table, the centre and simplicity.
 - [Idempotents](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents and the standard pair.
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the choice of an element in each line and the frame group.
 - [The Polarized Module of the Biquaternion Algebra](the-polarized-module-of-the-biquaternion-algebra.html), for the elements of the two ideals; the matrix form of the cut.

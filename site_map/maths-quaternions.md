@@ -34,13 +34,9 @@
 
 <a href="../articles_maths/the-general-quaternionic-bilinear-product-of-the-quaternions.html">The General Quaternionic Bilinear Product of the Quaternions</a>
 
-##### The Jordan Structures
-
 <a href="../articles_maths/the-jordan-structure-of-the-symmetric-plain-product-of-the-quaternions.html">The Jordan Structure of the Symmetric Plain Product of the Quaternions</a>
 
 <a href="../articles_maths/the-jordan-structure-of-the-symmetric-quaternionic-product-of-the-quaternions.html">The Jordan Structure of the Symmetric Quaternionic Product of the Quaternions</a>
-
-##### The Lie Structures
 
 <a href="../articles_maths/the-lie-structure-of-the-antisymmetric-plain-product-of-the-quaternions.html">The Lie Structure of the Antisymmetric Plain Product of the Quaternions</a>
 

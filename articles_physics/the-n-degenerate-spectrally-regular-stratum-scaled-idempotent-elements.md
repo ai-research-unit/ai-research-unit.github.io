@@ -46,7 +46,7 @@ Nothing below is a model of a photon. The stratum is cut on the algebra by two e
 | the corner rule, the idempotents and the off-diagonal nilpotents | [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) |
 | the modulus and the place where the polar word has no value | [The Polar Decomposition of an N-Degenerate Biquaternion](../articles_maths/the-polar-decomposition-of-an-n-degenerate-biquaternion.html) |
 | the exponential, the root supplied by the element and the degenerate boundary | [Biquaternion Elementary Functions](../articles_maths/biquaternion-elementary-functions.html) |
-| the rank of left and right multiplication, the annihilators and the two-sided operator | [The Relations of the Four Products](../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html) |
+| the rank of left and right multiplication, the annihilators and the two-sided operator | [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) |
 | the multiplicative norm, the group of invertibles and the null cone | [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) |
 
 The remaining rows supply what the entry uses and does not build: the eigenbasis on the spectrally regular part, the projective geometry of the null quadric, the idempotent calculus of the module, and the exponential with its degenerate boundary.

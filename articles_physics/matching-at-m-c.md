@@ -56,9 +56,9 @@ The inventory, with the status of each item.
 
 The group is the item that matters, and it is exact at the scale. It is not an approximation and not a limit: at $M_{\mathrm{VR}}$ the four factors are the symmetry group of the theory, and above $M_{\mathrm{VR}}$ they are not a group at all — above it there is one simple factor, and the four are a decomposition of the adjoint plus the two arriving weak factors.
 
-The group has no width, and that is the article's one structural claim. The matrix vacuum that produces the four factors is a line in the carrier, $\operatorname{diag}(-3,1,1,1)$, and the stage doublet $\Delta_R$ breaks the right factor in the same vacuum. That one event is what makes the sextet and the right-handed bosons heavy, so the four-factor group and those masses are the same event. A stage of zero width is a description and not a threshold: below $M_{\mathrm{VR}}$ the effective theory is the Standard Model's group, and the sextet and the right triplet are integrated out at the scale that produced them.
+The group has no width, given the declared interval of rank four and the threshold alignment (assumption (ii)), and that is the article's one structural claim. The matrix vacuum that produces the four factors is a line in the carrier, $\operatorname{diag}(-3,1,1,1)$, and the stage doublet $\Delta_R$ breaks the right factor in the same vacuum. That one event is what makes the sextet and the right-handed bosons heavy, so the four-factor group and those masses are the same event. A stage of zero width is a description and not a threshold: below $M_{\mathrm{VR}}$ the effective theory is the Standard Model's group, and the sextet and the right triplet are integrated out at the scale that produced them.
 
-The twelve massless vectors are exact in the same sense, and the count is not the kernel alone. Above the restructuring the fifteen directions of $\mathfrak{su}(4)$ are all massless, no vacuum having formed. At $M_{\mathrm{VR}}$ the kernel is nine — eight gluons and $B'$, computed once in [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html) — and the three vectors of $\mathrm{SU}(2)_L$ arrive with the stage doublet and are massless until $v$. The other six, the sextet, take $32v_C^{2}$, and the right triplet takes its own mass at the same scale. The massless ledger is therefore
+The twelve massless vectors are exact in the same sense, and the count is not the kernel alone. Above the restructuring the fifteen directions of $\mathfrak{su}(4)$ are all massless, no vacuum having formed. At $M_{\mathrm{VR}}$ the kernel is nine — eight gluons and $B'$, computed once in [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html) — and the three vectors of $\mathrm{SU}(2)_L$ come from the separate chiral assumption (the stage doublet $\Delta_R$ carries only the right index) and are massless until $v$. The other six, the sextet, take $32v_C^{2}$, and the right triplet takes its own mass at the same scale. The massless ledger is therefore
 
 $$
 15\ \longrightarrow\ 12 ,
@@ -110,7 +110,7 @@ $$
 3\to5\to4\to3\ \text{rank}.
 $$
 
-The first arrow is the whole of $M_{\mathrm{VR}}$, and it is one event. Nine of the fifteen directions are the kernel and stay massless; the other six, the sextet, take $32v_C^{2}$ and eat six of $Ξ$'s Goldstones. The three left weak vectors arrive with the stage doublet and are massless until $v$. So the massless count is $15-6+3=12$: nine of the kernel and three of $\mathrm{SU}(2)_L$. The algebra of the kernel is $\mathfrak{su}(3)\oplus\mathfrak{u}(1)_{B-L}$, dimension nine; the stage's group is the four-factor group of dimension fifteen; the interval's algebra is $\mathfrak{su}(3)\oplus\mathfrak{su}(2)_L\oplus\mathfrak{u}(1)_Y$, dimension twelve.
+The first arrow is the whole of $M_{\mathrm{VR}}$, and it is one event. Nine of the fifteen directions are the kernel and stay massless; the other six, the sextet, take $32v_C^{2}$ and eat six of $Ξ$'s Goldstones. The three left weak vectors come from the separate chiral assumption (the stage doublet $\Delta_R$ carries only the right index) and are massless until $v$. So the massless count is $15-6+3=12$: nine of the kernel and three of $\mathrm{SU}(2)_L$. The algebra of the kernel is $\mathfrak{su}(3)\oplus\mathfrak{u}(1)_{B-L}$, dimension nine; the stage's group is the four-factor group of dimension fifteen; the interval's algebra is $\mathfrak{su}(3)\oplus\mathfrak{su}(2)_L\oplus\mathfrak{u}(1)_Y$, dimension twelve.
 
 The rank, in the same reading. It rises by two at the arrival, $3\to5$, and falls by one at the same scale, $5\to4$, when the right factor is broken by the stage doublet. The breaking alone is $3\to3$: $\mathfrak{su}(4)$'s three Cartans become the block's two plus $B-L$'s one. The stage is rank five and the interval is rank four.
 
@@ -263,7 +263,7 @@ The corpus below $M_{\mathrm{VR}}$ stands. It is the second and third sections o
 | $\Delta_R$ | the stage doublet $(\mathbf4,\mathbf1,\mathbf2)$ that carries the right index and breaks $\mathrm{SU}(2)_R$ |
 | $H$ | the electroweak doublet that does the second breaking |
 | $g_4,g_3,g_{B-L}$ | the mega coupling and the two it becomes at $M_{\mathrm{VR}}$ |
-| $g_L,g_R$ | the weak couplings that arrive with the stage doublet |
+| $g_L,g_R$ | the weak couplings: $g_R$ arrives with the stage doublet, $g_L$ by the separate chiral assumption |
 | $B'$ | the abelian vector of the fifteen |
 
 ## Further Reading

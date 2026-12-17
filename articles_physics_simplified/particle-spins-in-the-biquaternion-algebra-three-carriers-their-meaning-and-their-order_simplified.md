@@ -75,7 +75,7 @@ Operator — the bosons of the connection: the photon, $W_{+}$, $W_{-}$ and $Z$ 
 - It does not claim the adjoint carrier is a state: no amplitude lives on $\mathfrak{k}$, and a Hilbert space of vectors is not what the algebra offers.
 - It does not claim the algebra is built in time or that $\mathfrak{k}$ is logically prior in every presentation.
 - It does not claim every sector uses the carriers equally: the electromagnetic block carries one carrier and no matter, and the strong block reads the non-abelian factor as the rotation group of space.
-- The algebra alone does not derive the Standard Model: it lists three carriers, not which particle occupies which. The primordial model ($\mathrm{SU}(4)$) recovers it below $M_{\mathrm{VR}}$: the breaking gives $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the weak pair arrives at $M_{\mathrm{VR}}$ on the stage doublet's right index.
+- The algebra alone does not derive the Standard Model: it lists three carriers, not which particle occupies which. The primordial model ($\mathrm{SU}(4)$) recovers it below $M_{\mathrm{VR}}$: the breaking gives $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$, and the weak factors arrive at $M_{\mathrm{VR}}$ — the right triplet on the stage doublet's right index, the left triplet by the separate chiral assumption.
 
 ## Five-Sentence Summary
 

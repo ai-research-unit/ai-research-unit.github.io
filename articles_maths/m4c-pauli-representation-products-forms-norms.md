@@ -411,8 +411,8 @@ The Gram matrices of the four forms in this frame are half-integer arrays, of wh
 - [$M_4(\mathbb{C})$ Axis-Free Representation : Products, Forms and Norms](m4c-axis-free-representation-products-forms-norms.html), for the same content in the coefficient basis, with the transpose as the conjugation.
 - [$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms](m2c-pauli-representation-products-forms-norms.html), for the same content at the element size.
 - [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the four forms and the four norms without matrices.
-- [Symmetric and Antisymmetric Decomposition of the Four General Products](symmetric-and-antisymmetric-decomposition-of-the-four-general-products.html), for the two exchanges and the twelve products.
+- [Symmetric and Antisymmetric Decomposition of the Four General Products](the-plain-bilinear-product.html), for the two exchanges and the twelve products.
 - [Families of Matrix Representations](families-of-matrix-representations.html), for the change of frame and the congruence of the Gram matrices.
 - [The Four Conjugations](the-four-conjugations.html), for the three conjugations.
 - [N-Degenerate Elements in the Biquaternion Algebra](n-degenerate-elements-in-the-biquaternion-algebra.html), for the cone $\langle\tilde Q\rangle_{\natural}=0$ and the rank.
-- [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra and the multiplication table.
+- [The Biquaternion Algebra](the-plain-bilinear-product.html), for the algebra and the multiplication table.

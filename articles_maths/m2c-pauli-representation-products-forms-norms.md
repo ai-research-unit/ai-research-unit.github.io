@@ -448,7 +448,7 @@ The plane carries one non-degenerate form and three degenerate restrictions: $[H
 - [$M_4(\mathbb{C})$ Pauli Representation : Products, Forms and Norms](m4c-pauli-representation-products-forms-norms.html), for the same content with the two tensor factors separated.
 - [$M_4(\mathbb{C})$ Axis-Free Representation : Products, Forms and Norms](m4c-axis-free-representation-products-forms-norms.html), for the same content in the coefficient basis, where the transpose is the conjugation.
 - [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the four forms and the four norms without matrices.
-- [Symmetric and Antisymmetric Decomposition of the Four General Products](symmetric-and-antisymmetric-decomposition-of-the-four-general-products.html), for the two exchanges and the twelve products.
-- [The Relations of the Four Products](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the four products.
+- [Symmetric and Antisymmetric Decomposition of the Four General Products](the-plain-bilinear-product.html), for the two exchanges and the twelve products.
+- [The Relations of the Four Products](the-plain-bilinear-product.html), for the four products.
 - [N-Degenerate Elements in the Biquaternion Algebra](n-degenerate-elements-in-the-biquaternion-algebra.html), for the cone $\langle\tilde Q\rangle_{\natural}=0$ and the three ranks.
-- [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra and the multiplication table.
+- [The Biquaternion Algebra](the-plain-bilinear-product.html), for the algebra and the multiplication table.

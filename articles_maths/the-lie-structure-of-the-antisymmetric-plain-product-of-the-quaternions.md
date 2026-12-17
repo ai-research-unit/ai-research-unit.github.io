@@ -8,7 +8,7 @@ $$
 $$
 It forgets everything but the vector parts and the cross product, and what remains is a Lie algebra: alternating, with the Jacobi identity, of dimension three on the derived part and one on the centre, isomorphic to $\mathfrak{so}(3)\oplus\mathbb{R}$. The Killing form is negative semidefinite of inertia $(0,3)$, and its radical is the centre.
 
-The article is the real mirror of [The Lie Structure of the Antisymmetric Plain Product](the-lie-structure-of-the-antisymmetric-plain-product.html). The biquaternion bracket of the same slot pairing is a Lie algebra over $\mathbb{C}$, of complex dimension three on the same cross product; the real bracket is the same object with the scalar line added as a centre, and the difference between the two is a difference of the ground field and of the scalar part, not of the bracket.
+The article is the real mirror of [The Lie Structure of the Antisymmetric Plain Product](the-plain-bilinear-product.html#the-lie-structure-of-the-antisymmetric-plain-product). The biquaternion bracket of the same slot pairing is a Lie algebra over $\mathbb{C}$, of complex dimension three on the same cross product; the real bracket is the same object with the scalar line added as a centre, and the difference between the two is a difference of the ground field and of the scalar part, not of the bracket.
 
 The parent is [The General Plain Bilinear Product of the Quaternions](the-general-plain-bilinear-product-of-the-quaternions.html). The other half of the same parent is [The Jordan Structure of the Symmetric Plain Product of the Quaternions](the-jordan-structure-of-the-symmetric-plain-product-of-the-quaternions.html).
 
@@ -198,5 +198,5 @@ The exponential of $t\vec u$ is the versor $\cos t+\vec u\sin t$, the adjoint ac
 ## Further Reading
 
 - [The General Plain Bilinear Product of the Quaternions](the-general-plain-bilinear-product-of-the-quaternions.html), for the parent product.
-- [The Lie Structure of the Antisymmetric Plain Product](the-lie-structure-of-the-antisymmetric-plain-product.html), for the biquaternion counterpart.
+- [The Lie Structure of the Antisymmetric Plain Product](the-plain-bilinear-product.html#the-lie-structure-of-the-antisymmetric-plain-product), for the biquaternion counterpart.
 - [The Lie Structure of the Antisymmetric Quaternionic Product of the Quaternions](the-lie-structure-of-the-antisymmetric-quaternionic-product-of-the-quaternions.html), for the bracket that fails.

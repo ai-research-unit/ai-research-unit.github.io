@@ -137,4 +137,4 @@ The quantity $B^2$ is the scalar of the square of the pure part, $\vec Q^2=-B^2e
 - [Nilpotents](the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html), for the elements whose square vanishes.
 - [Idempotents](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the elements fixed by their square.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the degenerate cone.
-- [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the product and the basis.
+- [The Biquaternion Algebra](the-plain-bilinear-product.html), for the product and the basis.

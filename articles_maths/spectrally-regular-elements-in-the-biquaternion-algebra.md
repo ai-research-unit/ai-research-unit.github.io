@@ -10,7 +10,7 @@ $$
 
 introduced in *The Discriminant $B$ of the Biquaternion Algebra*. The present article studies the regular case $B\neq0$ using this quantity alone: the criterion in terms of the characteristic polynomial and the minimal polynomial, the spectral decomposition, the parametrisation of the regular set, the Hermitian and anti-Hermitian slices, and the matrix readings.
 
-The complementary case is *Spectrally Degenerate Elements in the Biquaternion Algebra*. The algebra and its conventions are *The Plain Product*; the subspaces are *The Hermitian Subspace and the Anti-Hermitian Subspace*, *The Centre Subspace and the Vector Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
+The complementary case is *Spectrally Degenerate Elements in the Biquaternion Algebra*. The algebra and its conventions are *The Plain Bilinear Product*; the subspaces are *The Hermitian Subspace and the Anti-Hermitian Subspace*, *The Centre Subspace and the Vector Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, unit $e_t$, $\vec e_k^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclically. An element is
 

@@ -9,7 +9,7 @@ $$
 \operatorname{ad}(iD):\quad 0^{9}\ \oplus\ (-4i)^{3}\ \oplus\ (+4i)^{3},\qquad 15=9+6 .
 $$
 
-The connection content is the fifteen generators of $\mathfrak{su}(4)$ and nothing else: there is no weak factor in the algebra and no weak connection in the ledger — $W_{\pm}$, $Z$, $Z_R$ and the photon are not directions of this model. They arrive at $M_{\mathrm{VR}}$ with the doublet index of the condensate, and their masses are computed below the restructuring.
+The connection content is the fifteen generators of $\mathfrak{su}(4)$ and nothing else: there is no weak factor in the algebra and no weak connection in the ledger — $W_{\pm}$, $Z$, $Z_R$ and the photon are not directions of this model. The right triplet arrives at $M_{\mathrm{VR}}$ with the doublet index of $\Delta_R$ and the left triplet by the separate chiral assumption, and their masses are computed below the restructuring.
 
 ## The Load-Bearing Ideas
 

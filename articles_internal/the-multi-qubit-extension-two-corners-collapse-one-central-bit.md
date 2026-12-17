@@ -337,7 +337,7 @@ The published corpus should keep the complex tensor product and add one definiti
 - [The Quaternionic Structure and the Real Forms of $M_4(\mathbb{C})$](../articles_maths/the-quaternionic-structure-and-the-real-forms-of-m4c.html), for $\mathbb{B}\otimes_\mathbb{R}\mathbb{C}\cong M_2(\mathbb{C})\oplus M_2(\mathbb{C})$ and the real-form classification.
 - [The Kronecker Factorisation of $M_4(\mathbb{C})$ into $M_2(\mathbb{C})\otimes M_2(\mathbb{C})$](../articles_maths/the-kronecker-factorisation-of-m4c-into-m2c-tensor-m2c.html), for the matrix model used throughout.
 - [Tensor Products of Algebras](../articles_maths/tensor-products-of-algebras.html), for the multiplication rule that the dimension count uses.
-- [The Four General Products and Their Relations over the Biquaternion Algebra](../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the product laws that the tensor product abandons.
+- [The Four General Products and Their Relations over the Biquaternion Algebra](../articles_maths/the-plain-bilinear-product.html), for the product laws that the tensor product abandons.
 - Michael A. Nielsen and Isaac L. Chuang, *Quantum Computation and Quantum Information* (Cambridge, 2000), for the Bell basis, the concurrence and the partial trace.
 - W. K. Wootters, "Entanglement of formation of an arbitrary state of two qubits," *Physical Review Letters* **80** (1998) 2245–2248, for the concurrence and the spin flip.
 - Lidia Obojska, "Bi-particle entanglement and its quaternion representation," *Journal of Physics Communications* **2** (2018) 085021, for the quaternion treatment of a bipartite state.

@@ -19,13 +19,13 @@ $$
 
 **One equation.** It is enough to recover the Standard Model's three measured couplings. That is the claim of this article, and it is arithmetic on the group's own normalisations rather than a hope.
 
-**Three declarations.** The equation is the first. The second is a scale, $M_{\mathrm{VR}}$, at which the equation is imposed. The third is a content statement: below $M_{\mathrm{VR}}$ the matter is exactly the Standard Model's, three generations with one doublet. An equation without a scale is not a statement, and a scale without content is not a prediction. The three are listed together because two of them alone prove nothing.
+**Three declarations.** The equation is the first. The second is a scale, $M_{\mathrm{VR}}$, at which the equation is imposed. The third is a content statement: below $M_{\mathrm{VR}}$ the matter is exactly the Standard Model's, with the model's one generation ($n_g=1$) and one doublet; the measured world has three generations. An equation without a scale is not a statement, and a scale without content is not a prediction. The three are listed together because two of them alone prove nothing.
 
 ## What "Returns the Standard Model" Means
 
 **One thing.** It is worth separating from two things it does not mean.
 
-1.1 A recovery of the group and content, not a derivation of the coupling values. Below $M_{\mathrm{VR}}$ the group is $\mathrm{SU}(3)\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, the fields are the Standard Model's, and the couplings are the measured ones — the low-energy reading of the one-$\mathrm{SU}(4)$ primordial model, whose weak pair arrives at $M_{\mathrm{VR}}$ on the stage doublet's right index. The recovery says: given the group above, the measured numbers below are mutually consistent at one scale, through one relation. It does not say why the numbers have the values they have.
+1.1 A recovery of the group and content, not a derivation of the coupling values. Below $M_{\mathrm{VR}}$ the group is $\mathrm{SU}(3)\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, the fields are the Standard Model's, and the couplings are the measured ones — the low-energy reading of the one-$\mathrm{SU}(4)$ primordial model, whose weak factors arrive at $M_{\mathrm{VR}}$ — the right triplet on the stage doublet's right index, the left triplet by the separate chiral assumption. The recovery says: given the group above, the measured numbers below are mutually consistent at one scale, through one relation. It does not say why the numbers have the values they have.
 
 1.2 It fixes no number by itself. The equation has two unknowns, $g_R$ and $g_{B-L}$, against one measured $g_Y$, and one further relation above supplies the second: the normalisation
 
@@ -161,7 +161,7 @@ $$
 
 **5.1 The proposal.** Add a scale above the restructuring: impose $g_4=g_L=g_R$ at $M_{U}>M_{\mathrm{VR}}$ and change nothing below. Two conditions on two scales is a curve, not a point, so the variant is not empty. What it does not do is close the gap.
 
-**5.2 The obstruction.** Above $M_{\mathrm{VR}}$ the content is parity-symmetric, so every $\mathrm{SU}(2)_L$ multiplet has an $\mathrm{SU}(2)_R$ partner of the same dimension:
+**5.2 The obstruction.** Above $M_{\mathrm{VR}}$ the content is taken as parity-symmetric, so every $\mathrm{SU}(2)_L$ multiplet has an $\mathrm{SU}(2)_R$ partner of the same dimension; the variant does not state the content above $M_{\mathrm{VR}}$ that makes this parity symmetry, so the equality is an assumption of the hypothetical completion:
 
 $$
 c_{2L}=c_{2R}\quad\Longrightarrow\quad

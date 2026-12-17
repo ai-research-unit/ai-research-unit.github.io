@@ -10,13 +10,13 @@
 
 **Claim.** Below the restructuring, seven weak vector fields — three neutral and two charged pairs — are acted on by two vacua, and the answer is one line per half: the neutral half is a $3\times3$ matrix of rank two, leaving one null direction (the photon) and two masses, $\tfrac25g^2v^2$ and $\tfrac58g^2v_C^2$, while the charged half is diagonal because each vacuum carries one weak index and no field carries both, giving $M_W^2=\tfrac14g_L^2v^2$ and $M_{W_R}^2=\tfrac14g_R^2v_C^2$; the two halves are one article because they meet in one number, $\rho=M_W^2/(M_Z^2\cos^2\theta_W)$, which is exactly $1$ at tree level for that same reason.
 
-What the article is not: it does not fix a coupling, does not compute beyond tree level, and does not derive the weak factors from the fifteen — their arrival at $M_{\mathrm{VR}}$ with the stage doublet's right index, the one postulate of [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html), is how the primordial $\mathrm{SU}(4)$ model recovers the weak sector; and it does not claim these seven vectors are generators of the model — the fifteen are nine massless and six at $32v_C^2$, and every field here is counted below the restructuring.
+What the article is not: it does not fix a coupling, does not compute beyond tree level, and does not derive the weak factors from the fifteen — their arrival at $M_{\mathrm{VR}}$ — the right triplet with the stage doublet's right index, the left triplet by the separate chiral assumption — the one postulate of [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html), is how the primordial $\mathrm{SU}(4)$ model recovers the weak sector; and it does not claim these seven vectors are generators of the model — the fifteen are nine massless and six at $32v_C^2$, and every field here is counted below the restructuring.
 
 ## The Load-Bearing Ideas
 
 ### 1. Seven fields, three neutral by necessity
 
-Above the restructuring there is one factor $\mathfrak{su}(4)$, of rank three and dimension fifteen; below it the weak sector is seven real vector fields, and six of them arrive with the doublet index of the condensate — two triples, $W_L$ and $W_R$ — while the seventh is $B'\equiv A_{15}$, the model's own fifteenth Cartan, which was there all along. None of the six is a generator of the model; $B'$ is.
+Above the restructuring there is one factor $\mathfrak{su}(4)$, of rank three and dimension fifteen; below it the weak sector is seven real vector fields, and six of them arrive — the right triple $W_R$ with the doublet index of $\Delta_R$, the left triple $W_L$ by the separate chiral assumption — while the seventh is $B'\equiv A_{15}$, the model's own fifteenth Cartan, which was there all along. None of the six is a generator of the model; $B'$ is.
 
 Neutral connections are those with $Q=0$ (the electric charge): $W_{L,3}$, $W_{R,3}$, and the $\mathrm{SU}(4)$ Cartan direction that survives the first breaking — the other two $\mathrm{SU}(4)$ Cartans, $T_{c,3}$ and $T_{c,8}$, are neutral but belong to the spatial block and never mix, because the strong group is unbroken. So the mixing sector is exactly three fields, and none of them is one of the scalar sector's neutral states. Before the first breaking the neutral sector is one-dimensional, the corner $B'$; the weak Cartans do not exist yet.
 
@@ -70,7 +70,7 @@ $$
 \rho=\frac{M_W^2}{M_Z^2\cos^2\theta_W}=1
 $$
 
-at tree level with no correction to absorb; the departure from $1$ needs a scalar with both weak indices, and the measured $1.00038\pm0.00020$ says the mixing is at most of order $10^{-4}$ — a statement about the content, not a tuning. The charged masses' ratio is the leptoquark ratio, $M_X^2/M_{W_R}^2=2g_4^2/g_R^2$, with the $\sqrt2$ belonging to the group and the ratio free — a test of the arrival, not a prediction of a number.
+at tree level with no correction to absorb; the departure from $1$ needs a scalar with both weak indices, and the measured $1.00038\pm0.00020$ says the mixing is at most of order $10^{-4}$ — a statement about the content, not a tuning. The charged masses' ratio is the leptoquark ratio, $M_X^2/M_{W_R}^2=64g_4^2/g_R^2$, with the $8$ belonging to the group and the ratio free — a test of the arrival, not a prediction of a number.
 
 ### 6. The bidoublet extension, and why it is excluded
 
@@ -86,7 +86,7 @@ And that is why the minimal content has none of it: a half-right-handed $W$ is e
 
 ## Five-Sentence Summary
 
-1. Below the restructuring the weak sector is seven real vectors — three neutrals $W_{L,3}$, $W_{R,3}$, $B'$ and two charged pairs — six arriving with the doublet index of the condensate and $B'$ being the model's fifteenth Cartan.
+1. Below the restructuring the weak sector is seven real vectors — three neutrals $W_{L,3}$, $W_{R,3}$, $B'$ and two charged pairs — six arriving — $W_R$ with the doublet index of $\Delta_R$ and $W_L$ by the separate chiral assumption — and $B'$ being the model's fifteenth Cartan.
 2. The neutral mass matrix is a sum of two rank-one pieces from two independent vacua vectors $a_1=(0,\tfrac12,-\sqrt{3/8})$ and $a_2=(-\tfrac12,0,\sqrt{3/8})$, so it has rank two and yields one massless neutral plus the masses $\tfrac25g^2v^2$ and $\tfrac58g^2v_C^2$.
 3. The photon is the null combination $(1,1,\sqrt{2/3})$ and not the factor $B'$, and its direction is fixed by rank while only the coefficient sizes move with the couplings; the light eigenvalue reproduces $M_Z^2=\tfrac14(g_L^2+g_Y^2)v^2$ to $0.3986\,g^2v^2$ at $v/v_C=10^{-1}$.
 4. The charged block is diagonal with $\tfrac14g_L^2v^2$ and $\tfrac14g_R^2v_C^2$ because no scalar carries both weak indices, so the physical $W$ is $W_L$ exactly and $\rho=1$ at tree level, against a measured $1.00038\pm0.00020$.

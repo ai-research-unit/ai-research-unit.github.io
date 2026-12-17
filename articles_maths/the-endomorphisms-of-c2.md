@@ -175,5 +175,5 @@ The conjugate-linear maps form a complex vector space of dimension $4$ and real 
 - [The Centraliser](the-centraliser-in-the-biquaternion-algebra.html), for the centraliser of a single matrix and the bicommutant.
 - [The Biquaternion Group of Invertibles as a Topological Group](the-biquaternion-group-of-invertibles-as-a-topological-group.html), for the groups and the determinant.
 - [The Möbius Transformation as an Operator](the-mobius-transformation-as-an-operator.html), for the action on $\mathbb{CP}^1$.
-- [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ and its isomorphism with $M_2(\mathbb{C})$.
+- [The Biquaternion Algebra](the-plain-bilinear-product.html), for $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ and its isomorphism with $M_2(\mathbb{C})$.
 - [The Endomorphism Algebra of a Module](the-endomorphism-algebra-of-a-module.html), for the double centraliser theorem in general.

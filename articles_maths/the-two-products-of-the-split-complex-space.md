@@ -24,7 +24,7 @@ for $A=a+bj$ and $C=c+dj$. The first is the multiplication of the ring; the seco
 
 ## The Two Products on the Coordinates
 
-### The Plain Product
+### The Plain Bilinear Product
 
 The plain product has the coordinates
 

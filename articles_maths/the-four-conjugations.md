@@ -136,4 +136,4 @@ An element fixed by ${}^{\natural}$ alone is a non-real element of the scalar li
 
 - [The Complex Four-Dimensional Space](the-complex-four-dimensional-space.html), for the space and the element on which the maps act.
 - [The Complex Structure $J$](the-complex-structure-j.html), for the linear and antilinear classes.
-- [The Relations of the Four Products](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the product rules of the conjugations.
+- [The Relations of the Four Products](the-plain-bilinear-product.html), for the product rules of the conjugations.

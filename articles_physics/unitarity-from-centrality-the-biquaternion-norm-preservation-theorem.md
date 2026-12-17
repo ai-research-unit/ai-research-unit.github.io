@@ -125,7 +125,7 @@ The Hermitian norm is the norm of the **algebra**, not directly the norm of a st
 | Hermitian forms and unitary geometry | [Hermitian Forms and Unitary Geometry](../articles_maths/hermitian-forms-and-unitary-geometry.html) |
 | the centre and its elements | [Centre, Invertibles, Zero Divisors and Division Algebras](../articles_maths/centre-invertibles-zero-divisors-and-division-algebras.html) |
 | the exponential and one-parameter groups | [The Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
-| roots of $-e_t$ and the complex structure | [The Plain Product](../articles_maths/introduction-to-the-algebra-of-biquaternions.html) |
+| roots of $-e_t$ and the complex structure | [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html) |
 
 ## Summary of Notation
 

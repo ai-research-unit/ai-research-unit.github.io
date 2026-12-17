@@ -150,4 +150,4 @@ For two symmetric factors the symmetric part of the product is the anticommutato
 - V. S. Varadarajan, *Lie Groups, Lie Algebras, and Their Representations* (Springer, 1984), for the anticommutator identities of the Pauli matrices.
 - [The Two Halves over $\mathbb{R}$: Symmetric and Antisymmetric at $n=2$](the-two-halves-over-r-symmetric-and-antisymmetric-at-n-2.html), for the two halves and their bracket.
 - [The Two Halves as Orthogonal Complements at $n=2$](the-two-halves-as-orthogonal-complements-at-n-2.html), for the trace form that separates the two parts.
-- [The Relations of the Four Products](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the same product splitting in the biquaternion language.
+- [The Relations of the Four Products](the-plain-bilinear-product.html), for the same product splitting in the biquaternion language.

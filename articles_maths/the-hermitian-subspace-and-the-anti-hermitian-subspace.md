@@ -17,7 +17,7 @@ $$
 
 the **Hermitian decomposition**. The anti-Hermitian subspace is also the fixed space of the sign-twisted adjoint $\flat=-{}^{*}$, so the same pair is obtained from $\flat$ with the signs reversed. This article defines the two subspaces and their bases, gives their complementary decomposition and projections, records their coordinate blocks and their intersections with the other four remarkable subspaces, and gives the particular form of the matrices in each of the three matrix representations of $\mathbb{B}$.
 
-The algebra and its conjugations are *The Plain Product* and *The Four Conjugations*. The other two pairs of remarkable subspaces are in *The Centre Subspace and the Vector Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
+The algebra and its conjugations are *The Plain Bilinear Product* and *The Four Conjugations*. The other two pairs of remarkable subspaces are in *The Centre Subspace and the Vector Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
 
 ## Definitions and Bases
 
@@ -446,7 +446,7 @@ The Hermitian subspace $\mathbb{B}_{\Psi}$ is the fixed space of ${}^{*}$: it ha
 - [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), for the centre–vector pair and the scalar–vector decomposition
 - [The Quaternion Subspace and the Anti-Quaternion Subspace](the-quaternion-subspace-and-the-anti-quaternion-subspace.html), for the quaternion pair and the real–imaginary decomposition
 - [The Four Conjugations](the-four-conjugations.html), for the definitions of the conjugations, the group they generate and the three splittings.
-- [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra and its basis
+- [The Biquaternion Algebra](the-plain-bilinear-product.html), for the algebra and its basis
 - [Remarkable Subspaces and the Four General Products, Forms and Norms](remarkable-subspaces-and-the-four-general-products-forms-and-norms.html), for the algebraic products on the subspaces
 - [Relations Between the Subspaces of the Biquaternion Algebra](relations-between-the-subspaces-of-the-biquaternion-algebra.html), for the intersection and sum tables of the six subspaces
 - [$M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the axis-free matrices

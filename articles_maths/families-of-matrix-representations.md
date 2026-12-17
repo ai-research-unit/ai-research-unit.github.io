@@ -243,5 +243,5 @@ No conjugation carries the left family onto the right, because a conjugation pre
 - [$M_4(\mathbb{C})$ Pauli Representation](m4c-pauli-representation.html), for one four-dimensional instance of the general frame.
 - [$M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for another four-dimensional instance, in the coefficient basis.
 - [$M_2(\mathbb{C})$ Pauli Representation](m2c-pauli-representation.html), for the element size, the compression and the conjugate as a transpose.
-- [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the multiplication table, the scalar product and the centre.
+- [The Biquaternion Algebra](the-plain-bilinear-product.html), for the multiplication table, the scalar product and the centre.
 - [The Four Conjugations](the-four-conjugations.html), for the element, the four conjugations and the coordinate systems.

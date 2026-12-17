@@ -771,7 +771,7 @@ The Jordan basis is not the limit of the eigenbasis. The spectral idempotents di
 - [The N-regular stratum](the-n-regular-stratum.html) and [The N-degenerate stratum](the-n-degenerate-stratum.html), for the two halves of the norm partition
 - [The Polar Decomposition of an N-Degenerate Biquaternion](the-polar-decomposition-of-an-n-degenerate-biquaternion.html), for the vanishing modulus and the partial isometry
 - [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four strata and the independence of the two cones
-- [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra, its coordinates and its conjugations
+- [The Biquaternion Algebra](the-plain-bilinear-product.html), for the algebra, its coordinates and its conjugations
 - [The $M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the matrix model, the determinant and the trace
 - [Biquaternion Elementary Functions](biquaternion-elementary-functions.html), for the exponential and its truncated form
 - Ian R. Porteous, *Clifford Algebras and the Classical Groups* (Cambridge University Press, 1995).

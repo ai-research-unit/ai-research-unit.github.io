@@ -13,7 +13,7 @@ six leptoquark directions take $32v^{2}$ at the restructuring. $9+6=15$. This is
 **The model.** One model, the Primordial Model, set out in [The Primordial Model: Four Lines, Fifteen Generators, Rank
 Three](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). Its connection content is the fifteen generators of $\mathfrak{su}(4)$ and
 nothing else. There is no weak factor in the algebra and no weak connection in the ledger: $W_{\pm}$, $Z$, $Z_R$ and the photon are not directions of this
-model. They arrive at $M_{\mathrm{VR}}$ with the doublet index of the condensate, and their masses are computed below the restructuring, in [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one.html).
+model. The right triplet arrives at $M_{\mathrm{VR}}$ with the doublet index of $\Delta_R$ and the left triplet by the separate chiral assumption, and their masses are computed below the restructuring, in [The Weak Sector Below $M_{\mathrm{VR}}$](the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one.html).
 
 What the article computes, and what it borrows. It states the two blocks, derives the sextet's mass from the adjoint action of the vacuum, and shows that
 the kernel is nine-dimensional. The entry-by-entry leakage is [The Restructuring of the Primordial
@@ -144,8 +144,8 @@ Eight recomputations, at tree level.
 
 **The first split is exact.** $\Xi$'s vacuum is a singlet of definite charge, so no mass crosses between the kernel and the sextet at any order. The stage's $B'$–$T_{3R}$ mixing is a separate block at the same scale.
 
-The weak directions are absent, and their absence is the model. $W_{\pm}$, $Z$, $Z_R$ and the photon are not cells of this matrix: they arrive at $M_{\mathrm{VR}}$
-with the right index of the stage doublet $\Delta_R$, and their masses are the weak sector's computation, not this one's.
+The weak directions are absent, and their absence is the model. $W_{\pm}$, $Z$, $Z_R$ and the photon are not cells of this matrix: the right weak triplet arrives at $M_{\mathrm{VR}}$
+with the right index of the stage doublet $\Delta_R$ and the left weak triplet by the separate chiral assumption, and their masses are the weak sector's computation, not this one's.
 
 ## Summary of Notation
 

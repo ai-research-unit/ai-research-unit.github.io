@@ -17,7 +17,7 @@ $$
 
 the **real–imaginary** or **quaternion decomposition** of the complexification. The quaternion subspace is the copy of the real quaternion algebra $\mathbb{H}$ inside $\mathbb{B}$; the anti-quaternion subspace is its scalar-imaginary multiple $i\mathbb{B}_{H}$. This article defines the two spaces and their bases, gives their complementary decomposition, their coordinate blocks and their intersections with the other four remarkable subspaces, the sign patterns of the involutions, and the particular forms of the matrices in each of the three matrix representations of $\mathbb{B}$.
 
-The algebra and its conjugations are *The Plain Product* and *The Four Conjugations*. The other two pairs are *The Hermitian Subspace and the Anti-Hermitian Subspace* and *The Centre Subspace and the Vector Subspace*.
+The algebra and its conjugations are *The Plain Bilinear Product* and *The Four Conjugations*. The other two pairs are *The Hermitian Subspace and the Anti-Hermitian Subspace* and *The Centre Subspace and the Vector Subspace*.
 
 ## Definitions and Bases
 
@@ -362,7 +362,7 @@ The quaternion subspace $\mathbb{B}_{H}$ is the fixed space of coefficient conju
 - [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html), for the Hermitian pair and its decomposition
 - [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), for the centre–vector pair and its decomposition
 - [The Four Conjugations](the-four-conjugations.html), for the definitions of the conjugations, the group they generate and the three splittings.
-- [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra and its basis
+- [The Biquaternion Algebra](the-plain-bilinear-product.html), for the algebra and its basis
 - [Remarkable Subspaces and the Four General Products, Forms and Norms](remarkable-subspaces-and-the-four-general-products-forms-and-norms.html), for the algebraic products on the subspaces
 - [Relations Between the Subspaces of the Biquaternion Algebra](relations-between-the-subspaces-of-the-biquaternion-algebra.html), for the intersection and sum tables of the six subspaces
 - [$M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the axis-free matrices

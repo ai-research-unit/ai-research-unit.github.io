@@ -24,13 +24,13 @@ break that, and the bidoublet that would supply one is computed in §*The Bidoub
 What this article is, and what it is not. It is the weak half of [Classification of the
 Bosons](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html), cut out so that the grid article stays
 about the grid. It is not part of the model's connection content. The model fixing conditions fifteen directions, all of them $\mathfrak{su}(4)$ (*The Mass Matrix of
-the Fifteen Connections*); six of the seven fields here arrive at $M_{\mathrm{VR}}$ with the doublet index of the condensate (*Rank Five From Three*) and are counted
+the Fifteen Connections*); six of the seven fields here arrive at $M_{\mathrm{VR}}$ with the weak factors — the right triplet with the doublet index of $\Delta_R$, the left triplet by the separate chiral assumption (*Rank Five From Three*) — and are counted
 from there down.
 
 ## What Arrives, and Why It Is Not in the Group
 
 Above the restructuring there is one factor and no weak field. The algebra is $\mathfrak{su}(4)$, of rank three and dimension fifteen. Below it the
-weak sector is seven real vector fields, and six of them arrive: the doublet index supplies two triples, $W_L$ and $W_R$, and the seventh is $B'$, the
+weak sector is seven real vector fields, and six of them arrive: the doublet index of $\Delta_R$ supplies the right triple $W_R$, the separate chiral assumption supplies the left triple $W_L$, and the seventh is $B'$, the
 model's own fifteenth Cartan, which was there all along. None of the six is a generator of the model; $B'$ is.
 
 Three neutral, and why exactly three. Neutral connections are those with $Q=0$: $W_{L,3}$, $W_{R,3}$, and the $\mathrm{SU}(4)$ Cartan direction that
@@ -174,10 +174,10 @@ $10^{-4}$. That is a statement about the content, not a tuning.
 The two charged masses' ratio is the leptoquark ratio. Because the sextet and the right pair are the two indices of one field at one scale,
 
 $$
-\frac{M_X^{2}}{M_{W_R}^{2}}=\frac{2g_4^{2}}{g_R^{2}},
+\frac{M_X^{2}}{M_{W_R}^{2}}=\frac{64g_4^{2}}{g_R^{2}},
 $$
 
-with the $\sqrt2$ belonging to the group and the ratio free. The ratio is a test of the arrival, not a prediction of a number.
+with the $8$ belonging to the group and the ratio free. The ratio is a test of the arrival, not a prediction of a number.
 
 ## The Bidoublet Extension
 
@@ -257,7 +257,7 @@ It does not fix a coupling. $g_L$, $g_R$ and $g_Y$ are symbolic, and so is the m
 
 It does not compute the masses beyond tree level. Threshold corrections at $M_{\mathrm{VR}}$ are the effective-potential article's.
 
-It does not derive the weak factors from the fifteen. The corpus's construction of them is their arrival at $M_{\mathrm{VR}}$ with the stage doublet's right index rather than their emergence from the breaking — [Rank Five From
+It does not derive the weak factors from the fifteen. The corpus's construction of them is their arrival at $M_{\mathrm{VR}}$ — the right triplet with the stage doublet's right index, the left triplet by the separate chiral assumption — rather than their emergence from the breaking — [Rank Five From
 Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html)'s one postulate — and this article uses that arrival: the primordial $\mathrm{SU}(4)$ model recovers the weak sector of the Standard Model this way.
 
 It does not claim these seven vectors are generators of the model. They are not: the fifteen are nine massless and six at $32v_C^2$, and every field
@@ -305,7 +305,7 @@ mixing is $\pi/4$ at equal couplings, and its $\rho=1-\sin2\beta$ is $0.8013$ at
 content the model does not have.
 
 Seven vectors below the restructuring under five names, six of them arriving. The fifteen are nine massless and six at $32v_C^{2}$; the weak sector is
-what the doublet index supplies plus $B'$, counted from $M_{\mathrm{VR}}$ down.
+what the weak factors supply — the right triplet from the doublet index, the left from the separate chiral assumption — plus $B'$, counted from $M_{\mathrm{VR}}$ down.
 
 ## Summary of Notation
 

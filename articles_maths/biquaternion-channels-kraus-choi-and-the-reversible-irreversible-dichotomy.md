@@ -234,4 +234,4 @@ All ranks follow from $\operatorname{rank}J(\mathcal E)$, and the trace-preserva
 - [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). States, entropy and the data-processing inequality.
 - [Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint](completely-positive-maps-of-a-hermitian-algebra-with-hermitian-adjoint.html). The general CP-map theory behind Kraus and Choi.
 - [The Conditional Expectation Operator](the-conditional-expectation-operator.html). Unital idempotent maps.
-- [The Biquaternion Algebra as a JB-Algebra](the-biquaternion-algebra-as-a-jb-algebra.html). Positive cone and spectral normal form.
+- [The Biquaternion Algebra as a JB-Algebra](the-plain-bilinear-product.html#the-biquaternion-algebra-as-a-jb-algebra). Positive cone and spectral normal form.

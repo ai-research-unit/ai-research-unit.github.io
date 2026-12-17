@@ -29,7 +29,7 @@ with eight real numbers $q_\mu,q'_\mu$. The four coefficients are the complex co
 
 **The scalar part and the vector part.** The element splits as $\tilde Q=Q_te_t+\vec Q$, with the **scalar part** $Q_te_t$ and the **vector part** $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The split is the coordinate split of the basis into its first vector and its last three. The subspace spanned by $e_t$ is the **scalar line**, and that spanned by $\vec e_x,\vec e_y,\vec e_z$ is the **vector subspace**.
 
-**No product.** The space carries no multiplication yet. The product of two basis elements, the associativity, the unit and all the properties that depend on them belong to *The Plain Product*.
+**No product.** The space carries no multiplication yet. The product of two basis elements, the associativity, the unit and all the properties that depend on them belong to *The Plain Bilinear Product*.
 
 ## The General Element
 
@@ -79,7 +79,7 @@ The three rows count the same element against three scalar systems. The first ro
 
 ## The Scalar–Vector Split
 
-The element splits as $\tilde Q=Q_te_t+\vec Q$, with $Q_t\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The scalar part is carried by $e_t$, with scalar coefficient $\mathrm{Sc}\,\tilde Q=Q_t$, and the vector part is $\vec Q$; both the scalar and the vector part are $\mathbb{C}$-linear in $\tilde Q$. The two products of the vector parts, the complex bilinear inner product and the cross product, are part of the plain product and are defined in *The Plain Product*.
+The element splits as $\tilde Q=Q_te_t+\vec Q$, with $Q_t\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The scalar part is carried by $e_t$, with scalar coefficient $\mathrm{Sc}\,\tilde Q=Q_t$, and the vector part is $\vec Q$; both the scalar and the vector part are $\mathbb{C}$-linear in $\tilde Q$. The two products of the vector parts, the complex bilinear inner product and the cross product, are part of the plain product and are defined in *The Plain Bilinear Product*.
 
 ## The Labels and the Two Free Choices
 
@@ -129,4 +129,4 @@ The marks and their case rules are those of *Algebra and Element Conventions*.
 
 - [The Complex Structure $J$](the-complex-structure-j.html), for the complex action read over the real scalars.
 - [The Four Conjugations](the-four-conjugations.html), for the four linear involutions of the space and their group.
-- [The Plain Product](introduction-to-the-algebra-of-biquaternions.html), for the product that makes this space the biquaternion algebra.
+- [The Plain Bilinear Product](the-plain-bilinear-product.html), for the product that makes this space the biquaternion algebra.

@@ -21,7 +21,7 @@ $$
 \vec e_x\vec e_y=\vec e_z,\quad \vec e_y\vec e_z=\vec e_x,\quad \vec e_z\vec e_x=\vec e_y .
 $$
 
-The construction, the multiplication table and the coordinate rule are in [The Plain Product](introduction-to-the-algebra-of-biquaternions.html). An element is written
+The construction, the multiplication table and the coordinate rule are in [The Plain Bilinear Product](the-plain-bilinear-product.html). An element is written
 
 $$
 \tilde Q=Q_t e_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad Q_\mu\in\mathbb{C},
@@ -29,7 +29,7 @@ $$
 
 with scalar part $Q_te_t$ and vector part $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$; a pure element is one with $Q_t=0$, written $\vec Q$. The element, its coordinates and the three coordinate systems are in [The Four Conjugations](the-four-conjugations.html).
 
-**The centre.** The centre of $\mathbb{B}$ is the scalar line $\mathbb{C}e_t$, and $\mathbb{B}$ is central simple over $\mathbb{C}$. Both statements are in [The Plain Product](introduction-to-the-algebra-of-biquaternions.html), and both are used below: the centre is what a complex structure must act on, and central simplicity is what makes the classification short.
+**The centre.** The centre of $\mathbb{B}$ is the scalar line $\mathbb{C}e_t$, and $\mathbb{B}$ is central simple over $\mathbb{C}$. Both statements are in [The Plain Bilinear Product](the-plain-bilinear-product.html), and both are used below: the centre is what a complex structure must act on, and central simplicity is what makes the classification short.
 
 **The two readings.** The same multiplication with the same structure constants, the constants being integers, is defined over $\mathbb{R}$. Write
 

@@ -4,15 +4,15 @@
 ----> <a href="../articles_physics/rank-five-from-three-the-weak-factors-as-a-condensate-index.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The weak pair cannot come out of the fifteen of $\mathrm{SU}(4)$ by breaking — a subalgebra never outranks its algebra, so rank five is unreachable from rank three — and it therefore arrives beside it at the restructuring, carried by the doublet index of the stage doublet. The primordial $\mathrm{SU}(4)$ model does recover the Standard Model, weak sector included: $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ from the breaking, $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ from the right index, then hypercharge $Y=T_{3R}+\tfrac12(B-L)$ and the electroweak vacuum at $v$ (rank chain $3\to5\to4\to3$).
+**Claim.** The weak pair cannot come out of the fifteen of $\mathrm{SU}(4)$ by breaking — a subalgebra never outranks its algebra, so rank five is unreachable from rank three — and it therefore arrives beside it at the restructuring — the right factor carried by the doublet index of the stage doublet, the left by the separate chiral assumption. The primordial $\mathrm{SU}(4)$ model does recover the Standard Model, weak sector included: $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ from the breaking, $\mathrm{SU}(2)_R$ from the right index and $\mathrm{SU}(2)_L$ by the separate chiral assumption, then hypercharge $Y=T_{3R}+\tfrac12(B-L)$ and the electroweak vacuum at $v$ (rank chain $3\to5\to4\to3$).
 
 $$
-\text{the primordial force breaks; the object that breaks it carries a doublet index;}\qquad \text{the doublet index is the weak force: it arrives with the breaking, not out of it.}
+\text{the primordial force breaks; the object that breaks it carries a doublet index;}\qquad \text{the doublet index is the right weak factor: it arrives with the breaking, not out of it.}
 $$
 
 Three statements carry the construction, with three different statuses: a subalgebra never has larger rank than its algebra, a theorem; the sextet cannot make the weak pair, a theorem twice over; and the restructuring's scalar carries a doublet index, a postulate.
 
-What is not established: why the condensate carries a doublet index at all — that is a postulate and it is the only one; why the index splits into two chiral factors rather than a single one, a second assumption inherited from the corpus; and the dynamics of the condensation itself, which the corpus does not derive for any sector. The rank lemma proves that the weak pair cannot come from inside the fifteen of $\mathrm{SU}(4)$; the construction by which the primordial $\mathrm{SU}(4)$ model recovers the weak sector is the arrival of the weak factors at $M_{\mathrm{VR}}$ on the stage doublet's right index, together with the breaking $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ by the matrix $\Xi$.
+What is not established: why the condensate carries a doublet index at all — that is a postulate and it is the only one; why the index splits into two chiral factors rather than a single one, a second assumption inherited from the corpus; and the dynamics of the condensation itself, which the corpus does not derive for any sector. The rank lemma proves that the weak pair cannot come from inside the fifteen of $\mathrm{SU}(4)$; the construction by which the primordial $\mathrm{SU}(4)$ model recovers the weak sector is the arrival of the weak factors at $M_{\mathrm{VR}}$ — the right triplet on the stage doublet's right index, the left triplet by the separate chiral assumption — together with the breaking $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ by the matrix $\Xi$.
 
 ## The Load-Bearing Ideas
 
@@ -59,9 +59,9 @@ This is different from the usual "the algebra is too small", and stronger: the u
 | reading | sentence | status |
 | --- | --- | --- |
 | the wall | the weak force is not inside $\mathrm{SU}(4)$ | true, and it is a dead end |
-| the door | therefore the weak force must arrive from beside $\mathrm{SU}(4)$ | true, and it is a construction |
+| the door | therefore every completion must introduce the weak factors from outside $\mathrm{SU}(4)$ | true, and it is a construction |
 
-Read as a wall, the lemma refutes one sentence; read as a door, it proves that any successful story must have the weak force arriving at the restructuring, because arriving is the only thing left. The inversion is not rhetoric: a defensive article says the algebra forbids the naive reading so we retreat to a postulate, while the correct article says the algebra forbids the naive reading, therefore the weak force must be born at the restructuring, and here is the object that bears it — the first sentence of the second version is a theorem, and it constrains the construction. Whatever bears the weak force must be an object that can arrive, which is to say not a subalgebra and not a subset of the fifteen; among the objects a restructuring possesses — a vacuum, a condensate, a scalar multiplet, a set of couplings — only the scalar multiplet has indices, and only an index can bring in a factor; that is why the mechanism is the index and not the debris.
+Read as a wall, the lemma refutes one sentence; read as a door, it excludes an embedding in $\mathfrak{su}(4)$, so every completion needs the weak factors introduced by some other route — an extension, a threshold, or a larger UV group. The inversion is not rhetoric: a defensive article says the algebra forbids the naive reading so we retreat to a postulate, while the correct article says the algebra forbids the naive reading, so the weak factors must be introduced from outside, and here is the postulated index this model uses — the exclusion is a theorem, and it constrains the construction. Whatever introduces the weak factors must be an object that can arrive, which is to say not a subalgebra and not a subset of the fifteen; among the objects a restructuring possesses — a vacuum, a condensate, a scalar multiplet, a set of couplings — only the scalar multiplet has indices, and only an index can bring in a factor; that is why the mechanism is the index and not the debris.
 
 ### 4. The mechanism: the condensate that carries a doublet
 
@@ -126,19 +126,19 @@ The arrival brings in the group and the first vacuum kills the right half of it;
 
 The temptation, in its strongest form: the sextet is six generators, the weak pair is six generators, so perhaps the six recompose into the pair — six for six, the dimension matching and nothing else. Two theorems close it, and they are independent: charge — every sextet member has $Q=\pm\tfrac23$, so two bind to $Q\in\{0,\pm\tfrac43\}$ and never $\pm1$, the $\mathrm{SU}(4)$ singlet being neutral identically, six neutral vectors and no charged one against the observed four charged and two neutral; and size — a bound state weighs at least its confinement scale, here $M_{\mathrm{VR}}\gtrsim8.1691\times10^{-15}$, so a $2.6141\times10^{-18}$ composite is out by more than three orders of magnitude. A repair of the charge problem leaves the mass problem and the other way round, so a route closed twice is closed in a way a better calculation cannot reopen.
 
-Four boundaries, one line each: the weak pair is not a subalgebra of the fifteen, but the primordial $\mathrm{SU}(4)$ model does recover the Standard Model, the weak pair arriving at $M_{\mathrm{VR}}$ on the stage doublet's right index — the rank (five) is a theorem, the birth (the doublet index) is the one postulate; it does not fix the numerical values of the electroweak couplings, which are the Standard Model's; it does not explain the value split, the split of the copy index into two factors being inherited from the corpus as a fact and not as a derivation; and it does not fix the order of the two events — whether the index appears *with* the condensation or is *required by* it is a phrasing to choose once and keep, since the two are different claims and mixing them is how a characterisation becomes a pretended derivation.
+Four boundaries, one line each: the weak pair is not a subalgebra of the fifteen, but the primordial $\mathrm{SU}(4)$ model does recover the Standard Model, the right weak triplet arriving at $M_{\mathrm{VR}}$ on the stage doublet's right index and the left triplet by the separate chiral assumption — the rank (five) is a theorem, the birth (the doublet index) is the one postulate; it does not fix the numerical values of the electroweak couplings, which are the Standard Model's; it does not explain the value split, the split of the copy index into two factors being inherited from the corpus as a fact and not as a derivation; and it does not fix the order of the two events — whether the index appears *with* the condensation or is *required by* it is a phrasing to choose once and keep, since the two are different claims and mixing them is how a characterisation becomes a pretended derivation.
 
 ## Five-Sentence Summary
 
 1. $\mathrm{SU}(4)$ has rank three, while $\mathrm{SU}(3)\times\mathrm{U}(1)\times\mathrm{SU}(2)\times\mathrm{SU}(2)$ needs rank five, and a subalgebra never outranks its algebra.
-2. So the weak factors cannot be inside the primordial force, and must arrive beside it at the restructuring.
-3. The object doing the breaking, a $(\mathbf{4},\mathbf{1},\mathbf{2})$ scalar, carries the two indices: the $\mathrm{SU}(4)$ one breaks $15\to9$ and eats the sextet, the $\mathbf{2}$ one announces the weak factor.
+2. So the weak factors cannot be a subalgebra of the primordial force; every completion introduces them by another route, and this model chooses the postulated doublet index at the restructuring.
+3. The object doing the breaking, a $(\mathbf{4},\mathbf{1},\mathbf{2})$ scalar, carries the $\mathrm{SU}(4)$ index, which breaks $15\to9$ and eats the sextet, and its $\mathbf{2}$ is the right weak index; the left factor is the separate chiral assumption.
 4. The ranks add across independent factors as $3+1+1=5$, a certificate that the factors are separate, at equal dimension $15$ and greater rank.
 5. The one postulate is the doublet representation, the weak energies come from $v=8.0384\times10^{-18}$ rather than $M_{\mathrm{VR}}$, and the composite route is closed twice over by charge and by size.
 
 ## One-Sentence Version
 
-Rank is conserved downwards, so the weak force cannot be a subalgebra of $\mathrm{SU}(4)$; it must arrive through the doublet index of the condensate that breaks the primordial force, giving rank $3+1+1=5$ beside it.
+Rank is conserved downwards, so the weak force cannot be a subalgebra of $\mathrm{SU}(4)$; this model introduces it through the postulated doublet index carried by the condensate, with the left factor as the separate chiral assumption, giving rank $3+1+1=5$ beside it.
 
 ## What This Simplification Omits
 

@@ -238,7 +238,7 @@ The four matrices are pairwise distinct. The collapse for a real vector is there
 
 ## Rotation, Reflection and the Sign in the Display
 
-### The Plain Product Gives Minus the Reflection
+### The Plain Bilinear Product Gives Minus the Reflection
 
 **The two vector products.** In the display the product of two vector units is
 
@@ -315,5 +315,5 @@ The four operators of a real vector unit collapse in pairs and the four operator
 - [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html), for the display, the frame and the compression of the two blocks.
 - [$\operatorname{End}(M_2(\mathbb{C}))$ as an Algebra: the Regular Representation](end-m2c-as-an-algebra-the-regular-representation.html), for the operator algebra in which the calculations take place.
 - [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html), for the one-sided operators and the Hilbert–Schmidt form that the pairing $({}^{*})$ provides.
-- [The Relations of the Four Products](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the four products as coordinate rules.
+- [The Relations of the Four Products](the-plain-bilinear-product.html), for the four products as coordinate rules.
 - [Adjoint Pair of $L$ and $R$ Operators in $M_2(\mathbb{C})$](adjoint-pair-of-l-and-r-operators-in-m2c.html), for the four adjoints decided by the four pairings.

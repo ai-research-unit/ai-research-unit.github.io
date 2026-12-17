@@ -12,23 +12,22 @@
 
 <a href="../articles_maths/the-four-conjugations.html">The Four Conjugations</a>
 
-#### The Four Products (first approach)
+#### The Four Products, their halves, forms and norms
+<a href="../articles_maths/the-plain-bilinear-product.html">The Plain Bilinear Product</a>
 
-<a href="../articles_maths/introduction-to-the-algebra-of-biquaternions.html">The Plain Product</a>
-
-<a href="../articles_maths/the-axis-free-construction-of-the-biquaternion-algebra.html">The Axis-Free Construction of the Biquaternion Algebra</a>
-
-<a href="../articles_maths/the-cayley-dickson-construction-of-the-biquaternion-algebra.html">The Cayley–Dickson Construction of the Biquaternion Algebra</a>
-
-<a href="../articles_maths/the-quaternionic-product.html">The Quaternionic Product</a>
+<a href="../articles_maths/the-quaternionic-bilinear-product.html">The Quaternionic Bilinear Product</a>
 
 <a href="../articles_maths/the-plain-sesquilinear-product.html">The Plain Sesquilinear Product</a>
 
 <a href="../articles_maths/the-quaternionic-sesquilinear-product.html">The Quaternionic Sesquilinear Product</a>
 
-<a href="../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html">The Relations of the Four Products</a>
-
 <a href="../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra</a>
+
+#### The Biquaternion Algebra Built with the Plain Bilinear Product
+
+<a href="../articles_maths/the-axis-free-construction-of-the-biquaternion-algebra.html">The Axis-Free Construction of the Biquaternion Algebra</a>
+
+<a href="../articles_maths/the-cayley-dickson-construction-of-the-biquaternion-algebra.html">The Cayley–Dickson Construction of the Biquaternion Algebra</a>
 
 #### Matrix Representations
 
@@ -50,24 +49,21 @@
 
 <a href="../articles_maths/relations-between-the-subspaces-of-the-biquaternion-algebra.html">Relations Between the Subspaces of the Biquaternion Algebra</a>
 
-#### Spectrality in the Biquaternion Algebra (first approach)
-
+#### Spectrality in the Biquaternion Algebra
 <a href="../articles_maths/the-discriminant-b-of-the-biquaternion-algebra.html">The Discriminant $B$ of the Biquaternion Algebra</a>
 
 <a href="../articles_maths/spectrally-regular-elements-in-the-biquaternion-algebra.html">Spectrally Regular Elements in the Biquaternion Algebra</a>
 
 <a href="../articles_maths/spectrally-degenerate-elements-in-the-biquaternion-algebra.html">Spectrally Degenerate Elements in the Biquaternion Algebra</a>
 
-#### Invertibility in the Biquaternion Algebra (first approach)
-
+#### Invertibility in the Biquaternion Algebra
 <a href="../articles_maths/the-scalar-n-and-the-annihilators-in-the-biquaternion-algebra.html">The Scalar $N$ and the Annihilators in the Biquaternion Algebra</a>
 
 <a href="../articles_maths/n-regular-elements-in-the-biquaternion-algebra.html">N-Regular Elements in the Biquaternion Algebra</a>
 
 <a href="../articles_maths/n-degenerate-elements-in-the-biquaternion-algebra.html">N-Degenerate Elements in the Biquaternion Algebra</a>
 
-#### Potency in the Biquaternion Algebra (first approach)
-
+#### Potency in the Biquaternion Algebra
 <a href="../articles_maths/nilpotent-elements-in-the-biquaternion-algebra.html">Nilpotent Elements in the Biquaternion Algebra</a>
 
 <a href="../articles_maths/scaled-idempotent-elements-in-the-biquaternion-algebra.html">Scaled Idempotent Elements in the Biquaternion Algebra</a>
@@ -131,50 +127,6 @@
 <a href="../articles_maths/worked-examples-of-an-eigenbasis-of-a-biquaternion.html">Worked Examples of an Eigenbasis of a Biquaternion</a>
 
 <a href="../articles_maths/the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html">The Jordan Basis of a Spectrally Degenerate Biquaternion</a>
-
-#### The Four General Products
-
-<a href="../articles_maths/the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html">The Relations of the Four Products</a>
-
-<a href="../articles_maths/symmetric-and-antisymmetric-decomposition-of-the-four-general-products.html">Symmetric and Antisymmetric Decomposition of the Four General Products</a>
-
-<a href="../articles_maths/the-vector-parts-of-the-products-over-the-biquaternion-algebra.html">The Vector Parts of the Products over the Biquaternion Algebra</a>
-
-<a href="../articles_maths/the-12-multiplication-tables-of-the-biquaternion-complex-space.html">The 12 Multiplication Tables of the Biquaternion Complex Space</a>
-
-#### The Four Products and Their Two Halves
-
-##### The Four Products
-
-<a href="../articles_maths/the-general-plain-bilinear-product.html">The General Plain Bilinear Product</a>
-
-<a href="../articles_maths/the-general-quaternionic-bilinear-product.html">The General Quaternionic Bilinear Product</a>
-
-<a href="../articles_maths/the-general-plain-sesquilinear-product.html">The General Plain Sesquilinear Product</a>
-
-<a href="../articles_maths/the-general-quaternionic-sesquilinear-product.html">The General Quaternionic Sesquilinear Product</a>
-
-##### The Jordan Structures
-
-<a href="../articles_maths/the-jordan-structure-of-the-symmetric-plain-product.html">The Jordan Structure of the Symmetric Plain Product</a>
-
-<a href="../articles_maths/the-jordan-structure-of-the-symmetric-quaternionic-product.html">The Jordan Structure of the Symmetric Quaternionic Product</a>
-
-<a href="../articles_maths/the-jordan-structure-of-the-symmetric-plain-sesquilinear-product.html">The Jordan Structure of the Symmetric Plain Sesquilinear Product</a>
-
-<a href="../articles_maths/the-jordan-structure-of-the-symmetric-quaternionic-sesquilinear-product.html">The Jordan Structure of the Symmetric Quaternionic Sesquilinear Product</a>
-
-<a href="../articles_maths/the-biquaternion-algebra-as-a-jb-algebra.html">The Biquaternion Algebra as a JB-Algebra</a>
-
-##### The Lie Structures
-
-<a href="../articles_maths/the-lie-structure-of-the-antisymmetric-plain-product.html">The Lie Structure of the Antisymmetric Plain Product</a>
-
-<a href="../articles_maths/the-lie-structure-of-the-antisymmetric-quaternionic-product.html">The Lie Structure of the Antisymmetric Quaternionic Product</a>
-
-<a href="../articles_maths/the-lie-structure-of-the-antisymmetric-plain-sesquilinear-product.html">The Lie Structure of the Antisymmetric Plain Sesquilinear Product</a>
-
-<a href="../articles_maths/the-lie-structure-of-the-antisymmetric-quaternionic-sesquilinear-product.html">The Lie Structure of the Antisymmetric Quaternionic Sesquilinear Product</a>
 
 #### Algebra with the H Norm
 

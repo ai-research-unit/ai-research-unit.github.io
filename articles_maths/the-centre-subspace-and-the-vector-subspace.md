@@ -17,7 +17,7 @@ $$
 
 the **scalar–vector decomposition** of the algebra. The centre subspace is the centre $Z(\mathbb{B})$ viewed as a real vector space; the vector subspace is the kernel of the scalar-part map and the vector part of the algebra. This article defines the two spaces, their bases and roles, the scalar–vector complementary decomposition, the four coordinate blocks and the three decompositions into which they enter, the sign patterns of the involutions, and the particular forms of the matrices in each of the three matrix representations of $\mathbb{B}$.
 
-The algebra and its conjugations are *The Plain Product* and *The Four Conjugations*. The other two pairs are *The Hermitian Subspace and the Anti-Hermitian Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
+The algebra and its conjugations are *The Plain Bilinear Product* and *The Four Conjugations*. The other two pairs are *The Hermitian Subspace and the Anti-Hermitian Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
 
 ## Definitions and Bases
 
@@ -45,7 +45,7 @@ $$
 
 and $\dim_{\mathbb{R}}\mathbb{B}_{C}=2$. Over $\mathbb{C}$ the line has complex dimension one.
 
-**Role.** The subspace is the centre of the algebra, $Z(\mathbb{B})=\mathbb{B}_{C}$, and a commutative subalgebra isomorphic to the field $\mathbb{C}$. It is a two-sided ideal of $\mathbb{B}$. The algebra-theoretic centre, its structure map and its central simplicity are in *The Plain Product*; here the same line is read as the two-dimensional real subspace fixed by ${}^{\natural}$. It is the only remarkable subspace of real dimension two.
+**Role.** The subspace is the centre of the algebra, $Z(\mathbb{B})=\mathbb{B}_{C}$, and a commutative subalgebra isomorphic to the field $\mathbb{C}$. It is a two-sided ideal of $\mathbb{B}$. The algebra-theoretic centre, its structure map and its central simplicity are in *The Plain Bilinear Product*; here the same line is read as the two-dimensional real subspace fixed by ${}^{\natural}$. It is the only remarkable subspace of real dimension two.
 
 ### The Vector Subspace
 
@@ -408,7 +408,7 @@ The centre subspace $\mathbb{B}_{C}$ is the fixed space of the quaternion conjug
 - [The Quaternion Subspace and the Anti-Quaternion Subspace](the-quaternion-subspace-and-the-anti-quaternion-subspace.html), for the quaternion pair and its decomposition
 - [The Four Conjugations](the-four-conjugations.html), for the definitions of the conjugations, the group they generate and the three splittings.
 - [Relations Between the Subspaces of the Biquaternion Algebra](relations-between-the-subspaces-of-the-biquaternion-algebra.html), for the intersection and sum tables.
-- [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra, its centre and its basis
+- [The Biquaternion Algebra](the-plain-bilinear-product.html), for the algebra, its centre and its basis
 - [Remarkable Subspaces and the Four General Products, Forms and Norms](remarkable-subspaces-and-the-four-general-products-forms-and-norms.html), for the algebraic products on the subspaces
 - [$M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the axis-free matrices
 - [$M_2(\mathbb{C})$ Pauli Representation](m2c-pauli-representation.html), for the compressed matrices

@@ -66,7 +66,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 2. The mass couples the two values, the real structure marks the two sectors with opposite signs without mixing them, and the mass value itself is inserted.
 3. Charge enters only through the minimal coupling $-e$, the gauged pair is exactly covariant, the conserved current is derived, and the Coulomb field is a purely imaginary vector in $\mathbb B_\Psi$.
 4. Spin's representation and state structure are derived from $\mathbb B\cong M_2(\mathbb C)$, while the magnitude $\frac{1}{4\pi}$ is inserted by hand.
-5. The elimination gives $g=2$ and $\vec\mu_e=-(e/m_e)\vec S$ as a conditional derivation, while $a=1.159652\times10^{-3}$, the weak chiral coupling and any electron-specific discriminator lie outside the framework's own algebra — the primordial model carries the weak chiral coupling below $M_{\mathrm{VR}}$ on the right index of the stage doublet on which $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ arrives.
+5. The elimination gives $g=2$ and $\vec\mu_e=-(e/m_e)\vec S$ as a conditional derivation, while $a=1.159652\times10^{-3}$, the weak chiral coupling and any electron-specific discriminator lie outside the framework's own algebra — the primordial model carries the weak chiral coupling below $M_{\mathrm{VR}}$ by $\mathrm{SU}(2)_R$ on the right index of the stage doublet and by $\mathrm{SU}(2)_L$ under the separate chiral assumption.
 
 ## One-Sentence Version
 

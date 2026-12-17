@@ -371,8 +371,8 @@ Beyond the grid the same set is one of four null sets. The bilinear form $\langl
 
 - [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the form $\langle\cdot,\cdot\rangle_{\natural}$ and the four algebraic norms read at the two equal arguments.
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the plain-product criterion, the classification of the cone's elements and the parametrisation of the pure family.
-- [The Relations of the Four Products](the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html), for the property table, the four idempotent sets, the four square-root problems and the four unit entries.
-- [Symmetric and Antisymmetric Decomposition of the Four General Products](symmetric-and-antisymmetric-decomposition-of-the-four-general-products.html), for the four general products and their symmetric and antisymmetric parts.
+- [The Relations of the Four Products](the-plain-bilinear-product.html), for the property table, the four idempotent sets, the four square-root problems and the four unit entries.
+- [Symmetric and Antisymmetric Decomposition of the Four General Products](the-plain-bilinear-product.html), for the four general products and their symmetric and antisymmetric parts.
 - [The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$](the-forms-the-norms-and-the-singular-set-of-m4c.html), for the isomorphism and the singular matrices.
 - [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the general plain bilinear form and its isotropic cone.
 - [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), for the subspaces, the pure cone and the non-pure families.

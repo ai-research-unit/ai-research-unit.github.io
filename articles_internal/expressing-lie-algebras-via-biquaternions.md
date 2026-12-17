@@ -490,7 +490,7 @@ In the third sense the algebra is the set of endomorphisms of its own carrier. T
 
 - [Algebra and Element Conventions](../articles_maths/algebra-and-element-conventions.html), for the base, the coefficients, the centre, the vector subspace and the four conjugations.
 - [Matrix Representations Conventions](../articles_maths/matrix-representations-conventions.html), for $\mathsf{M}_2$, the Pauli frame, the two regular copies and the rule on Pauli and gamma matrices.
-- [The Lie Structure of the Antisymmetric Plain Product](../articles_maths/the-lie-structure-of-the-antisymmetric-plain-product.html), for the bracket on $\mathbb{B}$, its ideals, its radical and its Killing form.
+- [The Lie Structure of the Antisymmetric Plain Product](../articles_maths/the-plain-bilinear-product.html#the-lie-structure-of-the-antisymmetric-plain-product), for the bracket on $\mathbb{B}$, its ideals, its radical and its Killing form.
 - [Lie Algebras](../articles_maths/lie-algebras-a-general-introduction.html), for the vocabulary, the Jacobi identity and the bracket as the second-order term of the group law.
 - [Structure of Lie Algebras](../articles_maths/structure-of-lie-algebras.html), for the Killing form, Cartan's criteria and the decomposition into simple ideals.
 - [Real Forms of a Complex Lie Algebra](../articles_maths/real-forms-of-a-complex-lie-algebra.html), for the conjugations, the compact and split forms, and the classification by Satake diagrams.

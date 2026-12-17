@@ -29,7 +29,7 @@ $$
 $$
 The central scalar imaginary is $i$, and $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ with $Q_\mu\in\mathbb{C}$.
 
-**Boundaries.** The algebra and its conjugations are *The Plain Product* and *The Four Conjugations*. The general Peirce decomposition is *Peirce Decompositions of the Biquaternion Algebra*, and the general basis at an axis is *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*. The arbitrary-direction reading of the same chain is *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences*. The matrix display without the Peirce reading is *$M_4(\mathbb{C})$ Pauli Representation*, and its companion operators are *$M_4(\mathbb{C})$ Pauli Representation : Operators*. The block at element size is *$M_2(\mathbb{C})$ Pauli Representation*.
+**Boundaries.** The algebra and its conjugations are *The Plain Bilinear Product* and *The Four Conjugations*. The general Peirce decomposition is *Peirce Decompositions of the Biquaternion Algebra*, and the general basis at an axis is *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*. The arbitrary-direction reading of the same chain is *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences*. The matrix display without the Peirce reading is *$M_4(\mathbb{C})$ Pauli Representation*, and its companion operators are *$M_4(\mathbb{C})$ Pauli Representation : Operators*. The block at element size is *$M_2(\mathbb{C})$ Pauli Representation*.
 
 ## The Axis and the Two Idempotents
 
@@ -486,4 +486,4 @@ The matrix-unit basis of *$M_4(\mathbb{C})$ Pauli Representation* is the preimag
 - [$M_4(\mathbb{C})$ Pauli Representation : Operators](m4c-pauli-representation-operators.html), for the products, the coefficient matrix and the length.
 - [$M_2(\mathbb{C})$ Pauli Representation](m2c-pauli-representation.html), for the $2\times2$ block, its constatation and the element-size display.
 - [Matrix Representations Conventions](matrix-representations-conventions.html), for the fixed model, the standard pair and the change arrays.
-- [The Biquaternion Algebra](introduction-to-the-algebra-of-biquaternions.html), for the algebra and its multiplication table.
+- [The Biquaternion Algebra](the-plain-bilinear-product.html), for the algebra and its multiplication table.
