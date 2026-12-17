@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scaled Idempotent Elements in the Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The biquaternion algebra is, with basis,, and product. An element is written, with. Put">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="scaled-idempotent-elements-in-the-biquaternion-algebra"><strong>Scaled Idempotent Elements in the Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The biquaternion algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and product $\tilde Q_1\tilde Q_2$. An element is written $\tilde Q=Q_te_t+\vec Q$, with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. Put</p>
+<p>$$
+B^2=Q_x^2+Q_y^2+Q_z^2,\qquad N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2,
+$$</p>
+<p>so that</p>
+<p>$$
+\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q.
+$$</p>
+<p>The quaternionic conjugation is ${}^{\natural}$, and the Hermitian conjugation is ${}^{*}=\bar{\cdot}\circ{}^{\natural}$. The two subspaces used below are the Hermitian subspace $\mathbb{B}_{\Psi}=\{\tilde Q:\tilde Q^{*}=\tilde Q\}$ and the anti-Hermitian subspace $\mathbb{B}_{\Phi}=\{\tilde Q:\tilde Q^{*}=-\tilde Q\}$.</p>
+<p>The four potency classes are read from the two quantities $N$ and $B^2$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>class</th>
+<th>condition</th>
+<th>shape at scale one</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>nilpotent</td>
+<td>$N=0$, $B^2=0$</td>
+<td>$\tilde Q^2=0$</td>
+</tr>
+<tr>
+<td>scaled idempotent</td>
+<td>$N=0$, $B^2\neq0$</td>
+<td>non-zero multiple of a non-trivial idempotent</td>
+</tr>
+<tr>
+<td>scaled unipotent</td>
+<td>$N\neq0$, $B^2=0$</td>
+<td>non-zero multiple of a unipotent</td>
+</tr>
+<tr>
+<td>apotent</td>
+<td>$N\neq0$, $B^2\neq0$</td>
+<td>no non-zero multiple is nilpotent, idempotent or unipotent</td>
+</tr>
+</tbody>
+</table></div>
+<p>This article treats the <strong>scaled idempotent elements</strong>: the non-zero complex multiples of the non-trivial idempotents. It gives their characterisation and normal form, their parametrisation, their description in the Hermitian and anti-Hermitian subspaces, and their three matrix representations in those two subspaces.</p>
+<p><strong>Scope.</strong> The product is the plain product of <em>Introduction to the Algebra of Biquaternions</em>; the coordinates and the conjugations are those of <em>The Element, the Coordinates and the Conjugations in the Biquaternion Algebra</em>; the square of an element is <em>The Square of an Element in the Biquaternion Algebra</em>; the idempotents are <em>The Square Roots of One and the Idempotents of the Biquaternion Algebra</em>. The matrix models are <em>Matrix Representations Conventions</em>, <em>$M_4(\mathbb{C})$ Axis-Free Representation</em>, <em>$M_2(\mathbb{C})$ Pauli Representation</em> and <em>$M_4(\mathbb{C})$ Pauli Representation</em>.</p>
+<h2 id="definition-and-characterisation">Definition and Characterisation</h2>
+<p><strong>Definition.</strong> A <strong>scaled idempotent</strong> is an element of the form $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, with $\digamma_{\mathrm{scl}}\in\mathbb{C}^{\times}$ and $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent, that is $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}\notin\{0,e_t\}$. The class is</p>
+<p>$$
+\mathcal{N}_{\mathrm{sid}}=\{\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}\ :\ \digamma_{\mathrm{scl}}\in\mathbb{C}^{\times},\ \tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}},\ \tilde\Pi_{\mathrm{id}}\notin\{0,e_t\}\}.
+$$</p>
+<p><strong>Theorem (five descriptions).</strong> For $\tilde Q\in\mathbb{B}$ the following are equivalent:</p>
+<p>(i) $\tilde Q$ is a scaled idempotent;</p>
+<p>(ii) $N=0$ and $B^2\neq0$;</p>
+<p>(iii) $N=0$ and $Q_t\neq0$;</p>
+<p>(iv) $\tilde Q^2=2Q_t\tilde Q$ with $Q_t\neq0$;</p>
+<p>(v) the eigenvalues of $\tilde Q$ are $2Q_t$ and $0$, with $Q_t\neq0$.</p>
+<p><em>Proof.</em> (i) $\iff$ (ii): a non-trivial idempotent has scalar part $\tfrac12$. Writing $\tilde\Pi_{\mathrm{id}}=p e_t+\vec\Pi$ with $\vec\Pi\neq0$, the equation $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ gives $2p\vec\Pi=\vec\Pi$, hence $p=\tfrac12$; then $B^2(\tilde\Pi_{\mathrm{id}})=-\tfrac14$ and $N(\tilde\Pi_{\mathrm{id}})=0$. Therefore $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ has $N=0$ and $B^2=-\digamma_{\mathrm{scl}}^2/4\neq0$. Conversely, if $N=0$ and $B^2\neq0$, put $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$; the formula below gives $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$, and it is non-trivial because $B^2\neq0$. (ii) $\iff$ (iii): on $N=Q_t^2+B^2=0$ one has $B^2=-Q_t^2$, so $B^2\neq0$ exactly when $Q_t\neq0$. (iii) $\iff$ (iv): the identity $\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$, with $B^2=-Q_t^2$, gives $\tilde Q^2=2Q_t^2e_t+2Q_t\vec Q=2Q_t\tilde Q$; conversely, comparing central parts in $\tilde Q^2=2Q_t\tilde Q$ gives $Q_t^2-B^2=2Q_t^2$, hence $B^2=-Q_t^2\neq0$. (iii) $\iff$ (v): the characteristic polynomial is $X^2-2Q_tX+N$; when $N=0$ it is $X(X-2Q_t)$, so the eigenvalues are $0$ and $2Q_t$, and the second is non-zero exactly when $Q_t\neq0$.</p>
+<p><strong>Corollary (a bijection).</strong> The map</p>
+<p>$$
+\mathbb{C}^{\times}\times\{\text{non-trivial idempotents}\}\longrightarrow\mathcal{N}_{\mathrm{sid}},\qquad (\digamma_{\mathrm{scl}},\tilde\Pi_{\mathrm{id}})\mapsto \digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}
+$$</p>
+<p>is a bijection. The coefficient and the idempotent are fixed by the element:</p>
+<p>$$
+\tilde\Pi_{\mathrm{id}}=\frac{\tilde Q}{2Q_t},\qquad \digamma_{\mathrm{scl}}=2Q_t\in\mathbb{C}^{\times}.
+$$</p>
+<p><strong>Remark (coefficient and potency).</strong> The reciprocal $\digamma_{\mathrm{ptc}}=1/(2Q_t)$ is the potency: it is the scalar at which $\tilde Q$ becomes an idempotent. The coefficient of the idempotent shape is $\digamma_{\mathrm{scl}}=2Q_t$. Both are read off the element.</p>
+<p><strong>Normal form.</strong> Divide the element by its scalar part. Since $B^2=-Q_t^2$, the pure vector</p>
+<p>$$
+\vec w=\frac{\vec Q}{Q_t}
+$$</p>
+<p>satisfies $\vec w^2=e_t$. A pure vector has $\vec w^2=-(\vec w\cdot\vec w)e_t$, so this is the single complex equation $\vec w\cdot\vec w=-1$. Hence</p>
+<p>$$
+\boxed{\ \tilde Q=Q_t\bigl(e_t+\vec w\bigr),\qquad Q_t\in\mathbb{C}^{\times},\quad \vec w\in\mathbb{B}_{V},\quad \vec w^2=e_t,\ }
+$$</p>
+<p>and the idempotent is $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+\vec w)$.</p>
+<h2 id="parametrisation">Parametrisation</h2>
+<p><strong>The general parametrisation.</strong> The normal form above is one parametrisation: two real parameters from $Q_t\in\mathbb{C}^{\times}$ and four real parameters from the quadric $\{\vec w\in\mathbb{B}_V:\vec w\cdot\vec w=-1\}$, of complex dimension two and real dimension four. The total is complex dimension three and real dimension six.</p>
+<p><strong>The component form.</strong> Write $\vec w=\vec\zeta+i\vec\zeta'$ with $\vec\zeta,\vec\zeta'\in\mathbb{R}^3$. Then</p>
+<p>$$
+\vec w\cdot\vec w=(|\vec\zeta|^2-|\vec\zeta'|^2)+2i\,\vec\zeta\cdot\vec\zeta',
+$$</p>
+<p>so the root equation $\vec w\cdot\vec w=-1$ is the pair of real conditions</p>
+<p>$$
+|\vec\zeta'|^2=|\vec\zeta|^2+1,\qquad \vec\zeta\perp\vec\zeta'.
+$$</p>
+<p>Thus every scaled idempotent is</p>
+<p>$$
+\boxed{\ \tilde Q=\frac{\digamma_{\mathrm{scl}}}{2}\bigl(e_t+\vec\zeta+i\vec\zeta'\bigr),\qquad \digamma_{\mathrm{scl}}\in\mathbb{C}^{\times},\quad |\vec\zeta'|^2=|\vec\zeta|^2+1,\quad \vec\zeta\perp\vec\zeta'.\ }
+$$</p>
+<p>The real parameters are two from $\digamma_{\mathrm{scl}}$, three from $\vec\zeta$, and one from the position of $\vec\zeta'$ on the circle $\sqrt{|\vec\zeta|^2+1}\,S^1$ in the plane perpendicular to $\vec\zeta$: six in all.</p>
+<p><strong>The Hermitian family.</strong> Take the root imaginary, $\vec w=i\vec u$ with $\vec u\in S^2\subset\mathbb{R}^3$. Then $\vec w\cdot\vec w=-|\vec u|^2=-1$, so the root equation holds. The family is</p>
+<p>$$
+\tilde Q=Q_t\bigl(e_t+i\vec u\bigr)=\frac{\digamma_{\mathrm{scl}}}{2}\bigl(e_t+i\vec u\bigr).
+$$</p>
+<p>Its further description in $\mathbb{B}_{\Psi}$ is given below. It has real dimension four: two parameters from $Q_t$ and two from $\vec u$.</p>
+<h2 id="the-hermitian-subspace">The Hermitian Subspace</h2>
+<p>In $\mathbb{B}_{\Psi}$ the element has the form</p>
+<p>$$
+\tilde Q=q_t e_t+i\vec q,\qquad q_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3.
+$$</p>
+<p>Then $B^2=-|\vec q|^2$ and $N=q_t^2-|\vec q|^2$. The conditions $N=0$ and $B^2\neq0$ give $q_t\neq0$ and $|\vec q|=|q_t|$. Hence</p>
+<p>$$
+\mathcal{N}_{\mathrm{sid}}\cap\mathbb{B}_{\Psi}
+=\{q_t(e_t+i\vec u):\ q_t\in\mathbb{R}^{\times},\ \vec u\in S^2\}.
+$$</p>
+<p>A parametrisation is</p>
+<p>$$
+\boxed{\ \tilde Q=q_t(e_t+i\vec u),\qquad q_t\in\mathbb{R}^{\times},\quad \vec u\in S^2.\ }
+$$</p>
+<p>The normal form is</p>
+<p>$$
+\tilde Q=c\,\tilde\Pi_{\mathrm{id}},\qquad c=2q_t\in\mathbb{R}^{\times},\qquad \tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u),
+$$</p>
+<p>with $\tilde\Pi_{\mathrm{id}}$ Hermitian and idempotent. The eigenvalues are $2q_t$ and $0$, and $B^2=-q_t^2$. Thus every Hermitian scaled idempotent is a non-zero real multiple of a Hermitian idempotent.</p>
+<h2 id="the-anti-hermitian-subspace">The Anti-Hermitian Subspace</h2>
+<p>In $\mathbb{B}_{\Phi}$ the element has the form</p>
+<p>$$
+\tilde Q=i r_t e_t+\vec r,\qquad r_t\in\mathbb{R},\quad \vec r\in\mathbb{R}^3.
+$$</p>
+<p>Then $B^2=|\vec r|^2$ and $N=|\vec r|^2-r_t^2$. The conditions $N=0$ and $B^2\neq0$ give $r_t\neq0$ and $|\vec r|=|r_t|$. Hence</p>
+<p>$$
+\mathcal{N}_{\mathrm{sid}}\cap\mathbb{B}_{\Phi}
+=\{r_t(i e_t+\vec u):\ r_t\in\mathbb{R}^{\times},\ \vec u\in S^2\}.
+$$</p>
+<p>A parametrisation is</p>
+<p>$$
+\boxed{\ \tilde Q=r_t(i e_t+\vec u),\qquad r_t\in\mathbb{R}^{\times},\quad \vec u\in S^2.\ }
+$$</p>
+<p>The normal form is</p>
+<p>$$
+\tilde Q=c\,\tilde\Pi_{\mathrm{id}},\qquad c=2ir_t\in i\mathbb{R}^{\times},\qquad \tilde\Pi_{\mathrm{id}}=\tfrac12(e_t-i\vec u),
+$$</p>
+<p>with $\tilde\Pi_{\mathrm{id}}$ Hermitian and idempotent. The eigenvalues are $2ir_t$ and $0$, and $B^2=r_t^2$. Thus every anti-Hermitian scaled idempotent is a non-zero purely imaginary multiple of a Hermitian idempotent.</p>
+<p>Multiplication by $i$ sends $q_t(e_t+i\vec u)$ to $q_t(ie_t-\vec u)$ and $r_t(ie_t+\vec u)$ to $-r_t(e_t-i\vec u)$. Since $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$, the scaled idempotent class is preserved and its Hermitian and anti-Hermitian halves are exchanged. The inverse move is multiplication by $-i$.</p>
+<h2 id="the-elements">The Elements</h2>
+<p>Let $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ be a scaled idempotent, with $\digamma_{\mathrm{scl}}=2Q_t\neq0$ and $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent. Put $\tilde\Pi_{\mathrm{id}}'=e_t-\tilde\Pi_{\mathrm{id}}$.</p>
+<p><strong>Eigenvalues and minimal polynomial.</strong> The eigenvalues are $\digamma_{\mathrm{scl}}=2Q_t$ and $0$, distinct. The element is semisimple, with minimal polynomial $X(X-\digamma_{\mathrm{scl}})$. Its two eigenvalue idempotents are</p>
+<p>$$
+e_+=\tilde\Pi_{\mathrm{id}}=\frac{\tilde Q}{2Q_t},\qquad e_-=e_t-\tilde\Pi_{\mathrm{id}},
+$$</p>
+<p>with $\tilde Qe_+=\digamma_{\mathrm{scl}}e_+$, $\tilde Qe_-=0$, $e_+^2=e_+$, $e_-^2=e_-$, $e_+e_-=0$ and $e_++e_-=e_t$.</p>
+<p><strong>Powers.</strong> For $n\geq1$,</p>
+<p>$$
+\tilde Q^n=\digamma_{\mathrm{scl}}^n\tilde\Pi_{\mathrm{id}}.
+$$</p>
+<p>In particular $\tilde Q^2=2Q_t\tilde Q$, and the element is not invertible because $N=0$.</p>
+<p><strong>Centraliser.</strong> The centraliser is the plane</p>
+<p>$$
+\mathbb{C}[\tilde Q]=\{a\tilde\Pi_{\mathrm{id}}+b\tilde\Pi_{\mathrm{id}}'\ :\ a,b\in\mathbb{C}\}\cong\mathbb{C}\oplus\mathbb{C}.
+$$</p>
+<p>Its idempotents are $0$, $e_t$, $\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}'$.</p>
+<p><strong>Annihilators.</strong> The left and right annihilators</p>
+<p>$$
+A(\tilde Q)=\ker L_{\tilde Q}=\{\tilde X:\tilde Q\tilde X=0\},\qquad
+B(\tilde Q)=\ker R_{\tilde Q}=\{\tilde X:\tilde X\tilde Q=0\}
+$$</p>
+<p>are complex planes. Since $\tilde Q\tilde X=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}\tilde X$, the left annihilator is the set of $\tilde X$ with $\tilde\Pi_{\mathrm{id}}\tilde X=0$; the right annihilator is the set of $\tilde X$ with $\tilde X\tilde\Pi_{\mathrm{id}}=0$. Their intersection is the line $\mathbb{C}\tilde\Pi_{\mathrm{id}}'$ of the eigenvalue-zero idempotent. The line of $\tilde Q$ lies in neither annihilator, because $\tilde Q^2=\digamma_{\mathrm{scl}}\tilde Q\neq0$.</p>
+<p><strong>One-sided multiplication.</strong> Left multiplication satisfies</p>
+<p>$$
+L_{\tilde Q}^2=\digamma_{\mathrm{scl}}L_{\tilde Q}=2Q_tL_{\tilde Q},
+$$</p>
+<p>and the same identity holds for $R_{\tilde Q}$. Both operators have rank two, with images $\mathbb{B}\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}\mathbb{B}$ and kernels the two annihilator planes. They are projections up to the scalar $2Q_t$, not square-zero operators.</p>
+<p><strong>Products.</strong> If $\tilde Q_2$ is another scaled idempotent or a nilpotent, $N(\tilde Q_2\tilde Q)=N(\tilde Q_2)N(\tilde Q)=0$, so every product with a scaled idempotent stays on the hypersurface $N=0$; the product may be zero, a nilpotent, or a scaled idempotent.</p>
+<h2 id="the-three-matrix-representations">The Three Matrix Representations</h2>
+<p>The three matrix models are: the axis-free $4\times4$ left regular matrix $L_{\mathrm{axf}}$, the compressed $2\times2$ Pauli image $A=\mathsf M_2(\tilde Q)$, and the repeated $4\times4$ Pauli left matrix $L(\tilde Q)=\mathrm I_2\otimes A$. For a scaled idempotent the matrix satisfies the same quadratic identity as the element: $M^2=2Q_tM$. The right matrices have the same trace, determinant, eigenvalues and identity.</p>
+<h3 id="the-math197-axis-free-representation">The $M_4(\mathbb{C})$ Axis-Free Representation</h3>
+<p>In the coefficient basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$ the left regular matrix is</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+Q_t&amp;-Q_x&amp;-Q_y&amp;-Q_z\\
+Q_x&amp;Q_t&amp;-Q_z&amp;Q_y\\
+Q_y&amp;Q_z&amp;Q_t&amp;-Q_x\\
+Q_z&amp;-Q_y&amp;Q_x&amp;Q_t
+\end{pmatrix}.
+$$</p>
+<p>For a scaled idempotent, $N=0$, $B^2=-Q_t^2\neq0$, and $L_{\mathrm{axf}}(\tilde Q)^2=2Q_tL_{\mathrm{axf}}(\tilde Q)$. The matrix has trace $4Q_t$, determinant zero, characteristic polynomial</p>
+<p>$$
+X^2(X-2Q_t)^2,
+$$</p>
+<p>and rank two. In the normal form $\tilde Q=Q_t(e_t+\vec w)$ with $\vec w=w_x\vec e_x+w_y\vec e_y+w_z\vec e_z$ and $w_x^2+w_y^2+w_z^2=-1$,</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=Q_t
+\begin{pmatrix}
+1&amp;-w_x&amp;-w_y&amp;-w_z\\
+w_x&amp;1&amp;-w_z&amp;w_y\\
+w_y&amp;w_z&amp;1&amp;-w_x\\
+w_z&amp;-w_y&amp;w_x&amp;1
+\end{pmatrix}.
+$$</p>
+<h3 id="the-math209-pauli-representation">The $M_2(\mathbb{C})$ Pauli Representation</h3>
+<p>The compressed Pauli image is</p>
+<p>$$
+A=\mathsf M_2(\tilde Q)=
+\begin{pmatrix}
+Q_t-iQ_z&amp;-iQ_x-Q_y\\
+-iQ_x+Q_y&amp;Q_t+iQ_z
+\end{pmatrix}.
+$$</p>
+<p>For a scaled idempotent, $\det A=N=0$ and $\operatorname{tr}A=2Q_t\neq0$. The eigenvalues are $2Q_t$ and $0$, the matrix has rank one, and $A^2=2Q_tA$. In the normal form,</p>
+<p>$$
+A=Q_t\bigl(\mathrm I_2+\mathsf M_2(\vec w)\bigr),\qquad
+\mathsf M_2(\vec w)=
+\begin{pmatrix}
+-iw_z&amp;-iw_x-w_y\\
+-iw_x+w_y&amp;iw_z
+\end{pmatrix},
+\qquad
+\mathsf M_2(\vec w)^2=\mathrm I_2,\quad \det\mathsf M_2(\vec w)=-1.
+$$</p>
+<p>Hence $\mathrm I_2+\mathsf M_2(\vec w)$ is the rank-one projector of eigenvalue one and zero.</p>
+<h3 id="the-math218-pauli-representation">The $M_4(\mathbb{C})$ Pauli Representation</h3>
+<p>The repeated $4\times4$ Pauli left matrix is</p>
+<p>$$
+L(\tilde Q)=\mathrm I_2\otimes A=
+\begin{pmatrix}
+a&amp;b&amp;0&amp;0\\
+c&amp;d&amp;0&amp;0\\
+0&amp;0&amp;a&amp;b\\
+0&amp;0&amp;c&amp;d
+\end{pmatrix},
+\qquad
+a=Q_t-iQ_z,\quad b=-iQ_x-Q_y,\quad c=-iQ_x+Q_y,\quad d=Q_t+iQ_z.
+$$</p>
+<p>For a scaled idempotent the block satisfies $\det A=0$, $\operatorname{tr}A=2Q_t\neq0$, and $A^2=2Q_tA$. The full matrix has trace $4Q_t$, determinant zero, characteristic polynomial $X^2(X-2Q_t)^2$, rank two, and $L(\tilde Q)^2=2Q_tL(\tilde Q)$. The right matrix $R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2$ has the same properties.</p>
+<h3 id="the-forms-in-the-hermitian-subspace">The Forms in the Hermitian Subspace</h3>
+<p>Write $\tilde Q=q_t(e_t+i\vec u)$ with $q_t\in\mathbb{R}^{\times}$ and $\vec u=(u_x,u_y,u_z)\in S^2$. Thus the vector coefficients are $Q_x=iq_tu_x$, $Q_y=iq_tu_y$, $Q_z=iq_tu_z$.</p>
+<p><strong>Axis-free.</strong></p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=q_t
+\begin{pmatrix}
+1&amp;-i u_x&amp;-i u_y&amp;-i u_z\\
+i u_x&amp;1&amp;-i u_z&amp;i u_y\\
+i u_y&amp;i u_z&amp;1&amp;-i u_x\\
+i u_z&amp;-i u_y&amp;i u_x&amp;1
+\end{pmatrix}.
+$$</p>
+<p>Its trace is $4q_t$, its determinant is zero, its characteristic polynomial is $X^2(X-2q_t)^2$, and its rank is two.</p>
+<p><strong>Pauli $2\times2$.</strong> With $q_t$ real and $q'_k=q_tu_k$,</p>
+<p>$$
+A_{\Psi}=q_t
+\begin{pmatrix}
+1+u_z&amp;u_x-i u_y\\
+u_x+i u_y&amp;1-u_z
+\end{pmatrix},
+\qquad A_{\Psi}^2=2q_tA_{\Psi},\quad \operatorname{tr}A_{\Psi}=2q_t,\quad \det A_{\Psi}=0.
+$$</p>
+<p>The matrix is Hermitian of rank one, with eigenvalues $2q_t$ and $0$.</p>
+<p><strong>Pauli $4\times4$.</strong> The left matrix is $\mathrm I_2\otimes A_{\Psi}$, namely</p>
+<p>$$
+L(\tilde Q)=
+\begin{pmatrix}
+q_t(1+u_z)&amp;q_t(u_x-iu_y)&amp;0&amp;0\\
+q_t(u_x+iu_y)&amp;q_t(1-u_z)&amp;0&amp;0\\
+0&amp;0&amp;q_t(1+u_z)&amp;q_t(u_x-iu_y)\\
+0&amp;0&amp;q_t(u_x+iu_y)&amp;q_t(1-u_z)
+\end{pmatrix}.
+$$</p>
+<p>It has trace $4q_t$, determinant zero, and eigenvalues $2q_t$ and $0$, each twice.</p>
+<h3 id="the-forms-in-the-anti-hermitian-subspace">The Forms in the Anti-Hermitian Subspace</h3>
+<p>Write $\tilde Q=r_t(i e_t+\vec u)$ with $r_t\in\mathbb{R}^{\times}$ and $\vec u=(u_x,u_y,u_z)\in S^2$. Thus $Q_t=ir_t$ and $Q_x=r_tu_x$, $Q_y=r_tu_y$, $Q_z=r_tu_z$.</p>
+<p><strong>Axis-free.</strong></p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=r_t
+\begin{pmatrix}
+i&amp;-u_x&amp;-u_y&amp;-u_z\\
+u_x&amp;i&amp;-u_z&amp;u_y\\
+u_y&amp;u_z&amp;i&amp;-u_x\\
+u_z&amp;-u_y&amp;u_x&amp;i
+\end{pmatrix}.
+$$</p>
+<p>Its trace is $4ir_t$, its determinant is zero, its characteristic polynomial is $X^2(X-2ir_t)^2$, and its rank is two.</p>
+<p><strong>Pauli $2\times2$.</strong></p>
+<p>$$
+A_{\Phi}=r_t
+\begin{pmatrix}
+i(1-u_z)&amp;-i u_x-u_y\\
+-i u_x+u_y&amp;i(1+u_z)
+\end{pmatrix},
+\qquad A_{\Phi}^2=2ir_tA_{\Phi},\quad \operatorname{tr}A_{\Phi}=2ir_t,\quad \det A_{\Phi}=0.
+$$</p>
+<p>The matrix is anti-Hermitian of rank one, with eigenvalues $2ir_t$ and $0$.</p>
+<p><strong>Pauli $4\times4$.</strong> The left matrix is $\mathrm I_2\otimes A_{\Phi}$, namely</p>
+<p>$$
+L(\tilde Q)=
+\begin{pmatrix}
+i r_t(1-u_z)&amp;r_t(-i u_x-u_y)&amp;0&amp;0\\
+r_t(-i u_x+u_y)&amp;i r_t(1+u_z)&amp;0&amp;0\\
+0&amp;0&amp;i r_t(1-u_z)&amp;r_t(-i u_x-u_y)\\
+0&amp;0&amp;r_t(-i u_x+u_y)&amp;i r_t(1+u_z)
+\end{pmatrix}.
+$$</p>
+<p>It has trace $4ir_t$, determinant zero, and eigenvalues $2ir_t$ and $0$, each twice.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>question</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>definition</td>
+<td>$\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}\neq0$ and $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent</td>
+</tr>
+<tr>
+<td>descriptions</td>
+<td>$N=0$ and $B^2\neq0$; $N=0$ and $Q_t\neq0$; $\tilde Q^2=2Q_t\tilde Q$ with $Q_t\neq0$; eigenvalues $2Q_t$ and $0$</td>
+</tr>
+<tr>
+<td>normal form</td>
+<td>$\tilde Q=Q_t(e_t+\vec w)$ with $Q_t\in\mathbb{C}^{\times}$ and $\vec w^2=e_t$; $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+\vec w)$</td>
+</tr>
+<tr>
+<td>parametrisation</td>
+<td>$\tilde Q=\tfrac{\digamma_{\mathrm{scl}}}{2}(e_t+\vec\zeta+i\vec\zeta')$ with $\digamma_{\mathrm{scl}}\in\mathbb{C}^{\times}$, $|\vec\zeta'|^2=|\vec\zeta|^2+1$, $\vec\zeta\perp\vec\zeta'$</td>
+</tr>
+<tr>
+<td>Hermitian subspace</td>
+<td>$\tilde Q=q_t(e_t+i\vec u)$, $q_t\in\mathbb{R}^{\times}$, $\vec u\in S^2$</td>
+</tr>
+<tr>
+<td>anti-Hermitian subspace</td>
+<td>$\tilde Q=r_t(i e_t+\vec u)$, $r_t\in\mathbb{R}^{\times}$, $\vec u\in S^2$</td>
+</tr>
+<tr>
+<td>coefficient</td>
+<td>$\digamma_{\mathrm{scl}}=2Q_t$, and potency $\digamma_{\mathrm{ptc}}=1/(2Q_t)$</td>
+</tr>
+<tr>
+<td>eigenvalues</td>
+<td>$2Q_t$ and $0$</td>
+</tr>
+<tr>
+<td>matrix identity</td>
+<td>$M^2=2Q_tM$ in all three models</td>
+</tr>
+<tr>
+<td>ranks</td>
+<td>$2$ in the axis-free model, $1$ in the Pauli $2\times2$ model, $2$ in the Pauli $4\times4$ model</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>In one line.</strong> A scaled idempotent is a non-zero complex multiple of a non-trivial idempotent: $N=0$ and $B^2\neq0$, with $\tilde Q^2=2Q_t\tilde Q$, normal form $Q_t(e_t+\vec w)$ with $\vec w^2=e_t$, Hermitian slice $q_t(e_t+i\vec u)$, anti-Hermitian slice $r_t(i e_t+\vec u)$, and rank-one blocks repeated twice in the $4\times4$ models.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde Q=Q_te_t+\vec Q$</td>
+<td>a biquaternion and its scalar-vector decomposition</td>
+</tr>
+<tr>
+<td>$B^2=Q_x^2+Q_y^2+Q_z^2$</td>
+<td>the square of the vector part</td>
+</tr>
+<tr>
+<td>$N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$</td>
+<td>the quaternionic quantity of the element</td>
+</tr>
+<tr>
+<td>$\tilde Q^{*}$</td>
+<td>the Hermitian conjugation</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$</td>
+<td>the Hermitian and anti-Hermitian subspaces</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id}}$</td>
+<td>a non-trivial idempotent</td>
+</tr>
+<tr>
+<td>$\digamma_{\mathrm{scl}}$, $\digamma_{\mathrm{ptc}}$</td>
+<td>coefficient of the shape, and potency $1/\digamma_{\mathrm{scl}}$</td>
+</tr>
+<tr>
+<td>$\vec w$</td>
+<td>the pure root $\vec Q/Q_t$ with $\vec w^2=e_t$</td>
+</tr>
+<tr>
+<td>$\vec\zeta,\vec\zeta'$</td>
+<td>real vectors in $\vec w=\vec\zeta+i\vec\zeta'$</td>
+</tr>
+<tr>
+<td>$q_t,\vec u$</td>
+<td>Hermitian parameters in $\tilde Q=q_t(e_t+i\vec u)$</td>
+</tr>
+<tr>
+<td>$r_t,\vec u$</td>
+<td>anti-Hermitian parameters in $\tilde Q=r_t(i e_t+\vec u)$</td>
+</tr>
+<tr>
+<td>$L_{\mathrm{axf}}(\tilde Q)$</td>
+<td>the left regular matrix in the coefficient basis</td>
+</tr>
+<tr>
+<td>$A=\mathsf M_2(\tilde Q)$</td>
+<td>the compressed $2\times2$ Pauli image</td>
+</tr>
+<tr>
+<td>$L(\tilde Q)=\mathrm I_2\otimes A$</td>
+<td>the repeated $4\times4$ Pauli left matrix</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="introduction-to-the-algebra-of-biquaternions.html">Introduction to the Algebra of Biquaternions</a>, for the algebra, its basis and its multiplication table.</li>
+<li><a href="the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html">The Element, the Coordinates and the Conjugations in the Biquaternion Algebra</a>, for the coordinates and the conjugations ${}^{\natural}$ and ${}^{*}$.</li>
+<li><a href="the-square-of-an-element-in-the-biquaternion-algebra.html">The Square of an Element in the Biquaternion Algebra</a>, for the identity $\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$.</li>
+<li><a href="the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html">The Square Roots of One and the Idempotents of the Biquaternion Algebra</a>, for the idempotents $\tfrac12(e_t+\vec w)$ with $\vec w^2=e_t$.</li>
+<li><a href="n-degenerate-elements-in-the-biquaternion-algebra.html">N-Degenerate Elements in the Biquaternion Algebra</a>, for the zero divisors and the annihilators.</li>
+<li><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>, for the two subspaces and the matrix forms in the three models.</li>
+<li><a href="matrix-representations-conventions.html">Matrix Representations Conventions</a>, for the three matrix models and their relations.</li>
+<li><a href="m4c-axis-free-representation.html">$M_4(\mathbb{C})$ Axis-Free Representation</a>, for the coefficient basis and the regular matrices $L_{\mathrm{axf}}$ and $R_{\mathrm{axf}}$.</li>
+<li><a href="m2c-pauli-representation.html">$M_2(\mathbb{C})$ Pauli Representation</a>, for the isomorphism $\mathsf M_2$ and its trace and determinant.</li>
+<li><a href="m4c-pauli-representation.html">$M_4(\mathbb{C})$ Pauli Representation</a>, for the repeated block $L(\tilde Q)=\mathrm I_2\otimes\mathsf M_2(\tilde Q)$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

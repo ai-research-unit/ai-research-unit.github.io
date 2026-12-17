@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Scalar $N$ and the Annihilators in the Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="Two objects control invertibility in the biquaternion algebra: the scalar and the annihilators of an element. The scalar is">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-scalar-math0-and-the-annihilators-in-the-biquaternion-algebra"><strong>The Scalar $N$ and the Annihilators in the Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Two objects control invertibility in the biquaternion algebra: the scalar $N$ and the annihilators of an element. The scalar is</p>
+<p>$$
+N=Q_t^2+B^2=Q_t^2+Q_x^2+Q_y^2+Q_z^2,
+\qquad B^2=Q_x^2+Q_y^2+Q_z^2 .
+$$</p>
+<p>It is the value of $\tilde Q\tilde Q^{\natural}$ and it is multiplicative. The annihilators are the elements killed by left or right multiplication by $\tilde Q$. This article defines both, proves the identity $\tilde Q\tilde Q^{\natural}=Ne_t$ and the product law for $N$, computes the two annihilators in every case, gives an explicit basis of each, and identifies the two-sided annihilator.</p>
+<p>The uses of $N$ are separated into two companion articles: <em>N-Regular Elements in the Biquaternion Algebra</em> treats the case $N\neq0$ and the invertibles, and <em>N-Degenerate Elements in the Biquaternion Algebra</em> treats the cone $N=0$ and the zero divisors. The algebra and its coordinates are <em>The Element, the Coordinates and the Conjugations in the Biquaternion Algebra</em>; the square is <em>The Square of an Element in the Biquaternion Algebra</em>.</p>
+<p><strong>Conventions.</strong> The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the unit, $\vec e_x^2=\vec e_y^2=\vec e_z^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclically. An element is</p>
+<p>$$
+\tilde Q=Q_te_t+\vec Q,\qquad \vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,
+$$</p>
+<p>with $Q_t,Q_x,Q_y,Q_z\in\mathbb{C}$, and its quaternion conjugate is $\tilde Q^{\natural}=Q_t-\vec Q$. The product is the plain product of the algebra, with unit $e_t$. The dot and cross products of vector coefficients are the usual complex bilinear ones.</p>
+<h2 id="the-scalar-math19">The Scalar $N$</h2>
+<p><strong>Definition.</strong> The <strong>scalar $N$</strong> of $\tilde Q$ is</p>
+<p>$$
+N(\tilde Q)=Q_t^2+B^2=Q_t^2+Q_x^2+Q_y^2+Q_z^2
+=\langle\tilde Q\rangle_{\natural},
+$$</p>
+<p>the last expression being the quaternionic norm of the corpus.</p>
+<p><strong>Theorem (the conjugate identity).</strong> For every $\tilde Q\in\mathbb{B}$,</p>
+<p>$$
+\tilde Q\tilde Q^{\natural}=\tilde Q^{\natural}\tilde Q=N(\tilde Q)e_t .
+$$</p>
+<p><em>Proof.</em> Since $\vec Q^2=-B^2e_t$ and the vector part is orthogonal to itself in the quaternion conjugation,</p>
+<p>$$
+\tilde Q\tilde Q^{\natural}=(Q_te_t+\vec Q)(Q_te_t-\vec Q)
+=Q_t^2e_t-\vec Q^2=Q_t^2e_t+B^2e_t=N(\tilde Q)e_t .
+$$</p>
+<p>The product $\tilde Q^{\natural}\tilde Q$ gives the same scalar. ∎</p>
+<p><strong>Theorem (multiplicativity).</strong> For all $\tilde Q_1,\tilde Q_2\in\mathbb{B}$,</p>
+<p>$$
+N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2).
+$$</p>
+<p><em>Proof.</em> The quaternion conjugation reverses products, so $(\tilde Q_1\tilde Q_2)^{\natural}=\tilde Q_2^{\natural}\tilde Q_1^{\natural}$. Using the conjugate identity twice,</p>
+<p>$$
+N(\tilde Q_1\tilde Q_2)e_t
+=\tilde Q_1\tilde Q_2(\tilde Q_1\tilde Q_2)^{\natural}
+=\tilde Q_1\tilde Q_2\tilde Q_2^{\natural}\tilde Q_1^{\natural}
+=\tilde Q_1\,N(\tilde Q_2)e_t\,\tilde Q_1^{\natural}
+=N(\tilde Q_1)N(\tilde Q_2)e_t .
+$$</p>
+<p>The scalar part of the last identity gives the law. ∎</p>
+<p><strong>Corollary (stability of the two sets).</strong> The sets $\{N\neq0\}$ and $\{N=0\}$ are stable under multiplication. Moreover $N(\tilde Q^{\natural})=N(\tilde Q)$ and $N(\lambda\tilde Q)=\lambda^2N(\tilde Q)$ for $\lambda\in\mathbb{C}$.</p>
+<p><strong>The zero set.</strong> The equation $N=0$ is</p>
+<p>$$
+Q_t^2+Q_x^2+Q_y^2+Q_z^2=0,
+$$</p>
+<p>a single homogeneous quadratic equation in the four complex coordinates. Its gradient $2(Q_t,Q_x,Q_y,Q_z)$ vanishes only at the origin, so the zero set is a complex cone of complex dimension $3$ and real dimension $6$, smooth away from the origin. It is denoted $\mathcal{N}$.</p>
+<p><strong>Coordinate and vector forms in the exceptional cases.</strong> In the vector subspace $Q_t=0$, the scalar is $N=B^2$, and $N=0$ is the isotropic cone $Q_x^2+Q_y^2+Q_z^2=0$. In the centre subspace $\vec Q=0$, the scalar is $N=Q_t^2$, which vanishes only at the origin. On the Hermitian and anti-Hermitian subspaces the sign of $B^2$ reverses; the formulas are collected in the companion articles.</p>
+<h2 id="the-two-annihilators">The Two Annihilators</h2>
+<p><strong>Definition.</strong> The <strong>right annihilator</strong> and the <strong>left annihilator</strong> of $\tilde Q_1$ are</p>
+<p>$$
+\mathrm{Ann}_r(\tilde Q_1)=\{\tilde Q_2\in\mathbb{B}:\tilde Q_1\tilde Q_2=0\},\qquad
+\mathrm{Ann}_l(\tilde Q_1)=\{\tilde Q_2\in\mathbb{B}:\tilde Q_2\tilde Q_1=0\}.
+$$</p>
+<p>The right annihilator is the kernel of left multiplication by $\tilde Q_1$; the left annihilator is the kernel of right multiplication. Both are complex subspaces of $\mathbb{B}$.</p>
+<p>Write $\tilde Q_1=Q_{1t}e_t+\vec Q_1$ and $\tilde Q_2=Q_{2t}e_t+\vec Q_2$, and set</p>
+<p>$$
+(\vec Q_1,\vec Q_2)=Q_{1x}Q_{2x}+Q_{1y}Q_{2y}+Q_{1z}Q_{2z},\qquad
+B_1^2=(\vec Q_1,\vec Q_1),\qquad
+N_1=Q_{1t}^2+B_1^2 .
+$$</p>
+<p>The scalar--vector form of the product gives</p>
+<p>$$
+\tilde Q_1\tilde Q_2
+=\bigl(Q_{1t}Q_{2t}-(\vec Q_1,\vec Q_2)\bigr)e_t
++Q_{1t}\vec Q_2+Q_{2t}\vec Q_1+\vec Q_1\times\vec Q_2,
+$$</p>
+<p>$$
+\tilde Q_2\tilde Q_1
+=\bigl(Q_{1t}Q_{2t}-(\vec Q_1,\vec Q_2)\bigr)e_t
++Q_{1t}\vec Q_2+Q_{2t}\vec Q_1-\vec Q_1\times\vec Q_2 .
+$$</p>
+<p>The two products have the same scalar part and differ only in the sign of the cross term.</p>
+<h2 id="the-right-annihilator">The Right Annihilator</h2>
+<p>The equation $\tilde Q_1\tilde Q_2=0$ is the pair</p>
+<p>$$
+Q_{1t}Q_{2t}=(\vec Q_1,\vec Q_2),\qquad
+Q_{1t}\vec Q_2+Q_{2t}\vec Q_1+\vec Q_1\times\vec Q_2=0 .
+$$</p>
+<p><strong>The case $N_1\neq0$.</strong> Suppose first that $Q_{1t}\neq0$. Then $Q_{2t}=(\vec Q_1,\vec Q_2)/Q_{1t}$, and the vector equation becomes</p>
+<p>$$
+Q_{1t}^2\vec Q_2+(\vec Q_1,\vec Q_2)\vec Q_1+Q_{1t}\,\vec Q_1\times\vec Q_2=0 .
+$$</p>
+<p>Taking the dot product with $\vec Q_1$ kills the cross term and gives</p>
+<p>$$
+N_1(\vec Q_1,\vec Q_2)=0 .
+$$</p>
+<p>If $N_1\neq0$, then $(\vec Q_1,\vec Q_2)=0$, hence $Q_{2t}=0$, and the reduced equation is $Q_{1t}\vec Q_2+\vec Q_1\times\vec Q_2=0$. Crossing with $\vec Q_1$ and using</p>
+<p>$$
+\vec Q_1\times(\vec Q_1\times\vec Q_2)
+=\vec Q_1(\vec Q_1,\vec Q_2)-B_1^2\vec Q_2=-B_1^2\vec Q_2
+$$</p>
+<p>gives $-N_1\vec Q_2=0$, hence $\vec Q_2=0$. Thus $\mathrm{Ann}_r(\tilde Q_1)=0$.</p>
+<p><strong>The case $N_1=0$, $Q_{1t}\neq0$.</strong> Then $B_1^2=-Q_{1t}^2\neq0$. Fix a sign of the square root $B_1$ of $B_1^2$ and a complex change of the basis $\vec e_x,\vec e_y,\vec e_z$ preserving the dot and cross products and carrying $\vec Q_1$ to $B_1\vec e_x$. Such a change preserves the product. Write $\vec Q_2=x\vec e_x+y\vec e_y+z\vec e_z$. The system becomes</p>
+<p>$$
+Q_{1t}Q_{2t}=B_1x,\qquad Q_{1t}x+B_1Q_{2t}=0,\qquad
+Q_{1t}y-B_1z=0,\qquad Q_{1t}z+B_1y=0 .
+$$</p>
+<p>Under $Q_{1t}^2+B_1^2=0$ each second equation is a consequence of the first. Hence</p>
+<p>$$
+Q_{2t}=\frac{B_1}{Q_{1t}}x,\qquad y=\frac{B_1}{Q_{1t}}z,
+$$</p>
+<p>with $x$ and $z$ free, and in this frame</p>
+<p>$$
+\mathrm{Ann}_r(\tilde Q_1)
+=\mathbb{C}\,\tilde Q_1^{\natural}\oplus
+\mathbb{C}\Bigl(\vec e_y-\frac{B_1}{Q_{1t}}\vec e_z\Bigr).
+$$</p>
+<p><strong>The case $N_1=0$, $Q_{1t}=0$.</strong> Then $\tilde Q_1\neq0$ forces $\vec Q_1\neq0$. The system is</p>
+<p>$$
+(\vec Q_1,\vec Q_2)=0,\qquad Q_{2t}\vec Q_1+\vec Q_1\times\vec Q_2=0 .
+$$</p>
+<p>Crossing the second equation with $\vec Q_1$ gives $-B_1^2\vec Q_2=0$. Since $N_1=B_1^2=0$, the vector part is isotropic. Choose a frame with $\vec Q_1=c(\vec e_x+i\vec e_y)$, $c\neq0$. Writing $\vec Q_2=x\vec e_x+y\vec e_y+z\vec e_z$, the system reduces to</p>
+<p>$$
+x=-iy,\qquad z=iQ_{2t},
+$$</p>
+<p>so $Q_{2t}$ and $y$ are free and</p>
+<p>$$
+\mathrm{Ann}_r(\tilde Q_1)
+=\mathbb{C}\,\tilde Q_1\oplus\mathbb{C}(e_t+i\vec e_z).
+$$</p>
+<p>The element itself belongs to its right annihilator because $\tilde Q_1^2=-B_1^2e_t=0$.</p>
+<p><strong>The zero element.</strong> $\mathrm{Ann}_r(0)=\mathbb{B}$.</p>
+<p><strong>Theorem (the right-annihilator dimensions).</strong> For $\tilde Q_1\neq0$,</p>
+<p>$$
+\dim_{\mathbb{C}}\mathrm{Ann}_r(\tilde Q_1)=
+\begin{cases}
+0, &amp; N_1\neq0,\\
+2, &amp; N_1=0.
+\end{cases}
+$$</p>
+<p><em>Proof.</em> The case $N_1\neq0$ is the computation above. For $Q_{1t}\neq0$ and $N_1=0$ the explicit basis has two independent generators: $\tilde Q_1^{\natural}$ has scalar part $Q_{1t}\neq0$ while the second generator has zero scalar part. For $Q_{1t}=0$ the two generators $\tilde Q_1$ and $e_t+i\vec e_z$ are independent because $\tilde Q_1$ has zero scalar part and $e_t+i\vec e_z$ has scalar part $1$. ∎</p>
+<h2 id="the-left-annihilator">The Left Annihilator</h2>
+<p>The quaternion conjugation relates the two annihilators. For every $\tilde Q_2$,</p>
+<p>$$
+\tilde Q_2\tilde Q_1=0
+\iff(\tilde Q_2\tilde Q_1)^{\natural}=0
+\iff\tilde Q_1^{\natural}\tilde Q_2^{\natural}=0,
+$$</p>
+<p>because ${}^{\natural}$ reverses the product and is an involution. Hence</p>
+<p>$$
+\mathrm{Ann}_l(\tilde Q_1)
+=\natural\bigl(\mathrm{Ann}_r(\tilde Q_1^{\natural})\bigr),
+$$</p>
+<p>and the two annihilators always have the same dimension. In the frames of the preceding section the same computation with the sign of the cross term reversed gives</p>
+<p>$$
+\mathrm{Ann}_l(\tilde Q_1)
+=\mathbb{C}\,\tilde Q_1^{\natural}\oplus
+\mathbb{C}\Bigl(\vec e_y+\frac{B_1}{Q_{1t}}\vec e_z\Bigr)
+\quad(Q_{1t}\neq0,\ N_1=0),
+$$</p>
+<p>$$
+\mathrm{Ann}_l(\tilde Q_1)
+=\mathbb{C}\,\tilde Q_1\oplus\mathbb{C}(e_t-i\vec e_z)
+\quad(Q_{1t}=0,\ B_1^2=0),
+$$</p>
+<p>while $\mathrm{Ann}_l(\tilde Q_1)=0$ when $N_1\neq0$, and $\mathrm{Ann}_l(0)=\mathbb{B}$.</p>
+<p>In the case $Q_{1t}\neq0$, $N_1=0$ the two annihilators are the planes spanned by the common vector $\tilde Q_1^{\natural}$ and by $\vec e_y\mp(B_1/Q_{1t})\vec e_z$. The two second generators differ in the sign of the coefficient of $\vec e_z$ and are not proportional, since $B_1\neq0$, so the planes are distinct. In the case $Q_{1t}=0$, $B_1^2=0$ the two planes are spanned by $\tilde Q_1$ and by $e_t\pm i\vec e_z$, again distinct.</p>
+<h2 id="the-two-sided-annihilator">The Two-Sided Annihilator</h2>
+<p><strong>Definition.</strong> The <strong>two-sided annihilator</strong> is</p>
+<p>$$
+\mathrm{Ann}(\tilde Q_1)
+=\mathrm{Ann}_l(\tilde Q_1)\cap\mathrm{Ann}_r(\tilde Q_1)
+=\{\tilde Q_2:\tilde Q_1\tilde Q_2=\tilde Q_2\tilde Q_1=0\}.
+$$</p>
+<p><strong>Theorem.</strong> For $\tilde Q_1\neq0$,</p>
+<p>$$
+\dim\mathrm{Ann}(\tilde Q_1)=
+\begin{cases}
+0, &amp; N_1\neq0,\\
+1, &amp; N_1=0,
+\end{cases}
+$$</p>
+<p>and in the second case $\mathrm{Ann}(\tilde Q_1)=\mathbb{C}\,\tilde Q_1^{\natural}$.</p>
+<p><em>Proof.</em> If $N_1\neq0$ both annihilators vanish. If $N_1=0$ and $Q_{1t}\neq0$, the two distinct planes have the common line $\mathbb{C}\tilde Q_1^{\natural}$. If $Q_{1t}=0$ and $B_1^2=0$, the two distinct planes have the common line $\mathbb{C}\tilde Q_1$, and $\tilde Q_1^{\natural}=-\tilde Q_1$. ∎</p>
+<p>Thus there are only two possible sizes for the pair of annihilators: both vanish, or both are planes meeting in the line $\mathbb{C}\tilde Q_1^{\natural}$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$N(\tilde Q)=Q_t^2+B^2=Q_t^2+Q_x^2+Q_y^2+Q_z^2$, with $\tilde Q\tilde Q^{\natural}=\tilde Q^{\natural}\tilde Q=N e_t$ and $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$.</li>
+<li>$\mathrm{Ann}_r(\tilde Q_1)=\{\tilde Q_2:\tilde Q_1\tilde Q_2=0\}$ and $\mathrm{Ann}_l(\tilde Q_1)=\{\tilde Q_2:\tilde Q_2\tilde Q_1=0\}$ are complex subspaces of equal dimension, related by $\mathrm{Ann}_l(\tilde Q_1)=\natural(\mathrm{Ann}_r(\tilde Q_1^{\natural}))$.</li>
+<li>For $\tilde Q_1\neq0$ the common dimension is $0$ when $N_1\neq0$ and $2$ when $N_1=0$; it is never $1$ or $3$.</li>
+<li>When $N_1=0$ the two annihilators are distinct planes and their intersection is the line $\mathbb{C}\tilde Q_1^{\natural}$; the explicit bases are those displayed above.</li>
+<li>The set $\{N=0\}$ is a complex cone of complex dimension $3$, smooth away from the origin.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde Q=Q_te_t+\vec Q$</td>
+<td>an element</td>
+</tr>
+<tr>
+<td>$\tilde Q^{\natural}=Q_t-\vec Q$</td>
+<td>the quaternion conjugate</td>
+</tr>
+<tr>
+<td>$B^2=Q_x^2+Q_y^2+Q_z^2$</td>
+<td>the square of the vector part</td>
+</tr>
+<tr>
+<td>$N=Q_t^2+B^2$</td>
+<td>the scalar, the quaternionic norm</td>
+</tr>
+<tr>
+<td>$\mathcal N=\{N=0\}$</td>
+<td>the zero cone</td>
+</tr>
+<tr>
+<td>$\mathrm{Ann}_r(\tilde Q_1)$</td>
+<td>the set of $\tilde Q_2$ with $\tilde Q_1\tilde Q_2=0$</td>
+</tr>
+<tr>
+<td>$\mathrm{Ann}_l(\tilde Q_1)$</td>
+<td>the set of $\tilde Q_2$ with $\tilde Q_2\tilde Q_1=0$</td>
+</tr>
+<tr>
+<td>$\mathrm{Ann}(\tilde Q_1)$</td>
+<td>the intersection of the two</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="n-regular-elements-in-the-biquaternion-algebra.html">N-Regular Elements in the Biquaternion Algebra</a>, for the case $N\neq0$ and the invertibles.</li>
+<li><a href="n-degenerate-elements-in-the-biquaternion-algebra.html">N-Degenerate Elements in the Biquaternion Algebra</a>, for the cone $N=0$ and the zero divisors.</li>
+<li><a href="the-discriminant-b-of-the-biquaternion-algebra.html">The Discriminant $B$ of the Biquaternion Algebra</a>, for $B$ and $B^2$.</li>
+<li><a href="the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html">The Element, the Coordinates and the Conjugations in the Biquaternion Algebra</a>, for the notation and the conjugations.</li>
+<li><a href="the-square-of-an-element-in-the-biquaternion-algebra.html">The Square of an Element in the Biquaternion Algebra</a>, for the square and the special square equations.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

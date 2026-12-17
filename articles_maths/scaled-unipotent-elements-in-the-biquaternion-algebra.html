@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scaled Unipotent Elements in the Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The biquaternion algebra is, with basis,, and product. An element is written, with. Put">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="scaled-unipotent-elements-in-the-biquaternion-algebra"><strong>Scaled Unipotent Elements in the Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The biquaternion algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and product $\tilde Q_1\tilde Q_2$. An element is written $\tilde Q=Q_te_t+\vec Q$, with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. Put</p>
+<p>$$
+B^2=Q_x^2+Q_y^2+Q_z^2,\qquad N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2,
+$$</p>
+<p>so that</p>
+<p>$$
+\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q.
+$$</p>
+<p>The quaternionic conjugation is ${}^{\natural}$, and the Hermitian conjugation is ${}^{*}=\bar{\cdot}\circ{}^{\natural}$. The two subspaces used below are the Hermitian subspace $\mathbb{B}_{\Psi}=\{\tilde Q:\tilde Q^{*}=\tilde Q\}$ and the anti-Hermitian subspace $\mathbb{B}_{\Phi}=\{\tilde Q:\tilde Q^{*}=-\tilde Q\}$.</p>
+<p>The four potency classes are read from the two quantities $N$ and $B^2$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>class</th>
+<th>condition</th>
+<th>shape at scale one</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>nilpotent</td>
+<td>$N=0$, $B^2=0$</td>
+<td>$\tilde Q^2=0$</td>
+</tr>
+<tr>
+<td>scaled idempotent</td>
+<td>$N=0$, $B^2\neq0$</td>
+<td>non-zero multiple of a non-trivial idempotent</td>
+</tr>
+<tr>
+<td>scaled unipotent</td>
+<td>$N\neq0$, $B^2=0$</td>
+<td>non-zero multiple of a unipotent</td>
+</tr>
+<tr>
+<td>apotent</td>
+<td>$N\neq0$, $B^2\neq0$</td>
+<td>no non-zero multiple is nilpotent, idempotent or unipotent</td>
+</tr>
+</tbody>
+</table></div>
+<p>This article treats the <strong>scaled unipotent elements</strong>: the non-zero complex multiples of the unipotents. It gives their characterisation and normal form, their parametrisation, their description in the Hermitian and anti-Hermitian subspaces, and their three matrix representations in those two subspaces.</p>
+<p><strong>Scope.</strong> The product is the plain product of <em>Introduction to the Algebra of Biquaternions</em>; the coordinates and the conjugations are those of <em>The Element, the Coordinates and the Conjugations in the Biquaternion Algebra</em>; the square of an element is <em>The Square of an Element in the Biquaternion Algebra</em>. The matrix models are <em>Matrix Representations Conventions</em>, <em>$M_4(\mathbb{C})$ Axis-Free Representation</em>, <em>$M_2(\mathbb{C})$ Pauli Representation</em> and <em>$M_4(\mathbb{C})$ Pauli Representation</em>.</p>
+<h2 id="definition-and-characterisation">Definition and Characterisation</h2>
+<p><strong>Definition.</strong> A <strong>unipotent</strong> is an element $u\in\mathbb{B}$ with $(u-e_t)^2=0$. The identity $e_t$ is unipotent. A <strong>scaled unipotent</strong> is an element of the form $Q_tu$ with $Q_t\in\mathbb{C}^{\times}$ and $u$ unipotent. The class is</p>
+<p>$$
+\mathcal{N}_{\mathrm{suni}}=\{Q_tu:\ Q_t\in\mathbb{C}^{\times},\ u\in\mathbb{B},\ (u-e_t)^2=0\}.
+$$</p>
+<p><strong>Theorem (five descriptions).</strong> For $\tilde Q\in\mathbb{B}$ the following are equivalent:</p>
+<p>(i) $\tilde Q$ is a scaled unipotent;</p>
+<p>(ii) $N\neq0$ and $B^2=0$;</p>
+<p>(iii) $Q_t\neq0$ and $B^2=0$;</p>
+<p>(iv) the vector part $\vec Q$ is nilpotent, $\vec Q^2=0$, and $Q_t\neq0$;</p>
+<p>(v) the characteristic polynomial is $(X-Q_t)^2$ with $Q_t\neq0$.</p>
+<p><em>Proof.</em> (ii) $\iff$ (iii): since $N=Q_t^2+B^2$, on $B^2=0$ one has $N=Q_t^2$, and $N\neq0$ is $Q_t\neq0$. (iii) $\iff$ (iv): the vector part satisfies $\vec Q^2=-B^2e_t$, so $B^2=0$ is exactly $\vec Q^2=0$. (iv) $\implies$ (i): put $n=\vec Q/Q_t$ and $u=e_t+n$. Then $n^2=0$ and</p>
+<p>$$
+(u-e_t)^2=n^2=0,
+$$</p>
+<p>so $u$ is unipotent and $\tilde Q=Q_tu$. (i) $\implies$ (iii): write $\tilde Q=Q_tu$ with $Q_t\neq0$ and $u=e_t+v$, $v^2=0$. If $v=v_t e_t+\vec v$, then $0=v^2=(v_t^2-B^2(v))e_t+2v_t\vec v$. Comparing parts gives $v_t\vec v=0$ and $v_t^2=B^2(v)$. If $v_t\neq0$, then $\vec v=0$ and $v_t=0$, a contradiction; hence $v_t=0$ and $B^2(v)=0$. The scalar part of $u$ is therefore one, the scalar part of $\tilde Q$ is $Q_t\neq0$, and $B^2(\tilde Q)=Q_t^2B^2(v)=0$. (iii) $\iff$ (v): the characteristic polynomial is $X^2-2Q_tX+N$; on $B^2=0$ it is $X^2-2Q_tX+Q_t^2=(X-Q_t)^2$, and its constant term $N=Q_t^2$ is non-zero exactly when $Q_t\neq0$.</p>
+<p><strong>Normal form.</strong> Every scaled unipotent is</p>
+<p>$$
+\boxed{\ \tilde Q=Q_t(e_t+n),\qquad Q_t\in\mathbb{C}^{\times},\quad n\in\mathbb{B}_V,\quad n^2=0.\ }
+$$</p>
+<p>The unipotent is $u=e_t+n=e_t+\vec Q/Q_t$, and</p>
+<p>$$
+\bigl(\tilde Q-Q_te_t\bigr)^2=0.
+$$</p>
+<p><strong>Remark (coefficient and potency).</strong> The coefficient is $Q_t$ and the potency is $\digamma_{\mathrm{ptc}}=1/Q_t$. The scalar line $\{Q_te_t:Q_t\neq0\}$ is the part of the class with $n=0$; every element of it is a non-zero multiple of the identity, and the identity is unipotent because $(e_t-e_t)^2=0$.</p>
+<h2 id="parametrisation">Parametrisation</h2>
+<p><strong>The general parametrisation.</strong> The normal form has one complex parameter $Q_t\in\mathbb{C}^{\times}$ and one pure vector $n$ with $n^2=0$. Write $n=r(\vec u+i\vec u_\perp)$ with $r\geq0$ and real orthonormal unit vectors $\vec u,\vec u_\perp\in S^2$. Then</p>
+<p>$$
+\boxed{\ \tilde Q=Q_te_t+r(\vec u+i\vec u_\perp),\qquad Q_t\in\mathbb{C}^{\times},\quad r\geq0,\quad \vec u,\vec u_\perp\in S^2,\quad \vec u\perp\vec u_\perp.\ }
+$$</p>
+<p>The real parameters are two from $Q_t$, one from $r$, two from the axis $\vec u\in S^2$, and one from the position of $\vec u_\perp$ on the circle perpendicular to $\vec u$: six in all. At $r=0$ the element is $Q_te_t$, with three real parameters.</p>
+<p><strong>The rotation form.</strong> Fix the standard nilpotent $\vec e_x+i\vec e_y$. Every pure null vector is a real rotation of $r(\vec e_x+i\vec e_y)$; hence</p>
+<p>$$
+\tilde Q=Q_te_t+r\,g(\vec e_x+i\vec e_y),\qquad Q_t\in\mathbb{C}^{\times},\quad r\geq0,\quad g\in SO(3).
+$$</p>
+<p><strong>The coordinate form.</strong> In coordinates,</p>
+<p>$$
+Q_x^2+Q_y^2+Q_z^2=0,\qquad Q_t\neq0.
+$$</p>
+<p>The quadric $B^2=0$ is the complex cone of <em>Nilpotent Elements in the Biquaternion Algebra</em>; a scaled unipotent is the translation of that cone by a non-zero point of the scalar line with vector part zero.</p>
+<h2 id="the-hermitian-subspace">The Hermitian Subspace</h2>
+<p>In $\mathbb{B}_{\Psi}$ the element has the form</p>
+<p>$$
+\tilde Q=q_t e_t+i\vec q,\qquad q_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3.
+$$</p>
+<p>Then $B^2=-|\vec q|^2$ and $N=q_t^2-|\vec q|^2$. The condition $B^2=0$ forces $\vec q=0$, and $Q_t\neq0$ forces $q_t\neq0$. Hence</p>
+<p>$$
+\mathcal{N}_{\mathrm{suni}}\cap\mathbb{B}_{\Psi}
+=\{q_t e_t:\ q_t\in\mathbb{R}^{\times}\}.
+$$</p>
+<p>The parametrisation is the real scalar line $q_t e_t$ with $q_t\neq0$. Every element of it is $q_t$ times the unipotent $e_t$.</p>
+<h2 id="the-anti-hermitian-subspace">The Anti-Hermitian Subspace</h2>
+<p>In $\mathbb{B}_{\Phi}$ the element has the form</p>
+<p>$$
+\tilde Q=i r_t e_t+\vec r,\qquad r_t\in\mathbb{R},\quad \vec r\in\mathbb{R}^3.
+$$</p>
+<p>Then $B^2=|\vec r|^2$ and $N=|\vec r|^2-r_t^2$. The condition $B^2=0$ forces $\vec r=0$, and $Q_t\neq0$ forces $r_t\neq0$. Hence</p>
+<p>$$
+\mathcal{N}_{\mathrm{suni}}\cap\mathbb{B}_{\Phi}
+=\{i r_t e_t:\ r_t\in\mathbb{R}^{\times}\}.
+$$</p>
+<p>The parametrisation is the purely imaginary scalar line $i r_t e_t$ with $r_t\neq0$. Every element of it is $i r_t$ times the unipotent $e_t$.</p>
+<p>Multiplication by $i$ exchanges the two lines inside the class: $i(q_te_t)=i q_t e_t$ and $i(i r_t e_t)=-r_t e_t$. The class is preserved because $N(i\tilde Q)=-N(\tilde Q)$ and $B^2(i\tilde Q)=-B^2(\tilde Q)$.</p>
+<h2 id="the-elements">The Elements</h2>
+<p>Let $\tilde Q=Q_t(e_t+n)$ be a scaled unipotent, with $Q_t\neq0$ and $n^2=0$. Put $u=e_t+n$ and $s=n/Q_t$, so $\tilde Q=Q_te_t+\vec Q$ and $\tilde Q-Q_te_t=\vec Q$.</p>
+<p><strong>Eigenvalues and minimal polynomial.</strong> The characteristic polynomial is $(X-Q_t)^2$, so the only eigenvalue is $Q_t$, with algebraic multiplicity two.</p>
+<ul>
+<li>If $n=0$, then $\tilde Q=Q_te_t$, the minimal polynomial is $X-Q_t$, and the element is scalar.</li>
+<li>If $n\neq0$, the minimal polynomial is $(X-Q_t)^2$, because $(\tilde Q-Q_te_t)^2=0$ and $\tilde Q\neq Q_te_t$. The element is a single non-trivial Jordan block at $Q_t$.</li>
+</ul>
+<p><strong>Powers.</strong> Since $(\vec Q)^2=0$ and $Q_t\vec Q$ commutes with $\vec Q$,</p>
+<p>$$
+\tilde Q^m=Q_t^m e_t+m Q_t^{m-1}\vec Q\qquad(m\geq1).
+$$</p>
+<p>In particular $\tilde Q^2=2Q_t\tilde Q-Q_t^2e_t$.</p>
+<p><strong>Invertibility.</strong> $N(\tilde Q)=Q_t^2\neq0$, so every scaled unipotent is invertible, with</p>
+<p>$$
+\tilde Q^{-1}=Q_t^{-1}e_t-Q_t^{-2}\vec Q.
+$$</p>
+<p><strong>Centraliser.</strong> Taking $X=x_0e_t+\vec x$, the commutator is $[X,\vec Q]=2\vec x\times\vec Q$. Hence $X$ commutes with $\tilde Q$ exactly when $\vec x\times\vec Q=0$, that is, when $\vec x$ is a complex multiple of $\vec Q$. Thus</p>
+<p>$$
+\mathbb{C}[\tilde Q]=\{ae_t+b\vec Q\ :\ a,b\in\mathbb{C}\}.
+$$</p>
+<p>It is the same plane as the centraliser of the nilpotent part.</p>
+<p><strong>One-sided multiplication.</strong> Put $N_{\mathrm{op}}=L_{\vec Q}$. Then $N_{\mathrm{op}}^2=0$ and</p>
+<p>$$
+L_{\tilde Q}=Q_tL_{e_t}+L_{\vec Q}=Q_t\mathrm I+N_{\mathrm{op}},\qquad
+(L_{\tilde Q}-Q_t\mathrm I)^2=0.
+$$</p>
+<p>The same identity holds for the right action. In the case $n=0$, $N_{\mathrm{op}}=0$ and $L_{\tilde Q}=Q_t\mathrm I$.</p>
+<h2 id="the-three-matrix-representations">The Three Matrix Representations</h2>
+<p>The three matrix models are: the axis-free $4\times4$ left regular matrix $L_{\mathrm{axf}}$, the compressed $2\times2$ Pauli image $A=\mathsf M_2(\tilde Q)$, and the repeated $4\times4$ Pauli left matrix $L(\tilde Q)=\mathrm I_2\otimes A$. In every model the matrix is the scalar part times the identity plus a square-zero matrix. The right matrices have the same trace, determinant, eigenvalues and nilpotent-shift identity.</p>
+<h3 id="the-math187-axis-free-representation">The $M_4(\mathbb{C})$ Axis-Free Representation</h3>
+<p>In the coefficient basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$ the left regular matrix is</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+Q_t&amp;-Q_x&amp;-Q_y&amp;-Q_z\\
+Q_x&amp;Q_t&amp;-Q_z&amp;Q_y\\
+Q_y&amp;Q_z&amp;Q_t&amp;-Q_x\\
+Q_z&amp;-Q_y&amp;Q_x&amp;Q_t
+\end{pmatrix}.
+$$</p>
+<p>For a scaled unipotent, $Q_t\neq0$ and $Q_x^2+Q_y^2+Q_z^2=0$. Equivalently, writing $\vec Q=(n_x,n_y,n_z)$,</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=
+\begin{pmatrix}
+Q_t&amp;-n_x&amp;-n_y&amp;-n_z\\
+n_x&amp;Q_t&amp;-n_z&amp;n_y\\
+n_y&amp;n_z&amp;Q_t&amp;-n_x\\
+n_z&amp;-n_y&amp;n_x&amp;Q_t
+\end{pmatrix}
+=Q_t\mathrm I_4+L_{\mathrm{axf}}(\vec Q),
+$$</p>
+<p>with $L_{\mathrm{axf}}(\vec Q)^2=0$. The matrix has trace $4Q_t$, determinant $Q_t^4$, characteristic polynomial $(X-Q_t)^4$, and rank four. It is scalar exactly when $n=0$.</p>
+<h3 id="the-math199-pauli-representation">The $M_2(\mathbb{C})$ Pauli Representation</h3>
+<p>The compressed Pauli image is</p>
+<p>$$
+A=\mathsf M_2(\tilde Q)=
+\begin{pmatrix}
+Q_t-iQ_z&amp;-iQ_x-Q_y\\
+-iQ_x+Q_y&amp;Q_t+iQ_z
+\end{pmatrix}.
+$$</p>
+<p>For a scaled unipotent, $\det A=N=Q_t^2\neq0$ and $\operatorname{tr}A=2Q_t$. The characteristic polynomial is $(X-Q_t)^2$, so both eigenvalues are $Q_t$; the matrix is invertible and has rank two. Writing $\vec Q=(n_x,n_y,n_z)$,</p>
+<p>$$
+A=Q_t\mathrm I_2+
+\begin{pmatrix}
+-in_z&amp;-in_x-n_y\\
+-in_x+n_y&amp;in_z
+\end{pmatrix},
+\qquad
+\begin{pmatrix}
+-in_z&amp;-in_x-n_y\\
+-in_x+n_y&amp;in_z
+\end{pmatrix}^2=0.
+$$</p>
+<p>At $n\neq0$ the matrix is conjugate to $\begin{pmatrix}Q_t&amp;1\\0&amp;Q_t\end{pmatrix}$. For the standard scaled unipotent $\tilde Q=Q_te_t+r(\vec e_x+i\vec e_y)$,</p>
+<p>$$
+A=\begin{pmatrix}Q_t&amp;-2ir\\0&amp;Q_t\end{pmatrix}.
+$$</p>
+<h3 id="the-math211-pauli-representation">The $M_4(\mathbb{C})$ Pauli Representation</h3>
+<p>The repeated $4\times4$ Pauli left matrix is</p>
+<p>$$
+L(\tilde Q)=\mathrm I_2\otimes A=
+\begin{pmatrix}
+a&amp;b&amp;0&amp;0\\
+c&amp;d&amp;0&amp;0\\
+0&amp;0&amp;a&amp;b\\
+0&amp;0&amp;c&amp;d
+\end{pmatrix},
+\qquad
+a=Q_t-iQ_z,\quad b=-iQ_x-Q_y,\quad c=-iQ_x+Q_y,\quad d=Q_t+iQ_z.
+$$</p>
+<p>For a scaled unipotent, $Q_x^2+Q_y^2+Q_z^2=0$ and $Q_t\neq0$. The matrix has trace $4Q_t$, determinant $Q_t^4$, characteristic polynomial $(X-Q_t)^4$, and rank four; it satisfies $(L(\tilde Q)-Q_t\mathrm I_4)^2=0$. The right matrix $R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2$ has the same properties.</p>
+<h3 id="the-forms-in-the-hermitian-subspace">The Forms in the Hermitian Subspace</h3>
+<p>Write $\tilde Q=q_te_t$ with $q_t\in\mathbb{R}^{\times}$. The vector part is zero, so all three matrices are scalar multiples of the identity:</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=q_t\mathrm I_4,\qquad
+A=q_t\mathrm I_2,\qquad
+L(\tilde Q)=q_t\mathrm I_4.
+$$</p>
+<p>They have eigenvalues $q_t$ and minimal polynomial $X-q_t$, and zero square-zero part. In the general Hermitian coordinates $\tilde Q=q_te_t+i q'_x\vec e_x+i q'_y\vec e_y+i q'_z\vec e_z$, the condition $B^2=0$ gives $q'_x=q'_y=q'_z=0$.</p>
+<h3 id="the-forms-in-the-anti-hermitian-subspace">The Forms in the Anti-Hermitian Subspace</h3>
+<p>Write $\tilde Q=i r_t e_t$ with $r_t\in\mathbb{R}^{\times}$. Again the vector part is zero, and all three matrices are scalar multiples of the identity:</p>
+<p>$$
+L_{\mathrm{axf}}(\tilde Q)=i r_t\mathrm I_4,\qquad
+A=i r_t\mathrm I_2,\qquad
+L(\tilde Q)=i r_t\mathrm I_4.
+$$</p>
+<p>They have eigenvalue $i r_t$ and minimal polynomial $X-i r_t$. In the general anti-Hermitian coordinates $\tilde Q=i r_te_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$, the condition $B^2=0$ gives $r_x=r_y=r_z=0$.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>question</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>definition</td>
+<td>$\tilde Q=Q_tu$ with $Q_t\in\mathbb{C}^{\times}$ and $(u-e_t)^2=0$</td>
+</tr>
+<tr>
+<td>descriptions</td>
+<td>$N\neq0$ and $B^2=0$; $Q_t\neq0$ and $B^2=0$; $\vec Q^2=0$ with $Q_t\neq0$; characteristic polynomial $(X-Q_t)^2$</td>
+</tr>
+<tr>
+<td>normal form</td>
+<td>$\tilde Q=Q_t(e_t+n)$ with $Q_t\in\mathbb{C}^{\times}$ and $n^2=0$</td>
+</tr>
+<tr>
+<td>parametrisation</td>
+<td>$\tilde Q=Q_te_t+r(\vec u+i\vec u_\perp)$, $Q_t\in\mathbb{C}^{\times}$, $r\geq0$, $\vec u,\vec u_\perp$ real orthonormal unit vectors</td>
+</tr>
+<tr>
+<td>Hermitian subspace</td>
+<td>$\tilde Q=q_te_t$, $q_t\in\mathbb{R}^{\times}$</td>
+</tr>
+<tr>
+<td>anti-Hermitian subspace</td>
+<td>$\tilde Q=i r_te_t$, $r_t\in\mathbb{R}^{\times}$</td>
+</tr>
+<tr>
+<td>coefficient and potency</td>
+<td>$Q_t$, and $\digamma_{\mathrm{ptc}}=1/Q_t$</td>
+</tr>
+<tr>
+<td>eigenvalues</td>
+<td>$Q_t$ only, of multiplicity two in the $2\times2$ model and four in the $4\times4$ models</td>
+</tr>
+<tr>
+<td>scalar case</td>
+<td>$n=0$: scalar matrix; $n\neq0$: single Jordan block</td>
+</tr>
+<tr>
+<td>matrix identities</td>
+<td>$L=Q_t\mathrm I+N_{\mathrm{op}}$ with $N_{\mathrm{op}}^2=0$ in all three models</td>
+</tr>
+<tr>
+<td>rank and determinant</td>
+<td>full rank in the three models; $\det L_{\mathrm{axf}}=Q_t^4$, $\det A=Q_t^2$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>In one line.</strong> A scaled unipotent is $Q_t$ times $e_t$ plus a nilpotent vector: $B^2=0$ and $N=Q_t^2\neq0$, with $\tilde Q=Q_t(e_t+n)$ and $n^2=0$, parametrised as $Q_te_t+r(\vec u+i\vec u_\perp)$, reduced to the scalar lines $q_te_t$ and $i r_te_t$ in the Hermitian and anti-Hermitian subspaces, and represented by scalar matrices plus square-zero matrices in all three models.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde Q=Q_te_t+\vec Q$</td>
+<td>a biquaternion and its scalar-vector decomposition</td>
+</tr>
+<tr>
+<td>$B^2=Q_x^2+Q_y^2+Q_z^2$</td>
+<td>the square of the vector part</td>
+</tr>
+<tr>
+<td>$N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$</td>
+<td>the quaternionic quantity of the element</td>
+</tr>
+<tr>
+<td>$\tilde Q^{*}$</td>
+<td>the Hermitian conjugation</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$</td>
+<td>the Hermitian and anti-Hermitian subspaces</td>
+</tr>
+<tr>
+<td>$u=e_t+n$</td>
+<td>a unipotent, with $n^2=0$</td>
+</tr>
+<tr>
+<td>$Q_t$</td>
+<td>the scaling coefficient, equal to the scalar part</td>
+</tr>
+<tr>
+<td>$\digamma_{\mathrm{ptc}}=1/Q_t$</td>
+<td>the potency</td>
+</tr>
+<tr>
+<td>$r,\vec u,\vec u_\perp$</td>
+<td>the nilpotent parametrisation of $\vec Q$</td>
+</tr>
+<tr>
+<td>$L_{\mathrm{axf}}(\tilde Q)$</td>
+<td>the left regular matrix in the coefficient basis</td>
+</tr>
+<tr>
+<td>$A=\mathsf M_2(\tilde Q)$</td>
+<td>the compressed $2\times2$ Pauli image</td>
+</tr>
+<tr>
+<td>$L(\tilde Q)=\mathrm I_2\otimes A$</td>
+<td>the repeated $4\times4$ Pauli left matrix</td>
+</tr>
+<tr>
+<td>$N_{\mathrm{op}}=L_{\vec Q}$</td>
+<td>the square-zero shift operator</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="introduction-to-the-algebra-of-biquaternions.html">Introduction to the Algebra of Biquaternions</a>, for the algebra, its basis and its multiplication table.</li>
+<li><a href="the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html">The Element, the Coordinates and the Conjugations in the Biquaternion Algebra</a>, for the coordinates and the conjugations ${}^{\natural}$ and ${}^{*}$.</li>
+<li><a href="the-square-of-an-element-in-the-biquaternion-algebra.html">The Square of an Element in the Biquaternion Algebra</a>, for the identity $\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$.</li>
+<li><a href="nilpotent-elements-in-the-biquaternion-algebra.html">Nilpotent Elements in the Biquaternion Algebra</a>, for the vector nilpotents $r(\vec u+i\vec u_\perp)$ and their annihilators.</li>
+<li><a href="n-degenerate-elements-in-the-biquaternion-algebra.html">N-Degenerate Elements in the Biquaternion Algebra</a>, for the inverse of an invertible element and the zero divisors.</li>
+<li><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>, for the two subspaces and the matrix forms in the three models.</li>
+<li><a href="matrix-representations-conventions.html">Matrix Representations Conventions</a>, for the three matrix models and their relations.</li>
+<li><a href="m4c-axis-free-representation.html">$M_4(\mathbb{C})$ Axis-Free Representation</a>, for the coefficient basis and the regular matrices $L_{\mathrm{axf}}$ and $R_{\mathrm{axf}}$.</li>
+<li><a href="m2c-pauli-representation.html">$M_2(\mathbb{C})$ Pauli Representation</a>, for the isomorphism $\mathsf M_2$ and its trace and determinant.</li>
+<li><a href="m4c-pauli-representation.html">$M_4(\mathbb{C})$ Pauli Representation</a>, for the repeated block $L(\tilde Q)=\mathrm I_2\otimes\mathsf M_2(\tilde Q)$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

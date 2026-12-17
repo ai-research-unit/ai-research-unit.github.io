@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Centre Subspace and the Vector Subspace — Biquaternion Universe</title>
+  <meta name="description" content="The quaternion conjugation is the -linear involution of the biquaternion algebra that fixes the scalar line and negates the vector part. Its fixed and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-centre-subspace-and-the-vector-subspace"><strong>The Centre Subspace and the Vector Subspace</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The quaternion conjugation ${}^{\natural}$ is the $\mathbb{C}$-linear involution of the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ that fixes the scalar line and negates the vector part. Its fixed and anti-fixed spaces are the two <strong>scalar–vector subspaces</strong> of this article:</p>
+<p>$$
+\mathbb{B}_{C}=\{\tilde Q\in\mathbb{B}:\tilde Q^{\natural}=\tilde Q\},\qquad
+\mathbb{B}_{V}=\{\tilde Q\in\mathbb{B}:\tilde Q^{\natural}=-\tilde Q\}.
+$$</p>
+<p>They are complementary, of real dimensions $2$ and $6$, and their direct sum is the whole algebra,</p>
+<p>$$
+\boxed{\;\mathbb{B}=\mathbb{B}_{C}\oplus\mathbb{B}_{V}\;},
+$$</p>
+<p>the <strong>scalar–vector decomposition</strong> of the algebra. The centre subspace is the centre $Z(\mathbb{B})$ viewed as a real vector space; the vector subspace is the kernel of the scalar-part map and the vector part of the algebra. This article defines the two spaces, their bases and roles, the scalar–vector complementary decomposition, the four coordinate blocks and the three decompositions into which they enter, the sign patterns of the involutions, and the particular forms of the matrices in each of the three matrix representations of $\mathbb{B}$.</p>
+<p>The algebra and its conjugations are <em>Introduction to the Algebra of Biquaternions</em>, <em>The Element, the Coordinates and the Conjugations in the Biquaternion Algebra</em> and <em>The Group of Involutions of the Biquaternion Algebra</em>. The other two pairs are <em>The Hermitian Subspace and the Anti-Hermitian Subspace</em> and <em>The Quaternion Subspace and the Anti-Quaternion Subspace</em>.</p>
+<h2 id="definitions-and-bases">Definitions and Bases</h2>
+<h3 id="the-centre-subspace">The Centre Subspace</h3>
+<p><strong>Definition.</strong> The <strong>centre subspace</strong> is the fixed space of the quaternion conjugation:</p>
+<p>$$
+\mathbb{B}_{C}=\left\{\tilde Q\in\mathbb{B}:\tilde Q^{\natural}=\tilde Q\right\}.
+$$</p>
+<p><strong>Coordinate condition.</strong> Writing $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, the condition $\tilde Q^{\natural}=\tilde Q$ forces $Q_x=Q_y=Q_z=0$, so</p>
+<p>$$
+\tilde Q=Q_te_t,\qquad Q_t\in\mathbb{C}.
+$$</p>
+<p>The subspace is therefore the complex scalar line $\mathbb{C}e_t$.</p>
+<p><strong>Basis and dimension.</strong> The real basis is</p>
+<p>$$
+e_t,\ ie_t ,
+$$</p>
+<p>and $\dim_{\mathbb{R}}\mathbb{B}_{C}=2$. Over $\mathbb{C}$ the line has complex dimension one.</p>
+<p><strong>Role.</strong> The subspace is the centre of the algebra, $Z(\mathbb{B})=\mathbb{B}_{C}$, and a commutative subalgebra isomorphic to the field $\mathbb{C}$. It is a two-sided ideal of $\mathbb{B}$. The algebra-theoretic centre, its structure map and its central simplicity are in <em>Introduction to the Algebra of Biquaternions</em>; here the same line is read as the two-dimensional real subspace fixed by ${}^{\natural}$. It is the only remarkable subspace of real dimension two.</p>
+<h3 id="the-vector-subspace">The Vector Subspace</h3>
+<p><strong>Definition.</strong> The <strong>vector subspace</strong> is the anti-fixed space of the quaternion conjugation, equivalently the complement of the scalar line:</p>
+<p>$$
+\mathbb{B}_{V}=\left\{\tilde Q\in\mathbb{B}:\tilde Q^{\natural}=-\tilde Q\right\}
+=\left\{\tilde Q\in\mathbb{B}:\operatorname{Sc}(\tilde Q)=0\right\}.
+$$</p>
+<p><strong>Coordinate condition.</strong> The scalar coefficient vanishes:</p>
+<p>$$
+\tilde Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad Q_k\in\mathbb{C}.
+$$</p>
+<p><strong>Basis and dimension.</strong> The real basis is</p>
+<p>$$
+\vec e_x,\ \vec e_y,\ \vec e_z,\ i\vec e_x,\ i\vec e_y,\ i\vec e_z ,
+$$</p>
+<p>and $\dim_{\mathbb{R}}\mathbb{B}_{V}=6$. Over $\mathbb{C}$ it has complex dimension three.</p>
+<p><strong>Role.</strong> The subspace is not a subalgebra under the plain product: the product of two pure vectors has a scalar part $-\langle\vec Q_1,\vec Q_2\rangle$ and a vector part $\vec Q_1\times\vec Q_2$. It is closed under the commutator,</p>
+<p>$$
+[\tilde Q_1,\tilde Q_2]=2\,\vec Q_1\times\vec Q_2 ,
+$$</p>
+<p>and is therefore a real Lie algebra of dimension six. It is the kernel of the scalar-part map $\tilde Q\mapsto\operatorname{Sc}(\tilde Q)$ and is invariant under multiplication by $i$. Its quotient by it recovers the scalar line, $\mathbb{B}/\mathbb{B}_{V}\cong\mathbb{C}$.</p>
+<h2 id="the-four-coordinate-blocks">The Four Coordinate Blocks</h2>
+<p>The algebra has four real coordinate blocks:</p>
+<p>$$
+A_1=\mathbb{R}e_t,\qquad A_2=\mathbb{R}(ie_t),\qquad
+B_1=\operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\},\qquad
+B_2=\operatorname{span}_{\mathbb{R}}\{i\vec e_x,i\vec e_y,i\vec e_z\}.
+$$</p>
+<p>The scalar blocks have dimension $1$, the vector blocks dimension $3$. The two subspaces of this article are</p>
+<p>$$
+\mathbb{B}_{C}=A_1\oplus A_2,\qquad
+\mathbb{B}_{V}=B_1\oplus B_2.
+$$</p>
+<p>Thus the centre is the sum of the two scalar blocks and the vector subspace is the sum of the two vector blocks. Their intersection is $\{0\}$ and their sum is the algebra, as the block dimensions give $2+6=8$.</p>
+<p>Under the identification $\mathbb{B}\cong\mathrm{Cl}_{3,0}(\mathbb{R})$ sending the Clifford generators to $i\vec e_k$, the four blocks are the four Clifford grades:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>block</th>
+<th>$A_1$</th>
+<th>$B_2$</th>
+<th>$B_1$</th>
+<th>$A_2$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>grade</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$2$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>basis</td>
+<td>$e_t$</td>
+<td>$i\vec e_x,i\vec e_y,i\vec e_z$</td>
+<td>$\vec e_x,\vec e_y,\vec e_z$</td>
+<td>$ie_t$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Grade zero is the real scalar line, grade one the imaginary pure quaternions, grade two the real pure quaternions and grade three the imaginary scalar line. The real quaternion vector part is the grade-two part while the geometric vectors of the Clifford reading are the grade-one part; the two names do not agree, and the literature on the algebra records the trap. The six remarkable subspaces are therefore the sums of grades</p>
+<p>$$
+\boxed{\; \mathbb{B}_{C}=\text{grade }0\oplus\text{grade }3, \quad \mathbb{B}_{V}=\text{grade }1\oplus\text{grade }2, \quad \mathbb{B}_{H}=\text{grade }0\oplus\text{grade }2 \;},
+$$
+$$
+\boxed{\; \mathbb{B}_{iH}=\text{grade }1\oplus\text{grade }3, \quad \mathbb{B}_{\Psi}=\text{grade }0\oplus\text{grade }1, \quad \mathbb{B}_{\Phi}=\text{grade }2\oplus\text{grade }3 \;}.
+$$</p>
+<p>Each block is the intersection of the three subspaces that contain it:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>block</th>
+<th>basis</th>
+<th>$\dim_{\mathbb{R}}$</th>
+<th>it is the intersection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A_1$</td>
+<td>$e_t$</td>
+<td>$1$</td>
+<td>$\mathbb{B}_{C}\cap\mathbb{B}_{H}\cap\mathbb{B}_{\Psi}$</td>
+</tr>
+<tr>
+<td>$A_2$</td>
+<td>$ie_t$</td>
+<td>$1$</td>
+<td>$\mathbb{B}_{C}\cap\mathbb{B}_{iH}\cap\mathbb{B}_{\Phi}$</td>
+</tr>
+<tr>
+<td>$B_1$</td>
+<td>$\vec e_x,\vec e_y,\vec e_z$</td>
+<td>$3$</td>
+<td>$\mathbb{B}_{V}\cap\mathbb{B}_{H}\cap\mathbb{B}_{\Phi}$</td>
+</tr>
+<tr>
+<td>$B_2$</td>
+<td>$i\vec e_x,i\vec e_y,i\vec e_z$</td>
+<td>$3$</td>
+<td>$\mathbb{B}_{V}\cap\mathbb{B}_{iH}\cap\mathbb{B}_{\Psi}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Theorem (each remarkable subspace is a sum of two blocks).</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>subspace</th>
+<th>blocks</th>
+<th>$\dim_{\mathbb{R}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{C}$</td>
+<td>$A_1\oplus A_2$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{V}$</td>
+<td>$B_1\oplus B_2$</td>
+<td>$6$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{H}$</td>
+<td>$A_1\oplus B_1$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{iH}$</td>
+<td>$A_2\oplus B_2$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Psi}$</td>
+<td>$A_1\oplus B_2$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\Phi}$</td>
+<td>$A_2\oplus B_1$</td>
+<td>$4$</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Proof.</em> Each subspace is defined by conditions on the real coordinates: the centre by the vanishing of the six vector coordinates, the vector subspace by the vanishing of the two scalar ones, the quaternion subspace by the vanishing of the three imaginary parts of the vector coordinates and of the imaginary part of the scalar one, and the other three by the corresponding sign choices. Reading the conditions block by block gives the table.</p>
+<p>The intersections with the four four-dimensional subspaces are</p>
+<p>$$
+\mathbb{B}_{C}\cap\mathbb{B}_{H}=A_1,\qquad
+\mathbb{B}_{C}\cap\mathbb{B}_{iH}=A_2,\qquad
+\mathbb{B}_{C}\cap\mathbb{B}_{\Psi}=A_1,\qquad
+\mathbb{B}_{C}\cap\mathbb{B}_{\Phi}=A_2,
+$$</p>
+<p>and</p>
+<p>$$
+\mathbb{B}_{V}\cap\mathbb{B}_{H}=B_1,\qquad
+\mathbb{B}_{V}\cap\mathbb{B}_{iH}=B_2,\qquad
+\mathbb{B}_{V}\cap\mathbb{B}_{\Psi}=B_2,\qquad
+\mathbb{B}_{V}\cap\mathbb{B}_{\Phi}=B_1.
+$$</p>
+<p>Every intersection of the centre with a four-dimensional subspace has dimension $1$, and every intersection of the vector subspace with a four-dimensional subspace has dimension $3$. The dimensions of the intersections and sums are collected below.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>$\mathbb{B}_{C}$</th>
+<th>$\mathbb{B}_{V}$</th>
+<th>$\mathbb{B}_{H}$</th>
+<th>$\mathbb{B}_{iH}$</th>
+<th>$\mathbb{B}_{\Psi}$</th>
+<th>$\mathbb{B}_{\Phi}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{C}\cap\cdot$</td>
+<td>$2$</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$1$</td>
+<td>$1$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{C}+\cdot$</td>
+<td>$2$</td>
+<td>$8$</td>
+<td>$5$</td>
+<td>$5$</td>
+<td>$5$</td>
+<td>$5$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{V}\cap\cdot$</td>
+<td>$0$</td>
+<td>$6$</td>
+<td>$3$</td>
+<td>$3$</td>
+<td>$3$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{V}+\cdot$</td>
+<td>$8$</td>
+<td>$6$</td>
+<td>$7$</td>
+<td>$7$</td>
+<td>$7$</td>
+<td>$7$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Theorem (intersections).</strong> Two distinct remarkable subspaces meet in the blocks they have in common. Consequently the dimension of their intersection is $0$, $1$ or $3$, and never $2$, $4$, $5$ or $6$.</p>
+<p><em>Proof.</em> Each subspace is a sum of two blocks, and two of them share either no block, one scalar block, or one vector block. Sharing no block gives intersection $\{0\}$ and dimension $0$; sharing one scalar block gives dimension $1$; sharing one vector block gives dimension $3$. Two distinct subspaces cannot share two blocks, since two blocks determine a subspace of the list. ∎</p>
+<p>The complete dimension table, obtained by applying this to the six subspaces, is distributed over the three subspaces articles: the present article gives the rows for $\mathbb{B}_{C}$ and $\mathbb{B}_{V}$, <em>The Hermitian Subspace and the Anti-Hermitian Subspace</em> gives the rows for $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, and <em>The Quaternion Subspace and the Anti-Quaternion Subspace</em> gives the rows for $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$.</p>
+<p>Three features of the table are used throughout the subspace articles:</p>
+<ul>
+<li>The two members of a decomposition meet in the origin. The entries $0$ are exactly the three pairs $(\mathbb{B}_{C},\mathbb{B}_{V})$, $(\mathbb{B}_{H},\mathbb{B}_{iH})$ and $(\mathbb{B}_{\Psi},\mathbb{B}_{\Phi})$, and no other pair meets in the origin.</li>
+<li>The centre meets each of the other four subspaces in a scalar line: $A_1=\mathbb{R}e_t$ with the quaternion and Hermitian subspaces, and $A_2=\mathbb{R}(ie_t)$ with the anti-quaternion and anti-Hermitian subspaces.</li>
+<li>The vector subspace meets each of the other four in a vector triple: $B_1$ with the quaternion and anti-Hermitian subspaces, and $B_2$ with the anti-quaternion and Hermitian subspaces.</li>
+</ul>
+<p>No two remarkable subspaces are equal, since equal subspaces would meet in their common dimension, and no off-diagonal entry of the intersection table is $2$, $4$ or $6$.</p>
+<p>The dimension of a sum is the sum of the dimensions minus the dimension of the intersection. Exactly three pairs have sum $8$, that is, span the whole algebra, and they are the three complementary pairs of the three decompositions. Every other pair spans a proper subspace. A pair involving the centre has intersection a scalar line and sum $5$; a pair involving the vector subspace has intersection a vector triple and sum $7$. Among the four-dimensional subspaces, two that share a vector block have sum $5$, and two that share a scalar block have sum $7$. A reader who wants to write an element of $\mathbb{B}$ as the sum of one element of each of two prescribed subspaces therefore has exactly three pairs to choose from, and cannot do it with any other pair.</p>
+<h2 id="the-complementary-decomposition">The Complementary Decomposition</h2>
+<p>Every biquaternion is uniquely a scalar plus a pure vector:</p>
+<p>$$
+\tilde Q=\tilde Q_{C}+\tilde Q_{V},\qquad
+\tilde Q_{C}\in\mathbb{B}_{C},\quad \tilde Q_{V}\in\mathbb{B}_{V},
+$$</p>
+<p>with the real-linear projections</p>
+<p>$$
+\tilde Q_{C}=\operatorname{Sc}(\tilde Q)=\frac12\left(\tilde Q+\tilde Q^{\natural}\right)=Q_te_t,\qquad
+\tilde Q_{V}=\operatorname{Vec}(\tilde Q)=\frac12\left(\tilde Q-\tilde Q^{\natural}\right)=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z.
+$$</p>
+<p>Here ${}^{\natural}$ fixes $\tilde Q_C$ and negates $\tilde Q_V$. The intersection is $\{0\}$, because an element fixed and negated by the same map is zero, and the two real dimensions add to $2+6=8$, so the sum is all of $\mathbb{B}$. This is the <strong>scalar–vector decomposition</strong></p>
+<p>$$
+\boxed{\;\mathbb{B}=\mathbb{B}_{C}\oplus\mathbb{B}_{V}\;},
+$$</p>
+<p>a vector-space decomposition, not a decomposition into two subalgebras: the centre is a subalgebra, the vector subspace is only a Lie subalgebra under the commutator. It is the unique decomposition into the centre and its complement determined by the quaternion conjugation.</p>
+<p>The complex structure $J(\tilde Q)=i\tilde Q$ preserves both summands, since multiplication by the central $i$ sends a scalar to a scalar and a vector to a vector:</p>
+<p>$$
+J(\mathbb{B}_{C})=\mathbb{B}_{C},\qquad J(\mathbb{B}_{V})=\mathbb{B}_{V}.
+$$</p>
+<p>Thus the centre and the vector subspace are the only two remarkable subspaces that are complex subspaces of $\mathbb{B}$; they have complex dimensions $1$ and $3$. The other four remarkable subspaces are real forms exchanged in pairs by $J$.</p>
+<h2 id="the-three-decompositions-and-their-pairings">The Three Decompositions and Their Pairings</h2>
+<p>The six remarkable subspaces form three complementary pairs, one for each non-identity involution of the Klein group:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>decomposition</th>
+<th>pair</th>
+<th>real dimensions</th>
+<th>involution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scalar–vector</td>
+<td>$\mathbb{B}_{C}\oplus\mathbb{B}_{V}$</td>
+<td>$2+6$</td>
+<td>${}^{\natural}$</td>
+</tr>
+<tr>
+<td>real–imaginary (quaternion)</td>
+<td>$\mathbb{B}_{H}\oplus\mathbb{B}_{iH}$</td>
+<td>$4+4$</td>
+<td>${}^{\natural}{}^{*}=\bar{\cdot}$</td>
+</tr>
+<tr>
+<td>Hermitian–anti-Hermitian</td>
+<td>$\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$</td>
+<td>$4+4$</td>
+<td>${}^{*}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>In terms of the four coordinate blocks the three decompositions are the three pairings of the four blocks:</p>
+<p>$$
+\begin{aligned}
+\mathbb{B}_{C}\oplus\mathbb{B}_{V}&amp;=(A_1\oplus A_2)\oplus(B_1\oplus B_2),\\
+\mathbb{B}_{H}\oplus\mathbb{B}_{iH}&amp;=(A_1\oplus B_1)\oplus(A_2\oplus B_2),\\
+\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}&amp;=(A_1\oplus B_2)\oplus(A_2\oplus B_1).
+\end{aligned}
+$$</p>
+<p><strong>Why exactly three.</strong> Each four-dimensional remarkable subspace is a sum of one scalar block and one vector block. The scalar blocks have dimension $1$, the vector blocks have dimension $3$, and the only way to obtain dimension $4$ from the blocks is $1+3$. There are two choices of scalar block and two choices of vector block, giving the four subspaces
+$A_1\oplus B_1=\mathbb{B}_{H}$, $A_1\oplus B_2=\mathbb{B}_{\Psi}$, $A_2\oplus B_1=\mathbb{B}_{\Phi}$ and $A_2\oplus B_2=\mathbb{B}_{iH}$; these pair into the quaternion decomposition and the Hermitian decomposition. The remaining decomposition uses both scalar blocks against both vector blocks and is the centre–vector decomposition. A four-element set has exactly three partitions into two pairs, so there are exactly three decompositions. The reversal $\flat=-{}^{*}$ adds no fourth, since it has the same two Hermitian spaces with the signs exchanged.</p>
+<h2 id="the-complex-structure-and-the-subspace-classes">The Complex Structure and the Subspace Classes</h2>
+<p>The central imaginary gives the real-linear map $J:\tilde Q\mapsto i\tilde Q$ with $J^2=-\mathrm{id}$. It is not one of the four conjugations, and its action on the blocks is immediate: since $i(q+iq')=-q'+iq$ on the coefficients,</p>
+<p>$$
+J(A_1)=A_2,\qquad J(A_2)=A_1,\qquad J(B_1)=B_2,\qquad J(B_2)=B_1.
+$$</p>
+<p>A subspace made of a block together with its image is therefore stable, and a subspace made of the images of another is exchanged with it:</p>
+<p>$$
+J(\mathbb{B}_{C})=\mathbb{B}_{C},\qquad J(\mathbb{B}_{V})=\mathbb{B}_{V},\qquad J(\mathbb{B}_{H})=\mathbb{B}_{iH},\qquad J(\mathbb{B}_{iH})=\mathbb{B}_{H},
+$$</p>
+<p>$$
+\boxed{\; J(\mathbb{B}_{\Psi})=\mathbb{B}_{\Phi},\qquad J(\mathbb{B}_{\Phi})=\mathbb{B}_{\Psi} \;}.
+$$</p>
+<p>Each of the four conjugations preserves every remarkable subspace, while $J$ preserves the centre and the vector subspace and exchanges the quaternion pair and the Hermitian pair. Under the group generated by the four conjugations together with $J$, the six subspaces therefore fall into four classes: the centre, the vector subspace, the quaternion pair and the Hermitian pair.</p>
+<h2 id="the-lattice-of-the-fixed-spaces">The Lattice of the Fixed Spaces</h2>
+<p>The three decompositions come from the three involutions ${}^{\natural}$, $\bar{\cdot}$ and ${}^{*}$. Including the reversal $\flat=-{}^{*}$ gives four involutions and, for each, a fixed and an anti-fixed space; the reversal has the same two spaces as ${}^{*}$ with the signs exchanged, so eight labelled spaces reduce to the six remarkable subspaces.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>involution</th>
+<th>fixed space</th>
+<th>anti-fixed space</th>
+<th>generated by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>${}^{\natural}$</td>
+<td>$\mathbb{B}_{C}$</td>
+<td>$\mathbb{B}_{V}$</td>
+<td>the complex structure and the vector structure</td>
+</tr>
+<tr>
+<td>$\bar{\cdot}$</td>
+<td>$\mathbb{B}_{H}$</td>
+<td>$\mathbb{B}_{iH}$</td>
+<td>the real structure</td>
+</tr>
+<tr>
+<td>${}^{*}$</td>
+<td>$\mathbb{B}_{\Psi}$</td>
+<td>$\mathbb{B}_{\Phi}$</td>
+<td>the Hermitian structure</td>
+</tr>
+<tr>
+<td>$\flat$</td>
+<td>$\mathbb{B}_{\Phi}$</td>
+<td>$\mathbb{B}_{\Psi}$</td>
+<td>the reversal</td>
+</tr>
+</tbody>
+</table></div>
+<p>Only the Hermitian pair is counted twice, since $\{\tilde Q:\tilde Q^{\flat}=\tilde Q\}=\mathbb{B}_{\Phi}$ and $\{\tilde Q:\tilde Q^{\flat}=-\tilde Q\}=\mathbb{B}_{\Psi}$ are the fixed and anti-fixed equations of ${}^{*}$ read with the opposite labels.</p>
+<p>Over the coordinate blocks the subspaces sit at the following levels of dimension, ordered from the whole algebra down to the origin:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>level</th>
+<th>subspaces</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}$</td>
+<td>the whole algebra, dimension $8$</td>
+</tr>
+<tr>
+<td>the sums</td>
+<td>$\mathbb{B}_{C}+\mathbb{B}_{V}$, $\mathbb{B}_{H}+\mathbb{B}_{iH}$, $\mathbb{B}_{\Psi}+\mathbb{B}_{\Phi}$ — all equal to $\mathbb{B}$</td>
+</tr>
+<tr>
+<td>the four-dimensional spaces</td>
+<td>$\mathbb{B}_{H}$, $\mathbb{B}_{iH}$, $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$</td>
+</tr>
+<tr>
+<td>the three-dimensional triples</td>
+<td>$\langle \vec e_x,\vec e_y,\vec e_z\rangle=\mathbb{B}_{V}\cap\mathbb{B}_{H}$, $\langle i\vec e_x,i\vec e_y,i\vec e_z\rangle=\mathbb{B}_{V}\cap\mathbb{B}_{\Psi}$</td>
+</tr>
+<tr>
+<td>the two-dimensional centre</td>
+<td>$\mathbb{B}_{C}=\langle e_t\rangle\oplus\langle ie_t\rangle$</td>
+</tr>
+<tr>
+<td>the one-dimensional lines</td>
+<td>$\langle e_t\rangle$, $\langle ie_t\rangle$</td>
+</tr>
+<tr>
+<td>the origin</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The object is not a chain, and it is not closed under sum: it is the union of the three decompositions of $\mathbb{B}$ rather than a single distributive lattice. Its intersections are the meets, its sums are the joins wherever the sum does not reach the top, and its skeleton is the block table, namely the three decompositions of the four coordinate blocks.</p>
+<h2 id="the-involutions-as-sign-patterns">The Involutions as Sign Patterns</h2>
+<p>The four conjugations preserve both the centre and the vector subspace. The following table gives the multiplicity of $-1$ for each conjugation on each of the two spaces, as a fraction of the real dimension.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>conjugation</th>
+<th>$\mathbb{B}_{C}$</th>
+<th>$\mathbb{B}_{V}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>${}^{\natural}$</td>
+<td>$0$ of $2$</td>
+<td>$6$ of $6$</td>
+</tr>
+<tr>
+<td>$\bar{\cdot}$</td>
+<td>$1$ of $2$</td>
+<td>$3$ of $6$</td>
+</tr>
+<tr>
+<td>${}^{*}$</td>
+<td>$1$ of $2$</td>
+<td>$3$ of $6$</td>
+</tr>
+<tr>
+<td>$\flat$</td>
+<td>$1$ of $2$</td>
+<td>$3$ of $6$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The natural conjugation fixes the centre and negates the whole vector subspace. The coefficient conjugation, the star and the reversal each negate one of the two real centre directions and three of the six real vector directions.</p>
+<p>The full table over the six subspaces is obtained by reading the same multiplicities on the other two pairs in <em>The Hermitian Subspace and the Anti-Hermitian Subspace</em> and <em>The Quaternion Subspace and the Anti-Quaternion Subspace</em>. The coordinates negated by ${}^{*}$ are exactly those negated by one of $\bar{\cdot}$ and ${}^{\natural}$ but not by both, so the multiplicities compose by symmetric difference and the table exhibits ${}^{*}=\bar{\cdot}\circ{}^{\natural}$. On the quaternion subspace, for instance, $\bar{\cdot}$ negates none of the four coordinates and ${}^{\natural}$ negates the three vector ones, so ${}^{*}$ negates the same three and the multiplicity is $3$; on $\mathbb{B}_{\Psi}$, $\bar{\cdot}$ and ${}^{\natural}$ negate the same three coordinates, and those cancel, leaving multiplicity $0$. Two consequences follow: no subspace other than the centre is fixed pointwise by more than one of the four conjugations, and the remarkable subspaces are pairwise distinct as sets; and a subspace is fixed pointwise by exactly those conjugations whose multiplicity of $-1$ on it vanishes.</p>
+<h2 id="matrix-representations">Matrix Representations</h2>
+<p>The three representations are the axis-free $M_4(\mathbb{C})$ representation, the $M_2(\mathbb{C})$ Pauli representation and the $4\times4$ $M_4(\mathbb{C})$ Pauli representation. In each one the centre is the scalar subalgebra of matrices, and the vector subspace is the traceless part inside the matrix image. The trace, determinant, characteristic polynomial, eigenvalues and rank are recorded for both spaces in each representation.</p>
+<h3 id="math283-axis-free-representation">$M_4(\mathbb{C})$ Axis-Free Representation</h3>
+<p>Let $M=L_{\mathrm{axf}}(\tilde Q)$ and let $B^2=Q_x^2+Q_y^2+Q_z^2$.</p>
+<p><strong>The centre.</strong> For $\tilde Q=Q_te_t$,</p>
+<p>$$
+M=Q_t\mathrm I_4 ,
+$$</p>
+<p>so the centre is the set of scalar matrices. Its invariants are</p>
+<p>$$
+\operatorname{Tr}M=4Q_t,\qquad
+\det M=Q_t^4,\qquad
+\chi_M(X)=(X-Q_t)^4 ,
+$$</p>
+<p>with eigenvalue $Q_t$ of multiplicity four. The rank is $4$ for $Q_t\neq0$ and $0$ at the origin. The right matrix is $R_{\mathrm{axf}}(\tilde Q)=Q_t\mathrm I_4$ as well.</p>
+<p><strong>The vector subspace.</strong> For $\tilde Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$,</p>
+<p>$$
+M=
+\begin{pmatrix}
+0&amp;-Q_x&amp;-Q_y&amp;-Q_z\\
+Q_x&amp;0&amp;-Q_z&amp;Q_y\\
+Q_y&amp;Q_z&amp;0&amp;-Q_x\\
+Q_z&amp;-Q_y&amp;Q_x&amp;0
+\end{pmatrix},
+$$</p>
+<p>which is traceless and complex antisymmetric. Its invariants are</p>
+<p>$$
+\operatorname{Tr}M=0,\qquad
+\det\mathsf M_2(\tilde Q)=B^2,\qquad
+\det M=(B^2)^2,\qquad
+\chi_M(X)=(X^2+B^2)^2,
+$$</p>
+<p>with eigenvalues $iB$ and $-iB$, each of multiplicity two, where $B$ is either square root of $B^2$. The rank is $4$ when $B^2\neq0$, is $2$ on the isotropic cone $B^2=0$ away from the origin, and is $0$ at the origin.</p>
+<p>The right matrix $R_{\mathrm{axf}}(\tilde Q)$ is traceless and complex antisymmetric on a pure vector and is $Q_t\mathrm I_4$ on the centre; it has the same trace, determinant, characteristic polynomial, eigenvalues and rank. The scalar condition defines the centre exactly inside either image; the traceless condition defines the vector subspace only inside the images $\mathbb{B}_L$ and $\mathbb{B}_R$, since the ambient $M_4(\mathbb{C})$ has a much larger traceless subspace.</p>
+<h3 id="math311-pauli-representation">$M_2(\mathbb{C})$ Pauli Representation</h3>
+<p>In the compressed model the matrix is $A=\mathsf M_2(\tilde Q)$ itself.</p>
+<p><strong>The centre.</strong> The centre consists of the scalar matrices</p>
+<p>$$
+A=Q_t\mathrm I_2,\qquad Q_t\in\mathbb{C},
+$$</p>
+<p>with trace $2Q_t$, determinant $Q_t^2$, characteristic polynomial $(X-Q_t)^2$, eigenvalue $Q_t$ twice, and rank $2$ for $Q_t\neq0$. The real basis is $\mathrm I_2$ and $i\mathrm I_2$. The condition that $A$ is a scalar matrix is exact on all of $M_2(\mathbb{C})$.</p>
+<p><strong>The vector subspace.</strong> The vector part consists of the traceless matrices</p>
+<p>$$
+A=
+\begin{pmatrix}
+-iQ_z&amp;-iQ_x-Q_y\\
+-iQ_x+Q_y&amp;iQ_z
+\end{pmatrix},
+$$</p>
+<p>with trace $0$, determinant $B^2$, characteristic polynomial $X^2+B^2$ and eigenvalues $iB,-iB$. The rank is $2$ when $B^2\neq0$, $1$ on the isotropic cone $B^2=0$ away from the origin, and $0$ at the origin. The condition $\operatorname{Tr}A=0$ is exact on all of $M_2(\mathbb{C})$, since the traceless $2\times2$ matrices have complex dimension three, hence real dimension six. The real basis is</p>
+<p>$$
+\vec e_x\mapsto-i\sigma_1,\quad
+\vec e_y\mapsto-i\sigma_2,\quad
+\vec e_z\mapsto-i\sigma_3,
+\qquad
+i\vec e_k\mapsto\sigma_k\quad(k=x,y,z),
+$$</p>
+<p>where $\sigma_1,\sigma_2,\sigma_3$ are the Pauli matrices. The right matrix is $A^{\mathsf T}$; it is traceless whenever $A$ is, and the scalar matrix is its own transpose.</p>
+<h3 id="math341-pauli-representation">$M_4(\mathbb{C})$ Pauli Representation</h3>
+<p>Let $M=L_{\mathrm{pau}}(\tilde Q)=\mathrm I_2\otimes A$ with $A=\mathsf M_2(\tilde Q)$.</p>
+<p><strong>The centre.</strong> For $\tilde Q=Q_te_t$,</p>
+<p>$$
+A=Q_t\mathrm I_2,\qquad M=Q_t\mathrm I_4 ,
+$$</p>
+<p>the same scalar matrices as in the axis-free frame. The block has trace $2Q_t$, determinant $Q_t^2$, characteristic polynomial $(X-Q_t)^2$ and eigenvalue $Q_t$ twice; the full matrix has trace $4Q_t$, determinant $Q_t^4$, characteristic polynomial $(X-Q_t)^4$ and eigenvalue $Q_t$ of multiplicity four.</p>
+<p><strong>The vector subspace.</strong> For $\tilde Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$,</p>
+<p>$$
+A=
+\begin{pmatrix}
+-iQ_z&amp;-iQ_x-Q_y\\
+-iQ_x+Q_y&amp;iQ_z
+\end{pmatrix},
+$$</p>
+<p>which is traceless, and</p>
+<p>$$
+M=\mathrm I_2\otimes A=
+\begin{pmatrix}
+A&amp;0\\0&amp;A
+\end{pmatrix}.
+$$</p>
+<p>The block has trace $0$, determinant $B^2$, characteristic polynomial $X^2+B^2$ and eigenvalues $iB,-iB$; the full matrix has trace $0$, determinant $(B^2)^2$, characteristic polynomial $(X^2+B^2)^2$ and eigenvalues $iB,-iB$ each twice. The rank is $4$ when $B^2\neq0$, $2$ on the isotropic cone away from the origin, and $0$ at the origin.</p>
+<p>The right matrix is $A^{\mathsf T}\otimes\mathrm I_2$. The transpose of a traceless matrix is traceless, and the scalar matrix is unchanged, so the right matrix satisfies the same conditions and has the same invariants. As in the axis-free frame, the traceless condition is exact only inside the matrix image $\mathbb{B}_R$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>representation</th>
+<th>centre condition</th>
+<th>vector condition</th>
+<th>trace</th>
+<th>determinant</th>
+<th>eigenvalues</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$M_4(\mathbb{C})$ axis-free, $M$</td>
+<td>$M=Q_t\mathrm I_4$</td>
+<td>$M$ traceless, antisymmetric in image</td>
+<td>$4Q_t$ / $0$</td>
+<td>$Q_t^4$ / $(B^2)^2$</td>
+<td>$Q_t$ ($\times4$) / $\pm iB$ (each $\times2$)</td>
+</tr>
+<tr>
+<td>$M_2(\mathbb{C})$ Pauli, $A$</td>
+<td>$A=Q_t\mathrm I_2$</td>
+<td>$A$ traceless</td>
+<td>$2Q_t$ / $0$</td>
+<td>$Q_t^2$ / $B^2$</td>
+<td>$Q_t$ ($\times2$) / $\pm iB$</td>
+</tr>
+<tr>
+<td>$M_4(\mathbb{C})$ Pauli, $M=\mathrm I_2\otimes A$</td>
+<td>$A=Q_t\mathrm I_2$</td>
+<td>$A$ traceless</td>
+<td>$4Q_t$ / $0$</td>
+<td>$Q_t^4$ / $(B^2)^2$</td>
+<td>$Q_t$ ($\times4$) / $\pm iB$ (each $\times2$)</td>
+</tr>
+<tr>
+<td>$M_4(\mathbb{C})$ Pauli, block $A$</td>
+<td>$A=Q_t\mathrm I_2$</td>
+<td>$A$ traceless</td>
+<td>$2Q_t$ / $0$</td>
+<td>$Q_t^2$ / $B^2$</td>
+<td>$Q_t$ ($\times2$) / $\pm iB$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="closure-and-worked-examples">Closure and Worked Examples</h2>
+<p><strong>Closure.</strong> The centre is a commutative subalgebra and a two-sided ideal; it is closed under the plain product. The vector subspace is not a subalgebra: the product of two pure vectors is $-\langle\vec Q_1,\vec Q_2\rangle e_t+\vec Q_1\times\vec Q_2$, with a nonzero scalar part in general. It is closed under the commutator, $[\tilde Q_1,\tilde Q_2]=2\vec Q_1\times\vec Q_2$, and under multiplication by $i$. The centre and the vector subspace are each preserved by the four conjugations and by $J$.</p>
+<p><strong>Worked example.</strong> For $\tilde Q=(2+i)e_t+3\vec e_x+i\vec e_y-4\vec e_z$ the scalar–vector decomposition is</p>
+<p>$$
+\tilde Q_{C}=(2+i)e_t,\qquad
+\tilde Q_{V}=3\vec e_x+i\vec e_y-4\vec e_z .
+$$</p>
+<p>For the element $\tilde Q=3\vec e_x+i\vec e_y$, its real part $3\vec e_x$ lies in the real vector block $B_1$ and its imaginary part $i\vec e_y$ in the imaginary vector block $B_2$, while both scalar blocks carry nothing. Every subspace containing it must contain both $B_1$ and $B_2$, and the only sum of two blocks that does so is $\mathbb{B}_{V}=B_1\oplus B_2$: the element lies in the vector subspace and in none of the other five. The two parts lie in the three-dimensional intersections $B_1=\mathbb{B}_{H}\cap\mathbb{B}_{\Phi}$ and $B_2=\mathbb{B}_{iH}\cap\mathbb{B}_{\Psi}$. In the $M_2(\mathbb{C})$ model this vector element has block</p>
+<p>$$
+A= 
+\begin{pmatrix}
+0&amp;-4i\\
+-2i&amp;0
+\end{pmatrix},
+$$</p>
+<p>which is traceless and has determinant $8$, agreeing with $B^2=3^2+i^2=8$. The centre element $(2+i)e_t$ has block $(2+i)\mathrm I_2$.</p>
+<h2 id="summary">Summary</h2>
+<p>The centre subspace $\mathbb{B}_{C}$ is the fixed space of the quaternion conjugation: it is $\mathbb{C}e_t$, with real basis $e_t,ie_t$, real dimension $2$, and it is the centre of the algebra and a subalgebra. The vector subspace $\mathbb{B}_{V}$ is its anti-fixed space: it is the set of pure vectors $Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, with real basis $\vec e_x,\vec e_y,\vec e_z,i\vec e_x,i\vec e_y,i\vec e_z$, real dimension $6$, not a subalgebra but a Lie algebra under the commutator. Together they give the complementary scalar–vector decomposition $\mathbb{B}=\mathbb{B}_{C}\oplus\mathbb{B}_{V}$ of real dimensions $2+6$, with projections $\tilde Q_C=\tfrac12(\tilde Q+\tilde Q^{\natural})$ and $\tilde Q_V=\tfrac12(\tilde Q-\tilde Q^{\natural})$. The complex structure $J$ preserves both summands; they are the only complex remarkable subspaces. In the three matrix representations the centre is the scalar matrix subalgebra and the vector subspace is the traceless part of the matrix image, with the axis-free traceless matrices also complex antisymmetric.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$</td>
+<td>the biquaternion algebra</td>
+</tr>
+<tr>
+<td>$e_t,\vec e_x,\vec e_y,\vec e_z$</td>
+<td>the basis, with $e_t$ the unit and $\vec e_k^2=-e_t$</td>
+</tr>
+<tr>
+<td>$i$</td>
+<td>the central imaginary unit</td>
+</tr>
+<tr>
+<td>$\tilde Q=Q_te_t+\vec Q$</td>
+<td>a general biquaternion, $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$</td>
+</tr>
+<tr>
+<td>$Q_\mu=q_\mu+iq'_\mu$</td>
+<td>the complex coordinates</td>
+</tr>
+<tr>
+<td>${}^{\natural},\bar{\cdot},{}^{*},\flat$</td>
+<td>quaternion, coefficient, Hermitian conjugations and reversal</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{C}=\mathbb{C}e_t$</td>
+<td>the centre subspace, fixed space of ${}^{\natural}$; basis $e_t,ie_t$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{V}=\{\operatorname{Sc}=0\}$</td>
+<td>the vector subspace, anti-fixed space of ${}^{\natural}$; basis $\vec e_x,\vec e_y,\vec e_z,i\vec e_x,i\vec e_y,i\vec e_z$</td>
+</tr>
+<tr>
+<td>$\tilde Q_C=\operatorname{Sc}(\tilde Q)$, $\tilde Q_V=\operatorname{Vec}(\tilde Q)$</td>
+<td>the scalar and vector projections</td>
+</tr>
+<tr>
+<td>$A_1,A_2,B_1,B_2$</td>
+<td>the scalar blocks $\mathbb{R}e_t,\mathbb{R}(ie_t)$ and the vector blocks $\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\},\mathbb{R}\{i\vec e_x,i\vec e_y,i\vec e_z\}$</td>
+</tr>
+<tr>
+<td>$B^2=Q_x^2+Q_y^2+Q_z^2$</td>
+<td>the complex quadratic value of the vector part</td>
+</tr>
+<tr>
+<td>$J(\tilde Q)=i\tilde Q$</td>
+<td>the complex structure preserving both $\mathbb{B}_{C}$ and $\mathbb{B}_{V}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>, for the Hermitian pair and its decomposition</li>
+<li><a href="the-quaternion-subspace-and-the-anti-quaternion-subspace.html">The Quaternion Subspace and the Anti-Quaternion Subspace</a>, for the quaternion pair and its decomposition</li>
+<li><a href="the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html">The Element, the Coordinates and the Conjugations in the Biquaternion Algebra</a>, for the definitions of the conjugations</li>
+<li><a href="the-group-of-involutions-of-the-biquaternion-algebra.html">The Group of Involutions of the Biquaternion Algebra</a>, for the group generated by the conjugations</li>
+<li><a href="introduction-to-the-algebra-of-biquaternions.html">The Biquaternion Algebra</a>, for the algebra, its centre and its basis</li>
+<li><a href="remarkable-subspaces-and-the-four-general-products-forms-and-norms.html">Remarkable Subspaces and the Four General Products, Forms and Norms</a>, for the algebraic products on the subspaces</li>
+<li><a href="m4c-axis-free-representation.html">$M_4(\mathbb{C})$ Axis-Free Representation</a>, for the axis-free matrices</li>
+<li><a href="m2c-pauli-representation.html">$M_2(\mathbb{C})$ Pauli Representation</a>, for the compressed matrices</li>
+<li><a href="m4c-pauli-representation.html">$M_4(\mathbb{C})$ Pauli Representation</a>, for the $4\times4$ Pauli matrices</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

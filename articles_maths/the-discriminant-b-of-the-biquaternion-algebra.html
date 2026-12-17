@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Discriminant $B$ of the Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The biquaternion algebra carries a complex scalar attached to each element, the discriminant. It is read from the vector part alone:">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-discriminant-math0-of-the-biquaternion-algebra"><strong>The Discriminant $B$ of the Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The biquaternion algebra carries a complex scalar attached to each element, the discriminant $B$. It is read from the vector part alone:</p>
+<p>$$
+B^2=Q_x^2+Q_y^2+Q_z^2 .
+$$</p>
+<p>The scalar $B$ is a square root of this quantity; its sign is immaterial, and its vanishing is the invariant. The discriminant decides whether the two eigenvalues of the element can be separated: the characteristic polynomial is $X^2-2Q_tX+Q_t^2+B^2$, of discriminant $-4B^2$, and the eigenvalues are $Q_t\pm iB$. Thus $B=0$ is exactly the case of a repeated eigenvalue.</p>
+<p>This article introduces $B$, its coordinate and vector forms, its zero set and a parametrisation of that set, its restriction to the remarkable subspaces, and its reading in the Pauli representations. The two spectral classes cut by $B$ are the subject of the companion articles <em>Spectrally Regular Elements in the Biquaternion Algebra</em> ($B\neq0$) and <em>Spectrally Degenerate Elements in the Biquaternion Algebra</em> ($B=0$). The algebra and its conventions are <em>Introduction to the Algebra of Biquaternions</em>; the subspaces are <em>The Hermitian Subspace and the Anti-Hermitian Subspace</em>, <em>The Centre Subspace and the Vector Subspace</em> and <em>The Quaternion Subspace and the Anti-Quaternion Subspace</em>.</p>
+<p><strong>Conventions.</strong> The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the unit, $\vec e_k^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclically. An element is</p>
+<p>$$
+\tilde Q=Q_te_t+\vec Q,\qquad \vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad Q_t,Q_x,Q_y,Q_z\in\mathbb{C}.
+$$</p>
+<p>The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$. The scalar part is $Q_t$ and the vector part is $\vec Q$.</p>
+<h2 id="definition-and-coordinates">Definition and Coordinates</h2>
+<p><strong>Definition.</strong> Let $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z\in\mathbb{B}$. The <strong>discriminant square</strong> of $\tilde Q$ is</p>
+<p>$$
+B^2(\tilde Q)=Q_x^2+Q_y^2+Q_z^2 .
+$$</p>
+<p>A <strong>discriminant</strong> of $\tilde Q$ is a complex number $B(\tilde Q)$ with $B(\tilde Q)^2=B^2(\tilde Q)$. When $B^2\neq0$ one of the two roots is fixed; the other is $-B$. When $B^2=0$ both roots are $0$.</p>
+<p>The discriminant is a function of the vector part only. If $\vec Q=0$, then $B^2=0$ and $\tilde Q$ is scalar. If $\vec Q\neq0$, the pair $\pm B$ is a pair of opposite non-zero scalars or the pair $\{0,0\}$. Every statement below uses either $B^2$ or the vanishing of $B$, and is therefore independent of the choice of sign.</p>
+<p><strong>Proposition (vector form).</strong> For every $\tilde Q\in\mathbb{B}$,</p>
+<p>$$
+\vec Q^2=-B^2e_t .
+$$</p>
+<p><em>Proof.</em> The square of a pure vector is</p>
+<p>$$
+\vec Q^2=Q_x^2\vec e_x^2+Q_y^2\vec e_y^2+Q_z^2\vec e_z^2
++Q_xQ_y(\vec e_x\vec e_y+\vec e_y\vec e_x)+\text{cyclic terms}.
+$$</p>
+<p>The anticommutators vanish and $\vec e_k^2=-e_t$, so $\vec Q^2=-(Q_x^2+Q_y^2+Q_z^2)e_t=-B^2e_t$. ∎</p>
+<p><strong>Corollary (invariance and scaling).</strong> The discriminant square does not depend on the scalar part:</p>
+<p>$$
+B^2(\tilde Q+be_t)=B^2(\tilde Q),\qquad b\in\mathbb{C}.
+$$</p>
+<p>It is homogeneous of degree two in the vector part:</p>
+<p>$$
+B^2(a\tilde Q+be_t)=a^2B^2(\tilde Q),\qquad a,b\in\mathbb{C}.
+$$</p>
+<p>For $a\neq0$ a branch can be chosen with $B(a\tilde Q+be_t)=aB(\tilde Q)$.</p>
+<p>Thus $B$ is not a linear form: it is the square root of a quadratic form on the vector subspace.</p>
+<p><strong>Coordinate change.</strong> Put</p>
+<p>$$
+u=Q_x+iQ_y,\qquad v=Q_x-iQ_y .
+$$</p>
+<p>Then $uv=Q_x^2+Q_y^2$, and</p>
+<p>$$
+B^2=uv+Q_z^2 .
+$$</p>
+<p>This is the form of the discriminant square used in the parametrisation of its zero set.</p>
+<h2 id="the-spectrum-and-the-discriminant">The Spectrum and the Discriminant</h2>
+<p><strong>Proposition (characteristic polynomial).</strong> For every scalar $X$,</p>
+<p>$$
+(Xe_t-\tilde Q)(Xe_t-\tilde Q^{\natural})=\bigl((X-Q_t)^2+B^2\bigr)e_t .
+$$</p>
+<p>Hence the characteristic polynomial of $\tilde Q$ is</p>
+<p>$$
+p_{\tilde Q}(X)=X^2-2Q_tX+Q_t^2+B^2,
+$$</p>
+<p>with discriminant</p>
+<p>$$
+\operatorname{disc}p_{\tilde Q}=4Q_t^2-4(Q_t^2+B^2)=-4B^2 .
+$$</p>
+<p>Its roots are</p>
+<p>$$
+\lambda_\pm=Q_t\pm iB .
+$$</p>
+<p><em>Proof.</em> Since $Xe_t$ is central,</p>
+<p>$$
+(Xe_t-\tilde Q)(Xe_t-\tilde Q^{\natural})
+=X^2e_t-X(\tilde Q+\tilde Q^{\natural})+\tilde Q\tilde Q^{\natural}
+=X^2e_t-2XQ_te_t+(Q_t^2-\vec Q^2)
+$$</p>
+<p>and $\tilde Q\tilde Q^{\natural}=Q_t^2+B^2$ by the vector form. Completing the square gives the displayed polynomial, and the quadratic formula gives the roots. ∎</p>
+<p><strong>Corollary (the meaning of $B$).</strong> For every $\tilde Q\in\mathbb{B}$ the following are equivalent:</p>
+<ol>
+<li>$B=0$;</li>
+<li>$B^2=0$;</li>
+<li>$\vec Q^2=0$;</li>
+<li>the characteristic polynomial has one root, $Q_t$, of multiplicity two;</li>
+<li>the two eigenvalues $Q_t\pm iB$ coincide.</li>
+</ol>
+<p>The difference of the two eigenvalues is $2iB$, so $B$ measures the half-separation of the spectrum. In particular $B\neq0$ is exactly the case of two distinct eigenvalues.</p>
+<h2 id="the-zero-set-and-its-parametrisation">The Zero Set and Its Parametrisation</h2>
+<p><strong>Definition.</strong> The <strong>discriminant cone</strong> is</p>
+<p>$$
+\mathcal{S}=\{\tilde Q\in\mathbb{B}:B(\tilde Q)=0\}
+=\{\tilde Q\in\mathbb{B}:Q_x^2+Q_y^2+Q_z^2=0\} .
+$$</p>
+<p>It is independent of the scalar part, so</p>
+<p>$$
+\mathcal{S}=\mathbb{C}e_t\oplus\{\vec Q\in\mathbb{B}_V:\vec Q^2=0\}.
+$$</p>
+<p><strong>Parametrisation.</strong> Every vector $\vec V=V_x\vec e_x+V_y\vec e_y+V_z\vec e_z$ with $V_x^2+V_y^2+V_z^2=0$ is obtained, up to a non-zero scalar, from $(s,t)\in\mathbb{C}^2$ by</p>
+<p>$$
+V_x=s^2-t^2,\qquad V_y=i(s^2+t^2),\qquad V_z=2st .
+$$</p>
+<p>Indeed,</p>
+<p>$$
+(s^2-t^2)^2+i^2(s^2+t^2)^2+(2st)^2
+=(s^2-t^2)^2-(s^2+t^2)^2+4s^2t^2=0 .
+$$</p>
+<p>Conversely, in the chart $s=1$ one has</p>
+<p>$$
+(V_x,V_y,V_z)=(1-\tau^2,\ i(1+\tau^2),\ 2\tau),\qquad \tau\in\mathbb{C},
+$$</p>
+<p>up to scalar, and the remaining projective point is attained at $t\neq0$, $s=0$. Thus the projective zero set is the conic $V_x^2+V_y^2+V_z^2=0$, and the affine cone is its union with the origin. Every element of $\mathcal{S}$ is therefore</p>
+<p>$$
+\tilde Q=Q_te_t+a\bigl((s^2-t^2)\vec e_x+i(s^2+t^2)\vec e_y+2st\,\vec e_z\bigr),
+\qquad Q_t,a,s,t\in\mathbb{C},
+$$</p>
+<p>where the vector part vanishes exactly when $a=0$ or $s=t=0$.</p>
+<p><strong>Examples.</strong> The vector $\vec e_x+i\vec e_y$ has $B^2=1+i^2=0$ and lies on the cone. The vector $\vec e_x+\vec e_y$ has $B^2=2$ and lies off it. Every scalar $Q_te_t$ lies on the cone, and the origin is its vertex.</p>
+<h2 id="math92-on-the-remarkable-subspaces">$B$ on the Remarkable Subspaces</h2>
+<h3 id="the-centre-and-the-vector-subspace">The Centre and the Vector Subspace</h3>
+<p>On the centre $\mathbb{B}_C=\mathbb{C}e_t$ the vector part vanishes, so $B=0$ identically. On the vector subspace $\mathbb{B}_V$, $B$ is the square root of the quadratic form $Q_x^2+Q_y^2+Q_z^2$; its zero set is the isotropic cone of that form, with vertex at the origin.</p>
+<h3 id="the-hermitian-and-anti-hermitian-subspaces">The Hermitian and Anti-Hermitian Subspaces</h3>
+<p>On the Hermitian subspace $\mathbb{B}_{\Psi}$ an element has the form</p>
+<p>$$
+\tilde Q=Q_te_t+i\vec a,\qquad Q_t\in\mathbb{R},\quad \vec a=(a_x,a_y,a_z)\in\mathbb{R}^3 .
+$$</p>
+<p>Then</p>
+<p>$$
+B^2=-(a_x^2+a_y^2+a_z^2)=-\lVert\vec a\rVert^2 .
+$$</p>
+<p>The right side is a sum of squares of real numbers with a minus sign; it vanishes if and only if $\vec a=0$. Hence</p>
+<p>$$
+B(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_{\Psi})
+\iff \tilde Q\in\mathbb{R}e_t .
+$$</p>
+<p>On the Hermitian subspace the discriminant is $B=\pm i\lVert\vec a\rVert$, purely imaginary, and $B=0$ cuts out the real scalar line.</p>
+<p>On the anti-Hermitian subspace $\mathbb{B}_{\Phi}$ an element has the form</p>
+<p>$$
+\tilde Q=ire_t+\vec b,\qquad r\in\mathbb{R},\quad \vec b=(b_x,b_y,b_z)\in\mathbb{R}^3 .
+$$</p>
+<p>Then</p>
+<p>$$
+B^2=b_x^2+b_y^2+b_z^2=\lVert\vec b\rVert^2 ,
+$$</p>
+<p>so $B=0$ if and only if $\vec b=0$. Hence</p>
+<p>$$
+B(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_{\Phi})
+\iff \tilde Q\in i\mathbb{R}e_t .
+$$</p>
+<p>On the anti-Hermitian subspace the discriminant is $B=\pm\lVert\vec b\rVert$, real, and $B=0$ cuts out the imaginary scalar line. In particular, both real forms meet the discriminant cone only in their scalar line.</p>
+<h2 id="matrix-readings">Matrix Readings</h2>
+<p>Let $\mathsf M_2(\tilde Q)$ be the Pauli $2\times2$ image of the algebra. The two eigenvalues of the matrix are the roots of the characteristic polynomial, hence $Q_t\pm iB$. In the $4\times4$ Pauli representation the left and right matrices are $L(\tilde Q)=\mathrm I_2\otimes\mathsf M_2(\tilde Q)$ and $R(\tilde Q)=\mathsf M_2(\tilde Q)^{\mathsf T}\otimes\mathrm I_2$; each of the two eigenvalues $Q_t\pm iB$ occurs with multiplicity two. The vanishing of $B$ is therefore read in every faithful matrix representation as the coincidence of the two eigenvalues, and its non-vanishing as their separation. The discriminant is a coordinate invariant: it is the same in the axis-free, the compressed Pauli $2\times2$ and the Pauli $4\times4$ representations.</p>
+<h2 id="summary">Summary</h2>
+<p>The discriminant of $\tilde Q=Q_te_t+\vec Q$ is a complex square root of</p>
+<p>$$
+B^2=Q_x^2+Q_y^2+Q_z^2,
+$$</p>
+<p>equivalently $\vec Q^2=-B^2e_t$. It depends only on the vector part, is homogeneous of degree two, and vanishes exactly when the vector part is isotropic. The characteristic polynomial is $X^2-2Q_tX+Q_t^2+B^2$, with discriminant $-4B^2$ and eigenvalues $Q_t\pm iB$; thus $B$ is the half-separation of the spectrum and $B=0$ is the repeated-eigenvalue case. On the Hermitian subspace $B=0$ is the real scalar line; on the anti-Hermitian subspace it is the imaginary scalar line.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$</td>
+<td>the biquaternion algebra</td>
+</tr>
+<tr>
+<td>$\tilde Q=Q_te_t+\vec Q$</td>
+<td>an element, scalar part $Q_t$, vector part $\vec Q$</td>
+</tr>
+<tr>
+<td>$B^2=Q_x^2+Q_y^2+Q_z^2$</td>
+<td>the discriminant square</td>
+</tr>
+<tr>
+<td>$B$</td>
+<td>a complex square root of $B^2$</td>
+</tr>
+<tr>
+<td>$\vec Q^2=-B^2e_t$</td>
+<td>the vector form of the discriminant</td>
+</tr>
+<tr>
+<td>$\mathcal{S}=\{B=0\}$</td>
+<td>the discriminant cone</td>
+</tr>
+<tr>
+<td>$Q_t\pm iB$</td>
+<td>the two eigenvalues</td>
+</tr>
+<tr>
+<td>$p_{\tilde Q}(X)=X^2-2Q_tX+Q_t^2+B^2$</td>
+<td>the characteristic polynomial</td>
+</tr>
+<tr>
+<td>$\operatorname{disc}p_{\tilde Q}=-4B^2$</td>
+<td>the spectral discriminant</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="spectrally-regular-elements-in-the-biquaternion-algebra.html">Spectrally Regular Elements in the Biquaternion Algebra</a>, for the case $B\neq0$.</li>
+<li><a href="spectrally-degenerate-elements-in-the-biquaternion-algebra.html">Spectrally Degenerate Elements in the Biquaternion Algebra</a>, for the case $B=0$.</li>
+<li><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>, for the two real forms on which $B$ is purely imaginary and real.</li>
+<li><a href="the-centre-subspace-and-the-vector-subspace.html">The Centre Subspace and the Vector Subspace</a>, for the scalar--vector decomposition.</li>
+<li><a href="the-quaternion-subspace-and-the-anti-quaternion-subspace.html">The Quaternion Subspace and the Anti-Quaternion Subspace</a>, for the other pair of remarkable subspaces.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
