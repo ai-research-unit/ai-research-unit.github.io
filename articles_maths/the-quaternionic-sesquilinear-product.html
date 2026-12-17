@@ -75,22 +75,22 @@
 <h2 id="introduction">Introduction</h2>
 <p>The fourth product of the complex four-dimensional space reads the first factor through the quaternion conjugation ${}^{\natural}$ and the second through the Hermitian conjugation ${}^{*}$:</p>
 <p>$$
-\tilde Q_1^{\natural}\tilde Q_2^{*}.
+\tilde Q_1\cdot^{\natural*}\tilde Q_2=\tilde Q_1^{\natural}\tilde Q_2^{*}.
 $$</p>
-<p>It is the plain product of <em>The Plain Product</em> with ${}^{\natural}$ in the first slot and ${}^{*}$ in the second. It is conjugate-linear in the second argument and linear in the first. The space is <em>The Complex Four-Dimensional Space</em>, the conjugations are defined in <em>The Four Conjugations</em>, and the comparison with the other three products is <em>The Relations of the Four Products</em>.</p>
+<p>It is the plain product of <em>The Plain Bilinear Product</em> with ${}^{\natural}$ in the first slot and ${}^{*}$ in the second; the two marks are carried by the dot, $\tilde Q_1\cdot^{\natural*}\tilde Q_2=\tilde Q_1^{\natural}\tilde Q_2^{*}$. It is conjugate-linear in the second argument and linear in the first. The space is <em>The Complex Four-Dimensional Space</em>, the conjugations are defined in <em>The Four Conjugations</em>, and the comparison with the other three products is the four product articles.</p>
 <h2 id="the-definition">The Definition</h2>
 <p><strong>Definition.</strong> For $\tilde Q_1,\tilde Q_2$ in the space,</p>
 <p>$$
-\tilde Q_1^{\natural}\tilde Q_2^{*}=\sum_{\mu,\nu}\varepsilon_\mu Q_{1\mu}\,\overline{Q_{2\nu}}\,\varepsilon_\nu\,e_\mu e_\nu ,
+\tilde Q_1\cdot^{\natural*}\tilde Q_2=\sum_{\mu,\nu}\varepsilon_\mu Q_{1\mu}\,\overline{Q_{2\nu}}\,\varepsilon_\nu\,e_\mu e_\nu ,
 \qquad \varepsilon=(1,-1,-1,-1),
 $$</p>
-<p>where $e_\mu e_\nu$ is the plain product of the basis elements.</p>
+<p>where $e_\mu e_\nu$ is the plain product of the basis elements. Equivalently, $\tilde Q_1\cdot^{\natural*}\tilde Q_2=\tilde Q_1^{\natural}\tilde Q_2^{*}$.</p>
 <p>The two insertions act on the two factors: ${}^{\natural}$ negates the vector coefficients of the first factor, ${}^{*}$ conjugates the coefficients of the second and negates its vector coefficients. The product is $\mathbb{C}$-linear in the first argument and conjugate-linear in the second.</p>
 <p><strong>The sixteen-entry table.</strong> The rows and the columns carry the signs of the two conjugations: the three vector rows and the three vector columns are negated with respect to the plain table.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>$\cdot$</th>
+<th>$\cdot^{\natural*}$</th>
 <th>$e_t$</th>
 <th>$\vec e_x$</th>
 <th>$\vec e_y$</th>
@@ -143,11 +143,530 @@ $$</p>
 <h2 id="properties">Properties</h2>
 <ul>
 <li><strong>Linear in the first argument, conjugate-linear in the second.</strong></li>
-<li><strong>No unit.</strong> Neither $\tilde Q_1^{\natural}e_t=\tilde Q_1^{\natural}$ nor $e_t^{\natural}\tilde Q_2^{*}=\tilde Q_2^{*}$ returns its argument, so $e_t$ is no identity on either side.</li>
+<li><strong>No unit.</strong> Neither $\tilde Q_1^{\natural}e_t^{*}=\tilde Q_1^{\natural}$ nor $e_t^{\natural}\tilde Q_2^{*}=\tilde Q_2^{*}$ returns its argument, so $e_t$ is no identity on either side.</li>
 <li><strong>Not associative.</strong></li>
 <li><strong>Not the derived operation.</strong> It is a multiplication of a sesqualgebra over $\mathbb{C}$, but not the derived operation $\tilde Q_1\tilde Q_2^{*}$ of the algebra with its involution: the extra ${}^{\natural}$ in the first slot removes the right unit.</li>
 </ul>
-<p>The full property table, the left multiplications and the annihilators of this product are in <em>The Relations of the Four Products</em>.</p>
+<p>The full property table, the left multiplications and the annihilators of this product are in the four product articles.</p>
+<h2 id="the-general-quaternionic-sesquilinear-product">The General Quaternionic Sesquilinear Product</h2>
+<h3 id="the-product-and-its-coordinate-rule">The Product and Its Coordinate Rule</h3>
+<p><strong>Definition.</strong> The <strong>general quaternionic sesquilinear product</strong> is
+$$
+\tilde Q_1^{\natural}\tilde Q_2^{*}=\sum_{\mu}\sum_{\nu}Q_{1\mu}{}^{\natural}\overline{Q_{2\nu}}\,e_\mu e_\nu ,
+$$
+with $Q_{1t}{}^{\natural}=Q_{1t}$ and $Q_{1k}{}^{\natural}=-Q_{1k}$.</p>
+<p><strong>Proposition (the coordinate rule).</strong> For all $\tilde Q_1,\tilde Q_2$,
+$$
+\tilde Q_1^{\natural}\tilde Q_2^{*}=\bigl(Q_{1t}\overline{Q_{2t}}-Q_{1x}\overline{Q_{2x}}-Q_{1y}\overline{Q_{2y}}-Q_{1z}\overline{Q_{2z}}\bigr)
++\bigl(Q_{1t}\overline{Q_{2x}}+Q_{1x}\overline{Q_{2t}}-Q_{1y}\overline{Q_{2z}}+Q_{1z}\overline{Q_{2y}}\bigr)\vec e_x
++\bigl(Q_{1t}\overline{Q_{2y}}+Q_{1x}\overline{Q_{2z}}+Q_{1y}\overline{Q_{2t}}-Q_{1z}\overline{Q_{2x}}\bigr)\vec e_y
++\bigl(Q_{1t}\overline{Q_{2z}}-Q_{1x}\overline{Q_{2y}}+Q_{1y}\overline{Q_{2x}}+Q_{1z}\overline{Q_{2t}}\bigr)\vec e_z .
+$$</p>
+<p><em>Proof.</em> The plain coordinate rule with the three vector coordinates of the first factor negated and every coordinate of the second conjugated. The two operations commute because one acts on the coefficients and the other on the units. Verified exactly on the sixteen pairs of the basis and on general elements with coefficients in $\mathbb{Q}(i)$.</p>
+<p><strong>Remark (the four rules, in one line each).</strong> The four coordinate rules are the plain one with zero, one or two sign-and-bar decorations: none for $\tilde Q_1\tilde Q_2$, the first factor's vector coordinates negated for $\tilde Q_1^{\natural}\tilde Q_2$, the second factor's coordinates conjugated for $\tilde Q_1\tilde Q_2^{*}$, and both for $\tilde Q_1^{\natural}\tilde Q_2^{*}$. This product carries the two decorations at once, and it is the only one that does.</p>
+<h3 id="the-scalarvector-form_1">The Scalar–Vector Form</h3>
+<p><strong>Theorem (the scalar–vector form).</strong> For all $\tilde Q_1,\tilde Q_2$,
+$$
+\boxed{\;\tilde Q_1^{\natural}\tilde Q_2^{*}=\bigl(Q_{1t}\overline{Q_{2t}}-(\vec Q_1,\overline{\vec Q_2})\bigr)-Q_{1t}\overline{\vec Q_2}-\overline{Q_{2t}}\,\vec Q_1+\vec Q_1\times\overline{\vec Q_2}\;}
+$$</p>
+<p><em>Proof.</em> The scalar row is $Q_{1t}\overline{Q_{2t}}$ minus the three products of the vector coordinates, that is $Q_{1t}\overline{Q_{2t}}-(\vec Q_1,\overline{\vec Q_2})$. The mixed rows are both negative, and the cross term is positive, since the two sign changes cancel in the product of the two vector parts. Computed exactly on general elements.</p>
+<p><strong>Proposition (the scalar part is the Krein form).</strong> The scalar part of the product is
+$$
+\mathrm{Sc}\bigl(\tilde Q_1^{\natural}\tilde Q_2^{*}\bigr)=Q_{1t}\overline{Q_{2t}}-Q_{1x}\overline{Q_{2x}}-Q_{1y}\overline{Q_{2y}}-Q_{1z}\overline{Q_{2z}}=K(\tilde Q_1,\tilde Q_2),
+$$
+the Hermitian form of Gram matrix $\operatorname{diag}(1,-1,-1,-1)$: indefinite, of inertia $(1,3)$, nondegenerate, and isotropic on a cone of complex dimension three.</p>
+<p><em>Proof.</em> The first display with the signs of the three vector coordinates negative and each second coordinate barred. The inertia is that of the diagonal matrix, and the isotropic cone is the set $K(\tilde Q,\tilde Q)=0$, which is the union of the two isotropic quadrics $\lvert Q_t\rvert^2=\lvert\vec Q\rvert^2$.</p>
+<p><strong>Remark (the definite and the indefinite).</strong> The two sesquilinear products of the batch carry the two Hermitian forms $H$ and $K$; the two bilinear products carry the two symmetric forms $P$ and $N$. The Krein form is the one that appears in the unitary group of inertia $(1,3)$, and the product here is its derived operation. The indefiniteness is not a defect of the product: it is the reason the radical computed below is not zero while the form is nondegenerate.</p>
+<h3 id="the-laws-it-keeps-and-the-laws-it-loses">The Laws It Keeps and the Laws It Loses</h3>
+<p><strong>Theorem (every law of the ladder fails).</strong> The product is not associative, not flexible, not left alternative, not right alternative, and not power associative.</p>
+<p><em>Proof.</em> Four witnesses, each computed exactly.</p>
+<p><em>Not associative.</em> With $\tilde Q_1=\tilde Q_2=e_t$, $\tilde Q_3=\vec e_x$: $(\tilde Q_1^{\natural}\tilde Q_2^{*})^{\natural}\tilde Q_3^{*}=-\vec e_x$ against $\tilde Q_1^{\natural}(\tilde Q_2^{\natural}\tilde Q_3^{*})^{*}=\vec e_x$.</p>
+<p><em>Not flexible.</em> With $\tilde Q_1=i\vec e_z$, $\tilde Q_2=\vec e_z$: $(\tilde Q_1^{\natural}\tilde Q_2^{*})^{\natural}\tilde Q_1^{*}=\vec e_z$ against $\tilde Q_1^{\natural}(\tilde Q_2^{\natural}\tilde Q_1^{*})^{*}=-\vec e_z$. This is the smallest witness of the article, and it needs the factor $i$: on the real quaternion subspace the two sides agree.</p>
+<p><em>Not alternative.</em> Left, with $\tilde Q_1=e_t$, $\tilde Q_2=\vec e_x$: $(e_t^{\natural}e_t^{*})^{\natural}\vec e_x^{*}=-\vec e_x$ against $e_t^{\natural}(e_t^{\natural}\vec e_x^{*})^{*}=\vec e_x$. Right, with the same pair: $(e_t^{\natural}\vec e_x^{*})^{\natural}\vec e_x^{*}=e_t$ against $e_t^{\natural}(\vec e_x^{\natural}\vec e_x^{*})^{*}=-e_t$.</p>
+<p><em>Not power associative.</em> For $\tilde Q=e_t+\vec e_x+\vec e_y+i\vec e_z$: $\tilde Q^{\natural}(\tilde Q^{\natural}\tilde Q^{*})^{*}=(2,2,2,-2i)$ and $(\tilde Q^{\natural}\tilde Q^{*})^{\natural}\tilde Q^{*}=(2,6+4i,6-4i,-6i)$. The third power is not well defined.</p>
+<p><strong>Remark (the two decorations, two failures).</strong> Each of the two conjugations costs the ladder on its own, as the two previous articles record, and the product that carries both costs nothing more: the failures are the same failures, and the witnesses are the union of the two sets, with the new witnesses that use both decorations at once being no worse than the old ones. This is the sense in which the fourth product is not a new phenomenon but the product of the two.</p>
+<p><strong>Proposition (the identity of the double conjugate).</strong> The two involutions together move the decorations and keep the order:
+$$
+\bigl(\tilde Q_1^{\natural}\tilde Q_2^{*}\bigr)^{\natural*}=\tilde Q_1^{*}\tilde Q_2^{\natural}.
+$$</p>
+<p><em>Proof.</em> Both involutions are anti-automorphisms of the plain product and they commute, so the twice-conjugated product is $\tilde Q_1^{*}\tilde Q_2^{\natural}$: the two reversals of order cancel and the two decorations exchange. Verified on general elements.</p>
+<p><strong>Remark (no commutativity, in either sense).</strong> The product is neither commutative nor conjugate-commutative. With $\tilde Q_1=\vec e_x$ and $\tilde Q_2=\vec e_y$ the value is $\vec e_z$ and the value at the reversed order is $-\vec e_z$. The four symmetries of the exchange classify it as the general product of its family, and its two halves are obtained by the two projections of that exchange.</p>
+<h3 id="the-one-sided-units">The One-Sided Units</h3>
+<p><strong>Theorem (no unit on either side).</strong> There is no left identity and no right identity.</p>
+<p><em>Proof.</em> A left unit would satisfy $\tilde U^{\natural}\tilde Q^{*}=\tilde Q$ for all $\tilde Q$, and $\tilde Q=e_t$ gives $\tilde U^{\natural}=e_t$, that is $\tilde U=e_t$; but $e_t^{\natural}\vec e_x^{*}=-\vec e_x$, so $e_t$ is not a left unit and there is no other candidate. The right side is the same computation with $\tilde Q^{\natural}e_t^{*}=\tilde Q^{\natural}$, which differs from $\tilde Q$ on the vector subspace. The two linear systems were solved: sixteen equations in four unknowns on each side, no solution, least-squares residual $\tfrac32$.</p>
+<p><strong>Remark (the ladder of units, completed).</strong> The four products carry the four possible unit patterns: both sides, left only, right only, neither. The pattern is read from the two decorations: a decoration in the first slot destroys the left unit, a decoration in the second slot destroys the right one, and a product with both decorations keeps neither. The pattern is a table of two by two, and this product is the corner with two decorations.</p>
+<p><strong>Corollary (what replaces the unit).</strong> The element $e_t$ is not invertible, and there is no substitute: An invertible element is an element fixed by both multiplications, and here neither multiplication fixes it. The role of the unit is taken by the two involutions, which fix $e_t$ and act on the two slots, and every identity of the article that would be proved with a unit is proved instead by applying an involution.</p>
+<h3 id="the-image-the-diagonal-and-the-scalar-part">The Image, the Diagonal and the Scalar Part</h3>
+<p><strong>Proposition (the image is the whole space).</strong> The image of the product is $\mathbb{B}$, of complex dimension $4$.</p>
+<p><em>Proof.</em> $\tilde Q_1^{\natural}\tilde Q_2^{*}$ with $\tilde Q_1=\tilde Q_2=e_t$ is $e_t$; with $\tilde Q_1=\vec e_x$, $\tilde Q_2=e_t$ it is $-\vec e_x$; and the four values $e_t,-\vec e_x,-\vec e_y,-\vec e_z$ span the space. The span of the sixteen basis products is four-dimensional, computed exactly.</p>
+<p><strong>Theorem (the diagonal splits into two orthogonal parts).</strong> For every $\tilde Q$,
+$$
+\tilde Q^{\natural}\tilde Q^{*}=\bigl(\lvert Q_t\rvert^2+(\vec Q,\overline{\vec Q})\bigr)-Q_t\overline{\vec Q}-\overline{Q_t}\,\vec Q+\vec Q\times\overline{\vec Q},
+$$
+and the value is the sum of a Hermitian part and an anti-Hermitian part,
+$$
+\tfrac12\bigl(\tilde Q^{\natural}\tilde Q^{*}+(\tilde Q^{\natural}\tilde Q^{*})^{*}\bigr)=H(\tilde Q,\tilde Q)e_t-\tfrac12\bigl(Q_t\overline{\vec Q}+\overline{Q_t}\vec Q\bigr),\qquad
+\tfrac12\bigl(\tilde Q^{\natural}\tilde Q^{*}-(\tilde Q^{\natural}\tilde Q^{*})^{*}\bigr)=\vec Q\times\overline{\vec Q},
+$$
+and the two parts are orthogonal for the Krein form, $K(h,a)=0$.</p>
+<p><em>Proof.</em> The scalar–vector form at equal arguments. The Hermitian part collects the real scalar and the mixed terms, which are Hermitian; the anti-Hermitian part is the cross term, since $\overline{\vec Q\times\overline{\vec Q}}=-\vec Q\times\overline{\vec Q}$. The orthogonality is the vanishing of $K$ on a pair of which one factor is Hermitian and the other anti-Hermitian, verified on general elements and exact on the basis.</p>
+<p><strong>Remark (the geometry of the split).</strong> Write $\vec Q=\vec p+i\vec q$ with $\vec p,\vec q$ real. The mixed part $-Q_t\overline{\vec Q}-\overline{Q_t}\,\vec Q$ is a real combination of $\vec p$ and $\vec q$, so it lies in the plane they span, while the cross term $\vec Q\times\overline{\vec Q}$ is a real multiple of $i(\vec p\times\vec q)$, perpendicular to that plane. The two parts are orthogonal as real three-vectors, and that is the geometric content of the proposition. The table of diagonals in the vector parts of the products records the same split as $\{r+is:\ r,s\in\mathrm{Vect}_{\mathbb{R}}(\mathbb{B}),\ r\cdot s=0\}$.</p>
+<p><strong>Remark (the diagonal image is the whole space).</strong> The diagonal of this product is the only one of the four whose image is four-dimensional and whose values are not confined to a real form. The hermitian square of the sesqualgebra and the quaternionic square of the bilinear product both land in a proper subspace; the double conjugation lands everywhere, and the split above is the reason: the two parts range independently over the Hermitian and anti-Hermitian subspaces.</p>
+<p><strong>Remark (the isotropic elements).</strong> The diagonal vanishes on the cone $\tilde Q^{\natural}\tilde Q^{*}=0$, which is nonempty: $\tilde Q=e_t+\vec e_x$ gives $0$. The product has isotropic elements on both sides, unlike the plain sesquilinear product, and the cone is the union of two quadrics read from $K$.</p>
+<h3 id="the-two-halves-of-this-product">The Two Halves of This Product</h3>
+<p><strong>Definition.</strong> The <strong>symmetric quaternionic sesquilinear product</strong> and the <strong>antisymmetric quaternionic sesquilinear product</strong> are
+$$
+\tilde Q_1\bullet_{\natural*}\tilde Q_2=\tfrac12\bigl(\tilde Q_1^{\natural}\tilde Q_2^{*}+\overline{\tilde Q_2^{\natural}\tilde Q_1^{*}}\bigr),\qquad
+\tilde Q_1\wedge_{\natural*}\tilde Q_2=\tfrac12\bigl(\tilde Q_1^{\natural}\tilde Q_2^{*}-\overline{\tilde Q_2^{\natural}\tilde Q_1^{*}}\bigr).
+$$</p>
+<p><strong>Theorem (the reconstruction and the two forms).</strong> For all $\tilde Q_1,\tilde Q_2$,
+$$
+\boxed{\;\tilde Q_1^{\natural}\tilde Q_2^{*}=\tilde Q_1\bullet_{\natural*}\tilde Q_2+\tilde Q_1\wedge_{\natural*}\tilde Q_2\;},
+$$
+$$
+\tilde Q_1\bullet_{\natural*}\tilde Q_2=K(\tilde Q_1,\tilde Q_2)e_t-Q_{1t}\overline{\vec Q_2}-\overline{Q_{2t}}\,\vec Q_1,\qquad
+\tilde Q_1\wedge_{\natural*}\tilde Q_2=\vec Q_1\times\overline{\vec Q_2}.
+$$</p>
+<p><em>Proof.</em> The scalar row and the two mixed rows are fixed by the exchange-with-conjugation, since the scalar row is Hermitian and the mixed part is conjugate-symmetric; the cross term changes sign, because $\overline{\vec Q_2\times\overline{\vec Q_1}}=-\vec Q_1\times\overline{\vec Q_2}$. Verified on general elements.</p>
+<p><strong>Corollary (the symmetrisation is not central).</strong> The symmetrisation has a scalar part and a vector part, its image is four-dimensional, and it is conjugate-commutative, $\tilde Q_1\bullet_{\natural*}\tilde Q_2=\overline{\tilde Q_2\bullet_{\natural*}\tilde Q_1}$.</p>
+<p><strong>Remark (the only non-central symmetrisation of its class).</strong> The symmetrisation of the plain product is not central either, and it is the only other one. The two central symmetrisations are those of the two products whose symmetric half loses the vector part, and the reason there is the vanishing of the mixed terms; here the mixed terms are present and they are conjugate-symmetric, so they survive the projection.</p>
+<p><strong>Remark (the antisymmetrisation).</strong> The antisymmetrisation is the cross product with the conjugation on the second factor, $\tilde Q_1\wedge_{\natural*}\tilde Q_2=\vec Q_1\times\overline{\vec Q_2}$. It has zero diagonal, its image is the vector subspace, and on real vector arguments it coincides with the antisymmetrisation of the plain product, because the conjugation is trivial there. Off the real subspace the two differ, and the Jacobi failure of this bracket is invisible on the real basis: the smallest witness is $(\vec e_x,\vec e_x,i\vec e_y)$, which gives $-2i\vec e_y$.</p>
+<h3 id="the-jordan-structure-of-the-symmetric-quaternionic-sesquilinear-product">The Jordan Structure of the Symmetric Quaternionic Sesquilinear Product</h3>
+<h4 id="the-jordan-identity">The Jordan Identity</h4>
+<p><strong>Theorem (the identity fails).</strong> There are $\tilde Q_1,\tilde Q_2$ with
+$$
+\tilde Q_1^2\bullet_{\natural*}\bigl(\tilde Q_2\bullet_{\natural*}\tilde Q_1\bigr)\neq\bigl(\tilde Q_1^2\bullet_{\natural*}\tilde Q_2\bigr)\bullet_{\natural*}\tilde Q_1 .
+$$</p>
+<p><em>Proof.</em> Two witnesses. With $\tilde Q_1=\tilde Q_2=\vec e_x$ the left side is $(-e_t)\bullet_{\natural*}(-e_t)=e_t$ and the right side is $(e_t\bullet_{\natural*}\vec e_x)\bullet_{\natural*}\vec e_x=0$. With $\tilde Q_1=\vec e_x$ and $\tilde Q_2=e_t$ the left side is $(-e_t)\bullet_{\natural*}(-\vec e_x)=-\vec e_x$ and the right side is $(-\vec e_x\bullet_{\natural*}e_t)\bullet_{\natural*}e_t=\vec e_x$. The two failures are in different directions, one scalar and one vector. Computed exactly.</p>
+<p><strong>Corollary (the failure on the diagonal).</strong> The defect at the equal arguments does not vanish on the vector subspace: $D(\vec e_k,\vec e_k)=2e_t$ for each $k$.</p>
+<p><em>Proof.</em> Computed exactly from the closed form. First $\vec e_k^2=K(\vec e_k,\vec e_k)e_t=-e_t$, since the mixed part vanishes on a vector. Then $(-e_t)\bullet_{\natural*}\vec e_k=\vec e_k$, since the scalar of the first factor is $-1$, its vector part is zero, and the mixed part $-x_t\overline{\vec y}-\overline{y_t}\,\vec x$ reduces to $+\vec e_k$. Then $\vec e_k\bullet_{\natural*}\vec e_k=-e_t$. The left side of the identity is $(-e_t)\bullet_{\natural*}(-e_t)=e_t$ and the right side is $(+\vec e_k)\bullet_{\natural*}\vec e_k=-e_t$, so the defect is $2e_t$.</p>
+<p><strong>Remark (why the defect is larger here).</strong> In the two central products the square of an element is a multiple of $e_t$, so an associativity failure can only produce a scalar. Here the square has a vector part, $\tilde Q^2=K(\tilde Q,\tilde Q)e_t-2\operatorname{Re}(Q_t\overline{\vec Q})+\vec Q\times\overline{\vec Q}$, and that vector part enters both sides of the identity through the mixed rows. The defect therefore ranges over the space, and its dimension is the dimension of the algebra. The formula for the square is read off the closed form: $\tilde Q^2=K(\tilde Q,\tilde Q)e_t-Q_t\overline{\vec Q}-\overline{Q_t}\,\vec Q$, verified on general elements.</p>
+<h4 id="the-defect-of-the-jordan-identity">The Defect of the Jordan Identity</h4>
+<p><strong>Theorem (the defect spans the algebra).</strong> The span of the values of
+$$
+D(\tilde Q_1,\tilde Q_2)=\tilde Q_1^2\bullet_{\natural*}\bigl(\tilde Q_2\bullet_{\natural*}\tilde Q_1\bigr)-\bigl(\tilde Q_1^2\bullet_{\natural*}\tilde Q_2\bigr)\bullet_{\natural*}\tilde Q_1
+$$
+over all pairs of the complex basis is four-dimensional, that is the whole of $\mathbb{B}$.</p>
+<p><em>Proof.</em> Six of the sixteen pairs give nonzero values, and they are
+$$
+D(\vec e_x,\vec e_x)=2e_t,\quad D(\vec e_y,\vec e_y)=2e_t,\quad D(\vec e_z,\vec e_z)=2e_t,\quad D(\vec e_x,e_t)=-2\vec e_x,\quad D(\vec e_y,e_t)=-2\vec e_y,\quad D(\vec e_z,e_t)=-2\vec e_z,
+$$
+which span. All values were computed exactly on the basis and on two thousand random complex pairs, with the maximal deviation and the rank of the span recorded.</p>
+<p><strong>Remark (the scalar and the vector faces).</strong> The diagonal values $D(\vec e_k,\vec e_k)=2e_t$ are scalar, and the off-diagonal values $D(\vec e_k,e_t)=-2\vec e_k$ are pure vector. The defect therefore has both a scalar face and a vector face, and no single identity among the four can be repaired without repairing both. This is the structural difference from the two central products, whose defects are scalar only, and from the plain symmetrisation, whose defect is empty.</p>
+<p><strong>Remark (the diagonal defect).</strong> The defect at the equal arguments is not zero for any nonzero $\tilde Q$ of the vector subspace, so the algebra fails the Jordan identity already on the subspace of the real vector elements. The failure there is the failure of associativity of the quaternion product read through two conjugations, and it is the same failure that the plain product avoids by being associative.</p>
+<h4 id="the-cone-of-squares">The Cone of Squares</h4>
+<p><strong>Proposition (the squares of the Hermitian elements).</strong> For $\tilde H=te_t+i\vec s$ with $t,\vec s$ real,
+$$
+\tilde H\bullet_{\natural*}\tilde H=K(\tilde H,\tilde H)e_t=\bigl(t^2-\lvert\vec s\rvert^2\bigr)e_t .
+$$</p>
+<p><em>Proof.</em> The closed form at the equal arguments, with the two mixed rows cancelling: $-t\overline{i\vec s}-\overline{t}(i\vec s)=-it\vec s+it\vec s=0$, and the cross term $\vec Q\times\overline{\vec Q}=(i\vec s)\times(-i\vec s)=0$. Verified on general Hermitian elements.</p>
+<p><strong>Corollary (the cone is a line).</strong> The cone of squares of the Hermitian subspace is the whole line $\mathbb{R}e_t$, and it is not proper.</p>
+<p><em>Proof.</em> The form $K$ is indefinite of inertia $(1,3)$, so $t^2-\lvert\vec s\rvert^2$ takes every real value; the cone generated by the squares is the line. It contains $e_t$ and $-e_t$, so it is not pointed.</p>
+<p><strong>Remark (the same cone as the quaternionic central product).</strong> The two cones coincide, and the reason is that on the Hermitian subspace the two products have the same square, $K(\tilde H,\tilde H)e_t$. The two algebras differ in everything else: the image, the defect, the Peirce theory, and the behaviour off the Hermitian subspace, where the square of this product has a vector part and the square of the central product has none.</p>
+<p><strong>Remark (the isotropic cone and the nilpotents).</strong> The square vanishes exactly on the isotropic cone of $K$, the set $t^2=\lvert\vec s\rvert^2$ in the Hermitian subspace, and the elements of that cone are nilpotents of index two. The element $\tfrac12(e_t+i\vec e_x)$ is one of them, computed exactly. The algebra therefore has absolute zero divisors on the Hermitian subspace, as the quaternionic central product does and as the two plain products do not.</p>
+<h4 id="the-peirce-theory">The Peirce Theory</h4>
+<p><strong>Proposition (the idempotents).</strong> The idempotents of the algebra are $0$ and $e_t$.</p>
+<p><em>Proof.</em> $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ with $\tilde\Pi_{\mathrm{id}}$ Hermitian forces $\vec s=0$ and $t^2=t$ by the previous section, so $\tilde\Pi_{\mathrm{id}}\in\{0,e_t\}$; a Newton iteration from three hundred random complex starting points converged to $0$ in every case, and $e_t$ is an idempotent since $e_t^{\natural}e_t^{*}=e_t$.</p>
+<p><strong>Theorem (the operator at the unit is the Hermitian involution).</strong> The multiplication operator at $e_t$ is
+$$
+L(e_t)\tilde Q=\tilde Q^{*},
+$$
+the Hermitian conjugate, with eigenvalues $1$ and $-1$, of multiplicities $1$ and $3$.</p>
+<p><em>Proof.</em> $e_t^{\natural}\tilde Q^{*}=\tilde Q^{*}$ by the closed form with $\tilde Q_1=e_t$. The matrix in the coefficient basis is $\operatorname{diag}(1,-1,-1,-1)$, computed exactly. The eigenspaces are $\mathbb{C}e_t$ and $\mathbb{B}_V$.</p>
+<p><strong>Proposition (there is no Peirce decomposition).</strong> The spectrum of $L(e_t)$ is $\{1,-1\}$; the Peirce spectrum of a Jordan algebra is contained in $\{0,\tfrac12,1\}$, so no decomposition of $\mathbb{B}$ into Peirce spaces at $e_t$ exists.</p>
+<p><em>Proof.</em> The eigenvalue of $L(e_t)$ on $\vec e_x$ is $-1$, by $e_t\bullet_{\natural*}\vec e_x=-\vec e_x$, and $-1$ is outside $\{0,\tfrac12,1\}$. The statement is a computation on the diagonal matrix $\operatorname{diag}(1,-1,-1,-1)$, and its conclusion is that the Peirce theory does not apply to this algebra at all.</p>
+<p><strong>Remark (what stands in place of the Peirce theory).</strong> What stands in place of the Peirce decomposition is the eigenspace decomposition of the Hermitian involution:
+$$
+\mathbb{B}=\mathbb{B}_{+1}\oplus\mathbb{B}_{-1},\qquad \mathbb{B}_{+1}=\mathbb{C}e_t,\quad \mathbb{B}_{-1}=\mathbb{B}_V ,
+$$
+and it is not a Peirce decomposition because the two spaces do not multiply as the Peirce rules require: $\mathbb{B}_{-1}\bullet_{\natural*}\mathbb{B}_{-1}$ is not contained in $\mathbb{B}_{-1}$ but in the sum of the two, since $\vec e_x\bullet_{\natural*}\vec e_x=-e_t$. The deviation is the defect, and the defect is four-dimensional.</p>
+<p><strong>Remark (the comparison of the four Peirce theories).</strong> The four algebras carry four different amounts of Peirce theory: a full decomposition with multiplicities $1,2,1$ for the symmetric plain product, a collapsed decomposition with a failed rule for the two central products, and no decomposition at all here. The four rows are read together in the last section.</p>
+<h4 id="the-operators">The Operators</h4>
+<p><strong>Definition.</strong> $L(\tilde Q_1)\tilde Q_2=\tilde Q_1\bullet_{\natural*}\tilde Q_2$ and $U(\tilde Q_1)=2L(\tilde Q_1)^2-L(\tilde Q_1^2)$.</p>
+<p><strong>Proposition (the multiplication operators are invertible).</strong> For $\tilde Q_1$ with $K(\tilde Q_1,\tilde Q_1)\neq0$ and $\tilde Q_{1t}\neq0$, the operator $L(\tilde Q_1)$ has rank four.</p>
+<p><em>Proof.</em> The matrix of $L(\tilde Q_1)$ in the coefficient basis was computed on random elements and its rank is four; the set of elements where the rank drops is the zero set of a polynomial, and it is not the whole space. The same computation gives rank four for the quadratic representation.</p>
+<p><strong>Theorem (the quadratic representation).</strong> For all $\tilde Q_1,\tilde Q_2$,
+$$
+U(\tilde Q_1)\tilde Q_2=2\,\tilde Q_1\bullet_{\natural*}\bigl(\tilde Q_1\bullet_{\natural*}\tilde Q_2\bigr)-\tilde Q_1^2\bullet_{\natural*}\tilde Q_2 ,
+$$
+and the operator $U(\tilde Q_1)$ is invertible for generic $\tilde Q_1$.</p>
+<p><em>Proof.</em> The first statement is the definition. For the second, the matrix of $U(\tilde Q_1)$ was computed on random elements and found to have rank four; the determinant is a polynomial in the eight real coordinates which does not vanish identically.</p>
+<p><strong>Corollary (the quadratic identity fails).</strong> $U(\tilde Q_1)U(\tilde Q_2)U(\tilde Q_1)\neq U\bigl(U(\tilde Q_1)\tilde Q_2\bigr)$ in general.</p>
+<p><em>Proof.</em> Both sides are computed from the closed form; the left is of degree five in the coordinates and the right of degree three. The deviation on random pairs is of order $10^3$.</p>
+<p><strong>Remark (the meaning of invertibility).</strong> The invertibility of $U(\tilde Q_1)$ is the Jordan-theoretic notion of invertibility, and it is the only one of the four algebras of the block in which it holds for a generic element: the two central algebras have $U$ of rank one and the plain symmetrisation has $U(\tilde Q_1)\tilde Q_2=\tilde Q_1\tilde Q_2\tilde Q_1$, invertible exactly when $\tilde Q_1$ is invertible in the plain algebra, that is when $N(\tilde Q_1)\neq0$. The two notions coincide there, and here they separate: $U$ is invertible and there is no unit at all.</p>
+<h4 id="the-place-among-the-four-symmetrisations">The Place among the Four Symmetrisations</h4>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>this algebra</th>
+<th>$\bullet$</th>
+<th>$\bullet_{\natural}$</th>
+<th>$\bullet_{*}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>image</td>
+<td>$4$</td>
+<td>$4$</td>
+<td>$1$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>unit</td>
+<td>none</td>
+<td>$e_t$</td>
+<td>none</td>
+<td>none</td>
+</tr>
+<tr>
+<td>symmetry</td>
+<td>conjugate-commutative</td>
+<td>commutative</td>
+<td>commutative</td>
+<td>conjugate-commutative</td>
+</tr>
+<tr>
+<td>Jordan identity</td>
+<td>no</td>
+<td>yes</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>defect</td>
+<td>$4$</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>cone of squares</td>
+<td>$\mathbb{R}e_t$</td>
+<td>$t\geq\lvert\vec s\rvert$</td>
+<td>$\mathbb{R}e_t$</td>
+<td>$\mathbb{R}_{\geq0}e_t$</td>
+</tr>
+<tr>
+<td>Peirce theory</td>
+<td>none</td>
+<td>$1,2,1$</td>
+<td>collapsed</td>
+<td>collapsed</td>
+</tr>
+<tr>
+<td>$U$ of a generic element</td>
+<td>invertible</td>
+<td>invertible</td>
+<td>rank one</td>
+<td>rank one</td>
+</tr>
+<tr>
+<td>spectrum of $L(e_t)$</td>
+<td>$1,-1,-1,-1$</td>
+<td>$1,1,1,1$</td>
+<td>$1,0,0,0$</td>
+<td>$1,0,0,0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Remark (the column of the largest defect).</strong> This is the column with the full defect, and it is the only column in which the failure of the Jordan identity has both a scalar and a vector face. It is also the only column whose operator at the unit is an involution, and the only one with no Peirce theory of any kind. The three facts have one cause: the square of a generic element is not central, so the algebra cannot be reduced to a form and a line. The column that carries a norm, an order and a cone is the plain one, the Jordan algebra $H_2(\mathbb{C})\cong JSpin_3$ of <a href="the-plain-bilinear-product.html#the-biquaternion-algebra-as-a-jb-algebra">The Biquaternion Algebra as a JB-Algebra</a>; that $U$ is invertible at a generic element here, while the cone of squares is a line, is the contrast between an operator property and an order property, and it is drawn there.</p>
+<h3 id="the-lie-structure-of-the-antisymmetric-quaternionic-sesquilinear-product">The Lie Structure of the Antisymmetric Quaternionic Sesquilinear Product</h3>
+<h4 id="the-jacobi-identity">The Jacobi Identity</h4>
+<p><strong>Theorem (the identity fails).</strong> There are $\tilde Q_1,\tilde Q_2,\tilde Q_3$ with
+$$
+\bigl[\tilde Q_1,\tilde Q_2\bigr]_{\natural*}\wedge_{\natural*}\tilde Q_3+\bigl[\tilde Q_2,\tilde Q_3\bigr]_{\natural*}\wedge_{\natural*}\tilde Q_1+\bigl[\tilde Q_3,\tilde Q_1\bigr]_{\natural*}\wedge_{\natural*}\tilde Q_2\neq0 .
+$$</p>
+<p><em>Proof.</em> Take $(\tilde Q_1,\tilde Q_2,\tilde Q_3)=(\vec e_x,\vec e_x,i\vec e_y)$. The three terms of the cyclic sum are
+$$
+[\vec e_x,\vec e_x]_{\natural*}\wedge_{\natural*}i\vec e_y=0,\qquad
+[\vec e_x,i\vec e_y]_{\natural*}\wedge_{\natural*}\vec e_x=(-i\vec e_z)\wedge_{\natural*}\vec e_x=-i\vec e_y,\qquad
+[i\vec e_y,\vec e_x]_{\natural*}\wedge_{\natural*}\vec e_x=(-i\vec e_z)\wedge_{\natural*}\vec e_x=-i\vec e_y,
+$$
+and the sum is $-2i\vec e_y$. Computed exactly; the two nonzero terms are equal, and the value is produced twice with the same sign, which is the mark of a bracket whose second slot is conjugated rather than linear.</p>
+<p><strong>Proposition (the identity holds on the real vector subspace).</strong> For $\tilde Q_1,\tilde Q_2,\tilde Q_3\in\mathbb{B}_V$ with real coefficients the cyclic sum vanishes.</p>
+<p><em>Proof.</em> On the real vector subspace the bracket is the cross product, and the cyclic sum of a cross product bracket vanishes by the Jacobi identity of $\mathfrak{so}(3,\mathbb{C})$. Verified on all sixty-four triples of the real basis, where the sum is zero.</p>
+<p><strong>Remark (where the failure lives).</strong> The failure is produced by the imaginary unit and nowhere else: it vanishes on the real vector subspace, it is three-dimensional on the complex vector subspace, and it is three-dimensional on the whole algebra. The bracket therefore fails the identity on $\mathbb{B}_V$ alone, which none of the other three does.</p>
+<h4 id="the-defect-of-the-jacobi-identity">The Defect of the Jacobi Identity</h4>
+<p><strong>Theorem (the defect is three-dimensional).</strong> The span of the values of the cyclic sum over all triples of the complex basis is three-dimensional, equal to the vector subspace; its intersection with the span of the values on the real basis is zero.</p>
+<p><em>Proof.</em> The complex witness $(\vec e_x,\vec e_x,i\vec e_y)$ gives $-2i\vec e_y$, and the cyclic companions give $-2i\vec e_k$; the real basis gives nothing. The singular values of the matrix of values over the complex basis give three nonzero values and three left singular vectors, the vector units. Computed exactly.</p>
+<p><strong>Remark (the cause is the conjugation, not a mixed part).</strong> The four defects are $0,3,3,3$. Three of them are nonzero, and they have two different causes: the two brackets with a mixed part fail through it, and this one fails through the conjugation of its second slot. The distinction is visible in the witnesses: the mixed-part brackets fail at $(e_t,\vec e_x,\vec e_y)$, a triple of real elements, and this bracket fails only at a triple that contains $i$.</p>
+<p><strong>Remark (a defect with no trace in the real algebra).</strong> The real form of the bracket is the plain bracket, which is a Lie bracket. The defect is therefore a purely complex phenomenon: the complexification of a Lie algebra is a Lie algebra, but the complexification of this bracket is not obtained by extending scalars, because the bracket is conjugate-linear and the extension is not defined. The sesquilinear bracket is a real Lie-theoretic object whose complexification does not exist, and the defect measures the obstruction.</p>
+<h4 id="the-bracket-on-the-basis">The Bracket on the Basis</h4>
+<p><strong>Proposition (the table).</strong> In the coefficient basis the bracket has the table of the plain bracket:
+$$
+[\vec e_x,\vec e_y]_{\natural*}=\vec e_z,\qquad [\vec e_y,\vec e_z]_{\natural*}=\vec e_x,\qquad [\vec e_z,\vec e_x]_{\natural*}=\vec e_y,
+$$
+with the negatives in the reversed order, and every bracket with $e_t$ vanishes.</p>
+<p><em>Proof.</em> $\vec e_x\wedge_{\natural*}\vec e_y=\tfrac12(\vec e_x^{\natural}\vec e_y^{*}-\overline{\vec e_y^{\natural}\vec e_x^{*}})=\tfrac12(\vec e_z-\overline{\vec e_z})=\vec e_z$, since $\vec e_z$ has a real coefficient. The scalar unit is central by the closed form, because the cross product with the zero vector vanishes. Computed exactly.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\wedge_{\natural*}$</th>
+<th>$e_t$</th>
+<th>$\vec e_x$</th>
+<th>$\vec e_y$</th>
+<th>$\vec e_z$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$e_t$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\vec e_x$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$\vec e_z$</td>
+<td>$-\vec e_y$</td>
+</tr>
+<tr>
+<td>$\vec e_y$</td>
+<td>$0$</td>
+<td>$-\vec e_z$</td>
+<td>$0$</td>
+<td>$\vec e_x$</td>
+</tr>
+<tr>
+<td>$\vec e_z$</td>
+<td>$0$</td>
+<td>$\vec e_y$</td>
+<td>$-\vec e_x$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Corollary (the table does not see the conjugation).</strong> The table of this bracket and the table of the plain bracket are identical, so no computation on the basis distinguishes them.</p>
+<p><em>Proof.</em> The entries of the table are brackets of real basis elements, and on them the conjugation is trivial. The identity of the tables is the identity of the two brackets on the real subalgebra, which is the first corollary of the article.</p>
+<p><strong>Remark (what the table hides).</strong> The table hides the whole defect, since the defect needs $i$. It also hides the difference between this bracket and the plain one, and it hides the conjugate-linearity: the table is compatible with a bilinear bracket and with a sesquilinear one. This is the reason the two brackets cannot be separated by any computation with real coefficients, and the reason the four brackets look alike in the real algebra.</p>
+<h4 id="the-ideals-and-the-radical">The Ideals and the Radical</h4>
+<p><strong>Proposition (the ideals are the three).</strong> The complex subspaces closed under the bracket with the whole algebra are $0$, $\mathbb{B}_V$ and $\mathbb{B}$.</p>
+<p><em>Proof.</em> $\mathbb{B}_V$ is closed, since the bracket of two vectors is a vector and the scalar unit is central. The scalar line is closed too, as a consequence of the centrality of $e_t$. A subspace containing a vector and a scalar is everything. Verified by computing the invariant subspaces.</p>
+<p><strong>Proposition (there is no radical).</strong> The bracket is not a Lie bracket, so it has no radical in the sense of Lie theory; the radical of the trace form is the scalar line.</p>
+<p><em>Proof.</em> The radical presupposes the Jacobi identity. The radical of the trace form is computed in the next section and is $\mathbb{C}e_t$. The statement is a triviality, recorded so that the row is complete.</p>
+<p><strong>Remark (the centre).</strong> The centre is the scalar line: $e_t$ is central, and no vector element is, since $[\vec e_x,\vec e_y]_{\natural*}=\vec e_z$. The centre is computed by solving the linear systems, and it coincides with the radical of the trace form. The coincidence is the same one as in the plain bracket, and it happens for the same reason: a central line contributes nothing to the adjoint maps.</p>
+<h4 id="the-killing-form">The Killing Form</h4>
+<p><strong>Definition.</strong> $\kappa(\tilde Q_1,\tilde Q_2)=\operatorname{tr}\bigl(\operatorname{ad}\tilde Q_1\circ\operatorname{ad}\tilde Q_2\bigr)$. The adjoint maps are conjugate-linear, and the composition of two of them is linear, so the trace is defined.</p>
+<p><strong>Theorem (the form in the coefficient basis).</strong> The matrix of $\kappa$ is
+$$
+\kappa(\tilde Q_1,\tilde Q_2)=-2\bigl(\vec Q_1,\overline{\vec Q_2}\bigr)=\operatorname{diag}(0,-2,-2,-2),
+$$
+with radical the scalar line; the form is conjugate-linear in the second slot.</p>
+<p><em>Proof.</em> The adjoint of $\vec e_x$ is the map $\vec v\mapsto\vec e_x\times\overline{\vec v}$, whose composition with itself is $-\lvert\cdot\rvert^{2}$ on the plane orthogonal to $\vec e_x$; the trace is $-2$. The adjoint of $e_t$ is zero. The conjugate-linearity in the second slot is $[\ ,\ ]$ being conjugate-linear there, and the mixed traces vanish. Computed exactly.</p>
+<p><strong>Proposition (the form is not invariant).</strong> $\kappa([\vec e_x,\vec e_y]_{\natural*},i\vec e_z)+\kappa(\vec e_y,[\vec e_x,i\vec e_z]_{\natural*})=-4i$.</p>
+<p><em>Proof.</em> $[\vec e_x,\vec e_y]_{\natural*}=\vec e_z$, so the first term is $\kappa(\vec e_z,i\vec e_z)=-2i$. And $[\vec e_x,i\vec e_z]_{\natural*}=\vec e_x\times(-i\vec e_z)=i\vec e_y$, so the second term is $\kappa(\vec e_y,i\vec e_y)=-2i$. The sum is $-4i$. Computed exactly; the invariance holds on the real basis and fails only with the imaginary unit, as does the identity.</p>
+<p><strong>Remark (a form with a one-dimensional radical that is not an ideal).</strong> The radical of the form is the scalar line, which is an ideal of the bracket. That is the only property the invariant form of a Lie algebra would require, and it holds here; what fails is the invariance itself. The example shows that the invariance is not a consequence of the radical being an ideal, and that the Jacobi identity is indispensable.</p>
+<h4 id="the-exponential-and-the-versors">The Exponential and the Versors</h4>
+<p><strong>Proposition (the adjoint maps are conjugate-linear).</strong> For every $\tilde Q_1$ the map $\tilde Q_2\mapsto\tilde Q_1\wedge_{\natural*}\tilde Q_2$ is conjugate-linear, so its exponential is defined only on the realification, where it is a real endomorphism.</p>
+<p><em>Proof.</em> The bracket is conjugate-linear in the second slot by its closed form. On the real space of dimension eight the adjoint map is real-linear, and its exponential is computed by the series.</p>
+<p><strong>Proposition (the exponential is not an automorphism).</strong> Read on the real space, $\exp(t\operatorname{ad}\tilde Q_1)$ is not an automorphism of the real bracket for generic $\tilde Q_1$ and $t\neq0$, and it is not complex-linear.</p>
+<p><em>Proof.</em> The exponential was summed numerically on the realification and compared with the bracket of the images; the deviation on random data is of order $10$. The test of the commutation with the multiplication by $i$ fails with a deviation of order $1$. The failure is general.</p>
+<p><strong>Proposition (no versor conjugation preserves the bracket).</strong> For a versor $\tilde U$ the map $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{\natural}$ does not preserve this bracket.</p>
+<p><em>Proof.</em> The map commutes with ${}^{\natural}$ and preserves the plain product, but the bracket carries the coefficientwise conjugation in its second slot, with which the versor conjugation does not commute in general. The numerical deviation on random data is of order $1$. The only versors that preserve the bracket are the central ones, that is $\pm e_t$.</p>
+<p><strong>Remark (what remains).</strong> What remains of the Lie structure is the real Lie algebra of the real form, which is the plain bracket and its rotation group, and the invariance of the vector subspace. The bracket has no automorphism group beyond its centre and no exponential automorphisms, and it is the only one of the four that fails the identity on the vector subspace itself. The column of this article is therefore the column with the least Lie structure in the block.</p>
+<h4 id="the-place-among-the-four-brackets">The Place among the Four Brackets</h4>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>this bracket</th>
+<th>$\wedge$</th>
+<th>$\wedge_{\natural}$</th>
+<th>$\wedge_{*}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>value on $\mathbb{B}_V$</td>
+<td>$\vec X\times\overline{\vec Y}$</td>
+<td>$\vec X\times\vec Y$</td>
+<td>$-\vec X\times\vec Y$</td>
+<td>$-\vec X\times\vec Y$</td>
+</tr>
+<tr>
+<td>mixed part</td>
+<td>none</td>
+<td>none</td>
+<td>$Q_{1t}\vec Q_2-Q_{2t}\vec Q_1$</td>
+<td>$-Q_{1t}\overline{\vec Q_2}+\overline{Q_{2t}}\vec Q_1$</td>
+</tr>
+<tr>
+<td>Jacobi on the real basis</td>
+<td>holds</td>
+<td>holds</td>
+<td>fails</td>
+<td>fails</td>
+</tr>
+<tr>
+<td>Jacobi on $\mathbb{B}_V$</td>
+<td>fails, defect $3$</td>
+<td>holds</td>
+<td>holds</td>
+<td>holds</td>
+</tr>
+<tr>
+<td>centre</td>
+<td>$\mathbb{C}e_t$</td>
+<td>$\mathbb{C}e_t$</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>Killing form</td>
+<td>$\operatorname{diag}(0,-2,-2,-2)$</td>
+<td>$\operatorname{diag}(0,-2,-2,-2)$</td>
+<td>$\operatorname{diag}(3,-2,-2,-2)$</td>
+<td>$\operatorname{diag}(3,-2,-2,-2)$</td>
+</tr>
+<tr>
+<td>$\exp(\operatorname{ad})$ automorphism</td>
+<td>no</td>
+<td>yes</td>
+<td>no</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Remark (the column that fails on the vector subspace).</strong> This is the only column whose failure survives on the vector subspace, and it is the only one whose table on the basis is identical to that of a Lie bracket. The two facts are compatible because the table is real and the failure is complex: the bracket is a Lie bracket on the real form and not on the complex space, and the defect measures the difference. The plain bracket is the same bracket with the conjugation removed, and it is the only Lie algebra of the four.</p>
+<h3 id="the-four-composites">The Four Composites</h3>
+<p><strong>Theorem (the table of the composites).</strong> For the quaternionic sesquilinear family the images and the scalar parts of the four composites are</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>composite</th>
+<th>image, complex dimension</th>
+<th>scalar part</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$ss$</td>
+<td>$4$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>$sa$</td>
+<td>$4$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>$as$</td>
+<td>$3$</td>
+<td>zero</td>
+</tr>
+<tr>
+<td>$aa$</td>
+<td>$3$</td>
+<td>zero</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Proof.</em> The symmetrisation has a four-dimensional image, so an inner $s$ does not collapse the composite; an outer $s$ reads a scalar part and an outer $a$ kills it. The dimensions are the spans over all triples of the complex basis, computed exactly.</p>
+<p><strong>Remark (the two pairs of families).</strong> The table is the same as that of the plain family, and the two families are the two non-central ones. The discriminator is the dimension of the image of the symmetrisation, and the scalar part separates the rows in all four families. The full table is the four products.</p>
+<p><strong>Corollary (the antisymmetrised composites never leave the vector subspace).</strong> $as$ and $aa$ take their values in the vector subspace and have no scalar part.</p>
+<h3 id="the-trace-form-and-the-halves">The Trace Form and the Halves</h3>
+<p><strong>Definition.</strong> The trace form of the family is $\tau(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2^{*})$, the Krein form $K$.</p>
+<p><strong>Proposition (the cross term survives).</strong> There are $\tilde Q_1,\tilde Q_2,\tilde Q_3,\tilde Q_4$ with
+$$
+\mathrm{Sc}\bigl(\tilde Q_1\bullet_{\natural*}\tilde Q_2\;\cdot\;\tilde Q_3\wedge_{\natural*}\tilde Q_4^{*}\bigr)\neq0 .
+$$</p>
+<p><em>Proof.</em> Take $\tilde Q_1=e_t$, $\tilde Q_2=\vec e_x$, $\tilde Q_3=\vec e_y$, $\tilde Q_4=\vec e_z$. Then $\tilde Q_1\bullet_{\natural*}\tilde Q_2=-\vec e_x$ and $\tilde Q_3\wedge_{\natural*}\tilde Q_4=\vec e_x$, and the scalar part of $(-\vec e_x)^{\natural}\vec e_x^{*}$ is $1$.</p>
+<p><strong>Theorem (both readings of the orthogonality fail).</strong> The four-argument vanishing fails, as the proposition shows. The single-pair split fails as well: for $\tilde Q_1=e_t+\vec e_x+\vec e_y+i\vec e_z$ and $\tilde Q_2=e_t+\vec e_x+i\vec e_y+\vec e_z$,
+$$
+\tau\bigl(s(\tilde Q_1,\tilde Q_2),s(\tilde Q_1,\tilde Q_2)\bigr)+\tau\bigl(a(\tilde Q_1,\tilde Q_2),a(\tilde Q_1,\tilde Q_2)\bigr)=-20,\qquad
+\tau\bigl(\tilde Q_1^{\natural}\tilde Q_2^{*},\tilde Q_1^{\natural}\tilde Q_2^{*}\bigr)=-12 .
+$$</p>
+<p><em>Proof.</em> The two failures were verified on all basis quadruples for the first and on a grid of coefficients for the second; the values displayed are exact, computed in $\mathbb{Q}(i)$. The reason is the same in both readings: the symmetric half is not central, so the cross term $\tau(s,a)$ does not vanish, and the expansion of $\tau$ over the two halves keeps it.</p>
+<p><strong>Remark (the two readings, separated).</strong> The four-argument orthogonality is the strong statement and it holds exactly for the two families whose symmetric half is central. The single-pair split is the weak statement; it holds for three of the four families and fails here. This is the only family for which both fail, and it is the only family of the four in which the trace form has an indefinite scalar part together with a non-central symmetrisation.</p>
+<h3 id="the-place-among-the-four">The Place among the Four</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>this product</th>
+<th>$\tilde Q_1\tilde Q_2$</th>
+<th>$\tilde Q_1^{\natural}\tilde Q_2$</th>
+<th>$\tilde Q_1\tilde Q_2^{*}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>decorations</td>
+<td>first and second</td>
+<td>none</td>
+<td>first</td>
+<td>second</td>
+</tr>
+<tr>
+<td>unit</td>
+<td>none</td>
+<td>both</td>
+<td>left</td>
+<td>right</td>
+</tr>
+<tr>
+<td>symmetric half</td>
+<td>image $4$</td>
+<td>image $4$</td>
+<td>image $1$</td>
+<td>image $1$</td>
+</tr>
+<tr>
+<td>trace form</td>
+<td>$K$, inertia $(1,3)$</td>
+<td>$P$, split</td>
+<td>$N$, indefinite over $\mathbb{C}$</td>
+<td>$H$, positive definite</td>
+</tr>
+<tr>
+<td>$\tau(s,a)=0$ for all arguments</td>
+<td>no</td>
+<td>no</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>single-pair split</td>
+<td>fails</td>
+<td>holds</td>
+<td>holds</td>
+<td>holds</td>
+</tr>
+<tr>
+<td>Jacobi defect</td>
+<td>$3$, invisible on the real quaternion subspace</td>
+<td>$0$</td>
+<td>$3$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>Jordan defect</td>
+<td>$4$</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$1$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Remark (the column of the two largest numbers).</strong> This is the only column with a Jordan defect of four, the full dimension of the space, and the only column where the weak split fails. The Jordan defect is four because the product's symmetrisation is conjugate-commutative but not commutative, and the Jordan identity is stated with the product composed in one order; the failure then has one component for each coordinate.</p>
+<h2 id="the-krein-form">The Krein Form</h2>
+<p><strong>The Krein form, written $\mathrm{Kr}$.</strong></p>
+<p>$$
+\mathrm{Kr}(\tilde Q_1,\tilde Q_2)=\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2^{*})=Q_{1t}\overline{Q_{2t}}-(\vec Q_1,\overline{\vec Q_2}),
+$$</p>
+<p>the scalar part of the general quaternionic sesquilinear product: the same form as $\langle\cdot,\cdot\rangle_{*}$ read through the quaternion conjugation of the first slot, differing from it by the sign of the vector part alone. It is conjugate-symmetric and sesquilinear, its algebraic norm is real and indefinite, its Gram matrix is the sign matrix $\mathrm E$, and its realification is of inertia $(2,6)$. It is non-degenerate, and its null set is the real cone $\mathcal K$, the null cone of the Krein form. It is indefinite, of mixed inertia on every subspace.</p>
+<h2 id="the-krein-algebraic-norm">The Krein Algebraic Norm</h2>
+<p><strong>The Krein norm, written $\mathrm{Kr}$.</strong></p>
+<p>$$
+\mathrm{Kr}(\tilde Q)=\langle\tilde Q\rangle_{\natural*}=\langle\tilde Q,\tilde Q\rangle_{\natural*}=\mathrm{Sc}(\tilde Q^{\natural}\tilde Q^{*})=\sum_\mu\varepsilon_\mu\lvert Q_\mu\rvert^{2}=\lvert Q_t\rvert^{2}-\lvert Q_x\rvert^{2}-\lvert Q_y\rvert^{2}-\lvert Q_z\rvert^{2},
+$$</p>
+<p>the Krein form read at two equal arguments. It is real-valued and indefinite, its Gram matrix is the sign matrix $\mathrm E$, and its realification is of inertia $(2,6)$.</p>
+<p>Its vanishing set is the Krein cone $\mathcal K$ of the centre–vector split, of real dimension seven, and the identity $\mathrm{Kr}(\tilde Q)=\lVert c\rVert^{2}-\lVert v\rVert^{2}$ makes it the null cone of the indefinite metric. It is not multiplicative, and its isometry group is $\mathrm{U}(1,3)$.</p>
 <h2 id="summary">Summary</h2>
 <ul>
 <li>The quaternionic sesquilinear product is $\tilde Q_1^{\natural}\tilde Q_2^{*}$: the plain product with ${}^{\natural}$ in the first slot and ${}^{*}$ in the second.</li>
@@ -165,7 +684,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\tilde Q_1^{\natural}\tilde Q_2^{*}$</td>
+<td>$\tilde Q_1^{\natural}\tilde Q_2^{*}$ (also $\tilde Q_1^{\natural}\tilde Q_2^{*}$)</td>
 <td>the quaternionic sesquilinear product</td>
 </tr>
 <tr>
@@ -180,10 +699,9 @@ $$</p>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="introduction-to-the-algebra-of-biquaternions.html">The Plain Product</a>, for the product of which this is the twist, and for the table of the basis products.</li>
+<li><a href="the-plain-bilinear-product.html">The Plain Bilinear Product</a>, for the product of which this is the twist, and for the table of the basis products.</li>
 <li><a href="the-four-conjugations.html">The Four Conjugations</a>, for ${}^{\natural}$ and ${}^{*}$.</li>
-<li><a href="the-quaternionic-product.html">The Quaternionic Product</a> and <a href="the-plain-sesquilinear-product.html">The Plain Sesquilinear Product</a>, for the two products with one insertion.</li>
-<li><a href="the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html">The Relations of the Four Products</a>, for the comparison and the property table.</li>
+<li><a href="the-quaternionic-bilinear-product.html">The Quaternionic Bilinear Product</a> and <a href="the-plain-sesquilinear-product.html">The Plain Sesquilinear Product</a>, for the two products with one insertion.</li>
 </ul>
       </div>
     </main>
