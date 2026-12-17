@@ -13,7 +13,7 @@
 2. **Transport moves the choice.** The connection of *The Connection Is a Derivation* moves a register around a loop by the holonomy, and the holonomy acts on registers through Möbius transformations. A register that comes back to itself has been fixed by the holonomy; the phase it carries when it does is the geometric phase of *The Berry Phase and Geometric Phases*. The two articles are statements about the same object seen from two sides.
 3. **A global register is a reduction of the structure group.** A field of registers is a section of the bundle of registers, and sections of an associated bundle $P\times_{G}(G/H)$ are exactly reductions of $P$ to $H$. So "the universe has a qubit at each point" is not a property of $\mathcal{B}$; it is the existence of a reduction of the frame bundle, and the corpus does not assert it.
 
-**What is used and what is new.** The bundle, the connection and the geometric phase are the corpus's. The register reading of a Peirce family is *The Register Is a Peirce Family*. New here: the count $d^{2}-d$, the coincidence at $d=2$ and its failure at $d=4$, the identification of the stabiliser of a register with a Borel subgroup, and the sentence that a global register is a field of null flags.
+**What is used and what is new.** The bundle, the connection and the geometric phase are the corpus's. The register reading of a Peirce family is *Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners*. New here: the count $d^{2}-d$, the coincidence at $d=2$ and its failure at $d=4$, the identification of the stabiliser of a register with a Borel subgroup, and the sentence that a global register is a field of null flags.
 
 **The strongest objection, stated first.** This is differential geometry, not the framework, and every statement is available in any treatment of spinor bundles. True, and the article claims nothing else. Its content is negative and it is worth writing down because the corpus uses it: an article that says "the fibre is one qubit" is correct, and an article that concludes "so the bundle is many qubits" is wrong by a dimension count.
 
@@ -21,7 +21,7 @@
 
 ## The Fibre and Its Registers
 
-**The objects, and their dimensions.** Let $d=2^{n}$, so that one fibre is $\mathbb{B}^{\otimes n}\cong\mathsf M_d(\mathbb{C})$ when $n$ qubits sit over one point. A **register** is a complete family $\{P_1,\dots,P_d\}$ of rank-one idempotents with $\sum_k P_k=e_t$ and $P_kP_l=\delta_{kl}P_k$, as in *The Register Is a Peirce Family*. The unitary group acts transitively on the family, and the stabiliser of one is the torus $\mathrm U(1)^{d}$ of phases, so
+**The objects, and their dimensions.** Let $d=2^{n}$, so that one fibre is $\mathbb{B}^{\otimes n}\cong\mathsf M_d(\mathbb{C})$ when $n$ qubits sit over one point. A **register** is a complete family $\{P_1,\dots,P_d\}$ of rank-one idempotents with $\sum_k P_k=e_t$ and $P_kP_l=\delta_{kl}P_k$, as in *Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners*. The unitary group acts transitively on the family, and the stabiliser of one is the torus $\mathrm U(1)^{d}$ of phases, so
 
 $$
 \mathcal{R}_d \;=\; \mathrm U(d)/\mathrm U(1)^{d},
@@ -97,7 +97,7 @@ $$
 
 **Three consequences, each a sentence.**
 
-1. **The register reading is fibrewise.** *The Register Is a Peirce Family* is a statement about one algebra, and it stays true after the bundle is formed, because the product survives the gluing. What does not survive is a *choice* of family: the bundle carries no preferred one.
+1. **The register reading is fibrewise.** *Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners* is a statement about one algebra, and it stays true after the bundle is formed, because the product survives the gluing. What does not survive is a *choice* of family: the bundle carries no preferred one.
 2. **Composition over a curved base needs sections, not just fibres.** $n$ qubits at a point are $M_{2^{n}}(\mathbb{C})$; a field of $n$ registers is $n$ sections of $\mathcal R$, and their mutual commutation is automatic only in a trivialisation, where the sections are constant. This is the geometric content of "the tensor power is canonical".
 3. **The flat case is the one the corpus computes.** Every many-qubit statement in the corpus is made over a point or over a flat base, where the register can be chosen once and held fixed. That is not a limitation of the algebra; it is the condition under which a register exists.
 
@@ -122,6 +122,6 @@ The article does not compute the characteristic class, does not assert that a re
 - [The Algebra Bundle over a Curved Base](the-algebra-bundle-over-a-curved-base.html). The construction this article bounds.
 - [The Connection Is a Derivation](the-connection-is-a-derivation.html). The connection whose holonomy transports a register.
 - [The Berry Phase and Geometric Phases in Biquaternionic Form](the-berry-phase-and-geometric-phases-in-biquaternionic-form.html). The abelian case of the holonomy criterion.
-- [The Register Is a Peirce Family](../articles_maths/the-register-is-a-peirce-family.html). The fibrewise statement, and the count of families.
-- [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html). Why $n$ qubits at a point are $M_{2^{n}}(\mathbb{C})$.
+- [Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners](../articles_maths/registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html). The fibrewise statement, and the count of families.
+- [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](../articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html). Why $n$ qubits at a point are $M_{2^{n}}(\mathbb{C})$.
 - [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html). The many-qubit statements made over a point.

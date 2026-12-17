@@ -6,7 +6,7 @@
 
 **The order of the article.** The operators and their product law come first; the basis and the independence second. The cone and its dimension follow, then the rank of a product, and the two rulings close the description.
 
-**It assumes** *Operators Acting on Two Sides*, *The Tensor Product of Two Biquaternion Algebras* and *Zero Divisors and Invertibles in the Biquaternion Algebra*. **The row of the elements is** where a product of two elements is read; here the product is read as an operator, and the pair of parameters is read as a tensor.
+**It assumes** *Operators Acting on Two Sides*, *Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts* and *Zero Divisors and Invertibles in the Biquaternion Algebra*. **The row of the elements is** where a product of two elements is read; here the product is read as an operator, and the pair of parameters is read as a tensor.
 
 **The result in one line.** The products fill a proper cone of complex dimension seven whose points have rank four over the invertible pairs of parameters, two over the pairs with one degenerate factor, one over the pairs with two degenerate factors, and zero at the vertex, and whose projective image is the Segre variety of the tensor square.
 
@@ -118,7 +118,7 @@ so the rank is four when both parameters are invertible, two when exactly one of
 ## Further Reading
 
 - [Operators Acting on Two Sides](operators-acting-on-two-sides.html), for the family and its first properties.
-- [The Tensor Product of Two Biquaternion Algebras](the-tensor-product-of-two-biquaternion-algebras.html), for the decomposable tensors behind the cone.
+- [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html), for the decomposable tensors behind the cone.
 - [The Coefficients of a Two-Sided Operator: A Worked Computation](the-coefficients-of-a-two-sided-operator-a-worked-computation.html), for the coordinates of a product.
 - [The Left Ideals and the Image of a Left Multiplication](the-left-ideals-and-the-image-of-a-left-multiplication.html), for the images of the one-sided factors.
 - [The Four Ranks of the Two-Sided Operators](the-four-ranks-of-the-two-sided-operators.html), for the rank stratified over the whole space.

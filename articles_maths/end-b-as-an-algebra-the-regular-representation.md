@@ -6,7 +6,7 @@
 
 **The order of the article.** The space and its trace come first, because every later count uses the trace. The product law of the two-sided operators comes second, and the generation theorem third. The tensor reading follows, then the trace form with its inertia, and the simplicity of the algebra closes the argument.
 
-**It assumes** *Introduction to the Operators of the Biquaternion Algebra*, *Operators Acting on One Side* and *The Tensor Product of Two Biquaternion Algebras*. **The row of the elements is** four-dimensional, and there the operators are the two families alone; here the two families generate a sixteen-dimensional algebra.
+**It assumes** *Introduction to the Operators of the Biquaternion Algebra*, *Operators Acting on One Side* and *Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts*. **The row of the elements is** four-dimensional, and there the operators are the two families alone; here the two families generate a sixteen-dimensional algebra.
 
 **The result in one line.** Every operator on $\mathbb{B}$ is a finite sum of products of a left and a right multiplication, and the assignment $a\otimes b^{\mathrm{op}}\mapsto T_{a,b}$ is an isomorphism of algebras.
 
@@ -159,5 +159,5 @@ $$
 - [Introduction to the Operators of the Biquaternion Algebra](introduction-to-the-operators-of-the-biquaternion-algebra.html), for the operator space and its first properties.
 - [Operators Acting on One Side](operators-acting-on-one-side.html), for the two families and their multiplication laws.
 - [The One-Sided Operators](the-one-sided-operators-of-the-biquaternion-algebra.html), for the intersection of the two families and the nine-dimensional complement.
-- [The Tensor Product of Two Biquaternion Algebras](the-tensor-product-of-two-biquaternion-algebras.html), for the tensor square used in the representation.
+- [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html), for the tensor square used in the representation.
 - [The Enveloping Operator Algebra of the Biquaternion Algebra and the Bi-module Structure](the-enveloping-operator-algebra-of-the-biquaternion-algebra-and-the-bi-module-structure.html), for the isomorphism read as a bi-module statement.

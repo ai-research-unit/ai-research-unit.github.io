@@ -164,7 +164,7 @@ S(\tilde\rho_A)\le \min\{|A|,|A^c|\}\ln2,
 $$
 which grows with the volume of the smaller side, not with the boundary. States saturating the volume bound are the volume-law states built from arbitrary superpositions in the smaller subsystem. Thus the linear-in-boundary bound is a consequence of the assumed cut-factorization (and the finite-dimensional analogue of the gapped area law), not of the biquaternion algebra alone.
 
-**The bound is not a parameter count.** The number of real parameters of a block of $m$ sites in an $n$-site register is $4^{\min(m,n-m)}-1$ times a factor from the discarded side, in the two-factor convention; the entropy bound $|\partial A|\ln2$ counts bits across the boundary and is linear in $n$ for a chain, while the parameter count is exponential in the block size. The two numbers answer different questions: one counts degrees of freedom, the other bounds the information that crosses a cut. This distinction is stated in *The Partial Trace Is a Sum of Corners*, where the parameter count is computed explicitly.
+**The bound is not a parameter count.** The number of real parameters of a block of $m$ sites in an $n$-site register is $4^{\min(m,n-m)}-1$ times a factor from the discarded side, in the two-factor convention; the entropy bound $|\partial A|\ln2$ counts bits across the boundary and is linear in $n$ for a chain, while the parameter count is exponential in the block size. The two numbers answer different questions: one counts degrees of freedom, the other bounds the information that crosses a cut. This distinction is stated in *Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners*, where the parameter count is computed explicitly.
 
 ## Summary of Inequalities
 
@@ -180,6 +180,6 @@ which grows with the volume of the smaller side, not with the boundary. States s
 
 - [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Relative entropy and its monotonicity.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). Concurrence and reduced spectra.
-- [The Partial Trace Is a Sum of Corners](the-partial-trace-of-a-multi-qubit-register.html). The reduction and the parameter count.
+- [Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners](registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html). The reduction and the parameter count.
 - [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html). Data processing in channel form.
 - [Shearer's Inequality and the Entropy Method](shearers-inequality-and-the-entropy-method.html). Another entropy inequality, in the classical setting.

@@ -338,7 +338,7 @@ Here $\theta_{\mathrm{pha}}$ is the phase of the polar form: it is the argument 
 
 The second case the framework supports explicitly is $1\otimes1$, where each factor is itself a composite of two fundamental modules. The coupled states therefore live in the four-fold tensor power of the spinor module, on which $\mathbb{B}^{\otimes4}$ acts; equivalently, in the tensor product of the two symmetric squares of the two-qubit subalgebras. The coupled module vectors in the product basis $e_{m_1}\otimes e_{m_2}$, $m_a\in\{1,0,-1\}$, are (with $e_m$ the one-factor spin-$1$ weight vector)
 
-*Reading of the symbol.* $\mathbb{B}^{\otimes4}$ is the tensor power over $\mathbb{C}$, isomorphic to $M_{16}(\mathbb{C})$ on $S^{\otimes4}=\mathbb{C}^{16}$; the reading of the register is fixed in [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html).
+*Reading of the symbol.* $\mathbb{B}^{\otimes4}$ is the tensor power over $\mathbb{C}$, isomorphic to $M_{16}(\mathbb{C})$ on $S^{\otimes4}=\mathbb{C}^{16}$; the reading of the register is fixed in [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](../articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html).
 
 $$
 e_{2,2}=e_1\otimes e_1 ,

@@ -195,7 +195,7 @@ H_{\mathrm{modular},A}=-\log\tilde{Ϛ}_{\Psi,A}\in\mathbb{B}_{\Psi}^{\otimes n_A
 $$
 an informational-sector element of the subsystem's algebra, obtained from the biquaternion logarithm of the reduced state. The first law for the reduced state, $\delta S_A=\delta\langle H_{\mathrm{modular},A}\rangle-S(\tilde{Ϛ}_{\Psi,A}\|\tilde{Ϛ}_{\Psi,A,0})$, is then the statement that the subsystem's entropy and its entanglement energy move together at first order — the local form of the law that the applications in the next section use.
 
-*Reading of the symbol.* $\mathbb{B}^{\otimes n}$ is the tensor power over $\mathbb{C}$, isomorphic to $M_{2^{n}}(\mathbb{C})$ on $S^{\otimes n}=\mathbb{C}^{2^{n}}$; the reading of the register is fixed in [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html).
+*Reading of the symbol.* $\mathbb{B}^{\otimes n}$ is the tensor power over $\mathbb{C}$, isomorphic to $M_{2^{n}}(\mathbb{C})$ on $S^{\otimes n}=\mathbb{C}^{2^{n}}$; the reading of the register is fixed in [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](../articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html).
 
 The finite framework cannot supply the field-theoretic entanglement Hamiltonian of a region: the local algebra is type III, its reduced state does not exist as a density matrix, and $H_{\mathrm{modular},A}$ is a formal operator affiliated with the algebra rather than an element of it. What the framework supplies is the exact finite model, in which the entanglement Hamiltonian is an element and the first law is an identity.
 

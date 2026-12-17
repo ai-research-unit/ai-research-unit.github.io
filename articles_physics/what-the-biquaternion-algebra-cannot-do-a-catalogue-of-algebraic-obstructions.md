@@ -203,7 +203,7 @@ and the dimension of the tensor square is the product of the two dimensions.
 
 **Remedy.** Pass to tensor powers $\mathbb{B}^{\otimes n}$ or to the tensor powers of the space the algebra acts on; the resulting state spaces are the higher-dimensional generalisations of the Bloch ball, not products of copies of it.
 
-*Reading of the symbol.* $\mathbb{B}^{\otimes n}$ is the tensor power over $\mathbb{C}$, isomorphic to $M_{2^{n}}(\mathbb{C})$ on $S^{\otimes n}=\mathbb{C}^{2^{n}}$ (see [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html)); the generalisations are of the state space of $M_{2^{n}}$, not of the biquaternion algebra.
+*Reading of the symbol.* $\mathbb{B}^{\otimes n}$ is the tensor power over $\mathbb{C}$, isomorphic to $M_{2^{n}}(\mathbb{C})$ on $S^{\otimes n}=\mathbb{C}^{2^{n}}$ (see [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](../articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html)); the generalisations are of the state space of $M_{2^{n}}$, not of the biquaternion algebra.
 
 ### O14. The norm-preserving unit is forced into the centre
 

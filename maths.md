@@ -6638,19 +6638,6 @@
 <a href="articles_maths/the-square-roots-of-a-general-element-in-the-biquaternion-algebra.html">The Square Roots of a General Element in the Biquaternion Algebra</a>
 <!-- This article solves the square-root problem in the biquaternion algebra $\mathbb{B}$: given $\tilde Q\in\mathbb{B}$, find every $\tilde{Ζ}\in\mathbb{B}$ with The method needs no Clifford algebra, no norm and no form. It is the same vector–scalar split that solves the three central cases $\tilde{Ζ}^2=-1,0,+1$ in *The Square Roots of One and the Idempotents of the Biquaternion Algebra* and *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*, carried one step further:… -->
 
-<a href="articles_maths/the-tensor-product-of-two-biquaternion-algebras.html">The Tensor Product of Two Biquaternion Algebras</a>
-<!-- The tensor product of two copies of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is not a biquaternion algebra, and there are two tensor products to compute. This article computes both: the complex one, $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$, of complex dimension sixteen, and the real one, $\mathbb{B}\otimes_{\mathbb{R}}\mathbb{B}\cong M_4(\mathbb{C})\oplus M_4(\mathbb{C})$, of real dimension sixty-four. -->
-
-<a href="articles_maths/the-index-is-the-tensor-factor.html">The Index Is the Tensor Factor</a>
-<!-- A subsystem of a register is a factor of a tensor decomposition of its state space, and the number of two-level factors is the number of factors. The algebra alone does not fix that number. What fixes it is the pair of spaces -->
-
-<a href="articles_maths/the-register-is-a-peirce-family.html">The Register Is a Peirce Family</a>
-<!-- the complete family $\{P_k\}$ with $d=2^n$ values, $d^2$ lines and the rule $A_{kl}A_{mn}\subseteq\delta_{lm}A_{kn}$; the coarse idempotents $\Pi_b$ of rank $d/2$ and the recursion $M_{2^n}=M_2\otimes\cdots\otimes M_2$ as a maximal chain of coarse splits; the $(2d-3)!!$ binary arrangements, $1$, $15$, $135135$ at $d=2,4,8$; the frame group $t_kt_l^{-1}$ of dimension $d-1$, the local subgroup $n-1$ and the non-local remainder $d-n$; the Hermitian case with $d(d-1)/2$ off-diagonal parameters; the warning that value, line and subsystem are three different objects. -->
-
-<a href="articles_maths/the-partial-trace-of-a-multi-qubit-register.html">The Partial Trace Is a Sum of Corners: What a Multi-Factor Reduction Discards</a>
-<!-- the reduction as $\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$ over one family; the discarded count $d_A^{2}(d_B^{2}-1)$, twelve at two factors; the permutation and unitary invariances of the sum, and why they are the blindness of the sector; the first family not summed. -->
-
-
 #### Matrix Representations
 
 <a href="articles_maths/families-of-matrix-representations.html">Families of Matrix Representations</a>
@@ -7321,7 +7308,14 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 ###### The Survey
 
 <a href="articles_maths/the-spin-content-of-the-biquaternion-operators.html">The Spin Content of the Biquaternion Operators: Spin $\tfrac32$ on the Module and $0,1,2,3$ on the Algebra</a>
-<!-- The subject. This article puts the whole operator row in one place: the space of complex dimension sixteen, its slot $\tfrac32$, its four carriers of dimensions seven, five, three and one, the weights, the Casimir eigenvalues and their multiplicities, the reality type of each carrier, the two readings, the table of the row against the row of the elements, and the two open ends. -->
+
+#### Tensor Products, Registers and Partial Trace
+
+<a href="articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html">Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts</a>
+<!-- the tensor products over $\mathbb{C}$ and $\mathbb{R}$, the total and partial star, the central involution and the corner collapse; the $n$-fold power $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$ on $S^{\otimes n}=\mathbb{C}^{2^n}$, the degree table, the index cut and the count of bipartitions, and why the tensor decomposition is data and not a consequence of the isomorphism type. -->
+
+<a href="articles_maths/registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html">Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners</a>
+<!-- the complete family $\{P_k\}$ with $d=2^n$ values, $d^2$ lines and the rule $A_{kl}A_{mn}\subseteq\delta_{lm}A_{kn}$; the coarse idempotents $\Pi_b$ of rank $d/2$ and the recursion $M_{2^n}=M_2\otimes\cdots\otimes M_2$ as a maximal chain of coarse splits; the $d!/2^{n}$ ordered tensor decompositions compatible with the family; the frame group of dimension $d-1$, the local subgroup $n$ and the non-local remainder $d-1-n$; the Hermitian case; the partial trace as $\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$ over one family, the discarded count $d_A^2(d_B^2-1)$, the invariances of the sum, and the first family not summed. -->
 
 ### Topology
 

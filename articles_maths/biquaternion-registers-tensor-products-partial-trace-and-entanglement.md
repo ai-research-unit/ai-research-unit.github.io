@@ -4,11 +4,11 @@
 
 Two biquaternion systems compose over the complex scalars, not as another biquaternion algebra. This article fixes the register algebra, the auxiliary module on which its matrix image acts, the four Bell idempotents and the sign condition that selects them, the partial trace, and the pure-state entanglement measures. States are elements of the Hermitian slice of the register algebra; module vectors are used only as auxiliary amplitude representatives. It is the algebraic source of the two-factor calculations used in the later articles on entropy inequalities, protocols and channels.
 
-The convention is that of *The Tensor Product of Two Biquaternion Algebras*. The complex tensor product is written
+The convention is that of *Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts*. The complex tensor product is written
 $$
 \mathbb B^{\otimes_{\mathbb C}2}=\mathbb B\otimes_{\mathbb C}\mathbb B\cong M_4(\mathbb C),
 $$
-with complex dimension sixteen and real dimension thirty-two. The article *The Partial Trace Is a Sum of Corners* supplies the corner form of the reduction, and *The Three Forms on the Square* supplies the concurrence.
+with complex dimension sixteen and real dimension thirty-two. The article *Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners* supplies the corner form of the reduction, and *The Three Forms on the Square* supplies the concurrence.
 
 ## The Register Algebra and Its Module
 
@@ -145,7 +145,7 @@ The reduction sums the diagonal corner coefficients in the second index and forg
 $$
 \operatorname{Tr}_B(\tilde\rho)=\sum_{k,m}\Bigl(\sum_l\rho_{kl,ml}\Bigr)\,\widetilde E_{km}.
 $$
-Equivalently, the pinch $\sum_l(e_t\otimes\widetilde\Pi_{\mathrm{id},l})\tilde\rho(e_t\otimes\widetilde\Pi_{\mathrm{id},l})$ retains the diagonal second-index corners on the tensor square; applying $2\,\mathrm{Sc}$ to the second factor then gives the reduction in the first factor. This is the finite-dimensional form of *The Partial Trace Is a Sum of Corners*.
+Equivalently, the pinch $\sum_l(e_t\otimes\widetilde\Pi_{\mathrm{id},l})\tilde\rho(e_t\otimes\widetilde\Pi_{\mathrm{id},l})$ retains the diagonal second-index corners on the tensor square; applying $2\,\mathrm{Sc}$ to the second factor then gives the reduction in the first factor. This is the finite-dimensional form of *Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners*.
 
 ## Pure States, Concurrence and Entanglement Entropy
 
@@ -192,8 +192,8 @@ The mutual information is therefore twice the entropic entanglement.
 
 ## Further Reading
 
-- [The Tensor Product of Two Biquaternion Algebras](the-tensor-product-of-two-biquaternion-algebras.html). The algebra, the stars, the corners and the central involution.
-- [The Partial Trace Is a Sum of Corners](the-partial-trace-of-a-multi-qubit-register.html). The reduction and its blindness.
+- [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html). The algebra, the stars, the corners and the central involution.
+- [Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners](registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html). The reduction and its blindness.
 - [The Three Forms on the Square](the-three-forms-on-the-square-of-two-qubits.html). Concurrence and the alternating form.
 - [Biquaternion Information Theory: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). Entropy and relative entropy for the reductions.
 - [Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound](biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html). The inequalities that use the mutual information defined here.

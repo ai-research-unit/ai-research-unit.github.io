@@ -17,7 +17,7 @@ $$
 \mathbb{B}_{1}\otimes_{\mathbb{C}}\cdots\otimes_{\mathbb{C}}\mathbb{B}_{N}\cong M_{2^{N}}(\mathbb{C}),
 $$
 
-of complex dimension $4^{N}$. The proof is the matrix tensor-product rule applied $N-1$ times, as in [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html).
+of complex dimension $4^{N}$. The proof is the matrix tensor-product rule applied $N-1$ times, as in [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](../articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html).
 
 **The real algebra.** The tensor product over $\mathbb{R}$ has real dimension $8^{N}$ and complexifies to the algebra above:
 
@@ -61,7 +61,7 @@ with $i_{j}$ the central $i$ at site $j$. Each satisfies $i_{S}^{2}=(-1)^{|S|}$,
 
 **The reading.** A central idempotent splits the algebra into a direct sum of two-sided ideals, and a two-sided ideal is a superselection sector. The centre of the chain algebra therefore supplies $N-1$ independent bits of superselection data, not one. At $N=2$ that is the single bit of [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html); at $N$ sites it is a register of its own, and it is not the qubit register. One bit per pair of sites, structurally, is the count.
 
-**The distinguished element.** At $N=2$ the two minimal central idempotents are $\tfrac12(1\pm J)$ with $J=i\otimes i$, and they split $\mathbb{B}\otimes_{\mathbb{R}}\mathbb{B}\cong M_{4}(\mathbb{C})\oplus M_{4}(\mathbb{C})$ into its two summands. This is the central involution of [The Tensor Product of Two Biquaternion Algebras](../articles_maths/the-tensor-product-of-two-biquaternion-algebras.html), and it is the object the corpus calls the central bit.
+**The distinguished element.** At $N=2$ the two minimal central idempotents are $\tfrac12(1\pm J)$ with $J=i\otimes i$, and they split $\mathbb{B}\otimes_{\mathbb{R}}\mathbb{B}\cong M_{4}(\mathbb{C})\oplus M_{4}(\mathbb{C})$ into its two summands. This is the central involution of [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](../articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html), and it is the object the corpus calls the central bit.
 
 ## The Parity String
 
@@ -120,8 +120,7 @@ and the two differ by the real unit $\vec u_{1}\otimes\vec u_{2}$ up to sign. Th
 
 ## Further Reading
 
-- [The Tensor Product of Two Biquaternion Algebras](../articles_maths/the-tensor-product-of-two-biquaternion-algebras.html), for the real and complex products and the central involution at $N=2$.
-- [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html), for the tensor-power rule and the degree table.
+- [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](../articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html), for the real and complex products, the central involution at $N=2$, the tensor-power rule and the degree table.
 - [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), for the failure of the partial star to descend.
 - [The Jordan–Wigner Transformation in Biquaternionic Form](the-jordan-wigner-transformation-in-biquaternionic-form.html), for the ladder and the string in the chain.
 - Generic Model's [Coarse Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html), for the block reduction on a chain.

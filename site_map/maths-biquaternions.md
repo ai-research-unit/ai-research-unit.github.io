@@ -24,14 +24,6 @@
 
 <a href="../articles_maths/the-square-roots-of-a-general-element-in-the-biquaternion-algebra.html">The Square Roots of a General Element in the Biquaternion Algebra</a>
 
-<a href="../articles_maths/the-tensor-product-of-two-biquaternion-algebras.html">The Tensor Product of Two Biquaternion Algebras</a>
-
-<a href="../articles_maths/the-index-is-the-tensor-factor.html">The Index Is the Tensor Factor</a>
-
-<a href="../articles_maths/the-register-is-a-peirce-family.html">The Register Is a Peirce Family</a>
-
-<a href="../articles_maths/the-partial-trace-of-a-multi-qubit-register.html">The Partial Trace Is a Sum of Corners: What a Multi-Factor Reduction Discards</a>
-
 #### Matrix Representations
 
 <a href="../articles_maths/families-of-matrix-representations.html">Families of Matrix Representations</a>
@@ -498,6 +490,12 @@
 ###### The Survey
 
 <a href="../articles_maths/the-spin-content-of-the-biquaternion-operators.html">The Spin Content of the Biquaternion Operators: Spin $\tfrac32$ on the Module and $0,1,2,3$ on the Algebra</a>
+
+#### Tensor Products, Registers and Partial Trace
+
+<a href="../articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html">Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts</a>
+
+<a href="../articles_maths/registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html">Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners</a>
 
 ### Topology
 

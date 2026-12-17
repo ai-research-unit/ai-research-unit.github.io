@@ -7,7 +7,7 @@
 
 **The element of $\mathbb{B}$ carries two binary distinctions, and only one of them is a pair of subsystems.** The two *values* $S_{+}=\mathbb{B}\Pi$ and $S_{-}=\mathbb{B}Q$ are two copies of the defining module under one algebra acting diagonally; their sum is a direct sum, $4=2+2$. The two *indices* are a left and a right action of $\mathbb{B}$ on itself, and their product is a tensor product, $4=2\times2$. The two readings have the same dimension and different structure: the first leaves a commutant, the second does not.
 
-The article states the distinction in three counts — the acting algebra, the commutant, and the reducibility of the module — and then reads the exchange of the two subsystems and the singlet in the bispinor space. It is the third of the readings of [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html), and it is what makes a bispinor *two* things rather than one thing with two halves.
+The article states the distinction in three counts — the acting algebra, the commutant, and the reducibility of the module — and then reads the exchange of the two subsystems and the singlet in the bispinor space. It is the third of the readings of [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](../articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html), and it is what makes a bispinor *two* things rather than one thing with two halves.
 
 ## The Two Values
 
@@ -67,7 +67,7 @@ The triplet is three-dimensional and the singlet one-dimensional. The singlet is
 
 ## What the Article Does Not Do
 
-- It does not prove the tensor-product theorem for the algebra; that is [The Tensor Product of Two Biquaternion Algebras](../articles_maths/the-tensor-product-of-two-biquaternion-algebras.html).
+- It does not prove the tensor-product theorem for the algebra; that is [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](../articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html).
 - It does not compute the partial trace or the reduced state; those are [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html).
 - It does not assign a state. The triplet and the singlet are subspaces of the space, not states of a system.
 - It does not claim that the two values are unphysical. They are the values of the grading, and the grading is a real structure on one system; it is not a subsystem.
@@ -90,5 +90,5 @@ The triplet is three-dimensional and the singlet one-dimensional. The singlet is
 - [The Rank-Two Split of $M_{4}(\mathbb{C})$](../articles_maths/the-rank-two-split-of-m4c.html), for the two carriers of the split read as algebraic modules.
 - [The Two Commuting Complex Triples](the-two-commuting-complex-triples.html), for two commuting families in the Lorentz algebra.
 - [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html), for the counts $3$, $15$, $9$ of the two-system state.
-- [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html), for the general count of factors.
+- [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](../articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html), for the general count of factors.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](../articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). The proof-level algebraic statement in Part VI; this physics article is its adaptation and numerical check.

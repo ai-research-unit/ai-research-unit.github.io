@@ -109,7 +109,7 @@ $$
 
 **Statement.** Show that $\operatorname{Tr}_2\rho$ equals the sum of the reductions of the diagonal corners, and compute it for the three states.
 
-**Solution.** By *The Partial Trace Is a Sum of Corners: What a Multi-Qubit Reduction Discards*, $\operatorname{Tr}_2\rho=\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$ over a family $\{Q_l\}$ on the second factor. Take the family to be the two projectors of the second qubit's basis; the sum keeps exactly the entries whose second index agrees in row and column, so it keeps every entry of $A_{11}$ and $A_{22}$ that is already diagonal in the second index, and it kills $A_{12}$ and $A_{21}$ on these three states because their only entries are off-diagonal there. Tracing out the second index then gives $\operatorname{diag}(p_{0},p_{1})$.
+**Solution.** By *Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners*, $\operatorname{Tr}_2\rho=\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$ over a family $\{Q_l\}$ on the second factor. Take the family to be the two projectors of the second qubit's basis; the sum keeps exactly the entries whose second index agrees in row and column, so it keeps every entry of $A_{11}$ and $A_{22}$ that is already diagonal in the second index, and it kills $A_{12}$ and $A_{21}$ on these three states because their only entries are off-diagonal there. Tracing out the second index then gives $\operatorname{diag}(p_{0},p_{1})$.
 
 | state | $\operatorname{Tr}_2\rho$ |
 | --- | --- |
@@ -126,7 +126,7 @@ Four corners, four traces, one nuclear norm: the marginal data, reproduced twice
 ## Further Reading
 
 - [The Rank-Two Split of $M_4(\mathbb{C})$](../articles_maths/the-rank-two-split-of-m4c.html). The corners and their multiplication.
-- [The Partial Trace Is a Sum of Corners: What a Multi-Qubit Reduction Discards](../articles_maths/the-partial-trace-of-a-multi-qubit-register.html). The identity used in Problem 4.
+- [Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners](../articles_maths/registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html). The identity used in Problem 4.
 - [The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Qubit Concurrence](../articles_maths/the-three-forms-on-the-square-of-two-qubits.html). Why the determinant, and not a norm, measures entanglement.
 - [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html). The parent article, and the reduction's blindness.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](../articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). The proof-level algebraic statement in Part VI; this physics article is its adaptation and numerical check.

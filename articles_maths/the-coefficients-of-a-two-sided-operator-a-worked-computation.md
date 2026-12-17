@@ -6,7 +6,7 @@
 
 **The order of the article.** The expansion is stated first, then the worked pair, then the check by the product law. The two invariants follow, and the general tensor closes the article.
 
-**It assumes** *$\operatorname{End}(\mathbb{B})$ as an Algebra: the Regular Representation*, *Operators Acting on Two Sides* and *The Tensor Product of Two Biquaternion Algebras*. **The row of the elements is** where a product of two elements is four numbers; here the product is sixteen, and the sixteen are built from the two fours.
+**It assumes** *$\operatorname{End}(\mathbb{B})$ as an Algebra: the Regular Representation*, *Operators Acting on Two Sides* and *Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts*. **The row of the elements is** where a product of two elements is four numbers; here the product is sixteen, and the sixteen are built from the two fours.
 
 **The result in one line.** The coefficient tensor of $T_{a,b}$ is the outer product $c_{\mu\nu}=a_\mu b_\nu$, so that a two-sided operator is exactly an operator whose sixteen coefficients form a tensor of rank one.
 

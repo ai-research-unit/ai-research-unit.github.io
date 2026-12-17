@@ -86,7 +86,7 @@ of which there are $2^{n}$ and which are linearly independent. The sector is the
 
 - [The Jordan–Wigner Transformation in Biquaternionic Form](the-jordan-wigner-transformation-in-biquaternionic-form.html), for the ladder and the string that implement the constraint.
 - [The Chain Algebra Is the Multi-Qubit Algebra](the-chain-algebra-is-the-multi-qubit-algebra.html), for the algebra that acts on the sector.
-- [The Register Is a Peirce Family](../articles_maths/the-register-is-a-peirce-family.html), for the same values read in an idempotent basis.
-- [The Index Is the Tensor Factor](../articles_maths/the-index-is-the-tensor-factor.html), for the register that the sector is isomorphic to.
+- [Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners](../articles_maths/registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html), for the same values read in an idempotent basis.
+- [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](../articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html), for the register that the sector is isomorphic to.
 - [Quantum Gates and Circuits in Biquaternionic Form](quantum-gates-and-circuits-in-biquaternionic-form.html), for the gate action once the sector is identified.
 - [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](../articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html). The proof-level algebraic statement in Part VI; this physics article is its adaptation and numerical check.
