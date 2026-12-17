@@ -154,6 +154,19 @@ $$</p>
 g_{i,\text{light}}(M)=g_{i,\text{heavy}}(M)+\frac{g_i^{3}}{16\pi^{2}}\,\Delta_i ,
 $$</p>
 <p>where $\Delta_i$ is computed from the heavy fields' contribution to the two-point function at zero external momentum. It is finite, it is a number, and it is not a logarithm: the logarithms live in the running below the threshold and cancels across it.</p>
+<p><strong>The constant for a heavy scalar multiplet, computed.</strong> Take a complex scalar multiplet of mass $M$ in a representation with index $T(R)$, coupled to a gauge boson of coupling $g$. The loop gives, with denominators $(k^2-M^2)((k+q)^2-M^2)$ and the seagull diagram included,</p>
+<p>$$
+i\Pi^{\mu\nu}(q)=\frac{i\,g^2T(R)}{16\pi^2}\left(q^2g^{\mu\nu}-q^\mu q^\nu\right)\left[\tfrac13\ln\frac{M^2}{\mu^2}-\tfrac13 P\right]+O(q^4),
+\qquad P\equiv\tfrac1\epsilon-\gamma+\ln4\pi .
+$$</p>
+<p>Two checks fix the normalisation: the pole coefficient is $\tfrac13$ per complex scalar, the scalar entry of $b=\tfrac{11}{3}C_2-\tfrac{4}{3}T_F n_f-\tfrac16T_S n_s$ (a complex scalar being two real ones); and at $q=0$ the loop's $M^2g^{\mu\nu}$ piece is cancelled by the seagull, term by term in $P$ and in $\ln M^2$. The finite part at the matching scale $\mu=M$ is $\tfrac13\ln(M^2/\mu^2)=0$: <strong>the constant vanishes</strong>. A real scalar is half a complex one and also gives zero.</p>
+<p><strong>The constant for a heavy fermion multiplet.</strong> The same transverse coefficient for a Dirac fermion is $\tfrac23 T(R)\ln(M^2/\mu^2)$ with no additive constant at one loop in MS-bar (the tensor reduction uses only $B_0$-type integrals, whose finite part is a pure logarithm); a Weyl or Majorana field is half this. At $\mu=M$ it is zero too.</p>
+<p><strong>The constant for a heavy vector multiplet.</strong> A massive vector in a background gauge field: in the background-field gauge the multiplet's one-loop effective action is a sum of determinants of second-order operators, all with mass $M$ — the vector ($-D^2 g_{\mu\nu}+M^2 g_{\mu\nu}+2ieF_{\mu\nu}$), the Goldstone and the ghost ($-D^2+M^2$). The coefficient of $F_{\mu\nu}F^{\mu\nu}$ at zero momentum is the $a_2$ heat-kernel coefficient of those operators, and its proper-time integral is</p>
+<p>$$
+\int_0^\infty ds\,s^{-1}e^{-M^2s}=\frac1\epsilon+\ln\frac{\mu^2}{M^2}+\dots
+$$</p>
+<p>in $\overline{\mathrm{MS}}$: a pure logarithm, no additive constant, for the vector as for the Goldstone and the ghost. The vector's constant vanishes at one loop too, and its log coefficient is the multiplet's $b$: the adjoint value $\tfrac{11}{3}C_2$ for the gauge part, $C_2=2$ for the $\mathrm{SU}(2)_R$ triplet, $22/3$.</p>
+<p><strong>What this leaves at $M_{\mathrm{VR}}$.</strong> The heavy content is scalar multiplets (the sextet of $\Xi$, the sixteen real components of $\Delta_R$), one Majorana neutrino (a fermion), and the right vector triplet $W_R{}^\pm,Z_R$. Every heavy multiplet — scalar, fermion, vector — gives $\Delta_i=0$ at one loop at $\mu=M_{\mathrm{VR}}$; the threshold matching is purely logarithmic at one loop, and the first non-zero constant is a two-loop one (not computed).</p>
 <p>4.3 What "the running" then means. Between thresholds the couplings evolve with the beta functions of the fields present. The beta coefficients are the content of the thresholds: at each stage the coefficient changes when a field leaves. The one-loop coefficients are</p>
 <p>$$
 \beta(g)=-\frac{b\,g^{3}}{16\pi^{2}},\qquad b=\tfrac{11}{3}C_2(G)-\tfrac{4}{3}T_F n_f-\tfrac{1}{6}T_S n_s,

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Plain Sesquilinear Product — Biquaternion Universe</title>
+  <meta name="description" content="The third product of the complex four-dimensional space leaves the first factor alone and reads the second through the Hermitian conjugation:">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-plain-sesquilinear-product"><strong>The Plain Sesquilinear Product</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The third product of the complex four-dimensional space leaves the first factor alone and reads the second through the Hermitian conjugation ${}^{*}$:</p>
+<p>$$
+\tilde Q_1\tilde Q_2^{*}.
+$$</p>
+<p>It is the plain product of <em>The Plain Product</em> with ${}^{*}$ inserted in the second slot. It is $\mathbb{C}$-linear in the first argument and conjugate-linear in the second. The space is <em>The Complex Four-Dimensional Space</em>, the conjugation ${}^{*}$ is defined in <em>The Four Conjugations</em>, and the comparison with the other three products is <em>The Relations of the Four Products</em>.</p>
+<h2 id="the-definition">The Definition</h2>
+<p><strong>Definition.</strong> For $\tilde Q_1,\tilde Q_2$ in the space,</p>
+<p>$$
+\tilde Q_1\tilde Q_2^{*}=\sum_{\mu,\nu}Q_{1\mu}\overline{Q_{2\nu}}\,\varepsilon_\nu\,e_\mu e_\nu ,
+$$</p>
+<p>where $e_\mu e_\nu$ is the plain product of the basis elements and $\varepsilon=(1,-1,-1,-1)$.</p>
+<p>The second factor is read through ${}^{*}$: its coefficients are conjugated and its three vector coefficients change sign. The product is $\mathbb{C}$-linear in $\tilde Q_1$ and $\mathbb{C}$-antilinear in $\tilde Q_2$.</p>
+<p><strong>The sixteen-entry table.</strong> Each column is indexed by the second factor; the three vector columns are the negated columns of the plain table.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\cdot$</th>
+<th>$e_t$</th>
+<th>$\vec e_x$</th>
+<th>$\vec e_y$</th>
+<th>$\vec e_z$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$e_t$</td>
+<td>$e_t$</td>
+<td>$-\vec e_x$</td>
+<td>$-\vec e_y$</td>
+<td>$-\vec e_z$</td>
+</tr>
+<tr>
+<td>$\vec e_x$</td>
+<td>$\vec e_x$</td>
+<td>$e_t$</td>
+<td>$-\vec e_z$</td>
+<td>$\vec e_y$</td>
+</tr>
+<tr>
+<td>$\vec e_y$</td>
+<td>$\vec e_y$</td>
+<td>$\vec e_z$</td>
+<td>$e_t$</td>
+<td>$-\vec e_x$</td>
+</tr>
+<tr>
+<td>$\vec e_z$</td>
+<td>$\vec e_z$</td>
+<td>$-\vec e_y$</td>
+<td>$\vec e_x$</td>
+<td>$e_t$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-scalarvector-form">The Scalar–Vector Form</h2>
+<p>Put $\tilde Q_2^{*}=\overline{Q_{2t}}e_t-\overline{\vec Q_2}$ and apply the scalar–vector form of the plain product:</p>
+<p>$$
+\tilde Q_1\tilde Q_2^{*}=(Q_{1t}\overline{Q_{2t}}+(\vec Q_1,\overline{\vec Q_2}))\,e_t
+-Q_{1t}\overline{\vec Q_2}+\overline{Q_{2t}}\vec Q_1-\vec Q_1\times\overline{\vec Q_2}.
+$$</p>
+<p>The scalar part is the Hermitian form</p>
+<p>$$
+\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})=\sum_\mu Q_{1\mu}\overline{Q_{2\mu}}.
+$$</p>
+<p>It is the derived operation $\tilde Q_1\star\tilde Q_2=\tilde Q_1\tilde Q_2^{*}$ of the algebra with its conjugate-linear involution, the standard example of the associated sesqualgebra.</p>
+<h2 id="properties">Properties</h2>
+<ul>
+<li><strong>Sesquilinear.</strong> The product is $\mathbb{C}$-linear in the first argument and conjugate-linear in the second.</li>
+<li><strong>Right unit.</strong> $\tilde Q_1 e_t^{*}=\tilde Q_1$, so $e_t$ is a right identity. It is not a left identity: $e_t\tilde Q_2^{*}=\tilde Q_2^{*}\neq\tilde Q_2$ in general.</li>
+<li><strong>Not associative.</strong> For instance $(\vec e_x\vec e_y^{*})\vec e_y^{*}=-\vec e_x$ while $\vec e_x(\vec e_y\vec e_y^{*})^{*}=\vec e_x$, so the two sides differ.</li>
+<li><strong>Not the multiplication of a bilinear algebra.</strong> Being conjugate-linear in the second argument it is not $\mathbb{C}$-bilinear; it is the multiplication of a sesqualgebra over $\mathbb{C}$ with the right unit.</li>
+</ul>
+<p>The full property table, the left multiplications and the annihilators of this product are in <em>The Relations of the Four Products</em>.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The plain sesquilinear product is $\tilde Q_1\tilde Q_2^{*}$: the plain product with the Hermitian conjugation in the second slot.</li>
+<li>It is $\mathbb{C}$-linear in the first argument and conjugate-linear in the second, with table the plain table with the three vector columns negated.</li>
+<li>Its scalar part is the Hermitian form $\sum_\mu Q_{1\mu}\overline{Q_{2\mu}}$.</li>
+<li>It has $e_t$ as a right unit, is not associative, and has no left unit.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde Q_1\tilde Q_2^{*}$</td>
+<td>the plain sesquilinear product</td>
+</tr>
+<tr>
+<td>$\bar Q_{2\mu}$</td>
+<td>the conjugate of a coefficient</td>
+</tr>
+<tr>
+<td>$\sum_\mu Q_{1\mu}\overline{Q_{2\mu}}$</td>
+<td>its scalar part, the Hermitian form</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="introduction-to-the-algebra-of-biquaternions.html">The Plain Product</a>, for the product of which this is the twist, and for the table of the basis products.</li>
+<li><a href="the-four-conjugations.html">The Four Conjugations</a>, for ${}^{*}$.</li>
+<li><a href="the-quaternionic-product.html">The Quaternionic Product</a> and <a href="the-quaternionic-sesquilinear-product.html">The Quaternionic Sesquilinear Product</a>, for the two products with ${}^{\natural}$.</li>
+<li><a href="the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html">The Relations of the Four Products</a>, for the comparison and the property table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

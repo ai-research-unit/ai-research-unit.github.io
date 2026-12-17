@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complex Structure $J$ — Biquaternion Universe</title>
+  <meta name="description" content="The space of The Complex Four-Dimensional Space is a complex vector space, and this article records what its complex scalars do when the same set is read…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complex-structure-math0"><strong>The Complex Structure $J$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The space of <em>The Complex Four-Dimensional Space</em> is a complex vector space, and this article records what its complex scalars do when the same set is read over the real numbers. The operator $J$ is multiplication by the scalar imaginary $i$,</p>
+<p>$$
+J(\tilde Q)=i\tilde Q ,
+$$</p>
+<p>and it is the piece of data that carries the complex scalars. No product is used. The element and its coordinate systems are in <em>The Complex Four-Dimensional Space</em>; the maps that commute or anticommute with $J$ are the linear and antilinear maps classified by the four conjugations of <em>The Four Conjugations</em>.</p>
+<h2 id="the-operator-math5">The Operator $J$</h2>
+<p><strong>Definition.</strong> For every element $\tilde Q$ of the space, $J(\tilde Q)=i\tilde Q$.</p>
+<p><strong>Proposition (properties).</strong> The map $J$ is $\mathbb{R}$-linear, satisfies $J^{2}=-I$, and is not $\mathbb{C}$-linear but $\mathbb{C}$-antilinear: $J(\lambda\tilde Q)=\bar\lambda J(\tilde Q)$ for $\lambda\in\mathbb{C}$.</p>
+<p><em>Proof.</em> The map is multiplication by the scalar $i$, so it is $\mathbb{R}$-linear and $J^{2}(\tilde Q)=i^{2}\tilde Q=-\tilde Q$. It is conjugate-linear because $J(\lambda\tilde Q)=i\lambda\tilde Q=\bar\lambda i\tilde Q$ for $\lambda\in\mathbb{C}$.</p>
+<p><strong>In the complex coordinates.</strong> $J$ multiplies each complex coefficient by $i$:</p>
+<p>$$
+J(Q_t,Q_x,Q_y,Q_z)=(iQ_t,iQ_x,iQ_y,iQ_z).
+$$</p>
+<p><strong>In the eight real coordinates.</strong> Writing $Q_\mu=q_\mu+iq'_\mu$, the operator acts on each pair by</p>
+<p>$$
+J:(q_\mu,q'_\mu)\longmapsto(-q'_\mu,q_\mu).
+$$</p>
+<p>In the real basis $e_t,\vec e_x,\vec e_y,\vec e_z,ie_t,i\vec e_x,i\vec e_y,i\vec e_z$, the matrix of $J$ is block diagonal with four copies of the rotation block $\begin{pmatrix}0&amp;-1\\1&amp;0\end{pmatrix}$.</p>
+<p><strong>The complex structure.</strong> An operator with $J^{2}=-I$ is a complex structure on the real space. The space carries the one $J$ defined by its scalar imaginary, and the complex scalars are recovered from it, $\lambda=q+iq'$ acting as $qI+q'J$.</p>
+<h2 id="linear-and-antilinear-maps">Linear and Antilinear Maps</h2>
+<p><strong>Definition.</strong> Let $T$ be an $\mathbb{R}$-linear endomorphism of the space. It is <strong>$\mathbb{C}$-linear</strong> if $T(\lambda\tilde Q)=\lambda T(\tilde Q)$ for all $\lambda\in\mathbb{C}$ and $\tilde Q$, and <strong>$\mathbb{C}$-antilinear</strong> if $T(\lambda\tilde Q)=\bar\lambda T(\tilde Q)$.</p>
+<p><strong>Theorem (commutation with $J$).</strong> An $\mathbb{R}$-linear $T$ is $\mathbb{C}$-linear if and only if $TJ=JT$, and $\mathbb{C}$-antilinear if and only if $TJ=-JT$.</p>
+<p><em>Proof.</em> An $\mathbb{R}$-linear $T$ is $\mathbb{C}$-linear exactly when $T(i\tilde Q)=iT(\tilde Q)$ for every $\tilde Q$, which is $TJ=JT$. It is antilinear exactly when $T(i\tilde Q)=-iT(\tilde Q)$, which is $TJ=-JT$, since the two sides agree on the real scalars already.</p>
+<p><strong>The two spaces of maps.</strong> The $\mathbb{C}$-linear endomorphisms form the complex algebra $\mathrm{End}_{\mathbb{C}}(\mathbb{C}^{4})\cong\mathsf{M}_{4}(\mathbb{C})$, of real dimension $32$. The $\mathbb{C}$-antilinear maps form the complementary real subspace: every antilinear $T$ is $T=SJ$ with $S$ complex-linear, and the sum of the two spaces is the whole of $\mathrm{End}_{\mathbb{R}}(\mathbb{C}^{4})$, of real dimension $64$.</p>
+<p><strong>Decomposition.</strong> Let $T$ be any $\mathbb{R}$-linear endomorphism. Put</p>
+<p>$$
+T_{+}=\tfrac12(T-JTJ),\qquad T_{-}=\tfrac12(T+JTJ).
+$$</p>
+<p>Then $T=T_{+}+T_{-}$, $T_{+}$ commutes with $J$ and $T_{-}$ anticommutes with it, so $T_{+}$ is $\mathbb{C}$-linear and $T_{-}$ is $\mathbb{C}$-antilinear. The decomposition is unique, since a map that is both is zero.</p>
+<h2 id="the-real-reading">The Real Reading</h2>
+<p>The space read over the real numbers is $\mathbb{R}^{8}$, with the real basis $e_t,\vec e_x,\vec e_y,\vec e_z,ie_t,i\vec e_x,i\vec e_y,i\vec e_z$ and the eight real coordinates $q_\mu,q'_\mu$. In this reading:</p>
+<ul>
+<li>the complex scalar multiplication is not part of the data; the scalars are $\mathbb{R}$;</li>
+<li>the operator $J$ is part of the data, a real-linear operator with $J^{2}=-I$;</li>
+<li>$\mathbb{C}$-linear maps are the real maps that commute with $J$, and $\mathbb{C}$-antilinear maps are those that anticommute with it, by the theorem above.</li>
+</ul>
+<p>The real reading and the complex reading carry the same elements and the same additive group; only the scalar system and the role of $J$ differ. A statement written with complex coordinates is stated over $\mathbb{R}$ with $J$ carried alongside.</p>
+<h2 id="real-forms-and-fields-of-definition">Real Forms and Fields of Definition</h2>
+<p><strong>The real form.</strong> The real subspace $V_{\mathbb{R}}=\{\sum_\mu q_\mu e_\mu: q_\mu\in\mathbb{R}\}$ has real dimension four and complexification the whole space. The space is the complexification of the real span of the four basis vectors; the span is not a subspace over $\mathbb{C}$ and contains no $ie_\mu$ for $e_\mu$ in it.</p>
+<p><strong>Coefficient conjugation.</strong> The map $\bar{\cdot}$ sending $Q_\mu=q_\mu+iq'_\mu$ to $q_\mu-iq'_\mu$ fixes the basis vectors and flips the sign of $i$: it is the antilinear involution whose fixed set is the real span, and it is the first of the four conjugations of <em>The Four Conjugations</em>.</p>
+<p><strong>Real forms of an operator.</strong> A complex-linear operator $T$ is defined over $\mathbb{R}$ when it commutes with $\bar{\cdot}$; it then has real entries on the four real coordinates $q_\mu$. An antilinear operator is written over $\mathbb{R}$ against the same involution.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$J(\tilde Q)=i\tilde Q$ is $\mathbb{R}$-linear, $J^{2}=-I$, and conjugate-linear over $\mathbb{C}$.</li>
+<li>An $\mathbb{R}$-linear map is $\mathbb{C}$-linear if and only if it commutes with $J$, and conjugate-linear if and only if it anticommutes with $J$.</li>
+<li>Read over $\mathbb{R}$, the space has eight real coordinates and carries $J$ as part of its data; read over $\mathbb{C}$, it has four complex coordinates and $J$ is the scalar multiplication by $i$.</li>
+<li>The real span of the four basis vectors is a real form of the space, the fixed set of the coefficient conjugation.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$J(\tilde Q)=i\tilde Q$</td>
+<td>the complex structure, multiplication by the scalar imaginary</td>
+</tr>
+<tr>
+<td>$TJ=JT$</td>
+<td>the condition for an $\mathbb{R}$-linear $T$ to be $\mathbb{C}$-linear</td>
+</tr>
+<tr>
+<td>$TJ=-JT$</td>
+<td>the condition for $T$ to be $\mathbb{C}$-antilinear</td>
+</tr>
+<tr>
+<td>$T_{\pm}=\tfrac12(T\mp JTJ)$</td>
+<td>the linear and antilinear parts of a real-linear map</td>
+</tr>
+<tr>
+<td>$\bar{\cdot}$</td>
+<td>the coefficient conjugation, $Q_\mu\mapsto\bar Q_\mu$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>, for the space, the basis and the element with its eight real coordinates.</li>
+<li><a href="the-four-conjugations.html">The Four Conjugations</a>, for the four involutions and the linear or antilinear class of each.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

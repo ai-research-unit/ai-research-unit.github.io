@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Four Conjugations — Biquaternion Universe</title>
+  <meta name="description" content="The complex four-dimensional space carries four distinguished involutions, the conjugations. They are defined by sign changes on the eight real…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-four-conjugations"><strong>The Four Conjugations</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The complex four-dimensional space carries four distinguished involutions, the <strong>conjugations</strong>. They are defined by sign changes on the eight real coordinates, so no product is needed to name them. Two of the four are $\mathbb{C}$-linear and two are $\mathbb{C}$-antilinear. Together with the identity, three of them form the Klein four-group of involutions.</p>
+<p>The space and the element are read in <em>The Complex Four-Dimensional Space</em>, and the operator $J$ that tells linear from antilinear is <em>The Complex Structure $J$</em>. The product rules of the conjugations belong to <em>The Relations of the Four Products</em>.</p>
+<h2 id="the-four-maps">The Four Maps</h2>
+<p><strong>Definition.</strong> On $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu$, the four maps are</p>
+<p>$$
+\begin{aligned}
+\tilde Q^{\natural} &amp;= Q_te_t-\vec Q, &amp;&amp;\text{the quaternion conjugation},\\
+\bar{\tilde Q} &amp;= \sum_\mu \bar Q_\mu e_\mu, &amp;&amp;\text{the coefficient conjugation},\\
+\tilde Q^{*} &amp;= (\tilde Q^{\natural})^{-} = (\bar{\tilde Q})^{\natural}, &amp;&amp;\text{the Hermitian conjugation},\\
+\tilde Q^{\flat} &amp;= -\tilde Q^{*}, &amp;&amp;\text{the anti-Hermitian conjugation}.
+\end{aligned}
+$$</p>
+<p>Here $\bar Q_\mu=q_\mu-iq'_\mu$ is the complex conjugate of the coefficient. The star is the composite $\bar{\cdot}\circ{}^{\natural}$; the two maps commute, so the order does not matter. The flat map is the sign-twisted star.</p>
+<p><strong>In the eight real coordinates.</strong> On the pairs $(q_\mu,q'_\mu)$, the four maps are the sign patterns</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>map</th>
+<th>$t$ pair</th>
+<th>$k\in\{x,y,z\}$ pair</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>${}^{\natural}$</td>
+<td>$(+1,+1)$</td>
+<td>$(-1,-1)$</td>
+</tr>
+<tr>
+<td>$\bar{\cdot}$</td>
+<td>$(+1,-1)$</td>
+<td>$(+1,-1)$</td>
+</tr>
+<tr>
+<td>${}^{*}$</td>
+<td>$(+1,-1)$</td>
+<td>$(-1,+1)$</td>
+</tr>
+<tr>
+<td>$\flat$</td>
+<td>$(-1,+1)$</td>
+<td>$(+1,-1)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each row is a sign on each of the eight real coordinates; the table is the complete definition.</p>
+<h2 id="linearity">Linearity</h2>
+<p><strong>Proposition.</strong> ${}^{\natural}$ is $\mathbb{C}$-linear; $\bar{\cdot}$, ${}^{*}$ and $\flat$ are $\mathbb{C}$-antilinear.</p>
+<p><em>Proof.</em> The natural conjugation negates the three complex coefficients $\vec Q$ and fixes $Q_t$, a multiplication by the real signs $\varepsilon=(1,-1,-1,-1)$, so it is $\mathbb{C}$-linear. The coefficient conjugation acts by $\bar Q_\mu$, hence $\bar{\lambda\tilde Q}=\bar\lambda\bar{\tilde Q}$; it is antilinear. The composite ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ and the multiple $\flat=-{}^{*}$ of the antilinear map ${}^{*}$ are antilinear.</p>
+<p>In the language of <em>The Complex Structure $J$</em>, ${}^{\natural}$ commutes with $J$, and $\bar{\cdot}$, ${}^{*}$ and $\flat$ anticommute with it.</p>
+<h2 id="the-involutions-and-their-composites">The Involutions and Their Composites</h2>
+<p><strong>Proposition.</strong> Each of the four maps is an involution: ${}^{\natural}\circ{}^{\natural}=\bar{\cdot}\circ\bar{\cdot}={}^{*}\circ{}^{*}=\flat\circ\flat=\mathrm{id}$.</p>
+<p><em>Proof.</em> A sign change of coordinates is an involution. For $\flat$, the two signs $-1$ multiply, $\flat\circ\flat={}^{*}\circ{}^{*}=\mathrm{id}$.</p>
+<p><strong>Proposition (the three composites).</strong> The quaternion conjugation and the coefficient conjugation commute, and their composites give the other two:</p>
+<p>$$
+\bar{\cdot}\circ{}^{\natural}={}^{\natural}\circ\bar{\cdot}={}^{*}, \qquad
+{}^{*}\circ\bar{\cdot}={}^{\natural},\qquad {}^{*}\circ{}^{\natural}=\bar{\cdot}.
+$$</p>
+<p>The composite of $\flat$ with any of the three non-identity maps is a map outside the set: for instance $\flat\circ{}^{*}=-\mathrm{id}$. The set of the four conjugations is therefore not closed under composition; the closed set is the group of the next section.</p>
+<h2 id="the-group">The Group</h2>
+<p><strong>Theorem (the Klein group).</strong> The set $G=\{\mathrm{id},{}^{\natural},\bar{\cdot},{}^{*}\}$ is a group under composition, isomorphic to $\mathbb{Z}_2\times\mathbb{Z}_2$. The map ${}^{\natural}$ and the identity are $\mathbb{C}$-linear; $\bar{\cdot}$ and ${}^{*}$ are $\mathbb{C}$-antilinear.</p>
+<p><em>Proof.</em> Each of the three non-identity maps is an involution, and the composite of two distinct non-identity maps is the third: ${}^{\natural}\circ\bar{\cdot}={}^{*}$, ${}^{\natural}\circ{}^{*}=\bar{\cdot}$, $\bar{\cdot}\circ{}^{*}={}^{\natural}$. The set is closed, contains the identity, and every element is its own inverse.</p>
+<p><strong>The Cayley table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\circ$</th>
+<th>$\mathrm{id}$</th>
+<th>${}^{\natural}$</th>
+<th>$\bar{\cdot}$</th>
+<th>${}^{*}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{id}$</td>
+<td>$\mathrm{id}$</td>
+<td>${}^{\natural}$</td>
+<td>$\bar{\cdot}$</td>
+<td>${}^{*}$</td>
+</tr>
+<tr>
+<td>${}^{\natural}$</td>
+<td>${}^{\natural}$</td>
+<td>$\mathrm{id}$</td>
+<td>${}^{*}$</td>
+<td>$\bar{\cdot}$</td>
+</tr>
+<tr>
+<td>$\bar{\cdot}$</td>
+<td>$\bar{\cdot}$</td>
+<td>${}^{*}$</td>
+<td>$\mathrm{id}$</td>
+<td>${}^{\natural}$</td>
+</tr>
+<tr>
+<td>${}^{*}$</td>
+<td>${}^{*}$</td>
+<td>$\bar{\cdot}$</td>
+<td>${}^{\natural}$</td>
+<td>$\mathrm{id}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The subgroups.</strong> The group has three subgroups of order two,</p>
+<p>$$
+\{\mathrm{id},{}^{\natural}\},\qquad \{\mathrm{id},\bar{\cdot}\},\qquad \{\mathrm{id},{}^{*}\},
+$$</p>
+<p>and no other proper non-trivial subgroup. Each of the three is the sign group of one splitting of the space.</p>
+<p><strong>The anti-Hermitian conjugation is outside the group.</strong> The map $\flat=-{}^{*}$ is an involution of the space, but it is not in $G$: the composite $\flat\circ{}^{*}=-\mathrm{id}$ is outside $G$, and $G$ contains no multiple of the identity other than $\mathrm{id}$.</p>
+<h2 id="the-three-splittings">The Three Splittings</h2>
+<p>Each of the three order-two subgroups gives the eigenspace decomposition of the space, its fixed space and its anti-fixed space:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>subgroup</th>
+<th>fixed space</th>
+<th>anti-fixed space</th>
+<th>splitting</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\{\mathrm{id},{}^{\natural}\}$</td>
+<td>the scalar line $\mathbb{C}e_t$</td>
+<td>the vector subspace $\mathbb{C}\vec e_x\oplus\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z$</td>
+<td>scalar–vector</td>
+</tr>
+<tr>
+<td>$\{\mathrm{id},\bar{\cdot}\}$</td>
+<td>the real span of $e_t,\vec e_x,\vec e_y,\vec e_z$</td>
+<td>its $i$-multiple</td>
+<td>real–imaginary</td>
+</tr>
+<tr>
+<td>$\{\mathrm{id},{}^{*}\}$</td>
+<td>the Hermitian subspace</td>
+<td>the anti-Hermitian subspace</td>
+<td>Hermitian</td>
+</tr>
+</tbody>
+</table></div>
+<p>The fixed spaces of the four maps are the fixed spaces of these three subgroups together with the fixed space of $\flat$, the anti-Hermitian subspace. The three splittings are pairwise distinct, and the intersection of the three fixed spaces is the real scalar line $\mathbb{R}e_t$. The complex dimensions are written where the map is linear; the antilinear maps have real fixed spaces.</p>
+<h2 id="orbits">Orbits</h2>
+<p>The group acts on the space, and the orbit of $\tilde Q$ is the set</p>
+<p>$$
+G\cdot\tilde Q=\{\tilde Q,\ \tilde Q^{\natural},\ \bar{\tilde Q},\ \tilde Q^{*}\}.
+$$</p>
+<p>The stabiliser of $\tilde Q$ is the subgroup of the maps fixing it. An element fixed by all three non-identity maps is fixed by ${}^{\natural}$ and by $\bar{\cdot}$, hence lies in $\mathbb{C}e_t$ and in the real span: it is a real scalar. The orbit sizes are therefore:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stabiliser</th>
+<th>orbit size</th>
+<th>elements</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$G$</td>
+<td>$1$</td>
+<td>the real scalar line $\mathbb{R}e_t$</td>
+</tr>
+<tr>
+<td>a subgroup of order two</td>
+<td>$2$</td>
+<td>fixed by exactly one of ${}^{\natural},\bar{\cdot},{}^{*}$, and not a real scalar</td>
+</tr>
+<tr>
+<td>trivial</td>
+<td>$4$</td>
+<td>every other element</td>
+</tr>
+</tbody>
+</table></div>
+<p>An element fixed by ${}^{\natural}$ alone is a non-real element of the scalar line $\mathbb{C}e_t$; an element fixed by $\bar{\cdot}$ alone is a non-real element of the real span; an element fixed by ${}^{*}$ alone is a non-real element of the Hermitian subspace. The orbit count follows from the table of the group: the action of $G$ is the action of the sign group $\mathbb{Z}_2\times\mathbb{Z}_2$ on the two bits that the element carries.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The four conjugations are the quaternion conjugation ${}^{\natural}$, the coefficient conjugation $\bar{\cdot}$, the Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$, and the anti-Hermitian conjugation $\flat=-{}^{*}$.</li>
+<li>Each is a sign change on the eight real coordinates and an involution.</li>
+<li>${}^{\natural}$ is $\mathbb{C}$-linear; $\bar{\cdot}$, ${}^{*}$ and $\flat$ are $\mathbb{C}$-antilinear, by commutation or anticommutation with $J$.</li>
+<li>The identity, ${}^{\natural}$, $\bar{\cdot}$ and ${}^{*}$ form the Klein four-group $G\cong V_4\cong\mathbb{Z}_2\times\mathbb{Z}_2$; each of its three order-two subgroups is the sign group of one eigenspace splitting.</li>
+<li>The four conjugations are not closed under composition; $\flat$ is an involution outside $G$.</li>
+<li>The orbits have size $1$, $2$ or $4$; the size-one orbit consists of the real scalars.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde Q^{\natural}=Q_te_t-\vec Q$</td>
+<td>the quaternion conjugation, $\mathbb{C}$-linear</td>
+</tr>
+<tr>
+<td>$\bar{\tilde Q}$</td>
+<td>the coefficient conjugation, $\mathbb{C}$-antilinear</td>
+</tr>
+<tr>
+<td>$\tilde Q^{*}=(\bar{\tilde Q})^{\natural}$</td>
+<td>the Hermitian conjugation, $\mathbb{C}$-antilinear</td>
+</tr>
+<tr>
+<td>$\tilde Q^{\flat}=-\tilde Q^{*}$</td>
+<td>the anti-Hermitian conjugation, $\mathbb{C}$-antilinear</td>
+</tr>
+<tr>
+<td>$\varepsilon=(1,-1,-1,-1)$</td>
+<td>the signs of the quaternion conjugation in the coordinates</td>
+</tr>
+<tr>
+<td>$G=\{\mathrm{id},{}^{\natural},\bar{\cdot},{}^{*}\}$</td>
+<td>the Klein four-group of involutions</td>
+</tr>
+<tr>
+<td>$V_4\cong\mathbb{Z}_2\times\mathbb{Z}_2$</td>
+<td>its isomorphism type</td>
+</tr>
+<tr>
+<td>$G\cdot\tilde Q$</td>
+<td>the orbit of $\tilde Q$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>, for the space and the element on which the maps act.</li>
+<li><a href="the-complex-structure-j.html">The Complex Structure $J$</a>, for the linear and antilinear classes.</li>
+<li><a href="the-four-general-products-and-their-relations-over-the-biquaternion-algebra.html">The Relations of the Four Products</a>, for the product rules of the conjugations.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

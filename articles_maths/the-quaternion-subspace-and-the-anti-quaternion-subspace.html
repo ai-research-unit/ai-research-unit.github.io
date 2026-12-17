@@ -83,7 +83,7 @@ $$</p>
 \boxed{\;\mathbb{B}=\mathbb{B}_{H}\oplus\mathbb{B}_{iH}\;},
 $$</p>
 <p>the <strong>real–imaginary</strong> or <strong>quaternion decomposition</strong> of the complexification. The quaternion subspace is the copy of the real quaternion algebra $\mathbb{H}$ inside $\mathbb{B}$; the anti-quaternion subspace is its scalar-imaginary multiple $i\mathbb{B}_{H}$. This article defines the two spaces and their bases, gives their complementary decomposition, their coordinate blocks and their intersections with the other four remarkable subspaces, the sign patterns of the involutions, and the particular forms of the matrices in each of the three matrix representations of $\mathbb{B}$.</p>
-<p>The algebra and its conjugations are <em>Introduction to the Algebra of Biquaternions</em>, <em>The Element, the Coordinates and the Conjugations in the Biquaternion Algebra</em> and <em>The Group of Involutions of the Biquaternion Algebra</em>. The other two pairs are <em>The Hermitian Subspace and the Anti-Hermitian Subspace</em> and <em>The Centre Subspace and the Vector Subspace</em>.</p>
+<p>The algebra and its conjugations are <em>The Plain Product</em> and <em>The Four Conjugations</em>. The other two pairs are <em>The Hermitian Subspace and the Anti-Hermitian Subspace</em> and <em>The Centre Subspace and the Vector Subspace</em>.</p>
 <h2 id="definitions-and-bases">Definitions and Bases</h2>
 <h3 id="the-quaternion-subspace">The Quaternion Subspace</h3>
 <p><strong>Definition.</strong> The <strong>quaternion subspace</strong> is the fixed space of the coefficient conjugation:</p>
@@ -138,71 +138,7 @@ $$</p>
 \mathbb{B}_{H}=A_1\oplus B_1,\qquad
 \mathbb{B}_{iH}=A_2\oplus B_2.
 $$</p>
-<p>They share no block, so their intersection is $\{0\}$ and their sum is the whole algebra of real dimension $8$. The block description fixes the intersections with the other four remarkable subspaces:</p>
-<p>$$
-\begin{aligned}
-\mathbb{B}_{H}\cap\mathbb{B}_{C}&amp;=A_1, &amp;
-\mathbb{B}_{H}\cap\mathbb{B}_{V}&amp;=B_1, &amp;
-\mathbb{B}_{H}\cap\mathbb{B}_{\Psi}&amp;=A_1, &amp;
-\mathbb{B}_{H}\cap\mathbb{B}_{\Phi}&amp;=B_1,\\
-\mathbb{B}_{iH}\cap\mathbb{B}_{C}&amp;=A_2, &amp;
-\mathbb{B}_{iH}\cap\mathbb{B}_{V}&amp;=B_2, &amp;
-\mathbb{B}_{iH}\cap\mathbb{B}_{\Psi}&amp;=B_2, &amp;
-\mathbb{B}_{iH}\cap\mathbb{B}_{\Phi}&amp;=A_2 .
-\end{aligned}
-$$</p>
-<p>Thus the quaternion subspace meets the centre and the Hermitian subspace in the real line $A_1$, and the vector and anti-Hermitian subspaces in the real vector triple $B_1$. The anti-quaternion subspace meets the centre and anti-Hermitian subspace in the imaginary line $A_2$, and the vector and Hermitian subspaces in the imaginary vector triple $B_2$.</p>
-<div class="table-scroll"><table>
-<thead>
-<tr>
-<th></th>
-<th>$\mathbb{B}_{C}$</th>
-<th>$\mathbb{B}_{V}$</th>
-<th>$\mathbb{B}_{H}$</th>
-<th>$\mathbb{B}_{iH}$</th>
-<th>$\mathbb{B}_{\Psi}$</th>
-<th>$\mathbb{B}_{\Phi}$</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>$\mathbb{B}_{H}\cap\cdot$</td>
-<td>$1$</td>
-<td>$3$</td>
-<td>$4$</td>
-<td>$0$</td>
-<td>$1$</td>
-<td>$3$</td>
-</tr>
-<tr>
-<td>$\mathbb{B}_{H}+\cdot$</td>
-<td>$5$</td>
-<td>$7$</td>
-<td>$4$</td>
-<td>$8$</td>
-<td>$7$</td>
-<td>$5$</td>
-</tr>
-<tr>
-<td>$\mathbb{B}_{iH}\cap\cdot$</td>
-<td>$1$</td>
-<td>$3$</td>
-<td>$0$</td>
-<td>$4$</td>
-<td>$3$</td>
-<td>$1$</td>
-</tr>
-<tr>
-<td>$\mathbb{B}_{iH}+\cdot$</td>
-<td>$5$</td>
-<td>$7$</td>
-<td>$8$</td>
-<td>$4$</td>
-<td>$5$</td>
-<td>$7$</td>
-</tr>
-</tbody>
-</table></div>
+<p>They share no block, so their intersection is $\{0\}$ and their sum is the whole algebra of real dimension $8$. The intersections of the two subspaces with the other four remarkable subspaces, and the full intersection and sum tables, are in <em>Relations Between the Subspaces of the Biquaternion Algebra</em>: $\mathbb{B}_{H}$ meets the centre and the Hermitian subspace in the real line $A_1$, and the vector and anti-Hermitian subspaces in the real vector triple $B_1$; $\mathbb{B}_{iH}$ meets the centre and anti-Hermitian subspace in the imaginary line $A_2$, and the vector and Hermitian subspaces in the imaginary vector triple $B_2$.</p>
 <h2 id="the-complementary-decomposition">The Complementary Decomposition</h2>
 <p>Every biquaternion decomposes uniquely as a quaternion plus an anti-quaternion part:</p>
 <p>$$
@@ -269,7 +205,7 @@ $$</p>
 <p>The coefficient conjugation fixes the whole quaternion subspace and negates the whole anti-quaternion subspace. On $\mathbb{B}_{H}$ the natural conjugation and the star negate the three vector directions and fix the scalar line; on $\mathbb{B}_{iH}$ the natural conjugation negates the three imaginary vector directions and fixes the imaginary scalar line. The star negates the imaginary scalar line of $\mathbb{B}_{iH}$ and fixes its three imaginary vector directions. The reversal reverses the signs of the star.</p>
 <h2 id="matrix-representations">Matrix Representations</h2>
 <p>The three representations are the axis-free $M_4(\mathbb{C})$ representation, the $M_2(\mathbb{C})$ Pauli representation and the $4\times4$ $M_4(\mathbb{C})$ Pauli representation. In each one the quaternion subspace and the anti-quaternion subspace become two four-real-dimensional matrix sets, and the trace, determinant, characteristic polynomial, eigenvalues and rank are recorded for both.</p>
-<h3 id="math130-axis-free-representation">$M_4(\mathbb{C})$ Axis-Free Representation</h3>
+<h3 id="math97-axis-free-representation">$M_4(\mathbb{C})$ Axis-Free Representation</h3>
 <p>Let $M=L_{\mathrm{axf}}(\tilde Q)$. For the quaternion subspace
 $\tilde Q=q_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$ with $q_\mu\in\mathbb{R}$,</p>
 <p>$$
@@ -315,7 +251,7 @@ $$</p>
 $$</p>
 <p>so the eigenvalues are $iq'_t+|\vec q'|$ and $iq'_t-|\vec q'|$, each with multiplicity two. The rank is $4$ for every nonzero element and $0$ at the origin.</p>
 <p>The right matrices satisfy the same conditions, $R=\bar R$ for the quaternion subspace and $R=-\bar R$ for the anti-quaternion subspace, and have the same trace, determinant, characteristic polynomial, eigenvalues and rank as the left matrices. The conditions $M=\bar M$ and $M=-\bar M$ select the correct spaces only inside the image $\mathbb{B}_L$ (respectively $\mathbb{B}_R$ for the right matrix), because the ambient $M_4(\mathbb{C})$ has far larger real and purely imaginary subspaces.</p>
-<h3 id="math160-pauli-representation">$M_2(\mathbb{C})$ Pauli Representation</h3>
+<h3 id="math127-pauli-representation">$M_2(\mathbb{C})$ Pauli Representation</h3>
 <p>In the compressed model the matrix is $A=\mathsf M_2(\tilde Q)$ itself, so the two subspaces are the two block shapes displayed below:</p>
 <p>$$
 \mathbb{B}_{H}\longleftrightarrow
@@ -332,7 +268,7 @@ $$</p>
 \mathbb{B}_{iH}:\quad i\mathrm I_2,\ \sigma_1,\ \sigma_2,\ \sigma_3,
 $$</p>
 <p>where $\sigma_1,\sigma_2,\sigma_3$ are the Pauli matrices; the anti-quaternion blocks are $i$ times the quaternion blocks, as the correspondences $\mathbb{B}_{iH}=i\mathbb{B}_{H}$ require.</p>
-<h3 id="math178-pauli-representation">$M_4(\mathbb{C})$ Pauli Representation</h3>
+<h3 id="math145-pauli-representation">$M_4(\mathbb{C})$ Pauli Representation</h3>
 <p>Let $M=L_{\mathrm{pau}}(\tilde Q)=\mathrm I_2\otimes A$ with $A=\mathsf M_2(\tilde Q)$. The quaternion and anti-quaternion elements give the two block shapes</p>
 <p>$$
 A_{H}=
@@ -492,10 +428,10 @@ $\mathbb{B}_{H}\cap\mathbb{B}_{\Phi}=B_1=\operatorname{span}_{\mathbb{R}}\{\vec 
 <ul>
 <li><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>, for the Hermitian pair and its decomposition</li>
 <li><a href="the-centre-subspace-and-the-vector-subspace.html">The Centre Subspace and the Vector Subspace</a>, for the centre–vector pair and its decomposition</li>
-<li><a href="the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.html">The Element, the Coordinates and the Conjugations in the Biquaternion Algebra</a>, for the definitions of the conjugations</li>
-<li><a href="the-group-of-involutions-of-the-biquaternion-algebra.html">The Group of Involutions of the Biquaternion Algebra</a>, for the group generated by the conjugations</li>
+<li><a href="the-four-conjugations.html">The Four Conjugations</a>, for the definitions of the conjugations, the group they generate and the three splittings.</li>
 <li><a href="introduction-to-the-algebra-of-biquaternions.html">The Biquaternion Algebra</a>, for the algebra and its basis</li>
 <li><a href="remarkable-subspaces-and-the-four-general-products-forms-and-norms.html">Remarkable Subspaces and the Four General Products, Forms and Norms</a>, for the algebraic products on the subspaces</li>
+<li><a href="relations-between-the-subspaces-of-the-biquaternion-algebra.html">Relations Between the Subspaces of the Biquaternion Algebra</a>, for the intersection and sum tables of the six subspaces</li>
 <li><a href="m4c-axis-free-representation.html">$M_4(\mathbb{C})$ Axis-Free Representation</a>, for the axis-free matrices</li>
 <li><a href="m2c-pauli-representation.html">$M_2(\mathbb{C})$ Pauli Representation</a>, for the compressed matrices</li>
 <li><a href="m4c-pauli-representation.html">$M_4(\mathbb{C})$ Pauli Representation</a>, for the $4\times4$ Pauli matrices</li>
