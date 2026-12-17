@@ -35,7 +35,7 @@ Read down the table, the imports accumulate: nothing before row 4 needs a state,
 
 ### 5. What the sixteen do not do
 
-No native ladder: no pair in $\mathbb{B}$ satisfies $[a,a^{\dagger}]=e_{t}$, because the scalar part of a commutator vanishes, so the scalar and Maxwell ladders are imported and act on a module. No native interaction: the quartic vertex is imported, and the corpus has the interacting scalar action and not its $S$-matrix, for the same reason. No derivation of the Standard Model from the algebra alone: the algebra's compact group is $\mathrm{U}(2)$, and the strong group, weak isospin and the nineteen parameters are outside it. The Standard Model is recovered separately by the primordial model — one gauge group $\mathrm{SU}(4)$, one coupling, one declaration — below $M_{\mathrm{VR}}$, with the weak pair arriving on the stage doublet's right index.
+No native ladder: no pair in $\mathbb{B}$ satisfies $[a,a^{\dagger}]=e_{t}$, because the scalar part of a commutator vanishes, so the scalar and Maxwell ladders are imported and act on a module. No native interaction: the quartic vertex is imported, and the corpus has the interacting scalar action and not its $S$-matrix, for the same reason. No derivation of the Standard Model from the algebra alone: the algebra's compact group is $\mathrm{U}(2)$, and the strong group, weak isospin and the nineteen parameters are outside it. The Standard Model is recovered separately by the primordial model — one gauge group $\mathrm{SU}(4)$, one coupling, one declaration above $M_{\mathrm{VR}}$ — below $M_{\mathrm{VR}}$, with the weak pair arriving on the stage doublet's right index.
 
 ## What the Page Does Not Claim
 

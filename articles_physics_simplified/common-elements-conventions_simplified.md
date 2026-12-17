@@ -40,7 +40,6 @@ A glyph whose element lies in a sector carries the sector as the first element o
 | $\tilde U_{\Psi,\mathrm b}$ | Hermitian positive boost, frame rotor | $1$ | $\mathbb{B}_\Psi$: $\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$, $\tilde U_{\Psi,\mathrm b}^{*}\tilde U_{\Psi,\mathrm b}\neq e_t$ |
 | $\mathcal B_\Psi$ | four-vector boost factor | $1$ | $\mathbb{B}_\Psi$: $\tilde U_{\Psi,\mathrm b}^{-2}$, the factor a four-vector element carries |
 | $\tilde R_\Phi$ | material four-position | $\mathrm{L}$ | $\mathbb{B}_\Phi$: $ir'_te_t+\vec r_\Phi=r'_t(ie_t+\vec v)$, with $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ |
-| $\tilde H_\Psi$ | informational four-position | $\mathrm{L}$ | $\mathbb{B}_\Psi$: $h_te_t+i\vec h_\Psi$, $\langle\tilde H_\Psi\rangle_{\natural}=h_t^{2}-\lvert\vec h_\Psi\rvert^{2}$ |
 | $\tilde P_\Phi$ | four-momentum | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}$ | $\mathbb{B}_\Phi$: $iEe_t+m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, $\langle\tilde P_\Phi\rangle_{\natural}=-m^{2}$ |
 | $\tilde\Upsilon_\Phi$ | wave-number biquaternion | a ratio | $\mathbb{B}_\Phi$: $\tilde P_\Phi$; the gradient multiplies by $2\pi i\tilde\Upsilon_\Phi$ |
 | $\tilde V_\Phi$ | four-velocity | $\mathrm{L}\,\mathrm{T}^{-1}$ | $\mathbb{B}_\Phi$: $v'_t(e_t+\vec v)=i\cosh\theta_{\mathrm{rap}}\,e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, $v'_t=\gamma=\cosh\theta_{\mathrm{rap}}$, $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, $\vec u_{\mathrm{rap}}=\vec v/\lvert\vec v\rvert$ (the arrow marks a pure element; the subscript is the angle's own letter; $\vec u_{\mathrm b}$ is the boost rotor's axis, not a velocity), $\langle\tilde V_\Phi\rangle_{\natural}=-1$ |
@@ -51,7 +50,8 @@ A glyph whose element lies in a sector carries the sector as the first element o
 | $\tilde{Ξ}$ | generic field, Dirac field | none fixed | $\mathbb{B}$: $\tilde{Ξ}_L+\tilde{Ξ}_R$ |
 | $\tilde E_{\Phi,\imath}$ | frame field, tetrad | that of $g_{\imath\jmath}$ | $\mathbb{B}_\Phi$: $\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}=g_{\imath\jmath}$ |
 | $\tilde{Ϛ}_\Psi$ | state element | $1$ | $\mathbb{B}_\Psi$: $\tfrac12(e_t+i\vec s_\Psi)$, $\lvert\vec s_\Psi\rvert\le1$, pure at $=1$, $2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi=1$ |
-| $\tilde H_\Psi$ | general Hermitian observable | none fixed | $\mathbb{B}_\Psi$: $h_te_t+i\vec h_\Psi=\tfrac12(\tilde Q+\tilde Q^{*})$ |
+| $\tilde H_\Psi$ | general Hermitian observable | none fixed | $\mathbb{B}_\Psi$: $h_te_t+i\vec h_\Psi$ |
+| $\tilde H_{\Psi,\mathrm{ham}}$ | Hamiltonian | none fixed | $\mathbb{B}_\Psi$: the same Hermitian element when it generates the evolution |
 | $\tilde S_{\Psi,k}$ | spin operators | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $\mathbb{B}_\Psi$: $is\vec e_{\imath}$; total is $\tilde S_{\Psi,\mathrm{tot},k}=\tilde L_{\imath}+\tilde S_{\Psi,k}$ |
 | $\tilde{\mathcal E}_\Psi$ | effect of a measurement | $1$ | $\mathbb{B}_\Psi$: $\tilde M_{\mathrm{kraus}}^{*}\tilde M_{\mathrm{kraus}}$, $0\le\tilde{\mathcal E}_\Psi\le e_t$ |
 | $\tilde M_{\mathrm{kraus}}$ | Kraus operator | $1$ | $\mathbb{B}$: an element multiplying the state on both sides, resolution $\sum_y\tilde M_{\mathrm{kraus},y}^{*}\tilde M_{\mathrm{kraus},y}=e_t$ |

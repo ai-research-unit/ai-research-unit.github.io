@@ -58,7 +58,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **The scalar.** One field, $\Xi$, a Hermitian $4\times4$ matrix with sixteen real components in $\mathbf{15}\oplus\mathbf1$. Its vacuum is $\langle\Xi\rangle=0$. The classical trace is zero, the stress is zero, and the only source is the quantum zero-point sum. That vacuum and the broken vacuum below are different objects, not two descriptions of one.
 
-**The content.** Eight Weyl fields per generation in $(\mathbf4,\mathbf2,\mathbf1)\oplus(\bar{\mathbf4},\mathbf1,\mathbf2)$, plus the sixteen real scalars. both values sit in the same multiplets and the group acts on them on the same footing.
+**The content.** Eight Weyl fields per generation in $\mathbf4\oplus\bar{\mathbf4}$, plus the one Hermitian scalar of sixteen real components. There is no weak index above the restructuring: the doubling to $\mathbf{16}$ Weyl fields and to the weak doublets is what the stage creates.
 
 **The charges.** $B-L$ is a gauge direction here, and it is the direction $iD$ that the vacuum will later take. There is no colour, no weak isospin and no hypercharge to speak of, because none of those groups exists.
 
@@ -96,7 +96,7 @@ The factor $32=2\cdot(1-(-3))^{2}$ is the vacuum's spread of eigenvalues, and $4
 
 **Six are supplied by the matrix.** The sixteen real components of $\Xi$ split as $16=6+10$: six are eaten, ten survive as an octet, a singlet and a radial mode.
 
-**Three are not.** The remaining three belong to the $\mathrm{SU}(2)_R$ that arrives at the point, and no component of $\Xi$ carries its index. A right-handed doublet in $(\mathbf4,\mathbf1,\mathbf2)$ supplies them. It carries an index that does not exist above $M_{\mathrm{VR}}$, so it is stage content: it changes the census to $20=9+11$ and leaves $b_0=34/3$ untouched.
+**Three are not.** The remaining three belong to the $\mathrm{SU}(2)_R$ that arrives at the point, and no component of $\Xi$ carries its index. A stage doublet in $(\mathbf4,\mathbf1,\mathbf2)$ supplies them: sixteen real components, of which the lepton-line doublet breaks $\mathrm{SU}(2)_R$ and the $B-L$ direction and the coloured twelve are heavy at the same scale. It carries an index that does not exist above $M_{\mathrm{VR}}$, so it is stage content: it changes the census to $32=9+23$ and leaves $b_0=34/3$ untouched.
 
 ### The Charges That Change
 
@@ -114,7 +114,7 @@ The factor $32=2\cdot(1-(-3))^{2}$ is the vacuum's spread of eigenvalues, and $4
 
 **Gapped.** Nine: the six leptoquarks at $7.6136\times10^{-15}$, and $W_{R,\pm}$ and $Z_R$ at the restructuring. The three right-handed vectors are heavy at the point's own scale, which is why the band's group is twelve-dimensional and not fifteen.
 
-**The content is chiral.** Left-handed fields are doublets of $\mathrm{SU}(2)_L$; right-handed fields are singlets. Above the point both values sat in the same multiplets. This is the band in which the word *chiral* first has content. The electric charge is not yet formed: it is $Q_{\mathrm{em}}=T_{3L}+Y$, and $Y$ is still a symmetry.
+**The content is chiral.** Left-handed fields are doublets of $\mathrm{SU}(2)_L$; right-handed fields are singlets. Above the point there is no weak index at all — one quartet and its conjugate, eight Weyl fields, with no left value and no right value; the doubling at the point is what gives the index its two slots. This is the band in which the word *chiral* first has content. The electric charge is not yet formed: it is $Q_{\mathrm{em}}=T_{3L}+Y$, and $Y$ is still a symmetry.
 
 **The couplings.** $\alpha_s$ runs from $0.058$ at the top to $0.1179$ at the $Z$ pole: it grows downward and ends the band as the largest coupling in the theory. The primordial coupling no longer exists as one object. At the boundary it is distributed into the factors, and the abelian pieces satisfy
 

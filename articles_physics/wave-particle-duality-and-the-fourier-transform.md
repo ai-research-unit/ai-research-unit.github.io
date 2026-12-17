@@ -180,7 +180,7 @@ Numerical check, on periodic data so that the spectral derivatives are exact. On
 One substitution turns the quantum equation into the classical relation. In the corpus's form the equation is
 
 $$
-\frac{i}{2\pi}\,\partial_{r'_t}\tilde\Xi=\tilde H_{\Psi}\tilde\Xi ,
+\frac{i}{2\pi}\,\partial_{r'_t}\tilde\Xi=\tilde H_{\Psi,\mathrm{ham}}\tilde\Xi ,
 $$
 
 which with $r'_t=t$ and $\frac{1}{2\pi}=m/(2\pi\nu_m)$ reads $\frac{i}{2\pi}\,\partial_{t}Ξ_{\mathrm{wfn}}=HΞ_{\mathrm{wfn}}$. For the scalar case with a constant potential,

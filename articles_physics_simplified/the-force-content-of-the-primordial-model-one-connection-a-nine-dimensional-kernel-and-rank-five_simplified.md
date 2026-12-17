@@ -20,7 +20,7 @@ The strongest objection, stated first: the $\mathrm{SU}(4)$ action is a transcri
 
 And *one* does not mean one parameter: the scalar's six coefficients, the Yukawa matrix, the parameter $\zeta$ and the topological angle $\theta_4$ are nine more numbers, and the group fixes none of them; *one force* names the number of connection couplings and nothing else.
 
-**What the model recovers.** The primordial model — one $\mathrm{SU}(4)$, one coupling, one declaration — recovers the Standard Model below $M_{\mathrm{VR}}$: the strong group and $B-L$ are the kernel of $\operatorname{ad}(iD)$, the weak pair arrives at $M_{\mathrm{VR}}$ on the right index of the stage doublet $\Delta_R\in(\mathbf{4},\mathbf{1},\mathbf{2})$ whose copy structure gives $\mathrm{SU}(2)_L$, hypercharge $Y=T_{3R}+\tfrac12(B-L)$ leaves the Standard Model in the interval, and the electroweak vacuum at $v$ leaves rank three. The rank chain is $3\to5\to4\to3$; the arrival is the weak half of the recovery, and the doublet index is its one postulate.
+**What the model recovers.** The primordial model — one $\mathrm{SU}(4)$, one coupling, one declaration above $M_{\mathrm{VR}}$ — recovers the Standard Model below $M_{\mathrm{VR}}$: the strong group and $B-L$ are the kernel of $\operatorname{ad}(iD)$, the weak pair arrives at $M_{\mathrm{VR}}$ on the right index of the stage doublet $\Delta_R\in(\mathbf{4},\mathbf{1},\mathbf{2})$ whose copy structure gives $\mathrm{SU}(2)_L$, hypercharge $Y=T_{3R}+\tfrac12(B-L)$ leaves the Standard Model in the interval, and the electroweak vacuum at $v$ leaves rank three. The rank chain is $3\to5\to4\to3$; the arrival is the weak half of the recovery, and the doublet index is its one postulate.
 
 ## The Load-Bearing Ideas
 

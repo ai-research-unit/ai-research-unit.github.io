@@ -50,7 +50,7 @@ Two senses of norm are kept apart: the algebraic norm maps into the ring ($\math
 
 ### 4. On the two sectors, and on the real part
 
-The adjoint ${}^{*}$ is an involution, so its $\pm1$ eigenspaces are the sectors: the material sector $\mathbb{B}_{\Phi}$ is anti-Hermitian, $\tilde R_\Phi=iq'_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$ with real $q'$'s, and the informational sector $\mathbb{B}_{\Psi}$ is Hermitian, $\tilde H_\Psi=q_te_t+i(q'_x\vec e_x+q'_y\vec e_y+q'_z\vec e_z)$. On each sector the four forms coincide in pairs with a sign:
+The adjoint ${}^{*}$ is an involution, so its $\pm1$ eigenspaces are the sectors: the material sector $\mathbb{B}_{\Phi}$ is anti-Hermitian, $\tilde R_\Phi=iq'_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$ with real $q'$'s, and the informational sector $\mathbb{B}_{\Psi}$ is Hermitian, $\tilde H_\Psi=h_te_t+i(h'_x\vec e_x+h'_y\vec e_y+h'_z\vec e_z)$. On each sector the four forms coincide in pairs with a sign:
 
 $$
 P=-H,\quad \mathrm{Kr}=-N\ \text{on}\ \mathbb{B}_\Phi;\qquad P=H,\quad \mathrm{Kr}=N\ \text{on}\ \mathbb{B}_\Psi,
@@ -67,7 +67,7 @@ On real elements the four collapse to two: coefficientwise conjugation is the id
 
 ### 5. Object and reading: what each of the four can and cannot be
 
-The plain form is a sector flag, not a metric. $P(\tilde R_\Phi)=-(q_t^{\prime\,2}+q_x^{2}+q_y^{2}+q_z^{2})<0$ and $P(\tilde H_\Psi)=q_t^{2}+q_x^{\prime\,2}+q_y^{\prime\,2}+q_z^{\prime\,2}>0$: its sign is the sector and its modulus the Hermitian norm, so it measures neither half. The decisive comparison: $P(e_t+\vec e_x)=0$ on an invertible element while $P(e_t+i\vec e_x)=2$ on a zero divisor — a function that vanishes on an invertible and not on a non-invertible decides no invertibility and cannot measure reversible operations. The complex cone is neither the light cone nor the zero-divisor cone.
+The plain form is a sector flag, not a metric. $P(\tilde R_\Phi)=-(q_t^{\prime\,2}+q_x^{2}+q_y^{2}+q_z^{2})<0$ and $P(\tilde H_\Psi)=h_t^{2}+h_x^{\prime\,2}+h_y^{\prime\,2}+h_z^{\prime\,2}>0$: its sign is the sector and its modulus the Hermitian norm, so it measures neither half. The decisive comparison: $P(e_t+\vec e_x)=0$ on an invertible element while $P(e_t+i\vec e_x)=2$ on a zero divisor — a function that vanishes on an invertible and not on a non-invertible decides no invertibility and cannot measure reversible operations. The complex cone is neither the light cone nor the zero-divisor cone.
 
 The Hermitian norm is the only measure that can be normalised. Probability needs a positive number dividable by its total, a state needs a sphere, a limit needs a topology — one requirement, met only here, since its square root gives distance, balls, convergence and completion. It is blind to the sector: the same sum of four squared moduli on both, so a material and an informational element of equal moduli weigh the same, and their difference is a difference of a bilinear form and not of a measure. It supplies the weight, not the state; and that the definite Hermitian form is physical probability is the hypothesis of the informational sector, not a theorem of the algebra.
 

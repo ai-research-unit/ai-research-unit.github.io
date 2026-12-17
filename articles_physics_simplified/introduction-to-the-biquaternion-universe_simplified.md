@@ -123,7 +123,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 | Coordinates | material: three real spatial and one imaginary temporal; informational: three imaginary spatial and one real temporal |
 | Unit metric | $\delta_{\imath\jmath}=(1,1,1,1)$; the interval has one negative direction on the material sector |
 | Module | $S=\mathbb{C}^2$ (the defining module, the carrier of one qubit); $n$ qubits are $S^{\otimes n}=\mathbb{C}^{2^n}$ with algebra $M_{2^n}(\mathbb{C})$ (the complex matrices of size $2^n$); the biquaternion algebra is the $n=1$ case and never again |
-| Observables | the $2\times2$ Hermitian matrices; outcomes $q_t\pm\lvert\vec Q_\Psi\rvert$; mean $q_t$; half-splitting fixed by $\vec Q_\Psi$ |
+| Observables | the $2\times2$ Hermitian matrices; outcomes $h_t\pm\lvert\vec h_\Psi\rvert$; mean $h_t$; half-splitting fixed by $\vec h_\Psi$ |
 | States | pure $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t\pm i\vec u)$; mixed $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ with $\lvert\vec s_{\Psi}\rvert\le1$, normalised $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$; measurement denominator $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id}})$ |
 | Products | four: $\tilde Q_1\tilde Q_2$, $\tilde Q_1^{\natural}\tilde Q_2$, $\tilde Q_1\tilde Q_2^{*}$, $\tilde Q_1^{\natural}\tilde Q_2^{*}$; twelve in all once each is split into symmetric and antisymmetric halves |
 | Lorentz | $SO_{+}(1,3)$ through $SL(2,\mathbb{C})=\{\tilde U_{\mathrm{lor}}:\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural}=e_t\}$; action $\tilde Q_\Phi\mapsto\tilde U_{\mathrm{lor}}\tilde Q_\Phi\tilde U_{\mathrm{lor}}{}^{*}$ |

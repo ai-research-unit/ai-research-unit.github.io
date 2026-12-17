@@ -63,19 +63,19 @@ $$
 
 which is zero at $\lvert\vec s\rvert=1$ and $\log2$ at $\lvert\vec s\rvert=0$. The norm is $N(\tilde\rho)=\tfrac14(1-\lvert\vec s\rvert^2)$, the product of the two weights.
 
-**What the action supplies here.** A quadratic Hamiltonian $\tilde H_\Psi$ with a spectrum $\{E_+,E_-\}$. The action fixes the two energies and the operator whose eigenvectors carry the two orthogonal states. It does not fix $\vec s$: every $\vec s$ in the ball is a state on the same algebra and every one of them evolves under the same generator.
+**What the action supplies here.** A quadratic Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}$ with a spectrum $\{E_+,E_-\}$. The action fixes the two energies and the operator whose eigenvectors carry the two orthogonal states. It does not fix $\vec s$: every $\vec s$ in the ball is a state on the same algebra and every one of them evolves under the same generator.
 
 **What the state supplies here.** The vector $\vec s$. Its length fixes the entropy and the purity; its direction fixes the polarisation axis. Two states with the same length and opposite directions have the same spectrum and the same entropy and are not the same state. The action cannot distinguish them because the action is a functional of the carrier, not of the state.
 
-**The thermal specialisation.** For the Hamiltonian $\tilde H_\Psi$ the Gibbs state is
+**The thermal specialisation.** For the Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}$ the Gibbs state is
 
 $$
-\tilde\rho_\beta=\frac{e^{-\beta\tilde H_\Psi}}{Z(\beta)},
+\tilde\rho_\beta=\frac{e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}}{Z(\beta)},
 \qquad
-Z(\beta)=\operatorname{Tr}e^{-\beta\tilde H_\Psi},
+Z(\beta)=\operatorname{Tr}e^{-\beta\tilde H_{\Psi,\mathrm{ham}}},
 $$
 
-with free energy $F(\beta)=-\beta^{-1}\log Z(\beta)$. The Gibbs state is the stationary point of $F$ at fixed $\beta$; it is selected by the thermodynamic principle, not by the action. The action supplies $\tilde H_\Psi$; the principle supplies the exponential and the inverse temperature.
+with free energy $F(\beta)=-\beta^{-1}\log Z(\beta)$. The Gibbs state is the stationary point of $F$ at fixed $\beta$; it is selected by the thermodynamic principle, not by the action. The action supplies $\tilde H_{\Psi,\mathrm{ham}}$; the principle supplies the exponential and the inverse temperature.
 
 **A direct check.** For a two-level Hamiltonian with gap $\Delta$, the Gibbs weights are $e^{-\beta E_\pm}/Z$. Their ratio is $e^{-\beta\Delta}$, their sum is one, and the entropy is maximal at $\beta=0$ and tends to zero as $\beta\to\infty$. The check confirms that the exponential is a normalised positive state on the algebra the action fixed, and that its entropy is a functional of that state.
 
@@ -94,7 +94,7 @@ with free energy $F(\beta)=-\beta^{-1}\log Z(\beta)$. The Gibbs state is the sta
 - The trace condition $2\,\mathrm{Sc}(\tilde\rho)=1$ is independent of $\vec s$; the action does not enter it.
 - The eigenvalues $\lambda_\pm=\tfrac12(1\pm\lvert\vec s\rvert)$ are positive for $\lvert\vec s\rvert<1$ and non-negative on the boundary; the state space is the closed Bloch ball.
 - The entropy $S(\tilde\rho)$ is a function of $\lvert\vec s\rvert$ alone; it is invariant under rotations of the Bloch ball and unchanged by any rephasing that leaves the density element fixed.
-- The Gibbs state solves $\tilde\rho_\beta=e^{-\beta\tilde H_\Psi}/Z$ with $Z$ the trace of the exponential; the trace is one and the state is positive for every real $\beta$ and every Hermitian $\tilde H_\Psi$.
+- The Gibbs state solves $\tilde\rho_\beta=e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}/Z$ with $Z$ the trace of the exponential; the trace is one and the state is positive for every real $\beta$ and every Hermitian $\tilde H_{\Psi,\mathrm{ham}}$.
 - Varying the action with respect to the carrier gives the field equation; varying the free energy with respect to the state gives the Gibbs state. The two variations are over different objects and cannot be interchanged.
 
 ## The Limits
@@ -117,7 +117,7 @@ The von Neumann entropy, the relative entropy and the mutual information are fun
 
 ### I.18.d — The Gibbs State Is Selected by Free Energy, Not by the Action
 
-The action supplies the Hamiltonian $\tilde H_\Psi$; the Gibbs state is the exponential $e^{-\beta\tilde H_\Psi}/Z$ selected by stationarity of the free energy. The inverse temperature is a property of the preparation or the bath, not a coefficient of the Lagrangian. The exponential is a state-level object, while the Hamiltonian is a carrier-level object.
+The action supplies the Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}$; the Gibbs state is the exponential $e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}/Z$ selected by stationarity of the free energy. The inverse temperature is a property of the preparation or the bath, not a coefficient of the Lagrangian. The exponential is a state-level object, while the Hamiltonian is a carrier-level object.
 
 ### I.18.e — The Hamiltonian Is the Single Point of Contact
 
@@ -129,7 +129,7 @@ The promoted Hamiltonian is at once the generator of the state's unitary flow an
 - The action does not fix the state: the state is a positive normalised functional supplied by the informational sector.
 - Entropy, relative entropy, mutual information and the Gibbs state are state functionals; none is a term in the Lagrangian.
 - The Gibbs state is selected by the free-energy principle with the Hamiltonian supplied by the action.
-- In the qubit shadow the state is $\tilde\rho=\tfrac12(e_t+i\vec s\cdot\vec e)$ with $\lvert\vec s\rvert\le1$; the action fixes $\tilde H_\Psi$ and the state supplies $\vec s$.
+- In the qubit shadow the state is $\tilde\rho=\tfrac12(e_t+i\vec s\cdot\vec e)$ with $\lvert\vec s\rvert\le1$; the action fixes $\tilde H_{\Psi,\mathrm{ham}}$ and the state supplies $\vec s$.
 - The action and the state meet in the Hamiltonian; they do not derive each other.
 
 ## Status Ledger

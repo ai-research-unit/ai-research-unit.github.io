@@ -109,7 +109,7 @@ $$
 The spin observable along $z$ is $\tilde{S}_{\Psi,z} =\frac{1}{4\pi}\,i \vec e_z$. The Hamiltonian is therefore the Hermitian element of $\mathbb{B}_{\Psi}$
 
 $$
-\tilde H_\Psi = -\gamma B_0 \tilde{S}_{\Psi,z} = -\frac{f_{\mathrm{frq},L}}{2}\,i \vec e_z,
+\tilde H_{\Psi,\mathrm{ham}} = -\gamma B_0 \tilde{S}_{\Psi,z} = -\frac{f_{\mathrm{frq},L}}{2}\,i \vec e_z,
 $$
 
 with $\omega_L = \gamma B_0$.
@@ -170,9 +170,9 @@ The spin precesses in the $xy$-plane with angular frequency $\omega_L$, as expec
 
 ## What the Biquaternion Solution Illustrates
 
-1. The Hamiltonian is a Hermitian element of $\mathbb{B}_{\Psi}$. The observable $\tilde{S}_{\Psi,z} =\frac{1}{4\pi}i \vec e_z$ is an element of $\mathbb{B}_{\Psi}$, and the Hamiltonian $\tilde H_\Psi = -\gamma B_0 \tilde{S}_{\Psi,z}$ inherits this property. The Hamiltonian is a Hermitian element of the same subspace as the observables and the states.
+1. The Hamiltonian is a Hermitian element of $\mathbb{B}_{\Psi}$. The observable $\tilde{S}_{\Psi,z} =\frac{1}{4\pi}i \vec e_z$ is an element of $\mathbb{B}_{\Psi}$, and the Hamiltonian $\tilde H_{\Psi,\mathrm{ham}} = -\gamma B_0 \tilde{S}_{\Psi,z}$ inherits this property. The Hamiltonian is a Hermitian element of the same subspace as the observables and the states.
 
-2. The evolution operator is a unit-norm biquaternion. The exponential $\tilde{U}(r'_t) = \exp(-i\theta_{\mathrm{evo}}\sigma_3/2)$ is a unit-norm element of $\mathbb{B}$, lying in the real quaternion subspace $\mathbb{H}_\mathbb{B}$ for this particular Hamiltonian (because $\tilde H_\Psi$ is proportional to $i \vec e_z$, and the exponential of $\vec e_z$ is a real quaternion). The evolution is a rotor in the sense of geometric algebra.
+2. The evolution operator is a unit-norm biquaternion. The exponential $\tilde{U}(r'_t) = \exp(-i\theta_{\mathrm{evo}}\sigma_3/2)$ is a unit-norm element of $\mathbb{B}$, lying in the real quaternion subspace $\mathbb{H}_\mathbb{B}$ for this particular Hamiltonian (because $\tilde H_{\Psi,\mathrm{ham}}$ is proportional to $i \vec e_z$, and the exponential of $\vec e_z$ is a real quaternion). The evolution is a rotor in the sense of geometric algebra.
 
 The angle is $\theta_{\mathrm{evo}}=-\omega_L r'_t$. It is real because a real frequency and a real interval form it, and it is dimensionless because a frequency times a length is a number. The minus sign records the sign of the Hamiltonian, $-\frac{f_{\mathrm{frq},L}}{2}i\vec e_z$; the generator $\sigma_3/2$ is dimensionless, so it adds no dimension to the exponent.
 
@@ -229,7 +229,7 @@ We have solved a second exercise in quantum physics — the Larmor precession of
 
 In the standard formulation, the solution proceeds through ket vectors, Pauli matrices, the Hamiltonian, the evolution operator, and the expectation value, giving $\langle  S_x\rangle(r'_t) =\frac{1}{4\pi}\cos(\omega_L r'_t)$.
 
-In the biquaternion formulation, the solution proceeds through the idempotent $\tilde\Pi_{\mathrm{id},x}$, the Hermitian Hamiltonian $\tilde H_\Psi$, the unit-norm evolution biquaternion $\tilde{U}(r'_t)$, the evolved state $\tilde{Ϛ}_{\Psi}(r'_t)$, and the pairing formula, giving the same result.
+In the biquaternion formulation, the solution proceeds through the idempotent $\tilde\Pi_{\mathrm{id},x}$, the Hermitian Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}$, the unit-norm evolution biquaternion $\tilde{U}(r'_t)$, the evolved state $\tilde{Ϛ}_{\Psi}(r'_t)$, and the pairing formula, giving the same result.
 
 The two formulations agree, as they must. The biquaternion formulation makes explicit the algebraic structure of the evolution: the Hamiltonian is a Hermitian element of $\mathbb{B}_{\Psi}$, the evolution operator is a unit-norm biquaternion, the evolved state is the rotor conjugate of the initial state, and the expectation value is the normalised Hermitian form, read through the trace.
 
@@ -247,7 +247,7 @@ The two formulations agree, as they must. The biquaternion formulation makes exp
 | $\omega_L = \gamma B_0$ | Larmor frequency |
 | $\tilde\Pi_{\mathrm{id},x} = \tfrac{1}{2}(e_t + i\vec e_x)$ | Spin-up state along $x$ |
 | $\tilde{S}_{\Psi,x} =\frac{1}{4\pi} i\vec e_x$ | Spin observable along $x$ |
-| $\tilde H_\Psi = -\frac{f_{\mathrm{frq},L}}{2} i\vec e_z$ | Hamiltonian |
+| $\tilde H_{\Psi,\mathrm{ham}} = -\frac{f_{\mathrm{frq},L}}{2} i\vec e_z$ | Hamiltonian |
 | $\tilde{U}(r'_t) = \exp(-i\theta_{\mathrm{evo}}\sigma_3/2)$ | Evolution biquaternion |
 | $\theta_{\mathrm{pwt}}:=\omega_L r'_t$ | The precession angle |
 | $\theta_{\mathrm{spp}}:=\theta_{\mathrm{pwt}}/2$ | The spinor half-angle |

@@ -142,7 +142,7 @@ The object that does the breaking is a matrix; the object that carries the right
 
 $$
 Ξ\in\mathbf{15}\oplus\mathbf1,\qquad 16\ \text{real},\qquad
-\Delta_R\in(\mathbf4,\mathbf1,\mathbf2),\qquad 4\ \text{real}.
+\Delta_R\in(\mathbf4,\mathbf1,\mathbf2),\qquad 16\ \text{real}.
 $$
 
 The two fields do two jobs, and neither can do the other's.
@@ -167,7 +167,7 @@ The whole story in one table.
 | its value is the second weak factor | the copy structure of the stage doublet | $1$ |
 | endpoint | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ | $\mathbf{3+1+1=5}$ |
 
-The census makes the split explicit. The matrix supplies $16=6+10$ by itself; adding the four real components of $\Delta_R$ gives $20=9+11$, with nine eaten at $M_{\mathrm{VR}}$ and eleven surviving. Without the doublet the stage has no agent for $\mathrm{SU}(2)_R$; with it the rank-five group is broken at its own scale. The doublet carries an index the group above $M_{\mathrm{VR}}$ does not have, so it is stage content and leaves $b_0=34/3$ unchanged.
+The census makes the split explicit. The matrix supplies $16=6+10$ by itself; adding the sixteen real components of $\Delta_R$ gives $32=9+23$, with nine eaten at $M_{\mathrm{VR}}$ and twenty-three surviving — the matrix's ten, the doublet's radial mode and its twelve coloured components. Without the doublet the stage has no agent for $\mathrm{SU}(2)_R$; with it the rank-five group is broken at its own scale, and the lepton-line singlet of its $\mathbf4$ is what breaks the $B-L$ direction. The doublet carries the $\mathbf2$ of $\mathrm{SU}(2)_R$, an index the group above $M_{\mathrm{VR}}$ does not have, so it is stage content and leaves $b_0=34/3$ unchanged; its $\mathbf4$ components are extra scalars at the stage's own scale.
 
 Note what the table does not say. It does not say the sextet becomes anything. The sextet is eaten and its mass goes up, not down — the charge theorem and the confinement-scale theorem below are two independent reasons nothing else was possible.
 
@@ -297,7 +297,7 @@ The weak force is born at the restructuring, and the birth certificate is the ri
 
 The rank lemma is why it must be so. $\operatorname{rank}\mathfrak{su}(4)=3$, the endpoint costs $5$, and a subalgebra never outranks its algebra. So the weak factors are not pieces of $\mathrm{SU}(4)$; they arrive beside it — which is what "arrival" means here, and what $3+1+1=5$ certifies.
 
-The mechanism is two fields at one scale. $Ξ\in(\mathbf{15}\oplus\mathbf1)$ breaks $\mathrm{SU}(4)$ and eats the sextet; $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$ carries the right index, breaks $\mathrm{SU}(2)_R$, and supplies the three missing Goldstones. The breaking and the birth are one event with two aspects. The census is $20=9+11$ with the doublet, or $16=6+10$ without it.
+The mechanism is two fields at one scale. $Ξ\in(\mathbf{15}\oplus\mathbf1)$ breaks $\mathrm{SU}(4)$ and eats the sextet; $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$ carries the right index, breaks $\mathrm{SU}(2)_R$ and the $B-L$ direction through the lepton-line singlet of its $\mathbf4$, and supplies the three missing Goldstones. The breaking and the birth are one event with two aspects. The census is $32=9+23$ with the doublet, or $16=6+10$ without it.
 
 The sextet cannot do it, twice over. Charge: $Q=\pm\tfrac23$ sums to $\{0,\pm\tfrac43\}$ and never to $\pm1$, and the singlet is neutral identically. Mass: a bound state weighs at least its confinement scale, and that scale is $8.1691\times10^{-15}$. Both proofs are [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html)'s. Neither closure can be repaired by dynamics.
 
@@ -311,7 +311,7 @@ The price is one postulate, paid in a currency the corpus already spends, and th
 | $\mathfrak m$ | the leptoquark sextet, $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$, $Q=\pm\frac23$ |
 | $iD$ | the condensate $\operatorname{diag}(-3,1,1,1)$; $\operatorname{ad}(iD)$ has spectrum $0^{9},(\pm4i)^{3}$ |
 | $Ξ$ | the restructuring's scalar, a Hermitian $4\times4$ in $(\mathbf{15}\oplus\mathbf1)$, $16$ real components |
-| $\Delta_R$ | the stage doublet, $(\mathbf4,\mathbf1,\mathbf2)$, $4$ real components; it carries the right index and breaks $\mathrm{SU}(2)_R$ |
+| $\Delta_R$ | the stage doublet, $(\mathbf4,\mathbf1,\mathbf2)$, $16$ real components; it carries the right index and breaks $\mathrm{SU}(2)_R$ |
 | $M_{\mathrm{VR}}$ | the first breaking scale, $\gtrsim8.1691\times10^{-15}$ from $K_L\to\mu e$ |
 | $v_C,v$ | the restructuring and electroweak vacuum values, $v=8.0384\times10^{-18}$ |
 | $\Lambda_{\text{confine}}$ | the scale a bound state weighs at least, $=M_{\mathrm{VR}}$ here |

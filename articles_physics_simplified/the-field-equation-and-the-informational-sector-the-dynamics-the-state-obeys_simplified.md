@@ -5,7 +5,7 @@
 
 **Claim.** The field equation fixes the carrier's dynamics and, after promotion, the Hamiltonian $\hat H$; the state evolves by $\partial_t\tilde\rho=-(i/\hbar)[\hat H,\tilde\rho]$. The field equation does not fix the state, and the state does not modify the field equation. In the fluid form the same dynamics is continuity plus Hamilton–Jacobi with the quantum potential.
 
-**Symbols:** $\Phi$ carrier; $\delta S/\delta\Phi=0$ field equation; $\hat H$ promoted Hamiltonian; $\tilde\rho(t)$ state; $\tilde H_\Psi$ finite-dimensional Hamiltonian.
+**Symbols:** $\Phi$ carrier; $\delta S/\delta\Phi=0$ field equation; $\hat H$ promoted Hamiltonian; $\tilde\rho(t)$ state; $\tilde H_{\Psi,\mathrm{ham}}$ finite-dimensional Hamiltonian.
 
 ## The Load-Bearing Ideas
 

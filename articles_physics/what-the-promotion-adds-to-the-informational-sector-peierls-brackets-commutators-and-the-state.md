@@ -19,7 +19,7 @@ realising the observables on a Hilbert space (the Fock space of the mode expansi
 
 ## The Finite-Dimensional Check
 
-For a single qubit the promotion's commutator is the Pauli algebra: $[\tilde\sigma_i,\tilde\sigma_j]=2i\varepsilon_{ijk}\tilde\sigma_k$ in the standard normalisation, with $\tilde\sigma_i=i\vec e_i$ represented by the Pauli matrices. The reversible flow is conjugation by $\tilde U=e^{-it\tilde H_{\Psi}}$; the state is $\tilde\rho_{\Psi}=\tfrac12(e_t+i\vec s\cdot\vec e)$; the entropy is $S=-2\,\mathrm{Sc}(\tilde\rho_{\Psi}\log\tilde\rho_{\Psi})$. The check is that the promoted algebra's irreducible two-dimensional representation is exactly the qubit sector.
+For a single qubit the promotion's commutator is the Pauli algebra: $[\tilde\sigma_i,\tilde\sigma_j]=2i\varepsilon_{ijk}\tilde\sigma_k$ in the standard normalisation, with $\tilde\sigma_i=i\vec e_i$ represented by the Pauli matrices. The reversible flow is conjugation by $\tilde U=e^{-it\tilde H_{\Psi,\mathrm{ham}}}$; the state is $\tilde\rho_{\Psi}=\tfrac12(e_t+i\vec s\cdot\vec e)$; the entropy is $S=-2\,\mathrm{Sc}(\tilde\rho_{\Psi}\log\tilde\rho_{\Psi})$. The check is that the promoted algebra's irreducible two-dimensional representation is exactly the qubit sector.
 
 **What is checked and what is not.** The check verifies the algebraic identities: the commutator closes on the three Pauli directions with structure constants $2\varepsilon_{ijk}$, the unitary congruence preserves the trace and the spectrum of the state, and the entropy is a function of the two eigenvalues. It does not construct the field-theoretic Fock space from the qubit, nor the qubit from the field; that construction is the promotion declaration's, and the finite-dimensional factor is the framework's identification.
 
@@ -75,11 +75,11 @@ $$
 
 is zero on the pure boundary and maximal at the centre. It is a functional of the state and is not derived from the commutator.
 
-**The flow.** The promoted Hamiltonian $\tilde H_\Psi$ generates
+**The flow.** The promoted Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}$ generates
 
 $$
 \tilde\rho_\Psi(t)=\tilde U(t)\tilde\rho_\Psi(0)\tilde U(t)^{*},
-\qquad \tilde U(t)=e^{-it\tilde H_\Psi/\hbar}.
+\qquad \tilde U(t)=e^{-it\tilde H_{\Psi,\mathrm{ham}}/\hbar}.
 $$
 
 The unitary congruence preserves the spectrum and therefore the entropy. It moves the Bloch vector by a rotation; the length of the vector is a constant of the flow. The Heisenberg picture is the adjoint derivation $i\hbar\dot{\hat A}=[\hat A,\hat H_\Psi]$.
@@ -159,7 +159,7 @@ The promoted Hamiltonian is an operator, and its exponential acts on states by u
 | $[\cdot,\cdot]$ | commutator, $i\hbar\{\cdot,\cdot\}_P+O(\hbar^2)$ |
 | $\hat A$ | promoted observable |
 | $\tilde\rho_{\Psi}$ | state on the finite-dimensional algebra |
-| $\tilde U=e^{-it\tilde H_{\Psi}}$ | unitary evolution |
+| $\tilde U=e^{-it\tilde H_{\Psi,\mathrm{ham}}}$ | unitary evolution |
 
 ## Further Reading
 

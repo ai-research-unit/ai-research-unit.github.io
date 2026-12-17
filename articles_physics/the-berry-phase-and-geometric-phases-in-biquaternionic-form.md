@@ -13,7 +13,7 @@ A quantum system whose Hamiltonian is varied slowly around a closed loop in a pa
 
 The phase is computed by two routes. The first integrates the **Berry connection** $\mathcal{A}$ — a $\mathrm{U}(1)$ connection on the parameter space — around the loop; the second integrates the **Berry curvature** $\mathcal{F} = d\mathcal{A}$ over a surface that the loop bounds. Both routes are used below and checked against one another on an explicit example, because their agreement is the content of the statement that the phase is geometric.
 
-This article carries that construction into the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ of the companion articles, and asks what the algebra contributes. The state, observable and trace normalisations are those of [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) and are used unchanged in the operational core of this category ([Quantum Physics in the Biquaternion Framework: The Operational Core and the Frontier](quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier.html)); this article applies them and does not redefine them. The read-list notation is inherited unchanged: the algebra $\mathbb{B}$ with basis $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ and $\vec e_{\imath}^2 = -e_t$; the scalar imaginary $i$; the fixed-point subspaces $\mathbb{B}_{\Psi}$ (Hermitian, the informational sector), $\mathbb{B}_{\Phi}$ (anti-Hermitian, the material sector), $\mathbb{B}_{H}$ (real quaternions), and $\mathbb{B}_{C} = \mathrm{span}_{\mathbb{R}}\{e_t, ie_t\}$ (the centre); the Hermitian observable $\tilde Q_\Psi= q_t e_t + i\vec Q_\Psi$; the two value projectors $\tfrac12(e_t \pm i\vec{u})$; the spinor $\tilde{Ξ}$ in the closed subspace $\mathbb{B}\cdot\tfrac12(e_t+i\vec u)$ of the state module; and the scalar part $\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ of the Hermitian pairing.
+This article carries that construction into the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ of the companion articles, and asks what the algebra contributes. The state, observable and trace normalisations are those of [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) and are used unchanged in the operational core of this category ([Quantum Physics in the Biquaternion Framework: The Operational Core and the Frontier](quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier.html)); this article applies them and does not redefine them. The read-list notation is inherited unchanged: the algebra $\mathbb{B}$ with basis $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ and $\vec e_{\imath}^2 = -e_t$; the scalar imaginary $i$; the fixed-point subspaces $\mathbb{B}_{\Psi}$ (Hermitian, the informational sector), $\mathbb{B}_{\Phi}$ (anti-Hermitian, the material sector), $\mathbb{B}_{H}$ (real quaternions), and $\mathbb{B}_{C} = \mathrm{span}_{\mathbb{R}}\{e_t, ie_t\}$ (the centre); the Hermitian observable $\tilde H_\Psi= h_t e_t + i\vec h_\Psi$; the two value projectors $\tfrac12(e_t \pm i\vec{u})$; the spinor $\tilde{Ξ}$ in the closed subspace $\mathbb{B}\cdot\tfrac12(e_t+i\vec u)$ of the state module; and the scalar part $\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ of the Hermitian pairing.
 
 The article's findings are stated here in advance, so that the reader can hold them against the text.
 
@@ -27,7 +27,7 @@ The article's findings are stated here in advance, so that the reader can hold t
 
 ## The Adiabatic Setting and the Two Phases
 
-Let the Hamiltonian depend on a set of real parameters $R = (R_{1}, R_{2}, \dots)$ taking values in a parameter space $\mathcal{P}$, and let $\tilde H_\Psi(R) \in \mathbb{B}_{\Psi}$ be Hermitian with instantaneous eigenvalues $E_n(R)$ and eigen-spinors $\tilde{Ξ}_n(R)$ in the state module. The **adiabatic theorem** states that if the gap
+Let the Hamiltonian depend on a set of real parameters $R = (R_{1}, R_{2}, \dots)$ taking values in a parameter space $\mathcal{P}$, and let $\tilde H_{\Psi,\mathrm{ham}}(R) \in \mathbb{B}_{\Psi}$ be Hermitian with instantaneous eigenvalues $E_n(R)$ and eigen-spinors $\tilde{Ξ}_n(R)$ in the state module. The **adiabatic theorem** states that if the gap
 
 $$
 \mathcal{G}_{\mathrm{gap}}(R) = \min_{n_{\mathrm{band}} \neq n}\bigl|E_{n_{\mathrm{band}}}(R) - E_n(R)\bigr|
@@ -40,7 +40,7 @@ $$
 $$
 Both angles are real: the Berry angle because a geometric phase is real, the dynamical angle because $2\pi$ times an energy is real.
 
-Substituting into the Schrödinger equation $i\,\frac{1}{2\pi}\,c\partial/\partial r'_t\tilde{Ξ} = \tilde H_\Psi\tilde{Ξ}$, the dynamical factor cancels, and what remains is
+Substituting into the Schrödinger equation $i\,\frac{1}{2\pi}\,c\partial/\partial r'_t\tilde{Ξ} = \tilde H_{\Psi,\mathrm{ham}}\tilde{Ξ}$, the dynamical factor cancels, and what remains is
 
 $$
 d\gamma_{n}/dr'_t = i\,\langle \tilde{Ξ}_n(R(r'_t)),\frac{d}{dr'_t}\tilde{Ξ}_n(R(r'_t))\rangle_{*} ,
@@ -61,14 +61,14 @@ an integer multiple of $2\pi$. The closed-loop phase is therefore well defined *
 For a two-level system in the biquaternion framework, the relevant Hamiltonian is
 
 $$
-\tilde H_\Psi(\vec R) = \tfrac12\, i\,\vec R = \tfrac12\, i\,(R_1 \vec e_x + R_2 \vec e_y + R_3 \vec e_z) \in \mathbb{B}_{\Psi} ,
+\tilde H_{\Psi,\mathrm{ham}}(\vec R) = \tfrac12\, i\,\vec R = \tfrac12\, i\,(R_1 \vec e_x + R_2 \vec e_y + R_3 \vec e_z) \in \mathbb{B}_{\Psi} ,
 \qquad \vec R \in \mathbb{R}^3 ,
 $$
 
 which under the isomorphism $e_t \mapsto I$, $\vec e_{\imath} \mapsto -i_{\mathrm{mat}}\sigma_{\imath}$ (where $i_{\mathrm{mat}}$ is the matrix imaginary, the image of the scalar imaginary $i$) maps to the standard spin Hamiltonian $\tfrac12\vec R\cdot\boldsymbol{\sigma}$. Its spectral decomposition is the one inherited from the parent article,
 
 $$
-\tilde H_\Psi = \tfrac{R}{2}\,\tilde\Pi_{\mathrm{id},+}(\vec u_R) - \tfrac{R}{2}\,\tilde\Pi_{\mathrm{id},-}(\vec u_R) ,
+\tilde H_{\Psi,\mathrm{ham}} = \tfrac{R}{2}\,\tilde\Pi_{\mathrm{id},+}(\vec u_R) - \tfrac{R}{2}\,\tilde\Pi_{\mathrm{id},-}(\vec u_R) ,
 \qquad
 \tilde\Pi_{\mathrm{id},\pm}(\vec u_R) = \tfrac12\bigl(e_t \pm i\vec u_R\bigr) ,
 \qquad
@@ -87,7 +87,7 @@ which is exactly the **Bloch sphere** of pure states of $\mathbb{B}_{\Psi}$. Thi
 
 ## The Eigenstate Is a Spinor, Not an Idempotent
 
-The instantaneous eigenstate of $\tilde H_\Psi = \tfrac12 i\vec R$ is the idempotent $\tilde\Pi_{\mathrm{id},\pm}(\vec u_R)$. It is natural to try to build the Berry connection out of it. One cannot, and the reason is worth stating as a lemma, because it is the first place the framework's two notions of "state" separate.
+The instantaneous eigenstate of $\tilde H_{\Psi,\mathrm{ham}} = \tfrac12 i\vec R$ is the idempotent $\tilde\Pi_{\mathrm{id},\pm}(\vec u_R)$. It is natural to try to build the Berry connection out of it. One cannot, and the reason is worth stating as a lemma, because it is the first place the framework's two notions of "state" separate.
 
 Lemma (the idempotent is blind to the connection). Let $\tilde\Pi_{\mathrm{id}}(\digamma_{\mathrm{prm}})$ be a smooth family of idempotents with $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}) = 1$. Then
 
@@ -230,7 +230,7 @@ It is worth recording that the curvature is a **local** object while the connect
 Take a spin-1/2 in a magnetic field whose direction rotates at a fixed polar angle, so that in the biquaternion framework
 
 $$
-\tilde H_\Psi(r'_t) = \tfrac12\,i\,\vec R(r'_t) , \qquad
+\tilde H_{\Psi,\mathrm{ham}}(r'_t) = \tfrac12\,i\,\vec R(r'_t) , \qquad
 \vec R(r'_t) = R\bigl(\sin\theta_0\cos(\omega r'_t/c),\ \sin\theta_0\sin(\omega r'_t/c),\ \cos\theta_0\bigr) ,
 $$
 
@@ -299,7 +299,7 @@ $$
 
 giving $\gamma_- = +\theta_{\mathrm{sol}}/2$. In the representative adapted to the south pole the same band has $\mathcal{A}_{\theta_{\mathrm{azm}},(-)} = -\cos^2(\theta/2)$, which differs from the first by exactly $1$. Around the equator loop the two expressions give phases differing by $2\pi$: $+\pi$ against $-\pi$. Both are legitimate local descriptions of the same band, they differ by the non-single-valued phase $\exp(-i\theta_{\mathrm{azm}})$ on the overlap, and they define the same curvature, $+\tfrac12\sin\theta\,d\theta\wedge d\theta_{\mathrm{azm}}$. The physical content is the pair of statements $\gamma_- - \gamma_+ = \theta_{\mathrm{sol}}$ and $\gamma_\pm$ defined modulo $2\pi$; stating either phase as a single absolute real number requires choosing a patch, and the choice is not physical. This is the first trap of the introduction, made concrete.
 
-What was checked, and on what case. The spinor normalization $2\,\mathrm{Sc}(\tilde{Ξ}_{+}^{\dagger}\tilde{Ξ}_{+}) = 1$; the reproduction $\tilde{Ξ}_{+}\tilde{Ξ}_{+}^{\dagger} = \tilde\Pi_{\mathrm{id},+}(\vec u_R)$ of the idempotent; the eigenvalue equation $\tilde H_\Psi\tilde{Ξ}_{+} = \tfrac{R}{2}\tilde{Ξ}_{+}$; the spectral decomposition $\tilde H_\Psi = \tfrac{R}{2}\tilde\Pi_{\mathrm{id},+} - \tfrac{R}{2}\tilde\Pi_{\mathrm{id},-}$; the connection components above; the curvature; the two routes and their agreement on the five loops; the speed independence on a non-uniform reparametrization; and the $2\pi$ shift between the two patches of the spin-down band. All were recomputed in exact arithmetic from the quaternion multiplication rules, and the two-route agreement was in addition recomputed independently by numerical quadrature. No formula in this article rests on a single case chosen to fit it.
+What was checked, and on what case. The spinor normalization $2\,\mathrm{Sc}(\tilde{Ξ}_{+}^{\dagger}\tilde{Ξ}_{+}) = 1$; the reproduction $\tilde{Ξ}_{+}\tilde{Ξ}_{+}^{\dagger} = \tilde\Pi_{\mathrm{id},+}(\vec u_R)$ of the idempotent; the eigenvalue equation $\tilde H_{\Psi,\mathrm{ham}}\tilde{Ξ}_{+} = \tfrac{R}{2}\tilde{Ξ}_{+}$; the spectral decomposition $\tilde H_{\Psi,\mathrm{ham}} = \tfrac{R}{2}\tilde\Pi_{\mathrm{id},+} - \tfrac{R}{2}\tilde\Pi_{\mathrm{id},-}$; the connection components above; the curvature; the two routes and their agreement on the five loops; the speed independence on a non-uniform reparametrization; and the $2\pi$ shift between the two patches of the spin-down band. All were recomputed in exact arithmetic from the quaternion multiplication rules, and the two-route agreement was in addition recomputed independently by numerical quadrature. No formula in this article rests on a single case chosen to fit it.
 
 ## Quantisation on a Closed Surface
 
@@ -383,7 +383,7 @@ So the eigenbundle of a two-band Hamiltonian over the Bloch sphere exists becaus
 
 Every phase computed so far is a single real number modulo $2\pi$. That is the **abelian** case, and it holds because the traversed level is non-degenerate: the two eigenvalues $\eta_{\pm} = h_t \pm |\vec h_\Psi|$ of the Hamiltonian are distinct, the eigen-idempotents $\tilde\Pi_{\mathrm{id},\pm}(\vec u_\Psi)$ are rank one, and the adiabatic evolution acquires one phase, not a matrix of phases. The general adiabatic theorem for a degenerate level replaces the connection by a matrix-valued one-form and the phase by a $*$-unitary matrix on the degenerate subspace; that is the non-abelian, or Wilczek–Zee, case, and it is a genuinely different object.
 
-Which case is available here. For a single-qubit Hamiltonian the degeneracy condition is $h_t + |\vec h_\Psi| = h_t - |\vec h_\Psi|$, i.e. $|\vec h_\Psi| = 0$, i.e. $\vec h_\Psi = 0$. So the only degenerate Hamiltonian in $\mathbb{B}_{\Psi}$ is a multiple of the identity, $\tilde H_\Psi = h_t e_t$, for which the two levels coincide and the eigen-idempotents are not defined at all. That is the same point at which the gap closes and the adiabatic theorem fails. There is therefore no level of multiplicity greater than one in a single-qubit framework: degeneracy and gap closing coincide, and the abelian case is the only case. The non-abelian Berry phase requires a level of dimension greater than one separated from the rest of the spectrum, which in this framework means at least three levels, hence at least $\mathbb{B}^{\otimes n}$ for $n \geq 2$. The parent article leaves the tensor product $\mathbb{B}^{\otimes_\mathbb{C} n} \cong M_{2^n}(\mathbb{C})$ as an open question, so the non-abelian case is out of reach of the present article and is recorded as a gap rather than approximated.
+Which case is available here. For a single-qubit Hamiltonian the degeneracy condition is $h_t + |\vec h_\Psi| = h_t - |\vec h_\Psi|$, i.e. $|\vec h_\Psi| = 0$, i.e. $\vec h_\Psi = 0$. So the only degenerate Hamiltonian in $\mathbb{B}_{\Psi}$ is a multiple of the identity, $\tilde H_{\Psi,\mathrm{ham}} = h_t e_t$, for which the two levels coincide and the eigen-idempotents are not defined at all. That is the same point at which the gap closes and the adiabatic theorem fails. There is therefore no level of multiplicity greater than one in a single-qubit framework: degeneracy and gap closing coincide, and the abelian case is the only case. The non-abelian Berry phase requires a level of dimension greater than one separated from the rest of the spectrum, which in this framework means at least three levels, hence at least $\mathbb{B}^{\otimes n}$ for $n \geq 2$. The parent article leaves the tensor product $\mathbb{B}^{\otimes_\mathbb{C} n} \cong M_{2^n}(\mathbb{C})$ as an open question, so the non-abelian case is out of reach of the present article and is recorded as a gap rather than approximated.
 
 *Reading of the symbol.* $\mathbb{B}^{\otimes_\mathbb{C} n}$ is the tensor power over $\mathbb{C}$, isomorphic to $M_{2^{n}}(\mathbb{C})$ on $S^{\otimes n}=\mathbb{C}^{2^{n}}$; the reading of the register is fixed in [Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts](../articles_maths/tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html).
 
@@ -406,7 +406,7 @@ The relation to the framework's own connection is an analogy. The abelian connec
 What the framework does supply, beyond the rewriting, is a set of structural placements.
 
 - The parameter space is the state space. For the two-level Hamiltonian the effective parameter space is the Bloch sphere $S^2$, which is the manifold of idempotents $\tilde\Pi_{\mathrm{id},+}(\vec{u})$ of $\mathbb{B}_{\Psi}$ — the pure states of the informational sector. The Berry connection is thus a connection on a bundle over the space of pure states, and the Chern number is a property of that space's topology. This is a genuine placement: the framework names both the state space and the parameter space as the same canonical object.
-- One pairing for the Born rule and the connection.  Both $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*})$ and $\mathcal{A}_{\imath}$ are built from the Hermitian form of the state module, read through the scalar part; the framework makes it visible that the Born rule and the Berry connection are two interpretations of one bilinear form.- The structure group is already in the algebra. The $\mathrm{U}(1)$ of the Berry phase is the $*$-unitary part of the centre $\mathbb{B}_{C}$ — the same group, in the same algebra, that the minimal coupling article attaches to electromagnetism. The framework does not have to be supplied with a phase group; it has one.
+- One pairing for the Born rule and the connection.  Both $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$ and $\mathcal{A}_{\imath}$ are built from the Hermitian form of the state module, read through the scalar part; the framework makes it visible that the Born rule and the Berry connection are two interpretations of one bilinear form.- The structure group is already in the algebra. The $\mathrm{U}(1)$ of the Berry phase is the $*$-unitary part of the centre $\mathbb{B}_{C}$ — the same group, in the same algebra, that the minimal coupling article attaches to electromagnetism. The framework does not have to be supplied with a phase group; it has one.
 - The connection requires the spinor, not the density matrix. The lemma $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\partial/\partial R_{\imath}\tilde\Pi_{\mathrm{id}}) = 0$ is the cleanest form of the statement that the geometric phase is a property of the module vector's phase, not of the Bloch-ball point. The framework forces the distinction between the spinor and the idempotent that the algebraic formulation otherwise leaves implicit.
 - The same scalar imaginary. The $i$ in $\mathcal{A} = i\langle\tilde{Ξ},d\tilde{Ξ}\rangle_{*}$ is the central scalar imaginary that also appears in $i r'_t$, in the central phase $\exp(i\theta_{\mathrm{cph}})$, and as the complex structure of the state module. The minimal coupling article flagged the shared generator as possibly vacuous because the phase is central; the Berry connection adds a third appearance without resolving the question. It is recorded as an observation, not a result.
 - The classical counterpart is the same holonomy. Hannay's angle is the classical counterpart of the Berry phase, and *Hannay's Angles and the Classical Geometric Phase in Biquaternionic Form* derives it on the coadjoint orbit of a classical spin, where the angle is the accumulated twist of the rotor about the direction and the loop is the cycle of the slowly varied parameters. The quantum statement here and the classical statement there are one geometric fact on two state spaces: the Bloch sphere of $\mathbb{B}_{\Psi}$ and the orbit of a pure quaternion. The factor $\tfrac12$ of the half-solid-angle rule appears in both, and for the same reason — the rotor covers the rotation twice.
@@ -455,7 +455,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 
 The Berry phase is the geometric phase acquired by an adiabatic eigenstate around a closed loop in parameter space. It is computed by two equivalent routes, the line integral of the **Berry connection** and the surface integral of the **Berry curvature**, and it is defined modulo $2\pi$ because a rephasing of the eigenstate is a local transformation.
 
-In the biquaternion framework the instantaneous eigenstate of $\tilde H_\Psi = \tfrac12 i\vec R$ is the idempotent $\tilde\Pi_{\mathrm{id},\pm}(\vec u_R)$, but the idempotent is **blind** to the connection: $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\partial/\partial R_{\imath}\tilde\Pi_{\mathrm{id}}) = 0$ identically. The connection is carried by the **spinor** $\tilde{Ξ}$ of the carrier $\mathbb{B}\tilde\Pi_{\mathrm{id}}$, a closed subspace of complex dimension two, and is defined by the Hermitian form of the state module, read through the scalar part,
+In the biquaternion framework the instantaneous eigenstate of $\tilde H_{\Psi,\mathrm{ham}} = \tfrac12 i\vec R$ is the idempotent $\tilde\Pi_{\mathrm{id},\pm}(\vec u_R)$, but the idempotent is **blind** to the connection: $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\partial/\partial R_{\imath}\tilde\Pi_{\mathrm{id}}) = 0$ identically. The connection is carried by the **spinor** $\tilde{Ξ}$ of the carrier $\mathbb{B}\tilde\Pi_{\mathrm{id}}$, a closed subspace of complex dimension two, and is defined by the Hermitian form of the state module, read through the scalar part,
 
 $$
 \mathcal{A}_{\imath} = i\,\frac{\mathrm{Sc}\!\left(\tilde{Ξ}^{\dagger}\partial/\partial R_{\imath}\tilde{Ξ}\right)}{\mathrm{Sc}\!\left(\tilde{Ξ}^{\dagger}\tilde{Ξ}\right)} ,
@@ -482,7 +482,8 @@ The level is non-degenerate throughout, so the phase is abelian; the non-abelian
 | $\mathbb{B}_{C} = \mathrm{span}_{\mathbb{R}}\{e_t, ie_t\}$ | Centre of the algebra; $\mathrm{U}(1) = \mathrm{U}(\mathbb{B}_{C})$ its $*$-unitary part |
 | $\mathbb{B}_{\Psi}, \mathbb{B}_{\Phi}$ | Hermitian (informational) and anti-Hermitian (material) sectors |
 | $\mathbb{B}_{H}$ | Real-quaternion subspace |
-| $\tilde H_\Psi = h_t e_t + i\vec h_\Psi$ | Hermitian Hamiltonian, the energy; the general observable is $\tilde Q_\Psi$ |
+| $\tilde H_\Psi = h_t e_t + i\vec h_\Psi$ | General Hermitian observable |
+| $\tilde H_{\Psi,\mathrm{ham}} = h_t e_t + i\vec h_\Psi$ | Hermitian Hamiltonian, the energy |
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec{u}) = \tfrac12(e_t \pm i\vec{u})$ | Idempotent (pure state / eigen-idempotent) |
 | $\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ | Scalar part of the Hermitian pairing (Born rule and the connection) |
 | $\langle\tilde{Ξ}_1,\tilde{Ξ}_2\rangle_{*}=\mathrm{Sc}(\tilde{Ξ}_1^{\dagger}\tilde{Ξ}_2)$ | Module Hermitian pairing of spinors |

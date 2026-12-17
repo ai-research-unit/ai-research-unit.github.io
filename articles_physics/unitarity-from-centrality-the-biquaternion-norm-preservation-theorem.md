@@ -77,9 +77,9 @@ Conversely, if $Z=\pm i e_t$ is central, then for Hermitian $H$, $(ZH)^{*}=HZ^{*
 
 ## The Non-Central Counterexample
 
-The hypothesis "for every Hermitian generator" is load-bearing. Let $Z=\vec e_z$, which is a non-central root of $-e_t$ since $\vec e_z^{\,2}=-e_t$, and take the Hermitian element $\tilde H_\Psi=i\vec e_x$. The generator is
+The hypothesis "for every Hermitian generator" is load-bearing. Let $Z=\vec e_z$, which is a non-central root of $-e_t$ since $\vec e_z^{\,2}=-e_t$, and take the Hermitian element $\tilde H_{\Psi,\mathrm{ham}}=i\vec e_x$. The generator is
 $$
-\tilde H_\Psi Z=(i\vec e_x)\vec e_z=i(\vec e_x\vec e_z)=-i\vec e_y.
+\tilde H_{\Psi,\mathrm{ham}} Z=(i\vec e_x)\vec e_z=i(\vec e_x\vec e_z)=-i\vec e_y.
 $$
 Now $(-i\vec e_y)^{*}=i(-\vec e_y)=-i\vec e_y$, so the generator is **Hermitian**, not anti-Hermitian. Its exponential $\exp(t(-i\vec e_y))$ has the eigenvalues $e^{\pm t}$ and does not preserve the Hermitian norm; the norm of a vector in the growing eigenline increases. The non-central root $\vec e_z$ therefore works, if at all, only for the Hermitian elements that commute with it, and it fails for the complementary ones. The same argument applies to any pure unit quaternion $\vec n$ and any Hermitian element with a component perpendicular to $\vec n$.
 
@@ -87,13 +87,13 @@ If one restricts the allowed generators to the commutant of a chosen non-central
 
 ## The Unitary Group, the Flow and the Matrix Image
 
-For a fixed Hermitian Hamiltonian $\tilde H_\Psi$, the exponential
+For a fixed Hermitian Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}$, the exponential
 $$
-U(t)=\exp\bigl(it\tilde H_\Psi\bigr)
+U(t)=\exp\bigl(it\tilde H_{\Psi,\mathrm{ham}}\bigr)
 $$
 is $*$-unitary for every real $t$, and its infinitesimal action on the algebra is the inner derivation
 $$
-\frac{d}{dt}\Bigl|_{0}U(t)\tilde Q U(t)^{*}=i\bigl[\tilde H_\Psi,\tilde Q\bigr].
+\frac{d}{dt}\Bigl|_{0}U(t)\tilde Q U(t)^{*}=i\bigl[\tilde H_{\Psi,\mathrm{ham}},\tilde Q\bigr].
 $$
 In the $\mathsf M_2(\mathbb C)$ image this is the ordinary Schrödinger evolution. The group of all $*$-unitary elements is $\mathrm U(2)$; every element of $\mathrm U(2)$ is $\exp(iH)$ for some Hermitian $H$, so the exponential of Hermitian generators fills the compact group. The central phase $e^{i\varphi}$ acts trivially on states, because $\operatorname{Ad}_{e^{i\varphi}e_t}$ is the identity conjugation; the physical group is $\mathrm U(2)/\mathrm U(1)\cong\mathrm{SO}(3)$ acting on the Bloch ball by rotations.
 

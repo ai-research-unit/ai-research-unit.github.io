@@ -251,11 +251,11 @@ It is worth stating what is not claimed. The framework does not derive the Landa
 
 ## Finite-Dimensional Quantum Form and Cross-Checks
 
-The classical statement of this article is the diagonal, degenerate limit of a finite-dimensional quantum bound. For a system with density operator $\tilde\rho$ on a finite-dimensional carrier, Hamiltonian $\tilde H_{\Psi}$ and thermal reference $\tilde\rho_\beta=e^{-\beta\tilde H_{\Psi}}/Z$, a reset to a specified final state $\tilde\sigma$ costs at least
+The classical statement of this article is the diagonal, degenerate limit of a finite-dimensional quantum bound. For a system with density operator $\tilde\rho$ on a finite-dimensional carrier, Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}$ and thermal reference $\tilde\rho_\beta=e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}/Z$, a reset to a specified final state $\tilde\sigma$ costs at least
 $$
 W_{\mathrm{cost}}\ge F_\beta(\tilde\sigma)-F_\beta(\tilde\rho),
 \qquad
-F_\beta(\tilde\rho)=2\,\mathrm{Sc}(\tilde\rho\tilde H_{\Psi})
+F_\beta(\tilde\rho)=2\,\mathrm{Sc}(\tilde\rho\tilde H_{\Psi,\mathrm{ham}})
 -\beta^{-1}S(\tilde\rho),
 $$
 with $S(\tilde\rho)=-2\,\mathrm{Sc}(\tilde\rho\log\tilde\rho)$. If the Hamiltonian is degenerate on the support of the reset, the energy terms cancel and the bound reduces to
@@ -264,7 +264,7 @@ W_{\mathrm{cost}}\ge \beta^{-1}\bigl(S(\tilde\rho)-S(\tilde\sigma)\bigr).
 $$
 For a classical bit erased to a pure pointer state this is the familiar $\beta^{-1}\log2$. The factor $2\,\mathrm{Sc}$ is the same trace convention used in the thermal articles: on a rank-one idempotent $2\,\mathrm{Sc}(\widetilde\Pi)=1$, so the maximally mixed qubit has $S=\log2$ and the entropy-only erasure cost is $\beta^{-1}\log2$. The classical Landauer price is therefore not an independent formula; it is the special case in which the state is diagonal in a degenerate pointer basis.
 
-**The thermal qubit check.** Take the shifted Hamiltonian $\tilde H_{\Psi}=\omega\widetilde\Pi_{\mathrm{id},-}$ and $\beta\omega=\log3$, so $p_0=3/4$, $p_1=1/4$ and $S=0.562335$ nats. Erasing this thermal state to the ground state $\widetilde\Pi_{\mathrm{id},+}$ has free-energy cost
+**The thermal qubit check.** Take the shifted Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\mathrm{id},-}$ and $\beta\omega=\log3$, so $p_0=3/4$, $p_1=1/4$ and $S=0.562335$ nats. Erasing this thermal state to the ground state $\widetilde\Pi_{\mathrm{id},+}$ has free-energy cost
 $$
 F_\beta(\widetilde\Pi_{\mathrm{id},+})-F_\beta(\tilde\rho_\beta)
 =0-\left(\frac{\omega}{4}-\beta^{-1}0.562335\right)
@@ -274,7 +274,7 @@ This is lower than the entropy-only value $\beta^{-1}S=0.51198\,\omega$ by the e
 
 **Coherence and the quantum cost.** For a qubit with Bloch vector $\vec s$, the von Neumann entropy is $S=h((1+|\vec s|)/2)$, and the reset cost in a degenerate Hamiltonian is $\beta^{-1}S$. A pure coherent state ($|\vec s|=1$) has zero entropy and zero minimum erasure cost; a maximally mixed state ($|\vec s|=0$) has the full $\beta^{-1}\log2$. The cost depends on the spectrum of $\tilde\rho$, not on the pointer basis in which the state is written. Coherences between energy levels contribute to the entropy in the same way as populations; dephasing without a change of spectrum is not an erasure, and it has a separate thermodynamic cost in the resource accounting. The classical formula in the main text assumes a diagonal density operator in the memory basis and a degenerate Hamiltonian; both assumptions should be stated whenever the one-bit value is quoted.
 
-**The exchange rate with the material sector.** The material-informational exchange rate of this article is $\beta^{-1}=k_BT$ (in energy per nat, or $k_BT\log2$ per bit). The finite-dimensional quantum formula makes the rate explicit: the entropy change is in nats, the free energy in energy units, and the conversion factor is $\beta^{-1}$. The biquaternion material-sector energy is not redefined by the quantum formula; the same $\tilde H_{\Psi}$ and the same trace $2\,\mathrm{Sc}$ are used. The companion quantum article contains the derivation from the system-plus-bath relative entropy and the feedback bound; this section records the finite-dimensional result so that the classical ledger can be checked against it in the degenerate limit.
+**The exchange rate with the material sector.** The material-informational exchange rate of this article is $\beta^{-1}=k_BT$ (in energy per nat, or $k_BT\log2$ per bit). The finite-dimensional quantum formula makes the rate explicit: the entropy change is in nats, the free energy in energy units, and the conversion factor is $\beta^{-1}$. The biquaternion material-sector energy is not redefined by the quantum formula; the same $\tilde H_{\Psi,\mathrm{ham}}$ and the same trace $2\,\mathrm{Sc}$ are used. The companion quantum article contains the derivation from the system-plus-bath relative entropy and the feedback bound; this section records the finite-dimensional result so that the classical ledger can be checked against it in the degenerate limit.
 
 **What is not claimed.** The quantum bound is a lower bound on supplied work in the idealised model of a bath at fixed $\beta$ returned to equilibrium. It does not assert that every physical erasure attains the bound, does not include the finite-bath corrections, and does not replace the field-level entropy balance of the material sector. It also does not claim that a quantum memory can be erased at the entropy-only price when the Hamiltonian is nondegenerate; in that case the free-energy difference is the general statement. The classical Landauer formula is recovered only after taking the degenerate, diagonal limit, and the cross-check at $\beta\omega=\log3$ shows exactly how the energy term enters away from that limit.
 

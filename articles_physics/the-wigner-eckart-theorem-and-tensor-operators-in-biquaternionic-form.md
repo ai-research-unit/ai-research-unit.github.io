@@ -253,7 +253,7 @@ The general lesson is the one the counting predicts: the product of two rank-$1$
 
 ## The Pairing and the Born Rule
 
-The matrix elements of a tensor operator can be extracted from traces, which is the form in which the framework's Born rule is stated. For a state idempotent $\tilde\Pi_{\mathrm{id}}$ and an observable $\tilde Q_\Psi$,
+The matrix elements of a tensor operator can be extracted from traces, which is the form in which the framework's Born rule is stated. For a state idempotent $\tilde\Pi_{\mathrm{id}}$ and an observable $\tilde H_\Psi$,
 
 $$
 2\,\mathrm{Sc}\left(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi\right),
@@ -295,7 +295,7 @@ The Wigner–Eckart theorem in the biquaternion framework is the standard factor
 The article established the following.
 
 - **Tensor operators.** An irreducible tensor operator of rank $k$ is a family $T_{k,\imath}$, $\mu=-k,\dots,k$, with $[\tilde S_{\Psi,\mathrm{tot},3},T_{k,\imath}]=\frac{1}{2\pi}\,\mu\,T_{\imath}^{(k)}$ and $[\tilde S_{\Psi,\mathrm{tot},\pm},T_{k,\imath}]=\frac{1}{2\pi}\sqrt{(k\mp \mu)(k\pm \mu+1)}T_{k,\imath\pm1}$; a vector operator is the case $k=1$, with spherical components $T^{(1)}_0=T_3$, $T^{(1)}_{\pm1}=\mp\tfrac{1}{\sqrt2}(T_1\pm iT_2)$.
-- **The algebra's own tensor operator.** The adjoint action $x\mapsto[\tilde S_{\Psi,i},x]$ is a derivation; on the imaginary units $[\tilde S_{\Psi,i},i\vec e_{\imath}]=i^{2}\,\frac{1}{2\pi}\,\epsilon_{i\imath l}\,\vec e_{l}$, so $\tilde U_{\mathrm{gen},k}=i\vec e_{\imath}$ is a rank-$1$ tensor operator with $(\tilde U_{\mathrm{gen}})^{(1)}_{\pm1}=\mp2\pi \sqrt2\tilde S_{\Psi,\pm}$. A Hermitian element splits as $\tilde Q_\Psi=h_t\,e_t+iv_{\imath}\vec e_{\imath}$, a rank-$0$ plus a rank-$1$ piece, and $\mathbb{B}=\mathbb{C}e_t\oplus W$ with $W\cong V_1$ under the adjoint action.
+- **The algebra's own tensor operator.** The adjoint action $x\mapsto[\tilde S_{\Psi,i},x]$ is a derivation; on the imaginary units $[\tilde S_{\Psi,i},i\vec e_{\imath}]=i^{2}\,\frac{1}{2\pi}\,\epsilon_{i\imath l}\,\vec e_{l}$, so $\tilde U_{\mathrm{gen},k}=i\vec e_{\imath}$ is a rank-$1$ tensor operator with $(\tilde U_{\mathrm{gen}})^{(1)}_{\pm1}=\mp2\pi \sqrt2\tilde S_{\Psi,\pm}$. A Hermitian element splits as $\tilde H_\Psi=h_t\,e_t+iv_{\imath}\vec e_{\imath}$, a rank-$0$ plus a rank-$1$ piece, and $\mathbb{B}=\mathbb{C}e_t\oplus W$ with $W\cong V_1$ under the adjoint action.
 - **The ceiling.** A single factor of $\mathbb{B}$ carries only tensor operators of ranks $0$ and $1$; rank $k\ge2$ requires a product of $k$ vector operators, hence a tensor power of the algebra.
 - **The theorem.** $\langle e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}},T_{k,\imath}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\rangle_{*}=C^{s_{\mathrm{fin}},s_{\mathrm{fin},z}}_{s_{\mathrm{tot}},s_{\mathrm{tot},z};\,k,\imath}T^{(k)}_{\mathrm{red}}(s_{\mathrm{fin}},s_{\mathrm{tot}})$, with selection rules $s_{\mathrm{fin},z}=s_{\mathrm{tot},z}+\mu$ and $|s_{\mathrm{tot}}-k|\le s_{\mathrm{fin}}\le s_{\mathrm{tot}}+k$; for $k=0$ it reduces to Schur's lemma for the trivial representation.
 - **Verification.** For the one-particle spin as a vector operator under the total spin, the ratios of matrix elements to Clebsch–Gordan coefficients are $+1/\sqrt2$, $-\sqrt3/2$ and $+1/2$ for $(s_{\mathrm{fin}},s_{\mathrm{tot}})=(1,1),(0,1),(1,0)$ in units of $\frac{1}{2\pi}$, independent of $(s_{\mathrm{tot},z},\mu,s_{\mathrm{fin},z})$ in each case; for the total spin on the triplet the reduced matrix element is $\sqrt2\,\frac{1}{2\pi}$. For the algebra's own vector operator $i\vec e_{\imath}$ acting on the adjoint multiplet $W$, $\mathrm{ad}_{i\vec e_k}a=4\pi\tilde S_{\Psi,\mathrm{adj},k}$ and the reduced matrix element is $2\sqrt2$ in units of $\frac{1}{2\pi}$.
@@ -317,7 +317,7 @@ The article established the following.
 | $\langle e_{s_{\mathrm{fin}},s_{\mathrm{fin},z}},T_{k,\imath}e_{s_{\mathrm{tot}},s_{\mathrm{tot},z}}\rangle_{*}$ | Matrix element as module-vector pairing |
 | $T^{(k)}_{\mathrm{red}}(s_{\mathrm{fin}},s_{\mathrm{tot}})$ | Reduced matrix element |
 | $C^{s_{\mathrm{fin}},s_{\mathrm{fin},z}}_{s_{\mathrm{tot}},s_{\mathrm{tot},z};\,k,\imath}$ | Imported scalar Clebsch–Gordan coefficient (Condon–Shortley), not a state-space bracket |
-| $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*})=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi)=2\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*})$ | Scalar-part reading at normalisation (Born rule) |
+| $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi)=2\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$ | Scalar-part reading at normalisation (Born rule) |
 
 ## Further Reading
 

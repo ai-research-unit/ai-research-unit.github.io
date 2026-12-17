@@ -296,9 +296,9 @@ There is no multiplicative sign. **A function $\chi$ on the operator space with 
 **The sector's product is a spin-factor product.** Writing a sector element by its real weight and its direction,
 
 $$
-\tilde H_\Psi=\lambda e_t+i\vec v,\qquad
+\tilde H_{\Psi,\mathrm{ham}}=\lambda e_t+i\vec v,\qquad
 \tilde K_\Psi=\mu e_t+i\vec w,\qquad
-\tilde H_\Psi\circ\tilde K_\Psi\equiv\tfrac12\{\tilde H_\Psi,\tilde K_\Psi\}
+\tilde H_{\Psi,\mathrm{ham}}\circ\tilde K_\Psi\equiv\tfrac12\{\tilde H_{\Psi,\mathrm{ham}},\tilde K_\Psi\}
 =(\lambda\mu+\vec v\cdot\vec w)\,e_t+i\bigl(\lambda\vec w+\mu\vec v\bigr),
 $$
 

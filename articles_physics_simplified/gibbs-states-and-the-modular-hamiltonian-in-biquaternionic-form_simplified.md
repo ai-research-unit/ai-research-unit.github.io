@@ -3,9 +3,9 @@
 ----> <a href="../articles_physics/gibbs-states-and-the-modular-hamiltonian-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The finite-dimensional Gibbs state is $\tilde\rho_\beta=e^{-\beta\tilde H_\Psi}/Z$ with $Z=2\mathrm{Sc}(e^{-\beta\tilde H_\Psi})$; it uniquely minimises $U-\beta^{-1}S$; its modular Hamiltonian is $K=-\log\tilde\rho_\beta=\beta\tilde H_\Psi+\log Z\,e_t$ and the modular flow is conjugation by $\tilde\rho_\beta^{it}$.
+**Claim.** The finite-dimensional Gibbs state is $\tilde\rho_\beta=e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}/Z$ with $Z=2\mathrm{Sc}(e^{-\beta\tilde H_{\Psi,\mathrm{ham}}})$; it uniquely minimises $U-\beta^{-1}S$; its modular Hamiltonian is $K=-\log\tilde\rho_\beta=\beta\tilde H_{\Psi,\mathrm{ham}}+\log Z\,e_t$ and the modular flow is conjugation by $\tilde\rho_\beta^{it}$.
 
-**Symbols:** $\tilde H_\Psi$ Hermitian Hamiltonian in $\mathbb{B}_\Psi$; $\beta$ inverse temperature; $Z$ partition function; $\rho_\beta$ Gibbs state; $K$ modular Hamiltonian.
+**Symbols:** $\tilde H_{\Psi,\mathrm{ham}}$ Hermitian Hamiltonian in $\mathbb{B}_\Psi$; $\beta$ inverse temperature; $Z$ partition function; $\rho_\beta$ Gibbs state; $K$ modular Hamiltonian.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@ $\tilde\rho_\beta$ is spectral, positive, of weight one. For every state $\tilde
 
 ### 2. The modular Hamiltonian and flow
 
-$K=-\log\tilde\rho_\beta=\beta\tilde H_\Psi+\log Z\,e_t$ generates $\sigma_t(X)=\tilde\rho_\beta^{it}X\tilde\rho_\beta^{-it}$. $K$ and $\beta H$ generate the same group up to an additive scalar; imaginary time has period $\beta$.
+$K=-\log\tilde\rho_\beta=\beta\tilde H_{\Psi,\mathrm{ham}}+\log Z\,e_t$ generates $\sigma_t(X)=\tilde\rho_\beta^{it}X\tilde\rho_\beta^{-it}$. $K$ and $\beta H$ generate the same group up to an additive scalar; imaginary time has period $\beta$.
 
 ### 3. The boundary
 

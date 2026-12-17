@@ -85,7 +85,7 @@ Two scales, and each has a different status.
 | $M_{\mathrm{VR}}$ | fixed by $\alpha_4=\alpha_s$ | $8.17\times10^{-15}$ |
 | $v$ | measured | $8.04\times10^{-18}$ |
 
-The ordering is forced, and the reason is separation of sectors. The three vacua act on disjoint factors — $Ξ$ on $\mathrm{SU}(4)$, $\Delta_R$ on $\mathrm{SU}(2)_R$, $H$ on the electroweak group — so none can undo another, and the order is fixed by the scales alone. One condition fixes the order: the field of each step must carry that step's index.
+The ordering is forced, and the reason is separation of sectors. The three vacua act on different factors — $Ξ$ on $\mathrm{SU}(4)$, $\Delta_R$ on $\mathrm{SU}(2)_R$ and, through the lepton-line singlet of its $(\mathbf4,\mathbf1,\mathbf2)$, on the $B-L$ direction inside $\mathrm{SU}(4)$, $H$ on the electroweak group — so none can undo another, and the order is fixed by the scales alone. One condition fixes the order: the field of each step must carry that step's index.
 
 (a) A field breaks a factor only if it transforms under it. With no index on the factor there is no generator to act on the vacuum, so nothing can be broken. $Ξ$ is a $\mathbf{15}\oplus\mathbf1$ of $\mathrm{SU}(4)$ and a singlet under the weak factors: it can break $\mathrm{SU}(4)$, and nothing more. $\Delta_R$ is a $(\mathbf4,\mathbf1,\mathbf2)$: it carries the right index and breaks $\mathrm{SU}(2)_R$. $H$ is blind to the block: it breaks the electroweak group, and that step is the Standard Model's rather than this model's. This is a statement about the multiplet list, and it is what assigns each step its field.
 
@@ -128,7 +128,7 @@ g_{B-L}(M_{\mathrm{VR}})=g_4(M_{\mathrm{VR}}),\qquad
 g_L(M_{\mathrm{VR}}),\ g_R(M_{\mathrm{VR}})\ \text{free}.
 $$
 
-The first two are inheritance; the last two are matched only by the corpus's threshold assumption. Hypercharge is then the combination $Y=T_{3R}+\tfrac12(B-L)$, so $g_Y$ is fixed by $g_R$ and $g_{B-L}$.
+The first two are inheritance; the last two are matched only by the corpus's threshold assumption. The same assumption aligns the stage doublet's vacuum $v_R$ with $v_C$: nothing in the two potentials ties them. Hypercharge is then the combination $Y=T_{3R}+\tfrac12(B-L)$, so $g_Y$ is fixed by $g_R$ and $g_{B-L}$.
 
 The corpus's condition, and its failure, stated once. The natural boundary condition is equal couplings at the restructuring, $g_3=g_{B-L}=g_4$. That condition fixes one number, the normalisation $\sin^{2}\theta_W=\tfrac38$ at $M_{\mathrm{VR}}$, and the corpus computes that the measured couplings are met four decades apart: $3.33\times10^{-7}$ and $3.20\times10^{-3}$, that is $3.27\times10^{-7}$ and $3.20\times10^{-3}$. **No single threshold satisfies it.**
 
@@ -191,7 +191,7 @@ They differ by a factor of about forty million, and both are correct. The first 
 | the mass, the bound and the diquark fork | [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) |
 | the scalar that does the breaking | [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html) |
 
-The two counts that are easy to confuse. The scalar content is the matrix $\Xi$ ($16$ real), the stage doublet $\Delta_R$ ($4$ real) and the electroweak doublet $H$ ($4$ real), $24$ in all. Nine components are eaten at $M_{\mathrm{VR}}$ — six from $\Xi$ and three from $\Delta_R$ — and three at $v$ from $H$; $12$ in all, leaving $12$: ten from $\Xi$, one radial mode of $\Delta_R$, and one Higgs from $H$. At $M_{\mathrm{VR}}$ alone the census is $16+4=20=9+11$. The fifteen of the grid are the model's whole connection content, and the six that arrive with the right index are not vectors of the group above $M_{\mathrm{VR}}$: they are the weak sector's, counted below it. The vacuum $\operatorname{diag}(-3,1,1,1)$, the fifteen arrays, the eigenvalues, the counts and the bounds are the same throughout.
+The two counts that are easy to confuse. The scalar content is the matrix $\Xi$ ($16$ real), the stage doublet $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$ ($16$ real) and the electroweak doublet $H$ ($4$ real), $36$ in all. Nine components are eaten at $M_{\mathrm{VR}}$ — six from $\Xi$ and three from the lepton-line doublet of $\Delta_R$ — and three at $v$ from $H$; $12$ in all, leaving $24$: ten from $\Xi$, the radial mode of $\Delta_R$, its twelve coloured components (heavy at $M_{\mathrm{VR}}$), and one Higgs from $H$. At $M_{\mathrm{VR}}$ alone the census is $16+16=32=9+23$. The fifteen of the grid are the model's whole connection content, and the six that arrive with the right index are not vectors of the group above $M_{\mathrm{VR}}$: they are the weak sector's, counted below it. The vacuum $\operatorname{diag}(-3,1,1,1)$, the fifteen arrays, the eigenvalues, the counts and the bounds are the same throughout.
 
 ## The Checks
 

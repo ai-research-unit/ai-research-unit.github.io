@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-modular-hamiltonian-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The modular Hamiltonian $\tilde H_{\Psi,\mathrm{modular}}:=-\log\mathcal{M}_{\mathrm{mod}}$ (with $\mathcal{M}_{\mathrm{mod}}$ the modular operator) is the operator whose Hamiltonian evolution *is* the modular flow, and the KMS state is its unit-temperature Gibbs state: in the biquaternion algebra it is $\tilde H_{\Psi,\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}\in\mathbb{B}_{\Psi}$ (with $\tilde{Ϛ}_{\Psi}$ the density), differing from the physical $\beta\tilde H_{\Psi}$ by the additive scalar $\log Z$ (with $Z$ the partition function), and it is local only in the exceptional geometric cases — the wedge, where it is $2\pi G_1=2\pi i\vec e_x$ — while generically it is nonlocal.
+**Claim.** The modular Hamiltonian $\tilde H_{\Psi,\mathrm{modular}}:=-\log\mathcal{M}_{\mathrm{mod}}$ (with $\mathcal{M}_{\mathrm{mod}}$ the modular operator) is the operator whose Hamiltonian evolution *is* the modular flow, and the KMS state is its unit-temperature Gibbs state: in the biquaternion algebra it is $\tilde H_{\Psi,\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}\in\mathbb{B}_{\Psi}$ (with $\tilde{Ϛ}_{\Psi}$ the density), differing from the physical $\beta\tilde H_{\Psi,\mathrm{ham}}$ by the additive scalar $\log Z$ (with $Z$ the partition function), and it is local only in the exceptional geometric cases — the wedge, where it is $2\pi G_1=2\pi i\vec e_x$ — while generically it is nonlocal.
 
 ## The Load-Bearing Ideas
 
@@ -48,7 +48,7 @@ $$
 so the given state is the Gibbs state of $\tilde H_{\Psi,\mathrm{modular}}$ at unit temperature. The physical Hamiltonian comes back by rescaling: for a Gibbs state at inverse temperature $\beta$,
 
 $$
-\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_{\Psi}+(\log Z)e_t,\qquad Z=2\,\mathrm{Sc}\bigl(\exp(-\beta H)\bigr),
+\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t,\qquad Z=2\,\mathrm{Sc}\bigl(\exp(-\beta H)\bigr),
 $$
 
 so the modular Hamiltonian is not the physical Hamiltonian: it is the operator whose unit-temperature Gibbs state is the given state, and the normalisation $\log Z$ — hence the free energy $F=-\beta^{-1}\log Z$ — sits in its scalar part.
@@ -100,10 +100,10 @@ Recomputed symbolically and numerically with $\mathsf{M}_2(\vec e_{\imath})=-i\s
 | Generator identity, central difference $h=10^{-6}$ | max error $2.4\times10^{-13}$ |
 | $2\,\mathrm{Sc}(\exp(-\tilde H_{\Psi,\mathrm{modular}}))=1$ | $1.0$ to $10^{-39}$ |
 
-The second, physical state is the single-mode thermal state $\tilde H_{\Psi}=\omega\tilde\Pi_{\mathrm{id},-}$, $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})$ at the mode's own axis, $\omega=0.9$, $\beta=1.2$, with
+The second, physical state is the single-mode thermal state $\tilde H_{\Psi,\mathrm{ham}}=\omega\tilde\Pi_{\mathrm{id},-}$, $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})$ at the mode's own axis, $\omega=0.9$, $\beta=1.2$, with
 
 $$
-\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_{\Psi}+(\log Z)e_t,\qquad Z=1+\exp(-\beta\omega)=1.339596,\qquad \log Z=0.292368,
+\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t,\qquad Z=1+\exp(-\beta\omega)=1.339596,\qquad \log Z=0.292368,
 $$
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
@@ -120,7 +120,7 @@ $$
 \omega(\tilde Q_3)=\frac{2\,\mathrm{Sc}(\exp(-\tilde H_{\Psi,\mathrm{modular}})\tilde Q_3)}{2\,\mathrm{Sc}(\exp(-\tilde H_{\Psi,\mathrm{modular}}))}=2\,\mathrm{Sc}\bigl(\exp(-\tilde H_{\Psi,\mathrm{modular}})\tilde Q_3\bigr):
 $$
 
-no diagonalisation, only the doubled scalar part of a biquaternion product. The physical Gibbs form follows by the shift, with $\tilde H_{\Psi}=h_te_t+i\vec h_{\Psi}$,
+no diagonalisation, only the doubled scalar part of a biquaternion product. The physical Gibbs form follows by the shift, with $\tilde H_{\Psi,\mathrm{ham}}=h_te_t+i\vec h_{\Psi}$,
 
 $$
 Z=2\,\mathrm{Sc}(\exp(-\beta H))=2\exp(-\beta h_t)\cosh(\beta\lvert\vec h_{\Psi}\rvert),\qquad \mathrm{Sc}(\tilde H_{\Psi,\mathrm{modular}})=\beta h_t+\log Z,\qquad \vec a=\beta\vec h_{\Psi},
@@ -175,7 +175,7 @@ Why the wedge differs structurally: the wedge algebra is type III and its modula
 
 1. The modular Hamiltonian is $-\log\mathcal{M}_{\mathrm{mod}}$, defined by the spectral theorem on a strictly positive modular operator, and it generates the modular flow as Hamiltonian evolution.
 2. Its hypotheses are inherited — cyclic and separating, equivalently faithfulness — with positivity the same condition read spectrally, a zero eigenvalue making the logarithm diverge.
-3. The KMS state is its unit-temperature Gibbs state, and for a thermal state $\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_{\Psi}+(\log Z)e_t$; in $\mathbb{B}$ it is $-\log\tilde{Ϛ}_{\Psi}$, with $a_0=-\tfrac12\log\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}$ and $\vec a=-\tfrac12\log(\eta_{+}/\eta_{-})\vec u_s$, verified to $10^{-15}$.
+3. The KMS state is its unit-temperature Gibbs state, and for a thermal state $\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t$; in $\mathbb{B}$ it is $-\log\tilde{Ϛ}_{\Psi}$, with $a_0=-\tfrac12\log\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}$ and $\vec a=-\tfrac12\log(\eta_{+}/\eta_{-})\vec u_s$, verified to $10^{-15}$.
 4. The Gibbs weight is a scalar extraction through the reduction formula, with $\mathrm{Sc}(\tilde H_{\Psi,\mathrm{modular}})=\beta h_t+\log Z$ and $\vec a=\beta\vec h_{\Psi}$, while the modular flow, not the partition function, carries the thermal polarization.
 5. It is nonlocal for a generic region and local only where the flow is geometric — the wedge, $\tilde H_{\Psi,\mathrm{modular},W}=2\pi G_1$ with $G_1=i\vec e_x$ generated by an anticommutator, not a commutator, and the ball, which the algebra cannot express.
 
@@ -187,4 +187,4 @@ The modular Hamiltonian is minus the logarithm of the modular operator, is the o
 
 - The introduction's framing and parentage, the full locality survey, and the summary, notation table and further reading.
 
-Kept: the definition with the sign convention and its inconsistency warning; the inherited hypotheses and the spectral positivity condition; the Gibbs relation with the $\beta\tilde H_{\Psi}+(\log Z)e_t$ shift; the Cartan-amplitude reading with its boundary; the spectral form and its two limits; the verification table with every number and the unfaithfulness failure; the reduction formula and the coherence remark; the locality answer with Bisognano–Wichmann, Hislop–Longo and the intervals; the wedge construction with its three checks and the commutator warning; and the established/gap ledger.
+Kept: the definition with the sign convention and its inconsistency warning; the inherited hypotheses and the spectral positivity condition; the Gibbs relation with the $\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t$ shift; the Cartan-amplitude reading with its boundary; the spectral form and its two limits; the verification table with every number and the unfaithfulness failure; the reduction formula and the coherence remark; the locality answer with Bisognano–Wichmann, Hislop–Longo and the intervals; the wedge construction with its three checks and the commutator warning; and the established/gap ledger.

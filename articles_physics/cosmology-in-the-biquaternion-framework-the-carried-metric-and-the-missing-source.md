@@ -112,7 +112,7 @@ The decomposition $\mathbb{B} = \mathbb{B}_{\Phi}\oplus\mathbb{B}_{\Psi}$ is ava
 
 *The Partition Function in Biquaternionic Form* reaches a definite and honest set of results, and its boundary is exactly where cosmology needs it to continue.
 
-For a Hermitian Hamiltonian $\tilde H_\Psi = h_t\,e_t + i\vec h_\Psi \in \mathbb{B}_{\Psi}$, the thermal operator is a scalar Boltzmann weight times a boost biquaternion, and the Hermitian form gives, with the trace reading at normalisation last,
+For a Hermitian Hamiltonian $\tilde H_{\Psi,\mathrm{ham}} = h_t\,e_t + i\vec h_\Psi \in \mathbb{B}_{\Psi}$, the thermal operator is a scalar Boltzmann weight times a boost biquaternion, and the Hermitian form gives, with the trace reading at normalisation last,
 
 $$
 Z = 2\,\mathrm{Sc}\left(\exp(-\beta H)\right) = 2\exp(-\beta h_t)\cosh\Theta,\qquad\Theta=\beta\lvert\vec h_\Psi\rvert\ \text{(the Gibbs family's thermal rapidity)},\qquad\text{with scalar-part reading } 2\,\mathrm{Sc}\left(\exp(-\beta H)\right)=Z,

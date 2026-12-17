@@ -5,7 +5,7 @@
 
 **Claim.** Erasing one bit costs at least $\beta^{-1}\ln2$ of work (Landauer); work extraction by feedback is bounded by the free-energy difference and by the mutual information between record and system (Szilard/Sagawa–Ueda). These are standard finite-dimensional quantum thermodynamics; the absorbed Landauer and Maxwell articles state the material bridge.
 
-**Symbols:** $\tilde H_\Psi$ Hamiltonian; $\tilde\rho_\beta$ Gibbs state; $F$ free energy; $W$ work; $I(X:S)$ mutual information of record and system.
+**Symbols:** $\tilde H_{\Psi,\mathrm{ham}}$ Hamiltonian; $\tilde\rho_\beta$ Gibbs state; $F$ free energy; $W$ work; $I(X:S)$ mutual information of record and system.
 
 ## The Load-Bearing Ideas
 

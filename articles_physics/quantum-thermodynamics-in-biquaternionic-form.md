@@ -21,7 +21,7 @@ The article proceeds as follows. The Gibbs state is defined and its existence co
 
 ## The Gibbs State and the Convergence of $Z$
 
-At inverse temperature $\beta$ a quantum system with Hamiltonian $\tilde H_\Psi$ is described by the **Gibbs state**
+At inverse temperature $\beta$ a quantum system with Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}$ is described by the **Gibbs state**
 
 $$
 \tilde{Ϛ}_{\Psi,\beta}=\frac{1}{Z}\,\exp(-\beta H),\qquad
@@ -40,7 +40,7 @@ $$
 
 so the sum converges absolutely for $\mathrm{Re}\,\beta>0$ and diverges for $\mathrm{Re}\,\beta<0$. The physical domain is the half-plane $\mathrm{Re}\,\beta>0$, that is, positive temperature. The boundary $\beta\to0^+$ is the infinite-temperature limit, and whether the limit exists is a property of the spectrum. A harmonic oscillator of frequency $\omega$ has $Z=\exp(-\beta\omega/2)/(1-\exp(-\beta\omega))$, finite for $\beta>0$ and divergent as $\beta\to0^+$; a qubit has $Z\to2$, finite. The convergence condition therefore decides the behaviour at infinite temperature, not merely at zero.
 
-The framework's Hamiltonian is Hermitian, $\tilde H_\Psi\in\mathbb{B}_{\Psi}$, so its eigenvalues are real; in the two-level case they are $h_t\pm|\vec h_\Psi|$. From the companion article on the partition function, the thermal operator is
+The framework's Hamiltonian is Hermitian, $\tilde H_{\Psi,\mathrm{ham}}\in\mathbb{B}_{\Psi}$, so its eigenvalues are real; in the two-level case they are $h_t\pm|\vec h_\Psi|$. From the companion article on the partition function, the thermal operator is
 
 $$
 \exp(-\beta H)=\exp(-\beta h_t)\Big(\cosh\Theta\,e_t-i\sinh\Theta\,\vec u_\Psi\Big),\qquad \Theta=\beta\lvert\vec h_\Psi\rvert\ \text{(the thermal rapidity)},
@@ -66,23 +66,23 @@ Its scalar part is $\mathrm{Sc}(\tilde{Ϛ}_{\Psi,\beta})=\tfrac12$, so $2\,\math
 
 Every thermodynamic quantity of the canonical ensemble is a functional of the Gibbs state, and in the framework each is a scalar extracted by the Hermitian form:
 
-- internal energy: $E[\tilde{Ϛ}_{\Psi}]=\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})=h_t+\vec s_{\Psi}\cdot\vec h_\Psi$; the star is inert on $\mathbb{B}_{\Psi}$, and the unstarred scalar part is real, and non-negative only when $\tilde H_\Psi\ge0$;
+- internal energy: $E[\tilde{Ϛ}_{\Psi}]=\langle\tilde{Ϛ}_{\Psi},\tilde H_{\Psi,\mathrm{ham}}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}^{*})=h_t+\vec s_{\Psi}\cdot\vec h_\Psi$; the star is inert on $\mathbb{B}_{\Psi}$, and the unstarred scalar part is real, and non-negative only when $\tilde H_{\Psi,\mathrm{ham}}\ge0$;
 - entropy: $S[\tilde{Ϛ}_{\Psi}]=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})$;
 - free energy: $F[\tilde{Ϛ}_{\Psi}]=E[\tilde{Ϛ}_{\Psi}]-\tfrac1\beta S[\tilde{Ϛ}_{\Psi}]$;
 - heat capacity: $C=\partial E/\partial T$.
 
 The entropy functional needs the logarithm, which exists on $\mathbb{B}$ but is multivalued. The companion exercise on entanglement entropy establishes that $S=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})$ is correct in the interior of the Bloch ball when the principal branch is used, and that the logarithm — hence the formula written this way — is undefined at the pure states, which are zero divisors; the value $S=0$ there is the continuous extension, not a value the logarithm takes. This edge is kept visible rather than smoothed over, and it returns in the variational section below.
 
-For the qubit the Hermitian form evaluates each functional explicitly. With $r_x=\beta|\vec h_\Psi|$ and $\vec s_{\Psi}=-\tanh r_x\,\vec u_\Psi$, the product $\tilde{Ϛ}_{\Psi}\tilde H_\Psi$ has scalar part
+For the qubit the Hermitian form evaluates each functional explicitly. With $r_x=\beta|\vec h_\Psi|$ and $\vec s_{\Psi}=-\tanh r_x\,\vec u_\Psi$, the product $\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}$ has scalar part
 
 $$
-\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})=\tfrac12\big(h_t+\vec s_{\Psi}\cdot\vec h_\Psi\big)=\tfrac12\big(h_t-|\vec h_\Psi|\tanh r_x\big),
+\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}^{*})=\tfrac12\big(h_t+\vec s_{\Psi}\cdot\vec h_\Psi\big)=\tfrac12\big(h_t-|\vec h_\Psi|\tanh r_x\big),
 $$
 
 so
 
 $$
-\boxed{\;E=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})=h_t-|\vec h_\Psi|\tanh r_x\;}.
+\boxed{\;E=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}^{*})=h_t-|\vec h_\Psi|\tanh r_x\;}.
 $$
 
 The eigenvalues of $\tilde{Ϛ}_{\Psi}$ are the level populations, $\eta_{\pm}=\tfrac12(1\pm\tanh x)$ with $\eta_{+}$ the ground-state population, and the entropy is the binary entropy of the pair:
@@ -100,18 +100,18 @@ $$
 The **heat capacity** is a fluctuation. Differentiating $E$ at fixed spectrum,
 
 $$
-C=\frac{\partial E}{\partial T}=\beta^2\,\mathrm{Var}(\tilde H_\Psi),
+C=\frac{\partial E}{\partial T}=\beta^2\,\mathrm{Var}(\tilde H_{\Psi,\mathrm{ham}}),
 \qquad
-\mathrm{Var}(\tilde H_\Psi)=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}(\tilde{H}_\Psi^2)^{*})-\big(2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})\big)^2 .
+\mathrm{Var}(\tilde H_{\Psi,\mathrm{ham}})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}(\tilde{H}_{\Psi,\mathrm{ham}}^2)^{*})-\big(2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}^{*})\big)^2 .
 $$
 
-Since $\tilde{H}_\Psi^2=(h_t^2+|\vec h_\Psi|^2)e_t+2i h_t\vec h_\Psi$ lies in $\mathbb{B}_{\Psi}$, the variance is computed by the same Hermitian form:
+Since $\tilde H_{\Psi,\mathrm{ham}}^2=(h_t^2+|\vec h_\Psi|^2)e_t+2i h_t\vec h_\Psi$ lies in $\mathbb{B}_{\Psi}$, the variance is computed by the same Hermitian form:
 
 $$
-\mathrm{Var}(\tilde H_\Psi)=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde{H}_\Psi^2)-\big(2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})\big)^2=|\vec h_\Psi|^2\,\mathrm{sech}^2x .
+\mathrm{Var}(\tilde H_{\Psi,\mathrm{ham}})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}^2)-\big(2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}^{*})\big)^2=|\vec h_\Psi|^2\,\mathrm{sech}^2x .
 $$
 
-Hence $C=x^2\mathrm{sech}^2x$: the two-level **Schottky heat capacity**. It is non-negative because a variance is, and it vanishes at both ends of the temperature range, with a maximum $C_{\max}=0.439229$ at $x=1.199679$, the root of $x\tanh x=1$. The framework adds nothing to the value; it supplies the route, since both $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})$ and $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}(\tilde{H}_\Psi^2)^{*})$ are scalar extractions.
+Hence $C=x^2\mathrm{sech}^2x$: the two-level **Schottky heat capacity**. It is non-negative because a variance is, and it vanishes at both ends of the temperature range, with a maximum $C_{\max}=0.439229$ at $x=1.199679$, the root of $x\tanh x=1$. The framework adds nothing to the value; it supplies the route, since both $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}^{*})$ and $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}(\tilde H_{\Psi,\mathrm{ham}}^2)^{*})$ are scalar extractions.
 
 **Numerical check on an independently chosen case.** Take $h_t=0.4$, $\vec h_\Psi=(0.5,0.2,-0.6)$, $\beta=0.8$. Then $|\vec h_\Psi|=0.8062258$, $x=0.6449806$, and the eigenvalues are $h_t\pm|\vec h_\Psi|=1.2062258$ and $-0.4062258$. The Hermitian form gives,
 
@@ -128,29 +128,29 @@ The Gibbs state is not merely the state obtained by exponentiating the Hamiltoni
 Consider the free-energy functional on states,
 
 $$
-\mathcal F[\tilde{Ϛ}_{\Psi}]=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})-\frac{1}{\beta}S[\tilde{Ϛ}_{\Psi}]
-=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})+\frac{2}{\beta}\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi}),
+\mathcal F[\tilde{Ϛ}_{\Psi}]=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}^{*})-\frac{1}{\beta}S[\tilde{Ϛ}_{\Psi}]
+=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}^{*})+\frac{2}{\beta}\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi}),
 $$
 
 with $S[\tilde{Ϛ}_{\Psi}]=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})$. Extremise $\mathcal F[\tilde{Ϛ}_{\Psi}]-\mu\,(2\,\mathrm{Sc}\,\tilde{Ϛ}_{\Psi}-1)$ over Hermitian elements of $\mathbb{B}_{\Psi}$. The variation gives
 
 $$
-\tilde H_\Psi+\frac{1}{\beta}\big(\log\tilde{Ϛ}_{\Psi}+e_t\big)-\mu\,e_t=0,
+\tilde H_{\Psi,\mathrm{ham}}+\frac{1}{\beta}\big(\log\tilde{Ϛ}_{\Psi}+e_t\big)-\mu\,e_t=0,
 $$
 
-hence $\log\tilde{Ϛ}_{\Psi}=-\beta\tilde H_\Psi+(\mu\beta-1)e_t$ and
+hence $\log\tilde{Ϛ}_{\Psi}=-\beta\tilde H_{\Psi,\mathrm{ham}}+(\mu\beta-1)e_t$ and
 
 $$
 \tilde{Ϛ}_{\Psi}=\frac{\exp(-\beta H)}{Z},\qquad Z=2\,\mathrm{Sc}\,\exp(-\beta H).
 $$
 
-The stationary point is the Gibbs state, and it is a minimum: $\mathcal F$ is convex, because $-\tfrac1\beta S$ is convex ($S$ is concave) while $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})$ is linear. The minimum value is the free energy,
+The stationary point is the Gibbs state, and it is a minimum: $\mathcal F$ is convex, because $-\tfrac1\beta S$ is convex ($S$ is concave) while $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}^{*})$ is linear. The minimum value is the free energy,
 
 $$
 \min_{\tilde{Ϛ}_{\Psi}}\mathcal F[\tilde{Ϛ}_{\Psi}]=\mathcal F[\tilde{Ϛ}_{\Psi,\beta}]=-\frac{1}{\beta}\log Z .
 $$
 
-The same statement can be read as the **maximum-entropy principle**: at fixed internal energy $\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=E$, the Gibbs state maximises $S[\tilde{Ϛ}_{\Psi}]$, and the two variational problems are Legendre transforms of one another. The derivation uses only the Hermitian form and the entropy functional, both of which are framework objects.
+The same statement can be read as the **maximum-entropy principle**: at fixed internal energy $\langle\tilde{Ϛ}_{\Psi},\tilde H_{\Psi,\mathrm{ham}}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=E$, the Gibbs state maximises $S[\tilde{Ϛ}_{\Psi}]$, and the two variational problems are Legendre transforms of one another. The derivation uses only the Hermitian form and the entropy functional, both of which are framework objects.
 
 One caveat belongs here. The functional $\mathcal F$ is defined where $\log\tilde{Ϛ}_{\Psi}$ exists, that is, in the interior of the Bloch ball. The minimiser is interior for every finite $\beta$, since $|\vec s_{\Psi}|=\tanh(\beta|\vec h_\Psi|)<1$, but as $\beta\to\infty$ it approaches the boundary, where the functional is undefined. The variational characterisation therefore describes the finite-$\beta$ states exactly and the zero-temperature state only as a limit — the same boundary already noted for the entropy.
 
@@ -179,7 +179,7 @@ $$
 
 All four identities hold for the explicit qubit functions of the preceding section. On the case checked above they hold numerically: $S=A+\beta E$ and $F=E-S/\beta$ to $10^{-31}$, while finite differences reproduce $\partial S/\partial E=\beta=0.8$ and $\partial F/\partial T=-S$ to eight digits. The same relations hold for the four-level product Hamiltonian.
 
-In the framework each of $A$, $E$, $S$, $F$ is a scalar obtained by the Hermitian form from an $\mathbb{B}_{\Psi}$-valued object: $E=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})$, $S=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})$, and $F=-\beta^{-1}A$ with $A=\log Z=\mathrm{Sc}(H_{\mathrm{modular}}-\beta\tilde H_\Psi)$, the scalar part of the modular Hamiltonian once the Hamiltonian's own scalar part is removed (next section). The Legendre structure itself is standard thermodynamics; the framework's contribution is that every member of the chain is a scalar extraction from $\mathbb{B}_{\Psi}$.
+In the framework each of $A$, $E$, $S$, $F$ is a scalar obtained by the Hermitian form from an $\mathbb{B}_{\Psi}$-valued object: $E=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}^{*})$, $S=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})$, and $F=-\beta^{-1}A$ with $A=\log Z=\mathrm{Sc}(H_{\mathrm{modular}}-\beta\tilde H_{\Psi,\mathrm{ham}})$, the scalar part of the modular Hamiltonian once the Hamiltonian's own scalar part is removed (next section). The Legendre structure itself is standard thermodynamics; the framework's contribution is that every member of the chain is a scalar extraction from $\mathbb{B}_{\Psi}$.
 
 ## Low- and High-Temperature Limits
 
@@ -237,10 +237,10 @@ $$
 By the Haag–Hugenholtz–Winnink theorem this relation characterises the thermal state at inverse temperature $\beta$, and the Gibbs state satisfies it; the two are the same state. The framework's contribution is the location of the objects. The analytic continuation is a shift in the complexified time plane whose imaginary direction is the time coordinate $i t'$ of $\mathbb{B}_{\Phi}$ and whose real direction is the time coordinate of $\mathbb{B}_{\Psi}$, as the KMS article states, and the **modular Hamiltonian**
 
 $$
-H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi,\beta}=\beta\tilde H_\Psi+(\log Z)\,e_t=\beta\big(\tilde H_\Psi-F e_t\big)
+H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi,\beta}=\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)\,e_t=\beta\big(\tilde H_{\Psi,\mathrm{ham}}-F e_t\big)
 $$
 
-lies in $\mathbb{B}_{\Psi}$ — it is Hermitian by construction. The last equality uses $\log Z=-\beta F$ and displays the role of the free energy: it is the real scalar by which the Hamiltonian must be shifted so that $H_{\mathrm{modular}}$ generates the modular flow of the Gibbs state. Equivalently, $\mathrm{Sc}(H_{\mathrm{modular}}-\beta\tilde H_\Psi)=\log Z$, so $\log Z$ — and with it the whole Legendre chain — is a scalar part of an $\mathbb{B}_{\Psi}$ element. Nothing here is additional to the KMS article's statement; it is recorded because the same state is the subject of both, and because the modular Hamiltonian is where the free energy sits in the framework.
+lies in $\mathbb{B}_{\Psi}$ — it is Hermitian by construction. The last equality uses $\log Z=-\beta F$ and displays the role of the free energy: it is the real scalar by which the Hamiltonian must be shifted so that $H_{\mathrm{modular}}$ generates the modular flow of the Gibbs state. Equivalently, $\mathrm{Sc}(H_{\mathrm{modular}}-\beta\tilde H_{\Psi,\mathrm{ham}})=\log Z$, so $\log Z$ — and with it the whole Legendre chain — is a scalar part of an $\mathbb{B}_{\Psi}$ element. Nothing here is additional to the KMS article's statement; it is recorded because the same state is the subject of both, and because the modular Hamiltonian is where the free energy sits in the framework.
 
 ## The Third Law in Three Formulations
 
@@ -265,7 +265,7 @@ with the remainder confirmed to the stated order across seven decades of $N$. So
 
 **Unattainability itself is imported, and honestly so.** "In a finite number of operations" quantifies over operations, and no algebraic identity constrains how many are allowed or what they cost. What the algebra supplies is the geometric half. The boundary $N=0$ is a level set of $N$, every reversible motion preserves $N$, so no reversible process moves along the thermal curve at all — the result of *What the Biquaternion Algebra Cannot Do*, where the Gibbs path is shown to lie on no orbit of the reversible group. In this setting the unattainability formulation is therefore **equivalent to "the thermal path is not an orbit"**, and the resource bound that turns it into a law about engines is added from outside.
 
-**The absolute-entropy form fails, and the algebra makes the failure exact.** Both statements above presumed $|\vec h_\Psi|>0$. Take instead a Hamiltonian with no vector part, $\tilde H_\Psi=h_t e_t$, a pure central element. Its levels coincide, the spectrum is doubly degenerate, and
+**The absolute-entropy form fails, and the algebra makes the failure exact.** Both statements above presumed $|\vec h_\Psi|>0$. Take instead a Hamiltonian with no vector part, $\tilde H_{\Psi,\mathrm{ham}}=h_t e_t$, a pure central element. Its levels coincide, the spectrum is doubly degenerate, and
 
 $$
 Z=2e^{-\beta h_t},\qquad
@@ -292,11 +292,11 @@ Cooling a system whose splitting is a milli-unit into the regime where $S$ has v
 
 The framework adds an **interpretation** with three components.
 
-First, the computational spine is algebraic: the partition function, every thermal average, the entropy, and the heat capacity are obtained by extracting a scalar part from a product of $\mathbb{B}_{\Psi}$ elements, and the only factor that is not algebraic is the $2$ that counts the two levels. The variance form of the heat capacity, $C=\beta^2[2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde{H}_\Psi^2)-(2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*}))^2]$, shows the interpretation at work.
+First, the computational spine is algebraic: the partition function, every thermal average, the entropy, and the heat capacity are obtained by extracting a scalar part from a product of $\mathbb{B}_{\Psi}$ elements, and the only factor that is not algebraic is the $2$ that counts the two levels. The variance form of the heat capacity, $C=\beta^2[2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde{H}_{\Psi,\mathrm{ham}}^2)-(2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}^{*}))^2]$, shows the interpretation at work.
 
 Second, the state is geometric: the Gibbs state is the point $\vec s_{\Psi}=-\tanh(\beta|\vec h_\Psi|)\vec u_\Psi$ in the Bloch ball, and temperature traverses the ball from its centre toward its boundary.
 
-Third, the temperature is a direction: $\beta$ measures a displacement along the imaginary-time axis of the material sector $\mathbb{B}_{\Phi}$, while the modular Hamiltonian $H_{\mathrm{modular}}=\beta(\tilde H_\Psi-Fe_t)$, which carries the free energy, lies in $\mathbb{B}_{\Psi}$. The thermal structure is therefore a coupling of the two sectors of the kind the KMS article describes.
+Third, the temperature is a direction: $\beta$ measures a displacement along the imaginary-time axis of the material sector $\mathbb{B}_{\Phi}$, while the modular Hamiltonian $H_{\mathrm{modular}}=\beta(\tilde H_{\Psi,\mathrm{ham}}-Fe_t)$, which carries the free energy, lies in $\mathbb{B}_{\Psi}$. The thermal structure is therefore a coupling of the two sectors of the kind the KMS article describes.
 
 The framework does **not** produce a new thermodynamic law. The Gibbs state, the Legendre relations, the variational principle, the KMS characterisation, the Schottky heat capacity, both temperature limits, and the Nernst form of the third law are standard, and the framework reproduces them. What it changes is where they live: the potentials become scalar extractions from the informational sector, and the temperature becomes an imaginary-time displacement in the material sector. Whether that interpretation has consequences beyond the standard account is open, and no such consequence is claimed here.
 
@@ -322,9 +322,9 @@ Quantum thermodynamics in biquaternionic form is the thermodynamics of the Gibbs
 
 The Gibbs state exists only when $Z$ converges: always for a finite-level system, and in the half-plane $\mathrm{Re}\,\beta>0$ for a spectrum unbounded above. The infinite-temperature boundary $\beta\to0$ is where the condition matters, and it separates the qubit ($Z\to2$) from the oscillator ($Z\to\infty$).
 
-The thermodynamic functionals of the state are the internal energy $E=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})$, the entropy $S=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})$, the free energy $F=E-S/\beta$, and the heat capacity $C=\partial E/\partial T$. For a qubit they are $E=h_t-|\vec h_\Psi|\tanh r_x$, $S=\ln2+\log\cosh x-x\tanh x$, $F=h_t-(\ln2+\log\cosh x)/\beta$, and $C=x^2\mathrm{sech}^2x$ with $r_x=\beta|\vec h_\Psi|$, the Schottky form with maximum $0.439229$ at $x=1.199679$.
+The thermodynamic functionals of the state are the internal energy $E=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}^{*})$, the entropy $S=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})$, the free energy $F=E-S/\beta$, and the heat capacity $C=\partial E/\partial T$. For a qubit they are $E=h_t-|\vec h_\Psi|\tanh r_x$, $S=\ln2+\log\cosh x-x\tanh x$, $F=h_t-(\ln2+\log\cosh x)/\beta$, and $C=x^2\mathrm{sech}^2x$ with $r_x=\beta|\vec h_\Psi|$, the Schottky form with maximum $0.439229$ at $x=1.199679$.
 
-The Gibbs state is the minimiser of $\mathcal F[\tilde{Ϛ}_{\Psi}]=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})-\beta^{-1}S[\tilde{Ϛ}_{\Psi}]$, equivalently the maximiser of the entropy at fixed energy. The potentials are Legendre transforms: $S=\log Z+\beta E$ with $\partial S/\partial E=\beta$, and $F=E-TS$ with $\partial F/\partial T=-S$. The low-temperature limits are the pure ground state, $E=F=h_t-|\vec h_\Psi|$, $S=C=0$; the high-temperature limits are $\tilde{Ϛ}_{\Psi}=\tfrac12e_t$, $E=h_t$, $S=\ln2$, $C=0$. The KMS condition $F_{\tilde Q_2\tilde Q_1}(t'+i\beta)=F_{\tilde Q_1\tilde Q_2}(-t')$ is the operator-algebraic characterisation of the same state, and its modular Hamiltonian $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}=\beta(\tilde H_\Psi-Fe_t)$ lies in $\mathbb{B}_{\Psi}$. The third law is read in its three formulations: the Nernst form is a substitution, $S=\ln2-\tfrac12\log(4N)-\sqrt{1-4N}\operatorname{artanh}\sqrt{1-4N}\to0$ as $N\to0$ with $S=-N\log N+N+O(N^{2}\log N)$; the unattainability form is not a theorem of the algebra but is equivalent in this setting to the Gibbs path being on no orbit of the reversible group; and the absolute-entropy form is false, since a Hamiltonian with $\vec h_\Psi=0$ gives $\tilde{Ϛ}_{\Psi,\beta}=\tfrac12e_t$, $N=\tfrac14$ and $S=\ln2$ at every $\beta$.
+The Gibbs state is the minimiser of $\mathcal F[\tilde{Ϛ}_{\Psi}]=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}^{*})-\beta^{-1}S[\tilde{Ϛ}_{\Psi}]$, equivalently the maximiser of the entropy at fixed energy. The potentials are Legendre transforms: $S=\log Z+\beta E$ with $\partial S/\partial E=\beta$, and $F=E-TS$ with $\partial F/\partial T=-S$. The low-temperature limits are the pure ground state, $E=F=h_t-|\vec h_\Psi|$, $S=C=0$; the high-temperature limits are $\tilde{Ϛ}_{\Psi}=\tfrac12e_t$, $E=h_t$, $S=\ln2$, $C=0$. The KMS condition $F_{\tilde Q_2\tilde Q_1}(t'+i\beta)=F_{\tilde Q_1\tilde Q_2}(-t')$ is the operator-algebraic characterisation of the same state, and its modular Hamiltonian $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}=\beta(\tilde H_{\Psi,\mathrm{ham}}-Fe_t)$ lies in $\mathbb{B}_{\Psi}$. The third law is read in its three formulations: the Nernst form is a substitution, $S=\ln2-\tfrac12\log(4N)-\sqrt{1-4N}\operatorname{artanh}\sqrt{1-4N}\to0$ as $N\to0$ with $S=-N\log N+N+O(N^{2}\log N)$; the unattainability form is not a theorem of the algebra but is equivalent in this setting to the Gibbs path being on no orbit of the reversible group; and the absolute-entropy form is false, since a Hamiltonian with $\vec h_\Psi=0$ gives $\tilde{Ϛ}_{\Psi,\beta}=\tfrac12e_t$, $N=\tfrac14$ and $S=\ln2$ at every $\beta$.
 
 The framework reproduces standard thermodynamics and claims no new law. Its addition is the interpretation: the potentials are scalar parts of $\mathbb{B}_{\Psi}$ elements, the state is a path in the Bloch ball, and the temperature is a displacement along the imaginary-time axis of $\mathbb{B}_{\Phi}$.
 
@@ -339,19 +339,20 @@ The framework reproduces standard thermodynamics and claims no new law. Its addi
 | $\mathbb{B}_{H}$ | Real-quaternion subspace |
 | $\mathbb{B}_{\Psi}$ | Hermitian subspace (informational sector): real scalar, imaginary vector |
 | $\mathbb{B}_{\Phi}$ | Anti-Hermitian subspace (material sector): imaginary scalar, real vector |
-| $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ | Hermitian Hamiltonian, the energy; the general observable is $\tilde Q_\Psi$ |
+| $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ | General Hermitian observable |
+| $\tilde H_{\Psi,\mathrm{ham}}=h_t\,e_t+i\vec h_\Psi$ | Hermitian Hamiltonian, the energy |
 | $\mathrm{Sc}(\tilde{H}_{\Psi,1}\tilde{H}_{\Psi,2}^{*})$ | Scalar part of a product (computational spine) |
 | $Z=2\,\mathrm{Sc}(\exp(-\beta H))$ | Partition function |
 | $\tilde{Ϛ}_{\Psi,\beta}=\exp(-\beta H)/Z=\tfrac12(e_t+i\vec s_{\Psi})$ | Gibbs state |
 | $\vec s_{\Psi}=-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$ | Bloch vector of the Gibbs state |
 | $r_x=\beta\lvert\vec h_\Psi\rvert$ | Thermal parameter |
 | $N=\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})=\tfrac14\operatorname{sech}^{2}x$ | Quaternionic norm of the state; $N=0$ at the pure states, $N=\tfrac14$ at the centre |
-| $E=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})=h_t-\lvert\vec h_\Psi\rvert\tanh r_x$ | Internal energy |
+| $E=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}^{*})=h_t-\lvert\vec h_\Psi\rvert\tanh r_x$ | Internal energy |
 | $S=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})=\ln2+\log\cosh x-x\tanh x$ | Entropy |
 | $F=E-S/\beta=h_t-(\ln2+\log\cosh x)/\beta$ | Free energy |
-| $C=\partial E/\partial T=\beta^2\mathrm{Var}(\tilde H_\Psi)=r_x^2\mathrm{sech}^2x$ | Heat capacity (Schottky form) |
+| $C=\partial E/\partial T=\beta^2\mathrm{Var}(\tilde H_{\Psi,\mathrm{ham}})=r_x^2\mathrm{sech}^2x$ | Heat capacity (Schottky form) |
 | $A(\beta)=\log Z$, $S=A+\beta E$, $F=E-TS$ | Legendre structure |
-| $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi,\beta}=\beta(\tilde H_\Psi-Fe_t)$ | Modular Hamiltonian (in $\mathbb{B}_{\Psi}$) |
+| $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi,\beta}=\beta(\tilde H_{\Psi,\mathrm{ham}}-Fe_t)$ | Modular Hamiltonian (in $\mathbb{B}_{\Psi}$) |
 | $F_{\tilde Q_2\tilde Q_1}(t'+i\beta)=F_{\tilde Q_1\tilde Q_2}(-t')$ | KMS boundary relation |
 | $\beta=1/(T)$ | Inverse temperature |
 

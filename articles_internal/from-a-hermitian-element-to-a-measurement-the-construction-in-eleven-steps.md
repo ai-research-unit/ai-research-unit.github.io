@@ -56,12 +56,12 @@ Everything below uses the corpus's own letters. **The table is the whole of the 
 | $5$ | the weight | state and observable | $h_t+\vec s_\Psi\cdot\vec h_\Psi$ | **theorem** |
 | $6$ | the variance | state and observable | $\lvert\vec h_\Psi\rvert^{2}(1-r^{2}\cos^{2}\theta)$ | **theorem** |
 | $7$ | the effect | the order interval $[0,e_t]$ | a POVM | **theorem** |
-| $8$ | the generator | a central unit and $\tilde H_\Psi$ | $G=-\tilde Z\tilde H_\Psi$, anti-Hermitian | **theorem** |
+| $8$ | the generator | a central unit and $\tilde H_{\Psi,\mathrm{ham}}$ | $G=-\tilde Z\tilde H_{\Psi,\mathrm{ham}}$, anti-Hermitian | **theorem** |
 | $9$ | the flow | $G$ | $\exp(Gr'_t)$, norm-preserving | **theorem** |
 | $10$ | the reading | $iA$ for $A\in\mathbb{B}_{\Phi}$ | a real number | **theorem** |
 | $11$ | the frequencies | the weight | an observed number | **import** |
 
-**And the imports that are not steps.** Which $\tilde H_\Psi$ generates time, which axis a measurement uses, that the weights are frequencies, and what the state is after a measurement. Those four are outside the table because they are not consequences of anything in it.
+**And the imports that are not steps.** Which $\tilde H_{\Psi,\mathrm{ham}}$ generates time, which axis a measurement uses, that the weights are frequencies, and what the state is after a measurement. Those four are outside the table because they are not consequences of anything in it.
 
 ## Step 1 — The Element
 
@@ -375,10 +375,10 @@ $$
 **The equation and the generator.**
 
 $$
-\dot{\tilde\Xi}=G\tilde\Xi,\qquad G=-\tilde Z\tilde H_\Psi,\qquad \tilde Z^{2}=-e_t,\qquad \tilde Z=\pm i ,
+\dot{\tilde\Xi}=G\tilde\Xi,\qquad G=-\tilde Z\tilde H_{\Psi,\mathrm{ham}},\qquad \tilde Z^{2}=-e_t,\qquad \tilde Z=\pm i ,
 $$
 
-so that $G=\mp i\tilde H_\Psi$ and $\tilde\Xi(r'_t)=\exp(Gr'_t)\tilde\Xi(0)$. **Either root gives an anti-Hermitian $G$** — $G^{*}=+\tilde Z\tilde H_\Psi=-G$, because $\tilde Z^{*}=-\tilde Z$ — so the pair $\pm i$ is the pair of time arrows and not a degeneracy of the construction; the sign is fixed by which direction of $r'_t$ the evolution runs.
+so that $G=\mp i\tilde H_{\Psi,\mathrm{ham}}$ and $\tilde\Xi(r'_t)=\exp(Gr'_t)\tilde\Xi(0)$. **Either root gives an anti-Hermitian $G$** — $G^{*}=+\tilde Z\tilde H_{\Psi,\mathrm{ham}}=-G$, because $\tilde Z^{*}=-\tilde Z$ — so the pair $\pm i$ is the pair of time arrows and not a degeneracy of the construction; the sign is fixed by which direction of $r'_t$ the evolution runs.
 
 **Norm preservation is one line.**
 
@@ -402,31 +402,31 @@ that is, $\tilde Z$ commutes with the whole sector, hence with the algebra the s
 
 ### Worked case 11 — the norm conserved, and the norm that explodes
 
-**Take** $\tilde H_\Psi$ of case 1, the speed one, and a random state vector $\tilde\Xi_0=(1+0i,\ 0.2+0.3i,\ 0,\ 0.1)$ with $2\,\mathrm{Sc}(\tilde\Xi_0^{*}\tilde\Xi_0)=2.28$.
+**Take** $\tilde H_{\Psi,\mathrm{ham}}$ of case 1, the speed one, and a random state vector $\tilde\Xi_0=(1+0i,\ 0.2+0.3i,\ 0,\ 0.1)$ with $2\,\mathrm{Sc}(\tilde\Xi_0^{*}\tilde\Xi_0)=2.28$.
 
 | generator | $t=0$ | $t=0.5$ | $t=1$ |
 | --- | --- | --- | --- |
-| $G=-i\tilde H_\Psi$ (anti-Hermitian) | $2.280000000000$ | $2.280000000000$ | $2.280000000000$ |
-| $G=+\tilde H_\Psi$ (Hermitian) | $2.28$ | — | $33.08$ |
+| $G=-i\tilde H_{\Psi,\mathrm{ham}}$ (anti-Hermitian) | $2.280000000000$ | $2.280000000000$ | $2.280000000000$ |
+| $G=+\tilde H_{\Psi,\mathrm{ham}}$ (Hermitian) | $2.28$ | — | $33.08$ |
 
 **The first row is constant to twelve digits; the second explodes by a factor of fourteen in one unit of time.** The difference is one factor of $i$, and it is the difference between an oscillation and an exponential.
 
 ### Worked case 12 — the non-central root fails
 
-**Take** $\tilde Z=\vec e_x$ and $\tilde H_\Psi$ of case 1: $[\tilde H_\Psi,\vec e_x]$ has residual $0.8$, not zero. **With $\tilde Z=i$ the commutator vanishes identically (residual $0.0$).** So the exceptional root fails and the central one works, exactly as the theorem says.
+**Take** $\tilde Z=\vec e_x$ and $\tilde H_{\Psi,\mathrm{ham}}$ of case 1: $[\tilde H_{\Psi,\mathrm{ham}},\vec e_x]$ has residual $0.8$, not zero. **With $\tilde Z=i$ the commutator vanishes identically (residual $0.0$).** So the exceptional root fails and the central one works, exactly as the theorem says.
 
 ### Remark — a factor of $i$ in the displayed equation
 
 **The corpus's display in [States, Observables and the Born Weight](../articles_physics/states-observables-and-the-born-weight.html) is**
 
 $$
-i\,\frac{\partial}{\partial r'_t}\tilde\Xi=\tilde Z\,\tilde H_\Psi\tilde\Xi,\qquad \tilde Z^{2}=-e_t,\qquad \text{solution }\exp(Gr'_t),\qquad G=-\tilde Z\tilde H_\Psi.
+i\,\frac{\partial}{\partial r'_t}\tilde\Xi=\tilde Z\,\tilde H_{\Psi,\mathrm{ham}}\tilde\Xi,\qquad \tilde Z^{2}=-e_t,\qquad \text{solution }\exp(Gr'_t),\qquad G=-\tilde Z\tilde H_{\Psi,\mathrm{ham}}.
 $$
 
-**Solving the equation gives $G=-i\tilde Z\tilde H_\Psi$, which with $\tilde Z=i$ is $G=+\tilde H_\Psi$ — Hermitian, and therefore norm-*increasing*.** The displayed *solution* is the correct one: $G=-\tilde Z\tilde H_\Psi$ with $\tilde Z=i$ is $-i\tilde H_\Psi$, anti-Hermitian, and it conserves the norm to twelve digits in worked case 11. **So the two displays differ by a factor of $i$, and the physics selects the second**: the equation consistent with the printed solution is
+**Solving the equation gives $G=-i\tilde Z\tilde H_{\Psi,\mathrm{ham}}$, which with $\tilde Z=i$ is $G=+\tilde H_{\Psi,\mathrm{ham}}$ — Hermitian, and therefore norm-*increasing*.** The displayed *solution* is the correct one: $G=-\tilde Z\tilde H_{\Psi,\mathrm{ham}}$ with $\tilde Z=i$ is $-i\tilde H_{\Psi,\mathrm{ham}}$, anti-Hermitian, and it conserves the norm to twelve digits in worked case 11. **So the two displays differ by a factor of $i$, and the physics selects the second**: the equation consistent with the printed solution is
 
 $$
-i\,\frac{\partial}{\partial r'_t}\tilde\Xi=-i\,\tilde Z\,\tilde H_\Psi\tilde\Xi,\qquad\text{equivalently}\qquad \frac{\partial}{\partial r'_t}\tilde\Xi=-\tilde Z\tilde H_\Psi\tilde\Xi .
+i\,\frac{\partial}{\partial r'_t}\tilde\Xi=-i\,\tilde Z\,\tilde H_{\Psi,\mathrm{ham}}\tilde\Xi,\qquad\text{equivalently}\qquad \frac{\partial}{\partial r'_t}\tilde\Xi=-\tilde Z\tilde H_{\Psi,\mathrm{ham}}\tilde\Xi .
 $$
 
 **This is a typographical defect in the parent article and it does not affect any conclusion there**, because every later statement uses $G$'s anti-Hermiticity rather than the equation's exact form; but a reader who tries to verify the equation as printed will find the sign wrong, and that reader is the reason this remark exists.
@@ -456,12 +456,12 @@ $\mathrm{Sc}(\tilde{Ϛ}A)=-0.625i$; then $i(-0.625i)/0.5=+1.25$ ✓, real to $0$
 **The effective generator** with an eliminated channel is
 
 $$
-\tilde H_{\Psi,\mathrm{eff}}=\tilde H_\Psi-\tfrac{i}{2}\tilde\Gamma,\qquad \tilde\Gamma=\tilde\Gamma^{*}\ge0,
+\tilde H_{\Psi,\mathrm{eff}}=\tilde H_{\Psi,\mathrm{ham}}-\tfrac{i}{2}\tilde\Gamma,\qquad \tilde\Gamma=\tilde\Gamma^{*}\ge0,
 $$
 
-that is $G=-i\tilde H_{\Psi,\mathrm{eff}}=-\tfrac12\tilde\Gamma-i\tilde H_\Psi$: **Hermitian part $-\tfrac12\tilde\Gamma$, anti-Hermitian part $-i\tilde H_\Psi$.** The squared norm obeys $\frac{d}{dr'_t}\langle\tilde\Xi\rangle_{*}=-\langle\tilde\Xi,\tilde\Gamma\tilde\Xi\rangle_{*}\le0$, so **the sign of $\tilde\Gamma$ decides loss against gain**, and an indefinite $\tilde\Gamma$ produces growth. **The anti-Hermitian part of an effective generator is not a new element of the algebra**: it describes the branch on which no jump has occurred, and the norm it loses is exactly the probability that a jump has occurred.
+that is $G=-i\tilde H_{\Psi,\mathrm{eff}}=-\tfrac12\tilde\Gamma-i\tilde H_{\Psi,\mathrm{ham}}$: **Hermitian part $-\tfrac12\tilde\Gamma$, anti-Hermitian part $-i\tilde H_{\Psi,\mathrm{ham}}$.** The squared norm obeys $\frac{d}{dr'_t}\langle\tilde\Xi\rangle_{*}=-\langle\tilde\Xi,\tilde\Gamma\tilde\Xi\rangle_{*}\le0$, so **the sign of $\tilde\Gamma$ decides loss against gain**, and an indefinite $\tilde\Gamma$ produces growth. **The anti-Hermitian part of an effective generator is not a new element of the algebra**: it describes the branch on which no jump has occurred, and the norm it loses is exactly the probability that a jump has occurred.
 
-**The same warning on the state space.** With the Hilbert–Schmidt form $\langle X,Y\rangle_{\mathrm{HS}}=2\,\mathrm{Sc}(X^{*}Y)$, the commutator map $-i[\tilde H_\Psi,\cdot]$ is anti-Hermitian and preserves the norm; **the jump part is generally neither Hermitian nor anti-Hermitian** (the corpus measures the smallest distance to either form as $1.24$ over random single-jump terms). So anti-Hermiticity marks the reversible generator and nothing else.
+**The same warning on the state space.** With the Hilbert–Schmidt form $\langle X,Y\rangle_{\mathrm{HS}}=2\,\mathrm{Sc}(X^{*}Y)$, the commutator map $-i[\tilde H_{\Psi,\mathrm{ham}},\cdot]$ is anti-Hermitian and preserves the norm; **the jump part is generally neither Hermitian nor anti-Hermitian** (the corpus measures the smallest distance to either form as $1.24$ over random single-jump terms). So anti-Hermiticity marks the reversible generator and nothing else.
 
 ## Step 10 — The Group, and Why It Is $U(2)$
 
@@ -501,7 +501,7 @@ $$
 
 **Both are quoted in the corpus as readings of $N$ and neither adds a law.**
 
-**Thermal.** The Gibbs state of $\tilde H_\Psi$ is the state with $\vec s_\Psi=-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$. Then $p_+=\tfrac12(1-\tanh(\beta\lvert\vec h\rvert))=1/(1+e^{2\beta\lvert\vec h\rvert})$ and $p_-/p_+=e^{2\beta\lvert\vec h\rvert}$, **the Boltzmann ratio of two levels split by $2\lvert\vec h\rvert$.** At small $\beta$, $\lvert\vec s\rvert\approx\beta\lvert\vec h\rvert$: **Curie's law.** The centre of the ball is the infinite-temperature state and the boundary is unreachable at finite temperature.
+**Thermal.** The Gibbs state of $\tilde H_{\Psi,\mathrm{ham}}$ is the state with $\vec s_\Psi=-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$. Then $p_+=\tfrac12(1-\tanh(\beta\lvert\vec h\rvert))=1/(1+e^{2\beta\lvert\vec h\rvert})$ and $p_-/p_+=e^{2\beta\lvert\vec h\rvert}$, **the Boltzmann ratio of two levels split by $2\lvert\vec h\rvert$.** At small $\beta$, $\lvert\vec s\rvert\approx\beta\lvert\vec h\rvert$: **Curie's law.** The centre of the ball is the infinite-temperature state and the boundary is unreachable at finite temperature.
 
 **Entanglement.** For a pure state of two carrier copies the reduced state of one copy is a state of the sector and its concurrence is $\mathcal{C}=2\sqrt{N}$. **A maximally entangled pair has $N=\tfrac14$ and $\mathcal{C}=1$; a product state has $N=0$ and $\mathcal{C}=0$.**
 
@@ -546,7 +546,7 @@ $$
 | the rule's *form* | uniqueness of the trace form | $5$ | none |
 | variance and uncertainty | the two factors of $(1-r^{2}\cos^{2}\theta)$ | $6$ | none |
 | POVMs | the order interval $[0,e_t]$ | $7$ | none |
-| unitary evolution | $G$ anti-Hermitian, $\tilde Z=\pm i$ | $8$–$9$ | **which $\tilde H$ is imported** |
+| unitary evolution | $G$ anti-Hermitian, $\tilde Z=\pm i$ | $8$–$9$ | **which $\tilde H_{\mathrm{ham}}$ is imported** |
 | energy as a reading | $\tilde H_\Psi=iA$, the imaginary numerator | $9$ | none |
 | relativistic covariance of the ray | $U(2)$ is the stabiliser of the slice | $10$ | a boost is not a symmetry of the state |
 | **frequencies** | — | — | **imported: the Born rule** |
@@ -598,7 +598,7 @@ $$
 | $r=\lvert\vec s_\Psi\rvert$ | the radius; purity $\tfrac12(1+r^{2})$, impurity $\tfrac14(1-r^{2})$ |
 | $\langle\tilde H_\Psi\rangle=h_t+\vec s_\Psi\cdot\vec h_\Psi$ | the Born weight, the unique pairing compatible with the product |
 | $\tilde{\mathcal E}_\Psi\in[0,e_t]$ | an effect; a resolution of the unit is a POVM |
-| $G=-i\tilde H_\Psi$ | the anti-Hermitian generator; norm-preserving |
+| $G=-i\tilde H_{\Psi,\mathrm{ham}}$ | the anti-Hermitian generator; norm-preserving |
 | $\tilde Z=\pm i$ | the forced central root of $-e_t$ |
 | $\tilde H_\Psi=iA$, $A\in\mathbb{B}_{\Phi}$ | the reading: an observable is $i$ times a material element |
 

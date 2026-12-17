@@ -175,7 +175,7 @@ $$
 \tilde Q_\Psi=q_t\,e_t+i\bigl(q'_x\vec e_x+q'_y\vec e_y+q'_z\vec e_z\bigr) ,
 $$
 
-a real time and an imaginary space. The element is their sum, $\tilde Q=\tilde Q_\Psi+\tilde Q_\Phi$, and each part is the other's label. The material coordinate $\tilde R_\Phi=i r'_t\,e_t+\vec r_\Phi$ and the observable $\tilde Q_\Psi=q_t\,e_t+i\vec Q_\Psi$ are two particular elements of the two sectors, read in these slots; they are not the parts of a general element.
+a real time and an imaginary space. The element is their sum, $\tilde Q=\tilde Q_\Psi+\tilde Q_\Phi$, and each part is the other's label. The material coordinate $\tilde R_\Phi=i r'_t\,e_t+\vec r_\Phi$ and the observable $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ are two particular elements of the two sectors, read in these slots; they are not the parts of a general element.
 
 **The two ledgers are the two projections of one element, not two elements.** The split is the Hermitian split, so it is exact and linear: the projections $\tfrac12(\tilde Q\pm\tilde Q^{*})$ recover the two parts, and no information is lost in either direction. A reader who reads the element as an event does not discard the state label; he reads one projection and calls the other the label of the event.
 
@@ -403,7 +403,7 @@ The physical names are those of the corpus's conventions. The choice of the anti
 | $A_1,A_2,B_1,B_2$ | the four coordinate blocks: informational time, material time, material space, informational space |
 | $\mathbb{B}_{C},\mathbb{B}_{V},\mathbb{B}_{H},\mathbb{B}_{iH},\mathbb{B}_{\Psi},\mathbb{B}_{\Phi}$ | the six remarkable subspaces |
 | $\tilde R_\Phi=ir'_te_t+\vec r$ | the material coordinate |
-| $\tilde Q_\Psi=q_te_t+i\vec Q_\Psi$ | an observable, a Hermitian element |
+| $\tilde H_\Psi=h_te_t+i\vec h_\Psi$ | an observable, a Hermitian element |
 
 ## Further Reading
 

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-partition-function-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** For a Hermitian Hamiltonian $\tilde H_{\Psi}\in\mathbb{B}_{\Psi}$ (the informational sector), the partition function $Z=2\,\mathrm{Sc}(\exp(-\beta\tilde H_{\Psi}))$ (twice the scalar part, replacing the matrix trace) is exactly the ordinary partition function — the algebra contributes a reading, not a rival object: twice the scalar part is the trace of the $2\times2$ image, the thermal operator is a scalar Boltzmann weight times a boost biquaternion in $\mathbb{B}_{\Psi}$, and $\beta$ measures a displacement along the imaginary-time axis of the material sector $\mathbb{B}_{\Phi}$; a genuine modification appears only if the generator is allowed a $\mathbb{B}_{\Phi}$ component (non-Hermitian), where $Z$ can become complex, and that is not forced by the framework.
+**Claim.** For a Hermitian Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}\in\mathbb{B}_{\Psi}$ (the informational sector), the partition function $Z=2\,\mathrm{Sc}(\exp(-\beta\tilde H_{\Psi,\mathrm{ham}}))$ (twice the scalar part, replacing the matrix trace) is exactly the ordinary partition function — the algebra contributes a reading, not a rival object: twice the scalar part is the trace of the $2\times2$ image, the thermal operator is a scalar Boltzmann weight times a boost biquaternion in $\mathbb{B}_{\Psi}$, and $\beta$ measures a displacement along the imaginary-time axis of the material sector $\mathbb{B}_{\Phi}$; a genuine modification appears only if the generator is allowed a $\mathbb{B}_{\Phi}$ component (non-Hermitian), where $Z$ can become complex, and that is not forced by the framework.
 
 The boost factor is the rotor of the rapidity, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$.
 
@@ -12,10 +12,10 @@ The boost factor is the rotor of the rapidity, $\tilde U_{\Psi,\mathrm b}=\cosh\
 ### 1. $Z$ as twice the scalar part — whose trace, on which module
 
 $$
-Z=2\,\mathrm{Sc}\bigl(\exp(-\beta\tilde H_{\Psi})\bigr),\qquad \tilde{Ϛ}_{\Psi}=\frac{1}{Z}\exp(-\beta\tilde H_{\Psi}),\qquad 2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=1,
+Z=2\,\mathrm{Sc}\bigl(\exp(-\beta\tilde H_{\Psi,\mathrm{ham}})\bigr),\qquad \tilde{Ϛ}_{\Psi}=\frac{1}{Z}\exp(-\beta\tilde H_{\Psi,\mathrm{ham}}),\qquad 2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=1,
 $$
 
-the factor two being the trace of the identity on $\mathbb{C}^{2}$ (the algebra's own qubit), and the general statement being $Z=\mathrm{Tr}_{\mathcal{M}}\exp(-\beta\tilde H)$ with the pairing the rung supplies. Every display here is the two central rungs' column, where $\mathrm{Tr}_{\mathcal{M}}=2\,\mathrm{Sc}$; at the matrix rung the same formula is the trace on $\mathbb{C}^{4}$ and equals $4\,\mathrm{Sc}$ only in the case where the $4\times4$ is the algebra's $2\times2$ tensored with a two-dimensional copy index. A reader who carries $2\,\mathrm{Sc}$ to the matrix rung is off by the ratio of the modules' dimensions. The derived quantities: $F=-\frac{1}{\beta}\log Z$, $E=-\partial_\beta\log Z=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi}^{*})$, $S=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})$, and $\langle\tilde H_{\Psi,3}\rangle=\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,3}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$.
+the factor two being the trace of the identity on $\mathbb{C}^{2}$ (the algebra's own qubit), and the general statement being $Z=\mathrm{Tr}_{\mathcal{M}}\exp(-\beta\tilde H)$ with the pairing the rung supplies. Every display here is the two central rungs' column, where $\mathrm{Tr}_{\mathcal{M}}=2\,\mathrm{Sc}$; at the matrix rung the same formula is the trace on $\mathbb{C}^{4}$ and equals $4\,\mathrm{Sc}$ only in the case where the $4\times4$ is the algebra's $2\times2$ tensored with a two-dimensional copy index. A reader who carries $2\,\mathrm{Sc}$ to the matrix rung is off by the ratio of the modules' dimensions. The derived quantities: $F=-\frac{1}{\beta}\log Z$, $E=-\partial_\beta\log Z=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,\mathrm{ham}}^{*})$, $S=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})$, and $\langle\tilde H_{\Psi,3}\rangle=\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,3}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$.
 
 Two elementary facts govern everything: $Z$ depends only on the spectrum, $Z=\sum_n\exp(-\beta E_n)$, and is invariant under any $*$-unitary change of basis. These are features of the scalar part, which is the matrix trace halved, not of the framework — the framework inherits them and adds two things: a definite home for Hamiltonian and state ($\mathbb{B}_{\Psi}$) and the scalar part as trace-carrier with the factor two written explicitly.
 
@@ -39,7 +39,7 @@ A remark on the alternative: twice the scalar part is not the only natural scala
 
 ### 3. The thermal operator is a Boltzmann weight times a boost
 
-With $\tilde H_{\Psi}=h_te_t+i\vec h_{\Psi}$ Hermitian, $(i\vec h_{\Psi})^{2}=i^{2}\vec h_{\Psi}^{2}=(-1)(-\lvert\vec h_{\Psi}\rvert^{2}e_t)=\lvert\vec h_{\Psi}\rvert^{2}e_t$ — the imaginary vector part behaves like a real number of square $+\lvert\vec h_{\Psi}\rvert^{2}$, a boost-type generator, not a phase — and it commutes with $h_te_t$, so
+With $\tilde H_{\Psi,\mathrm{ham}}=h_te_t+i\vec h_{\Psi}$ Hermitian, $(i\vec h_{\Psi})^{2}=i^{2}\vec h_{\Psi}^{2}=(-1)(-\lvert\vec h_{\Psi}\rvert^{2}e_t)=\lvert\vec h_{\Psi}\rvert^{2}e_t$ — the imaginary vector part behaves like a real number of square $+\lvert\vec h_{\Psi}\rvert^{2}$, a boost-type generator, not a phase — and it commutes with $h_te_t$, so
 
 $$
 \exp(-\beta H)=\exp(-\beta h_t)\bigl(\cosh(\beta\lvert\vec h_{\Psi}\rvert)e_t-i\sinh(\beta\lvert\vec h_{\Psi}\rvert)\vec u_{\Psi}\bigr),\qquad \vec u_{\Psi}=\frac{\vec h_{\Psi}}{\lvert\vec h_{\Psi}\rvert}.
@@ -51,7 +51,7 @@ $$
 Z=2\,\mathrm{Sc}(\exp(-\beta H))=2\exp(-\beta h_t)\cosh(\beta\lvert\vec h_{\Psi}\rvert),
 $$
 
-the ordinary two-level partition function with energies $h_t\pm\lvert\vec h_{\Psi}\rvert$ (the eigenvalues of $\tilde H_{\Psi}$, matching $\tilde H_{\Psi}\mapsto h_tI+\vec h_{\Psi}\cdot\boldsymbol\sigma$). The state has the Bloch form
+the ordinary two-level partition function with energies $h_t\pm\lvert\vec h_{\Psi}\rvert$ (the eigenvalues of $\tilde H_{\Psi,\mathrm{ham}}$, matching $\tilde H_{\Psi,\mathrm{ham}}\mapsto h_tI+\vec h_{\Psi}\cdot\boldsymbol\sigma$). The state has the Bloch form
 
 $$
 \tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi}),\qquad \vec s_{\Psi}=-\tanh(\beta\lvert\vec h_{\Psi}\rvert)\vec u_{\Psi},\qquad \lvert\vec s_{\Psi}\rvert=\tanh(\beta\lvert\vec h_{\Psi}\rvert)\le1,
@@ -65,16 +65,16 @@ The independent check: $h_t=0.7$, $\vec h_{\Psi}=(0.3,-0.5,0.8)$, $\beta=1.2$, s
 
 The scalar part keeps $\exp(-\beta h_t)\cosh(\beta\lvert\vec h_{\Psi}\rvert)$ and annihilates the coefficient $\exp(-\beta h_t)\sinh(\beta\lvert\vec h_{\Psi}\rvert)$ along $-\vec u_{\Psi}$. Three consequences:
 
-The discarded part is the coherence — it encodes the *orientation* of the thermal polarization, fixed by the same $\beta\lvert\vec h_{\Psi}\rvert$ as the Bloch vector. $Z$ is blind to that orientation: it depends on $h_t$ and $\lvert\vec h_{\Psi}\rvert$ but not on $\vec u_{\Psi}$, equivalently it is invariant under $\tilde H_{\Psi}\mapsto\tilde Q\tilde H_{\Psi}\tilde Q^{*}$ by any $*$-unitary; the state's dependence on the Hamiltonian's axis appears only in $\tilde{Ϛ}_{\Psi}$ and in expectation values.
+The discarded part is the coherence — it encodes the *orientation* of the thermal polarization, fixed by the same $\beta\lvert\vec h_{\Psi}\rvert$ as the Bloch vector. $Z$ is blind to that orientation: it depends on $h_t$ and $\lvert\vec h_{\Psi}\rvert$ but not on $\vec u_{\Psi}$, equivalently it is invariant under $\tilde H_{\Psi,\mathrm{ham}}\mapsto\tilde Q\tilde H_{\Psi,\mathrm{ham}}\tilde Q^{*}$ by any $*$-unitary; the state's dependence on the Hamiltonian's axis appears only in $\tilde{Ϛ}_{\Psi}$ and in expectation values.
 
 The discarded part is not lost — it is retained by the correlation functions, $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi,3})$ and, in the field setting, the KMS correlators. $Z$ is the crudest $*$-unitary invariant of the thermal operator, everything else delegated to the correlators.
 
-The discarded part is not the material sector: since $\tilde H_{\Psi}\in\mathbb{B}_{\Psi}$ implies $\exp(-\beta H)\in\mathbb{B}_{\Psi}$, the thermal operator has no $\mathbb{B}_{\Phi}$ component at all — the tempting statement that doubling "projects away $\mathbb{B}_{\Phi}$" is, read literally, incorrect for a Hermitian Hamiltonian. The correct division is between scalar (energy-like, spectral) content, which $Z$ keeps, and coherence content, which it discards; the material sector enters elsewhere, through imaginary time.
+The discarded part is not the material sector: since $\tilde H_{\Psi,\mathrm{ham}}\in\mathbb{B}_{\Psi}$ implies $\exp(-\beta H)\in\mathbb{B}_{\Psi}$, the thermal operator has no $\mathbb{B}_{\Phi}$ component at all — the tempting statement that doubling "projects away $\mathbb{B}_{\Phi}$" is, read literally, incorrect for a Hermitian Hamiltonian. The correct division is between scalar (energy-like, spectral) content, which $Z$ keeps, and coherence content, which it discards; the material sector enters elsewhere, through imaginary time.
 
 ### 5. Imaginary time: where the material sector enters
 
 $$
-Z=2\,\mathrm{Sc}\,\tilde Q(-i\beta),\qquad \tilde Q(t')=\exp(-i\tilde H_{\Psi}t'),
+Z=2\,\mathrm{Sc}\,\tilde Q(-i\beta),\qquad \tilde Q(t')=\exp(-i\tilde H_{\Psi,\mathrm{ham}}t'),
 $$
 
 the analytic continuation $t'\to-i\beta$ of real-time evolution — not a convenience of the framework but the standard relationship between thermal weight and imaginary time, the same continuation that makes Matsubara formalism work. Here $\mathbb{B}_{\Phi}$ genuinely enters: the material sector's time coordinate is $i t'$, imaginary by construction, so the continuation is a displacement along that direction; the Minkowski time moves to $i t'=\beta$, and the thermal circle of circumference $\beta$ lies along the time axis of $\mathbb{B}_{\Phi}$. The KMS companion's point accompanies this: the complexified time direction is the sum of $\mathbb{B}_{\Phi}$'s imaginary time and $\mathbb{B}_{\Psi}$'s real time, so $\mathbb{B}_{\Phi}\oplus i\mathbb{B}_{\Phi}=\mathbb{B}$.
@@ -82,7 +82,7 @@ the analytic continuation $t'\to-i\beta$ of real-time evolution — not a conven
 Two facts tie $Z$ to that structure, consistent with the KMS article rather than additional to it: the normalisation makes the modular Hamiltonian Hermitian,
 
 $$
-H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}=\beta\tilde H_{\Psi}+(\log Z)e_t,
+H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}=\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t,
 $$
 
 $\log Z$ being precisely the additive real scalar that makes this true for the Gibbs state; and the KMS boundary relation $F_{AB}(t'+i\beta)=F_{BA}(-t')$ is the imaginary-time statement whose finite-dimensional shadow is the Gibbs form used here — the partition function presupposes it and changes nothing in it. So the material sector enters as the direction and period of the thermal weight, not as a component of the thermal operator.
@@ -104,7 +104,7 @@ independent of $\lvert\vec h_{\Psi}\rvert$ — blind to the level splitting, its
 The one place the sector split changes the answer: let the generator leave $\mathbb{B}_{\Psi}$,
 
 $$
-\tilde H_{\Psi}=ia_0e_t-\vec a\qquad(a_0\in\mathbb{R},\ \vec a\in\mathbb{R}^{3}),
+\tilde H_{\Psi,\mathrm{ham}}=ia_0e_t-\vec a\qquad(a_0\in\mathbb{R},\ \vec a\in\mathbb{R}^{3}),
 $$
 
 an element of $\mathbb{B}_{\Phi}$. With $\vec a$ a pure real quaternion, $\exp(\beta\vec a)=\cos(\beta\lvert\vec a\rvert)e_t+\sin(\beta\lvert\vec a\rvert)a_{\mathrm{fop}}$, so
@@ -137,10 +137,10 @@ a configurational term plus an external one — $\log\lvert N\rvert$ as chemical
 
 ## Five-Sentence Summary
 
-1. $Z=2\,\mathrm{Sc}(\exp(-\beta\tilde H_{\Psi}))$ is twice the scalar part, the trace of the $2\times2$ image, and it is exactly the ordinary partition function of the two-level spectrum $h_t\pm\lvert\vec h_{\Psi}\rvert$.
+1. $Z=2\,\mathrm{Sc}(\exp(-\beta\tilde H_{\Psi,\mathrm{ham}}))$ is twice the scalar part, the trace of the $2\times2$ image, and it is exactly the ordinary partition function of the two-level spectrum $h_t\pm\lvert\vec h_{\Psi}\rvert$.
 2. The thermal operator is $\exp(-\beta h_t)$ times a boost biquaternion in $\mathbb{B}_{\Psi}$, checked independently at $h_t=0.7$, $\vec h_{\Psi}=(0.3,-0.5,0.8)$, $\beta=1.2$ giving $Z=1.547753$ and $E=-0.121597$.
 3. The scalar part discards the coherence — the orientation $\vec u_{\Psi}$ — which survives in the state and the correlators, and it discards no material-sector component, the thermal operator being entirely in $\mathbb{B}_{\Psi}$.
-4. The material sector enters through imaginary time, $Z=2\,\mathrm{Sc}\,\tilde Q(-i\beta)$, with $\log Z$ the additive scalar making $H_{\mathrm{modular}}=\beta\tilde H_{\Psi}+(\log Z)e_t$ Hermitian.
+4. The material sector enters through imaginary time, $Z=2\,\mathrm{Sc}\,\tilde Q(-i\beta)$, with $\log Z$ the additive scalar making $H_{\mathrm{modular}}=\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t$ Hermitian.
 5. A non-Hermitian $\mathbb{B}_{\Phi}$ generator makes $Z$ complex — $0.752585-1.408250\,i$ at $a_0=0.9$, $\vec a=(0.4,0.2,-0.3)$, $\beta=1.2$ — a modification not forced by the framework.
 
 ## One-Sentence Version

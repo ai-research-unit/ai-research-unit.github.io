@@ -131,23 +131,23 @@ The pattern is worth naming, because it repeats at every level. One element on t
 The Schrödinger equation is
 
 $$
-i\frac{1}{2\pi}\frac{\partial}{\partial r'_t}\tilde\Xi=\tilde H_{\Psi}\tilde\Xi,
+i\frac{1}{2\pi}\frac{\partial}{\partial r'_t}\tilde\Xi=\tilde H_{\Psi,\mathrm{ham}}\tilde\Xi,
 \qquad
-\tilde H_{\Psi}=h_t e_t+i\vec h_{\Psi}\in\mathbb{B}_{\Psi},
+\tilde H_{\Psi,\mathrm{ham}}=h_t e_t+i\vec h_{\Psi}\in\mathbb{B}_{\Psi},
 \qquad
 \tilde\Xi\in\mathbb{B},
 $$
 
 with the Hamiltonian an element of the informational sector and the state an element of the full algebra ([The Schrödinger Equation in Biquaternionic Form](the-schrodinger-equation-in-biquaternionic-form.html)). The Hamiltonian is Hermitian, so the evolution operator $\exp(-i\theta_{\mathrm{evo}})$ is unitary in the algebra's own sense, and no Hilbert space is posited for it.
 
-The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
+The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_{\Psi,\mathrm{ham}}$ times the interval over $\frac{1}{2\pi}$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 
 Dividing by the central unit $i\frac{1}{2\pi}$ gives a second writing of the same equation,
 
 $$
-\frac{\partial}{\partial r'_t}\tilde\Xi=2\pi(-i\tilde H_{\Psi})\tilde\Xi,
+\frac{\partial}{\partial r'_t}\tilde\Xi=2\pi(-i\tilde H_{\Psi,\mathrm{ham}})\tilde\Xi,
 \qquad
--i\tilde H_{\Psi}\in\mathbb{B}_{\Phi}.
+-i\tilde H_{\Psi,\mathrm{ham}}\in\mathbb{B}_{\Phi}.
 $$
 
 The division is always possible because $i$ is central, and its effect is to move the generator from one sector to the other. The first writing names an observable, an energy in the informational sector. The second names a generator, an anti-Hermitian element of the material sector. They are one equation, and the two elements it exhibits are the two readings of one object.

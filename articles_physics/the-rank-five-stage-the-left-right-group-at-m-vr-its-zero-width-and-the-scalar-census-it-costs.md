@@ -47,11 +47,11 @@ The stage's price is a scalar, and that is the article's main result. The stage 
 
 That is a price, and it is a cheap one, and the article states it as a price and not as a deduction. The corpus already concedes that it cannot derive its scalar content; a right-handed doublet costs one acknowledgement of the same kind and changes no mass, no coupling and no bound. What it changes is a census, and the census is a number that should be printed with the field it counts.
 
-**Why the doublet leaves the running alone, stated because it is the first objection.** The doublet transforms as $(\mathbf4,\mathbf1,\mathbf2)$: the $\mathbf2$ is an $\mathrm{SU}(2)_R$ index, and $\mathrm{SU}(2)_R$ is one of the factors that *arrives* at $M_{\mathrm{VR}}$ and does not exist above it. A field carrying an index the group does not have is not a field of the phase, so the doublet is stage content and not ultraviolet content — it has no bearing on $b_0$ and no bearing on the pole. The running above $M_{\mathrm{VR}}$ therefore stays $b_0=\tfrac{34}{3}$ with the pole at $5.56\times10^{-19}$, and that is a statement the arrival picture forces rather than a convenience it allows. Had the doublet been a $\mathrm{SU}(4)$ multiplet with no weak index it would have cost $b_0$; being a weak doublet, it costs a census entry and nothing else.
+**Why the doublet leaves the running alone, stated because it is the first objection.** The doublet transforms as $(\mathbf4,\mathbf1,\mathbf2)$: the $\mathbf2$ is an $\mathrm{SU}(2)_R$ index, and $\mathrm{SU}(2)_R$ is one of the factors that *arrives* at $M_{\mathrm{VR}}$ and does not exist above it. A multiplet carrying an index the group does not have is not a multiplet of the phase; the phase above $M_{\mathrm{VR}}$ is declared as fifteen connections, eight Weyl fields and one matrix, and this field is not among them, so it has no bearing on $b_0$ and no bearing on the pole. The running above $M_{\mathrm{VR}}$ therefore stays $b_0=\tfrac{34}{3}$ with the pole at $5.56\times10^{-19}$. The field does carry the $\mathbf4$ of $\mathrm{SU}(4)$ besides the weak slot, so its coloured components are extra scalars at the stage's own scale: they are counted in the census, are heavy at $M_{\mathrm{VR}}$, and do not enlarge the content the phase declares.
 
-**What this article establishes.** That the stage is the group $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, of dimension fifteen and rank five, the standard left–right symmetric group and not the Pati–Salam group; that its dimension equals $\mathfrak{su}(4)$'s while its rank exceeds it, which is the arithmetic certificate that the weak factors arrive beside the primordial force rather than emerge from it; that the fifteen generators are a six-for-six swap, six leaving as the sextet and six arriving as the weak pair; that its content is $(\mathbf4,\mathbf2,\mathbf1)\oplus(\bar{\mathbf4},\mathbf1,\mathbf2)$ per generation, eight Weyl fields and four weak doublets; that the interval below it is $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ of dimension twelve and rank four; that its zero width follows from the interval's rank and not from a mechanism; and that its nine Goldstones are three more than the content supplies, so the census is $16=6+10$ for the matrix alone and $20=9+11$ once the right doublet is added.
+**What this article establishes.** That the stage is the group $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, of dimension fifteen and rank five, the standard left–right symmetric group and not the Pati–Salam group; that its dimension equals $\mathfrak{su}(4)$'s while its rank exceeds it, which is the arithmetic certificate that the weak factors arrive beside the primordial force rather than emerge from it; that the fifteen generators are a six-for-six swap, six leaving as the sextet and six arriving as the weak pair; that its content is $(\mathbf4,\mathbf2,\mathbf1)\oplus(\bar{\mathbf4},\mathbf1,\mathbf2)$ per generation — sixteen Weyl fields, four doublets per weak factor, the phase's eight Weyl fields doubled; that the interval below it is $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ of dimension twelve and rank four; that its zero width follows from the interval's rank and not from a mechanism; and that its nine Goldstones are three more than the matrix supplies, so the census is $16=6+10$ for the matrix alone and $16+16=32=9+23$ once the right doublet is added.
 
-**Not established.** Why the condensate carries a weak index at all — that is a postulate and the corpus says so — and, after §*The Scalar Census*, in what field the index is carried. Why the index splits into two chiral factors rather than one; the corpus calls that a second assumption, inherited rather than invented. And the dynamics of the condensation, which the corpus derives for no sector. These are gaps in the *microphysical dynamics* of the landing; they do not remove the corpus's construction: the primordial $\mathrm{SU}(4)$ model recovers the Standard Model at and below $M_{\mathrm{VR}}$, the strong group and $B-L$ from the breaking and the weak pair from the stage doublet's right index.
+**Not established.** Why the condensate carries a weak index at all — that is a postulate and the corpus says so — and, after §*The Scalar Census*, in what field the index is carried. Why the index splits into two chiral factors rather than one; the corpus calls that a second assumption, inherited rather than invented. And the dynamics of the condensation, which the corpus derives for no sector. And the alignment of the two scales, $v_R\simeq v_C$: the stage doublet's potential fixes $v_R$ from $\mu_R,\lambda_R,\lambda_R'$ but ties it to $v_C$ nowhere, so the single-scale rung is an assumed threshold alignment; if $v_R<v_C$ the band between them is a genuine left–right band and the stage has width. These are gaps in the *microphysical dynamics* of the landing; they do not remove the corpus's construction: the primordial $\mathrm{SU}(4)$ model recovers the Standard Model at and below $M_{\mathrm{VR}}$, the strong group and $B-L$ from the breaking and the weak pair from the stage doublet's right index.
 
 **Where the rest is.** The construction is [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html), which proves that rank five is unreachable from inside $\mathfrak{su}(4)$ and names the postulate. The interface below the stage is [Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html). The breaking that supplies the strong group and $B-L$ is [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The scalar census is [The Scalar Content](the-scalar-content-one-matrix-and-ten-survivors.html). The grammar of *survives*, *breaks* and *arrives* is [The Centraliser, the Complement, and the Index](the-centraliser-the-complement-and-the-index-dimension-and-rank.html). The potential whose invariants a $(\mathbf4,\mathbf1,\mathbf2)$ would have to replace is [The Primordial Vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html). And the forces, counted, are [The Force Content of the Primordial Model](the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html).
 
@@ -182,7 +182,7 @@ $$
 \qquad 4\cdot2+4\cdot2=16\ \text{Weyl fields},
 $$
 
-which is the primordial sixteen read in the new labels. Above $M_{\mathrm{VR}}$ the copy index is invisible: no gauge factor acts on it, and $\mathrm{SU}(4)$ sees two quartets and two antiquartets. At the stage the same index is a weak slot, one value of it a doublet of $\mathrm{SU}(2)_L$ and the other of $\mathrm{SU}(2)_R$. The field content does not change at the stage; the group acting on it does. That is the cleanest statement of what the arrival is.
+which is the phase's eight Weyl fields, $\mathbf4\oplus\bar{\mathbf4}$, doubled by the two-valued index that the stage creates. Above $M_{\mathrm{VR}}$ there is one quartet and one antiquartet and no second index: the content is eight Weyl fields. At the stage the copy index is the weak slot, one value a doublet of $\mathrm{SU}(2)_L$ and the other of $\mathrm{SU}(2)_R$, so the content is sixteen Weyl fields, four doublets per factor. The field content doubles at the stage, and the group acting on it is enlarged at the same time; the copy index is not a label the phase above had. That is the cleanest statement of what the arrival is.
 
 The charge formula, and why it is deferred. At the stage,
 
@@ -236,7 +236,7 @@ Two assumptions, then, and both about the same object. One representation and on
 
 The word needs a section, because in standard field theory it has no referent. A gauge group is fixed by the Lagrangian; spontaneous breaking can only reduce it; and a scalar's index structure says how the scalar transforms under a group that is already there, not that a group comes into being. So *arrival* is not an operation of ordinary quantum field theory, and a reader is owed an account of what it is instead of an assurance that it is all right.
 
-What the corpus actually does, stated plainly. The primordial model has one gauge group, $\mathrm{SU}(4)$, one coupling and one declaration, and it recovers the Standard Model below $M_{\mathrm{VR}}$. It does not claim that a factor is created dynamically by breaking the fifteen alone. It claims that the effective description at $M_{\mathrm{VR}}$ has fifteen generators, of which nine are the kernel and six are borne by an index — and that this fifteen is not a subalgebra of the old fifteen but a rearrangement of them. The rank arithmetic $3+1+1=5$ is a statement about the description at the scale. The arrival is licensed by one postulate, the representation of $\Xi$ carrying the right index, and it is the corpus's construction of the weak sector: with the breaking $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ at the same scale, the stage is the left–right group, then $Y=T_{3R}+\tfrac12(B-L)$ leaves the Standard Model at rank four, and the electroweak vacuum at $v$ leaves rank three.
+What the corpus actually does, stated plainly. The primordial model has one gauge group, $\mathrm{SU}(4)$, one coupling and one declaration above $M_{\mathrm{VR}}$, and it recovers the Standard Model below $M_{\mathrm{VR}}$. It does not claim that a factor is created dynamically by breaking the fifteen alone. It claims that the effective description at $M_{\mathrm{VR}}$ has fifteen generators, of which nine are the kernel and six are borne by an index — and that this fifteen is not a subalgebra of the old fifteen but a rearrangement of them. The rank arithmetic $3+1+1=5$ is a statement about the description at the scale. The arrival is licensed by one postulate, the representation of $\Xi$ carrying the right index, and it is the corpus's construction of the weak sector: with the breaking $\mathrm{SU}(4)\to\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ at the same scale, the stage is the left–right group, then $Y=T_{3R}+\tfrac12(B-L)$ leaves the Standard Model at rank four, and the electroweak vacuum at $v$ leaves rank three.
 
 The honest status is therefore this: the recovery of the Standard Model from the primordial $\mathrm{SU}(4)$ model is the corpus's construction, and the one place it spends a postulate is the doublet index carried by $\Delta_R$. A reader who dislikes the postulate is entitled to; what is not available is an arrival without one, and the corpus says so in the article that introduces it.
 
@@ -259,7 +259,7 @@ $$
 
 One abelian survives and it is a mixture. The right doublet's vacuum leaves $T_{3R}$ unbroken, so the massless abelian vector is the combination of $B-L$ and $T_{3R}$ that the fermions see as hypercharge, and the orthogonal combination is $Z_{R}$ and is heavy. That is why the interval has one $\mathrm{U}(1)$ and not two, and it is why 3-2-1-1 is not this model: a second abelian would have to survive, and none does.
 
-Two formulas for $Y$, and they belong to two rungs. At the stage, on the quartet, the corpus writes $Y=\tfrac16D$, that is $Y=\tfrac12(B-L)$, and on the fermions $Q=T_{3L}+Y$. In the interval the same symbol denotes the mixed combination $Y=T_{3R}+\tfrac12(B-L)$, and the two agree only on states with $T_{3R}=0$. The symbol is one and the generator is two, which is why a statement about $Y$ should say which rung it is made at.
+Two formulas for hypercharge, and they belong to two rungs. At the stage, on the quartet, the corpus writes $Y_{\mathrm{stage}}=\tfrac16D$, that is $Y_{\mathrm{stage}}=\tfrac12(B-L)$, and on the fermions $Q=T_{3L}+Y_{\mathrm{stage}}$. In the interval the symbol is $Y\equiv Y_{\mathrm{interval}}=T_{3R}+\tfrac12(B-L)$, and the two agree only on states with $T_{3R}=0$. The symbol is one and the generator is two, which is why a statement about hypercharge should carry the rung: $Y_{\mathrm{stage}}$ at the stage, $Y$ in the interval.
 
 Saying it as a direction rather than a mixture. $B-L$ and hypercharge are the same direction in two normalisations on the quartet, which is the corpus's own sentence in [Charge Quantisation from the Fourth Line](charge-quantisation-from-the-fourth-line-one-trace-one-third.html). The stage is where that direction stops being $B-L$ alone and becomes hypercharge, and the change is a rotation by the right-handed mixing angle and not a second generator.
 
@@ -352,11 +352,11 @@ So the postulate cannot be read as a statement about the field $\Xi$. It can be 
 
 | | (a) $\Xi$ is a $(\mathbf4,\mathbf1,\mathbf2)$ | (b) $\Xi$ is a matrix, nothing breaks $\mathrm{SU}(2)_R$ | (c) a matrix $+$ a right doublet |
 | --- | --- | --- | --- |
-| the scalar content | one field, $16$ real | one field, $16$ real | two fields, $16+4=20$ real |
+| the scalar content | one field, $16$ real | one field, $16$ real | two fields, $16+16=32$ real |
 | the $\mathrm{SU}(4)$ breaking | $\mathrm{SU}(4)\to\mathrm{SU}(3)$, $7$ broken | $\mathrm{SU}(4)\to\mathrm{U}(3)$, $6$ broken | $\mathrm{SU}(4)\to\mathrm{U}(3)$, $6$ broken |
 | $B-L$ | lost | kept | kept |
 | $M_{X}^{2}=16g_{4}^{2}v_{C}^{2}$ | no basis | holds | holds |
-| the census | $16=7+9$ | $16=6+10$ | $20=9+11$ |
+| the census | $16=7+9$ | $16=6+10$ | $32=9+23$ |
 | $\mathrm{SU}(2)_R$ at $M_{\mathrm{VR}}$ | broken, $\to\mathrm{U}(1)$ | unbroken: a rank-five interval | broken at $v_{C}$ |
 | the interval | $\mathrm{SU}(3)\times\mathrm{SU}(2)_L\times\mathrm{U}(1)$, rank $4$ | rank $5$: contradicts the Standard Model | 3-2-1, rank $4$ |
 | the verdict | incompatible with the rest of the corpus | excluded by the interval's rank | the only consistent option |
@@ -370,14 +370,37 @@ Option (c) is the one the corpus's own vector ledger already assumes. Nine heavy
 ### The census under option (c), and it is a number with a field attached
 
 $$
-\underbrace{16}_{\Xi}+\underbrace{4}_{\Delta_{R}}=\underbrace{20}_{\text{total}},\qquad
-20=\underbrace{9}_{\text{eaten}}+\underbrace{11}_{\text{surviving}},\qquad
-11=\underbrace{10}_{\Xi}+\underbrace{1}_{\Delta_{R}} .
+\underbrace{16}_{\Xi}+\underbrace{16}_{\Delta_{R}}=\underbrace{32}_{\text{total}},\qquad
+32=\underbrace{9}_{\text{eaten}}+\underbrace{23}_{\text{surviving}},\qquad
+23=\underbrace{10}_{\Xi}+\underbrace{13}_{\Delta_{R}} .
 $$
 
-The nine are $6$ from the matrix and $3$ from the doublet; the eleven are the matrix's ten and the doublet's radial mode. No number in the corpus's spectrum moves: the sextet is still six at $32v^{2}$, the octet and the two singlets are still there, and the doublet's radial mode is one more scalar at $v_{C}$. What moves is the total, from sixteen to twenty, and the eaten count, from six to nine.
+The nine are $6$ from the matrix and $3$ from the lepton-line doublet of $\Delta_{R}$; the twenty-three are the matrix's ten and the doublet's thirteen: one radial mode and twelve coloured components. No number in the corpus's spectrum moves: the sextet is still six at $32v^{2}$, the octet and the two singlets are still there, and the doublet's radial mode is one more scalar at $v_{C}$. The coloured twelve are extra scalars at the same scale and decouple there. What moves is the total, from sixteen to thirty-two, and the eaten count, from six to nine.
 
-And the doublet is the corpus's own kind of object. The electroweak doublet $H$ is already a separate field with four real components. A right-handed partner for it is one more field of the same sort, at the scale the corpus already has, and it is the cheapest thing that can break $\mathrm{SU}(2)_R$ — a doublet with a vacuum $(0,v_{R})$ breaks $\mathrm{SU}(2)_R$ to $\mathrm{U}(1)$ and eats exactly two Goldstones, and the mixing eats the third.
+And the doublet is the corpus's own kind of object. The electroweak doublet $H$ is already a separate field with four real components. A right-handed partner for it is one more field of the same sort, at the scale the corpus already has: as a $(\mathbf4,\mathbf1,\mathbf2)$ it has sixteen real components, of which the lepton-line doublet is the four real that get the vacuum $(0,v_{R})$ — breaking $\mathrm{SU}(2)_R$ to $\mathrm{U}(1)$ and eating two Goldstones, with the mixing eating the third — and the coloured $(\mathbf3,\mathbf2)$ is twelve real components at the same scale. The $\mathbf4$ is what carries $B-L=-1$ on the lepton line, as it must if $B-L$ is the $\mathrm{SU}(4)$ Cartan; a $\mathrm{SU}(4)$ singlet cannot break it.
+
+### The Potential of the Stage Doublet and Its Twelve
+
+The sixteen components need a potential of their own, and the minimal one is written on the $2\times2$ Hermitian matrix $G=\Delta_R^{\dagger}\Delta_R$:
+
+$$
+V(\Delta_R)=-\mu_R^2\operatorname{tr}G+\lambda_R\bigl(\operatorname{tr}G\bigr)^2+\lambda_R'\operatorname{tr}G^2 .
+$$
+
+With $w_1,w_2\ge0$ the eigenvalues of $G$, the potential is $-\mu_R^2(w_1+w_2)+\lambda_R(w_1+w_2)^2+\lambda_R'(w_1^2+w_2^2)$. The lepton-line vacuum is the rank-one choice $w_1=v_R^2$, $w_2=0$: it requires $\lambda_R>|\lambda_R'|$ and $\lambda_R'<0$, and puts $v_R^2=\mu_R^2/(2(\lambda_R+\lambda_R'))$. For $\lambda_R'>0$ the stationary point has $w_2>0$: the vacuum would be rank two, along a spatial line, and the $B-L$ direction would not be broken.
+
+The sixteen components around this vacuum split as follows.
+
+| block | real components | mass squared |
+| --- | --- | --- |
+| lepton-line doublet, radial mode | $1$ | $4(\lambda_R+\lambda_R')v_R^2$ |
+| lepton-line doublet, Goldstones | $3$ | eaten by $W_R^\pm$, $Z_R$ and the abelian mixing |
+| coloured $(\mathbf3,\mathbf1,\mathbf2)$, a=1 slot | $6$ | $-2\lambda_R' v_R^2$ |
+| coloured $(\mathbf3,\mathbf1,\mathbf2)$, a=2 (vev) slot | $6$ | flat in $V(\Delta_R)$; lifted by the $\Xi$–$\Delta_R$ cross-coupling |
+
+Two rows need a word. The six components in the a=1 slot are massive from the quartic alone, with $m^2=-2\lambda_R'v_R^2$, as long as $\lambda_R'\neq0$. The six in the a=2 slot are the rotations of the stage doublet's lepton-line vacuum into the spatial lines: the same six $\mathrm{SU}(4)\to\mathrm{U}(3)$ directions in which $\Xi$'s sextet is flat, so $V(\Delta_R)$ by itself leaves them massless. In the combined potential six combinations of the twelve real modes (the sextet of $\Xi$ and these six) are the longitudinal modes of the six leptoquarks; the orthogonal six need a cross-coupling between the two scalars, which the gauge group allows (terms such as $\operatorname{tr}(\Delta_R^\dagger\Xi\Delta_R)$ and its squares). With such a coupling the relative orientation of the two vacuum lines gets a mass at the stage's scale and all twelve decouple; without it six colour-triplet scalars remain massless and the model is excluded. The corpus does not yet write that cross-coupling or its coefficient.
+
+The price is two new parameters, $\lambda_R$ and $\lambda_R'$ (with $\mu_R$ fixed by $v_R$), in a second potential beside the corpus's potential for $\Xi$, plus the coefficient of the cross-coupling.
 
 ### What the potential would look like if $\Xi$ were a $(\mathbf4,\mathbf1,\mathbf2)$
 
@@ -415,11 +438,11 @@ It does not claim the corpus is wrong to print $16=6+10$. That number is the $\m
 
 It does not claim the census can be repaired without adding a field. The three Goldstones have to come from somewhere, and no arrangement of the matrix's sixteen components supplies them: sixteen real components, of which six are Goldstone and ten are not, is what the matrix's own algebra gives.
 
-And it states one thing it got wrong, because the corpus's standard is that a correction is stated as a correction. An earlier version of this article proposed $16=6+3+7$ — three Goldstones taken from $\Xi$'s sixteen. **That is not available**: the three are Goldstones of an $\mathrm{SU}(2)_R$ that $\Xi$, read as a matrix, does not see, and reading $\Xi$ as a $(\mathbf4,\mathbf1,\mathbf2)$ costs the residual group instead. The number is withdrawn, and $20=9+11$ replaces it.
+And it states one thing it got wrong, because the corpus's standard is that a correction is stated as a correction. An earlier version of this article proposed $16=6+3+7$ — three Goldstones taken from $\Xi$'s sixteen. **That is not available**: the three are Goldstones of an $\mathrm{SU}(2)_R$ that $\Xi$, read as a matrix, does not see, and reading $\Xi$ as a $(\mathbf4,\mathbf1,\mathbf2)$ costs the residual group instead. The number is withdrawn, and $32=9+23$ replaces it.
 
-## Three Numbers That Have to Be Corrected
+## Three Numbers That Were Corrected
 
-The stage's arithmetic is consistent; three sentences in the corpus are not. Each is quoted with its location, corrected, and explained. All three are in [Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html), and the locations are given so that a reader can check that these are the corpus's sentences and not reconstructions.
+The stage's arithmetic is consistent; three sentences in an earlier draft of [Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html) were not. Each is recalled with its location, corrected, and explained. The file now carries the corrected numbers; they are recorded because each quotes the breaking's numbers in a paragraph about the whole event.
 
 (i) "The algebra changes from $\mathfrak{su}(4)$ to $\mathfrak{su}(3)\oplus\mathfrak{u}(1)_{B-L}$, dimension twelve." — *Matching at $M_{\mathrm{VR}}$*, §*The Scale Ledger*, the paragraph beginning *The first arrow is the whole of $M_{\mathrm{VR}}$*. The algebra named has dimension $8+1=9$ and rank $3$. The number twelve is not wrong; it is the dimension of a different algebra, the interval's, $\mathfrak{su}(3)\oplus\mathfrak{su}(2)_L\oplus\mathfrak{u}(1)_{Y}$, which is $8+3+1=12$. The slip is a label and not a count: the sentence names the breaking's residual algebra and gives the interval's dimension. The same slip appears in the same article's inventory table, whose row for the group at the matching reads *rank $3$, dimension $12$* — a group of rank three and dimension nine.
 
@@ -445,7 +468,7 @@ And the correction is not cosmetic in one case. A reader who takes *nine massles
 | the heavy content at $M_{\mathrm{VR}}$ | $6$ leptoquarks $+\,3$ right-handed | $9$ |
 | the Goldstone count | $6+2+1$ broken generators | $9$ eaten |
 | the matrix's census | $16-6$ | $10$ surviving, the $\mathrm{SU}(4)$ cut |
-| the census with a right doublet | $20-9$ | $11$ surviving |
+| the census with a right doublet | $32-9$ | $23$ surviving |
 | the $(\mathbf4,\mathbf1,\mathbf2)$ stabiliser, rank $1$ | image a line | $\mathrm{SU}(3)$, dim $8$, so not $\mathrm{U}(3)$ |
 | the $(\mathbf4,\mathbf1,\mathbf2)$ stabiliser, rank $2$ | image a plane | $\le\mathrm{U}(2)$, dim $\le7$ |
 | the matrix's stabiliser | $\operatorname{diag}(-3,1,1,1)$ | $\mathrm{U}(3)$, dim $9$ |
@@ -476,7 +499,7 @@ Six eaten is not the census. It is the count of the $\mathrm{SU}(4)$ breaking's 
 
 A sixteen is not a sixteen. $\mathbf{15}\oplus\mathbf1$ and $\mathbf4\otimes\mathbf2$ have the same number of real components and are different representations of $\mathrm{SU}(4)$, with different stabilisers; a count that agrees is not an identity, and the stabiliser is where the difference shows.
 
-An index is not a factor. The copy index is invisible to the group; a local doublet is not. This is the corpus's sentence, and it is the one that decides the census.
+An index is not a factor. Three objects are called a copy index, and only one is gauged. The **carrier copy** is the two-ideal structure of the biquaternion algebra, on which no generator acts. A **multiplicity** is an inert label on a multiplet — above $M_{\mathrm{VR}}$ the phase carries none: eight Weyl fields, one quartet and its conjugate. The **weak index** is the two-valued slot that the stage doublet carries, and at $M_{\mathrm{VR}}$ it is gauged. "The copy index is invisible to the group" is true of the first two and false of the third; it is the one that decides the census.
 
 A linearisation is not an action. The zero width is derived from the interval's rank, and the derivation is an ordering argument about groups at two scales; it is not a statement about how fast anything happened.
 
@@ -488,13 +511,13 @@ Its zero width is derived and not asserted. The interval is the Standard Model's
 
 **Fifteen for fifteen.** Six generators leave as the sextet, six arrive as the weak pair, and the dimension is unchanged while the rank rises — which is the certificate that the weak factors sit beside the primordial force and not inside it, since a subalgebra can never outrank its algebra. Twelve massless and twenty-one in all at the stage.
 
-The content is the primordial sixteen in new labels: $(\mathbf4,\mathbf2,\mathbf1)\oplus(\bar{\mathbf4},\mathbf1,\mathbf2)$ per generation, four weak doublets, $Q=T_{3L}+\tfrac12(B-L)$ with $B-L$ a cell number, and a Witten parity that is even *given* the quartet's branching — a check of the content and not of $\mathrm{SU}(4)$.
+Content is the phase's eight Weyl fields doubled: $(\mathbf4,\mathbf2,\mathbf1)\oplus(\bar{\mathbf4},\mathbf1,\mathbf2)$ per generation, sixteen Weyl fields and four weak doublets per factor, $Q=T_{3L}+\tfrac12(B-L)$ with $B-L$ a cell number, and a Witten parity that is even *given* the quartet's branching — a check of the content and not of $\mathrm{SU}(4)$.
 
 The price is three Goldstones, and it is the article's main result. The stage breaks nine generators and eats nine scalars; the matrix supplies six. The three cannot be taken from $\Xi$: as a $(\mathbf4,\mathbf1,\mathbf2)$ it is a $4\times2$, whose $\mathrm{SU}(4)$ stabiliser is $\mathrm{SU}(3)$ at rank one and at most $\mathrm{U}(2)$ at rank two, never $\mathrm{U}(3)$ — so that reading loses $B-L$, the sextet's uniqueness and $M_{X}^{2}=16g_{4}^{2}v_{C}^{2}$, and its potential has no $\operatorname{tr}\Xi$, no traceless hyperplane and a different depth. The index is therefore a label, and the three Goldstones need a field with a right index.
 
-With that field the census is $20=9+11$; without it, the corpus's $16=6+10$ stands and the stage's rank-five group has no agent. The article prints both, says which is which, and withdraws its own earlier $16=6+3+7$, which took three Goldstones from a matrix that does not see the factor they belong to.
+With that field the census is $32=9+23$; without it, the corpus's $16=6+10$ stands and the stage's rank-five group has no agent. The article prints both, says which is which, and withdraws its own earlier $16=6+3+7$, which took three Goldstones from a matrix that does not see the factor they belong to.
 
-Three sentences in the corpus should be corrected with it, and all three have the same cause: they quote the breaking's numbers while describing the event's. Dimension nine is the residual algebra's and twelve is the interval's; the rank falls at no rung of $M_{\mathrm{VR}}$; and twelve vectors, not nine, are massless at the scale. The three are in *Matching at $M_{\mathrm{VR}}$* and are quoted with their locations.
+The three corrections have the same cause: they quote the breaking's numbers while describing the event's. Dimension nine is the residual algebra's and twelve is the interval's; the rank falls at no rung of $M_{\mathrm{VR}}$; and twelve vectors, not nine, are massless at the scale. The three are in *Matching at $M_{\mathrm{VR}}$* and are quoted with their locations.
 
 **The name to use.** The Left–Right stage in prose, the rank-five rung when a number is quoted. A name that carries the width is worth more than a name that carries the flavour, and a name that borrows *instant* from the instanton is worth less than either.
 
@@ -510,9 +533,9 @@ Three sentences in the corpus should be corrected with it, and all three have th
 | the sextet | $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$, $Q=\pm\tfrac23$, $32v^{2}$ in the array normalisation |
 | survives, breaks, arrives | subalgebra annihilated by the vacuum; subalgebra lost; factor borne by an index |
 | $\Xi$ | the restructuring's scalar; $(\mathbf{15}\oplus\mathbf1)$ as a matrix, $(\mathbf4,\mathbf1,\mathbf2)$ as the postulate |
-| $\Delta_{R}$ | the right-handed doublet of option (c), four real components, vacuum $(0,v_{R})$ |
+| $\Delta_{R}$ | the stage doublet $(\mathbf4,\mathbf1,\mathbf2)$ of option (c), sixteen real components, vacuum on the lepton line |
 | $T_{3L}$, $T_{3R}$ | the Cartans of the two weak triplets |
-| $Y$ | hypercharge: $\tfrac12(B-L)$ on the quartet, the mixed $T_{3R}+\tfrac12(B-L)$ in the interval |
+| $Y_{\mathrm{stage}}$, $Y$ | hypercharge: $Y_{\mathrm{stage}}=\tfrac12(B-L)$ on the quartet at the stage; $Y=T_{3R}+\tfrac12(B-L)$ in the interval |
 | zero width | the stage occupies no interval of energy; its raising and lowering are one event |
 | the census | the partition of the scalars' real components into eaten and surviving, printed with the field it counts |
 

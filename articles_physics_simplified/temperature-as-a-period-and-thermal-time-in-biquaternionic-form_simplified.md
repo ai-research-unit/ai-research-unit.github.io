@@ -15,7 +15,7 @@ Compactifying imaginary time on a circle of circumference $\beta$ gives the Mats
 
 ### 2. Thermal time is modular time
 
-$\tilde K=-\log\tilde\rho_\beta$ and $\beta\tilde H_\Psi$ generate the same group up to a scalar; the modular flow of the Gibbs state is the thermal flow, and $\beta$ is the normalisation between them.
+$\tilde K=-\log\tilde\rho_\beta$ and $\beta\tilde H_{\Psi,\mathrm{ham}}$ generate the same group up to a scalar; the modular flow of the Gibbs state is the thermal flow, and $\beta$ is the normalisation between them.
 
 ### 3. The hypothesis and the nonequilibrium caveat
 

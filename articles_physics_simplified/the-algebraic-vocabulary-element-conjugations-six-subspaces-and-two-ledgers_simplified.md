@@ -53,19 +53,19 @@ Two are complex subspaces, stable under $J$; four are real-type, and $J$ carries
 
 ### 4. One element, two ledgers — and the norm does not split
 
-The material coordinate and the informational element are
+The generic material and informational parts are
 
 $$
-\tilde R_\Phi=ir'_te_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z,\qquad
-\tilde H_\Psi=h_te_t+i(h'_x\vec e_x+h'_y\vec e_y+h'_z\vec e_z),
+\tilde Q_\Phi=iq'_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z,\qquad
+\tilde Q_\Psi=q_te_t+i(q'_x\vec e_x+q'_y\vec e_y+q'_z\vec e_z),
 $$
 
-an imaginary time with real space, and a real time with imaginary space; the element is their sum, $\tilde Q=\tilde H_\Psi+\tilde R_\Phi$, and each part is the other's label. The two ledgers are the two projections of one element, not two elements: the split is the Hermitian split, exact and linear, the projections $\tfrac12(\tilde Q\pm\tilde Q^{*})$ recovering both parts with no information lost. A reader who reads the element as an event does not discard the state label; he reads one projection and calls the other the label of the event.
+an imaginary time with real space, and a real time with imaginary space; the element is their sum, $\tilde Q=\tilde Q_\Psi+\tilde Q_\Phi$, and each part is the other's label. The material coordinate $\tilde R_\Phi=i r'_t e_t+\vec r_\Phi$ and the observable $\tilde H_\Psi=h_t e_t+i\vec h_\Psi$ are two particular elements of the two sectors, read in these slots; they are not the parts of a general element. The two ledgers are the two projections of one element, not two elements: the split is the Hermitian split, exact and linear, the projections $\tfrac12(\tilde Q\pm\tilde Q^{*})$ recovering both parts with no information lost. A reader who reads the element as an event does not discard the state label; he reads one projection and calls the other the label of the event.
 
 The boundary is that the two ledgers do not split the norm. The form is complex bilinear, so
 
 $$
-N(\tilde H_\Psi+\tilde R_\Phi)=N(\tilde H_\Psi)+N(\tilde R_\Phi)+2i\bigl(h_tr'_t+\vec h'\cdot\vec r\bigr),
+N(\tilde Q_\Psi+\tilde Q_\Phi)=N(\tilde Q_\Psi)+N(\tilde Q_\Phi)+2i\bigl(q_tq'_t+\vec q'\cdot\vec q\bigr),
 $$
 
 and the cross term is generally non-zero; the interval of an element is not the sum of the intervals of its parts, and an argument treating the two ledgers as independent contributions to one invariant is wrong.

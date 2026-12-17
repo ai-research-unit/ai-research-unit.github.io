@@ -182,7 +182,7 @@ $$
 \mathsf{M}_2(\tilde P_{\Phi})=i\left(E\,I_2-\vec p_\Phi\cdot\boldsymbol\sigma\right),
 $$
 
-of rank exactly one. The matrix in parentheses, $p_{\alpha\bar\beta}=E\,\delta_{\alpha\bar\beta}-(\vec p\cdot\boldsymbol\sigma)_{\alpha\bar\beta}$, is the standard spinor-helicity matrix, Hermitian, of determinant $E^2-\vec p^{\,2}=m^2$, and rank one exactly at $m=0$. The factor $i$ is the framework's $i r'_t$ convention; with $\tilde H_\Psi=-i\tilde P_{\Phi}\in\mathbb{B}_{\Psi}$ one has $\mathsf{M}_2(\tilde H_\Psi)=p_{\alpha\bar\beta}$ exactly.
+of rank exactly one. The matrix in parentheses, $p_{\alpha\bar\beta}=E\,\delta_{\alpha\bar\beta}-(\vec p\cdot\boldsymbol\sigma)_{\alpha\bar\beta}$, is the standard spinor-helicity matrix, Hermitian, of determinant $E^2-\vec p^{\,2}=m^2$, and rank one exactly at $m=0$. The factor $i$ is the framework's $i r'_t$ convention; with $\tilde H_{\Psi,\mathrm{ham}}=-i\tilde P_{\Phi}\in\mathbb{B}_{\Psi}$ one has $\mathsf{M}_2(\tilde H_{\Psi,\mathrm{ham}})=p_{\alpha\bar\beta}$ exactly.
 
 ## Rank One Is Factorisability
 

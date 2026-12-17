@@ -72,7 +72,7 @@ What the rows make visible about order. Read down the table, the imports accumul
 
 **No native interaction.** The quartic vertex is imported. The corpus has the interacting scalar action and not its $S$-matrix, and the reason is the same one.
 
-No derivation of the Standard Model from the algebra's own carrier. The algebra's compact group is $\mathrm{U}(2)$; the strong group, weak isospin and the nineteen parameters are outside it. The Standard Model is recovered separately, by the primordial model — one gauge group $\mathrm{SU}(4)$, one coupling, one declaration — below $M_{\mathrm{VR}}$: the breaking gives $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the weak pair arrives at $M_{\mathrm{VR}}$ on the stage doublet's right index.
+No derivation of the Standard Model from the algebra's own carrier. The algebra's compact group is $\mathrm{U}(2)$; the strong group, weak isospin and the nineteen parameters are outside it. The Standard Model is recovered separately, by the primordial model — one gauge group $\mathrm{SU}(4)$, one coupling, one declaration above $M_{\mathrm{VR}}$ — below $M_{\mathrm{VR}}$: the breaking gives $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ and the weak pair arrives at $M_{\mathrm{VR}}$ on the stage doublet's right index.
 
 ## Situation in Case of a Particular Spatial Direction
 

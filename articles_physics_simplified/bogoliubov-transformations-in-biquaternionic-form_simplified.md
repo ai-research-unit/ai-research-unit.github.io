@@ -74,13 +74,13 @@ with $\lvert v\rvert^{2}$ the Fermi occupation of the mode; it is a two-mode (or
 The general quadratic fermionic Hamiltonian on one mode is
 
 $$
-\tilde H_{\Psi}=A\,\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}+\tfrac12\bigl(\mathcal{G}_{\mathrm{gap}}^{*}\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}+\mathcal{G}_{\mathrm{gap}}\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}\bigr)+B\,e_{t},
+\tilde H_{\Psi,\mathrm{ham}}=A\,\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}+\tfrac12\bigl(\mathcal{G}_{\mathrm{gap}}^{*}\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}+\mathcal{G}_{\mathrm{gap}}\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}\bigr)+B\,e_{t},
 $$
 
 with $\mathcal{G}_{\mathrm{gap}}$ the BCS gap; but the pairing terms are proportional to the vanishing squares, so on one mode the gap term is identically zero and the Hamiltonian is automatically diagonal,
 
 $$
-\tilde H_{\Psi}=A\,\tilde\Pi_{\mathrm{id},-}+B\,e_{t}.
+\tilde H_{\Psi,\mathrm{ham}}=A\,\tilde\Pi_{\mathrm{id},-}+B\,e_{t}.
 $$
 
 A single biquaternion mode is therefore always its own eigenmode: there is no one-mode rotation to perform and no gap to open, and since $\tilde\Pi_{\mathrm{id},-}$ is a projector its eigenvalues are $0$ and $1$, so the Hamiltonian has the two levels $B$ and $A+B$ and no room for a squeezed ground state. The ground state is $\tilde\Pi_{\mathrm{id},+}$ or $\tilde\Pi_{\mathrm{id},-}$ according to the sign of $A$ — a minimal idempotent in either case, chosen by the sign of the one-mode energy, the finite-dimensional instance of the statement that the dynamics selects the vacuum. On two modes the pairing term is nonzero and the diagonalisation is the standard BCS transformation with $\lvert u\rvert^{2}+\lvert v\rvert^{2}=1$ — exactly the many-mode coset element.

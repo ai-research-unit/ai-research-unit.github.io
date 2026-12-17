@@ -220,14 +220,14 @@ Two things are easily confused: an element that is anti-Hermitian, and a probabi
 **The fall is real, and the exponential is only a window on it.** *The Unstable State and the Complex Energy Pole* states the exact short-time law,
 
 $$
-P(r'_t)=1-(2\pi)^{2} \delta^{2}\,\tilde{H}_{\Psi}^{2}{r'_{t}}^{2}+O({r'_{t}}^{4}),
+P(r'_t)=1-(2\pi)^{2} \delta^{2}\,\tilde{H}_{\Psi,\mathrm{ham}}^{2}{r'_{t}}^{2}+O({r'_{t}}^{4}),
 $$
 
 so the survival probability starts from one with zero slope, and no exponential can reproduce that: $\exp(-\gamma r'_t)$ starts with slope $-\gamma$. The fall has three regimes, and only the middle one is exponential.
 
 | regime | law | where it holds |
 | --- | --- | --- |
-| early | $P=1-(\delta\tilde H_\Psi)^{2}{r'_{t}}^{2}/\frac{1}{4\pi^{2}}+O({r'_{t}}^{4})$ | ${r'_t}\ll\frac{1}{2\pi \mathcal{E}_{\mathrm{shift}}\,\tilde{H}_{\Psi}}$ |
+| early | $P=1-(\delta\tilde H_{\Psi,\mathrm{ham}})^{2}{r'_{t}}^{2}/\frac{1}{4\pi^{2}}+O({r'_{t}}^{4})$ | ${r'_t}\ll\frac{1}{2\pi \mathcal{E}_{\mathrm{shift}}\,\tilde{H}_{\Psi,\mathrm{ham}}}$ |
 | intermediate | $\exp(-2\pi \Gamma\,r'_{t})$, as a fit | long against the inverse spectral width of the continuum, short against the onset of the long-time deviation |
 | late | a power law set by the density of states at the band edge, slower than exponential | beyond the window |
 
@@ -254,12 +254,12 @@ $$
 
 with equality exactly when $\tilde Q$ is normal. Only three numbers reach the norm, and they do different jobs: $\operatorname{Re}Q_t$ is a **rate**, $\operatorname{Im}B$ is an envelope rate, and $\lVert\rho\rVert^2$ is an **amplitude**, never a rate. That article puts it in one line: "a decay is a negative real part of $Q_t$ in the convention $e^{+\theta_{\mathrm{evo}}\tilde Q}$". The qualification is the whole point.
 
-Neither sector puts anything in the rate slot. For anti-Hermitian $\tilde Q$, $Q_t$ is purely imaginary and $\vec Q$ is real, so $\operatorname{Re}Q_t=0$ and $\rho$ is a real unit vector: the norm is exactly $1$ for every $\theta_{\mathrm{evo}}$. For Hermitian $\tilde H_\Psi$, its scalar coefficient is real but the corpus's flow carries the factor $-i$, $\exp(-2\pi i\,\theta_{\mathrm{evo}}\,\tilde H_\Psi)$, and that factor moves the real scalar into the frequency slot: the norm is again exactly $1$. Checked on a hundred elements each, to $1.2\times10^{-14}$ and $5.6\times10^{-15}$. The factor of $i$ is therefore not decoration; it is what makes a real scalar a frequency rather than a rate, and removing it changes the physics from oscillation to dilation.
+Neither sector puts anything in the rate slot. For anti-Hermitian $\tilde Q$, $Q_t$ is purely imaginary and $\vec Q$ is real, so $\operatorname{Re}Q_t=0$ and $\rho$ is a real unit vector: the norm is exactly $1$ for every $\theta_{\mathrm{evo}}$. For Hermitian $\tilde H_{\Psi,\mathrm{ham}}$, its scalar coefficient is real but the corpus's flow carries the factor $-i$, $\exp(-2\pi i\,\theta_{\mathrm{evo}}\,\tilde H_{\Psi,\mathrm{ham}})$, and that factor moves the real scalar into the frequency slot: the norm is again exactly $1$. Checked on a hundred elements each, to $1.2\times10^{-14}$ and $5.6\times10^{-15}$. The factor of $i$ is therefore not decoration; it is what makes a real scalar a frequency rather than a rate, and removing it changes the physics from oscillation to dilation.
 
 One case is worth stating, because it is the exception that fixes the rule: a single element can shrink the norm. Exponentiated without the $i$, a Hermitian element gives
 
 $$
-\bigl\langle e^{\theta_{\mathrm{evo}}\tilde H_\Psi}\bigr\rangle_*
+\bigl\langle e^{\theta_{\mathrm{evo}}\tilde H_{\Psi,\mathrm{ham}}}\bigr\rangle_*
 =e^{2\theta_{\mathrm{evo}} h_t}\cosh\bigl(2\lvert\vec h_\Psi\rvert\theta_{\mathrm{evo}}\bigr),
 $$
 
@@ -294,10 +294,10 @@ The arithmetic is easy to check directly. Couple one discrete level to a band of
 $$
 i\,\partial_{r'_t}\tilde{Ξ}=\tilde H_{\Psi,\mathrm{eff}}\tilde{Ξ},
 \qquad
-\tilde H_{\Psi,\mathrm{eff}}=\tilde H_\Psi-\frac{i}{2}\tilde\Gamma,
+\tilde H_{\Psi,\mathrm{eff}}=\tilde H_{\Psi,\mathrm{ham}}-\frac{i}{2}\tilde\Gamma,
 $$
 
-with $\tilde H_\Psi=\tilde H_\Psi^{*}$ and $\tilde\Gamma=\tilde\Gamma^{*}\ge0$, whose anti-Hermitian part is $-\frac{i}{2}\tilde\Gamma$. The squared Hermitian norm then obeys
+with $\tilde H_{\Psi,\mathrm{ham}}=\tilde H_{\Psi,\mathrm{ham}}^{*}$ and $\tilde\Gamma=\tilde\Gamma^{*}\ge0$, whose anti-Hermitian part is $-\frac{i}{2}\tilde\Gamma$. The squared Hermitian norm then obeys
 
 $$
 \frac{d}{dr'_t}\langle\tilde{Ξ}\rangle_*
@@ -314,7 +314,7 @@ The shorthand must not be read as a new element of the algebra. It is the reduce
 
 $$
 \frac{d\tilde{Ϛ}_{\Psi}}{dr'_t}
-=-2\pi i\,[\tilde H_\Psi,\tilde{Ϛ}_{\Psi}]
+=-2\pi i\,[\tilde H_{\Psi,\mathrm{ham}},\tilde{Ϛ}_{\Psi}]
 +\sum_{\imath\in\{x,y,z\}}\left(\tilde M_{\mathrm{kraus},k}\,\tilde{Ϛ}_{\Psi}\,\tilde M_{\mathrm{kraus},k}^{*}
 -\tfrac12\{\tilde M_{\mathrm{kraus},k}^{*}\tilde M_{\mathrm{kraus},k},\tilde{Ϛ}_{\Psi}\}\right).
 $$
@@ -323,7 +323,7 @@ The doubled scalar part is preserved, $\frac{d}{dr'_t}2\,\mathrm{Sc}\,\tilde{Ϛ}
 
 $$
 i\,\partial_{r'_t}\tilde{Ξ}_{\mathrm{nj}}
-=\Bigl(\tilde H_\Psi-\frac{i}{2}\sum_{\imath\in\{x,y,z\}}\tilde M_{\mathrm{kraus},k}^{*}\tilde M_{\mathrm{kraus},k}\Bigr)\tilde{Ξ}_{\mathrm{nj}},
+=\Bigl(\tilde H_{\Psi,\mathrm{ham}}-\frac{i}{2}\sum_{\imath\in\{x,y,z\}}\tilde M_{\mathrm{kraus},k}^{*}\tilde M_{\mathrm{kraus},k}\Bigr)\tilde{Ξ}_{\mathrm{nj}},
 \qquad
 \frac{d}{dr'_t}\langle\tilde{Ξ}_{\mathrm{nj}}\rangle_*
 =-\sum_{\imath\in\{x,y,z\}}\langle\tilde{Ξ}_{\mathrm{nj}},\tilde M_{\mathrm{kraus},k}^{*}\tilde M_{\mathrm{kraus},k}\tilde{Ξ}_{\mathrm{nj}}\rangle_*\le0 .
@@ -331,26 +331,26 @@ $$
 
 The lost norm is exactly the probability that a jump has occurred, checked to $1.0\times10^{-11}$ on a hundred random triples of jump operators. That is the precise content of the anti-Hermitian part of an effective Hamiltonian: it describes the branch where nothing has happened yet, and the rate it carries is the jump rate.
 
-**The same warning on the state space.** With the Hilbert–Schmidt form $\langle\tilde Q_1,\tilde Q_2\rangle_{\mathrm{HS}}=2\,\mathrm{Sc}(\tilde Q_1^{*}\tilde Q_2)$, the commutator $-i[\tilde H_\Psi,\cdot]$ is anti-Hermitian and preserves the Hilbert–Schmidt norm: it rotates the state and shrinks nothing, the adjoint being its negative with residual $0$. The jump part is generally neither Hermitian nor anti-Hermitian; over a hundred random single-jump terms the smallest distance to either form was $1.24$. So anti-Hermiticity marks the reversible generator here as elsewhere, and the fall of $P$ sits outside the Hermitian/anti-Hermitian alternative altogether.
+**The same warning on the state space.** With the Hilbert–Schmidt form $\langle\tilde Q_1,\tilde Q_2\rangle_{\mathrm{HS}}=2\,\mathrm{Sc}(\tilde Q_1^{*}\tilde Q_2)$, the commutator $-i[\tilde H_{\Psi,\mathrm{ham}},\cdot]$ is anti-Hermitian and preserves the Hilbert–Schmidt norm: it rotates the state and shrinks nothing, the adjoint being its negative with residual $0$. The jump part is generally neither Hermitian nor anti-Hermitian; over a hundred random single-jump terms the smallest distance to either form was $1.24$. So anti-Hermiticity marks the reversible generator here as elsewhere, and the fall of $P$ sits outside the Hermitian/anti-Hermitian alternative altogether.
 
 The derivative form swaps the two labels. With $G=-i\tilde H_{\Psi,\mathrm{eff}}$,
 
 $$
-G=-\frac12\tilde\Gamma-i\tilde H_\Psi .
+G=-\frac12\tilde\Gamma-i\tilde H_{\Psi,\mathrm{ham}} .
 $$
 
-The Hermitian part of $G$ is $-\frac12\tilde\Gamma$ and the anti-Hermitian part is $-i\tilde H_\Psi$. For the central pole, $G_\star=-iz_\star=-\frac{\Gamma}{2}e_t-iE_Re_t$, and the shrinkage is again the Hermitian part. A stable state has $\tilde\Gamma=0$, its generator is anti-Hermitian, and its evolution is unitary.
+The Hermitian part of $G$ is $-\frac12\tilde\Gamma$ and the anti-Hermitian part is $-i\tilde H_{\Psi,\mathrm{ham}}$. For the central pole, $G_\star=-iz_\star=-\frac{\Gamma}{2}e_t-iE_Re_t$, and the shrinkage is again the Hermitian part. A stable state has $\tilde\Gamma=0$, its generator is anti-Hermitian, and its evolution is unitary.
 
 The norm used in this section is the Hermitian norm $\langle\cdot\rangle_*$, the Hilbert-space norm of the evolving element, not the quaternionic norm: on $\tilde{Ϛ}_{\Psi}$ the Hermitian norm measures purity, and the quaternionic norm is the impurity that the informational side reads as information.
 
 | object | sector | property | dynamical role |
 | --- | --- | --- | --- |
-| Hamiltonian $\tilde H_\Psi$ | $\mathbb{B}_{\Psi}$ | Hermitian | the energy; reversible through $-i\tilde H_\Psi$; a general observable is written $\tilde Q_\Psi$ |
-| generator $-i\tilde H_\Psi$ | $\mathbb{B}_{\Phi}$ | anti-Hermitian | unitary, norm-preserving flow |
+| Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}$ | $\mathbb{B}_{\Psi}$ | Hermitian | the energy; reversible through $-i\tilde H_{\Psi,\mathrm{ham}}$ |
+| generator $-i\tilde H_{\Psi,\mathrm{ham}}$ | $\mathbb{B}_{\Phi}$ | anti-Hermitian | unitary, norm-preserving flow |
 | width $\Gamma$ | centre (a number) | $\Gamma\ge0$ | decay rate of the eliminated channel |
 | pole $z_\star$ | centre (a number) | second sheet | fixes the decay law over its window |
-| generator $G=-\frac12\tilde\Gamma-i\tilde H_\Psi$ | effective | Hermitian part $-\frac12\tilde\Gamma$ | Hermitian part shrinks, anti-Hermitian part oscillates |
-| commutator $-i[\tilde H_\Psi,\cdot]$ | $\mathbb{B}_{\Phi}$ | anti-Hermitian in the Hilbert–Schmidt form | rotates the state, shrinks nothing |
+| generator $G=-\frac12\tilde\Gamma-i\tilde H_{\Psi,\mathrm{ham}}$ | effective | Hermitian part $-\frac12\tilde\Gamma$ | Hermitian part shrinks, anti-Hermitian part oscillates |
+| commutator $-i[\tilde H_{\Psi,\mathrm{ham}},\cdot]$ | $\mathbb{B}_{\Phi}$ | anti-Hermitian in the Hilbert–Schmidt form | rotates the state, shrinks nothing |
 
 The strongest objection is that the section splits one word into two and then picks a side. It does pick, and the choice follows the corpus. An anti-Hermitian element generates a reversible flow, and no element of either sector carries a rate, because a falling probability is not a property of an element. A decay is the survival probability of one slot falling while the whole is conserved; that is the content of the elimination in *The Unstable State and the Complex Energy Pole*, and it is the content of the preserved scalar part in the channel article. "Hermitian is reversible" is exact for the Hamiltonian, "anti-Hermitian is lossy" is false as stated and true only of the coefficient of an eliminated channel in the reduced equation, and "the anti-Hermitian sector is lossy" is false, because the sector is a set of elements and no element falls.
 
@@ -782,12 +782,12 @@ What would fix $h_0$ is a derivation of $\frac{1}{2\pi}$ from the algebra. The c
 | the survival probability leaves one quadratically | corpus result | $P=1-(2\pi)^{2} \delta^{2}\,\tilde{ Q}_{\Psi}^{2}\,{r'_{t}}^{2}+O(r'{}^4_t)$; band model $(1-P)/r_t^{\prime 2}=0.800$ vs $g^2N=0.8$ |
 | the exponential is an intermediate-time fit, not the law | corpus result | quadratic start, power-law tail; deficit ratio $6287$ at $r'_t=10^{-4}$ |
 | the width is the imaginary part of the central self-energy | corpus result | *The Unstable State and the Complex Energy Pole* |
-| in the effective description the damping is the Hermitian part of $G$ | established | $G=-i\tilde H_{\Psi,\mathrm{eff}}=-\frac12\tilde\Gamma-i\tilde H_\Psi$; checked |
+| in the effective description the damping is the Hermitian part of $G$ | established | $G=-i\tilde H_{\Psi,\mathrm{eff}}=-\frac12\tilde\Gamma-i\tilde H_{\Psi,\mathrm{ham}}$; checked |
 | the effective anti-Hermitian part decays the norm at rate $\tilde\Gamma$ | established | $\frac{d}{dr'_t}\langle\tilde{Ξ}\rangle_*=-\langle\tilde{Ξ},\tilde\Gamma\tilde{Ξ}\rangle_*$; checked on 100 elements |
 | the decay rate of a mode is the imaginary part of its pole | established | $\lVert e^{-i\theta_{\mathrm{pwt}}}v\rVert^2=e^{2\operatorname{Im}(w)2\pi r'_t}$; checked to $7.8\times10^{-16}$ |
 | the Lindblad flow preserves the doubled scalar part | established | cyclicity; checked to $1.8\times10^{-15}$ |
 | the norm lost on the no-jump branch is the total jump probability | established | $\frac{d}{dr'_t}\langle\tilde{Ξ}_{\mathrm{nj}}\rangle_*=-\sum_{\imath\in\{x,y,z\}}\langle\tilde{Ξ}_{\mathrm{nj}},\tilde M_{\mathrm{kraus},k}^{*}\tilde M_{\mathrm{kraus},k}\tilde{Ξ}_{\mathrm{nj}}\rangle_*$; checked |
-| the commutator $-i[\tilde H_\Psi,\cdot]$ is anti-Hermitian in the Hilbert–Schmidt form | established | the adjoint is its negative; residual $0$ |
+| the commutator $-i[\tilde H_{\Psi,\mathrm{ham}},\cdot]$ is anti-Hermitian in the Hilbert–Schmidt form | established | the adjoint is its negative; residual $0$ |
 | the entropy is a function of the quaternionic norm | corpus result | *Von Neumann Entropy and the Biquaternion Norm* |
 | the entropy increases under coarse-graining | corpus result | *Coarse-Graining and the Biquaternion Entropy Functional* |
 | the informational reading of the norm | hypothesis | the sector hypothesis of the corpus |
@@ -810,7 +810,7 @@ The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\
 - Conjugation by a $*$-unitary element fixes the doubled scalar part and the quaternionic norm of every element it acts on. That is one identity, and it is the whole warrant of the four conservation laws: read on $\mathbb{B}_{\Phi}$ it says that energy is conserved and that mass is conserved, and read on $\mathbb{B}_{\Psi}$ it says that normalisation is conserved and that information is conserved. Each number lands in the sector where it is defined.
 - The algebra attaches two numbers to an element: the doubled scalar part, which is the sum of the two eigenvalues, and the quaternionic norm, which is their product and the determinant of the $2\times2$ image. A similarity fixes both because a similarity fixes the spectrum.
 - On $\mathbb{B}_{\Phi}$ twice the scalar part is energy, $E=-i\,\mathrm{Sc}\,\tilde P_{\Phi}$, and the norm is mass, $\langle\tilde P_{\Phi}\rangle_\natural=-m^2$; the mass is the central modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$.
-- The anti-Hermitian sector carries the generators, and no element of either sector carries a rate. For $\tilde Q=-\tilde Q^{*}$, $\exp(r'_t\tilde Q)$ is $*$-unitary, and the energy generator $-i\tilde H_\Psi$ is anti-Hermitian. A survival probability can fall: the width is the imaginary part of the central self-energy, the pole is a second-sheet zero of a Hermitian resolvent, and the probability removed from one slot is the probability in the eliminated one. The exponential is a fit over an intermediate window; the exact curve starts quadratically and ends as a power law.
+- The anti-Hermitian sector carries the generators, and no element of either sector carries a rate. For $\tilde Q=-\tilde Q^{*}$, $\exp(r'_t\tilde Q)$ is $*$-unitary, and the energy generator $-i\tilde H_{\Psi,\mathrm{ham}}$ is anti-Hermitian. A survival probability can fall: the width is the imaginary part of the central self-energy, the pole is a second-sheet zero of a Hermitian resolvent, and the probability removed from one slot is the probability in the eliminated one. The exponential is a fit over an intermediate window; the exact curve starts quadratically and ends as a power law.
 - The material split is a factorisation, not a sum: $\tilde P_{\Phi}=\varrho\,e^{i\theta_{\mathrm{pha}}} e^{\vec U\Theta}$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$, $\Theta=-i\theta_{\mathrm{rap}}$, $\vec U=\vec u_p$, hence $E=m\cosh\theta_{\mathrm{rap}}$.
 - Mass conservation is the norm conservation of the total four-momentum. Mass is not additive; the mass of a sum carries the cross term $2\langle\tilde P_{\Phi,1},\tilde P_{\Phi,2}\rangle_\natural$.
 - On $\mathbb{B}_{\Psi}$ twice the scalar part is the normalisation, $2\,\mathrm{Sc}\,\tilde{Ϛ}_{\Psi}=1$, and the quaternionic norm is the information, $\langle\tilde{Ϛ}_{\Psi}\rangle_\natural=\tfrac14(1-s^2)$; the entropy is a function of that norm alone.
@@ -839,10 +839,11 @@ The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\
 | $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ | the state, $\lvert\vec s_{\Psi}\rvert\le1$ |
 | $S(\tilde{Ϛ}_{\Psi})=h((1+\lvert\vec s_{\Psi}\rvert)/2)$ | the von Neumann entropy |
 | $P=2\langle\tilde{Ϛ}_{\Psi},\tilde{Ϛ}_{\Psi}\rangle_*$ | the purity, $P+2\langle\tilde{Ϛ}_{\Psi}\rangle_\natural=1$ |
-| $\tilde H_\Psi$ | the Hermitian Hamiltonian, $\tilde H_\Psi=\tilde H_\Psi^{*}$; a general Hermitian observable is $\tilde Q_\Psi$ |
+| $\tilde H_\Psi$ | the general Hermitian observable, $\tilde H_\Psi=\tilde H_\Psi^{*}$ |
+| $\tilde H_{\Psi,\mathrm{ham}}$ | the Hermitian Hamiltonian, $\tilde H_{\Psi,\mathrm{ham}}=\tilde H_{\Psi,\mathrm{ham}}^{*}$; the energy |
 | $\tilde\Gamma$ | the Hermitian width element, $\tilde\Gamma=\tilde\Gamma^{*}\ge0$, of the eliminated channel |
-| $\tilde H_{\Psi,\mathrm{eff}}=\tilde H_\Psi-\frac{i}{2}\tilde\Gamma$ | the effective Hamiltonian of the reduced slot, a shorthand, not an element of the algebra |
-| $G=-i\tilde H_{\Psi,\mathrm{eff}}$ | the derivative-form generator, $G=-\frac12\tilde\Gamma-i\tilde H_\Psi$ |
+| $\tilde H_{\Psi,\mathrm{eff}}=\tilde H_{\Psi,\mathrm{ham}}-\frac{i}{2}\tilde\Gamma$ | the effective Hamiltonian of the reduced slot, a shorthand, not an element of the algebra |
+| $G=-i\tilde H_{\Psi,\mathrm{eff}}$ | the derivative-form generator, $G=-\frac12\tilde\Gamma-i\tilde H_{\Psi,\mathrm{ham}}$ |
 | the cone scale, $\frac{1}{2\pi}$, $T$ | unity, the imported action, the imported entropy unit |
 
 ## Further Reading

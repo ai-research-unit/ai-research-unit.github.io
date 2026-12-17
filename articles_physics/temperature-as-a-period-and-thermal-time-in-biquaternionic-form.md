@@ -15,18 +15,18 @@ In ordinary quantum mechanics the inverse temperature is a parameter. In the Euc
 
 **The identification.** The Euclidean action of a system at inverse temperature $\beta$ is obtained by compactifying imaginary time on a circle of circumference $\beta$. A field propagator on the circle has Fourier modes labelled by $\omega_n$, the Matsubara frequencies; the boundary condition — periodic for bosons, antiperiodic for fermions — is the choice of periodicity. The two cases are the two periodicities of the thermal circle.
 
-**The finite-dimensional example.** For a two-level system with Hamiltonian $\tilde H_{\Psi}=\tfrac{\omega}{2}i\vec e_z$ and Gibbs state $\tilde\rho_\beta$, the Euclidean two-point function of an operator $\tilde A$ is
+**The finite-dimensional example.** For a two-level system with Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}=\tfrac{\omega}{2}i\vec e_z$ and Gibbs state $\tilde\rho_\beta$, the Euclidean two-point function of an operator $\tilde A$ is
 
 $$
 G_A(\tau)=2\,\mathrm{Sc}\bigl(\tilde\rho_\beta\,\tilde A(\tau)\tilde A(0)\bigr),
-\qquad \tilde A(\tau)=e^{\tau \tilde H_{\Psi}}\tilde A e^{-\tau \tilde H_{\Psi}}.
+\qquad \tilde A(\tau)=e^{\tau \tilde H_{\Psi,\mathrm{ham}}}\tilde A e^{-\tau \tilde H_{\Psi,\mathrm{ham}}}.
 $$
 
 Its shifted form is $G_A(\tau+\beta)=2\,\mathrm{Sc}(\tilde\rho_\beta\tilde A(0)\tilde A(\tau))$: the shift exchanges the insertions, and the fixed-order function is periodic only when they commute. The Fourier decomposition of the thermal-circle correlator has the Matsubara frequencies above; the finite-dimensional check is this twisted periodicity.
 
 ## Thermal Time and Modular Time
 
-**The modular identification.** The modular Hamiltonian $\tilde K=-\log\tilde\rho_\beta$ generates the same one-parameter automorphism group as $\beta\tilde H_{\Psi}$ up to an additive scalar; in the state $\tilde\rho_\beta$ the modular flow is the thermal flow. Thermal time is therefore modular time, and the temperature is the normalisation between the two generators: $\beta$ is the inverse of the period of the imaginary modular flow in thermal units.
+**The modular identification.** The modular Hamiltonian $\tilde K=-\log\tilde\rho_\beta$ generates the same one-parameter automorphism group as $\beta\tilde H_{\Psi,\mathrm{ham}}$ up to an additive scalar; in the state $\tilde\rho_\beta$ the modular flow is the thermal flow. Thermal time is therefore modular time, and the temperature is the normalisation between the two generators: $\beta$ is the inverse of the period of the imaginary modular flow in thermal units.
 
 **The thermal time hypothesis.** The hypothesis of Connes and Rovelli states that for a generally covariant system the physical time is the modular flow of the state, not an external parameter. The algebra supplies the modular flow; whether it is physical time is a hypothesis, not a theorem of $\mathbb{B}$. The article states the hypothesis and does not adopt it as a premise.
 
@@ -35,24 +35,24 @@ Its shifted form is $G_A(\tau+\beta)=2\,\mathrm{Sc}(\tilde\rho_\beta\tilde A(0)\
 
 ## Euclidean Time and the Thermal Circle
 
-The passage from the thermal state to a circle is the statement that the exponential $e^{-\beta\tilde H_{\Psi}}$ may be read as an evolution operator in imaginary time. Write $\tau$ for a real parameter multiplying the Hamiltonian, and define the Euclidean evolution
+The passage from the thermal state to a circle is the statement that the exponential $e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}$ may be read as an evolution operator in imaginary time. Write $\tau$ for a real parameter multiplying the Hamiltonian, and define the Euclidean evolution
 $$
-\tilde A(\tau)=e^{\tau\tilde H_{\Psi}}\tilde A e^{-\tau\tilde H_{\Psi}}.
+\tilde A(\tau)=e^{\tau\tilde H_{\Psi,\mathrm{ham}}}\tilde A e^{-\tau\tilde H_{\Psi,\mathrm{ham}}}.
 $$
 For a Gibbs state the two-point function is
 $$
 G_{\tilde A,\tilde B}(\tau)=2\,\mathrm{Sc}\!\left(\tilde\rho_\beta\,\tilde A(\tau)\tilde B\right)
-=\frac{1}{Z}2\,\mathrm{Sc}\!\left(e^{-\beta\tilde H_{\Psi}}e^{\tau\tilde H_{\Psi}}\tilde A e^{-\tau\tilde H_{\Psi}}\tilde B\right).
+=\frac{1}{Z}2\,\mathrm{Sc}\!\left(e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}e^{\tau\tilde H_{\Psi,\mathrm{ham}}}\tilde A e^{-\tau\tilde H_{\Psi,\mathrm{ham}}}\tilde B\right).
 $$
 Because the algebra is finite-dimensional, this is a finite sum of exponentials $e^{(\epsilon_i-\epsilon_j)\tau}$ and is entire in $\tau$. The Euclidean time is not a new coordinate of the biquaternion algebra: it is the argument of the analytic continuation of the thermal evolution. Its periodicity is a property of the correlator, not of a physical extra dimension.
 
 **The twisted period.** Moving $\tau$ to $\tau+\beta$ gives
 $$
 G_{\tilde A,\tilde B}(\tau+\beta)
-=\frac1Z2\,\mathrm{Sc}\!\left(e^{\tau\tilde H_{\Psi}}\tilde A e^{-\tau\tilde H_{\Psi}}e^{-\beta\tilde H_{\Psi}}\tilde B\right)
+=\frac1Z2\,\mathrm{Sc}\!\left(e^{\tau\tilde H_{\Psi,\mathrm{ham}}}\tilde A e^{-\tau\tilde H_{\Psi,\mathrm{ham}}}e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}\tilde B\right)
 =2\,\mathrm{Sc}\!\left(\tilde\rho_\beta\,\tilde B\tilde A(\tau)\right),
 $$
-using the cyclicity of $2\,\mathrm{Sc}$ and the commutation of $e^{\tau\tilde H_{\Psi}}$ with $e^{-\beta\tilde H_{\Psi}}$. The shift does not return the same fixed-order function unless $\tilde A(\tau)$ and $\tilde B$ commute; it exchanges their order. This is the precise finite-dimensional form of the thermal-circle boundary condition. For bosonic observables, whose two-point functions are symmetric under the exchange up to the KMS relation, the correlator on the circle is periodic. For fermionic observables the spin-statistics convention gives an antiperiodic extension; the algebraic input is the same twisted KMS relation, with the sign supplied by the graded commutation in the fermionic sector. The finite-dimensional qubit examples in this series are bosonic unless a fermionic carrier is explicitly introduced.
+using the cyclicity of $2\,\mathrm{Sc}$ and the commutation of $e^{\tau\tilde H_{\Psi,\mathrm{ham}}}$ with $e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}$. The shift does not return the same fixed-order function unless $\tilde A(\tau)$ and $\tilde B$ commute; it exchanges their order. This is the precise finite-dimensional form of the thermal-circle boundary condition. For bosonic observables, whose two-point functions are symmetric under the exchange up to the KMS relation, the correlator on the circle is periodic. For fermionic observables the spin-statistics convention gives an antiperiodic extension; the algebraic input is the same twisted KMS relation, with the sign supplied by the graded commutation in the fermionic sector. The finite-dimensional qubit examples in this series are bosonic unless a fermionic carrier is explicitly introduced.
 
 **Why the circle appears.** A function of $\tau$ that is periodic with period $\beta$ has a Fourier series in $\omega_n=2\pi n/\beta$; an antiperiodic function has half-integer frequencies. The KMS relation is the statement that the Euclidean correlation function of a thermal state lives on this circle with the appropriate twist. The thermal circle is therefore a spectral bookkeeping device: it packages the Boltzmann factors of a finite-dimensional state into the Fourier decomposition of an analytic function. The field-level thermal circle, in which a field propagator is genuinely a function on $S^1_\beta$, is the infinite-mode version of the same statement and belongs to the thermodynamic section.
 
@@ -70,7 +70,7 @@ $$
 $$
 These are the Matsubara frequencies. Their spacing is $2\pi/\beta=2\pi T$, and the lowest bosonic frequency vanishes while the lowest fermionic frequency is $\pi/\beta=\pi T$. In units with $\hbar=1$ and $k_B=1$, the period $\beta$ is inverse temperature and the Matsubara spacing is $2\pi$ times temperature; restoring the units gives $\omega_n=2\pi n k_BT/\hbar$ and $\beta=\hbar/(k_BT)$.
 
-**Finite-dimensional spectral formula.** Let $\tilde H_{\Psi}=\sum_a E_a\widetilde\Pi_{\mathrm{id},a}$ and let $\tilde A_{ab}=\widetilde\Pi_{\mathrm{id},a}\tilde A\widetilde\Pi_{\mathrm{id},b}$ be the energy-sector blocks. Then
+**Finite-dimensional spectral formula.** Let $\tilde H_{\Psi,\mathrm{ham}}=\sum_a E_a\widetilde\Pi_{\mathrm{id},a}$ and let $\tilde A_{ab}=\widetilde\Pi_{\mathrm{id},a}\tilde A\widetilde\Pi_{\mathrm{id},b}$ be the energy-sector blocks. Then
 $$
 G_{\tilde A,\tilde B}(\tau)
 =\frac{1}{Z}\sum_{a,b}e^{-\beta E_a}e^{\tau(E_a-E_b)}
@@ -78,10 +78,10 @@ G_{\tilde A,\tilde B}(\tau)
 $$
 The only $\tau$-dependence is through $e^{\tau(E_a-E_b)}$. For the KMS boundary at $\tau=t+i\beta$, the factor $e^{(E_a-E_b)i\beta}$ combines with the Boltzmann weight to reverse the ordering; for commuting operators, this produces the ordinary periodic thermal propagator. In the infinite-mode field case the sum over energy differences becomes an integral and the Matsubara sum is the Fourier transform of the circle correlator; the finite-dimensional formula is the truncation to a finite set of modes. The thermal circle is thus not an approximation imposed on the finite-dimensional system; it is the natural Fourier language of its KMS correlators.
 
-**The two-level check.** For $\tilde H_{\Psi}=\omega\widetilde\Pi_{\mathrm{id},-}$ and a corner unit $L\in\widetilde\Pi_{\mathrm{id},+}\mathbb B\widetilde\Pi_{\mathrm{id},-}$,
+**The two-level check.** For $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\mathrm{id},-}$ and a corner unit $L\in\widetilde\Pi_{\mathrm{id},+}\mathbb B\widetilde\Pi_{\mathrm{id},-}$,
 $$
 G_{L^*,L}(\tau)
-=2\,\mathrm{Sc}\!\left(\tilde\rho_\beta e^{\tau\tilde H_{\Psi}}L^*e^{-\tau\tilde H_{\Psi}}L\right).
+=2\,\mathrm{Sc}\!\left(\tilde\rho_\beta e^{\tau\tilde H_{\Psi,\mathrm{ham}}}L^*e^{-\tau\tilde H_{\Psi,\mathrm{ham}}}L\right).
 $$
 Since $e^{\tau\tilde H}L^*e^{-\tau\tilde H}=e^{\tau\omega}L^*$ and $L^*L=\widetilde\Pi_{\mathrm{id},-}$,
 $$
@@ -98,18 +98,18 @@ $$
 $$
 and it satisfies the KMS condition at parameter $1$ for the state $\tilde\rho$. For the Gibbs state at inverse temperature $\beta$,
 $$
-\tilde K=\beta\tilde H_{\Psi}+\log Z\,e_t,
+\tilde K=\beta\tilde H_{\Psi,\mathrm{ham}}+\log Z\,e_t,
 $$
 where the second term is central. Hence
 $$
-e^{is\tilde K}=e^{is\beta\tilde H_{\Psi}}e^{is\log Z\,e_t}
-=e^{is\beta\tilde H_{\Psi}}\quad\text{in conjugation},
+e^{is\tilde K}=e^{is\beta\tilde H_{\Psi,\mathrm{ham}}}e^{is\log Z\,e_t}
+=e^{is\beta\tilde H_{\Psi,\mathrm{ham}}}\quad\text{in conjugation},
 $$
 and the modular flow is the Hamiltonian flow with rescaled parameter:
 $$
-\sigma_s^{\tilde\rho_\beta}(\tilde A)=\tilde A(\beta s)\equiv e^{i\beta s\tilde H_{\Psi}}\tilde A e^{-i\beta s\tilde H_{\Psi}}.
+\sigma_s^{\tilde\rho_\beta}(\tilde A)=\tilde A(\beta s)\equiv e^{i\beta s\tilde H_{\Psi,\mathrm{ham}}}\tilde A e^{-i\beta s\tilde H_{\Psi,\mathrm{ham}}}.
 $$
-The rescaled parameter is the thermal time $t=\beta s$; the Hamiltonian flow $\alpha_t(\tilde A)=e^{it\tilde H_{\Psi}}\tilde A e^{-it\tilde H_{\Psi}}$ is the modular flow of the Gibbs state expressed in thermal units. The KMS strip has width $1$ in $s$ and width $\beta$ in $t$; the rescaling is exact.
+The rescaled parameter is the thermal time $t=\beta s$; the Hamiltonian flow $\alpha_t(\tilde A)=e^{it\tilde H_{\Psi,\mathrm{ham}}}\tilde A e^{-it\tilde H_{\Psi,\mathrm{ham}}}$ is the modular flow of the Gibbs state expressed in thermal units. The KMS strip has width $1$ in $s$ and width $\beta$ in $t$; the rescaling is exact.
 
 **Why the rescaling matters.** The modular parameter $s$ is dimensionless in the algebraic formulation: it is the parameter of a one-parameter automorphism group normalized by the state, with KMS period $1$. The thermal time $t$ is the parameter of the Hamiltonian flow and has the dimension of inverse energy (or time, depending on the convention). The inverse temperature $\beta$ is the conversion factor. Saying that temperature is a period is therefore saying that the same one-parameter group has two normalisations: the modular normalisation, in which the period is $1$, and the thermal normalisation, in which the period is $\beta$. The statement is not that there are two independent flows; for a Gibbs state there is one flow and two units.
 
@@ -119,7 +119,7 @@ The rescaled parameter is the thermal time $t=\beta s$; the Hamiltonian flow $\a
 
 ## Worked Values and Limiting Checks
 
-Take the shifted qubit Hamiltonian $\tilde H_{\Psi}=\omega\widetilde\Pi_{\mathrm{id},-}$ and $\beta\omega=\log3$. Then $x=e^{-\beta\omega}=1/3$, $Z=4/3$, $p_0=3/4$, $p_1=1/4$. The fundamental Matsubara spacing is
+Take the shifted qubit Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}=\omega\widetilde\Pi_{\mathrm{id},-}$ and $\beta\omega=\log3$. Then $x=e^{-\beta\omega}=1/3$, $Z=4/3$, $p_0=3/4$, $p_1=1/4$. The fundamental Matsubara spacing is
 $$
 \omega_1^{(\mathrm B)}=\frac{2\pi}{\beta}=\frac{2\pi\omega}{\log3}\approx5.719\,\omega,
 $$
@@ -140,22 +140,22 @@ The thermal-time hypothesis is an interpretation. The algebra proves that every 
 
 ## The Partition Function on the Thermal Circle
 
-The trace that defines the partition function can be read as a sum over a circle. Write $e^{-\beta\tilde H_{\Psi}}$ as the $N$-th power of a short Euclidean evolution,
+The trace that defines the partition function can be read as a sum over a circle. Write $e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}$ as the $N$-th power of a short Euclidean evolution,
 $$
-e^{-\beta\tilde H_{\Psi}}=\bigl(e^{-(\beta/N)\tilde H_{\Psi}}\bigr)^N.
+e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}=\bigl(e^{-(\beta/N)\tilde H_{\Psi,\mathrm{ham}}}\bigr)^N.
 $$
 Insert a resolution of the identity in an idempotent basis between the factors:
 $$
-Z=2\,\mathrm{Sc}\!\left(\bigl(e^{-\beta\tilde H_{\Psi}/N}\bigr)^N\right)
+Z=2\,\mathrm{Sc}\!\left(\bigl(e^{-\beta\tilde H_{\Psi,\mathrm{ham}}/N}\bigr)^N\right)
 =\sum_{i_1,\ldots,i_N}
 2\,\mathrm{Sc}\!\left(
-\widetilde\Pi_{i_1}\cdots e^{-\beta\tilde H_{\Psi}/N}\cdots
-\widetilde\Pi_{i_N}\cdots e^{-\beta\tilde H_{\Psi}/N}\cdots
+\widetilde\Pi_{i_1}\cdots e^{-\beta\tilde H_{\Psi,\mathrm{ham}}/N}\cdots
+\widetilde\Pi_{i_N}\cdots e^{-\beta\tilde H_{\Psi,\mathrm{ham}}/N}\cdots
 \right).
 $$
 The trace is cyclic, so the last factor closes back onto the first: the indices form a closed chain $i_1\to i_2\to\cdots\to i_N\to i_1$. In the limit $N\to\infty$ the chain becomes a continuous circle of circumference $\beta$, and each interval corresponds to an Euclidean propagation by $\beta/N$. For a finite-dimensional system this is a rewriting of the matrix trace, not an additional physical assumption; in the field limit the same expression becomes the Euclidean path integral with periodic boundary conditions on the bosonic fields. The thermal circle is therefore the geometric image of the cyclic trace.
 
-**Why the circle has circumference $\beta$.** The Euclidean propagation is the exponential of $-\Delta\tau\,\tilde H_{\Psi}$. To reach $e^{-\beta\tilde H_{\Psi}}$ the total Euclidean time elapsed must be $\beta$. The trace closes the path, so the total length is identified with a period. The inverse temperature is not a parameter inserted into a circle by hand; it is the length of the Euclidean evolution that returns to the starting idempotent. This is the precise sense in which temperature is a period. The Hamiltonian spectrum sets the Boltzmann weights; the trace sets the periodic identification; the length of the period is $\beta$.
+**Why the circle has circumference $\beta$.** The Euclidean propagation is the exponential of $-\Delta\tau\,\tilde H_{\Psi,\mathrm{ham}}$. To reach $e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}$ the total Euclidean time elapsed must be $\beta$. The trace closes the path, so the total length is identified with a period. The inverse temperature is not a parameter inserted into a circle by hand; it is the length of the Euclidean evolution that returns to the starting idempotent. This is the precise sense in which temperature is a period. The Hamiltonian spectrum sets the Boltzmann weights; the trace sets the periodic identification; the length of the period is $\beta$.
 
 **The high-temperature limit.** As $\beta\to0$ the circle shrinks. In the finite-dimensional trace the limit is simply $Z\to 2\,\mathrm{Sc}(e_t)=2$ for a single qubit (or the dimension of the carrier), and the thermal state becomes maximally mixed. The Matsubara frequencies $2\pi n/\beta$ become arbitrarily large and the thermal correlators approach delta functions in Euclidean time, the circle degenerating to a point. The high-temperature expansion of the partition function is the expansion of the trace around the identity, with the first correction proportional to $\beta^2$ times the variance of the Hamiltonian.
 
@@ -217,19 +217,19 @@ The thermal-time hypothesis is likewise not a theorem of the finite-dimensional 
 
 The formulas above use $\hbar=1$ and $k_B=1$, so inverse temperature $\beta$ has the dimension of inverse energy and the Euclidean parameter $\tau$ has the same dimension. Restoring the constants makes the identification of the circle precise. The Gibbs operator is
 $$
-\tilde\rho_\beta=\frac{e^{-\tilde H_{\Psi}/(k_BT)}}{Z},
+\tilde\rho_\beta=\frac{e^{-\tilde H_{\Psi,\mathrm{ham}}/(k_BT)}}{Z},
 \qquad
 \beta=\frac{1}{k_BT},
 $$
 and the Euclidean evolution that produces it is
 $$
-\tilde A(\tau_E)=e^{-\tilde H_{\Psi}\tau_E/\hbar}\tilde A e^{\tilde H_{\Psi}\tau_E/\hbar}.
+\tilde A(\tau_E)=e^{-\tilde H_{\Psi,\mathrm{ham}}\tau_E/\hbar}\tilde A e^{\tilde H_{\Psi,\mathrm{ham}}\tau_E/\hbar}.
 $$
 The thermal circle has circumference
 $$
 \tau_E=\frac{\hbar}{k_BT}=\hbar\beta.
 $$
-The exponent $-\tilde H_{\Psi}\tau_E/\hbar$ is dimensionless; at $\tau_E=\hbar\beta$ it is $-\beta\tilde H_{\Psi}$, which is the Boltzmann weight. In the imaginary-time parameter $\tau=\tau_E/\hbar$ used in the body of the article, the circumference is $\beta$; in physical time units it is $\hbar\beta$. Both statements say that the inverse temperature sets the period, with the conversion $\hbar$ between energy and time.
+The exponent $-\tilde H_{\Psi,\mathrm{ham}}\tau_E/\hbar$ is dimensionless; at $\tau_E=\hbar\beta$ it is $-\beta\tilde H_{\Psi,\mathrm{ham}}$, which is the Boltzmann weight. In the imaginary-time parameter $\tau=\tau_E/\hbar$ used in the body of the article, the circumference is $\beta$; in physical time units it is $\hbar\beta$. Both statements say that the inverse temperature sets the period, with the conversion $\hbar$ between energy and time.
 
 **Matsubara frequencies with units.** For a function periodic on the circle of circumference $\hbar\beta$, the Fourier frequencies are
 $$
@@ -240,9 +240,9 @@ $$
 $$
 The spacing $2\pi k_BT/\hbar$ is the angular frequency associated with the thermal energy $k_BT$. In units with $\hbar=1$ this is $2\pi T$; in units with $\hbar$ and $k_B$ restored it is the frequency at which a quantum of energy $2\pi k_BT$ would oscillate. The Matsubara frequency is not the physical Bohr frequency $\omega=(E_m-E_n)/\hbar$ of the two-level system; the two coincide only at a special value of $\beta$, and their ratio is a dimensionless function of $\beta\hbar\omega$.
 
-**The modular parameter with units.** The modular Hamiltonian $\tilde K=-\log\tilde\rho$ is dimensionless, so the modular parameter $s$ in $\sigma_s^{\tilde\rho}$ is dimensionless. The Hamiltonian flow parameter $t$ has dimensions of time, with $\alpha_t(\tilde A)=e^{i\tilde H_{\Psi}t/\hbar}\tilde A e^{-i\tilde H_{\Psi}t/\hbar}$. Comparing $\tilde K=\beta\tilde H_{\Psi}+\log Ze_t$ with the exponent gives
+**The modular parameter with units.** The modular Hamiltonian $\tilde K=-\log\tilde\rho$ is dimensionless, so the modular parameter $s$ in $\sigma_s^{\tilde\rho}$ is dimensionless. The Hamiltonian flow parameter $t$ has dimensions of time, with $\alpha_t(\tilde A)=e^{i\tilde H_{\Psi,\mathrm{ham}}t/\hbar}\tilde A e^{-i\tilde H_{\Psi,\mathrm{ham}}t/\hbar}$. Comparing $\tilde K=\beta\tilde H_{\Psi,\mathrm{ham}}+\log Ze_t$ with the exponent gives
 $$
-s\tilde K=\frac{t}{\hbar}\tilde H_{\Psi}+\text{central},
+s\tilde K=\frac{t}{\hbar}\tilde H_{\Psi,\mathrm{ham}}+\text{central},
 \qquad
 t=\hbar\beta s.
 $$
@@ -271,11 +271,11 @@ with the flow normalised by the Hamiltonian in the finite-dimensional case and b
 
 The article has used the phrase “temperature is a period” in three related senses. It is worth stating them together so that the equivalence and the differences are explicit.
 
-1. **The Euclidean period.** The Gibbs operator $e^{-\beta\tilde H_{\Psi}}$ is the Euclidean evolution over a parameter length $\beta$ (or $\hbar\beta$ in physical time units). The trace closes the Euclidean path, so the thermal partition function is a circle partition function of circumference $\beta$. This is the statement about the trace and the KMS boundary condition.
+1. **The Euclidean period.** The Gibbs operator $e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}$ is the Euclidean evolution over a parameter length $\beta$ (or $\hbar\beta$ in physical time units). The trace closes the Euclidean path, so the thermal partition function is a circle partition function of circumference $\beta$. This is the statement about the trace and the KMS boundary condition.
 2. **The KMS boundary.** For all observables in the finite-dimensional algebra, the two-point function satisfies $G_{A,B}(t+i\beta)=G_{B,A}(t)$. The imaginary-time shift by $\beta$ exchanges the operator order; the thermal circle is the geometric image of this exchange.
 3. **The Matsubara lattice.** A function on a circle of circumference $\beta$ has Fourier modes $2\pi n/\beta$ (bosonic) or $(2n+1)\pi/\beta$ (fermionic). The spacing is $2\pi T$ in units with $\hbar=k_B=1$. The Matsubara frequencies are the Fourier labels of the thermal correlator, not the Bohr frequencies of the Hamiltonian.
 
-**The modular normalisation.** The modular flow $\sigma_s^{\tilde\rho}$ of a faithful state has KMS parameter $1$; for the Gibbs state the modular Hamiltonian is $\tilde K=\beta\tilde H_{\Psi}+\log Ze_t$, and the Hamiltonian flow in thermal units is $\sigma_s^{\tilde\rho}=\alpha_{\beta s}$. Restoring $\hbar$, the thermal time is $t=\hbar\beta s$. The modular parameter is dimensionless; the thermal time has dimensions of time; their ratio is the period.
+**The modular normalisation.** The modular flow $\sigma_s^{\tilde\rho}$ of a faithful state has KMS parameter $1$; for the Gibbs state the modular Hamiltonian is $\tilde K=\beta\tilde H_{\Psi,\mathrm{ham}}+\log Ze_t$, and the Hamiltonian flow in thermal units is $\sigma_s^{\tilde\rho}=\alpha_{\beta s}$. Restoring $\hbar$, the thermal time is $t=\hbar\beta s$. The modular parameter is dimensionless; the thermal time has dimensions of time; their ratio is the period.
 
 **The two-level numerical anchor.** At $\beta\omega=\log3$, the Gibbs weights are $3/4$ and $1/4$, the KMS ratio is $3$, the Matsubara spacing is $2\pi\omega/\log3\approx5.719\omega$, and the modular frequency is $\log3$ per unit $s$. These four numbers test the Euclidean period, the KMS boundary, the Matsubara grid and the modular rescaling in the same two-level model. The exact entries are collected in the earlier table; the reader can use them to check any convention change in the field-level articles.
 
@@ -303,7 +303,7 @@ The Generic Model's thermodynamic section owns the field-level thermal circle, t
 | $\beta$ | inverse temperature, circumference of the thermal circle |
 | $\tau$ | Euclidean time coordinate |
 | $\omega_n$ | Matsubara frequencies |
-| $\tilde H_{\Psi}$ | finite-dimensional Hamiltonian |
+| $\tilde H_{\Psi,\mathrm{ham}}$ | finite-dimensional Hamiltonian |
 | $\tilde K=-\log\tilde\rho$ | modular Hamiltonian, thermal-time generator |
 
 ## Further Reading

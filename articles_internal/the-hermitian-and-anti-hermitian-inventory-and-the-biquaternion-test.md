@@ -141,11 +141,11 @@ The eight real units, and nothing else, generate every row below. **The class of
 | object | class | layer | quaternion? | source |
 | --- | --- | --- | --- | --- |
 | $\tilde\Gamma=\tilde\Gamma^{*}\ge0$ (damping) | Hermitian, positive | $1$ | no | energy and information |
-| $G=-\tfrac12\tilde\Gamma-i\tilde H_{\Psi}$ | **neither** | $1$ | no | energy and information |
+| $G=-\tfrac12\tilde\Gamma-i\tilde H_{\Psi,\mathrm{ham}}$ | **neither** | $1$ | no | energy and information |
 | $G_1=i\vec e_x$ (modular boost generator) | Hermitian | $1$ | no | Unruh; Hawking |
 | $J=L_{ie_t}$ (the complex structure) | anti-Hermitian **operator** | $0$ | no, an endomorphism | algebra conventions |
 
-**$G$ is the second object that is exactly half in each half** — its Hermitian part is $-\tfrac12\tilde\Gamma$ and its anti-Hermitian part is $-i\tilde H_{\Psi}$ — and the corpus uses the split to separate decay from evolution. **$J=L_{ie_t}$ is the canonical case of the operator trap**: it is $L_{ie_t}$ and not $ie_t$, it is anti-Hermitian for the Hilbert–Schmidt form because $L(\tilde Q)^{\dagger}=L(\tilde Q^{*})$ and $(ie_t)^{*}=-ie_t$, and **there is no element of $\mathbb{B}$ that is the complex structure** — the element $ie_t$ is a generator, the operator is the multiplication.
+**$G$ is the second object that is exactly half in each half** — its Hermitian part is $-\tfrac12\tilde\Gamma$ and its anti-Hermitian part is $-i\tilde H_{\Psi,\mathrm{ham}}$ — and the corpus uses the split to separate decay from evolution. **$J=L_{ie_t}$ is the canonical case of the operator trap**: it is $L_{ie_t}$ and not $ie_t$, it is anti-Hermitian for the Hilbert–Schmidt form because $L(\tilde Q)^{\dagger}=L(\tilde Q^{*})$ and $(ie_t)^{*}=-ie_t$, and **there is no element of $\mathbb{B}$ that is the complex structure** — the element $ie_t$ is a generator, the operator is the multiplication.
 
 ### The second layer: the primordial action
 

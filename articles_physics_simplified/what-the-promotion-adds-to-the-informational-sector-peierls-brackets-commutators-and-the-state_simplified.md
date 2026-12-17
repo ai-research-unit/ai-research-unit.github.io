@@ -5,7 +5,7 @@
 
 **Claim.** Promotion replaces the Peierls bracket by a commutator, builds the Fock space with two statistics and supplies the Hamiltonian that generates unitary evolution. To the informational sector it adds the noncommutative observable algebra, the flow and the states as positive functionals; it does not fix the state or produce entropy.
 
-**Symbols:** $\{\cdot,\cdot\}_P$ Peierls bracket; $[\hat A,\hat B]=i\hbar\{\hat A,\hat B\}_P+O(\hbar^2)$; $\tilde\rho_\Psi$ state; $\tilde U=e^{-it\tilde H_\Psi}$.
+**Symbols:** $\{\cdot,\cdot\}_P$ Peierls bracket; $[\hat A,\hat B]=i\hbar\{\hat A,\hat B\}_P+O(\hbar^2)$; $\tilde\rho_\Psi$ state; $\tilde U=e^{-it\tilde H_{\Psi,\mathrm{ham}}}$.
 
 ## The Load-Bearing Ideas
 

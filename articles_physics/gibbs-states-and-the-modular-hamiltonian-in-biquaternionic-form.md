@@ -5,23 +5,23 @@
 
 ## Introduction
 
-The thermal state of a finite-dimensional quantum system is the Gibbs state $\tilde\rho_\beta = e^{-\beta \tilde H_{\Psi}}/Z$. At fixed $\beta$ it is the state of maximal entropy at fixed mean energy, equivalently the minimiser of the free-energy functional. Its negative logarithm is the modular Hamiltonian $K=-\log\tilde\rho_\beta$, which generates the modular flow. This article states the finite-dimensional objects in the biquaternion algebra; the field-level thermal state and partition function belong to the Generic Model's thermodynamic section and are cited, not repeated.
+The thermal state of a finite-dimensional quantum system is the Gibbs state $\tilde\rho_\beta = e^{-\beta \tilde H_{\Psi,\mathrm{ham}}}/Z$. At fixed $\beta$ it is the state of maximal entropy at fixed mean energy, equivalently the minimiser of the free-energy functional. Its negative logarithm is the modular Hamiltonian $K=-\log\tilde\rho_\beta$, which generates the modular flow. This article states the finite-dimensional objects in the biquaternion algebra; the field-level thermal state and partition function belong to the Generic Model's thermodynamic section and are cited, not repeated.
 
-**Statement.** For a Hermitian $\tilde H_{\Psi}\in\mathbb{B}_{\Psi}$ and $\beta>0$,
+**Statement.** For a Hermitian $\tilde H_{\Psi,\mathrm{ham}}\in\mathbb{B}_{\Psi}$ and $\beta>0$,
 
 $$
-\tilde\rho_\beta = \frac{e^{-\beta\tilde H_{\Psi}}}{Z},\qquad
-Z=2\,\mathrm{Sc}\!\left(e^{-\beta\tilde H_{\Psi}}\right),\qquad
+\tilde\rho_\beta = \frac{e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}}{Z},\qquad
+Z=2\,\mathrm{Sc}\!\left(e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}\right),\qquad
 F=-\beta^{-1}\log Z,
 $$
 
-with $\tilde\rho_\beta$ positive of weight one. The free-energy functional $F_{\mathrm{func}}(\tilde\rho)=2\,\mathrm{Sc}(\tilde\rho\tilde H_{\Psi})-\beta^{-1}S(\tilde\rho)$ is minimised by $\tilde\rho_\beta$ and only by it. The modular Hamiltonian is $\tilde K=-\log\tilde\rho_\beta=\beta\tilde H_{\Psi}+\log Z\,e_t$ and its flow is $\sigma_t(\tilde X)=\tilde\rho_\beta^{it}\tilde X\tilde\rho_\beta^{-it}$.
+with $\tilde\rho_\beta$ positive of weight one. The free-energy functional $F_{\mathrm{func}}(\tilde\rho)=2\,\mathrm{Sc}(\tilde\rho\tilde H_{\Psi,\mathrm{ham}})-\beta^{-1}S(\tilde\rho)$ is minimised by $\tilde\rho_\beta$ and only by it. The modular Hamiltonian is $\tilde K=-\log\tilde\rho_\beta=\beta\tilde H_{\Psi,\mathrm{ham}}+\log Z\,e_t$ and its flow is $\sigma_t(\tilde X)=\tilde\rho_\beta^{it}\tilde X\tilde\rho_\beta^{-it}$.
 
 **Status.** Standard finite-dimensional statistical mechanics and quantum information. The framework reading is the identification of the trace with twice the scalar part and of the Hamiltonian with a Hermitian element of $\mathbb{B}_{\Psi}$.
 
 ## The Gibbs State
 
-**Definition and normalisation.** The exponential is spectral: if $\tilde H_{\Psi}=\sum_a \epsilon_a \tilde\Pi_a$ with orthogonal spectral idempotents, then $\tilde\rho_\beta=Z^{-1}\sum_a e^{-\beta\epsilon_a}\tilde\Pi_a$. The weights $p_a=e^{-\beta\epsilon_a}/Z$ are positive and sum to one because $2\,\mathrm{Sc}(\tilde\Pi_a)$ sums to one over a resolution of $e_t$.
+**Definition and normalisation.** The exponential is spectral: if $\tilde H_{\Psi,\mathrm{ham}}=\sum_a \epsilon_a \tilde\Pi_a$ with orthogonal spectral idempotents, then $\tilde\rho_\beta=Z^{-1}\sum_a e^{-\beta\epsilon_a}\tilde\Pi_a$. The weights $p_a=e^{-\beta\epsilon_a}/Z$ are positive and sum to one because $2\,\mathrm{Sc}(\tilde\Pi_a)$ sums to one over a resolution of $e_t$.
 
 **The variational principle.** Differentiating $2\,\mathrm{Sc}(\tilde\rho(\log\tilde\rho-\log\tilde\rho_\beta))$ shows that
 
@@ -31,11 +31,11 @@ $$
 
 so the Gibbs state is the unique minimiser and the free-energy gap is the relative entropy from the Gibbs state. This is the finite-dimensional statement of the second-law inequality.
 
-**The two-level example.** For $\tilde H_{\Psi}=\tfrac{\omega}{2}i\vec e_z$ (or its Hermitian representative) the eigenvalues are $\pm\omega/2$, $Z=2\cosh(\beta\omega/2)$, and the population ratio is $p_-/p_+=e^{-\beta\omega}$. At $\beta\to\infty$ the state tends to the lower idempotent; at $\beta\to0$ it tends to $\tfrac12 e_t$.
+**The two-level example.** For $\tilde H_{\Psi,\mathrm{ham}}=\tfrac{\omega}{2}i\vec e_z$ (or its Hermitian representative) the eigenvalues are $\pm\omega/2$, $Z=2\cosh(\beta\omega/2)$, and the population ratio is $p_-/p_+=e^{-\beta\omega}$. At $\beta\to\infty$ the state tends to the lower idempotent; at $\beta\to0$ it tends to $\tfrac12 e_t$.
 
 ## The Modular Hamiltonian and the Modular Flow
 
-**Definition.** The modular Hamiltonian is $\tilde K=-\log\tilde\rho_\beta$. It is Hermitian and defined up to an additive multiple of $e_t$; the choice above fixes $\tilde K=\beta\tilde H_{\Psi}+\log Z\,e_t$. The flow is the one-parameter automorphism group
+**Definition.** The modular Hamiltonian is $\tilde K=-\log\tilde\rho_\beta$. It is Hermitian and defined up to an additive multiple of $e_t$; the choice above fixes $\tilde K=\beta\tilde H_{\Psi,\mathrm{ham}}+\log Z\,e_t$. The flow is the one-parameter automorphism group
 
 $$
 \sigma_t(\tilde X)=\tilde\rho_\beta^{it}\tilde X\tilde\rho_\beta^{-it}.
@@ -43,7 +43,7 @@ $$
 
 The modular flow is inner in the finite-dimensional algebra: it is conjugation by the unitary $\tilde\rho_\beta^{it}$.
 
-**Relation to the thermal flow.** Imaginary time is periodic with period $\beta$. The modular generator $\tilde K$ differs from $\beta\tilde H_{\Psi}$ only by an additive scalar, so $\tilde K$ and $\beta\tilde H_{\Psi}$ generate the same one-parameter group in modular time; the thermal flow and the modular flow are therefore the same flow up to normalisation.
+**Relation to the thermal flow.** Imaginary time is periodic with period $\beta$. The modular generator $\tilde K$ differs from $\beta\tilde H_{\Psi,\mathrm{ham}}$ only by an additive scalar, so $\tilde K$ and $\beta\tilde H_{\Psi,\mathrm{ham}}$ generate the same one-parameter group in modular time; the thermal flow and the modular flow are therefore the same flow up to normalisation.
 
 **Bloch coordinates.** For a qubit, $\tilde\rho_\beta$ has a Bloch vector along the Hamiltonian axis; $\tilde K$ is diagonal in the same basis, and $\sigma_t$ rotates the off-diagonal idempotents by the phase $e^{it\log(p_+/p_-)}$. The angle per modular time is the log population ratio.
 
@@ -52,7 +52,7 @@ The modular flow is inner in the finite-dimensional algebra: it is conjugation b
 
 Write the Hermitian Hamiltonian in its spectral form,
 $$
-\tilde H_{\Psi}=\sum_a \epsilon_a\,\widetilde\Pi_{\mathrm{id},a},
+\tilde H_{\Psi,\mathrm{ham}}=\sum_a \epsilon_a\,\widetilde\Pi_{\mathrm{id},a},
 \qquad
 \widetilde\Pi_{\mathrm{id},a}\widetilde\Pi_{\mathrm{id},b}=\delta_{ab}\widetilde\Pi_{\mathrm{id},a},
 \qquad
@@ -60,14 +60,14 @@ $$
 $$
 where the projectors are taken rank one; a degenerate eigenvalue is written as several equal $\epsilon_a$ and its projectors are summed. The spectral calculus defines the exponential by the same projectors,
 $$
-e^{-\beta\tilde H_{\Psi}}=\sum_a e^{-\beta\epsilon_a}\widetilde\Pi_{\mathrm{id},a}.
+e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}=\sum_a e^{-\beta\epsilon_a}\widetilde\Pi_{\mathrm{id},a}.
 $$
 The doubled scalar part is linear, and every rank-one idempotent in the informational sector has $2\,\mathrm{Sc}(\widetilde\Pi_{\mathrm{id},a})=1$. Hence
 $$
-Z(\beta)=2\,\mathrm{Sc}\!\left(e^{-\beta\tilde H_{\Psi}}\right)
+Z(\beta)=2\,\mathrm{Sc}\!\left(e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}\right)
 =\sum_a e^{-\beta\epsilon_a}
 $$
-and, with $\tilde\rho_\beta=Z^{-1}e^{-\beta\tilde H_{\Psi}}$,
+and, with $\tilde\rho_\beta=Z^{-1}e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}$,
 $$
 \tilde\rho_\beta=\sum_a p_a\,\widetilde\Pi_{\mathrm{id},a},
 \qquad
@@ -76,9 +76,9 @@ p_a=\frac{e^{-\beta\epsilon_a}}{Z},\qquad
 $$
 The state is diagonal in the energy idempotent family and positive on every sector whenever $\beta$ is finite. Positivity also makes it faithful: no eigenvalue vanishes at finite $\beta$, so $\tilde\rho_\beta$ admits the logarithm used below.
 
-**Shift of the energy origin.** Replacing $\tilde H_{\Psi}$ by $\tilde H_{\Psi}+c\,e_t$ with real $c$ multiplies $e^{-\beta\tilde H_{\Psi}}$ by $e^{-\beta c}$ and leaves $\tilde\rho_\beta$ unchanged. The partition function becomes $e^{-\beta c}Z$, and the free energy $F=-\beta^{-1}\log Z$ shifts by $c$. Only energy differences enter the state; the absolute energy is a bookkeeping choice. This is why the spectral data may be quoted with the ground energy set to zero, or with a symmetric spectrum, without changing any prediction.
+**Shift of the energy origin.** Replacing $\tilde H_{\Psi,\mathrm{ham}}$ by $\tilde H_{\Psi,\mathrm{ham}}+c\,e_t$ with real $c$ multiplies $e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}$ by $e^{-\beta c}$ and leaves $\tilde\rho_\beta$ unchanged. The partition function becomes $e^{-\beta c}Z$, and the free energy $F=-\beta^{-1}\log Z$ shifts by $c$. Only energy differences enter the state; the absolute energy is a bookkeeping choice. This is why the spectral data may be quoted with the ground energy set to zero, or with a symmetric spectrum, without changing any prediction.
 
-**High-temperature expansion.** For small $t=\beta\omega$ the qubit result below has $Z=2+t^2/4+\cdots$ when the two eigenvalues are $\pm\omega/2$, and $Z\to 2$ as $\beta\to0$. Normalising by $2$ gives the maximally mixed state $e_t/2$ plus corrections of order $\beta^2$; the linear correction vanishes because the trace of $\tilde H_{\Psi}$ is zero in the symmetric convention. The mean energy and all populations are analytic in $\beta$ at $\beta=0$, so the finite-dimensional Gibbs family has no singularity at infinite temperature.
+**High-temperature expansion.** For small $t=\beta\omega$ the qubit result below has $Z=2+t^2/4+\cdots$ when the two eigenvalues are $\pm\omega/2$, and $Z\to 2$ as $\beta\to0$. Normalising by $2$ gives the maximally mixed state $e_t/2$ plus corrections of order $\beta^2$; the linear correction vanishes because the trace of $\tilde H_{\Psi,\mathrm{ham}}$ is zero in the symmetric convention. The mean energy and all populations are analytic in $\beta$ at $\beta=0$, so the finite-dimensional Gibbs family has no singularity at infinite temperature.
 
 **Low-temperature behaviour.** Let the ground energy be $\epsilon_0$ and let $\Delta_a=\epsilon_a-\epsilon_0>0$ for the excited levels. Then
 $$
@@ -93,15 +93,15 @@ so the excited populations fall exponentially. The state approaches the ground p
 Differentiating $\log Z$ gives the mean energy,
 $$
 \frac{\partial}{\partial\beta}\log Z
-=\frac{2\,\mathrm{Sc}\!\left(-\tilde H_{\Psi}e^{-\beta\tilde H_{\Psi}}\right)}{Z}
-=-\langle\tilde H_{\Psi}\rangle_{\tilde\rho_\beta},
+=\frac{2\,\mathrm{Sc}\!\left(-\tilde H_{\Psi,\mathrm{ham}}e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}\right)}{Z}
+=-\langle\tilde H_{\Psi,\mathrm{ham}}\rangle_{\tilde\rho_\beta},
 $$
 so
 $$
-U_\beta:=\langle\tilde H_{\Psi}\rangle_{\tilde\rho_\beta}
+U_\beta:=\langle\tilde H_{\Psi,\mathrm{ham}}\rangle_{\tilde\rho_\beta}
 =-\partial_\beta\log Z.
 $$
-From $\log\tilde\rho_\beta=-\beta\tilde H_{\Psi}-\log Z\,e_t$, the entropy is
+From $\log\tilde\rho_\beta=-\beta\tilde H_{\Psi,\mathrm{ham}}-\log Z\,e_t$, the entropy is
 $$
 S(\tilde\rho_\beta)
 =-2\,\mathrm{Sc}\!\left(\tilde\rho_\beta\log\tilde\rho_\beta\right)
@@ -116,13 +116,13 @@ The heat capacity at fixed Hamiltonian is the derivative of mean energy with res
 $$
 C_\beta=\frac{\partial U_\beta}{\partial T}
 =-\beta^2\frac{\partial U_\beta}{\partial\beta}
-=\beta^2\left(\langle\tilde H_{\Psi}^2\rangle-\langle\tilde H_{\Psi}\rangle^2\right),
+=\beta^2\left(\langle\tilde H_{\Psi,\mathrm{ham}}^2\rangle-\langle\tilde H_{\Psi,\mathrm{ham}}\rangle^2\right),
 $$
 the variance of the Hamiltonian in the Gibbs state. This is the finite-dimensional fluctuation identity; it contains no thermodynamic limit and is a direct consequence of differentiating the spectral sum.
 
 **The symmetric qubit.** Take
 $$
-\tilde H_{\Psi}=\frac{\omega}{2}\,i\vec e_z,\qquad \omega>0,
+\tilde H_{\Psi,\mathrm{ham}}=\frac{\omega}{2}\,i\vec e_z,\qquad \omega>0,
 $$
 with $\widetilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$ and eigenvalues $\pm\omega/2$. Put $t=\beta\omega$. Then
 $$
@@ -161,7 +161,7 @@ $$
 $$
 which reproduces the fourth formula. No approximation has been made: for a finite-dimensional algebra the partition function is a finite sum of exponentials, its logarithm is smooth, and every thermodynamic identity is an elementary derivative.
 
-**The partition function is not the state.** Two Hamiltonians with the same gaps but different ground energies produce the same Gibbs state and different free energies. The Gibbs state is therefore sensitive only to the energy differences, while the free energy records the chosen origin. When comparing a finite-dimensional calculation with a field-level formula, the same origin must be used on both sides; an additive scalar in $\tilde H_{\Psi}$ changes $F$ and $\tilde K$ by constants and leaves $\tilde\rho_\beta$ and every expectation of a traceless observable untouched.
+**The partition function is not the state.** Two Hamiltonians with the same gaps but different ground energies produce the same Gibbs state and different free energies. The Gibbs state is therefore sensitive only to the energy differences, while the free energy records the chosen origin. When comparing a finite-dimensional calculation with a field-level formula, the same origin must be used on both sides; an additive scalar in $\tilde H_{\Psi,\mathrm{ham}}$ changes $F$ and $\tilde K$ by constants and leaves $\tilde\rho_\beta$ and every expectation of a traceless observable untouched.
 
 ## The Variational Principle in Operator Form
 
@@ -177,12 +177,12 @@ D(\tilde\rho\|\tilde\rho_\beta)=\sum_{ij}\bigl(r_i\log r_i-r_i\log b_j\bigr)\ope
 $$
 where the last two terms vanish on normalised states. Each bracket has the form $x\log x-x+1\ge0$ with $x=r_i/b_j$, and it vanishes only at $x=1$; since the overlap weights $\operatorname{Tr}(Q_iR_j)$ are nonnegative and sum to one, the relative entropy vanishes only when every ${r_i}=b_j$ on the support, that is when the states coincide.
 
-Substitute $\log\tilde\rho_\beta=\log Z\,e_t-\beta\tilde H_{\Psi}$. Then
+Substitute $\log\tilde\rho_\beta=\log Z\,e_t-\beta\tilde H_{\Psi,\mathrm{ham}}$. Then
 $$
 D(\tilde\rho\|\tilde\rho_\beta)
 =2\,\mathrm{Sc}\!\left(\tilde\rho\log\tilde\rho\right)
--2\,\mathrm{Sc}\!\left(\tilde\rho(\log Z\,e_t-\beta\tilde H_{\Psi})\right)
-=-S(\tilde\rho)-\log Z+\beta\langle\tilde H_{\Psi}\rangle_{\tilde\rho}.
+-2\,\mathrm{Sc}\!\left(\tilde\rho(\log Z\,e_t-\beta\tilde H_{\Psi,\mathrm{ham}})\right)
+=-S(\tilde\rho)-\log Z+\beta\langle\tilde H_{\Psi,\mathrm{ham}}\rangle_{\tilde\rho}.
 $$
 Rearranging gives the central identity
 $$
@@ -190,7 +190,7 @@ D(\tilde\rho\|\tilde\rho_\beta)
 =\beta\bigl(\mathcal F_\beta(\tilde\rho)-F_\beta\bigr),
 \qquad
 \mathcal F_\beta(\tilde\rho)
-=\langle\tilde H_{\Psi}\rangle_{\tilde\rho}-\beta^{-1}S(\tilde\rho).
+=\langle\tilde H_{\Psi,\mathrm{ham}}\rangle_{\tilde\rho}-\beta^{-1}S(\tilde\rho).
 $$
 Because $D\ge0$, $\mathcal F_\beta(\tilde\rho)\ge F_\beta$, with equality exactly at the Gibbs state. At fixed mean energy the same inequality is the statement that the Gibbs state maximises entropy: if $\langle H\rangle_{\tilde\rho}=U$, then $S(\tilde\rho)\le S(\tilde\rho_\beta)$. The Gibbs state is therefore both the unique free-energy minimiser and the unique entropy maximiser at fixed energy.
 
@@ -215,20 +215,20 @@ The Gibbs state can be obtained without the variational inequality, by maximisin
 $$
 \Phi(\tilde\rho)
 =S(\tilde\rho)-\lambda\bigl(2\,\mathrm{Sc}(\tilde\rho)-1\bigr)
--\mu\bigl(2\,\mathrm{Sc}(\tilde\rho\tilde H_{\Psi})-U\bigr),
+-\mu\bigl(2\,\mathrm{Sc}(\tilde\rho\tilde H_{\Psi,\mathrm{ham}})-U\bigr),
 $$
 where $\lambda$ and $\mu$ are real Lagrange multipliers and the two constraints are normalisation and fixed mean energy. Varying with respect to a Hermitian variation $\delta\tilde\rho$ gives
 $$
 \delta\Phi
-=-2\,\mathrm{Sc}\!\left(\delta\tilde\rho(\log\tilde\rho+e_t+\lambda e_t+\mu\tilde H_{\Psi})\right).
+=-2\,\mathrm{Sc}\!\left(\delta\tilde\rho(\log\tilde\rho+e_t+\lambda e_t+\mu\tilde H_{\Psi,\mathrm{ham}})\right).
 $$
 Since the variation is arbitrary on the traceless part of the Hermitian slice, the stationary condition is
 $$
-\log\tilde\rho=-e_t-\lambda e_t-\mu\tilde H_{\Psi},
+\log\tilde\rho=-e_t-\lambda e_t-\mu\tilde H_{\Psi,\mathrm{ham}},
 \qquad
-\tilde\rho=e^{-(1+\lambda)}e^{-\mu\tilde H_{\Psi}}.
+\tilde\rho=e^{-(1+\lambda)}e^{-\mu\tilde H_{\Psi,\mathrm{ham}}}.
 $$
-The normalisation fixes $e^{-(1+\lambda)}=1/Z(\mu)$ with $Z(\mu)=2\,\mathrm{Sc}(e^{-\mu\tilde H_{\Psi}})$. The multiplier $\mu$ is identified with the inverse temperature $\beta$ by the energy constraint $U=-\partial_\mu\log Z(\mu)$; with the sign convention of this article $\tilde\rho=e^{-\beta\tilde H_{\Psi}}/Z$ and $\mu=\beta$.
+The normalisation fixes $e^{-(1+\lambda)}=1/Z(\mu)$ with $Z(\mu)=2\,\mathrm{Sc}(e^{-\mu\tilde H_{\Psi,\mathrm{ham}}})$. The multiplier $\mu$ is identified with the inverse temperature $\beta$ by the energy constraint $U=-\partial_\mu\log Z(\mu)$; with the sign convention of this article $\tilde\rho=e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}/Z$ and $\mu=\beta$.
 
 **Second variation and uniqueness.** The second variation is
 $$
@@ -246,7 +246,7 @@ and solving for $\beta$ recovers the temperature from the mean energy. At small 
 
 A useful non-product example is the commuting two-qubit Hamiltonian
 $$
-\tilde H_{\Psi,12}
+\tilde H_{\Psi,\mathrm{ham},12}
 =-\frac{\omega}{2}\bigl(i\vec e_z\otimes e_t+e_t\otimes i\vec e_z\bigr)
 +J\,(i\vec e_z\otimes i\vec e_z),
 $$
@@ -282,7 +282,7 @@ The marginal probability of the first spin being $+$ is $p_+=p_{++}+p_{+-}$. It 
 For a Gibbs state, the purity is not a free parameter; it is the ratio of partition functions at doubled inverse temperature:
 $$
 \mathcal P_\beta:=2\,\mathrm{Sc}(\tilde\rho_\beta^2)
-=\frac{2\,\mathrm{Sc}(e^{-2\beta\tilde H_{\Psi}})}{Z(\beta)^2}
+=\frac{2\,\mathrm{Sc}(e^{-2\beta\tilde H_{\Psi,\mathrm{ham}}})}{Z(\beta)^2}
 =\frac{Z(2\beta)}{Z(\beta)^2}.
 $$
 For the single symmetric qubit, $Z(t)=2\cosh(t/2)$ with $t=\beta\omega$, so
@@ -316,13 +316,13 @@ as $\alpha\to1$ recovers the von Neumann entropy, a reminder that the free energ
 
 ## Composition, Correlations and Reduced States
 
-**Non-interacting composition.** Let two biquaternion qubits carry Hermitian Hamiltonians $\tilde H_{\Psi,1}$ and $\tilde H_{\Psi,2}$. The joint Hamiltonian on the tensor product is
+**Non-interacting composition.** Let two biquaternion qubits carry Hermitian Hamiltonians $\tilde H_{\Psi,\mathrm{ham},1}$ and $\tilde H_{\Psi,\mathrm{ham},2}$. The joint Hamiltonian on the tensor product is
 $$
-\tilde H_{\Psi,12}=\tilde H_{\Psi,1}\otimes e_t+e_t\otimes\tilde H_{\Psi,2}.
+\tilde H_{\Psi,\mathrm{ham},12}=\tilde H_{\Psi,\mathrm{ham},1}\otimes e_t+e_t\otimes\tilde H_{\Psi,\mathrm{ham},2}.
 $$
 The spectral projectors of the two terms factor, and the exponential of a sum of commuting terms factorises:
 $$
-e^{-\beta\tilde H_{\Psi,12}}=e^{-\beta\tilde H_{\Psi,1}}\otimes e^{-\beta\tilde H_{\Psi,2}}.
+e^{-\beta\tilde H_{\Psi,\mathrm{ham},12}}=e^{-\beta\tilde H_{\Psi,\mathrm{ham},1}}\otimes e^{-\beta\tilde H_{\Psi,\mathrm{ham},2}}.
 $$
 Consequently
 $$
@@ -343,13 +343,13 @@ and it retains the effect of the coupling through the reduced partition sum. The
 
 ## Thermal Channels, Detailed Balance and Relaxation
 
-The Gibbs state is the fixed point of a natural class of quantum channels. A channel $\mathcal T$ is **Gibbs-preserving** with respect to $\tilde H_{\Psi}$ and $\beta$ if
+The Gibbs state is the fixed point of a natural class of quantum channels. A channel $\mathcal T$ is **Gibbs-preserving** with respect to $\tilde H_{\Psi,\mathrm{ham}}$ and $\beta$ if
 $$
 \mathcal T(\tilde\rho_\beta)=\tilde\rho_\beta.
 $$
 A thermal operation (a unitary on the system plus a bath at inverse temperature $\beta$, with the bath returned to its Gibbs state) is Gibbs-preserving. The converse is not true in general, but the stationary-point condition is a useful finite-dimensional test: any candidate thermalisation channel must fix the Gibbs state, and any deviation from this condition shows that the channel is heating or cooling the system relative to the chosen reference.
 
-**The qubit semigroup.** For the symmetric qubit Hamiltonian $\tilde H_{\Psi}=\tfrac{\omega}{2}i\vec e_z$, the Gibbs state has Bloch vector
+**The qubit semigroup.** For the symmetric qubit Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}=\tfrac{\omega}{2}i\vec e_z$, the Gibbs state has Bloch vector
 $$
 \vec s_\beta=\left(0,0,-\tanh\frac{\beta\omega}{2}\right)
 $$
@@ -365,7 +365,7 @@ $$
 $$
 which is the detailed-balance condition. In terms of the Bloch vector the population difference $s_z$ has the stationary value $s_{\beta,z}$, and the relaxation rate $\gamma_z$ is the sum of the two rates for this simple model. The semigroup is not the most general Gibbs-preserving channel, but it shows that the Gibbs state is a dynamical attractor, not only a variational minimiser.
 
-**Coherence and the modular flow.** The thermal flow $\sigma_t(\tilde X)=e^{it\tilde H_{\Psi}}\tilde Xe^{-it\tilde H_{\Psi}}$ rotates the $x,y$ Bloch components at frequency $\omega$ and leaves $s_z$ fixed. A Gibbs-preserving semigroup need not commute with this flow: the rates $\gamma_x,\gamma_y$ may differ from $\gamma_z$. If the semigroup commutes with the modular flow, the decay rates are constrained by that covariance; this is the finite-dimensional form of the KMS detailed-balance condition. The Gibbs state is invariant under the flow, and the semigroup's stationarity is the statement that it does not pump energy or coherence into the equilibrium state.
+**Coherence and the modular flow.** The thermal flow $\sigma_t(\tilde X)=e^{it\tilde H_{\Psi,\mathrm{ham}}}\tilde Xe^{-it\tilde H_{\Psi,\mathrm{ham}}}$ rotates the $x,y$ Bloch components at frequency $\omega$ and leaves $s_z$ fixed. A Gibbs-preserving semigroup need not commute with this flow: the rates $\gamma_x,\gamma_y$ may differ from $\gamma_z$. If the semigroup commutes with the modular flow, the decay rates are constrained by that covariance; this is the finite-dimensional form of the KMS detailed-balance condition. The Gibbs state is invariant under the flow, and the semigroup's stationarity is the statement that it does not pump energy or coherence into the equilibrium state.
 
 **A non-Gibbs fixed point.** If the rates violate detailed balance, the channel has a different fixed point; if it is unital, the fixed point is the maximally mixed state and the equilibrium temperature is infinite. A cooling channel with a fixed point at the ground projector is possible as a limit of a non-unital semigroup, but the ground projector is not faithful and the finite-dimensional modular Hamiltonian diverges at the fixed point. The existence of a faithful Gibbs fixed point is therefore a condition on the balance of upward and downward rates, not a consequence of the mere existence of a stationary state.
 
@@ -380,7 +380,7 @@ with $\vec s$ real. The trace on the two-by-two matrix image is $2\,\mathrm{Sc}$
 
 **What the algebra does not add.** Replacing $M_2(\mathbb C)$ by $\mathbb B_{\Psi}$ does not change the finite-dimensional statistical mechanics. The exponential, the logarithm and the trace are the same operations under the isomorphism; the Peirce idempotents are the spectral projectors; the tensor product of two factors is the matrix tensor product. The biquaternion notation makes the Hermitian/anti-Hermitian sector split explicit and aligns the thermal formulas with the material-sector conventions of the companion articles, but it does not introduce a new invariant or a new prediction for the Gibbs state. This is why the status ledger marks the finite-dimensional statements as standard and the framework reading as the identification of the trace with twice the scalar part.
 
-**Where the factor $2\,\mathrm{Sc}$ enters.** In the partition function $Z=2\,\mathrm{Sc}(e^{-\beta\tilde H_{\Psi}})$, in the mean energy $2\,\mathrm{Sc}(\tilde\rho\tilde H_{\Psi})$, in the entropy $-2\,\mathrm{Sc}(\tilde\rho\log\tilde\rho)$ and in the relative entropy $2\,\mathrm{Sc}(\tilde\rho(\log\tilde\rho-\log\tilde\sigma))$. If one instead uses the matrix trace $\operatorname{Tr}$ in the named matrix image, $2\,\mathrm{Sc}$ equals $\operatorname{Tr}$ on that image; the two notations are interchangeable. The only common error is to mix them: using $2\,\mathrm{Sc}$ for the state normalisation and $\operatorname{Tr}$ for the entropy without the corresponding factor changes the entropy by an additive constant and breaks the free-energy identity. The numerical checks at $t=\log3$ are included to catch exactly this kind of convention error.
+**Where the factor $2\,\mathrm{Sc}$ enters.** In the partition function $Z=2\,\mathrm{Sc}(e^{-\beta\tilde H_{\Psi,\mathrm{ham}}})$, in the mean energy $2\,\mathrm{Sc}(\tilde\rho\tilde H_{\Psi,\mathrm{ham}})$, in the entropy $-2\,\mathrm{Sc}(\tilde\rho\log\tilde\rho)$ and in the relative entropy $2\,\mathrm{Sc}(\tilde\rho(\log\tilde\rho-\log\tilde\sigma))$. If one instead uses the matrix trace $\operatorname{Tr}$ in the named matrix image, $2\,\mathrm{Sc}$ equals $\operatorname{Tr}$ on that image; the two notations are interchangeable. The only common error is to mix them: using $2\,\mathrm{Sc}$ for the state normalisation and $\operatorname{Tr}$ for the entropy without the corresponding factor changes the entropy by an additive constant and breaks the free-energy identity. The numerical checks at $t=\log3$ are included to catch exactly this kind of convention error.
 
 **Tensor products and the doubled trace.** For two qubits the trace on the joint matrix image is the product of the factor traces, so the state normalisation is $2\,\mathrm{Sc}(\tilde\rho_{12})=1$ with the joint $2\,\mathrm{Sc}$ defined as the product trace. The tensor product state of two normalized factors is normalized by multiplicativity, and the product Gibbs state has $Z_{12}=Z_1Z_2$. The joint modular Hamiltonian is additive, and the joint entropy is additive for the product state. For an interacting Hamiltonian the partition function does not factorise, but the joint trace convention does; the formulas above remain valid with the same $2\,\mathrm{Sc}$. This is the operator-algebraic content of extensivity in the finite-dimensional setting.
 
@@ -470,9 +470,9 @@ The Generic Model's thermodynamic section owns the field-level Gibbs state, the 
 
 | Symbol | Meaning |
 |---|---|
-| $\tilde H_{\Psi}$ | finite-dimensional Hamiltonian, Hermitian |
+| $\tilde H_{\Psi,\mathrm{ham}}$ | finite-dimensional Hamiltonian, Hermitian |
 | $\beta$ | inverse temperature |
-| $Z$ | partition function, $2\,\mathrm{Sc}(e^{-\beta\tilde H_{\Psi}})$ |
+| $Z$ | partition function, $2\,\mathrm{Sc}(e^{-\beta\tilde H_{\Psi,\mathrm{ham}}})$ |
 | $\tilde\rho_\beta$ | Gibbs state |
 | $\tilde K=-\log\tilde\rho_\beta$ | modular Hamiltonian |
 | $\sigma_t(X)=\tilde\rho_\beta^{it}X\tilde\rho_\beta^{-it}$ | modular flow |

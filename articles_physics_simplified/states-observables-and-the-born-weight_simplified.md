@@ -80,7 +80,7 @@ $$
 
 the scalar part is no longer $\frac12$, and after renormalisation the radius has grown — the addition law of velocities, which is the next idea. A preparation is Lorentz-covariant as a ray and not as a normalised state.
 
-The unit of the flow is forced into the centre. For $ic\,\partial_{r'_t}\tilde\Xi=\tilde Z\tilde H_\Psi\tilde\Xi$ with $\tilde Z^{2}=-e_t$ and $\tilde H_\Psi\in\mathbb{B}_\Psi$, the norm $2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ is preserved for every Hermitian $\tilde H_\Psi$ exactly when $\tilde Z$ commutes with the whole sector; the centre contains exactly the two roots $\pm i$. Over the real quaternions the Hermitian elements are only the reals — too few to generate the algebra — and a non-central root such as $\vec e_x$ would do the job, so the complex field is not a convenience of notation but what a norm-preserving flow requires.
+The unit of the flow is forced into the centre. For $ic\,\partial_{r'_t}\tilde\Xi=\tilde Z\tilde H_{\Psi,\mathrm{ham}}\tilde\Xi$ with $\tilde Z^{2}=-e_t$ and $\tilde H_{\Psi,\mathrm{ham}}\in\mathbb{B}_\Psi$, the norm $2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ is preserved for every Hermitian $\tilde H_{\Psi,\mathrm{ham}}$ exactly when $\tilde Z$ commutes with the whole sector; the centre contains exactly the two roots $\pm i$. Over the real quaternions the Hermitian elements are only the reals — too few to generate the algebra — and a non-central root such as $\vec e_x$ would do the job, so the complex field is not a convenience of notation but what a norm-preserving flow requires.
 
 ### 6. A particle of definite velocity has a state, and the ball is velocity space
 

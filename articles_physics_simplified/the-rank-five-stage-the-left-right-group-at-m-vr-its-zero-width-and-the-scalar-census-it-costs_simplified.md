@@ -15,7 +15,7 @@ $$
 \text{the stage is a point and not a threshold: }M_{\mathrm{VR}}\ \text{is the only scale it occupies;}
 $$
 $$
-\text{the stage needs nine Goldstones; the corpus's scalar content supplies six.}
+\text{the stage needs nine Goldstones; } \Xi \text{ (sixteen real) supplies six and } \Delta_R \text{ (sixteen real) the other three.}
 $$
 
 The shape of the whole thing is the corpus's own sentence: restructuring = a rank-preserving breaking + a rank-raising arrival, at one vacuum and one scale — two operations, one event, one scale.
@@ -97,19 +97,19 @@ The rank is five in all three, which is why the discriminator has to be the dime
 
 ### 5. The content at the rung
 
-Fermions: one generation is
+Fermions: one generation at the stage is
 
 $$
 (\mathbf{4},\mathbf{2},\mathbf{1})\ \oplus\ (\bar{\mathbf{4}},\mathbf{1},\mathbf{2}),\qquad 4\cdot2+4\cdot2=16\ \text{Weyl fields},
 $$
 
-the primordial sixteen read in new labels. Above $M_{\mathrm{VR}}$ the copy index is invisible — no gauge factor acts on it, and $\mathrm{SU}(4)$ sees two quartets and two antiquartets; at the stage the same index is a weak slot, one chiral value a doublet of $\mathrm{SU}(2)_L$ and the other of $\mathrm{SU}(2)_R$ — the field content does not change at the stage, the group acting on it does, and that is the cleanest statement of what the arrival is.
+the primordial eight doubled by the weak slot. Above $M_{\mathrm{VR}}$ there is one quartet and one antiquartet and no second index: eight Weyl fields in $\mathbf{4}\oplus\bar{\mathbf{4}}$. At the stage the weak index is a two-valued slot, one value a doublet of $\mathrm{SU}(2)_L$ and the other of $\mathrm{SU}(2)_R$, so the content doubles there: sixteen Weyl fields, four doublets per weak factor.
 
 The charge formula at the stage is $Q=T_{3L}+\tfrac12(B-L)$, with $B-L$ a number the cells carry, computed entry by entry and not a fourth colour; the equation belongs below $M_{\mathrm{VR}}$ and not above it, because above it there is no $T_{3L}$ to add. Witten's global anomaly forbids an $\mathrm{SU}(2)$ gauge theory with an odd number of Weyl doublets, and per generation each factor sees four doublets — three colours and one lepton — so the count is even at one generation and at three; the check depends on the colour decomposition $\mathbf4\to\mathbf3+\mathbf1$, on the index being a gauge index (under the matrix reading there is no doublet index and the check does not apply), and on the right factor being gauged.
 
 Vectors: twelve massless, nine heavy, twenty-one in all — the nine heavy are the sextet at $32v^2$ and the right triplet at $g_Rv_C$, and their number is the number of broken generators at the stage, $6+2+1=9$: six from $\mathrm{SU}(4)\to\mathrm{U}(3)$, two from $\mathrm{SU}(2)_R\to\mathrm{U}(1)$, and one from the abelian mixing that turns $B-L$ and $T_{3R}$ into hypercharge — nine broken generators, nine heavy vectors.
 
-The interval below the stage loses a rank: $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R\to\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, $15\to12$, $5\to4$. One abelian survives and it is a mixture: the right doublet's vacuum leaves $T_{3R}$ unbroken, so the massless abelian vector is the combination of $B-L$ and $T_{3R}$ the fermions see as hypercharge, and the orthogonal combination is $Z_R$ and is heavy — which is why the interval has one $\mathrm{U}(1)$ and not two, and why 3-2-1-1 is not this model. The symbol $Y$ denotes two different generators on the two rungs, $Y=\tfrac16D=\tfrac12(B-L)$ at the stage and $Y=T_{3R}+\tfrac12(B-L)$ in the interval, agreeing only on states with $T_{3R}=0$: the change is a rotation by the right-handed mixing angle and not a second generator. And the massless count does not change across the step — $12$ before and $12$ after, three fields exchanging massless for heavy — so a ledger reporting a fall here has counted the stage's group as the interval's.
+The interval below the stage loses a rank: $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R\to\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, $15\to12$, $5\to4$. One abelian survives and it is a mixture: the right doublet's vacuum leaves $T_{3R}$ unbroken, so the massless abelian vector is the combination of $B-L$ and $T_{3R}$ the fermions see as hypercharge, and the orthogonal combination is $Z_R$ and is heavy — which is why the interval has one $\mathrm{U}(1)$ and not two, and why 3-2-1-1 is not this model. The symbol $Y$ denotes two different generators on the two rungs, $Y_{\mathrm{stage}}=\tfrac16D=\tfrac12(B-L)$ at the stage and $Y\equiv Y_{\mathrm{interval}}=T_{3R}+\tfrac12(B-L)$ in the interval, agreeing only on states with $T_{3R}=0$: the change is a rotation by the right-handed mixing angle and not a second generator. And the massless count does not change across the step — $12$ before and $12$ after, three fields exchanging massless for heavy — so a ledger reporting a fall here has counted the stage's group as the interval's.
 
 ### 6. The scalar census: nine Goldstones, six supplied
 
@@ -117,11 +117,11 @@ The stage breaks nine generators — six from $\mathrm{SU}(4)\to\mathrm{U}(3)$, 
 
 | | (a) $\Xi$ is a $(\mathbf{4},\mathbf{1},\mathbf{2})$ | (b) $\Xi$ is a matrix, nothing breaks $\mathrm{SU}(2)_R$ | (c) a matrix $+$ a right doublet |
 | --- | --- | --- | --- |
-| the scalar content | one field, $16$ real | one field, $16$ real | two fields, $16+4=20$ real |
+| the scalar content | one field, $16$ real | one field, $16$ real | two fields, $16+16=32$ real |
 | the $\mathrm{SU}(4)$ breaking | $\mathrm{SU}(4)\to\mathrm{SU}(3)$, $7$ broken | $\mathrm{SU}(4)\to\mathrm{U}(3)$, $6$ broken | $\mathrm{SU}(4)\to\mathrm{U}(3)$, $6$ broken |
 | $B-L$ | lost | kept | kept |
 | $M_X^2=16g_4^2v_C^2$ | no basis | holds | holds |
-| the census | $16=7+9$ | $16=6+10$ | $20=9+11$ |
+| the census | $16=7+9$ | $16=6+10$ | $32=9+23$ |
 | $\mathrm{SU}(2)_R$ at $M_{\mathrm{VR}}$ | broken, $\to\mathrm{U}(1)$ | unbroken: a rank-five interval | broken at $v_C$ |
 | the interval | 3-2-1, rank $4$ | rank $5$: contradicts the Standard Model | 3-2-1, rank $4$ |
 | the verdict | incompatible with the rest of the corpus | excluded by the interval's rank | the only consistent option |
@@ -129,10 +129,10 @@ The stage breaks nine generators — six from $\mathrm{SU}(4)\to\mathrm{U}(3)$, 
 Option (a) is not merely costly, it is inconsistent: it costs the residual group, the mass formula and the sextet's uniqueness, the three results the restructuring exists to supply — and with $\Xi$ a $4\times2$ there is no $\operatorname{tr}\Xi^2$, no $\operatorname{tr}\Xi^4$ and no $\operatorname{tr}\Xi$ at all, so the corpus's potential cannot be written. Option (b) is what the content literally supports and is excluded by observation, since the interval's group has rank four. Option (c) is the one the corpus's own vector ledger already assumes: nine heavy vectors require nine Goldstones, the matrix supplies six, and the other three come from a field with a right index, of which a doublet has three.
 
 $$
-\underbrace{16}_{\Xi}+\underbrace{4}_{\Delta_R}=\underbrace{20}_{\text{total}},\qquad 20=\underbrace{9}_{\text{eaten}}+\underbrace{11}_{\text{surviving}},\qquad 11=\underbrace{10}_{\Xi}+\underbrace{1}_{\Delta_R} .
+\underbrace{16}_{\Xi}+\underbrace{16}_{\Delta_R}=\underbrace{32}_{\text{total}},\qquad 32=\underbrace{9}_{\text{eaten}}+\underbrace{23}_{\text{surviving}},\qquad 23=\underbrace{10}_{\Xi}+\underbrace{13}_{\Delta_R} .
 $$
 
-The nine are six from the matrix and three from the doublet; the eleven are the matrix's ten and the doublet's radial mode; no number in the corpus's spectrum moves — the sextet is still six at $32v^2$, the octet and the two singlets are still there, and the doublet's radial mode is one more scalar at $v_C$ — and what moves is the total, from sixteen to twenty, and the eaten count, from six to nine. And the doublet is the corpus's own kind of object: $H$ is already a separate field with four real components, a right-handed partner is one more of the same sort at the scale the corpus already has, and it is the cheapest thing that can break $\mathrm{SU}(2)_R$ — a doublet with vacuum $(0,v_R)$ breaks it to $\mathrm{U}(1)$ and eats exactly two Goldstones, with the mixing eating the third.
+The nine are six from the matrix and three from the lepton-line doublet of $\Delta_R$; the twenty-three are the matrix's ten and the doublet's thirteen: one radial mode and twelve coloured components $(\mathbf{3},\mathbf{1},\mathbf{2})$ at the same scale. No number in the corpus's spectrum moves — the sextet is still six at $32v^2$, the octet and the two singlets are still there, and the doublet's radial mode is one more scalar at $v_C$ — and what moves is the total, from sixteen to thirty-two, and the eaten count, from six to nine. The doublet is $(\mathbf{4},\mathbf{1},\mathbf{2})$: sixteen real components, of which the lepton-line doublet is four (one radial and three eaten) and the coloured $(\mathbf{3},\mathbf{2})$ is twelve real at the same scale. The $\mathbf{4}$ is what carries $B-L=-1$ on the lepton line; an $\mathrm{SU}(4)$ singlet cannot break it.
 
 What this does not claim: that the corpus is wrong to print $16=6+10$ — that number is the $\mathrm{SU}(4)$ breaking's census and is computed correctly — only that it is printed where a reader will read it as the stage's census, which is nine, and the difference is a field; and that the census can be repaired without adding a field, since sixteen real components, six Goldstone and ten not, is what the matrix's own algebra gives. An earlier version of the article proposed $16=6+3+7$, and that is withdrawn: the three are Goldstones of an $\mathrm{SU}(2)_R$ that $\Xi$ read as a matrix does not see, and reading $\Xi$ as a $(\mathbf{4},\mathbf{1},\mathbf{2})$ costs the residual group instead.
 
@@ -146,14 +146,14 @@ The stage's arithmetic is consistent; three sentences in the corpus are not, all
 2. Its zero width follows from the interval's rank four: whatever raises the rank at $M_{\mathrm{VR}}$ must lower it at $M_{\mathrm{VR}}$.
 3. Fifteen is preserved by a swap of six for six — the sextet out at $32v^2$, the two weak triplets in — giving $15$ above and $21$ vector fields from the stage down.
 4. The rank chain is $3\to5\to4\to3$, and the group is not Pati–Salam ($21$) nor 3-2-1-1 ($13$) but the left–right group of the literature.
-5. Nine Goldstones are needed and six supplied, so the consistent census is $20=9+11$ with a right doublet added, not $16=6+10$.
+5. Nine Goldstones are needed, six supplied by $\Xi$ and three by the stage doublet $\Delta_R\in(\mathbf{4},\mathbf{1},\mathbf{2})$ (sixteen real), so the consistent census is $32=9+23$, not $16=6+10$.
 
 ## One-Sentence Version
 
-The restructuring passes through a zero-width rank-five stage, 3-2-2-1 with dimension fifteen and five Cartans, whose price is a ninth-through-eleventh Goldstone the corpus's sixteen-component scalar cannot supply.
+The restructuring passes through a zero-width rank-five stage, 3-2-2-1 with dimension fifteen and five Cartans, whose price is a stage doublet $\Delta_R\in(\mathbf{4},\mathbf{1},\mathbf{2})$ of sixteen real components — three eaten, one radial and twelve coloured at the same scale — which the matrix alone cannot supply.
 
 ## What This Simplification Omits
 
 - The checks table, the "distinctions easy to lose" list, the summary, the notation table and further reading; the naming discussion of ten candidate labels; the section on what an arrival would have to be; the derived form of the rebuilt potential under $(\mathbf{4},\mathbf{1},\mathbf{2})$; and the detailed proof that the three Goldstones cannot come from $\Xi$.
 
-Kept: the four boxes; the restructuring equation; the three-sentence distinction with the wrong-count warning; the four-step zero-width derivation with the "survives the mechanism" remark; the three realisation rows; the zero-width-is-not-a-duration paragraph; the full ladder display and four-row ledger with $15/15/12/9$ and $15/12/12/9$ and $21$; the $15-6+6+6$ arithmetic; the rank chain; the swap table with $32v^2$ and $16g_4^2v_C^2$; the two theorems and the $B-L=\pm\tfrac43$ signature; the group table; the semisimple-times-abelian paragraph; the five Cartans; the commutant note; the three-candidate table with $21$ and $13$; the left–right naming with $v_R$; the fermion display and $16$ Weyl; the $Q=T_{3L}+\tfrac12(B-L)$ rung note; the Witten-parity paragraph with its three dependencies; the nine heavy vectors $6+2+1$; the interval display $15\to12$, $5\to4$ with $Z_R$; the two-$Y$ warning; the unchanged $12$; the census table with all three options and $16=7+9$, $16=6+10$, $20=9+11$; the non-square-matrix invariants; the $20=9+11$ display with $11=10+1$; the doublet-with-$(0,v_R)$ argument; the not-claimed paragraph with the withdrawn $16=6+3+7$; and all three corrections with their $9$, $12$, $3\to3$, $3\to5\to4$ and twelve-versus-nine content.
+Kept: the four boxes; the restructuring equation; the three-sentence distinction with the wrong-count warning; the four-step zero-width derivation with the "survives the mechanism" remark; the three realisation rows; the zero-width-is-not-a-duration paragraph; the full ladder display and four-row ledger with $15/15/12/9$ and $15/12/12/9$ and $21$; the $15-6+6+6$ arithmetic; the rank chain; the swap table with $32v^2$ and $16g_4^2v_C^2$; the two theorems and the $B-L=\pm\tfrac43$ signature; the group table; the semisimple-times-abelian paragraph; the five Cartans; the commutant note; the three-candidate table with $21$ and $13$; the left–right naming with $v_R$; the fermion display and $16$ Weyl; the $Q=T_{3L}+\tfrac12(B-L)$ rung note; the Witten-parity paragraph with its three dependencies; the nine heavy vectors $6+2+1$; the interval display $15\to12$, $5\to4$ with $Z_R$; the two-$Y$ warning; the unchanged $12$; the census table with all three options and $16=7+9$, $16=6+10$, $32=9+23$; the non-square-matrix invariants; the $32=9+23$ display with $23=10+13$; the doublet-with-$(0,v_R)$ argument; the not-claimed paragraph with the withdrawn $16=6+3+7$; and all three corrections with their $9$, $12$, $3\to3$, $3\to5\to4$ and twelve-versus-nine content.

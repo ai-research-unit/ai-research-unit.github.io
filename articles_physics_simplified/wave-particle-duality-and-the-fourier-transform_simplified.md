@@ -48,7 +48,7 @@ Neither image is an equation for the state alone, because the transform of $\rho
 
 ### 4. The Schrödinger case, and the one place the wave arm is not a level set
 
-With $\frac{1}{2\pi}=m/(2\pi\nu_m)$ and $r'_t=t$, the corpus's $\frac{i}{2\pi}\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ becomes, for a constant potential, $\frac{i}{2\pi}\partial_t\Xi_{\mathrm{wfn}}=-\frac{1}{8\pi^2\nu_m}\vec\nabla_\Phi^2\Xi_{\mathrm{wfn}}+V\Xi_{\mathrm{wfn}}\mapsto f_{\mathrm{frq}}=\frac{\nu_\Phi^2}{2m}+V$, and dividing by $\frac{1}{2\pi}$ leaves $E=p^2/(2m)+V$ with $E=f_{\mathrm{frq}}$ and $p=\nu_\Phi$.
+With $\frac{1}{2\pi}=m/(2\pi\nu_m)$ and $r'_t=t$, the corpus's $\frac{i}{2\pi}\partial_{r'_t}\tilde\Xi=\tilde H_{\Psi,\mathrm{ham}}\tilde\Xi$ becomes, for a constant potential, $\frac{i}{2\pi}\partial_t\Xi_{\mathrm{wfn}}=-\frac{1}{8\pi^2\nu_m}\vec\nabla_\Phi^2\Xi_{\mathrm{wfn}}+V\Xi_{\mathrm{wfn}}\mapsto f_{\mathrm{frq}}=\frac{\nu_\Phi^2}{2m}+V$, and dividing by $\frac{1}{2\pi}$ leaves $E=p^2/(2m)+V$ with $E=f_{\mathrm{frq}}$ and $p=\nu_\Phi$.
 
 The bookkeeping: the corpus counts energy from the rest energy, so $\nu_t^{\prime}-\nu_m-\frac{\nu_\Phi^2}{2\nu_m}=0\iff E-m=\frac{p^2}{2m}+V$, obtained by dividing the rest clock out with $e^{i\theta_{\mathrm{pha}}}=e^{-i\theta_{\mathrm{rst}}}\chi$ and $\theta_{\mathrm{rst}}=2\pi\nu_mr'_t$.
 

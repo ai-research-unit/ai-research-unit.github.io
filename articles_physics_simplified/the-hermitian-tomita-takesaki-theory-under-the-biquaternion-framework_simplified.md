@@ -103,10 +103,10 @@ $$
 
 with $\vec a=(-0.335401,-0.447202,0.223601)$ — the direction deliberately neither a basis axis nor the thermal direction. For this state the KMS relation was evaluated at several real $t'$ with generic operators: $F_{AB}(t'+i)$ agrees with $\omega(\sigma_{-t'}(B)A)$ and with $F_{BA}(-t')$ to machine precision, as do the flow identities.
 
-The physical case ties it to the parent: for the single fermionic mode with $\tilde H_{\Psi}=\omega\tilde\Pi_{\mathrm{id},-}$, $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})$ at the mode's own axis, the thermal state at $\beta=1.2$, $\omega=0.9$ is $\tilde{Ϛ}_{\Psi}=\mathrm{diag}(0.746494,0.253506)$ in the $\vec e_z$ basis, and
+The physical case ties it to the parent: for the single fermionic mode with $\tilde H_{\Psi,\mathrm{ham}}=\omega\tilde\Pi_{\mathrm{id},-}$, $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})$ at the mode's own axis, the thermal state at $\beta=1.2$, $\omega=0.9$ is $\tilde{Ϛ}_{\Psi}=\mathrm{diag}(0.746494,0.253506)$ in the $\vec e_z$ basis, and
 
 $$
-\tilde H_{\Psi,\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}=\mathrm{diag}(0.292368,1.372368)=\beta\tilde H_{\Psi}+(\log Z)e_t,
+\tilde H_{\Psi,\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}=\mathrm{diag}(0.292368,1.372368)=\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t,
 $$
 
 with $Z=1+\exp(-\beta\omega)=1.339596$, agreeing with the partition-function article's $H_{\mathrm{modular}}=\beta H+\log Z\,e_t$.
@@ -121,7 +121,7 @@ $$
 \mathcal{M}_{\mathrm{mod}}=1,\qquad J=S_0={}^{*},\qquad \sigma_{t'}=\mathrm{id}:
 $$
 
-the modular flow is trivial. A nontrivial flow needs a nontracial state; the natural family is the thermal states $\tilde{Ϛ}_{\Psi}=\exp(-\beta H)/2\,\mathrm{Sc}(\exp(-\beta H))$ with $\tilde H_{\Psi}\in\mathbb{B}_{\Psi}$, whose $\tilde H_{\Psi,\mathrm{modular}}$ generates the flow — but the algebra itself selects none. The framework supplies $S$, a family of states, and no dynamics that chooses among them: this is a gap, and it is left visible.
+the modular flow is trivial. A nontrivial flow needs a nontracial state; the natural family is the thermal states $\tilde{Ϛ}_{\Psi}=\exp(-\beta H)/2\,\mathrm{Sc}(\exp(-\beta H))$ with $\tilde H_{\Psi,\mathrm{ham}}\in\mathbb{B}_{\Psi}$, whose $\tilde H_{\Psi,\mathrm{modular}}$ generates the flow — but the algebra itself selects none. The framework supplies $S$, a family of states, and no dynamics that chooses among them: this is a gap, and it is left visible.
 
 ### 8. The type is I$_2$, so the modular flow is inner — and outer flow cannot occur
 
@@ -140,7 +140,7 @@ The statement that the modular flow is inner *only* for type III$_1$ is the reve
 
 Established (theorem): the construction with $S$, $\mathcal{M}_{\mathrm{mod}}$, $J$, the identities $S^{2}=1$, $J^{2}=1$, $J\mathcal{M}_{\mathrm{mod}}J\mathcal{M}_{\mathrm{mod}}=1$, $JMJ=M_{\mathrm c}$ and the modular group; the equivalence of cyclic-and-separating with faithful in a GNS representation; Takesaki–Winnink at $\beta=1$; Connes' classification and the inner/outer behaviour.
 
-Established (recomputed here): $M=\mathbb{B}$ with the GNS inner product and $\Omega=e_t$ is an instance, $S_0={}^{*}$; the closed forms for $\mathcal{M}_{\mathrm{mod}}$, $\mathcal{M}_{\mathrm{mod}}^{1/2}$, $J$ and $\sigma_{t'}$; the seven identities including the generator relation and $JMJ=M_{\mathrm c}$; $\tilde H_{\Psi,\mathrm{modular}}\in\mathbb{B}_{\Psi}$ and the thermal single mode $\beta\tilde H_{\Psi}+(\log Z)e_t$; type I$_2$ with inner flow implemented by $\tilde{Ϛ}_{\Psi}^{\,it'}$.
+Established (recomputed here): $M=\mathbb{B}$ with the GNS inner product and $\Omega=e_t$ is an instance, $S_0={}^{*}$; the closed forms for $\mathcal{M}_{\mathrm{mod}}$, $\mathcal{M}_{\mathrm{mod}}^{1/2}$, $J$ and $\sigma_{t'}$; the seven identities including the generator relation and $JMJ=M_{\mathrm c}$; $\tilde H_{\Psi,\mathrm{modular}}\in\mathbb{B}_{\Psi}$ and the thermal single mode $\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t$; type I$_2$ with inner flow implemented by $\tilde{Ϛ}_{\Psi}^{\,it'}$.
 
 Interpretation: that ${}^{*}$ is the natural Tomita operator, and that its coefficient conjugation is the origin of the anti-unitarity of $J$ and the conjugation of $i$.
 
@@ -159,7 +159,7 @@ Gap: the framework admits a modular flow but does not select a state, and the tr
 1. Tomita–Takesaki turns a cyclic and separating vector into the anti-linear $S_0(A\Omega)=A^{*}\Omega$, whose polar decomposition $S=J\mathcal{M}_{\mathrm{mod}}^{1/2}$ produces the modular operator, the conjugation with $J\,i\,J=-i$, and the modular group.
 2. Cyclicity gives the dense domain and separation the single value, and in $M_2(\mathbb{C})$ a non-separating vector makes $S_0$ ill-defined — the invariant form of the hypothesis being faithfulness of the state.
 3. The modular flow is the KMS flow at $\beta=1$, rescaled to width $\beta$, with generator $-i[H_{\mathrm{modular}},A]$ and $H_{\mathrm{modular}}\in\mathbb{B}_{\Psi}$.
-4. In $\mathbb{B}$ the Tomita operator is Hermitian conjugation, giving closed forms for $\mathcal{M}_{\mathrm{mod}}$, $J$ and the inner flow, verified symbolically and numerically, with the explicit state $\vec a=(-0.335401,-0.447202,0.223601)$ and the thermal mode $\beta\tilde H_{\Psi}+(\log Z)e_t$.
+4. In $\mathbb{B}$ the Tomita operator is Hermitian conjugation, giving closed forms for $\mathcal{M}_{\mathrm{mod}}$, $J$ and the inner flow, verified symbolically and numerically, with the explicit state $\vec a=(-0.335401,-0.447202,0.223601)$ and the thermal mode $\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t$.
 5. The framework supplies $S$ but no state — the tracial state gives the trivial flow — and $\mathbb{B}$ being type I$_2$ and semifinite, the outer type-III flow lies outside it.
 
 ## One-Sentence Version

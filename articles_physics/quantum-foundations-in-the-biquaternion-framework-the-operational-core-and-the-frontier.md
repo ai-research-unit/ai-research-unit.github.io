@@ -15,7 +15,7 @@ $$
 \tilde{Ϛ}_{\Psi} = \tfrac{1}{2}\bigl(e_t + i\vec s_{\Psi}\bigr), \qquad \vec s_{\Psi}\in\mathbb{R}^3,\quad \lvert\vec s_{\Psi}\rvert \leq 1,
 $$
 
-normalised by $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=1$; positivity is the biquaternion-norm cone, $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}=\tfrac14(1-\lvert\vec s_{\Psi}\rvert^2)e_t\ge0$. An observable is a Hermitian element $\tilde Q_{\Psi}$, its Born weight is $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde Q_{\Psi})$, and a $*$-unitary rotor $\tilde U\tilde U^{*}=e_t$ acts by congruence $\tilde{Ϛ}_{\Psi}\mapsto\tilde U\tilde{Ϛ}_{\Psi}\tilde U^{*}$.
+normalised by $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=1$; positivity is the biquaternion-norm cone, $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}=\tfrac14(1-\lvert\vec s_{\Psi}\rvert^2)e_t\ge0$. An observable is a Hermitian element $\tilde H_\Psi$, its Born weight is $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)$, and a $*$-unitary rotor $\tilde U\tilde U^{*}=e_t$ acts by congruence $\tilde{Ϛ}_{\Psi}\mapsto\tilde U\tilde{Ϛ}_{\Psi}\tilde U^{*}$.
 
 ## The Operational Core
 

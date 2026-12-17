@@ -17,7 +17,7 @@ The findings are stated in advance.
 6. There is no Curie law when the Hamiltonian is central. $\lvert\vec h_\Psi\rvert=0$ gives $\lvert\vec s_\Psi\rvert=0$ at every $\beta$, a constant zero response; the law has a domain and the domain is not all Hamiltonians.
 7. The framework fixes $J=\tfrac12$, and that fixes the Curie constant. At the same saturation moment the two-level constant is three times the classical one, and three is $(J+1)/J$ at $J=\tfrac12$; the classical limit itself is outside the algebra.
 
-The notation is that of the companions. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$; the Hamiltonian is $\tilde H_\Psi=h_t+\vec h_\Psi$ with vector part $\vec h_\Psi$ and central part $h_t$; the Gibbs state is $\vec s_\Psi=-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$ with $\vec u_\Psi=\vec h_\Psi/\lvert\vec h_\Psi\rvert$; the thermal rapidity is $\Theta=\beta\lvert\vec h_\Psi\rvert$. The impurity is $N=\tfrac14(1-\lvert\vec s_\Psi\rvert^{2})$, and on the Gibbs family $N=\tfrac14\operatorname{sech}^{2}\Theta$.
+The notation is that of the companions. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$; the Hamiltonian is $\tilde H_{\Psi,\mathrm{ham}}=h_t+\vec h_\Psi$ with vector part $\vec h_\Psi$ and central part $h_t$; the Gibbs state is $\vec s_\Psi=-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$ with $\vec u_\Psi=\vec h_\Psi/\lvert\vec h_\Psi\rvert$; the thermal rapidity is $\Theta=\beta\lvert\vec h_\Psi\rvert$. The impurity is $N=\tfrac14(1-\lvert\vec s_\Psi\rvert^{2})$, and on the Gibbs family $N=\tfrac14\operatorname{sech}^{2}\Theta$.
 
 One convention fixes the signs. The magnetisation is the signed vector, $\vec s_\Psi$, and it is antiparallel to $\vec h_\Psi$; the radius is $\lvert\vec s_\Psi\rvert$ and carries no sign. Curie's law is a statement about the radius, and the sign is the statement that the response opposes the field.
 
@@ -111,7 +111,7 @@ The failure is a domain statement and not a pathology. Curie's law is a statemen
 
 ### The central part drops out
 
-The scalar part of the Hamiltonian changes nothing, and this is exact. A Hamiltonian $\tilde H_\Psi=h_t+\vec h_\Psi$ has eigenvalues $h_t\pm\lvert\vec h_\Psi\rvert$, and the Gibbs state depends on the difference alone. On a hundred draws with $h_t$ uniform on $[-3,3]$, $\beta$ on $[0.05,4]$ and $\vec h_\Psi$ random with magnitude on $[0.2,2]$, the state matches $-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$ to $1.5\times10^{-15}$.
+The scalar part of the Hamiltonian changes nothing, and this is exact. A Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}=h_t+\vec h_\Psi$ has eigenvalues $h_t\pm\lvert\vec h_\Psi\rvert$, and the Gibbs state depends on the difference alone. On a hundred draws with $h_t$ uniform on $[-3,3]$, $\beta$ on $[0.05,4]$ and $\vec h_\Psi$ random with magnitude on $[0.2,2]$, the state matches $-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$ to $1.5\times10^{-15}$.
 
 So the Curie constant is set by the vector part and by nothing else. An overall shift of the energy scale is invisible, which is the framework's version of the elementary fact that only differences of energy enter a Gibbs state. The statement is worth making because the corpus writes the Hamiltonian as a full element, and a reader might expect $h_t$ to appear in the thermodynamics. It does not.
 

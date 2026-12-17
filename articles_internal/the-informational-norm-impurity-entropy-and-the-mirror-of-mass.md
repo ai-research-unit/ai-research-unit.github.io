@@ -23,13 +23,13 @@
 **An element of $\mathbb{B}_{\Psi}$ is Hermitian: its scalar part is real and its vector part is purely imaginary.** Write
 
 $$
-\tilde Q_\Psi=h_t\,e_t+i\vec h_\Psi,\qquad h_t\in\mathbb{R},\ \vec h_\Psi\in\mathbb{R}^{3},
+\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi,\qquad h_t\in\mathbb{R},\ \vec h_\Psi\in\mathbb{R}^{3},
 $$
 
 with the factor $i$ on the vector part in the Hermitian basis. The quaternionic norm is then
 
 $$
-N(\tilde Q_\Psi)=\langle\tilde Q_\Psi\rangle_{\natural}=h_t^{2}-\lvert\vec h_\Psi\rvert^{2}=h_t^{2}-h_x'{}^{2}-h_y'{}^{2}-h_z'{}^{2}.
+N(\tilde H_\Psi)=\langle\tilde H_\Psi\rangle_{\natural}=h_t^{2}-\lvert\vec h_\Psi\rvert^{2}=h_t^{2}-h_x'{}^{2}-h_y'{}^{2}-h_z'{}^{2}.
 $$
 
 **One plus and three minus.** The scalar coefficient is real, so its square is positive. Each vector coefficient carries the one $i$, so its square is negative. That count is the inertia $(1,3)$, and written as one integer it is the excess $\sigma=1-3=-2$. On the material sector the count is $(3,1)$ and $\sigma=3-1=+2$, so the sign of $\sigma$ is the sector label. Neither number is a property of the metric, and neither is written on it.
@@ -266,7 +266,7 @@ A maximally entangled pair gives $N=\tfrac14$ and $\mathcal{C}=1$; a product sta
 
 **The third reading is the boundary.** $N=0$ is exactly the pure states, which are the idempotents, which are the zero divisors, which are the null elements of the sector. The condition is written as a norm condition, $\{\langle\tilde Q\rangle_{\natural}=0\}$, and that set is the zero-divisor cone. The pure states form a two-sphere. **The same surface is the light cone on the material side and the set of pure states on the informational one**, and no third object is needed to explain either.
 
-**The fourth reading is thermal.** The Gibbs state of a Hamiltonian $\tilde H_\Psi=h_t e_t+i\vec h_\Psi$ is the state whose vector part is
+**The fourth reading is thermal.** The Gibbs state of a Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}=h_t e_t+i\vec h_\Psi$ is the state whose vector part is
 
 $$
 \vec s_\Psi=-\tanh\bigl(\beta\lvert\vec h_\Psi\rvert\bigr)\vec u_\Psi,\qquad \beta=\frac{1}{T},
@@ -515,12 +515,12 @@ which moves the state inward at every $p>0$ and freezes it at $p=0$. So the inwa
 
 ### The Path
 
-**The closed form is forced once the Gibbs dictionary is granted.** Take $\tilde H_\Psi=h_te_t+i\vec h_\Psi$ and write $x=\beta\lvert\vec h_\Psi\rvert$. The matrix image has eigenvalues $h_t\pm\lvert\vec h_\Psi\rvert$, so
+**The closed form is forced once the Gibbs dictionary is granted.** Take $\tilde H_{\Psi,\mathrm{ham}}=h_te_t+i\vec h_\Psi$ and write $x=\beta\lvert\vec h_\Psi\rvert$. The matrix image has eigenvalues $h_t\pm\lvert\vec h_\Psi\rvert$, so
 
 $$
-\tilde{Ϛ}_{\Psi,\beta}=\frac{e^{-\beta\tilde H_\Psi}}{\mathrm{tr}\,e^{-\beta\tilde H_\Psi}}
+\tilde{Ϛ}_{\Psi,\beta}=\frac{e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}}{\mathrm{tr}\,e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}}
 =\tfrac12\bigl(e_t-i\tanh x\,\vec u_\Psi\bigr),\qquad
-\mathrm{tr}\,e^{-\beta\tilde H_\Psi}=2e^{-\beta h_t}\cosh x .
+\mathrm{tr}\,e^{-\beta\tilde H_{\Psi,\mathrm{ham}}}=2e^{-\beta h_t}\cosh x .
 $$
 
 **The scalar part of the Hamiltonian drops out of the state.** $h_t$ enters the trace and cancels in $\tilde{Ϛ}_{\Psi,\beta}$: an offset in energy is invisible to the state, and therefore to the impurity. Two Hamiltonians that differ by a central term have the same Gibbs path.
@@ -849,7 +849,7 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 | $\mathcal H(\tilde Q)=\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ | the Hermitian form on the real coefficients; positive definite, inertia $(4,0)$; carries the probability |
 | $\mathrm{Sc}\,\tilde Q$ | the scalar part of an element; the element-level reading where an array would be read in a trace |
 | $2\,\mathrm{Sc}\,\tilde Q$ | the normalisation; equal to the matrix trace of $\mathsf M_2(\tilde Q)$, the factor two being the dimension of the image |
-| $\tilde Q_\Psi=h_t e_t+i\vec h_\Psi$ | a Hermitian element of $\mathbb{B}_{\Psi}$; $h_t$ and $\vec h_\Psi$ real |
+| $\tilde H_\Psi=h_t e_t+i\vec h_\Psi$ | a Hermitian element of $\mathbb{B}_{\Psi}$; $h_t$ and $\vec h_\Psi$ real |
 | $N=h_t^{2}-\lvert\vec h_\Psi\rvert^{2}$ | the norm on the informational sector; real, inertia $(1,3)$, excess $-2$ |
 | $\tilde P_\Phi=iE\,e_t+\vec p$ | the four-momentum of the material sector |
 | $-E^{2}+\lvert\vec p\rvert^{2}$ | the norm there; real, inertia $(3,1)$, excess $+2$ |

@@ -303,7 +303,7 @@ The trace of the $2\times2$ image is $2\,\mathrm{Sc}\tilde Q=2Q_t$, and the fact
 | $\varrho\,e^{i\theta_{\mathrm{pha}}},\Theta,\vec U,B$ | The Hamilton data of the complete polar decomposition; $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$, $\Theta=-i\theta_{\mathrm{rap}}$, $\vec U=\vec u_p$, $B=\lvert\vec p\rvert$ for a four-momentum |
 | $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{rap},w}$ | The kinematic rapidity and the word parameter, $\theta_{\mathrm{rap},w}=2\theta_{\mathrm{rap}}$ for a four-vector |
 | $\tilde U_{\Psi,\mathrm b}$, $\mathcal B_{\Psi}$ | The frame rotor and the four-vector factor $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$ |
-| $p=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde Q_\Psi)/2\,\mathrm{Sc}\tilde{Ϛ}_{\Psi}$ | The Born weight, a ratio in which the factor two cancels |
+| $p=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)/2\,\mathrm{Sc}\tilde{Ϛ}_{\Psi}$ | The Born weight, a ratio in which the factor two cancels |
 
 ## Further Reading
 

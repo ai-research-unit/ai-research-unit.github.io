@@ -31,7 +31,7 @@ $$
 \tilde{Q}_2=\frac{a-a^\dagger}{i\sqrt2},
 $$
 
-are Hermitian, and $[\tilde{Q}_1,\tilde{Q}_2]=i e_t$. The energy is $\tilde H_\Psi=\omega(a^\dagger a+\tfrac12)$; the (shifted) number operator $a^\dagger a+\tfrac12$ counts the excitations. The quadratic combinations
+are Hermitian, and $[\tilde{Q}_1,\tilde{Q}_2]=i e_t$. The energy is $\tilde H_{\Psi,\mathrm{ham}}=\omega(a^\dagger a+\tfrac12)$; the (shifted) number operator $a^\dagger a+\tfrac12$ counts the excitations. The quadratic combinations
 
 $$
 \tilde{Q}_{\mathrm{osc},1}=\tfrac12(\tilde{Q}_1^2-\tilde{Q}_2^2),\qquad
@@ -175,7 +175,7 @@ so the phase rotates the $\mathbb{B}_{\Psi}$ quadrature $\tilde{Q}_1$ into the $
 
 The connection to the dynamics is direct. The parent article's evolution $\tilde Q(r'_t)=\exp(-i\theta_{\mathrm{evo}})(\cos(|\vec h_\Psi|4\pi^{2} r'_{t})e_t+\sin(|\vec h_\Psi|4\pi^{2} r'_{t})\vec u_\Psi)$ carries the trace part $h_t$ of the Hamiltonian only as a central phase that cancels from the conjugation. For the truncated oscillator that trace part is $f_{\mathrm{frq}}$, twice the zero-point energy $\tfrac12f_{\mathrm{frq}}$; that the zero-point energy is unobservable and that the trace part of the Hamiltonian is a central scalar are the same statement, with the pairing formula making "trace part" literal.
 
-The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
+The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_{\Psi,\mathrm{ham}}$ times the interval: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 
 ## Squeezing Is a Boost
 

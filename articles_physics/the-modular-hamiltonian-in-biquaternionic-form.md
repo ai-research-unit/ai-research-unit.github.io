@@ -17,11 +17,11 @@ $$
 \qquad
 \frac{d}{dr'_t}\sigma_{r'_{t}}(\tilde Q_3)\Big|_{r'_t=0}=-i[\tilde H_{\Psi,\mathrm{modular}},\tilde Q_3],
 $$
-and the KMS state of *The KMS Condition and the Biquaternion Framework* is the **thermal state of $\tilde H_{\Psi,\mathrm{modular}}$**: the state is Gibbs with respect to the modular Hamiltonian. This is the content of the Takesaki–Winnink theorem, quoted by the modular-theory parent and used here unchanged. The modular Hamiltonian is therefore to the modular flow what the Hamiltonian is to ordinary time evolution, and the two roles can be separated: the physical Hamiltonian $\tilde H_\Psi$ is what appears in the Gibbs weight, while $\tilde H_{\Psi,\mathrm{modular}}$ is the shifted and rescaled operator whose flow the state is KMS with respect to, $\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_\Psi+(\log Z)e_t$ for a Gibbs state.
+and the KMS state of *The KMS Condition and the Biquaternion Framework* is the **thermal state of $\tilde H_{\Psi,\mathrm{modular}}$**: the state is Gibbs with respect to the modular Hamiltonian. This is the content of the Takesaki–Winnink theorem, quoted by the modular-theory parent and used here unchanged. The modular Hamiltonian is therefore to the modular flow what the Hamiltonian is to ordinary time evolution, and the two roles can be separated: the physical Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}$ is what appears in the Gibbs weight, while $\tilde H_{\Psi,\mathrm{modular}}$ is the shifted and rescaled operator whose flow the state is KMS with respect to, $\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t$ for a Gibbs state.
 
 Throughout, $\theta_{\mathrm{evo}}:=r'_t$ is the elapsed coordinate time, a real number: the generator $\tilde H_{\Psi,\mathrm{modular}}$ is Hermitian, its eigenvalues are real, and the flow it generates is $\exp(-i\theta_{\mathrm{evo}}\tilde H_{\Psi,\mathrm{modular}})$, a unitary whose exponent is $i$ times a real spectrum.
 
-The article is deliberately narrow. It is the companion of one theorem and three article parents: the modular-theory article supplies $S$, $\mathcal{M}_{\mathrm{mod}}$ and the flow; the KMS article supplies the boundary relation whose generator $\tilde H_{\Psi,\mathrm{modular}}$ is; the partition-function article supplies the Gibbs form that ties $\tilde H_{\Psi,\mathrm{modular}}$ to $\tilde H_\Psi$. This article does three things the parents do not. It defines $\tilde H_{\Psi,\mathrm{modular}}$ from $\mathcal{M}_{\mathrm{mod}}$ and checks the two hypotheses on which that definition rests — the cyclic-and-separating hypothesis, inherited from the construction of $\mathcal{M}_{\mathrm{mod}}$, and the **strict positivity** of $\mathcal{M}_{\mathrm{mod}}$, without which $-\log\mathcal{M}_{\mathrm{mod}}$ does not exist. It fixes the **sign convention** in $\mathcal{M}_{\mathrm{mod}}=\exp(-\tilde H_{\Psi,\mathrm{modular}})$ and holds it, because the sign of $\tilde H_{\Psi,\mathrm{modular}}$ is the standard error in this subject and the opposite convention reverses which flow is KMS. And it isolates the structural question that the finite-dimensional model cannot settle: whether $\tilde H_{\Psi,\mathrm{modular}}$ is a **local** operator, which it is not in general, the exceptional cases being exactly the ones in which the modular flow is a geometric symmetry flow (Bisognano–Wichmann).
+The article is deliberately narrow. It is the companion of one theorem and three article parents: the modular-theory article supplies $S$, $\mathcal{M}_{\mathrm{mod}}$ and the flow; the KMS article supplies the boundary relation whose generator $\tilde H_{\Psi,\mathrm{modular}}$ is; the partition-function article supplies the Gibbs form that ties $\tilde H_{\Psi,\mathrm{modular}}$ to $\tilde H_{\Psi,\mathrm{ham}}$. This article does three things the parents do not. It defines $\tilde H_{\Psi,\mathrm{modular}}$ from $\mathcal{M}_{\mathrm{mod}}$ and checks the two hypotheses on which that definition rests — the cyclic-and-separating hypothesis, inherited from the construction of $\mathcal{M}_{\mathrm{mod}}$, and the **strict positivity** of $\mathcal{M}_{\mathrm{mod}}$, without which $-\log\mathcal{M}_{\mathrm{mod}}$ does not exist. It fixes the **sign convention** in $\mathcal{M}_{\mathrm{mod}}=\exp(-\tilde H_{\Psi,\mathrm{modular}})$ and holds it, because the sign of $\tilde H_{\Psi,\mathrm{modular}}$ is the standard error in this subject and the opposite convention reverses which flow is KMS. And it isolates the structural question that the finite-dimensional model cannot settle: whether $\tilde H_{\Psi,\mathrm{modular}}$ is a **local** operator, which it is not in general, the exceptional cases being exactly the ones in which the modular flow is a geometric symmetry flow (Bisognano–Wichmann).
 
 Three features organize what follows.
 
@@ -90,11 +90,11 @@ $$
 $$
 so the state is the Gibbs state of $\tilde H_{\Psi,\mathrm{modular}}$ at unit temperature. The physical Hamiltonian is recovered by rescaling: for a Gibbs state at inverse temperature $\beta$,
 $$
-\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_\Psi+(\log Z)e_t,
+\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t,
 \qquad
 Z=2\,\mathrm{Sc}\big(\exp(-\beta H)\big),
 $$
-so $\tilde H_{\Psi,\mathrm{modular}}$ differs from $\beta\tilde H_\Psi$ by the additive scalar $\log Z$ that normalizes the state. The modular Hamiltonian is thus not the physical Hamiltonian; it is the operator whose unit-temperature Gibbs state is the given state, and the normalization $\log Z$ — hence the free energy $F=-\beta^{-1}\log Z$ — is carried by its scalar part.
+so $\tilde H_{\Psi,\mathrm{modular}}$ differs from $\beta\tilde H_{\Psi,\mathrm{ham}}$ by the additive scalar $\log Z$ that normalizes the state. The modular Hamiltonian is thus not the physical Hamiltonian; it is the operator whose unit-temperature Gibbs state is the given state, and the normalization $\log Z$ — hence the free energy $F=-\beta^{-1}\log Z$ — is carried by its scalar part.
 
 ## The Modular Hamiltonian in the Biquaternion Algebra
 
@@ -237,19 +237,19 @@ chosen — in the parent, and independently of the derivation here — to lie ne
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-The second state is the single-mode thermal state of the partition-function article, $\tilde H_\Psi=\omega\tilde\Pi_{\mathrm{id},-}$ with $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})$, $\omega=0.9$, $\beta=1.2$ — the axis being the mode's own, the particular spatial direction the thermal state is prepared on, with $\vec u_{\mathrm r}=\vec e_z$ the worked example. Its modular Hamiltonian is
+The second state is the single-mode thermal state of the partition-function article, $\tilde H_{\Psi,\mathrm{ham}}=\omega\tilde\Pi_{\mathrm{id},-}$ with $\tilde\Pi_{\mathrm{id},-}=\tfrac12(e_t-i\vec u_{\mathrm r})$, $\omega=0.9$, $\beta=1.2$ — the axis being the mode's own, the particular spatial direction the thermal state is prepared on, with $\vec u_{\mathrm r}=\vec e_z$ the worked example. Its modular Hamiltonian is
 $$
-\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_\Psi+(\log Z)e_t,
+\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t,
 \qquad
 Z=1+\exp(-\beta\omega)=1.339596,
 \qquad
 \log Z=0.292368,
 $$
-reproducing the parents' $Z$ and $K$; more generally, for a Gibbs state with $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ at inverse temperature $\beta$, the same identity $\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_\Psi+(\log Z)e_t$ was checked on the independent data $h_t=0.7$, $\vec h_\Psi=(0.3,-0.5,0.8)$, $\beta=1.2$, where
+reproducing the parents' $Z$ and $K$; more generally, for a Gibbs state with $\tilde H_{\Psi,\mathrm{ham}}=h_t\,e_t+i\vec h_\Psi$ at inverse temperature $\beta$, the same identity $\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t$ was checked on the independent data $h_t=0.7$, $\vec h_\Psi=(0.3,-0.5,0.8)$, $\beta=1.2$, where
 $$
 Z=2\exp(-\beta h_t)\cosh(\beta|\vec h_\Psi|)=1.547753
 $$
-and $\tilde H_{\Psi,\mathrm{modular}}-(\beta\tilde H_\Psi+(\log Z)e_t)$ vanishes to $4\times10^{-39}$.
+and $\tilde H_{\Psi,\mathrm{modular}}-(\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t)$ vanishes to $4\times10^{-39}$.
 
 **The failure when positivity is dropped.** If $\tilde{Ϛ}_{\Psi}$ is not positive definite — say $\tilde{Ϛ}_{\Psi}=\mathrm{diag}(1,0)$ — then $\Omega=e_t$ is not separating: there is a nonzero $\tilde Q_3$ with $\langle\tilde Q_3,\tilde Q_3\rangle_{\tilde{Ϛ}_{\Psi}}=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde Q_3^{*}\tilde Q_3)=0$, hence $\tilde Q_3\Omega=0$, and the Tomita rule $\tilde Q_3\Omega\mapsto\tilde Q_3^{*}\Omega$ is not single-valued. Equivalently, $\mathcal{M}_{\mathrm{mod}}=S^*S$ has a kernel and is not invertible, so $-\log\mathcal{M}_{\mathrm{mod}}$ diverges along that direction and **no modular Hamiltonian exists**; the GNS inner product is degenerate and the closed form $\mathcal{M}_{\mathrm{mod}}(\tilde Q_3)=e^{-\tilde H_{\Psi,\mathrm{modular}}}\tilde Q_3\,e^{\tilde H_{\Psi,\mathrm{modular}}}$ is not even available. This is the same failure the modular-theory parent exhibits for the non-separating vector $\Omega=\vec e_x$, seen from the positivity side: the state assigns zero expectation to the nonzero positive element $E_{22}$, and the logarithm has nothing to say about it. The hypothesis carried by $\tilde H_{\Psi,\mathrm{modular}}$ is exactly the hypothesis carried by $\mathcal{M}_{\mathrm{mod}}$.
 
@@ -276,7 +276,7 @@ $$
 $$
 No matrix diagonalization is needed to evaluate the state; the doubled scalar part of a biquaternion product is the whole computation.
 
-Second, the physical Gibbs form follows by the shift $\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_\Psi+(\log Z)e_t$. With $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$,
+Second, the physical Gibbs form follows by the shift $\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t$. With $\tilde H_{\Psi,\mathrm{ham}}=h_t\,e_t+i\vec h_\Psi$,
 $$
 Z=2\,\mathrm{Sc}\big(\exp(-\beta H)\big)
 =2\exp(-\beta h_t)\cosh(\beta|\vec h_\Psi|),
@@ -444,7 +444,7 @@ The one structural question the finite-dimensional model cannot settle is locali
 | $\eta_{\pm}=\tfrac12(1\pm\lvert\vec s_{\Psi}\rvert)$ | Eigenvalues of $\tilde{Ϛ}_{\Psi}$ |
 | $a_0=-\tfrac12\log\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}$ | Scalar part of $\tilde H_{\Psi,\mathrm{modular}}$ |
 | $\vec a=-\tfrac12\log(\eta_{+}/\eta_{-})\vec u_s$ | Vector part of $\tilde H_{\Psi,\mathrm{modular}}$ |
-| $\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_\Psi+(\log Z)e_t$ | Gibbs-state modular Hamiltonian |
+| $\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t$ | Gibbs-state modular Hamiltonian |
 | $G_1=i\vec e_x\in\mathbb{B}_{\Psi}$ | Boost generator ($=K_1$ in the Lorentz-group companion) |
 | $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rap}})=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec e_x$ | Boost rotor (Hermitian, unit norm) |
 | $\tilde H_{\Psi,\mathrm{modular},W}=2\pi G_1$ | Wedge modular Hamiltonian (Bisognano–Wichmann) |
@@ -456,7 +456,7 @@ The one structural question the finite-dimensional model cannot settle is locali
 
 - Companion article [The Hermitian Tomita–Takesaki Theory under the Biquaternion Framework](the-hermitian-tomita-takesaki-theory-under-the-biquaternion-framework.html), for the construction of $S$, $\mathcal{M}_{\mathrm{mod}}$ and $J$, the modular flow, and the type classification.
 - Companion article [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html), for the KMS boundary relation, the imaginary-time strip, and the thermal interpretation of $\tilde H_{\Psi,\mathrm{modular}}$.
-- Companion article [The Partition Function in Biquaternionic Form](the-partition-function-in-biquaternionic-form.html), for the Gibbs state, the thermal operator, and $\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_\Psi+(\log Z)e_t$.
+- Companion article [The Partition Function in Biquaternionic Form](the-partition-function-in-biquaternionic-form.html), for the Gibbs state, the thermal operator, and $\tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_{\Psi,\mathrm{ham}}+(\log Z)e_t$.
 - Companion article [The Unruh Effect in Biquaternionic Form](the-unruh-effect-in-biquaternionic-form.html), for the wedge, the Bisognano–Wichmann identification, and the temperature derived from the two-point function.
 - Companion article [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the Hermitian subspace, the pairing formula, and states as elements of $\mathbb{B}_{\Psi}$.
 - Companion article [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), for the amplitude as the square root of the state and the modular reading.

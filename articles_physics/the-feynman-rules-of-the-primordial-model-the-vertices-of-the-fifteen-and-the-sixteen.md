@@ -38,7 +38,7 @@ The quartet index runs over $(t,x,y,z)$, and the three spatial lines are $x,y,z$
 
 The generators are anti-Hermitian and traceless, and the arrays are read by columns. The printed matrices are the $G_{a}$ of [the construction article](construction-of-the-axf-matrices-of-the-fifteen-generators.html); a matrix unit $E_{\imath\jmath}$ has a $1$ in row $\imath$, column $\jmath$. The generators the rules are written in are Hermitian, $t_{a}=iG_{a}/\sqrt{2n_{a}}$ with $n_{a}=\operatorname{tr}(G_{a}^{\dagger}G_{a})$ equal to $2$ for the thirteen planes and diagonals and $12$ for the corner, the spatial diagonal $c_{3}=d_{2}-d_{3}$ being taken at its own norm $6$, so that $t_{a}^{\dagger}=t_{a}$ and $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$; [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html) fixes that passage once. The printed arrays carry the anti-Hermitian convention and the $i$ that makes them Hermitian is one step, the trace-norm rescaling the other, and a vertex read off a printed array without both is wrong by the product.
 
-The bookkeeping of the eight. The four Weyl fields of the quartet are $\xi_{i}$ with $i\in\{t,r,g,b\}$, the four of the conjugate quartet are $\bar\xi_{i}$, and each comes in two copies labelled by an index the model does not representative. Sixteen fields, thirty-two states, and the copy index is a degeneracy and not a charge.
+The bookkeeping of the eight. The four Weyl fields of the quartet are $\xi_{i}$ with $i\in\{t,r,g,b\}$, the four of the conjugate quartet are $\bar\xi_{i}$: eight Weyl fields, sixteen states, and no copy index. The copy index arrives with the doubling at the stage, where four doublets per weak factor make sixteen Weyl fields.
 
 ## The Lagrangian the Rules Come From
 
@@ -228,7 +228,7 @@ What the rules do not contain is the low-energy list, and it is short because th
 | $G_{a}$, $a=1\dots15$ | the printed anti-Hermitian arrays |
 | $t_{a}$ | the generator made Hermitian and rescaled, $t_{a}=iG_{a}/\sqrt{2\operatorname{tr}(G_{a}^{\dagger}G_{a})}$, so $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ |
 | $A_{a,\imath}$ | the fifteen connections |
-| $\xi_{i}$, $\bar\xi_{i}$ | the quartet and conjugate-quartet Weyl fields, two copies each |
+| $\xi_{i}$, $\bar\xi_{i}$ | the quartet and conjugate-quartet Weyl fields, four each |
 | $Ξ$ | the Hermitian $4\times4$ scalar, sixteen real components |
 | $D=\operatorname{diag}(-3,1,1,1)$ | the condensate direction |
 | $d_{2}$, $d_{3}$, $c_{2}$, $c_{3}$ | the two spatial diagonals and their orthogonal combinations |

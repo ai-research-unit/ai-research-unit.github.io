@@ -56,7 +56,7 @@ $$
 \boxed{\;T = -\frac{1}{2\,m}\tilde p^{\,2} =\frac{1}{2\,m}\tilde p\,\tilde p^{\natural} =\frac{p^{2}}{2\,m}e_t\;}.
 $$
 
-The explicit minus sign is not decoration. The quaternion square of a pure vector is **minus** its Euclidean square, so writing $\tilde p^{\,2}/(2m)$ without the sign would reverse the kinetic term, leaving a Hamiltonian unbounded below and no bound states at all. The sign is the same algebraic fact — $\vec e_{\imath}^2=-e_t$ — that gives the biquaternion norm $\langle\tilde H_\Psi\rangle_{\natural}=h_t^2-|\vec h_\Psi|^2$ on $\mathbb{B}_{\Psi}$ its Lorentzian sign pattern; for the momentum, whose scalar part is zero, the biquaternion norm is $-\sum_{\imath\in\{x,y,z\}} h_{\imath}^2\,e_t$, the negative of the Euclidean square. The kinetic operator is, up to the factor $1/2m$, the biquaternion norm of the momentum.
+The explicit minus sign is not decoration. The quaternion square of a pure vector is **minus** its Euclidean square, so writing $\tilde p^{\,2}/(2m)$ without the sign would reverse the kinetic term, leaving a Hamiltonian unbounded below and no bound states at all. The sign is the same algebraic fact — $\vec e_{\imath}^2=-e_t$ — that gives the biquaternion norm $\langle\tilde H_{\Psi,\mathrm{ham}}\rangle_{\natural}=h_t^2-|\vec h_\Psi|^2$ on $\mathbb{B}_{\Psi}$ its Lorentzian sign pattern; for the momentum, whose scalar part is zero, the biquaternion norm is $-\sum_{\imath\in\{x,y,z\}} h_{\imath}^2\,e_t$, the negative of the Euclidean square. The kinetic operator is, up to the factor $1/2m$, the biquaternion norm of the momentum.
 
 ### The potential
 
@@ -78,7 +78,7 @@ $$
 = h_t\,e_t, \qquad h_t = -\frac{1}{8\pi^{2}m}\Delta_\Phi-\frac{\kappa}{r}\;}.
 $$
 
-The Hamiltonian is Hermitian and lies in $\mathbb{B}_{\Psi}$, and its vector part is zero: $\vec h_\Psi=0$ in the general form $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$. It is therefore **central**, commuting with every element of $\mathbb{B}$, and in particular with the spin operators and with $i$.
+The Hamiltonian is Hermitian and lies in $\mathbb{B}_{\Psi}$, and its vector part is zero: $\vec h_\Psi=0$ in the general form $\tilde H_{\Psi,\mathrm{ham}}=h_t\,e_t+i\vec h_\Psi$. It is therefore **central**, commuting with every element of $\mathbb{B}$, and in particular with the spin operators and with $i$.
 
 The generator of the Schrödinger equation is
 
@@ -409,7 +409,7 @@ The framework's contribution is therefore structural, not spectral. It identifie
 | $\tilde S_{\Psi,\mathrm{tot},k}=L_{\mathrm{orb},k}+\tilde S_{\Psi,k}$ | Total angular momentum (needed only relativistically) |
 | $\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}^2$ | State module of spinors $\tilde{Ξ}$ |
 | $\tilde\Pi_{\mathrm{id}}(\pm\vec u)=\tfrac12(e_t\pm i\vec u)$ | Spin eigenstates (idempotents) |
-| $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*})=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi)=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde Q_\Psi^{*})$ | Scalar-part reading at normalisation (Born rule) |
+| $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi)=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$ | Scalar-part reading at normalisation (Born rule) |
 | $E_n=-\frac{m\,\kappa^{2}}{2\,\frac{1}{4\pi^{2}}\,n^{2}}$ | Bound-state spectrum, $n=n_r+l+1$ |
 
 ## Further Reading

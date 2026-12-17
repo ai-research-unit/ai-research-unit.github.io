@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The group is one group, the coupling is one coupling, and the rules follow from three lines — the fifteen are the generators of $\mathfrak{su}(4)$, the sixteen are two quartets and two antiquartets of Weyl fields, one covariant derivative couples them — and everything in the rules is transcription plus one integer rotation and one rescaling, the rescaling being the only place a convention can go wrong.
+**Claim.** The group is one group, the coupling is one coupling, and the rules follow from three lines — the fifteen are the generators of $\mathfrak{su}(4)$, the eight are a quartet and an antiquartet of Weyl fields, one covariant derivative couples them — and everything in the rules is transcription plus one integer rotation and one rescaling, the rescaling being the only place a convention can go wrong.
 
 ## The Load-Bearing Ideas
 
@@ -62,14 +62,14 @@ No $W$, no $Z$, no photon: the model has one unbroken $\mathrm{U}(1)$ and, below
 ## Five-Sentence Summary
 
 1. One group, one coupling, one covariant derivative: the rules are transcription plus one integer rotation and one rescaling, with $60$ nonzero fermion–connection entries per half and $120$ in all.
-2. Every propagator is massless — fifteen connections, fifteen ghosts, sixteen fermions, sixteen real scalars — and the degeneracy is exact because there is no mass matrix to rotate.
+2. Every propagator is massless — fifteen connections, fifteen ghosts, eight fermions, sixteen real scalars — and the degeneracy is exact because there is no mass matrix to rotate.
 3. The leptoquark couples lepton to quark with $B-L=-4/3$ from $[iD,E_{ta}]=-4iE_{ta}$, and the corner's diagonal entries $-3,1,1,1$ make it the direction a condensate can sit on.
 4. The three-connection vertex is $g_4f_{abc}$ times the standard momentum structure, running over $29$ triples in the orthonormal basis out of $80$ nonzero brackets among $105$ pairs, and the grading $[iD,A_{ta}]=-4iS_{ta}$ is why the sextet is heavy for one reason.
 5. The rules contain no $W$, $Z$ or photon, no fermion masses, no mixing and no value of $g_4$; they are tree-level transcriptions in which a convention error would be invisible.
 
 ## One-Sentence Version
 
-Fifteen generators, sixteen massless Weyl fields and one symbolic $g_4$ give $120$ fermion–connection entries, all-massless propagators, $29$ three-connection triples and one fixing parameter — a transcription whose only real danger is the rescaling.
+Fifteen generators, eight massless Weyl fields and one symbolic $g_4$ give $120$ fermion–connection entries, all-massless propagators, $29$ three-connection triples and one fixing parameter — a transcription whose only real danger is the rescaling.
 
 ## What This Simplification Omits
 

@@ -346,7 +346,7 @@ Each level is degenerate with multiplicity $N_{\mathrm{scl},\xi}=AB/Ξ_0$, the n
 | $Ξ_0=h/\lvert q\rvert$ | Magnetic flux quantum |
 | $N_{\mathrm{scl},\xi}=AB/Ξ_0$ | Landau-level degeneracy |
 | $\digamma_{\mathrm{fil}}=N_e/N_{\mathrm{scl},\xi}$ | Filling factor |
-| $2\,\mathrm{S}(\tilde H_\Psi)$ | Reduction convention |
+| $2\,\mathrm{S}(\tilde H_{\Psi,\mathrm{ham}})$ | Reduction convention |
 
 ## Further Reading
 

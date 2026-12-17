@@ -165,7 +165,7 @@ An exponent may be a sum of such angles, a difference, or a fixed multiple. What
 | $\theta_{\mathrm{cen}}$ | the central phase, $\lambda=\exp(i\theta_{\mathrm{cen}})$ | $\lambda$ has modulus one and the angle is its argument |
 | $\theta_{\mathrm{pwp}}$ | $2\pi\left(\vec\nu_\Phi\cdot\vec r-\nu_t^{\prime}r'_t\right)$ or its negative, $2\pi p\cdot x$, $2\pi\left(\nu_t^{\prime}x_0-\vec\nu_\Phi\cdot\vec r\right)$, $2\pi\nu_t^{\prime}(r-r'_t)$, $\mathrm{Sc}(\tilde P_{\Phi}\tilde R_\Phi^{\natural})2\pi$ | $\omega$, $\vec\nu_\Phi$, $p$ and $x$ are real |
 | $\theta_{\mathrm{act}}$ | $2\pi \mathrm{Re}\,S$, with $\kappa_{\mathrm{act}}=-2\pi \mathrm{Im}\,S$ beside it | the real part is taken before dividing |
-| $\theta_{\mathrm{evo}}$ | the flow parameter, $\theta_{\mathrm{evo}}\,2\pi \tilde H_\Psi$ | the generator is Hermitian |
+| $\theta_{\mathrm{evo}}$ | the flow parameter, $\theta_{\mathrm{evo}}\,2\pi \tilde H_{\Psi,\mathrm{ham}}$ | the generator is Hermitian |
 | $\theta_{\mathrm{cph}}$ | $Ϙ\,2\pi \Gamma$, the representative function | the charge and the representative function are real |
 | $\theta_{\mathrm{pwt}}$ | $\omega r'_t$ | a monochromatic frequency is real |
 | $\theta_{\mathrm{dua}}$ | the duality angle, $\vec N\mapsto\exp(-i\theta_{\mathrm{dua}})\vec N$ | $\vec E+i\,\vec B$ is complex and the angle is its argument |
@@ -268,7 +268,7 @@ A new symbol takes a three-letter abbreviation of the quantity and is added to t
 
 ### What the register does not cover
 
-The fourteen articles of this file keep a generator in the exponent: $\tilde H_\Psi$, $\tilde H_{\mathrm{modular}}$, $\tilde S_{\Psi}$, $H$, $\sigma_i$, $\tilde\Pi_{\mathrm{id},-}$, $Q$ and the Moyal operator. A generator is not an angle, and no subscript replaces it. The register lists the angle beside the generator.
+The fourteen articles of this file keep a generator in the exponent: $\tilde H_{\Psi,\mathrm{ham}}$, $\tilde H_{\mathrm{modular}}$, $\tilde S_{\Psi}$, $H$, $\sigma_i$, $\tilde\Pi_{\mathrm{id},-}$, $Q$ and the Moyal operator. A generator is not an angle, and no subscript replaces it. The register lists the angle beside the generator.
 
 ## Part 4 — The Corpus in Numbers
 

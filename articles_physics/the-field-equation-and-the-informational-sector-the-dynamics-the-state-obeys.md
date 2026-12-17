@@ -27,7 +27,7 @@ equivalently the observables obey $i\hbar\dot{\hat A}=[\hat A,\hat H]$. The fiel
 
 **The chain.** Action $\to$ Euler–Lagrange equation $\to$ canonical Hamiltonian $\to$ promotion (commutator) $\to$ promoted Hamiltonian $\hat H$ $\to$ unitary flow of the state. The chain is the Generic Model's four declarations; the informational sector lives on the last two links.
 
-**The finite-dimensional form.** For a finite-dimensional factor the state evolves by $\tilde\rho\mapsto\tilde U\tilde\rho\tilde U^{*}$ with $\tilde U=e^{-it\tilde H_{\Psi}}$; the generator $\tilde H_{\Psi}$ is the promoted Hamiltonian. The informational quantities — entropy, relative entropy, mutual information — are computed on $\tilde\rho(t)$ and are conserved or monotone according to the channel; the unitary flow preserves the spectrum and hence the entropy.
+**The finite-dimensional form.** For a finite-dimensional factor the state evolves by $\tilde\rho\mapsto\tilde U\tilde\rho\tilde U^{*}$ with $\tilde U=e^{-it\tilde H_{\Psi,\mathrm{ham}}}$; the generator $\tilde H_{\Psi,\mathrm{ham}}$ is the promoted Hamiltonian. The informational quantities — entropy, relative entropy, mutual information — are computed on $\tilde\rho(t)$ and are conserved or monotone according to the channel; the unitary flow preserves the spectrum and hence the entropy.
 
 ## The Fluid Form and the Informational Sector
 
@@ -81,7 +81,7 @@ The equivalence is exact on any finite-dimensional factor and on a suitable doma
 
 ## The Finite-Dimensional Evolution
 
-**The Bloch picture.** Write the state on the qubit factor as $\tilde\rho=\tfrac12(e_t+i\vec s\cdot\vec e)$. For a Hamiltonian $\tilde H_\Psi=\tfrac12(h_0 e_t+\vec h\cdot\vec e)$ the von Neumann equation is equivalent to
+**The Bloch picture.** Write the state on the qubit factor as $\tilde\rho=\tfrac12(e_t+i\vec s\cdot\vec e)$. For a Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}=\tfrac12(h_0 e_t+\vec h\cdot\vec e)$ the von Neumann equation is equivalent to
 
 $$
 \dot{\vec s}=\frac{1}{\hbar}\,\vec h\times\vec s.
@@ -89,7 +89,7 @@ $$
 
 The Bloch vector precesses about the Hamiltonian axis $\vec h$ at angular frequency $\lvert\vec h\rvert/\hbar$, with $\lvert\vec s\rvert$ and the entropy constant. The equation is linear in $\vec s$ and is the exact finite-dimensional shadow of the unitary flow.
 
-**What the field equation fixes here.** The operator $\tilde H_\Psi$: its axis, its gap and its zero of energy. Two Hamiltonians with the same spectrum and different axes give different rotations of the same state; the state's initial $\vec s$ is not fixed by the Hamiltonian.
+**What the field equation fixes here.** The operator $\tilde H_{\Psi,\mathrm{ham}}$: its axis, its gap and its zero of energy. Two Hamiltonians with the same spectrum and different axes give different rotations of the same state; the state's initial $\vec s$ is not fixed by the Hamiltonian.
 
 **What the state fixes.** The initial vector $\vec s(0)$ and therefore the orbit. The field equation supplies the generator; the state supplies the point on which the generator acts. The entropy is a function of $\lvert\vec s\rvert$, so it is a constant of the flow and is not determined by the generator's spectrum alone.
 
@@ -175,7 +175,7 @@ The unitary congruence preserves the eigenvalues of the state and therefore its 
 | $\delta S/\delta\Phi=0$ | field equation |
 | $\hat H$ | promoted Hamiltonian |
 | $\tilde\rho(t)$ | state, von Neumann evolution |
-| $\tilde H_{\Psi}$ | finite-dimensional Hamiltonian |
+| $\tilde H_{\Psi,\mathrm{ham}}$ | finite-dimensional Hamiltonian |
 
 ## Further Reading
 

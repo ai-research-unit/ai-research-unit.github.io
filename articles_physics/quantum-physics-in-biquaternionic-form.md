@@ -22,7 +22,7 @@ A reader who knows the standard formalism does not need a new physics in order t
 | usual formulation | biquaternion formulation | what moves in the translation |
 | --- | --- | --- |
 | state $\rho\in M_2(\mathbb{C})$, $\rho\ge0$, $\mathrm{Tr}\,\rho=1$ | state $\tilde{Ϛ}_\Psi\in\mathbb{B}_{\Psi}$, positive, $2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi=1$ | the object is an element; the matrix is a display of it |
-| observable $A=A^{\dagger}$ | observable $\tilde Q_\Psi\in\mathbb{B}_{\Psi}$ | states and observables share one subspace |
+| observable $A=A^{\dagger}$ | observable $\tilde H_\Psi\in\mathbb{B}_{\Psi}$ | states and observables share one subspace |
 | adjoint $A^{\dagger}$ | star $\tilde Q^{*}$ | the conjugation of the algebra |
 | the $i$ of the Schrödinger equation | the scalar imaginary $i$, in the centre | unchanged; it is not a quaternion unit |
 | Pauli matrices $\sigma_x,\sigma_y,\sigma_z$ | vector units, $\vec e_{\imath}\mapsto-i\sigma_{\imath}$ | the spin directions become elements, not matrices |
@@ -30,7 +30,7 @@ A reader who knows the standard formalism does not need a new physics in order t
 | $\det$ | the biquaternion norm $\langle\cdot\rangle_{\natural}$ | the product with the reversion |
 | $U\rho U^{\dagger}$ with $UU^{\dagger}=I$ | $\tilde Q\tilde{Ϛ}_\Psi\tilde Q^{*}$ with $\tilde Q\tilde Q^{*}=e_t$ | on this group the congruence is a similarity |
 | spinor column $\varpi_{\mathrm{twz}}\in S\cong\mathbb{C}^2$, with its index | a basis vector of the module $S$ | the column is a choice of representative |
-| $\varpi_{\mathrm{twz}}^{\dagger}A\,\varpi_{\mathrm{twz}}=\mathrm{Tr}(\rho A)$ | $\dfrac{\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde Q_\Psi^{*})}{\mathrm{Sc}(\tilde{Ϛ}_\Psi)}$ | the Born weight is a ratio of scalar parts |
+| $\varpi_{\mathrm{twz}}^{\dagger}A\,\varpi_{\mathrm{twz}}=\mathrm{Tr}(\rho A)$ | $\dfrac{\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde H_\Psi^{*})}{\mathrm{Sc}(\tilde{Ϛ}_\Psi)}$ | the Born weight is a ratio of scalar parts |
 
 **First, the matrix is a display and not the object.** The isomorphism $\mathbb{B}\cong M_2(\mathbb{C})$ is an isomorphism of algebras, so every formula of this article has a $2\times2$ form and is written in the biquaternion form because that is the form closed under the operations the framework uses. The consequence is that the column, the ket, the basis and the index of the standard formalism are features of the display; a state is not a two-component column but the element $\tfrac12(e_t+i\vec u)$, and the two amplitudes of the standard formalism are the two coefficients of that element in a basis of the module $S\cong\mathbb{C}^2$. When a standard formula carries a basis, the biquaternion form either does not carry it or carries it as a choice, and normalisations move with the choice: the $\tfrac12$ of an idempotent is where $\operatorname{diag}(1,0)$ becomes a statement about the algebra. The two invariants of the display translate as $\mathrm{Tr}\,\mathsf M_2(x)=2\,\mathrm{Sc}(x)$ and $\det\mathsf M_2(x)=\langle x\rangle_{\natural}$, which is where the factor $2$ of the table on the trace comes from.
 
@@ -48,20 +48,20 @@ The $i$ multiplying a Pauli matrix is the coefficient $i$ and stays a coefficien
 
 **What does not translate, and is imported.** The algebra supplies the states, the observables, the dynamics and the measurement rule for a fixed number of degrees of freedom, and that is the whole content of this article. Everything that needs a second quantisation — the bracket of fields and momenta, the anticommutator of fermions, the trace over Fock space and the measure of the functional integral — is imported from the standard theory and applied to the biquaternion objects; no section of this article derives it. A translation that seems to produce the bracket from the algebra has produced the standard postulate with biquaternion letters.
 
-**The test that a translated formula has closed.** Replace $\rho$ by $\tilde{Ϛ}_\Psi$, $A$ by $\tilde Q_\Psi$, $A^{\dagger}$ by ${}^{*}$, $U$ by $\tilde Q$ with $\tilde Q\tilde Q^{*}=e_t$, $\mathrm{Tr}$ by $2\,\mathrm{Sc}$, $\sigma_{\imath}$ by $i\vec e_{\imath}$; keep $i$; and replace each column by the element it represents. The result must be an element of $\mathbb{B}_{\Psi}$, and its kind fixes the test: a state formula returns a positive element of scalar part $\tfrac12$, an observable formula a Hermitian element of any scalar part, and a dynamics formula a $*$-unitary element, an idempotent or a generator, according to which of the three it is. A factor of $2$ left over is a trace read under the wrong name; a stray $\sqrt{-1}$ is a unit read as a coefficient; and a surviving matrix is a display mistaken for the object.
+**The test that a translated formula has closed.** Replace $\rho$ by $\tilde{Ϛ}_\Psi$, $A$ by $\tilde H_\Psi$, $A^{\dagger}$ by ${}^{*}$, $U$ by $\tilde Q$ with $\tilde Q\tilde Q^{*}=e_t$, $\mathrm{Tr}$ by $2\,\mathrm{Sc}$, $\sigma_{\imath}$ by $i\vec e_{\imath}$; keep $i$; and replace each column by the element it represents. The result must be an element of $\mathbb{B}_{\Psi}$, and its kind fixes the test: a state formula returns a positive element of scalar part $\tfrac12$, an observable formula a Hermitian element of any scalar part, and a dynamics formula a $*$-unitary element, an idempotent or a generator, according to which of the three it is. A factor of $2$ left over is a trace read under the wrong name; a stray $\sqrt{-1}$ is a unit read as a coefficient; and a surviving matrix is a display mistaken for the object.
 
 ## The Hermitian Subspace
 
-The general element of $\mathbb{B}_{\Psi}$ — the Hermitian part of the generic element, $\tilde Q_\Psi=\tfrac12(\tilde Q+\tilde Q^{*})$, and the general observable of this article — has the form
+The Hermitian part of the generic element is $\tilde Q_\Psi=\tfrac12(\tilde Q+\tilde Q^{*})$. The general observable of this article is the Hermitian element
 
 $$
-\tilde Q_\Psi = q_t\, e_t + i q'_x\, \vec e_x + i q'_y\, \vec e_y + i q'_z\, \vec e_z, \qquad q_t, q'_x, q'_y, q'_z \in \mathbb{R}.
+\tilde H_\Psi = h_t\, e_t + i h'_x\, \vec e_x + i h'_y\, \vec e_y + i h'_z\, \vec e_z, \qquad h_t, h'_x, h'_y, h'_z \in \mathbb{R}.
 $$
 
-The **real scalar part** is $q_t e_t$, and the **imaginary vector part** is $i(q'_x \vec e_x + q'_y \vec e_y + q'_z \vec e_z)$. In compact form,
+The **real scalar part** is $h_t e_t$, and the **imaginary vector part** is $i(h'_x \vec e_x + h'_y \vec e_y + h'_z \vec e_z)$. In compact form,
 
 $$
-\tilde Q_\Psi = q_t\, e_t + i\,\vec Q_\Psi, \qquad \vec Q_\Psi = (q'_x, q'_y, q'_z) \in \mathbb{R}^3.
+\tilde H_\Psi = h_t\, e_t + i\,\vec h_\Psi, \qquad \vec h_\Psi = (h'_x, h'_y, h'_z) \in \mathbb{R}^3.
 $$
 
 The subspace $\mathbb{B}_{\Psi}$ is a real vector space of dimension 4. Its elements are Hermitian (fixed under the Hermitian conjugation ${}^{*}$).
@@ -76,7 +76,7 @@ $$
 \langle\tilde Q_{\Psi,1},\tilde Q_{\Psi,2}\rangle_{*} = \mathrm{Sc}(\tilde Q_{\Psi,1}\tilde Q_{\Psi,2}^{*}) = q_{t,1} q_{t,2} + \vec Q_{\Psi,1}\cdot\vec Q_{\Psi,2},
 $$
 
-because $\tilde Q_{\Psi,2}^{*}=\tilde Q_{\Psi,2}$ on the sector. It is symmetric and positive definite, of inertia $(4,0)$: the Euclidean pairing on $\mathbb{R}^4$, the analogue of the Hilbert–Schmidt inner product, and the form the Born rule and the $*$-unitary evolution use. In the $2\times2$ image the same value appears multiplied by two. On the unit it gives $\langle e_t\rangle_{*}=1$, and the scalar part is the form against the unit, $\mathrm{Sc}(\tilde Q_\Psi)=\langle\tilde Q_\Psi,e_t\rangle_{*}$.
+because $\tilde Q_{\Psi,2}^{*}=\tilde Q_{\Psi,2}$ on the sector. It is symmetric and positive definite, of inertia $(4,0)$: the Euclidean pairing on $\mathbb{R}^4$, the analogue of the Hilbert–Schmidt inner product, and the form the Born rule and the $*$-unitary evolution use. In the $2\times2$ image the same value appears multiplied by two. On the unit it gives $\langle e_t\rangle_{*}=1$, and the scalar part is the form against the unit, $\mathrm{Sc}(\tilde H_\Psi)=\langle\tilde H_\Psi,e_t\rangle_{*}$.
 
 **The biquaternion norm.** The Lorentzian form on the sector has the biquaternion norm as its quadratic form,
 
@@ -172,56 +172,52 @@ This is a clean geometric characterization: states are the positive elements of 
 
 ### General Observables
 
-A **general observable** is a Hermitian element of $\mathbb{B}_{\Psi}$:
+A **general observable** is the Hermitian element $\tilde H_\Psi = h_t\, e_t + i\,\vec h_\Psi$, with $\vec h_\Psi = (h'_x, h'_y, h'_z) \in \mathbb{R}^3$.
+
+The **scalar part** $h_t e_t$ carries the number $\mathrm{Sc}(\tilde H_\Psi) = h_t$. The **imaginary vector part** $i\vec h_\Psi$ has zero scalar part.
+
+The **spectral decomposition** of $\tilde H_\Psi$ is
 
 $$
-\tilde Q_\Psi = q_t\, e_t + i\,\vec Q_\Psi, \qquad \vec Q_\Psi = (q'_x, q'_y, q'_z) \in \mathbb{R}^3.
-$$
-
-The **scalar part** $q_t e_t$ carries the number $\mathrm{Sc}(\tilde Q_\Psi) = q_t$. The **imaginary vector part** $i\vec Q_\Psi$ has zero scalar part.
-
-The **spectral decomposition** of $\tilde Q_\Psi$ is
-
-$$
-\tilde Q_\Psi = \eta_{+} \tilde\Pi_{\mathrm{id},+}(\vec u_\Psi) + \eta_{-} \tilde\Pi_{\mathrm{id},-}(\vec u_\Psi),
+\tilde H_\Psi = \eta_{+} \tilde\Pi_{\mathrm{id},+}(\vec u_\Psi) + \eta_{-} \tilde\Pi_{\mathrm{id},-}(\vec u_\Psi),
 $$
 
 with
 
 $$
-\vec u_\Psi = \frac{\vec Q_\Psi}{|\vec Q_\Psi|}, \qquad \eta_{\pm} = q_t \pm |\vec Q_\Psi|.
+\vec u_\Psi = \frac{\vec h_\Psi}{|\vec h_\Psi|}, \qquad \eta_{\pm} = h_t \pm |\vec h_\Psi|.
 $$
 
 The eigenvalues are $\eta_{\pm}$, and the eigenvectors are the idempotents $\tilde\Pi_{\mathrm{id},\pm}(\vec u_\Psi)$. So every Hermitian element of $\mathbb{B}_{\Psi}$ has a spectral decomposition in terms of idempotents.
 
-Observables with no scalar part. The Hermitian elements $i\vec Q_\Psi$ (with $q_t = 0$) are the analogs of the scalar-free observables of the qubit (the Pauli matrices). They have eigenvalues $\pm|\vec Q_\Psi|$ and eigenvectors $\tilde\Pi_{\mathrm{id},\pm}(\vec u_\Psi)$.
+Observables with no scalar part. The Hermitian elements $i\vec h_\Psi$ (with $h_t = 0$) are the analogs of the scalar-free observables of the qubit (the Pauli matrices). They have eigenvalues $\pm|\vec h_\Psi|$ and eigenvectors $\tilde\Pi_{\mathrm{id},\pm}(\vec u_\Psi)$.
 
 ### Compatibility
 
-Two observables $\tilde Q_{\Psi,1}, \tilde Q_{\Psi,2} \in \mathbb{B}_{\Psi}$ are **compatible** (simultaneously measurable) if and only if their corresponding matrices commute. In terms of the vector parts, this holds if and only if $\vec Q_{\Psi,1}$ and $\vec Q_{\Psi,2}$ are parallel or one of them vanishes.
+Two observables $\tilde H_{\Psi,1}, \tilde H_{\Psi,2} \in \mathbb{B}_{\Psi}$ are **compatible** (simultaneously measurable) if and only if their corresponding matrices commute. In terms of the vector parts, this holds if and only if $\vec h_{\Psi,1}$ and $\vec h_{\Psi,2}$ are parallel or one of them vanishes.
 
-In the general case (non-parallel, nonzero $\vec Q_{\Psi,1}$ and $\vec Q_{\Psi,2}$), the observables are incompatible, and their commutator is
+In the general case (non-parallel, nonzero $\vec h_{\Psi,1}$ and $\vec h_{\Psi,2}$), the observables are incompatible, and their commutator is
 
 $$
-[\tilde Q_{\Psi,1}, \tilde Q_{\Psi,2}] = -2\left(\vec Q_{\Psi,1} \times \vec Q_{\Psi,2}\right),
+[\tilde H_{\Psi,1}, \tilde H_{\Psi,2}] = -2\left(\vec h_{\Psi,1} \times \vec h_{\Psi,2}\right),
 $$
 
-where $\vec Q_{\Psi,1}\times\vec Q_{\Psi,2}$ is the ordinary cross product.
+where $\vec h_{\Psi,1}\times\vec h_{\Psi,2}$ is the ordinary cross product.
 
 **Derivation.** We compute
 
 $$
-\tilde Q_{\Psi,1}\tilde Q_{\Psi,2} = (q_{t,1}q_{t,2} + \vec Q_{\Psi,1}\cdot\vec Q_{\Psi,2})e_t + i(q_{t,1}\vec Q_{\Psi,2} + q_{t,2}\vec Q_{\Psi,1}) - \vec Q_{\Psi,1}\times\vec Q_{\Psi,2},
+\tilde H_{\Psi,1}\tilde H_{\Psi,2} = (h_{t,1}h_{t,2} + \vec h_{\Psi,1}\cdot\vec h_{\Psi,2})e_t + i(h_{t,1}\vec h_{\Psi,2} + h_{t,2}\vec h_{\Psi,1}) - \vec h_{\Psi,1}\times\vec h_{\Psi,2},
 $$
 
 $$
-\tilde Q_{\Psi,2}\tilde Q_{\Psi,1} = (q_{t,1}q_{t,2} + \vec Q_{\Psi,1}\cdot\vec Q_{\Psi,2})e_t + i(q_{t,1}\vec Q_{\Psi,2} + q_{t,2}\vec Q_{\Psi,1}) + \vec Q_{\Psi,1}\times\vec Q_{\Psi,2},
+\tilde H_{\Psi,2}\tilde H_{\Psi,1} = (h_{t,1}h_{t,2} + \vec h_{\Psi,1}\cdot\vec h_{\Psi,2})e_t + i(h_{t,1}\vec h_{\Psi,2} + h_{t,2}\vec h_{\Psi,1}) + \vec h_{\Psi,1}\times\vec h_{\Psi,2},
 $$
 
 so
 
 $$
-[\tilde Q_{\Psi,1}, \tilde Q_{\Psi,2}] = -2(\vec Q_{\Psi,1}\times\vec Q_{\Psi,2}).
+[\tilde H_{\Psi,1}, \tilde H_{\Psi,2}] = -2(\vec h_{\Psi,1}\times\vec h_{\Psi,2}).
 $$
 
 The result is a pure real quaternion (vector part only, with real coefficients): it lies in $\mathbb{B}_{\Phi}$, the anti-Hermitian sector, and its coefficients are real, so the element is a real combination of $\vec e_x, \vec e_y, \vec e_z$. This is the biquaternion form of the $\mathfrak{su}(2)$ angular-momentum commutation relations of the qubit.
@@ -232,7 +228,7 @@ The **Born rule** gives the probability of an outcome of a measurement. In the b
 
 ### Expectation Values
 
-For an observable $\tilde Q_\Psi = q_t e_t + i\vec Q_\Psi$ and a state $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$, the state is normalised by the form against the unit,
+For an observable $\tilde H_\Psi = h_t e_t + i\vec h_\Psi$ and a state $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$, the state is normalised by the form against the unit,
 
 $$
 \langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12\langle e_t\rangle_{*},\qquad \langle e_t\rangle_{*}=1,
@@ -241,29 +237,29 @@ $$
 and the **expectation value** is the normalised Hermitian form,
 
 $$
-\langle \tilde Q_\Psi\rangle_{\tilde{Ϛ}_{\Psi},*} = \frac{\langle\tilde{Ϛ}_{\Psi},\tilde Q_\Psi\rangle_{*}}{\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}}
-=\frac{\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde Q_\Psi^{*})}{\mathrm{Sc}(\tilde{Ϛ}_{\Psi})}
-= q_t + \vec s_{\Psi}\cdot\vec Q_\Psi,
+\langle \tilde H_\Psi\rangle_{\tilde{Ϛ}_{\Psi},*} = \frac{\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}}{\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}}
+=\frac{\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})}{\mathrm{Sc}(\tilde{Ϛ}_{\Psi})}
+= h_t + \vec s_{\Psi}\cdot\vec h_\Psi,
 $$
-It is obtained by multiplying out $\tilde{Ϛ}_{\Psi}\tilde Q_\Psi^{*}$ and taking the scalar part, with $(i\vec s_{\Psi})(i\vec Q_\Psi) = \vec s_{\Psi}\cdot\vec Q_\Psi - \vec s_{\Psi}\times\vec Q_\Psi$ contributing only its scalar term. The rule is therefore a consequence of the form and of the placement of the states and the observables in $\mathbb{B}_{\Psi}$, not an independent postulate.
+It is obtained by multiplying out $\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*}$ and taking the scalar part, with $(i\vec s_{\Psi})(i\vec h_\Psi) = \vec s_{\Psi}\cdot\vec h_\Psi- \vec s_{\Psi}\times\vec h_\Psi$ contributing only its scalar term. The rule is therefore a consequence of the form and of the placement of the states and the observables in $\mathbb{B}_{\Psi}$, not an independent postulate.
 
 What the algebra does not supply is the reading of the number. That the value is an expectation is algebraic; that it is observed as a frequency is the empirical postulate, exactly as in the standard formalism, and the article keeps the two apart (*States, Observables and the Born Weight*, §*The Born Weight*).
 
 ### Probabilities
 
-For a projective measurement of an observable $\tilde Q_\Psi = q_t e_t + i\vec Q_\Psi$ in a state $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$, the two outcomes are $\eta_{\pm} = q_t \pm |\vec Q_\Psi|$, with probabilities
+For a projective measurement of an observable $\tilde H_\Psi = h_t e_t + i\vec h_\Psi$ in a state $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$, the two outcomes are $\eta_{\pm} = h_t \pm |\vec h_\Psi|$, with probabilities
 
 $$
 \boxed{\;p_\pm = \tfrac{1}{2}\left(1 \pm \vec u_\Psi\cdot\vec s_{\Psi}\right)\;},
 $$
 
-where $\vec u_\Psi = \vec Q_\Psi/|\vec Q_\Psi|$. The probabilities depend only on the angle between the measurement direction $\vec u_\Psi$ and the Bloch vector $\vec s_{\Psi}$.
+where $\vec u_\Psi = \vec h_\Psi/|\vec h_\Psi|$. The probabilities depend only on the angle between the measurement direction $\vec u_\Psi$ and the Bloch vector $\vec s_{\Psi}$.
 
 The derivation is direct: $p_+ = \langle\tilde\Pi_{\mathrm{id},+}(\vec u_\Psi),\tilde{Ϛ}_{\Psi}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*} = \mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}(\vec u_\Psi)\tilde{Ϛ}_{\Psi}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi}) = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}(\vec u_\Psi)\tilde{Ϛ}_{\Psi}^{*})$, and this is $\tfrac{1}{2}(1 + \vec u_\Psi\cdot\vec s_{\Psi})$.
 
 ### Measurement Update
 
-After a measurement of $\tilde Q_\Psi$ with outcome $+$, the state is updated by the von Neumann–Lüders rule:
+After a measurement of $\tilde H_\Psi$ with outcome $+$, the state is updated by the von Neumann–Lüders rule:
 
 $$
 \tilde{Ϛ}_{\Psi,\mathrm{out}} = \frac{\tilde\Pi_{\mathrm{id},+}(\vec u_\Psi)\,\tilde{Ϛ}_{\Psi}\,\tilde\Pi_{\mathrm{id},+}(\vec u_\Psi)}{2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}(\vec u_\Psi)\tilde{Ϛ}_{\Psi}^{*})}.
@@ -290,7 +286,7 @@ so $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ forces $\alpha=\tfrac12$.
 The normalisation is a statement about the scalar part, $\mathrm{Sc}(e_t)=1$. A normalised state has $\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=\tfrac12$, and the Born weight is the ratio of two scalar parts,
 
 $$
-p=\frac{\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde Q_\Psi^{*})}{\mathrm{Sc}(\tilde{Ϛ}_{\Psi})},
+p=\frac{\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})}{\mathrm{Sc}(\tilde{Ϛ}_{\Psi})},
 $$
 
 the star being inert because both arguments are Hermitian. The matrix image carries a factor $2$ that the ratio does not see, because it multiplies both terms. The trace belongs to the image alone, $\operatorname{Tr}\mathsf M_2(\tilde Q)=2\,\mathrm{Sc}\tilde Q$, so the normalised state has unit trace, which is the density-matrix form of the statement; the element $\tilde{Ϛ}_{\Psi}$ itself carries no trace, only a scalar part. That the ratio is real, and that it lies in $[0,1]$, are the scalar-part and cone statements of *States, Observables and the Born Weight*.
@@ -307,12 +303,12 @@ $$
 
 where $r'_t=t'$ is the coordinate time carried as a length (*Physics Units and the Original Planck Units*) and $\tilde Q(r'_t)$ is a $*$-unitary biquaternion, $\tilde Q\tilde Q^{*} = e_t$, satisfying the **Schrödinger equation**
 
-$$i\,\frac{1}{2\pi}\,\frac{d}{dr'_{t}}\tilde Q(r'_t) = \tilde H_\Psi\,\tilde Q(r'_t), \qquad \tilde Q(0) = e_t,
+$$i\,\frac{1}{2\pi}\,\frac{d}{dr'_{t}}\tilde Q(r'_t) = \tilde H_{\Psi,\mathrm{ham}}\,\tilde Q(r'_t), \qquad \tilde Q(0) = e_t,
 $$
 
-with $\tilde H_\Psi = h_t e_t + i\vec h_\Psi \in \mathbb{B}_{\Psi}$ the Hamiltonian, a Hermitian element.
+with $\tilde H_{\Psi,\mathrm{ham}} = h_t e_t + i\vec h_\Psi \in \mathbb{B}_{\Psi}$ the Hamiltonian, a Hermitian element.
 
-**The solution.** We have $-i\tilde H_\Psi = -i h_t e_t + \vec h_\Psi$. The scalar part and the vector part commute, so
+**The solution.** We have $-i\tilde H_{\Psi,\mathrm{ham}} = -i h_t e_t + \vec h_\Psi$. The scalar part and the vector part commute, so
 
 $$
 \boxed{\;\tilde Q(r'_t) = \exp(-i\theta_{\mathrm{evo}})\left(\cos(|\vec h_\Psi|2\pi r'_{t} )\,e_t + \sin(|\vec h_\Psi|2\pi r'_{t} )\,\vec u_\Psi\right)\;},
@@ -320,7 +316,7 @@ $$
 
 where $\vec u_\Psi = \vec h_\Psi/|\vec h_\Psi|$ (for $\vec h_\Psi \neq 0$). The exponential of the vector part uses $\vec u_\Psi^2 = -e_t$, which gives the trigonometric form.
 
-The angle is $\theta_{\mathrm{evo}}=2\pi h_t\,r'_t$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}$, so that the central scalar in the display is $\exp(-i\theta_{\mathrm{evo}})=\exp(-2\pi ih_t\,r'_t )$. The generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
+The angle is $\theta_{\mathrm{evo}}=2\pi h_t\,r'_t$, the scalar part of $\tilde H_{\Psi,\mathrm{ham}}$ times the interval over $\frac{1}{2\pi}$, so that the central scalar in the display is $\exp(-i\theta_{\mathrm{evo}})=\exp(-2\pi ih_t\,r'_t )$. The generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 
 The element $\tilde Q(r'_t)$ is $*$-unitary, $\tilde Q(r'_t)\tilde Q(r'_t)^{*} = e_t$, hence an element of the group $\mathrm{U}(2) \subset \mathbb{B}$. It is not Hermitian in general: with $\theta = |\vec h_\Psi|2\pi r'_{t}$ its conjugate is $\tilde Q(r'_t)^{*} = \exp(+i\theta_{\mathrm{evo}})\left(\cos\theta\,e_t - \sin\theta\,\vec u_\Psi\right)$, which differs from $\tilde Q(r'_t)$ except at isolated times, and the conjugation it performs is therefore not a projection.
 
@@ -340,7 +336,7 @@ $$
 
 This is the **von Neumann equation**, expressed as a rotor conjugation. In differential form, it is
 
-$$i\,\frac{1}{2\pi}\,\frac{d}{dr'_{t}}\tilde{Ϛ}_{\Psi}(r'_t) = [\tilde H_\Psi, \tilde{Ϛ}_{\Psi}(r'_t)],
+$$i\,\frac{1}{2\pi}\,\frac{d}{dr'_{t}}\tilde{Ϛ}_{\Psi}(r'_t) = [\tilde H_{\Psi,\mathrm{ham}}, \tilde{Ϛ}_{\Psi}(r'_t)],
 $$
 
 with the commutator defined in the biquaternion algebra.
@@ -349,26 +345,26 @@ with the commutator defined in the biquaternion algebra.
 
 ### The Heisenberg Picture
 
-In the **Heisenberg picture**, the state is fixed and the observables evolve. For fixed Hermitian $\tilde Q_\Psi\in\mathbb{B}_{\Psi}$, the evolved observable is
+In the **Heisenberg picture**, the state is fixed and the observables evolve. For fixed Hermitian $\tilde H_\Psi\in\mathbb{B}_{\Psi}$, the evolved observable is
 
 $$
-\tilde Q_\Psi(r'_t) = \tilde Q(r'_t)^{*}\,\tilde Q_\Psi\,\tilde Q(r'_t).
+\tilde H_\Psi(r'_t) = \tilde Q(r'_t)^{*}\,\tilde H_\Psi\,\tilde Q(r'_t).
 $$
 
 The evolution equation is the **Heisenberg equation**
 
-$$i\,\frac{1}{2\pi}\,\frac{d}{dr'_{t}}\tilde Q_\Psi(r'_t) = [\tilde Q_\Psi(r'_t), \tilde H_\Psi],
+$$i\,\frac{1}{2\pi}\,\frac{d}{dr'_{t}}\tilde H_\Psi(r'_t) = [\tilde H_\Psi(r'_t), \tilde H_{\Psi,\mathrm{ham}}],
 $$
 
-where $\tilde H_\Psi$ is the Hamiltonian.
+where $\tilde H_{\Psi,\mathrm{ham}}$ is the Hamiltonian.
 
-**Derivation.** We compute the time derivative of $\tilde Q_\Psi(r'_t) = \tilde Q^{*}\tilde Q_\Psi\tilde Q$, using the Schrödinger equation $i\,\frac{1}{2\pi}\,\frac{d\tilde Q}{dr'_{t}}= \tilde H_\Psi\tilde Q$ and its adjoint $-i\,\frac{1}{2\pi}\left(d\tilde Q/dr'_t\right)^{*} = \tilde Q^{*}\tilde H_\Psi$:
+**Derivation.** We compute the time derivative of $\tilde H_\Psi(r'_t) = \tilde Q^{*}\tilde H_\Psi\tilde Q$, using the Schrödinger equation $i\,\frac{1}{2\pi}\,\frac{d\tilde Q}{dr'_{t}}= \tilde H_{\Psi,\mathrm{ham}}\tilde Q$ and its adjoint $-i\,\frac{1}{2\pi}\left(d\tilde Q/dr'_t\right)^{*} = \tilde Q^{*}\tilde H_{\Psi,\mathrm{ham}}$:
 
 $$
-i\,\frac{1}{2\pi}\,\frac{d}{dr'_{t}}\tilde Q_\Psi =i\,\frac{1}{2\pi}\left(\left(d\tilde Q/dr'_t\right)^{*}\tilde Q_\Psi\tilde Q + \tilde Q^{*}\tilde Q_\Psi\,d\tilde Q/dr'_t\right) = -\tilde Q^{*}\tilde H_\Psi\tilde Q_\Psi\tilde Q + \tilde Q^{*}\tilde Q_\Psi\tilde H_\Psi\tilde Q = \tilde Q^{*}[\tilde Q_\Psi, \tilde H_\Psi]\tilde Q.
+i\,\frac{1}{2\pi}\,\frac{d}{dr'_{t}}\tilde H_\Psi(r'_t) =i\,\frac{1}{2\pi}\left(\left(d\tilde Q/dr'_t\right)^{*}\tilde H_\Psi\tilde Q + \tilde Q^{*}\tilde H_\Psi\,d\tilde Q/dr'_t\right) = -\tilde Q^{*}\tilde H_{\Psi,\mathrm{ham}}\tilde H_\Psi\tilde Q + \tilde Q^{*}\tilde H_\Psi\tilde H_{\Psi,\mathrm{ham}}\tilde Q = \tilde Q^{*}[\tilde H_\Psi, \tilde H_{\Psi,\mathrm{ham}}]\tilde Q.
 $$
 
-Since $\tilde Q(r'_t) = \exp(-2\pi i\tilde H_\Psi r'_t )$ is a function of $\tilde H_\Psi$, it **commutes with $\tilde H_\Psi$**, and so does $\tilde Q^{*}$. The last expression is therefore $[\tilde Q^{*}\tilde Q_\Psi\tilde Q, \tilde H_\Psi] = [\tilde Q_\Psi(r'_t), \tilde H_\Psi]$, which is the Heisenberg equation. For the choice $\tilde Q_\Psi=\tilde H_\Psi$ the right-hand side vanishes: the Hamiltonian is conserved under its own flow.
+Since $\tilde Q(r'_t) = \exp(-2\pi i\tilde H_{\Psi,\mathrm{ham}} r'_t )$ is a function of $\tilde H_{\Psi,\mathrm{ham}}$, it **commutes with $\tilde H_{\Psi,\mathrm{ham}}$**, and so does $\tilde Q^{*}$. The last expression is therefore $[\tilde Q^{*}\tilde H_\Psi\tilde Q, \tilde H_{\Psi,\mathrm{ham}}] = [\tilde H_\Psi(r'_t), \tilde H_{\Psi,\mathrm{ham}}]$, which is the Heisenberg equation. For the choice $\tilde H_\Psi=\tilde H_{\Psi,\mathrm{ham}}$ the right-hand side vanishes: the Hamiltonian is conserved under its own flow.
 
 The two pictures are related by a $*$-unitary transformation and give the same physical predictions.
 
@@ -382,7 +378,7 @@ Reversibility is one of the structural features of the biquaternion formulation.
 
 In the standard framework, the measurement postulate is stated separately from the $*$-unitary evolution. In the biquaternion framework, both are consequences of the same structure, the Hermitian form on $\mathbb{B}$, which restricts to the plain form on $\mathbb{B}_{\Psi}$.
 
-**Projective measurement.** A projective measurement of $\tilde Q_\Psi = q_t e_t + i\vec Q_\Psi$ is specified by the spectral decomposition $\tilde Q_\Psi = \eta_{+} \tilde\Pi_{\mathrm{id},+} + \eta_{-} \tilde\Pi_{\mathrm{id},-}$, with $\tilde\Pi_{\mathrm{id},\pm} = \tfrac{1}{2}(e_t \pm i\vec u_\Psi)$. The outcome $+$ has:
+**Projective measurement.** A projective measurement of $\tilde H_\Psi = h_t e_t + i\vec h_\Psi$ is specified by the spectral decomposition $\tilde H_\Psi = \eta_{+} \tilde\Pi_{\mathrm{id},+} + \eta_{-} \tilde\Pi_{\mathrm{id},-}$, with $\tilde\Pi_{\mathrm{id},\pm} = \tfrac{1}{2}(e_t \pm i\vec u_\Psi)$. The outcome $+$ has:
 
 - Probability $p_+=\langle\tilde\Pi_{\mathrm{id},+},\tilde{Ϛ}_{\Psi}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+}\tilde{Ϛ}_{\Psi}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$, which at normalisation is $2\langle\tilde\Pi_{\mathrm{id},+},\tilde{Ϛ}_{\Psi}\rangle_{*}$.
 - Post-measurement state $\tilde{Ϛ}_{\Psi,\mathrm{out}} = \tilde\Pi_{\mathrm{id},+}$, from the two-sided operation.
@@ -479,7 +475,7 @@ Ten structural requirements for a comprehensive quantum theory are stated here, 
 
 **2. Observables.** The observables are the Hermitian elements of $\mathbb{B}_{\Psi}$, with idempotents as eigenprojectors and the eigenvalues as the readings.
 
-**3. Born rule.** The rule is the normalised Hermitian form $\langle\tilde{Ϛ}_{\Psi},\tilde Q_\Psi\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}$, a consequence of the form and not a separate postulate; the factor $2$ of the $2\times2$ image cancels in the ratio.
+**3. Born rule.** The rule is the normalised Hermitian form $\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}$, a consequence of the form and not a separate postulate; the factor $2$ of the $2\times2$ image cancels in the ratio.
 
 **4. Dynamics.** The dynamics is rotor conjugation by $*$-unitary biquaternions, with the Schrödinger equation for the rotor and the von Neumann equation for the state.
 
@@ -552,7 +548,7 @@ What the compatibility does and does not provide. The framework supplies a commo
 
 ## What Is Structural and What Is New
 
-What is standard QM, reformulated. The qubit state space (Bloch ball), the Born rule as the normalised Hermitian form $\langle\tilde{Ϛ}_{\Psi},\tilde Q_\Psi\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}$, the dynamics as rotor conjugation, projective measurement as the two-sided operation, the spectral decomposition in idempotents, and the standard forms of entropy and fidelity.
+What is standard QM, reformulated. The qubit state space (Bloch ball), the Born rule as the normalised Hermitian form $\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}$, the dynamics as rotor conjugation, projective measurement as the two-sided operation, the spectral decomposition in idempotents, and the standard forms of entropy and fidelity.
 
 What is structurally new or newly visible.
 
@@ -588,7 +584,7 @@ The idempotent formalism raises several questions.
 
 ## Summary
 
-Quantum physics in the biquaternion framework is built on the Hermitian subspace $\mathbb{B}_{\Psi}$ of the biquaternion algebra. The **states** are the positive elements of $\mathbb{B}_{\Psi}$ normalised by $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$ (unit weight), i.e., the Bloch ball, the **pure states** are the idempotents (the Bloch sphere), and the **observables** are the general Hermitian elements. The **Born rule** is the normalised Hermitian form $\langle\tilde{Ϛ}_{\Psi},\tilde Q_\Psi\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}$, the **dynamics** is rotor conjugation by $*$-unitary biquaternions, and **measurement** is the two-sided operation $\tilde{Ϛ}_{\Psi}\mapsto\tilde\Pi_{\mathrm{id}}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id}}$.
+Quantum physics in the biquaternion framework is built on the Hermitian subspace $\mathbb{B}_{\Psi}$ of the biquaternion algebra. The **states** are the positive elements of $\mathbb{B}_{\Psi}$ normalised by $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$ (unit weight), i.e., the Bloch ball, the **pure states** are the idempotents (the Bloch sphere), and the **observables** are the general Hermitian elements. The **Born rule** is the normalised Hermitian form $\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}$, the **dynamics** is rotor conjugation by $*$-unitary biquaternions, and **measurement** is the two-sided operation $\tilde{Ϛ}_{\Psi}\mapsto\tilde\Pi_{\mathrm{id}}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id}}$.
 
 The framework reproduces the standard qubit formalism for the states, observables, Born rule, dynamics, and measurement, with the structural advantages that states and observables live in the same space, the Born rule is a consequence of the Hermitian form, measurement is an algebraic operation, and the positivity condition on states is a biquaternion-norm condition.
 
@@ -603,13 +599,13 @@ The extension to many qubits, the second-quantized version, the connection to qu
 | $\mathbb{B}$ | Biquaternion algebra |
 | $\mathbb{B}_{\Psi}$ | Hermitian subspace (states, observables) |
 | $\mathbb{B}_{\Phi}$ | Anti-Hermitian subspace (generators) |
-| $\tilde Q_\Psi = q_t e_t + i\vec Q_\Psi$ | General Hermitian observable |
-| $\tilde H_\Psi = h_t e_t + i\vec h_\Psi$ | Hermitian Hamiltonian, the energy; the general observable is $\tilde Q_\Psi$ |
+| $\tilde H_\Psi = h_t e_t + i\vec h_\Psi$ | General Hermitian observable |
+| $\tilde H_{\Psi,\mathrm{ham}} = h_t e_t + i\vec h_\Psi$ | Hamiltonian, the energy |
 | $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$ | State |
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec u) = \tfrac{1}{2}(e_t \pm i\vec u)$ | Idempotent (pure state) |
-| $\langle\tilde{Ϛ}_{\Psi},\tilde Q_\Psi\rangle_{*} = \tfrac12(q_t + \vec s_{\Psi}\cdot\vec Q_\Psi)$, $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$ | Hermitian form on a state |
-| $\langle\tilde{Ϛ}_{\Psi},\tilde Q_\Psi\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*} = q_t + \vec s_{\Psi}\cdot\vec Q_\Psi$ | Born rule, the normalised Hermitian form |
-| $\mathrm{Sc}(\tilde Q_\Psi) = q_t$, $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde Q_\Psi^{*}) = q_t + \vec s_{\Psi}\cdot\vec Q_\Psi$ | Scalar part, the value of the Hermitian form |
+| $\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*} = \tfrac12(h_t + \vec s_{\Psi}\cdot\vec h_\Psi)$, $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$ | Hermitian form on a state |
+| $\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*} = h_t + \vec s_{\Psi}\cdot\vec h_\Psi$ | Born rule, the normalised Hermitian form |
+| $\mathrm{Sc}(\tilde H_\Psi) = h_t$, $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*}) = h_t + \vec s_{\Psi}\cdot\vec h_\Psi$ | Scalar part, the value of the Hermitian form |
 | ${}^{*}$ | Hermitian conjugation, $\bar{\cdot}\circ{}^{\natural}$: $i\mapsto-i$ and $\vec e_{\imath}\mapsto-\vec e_{\imath}$; the identity on $\mathbb{B}_{\Psi}$ |
 | ${}^{\natural}$ | Quaternion conjugation, the reversion: fixes $e_t$ and $i$, negates $\vec e_{\imath}$ |
 | $\langle\tilde Q_\Psi\rangle_{\natural} = \langle\tilde Q_\Psi,\tilde Q_\Psi\rangle_{\natural} = \tilde Q_\Psi\tilde Q_\Psi^{\natural} = q_t^2 - |\vec Q_\Psi|^2$ | Biquaternion norm, inertia $(1,3)$ |
@@ -618,6 +614,8 @@ The extension to many qubits, the second-quantized version, the connection to qu
 | $\tilde Q(r'_t) = \exp(-i\theta_{\mathrm{evo}})(\cos(|\vec h_\Psi|2\pi r'_{t} )e_t + \sin(|\vec h_\Psi|2\pi r'_{t} )\vec u_\Psi)$, $\vec u_\Psi=\vec h_\Psi/|\vec h_\Psi|$ | $*$-Unitary evolution |
 | $\tilde{Ϛ}_{\Psi}(r'_t) = \tilde Q(r'_t)\tilde{Ϛ}_{\Psi}\tilde Q(r'_t)^{*}$ | Von Neumann evolution |
 | $\tilde Q_1\mapsto\tilde Q\tilde Q_1\tilde Q^{*}$, $\tilde Q$ invertible | Conjugation; quantum if $\tilde Q\tilde Q^{*} = e_t$ (group $\mathrm{U}(2)$), Lorentz if $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural} = e_t$ (group $SL(2,\mathbb{C})$) |
+
+The two element rows denote the same element in two roles: $\tilde H_\Psi$ is the general Hermitian observable, and $\tilde H_{\Psi,\mathrm{ham}}$ is that element when it generates the evolution or a Gibbs weight.
 
 ## Further Reading
 
