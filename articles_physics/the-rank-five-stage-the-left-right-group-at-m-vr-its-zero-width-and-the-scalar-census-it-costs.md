@@ -438,6 +438,47 @@ $$
 
 No symmetry relates $\lambda_1,\lambda_2$ to $\lambda_R,\lambda_R'$ or $\mu_\Xi$ to $\mu_R$: the two potentials are invariants of different fields, and nothing in $\mathrm{SU}(4)$ connects them. Equality $v_R=v_C$ is therefore one equation on the threshold parameters, not a result. There are two readings. If the stage is a point, the two breakings occur at one scale by definition and the equality defines the matching scale; that is the corpus's reading and assumption (ii). If the equality is relaxed, $v_R\neq v_C$, the right triplet and the stage doublet sit at different scales, the stage is a band of width $|v_R-v_C|$, and the census $32=9+23$ is unchanged while the zero-width reading fails. A derivation would need a symmetry or a UV completion tying the quartics; the model has neither, and the assumption is stated wherever the stage is used.
 
+### Stability of the Combined Potential
+
+The combined potential $V(\Xi,\Delta_R)$ has degree six (the cubic $\kappa$), so boundedness below and the identity of the minimum have to be checked, and both are algebraic at the level of the quartic cone.
+
+**Boundedness below.** At large fields the quartic form decides, and it is positive for all rays iff three conditions hold. Along a matrix-only ray $\Xi=a\,\operatorname{diag}(-3,1,1,1)$ the quartic is $b\,a^4$ with $b=84\lambda_1+144\lambda_2$, and the corpus's cone ($\lambda_1+\lambda_2\ge0$, $\lambda_1+4\lambda_2\ge0$) gives $b>0$. Along a doublet-only ray the quartic is $(\lambda_R+\lambda_R')a^4$, so what the rank-one vacuum needs, $\lambda_R>|\lambda_R'|$, $\lambda_R'<0$, is also positivity. Along the mixed aligned ray the quartic coefficient is $e=9\lambda_X+12\lambda_t$ and the quartic binary form $b s^4+e s^2t^2+d t^4$ is positive definite iff
+
+$$
+b>0,\qquad d>0,\qquad e>-2\sqrt{b d},\qquad d\equiv\lambda_R+\lambda_R',
+$$
+
+which is the mixed condition; the other relative orientations give $\operatorname{tr}_2(\Delta_R^\dagger\Xi^2\Delta_R)=a^2(9\cos^2\theta+\sin^2\theta)$ between $a^2$ and $9a^2$, so the aligned ray is the strongest constraint for $\lambda_X>0$. With the quartic positive on every ray the cubic is dominated at infinity and $V$ is bounded below.
+
+**Local minimum.** Along the aligned slice $\Xi=s\operatorname{diag}(-3,1,1,1)$, $\Delta_R=t\,e_\ell\otimes e_2^{\mathsf T}$ the potential is
+
+$$
+V(s,t)=-a s^2+b s^4-c t^2+d t^4+e s^2t^2-3\kappa s t^2 .
+$$
+
+Stationarity gives $t^2=(c-e s^2+3\kappa s)/(2d)$ at fixed $s$, and at the stage vacuum the Hessian in $(s,t)$ is
+
+$$
+V_{ss}=-2a+12b s^2+2e t^2,\qquad
+V_{tt}=-2c+12d t^2+2e s^2-6\kappa s,\qquad
+V_{st}=t(4es-6\kappa),
+$$
+
+so the two conditions besides $V_{ss}>0$ are $V_{tt}>0$ and $V_{ss}V_{tt}>V_{st}^2$; the second is the radial-mode mixing, and at $\kappa=O(v_C)$ its condition is the positivity of the quartic cone plus $9\kappa^2<4bd$ in order of magnitude. The six relative modes get $m^2=8\kappa v_C>0$ for $\kappa>0$.
+
+**Depth and the global minimum.** With the cubic the stage depth acquires $-3\kappa v_Cv_R^2$; the potential stays bounded and the stage vacuum remains a local minimum for $\kappa$ not larger than the quartic scale $\sqrt{bd}\,v_C$. The global question is whether the cubic creates a second, deeper minimum: minimising over $t$ gives
+
+$$
+V_{\min}(s)=\begin{cases}
+-a s^2+b s^4, & c-e s^2\le 3\kappa s,\\[2pt]
+-a s^2+b s^4-\dfrac{(c-e s^2+3\kappa s)^2}{4d}, & c-e s^2>3\kappa s,
+\end{cases}
+$$
+
+a quartic with a cubic term of size $3e\kappa/(2d)$ and a quadratic shift $-9\kappa^2/(4d)$. The global condition is that the lowest minimum of $V_{\min}$ is at $s=v_C$; it is a numerical check on $V_{\min}$, not an inequality, and for $\kappa$ natural the cubic is a small perturbation, its relative size $\kappa v_R^2/(b v_C^3)$, so no second minimum appears. No symmetry protects $\kappa$; a value large enough to create a second minimum is excluded by requiring $V_{\min}$'s deepest well at $v_C$.
+
+**The numerical check, done.** In units $v_C=v_R=1$ the sweep runs as follows. At $(b,d,e)=(1,1,0.1)$ the stage vacuum is the global minimum for $\kappa<1.400$ and is not at $\kappa=1.5$, where the deepest well sits at $s=0$; at $(2,1,0)$ the crossing is at $\kappa=1.886$, where a second interior minimum ($s\simeq0.54$) becomes degenerate — a level crossing, not a spinodal, so $\kappa_c$ has no closed form in $(b,d,e)$; the other sampled points give $\kappa_c=1.000$ at $(0.5,1,0)$ and $2.733$ at $(1,3,0.1)$. All are $O(1)$, so $\kappa$ of its natural size $\kappa\sim v_C$ keeps the stage vacuum global, and a value $\kappa\gtrsim(2\text{--}3)\,v_C$ is excluded.
+
 ### What the potential would look like if $\Xi$ were a $(\mathbf4,\mathbf1,\mathbf2)$
 
 The rebuild is not a relabelling, and it is worth seeing why. With $\Xi$ a $4\times2$, the invariants of the corpus's potential do not exist: there is no $\operatorname{tr}\Xi^{2}$ for a non-square matrix, no $\operatorname{tr}\Xi^{4}$, and no $\operatorname{tr}\Xi$ at all. The available quadratic and quartic invariants are built from $\Xi^{\dagger}\Xi$, a $2\times2$ Hermitian matrix:
