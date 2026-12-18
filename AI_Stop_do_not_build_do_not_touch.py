@@ -626,6 +626,13 @@ def copy_static(since=None):
             shutil.copy(src, DEPLOY / name)
             print(f"Copied {name}")
 
+    for src in sorted(SRC.glob("google*.html")):
+        if not src.is_file():
+            continue
+        if since is None or newer_than(src, since) or not (DEPLOY / src.name).exists():
+            shutil.copy(src, DEPLOY / src.name)
+            print(f"Copied {src.name}")
+
 
 def menu_order(menu_md, folder):
     """Slugs in the order their links appear in a menu file.
