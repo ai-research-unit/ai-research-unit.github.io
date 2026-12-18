@@ -137,10 +137,10 @@ In the pair basis, the mass matrix is visible. Since $A_{tx}=-(T_{L,x}+T_{R,x})$
 
 $$
 M^{2}=32v^{2}\begin{pmatrix}1&1\\[2pt]1&1\end{pmatrix},
-\qquad\text{eigenvalues }64v^{2},0,
+\qquad\text{matrix eigenvalues in the unnormalized pair basis }64v^{2},0,
 $$
 
-with the heavy eigenvector $T_{L,x}+T_{R,x}$ — which is $-A_{tx}$, a leptoquark plane — and the massless one $T_{L,x}-T_{R,x}$, which is $-A_{yz}$, a spatial plane. The physical states are the leptoquark and the adjoint direction; the halves are the $45^\circ$ rotated basis.
+with the heavy eigenvector $T_{L,x}+T_{R,x}$ — which is $-A_{tx}$, a leptoquark plane — and the massless one $T_{L,x}-T_{R,x}$, which is $-A_{yz}$, a spatial plane. The physical states are the leptoquark and the adjoint direction; the halves are the $45^\circ$ rotated basis. Since $\operatorname{tr}(T_{L}^{2})=\operatorname{tr}(T_{R}^{2})=\tfrac14$ in this unnormalized basis, $64v^{2}$ is a basis-norm artifact, not a physical mass: the physical masses are $32v^{2}$ and $0$ (in the orthonormal basis the block is $16v^{2}\begin{pmatrix}1&1\\1&1\end{pmatrix}$ with eigenvalues $32v^{2},0$).
 
 What a mixing angle needs, and what is missing. Mass mixing requires degeneracy: $W_{3}$ and $B$ mix into $Z$ and $\gamma$ because both are massless before the breaking. Here the two halves are split $32v^{2}$ against $0$ — maximally non-degenerate — so there is nothing for them to mix with. The condensate destroys degeneracy by design, and that is what makes the identities bookkeeping rather than dynamics. This is the honest sense in which the restructuring contains a breaking: it removes the degeneracy that a mixing would need.
 
@@ -219,7 +219,7 @@ And one thing they are not good for. They are not a mechanism. Every statement a
 | the singlet's spin content | $J=1$ | three states, all $Q=0$ |
 | two values | $2\times3$ | six neutral, zero charged |
 | each half's two terms | one $A_{ta}$, one $A_{jk}$ | $32v^{2}$ and $0$ |
-| the block in the pair basis | $32v^{2}[[1,1],[1,1]]$ | eigenvalues $64v^{2},0$ |
+| the block in the unnormalized pair basis | $32v^{2}[[1,1],[1,1]]$ | matrix eigenvalues $64v^{2},0$; physical $32v^{2},0$ |
 | the identity's angle | equal coefficients | $45^\circ$, $\sin^{2}=0.5$ |
 | the measured angle | $\sin^{2}\theta_W$ | $0.23122$ |
 | the discrepancy | $0.5/0.23122$ | $2.16$ |
