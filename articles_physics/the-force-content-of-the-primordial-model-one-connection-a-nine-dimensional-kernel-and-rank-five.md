@@ -115,17 +115,17 @@ What this means for the sentence *the weak force is a residual*. In the group-th
 
 ## What Arrives, and What It Costs
 
-The object that carries the index. The restructuring's scalar is not only a $\mathrm{SU}(4)$ vector. It carries one index of the larger group and one doublet index,
+The object that carries the index. The restructuring has two fields at one scale. The matrix $\Xi\in\mathbf{15}\oplus\mathbf1$ does the $\mathrm{SU}(4)$ breaking; the stage doublet
 
 $$
-\Xi_{\mathrm{dbl}}\in(\mathbf4,\mathbf1,\mathbf2),
+\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)
 $$
 
-and the literature writes this scalar Φ; the corpus writes the field family with the doublet label, so that the letter Φ stays the material sector. The same object breaks the primordial force and announces a two-dimensional space. That is the construction: the primordial force breaks, and the object that breaks it carries a doublet index.
+arrives beside the vacuum and carries the right index. The two indices are not on one field: the matrix vacuum eats the sextet, the stage doublet supplies the right weak factor and three Goldstones, and the left factor is the separate chiral assumption. That is the construction: the primordial force breaks, and a doublet arrives beside the vacuum carrying the right index.
 
 **The rank ledger.** $2+1$ from the kernel, plus $1+1$ from the arriving pair, is five. Rank rises at an arrival because rank is additive across independent factors; it falls inside an algebra because rank is monotone under inclusion. The two lines are different, and the whole migration lives in the difference.
 
-The price, in one word. The doublet index is a postulate. Why the condensate carries it is not derived. Why it splits into two chiral factors rather than one is a second assumption, inherited from the corpus. The dynamics of the condensation is not derived either, for any sector.
+The price, in one word. The stage doublet and its index are a postulate. Why $\Delta_R$ is a $(\mathbf4,\mathbf1,\mathbf2)$ is not derived. Why its index splits into two chiral factors rather than one is a second assumption, inherited from the corpus. The dynamics of the condensation is not derived either, for any sector.
 
 Rank five has no width. The group at $M_{\mathrm{VR}}$ is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, exact at rank five and dimension fifteen. The same vacuum that produces it makes the right-handed vectors heavy, so the stage lasts no interval of energy. Below $M_{\mathrm{VR}}$ the description is the Standard Model's, and the left factor's three vectors plus the abelian $B'$ are what recombine at $v$ into $W_{\pm}$, $Z$ and the photon.
 
@@ -292,7 +292,7 @@ The strong group is the kernel and not a second connection. $iD=\operatorname{di
 
 The weak pair cannot be debris. The rank lemma forbids rank five inside rank three, and the endpoint needs five. The two maximal-rank readings each spend exactly three, and the strong group plus weak needs four. The charge theorem forbids the sextet from reaching $Q=\pm1$: every member is at $\pm\tfrac23$, and the pair channel is neutral plus octet.
 
-**The weak pair arrives.** The condensate carries a doublet index, $\Xi_{\mathrm{dbl}}\in(\mathbf4,\mathbf1,\mathbf2)$, and rank is additive across factors. The index is a postulate, and it is the one new assumption. What the framework supplies is the shape of the chiral vertex, exact and nilpotent at $|g_A|=|g_V|$; what it imports is the strength, the scale and the choice of the left half.
+**The weak pair arrives.** The stage doublet $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$ carries the right index, and rank is additive across factors. The index is a postulate, and it is the one new assumption. What the framework supplies is the shape of the chiral vertex, exact and nilpotent at $|g_A|=|g_V|$; what it imports is the strength, the scale and the choice of the left half.
 
 Two senses of residual, and only one applies. The strong group is a residual in the group-theoretic sense. The weak contact is a residual in the effective sense: eliminating the $W$ gives $G_{\mathrm F}/\sqrt2=\hat g^2/(8M_W^2)$, accurate to a part per million at $3.268\times10^{-21}$, and the short range is a consequence of the breaking. The weak pair is not a fragment of the primordial force, and the analogy with the nuclear force holds for the contact and fails for the group.
 
@@ -308,7 +308,7 @@ Two senses of residual, and only one applies. The strong group is a residual in 
 | $\mathfrak{u}(3)=\mathfrak{su}(3)_c\oplus\mathfrak{u}(1)_{B-L}$ | the kernel of $\operatorname{ad}(iD)$, dimension $9$ |
 | $\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)$ | the stabiliser of the lepton line, that is $\mathrm{SU}(3)_c$ |
 | $32v^{2}=2\,(1-(-3))^{2}v^{2}$ | the sextet's mass, one number per plane |
-| $\Xi_{\mathrm{dbl}}\in(\mathbf4,\mathbf1,\mathbf2)$ | the restructuring's scalar: one $\mathrm{SU}(4)$ index, one doublet index; the literature writes Φ |
+| $\Xi\in\mathbf{15}\oplus\mathbf1$, $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$ | the matrix does the $\mathrm{SU}(4)$ breaking; the stage doublet carries the right index |
 | $3\to5\to4\to3$ | the rank of the conserved charge lattice along the chain |
 | $\Gamma_{\imath}(g_V-g_A\xi)$ | the chiral vertex; nilpotent iff $\lvert g_A\rvert=\lvert g_V\rvert$ |
 | $G_{\mathrm F}/\sqrt2=\hat g^2/(8M_W^2)$ | the contact coefficient |

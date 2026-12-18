@@ -37,7 +37,7 @@ What this article does not establish. It does not derive the potential, does not
 
 ## Two Condensations, One Broken Vacuum
 
-The restructuring has two operations, and the vacuum has two condensations. The first operation is the breaking of $\mathrm{SU}(4)$ by the matrix $\Xi$ at $M_{\mathrm{VR}}$; the second is the arrival of the weak factors through the doublet index. The first condensation is the matrix $vD$; the second is the Standard Model Higgs doublet $H$ at the scale $v$. They are not the same field and they are not the same vacuum.
+The restructuring has two operations, and the vacuum has two condensations. The first operation is the breaking of $\mathrm{SU}(4)$ by the matrix $\Xi$ at $M_{\mathrm{VR}}$; the second is the arrival of the weak factors through the doublet index carried by the stage doublet $\Delta_R$, whose vacuum breaks $\mathrm{SU}(2)_R$ and makes the right-handed vectors heavy at the same scale. The first condensation is the matrix $vD$; the table's second row is the Standard Model Higgs doublet $H$ at the scale $v$, and the stage doublet supplies the right-index breaking in between. They are not the same field and they are not the same vacuum.
 
 | scale | field | vacuum | direction | depth | stress |
 | --- | --- | --- | --- | --- | --- |

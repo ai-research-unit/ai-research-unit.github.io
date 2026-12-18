@@ -43,7 +43,7 @@ one complex number times a fixed real matrix, and the axial rotation that makes 
 
 ### 4. Where the eight go: the doubling
 
-Eight is the count for a Yukawa carrying a **two-valued index**, and above $M_{\mathrm{VR}}$ the matter carries one index. The index is not lost, it is late: the condensate is a $(\mathbf4,\mathbf1,\mathbf2)$, and a scalar that must be a doublet announces a two-dimensional internal space — the weak factor. At that point each structure is a $2\times2$ matrix,
+Eight is the count for a Yukawa carrying a **two-valued index**, and above $M_{\mathrm{VR}}$ the matter carries one index. The index is not lost, it is late: the stage doublet $\Delta_R$ is a $(\mathbf4,\mathbf1,\mathbf2)$, and a scalar that must be a doublet announces a two-dimensional internal space — the weak factor. At that point each structure is a $2\times2$ matrix,
 
 $$
 8-8+2=2\ \text{per matrix},\qquad 16-8=8\ \text{for a pair},

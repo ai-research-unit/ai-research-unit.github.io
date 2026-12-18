@@ -66,7 +66,7 @@ The two-level vocabulary, and which word goes where.
 | --- | --- | --- | --- |
 | the whole event | vacuum restructuring | the process at $M_{\mathrm{VR}}$ | the name |
 | first operation | breaking | the centraliser of $iD$ and its complement; $15\to9$, rank $3\to3$ | theorem, given the vacuum |
-| second operation | arrival | a factor borne by the doublet index; rank $3\to5$ | postulate |
+| second operation | arrival | a factor borne by the right index of the stage doublet $\Delta_R$; rank $3\to5$ | postulate |
 | mechanism | condensation | the scalar taking a value on one direction | not derived |
 
 **What the name claims.** Structure, not dynamics. The Lagrangian is one $\mathrm{SU}(4)$ theory at every scale and the algebra is simple, so the group does not restructure. What restructures is the factor list read through a vacuum, and the vacuum is the only thing that acts.
@@ -190,7 +190,7 @@ A condensate cannot, by itself. The condensate is a number times a direction, an
 
 A scalar multiplet can, and only a multiplet can. A multiplet is specified by its indices, and an index names a space on which a group acts. When a multiplet appears in the spectrum carrying an index, a factor exists whether or not anyone has written it down; the restructuring does not create the group, it makes the index dynamical by making its scalar condense.
 
-This is the precise content of the phrase "arrives with the index". The weak force is not manufactured; it was never absent from the *representation theory*, only from the *algebra*. The restructuring is the moment the difference stops mattering, because the object carrying the index is the object doing the breaking.
+This is the precise content of the phrase "arrives with the index". The weak force is not manufactured; it was never absent from the *representation theory*, only from the *algebra*. The restructuring is the moment the difference stops mattering: the matrix $\Xi$ does the $\mathrm{SU}(4)$ breaking, and the stage doublet $\Delta_R$ arrives at the same scale carrying the right index.
 
 And it is why the word is "index" and not "sector". A new sector would be new fields with new couplings — a new group, a new scale, a new dynamics. An index is a property of a field the spectrum contains at that scale: at $M_{\mathrm{VR}}$ the field is the stage doublet $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$, sixteen real components, added at the threshold. The whole economy of the construction is in that distinction, and it is the distinction the earlier version of this work lost when it proposed a confining sector. The naming is kept: three objects are called a copy index and only the last is gauged — the carrier copy (the two-ideal structure, on which no generator acts), a multiplicity (an inert label above the stage), and the weak index (the two-valued slot of $\Delta_R$).
 

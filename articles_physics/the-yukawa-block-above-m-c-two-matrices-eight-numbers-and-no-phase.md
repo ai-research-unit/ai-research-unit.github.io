@@ -81,7 +81,7 @@ This is a prediction and a limitation. The model's $CP$ conservation is falsifia
 
 ## Where the Eight Went: the Doubling at $M_{\mathrm{VR}}$
 
-The number eight is not wrong; it is a rung. It is the count for a Yukawa that carries a **two-valued index**, and above $M_{\mathrm{VR}}$ the matter carries one index and no other. The two-valued index is not in the phase, and this is not a loss, because the restructuring supplies it: the condensate must be a $(\mathbf4,\mathbf1,\mathbf2)$ to do its job, and a scalar that must be a doublet is a scalar whose condensation announces a two-dimensional internal space. [The rank-five article](rank-five-from-three-the-weak-factors-as-a-condensate-index.html) states the birth, and this section states its price in the Yukawa block.
+The number eight is not wrong; it is a rung. It is the count for a Yukawa that carries a **two-valued index**, and above $M_{\mathrm{VR}}$ the matter carries one index and no other. The two-valued index is not in the phase, and this is not a loss, because the restructuring supplies it: the stage doublet $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$ arrives at $M_{\mathrm{VR}}$ beside the matrix vacuum, and a scalar that must be a doublet announces a two-dimensional internal space. [The rank-five article](rank-five-from-three-the-weak-factors-as-a-condensate-index.html) states the birth, and this section states its price in the Yukawa block.
 
 At that point each structure is a $2\times2$ matrix over the new index, and the familiar count returns:
 

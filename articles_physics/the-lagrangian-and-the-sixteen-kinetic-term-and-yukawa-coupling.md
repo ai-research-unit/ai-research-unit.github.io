@@ -86,7 +86,7 @@ The quartet would have given nothing at all. $\bar{\mathbf4}\otimes\mathbf4\otim
 
 **The count.** Two complex coefficients are four real numbers. The Dirac pair rephased by one axial phase — $\xi\to e^{i\alpha}\xi$ and $\bar\xi\to e^{i\alpha}\bar\xi$ — multiplies both structures by $e^{2i\alpha}$, so one rotation removes one number and three remain: $\lvert y\rvert$, $\lvert y'\rvert$ and $\arg(y'/y)$. The relative phase is where a $CP$ question would live if the phase had a second mass term to interfere with; with one quartet and one condensate it does not, and [The Yukawa Block](the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase.html) shows the invariant count in full.
 
-**Where the eight numbers are.** They are one rung down. At the restructuring the condensate is a $(\mathbf4,\mathbf1,\mathbf2)$, the two-dimensional internal space is announced, and each structure becomes a $2\times2$ matrix: $8-8+2=2$ per matrix and $16-8=8$ for the pair. [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html) proves why the doubling is real, and the eight are counted there and not here.
+**Where the eight numbers are.** They are one rung down. At the restructuring the stage doublet $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$ arrives beside the matrix vacuum, the two-dimensional internal space is announced, and each structure becomes a $2\times2$ matrix: $8-8+2=2$ per matrix and $16-8=8$ for the pair. [Rank Five From Three](rank-five-from-three-the-weak-factors-as-a-condensate-index.html) proves why the doubling is real, and the eight are counted there and not here.
 
 ## The Mass Matrix After the Condensate
 

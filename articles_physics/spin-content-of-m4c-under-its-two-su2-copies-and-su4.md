@@ -93,7 +93,7 @@ The first row is the quartet, and it is the answer to the question. The four lin
 
 The second row is why the adjoint contains no spin-zero direction. The Casimir of the principal copy restricted to the traceless part has the spectrum $2,6,12$ with multiplicities $3,5,7$ and no zero, so no direction of the fifteen is a singlet under the copy. This is consistent with the scalar of the block being a separate matrix field and not a component of the connection, and the consistency is a check on the reading, not a derivation of the scalar.
 
-What the quartet is actually used as, and this is the whole of the physical content. It is the index space of the scalar, $\Xi\in(\mathbf4,\mathbf1,\mathbf2)$, taken in this corpus as the whole matrix; and it is the index space of the fermion fundamental. Its physical spin is zero in the first use and $\tfrac12$ in the second. The label $\tfrac32$ is what the quartet carries for a subalgebra that no field of the block is written on.
+What the quartet is actually used as, and this is the whole of the physical content. It is the index space of the stage doublet $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$, and it is the index space of the fermion fundamental; the scalar of the block is the separate Hermitian matrix $\Xi\in\mathbf{15}\oplus\mathbf1$, whose two indices are one $\mathbf4$ and one $\bar{\mathbf4}$. Its physical spin is zero in the first use and $\tfrac12$ in the second. The label $\tfrac32$ is what the quartet carries for a subalgebra that no field of the block is written on.
 
 A branching is not a content, and the difference is the article's warning. A statement of the form $15=7+5+3$ says that one irreducible multiplet is seen by a smaller group as three pieces. It does not say the fifteen are three multiplets, and it does not say the block contains fields of spin $2$ and $3$. The fifteen are fifteen connection components on the vector carrier, and their physical spin is one, fifteen times over. The reader who takes the branch as a content reads three multiplets of three spins where the model has one multiplet of one spin.
 
@@ -260,7 +260,7 @@ The numeral four is four unrelated things, and the two false sentences that merg
 | $\mathfrak{k}$ | the vector part, the spin-one carrier, real dimension $3$ |
 | $\mathbf4,\mathbf{15},\mathbf1$ | the fundamental, the adjoint and the singlet of $\mathrm{SU}(4)$ |
 | $S\otimes V$ | the Rarita–Schwinger carrier, $6=4+2$ before the constraint |
-| $\Xi\in(\mathbf4,\mathbf1,\mathbf2)$ | the scalar of the block, read here as the whole matrix |
+| $\Xi\in\mathbf{15}\oplus\mathbf1$ | the scalar of the block, the Hermitian $4\times4$ matrix; $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$ is the stage doublet, not the matrix |
 
 ## Further Reading
 
