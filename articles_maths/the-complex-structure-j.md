@@ -14,9 +14,9 @@ and it is the piece of data that carries the complex scalars. No product is used
 
 **Definition.** For every element $\tilde Q$ of the space, $J(\tilde Q)=i\tilde Q$.
 
-**Proposition (properties).** The map $J$ is $\mathbb{R}$-linear, satisfies $J^{2}=-I$, and is not $\mathbb{C}$-linear but $\mathbb{C}$-antilinear: $J(\lambda\tilde Q)=\bar\lambda J(\tilde Q)$ for $\lambda\in\mathbb{C}$.
+**Proposition (properties).** The map $J$ is $\mathbb{C}$-linear and $\mathbb{R}$-linear, satisfies $J^{2}=-I$, and is multiplication by the scalar imaginary $i$.
 
-*Proof.* The map is multiplication by the scalar $i$, so it is $\mathbb{R}$-linear and $J^{2}(\tilde Q)=i^{2}\tilde Q=-\tilde Q$. It is conjugate-linear because $J(\lambda\tilde Q)=i\lambda\tilde Q=\bar\lambda i\tilde Q$ for $\lambda\in\mathbb{C}$.
+*Proof.* The map is multiplication by the scalar $i$, so it commutes with every complex scalar: $J(\lambda\tilde Q)=i\lambda\tilde Q=\lambda i\tilde Q=\lambda J(\tilde Q)$. Hence it is $\mathbb{C}$-linear, and in particular $\mathbb{R}$-linear, and $J^{2}(\tilde Q)=i^{2}\tilde Q=-\tilde Q$.
 
 **In the complex coordinates.** $J$ multiplies each complex coefficient by $i$:
 
@@ -42,7 +42,7 @@ In the real basis $e_t,\vec e_x,\vec e_y,\vec e_z,ie_t,i\vec e_x,i\vec e_y,i\vec
 
 *Proof.* An $\mathbb{R}$-linear $T$ is $\mathbb{C}$-linear exactly when $T(i\tilde Q)=iT(\tilde Q)$ for every $\tilde Q$, which is $TJ=JT$. It is antilinear exactly when $T(i\tilde Q)=-iT(\tilde Q)$, which is $TJ=-JT$, since the two sides agree on the real scalars already.
 
-**The two spaces of maps.** The $\mathbb{C}$-linear endomorphisms form the complex algebra $\mathrm{End}_{\mathbb{C}}(\mathbb{C}^{4})\cong\mathsf{M}_{4}(\mathbb{C})$, of real dimension $32$. The $\mathbb{C}$-antilinear maps form the complementary real subspace: every antilinear $T$ is $T=SJ$ with $S$ complex-linear, and the sum of the two spaces is the whole of $\mathrm{End}_{\mathbb{R}}(\mathbb{C}^{4})$, of real dimension $64$.
+**The two spaces of maps.** The $\mathbb{C}$-linear endomorphisms form the complex algebra $\mathrm{End}_{\mathbb{C}}(\mathbb{C}^{4})\cong\mathsf{M}_{4}(\mathbb{C})$, of real dimension $32$. The $\mathbb{C}$-antilinear maps form the complementary real subspace: every antilinear $T$ is $T=A\circ\bar{\cdot}$ with $A$ complex-linear and $\bar{\cdot}$ the coefficient conjugation, and the sum of the two spaces is the whole of $\mathrm{End}_{\mathbb{R}}(\mathbb{C}^{4})$, of real dimension $64$. **The operator $J$ is complex-linear, so the formula $T=SJ$ with $S$ complex-linear gives complex-linear maps and not antilinear ones.**
 
 **Decomposition.** Let $T$ be any $\mathbb{R}$-linear endomorphism. Put
 
@@ -72,7 +72,7 @@ The real reading and the complex reading carry the same elements and the same ad
 
 ## Summary
 
-- $J(\tilde Q)=i\tilde Q$ is $\mathbb{R}$-linear, $J^{2}=-I$, and conjugate-linear over $\mathbb{C}$.
+- $J(\tilde Q)=i\tilde Q$ is $\mathbb{C}$-linear and $\mathbb{R}$-linear, and satisfies $J^{2}=-I$.
 - An $\mathbb{R}$-linear map is $\mathbb{C}$-linear if and only if it commutes with $J$, and conjugate-linear if and only if it anticommutes with $J$.
 - Read over $\mathbb{R}$, the space has eight real coordinates and carries $J$ as part of its data; read over $\mathbb{C}$, it has four complex coordinates and $J$ is the scalar multiplication by $i$.
 - The real span of the four basis vectors is a real form of the space, the fixed set of the coefficient conjugation.

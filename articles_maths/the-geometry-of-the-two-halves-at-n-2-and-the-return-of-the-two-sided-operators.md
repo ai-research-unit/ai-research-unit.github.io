@@ -6,7 +6,7 @@
 
 The article collects the geometric data of the halves, computes the isometry groups of the two metrics, describes the orbits of the two-sided action, relates the cone of the symmetric half to its Lorentz metric, describes the geodesics, and interprets the two-sided operators as geometric transformations preserving the rank. It assumes *The Two Halves and the Analysis: Smooth Structures at $n=2$*, *The Trace Form and Its Inertia on the Two Halves of $M_2(\mathbb{R})$* and *The Two-Sided Operators and the Segre Cone at $n=2$*.
 
-It follows the biquaternion article *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions* for the same metric data in the biquaternion coordinates.
+It follows the biquaternion article *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms* for the same metric data in the biquaternion coordinates.
 
 ## The Metric on the Halves
 

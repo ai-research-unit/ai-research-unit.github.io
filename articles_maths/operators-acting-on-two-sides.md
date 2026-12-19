@@ -26,7 +26,7 @@ with $\mu,\nu\in\{t,x,y,z\}$. They are named here, at the start, because the gen
 
 **The letters.** The parameters are $\tilde Q,\tilde Q_2,\tilde Q_3,\tilde Q_4$, the argument is $X$, and the operator is $L_{\tilde Q}R_{\tilde Q_2}$. The two letters $L$ and $R$, written together, name the two-sided family; the two-sided operator $\mathrm{Sd}$ is a different letter and a different object, and it is not used here. The conventions of the four letters, the slots and the set names are *Operator Family Conventions*.
 
-**Boundaries.** The algebra is *The Plain Bilinear Product*; the ambient operator space is *The Endomorphisms of the Biquaternion Algebra*; the two regular families and their commutant are *Operators Acting on One Side*; the matrix units are *Special Element and Peirce Conventions*; the form is *The Four Forms over the Biquaternion Algebra*.
+**Boundaries.** The algebra is *The Plain Bilinear Product*; the ambient operator space is *The Endomorphisms of the Biquaternion Algebra*; the two regular families and their commutant are *Operators Acting on One Side*; the matrix units are *Special Element and Peirce Conventions*; the form is *Comparison of the Four Products, Their Forms and Their Halves*.
 
 ## The Operator $L_{\tilde Q}R_{\tilde Q_2}$
 
@@ -455,7 +455,7 @@ The plain adjoint exchanges the parameters, $(L_{\tilde Q}R_{\tilde Q_2})^{\appr
 - [The Enveloping Operator Algebra of the Biquaternion Algebra and the Bi-module Structure](the-enveloping-operator-algebra-of-the-biquaternion-algebra-and-the-bi-module-structure.html), for the isomorphism that the generation theorem supports.
 - [Operators Acting on One Side](operators-acting-on-one-side.html), for the two boundary families, their commutation and the intersection used in the ladder.
 - [Adjoint Pair of $L$ and $R$ Operators](adjoint-pair-of-l-and-r-operators.html), for the association of the one-sided families and the four adjoints.
-- [The Four Forms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the plain form and its quadratic form.
+- [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the plain form and its quadratic form.
 - [The Polarized Module of the Biquaternion Algebra](the-polarized-module-of-the-biquaternion-algebra.html), for the algebra's matrix units used in the generation theorem.
 - [Matrix Representations Conventions](matrix-representations-conventions.html), for the operator-space matrix units and the Peirce change.
 - [Operator Family Conventions](operator-family-conventions.html), for the letters, the slots and the set names.

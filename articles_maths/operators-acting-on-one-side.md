@@ -20,7 +20,7 @@ are complex-linear, so they are operators of the ambient space of *The Endomorph
 
 **The letters.** The left operator is $L_{\tilde Q}$, the right operator is $R_{\tilde Q_2}$, and the argument is $X$. The letter names the action and not a slot, and the subscript is the element with its own mark. The sets are written $\operatorname{End}_L(\mathbb{B})$ and $\operatorname{End}_R(\mathbb{B})$, abbreviated $L(\mathbb{B})$ and $R(\mathbb{B})$ where a set is used in an identity, and the prime is the commutant: for a set $\mathcal{S}$ of operators, $\mathcal{S}'=\{T:TS=ST\ \text{for every}\ S\in\mathcal{S}\}$. The letter $R$ names the right family and nothing else in this group; the closed ray of the Hermitian pair is written as a set and never with that letter. The conventions of the letters, the slots and the set names are *Operator Family Conventions*; this article uses them and defines none of them. **Two words for one object.** The family is **one-sided**, because each member multiplies on one side only, and the member is **regular**, because it is a multiplication of the regular module; the article is named for the family and calls its members the left and the right regular operators.
 
-**Boundaries.** The algebra and its centre are *The Plain Bilinear Product*; the operator space is *The Endomorphisms of the Biquaternion Algebra*; the matrix units are *Special Element and Peirce Conventions*; the norm and the unitary convention are *Norm and Unitary Conventions*; the invertibility criterion of an element is *The Four Algebraic Norms of the Biquaternions*; the $2\times2$ model is *$M_2(\mathbb{C})$ Pauli Representation*.
+**Boundaries.** The algebra is *The Plain Bilinear Product* and its centre is *The Centre Subspace and the Vector Subspace*; the operator space is *The Endomorphisms of the Biquaternion Algebra*; the matrix units are *Special Element and Peirce Conventions*; the norm and the unitary convention are *Norm and Unitary Conventions*; the invertibility criterion of an element is *The Table of the Four Algebraic Norms*; the $2\times2$ model is *$M_2(\mathbb{C})$ Pauli Representation*.
 
 ## The Two Maps
 
@@ -170,7 +170,7 @@ $$
 
 **The letter of the norm.** The norm is the letter $N$ of *Norm and Unitary Conventions*, and its value at the element is written $\langle\tilde Q\rangle_{\natural}$ in the computations below, as in the three matrix articles of the group.
 
-**The criterion read on the element.** The condition $\langle\tilde Q\rangle_{\natural}\neq0$ is the invertibility criterion of the algebra, fixed in *The Four Algebraic Norms of the Biquaternions*, §*Regular and Degenerate Biquaternions*: the invertibles are exactly the elements of nonzero quaternionic norm. The operator criterion and the element criterion are one criterion, read on two objects, and the same sentence serves the two families.
+**The criterion read on the element.** The condition $\langle\tilde Q\rangle_{\natural}\neq0$ is the invertibility criterion of the algebra, fixed in *The Table of the Four Algebraic Norms*, §*Regular and Degenerate Biquaternions*: the invertibles are exactly the elements of nonzero quaternionic norm. The operator criterion and the element criterion are one criterion, read on two objects, and the same sentence serves the two families.
 
 **The determinant reading.** In the matrix articles the determinant of each operator is $\langle\tilde Q\rangle_{\natural}^{2}$, so the criterion is also $\det L_{\tilde Q}=\det R_{\tilde Q}\neq0$. The square is not an accident: each regular matrix is the identity on one tensor factor and the $2\times2$ model on the other, and its determinant is the square of the $2\times2$ determinant.
 
@@ -356,7 +356,7 @@ $$
 L(\mathbb{B})\cap R(\mathbb{B})=\mathbb{C}\cdot\mathrm I_4 .
 $$
 
-*Proof.* Let $L_{\tilde Q}=R_{\tilde Q_2}$. Evaluating at the unit gives $\tilde Q=L_{\tilde Q}(e_t)=R_{\tilde Q_2}(e_t)=\tilde Q_2$, so the operator is $L_{\tilde Q}=R_{\tilde Q}$, and then $\tilde QX=X\tilde Q$ for every $X$: the element $\tilde Q$ is central. The centre of the biquaternion algebra is $\mathbb{C}\cdot e_t$ by *The Plain Bilinear Product*, §*The Scalars Are the Centre*, so $\tilde Q=\lambda e_t$ and the operator is $\lambda\mathrm I_4$. Conversely every $\lambda\mathrm I_4$ is $L_{\lambda e_t}$ and $R_{\lambda e_t}$.
+*Proof.* Let $L_{\tilde Q}=R_{\tilde Q_2}$. Evaluating at the unit gives $\tilde Q=L_{\tilde Q}(e_t)=R_{\tilde Q_2}(e_t)=\tilde Q_2$, so the operator is $L_{\tilde Q}=R_{\tilde Q}$, and then $\tilde QX=X\tilde Q$ for every $X$: the element $\tilde Q$ is central. The centre of the biquaternion algebra is $\mathbb{C}\cdot e_t$ by *The Centre Subspace and the Vector Subspace*, so $\tilde Q=\lambda e_t$ and the operator is $\lambda\mathrm I_4$. Conversely every $\lambda\mathrm I_4$ is $L_{\lambda e_t}$ and $R_{\lambda e_t}$.
 
 **The three steps.** Equality at the unit gives the same parameter; the equality of the two operators then gives a central element; the centre of the algebra gives a scalar. Each step is a different statement, and the third uses the structure of the algebra and not only its multiplication.
 
@@ -435,6 +435,6 @@ The two families commute element by element, $L_{\tilde Q}R_{\tilde Q_2}=R_{\til
 - [The Enveloping Operator Algebra of the Biquaternion Algebra and the Bi-module Structure](the-enveloping-operator-algebra-of-the-biquaternion-algebra-and-the-bi-module-structure.html), for the enveloping algebra in which the two copies sit and for the bi-module structure.
 - [The Hermitian Pair of Operators Acting on One Side](the-hermitian-pair-of-operators-acting-on-one-side.html), for the pair $(L_{\tilde Q},L_{\tilde Q^{\natural}})$, its two equations and its closure to a scalar.
 - [The Hermitian Pair of Operators Acting on Two Sides](the-hermitian-pair-of-operators-acting-on-two-sides.html), for the two-sided family and its intersections with the two one-sided families.
-- [The Four Forms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) and [The Four Algebraic Norms of the Biquaternions](the-four-algebraic-norms-of-the-biquaternions.html), for the plain form and the invertibility criterion.
+- [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) and [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the plain form and the invertibility criterion.
 - [Matrix Representations Conventions](matrix-representations-conventions.html), for the $4\times4$ regular matrices, the canonical Peirce frame and the change between the frames.
 - [Operator Family Conventions](operator-family-conventions.html), for the letters, the slots and the set names.

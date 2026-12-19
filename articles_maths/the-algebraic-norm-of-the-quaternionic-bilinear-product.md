@@ -7,12 +7,12 @@ $N(\tilde Q_1,\tilde Q_2)=\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm
 as its scalar part, and the **quaternionic algebraic norm** is that form read at its two equal arguments,
 $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\langle\tilde Q,\tilde Q\rangle_{\natural}$.
 It is the multiplicative norm of the algebra, the reduced norm and the criterion of invertibility.
-The form, its Gram matrix, its inertia and its null set are *The Four Forms over the Biquaternion Algebra*; this article owns the algebraic norm, its multiplicativity and the comparison of the four norms.
+The form, its Gram matrix, its inertia and the fourfold comparison are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*; this article owns the algebraic norm, its zero-divisor cone, its multiplicativity and its properties.
 The other three are *The Algebraic Norm of the Plain Bilinear Product*, *The Algebraic Norm of the Plain Sesquilinear Product* and *The Algebraic Norm of the Quaternionic Sesquilinear Product*.
 
 ## Notational Conventions
 
-The notation is that of *The Four Forms over the Biquaternion Algebra*, §*Notational Conventions*: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with basis $e_t,\vec e_x,\vec e_y,\vec e_z$ and central scalar imaginary $i$, the general element $\tilde Q=\sum_\mu Q_\mu e_\mu$, the coefficientwise conjugation $\bar{\cdot}$, the quaternion conjugation ${}^{\natural}$ and the Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$. The four forms and their letters $P$, $N$, $H$ and $\mathrm{Kr}$ are those of that article; the **algebraic norm** of a form is the form read at its two equal arguments, a function of one element.
+The notation is that of *Comparison of the Four Products, Their Forms and Their Halves*, §*Notational Conventions*: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with basis $e_t,\vec e_x,\vec e_y,\vec e_z$ and central scalar imaginary $i$, the general element $\tilde Q=\sum_\mu Q_\mu e_\mu$ with $Q_\mu\in\mathbb{C}$, the coefficientwise conjugation $\bar{\cdot}$, the quaternion conjugation ${}^{\natural}$, the star ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ and the sign vector $\varepsilon=(1,-1,-1,-1)$. The scalar part is $\mathrm{Sc}$; the centre–vector split is $\tilde Q=Q_t e_t+\vec Q$ with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$.
 
 ## The Algebraic Norm of an Operation
 
@@ -20,7 +20,7 @@ The notation is that of *The Four Forms over the Biquaternion Algebra*, §*Notat
 
 **The value lies in the ring of the form.** It is complex for the two bilinear forms and real for the two sesquilinear ones. A form that vanishes identically gives the zero function, and that is the case of the four antisymmetric operations.
 
-**The twelve operations carry these four and no more.** Symmetrisation keeps the scalar part of a product and antisymmetrisation kills it, so each family hands its form to two of its three operations and nothing to the third. The four are distinct as functions of one element: on $\vec e_x$ and on $ie_t$ their value pairs are $(-1,-1)$, $(1,-1)$, $(1,1)$ and $(-1,1)$, in the order $P$, $N$, $H$, $\mathrm{Kr}$.
+**The twelve operations carry these four and no more.** Symmetrisation keeps the scalar part of a product and antisymmetrisation kills it, so each family hands its form to two of its three operations and nothing to the third. The four are distinct as functions of one element: on $\vec e_x$, $i\vec e_x$ and $ie_t$ their value triples are $(-1,1,-1)$ for $P$, $(-1,-1,-1)$ for $N$, $(1,1,1)$ for $H$ and $(-1,-1,1)$ for $\mathrm{Kr}$.
 
 ## The Quaternionic Algebraic Norm
 
@@ -30,7 +30,13 @@ $$
 N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\langle\tilde Q,\tilde Q\rangle_{\natural}=\mathrm{Sc}(\tilde Q^{\natural}\tilde Q)=\sum_\mu Q_\mu^{2}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2},
 $$
 
-the quaternionic form read at two equal arguments. It is complex-valued, its Gram matrix is the identity $\mathrm I_4$, and its realification is of inertia $(4,4)$.
+the quaternionic form read at two equal arguments. It is complex-valued, its Gram matrix is the identity $\mathrm I_4$, and its realification is of inertia $(4,4)$. It is homogeneous of degree two under complex scalars,
+
+$$
+N(\lambda\tilde Q)=\lambda^{2}N(\tilde Q)\qquad(\lambda\in\mathbb{C}),
+$$
+
+and its isometry group is $O_4(\mathbb{C})$, of real dimension $12$.
 
 Its vanishing set is the zero-divisor cone $\mathcal N$, of real dimension six, and the norm is the reason the algebra has zero divisors at all.
 
@@ -42,71 +48,81 @@ $$
 
 *Proof.* Under the matrix representation $\mathsf{M}_2:\mathbb{B}\to M_2(\mathbb{C})$, $\mathsf{M}_2(\vec e_k)=-i\sigma_k$, the algebraic norm is the determinant, $\langle\tilde Q\rangle_{\natural}=\det\mathsf{M}_2(\tilde Q)$, as the computation of the determinant of $\mathsf{M}_2(\tilde Q)=Q_t\mathrm I-i\sum_kQ_k\sigma_k$ shows. The map $\mathsf{M}_2$ is an algebra homomorphism and the determinant is multiplicative, so $\langle\cdot\rangle_{\natural}$ is.
 
-It is the **reduced norm** of the algebra, the only multiplicative one of the four: an element is invertible if and only if $N(\tilde Q)\neq0$, and the group of invertibles is the norm-one group $\{N=1\}$, a non-compact real $6$-manifold homotopy equivalent to $S^{3}$.
-
-## The Table of the Four Algebraic Norms
-
-| Full norm name | Reduced name | Letter | Norm | Expression with $\mathrm{Sc}$ | Coordinates | Gram | Inertia over $\mathbb{R}$ | Null set | Values land in |
-|---|---|---|---|---|---|---|---|---|---|
-| The general plain bilinear algebraic norm | **Plain Norm** | $P$ | $\langle\cdot\rangle$ | $\mathrm{Sc}(\tilde Q^{2})$ | $\sum_\mu\varepsilon_\mu Q_\mu^{2}$ | $\mathrm E$ | $(4,4)$ | the complex cone | $\mathbb{C}$ |
-| The general quaternionic bilinear algebraic norm | **Quaternionic Norm** | $N$ | $\langle\cdot\rangle_{\natural}$ | $\mathrm{Sc}(\tilde Q^{\natural}\tilde Q)$ | $\sum_\mu Q_\mu^{2}$ | $\mathrm I_4$ | $(4,4)$ | $\mathcal N$, the zero-divisor cone | $\mathbb{C}$ |
-| The general plain sesquilinear algebraic norm | **Hermitian Norm** | $H$ | $\langle\cdot\rangle_{*}$ | $\mathrm{Sc}(\tilde Q\tilde Q^{*})$ | $\sum_\mu\lvert Q_\mu\rvert^{2}$ | $\mathrm I_4$ | $(8,0)$ | $\{0\}$ | $\mathbb{R}$ |
-| The general quaternionic sesquilinear algebraic norm | **Krein Norm** | $\mathrm{Kr}$ | $\langle\cdot\rangle_{\natural*}$ | $\mathrm{Sc}(\tilde Q^{\natural}\tilde Q^{*})$ | $\sum_\mu\varepsilon_\mu\lvert Q_\mu\rvert^{2}$ | $\mathrm E$ | $(2,6)$ | $\mathcal K$, the Krein cone | $\mathbb{R}$ |
-
-**The table separates the four by their letter, the product under $\mathrm{Sc}$, their coordinates, their Gram matrix, the inertia of the realification and the null set.** Multiplicativity singles out $N$ and definiteness singles out $H$, so $N$ answers *when is the element invertible* and $H$ answers *what is the distance*. The plain and the Krein norms are the two indefinite remainders, one complex and one real, and each is the sign-flipped twin of a working norm: $P$ is $N$ with the sign of the vector part reversed, $\mathrm{Kr}$ is $H$ with the same reversal.
-
-## What the Four Algebraic Norms Separate
-
-**Proposition (no algebraic norm is both definite and multiplicative).** No function $g$ on $\mathbb{B}$ with $g(0)=0$ is both definite — real-valued and non-zero off the origin — and multiplicative.
-
-*Proof.* The algebra has zero divisors, $(e_t+i\vec e_x)(e_t-i\vec e_x)=0$ with $e_t\pm i\vec e_x\neq0$ and $\langle e_t\pm i\vec e_x\rangle_{\natural}=1+i^{2}=0$. A multiplicative function $g$ with $g(0)=0$ would give $g(e_t+i\vec e_x)g(e_t-i\vec e_x)=g(0)=0$, so one of the two values is zero, on a nonzero element; a definite function is nonzero off the origin. No function is both.
-
-**Corollary.** $\langle\cdot\rangle_{*}$ is definite and not multiplicative; $\langle\cdot\rangle_{\natural}$ is multiplicative and not definite; and no third algebraic norm of the four repairs the split. The multiplicative one and the definite one are different objects, and that difference is the failure of the biquaternions to be a normed division algebra — the four normed division algebras $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$, $\mathbb{O}$ of the Hurwitz theorem are exactly the ones in which the two senses coincide.
-
-**Proposition (only $\langle\cdot\rangle_{\natural}$ is multiplicative).** Of the four algebraic norms, $\langle\cdot\rangle_{\natural}$ alone satisfies $\langle\tilde Q_1\tilde Q_2\rangle_{\natural}=\langle\tilde Q_1\rangle_{\natural}\langle\tilde Q_2\rangle_{\natural}$.
-
-*Proof.* $\langle\cdot\rangle_{\natural}$ is multiplicative by the proposition of its section. The other three are not, each refuted by one substitution. For $\langle\cdot\rangle$: $\langle \vec e_x\vec e_y\rangle=\langle \vec e_z\rangle=-1$ while $\langle \vec e_x\rangle\langle \vec e_y\rangle=(-1)(-1)=1$. For $\langle\cdot\rangle_{*}$: $\langle \vec e_x+i\vec e_y\rangle_{*}=1+1=2$ while $(\vec e_x+i\vec e_y)^{2}=\vec e_x^{2}+(i\vec e_y)^{2}=-e_t+e_t=0$ and $\langle 0\rangle_{*}=0$. For $\langle\cdot\rangle_{\natural*}$: $\langle e_t+\vec e_x\rangle_{\natural*}=1-1=0$ while $(e_t+\vec e_x)^{2}=e_t^{2}+e_t\vec e_x+\vec e_xe_t+\vec e_x^{2}=e_t+\vec e_x+\vec e_x-e_t=2\vec e_x$ and $\langle 2\vec e_x\rangle_{\natural*}=-4$.
-
-**Remark (the four collapse to two on real elements).** For real $\tilde Q_1,\tilde Q_2$ the coefficientwise conjugation is the identity, so $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}=\langle\tilde Q_1,\tilde Q_2\rangle$ and $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}$. On the real part of the space the four algebraic norms are the two, $\langle\cdot\rangle=\langle\cdot\rangle_{\natural*}$ and $\langle\cdot\rangle_{\natural}=\langle\cdot\rangle_{*}$, and the four operations of the two bilinear rows and of the two sesquilinear rows coincide there. This is the real-form caution of the four product articles read at the two equal arguments: a computation restricted to real elements sees two algebraic norms and hides the other two.
-
-## Commutativity, Multiplicativity and Definiteness
-
-**The precise claim.** The proposition of §*What the Four Algebraic Norms Separate* is the organising fact of the four-norm table, and it is often paraphrased as the statement that no form on $\mathbb{B}$ can be both commutative and definite. The paraphrase misplaces the word. Commutativity is a property of a product; a form is symmetric or conjugate-symmetric, and all four forms here have that property by construction. What the proposition separates is **multiplicativity**, the value of the norm of a product being the product of the two values, and **definiteness**: real values, zero at the origin, and non-zero away from it. The normalisation to zero at the origin belongs to the definition: without it the constant function $1$ is multiplicative and non-zero off the origin. Every algebraic norm vanishes at the origin.
-
-**Symmetry is not the failing property.** The scalar part of a product is symmetric,
+**Corollary (the inverse and the criterion).** For $N(\tilde Q)\neq0$,
 
 $$
-\mathrm{Sc}(\tilde Q_1\tilde Q_2)=\mathrm{Sc}(\tilde Q_2\tilde Q_1),
+\tilde Q^{-1}=\frac{\tilde Q^{\natural}}{N(\tilde Q)},\qquad
+\tilde Q\tilde Q^{\natural}=N(\tilde Q)e_t.
 $$
 
-because the commutator is purely vector, $[\tilde Q_1,\tilde Q_2]=2\vec Q_1\times\vec Q_2$, and the scalar part kills it. This is why $\langle\cdot,\cdot\rangle$ and $\langle\cdot,\cdot\rangle_{\natural}$ are symmetric and why $\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\natural*}$ are conjugate-symmetric. The algebra itself is not commutative: $\vec e_x\vec e_y=\vec e_z$ while $\vec e_y\vec e_x=-\vec e_z$. The symmetry of the four forms therefore survives the non-commutativity of the product, and it is not a property that can fail in the passage from one form to another.
+An element is invertible if and only if $N(\tilde Q)\neq0$; the group of invertibles is $\mathbb{B}^{\times}=\{N\neq0\}\cong GL_2(\mathbb{C})$, of real dimension $8$. The level set $N=1$ is the closed normal subgroup $\mathbb{B}^{\times}_1\cong SL_2(\mathbb{C})$, of real dimension $6$, non-compact, homotopy equivalent to $S^{3}$ (*The Biquaternion Group of Invertibles as a Topological Group*).
 
-**The mechanism is the zero divisors.** Let $g$ be multiplicative and definite, and let $z_\pm=e_t\pm i\vec e_x$. Then $z_+z_-=0$ with $z_\pm\neq0$, so
+## The Zero-Divisor Cone
+
+**Definition.** The **null set** of the quaternionic norm is the **zero-divisor cone**
 
 $$
-g(z_+)g(z_-)=g(0)=0.
+\mathcal N=\{\tilde Q\in\mathbb{B}:N(\tilde Q)=0\}
+=\Bigl\{\tilde Q:Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}=0\Bigr\}.
 $$
 
-Both values are non-zero by definiteness, and their product cannot be zero. No commutativity is used. The converse explains the mechanism: in a finite-dimensional associative real algebra without zero divisors, left multiplication $L_{\tilde Q}$ is invertible for $\tilde Q\neq0$, the map $\tilde Q\mapsto\det L_{\tilde Q}$ is multiplicative, and $\lvert\det L_{\tilde Q}\rvert$ is a definite multiplicative function. The obstruction is therefore the existence of zero divisors, not the failure of commutativity. The quaternions make the first point: $\mathbb{H}$ is not commutative, and $q\mapsto q\bar q$ is definite and multiplicative. The dual numbers $\mathbb{C}[\varepsilon]/(\varepsilon^{2})$ make the second: the algebra is commutative, has zero divisors, and admits no definite multiplicative function, since $g(\varepsilon)^{2}=g(\varepsilon^{2})=g(0)=0$ forces $g(\varepsilon)=0$ on a non-zero element.
+**Theorem (dimension and smoothness).** The zero-divisor cone is a complex cone of complex dimension $3$ and real dimension $6$ in $\mathbb{B}\cong\mathbb{C}^{4}$. Its only singular point is its apex, the origin; the punctured cone $\mathcal N\setminus\{0\}$ is a smooth complex $3$-manifold. The cone is contractible, and it is the cone on its link.
 
-**The four strata.** $\langle\cdot\rangle_{\natural}$ is multiplicative but not definite: it is complex-valued and vanishes on the whole zero-divisor cone $\mathcal N$. $\langle\cdot\rangle_{*}$ is definite but not multiplicative: it is a sum of four non-negative terms, while $\langle \vec e_x+i\vec e_y\rangle_{*}=2$ and $(\vec e_x+i\vec e_y)^{2}=0$. $\langle\cdot\rangle$ is neither: it is complex-valued, indefinite, and $\langle \vec e_x\vec e_y\rangle=-1$ while $\langle \vec e_x\rangle\langle \vec e_y\rangle=1$. $\langle\cdot\rangle_{\natural*}$ is neither: it is real and indefinite, and $\langle e_t+\vec e_x\rangle_{\natural*}=0$ while $(e_t+\vec e_x)^{2}=2\vec e_x$ has value $-4$. The two-by-two table is therefore
+*Proof.* $N$ is one homogeneous quadratic equation in the four complex coordinates, and its complex gradient $2(Q_t,Q_x,Q_y,Q_z)$ vanishes only at the origin. Off the origin the equation cuts a smooth complex hypersurface of complex dimension $4-1=3$ and real dimension $8-2=6$. The cone is star-shaped at the apex, hence contractible.
 
-| | definite | not definite |
-|---|---|---|
-| **multiplicative** | empty | $\langle\cdot\rangle_{\natural}$ |
-| **not multiplicative** | $\langle\cdot\rangle_{*}$ | $\langle\cdot\rangle$ and $\langle\cdot\rangle_{\natural*}$ |
+**Theorem (the link is $S^{2}\times S^{3}$).** The link $L=\mathcal N\cap S^{7}$ is diffeomorphic to $S^{2}\times S^{3}$, and the punctured cone $\mathcal N\setminus\{0\}$ is diffeomorphic to $S^{2}\times S^{3}\times\mathbb{R}_{>0}$; its homotopy type is that of $S^{2}\times S^{3}$.
 
-The empty sector is the proposition. The other three strata are the two single-property survivors and the pair that keeps neither.
+*Proof.* This is the theorem of *The Topology of the Zero-Divisor Cone*, obtained from the rank-one matrix factorisation in the $2\times2$ model: a null element is a rank-one matrix $uv^{\mathsf T}$ with $v^{\mathsf T}u=0$.
 
-**The Hurwitz comparison.** In $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$ and $\mathbb{O}$ the norm form is both definite and multiplicative, because there are no zero divisors; the two senses of *norm* coincide. In $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ the complexification creates zero divisors, and the quaternion norm complexifies to $\langle\cdot\rangle_{\natural}$, which keeps multiplicativity and loses definiteness, while the Euclidean norm of the coefficient space is the square root of $\langle\cdot\rangle_{*}$, which keeps definiteness and loses multiplicativity. The split is the failure of $\mathbb{B}$ to be a normed division algebra, and the zero divisors are its mechanism. Commutativity is neither necessary nor sufficient for the coincidence: $\mathbb{H}$ is non-commutative and has it, and the dual numbers are commutative and do not.
+**The strata of the cone.** The cone is the union of two strata:
+
+- the **pure stratum** $\{Q_t=0,\ \vec Q^{2}=0\}=\{\vec Q\neq0,\ \tilde Q^{2}=0\}$, of complex dimension $2$ and real dimension $4$, the non-zero nilpotents of index two;
+- the **non-pure stratum** $\{Q_t\neq0\}$, of complex dimension $3$ and real dimension $6$, whose elements are non-zero complex multiples of non-trivial idempotents since $\tilde Q^{2}=2Q_t\tilde Q$.
+
+The punctured cone is the zero-divisor set $\mathcal Z=\mathbb{B}\setminus(\{0\}\cup\mathbb{B}^{\times})$, and it is stable under multiplication by non-zero complex scalars (*N-Regularity and N-Degeneracy in the Biquaternion Algebra*).
+
+**Remark (the complement).** The complement of the zero-divisor cone is the group of invertibles $\mathbb{B}^{\times}$, open and dense in the algebra; the cone has real codimension $2$ and is the support of the non-invertible elements. Because the norm is complex-valued, there is no real sign partition of the complement; the cone is a complex hypersurface, not a real wall.
+
+**Proposition (the cone on the real slices).** On the real quaternion subspace $\mathbb{B}_{H}$ and on the anti-quaternion subspace $\mathbb{B}_{iH}$ the norm is definite (positive and negative respectively), so the cone meets those slices only at the origin. On the Hermitian subspace $\mathbb{B}_{\Psi}$ and on the anti-Hermitian subspace $\mathbb{B}_{\Phi}$ the restriction is Lorentzian, of inertia $(1,3)$ and $(3,1)$, and the cone cuts the three-dimensional null cone of the slice, whose link is $S^{2}\sqcup S^{2}$.
+
+*Proof.* The inertias are those of *Remarkable Subspaces and the Four General Products, Forms and Norms*; the real slice statement is that of *The Topology of the Zero-Divisor Cone*, §*The Real Slices*.
+
+## The Level Sets
+
+For a non-zero value $c$, the level set $\{N=c\}$ is a smooth complex affine quadric of complex dimension $3$ and real dimension $6$; for $c=0$ it degenerates to the zero-divisor cone. The value $c=1$ is the determinant-one group $\mathbb{B}^{\times}_1\cong SL_2(\mathbb{C})$, and the scaling action $\tilde Q\mapsto\lambda\tilde Q$ carries the level $c$ to the level $\lambda^{2}c$.
+
+On the real quaternion subspace $\mathbb{B}_{H}$ the norm is the positive definite sum of four squares, so its level sets are the three-spheres $S^{3}_{\sqrt c}$; on the Lorentzian slices the real level sets are the hyperboloids of the corresponding indefinite form.
+
+## The Properties of the Quaternionic Norm
+
+**Theorem (multiplicativity and the reduced norm).** $N$ is the only multiplicative algebraic norm of the four, and it is the reduced norm of the algebra. Under the matrix model it is the determinant, and the determinant sequence
+
+$$
+1\longrightarrow\mathbb{B}^{\times}_1\longrightarrow\mathbb{B}^{\times}\xrightarrow{\ \det\ }\mathbb{C}^{\times}\longrightarrow1
+$$
+
+identifies $\{N=1\}$ with the determinant-one group.
+
+**Remark (what the norm decides).** The quaternionic norm answers *when is the element invertible*: $N(\tilde Q)\neq0$ exactly for invertible $\tilde Q$. It does not give a distance: $N$ is complex-valued, and its realification has inertia $(4,4)$, so it is not definite and has a non-trivial null cone. It is not a topological norm; the topological norm is the square root of $H$.
+
+**Remark (the relation to the plain norm).** The quaternionic and plain norms differ by the sign of the vector part,
+
+$$
+N(\tilde Q)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2},\qquad
+P(\tilde Q)=Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2},
+$$
+
+and the complex-linear substitution $(Q_t,Q_x,Q_y,Q_z)\mapsto(Q_t,iQ_x,iQ_y,iQ_z)$ exchanges the two norms and their cones. The sign alone decides multiplicativity and invertibility.
+
+**Summary of the properties.** The quaternionic norm is complex-valued, $\mathbb{C}$-quadratic, homogeneous of degree two, of Gram matrix $\mathrm I_4$ and realification of inertia $(4,4)$, preserved by $O_4(\mathbb{C})$; it is multiplicative and is the reduced norm and the criterion of invertibility; it is not definite. Its null set is the zero-divisor cone, of complex dimension $3$ and real dimension $6$, smooth off the apex, with link $S^{2}\times S^{3}$, two strata and real slice the Lorentzian double cone on $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$.
 
 ## Summary
 
 The quaternionic algebraic norm is the quaternionic form read at two equal arguments,
-$N(\tilde Q)=\sum_\mu Q_\mu^2=Q_t^2+Q_x^2+Q_y^2+Q_z^2$.
-It is complex-valued, of Gram matrix $\mathrm I_4$ and realification of inertia $(4,4)$, and its vanishing set is the zero-divisor cone $\mathcal N$, of real dimension six.
-It is the only multiplicative one of the four algebraic norms, the reduced norm of the algebra: an element is invertible if and only if $N(\tilde Q)\neq0$.
-It is not definite, and no function on $\mathbb{B}$ is both definite and multiplicative, because of the zero divisors.
+$N(\tilde Q)=\sum_\mu Q_\mu^{2}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$.
+It is complex-valued, of Gram matrix $\mathrm I_4$ and realification of inertia $(4,4)$, and its vanishing set is the zero-divisor cone $\mathcal N$, of complex dimension $3$ and real dimension $6$; the cone is smooth off the apex, contractible, with link $S^{2}\times S^{3}$, and its two strata are the nilpotents and the idempotent multiples.
+It is the only multiplicative one of the four algebraic norms, the reduced norm of the algebra: an element is invertible if and only if $N(\tilde Q)\neq0$, the invertibles form $GL_2(\mathbb{C})$ and the norm-one group $\{N=1\}$ is $SL_2(\mathbb{C})$.
+It is not definite; no algebraic norm is both definite and multiplicative, because of the zero divisors.
 
 ## Summary of Notation
 
@@ -116,11 +132,17 @@ It is not definite, and no function on $\mathbb{B}$ is both definite and multipl
 | $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}$ | the quaternionic algebraic norm, $\sum_\mu Q_\mu^2$ |
 | $\mathrm I_4$ | its Gram matrix |
 | $(4,4)$ | the inertia of its realification |
-| $\mathcal N$ | its null set, the zero-divisor cone, of real dimension six |
+| $\mathcal N$ | its null set, the zero-divisor cone, of complex dimension $3$ and real dimension $6$ |
+| $S^{2}\times S^{3}$ | the link of the zero-divisor cone in the unit sphere $S^{7}$ |
+| $O_4(\mathbb{C})$ | the isometry group of the quaternionic form, of real dimension $12$ |
+| $\mathbb{B}^{\times}_1\cong SL_2(\mathbb{C})$ | the norm-one group $\{N=1\}$ |
 
 ## Further Reading
 
 - [The Quaternionic Bilinear Product](the-quaternionic-bilinear-product.html), for the product whose scalar part is the quaternionic form.
-- [The Four Forms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the quaternionic form and the three companion forms.
+- [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) and [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the quaternionic form and the fourfold comparison.
 - [The Algebraic Norm of the Plain Bilinear Product](the-algebraic-norm-of-the-plain-bilinear-product.html), [The Algebraic Norm of the Plain Sesquilinear Product](the-algebraic-norm-of-the-plain-sesquilinear-product.html) and [The Algebraic Norm of the Quaternionic Sesquilinear Product](the-algebraic-norm-of-the-quaternionic-sesquilinear-product.html), for the other three algebraic norms.
-- [Norm and Invertibility in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the invertibility criterion read on the elements.
+- [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html), for the link $S^{2}\times S^{3}$, the strata and the real slices of the cone.
+- [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the invertibility criterion read on the elements.
+- [The Biquaternion Group of Invertibles as a Topological Group](the-biquaternion-group-of-invertibles-as-a-topological-group.html), for the group of invertibles and the determinant-one group.
+- [Zero Divisors in the Algebraic Structures over the Biquaternion C-Space](zero-divisors-in-the-algebraic-structures-over-the-biquaternion-c-space.html), for the comparison of the four null sets.

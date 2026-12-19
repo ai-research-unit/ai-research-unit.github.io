@@ -26,7 +26,7 @@ The article treats the general case, on the whole algebra. It does not treat the
 
 Off the cone the pair is the Cartan pair of the group of invertibles: the Hermitian factor is positive definite, the isometry factor is $*$-unitary, and both projections are $e_t$. The refinement of that pair into four factors is *The Complete Polar Decomposition of an N-Regular Biquaternion*, and the closed forms on the two sectors of the cone are *The Polar Decomposition of an N-Degenerate Biquaternion*.
 
-The conventions and the symbols are those of *Algebra and Element Conventions*; the symbols are collected in §*Summary of Notation*. The product is the plain product, the conjugation is ${}^{*}=\bar{\cdot}\circ{}^{\natural}$, and the two algebraic norms are those of *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions*.
+The conventions and the symbols are those of *Algebra and Element Conventions*; the symbols are collected in §*Summary of Notation*. The product is the plain product, the conjugation is ${}^{*}=\bar{\cdot}\circ{}^{\natural}$, and the two algebraic norms are those of *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*.
 
 ## Notation
 

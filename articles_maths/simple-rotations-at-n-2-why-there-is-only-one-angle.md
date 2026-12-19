@@ -6,7 +6,7 @@
 
 The article explains what a simple rotation is, shows that the antisymmetric line is the only plane available at order two, proves that a rotation is determined by a single angle, computes the angle from the trace, compares the situation with the two angles of a rotation in four dimensions, and reads the single angle inside the complex and Hermitian pictures. It assumes *The Exponential of $\operatorname{Skew}_2$: the Single Rotation Plane*, *The Lie Algebra $\operatorname{Skew}_2$: One Dimension, Hence Abelian* and *The Two Halves over $\mathbb{R}$: Symmetric and Antisymmetric at $n=2$*.
 
-It follows the biquaternion account of *The Four Algebraic Norms of the Biquaternions* for the norm that the single angle leaves fixed.
+It follows the biquaternion account of *The Table of the Four Algebraic Norms* for the norm that the single angle leaves fixed.
 
 ## Simple Rotations
 

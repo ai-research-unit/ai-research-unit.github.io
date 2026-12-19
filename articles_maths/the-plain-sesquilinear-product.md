@@ -8,7 +8,7 @@ $$
 \tilde Q_1\cdot^{*}\tilde Q_2=\tilde Q_1\tilde Q_2^{*}.
 $$
 
-It is the plain product of *The Plain Bilinear Product* with the second factor read through ${}^{*}$; the mark ${}^{*}$ is carried by the dot, $\tilde Q_1\cdot^{*}\tilde Q_2=\tilde Q_1\tilde Q_2^{*}$. It is $\mathbb{C}$-linear in the first argument and conjugate-linear in the second. The space is *The Complex Four-Dimensional Space*, the conjugation ${}^{*}$ is defined in *The Four Conjugations*, and the comparison with the other three products is the four product articles.
+It is the plain product of *The Plain Bilinear Product* with the second factor read through ${}^{*}$; the mark ${}^{*}$ is carried by the dot, $\tilde Q_1\cdot^{*}\tilde Q_2=\tilde Q_1\tilde Q_2^{*}$. It is $\mathbb{C}$-linear in the first argument and conjugate-linear in the second. The space is *The Complex Four-Dimensional Space*, the conjugation ${}^{*}$ is defined in *The Four Conjugations*, and the comparison with the other three products is *Comparison of the Four Products, Their Forms and Their Halves*.
 
 ## The Definition
 
@@ -20,7 +20,7 @@ $$
 
 where $e_\mu e_\nu$ is the plain product of the basis elements and $\varepsilon=(1,-1,-1,-1)$. Equivalently, $\tilde Q_1\cdot^{*}\tilde Q_2=\tilde Q_1\tilde Q_2^{*}$.
 
-The second factor is read through ${}^{*}$: its coefficients are conjugated and its three vector coefficients change sign. The product is $\mathbb{C}$-linear in $\tilde Q_1$ and $\mathbb{C}$-antilinear in $\tilde Q_2$.
+The second factor is read through ${}^{*}$: its coefficients are conjugated and its three vector coefficients change sign. The product is $\mathbb{C}$-linear in $\tilde Q_1$ and $\mathbb{C}$-antilinear in $\tilde Q_2$. It is the derived operation $\tilde Q_1\star\tilde Q_2=\tilde Q_1\tilde Q_2^{*}$ of the algebra with its conjugate-linear involution, the standard example of the associated sesqualgebra.
 
 **The sixteen-entry table.** Each column is indexed by the second factor; the three vector columns are the negated columns of the plain table.
 
@@ -30,32 +30,6 @@ The second factor is read through ${}^{*}$: its coefficients are conjugated and 
 | $\vec e_x$ | $\vec e_x$ | $e_t$ | $-\vec e_z$ | $\vec e_y$ |
 | $\vec e_y$ | $\vec e_y$ | $\vec e_z$ | $e_t$ | $-\vec e_x$ |
 | $\vec e_z$ | $\vec e_z$ | $-\vec e_y$ | $\vec e_x$ | $e_t$ |
-
-## The Scalar–Vector Form
-
-Put $\tilde Q_2^{*}=\overline{Q_{2t}}e_t-\overline{\vec Q_2}$ and apply the scalar–vector form of the plain product:
-
-$$
-\tilde Q_1\tilde Q_2^{*}=(Q_{1t}\overline{Q_{2t}}+(\vec Q_1,\overline{\vec Q_2}))\,e_t
--Q_{1t}\overline{\vec Q_2}+\overline{Q_{2t}}\vec Q_1-\vec Q_1\times\overline{\vec Q_2}.
-$$
-
-The scalar part is the Hermitian form
-
-$$
-\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})=\sum_\mu Q_{1\mu}\overline{Q_{2\mu}}.
-$$
-
-It is the derived operation $\tilde Q_1\star\tilde Q_2=\tilde Q_1\tilde Q_2^{*}$ of the algebra with its conjugate-linear involution, the standard example of the associated sesqualgebra.
-
-## Properties
-
-- **Sesquilinear.** The product is $\mathbb{C}$-linear in the first argument and conjugate-linear in the second.
-- **Right unit.** $\tilde Q_1e_t^{*}=\tilde Q_1$, so $e_t$ is a right identity. It is not a left identity: $e_t\tilde Q_2^{*}=\tilde Q_2^{*}\neq\tilde Q_2$ in general.
-- **Not associative.** For instance $(\vec e_x\vec e_y^{*})\vec e_y^{*}=-\vec e_x$ while $\vec e_x(\vec e_y\vec e_y^{*})^{*}=\vec e_x$, so the two sides differ.
-- **Not the multiplication of a bilinear algebra.** Being conjugate-linear in the second argument it is not $\mathbb{C}$-bilinear; it is the multiplication of a sesqualgebra over $\mathbb{C}$ with the right unit.
-
-The full property table, the left multiplications and the annihilators of this product are in the four product articles.
 
 ## The General Plain Sesquilinear Product
 
@@ -141,7 +115,7 @@ $$
 
 **Remark (the involution on the left).** The left multiplication by $e_t$ is the involution ${}^{*}$, verified on the coefficient basis. It has the two eigenspaces the Hermitian subspace and the anti-Hermitian subspace of real dimension four each. The right multiplication by $e_t$ is the identity, and that is exactly the statement that $e_t$ is a right unit.
 
-### The Image, the Diagonal and the Scalar Part
+### The Image and the Diagonal
 
 **Proposition (the image is the whole space).** The image of the product is $\mathbb{B}$, of complex dimension $4$.
 
@@ -287,20 +261,7 @@ $$
 
 **Remark (no Euclidean structure).** The algebra is not a Euclidean Jordan algebra: it has no unit, and the multiplication operators are not self-adjoint for any positive definite form that makes the product a Jordan product, since $L(\tilde Q_1)$ has rank one and its adjoint would have to have rank one as well while the product is not symmetric. What it has instead is a definite form, a proper cone and a rank-one multiplication everywhere, which is the pair of properties of a Euclidean Jordan algebra that survive without a unit.
 
-#### The Place among the Four Symmetrisations
-
-| | this algebra | $\bullet$ | $\bullet_{\natural}$ | $\bullet_{\natural*}$ |
-|---|---|---|---|---|
-| image | $1$ | $4$ | $1$ | $4$ |
-| unit | none | $e_t$ | none | none |
-| symmetry | conjugate-commutative | commutative | commutative | conjugate-commutative |
-| Jordan identity | no | yes | no | no |
-| defect | $1$ | $0$ | $1$ | $4$ |
-| cone of squares | $\mathbb{R}_{\geq0}e_t$ | $t\geq\lvert\vec s\rvert$ | $\mathbb{R}e_t$ | $\mathbb{R}e_t$ |
-| index-$2$ nilpotents | none | none | the isotropes of $N$ | the isotropes of $K$ |
-| spectrum of $L(e_t)$ | $1,0,0,0$ | $1,1,1,1$ | $1,0,0,0$ | $1,-1,-1,-1$ |
-
-**Remark (the column with a definite form).** This is the only column of the batch whose defining form is definite, and the definiteness shows in three places at once: the cone of squares is a ray and not a line, there are no isotropic elements, and the defect has no term that grows with the imaginary part of the scalar part alone. The algebra fails the Jordan identity, and the failure is one-dimensional; the column therefore does not repair the loss of the identity, it only removes the indefiniteness. The column that carries a norm, an order and a cone is the plain one, which is the Jordan algebra $H_2(\mathbb{C})\cong JSpin_3$ of [The Biquaternion Algebra as a JB-Algebra](the-plain-bilinear-product.html#the-biquaternion-algebra-as-a-jb-algebra); the definiteness recorded here is a property of a form and it is not the positivity of an order, and the two are distinguished there.
+**The comparison of the four symmetrisations.** The table is in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-symmetrisations).
 
 ### The Lie Structure of the Antisymmetric Plain Sesquilinear Product
 
@@ -408,19 +369,7 @@ nondegenerate.
 
 **Remark (what the group is).** The bracket has no group of versor automorphisms and no exponential automorphisms, so the Lie-theoretic apparatus of the plain bracket has no analogue here. What survives is the invariance of the vector subspace and of its cross product under the rotations: the restriction of the bracket to $\mathbb{B}_V$ is minus the cross product, and the group $\mathrm{SO}(3,\mathbb{C})$ acts on that restriction by automorphisms. The pair of properties, a rotation group on the vector subspace and nothing outside it, is the exact residue of the Lie structure of this bracket.
 
-#### The Place among the Four Brackets
-
-| | this bracket | $\wedge$ | $\wedge_{\natural}$ | $\wedge_{\natural*}$ |
-|---|---|---|---|---|
-| value on $\mathbb{B}_V$ | $-\vec X\times\vec Y$ | $\vec X\times\vec Y$ | $-\vec X\times\vec Y$ | $\vec X\times\overline{\vec Y}$ |
-| mixed part | $-Q_{1t}\overline{\vec Q_2}+\overline{Q_{2t}}\vec Q_1$ | none | $Q_{1t}\vec Q_2-Q_{2t}\vec Q_1$ | none |
-| Jacobi | fails, defect $3$ | holds | fails, defect $3$ | fails, defect $3$ |
-| centre | $0$ | $\mathbb{C}e_t$ | $0$ | $\mathbb{C}e_t$ |
-| Killing form | $\operatorname{diag}(3,-2,-2,-2)$ | $\operatorname{diag}(0,-2,-2,-2)$ | $\operatorname{diag}(3,-2,-2,-2)$ | $\operatorname{diag}(0,-2,-2,-2)$ |
-| invariant form | no | yes | no | no |
-| $\exp(\operatorname{ad})$ automorphism | no | yes | no | no |
-
-**Remark (the column of the conjugate mixed part).** This column differs from the quaternionic one in the sign of the mixed part and in the sign of the cross product, and in nothing else. The two columns have the same defect, the same Killing form, the same centre and the same absence of an exponential. The pairing is the pairing of the two decorations: a bracket with a mixed part has a defect, and the two brackets with a mixed part are the two that carry exactly one decoration in the second slot, one of them by the involution and the other by the coefficientwise conjugation.
+**The comparison of the four brackets.** The table is in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-brackets).
 
 ### The Four Composites
 
@@ -458,31 +407,7 @@ $$
 
 **Remark (the two exclusive families).** The four-argument vanishing holds here and for the general quaternionic bilinear product, and it fails for the plain product and for the general quaternionic sesquilinear product. The split identity at a single pair is weaker and holds for the plain product too, so the discriminator is the four-argument statement. The proof of the general claim is in the four products.
 
-### The Place among the Four
-
-| | this product | $\tilde Q_1\tilde Q_2$ | $\tilde Q_1^{\natural}\tilde Q_2$ | $\tilde Q_1^{\natural}\tilde Q_2^{*}$ |
-|---|---|---|---|---|
-| class | sesquilinear | $\mathbb{C}$-bilinear | $\mathbb{C}$-bilinear | sesquilinear |
-| associative | no | yes | no | no |
-| unit | right | both | left | none |
-| diagonal | Hermitian, positive scalar part | $\mathbb{B}$ | $\mathbb{C}e_t$ | $\mathbb{B}$ |
-| trace form | $H$, positive definite | $P$, split | $N$, indefinite over $\mathbb{C}$ | $K$, indefinite |
-| isotropic elements | none | many | many | many |
-| $\tau(s,a)=0$ for all arguments | yes | no | yes | no |
-| Jacobi defect | $3$ | $0$ | $3$ | $3$ |
-| Jordan defect | $1$ | $0$ | $1$ | $4$ |
-
-**Remark (what this column owns).** This is the only column with a positive definite trace form, the only one with no isotropic element, and the only one whose diagonal is confined to the Hermitian subspace by an involution rather than by the collapse of the image. Those three facts are one fact: the product is the derived operation of a sesqualgebra whose involution is definite on the algebra, and the biquaternion algebra with ${}^{*}$ is the only one of the four readings of $\mathbb{H}$ with that property.
-
-## The Hermitian Form
-
-**The Hermitian form, written $H$.**
-
-$$
-H(\tilde Q_1,\tilde Q_2)=\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})=Q_{1t}\overline{Q_{2t}}+(\vec Q_1,\overline{\vec Q_2}),
-$$
-
-the scalar part of the general plain sesquilinear product. It is conjugate-symmetric, $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\overline{\langle\tilde Q_2,\tilde Q_1\rangle_{*}}$, sesquilinear in the second slot, and positive definite, $\langle\tilde Q_2,\tilde Q_2\rangle_{*}>0$ for $\tilde Q_2\neq0$; its Gram matrix is $\mathrm I_4$ and its realification is of inertia $(8,0)$. It is non-degenerate, and its null set is the origin alone, so it has no cone.
+**The comparison of the four products.** The table is in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-products).
 
 ## Summary
 
@@ -504,3 +429,6 @@ the scalar part of the general plain sesquilinear product. It is conjugate-symme
 - [The Plain Bilinear Product](the-plain-bilinear-product.html), for the product of which this is the twist, and for the table of the basis products.
 - [The Four Conjugations](the-four-conjugations.html), for ${}^{*}$.
 - [The Quaternionic Bilinear Product](the-quaternionic-bilinear-product.html) and [The Quaternionic Sesquilinear Product](the-quaternionic-sesquilinear-product.html), for the two products with ${}^{\natural}$.
+- [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the four forms and their comparison.
+- [The Algebraic Norm of the Plain Sesquilinear Product](the-algebraic-norm-of-the-plain-sesquilinear-product.html), for the algebraic norm and its cone.
+- [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the four norms side by side.

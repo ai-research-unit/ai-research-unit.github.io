@@ -230,6 +230,8 @@
 
 #### [Split-Quaternions](site_map/maths-split-quaternions.html)
 
+#### [The Space $\mathbb{C}^{4}$](site_map/maths-the-space-mathbb-c-4.html)
+
 #### [Biquaternions](site_map/maths-biquaternions.html)
 
 #### [Split-Biquaternions](site_map/maths-split-biquaternions.html)

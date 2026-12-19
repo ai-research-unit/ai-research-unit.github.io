@@ -1,12 +1,12 @@
-# __The Four Forms over the Biquaternion Algebra__
+# __Comparison of the Four Products, Their Forms and Their Halves__
 
 ## Introduction
 
-The four **forms** are the scalar parts of the four general products: $\langle\tilde Q_1,\tilde Q_2\rangle=\mathrm{Sc}\bigl(K_1(\tilde Q_1)K_2(\tilde Q_2)\bigr)$ with $K_1$ the identity or ${}^{\natural}$ and $K_2$ the identity or ${}^{*}$. The diagonal of a form, a function of one element, is treated in the four algebraic norm articles. The twelve products of the four product articles carry these four and no more: the symmetrisation of a family keeps the scalar part and the antisymmetrisation kills it, so the eight operations of the four $\mathrm G/\mathrm S$ rows carry the four forms two by two and the four antisymmetric operations carry the zero form.
+The complex four-dimensional space carries four **general products**, one for each choice of conjugation in the two slots. Each product determines two halves, its symmetric part and its antisymmetric part, and each has a **form**, the scalar part of its value. This article compares the four products, the four forms and the two halves. It sets the four products in columns in the fixed order of the four product articles — the plain bilinear, the quaternionic bilinear, the plain sesquilinear and the quaternionic sesquilinear product — and reads the comparison on the three levels in turn: the products, the four symmetrisations and four brackets, and the four forms.
 
-This article defines the four forms, writes them on the coordinates, tabulates them, reads the groups that preserve each, and states what the four separate. The four carry the letters $P$, $N$, $H$ and $\mathrm{Kr}$; the diagonal that turns a form into a function of one element is treated in the four algebraic norm articles.
+The general product $\mathrm{Product}(\tilde Q_1,\tilde Q_2)$, the scalar–vector decomposition of its value, the definition of the form as its scalar part and the two projections onto the symmetric and antisymmetric halves are *Introduction to the Products, Their Forms and Their Halves*. The four products, their rules on the basis, their tables and their laws are the four product articles *The Plain Bilinear Product*, *The Quaternionic Bilinear Product*, *The Plain Sesquilinear Product* and *The Quaternionic Sesquilinear Product*. The four forms and their comparison are the subject of this article; the four algebraic norms, the diagonals of the forms, are *The Table of the Four Algebraic Norms* and the four norm articles. The names, brackets and letters are fixed in *Product and Form Conventions*.
 
-The four forms are the scalar parts of the four general products of the four product articles, which own the products, their relations and their comparison. The halves of the four products are the symmetric and antisymmetric decompositions treated inside the four product articles and in the general halves articles cited there.
+**The results.** The plain product is the only associative product of the four, the only one with a two-sided unit and the only one whose two halves satisfy their named identities. The insertion of a conjugation in one slot destroys associativity and restricts or removes the unit; the two conjugations together keep neither unit. The four symmetrisations split into two central ones, of image of complex dimension $1$, and two non-central ones, of image of complex dimension $4$; only the plain symmetrisation satisfies the Jordan identity. The four brackets all agree with the plain cross product on the real vector subspace up to sign; only the plain bracket satisfies the Jacobi identity. The four forms are the plain form $P$, the quaternionic form $N$, the Hermitian form $H$ and the Krein form $\mathrm{Kr}$; the second slot decides whether the form is bilinear or sesquilinear, the first slot decides its Gram matrix, and the four isometry groups are $O_4(\mathbb{C})$, $O_4(\mathbb{C})$, $\mathrm{U}(4)$ and $\mathrm{U}(1,3)$. The symmetrisation keeps the form of the product and the antisymmetrisation kills it, so the twelve products carry exactly four non-zero forms.
 
 ## Notational Conventions
 
@@ -20,17 +20,82 @@ $$
 \vec Q_1\vec Q_2=-(\vec Q_1,\vec Q_2)+\vec Q_1\times\vec Q_2 .
 $$
 
+**The four products and their halves.** The four general products are $\tilde Q_1\tilde Q_2$, $\tilde Q_1^{\natural}\tilde Q_2$, $\tilde Q_1\tilde Q_2^{*}$ and $\tilde Q_1^{\natural}\tilde Q_2^{*}$, in the fixed order throughout. Their symmetric parts are written with the full dot and their antisymmetric parts with the wedge, with the subscript recording the conjugations of the slots: $\tilde Q_1\bullet_{\natural}\tilde Q_2$, $\tilde Q_1\bullet_{*}\tilde Q_2$, $\tilde Q_1\bullet_{\natural*}\tilde Q_2$ and $\tilde Q_1\wedge_{\natural}\tilde Q_2$, $\tilde Q_1\wedge_{*}\tilde Q_2$, $\tilde Q_1\wedge_{\natural*}\tilde Q_2$, the plain family carrying no subscript. The symbols are those of *Product and Form Conventions*.
+
 **The four brackets and the four letters.** The four forms are $\langle\cdot,\cdot\rangle$, $\langle\cdot,\cdot\rangle_{\natural}$, $\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\natural*}$, the last two being the Hermitian and the Krein form. Their names, brackets and pairs are the convention of *Algebra and Element Conventions*. Their letters are $P$ for the plain, $N$ for the quaternionic, $H$ for the Hermitian and $\mathrm{Kr}$ for the Krein. The rule is one line: a form is a product read on its scalar part with one conjugation per slot, $\langle\tilde Q_1,\tilde Q_2\rangle=\mathrm{Sc}\bigl(K_1(\tilde Q_1)K_2(\tilde Q_2)\bigr)$ with $K_1$ the identity or ${}^{\natural}$ and $K_2$ the identity or ${}^{*}$. The four choices of the pair $(K_1,K_2)$ are the four forms.
 
 **The plain form is written $P$ and not $B$.** The letter $B$ is already the complex modulus of the vector part, $B^{2}=\sum_k Q_k^{2}$, and $B(\tilde Q)$ is the right annihilator $\ker R_{\tilde Q}$ of the plain product.
 
 **Bilinear and sesquilinear.** A form is $\mathbb{C}$-**bilinear** when a scalar pulls out of its second slot, and **sesquilinear** when the scalar pulls out conjugated. The distinction is decided by the star in the second slot and by nothing else.
 
+## The Four Products
+
+The following table compares the four general products. The columns are the four products in the fixed order; every entry restates a result of the four product articles and of *Introduction to the Products, Their Forms and Their Halves*.
+
+| | $\tilde Q_1\tilde Q_2$ | $\tilde Q_1^{\natural}\tilde Q_2$ | $\tilde Q_1\tilde Q_2^{*}$ | $\tilde Q_1^{\natural}\tilde Q_2^{*}$ |
+|---|---|---|---|---|
+| class | $\mathbb{C}$-bilinear | $\mathbb{C}$-bilinear | sesquilinear | sesquilinear |
+| decorations | none | first slot | second slot | both slots |
+| associative | yes | no | no | no |
+| unit | $e_t$, both sides | $e_t$, left | $e_t$, right | none |
+| image | $\mathbb{B}$ | $\mathbb{B}$ | $\mathbb{B}$ | $\mathbb{B}$ |
+| image of the symmetric half, complex dimension | $4$ | $1$ | $1$ | $4$ |
+| diagonal image | $\mathbb{B}$ | $\mathbb{C}e_t$ | the Hermitian subspace | $\mathbb{B}$ |
+| trace form | $P$, rank $4$ | $N$, rank $4$ | $H$, rank $4$ | $\mathrm{Kr}$, rank $4$ |
+| isotropic elements | many | many | none | many |
+| $\tau(s,a)=0$ for all arguments | no | yes | yes | no |
+| single-pair split | holds | holds | holds | fails |
+| Jacobi defect of the bracket | $0$ | $3$ | $3$ | $3$ |
+| Jordan defect of the symmetrisation | $0$ | $1$ | $1$ | $4$ |
+
+**Remark (the plain column).** The plain product is the only column with yes in the associativity row, the only column with a two-sided unit, and the only column whose two defects vanish. These three facts are one: associativity. The three other columns read the same multiplication through a conjugation in one or both slots; each insertion destroys associativity, restricts or removes the unit, and leaves a defect in one of the two identities of the halves.
+
+**Remark (the rows of the forms and the halves).** The trace form is the scalar part of the product read as a form, defined in §*The Form of an Operation* and compared in §*The Four Forms*. The rows $\tau(s,a)=0$ and single-pair split record the vanishing of the cross term between the two halves: the four-argument vanishing $\tau\bigl(s(x,y),a(z,w)\bigr)=0$ for all arguments and the single-pair vanishing $\mathrm{Sc}\bigl(s(x,y)\,a(x,y)\bigr)=0$ for all $x,y$. They are read in *The Plain Bilinear Product*, §*The Trace Form and the Halves*.
+
+**Remark (the two slots read on the products).** The first slot decides whether the right unit survives: a decoration ${}^{\natural}$ there destroys it. The second slot decides whether the left unit survives: a decoration ${}^{*}$ there destroys it. A product with both decorations therefore has neither unit, and the plain product, with none, has both. The four unit patterns are the four corners of the two-slot grid.
+
+## The Four Symmetrisations
+
+The four symmetric halves are compared in the next table. The plain column is $\tilde Q_1\bullet\tilde Q_2=\tfrac12(\tilde Q_1\tilde Q_2+\tilde Q_2\tilde Q_1)$; the other columns are the symmetrisations of the corresponding products.
+
+| | $\tilde Q_1\bullet\tilde Q_2$ | $\tilde Q_1\bullet_{\natural}\tilde Q_2$ | $\tilde Q_1\bullet_{*}\tilde Q_2$ | $\tilde Q_1\bullet_{\natural*}\tilde Q_2$ |
+|---|---|---|---|---|
+| image, complex dimension | $4$ | $1$ | $1$ | $4$ |
+| unit | $e_t$ | none | none | none |
+| commutative | yes | yes | no, conjugate | no, conjugate |
+| Jordan identity | yes | no | no | no |
+| Jordan defect | $0$ | $1$ | $1$ | $4$ |
+| idempotents | $\tilde\Pi_{\mathrm{id}}$ of rank one | $0,e_t$ | $0,e_t$ | $\tilde\Pi_{\mathrm{id}}$ of rank one |
+| cone of squares in $\mathbb{B}_{\Psi}$ | $t\geq\lvert\vec s\rvert$ | $\mathbb{R}e_t$ | $\mathbb{R}_{\geq0}e_t$ | $\mathbb{R}e_t$ |
+| spectrum of $L(e_t)$ | $1,1,1,1$ | $1,0,0,0$ | $1,0,0,0$ | $1,-1,-1,-1$ |
+
+**Remark (the column that is a Jordan algebra).** The plain symmetrisation is the only column that is a Jordan algebra in the sense of the identity. It is also the only one with a two-sided unit, the only one with a proper cone of squares that is not a ray, and the only one whose Peirce decomposition has three pieces. The three facts are one: the algebra is the symmetrisation of an associative algebra, and the whole of the classical theory of formally real Jordan algebras applies to it and to none of its three companions.
+
+**Remark (the identity is not the whole structure).** The identity is an algebraic condition, and it fixes neither a norm nor an order nor a cone. The three are supplied, for this column and for no other, by the algebra $H_2(\mathbb{C})$ of Hermitian $2\times2$ complex matrices, which this column is, and by the spin factor $JSpin_3$ under the isomorphism $H_2(D)\cong JSpin_{1+\dim_{\mathbb{R}}D}$ of *Spin Factors and the Clifford Envelope with Inner Conjugation*: the order unit is $e_t$, the order-unit norm is $\lvert t\rvert+\lvert\vec s\rvert$, the cone of squares is the Lorentz cone $t\geq\lvert\vec s\rvert$, and the pure states are the rank-one idempotents $\tfrac12(e_t+i\vec u)$ with $\lvert\vec u\rvert=1$. That reading is *The Biquaternion Algebra as a JB-Algebra*, and it is available here alone, because a JB-algebra is in particular a Jordan algebra.
+
+**Remark (the two pairs).** The columns fall into two pairs by the dimension of the image of the symmetrisation: the plain and quaternionic sesquilinear columns have image of complex dimension $4$, and the quaternionic bilinear and plain sesquilinear columns have image of complex dimension $1$. The first pair has the larger image and the second pair the smaller; the discriminator is the dimension of the image, not the class of the product.
+
+## The Four Brackets
+
+The four antisymmetric halves are compared in the next table. The plain column is $\tilde Q_1\wedge\tilde Q_2=\tfrac12(\tilde Q_1\tilde Q_2-\tilde Q_2\tilde Q_1)$; the other columns are the antisymmetrisations of the corresponding products. The value on $\mathbb{B}_V$ is read for $\vec X,\vec Y\in\mathbb{B}_V$.
+
+| | $\tilde Q_1\wedge\tilde Q_2$ | $\tilde Q_1\wedge_{\natural}\tilde Q_2$ | $\tilde Q_1\wedge_{*}\tilde Q_2$ | $\tilde Q_1\wedge_{\natural*}\tilde Q_2$ |
+|---|---|---|---|---|
+| value on $\mathbb{B}_V$ | $\vec X\times\vec Y$ | $-\vec X\times\vec Y$ | $-\vec X\times\vec Y$ | $\vec X\times\overline{\vec Y}$ |
+| mixed part | none | $Q_{1t}\vec Q_2-Q_{2t}\vec Q_1$ | $-Q_{1t}\overline{\vec Q_2}+\overline{Q_{2t}}\vec Q_1$ | none |
+| Jacobi | holds | fails, defect $3$ | fails, defect $3$ | fails, defect $3$ |
+| centre | $\mathbb{C}e_t$ | $0$ | $0$ | $\mathbb{C}e_t$ |
+| Killing form | $\operatorname{diag}(0,-2,-2,-2)$ | $\operatorname{diag}(3,-2,-2,-2)$ | $\operatorname{diag}(3,-2,-2,-2)$ | $\operatorname{diag}(0,-2,-2,-2)$ |
+| invariant form | yes | no | no | no |
+| $\exp(\operatorname{ad})$ automorphism | yes | no | no | no |
+
+**Remark (the column that is a Lie algebra).** The plain bracket is the only column of the batch that is a Lie algebra, the only one with an invariant trace form, and the only one whose exponential is an automorphism. The three properties are one property, and it is the property of being a commutator in an associative algebra. The three other columns agree with this one on the real vector subspace, up to sign; the two with a mixed part fail there as well, and the quaternionic sesquilinear bracket fails with the complex cross product off the real subspace.
+
 ## The Form of an Operation
 
 **Definition (the form of an operation).** Let $f$ be an operation on $\mathbb{B}$. Its **scalar part** is the function that sends a pair to $\mathrm{Sc}\,f(\tilde Q_1,\tilde Q_2)$, and that function is the **form of the operation $f$**. It is bilinear when the second slot of $f$ is read without the star, sesquilinear when it is read with the star. In both cases the value lies in $\mathbb{C}$, the conjugation of the second slot entering the value; a sesquilinear form is conjugate-symmetric, its value at the reversed pair being the complex conjugate. For an operation whose scalar part vanishes identically the form is the zero form.
 
-The definition is the one of *Introduction to the Mathematical Corpus*: the form is the degree-two object attached to a product, and it is a function of two elements. The four forms of the biquaternion algebra are then the four functions of the introduction, $\langle\cdot,\cdot\rangle$, $\langle\cdot,\cdot\rangle_{\natural}$, $\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\natural*}$, read on the third column of the table of the twelve. The diagonal of each form is treated in the four algebraic norm articles.
+The definition is the one of *Introduction to the Mathematical Corpus*: the form is the degree-two object attached to a product, and it is a function of two elements. The four forms of the biquaternion algebra are then the four functions of the introduction, $\langle\cdot,\cdot\rangle$, $\langle\cdot,\cdot\rangle_{\natural}$, $\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\natural*}$, read on the third column of the table of the twelve in *Product and Form Conventions*. The diagonal of each form is treated in the four algebraic norm articles.
 
 ## The Four Forms
 
@@ -147,18 +212,17 @@ of real dimensions $12$, $12$, $16$ and $16$.
 
 ## Summary
 
-The twelve products of the four product articles carry four forms and no more: the symmetrisation of a family keeps the scalar part and the antisymmetrisation kills it, so the eight operations of the four $\mathrm G/\mathrm S$ rows carry the four forms two by two and the four antisymmetric operations carry the zero form. The four forms are the scalar parts of the four general products, written with the one bracket whose subscript records the pair and named the general plain bilinear, the general quaternionic bilinear, the general plain sesquilinear — the Hermitian —, and the general quaternionic sesquilinear — the Krein — form. They carry the letters $P$, $N$, $H$ and $\mathrm{Kr}$.
+The four general products answer the four choices of conjugation in the two slots: the plain product, the quaternionic bilinear product, the plain sesquilinear product and the quaternionic sesquilinear product. The plain product is the only associative one, the only one with a two-sided unit, and the only one whose bracket and symmetrisation have zero defect; a conjugation in a slot destroys associativity and removes or restricts the unit, and two decorations keep neither unit. The four symmetrisations split into two with image of complex dimension $1$ and two with image of complex dimension $4$, and only the plain symmetrisation satisfies the Jordan identity. The four brackets all restrict to the cross product on the real vector subspace up to sign, and only the plain bracket satisfies the Jacobi identity and carries an invariant trace form.
 
-The second slot of the general product decides the symmetry, bilinear or sesquilinear; the first slot decides the Gram matrix, the identity or the sign matrix, and so the inertia of the form. The four are indexed by the two-by-two grid of the two slots.
-
-The same two slots read on the groups that preserve the four forms: the second slot decides whether the group is orthogonal or $*$-unitary, the first slot which orthogonal or $*$-unitary form, so that the four groups are $O_4(\mathbb{C})$, $O_4(\mathbb{C})$, $\mathrm{U}(4)$ and $\mathrm{U}(1,3)$, of real dimensions $12$, $12$, $16$ and $16$, and the quaternion conjugation lies in all four. The hyperbolic basis of the plain product, which belongs to the algebra and its vector space rather than to the forms, is *The Plain Bilinear Product*, §*The Hyperbolic Basis of the Plain Product*.
-
-The four forms are read at their two equal arguments in the four algebraic norm articles: *The Algebraic Norm of the Plain Bilinear Product*, *The Algebraic Norm of the Quaternionic Bilinear Product*, *The Algebraic Norm of the Plain Sesquilinear Product* and *The Algebraic Norm of the Quaternionic Sesquilinear Product*.
+The twelve products carry exactly four non-zero forms: the form of a product is its scalar part, the antisymmetrisation kills it, and the symmetrisation keeps it. The four forms are the plain form $P$, the quaternionic form $N$, the Hermitian form $H$ and the Krein form $\mathrm{Kr}$, with brackets $\langle\cdot,\cdot\rangle$, $\langle\cdot,\cdot\rangle_{\natural}$, $\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\natural*}$ and the one expression $\langle\tilde Q_1,\tilde Q_2\rangle=\mathrm{Sc}\bigl(K_1(\tilde Q_1)K_2(\tilde Q_2)\bigr)$. The second slot decides the symmetry, bilinear or sesquilinear; the first slot decides the Gram matrix, the identity or the sign matrix, and so the inertia. The four are indexed by the two-by-two grid of the two slots. The same slots read on the groups give $O_4(\mathbb{C})$, $O_4(\mathbb{C})$, $\mathrm{U}(4)$ and $\mathrm{U}(1,3)$, of real dimensions $12$, $12$, $16$ and $16$, and the quaternion conjugation lies in all four. The complex cone, the zero-divisor cone $\mathcal N$, the origin and the Krein cone $\mathcal K$ are the four null sets.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
+| $\tilde Q_1\tilde Q_2$, $\tilde Q_1^{\natural}\tilde Q_2$, $\tilde Q_1\tilde Q_2^{*}$, $\tilde Q_1^{\natural}\tilde Q_2^{*}$ | the four general products, in the fixed order throughout |
+| $\tilde Q_1\bullet\tilde Q_2$, $\tilde Q_1\bullet_{\natural}\tilde Q_2$, $\tilde Q_1\bullet_{*}\tilde Q_2$, $\tilde Q_1\bullet_{\natural*}\tilde Q_2$ | their four symmetric halves |
+| $\tilde Q_1\wedge\tilde Q_2$, $\tilde Q_1\wedge_{\natural}\tilde Q_2$, $\tilde Q_1\wedge_{*}\tilde Q_2$, $\tilde Q_1\wedge_{\natural*}\tilde Q_2$ | their four antisymmetric halves |
 | $\langle\tilde Q_1,\tilde Q_2\rangle$ | the general plain bilinear form, $\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, symmetric, Gram $\mathrm E$ |
 | $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2)$, symmetric, Gram $\mathrm I_4$ |
 | $\langle\tilde Q_1,\tilde Q_2\rangle_{*}$ | the general plain sesquilinear form, the Hermitian form, $\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$, Gram $\mathrm I_4$ |
@@ -174,7 +238,11 @@ The four forms are read at their two equal arguments in the four algebraic norm 
 
 ## Further Reading
 
+- [Introduction to the Products, Their Forms and Their Halves](introduction-to-the-products-their-forms-and-their-halves.html), for the general product, the scalar–vector decomposition and the two halves.
+- [The Plain Bilinear Product](the-plain-bilinear-product.html), [The Quaternionic Bilinear Product](the-quaternionic-bilinear-product.html), [The Plain Sesquilinear Product](the-plain-sesquilinear-product.html) and [The Quaternionic Sesquilinear Product](the-quaternionic-sesquilinear-product.html), for the four products, their tables and their laws.
 - [The Four Conjugations](the-four-conjugations.html), for the four conjugations that index the four forms and the group they form.
+- [The Symmetric and Antisymmetric Parts of an Algebra Product](the-symmetric-and-antisymmetric-parts-of-an-algebra-product.html), [The Symmetric and Antisymmetric Parts of a Sesqualgebra Product](the-symmetric-and-antisymmetric-parts-of-a-sesqualgebra-product.html) and [The Conjugate-Symmetric and Anti-Conjugate-Symmetric Parts of a Sesquilinear Product](the-conjugate-symmetric-and-anti-conjugate-symmetric-parts-of-a-sesquilinear-product.html), for the general halves.
 - [The Algebraic Norm of the Plain Bilinear Product](the-algebraic-norm-of-the-plain-bilinear-product.html), [The Algebraic Norm of the Quaternionic Bilinear Product](the-algebraic-norm-of-the-quaternionic-bilinear-product.html), [The Algebraic Norm of the Plain Sesquilinear Product](the-algebraic-norm-of-the-plain-sesquilinear-product.html) and [The Algebraic Norm of the Quaternionic Sesquilinear Product](the-algebraic-norm-of-the-quaternionic-sesquilinear-product.html), for the four algebraic norms that are the diagonals of the four forms.
+- [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the common table and comparison of the four algebraic norms.
 - [Bilinear Forms](bilinear-forms.html), [Quadratic Forms and Polarisation](quadratic-forms-and-polarisation.html), [Hermitian Forms and Unitary Geometry](hermitian-forms-and-unitary-geometry.html) and [Matrix Groups and Classical Groups](matrix-groups-and-classical-groups.html), for the general theory of a bilinear or sesquilinear form, its Gram matrix and the classical group that preserves it.
 - [Introduction to the Mathematical Corpus](introduction-to-the-mathematical-corpus.html), for the definition of a form on an operation.

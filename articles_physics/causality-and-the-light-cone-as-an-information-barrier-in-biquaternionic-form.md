@@ -371,7 +371,7 @@ There is no corresponding barrier for observers at a single event: two observers
 The conventions and the results taken over from the relativity series are those of the following companion articles:
 
 - Companion article *Introduction to the Biquaternion Universe*, for the notation, the biquaternion norm and the causal trichotomy.
-- Companion article *Algebra and Element Conventions*, for the algebra and basis, the four conjugations, the real subspaces and the metric (its three levels are ruled on in *The Four Forms over the Biquaternion Algebra*).
+- Companion article *Algebra and Element Conventions*, for the algebra and basis, the four conjugations, the real subspaces and the metric (its three levels are ruled on in *Comparison of the Four Products, Their Forms and Their Halves*).
 - Companion article *Four-Vectors and the Interval*, for the material four-vector, the interval and the causal classification.
 - Companion article *States, Observables and the Born Weight*, for the Hermitian sector and its distinct informational interpretation.
 - Companion article *The Light Cone as the Biquaternion Zero-Divisor Cone*, for the zero-divisor criterion, the idempotent form of the real cone and the dispersionless propagation locus.

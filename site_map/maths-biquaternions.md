@@ -6,13 +6,11 @@
 
 #### The Four-Dimensional Complex Space
 
-<a href="../articles_maths/the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>
-
-<a href="../articles_maths/the-complex-structure-j.html">The Complex Structure $J$</a>
-
-<a href="../articles_maths/the-four-conjugations.html">The Four Conjugations</a>
+<a href="../articles_maths/the-complex-four-dimensional-space-results-used-in-the-biquaternion-algebra.html">The Complex Four-Dimensional Space: Results Used in the Biquaternion Algebra</a>
 
 #### The Four Products, their forms and their halves
+
+<a href="../articles_maths/introduction-to-the-products-their-forms-and-their-halves.html">Introduction to the Products, Their Forms and Their Halves</a>
 
 <a href="../articles_maths/the-plain-bilinear-product.html">The Plain Bilinear Product</a>
 
@@ -22,7 +20,7 @@
 
 <a href="../articles_maths/the-quaternionic-sesquilinear-product.html">The Quaternionic Sesquilinear Product</a>
 
-<a href="../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms over the Biquaternion Algebra</a>
+<a href="../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>
 
 #### The Biquaternion Algebra Built with the Plain Bilinear Product
 
@@ -59,6 +57,8 @@
 <a href="../articles_maths/the-algebraic-norm-of-the-plain-sesquilinear-product.html">The Algebraic Norm of the Plain Sesquilinear Product</a>
 
 <a href="../articles_maths/the-algebraic-norm-of-the-quaternionic-sesquilinear-product.html">The Algebraic Norm of the Quaternionic Sesquilinear Product</a>
+
+<a href="../articles_maths/the-table-of-the-four-algebraic-norms.html">The Table of the Four Algebraic Norms</a>
 
 #### Spectrality in the Biquaternion Algebra
 <a href="../articles_maths/the-discriminant-b-of-the-biquaternion-algebra.html">The Discriminant $B$ of the Biquaternion Algebra</a>

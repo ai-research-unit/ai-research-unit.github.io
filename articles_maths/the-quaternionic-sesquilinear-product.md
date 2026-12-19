@@ -8,7 +8,7 @@ $$
 \tilde Q_1\cdot^{\natural*}\tilde Q_2=\tilde Q_1^{\natural}\tilde Q_2^{*}.
 $$
 
-It is the plain product of *The Plain Bilinear Product* with ${}^{\natural}$ in the first slot and ${}^{*}$ in the second; the two marks are carried by the dot, $\tilde Q_1\cdot^{\natural*}\tilde Q_2=\tilde Q_1^{\natural}\tilde Q_2^{*}$. It is conjugate-linear in the second argument and linear in the first. The space is *The Complex Four-Dimensional Space*, the conjugations are defined in *The Four Conjugations*, and the comparison with the other three products is the four product articles.
+It is the plain product of *The Plain Bilinear Product* with ${}^{\natural}$ in the first slot and ${}^{*}$ in the second; the two marks are carried by the dot, $\tilde Q_1\cdot^{\natural*}\tilde Q_2=\tilde Q_1^{\natural}\tilde Q_2^{*}$. It is conjugate-linear in the second argument and linear in the first. The space is *The Complex Four-Dimensional Space*, the conjugations are defined in *The Four Conjugations*, and the comparison with the other three products is *Comparison of the Four Products, Their Forms and Their Halves*.
 
 ## The Definition
 
@@ -31,33 +31,6 @@ The two insertions act on the two factors: ${}^{\natural}$ negates the vector co
 | $\vec e_x$ | $-\vec e_x$ | $-e_t$ | $\vec e_z$ | $-\vec e_y$ |
 | $\vec e_y$ | $-\vec e_y$ | $-\vec e_z$ | $-e_t$ | $\vec e_x$ |
 | $\vec e_z$ | $-\vec e_z$ | $\vec e_y$ | $-\vec e_x$ | $-e_t$ |
-
-## The Scalar–Vector Form
-
-Put $\tilde Q_1^{\natural}=Q_{1t}e_t-\vec Q_1$ and $\tilde Q_2^{*}=\overline{Q_{2t}}e_t-\overline{\vec Q_2}$, and apply the scalar–vector form of the plain product:
-
-$$
-\tilde Q_1^{\natural}\tilde Q_2^{*}=(Q_{1t}\overline{Q_{2t}}-(\vec Q_1,\overline{\vec Q_2}))\,e_t
--Q_{1t}\overline{\vec Q_2}-\overline{Q_{2t}}\vec Q_1+\vec Q_1\times\overline{\vec Q_2}.
-$$
-
-Its scalar part is the Krein form
-
-$$
-\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2^{*})=\sum_\mu\varepsilon_\mu Q_{1\mu}\overline{Q_{2\mu}}
-=Q_{1t}\overline{Q_{2t}}-Q_{1x}\overline{Q_{2x}}-Q_{1y}\overline{Q_{2y}}-Q_{1z}\overline{Q_{2z}},
-$$
-
-of inertia $(1,3)$.
-
-## Properties
-
-- **Linear in the first argument, conjugate-linear in the second.**
-- **No unit.** Neither $\tilde Q_1^{\natural}e_t^{*}=\tilde Q_1^{\natural}$ nor $e_t^{\natural}\tilde Q_2^{*}=\tilde Q_2^{*}$ returns its argument, so $e_t$ is no identity on either side.
-- **Not associative.**
-- **Not the derived operation.** It is a multiplication of a sesqualgebra over $\mathbb{C}$, but not the derived operation $\tilde Q_1\tilde Q_2^{*}$ of the algebra with its involution: the extra ${}^{\natural}$ in the first slot removes the right unit.
-
-The full property table, the left multiplications and the annihilators of this product are in the four product articles.
 
 ## The General Quaternionic Sesquilinear Product
 
@@ -135,7 +108,7 @@ $$
 
 **Corollary (what replaces the unit).** The element $e_t$ is not invertible, and there is no substitute: An invertible element is an element fixed by both multiplications, and here neither multiplication fixes it. The role of the unit is taken by the two involutions, which fix $e_t$ and act on the two slots, and every identity of the article that would be proved with a unit is proved instead by applying an involution.
 
-### The Image, the Diagonal and the Scalar Part
+### The Image and the Diagonal
 
 **Proposition (the image is the whole space).** The image of the product is $\mathbb{B}$, of complex dimension $4$.
 
@@ -285,21 +258,7 @@ and the operator $U(\tilde Q_1)$ is invertible for generic $\tilde Q_1$.
 
 **Remark (the meaning of invertibility).** The invertibility of $U(\tilde Q_1)$ is the Jordan-theoretic notion of invertibility, and it is the only one of the four algebras of the block in which it holds for a generic element: the two central algebras have $U$ of rank one and the plain symmetrisation has $U(\tilde Q_1)\tilde Q_2=\tilde Q_1\tilde Q_2\tilde Q_1$, invertible exactly when $\tilde Q_1$ is invertible in the plain algebra, that is when $N(\tilde Q_1)\neq0$. The two notions coincide there, and here they separate: $U$ is invertible and there is no unit at all.
 
-#### The Place among the Four Symmetrisations
-
-| | this algebra | $\bullet$ | $\bullet_{\natural}$ | $\bullet_{*}$ |
-|---|---|---|---|---|
-| image | $4$ | $4$ | $1$ | $1$ |
-| unit | none | $e_t$ | none | none |
-| symmetry | conjugate-commutative | commutative | commutative | conjugate-commutative |
-| Jordan identity | no | yes | no | no |
-| defect | $4$ | $0$ | $1$ | $1$ |
-| cone of squares | $\mathbb{R}e_t$ | $t\geq\lvert\vec s\rvert$ | $\mathbb{R}e_t$ | $\mathbb{R}_{\geq0}e_t$ |
-| Peirce theory | none | $1,2,1$ | collapsed | collapsed |
-| $U$ of a generic element | invertible | invertible | rank one | rank one |
-| spectrum of $L(e_t)$ | $1,-1,-1,-1$ | $1,1,1,1$ | $1,0,0,0$ | $1,0,0,0$ |
-
-**Remark (the column of the largest defect).** This is the column with the full defect, and it is the only column in which the failure of the Jordan identity has both a scalar and a vector face. It is also the only column whose operator at the unit is an involution, and the only one with no Peirce theory of any kind. The three facts have one cause: the square of a generic element is not central, so the algebra cannot be reduced to a form and a line. The column that carries a norm, an order and a cone is the plain one, the Jordan algebra $H_2(\mathbb{C})\cong JSpin_3$ of [The Biquaternion Algebra as a JB-Algebra](the-plain-bilinear-product.html#the-biquaternion-algebra-as-a-jb-algebra); that $U$ is invertible at a generic element here, while the cone of squares is a line, is the contrast between an operator property and an order property, and it is drawn there.
+**The comparison of the four symmetrisations.** The table is in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-symmetrisations).
 
 ### The Lie Structure of the Antisymmetric Quaternionic Sesquilinear Product
 
@@ -403,19 +362,7 @@ with radical the scalar line; the form is conjugate-linear in the second slot.
 
 **Remark (what remains).** What remains of the Lie structure is the real Lie algebra of the real form, which is the plain bracket and its rotation group, and the invariance of the vector subspace. The bracket has no automorphism group beyond its centre and no exponential automorphisms, and it is the only one of the four that fails the identity on the vector subspace itself. The column of this article is therefore the column with the least Lie structure in the block.
 
-#### The Place among the Four Brackets
-
-| | this bracket | $\wedge$ | $\wedge_{\natural}$ | $\wedge_{*}$ |
-|---|---|---|---|---|
-| value on $\mathbb{B}_V$ | $\vec X\times\overline{\vec Y}$ | $\vec X\times\vec Y$ | $-\vec X\times\vec Y$ | $-\vec X\times\vec Y$ |
-| mixed part | none | none | $Q_{1t}\vec Q_2-Q_{2t}\vec Q_1$ | $-Q_{1t}\overline{\vec Q_2}+\overline{Q_{2t}}\vec Q_1$ |
-| Jacobi on the real basis | holds | holds | fails | fails |
-| Jacobi on $\mathbb{B}_V$ | fails, defect $3$ | holds | holds | holds |
-| centre | $\mathbb{C}e_t$ | $\mathbb{C}e_t$ | $0$ | $0$ |
-| Killing form | $\operatorname{diag}(0,-2,-2,-2)$ | $\operatorname{diag}(0,-2,-2,-2)$ | $\operatorname{diag}(3,-2,-2,-2)$ | $\operatorname{diag}(3,-2,-2,-2)$ |
-| $\exp(\operatorname{ad})$ automorphism | no | yes | no | no |
-
-**Remark (the column that fails on the vector subspace).** This is the only column whose failure survives on the vector subspace, and it is the only one whose table on the basis is identical to that of a Lie bracket. The two facts are compatible because the table is real and the failure is complex: the bracket is a Lie bracket on the real form and not on the complex space, and the defect measures the difference. The plain bracket is the same bracket with the conjugation removed, and it is the only Lie algebra of the four.
+**The comparison of the four brackets.** The table is in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-brackets).
 
 ### The Four Composites
 
@@ -455,30 +402,7 @@ $$
 
 **Remark (the two readings, separated).** The four-argument orthogonality is the strong statement and it holds exactly for the two families whose symmetric half is central. The single-pair split is the weak statement; it holds for three of the four families and fails here. This is the only family for which both fail, and it is the only family of the four in which the trace form has an indefinite scalar part together with a non-central symmetrisation.
 
-### The Place among the Four
-
-| | this product | $\tilde Q_1\tilde Q_2$ | $\tilde Q_1^{\natural}\tilde Q_2$ | $\tilde Q_1\tilde Q_2^{*}$ |
-|---|---|---|---|---|
-| decorations | first and second | none | first | second |
-| unit | none | both | left | right |
-| symmetric half | image $4$ | image $4$ | image $1$ | image $1$ |
-| trace form | $K$, inertia $(1,3)$ | $P$, split | $N$, indefinite over $\mathbb{C}$ | $H$, positive definite |
-| $\tau(s,a)=0$ for all arguments | no | no | yes | yes |
-| single-pair split | fails | holds | holds | holds |
-| Jacobi defect | $3$, invisible on the real quaternion subspace | $0$ | $3$ | $3$ |
-| Jordan defect | $4$ | $0$ | $1$ | $1$ |
-
-**Remark (the column of the two largest numbers).** This is the only column with a Jordan defect of four, the full dimension of the space, and the only column where the weak split fails. The Jordan defect is four because the product's symmetrisation is conjugate-commutative but not commutative, and the Jordan identity is stated with the product composed in one order; the failure then has one component for each coordinate.
-
-## The Krein Form
-
-**The Krein form, written $\mathrm{Kr}$.**
-
-$$
-\mathrm{Kr}(\tilde Q_1,\tilde Q_2)=\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2^{*})=Q_{1t}\overline{Q_{2t}}-(\vec Q_1,\overline{\vec Q_2}),
-$$
-
-the scalar part of the general quaternionic sesquilinear product: the same form as $\langle\cdot,\cdot\rangle_{*}$ read through the quaternion conjugation of the first slot, differing from it by the sign of the vector part alone. It is conjugate-symmetric and sesquilinear, its diagonal is real and indefinite, its Gram matrix is the sign matrix $\mathrm E$, and its realification is of inertia $(2,6)$. It is non-degenerate, and its null set is the real cone $\mathcal K$, the null cone of the Krein form. It is indefinite, of mixed inertia on every subspace.
+**The comparison of the four products.** The table is in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-products).
 
 ## Summary
 
@@ -500,3 +424,6 @@ the scalar part of the general quaternionic sesquilinear product: the same form 
 - [The Plain Bilinear Product](the-plain-bilinear-product.html), for the product of which this is the twist, and for the table of the basis products.
 - [The Four Conjugations](the-four-conjugations.html), for ${}^{\natural}$ and ${}^{*}$.
 - [The Quaternionic Bilinear Product](the-quaternionic-bilinear-product.html) and [The Plain Sesquilinear Product](the-plain-sesquilinear-product.html), for the two products with one insertion.
+- [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the four forms and their comparison.
+- [The Algebraic Norm of the Quaternionic Sesquilinear Product](the-algebraic-norm-of-the-quaternionic-sesquilinear-product.html), for the algebraic norm and its cone.
+- [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the four norms side by side.

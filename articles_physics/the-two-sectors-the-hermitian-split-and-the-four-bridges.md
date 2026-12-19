@@ -259,7 +259,7 @@ The algebra splits into the material and the informational sectors, the eigenspa
 
 ## Further Reading
 
-- [The Four Forms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the sectors, the conjugations and the trace.
+- [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html), for the sectors, the conjugations and the trace.
 - [The Four Conjugations](../articles_maths/the-four-conjugations.html), for the Klein four-group and its fixed spaces.
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the norm identity and its multiplicativity.
 - [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) and [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html), for the products and their sector behaviour.

@@ -12,7 +12,7 @@ The article asks one question about the third layer and answers it: whether it i
 
 The rest follows from reading the third layer against the first two. It keeps the multiplication table, the associativity and the non-commutativity of the quaternion layer, it changes the centre from the real line to the complex line, and it destroys the division property. The mechanism of the last is short: every unit direction of the quaternion layer, multiplied by $i$, has square $+e_t$, so the layer carries the idempotents $\tfrac12(e_t\pm i\vec u)$ and the zero divisors $(e_t+i\vec e_x)(e_t-i\vec e_x)$.
 
-**The boundaries.** The full Cayley–Dickson construction of $\mathbb{H}$, with the nine derivations of Hamilton's rules and the argument that fixes the twist, is *The Cayley–Dickson Construction of the Quaternion Algebra*, in the Quaternion Algebra category. The algebra $\mathbb{B}$, its table, its axioms and the proof that it is not a division algebra are *The Plain Bilinear Product*, above this article in this category. The element and its three coordinate systems are *The Complex Four-Dimensional Space*; the four conjugations are *The Four Conjugations*; the algebraic norms are *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions*; the zero divisors and the unit criterion are *N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)*; the general doubling and its associativity criterion are *Quadratic Forms over Algebras and Norms*; the tensor product is *Tensor Products of Algebras*.
+**The boundaries.** The full Cayley–Dickson construction of $\mathbb{H}$, with the nine derivations of Hamilton's rules and the argument that fixes the twist, is *The Cayley–Dickson Construction of the Quaternion Algebra*, in the Quaternion Algebra category. The algebra $\mathbb{B}$, its table, its axioms and the proof that it is not a division algebra are *The Plain Bilinear Product*, above this article in this category. The element and its three coordinate systems are *The Complex Four-Dimensional Space*; the four conjugations are *The Four Conjugations*; the algebraic norms are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*; the zero divisors and the unit criterion are *N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)*; the general doubling and its associativity criterion are *Quadratic Forms over Algebras and Norms*; the tensor product is *Tensor Products of Algebras*.
 
 **What the construction uses.** One unit for the first rung, $\vec e_z$; one unit for the second, $\vec e_x$; one scalar for the third, $i$. The third vector direction, $\vec e_y$, is computed and not adjoined, $\vec e_y=\vec e_z\vec e_x$. The letters j and k are not used at any layer: the three directions keep the letters $x$, $y$ and $z$, and the remaining letter is the scalar $i$.
 
@@ -188,7 +188,7 @@ $$
 Z(\mathbb{B})=\{Q_te_t\}=\mathbb{C}e_t ,
 $$
 
-of real dimension two. *Proof.* The commutator $[X,Y]=XY-YX$ with a vector unit reads $[\tilde Q,\vec e_x]=2Q_z\vec e_y-2Q_y\vec e_z$, which vanishes exactly when $Q_y=Q_z=0$, and the two other commutators are its cyclic permutations. So centrality forces the three vector coefficients to vanish, and conversely every $Q_te_t$ is central because $i$ commutes with the four units. This is §*The Scalars Are the Centre* of *The Plain Bilinear Product*, read in the coordinates of the construction.
+of real dimension two. *Proof.* The commutator $[X,Y]=XY-YX$ with a vector unit reads $[\tilde Q,\vec e_x]=2Q_z\vec e_y-2Q_y\vec e_z$, which vanishes exactly when $Q_y=Q_z=0$, and the two other commutators are its cyclic permutations. So centrality forces the three vector coefficients to vanish, and conversely every $Q_te_t$ is central because $i$ commutes with the four units. This is the centre computation of *Centre, Invertibles, Zero Divisors and Division Algebras*, read in the coordinates of the construction.
 
 **The centre across the layers.** The centre grows at the first rung, shrinks at the second and grows again at the third.
 
@@ -231,7 +231,7 @@ $$
 (e_t+i\vec e_x)(e_t-i\vec e_x)=e_t^2-(i\vec e_x)^2=e_t-e_t=0 .
 $$
 
-This is the witness of §*Central Simplicity and the Absence of Division* of *The Plain Bilinear Product*, and the two accounts agree.
+This is the witness of *N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)*, and the two accounts agree.
 
 **The division property is gone.** In $\mathbb{H}$ the only idempotents are $0$ and $e_t$, because $x^2=x$ gives $x(x-e_t)=0$ and the algebra has no zero divisors. In $\mathbb{B}$ every $\Pi_+$ of the family is a non-zero idempotent which is not the unit, so no such element is invertible, and the algebra is not a division algebra. The layer has kept the table and the associativity of $\mathbb{H}$ and has lost the property that made the table a division table.
 
@@ -286,7 +286,7 @@ $$
 
 Its real part is $\sum_k q_k^2-\sum_k(q'_k)^2$, a form of inertia $(4,4)$ on the eight real coordinates, and its imaginary part is $2\sum_k q_kq'_k$. The norm of the layer is therefore not definite, and the identity $\tilde Q\tilde Q^{\natural}=Ne_t$ no longer forces $\tilde Q=0$.
 
-**Multiplicativity.** The norm is multiplicative, $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$, by *The Four Algebraic Norms of the Biquaternions*. In the coordinates of the construction it is the reduced norm of the layer, and its multiplicativity is the four-square identity of the quaternion rung read over $\mathbb{C}$.
+**Multiplicativity.** The norm is multiplicative, $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$, by *The Table of the Four Algebraic Norms*. In the coordinates of the construction it is the reduced norm of the layer, and its multiplicativity is the four-square identity of the quaternion rung read over $\mathbb{C}$.
 
 **The inverse.** If $N(\tilde Q)\neq0$ then
 
@@ -340,7 +340,7 @@ two-sided, because $\tilde Q^{\natural}\tilde Q=N(\tilde Q)e_t$ by the same comp
 | $\natural$ | the quaternion conjugation, $\mathbb{C}$-linear | *The Four Conjugations* |
 | $\bar{\cdot}$ | the coefficient conjugation, $i\mapsto-i$ | *The Four Conjugations* |
 | ${}^{*}$ | the composite $\bar{\cdot}\circ\natural$, the Hermitian conjugation | *The Four Conjugations* |
-| $N(\tilde Q)$ | $Q_t^2+Q_x^2+Q_y^2+Q_z^2$, the scalar of $\tilde Q\tilde Q^{\natural}$ | *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions* |
+| $N(\tilde Q)$ | $Q_t^2+Q_x^2+Q_y^2+Q_z^2$, the scalar of $\tilde Q\tilde Q^{\natural}$ | *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms* |
 | $\Pi_\pm$ | $\tfrac12(e_t\pm i\vec u)$, the idempotents of the layer | this article |
 | $J$ | the complex structure $\tilde Q\mapsto i\tilde Q$ | *The Four Conjugations* |
 

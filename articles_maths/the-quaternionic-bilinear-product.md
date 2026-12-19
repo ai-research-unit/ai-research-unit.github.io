@@ -8,7 +8,7 @@ $$
 \tilde Q_1\cdot^{\natural}\tilde Q_2=\tilde Q_1^{\natural}\tilde Q_2 .
 $$
 
-It is the plain product of *The Plain Bilinear Product* with the first factor read through ${}^{\natural}$; the mark ${}^{\natural}$ is carried by the dot, $\tilde Q_1\cdot^{\natural}\tilde Q_2=\tilde Q_1^{\natural}\tilde Q_2$. The space is *The Complex Four-Dimensional Space*, the conjugation ${}^{\natural}$ is defined in *The Four Conjugations*, and the comparison with the other three products is the four product articles.
+It is the plain product of *The Plain Bilinear Product* with the first factor read through ${}^{\natural}$; the mark ${}^{\natural}$ is carried by the dot, $\tilde Q_1\cdot^{\natural}\tilde Q_2=\tilde Q_1^{\natural}\tilde Q_2$. The space is *The Complex Four-Dimensional Space*, the conjugation ${}^{\natural}$ is defined in *The Four Conjugations*, and the comparison with the other three products is *Comparison of the Four Products, Their Forms and Their Halves*.
 
 ## The Definition
 
@@ -31,31 +31,6 @@ The factor ${}^{\natural}$ multiplies the three vector coefficients of the first
 | $\vec e_x$ | $-\vec e_x$ | $e_t$ | $-\vec e_z$ | $\vec e_y$ |
 | $\vec e_y$ | $-\vec e_y$ | $\vec e_z$ | $e_t$ | $-\vec e_x$ |
 | $\vec e_z$ | $-\vec e_z$ | $-\vec e_y$ | $\vec e_x$ | $e_t$ |
-
-## The Scalar–Vector Form
-
-Put $\tilde Q_1^{\natural}=Q_{1t}e_t-\vec Q_1$ and apply the scalar–vector form of the plain product:
-
-$$
-\tilde Q_1^{\natural}\tilde Q_2=(Q_{1t}Q_{2t}+(\vec Q_1,\vec Q_2))\,e_t+Q_{1t}\vec Q_2-Q_{2t}\vec Q_1-\vec Q_1\times\vec Q_2 .
-$$
-
-The scalar part is the **signless sum**
-
-$$
-\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2)=Q_{1t}Q_{2t}+(\vec Q_1,\vec Q_2)=\sum_\mu Q_{1\mu}Q_{2\mu}.
-$$
-
-The vector part changes the sign of the two mixed terms and of the cross term of the plain product.
-
-## Properties
-
-- **Bilinear.** The product is $\mathbb{C}$-linear in each argument.
-- **Left unit.** $e_t^{\natural}\tilde Q_2=\tilde Q_2$, and $e_t$ is a left identity. It is not a right identity: $\tilde Q_1^{\natural}e_t=\tilde Q_1^{\natural}\neq\tilde Q_1$ in general.
-- **Not associative.** For instance at $\tilde Q_1=\tilde Q_2=-\vec e_y$ and $\tilde Q_3=\vec e_y$, the left side is $\vec e_y$ and the right side is $-\vec e_y$. The failure is recorded with the counterexamples of the four product articles.
-- **Not the multiplication of an associative algebra.** It is $\mathbb{C}$-bilinear, but it is not associative and it has a unit on the left only.
-
-The full property table, the left multiplications and the annihilators of this product are in the four product articles.
 
 ## The General Quaternionic Bilinear Product
 
@@ -98,7 +73,7 @@ the polar form of the quadratic form $N(\tilde Q)=Q_t^2+Q_x^2+Q_y^2+Q_z^2$.
 
 *Proof.* The first display, with the four signs positive. The form is the complexification of the norm form of the quaternion algebra, written without conjugation.
 
-**Remark (the four signs).** The plain product carries $\varepsilon=(1,-1,-1,-1)$ on its scalar row; this product carries $(1,1,1,1)$. The two are the two classical forms of the algebra, the split form and the norm form, and the passage from one to the other is the insertion of ${}^{\natural}$ in the first slot. The form here is the one that is multiplicative, $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$, verified on general elements; the form of the plain product is not. The comparison is [The Four Forms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) and [The Four Algebraic Norms of the Biquaternions](the-four-algebraic-norms-of-the-biquaternions.html).
+**Remark (the four signs).** The plain product carries $\varepsilon=(1,-1,-1,-1)$ on its scalar row; this product carries $(1,1,1,1)$. The two are the two classical forms of the algebra, the split form and the norm form, and the passage from one to the other is the insertion of ${}^{\natural}$ in the first slot. The form here is the one that is multiplicative, $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$, verified on general elements; the form of the plain product is not. The comparison is [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) and [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html).
 
 **Remark (the three pieces).** The mixed part $Q_{1t}\vec Q_2-Q_{2t}\vec Q_1$ is antisymmetric in the two factors; the cross term $-\vec Q_1\times\vec Q_2$ is antisymmetric as well. Both pieces change sign under the interchange, and the whole of the symmetric part is the scalar row. This is the opposite arrangement to the plain product, where the mixed part is symmetric and the cross term alone is not.
 
@@ -139,7 +114,7 @@ $$
 
 **Remark (the three failures, named).** The right multiplication by $e_t$ is the involution and not the identity, and that single fact is the source of three of the failures above: the associator with $\tilde Q_2=\tilde Q_3=e_t$ is $\tilde Q_1-\tilde Q_1^{\natural}$, the flexing identity at $\tilde Q_2=e_t$ reads the same difference, and the right alternativity fails because the involution does not commute with itself in the wrong order. A right ideal of the product, in the sense of a subspace closed under multiplication on the right by every element, is therefore not what the algebra's right ideals are.
 
-### The Image, the Diagonal and the Scalar Part
+### The Image and the Diagonal
 
 **Proposition (the image is the whole space).** The image of the product is $\mathbb{B}$, of complex dimension $4$.
 
@@ -159,7 +134,7 @@ and the image of the diagonal is the centre $\mathbb{C}e_t$, of complex dimensio
 
 *Proof.* The operator is the left multiplication of the algebra by $\tilde Q_1^{\natural}$, and the algebra has zero divisors: $(e_t-i\vec e_x)(e_t+i\vec e_x)=e_t+\vec e_x^2=0$. The singular values are computed from the matrix of the operator in the coefficient basis.
 
-**The scalar part.** The scalar part of the product is the form $N$, of Gram matrix the identity and rank $4$. It is symmetric, nondegenerate, and its radical is zero. It is the only one of the four forms of the batch that is definite on the real quaternion subspace, where it is the sum of four squares.
+**The scalar part.** The scalar part of the product is the form $N$; its Gram matrix, inertia and null cone are in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html).
 
 ### The Two Halves of This Product
 
@@ -293,19 +268,7 @@ $$
 
 **Remark (what the operators measure).** The multiplication operators are rank-one and the quadratic representation is rank-one; the algebra has no invertible operator except the zero-dimensional one, and no element is invertible. The operators therefore carry no group: there is no inverse and no structure group, and the automorphisms of the algebra are the linear maps that preserve the form $\langle\cdot,\cdot\rangle_{\natural}$ up to a scalar and fix the line $\mathbb{C}e_t$. That group is the complex orthogonal group of the form $N$, and it acts on the algebra by its action on the form.
 
-#### The Place among the Four Symmetrisations
-
-| | this algebra | $\bullet$ | $\bullet_{*}$ | $\bullet_{\natural*}$ |
-|---|---|---|---|---|
-| image | $1$ | $4$ | $1$ | $4$ |
-| unit | none | $e_t$ | none | none |
-| Jordan identity | no | yes | no | no |
-| defect | $1$ | $0$ | $1$ | $4$ |
-| cone of squares | $\mathbb{R}e_t$ | Lorentz cone | $\mathbb{R}_{\geq0}e_t$ | $\mathbb{R}e_t$ |
-| spectrum of $L(e_t)$ | $1,0,0,0$ | $1,1,1,1$ | $1,0,0,0$ | $1,-1,-1,-1$ |
-| Peirce rules | third rule fails | all six hold | third rule fails | degenerate |
-
-**Remark (the column of the scalar product).** This is the column of the batch that is a scalar product, and its Jordan theory is the theory of a form: a defect that is a single scalar, a cone that is a line, a Peirce decomposition that collapses, and a quadratic representation of rank one. The Jordan identity fails, and the failure is the exact measure of the difference between the product and a genuine Jordan product. The companion columns show that the failure is not repairable inside the family: the only repair is to symmetrise a product with a unit, which is what the plain column does. The plain column is in addition the Jordan algebra $H_2(\mathbb{C})\cong JSpin_3$ with a norm, an order and a cone, and that reading, [The Biquaternion Algebra as a JB-Algebra](the-plain-bilinear-product.html#the-biquaternion-algebra-as-a-jb-algebra), is unavailable here and to the other two columns, because a JB-algebra is a Jordan algebra before it is anything else.
+**The comparison of the four symmetrisations.** The table is in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-symmetrisations).
 
 ### The Lie Structure of the Antisymmetric Quaternionic Product
 
@@ -426,19 +389,7 @@ with $P$ the projection.
 
 **Remark (the two groups).** The bracket has two groups attached: the group of the versor conjugations, which acts by automorphisms, and the group generated by the exponentials of the adjoint maps, which does not. The first is the classical spin group of the plain algebra, of complex dimension three; the second is not a group of automorphisms at all, and its failure is the failure of the identity. The gap between the two is the Lie-theoretic content of the defect.
 
-#### The Place among the Four Brackets
-
-| | this bracket | $\wedge$ | $\wedge_{*}$ | $\wedge_{\natural*}$ |
-|---|---|---|---|---|
-| value on $\mathbb{B}_V$ | $-\vec X\times\vec Y$ | $\vec X\times\vec Y$ | $-\vec X\times\vec Y$ | $\vec X\times\overline{\vec Y}$ |
-| mixed part | $Q_{1t}\vec Q_2-Q_{2t}\vec Q_1$ | none | $-Q_{1t}\overline{\vec Q_2}+\overline{Q_{2t}}\vec Q_1$ | none |
-| Jacobi | fails, defect $3$ | holds | fails, defect $3$ | fails, defect $3$ |
-| centre | $0$ | $\mathbb{C}e_t$ | $0$ | $\mathbb{C}e_t$ |
-| Killing form | $\operatorname{diag}(3,-2,-2,-2)$ | $\operatorname{diag}(0,-2,-2,-2)$ | $\operatorname{diag}(3,-2,-2,-2)$ | $\operatorname{diag}(0,-2,-2,-2)$ |
-| invariant form | no | yes | no | no |
-| $\exp(\operatorname{ad})$ automorphism | no | yes | no | no |
-
-**Remark (the column with a mixed part and no centre).** This column has a mixed part and no centre, and the combination is what produces the defect: the mixed part supplies the failure. The plain bracket has no mixed part and a centre and its defect is zero; this bracket has a mixed part and its defect is three; the sesquilinear plain bracket has a mixed part and its defect is three; the sesquilinear quaternionic bracket has no mixed part and its defect is three as well, and its failure comes from the conjugate-linearity of its second slot instead. A mixed part is a sufficient cause of the failure and not a necessary one.
+**The comparison of the four brackets.** The table is in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-brackets).
 
 ### The Four Composites
 
@@ -477,30 +428,7 @@ for the two halves $s=\bullet_{\natural}$ and $a=\wedge_{\natural}$ of a single 
 
 **Remark (the form against the halves).** The form $N$ is the norm form, and the identity above says that the norm of any element of the algebra splits into the norm of the symmetric half and the norm of the antisymmetric half of its product with any second element. Since the symmetric half of a pair is the scalar product of the two and the antisymmetric half is the vector part, the statement is the four-dimensional Pythagoras of the quaternion algebra, read with the norm and not with the conjugation.
 
-### The Place among the Four
-
-| | this product | $\tilde Q_1\tilde Q_2$ | $\tilde Q_1\tilde Q_2^{*}$ | $\tilde Q_1^{\natural}\tilde Q_2^{*}$ |
-|---|---|---|---|---|
-| class | $\mathbb{C}$-bilinear | $\mathbb{C}$-bilinear | sesquilinear | sesquilinear |
-| associative | no | yes | no | no |
-| unit | left | both | right | none |
-| diagonal image | $\mathbb{C}e_t$ | $\mathbb{B}$ | the Hermitian subspace | $\mathbb{B}$ |
-| trace form | $N$, rank $4$ | $P$, rank $4$ | $H$, rank $4$ | $K$, rank $4$ |
-| $\tau(s,a)=0$ for all arguments | yes | no | yes | no |
-| Jacobi defect | $3$ | $0$ | $3$ | $3$ |
-| Jordan defect | $1$ | $0$ | $1$ | $4$ |
-
-**Remark (the smallest pair of defects).** This column carries the smallest nonzero defects of the batch, three for the bracket and one for the symmetric product, and both are the defects of the same object: the failure of the right multiplication by $e_t$ to be the identity. The plain sesquilinear product has the same two numbers with the roles of the sides exchanged, and the general quaternionic sesquilinear product has the largest, three and four. The pattern is read across the four families.
-
-## The Quaternionic Form
-
-**The quaternionic form, written $N$.**
-
-$$
-N(\tilde Q_1,\tilde Q_2)=\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2)=Q_{1t}Q_{2t}+(\vec Q_1,\vec Q_2),
-$$
-
-the scalar part of the general quaternionic bilinear product: the same form as $\langle\cdot,\cdot\rangle$ read through the quaternion conjugation of the first slot, differing from it by the sign of the vector part alone. It is symmetric, $\mathbb{C}$-bilinear and complex-valued, its Gram matrix is the identity $\mathrm I_4$, and its realification is of inertia $(4,4)$. It is non-degenerate. Its null set is the zero-divisor cone $\mathcal N=\{\langle\tilde Q,\tilde Q\rangle_{\natural}=0\}$, of real dimension six, the null cone.
+**The comparison of the four products.** The table is in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-products).
 
 ## Summary
 
@@ -522,3 +450,6 @@ the scalar part of the general quaternionic bilinear product: the same form as $
 - [The Plain Bilinear Product](the-plain-bilinear-product.html), for the product of which this is the twist, and for the table of the basis products.
 - [The Four Conjugations](the-four-conjugations.html), for ${}^{\natural}$.
 - [The Plain Sesquilinear Product](the-plain-sesquilinear-product.html) and [The Quaternionic Sesquilinear Product](the-quaternionic-sesquilinear-product.html), for the two products with the star.
+- [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the four forms and their comparison.
+- [The Algebraic Norm of the Quaternionic Bilinear Product](the-algebraic-norm-of-the-quaternionic-bilinear-product.html), for the algebraic norm and its cone.
+- [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the four norms side by side.

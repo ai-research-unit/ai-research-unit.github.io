@@ -25,7 +25,7 @@ The two displays are $L(\tilde Q)=\mathrm I_2\otimes A$ and $R(\tilde Q)=A^{\mat
 
 **The result in one line.** In this frame each of the twelve words is a word in the two blocks $A_1$ and $A_2$ and in the three block companions $A^{\natural}=\sigma_2A^{\mathsf T}\sigma_2$, $A^{c}=\sigma_2\overline{A}\sigma_2$ and $A^{*}=A^{\dagger}$; the four forms are $\tfrac14$ times the four $4\times4$ trace words, which is $\tfrac12$ times the four block trace words; the symmetric part of the quaternionic product is $N(\tilde Q_1,\tilde Q_2)\mathrm I_2$; and the Gram matrices of the four forms in this frame are half-integer arrays of which only the Hermitian one is diagonal, where the axis-free frame has the sign matrix and the identity.
 
-**Boundaries.** The frame, the block and the two displays are *$M_4(\mathbb{C})$ Pauli Representation*; this article takes them and does not rebuild them. The change of frame in general is *Families of Matrix Representations*. The four general products and the twelve products are *The Relations of the Four Products* and *Symmetric and Antisymmetric Decomposition of the Four General Products*. The four forms and the four norms without matrices are *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions*. The same content in the coefficient basis is *$M_4(\mathbb{C})$ Axis-Free Representation : Products, Forms and Norms*, and at the element size it is *$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms*.
+**Boundaries.** The frame, the block and the two displays are *$M_4(\mathbb{C})$ Pauli Representation*; this article takes them and does not rebuild them. The change of frame in general is *Families of Matrix Representations*. The four general products and the twelve products are *The Relations of the Four Products* and *Symmetric and Antisymmetric Decomposition of the Four General Products*. The four forms and the four norms without matrices are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*. The same content in the coefficient basis is *$M_4(\mathbb{C})$ Axis-Free Representation : Products, Forms and Norms*, and at the element size it is *$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms*.
 
 ## The Two Elements in the Peirce Frame
 
@@ -195,7 +195,7 @@ $$
 H=\tfrac14\operatorname{Tr}(L_1L_2^{\dagger})=\tfrac12\operatorname{Tr}(A_1A_2^{\dagger}),\qquad
 \mathrm{Kr}=\tfrac14\operatorname{Tr}(L_1^{\mathsf T}L_2^{\dagger})=\tfrac12\operatorname{Tr}(A_1^{\natural}A_2^{\dagger}),
 $$
-with the letters and the names of *The Four Forms over the Biquaternion Algebra*: the plain form $P$, the quaternionic form $N$, the Hermitian form $H$ and the Krein form $\mathrm{Kr}$.
+with the letters and the names of *Comparison of the Four Products, Their Forms and Their Halves*: the plain form $P$, the quaternionic form $N$, the Hermitian form $H$ and the Krein form $\mathrm{Kr}$.
 
 **The factor of two.** Each $4\times4$ word is twice the block word, and the reason is the trace rule of the tensor product,
 $$
@@ -293,7 +293,7 @@ $$
 H=\tfrac14\operatorname{Tr}(L^{\dagger}L)=\tfrac12\operatorname{Tr}(A^{\dagger}A),\qquad
 \mathrm{Kr}=\tfrac14\operatorname{Tr}(L^{\mathsf T}L^{\dagger})=\tfrac12\operatorname{Tr}(A^{\natural}A^{\dagger}).
 $$
-The four letters, the four coordinate expressions and the four inertias are those of *The Four Forms over the Biquaternion Algebra*.
+The four letters, the four coordinate expressions and the four inertias are those of *Comparison of the Four Products, Their Forms and Their Halves*.
 
 **The quaternionic norm is an eigenvalue of the block.** The second word is not merely a trace:
 $$
@@ -325,7 +325,7 @@ which is positive on the centre and negative on the vector subspace, of inertia 
 | $H$ | $\tfrac14\operatorname{Tr}(L^{\dagger}L)$ | $\tfrac12\lVert A\rVert^2_{\mathrm{HS}}$ | no | yes | $\mathbb{R}$ |
 | $\mathrm{Kr}$ | $\tfrac14\operatorname{Tr}(L^{\mathsf T}L^{\dagger})$ | $\tfrac12\operatorname{Tr}(A^{\natural}A^{\dagger})$ | no | no | $\mathbb{R}$ |
 
-The multiplicativity column is that of *The Four Algebraic Norms of the Biquaternions*; the two word columns are the contribution of this article, and the block column is the one that shows why $N$ is written $\det A$: at the element size the only multiplicative word is the determinant itself.
+The multiplicativity column is that of *The Table of the Four Algebraic Norms*; the two word columns are the contribution of this article, and the block column is the one that shows why $N$ is written $\det A$: at the element size the only multiplicative word is the determinant itself.
 
 **The defect of the plain norm.** Write $\tilde Q_a=s_a+\vec Q_a$ with $s_a=Q_{at}$. Then
 $$
@@ -410,7 +410,7 @@ The Gram matrices of the four forms in this frame are half-integer arrays, of wh
 - [$M_4(\mathbb{C})$ Pauli Representation](m4c-pauli-representation.html), for the frame, the two displays and the compression.
 - [$M_4(\mathbb{C})$ Axis-Free Representation : Products, Forms and Norms](m4c-axis-free-representation-products-forms-norms.html), for the same content in the coefficient basis, with the transpose as the conjugation.
 - [$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms](m2c-pauli-representation-products-forms-norms.html), for the same content at the element size.
-- [The Four Forms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) and [The Four Algebraic Norms of the Biquaternions](the-four-algebraic-norms-of-the-biquaternions.html), for the four forms and the four norms without matrices.
+- [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) and [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the four forms and the four norms without matrices.
 - [Symmetric and Antisymmetric Decomposition of the Four General Products](the-plain-bilinear-product.html), for the two exchanges and the twelve products.
 - [Families of Matrix Representations](families-of-matrix-representations.html), for the change of frame and the congruence of the Gram matrices.
 - [The Four Conjugations](the-four-conjugations.html), for the three conjugations.

@@ -20,7 +20,7 @@ The scalar part is $\mathrm{Sc}$, the complex bilinear products of the vector pa
 
 **The result in one line.** In this frame the four forms are the four quarter-traces $\tfrac14\operatorname{Tr}(L_1L_2)$, $\tfrac14\operatorname{Tr}(L_1^{\mathsf T}L_2)$, $\tfrac14\operatorname{Tr}(L_1L_2^{\dagger})$ and $\tfrac14\operatorname{Tr}(L_1^{\mathsf T}L_2^{\dagger})$; the symmetric part of the plain product is the anticommutator and the antisymmetric part is the commutator, which is traceless; and the symmetric part of the quaternionic product is the quaternionic form times the identity, so that $L_1^{\mathsf T}L_2+L_2^{\mathsf T}L_1$ is a scalar matrix.
 
-**Boundaries.** The frame, the two families and the switch are *$M_4(\mathbb{C})$ Axis-Free Representation*; this article takes the matrices from there and never rebuilds them. The general theory of the change of frame is *Families of Matrix Representations*. The four general products and the twelve products are *The Relations of the Four Products* and *Symmetric and Antisymmetric Decomposition of the Four General Products*. The four forms and the four norms, on the algebra and without matrices, are *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions*. The same content at the element size is *$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms*, and in the matrix-unit basis it is *$M_4(\mathbb{C})$ Pauli Representation : Products, Forms and Norms*.
+**Boundaries.** The frame, the two families and the switch are *$M_4(\mathbb{C})$ Axis-Free Representation*; this article takes the matrices from there and never rebuilds them. The general theory of the change of frame is *Families of Matrix Representations*. The four general products and the twelve products are *The Relations of the Four Products* and *Symmetric and Antisymmetric Decomposition of the Four General Products*. The four forms and the four norms, on the algebra and without matrices, are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*. The same content at the element size is *$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms*, and in the matrix-unit basis it is *$M_4(\mathbb{C})$ Pauli Representation : Products, Forms and Norms*.
 
 ## The Two Elements and Their Three Companion Matrices
 
@@ -205,7 +205,7 @@ $$
 H(\tilde Q_1,\tilde Q_2)=\tfrac14\operatorname{Tr}(L_1L_2^{\dagger}),\qquad
 \mathrm{Kr}(\tilde Q_1,\tilde Q_2)=\tfrac14\operatorname{Tr}(L_1^{\mathsf T}L_2^{\dagger}).
 $$
-The four letters and the four names are those of *The Four Forms over the Biquaternion Algebra*: the plain form $P$, the quaternionic form $N$, the Hermitian form $H$ and the Krein form $\mathrm{Kr}$.
+The four letters and the four names are those of *Comparison of the Four Products, Their Forms and Their Halves*: the plain form $P$, the quaternionic form $N$, the Hermitian form $H$ and the Krein form $\mathrm{Kr}$.
 
 **The two bilinear rows are polynomial and the two sesquilinear rows are not.** The first two words use $L$ and its transpose only. The last two use the dagger, which is the conjugate transpose, so they are $\mathbb{R}$-linear in each entry rather than $\mathbb{C}$-linear. This is the matrix form of the difference between the two families: a bilinear form is a polynomial in the coordinates, and a sesquilinear form needs a conjugation. The split is visible in the words and nowhere else, and it is the reason the four rows of the table of §*The Twelve Products* fall into two pairs.
 
@@ -231,7 +231,7 @@ $$
 \operatorname{Sc}f(\tilde Q_1,\tilde Q_2)=\operatorname{Sc}f^{\mathrm{s}}(\tilde Q_1,\tilde Q_2),\qquad
 \operatorname{Sc}f^{\mathrm{a}}(\tilde Q_1,\tilde Q_2)=0,
 $$
-which is the trace statement of §*The Symmetric and the Antisymmetric Part* divided by four. The four forms are therefore forms on the symmetrised products, and the antisymmetric half of the twelve products carries no form at all. This is the reading of §*Why the Other Eight Operations Add No New Form* of *The Four Forms over the Biquaternion Algebra*, done in the frame.
+which is the trace statement of §*The Symmetric and the Antisymmetric Part* divided by four. The four forms are therefore forms on the symmetrised products, and the antisymmetric half of the twelve products carries no form at all. This is the reading of §*Why the Other Eight Operations Add No New Form* of *Comparison of the Four Products, Their Forms and Their Halves*, done in the frame.
 
 ## The Trace
 
@@ -302,7 +302,7 @@ $$
 P(\tilde Q)=\tfrac14\operatorname{Tr}(L^2),\qquad N(\tilde Q)=\tfrac14\operatorname{Tr}(L^{\mathsf T}L),\qquad
 H(\tilde Q)=\tfrac14\operatorname{Tr}(L^{\dagger}L),\qquad \mathrm{Kr}(\tilde Q)=\tfrac14\operatorname{Tr}(L^{\mathsf T}L^{\dagger}).
 $$
-The quarter is the dimension of the carrier, and §*The Factors* accounts for it. The four letters, the four coordinate expressions and the four inertias are those of *The Four Forms over the Biquaternion Algebra*; the words are new here.
+The quarter is the dimension of the carrier, and §*The Factors* accounts for it. The four letters, the four coordinate expressions and the four inertias are those of *Comparison of the Four Products, Their Forms and Their Halves*; the words are new here.
 
 **The quaternionic norm is an eigenvalue.** The second word is not merely a trace:
 $$
@@ -333,7 +333,7 @@ which is of inertia $(2,6)$ on the real algebra.
 | $H$ | $\tfrac14\operatorname{Tr}(L^{\dagger}L)$ | no | yes | $\mathbb{R}$ |
 | $\mathrm{Kr}$ | $\tfrac14\operatorname{Tr}(L^{\mathsf T}L^{\dagger})$ | no | no | $\mathbb{R}$ |
 
-The multiplicativity column is *The Four Algebraic Norms of the Biquaternions*, §*What the Four Algebraic Norms Separate*; the four words are the new column, and each of them is a trace of a word of degree two in one matrix.
+The multiplicativity column is *The Table of the Four Algebraic Norms*, §*What the Four Algebraic Norms Separate*; the four words are the new column, and each of them is a trace of a word of degree two in one matrix.
 
 **The defect of the plain norm, in closed form.** Write $\tilde Q_a=s_a+\vec Q_a$ with $s_a=Q_{at}$. Then
 $$
@@ -419,7 +419,7 @@ The frame's contribution is one line: the transpose is the quaternion conjugatio
 - [$M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the frame, the two families and the switch.
 - [$M_4(\mathbb{C})$ Pauli Representation : Products, Forms and Norms](m4c-pauli-representation-products-forms-norms.html), for the same content in the Peirce frame, with the two tensor factors separated.
 - [$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms](m2c-pauli-representation-products-forms-norms.html), for the same content at the element size.
-- [The Four Forms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) and [The Four Algebraic Norms of the Biquaternions](the-four-algebraic-norms-of-the-biquaternions.html), for the four forms and the four norms without matrices.
+- [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) and [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the four forms and the four norms without matrices.
 - [Symmetric and Antisymmetric Decomposition of the Four General Products](the-plain-bilinear-product.html), for the two exchanges and the twelve products.
 - [The Relations of the Four Products](the-plain-bilinear-product.html), for the four products.
 - [Families of Matrix Representations](families-of-matrix-representations.html), for the change of frame and the general theory of the two families.

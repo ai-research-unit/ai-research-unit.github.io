@@ -332,7 +332,7 @@ The moral is the one the whole article has developed. An exchange of information
 The conventions and the results taken over from the relativity series are those of the following companion articles:
 
 - Companion article *Introduction to the Biquaternion Universe*, for the notation, the biquaternion norm and the causal trichotomy.
-- Companion article *Algebra and Element Conventions*, for the algebra and basis, the four conjugations, the real subspaces and the metric (its three levels are ruled on in *The Four Forms over the Biquaternion Algebra*).
+- Companion article *Algebra and Element Conventions*, for the algebra and basis, the four conjugations, the real subspaces and the metric (its three levels are ruled on in *Comparison of the Four Products, Their Forms and Their Halves*).
 - Companion article *Four-Vectors and the Interval*, for the material four-vector, the interval and the proper-time parametrization.
 - Companion article *States, Observables and the Born Weight*, for the Hermitian sector and its distinct informational interpretation.
 - Companion article *Causality and the Light Cone as an Information Barrier in Biquaternionic Form*, for the causal order, the relative-velocity bound and the cone as the characteristic cone of the wave operator.

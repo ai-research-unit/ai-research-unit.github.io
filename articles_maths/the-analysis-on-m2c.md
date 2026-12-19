@@ -6,7 +6,7 @@
 
 The article sets the measure, integrates the Gaussian density and the fundamental invariant, treats the algebra of polynomial functions and the derivative of the determinant, computes the Jacobian of the exponential at the origin, and records the Haar measure of the unitary group. It assumes *The Topology of $M_2(\mathbb{C})$*, *The Exponential of a $2\times2$ Matrix and Its Image* and *The Cartan Decomposition of $\mathrm{GL}_2(\mathbb{C})$*.
 
-It follows the biquaternion article *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions* for the same densities in the eight real coordinates.
+It follows the biquaternion article *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms* for the same densities in the eight real coordinates.
 
 ## Measure and Integration
 

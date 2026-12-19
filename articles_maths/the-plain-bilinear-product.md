@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The space of *The Complex Four-Dimensional Space* carries four products. This article defines the first, the **plain product**, and with it the space becomes the biquaternion algebra $\mathbb{B}$. The other three products are *The Quaternionic Bilinear Product*, *The Plain Sesquilinear Product* and *The Quaternionic Sesquilinear Product*; their comparison is the four product articles. The element and the conjugations are the matter of *The Complex Four-Dimensional Space* and *The Four Conjugations*.
+The space of *The Complex Four-Dimensional Space* carries four products. This article defines the first, the **plain product**, and with it the space becomes the biquaternion algebra $\mathbb{B}$. The other three products are *The Quaternionic Bilinear Product*, *The Plain Sesquilinear Product* and *The Quaternionic Sesquilinear Product*; their comparison is *Comparison of the Four Products, Their Forms and Their Halves*. The element and the conjugations are the matter of *The Complex Four-Dimensional Space* and *The Four Conjugations*. The general centre and division notions are *Centre, Invertibles, Zero Divisors and Division Algebras*; the centre and the two-sided ideals are *The Centre Subspace and the Vector Subspace* and *The Ideals, the Centre and the Simplicity of $M_2(\mathbb{C})$*; the zero divisors and the absence of division are *The Scalar $N$ and the Annihilators in the Biquaternion Algebra* and *N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)*.
 
 **Definition (the plain product).** It is the $\mathbb{C}$-bilinear product on the space fixed on the basis by
 
@@ -31,35 +31,6 @@ $$
 
 The table gives the product of a basis element on the left by a basis element on the right. The complex coefficients are scalars and are not affected by the product.
 
-## The Scalar–Vector Form
-
-Write $\tilde Q_1=Q_{1t}e_t+\vec Q_1$ and $\tilde Q_2=Q_{2t}e_t+\vec Q_2$. On the vector subspace introduce the two complex bilinear products
-
-$$
-(\vec Q_1,\vec Q_2)=Q_{1x}Q_{2x}+Q_{1y}Q_{2y}+Q_{1z}Q_{2z},
-$$
-
-$$
-\vec Q_1\times\vec Q_2=(Q_{1y}Q_{2z}-Q_{1z}Q_{2y})\vec e_x+(Q_{1z}Q_{2x}-Q_{1x}Q_{2z})\vec e_y+(Q_{1x}Q_{2y}-Q_{1y}Q_{2x})\vec e_z .
-$$
-
-**Proposition (the scalar–vector form).** The plain product is
-
-$$
-\boxed{\;\tilde Q_1\tilde Q_2=(Q_{1t}Q_{2t}-(\vec Q_1,\vec Q_2))\,e_t+Q_{1t}\vec Q_2+Q_{2t}\vec Q_1+\vec Q_1\times\vec Q_2\;}.
-$$
-
-*Proof.* Expand the product of $Q_{1t}e_t+\vec Q_1$ and $Q_{2t}e_t+\vec Q_2$. The scalar terms give $Q_{1t}Q_{2t}e_t$; the scalar–vector terms give $Q_{1t}\vec Q_2$ and $Q_{2t}\vec Q_1$; the vector–vector term gives $\vec Q_1\vec Q_2=(-(\vec Q_1,\vec Q_2))e_t+\vec Q_1\times\vec Q_2$, since $\vec e_k^{2}=-e_t$ and the cross terms antisymmetrise. The four terms are the formula.
-
-The scalar part and the vector part of the plain product are therefore
-
-$$
-\mathrm{Sc}(\tilde Q_1\tilde Q_2)=Q_{1t}Q_{2t}-(\vec Q_1,\vec Q_2),\qquad
-\mathrm{Vec}(\tilde Q_1\tilde Q_2)=Q_{1t}\vec Q_2+Q_{2t}\vec Q_1+\vec Q_1\times\vec Q_2 .
-$$
-
-The dot product and the cross product are the two products of the vector parts; the dot is symmetric and the cross is alternating, and both are $\mathbb{C}$-bilinear.
-
 ## The Algebra Axioms
 
 **Theorem (the biquaternion algebra).** With the plain product, the space is an associative algebra with unit over $\mathbb{C}$, of complex dimension $4$.
@@ -84,16 +55,6 @@ as $\mathbb{C}$-algebras, where $\mathbb{H}$ is constructed on the real span of 
 
 The theorem is the content of the phrase *complex scalar extension*: the algebra $\mathbb{B}$ has the same table as $\mathbb{H}$ and the coefficients are complex. The construction names no axis: the three vector units enter alike, and the scalar imaginary $i$ enters as a coefficient, not as a vector unit. The construction and its uniqueness are *The Axis-Free Construction of the Biquaternion Algebra*.
 
-## The Centre, the Structure Map and Simplicity
-
-**Proposition (the centre).** The centre of $\mathbb{B}$ is the scalar line $\mathbb{C}e_t$.
-
-*Proof.* An element commutes with $e_t$ always. It commutes with $\vec e_x,\vec e_y,\vec e_z$ exactly when its vector part is zero: for a pure vector $\vec X$, $\vec e_x\vec X-\vec X\vec e_x=2\vec e_x\times\vec X$, which is zero for all three $\vec e_x$ only when $\vec X=0$. Hence the centre is $\mathbb{C}e_t$.
-
-**The structure map.** The map $\eta:\mathbb{C}\to\mathbb{B}$, $\eta(\lambda)=\lambda e_t$, is a ring homomorphism with image the centre; the scalar imaginary is $\eta(i)=ie_t$, written $i$ in the algebra. The commutant of $\mathbb{B}$ in its endomorphisms is the centre, and the $\mathbb{C}$-scalars act by multiplication by $\eta(\lambda)$.
-
-**Central simplicity.** The algebra $\mathbb{B}$ is central simple over $\mathbb{C}$: its centre is $\mathbb{C}e_t$ and it has no proper non-zero two-sided ideal. A non-zero two-sided ideal contains an element $\tilde Q$; multiplying by $\tilde Q^{\natural}$ and using $\tilde Q\tilde Q^{\natural}=Ne_t$ gives either $N\neq0$, hence $e_t$ is in the ideal, or $N=0$ on a non-zero element, and then the annihilator computation of *The Scalar $N$ and the Annihilators in the Biquaternion Algebra* still gives a non-zero central element in the ideal. The algebra is the complex algebra $\mathsf{M}_2(\mathbb{C})$, by *$M_2(\mathbb{C})$ Pauli Representation*.
-
 ## Generators and the Presentation
 
 **Theorem (the presentation).** The algebra is generated by two elements satisfying the quaternion relations; writing $x=\vec e_x$ and $y=\vec e_y$, the algebra is the complex algebra on generators $x,y$ with
@@ -106,21 +67,7 @@ which gives $z^{2}=-1$ and the cyclic products of the table. Every element is a 
 
 *Proof.* The four elements $e_t,\vec e_x,\vec e_y,\vec e_x\vec e_y$ are a basis by the table, the relations hold by the table, and the algebra is four-dimensional, so the presented algebra maps isomorphically onto $\mathbb{B}$.
 
-**The two generators are not the data.** The choice of two of the three vector units as generators is a convenience of the presentation; the cyclic order of the three labels is the one free sign of the table. The cyclic order of the three labels is the one free sign of the table.
-
-## No Division
-
-**Proposition (zero divisors).** The algebra has zero divisors and is not a division algebra. Explicitly,
-
-$$
-(e_t+i\vec e_x)(e_t-i\vec e_x)=0,\qquad (e_t+i\vec e_x)(e_t+i\vec e_x)=2(e_t+i\vec e_x),
-$$
-
-and both factors are non-zero.
-
-*Proof.* By the scalar–vector form, $(e_t+i\vec e_x)(e_t-i\vec e_x)=e_t-(i\vec e_x)(i\vec e_x)=e_t+i^{2}\vec e_x^{2}=e_t-(-e_t)=0$, using $\vec e_x^{2}=-e_t$ and $i^{2}=-1$. The second product is $e_t+2i\vec e_x+i^{2}\vec e_x^{2}=2e_t+2i\vec e_x$.
-
-The zero divisors are the elements of zero quaternionic norm $N=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$ and the non-invertible elements are exactly those; they are *The Scalar $N$ and the Annihilators in the Biquaternion Algebra* and *N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)*. No form and no norm are used in the present article.
+**The two generators are not the data.** The choice of two of the three vector units as generators is a convenience of the presentation; the cyclic order of the three labels is the one free sign of the table.
 
 ## The General Plain Bilinear Product
 
@@ -154,18 +101,33 @@ The rule is linear in the four coordinates of $\tilde Q_1$ and linear in the fou
 
 ### The Scalar–Vector Form
 
-Adding and subtracting the ranks of the two factors gives the compact form.
+Write $\tilde Q_1=Q_{1t}e_t+\vec Q_1$ and $\tilde Q_2=Q_{2t}e_t+\vec Q_2$. On the vector subspace introduce the two complex bilinear products
+
+$$
+(\vec Q_1,\vec Q_2)=Q_{1x}Q_{2x}+Q_{1y}Q_{2y}+Q_{1z}Q_{2z},
+$$
+
+$$
+\vec Q_1\times\vec Q_2=(Q_{1y}Q_{2z}-Q_{1z}Q_{2y})\vec e_x+(Q_{1z}Q_{2x}-Q_{1x}Q_{2z})\vec e_y+(Q_{1x}Q_{2y}-Q_{1y}Q_{2x})\vec e_z .
+$$
 
 **Theorem (the scalar–vector form).** For all $\tilde Q_1,\tilde Q_2$,
 $$
-\boxed{\;\tilde Q_1\tilde Q_2=\bigl(Q_{1t}Q_{2t}-(\vec Q_1,\vec Q_2)\bigr)+Q_{1t}\vec Q_2+Q_{2t}\vec Q_1+\vec Q_1\times\vec Q_2\;}
+\boxed{\;\tilde Q_1\tilde Q_2=\bigl(Q_{1t}Q_{2t}-(\vec Q_1,\vec Q_2)\bigr)e_t+Q_{1t}\vec Q_2+Q_{2t}\vec Q_1+\vec Q_1\times\vec Q_2\;}
 $$
 
 *Proof.* In the coordinate rule, the coefficient of $e_t$ is the sum of the four products with the three vector signs negative, that is $Q_{1t}Q_{2t}-(\vec Q_1,\vec Q_2)$. The coefficient of $\vec e_x$ has the two diagonal terms $Q_{1t}Q_{2x}+Q_{1x}Q_{2t}$ plus $Q_{1y}Q_{2z}-Q_{1z}Q_{2y}$, which is the $\vec e_x$-coordinate of $\vec Q_1\times\vec Q_2$; the other two coordinates are the same computation. Computed exactly on general elements.
 
-The scalar part is $\mathrm{Sc}(\tilde Q_1\tilde Q_2)=\sum_{\mu}\varepsilon_\mu Q_{1\mu}Q_{2\mu}$ with $\varepsilon=(1,-1,-1,-1)$, and the vector part is the two mixed terms and the cross term. Three readings follow at once.
+The scalar part and the vector part of the product are therefore
 
-**Remark (the three pieces).** The scalar part is the **plain form** $P(\tilde Q_1,\tilde Q_2)$, a symmetric $\mathbb{C}$-bilinear form of Gram matrix $\operatorname{diag}(1,-1,-1,-1)$ and rank $4$, read with its hyperbolic basis and its index in [The Four Forms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html). The mixed part $Q_{1t}\vec Q_2+Q_{2t}\vec Q_1$ is symmetric in the two factors. The cross term $\vec Q_1\times\vec Q_2$ is the only piece that changes sign under the interchange, and it is the whole of the antisymmetric part.
+$$
+\mathrm{Sc}(\tilde Q_1\tilde Q_2)=Q_{1t}Q_{2t}-(\vec Q_1,\vec Q_2),\qquad
+\mathrm{Vec}(\tilde Q_1\tilde Q_2)=Q_{1t}\vec Q_2+Q_{2t}\vec Q_1+\vec Q_1\times\vec Q_2 .
+$$
+
+The scalar part is also $\mathrm{Sc}(\tilde Q_1\tilde Q_2)=\sum_{\mu}\varepsilon_\mu Q_{1\mu}Q_{2\mu}$ with $\varepsilon=(1,-1,-1,-1)$. The dot product is symmetric and the cross product is alternating, and both are $\mathbb{C}$-bilinear. Three readings follow at once.
+
+**Remark (the three pieces).** The scalar part is the **plain form** $P(\tilde Q_1,\tilde Q_2)$, a symmetric $\mathbb{C}$-bilinear form of Gram matrix $\operatorname{diag}(1,-1,-1,-1)$ and rank $4$, read with its hyperbolic basis and its index in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html). The mixed part $Q_{1t}\vec Q_2+Q_{2t}\vec Q_1$ is symmetric in the two factors. The cross term $\vec Q_1\times\vec Q_2$ is the only piece that changes sign under the interchange, and it is the whole of the antisymmetric part.
 
 ### The Laws It Keeps and the Laws It Loses
 
@@ -199,7 +161,7 @@ for all $\tilde Q_1,\tilde Q_2,\tilde Q_3\in\mathbb{B}$.
 
 **Remark (the pattern, and the check behind it).** The three other products have $e_t$ on the left alone, on the right alone, and on neither side. Each of the eight linear systems, two sides to a product, was solved here and has the residual zero exactly where the pattern says; the solution is unique wherever it exists.
 
-### The Image, the Diagonal and the Scalar Part
+### The Image and the Diagonal
 
 **Proposition (the image is the whole space).** The image of the product is $\mathbb{B}$, of complex dimension $4$.
 
@@ -218,7 +180,7 @@ $$
 $$
 because the antisymmetric half is alternating and cancels on the diagonal. The antisymmetric half is therefore invisible to every power map and is recovered from the product only through the commutator. The consequence for the block is The Specificities of the Symmetric Plain Algebra of the Biquaternions, where the identity of the two squares is the first of the specificities.
 
-**The scalar part.** The scalar part of the product is the form $P$, with Gram matrix $\operatorname{diag}(1,-1,-1,-1)$ and rank $4$. It is symmetric and nondegenerate, its radical is zero, and its isotropic cone is $\langle\tilde Q\rangle_{P}=Q_t^2-Q_x^2-Q_y^2-Q_z^2=0$.
+**The scalar part.** The scalar part of the product is the form $P$; its Gram matrix, inertia and null cone are in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html).
 
 ### The Two Halves of This Product
 
@@ -315,7 +277,7 @@ so a square has scalar part $T=t^2+\lvert\vec s\rvert^2$ and vector part $i\vec 
 
 **Remark (the cone in the two forms).** The condition $t\geq\lvert\vec s\rvert$ is the condition $\langle\tilde H\rangle_{P}\geq0$ written in the Hermitian coordinates, and it is also $K(\tilde H,\tilde H)\geq0$ with $\tilde H$ in the closed positive cone of the Krein form; the two forms agree on $\mathbb{B}_{\Psi}$ up to the sign of the vector terms. The cone is proper, pointed, closed, and it has a nonempty interior, the set $t>\lvert\vec s\rvert$. Its boundary $t=\lvert\vec s\rvert$ consists of squares of non-invertible elements, since the Jordan determinant $t^2-\lvert\vec s\rvert^2$ vanishes there, and each ray of the boundary is an extreme ray.
 
-**Remark (the comparison).** Of the four cones of squares, this one is the largest proper one. The symmetric plain sesquilinear product gives the ray $\mathbb{R}_{\geq0}e_t$, and the two remaining symmetrisations give the whole line $\mathbb{R}e_t$, which is not a cone but a line. The four are read together in [Hermitian Squares and the Algebraic Positive Cone](hermitian-squares-and-the-algebraic-positive-cone.html) and in the comparison table of the last section.
+**Remark (the comparison).** Of the four cones of squares, this one is the largest proper one. The symmetric plain sesquilinear product gives the ray $\mathbb{R}_{\geq0}e_t$, and the two remaining symmetrisations give the whole line $\mathbb{R}e_t$, which is not a cone but a line. The four are read together in [Hermitian Squares and the Algebraic Positive Cone](hermitian-squares-and-the-algebraic-positive-cone.html) and in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-symmetrisations).
 
 #### The Peirce Theory
 
@@ -392,20 +354,7 @@ equals $\tfrac12\bigl(\tilde Q_2\tilde Q_1\tilde Q_3+\tilde Q_3\tilde Q_1\tilde 
 
 #### The Place among the Four Symmetrisations
 
-| | this algebra | $\bullet_{\natural}$ | $\bullet_{*}$ | $\bullet_{\natural*}$ |
-|---|---|---|---|---|
-| image | $4$ | $1$ | $1$ | $4$ |
-| unit | $e_t$ | none | none | none |
-| commutative | yes | yes | no, conjugate | no, conjugate |
-| Jordan identity | yes | no | no | no |
-| defect | $0$ | $1$ | $1$ | $4$ |
-| idempotents | $\tilde\Pi_{\mathrm{id}}$ of rank one | $0,e_t$ | $0,e_t$ | $\tilde\Pi_{\mathrm{id}}$ of rank one |
-| cone of squares in $\mathbb{B}_{\Psi}$ | $t\geq\lvert\vec s\rvert$ | $\mathbb{R}e_t$ | $\mathbb{R}_{\geq0}e_t$ | $\mathbb{R}e_t$ |
-| spectrum of $L(e_t)$ | $1,1,1,1$ | $1,0,0,0$ | $1,0,0,0$ | $1,-1,-1,-1$ |
-
-**Remark (the column that is a Jordan algebra).** This is the only column that is a Jordan algebra in the sense of the identity, and it is also the only one with a two-sided unit, the only one with a proper cone of squares that is not a ray, and the only one whose Peirce decomposition has three pieces. The three facts are one: the algebra is the symmetrisation of an associative algebra, and the whole of the classical theory of formally real Jordan algebras applies to it and to none of its three companions.
-
-**Remark (the identity is not the whole structure).** The identity is an algebraic condition, and it fixes neither a norm nor an order nor a cone. The three are supplied, for this column and for no other, by the algebra $H_2(\mathbb{C})$ of Hermitian $2\times2$ complex matrices, which this column is, and by the spin factor $JSpin_3$ under the isomorphism $H_2(D)\cong JSpin_{1+\dim_{\mathbb{R}}D}$ of *Spin Factors and the Clifford Envelope with Inner Conjugation*: the order unit is $e_t$, the order-unit norm is $\lvert t\rvert+\lvert\vec s\rvert$, the cone of squares is the Lorentz cone $t\geq\lvert\vec s\rvert$, and the pure states are the rank-one idempotents $\tfrac12(e_t+i\vec u)$ with $\lvert\vec u\rvert=1$. That reading is *The Biquaternion Algebra as a JB-Algebra*. It is available here alone, because a JB-algebra is in particular a Jordan algebra, so the three failures of the next section exclude themselves.
+The comparison of the four symmetrisations is [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-symmetrisations).
 
 ### The Lie Structure of the Antisymmetric Plain Product
 
@@ -476,7 +425,7 @@ and their negatives; every bracket with $e_t$ vanishes.
 
 *Proof.* The two summands are ideals, they commute, and $\mathbb{B}_V$ is simple by the theorem. The radical is the maximal solvable ideal, which is the abelian summand.
 
-**Remark (the radical is the centre).** Here the radical and the centre coincide, both being the scalar line. That coincidence is not general: the other three brackets have no centre at all for two of them, and a centre that is not a radical for the remaining one. The four cases are compared in the last section.
+**Remark (the radical is the centre).** Here the radical and the centre coincide, both being the scalar line. That coincidence is not general: the other three brackets have no centre at all for two of them, and a centre that is not a radical for the remaining one. The four cases are compared in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-brackets).
 
 #### The Killing Form
 
@@ -540,17 +489,7 @@ the rotation of $\vec v$ about $\vec n$ through the angle $\theta$.
 
 #### The Place among the Four Brackets
 
-| | this bracket | $\wedge_{\natural}$ | $\wedge_{*}$ | $\wedge_{\natural*}$ |
-|---|---|---|---|---|
-| value on $\mathbb{B}_V$ | $\vec X\times\vec Y$ | $-\vec X\times\vec Y$ | $-\vec X\times\vec Y$ | $\vec X\times\overline{\vec Y}$ |
-| mixed part | none | $Q_{1t}\vec Q_2-Q_{2t}\vec Q_1$ | $-Q_{1t}\overline{\vec Q_2}+\overline{Q_{2t}}\vec Q_1$ | none |
-| Jacobi | holds | fails, defect $3$ | fails, defect $3$ | fails, defect $3$ |
-| centre | $\mathbb{C}e_t$ | $0$ | $0$ | $\mathbb{C}e_t$ |
-| Killing form | $\operatorname{diag}(0,-2,-2,-2)$ | $\operatorname{diag}(3,-2,-2,-2)$ | $\operatorname{diag}(3,-2,-2,-2)$ | $\operatorname{diag}(0,-2,-2,-2)$ |
-| invariant form | yes | no | no | no |
-| $\exp(\operatorname{ad})$ automorphism | yes | no | no | no |
-
-**Remark (the column that is a Lie algebra).** This is the only column of the batch that is a Lie algebra, the only one with an invariant trace form, and the only one whose exponential is an automorphism. The three properties are one property, and it is the property of being a commutator in an associative algebra. The three other columns agree with this one on the real vector subspace, up to sign; the two with a mixed part fail already there, and the sesquilinear quaternionic one fails only off it.
+The comparison of the four brackets is [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-brackets).
 
 ### The Four Composites
 
@@ -602,21 +541,7 @@ and the middle term is not zero in general. On a **single pair** the middle term
 
 ### The Place among the Four
 
-| | $\tilde Q_1\tilde Q_2$ | $\tilde Q_1^{\natural}\tilde Q_2$ | $\tilde Q_1\tilde Q_2^{*}$ | $\tilde Q_1^{\natural}\tilde Q_2^{*}$ |
-|---|---|---|---|---|
-| class | $\mathbb{C}$-bilinear | $\mathbb{C}$-bilinear | sesquilinear | sesquilinear |
-| associative | yes | no | no | no |
-| unit | $e_t$, both sides | $e_t$, left | $e_t$, right | none |
-| image | $\mathbb{B}$ | $\mathbb{B}$ | $\mathbb{B}$ | $\mathbb{B}$ |
-| diagonal image | $\mathbb{B}$ | $\mathbb{C}e_t$ | the Hermitian subspace | $\mathbb{B}$ |
-| trace form | $P$, rank $4$ | $N$, rank $4$ | $H$, rank $4$ | $K$, rank $4$ |
-| $\tau(s,a)=0$ for all arguments | no | yes | yes | no |
-| Jacobi defect of the bracket | $0$ | $3$ | $3$ | $3$ |
-| Jordan defect of the symmetrisation | $0$ | $1$ | $1$ | $4$ |
-
-**Remark (the two rows that are this product's own).** The plain product is the only column with yes in the associativity row, the only column with a two-sided unit, and the only column whose two defects vanish. These three facts are one: associativity. The three other columns read the same multiplication through a conjugation in one or both slots; each insertion destroys associativity, restricts or removes the unit, and leaves a defect in one of the two identities of the halves.
-
-The product is the multiplication of the biquaternion algebra; its two halves are the symmetric and antisymmetric parts computed above.
+The comparison of the four products is [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html#the-four-products).
 
 ## The Biquaternion Algebra as a JB-Algebra
 
@@ -665,7 +590,7 @@ both verified on one hundred elements, so that the characteristic polynomial is 
 
 **The classification slot.** The algebra is not merely a Jordan algebra that happens to be smallest in some list. As a JBW-algebra it is a **factor of type $\mathrm{I}_2$**, and the spin factors of dimension at least three are exactly the type-$\mathrm{I}_2$ factors of the JBW classification. The state space of a type-$\mathrm{I}_2$ factor is the unit ball of a real Hilbert space, so the fact that the states of $\mathbb{B}_{\Psi}$ form the Bloch ball is a classification statement and not an accident of dimension four: the Hilbert space is $\mathbb{R}^3$, the ball is its unit ball, and the pure states are its sphere. The same slot fixes the character of the projections: a type-$\mathrm{I}_2$ factor is the algebra whose projection lattice is that of $\mathbb{C}^2$, which is the chain written in *Effect Algebras and Orthomodular Lattices*, §*The Standard Examples*.
 
-**The determinant is the quaternionic norm.** On the whole algebra $\det\mathsf{M}(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, so the determinant of the Jordan algebra is the $N$ of *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions*, and on $\mathbb{B}_{\Psi}$ it is the indefinite form $t^{2}-\lvert\vec s\rvert^{2}$. The Euclidean form of the same article, $H(\tilde Q)=\sum_\mu\lvert Q_\mu\rvert^{2}$, restricts to $t^{2}+\lvert\vec s\rvert^{2}$ and is the positive definite one. Two forms, one indefinite and one definite, and the pair is the standard pair of a Jordan algebra: the determinant and the trace form.
+**The determinant is the quaternionic norm.** On the whole algebra $\det\mathsf{M}(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, so the determinant of the Jordan algebra is the $N$ of *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*, and on $\mathbb{B}_{\Psi}$ it is the indefinite form $t^{2}-\lvert\vec s\rvert^{2}$. The Euclidean form of the same article, $H(\tilde Q)=\sum_\mu\lvert Q_\mu\rvert^{2}$, restricts to $t^{2}+\lvert\vec s\rvert^{2}$ and is the positive definite one. Two forms, one indefinite and one definite, and the pair is the standard pair of a Jordan algebra: the determinant and the trace form.
 
 ### The Order Unit and the Order-Unit Norm
 
@@ -684,16 +609,11 @@ with $\vec v$ along $\vec s$ returns the element. Verified on one hundred elemen
 
 **The order.** For $\tilde Q_1,\tilde Q_2\in\mathbb{B}_{\Psi}$ put $\tilde Q_1\leq\tilde Q_2$ when $\tilde Q_2-\tilde Q_1\in C$. The relation is a partial order, and it is the Loewner order of the display.
 
-**Definition (the order unit).** An element $u\in\operatorname{int}C$ such that for every $\tilde Q$ there is $\lambda\geq0$ with $-\lambda u\leq\tilde Q\leq\lambda u$.
+**The order unit and the order-unit norm.** The definitions are in [Ordered Vector Spaces and the Order Unit](ordered-vector-spaces-and-the-order-unit.html), §*Order Units*; the proposition and theorem below verify them for $C$.
 
 **Proposition.** $e_t$ is an order unit, and it is the identity of the algebra.
 
 *Proof.* $e_t$ is the identity, since $\bullet$ is the symmetrisation of a product with unit $e_t$; and $-\lambda e_t\leq\tilde Q\leq\lambda e_t$ reads $\lambda\pm t\geq\lvert\vec s\rvert$, which holds for $\lambda=\lvert t\rvert+\lvert\vec s\rvert$. Verified on one hundred elements, the identity residual being zero.
-
-**Definition (the order-unit norm).** The least such $\lambda$,
-$$
-\lVert\tilde Q\rVert_{u}=\inf\{\lambda\geq0 : -\lambda e_t\leq\tilde Q\leq\lambda e_t\}.
-$$
 
 **Theorem.** $\lVert te_t+i\vec s\rVert_{u}=\lvert t\rvert+\lvert\vec s\rvert$, and this is the operator norm of the matrix display.
 
@@ -701,7 +621,7 @@ $$
 
 **The norm is intrinsic, and the display is a display.** The order-unit norm is defined from the cone, the cone from the square, the square from the product. Nothing outside the algebra enters, and the agreement with the operator norm is a theorem about the display and not a definition. This matters because the corpus's topological norm is the Euclidean one, $\lVert\tilde Q\rVert=\sqrt{H(\tilde Q)}$, and the two norms differ: at $e_t+i\vec u$ with $\lvert\vec u\rvert=1$ the order-unit norm is $2$ and the Euclidean norm is $\sqrt2$. The order-unit norm is the larger, as it must be, and on $\mathbb{B}_{\Psi}$ the ratio is bounded by $\sqrt2$.
 
-**The order-unit norm is not one of the four algebraic norms.** The four forms $P$, $N$, $H$ and $\mathrm{Kr}$ of *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions* are complex-quadratic in the coefficients and one of them, $H$, is the square of the Euclidean norm. The order-unit norm is not quadratic in the coefficients: it is the spectral norm $\lvert t\rvert+\lvert\vec s\rvert$ of the spin factor, which the article *Jordan Algebras and the Positive Cone* already names for the general spin factor.
+**The order-unit norm is not one of the four algebraic norms.** The four forms $P$, $N$, $H$ and $\mathrm{Kr}$ of *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms* are complex-quadratic in the coefficients and one of them, $H$, is the square of the Euclidean norm. The order-unit norm is not quadratic in the coefficients: it is the spectral norm $\lvert t\rvert+\lvert\vec s\rvert$ of the spin factor, which the article *Jordan Algebras and the Positive Cone* already names for the general spin factor.
 
 ### The Cone Is Symmetric
 
@@ -767,10 +687,7 @@ which is the holomorphic functional calculus of the algebra, closed because ther
 
 **A word on the two norms.** The corpus writes $\lVert\tilde Q\rVert$ for the Euclidean norm $\sqrt{H(\tilde Q)}$ and that letter is kept for it here. The norm of the axioms below is written $\lVert\cdot\rVert_{\mathrm{op}}$, and on $\mathbb{B}_{\Psi}$ it is the order-unit norm $\lVert\cdot\rVert_{u}$ of the previous section, by the theorem proved there.
 
-**Definition.** A **JB-algebra** is a real Jordan algebra with a complete norm satisfying, for all $x,y$,
-$$
-\lVert x\bullet y\rVert_{\mathrm{op}}\leq\lVert x\rVert_{\mathrm{op}}\,\lVert y\rVert_{\mathrm{op}},\qquad \lVert x^{2}\rVert_{\mathrm{op}}=\lVert x\rVert_{\mathrm{op}}^{2},\qquad \lVert x^{2}\rVert_{\mathrm{op}}\leq\lVert x^{2}+y^{2}\rVert_{\mathrm{op}} .
-$$
+**The axioms.** The class is defined in [Jordan Algebras and the Positive Cone](jordan-algebras-and-the-positive-cone.html), §*The Axiomatisation: JB-Algebras*; the theorem checks its three inequalities.
 
 **Theorem.** $\mathbb{B}_{\Psi}$ with the product $\bullet$ and the order-unit norm is a JB-algebra.
 
@@ -790,7 +707,7 @@ Completeness is automatic in dimension four. The three inequalities were also ch
 
 ### The Complex Algebra and Its JB\*-Structure
 
-**Definition.** A **JB\*-algebra** is a complex Jordan algebra with a conjugate-linear involution and a complete norm satisfying $\lVert x\bullet y\rVert_{\mathrm{op}}\leq\lVert x\rVert_{\mathrm{op}}\lVert y\rVert_{\mathrm{op}}$, $\lVert x^{*}\rVert_{\mathrm{op}}=\lVert x\rVert_{\mathrm{op}}$ and $\lVert U_{x}x^{*}\rVert_{\mathrm{op}}=\lVert x\rVert_{\mathrm{op}}^{3}$, where $U_{x}y=2x\bullet(x\bullet y)-x^{2}\bullet y$.
+**The axioms.** The class is defined in [JB\*-Algebras and the Gelfand–Naimark Theorem](jb-star-algebras-and-the-gelfand-naimark-theorem.html), §*JB\*-Algebras*; the theorem checks its conditions.
 
 **Theorem.** $\mathbb{B}$ with the product $\bullet$, the star and the operator norm of the display is a JB\*-algebra.
 
@@ -804,19 +721,11 @@ Completeness is automatic in dimension four. The three inequalities were also ch
 
 ### The Triple Product
 
-**Definition.** The **Jordan triple product** of the algebra is
-$$
-\{x,y,z\}=(x\bullet y)\bullet z+(x\bullet z)\bullet y-(y\bullet z)\bullet x ,
-$$
-which is the ternary law of *The Lie–Jordan Decomposition of a Bilinear Product and the Jordan Triple System*, and which expands to $\tfrac12\bigl(yxz+zxy\bigr)$ in the plain product, as *The Jordan Structure of the Symmetric Plain Product* proves.
+**The Jordan triple product** is the ternary law of [The Lie–Jordan Decomposition of a Bilinear Product and the Jordan Triple System](the-lie-jordan-decomposition-of-a-bilinear-product-and-the-jordan-triple-system.html), §*The Ternary Product*; in the plain product it expands to $\tfrac12\bigl(yxz+zxy\bigr)$, as *The Jordan Structure of the Symmetric Plain Product* proves.
 
-**Definition.** The **C\*-triple product** is
-$$
-\{x,y,z\}_{\mathrm{C}^{*}}=\tfrac12\bigl(xy^{*}z+zy^{*}x\bigr),
-$$
-conjugate-linear in the middle slot.
+**The C\*-triple product** is $\{x,y,z\}_{\mathrm{C}^{*}}=\tfrac12\bigl(xy^{*}z+zy^{*}x\bigr)$, conjugate-linear in the middle slot.
 
-**The two are different, and the difference is the conjugation.** The first is complex-bilinear and belongs to the Jordan algebra; the second is sesquilinear and belongs to the normed theory. $\mathbb{B}$ with the second is a **JB\*-triple**, which is the general statement for a C\*-algebra, and the triple is the object on which the state-space geometry of the corpus is written: the tripotents are the idempotents, the rank is two, and the two rank-one tripotents of a complete family are the two orthogonal pure states.
+**The two are different, and the difference is the conjugation.** The Jordan triple is complex-bilinear and belongs to the Jordan algebra; the C\*-triple is sesquilinear and belongs to the normed theory. $\mathbb{B}$ with the second is a **JB\*-triple**, which is the general statement for a C\*-algebra, and the triple is the object on which the state-space geometry of the corpus is written: the tripotents are the idempotents, the rank is two, and the two rank-one tripotents of a complete family are the two orthogonal pure states.
 
 **The quadratic representation closes the circle.** $U_{x}y=2x\bullet(x\bullet y)-x^{2}\bullet y$ is $xyx$ on both products, verified on one hundred pairs, so the operator that the Jordan theory calls quadratic and the operator that the display calls conjugation are the same operator. That identity is what makes the congruence of the previous sections a positivity-preserving map and not merely a linear map.
 
@@ -875,24 +784,12 @@ The other three symmetrisations fail the Jordan identity, with defects of dimens
 
 **No claim about the other symmetrisations.** The three companions are excluded by their defects, and the exclusion is the whole of what this article says about them.
 
-## The Plain Form
-
-**The plain form, written $P$.**
-
-$$
-P(\tilde Q_1,\tilde Q_2)=\langle\tilde Q_1,\tilde Q_2\rangle=\mathrm{Sc}(\tilde Q_1\tilde Q_2)=Q_{1t}Q_{2t}-(\vec Q_1,\vec Q_2),
-$$
-
-the scalar part of the general plain bilinear product. It is symmetric, $\mathbb{C}$-bilinear and complex-valued, its Gram matrix on the coefficient basis is the sign matrix $\mathrm E=\operatorname{diag}(1,-1,-1,-1)$, and its realification is of inertia $(4,4)$. It is non-degenerate. Its null set, the set of $\tilde Q$ with $\langle\tilde Q,\tilde Q\rangle=0$, is the complex cone $\sum_\mu\varepsilon_\mu Q_\mu^{2}=0$, of real dimension six, and it is neither the zero-divisor cone nor the null cone. On the anti-Hermitian subspace the form is negative definite, and on the Hermitian subspace positive definite.
-
 ## Summary
 
 - The plain product is $\mathbb{C}$-bilinear, fixed on the basis by $e_t^{2}=e_t$, $\vec e_k^{2}=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclic, with the full table above.
 - It makes the complex four-dimensional space the associative unital $\mathbb{C}$-algebra $\mathbb{B}$, with scalar–vector form $(Q_{1t}Q_{2t}-(\vec Q_1,\vec Q_2))e_t+Q_{1t}\vec Q_2+Q_{2t}\vec Q_1+\vec Q_1\times\vec Q_2$.
 - $\mathbb{B}\cong\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ as $\mathbb{C}$-algebras; the three vector units enter alike and no axis is named.
-- The centre is $\mathbb{C}e_t$, the algebra is central simple, and it is $\mathsf{M}_2(\mathbb{C})$.
 - Two generators $x,y$ with $x^{2}=y^{2}=-1$, $xy=-yx$ present the algebra.
-- The algebra has zero divisors: $(e_t+i\vec e_x)(e_t-i\vec e_x)=0$.
 
 ## Summary of Notation
 
@@ -909,3 +806,9 @@ the scalar part of the general plain bilinear product. It is symmetric, $\mathbb
 
 - [The Complex Four-Dimensional Space](the-complex-four-dimensional-space.html), for the space and the basis on which the product is defined.
 - [The Quaternionic Bilinear Product](the-quaternionic-bilinear-product.html), [The Plain Sesquilinear Product](the-plain-sesquilinear-product.html) and [The Quaternionic Sesquilinear Product](the-quaternionic-sesquilinear-product.html), for the other three products.
+- [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), for the centre and its place among the subspaces.
+- [The Ideals, the Centre and the Simplicity of $M_2(\mathbb{C})$](the-ideals-the-centre-and-the-simplicity-of-m2c.html), for the two-sided ideals and central simplicity.
+- [N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)](n-degenerate-elements-in-the-biquaternion-algebra-the-non-invertibles-zero-divisors.html), for the zero divisors and the failure of division.
+- [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the four products, their halves, the four forms and their comparison.
+- [The Algebraic Norm of the Plain Bilinear Product](the-algebraic-norm-of-the-plain-bilinear-product.html), for the algebraic norm and its cone.
+- [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the four norms side by side.

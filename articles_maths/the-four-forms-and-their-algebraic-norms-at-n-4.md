@@ -6,7 +6,7 @@
 
 The article writes the four forms, explains the factor of four, determines which are multiplicative, which are positive and which are invariant under which group, sets the matrix formulas against their biquaternion counterparts row by row, and states the two warnings that go with them: the transpose is the quaternion conjugation only in the axis-free frame, and the determinant is not a norm on the full algebra.
 
-It assumes *The Trace Form and Its Inertia on the Two Halves of $M_4(\mathbb{C})$* and *The Hilbert–Schmidt Form at $n=4$*. The biquaternion original is *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions*; the axis-free computation is §*The Four Norms* of *The Axis-Free Representation of $M_4(\mathbb{C})$*.
+It assumes *The Trace Form and Its Inertia on the Two Halves of $M_4(\mathbb{C})$* and *The Hilbert–Schmidt Form at $n=4$*. The biquaternion original is *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*; the axis-free computation is §*The Four Norms* of *The Axis-Free Representation of $M_4(\mathbb{C})$*.
 
 ## The Four Quarter-Traces
 
@@ -146,7 +146,7 @@ The invariance groups are $\mathrm{GL}_4$ for the plain form, $O(4,\mathbb{C})$ 
 ## Further Reading
 
 - Richard S. Pierce, *Associative Algebras* (Springer, 1982), for norms on algebras, multiplicative forms and composition.
-- [The Four Forms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) and [The Four Algebraic Norms of the Biquaternions](the-four-algebraic-norms-of-the-biquaternions.html), for the biquaternion original of the table.
+- [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) and [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the biquaternion original of the table.
 - [The Axis-Free Representation of $M_4(\mathbb{C})$](m4c-axis-free-representation.html), for §*The Four Norms* and the transpose.
 - [The Hilbert–Schmidt Form at $n=4$](the-hilbert-schmidt-form-at-n-4.html), for the form that supplies $H$.
 - [The Four Forms and Their Algebraic Norms at $n=2$](the-four-forms-and-their-algebraic-norms-at-n-2.html), for the same four forms at order two.

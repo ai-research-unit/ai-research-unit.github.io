@@ -6,7 +6,7 @@
 
 The article studies the operators built from one left and one right multiplication, computes their rank, identifies the decomposable elements as the rank-one matrices and their projectivisation as the Segre variety $\mathbb{P}^{1}\times\mathbb{P}^{1}$, proves that the determinant is the defining quadratic form of the cone with inertia $(2,2)$ over the real field, and describes the operators that preserve the cone. It assumes *The One-Sided Operators at $n=2$*, *$\operatorname{End}(M_2(\mathbb{C}))$ as an Algebra: the Regular Representation* and *The Element: Rank, Trace, Determinant, Characteristic Polynomial at $n=2$*.
 
-It follows the biquaternion article *The Four Algebraic Norms of the Biquaternions* for the norm that plays the role of the determinant.
+It follows the biquaternion article *The Table of the Four Algebraic Norms* for the norm that plays the role of the determinant.
 
 ## The Two-Sided Operators
 

@@ -6603,11 +6603,13 @@
 <a href="articles_maths/the-split-quaternion-iterated-function-systems.html">The Split-Quaternion Iterated Function Systems</a>
 <!-- the contractions of the split quaternions and the self-similar sets they produce in the indefinite metric; the hyperbolic Cantor sets and the hyperbolic gaskets, and the failure of the open set condition in the null cone; the relation to the limit sets of the hyperbolic lattices and to the hyperbolic geometry of this category; the comparison with the quaternion and the split-complex systems. -->
 
-## Biquaternions
+## The Space $\mathbb{C}^{4}$
+
+<!-- the complex vector space $\mathbb{C}^4$ of complex dimension four and real dimension eight; the category treats the space, its structures, its linear and antilinear maps, its forms, its topology, its analysis and its geometry without a product of two elements. The products of two elements belong to the Biquaternions category; this category is the source of the carrier and of the vocabulary the products use. -->
 
 ### Algebra
 
-#### The Four-Dimensional Complex Space
+#### The Space and Its Structures
 
 <a href="articles_maths/the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>
 <!-- the complex vector space $\mathbb{C}^{4}$ with basis $e_t,\vec e_x,\vec e_y,\vec e_z$ and the scalar imaginary $i$; the generic element $\tilde Q=Q_te_t+\vec Q$ and its real, complex and quaternionic coordinate systems; the eight real coordinates and the four complex ones; the scalar–vector split; the labels of the four directions and the two free bits, the cyclic order of $x,y,z$ and the sign of $i$; no product and no table. -->
@@ -6618,10 +6620,102 @@
 <a href="articles_maths/the-four-conjugations.html">The Four Conjugations</a>
 <!-- the four maps ${}^{\natural}$, $\bar{\cdot}$, ${}^{*}=\bar{\cdot}\circ{}^{\natural}$, $\flat=-{}^{*}$; their sign patterns on the eight real coordinates; the linear or antilinear class of each; the involutions and their composites; the Klein four-group $V_4$, its Cayley table, its three subgroups and the three splittings; the orbits; the anti-Hermitian conjugation outside the group. No product is used. -->
 
+<a href="articles_maths/the-subspaces-of-c4.html">The Subspaces of $\mathbb{C}^4$</a>
+<!-- the complex lines, hyperplanes, flags and the lattice of subspaces; the real subspaces; the $J$-invariant and totally real subspaces; the intersection with the real form. -->
+
+<a href="articles_maths/the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c4.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</a>
+<!-- $H$ and $B$ with identity Gram matrices; the six-dimensional space $\Lambda^{2}(\mathbb{C}^{4})^{*}$; the Hodge star and the $3+3$ split; the Pfaffian; the three pairings; the isotropic sets; the behaviour under $J$. -->
+
+<a href="articles_maths/the-dual-of-c4-and-the-sesquilinear-pairing.html">The Dual of $\mathbb{C}^4$ and the Sesquilinear Pairing</a>
+<!-- the dual and the dual basis; the natural pairing; the conjugate dual; the Hermitian identification; the transpose and the adjoint. -->
+
+<a href="articles_maths/the-realification-of-c4.html">The Realification of $\mathbb{C}^4$</a>
+<!-- $\mathbb{C}^{4}$ as $\mathbb{R}^{8}$; restriction of scalars; recovery of $J$; the four inertias $(8,0)$, $(8,0)$, $(4,4)$, $(4,4)$; the symplectic real and imaginary parts of the alternating forms; the dictionary. -->
+
+#### Linear Maps and the Endomorphism Algebra
+
+<a href="articles_maths/the-endomorphisms-of-c4.html">The Endomorphisms of $\mathbb{C}^4$</a>
+<!-- $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{4})\cong\mathsf{M}_{4}(\mathbb{C})$, complex dimension $16$, real dimension $32$; the basis $E_{ij}$; trace, determinant, characteristic polynomial; $\mathrm{GL}_{4}(\mathbb{C})$, $\mathrm{SL}_{4}(\mathbb{C})$, $\mathrm{PGL}_{4}(\mathbb{C})$; $\operatorname{End}_{\mathbb{R}}(\mathbb{C}^{4})\cong\mathsf{M}_{8}(\mathbb{R})$; the centraliser of $J$ and the double centraliser. -->
+
+<a href="articles_maths/the-antilinear-maps-on-c4.html">The Antilinear Maps on $\mathbb{C}^{4}$</a>
+<!-- $TJ=-JT$; $T=SJ$ with $S$ complex-linear; the real subspace of dimension $32$; $\operatorname{End}_{\mathbb{R}}(\mathbb{C}^{4})=\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{4})\oplus\operatorname{Hom}_{\bar{\mathbb{C}}}$; composition with linear maps; the conjugate dual. -->
+
+<a href="articles_maths/the-sesquilinear-forms-on-c4.html">The Sesquilinear Forms on $\mathbb{C}^{4}$</a>
+<!-- the forms linear in one slot and conjugate-linear in the other; matrix representation; Hermitian and skew-Hermitian forms; nondegeneracy; the standard form; $\mathrm{U}(4)$; the bijection with endomorphisms through the standard Hermitian form. -->
+
+<a href="articles_maths/the-adjoint-and-the-spectral-theorem-on-c4.html">The Adjoint and the Spectral Theorem on $\mathbb{C}^{4}$</a>
+<!-- the adjoint $A^{\dagger}$ relative to the standard Hermitian form; Hermitian, skew-Hermitian, unitary and normal operators; orthonormal bases; projections. -->
+
+<a href="articles_maths/the-singular-value-decomposition-of-the-operators-on-c4.html">The Singular Value Decomposition of the Operators on $\mathbb{C}^{4}$</a>
+<!-- $A=\sum_i\sigma_i u_i v_i^{\dagger}$ with orthonormal families; the singular values; the unitary orbits; $\lvert A\rvert=\sqrt{A^{\dagger}A}$; the polar decomposition. -->
+
+<a href="articles_maths/the-tensor-square-of-c4.html">The Tensor Square of $\mathbb{C}^{4}$</a>
+<!-- $\mathbb{C}^{4}\otimes_{\mathbb{C}}\mathbb{C}^{4}\cong\mathbb{C}^{16}$; the decomposition $\operatorname{Sym}^{2}\oplus\Lambda^{2}$ of dimensions $10+6$; the induced $\mathrm{GL}_{4}(\mathbb{C})$-action; the symmetric and alternating pairings; the Veronese embedding. -->
+
+<a href="articles_maths/the-exterior-square-the-splitting-and-the-klein-quadric-of-c4.html">The Exterior Square, the Splitting and the Klein Quadric of $\mathbb{C}^{4}$</a>
+<!-- $\Lambda^{2}\mathbb{C}^{4}$ of dimension $6$; the Hodge star and the split $3+3$; the Pfaffian; $\operatorname{Gr}(2,4)$ as the Klein quadric in $\mathbb{P}^{5}$; $\mathfrak{so}_{4}(\mathbb{C})\cong\mathfrak{sl}_{2}(\mathbb{C})\oplus\mathfrak{sl}_{2}(\mathbb{C})$. -->
+
+<a href="articles_maths/the-classical-groups-of-c4.html">The Classical Groups of $\mathbb{C}^{4}$</a>
+<!-- $\mathrm{GL}_{4}(\mathbb{C})$, $\mathrm{SL}_{4}(\mathbb{C})$, $\mathrm{U}(4)$, $\mathrm{SU}(4)$, $\mathrm{O}(4,\mathbb{C})$, $\mathrm{SO}(4,\mathbb{C})$, $\mathrm{Sp}_{4}(\mathbb{C})$; the forms that define them; the dimensions; the inclusions. -->
+
+### Topology
+
+<a href="articles_maths/the-topology-of-c4.html">The Topology of $\mathbb{C}^{4}$</a>
+<!-- $\mathbb{C}^{4}\cong\mathbb{R}^{8}$; contractibility; the norm as a proper map; the unit sphere $S^{7}$; the complement of the origin; $\mathrm{GL}_{4}(\mathbb{C})\simeq\mathrm{U}(4)$; the fundamental group $\mathbb{Z}$; the homotopy and homology of $\mathrm{U}(4)$. -->
+
+<a href="articles_maths/the-compactifications-of-c4.html">The Compactifications of $\mathbb{C}^{4}$</a>
+<!-- the one-point compactification $S^{8}$ and the projective compactification $\mathbb{CP}^{4}=\mathbb{C}^{4}\cup\mathbb{CP}^{3}$; the cell decomposition, the homology and the Euler characteristic $5$; the line at infinity. -->
+
+<a href="articles_maths/the-unit-sphere-and-the-hopf-fibration-on-c4.html">The Unit Sphere and the Hopf Fibration on $\mathbb{C}^{4}$</a>
+<!-- $S^{7}\subset\mathbb{C}^{4}$; the Hopf map $S^{7}\to\mathbb{CP}^{3}$ with fibre $S^{1}$; $\pi_{2}(\mathbb{CP}^{3})=\mathbb{Z}$; the quaternionic Hopf fibration $S^{3}\to S^{7}\to S^{4}$; the CR structure on $S^{7}$. -->
+
+<a href="articles_maths/the-grassmannians-of-c4.html">The Grassmannians of $\mathbb{C}^{4}$</a>
+<!-- $\operatorname{Gr}(k,4)$ for $k=1,2,3$; $\operatorname{Gr}(1,4)=\mathbb{CP}^{3}$; the Klein quadric $\operatorname{Gr}(2,4)$; the real Grassmannians; the Schubert cells; the Euler characteristics. -->
+
+### Analysis
+
+<a href="articles_maths/analysis-on-c4.html">Analysis on $\mathbb{C}^{4}$</a>
+<!-- the Cauchy–Riemann equations in four variables; the Wirtinger operators; the ring $\mathcal{O}(\mathbb{C}^{4})$; the maximum principle and the identity theorem; the iterated Cauchy formula on the polydisc; Hartogs extension. -->
+
+<a href="articles_maths/the-ball-and-the-bicylinder-in-c4.html">The Ball and the Bicylinder in $\mathbb{C}^{4}$</a>
+<!-- the ball $\mathbb{B}^{4}$ and the polydisc $\Delta^{4}$; the automorphism groups $\mathrm{PU}(4,1)$ and $(\mathrm{PSL}_{2}(\mathbb{R}))^{4}\rtimes S_{4}$; the non-biholomorphism; the boundary geometry; the Reinhardt domains; the Bergman kernel and the Schwarz lemma. -->
+
+<a href="articles_maths/the-dbar-problem-and-the-bochner-martinelli-integral-on-c4.html">The $\bar\partial$-Problem and the Bochner–Martinelli Integral on $\mathbb{C}^{4}$</a>
+<!-- the $(p,q)$-forms, the Dolbeault complex, the $\bar\partial$-Poincaré lemma on the polydisc, the Bochner–Martinelli kernel, the jump formula, the Hartogs extension theorem. -->
+
+<a href="articles_maths/harmonic-analysis-on-c4.html">Harmonic Analysis on $\mathbb{C}^{4}$</a>
+<!-- $\mathbb{C}^{4}\cong\mathbb{R}^{8}$ as a locally compact abelian group; the Fourier transform and convolution; the Paley–Wiener theorem; the spherical harmonics; the Laplacian. -->
+
+### Geometry
+
+<a href="articles_maths/the-flat-kahler-structure-of-c4.html">The Flat Kähler Structure of $\mathbb{C}^{4}$</a>
+<!-- $J$, the Hermitian metric, the Kähler form $\Omega=\frac{i}{2}\sum_\mu dQ_\mu\wedge d\overline{Q}_\mu$; zero curvature; the holomorphic isometries $\mathbb{C}^{4}\rtimes\mathrm{U}(4)$. -->
+
+<a href="articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c4.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{4}$</a>
+<!-- $B(Q)=\sum_\mu Q_\mu^{2}$; the quadric in $\mathbb{CP}^{3}$; the real picture; the comparison with the null quadric of the split-quaternions. -->
+
+<a href="articles_maths/the-complex-projective-space-cp3.html">The Complex Projective Space $\mathbb{CP}^{3}$</a>
+<!-- the homogeneous coordinates; the charts and the cell decomposition; the hyperplane bundle; $\mathbb{CP}^{3}$ as the space of complex lines in $\mathbb{C}^{4}$; the Fubini–Study metric and its Kähler form; the twistor fibration. -->
+
+<a href="articles_maths/the-affine-and-polynomial-automorphisms-of-c4.html">The Affine and Polynomial Automorphisms of $\mathbb{C}^{4}$</a>
+<!-- the affine group $\mathbb{C}^{4}\rtimes\mathrm{GL}_{4}(\mathbb{C})$; the polynomial automorphisms and the Jacobian; the tame and wild automorphisms; the Nagata automorphism; the Jacobian conjecture. -->
+
+## Biquaternions
+
+### Algebra
+
+#### The Four-Dimensional Complex Space
+
+<a href="articles_maths/the-complex-four-dimensional-space-results-used-in-the-biquaternion-algebra.html">The Complex Four-Dimensional Space: Results Used in the Biquaternion Algebra</a>
+<!-- the space, the coordinates, $J$, the four conjugations, the real reading, the endomorphism and sesquilinear vocabulary, each stated and referenced to its C4 article. -->
+
 #### The Four Products, their forms and their halves
 <!-- the halves are the symmetric and antisymmetric decompositions of the four products, treated inside the four product articles and in the general halves articles cited there. -->
+<a href="articles_maths/introduction-to-the-products-their-forms-and-their-halves.html">Introduction to the Products, Their Forms and Their Halves</a>
+<!-- the general product $\mathrm{Product}(\tilde Q_1,\tilde Q_2)$: the scalar–vector decomposition of the value into the scalar part, which is the form of the product, and the vector part; the exchange of the arguments, with the coefficientwise conjugation of the value in the sesquilinear case, and its two projections onto the symmetric and antisymmetric halves; no particular product. -->
+
 <a href="articles_maths/the-plain-bilinear-product.html">The Plain Bilinear Product</a>
-<!-- the plain product $\tilde Q_1\tilde Q_2$: the rule on the basis, the sixteen-entry table and the scalar–vector form; associativity, the unit and the algebra axioms; $\mathbb{B}\cong\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$; the centre, central simplicity and the two-generator presentation; the absence of division by $(e_t+i\vec e_x)(e_t-i\vec e_x)=0$. -->
+<!-- the plain product $\tilde Q_1\tilde Q_2$: the rule on the basis, the sixteen-entry table and the scalar–vector form; associativity, the unit and the algebra axioms; $\mathbb{B}\cong\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$; the two-generator presentation; the halves, the Jordan and Lie structures, the JB-algebra and the plain form. -->
 
 <a href="articles_maths/the-quaternionic-bilinear-product.html">The Quaternionic Bilinear Product</a>
 <!-- the product $\tilde Q_1^{\natural}\tilde Q_2$, the plain product with ${}^{\natural}$ in the first slot; the sixteen-entry table with the three vector rows negated; the scalar–vector form; $\mathbb{C}$-bilinear, left unit, not associative. -->
@@ -6632,8 +6726,8 @@
 <a href="articles_maths/the-quaternionic-sesquilinear-product.html">The Quaternionic Sesquilinear Product</a>
 <!-- the product $\tilde Q_1^{\natural}\tilde Q_2^{*}$, the plain product with ${}^{\natural}$ in the first slot and ${}^{*}$ in the second; the sixteen-entry table with the three vector rows and the three vector columns negated; the scalar–vector form; no unit. -->
 
-<a href="articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms over the Biquaternion Algebra</a>
-<!-- the four forms are the scalar parts of the four general products, $\langle\tilde Q_1,\tilde Q_2\rangle=\mathrm{Sc}(K_1(\tilde Q_1)K_2(\tilde Q_2))$ with $K_1$ the identity or ${}^{\natural}$ and $K_2$ the identity or ${}^{*}$; their coordinates, Gram matrices, inertias, null sets, isometry groups and the two slots. The algebraic norms are in the category *Algebraic Norms of the Biquaternions*. -->
+<a href="articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>
+<!-- the four products compared, their four symmetrisations and four brackets; the four forms are the scalar parts of the four general products, $\langle\tilde Q_1,\tilde Q_2\rangle=\mathrm{Sc}(K_1(\tilde Q_1)K_2(\tilde Q_2))$ with $K_1$ the identity or ${}^{\natural}$ and $K_2$ the identity or ${}^{*}$; their coordinates, Gram matrices, inertias, null sets, isometry groups and the two slots. The algebraic norms are in the category *Algebraic Norms of the Biquaternions*. -->
 
 #### The Biquaternion Algebra Built with the Plain Bilinear Product
 
@@ -6677,13 +6771,16 @@
 <!-- the plain algebraic norm of the plain bilinear product: $\langle\tilde Q\rangle=\mathrm{Sc}(\tilde Q^2)=\sum_\mu\varepsilon_\mu Q_\mu^2$; Gram $\mathrm E$, inertia $(4,4)$, complex cone, not multiplicative. -->
 
 <a href="articles_maths/the-algebraic-norm-of-the-quaternionic-bilinear-product.html">The Algebraic Norm of the Quaternionic Bilinear Product</a>
-<!-- the quaternionic algebraic norm of the quaternionic bilinear product: $\langle\tilde Q\rangle_{\natural}=\sum_\mu Q_\mu^2$; the multiplicative reduced norm, the zero-divisor cone, the comparison of the four norms, multiplicativity and definiteness. -->
+<!-- the quaternionic algebraic norm of the quaternionic bilinear product: $\langle\tilde Q\rangle_{\natural}=\sum_\mu Q_\mu^2$; the multiplicative reduced norm, the invertibility criterion, and the zero-divisor cone. -->
 
 <a href="articles_maths/the-algebraic-norm-of-the-plain-sesquilinear-product.html">The Algebraic Norm of the Plain Sesquilinear Product</a>
 <!-- the Hermitian algebraic norm of the plain sesquilinear product: $\langle\tilde Q\rangle_{*}=\sum_\mu\lvert Q_\mu\rvert^2$; positive definite, the square of the Euclidean norm, not multiplicative. -->
 
 <a href="articles_maths/the-algebraic-norm-of-the-quaternionic-sesquilinear-product.html">The Algebraic Norm of the Quaternionic Sesquilinear Product</a>
 <!-- the Krein algebraic norm of the quaternionic sesquilinear product: $\langle\tilde Q\rangle_{\natural*}=\sum_\mu\varepsilon_\mu\lvert Q_\mu\rvert^2$; indefinite, the Krein cone, isometry group $\mathrm{U}(1,3)$. -->
+
+<a href="articles_maths/the-table-of-the-four-algebraic-norms.html">The Table of the Four Algebraic Norms</a>
+<!-- the table and comparison of the four algebraic norms: the four letters and coordinate expressions, the Gram matrices, the inertias, the null sets, the fields of values, the separation of multiplicativity and definiteness, and the Hurwitz comparison. -->
 
 #### Spectrality in the Biquaternion Algebra
 <a href="articles_maths/the-discriminant-b-of-the-biquaternion-algebra.html">The Discriminant $B$ of the Biquaternion Algebra</a>

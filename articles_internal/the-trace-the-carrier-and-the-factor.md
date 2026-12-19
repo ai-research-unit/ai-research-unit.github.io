@@ -208,7 +208,7 @@ $$
 
 It is the trace of the adjoint representation, that is, the trace form of a second carrier. Its radical is the centre, and on $\mathfrak{sl}_n$ it is $2n$ times the trace form.
 
-**The four forms of the biquaternion algebra are four half-traces.** The four forms of *The Four Forms over the Biquaternion Algebra* are
+**The four forms of the biquaternion algebra are four half-traces.** The four forms of *Comparison of the Four Products, Their Forms and Their Halves* are
 
 $$
 P(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}(\tilde Q_1\tilde Q_2),\quad

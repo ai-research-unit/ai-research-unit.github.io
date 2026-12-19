@@ -45,7 +45,7 @@ $$
 
 and $\dim_{\mathbb{R}}\mathbb{B}_{C}=2$. Over $\mathbb{C}$ the line has complex dimension one.
 
-**Role.** The subspace is the centre of the algebra, $Z(\mathbb{B})=\mathbb{B}_{C}$, and a commutative subalgebra isomorphic to the field $\mathbb{C}$. It is a two-sided ideal of $\mathbb{B}$. The algebra-theoretic centre, its structure map and its central simplicity are in *The Plain Bilinear Product*; here the same line is read as the two-dimensional real subspace fixed by ${}^{\natural}$. It is the only remarkable subspace of real dimension two.
+**Role.** The subspace is the centre of the algebra, $Z(\mathbb{B})=\mathbb{B}_{C}$, and a commutative subalgebra isomorphic to the field $\mathbb{C}$. It is a two-sided ideal of $\mathbb{B}$. The algebra-theoretic centre is *Centre, Invertibles, Zero Divisors and Division Algebras*; its centrality is *The Ideals, the Centre and the Simplicity of $M_2(\mathbb{C})$*; here the same line is read as the two-dimensional real subspace fixed by ${}^{\natural}$. It is the only remarkable subspace of real dimension two.
 
 ### The Vector Subspace
 
