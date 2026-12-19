@@ -14,7 +14,7 @@ p=\frac{\langle\tilde\varrho_\Psi,\tilde H_\Psi\rangle_{*}}{\langle\tilde\varrho
 $$
 with the scalar convention and the trace read last. What the algebra does not do is turn a probability into an observed frequency. That last identification is empirical in this framework exactly as it is in the standard one.
 
-**Relation to Quantum Physics.** This is the derivation companion cited by [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), [Product and Form Conventions](product-and-form-conventions.html), and [Quantum Physics in Biquaternionic Form](quantum-physics-in-biquaternionic-form.html). It uses the one-system sector, the positive cone and the Hermitian form established in those articles and in the mathematics articles [Self-Adjoint Elements and the Positive Cone](../articles_maths/self-adjoint-elements-and-the-positive-cone.html), [States and Positive Functionals on an Involutive Algebra](../articles_maths/states-and-positive-functionals-on-an-involutive-algebra.html), and [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html).
+**Relation to Quantum Physics.** This is the derivation companion cited by [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), [Product and Form Conventions](product-and-form-conventions.html), and [Quantum Physics in Biquaternionic Form](quantum-physics-in-biquaternionic-form.html). It uses the one-system sector, the positive cone and the Hermitian form established in those articles and in the mathematics articles [Self-Adjoint Elements and the Positive Cone](../articles_maths/self-adjoint-elements-and-the-positive-cone.html), [States and Positive Functionals on an Involutive Algebra](../articles_maths/states-and-positive-functionals-on-an-involutive-algebra.html), and [The Four Forms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html).
 
 ## The Objects and the Pairing
 
@@ -157,7 +157,7 @@ Three points of the comparison are worth separating.
 | the Hermitian sector, its basis and the star | [The Hermitian Subspace and the Anti-Hermitian Subspace](../articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html) |
 | positivity, order and the order unit | [Self-Adjoint Elements and the Positive Cone](../articles_maths/self-adjoint-elements-and-the-positive-cone.html) |
 | states as positive functionals | [States and Positive Functionals on an Involutive Algebra](../articles_maths/states-and-positive-functionals-on-an-involutive-algebra.html) |
-| the four forms and their inertias | [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) |
+| the four forms and their inertias | [The Four Forms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) |
 | the effect interval and the spectral idempotents | [Effect Algebras and Orthomodular Lattices](../articles_maths/effect-algebras-and-orthomodular-lattices.html) |
 | the spectral decomposition and the idempotents | [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html) |
 

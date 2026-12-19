@@ -6,7 +6,7 @@
 
 The article defines symmetric pairs and Cartan pairs, proves the structure equations $[\mathfrak{h},\mathfrak{h}]\subseteq\mathfrak{h}$, $[\mathfrak{h},\mathfrak{p}]\subseteq\mathfrak{p}$, $[\mathfrak{p},\mathfrak{p}]\subseteq\mathfrak{h}$, proves the reductivity criterion and shows that semisimple algebras satisfy it with $\mathfrak{p}=\mathfrak{h}^{\perp}$ for the Killing form. At order two it lists the two pairs of $\mathfrak{sl}_2(\mathbb{R})$ with their Killing forms, identifies the Cartan pair, and exhibits the degenerate trace form on the triangular algebra where the criterion has no input. It assumes *The Triangular Decomposition $h\oplus n_+\oplus n_-$ of $M_2(\mathbb{C})$* and *The Two Halves over $\mathbb{R}$: Symmetric and Antisymmetric at $n=2$*.
 
-It defers the four forms and their norms to *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*, where the same two halves carry the corresponding real forms.
+It defers the four forms and their norms to *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions*, where the same two halves carry the corresponding real forms.
 
 ## Symmetric Pairs
 

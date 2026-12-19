@@ -98,7 +98,7 @@ the polar form of the quadratic form $N(\tilde Q)=Q_t^2+Q_x^2+Q_y^2+Q_z^2$.
 
 *Proof.* The first display, with the four signs positive. The form is the complexification of the norm form of the quaternion algebra, written without conjugation.
 
-**Remark (the four signs).** The plain product carries $\varepsilon=(1,-1,-1,-1)$ on its scalar row; this product carries $(1,1,1,1)$. The two are the two classical forms of the algebra, the split form and the norm form, and the passage from one to the other is the insertion of ${}^{\natural}$ in the first slot. The form here is the one that is multiplicative, $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$, verified on general elements; the form of the plain product is not. The comparison is [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html).
+**Remark (the four signs).** The plain product carries $\varepsilon=(1,-1,-1,-1)$ on its scalar row; this product carries $(1,1,1,1)$. The two are the two classical forms of the algebra, the split form and the norm form, and the passage from one to the other is the insertion of ${}^{\natural}$ in the first slot. The form here is the one that is multiplicative, $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$, verified on general elements; the form of the plain product is not. The comparison is [The Four Forms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) and [The Four Algebraic Norms of the Biquaternions](the-four-algebraic-norms-of-the-biquaternions.html).
 
 **Remark (the three pieces).** The mixed part $Q_{1t}\vec Q_2-Q_{2t}\vec Q_1$ is antisymmetric in the two factors; the cross term $-\vec Q_1\times\vec Q_2$ is antisymmetric as well. Both pieces change sign under the interchange, and the whole of the symmetric part is the scalar row. This is the opposite arrangement to the plain product, where the mixed part is symmetric and the cross term alone is not.
 
@@ -500,29 +500,7 @@ $$
 N(\tilde Q_1,\tilde Q_2)=\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2)=Q_{1t}Q_{2t}+(\vec Q_1,\vec Q_2),
 $$
 
-the scalar part of the general quaternionic bilinear product: the same form as $\langle\cdot,\cdot\rangle$ read through the quaternion conjugation of the first slot, differing from it by the sign of the vector part alone. It is symmetric, $\mathbb{C}$-bilinear and complex-valued, its Gram matrix is the identity $\mathrm I_4$, and its realification is of inertia $(4,4)$. It is non-degenerate. Its null set is the zero-divisor cone $\mathcal N=\{\langle\tilde Q,\tilde Q\rangle_{\natural}=0\}$, of real dimension six, the null cone. Its algebraic norm is the quadratic form $Q_t^{2}+(\vec Q,\vec Q)$, and the pair of the first slot is what gives the square the positive sign on the vector part.
-
-## The Quaternionic Algebraic Norm
-
-**The quaternionic norm, written $N$.**
-
-$$
-N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\langle\tilde Q,\tilde Q\rangle_{\natural}=\mathrm{Sc}(\tilde Q^{\natural}\tilde Q)=\sum_\mu Q_\mu^{2}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2},
-$$
-
-the quaternionic form read at two equal arguments. It is complex-valued, its Gram matrix is the identity $\mathrm I_4$, and its realification is of inertia $(4,4)$.
-
-Its vanishing set is the zero-divisor cone $\mathcal N$, of real dimension six, and the norm is the reason the algebra has zero divisors at all.
-
-**Proposition (multiplicativity).** $N$ is multiplicative:
-
-$$
-\langle\tilde Q_1\tilde Q_2\rangle_{\natural}=\langle\tilde Q_1\rangle_{\natural}\,\langle\tilde Q_2\rangle_{\natural}.
-$$
-
-*Proof.* Under the matrix representation $\mathsf{M}_2:\mathbb{B}\to M_2(\mathbb{C})$, $\mathsf{M}_2(\vec e_k)=-i\sigma_k$, the algebraic norm is the determinant, $\langle\tilde Q\rangle_{\natural}=\det\mathsf{M}_2(\tilde Q)$, as the computation of the determinant of $\mathsf{M}_2(\tilde Q)=Q_t\mathrm I-i\sum_kQ_k\sigma_k$ shows. The map $\mathsf{M}_2$ is an algebra homomorphism and the determinant is multiplicative, so $\langle\cdot\rangle_{\natural}$ is.
-
-It is the **reduced norm** of the algebra, the only multiplicative one of the four: an element is invertible if and only if $N(\tilde Q)\neq0$, and the group of invertibles is the norm-one group $\{N=1\}$, a non-compact real $6$-manifold homotopy equivalent to $S^{3}$.
+the scalar part of the general quaternionic bilinear product: the same form as $\langle\cdot,\cdot\rangle$ read through the quaternion conjugation of the first slot, differing from it by the sign of the vector part alone. It is symmetric, $\mathbb{C}$-bilinear and complex-valued, its Gram matrix is the identity $\mathrm I_4$, and its realification is of inertia $(4,4)$. It is non-degenerate. Its null set is the zero-divisor cone $\mathcal N=\{\langle\tilde Q,\tilde Q\rangle_{\natural}=0\}$, of real dimension six, the null cone.
 
 ## Summary
 

@@ -164,6 +164,6 @@ The trace is a sum of diagonal entries, and it is defined on matrices alone. An 
 - [The Trace: The Carrier and the Factor](the-trace-the-carrier-and-the-factor.html). The six carriers, the factors $1$, $2$, $4$, $\dim V$ and $[L:k]$, the Dirac pair of traces and the four counterexamples.
 - Trace Migration: The Purge of the Informational Trace. The criterion, the substitution map, the per-file record and the corpus census.
 - [The Four Forms and the Four Norms](../articles_physics/the-four-forms-and-the-four-norms.html). The four brackets, the four letters $P$, $N$, $H$ and $\mathrm{Kr}$, and the four algebraic norms.
-- [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html). The signatures, the null sets and the multiplicativity proofs.
+- [The Four Forms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) and [The Four Algebraic Norms of the Biquaternions](../articles_maths/the-four-algebraic-norms-of-the-biquaternions.html). The signatures, the null sets and the multiplicativity proofs.
 - [Matrix Representations Conventions](../articles_physics/matrix-representations-conventions.html). The $2\times2$ and $4\times4$ images, and the factor between them.
 - [Norm and Pairing Conventions](../articles_physics/norm-and-pairing-conventions.html). The three pairings, the normalisation and the Born ratio.

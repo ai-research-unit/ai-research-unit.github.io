@@ -169,7 +169,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 
 #### The Four Forms and Their Algebraic Norms
 
-- [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html)
+- [The Four Forms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) and [The Four Algebraic Norms of the Biquaternions](../articles_maths/the-four-algebraic-norms-of-the-biquaternions.html)
 
 #### Algebra with the H Norm
 

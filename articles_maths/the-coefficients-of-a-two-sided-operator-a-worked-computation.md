@@ -123,4 +123,4 @@ $$
 - [Operators Acting on Two Sides](operators-acting-on-two-sides.html), for the family and its composition law.
 - [The Two-Sided Operators and the Segre Cone](the-two-sided-operators-and-the-segre-cone.html), for the rank-one condition read as a cone.
 - [The Length and the Two Ranks](the-length-and-the-two-ranks.html), for the tensor rank as the length.
-- [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the multiplicative norm of the parameters.
+- [The Four Algebraic Norms of the Biquaternions](the-four-algebraic-norms-of-the-biquaternions.html), for the multiplicative norm of the parameters.

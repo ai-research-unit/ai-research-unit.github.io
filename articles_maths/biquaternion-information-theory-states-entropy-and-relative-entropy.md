@@ -97,7 +97,7 @@ $$
 
 *Proof.* Substitute $p_\pm=(1\pm|\vec r|)/2$ in the definition.
 
-**Proposition (norm form).** Let $N(\tilde\rho)=\langle\tilde\rho\rangle_{\natural}=\det\tilde\rho$ be the biquaternion norm of *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*. On a normalised state $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$,
+**Proposition (norm form).** Let $N(\tilde\rho)=\langle\tilde\rho\rangle_{\natural}=\det\tilde\rho$ be the biquaternion norm of *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions*. On a normalised state $\tilde\rho=\frac12(e_t+i\vec r\cdot\mathbf e)$,
 $$
 N(\tilde\rho)=\frac{1-|\vec r|^2}{4}=\frac14(1-|\vec r|^2)\in\left[0,\frac14\right],
 $$
@@ -251,4 +251,4 @@ $$
 - [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html). The spectral projectors used above.
 - [Gibbs States and the Modular Hamiltonian](gibbs-states-and-the-modular-hamiltonian.html). The same relative entropy in the general Part III setting.
 - [Information Theory: Entropy, Rate and Capacity](information-theory-entropy-rate-and-capacity.html). The general classical lead, in bits.
-- [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html). The biquaternion norm used in the norm-form entropy.
+- [The Four Forms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) and [The Four Algebraic Norms of the Biquaternions](the-four-algebraic-norms-of-the-biquaternions.html). The biquaternion norm used in the norm-form entropy.

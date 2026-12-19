@@ -6618,7 +6618,8 @@
 <a href="articles_maths/the-four-conjugations.html">The Four Conjugations</a>
 <!-- the four maps ${}^{\natural}$, $\bar{\cdot}$, ${}^{*}=\bar{\cdot}\circ{}^{\natural}$, $\flat=-{}^{*}$; their sign patterns on the eight real coordinates; the linear or antilinear class of each; the involutions and their composites; the Klein four-group $V_4$, its Cayley table, its three subgroups and the three splittings; the orbits; the anti-Hermitian conjugation outside the group. No product is used. -->
 
-#### The Four Products, their halves, forms and norms
+#### The Four Products, their forms and their halves
+<!-- the halves are the symmetric and antisymmetric decompositions of the four products, treated inside the four product articles and in the general halves articles cited there. -->
 <a href="articles_maths/the-plain-bilinear-product.html">The Plain Bilinear Product</a>
 <!-- the plain product $\tilde Q_1\tilde Q_2$: the rule on the basis, the sixteen-entry table and the scalar–vector form; associativity, the unit and the algebra axioms; $\mathbb{B}\cong\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$; the centre, central simplicity and the two-generator presentation; the absence of division by $(e_t+i\vec e_x)(e_t-i\vec e_x)=0$. -->
 
@@ -6631,12 +6632,8 @@
 <a href="articles_maths/the-quaternionic-sesquilinear-product.html">The Quaternionic Sesquilinear Product</a>
 <!-- the product $\tilde Q_1^{\natural}\tilde Q_2^{*}$, the plain product with ${}^{\natural}$ in the first slot and ${}^{*}$ in the second; the sixteen-entry table with the three vector rows and the three vector columns negated; the scalar–vector form; no unit. -->
 
-
-<a href="articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra</a>
-<!-- the four forms are the scalar parts of the four general products, $\langle\tilde Q_1,\tilde Q_2\rangle=\mathrm{Sc}(K_1(\tilde Q_1)K_2(\tilde Q_2))$ with $K_1$ the identity or ${}^{\natural}$ and $K_2$ the identity or ${}^{*}$, and at equal arguments they give four algebraic norms. -->
-
-
-
+<a href="articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms over the Biquaternion Algebra</a>
+<!-- the four forms are the scalar parts of the four general products, $\langle\tilde Q_1,\tilde Q_2\rangle=\mathrm{Sc}(K_1(\tilde Q_1)K_2(\tilde Q_2))$ with $K_1$ the identity or ${}^{\natural}$ and $K_2$ the identity or ${}^{*}$; their coordinates, Gram matrices, inertias, null sets, isometry groups and the two slots. The algebraic norms are in the category *Algebraic Norms of the Biquaternions*. -->
 
 #### The Biquaternion Algebra Built with the Plain Bilinear Product
 
@@ -6673,6 +6670,20 @@
 
 <a href="articles_maths/relations-between-the-subspaces-of-the-biquaternion-algebra.html">Relations Between the Subspaces of the Biquaternion Algebra</a>
 <!-- The three decompositions of the six remarkable subspaces; the four real coordinate blocks $A_1,A_2,B_1,B_2$ as common intersections; each subspace as the sum of one scalar and one vector block; the full intersection and sum tables, with the dimension features, and the involutions on the subspaces. No product is used. -->
+
+#### Algebraic Norms of the Biquaternions
+
+<a href="articles_maths/the-algebraic-norm-of-the-plain-bilinear-product.html">The Algebraic Norm of the Plain Bilinear Product</a>
+<!-- the plain algebraic norm of the plain bilinear product: $\langle\tilde Q\rangle=\mathrm{Sc}(\tilde Q^2)=\sum_\mu\varepsilon_\mu Q_\mu^2$; Gram $\mathrm E$, inertia $(4,4)$, complex cone, not multiplicative. -->
+
+<a href="articles_maths/the-algebraic-norm-of-the-quaternionic-bilinear-product.html">The Algebraic Norm of the Quaternionic Bilinear Product</a>
+<!-- the quaternionic algebraic norm of the quaternionic bilinear product: $\langle\tilde Q\rangle_{\natural}=\sum_\mu Q_\mu^2$; the multiplicative reduced norm, the zero-divisor cone, the comparison of the four norms, multiplicativity and definiteness. -->
+
+<a href="articles_maths/the-algebraic-norm-of-the-plain-sesquilinear-product.html">The Algebraic Norm of the Plain Sesquilinear Product</a>
+<!-- the Hermitian algebraic norm of the plain sesquilinear product: $\langle\tilde Q\rangle_{*}=\sum_\mu\lvert Q_\mu\rvert^2$; positive definite, the square of the Euclidean norm, not multiplicative. -->
+
+<a href="articles_maths/the-algebraic-norm-of-the-quaternionic-sesquilinear-product.html">The Algebraic Norm of the Quaternionic Sesquilinear Product</a>
+<!-- the Krein algebraic norm of the quaternionic sesquilinear product: $\langle\tilde Q\rangle_{\natural*}=\sum_\mu\varepsilon_\mu\lvert Q_\mu\rvert^2$; indefinite, the Krein cone, isometry group $\mathrm{U}(1,3)$. -->
 
 #### Spectrality in the Biquaternion Algebra
 <a href="articles_maths/the-discriminant-b-of-the-biquaternion-algebra.html">The Discriminant $B$ of the Biquaternion Algebra</a>

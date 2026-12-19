@@ -278,7 +278,7 @@ $$
 
 so $\kappa(\tilde Q\tilde X\tilde Q^{-1},\tilde Q\tilde Y\tilde Q^{-1})=\kappa(\tilde X,\tilde Y)$ for every invertible $\tilde Q$. It is therefore a function of the conjugation class alone.
 
-**Relation to the plain form.** The plain bilinear form $P(\tilde X,\tilde Y)=\operatorname{Sc}(\tilde X\tilde Y)$ of *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra* has realification of inertia $(4,4)$. The Killing form is its real part with the rank-one piece carried by the centre removed,
+**Relation to the plain form.** The plain bilinear form $P(\tilde X,\tilde Y)=\operatorname{Sc}(\tilde X\tilde Y)$ of *The Four Forms over the Biquaternion Algebra* has realification of inertia $(4,4)$. The Killing form is its real part with the rank-one piece carried by the centre removed,
 
 $$
 K=16\operatorname{Re}\bigl(P(\tilde X,\tilde Y)-\operatorname{Sc}\tilde X\operatorname{Sc}\tilde Y\bigr),

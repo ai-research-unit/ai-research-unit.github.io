@@ -97,7 +97,7 @@ The failure costs nothing observable. $S_{\tilde\Xi}$ is undefined at a node bec
 
 **The angle of the word and the angle of the coefficient.** The word keeps $\theta_{\mathrm{pha}}$ in $(-\pi/2,\pi/2]$ and deposits the excess in the sign of the rotor, so the angle of the coefficient, $\arg\Xi_t$, runs over $(-\pi,\pi]$ and the two agree up to $\varepsilon$: $\arg\Xi_t=\theta_{\mathrm{pha}}$ when $\varepsilon=+1$ and $\arg\Xi_t=\theta_{\mathrm{pha}}+\pi$ when $\varepsilon=-1$. The half turn is invisible to $\varrho$, to $\partial S_{\tilde\Xi}/\partial r'_t$, to $\vec\nabla_\Phi S_{\tilde\Xi}$ and to every observable below. It is a statement about the range of the word's angle and not about the field.
 
-**The amplitude is not the polar modulus.** The polar modulus is the principal square root of $\langle\tilde\Xi\rangle_{\natural}$, which is complex, and on the centre $\varrho\,e^{i\theta_{\mathrm{pha}}}=\varrho$. The four norms and their collapse on the centre are those of *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*, and the distinction matters here only at the nodes, where both vanish.
+**The amplitude is not the polar modulus.** The polar modulus is the principal square root of $\langle\tilde\Xi\rangle_{\natural}$, which is complex, and on the centre $\varrho\,e^{i\theta_{\mathrm{pha}}}=\varrho$. The four norms and their collapse on the centre are those of *The Four Algebraic Norms of the Biquaternions*, and the distinction matters here only at the nodes, where both vanish.
 
 ## The Equation in Polar Variables
 

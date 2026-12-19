@@ -6,7 +6,7 @@
 
 The article defines the length of an operator, computes it for the one-sided and the two-sided families, relates the length to the ranks, and shows how the two ranks of a two-sided operator are read from its two parameters. It assumes *The Two-Sided Operators and the Segre Cone at $n=2$*, *The One-Sided Operators at $n=2$* and *The Hilbert–Schmidt Form at $n=2$*.
 
-It follows the biquaternion article *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra* for the four lengths of an element.
+It follows the biquaternion article *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions* for the four lengths of an element.
 
 ## The Length of an Operator
 

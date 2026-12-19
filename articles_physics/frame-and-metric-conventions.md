@@ -172,5 +172,5 @@ The word is not used, and there is nothing for it to name. The one metric has fo
 - [Conventions of the Matrix Models](matrix-representations-conventions.html), for the explicit arrays and the one set of gamma matrices.
 - [Physics Units and the Original Planck Units](physics-units-and-the-original-planck-units.html), for the two writings of the temporal slot.
 - [Index and Notation Conventions](index-and-notation-conventions.html), for the index rule.
-- [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the interval, the plain weight and the other two norms.
+- [The Four Algebraic Norms of the Biquaternions](../articles_maths/the-four-algebraic-norms-of-the-biquaternions.html), for the interval, the plain weight and the other two norms.
 - [The Gamma Frame and the Complexified Dirac Algebra of $M_4(\mathbb{C})$](../articles_maths/the-gamma-frame-and-the-complexified-dirac-algebra-of-m4c.html), for the gamma matrices read as an object of their own.

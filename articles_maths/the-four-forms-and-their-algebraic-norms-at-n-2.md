@@ -6,7 +6,7 @@
 
 The article lists the four forms, proves which of them are symmetric and which conjugate-symmetric, computes their inertias over the reals, computes the four norms $\operatorname{tr}(X^{2})$, $\operatorname{tr}(X^{*}X)$, $\operatorname{tr}(XX^{*})$ and $\operatorname{tr}(X^{*}X^{*})$, proves that the determinant is the multiplicative norm and the Hilbert–Schmidt norm the definite one, and proves that no norm of the four is both. It assumes *The Hilbert–Schmidt Form at $n=2$* and *The Trace Form and Its Inertia on the Two Halves of $M_2(\mathbb{R})$*, and it takes the determinant from *The Element: Rank, Trace, Determinant, Characteristic Polynomial at $n=2$*.
 
-On the biquaternion side the same four objects are developed in *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*, and the dictionary between the two languages is *$M_2(\mathbb{C})$ Pauli Representation*.
+On the biquaternion side the same four objects are developed in *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions*, and the dictionary between the two languages is *$M_2(\mathbb{C})$ Pauli Representation*.
 
 ## The Four Ways of Reading the Star
 

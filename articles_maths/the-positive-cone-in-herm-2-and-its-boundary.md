@@ -6,7 +6,7 @@
 
 The article defines the cone, identifies it with the Lorentz cone, computes its section by the trace hyperplane, proves that the boundary consists exactly of the rank-one matrices, describes the extreme rays and the faces, and shows self-duality. It assumes *The Two Halves and Their Topology at $n=2$*, *The Spectral Theorem: the Hermitian Case and the Sphere of Idempotents* and *The Trace Form and Its Inertia on the Two Halves of $M_2(\mathbb{R})$*.
 
-It follows the biquaternion article *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra* for the norm whose square is positive on the cone.
+It follows the biquaternion article *The Four Algebraic Norms of the Biquaternions* for the norm whose square is positive on the cone.
 
 ## The Cone and Its Properties
 

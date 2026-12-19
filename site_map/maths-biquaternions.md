@@ -12,7 +12,8 @@
 
 <a href="../articles_maths/the-four-conjugations.html">The Four Conjugations</a>
 
-#### The Four Products, their halves, forms and norms
+#### The Four Products, their forms and their halves
+
 <a href="../articles_maths/the-plain-bilinear-product.html">The Plain Bilinear Product</a>
 
 <a href="../articles_maths/the-quaternionic-bilinear-product.html">The Quaternionic Bilinear Product</a>
@@ -21,7 +22,7 @@
 
 <a href="../articles_maths/the-quaternionic-sesquilinear-product.html">The Quaternionic Sesquilinear Product</a>
 
-<a href="../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra</a>
+<a href="../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms over the Biquaternion Algebra</a>
 
 #### The Biquaternion Algebra Built with the Plain Bilinear Product
 
@@ -48,6 +49,16 @@
 <a href="../articles_maths/the-quaternion-subspace-and-the-anti-quaternion-subspace.html">The Quaternion Subspace and the Anti-Quaternion Subspace</a>
 
 <a href="../articles_maths/relations-between-the-subspaces-of-the-biquaternion-algebra.html">Relations Between the Subspaces of the Biquaternion Algebra</a>
+
+#### Algebraic Norms of the Biquaternions
+
+<a href="../articles_maths/the-algebraic-norm-of-the-plain-bilinear-product.html">The Algebraic Norm of the Plain Bilinear Product</a>
+
+<a href="../articles_maths/the-algebraic-norm-of-the-quaternionic-bilinear-product.html">The Algebraic Norm of the Quaternionic Bilinear Product</a>
+
+<a href="../articles_maths/the-algebraic-norm-of-the-plain-sesquilinear-product.html">The Algebraic Norm of the Plain Sesquilinear Product</a>
+
+<a href="../articles_maths/the-algebraic-norm-of-the-quaternionic-sesquilinear-product.html">The Algebraic Norm of the Quaternionic Sesquilinear Product</a>
 
 #### Spectrality in the Biquaternion Algebra
 <a href="../articles_maths/the-discriminant-b-of-the-biquaternion-algebra.html">The Discriminant $B$ of the Biquaternion Algebra</a>

@@ -6,7 +6,7 @@
 
 **The order of the article.** The form and the adjoint come first; the adjoints of the families second; the commutation of the two involutions third. The polar decomposition follows, first in general and then for a product.
 
-**It assumes** *Operators Acting on Two Sides*, *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra* and *$\operatorname{End}(\mathbb{B})$ as an Algebra: the Regular Representation*. **The row of the elements is** where the polar decomposition of an element is read; here it is read for an operator, and the product case borrows the decomposition of each parameter.
+**It assumes** *Operators Acting on Two Sides*, *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions* and *$\operatorname{End}(\mathbb{B})$ as an Algebra: the Regular Representation*. **The row of the elements is** where the polar decomposition of an element is read; here it is read for an operator, and the product case borrows the decomposition of each parameter.
 
 **The result in one line.** The adjoint is given by $T_{a,b}^{\dagger}=T_{a^{\star},b^{\star}}$, and every invertible operator is $U|T|$ with $|T|$ positive and $U$ unitary; for a product $|T_{a,b}|=T_{|a|,|b^{\star}|}$.
 
@@ -121,7 +121,7 @@ $$
 
 ## Further Reading
 
-- [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the star and the norms of a parameter.
+- [The Four Algebraic Norms of the Biquaternions](the-four-algebraic-norms-of-the-biquaternions.html), for the star and the norms of a parameter.
 - [Operators Acting on Two Sides](operators-acting-on-two-sides.html), for the family whose adjoint is computed here.
 - [The Symmetric and Antisymmetric Parts of the Operator Space](the-symmetric-and-antisymmetric-parts-of-the-biquaternion-operator-space.html), for the complex-linear involution that the adjoint is not.
 - [The Numerical Range of the Two-Sided Operators](the-numerical-range-of-the-two-sided-operators.html), for the values of the same form.

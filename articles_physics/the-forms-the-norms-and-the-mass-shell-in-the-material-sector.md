@@ -17,7 +17,7 @@ A material element is a four-momentum $\tilde P_\Phi=ip_0e_t+\vec p$ on the anti
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
-| the four forms and the four algebraic norms | [The Four Forms and the Four Algebraic Norms](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) |
+| the four forms and the four algebraic norms | [The Four Forms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) and [The Four Algebraic Norms of the Biquaternions](../articles_maths/the-four-algebraic-norms-of-the-biquaternions.html) |
 | the restriction of the four forms and norms to the six subspaces | [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html) |
 | the four general products, their symmetries and their relations | [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) |
 | the null sets and the cones of the four forms | [The N-Norm, the Mass Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html) |

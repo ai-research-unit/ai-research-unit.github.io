@@ -291,7 +291,7 @@ $$
 =\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi)=\mathrm{Sc}(\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural})=\Box_\Phi ,
 $$
 
-the quaternionic norm of the gradient, which is the d'Alembertian of §*The Gradient*, one operator and one only (*The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*). The two orders agree, so the norm does not depend on which factor carries the conjugate.
+the quaternionic norm of the gradient, which is the d'Alembertian of §*The Gradient*, one operator and one only (*The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions*). The two orders agree, so the norm does not depend on which factor carries the conjugate.
 
 ### The Laplacian Is the Only Delta
 

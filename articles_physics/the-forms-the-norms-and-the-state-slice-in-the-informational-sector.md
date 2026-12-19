@@ -17,7 +17,7 @@ An informational element is a Hermitian biquaternion $\tilde Q_\Psi=s_0e_t+i\vec
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
-| the four forms and the four algebraic norms | [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) |
+| the four forms and the four algebraic norms | [The Four Forms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) and [The Four Algebraic Norms of the Biquaternions](../articles_maths/the-four-algebraic-norms-of-the-biquaternions.html) |
 | the restriction of the four forms and norms to the six subspaces | [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html) |
 | the four general products, their symmetries and their relations | [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) |
 | the norm defined by a form | [The Norm Defined by a Form](../articles_maths/the-norm-defined-by-a-form.html) |

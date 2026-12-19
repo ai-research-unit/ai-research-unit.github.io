@@ -208,7 +208,7 @@ $$
 
 It is the trace of the adjoint representation, that is, the trace form of a second carrier. Its radical is the centre, and on $\mathfrak{sl}_n$ it is $2n$ times the trace form.
 
-**The four forms of the biquaternion algebra are four half-traces.** The four forms of *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra* are
+**The four forms of the biquaternion algebra are four half-traces.** The four forms of *The Four Forms over the Biquaternion Algebra* are
 
 $$
 P(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}(\tilde Q_1\tilde Q_2),\quad
@@ -434,7 +434,7 @@ Three results turn on the carrier. The conformal anomaly counts the dimension of
 - [The Element: Rank, Trace, Determinant, Characteristic Polynomial](../articles_maths/the-element-rank-trace-determinant-characteristic-polynomial.html). The trace as the only invariant linear functional, and its failure to determine the element.
 - [The Elementary Symmetric Functions: $\operatorname{tr}$ and $\det$ in Dimension Two](../articles_maths/the-elementary-symmetric-functions-trace-and-determinant-in-dimension-two.html). The invariant ring, Newton's identities and the Jacobian of the pair.
 - [The Four Forms and Their Algebraic Norms over $\mathbb{R}$](../articles_maths/the-four-forms-and-their-algebraic-norms-over-r.html). The trace form, the Hilbert–Schmidt form, the Killing form and the determinant side by side.
-- [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html). The letters $P$, $N$, $H$, $\mathrm{Kr}$ and the four norms.
+- [The Four Algebraic Norms of the Biquaternions](../articles_maths/the-four-algebraic-norms-of-the-biquaternions.html). The letters $P$, $N$, $H$, $\mathrm{Kr}$ and the four norms.
 - [The Vector and the Axial Traces of $M_4(\mathbb{C})$](../articles_maths/the-vector-and-the-axial-traces-of-m4c.html). The real-linear embedding and the identity $\operatorname{Tr}_{\mathrm{reg}}=\operatorname{Tr}_\Delta+\operatorname{Tr}_{\Delta,5}$.
 - [Families of Matrix Representations](../articles_maths/families-of-matrix-representations.html). The regular trace $4Q_t$ and the trace pairing of the two families.
 - [Matrix Representations Conventions](../articles_physics/matrix-representations-conventions.html). The $2\times2$ trace, the $4\times4$ trace and the factor between them.

@@ -297,7 +297,7 @@ Bochner's theorem for the biquaternion transform is a theorem about the general 
 
 - [Biquaternion Continuous Harmonic Analysis](biquaternion-continuous-harmonic-analysis.html), for the transform, its kernel, the classification of the roots, the two-unit kernel, the vanishing-norm issue, the transform of a measure with the quaternion conjugation, and the open question answered here.
 - [Biquaternion Discrete Harmonic Analysis](biquaternion-discrete-harmonic-analysis.html), for the discrete transform, the sampling theorem and the discrete form of the same positivity statement.
-- [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the four pairings, $\langle\tilde Q_1,\tilde Q_2\rangle_{*}$ among them, and their conjugations.
+- [The Four Forms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the four pairings, $\langle\tilde Q_1,\tilde Q_2\rangle_{*}$ among them, and their conjugations.
 - [Hermitian Forms over the Biquaternion Algebra and the Unitary Witt Group with Hermitian Adjoint](hermitian-forms-over-the-biquaternion-algebra-and-the-unitary-witt-group-with-hermitian-adjoint.html), for the classification of the Hermitian forms and the unit form of inertia $(8,0)$.
 - [Square Roots of an Element](the-square-roots-of-a-general-element-in-the-biquaternion-algebra.html), for the classification of the roots of $-1$, $-0$ and $+1$.
 - [Quaternion Harmonic Analysis](quaternion-harmonic-analysis.html), for the quaternion case that does hold, the positivity theorem of the real roots.

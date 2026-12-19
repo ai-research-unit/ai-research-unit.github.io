@@ -23,7 +23,7 @@ as in §*The Left and Right Matrices* of *$M_2(\mathbb{C})$ Pauli Representation
 
 **The result in one line.** The four forms are the four half-traces $\tfrac12\operatorname{Tr}(A_1A_2)$, $\tfrac12\operatorname{Tr}(A_1^{\natural}A_2)$, $\tfrac12\operatorname{Tr}(A_1A_2^{\dagger})$ and $\tfrac12\operatorname{Tr}(A_1^{\natural}A_2^{\dagger})$, where $A^{\natural}=\sigma_2A^{\mathsf T}\sigma_2$ is the adjugate; the antisymmetric parts of the products are traceless; the quaternionic norm is the determinant and also the eigenvalue of $A^{\natural}A$; and on the plane $S_+$ three of the four forms degenerate, so only the Hermitian one is a Gram matrix there.
 
-**Boundaries.** The block, the two ideals and the stitch are *$M_2(\mathbb{C})$ Pauli Representation*; this article takes the block and does not rebuild it. The four general products are *The Relations of the Four Products*, and the twelve products are *Symmetric and Antisymmetric Decomposition of the Four General Products*. The four forms and the four norms without matrices are *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*. The same content at the $4\times4$ size is *$M_4(\mathbb{C})$ Pauli Representation : Products, Forms and Norms* and *$M_4(\mathbb{C})$ Axis-Free Representation : Products, Forms and Norms*. The zero-divisor cone is *N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)*.
+**Boundaries.** The block, the two ideals and the stitch are *$M_2(\mathbb{C})$ Pauli Representation*; this article takes the block and does not rebuild it. The four general products are *The Relations of the Four Products*, and the twelve products are *Symmetric and Antisymmetric Decomposition of the Four General Products*. The four forms and the four norms without matrices are *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions*. The same content at the $4\times4$ size is *$M_4(\mathbb{C})$ Pauli Representation : Products, Forms and Norms* and *$M_4(\mathbb{C})$ Axis-Free Representation : Products, Forms and Norms*. The zero-divisor cone is *N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)*.
 
 ## The Element on One Plane
 
@@ -213,7 +213,7 @@ N=\tfrac12\operatorname{Tr}(A_1^{\natural}A_2),\qquad
 H=\tfrac12\operatorname{Tr}(A_1A_2^{\dagger}),\qquad
 \mathrm{Kr}=\tfrac12\operatorname{Tr}(A_1^{\natural}A_2^{\dagger}),
 $$
-with the letters and the names of *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*. The first two are bilinear and the last two sesquilinear; the adjugate appears in the two quaternionic rows and the dagger in the two sesquilinear ones.
+with the letters and the names of *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions*. The first two are bilinear and the last two sesquilinear; the adjugate appears in the two quaternionic rows and the dagger in the two sesquilinear ones.
 
 **The words in the Pauli display.** Substituting $A=Q_t\mathrm I_2-iW$ and $\operatorname{adj}A=Q_t\mathrm I_2+iW$ gives the four forms as traces of Pauli combinations,
 $$
@@ -224,7 +224,7 @@ $$
 H=\tfrac12\operatorname{Tr}\bigl((Q_{1t}\mathrm I_2-iW_1)(\overline{Q_{2t}}\mathrm I_2+iW_2^{\dagger})\bigr),\qquad
 \mathrm{Kr}=\tfrac12\operatorname{Tr}\bigl((Q_{1t}\mathrm I_2+iW_1)(\overline{Q_{2t}}\mathrm I_2+iW_2^{\dagger})\bigr),
 $$
-and the four reduce to the four coordinate expressions $Q_{1t}Q_{2t}\mp(\vec Q_1,\vec Q_2)$ and their conjugates by $\operatorname{Tr}W_1W_2=2(\vec Q_1,\vec Q_2)$ and $\operatorname{Tr}\mathrm I_2=2$. The signs of the four rows are the four ways of signing the vector part, which is the content of the table of *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*, read as a trace.
+and the four reduce to the four coordinate expressions $Q_{1t}Q_{2t}\mp(\vec Q_1,\vec Q_2)$ and their conjugates by $\operatorname{Tr}W_1W_2=2(\vec Q_1,\vec Q_2)$ and $\operatorname{Tr}\mathrm I_2=2$. The signs of the four rows are the four ways of signing the vector part, which is the content of the table of *The Four Forms over the Biquaternion Algebra*, read as a trace.
 
 **The four Gram matrices on the plane.** The Gram matrix of a form in the basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+})$ is the array of its values on the two vectors, and the four arrays are
 $$
@@ -316,7 +316,7 @@ $$
 P=\tfrac12\operatorname{Tr}(A^2),\qquad N=\tfrac12\operatorname{Tr}(A^{\natural}A)=\det A,\qquad
 H=\tfrac12\operatorname{Tr}(A^{\dagger}A),\qquad \mathrm{Kr}=\tfrac12\operatorname{Tr}(A^{\natural}A^{\dagger}).
 $$
-The four letters, the four coordinate expressions and the four inertias are those of *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*. Each word is the half-trace of a product of the block with one of its three companions.
+The four letters, the four coordinate expressions and the four inertias are those of *The Four Forms over the Biquaternion Algebra*. Each word is the half-trace of a product of the block with one of its three companions.
 
 **The plain norm.** From $A=Q_t\mathrm I_2-iW$ with $W^2=B^2\mathrm I_2$,
 $$
@@ -447,7 +447,7 @@ The plane carries one non-degenerate form and three degenerate restrictions: $[H
 - [$M_2(\mathbb{C})$ Pauli Representation](m2c-pauli-representation.html), for the block, the two ideals, the stitch and the adjugate.
 - [$M_4(\mathbb{C})$ Pauli Representation : Products, Forms and Norms](m4c-pauli-representation-products-forms-norms.html), for the same content with the two tensor factors separated.
 - [$M_4(\mathbb{C})$ Axis-Free Representation : Products, Forms and Norms](m4c-axis-free-representation-products-forms-norms.html), for the same content in the coefficient basis, where the transpose is the conjugation.
-- [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the four forms and the four norms without matrices.
+- [The Four Forms over the Biquaternion Algebra](the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html) and [The Four Algebraic Norms of the Biquaternions](the-four-algebraic-norms-of-the-biquaternions.html), for the four forms and the four norms without matrices.
 - [Symmetric and Antisymmetric Decomposition of the Four General Products](the-plain-bilinear-product.html), for the two exchanges and the twelve products.
 - [The Relations of the Four Products](the-plain-bilinear-product.html), for the four products.
 - [N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)](n-degenerate-elements-in-the-biquaternion-algebra-the-non-invertibles-zero-divisors.html), for the cone $\langle\tilde Q\rangle_{\natural}=0$ and the three ranks.

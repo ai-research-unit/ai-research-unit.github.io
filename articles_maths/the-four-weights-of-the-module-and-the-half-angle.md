@@ -6,7 +6,7 @@
 
 **The order of the article.** The weights and the ladder come first; the highest weight vector and the coefficients second. The half angle follows, and the reading closes the article.
 
-**It assumes** *The Spin Group: the Principal Copy, $\operatorname{Sym}^{3}$ and the Kernel $\{\pm\mathrm I\}$*, *The One-Sided Operators* and *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*. **The row of the elements is** where the same generator has the weights $\pm\tfrac12$; here the cube of the module doubles the string.
+**It assumes** *The Spin Group: the Principal Copy, $\operatorname{Sym}^{3}$ and the Kernel $\{\pm\mathrm I\}$*, *The One-Sided Operators* and *The Four Forms over the Biquaternion Algebra* and *The Four Algebraic Norms of the Biquaternions*. **The row of the elements is** where the same generator has the weights $\pm\tfrac12$; here the cube of the module doubles the string.
 
 **The result in one line.** The module has the four simple weights $\tfrac32,\tfrac12,-\tfrac12,-\tfrac32$, the ladder has the coefficients $\sqrt3,2,\sqrt3$, and the weights are half-integers because the generator acts on the module as half of the rotation.
 
