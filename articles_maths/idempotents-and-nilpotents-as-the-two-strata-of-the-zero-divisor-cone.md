@@ -270,7 +270,7 @@ The qualifiers matter. The origin is in the cone but is not a zero divisor; $e_t
 
 - [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the characteristic polynomial and the spectral-degenerate cone.
 - [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the norm, the criterion, the pure and non-pure strata.
-- [N-Degenerate Elements in the Biquaternion Algebra](n-degenerate-elements-in-the-biquaternion-algebra.html), for the annihilators and the form-free proof of the criterion.
+- [N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)](n-degenerate-elements-in-the-biquaternion-algebra-the-non-invertibles-zero-divisors.html), for the annihilators and the form-free proof of the criterion.
 - [The Square Roots of One and the Idempotents of the Biquaternion Algebra](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents.
 - [The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra](the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html), for the nilpotent cone.
 - [The N-Regular, spectrally regular stratum: Apotent Elements](the-n-regular-spectrally-regular-stratum-apotent-elements.html), for $\Sigma_{11}$ and the units with distinct eigenvalues.

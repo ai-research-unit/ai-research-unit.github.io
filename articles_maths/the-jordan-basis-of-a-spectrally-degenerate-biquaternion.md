@@ -103,7 +103,7 @@ $$
 
 and on the sector the three conditions "$\det\mathsf{M}_2(\tilde Q)\neq0$", "$Q_t\neq0$" and "$\tilde Q$ is invertible with repeated eigenvalue" are equivalent.
 
-*Proof.* By the theorem, $\det\mathsf{M}_2(\tilde Q)=Q_t^2$. A complex square vanishes exactly when its argument does. The last equivalence is the criterion of *N-Degenerate Elements in the Biquaternion Algebra*, which identifies $\det\mathsf{M}_2(\tilde Q)\neq0$ with invertibility. ∎
+*Proof.* By the theorem, $\det\mathsf{M}_2(\tilde Q)=Q_t^2$. A complex square vanishes exactly when its argument does. The last equivalence is the criterion of *N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)*, which identifies $\det\mathsf{M}_2(\tilde Q)\neq0$ with invertibility. ∎
 
 **Corollary (both kinds of element).** The sector contains units and zero divisors. Its unit half is $\Sigma_{10}$; its zero-divisor half is $\Sigma_{00}\setminus\{0\}$, the nilpotent stratum. Hence spectral degeneracy is not a form of non-invertibility: every element of $\Sigma_{10}$ is invertible, with inverse
 

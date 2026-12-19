@@ -20,7 +20,7 @@ The single idea is that one element carries two ledgers. The eight real coordina
 | the two conjugations, the Klein four-group, the three splittings, the orbits, the sign-twisted adjoint | [The Four Conjugations](../articles_maths/the-four-conjugations.html) |
 | the six remarkable subspaces, the four coordinate blocks, the three decompositions, and why there are exactly three | [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
 | the square, its two parts, the central square, the square-zero elements, the isotropic cone | [The Square of an Element in the Biquaternion Algebra](../articles_maths/the-square-of-an-element-in-the-biquaternion-algebra.html) |
-| the two annihilators, the zero divisors, the invertibles and the criterion that separates them | [N-Degenerate Elements in the Biquaternion Algebra](../articles_maths/n-degenerate-elements-in-the-biquaternion-algebra.html) |
+| the two annihilators, the zero divisors, the invertibles and the criterion that separates them | [N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)](../articles_maths/n-degenerate-elements-in-the-biquaternion-algebra-the-non-invertibles-zero-divisors.html) |
 | the reduction of the root problem, the classification of roots, the three central values | [The Square Roots of a General Element in the Biquaternion Algebra](../articles_maths/the-square-roots-of-a-general-element-in-the-biquaternion-algebra.html) |
 
 The algebra comes first, then the element that inhabits it, then the maps that cut it, then the pieces the maps produce, then the two operations that are read: the square and the root.

@@ -59,9 +59,9 @@
 #### Invertibility in the Biquaternion Algebra
 <a href="../articles_maths/the-scalar-n-and-the-annihilators-in-the-biquaternion-algebra.html">The Scalar $N$ and the Annihilators in the Biquaternion Algebra</a>
 
-<a href="../articles_maths/n-regular-elements-in-the-biquaternion-algebra.html">N-Regular Elements in the Biquaternion Algebra</a>
+<a href="../articles_maths/n-regular-elements-in-the-biquaternion-algebra-the-invertibles.html">N-Regular Elements in the Biquaternion Algebra: the Invertibles</a>
 
-<a href="../articles_maths/n-degenerate-elements-in-the-biquaternion-algebra.html">N-Degenerate Elements in the Biquaternion Algebra</a>
+<a href="../articles_maths/n-degenerate-elements-in-the-biquaternion-algebra-the-non-invertibles-zero-divisors.html">N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)</a>
 
 #### Potency in the Biquaternion Algebra
 <a href="../articles_maths/nilpotent-elements-in-the-biquaternion-algebra.html">Nilpotent Elements in the Biquaternion Algebra</a>

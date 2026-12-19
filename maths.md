@@ -6688,10 +6688,10 @@
 <a href="articles_maths/the-scalar-n-and-the-annihilators-in-the-biquaternion-algebra.html">The Scalar $N$ and the Annihilators in the Biquaternion Algebra</a>
 <!-- The scalar $N=Q_t^2+B^2=Q_t^2+Q_x^2+Q_y^2+Q_z^2$, its identity $\tilde Q\tilde Q^{\natural}=\tilde Q^{\natural}\tilde Q=Ne_t$, its multiplicativity and scaling, its zero cone, the right and left annihilators, their explicit bases in all cases, their dimensions $0$ or $2$, the two-sided annihilator, and the relation between the two one-sided annihilators. -->
 
-<a href="articles_maths/n-regular-elements-in-the-biquaternion-algebra.html">N-Regular Elements in the Biquaternion Algebra</a>
+<a href="articles_maths/n-regular-elements-in-the-biquaternion-algebra-the-invertibles.html">N-Regular Elements in the Biquaternion Algebra: the Invertibles</a>
 <!-- The condition $N\neq0$, equivalently $Q_t^2+B^2\neq0$, with the invertibility criterion, the inverse $\tilde Q^{-1}=\tilde Q^{\natural}/N$, the group of invertibles, products and sums, the Hermitian and anti-Hermitian slices, and the readings in the matrix representations. -->
 
-<a href="articles_maths/n-degenerate-elements-in-the-biquaternion-algebra.html">N-Degenerate Elements in the Biquaternion Algebra</a>
+<a href="articles_maths/n-degenerate-elements-in-the-biquaternion-algebra-the-non-invertibles-zero-divisors.html">N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)</a>
 <!-- The condition $N=0$, equivalently $Q_t^2+B^2=0$, with the origin and the zero divisors, the pure and non-pure families, their parametrisations, annihilators, dimensions and products, the zero cone, the Hermitian and anti-Hermitian slices, and the matrix readings. -->
 
 #### Potency in the Biquaternion Algebra

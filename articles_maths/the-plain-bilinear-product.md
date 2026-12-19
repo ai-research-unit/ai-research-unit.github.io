@@ -120,7 +120,7 @@ and both factors are non-zero.
 
 *Proof.* By the scalar–vector form, $(e_t+i\vec e_x)(e_t-i\vec e_x)=e_t-(i\vec e_x)(i\vec e_x)=e_t+i^{2}\vec e_x^{2}=e_t-(-e_t)=0$, using $\vec e_x^{2}=-e_t$ and $i^{2}=-1$. The second product is $e_t+2i\vec e_x+i^{2}\vec e_x^{2}=2e_t+2i\vec e_x$.
 
-The zero divisors are the elements of zero quaternionic norm $N=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$ and the non-invertible elements are exactly those; they are *The Scalar $N$ and the Annihilators in the Biquaternion Algebra* and *N-Degenerate Elements in the Biquaternion Algebra*. No form and no norm are used in the present article.
+The zero divisors are the elements of zero quaternionic norm $N=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$ and the non-invertible elements are exactly those; they are *The Scalar $N$ and the Annihilators in the Biquaternion Algebra* and *N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)*. No form and no norm are used in the present article.
 
 ## The General Plain Bilinear Product
 

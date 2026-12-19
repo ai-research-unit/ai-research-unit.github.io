@@ -123,7 +123,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Four Conjugations](../articles_maths/the-four-conjugations.html)
 - [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html)
 - [The Square of an Element in the Biquaternion Algebra](../articles_maths/the-square-of-an-element-in-the-biquaternion-algebra.html)
-- [N-Degenerate Elements in the Biquaternion Algebra](../articles_maths/n-degenerate-elements-in-the-biquaternion-algebra.html)
+- [N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)](../articles_maths/n-degenerate-elements-in-the-biquaternion-algebra-the-non-invertibles-zero-divisors.html)
 - [The Square Roots of a General Element in the Biquaternion Algebra](../articles_maths/the-square-roots-of-a-general-element-in-the-biquaternion-algebra.html)
 
 #### Matrix Representations

@@ -23,7 +23,7 @@ Three things are collected in this article, and they are the three that decide h
 | the spin-one carrier, its closure and the generator | [The Spin-One Anti-Hermitian Subspace](../articles_maths/the-spin-one-anti-hermitian-subspace.html) |
 | the two-sided operators, their composition, adjoint and isometries | [Operators Acting on Two Sides](../articles_maths/operators-acting-on-two-sides.html) |
 | the one-sided operators and their adjoints | [Operators Acting on One Side](../articles_maths/operators-acting-on-one-side.html) |
-| the zero divisors, the annihilators and the invertibles | [N-Degenerate Elements in the Biquaternion Algebra](../articles_maths/n-degenerate-elements-in-the-biquaternion-algebra.html) |
+| the zero divisors, the annihilators and the invertibles | [N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)](../articles_maths/n-degenerate-elements-in-the-biquaternion-algebra-the-non-invertibles-zero-divisors.html) |
 | the norm, N-regularity and the criterion for invertibility | [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) |
 | the involution group and the block decomposition | [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
 

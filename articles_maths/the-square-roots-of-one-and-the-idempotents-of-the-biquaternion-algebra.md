@@ -35,7 +35,7 @@ The following table collects the results at a glance.
 | Zero divisors | every non-trivial idempotent; every non-pure zero divisor is $2Q_t\tilde\Pi_{\mathrm{id}}$ | two families |
 | Involutions | the quaternion conjugation and the bar exchange the standard pair; the star fixes both | three involutions |
 
-The article is algebraic. It does not treat the roots of the general quadratic $\tilde{Ζ}^2=\tilde Q$, which is *The Square Roots of a General Element in the Biquaternion Algebra*; the roots of $0$ and the nilpotents, which are *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*; the structure of the zero-divisor set, which is *N-Degenerate Elements in the Biquaternion Algebra*; or the corner decomposition the standard idempotents produce, which is *Peirce Decompositions of the Biquaternion Algebra*. The subsection §*The Roots of Minus One* records how the roots of $-1$ are read off the roots of $+1$; it is a remark, it is used nowhere, and it opens nothing.
+The article is algebraic. It does not treat the roots of the general quadratic $\tilde{Ζ}^2=\tilde Q$, which is *The Square Roots of a General Element in the Biquaternion Algebra*; the roots of $0$ and the nilpotents, which are *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*; the structure of the zero-divisor set, which is *N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)*; or the corner decomposition the standard idempotents produce, which is *Peirce Decompositions of the Biquaternion Algebra*. The subsection §*The Roots of Minus One* records how the roots of $-1$ are read off the roots of $+1$; it is a remark, it is used nowhere, and it opens nothing.
 
 $$
 (\vec Q_1,\vec Q_2)=\sum_kQ_{1k}Q_{2k},
