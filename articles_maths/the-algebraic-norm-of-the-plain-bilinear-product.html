@@ -77,26 +77,66 @@
 $P(\tilde Q_1,\tilde Q_2)=\langle\tilde Q_1,\tilde Q_2\rangle=\mathrm{Sc}(\tilde Q_1\tilde Q_2)$
 as its scalar part, and the <strong>plain algebraic norm</strong> is that form read at its two equal arguments,
 $P(\tilde Q)=\langle\tilde Q\rangle=\langle\tilde Q,\tilde Q\rangle$.
-The form, its Gram matrix, its inertia and its null set are <em>The Four Forms over the Biquaternion Algebra</em>; this article owns the algebraic norm and its place among the four.
+The form, its Gram matrix, its inertia and the fourfold comparison are <em>Comparison of the Four Products, Their Forms and Their Halves</em> and <em>The Table of the Four Algebraic Norms</em>; this article owns the algebraic norm, its complex cone and its properties.
 The other three are <em>The Algebraic Norm of the Quaternionic Bilinear Product</em>, <em>The Algebraic Norm of the Plain Sesquilinear Product</em> and <em>The Algebraic Norm of the Quaternionic Sesquilinear Product</em>.</p>
 <h2 id="notational-conventions">Notational Conventions</h2>
-<p>The notation is that of <em>The Four Forms over the Biquaternion Algebra</em>, §<em>Notational Conventions</em>: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with basis $e_t,\vec e_x,\vec e_y,\vec e_z$ and central scalar imaginary $i$, the general element $\tilde Q=\sum_\mu Q_\mu e_\mu$, the coefficientwise conjugation $\bar{\cdot}$, the quaternion conjugation ${}^{\natural}$ and the Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$. The four forms and their letters $P$, $N$, $H$ and $\mathrm{Kr}$ are those of that article; the <strong>algebraic norm</strong> of a form is the form read at its two equal arguments, a function of one element.</p>
+<p>The notation is that of <em>Comparison of the Four Products, Their Forms and Their Halves</em>, §<em>Notational Conventions</em>: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with basis $e_t,\vec e_x,\vec e_y,\vec e_z$ and central scalar imaginary $i$, the general element $\tilde Q=\sum_\mu Q_\mu e_\mu$ with $Q_\mu\in\mathbb{C}$, the coefficientwise conjugation $\bar{\cdot}$, the quaternion conjugation ${}^{\natural}$, the star ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ and the sign vector $\varepsilon=(1,-1,-1,-1)$. The scalar part is $\mathrm{Sc}$; the centre–vector split is $\tilde Q=Q_t e_t+\vec Q$ with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$.</p>
 <h2 id="the-algebraic-norm-of-an-operation">The Algebraic Norm of an Operation</h2>
 <p><strong>Definition (algebraic norm).</strong> The <strong>algebraic norm</strong> of a form is that form read at its two equal arguments, a function of one element. The four forms give four algebraic norms, written $P$, $N$, $H$ and $\mathrm{Kr}$.</p>
 <p><strong>The value lies in the ring of the form.</strong> It is complex for the two bilinear forms and real for the two sesquilinear ones. A form that vanishes identically gives the zero function, and that is the case of the four antisymmetric operations.</p>
-<p><strong>The twelve operations carry these four and no more.</strong> Symmetrisation keeps the scalar part of a product and antisymmetrisation kills it, so each family hands its form to two of its three operations and nothing to the third. The four are distinct as functions of one element: on $\vec e_x$ and on $ie_t$ their value pairs are $(-1,-1)$, $(1,-1)$, $(1,1)$ and $(-1,1)$, in the order $P$, $N$, $H$, $\mathrm{Kr}$.</p>
+<p><strong>The twelve operations carry these four and no more.</strong> Symmetrisation keeps the scalar part of a product and antisymmetrisation kills it, so each family hands its form to two of its three operations and nothing to the third. The four are distinct as functions of one element: on $\vec e_x$, $i\vec e_x$ and $ie_t$ their value triples are $(-1,1,-1)$ for $P$, $(-1,-1,-1)$ for $N$, $(1,1,1)$ for $H$ and $(-1,-1,1)$ for $\mathrm{Kr}$.</p>
 <h2 id="the-plain-algebraic-norm">The Plain Algebraic Norm</h2>
 <p><strong>The plain norm, written $P$.</strong></p>
 <p>$$
 P(\tilde Q)=\langle\tilde Q\rangle=\langle\tilde Q,\tilde Q\rangle=\mathrm{Sc}(\tilde Q^{2})=\sum_\mu\varepsilon_\mu Q_\mu^{2}=Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2},
 $$</p>
-<p>the plain form read at two equal arguments. It is complex-valued and $\mathbb{C}$-quadratic, its Gram matrix on the coefficient basis is the sign matrix $\mathrm E$, and its realification is of inertia $(4,4)$.</p>
-<p>Its vanishing set is the complex cone, of real dimension six, and it is not multiplicative. It decides nothing: the unit $e_t+\vec e_x$ has norm zero and the zero divisor $e_t+i\vec e_x$ has norm $2$. The square, its idempotents and its roots are properties of the product, which comes before the form.</p>
+<p>the plain form read at two equal arguments. It is complex-valued and $\mathbb{C}$-quadratic, its Gram matrix on the coefficient basis is the sign matrix $\mathrm E=\operatorname{diag}(1,-1,-1,-1)$, and its realification is of inertia $(4,4)$. It is homogeneous of degree two under complex scalars,</p>
+<p>$$
+P(\lambda\tilde Q)=\lambda^{2}P(\tilde Q)\qquad(\lambda\in\mathbb{C}),
+$$</p>
+<p>so the centre acts by the square of the scalar and the phase circle by the square of the phase. The isometry group of the form, and hence of the norm, is $O_4(\mathbb{C})$, of real dimension $12$.</p>
+<p>On the real quaternion subspace $\mathbb{B}_{H}$ the restriction is the Lorentz quadratic form $q_t^{2}-q_x^{2}-q_y^{2}-q_z^{2}$ of inertia $(1,3)$; on the two four-real-dimensional sectors the norm is definite, positive on $\mathbb{B}_{\Psi}$ and negative on $\mathbb{B}_{\Phi}$ (<em>Remarkable Subspaces and the Four General Products, Forms and Norms</em>). On the complex space as a whole it is neither positive nor negative, and its null set is the complex cone.</p>
+<h2 id="the-complex-cone">The Complex Cone</h2>
+<p><strong>Definition.</strong> The <strong>null set</strong> of the plain norm is the <strong>complex cone</strong></p>
+<p>$$
+\mathcal C_P=\{\tilde Q\in\mathbb{B}:P(\tilde Q)=0\}
+=\Bigl\{\tilde Q:Q_t^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}\Bigr\}.
+$$</p>
+<p><strong>Theorem (dimension and smoothness).</strong> The complex cone is a complex cone of complex dimension $3$ and real dimension $6$ in $\mathbb{B}\cong\mathbb{C}^{4}$. Its singular locus is the origin alone; off the origin it is a smooth complex hypersurface. It is contractible, and its link in the Euclidean unit sphere $S^{7}$ is a compact smooth $5$-manifold.</p>
+<p><em>Proof.</em> $P$ is one homogeneous quadratic equation in the four complex coordinates, and its complex gradient $\nabla P=2(Q_t,-Q_x,-Q_y,-Q_z)$ vanishes exactly at the origin. Off the origin the equation cuts a smooth complex hypersurface of complex dimension $4-1=3$ and real dimension $8-2=6$. The cone is star-shaped at the origin, hence contractible, and it is the cone on its intersection with the unit sphere, which is therefore a smooth $5$-manifold.</p>
+<p><strong>Theorem (the complex cone is the complex-linear image of the zero-divisor cone).</strong> The complex-linear map</p>
+<p>$$
+L:\mathbb{B}\longrightarrow\mathbb{B},\qquad (Q_t,Q_x,Q_y,Q_z)\longmapsto(Q_t,iQ_x,iQ_y,iQ_z),
+$$</p>
+<p>carries the zero-divisor cone $\mathcal N=\{N=0\}$ onto the complex cone $\mathcal C_P$, and $P(L\tilde Q)=N(\tilde Q)$. Consequently $\mathcal C_P$ is diffeomorphic to the zero-divisor cone, and its link in the sphere is diffeomorphic to $S^{2}\times S^{3}$.</p>
+<p><em>Proof.</em> $P(Q_t,iQ_x,iQ_y,iQ_z)=Q_t^{2}-(iQ_x)^{2}-(iQ_y)^{2}-(iQ_z)^{2}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}=N(\tilde Q)$, and $L$ is a complex-linear automorphism of $\mathbb{C}^{4}$. The link of $\mathcal N$ is $S^{2}\times S^{3}$ (<em>The Topology of the Zero-Divisor Cone</em>); a complex-linear automorphism carries the cone and its link onto the cone and its link, and radial normalisation gives the diffeomorphism of the links.</p>
+<p><strong>Remark (the projectivisation).</strong> The complex cone is a cone over its projectivisation, the smooth quadric surface in $\mathbb{CP}^{3}$ cut by $Q_t^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$, which is isomorphic to $\mathbb{CP}^{1}\times\mathbb{CP}^{1}$. The two rulings of the quadric surface are the two families of complex planes through the apex of the cone; the link $S^{2}\times S^{3}$ is a circle bundle over the projective quadric.</p>
+<p><strong>Remark (the complement has no sign partition).</strong> The plain norm is complex-valued, so it does not divide the complement of its null set by sign. The zero set is a complex hypersurface, of real codimension $2$ in the real eight-dimensional algebra, and its complement is the connected open dense set $\{\tilde Q:P(\tilde Q)\neq0\}$. The sign partition appears only on real slices: on the real quaternion subspace $\mathbb{B}_{H}$, where $P$ is real with inertia $(1,3)$, the complement is the union of the two open sets $\{P&gt;0\}$ and $\{P&lt;0\}$.</p>
+<p><strong>Proposition (the cone on the real slices).</strong> The complex cone meets a real slice of definite sign only at the origin; on the real quaternion subspace $\mathbb{B}_{H}$ it cuts the Lorentzian null cone of inertia $(1,3)$, of real dimension $3$, whose link in the unit sphere $S^{3}$ is $S^{2}\sqcup S^{2}$. On the vector subspace $\mathbb{B}_{V}=\mathbb{C}^{3}$ it cuts the isotropic cone $Q_x^{2}+Q_y^{2}+Q_z^{2}=0$, of complex dimension $2$ and real dimension $4$.</p>
+<p><em>Proof.</em> On $\mathbb{B}_{\Psi}$ the norm is positive definite and on $\mathbb{B}_{\Phi}$ it is negative definite, so the zero set there is the origin. On $\mathbb{B}_{H}$ the equation is the quadratic cone of Lorentz signature $(1,3)$. On $\mathbb{B}_{V}$ the scalar coordinate is absent and the equation is the isotropic cone of $\mathbb{C}^{3}$.</p>
+<h2 id="the-level-sets">The Level Sets</h2>
+<p>For a non-zero value $c$, the level set $\{P=c\}$ is a smooth complex affine quadric of complex dimension $3$ and real dimension $6$, a complex hyperboloid; the scaling action of $\mathbb{C}^{\times}$ carries one non-zero level onto another, since $P(\lambda\tilde Q)=\lambda^{2}P(\tilde Q)$.</p>
+<p>On the real quaternion subspace $\mathbb{B}_{H}$ the level sets are the real hyperboloids of the Lorentz form of inertia $(1,3)$: for $c&gt;0$ the two-sheeted hyperboloid with two contractible sheets, for $c&lt;0$ the one-sheeted hyperboloid with the homotopy type of $S^{2}$, and for $c=0$ the double cone; the sheets of $P=1$ carry the hyperbolic three-space and the level $P=-1$ the de Sitter three-space (<em>The P Level Sets and the Hyperbolic Structure of the Quaternion Algebra</em>).</p>
+<h2 id="the-properties-of-the-plain-norm">The Properties of the Plain Norm</h2>
+<p><strong>Proposition (the plain norm is not multiplicative).</strong> There are $\tilde Q_1,\tilde Q_2$ with $P(\tilde Q_1\tilde Q_2)\neq P(\tilde Q_1)P(\tilde Q_2)$. With $\tilde Q_1=\vec e_x$ and $\tilde Q_2=\vec e_y$,</p>
+<p>$$
+P(\vec e_x\vec e_y)=P(\vec e_z)=-1,\qquad P(\vec e_x)P(\vec e_y)=(-1)(-1)=1.
+$$</p>
+<p><em>Proof.</em> $\vec e_x\vec e_y=\vec e_z$ and the three squares are $-e_t$, whose scalar part is $-1$.</p>
+<p><strong>Proposition (the plain norm decides neither invertibility nor zero-divisorhood).</strong> The unit $e_t+\vec e_x$ is non-zero and has $P(e_t+\vec e_x)=1-1=0$; the zero divisor $e_t+i\vec e_x$ has $P(e_t+i\vec e_x)=1-i^{2}=2$. Hence neither vanishing nor non-vanishing of $P$ decides the algebraic status of the element.</p>
+<p><strong>Remark (the relation to the quaternionic norm).</strong> The plain norm and the quaternionic norm differ only by the sign of the vector part,</p>
+<p>$$
+P(\tilde Q)=Q_t^{2}-\lvert\vec Q\rvert^{2}_{\mathrm{alg}},\qquad
+N(\tilde Q)=Q_t^{2}+\lvert\vec Q\rvert^{2}_{\mathrm{alg}},
+$$</p>
+<p>with $\lvert\vec Q\rvert^{2}_{\mathrm{alg}}=Q_x^{2}+Q_y^{2}+Q_z^{2}$, and the complex-linear substitution $L$ of §<em>The Complex Cone</em> exchanges the two. The quaternionic norm is multiplicative and decides invertibility; the plain norm is not multiplicative and decides nothing. The difference is the sign of the vector part alone, and the two bilinear norms are the two sign choices.</p>
+<p><strong>Summary of the properties.</strong> The plain norm is complex-valued, $\mathbb{C}$-quadratic, homogeneous of degree two, of Gram matrix $\mathrm E$ and realification of inertia $(4,4)$, preserved by $O_4(\mathbb{C})$; it is not multiplicative and decides neither invertibility nor zero-divisorhood; its null set is the complex cone, of complex dimension $3$ and real dimension $6$, smooth off the apex, with link $S^{2}\times S^{3}$ and real slice the Lorentzian double cone on $\mathbb{B}_{H}$.</p>
 <h2 id="summary">Summary</h2>
 <p>The plain algebraic norm is the plain form read at two equal arguments,
-$P(\tilde Q)=\sum_\mu\varepsilon_\mu Q_\mu^2=Q_t^2-Q_x^2-Q_y^2-Q_z^2$.
+$P(\tilde Q)=\sum_\mu\varepsilon_\mu Q_\mu^{2}=Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2}$.
 It is complex-valued and $\mathbb{C}$-quadratic, its Gram matrix is the sign matrix $\mathrm E$ and its realification is of inertia $(4,4)$.
-Its vanishing set is the complex cone of real dimension six, and it is not multiplicative: the unit $e_t+\vec e_x$ has norm zero and the zero divisor $e_t+i\vec e_x$ has norm $2$.</p>
+Its null set is the complex cone, of complex dimension $3$ and real dimension $6$, smooth off the origin, with link $S^{2}\times S^{3}$ and real slice the Lorentzian double cone.
+It is not multiplicative: $P(\vec e_x\vec e_y)=-1\neq1=P(\vec e_x)P(\vec e_y)$; and it decides neither invertibility nor zero-divisorhood: the unit $e_t+\vec e_x$ has norm zero and the zero divisor $e_t+i\vec e_x$ has norm $2$.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -123,16 +163,26 @@ Its vanishing set is the complex cone of real dimension six, and it is not multi
 <td>the inertia of its realification</td>
 </tr>
 <tr>
-<td>the complex cone</td>
-<td>its null set, of real dimension six</td>
+<td>$\mathcal C_P$</td>
+<td>the complex cone, its null set, of complex dimension $3$ and real dimension $6$</td>
+</tr>
+<tr>
+<td>$S^{2}\times S^{3}$</td>
+<td>the link of the complex cone in the unit sphere $S^{7}$</td>
+</tr>
+<tr>
+<td>$O_4(\mathbb{C})$</td>
+<td>the isometry group of the plain form, of real dimension $12$</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
 <li><a href="the-plain-bilinear-product.html">The Plain Bilinear Product</a>, for the product whose scalar part is the plain form.</li>
-<li><a href="the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms over the Biquaternion Algebra</a>, for the plain form and the three companion forms.</li>
+<li><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a> and <a href="the-table-of-the-four-algebraic-norms.html">The Table of the Four Algebraic Norms</a>, for the plain form and the fourfold comparison.</li>
 <li><a href="the-algebraic-norm-of-the-quaternionic-bilinear-product.html">The Algebraic Norm of the Quaternionic Bilinear Product</a>, <a href="the-algebraic-norm-of-the-plain-sesquilinear-product.html">The Algebraic Norm of the Plain Sesquilinear Product</a> and <a href="the-algebraic-norm-of-the-quaternionic-sesquilinear-product.html">The Algebraic Norm of the Quaternionic Sesquilinear Product</a>, for the other three algebraic norms.</li>
+<li><a href="the-topology-of-the-zero-divisor-cone.html">The Topology of the Zero-Divisor Cone</a>, for the cone $\mathcal N$ whose complex-linear image is the complex cone.</li>
+<li><a href="the-p-level-sets-and-the-hyperbolic-structure-of-the-quaternion-algebra.html">The P Level Sets and the Hyperbolic Structure of the Quaternion Algebra</a>, for the hyperboloids on the real quaternion subspace.</li>
 <li><a href="the-norm-defined-by-a-form.html">The Norm Defined by a Form</a>, for the distinction between the algebraic norm and the topological norm.</li>
 </ul>
       </div>

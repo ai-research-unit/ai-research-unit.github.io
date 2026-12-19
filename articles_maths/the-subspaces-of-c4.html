@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Subspaces of $\mathbb{C}^4$ — Biquaternion Universe</title>
+  <meta name="description" content="This article classifies the subspaces of the complex four-dimensional space: the complex subspaces and their Grassmannians and flags, the dual and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-subspaces-of-math0"><strong>The Subspaces of $\mathbb{C}^4$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article classifies the subspaces of the complex four-dimensional space: the complex subspaces and their Grassmannians and flags, the dual and the annihilator, the real subspaces and the two kinds of real planes, the $J$-invariant and the totally real subspaces, and the isotropic subspaces of the bilinear and of an alternating form.</p>
+<p>The space and the element are <em>The Complex Four-Dimensional Space</em>; the operator $J$ is <em>The Complex Structure $J$</em>; the forms are <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</em>; the orthogonal complements and the projections are <em>The Adjoint and the Spectral Theorem on $\mathbb{C}^4$</em>; the dual is <em>The Dual of $\mathbb{C}^4$ and the Sesquilinear Pairing</em>. The general theory of Grassmannians is <em>Grassmannians and Stiefel Manifolds</em>.</p>
+<p><strong>The two classifications that matter are the complex one, which has five dimensions $0,1,2,3,4$, and the real one, which has nine dimensions and the trichotomy of $J$-invariant, mixed and totally real subspaces.</strong> The article states both, then reads the forms on them.</p>
+<h2 id="the-complex-subspaces">The Complex Subspaces</h2>
+<p><strong>A complex subspace of $\mathbb{C}^4$ has dimension $0,1,2,3$ or $4$; the subspaces of a given dimension form a Grassmannian of complex dimension $k(4-k)$, and the hyperplanes are the dual projective space.</strong></p>
+<p><strong>Definition.</strong> A <strong>complex subspace</strong> is a subset $W\subset\mathbb{C}^4$ closed under addition and under multiplication by complex scalars. A <strong>complex line</strong> is a complex subspace of dimension $1$; a <strong>complex hyperplane</strong> is a complex subspace of codimension one, that is the kernel of a nonzero complex-linear form.</p>
+<p><strong>Proposition (the five dimensions).</strong> The complex subspaces are $\{0\}$ (dimension $0$), the lines (dimension $1$), the planes (dimension $2$), the hyperplanes (dimension $3$) and $\mathbb{C}^4$ (dimension $4$). For every $k$ the subspaces of dimension $k$ form the Grassmannian
+$$
+\operatorname{Gr}(k,4)=\{W\subset\mathbb{C}^4:\dim_{\mathbb{C}}W=k\},
+$$
+of complex dimension $k(4-k)$ and real dimension $2k(4-k)$.</p>
+<p><em>Proof.</em> A $k$-dimensional subspace is the row space of a $k\times4$ matrix of rank $k$; the parameters are $4k$ entries minus the $k^2$ parameters of the stabiliser $\mathrm{GL}_k(\mathbb{C})$, that is $k(4-k)$ complex parameters. The real dimension is twice the complex one.</p>
+<p><strong>The values are:</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$k$</th>
+<th>Grassmannian</th>
+<th>complex dimension</th>
+<th>real dimension</th>
+<th>identification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0$</td>
+<td>a point</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$\{0\}$</td>
+</tr>
+<tr>
+<td>$1$</td>
+<td>$\operatorname{Gr}(1,4)=\mathbb{CP}^3$</td>
+<td>$3$</td>
+<td>$6$</td>
+<td>the space of complex lines</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$\operatorname{Gr}(2,4)$</td>
+<td>$4$</td>
+<td>$8$</td>
+<td>the Klein quadric in $\mathbb{P}^5$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$\operatorname{Gr}(3,4)\cong\mathbb{CP}^3$</td>
+<td>$3$</td>
+<td>$6$</td>
+<td>the space of hyperplanes, the dual projective space</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>a point</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$\mathbb{C}^4$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Proposition (lines, hyperplanes and incidence).</strong> A complex line is $L=\mathbb{C}v$ with $v\neq0$, and the lines form the projective space $\mathbb{CP}^3=(\mathbb{C}^4\setminus\{0\})/\mathbb{C}^{\times}$. A complex hyperplane is $H=\ker\ell$ with $\ell\in(\mathbb{C}^4)^{*}\setminus\{0\}$, and the hyperplanes form the projective space of the dual, $\mathbb{P}(V^{*})\cong\mathbb{CP}^3$. A line $L=\mathbb{C}v$ lies in the hyperplane $H=\ker\ell$ exactly when $\ell(v)=0$.</p>
+<p><em>Proof.</em> Two nonzero vectors span the same line exactly when each is a complex multiple of the other; two nonzero functionals have the same kernel exactly when each is a complex multiple of the other. The incidence is the definition of the kernel.</p>
+<p><strong>Remark (the duality of lines and hyperplanes).</strong> The annihilator $W^{\circ}=\{\ell:\ell(W)=0\}$ is a bijection between the $k$-dimensional subspaces and the $(4-k)$-dimensional subspaces, reversing the inclusions, and a line corresponds to a hyperplane. <strong>There is no canonical isomorphism between the space and its dual</strong>; the form $B$ gives a symmetric one and a nondegenerate alternating form gives a symplectic one. The annihilator and the dual are <em>The Dual of $\mathbb{C}^4$ and the Sesquilinear Pairing</em>.</p>
+<h2 id="flags-and-the-lattice-of-subspaces">Flags and the Lattice of Subspaces</h2>
+<p><strong>The complex subspaces form a lattice of height four; a maximal chain is a complete flag, and the complete flags have complex dimension $6$.</strong></p>
+<p><strong>Definition.</strong> A <strong>flag</strong> of $\mathbb{C}^4$ is a chain of complex subspaces
+$$
+0\subset W_1\subset W_2\subset\cdots\subset W_k\subset\mathbb{C}^4,\qquad \dim_{\mathbb{C}}W_j=j.
+$$
+A <strong>complete flag</strong> has $k=3$ and dimensions $1,2,3$; a <strong>partial flag</strong> of type $(d_1,\dots,d_k)$ has $\dim W_j=d_j$ with $0&lt;d_1&lt;\cdots&lt;d_k&lt;4$.</p>
+<p><strong>Proposition (the dimensions of the flag varieties).</strong> The complete flag variety has complex dimension $6$ and real dimension $12$. A partial flag variety of type $(d_1,\dots,d_k)$ has complex dimension
+$$
+\sum_{j=1}^{k}(d_{j+1}-d_j)(4-d_{j+1})\quad\text{with }d_0=0,\ d_{k+1}=4,
+$$
+equivalently the number of pairs $(a,b)$ with $1\leq a\neq b\leq4$ separated by the flag; in particular the flag variety of type $(1,2)$ has complex dimension $5$ and that of type $(2)$ is $\operatorname{Gr}(2,4)$ of complex dimension $4$.</p>
+<p><em>Proof.</em> Choose successively a line in $\mathbb{C}^4$ ($3$ parameters), a line in the $3$-dimensional quotient ($2$ parameters), a line in the $2$-dimensional quotient ($1$ parameter): the sum is $3+2+1=6$. For a partial flag, the same successive choice gives the product of the Grassmannian dimensions of the successive quotients; for the type $(1,2)$ the sum is $3+2=5$.</p>
+<p><strong>Proposition (the lattice).</strong> The set of complex subspaces ordered by inclusion is a bounded lattice of height $4$: the meet is the intersection, the join is the sum, the least element is $\{0\}$ and the greatest is $\mathbb{C}^4$. <strong>It is not a chain</strong>: two distinct lines are incomparable, and their join is a plane. A complete flag is a maximal chain, and every maximal chain is complete.</p>
+<p><em>Proof.</em> The intersection and the sum of subspaces are subspaces, and they are the meet and the join for inclusion. The dimension formula $\dim(W_1+W_2)+\dim(W_1\cap W_2)=\dim W_1+\dim W_2$ gives the lattice laws. Two distinct lines have zero intersection and span a plane, so they are incomparable; a maximal chain must increase the dimension by one at each step.</p>
+<p><strong>Remark (the flag variety and the unitary group).</strong> A complete flag is the same thing as a chain of orthogonal projections $0=P_0\leq P_1\leq P_2\leq P_3\leq P_4=I$ with $\operatorname{rank}P_j=j$, and the unitary group $\mathrm{U}(4)$ acts transitively on the flags with stabiliser the diagonal torus $\mathrm{U}(1)^4$; the flag variety is $\mathrm{U}(4)/\mathrm{U}(1)^4$, of real dimension $16-4=12$. The projections are <em>The Adjoint and the Spectral Theorem on $\mathbb{C}^4$</em>.</p>
+<h2 id="the-real-subspaces">The Real Subspaces</h2>
+<p><strong>A real subspace of $\mathbb{C}^4$ has real dimension $0$ to $8$; the $J$-invariant ones are the complex subspaces, the totally real ones have dimension at most $4$, and in even dimensions there are mixed subspaces.</strong></p>
+<p><strong>Definition.</strong> A <strong>real subspace</strong> is a subset closed under addition and under multiplication by real scalars; its <strong>real dimension</strong> is written $\dim_{\mathbb{R}}W$. The real Grassmannian $\operatorname{Gr}_k(\mathbb{R}^8)$ of real $k$-planes has real dimension $k(8-k)$.</p>
+<p><strong>Proposition (the real dimensions).</strong> The real subspaces of $\mathbb{C}^4$ have real dimensions $0,1,\dots,8$, and the real Grassmannian $\operatorname{Gr}_k(\mathbb{R}^8)$ has dimension $k(8-k)$, with values $0,7,12,15,16,15,12,7,0$.</p>
+<p><em>Proof.</em> The dimension formula for a real Grassmannian is the same as the complex one: $8k-k^2$.</p>
+<p><strong>Definition.</strong> A real subspace $W$ is <strong>$J$-invariant</strong> when $JW=W$, and <strong>totally real</strong> when $W\cap JW=\{0\}$.</p>
+<p><strong>Proposition ($J$-invariant is complex).</strong> A real subspace is $J$-invariant exactly when it is a complex subspace; in particular its real dimension is even and equals $2\dim_{\mathbb{C}}W$.</p>
+<p><em>Proof.</em> If $JW=W$, then multiplication by $i$ preserves $W$, so $W$ is closed under complex scalars. Conversely a complex subspace is closed under $J$. The real dimension is twice the complex one.</p>
+<p><strong>Proposition (the trichotomy).</strong> For every real subspace $W$, the intersection $W\cap JW$ is $J$-invariant, hence a complex subspace of $W$. There are three cases:
+- if $W\cap JW=W$, then $W$ is complex (its real dimension is even);
+- if $W\cap JW=\{0\}$, then $W$ is totally real and $\dim_{\mathbb{R}}W\leq4$;
+- otherwise $W$ is <strong>mixed</strong>, containing the complex subspace $W\cap JW$ of positive even dimension and not contained in it.</p>
+<p><em>Proof.</em> The intersection is $J$-invariant because $J(W\cap JW)\subset JW\cap J^2W=JW\cap W$. The three cases are exhaustive by the two equalities. If $W\cap JW=\{0\}$, the sum $W+JW$ has dimension $2\dim_{\mathbb{R}}W\leq8$, hence $\dim_{\mathbb{R}}W\leq4$.</p>
+<p><strong>Proposition (the low dimensions).</strong> In real dimension $2$ a subspace is either a complex line or a totally real plane. In real dimension $3$ a subspace is either totally real or contains a unique complex line (the case $W\cap JW$ of real dimension $2$). In real dimension $4$ a subspace is one of three kinds: $W\cap JW$ of dimension $4$ (a complex plane), of dimension $2$ (mixed, containing a unique complex line), or of dimension $0$ (totally real).</p>
+<p><em>Proof.</em> In dimension $2$, $W\cap JW$ is a $J$-invariant subspace of the real $2$-plane, hence has real dimension $0$ or $2$; the two cases are the two kinds. In dimension $3$, a $J$-invariant subspace has even real dimension, so $0$ or $2$; $2$ gives a complex line $W\cap JW$. In dimension $4$, the even dimension of $W\cap JW$ is $0,2,4$, giving the three cases.</p>
+<p><strong>Remark (the totally real $4$-planes).</strong> A totally real $4$-plane $W$ satisfies $V=W\oplus JW$, so the map $w_1+Jw_2\mapsto w_1\otimes1+w_2\otimes i$ is an isomorphism of $W\otimes_{\mathbb{R}}\mathbb{C}$ with $V$; such a plane is a <strong>real form</strong> of $V$. The set of real forms is the space of antilinear involutions of <em>The Antilinear Maps on $\mathbb{C}^4$</em>; it is the homogeneous space $\mathrm{GL}_4(\mathbb{C})/\mathrm{GL}_4(\mathbb{R})$, of real dimension $32-16=16$. <strong>The real span of the four basis vectors is one of them.</strong></p>
+<h2 id="the-isotropic-subspaces">The Isotropic Subspaces</h2>
+<p><strong>The isotropic subspaces of $B$ have dimension at most $2$ and come in two families; the isotropic subspaces of a nondegenerate alternating form have dimension at most $2$ and are the Lagrangian subspaces.</strong></p>
+<p><strong>Definition.</strong> Let $B$ be the standard bilinear form $B(Q,R)=\sum_\mu Q_\mu R_\mu$. A subspace $W$ is <strong>$B$-isotropic</strong> when $B(Q,R)=0$ for all $Q,R\in W$; equivalently $B(Q,Q)=0$ for all $Q\in W$.</p>
+<p><em>Proof of the equivalence.</em> In characteristic not two, $B(Q,R)=\tfrac12\bigl(B(Q+R,Q+R)-B(Q,Q)-B(R,R)\bigr)$ for the symmetric form $B$.</p>
+<p><strong>Theorem (the isotropic subspaces of $B$).</strong> The maximal $B$-isotropic subspaces have complex dimension $2$. They form two families, each parametrised by $\mathbb{CP}^1$; a subspace of one family meets every subspace of the other in a complex line, and two distinct subspaces of the same family meet only at the origin. Every isotropic subspace of dimension at most $2$ is contained in a maximal one; there are no isotropic subspaces of dimension $3$ or $4$.</p>
+<p><em>Proof.</em> An isotropic subspace of dimension $k$ is a totally isotropic subspace of a nondegenerate symmetric form of rank $4$; by Witt's theorem the maximal dimension is the Witt index $2$. The two families and the incidence are computed in <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</em>, where the isotropic cone is the smooth quadric $\mathbb{CP}^1\times\mathbb{CP}^1$ and the two families are its two rulings.</p>
+<p><strong>Definition.</strong> Let $\omega$ be a nondegenerate alternating form on $V$. A subspace $W$ is <strong>$\omega$-isotropic</strong> when $\omega(Q,R)=0$ for all $Q,R\in W$; a maximal isotropic subspace is a <strong>Lagrangian</strong> subspace.</p>
+<p><strong>Theorem (the Lagrangian subspaces).</strong> For a nondegenerate alternating form $\omega$ on $\mathbb{C}^4$, every isotropic subspace has complex dimension at most $2$, and the Lagrangian subspaces have complex dimension $2$. They form the Lagrangian Grassmannian
+$$
+\Lambda(2,4)=\{W:\dim_{\mathbb{C}}W=2,\ \omega(W,W)=0\},
+$$
+of complex dimension $3$; the symplectic group $\mathrm{Sp}_4(\mathbb{C})$ acts transitively on it.</p>
+<p><em>Proof.</em> In a symplectic basis $\omega=\sum_{j=1}^2 df_j\wedge dg_j$, a Lagrangian subspace projects isomorphically onto the span of the $f$'s, and it is the graph of a symmetric linear map from that space to its dual; the space of symmetric $2\times2$ matrices has complex dimension $3$. The transitivity is the Witt extension theorem for symplectic forms.</p>
+<p><strong>Proposition (the Hermitian orthogonal complement).</strong> For the standard Hermitian form $H$ and a complex subspace $W$, the orthogonal complement $W^{\perp}=\{Q:H(Q,R)=0\ \forall R\in W\}$ is a complex subspace with
+$$
+\dim_{\mathbb{C}}W+\dim_{\mathbb{C}}W^{\perp}=4,\qquad W^{\perp\perp}=W.
+$$
+The form $H$ is positive definite, so $W\cap W^{\perp}=\{0\}$ and $V=W\oplus W^{\perp}$; the orthogonal projection $P_W$ has range $W$ and kernel $W^{\perp}$.</p>
+<p><em>Proof.</em> This is <em>The Sesquilinear Forms on $\mathbb{C}^4$</em> and <em>The Adjoint and the Spectral Theorem on $\mathbb{C}^4$</em>. Positivity gives $W\cap W^{\perp}=\{0\}$: if $Q$ is in both, $H(Q,Q)=0$ with $Q\in W$, hence $Q=0$.</p>
+<p><strong>Remark (three notions of isotropic).</strong> The three are not the same: $B$-isotropic refers to the symmetric form and gives the quadric of the previous paragraph; $\omega$-isotropic refers to a chosen alternating form; $H$-orthogonality is a positive definite complement and has no isotropic vectors. <strong>A complex subspace can be $B$-isotropic and not $\omega$-isotropic for a chosen $\omega$</strong>, and conversely; the two spaces of forms are linked only by the Hodge star and the Pfaffian.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The complex subspaces have dimensions $0,1,2,3,4$; the Grassmannian $\operatorname{Gr}(k,4)$ has complex dimension $k(4-k)$ and real dimension $2k(4-k)$; lines and hyperplanes both form a $\mathbb{CP}^3$.</li>
+<li>The complex subspaces form a lattice of height four; complete flags have complex dimension $6$, and a complete flag is a chain of orthogonal projections; the flag variety is $\mathrm{U}(4)/\mathrm{U}(1)^4$.</li>
+<li>A real subspace is $J$-invariant exactly when complex, totally real when $W\cap JW=\{0\}$ (dimension at most $4$), and mixed otherwise; in real dimension $2$ there are two kinds, in dimension $3$ two kinds, in dimension $4$ three kinds.</li>
+<li>The totally real $4$-planes are the real forms, forming $\mathrm{GL}_4(\mathbb{C})/\mathrm{GL}_4(\mathbb{R})$ of real dimension $16$.</li>
+<li>The maximal $B$-isotropic subspaces have complex dimension $2$ and form two families of $\mathbb{CP}^1$; the Lagrangian subspaces of a nondegenerate alternating form have dimension $2$ and form a complex threefold.</li>
+<li>The $H$-orthogonal complement has dimension $4-\dim W$ and $V=W\oplus W^{\perp}$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\operatorname{Gr}(k,4)$</td>
+<td>the complex Grassmannian, complex dimension $k(4-k)$</td>
+</tr>
+<tr>
+<td>$W^{\circ}$</td>
+<td>the annihilator in the dual</td>
+</tr>
+<tr>
+<td>$W^{\perp}$</td>
+<td>the orthogonal complement for $H$</td>
+</tr>
+<tr>
+<td>$W\cap JW$</td>
+<td>the complex part of a real subspace</td>
+</tr>
+<tr>
+<td>$\operatorname{Fl}(d_1,\dots,d_k;4)$</td>
+<td>the flag variety of type $(d_1,\dots,d_k)$</td>
+</tr>
+<tr>
+<td>$\Lambda(2,4)$</td>
+<td>the Lagrangian Grassmannian, complex dimension $3$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em> and <em>Operator and Calculus Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>, for the space and the element.</li>
+<li><a href="the-complex-structure-j.html">The Complex Structure $J$</a>, for the commutation rule and the real forms.</li>
+<li><a href="the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c4.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</a>, for the isotropic cone and the Lagrangian subspaces.</li>
+<li><a href="the-dual-of-c4-and-the-sesquilinear-pairing.html">The Dual of $\mathbb{C}^4$ and the Sesquilinear Pairing</a>, for the annihilator and the dual.</li>
+<li><a href="the-adjoint-and-the-spectral-theorem-on-c4.html">The Adjoint and the Spectral Theorem on $\mathbb{C}^4$</a>, for the orthogonal projections.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

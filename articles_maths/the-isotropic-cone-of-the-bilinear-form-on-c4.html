@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Isotropic Cone of the Bilinear Form on $\mathbb{C}^4$ — Biquaternion Universe</title>
+  <meta name="description" content="The standard bilinear form on is in the basis with. The isotropic cone is the quadric cone It is a complex hypersurface of dimension three with an…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-isotropic-cone-of-the-bilinear-form-on-math0"><strong>The Isotropic Cone of the Bilinear Form on $\mathbb{C}^4$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The standard bilinear form on $\mathbb{C}^4$ is
+$$
+B(Q,R)=\sum_\mu Q_\mu R_\mu=Q_tR_t+Q_xR_x+Q_yR_y+Q_zR_z
+$$
+in the basis $(e_t,e_x,e_y,e_z)$ with $b^2=+1$. The <strong>isotropic cone</strong> is the quadric cone
+$$
+\mathcal{Q}=\{Q\in\mathbb{C}^4:B(Q,Q)=Q_t^2+Q_x^2+Q_y^2+Q_z^2=0\}.
+$$
+It is a complex hypersurface of dimension three with an isolated singularity at the origin; its projectivisation is the smooth quadric surface
+$$
+Q^2=\{[Q]\in\mathbb{CP}^3:Q_t^2+Q_x^2+Q_y^2+Q_z^2=0\}\cong\mathbb{CP}^1\times\mathbb{CP}^1.
+$$
+The cone is the total space of a line bundle over $Q^2$ away from the vertex, and the two rulings of $Q^2$ give two families of planes on the cone.</p>
+<p>This article treats the bilinear form, the cone and its projectivisation, the two rulings, the parametrisation by rank-one matrices, the real slice and the relation with the quadrics of the exterior square. The Hermitian form is <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</em>; the exterior square and the Klein quadric are <em>The Exterior Square, the Splitting and the Klein Quadric of $\mathbb{C}^4$</em>; the other quadric of the space is <em>The Klein Quadric of $\mathbb{C}^4$</em>; the general projective theory is <em>Projective Varieties</em>. The dimension-two analogue is <em>The Isotropic Cone of the Bilinear Form on $\mathbb{C}^2$</em>.</p>
+<p><strong>The isotropic cone in $\mathbb{C}^4$ is a three-dimensional quadric cone whose projectivisation is the smooth quadric surface $Q^2\cong\mathbb{CP}^1\times\mathbb{CP}^1$; the cone is ruled by two families of complex planes through the vertex, and it has no real nonzero points for the positive-definite real form.</strong></p>
+<h2 id="the-bilinear-form-and-the-cone">The Bilinear Form and the Cone</h2>
+<p><strong>The bilinear form $B$ is symmetric and non-degenerate; its isotropic cone is a quadric cone of complex dimension three with a single singular point at the origin.</strong></p>
+<p><strong>Definition.</strong> The <strong>bilinear form</strong> is $B(Q,R)=\sum_\mu Q_\mu R_\mu$; the associated quadratic form is $q(Q)=B(Q,Q)=\sum_\mu Q_\mu^2$. The <strong>isotropic cone</strong> is $q^{-1}(0)$.</p>
+<p><strong>Proposition (the form).</strong> $B$ is symmetric, non-degenerate, and its matrix in the basis $(e_t,e_x,e_y,e_z)$ is the identity. Its polarisation is $B(Q,R)=\frac12(q(Q+R)-q(Q)-q(R))$.</p>
+<p><em>Proof.</em> The matrix is the $4\times4$ identity, hence symmetric and invertible. The polarisation identity follows by expanding $q(Q+R)$.</p>
+<p><strong>Proposition (the singularity and the smooth locus).</strong> The cone $\mathcal{Q}$ is a complex hypersurface of dimension $3$. Its singular locus is the single point $0$, and the smooth locus $\mathcal{Q}\setminus\{0\}$ is a $\mathbb{C}^\times$-bundle over the smooth projective quadric $Q^2$.</p>
+<p><em>Proof.</em> The gradient of $q$ is $2(Q_t,Q_x,Q_y,Q_z)$, which vanishes only at $0$; hence the only singular point is the vertex. The multiplicative group $\mathbb{C}^\times$ acts freely on $\mathcal{Q}\setminus\{0\}$ by scalar multiplication, and the quotient is the projectivised quadric $Q^2$.</p>
+<p><strong>Proposition (rationality and parametrisation).</strong> $Q^2$ is rational: projection from a point of $Q^2$ gives a birational map to $\mathbb{CP}^2$. In fact $Q^2$ is isomorphic to $\mathbb{CP}^1\times\mathbb{CP}^1$ by the Segre parametrisation, so it is rational via either ruling.</p>
+<p><em>Proof.</em> The quadric $Q^2$ is smooth of dimension two; the Segre embedding $\mathbb{CP}^1\times\mathbb{CP}^1\to\mathbb{CP}^3$ has image a quadric of equation $\det=0$, which is equivalent over $\mathbb{C}$ to $q=0$ by a linear change of coordinates. Hence $Q^2\cong\mathbb{CP}^1\times\mathbb{CP}^1$.</p>
+<h2 id="the-two-rulings">The Two Rulings</h2>
+<p><strong>The smooth quadric surface $Q^2$ carries two rulings by projective lines; on the cone they lift to two families of complex planes through the vertex.</strong></p>
+<p><strong>Proposition (the rulings).</strong> Through every point of $Q^2$ pass exactly two projective lines contained in $Q^2$, one from each of two families; each family is parametrised by $\mathbb{CP}^1$, and two lines from the same family are disjoint while two lines from different families meet in one point.</p>
+<p><em>Proof.</em> Under $Q^2\cong\mathbb{CP}^1\times\mathbb{CP}^1$, the two families are the fibres of the two projections $\operatorname{pr}_1,\operatorname{pr}_2$; the fibres of a projection are disjoint and meet the fibres of the other projection in one point, since $\mathbb{CP}^1\times\mathbb{CP}^1$ is a product.</p>
+<p><strong>Definition.</strong> A <strong>ruling plane</strong> of the cone is the inverse image in $\mathcal{Q}$ of a projective line of one of the two rulings of $Q^2$; it is a two-dimensional complex linear subspace of $\mathbb{C}^4$ contained in $\mathcal{Q}$.</p>
+<p><strong>Proposition (the planes).</strong> Every projective line $L\subset Q^2$ lifts to a complex plane $\widetilde L\subset\mathbb{C}^4$ with $B|_{\widetilde L}=0$; conversely every two-dimensional subspace $\Pi\subset\mathbb{C}^4$ contained in $\mathcal{Q}$ is of this form. There are two families of such planes through the vertex.</p>
+<p><em>Proof.</em> The inverse image of a projective point is the line through the origin; the inverse image of the projective line is a two-dimensional linear subspace because the cone is invariant under scalars. The equation $q=0$ on $\Pi$ is the vanishing of the restriction of the quadratic form to $\Pi$.</p>
+<p><strong>Remark (the difference from the Klein quadric).</strong> The Klein quadric of <em>The Exterior Square, the Splitting and the Klein Quadric of $\mathbb{C}^4$</em> is the smooth quadric $Q^4\subset\mathbb{P}(\Lambda^2\mathbb{C}^4)\cong\mathbb{CP}^5$ of lines in $\mathbb{CP}^3$. <strong>The isotropic cone of this article is a different quadric: it lives in $\mathbb{C}^4$ (projectively in $\mathbb{CP}^3$) and parametrises the isotropic vectors of the bilinear form, not the lines of projective space.</strong> The two are related by the duality between points and planes in $\mathbb{CP}^3$, but they are distinct varieties.</p>
+<h2 id="the-rank-one-parametrisation">The Rank-One Parametrisation</h2>
+<p><strong>The isotropic cone is the variety of rank-one $2\times2$ matrices under the determinant parametrisation; the two rulings are the two factorisations of a rank-one matrix.</strong></p>
+<p><strong>Definition.</strong> Let
+$$
+M(Q)=\begin{pmatrix}
+Q_t+iQ_y &amp; Q_x+iQ_z\\
+-Q_x+iQ_z &amp; Q_t-iQ_y
+\end{pmatrix}.
+$$</p>
+<p><strong>Proposition (the determinant).</strong> $\det M(Q)=-Q_t^2-Q_x^2-Q_y^2-Q_z^2=-q(Q)$; hence $Q\in\mathcal{Q}$ exactly when $M(Q)$ has rank at most one.</p>
+<p><em>Proof.</em> Compute the determinant:
+$$
+\det M=(Q_t+iQ_y)(Q_t-iQ_y)-(Q_x+iQ_z)(-Q_x+iQ_z)
+=Q_t^2+Q_y^2-( -Q_x^2-Q_z^2)=-\sum_\mu Q_\mu^2.
+$$
+The determinant vanishes exactly when the two rows are linearly dependent, i.e. when the rank is at most one.</p>
+<p><strong>Theorem (the parametrisation).</strong> Every matrix $M$ with $\det M=0$ is of the form $M=uv^{T}$ for columns $u,v\in\mathbb{C}^2$, unique up to $(u,v)\mapsto(\lambda u,\lambda^{-1}v)$; hence
+$$
+\mathcal{Q}\setminus\{0\}\cong\{(u,v)\in\mathbb{C}^2\times\mathbb{C}^2:u\neq0,\ v\neq0\}/\mathbb{C}^\times,
+$$
+and the projectivisation is
+$$
+Q^2\cong\bigl(\mathbb{CP}^1\times\mathbb{CP}^1\bigr).
+$$</p>
+<p><em>Proof.</em> A rank-one matrix is an outer product $uv^T$; the only ambiguity is scaling $u$ and $v$ inversely. Passing to projective classes of $u$ and $v$ gives the product $\mathbb{CP}^1\times\mathbb{CP}^1$, and the two rulings correspond to fixing $[u]$ or $[v]$.</p>
+<p><strong>Remark (the two rulings via the parametrisation).</strong> Fixing the projective class $[u]$ and varying $[v]$ gives one ruling; fixing $[v]$ and varying $[u]$ gives the other. <strong>Thus the two families of planes on the isotropic cone are the scrolls of the two projections of the Segre quadric.</strong></p>
+<h2 id="the-real-slice">The Real Slice</h2>
+<p><strong>For the real form with $B$ positive definite, the real isotropic cone consists only of the origin; the complex cone has no real nonzero isotropic vectors, while real forms of other signatures have real cones.</strong></p>
+<p><strong>Proposition (the positive-definite real slice).</strong> On $\mathbb{R}^4\subset\mathbb{C}^4$, $q(Q)=\sum x_\mu^2&gt;0$ for every nonzero real vector; hence $\mathcal{Q}\cap\mathbb{R}^4=\{0\}$.</p>
+<p><em>Proof.</em> The sum of squares of real numbers vanishes only when all are zero.</p>
+<p><strong>Remark (the split real forms).</strong> A real form of signature $(2,2)$ or $(1,3)$ admits a cone of real isotropic vectors, of real dimension three; the complex cone is the complexification of these real cones. <strong>The choice $b^2=+1$ with positive-definite real part gives the complex cone with only the vertex on the real subspace; the other real forms show the real isotropy.</strong> The general classification of the real forms and their cones is in <em>Projective Varieties</em> and <em>Several Complex Variables</em>.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The bilinear form $B(Q,R)=\sum_\mu Q_\mu R_\mu$ defines the isotropic cone $\mathcal{Q}=\{q=0\}\subset\mathbb{C}^4$, a three-dimensional quadric cone with singular locus $\{0\}$.</li>
+<li>Away from the vertex, $\mathcal{Q}$ is a $\mathbb{C}^\times$-bundle over the smooth quadric surface $Q^2\subset\mathbb{CP}^3$, and $Q^2\cong\mathbb{CP}^1\times\mathbb{CP}^1$.</li>
+<li>The quadric surface has two rulings by projective lines; their inverse images are two families of complex planes through the vertex, parametrised by $\mathbb{CP}^1$.</li>
+<li>Under the determinant parametrisation, $\mathcal{Q}$ is the variety of rank-one $2\times2$ matrices $uv^T$, and the two rulings are the two factorisations.</li>
+<li>For the positive-definite real form, $\mathcal{Q}\cap\mathbb{R}^4=\{0\}$; other real forms have nonzero real isotropic cones.</li>
+<li>The isotropic cone is distinct from the Klein quadric $Q^4\subset\mathbb{CP}^5$ of lines in $\mathbb{CP}^3$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$B(Q,R)=\sum_\mu Q_\mu R_\mu$</td>
+<td>the bilinear form on $\mathbb{C}^4$</td>
+</tr>
+<tr>
+<td>$q(Q)=B(Q,Q)$</td>
+<td>the quadratic form</td>
+</tr>
+<tr>
+<td>$\mathcal{Q}=\{q=0\}$</td>
+<td>the isotropic cone in $\mathbb{C}^4$</td>
+</tr>
+<tr>
+<td>$Q^2\subset\mathbb{CP}^3$</td>
+<td>the smooth projective quadric, $\cong\mathbb{CP}^1\times\mathbb{CP}^1$</td>
+</tr>
+<tr>
+<td>$M(Q)$</td>
+<td>the $2\times2$ determinant matrix</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c4.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</a>, for the bilinear form.</li>
+<li><a href="the-exterior-square-the-splitting-and-the-klein-quadric-of-c4.html">The Exterior Square, the Splitting and the Klein Quadric of $\mathbb{C}^4$</a>, for the Klein quadric.</li>
+<li><a href="projective-varieties.html">Projective Varieties</a>, for quadrics and their rulings.</li>
+<li><a href="the-isotropic-cone-of-the-bilinear-form-on-c2.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^2$</a>, for the dimension-two analogue.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

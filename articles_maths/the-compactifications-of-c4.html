@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Compactifications of $\mathbb{C}^4$ — Biquaternion Universe</title>
+  <meta name="description" content="A compactification of is a compact Hausdorff space containing a dense copy of. This article treats the two standard ones: the one-point compactification…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-compactifications-of-math0"><strong>The Compactifications of $\mathbb{C}^4$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A compactification of $\mathbb{C}^4$ is a compact Hausdorff space containing a dense copy of $\mathbb{C}^4$. This article treats the two standard ones: the <strong>one-point compactification</strong>, which adds a single point at infinity and is the sphere $S^8$, and the <strong>projective compactification</strong>, which adds the complex projective space $\mathbb{CP}^3$ at infinity and is $\mathbb{CP}^4$.</p>
+<p>The article treats the constructions, the cell decompositions, the homology, the Euler characteristics, the line at infinity and the proof that the two compactifications are not homeomorphic. The topology of the space itself is <em>The Topology of $\mathbb{C}^4$</em>; the sphere and its bundles are <em>The Unit Sphere and the Hopf Fibration on $\mathbb{C}^4$</em>; the projective space is <em>The Complex Projective Space $\mathbb{CP}^3$</em>; the general projective geometry is <em>Projective Geometry</em> and <em>Grassmannians and Stiefel Manifolds</em>.</p>
+<p><strong>The two compactifications are compact eight-dimensional manifolds containing $\mathbb{C}^4$ densely, and they are not homeomorphic.</strong> The one-point compactification adds a point; the projective one adds $\mathbb{CP}^3$, which carries non-trivial homology in degrees $2,4,6$.</p>
+<h2 id="the-sphere-at-infinity">The Sphere at Infinity</h2>
+<p><strong>The open unit ball is $\mathbb{C}^4$, its boundary is $S^7$, and the compactifications are ways of treating that boundary.</strong></p>
+<p>The open ball $B^4$ is homeomorphic to $\mathbb{C}^4$ by <em>The Topology of $\mathbb{C}^4$</em>, and its closure $\overline B^4$ has boundary $\partial\overline B^4=S^7$, the <strong>sphere at infinity</strong>.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>space</th>
+<th>treatment of the boundary $S^7$</th>
+<th>boundary of the compactification</th>
+<th>compact</th>
+<th>manifold</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>closed ball $\overline B^4$</td>
+<td>kept</td>
+<td>$S^7$</td>
+<td>yes</td>
+<td>with boundary</td>
+</tr>
+<tr>
+<td>one-point compactification $S^8$</td>
+<td>collapsed to a point</td>
+<td>a point</td>
+<td>yes</td>
+<td>without boundary</td>
+</tr>
+<tr>
+<td>projective compactification $\mathbb{CP}^4$</td>
+<td>attached to $\mathbb{CP}^3$ by the Hopf map</td>
+<td>$\mathbb{CP}^3$</td>
+<td>yes</td>
+<td>without boundary</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Remark (the boundary is a choice).</strong> The space $\mathbb{C}^4$ alone does not determine a boundary at infinity: the sphere $S^7$ is a radial model, and the compactifications are quotients of it. <strong>The one-point compactification forgets the direction; the projective compactification records the complex direction; the closed ball records the real direction.</strong></p>
+<h2 id="the-one-point-compactification">The One-Point Compactification</h2>
+<p><strong>The one-point compactification adds a single point to $\mathbb{C}^4$ and is homeomorphic to the sphere $S^8$.</strong></p>
+<p><strong>Definition.</strong> For a locally compact Hausdorff space $X$, the <strong>one-point compactification</strong> is $X^{+}=X\cup\{\infty\}$ with the open sets of $X$ together with the sets $U$ containing $\infty$ such that $X\setminus U$ is compact.</p>
+<p><strong>Proposition (the axioms).</strong> For locally compact non-compact Hausdorff $X$, $X^{+}$ is compact and Hausdorff and $X$ is open and dense in $X^{+}$.</p>
+<p><em>Proof.</em> An open cover contains a neighborhood of $\infty$ whose complement is compact and covered by finitely many members; Hausdorff separation follows from compact neighborhoods in $X$; $X$ is open because $\{\infty\}$ is closed and dense because a neighborhood of $\infty$ has compact complement different from $X$.</p>
+<p><strong>Theorem (the one-point compactification of $\mathbb{C}^4$ is $S^8$).</strong> There is a homeomorphism
+$$
+(\mathbb{C}^4)^{+}\longrightarrow S^8
+$$
+extending the inverse stereographic projection from the north pole and sending $\infty$ to the north pole.</p>
+<p><em>Proof.</em> Identify $\mathbb{C}^4$ with $\mathbb{R}^8$. The inverse stereographic projection
+$$
+\sigma^{-1}(u)=\left(\frac{2u}{1+\lVert u\rVert^2},\frac{\lVert u\rVert^2-1}{1+\lVert u\rVert^2}\right)\in S^8\subset\mathbb{R}^9
+$$
+is a homeomorphism $\mathbb{R}^8\to S^8\setminus\{N\}$ and tends to $N$ as $\lVert u\rVert\to\infty$. Extending by $\infty\mapsto N$ gives a continuous bijection from a compact space onto a compact Hausdorff space, hence a homeomorphism.</p>
+<p><strong>Proposition (uniqueness).</strong> The one-point compactification is unique up to homeomorphism, and every compactification $Y$ of $\mathbb{C}^4$ admits a continuous surjection $Y\to(\mathbb{C}^4)^{+}$ sending $Y\setminus\mathbb{C}^4$ to $\infty$.</p>
+<p><em>Proof.</em> The identity of $\mathbb{C}^4$ extends by $\infty\mapsto\infty$; for a general compactification, map points of $\mathbb{C}^4$ to themselves and the boundary to $\infty$, and check the open sets as in <em>The Compactifications of $\mathbb{C}^2$</em>.</p>
+<h2 id="the-projective-compactification">The Projective Compactification</h2>
+<p><strong>The projective compactification adds $\mathbb{CP}^3$ at infinity and is the complex projective space $\mathbb{CP}^4$; its cell decomposition has one cell in every even dimension from $0$ to $8$.</strong></p>
+<p><strong>Definition.</strong> The <strong>projective compactification</strong> is
+$$
+\mathbb{CP}^4=\bigl(\mathbb{C}^5\setminus\{0\}\bigr)/\mathbb{C}^{*}
+=\mathbb{C}^4\cup\mathbb{CP}^3,
+$$
+where the affine chart $Q_0\neq0$ is $\mathbb{C}^4$ with coordinates $(Q_1/Q_0,\dots,Q_4/Q_0)$, and the hyperplane $Q_0=0$ is $\mathbb{CP}^3$, the <strong>line at infinity</strong> (more precisely the projective hyperplane at infinity).</p>
+<p><strong>Proposition (the chart and the compactification).</strong> The affine chart $U_0=\{[Q_0:\cdots:Q_4]:Q_0\neq0\}$ is biholomorphic to $\mathbb{C}^4$ and is dense; its complement is $\mathbb{CP}^3$, closed and of complex dimension $3$.</p>
+<p><em>Proof.</em> The chart map $[Q_0:Q]\mapsto Q/Q_0$ is a biholomorphism onto $\mathbb{C}^4$ with inverse $Q\mapsto[1:Q]$; the complement $Q_0=0$ is the image of $\mathbb{CP}^3$.</p>
+<p><strong>Proposition (the cell decomposition).</strong> $\mathbb{CP}^4$ decomposes into the disjoint cells
+$$
+\mathbb{CP}^4=e^0\cup e^2\cup e^4\cup e^6\cup e^8,
+$$
+one cell in each even real dimension $2k$ for $k=0,1,2,3,4$.</p>
+<p><em>Proof.</em> The filtration by coordinate subspaces $\mathbb{CP}^{k}=\{[Q_0:\cdots:Q_k:0:\cdots:0]\}$ has successive differences $\mathbb{CP}^{k}\setminus\mathbb{CP}^{k-1}\cong\mathbb{C}^{k}$, a cell of real dimension $2k$.</p>
+<p><strong>Corollary (homology and Euler characteristic).</strong> The integral homology is
+$$
+H_{2k}(\mathbb{CP}^4;\mathbb{Z})=\mathbb{Z}\quad(k=0,1,2,3,4),\qquad H_j(\mathbb{CP}^4;\mathbb{Z})=0\quad(j\text{ odd}),
+$$
+and the Euler characteristic is $\chi(\mathbb{CP}^4)=5$.</p>
+<p><strong>Proposition (the attaching map).</strong> The projective compactification is obtained from the closed ball $\overline B^4$ by identifying the boundary $S^7$ through the Hopf map $S^7\to\mathbb{CP}^3$: the fibres are the circles of the Hopf fibration. Hence
+$$
+\mathbb{CP}^4=\overline B^4\cup_{h}\mathbb{CP}^3,
+$$
+where $h:S^7\to\mathbb{CP}^3$ is the Hopf projection of <em>The Unit Sphere and the Hopf Fibration on $\mathbb{C}^4$</em>.</p>
+<p><em>Proof.</em> On the boundary of the chart $B^4$, the projective class of a unit vector depends only on the complex line it spans, which is the image under the Hopf map. Conversely the quotient of $\overline B^4$ by this identification is the set of complex lines in $\mathbb{C}^5$, which is $\mathbb{CP}^4$.</p>
+<p><strong>Remark (the line at infinity).</strong> The hyperplane at infinity is $\mathbb{CP}^3$; it has homology $\mathbb{Z}$ in degrees $0,2,4,6$. <strong>The projective compactification retains the complex directions at infinity, while the one-point compactification collapses all of them to one point.</strong></p>
+<h2 id="the-two-compactifications-are-not-homeomorphic">The Two Compactifications Are Not Homeomorphic</h2>
+<p><strong>The sphere $S^8$ and the projective space $\mathbb{CP}^4$ are not homeomorphic; the difference is visible in the second homology group.</strong></p>
+<p><strong>Theorem (non-homeomorphism).</strong> There is no homeomorphism $\mathbb{CP}^4\to S^8$.</p>
+<p><em>Proof.</em> $H_2(\mathbb{CP}^4;\mathbb{Z})=\mathbb{Z}$ by the cell decomposition, while $H_2(S^8;\mathbb{Z})=0$ because $S^8$ is the one-point compactification of $\mathbb{R}^8$ with cell decomposition $e^0\cup e^8$. Homology is a topological invariant, so the spaces are not homeomorphic.</p>
+<p><strong>Corollary (the boundary).</strong> The one-point compactification adds a boundary of dimension $0$ (a point); the projective compactification adds a boundary of real dimension $6$, with non-trivial $H_2$. <strong>The two compactifications cannot be homeomorphic because their boundaries at infinity have different homology.</strong></p>
+<p><strong>Remark (other compactifications).</strong> The closed ball $\overline B^4$ is a third compactification with boundary $S^7$; it is not a compact manifold without boundary, and its boundary is the entire sphere at infinity. Other compactifications are obtained by collapsing other quotients of $S^7$; the two treated here are the minimal one-point compactification and the complex-projective one.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The one-point compactification of $\mathbb{C}^4$ is $S^8$, with cell decomposition $e^0\cup e^8$ and homology $\mathbb{Z}$ in degrees $0$ and $8$.</li>
+<li>The projective compactification is $\mathbb{CP}^4=\mathbb{C}^4\cup\mathbb{CP}^3$, with cells in real dimensions $0,2,4,6,8$, homology $\mathbb{Z}$ in those degrees and Euler characteristic $5$.</li>
+<li>$\mathbb{CP}^4$ is obtained from $\overline B^4$ by attaching $\mathbb{CP}^3$ along the Hopf map $S^7\to\mathbb{CP}^3$.</li>
+<li>$S^8$ and $\mathbb{CP}^4$ are not homeomorphic because $H_2(\mathbb{CP}^4)=\mathbb{Z}$ and $H_2(S^8)=0$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(\mathbb{C}^4)^{+}$</td>
+<td>the one-point compactification, homeomorphic to $S^8$</td>
+</tr>
+<tr>
+<td>$\mathbb{CP}^4$</td>
+<td>the projective compactification, $\mathbb{C}^4\cup\mathbb{CP}^3$</td>
+</tr>
+<tr>
+<td>$h:S^7\to\mathbb{CP}^3$</td>
+<td>the Hopf map used in the attaching</td>
+</tr>
+<tr>
+<td>$e^{2k}$</td>
+<td>the cell of real dimension $2k$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em> and <em>Operator and Calculus Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-topology-of-c4.html">The Topology of $\mathbb{C}^4$</a>, for the topology of the space itself.</li>
+<li><a href="the-unit-sphere-and-the-hopf-fibration-on-c4.html">The Unit Sphere and the Hopf Fibration on $\mathbb{C}^4$</a>, for the Hopf map.</li>
+<li><a href="the-complex-projective-space-cp3.html">The Complex Projective Space $\mathbb{CP}^3$</a>, for the hyperplane at infinity.</li>
+<li><a href="the-compactifications-of-c2.html">The Compactifications of $\mathbb{C}^2$</a>, for the dimension-two analogue.</li>
+<li><a href="projective-geometry.html">Projective Geometry</a>, for projective spaces in general.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

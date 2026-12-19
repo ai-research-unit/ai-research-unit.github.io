@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analysis on $\mathbb{C}^4$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the analysis of holomorphic functions of four complex variables on: the Cauchy–Riemann equations, the ring of entire functions, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="analysis-on-math0"><strong>Analysis on $\mathbb{C}^4$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the analysis of holomorphic functions of four complex variables on $\mathbb{C}^4$: the Cauchy–Riemann equations, the ring of entire functions, the maximum principle, the identity theorem, the iterated Cauchy formula on the polydisc, and the phenomena that distinguish four variables from one.</p>
+<p>The general theory of holomorphic functions of several variables, domains of holomorphy and pseudoconvexity is <em>Several Complex Variables</em>; the model domains are <em>The Ball and the Bicylinder in $\mathbb{C}^4$</em>; the inhomogeneous equation is <em>The $\bar\partial$-Problem and the Bochner–Martinelli Integral on $\mathbb{C}^4$</em>; the Fourier analysis is <em>Harmonic Analysis on $\mathbb{C}^4$</em>. The dimension-two analogue is <em>Analysis on $\mathbb{C}^2$</em>.</p>
+<p><strong>This is the analysis of $\mathbb{C}^4$ as a complex manifold of dimension four.</strong> The differential operators are the four Wirtinger derivatives; the holomorphic functions are the solutions of four Cauchy–Riemann equations; the ring is a UFD and an integral domain; and the several-variable phenomena are present from dimension two onwards: zero sets of codimension one, Hartogs extension and the failure of the Riemann mapping theorem.</p>
+<h2 id="the-cauchyriemann-equations-and-the-wirtinger-operators">The Cauchy–Riemann Equations and the Wirtinger Operators</h2>
+<p><strong>A function $f$ on an open set $U\subset\mathbb{C}^4$ is holomorphic exactly when $\partial f/\partial\bar Q_\mu=0$ for all four coordinates; equivalently, it is real-differentiable and its differential is complex-linear.</strong></p>
+<p><strong>Definition.</strong> Write $Q_\mu=q_\mu+iq'_\mu$ and define
+$$
+\frac{\partial}{\partial Q_\mu}=\frac12\left(\frac{\partial}{\partial q_\mu}-i\frac{\partial}{\partial q'_\mu}\right),\qquad
+\frac{\partial}{\partial\bar Q_\mu}=\frac12\left(\frac{\partial}{\partial q_\mu}+i\frac{\partial}{\partial q'_\mu}\right).
+$$</p>
+<p><strong>Theorem (the Cauchy–Riemann equations).</strong> Let $f:U\to\mathbb{C}$ be real-differentiable. The following are equivalent:
+1. $f$ is holomorphic, that is, complex-differentiable at every point;
+2. $\partial f/\partial\bar Q_\mu=0$ for $\mu=t,x,y,z$;
+3. the differential $df$ is complex-linear at every point, that is, $df\circ J=J\circ df$;
+4. writing $f=u+iv$, the real and imaginary parts satisfy
+$$
+\frac{\partial u}{\partial q_\mu}=\frac{\partial v}{\partial q'_\mu},\qquad
+\frac{\partial u}{\partial q'_\mu}=-\frac{\partial v}{\partial q_\mu}\qquad(\mu=t,x,y,z).
+$$</p>
+<p><em>Proof.</em> In one variable the Cauchy–Riemann equation is $\partial f/\partial\bar z=0$; the four equations are the four coordinate instances. The complex-linearity of the differential is the same condition read in the basis $\partial/\partial q_\mu,\partial/\partial q'_\mu=J\partial/\partial q_\mu$. Splitting into real and imaginary parts gives the four pairs of equations.</p>
+<p><strong>Proposition (the chain rule).</strong> If $f$ is holomorphic and $g$ is holomorphic, then $g\circ f$ is holomorphic; a holomorphic function of holomorphic functions is holomorphic. The Wirtinger derivatives satisfy the Leibniz rule and the usual chain rule.</p>
+<p><em>Proof.</em> The composition of complex-linear differentials is complex-linear; the formal rules for $\partial$ and $\bar\partial$ follow from the definitions and the real chain rule.</p>
+<p><strong>Theorem (the power series expansion).</strong> A function $f:U\to\mathbb{C}$ is holomorphic if and only if every point of $U$ has a polydisc neighbourhood on which
+$$
+f(Q)=\sum_{\alpha\in\mathbb{N}^4}a_\alpha(Q-Q_0)^\alpha,
+$$
+with the series absolutely and uniformly convergent on compact subsets of the polydisc.</p>
+<p><em>Proof.</em> The iterated Cauchy formula of the next section gives the coefficients $a_\alpha=\partial^\alpha f(Q_0)/\alpha!$ and the convergence; conversely a convergent power series is holomorphic by term-by-term differentiation.</p>
+<h2 id="the-ring-of-holomorphic-functions">The Ring of Holomorphic Functions</h2>
+<p><strong>The entire functions on $\mathbb{C}^4$ form an integral domain and a unique factorisation domain; they are determined by their restriction to any open set.</strong></p>
+<p><strong>Proposition (the ring).</strong> Let $\mathcal{O}(\mathbb{C}^4)$ be the ring of entire functions on $\mathbb{C}^4$. Then $\mathcal{O}(\mathbb{C}^4)$ is an integral domain, contains the polynomial ring $\mathbb{C}[Q_t,Q_x,Q_y,Q_z]$, and is closed under differentiation and under composition.</p>
+<p><em>Proof.</em> If $fg=0$ and $f\neq0$, then $g$ vanishes on the open set where $f\neq0$, hence $g=0$ by the identity theorem below. The polynomial subring is clear; differentiation and composition preserve holomorphy.</p>
+<p><strong>Theorem (the identity theorem).</strong> If $f$ is holomorphic on a connected open set $U\subset\mathbb{C}^4$ and vanishes on a nonempty open subset, then $f$ vanishes identically on $U$.</p>
+<p><em>Proof.</em> The set of points where all derivatives of $f$ vanish is open by the power series expansion and closed by continuity; it is nonempty, hence all of $U$; a holomorphic function with all derivatives vanishing at a point is zero in a neighbourhood and then everywhere by continuation.</p>
+<p><strong>Proposition (the maximum principle).</strong> If $U$ is a domain and $f\in\mathcal{O}(U)$ has $\lvert f\rvert\le M$ on $U$ with equality at some point, then $f$ is constant on $U$.</p>
+<p><em>Proof.</em> Apply the one-variable maximum principle to the restriction of $f$ to each complex line through the point; the value is constant on every such line, hence on a neighbourhood, hence everywhere by the identity theorem.</p>
+<p><strong>Remark (the zero set is a hypersurface).</strong> If $f\not\equiv0$ is holomorphic, its zero set $Z(f)$ is a complex hypersurface of complex dimension $3$ (real codimension $2$), not a discrete set as in one variable. <strong>The local structure is that of a Weierstrass polynomial in one coordinate; the zero set is a divisor and can be studied by its multiplicity.</strong></p>
+<h2 id="the-iterated-cauchy-formula">The Iterated Cauchy Formula</h2>
+<p><strong>On a polydisc the Cauchy kernel is the product of four one-variable kernels; the iterated integral gives the Taylor coefficients.</strong></p>
+<p><strong>Theorem (the Cauchy formula on a polydisc).</strong> Let $P(a;r)=\{Q:\lvert Q_\mu-a_\mu\rvert&lt;r_\mu\}$ be a polydisc whose closure is contained in the domain of a holomorphic function $f$. For $Q\in P(a;r)$,
+$$
+f(Q)=\frac{1}{(2\pi i)^4}\int_{\lvert\zeta_t-a_t\rvert=r_t}\cdots\int_{\lvert\zeta_z-a_z\rvert=r_z}
+\frac{f(\zeta)}{(\zeta_t-Q_t)\cdots(\zeta_z-Q_z)}\,d\zeta_t\cdots d\zeta_z.
+$$</p>
+<p><em>Proof.</em> Apply the one-variable Cauchy formula successively in each variable; the integrand is holomorphic in the other variables, and Fubini's theorem justifies the iterated integral.</p>
+<p><strong>Corollary (the derivatives and the Cauchy estimates).</strong> For every multi-index $\alpha\in\mathbb{N}^4$,
+$$
+\partial^\alpha f(Q)=\frac{\alpha!}{(2\pi i)^4}\int\cdots\int
+\frac{f(\zeta)}{(\zeta_t-Q_t)^{\alpha_t+1}\cdots(\zeta_z-Q_z)^{\alpha_z+1}}\,d\zeta,
+$$
+and if $\lvert f\rvert\le M$ on the polydisc then
+$$
+\lvert\partial^\alpha f(Q)\rvert\le \frac{M\,\alpha!}{r^\alpha}.
+$$
+In particular the derivatives are bounded on compact subsets and the Taylor series converges.</p>
+<p><strong>Theorem (the several-variable Taylor theorem).</strong> The expansion of $f$ at $Q_0$ is
+$$
+f(Q_0+h)=\sum_{\alpha\in\mathbb{N}^4}\frac{\partial^\alpha f(Q_0)}{\alpha!}h^\alpha,
+$$
+uniformly on compact subsets of the polydisc of convergence.</p>
+<p><strong>Remark (the Hartogs extension phenomenon).</strong> If $U$ is a domain in $\mathbb{C}^4$ and $K\subset U$ is compact with $U\setminus K$ connected, then every holomorphic function on $U\setminus K$ extends holomorphically to $U$. <strong>In particular a holomorphic function on a punctured ball in $\mathbb{C}^4$ extends across the puncture; there are no isolated singularities in several variables.</strong> The proof uses the $\bar\partial$-problem of <em>The $\bar\partial$-Problem and the Bochner–Martinelli Integral on $\mathbb{C}^4$</em>; the one-variable exception is the function $1/z$.</p>
+<h2 id="the-polydisc-and-the-ball">The Polydisc and the Ball</h2>
+<p><strong>The polydisc and the ball are the two model domains of $\mathbb{C}^4$; they are not biholomorphic, and the ball is strictly pseudoconvex while the polydisc is not.</strong></p>
+<p><strong>Definition.</strong> The <strong>unit polydisc</strong> and the <strong>unit ball</strong> are
+$$
+\Delta^4=\{Q:\lvert Q_\mu\rvert&lt;1\ \forall\mu\},\qquad
+B^4=\{Q:\lVert Q\rVert&lt;1\}.
+$$</p>
+<p><strong>Proposition (the Cauchy estimates on the ball).</strong> On the ball the Cauchy formula is not a product formula, but the holomorphic functions satisfy the same Cauchy estimates with the radius of the largest ball around a point; the ball and the polydisc are both domains of holomorphy.</p>
+<p><strong>Remark (the automorphism groups).</strong> The automorphism group of the ball in $\mathbb{C}^4$ is $\mathrm{PU}(4,1)$, of real dimension $24$; the automorphism group of the polydisc is $(\mathrm{PSL}_2(\mathbb{R}))^4\rtimes S_4$, of real dimension $12$. The two groups have different dimensions, so the domains are not biholomorphic. <strong>This is the several-variable failure of the Riemann mapping theorem</strong>: in one variable the disc and the ball are the same, while in four variables there are many inequivalent model domains.</p>
+<p><strong>Remark (the Schwarz lemma).</strong> On the ball there is a Schwarz–Pick lemma for holomorphic maps into the ball; the automorphism group acts transitively, and the Kobayashi metric is the Bergman metric. On the polydisc the Schwarz lemma is the product of four one-variable Schwarz lemmas. The details are in <em>The Ball and the Bicylinder in $\mathbb{C}^4$</em>.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Holomorphic functions on $\mathbb{C}^4$ satisfy the four Cauchy–Riemann equations $\partial f/\partial\bar Q_\mu=0$ and are exactly the functions with complex-linear differential.</li>
+<li>Entire functions form an integral domain and a UFD; the identity theorem and the maximum principle hold by restriction to complex lines.</li>
+<li>The Cauchy formula on a polydisc is the product of four Cauchy kernels; it gives the Taylor expansion with four indices and the Cauchy estimates $\lvert\partial^\alpha f\rvert\le M\alpha!/r^\alpha$.</li>
+<li>Zero sets of holomorphic functions are complex hypersurfaces, not discrete.</li>
+<li>Hartogs extension holds in $\mathbb{C}^4$: holomorphic functions on complements of compact sets extend, and there are no isolated singularities.</li>
+<li>The ball and the polydisc are domains of holomorphy and are not biholomorphic; their automorphism groups have dimensions $24$ and $12$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\partial/\partial Q_\mu$, $\partial/\partial\bar Q_\mu$</td>
+<td>the Wirtinger derivatives</td>
+</tr>
+<tr>
+<td>$\mathcal{O}(\mathbb{C}^4)$</td>
+<td>the ring of entire functions on $\mathbb{C}^4$</td>
+</tr>
+<tr>
+<td>$P(a;r)$</td>
+<td>the polydisc with centre $a$ and radius $r$</td>
+</tr>
+<tr>
+<td>$\Delta^4$, $B^4$</td>
+<td>the unit polydisc and the unit ball</td>
+</tr>
+<tr>
+<td>$\alpha\in\mathbb{N}^4$</td>
+<td>a multi-index</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em> and <em>Operator and Calculus Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="several-complex-variables.html">Several Complex Variables</a>, for the general theory.</li>
+<li><a href="the-ball-and-the-bicylinder-in-c4.html">The Ball and the Bicylinder in $\mathbb{C}^4$</a>, for the model domains.</li>
+<li><a href="the-dbar-problem-and-the-bochner-martinelli-integral-on-c4.html">The $\bar\partial$-Problem and the Bochner–Martinelli Integral on $\mathbb{C}^4$</a>, for the inhomogeneous equation.</li>
+<li><a href="harmonic-analysis-on-c4.html">Harmonic Analysis on $\mathbb{C}^4$</a>, for the Fourier analysis.</li>
+<li><a href="analysis-on-c2.html">Analysis on $\mathbb{C}^2$</a>, for the dimension-two analogue.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

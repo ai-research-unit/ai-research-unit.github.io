@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complex Four-Dimensional Space: Results Used in the Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The biquaternion algebra is built on the four-dimensional complex space with basis and the complex scalar. This article collects, in one place, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complex-four-dimensional-space-results-used-in-the-biquaternion-algebra"><strong>The Complex Four-Dimensional Space: Results Used in the Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The biquaternion algebra is built on the four-dimensional complex space $\mathbb{C}^4$ with basis $e_t,e_x,e_y,e_z$ and the complex scalar $i$. This article collects, in one place, the results of the category <em>The Space $\mathbb{C}^{4}$</em> that the biquaternion articles use. It states them without proof and refers to the C4 articles for the proofs and the developments.</p>
+<p>The space itself is <em>The Complex Four-Dimensional Space</em>; the operator is <em>The Complex Structure $J$</em>; the four involutions are <em>The Four Conjugations</em>; the real reading is <em>The Realification of $\mathbb{C}^4$</em>; the endomorphism vocabulary is <em>The Endomorphisms of $\mathbb{C}^4$</em>; the forms are <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</em> and <em>The Sesquilinear Forms on $\mathbb{C}^4$</em>; the dual is <em>The Dual of $\mathbb{C}^4$ and the Sesquilinear Pairing</em>. The products themselves are not defined in this category; they belong to the Biquaternions articles.</p>
+<p><strong>The category before Biquaternions supplies the carrier, its complex and real structures, its conjugations, its endomorphisms and its forms. Every product of the biquaternion algebra is a product on this carrier; none is used to define the carrier.</strong></p>
+<h2 id="the-space-and-the-coordinates">The Space and the Coordinates</h2>
+<p><strong>The carrier is $\mathbb{C}^4$ with basis $e_t,e_x,e_y,e_z$; the generic element is a quadruple of complex numbers, equivalently eight real numbers, with a scalar–vector split.</strong>
+The basis is $(e_t,e_x,e_y,e_z)$ and the scalar is $i$; the generic element is
+$$
+\tilde Q=Q_t e_t+Q_x e_x+Q_y e_y+Q_z e_z,\qquad Q_\mu\in\mathbb{C}.
+$$
+The four complex coordinates and the eight real coordinates $q_\mu,q'_\mu$ with $Q_\mu=q_\mu+iq'_\mu$ are the two coordinate systems. The scalar–vector split is $\tilde Q=Q_t e_t+\vec Q$. The labels $t,x,y,z$ are fixed; the scalar direction $t$ is distinguished, and the three vector directions $x,y,z$ carry the cyclic order and the orientation used by the products.</p>
+<h2 id="the-complex-structure-math21">The Complex Structure $J$</h2>
+<p><strong>$J$ is multiplication by $i$; $J^2=-I$; the real-linear maps split into complex-linear maps satisfying $TJ=JT$ and antilinear maps satisfying $TJ=-JT$.</strong>
+For $\tilde Q=\sum Q_\mu e_\mu$,
+$$
+J\tilde Q=i\tilde Q,\qquad J^2=-I.
+$$
+A real-linear map $T:\mathbb{C}^4\to\mathbb{C}^4$ is complex-linear exactly when $TJ=JT$ and antilinear exactly when $TJ=-JT$; the two subspaces have real dimensions $32$ and $32$ and decompose $\operatorname{End}_{\mathbb{R}}(\mathbb{C}^4)$. The real reading of the space is $\mathbb{R}^8$, with $J$ the orthogonal complex structure of the standard Euclidean metric.</p>
+<h2 id="the-four-conjugations">The Four Conjugations</h2>
+<p><strong>The four maps ${}^{\natural}$, $\bar{\cdot}$, ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ and $\flat=-{}^{*}$ form the Klein four-group; their sign patterns on the eight real coordinates give the three splittings of the space.</strong>
+The conjugation $\bar{\cdot}$ is complex conjugation on the coordinates; ${}^{\natural}$ is the scalar–vector conjugation that fixes the scalar direction and negates the three vector directions; ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ and $\flat=-{}^{*}$ are the composites. The four maps are involutions and, together with the identity, form $V_4$. The sign patterns on the eight real coordinates $q_t,q'_t,q_x,q'_x,q_y,q'_y,q_z,q'_z$ determine the four maps and their action on the scalar–vector split. The full tables and orbit structure are in <em>The Four Conjugations</em>.</p>
+<h2 id="the-real-reading-and-the-inertias">The Real Reading and the Inertias</h2>
+<p><strong>The realification is $\mathbb{C}^4\cong\mathbb{R}^8$; the real and imaginary parts of the Hermitian, bilinear and alternating forms give the real forms and their inertias.</strong>
+The standard realification of a complex-linear map $A$ is a real $8\times8$ matrix commuting with $J$; the real dimension of $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^4)$ is $32$ inside $\operatorname{End}_{\mathbb{R}}(\mathbb{C}^4)$ of dimension $64$. The real and imaginary parts of the forms are:
+- $\operatorname{Re}H$ positive definite of inertia $(8,0)$;
+- $\operatorname{Im}H$ a symplectic form of rank $8$;
+- $\operatorname{Re}B$ and $\operatorname{Im}B$ symmetric of inertia $(4,4)$;
+- the alternating forms of rank $8$.
+The Inertias and the dictionary between the complex and real statements are in <em>The Realification of $\mathbb{C}^4$</em>.</p>
+<h2 id="endomorphisms-and-sesquilinear-forms">Endomorphisms and Sesquilinear Forms</h2>
+<p><strong>The endomorphism algebra is $\mathsf{M}_4(\mathbb{C})$, of complex dimension $16$ and real dimension $32$; the standard Hermitian form identifies endomorphisms with sesquilinear forms; the adjoint and the unitary group are the vocabulary used by the operator articles.</strong>
+The complex-linear maps form $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^4)\cong\mathsf{M}_4(\mathbb{C})$, with basis $E_{ij}$, trace, determinant, characteristic polynomial, and the groups $\mathrm{GL}_4(\mathbb{C})$ and $\mathrm{SL}_4(\mathbb{C})$. The antilinear maps are $SJ$ with $S$ complex-linear; the real-linear endomorphisms decompose as $\operatorname{End}_{\mathbb{C}}\oplus\operatorname{Hom}_{\bar{\mathbb{C}}}$, of real dimensions $32+32=64$. The standard Hermitian form $H(Q,R)=\sum_\mu Q_\mu\overline{R_\mu}$ identifies a sesquilinear form with a matrix, defines the adjoint $A^{\dagger}$ and the unitary group $\mathrm{U}(4)$; the spectral theorem for normal operators and the singular value decomposition are stated in <em>The Adjoint and the Spectral Theorem on $\mathbb{C}^4$</em> and <em>The Singular Value Decomposition of the Operators on $\mathbb{C}^4$</em>. The bilinear form $B(Q,R)=\sum_\mu Q_\mu R_\mu$ and the six-dimensional space of alternating forms $\Lambda^2(\mathbb{C}^4)^*$ are in <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</em>; the general sesquilinear vocabulary is in <em>The Sesquilinear Forms on $\mathbb{C}^4$</em>.</p>
+<h2 id="the-dual-and-the-pairings">The Dual and the Pairings</h2>
+<p><strong>The dual is the space of complex-linear functionals on $\mathbb{C}^4$; the Hermitian form identifies it with $\mathbb{C}^4$ anti-linearly; the natural pairing and the bilinear pairing are the two pairings used in the algebra.</strong>
+The dual $(\mathbb{C}^4)^*$ has the dual basis $(e^t,e^x,e^y,e^z)$ and the natural pairing $\langle\lambda,Q\rangle=\lambda(Q)$. The Hermitian form gives the anti-linear isomorphism $Q\mapsto\langle\cdot,Q\rangle$ from $\mathbb{C}^4$ to the dual; the bilinear form gives the linear isomorphism $Q\mapsto B(\cdot,Q)$. The transpose, the adjoint, the conjugate dual and the matrix of a sesquilinear form with respect to the dual basis are in <em>The Dual of $\mathbb{C}^4$ and the Sesquilinear Pairing</em>.</p>
+<h2 id="what-this-category-does-not-do">What This Category Does Not Do</h2>
+<p><strong>No product of two elements of $\mathbb{C}^4$ is defined here; the biquaternion algebra and its four products are the subject of the following articles.</strong>
+The category uses no product and prints no sixteen-entry table. The four scalar-valued forms that are the scalar parts of the products, the algebraic norms and the products read as operations stay in the Biquaternions category. The link from this summary to the products is <em>Introduction to the Products, Their Forms and Their Halves</em> and the four product articles.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a></li>
+<li><a href="the-complex-structure-j.html">The Complex Structure $J$</a></li>
+<li><a href="the-four-conjugations.html">The Four Conjugations</a></li>
+<li><a href="the-realification-of-c4.html">The Realification of $\mathbb{C}^4$</a></li>
+<li><a href="the-endomorphisms-of-c4.html">The Endomorphisms of $\mathbb{C}^4$</a></li>
+<li><a href="the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c4.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</a></li>
+<li><a href="the-dual-of-c4-and-the-sesquilinear-pairing.html">The Dual of $\mathbb{C}^4$ and the Sesquilinear Pairing</a></li>
+<li><a href="the-sesquilinear-forms-on-c4.html">The Sesquilinear Forms on $\mathbb{C}^4$</a></li>
+<li><a href="the-adjoint-and-the-spectral-theorem-on-c4.html">The Adjoint and the Spectral Theorem on $\mathbb{C}^4$</a></li>
+<li><a href="the-singular-value-decomposition-of-the-operators-on-c4.html">The Singular Value Decomposition of the Operators on $\mathbb{C}^4$</a></li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

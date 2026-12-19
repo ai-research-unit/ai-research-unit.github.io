@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ball and the Bicylinder in $\mathbb{C}^4$ — Biquaternion Universe</title>
+  <meta name="description" content="The two model domains in are the unit ball and the unit polydisc (the four-cylinder, called the bicylinder in dimension two) Both are bounded, convex…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-ball-and-the-bicylinder-in-math0"><strong>The Ball and the Bicylinder in $\mathbb{C}^4$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The two model domains in $\mathbb{C}^4$ are the <strong>unit ball</strong>
+$$
+B^4=\{Q\in\mathbb{C}^4:\lVert Q\rVert&lt;1\}
+$$
+and the <strong>unit polydisc</strong> (the four-cylinder, called the bicylinder in dimension two)
+$$
+\Delta^4=\{Q\in\mathbb{C}^4:\lvert Q_\mu\rvert&lt;1\ \text{for}\ \mu=t,x,y,z\}.
+$$
+Both are bounded, convex, circled and Reinhardt domains, and both are domains of holomorphy. They are not biholomorphic: their automorphism groups have real dimensions $24$ and $12$, and their boundary geometry differs.</p>
+<p>The article treats the automorphism groups, the boundary geometry, the non-biholomorphism, the Bergman kernels, the Reinhardt domains and the Schwarz lemmas. The analysis on the space is <em>Analysis on $\mathbb{C}^4$</em>; the sphere and the Hopf fibration are <em>The Unit Sphere and the Hopf Fibration on $\mathbb{C}^4$</em>; the flat Kähler metric is <em>The Flat Kähler Structure of $\mathbb{C}^4$</em>; the general theory is <em>Several Complex Variables</em>.</p>
+<p><strong>The ball is homogeneous and strictly pseudoconvex; the polydisc is a product of four discs, with Levi-flat boundary and a distinguished torus; they are the two basic model domains and they are inequivalent.</strong></p>
+<h2 id="the-domains">The Domains</h2>
+<p><strong>Both domains are bounded convex complete Reinhardt domains containing the origin; the ball is contained in the polydisc, and the polydisc is not contained in the ball for dimension at least two.</strong></p>
+<p><strong>Proposition (inclusions).</strong> For every point of $B^4$, $\lvert Q_\mu\rvert\le\lVert Q\rVert&lt;1$, so
+$$
+B^4\subset\Delta^4.
+$$
+The inclusion is strict and $\Delta^4\not\subset B^4$: the point $(r,0,0,0)$ with $r&lt;1$ is in the ball, while $(1/\sqrt2,1/\sqrt2,0,0)$ is in the polydisc and not in the ball because its norm is $1$.</p>
+<p><em>Proof.</em> The coordinatewise bound from the norm; the examples show the strictness.</p>
+<p><strong>Proposition (Reinhardt and circular).</strong> Both domains are invariant under the torus $\mathbb{T}^4$ acting by independent rotations of the coordinates and under the scalar circle $Q\mapsto e^{i\theta}Q$; they are complete Reinhardt domains.</p>
+<p><strong>Proposition (convexity).</strong> Both are convex: the ball because the norm is convex, the polydisc because it is a product of four discs.</p>
+<h2 id="the-automorphism-group-of-the-ball">The Automorphism Group of the Ball</h2>
+<p><strong>The automorphism group of the unit ball in $\mathbb{C}^4$ is $\mathrm{PU}(4,1)$, of real dimension $24$; it acts transitively on the ball.</strong></p>
+<p><strong>Theorem (the automorphisms of the ball).</strong> The group of biholomorphisms of $B^4$ is
+$$
+\operatorname{Aut}(B^4)\cong\mathrm{PU}(4,1)=\mathrm{SU}(4,1)/Z=\mathrm{U}(4,1)/\mathrm{U}(1),
+$$
+where $Z$ is the centre of $\mathrm{SU}(4,1)$, cyclic of order $5$; the group acts on complex hyperbolic space $\mathbb{CH}^4$ and has real dimension $24$. It acts transitively on $B^4$, and the stabiliser of the origin is $\mathrm{U}(4)$.</p>
+<p><em>Proof.</em> The group $\mathrm{U}(4,1)$ acts transitively on the unit ball in $\mathbb{C}^4$ by the projective action on complex hyperbolic space, with stabiliser at the origin the compact group $\mathrm{U}(4)\times\mathrm{U}(1)$; dividing by the centre gives the effective group of real dimension $24$. The classification of automorphisms of the ball is the standard theorem of Cartan; see <em>Several Complex Variables</em>.</p>
+<p><strong>Remark (the center of SU(4,1)).</strong> The centre of $\mathrm{SU}(4,1)$ is cyclic of order $5$, generated by a scalar matrix of determinant $1$; $\mathrm{PU}(4,1)$ is the quotient by this finite central subgroup, of the same real dimension $24$.</p>
+<p><strong>Remark (Kobayashi and Bergman metrics).</strong> The Bergman metric of the ball is a constant multiple of the complex hyperbolic metric, the invariant Kähler metric of the ball; it is not the flat metric of $\mathbb{C}^4$. <strong>The ball is the model of complex hyperbolic geometry, in the same way that the polydisc is the model of the product of four hyperbolic discs.</strong></p>
+<h2 id="the-automorphism-group-of-the-polydisc">The Automorphism Group of the Polydisc</h2>
+<p><strong>The automorphism group of $\Delta^4$ is $(\mathrm{PSL}_2(\mathbb{R}))^4\rtimes S_4$, of real dimension $12$; it acts transitively on the polydisc, coordinatewise and up to permutation.</strong></p>
+<p><strong>Theorem (the automorphisms of the polydisc).</strong> Every biholomorphism of $\Delta^4$ is a permutation of the four coordinates followed by a product of four automorphisms of the unit disc:
+$$
+\operatorname{Aut}(\Delta^4)\cong\bigl(\mathrm{Aut}(\Delta)\bigr)^4\rtimes S_4
+=\bigl(\mathrm{PSL}_2(\mathbb{R})\bigr)^4\rtimes S_4.
+$$
+The group has real dimension $4\cdot3=12$.</p>
+<p><em>Proof.</em> A biholomorphism of the polydisc is determined by its action on the coordinate functions; by the several-variable Schwarz lemma and the properness of the map, each coordinate of the image depends on exactly one source coordinate and the dependence is a permutation, so the automorphism is a permutation followed by four disc automorphisms. The disc automorphisms are the Möbius transformations $\mathrm{PSL}_2(\mathbb{R})$, of real dimension $3$.</p>
+<p><strong>Proposition (transitivity and stabiliser).</strong> The group acts transitively on $\Delta^4$: each disc automorphism can send $0$ to any point of the disc, so the product group sends the origin to any point. The stabiliser of the origin is the torus of independent rotations $\mathbb{T}^4$ together with the permutations $S_4$, of real dimension $4$; the orbit dimension is $12-4=8$, the real dimension of the polydisc. The group is transitive, but the transitivity is coordinatewise and does not mix the four factors beyond permutation.</p>
+<p><strong>Remark (the two automorphism dimensions).</strong> $\dim_{\mathbb{R}}\operatorname{Aut}(B^4)=24$ and $\dim_{\mathbb{R}}\operatorname{Aut}(\Delta^4)=12$. <strong>The difference of dimensions is already a proof that the ball and the polydisc are not biholomorphic</strong>; a biholomorphism would conjugate the two automorphism groups and preserve their dimensions.</p>
+<h2 id="the-boundary-geometry">The Boundary Geometry</h2>
+<p><strong>The boundary of the ball is the sphere $S^7$, strictly pseudoconvex; the boundary of the polydisc is a union of flat pieces, with distinguished boundary the torus $\mathbb{T}^4$ and Levi-flat open faces.</strong></p>
+<p><strong>Proposition (the ball boundary).</strong> The boundary $\partial B^4=S^7$ is a strictly pseudoconvex real hypersurface with defining function $\rho(Q)=\lVert Q\rVert^2-1$; its Levi form at every boundary point is positive definite on the complex tangent space of real dimension $6$. The automorphism group acts transitively on $S^7$.</p>
+<p><em>Proof.</em> The complex tangent space at a boundary point is the kernel of $\partial\rho$ intersected with the complex tangent; the Levi form is the restriction of the positive Hermitian form $\sum dQ_\mu\otimes d\bar Q_\mu$, hence positive definite. Transitivity follows from the transitivity of $\mathrm{PU}(4,1)$ on the boundary of complex hyperbolic space.</p>
+<p><strong>Proposition (the polydisc boundary).</strong> The boundary of $\Delta^4$ consists of the pieces $\lvert Q_\mu\rvert=1$ with the other coordinates in the closed disc; its <strong>distinguished boundary</strong> is the torus
+$$
+\mathbb{T}^4=\{\lvert Q_\mu\rvert=1\ \forall\mu\},
+$$
+of real dimension $4$, inside the boundary of real dimension $7$. The smooth points of the boundary with exactly one coordinate of modulus one and the others strictly inside have Levi form zero in the directions of the other coordinates: the boundary is Levi-flat on the open faces.</p>
+<p><em>Proof.</em> The defining functions $\lvert Q_\mu\rvert^2-1$ are pluriharmonic in the other variables, so the Levi form vanishes on the complex tangent directions tangent to the face; the corner where all four moduli are one is the compact torus $\mathbb{T}^4$.</p>
+<p><strong>Remark (the boundary is not equivalent).</strong> The sphere $S^7$ is smooth, strictly pseudoconvex and homogeneous; the polydisc boundary is only piecewise smooth, has a 4-dimensional torus corner, and is Levi-flat on its open faces. <strong>No biholomorphism can send one boundary to the other: strict pseudoconvexity is a biholomorphic invariant, and it fails at the smooth boundary points of the polydisc.</strong></p>
+<h2 id="the-bergman-kernels">The Bergman Kernels</h2>
+<p><strong>The Bergman kernel of the ball is an explicit power of the Chen–Lu factor; that of the polydisc is a product of four disc kernels.</strong></p>
+<p><strong>Theorem (the ball kernel).</strong> For $Q,R\in B^4$, the Bergman kernel of the unit ball in $\mathbb{C}^4$ is
+$$
+K_{B^4}(Q,R)=\frac{4!}{\pi^4}\frac{1}{(1-\langle Q,R\rangle)^5},
+$$
+where $\langle Q,R\rangle=\sum_\mu Q_\mu\overline{R_\mu}$. In particular
+$$
+K_{B^4}(Q,Q)=\frac{24}{\pi^4}\frac{1}{(1-\lVert Q\rVert^2)^5},
+$$
+and the Bergman metric is a constant multiple of the complex hyperbolic metric.</p>
+<p><em>Proof.</em> The Bergman kernel of the ball in $\mathbb{C}^n$ is $n!/\pi^n(1-\langle Q,R\rangle)^{-(n+1)}$; put $n=4$. The Bergman metric is obtained from $T_{QR}=-\partial_Q\partial_{\bar R}\log K$, which gives the complex hyperbolic metric; see <em>Several Complex Variables</em>.</p>
+<p><strong>Theorem (the polydisc kernel).</strong> The Bergman kernel of $\Delta^4$ is the product
+$$
+K_{\Delta^4}(Q,R)=\prod_{\mu}\frac{1}{\pi(1-Q_\mu\overline{R_\mu})^2}.
+$$
+It is not of the form of a function of $\lVert Q-R\rVert$ or of $\langle Q,R\rangle$; the Bergman metric is the product of four Poincaré metrics, not a constant-curvature metric.</p>
+<p><em>Proof.</em> The Bergman space of a product domain is the tensor product of the Bergman spaces of the factors; the Bergman kernel of the product is the product of the kernels. For the disc, $K_\Delta(z,w)=\pi^{-1}(1-z\bar w)^{-2}$.</p>
+<p><strong>Remark (the kernels distinguish the domains).</strong> The ball kernel is invariant under the full $\mathrm{PU}(4,1)$ and has constant curvature; the polydisc kernel is a product and has a larger symmetry only up to permutations and the four independent disc groups. <strong>The two domains have different Bergman kernels and different automorphism groups; they are not biholomorphic.</strong></p>
+<h2 id="reinhardt-domains-and-the-schwarz-lemma">Reinhardt Domains and the Schwarz Lemma</h2>
+<p><strong>Both domains are complete Reinhardt domains; the Reinhardt structure is the torus symmetry, and the Schwarz lemma has a product form on the polydisc and a ball form on the ball.</strong></p>
+<p><strong>Definition.</strong> A domain $D\subset\mathbb{C}^4$ is <strong>Reinhardt</strong> when it is invariant under the torus $\mathbb{T}^4=\{(e^{i\theta_t},\dots,e^{i\theta_z})\}$ acting coordinatewise; it is <strong>complete</strong> when $Q\in D$ and $\lvert R_\mu\rvert\le\lvert Q_\mu\rvert$ imply $R\in D$.</p>
+<p><strong>Proposition (the logarithmically convex picture).</strong> A complete Reinhardt domain is determined by its logarithmic image
+$$
+\log D=\{(r_\mu)\in\mathbb{R}_{\le0}^4:e^{r}\in D\}\subset\mathbb{R}_{\le0}^4,
+$$
+which is convex for the ball and the polydisc; the ball gives $\sum e^{2r_\mu}&lt;1$, the polydisc gives $r_\mu&lt;0$ for all $\mu$.</p>
+<p><em>Proof.</em> The moduli determine the domain; the ball condition is $\sum\lvert Q_\mu\rvert^2&lt;1$, the polydisc condition is $\lvert Q_\mu\rvert&lt;1$; both sets in the logarithmic coordinates are convex.</p>
+<p><strong>Proposition (the Schwarz lemma on the ball).</strong> If $f:B^4\to\Delta^4$ is holomorphic and $f(0)=0$, then $f$ is a holomorphic map of the ball into the polydisc and the one-variable Schwarz lemma applies to each coordinate; if $f:B^4\to B^4$ with $f(0)=0$, then $f(Q)=AQ$ with $A$ a contraction in the operator norm, and $\lVert f(Q)\rVert\le\lVert Q\rVert$.</p>
+<p><strong>Remark (the Schwarz–Pick lemma).</strong> On the ball the Schwarz–Pick lemma for maps $f:B^4\to B^4$ is expressed with the complex hyperbolic metric: $f$ contracts the Kobayashi metric, and the automorphism group acts transitively. On the polydisc the Schwarz lemma is the product of four disc Schwarz lemmas; the two statements are not equivalent under a biholomorphism because the domains are not biholomorphic.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$B^4\subset\Delta^4$ strictly; both are bounded convex complete Reinhardt domains.</li>
+<li>$\operatorname{Aut}(B^4)\cong\mathrm{PU}(4,1)$ of real dimension $24$, transitive; stabiliser at the origin $\mathrm{U}(4)$. $\operatorname{Aut}(\Delta^4)\cong(\mathrm{PSL}_2(\mathbb{R}))^4\rtimes S_4$ of real dimension $12$, not transitive.</li>
+<li>The boundary of the ball is $S^7$, smooth and strictly pseudoconvex; the boundary of the polydisc is piecewise smooth, Levi-flat on the faces, with distinguished boundary $\mathbb{T}^4$.</li>
+<li>The Bergman kernels are $K_{B^4}(Q,R)=\frac{24}{\pi^4}(1-\langle Q,R\rangle)^{-5}$ and $K_{\Delta^4}(Q,R)=\prod_\mu(\pi(1-Q_\mu\bar R_\mu)^2)^{-1}$.</li>
+<li>The ball carries the complex hyperbolic metric; the polydisc carries the product of four Poincaré metrics; the two domains are not biholomorphic.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$B^4$</td>
+<td>the unit ball in $\mathbb{C}^4$</td>
+</tr>
+<tr>
+<td>$\Delta^4$</td>
+<td>the unit polydisc, $\lvert Q_\mu\rvert&lt;1$</td>
+</tr>
+<tr>
+<td>$\mathbb{T}^4$</td>
+<td>the distinguished boundary torus of the polydisc</td>
+</tr>
+<tr>
+<td>$\mathrm{PU}(4,1)$</td>
+<td>the automorphism group of the ball</td>
+</tr>
+<tr>
+<td>$K_{B^4},K_{\Delta^4}$</td>
+<td>the Bergman kernels</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em> and <em>Operator and Calculus Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="analysis-on-c4.html">Analysis on $\mathbb{C}^4$</a>, for holomorphic functions on the space.</li>
+<li><a href="the-unit-sphere-and-the-hopf-fibration-on-c4.html">The Unit Sphere and the Hopf Fibration on $\mathbb{C}^4$</a>, for the sphere boundary.</li>
+<li><a href="several-complex-variables.html">Several Complex Variables</a>, for the general theory of domains and automorphisms.</li>
+<li><a href="the-ball-and-the-bicylinder-in-c2.html">The Ball and the Bicylinder in $\mathbb{C}^2$</a>, for the dimension-two analogue.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

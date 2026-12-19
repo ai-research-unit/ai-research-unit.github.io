@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Flat Kähler Structure of $\mathbb{C}^4$ — Biquaternion Universe</title>
+  <meta name="description" content="The complex space carries its standard Hermitian metric its standard complex structure (multiplication by ), and its standard symplectic form The triple…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-flat-kahler-structure-of-math0"><strong>The Flat Kähler Structure of $\mathbb{C}^4$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The complex space $\mathbb{C}^4$ carries its standard Hermitian metric
+$$
+g=\sum_\mu(dq_\mu^2+d{q'_\mu}^2)=\sum_\mu dQ_\mu\,d\bar Q_\mu,
+$$
+its standard complex structure $J$ (multiplication by $i$), and its standard symplectic form
+$$
+\omega=\sum_\mu dq_\mu\wedge dq'_\mu=\frac{i}{2}\sum_\mu dQ_\mu\wedge d\bar Q_\mu.
+$$
+The triple $(g,J,\omega)$ is a <strong>Kähler structure</strong>, and it is flat: the Riemann curvature, the Ricci curvature and the holonomy are all zero. The flat model is the local model of every Kähler manifold, and it is the unique complete simply connected flat Kähler manifold of complex dimension four.</p>
+<p>This article treats the Hermitian metric, the complex structure, the Kähler form, the Kähler potential, the flatness and the holonomy, the holomorphic volume form and the comparison with the ball and the projective space. The complex structure is <em>Complex Structure and Complex Manifolds</em>; the Hermitian form on $\mathbb{C}^4$ is <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</em>; the ball and the projective space are <em>The Ball and the Bicylinder in $\mathbb{C}^4$</em> and <em>The Complex Projective Space $\mathbb{CP}^3$</em>; the general Kähler theory is <em>Kähler Manifolds</em>. The dimension-two analogue is <em>The Flat Kähler Structure of $\mathbb{C}^2$</em>.</p>
+<p><strong>$\mathbb{C}^4$ is the flat Kähler manifold of complex dimension four: $g$, $J$ and $\omega$ are constant in the standard coordinates, the curvature vanishes, and the holonomy group is trivial.</strong></p>
+<h2 id="the-hermitian-metric-and-the-complex-structure">The Hermitian Metric and the Complex Structure</h2>
+<p><strong>The Euclidean metric and the standard complex structure are compatible: $J$ is orthogonal and $g(JQ,JR)=g(Q,R)$, and the Hermitian form is $\langle Q,R\rangle=g(Q,R)+ig(Q,JR)$.</strong></p>
+<p><strong>Definition.</strong> In the real coordinates $Q_\mu=q_\mu+iq'_\mu$, define
+$$
+J\frac{\partial}{\partial q_\mu}=\frac{\partial}{\partial q'_\mu},\qquad
+J\frac{\partial}{\partial q'_\mu}=-\frac{\partial}{\partial q_\mu},
+\qquad J^2=-\mathrm{Id}.
+$$</p>
+<p><strong>Proposition (compatibility).</strong> The metric $g$ is $J$-invariant, $g(JX,JY)=g(X,Y)$, and the <strong>fundamental two-form</strong> $\omega(X,Y)=g(JX,Y)$ is
+$$
+\omega=\sum_\mu dq_\mu\wedge dq'_\mu=\frac{i}{2}\sum_\mu dQ_\mu\wedge d\bar Q_\mu.
+$$
+The Hermitian form is $\langle Q,R\rangle=g(Q,R)+ig(Q,JR)=\sum_\mu Q_\mu\bar R_\mu$.</p>
+<p><em>Proof.</em> The $J$-invariance is immediate from $J\partial_{q_\mu}=\partial_{q'_\mu}$ and $J\partial_{q'_\mu}=-\partial_{q_\mu}$. For $\omega$, compute $\omega(\partial_{q_\mu},\partial_{q'_\mu})=g(\partial_{q'_\mu},\partial_{q'_\mu})=1$ and $\omega(\partial_{q'_\mu},\partial_{q_\mu})=-1$; all other components vanish. The complex expression follows from $dQ_\mu\wedge d\bar Q_\mu=-2i\,dq_\mu\wedge dq'_\mu$.</p>
+<p><strong>Remark (the type).</strong> The form $\omega$ is real, closed, non-degenerate and of type $(1,1)$; it is the Kähler form. <strong>The pair $(J,\omega)$ determines $g$ by $g(X,Y)=\omega(X,JY)$; the Kähler structure is the single real datum $\omega$ with the compatible $J$.</strong></p>
+<h2 id="the-kahler-potential">The Kähler Potential</h2>
+<p><strong>The Kähler form is $\omega=i\partial\bar\partial\varphi$ with $\varphi(Q)=\frac12\lVert Q\rVert^2$; the potential is strictly plurisubharmonic and globally defined.</strong></p>
+<p><strong>Definition.</strong> The <strong>Kähler potential</strong> of the flat metric is
+$$
+\varphi(Q)=\frac12\sum_\mu\lvert Q_\mu\rvert^2=\frac12\lVert Q\rVert^2.
+$$</p>
+<p><strong>Proposition (the potential).</strong> $\omega=i\partial\bar\partial\varphi$ and the Kähler metric has components $g_{\mu\bar\nu}=\partial^2\varphi/\partial Q_\mu\partial\bar Q_\nu=\frac12\delta_{\mu\nu}$ in the convention of the next proof.</p>
+<p><em>Proof.</em> $\partial\bar\partial\lvert Q_\mu\rvert^2=dQ_\mu\wedge d\bar Q_\mu$, so $i\partial\bar\partial\varphi=\frac{i}{2}\sum dQ_\mu\wedge d\bar Q_\mu=\omega$. The mixed second derivative of $\frac12\lvert Q_\mu\rvert^2$ is $\frac12$, so in the convention $g_{\mu\bar\nu}=\partial^2\varphi/\partial Q_\mu\partial\bar Q_\nu$ the component is $\frac12\delta_{\mu\nu}$, and the real metric is $2\sum g_{\mu\bar\nu}\,dQ_\mu d\bar Q_\nu=\sum_\mu(dq_\mu^2+d{q'_\mu}^2)$; the metric is constant and positive definite.</p>
+<p><strong>Proposition (the Kähler condition).</strong> $d\omega=0$ and $J$ is parallel with respect to the Levi-Civita connection; $(g,J,\omega)$ is a Kähler structure.</p>
+<p><em>Proof.</em> $\omega$ has constant coefficients, so $d\omega=0$. The Levi-Civita connection of a constant Euclidean metric has zero Christoffel symbols in the real coordinates, so $\nabla J=0$ because $J$ is constant. A Hermitian metric whose fundamental form is closed is Kähler.</p>
+<h2 id="flatness-and-holonomy">Flatness and Holonomy</h2>
+<p><strong>The curvature of the flat metric is zero; the Levi-Civita connection is the trivial connection, the holonomy is trivial, and the exponential map is the identity.</strong></p>
+<p><strong>Theorem (the curvature).</strong> The Riemann curvature tensor of $g$, the Ricci tensor and the scalar curvature vanish identically. The Levi-Civita connection in the standard real coordinates is
+$$
+\nabla_{\partial/\partial x_a}\frac{\partial}{\partial x_b}=0,
+$$
+so parallel transport is the identity and the holonomy group is trivial.</p>
+<p><em>Proof.</em> The metric components are constant in the real coordinates $x_a$ ($a=1,\dots,8$); the Christoffel symbols $\Gamma^c_{ab}=\frac12g^{cd}(\partial_a g_{bd}+\partial_b g_{ad}-\partial_d g_{ab})$ vanish, hence the connection is flat and its curvature is zero. The holonomy of the trivial connection is trivial.</p>
+<p><strong>Corollary (the exponential map and geodesics).</strong> The geodesics are the real affine lines $Q(s)=Q_0+sV$ with $V\in\mathbb{C}^4$; the exponential map at $Q_0$ is $V\mapsto Q_0+V$, a diffeomorphism onto $\mathbb{C}^4$.</p>
+<p><em>Proof.</em> A curve with constant velocity has zero acceleration in the trivial connection; conversely the geodesic equation forces constant velocity.</p>
+<p><strong>Remark (the Kähler identities).</strong> On a Kähler manifold the operators $\partial,\bar\partial,\partial^*,\bar\partial^*$ satisfy the Kähler identities; on the flat model the operators have constant coefficients and reduce to the polynomial identities of the exterior algebra on $\mathbb{C}^4$. <strong>The Dolbeault cohomology of $\mathbb{C}^4$ is concentrated in degree zero on holomorphic forms, and the Hodge decomposition is the ordinary Fourier decomposition; the Kähler identities are exact and involve no curvature terms.</strong></p>
+<h2 id="the-holomorphic-volume-form">The Holomorphic Volume Form</h2>
+<p><strong>The flat Kähler manifold has a parallel holomorphic volume form; the canonical bundle is trivial and the first Chern class vanishes.</strong></p>
+<p><strong>Definition.</strong> The <strong>holomorphic volume form</strong> is
+$$
+\Omega=dQ_t\wedge dQ_x\wedge dQ_y\wedge dQ_z.
+$$</p>
+<p><strong>Proposition (the volume form).</strong> $\Omega$ is holomorphic, nowhere vanishing, and parallel with respect to the Levi-Civita connection; its norm is constant in the metric $g$. Its real volume form is proportional to
+$$
+\frac{i^4}{2^4}\Omega\wedge\bar\Omega=dq_t\wedge dq'_t\wedge\cdots\wedge dq_z\wedge dq'_z,
+$$
+the Lebesgue measure of $\mathbb{C}^4$.</p>
+<p><em>Proof.</em> $\Omega$ has constant coefficients and is therefore holomorphic and parallel; the complex volume form is related to the real volume form by the standard factor, and the factor $\frac{i^4}{2^4}=\frac1{16}$ is a normalisation. The canonical bundle is generated by $\Omega$, hence is trivial, and its Chern class $c_1=-c_1(K)=0$.</p>
+<p><strong>Remark (Calabi–Yau and hyperkähler).</strong> A flat Kähler metric has trivial Ricci curvature and holonomy contained in $\mathrm{SU}(4)$; the holonomy is in fact trivial, so $\mathbb{C}^4$ is a Calabi–Yau manifold in the weak sense (trivial canonical bundle, Ricci-flat) and, with additional structures, the flat hyperkähler model. <strong>The holonomy of $\mathbb{C}^4$ is trivial, while a general Calabi–Yau fourfold has holonomy $\mathrm{SU}(4)$; the flat model is the degeneration in which all curvature is removed.</strong></p>
+<h2 id="comparison-with-the-ball-and-the-projective-space">Comparison with the Ball and the Projective Space</h2>
+<p><strong>The flat metric is not the Bergman metric of the ball, nor the Fubini–Study metric of the projective space; the three are the model metrics of zero, negative and positive holomorphic sectional curvature.</strong></p>
+<p><strong>Proposition (the three models).</strong> The following three Kähler metrics on complex dimension four have constant holomorphic sectional curvature:
+1. the flat metric $g$ on $\mathbb{C}^4$, with curvature $0$;
+2. the Bergman metric on the unit ball $B^4$, a constant multiple of the complex hyperbolic metric, with negative curvature;
+3. the Fubini–Study metric on $\mathbb{CP}^3$, with positive curvature.</p>
+<p><em>Proof.</em> The flat metric is constant in the standard coordinates. The Bergman metric of the ball is invariant under $\mathrm{PU}(4,1)$ and is proportional to the complex hyperbolic metric, which has negative constant holomorphic sectional curvature. The Fubini–Study metric is homogeneous under $\mathrm{PU}(4)$ and has positive constant holomorphic sectional curvature. The details are in <em>The Ball and the Bicylinder in $\mathbb{C}^4$</em> and <em>The Complex Projective Space $\mathbb{CP}^3$</em>.</p>
+<p><strong>Remark (the sign of the curvature).</strong> The three model spaces are the complex space forms of complex dimension four: $\mathbb{C}^4$ (zero), $B^4$ (negative) and $\mathbb{CP}^3$ (positive). <strong>A complete simply connected complex space form of dimension at least two is one of these three up to holomorphic isometry</strong>; the holomorphic isometry group of the flat model is the affine unitary group $\mathbb{C}^4\rtimes\mathrm{U}(4)$, of real dimension $8+16=24$, while the ball has $\mathrm{PU}(4,1)$ of dimension $24$ and the projective space has $\mathrm{PU}(4)$ of dimension $15$.</p>
+<p><strong>Remark (the flat metric is not complete on the ball).</strong> The flat metric of $\mathbb{C}^4$ restricts to the ball and is incomplete there; the Bergman metric is the complete metric of negative constant holomorphic sectional curvature. <strong>The flat and hyperbolic models agree infinitesimally at the origin and differ in curvature; the flat metric is not the Bergman metric of the ball.</strong></p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The standard metric $g=\sum(dq_\mu^2+d{q'_\mu}^2)$, complex structure $J$ and Kähler form $\omega=\sum dq_\mu\wedge dq'_\mu$ make $\mathbb{C}^4$ a flat Kähler manifold of complex dimension four.</li>
+<li>The Kähler potential is $\varphi=\frac12\lVert Q\rVert^2$, with $\omega=i\partial\bar\partial\varphi$ and constant positive-definite metric.</li>
+<li>The curvature, Ricci curvature and scalar curvature vanish; the connection is trivial, geodesics are affine lines, the holonomy is trivial and the exponential map is the identity.</li>
+<li>The holomorphic volume form $\Omega=dQ_t\wedge dQ_x\wedge dQ_y\wedge dQ_z$ is parallel and nowhere vanishing; the canonical bundle is trivial and $c_1=0$.</li>
+<li>$\mathbb{C}^4$ is the zero-curvature complex space form of complex dimension four; the ball and $\mathbb{CP}^3$ are the negative and positive ones. The holomorphic isometry group of the flat model is $\mathbb{C}^4\rtimes\mathrm{U}(4)$, of real dimension $24$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g$</td>
+<td>the flat Euclidean metric on $\mathbb{C}^4$</td>
+</tr>
+<tr>
+<td>$J$</td>
+<td>the standard complex structure</td>
+</tr>
+<tr>
+<td>$\omega$</td>
+<td>the Kähler form, $\omega(X,Y)=g(JX,Y)$</td>
+</tr>
+<tr>
+<td>$\varphi=\frac12\lVert Q\rVert^2$</td>
+<td>the Kähler potential</td>
+</tr>
+<tr>
+<td>$\Omega=dQ_t\wedge dQ_x\wedge dQ_y\wedge dQ_z$</td>
+<td>the holomorphic volume form</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em> and <em>Operator and Calculus Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c4.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</a>, for the forms.</li>
+<li><a href="the-ball-and-the-bicylinder-in-c4.html">The Ball and the Bicylinder in $\mathbb{C}^4$</a>, for the negative-curvature model.</li>
+<li><a href="the-complex-projective-space-cp3.html">The Complex Projective Space $\mathbb{CP}^3$</a>, for the positive-curvature model.</li>
+<li><a href="kahler-manifolds.html">Kähler Manifolds</a>, for the general theory.</li>
+<li><a href="the-flat-kahler-structure-of-c2.html">The Flat Kähler Structure of $\mathbb{C}^2$</a>, for the dimension-two analogue.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

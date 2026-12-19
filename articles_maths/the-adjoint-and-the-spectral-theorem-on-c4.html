@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Adjoint and the Spectral Theorem on $\mathbb{C}^4$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the adjoint of a complex-linear operator on the complex four-dimensional space relative to the standard Hermitian form, the classes of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-adjoint-and-the-spectral-theorem-on-math0"><strong>The Adjoint and the Spectral Theorem on $\mathbb{C}^4$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the adjoint of a complex-linear operator on the complex four-dimensional space relative to the standard Hermitian form, the classes of Hermitian, skew-Hermitian, unitary, normal and positive operators, the orthogonal projections, and the spectral theorem: every normal operator has an orthonormal eigenbasis.</p>
+<p>The space and the element are <em>The Complex Four-Dimensional Space</em>; the standard Hermitian form is <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</em>; the general theory of the forms is <em>The Sesquilinear Forms on $\mathbb{C}^4$</em>; the operators are <em>The Endomorphisms of $\mathbb{C}^4$</em>. The singular value decomposition, which uses the spectral theorem for $A^{\dagger}A$, is <em>The Singular Value Decomposition of the Operators on $\mathbb{C}^4$</em>.</p>
+<p><strong>The article is the Hilbert-space theory of the space at size four.</strong> It defines the adjoint, states the classes of operators and their dimensions, proves the spectral theorem, and reads the consequences for the spectra and the projections.</p>
+<h2 id="the-hermitian-form-and-the-adjoint">The Hermitian Form and the Adjoint</h2>
+<p><strong>The standard Hermitian form is positive definite; it defines the adjoint, and in coordinates the adjoint is the conjugate transpose.</strong></p>
+<p><strong>Definition.</strong> The <strong>standard Hermitian form</strong> is
+$$
+H(Q,R)=\sum_\mu Q_\mu\overline{R_\mu}=Q^{\mathsf T}\bar R,
+$$
+linear in the first slot, conjugate-linear in the second, and positive definite: $H(Q,Q)=\sum_\mu\lvert Q_\mu\rvert^2&gt;0$ for $Q\neq0$. The <strong>norm</strong> is $\lVert Q\rVert=H(Q,Q)^{1/2}$.</p>
+<p><strong>Definition.</strong> The <strong>adjoint</strong> of $A\in\operatorname{End}_{\mathbb{C}}(\mathbb{C}^4)$ is the unique operator $A^{\dagger}$ such that
+$$
+H(AQ,R)=H(Q,A^{\dagger}R)\qquad\text{for all }Q,R\in V.
+$$</p>
+<p><strong>Proposition (existence and matrix form).</strong> The adjoint exists and is unique, and in the complex basis its matrix is the conjugate transpose:
+$$
+(A^{\dagger})_{\mu\nu}=\overline{A_{\nu\mu}},\qquad A^{\dagger}=\bar A^{\mathsf T}.
+$$</p>
+<p><em>Proof.</em> For fixed $A$, the map $(Q,R)\mapsto H(AQ,R)$ is a sesquilinear form with matrix $G$ satisfying $H(AQ,R)=Q^{\mathsf T}A^{\mathsf T}\bar R$. By the bijection between sesquilinear forms and operators, there is a unique $A^{\dagger}$ with $H(Q,A^{\dagger}R)=Q^{\mathsf T}\overline{A^{\dagger}R}=Q^{\mathsf T}\overline{A^{\dagger}}\bar R$; comparing, $\overline{A^{\dagger}}=A^{\mathsf T}$, that is $A^{\dagger}=\bar A^{\mathsf T}$.</p>
+<p><strong>Proposition (the rules).</strong> For all $A,B\in\operatorname{End}_{\mathbb{C}}(\mathbb{C}^4)$ and $\lambda\in\mathbb{C}$,
+$$
+(A+B)^{\dagger}=A^{\dagger}+B^{\dagger},\qquad
+(\lambda A)^{\dagger}=\bar\lambda A^{\dagger},\qquad
+(AB)^{\dagger}=B^{\dagger}A^{\dagger},\qquad
+A^{\dagger\dagger}=A.
+$$</p>
+<p><em>Proof.</em> Each identity is read from the defining equation $H(AQ,R)=H(Q,A^{\dagger}R)$: add, scale, and compute $H(ABQ,R)=H(BQ,A^{\dagger}R)=H(Q,B^{\dagger}A^{\dagger}R)$. The last is $H(Q,A^{\dagger\dagger}R)=H(A^{\dagger}Q,R)$ compared with $H(Q,A^{\dagger}R)=H(AQ,R)$ after exchanging $Q$ and $R$.</p>
+<p><strong>Definition.</strong> The <strong>Hilbert–Schmidt form</strong> on the operator space is
+$$
+\langle\!\langle A,B\rangle\!\rangle=\operatorname{tr}(B^{\dagger}A)=\sum_{\mu,\nu}\bar B_{\mu\nu}A_{\mu\nu},
+$$
+linear in the first slot and conjugate-linear in the second. The <strong>Frobenius norm</strong> is $\langle A\rangle_*=\operatorname{tr}(A^{\dagger}A)=\sum_{\mu,\nu}\lvert A_{\mu\nu}\rvert^2$.</p>
+<p><strong>Proposition (the Hilbert–Schmidt form is positive definite).</strong> $\langle\!\langle A,A\rangle\!\rangle=\sum_{\mu,\nu}\lvert A_{\mu\nu}\rvert^2\geq0$, with equality only for $A=0$.</p>
+<p><em>Proof.</em> The trace of $A^{\dagger}A$ is the sum of the squared moduli of the entries.</p>
+<h2 id="the-classes-of-operators">The Classes of Operators</h2>
+<p><strong>The Hermitian, skew-Hermitian, unitary, normal and positive operators are the five classes selected by the adjoint; each has a real dimension, and each is read from its spectrum.</strong></p>
+<p><strong>Definition.</strong> An operator $A$ is
+$$
+\begin{array}{ll}
+\textbf{Hermitian} &amp; A^{\dagger}=A,\\
+\textbf{skew-Hermitian} &amp; A^{\dagger}=-A,\\
+\textbf{unitary} &amp; A^{\dagger}A=AA^{\dagger}=I,\\
+\textbf{normal} &amp; A^{\dagger}A=AA^{\dagger},\\
+\textbf{positive} &amp; A^{\dagger}=A\text{ and }H(AQ,Q)\geq0\text{ for all }Q.
+\end{array}
+$$</p>
+<p><strong>Proposition (the decompositions).</strong> Every operator splits uniquely as
+$$
+A=\tfrac12(A+A^{\dagger})+\tfrac12(A-A^{\dagger})=H+K,
+$$
+with $H$ Hermitian and $K$ skew-Hermitian. <strong>Every Hermitian form is $A\mapsto H(AQ,R)$ for a unique operator $A$, and $A$ is Hermitian exactly when the form is Hermitian.</strong> The Hermitian operators form a real vector space of real dimension $16$; the skew-Hermitian operators form a real vector space of real dimension $16$.</p>
+<p><em>Proof.</em> The two parts are Hermitian and skew-Hermitian, the sum is $A$, and a map that is both is zero. A Hermitian matrix has real diagonal entries and conjugate-symmetric off-diagonal entries: four real plus six complex parameters, that is $4+12=16$ real dimensions. The skew-Hermitian case is the same by multiplication by $i$.</p>
+<p><strong>Proposition (the unitary group).</strong> The unitary operators form the group
+$$
+\mathrm{U}(4)=\{U\in\mathsf{M}_4(\mathbb{C}):U^{\dagger}U=I_4\},
+$$
+of real dimension $16$; it is compact and connected, acting isometrically on $(\mathbb{C}^4,H)$ and preserving the norm. The special unitary group $\mathrm{SU}(4)=\{U\in\mathrm{U}(4):\det U=1\}$ has real dimension $15$.</p>
+<p><em>Proof.</em> The condition $U^{\dagger}U=I$ is the condition of preserving $H$, and the group structure follows from $(UV)^{\dagger}=V^{\dagger}U^{\dagger}$. The dimension is $16$ and the compactness is boundedness in $\mathsf{M}_4(\mathbb{C})$; connectedness and the centre are in <em>The Sesquilinear Forms on $\mathbb{C}^4$</em>. The determinant has modulus one on $\mathrm{U}(4)$, so $\det U=1$ is one real equation and the dimension drops by one.</p>
+<p><strong>Proposition (positive operators).</strong> A positive operator is Hermitian with all eigenvalues nonnegative. Every positive operator $P$ has a unique positive square root $P^{1/2}$, and every positive operator is the square $A^{\dagger}A$ of some operator $A$.</p>
+<p><em>Proof.</em> The existence and uniqueness of the positive square root follow from the spectral theorem below: diagonalise $P=U\operatorname{diag}(\lambda_\mu)U^{\dagger}$ with $\lambda_\mu\geq0$ and set $P^{1/2}=U\operatorname{diag}(\lambda_\mu^{1/2})U^{\dagger}$; the root is unique because a positive operator cannot have a negative or non-diagonal normal form. The square $A^{\dagger}A$ is positive, and conversely $P=(P^{1/2})^{\dagger}P^{1/2}$.</p>
+<h2 id="the-spectral-theorem">The Spectral Theorem</h2>
+<p><strong>The Schur form puts every operator in upper triangular form in an orthonormal basis; a normal upper triangular operator is diagonal, and the spectral theorem follows.</strong></p>
+<p><strong>Theorem (the Schur form).</strong> Every $A\in\mathsf{M}_4(\mathbb{C})$ admits a unitary $U$ such that
+$$
+U^{\dagger}AU=T
+$$
+is upper triangular.</p>
+<p><em>Proof.</em> Induction on the dimension. The characteristic polynomial has a root $\lambda$, so there is a unit eigenvector $v_1$ with $Av_1=\lambda v_1$. Extend $v_1$ to an orthonormal basis $v_1,\dots,v_4$ of $V$ (Gram–Schmidt). In this basis the matrix of $A$ is block upper triangular with the $1\times1$ block $\lambda$ and a $3\times3$ block $A_1$ acting on the orthogonal complement of $v_1$: the first column is $(\lambda,0,0,0)^{\mathsf T}$. By induction $A_1=U_1T_1U_1^{\dagger}$ with $U_1$ unitary and $T_1$ upper triangular of size three. Extending $U_1$ by the vector $v_1$ gives a unitary $U$ with $U^{\dagger}AU$ upper triangular.</p>
+<p><strong>Lemma (normal triangular implies diagonal).</strong> If $T$ is upper triangular and normal, $T^{\dagger}T=TT^{\dagger}$, then $T$ is diagonal.</p>
+<p><em>Proof.</em> Compare the diagonal entries of $T^{\dagger}T$ and $TT^{\dagger}$. The $(1,1)$ entry of $T^{\dagger}T$ is $\sum_{\nu}\lvert T_{1\nu}\rvert^2$ and that of $TT^{\dagger}$ is $\lvert T_{11}\rvert^2$; equality gives $T_{1\nu}=0$ for $\nu&gt;1$. Inductively, if the first $k-1$ rows are diagonal, the $(k,k)$ entries give $\sum_{\nu\geq k}\lvert T_{k\nu}\rvert^2=\lvert T_{kk}\rvert^2$, hence $T_{k\nu}=0$ for $\nu&gt;k$. Thus every off-diagonal entry vanishes.</p>
+<p><strong>Theorem (the spectral theorem for normal operators).</strong> Let $A\in\mathsf{M}_4(\mathbb{C})$ be normal. There is a unitary $U$ and a diagonal $D$ such that
+$$
+A=UDU^{\dagger};
+$$
+equivalently, $V$ has an orthonormal basis of eigenvectors of $A$. The diagonal entries $\lambda_\mu$ are the eigenvalues, and $D$ is unique up to their order.</p>
+<p><em>Proof.</em> By Schur, $A=UTU^{\dagger}$ with $U$ unitary and $T$ upper triangular. Normality is invariant under unitary conjugation: $T^{\dagger}T=U^{\dagger}A^{\dagger}UU^{\dagger}AU=U^{\dagger}A^{\dagger}AU=U^{\dagger}AA^{\dagger}U=TT^{\dagger}$. By the lemma $T$ is diagonal, $T=D$. The columns of $U$ are eigenvectors: $Au_\mu=\lambda_\mu u_\mu$. The diagonal entries are the eigenvalues by the characteristic polynomial, and their order is the order of the columns.</p>
+<p><strong>Corollary (the four spectra).</strong> In the spectral theorem:
+- if $A$ is Hermitian, the eigenvalues $\lambda_\mu$ are real;
+- if $A$ is skew-Hermitian, they are purely imaginary;
+- if $A$ is unitary, they have modulus one;
+- if $A$ is positive, they are nonnegative.</p>
+<p><em>Proof.</em> In the diagonal form $D$, the conditions read $D=D^{\dagger}$, $D=-D^{\dagger}$, $D^{\dagger}D=I$ and $D=D^{\dagger}$ with entries $\geq0$, that is $\lambda_\mu=\bar\lambda_\mu$, $\lambda_\mu=-\bar\lambda_\mu$, $\lvert\lambda_\mu\rvert=1$ and $\lambda_\mu\in[0,\infty)$.</p>
+<p><strong>Remark (the spectral projections).</strong> For a normal $A$ with distinct eigenvalues $\alpha_1,\dots,\alpha_r$ and eigenspaces $E_j$, let $P_j$ be the orthogonal projection onto $E_j$. Then
+$$
+A=\sum_{\mu=1}^4\lambda_\mu\,u_\mu u_\mu^{\dagger}=\sum_{j=1}^r\alpha_jP_j,
+\qquad P_jP_k=\delta_{jk}P_j,\quad P_j^{\dagger}=P_j,\quad \sum_jP_j=I.
+$$
+<strong>The operator is a linear combination of pairwise orthogonal projections with the eigenvalues as coefficients</strong>; two normal operators commute exactly when their projections commute.</p>
+<h2 id="orthogonal-projections-and-subspaces">Orthogonal Projections and Subspaces</h2>
+<p><strong>The orthogonal projections are the Hermitian idempotents; they correspond to the complex subspaces, and their ranks are the dimensions.</strong></p>
+<p><strong>Definition.</strong> An operator $P$ is an <strong>orthogonal projection</strong> when
+$$
+P^2=P,\qquad P^{\dagger}=P.
+$$
+The <strong>range</strong> of $P$ is $\operatorname{im}P$, and its <strong>rank</strong> is $\operatorname{tr}P$.</p>
+<p><strong>Theorem (the correspondence with subspaces).</strong> For every complex subspace $W\subset\mathbb{C}^4$ there is a unique orthogonal projection $P_W$ with range $W$, and every orthogonal projection is $P_W$ for a unique $W$. In an orthonormal basis adapted to $W\oplus W^{\perp}$, the matrix of $P_W$ is $\operatorname{diag}(1,\dots,1,0,\dots,0)$ with $\dim W$ ones. The map $W\mapsto P_W$ is a bijection between the complex subspaces and the orthogonal projections.</p>
+<p><em>Proof.</em> Define $P_W$ by $P_W(w+w')=w$ for $w\in W$, $w'\in W^{\perp}$. The map is linear, idempotent, has range $W$ and kernel $W^{\perp}$, and is Hermitian because $H(P_WQ,R)=H(w_Q,w_R)=H(Q,P_WR)$ for $Q=w_Q+w'_Q$ and $R=w_R+w'_R$. It is unique: if $P$ is an orthogonal projection with range $W$, then $P$ fixes $W$ and its kernel is $W^{\perp}$ (for $Q\in W^{\perp}$ and $R\in W$, $H(Q,R)=H(PQ,R)=H(Q,PR)=0$), so $P=P_W$. The matrix in an adapted orthonormal basis is diagonal with ones on $W$.</p>
+<p><strong>Corollary (the rank of a projection).</strong> An orthogonal projection has $\operatorname{tr}P=\dim\operatorname{im}P\in\{0,1,2,3,4\}$, and $P^{\perp}=I-P$ is the orthogonal projection onto $W^{\perp}$, of rank $4-\dim W$.</p>
+<p><em>Proof.</em> In the adapted basis $P$ is diagonal with $\dim W$ ones, so the trace is the dimension; $I-P$ is Hermitian, idempotent and has range $W^{\perp}$.</p>
+<p><strong>Remark (projections and flags).</strong> A complete flag $0\subset L_1\subset L_2\subset L_3\subset\mathbb{C}^4$ is the same thing as a chain of orthogonal projections
+$$
+0=P_0\leq P_1\leq P_2\leq P_3\leq P_4=I,
+$$
+with $\operatorname{rank}P_k=k$, where $P_k=P_{L_k}$ and the inclusions mean $P_kP_l=P_k$ for $k\leq l$. The differences $P_k-P_{k-1}$ are rank-one orthogonal projections onto the successive one-dimensional quotients in an orthonormal basis. The subspaces and the flags are <em>The Subspaces of $\mathbb{C}^4$</em>.</p>
+<h2 id="the-decomposition-of-an-operator">The Decomposition of an Operator</h2>
+<p><strong>Every operator is the sum of a Hermitian and a skew-Hermitian part; the Hermitian part is the real part and the skew-Hermitian part is the imaginary part.</strong></p>
+<p><strong>Theorem (the two parts).</strong> Every $A\in\operatorname{End}_{\mathbb{C}}(\mathbb{C}^4)$ is uniquely
+$$
+A=H+iK,\qquad H=\tfrac12(A+A^{\dagger}),\quad K=\tfrac1{2i}(A-A^{\dagger}),
+$$
+with $H$ and $K$ Hermitian. The two parts are orthogonal for the real part of the Hilbert–Schmidt form.</p>
+<p><em>Proof.</em> $H$ and $K$ are Hermitian because $(A^{\dagger})^{\dagger}=A$; $H+iK=\tfrac12(A+A^{\dagger})+\tfrac12(A-A^{\dagger})=A$; uniqueness follows because if $A$ is both Hermitian and skew-Hermitian it is zero. For the orthogonality, $\langle\!\langle H,iK\rangle\!\rangle=\operatorname{tr}((iK)^{\dagger}H)=-i\operatorname{tr}(KH)$, and $\operatorname{tr}(KH)$ is real because $\overline{\operatorname{tr}(KH)}=\operatorname{tr}(K^{\dagger}H^{\dagger})=\operatorname{tr}(KH)$ using cyclicity of the trace. Hence $\langle\!\langle H,iK\rangle\!\rangle$ is purely imaginary and its real part vanishes; the Hermitian and skew-Hermitian spaces are orthogonal for the real part of the Hilbert–Schmidt form. The real dimension of the space is $16+16=32$, that of $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^4)$.</p>
+<p><strong>Remark (the real and imaginary parts of the matrix).</strong> In the complex basis, $H=\tfrac12(A+\bar A^{\mathsf T})$ and $iK=\tfrac12(A-\bar A^{\mathsf T})$. <strong>The decomposition is the operator version of the splitting of a complex matrix into its Hermitian and skew-Hermitian parts</strong>; it is the same decomposition as the splitting of a complex number into real and imaginary parts, at the level of matrices.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The standard Hermitian form $H(Q,R)=\sum_\mu Q_\mu\bar R_\mu$ is positive definite and defines the adjoint $A^{\dagger}$ through $H(AQ,R)=H(Q,A^{\dagger}R)$; in coordinates $A^{\dagger}=\bar A^{\mathsf T}$.</li>
+<li>$(A+B)^{\dagger}=A^{\dagger}+B^{\dagger}$, $(\lambda A)^{\dagger}=\bar\lambda A^{\dagger}$, $(AB)^{\dagger}=B^{\dagger}A^{\dagger}$, $A^{\dagger\dagger}=A$; the Hilbert–Schmidt form is positive definite.</li>
+<li>The Hermitian and skew-Hermitian operators form real spaces of dimension $16$ each; every operator splits uniquely as $H+K$.</li>
+<li>The unitary group $\mathrm{U}(4)$ has real dimension $16$, is compact and connected, and $\mathrm{SU}(4)$ has real dimension $15$.</li>
+<li>Every normal operator is unitarily diagonalisable: $A=UDU^{\dagger}$; Hermitian, skew-Hermitian, unitary and positive operators have real, purely imaginary, unit-modulus and nonnegative spectra respectively.</li>
+<li>The orthogonal projections are the Hermitian idempotents and correspond bijectively to the complex subspaces; a complete flag is a chain of projections.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H(Q,R)=\sum_\mu Q_\mu\bar R_\mu$</td>
+<td>the standard Hermitian form</td>
+</tr>
+<tr>
+<td>$A^{\dagger}=\bar A^{\mathsf T}$</td>
+<td>the adjoint, the conjugate transpose</td>
+</tr>
+<tr>
+<td>$\mathrm{U}(4),\mathrm{SU}(4)$</td>
+<td>the unitary and special unitary groups</td>
+</tr>
+<tr>
+<td>$\langle\!\langle A,B\rangle\!\rangle=\operatorname{tr}(B^{\dagger}A)$</td>
+<td>the Hilbert–Schmidt form</td>
+</tr>
+<tr>
+<td>$P_W$</td>
+<td>the orthogonal projection onto $W$</td>
+</tr>
+<tr>
+<td>$A=UDU^{\dagger}$</td>
+<td>the spectral form of a normal operator</td>
+</tr>
+<tr>
+<td>$A=H+iK$</td>
+<td>the Hermitian–skew-Hermitian decomposition</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em> and <em>Operator and Calculus Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>, for the space and the element.</li>
+<li><a href="the-sesquilinear-forms-on-c4.html">The Sesquilinear Forms on $\mathbb{C}^4$</a>, for the general forms, the inertia and the unitary group.</li>
+<li><a href="the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c4.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</a>, for the standard forms.</li>
+<li><a href="the-endomorphisms-of-c4.html">The Endomorphisms of $\mathbb{C}^4$</a>, for the matrix algebra and the groups.</li>
+<li><a href="the-singular-value-decomposition-of-the-operators-on-c4.html">The Singular Value Decomposition of the Operators on $\mathbb{C}^4$</a>, for the decomposition that uses the spectral theorem for $A^{\dagger}A$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

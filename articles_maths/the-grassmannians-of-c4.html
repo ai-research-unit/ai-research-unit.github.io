@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Grassmannians of $\mathbb{C}^4$ — Biquaternion Universe</title>
+  <meta name="description" content="The Grassmannian is the space of complex -dimensional subspaces of. For these are of complex dimensions and real dimensions.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-grassmannians-of-math0"><strong>The Grassmannians of $\mathbb{C}^4$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The Grassmannian $\operatorname{Gr}(k,4)$ is the space of complex $k$-dimensional subspaces of $\mathbb{C}^4$. For $k=1,2,3$ these are
+$$
+\operatorname{Gr}(1,4)=\mathbb{CP}^3,\qquad
+\operatorname{Gr}(2,4)\ \text{the Klein quadric in }\mathbb{CP}^5,\qquad
+\operatorname{Gr}(3,4)\cong\mathbb{CP}^3,
+$$
+of complex dimensions $3,4,3$ and real dimensions $6,8,6$.</p>
+<p>This article treats the Grassmannians, their Plücker embeddings, their Schubert cells, their Euler characteristics and their real counterparts. The space and the subspaces are <em>The Complex Four-Dimensional Space</em> and <em>The Subspaces of $\mathbb{C}^4$</em>; the projective space is <em>The Complex Projective Space $\mathbb{CP}^3$</em> and <em>The Compactifications of $\mathbb{C}^4$</em>; the Klein quadric is <em>The Exterior Square, the Splitting and the Klein Quadric of $\mathbb{C}^4$</em>; the general theory is <em>Grassmannians and Stiefel Manifolds</em> and <em>Projective Geometry</em>.</p>
+<p><strong>The Grassmannians of $\mathbb{C}^4$ are the three homogeneous spaces of $\mathrm{GL}_4(\mathbb{C})$ of dimensions $3,4,3$.</strong> Their Euler characteristics are the binomial coefficients $\binom{4}{k}=4,6,4$; the middle one, $\operatorname{Gr}(2,4)$, is the Klein quadric and is self-dual under the duality $W\mapsto W^{\perp}$.</p>
+<h2 id="the-three-complex-grassmannians">The Three Complex Grassmannians</h2>
+<p><strong>$\operatorname{Gr}(k,4)$ has complex dimension $k(4-k)$, real dimension $2k(4-k)$, and is the quotient $\mathrm{U}(4)/(\mathrm{U}(k)\times\mathrm{U}(4-k))$.</strong></p>
+<p><strong>Definition.</strong> For $0\le k\le4$, the <strong>complex Grassmannian</strong> is
+$$
+\operatorname{Gr}(k,4)=\{W\subset\mathbb{C}^4:W\text{ a complex linear subspace of dimension }k\}.
+$$</p>
+<p><strong>Proposition (dimensions and homogeneity).</strong> $\operatorname{Gr}(k,4)$ is a compact complex manifold of complex dimension $k(4-k)$ and real dimension $2k(4-k)$, and
+$$
+\operatorname{Gr}(k,4)\cong\mathrm{U}(4)/(\mathrm{U}(k)\times\mathrm{U}(4-k))
+\cong \mathrm{GL}_4(\mathbb{C})/P_k,
+$$
+where $P_k$ is the parabolic subgroup preserving a fixed $k$-plane.</p>
+<p><em>Proof.</em> A $k$-plane is determined by an orthonormal $k$-frame up to a unitary change of basis, so $\mathrm{U}(4)$ acts transitively with stabiliser $\mathrm{U}(k)\times\mathrm{U}(4-k)$. The complex dimension is the dimension of the space of $k\times(4-k)$ matrices in a chart, namely $k(4-k)$. The group $\mathrm{GL}_4(\mathbb{C})$ acts transitively with stabiliser the block upper triangular parabolic $P_k$.</p>
+<p><strong>Proposition (the values).</strong> The three nontrivial Grassmannians are
+$$
+\begin{array}{c|c|c|c}
+k &amp; \operatorname{Gr}(k,4) &amp; \dim_{\mathbb{C}} &amp; \dim_{\mathbb{R}}\\ \hline
+1 &amp; \mathbb{CP}^3 &amp; 3 &amp; 6\\
+2 &amp; \operatorname{Gr}(2,4) &amp; 4 &amp; 8\\
+3 &amp; \mathbb{CP}^3 &amp; 3 &amp; 6
+\end{array}
+$$
+with $\operatorname{Gr}(3,4)$ identified with $\operatorname{Gr}(1,4)$ by the orthogonal complement $W\mapsto W^{\perp}$ with respect to the standard Hermitian form.</p>
+<p><em>Proof.</em> The dimensions are $k(4-k)$ for $k=1,2,3$, giving $3,4,3$. The complement $W\mapsto W^{\perp}$ is a diffeomorphism $\operatorname{Gr}(3,4)\to\operatorname{Gr}(1,4)$ because the standard Hermitian form is positive definite.</p>
+<p><strong>Remark (the symmetry).</strong> The duality $W\mapsto W^{\perp}$ exchanges $\operatorname{Gr}(1,4)$ and $\operatorname{Gr}(3,4)$ and preserves $\operatorname{Gr}(2,4)$; on $\operatorname{Gr}(2,4)$ it is the Hodge star on $\Lambda^2\mathbb{C}^4$ from <em>The Exterior Square, the Splitting and the Klein Quadric of $\mathbb{C}^4$</em>.</p>
+<h2 id="the-plucker-embeddings">The Plücker Embeddings</h2>
+<p><strong>$\operatorname{Gr}(k,4)$ embeds in $\mathbb{P}(\Lambda^k\mathbb{C}^4)$; for $k=1$ this is the identity on $\mathbb{CP}^3$, for $k=2$ it is the Klein quadric in $\mathbb{CP}^5$, and for $k=3$ it is dual to $k=1$.</strong></p>
+<p><strong>Theorem (the Plücker map).</strong> The map
+$$
+\operatorname{Gr}(k,4)\longrightarrow\mathbb{P}(\Lambda^k\mathbb{C}^4),\qquad
+W=\langle w_1,\dots,w_k\rangle\longmapsto[w_1\wedge\cdots\wedge w_k],
+$$
+is well defined and injective; its image is the closed subvariety cut out by the Plücker relations. It is an embedding.</p>
+<p><em>Proof.</em> Changing the basis of $W$ multiplies the wedge by $\det g\neq0$, so the projective class depends only on $W$; if $w_1\wedge\cdots\wedge w_k$ and $w'_1\wedge\cdots\wedge w'_k$ are proportional, the two spans coincide. The Plücker relations are the quadratic equations expressing the decomposability of a $k$-vector; the map is continuous and injective from a compact space to a Hausdorff space, hence an embedding.</p>
+<p><strong>Corollary (the dimensions of the ambient spaces).</strong> For $k=1,2,3$ the ambient projective spaces have dimensions
+$$
+\binom{4}{1}-1=3,\qquad \binom{4}{2}-1=5,\qquad \binom{4}{3}-1=3.
+$$
+Thus $\operatorname{Gr}(1,4)=\mathbb{CP}^3$ and $\operatorname{Gr}(3,4)=\mathbb{CP}^3$ fill their ambient spaces, while $\operatorname{Gr}(2,4)$ is a quadric hypersurface in $\mathbb{CP}^5$.</p>
+<p><strong>Theorem (the middle Grassmannian is the Klein quadric).</strong> Under the identification $\Lambda^2\mathbb{C}^4\cong\mathbb{C}^6$, the Plücker image of $\operatorname{Gr}(2,4)$ is the Klein quadric
+$$
+\mathcal{K}=\{[w]\in\mathbb{CP}^5:\operatorname{Pf}(w)=0\},
+$$
+a smooth quadric of complex dimension $4$. The two families of maximal isotropic $2$-planes of the quadratic form on $\mathbb{C}^6$ give the two rulings of $\mathcal{K}$.</p>
+<p><em>Proof.</em> A decomposable $w=u\wedge v$ satisfies $w\wedge w=0$, equivalently $\operatorname{Pf}(w)=0$, and conversely every nonzero decomposable $2$-vector is of this form. The Plücker relation for $\Lambda^2$ is the single Pfaffian equation. The smoothness and the rulings are computed in <em>The Exterior Square, the Splitting and the Klein Quadric of $\mathbb{C}^4$</em>.</p>
+<p><strong>Remark (the two projective lines).</strong> Under $\operatorname{Gr}(2,4)\cong\mathcal{K}$, a $2$-plane in $\mathbb{C}^4$ is a point of the Klein quadric, and a line in $\operatorname{Gr}(2,4)$ corresponds to a pencil of $2$-planes in a fixed $3$-space or containing a fixed line. <strong>The two families of lines on $\mathcal{K}$ correspond to the two types of pencils of planes.</strong></p>
+<h2 id="schubert-cells-and-the-euler-characteristic">Schubert Cells and the Euler Characteristic</h2>
+<p><strong>The Grassmannian has a cell decomposition with cells indexed by partitions inside a $k\times(4-k)$ rectangle; the number of cells is $\binom{4}{k}$, which is also its Euler characteristic.</strong></p>
+<p><strong>Definition.</strong> Fix a complete flag $0=F_0\subset F_1\subset F_2\subset F_3\subset F_4=\mathbb{C}^4$. For a partition $\lambda=(\lambda_1\ge\dots\ge\lambda_k\ge0)$ with $\lambda_1\le4-k$, the <strong>Schubert cell</strong> is
+$$
+C_\lambda=\{W\in\operatorname{Gr}(k,4):\dim(W\cap F_{4-k+i-\lambda_i})=i\ \text{for }1\le i\le k\}.
+$$</p>
+<p><strong>Theorem (the cell decomposition).</strong> The Schubert cells $C_\lambda$ are disjoint, cover $\operatorname{Gr}(k,4)$, and $C_\lambda\cong\mathbb{C}^{\lvert\lambda\rvert}$, where $\lvert\lambda\rvert=\sum_i\lambda_i$. The number of cells is
+$$
+\sum_{\lambda\subset k\times(4-k)}1=\binom{4}{k}.
+$$</p>
+<p><em>Proof.</em> In a chart adapted to the flag, a generic $k$-plane is the graph of a $k\times(4-k)$ matrix; the rank conditions defining $C_\lambda$ are that certain minors vanish while others do not, leaving $\lvert\lambda\rvert$ free entries. The partitions in the rectangle count the cells; the count is the binomial coefficient.</p>
+<p><strong>Corollary (homology and Euler characteristic).</strong> The Grassmannian has only even-dimensional cells, so
+$$
+H_{2j}(\operatorname{Gr}(k,4);\mathbb{Z})\cong\mathbb{Z}^{b_{2j}},\qquad H_{\text{odd}}=0,
+$$
+with Poincaré polynomial obtained from the Gaussian binomial coefficient by replacing $q$ with $q^2$ (the complex cell dimension is $\lvert\lambda\rvert$, the real dimension $2\lvert\lambda\rvert$), and
+$$
+\chi(\operatorname{Gr}(k,4))=\binom{4}{k}.
+$$
+Thus $\chi(\mathbb{CP}^3)=4$, $\chi(\operatorname{Gr}(2,4))=6$, $\chi(\mathbb{CP}^3)=4$.</p>
+<p><em>Proof.</em> The cells are even-dimensional, so the cellular boundary maps vanish and the cellular chain complex has zero differential; the number of $2j$-cells gives the Betti numbers. The total number of cells is the Euler characteristic.</p>
+<p><strong>Remark (the Poincaré polynomial).</strong> The Poincaré polynomials are
+$$
+P(\operatorname{Gr}(1,4);q)=1+q^2+q^4+q^6,\qquad
+P(\operatorname{Gr}(2,4);q)=1+q^2+2q^4+q^6+q^8,
+$$
+with $\operatorname{Gr}(3,4)$ dual to $\operatorname{Gr}(1,4)$. <strong>The middle Grassmannian has $H_4=\mathbb{Z}^2$; the two classes may be represented by the lines contained in a fixed projective plane in $\mathbb{CP}^3$ and by the lines through a fixed point of $\mathbb{CP}^3$.</strong></p>
+<h2 id="the-real-grassmannians">The Real Grassmannians</h2>
+<p><strong>The real Grassmannians $\operatorname{Gr}(k,\mathbb{R}^8)$ have real dimension $k(8-k)$; their mod-$2$ cohomology is described by the same Schubert cells without the cell dimensions being even.</strong></p>
+<p><strong>Proposition (the real dimensions).</strong> For $k=1,2,3,4$, $\dim_{\mathbb{R}}\operatorname{Gr}(k,\mathbb{R}^8)=k(8-k)$, giving $7,12,15,16$. In particular $\operatorname{Gr}(1,\mathbb{R}^8)=\mathbb{RP}^7$.</p>
+<p><em>Proof.</em> A real $k$-plane in $\mathbb{R}^8$ has dimension $k(8-k)$ as a manifold; for $k=1$ it is the space of real lines, which is the real projective space $\mathbb{RP}^7$.</p>
+<p><strong>Remark (the mod-$2$ Schubert calculus).</strong> Over $\mathbb{R}$, the Schubert cells are indexed by partitions in the $k\times(8-k)$ rectangle and their dimensions are the same integer $\lvert\lambda\rvert$, but the complex structure is absent. The mod-$2$ cohomology has a basis of Schubert classes and the Stiefel–Whitney classes of the tautological bundle are the Schubert classes of the first row; see <em>Grassmannians and Stiefel Manifolds</em>.</p>
+<p><strong>Remark (the real forms of the complex Grassmannians).</strong> The complex Grassmannians of $\mathbb{C}^4$ have real points $\operatorname{Gr}(k,\mathbb{R}^4)$ and other real forms; <strong>the real Grassmannians are not the realification of the complex ones</strong>. The realification of $\operatorname{Gr}(k,4)$ is a complex manifold of twice the real dimension and is not a real Grassmannian.</p>
+<h2 id="the-unitary-and-general-linear-actions">The Unitary and General Linear Actions</h2>
+<p><strong>$\mathrm{U}(4)$ and $\mathrm{GL}_4(\mathbb{C})$ act transitively on each Grassmannian; the compact group alone already acts transitively, and the invariant Kähler forms are the restrictions of the Fubini–Study forms of the Plücker embeddings.</strong></p>
+<p><strong>Proposition (the actions).</strong> $\mathrm{U}(4)$ acts transitively on $\operatorname{Gr}(k,4)$ with stabiliser $\mathrm{U}(k)\times\mathrm{U}(4-k)$; $\mathrm{GL}_4(\mathbb{C})$ acts transitively with stabiliser the parabolic $P_k$. The centre acts trivially on the Grassmannian, so the effective groups are $\mathrm{PU}(4)$ and $\mathrm{PGL}_4(\mathbb{C})$.</p>
+<p><em>Proof.</em> A unitary matrix sends any orthonormal $k$-frame to any other, and a general linear matrix sends any $k$-plane to any other; the stabiliser is the subgroup preserving a fixed plane, which is block diagonal in the unitary case and block upper triangular in the general case. Scalars act trivially on subspaces.</p>
+<p><strong>Remark (the Plücker and Fubini–Study forms).</strong> Pulling back the Fubini–Study symplectic form from $\mathbb{P}(\Lambda^k\mathbb{C}^4)$ gives a Kähler form on $\operatorname{Gr}(k,4)$ called the <strong>Plücker form</strong>; its cohomology class is the generator of $H^2(\operatorname{Gr}(k,4);\mathbb{Z})$ in the cases where this group is $\mathbb{Z}$. For $k=1$ it is the Fubini–Study form of $\mathbb{CP}^3$; for $k=2$ it is the restriction of the Fubini–Study form of $\mathbb{CP}^5$ to the Klein quadric. <strong>The Plücker form is invariant under $\mathrm{U}(4)$ and is the Kähler form of the Grassmannian as a symmetric space.</strong></p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\operatorname{Gr}(k,4)$ has complex dimension $k(4-k)$ and real dimension $2k(4-k)$: dimensions $3,4,3$ for $k=1,2,3$.</li>
+<li>$\operatorname{Gr}(1,4)\cong\operatorname{Gr}(3,4)\cong\mathbb{CP}^3$; $\operatorname{Gr}(2,4)$ is the Klein quadric in $\mathbb{CP}^5$, of complex dimension $4$.</li>
+<li>The Plücker map embeds $\operatorname{Gr}(k,4)$ in $\mathbb{P}(\Lambda^k\mathbb{C}^4)$; for $k=1,3$ it is an isomorphism onto $\mathbb{CP}^3$, for $k=2$ it is the quadric $\operatorname{Pf}=0$.</li>
+<li>The Schubert cells are indexed by partitions in a $k\times(4-k)$ rectangle; there are $\binom{4}{k}$ of them, all even-dimensional, and $\chi(\operatorname{Gr}(k,4))=\binom{4}{k}$.</li>
+<li>The real Grassmannians $\operatorname{Gr}(k,\mathbb{R}^8)$ have dimensions $7,12,15,16$ for $k=1,2,3,4$.</li>
+<li>$\mathrm{U}(4)$ acts transitively with stabiliser $\mathrm{U}(k)\times\mathrm{U}(4-k)$; $\mathrm{GL}_4(\mathbb{C})$ with parabolic stabiliser; the Plücker form is the invariant Kähler form.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\operatorname{Gr}(k,4)$</td>
+<td>the complex Grassmannian of $k$-planes in $\mathbb{C}^4$</td>
+</tr>
+<tr>
+<td>$\operatorname{Gr}(k,\mathbb{R}^8)$</td>
+<td>the real Grassmannian of $k$-planes in $\mathbb{R}^8$</td>
+</tr>
+<tr>
+<td>$C_\lambda$</td>
+<td>the Schubert cell of partition $\lambda$</td>
+</tr>
+<tr>
+<td>$\mathcal{K}$</td>
+<td>the Klein quadric $\operatorname{Gr}(2,4)\subset\mathbb{CP}^5$</td>
+</tr>
+<tr>
+<td>$P_k$</td>
+<td>the parabolic stabiliser of a $k$-plane in $\mathrm{GL}_4(\mathbb{C})$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em> and <em>Operator and Calculus Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>, for the space.</li>
+<li><a href="the-subspaces-of-c4.html">The Subspaces of $\mathbb{C}^4$</a>, for the subspaces.</li>
+<li><a href="the-complex-projective-space-cp3.html">The Complex Projective Space $\mathbb{CP}^3$</a>, for $\operatorname{Gr}(1,4)$.</li>
+<li><a href="the-exterior-square-the-splitting-and-the-klein-quadric-of-c4.html">The Exterior Square, the Splitting and the Klein Quadric of $\mathbb{C}^4$</a>, for $\operatorname{Gr}(2,4)$.</li>
+<li><a href="grassmannians-and-stiefel-manifolds.html">Grassmannians and Stiefel Manifolds</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

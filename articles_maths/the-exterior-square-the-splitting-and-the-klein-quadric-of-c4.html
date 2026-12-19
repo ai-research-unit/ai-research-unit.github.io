@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Exterior Square, the Splitting and the Klein Quadric of $\mathbb{C}^4$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the exterior square of the complex four-dimensional space: its dimension, the decomposable elements, the Plücker relation, the Klein…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-exterior-square-the-splitting-and-the-klein-quadric-of-math0"><strong>The Exterior Square, the Splitting and the Klein Quadric of $\mathbb{C}^4$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the exterior square $\Lambda^2\mathbb{C}^4$ of the complex four-dimensional space: its dimension, the decomposable elements, the Plücker relation, the Klein quadric and the Grassmannian $\operatorname{Gr}(2,4)$, the Hodge star and the $3+3$ splitting, the Pfaffian, and the isomorphism $\mathfrak{so}_4(\mathbb{C})\cong\mathfrak{sl}_2(\mathbb{C})\oplus\mathfrak{sl}_2(\mathbb{C})$.</p>
+<p>The space and the element are <em>The Complex Four-Dimensional Space</em>; the alternating forms are the dual space $\Lambda^2(\mathbb{C}^4)^{*}$ of <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</em>; the subspaces and the Grassmannians are <em>The Subspaces of $\mathbb{C}^4$</em>; the tensor square and its decomposition are <em>The Tensor Square of $\mathbb{C}^4$</em>. The general theory of exterior powers is <em>The Exterior Algebra</em>; the general Grassmannian theory is <em>Grassmannians and Stiefel Manifolds</em>.</p>
+<p><strong>The point of the article is that the exterior square has dimension $6$, and its projective space is the projective space of the Klein quadric.</strong> The decomposable elements form the Grassmannian $\operatorname{Gr}(2,4)$, a smooth four-dimensional quadric in $\mathbb{P}^5$; the Hodge star splits the six-dimensional space into two three-dimensional halves, and the Pfaffian is the quadratic form whose zero set is the Grassmannian.</p>
+<h2 id="the-exterior-square">The Exterior Square</h2>
+<p><strong>The exterior square has complex dimension $6$, with basis the six wedges $e_\mu\wedge e_\nu$; a decomposable element is a wedge of two vectors, and an element is decomposable exactly when its square vanishes.</strong></p>
+<p><strong>Definition.</strong> The <strong>exterior square</strong> of $V=\mathbb{C}^4$ is the quotient of $V\otimes V$ by the relation $v\otimes v=0$; it is written $\Lambda^2V$, with the class of $u\otimes v$ written $u\wedge v$. It has the basis
+$$
+e_t\wedge e_x,\ e_t\wedge e_y,\ e_t\wedge e_z,\ e_x\wedge e_y,\ e_x\wedge e_z,\ e_y\wedge e_z,
+$$
+hence complex dimension $\binom{4}{2}=6$ and real dimension $12$.</p>
+<p><em>Proof.</em> The tensor square has the basis $e_\mu\otimes e_\nu$ of dimension $16$; the subspace generated by the symmetric tensors $v\otimes v$ and the relation $u\wedge v=-v\wedge u$ kills the six diagonal terms and the symmetry, leaving the $\binom{4}{2}=6$ alternating pairs. The dimension formula is $\dim\Lambda^2V=\binom{n}{2}$.</p>
+<p><strong>Definition.</strong> An element $w\in\Lambda^2V$ is <strong>decomposable</strong> when $w=u\wedge v$ for two vectors $u,v$; it is <strong>of rank $2$</strong> when it is nonzero and decomposable, and <strong>of rank $4$</strong> when it is not decomposable.</p>
+<p><strong>Proposition (the coordinates and the Plücker relation).</strong> Write
+$$
+w=\sum_{\mu&lt;\nu}w_{\mu\nu}\,e_\mu\wedge e_\nu.
+$$
+Then $w$ is decomposable exactly when
+$$
+w\wedge w=0,
+$$
+where $w\wedge w=2\bigl(w_{tx}w_{yz}-w_{ty}w_{xz}+w_{tz}w_{xy}\bigr)\,e_t\wedge e_x\wedge e_y\wedge e_z$. Equivalently, $w$ is decomposable exactly when
+$$
+w_{tx}w_{yz}-w_{ty}w_{xz}+w_{tz}w_{xy}=0.
+$$</p>
+<p><em>Proof.</em> If $w=u\wedge v$, then $w\wedge w=u\wedge v\wedge u\wedge v=0$ because every factor repeats. Conversely, in a basis a decomposable 2-vector has the six coordinates $w_{\mu\nu}=u_\mu v_\nu-u_\nu v_\mu$, the $2\times2$ minors of the $2\times4$ matrix with rows $u,v$, and they satisfy the Plücker relation $w_{tx}w_{yz}-w_{ty}w_{xz}+w_{tz}w_{xy}=0$; conversely, if the relation holds and $w\neq0$, choose a pair with $w_{\mu\nu}\neq0$, solve for $u,v$, and check that the remaining coordinates are forced by the relation. The expansion of $w\wedge w$ is the same computation as for the alternating forms, with the signs of the basis ordering.</p>
+<p><strong>Definition.</strong> The <strong>Pfaffian</strong> of $w\in\Lambda^2V$ is
+$$
+\operatorname{Pf}(w)=w_{tx}w_{yz}-w_{ty}w_{xz}+w_{tz}w_{xy},
+$$
+a nondegenerate quadratic form on the six-dimensional space, and $w$ is decomposable exactly when $\operatorname{Pf}(w)=0$.</p>
+<p><strong>Remark (the rank stratification).</strong> The nonzero elements of $\Lambda^2V$ are of rank $2$ (the cone $\operatorname{Pf}=0$, minus the origin) or of rank $4$ (the complement). Over $\mathbb{C}$ a nondegenerate alternating form on $\mathbb{C}^4$ has rank $4$; the rank $2$ elements are the decomposable ones. <strong>The Pfaffian is a quadratic form, not a determinant</strong>: the determinant of the $2\times2$ matrix of $w$ in a symplectic pair of coordinates is the Pfaffian.</p>
+<h2 id="the-klein-quadric-and-the-grassmannian">The Klein Quadric and the Grassmannian</h2>
+<p><strong>The projectivisation of the cone of decomposable elements is the Klein quadric in $\mathbb{P}^5$, a smooth four-dimensional quadric isomorphic to the Grassmannian $\operatorname{Gr}(2,4)$.</strong></p>
+<p><strong>Definition.</strong> The <strong>Klein quadric</strong> is the projective quadric
+$$
+\mathcal{K}=\{[w]\in\mathbb{P}(\Lambda^2V):\operatorname{Pf}(w)=0\}\subset\mathbb{P}^5.
+$$</p>
+<p><strong>Theorem (the Klein correspondence).</strong> The map sending a two-dimensional subspace $W=\operatorname{span}\{u,v\}$ to the class $[u\wedge v]$ is a bijection of the Grassmannian $\operatorname{Gr}(2,4)$ onto the Klein quadric $\mathcal{K}$. The quadric is smooth, of complex dimension $4$, and it is the Grassmannian $\operatorname{Gr}(2,4)$ itself.</p>
+<p><em>Proof.</em> The wedge $u\wedge v$ is determined up to scalar by the plane $W$ and by the choice of basis of $W$: a change of basis multiplies the wedge by the determinant, nonzero. Conversely, a decomposable nonzero $w=u\wedge v$ determines the plane $\operatorname{span}\{u,v\}$: if $u'\wedge v'=\lambda u\wedge v$ with $\lambda\neq0$, then $u',v'$ span the same two-dimensional space because the four vectors have the same two-dimensional span in the exterior square. The map is therefore a bijection onto the decomposable locus, which is the zero set of the nondegenerate quadratic form $\operatorname{Pf}$ in $\mathbb{P}^5$; a nondegenerate quadric is smooth, of dimension $5-1=4$.</p>
+<p><strong>Proposition (the Plücker embedding).</strong> The composition
+$$
+\operatorname{Gr}(2,4)\hookrightarrow\mathbb{P}(\Lambda^2V)\cong\mathbb{P}^5
+$$
+is the <strong>Plücker embedding</strong>, and in coordinates the six Plücker coordinates are the six $2\times2$ minors of a $2\times4$ matrix representing the plane. The Klein quadric has two families of maximal linear subspaces, each a family of projective planes parametrised by a $\mathbb{P}^3$: one family is the set of planes $\mathbb{P}(v\wedge V)$ of decomposable elements with fixed $v$, parametrised by the point $[v]\in\mathbb{P}^3$; the other is the set of planes $\mathbb{P}(\Lambda^2H)$ for a fixed hyperplane $H\subset V$, parametrised by the hyperplanes of $V$.</p>
+<p><em>Proof.</em> Fix a nonzero vector $v\in V$. The subspace $\{v\wedge u:u\in V\}$ has dimension $3$ in $\Lambda^2V$ (the kernel of $u\mapsto v\wedge u$ is $\mathbb{C}v$), consists of decomposable elements, and its projectivisation is a projective plane contained in $\mathcal{K}$. It corresponds to the set of planes of $V$ containing the line $\mathbb{C}v$, that is the lines of $\mathbb{P}^3$ through the point $[v]$ in the Klein correspondence. The second family is obtained from the first by the correlation $V\mapsto V^{*}$ and consists of the planes of decomposable elements whose two-dimensional subspaces lie in a fixed hyperplane. Two distinct fixed $v$'s give distinct planes, because the corresponding sets of lines through different points differ; the parameter space is therefore $\mathbb{P}^3$ in each case.</p>
+<p><strong>Proposition (the Klein correspondence).</strong> The points of $\mathcal{K}$ are the complex lines of $\mathbb{P}^3$; the planes of the first family are the pencils of lines through a point of $\mathbb{P}^3$; the planes of the second family are the lines contained in a plane of $\mathbb{P}^3$.</p>
+<p><strong>Proposition (the incidence recovered).</strong> Two points of $\mathcal{K}$, represented by planes $W_1,W_2\subset V$, are joined by a line contained in $\mathcal{K}$ exactly when the two planes meet in a complex line; the line of the quadric is the pencil of planes containing the line $W_1\cap W_2$.</p>
+<p><em>Proof.</em> If $W_1\cap W_2$ is a line $L=\mathbb{C}v$, then every plane containing $L$ has a decomposable wedge $v\wedge u$, and the wedges with fixed $v$ form a linear subspace of $\Lambda^2V$ of dimension $3$: $\operatorname{span}\{v\wedge e_\mu\}$. Its projectivisation is a projective plane in $\mathbb{P}^5$ contained in $\mathcal{K}$; the unique line of this plane joining the two points is the pencil. Conversely, if two decomposable elements are joined by a line of the quadric, the whole pencil is decomposable, which forces the two planes to share a vector.</p>
+<h2 id="the-hodge-star-and-the-splitting">The Hodge Star and the Splitting</h2>
+<p><strong>The Hodge star defined by the bilinear form and the volume splits the six-dimensional exterior square into the self-dual and anti-self-dual three-dimensional spaces; the Pfaffian has split form on the two halves.</strong></p>
+<p><strong>Definition.</strong> Let $B(Q,R)=\sum_\mu Q_\mu R_\mu$ be the standard bilinear form, with its induced symmetric form on $\Lambda^2V$, and let $\mathrm{vol}=e_t\wedge e_x\wedge e_y\wedge e_z$. The <strong>Hodge star</strong> on $\Lambda^2V$ is the linear map $*:\Lambda^2V\to\Lambda^2V$ defined by
+$$
+\alpha\wedge*\beta=B(\alpha,\beta)\,\mathrm{vol}.
+$$</p>
+<p><strong>Proposition (the star is an involution).</strong> The star satisfies $*^2=\mathrm{id}$, and
+$$
+\Lambda^2V=\Lambda^2_+\oplus\Lambda^2_-,
+\qquad \dim_{\mathbb{C}}\Lambda^2_\pm=3,
+$$
+the <strong>self-dual</strong> and <strong>anti-self-dual</strong> elements.</p>
+<p><em>Proof.</em> In the basis $e_\mu\wedge e_\nu$ the star sends a basis element to its complementary pair with the sign of the permutation, for instance
+$$
+*(e_t\wedge e_x)=e_y\wedge e_z,\qquad *(e_t\wedge e_y)=e_z\wedge e_x,\qquad *(e_t\wedge e_z)=e_x\wedge e_y,
+$$
+and the same formulas with the pairs exchanged. Applying twice returns the original element; the eigenvalues are $\pm1$ and the two eigenspaces have equal dimension $3$ because the six basis elements form three complementary pairs.</p>
+<p><strong>Explicit basics:</strong> the self-dual basis is
+$$
+\omega_1=e_t\wedge e_x+e_y\wedge e_z,\quad
+\omega_2=e_t\wedge e_y+e_z\wedge e_x,\quad
+\omega_3=e_t\wedge e_z+e_x\wedge e_y,
+$$
+and the anti-self-dual basis is
+$$
+\eta_1=e_t\wedge e_x-e_y\wedge e_z,\quad
+\eta_2=e_t\wedge e_y-e_z\wedge e_x,\quad
+\eta_3=e_t\wedge e_z-e_x\wedge e_y.
+$$</p>
+<p><strong>Proposition (the Pfaffian splits).</strong> For $w=w_++w_-$ with $w_\pm\in\Lambda^2_\pm$,
+$$
+\operatorname{Pf}(w)=\operatorname{Pf}(w_+)+\operatorname{Pf}(w_-),
+\qquad
+\operatorname{Pf}(w_+)=\sum_i a_i^2,\quad \operatorname{Pf}(w_-)=-\sum_i b_i^2
+$$
+in the bases $\omega_i,\eta_i$; the two summands are orthogonal for the quadratic form. The Pfaffian is a split quadratic form, of signature $(3,3)$ over the real form spanned by the $\omega_i,\eta_i$ with real coefficients.</p>
+<p><em>Proof.</em> This is the same computation as for the alternating forms: in the coordinates $(w_{tx},w_{ty},w_{tz},w_{xy},w_{xz},w_{yz})$ the Pfaffian is $x_1x_6-x_2x_5+x_3x_4$, which diagonalises to $\sum a_i^2-\sum b_i^2$ in the self-dual and anti-self-dual bases. Orthogonality follows because the star is an $B$-isometry and an involution.</p>
+<p><strong>Theorem (the Pfaffian zero set and the two conics).</strong> The intersection of the Klein quadric $\mathcal{K}$ with each of the projective planes $\mathbb{P}(\Lambda^2_\pm)$ is a smooth conic. The two conics are the two families of maximal $B$-isotropic planes: each point of a conic represents a decomposable self-dual (respectively anti-self-dual) element, that is a maximal $B$-isotropic plane in the corresponding family.</p>
+<p><em>Proof.</em> On $\mathbb{P}(\Lambda^2_+)$, $\operatorname{Pf}$ restricts to the nondegenerate quadratic form $\sum a_i^2$ in three variables, whose zero set in $\mathbb{P}^2$ is a smooth conic; the same on $\Lambda^2_-$. A decomposable $w=u\wedge v$ that is self-dual corresponds to a $B$-isotropic plane: $B(u,u)=B(v,v)=B(u,v)=0$. The self-dual and anti-self-dual isotropic planes are the two families of the quadric of isotropic planes of $B$ computed in <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</em>.</p>
+<h2 id="the-lie-algebra-and-the-splitting">The Lie Algebra and the Splitting</h2>
+<p><strong>The exterior square is the skew-symmetric endomorphisms for $B$; the star splits $\mathfrak{so}_4(\mathbb{C})$ into two copies of $\mathfrak{sl}_2(\mathbb{C})$.</strong></p>
+<p><strong>Theorem (the isomorphism with $\mathfrak{so}_4$).</strong> The bilinear form $B$ gives an isomorphism of vector spaces
+$$
+\Lambda^2V\cong\mathfrak{so}_4(\mathbb{C})=\{K\in\mathsf{M}_4(\mathbb{C}):K^{\mathsf T}B+BK=0\},
+$$
+sending $u\wedge v$ to the skew operator
+$$
+K_{u\wedge v}(Q)=B(v,Q)u-B(u,Q)v,
+$$
+of complex dimension $6$. The bracket of the operators corresponds to the commutator in $\mathfrak{so}_4$, and the decomposable elements correspond to the rank-two skew operators.</p>
+<p><em>Proof.</em> For $K=K_{u\wedge v}$, $B(KQ,R)+B(Q,KR)=0$ by the symmetry of $B$ and the antisymmetry of the wedge; the map is injective because $K_{u\wedge v}=0$ implies $u,v$ dependent, hence $u\wedge v=0$, and the dimensions are both $6$. Since $B$ is nondegenerate it identifies $\Lambda^2V$ with $\Lambda^2V^{*}$ and the alternating bilinear forms with the skew-symmetric matrices, so the correspondence is an isomorphism of Lie algebras for the commutator. The decomposable elements correspond to the rank-two skew operators.</p>
+<p><strong>Theorem (the splitting of the Lie algebra).</strong> The star commutes with the adjoint action of $\mathrm{SO}(4,\mathbb{C})$ and the two eigenspaces $\Lambda^2_\pm$ are ideals of $\mathfrak{so}_4(\mathbb{C})$; the isomorphism $\Lambda^2V\cong\mathfrak{so}_4(\mathbb{C})$ gives
+$$
+\mathfrak{so}_4(\mathbb{C})\cong\mathfrak{sl}_2(\mathbb{C})\oplus\mathfrak{sl}_2(\mathbb{C}),
+$$
+and at the group level
+$$
+\mathrm{Spin}(4,\mathbb{C})\cong\mathrm{SL}_2(\mathbb{C})\times\mathrm{SL}_2(\mathbb{C}),\qquad
+\mathrm{SO}(4,\mathbb{C})\cong(\mathrm{SL}_2(\mathbb{C})\times\mathrm{SL}_2(\mathbb{C}))/\{\pm(I,I)\}.
+$$</p>
+<p><em>Proof.</em> The star is defined by $B$ and the volume form, both invariant under $\mathrm{SO}(4,\mathbb{C})$, so it commutes with the adjoint action and with the bracket: equivariance gives $*[X,Y]=[X,*Y]$ for all $X,Y$, and $*$ is an automorphism of the bracket, $*[X,Y]=[*X,*Y]$. For $X\in\Lambda^2_+$ and $Y\in\Lambda^2_-$, the first identity gives $*[X,Y]=[X,-Y]=-[X,Y]$ and the second gives $*[X,Y]=[X,Y]$; hence $[X,Y]=0$. Thus the two eigenspaces commute. For $X,Y\in\Lambda^2_+$, both identities give $*[X,Y]=[X,Y]$, so $\Lambda^2_+$ is closed; likewise $\Lambda^2_-$. Each is three-dimensional and nonabelian: for the basis $\omega_i$ one computes $[\omega_1,\omega_2]=-2\omega_3$ cyclically, and similarly for the $\eta_i$. A three-dimensional simple Lie algebra is $\mathfrak{sl}_2(\mathbb{C})$, so the two ideals are copies of $\mathfrak{sl}_2(\mathbb{C})$ and $\mathfrak{so}_4(\mathbb{C})$ is their direct sum. Exponentiating the simply connected group gives $\mathrm{Spin}(4,\mathbb{C})\cong\mathrm{SL}_2(\mathbb{C})\times\mathrm{SL}_2(\mathbb{C})$, and $\mathrm{SO}(4,\mathbb{C})$ is the quotient by the kernel $\{\pm(I,I)\}$ of the covering.</p>
+<p><strong>Remark (the compact real form).</strong> On the real space $\mathbb{R}^8$ the compact form is $\mathrm{SO}(4)$, whose double cover is $\mathrm{Spin}(4)\cong\mathrm{SU}(2)\times\mathrm{SU}(2)$; the two factors are the two kinds of self-dual and anti-self-dual rotations. The isomorphisms $\mathfrak{sl}_4\cong\mathfrak{so}_6$ and $\mathfrak{sp}_4\cong\mathfrak{so}_5$ are <em>The Classical Groups of $\mathbb{C}^4$</em>.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\Lambda^2\mathbb{C}^4$ has complex dimension $6$; a nonzero element is decomposable of rank $2$ or non-decomposable of rank $4$; it is decomposable exactly when $\operatorname{Pf}(w)=0$, that is $w\wedge w=0$.</li>
+<li>The projectivisation of the decomposable locus is the Klein quadric $\mathcal{K}\subset\mathbb{P}^5$, a smooth four-dimensional quadric isomorphic to $\operatorname{Gr}(2,4)$ via $W\mapsto[u\wedge v]$; the incidence of the quadric recovers the incidence of planes in $\mathbb{C}^4$.</li>
+<li>The Hodge star defined by $B$ and $\mathrm{vol}$ is an involution splitting $\Lambda^2$ into two three-dimensional spaces, the self-dual and the anti-self-dual; the Pfaffian splits with a positive and a negative part; each projective plane meets $\mathcal{K}$ in a smooth conic.</li>
+<li>$\Lambda^2\mathbb{C}^4\cong\mathfrak{so}_4(\mathbb{C})$, the decomposable elements being the rank-two skew operators; the splitting gives $\mathfrak{so}_4(\mathbb{C})\cong\mathfrak{sl}_2\oplus\mathfrak{sl}_2$ and $\mathrm{Spin}(4,\mathbb{C})\cong\mathrm{SL}_2(\mathbb{C})\times\mathrm{SL}_2(\mathbb{C})$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Lambda^2\mathbb{C}^4$</td>
+<td>the exterior square, complex dimension $6$</td>
+</tr>
+<tr>
+<td>$w=u\wedge v$</td>
+<td>a decomposable $2$-vector</td>
+</tr>
+<tr>
+<td>$\operatorname{Pf}(w)=w_{tx}w_{yz}-w_{ty}w_{xz}+w_{tz}w_{xy}$</td>
+<td>the Pfaffian, quadratic form</td>
+</tr>
+<tr>
+<td>$\mathcal{K}$</td>
+<td>the Klein quadric in $\mathbb{P}^5$, $\operatorname{Gr}(2,4)$</td>
+</tr>
+<tr>
+<td>$*$</td>
+<td>the Hodge star, $*^2=\mathrm{id}$</td>
+</tr>
+<tr>
+<td>$\Lambda^2_\pm$</td>
+<td>the self-dual and anti-self-dual eigenspaces, dimension $3$</td>
+</tr>
+<tr>
+<td>$\mathfrak{so}_4(\mathbb{C})\cong\mathfrak{sl}_2\oplus\mathfrak{sl}_2$</td>
+<td>the splitting of the Lie algebra</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em> and <em>Operator and Calculus Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>, for the space and the element.</li>
+<li><a href="the-subspaces-of-c4.html">The Subspaces of $\mathbb{C}^4$</a>, for $\operatorname{Gr}(2,4)$ and the isotropic subspaces.</li>
+<li><a href="the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c4.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</a>, for the alternating forms and the Pfaffian.</li>
+<li><a href="the-tensor-square-of-c4.html">The Tensor Square of $\mathbb{C}^4$</a>, for the tensor square and the decomposition into symmetric and alternating parts.</li>
+<li><a href="the-classical-groups-of-c4.html">The Classical Groups of $\mathbb{C}^4$</a>, for $\mathrm{SO}(4,\mathbb{C})$ and the spin groups.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

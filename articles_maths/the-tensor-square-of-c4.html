@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Tensor Square of $\mathbb{C}^4$ — Biquaternion Universe</title>
+  <meta name="description" content="The tensor square of the complex four-dimensional space is the space of complex dimension. The swap is an involution, and its eigenspaces give the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-tensor-square-of-math0"><strong>The Tensor Square of $\mathbb{C}^4$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The tensor square of the complex four-dimensional space is the space
+$$
+V\otimes_{\mathbb{C}}V,\qquad V=\mathbb{C}^4,
+$$
+of complex dimension $16$. The swap $\tau(u\otimes v)=v\otimes u$ is an involution, and its eigenspaces give the canonical decomposition
+$$
+V\otimes V=\operatorname{Sym}^2V\oplus\Lambda^2V,
+\qquad \dim_{\mathbb{C}}\operatorname{Sym}^2V=10,\quad \dim_{\mathbb{C}}\Lambda^2V=6.
+$$
+The article states this decomposition, the Veronese embedding $\mathbb{CP}^3\hookrightarrow\mathbb{CP}^9$ in the symmetric square, the identification $V\otimes V\cong\operatorname{End}(V)$ after a nondegenerate form, the twisted product and the rank stratification.</p>
+<p>The space and the element are <em>The Complex Four-Dimensional Space</em>; the exterior square and the Klein quadric are <em>The Exterior Square, the Splitting and the Klein Quadric of $\mathbb{C}^4$</em>; the forms are <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</em>; the endomorphism algebra is <em>The Endomorphisms of $\mathbb{C}^4$</em>. The dimension-two analogue is <em>The Tensor Square of $\mathbb{C}^2$</em>.</p>
+<p><strong>The point of the article is the distinction between what is canonical and what requires a choice.</strong> The decomposition $10+6$ is canonical; the identification with $\operatorname{End}(V)$ requires a nondegenerate bilinear form; the identification of the summands with spaces of polynomials requires a basis.</p>
+<h2 id="the-tensor-square-and-the-swap">The Tensor Square and the Swap</h2>
+<p><strong>The tensor square has dimension $16$; the swap is an involution, and the symmetric and alternating squares are its two eigenspaces.</strong></p>
+<p><strong>Definition.</strong> The <strong>tensor square</strong> is $V\otimes_{\mathbb{C}}V$, with the basis $e_\mu\otimes e_\nu$ for $\mu,\nu\in\{t,x,y,z\}$. It has complex dimension $4\cdot4=16$ and real dimension $32$. The <strong>swap</strong> is the linear map
+$$
+\tau:V\otimes V\longrightarrow V\otimes V,\qquad \tau(u\otimes v)=v\otimes u.
+$$</p>
+<p><strong>Proposition (the swap is an involution).</strong> The map $\tau$ is linear and $\tau^2=\mathrm{id}$; the tensor square decomposes as
+$$
+V\otimes V=\operatorname{Sym}^2V\oplus\Lambda^2V,
+\qquad
+\operatorname{Sym}^2V=\{w:\tau w=w\},\quad \Lambda^2V=\{w:\tau w=-w\}.
+$$</p>
+<p><em>Proof.</em> On basis tensors $\tau(e_\mu\otimes e_\nu)=e_\nu\otimes e_\mu$ and $\tau^2(e_\mu\otimes e_\nu)=e_\mu\otimes e_\nu$. An involution with eigenvalues $\pm1$ splits the space into eigenspaces.</p>
+<p><strong>Proposition (the dimensions).</strong> $\dim_{\mathbb{C}}\operatorname{Sym}^2V=\binom{4+1}{2}=10$ and $\dim_{\mathbb{C}}\Lambda^2V=\binom{4}{2}=6$.</p>
+<p><em>Proof.</em> The symmetric tensors are spanned by $e_\mu\odot e_\nu$ with $\mu\le\nu$, of which there are $4+6=10$; the alternating tensors are spanned by $e_\mu\wedge e_\nu$ with $\mu&lt;\nu$, of which there are $6$.</p>
+<p><strong>Remark (canonical and non-canonical).</strong> The decomposition is canonical: no basis, form or orientation enters it. <strong>The identification of $\operatorname{Sym}^2V$ with the homogeneous quadratic polynomials in four variables, and of $\Lambda^2V$ with the exterior square, needs a basis of $V$</strong>; with a basis the symmetric square is identified with degree-two polynomials in $Q_t,Q_x,Q_y,Q_z$.</p>
+<h2 id="the-symmetric-square-and-the-veronese-embedding">The Symmetric Square and the Veronese Embedding</h2>
+<p><strong>The symmetric square has dimension $10$; the rank-one elements are the squares $Q\odot Q$, and their projectivisation is the Veronese image of $\mathbb{CP}^3$ in $\mathbb{CP}^9$.</strong></p>
+<p><strong>Definition.</strong> The <strong>symmetric product</strong> is $u\odot v=\tfrac12(u\otimes v+v\otimes u)$.</p>
+<p><strong>Proposition (the rank stratification).</strong> An element of $\operatorname{Sym}^2V$ is a symmetric bilinear form on $V^{*}$ (or a symmetric map $V\to V^{*}$ after a basis); its rank is $4,3,2,1$ or $0$. The rank-one elements are the nonzero multiples of $Q\odot Q$, and their projectivisation is
+$$
+\operatorname{Ver}_2(\mathbb{CP}^3)\subset\mathbb{P}(\operatorname{Sym}^2V)\cong\mathbb{CP}^9.
+$$</p>
+<p><em>Proof.</em> In a basis a symmetric tensor is a symmetric $4\times4$ matrix; rank one symmetric matrices are $qq^{\mathsf T}$ for a nonzero vector $q$, and $qq^{\mathsf T}$ depends only on the line $\mathbb{C}q$ up to scalar. The map $[Q]\mapsto[Q\odot Q]$ is the quadratic Veronese map.</p>
+<p><strong>Proposition (the Veronese embedding).</strong> The map
+$$
+\mathbb{CP}^3\longrightarrow\mathbb{CP}^9,\qquad [Q]\longmapsto[Q\odot Q],
+$$
+is an embedding; its image is the variety of symmetric rank-one tensors, cut out by the quadratic equations $X_{\mu\nu}X_{\rho\sigma}=X_{\mu\rho}X_{\nu\sigma}$ in the ten coordinates.</p>
+<p><em>Proof.</em> If $Q\odot Q=\lambda R\odot R$ with nonzero vectors $Q,R$ and $\lambda\neq0$, then the corresponding rank-one symmetric matrices have the same image line, hence $Q$ and $R$ span the same line. The equations are the vanishing of the $2\times2$ minors of the symmetric matrix, which characterise rank at most one; the map is injective and proper, hence an embedding.</p>
+<p><strong>Remark (the degree).</strong> The Veronese variety has dimension $3$ in $\mathbb{CP}^9$; it is not contained in a hyperplane. <strong>The space $\operatorname{Sym}^2V$ is the space of quadratic forms on $V^{*}$, and the Veronese is the variety of the forms that are squares of linear forms</strong>.</p>
+<h2 id="the-alternating-square">The Alternating Square</h2>
+<p><strong>The alternating square has dimension $6$; it is the space of the alternating forms, with the Klein quadric and the Pfaffian of <em>The Exterior Square</em>.</strong></p>
+<p><strong>Proposition (the dimension and the identification).</strong> $\Lambda^2V$ has basis $e_\mu\wedge e_\nu$ ($\mu&lt;\nu$) and dimension $6$. Under the basis, an element is a skew-symmetric $4\times4$ matrix, and the Pfaffian is the quadratic form
+$$
+\operatorname{Pf}(w)=w_{tx}w_{yz}-w_{ty}w_{xz}+w_{tz}w_{xy}.
+$$</p>
+<p><em>Proof.</em> The basis and the dimension are binomial; the identification with skew matrices is the usual one, and the Pfaffian expansion is the same as for the alternating forms.</p>
+<p><strong>Remark (no canonical element).</strong> The space $\Lambda^2V$ has dimension $6$, but <strong>there is no volume class in it selected by the space alone</strong>; the element $e_t\wedge e_x+e_y\wedge e_z$ depends on the basis and on the pairing of the labels. The decomposable locus is the Klein quadric, and the Lagrangian splitting of an alternating form is a choice.</p>
+<h2 id="the-isomorphism-with-the-endomorphism-algebra">The Isomorphism with the Endomorphism Algebra</h2>
+<p><strong>The tensor square is canonically $V\otimes V^{*}\cong\operatorname{End}(V)$; identifying $V\otimes V$ with $\operatorname{End}(V)$ needs a nondegenerate bilinear form.</strong></p>
+<p><strong>Theorem (the canonical isomorphism).</strong> There is a canonical isomorphism
+$$
+V\otimes V^{*}\longrightarrow\operatorname{End}(V),\qquad u\otimes\ell\longmapsto\bigl(w\mapsto \ell(w)u\bigr),
+$$
+which sends a simple tensor to a rank-one operator.</p>
+<p><em>Proof.</em> The map is well defined and linear; in a basis it sends $e_\mu\otimes \ell^\nu$ to the matrix unit $E_{\mu\nu}$, hence is an isomorphism.</p>
+<p><strong>Theorem (the identification with a form).</strong> Let $F$ be a nondegenerate bilinear form on $V$, and let $F^{\flat}:V\to V^{*}$ be $v\mapsto F(v,\cdot)$. Then
+$$
+V\otimes V\xrightarrow{\ \mathrm{id}\otimes F^{\flat}\ }V\otimes V^{*}\cong\operatorname{End}(V)
+$$
+is an isomorphism depending on $F$.</p>
+<p><em>Proof.</em> The first factor is the identity and the second is an isomorphism because $F$ is nondegenerate; compose with the canonical isomorphism. Different forms give different identifications.</p>
+<p><strong>Corollary (the symmetric case).</strong> If $F$ is symmetric, the isomorphism sends $\operatorname{Sym}^2V$ onto the $F$-symmetric operators $\{T:F(TQ,R)=F(Q,TR)\}$, of dimension $10$, and $\Lambda^2V$ onto the $F$-skew-symmetric operators, of dimension $6$.</p>
+<p><em>Proof.</em> The transpose with respect to $F$ of the operator $w\mapsto F(u,w)v$ is $w\mapsto F(v,w)u$; the fixed and anti-fixed spaces of the transpose are the images of the symmetric and alternating tensors since the transpose is the transport of the swap. The dimensions are those of the two summands.</p>
+<p><strong>Remark (the alternating form).</strong> For an alternating form $F$, the induced identification has a different interpretation: the $F$-skew-symmetric operators form the symplectic Lie algebra $\mathfrak{sp}_4(\mathbb{C})$ of dimension $10$, and the alternating tensors correspond to the remaining part of the endomorphisms. <strong>The decomposition $10+6$ is the same, but its interpretation as symmetric and anti-self-adjoint operators depends on the symmetry of the form</strong>.</p>
+<h2 id="the-twisted-product">The Twisted Product</h2>
+<p><strong>A nondegenerate bilinear form puts an associative product on $V\otimes V$; with the identity form the algebra is $\mathsf{M}_4(\mathbb{C})$.</strong></p>
+<p><strong>Definition.</strong> Let $F$ be nondegenerate. The <strong>twisted product</strong> on $V\otimes V$ is defined by transporting the composition of endomorphisms through the identification:
+$$
+(u\otimes v)\cdot_F(u'\otimes v')=F(u',v)\,u\otimes v'.
+$$</p>
+<p><strong>Theorem (the algebra structure).</strong> The product $\cdot_F$ is complex-bilinear and associative, with identity the inverse form
+$$
+\mathbf{1}_F=\sum_{\mu,\nu}F^{-1}_{\mu\nu}e_\mu\otimes e_\nu.
+$$
+With $F=I_4$ the identity is $\sum_\mu e_\mu\otimes e_\mu$, and $(V\otimes V,\cdot_F)\cong\mathsf{M}_4(\mathbb{C})$.</p>
+<p><em>Proof.</em> Associativity and the unit follow from the composition of operators under the isomorphism of the previous section; for $F=I_4$ the isomorphism sends $e_\mu\otimes e_\nu$ to $E_{\mu\nu}$, so the product is the matrix product. The identity matrix corresponds to $\sum_\mu e_\mu\otimes e_\mu$.</p>
+<p><strong>Corollary (the summands are not subalgebras).</strong> The symmetric square and the alternating square are not closed under the twisted product; the product of two symmetric tensors is symmetric only when the corresponding symmetric matrices commute.</p>
+<p><em>Proof.</em> Under $F=I_4$ the symmetric tensors correspond to symmetric matrices; the product of two symmetric matrices is symmetric exactly when they commute, and it is in general not symmetric.</p>
+<p><strong>Remark (the matrix reading).</strong> With the standard form the twisted algebra $(V\otimes V,\cdot_F)$ is $\mathsf{M}_4(\mathbb{C})$, of complex dimension $16$. It is the full endomorphism algebra of $\mathbb{C}^4$; the biquaternion algebra $\mathbb{B}\cong\mathsf{M}_2(\mathbb{C})$ has complex dimension $4$ and is not this algebra. <strong>The tensor square here is a matrix algebra of size four; its relation to the biquaternions is through the carrier $\mathbb{C}^4$ and the actions of <em>The Endomorphisms of $\mathbb{C}^4$</em>, not through an identity of the two algebras.</strong></p>
+<h2 id="the-decomposition-under-the-groups">The Decomposition under the Groups</h2>
+<p><strong>The decomposition is invariant under $\mathrm{GL}_4(\mathbb{C})$; the symmetric square is the Sym² representation of dimension $10$, and the alternating square the exterior square of dimension $6$.</strong></p>
+<p><strong>Proposition (the action).</strong> The group $\mathrm{GL}_4(\mathbb{C})$ acts on $V\otimes V$ by $g\cdot(u\otimes v)=gu\otimes gv$, preserving the decomposition; on $\operatorname{Sym}^2V$ the representation has highest weight $2\omega_1$ and dimension $10$, and on $\Lambda^2V$ highest weight $\omega_2$ and dimension $6$.</p>
+<p><em>Proof.</em> The swap commutes with the diagonal action, so the eigenspaces are invariant. The dimensions are those computed above; the highest weights are the standard ones for the symmetric and exterior powers of the defining representation.</p>
+<p><strong>Remark (the quadratic invariants).</strong> The two spaces carry the invariant pairings induced by the standard bilinear form $B$: on $\operatorname{Sym}^2$ the form is nondegenerate of dimension $10$, and on $\Lambda^2$ the Pfaffian is a nondegenerate quadratic form of dimension $6$. <strong>The Pfaffian is the invariant quadratic form of the exterior square; on the symmetric square the invariant is the trace form of symmetric matrices.</strong></p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$V\otimes V$ has complex dimension $16$ and decomposes canonically as $\operatorname{Sym}^2V\oplus\Lambda^2V$, of dimensions $10+6$, the eigenspaces of the swap.</li>
+<li>The symmetric square is the space of symmetric matrices/quadratic forms; the rank-one elements form the Veronese variety $\operatorname{Ver}_2(\mathbb{CP}^3)\subset\mathbb{CP}^9$.</li>
+<li>The alternating square has dimension $6$, with the Pfaffian and the decomposable locus of <em>The Exterior Square</em>.</li>
+<li>$V\otimes V^{*}\cong\operatorname{End}(V)$ canonically; a nondegenerate form identifies $V\otimes V$ with $\operatorname{End}(V)$, sending symmetric tensors to symmetric operators and alternating tensors to skew operators when the form is symmetric.</li>
+<li>The twisted product is associative with identity the inverse form; with the identity form the algebra is $\mathsf{M}_4(\mathbb{C})$.</li>
+<li>The decomposition is $\mathrm{GL}_4(\mathbb{C})$-invariant; the two summands are the representations of dimensions $10$ and $6$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$V\otimes V$</td>
+<td>the tensor square, complex dimension $16$</td>
+</tr>
+<tr>
+<td>$\tau$</td>
+<td>the swap, $\tau(u\otimes v)=v\otimes u$</td>
+</tr>
+<tr>
+<td>$\operatorname{Sym}^2V,\Lambda^2V$</td>
+<td>the symmetric and alternating squares, dimensions $10,6$</td>
+</tr>
+<tr>
+<td>$u\odot v$</td>
+<td>the symmetric product</td>
+</tr>
+<tr>
+<td>$\operatorname{Ver}_2$</td>
+<td>the quadratic Veronese embedding $\mathbb{CP}^3\hookrightarrow\mathbb{CP}^9$</td>
+</tr>
+<tr>
+<td>$\cdot_F$</td>
+<td>the twisted product for a form $F$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em> and <em>Operator and Calculus Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>, for the space and the element.</li>
+<li><a href="the-exterior-square-the-splitting-and-the-klein-quadric-of-c4.html">The Exterior Square, the Splitting and the Klein Quadric of $\mathbb{C}^4$</a>, for the alternating square.</li>
+<li><a href="the-endomorphisms-of-c4.html">The Endomorphisms of $\mathbb{C}^4$</a>, for $\operatorname{End}(V)$.</li>
+<li><a href="the-tensor-square-of-c2.html">The Tensor Square of $\mathbb{C}^2$</a>, for the dimension-two analogue.</li>
+<li><a href="the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c4.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</a>, for the forms used in the twisted product.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

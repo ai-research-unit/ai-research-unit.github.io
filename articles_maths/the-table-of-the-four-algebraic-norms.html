@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Table of the Four Algebraic Norms — Biquaternion Universe</title>
+  <meta name="description" content="The biquaternion algebra carries four algebraic norms, the diagonals of its four forms: the plain norm, the quaternionic norm, the Hermitian norm and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-table-of-the-four-algebraic-norms"><strong>The Table of the Four Algebraic Norms</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The biquaternion algebra carries four algebraic norms, the diagonals of its four forms: the plain norm $P$, the quaternionic norm $N$, the Hermitian norm $H$ and the Krein norm $\mathrm{Kr}$. This article is the comparison of the norms: it gathers the four in one table and reads from the table what separates them — the value ring, the Gram matrix, the inertia, the null set, multiplicativity and definiteness. The four individual articles are <em>The Algebraic Norm of the Plain Bilinear Product</em>, <em>The Algebraic Norm of the Quaternionic Bilinear Product</em>, <em>The Algebraic Norm of the Plain Sesquilinear Product</em> and <em>The Algebraic Norm of the Quaternionic Sesquilinear Product</em>; the forms are <em>Comparison of the Four Products, Their Forms and Their Halves</em>.</p>
+<h2 id="the-table-of-the-four-algebraic-norms_1">The Table of the Four Algebraic Norms</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Full norm name</th>
+<th>Reduced name</th>
+<th>Letter</th>
+<th>Norm</th>
+<th>Expression with $\mathrm{Sc}$</th>
+<th>Coordinates</th>
+<th>Gram</th>
+<th>Inertia over $\mathbb{R}$</th>
+<th>Null set</th>
+<th>Values land in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The general plain bilinear algebraic norm</td>
+<td><strong>Plain Norm</strong></td>
+<td>$P$</td>
+<td>$\langle\cdot\rangle$</td>
+<td>$\mathrm{Sc}(\tilde Q^{2})$</td>
+<td>$\sum_\mu \varepsilon_\mu Q_\mu^{2}$</td>
+<td>$\mathrm E$</td>
+<td>$(4,4)$</td>
+<td>the complex cone</td>
+<td>$\mathbb{C}$</td>
+</tr>
+<tr>
+<td>The general quaternionic bilinear algebraic norm</td>
+<td><strong>Quaternionic Norm</strong></td>
+<td>$N$</td>
+<td>$\langle\cdot\rangle_{\natural}$</td>
+<td>$\mathrm{Sc}(\tilde Q^{\natural}\tilde Q)$</td>
+<td>$\sum_\mu Q_\mu^{2}$</td>
+<td>$\mathrm I_4$</td>
+<td>$(4,4)$</td>
+<td>$\mathcal N$, the zero-divisor cone</td>
+<td>$\mathbb{C}$</td>
+</tr>
+<tr>
+<td>The general plain sesquilinear algebraic norm</td>
+<td><strong>Hermitian Norm</strong></td>
+<td>$H$</td>
+<td>$\langle\cdot\rangle_{*}$</td>
+<td>$\mathrm{Sc}(\tilde Q\tilde Q^{*})$</td>
+<td>$\sum_\mu\lvert Q_\mu\rvert^{2}$</td>
+<td>$\mathrm I_4$</td>
+<td>$(8,0)$</td>
+<td>$\{0\}$</td>
+<td>$\mathbb{R}$</td>
+</tr>
+<tr>
+<td>The general quaternionic sesquilinear algebraic norm</td>
+<td><strong>Krein Norm</strong></td>
+<td>$\mathrm{Kr}$</td>
+<td>$\langle\cdot\rangle_{\natural*}$</td>
+<td>$\mathrm{Sc}(\tilde Q^{\natural}\tilde Q^{*})$</td>
+<td>$\sum_\mu\varepsilon_\mu\lvert Q_\mu\rvert^{2}$</td>
+<td>$\mathrm E$</td>
+<td>$(2,6)$</td>
+<td>$\mathcal K$, the Krein cone</td>
+<td>$\mathbb{R}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table separates the four by their letter, the product under $\mathrm{Sc}$, their coordinates, their Gram matrix, the inertia of the realification and the null set. Multiplicativity singles out $N$ and definiteness singles out $H$, so $N$ answers when is the element invertible and $H$ answers what is the distance. The plain and the Krein norms are the two indefinite remainders, one complex and one real, and each is the sign-flipped twin of a working norm: $P$ is $N$ with the sign of the vector part reversed, $\mathrm{Kr}$ is $H$ with the same reversal.</p>
+<p><strong>The null set of the first row.</strong> The complex cone omitted in the first row is the complex cone of <em>The Algebraic Norm of the Plain Bilinear Product</em>: a complex cone of complex dimension $3$ and real dimension $6$, smooth off the origin, with link $S^{2}\times S^{3}$, the complex-linear image of the zero-divisor cone $\mathcal N$.</p>
+<h2 id="what-the-four-algebraic-norms-separate">What the Four Algebraic Norms Separate</h2>
+<p><strong>Proposition (no algebraic norm is both definite and multiplicative).</strong> No function $g$ on $\mathbb{B}$ with $g(0)=0$ is both definite — real-valued and non-zero off the origin — and multiplicative.</p>
+<p><em>Proof.</em> The algebra has zero divisors, $(e_t+i\vec e_x)(e_t-i\vec e_x)=0$ with $e_t\pm i\vec e_x\neq0$ and $\langle e_t\pm i\vec e_x\rangle_{\natural}=1+i^{2}=0$. A multiplicative function $g$ with $g(0)=0$ would give $g(e_t+i\vec e_x)g(e_t-i\vec e_x)=g(0)=0$, so one of the two values is zero on a non-zero element, against definiteness. The argument uses neither commutativity nor symmetry.</p>
+<p><strong>Corollary.</strong> $\langle\cdot\rangle_{*}$ is definite and not multiplicative; $\langle\cdot\rangle_{\natural}$ is multiplicative and not definite; and no third algebraic norm of the four repairs the split. The multiplicative one and the definite one are different objects, and that difference is the failure of the biquaternions to be a division algebra.</p>
+<p><strong>Proposition (only $\langle\cdot\rangle_{\natural}$ is multiplicative).</strong> Of the four algebraic norms, $\langle\cdot\rangle_{\natural}$ alone satisfies $\langle\tilde Q_1\tilde Q_2\rangle_{\natural}=\langle\tilde Q_1\rangle_{\natural}\langle\tilde Q_2\rangle_{\natural}$.</p>
+<p><em>Proof.</em> $\langle\cdot\rangle_{\natural}$ is multiplicative by the determinant in the $2\times2$ matrix model. The other three are not, each refuted by one substitution. For $\langle\cdot\rangle$: $\langle\vec e_x\vec e_y\rangle=\langle\vec e_z\rangle=-1$ while $\langle\vec e_x\rangle\langle\vec e_y\rangle=(-1)(-1)=1$. For $\langle\cdot\rangle_{*}$: with $\tilde Q=\vec e_x+i\vec e_y$ one has $\langle\tilde Q\rangle_{*}=2$, $\tilde Q^{2}=0$ and hence $\langle\tilde Q^{2}\rangle_{*}=0\neq4=\langle\tilde Q\rangle_{*}^{2}$. For $\langle\cdot\rangle_{\natural*}$: with $\tilde Q_2=e_t+\vec e_x$ and $\tilde Q=e_t-\vec e_x$ both norms are zero while $\tilde Q_2\tilde Q=2e_t$ has norm $4$.</p>
+<h2 id="the-four-strata">The Four Strata</h2>
+<p>The two properties cut the four algebraic norms into three non-empty cells and one empty cell:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>definite</th>
+<th>not definite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>multiplicative</strong></td>
+<td>empty</td>
+<td>$\langle\cdot\rangle_{\natural}$</td>
+</tr>
+<tr>
+<td><strong>not multiplicative</strong></td>
+<td>$\langle\cdot\rangle_{*}$</td>
+<td>$\langle\cdot\rangle$ and $\langle\cdot\rangle_{\natural*}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The empty cell is the proposition above. The multiplicative norm is complex-valued and vanishes on the zero-divisor cone; the definite norm is real and is the square of the Euclidean norm; the two remaining norms are the complex quadratic form $P$ and the real indefinite form $\mathrm{Kr}$.</p>
+<p><strong>What the four norms answer.</strong> The quaternionic norm decides invertibility: $\tilde Q$ is invertible if and only if $N(\tilde Q)\neq0$. The Hermitian norm decides the topology and the distance: its square root is the Euclidean norm of $\mathbb{B}\cong\mathbb{R}^{8}$. The plain norm decides nothing: the unit $e_t+\vec e_x$ has norm zero and the zero divisor $e_t+i\vec e_x$ has norm $2$. The Krein norm decides no algebraic property either: its positive region is contained in the invertibles and the zero divisors are contained in $\{\mathrm{Kr}\le0\}$, but the inclusions are not equalities and the null cone carries both units and zero divisors.</p>
+<h2 id="regular-and-degenerate-biquaternions">Regular and Degenerate Biquaternions</h2>
+<p><strong>Definition (the qualified regular and the qualified degenerate).</strong> A biquaternion is <strong>regular for a letter</strong> when the value of that letter is non-zero, and <strong>degenerate for a letter</strong> when the value is zero. An <strong>$\natural$-regular biquaternion</strong> has $\langle\tilde Q\rangle_{\natural}\neq0$, a <strong>$P$-regular</strong> one has $P(\tilde Q)\neq0$, and the $H$ and $\mathrm{Kr}$ cases read the same way.</p>
+<p>The four conditions are polynomial equations on the eight real coordinates, homogeneous of degree two: two real equations for the complex-valued $P$ and $N$, one for the real-valued $H$ and $\mathrm{Kr}$, and each defines a cone with apex the origin. Written out,</p>
+<p>$$
+P(\tilde Q)=Q_t^{2}-Q_x^{2}-Q_y^{2}-Q_z^{2}=0,\qquad
+\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}=0,
+$$
+$$
+H(\tilde Q)=\lvert Q_t\rvert^{2}+\lvert Q_x\rvert^{2}+\lvert Q_y\rvert^{2}+\lvert Q_z\rvert^{2}=0,\qquad
+\mathrm{Kr}(\tilde Q)=\lvert Q_t\rvert^{2}-\lvert Q_x\rvert^{2}-\lvert Q_y\rvert^{2}-\lvert Q_z\rvert^{2}=0.
+$$</p>
+<p><strong>The four degenerate sets.</strong> The $P$-degenerate set is the complex cone $\{P=0\}$, of real dimension $6$. The $\natural$-degenerate set is the zero-divisor cone $\mathcal N$, of real dimension $6$. The $\mathrm{Kr}$-degenerate set is the real cone $\mathcal K$, of real dimension $7$. The $H$-degenerate set is the origin alone: $H$ is a sum of four non-negative terms, so it vanishes only where every coefficient vanishes.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Letter</th>
+<th>degenerate set</th>
+<th>$\dim_{\mathbb R}$</th>
+<th>Contains a unit</th>
+<th>Equals the non-invertibles</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$P$</td>
+<td>the complex cone $\{P=0\}$</td>
+<td>$6$</td>
+<td>yes</td>
+<td>no</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>$\mathcal N$, the origin together with the zero divisors</td>
+<td>$6$</td>
+<td>no</td>
+<td><strong>yes</strong></td>
+</tr>
+<tr>
+<td>$H$</td>
+<td>$\{0\}$</td>
+<td>$0$</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>$\mathrm{Kr}$</td>
+<td>$\mathcal K$, the real cone $\{\mathrm{Kr}=0\}$</td>
+<td>$7$</td>
+<td>yes</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Proposition (only the $\natural$-degenerate set is the non-invertible set).</strong> The $\natural$-degenerate biquaternions are the origin and the zero divisors, $\{N=0\}=\{0\}\cup\mathcal Z$, and they alone are the non-invertibles. The $P$-degenerate set and the $\mathrm{Kr}$-degenerate set contain units, and the $H$-degenerate set contains the origin alone; none of the three is the non-invertible set.</p>
+<p><em>Proof.</em> The identity $\langle\tilde Q\rangle_{\natural}=\det\mathsf M_2(\tilde Q)$ identifies $\{N=0\}$ with the singular matrices of $M_2(\mathbb{C})$, which are the zero matrix and the zero divisors. The unit $e_t+\vec e_x$ has $P(e_t+\vec e_x)=\mathrm{Kr}(e_t+\vec e_x)=1-1=0$ and $N(e_t+\vec e_x)=1+1=2$, so the $P$ and $\mathrm{Kr}$ sets contain a unit. The $H$ case is the sum of four non-negative terms.</p>
+<p><strong>Remark (the four sets are distinct).</strong> The unit $e_t+\vec e_x$ is $P$-degenerate and $\mathrm{Kr}$-degenerate, not $\natural$-degenerate; the zero divisor $e_t+i\vec e_x$ is $\natural$-degenerate and $\mathrm{Kr}$-degenerate, with $P(e_t+i\vec e_x)=1-i^{2}=2$; the zero divisor $\vec e_x+i\vec e_y$ is $P$-degenerate and $\natural$-degenerate, with $\mathrm{Kr}(\vec e_x+i\vec e_y)=-(1+1)=-2$; and $\sqrt2 e_t+\vec e_x+i\vec e_y$ is $\mathrm{Kr}$-degenerate, with $P=N=2$. The $H$-degenerate set is the origin alone. The four sets are therefore pairwise distinct.</p>
+<p><strong>Remark (the zero element).</strong> The origin is degenerate for all four letters, and it is neither an invertible element nor a zero divisor. A degenerate biquaternion is therefore not the same object as a zero divisor for any letter; the $N$ case is the closest, its set being the origin together with the zero divisors.</p>
+<p><strong>Remark (the existing names).</strong> $\natural$-regular and $\natural$-degenerate are the qualified pair of <em>N-Regularity and N-Degeneracy in the Biquaternion Algebra</em> read at $N$, the two halves of its partition of $\mathbb{B}$ into the group of invertibles and the null cone. $\mathrm{Kr}$-regular and $\mathrm{Kr}$-degenerate are the <strong>Krein-regular</strong> and <strong>Krein-degenerate</strong> of <em>Kr-Regularity and Degeneracy in the Biquaternion Algebra</em>, whose halves are <em>The Kr-Regular Stratum</em> and <em>The Kr-Degenerate Stratum</em>. The $P$ and $H$ qualifiers are the same construction on the other two letters, named here to close the four; neither decides invertibility.</p>
+<p><strong>Remark (the unqualified words).</strong> <strong>Regular</strong> without a letter is <strong>spectrally regular</strong>, $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}\neq0$, of <em>The Spectrum of a Biquaternion</em>, and <strong>degenerate</strong> without a letter is <strong>spectrally degenerate</strong>, $B^{2}=0$. The letter is therefore never omitted when the four algebraic norms are meant.</p>
+<p><strong>The four regular sets.</strong> The $P$-regular set is the complement of the complex cone, open and dense of real dimension $8$; it is not a group, since $(e_t+i\vec e_x)(e_t-i\vec e_x)=0$ with both factors $P$-regular of value $2$. The $\natural$-regular set is the group of invertibles $\mathbb{B}^{\times}$, open and dense and a group. The $H$-regular set is $\mathbb{B}\setminus\{0\}$, open and dense, and not a group, since it contains the zero divisors. The $\mathrm{Kr}$-regular set is the complement of $\mathcal K$, open and dense with exactly two connected components, the positive and the negative regions, and it is not a group; it is the regular set of <em>The Kr-Regular Stratum</em>.</p>
+<h2 id="the-four-collapse-to-two-on-real-elements">The Four Collapse to Two on Real Elements</h2>
+<p>For elements with real coefficients the coefficientwise conjugation is the identity, so the star becomes the quaternion conjugation and the four functions collapse two-by-two:</p>
+<p>$$
+\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}=\langle\tilde Q_1,\tilde Q_2\rangle,\qquad
+\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}.
+$$</p>
+<p>On the real quaternion subspace the Hermitian norm and the quaternionic norm agree and are the positive definite sum of four squares; the Krein norm and the plain norm agree and are the Lorentz quadratic form $q_t^{2}-q_x^{2}-q_y^{2}-q_z^{2}$ of inertia $(1,3)$. On the whole complex algebra the four are distinct functions: on $\vec e_x$, $i\vec e_x$ and $ie_t$ their value triples are $(-1,1,-1)$ for $P$, $(-1,-1,-1)$ for $N$, $(1,1,1)$ for $H$ and $(-1,-1,1)$ for $\mathrm{Kr}$.</p>
+<h2 id="commutativity-multiplicativity-and-definiteness">Commutativity, Multiplicativity and Definiteness</h2>
+<p><strong>The precise claim.</strong> The proposition of §<em>What the Four Algebraic Norms Separate</em> is the organising fact of the table, and it is often paraphrased as the statement that no form on $\mathbb{B}$ can be both commutative and definite. The paraphrase misplaces the word. Commutativity is a property of a product; a form is symmetric or conjugate-symmetric, and both of the bilinear forms are symmetric here.</p>
+<p><strong>Symmetry is not the failing property.</strong> The scalar part of a product is symmetric,</p>
+<p>$$
+\mathrm{Sc}(\tilde Q_1\tilde Q_2)=\mathrm{Sc}(\tilde Q_2\tilde Q_1),
+$$</p>
+<p>because the commutator is purely vector, $[\tilde Q_1,\tilde Q_2]=2\vec Q_1\times\vec Q_2$, and the scalar part kills it. This is why $\langle\cdot,\cdot\rangle$ and $\langle\cdot,\cdot\rangle_{\natural}$ are symmetric and why $\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\natural*}$ are conjugate-symmetric.</p>
+<p><strong>The mechanism is the zero divisors.</strong> Let $g$ be multiplicative and definite, and let $z_\pm=e_t\pm i\vec e_x$. Then $z_+z_-=0$ with $z_\pm\neq0$, so $g(z_+)g(z_-)=g(0)=0$, contradicting definiteness. No commutativity is used. Conversely, in a finite-dimensional associative real algebra without zero divisors, left multiplication is invertible for every nonzero element and the determinant is both definite up to sign and multiplicative; it is the zero divisors that force the split.</p>
+<p><strong>The Hurwitz comparison.</strong> In $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$ and $\mathbb{O}$ the norm form is both definite and multiplicative, because there are no zero divisors; the two senses of <em>norm</em> coincide. In $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ the complexification creates zero divisors, and the quaternionic norm keeps multiplicativity while the Hermitian norm keeps definiteness.</p>
+<h2 id="summary">Summary</h2>
+<p>The four algebraic norms of the biquaternion algebra are tabulated by name, letter, product, coordinates, Gram matrix, inertia, null set and value ring. Multiplicativity and definiteness are split: only $N$ is multiplicative and only $H$ is definite, while $P$ and $\mathrm{Kr}$ are their respective sign-flipped twins. The table answers the two questions of the algebra: $N$ decides invertibility and $H$ decides distance.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$P$, $N$, $H$, $\mathrm{Kr}$</td>
+<td>the plain, quaternionic, Hermitian and Krein algebraic norms</td>
+</tr>
+<tr>
+<td>$\langle\cdot\rangle$, $\langle\cdot\rangle_{\natural}$, $\langle\cdot\rangle_{*}$, $\langle\cdot\rangle_{\natural*}$</td>
+<td>the four norm brackets</td>
+</tr>
+<tr>
+<td>$\sum_\mu\varepsilon_\mu Q_\mu^{2}$, $\sum_\mu Q_\mu^{2}$</td>
+<td>the two complex-valued norms, of inertia $(4,4)$</td>
+</tr>
+<tr>
+<td>$\sum_\mu\lvert Q_\mu\rvert^{2}$, $\sum_\mu\varepsilon_\mu\lvert Q_\mu\rvert^{2}$</td>
+<td>the two real-valued norms, of inertia $(8,0)$ and $(2,6)$</td>
+</tr>
+<tr>
+<td>the complex cone, $\mathcal N$, $\{0\}$, $\mathcal K$</td>
+<td>the four null sets</td>
+</tr>
+<tr>
+<td>$S^{2}\times S^{3}$, $S^{1}\times S^{5}$</td>
+<td>the link of the complex cone and of the zero-divisor cone; the link of the Krein cone</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-algebraic-norm-of-the-plain-bilinear-product.html">The Algebraic Norm of the Plain Bilinear Product</a>, for the plain norm, its complex cone and its properties.</li>
+<li><a href="the-algebraic-norm-of-the-quaternionic-bilinear-product.html">The Algebraic Norm of the Quaternionic Bilinear Product</a>, for the quaternionic norm, its zero-divisor cone and its multiplicativity.</li>
+<li><a href="the-algebraic-norm-of-the-plain-sesquilinear-product.html">The Algebraic Norm of the Plain Sesquilinear Product</a>, for the Hermitian norm, its sphere and its definiteness.</li>
+<li><a href="the-algebraic-norm-of-the-quaternionic-sesquilinear-product.html">The Algebraic Norm of the Quaternionic Sesquilinear Product</a>, for the Krein norm, its cone and its hyperbolic levels.</li>
+<li><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>, for the four forms whose diagonals are these norms.</li>
+<li><a href="norm-and-unitary-conventions.html">Norm and Unitary Conventions</a>, for the letters and the layer tables.</li>
+<li><a href="n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html">N-Regularity and N-Degeneracy in the Biquaternion Algebra</a>, for the invertibles and the zero-divisor cone.</li>
+<li><a href="kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html">Kr-Regularity and Degeneracy in the Biquaternion Algebra</a>, for the Krein-regular and Krein-degenerate strata.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

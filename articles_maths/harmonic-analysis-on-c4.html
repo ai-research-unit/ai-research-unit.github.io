@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harmonic Analysis on $\mathbb{C}^4$ — Biquaternion Universe</title>
+  <meta name="description" content="The additive group is, as a real topological group, the group. Its characters, its Haar measure, its Fourier transform and its convolution are therefore…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="harmonic-analysis-on-math0"><strong>Harmonic Analysis on $\mathbb{C}^4$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The additive group $\mathbb{C}^4$ is, as a real topological group, the group $\mathbb{R}^8$. Its characters, its Haar measure, its Fourier transform and its convolution are therefore the objects of Euclidean harmonic analysis in eight real dimensions. What the complex structure adds is a second reading: $\mathbb{C}^4$ is also a complex vector space, the multiplication by $i$ is an orthogonal transformation $J$, and the holomorphic exponentials form a complex four-parameter family.</p>
+<p>The article treats the group and its characters, the Fourier transform and its properties, convolution, the Paley–Wiener theorem, the Radon transform, the spherical harmonics of $S^7$, and the Laplacian. The holomorphic analysis is <em>Analysis on $\mathbb{C}^4$</em>; the topology is <em>The Topology of $\mathbb{C}^4$</em>; the differential forms are <em>Differential Forms and Stokes' Theorem</em>; the general Euclidean theory is <em>Fourier Analysis on Euclidean Spaces</em>. The dimension-two analogue is <em>Harmonic Analysis on $\mathbb{C}^2$</em>.</p>
+<p><strong>The harmonic analysis of $\mathbb{C}^4$ is the harmonic analysis of $\mathbb{R}^8$ with a complex bookkeeping.</strong> The complex structure enters through the identification of the dual with $\mathbb{C}^4$ by the Hermitian pairing, through the holomorphic exponentials, and through the decomposition of the spherical harmonics under the unitary group. The holomorphic functions are characterized by the Cauchy–Riemann equations, which the Fourier transform turns into algebraic equations on the frequency side.</p>
+<h2 id="the-additive-group-and-its-characters">The Additive Group and Its Characters</h2>
+<p><strong>$\mathbb{C}^4$ is $\mathbb{R}^8$ with addition; its Haar measure is Lebesgue measure, and its characters are the exponentials of the real-linear functionals.</strong></p>
+<p><strong>Proposition (the group).</strong> The additive group $\mathbb{C}^4$ is a locally compact abelian group isomorphic to $\mathbb{R}^8$ by
+$$
+Q=(Q_t,Q_x,Q_y,Q_z)\longmapsto(q_t,q'_t,q_x,q'_x,q_y,q'_y,q_z,q'_z),
+\qquad Q_\mu=q_\mu+iq'_\mu.
+$$
+The Haar measure is Lebesgue measure $dQ=\prod_\mu dq_\mu\,dq'_\mu$, unique up to a positive constant.</p>
+<p><strong>Definition.</strong> A <strong>character</strong> of $\mathbb{C}^4$ is a continuous homomorphism $\chi:\mathbb{C}^4\to S^1$. Every character is of the form
+$$
+\chi_\zeta(Q)=e^{2\pi i\operatorname{Re}\langle Q,\zeta\rangle},\qquad \zeta\in\mathbb{C}^4,
+$$
+where $\langle Q,\zeta\rangle=\sum_\mu Q_\mu\overline{\zeta_\mu}$ is the Hermitian form.</p>
+<p><em>Proof.</em> A character of $\mathbb{R}^8$ is $x\mapsto e^{2\pi i x\cdot u}$ for a unique $u\in\mathbb{R}^8$; under the identification, $x\cdot u=\operatorname{Re}\langle Q,\zeta\rangle$ for a unique $\zeta\in\mathbb{C}^4$, because the map $\zeta\mapsto\operatorname{Re}\langle\cdot,\zeta\rangle$ is an isomorphism of real vector spaces.</p>
+<p><strong>Proposition (the dual group).</strong> The map $\zeta\mapsto\chi_\zeta$ is an isomorphism of topological groups from $\mathbb{C}^4$ onto the dual group $\widehat{\mathbb{C}^4}$, and
+$$
+(Q,\zeta)\longmapsto e^{2\pi i\operatorname{Re}\langle Q,\zeta\rangle}
+$$
+is a Pontryagin duality pairing.</p>
+<p><em>Proof.</em> The characters form a group under pointwise multiplication with $\chi_\zeta\chi_\eta=\chi_{\zeta+\eta}$; the map is continuous, bijective and open by the identification with $\mathbb{R}^8$.</p>
+<p><strong>Remark (the two pairings).</strong> The Hermitian pairing is complex-linear in $Q$ and conjugate-linear in $\zeta$; the <strong>bilinear pairing</strong> $Q\cdot\zeta=\sum_\mu Q_\mu\zeta_\mu$ is complex-linear in both. <strong>The characters are the exponentials of the real part of either pairing</strong>, since $\operatorname{Re}\langle Q,\zeta\rangle=\operatorname{Re}(Q\cdot\bar\zeta)$. The holomorphic exponentials of the next section use the bilinear pairing and are not unitary.</p>
+<h2 id="the-fourier-transform">The Fourier Transform</h2>
+<p><strong>The Fourier transform on $\mathbb{C}^4$ is the Fourier transform on $\mathbb{R}^8$ written in complex coordinates; it is an isometry of $L^2$ and inverts by the same transform with the opposite sign.</strong></p>
+<p><strong>Definition.</strong> For $f\in L^1(\mathbb{C}^4)$, the <strong>Fourier transform</strong> is
+$$
+\widehat f(\zeta)=\int_{\mathbb{C}^4}f(Q)\,e^{-2\pi i\operatorname{Re}\langle Q,\zeta\rangle}\,dQ,\qquad \zeta\in\mathbb{C}^4.
+$$</p>
+<p><strong>Theorem (inversion and Plancherel).</strong> The Fourier transform extends to a unitary operator
+$$
+\widehat{\phantom f}:L^2(\mathbb{C}^4)\longrightarrow L^2(\mathbb{C}^4)
+$$
+and, for $f$ in the Schwartz class,
+$$
+f(Q)=\int_{\mathbb{C}^4}\widehat f(\zeta)\,e^{2\pi i\operatorname{Re}\langle Q,\zeta\rangle}\,d\zeta,
+\qquad
+\lVert f\rVert_{L^2}=\lVert\widehat f\rVert_{L^2}.
+$$</p>
+<p><em>Proof.</em> Apply the Euclidean Fourier inversion and Plancherel theorems on $\mathbb{R}^8$ through the linear isometry of the first section.</p>
+<p><strong>Proposition (the standard properties).</strong> For $f,g\in\mathcal{S}(\mathbb{C}^4)$:
+1. $\widehat{\partial f/\partial q_\mu}=2\pi i\,\xi_\mu\widehat f$ and $\widehat{\partial f/\partial q'_\mu}=2\pi i\,\xi'_\mu\widehat f$, where $\zeta_\mu=\xi_\mu+i\xi'_\mu$;
+2. $\widehat{f*g}=\widehat f\,\widehat g$ for the convolution $(f*g)(Q)=\int f(Q-R)g(R)\,dR$;
+3. $f(Q)\mapsto f(-Q)$ transforms to $\widehat f(-\zeta)$;
+4. the Hermitian pairing is self-dual: the map $Q\mapsto\langle Q,\zeta\rangle$ is the pairing used in the characters.</p>
+<p><em>Proof.</em> Integrate by parts for the derivatives, apply Fubini for the convolution, and change variables for the reflection. The Euclidean eight-dimensional statements are exactly these.</p>
+<p><strong>Remark (the complex structure on the dual).</strong> The dual $\mathbb{R}^8$ is identified with $\mathbb{C}^4$ by the Hermitian pairing; under this identification the matrix of $J$ on the dual is the transpose, hence also an orthogonal complex structure. <strong>The complex structure on the frequency space is not an extra structure; it is the transpose of the complex structure on the space.</strong> The holomorphic functions on the frequency side are the Fourier images of the solutions of Cauchy–Riemann equations in the space variables, times the appropriate exponential weight.</p>
+<h2 id="holomorphic-exponentials-and-pluriharmonic-functions">Holomorphic Exponentials and Pluriharmonic Functions</h2>
+<p><strong>The holomorphic exponentials $Q\mapsto e^{2\pi i Q\cdot\zeta}$ are entire functions of four variables; the holomorphic functions are exactly the functions whose Fourier transform is supported in a half-space in the appropriate sense.</strong></p>
+<p><strong>Definition.</strong> For $\zeta\in\mathbb{C}^4$, the <strong>holomorphic exponential</strong> is
+$$
+e_\zeta(Q)=e^{2\pi i\sum_\mu Q_\mu\zeta_\mu}=e^{2\pi i Q\cdot\zeta}.
+$$</p>
+<p><strong>Proposition (the algebra).</strong> Every holomorphic exponential is entire, and $e_\zeta\cdot e_\eta=e_{\zeta+\eta}$. The linear span of the holomorphic exponentials is dense in the space of holomorphic functions on $\mathbb{C}^4$ for the topology of uniform convergence on compact sets.</p>
+<p><em>Proof.</em> The exponential of an entire linear function is entire; the product law is the exponential law. The functions $e^{a\cdot Q}$ with $a\in\mathbb{C}^4$ span all polynomials by differentiating in $a$ at $a=0$, and the polynomials are dense in the holomorphic functions on compact sets by the Taylor expansion and Runge approximation on polydiscs.</p>
+<p><strong>Proposition (pluriharmonic functions).</strong> A smooth function $u$ on an open set $U\subset\mathbb{C}^4$ is <strong>pluriharmonic</strong> when its restriction to every complex line is harmonic, equivalently when $\partial\bar\partial u=0$ on $U$, that is, $\partial^2 u/\partial Q_\mu\partial\bar Q_\nu=0$ for all $\mu,\nu$; locally such a function is the real part of a holomorphic function. The pluriharmonic functions form a proper subspace of the harmonic functions: every pluriharmonic function is harmonic, but $u(Q)=q_t q_x$ is harmonic and not pluriharmonic.</p>
+<p><em>Proof.</em> On a complex line the condition is the vanishing of the mixed derivatives along the line; by the local $\bar\partial$-Poincaré lemma, $\partial\bar\partial u=0$ implies locally $u=\operatorname{Re}f$ with $f$ holomorphic. The Laplacian is $4\sum_\mu\partial^2/\partial Q_\mu\partial\bar Q_\mu$, so a pluriharmonic function is harmonic. For $u(q)=q_t q_x$, all pure real second derivatives vanish, so $\Delta u=0$, while $\partial^2 u/\partial Q_t\partial\bar Q_x=1/4\neq0$, so $u$ is not pluriharmonic.</p>
+<p><strong>Remark (the weight and the Paley–Wiener theorem).</strong> A holomorphic function $f$ on $\mathbb{C}^4$ of exponential type has a Fourier transform supported in a subset of the frequency space; the <strong>Paley–Wiener theorem</strong> for $\mathbb{C}^4$ states that $f$ is the Fourier–Laplace transform of a distribution supported in a ball of radius $R$ exactly when $f$ is entire of exponential type at most $2\pi R$ and belongs to the appropriate weighted $L^2$ space. <strong>The holomorphic side is the Fourier side with a complex weight; the real and imaginary parts of the frequency are the arguments of the exponential.</strong></p>
+<h2 id="the-radon-transform-and-the-sphere">The Radon Transform and the Sphere</h2>
+<p><strong>The Radon transform integrates a function over real hyperplanes in $\mathbb{R}^8$; the spherical harmonics of $S^7$ decompose the action of the orthogonal group, and under $\mathrm{U}(4)$ the decomposition is by bidegree.</strong></p>
+<p><strong>Definition.</strong> For $f\in\mathcal{S}(\mathbb{C}^4)$, the <strong>Radon transform</strong> is
+$$
+\mathcal{R}f(\xi,s)=\int_{\operatorname{Re}\langle Q,\xi\rangle=s}f(Q)\,d\sigma(Q),
+$$
+where $\xi\in\mathbb{C}^4\setminus\{0\}$ and $d\sigma$ is the Euclidean area measure on the real hyperplane $\operatorname{Re}\langle Q,\xi\rangle=s$.</p>
+<p><strong>Theorem (the inversion formula).</strong> The Radon transform is injective on the Schwartz class and invertible; in dimension $8$, an even dimension, the inversion formula is the Euclidean Radon inversion formula, which involves the Hilbert transform of the derivative $\partial_s\mathcal{R}f$ in the translation variable together with the integral over the unit sphere $S^7$.</p>
+<p><em>Proof.</em> This is the Radon inversion theorem in $\mathbb{R}^8$; the hyperplanes $\operatorname{Re}\langle Q,\omega\rangle=s$ with $\omega\in S^7$ are the real hyperplanes indexed by the unit normal. The inversion formula and its normalisation are the standard ones for dimension $8$; see <em>Fourier Analysis on Euclidean Spaces</em>.</p>
+<p><strong>Proposition (spherical harmonics on $S^7$).</strong> The restrictions of harmonic homogeneous polynomials of degree $k$ in eight real variables to $S^7$ span the eigenspace of the spherical Laplacian with eigenvalue $k(k+6)$; the dimension is
+$$
+\dim\mathcal{H}_k(S^7)=\binom{k+7}{7}-\binom{k+5}{7}.
+$$
+Under $\mathrm{U}(4)$, the space $\mathcal{H}_k$ decomposes by bidegree $(p,q)$ with $p+q=k$: the polynomials of bidegree $(p,q)$ lie in $\operatorname{Sym}^{p}\mathbb{C}^4\otimes\operatorname{Sym}^{q}\overline{\mathbb{C}^4}$, and the harmonic condition is the kernel of the contraction by the Hermitian metric.</p>
+<p><em>Proof.</em> The harmonic homogeneous polynomials of degree $k$ in $n$ variables have dimension $\binom{k+n-1}{n-1}-\binom{k+n-3}{n-1}$; put $n=8$. Under $\mathrm{U}(4)$ the polynomial ring decomposes into bidegrees $(p,q)$ and the harmonic subspace is the kernel of the Laplacian, which is $\mathrm{U}(4)$-equivariant. The eigenvalues of the spherical Laplacian on $S^{n-1}$ are $k(k+n-2)=k(k+6)$.</p>
+<p><strong>Remark (the complex and real readings).</strong> The sphere $S^7$ is the unit sphere of $\mathbb{C}^4$; its spherical harmonics are the same as those of $\mathbb{R}^8$, but the $\mathrm{U}(4)$-decomposition into bidegrees is an extra structure. <strong>The holomorphic polynomials of degree $p$ restricted to $S^7$ are not harmonic unless multiplied by the appropriate power of $\lvert Q\rvert$; the harmonic projection is the traceless part.</strong></p>
+<h2 id="the-laplacian">The Laplacian</h2>
+<p><strong>The Euclidean Laplacian on $\mathbb{C}^4\cong\mathbb{R}^8$ is the sum of eight second derivatives; in complex coordinates it is four times $\sum_\mu\partial^2/\partial Q_\mu\partial\bar Q_\mu$, and it is invariant under $\mathrm{U}(4)$.</strong></p>
+<p><strong>Definition.</strong> The <strong>Laplacian</strong> is
+$$
+\Delta=\sum_\mu\left(\frac{\partial^2}{\partial q_\mu^2}+\frac{\partial^2}{\partial {q'_\mu}^2}\right)
+=4\sum_\mu\frac{\partial^2}{\partial Q_\mu\,\partial\bar Q_\mu}.
+$$</p>
+<p><strong>Proposition (the fundamental solution).</strong> In real dimension $8$, the fundamental solution of $-\Delta$ is
+$$
+\Phi(Q)=\frac{1}{(8-2)\omega_7}\frac{1}{\lVert Q\rVert^{6}}=\frac{1}{6\,\omega_7\,\lVert Q\rVert^6}=\frac{1}{2\pi^4\lVert Q\rVert^6},
+$$
+where $\omega_7=\lvert S^7\rvert=\pi^4/3$ is the area of the unit seven-sphere; thus $-\Delta\Phi=\delta_0$.</p>
+<p><em>Proof.</em> The fundamental solution of $-\Delta$ in $\mathbb{R}^n$ is $1/((n-2)\omega_{n-1})\lvert x\rvert^{2-n}$ for $n\ge3$; put $n=8$. The area of $S^7$ is $2\pi^{4}/\Gamma(4)=\pi^4/3$, and $(8-2)\omega_7=6\cdot\pi^4/3=2\pi^4$.</p>
+<p><strong>Proposition (the invariance).</strong> The Laplacian commutes with translations and with the unitary group $\mathrm{U}(4)$; its symbol is $-4\pi^2\lVert\zeta\rVert^2$.</p>
+<p><em>Proof.</em> The Euclidean Laplacian is invariant under the orthogonal group; $\mathrm{U}(4)\subset\mathrm{O}(8)$ preserves the Hermitian form and hence the Euclidean metric. Under the Fourier transform, each derivative becomes multiplication by $2\pi i\xi$, giving the symbol.</p>
+<p><strong>Remark (the Green function and the ball).</strong> The Dirichlet problem for the Laplacian on a ball in $\mathbb{C}^4$ is the Euclidean Dirichlet problem in $\mathbb{R}^8$; the Poisson kernel is the eight-dimensional Poisson kernel of the ball. <strong>The complex structure does not change the real Laplacian; the Green function and the Poisson kernel are the Euclidean ones.</strong></p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\mathbb{C}^4\cong\mathbb{R}^8$ as a locally compact abelian group; its characters are $\chi_\zeta(Q)=e^{2\pi i\operatorname{Re}\langle Q,\zeta\rangle}$, and the dual group is $\mathbb{C}^4$.</li>
+<li>The Fourier transform is the eight-dimensional Euclidean transform; it is unitary on $L^2$, exchanges derivatives with multiplication, and turns convolution into product.</li>
+<li>The holomorphic exponentials are $e^{2\pi i Q\cdot\zeta}$; the holomorphic functions are the Fourier–Laplace transforms with complex frequencies, and the Paley–Wiener theorem describes entire functions of exponential type.</li>
+<li>The Radon transform integrates over real hyperplanes in $\mathbb{R}^8$ and inverts by the eight-dimensional Radon formula; the spherical harmonics on $S^7$ have eigenvalues $k(k+6)$ and $\mathrm{U}(4)$-decomposition by bidegree.</li>
+<li>The Laplacian is $\Delta=4\sum_\mu\partial^2/\partial Q_\mu\partial\bar Q_\mu$; its fundamental solution in dimension $8$ is proportional to $\lVert Q\rVert^{-6}$, and the real Dirichlet theory applies unchanged.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\chi_\zeta$</td>
+<td>character $e^{2\pi i\operatorname{Re}\langle Q,\zeta\rangle}$</td>
+</tr>
+<tr>
+<td>$\widehat f$</td>
+<td>Fourier transform on $\mathbb{C}^4\cong\mathbb{R}^8$</td>
+</tr>
+<tr>
+<td>$e_\zeta(Q)=e^{2\pi i Q\cdot\zeta}$</td>
+<td>holomorphic exponential</td>
+</tr>
+<tr>
+<td>$\mathcal{H}_k(S^7)$</td>
+<td>spherical harmonics of degree $k$</td>
+</tr>
+<tr>
+<td>$\Delta=4\sum\partial^2/\partial Q_\mu\partial\bar Q_\mu$</td>
+<td>the Laplacian</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em> and <em>Operator and Calculus Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="analysis-on-c4.html">Analysis on $\mathbb{C}^4$</a>, for holomorphic functions.</li>
+<li><a href="the-topology-of-c4.html">The Topology of $\mathbb{C}^4$</a>, for the sphere $S^7$.</li>
+<li><a href="fourier-analysis-on-euclidean-spaces.html">Fourier Analysis on Euclidean Spaces</a>, for the general Euclidean theory.</li>
+<li><a href="differential-forms-and-stokes-theorem.html">Differential Forms and Stokes' Theorem</a>, for the calculus of forms.</li>
+<li><a href="harmonic-analysis-on-c2.html">Harmonic Analysis on $\mathbb{C}^2$</a>, for the dimension-two analogue.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introduction to the Products, Their Forms and Their Halves — Biquaternion Universe</title>
+  <meta name="description" content="The complex four-dimensional space of The Complex Four-Dimensional Space carries the basis and the scalar–vector split. A product on the space is a map.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="introduction-to-the-products-their-forms-and-their-halves"><strong>Introduction to the Products, Their Forms and Their Halves</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The complex four-dimensional space of <em>The Complex Four-Dimensional Space</em> carries the basis $e_t,\vec e_x,\vec e_y,\vec e_z$ and the scalar–vector split $\tilde Q=Q_t e_t+\vec Q$. A <strong>product</strong> on the space is a map $\mathrm{Product}:\mathbb{B}\times\mathbb{B}\to\mathbb{B}$. The four products of this section answer the four choices of conjugation in the two slots. This article writes none of them. It treats their common frame: the decomposition of a product into a scalar part and a vector part, the form that the scalar part defines, and the symmetric and antisymmetric halves that the exchange of the arguments produces.</p>
+<p><strong>The results.</strong> Every product splits as
+$$
+\mathrm{Product}(\tilde Q_1,\tilde Q_2)=\mathrm{Form}(\tilde Q_1,\tilde Q_2)\,e_t+\mathrm{Vect}\bigl(\mathrm{Product}(\tilde Q_1,\tilde Q_2)\bigr),
+$$
+where the form is the scalar part, $\mathrm{Form}(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}\bigl(\mathrm{Product}(\tilde Q_1,\tilde Q_2)\bigr)$, and the second term lies in the vector subspace. The exchange of the arguments, composed with the coefficientwise conjugation of the value in the sesquilinear case, keeps the class of the product and is an involution. Its two projections give a symmetric half and an antisymmetric half that add back to the product, and the split is unique.</p>
+<p><strong>Where the pieces are owned.</strong> The general theory of the halves is <em>The Symmetric and Antisymmetric Parts of an Algebra Product</em> and <em>The Symmetric and Antisymmetric Parts of a Sesqualgebra Product</em>; the longer sesquilinear development is <em>The Conjugate-Symmetric and Anti-Conjugate-Symmetric Parts of a Sesquilinear Product</em>. The forms of the four products are <em>Comparison of the Four Products, Their Forms and Their Halves</em>, and the names and letters are fixed in <em>Product and Form Conventions</em>.</p>
+<h2 id="the-general-product">The General Product</h2>
+<h3 id="the-space-and-the-scalarvector-split">The Space and the Scalar–Vector Split</h3>
+<p><strong>The element.</strong> An element is $\tilde Q=Q_t e_t+\vec Q$ with $Q_t\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, as in <em>The Complex Four-Dimensional Space</em>. The scalar line $\mathbb{C}e_t$ and the vector subspace $\mathbb{B}_V=\{Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z\}$ meet in $0$ and sum to the space:
+$$
+\mathbb{B}=\mathbb{C}e_t\oplus\mathbb{B}_V .
+$$</p>
+<p><strong>The scalar part and the vector part.</strong> The <strong>scalar part</strong> $\mathrm{Sc}$ returns the coefficient of $e_t$, and the <strong>vector part</strong> $\mathrm{Vect}$ returns the remainder. Explicitly, when $\tilde Q=\lambda e_t+\vec v$,
+$$
+\mathrm{Sc}(\tilde Q)=\lambda,\qquad \mathrm{Vect}(\tilde Q)=\vec v,\qquad \tilde Q=\mathrm{Sc}(\tilde Q)e_t+\mathrm{Vect}(\tilde Q).
+$$
+Both maps are $\mathbb{C}$-linear, and the split is the one of <em>The Centre Subspace and the Vector Subspace</em>.</p>
+<h3 id="the-product-and-its-decomposition">The Product and Its Decomposition</h3>
+<p><strong>Definition (product).</strong> A <strong>product</strong> on the space is a map $\mathrm{Product}:\mathbb{B}\times\mathbb{B}\to\mathbb{B}$. It is <strong>$\mathbb{C}$-bilinear</strong> when it is $\mathbb{C}$-linear in each argument. It is <strong>sesquilinear</strong> when it is $\mathbb{C}$-linear in the first argument and conjugate-linear in the second. A product need not be associative, commutative or unital.</p>
+<p><strong>The two classes.</strong> The difference between the two classes is the second slot: a scalar pulling out of the second argument pulls out as it stands in the bilinear case and conjugated in the sesquilinear case. Both classes are closed under the exchange and the projections below.</p>
+<p><strong>Proposition (the scalar–vector decomposition).</strong> For every product and all $\tilde Q_1,\tilde Q_2$,
+$$
+\boxed{\;\mathrm{Product}(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}\bigl(\mathrm{Product}(\tilde Q_1,\tilde Q_2)\bigr)e_t+\mathrm{Vect}\bigl(\mathrm{Product}(\tilde Q_1,\tilde Q_2)\bigr).\;}
+$$
+The decomposition is unique in each value.</p>
+<p><em>Proof.</em> The space is the direct sum $\mathbb{C}e_t\oplus\mathbb{B}_V$, so every value has one scalar coordinate and three vector coordinates and splits uniquely into its two components.</p>
+<h3 id="the-form-of-a-product">The Form of a Product</h3>
+<p><strong>Definition (form).</strong> The <strong>form of the product</strong> is the scalar part of its value,
+$$
+\mathrm{Form}(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}\bigl(\mathrm{Product}(\tilde Q_1,\tilde Q_2)\bigr).
+$$
+It is a map $\mathbb{B}\times\mathbb{B}\to\mathbb{C}$. When the product is named $f$, its form is written $\mathrm{Form}_f$.</p>
+<p><strong>Proposition (the form has the linearity of the product).</strong> If the product is $\mathbb{C}$-bilinear, its form is $\mathbb{C}$-bilinear. If the product is sesquilinear, its form is sesquilinear.</p>
+<p><em>Proof.</em> The scalar part $\mathrm{Sc}$ is $\mathbb{C}$-linear, and the composition of a linear map with a bilinear or sesquilinear map has the same linearity in each slot. A scalar $\lambda$ pulls out of the second slot as $\lambda$ in the bilinear case and as $\overline{\lambda}$ in the sesquilinear case.</p>
+<p><strong>The scalar part is the form times the identity.</strong> By definition,
+$$
+\mathrm{Sc}\bigl(\mathrm{Product}(\tilde Q_1,\tilde Q_2)\bigr)e_t=\mathrm{Form}(\tilde Q_1,\tilde Q_2)\,e_t,
+$$
+and the product reads
+$$
+\mathrm{Product}(\tilde Q_1,\tilde Q_2)=\mathrm{Form}(\tilde Q_1,\tilde Q_2)\,e_t+\mathrm{Vect}\bigl(\mathrm{Product}(\tilde Q_1,\tilde Q_2)\bigr).
+$$</p>
+<p><strong>The form is not the product.</strong> The form records one complex number for each pair and the vector part records three. A bilinear product on the space has $4\cdot4\cdot4=64$ complex structure constants, the form uses $4\cdot4=16$ of them, and the vector part uses the remaining $48$. A sesquilinear product has the same counts, since the conjugation in the second slot fixes the dependence on the second argument. The form alone therefore does not determine the product.</p>
+<p><strong>The symmetry of the form.</strong> In the bilinear case the form has two orders, $\mathrm{Form}(\tilde Q_1,\tilde Q_2)$ and $\mathrm{Form}(\tilde Q_2,\tilde Q_1)$; it is symmetric when the two agree and antisymmetric when they differ by a sign. In the sesquilinear case the form is compared through the coefficientwise conjugation: it is conjugate-symmetric when $\mathrm{Form}(\tilde Q_1,\tilde Q_2)=\overline{\mathrm{Form}(\tilde Q_2,\tilde Q_1)}$ and anti-conjugate-symmetric when the two are opposite. The four forms of the section are symmetric or conjugate-symmetric; they are the subject of <em>Comparison of the Four Products, Their Forms and Their Halves</em>.</p>
+<h3 id="the-vector-part">The Vector Part</h3>
+<p><strong>Definition (vector part of a product).</strong> The <strong>vector part of the product</strong> is the value with its scalar coordinate removed,
+$$
+\mathrm{Vect}\bigl(\mathrm{Product}(\tilde Q_1,\tilde Q_2)\bigr)=\mathrm{Product}(\tilde Q_1,\tilde Q_2)-\mathrm{Form}(\tilde Q_1,\tilde Q_2)\,e_t .
+$$
+It is a map $\mathbb{B}\times\mathbb{B}\to\mathbb{B}_V$ of the same linearity class as the product.</p>
+<p><strong>The product is its form and its vector part.</strong> The two displays together reconstruct the product:
+$$
+\mathrm{Product}(\tilde Q_1,\tilde Q_2)=\mathrm{Form}(\tilde Q_1,\tilde Q_2)\,e_t+\mathrm{Vect}\bigl(\mathrm{Product}(\tilde Q_1,\tilde Q_2)\bigr).
+$$
+The scalar part carries the form, and the vector part carries the three vector coordinates. The four product articles write the vector part of each product in coordinates.</p>
+<h2 id="the-exchange-and-the-two-halves">The Exchange and the Two Halves</h2>
+<h3 id="the-exchange">The Exchange</h3>
+<p><strong>Definition (the exchange).</strong> Let $f$ be a product. Its <strong>exchange</strong> is
+$$
+\rho(f)(\tilde Q_1,\tilde Q_2)=f(\tilde Q_2,\tilde Q_1)
+$$
+in the bilinear case, and
+$$
+\rho(f)(\tilde Q_1,\tilde Q_2)=\overline{f(\tilde Q_2,\tilde Q_1)}
+$$
+in the sesquilinear case, where the bar is the coefficientwise conjugation of the value.</p>
+<p><strong>The sesquilinear exchange keeps the class.</strong> The bare interchange of the arguments carries a sesquilinear product to a product conjugate-linear in the first slot and linear in the second, of the opposite parity. The conjugation of the value returns the parity, so the exchange is well defined on the class.</p>
+<p><strong>Proposition.</strong> The exchange is additive and involutive, $\rho(f+g)=\rho(f)+\rho(g)$ and $\rho(\rho(f))=f$, and it keeps the class of the product. In the sesquilinear case, with the coefficientwise conjugation,
+$$
+\rho(f)(\lambda\tilde Q_1,\tilde Q_2)=\lambda\,\rho(f)(\tilde Q_1,\tilde Q_2),\qquad
+\rho(f)(\tilde Q_1,\lambda\tilde Q_2)=\overline{\lambda}\,\rho(f)(\tilde Q_1,\tilde Q_2).
+$$</p>
+<p><em>Proof.</em> In the bilinear case both statements are immediate. In the sesquilinear case,
+$$
+\rho(f)(\lambda\tilde Q_1,\tilde Q_2)=\overline{f(\tilde Q_2,\lambda\tilde Q_1)}=\overline{\overline{\lambda}\,f(\tilde Q_2,\tilde Q_1)}=\lambda\,\rho(f)(\tilde Q_1,\tilde Q_2),
+$$
+and
+$$
+\rho(f)(\tilde Q_1,\lambda\tilde Q_2)=\overline{f(\lambda\tilde Q_2,\tilde Q_1)}=\overline{\lambda\,f(\tilde Q_2,\tilde Q_1)}=\overline{\lambda}\,\rho(f)(\tilde Q_1,\tilde Q_2);
+$$
+the involution is $\rho(\rho(f))(\tilde Q_1,\tilde Q_2)=\overline{\overline{f(\tilde Q_1,\tilde Q_2)}}=f(\tilde Q_1,\tilde Q_2)$.</p>
+<p><strong>The general sesqualgebra.</strong> Over a ring with an involution the coefficientwise conjugation is replaced by a compatible involution $c$ of the module, and the exchange is $f^{c}(\tilde Q_1,\tilde Q_2)=c\bigl(f(\tilde Q_2,\tilde Q_1)\bigr)$. The compatibility and the two parity classes are <em>The Symmetric and Antisymmetric Parts of a Sesqualgebra Product</em>.</p>
+<h3 id="the-two-projections">The Two Projections</h3>
+<p><strong>Definition (the two halves).</strong> For a product $f$ of the class put
+$$
+f^{\mathrm s}=\tfrac12\bigl(f+\rho(f)\bigr),\qquad f^{\mathrm a}=\tfrac12\bigl(f-\rho(f)\bigr).
+$$
+The product $f^{\mathrm s}$ is the <strong>symmetric part</strong> or <strong>symmetric half</strong> of $f$, and $f^{\mathrm a}$ is the <strong>antisymmetric part</strong> or <strong>antisymmetric half</strong>. In the sesquilinear case the longer names are <strong>conjugate-symmetric</strong> and <strong>anti-conjugate-symmetric</strong>.</p>
+<p><strong>Proposition (the reconstruction).</strong> For all $\tilde Q_1,\tilde Q_2$,
+$$
+\boxed{\;f=f^{\mathrm s}+f^{\mathrm a},\qquad \rho(f^{\mathrm s})=f^{\mathrm s},\qquad \rho(f^{\mathrm a})=-f^{\mathrm a}.\;}
+$$
+Both halves are products of the same class as $f$.</p>
+<p><em>Proof.</em> The sum of the definitions is $f$. The two relations are $\rho(f^{\mathrm s})=\tfrac12(\rho f+f)=f^{\mathrm s}$ and $\rho(f^{\mathrm a})=\tfrac12(\rho f-f)=-f^{\mathrm a}$. Addition and scalar multiplication keep the class, and $\tfrac12\in\mathbb{C}$.</p>
+<p><strong>Theorem (uniqueness of the split).</strong> If $f=g+h$ with $\rho(g)=g$ and $\rho(h)=-h$, then $g=f^{\mathrm s}$ and $h=f^{\mathrm a}$.</p>
+<p><em>Proof.</em> Apply $\rho$ to the sum: $\rho(f)=g-h$. Adding the two displays gives $2g=f+\rho(f)$ and subtracting them gives $2h=f-\rho(f)$; the two quotients by $2$ are the halves.</p>
+<h3 id="what-the-two-halves-are">What the Two Halves Are</h3>
+<p><strong>The symmetric half.</strong> It is fixed by the exchange:
+$$
+f^{\mathrm s}(\tilde Q_1,\tilde Q_2)=f^{\mathrm s}(\tilde Q_2,\tilde Q_1)
+$$
+in the bilinear case, and
+$$
+f^{\mathrm s}(\tilde Q_1,\tilde Q_2)=\overline{f^{\mathrm s}(\tilde Q_2,\tilde Q_1)}
+$$
+in the sesquilinear case. The first is a commutative product and the second a conjugate-commutative one. The antisymmetric half is negated by the exchange:
+$$
+f^{\mathrm a}(\tilde Q_1,\tilde Q_2)=-f^{\mathrm a}(\tilde Q_2,\tilde Q_1),\qquad
+f^{\mathrm a}(\tilde Q_1,\tilde Q_2)=-\overline{f^{\mathrm a}(\tilde Q_2,\tilde Q_1)} .
+$$</p>
+<p><strong>The diagonal.</strong> For a bilinear product the antisymmetric half vanishes at equal arguments, $f^{\mathrm a}(\tilde Q,\tilde Q)=0$, and the symmetric half reproduces the square, $f^{\mathrm s}(\tilde Q,\tilde Q)=f(\tilde Q,\tilde Q)$. For a sesquilinear product,
+$$
+f^{\mathrm s}(\tilde Q,\tilde Q)=\tfrac12\bigl(f(\tilde Q,\tilde Q)+\overline{f(\tilde Q,\tilde Q)}\bigr),\qquad
+f^{\mathrm a}(\tilde Q,\tilde Q)=\tfrac12\bigl(f(\tilde Q,\tilde Q)-\overline{f(\tilde Q,\tilde Q)}\bigr);
+$$
+the second need not vanish, and the two parts are the parts of the value fixed and negated by the coefficientwise conjugation.</p>
+<p><strong>The extreme cases.</strong> A bilinear product is commutative exactly when $f^{\mathrm a}=0$ and anticommutative exactly when $f^{\mathrm s}=0$. In the sesquilinear case the antisymmetric half vanishes exactly when the product is fixed by the exchange and the symmetric half exactly when it is negated.</p>
+<p><strong>The names refer to the exchange alone.</strong> The symmetric half is the part fixed by the exchange and the antisymmetric half the part negated; nothing about the Jordan identity or the Jacobi identity is built into the names. Those identities are further conditions on a product. The symmetric half of an associative product is a Jordan product, and the antisymmetric half of an associative product is a Lie bracket; outside the associative case either can fail. The two identities and their criteria are <em>The Symmetric and Antisymmetric Parts of an Algebra Product</em> and <em>The Symmetric and Antisymmetric Parts of a Sesqualgebra Product</em>.</p>
+<h3 id="the-form-and-the-two-halves">The Form and the Two Halves</h3>
+<p><strong>The form splits with the product.</strong> Let $\mathrm{Form}_{f^{\mathrm s}}$ and $\mathrm{Form}_{f^{\mathrm a}}$ be the forms of the two halves. In the bilinear case,
+$$
+\mathrm{Form}_{f^{\mathrm s}}(\tilde Q_1,\tilde Q_2)=\tfrac12\bigl(\mathrm{Form}_f(\tilde Q_1,\tilde Q_2)+\mathrm{Form}_f(\tilde Q_2,\tilde Q_1)\bigr),
+$$
+$$
+\mathrm{Form}_{f^{\mathrm a}}(\tilde Q_1,\tilde Q_2)=\tfrac12\bigl(\mathrm{Form}_f(\tilde Q_1,\tilde Q_2)-\mathrm{Form}_f(\tilde Q_2,\tilde Q_1)\bigr).
+$$
+In the sesquilinear case the same formulas hold with $\overline{\mathrm{Form}_f(\tilde Q_2,\tilde Q_1)}$ in the second place.</p>
+<p><em>Proof.</em> Apply the $\mathbb{C}$-linear map $\mathrm{Sc}$ to the definitions of $f^{\mathrm s}$ and $f^{\mathrm a}$ and use $\mathrm{Sc}\bigl(\overline{X}\bigr)=\overline{\mathrm{Sc}(X)}$ in the sesquilinear case.</p>
+<p><strong>Consequence.</strong> If the form is fixed by the exchange, the antisymmetric half has zero form, $\mathrm{Form}_{f^{\mathrm a}}=0$, and the symmetric half carries the whole form. The scalar part of a product therefore splits in the same two projections as the product.</p>
+<h2 id="the-four-products-of-this-section">The Four Products of This Section</h2>
+<p><strong>The slots.</strong> The four products of the section answer the four choices of conjugation in the two slots. The first slot carries the identity or the quaternionic conjugation ${}^{\natural}$, and the second carries the identity or the Hermitian conjugation ${}^{*}$; the two conjugations are two of <em>The Four Conjugations</em>. None of the four coordinate rules is written here. The four product articles write them, with their sixteen-entry tables and their scalar–vector displays.</p>
+<p><strong>What each one carries.</strong> Each of the four products is bilinear or sesquilinear, so §<em>The Form of a Product</em> gives its form and §<em>The Exchange and the Two Halves</em> gives its two halves. The four forms and their comparison are <em>Comparison of the Four Products, Their Forms and Their Halves</em>. The names and the letters of the products and the forms are <em>Product and Form Conventions</em>.</p>
+<h2 id="summary">Summary</h2>
+<p>The complex four-dimensional space splits into the scalar line and the vector subspace, $\mathbb{B}=\mathbb{C}e_t\oplus\mathbb{B}_V$. Every product therefore splits its value into a scalar part and a vector part,
+$$
+\mathrm{Product}(\tilde Q_1,\tilde Q_2)=\mathrm{Form}(\tilde Q_1,\tilde Q_2)e_t+\mathrm{Vect}\bigl(\mathrm{Product}(\tilde Q_1,\tilde Q_2)\bigr),
+$$
+where the form $\mathrm{Form}(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}\bigl(\mathrm{Product}(\tilde Q_1,\tilde Q_2)\bigr)$ is the scalar part and inherits the linearity of the product. The form carries $16$ of the $64$ complex structure constants of a product and the vector part the other $48$; the form alone does not determine the product.</p>
+<p>The exchange $\rho(f)(\tilde Q_1,\tilde Q_2)=f(\tilde Q_2,\tilde Q_1)$ in the bilinear case and $\overline{f(\tilde Q_2,\tilde Q_1)}$ in the sesquilinear case keeps the class and is an involution. Its two projections $f^{\mathrm s}=\tfrac12(f+\rho f)$ and $f^{\mathrm a}=\tfrac12(f-\rho f)$ are the symmetric and antisymmetric halves. They satisfy $f=f^{\mathrm s}+f^{\mathrm a}$, the split is unique, the symmetric half is fixed by the exchange and the antisymmetric half is negated. For a bilinear product the antisymmetric half vanishes on the diagonal; for a sesquilinear product its diagonal is the part of the value negated by the coefficientwise conjugation. The form splits along with the product, and a form fixed by the exchange has a scalar-free antisymmetric half. The four products of the section are the four choices of conjugation in the two slots.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}$, $\mathbb{B}_V$</td>
+<td>the complex four-dimensional space; its vector subspace of the three vector units</td>
+</tr>
+<tr>
+<td>$\mathrm{Sc}$, $\mathrm{Vect}$</td>
+<td>the scalar part, the coefficient of $e_t$; the vector part, the remaining three coordinates</td>
+</tr>
+<tr>
+<td>$\mathrm{Product}(\tilde Q_1,\tilde Q_2)$</td>
+<td>a product on the space, bilinear or sesquilinear</td>
+</tr>
+<tr>
+<td>$\mathrm{Form}(\tilde Q_1,\tilde Q_2)$</td>
+<td>the form of the product, its scalar part</td>
+</tr>
+<tr>
+<td>$\rho(f)$</td>
+<td>the exchange: the interchange of the arguments, with the coefficientwise conjugation of the value in the sesquilinear case</td>
+</tr>
+<tr>
+<td>$f^{\mathrm s}$, $f^{\mathrm a}$</td>
+<td>the symmetric and antisymmetric halves, $\tfrac12(f+\rho f)$ and $\tfrac12(f-\rho f)$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>, for the basis, the coordinates and the scalar–vector split.</li>
+<li><a href="the-four-conjugations.html">The Four Conjugations</a>, for ${}^{\natural}$, ${}^{*}$ and the other two.</li>
+<li><a href="the-symmetric-and-antisymmetric-parts-of-an-algebra-product.html">The Symmetric and Antisymmetric Parts of an Algebra Product</a>, for the bilinear exchange, the halves and their identities.</li>
+<li><a href="the-symmetric-and-antisymmetric-parts-of-a-sesqualgebra-product.html">The Symmetric and Antisymmetric Parts of a Sesqualgebra Product</a>, for the sesquilinear exchange and its adaptation.</li>
+<li><a href="the-conjugate-symmetric-and-anti-conjugate-symmetric-parts-of-a-sesquilinear-product.html">The Conjugate-Symmetric and Anti-Conjugate-Symmetric Parts of a Sesquilinear Product</a>, for the long sesquilinear development.</li>
+<li><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>, for the four forms.</li>
+<li><a href="product-and-form-conventions.html">Product and Form Conventions</a>, for the names and the letters of the products and the forms.</li>
+<li><a href="the-plain-bilinear-product.html">The Plain Bilinear Product</a>, <a href="the-quaternionic-bilinear-product.html">The Quaternionic Bilinear Product</a>, <a href="the-plain-sesquilinear-product.html">The Plain Sesquilinear Product</a> and <a href="the-quaternionic-sesquilinear-product.html">The Quaternionic Sesquilinear Product</a>, for the four products of this section.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
