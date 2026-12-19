@@ -2,11 +2,11 @@
 
 ## Introduction
 
-This article is the entry point to the mathematical corpus and describes how its articles are organised. It states what the corpus contains, the six parts and the five-slot spine they share, the object ladder, the ordering rules that decide where an article belongs, the boundaries between the parts and the local tests they give, the synthetic progression, the method by which the corpus is learnt, and the two exclusions — applications and physics. It introduces no mathematics of its own beyond the examples that make the organisation intelligible.
+This article is the entry point to the mathematical corpus and describes how its articles are organised. It states what the corpus contains, the seven parts and the five-slot spine they share, the object ladder, the ordering rules that decide where an article belongs, the boundaries between the parts and the local tests they give, the synthetic progression, the method by which the corpus is learnt, and the two exclusions — applications and physics. It introduces no mathematics of its own beyond the examples that make the organisation intelligible.
 
 The notation the articles assume is gathered separately, in the seven companions of *Algebra and Element Conventions*. That article and its companions stand with this one in the front matter of the menu, outside the parts; what follows concerns the organisation alone.
 
-## The Six Parts
+## The Seven Parts
 
 ### Part I : Algebra
 
@@ -20,7 +20,7 @@ Topology is what becomes available once a **distance** is placed on the objects 
 
 ### Part III : Analysis
 
-Analysis is what becomes available once a distance is used **quantitatively**, through the two limits that need more than a topology: the **derivative**, which needs a norm, and the **integral**, which needs a measure. From the derivative come the differential calculus on normed spaces, the smooth manifolds it defines, and the differential topology those support — differential forms and Stokes' theorem, bundles, connections and curvature, characteristic classes; from the calculus come the differential equations, and, once the smooth structure is in place, the Lie groups. From the measure come integration and the modes of convergence, the analytic functions, the transform theory, the distributions and the spectral theory. The part closes with the two measure-theoretic subjects that only a limit can define, probability and ergodic theory, and with information theory, the dynamical systems those support and fractal analysis. The general analysis that underlies the per-system articles is deliberately thin: each transform, each integral and each special function is developed in the category of the system to which it belongs, in Part VI.
+Analysis is what becomes available once a distance is used **quantitatively**, through the two limits that need more than a topology: the **derivative**, which needs a norm, and the **integral**, which needs a measure. From the derivative come the differential calculus on normed spaces, the smooth manifolds it defines, and the differential topology those support — differential forms and Stokes' theorem, bundles, connections and curvature, characteristic classes; from the calculus come the differential equations, and, once the smooth structure is in place, the Lie groups. From the measure come integration and the modes of convergence, the analytic functions, the transform theory, the distributions and the spectral theory. The part closes with the two measure-theoretic subjects that only a limit can define, probability and ergodic theory, and with information theory, the dynamical systems those support and fractal analysis. The general analysis that underlies the per-system articles is deliberately thin: each transform, each integral and each special function is developed in the category of the system to which it belongs, in Parts VI and VII.
 
 ### Part IV : Geometry
 
@@ -28,7 +28,7 @@ Geometry takes the **distance as an object** rather than as a tool. It adds no n
 
 ### Part V : Catalogues
 
-Parts I to IV are organised by structure, and Part VI by system. Part V is organised by **object**. Its four categories are the four structural parts of the corpus — *Catalogue of Algebra*, *Catalogue of Topology*, *Catalogue of Analysis* and *Catalogue of Geometry* — and each of their articles is a transversal list of the objects of one kind that the corpus meets. A geometry is a structure placed on a topological space, so the forms are listed with the objects of the algebra and the groups that act on them with the geometry. A catalogue of fields collects every field, a catalogue of forms every form with its signature, a catalogue of spaces every space. The part answers the question that a progression by parts cannot: which objects have been met, and how do they compare.
+Parts I to IV are organised by structure, and Parts VI and VII by system. Part V is organised by **object**. Its four categories are the four structural parts of the corpus — *Catalogue of Algebra*, *Catalogue of Topology*, *Catalogue of Analysis* and *Catalogue of Geometry* — and each of their articles is a transversal list of the objects of one kind that the corpus meets. A geometry is a structure placed on a topological space, so the forms are listed with the objects of the algebra and the groups that act on them with the geometry. A catalogue of fields collects every field, a catalogue of forms every form with its signature, a catalogue of spaces every space. The part answers the question that a progression by parts cannot: which objects have been met, and how do they compare.
 
 The catalogues are the one part that adds no structure and proves no theorem. Their articles obey a rule of their own:
 
@@ -41,9 +41,13 @@ A catalogue lists examples and non-examples side by side. Beside the objects tha
 
 A catalogue also records a warning where an object is expected and does not appear — $\mathbb{H}$ is a division ring but not a field, $\mathbb{O}$ is a division algebra but not a ring, the orthogonal group is not a group-layer object because it is defined by a form — each with the article in which the object is introduced. Every list is assembled from the introductions and the *Summary of Notation* sections of the articles of Parts I to IV, which is what keeps it true as the corpus grows.
 
-### Part VI : Synthetic Studies
+### Part VI : Non-Complex Studies
 
-Parts I to IV develop the general theory layer by layer. Part VI reverses the direction and studies one system at a time, taking each system through the whole ladder. Its categories are the number systems and their relatives — the Booleans, the naturals, the integers, the rationals, the reals, the complex numbers, the split-complex numbers, the dual numbers, the quaternions, the split-quaternions, the biquaternions, the split-biquaternions and the octonions — and its articles take that system through Parts I to IV. Part VI is described in *The Synthetic Progression* below.
+Parts I to IV develop the general theory layer by layer. Part VI reverses the direction and studies one system at a time, taking each system through the whole ladder. It gathers the categories whose coefficient ring is **not** $\mathbb{C}$: the Booleans, the naturals, the integers, the rationals, the reals, the split-complex numbers, the dual numbers, the quaternions, the split-quaternions, the split-biquaternions and the real matrix algebras $M_n(\mathbb{R})$. Its articles take each system through Parts I to IV. The split and degenerate systems are here because their coefficient ring is $\mathbb{R}$ or $\mathbb{C}_{\mathrm{spl}}$, not $\mathbb{C}$.
+
+### Part VII : Complex Studies
+
+Part VII completes the synthetic traversal with the categories whose coefficient field **is** $\mathbb{C}$: the complex numbers, the duo-complex numbers (the space $\mathbb{C}^2$), the reduced biquaternions, the space $\mathbb{C}^4$, the biquaternions, the complex matrix algebras $M_n(\mathbb{C})$ and $M_2(\mathbb{C})$ to $M_6(\mathbb{C})$, and the structural comparison around the biquaternions. The two synthetic Parts share their method and differ only in the coefficient ring; the complexification of a real system is the passage from Part VI to Part VII.
 
 The sizes of the parts are deliberately not recorded here. Articles are written continuously, so a census that is accurate today is stale tomorrow; the menu is the only authority on what exists and on what is still planned. What is stable is the structure, and the structure is what the rest of this article describes.
 
@@ -147,7 +151,7 @@ Applying the test explains several placements that might otherwise look arbitrar
 - A **derivative** needs a linear structure and a limit, so it belongs to Part III, and in the linear-spaces slot because the linear structure is what it differentiates. The smooth manifolds and the differential topology that the derivative defines belong to the same part, since a smooth structure is a differentiable one.
 - A **Lie group** needs the derivative and the smooth structure, both of which are introduced in Part III, so it is a **further subject** of Part III, at the open end of the ladder and after the calculus. A Lie group is a group that is also a smooth manifold, and a smooth manifold needs the derivative. The Lie-group articles therefore do not sit in the group slot of Analysis, where they would anticipate the calculus; they come further on, once the calculus and the smooth manifolds have been introduced, as *Lie Groups*. Its **Lie algebra**, by contrast, is a module with an alternating bilinear bracket satisfying the Jacobi identity, and that is pure algebra: it stays in Part I. The passage between the two — the exponential map, the correspondence, the adjoint representation — travels with the group, because it is the passage that needs the derivative.
 - The **orthogonal and special orthogonal groups** are defined as the transformations preserving a form, and a form is a structure of Part I. They are not group-theory objects. Because they are the motions of a space, read from a chosen form, they belong to Part IV, together with the isometries and the rotations that form generates.
-- A **rotation** is not an algebra word. It requires an orientation and a measure, and both require the distance. Rotations belong to Part IV and to the geometry slot of each Part VI system.
+- A **rotation** is not an algebra word. It requires an orientation and a measure, and both require the distance. Rotations belong to Part IV and to the geometry slot of each synthetic system.
 
 The ordering also explains why algebra can be presented, as it is here, with no warning that topology will follow: it is a complete subject on its own. The converse is false, which is the sense in which algebra is more fundamental than topology.
 
@@ -166,13 +170,13 @@ When a category introduces a new structure, it absorbs every earlier object that
 | A topological norm and its distance | Topology on Linear Spaces; Topology on Algebras with a degree-2 form; Topology on Sesqualgebras with a degree-2 form | linear spaces, algebras | normed and Banach spaces; positivity; the completion |
 | The derivative and the measure | the whole of Part III | all of the above | differential calculus; smooth manifolds; differential topology; measure; the Haar measure and invariant integration; analytic functions; spectral theory; probability and ergodic theory; the Lie groups |
 | A chosen distance | Part IV : Geometry | forms, groups, manifolds | curvature and geodesics; Riemannian, metric, symplectic, Kähler and Calabi–Yau geometry; the isometries and the form-defined classical groups; spin geometry |
-| Everything at once | every Part VI category | one system at a time | the whole ladder, per system |
+| Everything at once | every synthetic category | one system at a time | the whole ladder, per system |
 
 The same object therefore appears at several depths, and that is intended. The quaternion group $Q_8$ is a group. The group of unit quaternions is a Lie group (in *Lie Groups*, Part III). Its representations belong to the representation theory of the algebras (in *Linear Spaces over Algebras*), and its harmonic analysis belongs to the quaternion category of Part VI. Nothing is repeated: each article adds the structure that its category owns.
 
 An important corollary: **an object is not moved merely because a later structure could be placed on it.** The rule applies only when an article actually uses the new structure. The integers are a ring (in *Rings and Fields*) and also, with the discrete distance, a topological group (in *Topology on Groups*) and a locally compact group — but the article on the integers as a ring stays in *Rings and Fields*, because it reasons with the ring structure alone.
 
-**Part V is outside the correspondence.** *Catalogues* is not a layer and carries no new structure: its categories cut across the five slots rather than repeating them, and its articles gather the objects of Parts I to IV into lists without adding to them. It is placed after the four parts, whose objects it lists, and before *Synthetic Studies*.
+**Part V is outside the correspondence.** *Catalogues* is not a layer and carries no new structure: its categories cut across the five slots rather than repeating them, and its articles gather the objects of Parts I to IV into lists without adding to them. It is placed after the four parts, whose objects it lists, and before *Non-Complex Studies* and *Complex Studies*.
 
 ## The Three Boundaries
 
@@ -212,7 +216,7 @@ This line adds no structure, and that is what separates it from the other two: i
 
 ### Geometry is a part, and it is not a layer
 
-Since geometry begins with a distance, and the distance is what Part II introduces, geometry adds no rung to the object ladder. It is the second intent of the layer that owns the distance, and because the distance can be placed on the object of every rung, it is read at every rung: its categories follow the same slots as the spine, from the distance as an object to the synthesis with analysis. It is made a part because it is large, self-contained and asks a different question of the same structure, and it is placed last because the reading uses the derivative and the measure of Analysis: its curvature and its geodesics are differential, and its synthesis with analysis is integral. That is why the geometry articles do not sit with the forms and the Clifford algebras, and why each Part VI system carries a geometry slot.
+Since geometry begins with a distance, and the distance is what Part II introduces, geometry adds no rung to the object ladder. It is the second intent of the layer that owns the distance, and because the distance can be placed on the object of every rung, it is read at every rung: its categories follow the same slots as the spine, from the distance as an object to the synthesis with analysis. It is made a part because it is large, self-contained and asks a different question of the same structure, and it is placed last because the reading uses the derivative and the measure of Analysis: its curvature and its geodesics are differential, and its synthesis with analysis is integral. That is why the geometry articles do not sit with the forms and the Clifford algebras, and why each synthetic system carries a geometry slot.
 
 ## Boundary Tests
 
@@ -284,12 +288,12 @@ A theorem about all topological spaces is topology; a theorem about the geometry
 
 For the same reason the *Automorphisms and Derivations* article of a system sits in that system's Geometry slot: the automorphism group and its derivation space are read as the symmetries of the algebra — its motions — which is the geometric intent even when only algebraic tools are used, so the placement stands for the real system too, where both invariants are trivial, the triviality being a result and not a change of subject.
 
-### The tests for Parts V and VI
+### The tests for Parts V, VI and VII
 
-The last two parts are not layers, and their tests are different in kind.
+The last three parts are not layers, and their tests are different in kind.
 
 - **Part V : Catalogues.** A catalogue introduces no structure and proves no theorem, so its test is not what it may use but what it may do: it names an object and points to the article that introduces it. It may name anything from any part, because naming a structure is not using it.
-- **Part VI : Synthetic Studies.** A system article may use the whole ladder, because it is written once the ladder is complete. Its test is not the layer but the **system**: it may use any part, but only for the one system it treats.
+- **Parts VI and VII : Non-Complex Studies and Complex Studies.** A system article may use the whole ladder, because it is written once the ladder is complete. Its test is not the layer but the **system**, and the Part is fixed by the coefficient ring: $\mathbb{C}$ in Part VII, anything else in Part VI. It may use any part, but only for the one system it treats.
 
 ### Quick reference
 
@@ -300,11 +304,12 @@ The last two parts are not layers, and their tests are different in kind.
 | the derivative, the smooth structure, a measure or an integral | Part III : Analysis |
 | a chosen distance or form read as an object — its shape, its motions or its figures | Part IV : Geometry |
 | nothing of its own; names and pointers only | Part V : Catalogues |
-| the whole ladder, applied to one system at a time | Part VI : Synthetic Studies |
+| the whole ladder, applied to one system at a time, coefficient ring not $\mathbb{C}$ | Part VI : Non-Complex Studies |
+| the whole ladder, applied to one system at a time, coefficient field $\mathbb{C}$ | Part VII : Complex Studies |
 
 ## The Synthetic Progression
 
-Parts I to IV are general: each category is about a structure, and the objects of that category are whatever satisfies it. Part V is transversal: its categories cut across the four, and each of its articles lists the objects of one kind. Part VI is concrete: each category is a single system, and the article slots are the parts of the general theory applied to that system. The slots recur across the systems:
+Parts I to IV are general: each category is about a structure, and the objects of that category are whatever satisfies it. Part V is transversal: its categories cut across the four, and each of its articles lists the objects of one kind. Parts VI and VII are concrete: each category is a single system, and the article slots are the parts of the general theory applied to that system. The slots recur across the systems:
 
 > Algebra · Topology · Geometry · Representations · Analysis · Integration · Spectral Theory · Special Functions · Harmonic Analysis
 
@@ -340,7 +345,7 @@ Three remarks on the progression.
 
 The order of the parts is an order of **dependency**, not an order of **study**. Rule 2 fixes what may be built on what; it does not say that the whole of Algebra must be read before Topology is opened. A subject is placed where its prerequisites first exist, and the placement is exact — but a reader needs only *enough* of a prerequisite to enter the next part, not all of it. The corpus is meant to be learnt by **successive paths**.
 
-A path runs through the six parts at one depth, in the order the parts are given, and then the reader returns to the beginning and runs the same path again, a level deeper. Each pass is a cycle:
+A path runs through the seven parts at one depth, in the order the parts are given, and then the reader returns to the beginning and runs the same path again, a level deeper. Each pass is a cycle:
 
 > basic Algebra → basic Topology → basic Analysis → basic Geometry → a first Catalogue → a first Synthetic study → and then the second cycle, deeper than the first.
 
@@ -358,7 +363,7 @@ Further cycles continue in the same way, through the systems that remain, to the
 
 **Why a path and not a part at a time.** The corpus is built so that each layer adds exactly one structure, and the same object therefore appears at every depth. A first cycle shows an object at one depth; a later cycle re-reads it with more structure around it. The recurrence is the point: *distance* is crossed early, with metric spaces, and returns in general topology; a *group* is crossed as a group, and returns as a topological group, a Lie group and a symmetry. Reading a whole part to the end before opening the next hides that recurrence and delays the crossing that gives the corpus its shape.
 
-**A cycle is complete when all six parts have been entered**, not when any one of them is finished. The synthetic study closes the cycle, because a system exercises the whole ladder at once and shows where the ladder stops for that system: $\mathbb{N}$ supports an algebra and a topology but no analysis, and the corpus says so. Later cycles carry a richer system, and the stopping point moves.
+**A cycle is complete when all seven parts have been entered**, not when any one of them is finished. The synthetic study closes the cycle, because a system exercises the whole ladder at once and shows where the ladder stops for that system: $\mathbb{N}$ supports an algebra and a topology but no analysis, and the corpus says so. Later cycles carry a richer system, and the stopping point moves.
 
 **The depth is carried by the ladder, not by the cycle count.** Within a cycle the reader advances up the spine as far as the time allows, and the next cycle begins one rung deeper. Nothing forces a cycle to exhaust a part; what it must do is enter every part and leave the ladder one rung higher than it found it.
 
@@ -388,11 +393,11 @@ Where a physical interpretation exists and is worth stating, it belongs to the b
 
 ## Summary
 
-The mathematical corpus is organised in six parts. Part I, Algebra, builds the objects — sets, groups, rings and fields, linear spaces, algebras — and carries the **form** and its **algebraic norm**, whose values lie in the ring or the algebra; what it lacks is a **length**, that is a norm selected to take positive real values. Part II, Topology, makes that selection — the **topological norm** — and places the distance it defines on each object of Part I in turn, with *Topology on Linear Spaces* for the norm and *Topology on Algebras with a degree-2 form* for the topological reading of a form, together with the algebraic topology, the sheaves and the algebraic geometry built on its cohomology. Part III, Analysis, uses the derivative and the measure that the distance supplies — the differential calculus, the smooth manifolds and the differential topology, the Lie groups, the integration, the analytic functions, the spectral theory, the differential equations, and the probability and ergodic theory, information theory, dynamical systems and fractal analysis that only a limit can define. Part IV, Geometry, reads the distance as an object rather than as a tool: its shape, its motions, its figures and its settings, its synthesis with analysis in Hodge theory, the index theorem and the geometric flows, and its further subjects Arithmetic Tensor Geometry and Fractal Geometry. Part V, Catalogues, gathers the objects of Parts I to IV into transversal lists, one kind of object per article, naming each object and pointing to the articles that introduce it without introducing or proving anything. Part VI, Synthetic Studies, re-traverses the whole ladder one system at a time, from the Booleans to the octonions.
+The mathematical corpus is organised in seven parts. Part I, Algebra, builds the objects — sets, groups, rings and fields, linear spaces, algebras — and carries the **form** and its **algebraic norm**, whose values lie in the ring or the algebra; what it lacks is a **length**, that is a norm selected to take positive real values. Part II, Topology, makes that selection — the **topological norm** — and places the distance it defines on each object of Part I in turn, with *Topology on Linear Spaces* for the norm and *Topology on Algebras with a degree-2 form* for the topological reading of a form, together with the algebraic topology, the sheaves and the algebraic geometry built on its cohomology. Part III, Analysis, uses the derivative and the measure that the distance supplies — the differential calculus, the smooth manifolds and the differential topology, the Lie groups, the integration, the analytic functions, the spectral theory, the differential equations, and the probability and ergodic theory, information theory, dynamical systems and fractal analysis that only a limit can define. Part IV, Geometry, reads the distance as an object rather than as a tool: its shape, its motions, its figures and its settings, its synthesis with analysis in Hodge theory, the index theorem and the geometric flows, and its further subjects Arithmetic Tensor Geometry and Fractal Geometry. Part V, Catalogues, gathers the objects of Parts I to IV into transversal lists, one kind of object per article, naming each object and pointing to the articles that introduce it without introducing or proving anything. Part VI, Non-Complex Studies, and Part VII, Complex Studies, re-traverse the whole ladder one system at a time, the first for the systems whose coefficient ring is not $\mathbb{C}$, the second for the systems over $\mathbb{C}$; the progression runs from the Booleans to the biquaternions.
 
 Parts I to III share one five-slot spine — Foundations, Groups, Rings and Fields, Linear Spaces, Algebras — and each part adds its own further subjects after them. The spine follows the object ladder, in which each layer adds exactly one structure to the layer above. Geometry is not a layer and adds no structure, but the distance can be placed on the object of every rung, so geometry is read at every rung and its categories follow the same slots in the same order — *Foundations of Geometry*, *Geometry on Groups*, *Geometry on Rings and Fields*, *Geometry on Linear Spaces*, *Geometry on Algebras* — closing with its further subjects, *Geometric Analysis*, *Arithmetic Tensor Geometry* and *Fractal Geometry*.
 
-The order of the parts is an order of dependency, not an order of study. The corpus is learnt by **successive paths**: a cycle runs through the six parts at one depth — basic Algebra, basic Topology, basic Analysis, basic Geometry, a first catalogue and a first synthetic study, the natural numbers — and then the reader returns to the beginning and runs the same path one rung deeper.
+The order of the parts is an order of dependency, not an order of study. The corpus is learnt by **successive paths**: a cycle runs through the seven parts at one depth — basic Algebra, basic Topology, basic Analysis, basic Geometry, a first catalogue, a first non-complex synthetic study and a first complex synthetic study — and then the reader returns to the beginning and runs the same path one rung deeper.
 
 Three rules fix the placement of every article. No category may use a structure it has not yet introduced, and no article may use a concept — an example included, since an example is a use — that a later article introduces. The parts are strictly ordered, and algebra, which needs no distance, is the most fundamental. And an object re-read through a new structure belongs to the new category, not the old one: the Lie groups are further subjects of Analysis, placed after the calculus they need, and the isometries and the form-defined classical groups are geometry articles, once a form is read as a motion.
 
@@ -406,13 +411,13 @@ The corpus is pure mathematics. No article is about an application of mathematic
 
 | Symbol | Meaning |
 |---|---|
-| Part I, II, III, IV, V, VI | Algebra, Topology, Analysis, Geometry, Catalogues, Synthetic Studies |
+| Part I, II, III, IV, V, VI, VII | Algebra, Topology, Analysis, Geometry, Catalogues, Non-Complex Studies, Complex Studies |
 | Foundations, Groups, Rings and Fields, Linear Spaces, Algebras, Further subjects | the five-slot spine shared by Parts I to III, and the further subjects each part adds after it |
 | Rule 1 | no part may use a structure it has not yet introduced, and no article may use a concept — an example included — that a later article introduces |
 | Rule 2 | the parts are strictly ordered; algebra is the most fundamental |
 | Rule 3 | a revisited object belongs to the part that revisits it |
 | Boundary Tests | the local tests of what a part may not use: nothing topological in Part I — no length, no distance, no positive definiteness — nothing analytic in Part II, a chosen distance in Part III, and the reverse test for Part IV; they bind what a part reasons with, not what it names |
-| Successive paths | the reading method: a cycle through the six parts at one depth — basic Algebra, basic Topology, basic Analysis, basic Geometry, a first Catalogue, a first Synthetic study ($\mathbb{N}$) — and then the next cycle one rung deeper |
+| Successive paths | the reading method: a cycle through the seven parts at one depth — basic Algebra, basic Topology, basic Analysis, basic Geometry, a first Catalogue, a first Non-Complex study ($\mathbb{N}$) and a first Complex study — and then the next cycle one rung deeper |
 
 ## Further Reading
 
@@ -424,5 +429,5 @@ The corpus is pure mathematics. No article is about an application of mathematic
 - James R. Munkres, *Topology*, 2nd ed. (Prentice Hall, 2000). Metric and topological spaces, and metrisation.
 - Serge Lang, *Algebra*, 3rd ed. (Springer, 2002). The reference for the object ladder of Part I.
 - Michael Artin, *Algebra*, 2nd ed. (Pearson, 2011). An account in which the examples precede the general theory.
-- William Fulton and Joe Harris, *Representation Theory: A First Course* (Springer, 1991). The representations that recur in the Part VI slots.
+- William Fulton and Joe Harris, *Representation Theory: A First Course* (Springer, 1991). The representations that recur in the Part VI and Part VII slots.
 - John C. Baez, "The Octonions", *Bulletin of the American Mathematical Society* 39 (2002), 145–205. The chain of real division algebras that ends the ladder of the number systems.
