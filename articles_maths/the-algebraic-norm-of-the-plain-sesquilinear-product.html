@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Algebraic Norm of the Plain Sesquilinear Product — Biquaternion Universe</title>
+  <meta name="description" content="The plain sesquilinear product of The Plain Sesquilinear Product has the Hermitian form as its scalar part, and the Hermitian algebraic norm is that form…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-algebraic-norm-of-the-plain-sesquilinear-product"><strong>The Algebraic Norm of the Plain Sesquilinear Product</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The plain sesquilinear product of <em>The Plain Sesquilinear Product</em> has the Hermitian form
+$H(\tilde Q_1,\tilde Q_2)=\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$
+as its scalar part, and the <strong>Hermitian algebraic norm</strong> is that form read at its two equal arguments,
+$H(\tilde Q)=\langle\tilde Q\rangle_{*}=\langle\tilde Q,\tilde Q\rangle_{*}$.
+It is the positive definite norm of the algebra and the square of the Euclidean norm.
+The form, its Gram matrix, its inertia and its null set are <em>The Four Forms over the Biquaternion Algebra</em>; this article owns the algebraic norm and its definiteness.
+The other three are <em>The Algebraic Norm of the Plain Bilinear Product</em>, <em>The Algebraic Norm of the Quaternionic Bilinear Product</em> and <em>The Algebraic Norm of the Quaternionic Sesquilinear Product</em>.</p>
+<h2 id="notational-conventions">Notational Conventions</h2>
+<p>The notation is that of <em>The Four Forms over the Biquaternion Algebra</em>, §<em>Notational Conventions</em>: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with basis $e_t,\vec e_x,\vec e_y,\vec e_z$ and central scalar imaginary $i$, the general element $\tilde Q=\sum_\mu Q_\mu e_\mu$, the coefficientwise conjugation $\bar{\cdot}$, the quaternion conjugation ${}^{\natural}$ and the Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$. The four forms and their letters $P$, $N$, $H$ and $\mathrm{Kr}$ are those of that article; the <strong>algebraic norm</strong> of a form is the form read at its two equal arguments, a function of one element.</p>
+<h2 id="the-algebraic-norm-of-an-operation">The Algebraic Norm of an Operation</h2>
+<p><strong>Definition (algebraic norm).</strong> The <strong>algebraic norm</strong> of a form is that form read at its two equal arguments, a function of one element. The four forms give four algebraic norms, written $P$, $N$, $H$ and $\mathrm{Kr}$.</p>
+<p><strong>The value lies in the ring of the form.</strong> It is complex for the two bilinear forms and real for the two sesquilinear ones. A form that vanishes identically gives the zero function, and that is the case of the four antisymmetric operations.</p>
+<p><strong>The twelve operations carry these four and no more.</strong> Symmetrisation keeps the scalar part of a product and antisymmetrisation kills it, so each family hands its form to two of its three operations and nothing to the third. The four are distinct as functions of one element: on $\vec e_x$ and on $ie_t$ their value pairs are $(-1,-1)$, $(1,-1)$, $(1,1)$ and $(-1,1)$, in the order $P$, $N$, $H$, $\mathrm{Kr}$.</p>
+<h2 id="the-hermitian-algebraic-norm">The Hermitian Algebraic Norm</h2>
+<p><strong>The Hermitian norm, written $H$.</strong></p>
+<p>$$
+H(\tilde Q)=\langle\tilde Q\rangle_{*}=\langle\tilde Q,\tilde Q\rangle_{*}=\mathrm{Sc}(\tilde Q\tilde Q^{*})=\sum_\mu\lvert Q_\mu\rvert^{2}=\lvert Q_t\rvert^{2}+\lvert Q_x\rvert^{2}+\lvert Q_y\rvert^{2}+\lvert Q_z\rvert^{2},
+$$</p>
+<p>the Hermitian form read at two equal arguments. It is real-valued, $\mathbb{R}$-quadratic and positive definite, $\langle\tilde Q\rangle_{*}&gt;0$ for $\tilde Q\neq0$; its Gram matrix is $\mathrm I_4$ and its realification is of inertia $(8,0)$.</p>
+<p>Its vanishing set is the origin alone. Its square root is the Euclidean norm $\lVert\tilde Q\rVert$ of $\mathbb{B}\cong\mathbb{R}^{8}$. It is not multiplicative.</p>
+<h2 id="summary">Summary</h2>
+<p>The Hermitian algebraic norm is the Hermitian form read at two equal arguments,
+$H(\tilde Q)=\sum_\mu\lvert Q_\mu\rvert^2=\lvert Q_t\rvert^2+\lvert Q_x\rvert^2+\lvert Q_y\rvert^2+\lvert Q_z\rvert^2$.
+It is real-valued, positive definite, of Gram matrix $\mathrm I_4$ and realification of inertia $(8,0)$, and its vanishing set is the origin alone.
+Its square root is the Euclidean norm $\lVert\tilde Q\rVert$ of $\mathbb{B}\cong\mathbb{R}^8$; it is not multiplicative.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H(\tilde Q_1,\tilde Q_2)=\langle\tilde Q_1,\tilde Q_2\rangle_{*}$</td>
+<td>the Hermitian form, $\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$</td>
+</tr>
+<tr>
+<td>$H(\tilde Q)=\langle\tilde Q\rangle_{*}$</td>
+<td>the Hermitian algebraic norm, $\sum_\mu\lvert Q_\mu\rvert^2$</td>
+</tr>
+<tr>
+<td>$\mathrm I_4$</td>
+<td>its Gram matrix</td>
+</tr>
+<tr>
+<td>$(8,0)$</td>
+<td>the inertia of its realification</td>
+</tr>
+<tr>
+<td>$\lVert\tilde Q\rVert$</td>
+<td>the Euclidean norm, the square root of $H$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-plain-sesquilinear-product.html">The Plain Sesquilinear Product</a>, for the product whose scalar part is the Hermitian form.</li>
+<li><a href="the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html">The Four Forms over the Biquaternion Algebra</a>, for the Hermitian form and the three companion forms.</li>
+<li><a href="the-algebraic-norm-of-the-plain-bilinear-product.html">The Algebraic Norm of the Plain Bilinear Product</a>, <a href="the-algebraic-norm-of-the-quaternionic-bilinear-product.html">The Algebraic Norm of the Quaternionic Bilinear Product</a> and <a href="the-algebraic-norm-of-the-quaternionic-sesquilinear-product.html">The Algebraic Norm of the Quaternionic Sesquilinear Product</a>, for the other three algebraic norms.</li>
+<li><a href="the-norm-defined-by-a-form.html">The Norm Defined by a Form</a>, for the topological norm.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
