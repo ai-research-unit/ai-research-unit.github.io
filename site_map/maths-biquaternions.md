@@ -643,3 +643,5 @@
 <a href="../articles_maths/the-hausdorff-dimension-of-the-biquaternion-julia-sets.html">The Hausdorff Dimension of the Biquaternion Julia Sets</a>
 
 <a href="../articles_maths/the-biquaternion-holomorphic-dynamics-and-the-jacobian.html">The Biquaternion Holomorphic Dynamics and the Jacobian</a>
+
+<div id="matrix-algebras-c"></div>

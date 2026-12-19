@@ -159,5 +159,3 @@
 <a href="../articles_maths/the-cone-of-positive-semidefinite-matrices-over-r.html">The Cone of Positive Semidefinite Matrices over $\mathbb{R}$</a>
 
 <a href="../articles_maths/coda-mnr-the-split-form-and-the-passage-to-mnc.html">Coda: $M_n(\mathbb{R})$, the Split Form, and the Passage to $M_n(\mathbb{C})$</a>
-
-<div id="matrix-algebras-c"></div>

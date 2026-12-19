@@ -204,7 +204,7 @@
 
 #### [Catalogue of Geometry](site_map/maths-catalogue-of-geometry.html)
 
-### [PART VI : SYNTHETIC STUDIES](maths.html#part-vi-synthetic-studies)
+### [PART VI : NON-COMPLEX STUDIES](maths.html#part-vi-non-complex-studies)
 
 #### [Booleans](site_map/maths-booleans.html)
 
@@ -216,27 +216,29 @@
 
 #### [Real Numbers](site_map/maths-real-numbers.html)
 
-#### [Complex Numbers](site_map/maths-complex-numbers.html)
-
 #### [Split-Complex Numbers](site_map/maths-split-complex-numbers.html)
 
 #### [Dual Numbers](site_map/maths-dual-numbers.html)
-
-#### [Duo-Complex Numbers](site_map/maths-duo-complex-numbers.html)
-
-#### [Reduced Biquaternions](site_map/maths-reduced-biquaternions.html)
 
 #### [Quaternions](site_map/maths-quaternions.html)
 
 #### [Split-Quaternions](site_map/maths-split-quaternions.html)
 
-#### [The Space $\mathbb{C}^{4}$](site_map/maths-the-space-mathbb-c-4.html)
-
-#### [Biquaternions](site_map/maths-biquaternions.html)
-
 #### [Split-Biquaternions](site_map/maths-split-biquaternions.html)
 
 #### [The Matrix Algebras $M_n(\mathbb{R})$](site_map/maths-the-matrix-algebras-m-n-mathbb-r.html)
+
+### [PART VII : COMPLEX STUDIES](maths.html#part-vii-complex-studies)
+
+#### [Complex Numbers](site_map/maths-complex-numbers.html)
+
+#### [Duo-Complex Numbers](site_map/maths-duo-complex-numbers.html)
+
+#### [Reduced Biquaternions](site_map/maths-reduced-biquaternions.html)
+
+#### [The Space $\mathbb{C}^{4}$](site_map/maths-the-space-mathbb-c-4.html)
+
+#### [Biquaternions](site_map/maths-biquaternions.html)
 
 #### [The Matrix Algebras $M_n(\mathbb{C})$](site_map/maths-the-matrix-algebras-m-n-mathbb-c.html)
 
