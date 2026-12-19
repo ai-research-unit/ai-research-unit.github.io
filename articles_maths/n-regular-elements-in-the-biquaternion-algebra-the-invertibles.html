@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>N-Regular Elements in the Biquaternion Algebra — Biquaternion Universe</title>
+  <title>N-Regular Elements in the Biquaternion Algebra: the Invertibles — Biquaternion Universe</title>
   <meta name="description" content="An element is N-regular when. This article proves that the N-regular elements are exactly the invertible elements of the algebra, gives the inverse in…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
@@ -71,15 +71,15 @@
   <div class="page-wrap">
     <main class="article">
       <div class="article-body">
-        <h1 id="n-regular-elements-in-the-biquaternion-algebra"><strong>N-Regular Elements in the Biquaternion Algebra</strong></h1>
+        <h1 id="n-regular-elements-in-the-biquaternion-algebra-the-invertibles"><strong>N-Regular Elements in the Biquaternion Algebra: the Invertibles</strong></h1>
 <h2 id="introduction">Introduction</h2>
 <p>The scalar of the biquaternion algebra is</p>
 <p>$$
 N=Q_t^2+B^2=Q_t^2+Q_x^2+Q_y^2+Q_z^2,
 \qquad B^2=Q_x^2+Q_y^2+Q_z^2 .
 $$</p>
-<p>An element is <strong>N-regular</strong> when $N\neq0$. This article proves that the N-regular elements are exactly the invertible elements of the algebra, gives the inverse in closed form, describes the group of invertibles, and records the criterion on the vector subspace, on the Hermitian and anti-Hermitian subspaces, and in the matrix representations.</p>
-<p>The scalar $N$, its identity $\tilde Q\tilde Q^{\natural}=Ne_t$ and the annihilators are <em>The Scalar $N$ and the Annihilators in the Biquaternion Algebra</em>. The complementary case $N=0$ and the zero divisors are <em>N-Degenerate Elements in the Biquaternion Algebra</em>. The algebra and its coordinates are <em>The Four Conjugations</em>.</p>
+<p>An element is <strong>N-regular</strong> when $N\neq0$. This article proves that the N-regular elements are exactly the invertible elements of the algebra, gives the inverse in closed form, describes the group of invertibles, and records the criterion on the vector subspace, on the Hermitian and anti-Hermitian subspaces, and in the matrix representations. The origin has $N(0)=0$ and is not invertible.</p>
+<p>The scalar $N$, its identity $\tilde Q\tilde Q^{\natural}=Ne_t$ and the annihilators are <em>The Scalar $N$ and the Annihilators in the Biquaternion Algebra</em>. The complementary case $N=0$ and the non-invertibles, namely the zero divisors together with the origin, are <em>N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)</em>. The algebra and its coordinates are <em>The Four Conjugations</em>.</p>
 <p><strong>Conventions.</strong> The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the unit, $\vec e_x^2=\vec e_y^2=\vec e_z^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclically. An element is</p>
 <p>$$
 \tilde Q=Q_te_t+\vec Q,\qquad \vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,
@@ -140,7 +140,7 @@ $$</p>
 \qquad \mathcal N=\{N=0\}.
 $$</p>
 <p>The first set is the group of invertibles. The second is the zero cone; it contains the origin, and its punctured part consists of the zero divisors.</p>
-<p><em>Proof.</em> The two sets are complementary by the law of excluded middle on the complex number $N(\tilde Q)$. The description of the punctured cone is the theorem of <em>N-Degenerate Elements in the Biquaternion Algebra</em>. ∎</p>
+<p><em>Proof.</em> The two sets are complementary by the law of excluded middle on the complex number $N(\tilde Q)$. The description of the punctured cone is the theorem of <em>N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)</em>. ∎</p>
 <p><strong>Corollary (the zero cone).</strong> The set $\mathbb{B}^{\times}$ is the complement of the cone $\mathcal N=\{Q_t^2+Q_x^2+Q_y^2+Q_z^2=0\}$. It is open and dense in $\mathbb{B}$, and $\partial\mathbb{B}^{\times}=\mathcal N$.</p>
 <p><em>Proof.</em> The set $\mathcal N$ is the zero set of a polynomial, hence closed, and it is a proper algebraic subset of $\mathbb{C}^4$, hence has empty interior. Its complement is therefore open and dense. The boundary of an open set is the intersection of its closure with the closure of its complement, which here is $\mathcal N$. ∎</p>
 <p><strong>Remark ($N$ and $B^2$ decide different questions).</strong> The N-regular condition is $Q_t^2+B^2\neq0$; the condition $B^2\neq0$ alone does not decide invertibility. The element</p>
@@ -218,7 +218,7 @@ $$</p>
 \tilde Q^{-1}=\frac{\tilde Q^{\natural}}{N(\tilde Q)}
 =\frac{Q_te_t-\vec Q}{Q_t^2+B^2}=\frac{2Q_te_t-\tilde Q}{N(\tilde Q)} .
 $$</p>
-<p>The N-regular set $\mathbb{B}^{\times}=\{N\neq0\}$ is the group of invertible elements; it is open and dense, with boundary the zero cone $\mathcal N=\{N=0\}$. Products of N-regular elements are N-regular, but sums need not be. On the Hermitian subspace the condition is $q_t^2\neq|\vec a|^2$; on the anti-Hermitian subspace it is $|\vec b|^2\neq r_t^2$.</p>
+<p>The N-regular set $\mathbb{B}^{\times}=\{N\neq0\}$ is the group of invertible elements; the origin $N(0)=0$ is not in it and is not invertible. It is open and dense, with boundary the zero cone $\mathcal N=\{N=0\}$, which is the set of non-invertible elements. Products of N-regular elements are N-regular, but sums need not be. On the Hermitian subspace the condition is $q_t^2\neq|\vec a|^2$; on the anti-Hermitian subspace it is $|\vec b|^2\neq r_t^2$.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -265,7 +265,7 @@ $$</p>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
 <li><a href="the-scalar-n-and-the-annihilators-in-the-biquaternion-algebra.html">The Scalar $N$ and the Annihilators in the Biquaternion Algebra</a>, for $N$, its identity and the annihilators.</li>
-<li><a href="n-degenerate-elements-in-the-biquaternion-algebra.html">N-Degenerate Elements in the Biquaternion Algebra</a>, for the complementary case $N=0$ and the zero divisors.</li>
+<li><a href="n-degenerate-elements-in-the-biquaternion-algebra-the-non-invertibles-zero-divisors.html">N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)</a>, for the complementary case $N=0$ and the non-invertibles, the zero divisors together with the origin.</li>
 <li><a href="the-discriminant-b-of-the-biquaternion-algebra.html">The Discriminant $B$ of the Biquaternion Algebra</a>, for $B$ and $B^2$.</li>
 <li><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>, for the two real forms.</li>
 <li><a href="m2c-pauli-representation.html">M$_2(\mathbb{C})$ Pauli Representation</a>, for the $2\times2$ matrix model and its determinant.</li>

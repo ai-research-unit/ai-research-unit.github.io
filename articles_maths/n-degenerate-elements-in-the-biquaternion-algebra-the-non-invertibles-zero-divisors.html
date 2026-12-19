@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>N-Degenerate Elements in the Biquaternion Algebra — Biquaternion Universe</title>
+  <title>N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors) — Biquaternion Universe</title>
   <meta name="description" content="An element is N-degenerate when. This article studies the zero cone, separates its punctured part into the pure family and the non-pure family, gives…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
@@ -71,7 +71,7 @@
   <div class="page-wrap">
     <main class="article">
       <div class="article-body">
-        <h1 id="n-degenerate-elements-in-the-biquaternion-algebra"><strong>N-Degenerate Elements in the Biquaternion Algebra</strong></h1>
+        <h1 id="n-degenerate-elements-in-the-biquaternion-algebra-the-non-invertibles-zero-divisors"><strong>N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)</strong></h1>
 <h2 id="introduction">Introduction</h2>
 <p>The scalar of the biquaternion algebra is</p>
 <p>$$
@@ -79,7 +79,7 @@ N=Q_t^2+B^2=Q_t^2+Q_x^2+Q_y^2+Q_z^2,
 \qquad B^2=Q_x^2+Q_y^2+Q_z^2 .
 $$</p>
 <p>An element is <strong>N-degenerate</strong> when $N=0$. This article studies the zero cone, separates its punctured part into the pure family and the non-pure family, gives explicit parametrisations and annihilator bases, proves the closure properties under products and scalar multiples, and records the restrictions to the Hermitian and anti-Hermitian subspaces and the matrix readings.</p>
-<p>A non-zero N-degenerate element is exactly a <strong>zero divisor</strong> of the algebra. The scalar $N$, the identity $\tilde Q\tilde Q^{\natural}=Ne_t$ and the annihilators are <em>The Scalar $N$ and the Annihilators in the Biquaternion Algebra</em>. The complementary case $N\neq0$ and the invertibles are <em>N-Regular Elements in the Biquaternion Algebra</em>. The algebra and its coordinates are <em>The Four Conjugations</em>.</p>
+<p>A non-zero N-degenerate element is exactly a <strong>zero divisor</strong> of the algebra. The origin is N-degenerate and non-invertible, but it is not a zero divisor under the definition below; the N-degenerate elements are exactly the non-invertible elements. The scalar $N$, the identity $\tilde Q\tilde Q^{\natural}=Ne_t$ and the annihilators are <em>The Scalar $N$ and the Annihilators in the Biquaternion Algebra</em>. The complementary case $N\neq0$ and the invertibles are <em>N-Regular Elements in the Biquaternion Algebra: the Invertibles</em>. The algebra and its coordinates are <em>The Four Conjugations</em>.</p>
 <p><strong>Conventions.</strong> The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the unit, $\vec e_x^2=\vec e_y^2=\vec e_z^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclically. An element is</p>
 <p>$$
 \tilde Q=Q_te_t+\vec Q,\qquad \vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,
@@ -99,11 +99,13 @@ $$</p>
 <li>$\mathsf M_2(\tilde Q)$ is singular.</li>
 </ol>
 <p>In this case both annihilators have complex dimension $2$, the two-sided annihilator has complex dimension $1$, and the two one-sided annihilators are distinct planes.</p>
-<p><em>Proof.</em> $(1)\iff(2)$: $N=Q_t^2+B^2$. $(1)\iff(7)$: the conjugate identity gives $\tilde Q\tilde Q^{\natural}=Ne_t$, and $\tilde Q\neq0$ makes $\tilde Q^{\natural}\neq0$. $(1)\iff(4)\iff(5)$ and the dimension statement are the annihilator theorem of <em>The Scalar $N$ and the Annihilators in the Biquaternion Algebra</em>. Equivalence with $(3)$ is the definition read through the equality of the two annihilator dimensions. Equivalence with $(6)$ is the invertibility criterion of <em>N-Regular Elements in the Biquaternion Algebra</em>, and $(8)$ is $\det\mathsf M_2(\tilde Q)=N(\tilde Q)$. ∎</p>
-<p><strong>The origin.</strong> The origin has $N=0$ and is not a zero divisor, since the definition of a zero divisor requires the element itself to be non-zero. The N-degenerate set is therefore the origin together with the zero divisors:</p>
+<p><em>Proof.</em> $(1)\iff(2)$: $N=Q_t^2+B^2$. $(1)\iff(7)$: the conjugate identity gives $\tilde Q\tilde Q^{\natural}=Ne_t$, and $\tilde Q\neq0$ makes $\tilde Q^{\natural}\neq0$. $(1)\iff(4)\iff(5)$ and the dimension statement are the annihilator theorem of <em>The Scalar $N$ and the Annihilators in the Biquaternion Algebra</em>. Equivalence with $(3)$ is the definition read through the equality of the two annihilator dimensions. Equivalence with $(6)$ is the invertibility criterion of <em>N-Regular Elements in the Biquaternion Algebra: the Invertibles</em>, and $(8)$ is $\det\mathsf M_2(\tilde Q)=N(\tilde Q)$. ∎</p>
+<p>At the origin the equivalence with $(3)$ is the only one that fails; $N(0)=0$, $0$ is non-invertible, and its annihilators are the whole algebra, but $0$ is excluded from the definition of a zero divisor.</p>
+<p><strong>The origin.</strong> The origin has $N=0$ and is non-invertible: $0\tilde V=0\neq e_t$ for every $\tilde V$. It is not a zero divisor, since the definition of a zero divisor requires the element itself to be non-zero. The N-degenerate set is therefore the origin together with the zero divisors, and it is exactly the set of non-invertible elements:</p>
 <p>$$
 \mathcal N=\{N=0\}=\{0\}\uplus\mathcal Z,\qquad
-\mathcal Z=\{\tilde Q\neq0:N(\tilde Q)=0\}.
+\mathcal Z=\{\tilde Q\neq0:N(\tilde Q)=0\},\qquad
+\mathbb{B}\setminus\mathbb{B}^{\times}=\mathcal N.
 $$</p>
 <h2 id="the-pure-family">The Pure Family</h2>
 <p><strong>Definition.</strong> The <strong>pure family</strong> is</p>
@@ -234,7 +236,7 @@ $$</p>
 <p>$$
 N(\tilde Q)=Q_t^2+B^2=Q_t^2+Q_x^2+Q_y^2+Q_z^2=0 .
 $$</p>
-<p>The origin is N-degenerate and is not a zero divisor. Every non-zero N-degenerate element is a zero divisor, has annihilators of complex dimension $2$, has two-sided annihilator of complex dimension $1$, and is non-invertible. The zero-divisor set splits into two families:</p>
+<p>The origin is N-degenerate and non-invertible, and is not a zero divisor. Every non-zero N-degenerate element is a zero divisor, has annihilators of complex dimension $2$, has two-sided annihilator of complex dimension $1$, and is non-invertible. Hence the N-degenerate elements are exactly the non-invertible elements: the origin together with the zero divisors. The zero-divisor set splits into two families:</p>
 <ul>
 <li>the <strong>pure family</strong> $Q_t=0$, $B^2=0$, $\vec Q\neq0$, with $\tilde Q^2=0$, annihilator intersection $\mathbb{C}\tilde Q$, complex dimension $2$;</li>
 <li>the <strong>non-pure family</strong> $Q_t\neq0$, $B^2=-Q_t^2$, with $\tilde Q^2=2Q_t\tilde Q$, normal form $Q_t(e_t+\vec w)$ with $\vec w^2=e_t$, annihilator intersection $\mathbb{C}\tilde Q^{\natural}$, complex dimension $3$ in the cone and open there.</li>
@@ -278,6 +280,10 @@ $$</p>
 <td>the zero-divisor set</td>
 </tr>
 <tr>
+<td>$\mathbb{B}\setminus\mathbb{B}^{\times}=\mathcal N=\{0\}\uplus\mathcal Z$</td>
+<td>the non-invertible elements</td>
+</tr>
+<tr>
 <td>$\mathcal Z_{\mathrm p}$, $\mathcal Z_{\mathrm{np}}$</td>
 <td>the pure and non-pure families</td>
 </tr>
@@ -290,7 +296,7 @@ $$</p>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
 <li><a href="the-scalar-n-and-the-annihilators-in-the-biquaternion-algebra.html">The Scalar $N$ and the Annihilators in the Biquaternion Algebra</a>, for $N$, its identity and the annihilator bases.</li>
-<li><a href="n-regular-elements-in-the-biquaternion-algebra.html">N-Regular Elements in the Biquaternion Algebra</a>, for the complementary case $N\neq0$ and the invertibles.</li>
+<li><a href="n-regular-elements-in-the-biquaternion-algebra-the-invertibles.html">N-Regular Elements in the Biquaternion Algebra: the Invertibles</a>, for the complementary case $N\neq0$ and the invertibles.</li>
 <li><a href="the-discriminant-b-of-the-biquaternion-algebra.html">The Discriminant $B$ of the Biquaternion Algebra</a>, for $B$ and $B^2$.</li>
 <li><a href="the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>, for the two real forms on which the zero cone becomes two real null cones.</li>
 <li><a href="the-centre-subspace-and-the-vector-subspace.html">The Centre Subspace and the Vector Subspace</a>, for the scalar--vector decomposition.</li>
