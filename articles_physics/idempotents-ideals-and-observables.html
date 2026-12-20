@@ -193,7 +193,7 @@ $$</p>
 <h3 id="the-corner-decomposition">The Corner Decomposition</h3>
 <p>A complete orthogonal pair cuts the algebra into four corners.</p>
 <p>$$
-\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t},\qquad \mathbb{B}=\mathbb{B}_{++}\oplus\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\oplus\mathbb{B}_{--} .
+\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t},\qquad \mathbb{B}=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}\oplus\mathbb{B}_{\mathrm{id},-} .
 $$</p>
 <p>Each corner is a complex line, and the diagonal ones carry canonical vectors, the two idempotents.</p>
 <p>The product follows the corner rule.</p>
@@ -201,7 +201,7 @@ $$</p>
 \mathbb{B}_{st}\mathbb{B}_{uv}\subseteq\delta_{tu}\mathbb{B}_{sv} .
 $$</p>
 <p>The right index of the first factor must equal the left index of the second. The mixed corners are square-zero and the diagonal ones are the two idempotent lines.</p>
-<p>The four lines are graded by parity. With $A_0=\mathbb{B}_{++}\oplus\mathbb{B}_{--}$ and $A_1=\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}$,</p>
+<p>The four lines are graded by parity. With $A_0=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{id},-}$ and $A_1=\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}$,</p>
 <p>$$
 A_0A_0\subseteq A_0,\qquad A_0A_1\subseteq A_1,\qquad A_1A_0\subseteq A_1,\qquad A_1A_1\subseteq A_0 ,
 $$</p>
@@ -306,22 +306,22 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\mathbb{B}_{++}$</td>
+<td>$\mathbb{B}_{\mathrm{id},+}$</td>
 <td>the part that is $\tilde\Pi_{\mathrm{id},+}$ on both sides</td>
 <td>the upper-left entry</td>
 </tr>
 <tr>
-<td>$\mathbb{B}_{--}$</td>
+<td>$\mathbb{B}_{\mathrm{id},-}$</td>
 <td>the part that is $\tilde\Pi_{\mathrm{id},-}$ on both sides</td>
 <td>the lower-right entry</td>
 </tr>
 <tr>
-<td>$\mathbb{B}_{+-}$</td>
+<td>$\mathbb{B}_{\mathrm{nil},+}$</td>
 <td>the part that is $\tilde\Pi_{\mathrm{id},+}$ on the left and $\tilde\Pi_{\mathrm{id},-}$ on the right</td>
 <td>the upper-right entry</td>
 </tr>
 <tr>
-<td>$\mathbb{B}_{-+}$</td>
+<td>$\mathbb{B}_{\mathrm{nil},-}$</td>
 <td>the part that is $\tilde\Pi_{\mathrm{id},-}$ on the left and $\tilde\Pi_{\mathrm{id},+}$ on the right</td>
 <td>the lower-left entry</td>
 </tr>

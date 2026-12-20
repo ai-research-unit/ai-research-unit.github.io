@@ -73,21 +73,21 @@
       <div class="article-body">
         <h1 id="the-peirce-basis-of-the-reduced-biquaternion-algebra"><strong>The Peirce Basis of the Reduced Biquaternion Algebra</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>The Peirce decomposition of the reduced biquaternion algebra has two diagonal lines and no mixed line. A Peirce basis is the pair of the two idempotents, $\Pi_{+}$ and $\Pi_{-}$, and it is canonical: there is no element to choose, no frame freedom and no freedom.</p>
+<p>The Peirce decomposition of the reduced biquaternion algebra has two diagonal lines and no mixed line. A Peirce basis is the pair of the two idempotents, $\Pi_{\mathrm{id},+}$ and $\Pi_{\mathrm{id},-}$, and it is canonical: there is no element to choose, no frame freedom and no freedom.</p>
 <p>This article states the basis, proves its uniqueness, gives the coordinates and records the degenerate dimension count. It assumes <em>The Peirce Decomposition of the Reduced Biquaternion Algebra</em>.</p>
 <h2 id="the-definition">The Definition</h2>
-<p><strong>Definition.</strong> A <strong>Peirce basis</strong> of $\mathbb{B}_{\mathrm{red}}$ relative to the family $\Pi_{+},\Pi_{-}$ is a family $E_{\sigma\tau}\in\mathbb{B}_{\sigma\tau}$, one element for each pair, with</p>
+<p><strong>Definition.</strong> A <strong>Peirce basis</strong> of $\mathbb{B}_{\mathrm{red}}$ relative to the family $\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$ is a family $E_{\sigma\tau}\in\mathbb{B}_{\sigma\tau}$, one element for each pair, with</p>
 <p>$$
-E_{\sigma\tau}E_{\mu\nu}=\delta_{\tau\mu}E_{\sigma\nu},\qquad E_{\sigma\sigma}=\Pi_{\sigma}.
+E_{\sigma\tau}E_{\mu\nu}=\delta_{\tau\mu}E_{\sigma\nu},\qquad E_{\sigma\sigma}=\Pi_{\mathrm{id},\sigma}.
 $$</p>
-<p><strong>The off-diagonal elements do not exist.</strong> Since $\mathbb{B}_{+-}=\mathbb{B}_{-+}=0$, the only possible elements are $E_{++}$ and $E_{--}$, and the definition forces</p>
+<p><strong>The off-diagonal elements do not exist.</strong> Since $\mathbb{B}_{\mathrm{nil},+}=\mathbb{B}_{\mathrm{nil},-}=0$, the only possible elements are $E_{\mathrm{id},+}$ and $E_{\mathrm{id},-}$, and the definition forces</p>
 <p>$$
-E_{++}=\Pi_{+},\qquad E_{--}=\Pi_{-}.
+E_{\mathrm{id},+}=\Pi_{\mathrm{id},+},\qquad E_{\mathrm{id},-}=\Pi_{\mathrm{id},-}.
 $$</p>
-<p>So the Peirce basis is the pair $\{\Pi_{+},\Pi_{-}\}$.</p>
+<p>So the Peirce basis is the pair $\{\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}\}$.</p>
 <h2 id="existence-and-uniqueness">Existence and Uniqueness</h2>
 <p><strong>Theorem.</strong> The Peirce basis exists and is unique.</p>
-<p><strong>Proof.</strong> The diagonal line $\mathbb{B}_{++}=\mathbb{C}\Pi_{+}$ contains the two idempotents $0$ and $\Pi_{+}$; a basis element is nonzero, so it is $\Pi_{+}$. The same argument gives $E_{--}=\Pi_{-}$. The product rule holds because $\Pi_{+}\Pi_{-}=0$ and $\Pi_{\pm}^{2}=\Pi_{\pm}$. There is no other choice, because there is no other line.</p>
+<p><strong>Proof.</strong> The diagonal line $\mathbb{B}_{\mathrm{id},+}=\mathbb{C}\Pi_{\mathrm{id},+}$ contains the two idempotents $0$ and $\Pi_{\mathrm{id},+}$; a basis element is nonzero, so it is $\Pi_{\mathrm{id},+}$. The same argument gives $E_{\mathrm{id},-}=\Pi_{\mathrm{id},-}$. The product rule holds because $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$ and $\Pi_{\mathrm{id},\pm}^{2}=\Pi_{\mathrm{id},\pm}$. There is no other choice, because there is no other line.</p>
 <p><strong>There is no frame freedom.</strong> In the general theory two bases differ by $E_{\sigma\tau}\mapsto t_{\sigma}t_{\tau}^{-1}E_{\sigma\tau}$. Here the only entries are diagonal, and the replacement reads</p>
 <p>$$
 E_{\sigma\sigma}\longmapsto t_{\sigma}t_{\sigma}^{-1}E_{\sigma\sigma}=E_{\sigma\sigma}.
@@ -96,19 +96,19 @@ $$</p>
 <h2 id="the-coordinates">The Coordinates</h2>
 <p>Every element is</p>
 <p>$$
-\breve Q=\breve Q_{+}E_{++}+\breve Q_{-}E_{--},\qquad \breve Q_{\pm}=u\pm v.
+\breve Q=\breve Q_{\mathrm{id},+}E_{\mathrm{id},+}+\breve Q_{\mathrm{id},-}E_{\mathrm{id},-},\qquad \breve Q_{\mathrm{id},\pm}=u\pm v.
 $$</p>
 <p>The coordinate array is diagonal:</p>
 <p>$$
-\begin{pmatrix}\breve Q_{+}&amp;0\\0&amp;\breve Q_{-}\end{pmatrix}.
+\begin{pmatrix}\breve Q_{\mathrm{id},+}&amp;0\\0&amp;\breve Q_{\mathrm{id},-}\end{pmatrix}.
 $$</p>
 <p>The product is the componentwise product,</p>
 <p>$$
-(\breve Q_{+},\breve Q_{-})(\breve R_{+},\breve R_{-})=(\breve Q_{+}\breve R_{+},\breve Q_{-}\breve R_{-}),
+(\breve Q_{\mathrm{id},+},\breve Q_{\mathrm{id},-})(\breve R_{+},\breve R_{-})=(\breve Q_{\mathrm{id},+}\breve R_{+},\breve Q_{\mathrm{id},-}\breve R_{-}),
 $$</p>
 <p>which is the matrix product of the diagonal arrays. The coordinates are the idempotent coordinates of the algebra, and no choice entered their definition.</p>
 <h2 id="the-dimension-count">The Dimension Count</h2>
-<p><strong>The family.</strong> The idempotents of $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$ are $(0,0)$, $(1,0)$, $(0,1)$ and $(1,1)$. The nontrivial complete orthogonal pairs are $(\Pi_{+},\Pi_{-})$ and $(\Pi_{-},\Pi_{+})$, the same unordered family, with the two labelings exchanged by $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$. The unordered family space is a single point.</p>
+<p><strong>The family.</strong> The idempotents of $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$ are $(0,0)$, $(1,0)$, $(0,1)$ and $(1,1)$. The nontrivial complete orthogonal pairs are $(\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-})$ and $(\Pi_{\mathrm{id},-},\Pi_{\mathrm{id},+})$, the same unordered family, with the two labelings exchanged by $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$. The unordered family space is a single point.</p>
 <p><strong>The frame.</strong> The Peirce basis is unique, so the frame space is a single point.</p>
 <p><strong>The frame group.</strong> The frame group is trivial, of dimension $0$.</p>
 <p><strong>The count.</strong></p>
@@ -120,7 +120,7 @@ $$</p>
 <p>The basis is not a choice. In the nondegenerate case the word <em>basis</em> names a selection inside each line, and the selection carries a frame group; here the selection is forced and the frame group is trivial. The word remains correct, because the two units satisfy the product rule and span the algebra, but it carries no freedom.</p>
 <p>The basis is not a second decomposition. The lines are the decomposition; the two idempotents are the only nonzero elements available.</p>
 <h2 id="summary">Summary</h2>
-<p>The Peirce basis of the reduced biquaternion algebra is the pair $\{\Pi_{+},\Pi_{-}\}$, and it is unique. Every element is $\breve Q=\breve Q_{+}\Pi_{+}+\breve Q_{-}\Pi_{-}$ with $\breve Q_{\pm}=u\pm v$, the coordinate array is diagonal, and the product is componentwise. The frame group is trivial, the dimension count is $0=0+0$, and the only symmetry is $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$, which swaps the two lines.</p>
+<p>The Peirce basis of the reduced biquaternion algebra is the pair $\{\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}\}$, and it is unique. Every element is $\breve Q=\breve Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+\breve Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$ with $\breve Q_{\mathrm{id},\pm}=u\pm v$, the coordinate array is diagonal, and the product is componentwise. The frame group is trivial, the dimension count is $0=0+0$, and the only symmetry is $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$, which swaps the two lines.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -131,15 +131,15 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$</td>
+<td>$\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$</td>
 <td>The two idempotents</td>
 </tr>
 <tr>
-<td>$E_{++}=\Pi_{+}$, $E_{--}=\Pi_{-}$</td>
+<td>$E_{\mathrm{id},+}=\Pi_{\mathrm{id},+}$, $E_{\mathrm{id},-}=\Pi_{\mathrm{id},-}$</td>
 <td>The Peirce basis</td>
 </tr>
 <tr>
-<td>$\breve Q_{\pm}=u\pm v$</td>
+<td>$\breve Q_{\mathrm{id},\pm}=u\pm v$</td>
 <td>The coordinates</td>
 </tr>
 <tr>

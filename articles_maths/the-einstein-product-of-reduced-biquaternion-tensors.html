@@ -110,7 +110,7 @@ $$
 $$</p>
 <p><em>Proof.</em> The entry of the right-hand side at $(P,Q)$ is $\sum_{L}\mathrm{mat}(A)_{PL}\mathrm{mat}(B)_{LQ}=\sum_{L}a_{PL}b_{LQ}$, which is the entry of $\mathrm{mat}(AB)$ at the same place by the definition of the product.</p>
 <p><strong>Corollary (the algebra of square tensors).</strong> The square tensors of order $2m$, with the same modes on both sides, form a unital associative algebra over $\mathbb{B}_{\mathrm{red}}$, free of rank $N^{2}$ with $N=n_{1}\cdots n_{m}$, and the matricisation is an isomorphism onto $M_{N}(\mathbb{B}_{\mathrm{red}})$. The algebra is not commutative for $N\ge2$, and it is not a division algebra for any $N$, the algebra $\mathbb{B}_{\mathrm{red}}$ itself having zero divisors.</p>
-<p><em>Proof.</em> The bijection carries the product to the matrix product and the unit tensor to the identity matrix, so it is an isomorphism; the rank is that of the matrix algebra. The matrix units $E_{12}$ and $E_{21}$ do not commute, and $E_{11}E_{22}=0$, so the algebra is not commutative for $N\ge2$ and not a division algebra for $N\ge2$; for $N=1$ it is $\mathbb{B}_{\mathrm{red}}$, which has the zero divisors $\Pi_+$ and $\Pi_-$.</p>
+<p><em>Proof.</em> The bijection carries the product to the matrix product and the unit tensor to the identity matrix, so it is an isomorphism; the rank is that of the matrix algebra. The matrix units $E_{12}$ and $E_{21}$ do not commute, and $E_{11}E_{22}=0$, so the algebra is not commutative for $N\ge2$ and not a division algebra for $N\ge2$; for $N=1$ it is $\mathbb{B}_{\mathrm{red}}$, which has the zero divisors $\Pi_{\mathrm{id},+}$ and $\Pi_{\mathrm{id},-}$.</p>
 <h2 id="invertibles-and-zero-divisors">Invertibles and Zero Divisors</h2>
 <p><strong>Theorem (the invertibility criterion).</strong> A square tensor $A$ is invertible in the algebra of square tensors if and only if both complex coordinate matrices $\mathrm{mat}(A_{(1)})$ and $\mathrm{mat}(A_{(2)})$ are nonsingular, and then the coordinate matrices of the inverse are their inverses,
 $$
@@ -171,10 +171,10 @@ $$</p>
 </tr>
 <tr>
 <td>$A_{(1)},A_{(2)}$</td>
-<td>the two complex coordinate tensors, $A=A_{(1)}\Pi_++A_{(2)}\Pi_-$</td>
+<td>the two complex coordinate tensors, $A=A_{(1)}\Pi_{\mathrm{id},+}+A_{(2)}\Pi_{\mathrm{id},-}$</td>
 </tr>
 <tr>
-<td>$\Pi_+,\Pi_-$</td>
+<td>$\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$</td>
 <td>the idempotents $\tfrac12(1\pm i\vec u_{\mathrm r})$</td>
 </tr>
 <tr>

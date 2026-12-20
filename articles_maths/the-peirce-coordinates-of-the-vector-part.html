@@ -76,8 +76,8 @@
 <p><strong>The question.</strong> A Peirce decomposition is a decomposition of the algebra into four lines. What does it say about an <em>element</em> of the spin-one carrier? The carrier is $\mathfrak{k}$, of real dimension three; the decomposition is a basis of the algebra, of complex dimension four. The element has to fall somewhere, and the question is where.</p>
 <p><strong>The answer.</strong> The carrier never falls inside a single corner. It splits across the <strong>sums</strong> of the corners, with multiplicities one and two:</p>
 <p>$$
-\mathfrak{k}\cap\bigl(\mathbb{B}_{++}\oplus\mathbb{B}_{--}\bigr)=\mathbb{R}\,\vec u_{\mathrm r},\qquad
-\mathfrak{k}\cap\bigl(\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\bigr)=\mathbb{R}\,\vec u_{\mathrm r2}\oplus\mathbb{R}\,\vec u_{\mathrm r3},
+\mathfrak{k}\cap\bigl(\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{id},-}\bigr)=\mathbb{R}\,\vec u_{\mathrm r},\qquad
+\mathfrak{k}\cap\bigl(\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}\bigr)=\mathbb{R}\,\vec u_{\mathrm r2}\oplus\mathbb{R}\,\vec u_{\mathrm r3},
 $$</p>
 <p>and $\mathfrak{k}\cap\mathbb{B}_{\varsigma\varsigma'}=\{0\}$ for each of the four corners separately. In coordinates, a vector $\vec v=q_{\mathrm r}\vec u_{\mathrm r}+q_{\mathrm r2}\vec u_{\mathrm r2}+q_{\mathrm r3}\vec u_{\mathrm r3}$ reads</p>
 <p>$$
@@ -100,9 +100,9 @@ $$</p>
 <h2 id="the-coordinates">The Coordinates</h2>
 <p><strong>Proposition (the table of a vector).</strong> For $q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3}\in\mathbb{C}$ and $\vec v=q_{\mathrm r}\vec u_{\mathrm r}+q_{\mathrm r2}\vec u_{\mathrm r2}+q_{\mathrm r3}\vec u_{\mathrm r3}$,</p>
 <p>$$
-Q_{++}=-i\,q_{\mathrm r},\qquad Q_{+-}=q_{\mathrm r2}-i\,q_{\mathrm r3},\qquad Q_{-+}=-q_{\mathrm r2}-i\,q_{\mathrm r3},\qquad Q_{--}=i\,q_{\mathrm r},
+Q_{\mathrm{id},+}=-i\,q_{\mathrm r},\qquad Q_{\mathrm{nil},+}=q_{\mathrm r2}-i\,q_{\mathrm r3},\qquad Q_{\mathrm{nil},-}=-q_{\mathrm r2}-i\,q_{\mathrm r3},\qquad Q_{\mathrm{id},-}=i\,q_{\mathrm r},
 $$</p>
-<p>that is $\vec v=Q_{++}\tilde\Pi_{\mathrm{id},+}+Q_{+-}\vec\Pi_{\mathrm{nil},+}+Q_{-+}\vec\Pi_{\mathrm{nil},-}+Q_{--}\tilde\Pi_{\mathrm{id},-}$.</p>
+<p>that is $\vec v=Q_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}+Q_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}+Q_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}+Q_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},-}$.</p>
 <p><em>Proof.</em> Substitute the three frame identities and collect:</p>
 <p>$$
 q_{\mathrm r}\vec u_{\mathrm r}=-i\,q_{\mathrm r}\,\tilde\Pi_{\mathrm{id},+}+i\,q_{\mathrm r}\,\tilde\Pi_{\mathrm{id},-},\qquad
@@ -111,24 +111,24 @@ q_{\mathrm r3}\vec u_{\mathrm r3}=-i\,q_{\mathrm r3}\,\vec\Pi_{\mathrm{nil},+}-i
 $$</p>
 <p>The diagonal coefficients come from the first line alone, the mixed ones from the other two. ∎</p>
 <p><strong>Remark (no coordinate is the vector).</strong> The four numbers are not the three components $q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3}$: the table stores one real number twice with opposite signs and one complex number twice with opposite real parts. The redundancy is the reality of the frame: three real numbers are stored in four complex slots constrained by two relations, §<em>The Reality Conditions</em>.</p>
-<p><strong>Corollary (the diagonal part is the projection on the axis).</strong> $Q_{++}\tilde\Pi_{\mathrm{id},+}+Q_{--}\tilde\Pi_{\mathrm{id},-}=-i\,q_{\mathrm r}\tilde\Pi_{\mathrm{id},+}+i\,q_{\mathrm r}\tilde\Pi_{\mathrm{id},-}=q_{\mathrm r}\vec u_{\mathrm r}$, and $Q_{+-}\vec\Pi_{\mathrm{nil},+}+Q_{-+}\vec\Pi_{\mathrm{nil},-}=q_{\mathrm r2}\vec u_{\mathrm r2}+q_{\mathrm r3}\vec u_{\mathrm r3}$. So the two pairs of corners carry the two orthogonal pieces of the vector, exactly.</p>
+<p><strong>Corollary (the diagonal part is the projection on the axis).</strong> $Q_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},-}=-i\,q_{\mathrm r}\tilde\Pi_{\mathrm{id},+}+i\,q_{\mathrm r}\tilde\Pi_{\mathrm{id},-}=q_{\mathrm r}\vec u_{\mathrm r}$, and $Q_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}+Q_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}=q_{\mathrm r2}\vec u_{\mathrm r2}+q_{\mathrm r3}\vec u_{\mathrm r3}$. So the two pairs of corners carry the two orthogonal pieces of the vector, exactly.</p>
 <h2 id="the-reality-conditions">The Reality Conditions</h2>
-<p><strong>Proposition.</strong> An element $X=Q_{++}\tilde\Pi_{\mathrm{id},+}+Q_{+-}\vec\Pi_{\mathrm{nil},+}+Q_{-+}\vec\Pi_{\mathrm{nil},-}+Q_{--}\tilde\Pi_{\mathrm{id},-}$ lies in the real vector part $\mathfrak{k}$ exactly when</p>
+<p><strong>Proposition.</strong> An element $X=Q_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}+Q_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}+Q_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}+Q_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},-}$ lies in the real vector part $\mathfrak{k}$ exactly when</p>
 <p>$$
-Q_{--}=\overline{Q_{++}},\qquad Q_{-+}=-\overline{Q_{+-}} .
+Q_{\mathrm{id},-}=\overline{Q_{\mathrm{id},+}},\qquad Q_{\mathrm{nil},-}=-\overline{Q_{\mathrm{nil},+}} .
 $$</p>
-<p><em>Proof.</em> By the table, $\overline{Q_{++}}=i\,q_{\mathrm r}=Q_{--}$ and $-\overline{Q_{+-}}=-\overline{(q_{\mathrm r2}-i\,q_{\mathrm r3})}=-q_{\mathrm r2}-i\,q_{\mathrm r3}=Q_{-+}$ for real $q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3}$. Conversely, $Q_{--}=\overline{Q_{++}}$ with $Q_{++}=-i\,q_{\mathrm r}$ forces $q_{\mathrm r}$ real, and $Q_{-+}=-\overline{Q_{+-}}$ forces $q_{\mathrm r2}$ and $q_{\mathrm r3}$ real. ∎</p>
+<p><em>Proof.</em> By the table, $\overline{Q_{\mathrm{id},+}}=i\,q_{\mathrm r}=Q_{\mathrm{id},-}$ and $-\overline{Q_{\mathrm{nil},+}}=-\overline{(q_{\mathrm r2}-i\,q_{\mathrm r3})}=-q_{\mathrm r2}-i\,q_{\mathrm r3}=Q_{\mathrm{nil},-}$ for real $q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3}$. Conversely, $Q_{\mathrm{id},-}=\overline{Q_{\mathrm{id},+}}$ with $Q_{\mathrm{id},+}=-i\,q_{\mathrm r}$ forces $q_{\mathrm r}$ real, and $Q_{\mathrm{nil},-}=-\overline{Q_{\mathrm{nil},+}}$ forces $q_{\mathrm r2}$ and $q_{\mathrm r3}$ real. ∎</p>
 <p><strong>Remark (the two conditions are the two conjugations).</strong> The first is the statement that the diagonal part is a real multiple of $\vec u_{\mathrm r}$; the second, with its minus sign, is the statement that the mixed part is a real combination of $\vec u_{\mathrm r2}$ and $\vec u_{\mathrm r3}$. The minus sign is not a choice: it is the same sign that makes the two nilpotents share their imaginary part and carry opposite real parts, and it is what the star does to a nilpotent.</p>
-<p><strong>Corollary (the complexified carrier).</strong> On $\mathbb{C}\mathfrak{k}$, with $q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3}$ complex, the identity $Q_{--}=-Q_{++}$ holds while neither reality condition does: $Q_{--}=\overline{Q_{++}}$ would force $q_{\mathrm r}$ real, and $Q_{-+}=-\overline{Q_{+-}}$ would force $q_{\mathrm r2}$ and $q_{\mathrm r3}$ real. The identity is tracelessness, $Q_{++}+Q_{--}=0$, not a coincidence of the frame. So the complexified carrier is the space of traceless tables, of complex dimension three, in which $Q_{+-}$ and $Q_{-+}$ are free; and the real carrier is the real form inside it cut out by the two conditions together, which is three real conditions, because on traceless tables the first collapses to "$Q_{++}$ purely imaginary".</p>
+<p><strong>Corollary (the complexified carrier).</strong> On $\mathbb{C}\mathfrak{k}$, with $q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3}$ complex, the identity $Q_{\mathrm{id},-}=-Q_{\mathrm{id},+}$ holds while neither reality condition does: $Q_{\mathrm{id},-}=\overline{Q_{\mathrm{id},+}}$ would force $q_{\mathrm r}$ real, and $Q_{\mathrm{nil},-}=-\overline{Q_{\mathrm{nil},+}}$ would force $q_{\mathrm r2}$ and $q_{\mathrm r3}$ real. The identity is tracelessness, $Q_{\mathrm{id},+}+Q_{\mathrm{id},-}=0$, not a coincidence of the frame. So the complexified carrier is the space of traceless tables, of complex dimension three, in which $Q_{\mathrm{nil},+}$ and $Q_{\mathrm{nil},-}$ are free; and the real carrier is the real form inside it cut out by the two conditions together, which is three real conditions, because on traceless tables the first collapses to "$Q_{\mathrm{id},+}$ purely imaginary".</p>
 <h2 id="the-one-plus-two-split">The One-Plus-Two Split</h2>
 <p><strong>Theorem.</strong> $\mathfrak{k}\cap\mathbb{B}_{\varsigma\varsigma'}=\{0\}$ for each corner, and</p>
 <p>$$
-\mathfrak{k}\cap\bigl(\mathbb{B}_{++}\oplus\mathbb{B}_{--}\bigr)=\mathbb{R}\vec u_{\mathrm r},\qquad
-\mathfrak{k}\cap\bigl(\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\bigr)=\mathbb{R}\vec u_{\mathrm r2}\oplus\mathbb{R}\vec u_{\mathrm r3},
+\mathfrak{k}\cap\bigl(\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{id},-}\bigr)=\mathbb{R}\vec u_{\mathrm r},\qquad
+\mathfrak{k}\cap\bigl(\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}\bigr)=\mathbb{R}\vec u_{\mathrm r2}\oplus\mathbb{R}\vec u_{\mathrm r3},
 $$</p>
 <p>of real dimensions $1$ and $2$.</p>
 <p><em>Proof.</em> By the table with real $q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3}$: the two diagonal coordinates depend on $q_{\mathrm r}$ alone and the two mixed ones on $q_{\mathrm r2},q_{\mathrm r3}$ alone. For a single corner three of the four coordinates must vanish, which forces $q_{\mathrm r}=q_{\mathrm r2}=q_{\mathrm r3}=0$. ∎</p>
-<p><strong>Remark (the contrast with the spin-half carrier).</strong> The plane $\Sigma=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is a line <em>inside</em> $\mathbb{B}_{++}$: its single idempotent is enough to name it, and the carrier is a corner line. The vector part meets no corner and needs both projectors at once. <strong>This is the structural difference between the two carriers at the level of the decomposition, and it is not a difference of dimension:</strong> a $2$-dimensional carrier sits inside one corner, a $3$-dimensional one is spread over the sums.</p>
+<p><strong>Remark (the contrast with the spin-half carrier).</strong> The plane $\Sigma=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ is a line <em>inside</em> $\mathbb{B}_{\mathrm{id},+}$: its single idempotent is enough to name it, and the carrier is a corner line. The vector part meets no corner and needs both projectors at once. <strong>This is the structural difference between the two carriers at the level of the decomposition, and it is not a difference of dimension:</strong> a $2$-dimensional carrier sits inside one corner, a $3$-dimensional one is spread over the sums.</p>
 <p><strong>Corollary (the split is by weight).</strong> With the weights of <em>The Peirce Index as a Pair of Weights</em>, the diagonal summand carries the adjoint weight $0$ and the mixed summand the weights $\pm1$. The $1+2$ split of the carrier is therefore the weight split of §<em>The Two Readings of One Table</em> seen on a single element: the axis is the weight-$0$ direction of the triplet, and $\vec u_{\mathrm r2}\pm i\vec u_{\mathrm r3}$ are the weight $\pm1$ directions.</p>
 <h2 id="worked-examples-in-a-declared-frame">Worked Examples in a Declared Frame</h2>
 <p><strong>The frame.</strong> $\vec u_{\mathrm r}$ is a declared axis and $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ its oriented completion, so</p>
@@ -157,12 +157,12 @@ $$</p>
 <p><strong>Example 5, the same vector at its own axis.</strong> With $\vec u_{\mathrm r}=\vec n=\vec v/\lvert\vec v\rvert$ one has $q_{\mathrm r}=\lvert\vec v\rvert$ and $q_{\mathrm r2}=q_{\mathrm r3}=0$: the table is $(-i\lvert\vec v\rvert,\,0,\,0,\,i\lvert\vec v\rvert)$. <strong>Every vector is diagonal at its own axis</strong>, and by <em>The Own Axis of an Element of the Vector Part</em> that table is the eigenbasis.</p>
 <p><strong>Example 6, a complex null direction.</strong> $\vec w=i\vec u_{\mathrm r}+\vec u_{\mathrm r2}$, that is $q_{\mathrm r}=i$, $q_{\mathrm r2}=1$, $q_{\mathrm r3}=0$: the table is $(1,\,1,\,-1,\,-1)$ and $\vec w^{2}=0$, since $q_{\mathrm r}^{2}+q_{\mathrm r2}^{2}+q_{\mathrm r3}^{2}=0$. The table shows no vanishing coordinate; the nullity is a relation among the four and not the vanishing of one.</p>
 <h2 id="the-null-cone">The Null Cone</h2>
-<p><strong>Proposition.</strong> For $\vec w\in\mathbb{C}\mathfrak{k}$ one has $Q_{--}=-Q_{++}$ and</p>
+<p><strong>Proposition.</strong> For $\vec w\in\mathbb{C}\mathfrak{k}$ one has $Q_{\mathrm{id},-}=-Q_{\mathrm{id},+}$ and</p>
 <p>$$
-\vec w^{2}=\bigl(Q_{++}^{2}+Q_{+-}Q_{-+}\bigr)e_t .
+\vec w^{2}=\bigl(Q_{\mathrm{id},+}^{2}+Q_{\mathrm{nil},+}Q_{\mathrm{nil},-}\bigr)e_t .
 $$</p>
-<p>So $\vec w$ is null exactly when $Q_{++}^{2}+Q_{+-}Q_{-+}=0$.</p>
-<p><em>Proof.</em> By the table, $Q_{++}^{2}=-(q_{\mathrm r}^{2})$ and $Q_{+-}Q_{-+}=(q_{\mathrm r2}-i\,q_{\mathrm r3})(-q_{\mathrm r2}-i\,q_{\mathrm r3})=-(q_{\mathrm r2}^{2}+q_{\mathrm r3}^{2})$, so the bracket is $-(q_{\mathrm r}^{2}+q_{\mathrm r2}^{2}+q_{\mathrm r3}^{2})=-B^{2}$, and $\vec w^{2}=-B^{2}e_t$ is the defining relation of the vector part. ∎</p>
+<p>So $\vec w$ is null exactly when $Q_{\mathrm{id},+}^{2}+Q_{\mathrm{nil},+}Q_{\mathrm{nil},-}=0$.</p>
+<p><em>Proof.</em> By the table, $Q_{\mathrm{id},+}^{2}=-(q_{\mathrm r}^{2})$ and $Q_{\mathrm{nil},+}Q_{\mathrm{nil},-}=(q_{\mathrm r2}-i\,q_{\mathrm r3})(-q_{\mathrm r2}-i\,q_{\mathrm r3})=-(q_{\mathrm r2}^{2}+q_{\mathrm r3}^{2})$, so the bracket is $-(q_{\mathrm r}^{2}+q_{\mathrm r2}^{2}+q_{\mathrm r3}^{2})=-B^{2}$, and $\vec w^{2}=-B^{2}e_t$ is the defining relation of the vector part. ∎</p>
 <p><strong>Corollary (the cone in the table).</strong> The null cone is one complex equation on the three free coordinates, hence of complex dimension two. It contains the two nilpotent lines $\mathbb{C}\vec\Pi_{\mathrm{nil},\pm}$, whose tables are $(0,1,0,0)$ and $(0,0,1,0)$, and it meets the diagonal line only at the origin, since $q_{\mathrm r2}=q_{\mathrm r3}=0$ leaves $q_{\mathrm r}^{2}=0$. A general point of it carries all four coordinates, as Example 6 does.</p>
 <p><strong>Remark (the real carrier is off the cone).</strong> On the real form $q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3}\in\mathbb{R}$ the equation reads $q_{\mathrm r}^{2}+q_{\mathrm r2}^{2}+q_{\mathrm r3}^{2}=0$, whose only solution is the origin. So the real carrier is spectrally regular away from the origin (<em>The Spin-One Anti-Hermitian Subspace and Spectral Regularity</em>), and the cone is an artefact of the complexification of the carrier and not of the carrier.</p>
 <h2 id="the-frame-freedom-in-the-coordinates">The Frame Freedom in the Coordinates</h2>
@@ -173,13 +173,13 @@ $$</p>
 $$</p>
 <p>so the coordinates of a fixed vector move by the inverse phase,</p>
 <p>$$
-Q_{+-}\mapsto e^{+i\theta}Q_{+-},\qquad Q_{-+}\mapsto e^{-i\theta}Q_{-+},
+Q_{\mathrm{nil},+}\mapsto e^{+i\theta}Q_{\mathrm{nil},+},\qquad Q_{\mathrm{nil},-}\mapsto e^{-i\theta}Q_{\mathrm{nil},-},
 $$</p>
 <p>and the two diagonal coordinates are unchanged. In terms of the frame components, $q_{\mathrm r2}-i\,q_{\mathrm r3}\mapsto e^{i\theta}(q_{\mathrm r2}-i\,q_{\mathrm r3})$ is the statement that the transverse pair is rotated: the phase is the frame's, not the vector's.</p>
-<p><strong>The discrete part.</strong> Reversing the completion, $\vec u_{\mathrm r2}\mapsto-\vec u_{\mathrm r2}$, exchanges the two nilpotents and hence exchanges the two mixed coordinates, $Q_{+-}\leftrightarrow Q_{-+}$, leaving the diagonal ones fixed. This is the orientation bit of <em>The Particular Spatial Direction</em>, §<em>The Completion and the Orientation Bit</em>, read on the table.</p>
-<p><strong>What is invariant.</strong> The four numbers are frame-dependent, and the invariants of the table are the ones that the weight grading sees: $Q_{++}^{2}+Q_{+-}Q_{-+}$ (the null equation), the modulus $\lvert\vec v\rvert^{2}=q_{\mathrm r}^{2}+q_{\mathrm r2}^{2}+q_{\mathrm r3}^{2}$ for the real form, and the two diagonal entries, which no frame freedom touches. <strong>Everything else is the frame's, and a statement about a vector that quotes a single mixed coordinate is a statement about the frame.</strong></p>
+<p><strong>The discrete part.</strong> Reversing the completion, $\vec u_{\mathrm r2}\mapsto-\vec u_{\mathrm r2}$, exchanges the two nilpotents and hence exchanges the two mixed coordinates, $Q_{\mathrm{nil},+}\leftrightarrow Q_{\mathrm{nil},-}$, leaving the diagonal ones fixed. This is the orientation bit of <em>The Particular Spatial Direction</em>, §<em>The Completion and the Orientation Bit</em>, read on the table.</p>
+<p><strong>What is invariant.</strong> The four numbers are frame-dependent, and the invariants of the table are the ones that the weight grading sees: $Q_{\mathrm{id},+}^{2}+Q_{\mathrm{nil},+}Q_{\mathrm{nil},-}$ (the null equation), the modulus $\lvert\vec v\rvert^{2}=q_{\mathrm r}^{2}+q_{\mathrm r2}^{2}+q_{\mathrm r3}^{2}$ for the real form, and the two diagonal entries, which no frame freedom touches. <strong>Everything else is the frame's, and a statement about a vector that quotes a single mixed coordinate is a statement about the frame.</strong></p>
 <h2 id="summary">Summary</h2>
-<p>The Peirce coordinates of an element of the vector part are $Q_{++}=-i\,q_{\mathrm r}$, $Q_{+-}=q_{\mathrm r2}-i\,q_{\mathrm r3}$, $Q_{-+}=-q_{\mathrm r2}-i\,q_{\mathrm r3}$, $Q_{--}=i\,q_{\mathrm r}$ in the frame of the axis, with the reality conditions $Q_{--}=\overline{Q_{++}}$ and $Q_{-+}=-\overline{Q_{+-}}$ characterising the real carrier inside the complexified one. The carrier splits across the sums of the corners as $1+2$: the axis in the two diagonal corners, the transverse plane in the two mixed ones, and no single corner contains a vector. The null cone is the single equation $Q_{++}^{2}+Q_{+-}Q_{-+}=0$ on the complexified carrier, empty away from the origin on the real one, and it contains the two nilpotent lines. The frame freedom acts as a phase on the mixed coordinates and as an exchange of them, and the invariants are the ones the weight grading sees.</p>
+<p>The Peirce coordinates of an element of the vector part are $Q_{\mathrm{id},+}=-i\,q_{\mathrm r}$, $Q_{\mathrm{nil},+}=q_{\mathrm r2}-i\,q_{\mathrm r3}$, $Q_{\mathrm{nil},-}=-q_{\mathrm r2}-i\,q_{\mathrm r3}$, $Q_{\mathrm{id},-}=i\,q_{\mathrm r}$ in the frame of the axis, with the reality conditions $Q_{\mathrm{id},-}=\overline{Q_{\mathrm{id},+}}$ and $Q_{\mathrm{nil},-}=-\overline{Q_{\mathrm{nil},+}}$ characterising the real carrier inside the complexified one. The carrier splits across the sums of the corners as $1+2$: the axis in the two diagonal corners, the transverse plane in the two mixed ones, and no single corner contains a vector. The null cone is the single equation $Q_{\mathrm{id},+}^{2}+Q_{\mathrm{nil},+}Q_{\mathrm{nil},-}=0$ on the complexified carrier, empty away from the origin on the real one, and it contains the two nilpotent lines. The frame freedom acts as a phase on the mixed coordinates and as an exchange of them, and the invariants are the ones the weight grading sees.</p>
 <h2 id="the-boxed-summary">The Boxed Summary</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -195,7 +195,7 @@ $$</p>
 </tr>
 <tr>
 <td>the reality conditions</td>
-<td>$Q_{--}=\overline{Q_{++}}$ and $Q_{-+}=-\overline{Q_{+-}}$, two equations cutting the real carrier out of the complex one.</td>
+<td>$Q_{\mathrm{id},-}=\overline{Q_{\mathrm{id},+}}$ and $Q_{\mathrm{nil},-}=-\overline{Q_{\mathrm{nil},+}}$, two equations cutting the real carrier out of the complex one.</td>
 </tr>
 <tr>
 <td>the split</td>

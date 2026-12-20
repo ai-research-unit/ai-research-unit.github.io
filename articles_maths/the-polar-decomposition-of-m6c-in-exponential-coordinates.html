@@ -215,11 +215,11 @@ $$</p>
 <h3 id="the-graded-split">The Graded Split</h3>
 <p><strong>Definition.</strong> In the graded split $\mathbb{C}^6=V_+\oplus V_-$, with $\dim V_\pm=3$, an element is</p>
 <p>$$
-A=\begin{pmatrix}A_{++}&amp;A_{+-}\\A_{-+}&amp;A_{--}\end{pmatrix},
+A=\begin{pmatrix}A_{\mathrm{id},+}&amp;A_{\mathrm{nil},+}\\A_{\mathrm{nil},-}&amp;A_{\mathrm{id},-}\end{pmatrix},
 \qquad
-A_{\pm\pm}\in M_3(\mathbb{C}).
+A_{\mathrm{id},\pm},A_{\mathrm{nil},\pm}\in M_3(\mathbb{C}).
 $$</p>
-<p>The <strong>mass block</strong> is $M=A_{+-}\in M_3(\mathbb{C})$.</p>
+<p>The <strong>mass block</strong> is $M=A_{\mathrm{nil},+}\in M_3(\mathbb{C})$.</p>
 <p><strong>Theorem (the graded decomposition).</strong> The mass block has the singular value decomposition</p>
 <p>$$
 M=U_L\Sigma U_R^*,
@@ -274,7 +274,7 @@ $$</p>
 \boxed{\ A=e^He^{\mathrm iK},\quad H=\log P',\quad U'=e^{\mathrm iK},\quad A\in GL_6 .\ }
 $$</p>
 <p>The decomposition exists exactly on $GL_6$; at the singular set the Hermitian factor diverges, the $*$-unitary factor loses its uniqueness, and the polar decomposition with a partial isometry survives.</p>
-<p>In the $3+3$ graded split the mass block $M=A_{+-}\in M_3(\mathbb{C})$ has the SVD $M=U_L\Sigma U_R^*$ with $U_L,U_R\in U(3)$; this is the block decomposition, not the full polar decomposition. The $n=2$ case is the biquaternion algebra $M_2(\mathbb{C})$.</p>
+<p>In the $3+3$ graded split the mass block $M=A_{\mathrm{nil},+}\in M_3(\mathbb{C})$ has the SVD $M=U_L\Sigma U_R^*$ with $U_L,U_R\in U(3)$; this is the block decomposition, not the full polar decomposition. The $n=2$ case is the biquaternion algebra $M_2(\mathbb{C})$.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -343,7 +343,7 @@ $$</p>
 <td>the Hermitian exponent of the phase</td>
 </tr>
 <tr>
-<td>$M=A_{+-}$</td>
+<td>$M=A_{\mathrm{nil},+}$</td>
 <td>the mass block in the $3+3$ split</td>
 </tr>
 <tr>

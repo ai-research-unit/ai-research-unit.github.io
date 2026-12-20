@@ -316,8 +316,8 @@ $$</p>
 \tilde\Pi_{\mathrm{id},+}\vec Q=\vec Q,\qquad \vec Q\tilde\Pi_{\mathrm{id},-}=\vec Q,\qquad \tilde\Pi_{\mathrm{id},-}\vec Q=\vec Q\tilde\Pi_{\mathrm{id},+}=0.
 $$</p>
 <p>Such a pair exists: choose a complement of $\mathbb{C}\vec Q$ in $\ker L_{\vec Q}$, let $\tilde\Pi_{\mathrm{id},+}$ be the projection onto $\mathbb{C}\vec Q$ along that complement, and put $\tilde\Pi_{\mathrm{id},-}=e_t-\tilde\Pi_{\mathrm{id},+}$.</p>
-<p><strong>Proposition.</strong> Every adapted pair is complete and orthogonal, and $\vec Q\in\mathbb{B}_{+-}$.</p>
-<p><em>Proof.</em> The identities give $\tilde\Pi_{\mathrm{id},+}\vec Q=\vec Q$ and $\tilde\Pi_{\mathrm{id},-}\vec Q=0$, so $\vec Q=\tilde\Pi_{\mathrm{id},+}\vec Q\tilde\Pi_{\mathrm{id},-}$ lies in the corner $\mathbb{B}_{+-}$; completeness and orthogonality are the definition of the pair. ∎</p>
+<p><strong>Proposition.</strong> Every adapted pair is complete and orthogonal, and $\vec Q\in\mathbb{B}_{\mathrm{nil},+}$.</p>
+<p><em>Proof.</em> The identities give $\tilde\Pi_{\mathrm{id},+}\vec Q=\vec Q$ and $\tilde\Pi_{\mathrm{id},-}\vec Q=0$, so $\vec Q=\tilde\Pi_{\mathrm{id},+}\vec Q\tilde\Pi_{\mathrm{id},-}$ lies in the corner $\mathbb{B}_{\mathrm{nil},+}$; completeness and orthogonality are the definition of the pair. ∎</p>
 <p><strong>Remark (the choice is real).</strong> The complement is not determined by $\vec Q$: two complements differ by a linear map from $\mathbb{C}\vec Q$ to the complement, and the idempotents differ by the affine family $\tilde\Pi_{\mathrm{id},+}(b)=\tilde\Pi_{\mathrm{id},+} + b\vec Q$, $b\in\mathbb{C}$, with $\tilde\Pi_{\mathrm{id},-}(b)=e_t-\tilde\Pi_{\mathrm{id},+}(b)$. The Jordan form below is independent of $b$; the frame is not. No canonical value of $b$ is claimed for the product alone. The definite Hermitian form selects one, and it is constructed in the next subsection.</p>
 <p><strong>Remark (not a limit).</strong> The idempotents are not the limits of the regular spectral idempotents $(e_t\pm\vec{Ζ})/2$, which diverge as $B\to0$. They are a new pair, attached to the flag of $\vec Q$ and to the chosen complement.</p>
 <h3 id="the-canonical-frame">The Canonical Frame</h3>
@@ -352,21 +352,21 @@ $$</p>
 $$</p>
 <p>Each corner is a complex line (<em>Peirce Decompositions of the Biquaternion Algebra</em>), and the direct sum is the algebra:</p>
 <p>$$
-\mathbb{B}=\mathbb{B}_{++}\oplus\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\oplus\mathbb{B}_{--}.
+\mathbb{B}=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}\oplus\mathbb{B}_{\mathrm{id},-}.
 $$</p>
 <p>The diagonal corners are spanned by the idempotents,</p>
 <p>$$
-\mathbb{B}_{++}=\mathbb{C}\tilde\Pi_{\mathrm{id},+},\qquad
-\mathbb{B}_{--}=\mathbb{C}\tilde\Pi_{\mathrm{id},-},
+\mathbb{B}_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+},\qquad
+\mathbb{B}_{\mathrm{id},-}=\mathbb{C}\tilde\Pi_{\mathrm{id},-},
 $$</p>
 <p>and the mixed corners by the generators of the next subsection,</p>
 <p>$$
-\mathbb{B}_{+-}=\mathbb{C}\vec\Pi_{\mathrm{nil},-},\qquad
-\mathbb{B}_{-+}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}.
+\mathbb{B}_{\mathrm{nil},+}=\mathbb{C}\vec\Pi_{\mathrm{nil},-},\qquad
+\mathbb{B}_{\mathrm{nil},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}.
 $$</p>
-<p>The proposition of the preceding section places the vector part in the first mixed corner: $\tilde\Pi_{\mathrm{id},+}\vec Q=\vec Q$ and $\vec Q\tilde\Pi_{\mathrm{id},-}=\vec Q$, so $\vec Q\in\mathbb{B}_{+-}$.</p>
+<p>The proposition of the preceding section places the vector part in the first mixed corner: $\tilde\Pi_{\mathrm{id},+}\vec Q=\vec Q$ and $\vec Q\tilde\Pi_{\mathrm{id},-}=\vec Q$, so $\vec Q\in\mathbb{B}_{\mathrm{nil},+}$.</p>
 <h3 id="the-jordan-pair">The Jordan Pair</h3>
-<p><strong>Definition (the pair).</strong> Put $\vec\Pi_{\mathrm{nil},-}=\vec Q$. Left multiplication by $\vec Q$ is an isomorphism from $\mathbb{B}_{-+}$ onto $\mathbb{B}_{++}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, so there is a unique $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{-+}$ with $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}$.</p>
+<p><strong>Definition (the pair).</strong> Put $\vec\Pi_{\mathrm{nil},-}=\vec Q$. Left multiplication by $\vec Q$ is an isomorphism from $\mathbb{B}_{\mathrm{nil},-}$ onto $\mathbb{B}_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, so there is a unique $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-}$ with $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}$.</p>
 <p><strong>Theorem (the pair).</strong> The two elements satisfy</p>
 <p>$$
 \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+},\qquad
@@ -374,7 +374,7 @@ $$</p>
 \vec\Pi_{\mathrm{nil},\pm}^2=0,
 $$</p>
 <p>and they are the unique pair with these properties and with $\vec\Pi_{\mathrm{nil},-}=\vec Q$.</p>
-<p><em>Proof.</em> The products are the proposition, and the square of $\vec\Pi_{\mathrm{nil},-}$ is $\vec Q^2=0$. The square of $\vec\Pi_{\mathrm{nil},+}$ vanishes because the star preserves the cone. For uniqueness, let $\vec\Pi_{\mathrm{nil}}$ lie in $\mathbb{B}_{-+}$ with $\vec Q\vec\Pi_{\mathrm{nil}}=\tilde\Pi_{\mathrm{id},+}$. Then $\vec Q(\vec\Pi_{\mathrm{nil}}-\vec\Pi_{\mathrm{nil},+})=0$, and the difference lies in the corner. Left multiplication by $\vec Q$ is injective on $\mathbb{B}_{-+}$: it sends the generator $\vec\Pi_{\mathrm{nil},+}$ to $\tilde\Pi_{\mathrm{id},+}\neq0$, and a non-zero linear map between lines is injective. Hence $\vec\Pi_{\mathrm{nil}}=\vec\Pi_{\mathrm{nil},+}$. ∎</p>
+<p><em>Proof.</em> The products are the proposition, and the square of $\vec\Pi_{\mathrm{nil},-}$ is $\vec Q^2=0$. The square of $\vec\Pi_{\mathrm{nil},+}$ vanishes because the star preserves the cone. For uniqueness, let $\vec\Pi_{\mathrm{nil}}$ lie in $\mathbb{B}_{\mathrm{nil},-}$ with $\vec Q\vec\Pi_{\mathrm{nil}}=\tilde\Pi_{\mathrm{id},+}$. Then $\vec Q(\vec\Pi_{\mathrm{nil}}-\vec\Pi_{\mathrm{nil},+})=0$, and the difference lies in the corner. Left multiplication by $\vec Q$ is injective on $\mathbb{B}_{\mathrm{nil},-}$: it sends the generator $\vec\Pi_{\mathrm{nil},+}$ to $\tilde\Pi_{\mathrm{id},+}\neq0$, and a non-zero linear map between lines is injective. Hence $\vec\Pi_{\mathrm{nil}}=\vec\Pi_{\mathrm{nil},+}$. ∎</p>
 <p><strong>Remark (the scale is fixed by the element).</strong> In the regular case the admissible pair is determined only up to the reciprocal rescaling $\vec\Pi_{\mathrm{nil},+}\mapsto\mu\vec\Pi_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},-}\mapsto\mu^{-1}\vec\Pi_{\mathrm{nil},-}$. The rescaling is still an automorphism of the pair here, but only one representative has $\vec\Pi_{\mathrm{nil},-}=\vec Q$. The condition that the element itself be a basis vector, $\tilde Q=Q_te_t+1\cdot\vec\Pi_{\mathrm{nil},-}$, fixes $\mu=1$. The normalisation is the one of the Jordan block: the superdiagonal entry is one.</p>
 <h2 id="the-jordan-basis">The Jordan Basis</h2>
 <p><strong>With the pair fixed, the four vectors are a basis, and the two multiplications are Jordan blocks.</strong></p>
@@ -384,7 +384,7 @@ $$</p>
 \mathcal{J}(\tilde Q)=(\vec\Pi_{\mathrm{nil},-},\ \tilde\Pi_{\mathrm{id},-},\ \tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},+}).
 $$</p>
 <p>The vectors are listed chain by chain. The corner order, used for the multiplication table and for the coordinate model, is the same four vectors in the order $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$. The four vectors are determined by the frame; their corner labels are canonical, and the order of the two chains is a convention.</p>
-<p><strong>Theorem (basis and Jordan form).</strong> The four vectors are non-zero and lie in the four corners, in the corner order $\mathbb{B}_{++},\mathbb{B}_{+-},\mathbb{B}_{-+},\mathbb{B}_{--}$ respectively. They form a basis of $\mathbb{B}$. Put</p>
+<p><strong>Theorem (basis and Jordan form).</strong> The four vectors are non-zero and lie in the four corners, in the corner order $\mathbb{B}_{\mathrm{id},+},\mathbb{B}_{\mathrm{nil},+},\mathbb{B}_{\mathrm{nil},-},\mathbb{B}_{\mathrm{id},-}$ respectively. They form a basis of $\mathbb{B}$. Put</p>
 <p>$$
 J_2(Q_t)=\begin{pmatrix}Q_t&amp;1\\0&amp;Q_t\end{pmatrix}.
 $$</p>
@@ -595,28 +595,28 @@ $$</p>
 <tbody>
 <tr>
 <td>$\tilde\Pi_{\mathrm{id},+}$</td>
-<td>$\mathbb{B}_{++}$</td>
+<td>$\mathbb{B}_{\mathrm{id},+}$</td>
 <td>$S_+$</td>
 <td>$Q_t\tilde\Pi_{\mathrm{id},+}$</td>
 <td>$Q_t\tilde\Pi_{\mathrm{id},+}+\vec\Pi_{\mathrm{nil},-}$</td>
 </tr>
 <tr>
 <td>$\vec\Pi_{\mathrm{nil},-}$</td>
-<td>$\mathbb{B}_{+-}$</td>
+<td>$\mathbb{B}_{\mathrm{nil},+}$</td>
 <td>$S_-$</td>
 <td>$Q_t\vec\Pi_{\mathrm{nil},-}$</td>
 <td>$Q_t\vec\Pi_{\mathrm{nil},-}$</td>
 </tr>
 <tr>
 <td>$\vec\Pi_{\mathrm{nil},+}$</td>
-<td>$\mathbb{B}_{-+}$</td>
+<td>$\mathbb{B}_{\mathrm{nil},-}$</td>
 <td>$S_+$</td>
 <td>$Q_t\vec\Pi_{\mathrm{nil},+}+\tilde\Pi_{\mathrm{id},+}$</td>
 <td>$Q_t\vec\Pi_{\mathrm{nil},+}+\tilde\Pi_{\mathrm{id},-}$</td>
 </tr>
 <tr>
 <td>$\tilde\Pi_{\mathrm{id},-}$</td>
-<td>$\mathbb{B}_{--}$</td>
+<td>$\mathbb{B}_{\mathrm{id},-}$</td>
 <td>$S_-$</td>
 <td>$Q_t\tilde\Pi_{\mathrm{id},-}+\vec\Pi_{\mathrm{nil},-}$</td>
 <td>$Q_t\tilde\Pi_{\mathrm{id},-}$</td>
@@ -711,7 +711,7 @@ $$</p>
 </ul>
 <h2 id="the-two-sector-articles-as-specialisations">The Two Sector Articles as Specialisations</h2>
 <p><strong>The Peirce construction needs a complete orthogonal pair and nothing else. The two companion articles obtain the pair from one element, and the Peirce matrix of that element records the difference.</strong></p>
-<p>Fix a complete orthogonal pair $\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}$ and normalised generators $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{+-}$ and $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{-+}$, with $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$ (§<em>The Peirce Decompositions</em>). The four vectors</p>
+<p>Fix a complete orthogonal pair $\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}$ and normalised generators $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},+}$ and $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-}$, with $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$ (§<em>The Peirce Decompositions</em>). The four vectors</p>
 <p>$$
 \mathcal{P}=(\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-},\ \vec\Pi_{\mathrm{nil},+},\ \tilde\Pi_{\mathrm{id},-})
 $$</p>

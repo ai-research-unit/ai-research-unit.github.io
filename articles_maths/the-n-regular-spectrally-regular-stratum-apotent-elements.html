@@ -246,7 +246,7 @@ $$</p>
 <p>$$
 N=Q_t^2+q_{\mathrm r}^2+q_{\mathrm r2}^2+q_{\mathrm r3}^2\neq0,\qquad B^2=q_{\mathrm r}^2+q_{\mathrm r2}^2+q_{\mathrm r3}^2\neq0 .
 $$</p>
-<p>So the apotent elements are exactly the elements whose four Peirce coordinates — $Q_{++}=Q_t-iq_{\mathrm r}$, $Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{--}=Q_t+iq_{\mathrm r}$ — avoid the two hypersurfaces: the null cone, on which the diagonal product $Q_{++}Q_{--}$ cancels the mixed product $Q_{+-}Q_{-+}$, and the spectral cone, on which the mixed product vanishes. In the frame the second condition is the statement that $(q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3})$ is not the origin, and the first that the scalar part does not complete it to a complex isotropic triple.</p>
+<p>So the apotent elements are exactly the elements whose four Peirce coordinates — $Q_{\mathrm{id},+}=Q_t-iq_{\mathrm r}$, $Q_{\mathrm{nil},+}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{nil},-}=-q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{id},-}=Q_t+iq_{\mathrm r}$ — avoid the two hypersurfaces: the null cone, on which the diagonal product $Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ cancels the mixed product $Q_{\mathrm{nil},+}Q_{\mathrm{nil},-}$, and the spectral cone, on which the mixed product vanishes. In the frame the second condition is the statement that $(q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3})$ is not the origin, and the first that the scalar part does not complete it to a complex isotropic triple.</p>
 <h2 id="the-elements">The Elements</h2>
 <p>Let $\tilde Q\in\Sigma_{11}$, with $\beta=iB$, $B$ a fixed square root of $B^2$, and eigenvalues $\lambda_\pm=Q_t\pm\beta$. The other square root replaces $\beta$ by $-\beta$ and exchanges the two eigenvalues.</p>
 <p><strong>Spectrum and minimal polynomial.</strong> The spectrum is $\{\lambda_+,\lambda_-\}$, with $\lambda_+\neq\lambda_-$ and $\lambda_+\lambda_-=N\neq0$. The characteristic and minimal polynomial is</p>
@@ -354,15 +354,15 @@ x^2\in\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}\tilde\Pi_{\ma
 $$</p>
 <p><strong>Construction of the two nilpotents.</strong> Choose a nonzero
 $$
-\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{-+}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+}.
+\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+}.
 $$
 Consider the map
 $$
-\mathbb{B}_{+-}\longrightarrow\mathbb{C}\tilde\Pi_{\mathrm{id},-},\qquad x\longmapsto\vec\Pi_{\mathrm{nil},+x}.
+\mathbb{B}_{\mathrm{nil},+}\longrightarrow\mathbb{C}\tilde\Pi_{\mathrm{id},-},\qquad x\longmapsto\vec\Pi_{\mathrm{nil},+x}.
 $$
-It is linear between complex lines, and it is nonzero. Otherwise $\vec\Pi_{\mathrm{nil},+x}=0$ for every $x\in\mathbb{B}_{+-}$, hence $\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},-}=0$, and then $\mathbb{B}\vec\Pi_{\mathrm{nil},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}=0$. But $\vec\Pi_{\mathrm{nil},+}\neq0$, so the two-sided ideal $\mathbb{B}\vec\Pi_{\mathrm{nil},+}\mathbb{B}$ is the whole simple algebra $\mathbb{B}$, and $\mathbb{B}\tilde\Pi_{\mathrm{id},-}\neq0$, a contradiction. A nonzero linear map between complex lines is an isomorphism. Hence there is a unique
+It is linear between complex lines, and it is nonzero. Otherwise $\vec\Pi_{\mathrm{nil},+x}=0$ for every $x\in\mathbb{B}_{\mathrm{nil},+}$, hence $\vec\Pi_{\mathrm{nil},+}\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},-}=0$, and then $\mathbb{B}\vec\Pi_{\mathrm{nil},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}=0$. But $\vec\Pi_{\mathrm{nil},+}\neq0$, so the two-sided ideal $\mathbb{B}\vec\Pi_{\mathrm{nil},+}\mathbb{B}$ is the whole simple algebra $\mathbb{B}$, and $\mathbb{B}\tilde\Pi_{\mathrm{id},-}\neq0$, a contradiction. A nonzero linear map between complex lines is an isomorphism. Hence there is a unique
 $$
-\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{+-}
+\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},+}
 \qquad\text{with}\qquad
 \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}.
 $$
@@ -376,8 +376,8 @@ $$
 \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+},\qquad
 \vec\Pi_{\mathrm{nil},+}^2=\vec\Pi_{\mathrm{nil},-}^2=0.\ }
 $$
-<strong>The two-line normalisation.</strong> If one starts from arbitrary nonzero $u\in\mathbb{B}_{-+}$ and $v\in\mathbb{B}_{+-}$, then $uv=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},-}$ for some $\digamma_{\mathrm{scl}}\neq0$. Choose $\alpha$ with $\alpha^2=\digamma_{\mathrm{scl}}$ and set $\vec\Pi_{\mathrm{nil},+}=u/\alpha$, $\vec\Pi_{\mathrm{nil},-}=v/\alpha$; the argument above applied to $u/\alpha$ and $v/\alpha$ gives $vu=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+}$, and the boxed identities hold. This is the same construction read from two arbitrary generators instead of one, and the residual freedom is the reciprocal rescaling of the pair.</p>
-<p>The construction from $\vec\Pi_{\mathrm{nil},+}$ alone makes one choice, the nonzero element $\vec\Pi_{\mathrm{nil},+}$ of the line $\mathbb{B}_{-+}$. That choice determines $\vec\Pi_{\mathrm{nil},-}$ uniquely. In that construction no intermediate scalar and no square root enter. A square root appears when the pair is parametrised by two arbitrary generators, as in the two-line normalisation above, or by a transverse vector, as in the closed forms below.</p>
+<strong>The two-line normalisation.</strong> If one starts from arbitrary nonzero $u\in\mathbb{B}_{\mathrm{nil},-}$ and $v\in\mathbb{B}_{\mathrm{nil},+}$, then $uv=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},-}$ for some $\digamma_{\mathrm{scl}}\neq0$. Choose $\alpha$ with $\alpha^2=\digamma_{\mathrm{scl}}$ and set $\vec\Pi_{\mathrm{nil},+}=u/\alpha$, $\vec\Pi_{\mathrm{nil},-}=v/\alpha$; the argument above applied to $u/\alpha$ and $v/\alpha$ gives $vu=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+}$, and the boxed identities hold. This is the same construction read from two arbitrary generators instead of one, and the residual freedom is the reciprocal rescaling of the pair.</p>
+<p>The construction from $\vec\Pi_{\mathrm{nil},+}$ alone makes one choice, the nonzero element $\vec\Pi_{\mathrm{nil},+}$ of the line $\mathbb{B}_{\mathrm{nil},-}$. That choice determines $\vec\Pi_{\mathrm{nil},-}$ uniquely. In that construction no intermediate scalar and no square root enter. A square root appears when the pair is parametrised by two arbitrary generators, as in the two-line normalisation above, or by a transverse vector, as in the closed forms below.</p>
 <p>The corners and their generators are collected in the table.</p>
 <div class="table-scroll"><table>
 <thead>
@@ -389,28 +389,28 @@ $$
 </thead>
 <tbody>
 <tr>
-<td>$\mathbb{B}_{++}$</td>
+<td>$\mathbb{B}_{\mathrm{id},+}$</td>
 <td>$\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},+}$</td>
 <td>$\tilde\Pi_{\mathrm{id},+}$</td>
 </tr>
 <tr>
-<td>$\mathbb{B}_{+-}$</td>
+<td>$\mathbb{B}_{\mathrm{nil},+}$</td>
 <td>$\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}$</td>
 <td>$\vec\Pi_{\mathrm{nil},-}$</td>
 </tr>
 <tr>
-<td>$\mathbb{B}_{-+}$</td>
+<td>$\mathbb{B}_{\mathrm{nil},-}$</td>
 <td>$\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+}$</td>
 <td>$\vec\Pi_{\mathrm{nil},+}$</td>
 </tr>
 <tr>
-<td>$\mathbb{B}_{--}$</td>
+<td>$\mathbb{B}_{\mathrm{id},-}$</td>
 <td>$\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},-}$</td>
 <td>$\tilde\Pi_{\mathrm{id},-}$</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The two signs.</strong> The index is fixed by the left ideal, not by the corner: $\vec\Pi_{\mathrm{nil},+}$ lies in $\mathbb{B}_{-+}$ and, together with $\tilde\Pi_{\mathrm{id},+}$, generates $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$; $\vec\Pi_{\mathrm{nil},-}$ lies in $\mathbb{B}_{+-}$ and, together with $\tilde\Pi_{\mathrm{id},-}$, generates $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}$. Thus
+<p><strong>The two signs.</strong> The index is fixed by the left ideal, not by the corner: $\vec\Pi_{\mathrm{nil},+}$ lies in $\mathbb{B}_{\mathrm{nil},-}$ and, together with $\tilde\Pi_{\mathrm{id},+}$, generates $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$; $\vec\Pi_{\mathrm{nil},-}$ lies in $\mathbb{B}_{\mathrm{nil},+}$ and, together with $\tilde\Pi_{\mathrm{id},-}$, generates $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}$. Thus
 $$
 S_+=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+},\qquad
 S_-=\mathbb{C}\vec\Pi_{\mathrm{nil},-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}.
@@ -421,7 +421,7 @@ $$
 \vec\Pi_{\mathrm{nil},-}\longmapsto\mu^{-1}\vec\Pi_{\mathrm{nil},-},\qquad
 \mu\in\mathbb{C}^{\times},
 $$
-which preserves both products and both squares. Indeed, $\mu^{-1}\vec\Pi_{\mathrm{nil},-}$ is the unique element of $\mathbb{B}_{+-}$ whose product with $\mu\vec\Pi_{\mathrm{nil},+}$ is $\tilde\Pi_{\mathrm{id},-}$, so the construction forces $\vec\Pi_{\mathrm{nil},-}'=\mu^{-1}\vec\Pi_{\mathrm{nil},-}$. Conversely every pair with the same products and squares arises this way, because the mixed corners are lines. The construction therefore defines the pair up to this one rescaling, and no further choice enters.</p>
+which preserves both products and both squares. Indeed, $\mu^{-1}\vec\Pi_{\mathrm{nil},-}$ is the unique element of $\mathbb{B}_{\mathrm{nil},+}$ whose product with $\mu\vec\Pi_{\mathrm{nil},+}$ is $\tilde\Pi_{\mathrm{id},-}$, so the construction forces $\vec\Pi_{\mathrm{nil},-}'=\mu^{-1}\vec\Pi_{\mathrm{nil},-}$. Conversely every pair with the same products and squares arises this way, because the mixed corners are lines. The construction therefore defines the pair up to this one rescaling, and no further choice enters.</p>
 <p><strong>The corner, without a preferred axis.</strong> For every pure biquaternion $\vec X$,
 $$
 \tilde\Pi_{\mathrm{id},-}\vec X\tilde\Pi_{\mathrm{id},+}=\frac12\left(\vec X_\perp+i\,\vec U\times\vec X\right)
@@ -450,7 +450,7 @@ satisfy $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id}
 $$
 \vec X_\perp^2=\vec X^2+\frac{(\vec X\cdot\vec Q)^2}{B^2}.
 $$</p>
-<p><strong>The transverse unit vector.</strong> If $\vec V$ is a pure unit vector with $\vec V\cdot\vec U=0$, then $\vec V\tilde\Pi_{\mathrm{id},+}\in\mathbb{B}_{-+}$ and $\vec V\tilde\Pi_{\mathrm{id},-}\in\mathbb{B}_{+-}$, and, up to the reciprocal rescaling,
+<p><strong>The transverse unit vector.</strong> If $\vec V$ is a pure unit vector with $\vec V\cdot\vec U=0$, then $\vec V\tilde\Pi_{\mathrm{id},+}\in\mathbb{B}_{\mathrm{nil},-}$ and $\vec V\tilde\Pi_{\mathrm{id},-}\in\mathbb{B}_{\mathrm{nil},+}$, and, up to the reciprocal rescaling,
 $$
 \vec\Pi_{\mathrm{nil},+}=i\,\vec V\tilde\Pi_{\mathrm{id},+},\qquad
 \vec\Pi_{\mathrm{nil},-}=i\,\vec V\tilde\Pi_{\mathrm{id},-}.
@@ -500,8 +500,8 @@ which is the transverse-vector construction with $\vec X=\vec e_\mu$. The chart 
 <p><strong>Why no formula is axis-free everywhere.</strong> A closed form with no auxiliary vector would be a map $F$ with $F(S\vec Q)=S\,F(\vec Q)$ for every rotation $S$, rational in $\vec Q$ and $B$. By invariant theory the only such maps are $F(\vec Q)=f(B^2)\vec Q$: the invariant tensors are $\delta_{ij}$ and $\epsilon_{ijk}$, and $\epsilon$ cannot build a vector from a single vector. But the corner is transverse to $\vec Q$, so $F$ would vanish. Every explicit generator therefore uses an auxiliary vector: the symmetric formula uses the permutation-invariant $\vec w$, the axis charts use $\vec e_x,\vec e_y,\vec e_z$. The corner line is a spinor line, and a spinor is not a function of $\vec Q$ alone.</p>
 <p><strong>The standard pair.</strong> For the opposite root, $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$, the corner generators of <em>Peirce Decompositions of the Biquaternion Algebra</em>, §<em>The Biquaternion Case</em>, are
 $$
-\vec\Pi^{\mathrm{std}}_{\mathrm{nil},+}=\frac{i\vec e_x-\vec e_y}{2}\in\mathbb{B}_{+-},\qquad
-\vec\Pi^{\mathrm{std}}_{\mathrm{nil},-}=\frac{i\vec e_x+\vec e_y}{2}\in\mathbb{B}_{-+},
+\vec\Pi^{\mathrm{std}}_{\mathrm{nil},+}=\frac{i\vec e_x-\vec e_y}{2}\in\mathbb{B}_{\mathrm{nil},+},\qquad
+\vec\Pi^{\mathrm{std}}_{\mathrm{nil},-}=\frac{i\vec e_x+\vec e_y}{2}\in\mathbb{B}_{\mathrm{nil},-},
 $$
 with $\vec\Pi^{\mathrm{std}}_{\mathrm{nil},+}\vec\Pi^{\mathrm{std}}_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$ and $\vec\Pi^{\mathrm{std}}_{\mathrm{nil},-}\vec\Pi^{\mathrm{std}}_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}$. These are the $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ of <em>Special Element and Peirce Conventions</em>, §<em>The Nilpotent Convention</em>, indexed by direction. The present root is $\vec{Ζ}=-i\vec e_z$ when $Q_z&gt;0$ with the choice $B=Q_z$, which is the negative of that one; the two corner labels and the two idempotent labels are therefore exchanged. In the present indexing
 $$
@@ -537,25 +537,25 @@ The reason is the corner rule: an element of $\mathbb{B}_{st}$ has left sign $s$
 <tbody>
 <tr>
 <td>$\tilde\Pi_{\mathrm{id},+}$</td>
-<td>$\mathbb{B}_{++}$</td>
+<td>$\mathbb{B}_{\mathrm{id},+}$</td>
 <td>$\lambda_+$</td>
 <td>$\lambda_+$</td>
 </tr>
 <tr>
 <td>$\vec\Pi_{\mathrm{nil},-}$</td>
-<td>$\mathbb{B}_{+-}$</td>
+<td>$\mathbb{B}_{\mathrm{nil},+}$</td>
 <td>$\lambda_+$</td>
 <td>$\lambda_-$</td>
 </tr>
 <tr>
 <td>$\vec\Pi_{\mathrm{nil},+}$</td>
-<td>$\mathbb{B}_{-+}$</td>
+<td>$\mathbb{B}_{\mathrm{nil},-}$</td>
 <td>$\lambda_-$</td>
 <td>$\lambda_+$</td>
 </tr>
 <tr>
 <td>$\tilde\Pi_{\mathrm{id},-}$</td>
-<td>$\mathbb{B}_{--}$</td>
+<td>$\mathbb{B}_{\mathrm{id},-}$</td>
 <td>$\lambda_-$</td>
 <td>$\lambda_-$</td>
 </tr>
@@ -983,7 +983,7 @@ This is the precise statement that the two spinor spaces are the two columns and
 <td>yes</td>
 </tr>
 <tr>
-<td>Corner lines $\mathbb{B}_{+-},\mathbb{B}_{-+}$ as subspaces</td>
+<td>Corner lines $\mathbb{B}_{\mathrm{nil},+},\mathbb{B}_{\mathrm{nil},-}$ as subspaces</td>
 <td>yes</td>
 </tr>
 <tr>
@@ -1013,8 +1013,8 @@ $$
 \lambda_\pm=Q_t\pm \beta,
 $$
 $$
-\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{-+},\qquad
-\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{+-},\qquad
+\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-},\qquad
+\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},+},\qquad
 \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-},\qquad
 \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+},\qquad
 \vec\Pi_{\mathrm{nil},\pm}^2=0,
@@ -1341,7 +1341,7 @@ $$</p>
 </tr>
 <tr>
 <td>Peirce coordinates</td>
-<td>$Q_{++}=Q_t-iq_{\mathrm r}$, $Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{--}=Q_t+iq_{\mathrm r}$; the conditions are $N\neq0$ and $B^2\neq0$</td>
+<td>$Q_{\mathrm{id},+}=Q_t-iq_{\mathrm r}$, $Q_{\mathrm{nil},+}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{nil},-}=-q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{id},-}=Q_t+iq_{\mathrm r}$; the conditions are $N\neq0$ and $B^2\neq0$</td>
 </tr>
 <tr>
 <td>real slices</td>
@@ -1472,8 +1472,8 @@ $$</p>
 <td>the component of $\vec Q$ on a declared real unit axis and on an orthonormal pair perpendicular to it</td>
 </tr>
 <tr>
-<td>$Q_{\pm\pm}$</td>
-<td>the four Peirce coordinates: $Q_{++}=Q_t-iq_{\mathrm r}$, $Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{--}=Q_t+iq_{\mathrm r}$</td>
+<td>$Q_{\mathrm{id},\pm},Q_{\mathrm{nil},\pm}$</td>
+<td>the four Peirce coordinates: $Q_{\mathrm{id},+}=Q_t-iq_{\mathrm r}$, $Q_{\mathrm{nil},+}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{nil},-}=-q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{id},-}=Q_t+iq_{\mathrm r}$</td>
 </tr>
 <tr>
 <td>$\mathbb{B}_H$; $\mathbb{B}_\Psi$, $\mathbb{B}_\Phi$</td>

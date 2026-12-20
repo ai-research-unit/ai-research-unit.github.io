@@ -190,15 +190,15 @@ $$</p>
 <p>with $\tilde\Pi_{\mathrm{id}}'=e_t-\tilde\Pi_{\mathrm{id}}$. Its idempotents are exactly $0$, $e_t$, $\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}'$: an element $a e_t+b\tilde\Pi_{\mathrm{id}}$ is idempotent when $a^2=a$ and $2ab+b^2=b$, which gives $(a,b)=(0,0)$, $(1,0)$, $(0,1)$ or $(1,-1)$.</p>
 <p><strong>Annihilators.</strong> Let $A(\tilde Q)=\ker L_{\tilde Q}$ and $B(\tilde Q)=\ker R_{\tilde Q}$ be the left and right annihilators. Since $\tilde Q\tilde X=\digamma_{\mathrm{scl}}\,\tilde\Pi_{\mathrm{id}}\tilde X$, the left annihilator is</p>
 <p>$$
-A(\tilde Q)=\{\tilde X:\tilde\Pi_{\mathrm{id}}\tilde X=0\}=\mathbb{B}_{-+}\oplus\mathbb{B}_{--},
+A(\tilde Q)=\{\tilde X:\tilde\Pi_{\mathrm{id}}\tilde X=0\}=\mathbb{B}_{\mathrm{nil},-}\oplus\mathbb{B}_{\mathrm{id},-},
 $$</p>
 <p>and the right annihilator is</p>
 <p>$$
-B(\tilde Q)=\{\tilde X:\tilde X\tilde\Pi_{\mathrm{id}}=0\}=\mathbb{B}_{--}\oplus\mathbb{B}_{+-},
+B(\tilde Q)=\{\tilde X:\tilde X\tilde\Pi_{\mathrm{id}}=0\}=\mathbb{B}_{\mathrm{id},-}\oplus\mathbb{B}_{\mathrm{nil},+},
 $$</p>
 <p>where the corners are taken relative to $(\tilde\Pi_{\mathrm{id}},\tilde\Pi_{\mathrm{id}}')$. Each is a complex plane, and they meet in</p>
 <p>$$
-A(\tilde Q)\cap B(\tilde Q)=\mathbb{B}_{--}=\mathbb{C}\tilde\Pi_{\mathrm{id}}',
+A(\tilde Q)\cap B(\tilde Q)=\mathbb{B}_{\mathrm{id},-}=\mathbb{C}\tilde\Pi_{\mathrm{id}}',
 $$</p>
 <p>the line of the <strong>kernel projector</strong> $e_-=\tilde\Pi_{\mathrm{id}}'$, which is the eigenspace of the eigenvalue $0$ and satisfies $e_-\tilde Q=\tilde Qe_-=0$. The line of $\tilde Q$ lies in neither annihilator, since $\tilde Q^2=\digamma_{\mathrm{scl}}\tilde Q\neq0$. In this stratum the annihilators are built from the Peirce lines of the spectral decomposition; in $\Sigma_{00}$ they are the two planes through $\tilde Q$ itself.</p>
 <p><strong>Conjugation.</strong> From $\tilde X\tilde Q=0\iff\tilde Q^{\natural}\tilde X^{\natural}=0$,</p>
@@ -229,15 +229,15 @@ $$</p>
 <h3 id="peirce-coordinates-at-a-declared-axis">Peirce coordinates at a declared axis</h3>
 <p>Fix a real unit axis $\vec u_{\mathrm r}$ and an orthonormal pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ perpendicular to it, and write the vector part as $\vec Q=q_{\mathrm r}\vec u_{\mathrm r}+q_{\mathrm r2}\vec u_{\mathrm r2}+q_{\mathrm r3}\vec u_{\mathrm r3}$. Then the element is</p>
 <p>$$
-\tilde Q=Q_{++}\tilde\Pi_{\mathrm{id},+}+Q_{+-}\vec\Pi_{\mathrm{nil},+}+Q_{-+}\vec\Pi_{\mathrm{nil},-}+Q_{--}\tilde\Pi_{\mathrm{id},-},
+\tilde Q=Q_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}+Q_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}+Q_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}+Q_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},-},
 $$</p>
 <p>with the scalar part split evenly over the two diagonal slots and the vector part in the table of <em>The Peirce Coordinates of the Vector Part</em>:</p>
 <p>$$
-Q_{++}=Q_t-iq_{\mathrm r},\qquad Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3},\qquad Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3},\qquad Q_{--}=Q_t+iq_{\mathrm r}.
+Q_{\mathrm{id},+}=Q_t-iq_{\mathrm r},\qquad Q_{\mathrm{nil},+}=q_{\mathrm r2}-iq_{\mathrm r3},\qquad Q_{\mathrm{nil},-}=-q_{\mathrm r2}-iq_{\mathrm r3},\qquad Q_{\mathrm{id},-}=Q_t+iq_{\mathrm r}.
 $$</p>
-<p><strong>The two conditions in the frame.</strong> Inverting the table, $Q_t=(Q_{++}+Q_{--})/2$, $q_{\mathrm r}=i(Q_{++}-Q_{--})/2$, $q_{\mathrm r2}=(Q_{+-}-Q_{-+})/2$ and $q_{\mathrm r3}=i(Q_{+-}+Q_{-+})/2$, so the norm reads off the diagonal and mixed slots as</p>
+<p><strong>The two conditions in the frame.</strong> Inverting the table, $Q_t=(Q_{\mathrm{id},+}+Q_{\mathrm{id},-})/2$, $q_{\mathrm r}=i(Q_{\mathrm{id},+}-Q_{\mathrm{id},-})/2$, $q_{\mathrm r2}=(Q_{\mathrm{nil},+}-Q_{\mathrm{nil},-})/2$ and $q_{\mathrm r3}=i(Q_{\mathrm{nil},+}+Q_{\mathrm{nil},-})/2$, so the norm reads off the diagonal and mixed slots as</p>
 <p>$$
-N=Q_{++}Q_{--}-Q_{+-}Q_{-+},
+N=Q_{\mathrm{id},+}Q_{\mathrm{id},-}-Q_{\mathrm{nil},+}Q_{\mathrm{nil},-},
 $$</p>
 <p>and the stratum is</p>
 <p>$$
@@ -273,7 +273,7 @@ A spinor of the first Peirce copy is
 $$
 \zeta_+=Q_{2,11}e_++Q_{2,21}\vec\Pi_{\mathrm{nil},+},
 $$
-with coordinates $(Q_{2,11},Q_{2,21})$ in the basis $(e_+,\vec\Pi_{\mathrm{nil},+})$. Since $e_+\in\mathbb{B}_{++}$ and $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{-+}$, left multiplication by $\tilde Q=\digamma_{\mathrm{scl}}\,e_+$ gives
+with coordinates $(Q_{2,11},Q_{2,21})$ in the basis $(e_+,\vec\Pi_{\mathrm{nil},+})$. Since $e_+\in\mathbb{B}_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-}$, left multiplication by $\tilde Q=\digamma_{\mathrm{scl}}\,e_+$ gives
 $$
 \tilde Q\zeta_+=\digamma_{\mathrm{scl}}\,Q_{2,11}e_+,
 \qquad
@@ -283,7 +283,7 @@ A spinor of the second Peirce copy is
 $$
 \zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,22}e_-,
 $$
-with coordinates $(Q_{2,12},Q_{2,22})$ in the basis $(\vec\Pi_{\mathrm{nil},-},e_-)$. Since $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{+-}$ and $e_-\in\mathbb{B}_{--}$,
+with coordinates $(Q_{2,12},Q_{2,22})$ in the basis $(\vec\Pi_{\mathrm{nil},-},e_-)$. Since $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},+}$ and $e_-\in\mathbb{B}_{\mathrm{id},-}$,
 $$
 \tilde Q\zeta_-=\digamma_{\mathrm{scl}}\,Q_{2,12}\vec\Pi_{\mathrm{nil},-},
 \qquad
@@ -604,7 +604,7 @@ $$</p>
 </tr>
 <tr>
 <td>Peirce coordinates</td>
-<td>$Q_{++}=Q_t-iq_{\mathrm r}$, $Q_{--}=Q_t+iq_{\mathrm r}$, $Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3}$; $N=Q_{++}Q_{--}-Q_{+-}Q_{-+}$</td>
+<td>$Q_{\mathrm{id},+}=Q_t-iq_{\mathrm r}$, $Q_{\mathrm{id},-}=Q_t+iq_{\mathrm r}$, $Q_{\mathrm{nil},+}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{nil},-}=-q_{\mathrm r2}-iq_{\mathrm r3}$; $N=Q_{\mathrm{id},+}Q_{\mathrm{id},-}-Q_{\mathrm{nil},+}Q_{\mathrm{nil},-}$</td>
 </tr>
 <tr>
 <td>eigenbasis</td>
@@ -699,8 +699,8 @@ $$</p>
 <td>the components of $\vec Q$ on the declared frame $(\vec u_{\mathrm r},\vec u_{\mathrm r2},\vec u_{\mathrm r3})$</td>
 </tr>
 <tr>
-<td>$Q_{++},Q_{+-},Q_{-+},Q_{--}$</td>
-<td>the Peirce coordinates of the element, $Q_{++}=Q_t-iq_{\mathrm r}$ and so on</td>
+<td>$Q_{\mathrm{id},+},Q_{\mathrm{nil},+},Q_{\mathrm{nil},-},Q_{\mathrm{id},-}$</td>
+<td>the Peirce coordinates of the element, $Q_{\mathrm{id},+}=Q_t-iq_{\mathrm r}$ and so on</td>
 </tr>
 <tr>
 <td>$\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\vec{Ζ})/2$</td>
@@ -708,7 +708,7 @@ $$</p>
 </tr>
 <tr>
 <td>$E_{12}=(\vec e_x+i\vec e_y)/2$</td>
-<td>the nilpotent of the mixed corner $\mathbb{B}_{+-}$</td>
+<td>the nilpotent of the mixed corner $\mathbb{B}_{\mathrm{nil},+}$</td>
 </tr>
 <tr>
 <td>$L_{\tilde Q}$, $R_{\tilde Q}$</td>

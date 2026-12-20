@@ -93,7 +93,7 @@ $$</p>
 \breve M_{\mathrm{mod}}=\sqrt{\breve Q\bar{\breve Q}}
 $$</p>
 <p>taken in the cone $P$, the unit factor being $u=\breve M_{\mathrm{mod}}^{-1}\breve Q$, which satisfies $u\bar u=1$. In the complex algebra the same formulas read $\varrho=\sqrt{Q\bar Q}$ and $u=Q/\varrho$; the difference is that the positive square root now lives in a two-dimensional cone, not in a ray, and that the unit factor runs on a two-torus, not on a circle.</p>
-<p>In the coordinates $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ the two circular components are the two complex numbers $Q_{+}$ and $Q_{-}$. The modulus–unit decomposition is therefore a pair of complex modulus–unit decompositions, written in the algebra. This is the source of every difference from the complex case: the modulus is doubled, the phase is doubled, the unit factor is a torus, and the failure set is the union of two real two-planes rather than the origin alone.</p>
+<p>In the coordinates $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ the two circular components are the two complex numbers $Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}$. The modulus–unit decomposition is therefore a pair of complex modulus–unit decompositions, written in the algebra. This is the source of every difference from the complex case: the modulus is doubled, the phase is doubled, the unit factor is a torus, and the failure set is the union of two real two-planes rather than the origin alone.</p>
 <p>The decomposition is the algebraic member of the three polar decompositions of the algebra. The modulus–unit form, treated here, uses the bar, the positive square root and the unit torus, and chooses no coordinate on the torus. The rational-chart form puts the Cayley coordinate on each circle of the torus, and is developed in <em>Rational-Chart Polar Decomposition of Reduced Biquaternions</em>. The exponential form puts the Lie-algebra coordinate on the torus, and is developed in <em>Polar Decomposition of Reduced Biquaternions</em>.</p>
 <p>The plan is as follows. The two factors are defined (§<em>The Two Factors</em>), existence and uniqueness are proved (§<em>Existence and Uniqueness</em>), the group of invertibles and the torus are described (§<em>The Group of Invertibles and the Torus</em>), the two planes of the bar are classified (§<em>The Two Axes</em>), the matrix picture is given (§<em>The Matrix Picture</em>), examples are computed (§<em>Worked Examples</em>), and the place of the algebra in the family is recorded (§<em>The Other Algebras</em>).</p>
 <p>Every numerical value displayed below was recomputed in double precision.</p>
@@ -105,7 +105,7 @@ $$</p>
 $$</p>
 <p>It fixes $1$ and $i\vec u_{\mathrm r}$ and negates $i$ and $-\vec u_{\mathrm r}$. The algebra carries two quadratic norms. The <strong>reduced norm</strong> is</p>
 <p>$$
-\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2=Q_{+}Q_{-},
+\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2=Q_{\mathrm{id},+}Q_{\mathrm{id},-},
 $$</p>
 <p>complex-valued, multiplicative, and vanishing exactly on the two complex lines $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ and $Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}$, that is on the zero divisors. The <strong>squared Euclidean norm</strong> is</p>
 <p>$$
@@ -142,7 +142,7 @@ $$</p>
 $$</p>
 <p>Then</p>
 <p>$$
-\varrho_+=|Q_{+}|,\qquad \varrho_-=|Q_{-}|,\qquad \varrho_+\varrho_-=\sqrt{q^2-q'{}^2}=|\langle\breve Q\rangle_{\mathrm{ts}}|.
+\varrho_+=|Q_{\mathrm{id},+}|,\qquad \varrho_-=|Q_{\mathrm{id},-}|,\qquad \varrho_+\varrho_-=\sqrt{q^2-q'{}^2}=|\langle\breve Q\rangle_{\mathrm{ts}}|.
 $$</p>
 <p>Conversely,</p>
 <p>$$
@@ -153,9 +153,9 @@ $$</p>
 $$</p>
 <p><em>Proof.</em> Since $\breve M_{\mathrm{mod}}^2=q+i\vec u_{\mathrm r}q'$ and $\breve M_{\mathrm{mod}}^2=(x^2+y^2)+2xyi\vec u_{\mathrm r}$, one has $x^2+y^2=q$ and $2xy=q'$. Hence</p>
 <p>$$
-(x+y)^2=x^2+y^2+2xy=q+q'=|Q_{+}|^2,
+(x+y)^2=x^2+y^2+2xy=q+q'=|Q_{\mathrm{id},+}|^2,
 $$</p>
-<p>because $|Q_{+}|^2=|Q_{\mathrm{sc}}|^2+|Q_{\mathrm{vect}}|^2+2\operatorname{Re}(Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}})=q+q'$; and similarly $(x-y)^2=q-q'=|Q_{-}|^2$. Both $x\pm y$ are positive because $x&gt;|y|$, so $\varrho_\pm=|Q_{\pm}|$. The product is $\varrho_+\varrho_-=x^2-y^2=\sqrt{q^2-q'{}^2}$. The parametrisation is the identity $\cosh\theta_{\mathrm{bst}}\pm\sinh\theta_{\mathrm{bst}}=e^{\pm\theta_{\mathrm{bst}}}$ applied to $\varrho_\pm=\varrho e^{\pm\theta_{\mathrm{bst}}}$.</p>
+<p>because $|Q_{\mathrm{id},+}|^2=|Q_{\mathrm{sc}}|^2+|Q_{\mathrm{vect}}|^2+2\operatorname{Re}(Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}})=q+q'$; and similarly $(x-y)^2=q-q'=|Q_{\mathrm{id},-}|^2$. Both $x\pm y$ are positive because $x&gt;|y|$, so $\varrho_\pm=|Q_{\mathrm{id},\pm}|$. The product is $\varrho_+\varrho_-=x^2-y^2=\sqrt{q^2-q'{}^2}$. The parametrisation is the identity $\cosh\theta_{\mathrm{bst}}\pm\sinh\theta_{\mathrm{bst}}=e^{\pm\theta_{\mathrm{bst}}}$ applied to $\varrho_\pm=\varrho e^{\pm\theta_{\mathrm{bst}}}$.</p>
 <p>The modulus therefore carries two positive scales, $\varrho_+$ and $\varrho_-$. The reduced norm sees only their product $\varrho_+\varrho_-$, and the Euclidean norm only their sum of squares $\varrho_+^2+\varrho_-^2$; neither form distinguishes the two scales from their interchange, and the pair carries the sign of the boost, which both forms lose. No scalar modulus exists, and the modulus is genuinely two-dimensional.</p>
 <h3 id="the-unit-factor-and-the-torus">The Unit Factor and the Torus</h3>
 <p>The <strong>unit factor</strong> is</p>
@@ -211,7 +211,7 @@ $$</p>
 \;},
 $$</p>
 <p>the union of the two complex lines $\mathbb{C}(1+i\vec u_{\mathrm r})$ and $\mathbb{C}(1-i\vec u_{\mathrm r})$, each of real dimension two. The failure set has real codimension two, as the origin does in $\mathbb{C}$.</p>
-<p><em>Proof.</em> The construction uses $\breve M_{\mathrm{mod}}\in P$, which requires $q^2-q'{}^2&gt;0$, that is $Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2\neq0$. The vanishing of $Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2$ is the vanishing of $Q_{+}Q_{-}$, the two lines named.</p>
+<p><em>Proof.</em> The construction uses $\breve M_{\mathrm{mod}}\in P$, which requires $q^2-q'{}^2&gt;0$, that is $Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2\neq0$. The vanishing of $Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2$ is the vanishing of $Q_{\mathrm{id},+}Q_{\mathrm{id},-}$, the two lines named.</p>
 <h2 id="the-group-of-invertibles-and-the-torus">The Group of Invertibles and the Torus</h2>
 <h3 id="the-splitting-of-the-group-of-invertibles">The Splitting of the Group of Invertibles</h3>
 <p>The map</p>
@@ -279,7 +279,7 @@ $$</p>
 \varrho_-(\breve Q_1\breve Q_2)=\varrho_-(\breve Q_1)\varrho_-(\breve Q_2),
 $$</p>
 <p>and the phases add.</p>
-<p><em>Proof.</em> The product of the moduli lies in $P$, because $(x_1x_2+y_1y_2)^2-(x_1y_2+y_1x_2)^2=(x_1^2-y_1^2)(x_2^2-y_2^2)&gt;0$ and the first coordinate is positive. The product of the unit factors lies in $T^2$, because $(u_1u_2)\overline{(u_1u_2)}=u_1\bar u_1u_2\bar u_2=1$. The scale identities follow from the product formula for $Q_{\pm}$.</p>
+<p><em>Proof.</em> The product of the moduli lies in $P$, because $(x_1x_2+y_1y_2)^2-(x_1y_2+y_1x_2)^2=(x_1^2-y_1^2)(x_2^2-y_2^2)&gt;0$ and the first coordinate is positive. The product of the unit factors lies in $T^2$, because $(u_1u_2)\overline{(u_1u_2)}=u_1\bar u_1u_2\bar u_2=1$. The scale identities follow from the product formula for $Q_{\mathrm{id},\pm}$.</p>
 <p><strong>Corollary (powers and roots).</strong> For a positive integer $n$,</p>
 <p>$$
 \breve Q^n=\breve M_{\mathrm{mod}}^n u^n,
@@ -399,11 +399,11 @@ $$</p>
 <h3 id="a-generic-element">A Generic Element</h3>
 <p>Take $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$, that is $Q_{\mathrm{sc}}=3+4i$ and $Q_{\mathrm{vect}}=1-i$. Then</p>
 <p>$$
-Q_{+}=4+3i,\qquad Q_{-}=2+5i,
+Q_{\mathrm{id},+}=4+3i,\qquad Q_{\mathrm{id},-}=2+5i,
 $$</p>
 <p>so</p>
 <p>$$
-\varrho_+=|Q_{+}|=5,\qquad \varrho_-=|Q_{-}|=\sqrt{29}=5.385164807134504.
+\varrho_+=|Q_{\mathrm{id},+}|=5,\qquad \varrho_-=|Q_{\mathrm{id},-}|=\sqrt{29}=5.385164807134504.
 $$</p>
 <p>The squared Euclidean norm and the reduced norm are</p>
 <p>$$
@@ -422,12 +422,12 @@ $$</p>
 $$</p>
 <p>whose coordinates are $x=(\varrho_++\varrho_-)/2=5.192582403567252$ and $y=(\varrho_+-\varrho_-)/2=-0.192582403567252$. The unit factor has the circular components</p>
 <p>$$
-(Q_{+})/\varrho_+=0.8+0.6i,\qquad (Q_{-})/\varrho_-=\frac{2+5i}{\sqrt{29}}=0.371390676354104+0.928476690885259\,i.
+(Q_{\mathrm{id},+})/\varrho_+=0.8+0.6i,\qquad (Q_{\mathrm{id},-})/\varrho_-=\frac{2+5i}{\sqrt{29}}=0.371390676354104+0.928476690885259\,i.
 $$</p>
 <h3 id="the-hyperbolic-line">The Hyperbolic Line</h3>
 <p>For $\breve Q=\exp(i\vec u_{\mathrm r}\theta_{\mathrm{bst}})=\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}$ the coefficients are $Q_{\mathrm{sc}}=\cosh\theta_{\mathrm{bst}}$ and $Q_{\mathrm{vect}}=\sinh\theta_{\mathrm{bst}}$, so</p>
 <p>$$
-Q_{+}=e^{\theta_{\mathrm{bst}}},\qquad Q_{-}=e^{-\theta_{\mathrm{bst}}},\qquad
+Q_{\mathrm{id},+}=e^{\theta_{\mathrm{bst}}},\qquad Q_{\mathrm{id},-}=e^{-\theta_{\mathrm{bst}}},\qquad
 \varrho_+=e^{\theta_{\mathrm{bst}}},\qquad \varrho_-=e^{-\theta_{\mathrm{bst}}}.
 $$</p>
 <p>The modulus is</p>
@@ -440,8 +440,8 @@ $$</p>
 $$</p>
 <p>which is the boost parameter of the split-complex companion. There is no separate boost factor: the split unit $i\vec u_{\mathrm r}$ is absorbed into the two scales, and the boost is their ratio.</p>
 <h3 id="the-zero-divisors">The Zero Divisors</h3>
-<p>For $\breve Q=1+i\vec u_{\mathrm r}$ the coefficients are $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}=1$, so $Q_{-}=0$ and $\varrho_-=0$: the element lies on the line $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ and has no modulus–unit decomposition, because the second scale would have to be positive and it is zero. For $\breve Q=1-i\vec u_{\mathrm r}$ the coefficients are $Q_{\mathrm{sc}}=1$, $Q_{\mathrm{vect}}=-1$, so $Q_{+}=0$ and the decomposition fails in the other scale.</p>
-<p>The element $i\vec u_{\mathrm r}$ is not a zero divisor: $Q_{\mathrm{sc}}=0$ and $Q_{\mathrm{vect}}=1$, so $Q_{+}=1$ and $Q_{-}=-1$, both of modulus one, and</p>
+<p>For $\breve Q=1+i\vec u_{\mathrm r}$ the coefficients are $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}=1$, so $Q_{\mathrm{id},-}=0$ and $\varrho_-=0$: the element lies on the line $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ and has no modulus–unit decomposition, because the second scale would have to be positive and it is zero. For $\breve Q=1-i\vec u_{\mathrm r}$ the coefficients are $Q_{\mathrm{sc}}=1$, $Q_{\mathrm{vect}}=-1$, so $Q_{\mathrm{id},+}=0$ and the decomposition fails in the other scale.</p>
+<p>The element $i\vec u_{\mathrm r}$ is not a zero divisor: $Q_{\mathrm{sc}}=0$ and $Q_{\mathrm{vect}}=1$, so $Q_{\mathrm{id},+}=1$ and $Q_{\mathrm{id},-}=-1$, both of modulus one, and</p>
 <p>$$
 i\vec u_{\mathrm r}=1\cdot i\vec u_{\mathrm r}
 $$</p>
@@ -451,8 +451,8 @@ $$</p>
 <thead>
 <tr>
 <th>$\breve Q$</th>
-<th>$Q_{+}$</th>
-<th>$Q_{-}$</th>
+<th>$Q_{\mathrm{id},+}$</th>
+<th>$Q_{\mathrm{id},-}$</th>
 <th>$\varrho_+$</th>
 <th>$\varrho_-$</th>
 <th>unit factor</th>
@@ -594,7 +594,7 @@ $$</p>
 <p>$$
 \breve Q=\breve M_{\mathrm{mod}} u,\qquad \breve M_{\mathrm{mod}}=\frac{\varrho_++\varrho_-}{2}+i\vec u_{\mathrm r}\,\frac{\varrho_+-\varrho_-}{2},\qquad u\bar u=1,
 $$</p>
-<p>with $\varrho_+=|Q_{+}|&gt;0$ and $\varrho_-=|Q_{-}|&gt;0$. The modulus is the positive square root $\breve M_{\mathrm{mod}}=\sqrt{\breve Q\bar{\breve Q}}$ in the cone $P=\{x+i\vec u_{\mathrm r}y:x&gt;|y|\}$, and the unit factor is $u=\breve M_{\mathrm{mod}}^{-1}\breve Q$ on the torus $T^2=\{u:u\bar u=1\}$. The pair is unique. The decomposition exists exactly on the invertibles and fails exactly on the zero divisors, the union of the two complex lines $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ and $Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}$, of real codimension two.</p>
+<p>with $\varrho_+=|Q_{\mathrm{id},+}|&gt;0$ and $\varrho_-=|Q_{\mathrm{id},-}|&gt;0$. The modulus is the positive square root $\breve M_{\mathrm{mod}}=\sqrt{\breve Q\bar{\breve Q}}$ in the cone $P=\{x+i\vec u_{\mathrm r}y:x&gt;|y|\}$, and the unit factor is $u=\breve M_{\mathrm{mod}}^{-1}\breve Q$ on the torus $T^2=\{u:u\bar u=1\}$. The pair is unique. The decomposition exists exactly on the invertibles and fails exactly on the zero divisors, the union of the two complex lines $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ and $Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}$, of real codimension two.</p>
 <p>The group of invertibles splits as</p>
 <p>$$
 {\mathbb{B}_{\mathrm{red}}}^{\times}\cong P\times T^2\cong\mathbb{R}^2\times T^2,
@@ -628,7 +628,7 @@ $$</p>
 <td>the bar</td>
 </tr>
 <tr>
-<td>$Q_{+}$, $Q_{-}$</td>
+<td>$Q_{\mathrm{id},+}$, $Q_{\mathrm{id},-}$</td>
 <td>the two circular components</td>
 </tr>
 <tr>
@@ -648,7 +648,7 @@ $$</p>
 <td>the modulus, an element of $P$</td>
 </tr>
 <tr>
-<td>$\varrho_+=\lvert Q_{+}\rvert$, $\varrho_-=\lvert Q_{-}\rvert$</td>
+<td>$\varrho_+=\lvert Q_{\mathrm{id},+}\rvert$, $\varrho_-=\lvert Q_{\mathrm{id},-}\rvert$</td>
 <td>the two scales</td>
 </tr>
 <tr>

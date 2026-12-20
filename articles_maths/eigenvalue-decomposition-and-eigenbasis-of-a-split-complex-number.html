@@ -352,15 +352,15 @@ e\mathbb{C}_{\mathrm{spl}}e\oplus e\mathbb{C}_{\mathrm{spl}}(1-e)\oplus(1-e)\mat
 $$</p>
 <p>Write $\mathbb{C}_{\mathrm{spl},\sigma\tau}=\Pi_\sigma\mathbb{C}_{\mathrm{spl}}\Pi_\tau$ for $\sigma,\tau\in\{+,-\}$, in the notation of <em>Ideals and Peirce Decomposition of the Split-Complex Algebra</em>, §<em>The Peirce Decomposition</em>. Because $\mathbb{C}_{\mathrm{spl}}$ is commutative and $\Pi_+\Pi_-=0$, the off-diagonal Peirce components vanish:</p>
 <p>$$
-\mathbb{C}_{\mathrm{spl},+-}=\Pi_+\mathbb{C}_{\mathrm{spl}}\Pi_-=0,
+\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}=\Pi_+\mathbb{C}_{\mathrm{spl}}\Pi_-=0,
 \qquad
-\mathbb{C}_{\mathrm{spl},-+}=\Pi_-\mathbb{C}_{\mathrm{spl}}\Pi_+=0.
+\mathbb{C}_{\mathrm{spl},\mathrm{nil},-}=\Pi_-\mathbb{C}_{\mathrm{spl}}\Pi_+=0.
 $$</p>
 <p>Hence the Peirce decomposition collapses to a <strong>direct sum of algebras</strong></p>
 <p>$$
 \mathbb{C}_{\mathrm{spl}}
 =
-\mathbb{C}_{\mathrm{spl},++}\oplus\mathbb{C}_{\mathrm{spl},--}
+\mathbb{C}_{\mathrm{spl},\mathrm{id},+}\oplus\mathbb{C}_{\mathrm{spl},\mathrm{id},-}
 =
 \mathbb{R}\Pi_+\oplus\mathbb{R}\Pi_-,
 $$</p>
@@ -377,25 +377,25 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\mathbb{C}_{\mathrm{spl},++}$</td>
+<td>$\mathbb{C}_{\mathrm{spl},\mathrm{id},+}$</td>
 <td>$\Pi_+\mathbb{C}_{\mathrm{spl}}\Pi_+$</td>
 <td>$\mathbb{R}\Pi_+$</td>
 <td>$1$</td>
 </tr>
 <tr>
-<td>$\mathbb{C}_{\mathrm{spl},+-}$</td>
+<td>$\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}$</td>
 <td>$\Pi_+\mathbb{C}_{\mathrm{spl}}\Pi_-$</td>
 <td>$0$</td>
 <td>$0$</td>
 </tr>
 <tr>
-<td>$\mathbb{C}_{\mathrm{spl},-+}$</td>
+<td>$\mathbb{C}_{\mathrm{spl},\mathrm{nil},-}$</td>
 <td>$\Pi_-\mathbb{C}_{\mathrm{spl}}\Pi_+$</td>
 <td>$0$</td>
 <td>$0$</td>
 </tr>
 <tr>
-<td>$\mathbb{C}_{\mathrm{spl},--}$</td>
+<td>$\mathbb{C}_{\mathrm{spl},\mathrm{id},-}$</td>
 <td>$\Pi_-\mathbb{C}_{\mathrm{spl}}\Pi_-$</td>
 <td>$\mathbb{R}\Pi_-$</td>
 <td>$1$</td>
@@ -404,7 +404,7 @@ $$</p>
 </table></div>
 <p>The element $Q$ and every polynomial in $Q$ lie in the diagonal part</p>
 <p>$$
-\mathbb{C}_{\mathrm{spl},++}\oplus\mathbb{C}_{\mathrm{spl},--}
+\mathbb{C}_{\mathrm{spl},\mathrm{id},+}\oplus\mathbb{C}_{\mathrm{spl},\mathrm{id},-}
 =
 \operatorname{span}_{\mathbb{R}}\{\Pi_+,\Pi_-\}
 =
@@ -522,7 +522,7 @@ and no other eigenbasis exists. The pair $(\Pi_+,\Pi_-)$ is the normalised choic
 </tbody>
 </table></div>
 <p>The eigenbasis is the basis in which the two Peirce coordinates of $Q$ are the two eigenvalues.</p>
-<p><strong>Nilpotents.</strong> There are none. If $N=\nu_+\Pi_++\nu_-\Pi_-$ satisfies $N^2=0$, then $\nu_+^2=\nu_-^2=0$, and over $\mathbb{R}$ this forces $\nu_+=\nu_-=0$, hence $N=0$. The off-diagonal Peirce corners $\mathbb{C}_{\mathrm{spl},+-}$ and $\mathbb{C}_{\mathrm{spl},-+}$ both vanish, so there is no off-diagonal direction in which a nilpotent could live. The nilpotent construction that the biquaternion case requires has no analogue in the split-complex algebra.</p>
+<p><strong>Nilpotents.</strong> There are none. If $N=\nu_+\Pi_++\nu_-\Pi_-$ satisfies $N^2=0$, then $\nu_+^2=\nu_-^2=0$, and over $\mathbb{R}$ this forces $\nu_+=\nu_-=0$, hence $N=0$. The off-diagonal Peirce corners $\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}$ and $\mathbb{C}_{\mathrm{spl},\mathrm{nil},-}$ both vanish, so there is no off-diagonal direction in which a nilpotent could live. The nilpotent construction that the biquaternion case requires has no analogue in the split-complex algebra.</p>
 <h3 id="the-spinor-spaces">The Spinor Spaces</h3>
 <p><strong>A spinor space of $\mathbb{C}_{\mathrm{spl}}$ is a minimal nonzero ideal; the two spinor spaces are the real lines $\mathbb{R}\Pi_+$ and $\mathbb{R}\Pi_-$, and a spinor is one real coefficient on one of them.</strong></p>
 <p>Since $\mathbb{C}_{\mathrm{spl}}$ is commutative, its left, right and two-sided ideals coincide. The minimal nonzero ideals are

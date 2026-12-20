@@ -109,7 +109,7 @@ $$</p>
 <p>$$
 S_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id},+},\qquad S_{-}=\mathbb{B}\tilde\Pi_{\mathrm{id},-}.
 $$</p>
-<p>They are the two Peirce columns of the family: $S_{+}=\mathbb{B}_{++}\oplus\mathbb{B}_{-+}$ and $S_{-}=\mathbb{B}_{+-}\oplus\mathbb{B}_{--}$.</p>
+<p>They are the two Peirce columns of the family: $S_{+}=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},-}$ and $S_{-}=\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{id},-}$.</p>
 <p><strong>Proposition.</strong> $\mathbb{B}=S_{+}\oplus S_{-}$.</p>
 <p><strong>Proof.</strong> Every $\tilde Q\in\mathbb{B}$ is</p>
 <p>$$
@@ -129,21 +129,21 @@ $$</p>
 <h2 id="the-canonical-splitting">The Canonical Splitting</h2>
 <p><strong>Proposition.</strong> The family splits each spinor space into a diagonal line and a mixed line:</p>
 <p>$$
-S_{+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{B}_{-+},\qquad
-S_{-}=\mathbb{B}_{+-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}.
+S_{+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},-},\qquad
+S_{-}=\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}.
 $$</p>
 <p><strong>Proof.</strong> For $Ξ_{\mathrm{wfn},+}\in S_{+}$, insert $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_{t}$ on the left:</p>
 <p>$$
 Ξ_{\mathrm{wfn},+}=(\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-})Ξ_{\mathrm{wfn},+}=\tilde\Pi_{\mathrm{id},+}Ξ_{\mathrm{wfn},+}+\tilde\Pi_{\mathrm{id},-}Ξ_{\mathrm{wfn},+}.
 $$</p>
-<p>The first term lies in $\mathbb{B}_{++}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ and the second in $\mathbb{B}_{-+}$. The sum is direct because the two lines have different left indices. The proof for $S_{-}$ is the same with the signs exchanged.</p>
+<p>The first term lies in $\mathbb{B}_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ and the second in $\mathbb{B}_{\mathrm{nil},-}$. The sum is direct because the two lines have different left indices. The proof for $S_{-}$ is the same with the signs exchanged.</p>
 <p><strong>The intrinsic form of a spinor.</strong> Every positive spinor has a unique form</p>
 <p>$$
-Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+\nu_{+},\qquad a\in\mathbb{C},\quad \nu_{+}\in\mathbb{B}_{-+},
+Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+\nu_{+},\qquad a\in\mathbb{C},\quad \nu_{+}\in\mathbb{B}_{\mathrm{nil},-},
 $$</p>
 <p>and every negative spinor has a unique form</p>
 <p>$$
-Ξ_{\mathrm{wfn},-}=\nu_{-}+d\tilde\Pi_{\mathrm{id},-},\qquad \nu_{-}\in\mathbb{B}_{+-},\quad d\in\mathbb{C}.
+Ξ_{\mathrm{wfn},-}=\nu_{-}+d\tilde\Pi_{\mathrm{id},-},\qquad \nu_{-}\in\mathbb{B}_{\mathrm{nil},+},\quad d\in\mathbb{C}.
 $$</p>
 <p>The coefficient $a$ is the scalar such that $\tilde\Pi_{\mathrm{id},+}Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}$, and $\nu_{+}=Ξ_{\mathrm{wfn},+}-a\tilde\Pi_{\mathrm{id},+}$ is the nilpotent part. The coefficient $d$ is the scalar such that $\tilde\Pi_{\mathrm{id},-}Ξ_{\mathrm{wfn},-}=d\tilde\Pi_{\mathrm{id},-}$, and $\nu_{-}=Ξ_{\mathrm{wfn},-}-d\tilde\Pi_{\mathrm{id},-}$ is the nilpotent part. The coefficients and the elements $\nu_{\pm}$ are intrinsic; the coordinates of $\nu_{\pm}$ in a chosen mixed line are not.</p>
 <p><strong>The adapted bases.</strong> A Peirce basis $\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-}$ gives the bases</p>
@@ -158,7 +158,7 @@ $$</p>
 $$</p>
 <p>The numbers $a,\digamma_{\mathrm{nil},-}$ and $b,d$ are the Peirce coordinates of the two spinors in the adapted basis. The basis is not canonical; the family is.</p>
 <h2 id="the-ladder">The Ladder</h2>
-<p><strong>Proposition.</strong> Let $\vec\Pi_{\mathrm{nil},+}$ and $\vec\Pi_{\mathrm{nil},-}$ be the mixed units of a Peirce basis. Left multiplication by $\vec\Pi_{\mathrm{nil},+}$ maps $S_{+}$ onto $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ and annihilates $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$; left multiplication by $\vec\Pi_{\mathrm{nil},-}$ maps $S_{+}$ onto $\mathbb{B}_{-+}$ and annihilates $\mathbb{B}_{-+}$. On coordinates,</p>
+<p><strong>Proposition.</strong> Let $\vec\Pi_{\mathrm{nil},+}$ and $\vec\Pi_{\mathrm{nil},-}$ be the mixed units of a Peirce basis. Left multiplication by $\vec\Pi_{\mathrm{nil},+}$ maps $S_{+}$ onto $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ and annihilates $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$; left multiplication by $\vec\Pi_{\mathrm{nil},-}$ maps $S_{+}$ onto $\mathbb{B}_{\mathrm{nil},-}$ and annihilates $\mathbb{B}_{\mathrm{nil},-}$. On coordinates,</p>
 <p>$$
 \vec\Pi_{\mathrm{nil},+}Ξ_{\mathrm{wfn},+}=\vec\Pi_{\mathrm{nil},+}(a\tilde\Pi_{\mathrm{id},+}+\digamma_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-})=\digamma_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},+},
 $$</p>
@@ -171,7 +171,7 @@ $$</p>
 \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-},\qquad
 \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}.
 $$</p>
-<p>Therefore left multiplication by $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}$ is the projection of $S_{+}$ onto $\mathbb{B}_{-+}$, and left multiplication by $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}$ is the projection of $S_{+}$ onto $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$. Each composite is idempotent; neither is the identity on $S_{+}$. The two maps are the two steps of the ladder.</p>
+<p>Therefore left multiplication by $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}$ is the projection of $S_{+}$ onto $\mathbb{B}_{\mathrm{nil},-}$, and left multiplication by $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}$ is the projection of $S_{+}$ onto $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$. Each composite is idempotent; neither is the identity on $S_{+}$. The two maps are the two steps of the ladder.</p>
 <p><strong>The normalization is the frame group.</strong> Without the product normalization, the two maps are defined only up to reciprocal scale: if $\vec\Pi_{\mathrm{nil},+}$ is replaced by $\lambda\vec\Pi_{\mathrm{nil},+}$, the first map is multiplied by $\lambda$ and the second by $\lambda^{-1}$. The ladder is therefore canonical on the family and frame dependent on the basis, as it must be.</p>
 <h2 id="the-indefinite-form">The Indefinite Form</h2>
 <p><strong>The action on coordinates.</strong> Under the basis change of <em>The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</em>,</p>
@@ -200,7 +200,7 @@ $$</p>
 <p><strong>The intrinsic data.</strong> Fix the family. The canonical splitting of §<em>The Canonical Splitting</em> gives, for a positive spinor,</p>
 <p>$$
 Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+\nu_{+},\qquad
-a\in\mathbb{C},\quad \nu_{+}\in\mathbb{B}_{-+},
+a\in\mathbb{C},\quad \nu_{+}\in\mathbb{B}_{\mathrm{nil},-},
 $$</p>
 <p>with $a$ and $\nu_{+}$ intrinsic. The coordinate $\digamma_{\mathrm{nil},-}$ in a chosen basis is not intrinsic: $\nu_{+}=\digamma_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}$ and $\digamma_{\mathrm{nil},-}$ is multiplied by $t^{-1}$ under the frame group.</p>
 <p><strong>The invariant conditions.</strong> The following conditions are independent of the basis:</p>
@@ -230,8 +230,8 @@ $$</p>
 <p>$$
 \tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=0,
 $$</p>
-<p>which in the basis is $Q_{+-}=0$. It sends $S_{-}$ into $S_{-}$ exactly when $\tilde\Pi_{\mathrm{id},-}\tilde Q\tilde\Pi_{\mathrm{id},+}=0$, which is $Q_{-+}=0$.</p>
-<p><strong>Proof.</strong> For $\zeta=\eta\tilde\Pi_{\mathrm{id},+}\in S_{+}$, $\zeta\tilde Q=\eta\tilde\Pi_{\mathrm{id},+}\tilde Q$. This lies in $S_{+}$ exactly when $\tilde\Pi_{\mathrm{id},+}\tilde Q=\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},+}$, that is when $\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=0$. The basis expansion gives $\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=Q_{+-}\vec\Pi_{\mathrm{nil},+}$, so the condition is $Q_{+-}=0$. The proof for $S_{-}$ is the same with the signs exchanged.</p>
+<p>which in the basis is $Q_{\mathrm{nil},+}=0$. It sends $S_{-}$ into $S_{-}$ exactly when $\tilde\Pi_{\mathrm{id},-}\tilde Q\tilde\Pi_{\mathrm{id},+}=0$, which is $Q_{\mathrm{nil},-}=0$.</p>
+<p><strong>Proof.</strong> For $\zeta=\eta\tilde\Pi_{\mathrm{id},+}\in S_{+}$, $\zeta\tilde Q=\eta\tilde\Pi_{\mathrm{id},+}\tilde Q$. This lies in $S_{+}$ exactly when $\tilde\Pi_{\mathrm{id},+}\tilde Q=\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},+}$, that is when $\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=0$. The basis expansion gives $\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=Q_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}$, so the condition is $Q_{\mathrm{nil},+}=0$. The proof for $S_{-}$ is the same with the signs exchanged.</p>
 <p><strong>The exchange by the mixed units.</strong> Right multiplication by $\vec\Pi_{\mathrm{nil},+}$ sends $S_{+}$ onto $S_{-}$ and kills $S_{-}$; right multiplication by $\vec\Pi_{\mathrm{nil},-}$ sends $S_{-}$ onto $S_{+}$ and kills $S_{+}$:</p>
 <p>$$
 \zeta\in S_{+}\longmapsto\zeta\vec\Pi_{\mathrm{nil},+}\in S_{-},\qquad
@@ -259,7 +259,7 @@ $$</p>
 <p>$$
 S_{+}^{*}=(\mathbb{B}\tilde\Pi_{\mathrm{id},+})^{*}=\tilde\Pi_{\mathrm{id},+}\mathbb{B},
 $$</p>
-<p>the right Peirce row of $\tilde\Pi_{\mathrm{id},+}$, not $S_{-}=\mathbb{B}\tilde\Pi_{\mathrm{id},-}$. The two spaces are different subspaces: the row contains $\mathbb{B}_{++}\oplus\mathbb{B}_{+-}$ and $S_{-}$ contains $\mathbb{B}_{+-}\oplus\mathbb{B}_{--}$. They share the mixed line $\mathbb{B}_{+-}$ but are not equal. Chirality belongs to the left grouping, not to the involution.</p>
+<p>the right Peirce row of $\tilde\Pi_{\mathrm{id},+}$, not $S_{-}=\mathbb{B}\tilde\Pi_{\mathrm{id},-}$. The two spaces are different subspaces: the row contains $\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},+}$ and $S_{-}$ contains $\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{id},-}$. They share the mixed line $\mathbb{B}_{\mathrm{nil},+}$ but are not equal. Chirality belongs to the left grouping, not to the involution.</p>
 <p><strong>The row is the co-spinor space.</strong> The row $\chi\in\tilde\Pi_{\mathrm{id},+}\mathbb{B}$ acts on the spinor $Ξ_{\mathrm{wfn}}\in S_{+}$ by the product $\chiΞ_{\mathrm{wfn}}$, which lands in $\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$; the coefficient is a bilinear form with no conjugation, and it is the scalar part of the product in the other order. The products $Ξ_{\mathrm{wfn}}\chi$ in turn fill the null cone, and the two strata of the cone are the two positions of the line $[Ξ_{\mathrm{wfn}}]$ relative to the hyperplane $\ker\chi$. The reading is <em>The N-degenerate stratum</em>, §<em>Geometry</em>.</p>
 <p><strong>Left multiplication preserves the second index.</strong> By the corner rule in the other order, $\mathbb{B}_{uv}\mathbb{B}_{st}\subseteq\delta_{vs}\mathbb{B}_{ut}$, so a corner is carried into the two corners of its <strong>column</strong>,</p>
 <p>$$
@@ -310,7 +310,7 @@ $$</p>
 $$</p>
 <h2 id="summary">Summary</h2>
 <p>The two spinor spaces $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ are the two Peirce carriers, and in this algebra they are the two minimal left ideals, of complex dimension two; the algebra is their direct sum as a left module, $\mathbb{B}=S_+\oplus S_-$. Every left ideal is a direct sum of minimal left ideals, every minimal left ideal is $\mathbb{B}\tilde\Pi_{\mathrm{id}}$ for a primitive idempotent, and all of them are isomorphic to the simple module $\mathbb{C}^2$, on which $i$ acts as the scalar $i$. The family of them is a projective line, so the pair of points that this article fixes is a choice and not a structure.</p>
-<p>A spinor is an element of one of the two spaces. The family splits each space canonically into a diagonal line and a mixed line, $S_{+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{B}_{-+}$ and $S_{-}=\mathbb{B}_{+-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}$. A Peirce basis chooses a generator of the mixed line and gives the adapted coordinates; the frame group is the reciprocal scaling of the two mixed units. The ladder is left multiplication by the mixed units, and its composites are the two projections. The intrinsic data of a single spinor are the diagonal coefficient and the element of the mixed line; the mixed coordinate is frame dependent. The Peirce index is the right index. Right multiplication preserves a spinor space under a corner condition and exchanges the two spaces by the mixed units; the star does not exchange them.</p>
+<p>A spinor is an element of one of the two spaces. The family splits each space canonically into a diagonal line and a mixed line, $S_{+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},-}$ and $S_{-}=\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}$. A Peirce basis chooses a generator of the mixed line and gives the adapted coordinates; the frame group is the reciprocal scaling of the two mixed units. The ladder is left multiplication by the mixed units, and its composites are the two projections. The intrinsic data of a single spinor are the diagonal coefficient and the element of the mixed line; the mixed coordinate is frame dependent. The Peirce index is the right index. Right multiplication preserves a spinor space under a corner condition and exchanges the two spaces by the mixed units; the star does not exchange them.</p>
 <p>The index that the choice supplies is a copy index and not a chirality: the two halves are isomorphic, so no observation inside the algebra distinguishes them, and the pair is moved by the automorphisms of the module. Chirality is carried by the conjugate pair and by the basis operator $\mathsf{V}_{\mathrm{vol}}=-iR_{\vec e_z}$, not by this splitting.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
