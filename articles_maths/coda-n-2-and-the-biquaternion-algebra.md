@@ -122,7 +122,7 @@ $$
 
 so that each corner is a complex line, of two real dimensions, the four summing to eight. The computation confirms the dimensions and the decomposition $8=2+2+2+2$, and it is the Peirce decomposition of the two-by-two case.
 
-**The companion nilpotents normalise the frame.** Choose a nonzero $u\in\mathbb{B}_{+-}$ and the partner $v\in\mathbb{B}_{-+}$ fixed by
+**The companion nilpotents normalise the frame.** Choose a nonzero $u\in\mathbb{B}_{\mathrm{nil},+}$ and the partner $v\in\mathbb{B}_{\mathrm{nil},-}$ fixed by
 
 $$
 uv=\tilde\Pi_{\mathrm{id},+},\qquad vu=\tilde\Pi_{\mathrm{id},-},

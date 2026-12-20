@@ -64,32 +64,32 @@ The two readings are the two bases of the same set, and the change between them 
 **Definition.** The **idempotents** of the reduced biquaternion algebra are
 
 $$
-\Pi_+=\tfrac12(1+i\vec u_{\mathrm r}),\qquad \Pi_-=\tfrac12(1-i\vec u_{\mathrm r}).
+\Pi_{\mathrm{id},+}=\tfrac12(1+i\vec u_{\mathrm r}),\qquad \Pi_{\mathrm{id},-}=\tfrac12(1-i\vec u_{\mathrm r}).
 $$
 
-**Theorem (the two idempotents are complementary and orthogonal).** The elements $\Pi_+,\Pi_-$ satisfy
+**Theorem (the two idempotents are complementary and orthogonal).** The elements $\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$ satisfy
 
 $$
-\Pi_+^{2}=\Pi_+,\qquad \Pi_-^{2}=\Pi_-,\qquad \Pi_+\Pi_-=0,\qquad \Pi_++\Pi_-=1 .
+\Pi_{\mathrm{id},+}^{2}=\Pi_{\mathrm{id},+},\qquad \Pi_{\mathrm{id},-}^{2}=\Pi_{\mathrm{id},-},\qquad \Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0,\qquad \Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}=1 .
 $$
 
-*Proof.* $\Pi_+^{2}=\tfrac14(1+i\vec u_{\mathrm r})^{2}=\tfrac14(1+2i\vec u_{\mathrm r}+(i\vec u_{\mathrm r})^{2})=\tfrac14(2+2i\vec u_{\mathrm r})=\Pi_+$, and the same for $\Pi_-$; $\Pi_+\Pi_-=\tfrac14(1+i\vec u_{\mathrm r})(1-i\vec u_{\mathrm r})=\tfrac14(1-(i\vec u_{\mathrm r})^{2})=0$; and the sum is $\tfrac12\bigl((1+i\vec u_{\mathrm r})+(1-i\vec u_{\mathrm r})\bigr)=1$.
+*Proof.* $\Pi_{\mathrm{id},+}^{2}=\tfrac14(1+i\vec u_{\mathrm r})^{2}=\tfrac14(1+2i\vec u_{\mathrm r}+(i\vec u_{\mathrm r})^{2})=\tfrac14(2+2i\vec u_{\mathrm r})=\Pi_{\mathrm{id},+}$, and the same for $\Pi_{\mathrm{id},-}$; $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=\tfrac14(1+i\vec u_{\mathrm r})(1-i\vec u_{\mathrm r})=\tfrac14(1-(i\vec u_{\mathrm r})^{2})=0$; and the sum is $\tfrac12\bigl((1+i\vec u_{\mathrm r})+(1-i\vec u_{\mathrm r})\bigr)=1$.
 
 **Theorem (the idempotent decomposition).** Every element $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ is
 
 $$
-\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-,
+\breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-},
 $$
 
-and the two coefficients $Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$ and $Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ are the **idempotent coordinates** of $\breve Q$.
+and the two coefficients $Q_{\mathrm{id},+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$ and $Q_{\mathrm{id},-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ are the **idempotent coordinates** of $\breve Q$.
 
-*Proof.* Expand the right side, using $\Pi_++\Pi_-=1$ and $\Pi_+-\Pi_-=i\vec u_{\mathrm r}$:
-$(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})\Pi_++(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})\Pi_-=Q_{\mathrm{sc}}(\Pi_++\Pi_-)+Q_{\mathrm{vect}}(\Pi_+-\Pi_-)=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$.
+*Proof.* Expand the right side, using $\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}=1$ and $\Pi_{\mathrm{id},+}-\Pi_{\mathrm{id},-}=i\vec u_{\mathrm r}$:
+$(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})\Pi_{\mathrm{id},+}+(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})\Pi_{\mathrm{id},-}=Q_{\mathrm{sc}}(\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-})+Q_{\mathrm{vect}}(\Pi_{\mathrm{id},+}-\Pi_{\mathrm{id},-})=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$.
 
 The decomposition is an **algebra** decomposition and not merely a linear one: because the idempotents are orthogonal, the product is componentwise in the two coordinates,
 
 $$
-\boxed{\; \breve Q_{1}\breve Q_{2}=\bigl[(Q_{1\mathrm{sc}}+Q_{1\mathrm{vect}})(Q_{2\mathrm{sc}}+Q_{2\mathrm{vect}})\bigr]\Pi_++\bigl[(Q_{1\mathrm{sc}}-Q_{1\mathrm{vect}})(Q_{2\mathrm{sc}}-Q_{2\mathrm{vect}})\bigr]\Pi_- \;},
+\boxed{\; \breve Q_{1}\breve Q_{2}=\bigl[(Q_{1\mathrm{sc}}+Q_{1\mathrm{vect}})(Q_{2\mathrm{sc}}+Q_{2\mathrm{vect}})\bigr]\Pi_{\mathrm{id},+}+\bigl[(Q_{1\mathrm{sc}}-Q_{1\mathrm{vect}})(Q_{2\mathrm{sc}}-Q_{2\mathrm{vect}})\bigr]\Pi_{\mathrm{id},-} \;},
 $$
 
 so the product is carried by two independent copies of the complex multiplication. That is the whole content of the isomorphism of the next section, and the reason every quadratic question about the algebra splits into two complex questions.
@@ -110,27 +110,27 @@ $\digamma_{\mathrm{map}}^{-1}(u,v)=\tfrac12(u+v)+\tfrac12(u-v)i\vec u_{\mathrm r
 
 *Proof.* The map is $\mathbb{C}$-linear and bijective, since $Q_{\mathrm{sc}}=\tfrac12(u+v)$ and $Q_{\mathrm{vect}}=\tfrac12(u-v)$; and it is multiplicative by the componentwise product displayed in the previous section, $\digamma_{\mathrm{map}}(\breve Q_{1}\breve Q_{2})=\digamma_{\mathrm{map}}(\breve Q_{1})\digamma_{\mathrm{map}}(\breve Q_{2})$. The identity $1$ maps to $(1,1)$. Hence it is an isomorphism.
 
-**Corollary (the algebra is a direct product of two fields).** The reduced biquaternion algebra is the direct product of the fields $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$,
+**Corollary (the algebra is a direct product of two fields).** The reduced biquaternion algebra is the direct product of the fields $\mathbb{C}\Pi_{\mathrm{id},+}$ and $\mathbb{C}\Pi_{\mathrm{id},-}$,
 
 $$
-\boxed{\; \mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_- \;},
+\boxed{\; \mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_{\mathrm{id},+}\oplus\mathbb{C}\Pi_{\mathrm{id},-} \;},
 $$
 
 each factor being a field isomorphic to $\mathbb{C}$, and the two projections are the idempotent coordinates.
 
-*Proof.* The component map sends $\mathbb{C}\Pi_+$ to $\mathbb{C}\oplus\{0\}$ and $\mathbb{C}\Pi_-$ to $\{0\}\oplus\mathbb{C}$; a direct product of two fields is what a componentwise multiplication on a product of two fields is, and each factor is a copy of $\mathbb{C}$.
+*Proof.* The component map sends $\mathbb{C}\Pi_{\mathrm{id},+}$ to $\mathbb{C}\oplus\{0\}$ and $\mathbb{C}\Pi_{\mathrm{id},-}$ to $\{0\}\oplus\mathbb{C}$; a direct product of two fields is what a componentwise multiplication on a product of two fields is, and each factor is a copy of $\mathbb{C}$.
 
 **Corollary (zero divisors, and the absence of division).** The algebra has **zero divisors**: every nonzero element of one idempotent line annihilates every element of the other,
 
 $$
-\boxed{\; \Pi_+\Pi_-=0,\qquad\text{so}\qquad (A\Pi_+)(B\Pi_-)=0\quad\text{for all }A,B\in\mathbb{C} \;}.
+\boxed{\; \Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0,\qquad\text{so}\qquad (A\Pi_{\mathrm{id},+})(B\Pi_{\mathrm{id},-})=0\quad\text{for all }A,B\in\mathbb{C} \;}.
 $$
 
-An element $\breve Q$ is invertible exactly when both idempotent coordinates are nonzero, $Q_{+}\neq0$ and $Q_{-}\neq0$; otherwise it is a zero divisor. The algebra is therefore not a field and not a division algebra, and the set of zero divisors is the union of the two idempotent lines with the origin removed.
+An element $\breve Q$ is invertible exactly when both idempotent coordinates are nonzero, $Q_{\mathrm{id},+}\neq0$ and $Q_{\mathrm{id},-}\neq0$; otherwise it is a zero divisor. The algebra is therefore not a field and not a division algebra, and the set of zero divisors is the union of the two idempotent lines with the origin removed.
 
-*Proof.* The product of an element of $\mathbb{C}\Pi_+$ and an element of $\mathbb{C}\Pi_-$ vanishes because $\Pi_+\Pi_-=0$. An element is invertible exactly when both components $Q_{+}$ and $Q_{-}$ are invertible in $\mathbb{C}$, that is both are nonzero; the inverse is then $\digamma_{\mathrm{map}}^{-1}\bigl(Q_{+}^{-1},Q_{-}^{-1}\bigr)$. The zero divisors, their geometry and their families are *Zero Divisors of the Algebra of the Reduced Biquaternions*, below this article in this category; the criterion and the group of invertibles are *Norm and Invertibility in the Algebra of the Reduced Biquaternions*.
+*Proof.* The product of an element of $\mathbb{C}\Pi_{\mathrm{id},+}$ and an element of $\mathbb{C}\Pi_{\mathrm{id},-}$ vanishes because $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$. An element is invertible exactly when both components $Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}$ are invertible in $\mathbb{C}$, that is both are nonzero; the inverse is then $\digamma_{\mathrm{map}}^{-1}\bigl(Q_{\mathrm{id},+}^{-1},Q_{\mathrm{id},-}^{-1}\bigr)$. The zero divisors, their geometry and their families are *Zero Divisors of the Algebra of the Reduced Biquaternions*, below this article in this category; the criterion and the group of invertibles are *Norm and Invertibility in the Algebra of the Reduced Biquaternions*.
 
-The two conditions $Q_{+}=0$ and $Q_{-}=0$ are the two equations $Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}$ and $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$, each defining a **complex line** through the origin, namely $\mathbb{C}\Pi_-$ and $\mathbb{C}\Pi_+$. The zero-divisor set is the union of these two punctured lines, a complex-algebraic curve of two components; because it is a union of two planes and not the zero set of an irreducible cone, the algebra is not a division algebra and its **null cone is degenerate**. The reduced norm that reads the zero divisors is $Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=Q_{+}Q_{-}$, the product of the two components; it is *Norm and Invertibility in the Algebra of the Reduced Biquaternions*.
+The two conditions $Q_{\mathrm{id},+}=0$ and $Q_{\mathrm{id},-}=0$ are the two equations $Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}$ and $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$, each defining a **complex line** through the origin, namely $\mathbb{C}\Pi_{\mathrm{id},-}$ and $\mathbb{C}\Pi_{\mathrm{id},+}$. The zero-divisor set is the union of these two punctured lines, a complex-algebraic curve of two components; because it is a union of two planes and not the zero set of an irreducible cone, the algebra is not a division algebra and its **null cone is degenerate**. The reduced norm that reads the zero divisors is $Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=Q_{\mathrm{id},+}Q_{\mathrm{id},-}$, the product of the two components; it is *Norm and Invertibility in the Algebra of the Reduced Biquaternions*.
 
 ## The Position Among the Hypercomplex Algebras
 
@@ -160,9 +160,9 @@ The reduced biquaternion algebra is
 $$
 \mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C},
 $$
-the commutative unital $\mathbb{R}$-algebra of basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ with $i^{2}=-1$, $\vec u_{\mathrm r}^{2}=-1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$. An element is $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ with $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$ and $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}$, its scalar part $Q_{\mathrm{sc}}$ and its axis part $i\vec u_{\mathrm r}Q_{\mathrm{vect}}$; the glyph $\mathbb{B}_{\mathrm{red}}$ and the element $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ are those of *Algebra and Element Conventions*. The algebra contains the two complementary idempotents $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$, with $\Pi_+^{2}=\Pi_+$, $\Pi_-^{2}=\Pi_-$, $\Pi_+\Pi_-=0$ and $\Pi_++\Pi_-=1$, and every element is $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$.
+the commutative unital $\mathbb{R}$-algebra of basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ with $i^{2}=-1$, $\vec u_{\mathrm r}^{2}=-1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$. An element is $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ with $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$ and $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}$, its scalar part $Q_{\mathrm{sc}}$ and its axis part $i\vec u_{\mathrm r}Q_{\mathrm{vect}}$; the glyph $\mathbb{B}_{\mathrm{red}}$ and the element $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ are those of *Algebra and Element Conventions*. The algebra contains the two complementary idempotents $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$, with $\Pi_{\mathrm{id},+}^{2}=\Pi_{\mathrm{id},+}$, $\Pi_{\mathrm{id},-}^{2}=\Pi_{\mathrm{id},-}$, $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$ and $\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}=1$, and every element is $\breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$.
 
-The **component map** $\digamma_{\mathrm{map}}(\breve Q)=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}},Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$ is an isomorphism of $\mathbb{C}$-algebras onto $\mathbb{C}\oplus\mathbb{C}$, so the algebra is the direct product $\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$ of two complex fields, the product being componentwise in the two idempotent coordinates. Consequently the algebra is **commutative and associative**, it **has zero divisors** — every element of $\mathbb{C}\Pi_+$ annihilates every element of $\mathbb{C}\Pi_-$ — and it is **not a field and not a division algebra**: an element is invertible exactly when both idempotent coordinates $Q_{+}$ and $Q_{-}$ are nonzero, and otherwise it is a zero divisor. The zero-divisor set is the union of the two punctured idempotent lines, a degenerate null cone, and the reduced norm that reads it is $Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=Q_{+}Q_{-}$.
+The **component map** $\digamma_{\mathrm{map}}(\breve Q)=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}},Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$ is an isomorphism of $\mathbb{C}$-algebras onto $\mathbb{C}\oplus\mathbb{C}$, so the algebra is the direct product $\mathbb{C}\Pi_{\mathrm{id},+}\oplus\mathbb{C}\Pi_{\mathrm{id},-}$ of two complex fields, the product being componentwise in the two idempotent coordinates. Consequently the algebra is **commutative and associative**, it **has zero divisors** — every element of $\mathbb{C}\Pi_{\mathrm{id},+}$ annihilates every element of $\mathbb{C}\Pi_{\mathrm{id},-}$ — and it is **not a field and not a division algebra**: an element is invertible exactly when both idempotent coordinates $Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}$ are nonzero, and otherwise it is a zero divisor. The zero-divisor set is the union of the two punctured idempotent lines, a degenerate null cone, and the reduced norm that reads it is $Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=Q_{\mathrm{id},+}Q_{\mathrm{id},-}$.
 
 The algebra is the complexification of the split-complex numbers $\mathbb{C}_{\mathrm{spl}}$ and the commutative companion of the split-biquaternions $\mathbb{B}_{\mathrm{spl}}$; it is the **tessarines** of Cockle and the **double-complex** or **commutative hypercomplex** algebra of the modern literature. The algebraic norm of a product (an element of the algebra) and the topological norm (a positive real) are distinct objects, and the warning is repeated in every article where it bears.
 
@@ -176,17 +176,17 @@ The algebra is the complexification of the split-complex numbers $\mathbb{C}_{\m
 | $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | a general element, with $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$ and $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}$ complex |
 | $Q_{\mathrm{sc}}$ | the scalar part of $\breve Q$; $i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ the axis part |
 | $q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}}$ | the four real coordinates of $\breve Q$ |
-| $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the two complementary idempotents |
-| $Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$, $Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ | the idempotent coordinates of $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ |
+| $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the two complementary idempotents |
+| $Q_{\mathrm{id},+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$, $Q_{\mathrm{id},-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ | the idempotent coordinates of $\breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$ |
 | $\digamma_{\mathrm{map}}(\breve Q)=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}},Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$ | the isomorphism $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\oplus\mathbb{C}$ |
-| $\mathbb{C}\Pi_+,\mathbb{C}\Pi_-$ | the two idempotent lines, the components of the direct product |
-| $Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=Q_{+}Q_{-}$ | the reduced norm, the criterion of invertibility |
+| $\mathbb{C}\Pi_{\mathrm{id},+},\mathbb{C}\Pi_{\mathrm{id},-}$ | the two idempotent lines, the components of the direct product |
+| $Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ | the reduced norm, the criterion of invertibility |
 | $\mathbb{B}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}$ | the split-biquaternions, the quaternionic companion |
 | $\mathbb{C}_{\mathrm{spl}}$ | the split-complex numbers, the real companion |
 
 ## Further Reading
 
-- [Conventions in Mathematics](algebra-and-element-conventions.html), §*The Elements and their Coefficients*, for the glyph $\mathbb{B}_{\mathrm{red}}$, the element $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ and the idempotents $\Pi_{\pm}$.
+- [Conventions in Mathematics](algebra-and-element-conventions.html), §*The Elements and their Coefficients*, for the glyph $\mathbb{B}_{\mathrm{red}}$, the element $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ and the idempotents $\Pi_{\mathrm{id},\pm}$.
 - [Reduced Biquaternions as a Vector Space over $\mathbb{R}$ and $\mathbb{C}$](reduced-biquaternions-as-a-vector-space-over-r-and-c.html), below this article in this category, for the two readings of the space and the change of scalars.
 - [The Two Involutions and the Group of Involutions](the-two-involutions-and-the-group-of-involutions.html), below this article, for the bar, the tessarine sign, the star and the flat.
 - [The Four Products, Their Forms and Their Algebraic Norms](the-four-products-their-forms-and-their-algebraic-norms.html), below this article, for the four general products and the forms and norms they carry.

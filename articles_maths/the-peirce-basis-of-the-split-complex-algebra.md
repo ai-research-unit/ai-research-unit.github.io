@@ -14,10 +14,10 @@ $$
 E_{\sigma\tau}E_{\mu\nu}=\delta_{\tau\mu}E_{\sigma\nu},\qquad E_{\sigma\sigma}=\Pi_{\sigma}.
 $$
 
-**The off-diagonal elements do not exist.** Since $\mathbb{C}_{\mathrm{spl},+-}=\mathbb{C}_{\mathrm{spl},-+}=0$, the only possible elements are $E_{++}$ and $E_{--}$, and the definition forces
+**The off-diagonal elements do not exist.** Since $\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}=\mathbb{C}_{\mathrm{spl},\mathrm{nil},-}=0$, the only possible elements are $E_{\mathrm{id},+}$ and $E_{\mathrm{id},-}$, and the definition forces
 
 $$
-E_{++}=\Pi_{+},\qquad E_{--}=\Pi_{-}.
+E_{\mathrm{id},+}=\Pi_{+},\qquad E_{\mathrm{id},-}=\Pi_{-}.
 $$
 
 So the Peirce basis is the pair $\{\Pi_{+},\Pi_{-}\}$.
@@ -26,7 +26,7 @@ So the Peirce basis is the pair $\{\Pi_{+},\Pi_{-}\}$.
 
 **Theorem.** The Peirce basis exists and is unique.
 
-**Proof.** The diagonal line $\mathbb{C}_{\mathrm{spl},++}=\mathbb{R}\Pi_{+}$ contains the two idempotents $0$ and $\Pi_{+}$; a basis element is nonzero, so it is $\Pi_{+}$. The same argument gives $E_{--}=\Pi_{-}$. The product rule is satisfied because $\Pi_{+}\Pi_{-}=0$ and $\Pi_{\pm}^{2}=\Pi_{\pm}$. There is no other choice, because there is no other line.
+**Proof.** The diagonal line $\mathbb{C}_{\mathrm{spl},\mathrm{id},+}=\mathbb{R}\Pi_{+}$ contains the two idempotents $0$ and $\Pi_{+}$; a basis element is nonzero, so it is $\Pi_{+}$. The same argument gives $E_{\mathrm{id},-}=\Pi_{-}$. The product rule is satisfied because $\Pi_{+}\Pi_{-}=0$ and $\Pi_{\pm}^{2}=\Pi_{\pm}$. There is no other choice, because there is no other line.
 
 **There is no frame freedom.** In the general theory two bases of the same family differ by $E_{\sigma\tau}\mapsto t_{\sigma}t_{\tau}^{-1}E_{\sigma\tau}$. Here the only entries are diagonal, and the replacement reads
 
@@ -41,7 +41,7 @@ The formula is defined but acts trivially. The effective frame group is the triv
 Every element is
 
 $$
-Q=Q_{+}E_{++}+Q_{-}E_{--},\qquad Q_{\pm}=q\pm q'.
+Q=Q_{+}E_{\mathrm{id},+}+Q_{-}E_{\mathrm{id},-},\qquad Q_{\pm}=q\pm q'.
 $$
 
 The coordinate array is diagonal:
@@ -89,7 +89,7 @@ The Peirce basis of the split-complex algebra is the pair $\{\Pi_{+},\Pi_{-}\}$,
 | Symbol | Meaning |
 |---|---|
 | $\Pi_{\pm}=\tfrac12(1\pm j)$ | The two idempotents |
-| $E_{++}=\Pi_{+}$, $E_{--}=\Pi_{-}$ | The Peirce basis |
+| $E_{\mathrm{id},+}=\Pi_{+}$, $E_{\mathrm{id},-}=\Pi_{-}$ | The Peirce basis |
 | $Q_{\pm}=q\pm q'$ | The coordinates |
 | $\varsigma(j)=-j$ | The nontrivial automorphism |
 

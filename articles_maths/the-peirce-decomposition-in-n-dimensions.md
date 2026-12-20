@@ -126,7 +126,7 @@ $$
 P_{+}=\frac{I+H}{2},\qquad P_{-}=\frac{I-H}{2},
 $$
 
-and the algebra splits into the four lines $A_{++},A_{+-},A_{-+},A_{--}$.
+and the algebra splits into the four lines $A_{\mathrm{id},+},A_{\mathrm{nil},+},A_{\mathrm{nil},-},A_{\mathrm{id},-}$.
 
 **The case $n=3$.** With $H$ the cyclic shift satisfying $Hv_{k}=\omega^{k-1}v_{k}$ and $\omega=e^{2\pi i/3}$, the eigenvectors are $v_{1}=(1,1,1)/\sqrt3$, $v_{2}=(1,\omega,\omega^{2})/\sqrt3$ and $v_{3}=(1,\omega^{2},\omega)/\sqrt3$, and $A_{kl}=\mathbb{C}\,v_{k}v_{l}^{*}$.
 

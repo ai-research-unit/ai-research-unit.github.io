@@ -227,12 +227,12 @@ $$
 **Definition.** In the graded split $\mathbb{C}^6=V_+\oplus V_-$, with $\dim V_\pm=3$, an element is
 
 $$
-A=\begin{pmatrix}A_{++}&A_{+-}\\A_{-+}&A_{--}\end{pmatrix},
+A=\begin{pmatrix}A_{\mathrm{id},+}&A_{\mathrm{nil},+}\\A_{\mathrm{nil},-}&A_{\mathrm{id},-}\end{pmatrix},
 \qquad
-A_{\pm\pm}\in M_3(\mathbb{C}).
+A_{\mathrm{id},\pm},A_{\mathrm{nil},\pm}\in M_3(\mathbb{C}).
 $$
 
-The **mass block** is $M=A_{+-}\in M_3(\mathbb{C})$.
+The **mass block** is $M=A_{\mathrm{nil},+}\in M_3(\mathbb{C})$.
 
 **Theorem (the graded decomposition).** The mass block has the singular value decomposition
 
@@ -315,7 +315,7 @@ $$
 
 The decomposition exists exactly on $GL_6$; at the singular set the Hermitian factor diverges, the $*$-unitary factor loses its uniqueness, and the polar decomposition with a partial isometry survives.
 
-In the $3+3$ graded split the mass block $M=A_{+-}\in M_3(\mathbb{C})$ has the SVD $M=U_L\Sigma U_R^*$ with $U_L,U_R\in U(3)$; this is the block decomposition, not the full polar decomposition. The $n=2$ case is the biquaternion algebra $M_2(\mathbb{C})$.
+In the $3+3$ graded split the mass block $M=A_{\mathrm{nil},+}\in M_3(\mathbb{C})$ has the SVD $M=U_L\Sigma U_R^*$ with $U_L,U_R\in U(3)$; this is the block decomposition, not the full polar decomposition. The $n=2$ case is the biquaternion algebra $M_2(\mathbb{C})$.
 
 | Object | Data |
 |---|---|
@@ -336,7 +336,7 @@ In the $3+3$ graded split the mass block $M=A_{+-}\in M_3(\mathbb{C})$ has the S
 | $U'=P'{}^{-1}A$ | the left $*$-unitary factor |
 | $H=\log P'$ | the Hermitian exponent of the scale |
 | $K=\log U'$ | the Hermitian exponent of the phase |
-| $M=A_{+-}$ | the mass block in the $3+3$ split |
+| $M=A_{\mathrm{nil},+}$ | the mass block in the $3+3$ split |
 | $U_L,U_R$ | the grading unitaries |
 
 ## Further Reading

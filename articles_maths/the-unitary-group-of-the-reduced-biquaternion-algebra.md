@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ of basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, with idempotent coordinates $(Q_{+},Q_{-})=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}},Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$ and element $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$. Its star ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$ acts by $\breve Q^{*}=\bar Q_{\mathrm{sc}}-i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$, that is by $(Q_{+},Q_{-})\mapsto(\bar Q_{-},\bar Q_{+})$, and it carries two Hermitian forms: the plain sesquilinear form
+The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ of basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, with idempotent coordinates $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}},Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$ and element $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$. Its star ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$ acts by $\breve Q^{*}=\bar Q_{\mathrm{sc}}-i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$, that is by $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})\mapsto(\bar Q_{\mathrm{id},-},\bar Q_{\mathrm{id},+})$, and it carries two Hermitian forms: the plain sesquilinear form
 
 $$
 \langle \breve Q_{1},\breve Q_{2}\rangle_{*}=\mathrm{Sc}(\breve Q_{1}\breve Q_{2}^{*})=Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}},
@@ -22,15 +22,15 @@ The article owns the two $*$-unitary groups, the retraction of the group of inve
 
 ## The $*$-Unitary Group of the Definite Form
 
-**Proposition (the classical condition).** For an invertible element $P$ the following are equivalent: $P_{\mathrm{ts}}P^{*}=1$; $\langle P \breve Q\rangle_{\mathrm{ts}*}=\langle \breve Q\rangle_{\mathrm{ts}*}$ for every $\breve Q$; and $|p|=|q|=1$ in the idempotent coordinates $P=p\Pi_++q\Pi_-$.
+**Proposition (the classical condition).** For an invertible element $P$ the following are equivalent: $P_{\mathrm{ts}}P^{*}=1$; $\langle P \breve Q\rangle_{\mathrm{ts}*}=\langle \breve Q\rangle_{\mathrm{ts}*}$ for every $\breve Q$; and $|p|=|q|=1$ in the idempotent coordinates $P=p\Pi_{\mathrm{id},+}+q\Pi_{\mathrm{id},-}$.
 
-**Proof.** In the idempotent coordinates the star sends $(p,q)$ to $(\bar q,\bar p)$ and the tessarine sign to $(q,p)$, so $P_{\mathrm{ts}}P^{*}=(|q|^{2},|p|^{2})$ and its scalar part is $\langle P\rangle_{\mathrm{ts}*}=\tfrac12(|p|^{2}+|q|^{2})$; and $\langle P \breve Q\rangle_{\mathrm{ts}*}=\tfrac12\bigl(|p|^{2}|Q_{+}|^{2}+|q|^{2}|Q_{-}|^{2}\bigr)$ because the idempotent coordinates multiply componentwise and $\langle\cdot\rangle_{\mathrm{ts}*}$ reads the two moduli squared. The condition $\langle P \breve Q\rangle_{\mathrm{ts}*}=\langle \breve Q\rangle_{\mathrm{ts}*}$ for all $\breve Q$ forces $|p|=|q|=1$, and under that condition it holds.
+**Proof.** In the idempotent coordinates the star sends $(p,q)$ to $(\bar q,\bar p)$ and the tessarine sign to $(q,p)$, so $P_{\mathrm{ts}}P^{*}=(|q|^{2},|p|^{2})$ and its scalar part is $\langle P\rangle_{\mathrm{ts}*}=\tfrac12(|p|^{2}+|q|^{2})$; and $\langle P \breve Q\rangle_{\mathrm{ts}*}=\tfrac12\bigl(|p|^{2}|Q_{\mathrm{id},+}|^{2}+|q|^{2}|Q_{\mathrm{id},-}|^{2}\bigr)$ because the idempotent coordinates multiply componentwise and $\langle\cdot\rangle_{\mathrm{ts}*}$ reads the two moduli squared. The condition $\langle P \breve Q\rangle_{\mathrm{ts}*}=\langle \breve Q\rangle_{\mathrm{ts}*}$ for all $\breve Q$ forces $|p|=|q|=1$, and under that condition it holds.
 
 **Theorem (the $*$-unitary group is a torus).** The $*$-unitary group of the definite form,
 
 $$
 \boxed{\;
-\mathrm{U}(\mathbb{B}_{\mathrm{red}})=\{P\in{\mathbb{B}_{\mathrm{red}}}^{\times}:P_{\mathrm{ts}}P^{*}=1\}=\{p\Pi_++q\Pi_-:|p|=|q|=1\}\cong \mathrm{U}(1)\times \mathrm{U}(1)=\mathbb{T}^{2}
+\mathrm{U}(\mathbb{B}_{\mathrm{red}})=\{P\in{\mathbb{B}_{\mathrm{red}}}^{\times}:P_{\mathrm{ts}}P^{*}=1\}=\{p\Pi_{\mathrm{id},+}+q\Pi_{\mathrm{id},-}:|p|=|q|=1\}\cong \mathrm{U}(1)\times \mathrm{U}(1)=\mathbb{T}^{2}
 \;},
 $$
 
@@ -56,18 +56,18 @@ through the polar decomposition $p=|p|\exp(i\theta_{1})$, $q=|q|\exp(i\theta_{2}
 
 $$
 \boxed{\;
-\mathrm{U}(\mathbb{B}_{\mathrm{red}},H)=\{p\Pi_++q\Pi_-:p\bar q=1\}=\{p\Pi_++\bar p^{-1}\Pi_-\}\cong\mathbb{C}^{\times}
+\mathrm{U}(\mathbb{B}_{\mathrm{red}},H)=\{p\Pi_{\mathrm{id},+}+q\Pi_{\mathrm{id},-}:p\bar q=1\}=\{p\Pi_{\mathrm{id},+}+\bar p^{-1}\Pi_{\mathrm{id},-}\}\cong\mathbb{C}^{\times}
 \;},
 $$
 
 a non-compact abelian group isomorphic to the multiplicative group of the complex field, homotopy equivalent to a circle.
 
-**Proof.** $\langle P \breve Q\rangle_{*}=\mathrm{Re}\bigl(p\,Q_{+}\cdot\overline{q\,Q_{-}}\bigr)=\mathrm{Re}\bigl(p\bar q\,Q_{+}\bar Q_{-}\bigr)$, and $\langle \breve Q\rangle_{*}=\mathrm{Re}(Q_{+}\bar Q_{-})$, so the condition for all $\breve Q$ is $p\bar q=1$, which forces $q=\bar p^{-1}$; the map to $\mathbb{C}^{\times}$ by the first coordinate is an isomorphism, since the multiplication is $p\bar q=p(\bar p^{-1})^{-1}$.
+**Proof.** $\langle P \breve Q\rangle_{*}=\mathrm{Re}\bigl(p\,Q_{\mathrm{id},+}\cdot\overline{q\,Q_{\mathrm{id},-}}\bigr)=\mathrm{Re}\bigl(p\bar q\,Q_{\mathrm{id},+}\bar Q_{\mathrm{id},-}\bigr)$, and $\langle \breve Q\rangle_{*}=\mathrm{Re}(Q_{\mathrm{id},+}\bar Q_{\mathrm{id},-})$, so the condition for all $\breve Q$ is $p\bar q=1$, which forces $q=\bar p^{-1}$; the map to $\mathbb{C}^{\times}$ by the first coordinate is an isomorphism, since the multiplication is $p\bar q=p(\bar p^{-1})^{-1}$.
 
 **Corollary (the intersection of the two $*$-unitary groups).** The two $*$-unitary groups meet in the diagonal circle
 
 $$
-\mathrm{U}(\mathbb{B}_{\mathrm{red}})\cap \mathrm{U}(\mathbb{B}_{\mathrm{red}},H)=\{p\Pi_++q\Pi_-:p=q,\ |p|=1\}\cong \mathrm{U}(1),
+\mathrm{U}(\mathbb{B}_{\mathrm{red}})\cap \mathrm{U}(\mathbb{B}_{\mathrm{red}},H)=\{p\Pi_{\mathrm{id},+}+q\Pi_{\mathrm{id},-}:p=q,\ |p|=1\}\cong \mathrm{U}(1),
 $$
 
 which is the unit circle of the scalar line $\mathbb{C}=\mathbb{R}\{1,i\}$, the fixed space of the tessarine sign.
@@ -96,15 +96,15 @@ is a strong deformation retraction of the group of invertibles onto the $*$-unit
 
 ## The Retraction of the Norm-One Group
 
-**Theorem (the compact part of the norm-one group).** The norm-one group of the multiplication is $\{P:\langle P\rangle_{\mathrm{ts}}=1\}=\{Q_{+}\Pi_++Q_{+}^{-1}\Pi_-\}\cong\mathbb{C}^{\times}$; its intersection with the $*$-unitary torus is the diagonal circle $\{Q_{+}\Pi_++\bar Q_{+}\Pi_-:|Q_{+}|=1\}\cong S^{1}$, and the modulus map $Q_{+}\mapsto Q_{+}/|Q_{+}|$ is a strong deformation retraction
+**Theorem (the compact part of the norm-one group).** The norm-one group of the multiplication is $\{P:\langle P\rangle_{\mathrm{ts}}=1\}=\{Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},+}^{-1}\Pi_{\mathrm{id},-}\}\cong\mathbb{C}^{\times}$; its intersection with the $*$-unitary torus is the diagonal circle $\{Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+\bar Q_{\mathrm{id},+}\Pi_{\mathrm{id},-}:|Q_{\mathrm{id},+}|=1\}\cong S^{1}$, and the modulus map $Q_{\mathrm{id},+}\mapsto Q_{\mathrm{id},+}/|Q_{\mathrm{id},+}|$ is a strong deformation retraction
 
 $$
 \{\langle P\rangle_{\mathrm{ts}}=1\}\longrightarrow \{\langle P\rangle_{\mathrm{ts}}=1\}\cap \mathrm{U}(\mathbb{B}_{\mathrm{red}})\cong S^{1}.
 $$
 
-**Proof.** $\langle P\rangle_{\mathrm{ts}}=Q_{+}Q_{-}=1$ forces $Q_{-}=Q_{+}^{-1}$ and $Q_{+}\neq0$, and putting $|Q_{+}|=1$ gives $Q_{-}=\bar Q_{+}$, which is the diagonal circle; the homotopy sends $Q_{+}$ to $|Q_{+}|^{1-t}Q_{+}/|Q_{+}|$ and $Q_{+}^{-1}$ to $|Q_{+}|^{t}Q_{+}^{-1}$, so the product $Q_{+}Q_{-}$ stays equal to one.
+**Proof.** $\langle P\rangle_{\mathrm{ts}}=Q_{\mathrm{id},+}Q_{\mathrm{id},-}=1$ forces $Q_{\mathrm{id},-}=Q_{\mathrm{id},+}^{-1}$ and $Q_{\mathrm{id},+}\neq0$, and putting $|Q_{\mathrm{id},+}|=1$ gives $Q_{\mathrm{id},-}=\bar Q_{\mathrm{id},+}$, which is the diagonal circle; the homotopy sends $Q_{\mathrm{id},+}$ to $|Q_{\mathrm{id},+}|^{1-t}Q_{\mathrm{id},+}/|Q_{\mathrm{id},+}|$ and $Q_{\mathrm{id},+}^{-1}$ to $|Q_{\mathrm{id},+}|^{t}Q_{\mathrm{id},+}^{-1}$, so the product $Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ stays equal to one.
 
-**Corollary (the topology of the norm-one group).** The norm-one group is homotopy equivalent to a circle; its fundamental group is $\mathbb{Z}$, its element $Q_{+}=\exp(x+iy)$ has a logarithm defined modulo $2\pi i\mathbb{Z}$, and the universal covering is
+**Corollary (the topology of the norm-one group).** The norm-one group is homotopy equivalent to a circle; its fundamental group is $\mathbb{Z}$, its element $Q_{\mathrm{id},+}=\exp(x+iy)$ has a logarithm defined modulo $2\pi i\mathbb{Z}$, and the universal covering is
 
 $$
 \mathbb{C}\longrightarrow\mathbb{C}^{\times}, \qquad x\longmapsto \exp(x),
@@ -119,7 +119,7 @@ with kernel $2\pi i\mathbb{Z}$.
 **Theorem (the invariants of the group of invertibles).** The universal covering of the group of invertibles is
 
 $$
-\mathbb{C}^{2}\longrightarrow{\mathbb{B}_{\mathrm{red}}}^{\times}, \qquad (x,y)\longmapsto\bigl(\exp(x)\Pi_++\exp(y)\Pi_-\bigr),
+\mathbb{C}^{2}\longrightarrow{\mathbb{B}_{\mathrm{red}}}^{\times}, \qquad (x,y)\longmapsto\bigl(\exp(x)\Pi_{\mathrm{id},+}+\exp(y)\Pi_{\mathrm{id},-}\bigr),
 $$
 
 with kernel $2\pi i\mathbb{Z}^{2}$; the group of invertibles has $\pi_{1}=\mathbb{Z}^{2}$ and $\pi_{n}=0$ for $n\geq2$; the $*$-unitary group has the same invariants, being a strong deformation retract.
@@ -129,7 +129,7 @@ with kernel $2\pi i\mathbb{Z}^{2}$; the group of invertibles has $\pi_{1}=\mathb
 **Corollary (the generators).** The two generators of $\pi_{1}({\mathbb{B}_{\mathrm{red}}}^{\times})$ are the two loops
 
 $$
-\gamma_{1}(s)=\Pi_++\exp(2\pi i s)\Pi_-, \qquad \gamma_{2}(s)=\exp(2\pi i s)\Pi_++\Pi_-, \qquad s\in[0,1],
+\gamma_{1}(s)=\Pi_{\mathrm{id},+}+\exp(2\pi i s)\Pi_{\mathrm{id},-}, \qquad \gamma_{2}(s)=\exp(2\pi i s)\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}, \qquad s\in[0,1],
 $$
 
 one in each idempotent line, based at the unit $1$; they commute, and every loop class is $m[\gamma_{1}]+n[\gamma_{2}]$ with integers $m,n$.
@@ -144,7 +144,7 @@ one in each idempotent line, based at the unit $1$; they commute, and every loop
 
 ## Worked Examples
 
-**A $*$-unitary element and a split element.** The element $\Pi_++i\Pi_-$ has $p=1$ and $q=i$, so it is $*$-unitary and its topological norm is $\langle\cdot\rangle_{\mathrm{ts}*}=1$; it is invertible, since $\langle\cdot\rangle_{\mathrm{ts}}=i\neq0$, and it is nevertheless isotropic for the indefinite form, because $Q_{\mathrm{sc}}=\tfrac12(1+i)$ and $Q_{\mathrm{vect}}=\tfrac12(1-i)$ have equal moduli and $\langle\cdot,\cdot\rangle_{*}=0$. The null set of $\langle\cdot\rangle_{*}$ therefore contains units, and is not the set of zero divisors. The element $2\Pi_++\tfrac12\Pi_-$ has $\langle\cdot\rangle_{\mathrm{ts}}=1$, so it is a non-compact versor, with $\langle\cdot\rangle_{\mathrm{ts}*}=\tfrac12(4+\tfrac14)=\tfrac{17}{8}$, and it lies outside the $*$-unitary torus.
+**A $*$-unitary element and a split element.** The element $\Pi_{\mathrm{id},+}+i\Pi_{\mathrm{id},-}$ has $p=1$ and $q=i$, so it is $*$-unitary and its topological norm is $\langle\cdot\rangle_{\mathrm{ts}*}=1$; it is invertible, since $\langle\cdot\rangle_{\mathrm{ts}}=i\neq0$, and it is nevertheless isotropic for the indefinite form, because $Q_{\mathrm{sc}}=\tfrac12(1+i)$ and $Q_{\mathrm{vect}}=\tfrac12(1-i)$ have equal moduli and $\langle\cdot,\cdot\rangle_{*}=0$. The null set of $\langle\cdot\rangle_{*}$ therefore contains units, and is not the set of zero divisors. The element $2\Pi_{\mathrm{id},+}+\tfrac12\Pi_{\mathrm{id},-}$ has $\langle\cdot\rangle_{\mathrm{ts}}=1$, so it is a non-compact versor, with $\langle\cdot\rangle_{\mathrm{ts}*}=\tfrac12(4+\tfrac14)=\tfrac{17}{8}$, and it lies outside the $*$-unitary torus.
 
 **The retraction in coordinates.** The unit $P=(3+4i,\;2i)$ retracts to $(3/5+4i/5,\;i)$, a point of the torus; the deformation path scales the radius of the first coordinate from five to one and the radius of the second from two to one, keeping the arguments.
 
@@ -158,7 +158,7 @@ The reduced biquaternion algebra carries two Hermitian forms with respect to its
 
 | Symbol | Meaning |
 |---|---|
-| $\breve Q^{*}=\overline{\breve Q_{\mathrm{ts}}}$ | the star, $(Q_{+},Q_{-})\mapsto(\bar Q_{-},\bar Q_{+})$ |
+| $\breve Q^{*}=\overline{\breve Q_{\mathrm{ts}}}$ | the star, $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})\mapsto(\bar Q_{\mathrm{id},-},\bar Q_{\mathrm{id},+})$ |
 | $\langle \breve Q_{1},\breve Q_{2}\rangle_{*}=\mathrm{Sc}(\breve Q_{1}\breve Q_{2}^{*})$ | the plain sesquilinear Hermitian form, quadratic form $\langle\cdot\rangle_{*}$ |
 | $\langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}*}=\mathrm{Sc}(\breve Q_{\mathrm{ts},1}\breve Q_{2}^{*})$ | the tessarine sesquilinear Hermitian form, quadratic form $\langle\cdot\rangle_{\mathrm{ts}*}$ |
 | $\langle \breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\mathrm{sc}}\rvert^{2}+\lvert Q_{\mathrm{vect}}\rvert^{2}=\mathrm{Sc}(\breve Q_{\mathrm{ts}}\breve Q^{*})$ | the definite norm, the topological norm |
@@ -168,7 +168,7 @@ The reduced biquaternion algebra carries two Hermitian forms with respect to its
 | $\mathrm{U}(\mathbb{B}_{\mathrm{red}},H)=\{p\bar q=1\}$ | the $*$-unitary group of the indefinite form, $\cong\mathbb{C}^{\times}$ |
 | $\mathbb{T}^{2}=\{\lvert p\rvert=\lvert q\rvert=1\}$ | the maximal compact torus of the group of invertibles |
 | ${\mathbb{B}_{\mathrm{red}}}^{\times}=\mathbb{T}^{2}\times\mathbb{R}_{>0}^{2}$ | the polar decomposition of the group of invertibles |
-| $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=Q_{+}Q_{-}$ | the reduced norm, the algebraic norm, distinct from $\langle\cdot\rangle_{\mathrm{ts}*}$ |
+| $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ | the reduced norm, the algebraic norm, distinct from $\langle\cdot\rangle_{\mathrm{ts}*}$ |
 
 ## Further Reading
 

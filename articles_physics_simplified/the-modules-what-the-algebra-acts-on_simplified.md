@@ -60,13 +60,13 @@ with the algebra recovered as $\operatorname{End}_{\mathbb{C}}(S)$: the module t
 With $\tilde\Pi_{\mathrm{id},\pm}$ a complete orthogonal pair of primitive idempotents, the two spinor spaces are $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$, with $\mathbb{B}=S_+\oplus S_-$ and $\dim_{\mathbb{C}}S_\pm=2$. Each splits canonically into a diagonal line and a mixed line,
 
 $$
-S_+=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{B}_{-+},\qquad S_-=\mathbb{B}_{+-}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-},
+S_+=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},-},\qquad S_-=\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-},
 $$
 
 so every positive spinor has a unique intrinsic form
 
 $$
-Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+\jmath_+,\qquad a\in\mathbb{C},\quad \jmath_+\in\mathbb{B}_{-+},
+Ξ_{\mathrm{wfn},+}=a\tilde\Pi_{\mathrm{id},+}+\jmath_+,\qquad a\in\mathbb{C},\quad \jmath_+\in\mathbb{B}_{\mathrm{nil},-},
 $$
 
 and every negative spinor the mirror form; $a$ is the diagonal part and $\jmath_+$ the nilpotent part, both intrinsic, while the coordinate $\digamma_{\mathrm{nil},-}$ of $\jmath_+$ in a chosen basis is not. The ladder has two rungs:

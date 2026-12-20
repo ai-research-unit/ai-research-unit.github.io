@@ -6829,7 +6829,7 @@
 
 ## The Space $\mathbb{C}^{2}$
 
-<!-- the complex vector space $\mathbb{C}^2$ of complex dimension two and real dimension four; the category treats the space, its structures, its linear and antilinear maps, its forms, its topology, its analysis and its geometry without a product of two elements. The products of two elements belong to the Duo-Complex Numbers category; this category is the source of the carrier and of the vocabulary those products use. -->
+<!-- the complex vector space $\mathbb{C}^2$ of complex dimension two and real dimension four; this category owns the carrier, its two scalar structures, the bases, the complex structure $J$, the forms, the norm, the topology, the analysis, the geometry and the matrix model; it cites the algebra categories for products on the same carrier. -->
 
 ### Algebra
 
@@ -6837,6 +6837,9 @@
 
 <a href="articles_maths/the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>
 <!-- the complex vector space $\mathbb{C}^{2}$ with basis $e_1,e_2$ and the generic element $Q=Q_1e_1+Q_2e_2$; the two scalar structures and the dimensions $2$ over $\mathbb{C}$ and $4$ over $\mathbb{R}$; the coordinate conjugation; no product. -->
+
+<a href="articles_maths/the-three-canonical-forms-on-c2.html">The Three Canonical Forms on $\mathbb{C}^2$</a>
+<!-- the Hermitian form $H$, the complex bilinear form $B$ and the holomorphic symplectic form $\omega$; the Gram matrices; symmetry and alternation; the isotropic cone of $B$ and the Lagrangian lines of $\omega$; the real and imaginary parts of each; and the distinction between $\operatorname{Im}H$, whose negative is the Kähler form and which is $J$-invariant, and $\omega$, which is holomorphic and $J$-anti-invariant. -->
 
 <a href="articles_maths/the-complex-structure-j-on-c2.html">The Complex Structure $J$ on $\mathbb{C}^{2}$</a>
 <!-- $J(Q)=iQ$, $J^2=-I$; a real-linear map is $\mathbb{C}$-linear if and only if $TJ=JT$, and antilinear if and only if $TJ=-JT$; the linear–antilinear decomposition; the real reading and the real form. -->
@@ -6873,6 +6876,9 @@
 <a href="articles_maths/the-tensor-square-of-c2.html">The Tensor Square of $\mathbb{C}^{2}$</a>
 <!-- $\mathbb{C}^{2}\otimes_{\mathbb{C}}\mathbb{C}^{2}\cong\mathbb{C}^{4}$; the decomposition $\operatorname{Sym}^{2}\oplus\Lambda^{2}$ of dimensions $3+1$; the induced $\mathrm{GL}_{2}(\mathbb{C})$-action; the symmetric and alternating pairings; the Veronese embedding. -->
 
+<a href="articles_maths/the-three-forms-on-the-square-of-two-qubits.html">The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Factor Concurrence</a>
+<!-- the nine pairings of $\varepsilon$, $\omega$, $h$ on the two factors and their types; $\omega\otimes\omega$ symmetric because an alternating form flips sign twice; the invariant forms two diagonally and one under the local group; $\det c=\omega(\text{col}_1,\text{col}_2)$ and the table of four states with $C=2\lvert\det c\rvert$; why one form supplies both the singlet and the concurrence. -->
+
 <a href="articles_maths/the-exterior-square-and-the-symplectic-form-on-c2.html">The Exterior Square and the Symplectic Form on $\mathbb{C}^{2}$</a>
 <!-- $\Lambda^{2}(\mathbb{C}^{2})$ of dimension $1$; the volume form and the Pfaffian; the unique alternating form up to scalar; the symplectic group $\mathrm{Sp}_{2}(\mathbb{C})=\mathrm{SL}_{2}(\mathbb{C})$; the area form and its relation to $J$. -->
 
@@ -6886,6 +6892,15 @@
 
 <a href="articles_maths/c2-as-the-defining-representation-of-m2c.html">$\mathbb{C}^{2}$ as the Defining Representation of $\mathsf{M}_{2}(\mathbb{C})$</a>
 <!-- the carrier, its bases, the action of the algebra, the links to the $M_{2}(\mathbb{C})$ category. -->
+
+<a href="articles_maths/m2c-defining-representation.html">$M_2(\mathbb{C})$ Defining Representation</a>
+<!-- the shared matrix model and the space $\mathbb{C}^2$ as its carrier; the two basis vectors, the four matrix units, the five bases of the operator space, the three forms, the lines and flags, the spinor and the two-level state model; the four readings of the module. -->
+
+<a href="articles_maths/m2c-defining-representation-products-forms-norms.html">$M_2(\mathbb{C})$ Defining Representation : Products, Forms and Norms</a>
+<!-- the pairings of two columns and of two operators, their Gram matrices and the four norms of an operator; the determinant as a quadratic form; the coefficient array in the matrix-unit basis. -->
+
+<a href="articles_maths/m2c-defining-representation-operators.html">$M_2(\mathbb{C})$ Defining Representation : Operators</a>
+<!-- the two-sided rank-one family $u\digamma_{\mathrm{map}}^{\mathsf T}$ on the module; its composition, powers, length and adjoints; the bilinear and Hermitian cones as sets of operators; the semigroup with zero and without identity. -->
 
 ### Topology
 
@@ -6935,95 +6950,78 @@
 ### Fractal Geometry
 
 <a href="articles_maths/the-polynomial-maps-of-c2.html">The Polynomial Maps of $\mathbb{C}^{2}$</a>
-<!-- the iteration of polynomial maps in two complex variables; the Julia sets; the Hénon maps cited to The Hénon Maps in Duo-Complex Numbers. -->
+<!-- the iteration of polynomial maps in two complex variables; the Julia sets; the Hénon maps cited to The Hénon Maps. -->
+<a href="articles_maths/the-henon-maps.html">The Hénon Maps</a>
+<!-- the family $(Q_1,Q_2)\mapsto(Q_1^2+c-aQ_2,Q_1)$; the Jacobian $a$ and the resulting contraction; the horseshoe for large $\lvert a\rvert$; the degree growth; the connectedness locus; and the Julia sets; the $\mathbb{C}^2$ analogue of the quadratic family. -->
+
 
 ## Duo-Complex Numbers
 
-<!-- the vector space $\mathbb{C}^2$ over $\mathbb{C}$ and over $\mathbb{R}$: the set, the two scalar structures, the bases and the two dimensions, the complex structure $J$, the Hermitian form and its norm, the three canonical forms announced, and the distinctions from $\mathbb{C}^2(\Omega)$, $\mathbb{C}^2(X)$ and $\mathbb{CP}^2$. The category is the space itself and not an algebra; it sits between the number systems and the matrix algebras, and $M_2(\mathbb{C})$ acts on it. -->
+<!-- the duo-complex algebra $\mathcal{D}=\mathbb{C}\Pi_{\mathrm{id}}\oplus\mathbb{C}\Pi_{\mathrm{nil}}$ on the carrier $\mathbb{C}^{2}$: the nonunital noncommutative product, the Peirce-carrier basis $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}$, the ideals and nilradical, the classes of elements, the unitisation and matrix model, the representations and operators, the topology, analysis, exponential and Lie-group structure, automorphisms and derivations, and the quadratic family; worked examples and associative forms. -->
 
 ### Algebra
 
-#### The Space and Its Structures
+#### The Algebra and Its Basis
 
 <a href="articles_maths/duo-complex-numbers.html">Duo-Complex Numbers</a>
-<!-- the set $\mathbb{C}^2$ and its two scalar structures, the complex and the real; the bases $e_1,e_2$ and $e_1,ie_1,e_2,ie_2$; the dimensions $2$ over $\mathbb{C}$ and $4$ over $\mathbb{R}$; the complex structure $J$ with $J^2=-I$ and its eigenvalues $\pm i$ on the complexification; the Hermitian form $H$ and the norm $\lVert Q\rVert$; the three canonical forms $H$, $B$ and $\omega$ announced; and the distinction from the function space $\mathbb{C}^2(\Omega)$, the section space $\mathbb{C}^2(X)$ and the projective plane $\mathbb{CP}^2$. -->
+<!-- the duo-complex algebra $\mathcal{D}$ with basis $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}$ and relations $\Pi_{\mathrm{id}}^2=\Pi_{\mathrm{id}}$, $\Pi_{\mathrm{id}}\Pi_{\mathrm{nil}}=0$, $\Pi_{\mathrm{nil}}\Pi_{\mathrm{id}}=\Pi_{\mathrm{nil}}$, $\Pi_{\mathrm{nil}}^2=0$; the element $Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}$, the product formula, the subspaces $0$, the lines and the plane, and the place of the category in Part VII. -->
 
-<a href="articles_maths/the-realification-of-c2.html">The Realification of $\mathbb{C}^2$</a>
-<!-- $\mathbb{C}^2$ read as $\mathbb{R}^4$; the restriction of scalars and the recovery of the complex structure from $J$; complex-linear against conjugate-linear maps and the splitting $\operatorname{End}_{\mathbb{R}}=\operatorname{End}_{\mathbb{C}}\oplus\operatorname{Hom}_{\bar{\mathbb{C}}}$ of dimensions $16=8+8$; the realification of $H$, $B$ and $\omega$ and the inertias $(4,0)$, $(2,2)$, $(2,2)$ and the symplectic pairs; and the dictionary between the complex statements and the real ones. -->
+<a href="articles_maths/the-element-and-the-multiplication-of-the-duo-complex-algebra.html">The Element and the Multiplication of the Duo-Complex Algebra</a>
+<!-- the coefficients $Q_{\mathrm{id}},Q_{\mathrm{nil}}$; the powers $Q^n=Q_{\mathrm{id}}^{n-1}Q$ and $Q^2=Q_{\mathrm{id}}Q$; the multiplication table; $Q_1Q_2=Q_{1\mathrm{id}}Q_{2\mathrm{id}}\Pi_{\mathrm{id}}+Q_{1\mathrm{nil}}Q_{2\mathrm{id}}\Pi_{\mathrm{nil}}$; the vanishing of $Q\Pi_{\mathrm{nil}}$. -->
 
-<a href="articles_maths/the-three-canonical-forms-on-c2.html">The Three Canonical Forms on $\mathbb{C}^2$</a>
-<!-- the Hermitian form $H$, the complex bilinear form $B$ and the holomorphic symplectic form $\omega$; the Gram matrices; symmetry and alternation; the isotropic cone of $B$ and the Lagrangian lines of $\omega$; the real and imaginary parts of each; and the distinction between $\operatorname{Im}H$, whose negative is the Kähler form and which is $J$-invariant, and $\omega$, which is holomorphic and $J$-anti-invariant. -->
+<a href="articles_maths/the-algebra-axioms-of-the-duo-complex-algebra.html">The Algebra Axioms of the Duo-Complex Algebra</a>
+<!-- bilinearity, associativity and noncommutativity; no left identity and no two-sided unit; the right identities $\Pi_{\mathrm{id}}+\mathbb{C}\Pi_{\mathrm{nil}}$; centre zero; not semisimple. -->
 
-<a href="articles_maths/the-subspaces-of-c2.html">The Subspaces of $\mathbb{C}^2$</a>
-<!-- the complex lines and hyperplanes, the flag $0\subset L\subset\mathbb{C}^2$ and the lattice of subspaces; the dual; the real subspaces; the $J$-invariant and the totally real subspaces; the two isotropic lines of $B$; the Lagrangian lines of $\omega$ and the Lagrangian planes of the Kähler form; and the Grassmannians $\mathbb{CP}^1$, $\mathrm{Gr}_2(\mathbb{R}^4)$ and $\Lambda_2$. -->
+<a href="articles_maths/the-peirce-carrier-as-an-algebra.html">The Peirce Carrier as an Algebra</a>
+<!-- the Peirce carrier $C(\Pi_{\mathrm{id}})=A\Pi_{\mathrm{id}}=\Pi_{\mathrm{id}}A\Pi_{\mathrm{id}}\oplus\Pi'_{\mathrm{id}}A\Pi_{\mathrm{id}}$; the companion corner; the identification with $\mathbb{C}\Pi_{\mathrm{id}}\oplus\mathbb{C}\Pi_{\mathrm{nil}}$; the biquaternion realization and the spinor reading. -->
 
-#### Linear Maps and the Endomorphism Algebra
+#### The Ideals, the Classes and the Matrix Model
 
-<a href="articles_maths/the-endomorphisms-of-c2.html">The Endomorphisms of $\mathbb{C}^2$</a>
-<!-- $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^2)\cong M_2(\mathbb{C})$, of dimensions $4$ over $\mathbb{C}$ and $8$ over $\mathbb{R}$; the basis $E_{ij}$ and the product rule; trace and determinant; $\mathrm{GL}_2(\mathbb{C})$ and $\mathrm{PGL}_2(\mathbb{C})$; the conjugate-linear maps and the real algebra $\operatorname{End}_{\mathbb{R}}$; the centraliser of $J$ and the double centraliser. -->
+<a href="articles_maths/the-ideals-and-the-nilradical-of-the-duo-complex-algebra.html">The Ideals and the Nilradical of the Duo-Complex Algebra</a>
+<!-- the left, right and two-sided ideals; the nilradical $\mathbb{C}\Pi_{\mathrm{nil}}$, the quotient $\mathcal{D}/\mathbb{C}\Pi_{\mathrm{nil}}\cong\mathbb{C}$, and the unique nonzero character. -->
 
-<a href="articles_maths/the-singular-value-decomposition-of-the-operators-on-c2.html">The Singular Value Decomposition of the Operators on $\mathbb{C}^2$</a>
-<!-- An operator on the duo-complex numbers is a complex-linear map $A:\mathbb{C}^2\to\mathbb{C}^2$. After the choice of the complex basis it is a $2\times2$ complex matrix, and the map is an isomorphism of algebras $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^2)\cong M_2(\mathbb{C})$. The question of this article is the following. *What is the shortest way to write an operator as a sum of rank-one operators, and what are the weights of the terms?* -->
+<a href="articles_maths/the-idempotents-the-nilpotents-and-the-zero-divisors-of-the-duo-complex-algebra.html">The Idempotents, the Nilpotents and the Zero Divisors of the Duo-Complex Algebra</a>
+<!-- the idempotents, the nilpotents and the square roots of an element; the left and right zero divisors and the annihilators. -->
 
-<a href="articles_maths/the-tensor-square-of-c2.html">The Tensor Square of $\mathbb{C}^2$</a>
-<!-- $\mathbb{C}^2\otimes_{\mathbb{C}}\mathbb{C}^2\cong\mathbb{C}^4$; the decomposition $\operatorname{sym}^2\oplus\Lambda^2$ of dimensions $3+1$; the isomorphism with $M_2(\mathbb{C})$ only after a choice of bilinear form; the twisted product; and the relation to $\operatorname{End}(\mathbb{C}^2)$ and to the biquaternion algebra $\mathbb{B}\cong M_2(\mathbb{C})$. -->
+<a href="articles_maths/the-unitisation-and-the-matrix-model-of-the-duo-complex-algebra.html">The Unitisation and the Matrix Model of the Duo-Complex Algebra</a>
+<!-- adjoining a unit gives $T_2(\mathbb{C})$; the lower- and upper-triangular forms; the matrix model with only the first column nonzero; the regular representation. -->
 
-<a href="articles_maths/the-three-forms-on-the-square-of-two-qubits.html">The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Factor Concurrence</a>
-<!-- the nine pairings of $\varepsilon$, $\omega$, $h$ on the two factors and their types; $\omega\otimes\omega$ symmetric because an alternating form flips sign twice; the invariant forms two diagonally and one under the local group; $\det c=\omega(\text{col}_1,\text{col}_2)$ and the table of four states with $C=2\lvert\det c\rvert$; why one form supplies both the singlet and the concurrence. -->
+<a href="articles_maths/the-representations-and-modules-of-the-duo-complex-algebra.html">The Representations and Modules of the Duo-Complex Algebra</a>
+<!-- a representation as an idempotent $P$ and a nilpotent $N$ with $PN=0$, $NP=N$, equivalently $V=U\oplus W$ and a map $U\to W$; the indecomposables; the two-component element representation. -->
 
-#### Matrix Representations
+<a href="articles_maths/the-operators-of-the-duo-complex-algebra.html">The Operators of the Duo-Complex Algebra</a>
+<!-- $L_Q$ and $R_Q$, with $R_Q=Q_{\mathrm{id}}\mathrm{Id}$ and $L_Q(R)=R_{\mathrm{id}}Q$; the matrices in the Peirce basis; the eigenvalues $Q_{\mathrm{id}},0$; the enveloping operator algebra. -->
 
-<a href="articles_maths/m2c-defining-representation.html">$M_2(\mathbb{C})$ Defining Representation</a>
-<!-- The model is shared and the subject is not. The algebra $M_2(\mathbb{C})$ is the algebra of complex-linear endomorphisms of $\mathbb{C}^2$, and this article is about $\mathbb{C}^2$ and not about the algebra. The article fixes the space, the three structures it carries and the four readings those structures produce: the bilinear cone, the Hermitian cone, the spinor of the Lorentz group and the state space of the two-level carrier. -->
+#### Worked Examples and Forms
 
-<a href="articles_maths/m2c-defining-representation-products-forms-norms.html">$M_2(\mathbb{C})$ Defining Representation : Products, Forms and Norms</a>
-<!-- The subject. Every quantity of the pair that involves two objects, and every one of them is a matrix of size two: the three pairings of two columns, the two pairings of two operators, the determinant as a quadratic form and the four norms of an operator. *$M_2(\mathbb{C})$ Defining Representation* writes the carrier, its basis and the five bases of the operator space; this article writes the pair; the third article, *$M_2(\mathbb{C})$ Defining Representation : Operators*, writes the two-sided family. -->
-<a href="articles_maths/m2c-defining-representation-operators.html">$M_2(\mathbb{C})$ Defining Representation : Operators</a>
-<!-- The carrier is a module and not an algebra, and the whole article turns on that difference. In the algebra categories a two-sided operator is a map $X\mapsto QXP$, with both slots elements of the algebra. Here there is no product of two elements of the carrier: $V=\mathbb{C}^{2}$ is a module, a sum of two columns is not a column of a product, and the second slot must be a covector. The two-sided operator is therefore -->
+<a href="articles_maths/worked-examples-in-the-duo-complex-algebra.html">Worked Examples in the Duo-Complex Algebra</a>
+<!-- explicit products, powers, idempotents, nilpotents, ideals and annihilators in coordinates. -->
+
+<a href="articles_maths/the-associative-bilinear-forms-and-the-dual-of-the-duo-complex-algebra.html">The Associative Bilinear Forms and the Dual of the Duo-Complex Algebra</a>
+<!-- the associative forms $\langle Q_1Q_2,Q_3\rangle=\langle Q_1,Q_2Q_3\rangle$, of dimension $2$; the dual and the transpose of the multiplications. -->
 
 ### Topology
 
-<a href="articles_maths/the-topology-of-c2.html">The Topology of $\mathbb{C}^2$</a>
-<!-- $\mathbb{C}^2$ as $\mathbb{R}^4$; contractibility; the norm as a proper map; the unit ball and the unit sphere $S^3$; the complement of the origin and its homotopy equivalence with $S^3$; and the group $\mathrm{GL}_2(\mathbb{C})$ and its homotopy type. -->
-
-<a href="articles_maths/the-compactifications-of-c2.html">The Compactifications of $\mathbb{C}^2$</a>
-<!-- the one-point compactification $S^4$ and the projective compactification $\mathbb{CP}^2=\mathbb{C}^2\cup\mathbb{CP}^1$; the cell decomposition, the homology and the Euler characteristic; the line at infinity; and why the two compactifications are not homeomorphic. -->
-
-<a href="articles_maths/the-unit-sphere-and-the-hopf-fibration.html">The Unit Sphere and the Hopf Fibration</a>
-<!-- $S^3\subset\mathbb{C}^2$; the Hopf map $S^3\to\mathbb{CP}^1=S^2$; the fibre $S^1$ and the bundle; $\pi_3(S^2)=\mathbb{Z}$; the linking of two fibres; and $S^3\cong\mathrm{SU}(2)$. -->
+<a href="articles_maths/duo-complex-topology.html">Duo-Complex Topology</a>
+<!-- the Euclidean topology inherited from $\mathbb{C}^2$; continuity of the multiplication; the nilradical line, the open stratum $Q_{\mathrm{id}}\neq0$ and the right-identity line with their closures. -->
 
 ### Analysis
 
-<a href="articles_maths/analysis-on-c2.html">Analysis on $\mathbb{C}^2$</a>
-<!-- the Cauchy–Riemann equations in two variables and the two operators $\partial/\partial\overline{Q}_{\blacktriangle}$ and $\partial/\partial\overline{Q}_{\blacktriangledown}$; the ring $\mathcal{O}(\mathbb{C}^2)$; the maximum principle and the identity theorem; the iterated Cauchy formula on the polydisc; the one-variable facts that fail; and the link to *Several Complex Variables*. -->
+<a href="articles_maths/duo-complex-analysis.html">Duo-Complex Analysis</a>
+<!-- functions of $Q$; since $Q^n=Q_{\mathrm{id}}^{n-1}Q$, a function with $f(0)=0$ acts as $f(Q)=(f(Q_{\mathrm{id}})/Q_{\mathrm{id}})Q$; the derivative and differential, integration and elementary functions. -->
 
-<a href="articles_maths/the-ball-and-the-bicylinder-in-c2.html">The Ball and the Bicylinder in $\mathbb{C}^2$</a>
-<!-- the ball $\mathbb{B}^2$ and the bicylinder $\Delta^2$ as the two model domains; their automorphism groups $\mathrm{PU}(2,1)$ and $(\mathrm{PSL}_2(\mathbb{R}))^2\rtimes S_2$, of real dimensions $8$ and $6$; the non-biholomorphism; the boundary geometry, strictly pseudoconvex against the Levi-flat edge $T^2$; the failure of the Riemann mapping theorem; and the Reinhardt domains. -->
-
-<a href="articles_maths/the-dbar-problem-and-the-bochner-martinelli-integral-on-c2.html">The $\bar\partial$-Problem and the Bochner–Martinelli Integral on $\mathbb{C}^2$</a>
-<!-- the $(p,q)$-forms and the Dolbeault complex; the $\bar\partial$-Poincaré lemma on the polydisc; the Bochner–Martinelli kernel and the jump formula; and the Hartogs extension theorem as an application. -->
-
-<a href="articles_maths/harmonic-analysis-on-c2.html">Harmonic Analysis on $\mathbb{C}^2$</a>
-<!-- $\mathbb{C}^2\cong\mathbb{R}^4$ as a locally compact abelian group; the Fourier transform and convolution; the Paley–Wiener theorem; the Radon transform; the spherical harmonics; and the Laplacian. -->
+<a href="articles_maths/duo-complex-exponential-and-lie-group-structure.html">Duo-Complex Exponential and Lie Group Structure</a>
+<!-- the exponential in the unitisation $T_2(\mathbb{C})$; the group of invertibles of $T_2(\mathbb{C})$ and its Lie algebra; the nilpotent exponential. -->
 
 ### Geometry
 
-<a href="articles_maths/the-flat-kahler-structure-of-c2.html">The Flat Kähler Structure of $\mathbb{C}^2$</a>
-<!-- $J$, the Hermitian metric and the Kähler form $\Omega=\frac{i}{2}(dQ_{\blacktriangle}\wedge d\overline{Q}_{\blacktriangle}+dQ_{\blacktriangledown}\wedge d\overline{Q}_{\blacktriangledown})$; zero curvature; the holomorphic isometries $\mathbb{C}^2\rtimes \mathrm{U}(2)$, the translations and the unitary group, and not $\mathrm{U}(2)$ alone; and the relation among $H$, $B$ and $\omega$. -->
+<a href="articles_maths/duo-complex-automorphisms-and-derivations.html">Duo-Complex Automorphisms and Derivations</a>
+<!-- $\Pi_{\mathrm{id}}\mapsto\Pi_{\mathrm{id}}+\lambda\Pi_{\mathrm{nil}}$, $\Pi_{\mathrm{nil}}\mapsto d\Pi_{\mathrm{nil}}$ with $(\mathbb{C},+)\rtimes\mathbb{C}^{\times}$; the orbits, the strata by $Q_{\mathrm{id}}$ and the shears; the inner derivations $\delta(\Pi_{\mathrm{id}})=b\Pi_{\mathrm{nil}}$, $\delta(\Pi_{\mathrm{nil}})=d\Pi_{\mathrm{nil}}$. -->
 
-<a href="articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c2.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^2$</a>
-<!-- $B(Q)=0$ as the union of the two complex lines $Q_{\blacktriangle}=\pm iQ_{\blacktriangledown}$; the real picture of the cone; its image in $\mathbb{CP}^1$, two points; and the comparison with the null quadric of the split-complex numbers. -->
+#### Fractal Geometry
 
-<a href="articles_maths/the-classical-groups-of-c2.html">The Classical Groups of $\mathbb{C}^2$</a>
-<!-- $\mathrm{GL}_2(\mathbb{C})$, $\mathrm{SL}_2(\mathbb{C})$, $\mathrm{U}(2)$, $\mathrm{SU}(2)$, $\mathrm{O}(2,\mathbb{C})$ and $\mathrm{Sp}(2,\mathbb{C})$; the forms that define them; the inclusions and the intersections, in particular $\mathrm{Sp}(2,\mathbb{C})\cap\mathrm{U}(2)=\mathrm{SU}(2)$; and their actions on $S^3$ (the unitary groups) and $\mathbb{CP}^1$ (all of them). -->
-
-<a href="articles_maths/the-affine-and-polynomial-automorphisms-of-c2.html">The Affine and Polynomial Automorphisms of $\mathbb{C}^2$</a>
-<!-- the affine group $\mathbb{C}^2\rtimes\mathrm{GL}_2(\mathbb{C})$ as the affine subgroup of the biholomorphisms and not the whole group; the polynomial automorphisms and their Jacobian; the tame ones and the Jung–van der Kulk theorem that every polynomial automorphism of $\mathbb{C}^2$ is tame; the Nagata automorphism of $\mathbb{C}^3$ as the first wild one; and the Jacobian conjecture. -->
-
-### Fractal Geometry
-
-<a href="articles_maths/the-henon-maps.html">The Hénon Maps</a>
-<!-- the family $(Q_{\blacktriangle},Q_{\blacktriangledown})\mapsto(Q_{\blacktriangle}^2+c-aQ_{\blacktriangledown},Q_{\blacktriangle})$; the Jacobian $a$ and the resulting contraction; the horseshoe for large $\lvert a\rvert$; the degree growth; the connectedness locus; and the Julia sets; the $\mathbb{C}^2$ analogue of the quadratic family. -->
+<a href="articles_maths/the-duo-complex-quadratic-family-and-its-filled-julia-sets.html">The Duo-Complex Quadratic Family and Its Filled Julia Sets</a>
+<!-- $f_C(Q)=Q^2+C$ in coordinates: $Q_{\mathrm{id}}\mapsto Q_{\mathrm{id}}^2+C_{\mathrm{id}}$ and $Q_{\mathrm{nil}}\mapsto Q_{\mathrm{id}}Q_{\mathrm{nil}}+C_{\mathrm{nil}}$; the skew product over the classical quadratic map; the filled and Julia sets; infinitesimal dynamics of the nilpotent direction. -->
 
 ## Reduced Biquaternions
 

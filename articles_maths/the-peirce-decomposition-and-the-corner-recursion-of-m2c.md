@@ -44,7 +44,7 @@ $$
 
 **Proof.** $P_{k}XP_{l}\cdot P_{l}YP_{m}=P_{k}XP_{l}YP_{m}$ because $P_{l}^{2}=P_{l}$, and the product is zero when the intermediate projectors are orthogonal.
 
-**Corollary.** The four lines are the four corners of *The Peirce Basis and the Corners at $n=2$*, with $\upsilon_{+}$ a generator of $A_{+-}$ and $\upsilon_{-}$ a generator of $A_{-+}$.
+**Corollary.** The four lines are the four corners of *The Peirce Basis and the Corners at $n=2$*, with $\upsilon_{+}$ a generator of $A_{\mathrm{nil},+}$ and $\upsilon_{-}$ a generator of $A_{\mathrm{nil},-}$.
 
 **Proof.** The two constructions use the same projectors, and the generators are the elements of the mixed lines normalised so that their product is the idempotent.
 

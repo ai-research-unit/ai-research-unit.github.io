@@ -127,10 +127,10 @@ where $\mathbf 1$ is the $n_3\times1$ column of ones. The identity is the transf
 
 ## The Idempotent Reduction
 
-Write $A=A_{(1)}\Pi_++A_{(2)}\Pi_-$ and $B=B_{(1)}\Pi_++B_{(2)}\Pi_-$, with $\Pi_\pm=\frac12(1\pm i\vec u_{\mathrm r})$ and $\Pi_+\Pi_-=0$, $\Pi_\pm^2=\Pi_\pm$. Since the t-product is $\mathbb{B}_{\mathrm{red}}$-bilinear and the idempotents are orthogonal,
+Write $A=A_{(1)}\Pi_{\mathrm{id},+}+A_{(2)}\Pi_{\mathrm{id},-}$ and $B=B_{(1)}\Pi_{\mathrm{id},+}+B_{(2)}\Pi_{\mathrm{id},-}$, with $\Pi_{\mathrm{id},\pm}=\frac12(1\pm i\vec u_{\mathrm r})$ and $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$, $\Pi_{\mathrm{id},\pm}^{2}=\Pi_{\mathrm{id},\pm}$. Since the t-product is $\mathbb{B}_{\mathrm{red}}$-bilinear and the idempotents are orthogonal,
 
 $$
-A\ast B=(A_{(1)}\ast B_{(1)})\Pi_++(A_{(2)}\ast B_{(2)})\Pi_-,
+A\ast B=(A_{(1)}\ast B_{(1)})\Pi_{\mathrm{id},+}+(A_{(2)}\ast B_{(2)})\Pi_{\mathrm{id},-},
 $$
 
 where the two products on the right are the **complex** t-products, taken with the same block circulant or Fourier definition over $\mathbb{C}$. Conversely, a complex t-product is the case in which the second idempotent coordinate is zero. The map

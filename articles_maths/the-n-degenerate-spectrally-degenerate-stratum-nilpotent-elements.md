@@ -139,7 +139,7 @@ $$
 e\tilde Qe=0,\qquad e\tilde Qf=\tilde Q,\qquad f\tilde Qe=0,\qquad f\tilde Qf=0.
 $$
 
-So $\tilde Q$ lies wholly in the mixed corner $\mathbb{B}_{+-}$ of that pair. No Peirce decomposition relative to $\tilde Q$ can exist, since such a decomposition would place $\tilde Q$ in the diagonal corners $\mathbb{B}_{++}\oplus\mathbb{B}_{--}$.
+So $\tilde Q$ lies wholly in the mixed corner $\mathbb{B}_{\mathrm{nil},+}$ of that pair. No Peirce decomposition relative to $\tilde Q$ can exist, since such a decomposition would place $\tilde Q$ in the diagonal corners $\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{id},-}$.
 
 **Spectrum and minimal polynomial.** The spectrum is $\{0\}$ and the minimal polynomial is $X^2$, not $X$: the element is defective, a single Jordan block of size two with eigenvalue $0$.
 
@@ -160,7 +160,7 @@ f\tilde Qe=0,\qquad
 f\tilde Qf=0.
 $$
 
-The element lies wholly in the mixed corner $\mathbb{B}_{+-}$ of that pair; by the argument of §*The Elements* no Peirce decomposition relative to $\tilde Q$ can exist. In the corner coordinates fixed by $(e,\vec\Pi_{\mathrm{nil}})$ and $(f,\vec X)$, where $\vec X$ spans $f\mathbb{B}e$, the Peirce matrix is the single nilpotent block
+The element lies wholly in the mixed corner $\mathbb{B}_{\mathrm{nil},+}$ of that pair; by the argument of §*The Elements* no Peirce decomposition relative to $\tilde Q$ can exist. In the corner coordinates fixed by $(e,\vec\Pi_{\mathrm{nil}})$ and $(f,\vec X)$, where $\vec X$ spans $f\mathbb{B}e$, the Peirce matrix is the single nilpotent block
 
 $$
 \begin{pmatrix}0&1\\0&0\end{pmatrix}=J_2(0).

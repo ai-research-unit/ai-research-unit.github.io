@@ -15,7 +15,7 @@ $$
 the two middle ones being minimal, maximal and isomorphic to $\mathbb{R}$. The algebra is the direct product $\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\Pi_{+}\times\mathbb{R}\Pi_{-}\cong\mathbb{R}\times\mathbb{R}$, hence semisimple and not simple; it is Artinian and Noetherian, of length two, with zero Jacobson radical, zero nilradical and zero prime radical. For an idempotent $\Pi$ with complement $\Pi'=1-\Pi$ the Peirce decomposition is
 
 $$
-\mathbb{C}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl},++}\oplus\mathbb{C}_{\mathrm{spl},+-}\oplus\mathbb{C}_{\mathrm{spl},-+}\oplus\mathbb{C}_{\mathrm{spl},--},\qquad
+\mathbb{C}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl},\mathrm{id},+}\oplus\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}\oplus\mathbb{C}_{\mathrm{spl},\mathrm{nil},-}\oplus\mathbb{C}_{\mathrm{spl},\mathrm{id},-},\qquad
 \mathbb{C}_{\mathrm{spl},\sigma\tau}=\Pi_\sigma\mathbb{C}_{\mathrm{spl}}\Pi_\tau,
 $$
 
@@ -184,12 +184,12 @@ $$
 so the algebra splits into the four **Peirce spaces**
 
 $$
-\mathbb{C}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl},++}\oplus\mathbb{C}_{\mathrm{spl},+-}\oplus\mathbb{C}_{\mathrm{spl},-+}\oplus\mathbb{C}_{\mathrm{spl},--},
+\mathbb{C}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl},\mathrm{id},+}\oplus\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}\oplus\mathbb{C}_{\mathrm{spl},\mathrm{nil},-}\oplus\mathbb{C}_{\mathrm{spl},\mathrm{id},-},
 \qquad
 \mathbb{C}_{\mathrm{spl},\sigma\tau}=\Pi_\sigma\mathbb{C}_{\mathrm{spl}}\Pi_\tau,
 $$
 
-with $\Pi_+=\Pi$ and $\Pi_-=\Pi'$. This is the **Peirce decomposition** of $\mathbb{C}_{\mathrm{spl}}$ with respect to $\Pi$. It refines the two-term decomposition $\mathbb{C}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl}}\Pi\oplus\mathbb{C}_{\mathrm{spl}}\Pi'$: the summand $\mathbb{C}_{\mathrm{spl}}\Pi$ is $\mathbb{C}_{\mathrm{spl},++}\oplus\mathbb{C}_{\mathrm{spl},-+}$ and the summand $\mathbb{C}_{\mathrm{spl}}\Pi'$ is $\mathbb{C}_{\mathrm{spl},+-}\oplus\mathbb{C}_{\mathrm{spl},--}$.
+with $\Pi_+=\Pi$ and $\Pi_-=\Pi'$. This is the **Peirce decomposition** of $\mathbb{C}_{\mathrm{spl}}$ with respect to $\Pi$. It refines the two-term decomposition $\mathbb{C}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl}}\Pi\oplus\mathbb{C}_{\mathrm{spl}}\Pi'$: the summand $\mathbb{C}_{\mathrm{spl}}\Pi$ is $\mathbb{C}_{\mathrm{spl},\mathrm{id},+}\oplus\mathbb{C}_{\mathrm{spl},\mathrm{nil},-}$ and the summand $\mathbb{C}_{\mathrm{spl}}\Pi'$ is $\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}\oplus\mathbb{C}_{\mathrm{spl},\mathrm{id},-}$.
 
 **Proposition (the Peirce multiplication).** For $\sigma,\tau,\mu,\nu\in\{+,-\}$,
 
@@ -199,7 +199,7 @@ $$
 
 **Proof.** An element of $\mathbb{C}_{\mathrm{spl},\sigma\tau}$ is $\Pi_\sigma Q\Pi_\tau$ and an element of $\mathbb{C}_{\mathrm{spl},\mu\nu}$ is $\Pi_\mu B\Pi_\nu$. The product is $\Pi_\sigma Q\Pi_\tau\Pi_\mu B\Pi_\nu$; the middle factor is $\Pi_\tau\Pi_\mu=\delta_{\tau\mu}\Pi_\tau$, because the two idempotents are orthogonal and complete. The result is $\delta_{\tau\mu}\Pi_\sigma(Q\Pi_\tau B)\Pi_\nu\in\delta_{\tau\mu}\mathbb{C}_{\mathrm{spl},\sigma\nu}$.
 
-**Corollary (the two-term decomposition).** The subspaces $\mathbb{C}_{\mathrm{spl}}\Pi=\mathbb{C}_{\mathrm{spl},++}\oplus\mathbb{C}_{\mathrm{spl},-+}$ and $\mathbb{C}_{\mathrm{spl}}\Pi'=\mathbb{C}_{\mathrm{spl},+-}\oplus\mathbb{C}_{\mathrm{spl},--}$ are ideals, and $\mathbb{C}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl}}\Pi\oplus\mathbb{C}_{\mathrm{spl}}\Pi'$ is a direct product decomposition; in the commutative algebra $\mathbb{C}_{\mathrm{spl}}$ every idempotent is central, so the two ideals are two-sided.
+**Corollary (the two-term decomposition).** The subspaces $\mathbb{C}_{\mathrm{spl}}\Pi=\mathbb{C}_{\mathrm{spl},\mathrm{id},+}\oplus\mathbb{C}_{\mathrm{spl},\mathrm{nil},-}$ and $\mathbb{C}_{\mathrm{spl}}\Pi'=\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}\oplus\mathbb{C}_{\mathrm{spl},\mathrm{id},-}$ are ideals, and $\mathbb{C}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl}}\Pi\oplus\mathbb{C}_{\mathrm{spl}}\Pi'$ is a direct product decomposition; in the commutative algebra $\mathbb{C}_{\mathrm{spl}}$ every idempotent is central, so the two ideals are two-sided.
 
 ### A Complete Orthogonal Family
 
@@ -229,17 +229,17 @@ $$
 The two **off-diagonal** Peirce spaces vanish, because $\Pi_+\Pi_-=0$ annihilates every product alternating between the two idempotents, and the decomposition collapses to
 
 $$
-\mathbb{C}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl},++}\oplus\mathbb{C}_{\mathrm{spl},--}=\mathbb{R}\Pi_+\oplus\mathbb{R}\Pi_-,
+\mathbb{C}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl},\mathrm{id},+}\oplus\mathbb{C}_{\mathrm{spl},\mathrm{id},-}=\mathbb{R}\Pi_+\oplus\mathbb{R}\Pi_-,
 $$
 
 of total dimension $1+1+0+0=2$. The four spaces are collected in the table.
 
 | Corner | Definition | Basis | Dimension over $\mathbb{R}$ | Matrix unit |
 |---|---|---|---|---|
-| $\mathbb{C}_{\mathrm{spl},++}$ | $\Pi_+\mathbb{C}_{\mathrm{spl}}\Pi_+$ | $\Pi_+$ | $1$ | $E_{11}$ |
-| $\mathbb{C}_{\mathrm{spl},+-}$ | $\Pi_+\mathbb{C}_{\mathrm{spl}}\Pi_-$ | none | $0$ | $0$ |
-| $\mathbb{C}_{\mathrm{spl},-+}$ | $\Pi_-\mathbb{C}_{\mathrm{spl}}\Pi_+$ | none | $0$ | $0$ |
-| $\mathbb{C}_{\mathrm{spl},--}$ | $\Pi_-\mathbb{C}_{\mathrm{spl}}\Pi_-$ | $\Pi_-$ | $1$ | $E_{22}$ |
+| $\mathbb{C}_{\mathrm{spl},\mathrm{id},+}$ | $\Pi_+\mathbb{C}_{\mathrm{spl}}\Pi_+$ | $\Pi_+$ | $1$ | $E_{11}$ |
+| $\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}$ | $\Pi_+\mathbb{C}_{\mathrm{spl}}\Pi_-$ | none | $0$ | $0$ |
+| $\mathbb{C}_{\mathrm{spl},\mathrm{nil},-}$ | $\Pi_-\mathbb{C}_{\mathrm{spl}}\Pi_+$ | none | $0$ | $0$ |
+| $\mathbb{C}_{\mathrm{spl},\mathrm{id},-}$ | $\Pi_-\mathbb{C}_{\mathrm{spl}}\Pi_-$ | $\Pi_-$ | $1$ | $E_{22}$ |
 
 With respect to the idempotent $0$ or $1$ the Peirce decomposition is trivial: for $\Pi=1$ the only nonzero component is the whole algebra, and for $\Pi=0$ it is the zero ideal.
 
@@ -250,7 +250,7 @@ With respect to the idempotent $0$ or $1$ the Peirce decomposition is trivial: f
 The idempotent $\Pi'=1-\Pi$ gives the same decomposition with the two signs exchanged:
 
 $$
-\Pi'\mathbb{C}_{\mathrm{spl}}\Pi'=\mathbb{C}_{\mathrm{spl},--},\quad \Pi'\mathbb{C}_{\mathrm{spl}}\Pi=\mathbb{C}_{\mathrm{spl},-+},\quad \Pi\mathbb{C}_{\mathrm{spl}}\Pi'=\mathbb{C}_{\mathrm{spl},+-},\quad \Pi\mathbb{C}_{\mathrm{spl}}\Pi=\mathbb{C}_{\mathrm{spl},++}.
+\Pi'\mathbb{C}_{\mathrm{spl}}\Pi'=\mathbb{C}_{\mathrm{spl},\mathrm{id},-},\quad \Pi'\mathbb{C}_{\mathrm{spl}}\Pi=\mathbb{C}_{\mathrm{spl},\mathrm{nil},-},\quad \Pi\mathbb{C}_{\mathrm{spl}}\Pi'=\mathbb{C}_{\mathrm{spl},\mathrm{nil},+},\quad \Pi\mathbb{C}_{\mathrm{spl}}\Pi=\mathbb{C}_{\mathrm{spl},\mathrm{id},+}.
 $$
 
 The two ordered readings differ by the swap $+\leftrightarrow-$. For the standard pair the two readings are the same up to the exchange of $\Pi_+$ and $\Pi_-$.
@@ -261,14 +261,14 @@ The two ordered readings differ by the swap $+\leftrightarrow-$. For the standar
 
 The entry in row $S$ and column $T$ is the space containing the products of an element of $S$ with an element of $T$:
 
-| $\cdot$ | $\mathbb{C}_{\mathrm{spl},++}$ | $\mathbb{C}_{\mathrm{spl},+-}$ | $\mathbb{C}_{\mathrm{spl},-+}$ | $\mathbb{C}_{\mathrm{spl},--}$ |
+| $\cdot$ | $\mathbb{C}_{\mathrm{spl},\mathrm{id},+}$ | $\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}$ | $\mathbb{C}_{\mathrm{spl},\mathrm{nil},-}$ | $\mathbb{C}_{\mathrm{spl},\mathrm{id},-}$ |
 |---|---|---|---|---|
-| $\mathbb{C}_{\mathrm{spl},++}$ | $\mathbb{C}_{\mathrm{spl},++}$ | $0$ | $0$ | $0$ |
-| $\mathbb{C}_{\mathrm{spl},+-}$ | $0$ | $0$ | $0$ | $0$ |
-| $\mathbb{C}_{\mathrm{spl},-+}$ | $0$ | $0$ | $0$ | $0$ |
-| $\mathbb{C}_{\mathrm{spl},--}$ | $0$ | $0$ | $0$ | $\mathbb{C}_{\mathrm{spl},--}$ |
+| $\mathbb{C}_{\mathrm{spl},\mathrm{id},+}$ | $\mathbb{C}_{\mathrm{spl},\mathrm{id},+}$ | $0$ | $0$ | $0$ |
+| $\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}$ | $0$ | $0$ | $0$ | $0$ |
+| $\mathbb{C}_{\mathrm{spl},\mathrm{nil},-}$ | $0$ | $0$ | $0$ | $0$ |
+| $\mathbb{C}_{\mathrm{spl},\mathrm{id},-}$ | $0$ | $0$ | $0$ | $\mathbb{C}_{\mathrm{spl},\mathrm{id},-}$ |
 
-For the standard pair only the two diagonal entries survive: $\mathbb{C}_{\mathrm{spl},++}\mathbb{C}_{\mathrm{spl},++}\subseteq\mathbb{C}_{\mathrm{spl},++}$ and $\mathbb{C}_{\mathrm{spl},--}\mathbb{C}_{\mathrm{spl},--}\subseteq\mathbb{C}_{\mathrm{spl},--}$, all other products zero. The table is the specialisation of the rule $\delta_{\tau\mu}$ to the vanishing off-diagonal spaces.
+For the standard pair only the two diagonal entries survive: $\mathbb{C}_{\mathrm{spl},\mathrm{id},+}\mathbb{C}_{\mathrm{spl},\mathrm{id},+}\subseteq\mathbb{C}_{\mathrm{spl},\mathrm{id},+}$ and $\mathbb{C}_{\mathrm{spl},\mathrm{id},-}\mathbb{C}_{\mathrm{spl},\mathrm{id},-}\subseteq\mathbb{C}_{\mathrm{spl},\mathrm{id},-}$, all other products zero. The table is the specialisation of the rule $\delta_{\tau\mu}$ to the vanishing off-diagonal spaces.
 
 ### The Peirce Coordinates
 
@@ -277,13 +277,13 @@ For the standard pair only the two diagonal entries survive: $\mathbb{C}_{\mathr
 Every element has the unique Peirce decomposition
 
 $$
-Q=Q_{++}+Q_{+-}+Q_{-+}+Q_{--},\qquad Q_{\sigma\tau}=\Pi_\sigma Q\Pi_\tau.
+Q=Q_{\mathrm{id},+}+Q_{\mathrm{nil},+}+Q_{\mathrm{nil},-}+Q_{\mathrm{id},-},\qquad Q_{\sigma\tau}=\Pi_\sigma Q\Pi_\tau.
 $$
 
 The four coordinates are the projections onto the four spaces, and they satisfy the multiplication rule of the Peirce table. For the standard pair,
 
 $$
-Q_{++}=Q_{+}\Pi_{+},\qquad Q_{--}=Q_{-}\Pi_{-},\qquad Q_{+-}=Q_{-+}=0,
+Q_{\mathrm{id},+}=Q_{+}\Pi_{+},\qquad Q_{\mathrm{id},-}=Q_{-}\Pi_{-},\qquad Q_{\mathrm{nil},+}=Q_{\mathrm{nil},-}=0,
 $$
 
 so the Peirce coordinates are the idempotent coordinates, and the algebra is diagonal in the Peirce basis.
@@ -316,11 +316,11 @@ $$
 \overline{\Pi_{+}}=\Pi_{-},\qquad \overline{\Pi_{-}}=\Pi_{+},
 $$
 
-so it maps $\mathbb{C}_{\mathrm{spl},++}=\mathbb{R}\Pi_{+}$ to $\mathbb{C}_{\mathrm{spl},--}=\mathbb{R}\Pi_{-}$ and back, and it maps the off-diagonal spaces to themselves. The action is collected in the table.
+so it maps $\mathbb{C}_{\mathrm{spl},\mathrm{id},+}=\mathbb{R}\Pi_{+}$ to $\mathbb{C}_{\mathrm{spl},\mathrm{id},-}=\mathbb{R}\Pi_{-}$ and back, and it maps the off-diagonal spaces to themselves. The action is collected in the table.
 
-| Involution | $\Pi_{+}$ | $\Pi_{-}$ | $\mathbb{C}_{\mathrm{spl},++}$ | $\mathbb{C}_{\mathrm{spl},--}$ | $\mathbb{C}_{\mathrm{spl},+-}$ | $\mathbb{C}_{\mathrm{spl},-+}$ |
+| Involution | $\Pi_{+}$ | $\Pi_{-}$ | $\mathbb{C}_{\mathrm{spl},\mathrm{id},+}$ | $\mathbb{C}_{\mathrm{spl},\mathrm{id},-}$ | $\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}$ | $\mathbb{C}_{\mathrm{spl},\mathrm{nil},-}$ |
 |---|---|---|---|---|---|---|
-| bar $\bar{\cdot}$ | $\Pi_{-}$ | $\Pi_{+}$ | $\mathbb{C}_{\mathrm{spl},--}$ | $\mathbb{C}_{\mathrm{spl},++}$ | $0$ | $0$ |
+| bar $\bar{\cdot}$ | $\Pi_{-}$ | $\Pi_{+}$ | $\mathbb{C}_{\mathrm{spl},\mathrm{id},-}$ | $\mathbb{C}_{\mathrm{spl},\mathrm{id},+}$ | $0$ | $0$ |
 
 The fixed subspace of the conjugation is the real line $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$, and the anti-fixed subspace is the split imaginary line $j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$; the conjugation does not preserve the ordered Peirce decomposition, it swaps its two components.
 
@@ -341,7 +341,7 @@ $$
 which is diagonal in the idempotent basis with eigenvalues $Q_{+}$ and $Q_{-}$, the scalar coefficients of the Peirce coordinates (*Comparison of Element Representations and Matrix Models*). The Peirce components are the two eigenspaces:
 
 $$
-\mathbb{C}_{\mathrm{spl},++}=\mathbb{R}\Pi_{+},\qquad \mathbb{C}_{\mathrm{spl},--}=\mathbb{R}\Pi_{-}.
+\mathbb{C}_{\mathrm{spl},\mathrm{id},+}=\mathbb{R}\Pi_{+},\qquad \mathbb{C}_{\mathrm{spl},\mathrm{id},-}=\mathbb{R}\Pi_{-}.
 $$
 
 The projectors are
@@ -486,9 +486,9 @@ With respect to an idempotent $\Pi$ and its complement $\Pi'=1-\Pi$, the Peirce 
 | $I$, $(Q)=Q\mathbb{C}_{\mathrm{spl}}$ | Ideal, principal ideal |
 | $\mathrm{Id}(\mathbb{C}_{\mathrm{spl}})$ | Lattice of ideals, Boolean of four elements |
 | $\mathbb{R}\Pi_{+},\mathbb{R}\Pi_{-}$ | The two minimal and maximal proper ideals |
-| $\mathbb{C}_{\mathrm{spl},++}=\Pi_{+}\mathbb{C}_{\mathrm{spl}}\Pi_{+}$ | Peirce space, $=\mathbb{R}\Pi_{+}$ |
-| $\mathbb{C}_{\mathrm{spl},--}=\Pi_{-}\mathbb{C}_{\mathrm{spl}}\Pi_{-}$ | Peirce space, $=\mathbb{R}\Pi_{-}$ |
-| $\mathbb{C}_{\mathrm{spl},+-},\mathbb{C}_{\mathrm{spl},-+}$ | Off-diagonal Peirce spaces, both $0$ |
+| $\mathbb{C}_{\mathrm{spl},\mathrm{id},+}=\Pi_{+}\mathbb{C}_{\mathrm{spl}}\Pi_{+}$ | Peirce space, $=\mathbb{R}\Pi_{+}$ |
+| $\mathbb{C}_{\mathrm{spl},\mathrm{id},-}=\Pi_{-}\mathbb{C}_{\mathrm{spl}}\Pi_{-}$ | Peirce space, $=\mathbb{R}\Pi_{-}$ |
+| $\mathbb{C}_{\mathrm{spl},\mathrm{nil},+},\mathbb{C}_{\mathrm{spl},\mathrm{nil},-}$ | Off-diagonal Peirce spaces, both $0$ |
 | $\Pi'=1-\Pi$ | Complement of an idempotent |
 | $\operatorname{rad}(\mathbb{C}_{\mathrm{spl}})$ | Jacobson radical, $=0$; nilradical and prime radical vanish |
 | ${\mathbb{C}_{\mathrm{spl}}}^{\bar\cdot}=\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ | Fixed algebra of the conjugation |

@@ -291,7 +291,7 @@ $$
 
 because $x^{2}\in\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}=0$. So the two off-diagonal corners hold nilpotents and only nilpotents.
 
-The pair is forced. Choose a non-zero $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{-+}$. Left multiplication by it is a non-zero linear map from the line $\mathbb{B}_{+-}$ to the line $\mathbb{C}\tilde\Pi_{\mathrm{id},-}$, hence an isomorphism, so there is a unique $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{+-}$ with $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}$. The other product is then forced to be $\tilde\Pi_{\mathrm{id},+}$: it lies in the line $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, say $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\alpha\tilde\Pi_{\mathrm{id},+}$, and $\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},-}(\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-})=\alpha\vec\Pi_{\mathrm{nil},-}$ forces $\alpha=1$. Hence
+The pair is forced. Choose a non-zero $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},-}$. Left multiplication by it is a non-zero linear map from the line $\mathbb{B}_{\mathrm{nil},+}$ to the line $\mathbb{C}\tilde\Pi_{\mathrm{id},-}$, hence an isomorphism, so there is a unique $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},+}$ with $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}$. The other product is then forced to be $\tilde\Pi_{\mathrm{id},+}$: it lies in the line $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, say $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\alpha\tilde\Pi_{\mathrm{id},+}$, and $\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},-}(\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-})=\alpha\vec\Pi_{\mathrm{nil},-}$ forces $\alpha=1$. Hence
 
 $$
 \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-},\qquad
@@ -306,7 +306,7 @@ S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplu
 S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}.
 $$
 
-So the index of a nilpotent is fixed by the *left* ideal it generates and not by the corner it sits in: $\vec\Pi_{\mathrm{nil},-}$ sits in $\mathbb{B}_{-+}$ and generates $S_+$ together with $\tilde\Pi_{\mathrm{id},+}$. That is the single most easily misread point in the construction, and it is the reason §*The Two Spinor Spaces* states the left and right actions separately.
+So the index of a nilpotent is fixed by the *left* ideal it generates and not by the corner it sits in: $\vec\Pi_{\mathrm{nil},-}$ sits in $\mathbb{B}_{\mathrm{nil},-}$ and generates $S_+$ together with $\tilde\Pi_{\mathrm{id},+}$. That is the single most easily misread point in the construction, and it is the reason §*The Two Spinor Spaces* states the left and right actions separately.
 
 Over a hundred elements the corner identities held to $2\times10^{-15}$, with the pair built from a random transverse vector and normalised as in the next subsection.
 
@@ -384,7 +384,7 @@ The eigenbasis data are attached to $\tilde Q$ and are not canonical.
 | object | depends on $\tilde Q$? |
 | --- | --- |
 | the root $\vec{Ζ}$ and the idempotents $\tilde\Pi_{\mathrm{id},\pm}$ | yes |
-| the corner lines $\mathbb{B}_{+-},\mathbb{B}_{-+}$ as subspaces | yes |
+| the corner lines $\mathbb{B}_{\mathrm{nil},+},\mathbb{B}_{\mathrm{nil},-}$ as subspaces | yes |
 | the ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | yes |
 | the pair $(\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+})$ | yes, through the root; the residual scale is the normalisation |
 | the diagonal values $(\eta_{+},\eta_{-})$ | yes |

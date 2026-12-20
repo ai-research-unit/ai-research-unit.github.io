@@ -32,9 +32,9 @@ a commutative two-dimensional subalgebra of $\operatorname{End}_{\mathbb{C}}(\ma
 
 *Proof.* The ranks are the dimensions of the two bases of *Reduced Biquaternions as a Vector Space over $\mathbb{R}$ and $\mathbb{C}$*. The chain
 $$
-0\subset\mathbb{C}\Pi_+\subset\mathbb{B}_{\mathrm{red}}
+0\subset\mathbb{C}\Pi_{\mathrm{id},+}\subset\mathbb{B}_{\mathrm{red}}
 $$
-is a composition series: the submodule $\mathbb{C}\Pi_+$ carries the character $\lambda_+$, and the quotient is isomorphic to $\mathbb{C}\Pi_-$ carrying $\lambda_-$, both simple by §*The Simple Modules and Complete Reducibility*.
+is a composition series: the submodule $\mathbb{C}\Pi_{\mathrm{id},+}$ carries the character $\lambda_+$, and the quotient is isomorphic to $\mathbb{C}\Pi_{\mathrm{id},-}$ carrying $\lambda_-$, both simple by §*The Simple Modules and Complete Reducibility*.
 
 **Corollary (the module category).** Every module is a direct sum of copies of the two simple modules; the category of modules is the product of two copies of the category of complex vector spaces, and a module is described by the pair of multiplicities $(m,n)$ of $\lambda_+$ and $\lambda_-$. The regular module is $(1,1)$.
 
@@ -44,15 +44,15 @@ is a composition series: the submodule $\mathbb{C}\Pi_+$ carries the character $
 
 **The algebra has exactly two simple modules, both of complex dimension one; every module is a direct sum of copies of them, and the regular representation is their sum with multiplicity one.**
 
-**Definition (the two characters).** For $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ set
+**Definition (the two characters).** For $\breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$ set
 $$
-\lambda_+(\breve Q)=Q_{+},\qquad \lambda_-(\breve Q)=Q_{-}.
+\lambda_+(\breve Q)=Q_{\mathrm{id},+},\qquad \lambda_-(\breve Q)=Q_{\mathrm{id},-}.
 $$
 Each is a $\mathbb{C}$-algebra homomorphism into the one-dimensional algebra $\mathbb{C}$, $\lambda_{i}(\breve Q_{1}\breve Q_{2})=\lambda_{i}(\breve Q_{1})\lambda_{i}(\breve Q_{2})$ and $\lambda_{i}(1)=1$, because the idempotent coordinates multiply componentwise.
 
 **Theorem (the simple modules).** Up to isomorphism the algebra has exactly two simple modules, the one-dimensional complex lines read through $\lambda_+$ and through $\lambda_-$; no simple module has dimension greater than one.
 
-*Proof.* Let $V$ be a module and $\Pi_+,\Pi_-$ the two idempotents, $\Pi_++\Pi_-=1$ and $\Pi_+\Pi_-=0$. For $V$ simple, each of $\Pi_+$ and $\Pi_-$ acts as an idempotent operator, and each image $\Pi_+V$, $\Pi_-V$ is a submodule, so each is $0$ or $V$. Both zero is impossible, since $\operatorname{id}_{V}=(\Pi_++\Pi_-)$ would act as $0$. So exactly one acts as the identity and the other as $0$, and $V$ is a module of the one-dimensional algebra $\mathbb{C}$ through the surviving character; over the algebraically closed field $\mathbb{C}$ such a module is one-dimensional. The two choices of surviving character give $\lambda_+$ and $\lambda_-$, and the two are non-isomorphic because $\lambda_+(\Pi_+)=1\neq0=\lambda_-(\Pi_+)$.
+*Proof.* Let $V$ be a module and $\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$ the two idempotents, $\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}=1$ and $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$. For $V$ simple, each of $\Pi_{\mathrm{id},+}$ and $\Pi_{\mathrm{id},-}$ acts as an idempotent operator, and each image $\Pi_{\mathrm{id},+}V$, $\Pi_{\mathrm{id},-}V$ is a submodule, so each is $0$ or $V$. Both zero is impossible, since $\operatorname{id}_{V}=(\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-})$ would act as $0$. So exactly one acts as the identity and the other as $0$, and $V$ is a module of the one-dimensional algebra $\mathbb{C}$ through the surviving character; over the algebraically closed field $\mathbb{C}$ such a module is one-dimensional. The two choices of surviving character give $\lambda_+$ and $\lambda_-$, and the two are non-isomorphic because $\lambda_+(\Pi_{\mathrm{id},+})=1\neq0=\lambda_-(\Pi_{\mathrm{id},+})$.
 
 **Theorem (complete reducibility).** Every module is a direct sum of copies of $\lambda_+$ and $\lambda_-$; the regular representation is
 $$
@@ -60,11 +60,11 @@ $$
 $$
 each character with multiplicity one.
 
-*Proof.* The algebra is the product of the two fields $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$, hence semisimple, and a module over a product of fields splits as the direct sum of its two components, each a complex vector space, that is a direct sum of copies of the corresponding character. On $\mathbb{B}_{\mathrm{red}}$ itself the two lines $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$ are submodules carrying $\lambda_+$ and $\lambda_-$, and they span the two-dimensional space, so each multiplicity is one.
+*Proof.* The algebra is the product of the two fields $\mathbb{C}\Pi_{\mathrm{id},+}$ and $\mathbb{C}\Pi_{\mathrm{id},-}$, hence semisimple, and a module over a product of fields splits as the direct sum of its two components, each a complex vector space, that is a direct sum of copies of the corresponding character. On $\mathbb{B}_{\mathrm{red}}$ itself the two lines $\mathbb{C}\Pi_{\mathrm{id},+}$ and $\mathbb{C}\Pi_{\mathrm{id},-}$ are submodules carrying $\lambda_+$ and $\lambda_-$, and they span the two-dimensional space, so each multiplicity is one.
 
-**Corollary (the zero divisors carry the submodules).** The non-zero submodules of the regular module are the two idempotent lines $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$ and the whole space, and the two lines are exactly the minimal ideals of *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*; every element of one line annihilates every element of the other, which is the module statement that the two simple components are mutually annihilating.
+**Corollary (the zero divisors carry the submodules).** The non-zero submodules of the regular module are the two idempotent lines $\mathbb{C}\Pi_{\mathrm{id},+}$ and $\mathbb{C}\Pi_{\mathrm{id},-}$ and the whole space, and the two lines are exactly the minimal ideals of *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*; every element of one line annihilates every element of the other, which is the module statement that the two simple components are mutually annihilating.
 
-*Proof.* The submodules of a direct sum of two non-isomorphic simples are generated by subsets of the summands; here that gives only the four subspaces listed, and the annihilation is $\Pi_+\Pi_-=0$.
+*Proof.* The submodules of a direct sum of two non-isomorphic simples are generated by subsets of the summands; here that gives only the four subspaces listed, and the annihilation is $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$.
 
 ## Schur's Lemma and the Intertwiners
 
@@ -84,20 +84,20 @@ each character with multiplicity one.
 
 | representation | the element read as | article |
 |---|---|---|
-| idempotent coordinates | the pair $(Q_{+},Q_{-})$ of complex numbers, $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ | *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions* |
+| idempotent coordinates | the pair $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ of complex numbers, $\breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$ | *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions* |
 | four-vector | the real quadruple $(q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}})$ and the complex pair $(Q_{\mathrm{sc}},Q_{\mathrm{vect}})$ | *The Four-Vector Element Representation of the Reduced Biquaternions* |
 | matrix | the $2\times2$ matrix of $L_{\breve Q}$, complex or real | *Introduction to the $2\times2$ Matrix Element Representation of Reduced Biquaternions* |
 | other algebraic | the Clifford and quotient presentations, the block array | *Reduced Biquaternion Other Algebraic Element Representations* |
-| polar | the two polar complex forms of $Q_{+}$ and of $Q_{-}$ | *Modulus–Unit Polar Decomposition of Reduced Biquaternions* |
+| polar | the two polar complex forms of $Q_{\mathrm{id},+}$ and of $Q_{\mathrm{id},-}$ | *Modulus–Unit Polar Decomposition of Reduced Biquaternions* |
 | operator | the multiplication operator $L_{\breve Q}$ and its companions | *Operators on the Reduced Biquaternions* |
 
-**The idempotent coordinates are the universal representation.** Every other reading is the pair $(Q_{+},Q_{-})$ written in another alphabet: the four-vector splits each of $Q_{+}$ and $Q_{-}$ into two reals, the matrix puts them on the diagonal, the other algebraic representations formalise the isomorphism $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$, the polar writes each in polar form, and the operator representation is the regular representation of the same pair. A statement is written in the representation that makes it shortest, and the **two characters $\lambda_+,\lambda_-$ are the two coordinates of the universal one**.
+**The idempotent coordinates are the universal representation.** Every other reading is the pair $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ written in another alphabet: the four-vector splits each of $Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}$ into two reals, the matrix puts them on the diagonal, the other algebraic representations formalise the isomorphism $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$, the polar writes each in polar form, and the operator representation is the regular representation of the same pair. A statement is written in the representation that makes it shortest, and the **two characters $\lambda_+,\lambda_-$ are the two coordinates of the universal one**.
 
 ## The Representations of the Group of Invertibles
 
 **The invertibles are $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$, an abelian group all of whose irreducible complex representations are one-dimensional.**
 
-**Theorem.** $U=Q_{+}\Pi_++Q_{-}\Pi_-$ is invertible if and only if $\langle U\rangle_{\mathrm{ts}}=Q_{+}Q_{-}\neq0$, that is $Q_{+}\neq0$ and $Q_{-}\neq0$; the group of invertibles is
+**Theorem.** $U=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$ is invertible if and only if $\langle U\rangle_{\mathrm{ts}}=Q_{\mathrm{id},+}Q_{\mathrm{id},-}\neq0$, that is $Q_{\mathrm{id},+}\neq0$ and $Q_{\mathrm{id},-}\neq0$; the group of invertibles is
 $$
 \boxed{\;{\mathbb{B}_{\mathrm{red}}}^{\times}\cong\mathbb{C}^{\times}\times\mathbb{C}^{\times}\cong (S^{1}\times S^{1})\times(\mathbb{R}_{>0}\times\mathbb{R}_{>0})\;},
 $$
@@ -107,11 +107,11 @@ connected and abelian.
 
 **Corollary (the characters).** The irreducible complex representations of the group of invertibles are the one-dimensional characters
 $$
-\chi_{m,n}(U)=Q_{+}^{m}Q_{-}^{n},\qquad (m,n)\in\mathbb{Z}^{2},
+\chi_{m,n}(U)=Q_{\mathrm{id},+}^{m}Q_{\mathrm{id},-}^{n},\qquad (m,n)\in\mathbb{Z}^{2},
 $$
 extending the two characters of the algebra; the full group of continuous characters is the larger family
 $$
-U\mapsto Q_{+}^{m}|Q_{+}|^{it}Q_{-}^{n}|Q_{-}|^{is},\qquad (m,n)\in\mathbb{Z}^{2},\ (t,s)\in\mathbb{R}^{2},
+U\mapsto Q_{\mathrm{id},+}^{m}|Q_{\mathrm{id},+}|^{it}Q_{\mathrm{id},-}^{n}|Q_{\mathrm{id},-}|^{is},\qquad (m,n)\in\mathbb{Z}^{2},\ (t,s)\in\mathbb{R}^{2},
 $$
 with character group $\mathbb{Z}^{2}\times\mathbb{R}^{2}$. The group is **abelian**, so every irreducible representation is one-dimensional; there is no representation of dimension greater than one, against the non-abelian group of invertibles of the biquaternion algebra and its higher-dimensional representations.
 
@@ -139,7 +139,7 @@ The three algebras are the three ways of splitting a quaternionic algebra over $
 
 ## Summary
 
-The reduced biquaternion algebra is commutative, associative and unital, and it is the direct product of two copies of $\mathbb{C}$; its representation theory is therefore the simplest of the corpus. A representation is a module; the regular representation $\breve Q\mapsto L_{\breve Q}$ is faithful with image $\{L_{\breve Q}\}\cong\mathbb{B}_{\mathrm{red}}$; the simple modules are exactly the two characters $\lambda_+(Q_{+}\Pi_++Q_{-}\Pi_-)=Q_{+}$ and $\lambda_-(Q_{+}\Pi_++Q_{-}\Pi_-)=Q_{-}$, of complex dimension one, and every module is a direct sum of copies of them. The regular representation is $\lambda_+\oplus\lambda_-$, each with multiplicity one, its non-zero submodules are the two idempotent lines, and those two lines are the minimal ideals and the zero divisors. Schur's lemma gives $\operatorname{End}(\lambda_{i})=\mathbb{C}$ and no intertwiner between $\lambda_+$ and $\lambda_-$. The element is written in the six representations of the table, the idempotent coordinates being the universal one and the two characters its two coordinates. The group of invertibles is $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$, abelian and connected, with the one-dimensional characters $\chi_{m,n}$ and no higher-dimensional irreducible representation; the multiplication has zero divisors and is not a division algebra. As a module over itself the algebra has composition length two, with the same two simple factors in the readings over $\mathbb{C}$ of rank two and over $\mathbb{R}$ of rank four, and the comparison of the three algebras places it as the commutative member of the semisimple family, against the non-commutative split biquaternions $\mathbb{H}\oplus\mathbb{H}$ and the simple biquaternions $M_{2}(\mathbb{C})$.
+The reduced biquaternion algebra is commutative, associative and unital, and it is the direct product of two copies of $\mathbb{C}$; its representation theory is therefore the simplest of the corpus. A representation is a module; the regular representation $\breve Q\mapsto L_{\breve Q}$ is faithful with image $\{L_{\breve Q}\}\cong\mathbb{B}_{\mathrm{red}}$; the simple modules are exactly the two characters $\lambda_+(Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-})=Q_{\mathrm{id},+}$ and $\lambda_-(Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-})=Q_{\mathrm{id},-}$, of complex dimension one, and every module is a direct sum of copies of them. The regular representation is $\lambda_+\oplus\lambda_-$, each with multiplicity one, its non-zero submodules are the two idempotent lines, and those two lines are the minimal ideals and the zero divisors. Schur's lemma gives $\operatorname{End}(\lambda_{i})=\mathbb{C}$ and no intertwiner between $\lambda_+$ and $\lambda_-$. The element is written in the six representations of the table, the idempotent coordinates being the universal one and the two characters its two coordinates. The group of invertibles is $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$, abelian and connected, with the one-dimensional characters $\chi_{m,n}$ and no higher-dimensional irreducible representation; the multiplication has zero divisors and is not a division algebra. As a module over itself the algebra has composition length two, with the same two simple factors in the readings over $\mathbb{C}$ of rank two and over $\mathbb{R}$ of rank four, and the comparison of the three algebras places it as the commutative member of the semisimple family, against the non-commutative split biquaternions $\mathbb{H}\oplus\mathbb{H}$ and the simple biquaternions $M_{2}(\mathbb{C})$.
 
 ## Summary of Notation
 
@@ -147,10 +147,10 @@ The reduced biquaternion algebra is commutative, associative and unital, and it 
 |---|---|
 | $\rho$, $V$ | a representation and its module |
 | $L_{\breve Q}$, $\rho_{\mathrm{reg}}$ | left multiplication by $\breve Q$; the regular representation |
-| $\lambda_+,\lambda_-$ | the two characters, $\lambda_+(Q_{+}\Pi_++Q_{-}\Pi_-)=Q_{+}$, $\lambda_-=Q_{-}$ |
+| $\lambda_+,\lambda_-$ | the two characters, $\lambda_+(Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-})=Q_{\mathrm{id},+}$, $\lambda_-=Q_{\mathrm{id},-}$ |
 | $\operatorname{Hom}_{\mathbb{B}_{\mathrm{red}}}(V,W)$ | the intertwiners between two modules |
 | ${\mathbb{B}_{\mathrm{red}}}^{\times}$ | the group of invertibles, $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ |
-| $\chi_{m,n}(U)=Q_{+}^{m}Q_{-}^{n}$ | the holomorphic characters of the group of invertibles |
+| $\chi_{m,n}(U)=Q_{\mathrm{id},+}^{m}Q_{\mathrm{id},-}^{n}$ | the holomorphic characters of the group of invertibles |
 
 ## Further Reading
 

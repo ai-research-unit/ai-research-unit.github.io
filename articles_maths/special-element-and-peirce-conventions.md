@@ -74,9 +74,9 @@ The involution here is the star on the elements, as *The Conjugations* fixes it,
 
 **The subscript of an idempotent is numeric when it counts and a role label when it names, but for the two members of a complete sign pair.** A pair is $\tilde\Pi_{\mathrm{id},1}, \tilde\Pi_{\mathrm{id},2}$; a second pair occurring in the same statement takes the next numbers, $\tilde\Pi_{\mathrm{id},3}, \tilde\Pi_{\mathrm{id},4}$; and a family indexed by a direction is written with its argument, $\tilde\Pi_{\mathrm{id},\pm}(\tilde{Ζ})$. When a pair is **complete**, $\tilde\Pi_{\mathrm{id},+} + \tilde\Pi_{\mathrm{id},-} = e_t$, its two members may be written $\tilde\Pi_{\mathrm{id},+}$ and $\tilde\Pi_{\mathrm{id},-}$, the member attached to $+1$ taking the subscript $+$ and the member attached to $-1$ the subscript $-$. A pair that is not complete may be numbered, labelled or signed as the statement requires. A role label is written in upright roman, as for a unit element.
 
-The split-complex and reduced biquaternion layers write their complete pair with the signs throughout, $\Pi_{\mathrm{id},\pm}$. The Peirce indices of the reduced biquaternion layer are the same signs, $\mathbb{B}_{\sigma\tau}=\{\breve Q:\Pi_{\mathrm{id},\sigma} \breve Q\Pi_{\mathrm{id},\tau}=\breve Q\}$ with $\sigma,\tau\in\{+,-\}$, the two signs a pair read on the left and on the right, so that a corner such as $\mathbb{B}_{++}$ is never a coordinate and never a doubled label. The sign is the sign of the member and not a second kind.
+The split-complex and reduced biquaternion layers write their complete pair with the signs throughout, $\Pi_{\mathrm{id},\pm}$. The Peirce indices of the reduced biquaternion layer are the same signs, $\mathbb{B}_{\sigma\tau}=\{\breve Q:\Pi_{\mathrm{id},\sigma} \breve Q\Pi_{\mathrm{id},\tau}=\breve Q\}$ with $\sigma,\tau\in\{+,-\}$, the two signs a pair read on the left and on the right, so that a corner such as $\mathbb{B}_{\mathrm{id},+}$ is never a coordinate and never a doubled label. The sign is the sign of the member and not a second kind.
 
-The coordinates of the element in that pair are the **idempotent coordinates**, written with the sign of the member, $Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$ and $Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$, so that $\breve Q=Q_{+}\Pi_{\mathrm{id},+}+Q_{-}\Pi_{\mathrm{id},-}$; the sign marks a coordinate of the idempotent pair and the subscripts $\mathrm{sc}$ and $\mathrm{vect}$ a basis coordinate, so that a numbered element is read the same way, $Q_{1+}$ and $Q_{1-}$ for the idempotent coordinates of $\breve Q_{1}$ and $Q_{1\mathrm{sc}}$ and $Q_{1\mathrm{vect}}$ for its basis coordinates.
+The coordinates of the element in that pair are the **idempotent coordinates**, written with the kind $\mathrm{id}$ and the sign of the member, $Q_{\mathrm{id},+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$ and $Q_{\mathrm{id},-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$, so that $\breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$; the kind $\mathrm{id}$ and the sign mark a coordinate of the idempotent pair and the subscripts $\mathrm{sc}$ and $\mathrm{vect}$ a basis coordinate, so that a numbered element is read the same way, $Q_{1\mathrm{id},+}$ and $Q_{1\mathrm{id},-}$ for the idempotent coordinates of $\breve Q_{1}$ and $Q_{1\mathrm{sc}}$ and $Q_{1\mathrm{vect}}$ for its basis coordinates.
 
 A non-zero idempotent $\tilde\Pi_{\mathrm{id}}$ generates the **minimal left ideal** $\mathbb{B}\tilde\Pi_{\mathrm{id}}$; the standard pair, the classification of the idempotents, the polarisation identity, the Peirce decomposition, the matrix units and the projective geometry of the pure states are those of *Idempotents of the General Plain Algebra* and its companions.
 
@@ -208,7 +208,7 @@ $E_{ij}$ is written only when the objects are matrices. In an abstract algebra t
 
 **Introduction.** The general Peirce convention read in the biquaternion algebra $\mathbb{B}$. It adds nothing to the family and fixes nothing about it; it fixes only the glyphs and the case rule of the layer.
 
-**Scope.** $A=\mathbb{B}$, with unit $e_t$. The upper-case tilde is written in this layer, and a pure element carries the arrow and no tilde. The indices are those of §*The General Peirce Convention*, 1-based; at the sign pair they are written as the sign of the member (§*The Decomposition*). The coordinates are the complex scalars $Q_{\varsigma\varsigma'}$, with no tilde (§*The General Peirce Convention*, §*Coordinates and spinors*). The four levels of §*The General Peirce Convention* are used, and no others.
+**Scope.** $A=\mathbb{B}$, with unit $e_t$. The upper-case tilde is written in this layer, and a pure element carries the arrow and no tilde. The indices are those of §*The General Peirce Convention*, 1-based; at the sign pair they are named by the kind and sign of the basis unit they carry (§*The Decomposition*). The coordinates are the complex scalars $Q_{\mathrm{id},+},Q_{\mathrm{nil},+},Q_{\mathrm{nil},-},Q_{\mathrm{id},-}$, with no tilde (§*The General Peirce Convention*, §*Coordinates and spinors*). The four levels of §*The General Peirce Convention* are used, and no others.
 
 **The family.** A complete, orthogonal and idempotent family $\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2}$ in $\mathbb{B}$. The family is arbitrary: this convention fixes no pair, and no pair is preferred. The canonical frame of the matrix model is written in the standard pair and its mixed units, $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$ and $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(i\vec e_x\pm\vec e_y)$; that is a choice of frame, owned by *Matrix Representations Conventions*, §*The Matrix Models*, and it fixes nothing here. The glyph is governed by §*The Idempotent Convention*.
 
@@ -220,7 +220,7 @@ $$
 
 The left index is written first. The summands are Peirce components and the array is the Peirce table. The components multiply by the rule: the second index of the first factor must equal the first index of the second, otherwise the product is zero. So $A_{ij}A_{jq}\subseteq A_{iq}$, and $A_{ij}A_{pq}=0$ when $j\ne p$. The decomposition is canonical: it depends on the family and on nothing else.
 
-**The index is the numeral, and at the sign pair the numeral is written as the sign.** The general convention indexes by $1,\dots,n$. Here $n=2$: where the family is an arbitrary pair the index is the numeral, and where it is the sign pair of §*The Idempotent Convention* — the pair $\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}$, the only two-member family the corpus names — the same index is written as the sign of the member, $1$ for $+$ and $2$ for $-$, in the component $\mathbb{B}_{\varsigma\varsigma'}=\tilde\Pi_{\mathrm{id},\varsigma}\mathbb{B}\tilde\Pi_{\mathrm{id},\varsigma'}$ and in the coordinate $Q_{\varsigma\varsigma'}$ alike, with $\varsigma,\varsigma'\in\{+,-\}$. **One index, two writings**: the numeral counts a position in a list that has no names, the sign names the member, and no sentence then needs a dictionary of positions. A numeral stays exactly where the family is arbitrary.
+**The index is the numeral, and at the sign pair the label is the kind and sign of the basis unit.** The general convention indexes by $1,\dots,n$. Here $n=2$: where the family is an arbitrary pair the index is the numeral, and where it is the sign pair of §*The Idempotent Convention* — the pair $\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}$, the only two-member family the corpus names — the four corners are labelled $\mathbb{B}_{\mathrm{id},+},\mathbb{B}_{\mathrm{nil},+},\mathbb{B}_{\mathrm{nil},-},\mathbb{B}_{\mathrm{id},-}$ and the four coordinates $Q_{\mathrm{id},+},Q_{\mathrm{nil},+},Q_{\mathrm{nil},-},Q_{\mathrm{id},-}$. **One index, two writings**: the numeral counts a position in a list that has no names, the kind-and-sign label names the basis unit and its member, and no sentence then needs a dictionary of positions. A numeral stays exactly where the family is arbitrary.
 
 **The basis and the frame group.** The diagonal units are the idempotents themselves,
 
@@ -248,22 +248,22 @@ $$
 \tilde Q=Q_{11}\tilde\Pi_{\mathrm{id},1}+Q_{12}\tilde\Pi_{\mathrm{nil},12}+Q_{21}\tilde\Pi_{\mathrm{nil},21}+Q_{22}\tilde\Pi_{\mathrm{id},2},
 $$
 
-and at the sign pair it reads $\tilde Q=Q_{++}\tilde\Pi_{\mathrm{id},+}+Q_{+-}\tilde\Pi_{\mathrm{nil},+-}+Q_{-+}\tilde\Pi_{\mathrm{nil},-+}+Q_{--}\tilde\Pi_{\mathrm{id},-}$, the same four coefficients in the signs of the members and the mixed units in the nilpotent glyph, with the arrow where the basis at an axis is the one meant.
+and at the sign pair it reads $\tilde Q=Q_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}+Q_{\mathrm{nil},+}\tilde\Pi_{\mathrm{nil},+}+Q_{\mathrm{nil},-}\tilde\Pi_{\mathrm{nil},-}+Q_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},-}$, the same four coefficients in the signs of the members and the mixed units in the nilpotent glyph, with the arrow where the basis at an axis is the one meant.
 
-The four coefficients $Q_{\varsigma\varsigma'}$ are the **Peirce coordinates**: complex scalars, no tilde, indexed by the left index first; the coefficient multiplies the unit of the corner, and the projection onto the corner is what that product is, $\tilde\Pi_{\mathrm{id},\varsigma}\tilde Q\tilde\Pi_{\mathrm{id},\varsigma'}$. A spinor is a pair of coordinates in one row:
+The four coefficients $Q_{\mathrm{id},+},Q_{\mathrm{nil},+},Q_{\mathrm{nil},-},Q_{\mathrm{id},-}$ are the **Peirce coordinates**: complex scalars, no tilde, each attached to the corner of the basis unit it multiplies. A spinor is a pair of coordinates in one row:
 
 $$
-(Q_{++},Q_{+-})\quad\text{and}\quad(Q_{-+},Q_{--}).
+(Q_{\mathrm{id},+},Q_{\mathrm{nil},+})\quad\text{and}\quad(Q_{\mathrm{nil},-},Q_{\mathrm{id},-}).
 $$
 
-The frame group scales the units by $t_{\varsigma}t_{\varsigma'}^{-1}$ and the coordinates by its inverse, $Q_{\varsigma\varsigma'}\mapsto t_{\varsigma'}t_{\varsigma}^{-1}Q_{\varsigma\varsigma'}$, which leaves $\tilde Q$ fixed; the common factor of a row is its overall phase. The word spinor belongs to this level only.
+The frame group scales a mixed unit by $t_i t_j^{-1}$ and its coordinate by the inverse, $Q_{ij}\mapsto t_j t_i^{-1}Q_{ij}$, which leaves $\tilde Q$ fixed; the common factor of a row is its overall phase. The word spinor belongs to this level only.
 
 **Glyphs of the invertibles.**
 
 | Unit | Glyph |
 |---|---|
 | Diagonal, $A_{11}$, $A_{22}$ | $\tilde\Pi_{\mathrm{id},1}$, $\tilde\Pi_{\mathrm{id},2}$; at the sign pair $\tilde\Pi_{\mathrm{id},+}$, $\tilde\Pi_{\mathrm{id},-}$ |
-| Mixed, $A_{12}$, $A_{21}$ | $\tilde\Pi_{\mathrm{nil},12}$, $\tilde\Pi_{\mathrm{nil},21}$; at the sign pair $\tilde\Pi_{\mathrm{nil},+-}$, $\tilde\Pi_{\mathrm{nil},-+}$, with the arrow where pure |
+| Mixed, $A_{12}$, $A_{21}$ | $\tilde\Pi_{\mathrm{nil},12}$, $\tilde\Pi_{\mathrm{nil},21}$; at the sign pair $\tilde\Pi_{\mathrm{nil},+}$, $\tilde\Pi_{\mathrm{nil},-}$, with the arrow where pure |
 | Several units in one line | Counting subscript, $\tilde\Pi_{\mathrm{nil},12,1},\dots$ |
 | Quaternion or split-quaternion layer | $\tilde\pi_{\mathrm{id},1},\tilde\pi_{\mathrm{id},2}$ and $\tilde\pi_{\mathrm{nil},12},\tilde\pi_{\mathrm{nil},21}$ |
 | Complex, split-complex or dual layer | $\Pi_{\mathrm{id},1},\Pi_{\mathrm{id},2}$ and $\Pi_{\mathrm{nil},12},\Pi_{\mathrm{nil},21}$, with no tilde |
@@ -276,15 +276,15 @@ No generic $E$ is written outside the matrix model, and no tilde on a pure eleme
 | Symbol | Meaning |
 |---|---|
 | $\tilde\Pi_{\mathrm{id},1}$, $\tilde\Pi_{\mathrm{id},2}$; $\tilde\Pi_{\mathrm{id},+}$, $\tilde\Pi_{\mathrm{id},-}$ | The complete orthogonal pair, in the numeral index and in the sign index of the same pair |
-| $A_{ij}$; $\mathbb{B}_{\varsigma\varsigma'}$ | A Peirce component, left index first, in the two writings of the index |
-| $\tilde\Pi_{\mathrm{nil},12}$, $\tilde\Pi_{\mathrm{nil},21}$; $\tilde\Pi_{\mathrm{nil},+-}$, $\tilde\Pi_{\mathrm{nil},-+}$ | The mixed Peirce units, nilpotents, in the two writings |
+| $A_{ij}$; $\mathbb{B}_{\mathrm{id},+},\mathbb{B}_{\mathrm{nil},+},\mathbb{B}_{\mathrm{nil},-},\mathbb{B}_{\mathrm{id},-}$ | A Peirce component, in the numeral index and in the kind-and-sign label |
+| $\tilde\Pi_{\mathrm{nil},12}$, $\tilde\Pi_{\mathrm{nil},21}$; $\tilde\Pi_{\mathrm{nil},+}$, $\tilde\Pi_{\mathrm{nil},-}$ | The mixed Peirce units, nilpotents, in the two writings |
 | $E_{ij}$ | A matrix unit, only in the matrix model |
-| $Q_{ij}$; $Q_{\varsigma\varsigma'}$ | A Peirce coordinate, a complex scalar and the entry of a spinor, no tilde; the second form is the sign index of the two-member pair |
+| $Q_{ij}$; $Q_{\mathrm{id},+},Q_{\mathrm{nil},+},Q_{\mathrm{nil},-},Q_{\mathrm{id},-}$ | A Peirce coordinate, a complex scalar and the entry of a spinor, no tilde; the second form is the kind-and-sign label of the two-member pair |
 | $t_1$, $t_2$ | The frame parameters |
 
 **The summary sentence.** The family gives the four components, the decomposition is canonical, the two mixed units are chosen, the frame group is their freedom, and the spinor is a pair of coordinates in one row.
 
-**The index pair is also a pair of weights.** The Peirce index is a position and a spectrum at once: on $\mathbb{B}_{\varsigma\varsigma'}$ the left multiplier by the imaginary axis has eigenvalue $\varsigma$ and the right one $\varsigma'$, so the index pair is the pair of one-sided weights $\lambda_L=\tfrac{\varsigma}{2}$, $\lambda_R=\tfrac{\varsigma'}{2}$, and the difference $\tfrac{\varsigma-\varsigma'}{2}$ is the weight of the conjugation. No second notation is introduced: **the index is the weight**, read on the corner. Consequently the symbol $Q_{\varsigma\varsigma'}$ of the table above is a coordinate and $\varsigma,\varsigma'$ are eigenvalues, and the two uses of the same two signs must be told apart by the context — a coordinate is a complex number attached to an element, an index is a sign attached to a corner. The per-unit table and the two readings are [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html).
+**The index pair is also a pair of weights.** The Peirce label is a position and a spectrum at once: on $\mathbb{B}_{\mathrm{id},+}$ the left and right multipliers by the imaginary axis have eigenvalues $(+,+)$; on $\mathbb{B}_{\mathrm{nil},+}$ they have $(+,-)$; on $\mathbb{B}_{\mathrm{nil},-}$ they have $(-,+)$; and on $\mathbb{B}_{\mathrm{id},-}$ they have $(-,-)$. The one-sided weights are $\lambda_L=\pm\tfrac12$ and $\lambda_R=\pm\tfrac12$, and the difference is the weight of the conjugation. No second notation is introduced: **the label carries the weight**, read on the corner. The per-unit table and the two readings are [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html).
 
 ## The Spin and Spinor Convention
 

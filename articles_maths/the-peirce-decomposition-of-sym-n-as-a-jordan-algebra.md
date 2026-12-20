@@ -115,7 +115,7 @@ so the product has a $J_0$ part which is the symmetric product of the two vector
 
 **The rank-one decomposition is the cone decomposition.** The idempotent $E$ spans an extreme ray of the cone of squares, the space $J_1\oplus J_{1/2}$ is the tangent space to the cone at $E$ intersected with the algebra, and $J_0$ is the space of directions orthogonal to the ray. So the Peirce decomposition at a rank-one idempotent is the decomposition of the algebra along an extreme ray, which is the subject of *The Positive Cone and Its Boundary*.
 
-**The decomposition is the model of the biquaternion case.** At $n=2$ and $r=1$ the dimensions are $1,1,1$, and the three spaces are the corner $\mathbb{B}_{++}$, the two mixed corners collected into one line, and the corner $\mathbb{B}_{--}$.
+**The decomposition is the model of the biquaternion case.** At $n=2$ and $r=1$ the dimensions are $1,1,1$, and the three spaces are the corner $\mathbb{B}_{\mathrm{id},+}$, the two mixed corners collected into one line, and the corner $\mathbb{B}_{\mathrm{id},-}$.
 
 ## The Maximal Family and the Coordinate Lines
 
@@ -145,7 +145,7 @@ $$
 
 and the multiplication rules read $\sigma_1\circ\sigma_1=\mathrm{I}=E+(\mathrm{I}-E)\in J_1\oplus J_0$, $E\circ\sigma_1=\tfrac12\sigma_1\in J_{1/2}$ and $E\circ(\mathrm{I}-E)=0$. The three identities were verified on the Pauli matrices, and they are the smallest instance of the six rules.
 
-**The biquaternion reading identifies the three lines with the corners.** The idempotent $E=\tilde\Pi_{\mathrm{id},+}$ spans the corner $\mathbb{B}_{++}$, its complement $\mathrm{I}-E=\tilde\Pi_{\mathrm{id},-}$ spans $\mathbb{B}_{--}$, and the middle line $\sigma_1$ is the sum of the two mixed corners $\mathbb{B}_{+-}$ and $\mathbb{B}_{-+}$ under the symmetry. So the Jordan Peirce decomposition is the Peirce decomposition of the algebra with the two mixed corners identified, which is the exact sense in which the Jordan structure is the quotient of the associative one by the symmetry.
+**The biquaternion reading identifies the three lines with the corners.** The idempotent $E=\tilde\Pi_{\mathrm{id},+}$ spans the corner $\mathbb{B}_{\mathrm{id},+}$, its complement $\mathrm{I}-E=\tilde\Pi_{\mathrm{id},-}$ spans $\mathbb{B}_{\mathrm{id},-}$, and the middle line $\sigma_1$ is the sum of the two mixed corners $\mathbb{B}_{\mathrm{nil},+}$ and $\mathbb{B}_{\mathrm{nil},-}$ under the symmetry. So the Jordan Peirce decomposition is the Peirce decomposition of the algebra with the two mixed corners identified, which is the exact sense in which the Jordan structure is the quotient of the associative one by the symmetry.
 
 ## Summary
 

@@ -213,7 +213,7 @@ $$
 
 and the four corner identities together with $\vec X^{2}=0$ held with residuals of order $10^{-16}$ or exactly zero.
 
-**No corner decomposition relative to the element itself can exist.** Such a decomposition would place $\tilde Q$ in the diagonal corners $\mathbb{B}_{++}\oplus\mathbb{B}_{--}$, and the mixed-corner computation says it is nowhere else. The Corner data therefore survive only as a decomposition of the algebra relative to somebody else's idempotent, and that idempotent is a representative and not a function of the element.
+**No corner decomposition relative to the element itself can exist.** Such a decomposition would place $\tilde Q$ in the diagonal corners $\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{id},-}$, and the mixed-corner computation says it is nowhere else. The Corner data therefore survive only as a decomposition of the algebra relative to somebody else's idempotent, and that idempotent is a representative and not a function of the element.
 
 The eigenbasis fails for a reason that is visible in one formula.
 

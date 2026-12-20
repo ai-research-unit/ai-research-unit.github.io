@@ -58,9 +58,9 @@ A nonzero tensor $A\in T_n$ is a **left zero divisor** if there is a nonzero $B$
 
 **Remark (the left and right annihilators differ).** The theorem says that the **sets** of left and right zero divisors coincide. It does not say that the annihilators of a given element coincide; they are different submodules in general, and the next section gives their dimensions.
 
-**Theorem (the coordinate criterion).** Write $A=A_{(1)}\Pi_++A_{(2)}\Pi_-$. A nonzero $A\in T_n$ is a zero divisor if and only if $A_{(1)}$ or $A_{(2)}$ is not invertible in the complex tensor algebra $T_n(\mathbb{C})$. Equivalently, $A$ is a zero divisor if and only if there are $k\in\{1,\dots,n_3\}$ and $i\vec u_{\mathrm r}\in\{1,2\}$ such that the complex matrix $(\widehat A_{(j)})^{(k)}$ is singular.
+**Theorem (the coordinate criterion).** Write $A=A_{(1)}\Pi_{\mathrm{id},+}+A_{(2)}\Pi_{\mathrm{id},-}$. A nonzero $A\in T_n$ is a zero divisor if and only if $A_{(1)}$ or $A_{(2)}$ is not invertible in the complex tensor algebra $T_n(\mathbb{C})$. Equivalently, $A$ is a zero divisor if and only if there are $k\in\{1,\dots,n_3\}$ and $i\vec u_{\mathrm r}\in\{1,2\}$ such that the complex matrix $(\widehat A_{(j)})^{(k)}$ is singular.
 
-*Proof.* If $A_{(1)}$ is not invertible, either it is zero, and then $B=\Pi_+$ is a nonzero annihilator, or it is a nonzero zero divisor, and there is a nonzero $B_{(1)}$ with $A_{(1)}\ast B_{(1)}=0$; in both cases $B=B_{(1)}\Pi_+$ is nonzero and $A\ast B=0$. The case of $A_{(2)}$ is the same. Conversely, if $A\ast B=0$ with $B\neq0$, then $A_{(1)}\ast B_{(1)}=0$ and $A_{(2)}\ast B_{(2)}=0$; at least one of $B_{(1)},B_{(2)}$ is nonzero, so the corresponding coordinate has a nonzero annihilator and is not invertible. The complex criterion is proved by the transform: a complex tensor is a non-invertible if and only if some transform slice is singular, because a nonzero kernel vector in that slice, placed in that slice and zero elsewhere, is a nonzero annihilator; and conversely a nonzero annihilator has a nonzero slice, which makes the corresponding slice singular.
+*Proof.* If $A_{(1)}$ is not invertible, either it is zero, and then $B=\Pi_{\mathrm{id},+}$ is a nonzero annihilator, or it is a nonzero zero divisor, and there is a nonzero $B_{(1)}$ with $A_{(1)}\ast B_{(1)}=0$; in both cases $B=B_{(1)}\Pi_{\mathrm{id},+}$ is nonzero and $A\ast B=0$. The case of $A_{(2)}$ is the same. Conversely, if $A\ast B=0$ with $B\neq0$, then $A_{(1)}\ast B_{(1)}=0$ and $A_{(2)}\ast B_{(2)}=0$; at least one of $B_{(1)},B_{(2)}$ is nonzero, so the corresponding coordinate has a nonzero annihilator and is not invertible. The complex criterion is proved by the transform: a complex tensor is a non-invertible if and only if some transform slice is singular, because a nonzero kernel vector in that slice, placed in that slice and zero elsewhere, is a nonzero annihilator; and conversely a nonzero annihilator has a nonzero slice, which makes the corresponding slice singular.
 
 **Corollary (the unit criterion again).** A tensor is invertible if and only if no transform slice is singular in either coordinate. This is the criterion of the previous section.
 
@@ -107,7 +107,7 @@ $$
 \dim_{\mathbb C}\operatorname{Ann}_L(B)=\sum_{k=1}^{n_3}\dim_{\mathbb C}\ker\bigl(\widehat B^{(k)}\bigr),
 $$
 
-and the right annihilator has the same dimension, because a matrix and its transpose have the same rank. For a reduced biquaternion tensor $A=A_{(1)}\Pi_++A_{(2)}\Pi_-$, the real dimension is
+and the right annihilator has the same dimension, because a matrix and its transpose have the same rank. For a reduced biquaternion tensor $A=A_{(1)}\Pi_{\mathrm{id},+}+A_{(2)}\Pi_{\mathrm{id},-}$, the real dimension is
 
 $$
 \dim_{\mathbb R}\operatorname{Ann}_L(A)

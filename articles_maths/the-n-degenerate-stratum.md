@@ -191,7 +191,7 @@ $$
 \vec\Pi_{\mathrm{nil},-}=\tfrac{1}{2}(i\vec e_x+\vec e_y),
 $$
 
-of *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*. Both are nilpotent, each idempotent is the product of the two in one order, and every element has the unique expansion $\tilde Q=Q_{++}\tilde\Pi_{\mathrm{id},+}+Q_{+-}\vec\Pi_{\mathrm{nil},+}+Q_{-+}\vec\Pi_{\mathrm{nil},-}+Q_{--}\tilde\Pi_{\mathrm{id},-}$ in the **Peirce coordinates** $Q_{st}$.
+of *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*. Both are nilpotent, each idempotent is the product of the two in one order, and every element has the unique expansion $\tilde Q=Q_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}+Q_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}+Q_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}+Q_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},-}$ in the **Peirce coordinates** $Q_{st}$.
 
 **The two spaces.** Every point of the punctured cone is a product of two elements of a plane, one taken on the left and one on the right. The **spinor space** is the Peirce carrier $S_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, with basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-})$. The **co-spinor space** is the row space
 
@@ -213,13 +213,13 @@ with complex coefficients. The products needed below are $\tilde\Pi_{\mathrm{id}
 *Proof.* Multiplying out, the Peirce coordinates of $Q=Ξ_{\mathrm{wfn}}\chi$ are
 
 $$
-Q_{++}=Ξ_{\mathrm{wfn},1}\chi_{1},\qquad Q_{+-}=Ξ_{\mathrm{wfn},1}\chi_{2},\qquad Q_{-+}=Ξ_{\mathrm{wfn},2}\chi_{1},\qquad Q_{--}=Ξ_{\mathrm{wfn},2}\chi_{2},
+Q_{\mathrm{id},+}=Ξ_{\mathrm{wfn},1}\chi_{1},\qquad Q_{\mathrm{nil},+}=Ξ_{\mathrm{wfn},1}\chi_{2},\qquad Q_{\mathrm{nil},-}=Ξ_{\mathrm{wfn},2}\chi_{1},\qquad Q_{\mathrm{id},-}=Ξ_{\mathrm{wfn},2}\chi_{2},
 $$
 
 so each coordinate is an entry of the outer product of the coefficient column of the spinor with the coefficient row of the co-spinor, and
 
 $$
-Q_{++}Q_{--}-Q_{+-}Q_{-+}=Ξ_{\mathrm{wfn},1}\chi_{1}Ξ_{\mathrm{wfn},2}\chi_{2}-Ξ_{\mathrm{wfn},1}\chi_{2}Ξ_{\mathrm{wfn},2}\chi_{1}=0 .
+Q_{\mathrm{id},+}Q_{\mathrm{id},-}-Q_{\mathrm{nil},+}Q_{\mathrm{nil},-}=Ξ_{\mathrm{wfn},1}\chi_{1}Ξ_{\mathrm{wfn},2}\chi_{2}-Ξ_{\mathrm{wfn},1}\chi_{2}Ξ_{\mathrm{wfn},2}\chi_{1}=0 .
 $$
 
 The determinant of the Peirce coordinates being the norm (*The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*), the product is on the cone. Conversely a nonzero element of the cone has the rank-one model $\mathsf{M}_{2}(\tilde Q)=uv^{\mathsf{T}}$ of §*The Matrix Picture*, and the display is read backwards: the column $u$ gives the coordinates of a spinor and the row $v^{\mathsf{T}}$ those of a co-spinor, and their product is that element. The zero of the cone is the product of two zero factors.

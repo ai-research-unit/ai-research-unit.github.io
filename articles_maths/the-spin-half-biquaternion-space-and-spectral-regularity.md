@@ -64,7 +64,7 @@ and the two eigenvalues are distinct.
 
 **Remark (why this is the sharp case).** On the centre the norm separated and the spectrum did not. On the plane the spectrum separates and the norm does not, and the two failures are at the same elements. Neither predicate controls the other, and the plane is the cleanest demonstration of it.
 
-**Remark (the plane is a corner line, and the vector part is not).** The carrier here lives inside a single Peirce corner: $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\subseteq\mathbb{B}_{++}$, and its basis is one element of the Peirce basis. The spin-one carrier is not of this kind: no corner contains a vector, and $\mathfrak{k}$ meets the two diagonal corners in a line and the two mixed ones in a plane. So the two carriers are read differently in one and the same Peirce basis, and the difference is exactly what [The Peirce Coordinates of the Vector Part](the-peirce-coordinates-of-the-vector-part.html) computes.
+**Remark (the plane is a corner line, and the vector part is not).** The carrier here lives inside a single Peirce corner: $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\subseteq\mathbb{B}_{\mathrm{id},+}$, and its basis is one element of the Peirce basis. The spin-one carrier is not of this kind: no corner contains a vector, and $\mathfrak{k}$ meets the two diagonal corners in a line and the two mixed ones in a plane. So the two carriers are read differently in one and the same Peirce basis, and the difference is exactly what [The Peirce Coordinates of the Vector Part](the-peirce-coordinates-of-the-vector-part.html) computes.
 
 ## The Idempotent
 

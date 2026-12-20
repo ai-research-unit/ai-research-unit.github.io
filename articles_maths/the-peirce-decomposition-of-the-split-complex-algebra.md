@@ -49,7 +49,7 @@ $$
 **Proposition.** The two diagonal lines are one-dimensional, the two mixed lines are zero, and
 
 $$
-\mathbb{C}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl},++}\oplus\mathbb{C}_{\mathrm{spl},--}.
+\mathbb{C}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl},\mathrm{id},+}\oplus\mathbb{C}_{\mathrm{spl},\mathrm{id},-}.
 $$
 
 **Proof.** Since $\Pi_{\sigma}$ is central,
@@ -58,10 +58,10 @@ $$
 \mathbb{C}_{\mathrm{spl},\sigma\tau}=\Pi_{\sigma}\Pi_{\tau}\mathbb{C}_{\mathrm{spl}}=\delta_{\sigma\tau}\,\Pi_{\sigma}\mathbb{C}_{\mathrm{spl}}.
 $$
 
-So $\mathbb{C}_{\mathrm{spl},+-}=\mathbb{C}_{\mathrm{spl},-+}=0$, and
+So $\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}=\mathbb{C}_{\mathrm{spl},\mathrm{nil},-}=0$, and
 
 $$
-\mathbb{C}_{\mathrm{spl},++}=\Pi_{+}\mathbb{C}_{\mathrm{spl}}=\mathbb{R}\Pi_{+},\qquad \mathbb{C}_{\mathrm{spl},--}=\Pi_{-}\mathbb{C}_{\mathrm{spl}}=\mathbb{R}\Pi_{-},
+\mathbb{C}_{\mathrm{spl},\mathrm{id},+}=\Pi_{+}\mathbb{C}_{\mathrm{spl}}=\mathbb{R}\Pi_{+},\qquad \mathbb{C}_{\mathrm{spl},\mathrm{id},-}=\Pi_{-}\mathbb{C}_{\mathrm{spl}}=\mathbb{R}\Pi_{-},
 $$
 
 each of real dimension one. The two lines sum to $\mathbb{C}_{\mathrm{spl}}$ because $\Pi_{+}+\Pi_{-}=1$, and their intersection is zero because $\Pi_{+}\Pi_{-}=0$.
@@ -79,10 +79,10 @@ $$
 In this algebra the only nonzero lines are the diagonal ones, so the table reduces to
 
 $$
-\mathbb{C}_{\mathrm{spl},++}\mathbb{C}_{\mathrm{spl},++}\subseteq\mathbb{C}_{\mathrm{spl},++},\qquad
-\mathbb{C}_{\mathrm{spl},--}\mathbb{C}_{\mathrm{spl},--}\subseteq\mathbb{C}_{\mathrm{spl},--},\qquad
-\mathbb{C}_{\mathrm{spl},++}\mathbb{C}_{\mathrm{spl},--}=0,\qquad
-\mathbb{C}_{\mathrm{spl},--}\mathbb{C}_{\mathrm{spl},++}=0.
+\mathbb{C}_{\mathrm{spl},\mathrm{id},+}\mathbb{C}_{\mathrm{spl},\mathrm{id},+}\subseteq\mathbb{C}_{\mathrm{spl},\mathrm{id},+},\qquad
+\mathbb{C}_{\mathrm{spl},\mathrm{id},-}\mathbb{C}_{\mathrm{spl},\mathrm{id},-}\subseteq\mathbb{C}_{\mathrm{spl},\mathrm{id},-},\qquad
+\mathbb{C}_{\mathrm{spl},\mathrm{id},+}\mathbb{C}_{\mathrm{spl},\mathrm{id},-}=0,\qquad
+\mathbb{C}_{\mathrm{spl},\mathrm{id},-}\mathbb{C}_{\mathrm{spl},\mathrm{id},+}=0.
 $$
 
 In coordinates the product is componentwise:
@@ -115,13 +115,13 @@ The two roots give the same unordered family: the root $j$ attaches $\Pi_{+}$ to
 
 ## Central Idempotents and the Product Decomposition
 
-Because $\Pi_{\pm}$ is central, the decomposition $\mathbb{C}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl},++}\oplus\mathbb{C}_{\mathrm{spl},--}$ is a decomposition into two algebras, each with unit $\Pi_{\pm}$, and the algebra is the direct product of them:
+Because $\Pi_{\pm}$ is central, the decomposition $\mathbb{C}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl},\mathrm{id},+}\oplus\mathbb{C}_{\mathrm{spl},\mathrm{id},-}$ is a decomposition into two algebras, each with unit $\Pi_{\pm}$, and the algebra is the direct product of them:
 
 $$
 \mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\Pi_{+}\times\mathbb{R}\Pi_{-},\qquad Q\longmapsto(Q_{+},Q_{-}).
 $$
 
-This is the structural reason for the vanishing of the mixed lines. In a general Peirce decomposition the mixed line $\mathbb{C}_{\mathrm{spl},+-}$ need not vanish; it vanishes exactly when $\Pi_{+}$ is central, because then $\Pi_{+}\mathbb{C}_{\mathrm{spl}}\Pi_{-}=\Pi_{+}\Pi_{-}\mathbb{C}_{\mathrm{spl}}=0$.
+This is the structural reason for the vanishing of the mixed lines. In a general Peirce decomposition the mixed line $\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}$ need not vanish; it vanishes exactly when $\Pi_{+}$ is central, because then $\Pi_{+}\mathbb{C}_{\mathrm{spl}}\Pi_{-}=\Pi_{+}\Pi_{-}\mathbb{C}_{\mathrm{spl}}=0$.
 
 The scalar $j$ is the difference of the two idempotents:
 

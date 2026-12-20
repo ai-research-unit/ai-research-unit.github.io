@@ -27,7 +27,7 @@ Three of the four collapse as in the complex category, and the reason is the sam
 
 **Boundaries.** The model, the frame, the trace, the determinant, the projectors, the adjugate, the norms and the subspaces are *$M_2(\mathbb{R})$ Hyperbolic Representation*. The polar decomposition of the algebra is *Modulus–Unit Polar Decomposition of Split-Complex Numbers* and *Polar Decomposition of Split-Complex Numbers*; the one-sided operators in the abstract setting are *One-Sided Operators on a Clifford Algebra* and *Operators Acting on Two Sides*, and the commutative complex companion of this article is *Operators on the Reduced Biquaternions*.
 
-**Conventions.** The carrier has the basis $(1,j)$; a column of two real numbers is read as $x+jx'$. The operator $M_Q$ is multiplication by $Q$, with matrix $\mathsf{M}_2(Q)=qI_2+q'J$, $J=\begin{pmatrix}0&1\\1&0\end{pmatrix}$; $M_Q=L_Q=R_Q$. The two-sided operator is $L_{Q}R_{P}(X)=QXP$ on the carrier and $K_{Q,P}$ on the ambient. The split form is $g=\operatorname{diag}(1,-1)$; the idempotents are $\Pi_\pm$; the coordinates are $\lambda_\pm=q\pm q'$.
+**Conventions.** The carrier has the basis $(1,j)$; a column of two real numbers is read as $x+jx'$. The operator $M_Q$ is multiplication by $Q$, with matrix $\mathsf{M}_2(Q)=qI_2+q'J$, $J=\begin{pmatrix}0&1\\1&0\end{pmatrix}$; $M_Q=L_Q=R_Q$. The two-sided operator is $L_{Q}R_{P}(X)=QXP$ on the carrier and $K_{Q,P}$ on the ambient. The split form is $g=\operatorname{diag}(1,-1)$; the idempotents are $\Pi_\pm$, with rank-one spectral matrices $\rho_\pm=\mathsf{M}_2(\Pi_\pm)$; the coordinates are $\lambda_\pm=q\pm q'$.
 
 ## The One-Sided Operators
 
@@ -217,10 +217,10 @@ $$
 so the carrier operator stays of rank one and is the same projector scaled; and
 
 $$
-K_{Q,P}=\lambda_+\lambda_+(P)\,\Pi_{++}+\lambda_+\lambda_-(P)\,\Pi_{-+},\qquad \Pi_{ab}=(u_a\otimes u_+)(u_a\otimes u_+)^{\mathsf T},
+K_{Q,P}=\lambda_+\lambda_+(P)\,\rho_+\otimes\rho_++\lambda_+\lambda_-(P)\,\rho_-\otimes\rho_+,\qquad \rho_a=\mathsf{M}_2(\Pi_a),
 $$
 
-a sum of two orthogonal rank-one projectors on the two ambient directions $u_+\otimes u_+$ and $u_-\otimes u_+$, of rank two. So a null factor halves the ambient rank and does not change the *type* of the carrier operator, which remains a single scaled projector. If both factors are null the display has rank one whichever Peirce lines they lie on, because the rank is the product of the two carrier ranks; whether the two lines agree is invisible to the rank, and it only decides which single ambient direction survives.
+a sum of two orthogonal rank-one projectors on the two ambient tensor lines $\operatorname{im}\rho_+\otimes\operatorname{im}\rho_+$ and $\operatorname{im}\rho_-\otimes\operatorname{im}\rho_+$, of rank two. So a null factor halves the ambient rank and does not change the *type* of the carrier operator, which remains a single scaled projector. If both factors are null the display has rank one whichever Peirce lines they lie on, because the rank is the product of the two carrier ranks; whether the two lines agree is invisible to the rank, and it only decides which single ambient direction survives.
 
 **The explicit shape.** In the spectral frame the display is diagonal, so every rank statement is a statement about the number of non-zero products $\lambda_i(Q)\lambda_j(P)$. That is the whole of the stratification of this category: the strata are indexed by the pair of subsets of $\{+,-\}$ on which the two factors vanish, and there are four such strata, against the continuum of a matrix algebra.
 

@@ -231,7 +231,7 @@ $$
 \tilde\pi_{\mathrm{nil}}\tilde\Pi_{\mathrm{id},-}=\tilde\pi_{\mathrm{nil}} .
 $$
 
-Thus $\tilde\pi_{\mathrm{nil}}=\tilde\Pi_{\mathrm{id},+}\tilde\pi_{\mathrm{nil}}\tilde\Pi_{\mathrm{id},-}$ lies in the mixed corner $\mathbb{B}_{+-}$ of the pair, and it is annihilated by the two products that would put it in a diagonal corner. In particular
+Thus $\tilde\pi_{\mathrm{nil}}=\tilde\Pi_{\mathrm{id},+}\tilde\pi_{\mathrm{nil}}\tilde\Pi_{\mathrm{id},-}$ lies in the mixed corner $\mathbb{B}_{\mathrm{nil},+}$ of the pair, and it is annihilated by the two products that would put it in a diagonal corner. In particular
 
 $$
 \langle\tilde\pi_{\mathrm{nil}}\rangle_{\natural}
@@ -412,7 +412,7 @@ $$
 \mathbb{B}_{st}=e_s\mathbb{B}e_t,\qquad s,t\in\{+,-\},\qquad e_+=\tilde\Pi_{\mathrm{id}},\quad e_-=\tilde\Pi_{\mathrm{id}}',
 $$
 
-be the four Peirce corners; each is one-dimensional. Choose nilpotents $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{+-}$ and $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{-+}$ with $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id}}$ and $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id}}'$. In the eigenbasis $(\tilde\Pi_{\mathrm{id}},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id}}')$ the one-sided operators are diagonal:
+be the four Peirce corners; each is one-dimensional. Choose nilpotents $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},+}$ and $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-}$ with $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id}}$ and $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id}}'$. In the eigenbasis $(\tilde\Pi_{\mathrm{id}},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id}}')$ the one-sided operators are diagonal:
 
 $$
 \boxed{\;

@@ -87,16 +87,16 @@ and they are Hermitian, $\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},
 **The Peirce decomposition.** The corners of the pair are
 
 $$
-\mathbb{B}_{++}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},+},\quad
-\mathbb{B}_{+-}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-},\quad
-\mathbb{B}_{-+}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+},\quad
-\mathbb{B}_{--}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},-},
+\mathbb{B}_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},+},\quad
+\mathbb{B}_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-},\quad
+\mathbb{B}_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+},\quad
+\mathbb{B}_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},-},
 $$
 
 each is a complex line, and
 
 $$
-\mathbb{B}=\mathbb{B}_{++}\oplus\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\oplus\mathbb{B}_{--}
+\mathbb{B}=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}\oplus\mathbb{B}_{\mathrm{id},-}
 $$
 
 (*Peirce Decompositions of the Biquaternion Algebra*). The multiplication follows the corner rule $\mathbb{B}_{st}\mathbb{B}_{uv}\subseteq\delta_{tu}\mathbb{B}_{sv}$, with $s,t,u,v\in\{+,-\}$.
@@ -104,13 +104,13 @@ $$
 **Lemma (the diagonal part is the plane of the root).** The two diagonal corners span the plane of the idempotents and of the root,
 
 $$
-\mathbb{B}_{++}\oplus\mathbb{B}_{--}
+\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{id},-}
 =\mathbb{C}[\vec{Ζ}]
 =\operatorname{span}_{\mathbb{C}}\{e_t,\vec{Ζ}\}
 =\operatorname{span}_{\mathbb{C}}\{\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}\}.
 $$
 
-*Proof.* The diagonal corners are $\mathbb{B}_{++}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ and $\mathbb{B}_{--}=\mathbb{C}\tilde\Pi_{\mathrm{id},-}$, so their sum is $\operatorname{span}_{\mathbb{C}}\{\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}\}$. The two idempotents are the invertible linear combinations $e_t\pm\vec{Ζ}$ divided by two, hence they span the same plane as $e_t$ and $\vec{Ζ}$.
+*Proof.* The diagonal corners are $\mathbb{B}_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ and $\mathbb{B}_{\mathrm{id},-}=\mathbb{C}\tilde\Pi_{\mathrm{id},-}$, so their sum is $\operatorname{span}_{\mathbb{C}}\{\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}\}$. The two idempotents are the invertible linear combinations $e_t\pm\vec{Ζ}$ divided by two, hence they span the same plane as $e_t$ and $\vec{Ζ}$.
 
 Within the Peirce data, this is the only place where the root enters as an element of the algebra rather than as the label of a pair of corners.
 
@@ -129,7 +129,7 @@ and consequently $\tilde W\tilde\Pi_{\mathrm{id},\pm}\tilde W^{*}=\tilde\Pi_{\ma
 $$
 \mathcal{B}(\vec{Ζ})=(\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},+},\ \vec\Pi_{\mathrm{nil},-},\ \tilde\Pi_{\mathrm{id},-}),
 \qquad
-\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{+-},\quad \vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{-+},
+\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},+},\quad \vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},-},
 $$
 
 with
@@ -139,9 +139,9 @@ $$
 \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}.
 $$
 
-**Lemma (existence and uniqueness of the partner).** For every nonzero $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{+-}$ there is a unique $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{-+}$ with $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$, and for it $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}$. Consequently every choice of one nonzero mixed element determines a Peirce basis, and the two mixed elements are nilpotents.
+**Lemma (existence and uniqueness of the partner).** For every nonzero $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},+}$ there is a unique $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},-}$ with $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$, and for it $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},-}$. Consequently every choice of one nonzero mixed element determines a Peirce basis, and the two mixed elements are nilpotents.
 
-*Proof.* Left multiplication by $\vec\Pi_{\mathrm{nil},+}$ is a nonzero linear map from the line $\mathbb{B}_{-+}$ to the line $\mathbb{B}_{++}$; it is nonzero because the product of the two mixed lines is nonzero, and it is therefore an isomorphism of complex lines. Hence there is a unique $\vec\Pi_{\mathrm{nil},-}$ with $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$. The product $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}$ lies in $\mathbb{B}_{--}=\mathbb{C}\tilde\Pi_{\mathrm{id},-}$; writing it $\lambda\tilde\Pi_{\mathrm{id},-}$ and multiplying the first identity by $\vec\Pi_{\mathrm{nil},+}$ on the right gives $\vec\Pi_{\mathrm{nil},+}=\lambda\vec\Pi_{\mathrm{nil},+}$, so $\lambda=1$. The nilpotence is $\vec\Pi_{\mathrm{nil},+}^{2}\in\mathbb{B}_{++}\mathbb{B}_{+-}=0$, and likewise for the other.
+*Proof.* Left multiplication by $\vec\Pi_{\mathrm{nil},+}$ is a nonzero linear map from the line $\mathbb{B}_{\mathrm{nil},-}$ to the line $\mathbb{B}_{\mathrm{id},+}$; it is nonzero because the product of the two mixed lines is nonzero, and it is therefore an isomorphism of complex lines. Hence there is a unique $\vec\Pi_{\mathrm{nil},-}$ with $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},+}$. The product $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}$ lies in $\mathbb{B}_{\mathrm{id},-}=\mathbb{C}\tilde\Pi_{\mathrm{id},-}$; writing it $\lambda\tilde\Pi_{\mathrm{id},-}$ and multiplying the first identity by $\vec\Pi_{\mathrm{nil},+}$ on the right gives $\vec\Pi_{\mathrm{nil},+}=\lambda\vec\Pi_{\mathrm{nil},+}$, so $\lambda=1$. The nilpotence is $\vec\Pi_{\mathrm{nil},+}^{2}\in\mathbb{B}_{\mathrm{id},+}\mathbb{B}_{\mathrm{nil},+}=0$, and likewise for the other.
 
 **The frame group.** If $\vec\Pi_{\mathrm{nil},+}$ is replaced by $\mu\vec\Pi_{\mathrm{nil},+}$ with $\mu\in\mathbb{C}^{\times}$, the partner is replaced by $\mu^{-1}\vec\Pi_{\mathrm{nil},-}$, and the products are unchanged. This is the **frame group** of the basis,
 
@@ -155,11 +155,11 @@ and every two bases of the same pair differ by exactly one frame transformation.
 **Peirce coordinates.** Every element has a unique expansion
 
 $$
-\tilde Q=Q_{++}\tilde\Pi_{\mathrm{id},+}+Q_{+-}\vec\Pi_{\mathrm{nil},+}+Q_{-+}\vec\Pi_{\mathrm{nil},-}+Q_{--}\tilde\Pi_{\mathrm{id},-},
+\tilde Q=Q_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}+Q_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}+Q_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}+Q_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},-},
 \qquad Q_{st}\in\mathbb{C}.
 $$
 
-Under the frame group the off-diagonal coordinates transform reciprocally, $Q_{+-}\mapsto\mu^{-1}Q_{+-}$ and $Q_{-+}\mapsto\mu Q_{-+}$, while $Q_{++}$ and $Q_{--}$ are unchanged.
+Under the frame group the off-diagonal coordinates transform reciprocally, $Q_{\mathrm{nil},+}\mapsto\mu^{-1}Q_{\mathrm{nil},+}$ and $Q_{\mathrm{nil},-}\mapsto\mu Q_{\mathrm{nil},-}$, while $Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}$ are unchanged.
 
 ## The Theorem
 
@@ -253,7 +253,7 @@ If $s=0$ and $r>0$, then $r_+=r_-=r$ and the identity is $\tilde A=\tilde B$, wi
 
 If $r>s>0$, then $M$ is invertible and the identity gives $\tilde A=M\tilde B M^{-1}$. Unitarity of $\tilde A$ and $\tilde B$ gives $\tilde B^{*}M^{2}\tilde B=M^{2}$, that is $\tilde B M^{2}=M^{2}\tilde B$. The Hermitian element $M^{2}$ has the two distinct spectral values $r_+^{2}$ and $r_-^{2}$, so the unitary $\tilde B$ commutes with its two spectral projections and is therefore diagonal in the Peirce basis; then the diagonal equations give $\tilde A=\tilde B$. A diagonal element $a\tilde\Pi_{\mathrm{id},+}+b\tilde\Pi_{\mathrm{id},-}$ is unitary exactly when $\lvert a\rvert=\lvert b\rvert=1$, because $\tilde\Pi_{\mathrm{id},\pm}$ are Hermitian orthogonal idempotents.
 
-If $r=s>0$, then $r_+=2r$ and $r_-=0$. The equations with $(s,t)=(+,-)$ and $(-,+)$ give $B_{+-}=0$ and $A_{-+}=0$, so both elements have at most three Peirce components. A unitary with $A_{-+}=0$ is diagonal: writing $A=a\tilde\Pi_{\mathrm{id},+}+b\tilde\Pi_{\mathrm{id},-}+\digamma_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}$, the product $\tilde A\tilde A^{*}$ carries the mixed terms $a\bar \digamma_{\mathrm{nil},+}\,\vec\Pi_{\mathrm{nil},-}$ and $\digamma_{\mathrm{nil},+}\bar b\,\vec\Pi_{\mathrm{nil},+}$, which must vanish, so $\digamma_{\mathrm{nil},+}=0$ because $\lvert a\rvert=\lvert b\rvert=1$; and likewise for $\tilde B$. Hence $\tilde A=\operatorname{diag}(A_{++},A_{--})$ and $\tilde B=\operatorname{diag}(B_{++},B_{--})$, the equation $(+,+)$ gives $A_{++}=B_{++}$, and unitarity gives $\lvert A_{++}\rvert=\lvert A_{--}\rvert=\lvert B_{--}\rvert=1$.
+If $r=s>0$, then $r_+=2r$ and $r_-=0$. The equations with $(s,t)=(+,-)$ and $(-,+)$ give $B_{\mathrm{nil},+}=0$ and $A_{\mathrm{nil},-}=0$, so both elements have at most three Peirce components. A unitary with $A_{\mathrm{nil},-}=0$ is diagonal: writing $A=a\tilde\Pi_{\mathrm{id},+}+b\tilde\Pi_{\mathrm{id},-}+\digamma_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}$, the product $\tilde A\tilde A^{*}$ carries the mixed terms $a\bar \digamma_{\mathrm{nil},+}\,\vec\Pi_{\mathrm{nil},-}$ and $\digamma_{\mathrm{nil},+}\bar b\,\vec\Pi_{\mathrm{nil},+}$, which must vanish, so $\digamma_{\mathrm{nil},+}=0$ because $\lvert a\rvert=\lvert b\rvert=1$; and likewise for $\tilde B$. Hence $\tilde A=\operatorname{diag}(A_{\mathrm{id},+},A_{\mathrm{id},-})$ and $\tilde B=\operatorname{diag}(B_{\mathrm{id},+},B_{\mathrm{id},-})$, the equation $(+,+)$ gives $A_{\mathrm{id},+}=B_{\mathrm{id},+}$, and unitarity gives $\lvert A_{\mathrm{id},+}\rvert=\lvert A_{\mathrm{id},-}\rvert=\lvert B_{\mathrm{id},-}\rvert=1$.
 
 **Corollary (the residual freedom preserves the middle factor).** In each case of the theorem, $\tilde A M\tilde B^{*}=M$. Hence $\tilde U'(r e_t+s\vec{Ζ})\tilde V'{}^{*}=\tilde U(r e_t+s\vec{Ζ})\tilde V^{*}$ with the middle factor unchanged, and the residual freedom is a subgroup of $\mathrm{U}(\mathbb{B})\times\mathrm{U}(\mathbb{B})$ acting on the right of the pair: simultaneously in the generic case, and with the two kernel phases independent in the rank-one case. It is not the frame group of the Peirce basis: the frame group rescales the mixed elements of $\mathcal{B}(\vec{Ζ})$ and leaves the unitaries alone, while the residual freedom acts on the unitaries and leaves the basis alone.
 
@@ -491,7 +491,7 @@ which is not diagonal in the Pauli frame. It is nonetheless Hermitian with spect
 
 ## Summary
 
-A root of $e_t$ is a pure Hermitian element $\vec{Ζ}$ with $\vec{Ζ}^{2}=e_t$; the roots are exactly $i\vec n$ with $\vec n$ a real unit vector. A root produces the idempotents $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\vec{Ζ})/2$, the four Peirce lines, the Peirce basis $\mathcal{B}(\vec{Ζ})$, unique up to the reciprocal frame group, and the plane $\mathbb{C}[\vec{Ζ}]=\mathbb{B}_{++}\oplus\mathbb{B}_{--}$.
+A root of $e_t$ is a pure Hermitian element $\vec{Ζ}$ with $\vec{Ζ}^{2}=e_t$; the roots are exactly $i\vec n$ with $\vec n$ a real unit vector. A root produces the idempotents $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\vec{Ζ})/2$, the four Peirce lines, the Peirce basis $\mathcal{B}(\vec{Ζ})$, unique up to the reciprocal frame group, and the plane $\mathbb{C}[\vec{Ζ}]=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{id},-}$.
 
 For every element and every root there are unitaries $\tilde U,\tilde V$ and real $r\ge s\ge0$ with $\tilde Q=\tilde U(r e_t+s\vec{Ζ})\tilde V^{*}$. The middle factor is Peirce-diagonal with coefficients $r_+=r+s$ and $r_-=r-s$, and the element is Peirce-diagonal relative to the rotated idempotent systems $\tilde U\tilde\Pi_{\mathrm{id},i}\tilde U^{*}$, $\tilde V\tilde\Pi_{\mathrm{id},j}\tilde V^{*}$. The proof transports the base case from the root carried by the element to the chosen root. The uniqueness of the pair $(\tilde U,\tilde V)$ degenerates at $s=0$ and at $r=s$, and at neither point does the Peirce decomposition degenerate.
 

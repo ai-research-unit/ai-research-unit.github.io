@@ -147,18 +147,18 @@ Indeed, with $E_{ij}=e_ie_j^{\mathsf T}$ and $E_{ij}E_{kl}=\delta_{jk}E_{il}$, t
 
 **The four corners.** Multiplying the idempotents on both sides gives
 $$
-\mathbb{B}_{++}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+},\qquad
-\mathbb{B}_{+-}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},-},
+\mathbb{B}_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+},\qquad
+\mathbb{B}_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},-},
 $$
 $$
-\mathbb{B}_{-+}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\vec\Pi_{\mathrm{nil},+},\qquad
-\mathbb{B}_{--}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\tilde\Pi_{\mathrm{id},-}.
+\mathbb{B}_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+}=\mathbb{C}\vec\Pi_{\mathrm{nil},+},\qquad
+\mathbb{B}_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},-}=\mathbb{C}\tilde\Pi_{\mathrm{id},-}.
 $$
 Each corner has complex dimension one, and
 $$
-\mathbb{B}=\mathbb{B}_{++}\oplus\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\oplus\mathbb{B}_{--}
+\mathbb{B}=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}\oplus\mathbb{B}_{\mathrm{id},-}
 $$
-is the two-sided Peirce decomposition. The corner $\mathbb{B}_{+-}$ is the line of $\vec\Pi_{\mathrm{nil},-}$, and the corner $\mathbb{B}_{-+}$ is the line of $\vec\Pi_{\mathrm{nil},+}$; the off-diagonal corners are exchanged by the star and by the reversal of the product.
+is the two-sided Peirce decomposition. The corner $\mathbb{B}_{\mathrm{nil},+}$ is the line of $\vec\Pi_{\mathrm{nil},-}$, and the corner $\mathbb{B}_{\mathrm{nil},-}$ is the line of $\vec\Pi_{\mathrm{nil},+}$; the off-diagonal corners are exchanged by the star and by the reversal of the product.
 
 **The minimal left ideals.** The two minimal left ideals are
 $$

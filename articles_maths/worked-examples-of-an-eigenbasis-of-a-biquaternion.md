@@ -138,29 +138,29 @@ The scalar-vector form confirms it: $\frac{\lambda_++\lambda_-}{2}e_t+\frac{\lam
 The Peirce corners relative to $\tilde\Pi_{\mathrm{id},+}$ are
 
 $$
-\mathbb{B}_{++}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},+},
+\mathbb{B}_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},+},
 \qquad
-\mathbb{B}_{+-}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-},
+\mathbb{B}_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-},
 \qquad
-\mathbb{B}_{-+}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+},
+\mathbb{B}_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+},
 \qquad
-\mathbb{B}_{--}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},-}.
+\mathbb{B}_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},-}.
 $$
 
 The two diagonal corners are the complex lines of the idempotents:
 
 $$
-\mathbb{B}_{++}=\mathbb{C}\tilde\Pi_{\mathrm{id},+},
+\mathbb{B}_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+},
 \qquad
-\mathbb{B}_{--}=\mathbb{C}\tilde\Pi_{\mathrm{id},-}.
+\mathbb{B}_{\mathrm{id},-}=\mathbb{C}\tilde\Pi_{\mathrm{id},-}.
 $$
 
 The two mixed corners are one-dimensional over $\mathbb{C}$. The convention is:
 
 $$
-\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{-+}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+},
+\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+},
 \qquad
-\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{+-}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}.
+\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}.
 $$
 
 The indexing is by the left ideal, not by the corner.

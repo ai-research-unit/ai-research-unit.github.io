@@ -189,7 +189,7 @@ and the grade decomposition reads $Q_{t}$ in grade $0$, $B\vec U$ in grade $2$, 
 Let $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$ for $s,t\in\{+,-\}$, the Peirce corners of the pair. The Peirce decomposition is
 
 $$
-\mathbb{B}=\mathbb{B}_{++}\oplus\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\oplus\mathbb{B}_{--},
+\mathbb{B}=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}\oplus\mathbb{B}_{\mathrm{id},-},
 $$
 
 and each corner is one complex line: the diagonal corners are $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ and $\mathbb{C}\tilde\Pi_{\mathrm{id},-}$, and the mixed corners are square-zero. This is the decomposition of *Peirce Decompositions of the Biquaternion Algebra*, §*The Biquaternion Case*, attached to the root $\vec{Ζ}=-i\vec Q/B$.
@@ -197,7 +197,7 @@ and each corner is one complex line: the diagonal corners are $\mathbb{C}\tilde\
 The diagonal part is
 
 $$
-\boxed{\;\mathbb{B}_{++}\oplus\mathbb{B}_{--}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}
+\boxed{\;\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{id},-}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},-}
 =\mathbb{C}[\tilde Q]=\operatorname{span}_{\mathbb{C}}\{e_{t},\tilde Q\}\;},
 $$
 

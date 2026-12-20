@@ -183,10 +183,10 @@ The four labels are independent, and they are the corner indices.
 
 | vector | corner | $L_{\tilde Q}$ | $R_{\tilde Q}$ | $L_{\vec Z}$ | $R_{\vec Z}$ |
 | --- | --- | --- | --- | --- | --- |
-| $\tilde\Pi_{\mathrm{id},+}$ | $\mathbb{B}_{++}$ | $\eta_{+}$ | $\eta_{+}$ | $+1$ | $+1$ |
-| $\vec\Pi_{\mathrm{nil},+}$ | $\mathbb{B}_{+-}$ | $\eta_{+}$ | $\eta_{-}$ | $+1$ | $-1$ |
-| $\vec\Pi_{\mathrm{nil},-}$ | $\mathbb{B}_{-+}$ | $\eta_{-}$ | $\eta_{+}$ | $-1$ | $+1$ |
-| $\tilde\Pi_{\mathrm{id},-}$ | $\mathbb{B}_{--}$ | $\eta_{-}$ | $\eta_{-}$ | $-1$ | $-1$ |
+| $\tilde\Pi_{\mathrm{id},+}$ | $\mathbb{B}_{\mathrm{id},+}$ | $\eta_{+}$ | $\eta_{+}$ | $+1$ | $+1$ |
+| $\vec\Pi_{\mathrm{nil},+}$ | $\mathbb{B}_{\mathrm{nil},+}$ | $\eta_{+}$ | $\eta_{-}$ | $+1$ | $-1$ |
+| $\vec\Pi_{\mathrm{nil},-}$ | $\mathbb{B}_{\mathrm{nil},-}$ | $\eta_{-}$ | $\eta_{+}$ | $-1$ | $+1$ |
+| $\tilde\Pi_{\mathrm{id},-}$ | $\mathbb{B}_{\mathrm{id},-}$ | $\eta_{-}$ | $\eta_{-}$ | $-1$ | $-1$ |
 
 ### The Centraliser
 

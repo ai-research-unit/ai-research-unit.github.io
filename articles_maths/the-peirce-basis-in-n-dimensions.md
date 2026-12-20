@@ -93,7 +93,7 @@ because $X'_{kl}E'_{kl}=X_{kl}E_{kl}$ and $E'_{kl}=t_{k}t_{l}^{-1}E_{kl}$.
 
 ## The Corners
 
-**A Peirce corner is a line $A_{kl}$, and the basis takes one element from each of the $n^{2}$ corners.** The word is the one used in the biquaternion articles, where the four lines $\mathbb{B}_{++},\mathbb{B}_{+-},\mathbb{B}_{-+},\mathbb{B}_{--}$ are called the four corners. In $M_{n}(\mathbb{C})$ there are $n^{2}$ of them.
+**A Peirce corner is a line $A_{kl}$, and the basis takes one element from each of the $n^{2}$ corners.** The word is the one used in the biquaternion articles, where the four lines $\mathbb{B}_{\mathrm{id},+},\mathbb{B}_{\mathrm{nil},+},\mathbb{B}_{\mathrm{nil},-},\mathbb{B}_{\mathrm{id},-}$ are called the four corners. In $M_{n}(\mathbb{C})$ there are $n^{2}$ of them.
 
 **The diagonal corners and the off-diagonal corners behave differently.** The diagonal corner $A_{kk}=\mathbb{C}P_{k}$ contains exactly two idempotents, $0$ and $P_{k}$, and the basis takes the nonzero one: $E_{kk}=P_{k}$, canonical once the family is fixed. An off-diagonal corner $A_{kl}$, $k\ne l$, contains no idempotent, since $A_{kl}^{2}=0$; the basis takes a nilpotent $E_{kl}$, and the choice is free up to the frame group. So the basis is fixed on the $n$ diagonal corners and chosen on the $n^{2}-n$ off-diagonal ones.
 

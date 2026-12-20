@@ -4,62 +4,48 @@
 
 ### Algebra
 
-#### The Space and Its Structures
+#### The Algebra and Its Basis
 
 <a href="../articles_maths/duo-complex-numbers.html">Duo-Complex Numbers</a>
 
-<a href="../articles_maths/the-realification-of-c2.html">The Realification of $\mathbb{C}^2$</a>
+<a href="../articles_maths/the-element-and-the-multiplication-of-the-duo-complex-algebra.html">The Element and the Multiplication of the Duo-Complex Algebra</a>
 
-<a href="../articles_maths/the-three-canonical-forms-on-c2.html">The Three Canonical Forms on $\mathbb{C}^2$</a>
+<a href="../articles_maths/the-algebra-axioms-of-the-duo-complex-algebra.html">The Algebra Axioms of the Duo-Complex Algebra</a>
 
-<a href="../articles_maths/the-subspaces-of-c2.html">The Subspaces of $\mathbb{C}^2$</a>
+<a href="../articles_maths/the-peirce-carrier-as-an-algebra.html">The Peirce Carrier as an Algebra</a>
 
-#### Linear Maps and the Endomorphism Algebra
+#### The Ideals, the Classes and the Matrix Model
 
-<a href="../articles_maths/the-endomorphisms-of-c2.html">The Endomorphisms of $\mathbb{C}^2$</a>
+<a href="../articles_maths/the-ideals-and-the-nilradical-of-the-duo-complex-algebra.html">The Ideals and the Nilradical of the Duo-Complex Algebra</a>
 
-<a href="../articles_maths/the-singular-value-decomposition-of-the-operators-on-c2.html">The Singular Value Decomposition of the Operators on $\mathbb{C}^2$</a>
+<a href="../articles_maths/the-idempotents-the-nilpotents-and-the-zero-divisors-of-the-duo-complex-algebra.html">The Idempotents, the Nilpotents and the Zero Divisors of the Duo-Complex Algebra</a>
 
-<a href="../articles_maths/the-tensor-square-of-c2.html">The Tensor Square of $\mathbb{C}^2$</a>
+<a href="../articles_maths/the-unitisation-and-the-matrix-model-of-the-duo-complex-algebra.html">The Unitisation and the Matrix Model of the Duo-Complex Algebra</a>
 
-<a href="../articles_maths/the-three-forms-on-the-square-of-two-qubits.html">The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Factor Concurrence</a>
+<a href="../articles_maths/the-representations-and-modules-of-the-duo-complex-algebra.html">The Representations and Modules of the Duo-Complex Algebra</a>
 
-#### Matrix Representations
+<a href="../articles_maths/the-operators-of-the-duo-complex-algebra.html">The Operators of the Duo-Complex Algebra</a>
 
-<a href="../articles_maths/m2c-defining-representation.html">$M_2(\mathbb{C})$ Defining Representation</a>
+#### Worked Examples and Forms
 
-<a href="../articles_maths/m2c-defining-representation-products-forms-norms.html">$M_2(\mathbb{C})$ Defining Representation : Products, Forms and Norms</a>
+<a href="../articles_maths/worked-examples-in-the-duo-complex-algebra.html">Worked Examples in the Duo-Complex Algebra</a>
 
-<a href="../articles_maths/m2c-defining-representation-operators.html">$M_2(\mathbb{C})$ Defining Representation : Operators</a>
+<a href="../articles_maths/the-associative-bilinear-forms-and-the-dual-of-the-duo-complex-algebra.html">The Associative Bilinear Forms and the Dual of the Duo-Complex Algebra</a>
 
 ### Topology
 
-<a href="../articles_maths/the-topology-of-c2.html">The Topology of $\mathbb{C}^2$</a>
-
-<a href="../articles_maths/the-compactifications-of-c2.html">The Compactifications of $\mathbb{C}^2$</a>
-
-<a href="../articles_maths/the-unit-sphere-and-the-hopf-fibration.html">The Unit Sphere and the Hopf Fibration</a>
+<a href="../articles_maths/duo-complex-topology.html">Duo-Complex Topology</a>
 
 ### Analysis
 
-<a href="../articles_maths/analysis-on-c2.html">Analysis on $\mathbb{C}^2$</a>
+<a href="../articles_maths/duo-complex-analysis.html">Duo-Complex Analysis</a>
 
-<a href="../articles_maths/the-ball-and-the-bicylinder-in-c2.html">The Ball and the Bicylinder in $\mathbb{C}^2$</a>
-
-<a href="../articles_maths/the-dbar-problem-and-the-bochner-martinelli-integral-on-c2.html">The $\bar\partial$-Problem and the Bochner–Martinelli Integral on $\mathbb{C}^2$</a>
-
-<a href="../articles_maths/harmonic-analysis-on-c2.html">Harmonic Analysis on $\mathbb{C}^2$</a>
+<a href="../articles_maths/duo-complex-exponential-and-lie-group-structure.html">Duo-Complex Exponential and Lie Group Structure</a>
 
 ### Geometry
 
-<a href="../articles_maths/the-flat-kahler-structure-of-c2.html">The Flat Kähler Structure of $\mathbb{C}^2$</a>
+<a href="../articles_maths/duo-complex-automorphisms-and-derivations.html">Duo-Complex Automorphisms and Derivations</a>
 
-<a href="../articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c2.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^2$</a>
+#### Fractal Geometry
 
-<a href="../articles_maths/the-classical-groups-of-c2.html">The Classical Groups of $\mathbb{C}^2$</a>
-
-<a href="../articles_maths/the-affine-and-polynomial-automorphisms-of-c2.html">The Affine and Polynomial Automorphisms of $\mathbb{C}^2$</a>
-
-### Fractal Geometry
-
-<a href="../articles_maths/the-henon-maps.html">The Hénon Maps</a>
+<a href="../articles_maths/the-duo-complex-quadratic-family-and-its-filled-julia-sets.html">The Duo-Complex Quadratic Family and Its Filled Julia Sets</a>

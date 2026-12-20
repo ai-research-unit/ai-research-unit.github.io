@@ -20,7 +20,7 @@ $$
 Ξ_{\mathrm{wfn}}^{(+)}=(Q_{+},0),\qquad Ξ_{\mathrm{wfn}}^{(-)}=(0,Q_{-}).
 $$
 
-Each column has one nonzero entry. The vanishing of the other entry is not a choice: it is the vanishing of the mixed Peirce component $\mathbb{C}_{\mathrm{spl},+-}=0$.
+Each column has one nonzero entry. The vanishing of the other entry is not a choice: it is the vanishing of the mixed Peirce component $\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}=0$.
 
 ## The Spinor
 

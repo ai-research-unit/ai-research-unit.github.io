@@ -103,7 +103,7 @@ $$
 
 and the expansion of a linear combination is the linear combination of the expansions; uniqueness is the independence of the four Peirce elements.
 
-**Corollary (the Peirce components).** With the notation $Q_{++},Q_{-+},Q_{+-},Q_{--}$ for the four coefficients, $Q_{++}=Q_t-iQ_z$ and $Q_{--}=Q_t+iQ_z$ depend only on the scalar part and the axial component, while $Q_{-+}=-iQ_x+Q_y$ and $Q_{+-}=-iQ_x-Q_y$ depend only on the two transverse components.
+**Corollary (the Peirce components).** With the notation $Q_{\mathrm{id},+},Q_{\mathrm{nil},-},Q_{\mathrm{nil},+},Q_{\mathrm{id},-}$ for the four coefficients, $Q_{\mathrm{id},+}=Q_t-iQ_z$ and $Q_{\mathrm{id},-}=Q_t+iQ_z$ depend only on the scalar part and the axial component, while $Q_{\mathrm{nil},-}=-iQ_x+Q_y$ and $Q_{\mathrm{nil},+}=-iQ_x-Q_y$ depend only on the two transverse components.
 
 **Remark (what the coordinates separate).** The scalar part and the component along the axis go to the diagonal corners; the two components transverse to the axis go to the off-diagonal corners. The axis is the only direction the diagonal corners see, and the plane perpendicular to it is the only thing the nilpotents see. This is the algebraic content of the split of a four-vector into a time component, an axial component and a transverse plane.
 
@@ -160,7 +160,7 @@ Every biquaternion has a unique Peirce expansion, with the scalar part and the a
 | $\tilde\Pi_{\mathrm{id}}\mathbb{B}\tilde\Pi_{\mathrm{id}}'$ | a square-zero corner, the companion corner of $\tilde\Pi_{\mathrm{id}}$ |
 | $\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+}$ | the companion nilpotents at the axis |
 | $\vec a,\vec b$ | unit real vectors completing the axis to a right-handed triple |
-| $Q_{++},Q_{-+},Q_{+-},Q_{--}$ | the Peirce coordinates in the four corners |
+| $Q_{\mathrm{id},+},Q_{\mathrm{nil},-},Q_{\mathrm{nil},+},Q_{\mathrm{id},-}$ | the Peirce coordinates in the four corners |
 | $\lambda_{\tilde\Pi_{\mathrm{id}}}(\tilde Q)$ | the Peirce functional, defined by $\tilde\Pi_{\mathrm{id}}\tilde Q\tilde\Pi_{\mathrm{id}}=\lambda\tilde\Pi_{\mathrm{id}}$ |
 | $i\tilde\Pi_{\mathrm{id},\pm}$ | the isotropic elements of the pair, $(i\tilde\Pi_{\mathrm{id},\pm})^{2}=0$ |
 

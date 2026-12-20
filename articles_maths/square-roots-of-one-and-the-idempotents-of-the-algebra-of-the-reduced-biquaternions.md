@@ -10,13 +10,13 @@ $$
 Ζ^{2}=1 .
 $$
 
-The second is the idempotents of the algebra, the elements $\Pi$ with $\Pi^{2}=\Pi$. The two subjects are one subject, because the **halving map**
+The second is the idempotents of the algebra, the elements $\Pi_{\mathrm{id}}$ with $\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}}$. The two subjects are one subject, because the **halving map**
 
 $$
 H(Ζ)=\tfrac12(1+Ζ),\qquad Ζ^{2}=1,
 $$
 
-is a bijection from the roots of $+1$ onto the idempotents, with inverse $H^{-1}(\Pi)=2\Pi-1$. A root carries two idempotents and not one: the halving map picks the member attached to $+1$, and the other is its value at $-Ζ$; with $\Pi_{+}(Ζ)=\tfrac12(1+Ζ)$ and $\Pi_{-}(Ζ)=\tfrac12(1-Ζ)=\Pi_{+}(-Ζ)$, the two are a complete orthogonal pair, $\Pi_{+}(Ζ)+\Pi_{-}(Ζ)=1$ and $\Pi_{+}(Ζ)\Pi_{-}(Ζ)=0$, and the root is their difference, $Ζ=\Pi_{+}(Ζ)-\Pi_{-}(Ζ)$. The reason is a two-line computation: if $Ζ^{2}=1$ then $\Pi^{2}=\tfrac14(1+2Ζ+1)=\Pi$, and if $\Pi^{2}=\Pi$ then $(2\Pi-1)^{2}=4\Pi^{2}-4\Pi+1=1$. Every idempotent of the algebra is read through that map, on the roots of $+1$ alone, and the families of idempotents are the families of the roots of $+1$ read through it.
+is a bijection from the roots of $+1$ onto the idempotents, with inverse $H^{-1}(\Pi_{\mathrm{id}})=2\Pi_{\mathrm{id}}-1$. A root carries two idempotents and not one: the halving map picks the member attached to $+1$, and the other is its value at $-Ζ$; with $\Pi_{\mathrm{id},+}(Ζ)=\tfrac12(1+Ζ)$ and $\Pi_{\mathrm{id},-}(Ζ)=\tfrac12(1-Ζ)=\Pi_{\mathrm{id},+}(-Ζ)$, the two are a complete orthogonal pair, $\Pi_{\mathrm{id},+}(Ζ)+\Pi_{\mathrm{id},-}(Ζ)=1$ and $\Pi_{\mathrm{id},+}(Ζ)\Pi_{\mathrm{id},-}(Ζ)=0$, and the root is their difference, $Ζ=\Pi_{\mathrm{id},+}(Ζ)-\Pi_{\mathrm{id},-}(Ζ)$. The reason is a two-line computation: if $Ζ^{2}=1$ then $\Pi_{\mathrm{id}}^{2}=\tfrac14(1+2Ζ+1)=\Pi_{\mathrm{id}}$, and if $\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}}$ then $(2\Pi_{\mathrm{id}}-1)^{2}=4\Pi_{\mathrm{id}}^{2}-4\Pi_{\mathrm{id}}+1=1$. Every idempotent of the algebra is read through that map, on the roots of $+1$ alone, and the families of idempotents are the families of the roots of $+1$ read through it.
 
 **The results.** The roots of $+1$ are exactly the four elements
 
@@ -27,10 +27,10 @@ $$
 and there are no others. The two **trivial roots** $\pm1$ give the trivial idempotents $1$ and $0$; the two **non-trivial roots** $\pm i\vec u_{\mathrm r}$ give the standard idempotents
 
 $$
-\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r}).
+\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r}).
 $$
 
-The trivial idempotents are Hermitian, fixed by the star; the standard idempotents are non-Hermitian, exchanged by it. Every idempotent is one of the four $0,1,\Pi_{+},\Pi_{-}$; there are no positive-dimensional families, because the root equation reduces to the two complex equations $Ζ_{+}^{2}=1$ and $Ζ_{-}^{2}=1$, each with two solutions, hence four roots. The roots of $+1$ form the four-element group $(\mathbb{Z}/2\mathbb{Z})^{2}$ under multiplication, and every root is invertible. The roots of $-1$ are the four elements $\pm i$ and $\mp \vec u_{\mathrm r}$, the roots of $+1$ multiplied by $i$; they are not the roots of $+1$.
+The trivial idempotents are Hermitian, fixed by the star; the standard idempotents are non-Hermitian, exchanged by it. Every idempotent is one of the four $0,1,\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$; there are no positive-dimensional families, because the root equation reduces to the two complex equations $Ζ_{+}^{2}=1$ and $Ζ_{-}^{2}=1$, each with two solutions, hence four roots. The roots of $+1$ form the four-element group $(\mathbb{Z}/2\mathbb{Z})^{2}$ under multiplication, and every root is invertible. The roots of $-1$ are the four elements $\pm i$ and $\mp \vec u_{\mathrm r}$, the roots of $+1$ multiplied by $i$; they are not the roots of $+1$.
 
 The following table collects the results at a glance.
 
@@ -39,13 +39,13 @@ The following table collects the results at a glance.
 | Roots of $+1$ | $1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}$ | four elements |
 | Roots of $-1$ | $i,-i,-\vec u_{\mathrm r},+\vec u_{\mathrm r}$ | four elements |
 | Root set | group $(\mathbb{Z}/2\mathbb{Z})^{2}$ | four elements |
-| Idempotents | $0,1,\Pi_{+},\Pi_{-}$ | four elements |
+| Idempotents | $0,1,\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$ | four elements |
 | Hermitian idempotents | $0,1$, the star fixing them | two elements |
-| Non-Hermitian idempotents | $\Pi_{+},\Pi_{-}$, the star exchanging them | two elements |
+| Non-Hermitian idempotents | $\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$, the star exchanging them | two elements |
 | Halving map | bijection $H(Ζ)=\tfrac12(1+Ζ)$ | two-to-one on unordered pairs |
-| Standard pair | $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$, central, primitive, complete and orthogonal | two elements |
+| Standard pair | $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$, central, primitive, complete and orthogonal | two elements |
 | Zero divisors | the non-trivial idempotents and their nonzero complex multiples | two lines |
-| Involutions | the tessarine sign and the star exchange $\Pi_{+}$ and $\Pi_{-}$; the bar fixes both; the flat sends each to the negative of the other | four involutions |
+| Involutions | the tessarine sign and the star exchange $\Pi_{\mathrm{id},+}$ and $\Pi_{\mathrm{id},-}$; the bar fixes both; the flat sends each to the negative of the other | four involutions |
 
 The article is algebraic. It does not treat the roots of the general quadratic $Ζ^{2}=Q$, which is *Square Roots of a General Element in the Algebra of the Reduced Biquaternions*; the roots of $0$ and the nilpotents, which are *Square Roots of Zero and the Nilpotents of the Algebra of the Reduced Biquaternions*; the structure of the zero-divisor set, which is *Zero Divisors of the Algebra of the Reduced Biquaternions*; or the ideals the standard idempotents generate, which are *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*. The subsection §*The Roots of Minus One* records the roots of $-1$; it is a remark, it is used nowhere, and it opens nothing.
 
@@ -62,16 +62,16 @@ A **root of $+1$** is an element $Ζ\in\mathbb{B}_{\mathrm{red}}$ with $Ζ^{2}=1
 Write the root in the idempotent coordinates,
 
 $$
-Ζ=Ζ_{+}\Pi_{+}+Ζ_{-}\Pi_{-},\qquad Ζ_{\pm}=Ζ_{\mathrm{sc}}\pmΖ_{\mathrm{vect}},
+Ζ=Ζ_{+}\Pi_{\mathrm{id},+}+Ζ_{-}\Pi_{\mathrm{id},-},\qquad Ζ_{\pm}=Ζ_{\mathrm{sc}}\pmΖ_{\mathrm{vect}},
 $$
 
-with $Ζ_{\mathrm{sc}},Ζ_{\mathrm{vect}}\in\mathbb{C}$. Because the product is componentwise in the idempotent basis and $\Pi_{\pm}^{2}=\Pi_{\pm}$, $\Pi_{+}\Pi_{-}=0$, the square is
+with $Ζ_{\mathrm{sc}},Ζ_{\mathrm{vect}}\in\mathbb{C}$. Because the product is componentwise in the idempotent basis and $\Pi_{\mathrm{id},\pm}^{2}=\Pi_{\mathrm{id},\pm}$, $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$, the square is
 
 $$
-Ζ^{2}=Ζ_{+}^{2}\Pi_{+}+Ζ_{-}^{2}\Pi_{-}.
+Ζ^{2}=Ζ_{+}^{2}\Pi_{\mathrm{id},+}+Ζ_{-}^{2}\Pi_{\mathrm{id},-}.
 $$
 
-The equation $Ζ^{2}=1=\Pi_{+}+\Pi_{-}$ is therefore equivalent to the **pair of complex equations**
+The equation $Ζ^{2}=1=\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}$ is therefore equivalent to the **pair of complex equations**
 
 $$
 Ζ_{+}^{2}=1,\qquad Ζ_{-}^{2}=1.
@@ -112,7 +112,7 @@ $$
 Ζ=+i\vec u_{\mathrm r},\qquad Ζ=-i\vec u_{\mathrm r} .
 $$
 
-They are the roots in the line $i\vec u_{\mathrm r}\mathbb{C}$, with vanishing scalar part; they are anti-fixed by the star, $Ζ^{*}=-Ζ$, hence non-Hermitian, while the bar fixes them. They give the standard idempotents $\Pi_{+}$ and $\Pi_{-}$ under the halving map.
+They are the roots in the line $i\vec u_{\mathrm r}\mathbb{C}$, with vanishing scalar part; they are anti-fixed by the star, $Ζ^{*}=-Ζ$, hence non-Hermitian, while the bar fixes them. They give the standard idempotents $\Pi_{\mathrm{id},+}$ and $\Pi_{\mathrm{id},-}$ under the halving map.
 
 ### Statement of the Theorem
 
@@ -127,13 +127,13 @@ $$
 **Proof.** The reduction gives $Ζ_{+}^{2}=1$ and $Ζ_{-}^{2}=1$, hence $Ζ_{+}\in\{+1,-1\}$ and $Ζ_{-}\in\{+1,-1\}$. The four combinations are
 
 $$
-Ζ=1\Pi_{+}+1\Pi_{-}=1,\qquad
-Ζ=1\Pi_{+}-1\Pi_{-}=i\vec u_{\mathrm r},\qquad
-Ζ=-1\Pi_{+}+1\Pi_{-}=-i\vec u_{\mathrm r},\qquad
-Ζ=-1\Pi_{+}-1\Pi_{-}=-1,
+Ζ=1\Pi_{\mathrm{id},+}+1\Pi_{\mathrm{id},-}=1,\qquad
+Ζ=1\Pi_{\mathrm{id},+}-1\Pi_{\mathrm{id},-}=i\vec u_{\mathrm r},\qquad
+Ζ=-1\Pi_{\mathrm{id},+}+1\Pi_{\mathrm{id},-}=-i\vec u_{\mathrm r},\qquad
+Ζ=-1\Pi_{\mathrm{id},+}-1\Pi_{\mathrm{id},-}=-1,
 $$
 
-where the second and third use $2\Pi_{+}-1=i\vec u_{\mathrm r}$ and $2\Pi_{-}-1=-i\vec u_{\mathrm r}$. There are no others, because the reduction is an equivalence.
+where the second and third use $2\Pi_{\mathrm{id},+}-1=i\vec u_{\mathrm r}$ and $2\Pi_{\mathrm{id},-}-1=-i\vec u_{\mathrm r}$. There are no others, because the reduction is an equivalence.
 
 The roots fall into the two following families.
 
@@ -213,138 +213,138 @@ The status of the roots is collected in the table.
 
 ## The Idempotents
 
-**The idempotents of $\mathbb{B}_{\mathrm{red}}$ are exactly the four elements $0,1,\Pi_{+},\Pi_{-}$; the standard pair is orthogonal, complete, central and primitive, and every idempotent is the image of exactly one root of $+1$ under the halving map.**
+**The idempotents of $\mathbb{B}_{\mathrm{red}}$ are exactly the four elements $0,1,\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$; the standard pair is orthogonal, complete, central and primitive, and every idempotent is the image of exactly one root of $+1$ under the halving map.**
 
-The **idempotents** of $\mathbb{B}_{\mathrm{red}}$ are the elements satisfying $\Pi^{2}=\Pi$, the square being the one of the general plain bilinear product. They correspond to projectors under multiplication, and in $\mathbb{B}_{\mathrm{red}}$ they do four separate jobs at once: they give the direct sum decompositions of the algebra into the two idempotent lines, and in particular the two minimal ideals; they classify the zero divisors, every nonzero one of which is a complex multiple of an idempotent; they are in bijection with the roots of $+1$ through the halving map, each root carrying a complete orthogonal pair, so their classification is the classification of those roots; and they carry the Peirce decomposition of the algebra. The definition and the families are the general ones of *Definitions for the Study of the Algebraic Structures over the Biquaternion $\mathbb{C}$ Space*, read here in the general plain bilinear product.
+The **idempotents** of $\mathbb{B}_{\mathrm{red}}$ are the elements satisfying $\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}}$, the square being the one of the general plain bilinear product. They correspond to projectors under multiplication, and in $\mathbb{B}_{\mathrm{red}}$ they do four separate jobs at once: they give the direct sum decompositions of the algebra into the two idempotent lines, and in particular the two minimal ideals; they classify the zero divisors, every nonzero one of which is a complex multiple of an idempotent; they are in bijection with the roots of $+1$ through the halving map, each root carrying a complete orthogonal pair, so their classification is the classification of those roots; and they carry the Peirce decomposition of the algebra. The definition and the families are the general ones of *Definitions for the Study of the Algebraic Structures over the Biquaternion $\mathbb{C}$ Space*, read here in the general plain bilinear product.
 
 ### The Definition
 
-**Definition.** An element $\Pi$ of $\mathbb{B}_{\mathrm{red}}$ is an **idempotent of the algebra of the reduced biquaternions** when
+**Definition.** An element $\Pi_{\mathrm{id}}$ of $\mathbb{B}_{\mathrm{red}}$ is an **idempotent of the algebra of the reduced biquaternions** when
 
 $$
-\Pi^{2}=\Pi .
+\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}} .
 $$
 
 The element $0$ is an idempotent, and so is the unit $1$; the two are the **trivial idempotents**. The equation names a product, and the notion is relative to it: throughout this article the product is the general plain bilinear product, the multiplication of the algebra, and another product is named where it is meant. The other three general products are *The Four Products, Their Forms and Their Algebraic Norms*.
 
-Two idempotents $\Pi,\Pi'$ are **orthogonal** when $\Pi\Pi'=\Pi'\Pi=0$; a family is **pairwise orthogonal** when its members are pairwise orthogonal, and **complete** when in addition their sum is $1$. A nonzero idempotent is **primitive** when it is not the sum of two nonzero orthogonal idempotents.
+Two idempotents $\Pi_{\mathrm{id}},\Pi_{\mathrm{id}}'$ are **orthogonal** when $\Pi_{\mathrm{id}}\Pi_{\mathrm{id}}'=\Pi_{\mathrm{id}}'\Pi_{\mathrm{id}}=0$; a family is **pairwise orthogonal** when its members are pairwise orthogonal, and **complete** when in addition their sum is $1$. A nonzero idempotent is **primitive** when it is not the sum of two nonzero orthogonal idempotents.
 
-Idempotents encode direct summands of the algebra: an idempotent $\Pi$ and its complement $1-\Pi$ split the underlying $\mathbb{C}$-module,
+Idempotents encode direct summands of the algebra: an idempotent $\Pi_{\mathrm{id}}$ and its complement $1-\Pi_{\mathrm{id}}$ split the underlying $\mathbb{C}$-module,
 
 $$
-\mathbb{B}_{\mathrm{red}}=\mathbb{B}_{\mathrm{red}}\Pi\oplus\mathbb{B}_{\mathrm{red}}(1-\Pi),\qquad \mathbb{B}_{\mathrm{red}}=\Pi\mathbb{B}_{\mathrm{red}}\oplus(1-\Pi)\mathbb{B}_{\mathrm{red}},
+\mathbb{B}_{\mathrm{red}}=\mathbb{B}_{\mathrm{red}}\Pi_{\mathrm{id}}\oplus\mathbb{B}_{\mathrm{red}}(1-\Pi_{\mathrm{id}}),\qquad \mathbb{B}_{\mathrm{red}}=\Pi_{\mathrm{id}}\mathbb{B}_{\mathrm{red}}\oplus(1-\Pi_{\mathrm{id}})\mathbb{B}_{\mathrm{red}},
 $$
 
-the same on the left and on the right because the algebra is commutative. Every idempotent is the member attached to $+1$ of the pair of a root: for $\Pi$ idempotent the element $Ζ=2\Pi-1$ is a root of $+1$, and $\Pi_{+}(Ζ)=\Pi$ while $\Pi_{-}(Ζ)=1-\Pi$.
+the same on the left and on the right because the algebra is commutative. Every idempotent is the member attached to $+1$ of the pair of a root: for $\Pi_{\mathrm{id}}$ idempotent the element $Ζ=2\Pi_{\mathrm{id}}-1$ is a root of $+1$, and $\Pi_{\mathrm{id},+}(Ζ)=\Pi_{\mathrm{id}}$ while $\Pi_{\mathrm{id},-}(Ζ)=1-\Pi_{\mathrm{id}}$.
 
 ### The Two Idempotents of a Root
 
-**A root $Ζ$ of $+1$ carries the two idempotents $\Pi_{+}(Ζ)=\tfrac12(1+Ζ)$ and $\Pi_{-}(Ζ)=\tfrac12(1-Ζ)=1-\Pi_{+}(Ζ)$; they are complete and orthogonal, their difference is the root, and the value of the pair map is an ordered complete orthogonal pair.**
+**A root $Ζ$ of $+1$ carries the two idempotents $\Pi_{\mathrm{id},+}(Ζ)=\tfrac12(1+Ζ)$ and $\Pi_{\mathrm{id},-}(Ζ)=\tfrac12(1-Ζ)=1-\Pi_{\mathrm{id},+}(Ζ)$; they are complete and orthogonal, their difference is the root, and the value of the pair map is an ordered complete orthogonal pair.**
 
 **Theorem (the two idempotents of a root).** For a root $Ζ$ of $+1$, the elements
 
 $$
-\Pi_{+}(Ζ)=\tfrac12(1+Ζ),\qquad \Pi_{-}(Ζ)=\tfrac12(1-Ζ)
+\Pi_{\mathrm{id},+}(Ζ)=\tfrac12(1+Ζ),\qquad \Pi_{\mathrm{id},-}(Ζ)=\tfrac12(1-Ζ)
 $$
 
 are idempotent, complete and orthogonal; the identities are collected in the table.
 
 | Identity | Value |
 |---|---|
-| $\Pi_{+}(Ζ)^{2}$ | $\Pi_{+}(Ζ)$ |
-| $\Pi_{-}(Ζ)^{2}$ | $\Pi_{-}(Ζ)$ |
-| $\Pi_{+}(Ζ)\Pi_{-}(Ζ)$ | $0$ |
-| $\Pi_{+}(Ζ)+\Pi_{-}(Ζ)$ | $1$ |
-| $\Pi_{+}(Ζ)-\Pi_{-}(Ζ)$ | $Ζ$ |
+| $\Pi_{\mathrm{id},+}(Ζ)^{2}$ | $\Pi_{\mathrm{id},+}(Ζ)$ |
+| $\Pi_{\mathrm{id},-}(Ζ)^{2}$ | $\Pi_{\mathrm{id},-}(Ζ)$ |
+| $\Pi_{\mathrm{id},+}(Ζ)\Pi_{\mathrm{id},-}(Ζ)$ | $0$ |
+| $\Pi_{\mathrm{id},+}(Ζ)+\Pi_{\mathrm{id},-}(Ζ)$ | $1$ |
+| $\Pi_{\mathrm{id},+}(Ζ)-\Pi_{\mathrm{id},-}(Ζ)$ | $Ζ$ |
 
 **Proof.** The idempotence is the two-line computation of the introduction; the sum is $\tfrac12(1+Ζ)+\tfrac12(1-Ζ)=1$; the product is $\tfrac14(1-Ζ^{2})=0$; and the difference is $\tfrac12(1+Ζ)-\tfrac12(1-Ζ)=Ζ$.
 
-**Corollary (the standard pair).** The standard idempotents are the pair of the root $i\vec u_{\mathrm r}$: $\Pi_{+}(i\vec u_{\mathrm r})=\Pi_{+}$ and $\Pi_{-}(i\vec u_{\mathrm r})=\Pi_{-}$.
+**Corollary (the standard pair).** The standard idempotents are the pair of the root $i\vec u_{\mathrm r}$: $\Pi_{\mathrm{id},+}(i\vec u_{\mathrm r})=\Pi_{\mathrm{id},+}$ and $\Pi_{\mathrm{id},-}(i\vec u_{\mathrm r})=\Pi_{\mathrm{id},-}$.
 
 ### The Arithmetic of the Pair
 
-**The pair of a root is complete and orthogonal, its difference is the root, and multiplication by the root acts by $+1$ on $\Pi_{+}$ and $-1$ on $\Pi_{-}$.**
+**The pair of a root is complete and orthogonal, its difference is the root, and multiplication by the root acts by $+1$ on $\Pi_{\mathrm{id},+}$ and $-1$ on $\Pi_{\mathrm{id},-}$.**
 
 The four products of the pair are collected in the multiplication table.
 
-| $\cdot$ | $\Pi_{+}$ | $\Pi_{-}$ |
+| $\cdot$ | $\Pi_{\mathrm{id},+}$ | $\Pi_{\mathrm{id},-}$ |
 |---|---|---|
-| $\Pi_{+}$ | $\Pi_{+}$ | $0$ |
-| $\Pi_{-}$ | $0$ | $\Pi_{-}$ |
+| $\Pi_{\mathrm{id},+}$ | $\Pi_{\mathrm{id},+}$ | $0$ |
+| $\Pi_{\mathrm{id},-}$ | $0$ | $\Pi_{\mathrm{id},-}$ |
 
 so the pair is orthogonal and each member is idempotent.
 
-For a root $Ζ$ and the two idempotents $\Pi_{\pm}=\tfrac12(1\pmΖ)$, the root acts on the pair by the two signs:
+For a root $Ζ$ and the two idempotents $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pmΖ)$, the root acts on the pair by the two signs:
 
 $$
-Ζ\Pi_{+}=\Pi_{+},\qquad Ζ\Pi_{-}=-\Pi_{-}.
+Ζ\Pi_{\mathrm{id},+}=\Pi_{\mathrm{id},+},\qquad Ζ\Pi_{\mathrm{id},-}=-\Pi_{\mathrm{id},-}.
 $$
 
 The action is collected in the table.
 
-| Multiplication by $Ζ$ | On $\Pi_{+}$ | On $\Pi_{-}$ |
+| Multiplication by $Ζ$ | On $\Pi_{\mathrm{id},+}$ | On $\Pi_{\mathrm{id},-}$ |
 |---|---|---|
 | left or right | $+1$ | $-1$ |
 
-So the root is $+1$ on the first idempotent and $-1$ on the second, and the algebra decomposes under multiplication by $Ζ$ into the two eigenspaces $\mathbb{C}\Pi_{+}$ and $\mathbb{C}\Pi_{-}$ with eigenvalues $+1$ and $-1$. The pair $\Pi_{\pm}$ is the spectral resolution of the root.
+So the root is $+1$ on the first idempotent and $-1$ on the second, and the algebra decomposes under multiplication by $Ζ$ into the two eigenspaces $\mathbb{C}\Pi_{\mathrm{id},+}$ and $\mathbb{C}\Pi_{\mathrm{id},-}$ with eigenvalues $+1$ and $-1$. The pair $\Pi_{\mathrm{id},\pm}$ is the spectral resolution of the root.
 
-The subalgebra spanned by the pair and the root is therefore the algebra $\mathbb{C}\Pi_{+}\oplus\mathbb{C}\Pi_{-}\cong\mathbb{C}\times\mathbb{C}$, and the root is the element $(+1,-1)$ of that algebra. In the idempotent coordinates the pair is $(1,0)$ and $(0,1)$, and the root is $(1,-1)$; the four roots are the four sign choices on the two coordinates.
+The subalgebra spanned by the pair and the root is therefore the algebra $\mathbb{C}\Pi_{\mathrm{id},+}\oplus\mathbb{C}\Pi_{\mathrm{id},-}\cong\mathbb{C}\times\mathbb{C}$, and the root is the element $(+1,-1)$ of that algebra. In the idempotent coordinates the pair is $(1,0)$ and $(0,1)$, and the root is $(1,-1)$; the four roots are the four sign choices on the two coordinates.
 
 ### The Standard Idempotents
 
-**The algebra carries the standard idempotents $\Pi_{+}=\tfrac12(1+i\vec u_{\mathrm r})$ and $\Pi_{-}=\tfrac12(1-i\vec u_{\mathrm r})$, the two idempotents of the root $i\vec u_{\mathrm r}$, with $\Pi_{+}\Pi_{-}=0$ and $\Pi_{+}+\Pi_{-}=1$; each is central and primitive.**
+**The algebra carries the standard idempotents $\Pi_{\mathrm{id},+}=\tfrac12(1+i\vec u_{\mathrm r})$ and $\Pi_{\mathrm{id},-}=\tfrac12(1-i\vec u_{\mathrm r})$, the two idempotents of the root $i\vec u_{\mathrm r}$, with $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$ and $\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}=1$; each is central and primitive.**
 
 Put
 
 $$
-\Pi_{+}=\tfrac12(1+i\vec u_{\mathrm r}),\qquad \Pi_{-}=\tfrac12(1-i\vec u_{\mathrm r}).
+\Pi_{\mathrm{id},+}=\tfrac12(1+i\vec u_{\mathrm r}),\qquad \Pi_{\mathrm{id},-}=\tfrac12(1-i\vec u_{\mathrm r}).
 $$
 
 They are the pair of the root $i\vec u_{\mathrm r}$ of $+1$, and they are the two solutions of the idempotent equation that are different from $0$ and $1$. Since $(i\vec u_{\mathrm r})^{2}=+1$,
 
 $$
-\Pi_{+}^{2}=\frac{1+2i\vec u_{\mathrm r}+(i\vec u_{\mathrm r})^{2}}{4}=\frac{2+2i\vec u_{\mathrm r}}{4}=\Pi_{+},\qquad \Pi_{-}^{2}=\Pi_{-},
+\Pi_{\mathrm{id},+}^{2}=\frac{1+2i\vec u_{\mathrm r}+(i\vec u_{\mathrm r})^{2}}{4}=\frac{2+2i\vec u_{\mathrm r}}{4}=\Pi_{\mathrm{id},+},\qquad \Pi_{\mathrm{id},-}^{2}=\Pi_{\mathrm{id},-},
 $$
 
 and
 
 $$
-\Pi_{+}\Pi_{-}=\frac{(1+i\vec u_{\mathrm r})(1-i\vec u_{\mathrm r})}{4}=\frac{1-(i\vec u_{\mathrm r})^{2}}{4}=0,\qquad \Pi_{+}+\Pi_{-}=1.
+\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=\frac{(1+i\vec u_{\mathrm r})(1-i\vec u_{\mathrm r})}{4}=\frac{1-(i\vec u_{\mathrm r})^{2}}{4}=0,\qquad \Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}=1.
 $$
 
-They are **central**, because the algebra is commutative, and **primitive**, because the corner algebras $\Pi_{\pm}\mathbb{B}_{\mathrm{red}}\Pi_{\pm}=\mathbb{C}\Pi_{\pm}$ are fields, isomorphic to $\mathbb{C}$. The properties of the pair are collected in the table.
+They are **central**, because the algebra is commutative, and **primitive**, because the corner algebras $\Pi_{\mathrm{id},\pm}\mathbb{B}_{\mathrm{red}}\Pi_{\mathrm{id},\pm}=\mathbb{C}\Pi_{\mathrm{id},\pm}$ are fields, isomorphic to $\mathbb{C}$. The properties of the pair are collected in the table.
 
-| Property | $\Pi_{+},\Pi_{-}$ |
+| Property | $\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$ |
 |---|---|
-| Orthogonal | $\Pi_{+}\Pi_{-}=0$ |
-| Complete | $\Pi_{+}+\Pi_{-}=1$ |
+| Orthogonal | $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$ |
+| Complete | $\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}=1$ |
 | Central | yes, the algebra is commutative |
-| Primitive | yes, $\Pi_{\pm}\mathbb{B}_{\mathrm{red}}\Pi_{\pm}=\mathbb{C}\Pi_{\pm}$ |
+| Primitive | yes, $\Pi_{\mathrm{id},\pm}\mathbb{B}_{\mathrm{red}}\Pi_{\mathrm{id},\pm}=\mathbb{C}\Pi_{\mathrm{id},\pm}$ |
 | Hermitian idempotent | no for the star, which exchanges them; both are fixed by the bar |
-| Zero divisor | yes, $\Pi_{+}\Pi_{-}=0$ |
-| Minimal ideals | $\mathbb{B}_{\mathrm{red}}\Pi_{\pm}=\mathbb{C}\Pi_{\pm}$ |
+| Zero divisor | yes, $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$ |
+| Minimal ideals | $\mathbb{B}_{\mathrm{red}}\Pi_{\mathrm{id},\pm}=\mathbb{C}\Pi_{\mathrm{id},\pm}$ |
 
 ### The Classification of the Idempotents
 
-**The idempotents of $\mathbb{B}_{\mathrm{red}}$ are exactly $0$, $1$, $\Pi_{+}$ and $\Pi_{-}$; there are no others.**
+**The idempotents of $\mathbb{B}_{\mathrm{red}}$ are exactly $0$, $1$, $\Pi_{\mathrm{id},+}$ and $\Pi_{\mathrm{id},-}$; there are no others.**
 
-**Theorem (the idempotents).** The solutions of $\Pi^{2}=\Pi$ are
+**Theorem (the idempotents).** The solutions of $\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}}$ are
 
 $$
-\boxed{\; \Pi=0,\qquad \Pi=1,\qquad \Pi=\Pi_{+}=\tfrac12(1+i\vec u_{\mathrm r}),\qquad \Pi=\Pi_{-}=\tfrac12(1-i\vec u_{\mathrm r}) \;},
+\boxed{\; \Pi_{\mathrm{id}}=0,\qquad \Pi_{\mathrm{id}}=1,\qquad \Pi_{\mathrm{id}}=\Pi_{\mathrm{id},+}=\tfrac12(1+i\vec u_{\mathrm r}),\qquad \Pi_{\mathrm{id}}=\Pi_{\mathrm{id},-}=\tfrac12(1-i\vec u_{\mathrm r}) \;},
 $$
 
 and there are no others.
 
-**Proof.** In the idempotent coordinates the equation is the pair $Q_{+}^{2}=Q_{+}$ and $Q_{-}^{2}=Q_{-}$; a complex number satisfies $z^{2}=z$ if and only if $z=0$ or $z=1$. The four pairs $(Q_{+},Q_{-})$ give, by $Q_{\mathrm{sc}}=\tfrac12(Q_{+}+Q_{-})$ and $Q_{\mathrm{vect}}=\tfrac12(Q_{+}-Q_{-})$,
+**Proof.** In the idempotent coordinates the equation is the pair $Q_{\mathrm{id},+}^{2}=Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}^{2}=Q_{\mathrm{id},-}$; a complex number satisfies $z^{2}=z$ if and only if $z=0$ or $z=1$. The four pairs $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ give, by $Q_{\mathrm{sc}}=\tfrac12(Q_{\mathrm{id},+}+Q_{\mathrm{id},-})$ and $Q_{\mathrm{vect}}=\tfrac12(Q_{\mathrm{id},+}-Q_{\mathrm{id},-})$,
 
 $$
-(0,0)\to \Pi=0,\quad (1,1)\to \Pi=1,\quad (1,0)\to \Pi=\Pi_{+},\quad (0,1)\to \Pi=\Pi_{-}.
+(0,0)\to \Pi_{\mathrm{id}}=0,\quad (1,1)\to \Pi_{\mathrm{id}}=1,\quad (1,0)\to \Pi_{\mathrm{id}}=\Pi_{\mathrm{id},+},\quad (0,1)\to \Pi_{\mathrm{id}}=\Pi_{\mathrm{id},-}.
 $$
 
 ### The Correspondence with the Roots of One
 
-**The halving map $H(Ζ)=\tfrac12(1+Ζ)$ is a bijection from the roots of $+1$ onto the idempotents; the pair map $Ζ\mapsto(\Pi_{+}(Ζ),\Pi_{-}(Ζ))$ is a bijection from the roots of $+1$ onto the ordered complete orthogonal pairs of idempotents; and the class $\{Ζ,-Ζ\}$ gives the same unordered pair.**
+**The halving map $H(Ζ)=\tfrac12(1+Ζ)$ is a bijection from the roots of $+1$ onto the idempotents; the pair map $Ζ\mapsto(\Pi_{\mathrm{id},+}(Ζ),\Pi_{\mathrm{id},-}(Ζ))$ is a bijection from the roots of $+1$ onto the ordered complete orthogonal pairs of idempotents; and the class $\{Ζ,-Ζ\}$ gives the same unordered pair.**
 
 **Theorem (the halving map).** The map
 
@@ -355,61 +355,61 @@ $$
 restricts to a bijection from the roots of $+1$ onto the idempotents, with
 
 $$
-H(1)=1,\qquad H(-1)=0,\qquad H(i\vec u_{\mathrm r})=\Pi_{+},\qquad H(-i\vec u_{\mathrm r})=\Pi_{-},
+H(1)=1,\qquad H(-1)=0,\qquad H(i\vec u_{\mathrm r})=\Pi_{\mathrm{id},+},\qquad H(-i\vec u_{\mathrm r})=\Pi_{\mathrm{id},-},
 $$
 
-and the inverse on the idempotents is $\Pi\mapsto 2\Pi-1$.
+and the inverse on the idempotents is $\Pi_{\mathrm{id}}\mapsto 2\Pi_{\mathrm{id}}-1$.
 
-**Proof.** The four values are direct: $\tfrac12(1+1)=1$, $\tfrac12(1-1)=0$, $\tfrac12(1+i\vec u_{\mathrm r})=\Pi_{+}$, $\tfrac12(1-i\vec u_{\mathrm r})=\Pi_{-}$. If $Ζ^{2}=1$ then $H(Ζ)^{2}=\tfrac14(1+2Ζ+Ζ^{2})=\tfrac14(2+2Ζ)=H(Ζ)$, so $H$ maps roots of $+1$ into idempotents; if $\Pi^{2}=\Pi$ then $2\Pi-1$ has $(2\Pi-1)^{2}=4\Pi^{2}-4\Pi+1=1$, so $2\Pi-1$ is a root of $+1$; and the two maps are inverse, since $H(2\Pi-1)=\tfrac12(1+2\Pi-1)=\Pi$.
+**Proof.** The four values are direct: $\tfrac12(1+1)=1$, $\tfrac12(1-1)=0$, $\tfrac12(1+i\vec u_{\mathrm r})=\Pi_{\mathrm{id},+}$, $\tfrac12(1-i\vec u_{\mathrm r})=\Pi_{\mathrm{id},-}$. If $Ζ^{2}=1$ then $H(Ζ)^{2}=\tfrac14(1+2Ζ+Ζ^{2})=\tfrac14(2+2Ζ)=H(Ζ)$, so $H$ maps roots of $+1$ into idempotents; if $\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}}$ then $2\Pi_{\mathrm{id}}-1$ has $(2\Pi_{\mathrm{id}}-1)^{2}=4\Pi_{\mathrm{id}}^{2}-4\Pi_{\mathrm{id}}+1=1$, so $2\Pi_{\mathrm{id}}-1$ is a root of $+1$; and the two maps are inverse, since $H(2\Pi_{\mathrm{id}}-1)=\tfrac12(1+2\Pi_{\mathrm{id}}-1)=\Pi_{\mathrm{id}}$.
 
 **Theorem (the pair map).** The map
 $$
-Ζ\longmapsto(\Pi_{+}(Ζ),\Pi_{-}(Ζ))
+Ζ\longmapsto(\Pi_{\mathrm{id},+}(Ζ),\Pi_{\mathrm{id},-}(Ζ))
 $$
-is a bijection from the roots of $+1$ onto the ordered pairs of idempotents that are complete and orthogonal, $\Pi_{+}+\Pi_{-}=1$ and $\Pi_{+}\Pi_{-}=0$.
+is a bijection from the roots of $+1$ onto the ordered pairs of idempotents that are complete and orthogonal, $\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}=1$ and $\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0$.
 
-**Proof.** The pair of a root is complete and orthogonal by §*The Two Idempotents of a Root*, so the map is well defined. It is injective because the root is recovered from the pair, $Ζ=\Pi_{+}(Ζ)-\Pi_{-}(Ζ)$. It is surjective because an ordered complete orthogonal pair $(\Pi_{+},\Pi_{-})$ gives $Ζ=\Pi_{+}-\Pi_{-}$, and
+**Proof.** The pair of a root is complete and orthogonal by §*The Two Idempotents of a Root*, so the map is well defined. It is injective because the root is recovered from the pair, $Ζ=\Pi_{\mathrm{id},+}(Ζ)-\Pi_{\mathrm{id},-}(Ζ)$. It is surjective because an ordered complete orthogonal pair $(\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-})$ gives $Ζ=\Pi_{\mathrm{id},+}-\Pi_{\mathrm{id},-}$, and
 $$
-Ζ^{2}=\Pi_{+}^{2}-\Pi_{+}\Pi_{-}-\Pi_{-}\Pi_{+}+\Pi_{-}^{2}=\Pi_{+}+\Pi_{-}=1,
+Ζ^{2}=\Pi_{\mathrm{id},+}^{2}-\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}-\Pi_{\mathrm{id},-}\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}^{2}=\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}=1,
 $$
 so $Ζ$ is a root of $+1$ and the pair is its pair.
 
 The pair map is a bijection, so the idempotent classification and the root classification are the same classification read through it. The four roots and the two idempotents they carry correspond as follows.
 
-| Family | Root $Ζ$ | $\Pi_{+}(Ζ)=\tfrac12(1+Ζ)$ | $\Pi_{-}(Ζ)=\tfrac12(1-Ζ)$ | Unordered pair |
+| Family | Root $Ζ$ | $\Pi_{\mathrm{id},+}(Ζ)=\tfrac12(1+Ζ)$ | $\Pi_{\mathrm{id},-}(Ζ)=\tfrac12(1-Ζ)$ | Unordered pair |
 |---|---|---|---|---|
 | Trivial roots | $1$ | $1$ | $0$ | $\{0,1\}$ |
 | Trivial roots | $-1$ | $0$ | $1$ | $\{0,1\}$ |
-| Non-trivial roots | $i\vec u_{\mathrm r}$ | $\Pi_{+}$ | $\Pi_{-}$ | $\{\Pi_{+},\Pi_{-}\}$ |
-| Non-trivial roots | $-i\vec u_{\mathrm r}$ | $\Pi_{-}$ | $\Pi_{+}$ | $\{\Pi_{+},\Pi_{-}\}$ |
+| Non-trivial roots | $i\vec u_{\mathrm r}$ | $\Pi_{\mathrm{id},+}$ | $\Pi_{\mathrm{id},-}$ | $\{\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}\}$ |
+| Non-trivial roots | $-i\vec u_{\mathrm r}$ | $\Pi_{\mathrm{id},-}$ | $\Pi_{\mathrm{id},+}$ | $\{\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}\}$ |
 
-The root column is a bijection onto the idempotents; the last column is two-to-one. The root is recovered from the ordered pair as the difference of its members, $Ζ=\Pi_{+}(Ζ)-\Pi_{-}(Ζ)$, and the unordered pair loses the sign of the root and nothing else. The roots of $+1$ and the idempotents meet in the single element $1$, the fixed point of the halving map.
+The root column is a bijection onto the idempotents; the last column is two-to-one. The root is recovered from the ordered pair as the difference of its members, $Ζ=\Pi_{\mathrm{id},+}(Ζ)-\Pi_{\mathrm{id},-}(Ζ)$, and the unordered pair loses the sign of the root and nothing else. The roots of $+1$ and the idempotents meet in the single element $1$, the fixed point of the halving map.
 
 ### The Families of Idempotents
 
-**The idempotents fall into two families, the trivial idempotents $0,1$ and the standard idempotents $\Pi_{\pm}$; both are finite.**
+**The idempotents fall into two families, the trivial idempotents $0,1$ and the standard idempotents $\Pi_{\mathrm{id},\pm}$; both are finite.**
 
 The idempotents fall into the two following families.
 
 | Family | Form | Real parameters | Size | Position | Fixed by the star? |
 |---|---|---|---|---|---|
 | Trivial idempotents | $0,1$ | none | two elements | the scalar line | yes |
-| Standard idempotents | $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | none | two elements | the two idempotent lines | no |
+| Standard idempotents | $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | none | two elements | the two idempotent lines | no |
 
-The idempotents form a **finite set of four elements**, not a positive-dimensional family. The reason is visible in the classification: the idempotent equation forces $Q_{+}\in\{0,1\}$ and $Q_{-}\in\{0,1\}$, because each idempotent coordinate is a scalar and the equation $X^{2}=X$ has only the solutions $0$ and $1$; there is only the single declared axis and no full vector sector to vary independently. In the four-dimensional biquaternion algebra the non-trivial idempotents form a two-real-parameter Hermitian family and a four-real-parameter non-Hermitian family; here the non-trivial idempotents collapse to the two points $\Pi_{+},\Pi_{-}$. The idempotents are the indicator functions of the subsets of a two-point set under $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\oplus\mathbb{C}$:
+The idempotents form a **finite set of four elements**, not a positive-dimensional family. The reason is visible in the classification: the idempotent equation forces $Q_{\mathrm{id},+}\in\{0,1\}$ and $Q_{\mathrm{id},-}\in\{0,1\}$, because each idempotent coordinate is a scalar and the equation $X^{2}=X$ has only the solutions $0$ and $1$; there is only the single declared axis and no full vector sector to vary independently. In the four-dimensional biquaternion algebra the non-trivial idempotents form a two-real-parameter Hermitian family and a four-real-parameter non-Hermitian family; here the non-trivial idempotents collapse to the two points $\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$. The idempotents are the indicator functions of the subsets of a two-point set under $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\oplus\mathbb{C}$:
 
 $$
-0\longmapsto(0,0),\qquad \Pi_{+}\longmapsto(1,0),\qquad \Pi_{-}\longmapsto(0,1),\qquad 1\longmapsto(1,1).
+0\longmapsto(0,0),\qquad \Pi_{\mathrm{id},+}\longmapsto(1,0),\qquad \Pi_{\mathrm{id},-}\longmapsto(0,1),\qquad 1\longmapsto(1,1).
 $$
 
 ### Idempotents and Their Projectors
 
 **Every idempotent is the member attached to $+1$ of the pair of a root, and its complement the member attached to $-1$; the two standard idempotents carry the two projections that resolve the identity.**
 
-An idempotent $\Pi$ acts by multiplication as a **projector**: $\Pi^{2}=\Pi$, so $L_{\Pi}$ is the identity on its image and annihilates its kernel. Its complement $1-\Pi$ is also an idempotent, and $\Pi(1-\Pi)=0$, so the pair gives the direct-sum decomposition
+An idempotent $\Pi_{\mathrm{id}}$ acts by multiplication as a **projector**: $\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}}$, so $L_{\Pi_{\mathrm{id}}}$ is the identity on its image and annihilates its kernel. Its complement $1-\Pi_{\mathrm{id}}$ is also an idempotent, and $\Pi_{\mathrm{id}}(1-\Pi_{\mathrm{id}})=0$, so the pair gives the direct-sum decomposition
 
 $$
-\mathbb{B}_{\mathrm{red}}=\mathbb{B}_{\mathrm{red}}\Pi\oplus\mathbb{B}_{\mathrm{red}}(1-\Pi),
+\mathbb{B}_{\mathrm{red}}=\mathbb{B}_{\mathrm{red}}\Pi_{\mathrm{id}}\oplus\mathbb{B}_{\mathrm{red}}(1-\Pi_{\mathrm{id}}),
 $$
 
 the same on the left and on the right because the algebra is commutative.
@@ -417,8 +417,8 @@ the same on the left and on the right because the algebra is commutative.
 For the standard pair the projections are the projections onto the two idempotent lines,
 
 $$
-P_{+}:\breve Q\longmapsto \breve Q\Pi_{+}=Q_{+}\Pi_{+},\qquad
-P_{-}:\breve Q\longmapsto \breve Q\Pi_{-}=Q_{-}\Pi_{-},
+P_{+}:\breve Q\longmapsto \breve Q\Pi_{\mathrm{id},+}=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+},\qquad
+P_{-}:\breve Q\longmapsto \breve Q\Pi_{\mathrm{id},-}=Q_{\mathrm{id},-}\Pi_{\mathrm{id},-},
 $$
 
 with
@@ -431,16 +431,16 @@ The identity $P_{+}+P_{-}=\mathrm{id}$ is the **resolution of the identity**, an
 
 | Projector | Formula | Image | Kernel |
 |---|---|---|---|
-| $P_{+}$ | $\breve Q\mapsto \breve Q\Pi_{+}$ | $\mathbb{C}\Pi_{+}$ | $\mathbb{C}\Pi_{-}$ |
-| $P_{-}$ | $\breve Q\mapsto \breve Q\Pi_{-}$ | $\mathbb{C}\Pi_{-}$ | $\mathbb{C}\Pi_{+}$ |
+| $P_{+}$ | $\breve Q\mapsto \breve Q\Pi_{\mathrm{id},+}$ | $\mathbb{C}\Pi_{\mathrm{id},+}$ | $\mathbb{C}\Pi_{\mathrm{id},-}$ |
+| $P_{-}$ | $\breve Q\mapsto \breve Q\Pi_{\mathrm{id},-}$ | $\mathbb{C}\Pi_{\mathrm{id},-}$ | $\mathbb{C}\Pi_{\mathrm{id},+}$ |
 
 The decomposition of a general element reads
 
 $$
-\breve Q=P_{+}(\breve Q)+P_{-}(\breve Q)=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})\Pi_{+}+(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})\Pi_{-},
+\breve Q=P_{+}(\breve Q)+P_{-}(\breve Q)=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})\Pi_{\mathrm{id},+}+(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})\Pi_{\mathrm{id},-},
 $$
 
-the idempotent coordinates of *Reduced Biquaternion Space*. The Peirce decomposition of a pair of idempotents, with the four subspaces $\Pi\mathbb{B}_{\mathrm{red}}\Pi$, $\Pi\mathbb{B}_{\mathrm{red}}(1-\Pi)$, $(1-\Pi)\mathbb{B}_{\mathrm{red}}\Pi$ and $(1-\Pi)\mathbb{B}_{\mathrm{red}}(1-\Pi)$, is *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*; here only the two projections and the two lines they carry are read.
+the idempotent coordinates of *Reduced Biquaternion Space*. The Peirce decomposition of a pair of idempotents, with the four subspaces $\Pi_{\mathrm{id}}\mathbb{B}_{\mathrm{red}}\Pi_{\mathrm{id}}$, $\Pi_{\mathrm{id}}\mathbb{B}_{\mathrm{red}}(1-\Pi_{\mathrm{id}})$, $(1-\Pi_{\mathrm{id}})\mathbb{B}_{\mathrm{red}}\Pi_{\mathrm{id}}$ and $(1-\Pi_{\mathrm{id}})\mathbb{B}_{\mathrm{red}}(1-\Pi_{\mathrm{id}})$, is *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*; here only the two projections and the two lines they carry are read.
 
 ### Idempotents and the Zero Divisors
 
@@ -449,21 +449,21 @@ the idempotent coordinates of *Reduced Biquaternion Space*. The Peirce decomposi
 A non-trivial idempotent is a zero divisor, since
 
 $$
-\Pi_{+}(1-\Pi_{+})=\Pi_{+}\Pi_{-}=0,\qquad \Pi_{+}\neq0,\qquad 1-\Pi_{+}=\Pi_{-}\neq0,
+\Pi_{\mathrm{id},+}(1-\Pi_{\mathrm{id},+})=\Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0,\qquad \Pi_{\mathrm{id},+}\neq0,\qquad 1-\Pi_{\mathrm{id},+}=\Pi_{\mathrm{id},-}\neq0,
 $$
 
-and symmetrically for $\Pi_{-}$. Conversely, every zero divisor is a nonzero complex multiple of one of the two non-trivial idempotents:
+and symmetrically for $\Pi_{\mathrm{id},-}$. Conversely, every zero divisor is a nonzero complex multiple of one of the two non-trivial idempotents:
 
 $$
-\mathcal{Z}=\mathbb{C}^{\times}\Pi_{+}\cup\mathbb{C}^{\times}\Pi_{-}.
+\mathcal{Z}=\mathbb{C}^{\times}\Pi_{\mathrm{id},+}\cup\mathbb{C}^{\times}\Pi_{\mathrm{id},-}.
 $$
 
 The two kinds of zero divisor are collected in the table.
 
 | Zero divisor | Form | Relation to the idempotents |
 |---|---|---|
-| Non-trivial idempotents | $\Pi_{+},\Pi_{-}$ | the primitive zero divisors |
-| All nonzero multiples | $\mathbb{C}^{\times}\Pi_{+}\cup\mathbb{C}^{\times}\Pi_{-}$ | every zero divisor |
+| Non-trivial idempotents | $\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$ | the primitive zero divisors |
+| All nonzero multiples | $\mathbb{C}^{\times}\Pi_{\mathrm{id},+}\cup\mathbb{C}^{\times}\Pi_{\mathrm{id},-}$ | every zero divisor |
 
 That statement, with its proof and the structure of the zero-divisor set, is *Zero Divisors of the Algebra of the Reduced Biquaternions*; the present article records only that the non-trivial idempotents are the primitive zero divisors.
 
@@ -474,21 +474,21 @@ That statement, with its proof and the structure of the zero-divisor set, is *Ze
 The principal ideals
 
 $$
-\mathbb{B}_{\mathrm{red}}\Pi_{+}=\mathbb{C}\Pi_{+},\qquad \mathbb{B}_{\mathrm{red}}\Pi_{-}=\mathbb{C}\Pi_{-}
+\mathbb{B}_{\mathrm{red}}\Pi_{\mathrm{id},+}=\mathbb{C}\Pi_{\mathrm{id},+},\qquad \mathbb{B}_{\mathrm{red}}\Pi_{\mathrm{id},-}=\mathbb{C}\Pi_{\mathrm{id},-}
 $$
 
 are the two non-trivial minimal ideals, and
 
 $$
-\boxed{\; \mathbb{B}_{\mathrm{red}}=\mathbb{B}_{\mathrm{red}}\Pi_{+}\oplus\mathbb{B}_{\mathrm{red}}\Pi_{-} \;}
+\boxed{\; \mathbb{B}_{\mathrm{red}}=\mathbb{B}_{\mathrm{red}}\Pi_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{red}}\Pi_{\mathrm{id},-} \;}
 $$
 
 is the direct sum of the two copies of $\mathbb{C}$. The two ideals are collected in the table.
 
 | Ideal | Generator | Form | Minimality |
 |---|---|---|---|
-| Two-sided | $\Pi_{+}$ | $\mathbb{B}_{\mathrm{red}}\Pi_{+}=\mathbb{C}\Pi_{+}$ | yes |
-| Two-sided | $\Pi_{-}$ | $\mathbb{B}_{\mathrm{red}}\Pi_{-}=\mathbb{C}\Pi_{-}$ | yes |
+| Two-sided | $\Pi_{\mathrm{id},+}$ | $\mathbb{B}_{\mathrm{red}}\Pi_{\mathrm{id},+}=\mathbb{C}\Pi_{\mathrm{id},+}$ | yes |
+| Two-sided | $\Pi_{\mathrm{id},-}$ | $\mathbb{B}_{\mathrm{red}}\Pi_{\mathrm{id},-}=\mathbb{C}\Pi_{\mathrm{id},-}$ | yes |
 
 The minimality is proved in *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*, where the idempotents, the Peirce decomposition and the failure of simplicity are developed together.
 
@@ -496,22 +496,22 @@ The minimality is proved in *Ideals and Peirce Decomposition of the Algebra of t
 
 **The tessarine sign and the star both exchange the two non-trivial idempotents, and only the bar fixes every idempotent.**
 
-**Theorem.** $\Pi_{\mathrm{ts},+}=\Pi_{-}=\Pi_{+}^{*}$, $\Pi_{\mathrm{ts},-}=\Pi_{+}=\Pi_{-}^{*}$, and $\overline{\Pi_{+}}=\Pi_{+}$, $\overline{\Pi_{-}}=\Pi_{-}$; the flat sends each idempotent to the negative of the other, $\Pi_{+}^{\flat}=-\Pi_{-}$ and $\Pi_{-}^{\flat}=-\Pi_{+}$, which is not an idempotent.
+**Theorem.** $(\Pi_{\mathrm{id},+})_{\mathrm{ts}}=\Pi_{\mathrm{id},-}=\Pi_{\mathrm{id},+}^{*}$, $(\Pi_{\mathrm{id},-})_{\mathrm{ts}}=\Pi_{\mathrm{id},+}=\Pi_{\mathrm{id},-}^{*}$, and $\overline{\Pi_{\mathrm{id},+}}=\Pi_{\mathrm{id},+}$, $\overline{\Pi_{\mathrm{id},-}}=\Pi_{\mathrm{id},-}$; the flat sends each idempotent to the negative of the other, $\Pi_{\mathrm{id},+}^{\flat}=-\Pi_{\mathrm{id},-}$ and $\Pi_{\mathrm{id},-}^{\flat}=-\Pi_{\mathrm{id},+}$, which is not an idempotent.
 
-**Proof.** $\Pi_{\mathrm{ts},+}=\tfrac12(1+i\vec u_{\mathrm r})_{\mathrm{ts}}=\tfrac12(1-i\vec u_{\mathrm r})=\Pi_{-}$, and $\Pi_{\mathrm{ts},-}=\Pi_{+}$ (*The Two Involutions and the Group of Involutions*); the bar conjugates the coefficients of $\Pi_{\pm}=\tfrac12\pm\tfrac12 i\vec u_{\mathrm r}$, which are real, so it fixes each idempotent; the star is $\bar{\cdot}\circ{}_{\mathrm{ts}}$, so $\Pi_{+}^{*}=\overline{\Pi_{\mathrm{ts},+}}=\overline{\Pi_{-}}=\Pi_{-}$ and $\Pi_{-}^{*}=\Pi_{+}$, the star exchanging the two as the tessarine sign does. The flat is $-{}^{*}$, so it sends each idempotent to the negative of the other.
+**Proof.** $(\Pi_{\mathrm{id},+})_{\mathrm{ts}}=\tfrac12(1+i\vec u_{\mathrm r})_{\mathrm{ts}}=\tfrac12(1-i\vec u_{\mathrm r})=\Pi_{\mathrm{id},-}$, and $(\Pi_{\mathrm{id},-})_{\mathrm{ts}}=\Pi_{\mathrm{id},+}$ (*The Two Involutions and the Group of Involutions*); the bar conjugates the coefficients of $\Pi_{\mathrm{id},\pm}=\tfrac12\pm\tfrac12 i\vec u_{\mathrm r}$, which are real, so it fixes each idempotent; the star is $\bar{\cdot}\circ{}_{\mathrm{ts}}$, so $\Pi_{\mathrm{id},+}^{*}=\overline{(\Pi_{\mathrm{id},+})_{\mathrm{ts}}}=\overline{\Pi_{\mathrm{id},-}}=\Pi_{\mathrm{id},-}$ and $\Pi_{\mathrm{id},-}^{*}=\Pi_{\mathrm{id},+}$, the star exchanging the two as the tessarine sign does. The flat is $-{}^{*}$, so it sends each idempotent to the negative of the other.
 
 The action of the involutions on the idempotents is collected in the table.
 
-| Involution | $0$ | $1$ | $\Pi_{+}$ | $\Pi_{-}$ |
+| Involution | $0$ | $1$ | $\Pi_{\mathrm{id},+}$ | $\Pi_{\mathrm{id},-}$ |
 |---|---|---|---|---|
-| bar $\bar{\cdot}$ | $0$ | $1$ | $\Pi_{+}$ | $\Pi_{-}$ |
-| tessarine sign ${}_{\mathrm{ts}}$ | $0$ | $1$ | $\Pi_{-}$ | $\Pi_{+}$ |
-| star ${}^{*}$ | $0$ | $1$ | $\Pi_{-}$ | $\Pi_{+}$ |
-| flat ${}^{\flat}$ | $0$ | $-1$ | $-\Pi_{-}$ | $-\Pi_{+}$ |
+| bar $\bar{\cdot}$ | $0$ | $1$ | $\Pi_{\mathrm{id},+}$ | $\Pi_{\mathrm{id},-}$ |
+| tessarine sign ${}_{\mathrm{ts}}$ | $0$ | $1$ | $\Pi_{\mathrm{id},-}$ | $\Pi_{\mathrm{id},+}$ |
+| star ${}^{*}$ | $0$ | $1$ | $\Pi_{\mathrm{id},-}$ | $\Pi_{\mathrm{id},+}$ |
+| flat ${}^{\flat}$ | $0$ | $-1$ | $-\Pi_{\mathrm{id},-}$ | $-\Pi_{\mathrm{id},+}$ |
 
 The trivial idempotents $0$ and $1$ are fixed by the bar, the tessarine sign and the star; the flat fixes $0$ and sends $1$ to $-1$.
 
-**Corollary (the involution swaps the two lines).** The tessarine sign restricts to a $\mathbb{C}$-linear exchange of the two idempotent lines, $\mathbb{C}\Pi_{+}\leftrightarrow\mathbb{C}\Pi_{-}$, and the two lines are therefore conjugate under the intrinsic conjugate.
+**Corollary (the involution swaps the two lines).** The tessarine sign restricts to a $\mathbb{C}$-linear exchange of the two idempotent lines, $\mathbb{C}\Pi_{\mathrm{id},+}\leftrightarrow\mathbb{C}\Pi_{\mathrm{id},-}$, and the two lines are therefore conjugate under the intrinsic conjugate.
 
 ## Summary
 
@@ -520,13 +520,13 @@ The trivial idempotents $0$ and $1$ are fixed by the bar, the tessarine sign and
 | Roots of $+1$ | $1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}$ |
 | Roots of $-1$ | $i,-i,-\vec u_{\mathrm r},+\vec u_{\mathrm r}$ |
 | Root set | group $(\mathbb{Z}/2\mathbb{Z})^{2}$, every non-identity element of order $2$ |
-| Idempotents | $0,1,\Pi_{+},\Pi_{-}$ |
+| Idempotents | $0,1,\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$ |
 | Hermitian idempotents | $0,1$, the star fixing them |
-| Non-Hermitian idempotents | $\Pi_{+},\Pi_{-}$, the star exchanging them |
-| Halving map | bijection $H(Ζ)=\tfrac12(1+Ζ)$, inverse $H^{-1}(\Pi)=2\Pi-1$ |
-| Standard pair | central, primitive, complete and orthogonal; $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_{+}\oplus\mathbb{C}\Pi_{-}$ |
+| Non-Hermitian idempotents | $\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$, the star exchanging them |
+| Halving map | bijection $H(Ζ)=\tfrac12(1+Ζ)$, inverse $H^{-1}(\Pi_{\mathrm{id}})=2\Pi_{\mathrm{id}}-1$ |
+| Standard pair | central, primitive, complete and orthogonal; $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_{\mathrm{id},+}\oplus\mathbb{C}\Pi_{\mathrm{id},-}$ |
 | Zero divisors | the non-trivial idempotents and their nonzero complex multiples |
-| Involutions | the tessarine sign and the star exchange $\Pi_{+}$ and $\Pi_{-}$; the bar fixes both; the flat sends each to the negative of the other |
+| Involutions | the tessarine sign and the star exchange $\Pi_{\mathrm{id},+}$ and $\Pi_{\mathrm{id},-}$; the bar fixes both; the flat sends each to the negative of the other |
 
 The roots of $+1$ in the general plain algebra are the four elements
 
@@ -539,18 +539,18 @@ and they form the group $(\mathbb{Z}/2\mathbb{Z})^{2}$ under multiplication; the
 The idempotents are the four elements
 
 $$
-0,\qquad 1,\qquad \Pi_{+}=\tfrac12(1+i\vec u_{\mathrm r}),\qquad \Pi_{-}=\tfrac12(1-i\vec u_{\mathrm r}),
+0,\qquad 1,\qquad \Pi_{\mathrm{id},+}=\tfrac12(1+i\vec u_{\mathrm r}),\qquad \Pi_{\mathrm{id},-}=\tfrac12(1-i\vec u_{\mathrm r}),
 $$
 
 and the two non-trivial ones are complementary, orthogonal and zero divisors,
 
 $$
-\Pi_{+}^{2}=\Pi_{+},\qquad \Pi_{-}^{2}=\Pi_{-},\qquad \Pi_{+}\Pi_{-}=0,\qquad \Pi_{+}+\Pi_{-}=1 .
+\Pi_{\mathrm{id},+}^{2}=\Pi_{\mathrm{id},+},\qquad \Pi_{\mathrm{id},-}^{2}=\Pi_{\mathrm{id},-},\qquad \Pi_{\mathrm{id},+}\Pi_{\mathrm{id},-}=0,\qquad \Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}=1 .
 $$
 
-Each root $Ζ$ of $+1$ carries the two idempotents $\Pi_{+}(Ζ)=\tfrac12(1+Ζ)$ and $\Pi_{-}(Ζ)=\tfrac12(1-Ζ)=1-\Pi_{+}(Ζ)$, a complete orthogonal pair whose difference is the root; the **halving map** $H(Ζ)=\tfrac12(1+Ζ)$ is a bijection from the roots of $+1$ onto the idempotents, with inverse $H^{-1}(\Pi)=2\Pi-1$, and the class $\{Ζ,-Ζ\}$ gives the same unordered pair. The four roots give the two unordered pairs $\{0,1\}$ and $\{\Pi_{+},\Pi_{-}\}$.
+Each root $Ζ$ of $+1$ carries the two idempotents $\Pi_{\mathrm{id},+}(Ζ)=\tfrac12(1+Ζ)$ and $\Pi_{\mathrm{id},-}(Ζ)=\tfrac12(1-Ζ)=1-\Pi_{\mathrm{id},+}(Ζ)$, a complete orthogonal pair whose difference is the root; the **halving map** $H(Ζ)=\tfrac12(1+Ζ)$ is a bijection from the roots of $+1$ onto the idempotents, with inverse $H^{-1}(\Pi_{\mathrm{id}})=2\Pi_{\mathrm{id}}-1$, and the class $\{Ζ,-Ζ\}$ gives the same unordered pair. The four roots give the two unordered pairs $\{0,1\}$ and $\{\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}\}$.
 
-Each idempotent $\Pi$ carries the projector $P_{\Pi}(\breve Q)=\Pi\breve Q$, with $P_{\Pi}^{2}=P_{\Pi}$, $P_{+}+P_{-}=\mathrm{id}$ and $P_{+}P_{-}=0$; the explicit projections are $P_{+}(\breve Q)=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})\Pi_{+}$ and $P_{-}(\breve Q)=(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})\Pi_{-}$, and they give the resolution of the identity and the decomposition $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_{+}\oplus\mathbb{C}\Pi_{-}$. The two lines are the two minimal ideals, and the standard pair is central, primitive and complete. The trivial idempotents are Hermitian, fixed by the star, and the non-trivial ones are non-Hermitian, exchanged by it. The non-trivial idempotents are the primitive zero divisors, and every zero divisor is a nonzero complex multiple of one of them. The **tessarine sign** and the **star** both exchange the two non-trivial idempotents, $\Pi_{\mathrm{ts},+}=\Pi_{-}=\Pi_{+}^{*}$ and $\Pi_{\mathrm{ts},-}=\Pi_{+}=\Pi_{-}^{*}$, while only the bar fixes each idempotent, $\overline{\Pi_{+}}=\Pi_{+}$ and $\overline{\Pi_{-}}=\Pi_{-}$.
+Each idempotent $\Pi_{\mathrm{id}}$ carries the projector $P_{\Pi_{\mathrm{id}}}(\breve Q)=\Pi_{\mathrm{id}}\breve Q$, with $P_{\Pi_{\mathrm{id}}}^{2}=P_{\Pi_{\mathrm{id}}}$, $P_{+}+P_{-}=\mathrm{id}$ and $P_{+}P_{-}=0$; the explicit projections are $P_{+}(\breve Q)=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})\Pi_{\mathrm{id},+}$ and $P_{-}(\breve Q)=(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})\Pi_{\mathrm{id},-}$, and they give the resolution of the identity and the decomposition $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_{\mathrm{id},+}\oplus\mathbb{C}\Pi_{\mathrm{id},-}$. The two lines are the two minimal ideals, and the standard pair is central, primitive and complete. The trivial idempotents are Hermitian, fixed by the star, and the non-trivial ones are non-Hermitian, exchanged by it. The non-trivial idempotents are the primitive zero divisors, and every zero divisor is a nonzero complex multiple of one of them. The **tessarine sign** and the **star** both exchange the two non-trivial idempotents, $(\Pi_{\mathrm{id},+})_{\mathrm{ts}}=\Pi_{\mathrm{id},-}=\Pi_{\mathrm{id},+}^{*}$ and $(\Pi_{\mathrm{id},-})_{\mathrm{ts}}=\Pi_{\mathrm{id},+}=\Pi_{\mathrm{id},-}^{*}$, while only the bar fixes each idempotent, $\overline{\Pi_{\mathrm{id},+}}=\Pi_{\mathrm{id},+}$ and $\overline{\Pi_{\mathrm{id},-}}=\Pi_{\mathrm{id},-}$.
 
 ## Summary of Notation
 
@@ -561,17 +561,17 @@ Each idempotent $\Pi$ carries the projector $P_{\Pi}(\breve Q)=\Pi\breve Q$, wit
 | $Ζ$ | A root of $+1$, $Ζ^{2}=1$ |
 | $\mathcal{R}_{+1}=\{1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}\}$ | The four roots of $+1$, a group $(\mathbb{Z}/2\mathbb{Z})^{2}$ |
 | $Ζ_{\pm}$ | The idempotent coordinates of the root $Ζ$ |
-| $\Pi$ | An idempotent, $\Pi^{2}=\Pi$ |
-| Hermitian idempotent | An idempotent fixed by the star, $\Pi^{*}=\Pi$ |
-| $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | The standard idempotents |
-| $\Pi_{\pm}(Ζ)=\tfrac12(1\pmΖ)$ | The two idempotents carried by the root $Ζ$ |
-| $\Pi_{+}(Ζ)+\Pi_{-}(Ζ)=1$, $\Pi_{+}(Ζ)\Pi_{-}(Ζ)=0$ | Completeness and orthogonality of the pair |
-| $Ζ=\Pi_{+}(Ζ)-\Pi_{-}(Ζ)$ | The root as the difference of its pair |
+| $\Pi_{\mathrm{id}}$ | An idempotent, $\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}}$ |
+| Hermitian idempotent | An idempotent fixed by the star, $\Pi_{\mathrm{id}}^{*}=\Pi_{\mathrm{id}}$ |
+| $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | The standard idempotents |
+| $\Pi_{\mathrm{id},\pm}(Ζ)=\tfrac12(1\pmΖ)$ | The two idempotents carried by the root $Ζ$ |
+| $\Pi_{\mathrm{id},+}(Ζ)+\Pi_{\mathrm{id},-}(Ζ)=1$, $\Pi_{\mathrm{id},+}(Ζ)\Pi_{\mathrm{id},-}(Ζ)=0$ | Completeness and orthogonality of the pair |
+| $Ζ=\Pi_{\mathrm{id},+}(Ζ)-\Pi_{\mathrm{id},-}(Ζ)$ | The root as the difference of its pair |
 | $H(Ζ)=\tfrac12(1+Ζ)$ | The halving map from the roots of $+1$ to the idempotents |
-| $H^{-1}(\Pi)=2\Pi-1$ | The inverse halving map |
-| $P_{\Pi}(\breve Q)=\Pi\breve Q$ | The projector carried by an idempotent |
+| $H^{-1}(\Pi_{\mathrm{id}})=2\Pi_{\mathrm{id}}-1$ | The inverse halving map |
+| $P_{\Pi_{\mathrm{id}}}(\breve Q)=\Pi_{\mathrm{id}}\breve Q$ | The projector carried by an idempotent |
 | $P_{+}+P_{-}=\mathrm{id}$ | The resolution of the identity |
-| $\mathbb{C}\Pi_{+}\oplus\mathbb{C}\Pi_{-}$ | The direct sum, the two minimal ideals |
+| $\mathbb{C}\Pi_{\mathrm{id},+}\oplus\mathbb{C}\Pi_{\mathrm{id},-}$ | The direct sum, the two minimal ideals |
 
 ## Further Reading
 

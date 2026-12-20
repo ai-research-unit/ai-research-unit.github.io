@@ -8,6 +8,8 @@
 
 <a href="../articles_maths/the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>
 
+<a href="../articles_maths/the-three-canonical-forms-on-c2.html">The Three Canonical Forms on $\mathbb{C}^2$</a>
+
 <a href="../articles_maths/the-complex-structure-j-on-c2.html">The Complex Structure $J$ on $\mathbb{C}^{2}$</a>
 
 <a href="../articles_maths/the-subspaces-of-c2.html">The Subspaces of $\mathbb{C}^{2}$</a>
@@ -32,6 +34,8 @@
 
 <a href="../articles_maths/the-tensor-square-of-c2.html">The Tensor Square of $\mathbb{C}^{2}$</a>
 
+<a href="../articles_maths/the-three-forms-on-the-square-of-two-qubits.html">The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Factor Concurrence</a>
+
 <a href="../articles_maths/the-exterior-square-and-the-symplectic-form-on-c2.html">The Exterior Square and the Symplectic Form on $\mathbb{C}^{2}$</a>
 
 <a href="../articles_maths/the-classical-groups-of-c2.html">The Classical Groups of $\mathbb{C}^{2}$</a>
@@ -41,6 +45,12 @@
 #### Matrix Representations
 
 <a href="../articles_maths/c2-as-the-defining-representation-of-m2c.html">$\mathbb{C}^{2}$ as the Defining Representation of $\mathsf{M}_{2}(\mathbb{C})$</a>
+
+<a href="../articles_maths/m2c-defining-representation.html">$M_2(\mathbb{C})$ Defining Representation</a>
+
+<a href="../articles_maths/m2c-defining-representation-products-forms-norms.html">$M_2(\mathbb{C})$ Defining Representation : Products, Forms and Norms</a>
+
+<a href="../articles_maths/m2c-defining-representation-operators.html">$M_2(\mathbb{C})$ Defining Representation : Operators</a>
 
 ### Topology
 
@@ -77,3 +87,5 @@
 ### Fractal Geometry
 
 <a href="../articles_maths/the-polynomial-maps-of-c2.html">The Polynomial Maps of $\mathbb{C}^{2}$</a>
+
+<a href="../articles_maths/the-henon-maps.html">The Hénon Maps</a>

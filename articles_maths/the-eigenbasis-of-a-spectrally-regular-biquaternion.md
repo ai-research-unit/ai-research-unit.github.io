@@ -125,36 +125,36 @@ $$
 Each corner is a complex line (*Peirce Decompositions of the Biquaternion Algebra*), and the direct sum is the algebra:
 
 $$
-\mathbb{B}=\mathbb{B}_{++}\oplus\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\oplus\mathbb{B}_{--}.
+\mathbb{B}=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}\oplus\mathbb{B}_{\mathrm{id},-}.
 $$
 
 In the eigenbasis of the next section the four corners are spanned by the four basis vectors. The two diagonal corners are spanned by the idempotents themselves:
 
 $$
-\mathbb{B}_{++}=\mathbb{C}\tilde\Pi_{\mathrm{id},+},\qquad
-\mathbb{B}_{--}=\mathbb{C}\tilde\Pi_{\mathrm{id},-}.
+\mathbb{B}_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+},\qquad
+\mathbb{B}_{\mathrm{id},-}=\mathbb{C}\tilde\Pi_{\mathrm{id},-}.
 $$
 
 The two mixed corners are the ones that carry the nilpotents:
 
 $$
-\mathbb{B}_{+-}=\mathbb{C}\vec\Pi_{\mathrm{nil},-},\qquad
-\mathbb{B}_{-+}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}.
+\mathbb{B}_{\mathrm{nil},+}=\mathbb{C}\vec\Pi_{\mathrm{nil},-},\qquad
+\mathbb{B}_{\mathrm{nil},-}=\mathbb{C}\vec\Pi_{\mathrm{nil},+}.
 $$
 
-The order of the indices is fixed by $\mathbb{B}_{+-}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}$: the first index is the left multiplication side, the second the right multiplication side.
+The order of the indices is fixed by $\mathbb{B}_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}$: the first index is the left multiplication side, the second the right multiplication side.
 
 ### The Nilpotent Pair
 
-**Lemma (one generator determines the other).** Let $0\neq u\in\mathbb{B}_{-+}$. Then there is a unique $v\in\mathbb{B}_{+-}$ with $uv=\tilde\Pi_{\mathrm{id},-}$. It satisfies
+**Lemma (one generator determines the other).** Let $0\neq u\in\mathbb{B}_{\mathrm{nil},-}$. Then there is a unique $v\in\mathbb{B}_{\mathrm{nil},+}$ with $uv=\tilde\Pi_{\mathrm{id},-}$. It satisfies
 
 $$
 vu=\tilde\Pi_{\mathrm{id},+},\qquad v^2=0.
 $$
 
-*Proof.* The map $\mathbb{B}_{+-}\to\mathbb{C}\tilde\Pi_{\mathrm{id},-}$, $x\mapsto ux$, is linear between complex lines. It is non-zero: if $u\mathbb{B}_{+-}=0$, then for every $b\in\mathbb{B}$ the element $\tilde\Pi_{\mathrm{id},+b}\tilde\Pi_{\mathrm{id},-}$ lies in $\mathbb{B}_{+-}$, so $u\tilde\Pi_{\mathrm{id},+b}\tilde\Pi_{\mathrm{id},-}=0$; since $u\tilde\Pi_{\mathrm{id},+}=u$, this gives $u\mathbb{B}\tilde\Pi_{\mathrm{id},-}=0$. Multiplying on the left by $\mathbb{B}$ gives $\mathbb{B}u\mathbb{B}\tilde\Pi_{\mathrm{id},-}=0$, contradicting the simplicity of $\mathbb{B}$ and $\tilde\Pi_{\mathrm{id},-}\neq0$. A non-zero linear map between lines is an isomorphism, so a unique $v$ maps to $\tilde\Pi_{\mathrm{id},-}$. Then $u(vu)=(uv)u=u$, and $vu\in\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, so $vu=\tilde\Pi_{\mathrm{id},+}$. Finally $v^2\in\mathbb{B}_{+-}\mathbb{B}_{+-}=0$.
+*Proof.* The map $\mathbb{B}_{\mathrm{nil},+}\to\mathbb{C}\tilde\Pi_{\mathrm{id},-}$, $x\mapsto ux$, is linear between complex lines. It is non-zero: if $u\mathbb{B}_{\mathrm{nil},+}=0$, then for every $b\in\mathbb{B}$ the element $\tilde\Pi_{\mathrm{id},+b}\tilde\Pi_{\mathrm{id},-}$ lies in $\mathbb{B}_{\mathrm{nil},+}$, so $u\tilde\Pi_{\mathrm{id},+b}\tilde\Pi_{\mathrm{id},-}=0$; since $u\tilde\Pi_{\mathrm{id},+}=u$, this gives $u\mathbb{B}\tilde\Pi_{\mathrm{id},-}=0$. Multiplying on the left by $\mathbb{B}$ gives $\mathbb{B}u\mathbb{B}\tilde\Pi_{\mathrm{id},-}=0$, contradicting the simplicity of $\mathbb{B}$ and $\tilde\Pi_{\mathrm{id},-}\neq0$. A non-zero linear map between lines is an isomorphism, so a unique $v$ maps to $\tilde\Pi_{\mathrm{id},-}$. Then $u(vu)=(uv)u=u$, and $vu\in\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, so $vu=\tilde\Pi_{\mathrm{id},+}$. Finally $v^2\in\mathbb{B}_{\mathrm{nil},+}\mathbb{B}_{\mathrm{nil},+}=0$.
 
-**Theorem (the pair).** Let $0\neq\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{-+}$ and let $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{+-}$ be the element of the lemma. Then
+**Theorem (the pair).** Let $0\neq\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-}$ and let $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},+}$ be the element of the lemma. Then
 
 $$
 \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-},\qquad
@@ -283,7 +283,7 @@ $$
 \vec\Pi_{\mathrm{nil},-}=-i\,\tilde\Pi_{\mathrm{id},+}\,n\,\tilde\Pi_{\mathrm{id},-}
 $$
 
-is admissible: $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{-+}$, $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{+-}$, $\vec\Pi_{\mathrm{nil},\pm}^2=0$, and
+is admissible: $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-}$, $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},\pm}^2=0$, and
 
 $$
 \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-},\qquad
@@ -340,7 +340,7 @@ $$
 \mathcal{B}(\tilde Q)=(\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-},\ \vec\Pi_{\mathrm{nil},+},\ \tilde\Pi_{\mathrm{id},-}).
 $$
 
-**Theorem (basis and diagonalisation).** The four vectors are non-zero and lie in the four corners $\mathbb{B}_{++},\mathbb{B}_{+-},\mathbb{B}_{-+},\mathbb{B}_{--}$ respectively. They form a basis of $\mathbb{B}$, and
+**Theorem (basis and diagonalisation).** The four vectors are non-zero and lie in the four corners $\mathbb{B}_{\mathrm{id},+},\mathbb{B}_{\mathrm{nil},+},\mathbb{B}_{\mathrm{nil},-},\mathbb{B}_{\mathrm{id},-}$ respectively. They form a basis of $\mathbb{B}$, and
 
 $$
 L_{\tilde Q}=\operatorname{diag}(\lambda_+,\lambda_+,\lambda_-,\lambda_-),\qquad
@@ -349,7 +349,7 @@ $$
 
 in that basis.
 
-*Proof.* The corner of each vector is read from the indices: $\tilde\Pi_{\mathrm{id},+}\in\mathbb{B}_{++}$, $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{+-}$, $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{-+}$, $\tilde\Pi_{\mathrm{id},-}\in\mathbb{B}_{--}$. The corners are lines and their direct sum is $\mathbb{B}$, so four non-zero vectors, one in each, form a basis. For the left action, $\tilde Q\tilde\Pi_{\mathrm{id},\pm}=\lambda_\pm\tilde\Pi_{\mathrm{id},\pm}$ and
+*Proof.* The corner of each vector is read from the indices: $\tilde\Pi_{\mathrm{id},+}\in\mathbb{B}_{\mathrm{id},+}$, $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-}$, $\tilde\Pi_{\mathrm{id},-}\in\mathbb{B}_{\mathrm{id},-}$. The corners are lines and their direct sum is $\mathbb{B}$, so four non-zero vectors, one in each, form a basis. For the left action, $\tilde Q\tilde\Pi_{\mathrm{id},\pm}=\lambda_\pm\tilde\Pi_{\mathrm{id},\pm}$ and
 
 $$
 \tilde Q\vec\Pi_{\mathrm{nil},-}=(\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-})\vec\Pi_{\mathrm{nil},-}=\lambda_+\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},-}=\lambda_+\vec\Pi_{\mathrm{nil},-},
@@ -408,10 +408,10 @@ Each basis vector is a joint eigenvector of four operators: left and right multi
 
 | vector | corner | left ideal | $L_{\tilde Q}$ | $R_{\tilde Q}$ | $L_{\vec{Ζ}}$ | $R_{\vec{Ζ}}$ |
 |---|---|---|---|---|---|---|
-| $\tilde\Pi_{\mathrm{id},+}$ | $\mathbb{B}_{++}$ | $S_+$ | $\lambda_+$ | $\lambda_+$ | $+1$ | $+1$ |
-| $\vec\Pi_{\mathrm{nil},-}$ | $\mathbb{B}_{+-}$ | $S_-$ | $\lambda_+$ | $\lambda_-$ | $+1$ | $-1$ |
-| $\vec\Pi_{\mathrm{nil},+}$ | $\mathbb{B}_{-+}$ | $S_+$ | $\lambda_-$ | $\lambda_+$ | $-1$ | $+1$ |
-| $\tilde\Pi_{\mathrm{id},-}$ | $\mathbb{B}_{--}$ | $S_-$ | $\lambda_-$ | $\lambda_-$ | $-1$ | $-1$ |
+| $\tilde\Pi_{\mathrm{id},+}$ | $\mathbb{B}_{\mathrm{id},+}$ | $S_+$ | $\lambda_+$ | $\lambda_+$ | $+1$ | $+1$ |
+| $\vec\Pi_{\mathrm{nil},-}$ | $\mathbb{B}_{\mathrm{nil},+}$ | $S_-$ | $\lambda_+$ | $\lambda_-$ | $+1$ | $-1$ |
+| $\vec\Pi_{\mathrm{nil},+}$ | $\mathbb{B}_{\mathrm{nil},-}$ | $S_+$ | $\lambda_-$ | $\lambda_+$ | $-1$ | $+1$ |
+| $\tilde\Pi_{\mathrm{id},-}$ | $\mathbb{B}_{\mathrm{id},-}$ | $S_-$ | $\lambda_-$ | $\lambda_-$ | $-1$ | $-1$ |
 
 The identity $\tilde Q=Q_te_t+iB\vec{Ζ}$ explains the table: the left value is $Q_t+iBs$, the right value is $Q_t+iBt$, where $s$ and $t$ are the two signs. The two gradings, by left index and by right index, are independent, and the four rows are their four combinations.
 
@@ -850,7 +850,7 @@ In the language of physics, the element whose two columns these are is a Dirac s
 | domain | $B^2\neq0$, the complement of the spectral cone |
 | root | $\vec{Ζ}=-i\vec Q/B$, $\vec{Ζ}^2=e_t$, $\tilde Q=Q_te_t+iB\vec{Ζ}$ |
 | idempotents | $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\vec{Ζ})/2$, unique |
-| nilpotents | $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{-+}$, $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{+-}$, $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$ |
+| nilpotents | $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-}$, $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},+}$, $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$ |
 | scale | determined up to $(\mu,\mu^{-1})$; fixed by the chart, or by the frame choice off the normal locus up to sign |
 | frame direction | $n=i\Omega/|\Omega|$ with $\Omega=\tfrac12(\tilde Q^*\tilde Q-\tilde Q\tilde Q^*)=\vec Q\times\overline{\vec Q}$; exists exactly when $\tilde Q$ is not normal |
 | basis | $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-},\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$; the normalised Peirce basis, unique once a normalisation is fixed |
@@ -881,7 +881,7 @@ The construction of the basis fails exactly on the spectral-degenerate cone, and
 | $\lambda_\pm=Q_t\pm iB$ | the two eigenvalues |
 | $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\vec{Ζ})/2$ | the spectral idempotents |
 | $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$ | the Peirce corners |
-| $\vec\Pi_{\mathrm{nil},\pm}$ | the normalised nilpotents, $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{-+}$, $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{+-}$ |
+| $\vec\Pi_{\mathrm{nil},\pm}$ | the normalised nilpotents, $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-}$, $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},+}$ |
 | $\mathcal S=\{B^2=0\}$ | the spectral-degenerate cone, the boundary of the construction |
 | $\vec N=\vec Q$ on the nilpotent stratum | the nilpotent part |
 | $e_b=e+b\vec Q$ | the affine family of Peirce idempotents on the cone |

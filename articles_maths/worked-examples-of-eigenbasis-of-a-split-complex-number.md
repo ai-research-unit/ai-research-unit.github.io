@@ -100,11 +100,11 @@ $$
 The Peirce corners relative to $\Pi_+$ are
 
 $$
-\mathbb{C}_{\mathrm{spl},++}=\mathbb{R}\Pi_+,
+\mathbb{C}_{\mathrm{spl},\mathrm{id},+}=\mathbb{R}\Pi_+,
 \qquad
-\mathbb{C}_{\mathrm{spl},--}=\mathbb{R}\Pi_-,
+\mathbb{C}_{\mathrm{spl},\mathrm{id},-}=\mathbb{R}\Pi_-,
 \qquad
-\mathbb{C}_{\mathrm{spl},+-}=\mathbb{C}_{\mathrm{spl},-+}=0.
+\mathbb{C}_{\mathrm{spl},\mathrm{nil},+}=\mathbb{C}_{\mathrm{spl},\mathrm{nil},-}=0.
 $$
 
 The two mixed corners vanish because the algebra is commutative. The eigenvalue decomposition is therefore the Peirce decomposition read on the element, and the two Peirce coordinates of $Q$ are its two eigenvalues.

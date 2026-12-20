@@ -106,7 +106,7 @@ All minimal left ideals have one type. The unit real quaternions act transitivel
 A complete orthogonal pair cuts the algebra into four corners.
 
 $$
-\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t},\qquad \mathbb{B}=\mathbb{B}_{++}\oplus\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\oplus\mathbb{B}_{--} .
+\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t},\qquad \mathbb{B}=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}\oplus\mathbb{B}_{\mathrm{id},-} .
 $$
 
 Each corner is a complex line, and the diagonal ones carry canonical vectors, the two idempotents.
@@ -119,7 +119,7 @@ $$
 
 The right index of the first factor must equal the left index of the second. The mixed corners are square-zero and the diagonal ones are the two idempotent lines.
 
-The four lines are graded by parity. With $A_0=\mathbb{B}_{++}\oplus\mathbb{B}_{--}$ and $A_1=\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}$,
+The four lines are graded by parity. With $A_0=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{id},-}$ and $A_1=\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}$,
 
 $$
 A_0A_0\subseteq A_0,\qquad A_0A_1\subseteq A_1,\qquad A_1A_0\subseteq A_1,\qquad A_1A_1\subseteq A_0 ,
@@ -287,10 +287,10 @@ Read: cutting by one idempotent splits the algebra into two sides, and cutting b
 
 | corner | what it holds | the matrix image |
 | --- | --- | --- |
-| $\mathbb{B}_{++}$ | the part that is $\tilde\Pi_{\mathrm{id},+}$ on both sides | the upper-left entry |
-| $\mathbb{B}_{--}$ | the part that is $\tilde\Pi_{\mathrm{id},-}$ on both sides | the lower-right entry |
-| $\mathbb{B}_{+-}$ | the part that is $\tilde\Pi_{\mathrm{id},+}$ on the left and $\tilde\Pi_{\mathrm{id},-}$ on the right | the upper-right entry |
-| $\mathbb{B}_{-+}$ | the part that is $\tilde\Pi_{\mathrm{id},-}$ on the left and $\tilde\Pi_{\mathrm{id},+}$ on the right | the lower-left entry |
+| $\mathbb{B}_{\mathrm{id},+}$ | the part that is $\tilde\Pi_{\mathrm{id},+}$ on both sides | the upper-left entry |
+| $\mathbb{B}_{\mathrm{id},-}$ | the part that is $\tilde\Pi_{\mathrm{id},-}$ on both sides | the lower-right entry |
+| $\mathbb{B}_{\mathrm{nil},+}$ | the part that is $\tilde\Pi_{\mathrm{id},+}$ on the left and $\tilde\Pi_{\mathrm{id},-}$ on the right | the upper-right entry |
+| $\mathbb{B}_{\mathrm{nil},-}$ | the part that is $\tilde\Pi_{\mathrm{id},-}$ on the left and $\tilde\Pi_{\mathrm{id},+}$ on the right | the lower-left entry |
 
 The two indices are the two answers. The left index says which side the element is on when it acts; the right index says which side it is on when it is acted upon. An element of a diagonal corner has the same answer twice; an element of a mixed corner has two different answers.
 

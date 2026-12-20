@@ -33,11 +33,11 @@ $$
 and the constant $\sqrt2$ is sharp; more precisely
 $$
 \frac{\lVert \breve Q_{1}\breve Q_{2}\rVert^{2}}{\lVert \breve Q_{1}\rVert^{2}\lVert \breve Q_{2}\rVert^{2}}
-=1+\frac{\bigl(\lvert Q_{1+}\rvert^{2}-\lvert Q_{1-}\rvert^{2}\bigr)\bigl(\lvert Q_{2+}\rvert^{2}-\lvert Q_{2-}\rvert^{2}\bigr)}{\bigl(\lvert Q_{1+}\rvert^{2}+\lvert Q_{1-}\rvert^{2}\bigr)\bigl(\lvert Q_{2+}\rvert^{2}+\lvert Q_{2-}\rvert^{2}\bigr)},
+=1+\frac{\bigl(\lvert Q_{1\mathrm{id},+}\rvert^{2}-\lvert Q_{1\mathrm{id},-}\rvert^{2}\bigr)\bigl(\lvert Q_{2\mathrm{id},+}\rvert^{2}-\lvert Q_{2\mathrm{id},-}\rvert^{2}\bigr)}{\bigl(\lvert Q_{1\mathrm{id},+}\rvert^{2}+\lvert Q_{1\mathrm{id},-}\rvert^{2}\bigr)\bigl(\lvert Q_{2\mathrm{id},+}\rvert^{2}+\lvert Q_{2\mathrm{id},-}\rvert^{2}\bigr)},
 $$
 a ratio in $[0,2]$.
 
-*Proof.* In the idempotent coordinates $\lVert \breve Q_{1}\rVert^{2}=\tfrac12(\lvert Q_{1+}\rvert^{2}+\lvert Q_{1-}\rvert^{2})$ and $\lVert \breve Q_{1}\breve Q_{2}\rVert^{2}=\tfrac12(\lvert Q_{1+}Q_{2+}\rvert^{2}+\lvert Q_{1-}Q_{2-}\rvert^{2})$. Writing $a=\lvert Q_{1+}\rvert^{2}$, $b=\lvert Q_{1-}\rvert^{2}$, $c=\lvert Q_{2+}\rvert^{2}$, $d=\lvert Q_{2-}\rvert^{2}$, the ratio is
+*Proof.* In the idempotent coordinates $\lVert \breve Q_{1}\rVert^{2}=\tfrac12(\lvert Q_{1\mathrm{id},+}\rvert^{2}+\lvert Q_{1\mathrm{id},-}\rvert^{2})$ and $\lVert \breve Q_{1}\breve Q_{2}\rVert^{2}=\tfrac12(\lvert Q_{1\mathrm{id},+}Q_{2\mathrm{id},+}\rvert^{2}+\lvert Q_{1\mathrm{id},-}Q_{2\mathrm{id},-}\rvert^{2})$. Writing $a=\lvert Q_{1\mathrm{id},+}\rvert^{2}$, $b=\lvert Q_{1\mathrm{id},-}\rvert^{2}$, $c=\lvert Q_{2\mathrm{id},+}\rvert^{2}$, $d=\lvert Q_{2\mathrm{id},-}\rvert^{2}$, the ratio is
 $$
 \frac{2(ac+bd)}{(a+b)(c+d)}=\frac{ac+bd+ac+bd}{(a+b)(c+d)}=1+\frac{ac+bd-ad-bc}{(a+b)(c+d)}=1+\frac{(a-b)(c-d)}{(a+b)(c+d)},
 $$
@@ -45,7 +45,7 @@ which lies in $[0,2]$ because $\lvert(a-b)/(a+b)\rvert\le1$ and $\lvert(c-d)/(c+
 
 **Corollary (the failure of submultiplicativity and the absence of a lower bound).** The algebra is a normed algebra only up to the constant $\sqrt2$; it is not a Banach algebra in the strict sense. There is no positive constant $c$ with $\lVert \breve Q_{1}\breve Q_{2}\rVert\ge c\lVert \breve Q_{1}\rVert\lVert \breve Q_{2}\rVert$: taking $\breve Q_{1}$ on the first idempotent line and $\breve Q_{2}$ on the second gives $\breve Q_{1}\breve Q_{2}=0$ with $\lVert \breve Q_{1}\rVert\lVert \breve Q_{2}\rVert>0$. The failure is exactly the presence of the zero divisors.
 
-*Proof.* The ratio reaches $2$, so the constant $\sqrt2$ cannot be lowered; the ratio reaches $0$ on the pairs $Q_{1+}Q_{2-}=0$ and $Q_{2+}Q_{1-}=0$, which are the products of the two idempotent lines, the zero divisors of *Zero Divisors of the Algebra of the Reduced Biquaternions*.
+*Proof.* The ratio reaches $2$, so the constant $\sqrt2$ cannot be lowered; the ratio reaches $0$ on the pairs $Q_{1\mathrm{id},+}Q_{2\mathrm{id},-}=0$ and $Q_{2\mathrm{id},+}Q_{1\mathrm{id},-}=0$, which are the products of the two idempotent lines, the zero divisors of *Zero Divisors of the Algebra of the Reduced Biquaternions*.
 
 **Corollary (the submultiplicativity up to powers).** For every positive integer $n$,
 $$
@@ -73,7 +73,7 @@ $$
 **Theorem (the group of invertibles).** The group of invertibles
 $$
 \boxed{\;
-{\mathbb{B}_{\mathrm{red}}}^{\times}=\{\breve Q:\langle \breve Q\rangle_{\mathrm{ts}}\neq0\}=\{\breve Q:Q_{+}\neq0,\ Q_{-}\neq0\}
+{\mathbb{B}_{\mathrm{red}}}^{\times}=\{\breve Q:\langle \breve Q\rangle_{\mathrm{ts}}\neq0\}=\{\breve Q:Q_{\mathrm{id},+}\neq0,\ Q_{\mathrm{id},-}\neq0\}
 \;}
 $$
 is open and dense, and it is a topological group: the multiplication and the inversion are continuous.
@@ -86,7 +86,7 @@ $$
 $$
 through the two idempotent coordinates; it is connected, abelian, non-compact, and its fundamental group is $\mathbb{Z}^{2}$.
 
-*Proof.* The map $\breve Q\mapsto(Q_{+},Q_{-})$ is a homeomorphism of the group of invertibles onto $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$, an isomorphism of groups by *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*; each $\mathbb{C}^{\times}$ is homeomorphic to $S^{1}\times\mathbb{R}_{>0}$ by modulus and argument, so the group is homeomorphic to the display. It is connected as a product of connected sets, abelian as a product of abelian groups, non-compact because $\mathbb{R}_{>0}$ is not compact, and its fundamental group is $\pi_{1}(S^{1})^{2}=\mathbb{Z}^{2}$, the two positive factors being contractible.
+*Proof.* The map $\breve Q\mapsto(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ is a homeomorphism of the group of invertibles onto $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$, an isomorphism of groups by *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*; each $\mathbb{C}^{\times}$ is homeomorphic to $S^{1}\times\mathbb{R}_{>0}$ by modulus and argument, so the group is homeomorphic to the display. It is connected as a product of connected sets, abelian as a product of abelian groups, non-compact because $\mathbb{R}_{>0}$ is not compact, and its fundamental group is $\pi_{1}(S^{1})^{2}=\mathbb{Z}^{2}$, the two positive factors being contractible.
 
 **Corollary (the group of invertibles is not the whole space and not compact).** The group of invertibles is a proper open subset, homotopy equivalent to the two-torus, and its complement, the zero-divisor set, is its boundary. The group of invertibles deformation-retracts onto its torus factor, and no retraction of the space onto the group of invertibles exists, the space being contractible and the group of invertibles not.
 
@@ -108,11 +108,11 @@ a compact three-dimensional manifold without boundary.
 
 **Theorem (the zero divisors on the sphere).** The sphere meets the zero-divisor set in the two circles
 $$
-\{Q_{+}=0,\ \lvert Q_{-}\rvert=\sqrt2\}\qquad\text{and}\qquad\{Q_{-}=0,\ \lvert Q_{+}\rvert=\sqrt2\},
+\{Q_{\mathrm{id},+}=0,\ \lvert Q_{\mathrm{id},-}\rvert=\sqrt2\}\qquad\text{and}\qquad\{Q_{\mathrm{id},-}=0,\ \lvert Q_{\mathrm{id},+}\rvert=\sqrt2\},
 $$
 which are disjoint; the complement of the two circles in $S^{3}$ is the set of **norm-one units**, homeomorphic to $S^{1}\times S^{1}\times(-1,1)$.
 
-*Proof.* On $\langle\cdot\rangle_{\mathrm{ts}*}=1$, the condition $Q_{+}=0$ gives $\tfrac12\lvert Q_{-}\rvert^{2}=1$, that is $\lvert Q_{-}\rvert=\sqrt2$, a circle because $Q_{-}\in\mathbb{C}$; symmetrically for $Q_{-}=0$; the two circles are disjoint because $Q_{+}=Q_{-}=0$ gives $\breve Q=0\notin S^{3}$. Removing the two circles and reading $(\rho_{1},\rho_{2})$ with $\rho_{1}^{2}+\rho_{2}^{2}=2$ gives the display.
+*Proof.* On $\langle\cdot\rangle_{\mathrm{ts}*}=1$, the condition $Q_{\mathrm{id},+}=0$ gives $\tfrac12\lvert Q_{\mathrm{id},-}\rvert^{2}=1$, that is $\lvert Q_{\mathrm{id},-}\rvert=\sqrt2$, a circle because $Q_{\mathrm{id},-}\in\mathbb{C}$; symmetrically for $Q_{\mathrm{id},-}=0$; the two circles are disjoint because $Q_{\mathrm{id},+}=Q_{\mathrm{id},-}=0$ gives $\breve Q=0\notin S^{3}$. Removing the two circles and reading $(\rho_{1},\rho_{2})$ with $\rho_{1}^{2}+\rho_{2}^{2}=2$ gives the display.
 
 **Corollary (the contrast with the quaternions).** For the quaternions the unit sphere is the group $Sp(1)$; here the unit sphere is not a group, its norm-one units are the sphere minus two circles, and the group structure lives on the group of invertibles of the previous section. The difference is the zero divisors, absent in the quaternions and present here.
 
@@ -125,16 +125,16 @@ which are disjoint; the complement of the two circles in $S^{3}$ is the set of *
 **Theorem (the shape).** The zero-divisor set is
 $$
 \boxed{\;
-\mathcal Z=\{\langle \breve Q\rangle_{\mathrm{ts}}=0\}=\{Q_{+}=0\}\cup\{Q_{-}=0\}=P_-\cup P_+
+\mathcal Z=\{\langle \breve Q\rangle_{\mathrm{ts}}=0\}=\{Q_{\mathrm{id},+}=0\}\cup\{Q_{\mathrm{id},-}=0\}=P_-\cup P_+
 \;},
 $$
-where $P_-=\mathbb{C}\Pi_-$ is the plane $\{Q_{\mathrm{sc}}+Q_{\mathrm{vect}}=0\}$ and $P_+=\mathbb{C}\Pi_+$ is the plane $\{Q_{\mathrm{sc}}-Q_{\mathrm{vect}}=0\}$, each a copy of $\mathbb{C}$, meeting only at the origin.
+where $P_-=\mathbb{C}\Pi_{\mathrm{id},-}$ is the plane $\{Q_{\mathrm{sc}}+Q_{\mathrm{vect}}=0\}$ and $P_+=\mathbb{C}\Pi_{\mathrm{id},+}$ is the plane $\{Q_{\mathrm{sc}}-Q_{\mathrm{vect}}=0\}$, each a copy of $\mathbb{C}$, meeting only at the origin.
 
-*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}$ and a product of complex numbers vanishes exactly when one factor does; $\{Q_{+}=0\}$ is $\{Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}\}$, the set of $\breve Q=Q_{\mathrm{vect}}(1-i\vec u_{\mathrm r})$ for $Q_{\mathrm{vect}}\in\mathbb{C}$, a real two-dimensional subspace; similarly $\{Q_{-}=0\}=\{\breve Q=Q_{\mathrm{vect}}(1+i\vec u_{\mathrm r})\}$; their intersection is $\{Q_{\mathrm{vect}}(1-i\vec u_{\mathrm r})=Q_{\mathrm{vect}}(1+i\vec u_{\mathrm r})\}$, which forces $Q_{\mathrm{vect}}=0$.
+*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ and a product of complex numbers vanishes exactly when one factor does; $\{Q_{\mathrm{id},+}=0\}$ is $\{Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}\}$, the set of $\breve Q=Q_{\mathrm{vect}}(1-i\vec u_{\mathrm r})$ for $Q_{\mathrm{vect}}\in\mathbb{C}$, a real two-dimensional subspace; similarly $\{Q_{\mathrm{id},-}=0\}=\{\breve Q=Q_{\mathrm{vect}}(1+i\vec u_{\mathrm r})\}$; their intersection is $\{Q_{\mathrm{vect}}(1-i\vec u_{\mathrm r})=Q_{\mathrm{vect}}(1+i\vec u_{\mathrm r})\}$, which forces $Q_{\mathrm{vect}}=0$.
 
 **Theorem (the topological properties).** The set $\mathcal Z$ is closed, connected, path-connected, of empty interior and of Lebesgue measure zero; it is not compact; it is the boundary of the group of invertibles; and it is not a topological manifold at the origin, where it is a crossing of two planes.
 
-*Proof.* Closed as the vanishing set of the continuous functions $Q_{+},Q_{-}$; connected because the two planes meet at the origin, and path-connected because each point of one plane reaches the origin by a straight line; empty interior and measure zero because each plane is a proper subspace; not compact because a subspace through the origin of positive dimension is unbounded; the boundary because it is the complement and the closure of the group of invertibles, the group of invertibles being dense. At the origin a neighbourhood of $\mathcal Z$ is the union of two planes meeting at that single point, which is not locally Euclidean of a single dimension, so $\mathcal Z$ is not a manifold there.
+*Proof.* Closed as the vanishing set of the continuous functions $Q_{\mathrm{id},+},Q_{\mathrm{id},-}$; connected because the two planes meet at the origin, and path-connected because each point of one plane reaches the origin by a straight line; empty interior and measure zero because each plane is a proper subspace; not compact because a subspace through the origin of positive dimension is unbounded; the boundary because it is the complement and the closure of the group of invertibles, the group of invertibles being dense. At the origin a neighbourhood of $\mathcal Z$ is the union of two planes meeting at that single point, which is not locally Euclidean of a single dimension, so $\mathcal Z$ is not a manifold there.
 
 **Corollary (the difference from the companion).** In the biquaternion algebra the zero-divisor set is an irreducible cone of real dimension three; here it is the union of two planes of real dimension two, the factoring $\langle\cdot\rangle_{\mathrm{ts}}=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$ being the idempotent splitting read on the norm, as *The Group of Invertibles of the Algebra of the Reduced Biquaternions* records.
 
@@ -165,9 +165,9 @@ The Euclidean topology of the reduced biquaternion algebra is the topology of th
 | Symbol | Meaning |
 |---|---|
 | $\lVert \breve Q\rVert=\sqrt{\langle \breve Q\rangle_{\mathrm{ts}*}}$ | the Euclidean norm |
-| $\mathcal Z=P_-\cup P_+$ | the zero-divisor set, the union of the two planes $Q_{+}=0$ and $Q_{-}=0$ |
+| $\mathcal Z=P_-\cup P_+$ | the zero-divisor set, the union of the two planes $Q_{\mathrm{id},+}=0$ and $Q_{\mathrm{id},-}=0$ |
 | $S^{3}=\{\langle \breve Q\rangle_{\mathrm{ts}*}=1\}$ | the Euclidean unit sphere |
-| $\{Q_{+}=0,\lvert Q_{-}\rvert=\sqrt2\}\cup\{Q_{-}=0,\lvert Q_{+}\rvert=\sqrt2\}$ | the two circles of zero divisors on the sphere |
+| $\{Q_{\mathrm{id},+}=0,\lvert Q_{\mathrm{id},-}\rvert=\sqrt2\}\cup\{Q_{\mathrm{id},-}=0,\lvert Q_{\mathrm{id},+}\rvert=\sqrt2\}$ | the two circles of zero divisors on the sphere |
 | ${\mathbb{B}_{\mathrm{red}}}^{\times}\cong\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ | the group of invertibles, a topological group |
 
 ## Further Reading

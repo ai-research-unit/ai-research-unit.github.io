@@ -139,7 +139,7 @@ The quaternionic norm vanishes on the whole family: the projectors are norm-dege
 
 **Answer: neither Hermitian nor anti-Hermitian, and never, unless the element vanishes.** The involution of §*The Involution on the Peirce Spaces* exchanges the two mixed spaces; the two propositions below say what that exchange excludes.
 
-**Lemma (the two mixed corners are disjoint).** If $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0= \tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}$, then $\mathbb{B}_{+-}\cap\mathbb{B}_{-+}=\{0\}$.
+**Lemma (the two mixed corners are disjoint).** If $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0= \tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}$, then $\mathbb{B}_{\mathrm{nil},+}\cap\mathbb{B}_{\mathrm{nil},-}=\{0\}$.
 
 *Proof.* Let $\tilde Q=\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde Q\tilde\Pi_{\mathrm{id},+}$. Then
 
@@ -149,27 +149,27 @@ $$
 =\bigl(\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\bigr)\tilde Q\bigl(\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\bigr)=0 .
 $$
 
-**Proposition.** Let $\tilde Z^{2}=e_t$ with $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde Z)$ both Hermitian, and let $\tilde Q\in\mathbb{B}_{+-}$ with $\tilde Q\neq0$. Then $\tilde Q^{*}\in\mathbb{B}_{-+}$ and $\tilde Q\neq\tilde Q^{*}$, $\tilde Q\neq-\tilde Q^{*}$.
+**Proposition.** Let $\tilde Z^{2}=e_t$ with $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\tilde Z)$ both Hermitian, and let $\tilde Q\in\mathbb{B}_{\mathrm{nil},+}$ with $\tilde Q\neq0$. Then $\tilde Q^{*}\in\mathbb{B}_{\mathrm{nil},-}$ and $\tilde Q\neq\tilde Q^{*}$, $\tilde Q\neq-\tilde Q^{*}$.
 
 *Proof.* First $\tilde Q^{2}=\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}=0$, using $\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0$: every nonzero element of a mixed corner is a nilpotent. Next, the star reverses products and fixes both projectors, so
 
 $$
 \tilde Q^{*}=\bigl(\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},-}\bigr)^{*}
-=\tilde\Pi_{\mathrm{id},-}\tilde Q^{*}\tilde\Pi_{\mathrm{id},+}\ \in\ \mathbb{B}_{-+}.
+=\tilde\Pi_{\mathrm{id},-}\tilde Q^{*}\tilde\Pi_{\mathrm{id},+}\ \in\ \mathbb{B}_{\mathrm{nil},-}.
 $$
 
-If $\tilde Q=\tilde Q^{*}$ then $\tilde Q\in\mathbb{B}_{+-}\cap\mathbb{B}_{-+}$ and the lemma gives $\tilde Q=0$; if $\tilde Q=-\tilde Q^{*}$ then $-\tilde Q\in\mathbb{B}_{+-}\cap\mathbb{B}_{-+}$ and again $\tilde Q=0$. Both contradict $\tilde Q\neq0$.
+If $\tilde Q=\tilde Q^{*}$ then $\tilde Q\in\mathbb{B}_{\mathrm{nil},+}\cap\mathbb{B}_{\mathrm{nil},-}$ and the lemma gives $\tilde Q=0$; if $\tilde Q=-\tilde Q^{*}$ then $-\tilde Q\in\mathbb{B}_{\mathrm{nil},+}\cap\mathbb{B}_{\mathrm{nil},-}$ and again $\tilde Q=0$. Both contradict $\tilde Q\neq0$.
 
 **Nothing in the proof depends on the axis.** It uses $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ and $\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm}$ only: the first holds for every complete orthogonal pair, the second is the Hermiticity of the idempotents. So the conclusion holds at every Hermitian root, not only at the purely imaginary ones, and it is the reason the star-stable normalization $\vec\Pi_{\mathrm{nil},-}=\vec\Pi_{\mathrm{nil},+}^{*}$ of a Peirce basis cannot be read as a Hermiticity condition on either element.
 
 **What the star does instead: it exchanges the two corners.**
 
 $$
-{}^{*}:\ \mathbb{B}_{+-}\longrightarrow\mathbb{B}_{-+},\qquad
+{}^{*}:\ \mathbb{B}_{\mathrm{nil},+}\longrightarrow\mathbb{B}_{\mathrm{nil},-},\qquad
 \vec\Pi_{\mathrm{nil},+}\longmapsto\vec\Pi_{\mathrm{nil},-},\qquad\text{and back.}
 $$
 
-The pair is stable under the star, each element of the pair is not, and the two statements are not in tension: it is the pair, not the element, that the conjugation fixes as a set. The reason is structural — a decomposition of a real algebra into two complementary subspaces exchanged by an antilinear involution cannot hold a nonzero fixed element of one of them, since an element of $\mathbb{B}_{+-}$ fixed by the star would lie in $\mathbb{B}_{-+}$ as well.
+The pair is stable under the star, each element of the pair is not, and the two statements are not in tension: it is the pair, not the element, that the conjugation fixes as a set. The reason is structural — a decomposition of a real algebra into two complementary subspaces exchanged by an antilinear involution cannot hold a nonzero fixed element of one of them, since an element of $\mathbb{B}_{\mathrm{nil},+}$ fixed by the star would lie in $\mathbb{B}_{\mathrm{nil},-}$ as well.
 
 ### Why: Equal Weights in the Two Sectors
 
@@ -224,8 +224,8 @@ With an oriented pair $\vec u_2,\vec u_3$ completing the axis, five Hermitian el
 
 | element | spectrum | trace | where it comes from |
 |---|---|---|---|
-| $\tilde\Pi_{\mathrm{id},+}$ | $\{0,1\}$ | $1$ | the diagonal corner $\mathbb{B}_{++}$ |
-| $\tilde\Pi_{\mathrm{id},-}$ | $\{0,1\}$ | $1$ | the diagonal corner $\mathbb{B}_{--}$ |
+| $\tilde\Pi_{\mathrm{id},+}$ | $\{0,1\}$ | $1$ | the diagonal corner $\mathbb{B}_{\mathrm{id},+}$ |
+| $\tilde\Pi_{\mathrm{id},-}$ | $\{0,1\}$ | $1$ | the diagonal corner $\mathbb{B}_{\mathrm{id},-}$ |
 | $\tfrac12 i\vec u$ | $\{-\tfrac12,+\tfrac12\}$ | $0$ | the difference of the two projectors |
 | $\tfrac12 i\vec u_2$ | $\{-\tfrac12,+\tfrac12\}$ | $0$ | $i$ times the antisymmetric part of the mixed corners |
 | $\tfrac12 i\vec u_3$ | $\{-\tfrac12,+\tfrac12\}$ | $0$ | the symmetric part of the mixed corners |

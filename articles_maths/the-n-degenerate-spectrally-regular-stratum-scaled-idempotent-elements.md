@@ -192,19 +192,19 @@ with $\tilde\Pi_{\mathrm{id}}'=e_t-\tilde\Pi_{\mathrm{id}}$. Its idempotents are
 **Annihilators.** Let $A(\tilde Q)=\ker L_{\tilde Q}$ and $B(\tilde Q)=\ker R_{\tilde Q}$ be the left and right annihilators. Since $\tilde Q\tilde X=\digamma_{\mathrm{scl}}\,\tilde\Pi_{\mathrm{id}}\tilde X$, the left annihilator is
 
 $$
-A(\tilde Q)=\{\tilde X:\tilde\Pi_{\mathrm{id}}\tilde X=0\}=\mathbb{B}_{-+}\oplus\mathbb{B}_{--},
+A(\tilde Q)=\{\tilde X:\tilde\Pi_{\mathrm{id}}\tilde X=0\}=\mathbb{B}_{\mathrm{nil},-}\oplus\mathbb{B}_{\mathrm{id},-},
 $$
 
 and the right annihilator is
 
 $$
-B(\tilde Q)=\{\tilde X:\tilde X\tilde\Pi_{\mathrm{id}}=0\}=\mathbb{B}_{--}\oplus\mathbb{B}_{+-},
+B(\tilde Q)=\{\tilde X:\tilde X\tilde\Pi_{\mathrm{id}}=0\}=\mathbb{B}_{\mathrm{id},-}\oplus\mathbb{B}_{\mathrm{nil},+},
 $$
 
 where the corners are taken relative to $(\tilde\Pi_{\mathrm{id}},\tilde\Pi_{\mathrm{id}}')$. Each is a complex plane, and they meet in
 
 $$
-A(\tilde Q)\cap B(\tilde Q)=\mathbb{B}_{--}=\mathbb{C}\tilde\Pi_{\mathrm{id}}',
+A(\tilde Q)\cap B(\tilde Q)=\mathbb{B}_{\mathrm{id},-}=\mathbb{C}\tilde\Pi_{\mathrm{id}}',
 $$
 
 the line of the **kernel projector** $e_-=\tilde\Pi_{\mathrm{id}}'$, which is the eigenspace of the eigenvalue $0$ and satisfies $e_-\tilde Q=\tilde Qe_-=0$. The line of $\tilde Q$ lies in neither annihilator, since $\tilde Q^2=\digamma_{\mathrm{scl}}\tilde Q\neq0$. In this stratum the annihilators are built from the Peirce lines of the spectral decomposition; in $\Sigma_{00}$ they are the two planes through $\tilde Q$ itself.
@@ -253,19 +253,19 @@ The zero coefficient is the only trace of the norm degeneracy in the Peirce data
 Fix a real unit axis $\vec u_{\mathrm r}$ and an orthonormal pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ perpendicular to it, and write the vector part as $\vec Q=q_{\mathrm r}\vec u_{\mathrm r}+q_{\mathrm r2}\vec u_{\mathrm r2}+q_{\mathrm r3}\vec u_{\mathrm r3}$. Then the element is
 
 $$
-\tilde Q=Q_{++}\tilde\Pi_{\mathrm{id},+}+Q_{+-}\vec\Pi_{\mathrm{nil},+}+Q_{-+}\vec\Pi_{\mathrm{nil},-}+Q_{--}\tilde\Pi_{\mathrm{id},-},
+\tilde Q=Q_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},+}+Q_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},+}+Q_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},-}+Q_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},-},
 $$
 
 with the scalar part split evenly over the two diagonal slots and the vector part in the table of *The Peirce Coordinates of the Vector Part*:
 
 $$
-Q_{++}=Q_t-iq_{\mathrm r},\qquad Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3},\qquad Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3},\qquad Q_{--}=Q_t+iq_{\mathrm r}.
+Q_{\mathrm{id},+}=Q_t-iq_{\mathrm r},\qquad Q_{\mathrm{nil},+}=q_{\mathrm r2}-iq_{\mathrm r3},\qquad Q_{\mathrm{nil},-}=-q_{\mathrm r2}-iq_{\mathrm r3},\qquad Q_{\mathrm{id},-}=Q_t+iq_{\mathrm r}.
 $$
 
-**The two conditions in the frame.** Inverting the table, $Q_t=(Q_{++}+Q_{--})/2$, $q_{\mathrm r}=i(Q_{++}-Q_{--})/2$, $q_{\mathrm r2}=(Q_{+-}-Q_{-+})/2$ and $q_{\mathrm r3}=i(Q_{+-}+Q_{-+})/2$, so the norm reads off the diagonal and mixed slots as
+**The two conditions in the frame.** Inverting the table, $Q_t=(Q_{\mathrm{id},+}+Q_{\mathrm{id},-})/2$, $q_{\mathrm r}=i(Q_{\mathrm{id},+}-Q_{\mathrm{id},-})/2$, $q_{\mathrm r2}=(Q_{\mathrm{nil},+}-Q_{\mathrm{nil},-})/2$ and $q_{\mathrm r3}=i(Q_{\mathrm{nil},+}+Q_{\mathrm{nil},-})/2$, so the norm reads off the diagonal and mixed slots as
 
 $$
-N=Q_{++}Q_{--}-Q_{+-}Q_{-+},
+N=Q_{\mathrm{id},+}Q_{\mathrm{id},-}-Q_{\mathrm{nil},+}Q_{\mathrm{nil},-},
 $$
 
 and the stratum is
@@ -312,7 +312,7 @@ A spinor of the first Peirce copy is
 $$
 \zeta_+=Q_{2,11}e_++Q_{2,21}\vec\Pi_{\mathrm{nil},+},
 $$
-with coordinates $(Q_{2,11},Q_{2,21})$ in the basis $(e_+,\vec\Pi_{\mathrm{nil},+})$. Since $e_+\in\mathbb{B}_{++}$ and $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{-+}$, left multiplication by $\tilde Q=\digamma_{\mathrm{scl}}\,e_+$ gives
+with coordinates $(Q_{2,11},Q_{2,21})$ in the basis $(e_+,\vec\Pi_{\mathrm{nil},+})$. Since $e_+\in\mathbb{B}_{\mathrm{id},+}$ and $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-}$, left multiplication by $\tilde Q=\digamma_{\mathrm{scl}}\,e_+$ gives
 $$
 \tilde Q\zeta_+=\digamma_{\mathrm{scl}}\,Q_{2,11}e_+,
 \qquad
@@ -322,7 +322,7 @@ A spinor of the second Peirce copy is
 $$
 \zeta_-=Q_{2,12}\vec\Pi_{\mathrm{nil},-}+Q_{2,22}e_-,
 $$
-with coordinates $(Q_{2,12},Q_{2,22})$ in the basis $(\vec\Pi_{\mathrm{nil},-},e_-)$. Since $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{+-}$ and $e_-\in\mathbb{B}_{--}$,
+with coordinates $(Q_{2,12},Q_{2,22})$ in the basis $(\vec\Pi_{\mathrm{nil},-},e_-)$. Since $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},+}$ and $e_-\in\mathbb{B}_{\mathrm{id},-}$,
 $$
 \tilde Q\zeta_-=\digamma_{\mathrm{scl}}\,Q_{2,12}\vec\Pi_{\mathrm{nil},-},
 \qquad
@@ -665,7 +665,7 @@ If $\tilde Q=c\tilde\Pi_{\mathrm{id}}$ with $\tilde\Pi_{\mathrm{id}}$ Hermitian,
 | geometry | Zariski-open and dense in $\mathcal{N}$; complex cone of complex dimension $3$ and real dimension $6$; smooth, connected; apex removed |
 | elements | semisimple zero divisors; minimal polynomial $X(X-\digamma_{\mathrm{scl}})$ |
 | Peirce decomposition | exists, unique, diagonal on $(e_+,e_-)$; the element occupies the $++$ corner of its own pair |
-| Peirce coordinates | $Q_{++}=Q_t-iq_{\mathrm r}$, $Q_{--}=Q_t+iq_{\mathrm r}$, $Q_{+-}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{-+}=-q_{\mathrm r2}-iq_{\mathrm r3}$; $N=Q_{++}Q_{--}-Q_{+-}Q_{-+}$ |
+| Peirce coordinates | $Q_{\mathrm{id},+}=Q_t-iq_{\mathrm r}$, $Q_{\mathrm{id},-}=Q_t+iq_{\mathrm r}$, $Q_{\mathrm{nil},+}=q_{\mathrm r2}-iq_{\mathrm r3}$, $Q_{\mathrm{nil},-}=-q_{\mathrm r2}-iq_{\mathrm r3}$; $N=Q_{\mathrm{id},+}Q_{\mathrm{id},-}-Q_{\mathrm{nil},+}Q_{\mathrm{nil},-}$ |
 | eigenbasis | normalised Peirce basis; unique with the normalisation fixed |
 | spinors | $S_\pm=\mathbb{B}e_\pm$, Peirce carriers (minimal left ideals here); $L_{\tilde Q}=\operatorname{diag}(\digamma_{\mathrm{scl}},0)$ on each, $R_{\tilde Q}=\digamma_{\mathrm{scl}}$ on $S_+$ and $0$ on $S_-$ |
 | centraliser | $\mathbb{C}[\tilde\Pi_{\mathrm{id}}]\cong\mathbb{C}\oplus\mathbb{C}$, with the four idempotents $0,e_t,\tilde\Pi_{\mathrm{id}},\tilde\Pi_{\mathrm{id}}'$ |
@@ -703,9 +703,9 @@ A scaled idempotent has scalar part $Q_t=\digamma_{\mathrm{scl}}/2\neq0$, vector
 | $\vec w=\vec{Ζ}=\vec Q/Q_t$ | the root in the normal form $\tilde Q=Q_t(e_t+\vec w)$, with $\vec w\cdot\vec w=-1$ |
 | $\vec\zeta,\vec\zeta'$ | the real and imaginary parts of the root, $\vec w=\vec\zeta+i\vec\zeta'$; the generic family has $|\vec\zeta'|^2=|\vec\zeta|^2+1$ and $\vec\zeta\perp\vec\zeta'$ |
 | $q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3}$ | the components of $\vec Q$ on the declared frame $(\vec u_{\mathrm r},\vec u_{\mathrm r2},\vec u_{\mathrm r3})$ |
-| $Q_{++},Q_{+-},Q_{-+},Q_{--}$ | the Peirce coordinates of the element, $Q_{++}=Q_t-iq_{\mathrm r}$ and so on |
+| $Q_{\mathrm{id},+},Q_{\mathrm{nil},+},Q_{\mathrm{nil},-},Q_{\mathrm{id},-}$ | the Peirce coordinates of the element, $Q_{\mathrm{id},+}=Q_t-iq_{\mathrm r}$ and so on |
 | $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\vec{Ζ})/2$ | the standard pair of a root |
-| $E_{12}=(\vec e_x+i\vec e_y)/2$ | the nilpotent of the mixed corner $\mathbb{B}_{+-}$ |
+| $E_{12}=(\vec e_x+i\vec e_y)/2$ | the nilpotent of the mixed corner $\mathbb{B}_{\mathrm{nil},+}$ |
 | $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication, with $L_{\tilde Q}^2=2Q_tL_{\tilde Q}$ |
 | $A(\tilde Q)=\ker L_{\tilde Q}$ | the left annihilator, a right ideal |
 | $B(\tilde Q)=\ker R_{\tilde Q}$ | the right annihilator, a left ideal; equal to $S_-$ |

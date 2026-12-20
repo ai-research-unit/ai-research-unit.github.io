@@ -5,7 +5,7 @@
 In the $3+3$ graded split the only coupling between the two halves is the off-diagonal block
 
 $$
-M=A_{+-}\in\operatorname{Hom}(V_-,V_+)\cong M_3(\mathbb{C}),
+M=A_{\mathrm{nil},+}\in\operatorname{Hom}(V_-,V_+)\cong M_3(\mathbb{C}),
 $$
 
 the **mass block**. The grading unitaries act on it by
@@ -33,10 +33,10 @@ The article assumes the graded split of *The Grading Involution of $M_6(\mathbb{
 **Definition.** In the graded split $\mathbb{C}^6=V_+\oplus V_-$, the **mass block** is
 
 $$
-M=A_{+-}=\Pi_+A\Pi_-:V_-\longrightarrow V_+,
+M=A_{\mathrm{nil},+}=\Pi_+A\Pi_-:V_-\longrightarrow V_+,
 $$
 
-a $3\times3$ complex matrix. Its partner is $N=A_{-+}:V_+\to V_-$.
+a $3\times3$ complex matrix. Its partner is $N=A_{\mathrm{nil},-}:V_+\to V_-$.
 
 **Proposition.** The mass block has $18$ real dimensions, and the element has the block form
 
@@ -115,7 +115,7 @@ The phase of $\det M$ is the phase of the $*$-unitary polar factor $UV^*$; under
 
 **Proposition.** The mass block is massless if and only if $A$ is block diagonal, that is, if and only if $A\in M_3(V_+)\oplus M_3(V_-)$.
 
-**Proof.** $M=A_{+-}=0$ means the element has no component in the mixed corner; the block form is diagonal.
+**Proof.** $M=A_{\mathrm{nil},+}=0$ means the element has no component in the mixed corner; the block form is diagonal.
 
 **Corollary (the massless algebra).** The massless elements form the subalgebra $M_3\oplus M_3$, of complex dimension $18$ and real dimension $36$; the mass block and its partner add the remaining $36$ real dimensions.
 
@@ -162,31 +162,31 @@ For a singular $A$, the positive factor $P$ is unique, and $U$ is unique on the 
 **Theorem (the graded block form).** Write
 
 $$
-U=\begin{pmatrix}U_{++}&U_{+-}\\U_{-+}&U_{--}\end{pmatrix},
+U=\begin{pmatrix}U_{\mathrm{id},+}&U_{\mathrm{nil},+}\\U_{\mathrm{nil},-}&U_{\mathrm{id},-}\end{pmatrix},
 \qquad
-P=\begin{pmatrix}P_{++}&P_{+-}\\P_{-+}&P_{--}\end{pmatrix}
+P=\begin{pmatrix}P_{\mathrm{id},+}&P_{\mathrm{nil},+}\\P_{\mathrm{nil},-}&P_{\mathrm{id},-}\end{pmatrix}
 $$
 
 in the graded split. Then
 
 $$
-M=A_{+-}=U_{++}P_{+-}+U_{+-}P_{--}.
+M=A_{\mathrm{nil},+}=U_{\mathrm{id},+}P_{\mathrm{nil},+}+U_{\mathrm{nil},+}P_{\mathrm{id},-}.
 $$
 
 **Proof.** Multiply the block matrices $A=UP$ and read the upper-right block.
 
 **Corollary (the two extreme cases).**
 
-- If $A$ is $*$-unitary, $P=I_6$ and $M=U_{+-}$: the mass block is the off-diagonal block of the $U(6)$ polar factor.
-- If $A$ is positive definite, $U=I_6$ and $M=P_{+-}$: the mass block is the off-diagonal block of the positive factor.
+- If $A$ is $*$-unitary, $P=I_6$ and $M=U_{\mathrm{nil},+}$: the mass block is the off-diagonal block of the $U(6)$ polar factor.
+- If $A$ is positive definite, $U=I_6$ and $M=P_{\mathrm{nil},+}$: the mass block is the off-diagonal block of the positive factor.
 
 **Proof.** In the first case $A=U$, in the second $A=P$.
 
-**Remark (the two polar decompositions are different).** The mass block's polar decomposition uses $U(3)\times U(3)$ and produces the three singular values of $M$. The $U(6)$ polar decomposition uses the whole $*$-unitary group and produces the six singular values of $A$. The off-diagonal block $U_{+-}$ of the $U(6)$ polar factor is not the $*$-unitary factor $U_L$ of $M$; the mass block of $A$ is the sum of two products of blocks of $U$ and $P$. **The polar decomposition of $M$ and the $U(6)$ polar decomposition of $A$ are different decompositions of different objects.**
+**Remark (the two polar decompositions are different).** The mass block's polar decomposition uses $U(3)\times U(3)$ and produces the three singular values of $M$. The $U(6)$ polar decomposition uses the whole $*$-unitary group and produces the six singular values of $A$. The off-diagonal block $U_{\mathrm{nil},+}$ of the $U(6)$ polar factor is not the $*$-unitary factor $U_L$ of $M$; the mass block of $A$ is the sum of two products of blocks of $U$ and $P$. **The polar decomposition of $M$ and the $U(6)$ polar decomposition of $A$ are different decompositions of different objects.**
 
 ### The Positive Factor and the Mass
 
-**Proposition.** The positive factor $P$ is block positive: the matrix $P$ is positive definite, but its off-diagonal block $P_{+-}$ need not be small or zero. The mass block of $A$ is not the positive factor of $M$.
+**Proposition.** The positive factor $P$ is block positive: the matrix $P$ is positive definite, but its off-diagonal block $P_{\mathrm{nil},+}$ need not be small or zero. The mass block of $A$ is not the positive factor of $M$.
 
 **Proof.** A positive definite $6\times6$ matrix can have nonzero off-diagonal blocks; for example $P=I_6+t(E_{14}+E_{41})$ is positive for small $t$, and its off-diagonal block is nonzero.
 
@@ -266,7 +266,7 @@ and the orbit space is the cone $\sigma_1\ge\cdots\ge\sigma_m\ge0$.
 
 ## Summary
 
-The mass block of the $3+3$ graded split is a $3\times3$ complex matrix $M=A_{+-}$, of $18$ real dimensions. The grading frame group $U(3)\times U(3)$ acts by $M\mapsto U_LMU_R^{-1}$, and the orbits are classified by the three singular values $\sigma_1\ge\sigma_2\ge\sigma_3\ge0$.
+The mass block of the $3+3$ graded split is a $3\times3$ complex matrix $M=A_{\mathrm{nil},+}$, of $18$ real dimensions. The grading frame group $U(3)\times U(3)$ acts by $M\mapsto U_LMU_R^{-1}$, and the orbits are classified by the three singular values $\sigma_1\ge\sigma_2\ge\sigma_3\ge0$.
 
 $$
 \boxed{\ M=U_L\Sigma U_R^{-1},\qquad \Sigma=\operatorname{diag}(\sigma_1,\sigma_2,\sigma_3),\qquad \lvert\det M\rvert=\sigma_1\sigma_2\sigma_3 .\ }
@@ -274,11 +274,11 @@ $$
 
 The determinant phase is frame dependent; the modulus is the product of the channels; the rank is the number of nonzero channels. The massless block is $M=0$, and the massless algebra is $M_3\oplus M_3$.
 
-The full element has the $U(6)$ polar decomposition $A=UP$, with $U\in U(6)$ and $P>0$; the mass block of $A$ is $U_{++}P_{+-}+U_{+-}P_{--}$, a sum of two products of graded blocks. The $U(6)$ polar factor and the $U(3)\times U(3)$ polar factors of $M$ are different objects.
+The full element has the $U(6)$ polar decomposition $A=UP$, with $U\in U(6)$ and $P>0$; the mass block of $A$ is $U_{\mathrm{id},+}P_{\mathrm{nil},+}+U_{\mathrm{nil},+}P_{\mathrm{id},-}$, a sum of two products of graded blocks. The $U(6)$ polar factor and the $U(3)\times U(3)$ polar factors of $M$ are different objects.
 
 | Object | Data |
 |---|---|
-| Mass block | $M=A_{+-}$, $3\times3$, $18$ real |
+| Mass block | $M=A_{\mathrm{nil},+}$, $3\times3$, $18$ real |
 | Graded frame group | $U(3)\times U(3)$, dimension $18$ |
 | Invariants | $\sigma_1,\sigma_2,\sigma_3$ |
 | Determinant | phase $\times\sigma_1\sigma_2\sigma_3$ |
@@ -291,8 +291,8 @@ The full element has the $U(6)$ polar decomposition $A=UP$, with $U\in U(6)$ and
 
 | Symbol | Meaning |
 |---|---|
-| $M=A_{+-}$ | the mass block $V_-\to V_+$ |
-| $N=A_{-+}$ | the partner $V_+\to V_-$ |
+| $M=A_{\mathrm{nil},+}$ | the mass block $V_-\to V_+$ |
+| $N=A_{\mathrm{nil},-}$ | the partner $V_+\to V_-$ |
 | $U_L,U_R$ | the grading unitaries in $U(3)$ |
 | $\Sigma$ | the positive diagonal factor of $M$ |
 | $\sigma_1,\sigma_2,\sigma_3$ | the three singular values (mass channels) |

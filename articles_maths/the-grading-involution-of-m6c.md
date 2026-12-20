@@ -100,16 +100,16 @@ and $\mathbb{C}^6=V_+\oplus V_-$, with $\dim V_\pm=3$.
 **Theorem (the block decomposition).** Relative to $\mathbb{C}^6=V_+\oplus V_-$, every $A\in M_6(\mathbb{C})$ has a unique block form
 
 $$
-A=\begin{pmatrix}A_{++}&A_{+-}\\A_{-+}&A_{--}\end{pmatrix},
+A=\begin{pmatrix}A_{\mathrm{id},+}&A_{\mathrm{nil},+}\\A_{\mathrm{nil},-}&A_{\mathrm{id},-}\end{pmatrix},
 $$
 
 with
 
 $$
-A_{++}\in\operatorname{End}(V_+)\cong M_3,\quad
-A_{--}\in\operatorname{End}(V_-)\cong M_3,\quad
-A_{+-}\in\operatorname{Hom}(V_-,V_+)\cong\mathbb{C}^{3\times3},\quad
-A_{-+}\in\operatorname{Hom}(V_+,V_-)\cong\mathbb{C}^{3\times3}.
+A_{\mathrm{id},+}\in\operatorname{End}(V_+)\cong M_3,\quad
+A_{\mathrm{id},-}\in\operatorname{End}(V_-)\cong M_3,\quad
+A_{\mathrm{nil},+}\in\operatorname{Hom}(V_-,V_+)\cong\mathbb{C}^{3\times3},\quad
+A_{\mathrm{nil},-}\in\operatorname{Hom}(V_+,V_-)\cong\mathbb{C}^{3\times3}.
 $$
 
 The four blocks have dimension $9$ each, and
@@ -131,7 +131,7 @@ $$
 
 **Proof.** These are the four corners of the idempotent $\Pi_+$, by *The Peirce Decomposition of $M_6(\mathbb{C})$*, with the rank $p=3$.
 
-**Definition.** The block $A_{+-}=\Pi_+A\Pi_-$ is the **mass block**. It maps the negative graded half into the positive one, and it is a $3\times3$ matrix. Its partner $A_{-+}$ is the conjugate mass block, mapping $V_+$ to $V_-$.
+**Definition.** The block $A_{\mathrm{nil},+}=\Pi_+A\Pi_-$ is the **mass block**. It maps the negative graded half into the positive one, and it is a $3\times3$ matrix. Its partner $A_{\mathrm{nil},-}$ is the conjugate mass block, mapping $V_+$ to $V_-$.
 
 **Remark (the mass block has dimension 9).** The number is the product of the two graded dimensions, $3\cdot3=9$. For $M_4$ it is $2\cdot2=4$; for the biquaternion algebra $M_2$ it is $1\cdot1=1$. **The mass block is the off-diagonal square of the graded split.**
 
@@ -211,7 +211,7 @@ $$
 
 **Proof.** $A_{\text{even}}$ consists of the lines $A_{kl}$ with $k-l$ even, that is with $k$ and $l$ of the same parity, that is with both indices in $\{1,3,5\}$ or both in $\{2,4,6\}$. These are the two diagonal graded blocks. The odd part is the two off-diagonal blocks.
 
-**Corollary (the massless subalgebra).** The massless elements $A_{+-}=A_{-+}=0$ form the subalgebra $A_{\text{even}}\cong M_3\oplus M_3$, of dimension $18$. The mass block and its partner add the remaining $9+9=18$ dimensions.
+**Corollary (the massless subalgebra).** The massless elements $A_{\mathrm{nil},+}=A_{\mathrm{nil},-}=0$ form the subalgebra $A_{\text{even}}\cong M_3\oplus M_3$, of dimension $18$. The mass block and its partner add the remaining $9+9=18$ dimensions.
 
 ### The $\mathbb{Z}/3$ Quotient
 
@@ -305,32 +305,32 @@ of orders $6,3,2$. The eigenvalues are the sixth roots, the cube roots and the s
 In the graded split,
 
 $$
-A=\begin{pmatrix}A_{++}&M\\N&A_{--}\end{pmatrix},
+A=\begin{pmatrix}A_{\mathrm{id},+}&M\\N&A_{\mathrm{id},-}\end{pmatrix},
 \qquad
-A_{++},A_{--},M,N\in M_3(\mathbb{C}),
+A_{\mathrm{id},+},A_{\mathrm{id},-},M,N\in M_3(\mathbb{C}),
 $$
 
-with $M=A_{+-}$ the mass block and $N=A_{-+}$ its partner. The product is the block product
+with $M=A_{\mathrm{nil},+}$ the mass block and $N=A_{\mathrm{nil},-}$ its partner. The product is the block product
 
 $$
-\begin{pmatrix}A_{++}&M\\N&A_{--}\end{pmatrix}
-\begin{pmatrix}A_{++}'&M'\\N'&A_{--}'\end{pmatrix}
+\begin{pmatrix}A_{\mathrm{id},+}&M\\N&A_{\mathrm{id},-}\end{pmatrix}
+\begin{pmatrix}A_{\mathrm{id},+}'&M'\\N'&A_{\mathrm{id},-}'\end{pmatrix}
 =
 \begin{pmatrix}
-A_{++}A_{++}'+MN' & A_{++}M'+MA_{--}'\\
-NA_{++}'+A_{--}N' & NM'+A_{--}A_{--}'
+A_{\mathrm{id},+}A_{\mathrm{id},+}'+MN' & A_{\mathrm{id},+}M'+MA_{\mathrm{id},-}'\\
+NA_{\mathrm{id},+}'+A_{\mathrm{id},-}N' & NM'+A_{\mathrm{id},-}A_{\mathrm{id},-}'
 \end{pmatrix}.
 $$
 
 **Proposition (the trace and the determinant).**
 
 $$
-\operatorname{tr}A=\operatorname{tr}A_{++}+\operatorname{tr}A_{--},
+\operatorname{tr}A=\operatorname{tr}A_{\mathrm{id},+}+\operatorname{tr}A_{\mathrm{id},-},
 \qquad
-\det A=\det A_{--}\det\left(A_{++}-MA_{--}^{-1}N\right)
+\det A=\det A_{\mathrm{id},-}\det\left(A_{\mathrm{id},+}-MA_{\mathrm{id},-}^{-1}N\right)
 $$
 
-when $A_{--}$ is invertible.
+when $A_{\mathrm{id},-}$ is invertible.
 
 **Proof.** The trace is the sum of the traces of the diagonal blocks. The determinant is the Schur complement formula of *The $M_3\oplus M_3$ and $M_2\oplus M_4$ Corners of $M_6(\mathbb{C})$*.
 
@@ -363,7 +363,7 @@ The traceless diagonal tori of the two graded blocks act by left and right multi
 **Theorem.** The set of elements with vanishing mass block is the subalgebra
 
 $$
-\left\{\begin{pmatrix}A_{++}&0\\0&A_{--}\end{pmatrix}\right\}
+\left\{\begin{pmatrix}A_{\mathrm{id},+}&0\\0&A_{\mathrm{id},-}\end{pmatrix}\right\}
 \cong M_3(\mathbb{C})\oplus M_3(\mathbb{C}),
 $$
 
@@ -444,7 +444,7 @@ V_+=V_1\oplus V_3\oplus V_5,\quad
 V_-=V_2\oplus V_4\oplus V_6,
 $$
 
-and the algebra splits into four $3\times3$ blocks, of dimensions $9+9+9+9=36$. The off-diagonal block $M=A_{+-}$ is the mass block, of dimension $9$.
+and the algebra splits into four $3\times3$ blocks, of dimensions $9+9+9+9=36$. The off-diagonal block $M=A_{\mathrm{nil},+}$ is the mass block, of dimension $9$.
 
 $$
 \boxed{\ \Gamma=H^3,\quad 3+3,\quad \text{mass block }3\times3\text{ of dimension }9 .\ }
@@ -471,8 +471,8 @@ The $\mathbb{Z}/6$ grading has six pieces of dimension six; its $\mathbb{Z}/2$ q
 | $\Gamma=H^3$ | the grading involution |
 | $\Pi_\pm=(I_6\pm\Gamma)/2$ | the graded projectors, of rank $3$ |
 | $V_\pm$ | the graded halves of the carrier |
-| $A_{++},A_{--}$ | the two graded blocks, both $M_3$ |
-| $M=A_{+-}$ | the mass block, a $3\times3$ matrix |
+| $A_{\mathrm{id},+},A_{\mathrm{id},-}$ | the two graded blocks, both $M_3$ |
+| $M=A_{\mathrm{nil},+}$ | the mass block, a $3\times3$ matrix |
 | $A_r$ | the $\mathbb{Z}/6$ graded pieces, $\dim A_r=6$ |
 | $A_{\text{even}},A_{\mathrm{odd}}$ | the $\mathbb{Z}/2$ pieces, $\dim=18$ |
 | $B_0,B_1,B_2$ | the $\mathbb{Z}/3$ pieces, $\dim=12$ |

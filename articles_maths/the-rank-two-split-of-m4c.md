@@ -102,9 +102,9 @@ and the four corners are the four $2\times2$ blocks of a block matrix. Each bloc
 **The block form.** A general element is
 
 $$
-A=\begin{pmatrix}A_{++}&A_{+-}\\A_{-+}&A_{--}\end{pmatrix},
+A=\begin{pmatrix}A_{\mathrm{id},+}&A_{\mathrm{nil},+}\\A_{\mathrm{nil},-}&A_{\mathrm{id},-}\end{pmatrix},
 \qquad
-A_{++}\in\mathcal{A},\quad A_{+-}\in\mathcal{B},\quad A_{-+}\in\mathcal{C},\quad A_{--}\in\mathcal{D}.
+A_{\mathrm{id},+}\in\mathcal{A},\quad A_{\mathrm{nil},+}\in\mathcal{B},\quad A_{\mathrm{nil},-}\in\mathcal{C},\quad A_{\mathrm{id},-}\in\mathcal{D}.
 $$
 
 The product is
@@ -247,18 +247,18 @@ and the off-diagonal blocks complete the image to the whole algebra. The same co
 **The trace and the determinant.** The trace splits as
 
 $$
-\operatorname{tr}A=\operatorname{tr}A_{++}+\operatorname{tr}A_{--},
+\operatorname{tr}A=\operatorname{tr}A_{\mathrm{id},+}+\operatorname{tr}A_{\mathrm{id},-},
 $$
 
-a sum of the traces of the two diagonal blocks. The determinant is the determinant of the full block matrix; when $A_{--}$ is invertible,
+a sum of the traces of the two diagonal blocks. The determinant is the determinant of the full block matrix; when $A_{\mathrm{id},-}$ is invertible,
 
 $$
-\det A=\det(A_{++}-A_{+-}A_{--}^{-1}A_{-+})\det A_{--},
+\det A=\det(A_{\mathrm{id},+}-A_{\mathrm{nil},+}A_{\mathrm{id},-}^{-1}A_{\mathrm{nil},-})\det A_{\mathrm{id},-},
 $$
 
-and the formula extends by continuity when $A_{--}$ is singular.
+and the formula extends by continuity when $A_{\mathrm{id},-}$ is singular.
 
-The mass block enters through the Schur complement $A_{+-}A_{--}^{-1}A_{-+}$, which is a map on $\mathbb{C}^2_+$. The determinant is not the product $\det A_{++}\det A_{--}$ unless the mass block is zero.
+The mass block enters through the Schur complement $A_{\mathrm{nil},+}A_{\mathrm{id},-}^{-1}A_{\mathrm{nil},-}$, which is a map on $\mathbb{C}^2_+$. The determinant is not the product $\det A_{\mathrm{id},+}\det A_{\mathrm{id},-}$ unless the mass block is zero.
 
 ## Comparison with the Rank-One Split and with $M_2$
 

@@ -33,16 +33,16 @@ The space is **two-dimensional** over $\mathbb{C}$: the basis $\{1,i\vec u_{\mat
 
 **The same complex space is the direct sum of its two idempotent lines, and the idempotent coordinates are a second complex coordinate system on it.**
 
-Because $\Pi_++\Pi_-=1$ and $\Pi_+-\Pi_-=i\vec u_{\mathrm r}$ (*Reduced Biquaternion Space*), the basis $\{1,i\vec u_{\mathrm r}\}$ and the basis $\{\Pi_+,\Pi_-\}$ of the complex space are related by the invertible complex-linear change
+Because $\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-}=1$ and $\Pi_{\mathrm{id},+}-\Pi_{\mathrm{id},-}=i\vec u_{\mathrm r}$ (*Reduced Biquaternion Space*), the basis $\{1,i\vec u_{\mathrm r}\}$ and the basis $\{\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}\}$ of the complex space are related by the invertible complex-linear change
 $$
-1=\Pi_++\Pi_-,\qquad i\vec u_{\mathrm r}=\Pi_+-\Pi_-,\qquad
-\Pi_+=\tfrac12(1+i\vec u_{\mathrm r}),\qquad \Pi_-=\tfrac12(1-i\vec u_{\mathrm r}).
+1=\Pi_{\mathrm{id},+}+\Pi_{\mathrm{id},-},\qquad i\vec u_{\mathrm r}=\Pi_{\mathrm{id},+}-\Pi_{\mathrm{id},-},\qquad
+\Pi_{\mathrm{id},+}=\tfrac12(1+i\vec u_{\mathrm r}),\qquad \Pi_{\mathrm{id},-}=\tfrac12(1-i\vec u_{\mathrm r}).
 $$
 In the idempotent basis the element $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ is
 $$
-\boxed{\; \breve Q=Q_{+}\Pi_++Q_{-}\Pi_-,\qquad Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}},\qquad Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}} \;},
+\boxed{\; \breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-},\qquad Q_{\mathrm{id},+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}},\qquad Q_{\mathrm{id},-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}} \;},
 $$
-and the pair $(Q_{+},Q_{-})$ is the **idempotent coordinate pair**. Both pairs are complex coordinate systems on the same two-dimensional complex space; they are exchanged by the invertible matrix $\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)$, and the choice between them is a choice of basis and not of structure. The two idempotent lines $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$ are complex lines of complex dimension one and real dimension two; they are the components of the direct product $\mathbb{C}\oplus\mathbb{C}$ of *Reduced Biquaternion Space*.
+and the pair $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ is the **idempotent coordinate pair**. Both pairs are complex coordinate systems on the same two-dimensional complex space; they are exchanged by the invertible matrix $\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)$, and the choice between them is a choice of basis and not of structure. The two idempotent lines $\mathbb{C}\Pi_{\mathrm{id},+}$ and $\mathbb{C}\Pi_{\mathrm{id},-}$ are complex lines of complex dimension one and real dimension two; they are the components of the direct product $\mathbb{C}\oplus\mathbb{C}$ of *Reduced Biquaternion Space*.
 
 ## The Real Vector Space
 
@@ -84,7 +84,7 @@ The real space carries a second square root of $-\mathrm{id}$ that is not the sc
 
 ### The Hyperbolic Involution
 
-**The multiplication by $i\vec u_{\mathrm r}$ is a real-linear involution of square $+\mathrm{id}$, and its fixed and anti-fixed spaces are the two idempotent lines $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$.**
+**The multiplication by $i\vec u_{\mathrm r}$ is a real-linear involution of square $+\mathrm{id}$, and its fixed and anti-fixed spaces are the two idempotent lines $\mathbb{C}\Pi_{\mathrm{id},+}$ and $\mathbb{C}\Pi_{\mathrm{id},-}$.**
 
 **Proposition.** Let $S$ be the multiplication by $i\vec u_{\mathrm r}$, $S(\breve Q)=i\vec u_{\mathrm r}\breve Q=i\vec u_{\mathrm r}Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$. Then $S$ is $\mathbb{R}$-linear, $S^{2}=+\mathrm{id}$, and $S$ is the multiplication itself by the unit $i\vec u_{\mathrm r}$.
 
@@ -116,7 +116,7 @@ and the passage is exactly the reading of the complex basis $\{1,i\vec u_{\mathr
 |---|---|---|---|---|
 | real | $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ | $4$ | $\mathbb{R}$ | $(q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}})$ |
 | complex | $1,\vec u_{\mathrm r}$ | $2$ | $\mathbb{C}$ | $(Q_{\mathrm{sc}},Q_{\mathrm{vect}})$ |
-| idempotent | $\Pi_+,\Pi_-$ | $2$ | $\mathbb{C}$ | $(Q_{+},Q_{-})$ |
+| idempotent | $\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-}$ | $2$ | $\mathbb{C}$ | $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ |
 
 The first and the third are real- or complex-based readings of the same four real coordinates; the second and the third are two complex bases of the same two-dimensional complex space. The table is the reduced biquaternion instance of the coordinate table of *The Plain Bilinear Product*, with the quaternionic coordinate system absent because the algebra has no quaternionic factor.
 
@@ -160,9 +160,9 @@ Read over the complex scalars the reduced biquaternion space is two-dimensional 
 $$
 J(\breve Q)=i\breve Q,\qquad J^{2}=-\mathrm{id},
 $$
-and the passage between them is the realification and the restriction of scalars, which double and halve the dimension. The multiplication by $i\vec u_{\mathrm r}$ is a real-linear involution $S$, $S^{2}=+\mathrm{id}$, with the two idempotent lines $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$ as fixed and anti-fixed space; and the multiplication by $-\vec u_{\mathrm r}$ is a second non-scalar square root of $-\mathrm{id}$ commuting with $J$.
+and the passage between them is the realification and the restriction of scalars, which double and halve the dimension. The multiplication by $i\vec u_{\mathrm r}$ is a real-linear involution $S$, $S^{2}=+\mathrm{id}$, with the two idempotent lines $\mathbb{C}\Pi_{\mathrm{id},+}$ and $\mathbb{C}\Pi_{\mathrm{id},-}$ as fixed and anti-fixed space; and the multiplication by $-\vec u_{\mathrm r}$ is a second non-scalar square root of $-\mathrm{id}$ commuting with $J$.
 
-A second complex coordinate system is the idempotent one, $(\Pi_+,\Pi_-)$, in which $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ and the space is the direct sum of the two complex idempotent lines. Of the four conjugations the **tessarine sign** is $\mathbb{C}$-linear and the **bar**, the **star** and the **flat** are $\mathbb{C}$-antilinear, and this is the clause that decides which slot of each of the four general products carries a conjugation. The remarkable subspaces are named and not developed; the scalar line $\mathbb{C}$ plays in this category the role the centre $\mathbb{C}e_t$ plays in the biquaternion category, the algebra being commutative.
+A second complex coordinate system is the idempotent one, $(\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-})$, in which $\breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$ and the space is the direct sum of the two complex idempotent lines. Of the four conjugations the **tessarine sign** is $\mathbb{C}$-linear and the **bar**, the **star** and the **flat** are $\mathbb{C}$-antilinear, and this is the clause that decides which slot of each of the four general products carries a conjugation. The remarkable subspaces are named and not developed; the scalar line $\mathbb{C}$ plays in this category the role the centre $\mathbb{C}e_t$ plays in the biquaternion category, the algebra being commutative.
 
 ## Summary of Notation
 
@@ -176,8 +176,8 @@ A second complex coordinate system is the idempotent one, $(\Pi_+,\Pi_-)$, in wh
 | $J$ | the multiplication by $i$, the complex structure, $J^{2}=-\mathrm{id}$ |
 | $S$ | the multiplication by $i\vec u_{\mathrm r}$, the hyperbolic involution, $S^{2}=+\mathrm{id}$ |
 | $J_{-\vec u_{\mathrm r}}$ | the multiplication by $-\vec u_{\mathrm r}$, a non-scalar complex structure, $J_{-\vec u_{\mathrm r}}^{2}=-\mathrm{id}$ |
-| $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the idempotent basis, with $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ |
-| $(Q_{+},Q_{-})$ | the idempotent coordinate pair |
+| $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the idempotent basis, with $\breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}+Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$ |
+| $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ | the idempotent coordinate pair |
 | linear / antilinear | the action of the tessarine sign against that of the bar, the star and the flat |
 | $\mathbb{C}$ | the scalar line, fixed space of the tessarine sign |
 

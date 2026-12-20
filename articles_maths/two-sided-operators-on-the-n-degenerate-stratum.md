@@ -117,7 +117,7 @@ $$
 \tilde\pi_{\mathrm{nil}}\tilde\Pi_{\mathrm{id},-}=\tilde\pi_{\mathrm{nil}},
 $$
 
-so $\tilde\pi_{\mathrm{nil}}=\tilde\Pi_{\mathrm{id},+}\tilde\pi_{\mathrm{nil}}\tilde\Pi_{\mathrm{id},-}$ lies in the mixed corner $\mathbb{B}_{+-}$. The element is annihilated by the two products that would place it in a diagonal corner. Its norms are
+so $\tilde\pi_{\mathrm{nil}}=\tilde\Pi_{\mathrm{id},+}\tilde\pi_{\mathrm{nil}}\tilde\Pi_{\mathrm{id},-}$ lies in the mixed corner $\mathbb{B}_{\mathrm{nil},+}$. The element is annihilated by the two products that would place it in a diagonal corner. Its norms are
 
 $$
 \langle\tilde\pi_{\mathrm{nil}}\rangle_{\natural}=0,
@@ -301,7 +301,7 @@ $$
 \;}
 $$
 
-Only the $(+,+)$ corner survives; the kernel is the sum of the other three corners. When $\tilde\Pi_{\mathrm{id}}$ is not Hermitian, the matrix is not diagonal in that basis, but the spectrum and the rank are the same. The image is still the line $\mathbb{C}P$, and the kernel is still the hyperplane above.
+Only the $\mathbb{B}_{\mathrm{id},+}$ corner survives; the kernel is the sum of the other three corners. When $\tilde\Pi_{\mathrm{id}}$ is not Hermitian, the matrix is not diagonal in that basis, but the spectrum and the rank are the same. The image is still the line $\mathbb{C}P$, and the kernel is still the hyperplane above.
 
 ### Eigenvalues and singular values
 
@@ -442,7 +442,7 @@ $$
 
 This matrix is the cleanest form of the operator: rank one, square zero, image $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$, kernel $\mathbb{C}\tilde\Pi_{\mathrm{id},+}\oplus\mathbb{C}\tilde\pi_{\mathrm{nil}}\oplus\mathbb{C}\vec X$, and the single chain from $\tilde\Pi_{\mathrm{id},-}$ to $\tilde\Pi_{\mathrm{id},+}$.
 
-The chain crosses the Peirce diagram from the $(--)$ corner to the $(+,+)$ corner. The element $\tilde\pi_{\mathrm{nil}}$ lies in the mixed corner $(+-)$; the other mixed corner $(-+)$ is represented by $\vec X$. The two-sided maps the $(--)$ corner to the $(+,+)$ corner and kills the two mixed corners and the $(+,+)$ corner itself. This is the exact two-step collapse of the spectral degeneracy.
+The chain crosses the Peirce diagram from the $\mathbb{B}_{\mathrm{id},-}$ corner to the $\mathbb{B}_{\mathrm{id},+}$ corner. The element $\tilde\pi_{\mathrm{nil}}$ lies in the mixed corner $\mathbb{B}_{\mathrm{nil},+}$; the other mixed corner $\mathbb{B}_{\mathrm{nil},-}$ is represented by $\vec X$. The two-sided maps the $\mathbb{B}_{\mathrm{id},-}$ corner to the $\mathbb{B}_{\mathrm{id},+}$ corner and kills the two mixed corners and the $\mathbb{B}_{\mathrm{id},+}$ corner itself. This is the exact two-step collapse of the spectral degeneracy.
 
 ### Eigenvalues and singular values on the nilpotents
 
@@ -648,7 +648,7 @@ $$
 \end{pmatrix}.
 $$
 
-The chain is $\tilde\Pi_{\mathrm{id},-}\to4a^{2}\tilde\Pi_{\mathrm{id},+}\to0$. The image is the $(+,+)$ corner, the chain starts in the $(--)$ corner, and the two mixed corners are killed. In the regular stratum the two-sided operator is a conformal Lorentz transformation with four eigenvalue products $\lambda_i\bar\lambda_j$; here all four products vanish. In the N-regular, spectrally degenerate stratum the two-sided operator is a unipotent operator of Jordan type $3+1$; here it is a nilpotent operator of Jordan type $2+1+1$. The two chiral slots of the regular theory coalesce into the single chain $\tilde\Pi_{\mathrm{id},-}\to\tilde\Pi_{\mathrm{id},+}$.
+The chain is $\tilde\Pi_{\mathrm{id},-}\to4a^{2}\tilde\Pi_{\mathrm{id},+}\to0$. The image is the $\mathbb{B}_{\mathrm{id},+}$ corner, the chain starts in the $\mathbb{B}_{\mathrm{id},-}$ corner, and the two mixed corners are killed. In the regular stratum the two-sided operator is a conformal Lorentz transformation with four eigenvalue products $\lambda_i\bar\lambda_j$; here all four products vanish. In the N-regular, spectrally degenerate stratum the two-sided operator is a unipotent operator of Jordan type $3+1$; here it is a nilpotent operator of Jordan type $2+1+1$. The two chiral slots of the regular theory coalesce into the single chain $\tilde\Pi_{\mathrm{id},-}\to\tilde\Pi_{\mathrm{id},+}$.
 
 ### The singular-vector picture on the nilpotents
 

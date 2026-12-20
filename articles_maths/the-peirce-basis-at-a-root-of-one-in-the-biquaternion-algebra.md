@@ -33,8 +33,8 @@ and $\tilde\Pi_{\mathrm{id},+}\ne0$ exactly when $\tilde{Ζ}\ne-e_t$, $\tilde\Pi
 **The four corners of a root.** For a root other than $\pm e_t$ the family is nondegenerate, so the four corners are complex lines, the two diagonal ones spanned by the idempotents. The mixed corners are the products
 
 $$
-\mathbb{B}_{+-}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-},\qquad
-\mathbb{B}_{-+}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+},
+\mathbb{B}_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-},\qquad
+\mathbb{B}_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+},
 $$
 
 and their product is nonzero by *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*Existence: The Nilpotent Route*: a vanishing product would give $\tilde\Pi_{\mathrm{id},+}\mathbb{B}\tilde\Pi_{\mathrm{id},-}=0$, and since the two-sided ideal $\mathbb{B}\tilde\Pi_{\mathrm{id},-}\mathbb{B}$ is the whole algebra, the idempotent $\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+}^{2}$ would be a sum of vanishing terms. The corner rule is that article's §*Definition*: each mixed element is invariant under the idempotent on its own side and annihilated by the other.
@@ -53,7 +53,7 @@ The two columns of idempotents are the reason the two pure cases are treated apa
 
 **Proposition (no basis at the trivial roots).** Let $\tilde{Ζ}=\pm e_t$. Then one member of the pair is $0$, the two mixed corners built on it vanish, and the family has no Peirce basis.
 
-**Proof.** At $\tilde{Ζ}=e_t$ the pair is $(e_t,0)$, so $\mathbb{B}_{+-}=e_t\mathbb{B}0=0$ and $\mathbb{B}_{-+}=0\mathbb{B}e_t=0$; at $\tilde{Ζ}=-e_t$ the pair is $(0,e_t)$ and the same two corners vanish. A Peirce basis requires a nonzero element in each mixed corner, and there is none. The diagonal corner of the surviving idempotent is $\mathbb{B}_{++}=\mathbb{B}$, the whole algebra, so not a line either.
+**Proof.** At $\tilde{Ζ}=e_t$ the pair is $(e_t,0)$, so $\mathbb{B}_{\mathrm{nil},+}=e_t\mathbb{B}0=0$ and $\mathbb{B}_{\mathrm{nil},-}=0\mathbb{B}e_t=0$; at $\tilde{Ζ}=-e_t$ the pair is $(0,e_t)$ and the same two corners vanish. A Peirce basis requires a nonzero element in each mixed corner, and there is none. The diagonal corner of the surviving idempotent is $\mathbb{B}_{\mathrm{id},+}=\mathbb{B}$, the whole algebra, so not a line either.
 
 **The failure is the degenerate one, and the principle behind it is general.** *The Peirce Basis in $n$ Dimensions*, §*What the Basis Is Not*, states the principle: a basis exists only when the components are lines, and a component of dimension greater than one carries a whole space of elements, no single one of which spans it. Here the surviving diagonal corner is the whole algebra. *The Peirce Basis of the Split-Complex Algebra* gives the other degenerate instance, where the two mixed lines vanish and only the two idempotents can be chosen. The pair of a root is the family that passes through both regimes: nondegenerate at every root other than $\pm e_t$, degenerate at the two central ones.
 
@@ -97,7 +97,7 @@ $$
 
 multiplied on the left by $\tilde\Pi_{\mathrm{id},+}$ and on the right by $\tilde\Pi_{\mathrm{id},-}$, gives $\beta\vec\Pi_{\mathrm{nil},+}=0$, hence $\beta=0$, and the three other coefficients follow by the same multiplication with the other three corner pairs.
 
-**Why the criterion is worth having.** The existence theorem of *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*Existence: The Nilpotent Route*, proves that a basis exists, by the simplicity of $\mathbb{B}$ and the nonvanishing of $u\mathbb{B}_{-+}$; it does not produce one element. The criterion produces both elements at once, from two elements whose squares and products are known, and it is the route from the coefficients of a root to the basis. The cost is the fourth hypothesis, which says that the commutator of the pair is the root: the root is the obstruction to the two elements commuting, and the two closed forms below are two ways of splitting it.
+**Why the criterion is worth having.** The existence theorem of *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*Existence: The Nilpotent Route*, proves that a basis exists, by the simplicity of $\mathbb{B}$ and the nonvanishing of $u\mathbb{B}_{\mathrm{nil},-}$; it does not produce one element. The criterion produces both elements at once, from two elements whose squares and products are known, and it is the route from the coefficients of a root to the basis. The cost is the fourth hypothesis, which says that the commutator of the pair is the root: the root is the obstruction to the two elements commuting, and the two closed forms below are two ways of splitting it.
 
 ## The Basis at a Purely Imaginary Root
 

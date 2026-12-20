@@ -156,8 +156,8 @@ $$
 
 | | $R_Z=+1$ | $R_Z=-1$ |
 |---|---|---|
-| $L_Z=+1$ | $\mathbb{B}_{++}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ | $\mathbb{B}_{+-}$ |
-| $L_Z=-1$ | $\mathbb{B}_{-+}$ | $\mathbb{B}_{--}=\mathbb{C}\tilde\Pi_{\mathrm{id},-}$ |
+| $L_Z=+1$ | $\mathbb{B}_{\mathrm{id},+}=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ | $\mathbb{B}_{\mathrm{nil},+}$ |
+| $L_Z=-1$ | $\mathbb{B}_{\mathrm{nil},-}$ | $\mathbb{B}_{\mathrm{id},-}=\mathbb{C}\tilde\Pi_{\mathrm{id},-}$ |
 
 each of real dimension $2$. The Peirce indices are exactly the two signs, and the plane is the corner of the double $+1$.
 
@@ -190,7 +190,7 @@ The two nilpotents are the combinations $\tfrac12(\pm\vec u_{\mathrm r1}+i\vec u
 | $e_t$ | $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}$ | — |
 | $i\vec u_{\mathrm r1}$ | $i(\vec\Pi_{\mathrm{nil},+}-\vec\Pi_{\mathrm{nil},-})$ | — |
 | $i\vec u_{\mathrm r2}$ | $\vec\Pi_{\mathrm{nil},+}+\vec\Pi_{\mathrm{nil},-}$ | — |
-| $\Sigma=\{X:L_ZX=R_ZX=X\}$ | $\mathbb{C}\tilde\Pi_{\mathrm{id},+}=\mathbb{B}_{++}$ | 2 |
+| $\Sigma=\{X:L_ZX=R_ZX=X\}$ | $\mathbb{C}\tilde\Pi_{\mathrm{id},+}=\mathbb{B}_{\mathrm{id},+}$ | 2 |
 | $S_+=\{R_Z=1\}$ | $\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ | 4 |
 | $S_-=\{R_Z=-1\}$ | $\mathbb{B}\tilde\Pi_{\mathrm{id},-}$ | 4 |
 | $\mathbb{B}=S_+\oplus S_-$ | the algebra as the sum of its two halves | 8 |

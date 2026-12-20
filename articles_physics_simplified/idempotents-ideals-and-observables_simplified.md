@@ -58,10 +58,10 @@ The algebra is simple, so there is no two-sided carrier: $\mathbb{B}$ itself is 
 A complete orthogonal pair cuts the algebra into four corners, each a complex line:
 
 $$
-\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t},\qquad \mathbb{B}=\mathbb{B}_{++}\oplus\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}\oplus\mathbb{B}_{--},\qquad \mathbb{B}_{st}\mathbb{B}_{uv}\subseteq\delta_{tu}\mathbb{B}_{sv}.
+\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t},\qquad \mathbb{B}=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}\oplus\mathbb{B}_{\mathrm{id},-},\qquad \mathbb{B}_{st}\mathbb{B}_{uv}\subseteq\delta_{tu}\mathbb{B}_{sv}.
 $$
 
-The right index of the first factor must equal the left index of the second — a row index must meet a column index — and the four lines are graded by parity with $A_0=\mathbb{B}_{++}\oplus\mathbb{B}_{--}$, $A_1=\mathbb{B}_{+-}\oplus\mathbb{B}_{-+}$: $A_0A_0\subseteq A_0$, $A_0A_1\subseteq A_1$, $A_1A_0\subseteq A_1$, $A_1A_1\subseteq A_0$, where $A_0$ is the commutative algebra $\mathbb{C}\times\mathbb{C}$ with unit $e_t$. The decomposition gives the lines and nothing else — no element of a mixed line, no basis, no representative, no spinor.
+The right index of the first factor must equal the left index of the second — a row index must meet a column index — and the four lines are graded by parity with $A_0=\mathbb{B}_{\mathrm{id},+}\oplus\mathbb{B}_{\mathrm{id},-}$, $A_1=\mathbb{B}_{\mathrm{nil},+}\oplus\mathbb{B}_{\mathrm{nil},-}$: $A_0A_0\subseteq A_0$, $A_0A_1\subseteq A_1$, $A_1A_0\subseteq A_1$, $A_1A_1\subseteq A_0$, where $A_0$ is the commutative algebra $\mathbb{C}\times\mathbb{C}$ with unit $e_t$. The decomposition gives the lines and nothing else — no element of a mixed line, no basis, no representative, no spinor.
 
 The corner functional is the diagonal coefficient: $\tilde\Pi_{\mathrm{id},+}\tilde Q\tilde\Pi_{\mathrm{id},+}=\varsigma_{\mathrm{prc}}(\tilde Q)\tilde\Pi_{\mathrm{id},+}$ with $\varsigma_{\mathrm{prc}}(\tilde Q)=Q_t-iQ_z$. It is complex-linear and not multiplicative:
 

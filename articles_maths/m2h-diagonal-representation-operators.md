@@ -197,7 +197,7 @@ The coefficients form an $8\times8$ real array $c$. Because the algebra is a pro
 
 **The criterion.** By the quaternionic criterion, a block array is realisable exactly when it has rank at most one,
 $$
-c^{(++)}\ \text{realisable}\iff\operatorname{rank}c^{(++)}\le1,\qquad c^{(--)}\ \text{realisable}\iff\operatorname{rank}c^{(--)}\le1,
+c^{(\mathrm{id},+)}\ \text{realisable}\iff\operatorname{rank}c^{(\mathrm{id},+)}\le1,\qquad c^{(\mathrm{id},-)}\ \text{realisable}\iff\operatorname{rank}c^{(\mathrm{id},-)}\le1,
 $$
 so the test of the category is **blockwise linear** and the reach is the product of the two cones. This is the point of the section: the rank-one test of the quaternions applies twice, independently, and the two applications do not interact.
 

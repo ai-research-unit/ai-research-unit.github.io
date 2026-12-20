@@ -144,7 +144,7 @@ The factor is a single exponential on the whole domain, but its exponent is not 
 
 ## The Eigenbasis and the Spinor Spaces
 
-**The basis.** The Hamilton data are the eigenvalue data of *The Biquaternion Eigenvalue Decomposition*, §*The Eigenprojectors*, read in the eigenbasis of *The N-Regular, spectrally regular stratum: Apotent Elements*, §*The Eigenbasis, the Nilpotents, and the Peirce Corners*. The pure root of $+1$ attached to the axis is $\vec{Ζ}=-i\vec U$, the eigenprojections are $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$, and the two mixed Peirce corners are the complex lines spanned by the nilpotents $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{-+}$ and $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{+-}$, normalised by
+**The basis.** The Hamilton data are the eigenvalue data of *The Biquaternion Eigenvalue Decomposition*, §*The Eigenprojectors*, read in the eigenbasis of *The N-Regular, spectrally regular stratum: Apotent Elements*, §*The Eigenbasis, the Nilpotents, and the Peirce Corners*. The pure root of $+1$ attached to the axis is $\vec{Ζ}=-i\vec U$, the eigenprojections are $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$, and the two mixed Peirce corners are the complex lines spanned by the nilpotents $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-}$ and $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},+}$, normalised by
 
 $$
 \vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-},\qquad \vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+},\qquad \vec\Pi_{\mathrm{nil},\pm}^2=0 .
@@ -787,7 +787,7 @@ The two exponents of the word, the Hermitian $\mathcal H=i\frac{\theta_{\mathrm{
 | $\vec{Ζ} = -i\vec U$ | the pure root of $+1$ attached to the axis |
 | $\lambda_\pm = Q_t\pm iB = \varrho\,e^{i\theta_{\mathrm{pha}}}\exp(\pm i\Theta)$ | the eigenvalues, the coefficients of the eigenvalue decomposition |
 | $\tilde\Pi_{\mathrm{id},\pm} = \frac12(e_t\pm\vec{Ζ})$ | the eigenprojections, primitive orthogonal idempotents |
-| $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{-+}$, $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{+-}$ | the nilpotents of the eigenbasis, normalised by $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$ and $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}$ |
+| $\vec\Pi_{\mathrm{nil},+}\in\mathbb{B}_{\mathrm{nil},-}$, $\vec\Pi_{\mathrm{nil},-}\in\mathbb{B}_{\mathrm{nil},+}$ | the nilpotents of the eigenbasis, normalised by $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$ and $\vec\Pi_{\mathrm{nil},-}\vec\Pi_{\mathrm{nil},+}=\tilde\Pi_{\mathrm{id},+}$ |
 | $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the two spinor spaces, the Peirce carriers (minimal left ideals here), the two columns of $\mathsf M_2^Q$ |
 | $\mathsf M_2^Q$ | the matrix model in the eigenbasis, with $\mathsf M_2^Q(\tilde Q)=\operatorname{diag}(\lambda_+,\lambda_-)$ |
 | $\Theta$ | the complex angle of the single exponential; it is $\frac{\theta_{\mathrm{rot}}}{2}+\epsilon i\frac{\theta_{\mathrm{bst}}}{2}$ on aligned words and does not separate in general |

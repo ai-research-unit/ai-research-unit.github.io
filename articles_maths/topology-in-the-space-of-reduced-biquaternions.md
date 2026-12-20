@@ -72,7 +72,7 @@ so each is an isometry of $\mathbb{B}_{\mathrm{red}}$ onto itself, and the three
 
 **Corollary (the group of invertibles is open and the zero divisors closed).** The group of invertibles ${\mathbb{B}_{\mathrm{red}}}^{\times}$ is open, and its complement, the zero-divisor set, is closed; the zero-divisor set has empty interior, so the group of invertibles is dense.
 
-*Proof.* The zero-divisor set is $\{\langle \breve Q\rangle_{\mathrm{ts}}=0\}=\{Q_{+}=0\}\cup\{Q_{-}=0\}$, the union of two real planes through the origin, which is closed as the vanishing set of the continuous functions $Q_{+}$ and $Q_{-}$; a plane has empty interior, and a finite union of sets of empty interior has empty interior, so the group of invertibles is dense. The openness is the complement of a closed set.
+*Proof.* The zero-divisor set is $\{\langle \breve Q\rangle_{\mathrm{ts}}=0\}=\{Q_{\mathrm{id},+}=0\}\cup\{Q_{\mathrm{id},-}=0\}$, the union of two real planes through the origin, which is closed as the vanishing set of the continuous functions $Q_{\mathrm{id},+}$ and $Q_{\mathrm{id},-}$; a plane has empty interior, and a finite union of sets of empty interior has empty interior, so the group of invertibles is dense. The openness is the complement of a closed set.
 
 ## The Relation to the Four Products
 
@@ -98,7 +98,7 @@ The reduced biquaternion algebra carries the Euclidean topology of $\mathbb{R}^{
 | $d(\breve Q_{1},\breve Q_{2})=\lVert \breve Q_{1}-\breve Q_{2}\rVert$ | the metric |
 | $B(\breve Q,r)$ | the open ball of centre $\breve Q$ and radius $r$ |
 | ${\mathbb{B}_{\mathrm{red}}}^{\times}$ | the group of invertibles, open and dense |
-| $\{Q_{+}=0\}\cup\{Q_{-}=0\}$ | the zero-divisor set, closed with empty interior |
+| $\{Q_{\mathrm{id},+}=0\}\cup\{Q_{\mathrm{id},-}=0\}$ | the zero-divisor set, closed with empty interior |
 
 ## Further Reading
 
