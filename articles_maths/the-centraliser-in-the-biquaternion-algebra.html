@@ -88,8 +88,8 @@ $$</p>
 <li>$\mathbb{C}[\tilde Q]=\operatorname{span}\{e_t,\tilde Q\}\subseteq C(\tilde Q)$, with equality exactly when the two spaces have the same dimension.</li>
 </ul>
 <h2 id="the-three-cases">The Three Cases</h2>
-<p><strong>The order is by the discriminant, and centrality refines the degenerate side.</strong> The first case is $B^2\neq0$, the spectrally regular case. The second and the third are the two halves of $B^2=0$: the central case $\vec Q=0$, and the non-central case $\vec Q\neq0$. The central element is therefore a particular case of the spectral-degenerate cone, the scalar line, not a fourth case beside it. In every case the centraliser contains $\mathbb{C}[\tilde Q]=\operatorname{span}\{e_t,\tilde Q\}$; its dimension is two off the centre and four at the centre, and its type off the centre is decided by the discriminant.</p>
-<p><strong>First case: spectrally regular, $B^2\neq0$.</strong> Then the minimal polynomial of $\tilde Q$ is</p>
+<p><strong>The order is by the discriminant, and centrality refines the degenerate side.</strong> The first case is $B^2\neq0$, the radial case. The second and the third are the two halves of $B^2=0$: the central case $\vec Q=0$, and the non-central case $\vec Q\neq0$. The central element is therefore a particular case of the spectral-degenerate cone, the scalar line, not a fourth case beside it. In every case the centraliser contains $\mathbb{C}[\tilde Q]=\operatorname{span}\{e_t,\tilde Q\}$; its dimension is two off the centre and four at the centre, and its type off the centre is decided by the discriminant.</p>
+<p><strong>First case: radial, $B^2\neq0$.</strong> Then the minimal polynomial of $\tilde Q$ is</p>
 <p>$$
 p_{\tilde Q}(X)=(X-Q_t)^2+B^2,
 $$</p>
@@ -98,12 +98,12 @@ $$</p>
 C(\tilde Q)=\mathbb{C}[\tilde Q]\cong\mathbb{C}[X]/(p_{\tilde Q})\cong\mathbb{C}\times\mathbb{C},
 $$</p>
 <p>of complex dimension two. The isomorphism is the pair of evaluations at the two eigenvalues, $\tilde X\mapsto(\tilde X(\lambda_+),\tilde X(\lambda_-))$.</p>
-<p><strong>Second case: spectrally degenerate and central, $B^2=0$ and $\vec Q=0$.</strong> The condition $\vec Q=0$ is exactly $\tilde Q=Q_te_t$, with $Q_t$ arbitrary: this is the whole scalar line, the vertex of the spectral-degenerate cone, and it contains the origin. The element is central, so it commutes with everything:</p>
+<p><strong>Second case: non-radial and central, $B^2=0$ and $\vec Q=0$.</strong> The condition $\vec Q=0$ is exactly $\tilde Q=Q_te_t$, with $Q_t$ arbitrary: this is the whole scalar line, the vertex of the spectral-degenerate cone, and it contains the origin. The element is central, so it commutes with everything:</p>
 <p>$$
 C(\tilde Q)=\mathbb{B},\qquad C(C(\tilde Q))=\mathbb{C}e_t .
 $$</p>
 <p>Its minimal polynomial is $X-Q_t$, of degree one, so the matrix is derogatory and $C(\tilde Q)\neq\mathbb{C}[\tilde Q]$: the polynomial algebra is the scalar line itself, of complex dimension one, while the centraliser has dimension four. The double centraliser is the centre, not the element: the central element carries no information.</p>
-<p><strong>Third case: spectrally degenerate and non-central, $B^2=0$ and $\vec Q\neq0$.</strong> Write $\tilde Q=Q_te_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}=\vec Q\neq0$ and $\vec\Pi_{\mathrm{nil}}^2=0$. The minimal polynomial is $(X-Q_t)^2$, of degree two, so the matrix is again nonderogatory, and</p>
+<p><strong>Third case: non-radial and non-central, $B^2=0$ and $\vec Q\neq0$.</strong> Write $\tilde Q=Q_te_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}=\vec Q\neq0$ and $\vec\Pi_{\mathrm{nil}}^2=0$. The minimal polynomial is $(X-Q_t)^2$, of degree two, so the matrix is again nonderogatory, and</p>
 <p>$$
 C(\tilde Q)=\mathbb{C}[\tilde Q]\cong\mathbb{C}[X]/((X-Q_t)^2)\cong\mathbb{C}[\varepsilon]/(\varepsilon^2),
 $$</p>
@@ -121,21 +121,21 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>spectrally regular, $B^2\neq0$</td>
+<td>radial, $B^2\neq0$</td>
 <td>general, non-central</td>
 <td>$\mathbb{C}[\tilde Q]$</td>
 <td>$\mathbb{C}\times\mathbb{C}$</td>
 <td>$2$</td>
 </tr>
 <tr>
-<td>spectrally degenerate, central, $B^2=0$ and $\vec Q=0$</td>
+<td>non-radial, central, $B^2=0$ and $\vec Q=0$</td>
 <td>$Q_te_t$</td>
 <td>$\mathbb{B}$</td>
 <td>the algebra</td>
 <td>$4$</td>
 </tr>
 <tr>
-<td>spectrally degenerate, non-central, $B^2=0$ and $\vec Q\neq0$</td>
+<td>non-radial, non-central, $B^2=0$ and $\vec Q\neq0$</td>
 <td>$Q_te_t+\vec N$, $\vec N\neq0$, $\vec N^2=0$</td>
 <td>$\mathbb{C}[\tilde Q]$</td>
 <td>dual numbers</td>

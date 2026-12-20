@@ -72,6 +72,7 @@
     <main class="article">
       <div class="article-body">
         <h1 id="the-three-levels-of-the-spin-half-carrier"><strong>The Three Levels of the Spin-Half Carrier</strong></h1>
+<p><strong>Conventions.</strong> <em>Invertible</em> means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and <em>non-invertible</em> means $N=0$; <em>radial</em> means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and <em>non-radial</em> means $B^2=0$.</p>
 <h2 id="introduction">Introduction</h2>
 <p><strong>The names.</strong> The plane of this article lies in the scaled idempotent stratum $\Sigma_{01}$: $B^{2}=-\digamma_{\mathrm{scl}}^{2}/4$ on it, and every element of it is a non-zero multiple of a projector.</p>
 <p>The carrier of spin $\tfrac12$ is read at three levels, and they are the levels of one chain: a plane, the closure of that plane, and the sum of two copies of the closure. The conventions of this section give each level a name, and the article fixes them.</p>
@@ -87,7 +88,7 @@ at the level of the whole algebra does the norm become the pairing of two parts 
 <p>The article also records what the two definitions do not need. They use no array, no second triple of operators, no conjugate module, and no separate
 parameter for the coupling of the two parts: the coupling is a right multiplication, the exchanges between the parts form a single complex line, and
 one complex number times a fixed exchange is the whole datum the pair costs.</p>
-<p>The predicates, the sectors and the strata are those of <em>Relations between the N Norm and Spectral Regularity and Degeneracy</em>, and they are defined
+<p>The predicates, the sectors and the strata are those of <em>Relations between the N Norm and the Invertible and Radial Strata</em>, and they are defined
 again below so that the article stands alone. The carriers are <em>From the Spin to the Carriers and the Closures</em>. The levels themselves
 are <em>Introduction to the Spin-Zero Centre Subspace</em>, <em>Introduction to the Spin-Half Biquaternion Space</em> and <em>Introduction to the Spin-One Anti-Hermitian
 Subspace</em>.</p>
@@ -114,7 +115,7 @@ $$</p>
 <p><em>Proof.</em> The doubled scalar part is $2Q_t$ and the determinant of the image is $N(\tilde Q)$; for a two-by-two element $4\operatorname{Sc}^{2}-4\det=(\lambda_1-\lambda_2)^{2}$,
 and substituting $N=Q_t^{2}+B^{2}$ gives $4Q_t^{2}-4Q_t^{2}-4B^{2}$.</p>
 <p><strong>Corollary (the spectral predicate is the coincidence of the eigenvalues).</strong> $B^{2}(\tilde Q)=0$ exactly when the two eigenvalues coincide.</p>
-<p><strong>Definition (the two predicates and the four strata).</strong> An element is <strong>norm-regular</strong> when $N(\tilde Q)\neq0$ and <strong>spectrally regular</strong> when
+<p><strong>Definition (the two predicates and the four strata).</strong> An element is <strong>Invertible</strong> when $N(\tilde Q)\neq0$ and <strong>radial</strong> when
 $B^{2}(\tilde Q)\neq0$. The zero loci are the <strong>null cone</strong> $\mathcal N=\{N=0\}$ and the <strong>spectral-degenerate cone</strong> $\mathcal S=\{B^{2}=0\}$. For
 $i,j\in\{0,1\}$ the stratum $\Sigma_{ij}$ is the set of elements with $N\neq0$ if $i=1$, and with $B^{2}\neq0$ if $j=1$.</p>
 <div class="table-scroll"><table>
@@ -134,12 +135,12 @@ $i,j\in\{0,1\}$ the stratum $\Sigma_{ij}$ is the set of elements with $N\neq0$ i
 <tr>
 <td>$\Sigma_{10}$</td>
 <td>$N\neq0$, $B^{2}=0$</td>
-<td>norm-regular, spectrally degenerate</td>
+<td>Invertible, non-radial</td>
 </tr>
 <tr>
 <td>$\Sigma_{01}$</td>
 <td>$N=0$, $B^{2}\neq0$</td>
-<td>norm-degenerate, spectrally regular</td>
+<td>Non-Invertible, radial</td>
 </tr>
 <tr>
 <td>$\Sigma_{00}$</td>
@@ -243,7 +244,7 @@ $$</p>
 <p><em>Proof.</em> The norm is multiplicative and $N(\tilde\Pi_{\mathrm{id},+})=\tfrac14(1-\lvert\vec u_{\mathrm r}\rvert^{2})=0$. For the second display, the eigenvalues
 sum to $2Q_t=\lambda$ and their product is $N=0$, so they are $0$ and $\lambda$; the discriminant identity then reads $\lambda^{2}=-4B^{2}$, whence
 $B^{2}=-\lambda^{2}/4$.</p>
-<p><strong>Theorem (the plane is neither invertible nor of norm one).</strong> Every nonzero element of the plane is a zero divisor, so none is norm-regular and none lies in
+<p><strong>Theorem (the plane is neither invertible nor of norm one).</strong> Every nonzero element of the plane is a zero divisor, so none is Invertible and none lies in
 $\Sigma_{11}$ or in $\Sigma_{10}$.</p>
 <p><em>Proof.</em> An invertible element has $N\neq0$, and a unit element has $N=1$; the norm of every element of the plane vanishes.</p>
 <h3 id="the-stratum-math144-of-the-plane">The stratum $\Sigma_{01}$ of the Plane</h3>
@@ -596,23 +597,23 @@ the norm and not $B^{2}$, so it moves elements between sectors.</p>
 <ul>
 <li><a href="the-spin-half-biquaternion-space.html">Introduction to the Spin-Half Biquaternion Space</a>, for the plane, the two ideals and the family of
 splittings.</li>
-<li><a href="the-spin-half-biquaternion-space-and-n-norm-regularity.html">The Spin-Half Biquaternion Space and N Norm Regularity</a>, for the nullity of the plane and of
+<li><a href="the-spin-half-biquaternion-space-and-invertibility.html">The Spin-Half Biquaternion Space and Invertibility</a>, for the nullity of the plane and of
 the ideals, and the pairing of the two halves.</li>
-<li><a href="the-spin-half-biquaternion-space-and-spectral-regularity.html">The Spin-Half Biquaternion Space and Spectral Regularity</a>, for the spectrum $\{0,\lambda\}$
+<li><a href="the-spin-half-biquaternion-space-and-the-radial-split.html">The Spin-Half Biquaternion Space and the radial split</a>, for the spectrum $\{0,\lambda\}$
 of the plane and the degenerate plane inside an ideal.</li>
-<li><a href="the-spin-half-biquaternion-space-and-the-strata-of-n-and-spectral-regularity.html">The Spin-Half Biquaternion Space and the strata of N and Spectral Regularity</a>,
+<li><a href="the-spin-half-biquaternion-space-and-the-invertible-and-radial-strata.html">The Spin-Half Biquaternion Space and the Invertible and Radial Strata</a>,
 for the four intersections of the algebra with the sectors, with their dimensions.</li>
 <li><a href="the-carriers-the-representation-the-spin-and-the-closure.html">From the Spin to the Carriers and the Closures</a>, for the definition of
 spin as a maximal weight, the two identities from which the spectra are read, and the double cover.</li>
-<li><a href="relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html">Relations between the N Norm and Spectral Regularity and Degeneracy</a>,
+<li><a href="relations-between-the-n-norm-and-the-invertible-and-radial-strata.html">Relations between the N Norm and the Invertible and Radial Strata</a>,
 for the two predicates, the four strata and the strata.</li>
 <li><a href="the-spin-zero-centre-subspace.html">Introduction to the Spin-Zero Centre Subspace</a>, for the carrier of spin $0$ and the degenerate case of the
 same construction.</li>
 <li><a href="the-spin-one-anti-hermitian-subspace.html">Introduction to the Spin-One Anti-Hermitian Subspace</a>, for the carrier of spin $1$ and the closure in
 the anti-Hermitian space.</li>
-<li><a href="the-spin-zero-centre-subspace-and-the-strata-of-n-and-spectral-regularity.html">The Spin-Zero Centre Subspace and the strata of N and Spectral Regularity</a>,
+<li><a href="the-spin-zero-centre-subspace-and-the-invertible-and-radial-strata.html">The Spin-Zero Centre Subspace and the Invertible and Radial Strata</a>,
 for the sector count at the smallest carrier.</li>
-<li><a href="the-spin-one-anti-hermitian-subspace-and-the-strata-of-n-and-spectral-regularity.html">The Spin-One Anti-Hermitian Subspace and the strata of N and Spectral Regularity</a>,
+<li><a href="the-spin-one-anti-hermitian-subspace-and-the-invertible-and-radial-strata.html">The Spin-One Anti-Hermitian Subspace and the Invertible and Radial Strata</a>,
 for the sector count at the largest of the three carriers.</li>
 </ul>
       </div>

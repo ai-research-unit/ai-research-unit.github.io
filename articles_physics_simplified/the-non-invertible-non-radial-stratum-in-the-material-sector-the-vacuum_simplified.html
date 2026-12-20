@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Non-Invertible Non-Radial Stratum in the Material Sector: The Vacuum (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The material share of the nilpotent stratum is the single origin:, the zero four-momentum; the ladder is not material.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-non-invertible-non-radial-stratum-in-the-material-sector-the-vacuum-simplified"><strong>The Non-Invertible Non-Radial Stratum in the Material Sector: The Vacuum (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-non-invertible-non-radial-stratum-in-the-material-sector-the-vacuum.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The material share of the nilpotent stratum is the single origin: $\Sigma_{00}\cap\mathbb{B}_\Phi=\{0\}$, the zero four-momentum; the ladder is not material.</p>
+<p><strong>Symbols:</strong> $N=-p_0^{2}+\lvert\vec p\rvert^{2}$, $B^{2}=\lvert\vec p\rvert^{2}$, $\mathbb{B}_\Phi$ the material slice, $S_\pm$ the minimal left ideals.</p>
+<p><strong>Conventions.</strong> <em>Invertible</em> means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and <em>non-invertible</em> means $N=0$; <em>radial</em> means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and <em>non-radial</em> means $B^2=0$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-why-only-the-origin">1. Why only the origin</h3>
+<p>$B^{2}=p_x^{2}+p_y^{2}+p_z^{2}$ is a sum of three real squares, so $B^{2}=0$ forces $\vec p=0$. Then $N=-p_0^{2}=0$ forces $p_0=0$. Hence the cell is $\{0\}$, of real dimension $0$ and spectrum $\{0,0\}$.</p>
+<h3 id="2-the-apex-is-not-the-rest-line">2. The apex is not the rest line</h3>
+<p>The rest line $\Sigma_{10}$ is the punctured line $i\mathbb{R}^{\times}e_t$ with $B^{2}=0$ and $N\neq0$. The apex is the removed origin where $N$ also vanishes. The light cone $\Sigma_{01}$ is the same cone without its apex. The apex is the intersection of the two walls.</p>
+<h3 id="3-the-ladder-is-complex">3. The ladder is complex</h3>
+<p>The non-zero nilpotents are the complex lines $\mathbb{C}(\vec e_x\mp i\vec e_y)$ in the ideals $S_\pm$. No real four-momentum is of this form, so the material slice carries only their common zero. The null electromagnetic field belongs to the complex stratum, not to the material chart.</p>
+<h3 id="4-what-the-apex-is-not">4. What the apex is not</h3>
+<p>It is not a rest frame: a rest frame has $p_0\neq0$; the apex has $p_0=0$ as well. It is not a physical state or a particle; it is the zero element of the algebra.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The source table, I.15.t–I.15.w, the numerical check and the detailed complex nilpotent construction. Kept: the definiteness proof, the dimension count, the two-wall intersection, the complex ladder and the distinction from rest frames and states.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

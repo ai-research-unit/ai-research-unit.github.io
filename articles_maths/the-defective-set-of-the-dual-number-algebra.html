@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Defective Set of the Dual-Number Algebra — Biquaternion Universe</title>
-  <meta name="description" content="The preceding article, Spectral Regularity and Degeneracy in the Dual-Number Algebra, proved that every element of the dual-number algebra is spectrally…">
+  <meta name="description" content="The preceding article, Radial and Non-Radial Splits in the Dual-Number Algebra, proved that every element of the dual-number algebra is spectrally…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -73,7 +73,7 @@
       <div class="article-body">
         <h1 id="the-defective-set-of-the-dual-number-algebra"><strong>The Defective Set of the Dual-Number Algebra</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>The preceding article, <em>Spectral Regularity and Degeneracy in the Dual-Number Algebra</em>, proved that every element of the dual-number algebra $\mathbb{C}_{\mathrm{dln},R}=R[\varepsilon]/(\varepsilon^2)$ is spectrally degenerate: for $Q=a+b\varepsilon$, the characteristic polynomial of left multiplication is $(X-a)^2$ and the spectrum is the singleton $\{a\}$. The repetition of the eigenvalue is universal. The failure of an eigenbasis is not. This article studies the second phenomenon. The <strong>defective set</strong> is the set of elements whose minimal polynomial has a repeated factor, equivalently the set of elements whose left multiplication is not diagonalisable, equivalently the set of elements for which no basis of eigenvectors exists. The main theorem identifies it:</p>
+<p>The preceding article, <em>Radial and Non-Radial Splits in the Dual-Number Algebra</em>, proved that every element of the dual-number algebra $\mathbb{C}_{\mathrm{dln},R}=R[\varepsilon]/(\varepsilon^2)$ is non-radial: for $Q=a+b\varepsilon$, the characteristic polynomial of left multiplication is $(X-a)^2$ and the spectrum is the singleton $\{a\}$. The repetition of the eigenvalue is universal. The failure of an eigenbasis is not. This article studies the second phenomenon. The <strong>defective set</strong> is the set of elements whose minimal polynomial has a repeated factor, equivalently the set of elements whose left multiplication is not diagonalisable, equivalently the set of elements for which no basis of eigenvectors exists. The main theorem identifies it:</p>
 <p>$$
 D = \{Q = a + b\varepsilon : b\neq0\} = \mathbb{C}_{\mathrm{dln},R}\setminus R\cdot1.
 $$</p>
@@ -90,7 +90,7 @@ $$</p>
 <p>$$
 m_Q(X) = \begin{cases} X-a, &amp; b=0, \\ (X-a)^2, &amp; b\neq0. \end{cases}
 $$</p>
-<p><em>Proof.</em> This is the dichotomy of <em>Spectral Regularity and Degeneracy in the Dual-Number Algebra</em>, §<em>The Minimal Polynomial Dichotomy</em>: $Q-a=b\varepsilon$ has square zero, is zero exactly when $b=0$, and no linear polynomial other than $X-a$ can annihilate $Q$ when $Q-a\neq0$.</p>
+<p><em>Proof.</em> This is the dichotomy of <em>Radial and Non-Radial Splits in the Dual-Number Algebra</em>, §<em>The Minimal Polynomial Dichotomy</em>: $Q-a=b\varepsilon$ has square zero, is zero exactly when $b=0$, and no linear polynomial other than $X-a$ can annihilate $Q$ when $Q-a\neq0$.</p>
 <p><strong>Theorem (the defective set).</strong> The defective set is the complement of the real axis:</p>
 <p>$$
 D = \{a+b\varepsilon : b\neq0\} = \mathbb{C}_{\mathrm{dln},R}\setminus R\cdot1.
@@ -177,7 +177,7 @@ $$</p>
 [L_Q]_{(\varepsilon,b^{-1})} = \begin{pmatrix} a &amp; 1 \\ 0 &amp; a \end{pmatrix} = J_2(a).
 $$</p>
 <p>The eigenspace is $E_a=R\varepsilon$, of dimension one; the generalized eigenspace is all of $\mathbb{C}_{\mathrm{dln},R}$; and the Jordan type is the single block $(2)$. On the real axis the matrix is $aI$ in every basis, and the Jordan type is $(1,1)$.</p>
-<p><em>Proof.</em> The computation is that of <em>Spectral Regularity and Degeneracy in the Dual-Number Algebra</em>, §<em>The Jordan Form</em>:</p>
+<p><em>Proof.</em> The computation is that of <em>Radial and Non-Radial Splits in the Dual-Number Algebra</em>, §<em>The Jordan Form</em>:</p>
 <p>$$
 L_Q(\varepsilon)=a\varepsilon, \qquad
 L_Q(b^{-1})=a b^{-1}+\varepsilon.
@@ -236,7 +236,7 @@ $$</p>
 <p>$$
 \mathcal S=\{B^2=0\}, \qquad B^2=Q_x^2+Q_y^2+Q_z^2,
 $$</p>
-<p>and it splits into three strata, exactly as in <em>The Jordan Basis of a Spectrally Degenerate Biquaternion</em>:</p>
+<p>and it splits into three strata, exactly as in <em>The Jordan Basis of a Non-Radial Biquaternion</em>:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -316,8 +316,8 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The differences.</strong> Three differences are differences of dimension. The biquaternion defect sits inside the proper hypersurface $\mathcal S$ of a four-complex-dimensional algebra, and there are spectrally regular biquaternions off $\mathcal S$; the dual defect is the complement of a real line in a two-real-dimensional algebra, and there are no spectrally regular elements. The biquaternion defect has Jordan type $(2,2)$ on a four-dimensional space with a two-dimensional eigenspace; the dual defect has type $(2)$ on a two-dimensional space with a one-dimensional eigenspace. The semisimple stratum in $\mathbb{B}$ is the centre $\mathbb{C}e_t$; in $\mathbb{C}_{\mathrm{dln}}$ it is the real axis $R\cdot1$, which is not the centre because the algebra is commutative. What the cases share is the local structure: the algebra generated at a defective dual point is $R[Q]=R[X]/(X^2)$, with $Q-a=b\varepsilon$ nilpotent and non-zero, and at a defective biquaternion point it is $\mathbb{C}[\vec Q]=\mathbb{C}[X]/(X^2)$ on each of the two blocks; the defect is the single Jordan block of that local algebra.</p>
-<p><em>Proof.</em> The biquaternion strata and Jordan types are <em>The Jordan Basis of a Spectrally Degenerate Biquaternion</em>, §<em>The Three Strata</em>; the dual strata and types are the theorems of this article. The dimension counts are those of $\mathcal S$ (one complex equation in four complex coordinates) and of $D$ (the complement of a real line in the real plane).</p>
+<p><strong>The differences.</strong> Three differences are differences of dimension. The biquaternion defect sits inside the proper hypersurface $\mathcal S$ of a four-complex-dimensional algebra, and there are radial biquaternions off $\mathcal S$; the dual defect is the complement of a real line in a two-real-dimensional algebra, and there are no radial elements. The biquaternion defect has Jordan type $(2,2)$ on a four-dimensional space with a two-dimensional eigenspace; the dual defect has type $(2)$ on a two-dimensional space with a one-dimensional eigenspace. The semisimple stratum in $\mathbb{B}$ is the centre $\mathbb{C}e_t$; in $\mathbb{C}_{\mathrm{dln}}$ it is the real axis $R\cdot1$, which is not the centre because the algebra is commutative. What the cases share is the local structure: the algebra generated at a defective dual point is $R[Q]=R[X]/(X^2)$, with $Q-a=b\varepsilon$ nilpotent and non-zero, and at a defective biquaternion point it is $\mathbb{C}[\vec Q]=\mathbb{C}[X]/(X^2)$ on each of the two blocks; the defect is the single Jordan block of that local algebra.</p>
+<p><em>Proof.</em> The biquaternion strata and Jordan types are <em>The Jordan Basis of a Non-Radial Biquaternion</em>, §<em>The Three Strata</em>; the dual strata and types are the theorems of this article. The dimension counts are those of $\mathcal S$ (one complex equation in four complex coordinates) and of $D$ (the complement of a real line in the real plane).</p>
 <h2 id="summary">Summary</h2>
 <p>The defective set of the dual-number algebra is $D=\{a+b\varepsilon:b\neq0\}=\mathbb{C}_{\mathrm{dln}}\setminus R\cdot1$, not the maximal ideal. The maximal ideal $\mathrm{M}$ contains the semisimple origin and the defective nilpotent stratum $\mathrm{M}\setminus\{0\}$; the defect is carried by the nilpotent part $b\varepsilon$, and $D$ is its preimage under $Q\mapsto b\varepsilon$. The semisimple stratum is the real axis $R\cdot1$, a subalgebra isomorphic to $R$ whose only non-invertible is the origin. The defective set splits into the nilpotent stratum $D_0=\mathrm{M}\setminus\{0\}$, with $Q^2=0$, $m_Q=X^2$ and Jordan type $J_2(0)$, and the unipotent stratum $D_1=\{a\neq0,b\neq0\}$, with $Q=a(1+s\varepsilon)$, $s=b/a\neq0$, $m_Q=(X-a)^2$ and Jordan type $J_2(a)$.</p>
 <p>Off the real axis the eigenspace is the line $R\varepsilon$, the generalized eigenspace is everything, and the operator is the single block $J_2(a)$ in the basis $(\varepsilon,b^{-1})$. There is no eigenbasis; the eigenvector line is canonical but the Jordan chain is not, the general basis being $(\lambda\varepsilon,\lambda b^{-1}+\mu\varepsilon)$ with $\lambda\neq0$. In the module picture, $M_Q$ is $R[X]/(X-a)\oplus R[X]/(X-a)$ when $b=0$ and the indecomposable $R[X]/((X-a)^2)$ when $b\neq0$; the defect is the non-splitting of $0\to R\varepsilon\to M_Q\to\mathbb{C}_{\mathrm{dln}}/R\varepsilon\to0$.</p>
@@ -402,9 +402,9 @@ $$</p>
 <li><a href="shears-and-parabolic-rotations.html">Shears and Parabolic Rotations</a>, for the shear group $1+\mathrm{M}$ and its parametrisation.</li>
 <li><a href="m2r-triangular-representation.html">$M_2(R)$ Triangular Representation</a>, for the matrix model and the Jordan form of the nilpotent.</li>
 <li><a href="dual-numbers-linear-representations.html">Dual-Numbers Linear Representations</a>, for the regular representation.</li>
-<li><a href="spectral-regularity-and-degeneracy-in-the-dual-number-algebra.html">Spectral Regularity and Degeneracy in the Dual-Number Algebra</a>, for the characteristic polynomial, the minimal polynomial dichotomy and the one-term decomposition.</li>
-<li><a href="relations-between-the-dual-norm-and-spectral-degeneracy.html">Relations between the Dual Norm and Spectral Degeneracy</a>, for the comparison of the norm and the defect.</li>
-<li><a href="the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html">The Jordan Basis of a Spectrally Degenerate Biquaternion</a>, for the three strata of the biquaternion spectral-degenerate cone.</li>
+<li><a href="radial-and-non-radial-splits-in-the-dual-number-algebra.html">Radial and Non-Radial Splits in the Dual-Number Algebra</a>, for the characteristic polynomial, the minimal polynomial dichotomy and the one-term decomposition.</li>
+<li><a href="relations-between-the-dual-norm-and-non-radiality.html">Relations between the Dual Norm and Non-Radiality</a>, for the comparison of the norm and the defect.</li>
+<li><a href="the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>, for the three strata of the biquaternion spectral-degenerate cone.</li>
 <li><a href="nilpotent-elements-and-the-jordan-chevalley-decomposition.html">Nilpotent Elements and the Jordan–Chevalley Decomposition</a>, for semisimplicity, defect and the additive decomposition.</li>
 <li><a href="modules-over-kx-and-the-jordan-form.html">Modules over $k[x]$ and the Jordan Form</a>, for the structure theorem behind the module picture.</li>
 <li>Roger A. Horn and Charles R. Johnson, <em>Matrix Analysis</em> (2nd edition, Cambridge University Press, 2013), for the Jordan form and the geometric multiplicity.</li>
