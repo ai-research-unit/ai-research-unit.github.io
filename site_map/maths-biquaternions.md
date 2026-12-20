@@ -103,6 +103,8 @@
 
 <a href="../articles_maths/the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html">The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra</a>
 
+<a href="../articles_maths/the-peirce-basis-as-a-morita-context-of-the-biquaternion-algebra.html">The Peirce Basis as a Morita Context of the Biquaternion Algebra</a>
+
 <a href="../articles_maths/worked-examples-of-the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html">Worked Examples of the Peirce Basis at a Root of One in the Biquaternion Algebra</a>
 
 <a href="../articles_maths/the-peirce-basis-at-the-direction-ez-and-the-pauli-matrix-representation.html">The Peirce Basis at the Direction $\vec e_z$ and the Pauli Matrix Representation</a>

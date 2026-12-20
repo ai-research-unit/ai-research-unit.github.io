@@ -254,3 +254,4 @@ The basis is unique up to the frame group $\mathbb{C}^{\times}$. The non-Hermiti
 - [The Peirce Basis of the Split-Complex Algebra](the-peirce-basis-of-the-split-complex-algebra.html), for the other degenerate instance.
 - [The Special Decomposition of a Biquaternion under a Peirce Basis](the-special-decomposition-of-a-biquaternion-under-a-peirce-basis.html), for the unitary rotor and the polar form at a purely imaginary root.
 - [Biquaternion Versors and the Orthogonal Group](biquaternion-versors-and-the-orthogonal-group.html), for the rotor whose three parameters are the axis and the phase.
+- [The Peirce Basis as a Morita Context of the Biquaternion Algebra](the-peirce-basis-as-a-morita-context-of-the-biquaternion-algebra.html), for the reduced-biquaternion diagonal, the two duo-complex carriers and their Morita-context gluing.
