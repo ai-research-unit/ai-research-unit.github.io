@@ -204,7 +204,7 @@
 
 #### [Catalogue of Geometry](site_map/maths-catalogue-of-geometry.html)
 
-### [PART VI : NON-COMPLEX STUDIES](maths.html#part-vi-non-complex-studies)
+### [PART VI : STRUCTURES WITH NON-COMPLEX COEFFICIENTS](maths.html#part-vi-structures-with-non-complex-coefficients)
 
 #### [Booleans](site_map/maths-booleans.html)
 
@@ -216,15 +216,15 @@
 
 #### [Real Numbers](site_map/maths-real-numbers.html)
 
-#### [R2 space](site_map/maths-r2-space.html)
+#### [$\mathbb{R}^{2}$ space](site_map/maths-mathbb-r-2-space.html)
 
 #### [Split-Complex Numbers](site_map/maths-split-complex-numbers.html)
 
 #### [Dual Numbers](site_map/maths-dual-numbers.html)
 
-#### [R3 space](site_map/maths-r3-space.html)
+#### [$\mathbb{R}^{3}$ space](site_map/maths-mathbb-r-3-space.html)
 
-#### [R4 space](site_map/maths-r4-space.html)
+#### [$\mathbb{R}^{4}$ space](site_map/maths-mathbb-r-4-space.html)
 
 #### [Quaternions](site_map/maths-quaternions.html)
 
@@ -234,19 +234,19 @@
 
 #### [The Matrix Algebras $M_n(\mathbb{R})$](site_map/maths-the-matrix-algebras-m-n-mathbb-r.html)
 
-### [PART VII : COMPLEX STUDIES](maths.html#part-vii-complex-studies)
+### [PART VII : STRUCTURES WITH COMPLEX COEFFICIENTS](maths.html#part-vii-structures-with-complex-coefficients)
 
 #### [Complex Numbers](site_map/maths-complex-numbers.html)
 
-#### [The Space $\mathbb{C}^{2}$](site_map/maths-the-space-mathbb-c-2.html)
+#### [$\mathbb{C}^{2}$ space](site_map/maths-mathbb-c-2-space.html)
 
 #### [Duo-Complex Numbers](site_map/maths-duo-complex-numbers.html)
 
 #### [Reduced Biquaternions](site_map/maths-reduced-biquaternions.html)
 
-#### [The Space $\mathbb{C}^{3}$](site_map/maths-the-space-mathbb-c-3.html)
+#### [$\mathbb{C}^{3}$ space](site_map/maths-mathbb-c-3-space.html)
 
-#### [The Space $\mathbb{C}^{4}$](site_map/maths-the-space-mathbb-c-4.html)
+#### [$\mathbb{C}^{4}$ space](site_map/maths-mathbb-c-4-space.html)
 
 #### [Biquaternions](site_map/maths-biquaternions.html)
 
