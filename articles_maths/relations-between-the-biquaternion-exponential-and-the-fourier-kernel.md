@@ -20,7 +20,7 @@ $$
 
 with $\tilde{Ζ}$ a root chosen once and for all. The two formulas agree once the root and the rate are identified. The element supplies the root, and its rate $B$ is the angular frequency of the kernel.
 
-**The dictionary is stated in roots of $1$.** A spectrally regular element supplies a root of its own, $\tilde{Ζ}=-i\vec Q/B$, and its exponential is the kernel at negative time and frequency $B/2\pi$:
+**The dictionary is stated in roots of $1$.** A Radial element supplies a root of its own, $\tilde{Ζ}=-i\vec Q/B$, and its exponential is the kernel at negative time and frequency $B/2\pi$:
 
 $$
 e^{\theta\tilde Q}=e^{\theta Q_t}\,W\!\left(-\theta,\frac{B}{2\pi}\right)
@@ -43,13 +43,13 @@ The article proves the bridge, the kernel identity, the two unitarity criteria a
 | The Hermitian norm of the flow, the norm deficit and the star-unitary and self-adjoint criteria | [Biquaternion Elementary Functions](biquaternion-elementary-functions.html), for the Hermitian norm of the flow and the two criteria |
 | The kernel as the exponential of a regular element | [Biquaternion Continuous Harmonic Analysis](biquaternion-continuous-harmonic-analysis.html), §*The Kernel as the Exponential of an Element* |
 | The roots of $1$, the pure root and the Hermitian root | [Biquaternion Continuous Harmonic Analysis](biquaternion-continuous-harmonic-analysis.html), §*The Root of One* |
-| The Fourier reading of the normalised Peirce basis | [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), §*The Fourier Reading of the Basis* |
-| The truncated exponential on the spectral cone | [The Jordan Basis of a Spectrally Degenerate Biquaternion](the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html), §*Multiplication, Inversion, and the Exponential* |
+| The Fourier reading of the normalised Peirce basis | [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), §*The Fourier Reading of the Basis* |
+| The truncated exponential on the spectral cone | [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), §*Multiplication, Inversion, and the Exponential* |
 | The characteristic polynomial, the eigenvalues $Q_t\pm iB$ and the spectral criterion | [The Spectrum](the-spectrum-of-a-biquaternion.html), §*The Spectral Criterion* |
-| The idempotents $\tilde\Pi_{\mathrm{id},\pm}$, the eigenspaces and the normalised Peirce basis | [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), §*The Eigenbasis* |
+| The idempotents $\tilde\Pi_{\mathrm{id},\pm}$, the eigenspaces and the normalised Peirce basis | [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), §*The Eigenbasis* |
 | Normality, the Hermitian projectors and the orthogonal spectral resolution | [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html), §*The Hermitian Case* |
 | The Fourier kernel, the root-adapted basis and the factorization into complex transforms | [Biquaternion Continuous Harmonic Analysis](biquaternion-continuous-harmonic-analysis.html), §*The Fourier Kernel* and §*Factorization into Complex Fourier Transforms* |
-| The expansion of every biquaternion in the eigenbasis | [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), §*Expansion of Every Biquaternion* |
+| The expansion of every biquaternion in the eigenbasis | [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), §*Expansion of Every Biquaternion* |
 | The halving map and the Peirce coordinates | [Special Element and Peirce Conventions](special-element-and-peirce-conventions.html), §*The Peirce Coordinates* |
 | The conjugations $\natural$ and $*$ | [Conventions in Mathematics](algebra-and-element-conventions.html), §*The Conjugations* |
 
@@ -239,7 +239,7 @@ and $(\tilde\Pi_{\mathrm{id},+},u_+,u_-,\tilde\Pi_{\mathrm{id},-})$ is a basis o
 
 *Proof.* The first identity is $\tilde{Ζ}(e_t\pm\tilde{Ζ})/2=(\tilde{Ζ}\pm e_t)/2=\pm(e_t\pm\tilde{Ζ})/2$. The second is $\tilde{Ζ}(\nu\pm\zeta)/2=(\zeta\pm\nu)/2=\pm(\nu\pm\zeta)/2$, using $\tilde{Ζ}\nu=\zeta$ and $\tilde{Ζ}\zeta=\nu$. The two vectors of the first block are independent, the two of the second block are independent, and the two planes are complementary because $(e_t,\tilde{Ζ},\nu,\zeta)$ is a basis (*Biquaternion Continuous Harmonic Analysis*, §*The Change of Basis*); so the four are a basis. Left multiplication by $\tilde Q$ is $Q_t\,\mathrm{id}+iB\,L_{\tilde{Ζ}}$, which gives the eigenvalues $(\lambda_+,\lambda_+,\lambda_-,\lambda_-)$.
 
-**The eigenvectors are not nilpotent.** The old parameter, a root of $-1$, put the two transverse eigenvectors at the eigenvalues $\pm i$ and made them a nilpotent pair; the root of $1$ puts them at $\pm1$, so they are ordinary eigenvectors of a diagonalisable operator. The four lines are determined up to the reciprocal rescaling $(\mu,\mu^{-1})$ of *The Eigenbasis of a Spectrally Regular Biquaternion*, §*The Transverse-Vector Construction*, and the normalisation of that article fixes $\mu$; the pair above is one representative. The idempotents and the four lines are the same.
+**The eigenvectors are not nilpotent.** The old parameter, a root of $-1$, put the two transverse eigenvectors at the eigenvalues $\pm i$ and made them a nilpotent pair; the root of $1$ puts them at $\pm1$, so they are ordinary eigenvectors of a diagonalisable operator. The four lines are determined up to the reciprocal rescaling $(\mu,\mu^{-1})$ of *The Eigenbasis of a Radial Biquaternion*, §*The Transverse-Vector Construction*, and the normalisation of that article fixes $\mu$; the pair above is one representative. The idempotents and the four lines are the same.
 
 **The two cuts are transverse.** The Fourier factorization cuts $\mathbb{B}$ into the two planes $\operatorname{span}\{e_t,\tilde{Ζ}\}$ and $\operatorname{span}\{\nu,\zeta\}$, each of which carries both signs of the eigenvalue. The spectral decomposition cuts it into the two eigenspaces $E_+=\operatorname{span}\{\tilde\Pi_{\mathrm{id},+},u_+\}$ and $E_-=\operatorname{span}\{u_-,\tilde\Pi_{\mathrm{id},-}\}$, each of which takes one line from each plane. Neither cut refines the other. The Fourier factorization keeps the two blocks and applies an ordinary complex transform to each; the spectral decomposition regroups the four lines by eigenvalue. The first computes the transform of a function, the second the flow of one element, and both use the same root.
 
@@ -388,7 +388,7 @@ the right-hand side is entire in $B$ and its value at $B=0$ is $e^{\theta Q_t}(e
 
 ### The Three Strata
 
-The cone carries three normal forms, those of *The Jordan Basis of a Spectrally Degenerate Biquaternion*, §*The Three Strata*, and each has its own exponential.
+The cone carries three normal forms, those of *The Jordan Basis of a Non-Radial Biquaternion*, §*The Three Strata*, and each has its own exponential.
 
 | Stratum | Normal form | Exponential | Root | Eigenbasis |
 | --- | --- | --- | --- | --- |
@@ -400,7 +400,7 @@ The scalar stratum is a central character with no direction. The nilpotent strat
 
 ## Global versus Element-Attached
 
-**What is canonical.** For a regular element, the pair of eigenspaces $\{E_+,E_-\}$ is unique, and the eigenvalues are determined up to the exchange of the two branches. The vectors inside each eigenspace are a frame group: multiplying a vector of $E_+$ by a non-zero scalar and a vector of $E_-$ by another leaves the eigenspaces unchanged. The normalised Peirce basis of *The Eigenbasis of a Spectrally Regular Biquaternion* fixes that frame group; the root-adapted basis of §*The Eigenbasis Is a Fourier Basis* fixes it differently.
+**What is canonical.** For a regular element, the pair of eigenspaces $\{E_+,E_-\}$ is unique, and the eigenvalues are determined up to the exchange of the two branches. The vectors inside each eigenspace are a frame group: multiplying a vector of $E_+$ by a non-zero scalar and a vector of $E_-$ by another leaves the eigenspaces unchanged. The normalised Peirce basis of *The Eigenbasis of a Radial Biquaternion* fixes that frame group; the root-adapted basis of §*The Eigenbasis Is a Fourier Basis* fixes it differently.
 
 **Every element expands in the basis of a given regular element.** The four vectors of Proposition 2 form a basis of $\mathbb{B}$, so every biquaternion has coordinates in it; the spectral decomposition of the given element is diagonal in those coordinates. This is the sense in which a regular element supplies a frame for the whole algebra — a frame attached to the element, not a frame of the algebra.
 
@@ -482,10 +482,10 @@ The normality of the element, the Hermiticity of the root and the existence of a
 
 - [Biquaternion Elementary Functions](biquaternion-elementary-functions.html), for the exponential, its two regimes and the Hermitian norm of the flow.
 - [Biquaternion Continuous Harmonic Analysis](biquaternion-continuous-harmonic-analysis.html), for the kernel, the root of one, the Peirce factorization and the analytic theorems.
-- [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), for the eigenbasis, the normalised Peirce basis and the Fourier reading of the basis.
+- [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the eigenbasis, the normalised Peirce basis and the Fourier reading of the basis.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the characteristic polynomial and the spectral criterion.
 - [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html), for the normality theorem and the orthogonal spectral resolution.
-- [The Jordan Basis of a Spectrally Degenerate Biquaternion](the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html), for the three strata of the cone.
+- [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the three strata of the cone.
 - [Special Element and Peirce Conventions](special-element-and-peirce-conventions.html), for the root glyph, the halving map and the Peirce coordinates.
 - [Idempotents](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the idempotents of the biquaternion algebra and their classification.
 - [The Bochner Theorem for the Biquaternion Transform: the Hermitian Form and the Root](the-bochner-theorem-for-the-biquaternion-transform-the-hermitian-form-and-the-root.html), for the unitarity criterion of the character.

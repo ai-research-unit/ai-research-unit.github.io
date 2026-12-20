@@ -146,7 +146,7 @@ So $\vec w$ is null exactly when $Q_{\mathrm{id},+}^{2}+Q_{\mathrm{nil},+}Q_{\ma
 
 **Corollary (the cone in the table).** The null cone is one complex equation on the three free coordinates, hence of complex dimension two. It contains the two nilpotent lines $\mathbb{C}\vec\Pi_{\mathrm{nil},\pm}$, whose tables are $(0,1,0,0)$ and $(0,0,1,0)$, and it meets the diagonal line only at the origin, since $q_{\mathrm r2}=q_{\mathrm r3}=0$ leaves $q_{\mathrm r}^{2}=0$. A general point of it carries all four coordinates, as Example 6 does.
 
-**Remark (the real carrier is off the cone).** On the real form $q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3}\in\mathbb{R}$ the equation reads $q_{\mathrm r}^{2}+q_{\mathrm r2}^{2}+q_{\mathrm r3}^{2}=0$, whose only solution is the origin. So the real carrier is spectrally regular away from the origin (*The Spin-One Anti-Hermitian Subspace and Spectral Regularity*), and the cone is an artefact of the complexification of the carrier and not of the carrier.
+**Remark (the real carrier is off the cone).** On the real form $q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3}\in\mathbb{R}$ the equation reads $q_{\mathrm r}^{2}+q_{\mathrm r2}^{2}+q_{\mathrm r3}^{2}=0$, whose only solution is the origin. So the real carrier is Radial away from the origin (*The Spin-One Anti-Hermitian Subspace and the Radial Split*), and the cone is an artefact of the complexification of the carrier and not of the carrier.
 
 ## The Frame Freedom in the Coordinates
 
@@ -203,6 +203,6 @@ The Peirce coordinates of an element of the vector part are $Q_{\mathrm{id},+}=-
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the four units and the frame group
 - [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html), for the weights of the four units and the two readings of the basis
 - [The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), for the orientation bit and the completion
-- [The Spin-One Anti-Hermitian Subspace and Spectral Regularity](the-spin-one-anti-hermitian-subspace-and-spectral-regularity.html), for the spectrum of a vector and the regularity of the real carrier
-- [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), for the root and the eigenbasis that the table becomes at the own axis
+- [The Spin-One Anti-Hermitian Subspace and the Radial Split](the-spin-one-anti-hermitian-subspace-and-the-radial-split.html), for the spectrum of a vector and the regularity of the real carrier
+- [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the root and the eigenbasis that the table becomes at the own axis
 - [The Own Axis of an Element of the Vector Part](the-own-axis-of-an-element-of-the-vector-part.html), for the table at $\vec n$ and the polar word

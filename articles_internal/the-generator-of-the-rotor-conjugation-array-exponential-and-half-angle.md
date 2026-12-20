@@ -14,7 +14,7 @@ $$
 
 **Six results.** First, the pair of slots becomes one array, and that array multiplies the coordinate column on the left; that is the only sense in which a single left multiplication exists, and the note states the two senses in which it does not. Second, the array is block diagonal, one fixed line and one rotation, so the two rotors produce one rotation of the full angle. Third, the generator $\mathsf K$ is real, skew, of zero trace, of rank two, and it fixes the scalar line; it meets the two conditions the corpus puts on the generators of $\mathfrak{su}(n)$, anti-Hermitian and of zero trace, and it is the array of an inner derivation and not an element. Fourth, the array is the exponential of $\mathsf K$ at the full angle, with the closed form $I_4+\sin\theta_{\mathrm{rot}}\,\mathsf K+(1-\cos\theta_{\mathrm{rot}})\mathsf K^2$. Fifth, one formula covers the four factors of the polar word, and the character of the exponent decides whether the generator is a commutator or an anticommutator. Sixth, the rotor is recovered from the array by reading the angle and the axis, and the two signs of the element are the double cover; the half angle never appears in the array, and the note says exactly where it sits.
 
-**Boundaries.** This note gives arrays, one generator and one reconstruction. It gives no dynamics and no group beyond the ones named. The two-sided operator itself, its spectrum as the four products and its image are *Two-Sided Operators on the N-regular stratum*; the matrix reading of the same statements is *Two-Sided Operators on the N-regular stratum in $M_2(\mathbb{C})$*; the one-sided companion, where the phase is visible, is *One-Sided Operators on the N-regular stratum in $M_2(\mathbb{C})$*. The arrays of left and right multiplication are *The Axis-Free Arrays: Fifteen Generators, Six Halves, and a Cartan That Cannot Be Integer-Orthonormal*. The word rule that forbids calling an operator traceless is *Algebra and Element Conventions*.
+**Boundaries.** This note gives arrays, one generator and one reconstruction. It gives no dynamics and no group beyond the ones named. The two-sided operator itself, its spectrum as the four products and its image are *Two-Sided Operators on the Invertible stratum*; the matrix reading of the same statements is *Two-Sided Operators on the Invertible stratum in $M_2(\mathbb{C})$*; the one-sided companion, where the phase is visible, is *One-Sided Operators on the Invertible stratum in $M_2(\mathbb{C})$*. The arrays of left and right multiplication are *The Axis-Free Arrays: Fifteen Generators, Six Halves, and a Cartan That Cannot Be Integer-Orthonormal*. The word rule that forbids calling an operator traceless is *Algebra and Element Conventions*.
 
 ## Conventions
 
@@ -34,7 +34,7 @@ with $\vec u_{\mathrm r}$ a real unit vector. It is $*$-unitary of norm one, $\t
 
 **The three bases used, and they agree on the rotor.** The coefficient basis is $\beta_{\mathrm{coef}}=(e_t,\vec e_x,\vec e_y,\vec e_z)$, in which an element is its coefficient column. The Hermitian basis is $\beta_{\Psi}=(e_t,i\vec e_x,i\vec e_y,i\vec e_z)$ and the anti-Hermitian basis is $\beta_{\Xi}=(ie_t,\vec e_x,\vec e_y,\vec e_z)$. For a rotor the three arrays are identical, because $i$ is central and the rotor commutes with it: $\mathsf A(\mathrm{Sd}_{\tilde u_{\mathrm r}})$ on $\beta_{\Psi}$ and on $\beta_{\Xi}$ differs from the array on $\beta_{\mathrm{coef}}$ by $1.3\cdot10^{-16}$ and $1.1\cdot10^{-16}$ respectively. For the boost they are not identical, and §*The Two Sectors and the Boost* says how.
 
-**The two symbols this note adds.** The array of the operator is written $\Lambda$, the same letter as $\Lambda_A$ of *Two-Sided Operators on the N-regular stratum in $M_2(\mathbb{C})$*. The array of the generator is written $\mathsf K$ for the rotor and $\mathsf K_{\mathrm b}$ for the boost; no element carries these letters.
+**The two symbols this note adds.** The array of the operator is written $\Lambda$, the same letter as $\Lambda_A$ of *Two-Sided Operators on the Invertible stratum in $M_2(\mathbb{C})$*. The array of the generator is written $\mathsf K$ for the rotor and $\mathsf K_{\mathrm b}$ for the boost; no element carries these letters.
 
 ## The Two Slots and the One Array
 
@@ -96,7 +96,7 @@ $$
 \bigl\lvert\Lambda-\operatorname{diag}\bigl(1,\mathsf R(\theta_{\mathrm{rot}},\vec u_{\mathrm r})\bigr)\bigr\rvert=1.1\cdot10^{-16},
 $$
 
-with $\mathsf R=I_3+\sin\theta_{\mathrm{rot}}[\vec u_{\mathrm r}]_\times+(1-\cos\theta_{\mathrm{rot}})[\vec u_{\mathrm r}]_\times^2$ the Rodrigues matrix of *Two-Sided Operators on the N-regular stratum*, §*The Rotor*. One rotation replaces the two slots, and the object replaced is a pair of one-sided multiplications, not a pair of rotations.
+with $\mathsf R=I_3+\sin\theta_{\mathrm{rot}}[\vec u_{\mathrm r}]_\times+(1-\cos\theta_{\mathrm{rot}})[\vec u_{\mathrm r}]_\times^2$ the Rodrigues matrix of *Two-Sided Operators on the Invertible stratum*, §*The Rotor*. One rotation replaces the two slots, and the object replaced is a pair of one-sided multiplications, not a pair of rotations.
 
 **Why one rotation can carry two factors at all.** The two factors carry one parameter between them, since the right factor is the inverse of the left. A family $L_{\tilde v}R_{\tilde w}$ has eight real parameters; the diagonal subfamily $L_{\tilde u}R_{\tilde u^{-1}}$ has three, the three of the axis and the angle. The collapse of two slots into one array is therefore not a reduction of freedom: it is the observation that three parameters fit in one rotation, and that the rotation is the image of the diagonal subfamily under the map $\tilde u\mapsto\mathsf A(\mathrm{Sd}_{\tilde u})$, of kernel $\{\pm e_t\}$.
 
@@ -270,7 +270,7 @@ This is the cleanest statement of the correspondence. The generator of the opera
 
 **The check.** Halving the array's exponent gives the array of the rotor of half the angle, $\exp\bigl(\tfrac{\theta_{\mathrm{rot}}}{2}\mathsf K\bigr)=\Lambda_{\tilde u_{\mathrm r}(\theta_{\mathrm{rot}}/2)}$ to $1.1\cdot10^{-16}$. The element behind that operator has angle $\theta_{\mathrm{rot}}/4$. Going from the element to the array always doubles; going from the array back to an element always halves; and the two operations are not inverse to one another, because the array forgets the sign as well.
 
-**The contrast with the one-sided operator.** The one-sided operator $L_{\tilde u_{\mathrm r}}$ carries the eigenvalues $e^{\pm i\theta_{\mathrm{rot}}/2}$, the half; the two-sided operator carries $e^{\pm i\theta_{\mathrm{rot}}}$, the full. That is the doubling rule of *Two-Sided Operators on the N-regular stratum*, stated there as a proposition in §*The Exponential of the Two-Sided Operator*, and the ladder above is its array-level proof.
+**The contrast with the one-sided operator.** The one-sided operator $L_{\tilde u_{\mathrm r}}$ carries the eigenvalues $e^{\pm i\theta_{\mathrm{rot}}/2}$, the half; the two-sided operator carries $e^{\pm i\theta_{\mathrm{rot}}}$, the full. That is the doubling rule of *Two-Sided Operators on the Invertible stratum*, stated there as a proposition in §*The Exponential of the Two-Sided Operator*, and the ladder above is its array-level proof.
 
 ## Recovering the Rotor from the Array
 
@@ -332,13 +332,13 @@ $$
 \end{pmatrix},
 $$
 
-of spectrum $\{e^{0.9i},e^{-0.9i},1,1\}$ to nine digits, of determinant one, orthogonal to $2.2\cdot10^{-16}$, and preserving the form $G=\operatorname{diag}(1,-1,-1,-1)$ to $2.2\cdot10^{-16}$, which is the $\varrho=1$ case of $\Lambda^{\mathsf T}G\Lambda=\varrho^4G$ of *Two-Sided Operators on the N-regular stratum in $M_2(\mathbb{C})$*.
+of spectrum $\{e^{0.9i},e^{-0.9i},1,1\}$ to nine digits, of determinant one, orthogonal to $2.2\cdot10^{-16}$, and preserving the form $G=\operatorname{diag}(1,-1,-1,-1)$ to $2.2\cdot10^{-16}$, which is the $\varrho=1$ case of $\Lambda^{\mathsf T}G\Lambda=\varrho^4G$ of *Two-Sided Operators on the Invertible stratum in $M_2(\mathbb{C})$*.
 
 ## The Two Sectors and the Boost
 
 **The rotor array is the same on the three bases.** Because $i$ is central and the rotor commutes with it, the array of the rotor conjugation is the same on $\beta_{\mathrm{coef}}$, on $\beta_{\Psi}$ and on $\beta_{\Xi}$, to $1.3\cdot10^{-16}$. The vector part is carried by $i\vec b$ on the Hermitian sector and by $\vec b$ on the anti-Hermitian sector, and the sign difference is absorbed by the $i$.
 
-**The boost is not, and the two sectors are inverse to one another.** The boost is a congruence and not a conjugation, $\mathrm{Sd}_{\tilde U_{\mathrm b}}(\tilde X)=\tilde U_{\mathrm b}\tilde X\tilde U_{\mathrm b}$, and its two sector arrays are $B_+$ and $B_-=B_+^{-1}$ of *Two-Sided Operators on the N-regular stratum*, §*The Boost*. On the anti-Hermitian basis, with $\theta_{\mathrm{bst}}=0.8$ about $(0.3,-0.5,0.81)$ normalised, the array is real to $1.5\cdot10^{-17}$ and
+**The boost is not, and the two sectors are inverse to one another.** The boost is a congruence and not a conjugation, $\mathrm{Sd}_{\tilde U_{\mathrm b}}(\tilde X)=\tilde U_{\mathrm b}\tilde X\tilde U_{\mathrm b}$, and its two sector arrays are $B_+$ and $B_-=B_+^{-1}$ of *Two-Sided Operators on the Invertible stratum*, §*The Boost*. On the anti-Hermitian basis, with $\theta_{\mathrm{bst}}=0.8$ about $(0.3,-0.5,0.81)$ normalised, the array is real to $1.5\cdot10^{-17}$ and
 
 $$
 \Lambda_{\tilde U_{\mathrm b}}=\exp\bigl(\mathsf A(D_{\tilde A})\bigr),\qquad
@@ -402,13 +402,13 @@ with the eigenvalues $e^{0.8},e^{-0.8},1,1$. The generator is traceless and of e
 
 ## Further Reading
 
-- [Two-Sided Operators on the N-regular stratum](../articles_maths/two-sided-operators-on-the-n-regular-stratum.html), for the closed form of the word, the doubling rule, and the spectrum of the two-sided operator as the four products.
-- [Two-Sided Operators on the N-regular stratum in $M_2(\mathbb{C})$](../articles_maths/two-sided-operators-on-the-n-regular-stratum-in-m2c.html), for $\Lambda_A$ and the identity $\Lambda_A^{\mathsf T}G\Lambda_A=\varrho^4G$ that the rotation case of this note reproduces at $\varrho=1$.
-- [One-Sided Operators on the N-regular stratum in $M_2(\mathbb{C})$](../articles_maths/one-sided-operators-on-the-n-regular-stratum-in-m2c.html), for the half angle on the single slot, which the ladder of this note compares with the full angle on the two slots.
+- [Two-Sided Operators on the Invertible stratum](../articles_maths/two-sided-operators-on-the-invertible-stratum.html), for the closed form of the word, the doubling rule, and the spectrum of the two-sided operator as the four products.
+- [Two-Sided Operators on the Invertible stratum in $M_2(\mathbb{C})$](../articles_maths/two-sided-operators-on-the-invertible-stratum-in-m2c.html), for $\Lambda_A$ and the identity $\Lambda_A^{\mathsf T}G\Lambda_A=\varrho^4G$ that the rotation case of this note reproduces at $\varrho=1$.
+- [One-Sided Operators on the Invertible stratum in $M_2(\mathbb{C})$](../articles_maths/one-sided-operators-on-the-invertible-stratum-in-m2c.html), for the half angle on the single slot, which the ladder of this note compares with the full angle on the two slots.
 - *The Axis-Free Arrays: Fifteen Generators, Six Halves, and a Cartan That Cannot Be Integer-Orthonormal*, in this folder, for the arrays of the sixteen words, the six real antisymmetric generators and the notation $\mathsf A(T)$.
 - [The Anti-Hermitian Derivations of $M_4(\mathbb{C})$ as $\mathfrak{su}(4)$](../articles_maths/the-anti-hermitian-derivations-of-m4c-as-su4.html), for the two conditions *anti-Hermitian* and *derived*, their split $6+9$, and the exponential as a rotor.
 - [The Anti-Hermitian Derivations of the Biquaternion Algebra as $\mathfrak{su}(2)$](../articles_maths/the-anti-hermitian-derivations-of-the-biquaternion-algebra-as-su2.html), for the inner derivation by a pure element, for its array $T_{\rho,\rho^{-1}}=L_\rho R_{\rho^{-1}}$ with $\rho=e^{\theta v/2}$, and for the spectrum $\{0,0,\pm i\}$ and the period $2\pi$ that the generator of this note shares with it.
 - [The Two-Sided Operator on an Algebra](../articles_maths/the-two-sided-operator-on-an-algebra.html), for $L_{\tilde u}R_{\tilde u^{-1}}$ as the inner automorphism and for the kernel $Z(A)^{\times}$ that is the two signs here.
 - [The Exponential of the Traceless Anti-Hermitian Part: Determinant One, Unitarity, and the Rotation](../articles_maths/the-exponential-of-the-traceless-anti-hermitian-part-determinant-one-unitarity-and-the-rotation.html), for the exponential of $\mathfrak{su}(2)$ and the statement that the rotor is not the rotation.
-- [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the four exponents, the uniqueness of the word and the branch of the angle.
+- [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html), for the four exponents, the uniqueness of the word and the branch of the angle.
 - [Algebra and Element Conventions](../articles_maths/algebra-and-element-conventions.html), for *scalar-free* against *traceless* and for the rule that no operator is called traceless.

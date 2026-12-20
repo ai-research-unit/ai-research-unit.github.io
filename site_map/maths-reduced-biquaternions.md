@@ -56,13 +56,13 @@
 
 #### Spectral Algebra with the Reduced Norm
 
-<a href="../articles_maths/spectral-regularity-and-degeneracy-in-the-reduced-biquaternion-algebra.html">Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra</a>
+<a href="../articles_maths/radial-and-non-radial-splits-in-the-reduced-biquaternion-algebra.html">Radial and Non-Radial Splits in the Reduced Biquaternion Algebra</a>
 
 <a href="../articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html">Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion</a>
 
 <a href="../articles_maths/worked-examples-of-eigenbasis-of-a-reduced-biquaternion.html">Worked Examples of Eigenbasis of a Reduced Biquaternion</a>
 
-<a href="../articles_maths/relations-between-the-reduced-norm-and-spectral-regularity-and-degeneracy.html">Relations between the Reduced Norm and Spectral Regularity and Degeneracy</a>
+<a href="../articles_maths/relations-between-the-reduced-norm-and-the-invertible-and-radial-strata.html">Relations between the Reduced Norm and the Invertible and Radial Strata</a>
 
 <a href="../articles_maths/the-four-strata-of-the-reduced-biquaternion-algebra.html">The four strata of the Reduced Biquaternion Algebra</a>
 

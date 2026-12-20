@@ -4,7 +4,7 @@
 
 The biquaternion algebra $\mathbb{B}$ is a real vector space of dimension eight, and its topology is the one its linear structure forces; every topological statement of the corpus is made in that topology. The topology and the Euclidean metric belong to the space and not to any product: there is one of each, and no product carries a metric of its own. This article develops the Euclidean structure of that space: the linear isometry onto $\mathbb{R}^{8}$ and the flat Riemannian metric; the norm, which is the one that defines the topology; the normed-algebra inequality with its sharp constant; the contractibility of the algebra and of its remarkable subspaces; and the Euclidean unit sphere $S^{7}_{E}$, which is a genuine sphere but is not a group and contains zero divisors.
 
-The topology itself — the definitions, the equivalence of norms and the uniqueness of the topology in finite dimension — is built in *Topology in the Space of Biquaternions*. The group of invertibles as a topological group is *The Biquaternion Group of Invertibles as a Topological Group*; the zero divisors and the null cone are *N-Regularity and N-Degeneracy in the Biquaternion Algebra*, and the topology of the cone is *The Topology of the Zero-Divisor Cone*; and the matrix reading of the Euclidean norm is *The Matrix Element Representation and the Biquaternion Dynamics*.
+The topology itself — the definitions, the equivalence of norms and the uniqueness of the topology in finite dimension — is built in *Topology in the Space of Biquaternions*. The group of invertibles as a topological group is *The Biquaternion Group of Invertibles as a Topological Group*; the zero divisors and the null cone are *Invertibility and Non-Invertibility in the Biquaternion Algebra*, and the topology of the cone is *The Topology of the Zero-Divisor Cone*; and the matrix reading of the Euclidean norm is *The Matrix Element Representation and the Biquaternion Dynamics*.
 
 ## The Euclidean Norm and the Isometry onto $\mathbb{R}^{8}$
 
@@ -84,7 +84,7 @@ $$
 
 **Proof.** Immediate from the theorem.
 
-The complement of the $\natural$-degenerate set, $\{\langle\tilde Q\rangle_{\natural}=0\}$, is dense in $\mathbb{B}$, because that set is a proper algebraic subset of real codimension two — a complex hypersurface of $\mathbb{B}\cong\mathbb{C}^{4}$ — with empty interior (*Topology in the Space of Biquaternions*); this is what makes the $\natural$-regular set, the group of invertibles, an open dense subset carrying the topology it does.
+The complement of the non-invertible set, $\{\langle\tilde Q\rangle_{\natural}=0\}$, is dense in $\mathbb{B}$, because that set is a proper algebraic subset of real codimension two — a complex hypersurface of $\mathbb{B}\cong\mathbb{C}^{4}$ — with empty interior (*Topology in the Space of Biquaternions*); this is what makes the invertible set, the group of invertibles, an open dense subset carrying the topology it does.
 
 ## The Euclidean Unit Sphere
 
@@ -98,7 +98,7 @@ $$
 \tilde{Q}_0=\frac{\vec e_x+i\vec e_y}{\sqrt2}\in S^{7}_{E},\qquad \tilde{Q}_0^{2}=0,
 $$
 
-and $\tilde{Q}_0$ is $\natural$-degenerate, a zero divisor. Hence $S^{7}_{E}\not\subseteq\mathbb{B}^{\times}$ and $S^{7}_{E}$ is not a subgroup of $\mathbb{B}^{\times}$.
+and $\tilde{Q}_0$ is non-invertible, a zero divisor. Hence $S^{7}_{E}\not\subseteq\mathbb{B}^{\times}$ and $S^{7}_{E}$ is not a subgroup of $\mathbb{B}^{\times}$.
 
 **Proposition (the sphere meets the null cone in a compact $5$-manifold).** The intersection $S^{7}_{E}\cap\mathcal{N}$, with $\mathcal{N}$ the null cone, is a compact real $5$-manifold without boundary, the link of the cone; it is homeomorphic to $S^{2}\times S^{3}$ (*The Topology of the Zero-Divisor Cone*).
 
@@ -136,5 +136,5 @@ The Euclidean norm is $\|\tilde{Q}\|=(\sum_\mu|Q_\mu|^{2})^{1/2}$, and the coeff
 - [Topology in the Space of Biquaternions](topology-in-the-space-of-biquaternions.html), for the definitions, the equivalence of norms and the uniqueness of the topology used here
 - [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html), for the zero divisors, their cone and the link used here
 - [The Unitary Group of the Biquaternion Algebra](the-unitary-group-of-the-biquaternion-algebra.html), for the group of the $*$-unitary elements and the retraction of the group of invertibles onto it
-- [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the invertibility criterion and the group of invertibles
+- [Invertibility and Non-Invertibility in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the invertibility criterion and the group of invertibles
 - John B. Conway, *A Course in Functional Analysis*, 2nd edition (Springer, 1990), for the finite-dimensional inner-product-space facts used here

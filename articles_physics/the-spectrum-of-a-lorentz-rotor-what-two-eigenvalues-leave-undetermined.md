@@ -382,5 +382,5 @@ The spectrum of a rotor is two eigenvalues whose product is one, that is two rea
 - S. Helgason, *Differential Geometry, Lie Groups, and Symmetric Spaces*, Academic Press, 1978 — conjugacy classes of $SL(2,\mathbb{C})$ and the elliptic, hyperbolic and parabolic trichotomy.
 - P. Lounesto, *Clifford Algebras and Spinors*, 2nd ed., Cambridge University Press, 2001 — spectral decompositions in Clifford algebras, with the idempotents written explicitly.
 - *Boosts and Rotations Commute on Collinear Axes: The Normal Transformations* — the class of elements for which a diagonalising unitary exists.
-- *The Complete Polar Decomposition of an N-Regular Biquaternion* — the source of the worked element and of the normal-case reading compared here.
-- *Relations between the Complete Polar Decomposition and Eigenbasis of an N-Regular Biquaternion* — the general case and the one-parameter family, in the mathematics corpus.
+- *The Complete Polar Decomposition of an Invertible Biquaternion* — the source of the worked element and of the normal-case reading compared here.
+- *Relations between the Complete Polar Decomposition and Eigenbasis of an Invertible Biquaternion* — the general case and the one-parameter family, in the mathematics corpus.

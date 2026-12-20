@@ -8,7 +8,7 @@
 
 **What the article proves.** In this order. The carrier and its closure. The involution $A\mapsto A^{\dagger}$ and its two halves. Why the carrier forces the skew half. The Lie algebra $\mathfrak{u}(2)=\mathfrak{u}(1)\oplus\mathfrak{su}(2)$. The derived action of the generator, which is the cross product in the coefficient basis, with eigenvalues $0,\pm i$ and weights $0,\pm1$. The full turn and the half turn. The factor two against the plane.
 
-**What the article does not do.** It does not treat the determinant on the space, which is [The Spin-One Anti-Hermitian Subspace and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-n-norm-regularity-in-m2c.html); it does not treat the discriminant, which is [The Spin-One Anti-Hermitian Subspace and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-spectral-regularity-in-m2c.html); it does not derive the label $1$ from the Clebsch–Gordan series, which is [The Clebsch–Gordan Decomposition of the Biquaternion Algebra in $M_2(\mathbb{C})$](the-clebsch-gordan-decomposition-of-the-biquaternion-algebra-in-m2c.html).
+**What the article does not do.** It does not treat the determinant on the space, which is [The Spin-One Anti-Hermitian Subspace and Invertibility in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-invertibility-in-m2c.html); it does not treat the discriminant, which is [The Spin-One Anti-Hermitian Subspace and the Radial Split in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-radial-split-in-m2c.html); it does not derive the label $1$ from the Clebsch–Gordan series, which is [The Clebsch–Gordan Decomposition of the Biquaternion Algebra in $M_2(\mathbb{C})$](the-clebsch-gordan-decomposition-of-the-biquaternion-algebra-in-m2c.html).
 
 **Conventions.** $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$, so $\vec e_k\mapsto E_k=-i\sigma_k$. The adjoint is $A^{\dagger}=\bar A^{\mathsf T}$, the matrix adjoint. The unitary group is $\mathrm{U}(2)=\{U:UU^{\dagger}=\mathrm I_2\}$ and the conjugation is $\operatorname{Ad}_U(A)=UAU^{\dagger}$.
 
@@ -138,8 +138,8 @@ The generator $\tfrac12 n\cdot\sigma$ acts by the commutator, which in the coeff
 ## Further Reading
 
 - [Introduction to the Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html), for the source's derivation from the two-sided action.
-- [The Spin-One Anti-Hermitian Subspace and N Norm Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-n-norm-regularity-in-m2c.html), for the determinant on the space.
-- [The Spin-One Anti-Hermitian Subspace and Spectral Regularity in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-spectral-regularity-in-m2c.html), for the discriminant on the space.
+- [The Spin-One Anti-Hermitian Subspace and Invertibility in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-invertibility-in-m2c.html), for the determinant on the space.
+- [The Spin-One Anti-Hermitian Subspace and the Radial Split in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-radial-split-in-m2c.html), for the discriminant on the space.
 - [The Clebsch–Gordan Decomposition of the Biquaternion Algebra in $M_2(\mathbb{C})$](the-clebsch-gordan-decomposition-of-the-biquaternion-algebra-in-m2c.html), for the label $1$ as the image of a projector.
 - [The Symmetric and Antisymmetric Parts of the Operator Space at $n=2$](the-symmetric-and-antisymmetric-parts-of-the-operator-space-at-n-2.html), for the two halves of the module.
 - [The Carriers, the Representation, the Spin and the Closure in $M_2(\mathbb{C})$](from-the-spin-to-the-carriers-and-the-closures-in-m2c.html), for the spin table with all three carriers.

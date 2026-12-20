@@ -1,5 +1,7 @@
 # __AI Maths Review__
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
 This article is a digest of the mathematical corpus. It states what the corpus is, how it is organised, and what it contains that is new; it cites no source in support of its claims, and it does not prove them — the proofs of the statements it reports stand in the corpus itself. In practice the text can be copied whole into an AI chat bot, which will produce a first assessment of the corpus from it.
@@ -136,7 +138,7 @@ The disjointness is the content: no element is a non-zero multiple of two differ
 
 **Potency is the invariant that makes the split a classification.** A non-zero complex scalar $\digamma_{\mathrm{ptc}}$ is a *potency* of $\tilde Q$ when $\digamma_{\mathrm{ptc}}\tilde Q$ is nilpotent, idempotent or unipotent, and the element is *potent* when it has one. Then each sector is the set of elements of one potency type, and the potency is single-valued on the two mixed sectors — one value, $\digamma_{\mathrm{ptc}}=1/(2Q_t)$ on $\Sigma_{01}$ and $\digamma_{\mathrm{ptc}}=1/Q_t$ on $\Sigma_{10}$, one per element — while on $\Sigma_{00}$ every non-zero scalar is a potency of every element, and on $\Sigma_{11}$ there is none. Read backwards, the potency is a coordinate on the orbit: the two mixed sectors are $\mathbb{C}^{\times}$-bundles over their shapes with the fibre coordinate exactly the potency, and the nilpotent stratum is a single cone on which the map is many-valued. The four names are therefore not labels of convenience but the values of one function: defined and onto $\mathbb{C}^{\times}$ on the three potent sectors, undefined on the apotent one. The two coefficients are not free parameters: both are read from the trace, $\digamma_{\mathrm{scl}}=Q_t$ on $\Sigma_{10}$ and $2Q_t$ on $\Sigma_{01}$, and the nilpotent stratum is the one where the trace vanishes and the coefficient is absent.
 
-The statement, the normal forms and the coefficient $\digamma_{\mathrm{scl}}=1/\digamma_{\mathrm{ptc}}$ of each shape are in *Potency, the N Norm and Spectral Regularity and Degeneracy*; the four sector articles are *The N-Regular, spectrally regular stratum: Apotent Elements*, *The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements*, *The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements* and *The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements*; and the independence of the two conditions is *Relations between the N Norm and Spectral Regularity and Degeneracy*.
+The statement, the normal forms and the coefficient $\digamma_{\mathrm{scl}}=1/\digamma_{\mathrm{ptc}}$ of each shape are in *Potency, the N Norm and the Invertible and Radial Strata*; the four sector articles are *The Invertible Radial Stratum: Apotent Elements*, *The Invertible Non-Radial Stratum: Scaled Unipotent Elements*, *The Non-Invertible Radial Stratum: Scaled Idempotent Elements* and *The Non-Invertible Non-Radial Stratum: Nilpotent Elements*; and the independence of the two conditions is *Relations between the N Norm and the Invertible and Radial Strata*.
 
 ## What the Corpus Does Not Do
 

@@ -11,7 +11,7 @@ $$
 
 It is the value of $\tilde Q\tilde Q^{\natural}$ and it is multiplicative. The annihilators are the elements killed by left or right multiplication by $\tilde Q$. This article defines both, proves the identity $\tilde Q\tilde Q^{\natural}=Ne_t$ and the product law for $N$, computes the two annihilators in every case, gives an explicit basis of each, and identifies the two-sided annihilator.
 
-The uses of $N$ are separated into two companion articles: *N-Regular Elements in the Biquaternion Algebra: the Invertibles* treats the case $N\neq0$ and the invertibles, and *N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)* treats the cone $N=0$ and the zero divisors. The algebra and its coordinates are *The Four Conjugations*; the square is *The Square of an Element in the Biquaternion Algebra*.
+The uses of $N$ are separated into two companion articles: *Invertible Elements in the Biquaternion Algebra* treats the case $N\neq0$ and the invertibles, and *Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors* treats the cone $N=0$ and the zero divisors. The algebra and its coordinates are *The Four Conjugations*; the square is *The Square of an Element in the Biquaternion Algebra*.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the unit, $\vec e_x^2=\vec e_y^2=\vec e_z^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclically. An element is
 
@@ -283,8 +283,8 @@ Thus there are only two possible sizes for the pair of annihilators: both vanish
 
 ## Further Reading
 
-- [N-Regular Elements in the Biquaternion Algebra: the Invertibles](n-regular-elements-in-the-biquaternion-algebra-the-invertibles.html), for the case $N\neq0$ and the invertibles.
-- [N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)](n-degenerate-elements-in-the-biquaternion-algebra-the-non-invertibles-zero-divisors.html), for the cone $N=0$ and the zero divisors.
+- [Invertible Elements in the Biquaternion Algebra](invertible-elements-in-the-biquaternion-algebra.html), for the case $N\neq0$ and the invertibles.
+- [Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors](non-invertible-elements-in-the-biquaternion-algebra-zero-divisors.html), for the cone $N=0$ and the zero divisors.
 - [The Discriminant $B$ of the Biquaternion Algebra](the-discriminant-b-of-the-biquaternion-algebra.html), for $B$ and $B^2$.
 - [The Four Conjugations](the-four-conjugations.html), for the notation and the conjugations.
 - [The Square of an Element in the Biquaternion Algebra](the-square-of-an-element-in-the-biquaternion-algebra.html), for the square and the special square equations.

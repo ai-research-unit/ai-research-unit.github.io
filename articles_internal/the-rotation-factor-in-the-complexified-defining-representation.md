@@ -23,11 +23,11 @@
 
 **What the article does not claim.** It does not claim that the defining representation replaces $SU(2)$. It does not carry the double cover, and it cannot: a $3\times3$ real matrix has no half-angle and no sign under $2\pi$. It does not claim that the biquaternion should be abandoned for a matrix algebra: the division algebra, the quaternionic norm and the orientation are in the algebra and not in the matrix. It claims a division of labour: the vector writing for the vector sector, the spinor writing for the spinor sector.
 
-**The conventions.** The algebra, the basis $e_t,\vec e_x,\vec e_y,\vec e_z$ and the four conjugations are those of *Algebra and Element Conventions* and *Introduction to the Algebra of Biquaternions*. The four-factor word is that of *The Complete Polar Decomposition of an N-Regular Biquaternion*, whose symbols this article keeps: $\Rho$, $r$, $\varkappa_{\mathrm{phs}}$, $\tilde U_{\mathrm b}$, $\tilde u_{\mathrm r}$. The two matrix frames are those of *$M_4(\mathbb{C})$ Axis-Free Representation* and *$M_4(\mathbb{C})$ Pauli Representation*, and the rule on the two legacy arrays is that of *Matrix Representations Conventions*, §*The Rule on Pauli and Gamma Matrices*. No legacy array is written in this article.
+**The conventions.** The algebra, the basis $e_t,\vec e_x,\vec e_y,\vec e_z$ and the four conjugations are those of *Algebra and Element Conventions* and *Introduction to the Algebra of Biquaternions*. The four-factor word is that of *The Complete Polar Decomposition of an Invertible Biquaternion*, whose symbols this article keeps: $\Rho$, $r$, $\varkappa_{\mathrm{phs}}$, $\tilde U_{\mathrm b}$, $\tilde u_{\mathrm r}$. The two matrix frames are those of *$M_4(\mathbb{C})$ Axis-Free Representation* and *$M_4(\mathbb{C})$ Pauli Representation*, and the rule on the two legacy arrays is that of *Matrix Representations Conventions*, §*The Rule on Pauli and Gamma Matrices*. No legacy array is written in this article.
 
 ## The Object: the Word and Its Rotor
 
-**The word.** On the $\natural$-regular set, the element is written uniquely as four factors,
+**The word.** On the invertible set, the element is written uniquely as four factors,
 
 $$
 \tilde Q=r\,\varkappa_{\mathrm{phs}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r},
@@ -965,7 +965,7 @@ So the vector display is the spinor display *squared*, in the representation-the
 
 ## Further Reading
 
-- [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the four-factor word, the rotor and the branch cut.
+- [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html), for the four-factor word, the rotor and the branch cut.
 - [The Polar Decomposition of a Biquaternion](../articles_maths/the-polar-decomposition-of-a-biquaternion.html), for the Cartan pair without the regular assumption.
 - [The Polar Word and the General Solution in the Biquaternionic Schrödinger Equation](Archives/the-polar-word-and-the-general-solution.html), for the same word applied to a field rather than to an element.
 - [The Quaternion Versors and the Unitary Group](../articles_maths/the-quaternion-versors-and-the-unitary-group.html), for $SU(2)=S^{3}$ and the two double covers.

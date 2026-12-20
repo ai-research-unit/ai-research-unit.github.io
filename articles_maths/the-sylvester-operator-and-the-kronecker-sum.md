@@ -41,14 +41,14 @@ $$
 
 ## The Spectral Law
 
-**Theorem.** Let $a$ be spectrally regular with the two distinct eigenvalues $\lambda_1,\lambda_2$, each of multiplicity two on the algebra, and let $b$ be spectrally regular with the eigenvalues $\mu_1,\mu_2$. Then
+**Theorem.** Let $a$ be Radial with the two distinct eigenvalues $\lambda_1,\lambda_2$, each of multiplicity two on the algebra, and let $b$ be Radial with the eigenvalues $\mu_1,\mu_2$. Then
 $$
 \operatorname{spec}S_{a,b}=\{\lambda_i-\mu_j\}_{i,j=1,2},\qquad
 \operatorname{spec}K_{a,b}=\{\lambda_i+\mu_j\}_{i,j=1,2},
 $$
 each value occurring once.
 
-*Proof.* The left and right multiplications commute, and each is diagonalisable because the parameters are spectrally regular. They are therefore simultaneously diagonalisable, and the algebra splits into four joint eigenspaces of dimension one, on which $L_a$ acts as one of the $\lambda_i$ and $R_b$ as one of the $\mu_j$. On such a space the difference acts as $\lambda_i-\mu_j$ and the sum as $\lambda_i+\mu_j$.
+*Proof.* The left and right multiplications commute, and each is diagonalisable because the parameters are Radial. They are therefore simultaneously diagonalisable, and the algebra splits into four joint eigenspaces of dimension one, on which $L_a$ acts as one of the $\lambda_i$ and $R_b$ as one of the $\mu_j$. On such a space the difference acts as $\lambda_i-\mu_j$ and the sum as $\lambda_i+\mu_j$.
 
 **Corollary.** The trace of the Sylvester operator is zero and the trace of the sum operator is $8\,\mathrm{Sc}(a)+8\,\mathrm{Sc}(b)$.
 
@@ -71,7 +71,7 @@ $$
 
 *Proof.* By the simultaneous diagonalisation of the preceding section, $S_{a,b}$ acts on the joint eigenspace of the pair $(\lambda_i,\mu_j)$ as the scalar $\lambda_i-\mu_j$. The kernel is the direct sum of the joint eigenspaces whose scalar vanishes, and there is one such space for each coincidence $\lambda_i=\mu_j$.
 
-**Corollary.** For a spectrally regular pair with distinct spectra the Sylvester operator is a bijection, and for a pair with one common eigenvalue it has rank three.
+**Corollary.** For a Radial pair with distinct spectra the Sylvester operator is a bijection, and for a pair with one common eigenvalue it has rank three.
 
 *Proof.* The dimension count $4-\dim\ker S_{a,b}$.
 
@@ -132,5 +132,5 @@ $$
 - [Operators Acting on Two Sides](operators-acting-on-two-sides.html), for the sandwich and its law.
 - [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html), for the eigenvalues of a parameter.
 - [The Two-Sided Operators and the Segre Cone](the-two-sided-operators-and-the-segre-cone.html), for the product recovered from the pair.
-- [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), for the simultaneous diagonalisation used in the spectral law.
+- [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the simultaneous diagonalisation used in the spectral law.
 - [The Four Ranks of the Two-Sided Operators](the-four-ranks-of-the-two-sided-operators.html), for the rank of the product against the rank of the difference.

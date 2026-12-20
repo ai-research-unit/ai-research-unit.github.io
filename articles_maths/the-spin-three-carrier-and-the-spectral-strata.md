@@ -116,4 +116,4 @@ a symmetric function of the eigenvalues, hence a polynomial in the coefficients 
 - [Introduction to the Spin-Three Carrier: the Top of the Chain](introduction-to-the-spin-three-carrier-the-top-of-the-chain.html), for the carrier and the weights.
 - [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html), for the spectrum of an element of the algebra.
 - [The Spin-Three Carrier and the Hermitian Form](the-spin-three-carrier-and-the-hermitian-form.html), for the isotropic directions of the form.
-- [N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)](n-degenerate-elements-in-the-biquaternion-algebra-the-non-invertibles-zero-divisors.html), for the zero divisors and the invertibles.
+- [Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors](non-invertible-elements-in-the-biquaternion-algebra-zero-divisors.html), for the zero divisors and the invertibles.

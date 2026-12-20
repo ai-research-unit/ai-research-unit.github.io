@@ -60,7 +60,7 @@ $$
 \lambda_\pm=Q_t\pm iB,
 $$
 
-and the pair is distinct exactly when $B^2\neq0$, which is spectral regularity in the display.
+and the pair is distinct exactly when $B^2\neq0$, which is Radiality in the display.
 
 ### The Four Insertions in Matrix Form
 
@@ -282,7 +282,7 @@ The plain product $\mathsf M_2(\vec e_x)\mathsf M_2(\vec e_y)$ is $-i\sigma_3$, 
 
 **The traceless part.** The traceless part is three-complex-dimensional, spanned by the three $-i\sigma_k$, and the four readings act on it as the identity, the negation, the entrywise conjugation and the composite. Nothing larger is available: $M_2(\mathbb{C})$ has no room for a second triple.
 
-**The discriminant.** The spectral data are one trace and one determinant, and the discriminant $\Delta=(\operatorname{tr}A)^2-4\det A=-4B^2$ is a single complex number. At a higher order the discriminant is a polynomial in the coefficients and not a single number, so spectral regularity is a single equation here.
+**The discriminant.** The spectral data are one trace and one determinant, and the discriminant $\Delta=(\operatorname{tr}A)^2-4\det A=-4B^2$ is a single complex number. At a higher order the discriminant is a polynomial in the coefficients and not a single number, so Radiality is a single equation here.
 
 **The operator space.** The endomorphism algebra is $M_4(\mathbb{C})$, of complex dimension sixteen, because the carrier has complex dimension four. Every product of two elements is a matrix product in $M_2(\mathbb{C})$, and no product needs more than two factors.
 

@@ -333,7 +333,7 @@ For $Q=q$ with $q\neq0$, the two eigenvalues coincide at $q$. The polar data are
 
 ### The Absence of the Jordan and Nilpotent Regimes
 
-The algebra is $\mathbb{R}\times\mathbb{R}$, hence reduced. There is no nonzero nilpotent, so there is no Jordan-block regime and no nilpotent boundary. Every element is semisimple; the only spectral degeneracy is the scalar case, and the only polar boundary is the zero-divisor cone. This is the structural difference from the biquaternion dictionary, where the Jordan and nilpotent regimes are nonempty and the eigenprojections vary.
+The algebra is $\mathbb{R}\times\mathbb{R}$, hence reduced. There is no nonzero nilpotent, so there is no Jordan-block regime and no nilpotent boundary. Every element is semisimple; the only Non-Radiality is the scalar case, and the only polar boundary is the zero-divisor cone. This is the structural difference from the biquaternion dictionary, where the Jordan and nilpotent regimes are nonempty and the eigenprojections vary.
 
 ## The Exponential and the Logarithm
 

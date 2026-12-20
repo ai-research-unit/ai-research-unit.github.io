@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Two quadratic conditions act on a split quaternion $q=t+\vec v$. The norm $q\bar q=t^2-S$ vanishes exactly on the zero-divisor cone $\mathcal Z$, and the square of the vector part $S=\vec v^2=-q_x^2+q_y^2+q_z^2$ vanishes exactly on the spectral cone $\mathcal C$. Each condition has two values, zero and non-zero, so the pair of signs divides the algebra into four strata. This article defines the strata, proves that all four are non-empty, describes each one, and computes their closures and dimensions. The spectral theory is *Spectral Regularity and Degeneracy in the Split-Quaternion Algebra*; the comparison of the two conditions is *Relations between the Split-Quaternion Norm and Spectral Regularity and Degeneracy*; the norm and the zero divisors are *Split-Quaternion Norm and Invertibility* and *Split-Quaternion Zero Divisors*.
+Two quadratic conditions act on a split quaternion $q=t+\vec v$. The norm $q\bar q=t^2-S$ vanishes exactly on the zero-divisor cone $\mathcal Z$, and the square of the vector part $S=\vec v^2=-q_x^2+q_y^2+q_z^2$ vanishes exactly on the spectral cone $\mathcal C$. Each condition has two values, zero and non-zero, so the pair of signs divides the algebra into four strata. This article defines the strata, proves that all four are non-empty, describes each one, and computes their closures and dimensions. The spectral theory is *Radial and Non-Radial Splits in the Split-Quaternion Algebra*; the comparison of the two conditions is *Relations between the Split-Quaternion Norm and the Invertible and Radial Strata*; the norm and the zero divisors are *Split-Quaternion Norm and Invertibility* and *Split-Quaternion Zero Divisors*.
 
 **Notation.** A general element is $q=t+\vec v$, with $t\in\mathbb R$ and $\vec v=q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$. The basis is $e_t=1,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x^2=-e_t$, $\vec e_y^2=\vec e_z^2=+e_t$ and $\vec e_x\vec e_y=\vec e_z$. Conjugation is $\bar q=t-\vec v$, and
 
@@ -34,9 +34,9 @@ The index $i$ records the norm: $i=1$ on the complement of $\mathcal Z$, $i=0$ o
 
 **Corollary (the meaning of the indices).** The following are equivalent: $i=1$; $q$ is invertible; $q\notin\mathcal Z$. The following are equivalent: $i=0$; $q$ is a non-invertible; $q\in\mathcal Z$. The following are equivalent: $j=1$; $q$ has two distinct eigenvalues; $q\notin\mathcal C$. The following are equivalent: $j=0$; $q$ has a repeated eigenvalue; $q\in\mathcal C$.
 
-*Proof.* By *Split-Quaternion Norm and Invertibility*, $q$ is invertible exactly when $t^2-S\neq0$, and the non-zero elements of $\mathcal Z$ are the zero divisors. By *Spectral Regularity and Degeneracy in the Split-Quaternion Algebra*, the eigenvalues are distinct exactly when $S\neq0$.
+*Proof.* By *Split-Quaternion Norm and Invertibility*, $q$ is invertible exactly when $t^2-S\neq0$, and the non-zero elements of $\mathcal Z$ are the zero divisors. By *Radial and Non-Radial Splits in the Split-Quaternion Algebra*, the eigenvalues are distinct exactly when $S\neq0$.
 
-The strata therefore refine both dichotomies at once: the row $i=1$ consists of invertibles, the row $i=0$ of non-invertibles; the column $j=1$ consists of spectrally regular elements, the column $j=0$ of spectrally degenerate elements.
+The strata therefore refine both dichotomies at once: the row $i=1$ consists of invertibles, the row $i=0$ of non-invertibles; the column $j=1$ consists of Radial elements, the column $j=0$ of Non-Radial elements.
 
 **Proposition (the strata are cones).** If $q\in\Sigma_{ij}$ and $\lambda>0$, then $\lambda q\in\Sigma_{ij}$.
 
@@ -80,7 +80,7 @@ An invertible element on the spectral cone is therefore defective exactly when i
 
 ### $\Sigma_{01}$: Zero Divisors off the Spectral Cone
 
-On $\Sigma_{01}$ the norm is zero and $S=t^2\neq0$. The element is a zero divisor and is spectrally regular. Its eigenvalues are $0$ and $2t$, its minimal polynomial is $\lambda(\lambda-2t)$, and its characteristic polynomial is $\lambda^2(\lambda-2t)^2$. It is semisimple, with an eigenbasis, and each eigenspace has dimension $2$. Moreover
+On $\Sigma_{01}$ the norm is zero and $S=t^2\neq0$. The element is a zero divisor and is Radial. Its eigenvalues are $0$ and $2t$, its minimal polynomial is $\lambda(\lambda-2t)$, and its characteristic polynomial is $\lambda^2(\lambda-2t)^2$. It is semisimple, with an eigenbasis, and each eigenspace has dimension $2$. Moreover
 
 $$
 q^2=2tq,
@@ -157,8 +157,8 @@ The stratum $\Sigma_{01}$ consists of zero divisors with simple spectrum $\{0,2t
 
 ## Further Reading
 
-- [Spectral Regularity and Degeneracy in the Split-Quaternion Algebra](spectral-regularity-and-degeneracy-in-the-split-quaternion-algebra.html), for the spectral polynomials, the spectral cone and the defective stratum.
-- [Relations between the Split-Quaternion Norm and Spectral Regularity and Degeneracy](relations-between-the-split-quaternion-norm-and-spectral-regularity-and-degeneracy.html), for the independence of the two conditions and the chain of invariants.
+- [Radial and Non-Radial Splits in the Split-Quaternion Algebra](radial-and-non-radial-splits-in-the-split-quaternion-algebra.html), for the spectral polynomials, the spectral cone and the defective stratum.
+- [Relations between the Split-Quaternion Norm and the Invertible and Radial Strata](relations-between-the-split-quaternion-norm-and-the-invertible-and-radial-strata.html), for the independence of the two conditions and the chain of invariants.
 - [Split-Quaternion Norm and Invertibility](split-quaternion-norm-and-invertibility.html), for the norm, its isotropy and the unit criterion.
 - [Split-Quaternion Zero Divisors](split-quaternion-zero-divisors.html), for the zero-divisor cone, the minimal ideals and the nilpotents.
 - [Split-Quaternion Spectral Theory](split-quaternion-spectral-theory.html), for the spectrum and the eigenvalue problems.

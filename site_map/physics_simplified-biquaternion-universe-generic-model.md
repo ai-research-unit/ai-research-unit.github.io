@@ -282,9 +282,9 @@
 
 <a href="../articles_physics_simplified/the-non-uniqueness-of-the-spin-half-fluid_simplified.html">The Non-Uniqueness of the Spin-Half Fluid (simplified)</a>
 
-<a href="../articles_physics_simplified/the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10_simplified.html">The Sign ε and the Rigidity Constraint on Σ₁₀ (simplified)</a>
+<a href="../articles_physics_simplified/the-sign-epsilon-and-the-rigidity-constraint-on-the-invertible-non-radial-stratum_simplified.html">The Sign ε and the Rigidity Constraint on the Invertible Non-Radial Stratum (simplified)</a>
 
-<a href="../articles_physics_simplified/spin-velocity-locking-on-the-degenerate-stratum_simplified.html">Spin-Velocity Locking on the degenerate stratum (simplified)</a>
+<a href="../articles_physics_simplified/spin-velocity-locking-on-the-invertible-non-radial-stratum_simplified.html">Spin-Velocity Locking on the Invertible Non-Radial Stratum (simplified)</a>
 
 <a href="../articles_physics_simplified/the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone_simplified.html">The Domain of the Polar Decomposition: Invertible Elements and the Zero-Divisor Cone (simplified)</a>
 

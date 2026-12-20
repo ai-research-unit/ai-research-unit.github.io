@@ -131,5 +131,5 @@ Conventions follow *Algebra and Element Conventions* and *Operator and Calculus 
 - [The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$](the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c4.html), for the forms.
 - [The Ball and the Bicylinder in $\mathbb{C}^4$](the-ball-and-the-bicylinder-in-c4.html), for the negative-curvature model.
 - [The Complex Projective Space $\mathbb{CP}^3$](the-complex-projective-space-cp3.html), for the positive-curvature model.
-- [Kähler Manifolds](kahler-manifolds.html), for the general theory.
+- [Kähler Manifolds](kahler-manifolds-and-the-hermitian-form.html), for the general theory.
 - [The Flat Kähler Structure of $\mathbb{C}^2$](the-flat-kahler-structure-of-c2.html), for the dimension-two analogue.

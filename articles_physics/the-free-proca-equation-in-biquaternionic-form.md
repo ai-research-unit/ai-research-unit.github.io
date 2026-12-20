@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-free-proca-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
 The Maxwell field is massless, and its masslessness is what reduces four potential components to two physical transverse polarizations: the redundancy removes one combination and the field equation removes another. Give the vector field a mass and the redundancy disappears. The equation of motion then becomes the **Proca equation**, and the third, longitudinal polarization becomes physical, with the two helicities no longer Lorentz-invariant labels. The Proca field is the prototype of a massive spin-one field, and it is the first field equation that the self-dual split of the material sector supports.
@@ -494,7 +496,7 @@ The massless limit is an exact reduction and not an approximation. At $\nu_m=0$ 
 ## Further Reading
 
 - [Introduction to the Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html), for the material sector as the carrier of the potential, the residual identity that closes it, and the charge that it cannot carry.
-- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), for the massless shell as the zero-divisor cone and the limit as a boundary value of the polar word rather than an interior limit.
+- [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](the-non-invertible-radial-stratum-scaled-idempotent-elements.html), for the massless shell as the zero-divisor cone and the limit as a boundary value of the polar word rather than an interior limit.
 - [Conformal Invariance and the Massless Limit in Biquaternionic Form](conformal-invariance-and-the-massless-limit-in-biquaternionic-form.html), for the mass as the single scale in $\Box_\Phi-4\pi^{2}\nu_m^{2}$, the five conformal symmetries that it breaks, and the rank drop of left multiplication by the on-shell symbol.
 - [Maxwell's Equations in the Biquaternionic Formulation](maxwells-equations-in-the-biquaternionic-formulation.html), for the massless equation that the limit recovers and for the local transformation used in the reduction.
 - Alexandre Proca, "Sur la théorie ondulatoire des électrons positifs et négatifs", *Journal de Physique et le Radium* 7 (1936) 347–353, for the original massive vector field equation.

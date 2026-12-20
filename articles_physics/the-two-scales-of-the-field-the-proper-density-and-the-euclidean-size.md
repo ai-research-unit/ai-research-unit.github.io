@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-two-scales-of-the-field-the-proper-density-and-the-euclidean-size_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
 The fluid reading calls one number the density and never asks what the field's size is. The polar word writes $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, and every article of the reading reads the scale $\varrho$ as the density, $\rho_{\mathrm{num}}=\varrho^{2}$. The element also has a second number, the Euclidean size $\langle\tilde\Xi\rangle_{*}=\sum_{\imath}\lvert\Xi_{\imath}\rvert^{2}$, which the algebra supplies without a chart and which no article of the reading uses.
@@ -21,7 +23,7 @@ Three consequences, and they are the article. First, the Euclidean size is not a
 
 What is new here, stated plainly. The identity $\langle\tilde Q\rangle_{*}^{2}=\lvert N(\tilde Q)\rvert^{2}+4A^{2}$ is Lagrange's identity in $\mathbb{R}^{4}$, applied to the real and imaginary four-vectors of the coefficients; it is classical, and no algebraic theorem is claimed. The contribution is interpretive and organizational: the corpus has one number under two names, $\varrho^{2}$ and $\varrho^{2}\cosh\theta_{\mathrm{rap}}$, and two articles spell it differently without a stated relation. This article supplies the relation, identifies which name belongs to which quantity, and records what each name does at the cone. Two further statements are proved here and are not quotations: the transformation law of §*Transformation Properties*, which shows that the Euclidean size is the time component and the modulus the invariant length, and the factor of two between the spinor and vector carriers of §*The Factor of Two, and the Two Carriers*.
 
-The identities are proved in §*Appendix: The Algebra* from the eight real coordinates. The numerical values quoted throughout were computed independently of the word's parameters, from the eight real coordinates, and their residuals are collected in §*Appendix: The Algebra*, §*The Numerical Checks*; they confirm the algebra and are not a substitute for it. The polar word, its four factors and the density $\rho_{\mathrm{num}}=\varrho^{2}$ are [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html); the current and its reading are The Spin-Half Fluid of the Biquaternion Dirac Field; the ratio of the two invariants as a rapidity is [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html) for the vector case, and this article supplies the spinor case and the factor of two between them; the cone is [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) and [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html); the degenerate factorisation is [The Polar Decomposition of an N-Degenerate Biquaternion](../articles_maths/the-polar-decomposition-of-an-n-degenerate-biquaternion.html).
+The identities are proved in §*Appendix: The Algebra* from the eight real coordinates. The numerical values quoted throughout were computed independently of the word's parameters, from the eight real coordinates, and their residuals are collected in §*Appendix: The Algebra*, §*The Numerical Checks*; they confirm the algebra and are not a substitute for it. The polar word, its four factors and the density $\rho_{\mathrm{num}}=\varrho^{2}$ are [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html); the current and its reading are The Spin-Half Fluid of the Biquaternion Dirac Field; the ratio of the two invariants as a rapidity is [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html) for the vector case, and this article supplies the spinor case and the factor of two between them; the cone is [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) and [Relations between the N Norm and the Invertible and Radial Strata: The Partition and the Four Regimes](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html); the degenerate factorisation is [The Polar Decomposition of a Non-Invertible Biquaternion](../articles_maths/the-polar-decomposition-of-a-non-invertible-biquaternion.html).
 
 ## Conventions and Notation
 
@@ -29,9 +31,9 @@ The element. $\tilde Q=Q_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ with $Q_{\imath}
 
 The two norms. $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\sum_{\imath} Q_{\imath}^{2}$ is the **quaternionic norm**: complex-valued, multiplicative, vanishing on the zero-divisor cone $\mathcal N$. $\langle\tilde Q\rangle_{*}=\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ is the **Euclidean size**, also called the Hermitian norm $H$: real, non-negative, definite. $\mathrm{S}\,\tilde Q=Q_t$ is the scalar part and $\vec Q$ the vector part, so $\tilde Q=Q_t+\vec Q$.
 
-The two cases. An element is **$N$-regular** when $N(\tilde Q)\neq0$, which is exactly when it is invertible; it is $N$-degenerate when $N(\tilde Q)=0$ with $\tilde Q\neq0$, which is a zero divisor [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html). The degenerate set is the null cone $\mathcal N$, one complex equation and therefore two real equations, of real codimension two.
+The two cases. An element is **Invertible** when $N(\tilde Q)\neq0$, which is exactly when it is invertible; it is Non-Invertible when $N(\tilde Q)=0$ with $\tilde Q\neq0$, which is a zero divisor [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html). The degenerate set is the null cone $\mathcal N$, one complex equation and therefore two real equations, of real codimension two.
 
-The complete polar decomposition. On the regular elements, and only there, $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$ the central phase, $\tilde U_{\Psi,\mathrm b}$ the boost factor, $\tilde u_{\mathrm r}$ the rotor [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html). With $\vec u_{\mathrm b}$ a real unit pure quaternion, $\vec u_{\mathrm b}^{2}=-e_t$, the boost factor is
+The complete polar decomposition. On the regular elements, and only there, $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$ the central phase, $\tilde U_{\Psi,\mathrm b}$ the boost factor, $\tilde u_{\mathrm r}$ the rotor [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html). With $\vec u_{\mathrm b}$ a real unit pure quaternion, $\vec u_{\mathrm b}^{2}=-e_t$, the boost factor is
 
 $$
 \tilde U_{\Psi,\mathrm b}=\exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b},
@@ -118,7 +120,7 @@ $$
 \tanh\theta_{\mathrm{rap}}=\frac{2A}{\langle\tilde Q\rangle_{*}} ,
 $$
 
-for an element off the cone and $N$-regular.
+for an element off the cone and Invertible.
 
 What the second display says and does not say. It says that the parametrisation is hyperbolic: the pair $(\langle\cdot\rangle_{*},2A)$ lies on a hyperbola of radius $\lvert N\rvert$, and $\tanh\theta_{\mathrm{rap}}\le1$ is a property of that hyperbola. **It does not derive physical causality.** A velocity bound follows only after the identification of $\vec v$ with a tangent of this angle, which is the fluid reading's input and not the algebra's output. Within the reading the bound is automatic; as a statement about Nature it is a statement about the reading.
 
@@ -134,7 +136,7 @@ Both columns agree to the seven decimals printed, a residual below $5\times10^{-
 
 ## Transformation Properties
 
-The distinction the words "size" and "density" carry is a distinction under boosts, so the two numbers must be followed through one. Take an $N$-regular element $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}(c_h+is_h\vec u_{\mathrm b})$ with $c_h=\cosh\frac{\theta_{\mathrm{rap}}}{2}$, $s_h=\sinh\frac{\theta_{\mathrm{rap}}}{2}$, and act on the left by a boost factor of rapidity $\theta_{\mathrm{rap},2}$ about the real unit axis $\vec u_{\mathrm b,2}$,
+The distinction the words "size" and "density" carry is a distinction under boosts, so the two numbers must be followed through one. Take an Invertible element $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}(c_h+is_h\vec u_{\mathrm b})$ with $c_h=\cosh\frac{\theta_{\mathrm{rap}}}{2}$, $s_h=\sinh\frac{\theta_{\mathrm{rap}}}{2}$, and act on the left by a boost factor of rapidity $\theta_{\mathrm{rap},2}$ about the real unit axis $\vec u_{\mathrm b,2}$,
 
 $$
 \tilde U_{\mathrm b}(\theta_{\mathrm{rap},2},\vec u_{\mathrm b,2})=\cosh\frac{\theta_{\mathrm{rap},2}}{2}+i\sinh\frac{\theta_{\mathrm{rap},2}}{2}\vec u_{\mathrm b,2} .
@@ -201,7 +203,7 @@ That is why the reading could be written for the scalar rungs and say nothing ab
 
 ## On the Cone the Ratio Has No Value
 
-The complete polar decomposition exists exactly on the $N$-regular set, so on the cone the ratio $\langle\tilde\Xi\rangle_{*}/\lvert N(\tilde\Xi)\rvert$ is not merely large: it has no value. It diverges along every approach to a nonzero point of the cone, that is along every path on which the limiting Euclidean size is nonzero; a path whose amplitude also goes to zero can give any ratio at all, and carries no information, because it leaves the field's own value as well as the chart. The two numbers behave in opposite ways at fixed field size:
+The complete polar decomposition exists exactly on the Invertible set, so on the cone the ratio $\langle\tilde\Xi\rangle_{*}/\lvert N(\tilde\Xi)\rvert$ is not merely large: it has no value. It diverges along every approach to a nonzero point of the cone, that is along every path on which the limiting Euclidean size is nonzero; a path whose amplitude also goes to zero can give any ratio at all, and carries no information, because it leaves the field's own value as well as the chart. The two numbers behave in opposite ways at fixed field size:
 
 $$
 \rho_{\mathrm{num}}=\lvert N\rvert\longrightarrow0,
@@ -221,7 +223,7 @@ $$
 
 which sends $\rho_{\mathrm{num}}\to0$ and $\langle\tilde\Xi\rangle_{*}\to$ twice the square of the surviving half-amplitude. For the chiral element the two values are $1$ and $1$, so the Euclidean size is $2$ in the limit and $j_0$ is $2$.
 
-So the cone is where the ratio is undefined and the pair is not. $\cosh\theta_{\mathrm{rap}}$ diverges and $\varrho^{2}$ vanishes separately while $\langle\tilde\Xi\rangle_{*}$ is continuous: a limit taken on the ratio is meaningless and a limit taken on the pair $(\rho_{\mathrm{num}},\langle\tilde\Xi\rangle_{*})$ is not. That is the boundary-value statement of [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), read as a statement about two numbers instead of about the word.
+So the cone is where the ratio is undefined and the pair is not. $\cosh\theta_{\mathrm{rap}}$ diverges and $\varrho^{2}$ vanishes separately while $\langle\tilde\Xi\rangle_{*}$ is continuous: a limit taken on the ratio is meaningless and a limit taken on the pair $(\rho_{\mathrm{num}},\langle\tilde\Xi\rangle_{*})$ is not. That is the boundary-value statement of [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](the-non-invertible-radial-stratum-scaled-idempotent-elements.html), read as a statement about two numbers instead of about the word.
 
 ## What Each Variable Becomes
 
@@ -372,7 +374,7 @@ the sum over the six coordinate planes. Substituting gives the claim. The bracke
 
 ### The Polar Ratio
 
-Claim. $\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rap}}$ and $\lvert N(\tilde\Xi)\rvert=\varrho^{2}$ for an $N$-regular element.
+Claim. $\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rap}}$ and $\lvert N(\tilde\Xi)\rvert=\varrho^{2}$ for an Invertible element.
 
 *Proof.* The Euclidean size is not multiplicative in general — $e_t+i\vec e_x$ and $e_t-i\vec e_x$ each have size $2$ and their product is $0$ — so the factors are handled one at a time. Multiplication by the central phase multiplies every coefficient by a unit complex number and leaves $\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ fixed. Right multiplication by the real unit $\tilde u_{\mathrm r}$ acts on the four complex coefficients by the same real orthogonal $4\times4$ matrix that it induces on $\mathbb{R}^{4}$, and an orthogonal real matrix preserves $\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$; the same holds for left multiplication, since the real unit quaternions act orthogonally on both sides. What remains is the boost factor alone, whose two coefficients are $\cosh\frac{\theta_{\mathrm{rap}}}{2}$ and $i\sinh\frac{\theta_{\mathrm{rap}}}{2}u_{\imath}$, so
 
@@ -380,7 +382,7 @@ $$
 \langle\tilde U_{\Psi,\mathrm b}\rangle_{*}=\cosh^{2}\frac{\theta_{\mathrm{rap}}}{2}+\sinh^{2}\frac{\theta_{\mathrm{rap}}}{2}\sum_{\imath\in\{x,y,z\}}u_{\imath}^{2}=\cosh^{2}+\sinh^{2}=\cosh\theta_{\mathrm{rap}} .
 $$
 
-For the modulus, $N$ is multiplicative, by the theorem of [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), and $N$ of a central phase is that phase squared, $N$ of a real unit is $1$, and $N(\tilde U_{\Psi,\mathrm b})=\cosh^{2}-\sinh^{2}=1$; hence $N(\tilde\Xi)=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$. **The contrast is the article in one line: the modulus is multiplicative and the size is not, which is why the modulus is the invariant and the size is a frame-dependent quantity.** The half-angle in the exponent becomes a full angle in the ratio, which is the origin of every factor of two in this article.
+For the modulus, $N$ is multiplicative, by the theorem of [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), and $N$ of a central phase is that phase squared, $N$ of a real unit is $1$, and $N(\tilde U_{\Psi,\mathrm b})=\cosh^{2}-\sinh^{2}=1$; hence $N(\tilde\Xi)=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$. **The contrast is the article in one line: the modulus is multiplicative and the size is not, which is why the modulus is the invariant and the size is a frame-dependent quantity.** The half-angle in the exponent becomes a full angle in the ratio, which is the origin of every factor of two in this article.
 
 ### The Boost Composition
 
@@ -438,8 +440,8 @@ These are checks, not proofs. The proofs are the five claims above; the numbers 
 
 ## Further Reading
 
-The reading this article clarifies. [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html) fixes the word and the reading of $\varrho$; The Spin-Half Fluid of the Biquaternion Dirac Field supplies the current and the non-closure of the bilinears; The Spin-Half Fluid and the Takabayasi Correspondence the correspondence the density serves; [The Domain of the Polar Decomposition: Invertible Elements and the Zero-Divisor Cone](the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone.html) and [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html) the two ends of the cone.
+The reading this article clarifies. [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html) fixes the word and the reading of $\varrho$; The Spin-Half Fluid of the Biquaternion Dirac Field supplies the current and the non-closure of the bilinears; The Spin-Half Fluid and the Takabayasi Correspondence the correspondence the density serves; [The Domain of the Polar Decomposition: Invertible Elements and the Zero-Divisor Cone](the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone.html) and [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](the-non-invertible-radial-stratum-scaled-idempotent-elements.html) the two ends of the cone.
 
-The algebra. [Norm and Pairing Conventions](norm-and-pairing-conventions.html) for the four norms and their names; [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) for the two cases and what each costs; [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html) for the ratio of the two invariants as a rapidity in the vector case; [Four-Vectors and the Interval](four-vectors-and-the-interval.html) for the imaginary time coefficient.
+The algebra. [Norm and Pairing Conventions](norm-and-pairing-conventions.html) for the four norms and their names; [Relations between the N Norm and the Invertible and Radial Strata: The Partition and the Four Regimes](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html) for the two cases and what each costs; [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html) for the ratio of the two invariants as a rapidity in the vector case; [Four-Vectors and the Interval](four-vectors-and-the-interval.html) for the imaginary time coefficient.
 
 Outside. P. Langevin, "L'évolution de l'espace et du temps", *Scientia* **10** (1911), for proper and coordinate densities as one current's two readings. R. Penrose and W. Rindler, *Spinors and Space-Time*, vol. 1, Cambridge University Press (1984), for the spinor and vector carriers' different actions of one boost, which is the factor of two of §*The Factor of Two, and the Two Carriers*.

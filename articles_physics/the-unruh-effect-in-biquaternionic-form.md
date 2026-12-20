@@ -5,6 +5,8 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
 The **Unruh effect** is the statement that a uniformly accelerated observer in the Minkowski vacuum does not see a vacuum. On a trajectory of constant proper acceleration $a$, the observer registers a thermal bath at the **Unruh temperature**
@@ -452,7 +454,7 @@ The framework supplies the algebraic home: the horizon as the zero-divisor cone,
 ## Further Reading
 
 - W. G. Unruh, "Notes on black-hole evaporation," *Physical Review D* **14** (1976) 870–892, for the original Unruh effect.
-- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), for the infinite-rapidity limit and the two strata of the cone.
+- [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](the-non-invertible-radial-stratum-scaled-idempotent-elements.html), for the infinite-rapidity limit and the two strata of the cone.
 - [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), for the scale collapse and the two regimes of the word.
 - [Black Hole Thermodynamics in Biquaternionic Form](black-hole-thermodynamics-in-biquaternionic-form.html), for the boundary datum and the area law.
 - P. C. W. Davies, "Scalar production in Schwarzschild and Rindler metrics," *Journal of Physics A* **8** (1975) 609–616, for the independent discovery of the acceleration temperature.

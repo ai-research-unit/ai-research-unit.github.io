@@ -110,7 +110,7 @@ The kernel is a pair of conjugate unit complex numbers, one on each Peirce ideal
 
 ### The Kernel as the Exponential of an Element
 
-The kernel is an exponential, and a spectrally regular element supplies its own root and rate.
+The kernel is an exponential, and a Radial element supplies its own root and rate.
 
 **Proposition (the element's kernel).** Let $\tilde Q=Q_te_t+\vec Q$ with $B^{2}=(\vec Q,\vec Q)\neq0$, let $B$ be a square root of $B^{2}$, and put $\tilde{Ζ}=-i\vec Q/B$. Then $\tilde{Ζ}$ is a pure root of $1$ and, for every complex $\theta$,
 

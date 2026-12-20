@@ -33,7 +33,7 @@ What the article establishes, in five sentences. The logarithmic derivative is e
 
 What is not new. The semiclassical Dirac equation's WKB structure, the polarisation condition, the BMT equation and the Thomas precession are standard. Added here: the ordering of the parent's four brackets against one parameter, the statement that the rotor's ordering follows from the spin's dependence on the momentum, and the exactness of the current and the spin as limits of nothing.
 
-The restriction. The complete polar decomposition exists only for an $N$-regular element, $N(\tilde\Xi)\neq0$, and the parent's boxed statement says so. The limit is defined on that domain and nowhere else, and a node is where both the word and the spin's axis lose their meaning.
+The restriction. The complete polar decomposition exists only for an Invertible element, $N(\tilde\Xi)\neq0$, and the parent's boxed statement says so. The limit is defined on that domain and nowhere else, and a node is where both the word and the spin's axis lose their meaning.
 
 Conventions. Those of the polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with $\varrho>0$ and the boost and rotor real units; $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$; $\tilde\Upsilon_\Phi=i(E)e_{t}+\vec p_\Phi$; $\tilde P_\Phi=im\,\tilde U_{\Psi,\mathrm b}^{-2}$ and $\tilde V_\Phi=\tilde P_\Phi/m=\gamma(i\,e_{t}+\vec v)$; $\nu_m=m$; $\rho_{\mathrm{num}}=\varrho^{2}$; $\epsilon=1/(2\pi\nu_{\Phi}L)$ with $\nu_{\Phi}=\lvert\vec p\rvert$ and $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$.
 
@@ -315,4 +315,4 @@ Order two is not a term of this equation at all: it is first order, so the quadr
 - [Relativistic Mechanics from the Dirac Wave](relativistic-mechanics-from-the-dirac-wave.html), for the velocity's transport, the Lorentz force and the precession.
 - [The Klein–Gordon Equation in the Non-Quantum Limit](the-klein-gordon-equation-in-the-non-quantum-limit.html), the scalar companion, where order zero is a mass shell and nothing else.
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html), for the parameter and the difference between the limit and the approximation.
-- [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the word and its factors.
+- [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html), for the word and its factors.

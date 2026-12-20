@@ -10,7 +10,7 @@ $$
 
 The scalar $B$ is a square root of this quantity; its sign is immaterial, and its vanishing is the invariant. The discriminant decides whether the two eigenvalues of the element can be separated: the characteristic polynomial is $X^2-2Q_tX+Q_t^2+B^2$, of discriminant $-4B^2$, and the eigenvalues are $Q_t\pm iB$. Thus $B=0$ is exactly the case of a repeated eigenvalue.
 
-This article introduces $B$, its coordinate and vector forms, its zero set and a parametrisation of that set, its restriction to the remarkable subspaces, and its reading in the Pauli representations. The two spectral classes cut by $B$ are the subject of the companion articles *Spectrally Regular Elements in the Biquaternion Algebra* ($B\neq0$) and *Spectrally Degenerate Elements in the Biquaternion Algebra* ($B=0$). The algebra and its conventions are *The Plain Bilinear Product*; the subspaces are *The Hermitian Subspace and the Anti-Hermitian Subspace*, *The Centre Subspace and the Vector Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
+This article introduces $B$, its coordinate and vector forms, its zero set and a parametrisation of that set, its restriction to the remarkable subspaces, and its reading in the Pauli representations. The two spectral classes cut by $B$ are the subject of the companion articles *Radial Elements in the Biquaternion Algebra* ($B\neq0$) and *Non-Radial Elements in the Biquaternion Algebra* ($B=0$). The algebra and its conventions are *The Plain Bilinear Product*; the subspaces are *The Hermitian Subspace and the Anti-Hermitian Subspace*, *The Centre Subspace and the Vector Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the unit, $\vec e_k^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclically. An element is
 
@@ -248,8 +248,8 @@ equivalently $\vec Q^2=-B^2e_t$. It depends only on the vector part, is homogene
 
 ## Further Reading
 
-- [Spectrally Regular Elements in the Biquaternion Algebra](spectrally-regular-elements-in-the-biquaternion-algebra.html), for the case $B\neq0$.
-- [Spectrally Degenerate Elements in the Biquaternion Algebra](spectrally-degenerate-elements-in-the-biquaternion-algebra.html), for the case $B=0$.
+- [Radial Elements in the Biquaternion Algebra](radial-elements-in-the-biquaternion-algebra.html), for the case $B\neq0$.
+- [Non-Radial Elements in the Biquaternion Algebra](non-radial-elements-in-the-biquaternion-algebra.html), for the case $B=0$.
 - [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html), for the two real forms on which $B$ is purely imaginary and real.
 - [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), for the scalar--vector decomposition.
 - [The Quaternion Subspace and the Anti-Quaternion Subspace](the-quaternion-subspace-and-the-anti-quaternion-subspace.html), for the other pair of remarkable subspaces.

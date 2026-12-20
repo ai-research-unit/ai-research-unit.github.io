@@ -8,7 +8,7 @@ $$
 $$
 is the complement of the null cone. It is open, dense, of full measure, and it falls into exactly two connected components, the timelike one and the spacelike one, of real dimension four. Each component carries the hyperbolic reading of its own sign, the level sets $P=\pm1$ are the two hyperboloids, and the trivial radial retraction carries the stratum onto the two of them.
 
-The article proves the two-component statement from the convexity of the two kinds of cone, gives the hyperbolic reading and the action of the isometry group, and compares the stratum with the N-regular stratum, which is the complement of a point. The partition itself is stated in [The P-Norm Partition of the Quaternion Algebra](the-p-norm-partition-of-the-quaternion-algebra.html); the cone that is its complement is [The P-degenerate stratum of the Quaternion Algebra](the-p-degenerate-stratum-of-the-quaternion-algebra.html).
+The article proves the two-component statement from the convexity of the two kinds of cone, gives the hyperbolic reading and the action of the isometry group, and compares the stratum with the Invertible stratum, which is the complement of a point. The partition itself is stated in [The P-Norm Partition of the Quaternion Algebra](the-p-norm-partition-of-the-quaternion-algebra.html); the cone that is its complement is [The P-degenerate stratum of the Quaternion Algebra](the-p-degenerate-stratum-of-the-quaternion-algebra.html).
 
 ## The Two Components
 
@@ -97,7 +97,7 @@ $$
 
 *Proof.* The proposition and the identification of the inner automorphism group with $SO(3)$, which is [Quaternion Automorphisms and Derivations](quaternion-automorphisms-and-derivations.html). **The versors act on the stratum by rotations around the scalar axis and by nothing else; the boosts are not inner, and this is the whole content of the Cartan decomposition of the group of the form.**
 
-## The Comparison with the N-regular stratum
+## The Comparison with the Invertible stratum
 
 | | $\{P\neq0\}$ | $\{N\neq0\}$ |
 |---|---|---|
@@ -109,7 +109,7 @@ $$
 | level set | two hyperboloids | one sphere |
 | group | $O(1,3)$ | $O(4)$ |
 
-**Remark (the comparison).** The N-regular stratum is the complement of a point: it is connected, its retraction is the normalisation onto the unit sphere $S^3$, and its isometry group is the compact $O(4)$. The P-regular stratum is the complement of a cone: it has two components, its retraction is the normalisation onto two hyperboloids, and its isometry group is the non-compact $O(1,3)$. **The passage from the definite to the indefinite cut is the passage from one sphere to two hyperboloids, from a connected stratum to a disconnected one, and from a compact group to a non-compact one; the algebra is the same and the geometry is not.**
+**Remark (the comparison).** The Invertible stratum is the complement of a point: it is connected, its retraction is the normalisation onto the unit sphere $S^3$, and its isometry group is the compact $O(4)$. The P-regular stratum is the complement of a cone: it has two components, its retraction is the normalisation onto two hyperboloids, and its isometry group is the non-compact $O(1,3)$. **The passage from the definite to the indefinite cut is the passage from one sphere to two hyperboloids, from a connected stratum to a disconnected one, and from a compact group to a non-compact one; the algebra is the same and the geometry is not.**
 
 **Remark (the measure).** The cone is the zero set of a non-zero quadratic form, of Lebesgue measure zero, so the stratum is of full measure: a random element of the algebra lies in the stratum with probability one, and the classification of its sign is decided by the sign of $q_t$ against $\lvert\vec q\rvert$ alone. The null set, the object the following article is about, is large in dimension and null in measure, and this is the reason it is read by topology and not by counting.
 
@@ -123,7 +123,7 @@ Each component carries the hyperbolic reading of its sign: the positive sheet of
 
 The isometry group is $O(1,3)$, transitive on each sheet with stabiliser $O(3)$ on the positive one; the stratum is contained in the group of invertibles with $N\geq\lvert P\rvert>0$; the real axis minus the origin is entirely timelike and the non-real stratum meets both components.
 
-The N-regular stratum is the complement of a point, connected, contractible, with the compact group $O(4)$; the comparison isolates the difference between a definite cut and an indefinite one.
+The Invertible stratum is the complement of a point, connected, contractible, with the compact group $O(4)$; the comparison isolates the difference between a definite cut and an indefinite one.
 
 The inner automorphisms, that is the rotations of the vector subspace, act on the stratum; the boosts do not, and the two together are the Cartan decomposition of the isometry group.
 

@@ -30,7 +30,7 @@ which differs from the material operator by one sign, the sign that makes the sl
 | the continuous harmonic analysis and the decomposition by carriers | [Biquaternion Continuous Harmonic Analysis](../articles_maths/biquaternion-continuous-harmonic-analysis.html) |
 | the quadratic map and its Julia sets | [The Biquaternion Quadratic Map and Its Julia Sets](../articles_maths/the-biquaternion-quadratic-map-and-its-julia-sets.html) |
 | the symplectic form and the Poisson bracket | [Symplectic Forms and Poisson Brackets](../articles_maths/symplectic-forms-and-poisson-brackets.html) |
-| the norm and its cone | [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) |
+| the norm and its cone | [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) |
 
 ## The Derivative and the Field Equation
 

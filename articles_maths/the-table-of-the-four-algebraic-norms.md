@@ -44,7 +44,7 @@ The empty cell is the proposition above. The multiplicative norm is complex-valu
 
 ## Regular and Degenerate Biquaternions
 
-**Definition (the qualified regular and the qualified degenerate).** A biquaternion is **regular for a letter** when the value of that letter is non-zero, and **degenerate for a letter** when the value is zero. An **$\natural$-regular biquaternion** has $\langle\tilde Q\rangle_{\natural}\neq0$, a **$P$-regular** one has $P(\tilde Q)\neq0$, and the $H$ and $\mathrm{Kr}$ cases read the same way.
+**Definition (the qualified regular and the qualified degenerate).** A biquaternion is **regular for a letter** when the value of that letter is non-zero, and **degenerate for a letter** when the value is zero. An **invertible biquaternion** has $\langle\tilde Q\rangle_{\natural}\neq0$, a **$P$-regular** one has $P(\tilde Q)\neq0$, and the $H$ and $\mathrm{Kr}$ cases read the same way.
 
 The four conditions are polynomial equations on the eight real coordinates, homogeneous of degree two: two real equations for the complex-valued $P$ and $N$, one for the real-valued $H$ and $\mathrm{Kr}$, and each defines a cone with apex the origin. Written out,
 
@@ -57,7 +57,7 @@ H(\tilde Q)=\lvert Q_t\rvert^{2}+\lvert Q_x\rvert^{2}+\lvert Q_y\rvert^{2}+\lver
 \mathrm{Kr}(\tilde Q)=\lvert Q_t\rvert^{2}-\lvert Q_x\rvert^{2}-\lvert Q_y\rvert^{2}-\lvert Q_z\rvert^{2}=0.
 $$
 
-**The four degenerate sets.** The $P$-degenerate set is the complex cone $\{P=0\}$, of real dimension $6$. The $\natural$-degenerate set is the zero-divisor cone $\mathcal N$, of real dimension $6$. The $\mathrm{Kr}$-degenerate set is the real cone $\mathcal K$, of real dimension $7$. The $H$-degenerate set is the origin alone: $H$ is a sum of four non-negative terms, so it vanishes only where every coefficient vanishes.
+**The four degenerate sets.** The $P$-degenerate set is the complex cone $\{P=0\}$, of real dimension $6$. The non-invertible set is the zero-divisor cone $\mathcal N$, of real dimension $6$. The $\mathrm{Kr}$-degenerate set is the real cone $\mathcal K$, of real dimension $7$. The $H$-degenerate set is the origin alone: $H$ is a sum of four non-negative terms, so it vanishes only where every coefficient vanishes.
 
 | Letter | degenerate set | $\dim_{\mathbb R}$ | Contains a unit | Equals the non-invertibles |
 |---|---|---|---|---|
@@ -66,19 +66,19 @@ $$
 | $H$ | $\{0\}$ | $0$ | no | no |
 | $\mathrm{Kr}$ | $\mathcal K$, the real cone $\{\mathrm{Kr}=0\}$ | $7$ | yes | no |
 
-**Proposition (only the $\natural$-degenerate set is the non-invertible set).** The $\natural$-degenerate biquaternions are the origin and the zero divisors, $\{N=0\}=\{0\}\cup\mathcal Z$, and they alone are the non-invertibles. The $P$-degenerate set and the $\mathrm{Kr}$-degenerate set contain units, and the $H$-degenerate set contains the origin alone; none of the three is the non-invertible set.
+**Proposition (only the non-invertible set is the non-invertible set).** The non-invertible biquaternions are the origin and the zero divisors, $\{N=0\}=\{0\}\cup\mathcal Z$, and they alone are the non-invertibles. The $P$-degenerate set and the $\mathrm{Kr}$-degenerate set contain units, and the $H$-degenerate set contains the origin alone; none of the three is the non-invertible set.
 
 *Proof.* The identity $\langle\tilde Q\rangle_{\natural}=\det\mathsf M_2(\tilde Q)$ identifies $\{N=0\}$ with the singular matrices of $M_2(\mathbb{C})$, which are the zero matrix and the zero divisors. The unit $e_t+\vec e_x$ has $P(e_t+\vec e_x)=\mathrm{Kr}(e_t+\vec e_x)=1-1=0$ and $N(e_t+\vec e_x)=1+1=2$, so the $P$ and $\mathrm{Kr}$ sets contain a unit. The $H$ case is the sum of four non-negative terms.
 
-**Remark (the four sets are distinct).** The unit $e_t+\vec e_x$ is $P$-degenerate and $\mathrm{Kr}$-degenerate, not $\natural$-degenerate; the zero divisor $e_t+i\vec e_x$ is $\natural$-degenerate and $\mathrm{Kr}$-degenerate, with $P(e_t+i\vec e_x)=1-i^{2}=2$; the zero divisor $\vec e_x+i\vec e_y$ is $P$-degenerate and $\natural$-degenerate, with $\mathrm{Kr}(\vec e_x+i\vec e_y)=-(1+1)=-2$; and $\sqrt2 e_t+\vec e_x+i\vec e_y$ is $\mathrm{Kr}$-degenerate, with $P=N=2$. The $H$-degenerate set is the origin alone. The four sets are therefore pairwise distinct.
+**Remark (the four sets are distinct).** The unit $e_t+\vec e_x$ is $P$-degenerate and $\mathrm{Kr}$-degenerate, not non-invertible; the zero divisor $e_t+i\vec e_x$ is non-invertible and $\mathrm{Kr}$-degenerate, with $P(e_t+i\vec e_x)=1-i^{2}=2$; the zero divisor $\vec e_x+i\vec e_y$ is $P$-degenerate and non-invertible, with $\mathrm{Kr}(\vec e_x+i\vec e_y)=-(1+1)=-2$; and $\sqrt2 e_t+\vec e_x+i\vec e_y$ is $\mathrm{Kr}$-degenerate, with $P=N=2$. The $H$-degenerate set is the origin alone. The four sets are therefore pairwise distinct.
 
 **Remark (the zero element).** The origin is degenerate for all four letters, and it is neither an invertible element nor a zero divisor. A degenerate biquaternion is therefore not the same object as a zero divisor for any letter; the $N$ case is the closest, its set being the origin together with the zero divisors.
 
-**Remark (the existing names).** $\natural$-regular and $\natural$-degenerate are the qualified pair of *N-Regularity and N-Degeneracy in the Biquaternion Algebra* read at $N$, the two halves of its partition of $\mathbb{B}$ into the group of invertibles and the null cone. $\mathrm{Kr}$-regular and $\mathrm{Kr}$-degenerate are the **Krein-regular** and **Krein-degenerate** of *Kr-Regularity and Degeneracy in the Biquaternion Algebra*, whose halves are *The Kr-Regular Stratum* and *The Kr-Degenerate Stratum*. The $P$ and $H$ qualifiers are the same construction on the other two letters, named here to close the four; neither decides invertibility.
+**Remark (the existing names).** invertible and non-invertible are the qualified pair of *Invertibility and Non-Invertibility in the Biquaternion Algebra* read at $N$, the two halves of its partition of $\mathbb{B}$ into the group of invertibles and the null cone. $\mathrm{Kr}$-regular and $\mathrm{Kr}$-degenerate are the **Krein-regular** and **Krein-degenerate** of *Kr-Regularity and Degeneracy in the Biquaternion Algebra*, whose halves are *The Kr-Regular Stratum* and *The Kr-Degenerate Stratum*. The $P$ and $H$ qualifiers are the same construction on the other two letters, named here to close the four; neither decides invertibility.
 
-**Remark (the unqualified words).** **Regular** without a letter is **spectrally regular**, $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}\neq0$, of *The Spectrum of a Biquaternion*, and **degenerate** without a letter is **spectrally degenerate**, $B^{2}=0$. The letter is therefore never omitted when the four algebraic norms are meant.
+**Remark (the unqualified words).** **Regular** without a letter is **Radial**, $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}\neq0$, of *The Spectrum of a Biquaternion*, and **degenerate** without a letter is **Non-Radial**, $B^{2}=0$. The letter is therefore never omitted when the four algebraic norms are meant.
 
-**The four regular sets.** The $P$-regular set is the complement of the complex cone, open and dense of real dimension $8$; it is not a group, since $(e_t+i\vec e_x)(e_t-i\vec e_x)=0$ with both factors $P$-regular of value $2$. The $\natural$-regular set is the group of invertibles $\mathbb{B}^{\times}$, open and dense and a group. The $H$-regular set is $\mathbb{B}\setminus\{0\}$, open and dense, and not a group, since it contains the zero divisors. The $\mathrm{Kr}$-regular set is the complement of $\mathcal K$, open and dense with exactly two connected components, the positive and the negative regions, and it is not a group; it is the regular set of *The Kr-Regular Stratum*.
+**The four regular sets.** The $P$-regular set is the complement of the complex cone, open and dense of real dimension $8$; it is not a group, since $(e_t+i\vec e_x)(e_t-i\vec e_x)=0$ with both factors $P$-regular of value $2$. The invertible set is the group of invertibles $\mathbb{B}^{\times}$, open and dense and a group. The $H$-regular set is $\mathbb{B}\setminus\{0\}$, open and dense, and not a group, since it contains the zero divisors. The $\mathrm{Kr}$-regular set is the complement of $\mathcal K$, open and dense with exactly two connected components, the positive and the negative regions, and it is not a group; it is the regular set of *The Kr-Regular Stratum*.
 
 ## The Four Collapse to Two on Real Elements
 
@@ -130,5 +130,5 @@ The four algebraic norms of the biquaternion algebra are tabulated by name, lett
 - [The Algebraic Norm of the Quaternionic Sesquilinear Product](the-algebraic-norm-of-the-quaternionic-sesquilinear-product.html), for the Krein norm, its cone and its hyperbolic levels.
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the four forms whose diagonals are these norms.
 - [Norm and Unitary Conventions](norm-and-unitary-conventions.html), for the letters and the layer tables.
-- [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the invertibles and the zero-divisor cone.
+- [Invertibility and Non-Invertibility in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the invertibles and the zero-divisor cone.
 - [Kr-Regularity and Degeneracy in the Biquaternion Algebra](kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html), for the Krein-regular and Krein-degenerate strata.

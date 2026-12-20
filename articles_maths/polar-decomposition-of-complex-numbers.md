@@ -77,7 +77,7 @@ $$
 Q=\exp(\ln \varrho)\exp(i\theta)=\exp(Q_{\log}).
 $$
 
-The amalgamation uses the group law and the fact that $\ln \varrho$ is real and central in $\mathbb{C}$. It is not a property of a general algebra: in a noncommutative algebra the two exponents need not commute, and the product need not be a single exponential. The polar word of *The Complete Polar Decomposition of an N-Regular Biquaternion* is the counterexample.
+The amalgamation uses the group law and the fact that $\ln \varrho$ is real and central in $\mathbb{C}$. It is not a property of a general algebra: in a noncommutative algebra the two exponents need not commute, and the product need not be a single exponential. The polar word of *The Complete Polar Decomposition of an Invertible Biquaternion* is the counterexample.
 
 The word **polar** names the two factors, not two independent exponentials. The single exponent $Q_{\log}=\ln \varrho+i\theta$ carries both the scale and the angle.
 

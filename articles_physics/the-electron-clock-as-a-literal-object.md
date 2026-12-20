@@ -95,7 +95,7 @@ S=\digamma_{\mathrm{ztr}}\wedge\tilde P_\Phi ,
 \lvert S\rvert=\digamma_{\mathrm{ztr}}\,\nu_{m_e}=\frac{1}{4\pi}=\frac{\hbar}{2}.
 $$
 
-The magnitude is not imposed; it is the product of the two numbers of the path, and it comes out at $\hbar/2$ because the path was chosen to make it come out there. That circularity is admitted: the radius is fixed by requiring that the circulation carry $\hbar/2$ at the unit speed, and then the circulation is found to carry $\hbar/2$. What the circle buys is that one number does the work of three.
+The magnitude is not imposed; it is the product of the two numbers of the path, and it comes out at $\hbar/2$ because the path was chosen to make it come out there. That Non-Radiality is admitted: the radius is fixed by requiring that the circulation carry $\hbar/2$ at the unit speed, and then the circulation is found to carry $\hbar/2$. What the circle buys is that one number does the work of three.
 
 **It is the corpus's spin observable, with the normalisation explained.** *The Electron in Biquaternionic Form* writes $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$ and says of the $\frac{1}{4\pi}$: "The factor $\frac{1}{4\pi}$ is a normalisation, not a prediction: the algebra fixes that spin is two-valued and that its observables close under $SU(2)$, but it does not fix the unit in which spin is measured." Under the clock reading the unit is fixed: it is $\digamma_{\mathrm{ztr}}\nu_{m_e}$, a length times a momentum, and $\frac{1}{4\pi}$ is $\hbar/2$ written in $h=1$ units.
 

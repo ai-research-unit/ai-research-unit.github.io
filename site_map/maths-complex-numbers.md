@@ -44,11 +44,11 @@
 
 #### Spectral Algebra with the Modulus
 
-<a href="../articles_maths/spectral-regularity-and-degeneracy-in-the-complex-algebra.html">Spectral Regularity and Degeneracy in the Complex Algebra</a>
+<a href="../articles_maths/radial-and-non-radial-splits-in-the-complex-algebra.html">Radial and Non-Radial Splits in the Complex Algebra</a>
 
 <a href="../articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-complex-number.html">Eigenvalue Decomposition and Eigenbasis of a Complex Number</a>
 
-<a href="../articles_maths/relations-between-the-modulus-and-spectral-regularity-and-degeneracy.html">Relations between the Modulus and Spectral Regularity and Degeneracy</a>
+<a href="../articles_maths/relations-between-the-modulus-and-the-invertible-and-radial-strata.html">Relations between the Modulus and the Invertible and Radial Strata</a>
 
 <a href="../articles_maths/the-three-strata-of-the-complex-algebra.html">The three strata of the Complex Algebra</a>
 

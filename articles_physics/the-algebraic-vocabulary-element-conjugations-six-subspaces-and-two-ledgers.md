@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
 This entry reads the first section of the mathematical category: the algebra, the element, the four conjugations, the six subspaces, the square, the cone and the roots. Seven mathematics articles establish those objects. This entry states what they establish, once, and then gives the physical readings.
@@ -20,7 +22,7 @@ The single idea is that one element carries two ledgers. The eight real coordina
 | the two conjugations, the Klein four-group, the three splittings, the orbits, the sign-twisted adjoint | [The Four Conjugations](../articles_maths/the-four-conjugations.html) |
 | the six remarkable subspaces, the four coordinate blocks, the three decompositions, and why there are exactly three | [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
 | the square, its two parts, the central square, the square-zero elements, the isotropic cone | [The Square of an Element in the Biquaternion Algebra](../articles_maths/the-square-of-an-element-in-the-biquaternion-algebra.html) |
-| the two annihilators, the zero divisors, the invertibles and the criterion that separates them | [N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)](../articles_maths/n-degenerate-elements-in-the-biquaternion-algebra-the-non-invertibles-zero-divisors.html) |
+| the two annihilators, the zero divisors, the invertibles and the criterion that separates them | [Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/non-invertible-elements-in-the-biquaternion-algebra-zero-divisors.html) |
 | the reduction of the root problem, the classification of roots, the three central values | [The Square Roots of a General Element in the Biquaternion Algebra](../articles_maths/the-square-roots-of-a-general-element-in-the-biquaternion-algebra.html) |
 
 The algebra comes first, then the element that inhabits it, then the maps that cut it, then the pieces the maps produce, then the two operations that are read: the square and the root.
@@ -411,7 +413,7 @@ In the mathematics corpus. The seven articles of the source table, and [The Spec
 
 In this category. The entries that take up what this one states in brief are [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html) and [The Pauli Pair and the Gamma Frame: Which Statements Survive Conjugation](the-pauli-pair-and-the-gamma-frame-which-statements-survive-conjugation.html) for the two displays, [Idempotents, Ideals and Observables](idempotents-ideals-and-observables.html) for the idempotents and the Peirce corners, [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html) for the eigenvalue pair and the two predicates, [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html) for the norm. In Relativity, [Four-Vectors and the Interval](four-vectors-and-the-interval.html) reads the real slice and its metric; in Quantum Physics, [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) reads the Hermitian slice and the weight.
 
-The sources of this entry. The two predicates and the modes, [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html); the square-zero element and the cone, [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html); the partition of the invertibility cut, [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html).
+The sources of this entry. The two predicates and the modes, [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html); the square-zero element and the cone, [The Non-Invertible Non-Radial Stratum: Nilpotent Elements](the-non-invertible-non-radial-stratum-nilpotent-elements.html); the partition of the invertibility cut, [Relations between the N Norm and the Invertible and Radial Strata: The Partition and the Four Regimes](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html).
 
 The conventions. [Conventions in the Biquaternion Universe](algebra-and-element-conventions.html) records which of the physical names are forced by the algebra and which are chosen.
 

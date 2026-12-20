@@ -129,7 +129,7 @@ $$
 
 **Corollary.** $\operatorname{tr}\mathsf M_2(\tilde Q)=2Q_t$ and $\det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$.
 
-**The determinant is the algebraic norm $N$.** Multiplicativity of the determinant is multiplicativity of $N$, and the zero divisors of $\mathbb{B}$ are the singular matrices. This is what the dimension adds: at $n=2$ the determinant is a quadratic form with a genuine cone of real dimension $6$, while at $n\ge3$ the singular set is a hypersurface. The cone is *N-Regularity and N-Degeneracy in the Biquaternion Algebra*.
+**The determinant is the algebraic norm $N$.** Multiplicativity of the determinant is multiplicativity of $N$, and the zero divisors of $\mathbb{B}$ are the singular matrices. This is what the dimension adds: at $n=2$ the determinant is a quadratic form with a genuine cone of real dimension $6$, while at $n\ge3$ the singular set is a hypersurface. The cone is *Invertibility and Non-Invertibility in the Biquaternion Algebra*.
 
 **Corollary (the four corners).** A complete family of two idempotents of $\mathbb{B}$ maps to a pair of complementary rank-one projections $P_{+}$ and $P_{-}=I-P_{+}$, and the Peirce lines $\mathbb{B}_{st}$ map onto the matrix corners $A_{kl}=P_kM_2(\mathbb{C})P_l$, each one-dimensional. The companion nilpotents $\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-}$ of *The Companion Nilpotents of the Biquaternion Algebra* map onto $E_{12},E_{21}$, and a Peirce basis onto the four matrix units.
 

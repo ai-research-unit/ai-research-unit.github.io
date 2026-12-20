@@ -28,11 +28,11 @@ $$
 
 **What this article separates.** Two constructions carry the name *Peirce decomposition*: the decomposition at an arbitrary complete family, which always exists and always decomposes the algebra, and the decomposition at the element's own root, which diagonalises the element and exists exactly when $B^{2}\neq0$. For an element of the vector part the second is the first at the axis $-\vec n$. At any other axis the first exists and the second does not, and the difference is a nonzero commutator, §*The Own Pair against a Declared Pair*.
 
-**Conventions.** As in *The Eigenbasis of a Spectrally Regular Biquaternion*: $\tilde Q=Q_te_t+\vec Q$ with $\vec Q^{2}=-B^{2}e_t$ and $B$ a fixed complex square root of $B^{2}$; the root is $\vec{Ζ}=-i\vec Q/B$; the eigenvalues are $\lambda_{\pm}=Q_t\pm iB$; the idempotents are $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$. On the vector part $Q_t=0$ and $B^{2}=\lvert\vec v\rvert^{2}$, and $B$ is taken to be the non-negative real root unless stated. An axis is a real unit pure element $\vec u_{\mathrm r}$, and $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ complete it to an oriented triple, $\vec u_{\mathrm r}\times\vec u_{\mathrm r2}=\vec u_{\mathrm r3}$ and $\vec u_{\mathrm r2}\times\vec u_{\mathrm r3}=\vec u_{\mathrm r}$; a frame is a choice of such a triple and carries no physics.
+**Conventions.** As in *The Eigenbasis of a Radial Biquaternion*: $\tilde Q=Q_te_t+\vec Q$ with $\vec Q^{2}=-B^{2}e_t$ and $B$ a fixed complex square root of $B^{2}$; the root is $\vec{Ζ}=-i\vec Q/B$; the eigenvalues are $\lambda_{\pm}=Q_t\pm iB$; the idempotents are $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$. On the vector part $Q_t=0$ and $B^{2}=\lvert\vec v\rvert^{2}$, and $B$ is taken to be the non-negative real root unless stated. An axis is a real unit pure element $\vec u_{\mathrm r}$, and $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ complete it to an oriented triple, $\vec u_{\mathrm r}\times\vec u_{\mathrm r2}=\vec u_{\mathrm r3}$ and $\vec u_{\mathrm r2}\times\vec u_{\mathrm r3}=\vec u_{\mathrm r}$; a frame is a choice of such a triple and carries no physics.
 
 ## The Direction of the Element
 
-**Proposition (a nonzero vector is regular, with an imaginary pair).** For $\vec v\in\mathfrak{k}$, $\vec v\neq0$: $Q_t=0$, $B^{2}=\lvert\vec v\rvert^{2}>0$, and the two eigenvalues are $\pm i\lvert\vec v\rvert$. They are distinct, so $\vec v$ is spectrally regular.
+**Proposition (a nonzero vector is regular, with an imaginary pair).** For $\vec v\in\mathfrak{k}$, $\vec v\neq0$: $Q_t=0$, $B^{2}=\lvert\vec v\rvert^{2}>0$, and the two eigenvalues are $\pm i\lvert\vec v\rvert$. They are distinct, so $\vec v$ is Radial.
 
 *Proof.* The quadratic relation $X^{2}-2Q_tX+N(X)e_t=0$ gives $\lambda_{\pm}=Q_t\pm iB$, and on the carrier $B^{2}=\lvert\vec v\rvert^{2}$ is a positive real number. ∎
 
@@ -121,7 +121,7 @@ $$
 
 the rotor of the half-turn about $\vec n$. Its adjoint action fixes $\vec n$ and reverses the transverse plane. So the polar factor of an element of the vector part is a rotor, and the rotation it performs is determined by the element's own direction: **the polar decomposition of a vector reads the vector as a length times the versor of the half-turn about itself.**
 
-**The contrast with the spin-half carrier element.** The element $\lambda\tilde\Pi_{\mathrm{id},+}$ of the plane is singular: $\tilde\Pi_{\mathrm{id},+}^{*}\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+}$, so its modulus is $\lvert\lambda\rvert\tilde\Pi_{\mathrm{id},+}$, a projection, and its polar factor is a partial isometry (*The Polar Decomposition of an $N$-Degenerate Biquaternion*). A nonzero element of $\mathfrak{k}$ is the opposite extreme: invertible, with a full polar factor and a modulus that is a positive scalar. **Spin $\tfrac12$ pays an axis and a partial isometry; spin $1$ pays neither.**
+**The contrast with the spin-half carrier element.** The element $\lambda\tilde\Pi_{\mathrm{id},+}$ of the plane is singular: $\tilde\Pi_{\mathrm{id},+}^{*}\tilde\Pi_{\mathrm{id},+}=\tilde\Pi_{\mathrm{id},+}$, so its modulus is $\lvert\lambda\rvert\tilde\Pi_{\mathrm{id},+}$, a projection, and its polar factor is a partial isometry (*The Polar Decomposition of a Non-Invertible Biquaternion*). A nonzero element of $\mathfrak{k}$ is the opposite extreme: invertible, with a full polar factor and a modulus that is a positive scalar. **Spin $\tfrac12$ pays an axis and a partial isometry; spin $1$ pays neither.**
 
 ## The Two Peirce Decompositions
 
@@ -129,7 +129,7 @@ the rotor of the half-turn about $\vec n$. Its adjoint action fixes $\vec n$ and
 
 | | (A) at a complete family | (B) at the element's own root |
 |---|---|---|
-| exists when | always, at every axis | the element is spectrally regular, $B^{2}\neq0$ |
+| exists when | always, at every axis | the element is Radial, $B^{2}\neq0$ |
 | the family | arbitrary, declared | the two eigenprojectors |
 | what it decomposes | the algebra | the algebra, and it diagonalises $L_{\vec v}$ |
 | the table of the element | frame-dependent, not diagonal | diagonal, $\lambda_{\pm}$ |
@@ -137,7 +137,7 @@ the rotor of the half-turn about $\vec n$. Its adjoint action fixes $\vec n$ and
 
 **For an element of the vector part both exist**, and (B) is (A) at $-\vec n$. This is the sharpest form of the statement that the spin-one carrier is regular: the own pair exists for every nonzero element, and the only thing that fails at the origin is the direction itself.
 
-**What (A) buys when (B) is unavailable.** On the complexified carrier the null cone $B^{2}=0$ is nonempty (*The Peirce Coordinates of the Vector Part*, §*The Null Cone*). There (B) does not exist and is replaced by the Jordan basis $J_{2}(0)$ of *The Jordan Basis of a Spectrally Degenerate Biquaternion*, while (A) still exists at every axis. **A Peirce table survives the degeneration of the element; a Peirce basis that diagonalises it does not.**
+**What (A) buys when (B) is unavailable.** On the complexified carrier the null cone $B^{2}=0$ is nonempty (*The Peirce Coordinates of the Vector Part*, §*The Null Cone*). There (B) does not exist and is replaced by the Jordan basis $J_{2}(0)$ of *The Jordan Basis of a Non-Radial Biquaternion*, while (A) still exists at every axis. **A Peirce table survives the degeneration of the element; a Peirce basis that diagonalises it does not.**
 
 ## Worked Examples
 
@@ -162,7 +162,7 @@ Read instead at the declaration $\vec u_{\mathrm r}'=\vec n$, the table is $(-3i
 
 **Example 3, a generic vector.** $\vec v=\vec u_{\mathrm r}+2\vec u_{\mathrm r2}-3\vec u_{\mathrm r3}$. At the declared axis the table is $(-i,2+3i,-2+3i,i)$; at the declaration $\vec u_{\mathrm r}'=\vec n$ it is $(-i\sqrt{14},0,0,i\sqrt{14})$, since $\lvert\vec v\rvert=\sqrt{14}$. The two tables are one element in two frames, and only the second is the eigenbasis. The direction $\vec n$ is not one of the three axes of the declared frame: it is a combination of them, and nothing singles it out before the element is given.
 
-**Example 4, a null complex direction.** $\vec w=i\vec u_{\mathrm r}+\vec u_{\mathrm r2}$: $B^{2}=0$, so no own pair exists and the construction (B) fails, while the table $(1,1,-1,-1)$ at the declared axis is perfectly well defined. The Jordan form of $L_{\vec w}$ is the two-block nilpotent described in *The Jordan Basis of a Spectrally Degenerate Biquaternion*.
+**Example 4, a null complex direction.** $\vec w=i\vec u_{\mathrm r}+\vec u_{\mathrm r2}$: $B^{2}=0$, so no own pair exists and the construction (B) fails, while the table $(1,1,-1,-1)$ at the declared axis is perfectly well defined. The Jordan form of $L_{\vec w}$ is the two-block nilpotent described in *The Jordan Basis of a Non-Radial Biquaternion*.
 
 ## Summary
 
@@ -196,12 +196,12 @@ The analogue for an element of the vector part of the declared axis $\vec u_{\ma
 
 ## Further Reading
 
-- [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), for the root, the pair, the two normalisations and the branch
+- [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the root, the pair, the two normalisations and the branch
 - [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html), for the eigenvalues $Q_t\pm iB$ and the quadratic relation
 - [The Peirce Coordinates of the Vector Part](the-peirce-coordinates-of-the-vector-part.html), for the table of a vector in a frame, the $1+2$ split and the null cone
 - [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html), for the weight reading of the same basis
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the decomposition at an arbitrary family
-- [The Jordan Basis of a Spectrally Degenerate Biquaternion](the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html), for what replaces the own pair on the null cone
-- [The Polar Decomposition of an $N$-Degenerate Biquaternion](the-polar-decomposition-of-an-n-degenerate-biquaternion.html), for the partial isometry of a singular element
-- [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the four-factor word and the rotor factor
-- [The Spin-One Anti-Hermitian Subspace and Spectral Regularity](the-spin-one-anti-hermitian-subspace-and-spectral-regularity.html), for the regularity of the carrier away from the origin
+- [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for what replaces the own pair on the null cone
+- [The Polar Decomposition of a Non-Invertible Biquaternion](the-polar-decomposition-of-a-non-invertible-biquaternion.html), for the partial isometry of a singular element
+- [The Complete Polar Decomposition of an Invertible Biquaternion](the-complete-polar-decomposition-of-an-invertible-biquaternion.html), for the four-factor word and the rotor factor
+- [The Spin-One Anti-Hermitian Subspace and the Radial Split](the-spin-one-anti-hermitian-subspace-and-the-radial-split.html), for the regularity of the carrier away from the origin

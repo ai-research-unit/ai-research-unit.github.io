@@ -4,7 +4,7 @@
 
 **The subject.** This article reads the complete polar decomposition against the six remarkable subspaces of the algebra.
 
-The four-factor word is the **complete polar decomposition** of *The Complete Polar Decomposition of an N-Regular Biquaternion*, the refinement of the two-factor pair of *The Polar Decomposition of a Biquaternion*, and it reads
+The four-factor word is the **complete polar decomposition** of *The Complete Polar Decomposition of an Invertible Biquaternion*, the refinement of the two-factor pair of *The Polar Decomposition of a Biquaternion*, and it reads
 
 $$
 \tilde{Q} = \varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r}
@@ -12,7 +12,7 @@ $$
 
 with the positive real scale $\varrho$, the central phase $e^{i\theta_{\mathrm{pha}}}$ of modulus one on the branch $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$, the Hermitian positive unit-norm boost $\tilde U_{\mathrm b}$ and the unit real quaternion rotor $\tilde u_{\mathrm r}$.
 
-The pair is defined on the whole algebra, with a Hermitian positive semidefinite factor and a partial isometry. On the elements of non-vanishing norm the partial isometry is $*$-unitary and splits into the phase and the rotor, which is the word above; on the null cone it does not split, and the pair is computed there in *The Polar Decomposition of an N-Degenerate Biquaternion*.
+The pair is defined on the whole algebra, with a Hermitian positive semidefinite factor and a partial isometry. On the elements of non-vanishing norm the partial isometry is $*$-unitary and splits into the phase and the rotor, which is the word above; on the null cone it does not split, and the pair is computed there in *The Polar Decomposition of a Non-Invertible Biquaternion*.
 
 The algebra carries six **remarkable subspaces**, defined in *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*: the centre $\mathbb{B}_{C}$, the vector subspace $\mathbb{B}_{V}$, the quaternion and anti-quaternion subspaces $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$, and the Hermitian and anti-Hermitian subspaces $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$.
 
@@ -24,7 +24,7 @@ Four conjugations are used. The quaternion conjugation is $\tilde{Q}^{\natural} 
 
 The norm is $\langle\tilde{Q},\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural} = \sum_\mu Q_\mu^{2} = \det\mathsf{M}_2(\tilde{Q})$, complex in general, and the domain of the complete polar decomposition is $\langle\tilde{Q},\tilde{Q}\rangle_{\natural}\neq0$.
 
-The symbols $\varrho$, $\omega$, $\theta_{\mathrm{pha}}$, $\tilde U_{\mathrm b}$, $\tilde u_{\mathrm r}$, $\varrho\,e^{i\theta_{\mathrm{pha}}} = \varrho\omega$, $\theta_{\mathrm{bst}}$, $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm b}$, $\vec u_{\mathrm r}$, $\mathcal{A}$ and $N$ are those of the companion article *The Complete Polar Decomposition of an N-Regular Biquaternion*. The subspaces $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, $\mathbb{B}_{V}$, $\mathbb{B}_{H}$, $\mathbb{B}_{iH}$, $\mathbb{B}_{C}$ are the remarkable subspaces of *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*, which also defines the four coordinate blocks $A_1$, $A_2$, $B_1$, $B_2$.
+The symbols $\varrho$, $\omega$, $\theta_{\mathrm{pha}}$, $\tilde U_{\mathrm b}$, $\tilde u_{\mathrm r}$, $\varrho\,e^{i\theta_{\mathrm{pha}}} = \varrho\omega$, $\theta_{\mathrm{bst}}$, $\theta_{\mathrm{rot}}$, $\vec u_{\mathrm b}$, $\vec u_{\mathrm r}$, $\mathcal{A}$ and $N$ are those of the companion article *The Complete Polar Decomposition of an Invertible Biquaternion*. The subspaces $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, $\mathbb{B}_{V}$, $\mathbb{B}_{H}$, $\mathbb{B}_{iH}$, $\mathbb{B}_{C}$ are the remarkable subspaces of *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*, which also defines the four coordinate blocks $A_1$, $A_2$, $B_1$, $B_2$.
 
 No physics is invoked; the physical interpretation is cited where it clarifies the algebra.
 
@@ -80,7 +80,7 @@ $$
 1+1+3+3 = 8 = \dim_{\mathbb{R}}\mathbb{B} ,
 $$
 
-and it is the same statement as the independence of the four factors in *The Complete Polar Decomposition of an N-Regular Biquaternion*.
+and it is the same statement as the independence of the four factors in *The Complete Polar Decomposition of an Invertible Biquaternion*.
 
 Because the four exponents lie in the four blocks and the four blocks add to the algebra, **the four exponents of a generic polar word are linearly independent**: they occupy one direction in each block, so they span a real four-dimensional subspace of $\mathbb{B}$, one dimension in each block, and the word is generated, block by block, by one scalar, one pseudoscalar, one Clifford vector and one bivector generator, in the grade notation of the next section.
 
@@ -318,7 +318,7 @@ The three subspaces on which the polar word fails only at the origin are exactly
 
 The behaviour of the word at the boundary completes the picture: along a path to the cone of $\mathbb{B}_{\Psi}$ the scale collapses and the word tends to the minimal idempotent $\tfrac{1}{2}(e_t+\vec{Ζ} i)$ with $\vec{Ζ}$ a unit real vector, Hermitian, of norm zero and idempotent. The boundary of the family of boosts is the family of minimal idempotents of the Hermitian subspace, and within $\mathbb{B}_{\Psi}$ the null cone is the cone over that family: every nonzero null element of the Hermitian half is a real multiple of a Hermitian minimal idempotent.
 
-The failure is of the four-factor word, not of the decomposition. On the cone the two-factor pair survives, with a Hermitian positive semidefinite factor and a partial isometry; the minimal idempotent above is its positive factor up to the scalar. The general statement is *The Polar Decomposition of a Biquaternion*, and the closed forms on the two sectors of the cone are *The Polar Decomposition of an N-Degenerate Biquaternion*.
+The failure is of the four-factor word, not of the decomposition. On the cone the two-factor pair survives, with a Hermitian positive semidefinite factor and a partial isometry; the minimal idempotent above is its positive factor up to the scalar. The general statement is *The Polar Decomposition of a Biquaternion*, and the closed forms on the two sectors of the cone are *The Polar Decomposition of a Non-Invertible Biquaternion*.
 
 ## The Action on the Two Halves
 
@@ -576,9 +576,9 @@ The two products of the series are the product of two boosts, which is a boost t
 
 ## Further Reading
 
-- [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the four factors, their closed forms, the count $1+1+3+3$, the order of the factors and the branch of the modulus.
+- [The Complete Polar Decomposition of an Invertible Biquaternion](the-complete-polar-decomposition-of-an-invertible-biquaternion.html), for the four factors, their closed forms, the count $1+1+3+3$, the order of the factors and the branch of the modulus.
 - [The Polar Decomposition of a Biquaternion](the-polar-decomposition-of-a-biquaternion.html), for the two-factor pair on the whole algebra, its uniqueness, its continuity and its behaviour at the null cone and at the origin.
-- [The Polar Decomposition of an N-Degenerate Biquaternion](the-polar-decomposition-of-an-n-degenerate-biquaternion.html), for the closed forms of the pair on the two sectors of the cone.
+- [The Polar Decomposition of a Non-Invertible Biquaternion](the-polar-decomposition-of-a-non-invertible-biquaternion.html), for the closed forms of the pair on the two sectors of the cone.
 - *The Polar Decomposition in Subspaces*, for the same restriction read stratum by stratum in the companion series: the norm of each subspace, the criteria for a trivial boost and a trivial rotor, and the worked examples of every sector. Its boost has rapidity $\theta_{\mathrm{bst}}$ and the sign $-i$, where the maths series has rapidity $\tfrac{\theta_{\mathrm{bst}}}{2}$ and the sign $+i$ in the same closed form, so for the same element the parameter of the maths series is twice the one used there; the sign of the imaginary unit is the orientation of the axis and carries nothing more.
 - *The Cartan Hermitian Pairing of the Polar Decomposition of Biquaternions*, for the Hermitian positive and $*$-unitary factors, and for the split of the exponents into $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ that the incidence of this article reproduces.
 - *The Hamilton Root Pairing of the Polar Decomposition of Biquaternions* and *The Quaternion Pairing of the Polar Decomposition of Biquaternions*, for the two partial pairings of the same four factors and their domains, which are the two regroupings the incidence of this article does not see.
@@ -586,6 +586,6 @@ The two products of the series are the product of two boosts, which is a boost t
 - [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), for the four coordinate blocks, the intersections, the lattice of the fixed spaces and the action of the conjugations on the subspaces.
 - [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), [The Quaternion Subspace and the Anti-Quaternion Subspace](the-quaternion-subspace-and-the-anti-quaternion-subspace.html) and [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html), for the three decompositions the conjugations cut out.
 - [The Biquaternion Algebra](the-plain-bilinear-product.html), for the algebra, the four conjugations and the norm.
-- [Two-Sided Operators on the N-regular stratum](two-sided-operators-on-the-n-regular-stratum.html), for the two-sided operator as an operator, its kernel $U(1)$, its image $CO^{+}(1,3)$ and the factor-by-factor word.
+- [Two-Sided Operators on the Invertible stratum](two-sided-operators-on-the-invertible-stratum.html), for the two-sided operator as an operator, its kernel $U(1)$, its image $CO^{+}(1,3)$ and the factor-by-factor word.
 - [Biquaternion Rotations and Lorentz Transformations](biquaternion-rotations-and-lorentz-transformations.html), for the Lorentz group, its double cover and the reflections.
 - [Conventions in Mathematics](algebra-and-element-conventions.html), for the symbols, the root convention and the $*$-unitary convention.

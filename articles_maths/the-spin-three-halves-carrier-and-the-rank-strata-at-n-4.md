@@ -6,7 +6,7 @@
 
 **The order of the article.** The first section fixes the rank of an operator. The second describes the five strata and their dimensions. The third treats the pure stratum and the Segre cone. The fourth locates the strata of the ideals and of the carriers. The fifth draws the boundary.
 
-**It assumes** *The Fierz–Kofink Identities and the Classification of the Operators at $n=4$* and *The Left Ideals and the Image of a Left Multiplication at $n=4$*. The row at order two is *The Spin-Half Biquaternion Space and the strata of N and Spectral Regularity*.
+**It assumes** *The Fierz–Kofink Identities and the Classification of the Operators at $n=4$* and *The Left Ideals and the Image of a Left Multiplication at $n=4$*. The row at order two is *The Spin-Half Biquaternion Space and the Invertible and Radial Strata*.
 
 **The result in one line.** The operator space has five rank strata, of ranks $0,1,2,3,4$, and the rank-one stratum is the Segre cone of the pair of carrier spaces, of dimension seven.
 
@@ -132,5 +132,5 @@ The minimal left ideals consist of rank-one operators and lie in the closure of 
 - [The Fierz–Kofink Identities and the Classification of the Operators at $n=4$](the-fierz-kofink-identities-and-the-classification-of-the-operators-at-n-4.html), for the classification.
 - [The Spin-$\tfrac32$ Carrier and the Minimal Left Ideals](the-spin-three-halves-carrier-and-the-minimal-left-ideals-at-n-4.html), for the ideals.
 - [The Spin-$\tfrac32$ Carrier and the Spectral Strata at $n=4$](the-spin-three-halves-carrier-and-the-spectral-strata-at-n-4.html), for the spectrum.
-- The Spin-Half Biquaternion Space and the strata of N and Spectral Regularity, for the row at order two.
+- The Spin-Half Biquaternion Space and the Invertible and Radial Strata, for the row at order two.
 - [The Left Ideals and the Image of a Left Multiplication at $n=4$](the-left-ideals-and-the-image-of-a-left-multiplication-at-n-4.html), for the rank law.

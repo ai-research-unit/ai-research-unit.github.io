@@ -82,11 +82,11 @@
 
 #### The Spectral Strata and the N Norm in the Quaternion Algebra
 
-<a href="../articles_maths/spectral-regularity-and-degeneracy-in-the-quaternion-algebra.html">Spectral Regularity and Degeneracy in the Quaternion Algebra</a>
+<a href="../articles_maths/radial-and-non-radial-splits-in-the-quaternion-algebra.html">Radial and Non-Radial Splits in the Quaternion Algebra</a>
 
 <a href="../articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-quaternion.html">Eigenvalue Decomposition and Eigenbasis of a Quaternion</a>
 
-<a href="../articles_maths/relations-between-the-quaternion-norm-and-spectral-regularity-and-degeneracy.html">Relations between the Quaternion Norm and Spectral Regularity and Degeneracy</a>
+<a href="../articles_maths/relations-between-the-quaternion-norm-and-the-invertible-and-radial-strata.html">Relations between the Quaternion Norm and the Invertible and Radial Strata</a>
 
 <a href="../articles_maths/the-three-strata-of-the-quaternion-algebra.html">The three strata of the Quaternion Algebra</a>
 

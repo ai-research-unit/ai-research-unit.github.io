@@ -10,7 +10,7 @@ $$
 
 and the middle factor is diagonal in the Peirce basis of $\vec{Ζ}$, with Peirce coefficients $r+s$ and $r-s$. This is the **special decomposition under a Peirce basis** of the title. It is special in a precise sense: it selects the diagonal Peirce component of one root, and the two coefficients in that component are invariants of the element, not of the root.
 
-The article answers four questions, in this order. What is a root of the algebra, and what Peirce data does it produce? What factorization does every element admit relative to those data? What is determined by the element, and what is a choice of presentation? What is the relation to the eigenbasis of a spectrally regular element?
+The article answers four questions, in this order. What is a root of the algebra, and what Peirce data does it produce? What factorization does every element admit relative to those data? What is determined by the element, and what is a choice of presentation? What is the relation to the eigenbasis of a Radial element?
 
 The theorem is stated for an arbitrary root and proved by transporting a base case from the root that the element itself carries. The Peirce language is used throughout; no matrix representation appears before §*The Matrix Model as a Check*, where it serves as a verification and not as a definition. The article assumes *Algebra and Element Conventions* for the algebra and the conjugations, *Special Element and Peirce Conventions* for the glyphs of the root, the idempotent and the Peirce units, *Peirce Decompositions of the Biquaternion Algebra* and *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra* for the four corners and the basis, and *The Polar Decomposition of a Biquaternion* for the polar form. The eigenbasis is a different construction and is compared, not merged, in §*Relation to the Eigenbasis*.
 
@@ -433,7 +433,7 @@ At $\tilde Q=0$ one has $r=s=0$, the middle factor vanishes, and every pair of u
 
 ## Relation to the Eigenbasis
 
-The eigenbasis of a spectrally regular biquaternion is a different construction, and it is compared here without being merged with the special decomposition.
+The eigenbasis of a Radial biquaternion is a different construction, and it is compared here without being merged with the special decomposition.
 
 The eigenbasis fixes the direction to the vector part of the element itself,
 
@@ -521,6 +521,6 @@ The numbers $r_+$ and $r_-$ are the singular values of the element, and $r=(r_++
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the existence of the mixed partner, the frame group and the torsor of bases.
 - [The Polar Decomposition of a Biquaternion](the-polar-decomposition-of-a-biquaternion.html), for the Hermitian factor and the partial isometry used in Lemma B.
 - [The Unitary Group of the Biquaternion Algebra](the-unitary-group-of-the-biquaternion-algebra.html), for $\mathrm{U}(\mathbb{B})\cong\mathrm{U}(2)$ and its action.
-- [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), for the element-dependent root compared in §*Relation to the Eigenbasis*.
+- [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the element-dependent root compared in §*Relation to the Eigenbasis*.
 - [$M_2(\mathbb{C})$ Pauli Representation](m2c-pauli-representation.html), for the matrix check of §*The Matrix Model as a Check*.
 - [Idempotents](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the classification of the idempotents and the halving map from the roots of $e_t$.

@@ -90,9 +90,9 @@ positive on $\mathcal N\setminus\{0\}$ and vanishing only at the apex; on the tw
 
 ## The Spectrum on the Cone
 
-**Proposition (the cone minus the apex is entirely non-real).** The intersection of the cone with the real axis is the apex alone, so every non-zero null element is a spectrally regular quaternion with the distinct eigenvalues $q_t\pm i\lvert\vec q\rvert$.
+**Proposition (the cone minus the apex is entirely non-real).** The intersection of the cone with the real axis is the apex alone, so every non-zero null element is a Radial quaternion with the distinct eigenvalues $q_t\pm i\lvert\vec q\rvert$.
 
-*Proof.* On the real axis $\vec q=0$ and the cone condition gives $q_t=0$. Off the apex $\vec q\neq0$, which is the criterion of the spectral regularity of [Spectral Regularity and Degeneracy in the Quaternion Algebra](spectral-regularity-and-degeneracy-in-the-quaternion-algebra.html). Verified numerically.
+*Proof.* On the real axis $\vec q=0$ and the cone condition gives $q_t=0$. Off the apex $\vec q\neq0$, which is the criterion of the Radiality of [Radial and Non-Radial Splits in the Quaternion Algebra](radial-and-non-radial-splits-in-the-quaternion-algebra.html). Verified numerically.
 
 **Corollary (the spectral cut does not cut the punctured cone).** The three spectral strata meet the cone in the apex, the punctured cone, and nothing.
 
@@ -132,7 +132,7 @@ Every non-zero null element has the unique writing $\lambda(e_t+\vec n)$ with $\
 
 The quaternion norm on the cone is $N=2q_t^2$, positive off the apex, so the whole punctured cone lies in the group of invertibles: nullity in the indefinite form and non-invertibility in the algebra are independent, and over $\mathbb{R}$ the second set is empty.
 
-The cone meets the real axis only at the apex, so its punctured part is entirely spectrally regular; the spectral cut does not cut it.
+The cone meets the real axis only at the apex, so its punctured part is entirely Radial; the spectral cut does not cut it.
 
 As a level set the cone carries an induced form of rank two with radical the ruling direction; the degeneracy of the metric and the singularity at the apex are read on the same ruling.
 

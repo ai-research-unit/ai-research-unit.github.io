@@ -1,8 +1,10 @@
 # __The Operators on the Four Strata of $M_n(\mathbb{C})$__
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. the operators below are read stratum by stratum.
+**The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. the operators below are read stratum by stratum.
 
 **The question.** The reduced biquaternion algebra splits into four strata by two binary predicates. Which of those strata exist in $M_n(\mathbb{C})$, and which of them need a real norm form to be defined?
 
@@ -16,7 +18,7 @@ and no norm is needed; the norm enters only when the strata are read over a real
 
 **Boundaries.** The stratum partition of the reduced algebra is *The four strata of the Reduced Biquaternion Algebra*; the fine stratification by eigenvalue multiplicity is *The spectral strata and the Operators of $M_n(\mathbb{C})$*; the algebra is *The Matrix Algebra $M_n(\mathbb{C})$*.
 
-**Conventions.** $\Delta(X)=\prod_{i<j}(\lambda_i-\lambda_j)^2$ is the discriminant of the characteristic polynomial, with the eigenvalues counted with multiplicity. A matrix is *N-regular* when $\det X\neq0$ and *spectrally regular* when $\Delta(X)\neq0$.
+**Conventions.** $\Delta(X)=\prod_{i<j}(\lambda_i-\lambda_j)^2$ is the discriminant of the characteristic polynomial, with the eigenvalues counted with multiplicity. A matrix is *Invertible* when $\det X\neq0$ and *Radial* when $\Delta(X)\neq0$.
 
 ## The Two Predicates
 
@@ -122,11 +124,11 @@ The nilpotent witness was checked: for a random rank-one nilpotent $X$ at $n=2,3
 
 ## The Independence
 
-**The independence.** Neither predicate implies the other: $\operatorname{diag}(1,2,0)$ is singular and spectrally regular, $\operatorname{diag}(1,1,2)$ is invertible and spectrally degenerate.
+**The independence.** Neither predicate implies the other: $\operatorname{diag}(1,2,0)$ is singular and Radial, $\operatorname{diag}(1,1,2)$ is invertible and Non-Radial.
 
 **The consequence.** The four strata are nonempty at every $n\ge3$, and at $n=2$ the witnesses are $\operatorname{diag}(1,2)$, $\operatorname{diag}(1,0)$, $\operatorname{diag}(1,1)$ and the nilpotent $E_{12}$.
 
-**The reading.** A reader who assumes that a singular matrix is spectrally degenerate is wrong at every $n$. The matrices that are both singular and spectrally degenerate are those with a repeated eigenvalue equal to zero.
+**The reading.** A reader who assumes that a singular matrix is Non-Radial is wrong at every $n$. The matrices that are both singular and Non-Radial are those with a repeated eigenvalue equal to zero.
 
 ## Summary
 
@@ -148,4 +150,4 @@ The four strata exist at every $n$, cut out by $\det$ and $\Delta$, with dimensi
 - [The Matrix Algebra $M_n(\mathbb{C})$](the-matrix-algebra-mnc.html), for the determinant and the trace.
 - [The Peirce Decomposition and the Corner Recursion of $M_n(\mathbb{C})$](the-peirce-decomposition-and-the-corner-recursion-of-mnc.html), for the idempotent side.
 - [The Ideals, the Centre and the Simplicity of $M_n(\mathbb{C})$](the-ideals-the-centre-and-the-simplicity-of-mnc.html), for the absence of a reduced structure.
-- [The Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra](spectral-regularity-and-degeneracy-in-the-reduced-biquaternion-algebra.html), for the biquaternion discriminant.
+- [The Radial and Non-Radial Splits in the Reduced Biquaternion Algebra](radial-and-non-radial-splits-in-the-reduced-biquaternion-algebra.html), for the biquaternion discriminant.

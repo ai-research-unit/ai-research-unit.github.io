@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/idempotents-ideals-and-observables_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
 This entry reads the third section of the mathematical category: the roots of $+1$ and of $0$, the idempotents, the nilpotents, the two closed subspaces and the corner decomposition. Seven mathematics articles establish those objects.
@@ -429,4 +431,4 @@ In the mathematics corpus. The seven articles of the source table, and *The Latt
 
 In this category. *The Modules: What the Algebra Acts On* takes the carrier that this entry constructs and asks what acts on it. *The Spectrum and the Two Modes* takes the idempotent pair of a general element, which this entry gives only for a root. *States, Observables and the Born Weight* reads the pairing that turns a pair of idempotents into a probability.
 
-The sources of this entry. [The Biquaternion Vacuum as a Minimal Idempotent](the-biquaternion-vacuum-as-a-minimal-idempotent.html) reads one minimal idempotent as a one-mode vacuum. [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html) is the long treatment of the nilpotent, with the ladder, the BRST complex and the excluded null momentum. [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html) tests how far the projection reading of a channel can be pushed, and where it fails. The observable and state readings, with their boundaries, are stated here.
+The sources of this entry. [The Biquaternion Vacuum as a Minimal Idempotent](the-biquaternion-vacuum-as-a-minimal-idempotent.html) reads one minimal idempotent as a one-mode vacuum. [The Non-Invertible Non-Radial Stratum: Nilpotent Elements](the-non-invertible-non-radial-stratum-nilpotent-elements.html) is the long treatment of the nilpotent, with the ladder, the BRST complex and the excluded null momentum. [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html) tests how far the projection reading of a channel can be pushed, and where it fails. The observable and state readings, with their boundaries, are stated here.

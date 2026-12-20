@@ -183,8 +183,8 @@ The spin-one carrier is the vector part $\mathfrak{k}$, of real dimension $3$. I
 ## Further Reading
 
 - [The Clebsch–Gordan Decomposition of the Biquaternion Algebra](the-clebsch-gordan-decomposition-of-the-biquaternion-algebra.html), for the series $\mathbb{B}\cong V_1\oplus V_0$, the two projectors and the label of the slot
-- [The Spin-One Anti-Hermitian Subspace and N Norm Regularity](the-spin-one-anti-hermitian-subspace-and-n-norm-regularity.html), for the indefinite form of inertia $(3,1)$ and its null cone
-- [The Spin-One Anti-Hermitian Subspace and Spectral Regularity](the-spin-one-anti-hermitian-subspace-and-spectral-regularity.html), for the purely imaginary spectrum and the degenerate line of the closure
+- [The Spin-One Anti-Hermitian Subspace and Invertibility](the-spin-one-anti-hermitian-subspace-and-invertibility.html), for the indefinite form of inertia $(3,1)$ and its null cone
+- [The Spin-One Anti-Hermitian Subspace and the Radial Split](the-spin-one-anti-hermitian-subspace-and-the-radial-split.html), for the purely imaginary spectrum and the degenerate line of the closure
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers, the spin table and the four closures
 - [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html), for the two Hermitian halves
 - [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), for the pure part

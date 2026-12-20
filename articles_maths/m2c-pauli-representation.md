@@ -492,7 +492,7 @@ The identity is the matrix form of $\tilde Q^2-2Q_t\tilde Q+\langle\tilde Q\rang
 $$
 \mathbb{C}[A]=\operatorname{span}\{\mathrm I_2,A\},
 $$
-of complex dimension two, so every polynomial in $A$ of degree at least two is a linear combination of $\mathrm I_2$ and $A$. The minimal polynomial is $t^2-2Q_tt+\langle\tilde Q\rangle_{\natural}$ for a non-scalar element and $t-Q_t$ for a scalar. Its degree stays two in the first case even when the two eigenvalues coincide, which is why the centraliser of a spectrally regular element is two-dimensional, as in *The Centraliser in the Biquaternion Algebra*.
+of complex dimension two, so every polynomial in $A$ of degree at least two is a linear combination of $\mathrm I_2$ and $A$. The minimal polynomial is $t^2-2Q_tt+\langle\tilde Q\rangle_{\natural}$ for a non-scalar element and $t-Q_t$ for a scalar. Its degree stays two in the first case even when the two eigenvalues coincide, which is why the centraliser of a Radial element is two-dimensional, as in *The Centraliser in the Biquaternion Algebra*.
 
 ## The Spectral Projectors
 

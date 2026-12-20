@@ -6,7 +6,7 @@ Every element of the biquaternion algebra is the sum of a semisimple element and
 
 The algebra has degree two, so the theorem is short. An element $\tilde Q=Q_te_t+\vec Q$ has characteristic polynomial $(X-Q_t)^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$. The cases are read in two steps, first by the discriminant and then by centrality. First $B^2\neq0$: the two roots are distinct and the element is already semisimple. Then $B^2=0$, where the roots coalesce. This second case has two halves: the central half $\vec Q=0$, where the element is scalar; and the non-central half $\vec Q\neq0$, where the element is a scalar part plus a non-zero square-zero vector. The non-central half splits once more by the scalar part, into the Jordan type when $Q_t\neq0$ and the nilpotent type when $Q_t=0$. There are therefore four minimal-polynomial types, and the semisimple outcome of the split has three Peirce sub-cases: scalar, unit and zero divisor.
 
-The article is the biquaternion case of *Nilpotent Elements and the Jordan–Chevalley Decomposition*, where the general theorem, its uniqueness and its multiplicative form are proved. What is added here is the explicit frame, the corner pattern and the exact list of types. The two frame articles are *The Eigenbasis of a Spectrally Regular Biquaternion* and *The Jordan Basis of a Spectrally Degenerate Biquaternion*; the Peirce decomposition is *Peirce Decompositions of the Biquaternion Algebra*, and the centraliser is *The Centraliser in the Biquaternion Algebra*.
+The article is the biquaternion case of *Nilpotent Elements and the Jordan–Chevalley Decomposition*, where the general theorem, its uniqueness and its multiplicative form are proved. What is added here is the explicit frame, the corner pattern and the exact list of types. The two frame articles are *The Eigenbasis of a Radial Biquaternion* and *The Jordan Basis of a Non-Radial Biquaternion*; the Peirce decomposition is *Peirce Decompositions of the Biquaternion Algebra*, and the centraliser is *The Centraliser in the Biquaternion Algebra*.
 
 **Notation.** An element is $\tilde Q=Q_te_t+\vec Q$, with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, and its quaternion conjugation is $\tilde Q^{\natural}=Q_te_t-\vec Q$. The product is the plain product, associative with unit $e_t$. The scalar part is $\operatorname{Sc}(\tilde Q)=Q_t$, and
 
@@ -84,7 +84,7 @@ so the minimal polynomial of $ae_t+b\vec Q$ is $(X-a)^2$, not squarefree. Hence 
 | Jordan | $B^2=0$, $\vec Q\neq0$, $Q_t\neq0$ | $Q_te_t$ | $\vec Q$ | defective $\{e,e'\}$ | $(X-Q_t)^2$ |
 | nilpotent | $B^2=0$, $\vec Q\neq0$, $Q_t=0$ | $0$ | $\tilde Q$ | defective $\{e,e'\}$ | $X^2$ |
 
-The first row is the spectrally regular case, $B^2\neq0$. The second row is the central part of the spectral-degenerate cone, $\vec Q=0$: it is semisimple too, but its semisimplicity comes from the degree-one minimal polynomial, not from distinct roots. The last two rows form the non-central part of the cone, $B^2=0$ with $\vec Q\neq0$, split by the scalar part.
+The first row is the Radial case, $B^2\neq0$. The second row is the central part of the spectral-degenerate cone, $\vec Q=0$: it is semisimple too, but its semisimplicity comes from the degree-one minimal polynomial, not from distinct roots. The last two rows form the non-central part of the cone, $B^2=0$ with $\vec Q\neq0$, split by the scalar part.
 
 The table separates the scalar row from the Jordan row by the minimal polynomial alone: both have $p_{\tilde Q}=(X-Q_t)^2$, and only the scalar row has $m_{\tilde Q}=X-Q_t$. It separates the Jordan row from the nilpotent row by the scalar part alone: both have $m_{\tilde Q}=X^2$ after translation, and only the Jordan row has $Q_t\neq0$. No single invariant of the table does both jobs.
 
@@ -97,7 +97,7 @@ The non-scalar semisimple type has two Peirce sub-cases, which the decomposition
 
 The condition of the second row is the vanishing of the constant term of $p_{\tilde Q}$, that is $\tilde Q\tilde Q^{\natural}=0$. One eigenvalue is then zero, the element is a non-zero complex multiple of a non-trivial idempotent, and it is a zero divisor. The first row is invertible: its inverse is $\lambda_+^{-1}\tilde\Pi_{\mathrm{id},+}+\lambda_-^{-1}\tilde\Pi_{\mathrm{id},-}$. Both rows have $\tilde Q_s=\tilde Q$ and $\vec\Pi_{\mathrm{nil}}=0$, so the Jordan–Chevalley decomposition does not see the difference; the Peirce decomposition does.
 
-**Remark (the two words).** *Semisimple* is a property of the minimal polynomial, and it includes the scalar line; *regular* in the spectral articles means $B^2\neq0$, which is the same condition as semisimple for a non-scalar element, while the scalar line is semisimple and spectrally degenerate at once. *Unit* and *zero divisor* are properties of the product, and the second table is their restriction to the non-scalar semisimple type.
+**Remark (the two words).** *Semisimple* is a property of the minimal polynomial, and it includes the scalar line; *regular* in the spectral articles means $B^2\neq0$, which is the same condition as semisimple for a non-scalar element, while the scalar line is semisimple and Non-Radial at once. *Unit* and *zero divisor* are properties of the product, and the second table is their restriction to the non-scalar semisimple type.
 
 ## The Peirce Form
 
@@ -184,7 +184,7 @@ and the Jordan basis is the four vectors of the corners, in which the left actio
 
 The comparison is exact. In the semisimple case the Peirce decomposition at the spectral idempotents is the eigenvalue decomposition; in the defective case the Peirce decomposition at the support idempotents is the Jordan basis; and in both cases the diagonal corners carry $\tilde Q_s$ and the mixed corner carries $\vec\Pi_{\mathrm{nil}}$. The Jordan–Chevalley theorem is the statement that these are the only two possibilities, and the discriminant is the switch.
 
-**Remark (which article owns what).** The construction of the spectral frame, the branch and the expansion of every biquaternion are in *The Eigenbasis of a Spectrally Regular Biquaternion*. The construction of the canonical defective frame, the Jordan pair and the Jordan basis are in *The Jordan Basis of a Spectrally Degenerate Biquaternion*. This article owns the split, the types and the corner pattern, and cites the two constructions rather than repeating them.
+**Remark (which article owns what).** The construction of the spectral frame, the branch and the expansion of every biquaternion are in *The Eigenbasis of a Radial Biquaternion*. The construction of the canonical defective frame, the Jordan pair and the Jordan basis are in *The Jordan Basis of a Non-Radial Biquaternion*. This article owns the split, the types and the corner pattern, and cites the two constructions rather than repeating them.
 
 ## Worked Examples
 
@@ -283,10 +283,10 @@ For an invertible element, the additive split gives the multiplicative form $\ti
 ## Further Reading
 
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the characteristic polynomial, the spectral criterion and the two cases.
-- [The Eigenbasis of a Spectrally Regular Biquaternion](the-eigenbasis-of-a-spectrally-regular-biquaternion.html), for the spectral frame, the root and the eigenbasis.
-- [The Jordan Basis of a Spectrally Degenerate Biquaternion](the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html), for the defective set, the support idempotents and the Jordan basis.
+- [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the spectral frame, the root and the eigenbasis.
+- [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the defective set, the support idempotents and the Jordan basis.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce decomposition, the corners and the mixed generators.
-- [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the invertibles, the zero divisors and their two strata.
+- [Invertibility and Non-Invertibility in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the invertibles, the zero divisors and their two strata.
 - [Nilpotent Elements and the Jordan–Chevalley Decomposition](nilpotent-elements-and-the-jordan-chevalley-decomposition.html), for the general theorem, its uniqueness and the multiplicative form.
 - [The Eigenvalue Decomposition in a Jordan Algebra](the-eigenvalue-decomposition-in-a-jordan-algebra.html), for the spectral idempotents read as Peirce idempotents.
 - [Modules over $k[x]$ and the Jordan Form](modules-over-kx-and-the-jordan-form.html), for the Jordan block behind the defective case.

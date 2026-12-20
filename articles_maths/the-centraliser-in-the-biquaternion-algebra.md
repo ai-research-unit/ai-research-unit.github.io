@@ -25,9 +25,9 @@ Two elementary facts are used below.
 
 ## The Three Cases
 
-**The order is by the discriminant, and centrality refines the degenerate side.** The first case is $B^2\neq0$, the spectrally regular case. The second and the third are the two halves of $B^2=0$: the central case $\vec Q=0$, and the non-central case $\vec Q\neq0$. The central element is therefore a particular case of the spectral-degenerate cone, the scalar line, not a fourth case beside it. In every case the centraliser contains $\mathbb{C}[\tilde Q]=\operatorname{span}\{e_t,\tilde Q\}$; its dimension is two off the centre and four at the centre, and its type off the centre is decided by the discriminant.
+**The order is by the discriminant, and centrality refines the degenerate side.** The first case is $B^2\neq0$, the Radial case. The second and the third are the two halves of $B^2=0$: the central case $\vec Q=0$, and the non-central case $\vec Q\neq0$. The central element is therefore a particular case of the spectral-degenerate cone, the scalar line, not a fourth case beside it. In every case the centraliser contains $\mathbb{C}[\tilde Q]=\operatorname{span}\{e_t,\tilde Q\}$; its dimension is two off the centre and four at the centre, and its type off the centre is decided by the discriminant.
 
-**First case: spectrally regular, $B^2\neq0$.** Then the minimal polynomial of $\tilde Q$ is
+**First case: Radial, $B^2\neq0$.** Then the minimal polynomial of $\tilde Q$ is
 
 $$
 p_{\tilde Q}(X)=(X-Q_t)^2+B^2,
@@ -41,7 +41,7 @@ $$
 
 of complex dimension two. The isomorphism is the pair of evaluations at the two eigenvalues, $\tilde X\mapsto(\tilde X(\lambda_+),\tilde X(\lambda_-))$.
 
-**Second case: spectrally degenerate and central, $B^2=0$ and $\vec Q=0$.** The condition $\vec Q=0$ is exactly $\tilde Q=Q_te_t$, with $Q_t$ arbitrary: this is the whole scalar line, the vertex of the spectral-degenerate cone, and it contains the origin. The element is central, so it commutes with everything:
+**Second case: Non-Radial and central, $B^2=0$ and $\vec Q=0$.** The condition $\vec Q=0$ is exactly $\tilde Q=Q_te_t$, with $Q_t$ arbitrary: this is the whole scalar line, the vertex of the spectral-degenerate cone, and it contains the origin. The element is central, so it commutes with everything:
 
 $$
 C(\tilde Q)=\mathbb{B},\qquad C(C(\tilde Q))=\mathbb{C}e_t .
@@ -49,7 +49,7 @@ $$
 
 Its minimal polynomial is $X-Q_t$, of degree one, so the matrix is derogatory and $C(\tilde Q)\neq\mathbb{C}[\tilde Q]$: the polynomial algebra is the scalar line itself, of complex dimension one, while the centraliser has dimension four. The double centraliser is the centre, not the element: the central element carries no information.
 
-**Third case: spectrally degenerate and non-central, $B^2=0$ and $\vec Q\neq0$.** Write $\tilde Q=Q_te_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}=\vec Q\neq0$ and $\vec\Pi_{\mathrm{nil}}^2=0$. The minimal polynomial is $(X-Q_t)^2$, of degree two, so the matrix is again nonderogatory, and
+**Third case: Non-Radial and non-central, $B^2=0$ and $\vec Q\neq0$.** Write $\tilde Q=Q_te_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}=\vec Q\neq0$ and $\vec\Pi_{\mathrm{nil}}^2=0$. The minimal polynomial is $(X-Q_t)^2$, of degree two, so the matrix is again nonderogatory, and
 
 $$
 C(\tilde Q)=\mathbb{C}[\tilde Q]\cong\mathbb{C}[X]/((X-Q_t)^2)\cong\mathbb{C}[\varepsilon]/(\varepsilon^2),
@@ -61,9 +61,9 @@ The three cases are exhaustive: either $B^2\neq0$, or $B^2=0$ and $\vec Q$ is ze
 
 | case | element | $C(\tilde Q)$ | type | complex dimension |
 |---|---|---|---|---|
-| spectrally regular, $B^2\neq0$ | general, non-central | $\mathbb{C}[\tilde Q]$ | $\mathbb{C}\times\mathbb{C}$ | $2$ |
-| spectrally degenerate, central, $B^2=0$ and $\vec Q=0$ | $Q_te_t$ | $\mathbb{B}$ | the algebra | $4$ |
-| spectrally degenerate, non-central, $B^2=0$ and $\vec Q\neq0$ | $Q_te_t+\vec N$, $\vec N\neq0$, $\vec N^2=0$ | $\mathbb{C}[\tilde Q]$ | dual numbers | $2$ |
+| Radial, $B^2\neq0$ | general, non-central | $\mathbb{C}[\tilde Q]$ | $\mathbb{C}\times\mathbb{C}$ | $2$ |
+| Non-Radial, central, $B^2=0$ and $\vec Q=0$ | $Q_te_t$ | $\mathbb{B}$ | the algebra | $4$ |
+| Non-Radial, non-central, $B^2=0$ and $\vec Q\neq0$ | $Q_te_t+\vec N$, $\vec N\neq0$, $\vec N^2=0$ | $\mathbb{C}[\tilde Q]$ | dual numbers | $2$ |
 
 **The equality $C(\tilde Q)=\mathbb{C}[\tilde Q]$ is the statement that the element is nonderogatory**, and it fails only at the centre, $B^2=0$ with $\vec Q=0$, where the minimal polynomial has degree one while the algebra has dimension four.
 

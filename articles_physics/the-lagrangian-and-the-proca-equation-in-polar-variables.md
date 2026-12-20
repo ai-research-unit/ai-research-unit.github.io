@@ -200,7 +200,7 @@ Why the Schrödinger case differs. There the Lagrangian is linear in $\dot\theta
 
 ### The Reconstruction and Its Limits
 
-The reconstruction is exact on a branch. The chart is a diffeomorphism from the parameter domain onto one branch of the material sector's N-regular set, so the word can be inverted there: the two norms give $\varrho$ and $\theta_{\mathrm{rap}}$, the direction gives $\theta_{\mathrm{pha}}$, and the residual rotor gives $\theta_{\mathrm{rot}}$ and $\vec u_{\mathrm r}$. The inverse is the bijection read backwards and adds nothing to the action.
+The reconstruction is exact on a branch. The chart is a diffeomorphism from the parameter domain onto one branch of the material sector's Invertible set, so the word can be inverted there: the two norms give $\varrho$ and $\theta_{\mathrm{rap}}$, the direction gives $\theta_{\mathrm{pha}}$, and the residual rotor gives $\theta_{\mathrm{rot}}$ and $\vec u_{\mathrm r}$. The inverse is the bijection read backwards and adds nothing to the action.
 
 **The branch is an input and not an output.** This is the article's central qualification. The two branches differ by the sign of the algebraic mass term, $+\tfrac12\nu_m^{2}\varrho^{2}$ on the timelike one and $-\tfrac12\nu_m^{2}\varrho^{2}$ on the spacelike one, and **that sign is not a function of the eight parameters**. The chart is a chart on one branch; to move to the other the reader changes a discrete datum first and reconstructs afterwards. A reconstruction that claimed to recover the branch from the parameters would be claiming to recover a sign from a magnitude, and it cannot.
 

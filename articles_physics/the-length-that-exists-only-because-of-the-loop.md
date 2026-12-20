@@ -116,7 +116,7 @@ short-wavelength expansion is a device for simplifying an amplitude; here the sm
 produced by computing the potential that generates the mass. So the corner does not simplify the case's calculation —
 it consumes its answer and returns a ratio.
 
-**Why that is not a circularity charge.** It would be circular only if the article claimed the corner *derives* the
+**Why that is not a Non-Radiality charge.** It would be circular only if the article claimed the corner *derives* the
 mass. It does not: the mass comes from the Hessian of $V_{\mathrm{eff}}$, which is a separate computation, and the
 corner uses the result. The point is an ordering one. In a theory with an input mass the corner can be applied before
 the dynamics are solved; here it cannot, because there is no mass until the dynamics are solved.

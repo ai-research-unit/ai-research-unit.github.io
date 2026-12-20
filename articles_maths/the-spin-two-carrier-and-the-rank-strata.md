@@ -103,5 +103,5 @@ of dimensions $0$, $5$ and $4$.
 - [The Spin-Two Carrier and the Trace Form](the-spin-two-carrier-and-the-trace-form.html), for the quadratic form that cuts the cone.
 - [Introduction to the Spin-Two Carrier: the Alternating Square](introduction-to-the-spin-two-carrier-the-alternating-square.html), for the construction of the carrier.
 - [The Four Ranks of the Two-Sided Operators](the-four-ranks-of-the-two-sided-operators.html), for the rank law of products.
-- [N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)](n-degenerate-elements-in-the-biquaternion-algebra-the-non-invertibles-zero-divisors.html), for the zero divisors and the invertibles.
+- [Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors](non-invertible-elements-in-the-biquaternion-algebra-zero-divisors.html), for the zero divisors and the invertibles.
 - [The Spin-Three Carrier and the Rank Strata](the-spin-three-carrier-and-the-rank-strata.html), for the carrier where every rank occurs.

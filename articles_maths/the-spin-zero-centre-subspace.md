@@ -161,8 +161,8 @@ The carrier of spin $0$ is the real line $\mathbb{R}e_t$, of real dimension $1$.
 ## Further Reading
 
 - [The Clebsch–Gordan Decomposition of the Biquaternion Algebra](the-clebsch-gordan-decomposition-of-the-biquaternion-algebra.html), for the series $\mathbb{B}\cong V_1\oplus V_0$, the two projectors and the label of the slot
-- [The Spin-Zero Centre Subspace and N Norm Regularity](the-spin-zero-centre-subspace-and-n-norm-regularity.html), for the $N$ norm on the centre and the isotropic lines of its real part
-- [The Spin-Zero Centre Subspace and Spectral Regularity](the-spin-zero-centre-subspace-and-spectral-regularity.html), for the double eigenvalue of a central element and the degenerate cone
+- [The Spin-Zero Centre Subspace and Invertibility](the-spin-zero-centre-subspace-and-invertibility.html), for the $N$ norm on the centre and the isotropic lines of its real part
+- [The Spin-Zero Centre Subspace and the Radial Split](the-spin-zero-centre-subspace-and-the-radial-split.html), for the double eigenvalue of a central element and the degenerate cone
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers, the completeness of the list, the spin table and the four closures
 - [The Centre and the Zero Divisors of a Sesqualgebra](the-centre-and-the-zero-divisors-of-a-sesqualgebra.html), for the centre of a related algebra
 - [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), for the centre and the pure part among the subspaces of the algebra

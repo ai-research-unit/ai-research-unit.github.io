@@ -21,7 +21,7 @@ With $\theta_{\mathrm{clk}}=\omega_\zeta\tau$ and $\tilde X_\Phi=i\tau e_t+\diga
 
 ### 3. The spin is the orbital angular momentum of the circulation
 
-$S=\digamma_{\mathrm{ztr}}\wedge\tilde P_\Phi$ has magnitude $\digamma_{\mathrm{ztr}}\nu_{m_e}=\frac{1}{4\pi}=\frac{\hbar}{2}$, which is the corpus's own spin element $\frac{1}{4\pi}i\vec e_{\imath}$ with its normalisation explained as a length times a momentum; the averaged bivector is spacelike with $\lvert S\rvert^2=\frac{1}{16\pi^2}$, Hestenes's $\frac14\hbar^2$ in $h=1$ units. The circularity is admitted: the radius is fixed by requiring $\hbar/2$ at the unit speed and then found to carry $\hbar/2$.
+$S=\digamma_{\mathrm{ztr}}\wedge\tilde P_\Phi$ has magnitude $\digamma_{\mathrm{ztr}}\nu_{m_e}=\frac{1}{4\pi}=\frac{\hbar}{2}$, which is the corpus's own spin element $\frac{1}{4\pi}i\vec e_{\imath}$ with its normalisation explained as a length times a momentum; the averaged bivector is spacelike with $\lvert S\rvert^2=\frac{1}{16\pi^2}$, Hestenes's $\frac14\hbar^2$ in $h=1$ units. The Non-Radiality is admitted: the radius is fixed by requiring $\hbar/2$ at the unit speed and then found to carry $\hbar/2$.
 
 ### 4. The rest energy is the rotation's projection on the spin
 

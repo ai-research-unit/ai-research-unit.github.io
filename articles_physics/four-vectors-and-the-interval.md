@@ -42,7 +42,7 @@ The readings are readings. Every physical name below is attached to an algebraic
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the sector, its basis, its coordinate blocks and its position among the six subspaces | [The Hermitian Subspace and the Anti-Hermitian Subspace](../articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html), [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
-| the norm, its signs, the inverse formula, the invertibles and the zero-divisor cone | [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) |
+| the norm, its signs, the inverse formula, the invertibles and the zero-divisor cone | [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) |
 | the four forms, their Gram matrices and their inertia on the sector | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) |
 | the products, the symmetric and antisymmetric decomposition and the cross-product formula | [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html) |
 | the bracket, the anticommutator and the Lie algebra of the sector | [Lie Algebras of Sesqualgebras](../articles_maths/lie-algebras-of-sesqualgebras.html) |
@@ -51,7 +51,7 @@ The readings are readings. Every physical name below is attached to an algebraic
 | the eigenvalue decomposition, the eigenprojectors and the degenerate case | [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html) |
 | the spectrum, the centraliser and the semisimple–nilpotent split | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the K norm and the coincidence of the two null sets on this sector | [Kr-Regularity and Degeneracy in the Biquaternion Algebra](../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) |
-| the rank of the one-sided multiplications and the polar decomposition | [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) |
+| the rank of the one-sided multiplications and the polar decomposition | [Relations between the N Norm and the Invertible and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-invertible-and-radial-strata.html) |
 
 Two physics companions are quoted and not rebuilt. The reading of the eigenpair is *The Spectral Reading of a Four-Vector*. The indefinite form and the two null sets are *The K Norm and the Indefinite Structure*, the previous section of this series. The dictionary of the seven four-vectors, the interval and the Lorentz action is this entry's own. What this entry adds to those two is the position of the sector in the category: which of its properties are inherited from the algebra, which are inherited from the involution that defines it, and which are the sector's alone.
 
@@ -386,7 +386,7 @@ and the two frequencies are the rest frequency $m$ scaled by the two reciprocal 
 
 Only the product is invariant, and the entry insists on the difference. The sum is twice the energy, the difference is twice the momentum, the ratio is the squared Doppler factor, and each of the three changes under a boost. The product is the mass shell. A reading that takes one of the two factors as *the* frequency of the particle has confused the pair with one of its members.
 
-The degenerate cases are two and they are different. At $\vec p=0$ the two eigenvalues coincide at $iE$ and the element is a scalar multiple of the identity on the sector; the two-projector writing is not unique, and any pair of orthogonal Hermitian idempotents summing to $e_t$ will do. At $E=\lvert\vec p\rvert$ the element is null, one frequency vanishes, and the element stays semisimple: it is a zero divisor, but its spectrum is a pair with a zero member and not a repeated root. The first case is a spectral degeneracy without a null element; the second is a null element without a spectral degeneracy.
+The degenerate cases are two and they are different. At $\vec p=0$ the two eigenvalues coincide at $iE$ and the element is a scalar multiple of the identity on the sector; the two-projector writing is not unique, and any pair of orthogonal Hermitian idempotents summing to $e_t$ will do. At $E=\lvert\vec p\rvert$ the element is null, one frequency vanishes, and the element stays semisimple: it is a zero divisor, but its spectrum is a pair with a zero member and not a repeated root. The first case is a Non-Radiality without a null element; the second is a null element without a Non-Radiality.
 
 The two cases are the exceptional point and the massless point, and they are not the same point. The first is the rest frame, where the two modes coincide; the second is the light ray, where one mode is absent. The corpus treats them in *The Rest Frame and the Exceptional Point* and *The Massless Regime* respectively, and the distinction is exactly the one between a repeated eigenvalue and a vanishing one.
 
@@ -679,8 +679,8 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 
 The indefinite form. [The K Norm and the Indefinite Structure](the-k-norm-and-the-indefinite-structure.html) is the previous entry of the series, and its §*The Six Restrictions* is where the coincidence of the two null sets is proved.
 
-The partition. [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) places the momentum among the four strata of the norm and the spectrum.
+The partition. [Relations between the N Norm and the Invertible and Radial Strata: The Partition and the Four Regimes](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html) places the momentum among the four strata of the norm and the spectrum.
 
-The group of invertibles. [Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html) reads the complement of the cone as the set of reversible processes.
+The group of invertibles. [Relations between the N Norm and the Invertible and Radial Strata: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-the-invertible-and-radial-strata-the-group-of-invertibles.html) reads the complement of the cone as the set of reversible processes.
 
-The mathematics. [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) owns the double covers and the orbit classification, and [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) owns the norm, the invertibles and the cone.
+The mathematics. [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) owns the double covers and the orbit classification, and [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) owns the norm, the invertibles and the cone.

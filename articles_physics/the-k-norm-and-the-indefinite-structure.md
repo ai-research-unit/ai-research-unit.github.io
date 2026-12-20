@@ -42,11 +42,11 @@ The readings are readings. Every physical name below is attached to an algebraic
 | the fundamental symmetry $J={}^{\natural}$ and the bridge to the definite form | [The Fundamental Symmetry of the Form](../articles_maths/the-fundamental-symmetry-of-the-form.html) |
 | the level sets, the complex hyperbolic ball, the real hyperbolic slice and the boundary | [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) |
 | the isometry group $\mathrm{U}(1,3)$, its boosts, its Cartan decomposition and its action | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
-| the multiplicative norm, the group of invertibles and the zero-divisor cone | [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) |
-| the rank of the one-sided multiplications, the two-sided operator and the polar decomposition | [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) |
+| the multiplicative norm, the group of invertibles and the zero-divisor cone | [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) |
+| the rank of the one-sided multiplications, the two-sided operator and the polar decomposition | [Relations between the N Norm and the Invertible and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-invertible-and-radial-strata.html) |
 | the four products and their relations, the annihilators and the two-sided operator | [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) |
 | the minimal Hermitian idempotents, the corner lines and their normal form | [Hermitian Idempotents and the Peirce Decomposition](../articles_maths/hermitian-idempotents-and-the-peirce-decomposition.html) |
-| the modulus, its branch and its failure at the algebraic null cone | [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) |
+| the modulus, its branch and its failure at the algebraic null cone | [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html) |
 
 The first row owns the partition. The other rows supply what the entry uses and does not build: the topology of the two regions, the strata of the null set, the inertia of the form, the bridge to the definite companion, the group that preserves the value, the six restrictions, and the operator theory that follows the algebraic norm instead of the value.
 
@@ -76,7 +76,7 @@ The potency names are those of the cited partition: $\Sigma_{11}$ apotent, $\Sig
 - Every non-zero null element has $Q_t\neq0$; the null set meets the group of invertibles and the zero-divisor set, and its own origin is neither.
 - The isometry group $\mathrm{U}(1,3)$ acts transitively on $\mathcal K\setminus\{0\}$, so no continuous invariant survives inside the wall except the value, which is constant there.
 - The null set splits into the doubly null set $\mathcal K_{\mathrm d}=\mathcal K\cap\mathcal N=\mathbb{C}^{\times}\cdot(e_t+iS^{2})$, of real dimension four, and the isotropic units $\mathcal K_{\mathrm u}$, its open dense complement of real dimension seven.
-- The doubly null set off the origin is exactly the union of the corner lines $\mathbb{C}(e_t+i\vec u)$, and every point of it is spectrally regular, with $B^{2}=-Q_t^{2}\neq0$.
+- The doubly null set off the origin is exactly the union of the corner lines $\mathbb{C}(e_t+i\vec u)$, and every point of it is Radial, with $B^{2}=-Q_t^{2}\neq0$.
 
 ### The Two Partitions, in Brief
 
@@ -88,7 +88,7 @@ The potency names are those of the cited partition: $\Sigma_{11}$ apotent, $\Sig
 ### The Absence of a Spectral Split
 
 - The K value is not a coefficient of the characteristic polynomial, and it is not invariant under similarity.
-- Every K stratum meets both spectral types, and the doubly null set off the origin is entirely spectrally regular.
+- Every K stratum meets both spectral types, and the doubly null set off the origin is entirely Radial.
 - The refinement that exists pairs the K value with the algebraic norm $N$, not with the discriminant; on the two sectors that pair degenerates, because $\mathrm{Kr}=-N$ on matter and $\mathrm{Kr}=+N$ on information.
 
 ### The Operators, in Brief
@@ -252,13 +252,13 @@ $$
 
 The two strata are separated by the algebraic norm and by nothing else. On $\mathcal K_{\mathrm u}$ the algebraic norm takes every non-zero complex value, so the stratum is a cone of invertibles. On $\mathcal K_{\mathrm d}$ it vanishes identically, so the punctured stratum is a set of zero divisors. The K value is zero on both, which is the precise sense in which the metric partition cannot see the difference.
 
-The doubly null stratum is entirely spectrally regular off the origin, and this is the sharpest single fact about it. On $\mathcal K_{\mathrm d}$ the two equations give $Q_t^{2}+B^{2}=0$ with $Q_t\neq0$, hence
+The doubly null stratum is entirely Radial off the origin, and this is the sharpest single fact about it. On $\mathcal K_{\mathrm d}$ the two equations give $Q_t^{2}+B^{2}=0$ with $Q_t\neq0$, hence
 
 $$
 B^{2}=-Q_t^{2}\neq0 .
 $$
 
-So a spectral subdivision of the doubly null stratum would have nothing to subdivide. Every point of the stratum is spectrally regular, and the only spectrally degenerate point of the stratum is the origin, which lies in it as its apex and in no line.
+So a spectral subdivision of the doubly null stratum would have nothing to subdivide. Every point of the stratum is Radial, and the only Non-Radial point of the stratum is the origin, which lies in it as its apex and in no line.
 
 **No non-zero null element is nilpotent, and the two cones meet only at the apex of one of them.** A nilpotent has $Q_t=0$, and the null set off the origin has $Q_t\neq0$. The nilpotent cone is a different four-dimensional cone, and it lies entirely in the open negative region of the K norm: for a pure isotropic vector $\vec\Pi_{\mathrm{nil}}\neq0$,
 
@@ -348,7 +348,7 @@ B^{2}\Bigl(e_t+\tfrac{1}{\sqrt2}(\vec e_x+i\vec e_y)\Bigr)=\tfrac12-\tfrac12=0,
 \mathrm{Kr}=0\ \text{for both}.
 $$
 
-An isometry of the form therefore carries a spectrally regular null element to a spectrally degenerate one. A stratum of the proposed plane would not be stable under the group that defines the plane's first axis, and a subdivision that a group destroys is not a subdivision of the object the group acts on.
+An isometry of the form therefore carries a Radial null element to a Non-Radial one. A stratum of the proposed plane would not be stable under the group that defines the plane's first axis, and a subdivision that a group destroys is not a subdivision of the object the group acts on.
 
 The second reason is that the K value is not a coefficient of the characteristic polynomial. Take $Q_t=1$ with the two vector parts $(i,0,0)$ and $(1,i,i)$. Both give $B^{2}=-1$ and $N=0$, so both have the same polynomial $X^{2}-2X$ and the same spectrum $\{0,2\}$, and their values are
 
@@ -370,7 +370,7 @@ so the square of the vector part stays $1$, as it must, and the value moves from
 
 The fourth reason is that every stratum meets both spectral types, and one stratum meets only one.
 
-| K stratum | real dimension | spectrally degenerate witness | spectrally regular witness |
+| K stratum | real dimension | Non-Radial witness | Radial witness |
 | --- | --- | --- | --- |
 | positive region | $8$ | $e_t$, with $B^{2}=0$ | $e_t+\tfrac12\vec e_x$, with $B^{2}=\tfrac14$ |
 | negative region | $8$ | $\vec e_x+i\vec e_y$, with $B^{2}=0$ | $\vec e_x$, with $B^{2}=1$ |
@@ -575,9 +575,9 @@ $$
 
 so the three K strata are the three classes of the state space. Positive is the interior of the Bloch ball, the mixed states. Null is the sphere $\lvert\vec s_{\Psi}\rvert=1$, the pure states. Negative is the exterior, the set of unit-weight Hermitian elements that are not positive and therefore are not states.
 
-The reading is that the weight measures mixedness, and that a pure state has none of it. The value is largest at the maximally mixed state $\tfrac12e_t$, where it is $\tfrac14$, and it vanishes exactly on the pure states. A pure state is a zero divisor and a doubly null element at once, and the third statement is that it is spectrally regular: on the doubly null set $B^{2}=-Q_t^{2}\neq0$, so the two eigenvalues are distinct.
+The reading is that the weight measures mixedness, and that a pure state has none of it. The value is largest at the maximally mixed state $\tfrac12e_t$, where it is $\tfrac14$, and it vanishes exactly on the pure states. A pure state is a zero divisor and a doubly null element at once, and the third statement is that it is Radial: on the doubly null set $B^{2}=-Q_t^{2}\neq0$, so the two eigenvalues are distinct.
 
-The three statements are one. The purity, the vanishing of the weight and the vanishing of the algebraic norm are the vanishing of the determinant. The spectral regularity is the statement that a rank-one two-by-two matrix has eigenvalues one and zero, which never coincide. So the entry's coincidences are the coincidences of the determinant.
+The three statements are one. The purity, the vanishing of the weight and the vanishing of the algebraic norm are the vanishing of the determinant. The Radiality is the statement that a rank-one two-by-two matrix has eigenvalues one and zero, which never coincide. So the entry's coincidences are the coincidences of the determinant.
 
 The boundary. The state slice and the Bloch ball are the informational sector's reading, and the entry uses them as given. That a pure state has no weight is a statement about the determinant, and the name *mixedness* is a reading of the determinant on the unit-weight slice.
 
@@ -670,7 +670,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 | the cone | $P_K=\{\lvert Q_t\rvert\ge\lVert\vec Q\rVert\}$; closed and star-shaped, neither convex nor pointed |
 | the transitivity | $\mathrm{U}(1,3)$ acts transitively on $\mathcal K\setminus\{0\}$ |
 | the doubly null set | $\mathcal K_{\mathrm d}=\mathbb{C}^{\times}\cdot(e_t+iS^{2})$, dimension $4$, the union of the corner lines $\mathbb{C}(e_t+i\vec u)$ |
-| the doubly null element | $\tilde\Pi_{\mathrm{id},\vec u}=\tfrac12(e_t+i\vec u)$, an idempotent; spectrally regular, $B^{2}=-Q_t^{2}\neq0$ |
+| the doubly null element | $\tilde\Pi_{\mathrm{id},\vec u}=\tfrac12(e_t+i\vec u)$, an idempotent; Radial, $B^{2}=-Q_t^{2}\neq0$ |
 | the isotropic units | $\mathcal K_{\mathrm u}$, dimension $7$, open and dense in $\mathcal K$; $N$ takes every non-zero value there |
 | positive implies invertible | no positive element is a zero divisor; every zero divisor has $\mathrm{Kr}\le0$, with equality on $\mathcal K_{\mathrm d}$ |
 | the converses | fail: $e_t+2\vec e_x$ negative unit, $e_t+\vec e_x$ null unit, $\vec e_x+i\vec e_y$ negative zero divisor |
@@ -725,7 +725,7 @@ The form itself. [Comparison of the Four Products, Their Forms and Their Halves]
 
 The geometry of the level sets. [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) carries the complex hyperbolic ball, its boundary and the real hyperbolic slice. [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) carries the group and its action.
 
-The algebraic partition. [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) carries the multiplicative norm and the zero-divisor cone. [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) carries the operator ranks. [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) carries the two-sided operator and the annihilators.
+The algebraic partition. [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) carries the multiplicative norm and the zero-divisor cone. [Relations between the N Norm and the Invertible and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-invertible-and-radial-strata.html) carries the operator ranks. [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) carries the two-sided operator and the annihilators.
 
 The earlier entries of the category. *The H Norm: Amplitude and Frame* reads amplitude and frame. *The N Norm: Mass, Angle and the Cone* reads mass, angle and the cone. The partition of the tenth section is read in five entries, from *The Partition: Two Invariants and Four Regimes* to *The Vacuum and the Nilpotent Ladder*. This entry is the fourth and last of the four norms and it closes the norm family.
 

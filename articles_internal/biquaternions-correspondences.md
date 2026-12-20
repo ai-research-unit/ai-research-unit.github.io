@@ -96,7 +96,7 @@ so that $\vec e_x\wedge\vec e_y=\vec e_z$ and the structure constants are the Le
 | $\mathfrak{h}$ | Cartan subalgebra | $\mathbb{B}_C$ read over $\mathbb{R}$, basis $e_t,ie_t$; equally $\operatorname{span}\{e_t,i\vec e_z\}$ | $2$ | $(0,0,2)$ |
 | $\mathfrak{b}_0$ | Borel of $\mathfrak{sl}(2,\mathbb{R})$ | $\operatorname{span}\{i\vec e_x,\ \vec e_y+i\vec e_z\}$; the second generator is nilpotent | $2$ | $(1,0,1)$ |
 | $\mathfrak{b}$ | Borel of $\mathfrak{gl}(2,\mathbb{R})$ | $\operatorname{span}\{e_t,\ i\vec e_x,\ \vec e_y+i\vec e_z\}$ | $3$ | $(1,0,2)$ |
-| $\mathfrak{n}$ | maximal nilpotent | $\mathbb{R}(\vec e_y+i\vec e_z)$, or $\mathbb{R}(\vec e_y+i\vec e_x)$; both are $N$-degenerate | $1$ | $(0,0,1)$ |
+| $\mathfrak{n}$ | maximal nilpotent | $\mathbb{R}(\vec e_y+i\vec e_z)$, or $\mathbb{R}(\vec e_y+i\vec e_x)$; both are Non-Invertible | $1$ | $(0,0,1)$ |
 
 The bracket identity $[i\vec e_x,\vec e_y+i\vec e_z]=\vec e_y+i\vec e_z$ is what makes $\mathfrak{b}_0$ a Borel: the nilpotent line is the eigenspace of the semisimple generator $i\vec e_x$ with eigenvalue one.
 
@@ -110,7 +110,7 @@ The first row is the model of the whole table. The Lorentz group is a group of o
 | $SO_{+}(1,3)\rtimes\langle\natural\rangle$ | the Lorentz group with one reflection adjoined | $\mathrm{Hp}_{\tilde U}$ with $N(\tilde U)=1$ together with $\natural$, which on $\mathbb{B}_{\Xi_{\mathrm{nps}}}$ is $\operatorname{diag}(1,-1,-1,-1)$ | two components |
 | $O(1,3)$ | the full Lorentz group | not a group of two-sided multiplications: see the remark below the table | four components |
 | $G=\mathbb{B}^{\times}_1$ | the group of unit-norm biquaternions | $\{\tilde Q:N(\tilde Q)=1\}$; the parent of the Lorentz group, see Table 3b | level set |
-| $\mathbb{B}^{\times}$ | the group of invertibles | $\{\tilde Q:N(\tilde Q)\neq0\}$, the $\natural$-regular set | level set |
+| $\mathbb{B}^{\times}$ | the group of invertibles | $\{\tilde Q:N(\tilde Q)\neq0\}$, the invertible set | level set |
 | $\mathbb{C}^{\times}$ | the scalars | $\mathbb{B}_C\setminus\{0\}$ | subset |
 | $\mathbb{H}^{\times}$ | the quaternion units | $\mathbb{B}_H\setminus\{0\}=\mathbb{R}_{>0}\cdot Sp(1)$ | subset |
 | $GL(2,\mathbb{R})$ | real units | $\mathbb{B}_{\sigma_{\mathrm{split}}}\setminus\{0\}=\{\tilde Q\in\mathbb{B}_{\sigma_{\mathrm{split}}}:N(\tilde Q)\neq0\}$ | subset |

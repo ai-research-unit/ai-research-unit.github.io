@@ -432,6 +432,6 @@ The four involuted forms together with the pseudo-form carry exactly the sixteen
 - Todd A. Ell and Stephen J. Sangwine, "Quaternion involutions and anti-involutions", *Computers & Mathematics with Applications* **53** (2007), 137–143, for the involutions $q^{\eta}$ and their algebra.
 - Clive Cheong Took and Danilo P. Mandic, "Augmented second-order statistics of quaternion random signals", *Signal Processing* **91** (2011), 214–224, for the augmented statistics and the widely linear model.
 - Danilo P. Mandic and Vanessa Su Lee Goh, *Complex Valued Nonlinear Adaptive Filters: Noncircularity, Widely Linear and Neural Models* (Wiley, 2009), for the complex case that the quaternion case generalises.
-- Bernard Picinbono, "Second-order complex random vectors and normal distributions", *IEEE Transactions on Signal Processing* **44** (1996), 2637–2640, for the pseudo-covariance and the circularity of the complex case.
+- Bernard Picinbono, "Second-order complex random vectors and normal distributions", *IEEE Transactions on Signal Processing* **44** (1996), 2637–2640, for the pseudo-covariance and the Non-Radiality of the complex case.
 - Peter J. Schreier and Louis L. Scharf, *Statistical Signal Processing of Complex-Valued Data: The Theory of Improper and Noncircular Signals* (Cambridge University Press, 2010), for the duality between the complex and the real second-order descriptions.
 - John Voight, *Quaternion Algebras* (Springer, 2021), for the algebra and its automorphisms.

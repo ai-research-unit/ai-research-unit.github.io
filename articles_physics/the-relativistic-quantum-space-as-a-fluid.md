@@ -7,7 +7,7 @@
 
 The claim of this article is that the object of the relativistic quantum theory of this corpus is a fluid, and that the fluid is not a model laid over the theory but the algebra's own factorisation of one element. The object is one element $\tilde\Xi$ of $\mathbb{B}$ at each event. Its polar word writes that element as four factors. Each factor is a variable a fluid is described by: a density, a velocity, a spin direction and an action. The word consumes every real datum of the element, so the reading adds no field and loses no datum.
 
-Three statements follow, and the article takes them in order. The reading is exact where it exists, because the word is a bijection on the invertibles of the algebra. The reading has a domain, because the word exists iff $N(\tilde\Xi)\neq0$, and the locus where it fails is the zero-divisor cone. The reading has a price, and the price is that domain: every statement of this reading is a statement about the $N$-regular field.
+Three statements follow, and the article takes them in order. The reading is exact where it exists, because the word is a bijection on the invertibles of the algebra. The reading has a domain, because the word exists iff $N(\tilde\Xi)\neq0$, and the locus where it fails is the zero-divisor cone. The reading has a price, and the price is that domain: every statement of this reading is a statement about the Invertible field.
 
 What the reading does not do is stated near the end. It is not second quantization, not thermodynamics, not a hidden-variable ontology, and not a superfluid in the condensed-matter sense. Each of those four is a distinct subject with its own article elsewhere in the corpus, and the fluid of this reading is none of them.
 
@@ -69,7 +69,7 @@ $$
 \tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}e_t+\sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r},
 $$
 
-with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$, $\theta_{\mathrm{rap}}\ge0$ and $\theta_{\mathrm{rot}}\in[0,2\pi]$. The derivation is in [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html) and [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html); this article takes the word as given and reads it.
+with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$, $\theta_{\mathrm{rap}}\ge0$ and $\theta_{\mathrm{rot}}\in[0,2\pi]$. The derivation is in [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html) and [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html); this article takes the word as given and reads it.
 
 ### The four variables
 
@@ -115,7 +115,7 @@ The scalar case closes because the boost has nothing to carry. With a central fi
 
 **The spinor case does not close, and the failure is structural.** The derivative of the word separates into four brackets — scale, phase, boost connection, rotor connection — of four different algebraic types. The equation constrains them. No rule of the algebra fixes one from another, because the types are distinct. The non-closure is the underdetermination of the spin-half-fluid formulation, and it is the subject of [The Non-Uniqueness of the Spin-Half Fluid](the-non-uniqueness-of-the-spin-half-fluid.html).
 
-## The Domain: N-Regularity
+## The Domain: Invertibility
 
 **The word is a parametrisation of the invertibles of the algebra, so it exists exactly on the invertibles.** The quaternionic norm is the determinant of the $2\times2$ image, and the invertibles are the elements of nonzero norm,
 
@@ -173,7 +173,7 @@ The one place the vocabulary pays is the nodal set. The quantisation of circulat
 
 ## What Is Established and What Is Interpretation
 
-Established. That the field is one element with eight real data and no hidden structure. That the word is a bijection between the $N$-regular elements and the eight parameters, so the fluid's variables are a re-coordinatisation. That the four factors are of four algebraic types and that each is read by a different bilinear. That the current reads the scale and the boost and the spin reads the scale and the rotor, with the phase in neither. That the word exists exactly on the invertibles, and that the cone is the nodal set in the scalar case and strictly larger in the spinor case. That the two-factor decomposition survives on the cone.
+Established. That the field is one element with eight real data and no hidden structure. That the word is a bijection between the Invertible elements and the eight parameters, so the fluid's variables are a re-coordinatisation. That the four factors are of four algebraic types and that each is read by a different bilinear. That the current reads the scale and the boost and the spin reads the scale and the rotor, with the phase in neither. That the word exists exactly on the invertibles, and that the cone is the nodal set in the scalar case and strictly larger in the spinor case. That the two-factor decomposition survives on the cone.
 
 Interpretation. That this reading deserves the name of a fluid. The count and the types make it a canonical re-coordinatisation; they do not by themselves make the variables a fluid's. The physical identification — scale as density, boost as velocity, rotor as spin, phase gradient as momentum — is the programme's step, and it is taken here once and used throughout the reading. It is supported by the limits: in the non-relativistic limit the pair becomes the Madelung system, and in the tensor formulation of the spinor case the same variables appear under other names.
 
@@ -226,4 +226,4 @@ The family is thirty-six articles in three places. This one opens the eight that
 - Peter R. Holland, *The Quantum Theory of Motion* (Cambridge University Press, 1993), for the fluid formulation and its relativistic extension.
 - Erwin Madelung, "Quantentheorie in hydrodynamischer Form," *Zeitschrift für Physik* **40** (1926) 322–326, for the non-relativistic pair that the scalar case reduces to.
 - Luca Fabbri, *Dirac Theory in Hydrodynamic Form* (2023), for the non-uniqueness of the spin-half-fluid system.
-- The companion articles: [Criterion for a Fluid Equation: One Polar Coordinate's Euler–Lagrange Equation, Not a Combination](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html), The Spin-Zero Fluid, The Spin-Half Fluid and the Takabayasi Correspondence, [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html).
+- The companion articles: [Criterion for a Fluid Equation: One Polar Coordinate's Euler–Lagrange Equation, Not a Combination](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html), The Spin-Zero Fluid, The Spin-Half Fluid and the Takabayasi Correspondence, [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), [Relations between the N Norm and the Invertible and Radial Strata: The Partition and the Four Regimes](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html).

@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-non-uniqueness-of-the-spin-half-fluid_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
 The word is a section of a map and not the map, and "the spin-half fluid" is three choices made on top of it. The map takes eight parameters to one element. The word chooses the ranges that make the map injective, and it chooses nothing else: every fluid variable is a function of the element and none of the element. That is what makes the reading a re-coordinatisation. What it does not do is fix the fluid, because a fluid also needs a density normalisation, a split of the current into a transport and a bound part, and a transport equation for the spin. The algebra supplies the first two up to a choice and does not supply the third at all.
@@ -11,7 +13,7 @@ The three choices are independent and each has a literature. The density can be 
 
 None of the three is arbitrary, and that is the article's second point. Each choice is constrained: the density must be the one the conservation law conserves, the split must reproduce the current, and the subsidiary condition must be compatible with the field equation. The freedom is a freedom of parametrisation inside a constraint, not a licence.
 
-The sign $\varepsilon$ that the polar articles carry looks like a choice and is not one: it is a function of four of the word's parameters, it is $\pm1$ exactly on the degenerate stratum, a statement [The Sign ε and the Rigidity Constraint on Σ₁₀](the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10.html)
+The sign $\varepsilon$ that the polar articles carry looks like a choice and is not one: it is a function of four of the word's parameters, it is $\pm1$ exactly on the degenerate stratum, a statement [The Sign ε and the Rigidity Constraint on the Invertible Non-Radial Stratum](the-sign-epsilon-and-the-rigidity-constraint-on-the-invertible-non-radial-stratum.html)
 turns into a theorem, and the continuous word does not carry it as data. The last section states this because a reader who has met the sign in the Dirac literature will expect it to be a branch label that a formulation may choose.
 
 ## The Map and the Section
@@ -127,7 +129,7 @@ so it is complex off the orthogonal locus, it vanishes at a rotor angle of a hal
 
 A reader who expects a branch label is not wrong, and the label has moved. In the standard spinor treatment the sign of the energy is a label of the solution, carried outside the spinor and chosen by the representation. Here the amplitude is positive and the phase's range is a half turn, so the sign has no separate slot: it appears as the sign of the scalar part relative to the modulus, which is $\varepsilon$. The word's ranges are what put it there.
 
-The consequence is that the word cannot be "continued" through $\varepsilon=0$ by a relabelling. A formulation with a signed amplitude would pass through zero and change sign; this one has $\varrho>0$ and the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}$ never vanishes on the $N$-regular set, so $\varepsilon$ has no zero to cross. The sign changes only on the locus where $\varepsilon$ is complex, and there it is not a sign.
+The consequence is that the word cannot be "continued" through $\varepsilon=0$ by a relabelling. A formulation with a signed amplitude would pass through zero and change sign; this one has $\varrho>0$ and the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}$ never vanishes on the Invertible set, so $\varepsilon$ has no zero to cross. The sign changes only on the locus where $\varepsilon$ is complex, and there it is not a sign.
 
 **The article therefore counts three choices and not four.** The density, the split and the subsidiary condition are choices; the sign is derived. That is the whole of the article's answer to the question of how many spin fluids one field admits.
 
@@ -179,4 +181,4 @@ On top of the word a fluid needs three choices: which density is conserved, how 
 - F. Halbwachs, P. Hillion and J.-P. Vigier, "Lagrangian formulation of the rotational hydrodynamical model of spinning particles," *Il Nuovo Cimento* 33 (1964) 221, for the spin-half fluid's kinematics in a different variable set.
 - Walter Gordon, "Der Comptoneffekt nach der Schrödingerschen Theorie," *Zeitschrift für Physik* 40 (1926) 117–133, for the decomposition whose freedom the split inherits.
 - David Hestenes, "Space–time structure of the Dirac theory," in *Clifford Algebras and their Applications in Mathematical Physics* (Reidel, 1986), for the rotor reading of the spinor.
-- The companion articles: [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), The Dirac Equation in Biquaternionic Polar Variables, The Spin-Half Fluid of the Biquaternion Dirac Field, The Spin-Half Fluid and the Takabayasi Correspondence, [The Current Algebra](the-current-algebra.html), [The Sign ε and the Rigidity Constraint on Σ₁₀](the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10.html).
+- The companion articles: [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), The Dirac Equation in Biquaternionic Polar Variables, The Spin-Half Fluid of the Biquaternion Dirac Field, The Spin-Half Fluid and the Takabayasi Correspondence, [The Current Algebra](the-current-algebra.html), [The Sign ε and the Rigidity Constraint on the Invertible Non-Radial Stratum](the-sign-epsilon-and-the-rigidity-constraint-on-the-invertible-non-radial-stratum.html).

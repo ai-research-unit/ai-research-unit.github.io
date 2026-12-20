@@ -1,5 +1,7 @@
 # __The Three Strata of the Complex Algebra__
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
 The complex algebra carries two predicates on an element $z$: the **modulus predicate** $M(z)=|z|^2\neq0$, which decides invertibility, and the **spectral predicate** $B(z)=b^2\neq0$, which decides whether the two eigenvalues are distinct. The pair of truth values cuts the algebra into four parts, the **strata** $\Sigma_{ij}$. In $\mathbb{C}$ three of them are non-empty and the fourth is empty:
@@ -13,13 +15,13 @@ $$
 
 The missing stratum would consist of non-zero elements of vanishing modulus, and the complex algebra has none.
 
-This article defines the strata, proves the partition and the identifications, describes each stratum, computes the closures and the dimensions, and records the absence of a defective stratum. It accompanies *Spectral Regularity and Degeneracy in the Complex Algebra* and *Relations between the Modulus and Spectral Regularity and Degeneracy*.
+This article defines the strata, proves the partition and the identifications, describes each stratum, computes the closures and the dimensions, and records the absence of a defective stratum. It accompanies *Radial and Non-Radial Splits in the Complex Algebra* and *Relations between the Modulus and the Invertible and Radial Strata*.
 
-**Conventions.** The algebra is $\mathbb{C}=\mathbb{R}[i]/(i^2+1)$; the element is $z=t+bi$ with $t,b\in\mathbb{R}$, the conjugation is $\bar z=t-bi$, the modulus squared is $|z|^2=z\bar z=t^2+b^2$, and $b^2$ is the square of the imaginary part. The companion articles write $Q=q+iq'$ and $\langle Q\rangle_*=Q\bar Q$; the translation is $t=q$, $b=q'$, $|z|^2=\langle Q\rangle_*$. The eigenvalue criterion and the characteristic polynomial are those of *Spectral Regularity and Degeneracy in the Complex Algebra*; the comparison of the predicates is *Relations between the Modulus and Spectral Regularity and Degeneracy*.
+**Conventions.** The algebra is $\mathbb{C}=\mathbb{R}[i]/(i^2+1)$; the element is $z=t+bi$ with $t,b\in\mathbb{R}$, the conjugation is $\bar z=t-bi$, the modulus squared is $|z|^2=z\bar z=t^2+b^2$, and $b^2$ is the square of the imaginary part. The companion articles write $Q=q+iq'$ and $\langle Q\rangle_*=Q\bar Q$; the translation is $t=q$, $b=q'$, $|z|^2=\langle Q\rangle_*$. The eigenvalue criterion and the characteristic polynomial are those of *Radial and Non-Radial Splits in the Complex Algebra*; the comparison of the predicates is *Relations between the Modulus and the Invertible and Radial Strata*.
 
 ## The Definition and the Partition
 
-**Definition (the strata).** For $i,j\in\{0,1\}$, let $\Sigma_{ij}$ be the set of elements that are modulus-regular if $i=1$ and modulus-degenerate if $i=0$, and spectrally regular if $j=1$ and spectrally degenerate if $j=0$. Explicitly,
+**Definition (the strata).** For $i,j\in\{0,1\}$, let $\Sigma_{ij}$ be the set of elements that are modulus-regular if $i=1$ and modulus-degenerate if $i=0$, and Radial if $j=1$ and Non-Radial if $j=0$. Explicitly,
 
 $$
 \Sigma_{11}=\{M\neq0,\ B\neq0\},\quad
@@ -55,7 +57,7 @@ $$
 
 *Proof.* $M(i)=1$ and $B(i)=1$; $M(1)=1$ and $B(1)=0$; $M(0)=B(0)=0$. The emptiness of $\Sigma_{01}$ is the theorem.
 
-**Remark (the names).** $\Sigma_{11}$ is the **doubly regular** stratum, $\Sigma_{10}$ is the **modulus-regular, spectrally degenerate** stratum, and $\Sigma_{00}$ is the **doubly degenerate** stratum. The empty stratum would be the modulus-degenerate, spectrally regular stratum, the combination forbidden by definiteness.
+**Remark (the names).** $\Sigma_{11}$ is the **doubly regular** stratum, $\Sigma_{10}$ is the **modulus-regular, Non-Radial** stratum, and $\Sigma_{00}$ is the **doubly degenerate** stratum. The empty stratum would be the modulus-degenerate, Radial stratum, the combination forbidden by definiteness.
 
 ## The Doubly Regular Stratum
 
@@ -67,7 +69,7 @@ $$
 
 *Proof.* $M\neq0$ gives invertibility, and $B\neq0$ gives distinct eigenvalues. The eigenbasis is that of *Eigenvalue Decomposition and Eigenbasis of a Complex Number*.
 
-## The Modulus-Regular, spectrally degenerate stratum
+## The Modulus-Regular, Non-Radial stratum
 
 **Proposition (the description).** $\Sigma_{10}=\mathbb{R}^\times=(-\infty,0)\cup(0,\infty)$ is the punctured real axis. It is the union of two open rays, it has real dimension $1$, and it is not open in $\mathbb{C}$; it is open in the real axis and locally closed in the plane.
 
@@ -97,15 +99,15 @@ $$
 
 *Proof.* $M=0$ forces $z=0$, and $B(0)=0$; hence no element has $M=0$ and $B\neq0$.
 
-**Remark (what the empty stratum would be).** The stratum would consist of non-zero elements whose modulus vanishes and whose imaginary part does not. In the split-complex algebra such elements exist: the two null lines $t=\pm b$ away from the origin have $M=t^2-b^2=0$ and $B=b^2\neq0$. In the biquaternion algebra they also exist; see *The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements*. The emptiness of $\Sigma_{01}$ is therefore the exact expression of the definiteness of the complex modulus.
+**Remark (what the empty stratum would be).** The stratum would consist of non-zero elements whose modulus vanishes and whose imaginary part does not. In the split-complex algebra such elements exist: the two null lines $t=\pm b$ away from the origin have $M=t^2-b^2=0$ and $B=b^2\neq0$. In the biquaternion algebra they also exist; see *The Non-Invertible Radial Stratum: Scaled Idempotent Elements*. The emptiness of $\Sigma_{01}$ is therefore the exact expression of the definiteness of the complex modulus.
 
-**Remark (the two names).** The potency names collapse here. $\Sigma_{01}$ is empty, so no idempotent name is asserted; $\Sigma_{00}=\{0\}$, so the nilpotent name is the trivial one; and the elements of $\Sigma_{10}$ are the scalars $t\neq0$, which are the scaled unipotents $t e_t$. The tetrad of *The N-Regular, spectrally regular stratum: Apotent Elements* has therefore two members in $\mathbb{C}$: apotent and scaled unipotent.
+**Remark (the two names).** The potency names collapse here. $\Sigma_{01}$ is empty, so no idempotent name is asserted; $\Sigma_{00}=\{0\}$, so the nilpotent name is the trivial one; and the elements of $\Sigma_{10}$ are the scalars $t\neq0$, which are the scaled unipotents $t e_t$. The tetrad of *The Invertible Radial Stratum: Apotent Elements* has therefore two members in $\mathbb{C}$: apotent and scaled unipotent.
 
 ## The Absence of a Defective Stratum
 
 **Theorem (no defective element).** Every element of $\mathbb{C}$ is semisimple. The minimal polynomial over $\mathbb{R}$ is $X-t$ on the real axis and $X^2-2tX+M$ off it, and it is squarefree in both cases.
 
-*Proof.* This is the theorem of *Spectral Regularity and Degeneracy in the Complex Algebra*, §*Eigenspaces and Semisimplicity*.
+*Proof.* This is the theorem of *Radial and Non-Radial Splits in the Complex Algebra*, §*Eigenspaces and Semisimplicity*.
 
 **Corollary (no defective stratum).** The spectral-degenerate set $\Sigma_{10}\cup\Sigma_{00}=\mathbb{R}$ contains no defective element and no non-zero nilpotent element. The partition into strata is not refined by the Jordan type.
 
@@ -151,7 +153,7 @@ and each difference of consecutive closures is the union of the lower strata. Th
 
 ## Summary
 
-The two predicates $M\neq0$ and $B\neq0$ cut the complex algebra into four strata. Three are non-empty: $\Sigma_{11}=\mathbb{C}\setminus\mathbb{R}$, the doubly regular stratum; $\Sigma_{10}=\mathbb{R}^\times$, the modulus-regular and spectrally degenerate stratum; and $\Sigma_{00}=\{0\}$, the doubly degenerate stratum. The fourth, $\Sigma_{01}$, is empty, because $M=0$ forces $z=0$ and $B(0)=0$.
+The two predicates $M\neq0$ and $B\neq0$ cut the complex algebra into four strata. Three are non-empty: $\Sigma_{11}=\mathbb{C}\setminus\mathbb{R}$, the doubly regular stratum; $\Sigma_{10}=\mathbb{R}^\times$, the modulus-regular and Non-Radial stratum; and $\Sigma_{00}=\{0\}$, the doubly degenerate stratum. The fourth, $\Sigma_{01}$, is empty, because $M=0$ forces $z=0$ and $B(0)=0$.
 
 The doubly regular stratum is the complement of the real axis, open and dense, with two connected components, the upper and lower half-planes. Every element is invertible with two distinct eigenvalues and the distinguished eigenbasis $(1,-i),(1,i)$. The stratum $\Sigma_{10}$ is the punctured real axis, two open rays; every element is a real unit, its spectrum is a singleton, its minimal polynomial is $X-t$, and every basis is an eigenbasis. The stratum $\Sigma_{00}$ is the origin, the only non-invertible, the only modulus-degenerate element and the only point at which both predicates fail.
 
@@ -167,18 +169,18 @@ The closures are $\overline{\Sigma_{11}}=\mathbb{C}$, $\overline{\Sigma_{10}}=\m
 | $B(z)=b^2$ | the square of the imaginary part, the second predicate |
 | $\Sigma_{ij}$ | the stratum with $M\neq0$ iff $i=1$ and $B\neq0$ iff $j=1$ |
 | $\Sigma_{11}$ | doubly regular: $\mathbb{C}\setminus\mathbb{R}$ |
-| $\Sigma_{10}$ | modulus-regular, spectrally degenerate: $\mathbb{R}^\times$ |
-| $\Sigma_{01}$ | modulus-degenerate, spectrally regular: empty |
+| $\Sigma_{10}$ | modulus-regular, Non-Radial: $\mathbb{R}^\times$ |
+| $\Sigma_{01}$ | modulus-degenerate, Radial: empty |
 | $\Sigma_{00}$ | doubly degenerate: $\{0\}$ |
 
 ## Further Reading
 
-- [Spectral Regularity and Degeneracy in the Complex Algebra](spectral-regularity-and-degeneracy-in-the-complex-algebra.html), for the spectral criterion, the discriminant and semisimplicity.
+- [Radial and Non-Radial Splits in the Complex Algebra](radial-and-non-radial-splits-in-the-complex-algebra.html), for the spectral criterion, the discriminant and semisimplicity.
 - [Eigenvalue Decomposition and Eigenbasis of a Complex Number](eigenvalue-decomposition-and-eigenbasis-of-a-complex-number.html), for the eigenbasis and the spectral idempotents of the first stratum.
-- [Relations between the Modulus and Spectral Regularity and Degeneracy](relations-between-the-modulus-and-spectral-regularity-and-degeneracy.html), for the nesting of the two predicates and the comparison of the invariants.
+- [Relations between the Modulus and the Invertible and Radial Strata](relations-between-the-modulus-and-the-invertible-and-radial-strata.html), for the nesting of the two predicates and the comparison of the invariants.
 - [Complex Norm and Invertibility](complex-norm-and-invertibility.html), for the modulus, the invertibles and the three-way classification.
 - [Complex Algebra](complex-algebra.html), for the algebra and the real and imaginary subspaces.
-- [The N-Regular, spectrally regular stratum: Apotent Elements](the-n-regular-spectrally-regular-stratum-apotent-elements.html), for the analogue of $\Sigma_{11}$ in the biquaternion algebra.
-- [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html), for the analogue of $\Sigma_{10}$ and its unipotent stratum.
-- [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html), for the analogue of $\Sigma_{00}$ and its nilpotent stratum.
-- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), for the non-empty analogue of the empty stratum $\Sigma_{01}$.
+- [The Invertible Radial Stratum: Apotent Elements](the-invertible-radial-stratum-apotent-elements.html), for the analogue of $\Sigma_{11}$ in the biquaternion algebra.
+- [The Invertible Non-Radial Stratum: Scaled Unipotent Elements](the-invertible-non-radial-stratum-scaled-unipotent-elements.html), for the analogue of $\Sigma_{10}$ and its unipotent stratum.
+- [The Non-Invertible Non-Radial Stratum: Nilpotent Elements](the-non-invertible-non-radial-stratum-nilpotent-elements.html), for the analogue of $\Sigma_{00}$ and its nilpotent stratum.
+- [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](the-non-invertible-radial-stratum-scaled-idempotent-elements.html), for the non-empty analogue of the empty stratum $\Sigma_{01}$.

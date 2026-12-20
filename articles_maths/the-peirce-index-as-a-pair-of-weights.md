@@ -251,6 +251,6 @@ So one axis, one pair of idempotents and one Peirce basis serve both spins, beca
 - [The Carriers, the Representation, the Spin and the Closure](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers, the criterion of irreducibility and the weights at a general axis
 - [The Clebsch–Gordan Decomposition of the Biquaternion Algebra](the-clebsch-gordan-decomposition-of-the-biquaternion-algebra.html), for the series $\mathbb{B}=V_{1/2}\otimes V_{1/2}=V_1\oplus V_0$
 - [The Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html), for the carrier $\mathfrak{k}$, the cross product and the three weights
-- [The Spin-Half Biquaternion Space and Spectral Regularity](the-spin-half-biquaternion-space-and-spectral-regularity.html), for the plane as a corner line
+- [The Spin-Half Biquaternion Space and the Radial Split](the-spin-half-biquaternion-space-and-the-radial-split.html), for the plane as a corner line
 - [Operator Chirality on the Biquaternion Algebra](operator-chirality-on-the-biquaternion-algebra.html), for the identity $\tfrac12(\mathrm I+L_{i\vec u_{\mathrm r}})=L_{\tilde\Pi_{\mathrm{id},+}}$ and the two slots
 - [The Peirce Coordinates of the Vector Part](the-peirce-coordinates-of-the-vector-part.html), for the table of a vector in this basis

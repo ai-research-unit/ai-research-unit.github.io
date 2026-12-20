@@ -150,7 +150,7 @@
 <!-- the regular module, the polarized and unpolarized modules, the Pauli module and the category of modules; read as the algebra acting on itself, the state space of the qubit, the pair of chiralities, and the statement that there is one simple module and many descriptions, which is why a spin cannot be a label on a module. -->
 
 <a href="articles_physics/the-spectrum-and-the-two-modes.html">The Spectrum and the Two Modes</a>
-<!-- the spectrum, the centraliser, the semisimple–nilpotent split, the eigenbasis, the worked examples and the Jordan basis; read as the eigenvalue pair that is the two frequencies, the eigenbasis that is the frame separating them, the centraliser that is what no frame can change, the Jordan basis that a degenerate element forbids, and the difference between spectral regularity and invertibility. -->
+<!-- the spectrum, the centraliser, the semisimple–nilpotent split, the eigenbasis, the worked examples and the Jordan basis; read as the eigenvalue pair that is the two frequencies, the eigenbasis that is the frame separating them, the centraliser that is what no frame can change, the Jordan basis that a degenerate element forbids, and the difference between Radiality and invertibility. -->
 
 <a href="articles_physics/biorthogonal-quantum-mechanics-and-the-biquaternion-spectrum.html">Biorthogonal Quantum Mechanics and the Biquaternion Spectrum</a>
 <!-- A non-normal element still has a spectral decomposition. What it loses is the orthogonality of the two pieces. The eigenvalues stay distinct, the two idempotents stay complete and orthogonal as idempotents, but the idempotents are no longer Hermitian, and the two eigendirections are no longer orthogonal in the Hilbert space of the algebra. -->
@@ -163,10 +163,10 @@
 <!-- the four forms and the four algebraic norms; read as the interval, the weight, the pairing and the volume, with the four norms as the four signed measures of one element, their inertias, and the reason one of them carries the mass shell. -->
 
 <a href="articles_physics/the-h-norm-amplitude-and-frame.html">The H Norm: Amplitude and Frame</a>
-<!-- the polar decomposition of a biquaternion, the two-factor pair and, on the N-regular elements, the complete polar decomposition with its four factors; read as amplitude times frame, the amplitude as the modulus the frame cannot change, the operator-to-state map, and the split of an element into what it is and how it is oriented. -->
+<!-- the polar decomposition of a biquaternion, the two-factor pair and, on the Invertible elements, the complete polar decomposition with its four factors; read as amplitude times frame, the amplitude as the modulus the frame cannot change, the operator-to-state map, and the split of an element into what it is and how it is oriented. -->
 
 <a href="articles_physics/the-n-norm-mass-angle-and-the-cone.html">The N Norm: Mass, Angle and the Cone</a>
-<!-- N-regularity and N-degeneracy, the two N sectors, the two polar decompositions, the meaning of N regularity and degeneracy; read as the norm that is the mass squared, the polar word as mass, angle and sign, the quaternion, Hamilton and Cartan pairings as the three splits of one word, the exponential and its boundary, the zero-divisor cone as the massless boundary and the massless limit as a boundary value. -->
+<!-- Invertibility and Non-Invertibility, the two N sectors, the two polar decompositions, the meaning of N regularity and degeneracy; read as the norm that is the mass squared, the polar word as mass, angle and sign, the quaternion, Hamilton and Cartan pairings as the three splits of one word, the exponential and its boundary, the zero-divisor cone as the massless boundary and the massless limit as a boundary value. -->
 
 
 #### The two ledgers
@@ -179,26 +179,26 @@
 
 #### The Spectral Strata and the N Norm
 
-<a href="articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes</a>
-<!-- the relations between the N norm and spectral regularity, the two invariants and the four regimes read together; the independence of the two conditions, the walls and the chain, the two decompositions and the two operators; the four regimes named with their four potency names: mass in motion apotent, the light ray a scaled idempotent, the rest frame a scaled unipotent, the vacuum and the ladder a nilpotent. -->
+<a href="articles_physics/relations-between-the-n-norm-and-the-invertible-and-radial-strata.html">Relations between the N Norm and the Invertible and Radial Strata: The Partition and the Four Regimes</a>
+<!-- the relations between the N norm and the Radial Split, the two invariants and the four regimes read together; the independence of the two conditions, the walls and the chain, the two decompositions and the two operators; the four regimes named with their four potency names: mass in motion apotent, the light ray a scaled idempotent, the rest frame a scaled unipotent, the vacuum and the ladder a nilpotent. -->
 
-<a href="articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Two Indefinite Slices, Dimensions, Mass and Purity</a>
+<a href="articles_physics/relations-between-the-n-norm-and-the-invertible-and-radial-strata-the-two-indefinite-slices.html">Relations between the N Norm and the Invertible and Radial Strata: The Two Indefinite Slices, Dimensions, Mass and Purity</a>
 <!-- The partition of the biquaternion algebra by two quadratic conditions is a statement about the complex algebra. There the two conditions are complex equations, the four strata have real dimensions $8$, $6$, $6$ and $4$, and the sectors are not comparable rooms. Physics is not done on the algebra. A four-momentum is an element of one real four-dimensional slice, and a state is an element of a three-dimensional subset of the other. This entry restricts the partition to the two indefinite slices and counts what is left. -->
 
-<a href="articles_physics/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders</a>
-<!-- The multiplication of the biquaternion algebra is defined on the whole algebra, but it is a group operation only on the invertible elements. Those elements form the group of invertibles, the $N$-regular set; their complement is the $N$-degenerate set, the zero-divisor cone. The pair is the algebraic form of a distinction physics uses everywhere: the operations that can be undone and the operations that cannot. -->
+<a href="articles_physics/relations-between-the-n-norm-and-the-invertible-and-radial-strata-the-group-of-invertibles.html">Relations between the N Norm and the Invertible and Radial Strata: The Group of Invertibles, the Cone and the Orders</a>
+<!-- The multiplication of the biquaternion algebra is defined on the whole algebra, but it is a group operation only on the invertible elements. Those elements form the group of invertibles, the Invertible set; their complement is the Non-Invertible set, the zero-divisor cone. The pair is the algebraic form of a distinction physics uses everywhere: the operations that can be undone and the operations that cannot. -->
 
-<a href="articles_physics/the-n-regular-spectrally-regular-stratum-apotent-elements.html">The N-Regular, spectrally regular stratum: Apotent Elements</a>
-<!-- the N-regular, spectrally regular stratum, the apotent stratum; read as the region a massive particle occupies, the open dense core of the material closure, the two modes with their Doppler pair, and the pair sum that produces a mass from two massless addends. -->
+<a href="articles_physics/the-invertible-radial-stratum-apotent-elements.html">The Invertible Radial Stratum: Apotent Elements</a>
+<!-- the Invertible Radial Stratum, the apotent stratum; read as the region a massive particle occupies, the open dense core of the material closure, the two modes with their Doppler pair, and the pair sum that produces a mass from two massless addends. -->
 
-<a href="articles_physics/the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html">The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements</a>
-<!-- the N-regular, spectrally degenerate stratum, the scaled unipotent stratum; read as the frame in which the clock is the mass, the coincidence of the two eigenvalues as the boundary of the two-mode picture, the exceptional point as a parity of the spectrum and not a condition on the mass, and the frame in which no simultaneous basis exists. -->
+<a href="articles_physics/the-invertible-non-radial-stratum-scaled-unipotent-elements.html">The Invertible Non-Radial Stratum: Scaled Unipotent Elements</a>
+<!-- the Invertible Non-Radial Stratum, the scaled unipotent stratum; read as the frame in which the clock is the mass, the coincidence of the two eigenvalues as the boundary of the two-mode picture, the exceptional point as a parity of the spectrum and not a condition on the mass, and the frame in which no simultaneous basis exists. -->
 
-<a href="articles_physics/the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html">The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements</a>
-<!-- the N-degenerate, spectrally regular stratum, the scaled idempotent stratum; read as the light ray, the absence of a rest frame, the one-term writing, the ideal that has vanishing norm at every point, and the massless limit as a boundary value of the polar word. -->
+<a href="articles_physics/the-non-invertible-radial-stratum-scaled-idempotent-elements.html">The Non-Invertible Radial Stratum: Scaled Idempotent Elements</a>
+<!-- the Non-Invertible Radial Stratum, the scaled idempotent stratum; read as the light ray, the absence of a rest frame, the one-term writing, the ideal that has vanishing norm at every point, and the massless limit as a boundary value of the polar word. -->
 
-<a href="articles_physics/the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html">The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements</a>
-<!-- the N-degenerate, spectrally degenerate stratum, the nilpotent stratum; read as the vacuum, the scalar line, the nilpotent stratum, the unipotent stratum with its shear, the ladder with its two rungs, and the correction that the apex is the only square-zero element of the material closure. -->
+<a href="articles_physics/the-non-invertible-non-radial-stratum-nilpotent-elements.html">The Non-Invertible Non-Radial Stratum: Nilpotent Elements</a>
+<!-- the Non-Invertible Non-Radial Stratum, the nilpotent stratum; read as the vacuum, the scalar line, the nilpotent stratum, the unipotent stratum with its shear, the ladder with its two rungs, and the correction that the apex is the only square-zero element of the material closure. -->
 
 <a href="articles_physics/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Null Field and the Ladder</a>
 <!-- the two strata of one cone and the one condition that separates them: the non-trivial idempotents with $B^{2}\neq0$ and the non-zero nilpotents with $B^{2}=0$; the norm criterion; the null field as the field reading of the nilpotent stratum, with $\lvert\vec E\rvert=\lvert\vec B\rvert$ and $\vec E\cdot\vec B=0$; the ladder with its two rungs. -->
@@ -209,8 +209,8 @@
 <a href="articles_physics/the-product-of-two-unipotent-elements-and-its-spectrum.html">The Product of Two Unipotent Elements and Its Spectrum: Two Unipotent Motions</a>
 <!-- the product of two unipotents and its spectrum: one pairing decides the type, with the table of the elliptic, hyperbolic and complex cases, the two worked cases and the image theorem; the two shears leave the spectral wall and compose into a rotation or a boost. -->
 
-<a href="articles_physics/potency-the-n-norm-and-spectral-regularity-and-degeneracy.html">Potency, the N Norm and Spectral Regularity and Degeneracy: The Four Names and Their Physical Readings</a>
-<!-- potency, the N norm and spectral regularity and degeneracy: the three shapes, the test on a scaled element, the four normal forms, the disjointness, the two evaluations, the two real slices; the four names as the mathematical reading of the four physical regimes. -->
+<a href="articles_physics/potency-the-n-norm-and-the-invertible-and-radial-strata.html">Potency, the N Norm and the Invertible and Radial Strata: The Four Names and Their Physical Readings</a>
+<!-- potency, the N norm and the Invertible and Radial Strata: the three shapes, the test on a scaled element, the four normal forms, the disjointness, the two evaluations, the two real slices; the four names as the mathematical reading of the four physical regimes. -->
 
 <a href="articles_physics/the-k-norm-and-the-indefinite-structure.html">The K Norm and the Indefinite Structure</a>
 <!-- Kr-regularity and Kr-degeneracy and the two Kr sectors; read as the Krein form that is the weight of a state space keeping a time direction, the two Kr sectors as the definite and the indefinite parts, and the indefinite structure as the price of a Lorentzian state space. -->
@@ -376,19 +376,19 @@
 
 #### The Spectral Strata and the N Norm in the Material Sector
 
-<a href="articles_physics/introduction-to-the-spectral-strata-and-the-n-norm-in-the-material-sector.html">Introduction to the Spectral Strata and the N Norm in the Material Sector</a>
+<a href="articles_physics/introduction-to-the-invertible-and-radial-strata-in-the-material-sector.html">Introduction to the Invertible and Radial Strata in the Material Sector</a>
 <!-- The two predicates N and B^2, the four cells of dimensions 4, 1, 3, 0, and the map to the informational slice. -->
 
-<a href="articles_physics/the-n-regular-spectrally-regular-stratum-in-the-material-sector-mass-in-motion.html">The N-Regular, spectrally regular stratum in the Material Sector: Mass in Motion</a>
+<a href="articles_physics/the-invertible-radial-stratum-in-the-material-sector-mass-in-motion.html">The Invertible Radial Stratum in the Material Sector: Mass in Motion</a>
 <!-- The cell N != 0 and B^2 != 0: the timelike and spacelike branches, the Doppler pair and the mass of a sum of two null momenta. -->
 
-<a href="articles_physics/the-n-regular-spectrally-degenerate-stratum-in-the-material-sector-mass-at-rest.html">The N-Regular, spectrally degenerate stratum in the Material Sector: Mass at Rest</a>
+<a href="articles_physics/the-invertible-non-radial-stratum-in-the-material-sector-mass-at-rest.html">The Invertible Non-Radial Stratum in the Material Sector: Mass at Rest</a>
 <!-- The cell N != 0 and B^2 = 0: the punctured scalar line and the double eigenvalue. -->
 
-<a href="articles_physics/the-n-degenerate-spectrally-regular-stratum-in-the-material-sector-massless-in-motion.html">The N-Degenerate, spectrally regular stratum in the Material Sector: Massless in Motion</a>
+<a href="articles_physics/the-non-invertible-radial-stratum-in-the-material-sector-massless-in-motion.html">The Non-Invertible Radial Stratum in the Material Sector: Massless in Motion</a>
 <!-- The cell N = 0 and B^2 != 0: the light cone without its apex, energy and direction. -->
 
-<a href="articles_physics/the-n-degenerate-spectrally-degenerate-stratum-in-the-material-sector-the-vacuum.html">The N-Degenerate, spectrally degenerate stratum in the Material Sector: The Vacuum</a>
+<a href="articles_physics/the-non-invertible-non-radial-stratum-in-the-material-sector-the-vacuum.html">The Non-Invertible Non-Radial Stratum in the Material Sector: The Vacuum</a>
 <!-- The cell N = 0 and B^2 = 0: the origin alone. -->
 
 
@@ -410,19 +410,19 @@
 
 #### The Spectral Strata and the N Norm in the Informational Sector
 
-<a href="articles_physics/introduction-to-the-spectral-strata-and-the-n-norm-in-the-informational-sector.html">Introduction to the Spectral Strata and the N Norm in the Informational Sector</a>
+<a href="articles_physics/introduction-to-the-invertible-and-radial-strata-in-the-informational-sector.html">Introduction to the Invertible and Radial Strata in the Informational Sector</a>
 <!-- The two predicates N and B^2 on the Hermitian slice, the four cells and the map to the material slice. -->
 
-<a href="articles_physics/the-n-regular-spectrally-regular-stratum-in-the-informational-sector-mixed-and-polarised-states.html">The N-Regular, spectrally regular stratum in the Informational Sector: Mixed and Polarised States</a>
+<a href="articles_physics/the-invertible-radial-stratum-in-the-informational-sector-mixed-and-polarised-states.html">The Invertible Radial Stratum in the Informational Sector: Mixed and Polarised States</a>
 <!-- The cell N != 0 and B^2 != 0: the interior of the Bloch ball away from the centre. -->
 
-<a href="articles_physics/the-n-regular-spectrally-degenerate-stratum-in-the-informational-sector-the-maximally-mixed-state.html">The N-Regular, spectrally degenerate stratum in the Informational Sector: The Maximally Mixed State</a>
+<a href="articles_physics/the-invertible-non-radial-stratum-in-the-informational-sector-the-maximally-mixed-state.html">The Invertible Non-Radial Stratum in the Informational Sector: The Maximally Mixed State</a>
 <!-- The cell N != 0 and B^2 = 0: the centre of the Bloch ball alone. -->
 
-<a href="articles_physics/the-n-degenerate-spectrally-regular-stratum-in-the-informational-sector-pure-states.html">The N-Degenerate, spectrally regular stratum in the Informational Sector: Pure States</a>
+<a href="articles_physics/the-non-invertible-radial-stratum-in-the-informational-sector-pure-states.html">The Non-Invertible Radial Stratum in the Informational Sector: Pure States</a>
 <!-- The cell N = 0 and B^2 != 0: the pure-state sphere. -->
 
-<a href="articles_physics/the-n-degenerate-spectrally-degenerate-stratum-in-the-informational-sector-the-zero-element.html">The N-Degenerate, spectrally degenerate stratum in the Informational Sector: The Zero Element</a>
+<a href="articles_physics/the-non-invertible-non-radial-stratum-in-the-informational-sector-the-zero-element.html">The Non-Invertible Non-Radial Stratum in the Informational Sector: The Zero Element</a>
 <!-- The cell N = 0 and B^2 = 0: the zero element alone. -->
 
 
@@ -1606,7 +1606,7 @@
      Lagrangians in the fluid variables stand beside them there. -->
 
 <a href="articles_physics/the-relativistic-quantum-space-as-a-fluid.html">The Relativistic Quantum Space as a Fluid</a>
-<!-- the one element $\tilde\Xi$ read as a fluid before any state is put on it: the four factors as the fluid's variables, the scale the density, the boost the velocity, the rotor the spin and the phase gradient the momentum; the count $1+1+3+3=8$ as the warrant that the reading is a re-coordinatisation and not a model; the domain as the N-regular set, the cone being the nodal set for the scalar and strictly larger for the spinor; and the four denials, that the reading is not second quantization, not thermodynamics, not an ontology and not a superfluid. -->
+<!-- the one element $\tilde\Xi$ read as a fluid before any state is put on it: the four factors as the fluid's variables, the scale the density, the boost the velocity, the rotor the spin and the phase gradient the momentum; the count $1+1+3+3=8$ as the warrant that the reading is a re-coordinatisation and not a model; the domain as the Invertible set, the cone being the nodal set for the scalar and strictly larger for the spinor; and the four denials, that the reading is not second quantization, not thermodynamics, not an ontology and not a superfluid. -->
 
 <a href="articles_physics/the-current-algebra.html">The Current Algebra</a>
 <!-- The word has four factors, the algebra has three independent bilinears, and the whole observable content of the fluid is that mismatch. The bilinears of the complete polar decomposition are the current, the spin and the quaternionic norm. The current is $\rho_{\mathrm{num}}\tilde V_{\Phi}$ and it reads the scale and the boost. The spin is $\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec u_s$ and it reads the scale and the rotor. The norm is $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ and it reads the scale and the phase. -->
@@ -1614,11 +1614,11 @@
 <a href="articles_physics/the-non-uniqueness-of-the-spin-half-fluid.html">The Non-Uniqueness of the Spin-Half Fluid</a>
 <!-- The word is a section of a map and not the map, and "the spin-half fluid" is three choices made on top of it. The map takes eight parameters to one element. The word chooses the ranges that make the map injective, and it chooses nothing else: every fluid variable is a function of the element and none of the element. That is what makes the reading a re-coordinatisation. What it does not do is fix the fluid, because a fluid also needs a density normalisation, a split of the current into a transport and a bound part, and a transport equation for the spin. -->
 
-<a href="articles_physics/the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10.html">The Sign ε and the Rigidity Constraint on Σ₁₀</a>
-<!-- The sign $\varepsilon$ is a derived number and not a label, and the stratum $\Sigma_{10}$ is exactly the locus where it is $\pm1$. The number is the scalar part of the element of The Relativistic Quantum Space as a Fluid divided by the modulus of its norm. It is complex in general, it vanishes on a set of its own, and it takes the values $\pm1$ precisely on the spectrally degenerate stratum. The second statement is a theorem and this article proves it. -->
+<a href="articles_physics/the-sign-epsilon-and-the-rigidity-constraint-on-the-invertible-non-radial-stratum.html">The Sign ε and the Rigidity Constraint on the Invertible Non-Radial Stratum</a>
+<!-- The sign $\varepsilon$ is a derived number and not a label, and the stratum $\Sigma_{10}$ is exactly the locus where it is $\pm1$. The number is the scalar part of the element of The Relativistic Quantum Space as a Fluid divided by the modulus of its norm. It is complex in general, it vanishes on a set of its own, and it takes the values $\pm1$ precisely on the Non-Radial stratum. The second statement is a theorem and this article proves it. -->
 
-<a href="articles_physics/spin-velocity-locking-on-the-degenerate-stratum.html">Spin-Velocity Locking on the degenerate stratum</a>
-<!-- On the spectrally degenerate stratum the fluid's speed is a function of its spin angle, and the function is fixed by the algebra. That is the article's whole result. The sector is defined by $B^{2}=0$ with $N\neq0$; on it the two axes of the two frames are orthogonal and the two angles satisfy -->
+<a href="articles_physics/spin-velocity-locking-on-the-invertible-non-radial-stratum.html">Spin-Velocity Locking on the Invertible Non-Radial Stratum</a>
+<!-- On the Non-Radial stratum the fluid's speed is a function of its spin angle, and the function is fixed by the algebra. That is the article's whole result. The sector is defined by $B^{2}=0$ with $N\neq0$; on it the two axes of the two frames are orthogonal and the two angles satisfy -->
 
 <a href="articles_physics/the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone.html">The Domain of the Polar Decomposition: Invertible Elements and the Zero-Divisor Cone</a>
 <!-- Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction. -->

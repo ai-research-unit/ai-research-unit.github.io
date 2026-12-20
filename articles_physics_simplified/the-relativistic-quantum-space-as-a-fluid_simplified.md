@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-relativistic-quantum-space-as-a-fluid.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The object of the corpus's relativistic quantum theory is one element $\tilde{\Xi}\in\mathbb{B}$ at each event, and its polar word $\tilde{\Xi}=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm r}$ — a scale, an angle, a boost and a rotor, four algebraically distinct factors consuming all eight real data with $1+1+3+3=8$ — reads that element as a fluid's density, action, four-velocity and spin direction: the fluid is not a model laid over the theory but the algebra's own factorisation of one element, exact on the $N$-regular elements and undefined on the zero-divisor cone.
+**Claim.** The object of the corpus's relativistic quantum theory is one element $\tilde{\Xi}\in\mathbb{B}$ at each event, and its polar word $\tilde{\Xi}=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm{b}}\tilde u_{\mathrm r}$ — a scale, an angle, a boost and a rotor, four algebraically distinct factors consuming all eight real data with $1+1+3+3=8$ — reads that element as a fluid's density, action, four-velocity and spin direction: the fluid is not a model laid over the theory but the algebra's own factorisation of one element, exact on the Invertible elements and undefined on the zero-divisor cone.
 
 ## The Load-Bearing Ideas
 
@@ -51,7 +51,7 @@ The velocity and the spin are the two non-central factors, each read by its own 
 
 The third row is where the angle lives: it enters no current and no spin, which is the precise sense in which the field carries an angle that no bilinear of the algebra sees, and why the phase can be moved between the factors without consequence. The velocity row is the spinor row; the scalar case reads its velocity from the phase — a central field has $\tilde U_{\Psi,\mathrm{b}}=e_t$, so $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm{b}}^{-2}$ returns $i\,e_t$, the velocity of a field at rest whatever its momentum, whereas the scalar fluid's velocity is the phase gradient $\tilde V_{\Phi}=\tilde P_{\Phi}/m$ with $\tilde P_{\Phi}=\tilde{\nabla}_{\Phi}S$, the two agreeing in form $\gamma(i\,e_t+\vec v)$ because the momentum carries in its temporal component the $\gamma$ the collapsed boost cannot supply. The factor of two in the angle is not decoration: the field carries $e^{i\theta_{\mathrm{pha}}}$ and the norm $e^{2i\theta_{\mathrm{pha}}}$, so every bilinear built from the norm runs at twice the field's rate — for a superposition of two branches the density beats at the difference of their rates and the norm's argument runs at their sum, and the density is insensitive to the sign of the angle.
 
-### 3. The domain: $N$-regularity, and the cone
+### 3. The domain: Invertibility, and the cone
 
 The word is a parametrisation of the invertibles, so it exists exactly on them. The quaternionic norm is the determinant of the $2\times2$ image, and the invertibles are the elements of nonzero norm:
 
@@ -100,7 +100,7 @@ Not a superfluid. The words agree and the objects do not: in condensed matter a 
 1. The field is one element with eight real data and no hidden structure, and its two equations are the algebra's own operators acting on it, relativistic covariance being the central multiplication.
 2. The polar word's four factors are of four algebraically distinct types and consume all eight data as $1+1+3+3=8$, so the fluid variables are a re-coordinatisation and not a model.
 3. The current reads scale and boost (or scale and phase, in the scalar case), the spin reads scale and rotor, and the phase is read only by the argument of the norm, at twice the field's rate.
-4. The word exists exactly on the $N$-regular elements, the cone being the nodal set in the scalar case and strictly larger in the spinor case, and the field can leave the chart without leaving the equation.
+4. The word exists exactly on the Invertible elements, the cone being the nodal set in the scalar case and strictly larger in the spinor case, and the field can leave the chart without leaving the equation.
 5. The scalar case closes into continuity and energy while the spinor case does not, and the reading is neither second quantization, nor thermodynamics, nor a hidden-variable ontology, nor a superfluid.
 
 ## One-Sentence Version
@@ -111,4 +111,4 @@ In biquaternion form the relativistic quantum field is one element per event who
 
 - The introduction's survey of the thirty-six-article fluid family and the roadmap, the derivation of the word (cited to its own articles), the discussion of the cone's geometry and its own article, and the summary, notation and further reading.
 
-Kept: the element and its basis; both equations with the centrality remarks; the "relativistic"/"quantum" readings; the count $1+1+3+3=8$ with the model-versus-coordinates distinction; the four factor types with ranges and the two tables; the scalar velocity remark and the factor-of-two argument; the $N$-regularity box and the cone's two real conditions; the two numerical excursions with all quoted values; the scalar and spinor cone descriptions; the two-factor decomposition; the scalar/spinor table with closure and vorticity; the four denials; and the established/interpretation/not-claimed split.
+Kept: the element and its basis; both equations with the centrality remarks; the "relativistic"/"quantum" readings; the count $1+1+3+3=8$ with the model-versus-coordinates distinction; the four factor types with ranges and the two tables; the scalar velocity remark and the factor-of-two argument; the Invertibility box and the cone's two real conditions; the two numerical excursions with all quoted values; the scalar and spinor cone descriptions; the two-factor decomposition; the scalar/spinor table with closure and vorticity; the four denials; and the established/interpretation/not-claimed split.

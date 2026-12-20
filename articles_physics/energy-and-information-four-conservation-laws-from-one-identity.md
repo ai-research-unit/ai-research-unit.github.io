@@ -5,6 +5,8 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
 The corpus splits the biquaternion algebra into two real four-dimensional subspaces. The anti-Hermitian subspace $\mathbb{B}_{\Phi}$ carries the four-vectors, the interval and the Lorentz action; the Hermitian subspace $\mathbb{B}_{\Psi}$ carries the states, the observables and the Born pairing. Multiplication by the central $i$ exchanges the two, and the framework's claim is that the first is the material sector and the second the informational one. Those names record a conjugation, not a dynamical role. The third section fixes the vocabulary: the anti-Hermitian sector is the sector of generators, and its flow is $*$-unitary.
@@ -850,11 +852,11 @@ The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\
 
 - [The N Norm: Mass, Angle and the Cone](the-n-norm-mass-angle-and-the-cone.html), for the factorisation, the modulus and the section *Mass, Not Energy*.
 - [The Temporal Dimension: Why the Temporal Unit Is the Identity](the-temporal-dimension-why-the-temporal-unit-is-the-identity.html), for $e_t=1$, the scalar part as the temporal coefficient, and the boost as a unit element that is not $*$-unitary.
-- [The N-Regular, spectrally regular stratum: Apotent Elements](the-n-regular-spectrally-regular-stratum-apotent-elements.html), for mass as the product, energy as the sum, momentum as the difference and rapidity as the ratio.
+- [The Invertible Radial Stratum: Apotent Elements](the-invertible-radial-stratum-apotent-elements.html), for mass as the product, energy as the sum, momentum as the difference and rapidity as the ratio.
 - [Four-Vectors and the Interval](four-vectors-and-the-interval.html), for the interval and the Lorentz congruence.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the scalar part, the Born pairing and the Bloch ball.
 - [The Unstable State and the Complex Energy Pole in Biquaternionic Form](the-unstable-state-and-the-complex-energy-pole-in-biquaternionic-form.html), for the generator $G_\star=-iz_\star$ and the split into Hermitian damping and anti-Hermitian energy.
-- [Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html), for the Hermitian norm and the anti-Hermitian generator of the state-vector equation.
+- [Relations between the N Norm and the Invertible and Radial Strata: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-the-invertible-and-radial-strata-the-group-of-invertibles.html), for the Hermitian norm and the anti-Hermitian generator of the state-vector equation.
 - [Quantum Channels and the Reversible–Irreversible Dichotomy](quantum-channels-and-the-reversible-irreversible-dichotomy.html), for the Lindblad form, the flow that preserves the doubled scalar part, and the split between the reversible derivation and the jump part.
 - [Relations between the Biquaternion Exponential and the Fourier Kernel](../articles_maths/relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html), for the Hermitian norm of the flow, the three quantities that fix it, and the norm deficit $\lVert\rho\rVert^2\ge1$.
 - [Biorthogonal Quantum Mechanics and the Biquaternion Spectrum](biorthogonal-quantum-mechanics-and-the-biquaternion-spectrum.html), for the left and right eigenbases and the Petermann factor as the norm deficit.

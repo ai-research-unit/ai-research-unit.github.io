@@ -191,5 +191,5 @@ representation split, because the mass does not carry it.
 - [The Solutions of the Degenerate-Scalar Case](the-solutions-of-the-degenerate-scalar-case.html). Sixteen modes at $\mu_{\Xi}$ and the deformation toward $\mathbf{15}\oplus\mathbf{1}$.
 - [The Effective Theory of the Degenerate-Scalar Case](the-effective-theory-of-the-degenerate-scalar-case.html). The one-loop split that would restore a second number.
 - [Epsilon Is One Over Gamma Beta](../articles_physics/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number.html). The identity the corner prints, and the corner that owns it.
-- [Spin–Velocity Locking on the degenerate stratum](spin-velocity-locking-on-the-degenerate-stratum.html). The other $\varepsilon_{\mathrm{ad}}$, the sign on a word.
+- [Spin–Velocity Locking on the degenerate stratum](spin-velocity-locking-on-the-invertible-non-radial-stratum.html). The other $\varepsilon_{\mathrm{ad}}$, the sign on a word.
 - [The Corner That Lost Its Length](the-corner-that-lost-its-length.html). The massless-traceless case, where the parameter is undefined rather than constant.

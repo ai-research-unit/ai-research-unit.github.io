@@ -33,7 +33,7 @@ $$
 
 **The single idea.** A bound and a value are different kinds of statement, and the model produces only the first for its one upper scale. A bound says "not lighter than"; a value needs an equation. The corpus has four candidate equations, and only one of them is a genuine prediction of the content: the unification condition $g_4=g_L=g_R$ at $M_{\mathrm{VR}}$. That equation is also the one the minimal content fails, which is why the scale stays a parameter.
 
-**What the article establishes.** The status of each scale; the one process that bounds $M_{\mathrm{VR}}$ and the reason it is a tree-level flavour-changing decay rather than a precision observable; why there is one restructuring and not two; the four routes from a bound to a value; and the circularity that keeps the model unfalsified but also unpredicted.
+**What the article establishes.** The status of each scale; the one process that bounds $M_{\mathrm{VR}}$ and the reason it is a tree-level flavour-changing decay rather than a precision observable; why there is one restructuring and not two; the four routes from a bound to a value; and the Non-Radiality that keeps the model unfalsified but also unpredicted.
 
 What the article does not establish. No numerical value for $M_{\mathrm{VR}}$. The number attached to the bound, its inputs and its spread are in [The One Coupling That Returns the Standard Model: One Equation, One Scale, One Content Statement](the-one-coupling-that-returns-the-standard-model.html), and the process itself in [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html).
 

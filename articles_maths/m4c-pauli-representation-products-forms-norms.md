@@ -280,7 +280,7 @@ The first is the quaternionic product read again, since the congruence $\sigma_2
 
 **The determinant is the only word that factors.** Of the four quadratic words of the four norms, $\tfrac14\operatorname{Tr}(L^{\mathsf T}L)$ is the only one that is a scalar matrix, and its scalar is $N$; $\det L=N^2$ is the only one that factors across a product with no conjugate. The plain word $\tfrac14\operatorname{Tr}(L^2)$ factors on no pair and is the subject of §*The Four Norms*.
 
-**The rank.** The rank of $L$ is twice that of $A$, and the possible values are $0$, $2$ and $4$. The rank drops exactly when $N(\tilde Q)=0$, that is on the zero-divisor cone of *N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)*, and the two tensor factors explain why an odd rank never occurs.
+**The rank.** The rank of $L$ is twice that of $A$, and the possible values are $0$, $2$ and $4$. The rank drops exactly when $N(\tilde Q)=0$, that is on the zero-divisor cone of *Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors*, and the two tensor factors explain why an odd rank never occurs.
 
 ## The Four Norms
 
@@ -414,5 +414,5 @@ The Gram matrices of the four forms in this frame are half-integer arrays, of wh
 - [Symmetric and Antisymmetric Decomposition of the Four General Products](the-plain-bilinear-product.html), for the two exchanges and the twelve products.
 - [Families of Matrix Representations](families-of-matrix-representations.html), for the change of frame and the congruence of the Gram matrices.
 - [The Four Conjugations](the-four-conjugations.html), for the three conjugations.
-- [N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)](n-degenerate-elements-in-the-biquaternion-algebra-the-non-invertibles-zero-divisors.html), for the cone $\langle\tilde Q\rangle_{\natural}=0$ and the rank.
+- [Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors](non-invertible-elements-in-the-biquaternion-algebra-zero-divisors.html), for the cone $\langle\tilde Q\rangle_{\natural}=0$ and the rank.
 - [The Biquaternion Algebra](the-plain-bilinear-product.html), for the algebra and the multiplication table.

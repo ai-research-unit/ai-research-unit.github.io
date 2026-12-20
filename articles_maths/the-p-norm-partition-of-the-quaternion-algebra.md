@@ -10,7 +10,7 @@ the quadratic form of inertia $(1,3)$ that the trace form of the plain product i
 $$
 \mathbb{H}=\{P>0\}\uplus\{P=0\}\uplus\{P<0\},
 $$
-the timelike, the null and the spacelike; the three are non-empty, of real dimensions four, three and four, and the middle one is not the set of the non-invertibles: every null element is invertible. The two other norms of the algebra cut it differently: the quaternion norm $N$ separates the origin alone, and the spectral data of the spectrally regular locus separate the real axis. The three cuts are independent, and the article states each of them and the exact sense in which they differ.
+the timelike, the null and the spacelike; the three are non-empty, of real dimensions four, three and four, and the middle one is not the set of the non-invertibles: every null element is invertible. The two other norms of the algebra cut it differently: the quaternion norm $N$ separates the origin alone, and the spectral data of the Radial locus separate the real axis. The three cuts are independent, and the article states each of them and the exact sense in which they differ.
 
 The algebra is that of [Norm and Invertibility in the Quaternion Algebra](norm-and-invertibility-in-the-quaternion-algebra.html), and the form is the one of [Quaternion Metrics](quaternion-metrics.html), where it appears as the member $g=e_t$ of the one-parameter family $\mathrm{Sc}(g\tilde xg\tilde x)$. The sectors it cuts are the subject of the four following articles.
 

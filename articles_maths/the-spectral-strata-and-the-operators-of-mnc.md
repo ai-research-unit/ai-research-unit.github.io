@@ -10,9 +10,9 @@ $$
 $$
 where $k$ is the number of parts; the regular stratum $\mu=(1,\dots,1)$ is Zariski open, and conjugation preserves every stratum.
 
-**Why the article is needed.** The four-stratum picture is the coarsest spectral partition. It is enough for the biquaternion algebra, where $n=2$ and there are two multiplicity patterns. It is not enough for $n=4$, where there are five patterns and the strata have five different dimensions. An article that speaks of "the spectrally degenerate set" as one object hides the five-fold refinement.
+**Why the article is needed.** The four-stratum picture is the coarsest spectral partition. It is enough for the biquaternion algebra, where $n=2$ and there are two multiplicity patterns. It is not enough for $n=4$, where there are five patterns and the strata have five different dimensions. An article that speaks of "the Non-Radial set" as one object hides the five-fold refinement.
 
-**Boundaries.** The coarse four strata are *The Operators on the four strata of $M_n(\mathbb{C})$*; the discriminant and the characteristic polynomial are *The Matrix Algebra $M_n(\mathbb{C})$*; the biquaternion stratification is *Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra*.
+**Boundaries.** The coarse four strata are *The Operators on the four strata of $M_n(\mathbb{C})$*; the discriminant and the characteristic polynomial are *The Matrix Algebra $M_n(\mathbb{C})$*; the biquaternion stratification is *Radial and Non-Radial Splits in the Reduced Biquaternion Algebra*.
 
 **Conventions.** A partition $\mu=(\mu_1\ge\dots\ge\mu_k)$ of $n$ records the multiplicities of the distinct eigenvalues; $k$ is the number of distinct eigenvalues. $\Delta$ is the discriminant of the previous article.
 
@@ -116,7 +116,7 @@ The two examples were computed: $\operatorname{diag}(1,2)$ lies in the regular s
 
 ## The Closure of the Regular Set
 
-**The statement.** The spectrally regular set is the complement of the discriminant hypersurface, hence is Zariski open and dense, and its complement is a single irreducible hypersurface for $n\ge2$.
+**The statement.** The Radial set is the complement of the discriminant hypersurface, hence is Zariski open and dense, and its complement is a single irreducible hypersurface for $n\ge2$.
 
 **The consequence.** Every spectral stratum other than the regular one lies in the closure of the regular stratum, and the stratification is the one induced by the vanishing of one polynomial.
 
@@ -126,7 +126,7 @@ The two examples were computed: $\operatorname{diag}(1,2)$ lies in the regular s
 
 **The statement.** The regular stratum is open and dense, and every other stratum is a proper closed subset of its closure.
 
-**The consequence.** A random matrix is spectrally regular with probability one, and a random one-parameter family meets the discriminant in isolated values of the parameter.
+**The consequence.** A random matrix is Radial with probability one, and a random one-parameter family meets the discriminant in isolated values of the parameter.
 
 **The reading.** The spectral picture is the picture of a single hypersurface and its complement, which is why the four-stratum description is coarser than the spectral one.
 
@@ -147,7 +147,7 @@ The spectral partition refines the four strata by the multiplicity pattern, with
 ## Further Reading
 - [The Operators on the four strata of $M_n(\mathbb{C})$](the-operators-on-the-four-strata-of-mnc.html), for the coarse partition.
 - [The Matrix Algebra $M_n(\mathbb{C})$](the-matrix-algebra-mnc.html), for the characteristic polynomial.
-- [Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra](spectral-regularity-and-degeneracy-in-the-reduced-biquaternion-algebra.html), for the case $n=2$.
+- [Radial and Non-Radial Splits in the Reduced Biquaternion Algebra](radial-and-non-radial-splits-in-the-reduced-biquaternion-algebra.html), for the case $n=2$.
 - [The Peirce Decomposition and the Corner Recursion of $M_n(\mathbb{C})$](the-peirce-decomposition-and-the-corner-recursion-of-mnc.html), for the idempotent strata.
 - [The Frame, the Simple Nilpotents and the Frame Group of $M_n(\mathbb{C})$](the-frame-the-simple-nilpotents-and-the-frame-group-of-mnc.html), for the nilpotent orbits.
 - [The Classification of the Structures of the Operators of $M_n(\mathbb{C})$](classification-of-the-structures-of-the-operators-of-mnc.html), for where these questions sit.

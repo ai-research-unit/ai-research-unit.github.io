@@ -133,7 +133,7 @@ $$
 N(\tilde\Pi_{\mathrm{id},\pm})=\tilde\Pi_{\mathrm{id},\pm}\tilde\Pi_{\mathrm{id},\pm}^{\natural}=\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0 .
 $$
 
-The quaternionic norm vanishes on the whole family: the projectors are norm-degenerate, and no statement about them can be a statement about a norm.
+The quaternionic norm vanishes on the whole family: the projectors are Non-Invertible, and no statement about them can be a statement about a norm.
 
 ## The Mixed Elements of a Hermitian Peirce Basis
 

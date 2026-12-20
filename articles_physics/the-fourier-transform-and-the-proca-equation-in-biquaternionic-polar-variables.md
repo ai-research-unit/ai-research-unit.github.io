@@ -3,9 +3,11 @@
 ----> <a href="../articles_physics_simplified/the-fourier-transform-and-the-proca-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the massless frequency support is $\Sigma_{01}\cup\Sigma_{00}$: the scaled idempotents, with coefficient $\digamma_{\mathrm{scl}}=2Q_t$, and the nilpotents.
+**The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the massless frequency support is $\Sigma_{01}\cup\Sigma_{00}$: the scaled idempotents, with coefficient $\digamma_{\mathrm{scl}}=2Q_t$, and the nilpotents.
 
 The Proca word has four parameters and two brackets, and one of its four bracket slots is empty. *The Proca Equation in Biquaternionic Polar Variables* decomposes the potential as $\tilde A_\Phi=\varepsilon i\,\varrho\,\tilde U$ on the timelike branch and as $\tilde A_\Phi=\varrho\,\tilde U\,\vec u$ on the spacelike one, computes the logarithmic derivative, and tabulates four bracket slots: the scale, which is real central; the phase, which vanishes identically on both branches; the frame's rapidity, which is a Hermitian vector; and the frame's axis, which is a real vector. It then says the sentence that organises everything: in the material sector there is no central bracket, so there is no phase gradient, no guidance equation, and no Madelung pair.
 

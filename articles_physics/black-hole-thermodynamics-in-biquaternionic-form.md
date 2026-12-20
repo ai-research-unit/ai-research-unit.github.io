@@ -5,6 +5,8 @@
 
 We work in the Original Planck Units, so $h=c_0=1$ and $\hbar=1/(2\pi)$; every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
 A black hole is a thermodynamic system. Its horizon carries a temperature and an entropy, its mass satisfies a first law against variations of its area and its charges, and the relation among its mass and those charges is the Euler relation of a homogeneous system. The purpose of this article is to set out that thermodynamics inside the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, in the notation of the companion articles.
@@ -538,7 +540,7 @@ The biquaternion framework houses the thermodynamics — the material sector $\m
 **Companion articles (this series).**
 
 - [Hawking Radiation in Biquaternionic Form](hawking-radiation-in-biquaternionic-form.html), the parent: the surface gravity, the Hawking temperature, the Euclidean period, and the KMS identification of the horizon flow.
-- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), for the infinite-rapidity limit and the null idempotent.
+- [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](the-non-invertible-radial-stratum-scaled-idempotent-elements.html), for the infinite-rapidity limit and the null idempotent.
 - [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), for the scale collapse and the two regimes.
 - [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html), for the imaginary-time strip, the intrinsic imaginary time of $\mathbb{B}_{\Phi}$, and the modular Hamiltonian in $\mathbb{B}_{\Psi}$.
 - [The Modular Hamiltonian in Biquaternionic Form](the-modular-hamiltonian-in-biquaternionic-form.html), for the modular generator, its spectral form, and the Gibbs structure.

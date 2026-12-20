@@ -62,13 +62,13 @@
 
 #### Spectral Algebra with the Split Norm
 
-<a href="../articles_maths/spectral-regularity-and-degeneracy-in-the-split-complex-algebra.html">Spectral Regularity and Degeneracy in the Split-Complex Algebra</a>
+<a href="../articles_maths/radial-and-non-radial-splits-in-the-split-complex-algebra.html">Radial and Non-Radial Splits in the Split-Complex Algebra</a>
 
 <a href="../articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-split-complex-number.html">Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number</a>
 
 <a href="../articles_maths/worked-examples-of-eigenbasis-of-a-split-complex-number.html">Worked Examples of Eigenbasis of a Split-Complex Number</a>
 
-<a href="../articles_maths/relations-between-the-split-norm-and-spectral-regularity-and-degeneracy.html">Relations between the Split Norm and Spectral Regularity and Degeneracy</a>
+<a href="../articles_maths/relations-between-the-split-norm-and-the-invertible-and-radial-strata.html">Relations between the Split Norm and the Invertible and Radial Strata</a>
 
 <a href="../articles_maths/the-four-strata-of-the-split-complex-algebra.html">The four strata of the Split-Complex Algebra</a>
 

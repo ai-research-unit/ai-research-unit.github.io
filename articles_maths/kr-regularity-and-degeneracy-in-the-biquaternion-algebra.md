@@ -6,7 +6,7 @@ The biquaternion algebra carries four norms; the **Krein norm** is the indefinit
 
 This article defines the Krein norm, records its homogeneity, proves that it is not multiplicative, and separates the algebra into the two cases of its value: the **Krein-regular** case of non-zero value, split into the positive and the negative regions, and the **Krein-degenerate** case of zero value, the null set. The closure of the positive case is the Krein cone. It then compares the metric partition with the algebraic partition of the algebra into the invertibles, origin and zero divisors, which is the partition carried by the quaternionic norm, and explains why the Krein problem admits no second axis along the spectral condition: the Krein norm and the spectrum are invariants of different groups, and the plane that the quaternionic norm supports does not transfer. The two halves of the partition are treated in *The Kr-regular stratum* and *The Kr-degenerate stratum*.
 
-**Notation.** An element is $\tilde Q=Q_t e_t+\vec Q$, with $Q_\mu=q_\mu+iq'_\mu$ complex and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$, the Hermitian conjugation is $\tilde Q^*=\bar Q_t-\overline{\vec Q}$, and the coefficient signs are $\varepsilon=(1,-1,-1,-1)$. The **definite companion** is $\langle\tilde Q_1,\tilde Q_2\rangle_*=\sum_\mu Q_{1\mu}\overline{Q_{2\mu}}$, with $\langle\tilde Q\rangle_*=\lVert\tilde Q\rVert^2=\sum_\mu|Q_\mu|^2$. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, of complex dimension four and real dimension eight. The product is the plain product $\tilde Q_2\tilde Q$, associative and with the two-sided unit $e_t$. The **quaternionic norm** is $\langle\tilde Q\rangle_{\natural}=\sum_\mu Q_\mu^2$; it is complex-valued and multiplicative. Its regular and degenerate cases, the group of invertibles and the zero-divisor cone, are the subject of *N-Regularity and N-Degeneracy in the Biquaternion Algebra*. The form itself, its Gram matrix and its inertia are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*; its fundamental symmetry and the bridge are *The Fundamental Symmetry of the Form*; this article studies the norm the form carries, with the isotropic elements, the doubly null lines and the cone they close.
+**Notation.** An element is $\tilde Q=Q_t e_t+\vec Q$, with $Q_\mu=q_\mu+iq'_\mu$ complex and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$, the Hermitian conjugation is $\tilde Q^*=\bar Q_t-\overline{\vec Q}$, and the coefficient signs are $\varepsilon=(1,-1,-1,-1)$. The **definite companion** is $\langle\tilde Q_1,\tilde Q_2\rangle_*=\sum_\mu Q_{1\mu}\overline{Q_{2\mu}}$, with $\langle\tilde Q\rangle_*=\lVert\tilde Q\rVert^2=\sum_\mu|Q_\mu|^2$. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, of complex dimension four and real dimension eight. The product is the plain product $\tilde Q_2\tilde Q$, associative and with the two-sided unit $e_t$. The **quaternionic norm** is $\langle\tilde Q\rangle_{\natural}=\sum_\mu Q_\mu^2$; it is complex-valued and multiplicative. Its regular and degenerate cases, the group of invertibles and the zero-divisor cone, are the subject of *Invertibility and Non-Invertibility in the Biquaternion Algebra*. The form itself, its Gram matrix and its inertia are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*; its fundamental symmetry and the bridge are *The Fundamental Symmetry of the Form*; this article studies the norm the form carries, with the isotropic elements, the doubly null lines and the cone they close.
 
 ## The Krein Norm
 
@@ -73,7 +73,7 @@ The regular set has exactly two connected components, the positive and the negat
 
 **Theorem (positive implies invertible).** If $\langle\tilde Q\rangle_{\natural*}>0$, then $\tilde Q$ is invertible in the plain product.
 
-*Proof.* Positivity gives $|Q_t|>\lVert\vec Q\rVert$, hence $Q_t\neq0$. If $\tilde Q$ were a zero divisor, then $\langle\tilde Q\rangle_{\natural}=0$ by the criterion of *N-Regularity and N-Degeneracy in the Biquaternion Algebra*, so $Q_t^2=-\sum_kQ_k^2$ and
+*Proof.* Positivity gives $|Q_t|>\lVert\vec Q\rVert$, hence $Q_t\neq0$. If $\tilde Q$ were a zero divisor, then $\langle\tilde Q\rangle_{\natural}=0$ by the criterion of *Invertibility and Non-Invertibility in the Biquaternion Algebra*, so $Q_t^2=-\sum_kQ_k^2$ and
 $$
 |Q_t|^2=\Bigl|\sum_kQ_k^2\Bigr|\leq\sum_k|Q_k|^2=\lVert\vec Q\rVert^2,
 $$
@@ -158,7 +158,7 @@ $$
 $$
 The points of $\mathcal K_{\mathrm d}$ are the zero divisors together with the origin; the points of $\mathcal K_{\mathrm u}$ are non-zero and are invertible. The set $\mathcal K_{\mathrm u}$ is open and dense in $\mathcal K$.
 
-*Proof.* By the criterion of *N-Regularity and N-Degeneracy in the Biquaternion Algebra*, a non-zero element is a zero divisor exactly when its algebraic norm vanishes, that is exactly on $\mathcal K_{\mathrm d}$; the origin is the remaining point of $\mathcal K_{\mathrm d}$. The elements of $\mathcal K_{\mathrm u}$ have non-zero algebraic norm, hence are invertible. The set $\mathcal K_{\mathrm d}$ is closed in $\mathcal K$, being the trace of the closed algebraic null cone, and it has real dimension $4$ by the preceding corollary; a set of dimension $4$ has empty interior in the cone $\mathcal K$ of dimension $7$, so $\mathcal K_{\mathrm d}$ is nowhere dense in $\mathcal K$ and its complement $\mathcal K_{\mathrm u}$ is open and dense.
+*Proof.* By the criterion of *Invertibility and Non-Invertibility in the Biquaternion Algebra*, a non-zero element is a zero divisor exactly when its algebraic norm vanishes, that is exactly on $\mathcal K_{\mathrm d}$; the origin is the remaining point of $\mathcal K_{\mathrm d}$. The elements of $\mathcal K_{\mathrm u}$ have non-zero algebraic norm, hence are invertible. The set $\mathcal K_{\mathrm d}$ is closed in $\mathcal K$, being the trace of the closed algebraic null cone, and it has real dimension $4$ by the preceding corollary; a set of dimension $4$ has empty interior in the cone $\mathcal K$ of dimension $7$, so $\mathcal K_{\mathrm d}$ is nowhere dense in $\mathcal K$ and its complement $\mathcal K_{\mathrm u}$ is open and dense.
 
 **Remark (the null set is not the zero-divisor set).** The element $e_t+\vec e_x$ is null and an invertible element; the element $\vec e_x+i\vec e_y$ is a zero divisor and not null. The null set has real codimension one and the zero-divisor set real codimension two; their intersection is $\mathcal K_{\mathrm d}$, of real dimension four.
 
@@ -218,7 +218,7 @@ $$
 B^2(e_t+\vec e_x)=1,\qquad
 B^2\Bigl(e_t+\tfrac{1}{\sqrt2}(\vec e_x+i\vec e_y)\Bigr)=\tfrac12+\tfrac{i^2}{2}=0,
 $$
-and both elements are null, of Krein norms $1-1=0$ and $1-\tfrac12-\tfrac12=0$. **An isometry of the form therefore carries a spectrally regular null element to a spectrally degenerate one.** The would-be sectors are not stable under $\mathrm{U}(1,3)$, whereas the quaternionic sectors are stable under the group of invertibles acting by conjugation. This is the decisive difference: $B^2$ is an invariant of the algebra and not of the form, and the isometry group contains transformations that are not algebra automorphisms.
+and both elements are null, of Krein norms $1-1=0$ and $1-\tfrac12-\tfrac12=0$. **An isometry of the form therefore carries a Radial null element to a Non-Radial one.** The would-be sectors are not stable under $\mathrm{U}(1,3)$, whereas the quaternionic sectors are stable under the group of invertibles acting by conjugation. This is the decisive difference: $B^2$ is an invariant of the algebra and not of the form, and the isometry group contains transformations that are not algebra automorphisms.
 
 ### The Krein Norm Is Not a Spectral Coefficient
 
@@ -246,20 +246,20 @@ have the same Krein norm $\tfrac12$, since $\lVert\vec Q_1\rVert^2=\tfrac12=\lVe
 
 The examples of the preceding subsection already show that no Krein stratum is spectrally uniform. The table collects one witness of each type in each stratum.
 
-| Krein stratum | real dimension | spectrally degenerate witness | spectrally regular witness |
+| Krein stratum | real dimension | Non-Radial witness | Radial witness |
 |---|---|---|---|
 | positive region | $8$ | $e_t$, with $B^2=0$ | $e_t+\tfrac12\vec e_x$, with $B^2=\tfrac14$ |
 | negative region | $8$ | $\vec e_x+i\vec e_y$, with $B^2=0$ | $\vec e_x$, with $B^2=1$ |
 | doubly null set $\mathcal K_{\mathrm d}\setminus\{0\}$ | $4$ | none | $e_t+i\vec e_x$, with $B^2=-1$ |
 | isotropic units $\mathcal K_{\mathrm u}$ | $7$ | $e_t+\tfrac{1}{\sqrt2}(\vec e_x+i\vec e_y)$, with $B^2=0$ | $e_t+\vec e_x$, with $B^2=1$ |
 
-The third row is the sharp one: **the doubly null set off the origin is entirely spectrally regular.** There $N=0$ and $\langle\tilde Q\rangle_{\natural*}=0$ give $Q_t^2+B^2=0$ and $Q_t\neq0$, hence $B^2=-Q_t^2\neq0$. A spectral subdivision would have nothing to subdivide there, and it would still leave both cases to be treated inside each of the other three strata.
+The third row is the sharp one: **the doubly null set off the origin is entirely Radial.** There $N=0$ and $\langle\tilde Q\rangle_{\natural*}=0$ give $Q_t^2+B^2=0$ and $Q_t\neq0$, hence $B^2=-Q_t^2\neq0$. A spectral subdivision would have nothing to subdivide there, and it would still leave both cases to be treated inside each of the other three strata.
 
 ### The Split Would Group the Wrong Things
 
 The four strata of the proposed plane are all non-empty, so the plane is definable; it is the grouping that fails.
 
-- The origin is in $\mathcal K_{\mathrm d}$ and is spectrally degenerate, $B^2=0$; the Peirce lines are in $\mathcal K_{\mathrm d}$ and are spectrally regular, $B^2=-Q_t^2\neq0$. A spectral split separates the origin from the Peirce lines, while the algebraic partition groups them: both are zero divisors, and both are doubly null. The natural stratum $\mathcal K_{\mathrm d}$ is destroyed.
+- The origin is in $\mathcal K_{\mathrm d}$ and is Non-Radial, $B^2=0$; the Peirce lines are in $\mathcal K_{\mathrm d}$ and are Radial, $B^2=-Q_t^2\neq0$. A spectral split separates the origin from the Peirce lines, while the algebraic partition groups them: both are zero divisors, and both are doubly null. The natural stratum $\mathcal K_{\mathrm d}$ is destroyed.
 - The spectral split separates $\mathcal K_{\mathrm u}$ into the set $\mathcal K_{\mathrm u}\cap\{B^2=0\}$, of real dimension $5$, and its complement, of dimension $7$. The first set is a cone of null elements with a repeated eigenvalue and non-zero algebraic norm; every non-zero point of it is invertible. It is not an object of the Krein theory, and it is not an object of the spectral theory either: it is cut by the algebraic norm and the discriminant together, and the algebraic norm is what decides invertibility there.
 - The negative region is cut into the points with a repeated eigenvalue and the rest, although both halves contain units and zero divisors and both have the same Krein sign.
 
@@ -302,7 +302,7 @@ On the six remarkable subspaces the Krein norm is definite on the centre and on 
 
 The quaternionic norm decides invertibility: its non-zero set is the group of invertibles and its zero set is the algebraic null cone. The Krein norm decides only a metric position, and the two partitions agree only in the implication positive implies unit.
 
-No spectral split is available. The quaternionic plane works because the norm and the discriminant are two coefficients of one characteristic polynomial, hence two similarity-invariant conditions; the Krein norm is neither a coefficient nor similarity-invariant. The isometry group acts transitively on the non-zero null set, so it carries a spectrally regular null element to a spectrally degenerate one; the Krein norm is not a function of the characteristic polynomial; every Krein stratum meets both spectral types; and the doubly null set off the origin is entirely spectrally regular, so a spectral subdivision would separate the origin from the Peirce lines. The refinement that does exist is the Krein value against the algebraic value, and it is the partition of the two sector articles.
+No spectral split is available. The quaternionic plane works because the norm and the discriminant are two coefficients of one characteristic polynomial, hence two similarity-invariant conditions; the Krein norm is neither a coefficient nor similarity-invariant. The isometry group acts transitively on the non-zero null set, so it carries a Radial null element to a Non-Radial one; the Krein norm is not a function of the characteristic polynomial; every Krein stratum meets both spectral types; and the doubly null set off the origin is entirely Radial, so a spectral subdivision would separate the origin from the Peirce lines. The refinement that does exist is the Krein value against the algebraic value, and it is the partition of the two sector articles.
 
 ## Summary of Notation
 
@@ -332,7 +332,7 @@ No spectral split is available. The quaternionic plane works because the norm an
 
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the form, its Gram matrix and its inertia.
 - [The Fundamental Symmetry of the Form](the-fundamental-symmetry-of-the-form.html), for the fundamental symmetry and the bridge $\langle\tilde Q_2,\tilde Q_1\rangle_{\natural*}=\langle\tilde Q_2,J\tilde Q_1\rangle_{*}$.
-- [N-Regularity and N-Degeneracy in the Biquaternion Algebra](n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the quaternionic norm, its multiplicativity, the group of invertibles and the zero-divisor cone.
+- [Invertibility and Non-Invertibility in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the quaternionic norm, its multiplicativity, the group of invertibles and the zero-divisor cone.
 - [The Kr-regular stratum](the-kr-regular-stratum.html), for the positive and negative regions, their geometry, their products and inversion, and their relation to the group of invertibles.
 - [The Kr-degenerate stratum](the-kr-degenerate-stratum.html), for the null set, the doubly null Peirce lines, the isotropic units and their products.
 - [The Krein Level Sets and the Hyperbolic Structure](the-krein-level-sets-and-the-hyperbolic-structure.html), for the level sets, the positive region, the negative region, the null set and the complex hyperbolic ball.

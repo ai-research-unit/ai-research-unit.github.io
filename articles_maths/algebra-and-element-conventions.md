@@ -14,6 +14,19 @@ The order is the order of dependence. The base is read first; the products come 
 
 **No contravariant index appears in this article, and none appears anywhere in the series.** The one metric is the unit metric $\delta_{\mu\nu}=(1,1,1,1)$; a metric that is the identity raises nothing, so a raised index would name the same index twice. Every coefficient is written low, every contraction is written as a sum with the weight $\sum_\mu\varepsilon_\mu$, and no letter carries a raised spacetime index, in a display, in a table or in a definition.
 
+## The Two Bits: Invertible and Radial
+
+**The names of the two bits.** The strata of the biquaternion algebra use two orthogonal names, the first the norm bit and the second the discriminant bit:
+
+| bit | condition | name | former synonym (article prose only) |
+|---|---|---|---|
+| norm $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ | $N\neq0$ | **Invertible** | N-regular; norm-regular |
+| norm $N$ | $N=0$ | **Non-Invertible** | N-degenerate; norm-degenerate |
+| discriminant $B^2=Q_x^2+Q_y^2+Q_z^2$ | $B^2\neq0$ | **Radial** | spectrally regular |
+| discriminant $B^2$ | $B^2=0$ | **Non-Radial** | spectrally degenerate; circular |
+
+In every stratum name and slug the invertible word comes first and the radial word second: the Invertible Radial Stratum, the Non-Invertible Radial Stratum, the Invertible Non-Radial Stratum, the Non-Invertible Non-Radial Stratum. The symbols $N$, $B$, $B^2$ and $\Sigma_{ij}$ are unchanged.
+
 ## Groups, Rings and Operations
 
 A group is written multiplicatively by default, with unit $e$ and inverse $x^{-1}$, and additively when it is the underlying group of a ring, with zero $0$ and inverse $-x$. A ring is a triple $(R, +, \cdot)$; a ring need not be commutative and need not have a unit, and the article that introduces it says which conventions it adopts. A field is a commutative ring with $1 \neq 0$ in which every nonzero element is invertible.
@@ -328,9 +341,9 @@ $$
 \tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\,\tilde u_{\mathrm r},
 $$
 
-with the scale $\varrho>0$, the central phase $e^{i\theta_{\mathrm{pha}}}$ of modulus one on the branch $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, the Hermitian positive boost $\tilde U_{\mathrm b}$ of norm one and the unit real quaternion rotor $\tilde u_{\mathrm r}$. The plain name is kept for the pair: *the polar decomposition* is the two-factor word, and *complete* marks the refinement into four factors, one per slot, $1+1+3+3$ real parameters. The word is defined and proved in *The Complete Polar Decomposition of an N-Regular Biquaternion*.
+with the scale $\varrho>0$, the central phase $e^{i\theta_{\mathrm{pha}}}$ of modulus one on the branch $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, the Hermitian positive boost $\tilde U_{\mathrm b}$ of norm one and the unit real quaternion rotor $\tilde u_{\mathrm r}$. The plain name is kept for the pair: *the polar decomposition* is the two-factor word, and *complete* marks the refinement into four factors, one per slot, $1+1+3+3$ real parameters. The word is defined and proved in *The Complete Polar Decomposition of an Invertible Biquaternion*.
 
-**The word on the three closures, and the one place it fails.** The closures of *The Carriers, the Representation, the Spin and the Closure* carry the word with slots fixed by their reality conditions, and the fixed slots are the closures' dimensions read off the word. On the centre $\mathbb{C}e_t$ the boost is the identity and the rotor is a sign, so only $\varrho$ and $\theta_{\mathrm{pha}}$ are live, $1+1=2$. On the material sector $\mathbb{B}_\Phi$ the phase is confined to $\{0,\pi/2\}$ and the rotor is fixed by the element, so the boost is the only free unit, $1+3=4$. On the minimal left ideals the norm is identically zero, so no element is $N$-regular, the word does not exist, and the Hermitian form supplies the modulus instead; the count there is $1+1+2=4$ and the unit factor is a unit spinor rather than a boost or a rotor. The failure is total isotropy and not a defect of the chart, and it is the one closure of the three to which the algebraic word does not apply.
+**The word on the three closures, and the one place it fails.** The closures of *The Carriers, the Representation, the Spin and the Closure* carry the word with slots fixed by their reality conditions, and the fixed slots are the closures' dimensions read off the word. On the centre $\mathbb{C}e_t$ the boost is the identity and the rotor is a sign, so only $\varrho$ and $\theta_{\mathrm{pha}}$ are live, $1+1=2$. On the material sector $\mathbb{B}_\Phi$ the phase is confined to $\{0,\pi/2\}$ and the rotor is fixed by the element, so the boost is the only free unit, $1+3=4$. On the minimal left ideals the norm is identically zero, so no element is Invertible, the word does not exist, and the Hermitian form supplies the modulus instead; the count there is $1+1+2=4$ and the unit factor is a unit spinor rather than a boost or a rotor. The failure is total isotropy and not a defect of the chart, and it is the one closure of the three to which the algebraic word does not apply.
 
 **A qualifier names the form the word is written in, and never the number of factors.** *Modulus–unit* names the pair with $\varrho\,e^{i\theta_{\mathrm{pha}}}$ first; *exponential* names the logarithm form $\tilde Q=\exp(\tilde Q_{\log})$; *rational-chart* names the coordinates in which the unit factor is a ratio of polynomials, with one unit missed. The adjective *complete* is the one exception, and it counts factors.
 

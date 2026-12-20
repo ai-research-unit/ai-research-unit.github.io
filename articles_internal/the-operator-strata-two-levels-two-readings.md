@@ -2,7 +2,7 @@
 
 ## The Plan
 
-**One grid: four strata, four levels.** The strata are the corpus's own four strata, named by the two bits $\langle\tilde Q\rangle_{\natural}$ (N-regular or N-degenerate) and $B^{2}$ (spectrally regular or spectrally degenerate). The levels are the four readings of an operator: the algebra of its matrix (§1), the same with derivative entries (§2), the physics of the element (§3), the physics of the gradient (§4).
+**One grid: four strata, four levels.** The strata are the corpus's own four strata, named by the two bits $\langle\tilde Q\rangle_{\natural}$ (Invertible or Non-Invertible) and $B^{2}$ (Radial or Non-Radial). The levels are the four readings of an operator: the algebra of its matrix (§1), the same with derivative entries (§2), the physics of the element (§3), the physics of the gradient (§4).
 
 **The two bits are a determinant and a discriminant.**
 
@@ -24,7 +24,7 @@ $\langle\tilde Q\rangle_{\natural}$ is the determinant of the multiplication ope
 
 **The double cover.** A left multiplier is an element of the algebra, and the algebra covers the rotation group it generates twice: a rotation by $2\pi$ is the identity on the group and $-1$ in the algebra, so $U(2\pi)=-1$ acts on the field and $U(4\pi)=+1$ does not.
 
-### 1.1 N-Regular, Spectrally Regular
+### 1.1 Invertible Radial
 
 **The shape.** $\langle\tilde Q\rangle_{\natural}\neq0$ and $B^{2}\neq0$ together are the generic element: the whole algebra minus two complex hypersurfaces. Write $B=\sqrt{B^{2}}$, one of the two square roots.
 
@@ -51,13 +51,13 @@ $$
 \tilde u_{\mathrm r}=\cos\frac{\theta}{2}\,e_{t}+\sin\frac{\theta}{2}\,\vec u_{\mathrm r}.
 $$
 
-The scale is the modulus, $\varrho=\sqrt{\lvert\langle\tilde Q\rangle_{\natural}\rvert}$, the phase is half the argument of the norm, $\alpha=\tfrac12\operatorname{Arg}\langle\tilde Q\rangle_{\natural}$, the boost has a free rapidity and a free axis, the rotor has a free angle and a free axis. Everything is computed from $Q_{t},Q_{x},Q_{y},Q_{z}$ by closed formulas — *The Complete Polar Decomposition of an N-Regular Biquaternion*, §*The Result in Terms of the Coordinates*, where the two unit factors are boxed exactly as above.
+The scale is the modulus, $\varrho=\sqrt{\lvert\langle\tilde Q\rangle_{\natural}\rvert}$, the phase is half the argument of the norm, $\alpha=\tfrac12\operatorname{Arg}\langle\tilde Q\rangle_{\natural}$, the boost has a free rapidity and a free axis, the rotor has a free angle and a free axis. Everything is computed from $Q_{t},Q_{x},Q_{y},Q_{z}$ by closed formulas — *The Complete Polar Decomposition of an Invertible Biquaternion*, §*The Result in Terms of the Coordinates*, where the two unit factors are boxed exactly as above.
 
-**What it costs.** Nothing. The stratum is the only one where the polar word and the spectral decomposition are both available; *The N-Regular, spectrally regular stratum: Apotent Elements*, §*Consequences*: "in $\Sigma_{01}$ the polar word fails while the spectral decomposition survives, and in $\Sigma_{10}$ the spectral decomposition fails while the polar word survives."
+**What it costs.** Nothing. The stratum is the only one where the polar word and the spectral decomposition are both available; *The Invertible Radial Stratum: Apotent Elements*, §*Consequences*: "in $\Sigma_{01}$ the polar word fails while the spectral decomposition survives, and in $\Sigma_{10}$ the spectral decomposition fails while the polar word survives."
 
 **Its dimension.** Eight real, that is four complex: the stratum is an open set of $\mathbb{C}^{4}$.
 
-### 1.2 N-Regular, Spectrally Degenerate
+### 1.2 Invertible Non-Radial
 
 **The shape.** $B^{2}=0$ with $\langle\tilde Q\rangle_{\natural}\neq0$ forces the vector part to be a nilpotent, $\vec\Pi_{\mathrm{nil}}^{2}=0$, and the element is
 
@@ -73,7 +73,7 @@ $$
 \mathrm{rank}\bigl(L_{\tilde Q}-Q_{t}\bigr)=2,\qquad \bigl(L_{\tilde Q}-Q_{t}\bigr)^{2}=0 .
 $$
 
-Two Jordan blocks of size two, no eigenbasis, minimal polynomial $(x-Q_{t})^{2}$. *One-Sided Operators on the N-regular stratum*, §*The Exponential at the Wall*: "Their product has the single eigenvalue $Q_{t}$, with two Jordan blocks of size two, and its spectrum carries no angle at all." On the scalar line $L_{\tilde Q}=Q_{t}$ exactly, which is diagonalisable, and the second bit is the only thing that keeps it out of $\Sigma_{11}$.
+Two Jordan blocks of size two, no eigenbasis, minimal polynomial $(x-Q_{t})^{2}$. *One-Sided Operators on the Invertible stratum*, §*The Exponential at the Wall*: "Their product has the single eigenvalue $Q_{t}$, with two Jordan blocks of size two, and its spectrum carries no angle at all." On the scalar line $L_{\tilde Q}=Q_{t}$ exactly, which is diagonalisable, and the second bit is the only thing that keeps it out of $\Sigma_{11}$.
 
 **The polar representation.** The word survives with the same four factors, and it is rigid.
 
@@ -101,7 +101,7 @@ where $\vec\Pi_{\mathrm{nil}}=\vec A+i\vec B$ with $\vec A\cdot\vec B=0$ and $\l
 
 **Its dimension.** Six real. The coordinates are $Q_{t}$ (two real) and the complex null vector $\vec\Pi_{\mathrm{nil}}$ (four real: one complex equation in $\mathbb{C}^{3}$).
 
-### 1.3 N-Degenerate, Spectrally Regular
+### 1.3 Non-Invertible Radial
 
 **The shape.** $\langle\tilde Q\rangle_{\natural}=0$ with $B^{2}\neq0$ is the idempotent stratum: every element is a nonzero complex multiple of a non-trivial idempotent,
 
@@ -117,7 +117,7 @@ $$
 \mathrm{spec}\,L_{\tilde Q}=\{c,c,0,0\},\qquad L_{\tilde Q}^{2}=c\,L_{\tilde Q},\qquad \text{minimal polynomial } x(x-c).
 $$
 
-The spectrum is $\{c,0\}$ for the element and $\{c,c,0,0\}$ for the matrix, because each eigenvalue is carried twice. The minimal polynomial is square-free, so **the operator is diagonalisable despite being singular**: image and kernel are complementary, each of dimension two, and there is no Jordan defect. *The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements*, §*Spectrum and Minimal Polynomial*: "The spectrum is $\{c,0\}$, with distinct roots, and the minimal polynomial is $X(X-c)$. The element is semisimple"; §*The One-Sided Operators*: "Both operators have complex rank $2$, with images the minimal left and right ideals $\mathbb{B}\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}\mathbb{B}$".
+The spectrum is $\{c,0\}$ for the element and $\{c,c,0,0\}$ for the matrix, because each eigenvalue is carried twice. The minimal polynomial is square-free, so **the operator is diagonalisable despite being singular**: image and kernel are complementary, each of dimension two, and there is no Jordan defect. *The Non-Invertible Radial Stratum: Scaled Idempotent Elements*, §*Spectrum and Minimal Polynomial*: "The spectrum is $\{c,0\}$, with distinct roots, and the minimal polynomial is $X(X-c)$. The element is semisimple"; §*The One-Sided Operators*: "Both operators have complex rank $2$, with images the minimal left and right ideals $\mathbb{B}\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}\mathbb{B}$".
 
 **The polar representation.** The four-factor word fails, and it fails at the modulus, not at the angles:
 
@@ -125,7 +125,7 @@ $$
 \Rho=\sqrt{\langle\tilde Q\rangle_{\natural}}=0,
 $$
 
-so there is no $\varrho>0$ and no unit factor of norm one — the product of the four factors would have norm zero and could not equal a nonzero element (*The Polar Decomposition of an N-Degenerate Biquaternion*, §*The Vanishing of the Modulus*). What replaces it is a **two-object word**: one complex number and one idempotent,
+so there is no $\varrho>0$ and no unit factor of norm one — the product of the four factors would have norm zero and could not equal a nonzero element (*The Polar Decomposition of a Non-Invertible Biquaternion*, §*The Vanishing of the Modulus*). What replaces it is a **two-object word**: one complex number and one idempotent,
 
 $$
 \tilde Q=c\,\tilde\Pi_{\mathrm{id}} .
@@ -137,7 +137,7 @@ The scale and the phase merge into the single complex number $c$; both unit fact
 
 **Its dimension.** Six real. The coordinates are the complex scale $c$ (two real) and the minimal idempotent (four real, one complex equation $\zeta^{2}=e_{t}$ for the pure root $\zeta$ in $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_{t}+\zeta)$).
 
-### 1.4 N-Degenerate, Spectrally Degenerate
+### 1.4 Non-Invertible Non-Radial
 
 **The shape.** Both bits vanish, and the two conditions together give $Q_{t}=0$, because $\langle\tilde Q\rangle_{\natural}=Q_{t}^{2}+B^{2}$. So the element is pure and null:
 
@@ -151,7 +151,7 @@ $$
 L_{\tilde Q}\neq0,\qquad L_{\tilde Q}^{2}=0,\qquad \mathrm{rank}\,L_{\tilde Q}=2,
 $$
 
-with minimal polynomial $x^{2}$, not $x$. The image lies inside the kernel and there is no eigenbasis. *The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements*, §*The One-Sided Operators*: "Left and right multiplication by $\tilde Q$ both have complex rank $2$, with kernels $A(\tilde Q)$ and $B(\tilde Q)$. Both are square-zero operators"; §*Spectrum and Minimal Polynomial*: "The spectrum is $\{0\}$ and the minimal polynomial is $X^2$, not $X$".
+with minimal polynomial $x^{2}$, not $x$. The image lies inside the kernel and there is no eigenbasis. *The Non-Invertible Non-Radial Stratum: Nilpotent Elements*, §*The One-Sided Operators*: "Left and right multiplication by $\tilde Q$ both have complex rank $2$, with kernels $A(\tilde Q)$ and $B(\tilde Q)$. Both are square-zero operators"; §*Spectrum and Minimal Polynomial*: "The spectrum is $\{0\}$ and the minimal polynomial is $X^2$, not $X$".
 
 **The polar representation.** There is no word. The modulus–unit form and the four-factor word both fail, since there is no scalar part to carry a scale or a phase, and *the same article* records it: "The modulus is $\Rho=\sqrt{\langle\tilde Q\rangle_{\natural}}=0$, so the modulus–unit polar decomposition ... has no value on the sector: there is no unit factor of norm one."
 
@@ -329,19 +329,19 @@ $$
 
 in the informational shape, with the imaginary unit on the space part and $\vec\nu_\Phi=\vec p$; the prose below says momentum where it means the physics and writes the symbol where it means the element; the material shape $\tilde\Upsilon_{\Phi}=i\nu'_{t}e_{t}+\vec\nu_{\Phi}$ carries it on the time part instead, and that is $-i$ times this one, which flips both the norm's and the bit's sign. **The four subsections give the symbol of each stratum and the dimension of the kernel of $L_{\tilde\Upsilon}$, which is the dimension of the solution space of the first-order equation at that momentum.**
 
-### 2.1 N-Regular, Spectrally Regular
+### 2.1 Invertible Radial
 
 **Timelike or spacelike momentum with $\vec p\neq0$.** $N\neq0$ and $B^{2}=-\lvert\vec\nu_\Phi\rvert^{2}\neq0$. The symbol is a unit, $\dim\ker L_{\tilde\Upsilon}=0$, and both $\Box$ and $\Delta$ act nontrivially at that momentum.
 
 **The polar word of the symbol, carried over from §1.1.** $\tilde\Upsilon$ is a unit, so it has the four-factor word; its modulus is the mass wave number, $\Rho=\sqrt{N}=\nu_{m}$, and its rotor is $\pm e_{t}$, so the word is a boost. §4.1 reads it.
 
-### 2.2 N-Regular, Spectrally Degenerate
+### 2.2 Invertible Non-Radial
 
 **Rest: $\vec\nu_\Phi=0$ with $N\neq0$.** $B^{2}=0$ because the vector part vanishes, and the symbol is $-\nu_{t}e_{t}$, a multiple of the identity. Invertible, kernel zero, one eigenvalue.
 
 **No momentum reaches the Jordan line.** That line needs $\vec\Pi_{\mathrm{nil}}^{2}=0$ with $\vec\Pi_{\mathrm{nil}}\neq0$. A momentum's vector part is real or purely imaginary, so its square is $\pm\lvert\vec p\rvert^{2}$, which vanishes only with $\vec p$ — and then the vector part is zero, not nilpotent. **So the gradient never puts its symbol in the non-diagonalisable half of this stratum**, and the lock of §1.2 degenerates: $a=0$, hence both angles zero.
 
-### 2.3 N-Degenerate, Spectrally Regular
+### 2.3 Non-Invertible Radial
 
 **Null momentum: $N=0$ with $\vec\nu_\Phi\neq0$.** $B^{2}=-\lvert\vec\nu_\Phi\rvert^{2}\neq0$, so the symbol is a zero divisor of the semisimple kind:
 
@@ -353,7 +353,7 @@ This is the operator-level content of the massless Dirac equation. *The Dirac Eq
 
 **The polar reading, carried over from §1.3.** Since $N=0$ the symbol has no modulus, and the word of §1.1 does not apply; what survives is the two-object form, a complex scale times an idempotent. The corpus computes it in *The Massless Limit as a Boundary Value of the Polar Word*, §*The Limit at Infinite Rapidity*: $L=\frac{R\varkappa_{\mathrm{phs}}}{2}(e_{t}+i\vec u_{\mathrm b})\tilde u_{\mathrm r}$ with $L^{2}=\tau L$. §4.3 reads that formula.
 
-### 2.4 N-Degenerate, Spectrally Degenerate
+### 2.4 Non-Invertible Non-Radial
 
 **Zero momentum: $p=0$.** Both bits vanish and the symbol is the zero element, so $L_{\tilde\Upsilon}=0$, rank zero, $\dim\ker L_{\tilde\Upsilon}=4$. Every element of the algebra solves the first-order equation, and $\Box$ and $\Delta$ both vanish at that momentum.
 
@@ -381,23 +381,23 @@ No derivatives in this section. Five physical objects, each an element, each in 
 | $\Sigma_{01}$ | null momentum: photon, graviton, chiral fermion | $\tfrac12$ (the space $S_\pm$) | in physics many spins share this stratum; §3.5 |
 | $\Sigma_{00}$ | $p=0$ only | none | no one-particle state; the corner where all three spaces go null |
 
-### 3.1 N-Regular, Spectrally Regular
+### 3.1 Invertible Radial
 
 **Massive and moving; and every rotation; and every spin generator.** The material momentum element $\tilde P_{\Phi}=iE e_{t}+\vec p$ has $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^{2}\neq0$ and $B^{2}=\lvert\vec p\rvert^{2}\neq0$ whenever the particle moves. Its word is the four-factor word with the mass in the scale slot.
 
-**The rotor is here by construction.** $\tilde u_{\mathrm r}$ has $\langle\tilde u_{\mathrm r}\rangle_{\natural}=1$ and $B^{2}=\sin^{2}\frac\theta2$, so a rotation is N-regular always and spectrally regular unless $\theta\in2\pi\mathbb{Z}$; at $\theta=0$ it is exactly $e_{t}$ and nothing turns.
+**The rotor is here by construction.** $\tilde u_{\mathrm r}$ has $\langle\tilde u_{\mathrm r}\rangle_{\natural}=1$ and $B^{2}=\sin^{2}\frac\theta2$, so a rotation is Invertible always and Radial unless $\theta\in2\pi\mathbb{Z}$; at $\theta=0$ it is exactly $e_{t}$ and nothing turns.
 
-**Both spin generators are here.** $\tfrac{i}{2}\vec u$ has $(-\tfrac14,-\tfrac14)$ and $i\vec u$ has $(-1,-1)$: N-regular, spectrally regular, and normal, being complex multiples of one real vector. **The adjoint doubling from $\pm\tfrac12$ to $\pm1$ moves the magnitude by four and moves nothing else.** Spin is not a stratum.
+**Both spin generators are here.** $\tfrac{i}{2}\vec u$ has $(-\tfrac14,-\tfrac14)$ and $i\vec u$ has $(-1,-1)$: Invertible Radial, and normal, being complex multiples of one real vector. **The adjoint doubling from $\pm\tfrac12$ to $\pm1$ moves the magnitude by four and moves nothing else.** Spin is not a stratum.
 
-### 3.2 N-Regular, Spectrally Degenerate
+### 3.2 Invertible Non-Radial
 
 **The rest frame, and nothing else.** $\vec p=0$ makes $B^{2}=0$, so a massive particle at rest is the physical inhabitant, and it sits on the scalar line: $\tilde P_{\Phi}=im\,e_{t}$, a multiple of the identity. The corpus's boost at zero rapidity carries $\tilde P_{\Phi}$ into exactly this element, in *The Massless Limit as a Boundary Value of the Polar Word*, §*The Massless Momentum*.
 
 **The Jordan line has no physical momentum.** Its element carries a complex null vector, which is a field configuration, not a momentum. On the scalar line the lock reads $a=0$ and both angles are zero, which is the physical statement: **at rest there is no boost and no rotor.**
 
-### 3.3 N-Degenerate, Spectrally Regular
+### 3.3 Non-Invertible Radial
 
-**Massless, and the radiation field.** $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^{2}=0$ at $m=0$, so **N-degenerate is massless**. The photon momentum and the field strength of a null wave are here: norm zero, vector part nonzero, rank one, word replaced by scale times idempotent.
+**Massless, and the radiation field.** $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^{2}=0$ at $m=0$, so **Non-Invertible is massless**. The photon momentum and the field strength of a null wave are here: norm zero, vector part nonzero, rank one, word replaced by scale times idempotent.
 
 **And here the section earns its point.** *The Zero-Divisor Cone and the Massless Spectrum*, §*The Massless Spectrum*:
 
@@ -405,7 +405,7 @@ No derivatives in this section. Five physical objects, each an element, each in 
 
 **Four different spins, one stratum.** Masslessness does not give spin one; it gives a position on the cone, and the spin comes from the module the algebra acts on.
 
-### 3.4 N-Degenerate, Spectrally Degenerate
+### 3.4 Non-Invertible Non-Radial
 
 **Zero momentum: the origin of momentum space.** Both bits vanish. No real momentum is here except $0$, because $\vec p=0$ with $p_{t}\neq0$ has $N\neq0$, and a real null momentum has $\vec p\neq0$.
 
@@ -441,7 +441,7 @@ $$
 
 **On a solution the norm of the gradient is the squared mass**, and the four subsections read that sentence at each stratum.
 
-### 4.1 N-Regular, Spectrally Regular
+### 4.1 Invertible Radial
 
 **Massive and moving: Klein–Gordon on a non-null momentum.** $N=\nu_{m}^{2}\neq0$ and $\vec p\neq0$, so both gates are open and both operators act.
 
@@ -453,7 +453,7 @@ $$
 
 and the rotor is $\pm e_{t}$: **the momentum's word is a boost, never a rotation.** The two sides of the pair are the two values; the mass is the coefficient of that pair; the second-order equation on each part is Klein–Gordon.
 
-### 4.2 N-Regular, Spectrally Degenerate
+### 4.2 Invertible Non-Radial
 
 **Massive at rest: no boost, no spatial dependence.** $\tilde\Upsilon_{\Phi}=(i\nu_{m},0,0,0)$, so
 
@@ -465,7 +465,7 @@ The field is annihilated by the spatial Laplacian — a plane wave of zero wave 
 
 **This is the stratum where the second gate is visible in physics**: $B^{2}(\tilde\nabla)=\Delta$ vanishes on the solution because the momentum has no vector part. There is no locked angle to find, because there is no angle at all.
 
-### 4.3 N-Degenerate, Spectrally Regular
+### 4.3 Non-Invertible Radial
 
 **Massless: the symbol is a zero divisor and the modulus is gone.** $\nu_{m}=0$, so $\Box\tilde\Xi=0$ on the solutions and $\langle\tilde\Upsilon\rangle_{\natural}=0$. *The Dirac Equation in Biquaternionic Form*, §*Massless Plane Waves*: nonzero solutions "exist only when $\tilde\Upsilon_{\Phi}$ is a zero divisor in $\mathbb{B}$, that is, when $\tilde\Upsilon_{\Phi}$ is null". The kernel has complex dimension two: one state per helicity value.
 
@@ -479,7 +479,7 @@ $$
 
 which is the §1.3 shape — a complex number times an idempotent, since $\tfrac12(e_{t}+i\vec u_{\mathrm b})$ is a minimal idempotent. Its phase carries the rotor angle folded together with the central phase: **the angle is not lost on the cone, it is unreadable there.**
 
-### 4.4 N-Degenerate, Spectrally Degenerate
+### 4.4 Non-Invertible Non-Radial
 
 **Zero momentum: both operators vanish and the field is constant.** $p=0$ makes $\tilde\Upsilon=0$, hence $\Box\tilde\Xi=0$ and $\Delta\tilde\Xi=0$ together. Every constant field solves the first-order equation, which is the statement $\dim\ker L_{\tilde\Upsilon}=4$. There is no dispersion relation to impose, because there is no momentum to satisfy it.
 

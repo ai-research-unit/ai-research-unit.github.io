@@ -28,11 +28,11 @@
 
 #### Spectral Algebra with the Dual Norm
 
-<a href="../articles_maths/spectral-regularity-and-degeneracy-in-the-dual-number-algebra.html">Spectral Regularity and Degeneracy in the Dual-Number Algebra</a>
+<a href="../articles_maths/radial-and-non-radial-splits-in-the-dual-number-algebra.html">Radial and Non-Radial Splits in the Dual-Number Algebra</a>
 
 <a href="../articles_maths/the-defective-set-of-the-dual-number-algebra.html">The defective set of the Dual-Number Algebra</a>
 
-<a href="../articles_maths/relations-between-the-dual-norm-and-spectral-degeneracy.html">Relations between the Dual Norm and Spectral Degeneracy</a>
+<a href="../articles_maths/relations-between-the-dual-norm-and-non-radiality.html">Relations between the Dual Norm and Non-Radiality</a>
 
 #### Element Representations
 

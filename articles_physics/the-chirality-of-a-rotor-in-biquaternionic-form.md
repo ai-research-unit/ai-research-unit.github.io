@@ -33,7 +33,7 @@ The third is the composite of the first two, $\mathrm{Sd}_{\tilde\Lambda}=L(\til
 
 ## The Polar Factors, and Where They Belong
 
-**The word.** Every invertible element factors as $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ by [The Complete Polar Decomposition of an $n$-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html): a modulus, a phase, a Hermitian positive factor of norm one, and a unit real quaternion.
+**The word.** Every invertible element factors as $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ by [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html): a modulus, a phase, a Hermitian positive factor of norm one, and a unit real quaternion.
 
 **Each factor is an element, so each factor has two sides.** The modulus and the phase are central, so their left and right actions coincide and they sit in the intersection of the two subspaces of operators. The unit quaternion is the compact factor: it generates $S^3$, and the label $\tfrac12$ is a label of that group and of the states it acts on, so the rotor carries the spin. The Hermitian factor is what an indefinite form needs in order to be a form; it lies outside $S^3$, it is the datum of a frame, and it too has a left action and a right action.
 
@@ -87,6 +87,6 @@ The chirality of a rotor is the side on which it multiplies: the left for a fiel
 - [From the Spin Group to the Spin of a Single Rotor](../articles_maths/from-the-spin-group-to-the-spin-of-a-single-rotor.html), for why a rotation must be two-sided and a field cannot be.
 - [Biquaternion Physical Interpretation of Operator Chirality](biquaternion-physical-interpretation-of-operator-chirality.html), for the sides read into a field equation.
 - [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html), for the two-component notation, the chiral gauge wall and the charge element.
-- [The Complete Polar Decomposition of an $n$-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the word and its four factors.
+- [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html), for the word and its four factors.
 - Chris Doran and Anthony Lasenby, *Geometric Algebra for Physicists* (Cambridge, 2003), for the rotor acting by multiplication on a side.
 - David Hestenes, *Space-Time Algebra* (Gordon and Breach, 1966), for multiplication on one side as the action on a field.

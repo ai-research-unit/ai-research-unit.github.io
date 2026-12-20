@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-harmonic-analysis-a-change-of-description_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
 Eight articles, one construction. The construction is a transform, and the transform is a change of description: it rewrites a function of one variable as a function of another without adding and without deleting anything. The mathematics establishes when that rewriting is invertible, when it preserves a norm, what it does to a differential operator, and what it costs at the points where the algebra ceases to be a division algebra. Those four answers are the subject, and each of them is a physical statement before it is a mathematical one.
@@ -486,12 +488,12 @@ Eight readings, each with a boundary. The kernel is the clock, the frequency its
 - [The Derivative, the Field and the Transform](the-derivative-the-field-and-the-transform.html), the archived dictionary of the symbol and the wave-number transcription.
 - [Relational Time from the Sector Exchange: The Material and Informational Clocks](relational-time-from-the-sector-exchange-the-material-and-informational-clocks.html), the archived reading of the clock that the algebra supplies and the arrow it does not.
 - [The Three Wavenumbers of a Particle](the-three-wavenumbers-of-a-particle.html), the archived reading of the three rates.
-- [Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html), the archived reading of the massless pole set.
-- [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html), the archived reading of the pole at the vertex.
-- [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html), the archived reading of the meeting of two poles.
-- [Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles.html), the archived positive half of the isometry condition.
+- [Relations between the N Norm and the Invertible and Radial Strata: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-the-invertible-and-radial-strata-the-group-of-invertibles.html), the archived reading of the massless pole set.
+- [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](the-non-invertible-radial-stratum-scaled-idempotent-elements.html), the archived reading of the pole at the vertex.
+- [The Invertible Non-Radial Stratum: Scaled Unipotent Elements](the-invertible-non-radial-stratum-scaled-unipotent-elements.html), the archived reading of the meeting of two poles.
+- [Relations between the N Norm and the Invertible and Radial Strata: The Group of Invertibles, the Cone and the Orders](relations-between-the-n-norm-and-the-invertible-and-radial-strata-the-group-of-invertibles.html), the archived positive half of the isometry condition.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), the archived reading of the probability as a pairing and not a norm.
-- [Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), the archived reading of the three species of the probability product.
+- [Relations between the N Norm and the Invertible and Radial Strata: The Partition and the Four Regimes](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html), the archived reading of the three species of the probability product.
 - [Curved-Spacetime KMS and Modular Flow](curved-spacetime-kms-and-modular-flow.html), the archived thermal reading, which needs a state other than the unit's.
 - [The Bisognano–Wichmann Theorem under the Biquaternion Framework](the-bisognano-wichmann-theorem-under-the-biquaternion-framework.html), the archived identification of a modular flow with a boost.
 - [The Unruh Effect in Biquaternionic Form](the-unruh-effect-in-biquaternionic-form.html), the archived reading of that flow by an accelerated observer.

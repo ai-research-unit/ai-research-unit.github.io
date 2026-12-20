@@ -42,19 +42,19 @@
 
 #### The Spectral Strata and the N Norm
 
-<a href="../articles_physics_simplified/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy_simplified.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Partition and the Four Regimes (simplified)</a>
+<a href="../articles_physics_simplified/relations-between-the-n-norm-and-the-invertible-and-radial-strata_simplified.html">Relations between the N Norm and the Invertible and Radial Strata: The Partition and the Four Regimes (simplified)</a>
 
-<a href="../articles_physics_simplified/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-two-indefinite-slices_simplified.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Two Indefinite Slices, Dimensions, Mass and Purity (simplified)</a>
+<a href="../articles_physics_simplified/relations-between-the-n-norm-and-the-invertible-and-radial-strata-the-two-indefinite-slices_simplified.html">Relations between the N Norm and the Invertible and Radial Strata: The Two Indefinite Slices, Dimensions, Mass and Purity (simplified)</a>
 
-<a href="../articles_physics_simplified/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy-the-group-of-invertibles_simplified.html">Relations between the N Norm and Spectral Regularity and Degeneracy: The Group of Invertibles, the Cone and the Orders (simplified)</a>
+<a href="../articles_physics_simplified/relations-between-the-n-norm-and-the-invertible-and-radial-strata-the-group-of-invertibles_simplified.html">Relations between the N Norm and the Invertible and Radial Strata: The Group of Invertibles, the Cone and the Orders (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-regular-spectrally-regular-stratum-apotent-elements_simplified.html">The N-Regular, spectrally regular stratum: Apotent Elements (simplified)</a>
+<a href="../articles_physics_simplified/the-invertible-radial-stratum-apotent-elements_simplified.html">The Invertible Radial Stratum: Apotent Elements (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements_simplified.html">The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements (simplified)</a>
+<a href="../articles_physics_simplified/the-invertible-non-radial-stratum-scaled-unipotent-elements_simplified.html">The Invertible Non-Radial Stratum: Scaled Unipotent Elements (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements_simplified.html">The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements (simplified)</a>
+<a href="../articles_physics_simplified/the-non-invertible-radial-stratum-scaled-idempotent-elements_simplified.html">The Non-Invertible Radial Stratum: Scaled Idempotent Elements (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements_simplified.html">The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements (simplified)</a>
+<a href="../articles_physics_simplified/the-non-invertible-non-radial-stratum-nilpotent-elements_simplified.html">The Non-Invertible Non-Radial Stratum: Nilpotent Elements (simplified)</a>
 
 <a href="../articles_physics_simplified/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone_simplified.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra: The Null Field and the Ladder (simplified)</a>
 
@@ -62,7 +62,7 @@
 
 <a href="../articles_physics_simplified/the-product-of-two-unipotent-elements-and-its-spectrum_simplified.html">The Product of Two Unipotent Elements and Its Spectrum: Two Unipotent Motions (simplified)</a>
 
-<a href="../articles_physics_simplified/potency-the-n-norm-and-spectral-regularity-and-degeneracy_simplified.html">Potency, the N Norm and Spectral Regularity and Degeneracy: The Four Names and Their Physical Readings (simplified)</a>
+<a href="../articles_physics_simplified/potency-the-n-norm-and-the-invertible-and-radial-strata_simplified.html">Potency, the N Norm and the Invertible and Radial Strata: The Four Names and Their Physical Readings (simplified)</a>
 
 <a href="../articles_physics_simplified/the-k-norm-and-the-indefinite-structure_simplified.html">The K Norm and the Indefinite Structure (simplified)</a>
 
@@ -186,15 +186,15 @@
 
 #### The Spectral Strata and the N Norm in the Material Sector
 
-<a href="../articles_physics_simplified/introduction-to-the-spectral-strata-and-the-n-norm-in-the-material-sector_simplified.html">Introduction to the Spectral Strata and the N Norm in the Material Sector (simplified)</a>
+<a href="../articles_physics_simplified/introduction-to-the-invertible-and-radial-strata-in-the-material-sector_simplified.html">Introduction to the Invertible and Radial Strata in the Material Sector (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-regular-spectrally-regular-stratum-in-the-material-sector-mass-in-motion_simplified.html">The N-Regular, spectrally regular stratum in the Material Sector: Mass in Motion (simplified)</a>
+<a href="../articles_physics_simplified/the-invertible-radial-stratum-in-the-material-sector-mass-in-motion_simplified.html">The Invertible Radial Stratum in the Material Sector: Mass in Motion (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-regular-spectrally-degenerate-stratum-in-the-material-sector-mass-at-rest_simplified.html">The N-Regular, spectrally degenerate stratum in the Material Sector: Mass at Rest (simplified)</a>
+<a href="../articles_physics_simplified/the-invertible-non-radial-stratum-in-the-material-sector-mass-at-rest_simplified.html">The Invertible Non-Radial Stratum in the Material Sector: Mass at Rest (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-degenerate-spectrally-regular-stratum-in-the-material-sector-massless-in-motion_simplified.html">The N-Degenerate, spectrally regular stratum in the Material Sector: Massless in Motion (simplified)</a>
+<a href="../articles_physics_simplified/the-non-invertible-radial-stratum-in-the-material-sector-massless-in-motion_simplified.html">The Non-Invertible Radial Stratum in the Material Sector: Massless in Motion (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-degenerate-spectrally-degenerate-stratum-in-the-material-sector-the-vacuum_simplified.html">The N-Degenerate, spectrally degenerate stratum in the Material Sector: The Vacuum (simplified)</a>
+<a href="../articles_physics_simplified/the-non-invertible-non-radial-stratum-in-the-material-sector-the-vacuum_simplified.html">The Non-Invertible Non-Radial Stratum in the Material Sector: The Vacuum (simplified)</a>
 
 ### Biquaternion Universe Algebra in the Informational Sector
 
@@ -210,12 +210,12 @@
 
 #### The Spectral Strata and the N Norm in the Informational Sector
 
-<a href="../articles_physics_simplified/introduction-to-the-spectral-strata-and-the-n-norm-in-the-informational-sector_simplified.html">Introduction to the Spectral Strata and the N Norm in the Informational Sector (simplified)</a>
+<a href="../articles_physics_simplified/introduction-to-the-invertible-and-radial-strata-in-the-informational-sector_simplified.html">Introduction to the Invertible and Radial Strata in the Informational Sector (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-regular-spectrally-regular-stratum-in-the-informational-sector-mixed-and-polarised-states_simplified.html">The N-Regular, spectrally regular stratum in the Informational Sector: Mixed and Polarised States (simplified)</a>
+<a href="../articles_physics_simplified/the-invertible-radial-stratum-in-the-informational-sector-mixed-and-polarised-states_simplified.html">The Invertible Radial Stratum in the Informational Sector: Mixed and Polarised States (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-regular-spectrally-degenerate-stratum-in-the-informational-sector-the-maximally-mixed-state_simplified.html">The N-Regular, spectrally degenerate stratum in the Informational Sector: The Maximally Mixed State (simplified)</a>
+<a href="../articles_physics_simplified/the-invertible-non-radial-stratum-in-the-informational-sector-the-maximally-mixed-state_simplified.html">The Invertible Non-Radial Stratum in the Informational Sector: The Maximally Mixed State (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-degenerate-spectrally-regular-stratum-in-the-informational-sector-pure-states_simplified.html">The N-Degenerate, spectrally regular stratum in the Informational Sector: Pure States (simplified)</a>
+<a href="../articles_physics_simplified/the-non-invertible-radial-stratum-in-the-informational-sector-pure-states_simplified.html">The Non-Invertible Radial Stratum in the Informational Sector: Pure States (simplified)</a>
 
-<a href="../articles_physics_simplified/the-n-degenerate-spectrally-degenerate-stratum-in-the-informational-sector-the-zero-element_simplified.html">The N-Degenerate, spectrally degenerate stratum in the Informational Sector: The Zero Element (simplified)</a>
+<a href="../articles_physics_simplified/the-non-invertible-non-radial-stratum-in-the-informational-sector-the-zero-element_simplified.html">The Non-Invertible Non-Radial Stratum in the Informational Sector: The Zero Element (simplified)</a>

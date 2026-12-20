@@ -15,7 +15,7 @@ $$
 \Sigma_{10}=\{Q_{\mathrm{id},+}=Q_{\mathrm{id},-}\neq0\},\qquad
 \Sigma_{00}=\{Q_{\mathrm{id},+}=Q_{\mathrm{id},-}=0\}=\{0\}.
 $$
-The first index is the reduced norm ($1$ regular, $0$ degenerate), and the second is the spectrum ($1$ regular, $0$ degenerate). The article proves that all four are nonempty, describes each, computes its dimension and closure, and shows that no stratum has a defective stratum. The spectral criterion is *Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra*; the comparison of the conditions is *Relations between the Reduced Norm and Spectral Regularity and Degeneracy*.
+The first index is the reduced norm ($1$ regular, $0$ degenerate), and the second is the spectrum ($1$ regular, $0$ degenerate). The article proves that all four are nonempty, describes each, computes its dimension and closure, and shows that no stratum has a defective stratum. The spectral criterion is *Radial and Non-Radial Splits in the Reduced Biquaternion Algebra*; the comparison of the conditions is *Relations between the Reduced Norm and the Invertible and Radial Strata*.
 
 **Notation.** The element is $\breve Q=Q_\mathrm{sc}+i\vec u_{\mathrm r}Q_\mathrm{vect}$ with $(i\vec u_{\mathrm r})^{2}=+1$, $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$ and $i^{2}=-1$; $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$; $Q_{\mathrm{id},\pm}=Q_\mathrm{sc}\pm Q_\mathrm{vect}$; and $\breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+} +Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$. The algebra, the unit criterion and the zero divisors are *Reduced Biquaternion Space*, *Norm and Invertibility in the Algebra of the Reduced Biquaternions* and *Zero Divisors of the Algebra of the Reduced Biquaternions*.
 
@@ -49,7 +49,7 @@ Q_{\mathrm{id},+}=0,\qquad Q_{\mathrm{id},-}=0,\qquad Q_{\mathrm{id},+}=Q_{\math
 $$
 It is open and dense, connected, of complex dimension two and real dimension four. Its elements are invertible with distinct eigenvalues; each has a unique two-term spectral decomposition and the eigenbasis $(\Pi_{\mathrm{id},+},\Pi_{\mathrm{id},-})$.
 
-*Proof.* The complement is open. The three lines are closed of real codimension two and empty interior, so the complement is dense and connected, the complement of a closed subset of real codimension at least two in a connected manifold being connected. The complex dimension is two because the algebra has complex dimension two and the removed set has complex dimension one. The elements are invertible because both idempotent coordinates are nonzero, and the eigenvalues are distinct by the second condition. The spectral decomposition and the eigenbasis are those of *Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra*, §*The Spectral Criterion* and §*The Eigenspaces*.
+*Proof.* The complement is open. The three lines are closed of real codimension two and empty interior, so the complement is dense and connected, the complement of a closed subset of real codimension at least two in a connected manifold being connected. The complex dimension is two because the algebra has complex dimension two and the removed set has complex dimension one. The elements are invertible because both idempotent coordinates are nonzero, and the eigenvalues are distinct by the second condition. The spectral decomposition and the eigenbasis are those of *Radial and Non-Radial Splits in the Reduced Biquaternion Algebra*, §*The Spectral Criterion* and §*The Eigenspaces*.
 
 **Remark (generic but not closed under multiplication).** The complement of $\Sigma_{11}$ is a finite union of complex lines, so $\Sigma_{11}$ is the generic stratum. It is not closed under multiplication: the factors $\tfrac32-\tfrac12 i\vec u_{\mathrm r}$ and $\tfrac32+\tfrac12 i\vec u_{\mathrm r}$ lie in $\Sigma_{11}$, and their product is the scalar $2$, which lies in $\Sigma_{10}$.
 
@@ -69,7 +69,7 @@ $$
 $$
 the union of the two full lines, which contains the origin $\Sigma_{00}$.
 
-*Proof.* The product $Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ vanishes only when one factor vanishes. The condition $Q_{\mathrm{id},+}\neq Q_{\mathrm{id},-}$ excludes the origin, so exactly one factor is zero and the other is nonzero. If $Q_{\mathrm{id},-}=0$, then $\breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}$ with $Q_{\mathrm{id},+}\neq0$, which is $\mathbb{C}^{\times}\Pi_{\mathrm{id},+}$; if $Q_{\mathrm{id},+}=0$, then $\breve Q=Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$ with $Q_{\mathrm{id},-}\neq0$, which is $\mathbb{C}^{\times}\Pi_{\mathrm{id},-}$. The two lines meet only at the origin, which is excluded, so the components are disjoint. Each punctured line is homeomorphic to $\mathbb{C}^{\times}$ and is connected. The spectral decomposition is that of *Relations between the Reduced Norm and Spectral Regularity and Degeneracy*, §*The Zero Divisors Are Spectrally Regular*. The closure adds the origin to each line.
+*Proof.* The product $Q_{\mathrm{id},+}Q_{\mathrm{id},-}$ vanishes only when one factor vanishes. The condition $Q_{\mathrm{id},+}\neq Q_{\mathrm{id},-}$ excludes the origin, so exactly one factor is zero and the other is nonzero. If $Q_{\mathrm{id},-}=0$, then $\breve Q=Q_{\mathrm{id},+}\Pi_{\mathrm{id},+}$ with $Q_{\mathrm{id},+}\neq0$, which is $\mathbb{C}^{\times}\Pi_{\mathrm{id},+}$; if $Q_{\mathrm{id},+}=0$, then $\breve Q=Q_{\mathrm{id},-}\Pi_{\mathrm{id},-}$ with $Q_{\mathrm{id},-}\neq0$, which is $\mathbb{C}^{\times}\Pi_{\mathrm{id},-}$. The two lines meet only at the origin, which is excluded, so the components are disjoint. Each punctured line is homeomorphic to $\mathbb{C}^{\times}$ and is connected. The spectral decomposition is that of *Relations between the Reduced Norm and the Invertible and Radial Strata*, §*The Zero Divisors Are Radial*. The closure adds the origin to each line.
 
 ## The stratum $\Sigma_{10}$: The Punctured Central Line
 
@@ -162,9 +162,9 @@ No stratum has a defective stratum. Every element is semisimple: the minimal pol
 
 ## Further Reading
 
-- [Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra](spectral-regularity-and-degeneracy-in-the-reduced-biquaternion-algebra.html), for the spectral criterion, the eigenspaces and the scalar stratum.
-- [Relations between the Reduced Norm and Spectral Regularity and Degeneracy](relations-between-the-reduced-norm-and-spectral-regularity-and-degeneracy.html), for the independence of the two conditions and the chain of invariants.
+- [Radial and Non-Radial Splits in the Reduced Biquaternion Algebra](radial-and-non-radial-splits-in-the-reduced-biquaternion-algebra.html), for the spectral criterion, the eigenspaces and the scalar stratum.
+- [Relations between the Reduced Norm and the Invertible and Radial Strata](relations-between-the-reduced-norm-and-the-invertible-and-radial-strata.html), for the independence of the two conditions and the chain of invariants.
 - [Norm and Invertibility in the Algebra of the Reduced Biquaternions](norm-and-invertibility-in-the-algebra-of-the-reduced-biquaternions.html), for the reduced norm and the unit criterion.
 - [Zero Divisors of the Algebra of the Reduced Biquaternions](zero-divisors-of-the-algebra-of-the-reduced-biquaternions.html), for the two punctured idempotent lines.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the defective cone and the Jordan strata that are absent here.
-- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the non-commutative four strata and the refinement by the minimal polynomial.
+- [Relations between the N Norm and the Invertible and Radial Strata](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html), for the non-commutative four strata and the refinement by the minimal polynomial.

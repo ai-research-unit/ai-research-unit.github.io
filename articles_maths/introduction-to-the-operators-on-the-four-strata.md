@@ -1,8 +1,10 @@
 # __Introduction to the Operators on the Four Strata__
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$.
+**The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$.
 
 Three operators carry the polar word $\tilde Q=\tilde Q_H\tilde Q_0$ on the algebra: the left multiplication $L_{\tilde Q}$, the right multiplication $R_{\tilde Q}$, and the two-sided operator $\mathrm{Sd}_{\tilde Q}=R_{\tilde Q^{*}}\circ L_{\tilde Q}$. This article states what they have in common: their definitions, their multiplicativity, the doubling rule that passes from the element to the two-sided operator, and the table of the four strata. It proves nothing about a particular stratum. The values of the rank, the spectrum and the Jordan type on each stratum belong to the four companion articles, and the reading of the two-sided operator in a frame belongs to the two Model articles.
 
@@ -135,9 +137,9 @@ The polar word carries three operators on the algebra: the left multiplication $
 
 ## Further Reading
 
-- [One-Sided Operators on the N-regular stratum](one-sided-operators-on-the-n-regular-stratum.html) and [Two-Sided Operators on the N-regular stratum](two-sided-operators-on-the-n-regular-stratum.html), for the unit case: the four factors, the half-spin, the doubling rule, the conformal image, and the wall $B^{2}=0$ with the Jordan types $2+2$ and $3+1$.
-- [One-Sided Operators on the N-regular stratum](one-sided-operators-on-the-n-regular-stratum.html) and [Two-Sided Operators on the N-regular stratum](two-sided-operators-on-the-n-regular-stratum.html), §*The Exponential of the One-Sided Operator* and §*The Exponential of the Two-Sided Operator*, for the one-parameter groups, the doubling of the exponents, and the shear and the null rotation at the wall.
-- [One-Sided Operators on the N-degenerate stratum](one-sided-operators-on-the-n-degenerate-stratum.html) and [Two-Sided Operators on the N-degenerate stratum](two-sided-operators-on-the-n-degenerate-stratum.html), for the null cone: the rank-one polar pair, the oblique projection on $\Sigma_{01}$ and the single chain on $\Sigma_{00}$.
+- [One-Sided Operators on the Invertible stratum](one-sided-operators-on-the-invertible-stratum.html) and [Two-Sided Operators on the Invertible stratum](two-sided-operators-on-the-invertible-stratum.html), for the unit case: the four factors, the half-spin, the doubling rule, the conformal image, and the wall $B^{2}=0$ with the Jordan types $2+2$ and $3+1$.
+- [One-Sided Operators on the Invertible stratum](one-sided-operators-on-the-invertible-stratum.html) and [Two-Sided Operators on the Invertible stratum](two-sided-operators-on-the-invertible-stratum.html), §*The Exponential of the One-Sided Operator* and §*The Exponential of the Two-Sided Operator*, for the one-parameter groups, the doubling of the exponents, and the shear and the null rotation at the wall.
+- [One-Sided Operators on the Non-Invertible stratum](one-sided-operators-on-the-non-invertible-stratum.html) and [Two-Sided Operators on the Non-Invertible stratum](two-sided-operators-on-the-non-invertible-stratum.html), for the null cone: the rank-one polar pair, the oblique projection on $\Sigma_{01}$ and the single chain on $\Sigma_{00}$.
 - [Operators Acting on One Side](operators-acting-on-one-side.html), for $L$ and $R$ frame-free, the two laws, the rank trichotomy $4,2,0$ and the commutant.
 - [The Hermitian Pair of Operators Acting on Two Sides](the-hermitian-pair-of-operators-acting-on-two-sides.html), for the two-sided operator as an operator, its multiplicativity, its norm and its parameter modulo the central phase.
 - [The Polar Decomposition of a Biquaternion](the-polar-decomposition-of-a-biquaternion.html), for the polar word itself.

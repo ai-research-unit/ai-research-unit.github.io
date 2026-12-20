@@ -5,6 +5,8 @@
 
 Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rapidity $\theta_{\mathrm{rap}}$, $\tilde U_{\Psi,\mathrm b}=\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm{rap}}$, with $\vec u_{\mathrm{rap}}$ its direction.
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
 The question is what remains of an element when everything that can be moved is moved. Multiplication on the left by one unitary and on the right by another is the largest motion of the algebra that a measure can be asked to ignore. Three of the four measures ignore a part of it. One ignores all of it, and that one is the Hermitian norm.
@@ -42,8 +44,8 @@ A second objection is that a decomposition that forgets the phase and the rotati
 | the four forms and the four algebraic norms, the Gram matrices and the definiteness of each | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) and [The Table of the Four Algebraic Norms](../articles_maths/the-table-of-the-four-algebraic-norms.html) |
 | the topological norm as the square root of the Hermitian norm and its uniqueness | [The Euclidean Topology of the Biquaternion Algebra](../articles_maths/the-euclidean-topology-of-the-biquaternion-algebra.html) |
 | the restriction of the polar factors to the six remarkable subspaces | [The Complete Polar Decomposition and Remarkable Subspaces](../articles_maths/the-complete-polar-decomposition-and-remarkable-subspaces.html) |
-| the positive definite refinement and its four factors, on the complement of the cone | [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) |
-| the closed forms on the two sectors of the cone, where the second factor is rank one | [The Polar Decomposition of an N-Degenerate Biquaternion](../articles_maths/the-polar-decomposition-of-an-n-degenerate-biquaternion.html) |
+| the positive definite refinement and its four factors, on the complement of the cone | [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html) |
+| the closed forms on the two sectors of the cone, where the second factor is rank one | [The Polar Decomposition of a Non-Invertible Biquaternion](../articles_maths/the-polar-decomposition-of-a-non-invertible-biquaternion.html) |
 
 ## The Results in Brief
 
@@ -583,4 +585,4 @@ In the mathematics corpus. The ten articles of the source table, and inside the 
 
 In this category. *The Four Forms and the Four Norms* supplies the four measures, their definiteness and their multiplicativity. *The Four Products: Composition, Probability, Causality and the Indefinite Form* supplies the products whose scalar parts the measures are. *The Spectrum and the Two Modes* supplies the two invariants of an element and the pair whose product is the interval. *The Two Sectors: The Hermitian Split and the Four Bridges* supplies the coordinate split and the additivity of the weight across it. *The Element: the Six Subspaces and the Two Ledgers* supplies the six subspaces on which the polar factors are restricted.
 
-The sources of this entry. [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html) compares the Cartan, Hamilton and quaternion pairings. The Polar Decomposition of a Jones Matrix: Diattenuation, Retardance and Polarizers reads the amplitude as diattenuation and the frame as retardance. [Polarisation and the Hermitian Square](../articles_maths/polarisation-and-the-hermitian-square.html) reads the amplitude as an outcome's strength and the frame as its backaction. [The N-Degenerate, spectrally regular stratum: Scaled Idempotent Elements](the-n-degenerate-spectrally-regular-stratum-scaled-idempotent-elements.html) is the limit in which the frame loses a rank and the state becomes pure.
+The sources of this entry. [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html) compares the Cartan, Hamilton and quaternion pairings. The Polar Decomposition of a Jones Matrix: Diattenuation, Retardance and Polarizers reads the amplitude as diattenuation and the frame as retardance. [Polarisation and the Hermitian Square](../articles_maths/polarisation-and-the-hermitian-square.html) reads the amplitude as an outcome's strength and the frame as its backaction. [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](the-non-invertible-radial-stratum-scaled-idempotent-elements.html) is the limit in which the frame loses a rank and the state becomes pure.

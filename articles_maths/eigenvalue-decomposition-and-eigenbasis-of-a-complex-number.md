@@ -1,8 +1,10 @@
 # __Eigenvalue Decomposition and Eigenbasis of a Complex Number__
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{11}$ apotent and $\Sigma_{10}$ scaled unipotent. The idempotent name is not asserted, $\Sigma_{01}$ being empty, and the nilpotent name is the trivial one, $\Sigma_{00}=\{0\}$.
+**The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{11}$ apotent and $\Sigma_{10}$ scaled unipotent. The idempotent name is not asserted, $\Sigma_{01}$ being empty, and the nilpotent name is the trivial one, $\Sigma_{00}=\{0\}$.
 
 The complex algebra $\mathbb{C}=\mathbb{R}[i]/(i^2+1)$ is a field, so an element of $\mathbb{C}$ alone cannot be split into two idempotents: the only idempotents of a field are $0$ and $1$. The splitting appears after complexification. The algebra
 
@@ -12,9 +14,9 @@ $$
 
 is a two-dimensional complex algebra isomorphic to $\mathbb{C}\oplus\mathbb{C}$, and in it every complex number has a two-term spectral decomposition. Off the real axis the decomposition is unique, the two spectral idempotents are the two minimal idempotents of $A_{\mathbb{C}}$, and the eigenvectors are proportional to the two idempotents themselves.
 
-This article constructs that decomposition. It gives the eigenbasis $(1,-i),(1,i)$ of the regular representation, the diagonal form of the Cayley matrix, the idempotents $e_\pm$ and the isomorphism $A_{\mathbb{C}}\cong\mathbb{C}\oplus\mathbb{C}$, the degenerate case of the real axis, the matrix picture and the relation to the polar decomposition. It is the companion of *Spectral Regularity and Degeneracy in the Complex Algebra*, which proves the criterion $b\neq0$, and of *The three strata of the Complex Algebra*, which counts the sectors.
+This article constructs that decomposition. It gives the eigenbasis $(1,-i),(1,i)$ of the regular representation, the diagonal form of the Cayley matrix, the idempotents $e_\pm$ and the isomorphism $A_{\mathbb{C}}\cong\mathbb{C}\oplus\mathbb{C}$, the degenerate case of the real axis, the matrix picture and the relation to the polar decomposition. It is the companion of *Radial and Non-Radial Splits in the Complex Algebra*, which proves the criterion $b\neq0$, and of *The three strata of the Complex Algebra*, which counts the sectors.
 
-**Conventions.** The element is $z=t+bi$ with $t,b\in\mathbb{R}$, the conjugation is $\bar z=t-bi$, the modulus squared is $|z|^2=z\bar z=t^2+b^2$, and the modulus is $|z|=\sqrt{t^2+b^2}$. The regular representation is $L_z(v)=zv$ on $\mathbb{C}$, with matrix $A=\begin{pmatrix}t&-b\\ b&t\end{pmatrix}=tI+bJ$, $J^2=-I$, in the basis $1,i$. The complexification is $V_{\mathbb{C}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$, with scalars acting on the first factor. The companion articles write the same element $Q=q+iq'$ and the same norm $\langle Q\rangle_*=Q\bar Q$; the translation is $t=q$, $b=q'$, $|z|^2=\langle Q\rangle_*$. The eigenvalue criterion, the discriminant and semisimplicity are those of *Spectral Regularity and Degeneracy in the Complex Algebra*; the polar decomposition is *Modulus–Unit Polar Decomposition of Complex Numbers*.
+**Conventions.** The element is $z=t+bi$ with $t,b\in\mathbb{R}$, the conjugation is $\bar z=t-bi$, the modulus squared is $|z|^2=z\bar z=t^2+b^2$, and the modulus is $|z|=\sqrt{t^2+b^2}$. The regular representation is $L_z(v)=zv$ on $\mathbb{C}$, with matrix $A=\begin{pmatrix}t&-b\\ b&t\end{pmatrix}=tI+bJ$, $J^2=-I$, in the basis $1,i$. The complexification is $V_{\mathbb{C}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$, with scalars acting on the first factor. The companion articles write the same element $Q=q+iq'$ and the same norm $\langle Q\rangle_*=Q\bar Q$; the translation is $t=q$, $b=q'$, $|z|^2=\langle Q\rangle_*$. The eigenvalue criterion, the discriminant and semisimplicity are those of *Radial and Non-Radial Splits in the Complex Algebra*; the polar decomposition is *Modulus–Unit Polar Decomposition of Complex Numbers*.
 
 ## The Eigenbasis Off the Real Axis
 
@@ -170,7 +172,7 @@ The eigenbasis diagonalises the scale and the rotation at once, and it is the sa
 
 *Proof.* $b=r\sin\theta$ and $r>0$, so $b\neq0$ is $\sin\theta\neq0$; this is $\theta\notin\pi\mathbb{Z}$, which is $u=e^{i\theta}\neq\pm1$. The eigenvalues $e^{\pm i\theta}$ coincide exactly when $e^{2i\theta}=1$, that is, at $\theta\in\pi\mathbb{Z}$.
 
-**Remark (the two real points of the unit circle).** The polar form shows that the spectral degeneration of an invertible element is exactly its coincidence with one of the two real units $\pm1$. The doubly regular points of the unit circle are the other points, on which $\theta$ is not a multiple of $\pi$ and the two eigenvalues $e^{\pm i\theta}$ are distinct. *Relations between the Modulus and Spectral Regularity and Degeneracy* develops this comparison.
+**Remark (the two real points of the unit circle).** The polar form shows that the spectral degeneration of an invertible element is exactly its coincidence with one of the two real units $\pm1$. The doubly regular points of the unit circle are the other points, on which $\theta$ is not a multiple of $\pi$ and the two eigenvalues $e^{\pm i\theta}$ are distinct. *Relations between the Modulus and the Invertible and Radial Strata* develops this comparison.
 
 ## Summary
 
@@ -186,7 +188,7 @@ They are the two minimal idempotents of $A_{\mathbb{C}}$, they satisfy $e_+^2=e_
 
 On the real axis the two eigenvalues coalesce at $t$. The operator is $tI$, every vector is an eigenvector, every basis is an eigenbasis, and the two-term writing has equal coefficients; the choice of splitting is not unique. The canonical decomposition is the one-term $z=t\cdot1$, and the spectral projector is $I$.
 
-The matrix $A=tI+bJ$ is normal, $A^{\mathsf{T}}A=|z|^2I$, and, for $z\neq0$, $A/|z|$ is a rotation. The polar decomposition $z=ru$ reads $A=rR_\theta$ with $r=|z|$ and $u=e^{i\theta}$, and in the eigenbasis both factors are diagonal, with entries $re^{\pm i\theta}$ and $e^{\pm i\theta}$. The spectral condition is $\theta\notin\pi\mathbb{Z}$, equivalently $u\neq\pm1$: An invertible element is spectrally degenerate exactly when it is real.
+The matrix $A=tI+bJ$ is normal, $A^{\mathsf{T}}A=|z|^2I$, and, for $z\neq0$, $A/|z|$ is a rotation. The polar decomposition $z=ru$ reads $A=rR_\theta$ with $r=|z|$ and $u=e^{i\theta}$, and in the eigenbasis both factors are diagonal, with entries $re^{\pm i\theta}$ and $e^{\pm i\theta}$. The spectral condition is $\theta\notin\pi\mathbb{Z}$, equivalently $u\neq\pm1$: An invertible element is Non-Radial exactly when it is real.
 
 ## Summary of Notation
 
@@ -209,8 +211,8 @@ The matrix $A=tI+bJ$ is normal, $A^{\mathsf{T}}A=|z|^2I$, and, for $z\neq0$, $A/
 
 ## Further Reading
 
-- [Spectral Regularity and Degeneracy in the Complex Algebra](spectral-regularity-and-degeneracy-in-the-complex-algebra.html), for the eigenvalue criterion, the discriminant, the eigenspaces and semisimplicity.
-- [Relations between the Modulus and Spectral Regularity and Degeneracy](relations-between-the-modulus-and-spectral-regularity-and-degeneracy.html), for the comparison of $|z|^2$ and $b^2$ and the place of the unit circle.
+- [Radial and Non-Radial Splits in the Complex Algebra](radial-and-non-radial-splits-in-the-complex-algebra.html), for the eigenvalue criterion, the discriminant, the eigenspaces and semisimplicity.
+- [Relations between the Modulus and the Invertible and Radial Strata](relations-between-the-modulus-and-the-invertible-and-radial-strata.html), for the comparison of $|z|^2$ and $b^2$ and the place of the unit circle.
 - [The three strata of the Complex Algebra](the-three-strata-of-the-complex-algebra.html), for the partition into $\Sigma_{11},\Sigma_{10},\Sigma_{00}$ and the empty $\Sigma_{01}$.
 - [Complex Algebra](complex-algebra.html), for the algebra, its conjugation and its two distinguished subspaces.
 - [$M_2(\mathbb{R})$ Cayley Representation](m2r-cayley-representation.html), for the Cayley matrix, its multiplicativity and its determinant.

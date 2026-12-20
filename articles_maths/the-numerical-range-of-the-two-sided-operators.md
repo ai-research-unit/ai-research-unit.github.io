@@ -88,7 +88,7 @@ with $\langle X,Y\rangle=\operatorname{tr}(X^{\star}Y)$.
 
 *Proof.* The approximate eigenvalue equation is exact for a normal operator, and the extreme points are the extreme eigenvalues.
 
-**Corollary.** The boundary of the range of a product with two spectrally regular parameters passes through the four products, and the region is the convex hull of the curve traced by the products of the one-sided values.
+**Corollary.** The boundary of the range of a product with two Radial parameters passes through the four products, and the region is the convex hull of the curve traced by the products of the one-sided values.
 
 *Proof.* The four eigenvalues are extreme points, and the values at the joint eigenvectors are the products.
 

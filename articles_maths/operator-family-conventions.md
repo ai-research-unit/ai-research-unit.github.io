@@ -144,6 +144,19 @@ The change from the Peirce frame to the coefficient frame is written $C_{\Pi}$. 
 
 **Every display declares its frame.** The coefficient basis and the Peirce frame are both used in the operator articles, and no display inherits a frame from another display or from another article. An entry is read only with the frame that produced it.
 
+## The Two Bits: Invertible and Radial
+
+**The names of the two bits.** The strata of the biquaternion algebra use two orthogonal names, the first the norm bit and the second the discriminant bit:
+
+| bit | condition | name | former synonym (article prose only) |
+|---|---|---|---|
+| norm $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ | $N\neq0$ | **Invertible** | N-regular; norm-regular |
+| norm $N$ | $N=0$ | **Non-Invertible** | N-degenerate; norm-degenerate |
+| discriminant $B^2=Q_x^2+Q_y^2+Q_z^2$ | $B^2\neq0$ | **Radial** | spectrally regular |
+| discriminant $B^2$ | $B^2=0$ | **Non-Radial** | spectrally degenerate; circular |
+
+In every stratum name and slug the invertible word comes first and the radial word second: the Invertible Radial Stratum, the Non-Invertible Radial Stratum, the Invertible Non-Radial Stratum, the Non-Invertible Non-Radial Stratum. The symbols $N$, $B$, $B^2$ and $\Sigma_{ij}$ are unchanged.
+
 ## The Four Strata and the Two Halves
 
 ### $\Sigma_{11}$, $\Sigma_{10}$, $\Sigma_{01}$, $\Sigma_{00}$
@@ -159,7 +172,7 @@ The change from the Peirce frame to the coefficient frame is written $C_{\Pi}$. 
 
 The first bit records the norm $N$ of *Product and Form Conventions* and the second the square $B^2$ of the vector part, each bit being $1$ when the quantity is non-zero and $0$ when it vanishes. The label is read from left to right in that order.
 
-**The potency names.** Each stratum has a second name, the one that records what its elements are as powers: $\Sigma_{11}$ apotent, $\Sigma_{01}$ scaled idempotent (the elements $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\digamma_{\mathrm{scl}}=2Q_t$), $\Sigma_{10}$ scaled unipotent (the elements $Q_tu$), and $\Sigma_{00}$ nilpotent. The definitions are in *The N-Regular, spectrally regular stratum: Apotent Elements*, §*The Name: Potent and Apotent*, and the conventions of the two scaled glyphs in *Special Element and Peirce Conventions*, §*The Potent Tag*.
+**The potency names.** Each stratum has a second name, the one that records what its elements are as powers: $\Sigma_{11}$ apotent, $\Sigma_{01}$ scaled idempotent (the elements $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\digamma_{\mathrm{scl}}=2Q_t$), $\Sigma_{10}$ scaled unipotent (the elements $Q_tu$), and $\Sigma_{00}$ nilpotent. The definitions are in *The Invertible Radial Stratum: Apotent Elements*, §*The Name: Potent and Apotent*, and the conventions of the two scaled glyphs in *Special Element and Peirce Conventions*, §*The Potent Tag*.
 
 **The label is not an algebra.** No arithmetic is done on the two bits: $\Sigma_{11}$ is not the sum of $\Sigma_{10}$ and $\Sigma_{01}$, and the subscripts are not exponents. A stratum is a name for a domain on which an operator is read, and it is not an index of the operator.
 

@@ -3,9 +3,11 @@
 ----> <a href="../articles_physics_simplified/the-spin-one-anti-hermitian-subspace_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
-**The names.** In the potency vocabulary of *The N-Regular, spectrally regular stratum: Apotent Elements*, the subspace meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
+**The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the subspace meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
 
 This entry reads the last of the three carriers: the vector part, the anti-Hermitian space that closes it, and the object a boson carries at each event. The mathematics is one article and its two companions, and its answer is the simplest of the three in one respect and the richest in another. The carrier is the vector part, of real dimension three, and it is not a family: there is one triple, it depends on no axis, and every rotation of the frame is a symmetry of the whole structure. What makes the case rich is that the triple is not closed, and its closure is the half of the algebra that the rest of the corpus calls the material sector.
 
@@ -17,7 +19,7 @@ A rotation preserves it and a boost does not: a boost of rapidity $\theta_{\math
 
 The subspace $\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\mathfrak{k}$ is of real dimension four, it is carried onto itself by the whole group, and the direction that was added is the central generator $ie_t$ and not the identity. The identity $e_t$ lies in the other half. So the closure is not the triple with a label attached: it is the triple with one more generator, and the group needs that generator to close.
 
-The norm is $N(iq'_t+\vec v)=\lvert\vec v\rvert^{2}-{q'_t}^{2}$, a real form with the signs $(3,1)$, positive definite on the carrier and negative definite on the added line. The square of the vector part is $B^{2}=\lvert\vec v\rvert^{2}$, non-negative, so the spectrally degenerate locus of the sector is the added line alone. One invariant measures the mass and the other measures the motion, both are real numbers, and no other carrier has that.
+The norm is $N(iq'_t+\vec v)=\lvert\vec v\rvert^{2}-{q'_t}^{2}$, a real form with the signs $(3,1)$, positive definite on the carrier and negative definite on the added line. The square of the vector part is $B^{2}=\lvert\vec v\rvert^{2}$, non-negative, so the Non-Radial locus of the sector is the added line alone. One invariant measures the mass and the other measures the motion, both are real numbers, and no other carrier has that.
 
 Every nonzero element of the triple has $N\neq0$ and $B^{2}\neq0$, so the triple without its origin is contained in $\Sigma_{11}$, the region the corpus names mass in motion. The centre is confined to $\Sigma_{10}$ and the plane to $\Sigma_{01}$; the triple is the third and the last of the three, and it completes the sequence in which the two predicates are repaired one at a time.
 
@@ -29,16 +31,16 @@ The third objection is that the corpus calls the material sector the third carri
 
 The letters. The algebra is $\mathbb{B}$, real of dimension eight, units $e_t,\vec e_x,\vec e_y,\vec e_z$ with $e_t$ the identity and $\vec e_{\imath}^{2}=-e_t$; the central imaginary is $i$; an element is $\tilde Q=Q_te_t+\vec Q$ with complex coefficients $Q_{\imath}=q_{\imath}+iq'_{\imath}$. The pure part is $\mathfrak{k}$, an element of it is written $\vec v$ with $\lvert\vec v\rvert^{2}=v_x^{2}+v_y^{2}+v_z^{2}$, and the cross product is $\times$. The star ${}^{*}$ is the Hermitian conjugation, the bar $\bar{\cdot}$ the coefficient conjugation, and ${}^{\natural}$ the natural conjugation. The norm is $N(\tilde Q)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, $B$ is its polar form, and $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ is the square of the vector part. The sectors are $\mathbb{B}_\Phi=\{X^{*}=-X\}$ and $\mathbb{B}_\Psi=\{X^{*}=X\}$. A rotation generator is $A(\vec u)=\tfrac12\vec u$; a rotor is $\tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{rot}}}{2}e_t+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\vec u$; a Lorentz rotor is $\tilde U_{\mathrm{lor}}$ with $N(\tilde U_{\mathrm{lor}})=1$, and a boost is $\cosh\tfrac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\tfrac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$. The four strata of the two predicates are written $\Sigma_{ij}$.
 
-Boundaries. The subspace, the closure and the weights are *Introduction to the Spin-One Anti-Hermitian Subspace*; the norm, the signs and the cone are *The Spin-One Anti-Hermitian Subspace and N Norm Regularity*; the predicate, the spectrum and the degenerate line are *The Spin-One Anti-Hermitian Subspace and Spectral Regularity*; the four strata inside the closure are *The Spin-One Anti-Hermitian Subspace and the Sectors*; the list of three carriers and the closure rules are *From the Spin to the Carriers and the Closures*; the bracket and its Lie algebra are *Lie Algebras of Sesqualgebras*; the product's two halves are *The Vector Parts of the Products over the Biquaternion Algebra*; the rotor and the double cover are *Biquaternion Rotations and Lorentz Transformations*. The physics is taken from *Four-Vectors and the Interval*, *Integer-Spin Quantization and the Adjoint Action on the Material Sector in Biquaternionic Form*, *The Free Proca Equation in Biquaternionic Form*, *The Third Polarization and the Self-Dual Split of the Massive Field Strength*, *The Self-Dual and Anti-Self-Dual Split: Spin 1 from the Bivector Plane*, *The Generalized Bloch Ball for Spin 1*, *Maxwell's Equations in the Biquaternionic Formulation*, *Mass in Motion: The Region of Both Invariants*, *The Minimal Coupling in Biquaternionic Form* and *The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators*. No dynamics, no coupling and no quantization appear below.
+Boundaries. The subspace, the closure and the weights are *Introduction to the Spin-One Anti-Hermitian Subspace*; the norm, the signs and the cone are *The Spin-One Anti-Hermitian Subspace and Invertibility*; the predicate, the spectrum and the degenerate line are *The Spin-One Anti-Hermitian Subspace and the Radial Split*; the four strata inside the closure are *The Spin-One Anti-Hermitian Subspace and the Sectors*; the list of three carriers and the closure rules are *From the Spin to the Carriers and the Closures*; the bracket and its Lie algebra are *Lie Algebras of Sesqualgebras*; the product's two halves are *The Vector Parts of the Products over the Biquaternion Algebra*; the rotor and the double cover are *Biquaternion Rotations and Lorentz Transformations*. The physics is taken from *Four-Vectors and the Interval*, *Integer-Spin Quantization and the Adjoint Action on the Material Sector in Biquaternionic Form*, *The Free Proca Equation in Biquaternionic Form*, *The Third Polarization and the Self-Dual Split of the Massive Field Strength*, *The Self-Dual and Anti-Self-Dual Split: Spin 1 from the Bivector Plane*, *The Generalized Bloch Ball for Spin 1*, *Maxwell's Equations in the Biquaternionic Formulation*, *Mass in Motion: The Region of Both Invariants*, *The Minimal Coupling in Biquaternionic Form* and *The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators*. No dynamics, no coupling and no quantization appear below.
 
 ## The Source Table
 
 | mathematical content | source article |
 | --- | --- |
 | the vector part, the adjoint action, the closure, the generator and the three weights | [Introduction to the Spin-One Anti-Hermitian Subspace](../articles_maths/the-spin-one-anti-hermitian-subspace.html) |
-| the norm $\lvert\vec v\rvert^{2}-{q'_t}^{2}$, the signs $(3,1)$, the orthogonality and the null cone | [The Spin-One Anti-Hermitian Subspace and N Norm Regularity](../articles_maths/the-spin-one-anti-hermitian-subspace-and-n-norm-regularity.html) |
-| the square $B^{2}=\lvert\vec v\rvert^{2}$, the spectrum $i(q'_t\pm\lvert\vec v\rvert)$ and the degenerate line | [The Spin-One Anti-Hermitian Subspace and Spectral Regularity](../articles_maths/the-spin-one-anti-hermitian-subspace-and-spectral-regularity.html) |
-| the four strata inside the closure and the reach of the carrier | [The Spin-One Anti-Hermitian Subspace and the strata of N and Spectral Regularity](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-strata-of-n-and-spectral-regularity.html) |
+| the norm $\lvert\vec v\rvert^{2}-{q'_t}^{2}$, the signs $(3,1)$, the orthogonality and the null cone | [The Spin-One Anti-Hermitian Subspace and Invertibility](../articles_maths/the-spin-one-anti-hermitian-subspace-and-invertibility.html) |
+| the square $B^{2}=\lvert\vec v\rvert^{2}$, the spectrum $i(q'_t\pm\lvert\vec v\rvert)$ and the degenerate line | [The Spin-One Anti-Hermitian Subspace and the Radial Split](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-radial-split.html) |
+| the four strata inside the closure and the reach of the carrier | [The Spin-One Anti-Hermitian Subspace and the Invertible and Radial Strata](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-invertible-and-radial-strata.html) |
 | the list of three carriers, the criterion of the weight string and the four closure rules | [From the Spin to the Carriers and the Closures](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html) |
 | the bracket, the Lie algebra $\mathfrak{u}(2)=\mathfrak{u}(1)\oplus\mathfrak{su}(2)$ and the abelian ideal | [Lie Algebras of Sesqualgebras](../articles_maths/lie-algebras-of-sesqualgebras.html) |
 | the commutator and the anticommutator of two pure products, and the split of the product | [The Vector Parts of the Products over the Biquaternion Algebra](../articles_maths/the-plain-bilinear-product.html) |
@@ -331,7 +333,7 @@ $$
 B_\Phi\bigl(ia\,e_t+\vec u,\;ib\,e_t+\vec w\bigr)=-ab+\vec u\cdot\vec w ,
 $$
 
-whose restriction to the triple is the $\vec v\cdot\vec w$ of §*The Triple*: the Minkowski form is that object read on the closure. The element is $N$-regular off the null cone, which is the stated hypothesis of *The Polar Words*.
+whose restriction to the triple is the $\vec v\cdot\vec w$ of §*The Triple*: the Minkowski form is that object read on the closure. The element is Invertible off the null cone, which is the stated hypothesis of *The Polar Words*.
 
 The three branches. Write $\vec u_{\mathrm{rap}}=\vec v/\lvert\vec v\rvert$. For $a>0$ and $\lvert\vec v\rvert\neq a$:
 
@@ -379,7 +381,7 @@ $$
 B^{2}(iq'_t+\vec v)=Q_x^{2}+Q_y^{2}+Q_z^{2}=\lvert\vec v\rvert^{2},
 $$
 
-a non-negative real number, residual $0$ over one hundred random elements. It does not see the time slot at all. So the spectrally degenerate locus of the closure is the set where the vector part vanishes, which is the added line:
+a non-negative real number, residual $0$ over one hundred random elements. It does not see the time slot at all. So the Non-Radial locus of the closure is the set where the vector part vanishes, which is the added line:
 
 $$
 \mathbb{B}_\Phi\cap\{B^{2}=0\}=\mathbb{R}(ie_t),
@@ -401,7 +403,7 @@ $$
 \operatorname{spec}(iq'_t+\vec v)=\bigl\{i(q'_t+\lvert\vec v\rvert),\,i(q'_t-\lvert\vec v\rvert)\bigr\},
 $$
 
-verified to $1.8\times10^{-15}$ over one hundred random elements. Both lie on the imaginary axis and are symmetric about $iq'_t$. On the carrier, with $q'_t=0$, the spectrum is $\{\pm i\lvert\vec v\rvert\}$ and the two eigenvalues are distinct for every nonzero vector, so the carrier is spectrally regular away from the origin.
+verified to $1.8\times10^{-15}$ over one hundred random elements. Both lie on the imaginary axis and are symmetric about $iq'_t$. On the carrier, with $q'_t=0$, the spectrum is $\{\pm i\lvert\vec v\rvert\}$ and the two eigenvalues are distinct for every nonzero vector, so the carrier is Radial away from the origin.
 
 Why the spectrum is imaginary. The closure is defined by $X^{*}=-X$, and the two eigenvalues are $Q_t\pm iB$ with $Q_t=iq'_t$ and $B=\lvert\vec v\rvert$. The scalar part supplies the $iq'_t$ and the vector part supplies a real $B$, so both corrections are imaginary. The reality of $\vec v$ is what makes $B$ real; on a general complex element $B$ need not be real and the eigenvalues need not be imaginary.
 
@@ -472,7 +474,7 @@ The origin. All three carriers contain the origin, and the origin is in $\Sigma_
 
 4. A boost turns spin into time, and this is why spin is not a four-vector. Under a boost along the axis the pure vector $\vec e_z$ becomes $\cosh\theta_{\mathrm{rap}}\,\vec e_z-i\sinh\theta_{\mathrm{rap}}$: the spin direction keeps a spatial part and gains a time part. So the three spin states of one frame are not the three spin states of another, and the object that is covariant is the four-component amplitude in the sector, not the triple. This is the framework's version of the standard statement that the spin of a particle is defined in its rest frame and that a moving particle's polarization is a four-vector. The identity $\operatorname{Ad}_{U_{\mathrm b}}(\vec e_x)=\vec e_x$ for a boost along $z$ is the other half of the same statement: the transverse directions are untouched, and only the axis mixes with time.
 
-5. The rest frame is the spectrally degenerate locus. The degenerate locus of the sector is the line $\mathbb{R}(ie_t)$, and a momentum at rest is $i\,m\,e_t$, which is on that line. So the eigenvalues of the momentum coalesce exactly when the particle is at rest, and the spectral degeneracy of the material sector is the rest frame. Conversely the region $\Sigma_{11}$, where the vector part does not vanish, is motion: this is the precise content of the corpus's name "mass in motion" for that region, and it is a statement about the spectrum and not a metaphor.
+5. The rest frame is the Non-Radial locus. The degenerate locus of the sector is the line $\mathbb{R}(ie_t)$, and a momentum at rest is $i\,m\,e_t$, which is on that line. So the eigenvalues of the momentum coalesce exactly when the particle is at rest, and the Non-Radiality of the material sector is the rest frame. Conversely the region $\Sigma_{11}$, where the vector part does not vanish, is motion: this is the precise content of the corpus's name "mass in motion" for that region, and it is a statement about the spectrum and not a metaphor.
 
 6. Mass is the norm and motion is the square of the vector part. The two invariants of the sector are independent: $N=\lvert\vec v\rvert^{2}-{q'_t}^{2}$ reads the interval and $B^{2}=\lvert\vec v\rvert^{2}$ reads the motion. For a momentum $p=i\,p'_te_t+\vec p$ the first is $-m^{2}$ and the second is $\lvert\vec p\rvert^{2}$, so the pair $(N,B^{2})$ is the pair (mass, momentum) in invariant form. No other carrier has two independent real invariants, because on the centre and on the plane one of the two vanishes identically. The four-region classification is therefore a classification of momenta, and it is available only here.
 
@@ -582,9 +584,9 @@ The readings. Spin one is the adjoint representation, so the carrier is the alge
 ## Further Reading
 
 - [Introduction to the Spin-One Anti-Hermitian Subspace](../articles_maths/the-spin-one-anti-hermitian-subspace.html), for the subspace, the closure and the generator.
-- [The Spin-One Anti-Hermitian Subspace and N Norm Regularity](../articles_maths/the-spin-one-anti-hermitian-subspace-and-n-norm-regularity.html), for the interval, the signs and the cone.
-- [The Spin-One Anti-Hermitian Subspace and Spectral Regularity](../articles_maths/the-spin-one-anti-hermitian-subspace-and-spectral-regularity.html), for the spectrum and the degenerate line.
-- [The Spin-One Anti-Hermitian Subspace and the strata of N and Spectral Regularity](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-strata-of-n-and-spectral-regularity.html), for the four regions inside the closure.
+- [The Spin-One Anti-Hermitian Subspace and Invertibility](../articles_maths/the-spin-one-anti-hermitian-subspace-and-invertibility.html), for the interval, the signs and the cone.
+- [The Spin-One Anti-Hermitian Subspace and the Radial Split](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-radial-split.html), for the spectrum and the degenerate line.
+- [The Spin-One Anti-Hermitian Subspace and the Invertible and Radial Strata](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-invertible-and-radial-strata.html), for the four regions inside the closure.
 - [From the Spin to the Carriers and the Closures](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html), for the list of three and the closure rules.
 - [Lie Algebras of Sesqualgebras](../articles_maths/lie-algebras-of-sesqualgebras.html), for the Lie algebra of the closure.
 - [The Vector Parts of the Products over the Biquaternion Algebra](../articles_maths/the-plain-bilinear-product.html), for the split of a product into its two halves.
@@ -598,5 +600,5 @@ The readings. Spin one is the adjoint representation, so the carrier is the alge
 - [The Generalized Bloch Ball for Spin 1](the-generalized-bloch-ball-for-spin-1-in-the-biquaternion-framework.html), for the state space of a spin-one object.
 - [Maxwell's Equations in the Biquaternionic Formulation](maxwells-equations-in-the-biquaternionic-formulation.html), for the massless case and the two polarizations.
 - [The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-subalgebra-of-the-biquaternions-is-u2.html), for the limit of that reading.
-- [The N-Regular, spectrally regular stratum: Apotent Elements](the-n-regular-spectrally-regular-stratum-apotent-elements.html), for the region the carrier occupies.
+- [The Invertible Radial Stratum: Apotent Elements](the-invertible-radial-stratum-apotent-elements.html), for the region the carrier occupies.
 - [Rotor, Spin, Pair and Carrier: A Survey of the Closure Block](rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html), for the sector named as the third carrier.

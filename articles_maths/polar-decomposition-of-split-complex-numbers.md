@@ -424,7 +424,7 @@ The three forms are three presentations of one factorisation. The modulus–unit
 
 In $\mathbb{C}$ the exponential is onto $\mathbb{C}^\times$, the angle is periodic, and no discrete factor is needed. Here the image is one component and ${\mathbb{C}_{\mathrm{spl}}}^\times/\exp(\mathbb{C}_{\mathrm{spl}})\cong(\mathbb{Z}/2\mathbb{Z})^2$. The obstruction is a failure of existence, not a failure of uniqueness.
 
-In a noncommutative algebra the amalgamation into one exponential fails; in the complete polar decomposition (*The Complete Polar Decomposition of an N-Regular Biquaternion*) the order of the factors carries information.
+In a noncommutative algebra the amalgamation into one exponential fails; in the complete polar decomposition (*The Complete Polar Decomposition of an Invertible Biquaternion*) the order of the factors carries information.
 
 | Property | Modulus–unit | Rational-chart | Exponential |
 |---|---|---|---|
@@ -590,7 +590,7 @@ In the matrix picture the exponential of $xI+yK$ is $\exp(x)(\cosh y\,I+\sinh y\
 - [Split-Complex Exponential and Lie Group Structure](split-complex-exponential-and-lie-group-structure.html), for the group law and the Lie group structure.
 - [Polar Decomposition of Complex Numbers](polar-decomposition-of-complex-numbers.html), for the case with no discrete factor.
 - [Polar Decomposition of Reduced Biquaternions](polar-decomposition-of-reduced-biquaternions.html), for the commutative four-dimensional case.
-- *The Complete Polar Decomposition of an N-Regular Biquaternion*, for the noncommutative case, where the exponents do not add.
+- *The Complete Polar Decomposition of an Invertible Biquaternion*, for the noncommutative case, where the exponents do not add.
 - Isaak Yaglom, *Complex Numbers in Geometry* (Academic Press, 1968), for the hyperbolic functions and the split-complex exponential.
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge University Press, 2nd ed. 2001), for the split-complex algebra and its exponential.
 - John Stillwell, *Naive Lie Theory* (Springer, 2008), for the exponential map, the Lorentz group and its components.

@@ -4,6 +4,8 @@
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 
+**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
+
 ## Introduction
 
 The unipotent elements of the biquaternion algebra are the elements $U=e_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}$ a pure nilpotent, $\vec\Pi_{\mathrm{nil}}^2=0$; the element is non-trivial when $\vec\Pi_{\mathrm{nil}}\neq0$. They are units of norm one, their spectrum is the double eigenvalue $1$, and the non-trivial ones have minimal polynomial $(X-1)^2$. The product of two non-trivial unipotents is again a unit of norm one, but it is not usually unipotent. This article computes its spectrum and shows that one complex number decides it.
@@ -18,7 +20,7 @@ with discriminant $\Delta=t(t+4)$, scalar part $Q_t=1+t/2$ and vector square $B^
 
 The two examples show two of the regular types. With $t=-1$ the product has eigenvalues $e^{\pm i\pi/3}$; with $t=1$ it has eigenvalues $(3\pm\sqrt5)/2$. The two values differ only in the pairing of the two nilpotent parts. The article also proves that every element of the norm-one group except $-e_t$ is a product of two non-trivial unipotent elements, and that every element of the group of invertibles is a central scalar times an element of the norm-one slice.
 
-The product law on the spectral-degenerate stratum, which uses the pairing $s=\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}$, is *The Complete Polar Decomposition of an N-Regular Biquaternion*, §*The Group Law*; the spectral criterion, the characteristic polynomial and the cone are *The Spectrum of a Biquaternion*; the norm, the norm-one group and the matrix model are *The N-regular stratum* and *$M_2(\mathbb{C})$ Pauli Representation*. The relation $t=-2s$ is the bridge between the two computations, and nothing of the cited articles is reproved here.
+The product law on the spectral-degenerate stratum, which uses the pairing $s=\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}$, is *The Complete Polar Decomposition of an Invertible Biquaternion*, §*The Group Law*; the spectral criterion, the characteristic polynomial and the cone are *The Spectrum of a Biquaternion*; the norm, the norm-one group and the matrix model are *The Invertible stratum* and *$M_2(\mathbb{C})$ Pauli Representation*. The relation $t=-2s$ is the bridge between the two computations, and nothing of the cited articles is reproved here.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x\vec e_y=\vec e_z$, $\vec e_y\vec e_z=\vec e_x$, $\vec e_z\vec e_x=\vec e_y$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\imath\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The **quaternionic norm**, written $N$, is
 
@@ -41,14 +43,14 @@ $$
 \mathbb{B}^{\times}_1=\{\tilde Q:N(\tilde Q)=1\}\cong SL_2(\mathbb{C}).
 $$
 
-A **pure nilpotent** is a vector $\vec\Pi_{\mathrm{nil}}=\upsilon_x\vec e_x+\upsilon_y\vec e_y+\upsilon_z\vec e_z$ with $\vec\Pi_{\mathrm{nil}}^2=-B^2e_t=0$; it is **non-zero** when $\vec\Pi_{\mathrm{nil}}\neq0$. The dot product is $\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}=\sum_k\upsilon_{1k}\upsilon_{2k}$, and $\operatorname{Sc}(\vec\Pi_{\mathrm{nil},1}\vec\Pi_{\mathrm{nil},2})=-\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}$. A **unipotent** element is $U=e_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}$ a pure nilpotent; it is **non-trivial** when $\vec\Pi_{\mathrm{nil}}\neq0$. An element is **spectrally regular** when $B^2\neq0$, that is when it is semisimple with two distinct eigenvalues, **defective** when it is not semisimple, that is when $B^2=0$ and $\vec Q\neq0$, and **scalar** when $B^2=0$ and $\vec Q=0$; on the norm-one slice every element has $N=1$, so "regular" without qualifier always means spectrally regular and never norm-regular, and the only scalar element met below is $e_t$. The **spectral-degenerate cone** is $\mathcal S=\{B^2=0\}$, and the **null cone** is $\mathcal N=\{N=0\}$. The algebra, the norm and the cone are *The Plain Bilinear Product*, *N-Regularity and N-Degeneracy in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*.
+A **pure nilpotent** is a vector $\vec\Pi_{\mathrm{nil}}=\upsilon_x\vec e_x+\upsilon_y\vec e_y+\upsilon_z\vec e_z$ with $\vec\Pi_{\mathrm{nil}}^2=-B^2e_t=0$; it is **non-zero** when $\vec\Pi_{\mathrm{nil}}\neq0$. The dot product is $\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}=\sum_k\upsilon_{1k}\upsilon_{2k}$, and $\operatorname{Sc}(\vec\Pi_{\mathrm{nil},1}\vec\Pi_{\mathrm{nil},2})=-\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}$. A **unipotent** element is $U=e_t+\vec\Pi_{\mathrm{nil}}$ with $\vec\Pi_{\mathrm{nil}}$ a pure nilpotent; it is **non-trivial** when $\vec\Pi_{\mathrm{nil}}\neq0$. An element is **Radial** when $B^2\neq0$, that is when it is semisimple with two distinct eigenvalues, **defective** when it is not semisimple, that is when $B^2=0$ and $\vec Q\neq0$, and **scalar** when $B^2=0$ and $\vec Q=0$; on the norm-one slice every element has $N=1$, so "regular" without qualifier always means Radial and never Invertible, and the only scalar element met below is $e_t$. The **spectral-degenerate cone** is $\mathcal S=\{B^2=0\}$, and the **null cone** is $\mathcal N=\{N=0\}$. The algebra, the norm and the cone are *The Plain Bilinear Product*, *Invertibility and Non-Invertibility in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*.
 
 ## The Source Table
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the product of two unipotent elements and its spectrum | [The Product of Two Unipotent Elements and Its Spectrum](../articles_maths/the-product-of-two-unipotent-elements-and-its-spectrum.html) |
-| the two sectors and the two conditions | [Relations between the N Norm and Spectral Regularity and Degeneracy](../articles_maths/relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html) |
+| the two sectors and the two conditions | [Relations between the N Norm and the Invertible and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-invertible-and-radial-strata.html) |
 
 ## The Norm-One Slice and the Unipotent Elements
 
@@ -115,7 +117,7 @@ $$
 
 The characteristic polynomial of the $2\times2$ image is $\lambda^2-2\operatorname{Sc}T\,\lambda+\det T$, which gives (iii), and its discriminant is $(2+t)^2-4=t(t+4)$. The scalar part is $Q_t=1+t/2$. The product is a unit of norm one, because the norm is multiplicative and $N(U_i)=1$; hence $B^2(T)=N(T)-Q_t^2=1-Q_t^2=-t(t+4)/4$. Finally, $\operatorname{Sc}(\vec\Pi_{\mathrm{nil},1}\vec\Pi_{\mathrm{nil},2})=-\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}$ gives $t=2\operatorname{Sc}(\vec\Pi_{\mathrm{nil},1}\vec\Pi_{\mathrm{nil},2})=-2s$, and substitution gives $B^2(T)=s(2-s)$.
 
-**Remark (the product law on the sector).** For $\tilde Q_i=Q_{ti}(e_t+\vec\Pi_{\mathrm{nil},i})$, *The Complete Polar Decomposition of an N-Regular Biquaternion*, §*The Group Law*, proves
+**Remark (the product law on the sector).** For $\tilde Q_i=Q_{ti}(e_t+\vec\Pi_{\mathrm{nil},i})$, *The Complete Polar Decomposition of an Invertible Biquaternion*, §*The Group Law*, proves
 
 $$
 B^2(\tilde Q_1\tilde Q_2)=Q_{t1}^2Q_{t2}^2\,s(2-s),\qquad s=\vec\Pi_{\mathrm{nil},1}\cdot\vec\Pi_{\mathrm{nil},2}.
@@ -353,7 +355,7 @@ $$
 \tilde Q_2=c\,U,\qquad c\in\mathbb{C}^{\times},\quad U=e_t+\vec\Pi_{\mathrm{nil}},\quad \vec\Pi_{\mathrm{nil}}^2=0,\quad\vec\Pi_{\mathrm{nil}}\neq0,
 $$
 
-by *The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements*, §*Definition and Characterisation*. For two such elements $\tilde Q_{2,i}=c_iU_i$,
+by *The Invertible Non-Radial Stratum: Scaled Unipotent Elements*, §*Definition and Characterisation*. For two such elements $\tilde Q_{2,i}=c_iU_i$,
 
 $$
 \tilde Q_{2,1}\tilde Q_{2,2}=c_1c_2\,T,
@@ -436,11 +438,11 @@ So the shear set generates the group except at one point. The exception is the e
 
 ## The Material Slice
 
-The material part of this sector is read in [The N-Regular, spectrally degenerate stratum in the Material Sector: Mass at Rest](the-n-regular-spectrally-degenerate-stratum-in-the-material-sector-mass-at-rest.html).
+The material part of this sector is read in [The Invertible Non-Radial Stratum in the Material Sector: Mass at Rest](the-invertible-non-radial-stratum-in-the-material-sector-mass-at-rest.html).
 
 ## The Informational Slice
 
-The informational part of this sector is read in [The N-Regular, spectrally degenerate stratum in the Informational Sector: The Maximally Mixed State](the-n-regular-spectrally-degenerate-stratum-in-the-informational-sector-the-maximally-mixed-state.html).
+The informational part of this sector is read in [The Invertible Non-Radial Stratum in the Informational Sector: The Maximally Mixed State](the-invertible-non-radial-stratum-in-the-informational-sector-the-maximally-mixed-state.html).
 
 ## The Interpretations
 
@@ -478,15 +480,15 @@ Every element of the norm-one group except $-e_t$ is a product of two non-trivia
 
 ## Further Reading
 
-- [The N-regular stratum](../articles_maths/the-n-regular-stratum.html), for the norm-one group, the matrix identification $\mathbb{B}^{\times}_1\cong SL_2(\mathbb{C})$ and the polar retraction.
-- [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the quaternionic norm, its zero locus and the two norm cases.
-- [The N-Regular, spectrally degenerate stratum: Scaled Unipotent Elements](the-n-regular-spectrally-degenerate-stratum-scaled-unipotent-elements.html), for the unipotent elements, the scalar line and the Jordan part.
-- [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the group law on the sector, the product formula $B^2=Q_{t1}^2Q_{t2}^2s(2-s)$ and the two roots $s=0$ and $s=2$.
+- [The Invertible stratum](../articles_maths/the-invertible-stratum.html), for the norm-one group, the matrix identification $\mathbb{B}^{\times}_1\cong SL_2(\mathbb{C})$ and the polar retraction.
+- [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the quaternionic norm, its zero locus and the two norm cases.
+- [The Invertible Non-Radial Stratum: Scaled Unipotent Elements](the-invertible-non-radial-stratum-scaled-unipotent-elements.html), for the unipotent elements, the scalar line and the Jordan part.
+- [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html), for the group law on the sector, the product formula $B^2=Q_{t1}^2Q_{t2}^2s(2-s)$ and the two roots $s=0$ and $s=2$.
 - [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html), for the characteristic polynomial, the discriminant, the cone and the similarity classification.
-- [Relations between the N Norm and Spectral Regularity and Degeneracy](relations-between-the-n-norm-and-spectral-regularity-and-degeneracy.html), for the four strata and the place of the defective elements in them.
+- [Relations between the N Norm and the Invertible and Radial Strata](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html), for the four strata and the place of the defective elements in them.
 - [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the nilpotents whose shift by $e_t$ these unipotents are, and their place in the null cone.
 - [$M_2(\mathbb{C})$ Pauli Representation](../articles_maths/m2c-pauli-representation.html), for the matrix model, the basis images and the isomorphism $\mathbb{B}\cong M_2(\mathbb{C})$.
 - [The $M_4(\mathbb{C})$ Axis-Free Representation](../articles_maths/m4c-axis-free-representation.html), for $\operatorname{Tr}\mathsf{M}_2(\tilde Q)=2Q_t$ and $\det\mathsf{M}_2(\tilde Q)=N(\tilde Q)$.
-- [The N-Degenerate, spectrally degenerate stratum: Nilpotent Elements](the-n-degenerate-spectrally-degenerate-stratum-nilpotent-elements.html), for the pure nilpotents and the nilpotent stratum.
-- [The Jordan Basis of a Spectrally Degenerate Biquaternion](../articles_maths/the-jordan-basis-of-a-spectrally-degenerate-biquaternion.html), for the defective elements, their Jordan form and their centraliser.
+- [The Non-Invertible Non-Radial Stratum: Nilpotent Elements](the-non-invertible-non-radial-stratum-nilpotent-elements.html), for the pure nilpotents and the nilpotent stratum.
+- [The Jordan Basis of a Non-Radial Biquaternion](../articles_maths/the-jordan-basis-of-a-non-radial-biquaternion.html), for the defective elements, their Jordan form and their centraliser.
 - [The Biquaternion Algebra](../articles_maths/the-plain-bilinear-product.html), for the algebra, the conjugation and the remarkable subspaces.

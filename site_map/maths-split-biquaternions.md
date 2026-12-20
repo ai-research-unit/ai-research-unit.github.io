@@ -44,9 +44,9 @@
 
 #### Spectral Algebra with the Reduced Norm
 
-<a href="../articles_maths/spectral-regularity-and-degeneracy-in-the-split-biquaternion-algebra.html">Spectral Regularity and Degeneracy in the Split-Biquaternion Algebra</a>
+<a href="../articles_maths/radial-and-non-radial-splits-in-the-split-biquaternion-algebra.html">Radial and Non-Radial Splits in the Split-Biquaternion Algebra</a>
 
-<a href="../articles_maths/the-reduced-norm-and-spectral-degeneracy-in-the-split-biquaternion-algebra.html">The Reduced Norm and Spectral Degeneracy in the Split-Biquaternion Algebra</a>
+<a href="../articles_maths/the-reduced-norm-and-non-radiality-in-the-split-biquaternion-algebra.html">The Reduced Norm and Non-Radiality in the Split-Biquaternion Algebra</a>
 
 <a href="../articles_maths/the-three-strata-of-the-split-biquaternion-algebra.html">The three strata of the Split-Biquaternion Algebra</a>
 

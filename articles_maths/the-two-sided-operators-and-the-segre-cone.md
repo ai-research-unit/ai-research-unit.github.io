@@ -6,7 +6,7 @@
 
 **The order of the article.** The operators and their product law come first; the basis and the independence second. The cone and its dimension follow, then the rank of a product, and the two rulings close the description.
 
-**It assumes** *Operators Acting on Two Sides*, *Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts* and *N-Degenerate Elements in the Biquaternion Algebra: the non-Invertibles (zero-divisors)*. **The row of the elements is** where a product of two elements is read; here the product is read as an operator, and the pair of parameters is read as a tensor.
+**It assumes** *Operators Acting on Two Sides*, *Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts* and *Non-Invertible Elements in the Biquaternion Algebra: the Zero Divisors*. **The row of the elements is** where a product of two elements is read; here the product is read as an operator, and the pair of parameters is read as a tensor.
 
 **The result in one line.** The products fill a proper cone of complex dimension seven whose points have rank four over the invertible pairs of parameters, two over the pairs with one degenerate factor, one over the pairs with two degenerate factors, and zero at the vertex, and whose projective image is the Segre variety of the tensor square.
 

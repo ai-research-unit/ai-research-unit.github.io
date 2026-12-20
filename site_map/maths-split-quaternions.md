@@ -40,9 +40,9 @@
 
 #### Spectral Algebra with the Split-Quaternion Norm
 
-<a href="../articles_maths/spectral-regularity-and-degeneracy-in-the-split-quaternion-algebra.html">Spectral Regularity and Degeneracy in the Split-Quaternion Algebra</a>
+<a href="../articles_maths/radial-and-non-radial-splits-in-the-split-quaternion-algebra.html">Radial and Non-Radial Splits in the Split-Quaternion Algebra</a>
 
-<a href="../articles_maths/relations-between-the-split-quaternion-norm-and-spectral-regularity-and-degeneracy.html">Relations between the Split-Quaternion Norm and Spectral Regularity and Degeneracy</a>
+<a href="../articles_maths/relations-between-the-split-quaternion-norm-and-the-invertible-and-radial-strata.html">Relations between the Split-Quaternion Norm and the Invertible and Radial Strata</a>
 
 <a href="../articles_maths/the-four-strata-of-the-split-quaternion-algebra.html">The four strata of the Split-Quaternion Algebra</a>
 
