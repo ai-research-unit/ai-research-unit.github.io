@@ -80,7 +80,7 @@
 <p>$$
 \mathcal{B}(\tilde Q)=(\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-},\ \vec\Pi_{\mathrm{nil},+},\ \tilde\Pi_{\mathrm{id},-})
 $$</p>
-<p>is unique. The construction uses only $B^2\neq0$, so it covers the whole spectral-regular sector.</p>
+<p>is unique. The construction uses only $B^2\neq0$, so it covers the whole radial sector.</p>
 <p>The pair is fixed by a <strong>normalisation</strong>, a rule that selects one representative of each orbit of the reciprocal rescaling. Two rules are used in this article. <strong>The chart</strong> is the transverse-vector construction with a fixed auxiliary vector; it is the rule of the displayed formulas, of the worked example and of every table. <strong>The frame choice</strong> is the antisymmetric part of the sesquilinear square,</p>
 <p>$$
 \Omega=\tfrac12\bigl(\tilde Q^*\tilde Q-\tilde Q\tilde Q^*\bigr)=\vec Q\times\overline{\vec Q},
@@ -96,8 +96,8 @@ $$</p>
 <p>The number $B$ is a fixed complex square root of $B^2$; the other root exchanges the two labels. A general element is written $\tilde Q_2=Q_{2,t}e_t+\vec Q_2$; the subscript distinguishes it from the fixed element $\tilde Q$ whose eigenbasis is constructed. The plain product is the associative product of $\mathbb{B}$, with unit $e_t$, quaternion conjugation $\tilde Q^{\natural}=Q_t-\vec Q$ and Hermitian conjugation $\tilde Q^*=\overline{Q}_t-\overline{\vec Q}$. Twice the scalar part is $2\operatorname{Sc}(\tilde Q_2)=2Q_{2,t}$, and $\langle\tilde Q_2\rangle_{\natural}=\operatorname{Sc}(\tilde Q_2^{\natural}\tilde Q_2)$ is the scalar of $\tilde Q_2^{\natural}\tilde Q_2$. The Peirce corners of a pair of idempotents are $\mathbb{B}_{st}=\tilde\Pi_{\mathrm{id},s}\mathbb{B}\tilde\Pi_{\mathrm{id},t}$. The letters $L_{\tilde Q_2}$ and $R_{\tilde Q_2}$ denote left and right multiplication by $\tilde Q_2$.</p>
 <h2 id="the-spectral-condition-and-the-root">The Spectral Condition and the Root</h2>
 <p><strong>Radiality is the single hypothesis of the construction. It produces the root and the two idempotents, and nothing else is needed.</strong></p>
-<h3 id="the-spectral-regular-sector">The Spectral-Regular Sector</h3>
-<p>The condition $B^2\neq0$ defines the complement of the spectral-degenerate cone $\mathcal S$. On it the two eigenvalues are distinct, the minimal polynomial is squarefree, and the spectral decomposition exists. Whether an eigenvalue vanishes is irrelevant to the construction: the formulas below treat both cases together.</p>
+<h3 id="the-radial-sector">The Radial Sector</h3>
+<p>The condition $B^2\neq0$ defines the complement of the non-radial cone $\mathcal S$. On it the two eigenvalues are distinct, the minimal polynomial is squarefree, and the spectral decomposition exists. Whether an eigenvalue vanishes is irrelevant to the construction: the formulas below treat both cases together.</p>
 <p>On $B^2=0$ the element is $Q_te_t+\vec Q$ with $\vec Q^2=0$. For $\vec Q\neq0$ its minimal polynomial is $(X-Q_t)^2$, so $L_{\tilde Q}$ has a two-dimensional eigenspace and no eigenbasis; on the scalar line $\vec Q=0$, $L_{\tilde Q}$ is scalar and every basis is an eigenbasis. At the origin every basis is an eigenbasis. The construction below therefore covers exactly $B^2\neq0$.</p>
 <h3 id="the-root">The Root</h3>
 <p><strong>Proposition (the root).</strong> Let $B^2\neq0$ and</p>
@@ -280,12 +280,12 @@ $$</p>
 <p><strong>Remark (equivariance).</strong> Let $S$ be a real unit quaternion, $S^*=S^{-1}$. Then $\Omega\mapsto S\Omega S^{-1}$ and $n$ is rotated by $S$, so the frame choice is natural for the real form: it is equivariant under the subgroup of the inner automorphisms that preserves the quaternion conjugation. Under a general inner automorphism the pair is carried to a reciprocal rescaling, as in §<em>Equivariance under Inner Automorphisms</em>.</p>
 <h3 id="the-convention-used-in-this-article">The Convention Used in This Article</h3>
 <p><strong>The chart is the convention of the displayed formulas, of the worked example and of every table. The frame choice is the intrinsic alternative, and it agrees with the chart only up to the reciprocal rescaling.</strong></p>
-<p>The protocol of the chart is: use the symmetric formula when $\Sigma^2\neq3B^2$; otherwise use the axis chart of the first $\mu\in\{x,y,z\}$, in that order, with $Q_\mu^2\neq B^2$; and fix the square roots at one representative of each direction of $\vec Q$, extending along the fibre by $B(a\tilde Q+b e_t)=aB(\tilde Q)$ and $\sqrt{a^2s}=a\sqrt s$ for $a\neq0$. The condition $\Sigma^2=3B^2$ and the axis choice depend on the direction only. This selects one pair at every spectral-regular $\tilde Q$, and the displayed formulas are homogeneous of degree zero. The choice is pointwise: it assigns a pair to each element, and no continuity of the branch is required. The axis charts are only a coordinate device: they cover the exceptional cone, where the symmetric formula is singular, and they do not add a second eigenbasis.</p>
+<p>The protocol of the chart is: use the symmetric formula when $\Sigma^2\neq3B^2$; otherwise use the axis chart of the first $\mu\in\{x,y,z\}$, in that order, with $Q_\mu^2\neq B^2$; and fix the square roots at one representative of each direction of $\vec Q$, extending along the fibre by $B(a\tilde Q+b e_t)=aB(\tilde Q)$ and $\sqrt{a^2s}=a\sqrt s$ for $a\neq0$. The condition $\Sigma^2=3B^2$ and the axis choice depend on the direction only. This selects one pair at every radial $\tilde Q$, and the displayed formulas are homogeneous of degree zero. The choice is pointwise: it assigns a pair to each element, and no continuity of the branch is required. The axis charts are only a coordinate device: they cover the exceptional cone, where the symmetric formula is singular, and they do not add a second eigenbasis.</p>
 <p>The frame choice is not a normalisation of the same kind: it is equivariant under the real inner automorphisms and it needs no auxiliary vector, but it is defined only off the normal locus. The two rules give different matrices for the same element, related by the diagonal similarity $\mathsf M_{\mathrm{chart}}=\operatorname{diag}(1,\mu^{-1})\,\mathsf M_{\mathrm{frame}}\operatorname{diag}(1,\mu)$. Quantities invariant under the similarity — the determinant, the trace and the spectrum — are properties of the element, not of the convention.</p>
 <h2 id="the-eigenbasis">The Eigenbasis</h2>
 <p><strong>With the pair fixed — by the chart of §<em>The Transverse-Vector Construction</em> or by the frame choice of §<em>The Frame Choice from the Antisymmetric Part</em> — the four vectors are a basis, and left and right multiplication by $\tilde Q$ are diagonal in it.</strong></p>
 <h3 id="the-basis-and-the-multiplication-table">The Basis and the Multiplication Table</h3>
-<p><strong>Definition (the eigenbasis).</strong> For a spectral-regular $\tilde Q$ with the chart of §<em>The Transverse-Vector Construction</em>, the <strong>eigenbasis</strong> is</p>
+<p><strong>Definition (the eigenbasis).</strong> For a radial $\tilde Q$ with the chart of §<em>The Transverse-Vector Construction</em>, the <strong>eigenbasis</strong> is</p>
 <p>$$
 \mathcal{B}(\tilde Q)=(\tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},-},\ \vec\Pi_{\mathrm{nil},+},\ \tilde\Pi_{\mathrm{id},-}).
 $$</p>
@@ -568,7 +568,7 @@ $$</p>
 \vec e_x=\frac{i}{\sqrt2}\tilde\Pi_{\mathrm{id},+}-\frac{1}{\sqrt2}\vec\Pi_{\mathrm{nil},-}\frac{1}{\sqrt2}\vec\Pi_{\mathrm{nil},+}\frac{i}{\sqrt2}\tilde\Pi_{\mathrm{id},-}.
 $$</p>
 <h3 id="change-of-basis">Change of Basis</h3>
-<p>For two spectral-regular elements $\tilde Q$ and $\tilde Q'$, let $D_{\tilde Q,\tilde Q'}$ be the matrix whose columns are the coordinates of the basis $\mathcal{B}(\tilde Q')$ in the basis $\mathcal{B}(\tilde Q)$. If $x$ and $x'$ are the coordinates of the same element in the two bases, then</p>
+<p>For two radial elements $\tilde Q$ and $\tilde Q'$, let $D_{\tilde Q,\tilde Q'}$ be the matrix whose columns are the coordinates of the basis $\mathcal{B}(\tilde Q')$ in the basis $\mathcal{B}(\tilde Q)$. If $x$ and $x'$ are the coordinates of the same element in the two bases, then</p>
 <p>$$
 x=D_{\tilde Q,\tilde Q'}\,x'.
 $$</p>
@@ -605,7 +605,7 @@ $$</p>
 <p><em>Proof.</em> Conjugation preserves the product, the unit, the trace and the square of the vector part. It sends the root of $\tilde Q$ to the root of $\tilde Q'$, and the corners to the corners. It preserves the product normalisation, so the image of an admissible pair is admissible for $\tilde Q'$, and two admissible pairs differ by the reciprocal rescaling.</p>
 <p>The closed-form normalisation is not exactly equivariant, because the auxiliary vector $\vec w$ is fixed in the frame and is not invariant under conjugation. The equivariance is a property of the construction up to scale, not of the particular representative.</p>
 <h3 id="the-boundary">The Boundary</h3>
-<p>The basis is defined on $\{B^2\neq0\}$ and stops on the spectral-degenerate cone $\mathcal S=\{B^2=0\}$. The frame choice of §<em>The Frame Choice from the Antisymmetric Part</em> stops earlier, on the normal locus inside $\{B^2\neq0\}$. On the cone the two eigenvalues coalesce, the root $\vec{Ζ}=-i\vec Q/B$ is undefined, and the two spectral idempotents have no limit independent of the path: a sequence of spectral-regular elements converging to a point of the cone produces idempotents whose limit depends on the path. The cone is not one case but three, and each stratum has canonical data of its own.</p>
+<p>The basis is defined on $\{B^2\neq0\}$ and stops on the non-radial cone $\mathcal S=\{B^2=0\}$. The frame choice of §<em>The Frame Choice from the Antisymmetric Part</em> stops earlier, on the normal locus inside $\{B^2\neq0\}$. On the cone the two eigenvalues coalesce, the root $\vec{Ζ}=-i\vec Q/B$ is undefined, and the two spectral idempotents have no limit independent of the path: a sequence of radial elements converging to a point of the cone produces idempotents whose limit depends on the path. The cone is not one case but three, and each stratum has canonical data of its own.</p>
 <p><strong>The scalar stratum.</strong> $\vec Q=0$. Then $\tilde Q=Q_te_t$ and $L_{\tilde Q}=Q_t\mathrm{id}$; every basis is an eigenbasis, and the one-term writing $\tilde Q=Q_te_t$ is canonical. No refinement is canonical: every idempotent commutes with $\tilde Q$, so every complete pair $(e,f)$ gives the trivial Peirce form</p>
 <p>$$
 e\tilde Qe=Q_te,\qquad e\tilde Qf=0,\qquad f\tilde Qe=0,\qquad f\tilde Qf=Q_tf,
@@ -853,7 +853,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The construction of the basis fails exactly on the spectral-degenerate cone, and the failure has three forms. On the scalar stratum and at the origin every basis is an eigenbasis and none is attached to the element; the one-term decomposition is canonical, and the frame freedom is the idempotent variety. On the nilpotent and unipotent strata there is no eigenbasis: the canonical data are the line, the flag, and the affine family $e_b=e+b\vec Q$ of Peirce idempotents, and the two-sided action does not repair the defect. The spectral condition is thus the exact domain of the basis, and the central scalar is not part of it. The frame choice, as a normalisation, has a second boundary inside the domain: on the normal locus the basis exists, but the pair is fixed only by the chart, and one auxiliary vector is required.</p>
+<p>The construction of the basis fails exactly on the non-radial cone, and the failure has three forms. On the scalar stratum and at the origin every basis is an eigenbasis and none is attached to the element; the one-term decomposition is canonical, and the frame freedom is the idempotent variety. On the nilpotent and unipotent strata there is no eigenbasis: the canonical data are the line, the flag, and the affine family $e_b=e+b\vec Q$ of Peirce idempotents, and the two-sided action does not repair the defect. The spectral condition is thus the exact domain of the basis, and the central scalar is not part of it. The frame choice, as a normalisation, has a second boundary inside the domain: on the normal locus the basis exists, but the pair is fixed only by the chart, and one auxiliary vector is required.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -909,7 +909,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\mathcal S=\{B^2=0\}$</td>
-<td>the spectral-degenerate cone, the boundary of the construction</td>
+<td>the non-radial cone, the boundary of the construction</td>
 </tr>
 <tr>
 <td>$\vec N=\vec Q$ on the nilpotent stratum</td>
