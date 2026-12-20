@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Standard Hermitian and Bilinear Forms on the Biquaternion Carrier — Biquaternion Universe</title>
+  <meta name="description" content="The biquaternion carrier carries two preferred forms: the standard Hermitian form and the standard complex-bilinear form. This article fixes their…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-standard-hermitian-and-bilinear-forms-on-the-biquaternion-carrier"><strong>The Standard Hermitian and Bilinear Forms on the Biquaternion Carrier</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The biquaternion carrier carries two preferred forms: the standard Hermitian form $H$ and the standard complex-bilinear form $B_{\mathrm{std}}$. This article fixes their definitions, Gram matrices, symmetry or sesquilinearity, actions under $J$, positivity or isotropy, and isometry groups. It uses no product.</p>
+<p>The carrier is <em>The Complex Four-Dimensional Space of the Biquaternion Carrier</em>; the operator $J$ is <em>The Complex Structure $J$ of the Biquaternion Carrier</em>; the real and imaginary parts of the forms are computed in <em>The Realification of the Biquaternion Carrier</em>. The fuller C4 treatment is <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{4}$</em>. The general space of sesquilinear forms on the carrier is <em>The Sesquilinear Forms on the Biquaternion Carrier</em> when present, and <em>The Sesquilinear Forms on $\mathbb{C}^{4}$</em>.</p>
+<p><strong>The letter $B$.</strong> In the biquaternion conventions $B$ is reserved for the complex modulus of the vector part and for the discriminant. The standard bilinear form is written $B_{\mathrm{std}}$ throughout this article.</p>
+<p>In compact sums $e_\mu$ denotes $e_t$ at $\mu=t$ and $\vec e_k$ at $\mu=k\in\{x,y,z\}$.</p>
+<h2 id="the-standard-hermitian-form">The Standard Hermitian Form</h2>
+<p><strong>Definition.</strong> The <strong>standard Hermitian form</strong> is
+$$
+H(\tilde Q,\tilde R)=\sum_{\mu}Q_\mu\overline{R_\mu},
+\qquad Q_\mu,R_\mu\in\mathbb{C},
+$$
+with Gram matrix $I_4$ in the basis $e_t,\vec e_x,\vec e_y,\vec e_z$. It is linear in the first slot and conjugate-linear in the second.</p>
+<p><strong>Symmetry.</strong> $H(\tilde R,\tilde Q)=\overline{H(\tilde Q,\tilde R)}$, so $H$ is conjugate-symmetric.</p>
+<p><strong>Positivity.</strong> $H(\tilde Q,\tilde Q)=\sum_\mu|Q_\mu|^2&gt;0$ for $\tilde Q\neq0$. Thus $H$ is positive definite; on the realification its real part has inertia $(8,0)$.</p>
+<p><strong>The norm.</strong> The associated norm is $\lVert\tilde Q\rVert=H(\tilde Q,\tilde Q)^{1/2}$.</p>
+<p><strong>Action of $J$.</strong> $H$ satisfies
+$$
+H(J\tilde Q,\tilde R)=i\,H(\tilde Q,\tilde R),\qquad
+H(\tilde Q,J\tilde R)=-i\,H(\tilde Q,\tilde R),\qquad
+H(J\tilde Q,J\tilde R)=H(\tilde Q,\tilde R).
+$$
+In particular $J$ is skew-Hermitian for $H$: $H(J\tilde Q,\tilde R)=-H(\tilde Q,J\tilde R)$.</p>
+<p><strong>Isometry group.</strong> The $\mathbb{C}$-linear operators preserving $H$ form the unitary group
+$$
+\mathrm{Isom}(H)=\{U\in\mathsf{M}_4(\mathbb{C}):U^{\dagger}U=I_4\}=\mathrm{U}(4),
+$$
+of real dimension $16$; the special unitary group $\mathrm{SU}(4)$ has real dimension $15$.</p>
+<h2 id="the-standard-bilinear-form">The Standard Bilinear Form</h2>
+<p><strong>Definition.</strong> The <strong>standard bilinear form</strong> is
+$$
+B_{\mathrm{std}}(\tilde Q,\tilde R)=\sum_{\mu}Q_\mu R_\mu,
+$$
+with Gram matrix $I_4$; it is complex-linear in each slot and symmetric, $B_{\mathrm{std}}(\tilde S,\tilde Q)=B_{\mathrm{std}}(\tilde Q,\tilde S)$.</p>
+<p><strong>Action of $J$.</strong>
+$$
+B_{\mathrm{std}}(J\tilde Q,\tilde R)=i\,B_{\mathrm{std}}(\tilde Q,\tilde R)=B_{\mathrm{std}}(\tilde Q,J\tilde R),
+\qquad
+B_{\mathrm{std}}(J\tilde Q,J\tilde R)=-B_{\mathrm{std}}(\tilde Q,\tilde R).
+$$
+Thus $J$ is $B_{\mathrm{std}}$-self-adjoint and $B_{\mathrm{std}}$ is anti-invariant under $J$: $B_{\mathrm{std}}(J\tilde Q,\tilde R)=B_{\mathrm{std}}(\tilde Q,J\tilde R)$ and $B_{\mathrm{std}}(J\tilde Q,J\tilde R)=-B_{\mathrm{std}}(\tilde Q,\tilde R)$.</p>
+<p><strong>Nondegeneracy and the isotropic set.</strong> $B_{\mathrm{std}}$ is symmetric and nondegenerate. Its isotropic set is
+$$
+\mathcal{Q}=\{\tilde Q\in\mathbb{C}^{4}:B_{\mathrm{std}}(\tilde Q,\tilde Q)=0\}
+=\{\tilde Q:Q_t^2+Q_x^2+Q_y^2+Q_z^2=0\}.
+$$
+Its projectivisation is a smooth quadric in $\mathbb{CP}^{3}$, isomorphic to $\mathbb{CP}^{1}\times\mathbb{CP}^{1}$; the maximal $B_{\mathrm{std}}$-isotropic subspaces have complex dimension $2$ and form two rulings.</p>
+<p><strong>Isometry group.</strong> The $\mathbb{C}$-linear operators preserving $B_{\mathrm{std}}$ form the complex orthogonal group
+$$
+\mathrm{Isom}(B_{\mathrm{std}})=\{A\in\mathsf{M}_4(\mathbb{C}):A^{\mathsf T}A=I_4\}=\mathrm{O}(4,\mathbb{C}),
+$$
+of complex dimension $6$; $\mathrm{SO}(4,\mathbb{C})$ is the determinant-one subgroup, of the same complex dimension.</p>
+<p><strong>Over $\mathbb{C}$ no inertia is printed</strong> for $B_{\mathrm{std}}$: a complex symmetric bilinear form has no real inertia. On the realification $\operatorname{Re}B_{\mathrm{std}}$ and $\operatorname{Im}B_{\mathrm{std}}$ are real symmetric forms of inertia $(4,4)$ each, as in <em>The Realification of the Biquaternion Carrier</em>.</p>
+<h2 id="the-two-forms-compared">The Two Forms Compared</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>form</th>
+<th>slots</th>
+<th>Gram matrix</th>
+<th>isometry group</th>
+<th>real dimension</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H$</td>
+<td>linear / conjugate-linear</td>
+<td>$I_4$</td>
+<td>$\mathrm{U}(4)$</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>$B_{\mathrm{std}}$</td>
+<td>linear / linear</td>
+<td>$I_4$</td>
+<td>$\mathrm{O}(4,\mathbb{C})$</td>
+<td>complex $6$</td>
+</tr>
+</tbody>
+</table></div>
+<p>$H$ is sesquilinear; $B_{\mathrm{std}}$ is bilinear. They are not the same object, and a nonzero $H$ is not complex-bilinear.</p>
+<h2 id="forward-pointer-to-the-products">Forward Pointer to the Products</h2>
+<p>No product is defined in this article. Once the products are introduced, in the Biquaternions product articles:
+- the standard Hermitian form $H$ is the scalar part of the plain sesquilinear product and is the form written $H$ or $\langle\cdot,\cdot\rangle_{*}$;
+- the standard bilinear form $B_{\mathrm{std}}$ is the scalar part of the quaternionic bilinear product and is the form written $N$ or $\langle\cdot,\cdot\rangle_{\natural}$.</p>
+<p>The other two product forms, the plain form $P$ and the Krein form $\mathrm{Kr}$, do not have identity Gram matrix; both have the sign matrix $\operatorname{diag}(1,-1,-1,-1)$. That statement belongs to the product and form comparison articles, not to this carrier article.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The standard Hermitian form $H(\tilde Q,\tilde R)=\sum_\mu Q_\mu\bar R_\mu$ is sesquilinear, positive definite, conjugate-symmetric, of Gram matrix $I_4$, with isometry group $\mathrm{U}(4)$ of real dimension $16$.</li>
+<li>The standard bilinear form $B_{\mathrm{std}}(\tilde Q,\tilde R)=\sum_\mu Q_\mu R_\mu$ is complex-bilinear, symmetric, nondegenerate, of Gram matrix $I_4$, with isometry group $\mathrm{O}(4,\mathbb{C})$ of complex dimension $6$.</li>
+<li>$H$ is $J$-invariant with the two complementary signs; $B_{\mathrm{std}}$ is $J$-anti-invariant.</li>
+<li>The isotropic set of $B_{\mathrm{std}}$ is the smooth quadric $Q_t^2+Q_x^2+Q_y^2+Q_z^2=0$ with two rulings of maximal isotropic planes.</li>
+<li>Once products are introduced, $H$ is the scalar part of the plain sesquilinear product and $B_{\mathrm{std}}$ that of the quaternionic bilinear product; no product is defined here.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H(\tilde Q,\tilde R)=\sum_\mu Q_\mu\bar R_\mu$</td>
+<td>the standard Hermitian form</td>
+</tr>
+<tr>
+<td>$B_{\mathrm{std}}(\tilde Q,\tilde R)=\sum_\mu Q_\mu R_\mu$</td>
+<td>the standard bilinear form; not the biquaternion $B$</td>
+</tr>
+<tr>
+<td>$\mathrm{U}(4)$</td>
+<td>the isometry group of $H$</td>
+</tr>
+<tr>
+<td>$\mathrm{O}(4,\mathbb{C})$</td>
+<td>the isometry group of $B_{\mathrm{std}}$</td>
+</tr>
+<tr>
+<td>$\mathcal{Q}$</td>
+<td>the isotropic cone of $B_{\mathrm{std}}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em> and <em>Product and Form Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-four-dimensional-space-of-the-biquaternion-carrier.html">The Complex Four-Dimensional Space of the Biquaternion Carrier</a>, for the carrier.</li>
+<li><a href="the-complex-structure-j-of-the-biquaternion-carrier.html">The Complex Structure $J$ of the Biquaternion Carrier</a>, for the action of $J$.</li>
+<li><a href="the-realification-of-the-biquaternion-carrier.html">The Realification of the Biquaternion Carrier</a>, for the real and imaginary parts and inertias.</li>
+<li><a href="the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c4.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{4}$</a>, for the fuller C4 treatment.</li>
+<li><a href="the-plain-bilinear-product.html">The Plain Bilinear Product</a>, for the product not defined here.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

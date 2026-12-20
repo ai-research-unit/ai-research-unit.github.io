@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Distinguished Subspaces of the Biquaternion Carrier — Biquaternion Universe</title>
+  <meta name="description" content="Before any product is introduced, the biquaternion carrier carries several canonical subspaces: the scalar line, the vector subspace, the real span of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-distinguished-subspaces-of-the-biquaternion-carrier"><strong>The Distinguished Subspaces of the Biquaternion Carrier</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Before any product is introduced, the biquaternion carrier carries several canonical subspaces: the scalar line, the vector subspace, the real span of the four basis vectors, its $i$-multiple, and the quaternion and antiquaternion subspaces. This article distinguishes them, computes their complex and real dimensions, and states which are complex subspaces and which are totally real.</p>
+<p>The carrier and its element are <em>The Complex Four-Dimensional Space of the Biquaternion Carrier</em>; the complex structure is <em>The Complex Structure $J$ of the Biquaternion Carrier</em>; the conjugations and their fixed spaces are <em>The Four Conjugations of the Biquaternion Carrier</em>. The word <em>centre</em> as an algebra notion is not used here: no product is defined. In compact sums $e_\mu$ denotes $e_t$ at $\mu=t$ and $\vec e_k$ at $\mu=k\in\{x,y,z\}$.</p>
+<h2 id="the-scalar-line-and-the-vector-subspace">The Scalar Line and the Vector Subspace</h2>
+<p><strong>Definition.</strong> The <strong>scalar line</strong> is
+$$
+\mathbb{B}_{C}=\mathbb{C}e_t=\{\lambda e_t:\lambda\in\mathbb{C}\},
+$$
+of complex dimension $1$; the <strong>vector subspace</strong> is
+$$
+\mathbb{B}_{V}=\mathbb{C}\vec e_x\oplus\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z,
+$$
+of complex dimension $3$.</p>
+<p>Every element splits uniquely as
+$$
+\tilde Q=Q_t e_t+\vec Q,\qquad Q_t\in\mathbb{C},\quad \vec Q\in\mathbb{B}_{V}.
+$$
+The split is the coordinate split of the carrier into the first basis direction and the last three. Both summands are complex subspaces: they are $J$-invariant, since $iQ_t e_t\in\mathbb{B}_{C}$ and $i\vec Q\in\mathbb{B}_{V}$.</p>
+<p><strong>The labels inside the vector subspace.</strong> The three vector directions enter in the same way. No one of the three is distinguished by the carrier; a permutation of the labels is an automorphism of the carrier as a linear space. The cyclic order of the three directions is the only orientation carried by the labels, and it is not needed for the definition of $\mathbb{B}_{V}$.</p>
+<h2 id="the-real-span-and-its-math16-multiple">The Real Span and Its $i$-Multiple</h2>
+<p><strong>Definition.</strong> The <strong>real span</strong> of the basis is
+$$
+V_{\mathbb{R}}=\mathbb{R}e_t\oplus\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z,
+$$
+of real dimension $4$; its $i$-multiple is
+$$
+iV_{\mathbb{R}}=JV_{\mathbb{R}}=\mathbb{R}(ie_t)\oplus\mathbb{R}(i\vec e_x)\oplus\mathbb{R}(i\vec e_y)\oplus\mathbb{R}(i\vec e_z),
+$$
+also of real dimension $4$.</p>
+<p><strong>The decomposition of the carrier over $\mathbb{R}$.</strong> As a real vector space,
+$$
+\mathbb{C}^{4}=V_{\mathbb{R}}\oplus iV_{\mathbb{R}},
+$$
+with $V_{\mathbb{R}}\cap iV_{\mathbb{R}}=\{0\}$; the direct sum has real dimension $4+4=8$. Thus
+$$
+\mathbb{C}^{4}\cong V_{\mathbb{R}}\otimes_{\mathbb{R}}\mathbb{C},
+$$
+where the complexification is taken with the complex scalar $i$ carried by $J$.</p>
+<p><strong>Total reality.</strong> The real span $V_{\mathbb{R}}$ is <strong>totally real</strong>: $V_{\mathbb{R}}\cap JV_{\mathbb{R}}=\{0\}$. It is the fixed space of the coefficient conjugation $\bar{\cdot}$:
+$$
+V_{\mathbb{R}}=\{\tilde Q:\bar{\tilde Q}=\tilde Q\}.
+$$
+The subspace $iV_{\mathbb{R}}$ is the $-1$ eigenspace of $\bar{\cdot}$.</p>
+<h2 id="the-quaternion-subspace-and-its-math36-multiple">The Quaternion Subspace and Its $i$-Multiple</h2>
+<p><strong>Definition.</strong> The <strong>quaternion subspace</strong> is the real span of the four basis vectors,
+$$
+\mathbb{B}_{H}=V_{\mathbb{R}}=\{q_t e_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z:q_\mu\in\mathbb{R}\}.
+$$
+Its $i$-multiple is the <strong>antiquaternion subspace</strong>
+$$
+\mathbb{B}_{iH}=i\mathbb{B}_{H}=iV_{\mathbb{R}}=\{i q_t e_t+i q_x\vec e_x+i q_y\vec e_y+i q_z\vec e_z:q_\mu\in\mathbb{R}\}.
+$$</p>
+<p>Both are <strong>real</strong> subspaces of real dimension $4$; neither is a complex subspace of the carrier, since $i$ carries $\mathbb{B}_{H}$ out of itself. The pair gives the quaternionic coordinates of <em>The Coordinate Systems of a Biquaternion Element</em>:
+$$
+\mathbb{C}^{4}=\mathbb{B}_{H}\oplus\mathbb{B}_{iH},
+\qquad
+\tilde Q=\tilde q+i\tilde q'.
+$$</p>
+<h2 id="the-three-splittings-compared">The Three Splittings Compared</h2>
+<p>The carrier carries three distinguished decompositions, each fixed by an involution of <em>The Four Conjugations of the Biquaternion Carrier</em>:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>splitting</th>
+<th>first piece</th>
+<th>second piece</th>
+<th>fixed by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scalar–vector</td>
+<td>scalar line $\mathbb{C}e_t$, complex dim $1$</td>
+<td>vector subspace $\mathbb{B}_{V}$, complex dim $3$</td>
+<td>quaternion conjugation ${}^{\natural}$</td>
+</tr>
+<tr>
+<td>real–imaginary</td>
+<td>real span $V_{\mathbb{R}}$, real dim $4$</td>
+<td>$iV_{\mathbb{R}}$, real dim $4$</td>
+<td>coefficient conjugation $\bar{\cdot}$</td>
+</tr>
+<tr>
+<td>Hermitian</td>
+<td>Hermitian subspace</td>
+<td>anti-Hermitian subspace</td>
+<td>Hermitian conjugation ${}^{*}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The three splittings are pairwise distinct. The first is a decomposition into complex subspaces; the second is a real decomposition into two totally real pieces; the third is a real decomposition into the fixed and anti-fixed spaces of an antilinear involution.</p>
+<p><strong>Intersections.</strong> The scalar line $\mathbb{C}e_t$ is a complex line inside the carrier; its intersection with $V_{\mathbb{R}}$ is the real scalar line $\mathbb{R}e_t$. The intersection of all three fixed spaces is $\mathbb{R}e_t$. The vector subspace $\mathbb{B}_{V}$ is not the same as $V_{\mathbb{R}}$: the first has complex dimension $3$ and contains $i\vec e_k$, while the second has real dimension $4$ and is totally real.</p>
+<h2 id="what-the-subspaces-do-not-carry">What the Subspaces Do Not Carry</h2>
+<p><strong>No multiplication.</strong> None of the subspaces is called an ideal, a subalgebra or a centre in this article; those notions require the product defined in <em>The Plain Bilinear Product</em>.</p>
+<p><strong>No distinguished vector axis.</strong> No one of $\mathbb{C}\vec e_x$, $\mathbb{C}\vec e_y$, $\mathbb{C}\vec e_z$ is selected by the carrier. A choice of one vector direction is a choice of label, not a datum of the space.</p>
+<p><strong>No squares.</strong> The relation $\vec e_k^{2}=-e_t$ and the squares of the vector units belong to the product articles; they are not assumed here.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The scalar line $\mathbb{C}e_t$ has complex dimension $1$; the vector subspace $\mathbb{B}_{V}$ has complex dimension $3$; the carrier is their direct sum over $\mathbb{C}$.</li>
+<li>The real span $V_{\mathbb{R}}\cong\mathbb{R}^{4}$ is totally real and is the fixed space of coefficient conjugation; $\mathbb{C}^{4}=V_{\mathbb{R}}\oplus iV_{\mathbb{R}}$ over $\mathbb{R}$.</li>
+<li>The quaternion subspace $\mathbb{B}_{H}=V_{\mathbb{R}}$ and its $i$-multiple $\mathbb{B}_{iH}=iV_{\mathbb{R}}$ give the quaternionic reading $\tilde Q=\tilde q+i\tilde q'$.</li>
+<li>Three splittings—scalar–vector, real–imaginary and Hermitian—are fixed by the three order-two subgroups of the Klein group of conjugations.</li>
+<li>No product, ideal, subalgebra or distinguished vector axis is assumed.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{C}=\mathbb{C}e_t$</td>
+<td>the scalar line</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{V}=\mathbb{C}\vec e_x\oplus\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z$</td>
+<td>the vector subspace</td>
+</tr>
+<tr>
+<td>$V_{\mathbb{R}}=\mathbb{R}e_t\oplus\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$</td>
+<td>the real span, a totally real subspace</td>
+</tr>
+<tr>
+<td>$iV_{\mathbb{R}}$</td>
+<td>the $i$-multiple of the real span</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{H}=V_{\mathbb{R}}$</td>
+<td>the quaternion subspace</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{iH}=iV_{\mathbb{R}}$</td>
+<td>the antiquaternion subspace</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-four-dimensional-space-of-the-biquaternion-carrier.html">The Complex Four-Dimensional Space of the Biquaternion Carrier</a>, for the carrier and its scalar–vector split.</li>
+<li><a href="the-complex-structure-j-of-the-biquaternion-carrier.html">The Complex Structure $J$ of the Biquaternion Carrier</a>, for $J$ and the realification.</li>
+<li><a href="the-four-conjugations-of-the-biquaternion-carrier.html">The Four Conjugations of the Biquaternion Carrier</a>, for the fixed spaces of the involutions.</li>
+<li><a href="the-coordinate-systems-of-a-biquaternion-element.html">The Coordinate Systems of a Biquaternion Element</a>, for $\tilde Q=\tilde q+i\tilde q'$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complex Structure $J$ of the Biquaternion Carrier — Biquaternion Universe</title>
+  <meta name="description" content="The complex structure of the biquaternion carrier is the operator given by multiplication by the scalar imaginary. This article defines, computes its…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complex-structure-math0-of-the-biquaternion-carrier"><strong>The Complex Structure $J$ of the Biquaternion Carrier</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The complex structure of the biquaternion carrier is the operator
+$$
+J(\tilde Q)=i\tilde Q
+$$
+given by multiplication by the scalar imaginary. This article defines $J$, computes its matrix on the real basis, states the criterion separating complex-linear from complex-antilinear real maps, and distinguishes the realification $\mathbb{R}^{8}$ from the real form fixed by coefficient conjugation.</p>
+<p>The carrier and its element are <em>The Complex Four-Dimensional Space of the Biquaternion Carrier</em>; the four involutions are <em>The Four Conjugations of the Biquaternion Carrier</em>; the real reading of the forms is <em>The Realification of the Biquaternion Carrier</em>. The fuller C4 treatment is <em>The Complex Structure $J$</em>. In compact sums $e_\mu$ denotes $e_t$ at $\mu=t$ and $\vec e_k$ at $\mu=k\in\{x,y,z\}$.</p>
+<p><strong>No product is used in this article.</strong> The operator $J$ is linear and acts on the carrier alone.</p>
+<h2 id="the-operator-math11">The Operator $J$</h2>
+<p><strong>Definition.</strong> For every element $\tilde Q$ of the carrier, $J(\tilde Q)=i\tilde Q$.</p>
+<p><strong>Proposition (properties).</strong> The map $J$ is $\mathbb{C}$-linear and $\mathbb{R}$-linear, satisfies $J^{2}=-I$, and is multiplication by the scalar imaginary $i$.</p>
+<p><em>Proof.</em> The map is multiplication by the scalar $i$, so it commutes with every complex scalar: $J(\lambda\tilde Q)=i\lambda\tilde Q=\lambda i\tilde Q=\lambda J(\tilde Q)$. Hence it is $\mathbb{C}$-linear, and in particular $\mathbb{R}$-linear, and $J^{2}(\tilde Q)=i^{2}\tilde Q=-\tilde Q$.</p>
+<p><strong>In complex coordinates.</strong> $J$ multiplies each complex coefficient by $i$:
+$$
+J(Q_t,Q_x,Q_y,Q_z)=(iQ_t,iQ_x,iQ_y,iQ_z).
+$$</p>
+<p><strong>In real coordinates.</strong> Writing $Q_\mu=q_\mu+iq'_\mu$, the operator acts on each pair by
+$$
+J:(q_\mu,q'_\mu)\longmapsto(-q'_\mu,q_\mu).
+$$
+In the real basis
+$$
+e_t,\vec e_x,\vec e_y,\vec e_z,ie_t,i\vec e_x,i\vec e_y,i\vec e_z
+$$
+the matrix of $J$ is block diagonal with four copies of the rotation block $\begin{pmatrix}0&amp;-1\\1&amp;0\end{pmatrix}$ (after grouping each pair $(e_\mu,ie_\mu)$).</p>
+<p><strong>The complex structure.</strong> An operator with $J^{2}=-I$ is a complex structure on the real space. The carrier carries the one $J$ defined by its scalar imaginary, and the complex scalars are recovered from it: $\lambda=a+ib$ acts as $aI+bJ$.</p>
+<h2 id="linear-and-antilinear-maps">Linear and Antilinear Maps</h2>
+<p><strong>Definition.</strong> Let $T$ be an $\mathbb{R}$-linear endomorphism of the carrier. It is <strong>$\mathbb{C}$-linear</strong> if $T(\lambda\tilde Q)=\lambda T(\tilde Q)$ for all $\lambda\in\mathbb{C}$ and $\tilde Q$, and <strong>$\mathbb{C}$-antilinear</strong> if $T(\lambda\tilde Q)=\bar\lambda T(\tilde Q)$.</p>
+<p><strong>Theorem (commutation with $J$).</strong> An $\mathbb{R}$-linear $T$ is $\mathbb{C}$-linear if and only if $TJ=JT$, and $\mathbb{C}$-antilinear if and only if $TJ=-JT$.</p>
+<p><em>Proof.</em> An $\mathbb{R}$-linear $T$ is $\mathbb{C}$-linear exactly when $T(i\tilde Q)=iT(\tilde Q)$ for every $\tilde Q$, which is $TJ=JT$. It is antilinear exactly when $T(i\tilde Q)=-iT(\tilde Q)$, which is $TJ=-JT$, since the two sides agree on real scalars already.</p>
+<p><strong>The decomposition.</strong> Every real-linear endomorphism splits uniquely as
+$$
+T=T_{+}+T_{-},\qquad
+T_{+}=\tfrac12(T-JTJ),\qquad
+T_{-}=\tfrac12(T+JTJ),
+$$
+with $T_{+}$ complex-linear and $T_{-}$ complex-antilinear. The two summands have real dimensions $32$ each, and the real endomorphism algebra has real dimension $64$.</p>
+<p><strong>The antilinear form.</strong> Every antilinear $T$ is $T=A\circ\bar{\cdot}$ with $A$ complex-linear and $\bar{\cdot}$ the coefficient conjugation. An operator $S\circ J$ with $S$ complex-linear is complex-linear, not antilinear.</p>
+<h2 id="the-real-reading-and-the-real-form">The Real Reading and the Real Form</h2>
+<p><strong>The realification.</strong> Read over $\mathbb{R}$, the carrier is $\mathbb{C}^{4}_{\mathbb{R}}\cong\mathbb{R}^{8}$, with the real basis $e_\mu,ie_\mu$ and the eight real coordinates $q_\mu,q'_\mu$. In this reading the complex scalars are not part of the data; the operator $J$ is retained, a real-linear operator with $J^{2}=-I$. Complex-linear maps are the real maps commuting with $J$; complex-antilinear maps are those anticommuting with it.</p>
+<p><strong>The real form.</strong> The real span
+$$
+V_{\mathbb{R}}=\mathbb{R}e_t\oplus\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z
+$$
+has real dimension $4$, and its complexification is the carrier. It is the fixed space of the coefficient conjugation $\bar{\cdot}$; it contains no $ie_\mu$ for $e_\mu$ in it. <strong>The realification $\mathbb{R}^{8}$ is bigger than the real form $V_{\mathbb{R}}$</strong>: the first is the carrier read over $\mathbb{R}$ with $J$ retained, the second is the fixed space of an antilinear involution.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$J(\tilde Q)=i\tilde Q$ is $\mathbb{C}$-linear and $\mathbb{R}$-linear, satisfies $J^{2}=-I$, and acts on each pair $(q_\mu,q'_\mu)$ by $(-q'_\mu,q_\mu)$.</li>
+<li>A real-linear map is $\mathbb{C}$-linear if and only if it commutes with $J$, and $\mathbb{C}$-antilinear if and only if it anticommutes with $J$.</li>
+<li>Every real-linear map splits uniquely as $T=T_{+}+T_{-}$ with $T_{\pm}=\tfrac12(T\mp JTJ)$.</li>
+<li>The realification $\mathbb{R}^{8}$ retains $J$; the real form $V_{\mathbb{R}}\cong\mathbb{R}^{4}$ is the fixed space of coefficient conjugation and is distinct from it.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$J(\tilde Q)=i\tilde Q$</td>
+<td>the complex structure, multiplication by the scalar imaginary</td>
+</tr>
+<tr>
+<td>$TJ=JT$</td>
+<td>the condition for an $\mathbb{R}$-linear $T$ to be $\mathbb{C}$-linear</td>
+</tr>
+<tr>
+<td>$TJ=-JT$</td>
+<td>the condition for an $\mathbb{R}$-linear $T$ to be $\mathbb{C}$-antilinear</td>
+</tr>
+<tr>
+<td>$T_{\pm}=\tfrac12(T\mp JTJ)$</td>
+<td>the linear and antilinear parts of a real-linear map</td>
+</tr>
+<tr>
+<td>$\bar{\cdot}$</td>
+<td>the coefficient conjugation</td>
+</tr>
+<tr>
+<td>$V_{\mathbb{R}}$</td>
+<td>the real form fixed by $\bar{\cdot}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-four-dimensional-space-of-the-biquaternion-carrier.html">The Complex Four-Dimensional Space of the Biquaternion Carrier</a>, for the carrier and its element.</li>
+<li><a href="the-four-conjugations-of-the-biquaternion-carrier.html">The Four Conjugations of the Biquaternion Carrier</a>, for the four involutions.</li>
+<li><a href="the-realification-of-the-biquaternion-carrier.html">The Realification of the Biquaternion Carrier</a>, for the real and imaginary parts of the forms.</li>
+<li><a href="the-complex-structure-j.html">The Complex Structure $J$</a>, for the fuller C4 treatment.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Four Conjugations of the Biquaternion Carrier — Biquaternion Universe</title>
+  <meta name="description" content="The biquaternion carrier carries four preferred involutions: the quaternion conjugation, the coefficient conjugation, the Hermitian conjugation, and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-four-conjugations-of-the-biquaternion-carrier"><strong>The Four Conjugations of the Biquaternion Carrier</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The biquaternion carrier carries four preferred involutions: the quaternion conjugation ${}^{\natural}$, the coefficient conjugation $\bar{\cdot}$, the Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$, and the anti-Hermitian conjugation $\flat=-{}^{*}$. This article defines them on the carrier, gives their sign patterns on the eight real coordinates, determines which are complex-linear and which are complex-antilinear, and reads the group structure and the eigenspace splittings. No product is used.</p>
+<p>The carrier and the element are <em>The Complex Four-Dimensional Space of the Biquaternion Carrier</em>; the operator $J$ is <em>The Complex Structure $J$ of the Biquaternion Carrier</em>. The fuller C4 treatment is <em>The Four Conjugations</em>. In compact sums $e_\mu$ denotes $e_t$ at $\mu=t$ and $\vec e_k$ at $\mu=k\in\{x,y,z\}$.</p>
+<h2 id="the-four-maps">The Four Maps</h2>
+<p><strong>Definition.</strong> On $\tilde Q=Q_t e_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu\in\mathbb{C}$, the four maps are
+$$
+\begin{aligned}
+\tilde Q^{\natural} &amp;= Q_t e_t-\vec Q, &amp;&amp;\text{the quaternion conjugation},\\
+\bar{\tilde Q} &amp;= \sum_\mu \bar Q_\mu e_\mu, &amp;&amp;\text{the coefficient conjugation},\\
+\tilde Q^{*} &amp;= (\tilde Q^{\natural})^{\bar{\ }} = \overline{\tilde Q^{\natural}}, &amp;&amp;\text{the Hermitian conjugation},\\
+\tilde Q^{\flat} &amp;= -\tilde Q^{*}, &amp;&amp;\text{the anti-Hermitian conjugation}.
+\end{aligned}
+$$
+Here $\bar Q_\mu=q_\mu-iq'_\mu$ is the complex conjugate of the coefficient. The star is the composite $\bar{\cdot}\circ{}^{\natural}$; the two maps commute, so the order does not matter. The flat map is the sign-twisted star.</p>
+<p><strong>In the eight real coordinates.</strong> The four maps are the sign patterns</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>map</th>
+<th>$t$ pair</th>
+<th>$k\in\{x,y,z\}$ pair</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>${}^{\natural}$</td>
+<td>$(+1,+1)$</td>
+<td>$(-1,-1)$</td>
+</tr>
+<tr>
+<td>$\bar{\cdot}$</td>
+<td>$(+1,-1)$</td>
+<td>$(+1,-1)$</td>
+</tr>
+<tr>
+<td>${}^{*}$</td>
+<td>$(+1,-1)$</td>
+<td>$(-1,+1)$</td>
+</tr>
+<tr>
+<td>$\flat$</td>
+<td>$(-1,+1)$</td>
+<td>$(+1,-1)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each row is a sign on each of the eight real coordinates $q_\mu,q'_\mu$; the table gives the action completely.</p>
+<h2 id="linearity">Linearity</h2>
+<p><strong>Proposition.</strong> ${}^{\natural}$ is $\mathbb{C}$-linear; $\bar{\cdot}$, ${}^{*}$ and $\flat$ are $\mathbb{C}$-antilinear.</p>
+<p><em>Proof.</em> The quaternion conjugation fixes $Q_t$ and negates the three vector coefficients $\vec Q$; it is multiplication by the real signs $\varepsilon=(1,-1,-1,-1)$, hence $\mathbb{C}$-linear. The coefficient conjugation acts by $\bar Q_\mu$, hence $\bar{\lambda\tilde Q}=\bar\lambda\bar{\tilde Q}$; it is antilinear. The composite ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ and the multiple $\flat=-{}^{*}$ are antilinear.</p>
+<p>In the language of <em>The Complex Structure $J$ of the Biquaternion Carrier</em>, ${}^{\natural}$ commutes with $J$, while $\bar{\cdot}$, ${}^{*}$ and $\flat$ anticommute with it.</p>
+<h2 id="involutions-and-the-klein-group">Involutions and the Klein Group</h2>
+<p><strong>Proposition.</strong> Each of the four maps is an involution:
+$$
+{}^{\natural}\circ{}^{\natural}=\bar{\cdot}\circ\bar{\cdot}={}^{*}\circ{}^{*}=\flat\circ\flat=\mathrm{id}.
+$$
+<em>Proof.</em> A sign change of coordinates is an involution. For $\flat$, the two signs multiply: $\flat\circ\flat={}^{*}\circ{}^{*}=\mathrm{id}$.</p>
+<p><strong>Proposition (the three composites).</strong> The quaternion conjugation and the coefficient conjugation commute, and their composites give the other two:
+$$
+\bar{\cdot}\circ{}^{\natural}={}^{\natural}\circ\bar{\cdot}={}^{*},\qquad
+{}^{*}\circ\bar{\cdot}={}^{\natural},\qquad
+{}^{*}\circ{}^{\natural}=\bar{\cdot}.
+$$
+The composite of $\flat$ with any of the three non-identity maps lies outside the set: for instance $\flat\circ{}^{*}=-\mathrm{id}$.</p>
+<p><strong>Theorem (the Klein group).</strong> The set $G=\{\mathrm{id},{}^{\natural},\bar{\cdot},{}^{*}\}$ is a group under composition, isomorphic to $\mathbb{Z}_2\times\mathbb{Z}_2$. The maps $\mathrm{id}$ and ${}^{\natural}$ are $\mathbb{C}$-linear; $\bar{\cdot}$ and ${}^{*}$ are $\mathbb{C}$-antilinear.</p>
+<p><em>Proof.</em> Each of the three non-identity maps is an involution, and the composite of two distinct non-identity maps is the third. The set is closed, contains the identity, and every element is its own inverse.</p>
+<p><strong>The Cayley table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\circ$</th>
+<th>$\mathrm{id}$</th>
+<th>${}^{\natural}$</th>
+<th>$\bar{\cdot}$</th>
+<th>${}^{*}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{id}$</td>
+<td>$\mathrm{id}$</td>
+<td>${}^{\natural}$</td>
+<td>$\bar{\cdot}$</td>
+<td>${}^{*}$</td>
+</tr>
+<tr>
+<td>${}^{\natural}$</td>
+<td>${}^{\natural}$</td>
+<td>$\mathrm{id}$</td>
+<td>${}^{*}$</td>
+<td>$\bar{\cdot}$</td>
+</tr>
+<tr>
+<td>$\bar{\cdot}$</td>
+<td>$\bar{\cdot}$</td>
+<td>${}^{*}$</td>
+<td>$\mathrm{id}$</td>
+<td>${}^{\natural}$</td>
+</tr>
+<tr>
+<td>${}^{*}$</td>
+<td>${}^{*}$</td>
+<td>$\bar{\cdot}$</td>
+<td>${}^{\natural}$</td>
+<td>$\mathrm{id}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The three subgroups.</strong> The group has three subgroups of order two,
+$$
+\{\mathrm{id},{}^{\natural}\},\qquad \{\mathrm{id},\bar{\cdot}\},\qquad \{\mathrm{id},{}^{*}\},
+$$
+and no other proper non-trivial subgroup. Each is the sign group of one splitting of the carrier.</p>
+<p><strong>The anti-Hermitian conjugation is outside the group.</strong> The map $\flat=-{}^{*}$ is an involution of the carrier, but it is not in $G$: the composite $\flat\circ{}^{*}=-\mathrm{id}$ is outside $G$.</p>
+<h2 id="the-three-splittings">The Three Splittings</h2>
+<p>Each order-two subgroup gives the eigenspace decomposition into fixed and anti-fixed spaces:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>subgroup</th>
+<th>fixed space</th>
+<th>anti-fixed space</th>
+<th>splitting</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\{\mathrm{id},{}^{\natural}\}$</td>
+<td>the scalar line $\mathbb{C}e_t$</td>
+<td>the vector subspace $\mathbb{C}\vec e_x\oplus\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z$</td>
+<td>scalar–vector</td>
+</tr>
+<tr>
+<td>$\{\mathrm{id},\bar{\cdot}\}$</td>
+<td>the real span $V_{\mathbb{R}}$ of $e_t,\vec e_x,\vec e_y,\vec e_z$</td>
+<td>its $i$-multiple $iV_{\mathbb{R}}$</td>
+<td>real–imaginary</td>
+</tr>
+<tr>
+<td>$\{\mathrm{id},{}^{*}\}$</td>
+<td>the Hermitian subspace</td>
+<td>the anti-Hermitian subspace</td>
+<td>Hermitian</td>
+</tr>
+</tbody>
+</table></div>
+<p>The three splittings are pairwise distinct, and the intersection of the three fixed spaces is the real scalar line $\mathbb{R}e_t$. The complex dimensions are written where the map is linear; the antilinear maps have real fixed spaces.</p>
+<p><strong>Action on the scalar–vector split.</strong> All four maps preserve the scalar line $\mathbb{C}e_t$ and the vector subspace $\mathbb{C}\vec e_x\oplus\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z$ as sets. The quaternion conjugation acts by $+1$ on the scalar line and $-1$ on the vector subspace; the antilinear maps conjugate coordinates inside each summand.</p>
+<h2 id="orbits">Orbits</h2>
+<p>The group acts on the carrier, and the orbit of $\tilde Q$ is
+$$
+G\cdot\tilde Q=\{\tilde Q,\ \tilde Q^{\natural},\ \bar{\tilde Q},\ \tilde Q^{*}\}.
+$$
+The stabiliser of $\tilde Q$ is the subgroup of the maps fixing it. An element fixed by all three non-identity maps lies in $\mathbb{C}e_t$ and in $V_{\mathbb{R}}$, hence is a real scalar. The orbit sizes are therefore:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stabiliser</th>
+<th>orbit size</th>
+<th>elements</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$G$</td>
+<td>$1$</td>
+<td>the real scalar line $\mathbb{R}e_t$</td>
+</tr>
+<tr>
+<td>a subgroup of order two</td>
+<td>$2$</td>
+<td>fixed by exactly one of ${}^{\natural},\bar{\cdot},{}^{*}$, and not a real scalar</td>
+</tr>
+<tr>
+<td>trivial</td>
+<td>$4$</td>
+<td>every other element</td>
+</tr>
+</tbody>
+</table></div>
+<p>An element fixed by ${}^{\natural}$ alone is a non-real element of the scalar line $\mathbb{C}e_t$; an element fixed by $\bar{\cdot}$ alone is a non-real element of $V_{\mathbb{R}}$; an element fixed by ${}^{*}$ alone is a non-real element of the Hermitian subspace.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The four conjugations are ${}^{\natural}$, $\bar{\cdot}$, ${}^{*}=\bar{\cdot}\circ{}^{\natural}$, and $\flat=-{}^{*}$.</li>
+<li>Each is a sign change on the eight real coordinates and an involution.</li>
+<li>${}^{\natural}$ is $\mathbb{C}$-linear; $\bar{\cdot}$, ${}^{*}$ and $\flat$ are $\mathbb{C}$-antilinear.</li>
+<li>The identity, ${}^{\natural}$, $\bar{\cdot}$ and ${}^{*}$ form the Klein four-group $G\cong\mathbb{Z}_2\times\mathbb{Z}_2$; $\flat$ is an involution outside $G$.</li>
+<li>The three order-two subgroups give the scalar–vector, real–imaginary and Hermitian splittings.</li>
+<li>The orbits have size $1$, $2$ or $4$; the size-one orbit is the real scalar line.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde Q^{\natural}=Q_te_t-\vec Q$</td>
+<td>quaternion conjugation, $\mathbb{C}$-linear</td>
+</tr>
+<tr>
+<td>$\bar{\tilde Q}$</td>
+<td>coefficient conjugation, $\mathbb{C}$-antilinear</td>
+</tr>
+<tr>
+<td>$\tilde Q^{*}=\overline{\tilde Q^{\natural}}$</td>
+<td>Hermitian conjugation, $\mathbb{C}$-antilinear</td>
+</tr>
+<tr>
+<td>$\tilde Q^{\flat}=-\tilde Q^{*}$</td>
+<td>anti-Hermitian conjugation, $\mathbb{C}$-antilinear</td>
+</tr>
+<tr>
+<td>$\varepsilon=(1,-1,-1,-1)$</td>
+<td>signs of the quaternion conjugation</td>
+</tr>
+<tr>
+<td>$G=\{\mathrm{id},{}^{\natural},\bar{\cdot},{}^{*}\}$</td>
+<td>Klein four-group of involutions</td>
+</tr>
+<tr>
+<td>$G\cdot\tilde Q$</td>
+<td>orbit of $\tilde Q$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-four-dimensional-space-of-the-biquaternion-carrier.html">The Complex Four-Dimensional Space of the Biquaternion Carrier</a>, for the carrier and the element.</li>
+<li><a href="the-complex-structure-j-of-the-biquaternion-carrier.html">The Complex Structure $J$ of the Biquaternion Carrier</a>, for the linear and antilinear classes.</li>
+<li><a href="the-distinguished-subspaces-of-the-biquaternion-carrier.html">The Distinguished Subspaces of the Biquaternion Carrier</a>, for the fixed spaces in fuller detail.</li>
+<li><a href="the-four-conjugations.html">The Four Conjugations</a>, for the fuller C4 treatment.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

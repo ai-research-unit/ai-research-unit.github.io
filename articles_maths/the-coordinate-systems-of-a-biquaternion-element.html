@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Coordinate Systems of a Biquaternion Element — Biquaternion Universe</title>
+  <meta name="description" content="A biquaternion element has one coordinate list in the complex reading, one in the real reading, and one in the quaternionic reading. This article sets the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-coordinate-systems-of-a-biquaternion-element"><strong>The Coordinate Systems of a Biquaternion Element</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A biquaternion element has one coordinate list in the complex reading, one in the real reading, and one in the quaternionic reading. This article sets the three systems side by side and states how the eight real numbers are gathered into four complex numbers or into two real quaternions. It also fixes the four labels $t,x,y,z$ and the two free bits carried by the labels and the scalar imaginary.</p>
+<p>The carrier is <em>The Complex Four-Dimensional Space of the Biquaternion Carrier</em>; the operator $J$ and the realification are <em>The Complex Structure $J$ of the Biquaternion Carrier</em> and <em>The Realification of the Biquaternion Carrier</em>; the conjugations are <em>The Four Conjugations of the Biquaternion Carrier</em>. No product is used.</p>
+<p>In compact sums $e_\mu$ denotes $e_t$ at $\mu=t$ and $\vec e_k$ at $\mu=k\in\{x,y,z\}$.</p>
+<h2 id="the-general-element">The General Element</h2>
+<p><strong>Definition.</strong> A general element is
+$$
+\tilde Q=Q_t e_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z
+=\sum_\mu Q_\mu e_\mu,\qquad Q_\mu=q_\mu+iq'_\mu\in\mathbb{C},
+$$
+with eight real numbers $q_\mu,q'_\mu$.</p>
+<p>The <strong>scalar part</strong> is $Q_t e_t$, with $\operatorname{Sc}\tilde Q=Q_t$; the <strong>vector part</strong> is $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The element is also written as a pair of real quaternions:
+$$
+\tilde Q=\tilde q+i\tilde q',\qquad
+\tilde q=\sum_\mu q_\mu e_\mu,\qquad
+\tilde q'=\sum_\mu q'_\mu e_\mu .
+$$
+The decomposition into the pair is unique, because the four basis vectors are independent over $\mathbb{C}$ and the real and imaginary parts of each complex coefficient are unique.</p>
+<h2 id="the-three-coordinate-systems">The Three Coordinate Systems</h2>
+<p><strong>Real coordinates.</strong> On the real basis
+$$
+e_t,\vec e_x,\vec e_y,\vec e_z,ie_t,i\vec e_x,i\vec e_y,i\vec e_z
+$$
+(that is, $e_\mu,ie_\mu$ for $\mu=t,x,y,z$), the coordinates are the eight real numbers $q_\mu,q'_\mu$:
+$$
+\tilde Q=\sum_\mu\bigl(q_\mu e_\mu+q'_\mu\,ie_\mu\bigr).
+$$</p>
+<p><strong>Complex coordinates.</strong> Collecting the eight real numbers into four complex numbers gives the coordinates $(Q_t,Q_x,Q_y,Q_z)$ on the complex basis $e_t,\vec e_x,\vec e_y,\vec e_z$:
+$$
+\tilde Q=Q_t e_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z .
+$$</p>
+<p><strong>Quaternionic coordinates.</strong> Collecting by the scalar imaginary gives
+$$
+\tilde Q=\tilde q+i\tilde q',\qquad \tilde q,\tilde q'\in\mathbb{B}_{H},
+$$
+where $\mathbb{B}_{H}$ is the real span of $e_t,\vec e_x,\vec e_y,\vec e_z$ over $\mathbb{R}$. In this view an element is a pair of real quaternions.</p>
+<p><strong>The table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>coordinates</th>
+<th>basis</th>
+<th>count</th>
+<th>scalars</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>real</td>
+<td>$e_t,\vec e_x,\vec e_y,\vec e_z,ie_t,i\vec e_x,i\vec e_y,i\vec e_z$</td>
+<td>$8$</td>
+<td>$\mathbb{R}$</td>
+</tr>
+<tr>
+<td>complex</td>
+<td>$e_t,\vec e_x,\vec e_y,\vec e_z$</td>
+<td>$4$</td>
+<td>$\mathbb{C}$</td>
+</tr>
+<tr>
+<td>quaternionic</td>
+<td>$e_t,ie_t$</td>
+<td>$2$</td>
+<td>$\mathbb{H}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The three rows count the same element against three scalar systems; they do not define new elements.</p>
+<h2 id="the-labels-and-the-two-free-choices">The Labels and the Two Free Choices</h2>
+<p><strong>The labels.</strong> The letters $t,x,y,z$ name four directions. The letter $t$ names the scalar direction; $x,y,z$ name the three vector directions. The three vector directions are on the same footing: no one of them is distinguished by a product or by a square, since no product is defined in this article. The name $e_t$ is a basis vector, not a scalar imaginary; the only scalar imaginary is $i$.</p>
+<p><strong>The cyclic order.</strong> The three vector directions carry the cyclic order $x\to y\to z\to x$ or its reverse. The cyclic order is one bit of orientation; it is exchanged by a transposition of two labels and enters the product table once a product is introduced.</p>
+<p><strong>The sign of $i$.</strong> The choice of $i$ rather than $-i$ is a second bit. The two choices are exchanged by the coefficient conjugation $\bar{\cdot}$ of <em>The Four Conjugations of the Biquaternion Carrier</em>.</p>
+<p><strong>The status of the two bits.</strong> Neither bit changes the coordinate count. The sign of $i$ is absorbed by coefficient conjugation, which fixes the basis and sends $i$ to $-i$. The cyclic order is absorbed only by a reversal of order once a product is present, and it does not act on the carrier alone.</p>
+<h2 id="the-scalarvector-split-in-coordinates">The Scalar–Vector Split in Coordinates</h2>
+<p>The split $\tilde Q=Q_te_t+\vec Q$ is the coordinate split of the basis into its first basis vector and its last three. In the three systems:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>system</th>
+<th>scalar part</th>
+<th>vector part</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>real</td>
+<td>$q_t e_t+q'_t(ie_t)$</td>
+<td>$\sum_{k} (q_k\vec e_k+q'_k i\vec e_k)$</td>
+</tr>
+<tr>
+<td>complex</td>
+<td>$Q_t e_t$</td>
+<td>$Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$</td>
+</tr>
+<tr>
+<td>quaternionic</td>
+<td>scalar part of $\tilde q+i\tilde q'$</td>
+<td>vector part of $\tilde q+i\tilde q'$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The split is linear over $\mathbb{C}$ in the complex reading and over $\mathbb{R}$ in the real reading; it is not an algebra split in this article because no product is defined.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>A biquaternion element is written as four complex coordinates, eight real coordinates, or a pair of real quaternions.</li>
+<li>The three coordinate readings are the same element against $\mathbb{C}$, $\mathbb{R}$ and $\mathbb{H}$.</li>
+<li>The scalar part is carried by $e_t$; the vector part is carried by $\vec e_x,\vec e_y,\vec e_z$.</li>
+<li>The labels carry a cyclic orientation and the scalar imaginary carries a sign; both are free bits absorbed before a product is used.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$Q_\mu=q_\mu+iq'_\mu$</td>
+<td>the complex coefficient</td>
+</tr>
+<tr>
+<td>$q_\mu,q'_\mu$</td>
+<td>the eight real coordinates</td>
+</tr>
+<tr>
+<td>$\tilde q,\tilde q'$</td>
+<td>the two real quaternions in $\tilde Q=\tilde q+i\tilde q'$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{H}$</td>
+<td>the real span of $e_t,\vec e_x,\vec e_y,\vec e_z$</td>
+</tr>
+<tr>
+<td>$(t,x,y,z)$</td>
+<td>the four direction labels</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-four-dimensional-space-of-the-biquaternion-carrier.html">The Complex Four-Dimensional Space of the Biquaternion Carrier</a>, for the carrier and basis.</li>
+<li><a href="the-realification-of-the-biquaternion-carrier.html">The Realification of the Biquaternion Carrier</a>, for the eight real coordinates and the forms.</li>
+<li><a href="the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>, for the C4 coordinate systems.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

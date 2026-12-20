@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complex Four-Dimensional Space of the Biquaternion Carrier — Biquaternion Universe</title>
+  <meta name="description" content="The biquaternion carrier is the complex vector space underlying the biquaternion algebra. It is the space with the four basis vectors and the central…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complex-four-dimensional-space-of-the-biquaternion-carrier"><strong>The Complex Four-Dimensional Space of the Biquaternion Carrier</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The <strong>biquaternion carrier</strong> is the complex vector space underlying the biquaternion algebra. It is the space $\mathbb{C}^{4}$ with the four basis vectors $e_t,\vec e_x,\vec e_y,\vec e_z$ and the central scalar imaginary $i$. This article fixes the carrier before any multiplication is introduced: its basis, its complex and real dimensions, its generic element, the scalar–vector split, and its reading as a complex vector space isomorphic to $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$.</p>
+<p>The article is the first of the Biquaternions carrier articles. The fuller linear-algebra treatment of the same space is <em>The Complex Four-Dimensional Space</em> in the $\mathbb{C}^{4}$ category; the present article keeps the biquaternion basis and vocabulary and states the results used later by the product articles. The complex structure is <em>The Complex Structure $J$ of the Biquaternion Carrier</em>; the four maps are <em>The Four Conjugations of the Biquaternion Carrier</em>.</p>
+<p>Throughout, a compact sum over $\mu\in\{t,x,y,z\}$ uses $e_\mu$ as shorthand for the unit along $\mu$: $e_t$ at $\mu=t$ and $\vec e_k$ at $\mu=k\in\{x,y,z\}$. In arrowed displays the scalar unit is written $e_t$ and the three vector units are written $\vec e_x,\vec e_y,\vec e_z$. The C4 articles write the same vectors without arrows.</p>
+<p><strong>No product is defined in this article.</strong> The carrier carries no multiplication, no multiplication table, no distinguished vector square root of $-1$, and no algebraic centre.</p>
+<h2 id="the-carrier-and-its-basis">The Carrier and Its Basis</h2>
+<p><strong>Definition.</strong> The <strong>biquaternion carrier</strong> is the complex vector space $\mathbb{C}^{4}$ with basis
+$$
+e_t,\qquad \vec e_x,\qquad \vec e_y,\qquad \vec e_z .
+$$</p>
+<p><strong>The labels.</strong> The letters $t,x,y,z$ are labels of four directions. The letter $t$ names the scalar direction; $x,y,z$ name the three vector directions. The basis vectors are independent over $\mathbb{C}$ and no relation among them is assumed.</p>
+<p><strong>Dimensions.</strong> The carrier has complex dimension $4$ and real dimension $8$. Complex scalars are written $\lambda=a+ib$ with $a,b\in\mathbb{R}$.</p>
+<p><strong>The central scalar.</strong> The scalar imaginary $i$ is the imaginary unit of the coefficient field, $i^{2}=-1$. It is a scalar: it multiplies coefficients and never a basis vector. It occurs in no linear relation among the four basis vectors. The symbol $i$ is not the same as any vector direction.</p>
+<p><strong>A note on $B$.</strong> In the biquaternion conventions the letter $B$ is reserved for the complex modulus of the vector part and for the discriminant; in this carrier article the standard bilinear form is written $B_{\mathrm{std}}$ when it is introduced.</p>
+<h2 id="the-general-element">The General Element</h2>
+<p><strong>Definition.</strong> A <strong>generic element</strong> of the carrier is
+$$
+\tilde Q=Q_t e_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z
+=\sum_{\mu\in\{t,x,y,z\}}Q_\mu e_\mu,
+\qquad Q_\mu=q_\mu+iq'_\mu\in\mathbb{C},
+$$
+with eight real numbers $q_\mu,q'_\mu$. The four complex numbers $Q_\mu$ are the <strong>complex coordinates</strong> of $\tilde Q$.</p>
+<p><strong>The scalar part and the vector part.</strong> The element splits as
+$$
+\tilde Q=Q_t e_t+\vec Q,\qquad \vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z .
+$$
+The <strong>scalar part</strong> is $Q_t e_t$, with scalar coefficient $\operatorname{Sc}\tilde Q=Q_t$; the <strong>vector part</strong> is $\vec Q$. The subspace spanned by $e_t$ is the <strong>scalar line</strong>; the subspace spanned by $\vec e_x,\vec e_y,\vec e_z$ is the <strong>vector subspace</strong>. Both are complex subspaces of complex dimensions $1$ and $3$.</p>
+<p><strong>The pair of real quaternions.</strong> Writing $Q_\mu=q_\mu+iq'_\mu$ collects the eight real numbers into two real quaternions:
+$$
+\tilde Q=\tilde q+i\tilde q',
+\qquad
+\tilde q=\sum_\mu q_\mu e_\mu,\qquad
+\tilde q'=\sum_\mu q'_\mu e_\mu .
+$$
+No product is needed to form the pair $(\tilde q,\tilde q')$.</p>
+<h2 id="the-coordinate-systems">The Coordinate Systems</h2>
+<p>The same element is written in three coordinate systems.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>coordinates</th>
+<th>basis</th>
+<th>count</th>
+<th>scalars</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>real</td>
+<td>$e_t,\vec e_x,\vec e_y,\vec e_z,ie_t,i\vec e_x,i\vec e_y,i\vec e_z$</td>
+<td>$8$</td>
+<td>$\mathbb{R}$</td>
+</tr>
+<tr>
+<td>complex</td>
+<td>$e_t,\vec e_x,\vec e_y,\vec e_z$</td>
+<td>$4$</td>
+<td>$\mathbb{C}$</td>
+</tr>
+<tr>
+<td>quaternionic</td>
+<td>$e_t,ie_t$</td>
+<td>$2$</td>
+<td>$\mathbb{H}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The <strong>real coordinates</strong> are the eight numbers $q_\mu,q'_\mu$ on the real basis $e_\mu,ie_\mu$. The <strong>complex coordinates</strong> are the four numbers $Q_\mu$ on the complex basis $e_t,\vec e_x,\vec e_y,\vec e_z$. The <strong>quaternionic reading</strong> is the pair $\tilde Q=\tilde q+i\tilde q'$. The three rows count the same element against three scalar systems. The passage between the complex and real coordinates is the realification treated in <em>The Realification of the Biquaternion Carrier</em>.</p>
+<h2 id="the-vector-space-identification-with-math61">The Vector-Space Identification with $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$</h2>
+<p><strong>Proposition.</strong> As a complex vector space, the carrier is identified with $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ by
+$$
+e_t\longmapsto 1\otimes 1,\qquad
+\vec e_k\longmapsto 1\otimes\vec e_k\quad(k\in\{x,y,z\}),
+$$
+and complex-linear extension. Equivalently, the underlying real space is isomorphic to the real tensor product of the complex field and the real quaternion space.</p>
+<p><em>Proof.</em> The real quaternion algebra $\mathbb{H}$ has real basis $1,\vec e_x,\vec e_y,\vec e_z$, so $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ has complex basis $1\otimes 1$, $1\otimes\vec e_x$, $1\otimes\vec e_y$, $1\otimes\vec e_z$. Sending these four basis vectors to the four basis vectors of the carrier is a complex-linear bijection.</p>
+<p><strong>The qualification.</strong> This is an identification <strong>of vector spaces</strong>. The tensor product $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ also carries an algebra structure, but that structure is not used in this article: the carrier has no product until <em>The Plain Bilinear Product</em>.</p>
+<h2 id="the-labels-and-the-two-free-choices">The Labels and the Two Free Choices</h2>
+<p><strong>The labels are labels.</strong> No basis vector is the scalar imaginary: $i$ is the only scalar imaginary of the carrier. In particular $\vec e_z$ is a direction and not a root of $-1$ chosen as the coefficient imaginary.</p>
+<p><strong>The cyclic order.</strong> The three vector directions carry the cyclic order $x\to y\to z\to x$ or its reverse. The cyclic order is an orientation bit of the vector subspace; it enters the multiplication tables once a product is introduced.</p>
+<p><strong>The sign of $i$.</strong> The data contain the choice $i$ or $-i$; the two choices are exchanged by coefficient conjugation, treated in <em>The Four Conjugations of the Biquaternion Carrier</em>.</p>
+<h2 id="what-the-carrier-does-not-contain">What the Carrier Does Not Contain</h2>
+<p><strong>No product and no table.</strong> No two basis vectors are multiplied in this article, and no sixteen-entry table is printed.</p>
+<p><strong>No distinguished vector root of $-1$.</strong> The vector units have no square yet; their squares are assigned by the product.</p>
+<p><strong>No algebraic centre.</strong> The scalar line $\mathbb{C}e_t$ is the scalar line of the coordinate split. The word <em>centre</em> as an algebra notion belongs to the later article that introduces the product.</p>
+<p><strong>No conjugation as an algebra operation.</strong> The maps of the carrier are defined in <em>The Four Conjugations of the Biquaternion Carrier</em>; they act on the carrier before any product is used.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The biquaternion carrier is $\mathbb{C}^{4}$ with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, complex dimension $4$ and real dimension $8$.</li>
+<li>A generic element is $\tilde Q=\sum_\mu Q_\mu e_\mu$ with $Q_\mu=q_\mu+iq'_\mu$; it splits as $\tilde Q=Q_t e_t+\vec Q$.</li>
+<li>The element is read in complex, real and quaternionic coordinates; the quaternionic reading is the pair of real quaternions $\tilde Q=\tilde q+i\tilde q'$.</li>
+<li>As a complex vector space the carrier is identified with $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$; the identification is of vector spaces only.</li>
+<li>No product, multiplication table, distinguished vector square root of $-1$, or algebraic centre is assumed.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{C}^{4}$</td>
+<td>the biquaternion carrier</td>
+</tr>
+<tr>
+<td>$e_t,\vec e_x,\vec e_y,\vec e_z$</td>
+<td>the biquaternion basis; $e_\mu$ is shorthand in compact sums</td>
+</tr>
+<tr>
+<td>$\tilde Q=Q_t e_t+\vec Q$</td>
+<td>the generic element, its scalar part and vector part</td>
+</tr>
+<tr>
+<td>$Q_\mu=q_\mu+iq'_\mu$</td>
+<td>a complex coefficient and its two real parts</td>
+</tr>
+<tr>
+<td>$\tilde q,\tilde q'$</td>
+<td>the two real quaternions of $\tilde Q=\tilde q+i\tilde q'$</td>
+</tr>
+<tr>
+<td>$i$</td>
+<td>the scalar imaginary, $i^{2}=-1$, central and scalar</td>
+</tr>
+<tr>
+<td>scalar line, vector subspace</td>
+<td>$\mathbb{C}e_t$ and $\mathbb{C}\vec e_x\oplus\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>, for the fuller C4 treatment.</li>
+<li><a href="the-complex-structure-j-of-the-biquaternion-carrier.html">The Complex Structure $J$ of the Biquaternion Carrier</a>, for $J$ and the real reading.</li>
+<li><a href="the-coordinate-systems-of-a-biquaternion-element.html">The Coordinate Systems of a Biquaternion Element</a>, for the three coordinate systems.</li>
+<li><a href="the-complex-four-dimensional-space-results-used-in-the-biquaternion-algebra.html">The Complex Four-Dimensional Space: Results Used in the Biquaternion Algebra</a>, for the summary of the category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

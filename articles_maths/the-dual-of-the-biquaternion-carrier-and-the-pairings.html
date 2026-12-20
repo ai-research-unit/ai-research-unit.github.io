@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dual of the Biquaternion Carrier and the Pairings — Biquaternion Universe</title>
+  <meta name="description" content="This article fixes the dual of the biquaternion carrier, its dual basis, the natural pairing, and the two identifications of the carrier with its dual…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dual-of-the-biquaternion-carrier-and-the-pairings"><strong>The Dual of the Biquaternion Carrier and the Pairings</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article fixes the dual of the biquaternion carrier, its dual basis, the natural pairing, and the two identifications of the carrier with its dual given by the standard bilinear form and the standard Hermitian form. The first identification is complex-linear; the second is complex-antilinear and lands in the conjugate dual. Transpose, adjoint and the conjugate dual are kept distinct.</p>
+<p>The carrier is <em>The Complex Four-Dimensional Space of the Biquaternion Carrier</em>; the forms are <em>The Standard Hermitian and Bilinear Forms on the Biquaternion Carrier</em>. The fuller C4 treatment is <em>The Dual of $\mathbb{C}^{4}$ and the Sesquilinear Pairing</em>. In compact sums $e_\mu$ denotes $e_t$ at $\mu=t$ and $\vec e_k$ at $\mu=k\in\{x,y,z\}$.</p>
+<p><strong>No product is used in this article.</strong></p>
+<h2 id="the-dual-and-the-natural-pairing">The Dual and the Natural Pairing</h2>
+<p><strong>Definition.</strong> The <strong>dual</strong> of the carrier is the complex vector space
+$$
+(\mathbb{C}^{4})^{*}=\operatorname{Hom}_{\mathbb{C}}(\mathbb{C}^{4},\mathbb{C})
+$$
+of complex-linear functionals $\lambda:\mathbb{C}^{4}\to\mathbb{C}$, of complex dimension $4$.</p>
+<p><strong>The dual basis.</strong> Let $e^\mu$ be the linear functional determined by
+$$
+e^\mu(e_\nu)=\delta^\mu{}_\nu,
+\qquad \mu,\nu\in\{t,x,y,z\}.
+$$
+The four functionals $e^t,e^x,e^y,e^z$ form a basis of $(\mathbb{C}^{4})^{*}$.</p>
+<p><strong>The natural pairing.</strong> The <strong>natural pairing</strong> is
+$$
+\langle\lambda,\tilde Q\rangle=\lambda(\tilde Q),
+\qquad
+\lambda=\sum_\mu \lambda_\mu e^\mu,\quad \tilde Q=\sum_\nu Q_\nu e_\nu,
+$$
+so $\langle\lambda,\tilde Q\rangle=\sum_\mu \lambda_\mu Q_\mu$. It is $\mathbb{C}$-bilinear and nondegenerate; it pairs the carrier with the dual but does not identify them.</p>
+<p><strong>The dual basis of the real reading.</strong> On the realification, the real dual basis is $e^\mu, (ie)^\mu$ in the paired real coordinates; the real natural pairing is the real part of the complex one.</p>
+<h2 id="the-two-identifications-with-the-dual">The Two Identifications with the Dual</h2>
+<p><strong>The bilinear identification (complex-linear).</strong> The standard bilinear form $B_{\mathrm{std}}$ gives the map
+$$
+\flat_B:\mathbb{C}^{4}\longrightarrow(\mathbb{C}^{4})^{*},
+\qquad
+\tilde Q\longmapsto B_{\mathrm{std}}(\tilde Q,\cdot).
+$$
+It is <strong>$\mathbb{C}$-linear</strong>, because $B_{\mathrm{std}}$ is complex-linear in each slot, and bijective because $B_{\mathrm{std}}$ is nondegenerate. Its matrix in the basis $e_\mu$ and dual basis $e^\mu$ is $I_4$. Its inverse sends a functional $\lambda=\sum_\mu\lambda_\mu e^\mu$ to the vector $\tilde Q$ with $Q_\mu=\lambda_\mu$.</p>
+<p><strong>The Hermitian identification (complex-antilinear).</strong> The standard Hermitian form $H$ gives the map
+$$
+\flat_H:\mathbb{C}^{4}\longrightarrow(\mathbb{C}^{4})^{*},
+\qquad
+\tilde Q\longmapsto H(\cdot,\tilde Q).
+$$
+It is <strong>$\mathbb{C}$-antilinear</strong>: $H(\cdot,\lambda\tilde Q)=\bar\lambda H(\cdot,\tilde Q)$. It is bijective and is an identification of the carrier with the dual only after the conjugate dual is admitted.</p>
+<p><strong>The conjugate dual.</strong> The conjugate vector space $\overline{\mathbb{C}^{4}}$ has the same abelian group and scalar multiplication $\lambda\cdot\tilde Q=\bar\lambda\tilde Q$. A complex-antilinear map $\mathbb{C}^{4}\to(\mathbb{C}^{4})^{*}$ is the same thing as a complex-linear map $\overline{\mathbb{C}^{4}}\to(\mathbb{C}^{4})^{*}$. Thus
+$$
+H:\mathbb{C}^{4}\cong_{\mathbb{R}}\overline{\mathbb{C}^{4}}\longrightarrow(\mathbb{C}^{4})^{*}
+$$
+is the complex-linear identification from the conjugate carrier to the dual.</p>
+<p><strong>Do not confuse the two.</strong> $B_{\mathrm{std}}$ gives a linear isomorphism $\mathbb{C}^{4}\to(\mathbb{C}^{4})^{*}$; $H$ gives an antilinear identification of $\mathbb{C}^{4}$ with the dual (equivalently a linear identification of the conjugate carrier with the dual). They are different maps and agree only on the real span where the coefficients are real.</p>
+<h2 id="transpose-adjoint-and-the-conjugate-dual">Transpose, Adjoint and the Conjugate Dual</h2>
+<p><strong>Transpose.</strong> For a complex-linear operator $A:\mathbb{C}^{4}\to\mathbb{C}^{4}$, its <strong>transpose</strong> $A^{\mathsf T}$ is the operator on the dual defined by
+$$
+(A^{\mathsf T}\lambda)(\tilde Q)=\lambda(A\tilde Q).
+$$
+In the dual basis, the matrix of $A^{\mathsf T}$ is the transpose of the matrix of $A$.</p>
+<p><strong>Adjoint.</strong> Once $H$ is fixed, the <strong>Hermitian adjoint</strong> $A^{\dagger}$ of $A$ is the unique operator with
+$$
+H(A\tilde Q,\tilde R)=H(\tilde Q,A^{\dagger}\tilde R).
+$$
+In the coefficient basis, $A^{\dagger}$ has matrix $\overline{A^{\mathsf T}}$. The adjoint depends on $H$; the transpose does not.</p>
+<p><strong>Conjugate dual.</strong> The conjugate dual $\overline{(\mathbb{C}^{4})^{*}}$ is the space of complex-antilinear functionals; it is where the Hermitian identification naturally lands if one keeps the carrier on the left. The natural pairing extends to the conjugate dual by $\langle\bar\lambda,\tilde Q\rangle=\overline{\lambda(\tilde Q)}$.</p>
+<p><strong>Matrices of sesquilinear forms.</strong> A sesquilinear form $S$ is determined by its Gram matrix $G_{\mu\nu}=S(e_\mu,e_\nu)$; the form is $S(\tilde Q,\tilde R)=Q^{\mathsf T}G\bar R$ (with the convention that the first slot is linear and the second conjugate-linear). The Hermitian forms correspond to Hermitian matrices $G=G^{\dagger}$, a real subspace of real dimension $16$; the complex-bilinear forms correspond to arbitrary complex matrices, of complex dimension $16$. The general theory is <em>The Sesquilinear Forms on $\mathbb{C}^{4}$</em>.</p>
+<h2 id="the-dual-basis-and-the-coordinate-functionals">The Dual Basis and the Coordinate Functionals</h2>
+<p>The coordinate functionals $e^\mu$ are the components of the natural pairing:
+$$
+Q_\mu=\langle e^\mu,\tilde Q\rangle .
+$$
+The standard bilinear form expresses the same coordinate as
+$$
+B_{\mathrm{std}}(e_\mu,\tilde Q)=Q_\mu,
+$$
+and the Hermitian form expresses the conjugate coordinate as
+$$
+H(\tilde Q,e_\mu)=Q_\mu,\qquad H(e_\mu,\tilde Q)=\overline{Q_\mu}.
+$$
+These three formulas are the reason the dual, the bilinear form and the Hermitian form appear together in the operator articles; they are not three different pairings but the natural pairing read through two identifications.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The dual $(\mathbb{C}^{4})^{*}$ has basis $e^t,e^x,e^y,e^z$ dual to $e_t,\vec e_x,\vec e_y,\vec e_z$, and the natural pairing $\langle\lambda,\tilde Q\rangle=\lambda(\tilde Q)$.</li>
+<li>$B_{\mathrm{std}}$ gives a $\mathbb{C}$-linear isomorphism $\mathbb{C}^{4}\to(\mathbb{C}^{4})^{*}$; $H$ gives a $\mathbb{C}$-antilinear identification with the dual, equivalently a linear identification of the conjugate carrier with the dual.</li>
+<li>Transpose is defined by the natural pairing and is independent of $H$; the Hermitian adjoint is defined by $H$ and depends on it.</li>
+<li>The conjugate dual carries the antilinear functionals and is the natural target of the Hermitian identification.</li>
+<li>No product is used.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(\mathbb{C}^{4})^{*}$</td>
+<td>the complex dual of the carrier</td>
+</tr>
+<tr>
+<td>$e^\mu$</td>
+<td>the dual basis, $e^\mu(e_\nu)=\delta^\mu{}_\nu$</td>
+</tr>
+<tr>
+<td>$\langle\lambda,\tilde Q\rangle$</td>
+<td>the natural pairing</td>
+</tr>
+<tr>
+<td>$\flat_B$</td>
+<td>the $\mathbb{C}$-linear identification from $B_{\mathrm{std}}$</td>
+</tr>
+<tr>
+<td>$\flat_H$</td>
+<td>the $\mathbb{C}$-antilinear identification from $H$</td>
+</tr>
+<tr>
+<td>$\overline{\mathbb{C}^{4}}$</td>
+<td>the conjugate carrier</td>
+</tr>
+<tr>
+<td>$A^{\mathsf T},A^{\dagger}$</td>
+<td>transpose and Hermitian adjoint</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conventions follow <em>Algebra and Element Conventions</em> and <em>Product and Form Conventions</em>.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-four-dimensional-space-of-the-biquaternion-carrier.html">The Complex Four-Dimensional Space of the Biquaternion Carrier</a>, for the carrier and coordinates.</li>
+<li><a href="the-standard-hermitian-and-bilinear-forms-on-the-biquaternion-carrier.html">The Standard Hermitian and Bilinear Forms on the Biquaternion Carrier</a>, for $H$ and $B_{\mathrm{std}}$.</li>
+<li><a href="the-dual-of-c4-and-the-sesquilinear-pairing.html">The Dual of $\mathbb{C}^{4}$ and the Sesquilinear Pairing</a>, for the C4 treatment.</li>
+<li><a href="the-sesquilinear-forms-on-c4.html">The Sesquilinear Forms on $\mathbb{C}^{4}$</a>, for the general sesquilinear forms.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
