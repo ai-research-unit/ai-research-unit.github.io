@@ -82,24 +82,24 @@ A=(a_{i_1i_2i_3}),\qquad 1\le i_1\le n_1,\quad 1\le i_2\le n_2,\quad 1\le i_3\le
 $$</p>
 <p>with entries $a_{i_1i_2i_3}\in\mathbb{B}_{\mathrm{red}}$. The set of these arrays is written ${\mathbb{B}_{\mathrm{red}}}^{n_1\times n_2\times n_3}$. The <strong>order</strong> is three and is carried by the type; the three <strong>modes</strong> have lengths $n_1,n_2,n_3$. The <strong>horizontal</strong>, <strong>lateral</strong> and <strong>frontal</strong> slices are</p>
 <p>$$
-A(i,:,:),\qquad A(:,j,:),\qquad A(:,:,k),
+A(i,:,:),\qquad A(:,i\vec u_{\mathrm r},:),\qquad A(:,:,k),
 $$</p>
 <p>and the frontal slice $A(:,:,k)$ is written $A^{(k)}$. A frontal slice is an $n_1\times n_2$ matrix over $\mathbb{B}_{\mathrm{red}}$; the tensor is the stack of its $n_3$ frontal slices.</p>
-<p>Each entry has a real four-coordinate form and two complex forms. With the basis $1,i,j,ij$ of <em>Reduced Biquaternion Space</em>,</p>
+<p>Each entry has a real four-coordinate form and two complex forms. With the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ of <em>Reduced Biquaternion Space</em>,</p>
 <p>$$
-a_{i_1i_2i_3}=a_{0,i_1i_2i_3}+a_{1,i_1i_2i_3}i+a_{2,i_1i_2i_3}j+a_{3,i_1i_2i_3}ij,
+a_{i_1i_2i_3}=a_{0,i_1i_2i_3}+a_{1,i_1i_2i_3}i+a_{2,i_1i_2i_3}i\vec u_{\mathrm r}+a_{3,i_1i_2i_3}(-\vec u_{\mathrm r}),
 $$</p>
 <p>with real coefficients. Collecting the coefficients gives four real tensors $A_0,A_1,A_2,A_3$ of the same shape,</p>
 <p>$$
-A=A_0+A_1i+A_2j+A_3ij.
+A=A_0+A_1i+A_2i\vec u_{\mathrm r}+A_3(-\vec u_{\mathrm r}).
 $$</p>
 <p>The split into a complex part and a hyperbolic part is</p>
 <p>$$
-A=A_{1,i}+jA_{j,k},\qquad A_{1,i}=A_0+A_1i,\qquad A_{j,k}=A_2+A_3i,
+A=A_{1,i}+i\vec u_{\mathrm r}A_{j,k},\qquad A_{1,i}=A_0+A_1i,\qquad A_{j,k}=A_2+A_3i,
 $$</p>
-<p>where $A_{1,i}$ and $A_{j,k}$ are complex tensors. The subscripts $1,i$ and $j,k$ name the units that build the two complex tensors; they are the notation of the source and are kept here. The idempotent form is</p>
+<p>where $A_{1,i}$ and $A_{j,k}$ are complex tensors. The subscripts $1,i$ and $i\vec u_{\mathrm r},k$ name the units that build the two complex tensors; they are the notation of the source and are kept here. The idempotent form is</p>
 <p>$$
-A=A_{(1)}\Pi_++A_{(2)}\Pi_-,\qquad \Pi_\pm=\tfrac12(1\pm j),
+A=A_{(1)}\Pi_++A_{(2)}\Pi_-,\qquad \Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r}),
 $$</p>
 <p>with</p>
 <p>$$
@@ -130,7 +130,7 @@ $$</p>
 (A+B)_{i_1i_2i_3}=a_{i_1i_2i_3}+b_{i_1i_2i_3},\qquad (cA)_{i_1i_2i_3}=c\,a_{i_1i_2i_3},
 $$</p>
 <p>for $c\in\mathbb{B}_{\mathrm{red}}$. With these operations ${\mathbb{B}_{\mathrm{red}}}^{n_1\times n_2\times n_3}$ is a <strong>free left module of rank $n_1n_2n_3$</strong> over $\mathbb{B}_{\mathrm{red}}$, and also a free right module of the same rank because the algebra is commutative. Its real dimension is $4n_1n_2n_3$; its complex dimension is $2n_1n_2n_3$.</p>
-<p>A real basis is given by the arrays $E_{i_1i_2i_3}$, $iE_{i_1i_2i_3}$, $jE_{i_1i_2i_3}$, $ijE_{i_1i_2i_3}$, where $E_{i_1i_2i_3}$ has entry $1$ at $(i_1,i_2,i_3)$ and $0$ elsewhere. A complex basis is given by $E_{i_1i_2i_3}$ and $jE_{i_1i_2i_3}$, because $\mathbb{B}_{\mathrm{red}}$ is two-dimensional over $\mathbb{C}$ with basis $1,j$. The module is finite-dimensional over $\mathbb{R}$ and over $\mathbb{C}$, hence complete in the Frobenius norm below.</p>
+<p>A real basis is given by the arrays $E_{i_1i_2i_3}$, $iE_{i_1i_2i_3}$, $i\vec u_{\mathrm r}E_{i_1i_2i_3}$, $-\vec u_{\mathrm r}E_{i_1i_2i_3}$, where $E_{i_1i_2i_3}$ has entry $1$ at $(i_1,i_2,i_3)$ and $0$ elsewhere. A complex basis is given by $E_{i_1i_2i_3}$ and $i\vec u_{\mathrm r}E_{i_1i_2i_3}$, because $\mathbb{B}_{\mathrm{red}}$ is two-dimensional over $\mathbb{C}$ with basis $1,\vec u_{\mathrm r}$. The module is finite-dimensional over $\mathbb{R}$ and over $\mathbb{C}$, hence complete in the Frobenius norm below.</p>
 <p><strong>Remark (the matrix case).</strong> For $n_3=1$ the tensor is an $n_1\times n_2$ matrix over $\mathbb{B}_{\mathrm{red}}$, and the frontal slice is the matrix itself. For $n_3\ge2$ the tensor is not a matrix: the $n_3$ frontal slices are matrices, and the product later couples them by a circular convolution. <strong>The third mode is a mode of its own</strong>, not a bookkeeping index for a family of matrices.</p>
 <h2 id="the-transpose-and-the-conjugate-transpose">The Transpose and the Conjugate Transpose</h2>
 <p>The <strong>frontal transpose</strong> $A^{\mathsf T}$ is defined slicewise by</p>
@@ -218,7 +218,7 @@ $$</p>
 </tr>
 <tr>
 <td>$A_0,A_1,A_2,A_3$</td>
-<td>The four real coefficient tensors, $A=A_0+A_1i+A_2j+A_3ij$</td>
+<td>The four real coefficient tensors, $A=A_0+A_1i+A_2i\vec u_{\mathrm r}+A_3(-\vec u_{\mathrm r})$</td>
 </tr>
 <tr>
 <td>$A_{1,i},A_{j,k}$</td>
@@ -230,7 +230,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\Pi_+,\Pi_-$</td>
-<td>The idempotents $\tfrac12(1\pm j)$</td>
+<td>The idempotents $\tfrac12(1\pm i\vec u_{\mathrm r})$</td>
 </tr>
 <tr>
 <td>$A^{\mathsf T}$</td>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Double Cover $S^{1}\to\mathbb{RP}^{1}$ — Biquaternion Universe</title>
+  <meta name="description" content="The circle is the twofold cover of the real projective line, the space of lines of. This article treats the covering map, its deck group, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-double-cover-math0"><strong>The Double Cover $S^{1}\to\mathbb{RP}^{1}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The circle $S^{1}\subset\mathbb{R}^{2}$ is the twofold cover of the real projective line $\mathbb{RP}^{1}$, the space of lines of $\mathbb{R}^{2}$. This article treats the covering map, its deck group, the identification $\mathbb{RP}^{1}\cong S^{1}$ and the degree-two map, the relation to the tautological line bundle and the reading of the bundle as the one-dimensional Hopf-type bundle with fibre $S^{0}$. It is not a Hopf fibration: the Hopf fibrations have fibre $S^{1}$, $S^{3}$ or $S^{7}$. The space is <em>The n-Dimensional Real Vector Space</em> at $n=2$; the topology is <em>The Topology of $\mathbb{R}^{n}$</em>; the spheres are <em>The Unit Sphere $S^{2}$</em> and <em>The Unit Sphere $S^{3}$ and the Hopf Fibration $S^{3}\to S^{2}$</em>.</p>
+<h2 id="the-covering-map">The Covering Map</h2>
+<p><strong>Definition.</strong> Let $p:S^{1}\to\mathbb{RP}^{1}$ send $z\in S^{1}$ to the line $\mathbb{R}z=\{tz:t\in\mathbb{R}\}$, equivalently to the pair $\{z,-z\}$. This is the quotient map for the antipodal action of $\mathbb{Z}/2$ on $S^{1}$.</p>
+<p><strong>Proposition (a twofold covering).</strong> $p$ is a <strong>covering map</strong> of degree $2$: every point of $\mathbb{RP}^{1}$ has a neighbourhood $U$ with $p^{-1}(U)$ the disjoint union of two open sets each mapped homeomorphically onto $U$.</p>
+<p><em>Proof.</em> The map is continuous, surjective and $p(z)=p(z')$ if and only if $z'=\pm z$. Take a line $\ell$ and an open arc $U$ in the circle of directions of angular width $&lt;\pi$; its inverse image is two disjoint arcs, each mapped homeomorphically. The fibre over each point is the two-point set $S^{0}=\{\pm1\}$.</p>
+<p><strong>The deck group.</strong> The deck transformations are the two maps $z\mapsto z$ and $z\mapsto -z$; the deck group is $\mathbb{Z}/2$, acting antipodally.</p>
+<p><strong>The fundamental group.</strong> $\mathbb{RP}^{1}\cong S^{1}$ has $\pi_1(\mathbb{RP}^{1})=\mathbb{Z}$, and the induced map $p_*:\pi_1(S^{1})=\mathbb{Z}\to\pi_1(\mathbb{RP}^{1})=\mathbb{Z}$ is multiplication by $2$: the connected twofold covers of the circle are classified by the subgroups $2\mathbb{Z}$. The cover $S^{1}\to\mathbb{RP}^{1}$ is the cover associated with $2\mathbb{Z}$, and the circle is not its own universal cover through this map since it is not simply connected.</p>
+<p><strong>The tautological bundle.</strong> Let $\gamma^{1}$ be the tautological line bundle over $\mathbb{RP}^{1}$, of fibre the line $\ell\subset\mathbb{R}^{2}$ over the point $\ell$. Its total space is the open <strong>Möbius band</strong>; its unit sphere bundle has fibre $S^{0}=\{\pm u\}$ over each unit vector $u$ in the line, and its total space is the circle $S^{1}$: the boundary of the closed Möbius band. The map $S^{1}\to\mathbb{RP}^{1}$ sending a unit vector to its line is exactly this sphere bundle, so the double cover is the unit sphere bundle of the tautological line, whose total space is the boundary of the Möbius band.</p>
+<h2 id="the-identification-math50">The Identification $\mathbb{RP}^{1}\cong S^{1}$</h2>
+<p><strong>The map by angle doubling.</strong> Write $z=\cos\theta+i\sin\theta\in S^{1}=\{e^{i\theta}\}$; the line is determined by $\theta$ modulo $\pi$. The map
+$$
+q:S^{1}\to S^{1},\qquad e^{i\theta}\mapsto e^{2i\theta},
+$$
+identifies $\mathbb{RP}^{1}$ with $S^{1}$: $q$ is a continuous surjection with $q(z)=q(z')$ if and only if $z'=\pm z$, so it induces a homeomorphism $\mathbb{RP}^{1}\to S^{1}$. In this identification the covering $p$ is the degree-two map $z\mapsto z^{2}$.</p>
+<p><strong>The consequences.</strong> $\mathbb{RP}^{1}$ is a compact connected one-dimensional manifold without boundary, homeomorphic to $S^{1}$; its fundamental group is $\mathbb{Z}$ (with $\pi_1(S^{1})\to\pi_1(\mathbb{RP}^{1})$ the multiplication by $2$ under the identification). The two identification maps $z\mapsto z^{2}$ and $z\mapsto z^{-2}$ differ by the orientation of $\mathbb{RP}^{1}$.</p>
+<p><strong>The general projective space.</strong> The same construction in dimension $n$ gives the twofold cover $S^{n}\to\mathbb{RP}^{n}$ with deck group $\mathbb{Z}/2$ and fibre $S^{0}$; it is the <strong>antipodal cover</strong>, and $S^{n}$ is the universal cover of $\mathbb{RP}^{n}$ for $n\ge2$ (<em>The Compactifications of $\mathbb{R}^{n}$</em>). For $n=1$ the circle is not simply connected and the cover is not a universal cover; the universal cover of $\mathbb{RP}^{1}\cong S^{1}$ is the line $\mathbb{R}$.</p>
+<h2 id="why-it-is-not-a-hopf-fibration">Why It Is Not a Hopf Fibration</h2>
+<p><strong>The Hopf fibrations.</strong> The Hopf fibrations are the bundles (fibre, total, base)
+$$
+S^{1}\to S^{3}\to S^{2},\qquad S^{3}\to S^{7}\to S^{4},\qquad S^{7}\to S^{15}\to S^{8},
+$$
+together with the complex family $S^{1}\to S^{2n+1}\to\mathbb{CP}^{n}$; in each case the fibre is a connected sphere and the structure group is a compact Lie group ($S^{1}$, $S^{3}$, …). The degenerate member of the family of the division algebras with fibre $S^{0}$ is the map $S^{1}\to S^{1}$, $z\mapsto z^{2}$, which is the double cover of the circle.</p>
+<p><strong>The difference.</strong> The cover $S^{1}\to\mathbb{RP}^{1}$ has fibre $S^{0}=\{\pm1\}$ and deck group $\mathbb{Z}/2$, discrete; it is a covering, not a fibration by a Lie group. It is a Hopf bundle only in the degenerate sense of the fibre $S^{0}$. The Hopf fibration with base $S^{2}$ and fibre $S^{1}$ is <em>The Unit Sphere $S^{3}$ and the Hopf Fibration $S^{3}\to S^{2}$</em>.</p>
+<h2 id="the-low-dimensional-geometry">The Low-Dimensional Geometry</h2>
+<p><strong>In coordinates.</strong> $S^{1}=\{(x,y):x^{2}+y^{2}=1\}$, $\mathbb{RP}^{1}=\{\text{lines through }0\in\mathbb{R}^{2}\}=\{(u,v)\neq(0,0)\}/{\sim}$ with $(u,v)\sim(\lambda u,\lambda v)$ for $\lambda\neq0$; the map $(x,y)\mapsto[x:y]$ has fibre $\{\pm(x,y)\}$ on the circle.</p>
+<p><strong>The circle group.</strong> $S^{1}=\mathrm{SO}(2)$: the rotations of <em>The Euclidean Plane</em>; the quotient $\mathbb{RP}^{1}=S^{1}/\{\pm1\}$ is the space of unoriented directions; $\mathrm{O}(2)/\mathrm{SO}(2)=\mathbb{Z}/2$ records the two orientations of the plane (<em>The Classical Groups of $\mathbb{R}^{2}$</em>).</p>
+<p><strong>The link with the complex structures.</strong> The two points $J_0$ and $-J_0$ of the space of complex structures on $\mathbb{R}^{2}$ are the two orientations of the plane; the antipodal pair on $S^{1}$ is the same choice (<em>The Complex Structures on $\mathbb{R}^{2}$</em>).</p>
+<p><strong>Summary.</strong> $S^{1}\to\mathbb{RP}^{1}$, $z\mapsto\{z,-z\}$, is the twofold covering with deck group $\mathbb{Z}/2$ and fibre $S^{0}$; $\mathbb{RP}^{1}\cong S^{1}$ via angle doubling, so the map is $z\mapsto z^{2}$; it is the unit sphere bundle of the tautological line over $\mathbb{RP}^{1}$ (the boundary of the Möbius band) and it is not a Hopf fibration.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

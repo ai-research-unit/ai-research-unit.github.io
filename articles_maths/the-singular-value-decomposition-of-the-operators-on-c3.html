@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Singular Value Decomposition of the Operators on $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the singular value decomposition of a complex-linear operator on: the representation with orthonormal families, the singular values…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-singular-value-decomposition-of-the-operators-on-math0"><strong>The Singular Value Decomposition of the Operators on $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the singular value decomposition of a complex-linear operator on $\mathbb{C}^{3}$: the representation $A=\sum_i\sigma_i u_iv_i^{\dagger}$ with orthonormal families, the singular values, the unitary orbits, the modulus $\lvert A\rvert=\sqrt{A^{\dagger}A}$, and the polar decomposition.</p>
+<p>The space and the basis are <em>The Complex Three-Dimensional Space</em>; the adjoint and the spectral theorem are <em>The Adjoint and the Spectral Theorem on $\mathbb{C}^{3}$</em>; the operators are <em>The Endomorphisms of $\mathbb{C}^{3}$</em>. The general theory is <em>The Singular Value Decomposition</em> and <em>The Polar Decomposition</em>.</p>
+<p><strong>The singular value decomposition is the spectral theorem applied to $A^{\dagger}A$.</strong> The eigenvalues of the positive semidefinite Hermitian operator $A^{\dagger}A$ are the squares of the singular values; choosing an orthonormal eigenbasis in the domain and the normalised images in the target gives the two orthonormal families. Every complex matrix of size $3\times3$ has a decomposition with at most three nonzero singular values, indexed by the rank.</p>
+<h2 id="the-singular-values">The Singular Values</h2>
+<p><strong>The singular values of $A$ are the nonnegative square roots of the eigenvalues of $A^{\dagger}A$; they are real, nonnegative, and their squares sum to the trace of $A^{\dagger}A$.</strong></p>
+<p><strong>Definition.</strong> Let $A:V\to V$ be complex-linear. The operator $A^{\dagger}A$ is Hermitian and positive semidefinite:
+$$
+(A^{\dagger}A)^{\dagger}=A^{\dagger}A,\qquad H(A^{\dagger}AQ,Q)=H(AQ,AQ)=\lVert AQ\rVert^2\ge0.
+$$
+Its eigenvalues are real and nonnegative; the <strong>singular values</strong> of $A$ are
+$$
+\sigma_1\ge\sigma_2\ge\cdots\ge\sigma_3\ge0,\qquad \sigma_i^2=\lambda_i(A^{\dagger}A).
+$$</p>
+<p><strong>Proposition (the singular values and the rank).</strong> The number of nonzero singular values equals $\operatorname{rank}A$; the singular values of $A$ and of $A^{\dagger}$ coincide; $\lvert\det A\rvert=\sigma_1\sigma_2\sigma_3$ and $\lVert A\rVert^2=\operatorname{tr}(A^{\dagger}A)=\sum_i\sigma_i^2$.</p>
+<p><em>Proof.</em> The kernel of $A^{\dagger}A$ equals the kernel of $A$, since $A^{\dagger}AQ=0$ gives $\lVert AQ\rVert^2=0$; hence the rank of $A$ is the number of positive eigenvalues of $A^{\dagger}A$. The nonzero eigenvalues of $A^{\dagger}A$ and $AA^{\dagger}$ coincide, giving the singular values of $A^{\dagger}$. The determinant identity follows from the product of the eigenvalues of $A^{\dagger}A$, and the trace identity is the sum of its eigenvalues.</p>
+<p><strong>Proposition (the max-min characterisation).</strong> For $k=1,2,3$,
+$$
+\sigma_k=\max_{\substack{W\subset V\\ \dim W=k}}\ \min_{\substack{Q\in W\\ \lVert Q\rVert=1}}\lVert AQ\rVert.
+$$</p>
+<p><em>Proof.</em> Diagonalise $A^{\dagger}A=UDU^{\dagger}$ with real eigenvalues $\lambda_1\ge\lambda_2\ge\lambda_3$. On the span of the first $k$ eigenvectors the minimum of $\lVert AQ\rVert^2$ is $\lambda_k$, so the maximum is at least $\sigma_k^2$; every $k$-dimensional subspace meets the span of the last $3-k+1$ eigenvectors, on which $\lVert AQ\rVert^2\le\lambda_k$, giving the reverse inequality.</p>
+<h2 id="the-singular-value-decomposition">The Singular Value Decomposition</h2>
+<p><strong>Every operator on $\mathbb{C}^{3}$ is a sum of at most three rank-one operators $\sigma_i u_iv_i^{\dagger}$ with orthonormal $u_i$ and orthonormal $v_i$.</strong></p>
+<p><strong>Theorem (the singular value decomposition).</strong> Let $A$ be a complex-linear operator on $\mathbb{C}^{3}$ with singular values $\sigma_1\ge\sigma_2\ge\sigma_3\ge0$. There exist orthonormal bases $(v_1,v_2,v_3)$ and $(u_1,u_2,u_3)$ of $\mathbb{C}^{3}$ such that
+$$
+A=\sum_{i=1}^{3}\sigma_i u_iv_i^{\dagger},
+\qquad\text{equivalently}\qquad
+AQ=\sum_{i=1}^{3}\sigma_iH(v_i,Q)u_i,
+$$
+and in these bases the matrix of $A$ is the diagonal matrix $\operatorname{diag}(\sigma_1,\sigma_2,\sigma_3)$.</p>
+<p><em>Proof.</em> By the spectral theorem, $A^{\dagger}A$ has an orthonormal eigenbasis $v_1,v_2,v_3$ with $A^{\dagger}Av_i=\sigma_i^2v_i$. For each $i$ with $\sigma_i&gt;0$ put $u_i=\sigma_i^{-1}Av_i$; then $H(u_i,u_j)=(\sigma_i\sigma_j)^{-1}H(Av_i,Av_j)=\delta_{ij}$, so the $u_i$ are orthonormal. For $\sigma_i=0$, $Av_i=0$ and the vector $u_i$ is chosen to complete the orthonormal basis arbitrarily. Then $Av_i=\sigma_iu_i$, hence for every $Q=\sum_iH(v_i,Q)v_i$,
+$$
+AQ=\sum_iH(v_i,Q)Av_i=\sum_i\sigma_iH(v_i,Q)u_i,
+$$
+which is the stated decomposition.</p>
+<p><strong>Corollary (the compact form).</strong> If $\operatorname{rank}A=r$, then after discarding the zero terms,
+$$
+A=\sum_{i=1}^{r}\sigma_i u_iv_i^{\dagger}=U\Sigma V^{\dagger},
+$$
+where $U,V$ are unitary matrices and $\Sigma=\operatorname{diag}(\sigma_1,\dots,\sigma_r,0,\dots,0)$; the columns of $U$ and $V$ beyond the first $r$ are arbitrary orthonormal completions.</p>
+<p><em>Proof.</em> The first formula is the theorem with the zero terms removed; in matrix form the columns of $U$ are the $u_i$, the columns of $V$ are the $v_i$, and $\Sigma$ is diagonal because the coefficients are $\sigma_i$ on the diagonal.</p>
+<p><strong>Proposition (low rank approximation).</strong> For every $k&lt;r$, the truncated sum
+$$
+A_k=\sum_{i=1}^{k}\sigma_i u_iv_i^{\dagger}
+$$
+satisfies $\lVert A-A_k\rVert=\sigma_{k+1}$, and among all operators of rank at most $k$ the operator $A_k$ minimises the operator norm distance to $A$.</p>
+<p><em>Proof.</em> The difference $A-A_k=\sum_{i&gt;k}\sigma_i u_iv_i^{\dagger}$ has largest singular value $\sigma_{k+1}$, hence operator norm $\sigma_{k+1}$. For any rank-$k$ operator $T$, the $k$-dimensional kernel of $T$ meets the span of $v_1,\dots,v_{k+1}$ in a nonzero vector $Q$; then $\lVert(A-T)Q\rVert=\lVert AQ\rVert\ge\sigma_{k+1}\lVert Q\rVert$.</p>
+<h2 id="the-unitary-orbits">The Unitary Orbits</h2>
+<p><strong>The singular values classify the orbits of the action of $\mathrm{U}(3)\times\mathrm{U}(3)$ on $\mathsf{M}_3(\mathbb{C})$ by $(U,V)\cdot A=UAV^{\dagger}$.</strong></p>
+<p><strong>Theorem (the orbits).</strong> Two complex-linear operators $A,B$ satisfy $B=UAV^{\dagger}$ with $U,V\in\mathrm{U}(3)$ if and only if they have the same singular values (equivalently, the same multiset of eigenvalues of $A^{\dagger}A$). Every operator is unitarily equivalent to the diagonal matrix $\operatorname{diag}(\sigma_1,\sigma_2,\sigma_3)$.</p>
+<p><em>Proof.</em> If $B=UAV^{\dagger}$, then $B^{\dagger}B=VA^{\dagger}AV^{\dagger}$, so $A^{\dagger}A$ and $B^{\dagger}B$ are unitarily conjugate and have the same eigenvalues. Conversely, if the singular values agree, the decompositions $A=U_A\Sigma V_A^{\dagger}$ and $B=U_B\Sigma V_B^{\dagger}$ give $B=(U_BU_A^{\dagger})A(V_BV_A^{\dagger})^{\dagger}$, a unitary equivalence.</p>
+<p><strong>Remark (the orbit of the zero operator).</strong> The zero operator has all singular values zero and is the unique operator of rank zero; the operators of maximal rank $3$ form an open dense subset of the algebra, where all three singular values are positive.</p>
+<h2 id="the-modulus-and-the-polar-decomposition">The Modulus and the Polar Decomposition</h2>
+<p><strong>The modulus $\lvert A\rvert=\sqrt{A^{\dagger}A}$ is positive semidefinite, and $A=W\lvert A\rvert$ with $W$ a partial isometry; this is the polar decomposition.</strong></p>
+<p><strong>Definition.</strong> The <strong>modulus</strong> of $A$ is the unique positive semidefinite Hermitian operator
+$$
+\lvert A\rvert=(A^{\dagger}A)^{1/2},
+$$
+defined through the spectral theorem by taking the nonnegative square roots of the eigenvalues of $A^{\dagger}A$.</p>
+<p><strong>Theorem (the polar decomposition).</strong> Every complex-linear $A$ is
+$$
+A=W\lvert A\rvert,
+$$
+where $W$ is the partial isometry sending $\lvert A\rvert Q\mapsto AQ$ on the range of $\lvert A\rvert$ and vanishing on its orthogonal complement; on the nondegenerate part $W$ extends to a unitary matrix $U$. When $A$ is invertible, $W=U$ is unitary and the decomposition $A=U\lvert A\rvert$ with $U$ unitary and $\lvert A\rvert$ positive definite is unique.</p>
+<p><em>Proof.</em> For $Q$, $\lVert AQ\rVert^2=H(A^{\dagger}AQ,Q)=\lVert\,\lvert A\rvert Q\rVert^2$, so the map $\lvert A\rvert Q\mapsto AQ$ is well defined and isometric on the range of $\lvert A\rvert$; extending by zero on the orthogonal complement gives the partial isometry $W$. It satisfies $A=W\lvert A\rvert$ and $W^{\dagger}W=P_{\operatorname{im}\lvert A\rvert}$. If $A$ is invertible, $\lvert A\rvert$ is invertible and $U=A\lvert A\rvert^{-1}$ satisfies $U^{\dagger}U=\lvert A\rvert^{-1}A^{\dagger}A\lvert A\rvert^{-1}=I$, so $U$ is unitary; uniqueness follows because $\lvert A\rvert$ is forced by $A^{\dagger}A=\lvert A\rvert^2$.</p>
+<p><strong>Remark (the two polar decompositions).</strong> The decomposition $A=W\lvert A\rvert$ reads the singular values on the right; the dual decomposition $A=\lvert A^{\dagger}\rvert W'$ reads them on the left. For invertible $A$, both are decompositions into a unitary and a positive definite factor, related by $U$ and the equality $\lvert A^{\dagger}\rvert=U\lvert A\rvert U^{\dagger}$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The singular values of $A$ are the square roots of the eigenvalues of $A^{\dagger}A$, real and nonnegative; the number of nonzero ones is the rank.</li>
+<li>$A=\sum_{i=1}^{r}\sigma_i u_iv_i^{\dagger}=U\Sigma V^{\dagger}$ with orthonormal families and unitary matrices; the truncated sum of the first $k$ terms has error $\sigma_{k+1}$ in operator norm and is the best rank-$k$ approximation.</li>
+<li>The unitary orbits of $\mathsf{M}_3(\mathbb{C})$ under $A\mapsto UAV^{\dagger}$ are classified by the singular values.</li>
+<li>$\lvert A\rvert=(A^{\dagger}A)^{1/2}$ is positive semidefinite and $A=W\lvert A\rvert$ is the polar decomposition; for invertible $A$, $A=U\lvert A\rvert$ with $U$ unitary and $\lvert A\rvert$ positive definite is unique.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\sigma_i$</td>
+<td>the singular values, square roots of eigenvalues of $A^{\dagger}A$</td>
+</tr>
+<tr>
+<td>$A=\sum_i\sigma_i u_iv_i^{\dagger}$</td>
+<td>the singular value decomposition</td>
+</tr>
+<tr>
+<td>$\lvert A\rvert=(A^{\dagger}A)^{1/2}$</td>
+<td>the modulus of $A$</td>
+</tr>
+<tr>
+<td>$A=W\lvert A\rvert$</td>
+<td>the polar decomposition</td>
+</tr>
+<tr>
+<td>$U\Sigma V^{\dagger}$</td>
+<td>the matrix form of the decomposition</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the space and the basis.</li>
+<li><a href="the-adjoint-and-the-spectral-theorem-on-c3.html">The Adjoint and the Spectral Theorem on $\mathbb{C}^{3}$</a>, for the adjoint and the spectral theorem.</li>
+<li><a href="the-endomorphisms-of-c3.html">The Endomorphisms of $\mathbb{C}^{3}$</a>, for the operator algebra.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

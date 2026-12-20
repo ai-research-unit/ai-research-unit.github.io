@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Grassmannians of $\mathbb{C}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the Grassmannians of: the complex Grassmannian of complex lines, the dual identification with the space of hyperplanes, its…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-grassmannians-of-math0"><strong>The Grassmannians of $\mathbb{C}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the Grassmannians of $\mathbb C^{2}$: the complex Grassmannian $\operatorname{Gr}(1,2)$ of complex lines, the dual identification with the space of hyperplanes, its identification with the projective line $\mathbb{CP}^{1}$, the real Grassmannians, and the Schubert cells and Euler characteristic. The space is <em>The Complex Two-Dimensional Space</em>; the projective line is <em>The Complex Projective Space $\mathbb{CP}^{1}$</em>; the general theory is <em>Grassmannians and Stiefel Manifolds</em> and <em>Projective Geometry</em>.</p>
+<p><strong>$\operatorname{Gr}(1,2)=\mathbb{CP}^{1}$ is a complex projective line, hence a copy of the sphere $S^{2}$ as a real manifold; it parametrises the complex lines in $\mathbb C^{2}$. The real Grassmannians are $\operatorname{Gr}(1,2;\mathbb R)=\mathbb{RP}^{1}\cong S^{1}$ and $\operatorname{Gr}(2,2;\mathbb R)=\{\mathrm{pt}\}$.</strong></p>
+<h2 id="complex-grassmannians-and-duality">Complex Grassmannians and Duality</h2>
+<p><strong>The complex lines in $\mathbb C^{2}$ form $\operatorname{Gr}(1,2)=\mathbb{CP}^{1}$, dually the hyperplanes form the dual line.</strong></p>
+<p><strong>Definition.</strong> For $k=1,2$ the <strong>complex Grassmannian</strong> is
+$$
+\operatorname{Gr}(k,2)=\{V\subset\mathbb C^{2}:V\text{ a complex subspace of dimension }k\}.
+$$</p>
+<p><strong>Proposition.</strong> $\operatorname{Gr}(1,2)=\mathbb{CP}^{1}$ via $L\mapsto[L]$, and $\operatorname{Gr}(2,2)=\{\mathbb C^{2}\}$ is a point. The annihilator map
+$$
+\operatorname{Gr}(1,2)\longrightarrow\operatorname{Gr}(1,2)^{\ast},\qquad L\longmapsto \operatorname{Ann}(L),
+$$
+is an isomorphism onto the dual projective line; the Hermitian orthogonal complement $L\mapsto L^{\perp}$ is an anti-holomorphic bijection.</p>
+<p><em>Proof.</em> A one-dimensional subspace is determined by a nonzero vector up to scalar, giving $\mathbb{CP}^{1}$. The annihilator of a line is a line in the dual, giving the isomorphism. In coordinates $[a:b]\mapsto[-b:a]$ for the annihilator and $[a:b]\mapsto[-\bar b:\bar a]$ for the Hermitian complement, the first is holomorphic and the second conjugate-holomorphic.</p>
+<h2 id="real-grassmannians">Real Grassmannians</h2>
+<p><strong>Over $\mathbb R$ the Grassmannians are $\mathbb{RP}^{1}\cong S^{1}$ and a point.</strong></p>
+<p><strong>Proposition.</strong> The real Grassmannians are
+$$
+\operatorname{Gr}(1,2;\mathbb R)=\mathbb{RP}^{1}\cong S^{1},\qquad
+\operatorname{Gr}(2,2;\mathbb R)=\{\mathrm{pt}\}.
+$$
+The real lines in $\mathbb C^{2}$ that are complex lines are parametrised by the projective line; the isotropic real lines of the Hermitian form are none.</p>
+<p><em>Proof.</em> A real line in $\mathbb R^{2}$ is determined by a direction, giving $\mathbb{RP}^{1}\cong S^{1}$; the whole plane is the only real $2$-plane. A complex line has real dimension $2$ and is never a real line.</p>
+<h2 id="schubert-cells-and-euler-characteristic">Schubert Cells and Euler Characteristic</h2>
+<p><strong>The Schubert decomposition of $\operatorname{Gr}(1,2)=\mathbb{CP}^{1}$ has one cell in real dimensions $0$ and $2$; the Euler characteristic is $2$.</strong></p>
+<p><strong>Theorem.</strong> Fix the standard flag $0\subset\langle e_{1}\rangle\subset\mathbb C^{2}$. The Schubert cells
+$$
+\Omega_{0}=\{\langle e_{1}\rangle\},\qquad
+\Omega_{1}=\{\mathbb C(a e_{1}+b e_{2}):b\neq0\}
+$$
+have real dimensions $0$ and $2$ and partition $\operatorname{Gr}(1,2)$; hence
+$$
+H_{k}(\mathbb{CP}^{1};\mathbb Z)=\begin{cases}\mathbb Z,&amp;k=0,2,\\0,&amp;\text{otherwise},\end{cases}
+\qquad \chi(\mathbb{CP}^{1})=2.
+$$</p>
+<p><em>Proof.</em> A line has a representative $(a,b)$; if $b=0$ it is $\langle e_{1}\rangle$, and if $b\neq0$ it is uniquely $\mathbb C(ae_{1}+e_{2})$ with $a\in\mathbb C$, a $2$-dimensional cell. The cell decomposition gives the homology and Euler characteristic.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\operatorname{Gr}(1,2)=\mathbb{CP}^{1}$, $\operatorname{Gr}(2,2)=\{\mathrm{pt}\}$; the annihilator gives the isomorphism onto the dual line.</li>
+<li>The real Grassmannians are $\mathbb{RP}^{1}\cong S^{1}$ and a point.</li>
+<li>The Schubert decomposition has cells in dimensions $0$ and $2$, giving $H_{0}=H_{2}=\mathbb Z$ and $\chi=2$.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>, for the space.</li>
+<li><a href="the-complex-projective-space-cp1.html">The Complex Projective Space $\mathbb{CP}^{1}$</a>, for the projective line.</li>
+<li><a href="the-subspaces-of-c2.html">The Subspaces of $\mathbb{C}^{2}$</a>, for the subspace lattice.</li>
+<li><em>Grassmannians and Stiefel Manifolds</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

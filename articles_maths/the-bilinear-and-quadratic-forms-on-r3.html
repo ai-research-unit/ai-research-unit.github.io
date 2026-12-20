@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Bilinear and Quadratic Forms on $\mathbb{R}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="A bilinear form on is a matrix ( -dimensional); the symmetric forms have dimension and the alternating forms dimension, the latter identified with the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-bilinear-and-quadratic-forms-on-math0"><strong>The Bilinear and Quadratic Forms on $\mathbb{R}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A bilinear form on $\mathbb{R}^{3}$ is a $3\times3$ matrix ($9$-dimensional); the symmetric forms have dimension $6$ and the alternating forms dimension $3$, the latter identified with the vectors through the volume form and the cross product. The nondegenerate symmetric forms are classified by inertia; the indefinite cases have isotropic cones. This article treats the classification at $n=3$, the quadratic forms and their isotropic cones, and the alternating forms. The space is <em>The n-Dimensional Real Vector Space</em> at $n=3$; the general theory is <em>Bilinear Forms</em> and <em>Quadratic Forms and Polarisation</em>; the alternating forms are <em>The Alternating Forms, the Volume Form and the Cross Product on $\mathbb{R}^{3}$</em>.</p>
+<h2 id="bilinear-forms">Bilinear Forms</h2>
+<p><strong>Definition and dimensions.</strong> A bilinear form $b$ on $\mathbb{R}^{3}$ is a $3\times3$ matrix $B=(b(e_{i},e_{j}))$ with $b(x,y)=x^{T}By$; $\dim\operatorname{Bil}(\mathbb{R}^{3})=9$, with the congruence $B\mapsto P^{T}BP$, and
+$$
+\operatorname{Bil}(\mathbb{R}^{3})=\operatorname{Sym}^{2}(\mathbb{R}^{3})^{*}\oplus\Lambda^{2}(\mathbb{R}^{3})^{*},\qquad 9=6+3.
+$$</p>
+<p><strong>The symmetric forms: inertia.</strong> The nondegenerate symmetric forms on $\mathbb{R}^{3}$ are four up to congruence, classified by the inertia $(p,q)$ with $p+q=3$:
+$$
+(3,0),\quad (2,1),\quad (1,2),\quad (0,3),
+$$
+with the normal forms $x_{1}^{2}+x_{2}^{2}+x_{3}^{2}$ (positive definite), $x_{1}^{2}+x_{2}^{2}-x_{3}^{2}$, and their negatives; the degenerate cases have rank $2$, $1$ or $0$. The sign of $\det B$ is $(-1)^{q}$: positive for $q$ even ($(3,0)$, $(1,2)$), negative for $q$ odd ($(2,1)$, $(0,3)$).</p>
+<p><strong>The alternating forms.</strong> $\Lambda^{2}(\mathbb{R}^{3})^{*}$ is $3$-dimensional; with a volume form it is identified with $\mathbb{R}^{3}$ and with the cross product: the form $b_{w}(x,y)=\det(w,x,y)$ is the alternating form of the vector $w$, and its matrix is $[w]_{\times}$, the matrix of the cross product with $w$ (<em>The Alternating Forms, the Volume Form and the Cross Product on $\mathbb{R}^{3}$</em>). Every alternating form is of this type; every nonzero alternating form has rank $2$ and radical the line $\mathbb{R}w$.</p>
+<p><strong>The isometry groups.</strong> The isometry group of the positive definite form is $\mathrm{O}(3)$ (dimension $3$), and of the form $(2,1)$ is $\mathrm{O}(2,1)$; the isometries of $b_{w}$ are the maps $g$ with $(\det g)\,g^{-1}w=w$, a subgroup of $\mathrm{GL}_{3}(\mathbb{R})$ containing $\mathrm{SL}_{3}(\mathbb{R})$. The groups are in <em>Matrix Groups and Classical Groups</em>; the metric cases are <em>The Euclidean Space $\mathbb{R}^{3}$</em> and <em>The Lorentzian Space $\mathbb{R}^{2,1}$</em>.</p>
+<h2 id="quadratic-forms-and-the-isotropic-cone">Quadratic Forms and the Isotropic Cone</h2>
+<p><strong>The quadratic form.</strong> $q(x)=b(x,x)$ for the symmetric part, and the polarisation recovers $b$. The zero set $\{q=0\}$ is the <strong>isotropic cone</strong>:
+- the definite cases $(3,0)$, $(0,3)$: the cone is $\{0\}$;
+- the indefinite case $(2,1)$: $q=x_{1}^{2}+x_{2}^{2}-x_{3}^{2}$, a cone with two nappes, the null cone of the Lorentzian space (<em>The Lorentzian Space $\mathbb{R}^{2,1}$</em>);
+- the case $(1,2)$: the negative of the previous one;
+- the degenerate hyperbolic case (rank $2$, signature $0$, e.g. $x_{1}^{2}-x_{2}^{2}$): a pair of planes;
+- the degenerate case of rank $1$: a plane.</p>
+<p><strong>The hyperbolic plane at $n=3$.</strong> The form $x_{1}^{2}-x_{2}^{2}$ has the two isotropic planes $x_{1}=\pm x_{2}$; it is the hyperbolic plane form on a $2$-plane extended by a radical line.</p>
+<p><strong>The projective quadric.</strong> The isotropic cone modulo scalars is the projective quadric $Q\subset\mathbb{RP}^{2}$: empty for the definite case, a conic for the nondegenerate indefinite case, a pair of lines for the degenerate hyperbolic case.</p>
+<p><strong>Summary.</strong> On $\mathbb{R}^{3}$ the bilinear forms have dimension $9=6+3$: the symmetric forms of dimension $6$, classified by inertia $(3,0)$, $(2,1)$, $(1,2)$, $(0,3)$ with the degenerate cases, and the alternating forms of dimension $3$, identified with the vectors through the volume form and the cross product; the quadratic form has the isotropic cone $\{0\}$ in the definite cases, the null cone in the Lorentzian case $(2,1)$, and a pair of planes in the degenerate hyperbolic case.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

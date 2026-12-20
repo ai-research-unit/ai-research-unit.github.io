@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Unit Sphere $S^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="The unit sphere is a compact connected surface, simply connected, of constant curvature, with area and Euler characteristic. This article treats the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-unit-sphere-math0"><strong>The Unit Sphere $S^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The unit sphere $S^{2}=\{x\in\mathbb{R}^{3}:\lVert x\rVert=1\}$ is a compact connected surface, simply connected, of constant curvature $1$, with area $4\pi$ and Euler characteristic $2$. This article treats the sphere as a manifold, the stereographic charts, the tangent bundle, the area form and the complex structure $\mathbb{CP}^{1}$, the topology and the relation to the rotation group. The ambient space is <em>The Euclidean Space $\mathbb{R}^{3}$</em>; the topology of the ambient space is <em>The Topology of $\mathbb{R}^{n}$</em>; the Hopf fibration is owned by <em>The Unit Sphere $S^{3}$ and the Hopf Fibration $S^{3}\to S^{2}$</em> and cited here; the rotations are <em>The Rotations of $\mathbb{R}^{3}$ and the Axis–Angle Form</em>.</p>
+<h2 id="the-manifold">The Manifold</h2>
+<p><strong>Definition.</strong> The <strong>unit sphere</strong> in $\mathbb{R}^{3}$ is
+$$
+S^{2}=\{x=(x_1,x_2,x_3)\in\mathbb{R}^{3}:x_1^{2}+x_2^{2}+x_3^{2}=1\};
+$$
+it is a compact smooth manifold of dimension $2$ without boundary, embedded in $\mathbb{R}^{3}$ as the boundary of the closed unit ball $\overline{B^{3}}$.</p>
+<p><strong>The charts.</strong> The <strong>stereographic projection</strong> from the north pole $N=(0,0,1)$ is the homeomorphism $S^{2}\setminus\{N\}\to\mathbb{R}^{2}$,
+$$
+(x_1,x_2,x_3)\mapsto\Bigl(\frac{x_1}{1-x_3},\frac{x_2}{1-x_3}\Bigr),
+$$
+with inverse $u\mapsto\bigl(\frac{2u}{1+\lVert u\rVert^{2}},\frac{\lVert u\rVert^{2}-1}{1+\lVert u\rVert^{2}}\bigr)$; the corresponding chart from the south pole covers $S^{2}\setminus\{S\}$. The two charts give the standard atlas. The <strong>spherical coordinates</strong> $x=(\sin\theta\cos\varphi,\sin\theta\sin\varphi,\cos\theta)$, $\theta\in(0,\pi)$, $\varphi\in(0,2\pi)$ are a further chart.</p>
+<p><strong>The tangent space.</strong> $T_xS^{2}=\{v\in\mathbb{R}^{3}:x\cdot v=0\}$ is the plane orthogonal to $x$, a copy of $\mathbb{R}^{2}$; the tangent bundle $TS^{2}=\{(x,v):|x|=1,\ x\cdot v=0\}$ is the rank-2 vector bundle of the orthogonal planes, and $TS^{2}\oplus(\text{normal line})=S^{2}\times\mathbb{R}^{3}$ is the restriction of the trivial bundle.</p>
+<p><strong>The round metric.</strong> The Euclidean form restricted to the tangent planes is a Riemannian metric of constant curvature $1$, the <strong>round metric</strong>; in the spherical coordinates
+$$
+ds^{2}=d\theta^{2}+\sin^{2}\theta\,d\varphi^{2},
+$$
+the area form is $\omega=\sin\theta\,d\theta\wedge d\varphi$, the <strong>area</strong> is $\int\omega=4\pi$, and the <strong>geodesics</strong> are the great circles.</p>
+<h2 id="the-complex-structure-and-math33">The Complex Structure and $\mathbb{CP}^{1}$</h2>
+<p><strong>The almost complex structure.</strong> The map $J_x:T_xS^{2}\to T_xS^{2}$, $J_x v=x\times v$ (the cross product in $\mathbb{R}^{3}$), is an orthogonal complex structure on each tangent plane: $J_x^{2}v=x\times(x\times v)=x(x\cdot v)-v(x\cdot x)=-v$. It is the rotation by $\pi/2$ of the tangent plane and defines the <strong>standard complex structure</strong> of the sphere.</p>
+<p><strong>Proposition ($S^{2}\cong\mathbb{CP}^{1}$).</strong> The map
+$$
+\mathbb{CP}^{1}=\bigl(\mathbb{C}^{2}\setminus\{0\}\bigr)/\mathbb{C}^{*}\longrightarrow S^{2},
+\qquad [z_1:z_2]\longmapsto \Bigl(\frac{2\operatorname{Re}(z_1\bar z_2)}{|z_1|^{2}+|z_2|^{2}},\frac{2\operatorname{Im}(z_1\bar z_2)}{|z_1|^{2}+|z_2|^{2}},\frac{|z_1|^{2}-|z_2|^{2}}{|z_1|^{2}+|z_2|^{2}}\Bigr),
+$$
+is a homeomorphism and a biholomorphism for the complex structure $J$. The sphere with its standard complex structure is the <strong>Riemann sphere</strong>; its conformal automorphisms are the Möbius group $\mathrm{PSL}_2(\mathbb{C})$ (<em>The Riemann Sphere</em>, <em>Conformal Geometry</em>).</p>
+<p><strong>The relation to the Hopf map.</strong> The Hopf map $h:S^{3}\to S^{2}$, $h(z_1,z_2)=\bigl(2\operatorname{Re}(z_1\bar z_2),2\operatorname{Im}(z_1\bar z_2),|z_1|^{2}-|z_2|^{2}\bigr)$, is the quotient by the diagonal circle action with fibre $S^{1}$; it is the map of <em>The Unit Sphere $S^{3}$ and the Hopf Fibration $S^{3}\to S^{2}$</em>, where the bundle is treated.</p>
+<h2 id="the-topology">The Topology</h2>
+<p><strong>Connectedness and simple connectivity.</strong> $S^{2}$ is connected and path connected; it is <strong>simply connected</strong>: $\pi_1(S^{2})=0$. Indeed $S^{2}=e^{0}\cup e^{2}$ is two cells and the attaching map of the 2-cell is constant, so the fundamental group is trivial.</p>
+<p><strong>The homology.</strong> $H_0(S^{2};\mathbb{Z})=\mathbb{Z}$, $H_2(S^{2};\mathbb{Z})=\mathbb{Z}$ (the fundamental class), $H_1=0$; the <strong>Euler characteristic</strong> is $\chi(S^{2})=2$. The cell decomposition $S^{2}=e^{0}\cup e^{2}$ with one $0$-cell and one $2$-cell gives the same groups.</p>
+<p><strong>The homotopy groups.</strong> $\pi_1=0$, $\pi_2(S^{2})=\mathbb{Z}$ (the degree), $\pi_3(S^{2})=\mathbb{Z}$ (generated by the Hopf map), $\pi_4(S^{2})=\mathbb{Z}/2$, and so on; the high groups are those of $S^{3}$ shifted.</p>
+<p><strong>The antipodal map.</strong> The antipodal map $x\mapsto -x$ is a fixed-point-free isometry of $S^{2}$ of degree $(-1)^{2+1}=-1$, hence orientation-reversing; the quotient is $\mathbb{RP}^{2}$ (<em>The Compactifications of $\mathbb{R}^{n}$</em>).</p>
+<p><strong>No global frame.</strong> $S^{2}$ has no nowhere-vanishing vector field (the <strong>hairy ball theorem</strong>): every continuous tangent vector field on $S^{2}$ vanishes somewhere; equivalently $\chi(S^{2})=2\neq0$. Hence $TS^{2}$ is not trivial and $S^{2}$ is not parallelisable.</p>
+<h2 id="the-group-actions-and-the-symmetry">The Group Actions and the Symmetry</h2>
+<p><strong>The rotation group.</strong> $\mathrm{SO}(3)$ acts on $S^{2}$ transitively, with stabiliser of a point a copy of $\mathrm{SO}(2)$: $S^{2}\cong\mathrm{SO}(3)/\mathrm{SO}(2)$ (<em>The Rotations of $\mathbb{R}^{3}$ and the Axis–Angle Form</em>). The isometry group of the round sphere is $\mathrm{O}(3)$, of dimension $3$, and the conformal group is larger.</p>
+<p><strong>No Lie group.</strong> $S^{2}$ is not a Lie group: the only spheres that are Lie groups are $S^{0}$, $S^{1}$ and $S^{3}$; the nonvanishing field of the hairy ball theorem is the obstruction.</p>
+<p><strong>The homogeneous space.</strong> $S^{2}$ is homogeneous, isotropic and of constant curvature $1$; the stabiliser of the equator is $\mathrm{O}(2)$, and the sphere is a symmetric space $\mathrm{SO}(3)/\mathrm{SO}(2)$.</p>
+<p><strong>Summary.</strong> $S^{2}\subset\mathbb{R}^{3}$ is the compact simply connected surface of dimension $2$, with the round metric of curvature $1$, area $4\pi$, Euler characteristic $2$ and the homology of the $2$-sphere; the cross product with $x$ gives the standard complex structure and $S^{2}\cong\mathbb{CP}^{1}$; it is $\mathrm{SO}(3)/\mathrm{SO}(2)$; it has no nonvanishing vector field; the Hopf fibration over it is owned by the $S^{3}$ article.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Endomorphisms of $\mathbb{R}^{4}$ and Their Canonical Forms — Biquaternion Universe</title>
+  <meta name="description" content="The endomorphisms of are the real matrices ( -dimensional). The characteristic polynomial has degree: its real roots give invariant lines and its non-real…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-endomorphisms-of-math0-and-their-canonical-forms"><strong>The Endomorphisms of $\mathbb{R}^{4}$ and Their Canonical Forms</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The endomorphisms of $\mathbb{R}^{4}$ are the $4\times4$ real matrices ($16$-dimensional). The characteristic polynomial has degree $4$: its real roots give invariant lines and its non-real pairs give invariant planes with a rotation-dilation block; there is no real eigenvalue in general. The antisymmetric endomorphisms form $\mathfrak{so}(4)$ of dimension $6$. This article treats the spectrum, the invariant subspaces, the canonical forms, the antisymmetric maps and the groups. The space is <em>The n-Dimensional Real Vector Space</em> at $n=4$; the general theory is <em>Endomorphisms of a Linear Space</em>; the groups are <em>Matrix Groups and Classical Groups</em>.</p>
+<h2 id="the-endomorphisms-and-the-characteristic-polynomial">The Endomorphisms and the Characteristic Polynomial</h2>
+<p><strong>The correspondence.</strong> $\operatorname{End}(\mathbb{R}^{4})=M_{4}(\mathbb{R})$ of dimension $16$; $\mathrm{GL}_{4}(\mathbb{R})$ is open dense, with two components given by the sign of the determinant; $\mathrm{SL}_{4}(\mathbb{R})$ is connected of dimension $15$.</p>
+<p><strong>The characteristic polynomial.</strong> $\chi_{A}(t)=\det(tI-A)=t^{4}-(\operatorname{tr}A)t^{3}+c_{2}t^{2}-c_{3}t+\det A$; it has $0$, $2$ or $4$ real roots (counted with multiplicity), the remaining ones in conjugate pairs. A real root gives a real eigenline; a conjugate pair gives an invariant plane, on which $A$ is a rotation-dilation block.</p>
+<p><strong>The minimal polynomial.</strong> The minimal polynomial divides $\chi_{A}$; the canonical form is encoded by the elementary divisors $(t-\lambda)^{k}$ and $(t^{2}-2at+(a^{2}+b^{2}))^{k}$.</p>
+<h2 id="the-invariant-lines-and-planes-and-the-canonical-forms">The Invariant Lines and Planes and the Canonical Forms</h2>
+<p><strong>Four real eigenvalues.</strong> If $\chi_{A}$ has four real roots, $A$ is similar to a direct sum of the scalar blocks $\lambda$ and the Jordan blocks $J_{k}(\lambda)$, $k\le4$.</p>
+<p><strong>Two real roots and a conjugate pair.</strong> A real pair $\lambda,\mu$ and a conjugate pair $a\pm bi$ give a decomposition into two real lines and an invariant plane; the plane carries the rotation-dilation block $\begin{pmatrix}a&amp;-b\\b&amp;a\end{pmatrix}$ ($b&gt;0$), and
+$$
+A=\operatorname{diag}\bigl(\lambda,\mu,\begin{pmatrix}a&amp;-b\\ b&amp;a\end{pmatrix}\bigr)
+$$
+up to the Jordan blocks at the real eigenvalues.</p>
+<p><strong>Two conjugate pairs.</strong> If $\chi_{A}$ has no real root, the space splits into two invariant planes (if the pairs are distinct), each with a rotation-dilation block; if the pairs coincide, there are the possibilities of two rotation-dilation blocks with the same $a,b$ or a single indecomposable $4\times4$ block mixing them.</p>
+<p><strong>The canonical forms.</strong> Every $4\times4$ real matrix is similar to a direct sum of: the scalar blocks $\lambda$; the Jordan blocks $J_{k}(\lambda)$ ($k\le4$); the rotation-dilation blocks $\begin{pmatrix}a&amp;-b\\b&amp;a\end{pmatrix}$ ($b&gt;0$); and the mixed blocks on a conjugate pair. The blocks are unique up to order.</p>
+<h2 id="the-antisymmetric-endomorphisms-and-the-groups">The Antisymmetric Endomorphisms and the Groups</h2>
+<p><strong>The antisymmetric matrices.</strong> $\mathfrak{so}(4)=\{X\in M_{4}(\mathbb{R}):X^{T}=-X\}$ is $6$-dimensional, the same dimension as $\Lambda^{2}(\mathbb{R}^{4})^{*}$; the identification with the $2$-forms uses the Euclidean metric and gives the decomposition $\mathfrak{so}(4)=\mathfrak{so}(3)\oplus\mathfrak{so}(3)$ through the self-dual and anti-self-dual halves (<em>The Exterior Square of $\mathbb{R}^{4}$, the Plücker Form and the Klein Quadric</em>). The Killing form is $B(X,Y)=2\operatorname{tr}(XY)$, nondegenerate.</p>
+<p><strong>The eigenvalues of an antisymmetric map.</strong> A real antisymmetric matrix has purely imaginary eigenvalues, in pairs $\pm i\alpha$; the kernel is the fixed space of the corresponding rotation. The rotations of $\mathbb{R}^{4}$ are the elements of $\mathrm{SO}(4)$, which factor as a pair of rotations in the two self-dual and anti-self-dual $3$-spaces; a rotation is isoclinic when the two angles are equal (<em>The Euclidean Metric on $\mathbb{R}^{4}$</em>).</p>
+<p><strong>The classical groups at $n=4$.</strong> $\mathrm{GL}_{4}(\mathbb{R})$ (open, two components), $\mathrm{SL}_{4}(\mathbb{R})$ (connected, dimension $15$), $\mathrm{O}(4)$ and $\mathrm{SO}(4)$ (dimension $6$), $\mathrm{O}(3,1)$ and $\mathrm{SO}(3,1)$ (dimension $6$), $\mathrm{O}(2,2)$ (<em>Matrix Groups and Classical Groups</em>).</p>
+<p><strong>Summary.</strong> $\operatorname{End}(\mathbb{R}^{4})=M_{4}(\mathbb{R})$ has dimension $16$; the characteristic polynomial of degree $4$ has $0$, $2$ or $4$ real roots; a real root gives an invariant line, a conjugate pair an invariant plane with a rotation-dilation block; the canonical forms are the direct sums of scalar blocks, Jordan blocks, rotation-dilation blocks and their mixed blocks; the antisymmetric endomorphisms form $\mathfrak{so}(4)=\mathfrak{so}(3)\oplus\mathfrak{so}(3)$ of dimension $6$, with purely imaginary eigenvalues and the rotations of $\mathrm{SO}(4)$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

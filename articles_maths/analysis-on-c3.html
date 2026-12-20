@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analysis on $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the basic analysis on the complex three-dimensional space: the Cauchy–Riemann equations in three complex variables, the Wirtinger…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="analysis-on-math0"><strong>Analysis on $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the basic analysis on the complex three-dimensional space: the Cauchy–Riemann equations in three complex variables, the Wirtinger operators, the ring $\mathcal{O}(\mathbb{C}^{3})$, the maximum principle and the identity theorem, and the iterated Cauchy formula on the polydisc. The space is <em>The Complex Three-Dimensional Space</em>; the domains are <em>The Ball and the Bicylinder in $\mathbb{C}^{3}$</em>; the general theory is <em>Several Complex Variables</em>.</p>
+<p><strong>The main facts are these.</strong> A function $f:\mathbb{C}^{3}\to\mathbb{C}$ is holomorphic exactly when $\partial f/\partial\bar Q_{j}=0$ for $j=1,2,3$; locally it is a convergent power series in $Q_{1},Q_{2},Q_{3}$. The ring $\mathcal{O}(\mathbb{C}^{3})$ is an integral domain, the maximum principle and the identity theorem hold, and the Cauchy formula holds as an iterated integral over the three circles of a polydisc.</p>
+<h2 id="the-cauchyriemann-equations-and-the-wirtinger-operators">The Cauchy–Riemann Equations and the Wirtinger Operators</h2>
+<p><strong>Holomorphy in three complex variables is the system of three Cauchy–Riemann equations, one for each coordinate.</strong></p>
+<p><strong>Definition.</strong> Write $Q_{j}=x_{j}+iy_{j}$ and set
+$$
+\frac{\partial}{\partial Q_{j}}=\frac12\left(\frac{\partial}{\partial x_{j}}-i\frac{\partial}{\partial y_{j}}\right),\qquad
+\frac{\partial}{\partial\bar Q_{j}}=\frac12\left(\frac{\partial}{\partial x_{j}}+i\frac{\partial}{\partial y_{j}}\right).
+$$
+A $C^{1}$ function $f$ on an open set $\Omega\subset\mathbb{C}^{3}$ is <strong>holomorphic</strong> when
+$$
+\frac{\partial f}{\partial\bar Q_{j}}=0,\qquad j=1,2,3.
+$$</p>
+<p><strong>Proposition (real form and local expansion).</strong> Writing $f=u+iv$, the equations are equivalent to
+$$
+\frac{\partial u}{\partial x_{j}}=\frac{\partial v}{\partial y_{j}},\qquad
+\frac{\partial u}{\partial y_{j}}=-\frac{\partial v}{\partial x_{j}},\qquad j=1,2,3.
+$$
+Every holomorphic function is locally a convergent power series in $Q_{1},Q_{2},Q_{3}$.</p>
+<p><em>Proof.</em> Substitute the Wirtinger operators and separate real and imaginary parts. The power-series expansion follows by applying the one-variable theorem successively in the three variables, using the iterated Cauchy formula below.</p>
+<p><strong>Remark (the Laplacian).</strong> With $\Delta=\sum_{j=1}^{3}(\partial_{x_j}^{2}+\partial_{y_j}^{2})$,
+$$
+\Delta=4\sum_{j=1}^{3}\frac{\partial^{2}}{\partial Q_{j}\partial\bar Q_{j}},
+$$
+so every holomorphic function is harmonic.</p>
+<h2 id="the-ring-of-holomorphic-functions">The Ring of Holomorphic Functions</h2>
+<p><strong>The holomorphic functions on $\mathbb{C}^{3}$ form an integral domain whose units are the nowhere-vanishing functions.</strong></p>
+<p><strong>Definition.</strong> $\mathcal{O}(\mathbb{C}^{3})$ is the set of entire functions $f:\mathbb{C}^{3}\to\mathbb{C}$ holomorphic at every point, with pointwise operations.</p>
+<p><strong>Proposition.</strong> $\mathcal{O}(\mathbb{C}^{3})$ is a commutative integral domain containing the constants; its units are exactly the nowhere-vanishing entire functions.</p>
+<p><em>Proof.</em> A product $fg$ of nonzero holomorphic functions is nonzero: at a point where $f\neq0$, restrict $g$ and $fg$ to a complex line and use the one-variable identity theorem. A unit must be nowhere vanishing; conversely a nowhere-vanishing entire function has an entire logarithm because $\mathbb{C}^{3}$ is simply connected, hence an entire reciprocal.</p>
+<h2 id="maximum-principle-and-identity-theorem">Maximum Principle and Identity Theorem</h2>
+<p><strong>A holomorphic function on a domain in $\mathbb{C}^{3}$ satisfies the maximum modulus principle and the identity theorem by restriction to complex lines.</strong></p>
+<p><strong>Theorem (maximum modulus).</strong> If $f\in\mathcal{O}(\Omega)$ and $\lvert f\rvert$ has a local maximum at a point of the domain $\Omega$, then $f$ is constant on $\Omega$.</p>
+<p><em>Proof.</em> Restrict $f$ to a small disk in a complex line through the point; the one-variable maximum principle makes $f$ constant on the disk. Varying the line and joining nearby points by finitely many disks makes $f$ locally constant, hence constant on the connected domain.</p>
+<p><strong>Theorem (identity theorem).</strong> If $f,g\in\mathcal{O}(\Omega)$ agree on a nonempty open subset of a domain $\Omega$, then $f=g$ on $\Omega$.</p>
+<p><em>Proof.</em> The set on which all derivatives of $f-g$ vanish is closed by continuity and open by the power-series expansion and the one-variable identity theorem on polydiscs; it is nonempty, hence equal to $\Omega$.</p>
+<h2 id="the-iterated-cauchy-formula">The Iterated Cauchy Formula</h2>
+<p><strong>On a polydisc the Cauchy formula in three variables is the product of the three one-variable Cauchy formulas.</strong></p>
+<p><strong>Theorem (polydisc Cauchy formula).</strong> Let $P=\Delta(Q_{1}^{0},r_{1})\times\Delta(Q_{2}^{0},r_{2})\times\Delta(Q_{3}^{0},r_{3})$ have closure in $\Omega$, and let $f\in\mathcal{O}(\Omega)$. For $Q$ in the interior of $P$,
+$$
+f(Q)=\frac{1}{(2\pi i)^{3}}\int_{\lvert\zeta_{1}-Q_{1}^{0}\rvert=r_{1}}\int_{\lvert\zeta_{2}-Q_{2}^{0}\rvert=r_{2}}\int_{\lvert\zeta_{3}-Q_{3}^{0}\rvert=r_{3}}
+\frac{f(\zeta_{1},\zeta_{2},\zeta_{3})}{(\zeta_{1}-Q_{1})(\zeta_{2}-Q_{2})(\zeta_{3}-Q_{3})}\,d\zeta_{1}\,d\zeta_{2}\,d\zeta_{3}.
+$$</p>
+<p><em>Proof.</em> Apply the one-variable Cauchy formula successively in $\zeta_{3}$, $\zeta_{2}$, $\zeta_{1}$; holomorphy in the remaining variables justifies each application.</p>
+<p><strong>Corollary (Taylor series and estimates).</strong> Every $f\in\mathcal{O}(\mathbb{C}^{3})$ is the sum of its Taylor series at every point, absolutely and uniformly on compact subsets. For $f(Q)=\sum_{\alpha\in\mathbb{N}^{3}}c_{\alpha}Q^{\alpha}$,
+$$
+c_{\alpha}=\frac{1}{\alpha!}\frac{\partial^{|\alpha|}f}{\partial Q^{\alpha}}(0),\qquad
+\lvert c_{\alpha}\rvert\le\frac{M(r)}{r^{|\alpha|}},
+$$
+where $M(r)$ is the maximum of $\lvert f\rvert$ on the polydisc of polyradius $r$ around $0$.</p>
+<p><em>Proof.</em> Expand each factor $1/(\zeta_{j}-Q_{j})$ geometrically in the Cauchy formula; bounding the integral on the product of circles gives the Cauchy estimate.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$f$ is holomorphic iff $\partial f/\partial\bar Q_{j}=0$ for $j=1,2,3$; equivalently the three coordinate Cauchy–Riemann systems hold; holomorphic functions are harmonic for $\Delta=4\sum\partial_{Q_j}\partial_{\bar Q_j}$.</li>
+<li>$\mathcal{O}(\mathbb{C}^{3})$ is an integral domain with units the nowhere-vanishing entire functions.</li>
+<li>The maximum modulus principle and the identity theorem hold on every domain by restriction to complex lines.</li>
+<li>The Cauchy formula on a polydisc is the iterated product of the three one-variable formulas and yields the Taylor series and Cauchy estimates.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the coordinates.</li>
+<li><a href="the-ball-and-the-bicylinder-in-c3.html">The Ball and the Bicylinder in $\mathbb{C}^{3}$</a>, for the two fundamental domains.</li>
+<li><a href="the-dbar-problem-and-the-bochner-martinelli-integral-on-c3.html">The $\bar\partial$-Problem and the Bochner–Martinelli Integral on $\mathbb{C}^{3}$</a>, for the inhomogeneous equation.</li>
+<li><em>Several Complex Variables</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

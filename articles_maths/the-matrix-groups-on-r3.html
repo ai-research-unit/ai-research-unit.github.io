@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Matrix Groups on $\mathbb{R}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="On the matrix groups are,, and the orthogonal groups, of the Euclidean form and, of the Lorentzian form. This article treats their dimensions, components…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-matrix-groups-on-math0"><strong>The Matrix Groups on $\mathbb{R}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>On $\mathbb{R}^{3}$ the matrix groups are $\mathrm{GL}_{3}(\mathbb{R})$, $\mathrm{SL}_{3}(\mathbb{R})$, and the orthogonal groups $\mathrm{O}(3)$, $\mathrm{SO}(3)$ of the Euclidean form and $\mathrm{O}(2,1)$, $\mathrm{SO}(2,1)$ of the Lorentzian form. This article treats their dimensions, components, parametrisations, Lie algebras and actions. The space is <em>The Real Vector Space $\mathbb{R}^{3}$</em>; the general theory is <em>Matrix Groups and Classical Groups</em>; the forms are <em>The Bilinear and Quadratic Forms on $\mathbb{R}^{3}$</em>.</p>
+<h2 id="the-linear-and-the-special-linear-groups">The Linear and the Special Linear Groups</h2>
+<p><strong>$\mathrm{GL}_{3}(\mathbb{R})$.</strong> The invertible $3\times3$ matrices: open and dense in $M_{3}(\mathbb{R})$ of dimension $9$, two connected components cut by $\operatorname{sgn}(\det A)$. The polar decomposition $A=K H$ with $K\in\mathrm{O}(3)$ and $H$ positive definite symmetric gives $\mathrm{GL}_{3}(\mathbb{R})\simeq\mathrm{O}(3)$.</p>
+<p><strong>$\mathrm{SL}_{3}(\mathbb{R})$.</strong> $\{A:\det A=1\}$, dimension $8$, connected; its Lie algebra $\mathfrak{sl}_{3}(\mathbb{R})$ (traceless matrices, dimension $8$) is simple. The determinant $\mathrm{GL}_{3}\to\mathbb{R}^{\times}$ has kernel $\mathrm{SL}_{3}$.</p>
+<p><strong>The centre and the action.</strong> The centre of $\mathrm{GL}_{3}(\mathbb{R})$ is $\mathbb{R}^{\times}I$; the group of scalars acts on the projective plane trivially, and $\mathrm{PGL}_{3}(\mathbb{R})$ acts on $\mathbb{RP}^{2}$ by projective transformations.</p>
+<h2 id="the-orthogonal-groups">The Orthogonal Groups</h2>
+<p><strong>The Euclidean orthogonal group.</strong> $\mathrm{O}(3)=\{A:A^{\mathsf T}A=I\}$ has dimension $3$ and two components:
+- $\mathrm{SO}(3)=\{A\in\mathrm{O}(3):\det A=1\}$: dimension $3$, compact, connected; it is the group of rotations of $\mathbb{R}^{3}$, and $\mathrm{SO}(3)\cong\mathbb{RP}^{3}$ with $\pi_{1}(\mathrm{SO}(3))=\mathbb{Z}/2$, universal cover $\mathrm{SU}(2)\cong S^{3}$ (<em>The Rotations of $\mathbb{R}^{3}$ and the Axis–Angle Form</em>);
+- the reflections in planes, $\det A=-1$: the matrices $A=I-2nn^{\mathsf T}$ for a unit normal $n$, parametrised by $n\in\mathbb{RP}^{2}$; every element of $\mathrm{O}(3)\setminus\mathrm{SO}(3)$ is a reflection in a plane composed with a rotation about the normal line (the improper rotations).</p>
+<p><strong>The Lie algebra $\mathfrak{so}(3)$.</strong> The skew-symmetric $3\times3$ matrices, dimension $3$, spanned by the generators of rotations about the axes, with bracket the cross product and Killing form negative definite; $\mathfrak{so}(3)$ is simple and compact, and is identified with $\mathbb{R}^{3}$ by $v\mapsto[v]_{\times}$ ($v\mapsto [v]_{\times}w=v\times w$) (<em>The Lie Algebra $\mathfrak{so}(3)$ and Its Identification with $\mathbb{R}^{3}$</em>). The exponential map $\exp:\mathfrak{so}(3)\to\mathrm{SO}(3)$ is surjective with kernel the angles of $2\pi$.</p>
+<p><strong>The Lorentzian orthogonal group.</strong> For $G=\operatorname{diag}(1,1,-1)$, $\mathrm{O}(2,1)=\{A:A^{\mathsf T}GA=G\}$ has dimension $3$ and four components; $\mathrm{SO}(2,1)$ has two components; the identity component $\mathrm{SO}^{+}(2,1)$ (preserving the time orientation) is connected and is isomorphic to $\mathrm{PSL}_{2}(\mathbb{R})$ via the adjoint action on the space of traceless $2\times2$ matrices. Its Lie algebra $\mathfrak{so}(2,1)\cong\mathfrak{sl}_{2}(\mathbb{R})$ is simple and non-compact: the two rotations generate a compact subgroup $\mathrm{SO}(2)$ and the boosts a non-compact part.</p>
+<p><strong>The groups defined by a form.</strong> For a form of inertia $(3,0)$ the isometry group is $\mathrm{O}(3)$ with identity component $\mathrm{SO}(3)$; for inertia $(2,1)$ it is $\mathrm{O}(2,1)$ with identity component $\mathrm{SO}^{+}(2,1)$; for inertia $(1,2)$ the same group after changing the sign of the form.</p>
+<h2 id="the-lie-algebras-and-the-actions">The Lie Algebras and the Actions</h2>
+<p><strong>The Lie algebras.</strong> $\mathfrak{gl}_{3}$ dimension $9$; $\mathfrak{sl}_{3}$ dimension $8$ simple; $\mathfrak{so}(3)$ dimension $3$ simple compact; $\mathfrak{so}(2,1)$ dimension $3$ simple non-compact. $\mathfrak{so}(3)$ and $\mathfrak{so}(2,1)$ are real forms of the complex simple algebra $\mathfrak{sl}_{2}(\mathbb{C})$ but are not isomorphic over $\mathbb{R}$: the Killing form of the first is negative definite, of the second indefinite.</p>
+<p><strong>The actions.</strong> $\mathrm{SO}(3)$ acts transitively on the unit sphere $S^{2}$, with stabiliser the rotations about the axis ($\mathrm{SO}(2)$); $\mathrm{SO}^{+}(2,1)$ acts on the hyperboloid $\{x:q(x)=-1\}\cong\mathbb{H}^{2}$ with stabiliser $\mathrm{SO}(2)$, identifying it with the isometry group of the hyperbolic plane; $\mathrm{SL}_{3}(\mathbb{R})$ acts transitively on $\mathbb{R}^{3}\setminus\{0\}$.</p>
+<p><strong>Summary.</strong> On $\mathbb{R}^{3}$: $\mathrm{GL}_{3}(\mathbb{R})$ has dimension $9$ and two components; $\mathrm{SL}_{3}(\mathbb{R})$ is connected of dimension $8$; $\mathrm{O}(3)$ has dimension $3$ and two components with $\mathrm{SO}(3)\cong\mathbb{RP}^{3}$ the rotations and universal cover $\mathrm{SU}(2)\cong S^{3}$; $\mathrm{O}(2,1)$ has dimension $3$ and four components with identity component $\mathrm{SO}^{+}(2,1)\cong\mathrm{PSL}_{2}(\mathbb{R})$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

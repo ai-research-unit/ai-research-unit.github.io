@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Polynomial Maps of $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the iteration and dynamics of polynomial maps: the degree growth, the filled Julia set and the Julia set, the Fatou set, the Hénon…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-polynomial-maps-of-math0"><strong>The Polynomial Maps of $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the iteration and dynamics of polynomial maps $F:\mathbb C^{3}\to\mathbb C^{3}$: the degree growth, the filled Julia set and the Julia set, the Fatou set, the Hénon maps of $\mathbb C^{2}$ cited for comparison, and the exceptional behaviour of polynomial automorphisms such as the Nagata automorphism. The space is <em>The Complex Three-Dimensional Space</em>; the automorphisms are <em>The Affine and Polynomial Automorphisms of $\mathbb{C}^{3}$</em>; the two-dimensional model is <em>The Polynomial Maps of $\mathbb{C}^{2}$</em> and <em>The Hénon Maps</em> in Duo-Complex Numbers. The general theory is <em>Complex Dynamics in Several Variables</em>.</p>
+<p><strong>Iteration of a polynomial map in three complex variables produces filled Julia sets; for polynomial automorphisms of $\mathbb C^{3}$ the degree growth is controlled by the dynamical degree, and the Nagata automorphism has degree growth of polynomial type.</strong></p>
+<h2 id="iteration-filled-julia-sets-and-the-julia-set">Iteration, Filled Julia Sets and the Julia Set</h2>
+<p><strong>The filled Julia set is the set of points with bounded orbit; the Julia set is its boundary.</strong></p>
+<p><strong>Definition.</strong> Let $F:\mathbb C^{3}\to\mathbb C^{3}$ be a polynomial map and write $F^{n}$ for its $n$-fold iterate. The <strong>filled Julia set</strong> is
+$$
+K(F)=\{Q\in\mathbb C^{3}:\{F^{n}(Q)\}_{n\ge0}\ \text{is bounded}\},
+$$
+and the <strong>Julia set</strong> is $J(F)=\partial K(F)$. The <strong>Fatou set</strong> is the complement of $J(F)$ in $\mathbb C^{3}$.</p>
+<p><strong>Proposition (basic properties).</strong> $K(F)$ is closed, and if the leading homogeneous part of $F$ has no common zero on the sphere at infinity, then $K(F)$ is compact; $J(F)$ is closed and completely invariant, and $F$ is continuous on $\mathbb C^{3}$.</p>
+<p><em>Proof.</em> Bounded orbits form a closed set by continuity; compactness follows from the growth estimate for large $\lVert Q\rVert$ when the leading part vanishes only at $0$; complete invariance follows from the definition.</p>
+<h2 id="degree-growth-and-the-dynamical-degree">Degree Growth and the Dynamical Degree</h2>
+<p><strong>For a polynomial map of degree $d\ge2$, the generic degree of $F^{n}$ is $d^{n}$ unless cancellations occur; for automorphisms of $\mathbb C^{3}$ the degree sequence has its own dynamics.</strong></p>
+<p><strong>Definition.</strong> For a polynomial automorphism $F$ of $\mathbb C^{3}$ let $d_{n}=\deg F^{n}$; the <strong>dynamical degree</strong> is
+$$
+\lambda(F)=\lim_{n\to\infty}d_{n}^{1/n}.
+$$</p>
+<p><strong>Theorem (the degree sequence).</strong> For a polynomial automorphism $F$ of $\mathbb C^{3}$ there are constants $C&gt;0$ and $\lambda\ge1$ with $d_{n}\le C\lambda^{n}$; the dynamical degree $\lambda(F)$ is a real algebraic number. For a regular polynomial automorphism, $d_{n}$ grows exponentially and $\lambda(F)$ is the spectral radius of an induced linear map on the cohomology of the compactification; for an elementary automorphism, and for the Nagata automorphism, the growth is polynomial.</p>
+<p><em>Proof.</em> The degree is the degree of the pullback on the hyperplane class of the projective compactification; iterating $F$ multiplies the corresponding action, and the growth rate is bounded by the spectral radius of the induced linear map on cohomology. Regularity gives the exact exponential rate; an elementary automorphism is triangular, so its iterates have polynomially growing degree.</p>
+<p><strong>Remark (the Nagata automorphism).</strong> The Nagata automorphism $N(x,y,z)=(x-2y\Delta-z\Delta^{2},y+z\Delta,z)$, $\Delta=y^{2}+xz$, is wild and has degree $5$; its iterates have degree growing only linearly, because $N$ is a time-one map of a locally nilpotent derivation and hence unipotent in the appropriate sense. This illustrates that non-tame behaviour (wildness) does not force exponential degree growth.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The filled Julia set $K(F)$ is the set of points with bounded orbit; the Julia set is $J(F)=\partial K(F)$ and the Fatou set is its complement.</li>
+<li>The degree sequence $d_{n}=\deg F^{n}$ defines the dynamical degree $\lambda(F)=\lim d_{n}^{1/n}$; for regular automorphisms it is the spectral radius of the action on the compactification's cohomology.</li>
+<li>The Nagata automorphism is a wild automorphism of degree $5$ whose iterates have linearly growing degree.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the space.</li>
+<li><a href="the-affine-and-polynomial-automorphisms-of-c3.html">The Affine and Polynomial Automorphisms of $\mathbb{C}^{3}$</a>, for the Nagata automorphism.</li>
+<li><a href="the-polynomial-maps-of-c2.html">The Polynomial Maps of $\mathbb{C}^{2}$</a>, for the two-dimensional model.</li>
+<li><em>Complex Dynamics in Several Variables</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

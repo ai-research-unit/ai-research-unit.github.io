@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Subspaces of $\mathbb{R}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="The subspaces of are only three kinds:, the lines through the origin, and the whole plane. This article treats the lattice of subspaces, the dimension…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-subspaces-of-math0"><strong>The Subspaces of $\mathbb{R}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The subspaces of $\mathbb{R}^{2}$ are only three kinds: $\{0\}$, the lines through the origin, and the whole plane. This article treats the lattice of subspaces, the dimension formula, the parametrisation of the lines by $\mathbb{RP}^{1}$, the dual and the orthogonal complements. The space is <em>The Real Vector Space $\mathbb{R}^{2}$</em>; the general theory is <em>The Subspaces of $\mathbb{R}^{n}$</em>.</p>
+<h2 id="the-lattice-of-subspaces">The Lattice of Subspaces</h2>
+<p><strong>Definition.</strong> A subset $U\subseteq\mathbb{R}^{2}$ is a <strong>linear subspace</strong> if $0\in U$ and $u,v\in U$, $\lambda\in\mathbb{R}$ imply $u+v\in U$ and $\lambda u\in U$.</p>
+<p><strong>The list.</strong> By dimension, a subspace of $\mathbb{R}^{2}$ is:
+- $\{0\}$, of dimension $0$;
+- a <strong>line</strong> $\mathbb{R}u=\{tu:t\in\mathbb{R}\}$ for a nonzero $u$, of dimension $1$;
+- $\mathbb{R}^{2}$ itself, of dimension $2$.</p>
+<p><strong>Intersection and sum.</strong> For subspaces $U,W$ the sum is $U+W=\{u+w\}$; the dimension formula
+$$
+\dim(U+W)+\dim(U\cap W)=\dim U+\dim W
+$$
+gives the cases at $n=2$: two distinct lines have $U\cap W=\{0\}$ and $U+W=\mathbb{R}^{2}$; a line and the plane sum to the plane with intersection the line; a line contained in a line is equal to it. The subspaces form a lattice under $\cap$ and $+$, with least element $\{0\}$ and greatest element $\mathbb{R}^{2}$.</p>
+<p><strong>Direct sums.</strong> $\mathbb{R}^{2}=U\oplus W$ when $U\cap W=\{0\}$; the possibilities are $U$ a line and $W$ a distinct line, or one of the summands $\{0\}$ and the other $\mathbb{R}^{2}$. A decomposition into two lines is the data of two complementary lines (a <strong>pair of axes</strong>).</p>
+<p><strong>Spans and linear independence.</strong> A nonzero vector spans a line; two vectors span $\mathbb{R}^{2}$ exactly when they are linearly independent, i.e. $\det(u,v)\neq0$.</p>
+<h2 id="lines-the-dual-and-the-parametrisation">Lines, the Dual and the Parametrisation</h2>
+<p><strong>Lines and functionals.</strong> Every line is $\ker f$ for a nonzero $f\in(\mathbb{R}^{2})^{*}$, and $f$ is unique up to a nonzero scalar. In coordinates, the line $\{a_{1}x_{1}+a_{2}x_{2}=0\}$ for $(a_{1},a_{2})\neq(0,0)$. The map $f\mapsto\ker f$ sends the projective class of $f$ to the line, a bijection $\mathbb{RP}^{1}\to$ {lines}.</p>
+<p><strong>The space of lines.</strong> The lines of $\mathbb{R}^{2}$ form the <strong>real projective line</strong> $\mathbb{RP}^{1}=\{ \mathbb{R}u:u\ne0\}$, the quotient of $S^{1}$ by $u\sim -u$; it is a circle, $\mathbb{RP}^{1}\cong S^{1}$ (<em>The Double Cover $S^{1}\to\mathbb{RP}^{1}$</em>). The Grassmannian is $\operatorname{Gr}(1,2)=\mathbb{RP}^{1}$ of dimension $1$, and $\operatorname{Gr}(2,2)$ is a point.</p>
+<p><strong>The dual lattice.</strong> For a subspace $U$ the annihilator is $U^{\circ}=\{f\in(\mathbb{R}^{2})^{*}:f|_{U}=0\}$; it reverses inclusions and $\dim U^{\circ}=2-\dim U$. So the annihilator of a line is a line in the dual plane, that of $\{0\}$ is the whole dual, that of $\mathbb{R}^{2}$ is $\{0\}$.</p>
+<h2 id="flags-orthogonal-complements-and-the-forms">Flags, Orthogonal Complements and the Forms</h2>
+<p><strong>Flags.</strong> A <strong>full flag</strong> is $0\subset U_{1}\subset\mathbb{R}^{2}$ with $U_{1}$ a line; the set of full flags is the space of lines, $\mathbb{RP}^{1}$.</p>
+<p><strong>The orthogonal complement.</strong> Given a nondegenerate symmetric form $G$ of inertia $(2,0)$ or $(1,1)$, the $G$-orthogonal complement of a line $U=\mathbb{R}u$ is $U^{\perp}=\{x:b_{G}(x,u)=0\}$, a line; $U\perp U$ exactly when $u$ is <strong>isotropic</strong>, $q_{G}(u)=0$.
+- Inertia $(2,0)$: no nonzero isotropic vector, $U\cap U^{\perp}=\{0\}$ and $\mathbb{R}^{2}=U\oplus U^{\perp}$ for every line; the orthogonal complement is the Euclidean perpendicular (<em>The Euclidean Plane</em>).
+- Inertia $(1,1)$: two isotropic lines, the <strong>null directions</strong>, each equal to its own orthogonal complement; for a non-null line $U$, $\mathbb{R}^{2}=U\oplus U^{\perp}$ still holds, and for $U$ null, $U=U^{\perp}$ and $U$ is the only line orthogonal to itself (<em>The Lorentzian Plane</em>).</p>
+<p><strong>Summary.</strong> The subspaces of $\mathbb{R}^{2}$ are $\{0\}$, the lines and $\mathbb{R}^{2}$; the lines form $\mathbb{RP}^{1}\cong S^{1}$ and are the kernels of the nonzero functionals; the dimension formula governs the lattice; for a form of inertia $(2,0)$ the orthogonal complement is a line transverse to the given one for every line, while for inertia $(1,1)$ the two null lines are self-orthogonal.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

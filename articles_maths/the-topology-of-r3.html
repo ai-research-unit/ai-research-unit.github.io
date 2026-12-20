@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Topology of $\mathbb{R}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="The space carries the Euclidean topology of the norm; all norms on it are equivalent. This article treats the norm topology, the basic properties, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-topology-of-math0"><strong>The Topology of $\mathbb{R}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The space $\mathbb{R}^{3}$ carries the Euclidean topology of the norm; all norms on it are equivalent. This article treats the norm topology, the basic properties, the punctured space and the unit sphere $S^{2}$, and the ends. The space is <em>The Real Vector Space $\mathbb{R}^{3}$</em>; the general theory is <em>The Topology of $\mathbb{R}^{n}$</em>.</p>
+<h2 id="the-norm-topology">The Norm Topology</h2>
+<p><strong>The norm.</strong> $\lVert x\rVert=\sqrt{x_{1}^{2}+x_{2}^{2}+x_{3}^{2}}$, distance $d(x,y)=\lVert x-y\rVert$; the open balls generate the <strong>Euclidean topology</strong>.</p>
+<p><strong>Equivalence of norms.</strong> Every norm on $\mathbb{R}^{3}$ satisfies $c\lVert x\rVert\le\lVert x\rVert'\le C\lVert x\rVert$ (compactness of $S^{2}$), so the topology is canonical; it coincides with the product topology of three copies of $\mathbb{R}$.</p>
+<p><strong>Continuity.</strong> Every linear map $\mathbb{R}^{3}\to\mathbb{R}^{m}$ and every bilinear form is continuous; the topology does not depend on the choice of the basis. The Euclidean inner product and the cross product are continuous maps.</p>
+<h2 id="basic-properties">Basic Properties</h2>
+<p><strong>Metric properties.</strong> $\mathbb{R}^{3}$ is complete (coordinatewise limits), separable, second countable; <strong>Heine–Borel</strong>: a subset is compact iff closed and bounded; the closed unit ball is compact, the space is not.</p>
+<p><strong>Connectedness and contractibility.</strong> $\mathbb{R}^{3}$ is path-connected (segments), contractible ($H(x,t)=(1-t)x$); all homotopy groups vanish: $\pi_{j}(\mathbb{R}^{3})=0$ for all $j$.</p>
+<p><strong>Local properties.</strong> $\mathbb{R}^{3}$ is locally compact, a $3$-dimensional manifold, simply connected; it is not compact; the one-point compactification is $S^{3}$ (<em>The Compactifications of $\mathbb{R}^{3}$</em>).</p>
+<h2 id="the-unit-sphere-and-the-complement-of-the-origin">The Unit Sphere and the Complement of the Origin</h2>
+<p><strong>The unit sphere.</strong> $S^{2}=\{x:\lVert x\rVert=1\}$ is compact, connected, a closed $2$-dimensional submanifold; it is simply connected ($\pi_{1}(S^{2})=0$) but not contractible: $\pi_{2}(S^{2})=\mathbb{Z}$, by the Hurewicz theorem since $H_{2}(S^{2})=\mathbb{Z}$ (<em>The Unit Sphere $S^{2}$</em>).</p>
+<p><strong>The radial retraction.</strong> $r(x)=x/\lVert x\rVert$ is a deformation retraction of $\mathbb{R}^{3}\setminus\{0\}$ onto $S^{2}$ via $H(x,t)=(1-t)x+t\,x/\lVert x\rVert$; hence
+$$
+\mathbb{R}^{3}\setminus\{0\}\simeq S^{2},\qquad \pi_{1}=0,\qquad \pi_{2}(\mathbb{R}^{3}\setminus\{0\})=\mathbb{Z},\qquad H_{2}=\mathbb{Z}.
+$$
+The punctured space is simply connected but not $2$-connected: the $2$-spheres around the origin are non-contractible and the class of a sphere is the generator of $\pi_{2}$. This contrasts with the plane, where the punctured plane retracts to $S^{1}$ and has $\pi_{1}=\mathbb{Z}$.</p>
+<p><strong>The complement of a point.</strong> For any $a\in\mathbb{R}^{3}$, $\mathbb{R}^{3}\setminus\{a\}\simeq S^{2}$ by translation; the punctured space is simply connected for $k\ge3$.</p>
+<p><strong>The map to the sphere.</strong> The radial projection $r$ is the polar coordinate projection; $\mathbb{R}^{3}\setminus\{0\}\cong S^{2}\times(0,\infty)$; the angular coordinates are two.</p>
+<h2 id="the-orthogonal-group-and-the-ends">The Orthogonal Group and the Ends</h2>
+<p><strong>The orthogonal group.</strong> $\mathrm{O}(3)$ has dimension $3$ and two components; $\mathrm{SO}(3)\cong\mathbb{RP}^{3}$ is compact, connected, with $\pi_{1}=\mathbb{Z}/2$; its universal cover is $\mathrm{SU}(2)\cong S^{3}$. $\mathbb{R}^{3}$ has one end: the complement of a large closed ball is connected ($k\ge2$).</p>
+<p><strong>The spheres.</strong> $S^{2}$ is the boundary of the closed ball; the closed ball $D^{3}=\{x:\lVert x\rVert\le1\}$ is compact and convex, and its boundary is $S^{2}$; the open ball is homeomorphic to $\mathbb{R}^{3}$ by $x\mapsto x/(1-\lVert x\rVert)$.</p>
+<p><strong>Summary.</strong> $\mathbb{R}^{3}$ with the Euclidean norm is complete, contractible, simply connected and locally compact, with compact balls; $\mathbb{R}^{3}\setminus\{0\}\simeq S^{2}$ with $\pi_{1}=0$ and $\pi_{2}=\mathbb{Z}$; the unit sphere $S^{2}$ is the compact simply connected $2$-manifold; the space has one end and compactification $S^{3}$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

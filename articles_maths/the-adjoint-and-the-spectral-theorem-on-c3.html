@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Adjoint and the Spectral Theorem on $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the adjoint of a complex-linear operator on relative to the standard Hermitian form, the classes of Hermitian, skew-Hermitian, unitary…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-adjoint-and-the-spectral-theorem-on-math0"><strong>The Adjoint and the Spectral Theorem on $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the adjoint of a complex-linear operator on $\mathbb{C}^{3}$ relative to the standard Hermitian form, the classes of Hermitian, skew-Hermitian, unitary and normal operators, orthogonal projections, the spectral theorem for normal operators, and the spectral decomposition.</p>
+<p>The space and the basis are <em>The Complex Three-Dimensional Space</em>; the Hermitian form is <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$</em>; the operators are <em>The Endomorphisms of $\mathbb{C}^{3}$</em>; the general sesquilinear forms are <em>The Sesquilinear Forms on $\mathbb{C}^{3}$</em>. The general theory is <em>The Adjoint</em> and <em>The Spectral Theorem</em>.</p>
+<p><strong>The spectral theorem is the exact statement that over $\mathbb{C}$ every normal operator is unitarily diagonalisable.</strong> The space $\mathbb{C}^{3}$ carries the standard Hermitian form $H(Q,R)=\sum_j Q_j\bar R_j$; the adjoint is $A^{\dagger}$, and the four classes are the Hermitian, skew-Hermitian, unitary and normal operators. A normal operator has an orthonormal basis of eigenvectors; a Hermitian operator has real eigenvalues, a skew-Hermitian operator pure imaginary eigenvalues, and a unitary operator eigenvalues of modulus one.</p>
+<h2 id="the-adjoint">The Adjoint</h2>
+<p><strong>The adjoint is the unique operator representing the conjugate-linear slot of the standard Hermitian form; its matrix is the conjugate transpose.</strong></p>
+<p><strong>Definition.</strong> Let $A:V\to V$ be complex-linear. The <strong>adjoint</strong> $A^{\dagger}:V\to V$ is the unique complex-linear operator such that
+$$
+H(AQ,R)=H(Q,A^{\dagger}R)\qquad\text{for all }Q,R\in V.
+$$</p>
+<p><strong>Proposition (the matrix).</strong> In the standard basis the matrix of $A^{\dagger}$ is
+$$
+A^{\dagger}=\overline{A^{\mathsf T}}=\bar A^{\mathsf T}.
+$$</p>
+<p><em>Proof.</em> Write $H(Q,R)=Q^{\mathsf T}\bar R$. The defining identity becomes
+$$
+(AQ)^{\mathsf T}\bar R=Q^{\mathsf T}\overline{A^{\dagger}R}
+\quad\Longleftrightarrow\quad
+Q^{\mathsf T}A^{\mathsf T}\bar R=Q^{\mathsf T}\overline{A^{\dagger}}\,\bar R
+$$
+for all $Q,R$, hence $A^{\mathsf T}=\overline{A^{\dagger}}$, that is $A^{\dagger}=\overline{A^{\mathsf T}}$.</p>
+<p><strong>Proposition (the rules).</strong> For complex-linear $A,B$ and $\lambda\in\mathbb{C}$:
+$$
+(A+B)^{\dagger}=A^{\dagger}+B^{\dagger},\quad
+(\lambda A)^{\dagger}=\bar\lambda A^{\dagger},\quad
+(AB)^{\dagger}=B^{\dagger}A^{\dagger},\quad
+(A^{\dagger})^{\dagger}=A,\quad
+(A^{\dagger})^{-1}=(A^{-1})^{\dagger}
+$$
+when $A$ is invertible. If $A$ is real in the standard basis, then $A^{\dagger}=A^{\mathsf T}$.</p>
+<p><em>Proof.</em> Each identity follows from the defining formula and the matrix expression: $(AB)^{\dagger}=\overline{(AB)^{\mathsf T}}=\bar B^{\mathsf T}\bar A^{\mathsf T}=B^{\dagger}A^{\dagger}$, and the others directly.</p>
+<h2 id="the-four-classes-of-operators">The Four Classes of Operators</h2>
+<p><strong>An operator is Hermitian, skew-Hermitian, unitary or normal according to its relation with its adjoint; the matrices satisfy the corresponding algebraic identities.</strong></p>
+<p><strong>Definition.</strong> A complex-linear operator $A$ is:
+- <strong>Hermitian</strong> (or self-adjoint) when $A^{\dagger}=A$;
+- <strong>skew-Hermitian</strong> when $A^{\dagger}=-A$;
+- <strong>unitary</strong> when $A^{\dagger}A=AA^{\dagger}=I$;
+- <strong>normal</strong> when $AA^{\dagger}=A^{\dagger}A$.</p>
+<p><strong>Proposition (the matrix criteria).</strong> The four conditions read:
+$$
+G=G^{\dagger},\qquad G=-G^{\dagger},\qquad G^{\dagger}G=I_3,\qquad GG^{\dagger}=G^{\dagger}G.
+$$
+The Hermitian matrices form a real space of dimension $9$, the skew-Hermitian matrices a real space of dimension $9$, and the unitary group $\mathrm{U}(3)$ has real dimension $9$.</p>
+<p><em>Proof.</em> The matrix of $A^{\dagger}$ is $\bar A^{\mathsf T}$. A Hermitian matrix has three real diagonal entries and three complex entries above the diagonal, giving $3+6=9$ real parameters; a skew-Hermitian matrix has three imaginary diagonal entries and the same three complex entries, again $9$. For the unitary group, $A^{\dagger}A=I_3$ is nine real equations on the eighteen real coordinates, with differential the skew-Hermitian matrices of real dimension $9$; hence the group has real dimension $9$.</p>
+<p><strong>Proposition (the real and imaginary parts).</strong> Every complex-linear $A$ is uniquely
+$$
+A=H+K,\qquad H=\tfrac12(A+A^{\dagger}),\quad K=\tfrac12(A-A^{\dagger}),
+$$
+with $H$ Hermitian and $K$ skew-Hermitian; in matrices, $H$ receives the Hermitian part of $\bar A^{\mathsf T}$ and $K$ the skew-Hermitian part.</p>
+<p><em>Proof.</em> The two parts satisfy $H^{\dagger}=H$ and $K^{\dagger}=-K$, and the sum is $A$; uniqueness follows because a matrix that is both Hermitian and skew-Hermitian vanishes.</p>
+<p><strong>Proposition (normal against Hermitian).</strong> Every Hermitian, skew-Hermitian and unitary operator is normal; a normal operator is Hermitian exactly when all its eigenvalues are real, skew-Hermitian exactly when all its eigenvalues are pure imaginary, and unitary exactly when all its eigenvalues have modulus one.</p>
+<p><em>Proof.</em> The implications from the definitions are immediate: $A=A^{\dagger}$ implies $AA^{\dagger}=A^2=A^{\dagger}A$, $A=-A^{\dagger}$ implies $AA^{\dagger}=-A^2=A^{\dagger}A$, and $A^{\dagger}A=I$ commutes with $A$. The converse statements follow from the spectral theorem below by inspecting the diagonal eigenvalues.</p>
+<h2 id="orthogonal-projections">Orthogonal Projections</h2>
+<p><strong>A projection onto a subspace is orthogonal when it is Hermitian; the finite-dimensional space decomposes as the range plus the orthogonal complement.</strong></p>
+<p><strong>Definition.</strong> A <strong>projection</strong> is an operator $P$ with $P^2=P$. It is <strong>orthogonal</strong> when $P^{\dagger}=P$, and the <strong>orthogonal projection onto a subspace</strong> $W$ is the operator $P_W$ sending $Q$ to the unique $w\in W$ with $Q-w\perp W$.</p>
+<p><strong>Proposition (orthogonal projection).</strong> For every subspace $W\subset\mathbb{C}^{3}$, the orthogonal projection $P_W$ exists, is Hermitian and idempotent, has range $W$ and kernel $W^{\perp}$, and is the unique orthogonal projection with that range. If $u_1,\dots,u_k$ is an orthonormal basis of $W$, then
+$$
+P_W=\sum_{j=1}^{k}u_ju_j^{\dagger},
+$$
+and $P_{W^{\perp}}=I-P_W$.</p>
+<p><em>Proof.</em> The decomposition $V=W\oplus W^{\perp}$ follows from the positive definiteness of $H$: the minimum of $\lVert Q-w\rVert$ is attained at the orthogonal foot. In an orthonormal basis the map $Q\mapsto\sum_j u_jH(u_j,Q)$ has the stated formula and matrix $\sum_j u_ju_j^{\dagger}$; it is Hermitian and idempotent, and its range is $W$. If $P$ is an orthogonal projection with range $W$, then $P$ is the identity on $W$ and vanishes on $W^{\perp}$, hence equals $P_W$.</p>
+<p><strong>Remark (the rank-one projection).</strong> For a unit vector $u$, the rank-one projection onto the line $\mathbb{C}u$ is $P_u=uu^{\dagger}$, with $P_uQ=u\,H(u,Q)$; its matrix entries are $u_j\bar u_k$.</p>
+<h2 id="the-spectral-theorem">The Spectral Theorem</h2>
+<p><strong>Every normal operator on $\mathbb{C}^{3}$ is unitarily diagonalisable: there is an orthonormal basis of eigenvectors. Hermitian, skew-Hermitian and unitary operators are normal.</strong></p>
+<p><strong>Theorem (the spectral theorem).</strong> Let $A$ be a complex-linear operator on $\mathbb{C}^{3}$. The following are equivalent:
+1. $A$ is normal: $AA^{\dagger}=A^{\dagger}A$;
+2. $A$ has an orthonormal basis of eigenvectors;
+3. there are a unitary matrix $U$ and a diagonal matrix $D$ with $A=UDU^{\dagger}$.</p>
+<p>Moreover, in the decomposition $A=UDU^{\dagger}$ the diagonal entries of $D$ are the eigenvalues of $A$, and $U$ is any matrix whose columns are a corresponding orthonormal eigenbasis.</p>
+<p><em>Proof.</em> The implication (2)$\Rightarrow$(3)$\Rightarrow$(1) is immediate by multiplication: if the columns of $U$ are orthonormal, then $U^{\dagger}U=I$ and $A=UDU^{\dagger}$ gives $AA^{\dagger}=UD\bar D U^{\dagger}=A^{\dagger}A$. For (1)$\Rightarrow$(2), apply Schur's unitary triangularisation: there is unitary $U$ with $T=U^{\dagger}AU$ upper triangular. The normality of $A$ is preserved by unitary conjugation, and an upper triangular normal matrix is diagonal: the off-diagonal entries of $TT^{\dagger}$ and $T^{\dagger}T$ on the diagonal and first superdiagonal are $\sum_{k&gt;i}\lvert T_{ik}\rvert^2$ and $\lvert T_{i,i+1}\rvert^2$, so all off-diagonal entries vanish. The columns of $U$ are then an orthonormal eigenbasis.</p>
+<p><strong>Corollary (Hermitian operators).</strong> A Hermitian operator has real eigenvalues, is unitarily diagonalisable with a diagonal matrix of real eigenvalues, and satisfies $A=UDU^{\dagger}$ with $D=D^{\dagger}=D$ real diagonal.</p>
+<p><em>Proof.</em> If $AQ=\lambda Q$ with $Q\neq0$, then $\lambda H(Q,Q)=H(AQ,Q)=H(Q,AQ)=\bar\lambda H(Q,Q)$, so $\lambda=\bar\lambda$ since $H(Q,Q)&gt;0$. The spectral theorem gives the eigenbasis.</p>
+<p><strong>Corollary (skew-Hermitian and unitary operators).</strong> A skew-Hermitian operator has pure imaginary eigenvalues and a unitary eigenbasis; a unitary operator has eigenvalues of modulus one and is unitarily diagonalisable. The exponential maps skew-Hermitian operators to unitary operators by $A\mapsto e^{A}$.</p>
+<p><em>Proof.</em> For skew-Hermitian $A$, $iA$ is Hermitian, so its eigenvalues are real and those of $A$ are purely imaginary. For unitary $A$, an eigenvector $Q$ with eigenvalue $\lambda$ gives $H(Q,Q)=H(AQ,AQ)=\lvert\lambda\rvert^2H(Q,Q)$, hence $\lvert\lambda\rvert=1$; the spectral theorem gives the diagonal form. For the exponential, the unitary matrix $U$ diagonalises $A$ with pure imaginary eigenvalues $i\theta_j$, and $e^{A}=U\operatorname{diag}(e^{i\theta_j})U^{\dagger}$ is unitary.</p>
+<p><strong>Corollary (the spectral decomposition).</strong> For a normal operator with distinct eigenvalues $\lambda_1,\dots,\lambda_r$ and orthogonal projections $P_j$ onto the eigenspaces $E_{\lambda_j}$,
+$$
+A=\sum_{j=1}^{r}\lambda_jP_j,\qquad P_jP_k=\delta_{jk}P_j,\qquad P_j^{\dagger}=P_j,\qquad \sum_{j=1}^{r}P_j=I.
+$$
+The projections are mutually orthogonal and form a resolution of the identity.</p>
+<p><em>Proof.</em> The eigenspaces of a normal operator for distinct eigenvalues are orthogonal: if $AQ=\lambda Q$ and $AR=\mu R$, then $(\lambda-\bar\mu)H(Q,R)=H(AQ,R)-H(Q,AR)=0$ using $A^{\dagger}R=\bar\mu R$, so $H(Q,R)=0$ when $\lambda\neq\mu$. The spectral theorem gives
+$$
+A=\sum_j\lambda_jP_j,
+$$
+because $P_j$ is the projection onto the span of the eigenbasis vectors with eigenvalue $\lambda_j$; the identities follow from the orthonormality of the eigenbasis.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The adjoint is defined by $H(AQ,R)=H(Q,A^{\dagger}R)$ and has matrix $A^{\dagger}=\bar A^{\mathsf T}$.</li>
+<li>Hermitian, skew-Hermitian, unitary and normal operators correspond to $A^{\dagger}=A$, $A^{\dagger}=-A$, $A^{\dagger}A=I_3$ and $AA^{\dagger}=A^{\dagger}A$.</li>
+<li>Orthogonal projections are the Hermitian idempotents $P_W=\sum_{j=1}^{k}u_ju_j^{\dagger}$.</li>
+<li>Every normal operator is unitarily diagonalisable, $A=UDU^{\dagger}$; Hermitian eigenvalues are real, skew-Hermitian eigenvalues pure imaginary, unitary eigenvalues of modulus one.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A^{\dagger}=\bar A^{\mathsf T}$</td>
+<td>the adjoint relative to $H$</td>
+</tr>
+<tr>
+<td>$A=A^{\dagger}$, $A=-A^{\dagger}$</td>
+<td>Hermitian, skew-Hermitian</td>
+</tr>
+<tr>
+<td>$A^{\dagger}A=I_3$</td>
+<td>unitary</td>
+</tr>
+<tr>
+<td>$AA^{\dagger}=A^{\dagger}A$</td>
+<td>normal</td>
+</tr>
+<tr>
+<td>$P_j$</td>
+<td>the orthogonal projection onto an eigenspace</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the space and the basis.</li>
+<li><a href="the-sesquilinear-forms-on-c3.html">The Sesquilinear Forms on $\mathbb{C}^{3}$</a>, for the sesquilinear forms and the Hermitian form.</li>
+<li><a href="the-singular-value-decomposition-of-the-operators-on-c3.html">The Singular Value Decomposition of the Operators on $\mathbb{C}^{3}$</a>, for the singular value decomposition.</li>
+<li><a href="the-classical-groups-of-c3.html">The Classical Groups of $\mathbb{C}^{3}$</a>, for the unitary group.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

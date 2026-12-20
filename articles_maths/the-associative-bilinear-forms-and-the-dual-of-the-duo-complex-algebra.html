@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Associative Bilinear Forms and the Dual of the Duo-Complex Algebra — Biquaternion Universe</title>
+  <meta name="description" content="This article determines the complex bilinear forms that are associative with respect to the duo-complex product, and relates them to the dual space.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-associative-bilinear-forms-and-the-dual-of-the-duo-complex-algebra"><strong>The Associative Bilinear Forms and the Dual of the Duo-Complex Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article determines the complex bilinear forms $\beta:\mathcal{D}\times\mathcal{D}\to\mathbb{C}$ that are associative with respect to the duo-complex product,
+$$
+\beta(Q_1Q_2,Q_3)=\beta(Q_1,Q_2Q_3),
+$$
+and relates them to the dual space $\mathcal{D}^{*}$.</p>
+<h2 id="the-associative-bilinear-forms">The Associative Bilinear Forms</h2>
+<p><strong>The associative bilinear forms form a two-dimensional space and are read off the first argument and the idempotent coefficient of the second.</strong></p>
+<p><strong>Theorem (the associative forms).</strong> A bilinear form $\beta:\mathcal{D}\times\mathcal{D}\to\mathbb{C}$ is associative if and only if there exist $A,B\in\mathbb{C}$ such that
+$$
+\beta(Q_1,Q_2)=A\,Q_{1\mathrm{id}}Q_{2\mathrm{id}}
++B\,Q_{1\mathrm{nil}}Q_{2\mathrm{id}}
+=Q_{2\mathrm{id}}\bigl(A Q_{1\mathrm{id}}+B Q_{1\mathrm{nil}}\bigr)
+$$
+for all $Q_1,Q_2\in\mathcal{D}$.</p>
+<p><em>Proof.</em> Put
+$$
+A=\beta(\Pi_{\mathrm{id}},\Pi_{\mathrm{id}}),\quad
+B=\beta(\Pi_{\mathrm{nil}},\Pi_{\mathrm{id}}),\quad
+C=\beta(\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}),\quad
+D=\beta(\Pi_{\mathrm{nil}},\Pi_{\mathrm{nil}}).
+$$
+The associativity condition for the triple $(\Pi_{\mathrm{id}},\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}})$ gives
+$$
+\beta(\Pi_{\mathrm{id}}^{2},\Pi_{\mathrm{nil}})=\beta(\Pi_{\mathrm{id}},\Pi_{\mathrm{id}}\Pi_{\mathrm{nil}})
+\quad\Longrightarrow\quad C=0.
+$$
+For the triple $(\Pi_{\mathrm{nil}},\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}})$,
+$$
+\beta(\Pi_{\mathrm{nil}}\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}})=\beta(\Pi_{\mathrm{nil}},\Pi_{\mathrm{id}}\Pi_{\mathrm{nil}})
+\quad\Longrightarrow\quad D=0.
+$$
+The remaining triples reduce to identities using $\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}}$, $\Pi_{\mathrm{id}}\Pi_{\mathrm{nil}}=0$, $\Pi_{\mathrm{nil}}\Pi_{\mathrm{id}}=\Pi_{\mathrm{nil}}$ and $\Pi_{\mathrm{nil}}^{2}=0$; the only remaining coefficients are $A$ and $B$. Conversely, substituting the displayed expression verifies both sides for all $Q_1,Q_2,Q_3$. ∎</p>
+<p><strong>Corollary (dimension).</strong> The space of associative complex bilinear forms on $\mathcal{D}$ has complex dimension $2$.</p>
+<p><strong>The two basis forms.</strong> The two parameters $A,B$ give the forms
+$$
+\beta_{1}(Q_1,Q_2)=Q_{1\mathrm{id}}Q_{2\mathrm{id}},\qquad
+\beta_{2}(Q_1,Q_2)=Q_{1\mathrm{nil}}Q_{2\mathrm{id}}.
+$$
+Both are associative; neither is symmetric.</p>
+<p><strong>Proposition (degeneracy).</strong> Let $(A,B)\neq(0,0)$. The right radical of $\beta_{A,B}$ is
+$$
+\{Q_2:\beta_{A,B}(Q_1,Q_2)=0\text{ for all }Q_1\}=\mathbb{C}\Pi_{\mathrm{nil}},
+$$
+and the left radical is the line
+$$
+\{Q_1:\beta_{A,B}(Q_1,Q_2)=0\text{ for all }Q_2\}
+=\{Q_1:A Q_{1\mathrm{id}}+B Q_{1\mathrm{nil}}=0\}.
+$$
+In particular, no nonzero associative bilinear form is nondegenerate on either side. For $(A,B)=(0,0)$ the form is zero and both radicals are $\mathcal{D}$.</p>
+<p><em>Proof.</em> The form is $Q_{2\mathrm{id}}(A Q_{1\mathrm{id}}+B Q_{1\mathrm{nil}})$, so it vanishes for all $Q_1$ exactly when $Q_{2\mathrm{id}}=0$, and it vanishes for all $Q_2$ exactly when the coefficient $A Q_{1\mathrm{id}}+B Q_{1\mathrm{nil}}$ vanishes. ∎</p>
+<h2 id="the-dual-space">The Dual Space</h2>
+<p><strong>The dual has the dual basis and the transpose actions are explicit.</strong></p>
+<p>Let $\mathcal{D}^{*}$ be the complex dual of $\mathcal{D}$, with the dual basis $\varepsilon^{\mathrm{id}},\varepsilon^{\mathrm{nil}}$ characterized by
+$$
+\varepsilon^{\mathrm{id}}(\Pi_{\mathrm{id}})=1,\quad
+\varepsilon^{\mathrm{id}}(\Pi_{\mathrm{nil}})=0,\qquad
+\varepsilon^{\mathrm{nil}}(\Pi_{\mathrm{id}})=0,\quad
+\varepsilon^{\mathrm{nil}}(\Pi_{\mathrm{nil}})=1.
+$$
+A functional is written $f=f_{\mathrm{id}}\varepsilon^{\mathrm{id}}+f_{\mathrm{nil}}\varepsilon^{\mathrm{nil}}$, so that
+$$
+f(Q)=f_{\mathrm{id}}Q_{\mathrm{id}}+f_{\mathrm{nil}}Q_{\mathrm{nil}}.
+$$</p>
+<p><strong>Proposition (the transpose actions).</strong> Define
+$$
+(L_Q^{*}f)(R)=f(QR),\qquad (R_Q^{*}f)(R)=f(RQ).
+$$
+Then
+$$
+L_Q^{*}f=f(Q)\,\chi,\qquad R_Q^{*}f=Q_{\mathrm{id}}f,
+$$
+where $\chi=\varepsilon^{\mathrm{id}}$ is the character functional.</p>
+<p><em>Proof.</em> Using $QR=R_{\mathrm{id}}Q$,
+$$
+(L_Q^{*}f)(R)=f(R_{\mathrm{id}}Q)=R_{\mathrm{id}}f(Q)=f(Q)\chi(R).
+$$
+Using $RQ=Q_{\mathrm{id}}R$, $(R_Q^{*}f)(R)=Q_{\mathrm{id}}f(R)$. ∎</p>
+<p><strong>The associated maps to the dual.</strong> For an associative form $\beta_{A,B}$ the maps
+$$
+\Phi_{\ell}(Q_1)=\beta_{A,B}(Q_1,\cdot),\qquad
+\Phi_{r}(Q_2)=\beta_{A,B}(\cdot,Q_2)
+$$
+are linear. By the formula for $\beta_{A,B}$,
+$$
+\Phi_{\ell}(Q_1)
+=(A Q_{1\mathrm{id}}+B Q_{1\mathrm{nil}})\,\varepsilon^{\mathrm{id}},
+\qquad
+\Phi_{r}(Q_2)
+=Q_{2\mathrm{id}}\bigl(A\,\varepsilon^{\mathrm{id}}+B\,\varepsilon^{\mathrm{nil}}\bigr).
+$$
+Thus $\Phi_{\ell}$ has rank one with kernel the line $A Q_{\mathrm{id}}+B Q_{\mathrm{nil}}=0$ and image $\mathbb{C}\varepsilon^{\mathrm{id}}$; $\Phi_{r}$ has rank one with kernel $\mathbb{C}\Pi_{\mathrm{nil}}$ and image $\mathbb{C}(A\varepsilon^{\mathrm{id}}+B\varepsilon^{\mathrm{nil}})$.</p>
+<h2 id="the-associativity-as-a-module-identity">The Associativity as a Module Identity</h2>
+<p><strong>Associativity says that the maps to the dual intertwine the two multiplications.</strong></p>
+<p><strong>Proposition.</strong> Let $\beta$ be associative and put $\Phi_{\ell}(Q_1)=\beta(Q_1,\cdot)$ and $\Phi_{r}(Q_2)=\beta(\cdot,Q_2)$. Then for all $Q_1,Q_2$,
+$$
+\Phi_{\ell}(Q_1Q_2)=\Phi_{\ell}(Q_1)\circ L_{Q_2},\qquad
+\Phi_{r}(Q_2Q_1)=\Phi_{r}(Q_1)\circ R_{Q_2}.
+$$</p>
+<p><em>Proof.</em> Evaluate both sides on $Q_3$:
+$$
+\Phi_{\ell}(Q_1Q_2)(Q_3)=\beta(Q_1Q_2,Q_3)=\beta(Q_1,Q_2Q_3)
+=\Phi_{\ell}(Q_1)(Q_2Q_3)=\bigl(\Phi_{\ell}(Q_1)\circ L_{Q_2}\bigr)(Q_3).
+$$
+For the second identity,
+$$
+\Phi_{r}(Q_2Q_1)(Q_3)=\beta(Q_3,Q_2Q_1)=\beta(Q_3Q_2,Q_1)
+=\Phi_{r}(Q_1)(Q_3Q_2)=\bigl(\Phi_{r}(Q_1)\circ R_{Q_2}\bigr)(Q_3). \qquad∎
+$$</p>
+<p><strong>The two identities are two readings of the associativity of $\beta$.</strong> They also show that the ranks computed above are preserved by the multiplications: $\Phi_{\ell}(Q_1Q_2)$ factors through $L_{Q_2}$, and $\Phi_{r}(Q_2Q_1)$ factors through $R_{Q_2}$.</p>
+<h2 id="summary">Summary</h2>
+<p>The associative complex bilinear forms on $\mathcal{D}$ are exactly
+$$
+\beta_{A,B}(Q_1,Q_2)
+=Q_{2\mathrm{id}}\bigl(AQ_{1\mathrm{id}}+BQ_{1\mathrm{nil}}\bigr),
+\qquad A,B\in\mathbb{C},
+$$
+a two-dimensional space spanned by $\beta_1(Q_1,Q_2)=Q_{1\mathrm{id}}Q_{2\mathrm{id}}$ and $\beta_2(Q_1,Q_2)=Q_{1\mathrm{nil}}Q_{2\mathrm{id}}$. For $(A,B)\neq(0,0)$, the right radical is $\mathbb{C}\Pi_{\mathrm{nil}}$ and the left radical is the line $AQ_{\mathrm{id}}+BQ_{\mathrm{nil}}=0$; no nonzero form is nondegenerate. On the dual with basis $\varepsilon^{\mathrm{id}},\varepsilon^{\mathrm{nil}}$, the transpose actions are $L_Q^{*}f=f(Q)\chi$ and $R_Q^{*}f=Q_{\mathrm{id}}f$. The maps $\Phi_{\ell},\Phi_{r}$ associated to an associative form intertwine the multiplications according to $\Phi_{\ell}(Q_1Q_2)=\Phi_{\ell}(Q_1)\circ L_{Q_2}$ and $\Phi_{r}(Q_2Q_1)=\Phi_{r}(Q_1)\circ R_{Q_2}$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\beta_{A,B}(Q_1,Q_2)=Q_{2\mathrm{id}}(AQ_{1\mathrm{id}}+BQ_{1\mathrm{nil}})$</td>
+<td>the general associative bilinear form</td>
+</tr>
+<tr>
+<td>$\beta_1,\beta_2$</td>
+<td>the two basis forms</td>
+</tr>
+<tr>
+<td>$\varepsilon^{\mathrm{id}},\varepsilon^{\mathrm{nil}}$</td>
+<td>the dual basis of $\mathcal{D}^{*}$</td>
+</tr>
+<tr>
+<td>$L_Q^{*}f=f(Q)\chi$</td>
+<td>the transpose of the left multiplication</td>
+</tr>
+<tr>
+<td>$R_Q^{*}f=Q_{\mathrm{id}}f$</td>
+<td>the transpose of the right multiplication</td>
+</tr>
+<tr>
+<td>$\Phi_{\ell}(Q)=\beta(Q,\cdot)$, $\Phi_{r}(Q)=\beta(\cdot,Q)$</td>
+<td>the maps to the dual</td>
+</tr>
+<tr>
+<td>$\Phi_{\ell}(Q_1Q_2)=\Phi_{\ell}(Q_1)\circ L_{Q_2}$</td>
+<td>associativity as an intertwining identity</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="duo-complex-numbers.html">Duo-Complex Numbers</a>, the entry article.</li>
+<li><a href="the-operators-of-the-duo-complex-algebra.html">The Operators of the Duo-Complex Algebra</a>, for the left and right multiplications.</li>
+<li><a href="the-ideals-and-the-nilradical-of-the-duo-complex-algebra.html">The Ideals and the Nilradical of the Duo-Complex Algebra</a>, for the radicals of the forms.</li>
+<li><a href="the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>, for the space-theoretic dual and its forms.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

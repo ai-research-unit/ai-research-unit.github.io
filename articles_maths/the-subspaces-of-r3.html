@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Subspaces of $\mathbb{R}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="The subspaces of are, the lines, the planes and; they form a lattice with the dimension formula, and the lines and the planes are each parametrised by…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-subspaces-of-math0"><strong>The Subspaces of $\mathbb{R}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The subspaces of $\mathbb{R}^{3}$ are $\{0\}$, the lines, the planes and $\mathbb{R}^{3}$; they form a lattice with the dimension formula, and the lines and the planes are each parametrised by $\mathbb{RP}^{2}$ (the planes by the dual). This article treats the lattice, the line–plane incidence, the Grassmannians, the orthogonal and isotropic subspaces. The space is <em>The Real Vector Space $\mathbb{R}^{3}$</em>; the general theory is <em>The Subspaces of $\mathbb{R}^{n}$</em>.</p>
+<h2 id="the-lattice-of-subspaces">The Lattice of Subspaces</h2>
+<p><strong>The list.</strong> By dimension, a subspace of $\mathbb{R}^{3}$ is: $\{0\}$; a <strong>line</strong> $\mathbb{R}u$, of dimension $1$; a <strong>plane</strong> (a $2$-dimensional subspace, a hyperplane); or $\mathbb{R}^{3}$ itself.</p>
+<p><strong>Intersection and sum.</strong> The dimension formula $\dim(U+W)+\dim(U\cap W)=\dim U+\dim W$ gives the cases:
+- two distinct lines: $\dim$ sum $2$ (if they meet only in $0$, they span a plane) or $1$ (if equal);
+- a line and a plane: either the line lies in the plane (dimensions $1$, sum $2$) or the line meets the plane in $\{0\}$ and $U+W=\mathbb{R}^{3}$ (intersection $0$, sum $3$);
+- two distinct planes: the intersection is a line, and the sum is $\mathbb{R}^{3}$ (from $2+2-1=3$);
+- a plane and a line not contained in it generate the space.</p>
+<p><strong>Direct sums.</strong> $\mathbb{R}^{3}=U\oplus W$ with $\dim U+\dim W=3$: the possibilities are a line and a plane transverse to it (intersection $\{0\}$), or $\{0\}$ and $\mathbb{R}^{3}$. A line and a plane with a nonzero intersection do not form a direct sum.</p>
+<p><strong>Spans and independence.</strong> A nonzero vector spans a line; two independent vectors span a plane; three vectors span $\mathbb{R}^{3}$ iff $\det(u,v,w)\neq0$.</p>
+<h2 id="lines-planes-the-dual-and-the-incidence">Lines, Planes, the Dual and the Incidence</h2>
+<p><strong>Lines.</strong> The lines are the $1$-dimensional subspaces; the set of lines is the real projective plane $\mathbb{RP}^{2}=\operatorname{Gr}(1,3)$, the quotient of $S^{2}$ by $\pm1$, of dimension $2$.</p>
+<p><strong>Planes and functionals.</strong> Every plane is $\ker f$ for a nonzero $f\in(\mathbb{R}^{3})^{*}$, unique up to scalar: the planes correspond to the dual plane $\mathbb{RP}^{2}$ by the map $f\mapsto\ker f$. The Grassmannian $\operatorname{Gr}(2,3)$ is also $\mathbb{RP}^{2}$.</p>
+<p><strong>The dual lattice and the annihilators.</strong> For a subspace $U$, $U^{\circ}=\{f:f|_{U}=0\}$ has dimension $3-\dim U$: a line annihilates a plane (a pencil of functionals), a plane annihilates a line, $\{0\}$ annihilates all of $(\mathbb{R}^{3})^{*}$. The correspondence $U\mapsto U^{\circ}$ reverses inclusions: line $\leftrightarrow$ plane, and $U\subset W$ iff $W^{\circ}\subset U^{\circ}$.</p>
+<p><strong>Line–plane incidence.</strong> For a line $L=\mathbb{R}u$ and a plane $H=\ker f$: $L\subset H$ iff $f(u)=0$; $L\cap H=\{0\}$ iff $f(u)\neq0$, in which case $L\oplus H=\mathbb{R}^{3}$. Two planes always meet in a line (in $\mathbb{R}^{3}$, not in $\mathbb{R}^{2}$); two lines either meet in a point, are equal, or are skew (no common point; no plane contains both).</p>
+<p><strong>The Cauchy–Schwarz inequality for subspaces.</strong> Two subspaces of dimensions $d_{1},d_{2}$ with $d_{1}+d_{2}&gt;3$ intersect nontrivially; two lines in $\mathbb{R}^{3}$ can be skew, since $1+1\le3$.</p>
+<h2 id="the-grassmannians-flags-and-orthogonality">The Grassmannians, Flags and Orthogonality</h2>
+<p><strong>The Grassmannians.</strong> $\operatorname{Gr}(1,3)=\mathbb{RP}^{2}$ and $\operatorname{Gr}(2,3)=\mathbb{RP}^{2}$ (dual), both compact $2$-manifolds; $\operatorname{Gr}(3,3)$ is a point. The incidence pairs $(L,H)$ with $L\subset H$ form the projective flag manifold $(\mathbb{RP}^{2})^{*}$-bundle over $\mathbb{RP}^{2}$, of dimension $3$.</p>
+<p><strong>Flags.</strong> A <strong>full flag</strong> is $0\subset L\subset H\subset\mathbb{R}^{3}$ with $L$ a line in a plane $H$; the set of full flags has dimension $1+1=2$ (a choice of $L$ in $H$ is $\mathbb{RP}^{1}$, plus the plane $\mathbb{RP}^{2}$).</p>
+<p><strong>The orthogonal complement.</strong> For the Euclidean form ($G=I$) the orthogonal complement $U^{\perp}$ has dimension $3-\dim U$:
+- a line $L$: $L^{\perp}$ is a plane, $\mathbb{R}^{3}=L\oplus L^{\perp}$;
+- a plane $H$: $H^{\perp}$ is a line, the <strong>normal</strong> of the plane; $\mathbb{R}^{3}=H\oplus H^{\perp}$;
+- no nonzero subspace is isotropic, since $q$ is positive definite.</p>
+<p><strong>The Lorentzian form of inertia $(2,1)$.</strong> The isotropic vectors form the <strong>null cone</strong> $\{q=0\}$, a double cone with vertex $0$; the <strong>null lines</strong> are the generators of the cone, each equal to its own orthogonal complement ($L=L^{\perp}$). A plane is <strong>null</strong> (degenerate) when it contains a null line; a plane of signature $(1,1)$ contains two null lines. Maximal totally isotropic subspaces are the null lines.</p>
+<p><strong>Summary.</strong> The subspaces of $\mathbb{R}^{3}$ are $\{0\}$, the lines ($\mathbb{RP}^{2}$), the planes ($\mathbb{RP}^{2}$ by duality) and $\mathbb{R}^{3}$; two planes meet in a line, two lines can be skew; a plane is the kernel of a functional; for the Euclidean form the orthogonal complement of a line is a plane and of a plane a line, with no nonzero isotropic vectors; for the Lorentzian $(2,1)$ the null lines are self-orthogonal.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

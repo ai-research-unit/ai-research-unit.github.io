@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Polynomial Maps of $\mathbb{C}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the iteration of polynomial maps: the filled Julia set, the Julia set, the Fatou set, the degree growth and the dynamical degree, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-polynomial-maps-of-math0"><strong>The Polynomial Maps of $\mathbb{C}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the iteration of polynomial maps $F:\mathbb C^{2}\to\mathbb C^{2}$: the filled Julia set, the Julia set, the Fatou set, the degree growth and the dynamical degree, the Hénon maps cited to Duo-Complex Numbers, and the exceptional case of polynomial automorphisms. The space is <em>The Complex Two-Dimensional Space</em>; the automorphisms are <em>The Affine and Polynomial Automorphisms of $\mathbb{C}^{2}$</em>; the Hénon maps are <em>The Hénon Maps</em> in Duo-Complex Numbers. The general theory is <em>Complex Dynamics in Several Variables</em> and <em>Polynomial Automorphisms</em>.</p>
+<p><strong>Iteration of a polynomial map in two complex variables produces filled Julia sets; for a Hénon map the degree grows exponentially, while for an elementary automorphism it grows polynomially.</strong></p>
+<h2 id="iteration-and-julia-sets">Iteration and Julia Sets</h2>
+<p><strong>The filled Julia set is the set of points with bounded orbit; the Julia set is its boundary.</strong></p>
+<p><strong>Definition.</strong> Let $F:\mathbb C^{2}\to\mathbb C^{2}$ be a polynomial map and $F^{n}$ its $n$-fold iterate. The <strong>filled Julia set</strong> is
+$$
+K(F)=\{Q\in\mathbb C^{2}:\{F^{n}(Q)\}_{n\ge0}\text{ is bounded}\},
+$$
+the <strong>Julia set</strong> is $J(F)=\partial K(F)$, and the <strong>Fatou set</strong> is $\mathbb C^{2}\setminus J(F)$.</p>
+<p><strong>Proposition (basic properties).</strong> $K(F)$ is closed; if the leading homogeneous part of $F$ vanishes only at $0$, then $K(F)$ is compact. The Julia set $J(F)$ is closed and completely invariant under $F$ and $F^{-1}$ in the sense of the dynamics, and $F$ is continuous on $\mathbb C^{2}$.</p>
+<p><em>Proof.</em> Bounded orbits form a closed set by continuity; compactness follows from the growth estimate for large $\lVert Q\rVert$; complete invariance follows from the definition.</p>
+<h2 id="degree-growth-and-the-dynamical-degree">Degree Growth and the Dynamical Degree</h2>
+<p><strong>For an automorphism of $\mathbb C^{2}$ the degree sequence $d_{n}=\deg F^{n}$ satisfies a linear recurrence; the dynamical degree is its exponential growth rate.</strong></p>
+<p><strong>Definition.</strong> For a polynomial automorphism $F$ of $\mathbb C^{2}$ let $d_{n}=\deg F^{n}$; the <strong>dynamical degree</strong> is
+$$
+\lambda(F)=\lim_{n\to\infty}d_{n}^{1/n}.
+$$</p>
+<p><strong>Theorem (the degree sequence).</strong> For a polynomial automorphism $F$ of $\mathbb C^{2}$ the sequence $d_{n}$ satisfies a linear recurrence with constant coefficients, and the dynamical degree $\lambda(F)$ is a real algebraic number. For a Hénon map the growth is exponential, $d_{n}=d^{n}$ for the degree $d$ of the map; for an elementary automorphism the growth is polynomial.</p>
+<p><em>Proof.</em> The degree is the degree of the pullback on the hyperplane class of the compactification; the induced linear map on the Picard group has finite dimension, so its powers satisfy a linear recurrence; the growth rate is its spectral radius. A Hénon map has degree $d$ and $d_{n}=d^{n}$; an elementary (triangular) automorphism has polynomially growing iterates.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The filled Julia set $K(F)$ is the set of points with bounded orbit; the Julia set is $J(F)=\partial K(F)$ and the Fatou set its complement.</li>
+<li>The degree sequence $d_{n}=\deg F^{n}$ of a polynomial automorphism satisfies a linear recurrence, giving a dynamical degree $\lambda(F)$ that is a real algebraic number.</li>
+<li>Hénon maps have exponential degree growth $d_{n}=d^{n}$; elementary automorphisms have polynomial degree growth.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>, for the space.</li>
+<li><a href="the-henon-maps.html">The Hénon Maps</a>, for the Hénon maps.</li>
+<li><a href="the-affine-and-polynomial-automorphisms-of-c2.html">The Affine and Polynomial Automorphisms of $\mathbb{C}^{2}$</a>, for the automorphisms.</li>
+<li><em>Complex Dynamics in Several Variables</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

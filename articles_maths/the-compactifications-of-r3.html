@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Compactifications of $\mathbb{R}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="The space has two standard compactifications: the one-point compactification, homeomorphic to the sphere, and the projective compactification, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-compactifications-of-math0"><strong>The Compactifications of $\mathbb{R}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The space $\mathbb{R}^{3}$ has two standard compactifications: the one-point compactification, homeomorphic to the sphere $S^{3}$, and the projective compactification, the projective space $\mathbb{RP}^{3}$ with the projective plane at infinity. This article treats both, the stereographic projection, the quotient pictures and the comparison. The space is <em>The Real Vector Space $\mathbb{R}^{3}$</em>; the general theory is <em>The Compactifications of $\mathbb{R}^{n}$</em>.</p>
+<h2 id="the-one-point-compactification">The One-Point Compactification</h2>
+<p><strong>Construction.</strong> $\widehat{\mathbb{R}}^{3}=\mathbb{R}^{3}\cup\{\infty\}$ with the opens of $\mathbb{R}^{3}$ and the sets $\{\infty\}\cup(\mathbb{R}^{3}\setminus K)$, $K$ compact. Since $\mathbb{R}^{3}$ is locally compact Hausdorff, this is compact Hausdorff, and $\mathbb{R}^{3}$ is open dense.</p>
+<p><strong>The identification with $S^{3}$.</strong> The <strong>stereographic projection</strong> from the north pole $N=(0,0,0,1)$ sends $(x_{1},x_{2},x_{3},x_{4})\in S^{3}\setminus\{N\}$ to
+$$
+\sigma(p)=\frac{(x_{1},x_{2},x_{3})}{1-x_{4}}\in\mathbb{R}^{3},
+$$
+with inverse $x\mapsto\bigl(\frac{2x}{1+\lVert x\rVert^{2}},\frac{\lVert x\rVert^{2}-1}{\lVert x\rVert^{2}+1}\bigr)$; it extends to $\widehat{\mathbb{R}}^{3}\cong S^{3}$ with $\infty\mapsto N$. So
+$$
+\widehat{\mathbb{R}}^{3}=S^{3}.
+$$</p>
+<p><strong>At infinity.</strong> A sequence $x_{n}$ converges to $\infty$ iff $\lVert x_{n}\rVert\to\infty$; the point $\infty$ is the unique end of $\mathbb{R}^{3}$. The compactification adds one point, and $S^{3}$ is simply connected.</p>
+<p><strong>The conformal reading.</strong> The stereographic projection is conformal; it sends spheres through $N$ to planes and spheres not through $N$ to spheres. The compactified space $S^{3}$ is the conformal compactification of $\mathbb{R}^{3}$: the Möbius transformations of $\mathbb{R}^{3}$ are the conformal automorphisms of $S^{3}$ (Liouville's theorem).</p>
+<h2 id="the-projective-compactification">The Projective Compactification</h2>
+<p><strong>Construction.</strong> $\mathbb{RP}^{3}=(\mathbb{R}^{4}\setminus\{0\})/\mathbb{R}^{\times}$, the space of lines through the origin in $\mathbb{R}^{4}$. The affine chart $x_{4}\neq0$ identifies with $\mathbb{R}^{3}$ via $x\mapsto[(x,1)]$; the complement is the <strong>plane at infinity</strong> $\{x_{4}=0\}/\mathbb{R}^{\times}=\mathbb{RP}^{2}$. So
+$$
+\mathbb{RP}^{3}=\mathbb{R}^{3}\cup\mathbb{RP}^{2},
+$$
+with $\mathbb{R}^{3}$ open dense and $\mathbb{RP}^{2}$ a projective plane at infinity.</p>
+<p><strong>The quotient picture and the group.</strong> $\mathbb{RP}^{3}=S^{3}/\{\pm1\}$ is the quotient of the one-point compactification by the antipodal map; $\mathbb{RP}^{3}$ is compact, connected, orientable, with $\pi_{1}(\mathbb{RP}^{3})=\mathbb{Z}/2$, and it is diffeomorphic to $\mathrm{SO}(3)$ (<em>The Matrix Groups on $\mathbb{R}^{3}$</em>). It carries a split quaternionic structure? No: it is the space of rotations of $\mathbb{R}^{3}$, which is the same as the space of lines through the origin in the quaternions (cited to the quaternion category).</p>
+<p><strong>The geometry at infinity.</strong> The plane at infinity $\mathbb{RP}^{2}$ is the space of directions of lines of $\mathbb{R}^{3}$; parallel planes in $\mathbb{R}^{3}$ meet in a line of $\mathbb{RP}^{2}$ and parallel lines in a point of it; every two planes of $\mathbb{RP}^{3}$ meet in a line and every two lines in a point. The affine space is the complement of a hyperplane.</p>
+<h2 id="the-two-compactifications-compared">The Two Compactifications Compared</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>compactification</th>
+<th>added set</th>
+<th>topology</th>
+<th>$\pi_{1}$</th>
+<th>relation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>one-point: $S^{3}$</td>
+<td>one point $\infty$</td>
+<td>compact</td>
+<td>$0$</td>
+<td>stereographic; conformal</td>
+</tr>
+<tr>
+<td>projective: $\mathbb{RP}^{3}$</td>
+<td>a plane $\mathbb{RP}^{2}$</td>
+<td>compact, orientable</td>
+<td>$\mathbb{Z}/2$</td>
+<td>quotient $S^{3}\to\mathbb{RP}^{3}$; $\mathrm{SO}(3)$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Differences.</strong> The one-point compactification adds the single end of $\mathbb{R}^{3}$; the projective one adds one point per direction of lines, the projective plane. The map $S^{3}\to\mathbb{RP}^{3}$ is the twofold cover, restricting to the identity on $\mathbb{R}^{3}$. The compactifications agree at $n=1$ ($S^{1}=\mathbb{RP}^{1}$) and differ at $n\ge2$.</p>
+<p><strong>The ball compactification.</strong> The closed ball $D^{3}$ is another compactification, containing $\mathbb{R}^{3}$ as the open ball via $x\mapsto x/(1+\lVert x\rVert)$; its boundary $S^{2}$ is the sphere of directions at infinity and identifies with the boundary of the radial compactification. The one-point compactification identifies $S^{2}$ to a point, yielding $S^{3}$.</p>
+<p><strong>Summary.</strong> The one-point compactification of $\mathbb{R}^{3}$ is $S^{3}$ via stereographic projection, with a single point at infinity; the projective compactification is $\mathbb{RP}^{3}=\mathbb{R}^{3}\cup\mathbb{RP}^{2}$, with the plane at infinity, orientable with $\pi_{1}=\mathbb{Z}/2$ and diffeomorphic to $\mathrm{SO}(3)$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Differential Calculus on $\mathbb{R}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="On the differential of a map at a point is a linear map, represented by the Jacobian matrix, and the local theorems (inverse, implicit function, Taylor)…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="differential-calculus-on-math0"><strong>Differential Calculus on $\mathbb{R}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>On $\mathbb{R}^{2}$ the differential of a map at a point is a linear map $\mathbb{R}^{2}\to\mathbb{R}^{2}$, represented by the $2\times2$ Jacobian matrix, and the local theorems (inverse, implicit function, Taylor) take the form of statements about this matrix and the Hessian. This article treats the derivative and the Jacobian, the local theorems, the vector analysis and the change of variables. The space is <em>The Real Vector Space $\mathbb{R}^{2}$</em>; the general theory is <em>Differential Calculus on Normed Spaces</em>.</p>
+<h2 id="the-derivative-and-the-jacobian">The Derivative and the Jacobian</h2>
+<p><strong>The Fréchet derivative.</strong> A map $F:\mathbb{R}^{2}\to\mathbb{R}^{2}$ is differentiable at $a$ if there is a linear map $DF(a):\mathbb{R}^{2}\to\mathbb{R}^{2}$ with $F(a+h)=F(a)+DF(a)h+o(\lVert h\rVert)$. The map $DF(a)$ is represented in the standard basis by the <strong>Jacobian</strong>
+$$
+J_{F}(a)=\begin{pmatrix}\partial_{1}F_{1}(a)&amp;\partial_{2}F_{1}(a)\\ \partial_{1}F_{2}(a)&amp;\partial_{2}F_{2}(a)\end{pmatrix},
+$$
+whose columns are the partial derivatives $\partial_{1}F,\partial_{2}F$.</p>
+<p><strong>Partial and directional derivatives.</strong> $\partial_{i}F=\lim_{t\to0}\frac{F(a+te_{i})-F(a)}{t}$; the directional derivative in a direction $v$ is $DF(a)v$. All partial derivatives exist and are continuous ($C^{1}$) exactly when $F$ is continuously differentiable.</p>
+<p><strong>The chain rule.</strong> For $G:\mathbb{R}^{2}\to\mathbb{R}^{2}$ differentiable at $F(a)$ and $F$ at $a$, $D(G\circ F)(a)=DG(F(a))\,DF(a)$: the product of the $2\times2$ matrices.</p>
+<p><strong>The gradient.</strong> For a scalar $f:\mathbb{R}^{2}\to\mathbb{R}$, $\nabla f=(\partial_{1}f,\partial_{2}f)$ and $Df(a)v=\nabla f(a)\cdot v$; the gradient is orthogonal to the level curve.</p>
+<h2 id="the-local-theorems">The Local Theorems</h2>
+<p><strong>The inverse function theorem.</strong> If $F$ is $C^{1}$ near $a$ and $J_{F}(a)$ is invertible ($\det J_{F}(a)\neq0$), then $F$ is a local diffeomorphism: there are neighbourhoods $U$ of $a$ and $V$ of $F(a)$ with $F|_{U}:U\to V$ a bijection whose inverse is $C^{1}$, with $D(F^{-1})(F(a))=J_{F}(a)^{-1}$.</p>
+<p><strong>The implicit function theorem.</strong> If $F:\mathbb{R}^{2}\times\mathbb{R}\to\mathbb{R}$ is $C^{1}$ near $(a,b)$ with $F(a,b)=0$ and $\partial_{y}F(a,b)\neq0$, then there is a unique $C^{1}$ function $y$ on a neighbourhood of $a$ with $y(a)=b$ and $F(x,y(x))=0$; $y'(a)=-\partial_{x}F/\partial_{y}F$. The geometric form: a regular level set of a map $\mathbb{R}^{2}\to\mathbb{R}$ is a smooth curve.</p>
+<p><strong>Taylor and critical points.</strong> For $f$ of class $C^{2}$,
+$$
+f(a+h)=f(a)+\nabla f(a)\cdot h+\tfrac12 h^{\mathsf T}H(a)\,h+o(\lVert h\rVert^{2}),
+$$
+with the Hessian $H(a)=\bigl(\partial_{i}\partial_{j}f(a)\bigr)$ a symmetric $2\times2$ matrix. At a critical point ($\nabla f=0$) the discriminant $\det H$ decides the type: $\det H&gt;0$ and $\operatorname{tr}H&gt;0$ is a minimum, $\det H&gt;0$ and $\operatorname{tr}H&lt;0$ a maximum, $\det H&lt;0$ a saddle; $\det H=0$ is the degenerate case. The Morse lemma: at a nondegenerate critical point $f$ is, in suitable coordinates, a quadratic form of the same inertia.</p>
+<h2 id="vector-analysis-and-change-of-variables">Vector Analysis and Change of Variables</h2>
+<p><strong>The operators.</strong> $\operatorname{grad}f=(\partial_{1}f,\partial_{2}f)$, $\operatorname{div}F=\partial_{1}F_{1}+\partial_{2}F_{2}$, the scalar <strong>curl</strong> $\operatorname{curl}F=\partial_{1}F_{2}-\partial_{2}F_{1}$, and the Laplacian $\Delta f=\partial_{1}^{2}f+\partial_{2}^{2}f$. For a vector field $F=(P,Q)$ a potential $f$ with $\nabla f=F$ exists locally iff $\operatorname{curl}F=0$.</p>
+<p><strong>Green's theorem.</strong> For a positively oriented Jordan curve $\gamma$ bounding a region $\Omega$ and a $C^{1}$ field $F$,
+$$
+\oint_{\gamma}F\cdot dx=\iint_{\Omega}(\partial_{1}Q-\partial_{2}P)\,dx_{1}dx_{2},
+$$
+the two-dimensional Stokes theorem; the divergence theorem is $\oint_{\gamma}F\cdot n\,ds=\iint_{\Omega}\operatorname{div}F$.</p>
+<p><strong>The change of variables.</strong> For a diffeomorphism $F:U\to V$ of open sets,
+$$
+\int_{V} g(y)\,dy=\int_{U}g(F(x))\,\lvert\det J_{F}(x)\rvert\,dx.
+$$
+In polar coordinates $F(r,\theta)=(r\cos\theta,r\sin\theta)$ the Jacobian is $r$, so $dx_{1}dx_{2}=r\,dr\,d\theta$; in general $\lvert\det J_{F}\rvert$ is the area distortion.</p>
+<p><strong>Summary.</strong> On $\mathbb{R}^{2}$ the derivative is a $2\times2$ Jacobian matrix, with the chain rule as matrix product; an invertible Jacobian gives a local diffeomorphism and a nonzero partial derivative solves a scalar equation implicitly; the Hessian classifies the nondegenerate critical points, Green's theorem is the Stokes theorem of the plane, and the change of variables uses the Jacobian determinant.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

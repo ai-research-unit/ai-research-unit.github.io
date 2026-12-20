@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Algebra Axioms of the Duo-Complex Algebra — Biquaternion Universe</title>
+  <meta name="description" content="This article verifies the axioms of the duo-complex algebra, the basis and the relations The algebra is associative and noncommutative over; it has no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-algebra-axioms-of-the-duo-complex-algebra"><strong>The Algebra Axioms of the Duo-Complex Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article verifies the axioms of the duo-complex algebra $\mathcal{D}$, the basis $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}$ and the relations
+$$
+\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}},\qquad
+\Pi_{\mathrm{id}}\Pi_{\mathrm{nil}}=0,\qquad
+\Pi_{\mathrm{nil}}\Pi_{\mathrm{id}}=\Pi_{\mathrm{nil}},\qquad
+\Pi_{\mathrm{nil}}^{2}=0.
+$$
+The algebra is associative and noncommutative over $\mathbb{C}$; it has no two-sided unit and no left identity, and its right identities form the affine line $\Pi_{\mathrm{id}}+\mathbb{C}\Pi_{\mathrm{nil}}$. Its centre is zero and it is not semisimple.</p>
+<h2 id="the-vector-space-and-bilinearity">The Vector Space and Bilinearity</h2>
+<p><strong>The algebra is a complex vector space of dimension two, and the product is $\mathbb{C}$-bilinear.</strong></p>
+<p><strong>Proposition (bilinearity).</strong> For all $Q,Q_1,Q_2,R\in\mathcal{D}$ and $\lambda\in\mathbb{C}$,
+$$
+Q(R_1+R_2)=QR_1+QR_2,\qquad (Q_1+Q_2)R=Q_1R+Q_2R,
+$$
+$$
+Q(\lambda R)=\lambda(QR),\qquad (\lambda Q)R=\lambda(QR).
+$$</p>
+<p><em>Proof.</em> Expand the product formula
+$$
+Q_1Q_2=Q_{1\mathrm{id}}Q_{2\mathrm{id}}\Pi_{\mathrm{id}}+Q_{1\mathrm{nil}}Q_{2\mathrm{id}}\Pi_{\mathrm{nil}}
+$$
+in each slot; the identifications follow from componentwise addition and scalar multiplication in $\mathbb{C}^{2}$. ∎</p>
+<p><strong>Proposition (dimension).</strong> The algebra has dimension $2$ over $\mathbb{C}$ and dimension $4$ over $\mathbb{R}$.</p>
+<p><em>Proof.</em> The two basis elements $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}$ are complex-linearly independent; restricting scalars to $\mathbb{R}$ doubles the dimension. ∎</p>
+<h2 id="associativity">Associativity</h2>
+<p><strong>The product is associative.</strong></p>
+<p><strong>Theorem.</strong> For all $Q_1,Q_2,Q_3\in\mathcal{D}$,
+$$
+(Q_1Q_2)Q_3=Q_1(Q_2Q_3).
+$$</p>
+<p><em>Proof.</em> From the product formula,
+$$
+Q_1Q_2=Q_{1\mathrm{id}}Q_{2\mathrm{id}}\Pi_{\mathrm{id}}
++Q_{1\mathrm{nil}}Q_{2\mathrm{id}}\Pi_{\mathrm{nil}},
+$$
+and then
+$$
+(Q_1Q_2)Q_3
+=Q_{1\mathrm{id}}Q_{2\mathrm{id}}Q_{3\mathrm{id}}\Pi_{\mathrm{id}}
++Q_{1\mathrm{nil}}Q_{2\mathrm{id}}Q_{3\mathrm{id}}\Pi_{\mathrm{nil}}.
+$$
+The same computation with $Q_2Q_3$ in place of $Q_2$ gives $Q_1(Q_2Q_3)$ equal to the same expression. ∎</p>
+<h2 id="noncommutativity">Noncommutativity</h2>
+<p><strong>The algebra is not commutative.</strong></p>
+<p><strong>Proposition.</strong> For all $Q_1,Q_2\in\mathcal{D}$,
+$$
+Q_1Q_2-Q_2Q_1
+=\bigl(Q_{1\mathrm{nil}}Q_{2\mathrm{id}}-Q_{2\mathrm{nil}}Q_{1\mathrm{id}}\bigr)\Pi_{\mathrm{nil}}.
+$$</p>
+<p><em>Proof.</em> Subtract the product formula for $Q_2Q_1$ from that for $Q_1Q_2$. ∎</p>
+<p><strong>Corollary.</strong> The algebra is commutative on the line $\mathbb{C}\Pi_{\mathrm{nil}}$, but $\Pi_{\mathrm{nil}}\Pi_{\mathrm{id}}=\Pi_{\mathrm{nil}}$ and $\Pi_{\mathrm{id}}\Pi_{\mathrm{nil}}=0$, so $\Pi_{\mathrm{id}}$ and $\Pi_{\mathrm{nil}}$ do not commute.</p>
+<h2 id="the-identities-and-the-unit">The Identities and the Unit</h2>
+<p><strong>The algebra has right identities and no left identity.</strong></p>
+<p><strong>Theorem (the right identities).</strong> An element $E$ satisfies $QE=Q$ for all $Q$ if and only if
+$$
+E=\Pi_{\mathrm{id}}+\lambda\Pi_{\mathrm{nil}},\qquad \lambda\in\mathbb{C}.
+$$</p>
+<p><em>Proof.</em> Write $E=E_{\mathrm{id}}\Pi_{\mathrm{id}}+E_{\mathrm{nil}}\Pi_{\mathrm{nil}}$. Then
+$$
+QE=Q_{\mathrm{id}}E_{\mathrm{id}}\Pi_{\mathrm{id}}
++Q_{\mathrm{nil}}E_{\mathrm{id}}\Pi_{\mathrm{nil}}.
+$$
+This equals $Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}$ for all $Q$ exactly when $E_{\mathrm{id}}=1$; the coefficient $E_{\mathrm{nil}}$ is free. ∎</p>
+<p><strong>Theorem (no left identity).</strong> There is no $F\in\mathcal{D}$ with $FQ=Q$ for every $Q$. In particular $\mathcal{D}$ has no two-sided unit.</p>
+<p><em>Proof.</em> The formula $FQ=Q_{\mathrm{id}}F$ shows that $FQ$ lies in the line $\mathbb{C}F$. If $FQ=Q$ for all $Q$, then the whole two-dimensional algebra would lie in the one-dimensional line $\mathbb{C}F$, impossible. ∎</p>
+<p><strong>The constant term is therefore taken in the unitisation.</strong> The unitisation of $\mathcal{D}$ is the lower triangular matrix algebra $T_2(\mathbb{C})$ of dimension three; it is <em>The Unitisation and the Matrix Model of the Duo-Complex Algebra</em>.</p>
+<h2 id="the-centre">The Centre</h2>
+<p><strong>The centre is zero.</strong></p>
+<p><strong>Theorem.</strong> The centre
+$$
+Z(\mathcal{D})=\{Q\in\mathcal{D}:QR=RQ\text{ for all }R\in\mathcal{D}\}
+$$
+is $\{0\}$.</p>
+<p><em>Proof.</em> Suppose $Q$ commutes with $\Pi_{\mathrm{id}}$. Then
+$$
+Q\Pi_{\mathrm{id}}=Q,\qquad \Pi_{\mathrm{id}}Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}},
+$$
+so $Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}$ and $Q_{\mathrm{nil}}=0$. If in addition $Q$ commutes with $\Pi_{\mathrm{nil}}$, then
+$$
+Q\Pi_{\mathrm{nil}}=0,\qquad \Pi_{\mathrm{nil}}Q=Q_{\mathrm{id}}\Pi_{\mathrm{nil}},
+$$
+so $Q_{\mathrm{id}}=0$. Hence $Q=0$. ∎</p>
+<h2 id="the-nilradical-and-non-semisimplicity">The Nilradical and Non-Semisimplicity</h2>
+<p><strong>The nilradical is the line $\mathbb{C}\Pi_{\mathrm{nil}}$, and the algebra is not semisimple.</strong></p>
+<p><strong>Proposition.</strong> The set $\mathcal{N}=\mathbb{C}\Pi_{\mathrm{nil}}$ is a two-sided ideal and satisfies $\mathcal{N}^{2}=0$.</p>
+<p><em>Proof.</em> For $Q\in\mathcal{D}$ and $R\in\mathcal{N}$, write $R=R_{\mathrm{nil}}\Pi_{\mathrm{nil}}$. Then
+$$
+QR=Q_{\mathrm{id}}R_{\mathrm{nil}}\Pi_{\mathrm{nil}}+Q_{\mathrm{nil}}R_{\mathrm{nil}}\Pi_{\mathrm{nil}}^{2}
+=R_{\mathrm{nil}}Q_{\mathrm{id}}\Pi_{\mathrm{nil}}\in\mathcal{N},
+$$
+and
+$$
+RQ=R_{\mathrm{nil}}\Pi_{\mathrm{nil}}Q_{\mathrm{id}}\Pi_{\mathrm{id}}+R_{\mathrm{nil}}Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}^{2}
+=R_{\mathrm{nil}}Q_{\mathrm{id}}\Pi_{\mathrm{nil}}\in\mathcal{N}.
+$$
+The square is zero because $\Pi_{\mathrm{nil}}^{2}=0$. ∎</p>
+<p><strong>Theorem (the quotient).</strong> The quotient $\mathcal{D}/\mathbb{C}\Pi_{\mathrm{nil}}$ is isomorphic to $\mathbb{C}$. The kernel map
+$$
+\chi:\mathcal{D}\longrightarrow\mathbb{C},\qquad \chi(Q)=Q_{\mathrm{id}},
+$$
+is the unique nonzero algebra homomorphism $\mathcal{D}\to\mathbb{C}$.</p>
+<p><em>Proof.</em> The map $\chi$ is a homomorphism because the first coordinate of $Q_1Q_2$ is $Q_{1\mathrm{id}}Q_{2\mathrm{id}}$. It is surjective and its kernel is $\mathbb{C}\Pi_{\mathrm{nil}}$, so it induces the displayed isomorphism. Any homomorphism $\psi$ to $\mathbb{C}$ kills the nilradical, since $\psi(\Pi_{\mathrm{nil}})^{2}=0$ forces $\psi(\Pi_{\mathrm{nil}})=0$; then $\psi(Q)=\psi(Q_{\mathrm{id}}\Pi_{\mathrm{id}})=Q_{\mathrm{id}}\psi(\Pi_{\mathrm{id}})$, and $\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}}$ forces $\psi(\Pi_{\mathrm{id}})\in\{0,1\}$. The zero map is the trivial homomorphism, so $\chi$ is the unique nonzero one. ∎</p>
+<p><strong>Corollary (not semisimple).</strong> The algebra $\mathcal{D}$ is not semisimple, because $\mathbb{C}\Pi_{\mathrm{nil}}$ is a nonzero nilpotent two-sided ideal.</p>
+<h2 id="summary">Summary</h2>
+<p>The duo-complex algebra is a two-dimensional complex vector space with the associative bilinear product
+$$
+Q_1Q_2=Q_{1\mathrm{id}}Q_{2\mathrm{id}}\,\Pi_{\mathrm{id}}
++Q_{1\mathrm{nil}}Q_{2\mathrm{id}}\,\Pi_{\mathrm{nil}}.
+$$
+It is noncommutative, has no two-sided unit and no left identity, and has the right identities $\Pi_{\mathrm{id}}+\mathbb{C}\Pi_{\mathrm{nil}}$. Its centre is zero. The nilradical is $\mathbb{C}\Pi_{\mathrm{nil}}$, the quotient is $\mathbb{C}$ through the unique nonzero character $\chi(Q)=Q_{\mathrm{id}}$, and the algebra is not semisimple.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal{D}$</td>
+<td>the duo-complex algebra</td>
+</tr>
+<tr>
+<td>$\Pi_{\mathrm{id}}+\mathbb{C}\Pi_{\mathrm{nil}}$</td>
+<td>the set of right identities</td>
+</tr>
+<tr>
+<td>$Z(\mathcal{D})=0$</td>
+<td>the centre</td>
+</tr>
+<tr>
+<td>$\mathcal{N}=\mathbb{C}\Pi_{\mathrm{nil}}$</td>
+<td>the nilradical, $\mathcal{N}^{2}=0$</td>
+</tr>
+<tr>
+<td>$\chi(Q)=Q_{\mathrm{id}}$</td>
+<td>the unique nonzero character</td>
+</tr>
+<tr>
+<td>$\mathcal{D}/\mathcal{N}\cong\mathbb{C}$</td>
+<td>the quotient by the nilradical</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="duo-complex-numbers.html">Duo-Complex Numbers</a>, the entry article.</li>
+<li><a href="the-element-and-the-multiplication-of-the-duo-complex-algebra.html">The Element and the Multiplication of the Duo-Complex Algebra</a>, for the product and the powers in coordinates.</li>
+<li><a href="the-ideals-and-the-nilradical-of-the-duo-complex-algebra.html">The Ideals and the Nilradical of the Duo-Complex Algebra</a>, for the ideal lattice and the quotient.</li>
+<li><a href="the-unitisation-and-the-matrix-model-of-the-duo-complex-algebra.html">The Unitisation and the Matrix Model of the Duo-Complex Algebra</a>, for the construction of a unit.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

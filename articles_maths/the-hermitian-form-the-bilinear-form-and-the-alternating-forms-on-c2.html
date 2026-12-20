@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the three canonical forms on: the Hermitian form, the complex bilinear form, and the alternating forms. It records its Gram matrices…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-math0"><strong>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the three canonical forms on $\mathbb C^{2}$: the Hermitian form $H$, the complex bilinear form $B$, and the alternating forms. It records its Gram matrices, the identity $\Lambda^{2}(\mathbb C^{2})^{\ast}=(\Lambda^{2})^{\ast}$ one-dimensional, the area form $\omega=dQ_{1}\wedge dQ_{2}$ and the Pfaffian, the Hodge star, the isotropic cone of $B$, and the behaviour under $J$. The space is <em>The Complex Two-Dimensional Space</em>; the subgroups preserving the forms are <em>The Classical Groups of $\mathbb{C}^{2}$</em>; the general theory is <em>Hermitian Forms</em>, <em>Bilinear Forms</em> and <em>Exterior Algebra</em>.</p>
+<p><strong>On $\mathbb C^{2}$ the Hermitian form $H$ and the bilinear form $B$ both have identity Gram matrices; the space $\Lambda^{2}(\mathbb C^{2})^{\ast}$ of alternating $2$-forms is one-dimensional, spanned by $\omega$, and the Pfaffian of an alternating form is its single coefficient. The isotropic cone of $B$ is a pair of complex lines.</strong></p>
+<h2 id="the-hermitian-and-bilinear-forms">The Hermitian and Bilinear Forms</h2>
+<p><strong>Both forms have standard matrix $I_{2}$; the Hermitian form is sesquilinear and the bilinear form is symmetric.</strong></p>
+<p><strong>Definition.</strong> For $U=(U_{1},U_{2})$ and $V=(V_{1},V_{2})$ in $\mathbb C^{2}$,
+$$
+H(U,V)=\sum_{j=1}^{2}U_{j}\bar V_{j},\qquad B(U,V)=\sum_{j=1}^{2}U_{j}V_{j}.
+$$
+Their Gram matrices in the standard basis are both $I_{2}$.</p>
+<p><strong>Proposition (properties).</strong> $H$ is $\mathbb C$-linear in the first argument and conjugate-linear in the second, Hermitian ($H(V,U)=\overline{H(U,V)}$), and positive definite ($H(U,U)=\lVert U\rVert^{2}&gt;0$ for $U\neq0$). $B$ is symmetric and bilinear over $\mathbb C$, nondegenerate, and satisfies $B(U,U)=\sum U_{j}^{2}$. The two forms are related by $H(U,V)=B(U,\bar V)$, where the bar is coordinatewise conjugation.</p>
+<p><em>Proof.</em> All the assertions for $H$ are immediate from the definition and the properties of the complex modulus: $H(U,U)=U\bar U\ge0$ with equality iff $U=0$; symmetry up to conjugation is the identity $\overline{U_{j}\bar V_{j}}=V_{j}\bar U_{j}$. For $B$, symmetry and bilinearity are clear, and nondegeneracy follows from the identity matrix. The relation $H(U,V)=\sum U_{j}\bar V_{j}=B(U,\tau V)$ holds by definition.</p>
+<p><strong>Proposition (isotropic lines of $B$).</strong> The <strong>isotropic cone</strong> of $B$ is
+$$
+\{Q\in\mathbb C^{2}:Q_{1}^{2}+Q_{2}^{2}=0\}=\mathbb C(1,i)\cup\mathbb C(1,-i),
+$$
+the union of two distinct complex lines.</p>
+<p><em>Proof.</em> $Q_{1}^{2}+Q_{2}^{2}=(Q_{1}+iQ_{2})(Q_{1}-iQ_{2})$, so the zero set is the union of the two lines $Q_{1}=\mp iQ_{2}$.</p>
+<h2 id="the-alternating-forms-and-the-pfaffian">The Alternating Forms and the Pfaffian</h2>
+<p><strong>The space $\Lambda^{2}(\mathbb C^{2})^{\ast}$ is one-dimensional; every alternating $2$-form is a scalar multiple of the area form.</strong></p>
+<p><strong>Definition.</strong> A $2$-form $\alpha$ on $\mathbb C^{2}$ is <strong>alternating</strong> when $\alpha(U,U)=0$ for all $U$; equivalently $\alpha(U,V)=-\alpha(V,U)$. The <strong>area form</strong> is
+$$
+\omega=dQ_{1}\wedge dQ_{2},\qquad \omega(U,V)=U_{1}V_{2}-U_{2}V_{1}.
+$$</p>
+<p><strong>Theorem.</strong> $\Lambda^{2}(\mathbb C^{2})^{\ast}=\mathbb C\,\omega$, so every alternating $2$-form is $c\,\omega$ for a unique $c\in\mathbb C$. The <strong>Pfaffian</strong> $\operatorname{Pf}(\alpha)=c$ satisfies
+$$
+\operatorname{Pf}(\alpha)=\alpha(e_{1},e_{2}),\qquad \operatorname{Pf}(\alpha)^{2}=\det(\alpha_{ij}),
+$$
+where $\alpha_{ij}=\alpha(e_{i},e_{j})$ is the skew-symmetric matrix of $\alpha$. The Hodge star computed from $H$ preserves the line $\Lambda^{2}$ and acts there by $\pm1$.</p>
+<p><em>Proof.</em> An alternating bilinear form on a two-dimensional space is determined by its value on the single pair $(e_{1},e_{2})$; hence $\dim\Lambda^{2}(\mathbb C^{2})^{\ast}=1$ and $\omega$ spans it. The Pfaffian identity is the $2\times2$ case of $\det A=\operatorname{Pf}(A)^{2}$ for skew-symmetric matrices. The Hodge star on a two-dimensional Hermitian space acts on $\Lambda^{2}$ by the scalar $\sqrt{\det G}=1$.</p>
+<h2 id="behaviour-under-math69">Behaviour Under $J$</h2>
+<p><strong>Both the Hermitian and the alternating forms are invariant under $J$ in the appropriate sense; the bilinear form changes sign.</strong></p>
+<p><strong>Proposition.</strong> $H(JU,JV)=H(U,V)$; $\omega(JU,JV)=-\omega(U,V)$ and $B(JU,JV)=-B(U,V)$. On the real coordinates induced by $J$, the form $\omega$ is the Euclidean area form and $B$ is the complexification of the Euclidean quadratic form.</p>
+<p><em>Proof.</em> $H(iU,iV)=\sum iU_{j}(-i)\bar V_{j}=H(U,V)$; $\omega(iU,iV)=i^{2}\omega(U,V)=-\omega(U,V)$; $B(iU,iV)=i^{2}B(U,V)=-B(U,V)$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$H(U,V)=\sum U_{j}\bar V_{j}$ and $B(U,V)=\sum U_{j}V_{j}$ have Gram matrices $I_{2}$; $H$ is positive definite Hermitian and $B$ is nondegenerate symmetric.</li>
+<li>The isotropic cone of $B$ is the union of the two complex lines $\mathbb C(1,i)$ and $\mathbb C(1,-i)$.</li>
+<li>$\Lambda^{2}(\mathbb C^{2})^{\ast}=\mathbb C\omega$ is one-dimensional, with $\operatorname{Pf}(c\omega)=c$ and $\operatorname{Pf}(\alpha)^{2}=\det(\alpha_{ij})$; the Hodge star is the identity on $\Lambda^{2}$.</li>
+<li>$H$ is invariant under $J$, while $\omega$ and $B$ change sign.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>, for the space.</li>
+<li><a href="the-dual-of-c2-and-the-sesquilinear-pairing.html">The Dual of $\mathbb{C}^{2}$ and the Sesquilinear Pairing</a>, for the dual forms.</li>
+<li><a href="the-exterior-square-and-the-symplectic-form-on-c2.html">The Exterior Square and the Symplectic Form on $\mathbb{C}^{2}$</a>, for the exterior algebra.</li>
+<li><em>Hermitian Forms</em> and <em>Bilinear Forms</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

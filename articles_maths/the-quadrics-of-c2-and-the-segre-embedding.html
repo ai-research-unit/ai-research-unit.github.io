@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Quadrics of $\mathbb{C}^{2}$ and the Segre Embedding — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the quadrics of by rank, the classification of the bilinear forms on, the Segre embedding, and the Veronese embedding of into. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-quadrics-of-math0-and-the-segre-embedding"><strong>The Quadrics of $\mathbb{C}^{2}$ and the Segre Embedding</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the quadrics of $\mathbb C^{2}$ by rank, the classification of the bilinear forms on $\mathbb C^{2}$, the Segre embedding $\mathbb{CP}^{1}\times\mathbb{CP}^{1}\hookrightarrow\mathbb{CP}^{3}$, and the Veronese embedding of $\mathbb{CP}^{1}$ into $\mathbb{CP}^{2}$. The space is <em>The Complex Two-Dimensional Space</em>; the forms are <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{2}$</em>; the projective line is <em>The Complex Projective Space $\mathbb{CP}^{1}$</em>; the tensor square is <em>The Tensor Square of $\mathbb{C}^{2}$</em>. The general theory is <em>Quadrics</em> and <em>Segre and Veronese Embeddings</em>.</p>
+<p><strong>A quadratic form on $\mathbb C^{2}$ has rank $0,1$ or $2$; the projective quadric is a double line for rank $1$ and a pair of points for rank $2$. The Segre embedding realises $\mathbb{CP}^{1}\times\mathbb{CP}^{1}$ as a smooth quadric surface in $\mathbb{CP}^{3}$; the Veronese embedding realises $\mathbb{CP}^{1}$ as a smooth conic in $\mathbb{CP}^{2}$.</strong></p>
+<h2 id="quadrics-and-the-rank-stratification">Quadrics and the Rank Stratification</h2>
+<p><strong>Over $\mathbb C$, a quadratic form on $\mathbb C^{2}$ is classified by its rank.</strong></p>
+<p><strong>Definition.</strong> A <strong>quadric</strong> in $\mathbb C^{2}$ is the zero set of a nonzero quadratic form $v\in\operatorname{Sym}^{2}(\mathbb C^{2})^{\ast}$; a <strong>projective quadric</strong> in $\mathbb{CP}^{1}$ is the zero set of a nonzero binary quadratic form.</p>
+<p><strong>Proposition (rank stratification).</strong> Over $\mathbb C$ every nonzero quadratic form on $\mathbb C^{2}$ is equivalent under $\mathrm{GL}_{2}(\mathbb C)$ to $x_{1}^{2}+x_{2}^{2}$ (rank $2$) or to $x_{1}^{2}$ (rank $1$). The zero set is respectively a pair of distinct lines through the origin and a double line; in $\mathbb{CP}^{1}$ the projective quadric is a pair of distinct points (rank $2$) or a double point (rank $1$), and every pair of points in $\mathbb{CP}^{1}$ arises this way.</p>
+<p><em>Proof.</em> Over an algebraically closed field symmetric bilinear forms are classified by rank; in rank $2$ the form factors as $(x_{1}+ix_{2})(x_{1}-ix_{2})$, giving two lines, and in rank $1$ it is a square. The projective zero set of a product of two distinct linear forms is the two corresponding points of $\mathbb{CP}^{1}$.</p>
+<h2 id="the-segre-embedding">The Segre Embedding</h2>
+<p><strong>The Segre embedding $\mathbb{CP}^{1}\times\mathbb{CP}^{1}\hookrightarrow\mathbb{CP}^{3}$ is a biholomorphism onto a smooth quadric surface with two rulings.</strong></p>
+<p><strong>Theorem (Segre embedding).</strong> The map
+$$
+\mathbb{CP}^{1}\times\mathbb{CP}^{1}\longrightarrow\mathbb{CP}^{3},\qquad
+([s:t],[u:v])\longmapsto[su:sv:tu:tv]
+$$
+is a biholomorphism onto the smooth quadric surface
+$$
+X_{0}X_{3}-X_{1}X_{2}=0
+$$
+in $\mathbb{CP}^{3}$. The images of the two factors are the two rulings by lines.</p>
+<p><em>Proof.</em> The map is well defined because the four products are bilinear and not all zero; its image satisfies the displayed relation. Conversely every point with $X_{0}X_{3}=X_{1}X_{2}\neq0$ is of the displayed form, and the inverse is regular on the quadric; restricting one factor gives the two families of lines.</p>
+<h2 id="the-veronese-embedding">The Veronese Embedding</h2>
+<p><strong>The Veronese map embeds $\mathbb{CP}^{1}$ as a smooth conic in $\mathbb{CP}^{2}$.</strong></p>
+<p><strong>Theorem (Veronese embedding).</strong> The map
+$$
+\mathbb{CP}^{1}\longrightarrow\mathbb{CP}^{2},\qquad [s:t]\longmapsto[s^{2}:st:t^{2}]
+$$
+is a biholomorphism onto the smooth conic $XZ-Y^{2}=0$ in $\mathbb{CP}^{2}$.</p>
+<p><em>Proof.</em> The three coordinates are the coefficients of the three monomials of degree $2$ and do not vanish simultaneously for $(s,t)\neq0$; the image satisfies $XZ=Y^{2}$ and the inverse is regular on the conic, with $[s:t]$ recovered from $[X:Y:Z]$ by $[X:Y]$ or $[Y:Z]$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Nonzero quadratic forms on $\mathbb C^{2}$ have rank $1$ or $2$; the projective quadric in $\mathbb{CP}^{1}$ is a double point or a pair of points.</li>
+<li>The Segre embedding realises $\mathbb{CP}^{1}\times\mathbb{CP}^{1}$ as the smooth quadric $X_{0}X_{3}-X_{1}X_{2}=0$ in $\mathbb{CP}^{3}$.</li>
+<li>The Veronese embedding realises $\mathbb{CP}^{1}$ as the smooth conic $XZ-Y^{2}=0$ in $\mathbb{CP}^{2}$.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>, for the carrier.</li>
+<li><a href="the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c2.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{2}$</a>, for the bilinear forms.</li>
+<li><a href="the-tensor-square-of-c2.html">The Tensor Square of $\mathbb{C}^{2}$</a>, for the tensor source.</li>
+<li><em>Quadrics</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the quadratic form on, its isotropic cone, the smooth conic in cut out by it — isomorphic to — the real picture, and the comparison…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-isotropic-cone-of-the-bilinear-form-on-math0"><strong>The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the quadratic form $B(Q)=\sum_{j=1}^{3}Q_{j}^{2}$ on $\mathbb{C}^{3}$, its isotropic cone $\mathcal C=\{Q:B(Q)=0\}$, the smooth conic in $\mathbb{CP}^{2}$ cut out by it — isomorphic to $\mathbb{CP}^{1}$ — the real picture, and the comparison with the null quadrics of the split-complex and split-quaternion algebras. The space is <em>The Complex Three-Dimensional Space</em>; the form is <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$</em>; the projective space is <em>The Complex Projective Space $\mathbb{CP}^{2}$</em>. The general theory is <em>Quadrics</em> and <em>Isotropic Cones</em>.</p>
+<p><strong>The isotropic cone in $\mathbb{C}^{3}$ is the union of the complex lines on which $B$ vanishes; it has complex dimension $2$ and an isolated singularity at the origin. Its projectivisation is a smooth conic in $\mathbb{CP}^{2}$, hence a copy of $\mathbb{CP}^{1}$.</strong></p>
+<h2 id="the-cone-and-its-projectivisation">The Cone and Its Projectivisation</h2>
+<p><strong>The cone is the affine quadric $Q_{1}^{2}+Q_{2}^{2}+Q_{3}^{2}=0$; its projectivisation is a smooth conic.</strong></p>
+<p><strong>Definition.</strong> The <strong>isotropic cone</strong> of $B$ is $\mathcal C=\{Q\in\mathbb{C}^{3}:Q_{1}^{2}+Q_{2}^{2}+Q_{3}^{2}=0\}$.</p>
+<p><strong>Proposition (singularity).</strong> $\mathcal C$ is an irreducible affine surface of complex dimension $2$ with an isolated singularity at $0$ and is smooth away from $0$. Its projectivisation
+$$
+C=\{[Q_{1}:Q_{2}:Q_{3}]\in\mathbb{CP}^{2}:Q_{1}^{2}+Q_{2}^{2}+Q_{3}^{2}=0\}
+$$
+is a smooth conic in $\mathbb{CP}^{2}$.</p>
+<p><em>Proof.</em> The gradient of $B$ is $2(Q_{1},Q_{2},Q_{3})$, vanishing only at $0$; the cone is the affine cone over $C$ with vertex $0$. The gradient condition on $C$ in $\mathbb{CP}^{2}$ is the same, so $C$ is smooth; the complex quadratic form of rank $3$ gives a nondegenerate conic.</p>
+<p><strong>Proposition (the conic is $\mathbb{CP}^{1}$).</strong> The conic $C$ is isomorphic to $\mathbb{CP}^{1}$.</p>
+<p><em>Proof.</em> Put $X=Q_{1}+iQ_{2}$, $Y=Q_{1}-iQ_{2}$, $Z=Q_{3}$; the equation becomes $XY+Z^{2}=0$. The map $\mathbb{CP}^{1}\to C$, $[s:t]\mapsto[s^{2}-t^{2}:i(s^{2}+t^{2}):2st]$ in the coordinates $(Q_{1},Q_{2},Q_{3})$, is a biholomorphism; equivalently, a smooth conic in $\mathbb{CP}^{2}$ is a rational curve of degree $2$.</p>
+<h2 id="the-real-picture">The Real Picture</h2>
+<p><strong>Over $\mathbb{R}$ the form is positive definite, so the real cone is only the origin; the complex cone is the cone over $C$.</strong></p>
+<p><strong>Proposition.</strong> The real points of $\mathcal C$ are $\{0\}$. The complex cone consists of the origin and the union of the complex lines $\mathbb C v$ for $v\in\mathcal C\setminus\{0\}$; the isotropic lines form the conic $C\cong\mathbb{CP}^{1}$.</p>
+<p><em>Proof.</em> For real $x_{1},x_{2},x_{3}$ the sum of squares $x_{1}^{2}+x_{2}^{2}+x_{3}^{2}$ vanishes only at $0$; over $\mathbb C$ there are nonzero solutions such as $(1,i,0)$. Each nonzero solution spans a complex line contained in $\mathcal C$ because $B$ is homogeneous of degree $2$.</p>
+<p><strong>Remark (comparison with the split algebras).</strong> The null quadric of the split-complex numbers is $a^{2}-b^{2}=0$, a pair of real lines; the null quadric of the split-quaternions is $q\bar q=0$, a real cone with many isotropic directions. The complex quadric $\mathcal C$ is the complexification of the definite real form, and its projectivisation is the smooth conic $C$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\mathcal C=\{Q:Q_{1}^{2}+Q_{2}^{2}+Q_{3}^{2}=0\}$ is an irreducible surface with an isolated singularity at $0$, smooth away from $0$.</li>
+<li>Its projectivisation is the smooth conic $C\subset\mathbb{CP}^{2}$, isomorphic to $\mathbb{CP}^{1}$.</li>
+<li>Over $\mathbb{R}$ the cone is only $\{0\}$; over $\mathbb{C}$ it is the cone over $C$.</li>
+<li>The definite real form contrasts with the indefinite null quadrics of the split-complex and split-quaternion algebras.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c3.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$</a>, for $B$.</li>
+<li><a href="the-complex-projective-space-cp2.html">The Complex Projective Space $\mathbb{CP}^{2}$</a>, for the plane of the conic.</li>
+<li><a href="the-quadrics-of-c3-and-the-segre-embedding.html">The Quadrics of $\mathbb{C}^{3}$ and the Segre Embedding</a>, for the rank stratification.</li>
+<li><em>Quadrics</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

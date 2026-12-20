@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Exterior Algebra and the Cross Product on $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the exterior algebra of the complex three-dimensional space: the degrees, the wedge product, the volume form and the Hodge star, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-exterior-algebra-and-the-cross-product-on-math0"><strong>The Exterior Algebra and the Cross Product on $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the exterior algebra of the complex three-dimensional space: the degrees $0,1,2,3$, the wedge product, the volume form and the Hodge star, the cross product of two vectors, its coordinates and identities, and the relation to the Lie algebras $\mathfrak{so}_{3}(\mathbb{C})$ and $\mathfrak{sl}_{2}(\mathbb{C})$.</p>
+<p>The space and the basis are <em>The Complex Three-Dimensional Space</em>; the forms are <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$</em>; the exterior square is <em>The Tensor Square of $\mathbb{C}^{3}$</em>; the group is <em>The Classical Groups of $\mathbb{C}^{3}$</em>. The general theory is <em>The Exterior Algebra</em>.</p>
+<p><strong>The dimensions are the first data.</strong> The exterior algebra is $\Lambda^{*}\mathbb{C}^{3}=\bigoplus_{k=0}^{3}\Lambda^{k}\mathbb{C}^{3}$, with $\dim\Lambda^{0}=1$, $\dim\Lambda^{1}=3$, $\dim\Lambda^{2}=3$, $\dim\Lambda^{3}=1$; the total dimension is $1+3+3+1=8=2^3$. The volume form identifies $\Lambda^{2}$ with $\Lambda^{1}$ and gives the cross product; the resulting Lie algebra $(\mathbb{C}^{3},\times)$ is isomorphic to $\mathfrak{so}_{3}(\mathbb{C})\cong\mathfrak{sl}_{2}(\mathbb{C})$, of dimension $3$.</p>
+<h2 id="the-exterior-algebra">The Exterior Algebra</h2>
+<p><strong>The exterior algebra is the quotient of the tensor algebra by the relations $Q\wedge Q=0$; the grades have dimensions $1,3,3,1$.</strong></p>
+<p><strong>Definition.</strong> The <strong>exterior algebra</strong> of $V=\mathbb{C}^{3}$ is the algebra $\Lambda^{*}V=\bigoplus_{k\ge0}\Lambda^{k}V$, where $\Lambda^{k}V$ is spanned by
+$$
+v_{1}\wedge\cdots\wedge v_{k},\qquad v_{1},\dots,v_{k}\in V,
+$$
+subject to bilinearity, associativity, and the <strong>exterior relation</strong>
+$$
+Q\wedge Q=0\qquad\text{for all }Q\in V,
+$$
+equivalently $Q\wedge R=-R\wedge Q$.</p>
+<p><strong>Proposition (the basis and the dimension).</strong> The vectors
+$$
+1;\qquad e_x,e_y,e_z;\qquad e_x\wedge e_y,\ e_x\wedge e_z,\ e_y\wedge e_z;\qquad e_x\wedge e_y\wedge e_z
+$$
+form a basis of $\Lambda^{*}V$; hence $\dim\Lambda^{k}V=1,3,3,1$ for $k=0,1,2,3$ and $\dim\Lambda^{*}V=8$.</p>
+<p><em>Proof.</em> The wedge of distinct basis vectors spans by bilinearity; any wedge with a repeated factor or a factor expressed twice vanishes or reorders to one of the listed wedges with a sign. The listed vectors are independent because they are the images of the independent exterior tensors in the tensor algebra $\bigotimes V$, where the quotient relations are imposed.</p>
+<p><strong>Proposition (the exterior relation, characteristic not two).</strong> For all $Q,R\in V$, $Q\wedge R=-R\wedge Q$; in particular $Q\wedge Q=0$. More generally, for forms and vectors of degrees $p$ and $q$,
+$$
+\alpha\wedge\beta=(-1)^{pq}\beta\wedge\alpha.
+$$</p>
+<p><em>Proof.</em> From $(Q+R)\wedge(Q+R)=0$ and $Q\wedge Q=R\wedge R=0$ one gets $Q\wedge R+R\wedge Q=0$. The general sign is the number of transpositions needed to move $q$ factors past $p$ factors.</p>
+<p><strong>Proposition (the top degree).</strong> $\Lambda^{3}V$ is one-dimensional, spanned by the <strong>volume form</strong> $\Omega=e_x\wedge e_y\wedge e_z$; for vectors $u,v,w$ with coordinate matrix $M=[u\ v\ w]$,
+$$
+u\wedge v\wedge w=\det(M)\,\Omega.
+$$</p>
+<p><em>Proof.</em> Bilinearity and alternation reduce to the determinant of the coefficient matrix; the determinant is the unique alternating trilinear form on $\mathbb{C}^{3}$ with value $1$ on the standard basis.</p>
+<h2 id="the-wedge-product-and-the-hodge-star">The Wedge Product and the Hodge Star</h2>
+<p><strong>The wedge product maps $\Lambda^{p}\times\Lambda^{q}$ to $\Lambda^{p+q}$; the Hodge star maps $\Lambda^{k}$ to $\Lambda^{3-k}$ and depends on the choice of the volume form and the standard bilinear form.</strong></p>
+<p><strong>Proposition (the product with a vector).</strong> For $u=u_1e_x+u_2e_y+u_3e_z$ and $v=v_1e_x+v_2e_y+v_3e_z$,
+$$
+u\wedge v=(u_1v_2-u_2v_1)e_x\wedge e_y+(u_1v_3-u_3v_1)e_x\wedge e_z+(u_2v_3-u_3v_2)e_y\wedge e_z.
+$$</p>
+<p><em>Proof.</em> Expand bilinearly and use $e_i\wedge e_i=0$, $e_j\wedge e_i=-e_i\wedge e_j$.</p>
+<p><strong>Definition (Hodge star).</strong> The <strong>Hodge star</strong> is the linear map $*:\Lambda^{k}V\to\Lambda^{3-k}V$ defined on the basis by
+$$
+*(e_x\wedge e_y\wedge e_z)=1,\qquad *(e_x\wedge e_y)=e_z,\qquad *(e_x\wedge e_z)=-e_y,\qquad *(e_y\wedge e_z)=e_x,
+$$
+$$
+*(1)=e_x\wedge e_y\wedge e_z,\qquad *(e_x)=e_y\wedge e_z,\qquad *(e_y)=-e_x\wedge e_z,\qquad *(e_z)=e_x\wedge e_y,
+$$
+and extended linearly. It satisfies $**=(-1)^{k(3-k)}$ on $\Lambda^{k}V$; in particular $**=I$ on $\Lambda^{1}$ and $\Lambda^{2}$, and $**=I$ on $\Lambda^{0}$ and $\Lambda^{3}$.</p>
+<p><em>Proof.</em> Each basis value is read from $e_i\wedge *(e_i)=\Omega$ and the orthonormal basis; applying $*$ twice returns the original basis element with the stated sign. For $k=1,2$ the exponent $k(3-k)=2$ is even, so $**=I$.</p>
+<h2 id="the-cross-product">The Cross Product</h2>
+<p><strong>The cross product is defined by $B(u\times v,w)=\Omega(u,v,w)$; in coordinates it is the usual vector product, and it is alternating and orthogonal to its factors.</strong></p>
+<p><strong>Definition.</strong> For $u,v\in V$, the <strong>cross product</strong> $u\times v\in V$ is the unique vector with
+$$
+B(u\times v,w)=\det(u,v,w)=\Omega(u,v,w)\qquad\text{for all }w\in V,
+$$
+where $B$ is the standard symmetric bilinear form.</p>
+<p><strong>Proposition (the coordinates).</strong> For $u=(u_1,u_2,u_3)$, $v=(v_1,v_2,v_3)$,
+$$
+u\times v=(u_2v_3-u_3v_2,\ u_3v_1-u_1v_3,\ u_1v_2-u_2v_1).
+$$</p>
+<p><em>Proof.</em> Put $w=e_x,e_y,e_z$ in the defining identity; the determinant of the matrix with columns $u,v,w$ gives the three components, and nondegeneracy of $B$ determines the vector.</p>
+<p><strong>Proposition (the identities).</strong> For all $u,v,w\in V$:
+1. $u\times v=-v\times u$, and $u\times u=0$;
+2. $B(u\times v,u)=B(u\times v,v)=0$;
+3. $B(u\times v,u\times v)=B(u,u)B(v,v)-B(u,v)^2$;
+4. $(u\times v)\times w=B(u,w)v-B(v,w)u$;
+5. $u\times(v\times w)+v\times(w\times u)+w\times(u\times v)=0$.</p>
+<p><em>Proof.</em> (1) follows from the alternation of the determinant in the first two columns. (2) is the determinant with two repeated columns. (3) expands both sides in coordinates, or applies the Cauchy–Binet formula to the $2\times3$ matrix with rows $u,v$. (4) is checked on the basis and extended bilinearly, (equivalently, expand both sides in coordinates and compare). (5) is the Jacobi identity read from the expansion of the ternary alternating form; each cyclic term contributes one permutation.</p>
+<p><strong>Proposition (not associative).</strong> The cross product is not associative: for the standard basis,
+$$
+(e_x\times e_y)\times e_y=e_z\times e_y=-e_x,\qquad e_x\times(e_y\times e_y)=e_x\times0=0.
+$$</p>
+<p><em>Proof.</em> Direct computation with $e_i\times e_j=\varepsilon_{ijk}e_k$ shows the two sides differ.</p>
+<h2 id="the-lie-algebra-structure">The Lie Algebra Structure</h2>
+<p><strong>With the bracket $[u,v]=u\times v$, the space $\mathbb{C}^{3}$ is a Lie algebra isomorphic to $\mathfrak{so}_{3}(\mathbb{C})$ and to $\mathfrak{sl}_{2}(\mathbb{C})$.</strong></p>
+<p><strong>Definition.</strong> The <strong>skew-symmetric matrices</strong> relative to $B$ are
+$$
+\mathfrak{so}_{3}(\mathbb{C})=\{X\in\mathsf{M}_3(\mathbb{C}):B(Xu,v)+B(u,Xv)=0\ \forall u,v\}=\{X:X^{\mathsf T}=-X\},
+$$
+with bracket $[X,Y]=XY-YX$.</p>
+<p><strong>Theorem (the isomorphism).</strong> Define $\widehat{\cdot}:\mathbb{C}^{3}\to\mathfrak{so}_{3}(\mathbb{C})$ by
+$$
+\widehat{u}=\begin{pmatrix}0&amp;-u_3&amp;u_2\\ u_3&amp;0&amp;-u_1\\ -u_2&amp;u_1&amp;0\end{pmatrix}.
+$$
+Then $\widehat{u}\,w=u\times w$, $\widehat{\cdot}$ is a linear isomorphism, and
+$$
+[\widehat{u},\widehat{v}]=\widehat{u\times v}.
+$$
+Moreover $\mathfrak{so}_{3}(\mathbb{C})\cong\mathfrak{sl}_{2}(\mathbb{C})$ as complex Lie algebras.</p>
+<p><em>Proof.</em> The matrix $\widehat{u}$ is skew-symmetric and the map is injective because its three off-diagonal entries recover the coordinates; both spaces have dimension $3$, so it is an isomorphism. Applying $\widehat{u}$ to $w$ gives the cross product in coordinates. The commutator identity is checked on the basis $u=e_x,v=e_y$, where $\widehat{e_x}\widehat{e_y}-\widehat{e_y}\widehat{e_x}=\widehat{e_z}$, and extended by bilinearity; since $e_i\times e_j=\varepsilon_{ijk}e_k$, the general case follows. The isomorphism with $\mathfrak{sl}_{2}(\mathbb{C})$ is the standard identification of the three-dimensional complex simple Lie algebra with the adjoint representation of $\mathfrak{sl}_{2}$.</p>
+<p><strong>Remark (the orthogonal infinitesimal action).</strong> The Lie algebra $\mathfrak{so}_{3}(\mathbb{C})$ is the tangent space at the identity of $\mathrm{SO}_{3}(\mathbb{C})$; the infinitesimal action on $\mathbb{C}^{3}$ is $w\mapsto u\times w$, and the one-parameter subgroup $\exp(t\widehat{u})$ is the rotation of axis $u$ in the complex orthogonal sense. The cross product is thus the infinitesimal version of the group of orthogonal transformations of <em>The Classical Groups of $\mathbb{C}^{3}$</em>.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\Lambda^{*}\mathbb{C}^{3}$ has dimensions $1,3,3,1$ in degrees $0,1,2,3$, total $8$; the wedge product is alternating and $\alpha\wedge\beta=(-1)^{pq}\beta\wedge\alpha$.</li>
+<li>The volume form $\Omega=e_x\wedge e_y\wedge e_z$ gives $\det(u,v,w)$ and the Hodge star $\Lambda^{k}\leftrightarrow\Lambda^{3-k}$.</li>
+<li>The cross product is defined by $B(u\times v,w)=\Omega(u,v,w)$; it has coordinates $(u_2v_3-u_3v_2,u_3v_1-u_1v_3,u_1v_2-u_2v_1)$, is alternating, orthogonal to its factors, and satisfies the double cross product formula and the Jacobi identity.</li>
+<li>The bracket $[u,v]=u\times v$ makes $\mathbb{C}^{3}$ a Lie algebra isomorphic to $\mathfrak{so}_{3}(\mathbb{C})\cong\mathfrak{sl}_{2}(\mathbb{C})$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$u\wedge v$</td>
+<td>the wedge product in $\Lambda^{2}V$</td>
+</tr>
+<tr>
+<td>$\Omega=e_x\wedge e_y\wedge e_z$</td>
+<td>the volume form in $\Lambda^{3}V$</td>
+</tr>
+<tr>
+<td>$*$</td>
+<td>the Hodge star $\Lambda^{k}\to\Lambda^{3-k}$</td>
+</tr>
+<tr>
+<td>$u\times v$</td>
+<td>the cross product defined by $B(u\times v,w)=\Omega(u,v,w)$</td>
+</tr>
+<tr>
+<td>$\widehat{u}$</td>
+<td>the skew-symmetric matrix with $\widehat{u}w=u\times w$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the space and the basis.</li>
+<li><a href="the-tensor-square-of-c3.html">The Tensor Square of $\mathbb{C}^{3}$</a>, for the exterior square and the symmetric square.</li>
+<li><a href="the-classical-groups-of-c3.html">The Classical Groups of $\mathbb{C}^{3}$</a>, for $\mathrm{SO}_{3}(\mathbb{C})$ and its Lie algebra.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

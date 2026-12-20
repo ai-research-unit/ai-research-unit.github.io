@@ -76,7 +76,7 @@
 <p>This article computes the polar decomposition of eight reduced biquaternions, one after another. It is the computational companion of <em>Polar Decomposition of Reduced Biquaternions</em>. The decomposition, its existence and uniqueness in the principal diamond, and the two factors are established there and in <em>Reduced Biquaternion Elementary Functions</em>; the proofs are not repeated.</p>
 <p>Each case is read from the two complex coordinates $Q_{\blacktriangle}$ and $Q_{\blacktriangledown}$. The modulus, the boost and the two phases are computed from them by the formulas of §<em>The Method</em>, and the word is checked against the reconstruction</p>
 <p>$$
-\breve Q=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}\bigr)\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}}).
+\breve Q=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}\bigr)\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}}).
 $$</p>
 <p>The eight cases cover the generic element, the complex scalar, the two pure phases, the boundary of the principal diamond, the hyperbolic line, the central discrete element and the zero divisor.</p>
 <div class="table-scroll"><table>
@@ -90,7 +90,7 @@ $$</p>
 <tbody>
 <tr>
 <td>Generic</td>
-<td>$3+4i+j(1-i)$</td>
+<td>$3+4i+i\vec u_{\mathrm r}(1-i)$</td>
 <td>a nonzero boost and two nonzero phases</td>
 </tr>
 <tr>
@@ -105,17 +105,17 @@ $$</p>
 </tr>
 <tr>
 <td>Split phase</td>
-<td>$ij$</td>
+<td>$-\vec u_{\mathrm r}$</td>
 <td>the phase $\theta_{\mathrm{phb}}=\pi/2$</td>
 </tr>
 <tr>
 <td>Boundary of the diamond</td>
-<td>$j$</td>
+<td>$i\vec u_{\mathrm r}$</td>
 <td>$\theta_{\mathrm{pha}}=\pi/2$, $\theta_{\mathrm{phb}}=-\pi/2$, $\lvert\theta_{\mathrm{pha}}\rvert+\lvert\theta_{\mathrm{phb}}\rvert=\pi$</td>
 </tr>
 <tr>
 <td>Hyperbolic line</td>
-<td>$\exp(j\ln2)$</td>
+<td>$\exp(i\vec u_{\mathrm r}\ln2)$</td>
 <td>the boost $\theta_{\mathrm{bst}}=\ln2$, both phases zero</td>
 </tr>
 <tr>
@@ -125,7 +125,7 @@ $$</p>
 </tr>
 <tr>
 <td>Zero divisor</td>
-<td>$1+j$</td>
+<td>$1+i\vec u_{\mathrm r}$</td>
 <td>$C_+C_-=0$, but no polar word</td>
 </tr>
 </tbody>
@@ -139,7 +139,7 @@ $$</p>
 <p><strong>The plan.</strong> The method is stated once (§<em>The Method</em>). The eight cases follow (§<em>The Eight Cases</em>), each with its components, its polar data, its two factors and its check. The summary collects the results in two tables and reads the patterns across the cases (§<em>Summary</em>). The eigenbasis, the idempotents and the spinors of the same eight cases are collected in <em>Worked Examples of Polar Decomposition with Eigenbasis of Reduced Biquaternions</em>.</p>
 <h2 id="the-method">The Method</h2>
 <h3 id="the-two-complex-components">The Two Complex Components</h3>
-<p>For $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ the two coordinates are the complex numbers $Q_{\blacktriangle}$ and $Q_{\blacktriangledown}$. The polar data are read from their sum and difference,</p>
+<p>For $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ the two coordinates are the complex numbers $Q_{\blacktriangle}$ and $Q_{\blacktriangledown}$. The polar data are read from their sum and difference,</p>
 <p>$$
 C_+=Q_{\blacktriangle}+Q_{\blacktriangledown},
 \qquad
@@ -177,14 +177,14 @@ $$</p>
 <p>$$
 \breve Q=\breve M_{\mathrm{mod}}\,u,
 \qquad
-\breve M_{\mathrm{mod}}=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}\bigr),
+\breve M_{\mathrm{mod}}=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}\bigr),
 \qquad
-u=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}}).
+u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}}).
 $$</p>
 <p>The four real numbers $\varrho,\theta_{\mathrm{bst}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ are the exponent</p>
 <p>$$
-\operatorname{Log}\breve Q=\ln\varrho+j\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}
-=\bigl(\ln\varrho+i\theta_{\mathrm{pha}}\bigr)+j\bigl(\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}}\bigr).
+\operatorname{Log}\breve Q=\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}
+=\bigl(\ln\varrho+i\theta_{\mathrm{pha}}\bigr)+i\vec u_{\mathrm r}\bigl(\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}}\bigr).
 $$</p>
 <p>The factor $\breve M_{\mathrm{mod}}$ carries the two real scales $\varrho e^{\pm\theta_{\mathrm{bst}}}$ in the two complex components, and $u$ carries the two phases $\theta_{\mathrm{pha}}\pm\theta_{\mathrm{phb}}$.</p>
 <h3 id="the-matrix-picture">The Matrix Picture</h3>
@@ -194,10 +194,10 @@ $$</p>
 $$</p>
 <p>has determinant $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=C_+C_-$. The two scales $\lvert C_+\rvert=\varrho e^{\theta_{\mathrm{bst}}}$ and $\lvert C_-\rvert=\varrho e^{-\theta_{\mathrm{bst}}}$ govern its action, each repeated.</p>
 <h3 id="the-null-cone">The Null Cone</h3>
-<p>A zero divisor is an element with $C_+C_-=0$, that is $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=0$. One of the two complex components vanishes, the element has the form $\breve Q=Q_{\blacktriangle}(1\pm j)$ with $Q_{\blacktriangle}\neq0$, and no logarithm exists: the modulus vanishes and the boost diverges. The matrix has rank one and determinant zero. Case 8 treats the boundary explicitly.</p>
+<p>A zero divisor is an element with $C_+C_-=0$, that is $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=0$. One of the two complex components vanishes, the element has the form $\breve Q=Q_{\blacktriangle}(1\pm i\vec u_{\mathrm r})$ with $Q_{\blacktriangle}\neq0$, and no logarithm exists: the modulus vanishes and the boost diverges. The matrix has rank one and determinant zero. Case 8 treats the boundary explicitly.</p>
 <h2 id="the-eight-cases">The Eight Cases</h2>
 <h3 id="case-1-a-generic-element">Case 1: A Generic Element</h3>
-<p><strong>Components.</strong> For $\breve Q=3+4i+j(1-i)$,</p>
+<p><strong>Components.</strong> For $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$,</p>
 <p>$$
 Q_{\blacktriangle}=3+4i,
 \qquad
@@ -229,25 +229,25 @@ $$</p>
 <p><strong>The two factors.</strong> The real-hyperbolic factor is</p>
 <p>$$
 \boxed{\;
-\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})
-=\frac{5+\sqrt{29}}{2}+j\,\frac{5-\sqrt{29}}{2}
-=5.1925824036-0.1925824036\,j
+\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})
+=\frac{5+\sqrt{29}}{2}+i\vec u_{\mathrm r}\,\frac{5-\sqrt{29}}{2}
+=5.1925824036-0.1925824036\,i\vec u_{\mathrm r}
 \;},
 $$</p>
 <p>and the torus factor is</p>
 <p>$$
-u=e^{0.9168955292\,i}e^{-0.2733944204\,ij}
+u=e^{0.9168955292\,i}e^{0.2733944204\,\vec u_{\mathrm r}}
 =0.5856953382+0.7642383454\,i
-+j\bigl(0.2143046618-0.1642383454\,i\bigr).
++i\vec u_{\mathrm r}\bigl(0.2143046618-0.1642383454\,i\bigr).
 $$</p>
 <p><strong>The word and the check.</strong> The exponent is</p>
 <p>$$
 \operatorname{Log}\breve Q=1.6465429137+0.9168955292\,i
--0.0371050013\,j-0.2733944204\,ij.
+-0.0371050013\,i\vec u_{\mathrm r}+0.2733944204\,\vec u_{\mathrm r}.
 $$</p>
 <p>The product of the two factors is</p>
 <p>$$
-\breve M_{\mathrm{mod}}\,u=3+4i+j(1-i),
+\breve M_{\mathrm{mod}}\,u=3+4i+i\vec u_{\mathrm r}(1-i),
 $$</p>
 <p>with error $1.3\times10^{-15}$, and $\exp(\operatorname{Log}\breve Q)$ reproduces the element with the same error. The matrix has determinant $-7+26i$ and the two scales $5$ and $\sqrt{29}$.</p>
 <h3 id="case-2-a-complex-scalar">Case 2: A Complex Scalar</h3>
@@ -310,7 +310,7 @@ $$</p>
 $$</p>
 <p>and $\breve M_{\mathrm{mod}}\,u=i$, with error $6.1\times10^{-17}$. The matrix has determinant $-1$ and the two scales $1$ and $1$.</p>
 <h3 id="case-4-the-split-phase">Case 4: The Split Phase</h3>
-<p><strong>Components.</strong> For $\breve Q=ij$,</p>
+<p><strong>Components.</strong> For $\breve Q=-\vec u_{\mathrm r}$,</p>
 <p>$$
 Q_{\blacktriangle}=0,
 \qquad
@@ -333,14 +333,14 @@ $$</p>
 \qquad
 \theta_{\mathrm{phb}}=\tfrac{\pi}{2}.
 $$</p>
-<p><strong>The two factors.</strong> The real-hyperbolic factor is $\breve M_{\mathrm{mod}}=1$, and the torus factor is $u=ij$.</p>
+<p><strong>The two factors.</strong> The real-hyperbolic factor is $\breve M_{\mathrm{mod}}=1$, and the torus factor is $u=-\vec u_{\mathrm r}$.</p>
 <p><strong>The word and the check.</strong> The exponent is</p>
 <p>$$
-\operatorname{Log}\breve Q=\tfrac{\pi}{2}ij,
+\operatorname{Log}\breve Q=\tfrac{\pi}{2}(-\vec u_{\mathrm r}),
 $$</p>
-<p>and $\breve M_{\mathrm{mod}}\,u=ij$, with error $6.1\times10^{-17}$. The matrix has determinant $1$ and the two scales $1$ and $1$.</p>
+<p>and $\breve M_{\mathrm{mod}}\,u=-\vec u_{\mathrm r}$, with error $6.1\times10^{-17}$. The matrix has determinant $1$ and the two scales $1$ and $1$.</p>
 <h3 id="case-5-the-boundary-of-the-diamond">Case 5: The Boundary of the Diamond</h3>
-<p><strong>Components.</strong> For $\breve Q=j$,</p>
+<p><strong>Components.</strong> For $\breve Q=i\vec u_{\mathrm r}$,</p>
 <p>$$
 Q_{\blacktriangle}=0,
 \qquad
@@ -362,16 +362,16 @@ $$</p>
 \lvert\theta_{\mathrm{pha}}\rvert+\lvert\theta_{\mathrm{phb}}\rvert=\pi.
 $$</p>
 <p>The point lies on the boundary of the principal diamond, where the two phases saturate it.</p>
-<p><strong>The two factors.</strong> The real-hyperbolic factor is $\breve M_{\mathrm{mod}}=1$, and the torus factor is $u=j$.</p>
+<p><strong>The two factors.</strong> The real-hyperbolic factor is $\breve M_{\mathrm{mod}}=1$, and the torus factor is $u=i\vec u_{\mathrm r}$.</p>
 <p><strong>The word and the check.</strong> The exponent is</p>
 <p>$$
-\operatorname{Log}\breve Q=\tfrac{\pi}{2}i-\tfrac{\pi}{2}ij,
+\operatorname{Log}\breve Q=\tfrac{\pi}{2}i-\tfrac{\pi}{2}(-\vec u_{\mathrm r}),
 $$</p>
-<p>and $\breve M_{\mathrm{mod}}\,u=j$, with error $1.2\times10^{-16}$. The matrix has determinant $-1$ and the two scales $1$ and $1$.</p>
+<p>and $\breve M_{\mathrm{mod}}\,u=i\vec u_{\mathrm r}$, with error $1.2\times10^{-16}$. The matrix has determinant $-1$ and the two scales $1$ and $1$.</p>
 <h3 id="case-6-the-hyperbolic-line">Case 6: The Hyperbolic Line</h3>
 <p><strong>Components.</strong> For</p>
 <p>$$
-\breve Q=\exp(j\ln2)=\cosh(\ln2)+j\sinh(\ln2)=\tfrac54+\tfrac34j,
+\breve Q=\exp(i\vec u_{\mathrm r}\ln2)=\cosh(\ln2)+i\vec u_{\mathrm r}\sinh(\ln2)=\tfrac54+\tfrac34i\vec u_{\mathrm r},
 $$</p>
 <p>the coordinates are</p>
 <p>$$
@@ -396,15 +396,15 @@ $$</p>
 <p><strong>The two factors.</strong> The real-hyperbolic factor is</p>
 <p>$$
 \boxed{\;
-\breve M_{\mathrm{mod}}=1\cdot(\cosh(\ln2)+j\sinh(\ln2))=\tfrac54+\tfrac34j
+\breve M_{\mathrm{mod}}=1\cdot(\cosh(\ln2)+i\vec u_{\mathrm r}\sinh(\ln2))=\tfrac54+\tfrac34i\vec u_{\mathrm r}
 \;},
 $$</p>
 <p>and the torus factor is $u=1$.</p>
 <p><strong>The word and the check.</strong> The exponent is</p>
 <p>$$
-\operatorname{Log}\breve Q=j\ln2,
+\operatorname{Log}\breve Q=i\vec u_{\mathrm r}\ln2,
 $$</p>
-<p>and $\breve M_{\mathrm{mod}}\,u=\tfrac54+\tfrac34j$, with error $0$. The matrix has determinant $1$ and the two scales $2$ and $\tfrac12$. The element is a pure boost: the two phases vanish and the two scales are positive.</p>
+<p>and $\breve M_{\mathrm{mod}}\,u=\tfrac54+\tfrac34i\vec u_{\mathrm r}$, with error $0$. The matrix has determinant $1$ and the two scales $2$ and $\tfrac12$. The element is a pure boost: the two phases vanish and the two scales are positive.</p>
 <h3 id="case-7-the-central-discrete-element">Case 7: The Central Discrete Element</h3>
 <p><strong>Components.</strong> For $\breve Q=-1$,</p>
 <p>$$
@@ -433,7 +433,7 @@ $$</p>
 $$</p>
 <p>and $\breve M_{\mathrm{mod}}\,u=-1$, with error $1.2\times10^{-16}$. The matrix has determinant $1$ and the two scales $1$ and $1$. The four logarithms of $-1$ and their kernel differences belong to the polar article and to the relation article; the principal one is the one above.</p>
 <h3 id="case-8-the-zero-divisor">Case 8: The Zero Divisor</h3>
-<p><strong>Components.</strong> For $\breve Q=1+j$,</p>
+<p><strong>Components.</strong> For $\breve Q=1+i\vec u_{\mathrm r}$,</p>
 <p>$$
 Q_{\blacktriangle}=1,
 \qquad
@@ -455,7 +455,7 @@ $$</p>
 <p>has rank one and determinant $0$. Its square is $\breve Q^2=2\breve Q$.</p>
 <p><strong>The boundary.</strong> The element is the limit of the hyperbolic family</p>
 <p>$$
-\breve Q_\delta=(1+\delta)+j,
+\breve Q_\delta=(1+\delta)+i\vec u_{\mathrm r},
 \qquad
 \delta&gt;0.
 $$</p>
@@ -469,7 +469,7 @@ $$</p>
 $$</p>
 <p>and the factor is</p>
 <p>$$
-\breve L_{\delta}=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})=(1+\delta)+j=\breve Q_\delta.
+\breve L_{\delta}=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})=(1+\delta)+i\vec u_{\mathrm r}=\breve Q_\delta.
 $$</p>
 <p>The two scales are $\varrho e^{\theta_{\mathrm{bst}}}=2+\delta$ and $\varrho e^{-\theta_{\mathrm{bst}}}=\delta$. The table gives the approach.</p>
 <div class="table-scroll"><table>
@@ -506,7 +506,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>As $\delta\to0$, the modulus tends to $0$, the boost diverges, and the larger scale tends to $2$; the factor tends to $1+j$. The polar decomposition exists on the group of invertibles and stops exactly at $C_+C_-=0$.</p>
+<p>As $\delta\to0$, the modulus tends to $0$, the boost diverges, and the larger scale tends to $2$; the factor tends to $1+i\vec u_{\mathrm r}$. The polar decomposition exists on the group of invertibles and stops exactly at $C_+C_-=0$.</p>
 <h2 id="summary">Summary</h2>
 <h3 id="main-results">Main Results</h3>
 <div class="table-scroll"><table>
@@ -526,7 +526,7 @@ $$</p>
 <tbody>
 <tr>
 <td>$1$</td>
-<td>$3+4i+j(1-i)$</td>
+<td>$3+4i+i\vec u_{\mathrm r}(1-i)$</td>
 <td>$3+4i$</td>
 <td>$1-i$</td>
 <td>$-7+26i$</td>
@@ -559,7 +559,7 @@ $$</p>
 </tr>
 <tr>
 <td>$4$</td>
-<td>$ij$</td>
+<td>$-\vec u_{\mathrm r}$</td>
 <td>$0$</td>
 <td>$i$</td>
 <td>$1$</td>
@@ -570,7 +570,7 @@ $$</p>
 </tr>
 <tr>
 <td>$5$</td>
-<td>$j$</td>
+<td>$i\vec u_{\mathrm r}$</td>
 <td>$0$</td>
 <td>$1$</td>
 <td>$-1$</td>
@@ -581,7 +581,7 @@ $$</p>
 </tr>
 <tr>
 <td>$6$</td>
-<td>$\exp(j\ln2)$</td>
+<td>$\exp(i\vec u_{\mathrm r}\ln2)$</td>
 <td>$\tfrac54$</td>
 <td>$\tfrac34$</td>
 <td>$1$</td>
@@ -603,7 +603,7 @@ $$</p>
 </tr>
 <tr>
 <td>$8$</td>
-<td>$1+j$</td>
+<td>$1+i\vec u_{\mathrm r}$</td>
 <td>$1$</td>
 <td>$1$</td>
 <td>$0$</td>
@@ -629,10 +629,10 @@ $$</p>
 <tbody>
 <tr>
 <td>$1$</td>
-<td>$3+4i+j(1-i)$</td>
-<td>$5.1925824036-0.1925824036j$</td>
-<td>$0.5856953382+0.7642383454i+j(0.2143046618-0.1642383454i)$</td>
-<td>$3+4i+j(1-i)$</td>
+<td>$3+4i+i\vec u_{\mathrm r}(1-i)$</td>
+<td>$5.1925824036-0.1925824036i\vec u_{\mathrm r}$</td>
+<td>$0.5856953382+0.7642383454i+i\vec u_{\mathrm r}(0.2143046618-0.1642383454i)$</td>
+<td>$3+4i+i\vec u_{\mathrm r}(1-i)$</td>
 <td>$1.3\times10^{-15}$</td>
 </tr>
 <tr>
@@ -653,26 +653,26 @@ $$</p>
 </tr>
 <tr>
 <td>$4$</td>
-<td>$ij$</td>
+<td>$-\vec u_{\mathrm r}$</td>
 <td>$1$</td>
-<td>$ij$</td>
-<td>$ij$</td>
+<td>$-\vec u_{\mathrm r}$</td>
+<td>$-\vec u_{\mathrm r}$</td>
 <td>$6.1\times10^{-17}$</td>
 </tr>
 <tr>
 <td>$5$</td>
-<td>$j$</td>
+<td>$i\vec u_{\mathrm r}$</td>
 <td>$1$</td>
-<td>$j$</td>
-<td>$j$</td>
+<td>$i\vec u_{\mathrm r}$</td>
+<td>$i\vec u_{\mathrm r}$</td>
 <td>$1.2\times10^{-16}$</td>
 </tr>
 <tr>
 <td>$6$</td>
-<td>$\exp(j\ln2)$</td>
-<td>$\tfrac54+\tfrac34j$</td>
+<td>$\exp(i\vec u_{\mathrm r}\ln2)$</td>
+<td>$\tfrac54+\tfrac34i\vec u_{\mathrm r}$</td>
 <td>$1$</td>
-<td>$\tfrac54+\tfrac34j$</td>
+<td>$\tfrac54+\tfrac34i\vec u_{\mathrm r}$</td>
 <td>$0$</td>
 </tr>
 <tr>
@@ -685,7 +685,7 @@ $$</p>
 </tr>
 <tr>
 <td>$8$</td>
-<td>$1+j$</td>
+<td>$1+i\vec u_{\mathrm r}$</td>
 <td>—</td>
 <td>—</td>
 <td>—</td>
@@ -697,10 +697,10 @@ $$</p>
 <ul>
 <li>The two complex components determine the polar data. In every invertible the four numbers $\varrho,\theta_{\mathrm{bst}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ are read from $C_+$ and $C_-$ by the formulas of §<em>The Two Complex Components</em>, and $\lvert C_+\rvert$ and $\lvert C_-\rvert$ are the two scales.</li>
 <li>The central rows have $Q_{\blacktriangledown}=0$, hence $C_+=C_-$. The elements $1+i$, $i$ and $-1$ have $\theta_{\mathrm{bst}}=0$ and lie on the torus; the two components coincide and the phases add.</li>
-<li>The elements $i$ and $ij$ are the two pure phases, with $\theta_{\mathrm{pha}}=\pi/2$ and $\theta_{\mathrm{phb}}=\pi/2$ respectively. Both have $\varrho=1$ and $\theta_{\mathrm{bst}}=0$; the difference is the phase, not the modulus.</li>
-<li>The elements $j$ and $-1$ lie on the boundary of the principal diamond. The first has $\theta_{\mathrm{pha}}=\pi/2$, $\theta_{\mathrm{phb}}=-\pi/2$; the second is the corner $(\pi,0)$. The polar data are still unique there, because the boundary is taken half-open.</li>
-<li>The hyperbolic line $\exp(j\ln2)$ has both phases zero and the boost $\ln2$. Its two scales are $2$ and $\tfrac12$, the two values of $\lvert C_\pm\rvert$.</li>
-<li>The zero divisor $1+j$ has $C_-=0$, but no polar word. The family shows the rate $\varrho\to0$, $\theta_{\mathrm{bst}}\to\infty$ with $\varrho e^{\theta_{\mathrm{bst}}}\to2$.</li>
+<li>The elements $i$ and $-\vec u_{\mathrm r}$ are the two pure phases, with $\theta_{\mathrm{pha}}=\pi/2$ and $\theta_{\mathrm{phb}}=\pi/2$ respectively. Both have $\varrho=1$ and $\theta_{\mathrm{bst}}=0$; the difference is the phase, not the modulus.</li>
+<li>The elements $i\vec u_{\mathrm r}$ and $-1$ lie on the boundary of the principal diamond. The first has $\theta_{\mathrm{pha}}=\pi/2$, $\theta_{\mathrm{phb}}=-\pi/2$; the second is the corner $(\pi,0)$. The polar data are still unique there, because the boundary is taken half-open.</li>
+<li>The hyperbolic line $\exp(i\vec u_{\mathrm r}\ln2)$ has both phases zero and the boost $\ln2$. Its two scales are $2$ and $\tfrac12$, the two values of $\lvert C_\pm\rvert$.</li>
+<li>The zero divisor $1+i\vec u_{\mathrm r}$ has $C_-=0$, but no polar word. The family shows the rate $\varrho\to0$, $\theta_{\mathrm{bst}}\to\infty$ with $\varrho e^{\theta_{\mathrm{bst}}}\to2$.</li>
 </ul>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -716,7 +716,7 @@ $$</p>
 <td>the reduced biquaternion algebra, $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$</td>
 </tr>
 <tr>
-<td>$\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$</td>
+<td>$\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$</td>
 <td>a reduced biquaternion</td>
 </tr>
 <tr>
@@ -744,15 +744,15 @@ $$</p>
 <td>the two phases, in the principal diamond</td>
 </tr>
 <tr>
-<td>$\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})$</td>
+<td>$\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})$</td>
 <td>the real-hyperbolic factor</td>
 </tr>
 <tr>
-<td>$u=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}})$</td>
+<td>$u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$</td>
 <td>the torus factor</td>
 </tr>
 <tr>
-<td>$\operatorname{Log}\breve Q=(\ln\varrho+i\theta_{\mathrm{pha}})+j(\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}})$</td>
+<td>$\operatorname{Log}\breve Q=(\ln\varrho+i\theta_{\mathrm{pha}})+i\vec u_{\mathrm r}(\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}})$</td>
 <td>the principal logarithm</td>
 </tr>
 <tr>

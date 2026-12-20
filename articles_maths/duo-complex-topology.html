@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duo-Complex Topology — Biquaternion Universe</title>
+  <meta name="description" content="The duo-complex algebra is the complex vector space with coordinates and the product This article gives the Euclidean topology of and records its strata…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="duo-complex-topology"><strong>Duo-Complex Topology</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The duo-complex algebra $\mathcal{D}$ is the complex vector space $\mathbb{C}^{2}$ with coordinates $(Q_{\mathrm{id}},Q_{\mathrm{nil}})$ and the product
+$$
+Q_1Q_2=Q_{1\mathrm{id}}Q_{2\mathrm{id}}\,\Pi_{\mathrm{id}}
++Q_{1\mathrm{nil}}Q_{2\mathrm{id}}\,\Pi_{\mathrm{nil}}.
+$$
+This article gives $\mathcal{D}$ the Euclidean topology of $\mathbb{C}^{2}$ and records its strata, the continuity of the operations and the closures.</p>
+<h2 id="the-topology">The Topology</h2>
+<p><strong>The topology is the product topology of the two complex coordinates, equivalently the Euclidean topology of $\mathbb{C}^{2}$.</strong></p>
+<p><strong>Definition.</strong> A sequence $Q^{(n)}$ converges to $Q$ in $\mathcal{D}$ if and only if
+$$
+Q^{(n)}_{\mathrm{id}}\longrightarrow Q_{\mathrm{id}}
+\qquad\text{and}\qquad
+Q^{(n)}_{\mathrm{nil}}\longrightarrow Q_{\mathrm{nil}}
+\quad\text{in }\mathbb{C}.
+$$
+The topology is that of $\mathbb{R}^{4}$ under the identification $Q\mapsto(Q_{\mathrm{id}},Q_{\mathrm{nil}})$.</p>
+<p><strong>Proposition (the operations are continuous).</strong> Addition, scalar multiplication and multiplication are continuous; the character $\chi(Q)=Q_{\mathrm{id}}$ is continuous.</p>
+<p><em>Proof.</em> In coordinates the operations are polynomial:
+$$
+(Q,R)\longmapsto Q+R
+=(Q_{\mathrm{id}}+R_{\mathrm{id}})\Pi_{\mathrm{id}}+(Q_{\mathrm{nil}}+R_{\mathrm{nil}})\Pi_{\mathrm{nil}},
+$$
+$$
+(Q,R)\longmapsto QR
+=Q_{\mathrm{id}}R_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}R_{\mathrm{id}}\Pi_{\mathrm{nil}},
+$$
+and a polynomial in real and imaginary parts is continuous. The character is a coordinate projection. ∎</p>
+<p><strong>The algebra is a topological algebra over $\mathbb{C}$.</strong> Its completion for the Euclidean topology is itself, since $\mathbb{C}^{2}$ is complete.</p>
+<h2 id="the-strata">The Strata</h2>
+<p><strong>The nilradical line is the closed zero set of the character; its complement is an open stratum; the right identities form a closed affine line.</strong></p>
+<p><strong>Definition (the strata).</strong> The following subsets are the strata of $\mathcal{D}$:
+$$
+\mathcal{N}=\{Q:Q_{\mathrm{id}}=0\},
+\qquad
+\mathcal{U}=\{Q:Q_{\mathrm{id}}\neq0\},
+\qquad
+\mathcal{R}=\{\Pi_{\mathrm{id}}+\lambda\Pi_{\mathrm{nil}}:\lambda\in\mathbb{C}\}.
+$$</p>
+<p><strong>Proposition (the nilradical is closed).</strong> The set $\mathcal{N}=\mathbb{C}\Pi_{\mathrm{nil}}$ is a closed complex line through the origin, homeomorphic to $\mathbb{C}$. Its complement $\mathcal{U}=\{Q_{\mathrm{id}}\neq0\}$ is open.</p>
+<p><em>Proof.</em> $\mathcal{N}=\chi^{-1}(0)$ is the inverse image of a closed point under a continuous map; $\mathcal{U}=\chi^{-1}(\mathbb{C}^{\times})$ is the inverse image of an open set. ∎</p>
+<p><strong>Proposition (the right identities).</strong> The set $\mathcal{R}=\Pi_{\mathrm{id}}+\mathbb{C}\Pi_{\mathrm{nil}}$ is a closed affine complex line, homeomorphic to $\mathbb{C}$, disjoint from $\mathcal{N}$ and contained in $\mathcal{U}$.</p>
+<p><em>Proof.</em> It is the image of the closed embedding $\lambda\mapsto\Pi_{\mathrm{id}}+\lambda\Pi_{\mathrm{nil}}$; the first coordinate is the constant $1$, so it is disjoint from $\mathcal{N}$. ∎</p>
+<p><strong>Proposition (the closures).</strong> The closure of $\mathcal{U}$ is $\mathcal{D}$; the closure of $\mathcal{N}$ is $\mathcal{N}$; the closure of $\mathcal{R}$ is $\mathcal{R}$.</p>
+<p><em>Proof.</em> The last two statements are closedness. For $\mathcal{U}$, every point $Q$ of $\mathcal{N}$ is a limit of points of $\mathcal{U}$: if $Q=Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}$ and $\varepsilon&gt;0$, then $Q+\varepsilon\Pi_{\mathrm{id}}\in\mathcal{U}$ converges to $Q$ as $\varepsilon\to0$. ∎</p>
+<p><strong>The closure of the open stratum is the whole algebra, and the nilradical is the boundary stratum.</strong> Every point with nonzero idempotent coefficient is interior to $\mathcal{U}$; every point of $\mathcal{N}$ is a boundary point of $\mathcal{U}$.</p>
+<h2 id="connectedness-and-homotopy">Connectedness and Homotopy</h2>
+<p><strong>The algebra is connected; the complement of the nilradical has the homotopy type of a circle.</strong></p>
+<p><strong>Proposition.</strong> The spaces $\mathcal{D}$, $\mathcal{N}$ and $\mathcal{R}$ are contractible, hence connected and simply connected. The complement $\mathcal{U}$ is homeomorphic to $\mathbb{C}^{\times}\times\mathbb{C}$ and deformation-retracts onto the circle $S^{1}\times\{1\}$.</p>
+<p><em>Proof.</em> Convexity gives the contractions of $\mathcal{D}$ and its affine lines $\mathcal{N}$, $\mathcal{R}$. The map $(Q_{\mathrm{id}},Q_{\mathrm{nil}})\mapsto(Q_{\mathrm{id}}/|Q_{\mathrm{id}}|,Q_{\mathrm{nil}})$ is a deformation retraction of $\mathcal{U}$ onto $S^{1}\times\{0\}$. ∎</p>
+<p><strong>Corollary.</strong> The fundamental group of the open stratum $\mathcal{U}$ is $\mathbb{Z}$, with generator the loop $t\mapsto e^{2\pi i t}\Pi_{\mathrm{id}}$; the algebra $\mathcal{D}$ itself is contractible.</p>
+<h2 id="the-topology-of-the-operations">The Topology of the Operations</h2>
+<p><strong>The left and right multiplications are continuous linear maps of the underlying space.</strong></p>
+<p><strong>Proposition.</strong> For each $Q$, the maps $L_Q(R)=QR$ and $R_Q(R)=Q_{\mathrm{id}}R$ are continuous linear endomorphisms of $\mathcal{D}$. The map $Q\mapsto L_Q$ is continuous from $\mathcal{D}$ to $\operatorname{End}(\mathcal{D})$ and has rank one for $Q\neq0$.</p>
+<p><em>Proof.</em> Both are linear in $R$, and in coordinates $L_Q(R)=R_{\mathrm{id}}Q$ is the product of the continuous linear functional $R\mapsto R_{\mathrm{id}}$ and the vector $Q$. ∎</p>
+<p><strong>The character map.</strong> The map $\chi:\mathcal{D}\to\mathbb{C}$ is a continuous algebra homomorphism; its kernel is the closed line $\mathcal{N}$, and it is open on $\mathcal{U}$ onto $\mathbb{C}^{\times}$. Thus the quotient $\mathcal{D}/\mathcal{N}\cong\mathbb{C}$ is also the topological quotient for this map.</p>
+<h2 id="summary">Summary</h2>
+<p>The duo-complex algebra is $\mathbb{C}^{2}$ with the Euclidean topology. The nilradical $\mathcal{N}=\mathbb{C}\Pi_{\mathrm{nil}}$ is a closed complex line; its complement $\mathcal{U}=\{\chi\neq0\}$ is open, with closure all of $\mathcal{D}$ and homotopy type $S^{1}$. The right identities form the closed affine line $\mathcal{R}=\Pi_{\mathrm{id}}+\mathbb{C}\Pi_{\mathrm{nil}}$. The algebra is contractible and connected, the operations are continuous, and the character $\chi$ is continuous with kernel $\mathcal{N}$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal{N}=\{Q_{\mathrm{id}}=0\}$</td>
+<td>the nilradical, a closed complex line</td>
+</tr>
+<tr>
+<td>$\mathcal{U}=\{Q_{\mathrm{id}}\neq0\}$</td>
+<td>the open stratum, homotopy type $S^{1}$</td>
+</tr>
+<tr>
+<td>$\mathcal{R}=\Pi_{\mathrm{id}}+\mathbb{C}\Pi_{\mathrm{nil}}$</td>
+<td>the right identities, a closed affine line</td>
+</tr>
+<tr>
+<td>$\chi(Q)=Q_{\mathrm{id}}$</td>
+<td>the continuous character with kernel $\mathcal{N}$</td>
+</tr>
+<tr>
+<td>$\overline{\mathcal{U}}=\mathcal{D}$</td>
+<td>the open stratum is dense</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="duo-complex-numbers.html">Duo-Complex Numbers</a>, the entry article.</li>
+<li><a href="the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>, for the topology of the carrier as a space.</li>
+<li><a href="duo-complex-analysis.html">Duo-Complex Analysis</a>, for the differential calculus on the algebra.</li>
+<li><a href="the-ideals-and-the-nilradical-of-the-duo-complex-algebra.html">The Ideals and the Nilradical of the Duo-Complex Algebra</a>, for the algebraic role of $\mathcal{N}$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

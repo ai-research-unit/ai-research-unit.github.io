@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Bilinear and Quadratic Forms on $\mathbb{R}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="A bilinear form on is a matrix; the symmetric forms are classified by inertia, or, and the alternating forms are the multiples of the determinant. This…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-bilinear-and-quadratic-forms-on-math0"><strong>The Bilinear and Quadratic Forms on $\mathbb{R}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A bilinear form on $\mathbb{R}^{2}$ is a $2\times2$ matrix; the symmetric forms are classified by inertia $(2,0)$, $(1,1)$ or $(0,2)$, and the alternating forms are the multiples of the determinant. This article treats the classification at $n=2$, the quadratic forms, the isotropic lines of the indefinite form and the matrices of the forms. The space is <em>The n-Dimensional Real Vector Space</em> at $n=2$; the general theory is <em>Bilinear Forms</em> and <em>Quadratic Forms and Polarisation</em>; the alternating form is <em>The Alternating Forms, the Determinant and the Oriented Area on $\mathbb{R}^{2}$</em>.</p>
+<h2 id="bilinear-forms">Bilinear Forms</h2>
+<p><strong>Definition.</strong> A <strong>bilinear form</strong> on $\mathbb{R}^{2}$ is a map $b:\mathbb{R}^{2}\times\mathbb{R}^{2}\to\mathbb{R}$ linear in each argument; in the standard basis it is the $2\times2$ matrix $B=(b(e_{i},e_{j}))$ and $b(x,y)=x^{T}By$. The bilinear forms form the space $\operatorname{Bil}(\mathbb{R}^{2})\cong M_{2}(\mathbb{R})$ of dimension $4$, and the change of basis is the congruence $B\mapsto P^{T}BP$.</p>
+<p><strong>The symmetric and the alternating parts.</strong> Every form splits as $b=b^{+}+b^{-}$ with $b^{+}$ symmetric and $b^{-}$ alternating; the dimensions are $3+1=4$:
+$$
+\operatorname{Bil}(\mathbb{R}^{2})=\operatorname{Sym}^{2}(\mathbb{R}^{2})^{*}\oplus\Lambda^{2}(\mathbb{R}^{2})^{*}.
+$$
+The alternating form is a multiple of $\det$.</p>
+<p><strong>The symmetric forms: classification by inertia.</strong> The nondegenerate symmetric forms on $\mathbb{R}^{2}$ are three up to congruence, classified by inertia:
+$$
+\begin{array}{c|c|c}
+\text{inertia} &amp; \text{normal form} &amp; \text{quadratic form}\\
+\hline
+(2,0) &amp; x_{1}^{2}+x_{2}^{2} &amp; \text{positive definite}\\
+(1,1) &amp; x_{1}^{2}-x_{2}^{2} &amp; \text{indefinite, hyperbolic}\\
+(0,2) &amp; -x_{1}^{2}-x_{2}^{2} &amp; \text{negative definite}
+\end{array}
+$$
+with the degenerate cases of rank $1$ (inertia $(1,0)$ or $(0,1)$) and rank $0$.</p>
+<p><strong>The discriminant.</strong> $\det B$ is the discriminant: $\det B&gt;0$ gives the definite cases (the sign of the trace splitting $(2,0)$ from $(0,2)$), $\det B&lt;0$ the hyperbolic case $(1,1)$.</p>
+<p><strong>The alternating forms.</strong> The alternating forms are $c\det$, $c\in\mathbb{R}$, one-dimensional; every nonzero alternating form is nondegenerate (matrix $\begin{pmatrix}0&amp;c\\-c&amp;0\end{pmatrix}$, determinant $c^{2}$) and its isometry group is $\mathrm{SL}_{2}(\mathbb{R})$, the maps preserving the area. There is no nonzero alternating form in odd dimension.</p>
+<h2 id="quadratic-forms">Quadratic Forms</h2>
+<p><strong>Definition.</strong> A <strong>quadratic form</strong> on $\mathbb{R}^{2}$ is $q(x)=b(x,x)$ for a symmetric bilinear form $b$; by polarisation $b(x,y)=\tfrac12(q(x+y)-q(x)-q(y))$. The set $\{q=0\}$ is the <strong>isotropic cone</strong>; when $q$ is indefinite it is the union of two lines.</p>
+<p><strong>The classification by inertia.</strong>
+- $(2,0)$: $q&gt;0$ on $\mathbb{R}^{2}\setminus\{0\}$, no isotropic lines;
+- $(1,1)$: $q=0$ on the two lines $x_{1}=\pm x_{2}$ in the normal form, the <strong>null directions</strong>;
+- $(0,2)$: $q&lt;0$ on $\mathbb{R}^{2}\setminus\{0\}$.</p>
+<p><strong>The hyperbolic form.</strong> The form $q=x_{1}x_{2}$ of inertia $(1,1)$ is the simplest hyperbolic form; its isotropic lines are the coordinate axes, and a hyperbolic quadratic form is determined by its two isotropic lines up to a scalar.</p>
+<p><strong>The polar form and the gradient.</strong> The gradient of $q$ with respect to a metric is the application of the symmetric matrix $B$; the quadratic form is the potential of the linear map $B$. The metric cases are <em>The Euclidean Plane</em> and <em>The Lorentzian Plane</em>.</p>
+<h2 id="the-orbits-of-the-forms">The Orbits of the Forms</h2>
+<p><strong>The congruence orbits.</strong> The orbits of $\mathrm{GL}_{2}(\mathbb{R})$ on the symmetric forms are given by the inertia; on the alternating forms the orbits are $\{0\}$ and the two half-lines $c&gt;0$ and $c&lt;0$. The form $c\det$ and $-c\det$ are congruent only by a map of negative determinant.</p>
+<p><strong>Summary.</strong> On $\mathbb{R}^{2}$ the bilinear forms are $2\times2$ matrices (dimension $4$), split into the symmetric forms (dimension $3$) and the alternating forms (dimension $1$, the multiples of $\det$); the symmetric forms are classified by inertia $(2,0)$, $(1,1)$, $(0,2)$ with the rank-one and zero degenerate cases; the indefinite case $(1,1)$ has two isotropic lines; the quadratic forms are the diagonal values and are classified the same way.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

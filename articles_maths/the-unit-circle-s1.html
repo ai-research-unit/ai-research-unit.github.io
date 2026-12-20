@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Unit Circle $S^{1}$ — Biquaternion Universe</title>
+  <meta name="description" content="The unit circle is a compact connected one-dimensional manifold and a Lie group; it is the boundary of the closed disc and the one-point compactification…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-unit-circle-math0"><strong>The Unit Circle $S^{1}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The unit circle $S^{1}=\{x\in\mathbb{R}^{2}:x_{1}^{2}+x_{2}^{2}=1\}$ is a compact connected one-dimensional manifold and a Lie group; it is the boundary of the closed disc and the one-point compactification of the line, and the double cover $S^{1}\to\mathbb{RP}^{1}$ is the one-dimensional cover. This article treats $S^{1}$ as a manifold and a group, its topology and its parametrisation. The ambient space is <em>The Euclidean Plane</em>; the topology is <em>The Topology of $\mathbb{R}^{n}$</em>; the compactifications are <em>The Compactifications of $\mathbb{R}^{n}$</em>; the double cover is <em>The Double Cover $S^{1}\to\mathbb{RP}^{1}$</em>.</p>
+<h2 id="the-circle-as-a-manifold">The Circle as a Manifold</h2>
+<p><strong>Definition.</strong> The <strong>unit circle</strong> in $\mathbb{R}^{2}$ is
+$$
+S^{1}=\{x=(x_{1},x_{2})\in\mathbb{R}^{2}:x_{1}^{2}+x_{2}^{2}=1\};
+$$
+it is a compact smooth $1$-manifold without boundary, the boundary of the closed unit disc $D^{2}$.</p>
+<p><strong>The charts and the parametrisation.</strong> The stereographic projections from $(0,1)$ and from $(0,-1)$ give two charts $S^{1}\setminus\{p\}\to\mathbb{R}$; the parametrisation
+$$
+\theta\mapsto(\cos\theta,\sin\theta),\qquad \theta\in\mathbb{R},
+$$
+is a local diffeomorphism and a covering map with deck group $2\pi\mathbb{Z}$; the arc length is $d\theta$.</p>
+<p><strong>The Euler characteristic and the length.</strong> $S^{1}=e^{0}\cup e^{1}$, so $\chi(S^{1})=0$; the length is $2\pi$ and the area of the disc it bounds is $\pi$.</p>
+<p><strong>The topology.</strong> $\pi_{1}(S^{1})=\mathbb{Z}$ (the degree, the winding number), $\pi_{k}(S^{1})=0$ for $k\ge2$; $H_{0}(S^{1})=H_{1}(S^{1})=\mathbb{Z}$; the universal cover is $\mathbb{R}\to S^{1}$, $\theta\mapsto e^{i\theta}$; the loop space has components indexed by the degree.</p>
+<p><strong>The projective line.</strong> The quotient of $S^{1}$ by the antipodal map $x\mapsto-x$ is $\mathbb{RP}^{1}$, again a circle; $S^{1}\to\mathbb{RP}^{1}$ is the double cover of <em>The Double Cover $S^{1}\to\mathbb{RP}^{1}$</em>, and $\mathbb{RP}^{1}\cong S^{1}$ as manifolds.</p>
+<h2 id="the-circle-as-a-group">The Circle as a Group</h2>
+<p><strong>The circle group.</strong> Identifying $S^{1}\subset\mathbb{C}$ with the unit complex numbers, the multiplication $(\cos\theta+i\sin\theta)(\cos\varphi+i\sin\varphi)=\cos(\theta+\varphi)+i\sin(\theta+\varphi)$ makes $S^{1}$ a compact abelian Lie group of dimension $1$, with the inverse given by conjugation. It is $\mathrm{SO}(2)$, the rotations of the Euclidean plane acting simply transitively on $S^{1}$ (<em>The Euclidean Plane</em>).</p>
+<p><strong>The characters and the Fourier modes.</strong> The characters of $S^{1}$ are $e^{in\theta}$, $n\in\mathbb{Z}$; the Fourier expansion on $S^{1}$ is the periodic case of <em>Fourier Analysis on Euclidean Spaces</em>.</p>
+<p><strong>The compactification.</strong> The one-point compactification of $\mathbb{R}$ is $S^{1}$ (<em>The Compactifications of $\mathbb{R}^{n}$</em> at $n=1$): the two ends of the line meet at the point at infinity.</p>
+<p><strong>Summary.</strong> $S^{1}\subset\mathbb{R}^{2}$ is the compact connected $1$-manifold with $\pi_{1}=\mathbb{Z}$, the circle group $\mathrm{SO}(2)$, the universal cover $\mathbb{R}\to S^{1}$, and the double cover $S^{1}\to\mathbb{RP}^{1}\cong S^{1}$; it is the one-point compactification of $\mathbb{R}$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

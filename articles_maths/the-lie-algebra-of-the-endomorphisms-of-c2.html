@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lie Algebra of the Endomorphisms of $\mathbb{C}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the Lie algebra of the endomorphisms of, the subalgebras, and, the commutator, the trace form, the Killing form, and the basis of. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lie-algebra-of-the-endomorphisms-of-math0"><strong>The Lie Algebra of the Endomorphisms of $\mathbb{C}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the Lie algebra $\mathfrak{gl}_{2}(\mathbb C)$ of the endomorphisms of $\mathbb C^{2}$, the subalgebras $\mathfrak{sl}_{2}(\mathbb C)$, $\mathfrak u(2)$ and $\mathfrak{su}(2)$, the commutator, the trace form, the Killing form, and the basis $E,F,H$ of $\mathfrak{sl}_{2}$. The space is <em>The Complex Two-Dimensional Space</em>; the endomorphisms are <em>The Endomorphisms of $\mathbb{C}^{2}$</em>; the groups are <em>The Classical Groups of $\mathbb{C}^{2}$</em>. The general theory is <em>Lie Algebras</em> and <em>The Classical Lie Algebras</em>.</p>
+<p><strong>$\mathfrak{gl}_{2}(\mathbb C)$ has complex dimension $4$; $\mathfrak{sl}_{2}(\mathbb C)$ has dimension $3$ and is simple; $\mathfrak u(2)$ has real dimension $4$ and $\mathfrak{su}(2)$ real dimension $3$. The trace form is nondegenerate, and $-\operatorname{tr}(AB)$ is positive definite on $\mathfrak u(2)$ and $\mathfrak{su}(2)$.</strong></p>
+<h2 id="the-lie-algebras-and-their-dimensions">The Lie Algebras and Their Dimensions</h2>
+<p><strong>The bracket is the commutator; trace and conjugate transpose cut out the classical subalgebras.</strong></p>
+<p><strong>Definition.</strong> On $\operatorname{End}_{\mathbb C}(\mathbb C^{2})=\mathsf M_{2}(\mathbb C)$ the Lie bracket is $[A,B]=AB-BA$. The subalgebras are
+$$
+\mathfrak{gl}_{2}(\mathbb C)=\mathsf M_{2}(\mathbb C),\quad
+\mathfrak{sl}_{2}(\mathbb C)=\{A:\operatorname{tr}A=0\},\quad
+\mathfrak u(2)=\{A:A^{*}=-A\},\quad
+\mathfrak{su}(2)=\{A\in\mathfrak u(2):\operatorname{tr}A=0\}.
+$$</p>
+<p><strong>Proposition (dimensions).</strong> Over $\mathbb C$, $\dim\mathfrak{gl}_{2}=4$ and $\dim\mathfrak{sl}_{2}=3$; over $\mathbb R$, $\dim\mathfrak u(2)=4$ and $\dim\mathfrak{su}(2)=3$. These are the Lie algebras of $\mathrm{GL}_{2}(\mathbb C)$, $\mathrm{SL}_{2}(\mathbb C)$, $\mathrm U(2)$ and $\mathrm{SU}(2)$.</p>
+<p><em>Proof.</em> $\mathsf M_{2}(\mathbb C)$ has complex dimension $4$, and the trace condition cuts it to $3$. In $\mathfrak u(2)$ the diagonal is purely imaginary ($2$ parameters) and the off-diagonal pair gives $2$ real parameters, so the real dimension is $4$; the trace condition cuts one, giving $3$.</p>
+<h2 id="the-basis-of-math42-and-the-trace-form">The Basis of $\mathfrak{sl}_{2}$ and the Trace Form</h2>
+<p><strong>The algebra $\mathfrak{sl}_{2}$ has the standard basis $E,F,H$ with $[H,E]=2E$, $[H,F]=-2F$, $[E,F]=H$; the trace form is nondegenerate and the Killing form is a multiple of it.</strong></p>
+<p><strong>Proposition (the standard basis).</strong> The matrices
+$$
+E=\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix},\qquad
+F=\begin{pmatrix}0&amp;0\\1&amp;0\end{pmatrix},\qquad
+H=\begin{pmatrix}1&amp;0\\0&amp;-1\end{pmatrix}
+$$
+form a basis of $\mathfrak{sl}_{2}(\mathbb C)$ and satisfy
+$$
+[H,E]=2E,\qquad [H,F]=-2F,\qquad [E,F]=H.
+$$</p>
+<p><em>Proof.</em> Direct matrix multiplication.</p>
+<p><strong>Proposition (trace form and compact real forms).</strong> The form $(A,B)\mapsto\operatorname{tr}(AB)$ is symmetric, invariant and nondegenerate on $\mathfrak{gl}_{2}(\mathbb C)$ and $\mathfrak{sl}_{2}(\mathbb C)$. On $\mathfrak u(2)$ and $\mathfrak{su}(2)$ the form $(A,B)\mapsto-\operatorname{tr}(AB)$ is positive definite; hence $\mathfrak u(2)$ and $\mathfrak{su}(2)$ are compact real forms. The Killing form of $\mathfrak{sl}_{2}$ is $4\operatorname{tr}(AB)$.</p>
+<p><em>Proof.</em> Nondegeneracy follows by testing against matrix units $E_{ji}$; for $A\in\mathfrak u(2)$ we have $A^{*}=-A$ and $-\operatorname{tr}(A^{2})=\operatorname{tr}(A^{*}A)=\sum\lvert A_{ij}\rvert^{2}&gt;0$ for $A\neq0$. The Killing form computation is standard in dimension $2$ and gives the factor $4$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\mathfrak{gl}_{2}(\mathbb C)$ has complex dimension $4$, $\mathfrak{sl}_{2}(\mathbb C)$ dimension $3$, $\mathfrak u(2)$ real dimension $4$, $\mathfrak{su}(2)$ real dimension $3$.</li>
+<li>$\mathfrak{sl}_{2}$ has basis $E,F,H$ with $[H,E]=2E$, $[H,F]=-2F$, $[E,F]=H$.</li>
+<li>The trace form is nondegenerate and invariant; $-\operatorname{tr}(AB)$ is positive definite on the compact forms $\mathfrak u(2)$ and $\mathfrak{su}(2)$.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-endomorphisms-of-c2.html">The Endomorphisms of $\mathbb{C}^{2}$</a>, for the algebra.</li>
+<li><a href="the-classical-groups-of-c2.html">The Classical Groups of $\mathbb{C}^{2}$</a>, for the groups.</li>
+<li><a href="c2-as-the-defining-representation-of-m2c.html">$\mathbb{C}^{2}$ as the Defining Representation of $\mathsf{M}_{2}(\mathbb{C})$</a>, for the representation.</li>
+<li><em>Lie Algebras</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

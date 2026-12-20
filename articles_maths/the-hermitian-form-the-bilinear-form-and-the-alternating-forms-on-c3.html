@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article fixes the three coordinate form families on the complex three-dimensional space: the standard Hermitian form, the standard symmetric…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-math0"><strong>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article fixes the three coordinate form families on the complex three-dimensional space: the standard Hermitian form $H$, the standard symmetric complex-bilinear form $B$, and the space $\Lambda^{2}(\mathbb{C}^{3})^{*}$ of alternating complex-bilinear forms. It computes their matrices, their symmetries, their behaviour under the complex structure $J$, the action of the Hodge star through the volume form, and the isotropic cone of $B$.</p>
+<p>The space and the basis are <em>The Complex Three-Dimensional Space</em>; the operator $J$ is <em>The Complex Structure $J$ on $\mathbb{C}^{3}$</em>. The general theory is <em>The Sesquilinear Forms on $\mathbb{C}^{3}$</em>, <em>The Bilinear Form</em> and <em>The Exterior Algebra</em>; the real and imaginary parts are <em>The Realification of $\mathbb{C}^{3}$</em>. The counterparts in the other dimensions are <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{4}$</em> and <em>The Three Canonical Forms on $\mathbb{C}^{2}$</em>.</p>
+<p><strong>The difference from dimension four is the parity.</strong> In odd dimension $\Lambda^{2}(\mathbb{C}^{3})^{*}$ has complex dimension $3$ and there is no Pfaffian; a nonzero alternating form on $\mathbb{C}^{3}$ is degenerate, so there is no symplectic form and no symplectic group. The Hermitian form $H$ and the bilinear form $B$ remain canonical, with identity Gram matrix on the basis $e_x,e_y,e_z$.</p>
+<h2 id="the-three-form-spaces">The Three Form Spaces</h2>
+<p><strong>The sesquilinear forms and the bilinear forms have complex dimension $9$, the alternating forms complex dimension $3$, and the Hermitian forms real dimension $9$.</strong></p>
+<p><strong>Definition.</strong> Let $V=\mathbb{C}^{3}$ with the basis $e_x,e_y,e_z$.</p>
+<ul>
+<li>A <strong>sesquilinear form</strong> is linear in the first slot and conjugate-linear in the second; the space $\operatorname{Sesq}(V)$ has complex dimension $9$.</li>
+<li>A <strong>complex-bilinear form</strong> is complex-linear in each slot; the space $\operatorname{Bil}(V)$ has complex dimension $9$.</li>
+<li>An <strong>alternating form</strong> is a complex-bilinear form $\omega$ with $\omega(Q,Q)=0$ for all $Q$; the space is $\Lambda^{2}V^{*}$, of complex dimension $\binom{3}{2}=3$.</li>
+<li>A sesquilinear form is <strong>Hermitian</strong> when $S(Q,R)=\overline{S(R,Q)}$; the Hermitian forms form a real subspace of real dimension $9$.</li>
+</ul>
+<p><strong>Proposition (the dimensions).</strong> The bilinear forms are in bijection with $\mathsf{M}_3(\mathbb{C})$ by $B\mapsto(G_{jk}=B(e_j,e_k))$; the alternating forms correspond to the skew-symmetric matrices $G^{\mathsf T}=-G$, of complex dimension $3$; the Hermitian forms correspond to the Hermitian matrices $G=G^{\dagger}$, of real dimension $9$.</p>
+<p><em>Proof.</em> The form–matrix correspondence is coordinatewise. The skew-symmetric $3\times3$ matrices have three independent complex entries above the diagonal. The Hermitian matrices have three real diagonal entries and three complex entries above the diagonal, that is $3+6=9$ real parameters.</p>
+<p><strong>Remark (the three families are different objects).</strong> A sesquilinear form is not complex-bilinear and a bilinear form is not sesquilinear; the alternating forms are the alternating part of the bilinear forms. The three are read together because they are the three coordinate forms of the category.</p>
+<h2 id="the-standard-hermitian-form">The Standard Hermitian Form</h2>
+<p><strong>The standard Hermitian form $H(Q,R)=\sum_j Q_j\overline{R_j}$ has the identity matrix, is positive definite, and is invariant under $\mathrm{U}(3)$.</strong></p>
+<p><strong>Definition.</strong> The <strong>standard Hermitian form</strong> is
+$$
+H(Q,R)=\sum_{j=1}^{3}Q_j\overline{R_j}=Q^{\mathsf T}\bar R,
+$$
+with Gram matrix $I_3$ in the basis $e_x,e_y,e_z$.</p>
+<p><strong>Proposition (positivity and the norm).</strong> $H(Q,Q)=\sum_j\lvert Q_j\rvert^2&gt;0$ for $Q\neq0$, so $H$ is positive definite, of real dimension $6$. The <strong>norm</strong> is $\lVert Q\rVert=H(Q,Q)^{1/2}$.</p>
+<p><em>Proof.</em> The sum of the squared moduli of the three complex coordinates vanishes only when all three coordinates vanish.</p>
+<p><strong>Proposition (the action of $J$).</strong> The form $H$ satisfies
+$$
+H(JQ,R)=i\,H(Q,R),\qquad H(Q,JR)=-i\,H(Q,R),\qquad H(JQ,JR)=H(Q,R).
+$$
+In particular $J$ is skew-Hermitian for $H$: $H(JQ,R)=-H(Q,JR)$.</p>
+<p><em>Proof.</em> $H(iQ,R)=iH(Q,R)$; $H(Q,iR)=\bar iH(Q,R)=-iH(Q,R)$; composing gives $i(-i)H(Q,R)=H(Q,R)$.</p>
+<p><strong>Proposition (the isometry group).</strong> The isometries of $H$ are the unitary group $\mathrm{U}(3)=\{U:U^{\dagger}U=I_3\}$, of real dimension $9$; the special unitary group $\mathrm{SU}(3)$ has real dimension $8$.</p>
+<p><em>Proof.</em> The condition $H(UQ,UR)=H(Q,R)$ for all $Q,R$ is $U^{\dagger}U=I_3$. The unitary group has real dimension $3^2=9$, and $\mathrm{SU}(3)$ is the determinant-one subgroup, one real equation.</p>
+<h2 id="the-standard-bilinear-form">The Standard Bilinear Form</h2>
+<p><strong>The standard bilinear form $B(Q,R)=\sum_j Q_jR_j$ is symmetric and nondegenerate with identity matrix; its isotropic cone is a smooth quadric in $\mathbb{C}^{3}$ whose image in $\mathbb{CP}^{2}$ is a smooth conic.</strong></p>
+<p><strong>Definition.</strong> The <strong>standard bilinear form</strong> is
+$$
+B(Q,R)=\sum_{j=1}^{3}Q_jR_j=Q^{\mathsf T}R,
+$$
+with Gram matrix $I_3$; it is symmetric and nondegenerate.</p>
+<p><strong>Proposition (the action of $J$).</strong> The form $B$ satisfies
+$$
+B(JQ,R)=i\,B(Q,R)=B(Q,JR),\qquad B(JQ,JR)=-B(Q,R).
+$$
+Thus $J$ is $B$-skew-adjoint, and $B$ is anti-invariant under the complex structure.</p>
+<p><em>Proof.</em> $B(iQ,R)=iB(Q,R)$; $B(Q,iR)=iB(Q,R)$; $B(iQ,iR)=i^2B(Q,R)=-B(Q,R)$.</p>
+<p><strong>Proposition (the isotropic cone).</strong> The isotropic cone of $B$ is
+$$
+\{Q\neq0:B(Q,Q)=Q_1^2+Q_2^2+Q_3^2=0\}.
+$$
+Its image in $\mathbb{CP}^{2}$ is the smooth conic $Z_1^2+Z_2^2+Z_3^2=0$, isomorphic to $\mathbb{CP}^{1}$; the cone has complex dimension $2$ and is not a union of hyperplanes.</p>
+<p><em>Proof.</em> The polynomial $Q_1^2+Q_2^2+Q_3^2$ is nondegenerate of rank $3$, so its zero set in $\mathbb{C}^{3}$ is an irreducible quadric cone of dimension $2$. In homogeneous coordinates the same equation defines a smooth conic in $\mathbb{CP}^{2}$, and a smooth conic is $\mathbb{CP}^{1}$.</p>
+<p><strong>Proposition (the isometry group).</strong> The isometries of $B$ are the complex orthogonal group
+$$
+\mathrm{O}(3,\mathbb{C})=\{A\in\mathsf{M}_3(\mathbb{C}):A^{\mathsf T}A=I_3\},
+$$
+of complex dimension $3$; the special orthogonal group $\mathrm{SO}(3,\mathbb{C})$ is the subgroup of determinant one, of the same dimension.</p>
+<p><em>Proof.</em> The condition $B(AQ,AR)=B(Q,R)$ for all $Q,R$ is $A^{\mathsf T}A=I_3$. The group has complex dimension $3\cdot2/2=3$, and the determinant takes the two values $\pm1$, so $\mathrm{SO}(3,\mathbb{C})$ is an open subgroup of the same dimension.</p>
+<h2 id="the-alternating-forms-and-the-hodge-star">The Alternating Forms and the Hodge Star</h2>
+<p><strong>The alternating forms on $\mathbb{C}^{3}$ form a space of complex dimension $3$; the volume form identifies them with the dual space, and the Hodge star with $\mathbb{C}^{3}$.</strong></p>
+<p><strong>Definition.</strong> Let $\Omega=e^x\wedge e^y\wedge e^z$ be the standard volume form on $(\mathbb{C}^{3})^{*}$, where $e^{j}$ is the dual basis. The <strong>Hodge star</strong> is the complex-linear map
+$$
+*:\Lambda^{k}(\mathbb{C}^{3})^{*}\longrightarrow\Lambda^{3-k}(\mathbb{C}^{3})^{*}
+$$
+defined on basis forms by
+$$
+*(e^{j_1}\wedge\cdots\wedge e^{j_k})=\pm e^{j_{k+1}}\wedge\cdots\wedge e^{j_3}
+$$
+with the sign chosen so that the wedge of the form with its star is a positive multiple of $\Omega$.</p>
+<p><strong>Proposition (the identifications in dimension three).</strong> The Hodge star gives
+$$
+*:\Lambda^{1}(\mathbb{C}^{3})^{*}\xrightarrow{\ \sim\ }\Lambda^{2}(\mathbb{C}^{3})^{*},\qquad
+*:\Lambda^{2}(\mathbb{C}^{3})^{*}\xrightarrow{\ \sim\ }\Lambda^{1}(\mathbb{C}^{3})^{*},\qquad
+*:\Lambda^{3}(\mathbb{C}^{3})^{*}\xrightarrow{\ \sim\ }\Lambda^{0}(\mathbb{C}^{3})^{*}.
+$$
+The space $\Lambda^{2}(\mathbb{C}^{3})^{*}$ is therefore identified with $(\mathbb{C}^{3})^{*}$, and through the standard bilinear form $B$ with $\mathbb{C}^{3}$.</p>
+<p><em>Proof.</em> The spaces $\Lambda^{2}$ and $\Lambda^{1}$ have the same complex dimension $3$, and the star is invertible: on the basis $e^x\wedge e^y$ it gives $e^z$ (up to sign), and on $e^z$ it gives $\pm e^x\wedge e^y$. The identification of $(\mathbb{C}^{3})^{*}$ with $\mathbb{C}^{3}$ is the inverse of the metric $B$: $\ell\mapsto$ the vector $\ell^{\sharp}$ with $B(\ell^{\sharp},Q)=\ell(Q)$.</p>
+<p><strong>Proposition (there is no Pfaffian and no symplectic form).</strong> There is no Pfaffian on the alternating space of $\mathbb{C}^{3}$, and no nondegenerate alternating form on $\mathbb{C}^{3}$.</p>
+<p><em>Proof.</em> A Pfaffian is defined for an alternating form on a space of even dimension, as the square root of the determinant; the determinant of a skew-symmetric matrix of odd order is zero, so every alternating form on $\mathbb{C}^{3}$ is degenerate. Nondegeneracy would force an even dimension, since a skew-symmetric invertible matrix has even order.</p>
+<p><strong>Proposition (a nonzero alternating form has a line kernel).</strong> A nonzero alternating form $\omega\in\Lambda^{2}(\mathbb{C}^{3})^{*}$ has rank $2$ and a kernel that is a complex line; the form descends to a symplectic form on the two-dimensional quotient $\mathbb{C}^{3}/\ker\omega$.</p>
+<p><em>Proof.</em> The skew-symmetric Gram matrix of $3\times3$ order has rank at most $2$ and is even; it is nonzero, hence rank exactly $2$. The kernel of the associated linear map $V\to V^{*}$ has dimension $1$ and is the radical of $\omega$.</p>
+<p><strong>Remark (the action of $J$).</strong> On the space of alternating forms, $J$ acts by pullback, $(J\cdot\omega)(Q,R)=\omega(JQ,JR)$. On the basis $e^{j}$ the pullback multiplies by $i$, so on $\Lambda^{k}(\mathbb{C}^{3})^{*}$ it multiplies by $i^{k}$. In particular the volume form $\Omega$ is an eigenvector with eigenvalue $i^{3}=-i$, and an alternating two-form $\omega$ is an eigenvector with eigenvalue $i^{2}=-1$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The form spaces have dimensions $9$ (sesquilinear), $9$ (bilinear), $3$ (alternating), and the Hermitian forms have real dimension $9$.</li>
+<li>$H$ is positive definite with Gram matrix $I_3$, is invariant under $\mathrm{U}(3)$, and $J$ is $H$-skew-Hermitian.</li>
+<li>$B$ is symmetric nondegenerate with Gram matrix $I_3$, has isotropic cone the smooth quadric $Q_1^2+Q_2^2+Q_3^2=0$, and is invariant under $\mathrm{O}(3,\mathbb{C})$.</li>
+<li>$\Lambda^{2}(\mathbb{C}^{3})^{*}$ has complex dimension $3$; the Hodge star identifies it with $(\mathbb{C}^{3})^{*}$ and with $\mathbb{C}^{3}$; there is no Pfaffian, and every alternating form on $\mathbb{C}^{3}$ is degenerate.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H(Q,R)=\sum_j Q_j\overline{R_j}$</td>
+<td>the standard Hermitian form</td>
+</tr>
+<tr>
+<td>$B(Q,R)=\sum_j Q_jR_j$</td>
+<td>the standard symmetric bilinear form</td>
+</tr>
+<tr>
+<td>$\Lambda^{2}(\mathbb{C}^{3})^{*}$</td>
+<td>the three-dimensional space of alternating forms</td>
+</tr>
+<tr>
+<td>$\Omega=e^x\wedge e^y\wedge e^z$</td>
+<td>the standard volume form</td>
+</tr>
+<tr>
+<td>$*$</td>
+<td>the Hodge star</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the space and the basis.</li>
+<li><a href="the-sesquilinear-forms-on-c3.html">The Sesquilinear Forms on $\mathbb{C}^{3}$</a>, for the general theory of sesquilinear forms.</li>
+<li><a href="the-exterior-algebra-and-the-cross-product-on-c3.html">The Exterior Algebra and the Cross Product on $\mathbb{C}^{3}$</a>, for the exterior algebra and the cross product.</li>
+<li><a href="the-realification-of-c3.html">The Realification of $\mathbb{C}^{3}$</a>, for the real and imaginary parts and the inertias.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

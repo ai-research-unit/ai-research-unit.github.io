@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lorentzian Plane — Biquaternion Universe</title>
+  <meta name="description" content="The Lorentzian plane is with the indefinite symmetric bilinear form of inertia,. This article treats the metric, the causal classification of vectors, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lorentzian-plane"><strong>The Lorentzian Plane</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The Lorentzian plane is $\mathbb{R}^{2}$ with the indefinite symmetric bilinear form of inertia $(1,1)$, $g(u,v)=u_1v_1-u_2v_2$. This article treats the metric, the causal classification of vectors, the null lines, the hyperbolic rotations, the isometry group $\mathrm{O}(1,1)$ and the two-dimensional hyperbolic geometry. The space itself is <em>The n-Dimensional Real Vector Space</em> at $n=2$; the Euclidean metric is <em>The Euclidean Plane</em>; the split-complex norm is <em>Split-Complex Numbers</em>; the three-dimensional companion is <em>The Lorentzian Space $\mathbb{R}^{2,1}$</em>.</p>
+<h2 id="the-metric-and-the-causal-types">The Metric and the Causal Types</h2>
+<p><strong>Definition.</strong> The <strong>Lorentzian inner product</strong> on $\mathbb{R}^{2}$ is
+$$
+g(u,v)=u_1v_1-u_2v_2,
+$$
+a symmetric nondegenerate form of inertia $(1,1)$; the quadratic form is $Q(u)=u_1^{2}-u_2^{2}$. The metric is flat and of signature $(1,1)$; in the coordinates $(t,x)$ it is $g=dt^{2}-dx^{2}$.</p>
+<p><strong>The causal types.</strong> A vector $u\neq0$ is
+- <strong>timelike</strong> if $Q(u)&gt;0$ ($|u_1|&gt;|u_2|$);
+- <strong>null</strong> (or <strong>lightlike</strong>) if $Q(u)=0$ ($u_1=\pm u_2$);
+- <strong>spacelike</strong> if $Q(u)&lt;0$ ($|u_1|&lt;|u_2|$).</p>
+<p><strong>The null lines.</strong> The null vectors are the two lines $\mathbb{R}(1,1)$ and $\mathbb{R}(1,-1)$, the <strong>null lines</strong>; they split the plane into the two open cones $Q&gt;0$ and $Q&lt;0$. The null lines are the two lines on which the form vanishes.</p>
+<p><strong>The causal cone.</strong> The set $\{Q\ge0\}$ is two closed cones meeting at $0$, the <strong>future</strong> and <strong>past</strong> cones; $u$ <strong>precedes</strong> $v$, $u\prec v$, when $v-u$ is in the future cone (timelike or null). The relation is a partial order (transitivity follows from the reverse Cauchy–Schwarz inequality) and is the causal structure of the plane.</p>
+<p><strong>The length and the angle.</strong> A timelike vector has the <strong>proper time</strong> $\sqrt{Q(u)}$; the <strong>rapidity</strong> of a timelike vector is $\operatorname{artanh}(u_2/u_1)$; two timelike vectors satisfy the reverse Cauchy–Schwarz inequality $|g(u,v)|\ge\sqrt{Q(u)Q(v)}$, with equality exactly when $u$ and $v$ are proportional and lie in the same cone.</p>
+<h2 id="the-hyperbolic-rotations">The Hyperbolic Rotations</h2>
+<p><strong>Definition.</strong> A <strong>hyperbolic rotation</strong> (boost) is a linear map of the form
+$$
+B_t=\begin{pmatrix}\cosh t&amp;\sinh t\\ \sinh t&amp;\cosh t\end{pmatrix},\qquad t\in\mathbb{R}.
+$$
+It preserves $g$: $B_t^{\mathsf T}GB_t=G$ with $G=\operatorname{diag}(1,-1)$; it fixes each null line setwise and multiplies the coordinate $u_1+u_2$ by $e^{t}$ and $u_1-u_2$ by $e^{-t}$.</p>
+<p><strong>The hyperbola.</strong> The orbit of the timelike unit vector $(1,0)$ is the hyperbola $\{Q=1,\ u_1&gt;0\}=\{(\cosh t,\sinh t)\}$; the timelike unit vectors of the future cone form that hyperbola, and $t$ is the rapidity. The orbits of $B_t$ on the spacelike unit vectors $\{Q=-1\}$ form the two-sheeted hyperbola, and the action is transitive on each sheet. In the null coordinates the form is $g=dp\,dq$ with $p=u_1+u_2$, $q=u_1-u_2$: the area form is $dp\wedge dq/2$.</p>
+<p><strong>The group $\mathrm{SO}^{+}(1,1)$.</strong> The hyperbolic rotations form the connected group
+$$
+\mathrm{SO}^{+}(1,1)=\{B_t:t\in\mathbb{R}\}\cong(\mathbb{R},+),
+$$
+the proper orthochronous Lorentz group of the plane; it is abelian and its Lie algebra is spanned by $\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$, the generator of the boost.</p>
+<h2 id="the-isometry-group">The Isometry Group</h2>
+<p><strong>The full group.</strong> The isometries of $g$ fixing the origin form the <strong>Lorentz group of the plane</strong>
+$$
+\mathrm{O}(1,1)=\{A\in\mathrm{GL}_2(\mathbb{R}):A^{\mathsf T}GA=G\};
+$$
+it has four components, classified by the sign of $\det A$ (orientation) and by whether $A$ preserves or reverses the cones. With $S=\operatorname{diag}(1,-1)$, $T=\operatorname{diag}(-1,1)$ and $TS=-I$, the components are the boosts $\{B_t\}$ (proper, orthochronous), $\{-B_t\}$ (proper, time-reversing), $\{SB_t\}$ (orientation-reversing, orthochronous) and $\{TB_t\}$ (orientation-reversing, time-reversing). The group is generated by the boosts and by $S$ and $T$.</p>
+<p><strong>The affine isometry group.</strong> The full isometry group of the Lorentzian plane is the semidirect product $\mathbb{R}^{2}\rtimes\mathrm{O}(1,1)$ (the two-dimensional <strong>Poincaré group</strong>), of dimension $3$; the translations act on the causal structure by preserving the cones.</p>
+<p><strong>The invariant metric and the algebra.</strong> The form $Q(u)=u_1^{2}-u_2^{2}$ is the norm form of the split-complex numbers (<em>Split-Complex Numbers</em>); the hyperbolic rotations $B_t$ are multiplication by $\cosh t+j\sinh t$ in $\mathbb{C}^{\mathrm{spl}}$, the unit circle $a^{2}-b^{2}=1$ of <em>The Three Two-Dimensional Associative Algebra Structures on $\mathbb{R}^{2}$</em> and its rotations (<em>The Three Two-Dimensional Algebras and the Three Kinds of Rotation</em>). The algebra product is not part of the metric structure and is cited only.</p>
+<h2 id="the-two-dimensional-hyperbolic-geometry">The Two-Dimensional Hyperbolic Geometry</h2>
+<p><strong>The hyperbola in the plane.</strong> The curve $\{Q=-1\}$ is one-dimensional and is not a model of the hyperbolic plane; the hyperbolic plane needs the three-dimensional ambient space $\mathbb{R}^{2,1}$ (<em>The Lorentzian Space $\mathbb{R}^{2,1}$</em>). What the Lorentzian plane carries is the one-dimensional hyperbolic geometry of the hyperbola $Q=1$, on which $\mathrm{SO}^{+}(1,1)$ acts transitively and the proper time is the distance.</p>
+<p><strong>The boundary.</strong> The hyperbola $\{Q=1\}$ has two ends, each asymptotic to a null line; compactifying the rapidity to the interval $[-\infty,+\infty]$ adds the two null points. The conformal boundary of the one-dimensional hyperbolic geometry is the pair of null lines.</p>
+<p><strong>The wave operator.</strong> In the null coordinates $p,q$ the d'Alembertian is $\partial_p\partial_q$; the wave equation $\partial_p\partial_q f=0$ has the general solution $f(p,q)=F(p)+G(q)$; the causal propagator is supported on the null lines. The analysis of the wave equation in the plane is <em>Analysis on Linear Spaces</em>; the Fourier analysis of the Euclidean plane is <em>Fourier Analysis on Euclidean Spaces</em>.</p>
+<p><strong>Summary.</strong> The Lorentzian plane is $\mathbb{R}^{2}$ with the form of inertia $(1,1)$; its vectors are timelike, null or spacelike, with two null lines and a causal partial order on the timelike cone; the hyperbolic rotations form $\mathrm{SO}^{+}(1,1)\cong(\mathbb{R},+)$, the isometry group is $\mathbb{R}^{2}\rtimes\mathrm{O}(1,1)$ of four components; the quadratic form is the split-complex norm and the hyperbola $Q=1$ is the one-dimensional hyperbolic geometry.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The $\bar\partial$-Problem and the Bochner–Martinelli Integral on $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the -forms on domains in, the Dolbeault complex, the -Poincaré lemma on the polydisc, the Bochner–Martinelli kernel and its…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-math0-problem-and-the-bochnermartinelli-integral-on-math1"><strong>The $\bar\partial$-Problem and the Bochner–Martinelli Integral on $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the $(p,q)$-forms on domains in $\mathbb{C}^{3}$, the Dolbeault complex, the $\bar\partial$-Poincaré lemma on the polydisc, the Bochner–Martinelli kernel and its Cauchy-type integral formula, the jump formula, and the Hartogs extension theorem in three complex variables. The analysis is <em>Analysis on $\mathbb{C}^{3}$</em>; the domains are <em>The Ball and the Bicylinder in $\mathbb{C}^{3}$</em>; the general theory is <em>The $\bar\partial$-Problem</em>, <em>The Bochner–Martinelli Integral</em> and <em>Several Complex Variables</em>.</p>
+<p><strong>On a polydisc every $\bar\partial$-closed $(p,q)$-form is $\bar\partial$-exact; the Bochner–Martinelli kernel reproduces holomorphic functions from boundary values and solves $\bar\partial u=f$ for compactly supported $f$; the jump formula gives the boundary values as the difference of the integrals from the two sides.</strong></p>
+<h2 id="the-dolbeault-complex">The Dolbeault Complex</h2>
+<p><strong>The $\bar\partial$-operator has bidegree $(0,1)$ and satisfies $\bar\partial^{2}=0$; its cohomology on a polydisc is concentrated in degree $(0,0)$.</strong></p>
+<p><strong>Definition.</strong> A $(p,q)$-form on $\Omega\subset\mathbb{C}^{3}$ has the shape $\sum_{I,J} f_{IJ}\,dQ_{I}\wedge d\bar Q_{J}$ with $f_{IJ}\in C^{\infty}(\Omega)$, $\lvert I\rvert=p$, $\lvert J\rvert=q$. The operator $\bar\partial$ acts by
+$$
+\bar\partial\Bigl(f\,dQ_{I}\wedge d\bar Q_{J}\Bigr)=\sum_{j=1}^{3}\frac{\partial f}{\partial\bar Q_{j}}\,d\bar Q_{j}\wedge dQ_{I}\wedge d\bar Q_{J}.
+$$
+The <strong>Dolbeault complex</strong> is $\cdots\to\Omega^{p,q}\xrightarrow{\bar\partial}\Omega^{p,q+1}\xrightarrow{\bar\partial}\cdots$ with $\bar\partial^{2}=0$.</p>
+<p><strong>Theorem ($\bar\partial$-Poincaré lemma on a polydisc).</strong> If $P\subset\mathbb{C}^{3}$ is a polydisc, $q\ge1$, and $\omega$ is a $\bar\partial$-closed $(p,q)$-form on $P$, then there is a $(p,q-1)$-form $\eta$ on $P$ with $\bar\partial\eta=\omega$.</p>
+<p><em>Proof.</em> Apply the one-variable $\bar\partial$-Poincaré lemma successively in the three coordinates and sum the resulting partial primitives with the standard combinatorial coefficients; the integral over each coordinate range is well defined on the polydisc and the sum is $\bar\partial$-closed.</p>
+<h2 id="the-bochnermartinelli-kernel">The Bochner–Martinelli Kernel</h2>
+<p><strong>The Bochner–Martinelli kernel is a form with an isolated singularity on the diagonal; its boundary integral reproduces holomorphic functions.</strong></p>
+<p><strong>Definition.</strong> For $Q,W\in\mathbb{C}^{3}$ set
+$$
+\Phi(Q,W)=\frac{2!}{(2\pi i)^{3}}\frac{1}{\lVert Q-W\rVert^{6}}
+\sum_{j=1}^{3}(-1)^{j-1}(\bar Q_{j}-\bar W_{j})\,
+d\bar Q_{1}\wedge\cdots\wedge\widehat{d\bar Q_{j}}\wedge\cdots\wedge d\bar Q_{3}\wedge dQ_{1}\wedge dQ_{2}\wedge dQ_{3}.
+$$
+The <strong>Bochner–Martinelli integral</strong> of $f$ over $\partial D$ is $\mathcal B_{D}f(Q)=\int_{\partial D}f(W)\Phi(Q,W)$ for $Q\notin\partial D$.</p>
+<p><strong>Theorem (the Cauchy–Martinelli formula).</strong> Let $D\subset\mathbb{C}^{3}$ be a bounded domain with $C^{1}$ boundary and let $f\in C^{1}(\overline D)$ be holomorphic on $D$. Then for every $Q\in D$,
+$$
+f(Q)=\int_{\partial D}f(W)\,\Phi(Q,W).
+$$</p>
+<p><em>Proof.</em> By Stokes' theorem the integral equals $\int_{D}\bar\partial_{W}(f\Phi(Q,W))$; since $\bar\partial f=0$, it is $f$ times the integral of $\bar\partial\Phi$, which is concentrated at the diagonal and equals $f(Q)$ because the normalisation $2!/(2\pi i)^{3}$ gives the unit volume of the ball of $\mathbb{C}^{3}$; the small ball around $Q$ contributes the value at the centre as its radius tends to zero.</p>
+<p><strong>Theorem (the jump formula and the $\bar\partial$ problem).</strong> For $f\in C^{1}(\overline D)$ the one-sided boundary limits satisfy
+$$
+\mathcal B_{D}^{+}f(Q)-\mathcal B_{D}^{-}f(Q)=f(Q)\qquad(Q\in\partial D).
+$$
+For a compactly supported $(p,q)$-form $f$ on $\mathbb{C}^{3}$ with $\bar\partial f=0$ and $q\ge1$, the form $u(Q)=\int_{\mathbb{C}^{3}}f(W)\wedge\Phi(Q,W)$ solves $\bar\partial u=f$ on $\mathbb{C}^{3}$.</p>
+<p><em>Proof.</em> The jump is computed by excising a small ball around the boundary point and letting its radius tend to zero; the exterior limit subtracts the part replaced by the small ball. Differentiating the integral in $Q$ and using the distributional identity $\bar\partial_{Q}\Phi=\delta_{Q}$ gives $\bar\partial u=f$.</p>
+<h2 id="the-hartogs-extension-theorem">The Hartogs Extension Theorem</h2>
+<p><strong>In $\mathbb{C}^{3}$ every holomorphic function on a ball with a smaller ball removed extends across the hole.</strong></p>
+<p><strong>Theorem (Hartogs extension).</strong> Let $D\subset\mathbb{C}^{3}$ be a domain and let $K\subset D$ be compact with $D\setminus K$ connected. Every holomorphic function on $D\setminus K$ extends holomorphically to $D$.</p>
+<p><em>Proof.</em> Choose a smooth sphere $\Sigma\subset D\setminus K$ bounding a ball $B$ that contains $K$ in its interior. The Bochner–Martinelli integral $\int_{\Sigma}\Phi(Q,W)f(W)$ defines a holomorphic function on the inside of $\Sigma$ that agrees with $f$ near $\Sigma$ by the Cauchy–Martinelli formula; by the identity theorem it agrees with $f$ on $B\setminus K$, hence gives the extension across $K$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\bar\partial$ has bidegree $(0,1)$ and $\bar\partial^{2}=0$; on a polydisc every $\bar\partial$-closed $(p,q)$-form with $q\ge1$ is $\bar\partial$-exact.</li>
+<li>The Bochner–Martinelli kernel gives the Cauchy–Martinelli formula $f(Q)=\int_{\partial D}f(W)\Phi(Q,W)$ for holomorphic $f$.</li>
+<li>The jump formula is $\mathcal B^{+}f-\mathcal B^{-}f=f$ on $\partial D$, and the integral solves $\bar\partial u=f$ for compactly supported $\bar\partial$-closed $f$.</li>
+<li>Hartogs extension holds in $\mathbb{C}^{3}$: holomorphic functions extend across compact holes with connected complement.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="analysis-on-c3.html">Analysis on $\mathbb{C}^{3}$</a>, for the Cauchy formula and holomorphic functions.</li>
+<li><a href="the-ball-and-the-bicylinder-in-c3.html">The Ball and the Bicylinder in $\mathbb{C}^{3}$</a>, for the domains and the ball.</li>
+<li><a href="harmonic-analysis-on-c3.html">Harmonic Analysis on $\mathbb{C}^{3}$</a>, for the Fourier transform.</li>
+<li><em>Several Complex Variables</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

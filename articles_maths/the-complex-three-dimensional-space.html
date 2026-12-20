@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complex Three-Dimensional Space — Biquaternion Universe</title>
+  <meta name="description" content="This article fixes the complex vector space before any further structure is placed on it. The space has complex dimension three and real dimension six…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complex-three-dimensional-space"><strong>The Complex Three-Dimensional Space</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article fixes the complex vector space $\mathbb{C}^{3}$ before any further structure is placed on it. The space has complex dimension three and real dimension six, with a standard basis and a scalar imaginary $i$ that multiplies coefficients. No multiplication of two elements is introduced here, and no algebra structure is assumed.</p>
+<p>The space is the carrier of the $\mathbb{C}^{3}$ space category. The operator $J$ and the linear–antilinear classification are <em>The Complex Structure $J$ on $\mathbb{C}^{3}$</em>; the subspaces are <em>The Subspaces of $\mathbb{C}^{3}$</em>; the forms are <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$</em>. The matrix algebra $M_3(\mathbb{C})$ acts on this space; it is a separate category, cited and not developed here.</p>
+<h2 id="the-space-and-its-basis">The Space and Its Basis</h2>
+<p><strong>Definition.</strong> The space is the complex vector space
+$$
+\mathbb{C}^{3}=\{(Q_1,Q_2,Q_3):Q_1,Q_2,Q_3\in\mathbb{C}\}
+$$
+with the standard complex basis
+$$
+e_x=(1,0,0),\qquad e_y=(0,1,0),\qquad e_z=(0,0,1).
+$$</p>
+<p><strong>The generic element.</strong> A generic element is
+$$
+Q=Q_1e_x+Q_2e_y+Q_3e_z,\qquad Q_j=q_j+iq'_j\in\mathbb{C},
+$$
+with six real numbers $q_j,q'_j$. The three complex numbers $Q_1,Q_2,Q_3$ are the complex coordinates of $Q$. When indices $i,j\in\{1,2,3\}$ occur, $e_i$ denotes the $i$-th member of the ordered basis $(e_x,e_y,e_z)$.</p>
+<p><strong>The dimensions.</strong> The space has complex dimension $3$ and real dimension $6$. Indeed, the three basis vectors are independent over $\mathbb{C}$, and each complex coordinate splits into two real coordinates, so the real basis has six vectors.</p>
+<p><strong>The central scalar.</strong> The scalar imaginary $i$ belongs to the coefficient field, $i^2=-1$. It acts on coefficients and not on basis vectors, and it occurs in no complex-linear relation among $e_x,e_y,e_z$.</p>
+<p><strong>No product.</strong> The space carries no multiplication of two elements. The product of two elements of $\mathbb{C}^{3}$ is never formed in this category. When a product is needed, the carrier is used by an algebra category: the matrix algebra $M_3(\mathbb{C})$ acts on $\mathbb{C}^{3}$ as its defining module, and the algebra owns the product.</p>
+<h2 id="the-two-scalar-structures">The Two Scalar Structures</h2>
+<p><strong>The same set is a complex vector space and, by restriction of scalars, a real vector space.</strong></p>
+<p><strong>Proposition (the two readings).</strong> The set $\mathbb{C}^{3}$ has the complex scalar multiplication $(Q_1,Q_2,Q_3)\mapsto(\lambda Q_1,\lambda Q_2,\lambda Q_3)$ for $\lambda\in\mathbb{C}$ and, by restricting $\lambda$ to $\mathbb{R}$, the structure of a real vector space of dimension $6$.</p>
+<p><em>Proof.</em> The complex vector-space axioms are coordinatewise. Restricting the scalar multiplication to the subfield $\mathbb{R}\subset\mathbb{C}$ keeps the abelian group and produces a real vector space. Its dimension is twice the complex dimension: the complex basis $e_x,e_y,e_z$ gives the real basis $e_x,ie_x,e_y,ie_y,e_z,ie_z$, which spans over $\mathbb{R}$ and is independent over $\mathbb{R}$ because a real relation separates into its real and imaginary parts.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Structure</th>
+<th>Field</th>
+<th>Dimension</th>
+<th>Basis</th>
+<th>Endomorphisms</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>complex</td>
+<td>$\mathbb{C}$</td>
+<td>$3$</td>
+<td>$e_x,e_y,e_z$</td>
+<td>$\mathsf{M}_3(\mathbb{C})$, real dimension $18$</td>
+</tr>
+<tr>
+<td>real</td>
+<td>$\mathbb{R}$</td>
+<td>$6$</td>
+<td>$e_x,ie_x,e_y,ie_y,e_z,ie_z$</td>
+<td>$\mathsf{M}_6(\mathbb{R})$, real dimension $36$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Remark (the real reading loses $J$).</strong> The passage from the complex to the real reading forgets the multiplication by $i$. The forgotten datum is recovered by the real-linear operator $J$ with $J^2=-I$; the real space $\mathbb{R}^{6}$ carries many such operators, and a choice of one is equivalent to a complex structure. See <em>The Complex Structure $J$ on $\mathbb{C}^{3}$</em> and <em>The Realification of $\mathbb{C}^{3}$</em>.</p>
+<h2 id="the-coordinate-systems">The Coordinate Systems</h2>
+<p><strong>Complex coordinates.</strong> The point $Q$ is written
+$$
+Q=Q_1e_x+Q_2e_y+Q_3e_z,\qquad Q_j=q_j+iq'_j,
+$$
+with six real parameters $q_j,q'_j$.</p>
+<p><strong>Real coordinates.</strong> The same point is
+$$
+Q=q_1e_x+q'_1(ie_x)+q_2e_y+q'_2(ie_y)+q_3e_z+q'_3(ie_z),
+$$
+in the real basis $e_x,ie_x,e_y,ie_y,e_z,ie_z$. The two bases are not alternatives of the same kind: the complex basis has three elements and the real basis has six, and the complex basis is a basis only over $\mathbb{C}$.</p>
+<p><strong>Coordinate conjugation.</strong> The map $\bar{\cdot}$ sending $Q_j\mapsto\overline{Q_j}$ fixes the basis vectors and sends $i$ to $-i$. It is conjugate-linear and involutive, and its fixed set is the real span $\{q_1e_x+q_2e_y+q_3e_z:q_j\in\mathbb{R}\}$ of the three basis vectors. It is the canonical conjugate-linear involution of the space.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\mathbb{C}^{3}$ has complex dimension $3$ and real dimension $6$.</li>
+<li>The standard basis is $e_x,e_y,e_z$ over $\mathbb{C}$ and $e_x,ie_x,e_y,ie_y,e_z,ie_z$ over $\mathbb{R}$.</li>
+<li>The scalar imaginary $i$ is a scalar of the coefficient field; no product of two elements of the space is defined.</li>
+<li>The coordinate conjugation fixes the basis and sends $i$ to $-i$; its fixed set is the real form of the space.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$e_x,e_y,e_z$</td>
+<td>the standard complex basis of $\mathbb{C}^{3}$</td>
+</tr>
+<tr>
+<td>$Q=Q_1e_x+Q_2e_y+Q_3e_z$</td>
+<td>the generic element</td>
+</tr>
+<tr>
+<td>$Q_j=q_j+iq'_j$</td>
+<td>the complex coordinates and their real and imaginary parts</td>
+</tr>
+<tr>
+<td>$J(Q)=iQ$</td>
+<td>the complex structure read over $\mathbb{R}$</td>
+</tr>
+<tr>
+<td>$\bar{\cdot}$</td>
+<td>the coordinate conjugation</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-structure-j-on-c3.html">The Complex Structure $J$ on $\mathbb{C}^{3}$</a>, for the operator $J$ and the linear–antilinear classification.</li>
+<li><a href="the-realification-of-c3.html">The Realification of $\mathbb{C}^{3}$</a>, for the real reading of the space.</li>
+<li><a href="the-subspaces-of-c3.html">The Subspaces of $\mathbb{C}^{3}$</a>, for the lattice of subspaces.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Topology of $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the topology of the complex three-dimensional space: the identification, contractibility, the norm as a proper map, the unit sphere…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-topology-of-math0"><strong>The Topology of $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the topology of the complex three-dimensional space: the identification $\mathbb{C}^{3}\cong\mathbb{R}^{6}$, contractibility, the norm as a proper map, the unit sphere $S^{5}$, the complement of the origin, the homotopy type of $\mathrm{GL}_{3}(\mathbb{C})$ and its relation to $\mathrm{U}(3)$, the fundamental group $\mathbb{Z}$, and the low homology and homotopy groups.</p>
+<p>The space and the basis are <em>The Complex Three-Dimensional Space</em>; the groups are <em>The Classical Groups of $\mathbb{C}^{3}$</em>; the sphere and fibration are <em>The Unit Sphere and the Hopf Fibration on $\mathbb{C}^{3}$</em>; the compactifications are <em>The Compactifications of $\mathbb{C}^{3}$</em>. The general theory is <em>Homotopy</em> and <em>Singular Homology</em>.</p>
+<p><strong>The main topological facts are these.</strong> $\mathbb{C}^{3}\cong\mathbb{R}^{6}$ is contractible; the norm $\lVert\cdot\rVert:\mathbb{C}^{3}\to[0,\infty)$ is proper with $\lVert Q\rVert=1$ on $S^{5}$; $\mathbb{C}^{3}\setminus\{0\}\simeq S^{5}$; and $\mathrm{GL}_{3}(\mathbb{C})$ deformation retracts onto $\mathrm{U}(3)$, so $\pi_{1}(\mathrm{GL}_{3}(\mathbb{C}))=\mathbb{Z}$ and the homotopy of $\mathrm{GL}_{3}(\mathbb{C})$ is that of $\mathrm{U}(3)$.</p>
+<h2 id="euclidean-structure-and-contractibility">Euclidean Structure and Contractibility</h2>
+<p><strong>The space $\mathbb{C}^{3}$ is the Euclidean space $\mathbb{R}^{6}$; it is contractible and its norm has the unit sphere $S^{5}$ as the only nonzero level that matters homotopically.</strong></p>
+<p><strong>Proposition (the identification with $\mathbb{R}^{6}$).</strong> The map
+$$
+(Q_{1},Q_{2},Q_{3})\longmapsto(\operatorname{Re}Q_{1},\operatorname{Im}Q_{1},\operatorname{Re}Q_{2},\operatorname{Im}Q_{2},\operatorname{Re}Q_{3},\operatorname{Im}Q_{3})
+$$
+is an isomorphism of real vector spaces $\mathbb{C}^{3}\to\mathbb{R}^{6}$ carrying $H(Q,Q)=\sum_j\lvert Q_j\rvert^2$ to the squared Euclidean norm. In particular $\mathbb{C}^{3}$ is contractible, and $H^{k}(\mathbb{C}^{3})=0$ for $k&gt;0$.</p>
+<p><em>Proof.</em> The map is real-linear, bijective, and carries the Hermitian norm to the sum of squares of the six real coordinates. The straight-line homotopy $Q\mapsto(1-t)Q$ contracts the space to $0$, so it is contractible and has the homology of a point.</p>
+<p><strong>Proposition (the norm and the sphere).</strong> The norm $\lVert\cdot\rVert:\mathbb{C}^{3}\to[0,\infty)$ is proper; its unit sphere $S^{5}=\{Q:\lVert Q\rVert=1\}$ is a smooth compact manifold of real dimension $5$, and the map
+$$
+S^{5}\times(0,\infty)\longrightarrow\mathbb{C}^{3}\setminus\{0\},\qquad (u,r)\longmapsto ru
+$$
+is a homeomorphism. Hence $\mathbb{C}^{3}\setminus\{0\}$ deformation retracts onto $S^{5}$, and is simply connected with $H_{5}(\mathbb{C}^{3}\setminus\{0\})\cong\mathbb{Z}$.</p>
+<p><em>Proof.</em> The inverse sends $Q\neq0$ to $(Q/\lVert Q\rVert,\lVert Q\rVert)$, and both maps are continuous; the deformation retraction is $Q\mapsto(1-t)Q+tQ/\lVert Q\rVert$. Since $5\ge2$, $S^{5}$ is simply connected, and its top homology is $\mathbb{Z}$.</p>
+<h2 id="the-homotopy-type-of-the-general-linear-group">The Homotopy Type of the General Linear Group</h2>
+<p><strong>The polar decomposition gives a deformation retraction of $\mathrm{GL}_{3}(\mathbb{C})$ onto $\mathrm{U}(3)$; the fundamental group of both groups is $\mathbb{Z}$.</strong></p>
+<p><strong>Theorem (the retraction).</strong> The polar decomposition $A=U\lvert A\rvert$ produces a deformation retraction
+$$
+\mathrm{GL}_{3}(\mathbb{C})\longrightarrow\mathrm{U}(3),\qquad A\longmapsto U=A\lvert A\rvert^{-1}.
+$$
+Consequently $\mathrm{GL}_{3}(\mathbb{C})$ and $\mathrm{U}(3)$ have the same homotopy type, and the inclusion $\mathrm{U}(3)\hookrightarrow\mathrm{GL}_{3}(\mathbb{C})$ is a homotopy equivalence. The same holds for $\mathrm{SL}_{3}(\mathbb{C})$ and $\mathrm{SU}(3)$.</p>
+<p><em>Proof.</em> The polar decomposition of <em>The Singular Value Decomposition of the Operators on $\mathbb{C}^{3}$</em> writes $A=U\lvert A\rvert$ uniquely with $U$ unitary and $\lvert A\rvert=(A^{\dagger}A)^{1/2}$ positive definite. For each $t\in[0,1]$, the matrix $\lvert A\rvert^{t}$ is positive definite with eigenvalues $\sigma_i^{t}&gt;0$, hence invertible; the homotopy $H(A,t)=U\lvert A\rvert^{t}$ connects $U$ at $t=0$ to $A$ at $t=1$ and stays in $\mathrm{GL}_{3}(\mathbb{C})$. Thus $A\mapsto U$ is a deformation retraction. For $\mathrm{SL}_{3}$, the determinant of $U$ equals that of $A$, so the retraction restricts to $\mathrm{SL}_{3}\to\mathrm{SU}_{3}$.</p>
+<p><strong>Proposition (the fundamental group).</strong> $\pi_{1}(\mathrm{U}(3))\cong\mathbb{Z}$; hence $\pi_{1}(\mathrm{GL}_{3}(\mathbb{C}))\cong\mathbb{Z}$. The determinant induces an isomorphism $\pi_{1}(\mathrm{U}(3))\to\pi_{1}(S^{1})=\mathbb{Z}$, and $\pi_{1}(\mathrm{SU}(3))=0$.</p>
+<p><em>Proof.</em> The unitary group is connected and the determinant $\mathrm{U}(3)\to S^{1}$ is a fibration with fibre $\mathrm{SU}(3)$. The long exact sequence gives
+$$
+\pi_{1}(\mathrm{SU}(3))\to\pi_{1}(\mathrm{U}(3))\to\pi_{1}(S^{1})\to\pi_{0}(\mathrm{SU}(3)).
+$$
+The group $\mathrm{SU}(3)$ is simply connected (the fibration $\mathrm{SU}(2)\to\mathrm{SU}(3)\to S^{5}$ has total space simply connected because $S^{5}$ is simply connected and $\mathrm{SU}(2)=S^{3}$ is simply connected), so $\pi_{1}(\mathrm{SU}(3))=0$ and $\pi_{1}(\mathrm{U}(3))\cong\pi_{1}(S^{1})=\mathbb{Z}$. The retraction gives the same for $\mathrm{GL}_{3}(\mathbb{C})$.</p>
+<p><strong>Proposition (low homology and homotopy).</strong> The integral homology of $\mathrm{U}(3)$ is exterior on generators of degrees $1,3,5$:
+$$
+H_{0}=\mathbb{Z},\quad H_{1}=\mathbb{Z},\quad H_{3}=\mathbb{Z},\quad H_{5}=\mathbb{Z},\quad H_{8}=\mathbb{Z},\quad H_{k}=0\ \text{otherwise}.
+$$
+The low homotopy groups are $\pi_{1}(\mathrm{U}(3))=\mathbb{Z}$, $\pi_{2}(\mathrm{U}(3))=0$, $\pi_{3}(\mathrm{U}(3))=\mathbb{Z}$, $\pi_{4}(\mathrm{U}(3))=0$. For the complementary dual, $\mathrm{SU}(3)$ has $H_{3}=H_{5}=\mathbb{Z}$ and $H_{1}=H_{2}=0$.</p>
+<p><em>Proof.</em> The fibration $\mathrm{U}(3)\to\mathrm{U}(3)/\mathrm{U}(2)\cong S^{5}$ has fibre $\mathrm{U}(2)$ and gives the cohomology of $\mathrm{U}(3)$ inductively from the exterior generators of degrees $1,3$ for $\mathrm{U}(2)$ and the degree $5$ class pulled from the base; the Poincaré polynomial is $(1+t)(1+t^{3})(1+t^{5})$, whose coefficients are $1$ in degrees $0,1,3,5,8$ and vanish otherwise. The homotopy groups follow from the fibration $\mathrm{SU}(3)\to\mathrm{U}(3)\to S^{1}$ and the fibration $\mathrm{SU}(2)\to\mathrm{SU}(3)\to S^{5}$: $\pi_{3}(\mathrm{U}(3))=\pi_{3}(\mathrm{SU}(3))=\pi_{3}(S^{3})=\mathbb{Z}$ and $\pi_{2}(\mathrm{U}(3))=\pi_{2}(\mathrm{SU}(3))=0$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\mathbb{C}^{3}\cong\mathbb{R}^{6}$ is contractible; the norm is proper and $\mathbb{C}^{3}\setminus\{0\}\simeq S^{5}$.</li>
+<li>$\mathrm{GL}_{3}(\mathbb{C})$ deformation retracts onto $\mathrm{U}(3)$ by polar decomposition, and $\mathrm{SL}_{3}(\mathbb{C})$ onto $\mathrm{SU}(3)$.</li>
+<li>$\pi_{1}(\mathrm{GL}_{3}(\mathbb{C}))=\pi_{1}(\mathrm{U}(3))=\mathbb{Z}$ via the determinant; $\mathrm{SU}(3)$ is simply connected.</li>
+<li>$H_{k}(\mathrm{U}(3);\mathbb{Z})$ is $\mathbb{Z}$ in degrees $0,1,3,5,8$ and $0$ otherwise; $\pi_{3}(\mathrm{U}(3))=\mathbb{Z}$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{C}^{3}\cong\mathbb{R}^{6}$</td>
+<td>the underlying real vector space</td>
+</tr>
+<tr>
+<td>$S^{5}$</td>
+<td>the unit sphere in $\mathbb{C}^{3}$</td>
+</tr>
+<tr>
+<td>$\mathrm{GL}_{3}(\mathbb{C})\simeq\mathrm{U}(3)$</td>
+<td>the polar deformation retraction</td>
+</tr>
+<tr>
+<td>$\pi_{1}(\mathrm{GL}_{3}(\mathbb{C}))=\mathbb{Z}$</td>
+<td>the fundamental group via the determinant</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the space and the norm.</li>
+<li><a href="the-classical-groups-of-c3.html">The Classical Groups of $\mathbb{C}^{3}$</a>, for $\mathrm{GL}_{3}$ and $\mathrm{U}(3)$.</li>
+<li><a href="the-unit-sphere-and-the-hopf-fibration-on-c3.html">The Unit Sphere and the Hopf Fibration on $\mathbb{C}^{3}$</a>, for the fibration.</li>
+<li><a href="the-compactifications-of-c3.html">The Compactifications of $\mathbb{C}^{3}$</a>, for the compactifications.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

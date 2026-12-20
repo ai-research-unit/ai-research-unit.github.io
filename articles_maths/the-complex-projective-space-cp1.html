@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complex Projective Space $\mathbb{CP}^{1}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the complex projective line: homogeneous coordinates, the two affine charts, the identification with and with the Riemann sphere, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complex-projective-space-math0"><strong>The Complex Projective Space $\mathbb{CP}^{1}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the complex projective line $\mathbb{CP}^{1}$: homogeneous coordinates, the two affine charts, the identification with $\operatorname{Gr}(1,2)$ and with the Riemann sphere $S^{2}$, the cell decomposition and homology, the tautological line bundle and the Hopf fibration $S^{1}\to S^{3}\to\mathbb{CP}^{1}$, the Fubini–Study metric, and the Möbius transformations $\mathrm{PSL}_{2}(\mathbb C)$. The space is <em>The Complex Two-Dimensional Space</em>; the sphere is <em>The Unit Sphere and the Hopf Fibration</em>; the Grassmannian is <em>The Grassmannians of $\mathbb{C}^{2}$</em>. The general theory is <em>Projective Geometry</em>, <em>The Riemann Sphere</em> and <em>Möbius Transformations</em>.</p>
+<p><strong>$\mathbb{CP}^{1}$ is the space of complex lines in $\mathbb C^{2}$, a compact Riemann surface of genus $0$, diffeomorphic to $S^{2}$; its holomorphic automorphism group is $\mathrm{PSL}_{2}(\mathbb C)$.</strong></p>
+<h2 id="homogeneous-coordinates-and-charts">Homogeneous Coordinates and Charts</h2>
+<p><strong>Two affine charts $\mathbb C$ cover $\mathbb{CP}^{1}$, and their intersection is $\mathbb C^{*}$.</strong></p>
+<p><strong>Definition.</strong> The <strong>complex projective line</strong> is
+$$
+\mathbb{CP}^{1}=(\mathbb C^{2}\setminus\{0\})/\mathbb C^{*}=\{[Q_{1}:Q_{2}]\}.
+$$
+The affine charts are $U_{1}=\{[Q]:Q_{1}\neq0\}\cong\mathbb C$ with coordinate $z=Q_{2}/Q_{1}$, and $U_{2}=\{[Q]:Q_{2}\neq0\}\cong\mathbb C$ with coordinate $w=Q_{1}/Q_{2}=1/z$; the transition is $w=1/z$ on $\mathbb C^{*}$.</p>
+<p><strong>Proposition.</strong> $\mathbb{CP}^{1}$ is covered by $U_{1}\cong\mathbb C$ and $U_{2}\cong\mathbb C$, and is the one-point compactification of $\mathbb C$: the point $[1:0]$ is the point at infinity, and $\mathbb{CP}^{1}=\mathbb C\cup\{\infty\}$.</p>
+<p><em>Proof.</em> Every point with $Q_{1}\neq0$ is uniquely $[1:Q_{2}/Q_{1}]$; every point with $Q_{2}\neq0$ and $Q_{1}=0$ is $[0:1]$, the single point added to $U_{1}$. The transition $w=1/z$ is holomorphic on $\mathbb C^{*}$.</p>
+<h2 id="topology-and-the-hopf-fibration">Topology and the Hopf Fibration</h2>
+<p><strong>$\mathbb{CP}^{1}$ is homeomorphic to $S^{2}$, with cells in real dimensions $0$ and $2$; the Hopf fibration $S^{1}\to S^{3}\to\mathbb{CP}^{1}$ exhibits $S^{3}$ as a circle bundle over the sphere.</strong></p>
+<p><strong>Theorem (topology).</strong> There is a cell decomposition $\mathbb{CP}^{1}=\mathbb C^{0}\sqcup\mathbb C^{1}$ with cells in real dimensions $0$ and $2$; hence
+$$
+H_{k}(\mathbb{CP}^{1};\mathbb Z)=\begin{cases}\mathbb Z,&amp;k=0,2,\\0,&amp;\text{otherwise},\end{cases}
+\qquad \chi(\mathbb{CP}^{1})=2.
+$$
+As a topological space $\mathbb{CP}^{1}\cong S^{2}$, by stereographic projection from the point at infinity.</p>
+<p><em>Proof.</em> The decomposition is the one-point compactification of $\mathbb C$: one point and one $2$-cell, giving the homology and Euler characteristic. Stereographic projection identifies the one-point compactification of $\mathbb C$ with $S^{2}$.</p>
+<p><strong>Theorem (the Hopf fibration).</strong> The quotient of the unit sphere $S^{3}\subset\mathbb C^{2}$ by the free circle action $e^{i\theta}\cdot Q=e^{i\theta}Q$ is $\mathbb{CP}^{1}$:
+$$
+S^{1}\longrightarrow S^{3}\longrightarrow\mathbb{CP}^{1}.
+$$
+The unit circle bundle of the tautological line bundle $\mathcal O(-1)$ is $S^{3}$, and $c_{1}(\mathcal O(-1))=-1$.</p>
+<p><em>Proof.</em> Two unit vectors span the same complex line iff they differ by a phase, giving the base $\mathbb{CP}^{1}=\operatorname{Gr}(1,2)$; the unit vectors in the tautological fibre form $S^{3}$. The Chern class is the negative of the hyperplane class by the standard normalisation.</p>
+<h2 id="fubinistudy-metric-and-mobius-transformations">Fubini–Study Metric and Möbius Transformations</h2>
+<p><strong>The Fubini–Study metric is the round metric of curvature $1$ up to scale; the holomorphic automorphisms are the Möbius transformations.</strong></p>
+<p><strong>Theorem (Fubini–Study metric).</strong> The <strong>Fubini–Study metric</strong> on $\mathbb{CP}^{1}$ has Kähler form
+$$
+\omega_{\mathrm{FS}}=\frac{i}{2\pi}\partial\bar\partial\log(\lvert Q_{1}\rvert^{2}+\lvert Q_{2}\rvert^{2});
+$$
+in the chart $z=Q_{2}/Q_{1}$ it is
+$$
+\frac{\lvert dz\rvert^{2}}{2\pi(1+\lvert z\rvert^{2})^{2}},
+$$
+a metric of constant curvature proportional to $1$ on $S^{2}$.</p>
+<p><em>Proof.</em> Compute $\partial\bar\partial\log(1+\lvert z\rvert^{2})=(1+\lvert z\rvert^{2})^{-2}\,dz\wedge d\bar z$; the resulting Hermitian metric is the round metric of $S^{2}$ in stereographic coordinates.</p>
+<p><strong>Theorem (automorphisms).</strong> The holomorphic automorphisms of $\mathbb{CP}^{1}$ are the Möbius transformations
+$$
+z\longmapsto\frac{az+b}{cz+d},\qquad \begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}\in\mathrm{GL}_{2}(\mathbb C),
+$$
+with the matrix taken up to scalar; hence the automorphism group is $\mathrm{PSL}_{2}(\mathbb C)$. It acts triply transitively on $\mathbb{CP}^{1}$ and preserves the Fubini–Study metric only for the unitary subgroup $\mathrm{PSU}(2)\cong\mathrm{SO}(3)$.</p>
+<p><em>Proof.</em> A holomorphic map of $\mathbb{CP}^{1}$ of degree $1$ lifts to a linear map of $\mathbb C^{2}$ up to scalar, giving the displayed formula; the converse is direct. A Möbius map is an isometry of the round metric iff its matrix is unitary up to scalar.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\mathbb{CP}^{1}=(\mathbb C^{2}\setminus\{0\})/\mathbb C^{*}$ is covered by two charts $\mathbb C$ with transition $w=1/z$; it is $\mathbb C\cup\{\infty\}$.</li>
+<li>$\mathbb{CP}^{1}\cong S^{2}$ has cells in real dimensions $0,2$, with $H_{0}=H_{2}=\mathbb Z$ and $\chi=2$; the Hopf fibration $S^{1}\to S^{3}\to\mathbb{CP}^{1}$ is the unit circle bundle of $\mathcal O(-1)$.</li>
+<li>The Fubini–Study metric is the round metric on $S^{2}$, and $\operatorname{Aut}(\mathbb{CP}^{1})=\mathrm{PSL}_{2}(\mathbb C)$.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>, for the space of lines.</li>
+<li><a href="the-grassmannians-of-c2.html">The Grassmannians of $\mathbb{C}^{2}$</a>, for $\mathbb{CP}^{1}=\operatorname{Gr}(1,2)$.</li>
+<li><a href="the-unit-sphere-and-the-hopf-fibration.html">The Unit Sphere and the Hopf Fibration</a>, for $S^{3}\to S^{2}$.</li>
+<li><em>Projective Geometry</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

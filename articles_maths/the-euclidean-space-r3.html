@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Euclidean Space $\mathbb{R}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="The Euclidean space is with the positive definite form of inertia,. This article treats the metric, the isometry group and its classification of elements…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-euclidean-space-math0"><strong>The Euclidean Space $\mathbb{R}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The Euclidean space $\mathbb{R}^{3}$ is $\mathbb{R}^{3}$ with the positive definite form of inertia $(3,0)$, $g=dx^{2}+dy^{2}+dz^{2}$. This article treats the metric, the isometry group and its classification of elements, the geodesics, the volume and the geometry; the slightly smaller companions are <em>The Euclidean Plane</em> and <em>The Euclidean and Lorentzian Metrics on $\mathbb{R}^{4}$</em>; the metric of other signature is <em>The Lorentzian Space $\mathbb{R}^{2,1}$</em>.</p>
+<h2 id="the-metric">The Metric</h2>
+<p><strong>Definition.</strong> The <strong>Euclidean inner product</strong> on $\mathbb{R}^{3}$ is $\langle u,v\rangle=u_1v_1+u_2v_2+u_3v_3$, a symmetric positive definite bilinear form of inertia $(3,0)$; the norm, the distance and the balls are the standard ones. The metric is flat, complete, and has curvature $0$; the <strong>volume form</strong> is $\operatorname{vol}=dx\wedge dy\wedge dz$ and the volume of the unit ball is $\tfrac{4\pi}{3}$.</p>
+<p><strong>The coordinates.</strong> The <strong>spherical coordinates</strong> $(r,\theta,\varphi)$ give
+$$
+ds^{2}=dr^{2}+r^{2}(d\theta^{2}+\sin^{2}\theta\,d\varphi^{2}),
+$$
+the geodesic spheres are the spheres of radius $r$ of area $4\pi r^{2}$, and the geodesic ball of radius $r$ has volume $\tfrac{4\pi}{3}r^{3}$.</p>
+<p><strong>The metric and the orientation.</strong> The metric and the orientation are the data of the volume form and the Hodge star; the cross product of <em>The Alternating Forms, the Volume Form and the Cross Product on $\mathbb{R}^{3}$</em> is the metric-and-orientation structure. The metric alone defines lengths, angles, areas of tangent planes, but no orientation and no cross product.</p>
+<h2 id="the-isometry-group">The Isometry Group</h2>
+<p><strong>Definition.</strong> The <strong>isometry group</strong> of $\mathbb{R}^{3}$ is
+$$
+E(3)=\mathbb{R}^{3}\rtimes\mathrm{O}(3),\qquad \dim E(3)=6,
+$$
+with orientation-preserving subgroup $E^{+}(3)=\mathbb{R}^{3}\rtimes\mathrm{SO}(3)$, of index $2$. A general isometry is $x\mapsto Ax+b$ with $A\in\mathrm{O}(3)$; the subgroup fixing the origin is the point group $\mathrm{O}(3)$ (<em>The Classical Groups of $\mathbb{R}^{3}$</em>).</p>
+<p><strong>The classification of the direct isometries.</strong> The orientation-preserving isometries are: the identity; a <strong>translation</strong> (no fixed point); a <strong>rotation about an axis</strong> (a line of fixed points); a <strong>screw motion</strong> (a translation along the axis composed with a rotation about it, no fixed point). The axis of a rotation is the fixed line; the angle is the angle of the rotation.</p>
+<p><strong>The classification of the opposite isometries.</strong> The orientation-reversing isometries are: a <strong>reflection in a plane</strong> (a plane of fixed points); a <strong>glide reflection</strong> (reflection in a plane composed with a translation in the plane, no fixed point); a <strong>rotoreflection</strong> (a rotation composed with a reflection in a plane perpendicular to the axis of the rotation); and the central inversion $-I$ (the case of the reflection composed with the rotation by $\pi$).</p>
+<p><strong>The structure.</strong> The translations form a normal abelian subgroup; $E(3)$ is the symmetry group of Euclidean geometry, homogeneous and isotropic; the stabiliser of the origin is $\mathrm{O}(3)$, and the homogeneous space is $E(3)/\mathrm{O}(3)=\mathbb{R}^{3}$.</p>
+<h2 id="the-geodesics-the-spheres-and-the-geometry">The Geodesics, the Spheres and the Geometry</h2>
+<p><strong>The geodesics and the curvature.</strong> The geodesics are the straight lines; the curvature is $0$; the exponential map at a point is a diffeomorphism and the parallel postulate holds (<em>Euclidean Geometry</em>). The geodesic spheres are the round spheres of <em>The Unit Sphere $S^{2}$</em>.</p>
+<p><strong>The solids.</strong> The unit sphere of area $4\pi$, the unit ball of volume $\tfrac{4\pi}{3}$; the regular polyhedra and their duals; the Gauss–Bonnet theorem for a convex polyhedron (Descartes): $\sum_v\bigl(2\pi-\sum_{\text{angles at }v}\alpha\bigr)=4\pi$; the solid angle of a cone is the area of its intersection with the unit sphere.</p>
+<p><strong>The symmetry of the spheres.</strong> $\mathrm{SO}(3)$ acts transitively on $S^{2}$ with stabiliser $\mathrm{SO}(2)$; the group $\mathrm{O}(3)$ preserves the Euclidean form and is the point group; the conformal group of the sphere $S^{3}$ (the one-point compactification of $\mathbb{R}^{3}$) is $\mathrm{O}(4,1)$.</p>
+<p><strong>The lattice and the crystallographic groups.</strong> The discrete subgroups of $E(3)$ are the crystallographic groups; the point groups are the finite subgroups of $\mathrm{O}(3)$, and the space groups are the extensions by the translations of a lattice. The three-dimensional lattices are classified by the Bravais lattices; this is the geometry of the crystals and of the discrete symmetries.</p>
+<h2 id="the-analysis-and-the-comparison">The Analysis and the Comparison</h2>
+<p><strong>The analysis.</strong> The differential, the gradient, the divergence, the curl and the Laplacian $\Delta=\partial_x^{2}+\partial_y^{2}+\partial_z^{2}$; the harmonic functions (the spherical harmonics of degrees $l$ on $S^{2}$); the Fourier transform (<em>Analysis on Linear Spaces</em>, <em>Fourier Analysis on Euclidean Spaces</em>).</p>
+<p><strong>The Lorentzian comparison.</strong> Replacing the form of inertia $(3,0)$ by that of inertia $(2,1)$ gives <em>The Lorentzian Space $\mathbb{R}^{2,1}$</em>; the same dimension with the signature $(3,1)$ is <em>The Euclidean and Lorentzian Metrics on $\mathbb{R}^{4}$</em>.</p>
+<p><strong>Summary.</strong> $\mathbb{R}^{3}$ with the positive definite form of inertia $(3,0)$ is the flat complete simply connected space of curvature $0$; the isometry group is $E(3)=\mathbb{R}^{3}\rtimes\mathrm{O}(3)$ of dimension $6$; its direct isometries are translations, rotations and screws, its opposite isometries reflections, glide reflections, rotoreflections and the central inversion; its geodesics are the lines, its geodesic spheres are round spheres of area $4\pi r^{2}$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

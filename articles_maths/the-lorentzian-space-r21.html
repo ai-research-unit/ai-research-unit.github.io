@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lorentzian Space $\mathbb{R}^{2,1}$ — Biquaternion Universe</title>
+  <meta name="description" content="The Lorentzian space is with the indefinite symmetric bilinear form of inertia,. It is the index form of the hyperbolic plane (the sheet is a model of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lorentzian-space-math0"><strong>The Lorentzian Space $\mathbb{R}^{2,1}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The Lorentzian space $\mathbb{R}^{2,1}$ is $\mathbb{R}^{3}$ with the indefinite symmetric bilinear form of inertia $(2,1)$, $g(u,v)=u_1v_1+u_2v_2-u_3v_3$. It is the index form of the hyperbolic plane $\mathbb{H}^{2}$ (the sheet $\{Q=-1\}$ is a model of the hyperbolic plane) and the space of the three-dimensional Lorentz group $\mathrm{O}(2,1)$. This article treats the form, the causal types, the hyperboloid, the isometry group, the relation to $\mathrm{SL}_2(\mathbb{R})$ and to the hyperbolic geometry; the two-dimensional companion is <em>The Lorentzian Plane</em>; the Euclidean companion is <em>The Euclidean Space $\mathbb{R}^{3}$</em>; the four-dimensional case is <em>The Euclidean and Lorentzian Metrics on $\mathbb{R}^{4}$</em>.</p>
+<h2 id="the-metric-and-the-causal-types">The Metric and the Causal Types</h2>
+<p><strong>Definition.</strong> The <strong>Lorentzian form</strong> on $\mathbb{R}^{3}$ is
+$$
+g(u,v)=u_1v_1+u_2v_2-u_3v_3,\qquad Q(u)=u_1^{2}+u_2^{2}-u_3^{2},
+$$
+a symmetric nondegenerate form of inertia $(2,1)$; the group of linear maps preserving it is $\mathrm{O}(2,1)$. The space is also denoted $\mathbb{R}^{2,1}$ to record the signature $(2,1)$.</p>
+<p><strong>The causal types.</strong> A vector $u\neq0$ is
+- <strong>spacelike</strong> if $Q(u)&gt;0$;
+- <strong>null</strong> (or <strong>lightlike</strong>) if $Q(u)=0$;
+- <strong>timelike</strong> if $Q(u)&lt;0$.</p>
+<p><strong>The null cone.</strong> The <strong>null cone</strong> $Q=0$ is the pair of circular cones
+$$
+u_3=+\sqrt{u_1^{2}+u_2^{2}},\qquad u_3=-\sqrt{u_1^{2}+u_2^{2}},
+$$
+meeting at $0$; it separates the <strong>spacelike</strong> region $Q&gt;0$ (outside the cone) from the two <strong>timelike</strong> regions $Q&lt;0$ (the future and the past cones). The <strong>causal</strong> vectors are the timelike or null ones; the future cone is the upper sheet of $Q&lt;0$.</p>
+<p><strong>The null directions.</strong> A null ray $(\cos\varphi,\sin\varphi,1)$ with $\varphi\in[0,2\pi)$ is a future null direction; the set of future null directions is the circle $S^{1}$, the <strong>celestial circle</strong> of $\mathbb{R}^{2,1}$, and $\mathrm{SO}^{+}(2,1)\cong\mathrm{PSL}_2(\mathbb{R})$ acts on it by the Möbius transformations of the circle. In complex coordinates $z=u_1+iu_2$ the null cone is $|z|=|u_3|$.</p>
+<h2 id="the-hyperboloid-and-the-hyperbolic-plane">The Hyperboloid and the Hyperbolic Plane</h2>
+<p><strong>The hyperboloid.</strong> The set $\{Q=-1\}$ is the <strong>two-sheeted hyperboloid</strong>; the component $\{Q=-1,\ u_3&gt;0\}$ is the <strong>upper hyperboloid</strong> $\mathbb{H}^{2}$. The form restricted to its tangent planes is positive definite (the tangent plane is spacelike), so $\mathbb{H}^{2}$ is a Riemannian manifold: the <strong>hyperbolic plane</strong> of constant curvature $-1$, area (in the metric of curvature $-1$) infinite, and geodesics the intersections with planes through $0$.</p>
+<p><strong>The model.</strong> With the projection to the unit disk, $\mathbb{H}^{2}$ is the <strong>Klein model</strong> of the hyperbolic plane: the disk with the projective metric; the <strong>Poincaré disk</strong> and the <strong>upper half-plane</strong> are the conformal models (<em>The Hyperbolic Plane</em>). The isometry group of $\mathbb{H}^{2}$ is $\mathrm{PO}(2,1)\cong\mathrm{PSL}_2(\mathbb{R})$.</p>
+<p><strong>Both signs.</strong> The set $\{Q=+1\}$ is the <strong>one-sheeted hyperboloid</strong> of the spacelike unit vectors, a connected cylinder-like surface; the set $\{Q=-1\}$ is the <strong>two-sheeted hyperboloid</strong>; its upper sheet is $\mathbb{H}^{2}$ and its lower sheet is the past hyperboloid.</p>
+<p><strong>The difference from the plane.</strong> In <em>The Lorentzian Plane</em> the hyperbola $Q=1$ is one-dimensional; here the hyperboloid $Q=-1$ is two-dimensional and is a genuine model of the hyperbolic plane. The dimension count is $2+1=3$: the hyperbolic plane needs one more ambient dimension than its own.</p>
+<h2 id="the-isometry-group">The Isometry Group</h2>
+<p><strong>Definition.</strong> The <strong>Lorentz group</strong> of $\mathbb{R}^{2,1}$ is
+$$
+\mathrm{O}(2,1)=\{A\in\mathrm{GL}_3(\mathbb{R}):A^{\mathsf T}GA=G\},\qquad G=\operatorname{diag}(1,1,-1),
+$$
+of dimension $3$; it has four components, classified by $\det A$ and by the time orientation (preservation or reversal of the future cone). The identity component is $\mathrm{SO}^{+}(2,1)$.</p>
+<p><strong>The isomorphism with $\mathrm{SL}_2(\mathbb{R})$.</strong> The symmetric square $\operatorname{Sym}^{2}(\mathbb{R}^{2})$ of the standard representation of $\mathrm{SL}_2(\mathbb{R})$ is the $3$-dimensional irreducible representation; the determinant is a quadratic form of inertia $(2,1)$ on it, preserved by $\mathrm{SL}_2(\mathbb{R})$:
+$$
+\mathrm{PSL}_2(\mathbb{R})\cong\mathrm{SO}^{+}(2,1),\qquad \dim=3,
+$$
+and the double cover $\mathrm{SL}_2(\mathbb{R})\to\mathrm{SO}^{+}(2,1)$ has kernel $\{\pm1\}$. The Lie algebra is $\mathfrak{sl}_2(\mathbb{R})$, of dimension $3$, the split real form of the compact $\mathfrak{so}(3)$ (<em>The Lie Algebra $\mathfrak{so}(3)$ and Its Identification with $\mathbb{R}^{3}$</em>).</p>
+<p><strong>The adjoint action and the Killing form.</strong> The Killing form of $\mathfrak{sl}_2(\mathbb{R})$ is $B(X,Y)=4\operatorname{tr}(XY)$ and has signature $(2,1)$; the adjoint representation of $\mathrm{SO}^{+}(2,1)$ on its Lie algebra is the standard representation of $\mathrm{SO}(2,1)$ on $\mathbb{R}^{2,1}$. The Lie algebra is simple of dimension $3$ and of rank $1$.</p>
+<p><strong>The Lorentz group and the rotations.</strong> $\mathrm{SO}(2)\subset\mathrm{SO}^{+}(2,1)$ is the stabiliser of the timelike axis $e_z$; the boosts mix $e_z$ with the spacelike plane $\mathbb{R}^{2}$. The group $\mathrm{SO}^{+}(2,1)$ acts transitively on the spacelike unit hyperboloid $\{Q=1\}$ with stabiliser $\mathrm{SO}(2)$; on the future timelike hyperboloid $\mathbb{H}^{2}$ with stabiliser $\mathrm{SO}(2)$; on the null cone with stabiliser a semidirect product.</p>
+<h2 id="the-relation-to-the-complex-numbers">The Relation to the Complex Numbers</h2>
+<p><strong>The form in the coordinates.</strong> Complex coordinates $z=u_1+iu_2$, $t=u_3$: $Q=|z|^{2}-t^{2}$; the null condition $|z|=|t|$ is the Riemann sphere, and the group $\mathrm{PSL}_2(\mathbb{C})$ acts on the null directions.</p>
+<p><strong>The symmetric matrices.</strong> The space $\operatorname{Sym}_2(\mathbb{R})$ of real symmetric $2\times2$ matrices is $3$-dimensional; the determinant is a quadratic form of signature $(2,1)$ and the action $X\mapsto AXA^{\mathsf T}$ of $\mathrm{SL}_2(\mathbb{R})$ preserves it. This is the identification of $\mathbb{R}^{2,1}$ with $\operatorname{Sym}_2(\mathbb{R})$; its complex analogue is the space of $2\times2$ complex Hermitian matrices of <em>The Euclidean and Lorentzian Metrics on $\mathbb{R}^{4}$</em>.</p>
+<p><strong>The complexification.</strong> $\mathbb{R}^{2,1}\otimes\mathbb{C}=\mathbb{C}^{3}$ with the complex form of inertia $(2,1)$, the complexification of the Euclidean $\mathbb{R}^{3}$: the real forms of the complex form are the Euclidean $(3,0)$ and the Lorentzian $(2,1)$. The group $\mathrm{SO}(3,\mathbb{C})$ contains both real forms $\mathrm{SO}(3)$ and $\mathrm{SO}(2,1)$.</p>
+<h2 id="the-hyperbolic-geometry-and-the-sphere">The Hyperbolic Geometry and the Sphere</h2>
+<p><strong>The hyperbolic plane.</strong> The upper sheet $\mathbb{H}^{2}=\{Q=-1,\ u_3&gt;0\}$ with the induced metric is the hyperbolic plane of curvature $-1$; the distance is the hyperbolic distance; the geodesics are the intersections with planes through the origin; the isometry group is $\mathrm{PO}(2,1)\cong\mathrm{PSL}_2(\mathbb{R})$; the boundary at infinity is the circle of null directions (<em>The Hyperbolic Plane</em>).</p>
+<p><strong>The boundary circle.</strong> The future null directions form the circle $S^{1}$ of <em>The null directions</em> above; $\mathrm{SO}^{+}(2,1)\cong\mathrm{PSL}_2(\mathbb{R})$ acts on it by Möbius transformations, and this is the boundary at infinity of the hyperbolic plane $\mathbb{H}^{2}$.</p>
+<p><strong>The wave operator.</strong> The d'Alembertian $\square=\partial_{u_1}^{2}+\partial_{u_2}^{2}-\partial_{u_3}^{2}$; the wave equation $\square f=0$ in the space; the causal propagator is supported on the null cone; the strong Huygens principle fails in $2+1$ dimensions: the fundamental solution is not supported on the null cone and the wave has a tail (in contrast with $3+1$ dimensions). The analysis on the space is <em>Analysis on Linear Spaces</em>; the harmonic analysis of the Lorentzian group is the spherical analysis on the hyperboloid.</p>
+<p><strong>Summary.</strong> $\mathbb{R}^{2,1}$ is $\mathbb{R}^{3}$ with the form of inertia $(2,1)$; its causal types are spacelike, null, timelike, with the null cone and the future and past cones; the upper hyperboloid $\{Q=-1,\ u_3&gt;0\}$ is the hyperbolic plane of curvature $-1$; the Lorentz group is $\mathrm{O}(2,1)$ of dimension $3$ and four components with $\mathrm{SO}^{+}(2,1)\cong\mathrm{PSL}_2(\mathbb{R})$, the complexification is $\mathbb{C}^{3}$ with the complex form, and the future null directions form the circle $S^{1}$ with the Möbius action of $\mathrm{PSL}_2(\mathbb{R})$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

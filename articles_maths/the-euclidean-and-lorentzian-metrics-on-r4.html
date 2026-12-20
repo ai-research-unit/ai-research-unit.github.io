@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Euclidean and Lorentzian Metrics on $\mathbb{R}^{4}$ — Biquaternion Universe</title>
+  <meta name="description" content="On the two flat metrics of inertia and are the Euclidean metric and the Lorentzian metric of Minkowski space; their isometry groups are and, with the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-euclidean-and-lorentzian-metrics-on-math0"><strong>The Euclidean and Lorentzian Metrics on $\mathbb{R}^{4}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>On $\mathbb{R}^{4}$ the two flat metrics of inertia $(4,0)$ and $(3,1)$ are the Euclidean metric and the Lorentzian metric of Minkowski space; their isometry groups are $\mathbb{R}^{4}\rtimes\mathrm{O}(4)$ and $\mathbb{R}^{4}\rtimes\mathrm{O}(3,1)$, with the connected rotation groups $\mathrm{SO}(4)$ and $\mathrm{SO}^{+}(3,1)$. The Lorentzian case has the null cone of the light rays, the hyperboloid model of hyperbolic $3$-space and the causality. This article treats both metrics, the isometry groups, the null cone and the geometry. The space is <em>The n-Dimensional Real Vector Space</em> at $n=4$; the two- and three-dimensional cases are <em>The Euclidean Plane</em>, <em>The Lorentzian Plane</em>, <em>The Euclidean Space $\mathbb{R}^{3}$</em>, <em>The Lorentzian Space $\mathbb{R}^{2,1}$</em>; the forms are <em>Bilinear Forms</em>.</p>
+<h2 id="the-two-metrics">The Two Metrics</h2>
+<p><strong>Definition.</strong> The <strong>Euclidean metric</strong> on $\mathbb{R}^{4}$ is the positive definite form
+$$
+g_E=x_1^{2}+x_2^{2}+x_3^{2}+x_4^{2},
+$$
+of inertia $(4,0)$. The <strong>Lorentzian metric</strong> of Minkowski space $\mathbb{R}^{3,1}$ is the form of inertia $(3,1)$
+$$
+g_M=x_1^{2}+x_2^{2}+x_3^{2}-x_4^{2};
+$$
+the split metric of inertia $(2,2)$ is treated with <em>The Alternating Forms, the Hodge Star and the Self-Dual Split on $\mathbb{R}^{4}$</em>. Both metrics are flat: the curvature of the Levi-Civita connection vanishes and the geodesics are the straight lines.</p>
+<p><strong>The orthonormal frames.</strong> A $g_E$-orthonormal frame is an orthonormal basis of $\mathbb{R}^{4}$; a $g_M$-orthonormal frame has three spacelike vectors of square $+1$ and one timelike vector of square $-1$. The isometry groups are the stabilisers of the form:
+$$
+\mathrm{O}(4)=\{P\in\mathrm{GL}_4(\mathbb{R}):P^{T}P=I\},\qquad
+\mathrm{O}(3,1)=\{P:P^{T}\eta P=\eta\},\quad \eta=\operatorname{diag}(1,1,1,-1).
+$$</p>
+<p><strong>The homogeneous model.</strong> The full isometry groups are the semidirect products
+$$
+\operatorname{Isom}(\mathbb{R}^{4},g_E)=\mathbb{R}^{4}\rtimes\mathrm{O}(4),\qquad
+\operatorname{Isom}(\mathbb{R}^{3,1},g_M)=\mathbb{R}^{4}\rtimes\mathrm{O}(3,1),
+$$
+translations and orthogonal maps; the flat affine models of the Euclidean and Minkowski geometries.</p>
+<h2 id="the-euclidean-group">The Euclidean Group</h2>
+<p><strong>The group.</strong> $\mathrm{O}(4)$ has two components (determinant $\pm1$): the rotations $\mathrm{SO}(4)$, the connected component of the identity, and the reflections. $\mathrm{O}(4)$ is the classical group of the Euclidean form (<em>Matrix Groups and Classical Groups</em>).</p>
+<p><strong>The rotations.</strong> $\mathrm{SO}(4)$ is compact of dimension $6$, with Lie algebra $\mathfrak{so}(4)\cong\mathfrak{so}(3)\oplus\mathfrak{so}(3)$ (compact real form); the two factors act on the self-dual and anti-self-dual $2$-forms (<em>The Exterior Square of $\mathbb{R}^{4}$, the Plücker Form and the Klein Quadric</em>). Every rotation of $\mathbb{R}^{4}$ is a pair of rotations in two orthogonal oriented $2$-planes, with angles $(\theta_{1},\theta_{2})$; this isoclinic decomposition has the two angles as the two factors of $\mathfrak{so}(4)$.</p>
+<p><strong>The action on the sphere.</strong> $\mathrm{SO}(4)$ acts transitively on $S^{3}$ with stabiliser $\mathrm{SO}(3)$; $\mathrm{O}(4)$ acts transitively on $S^{3}$ with stabiliser $\mathrm{O}(3)$.</p>
+<p><strong>The orthogonal complex structures.</strong> A right-angle rotation on an oriented $2$-plane and a right-angle rotation on the orthogonal $2$-plane is an orthogonal complex structure; the set of orthogonal complex structures is two copies of $S^{2}$ (<em>The Complex Structures on $\mathbb{R}^{4}$ and the Quaternionic Triple</em>).</p>
+<h2 id="the-lorentzian-group">The Lorentzian Group</h2>
+<p><strong>The group $\mathrm{O}(3,1)$.</strong> The full Lorentz group has four components, labelled by the determinant and the time-orientation sign; the <strong>proper orthochronous Lorentz group</strong> $\mathrm{SO}^{+}(3,1)$ is the connected component of the identity, preserving the orientation and the future timelike vectors. The dimension is $6$, as for $\mathrm{O}(4)$.</p>
+<p><strong>The Lie algebra.</strong> $\mathfrak{so}(3,1)$ consists of the endomorphisms skew for $\eta$; the <strong>Killing form</strong> is $B(X,Y)=(n-2)\operatorname{tr}(XY)=2\operatorname{tr}(XY)$ for $n=4$, nondegenerate (<em>The Lie Algebra $\mathfrak{so}(3)$ and Its Identification with $\mathbb{R}^{3}$</em>). As real Lie algebras
+$$
+\mathfrak{so}(3,1)\cong\mathfrak{su}(2)\oplus\mathfrak{sl}(2,\mathbb{C}),\qquad
+\mathfrak{so}(3,1)\otimes\mathbb{C}\cong\mathfrak{sl}(2,\mathbb{C})\oplus\mathfrak{sl}(2,\mathbb{C}),
+$$
+the two spinor factors of the Lorentz group.</p>
+<p><strong>The null cone.</strong> The set of nonzero null vectors is
+$$
+\mathcal{N}=\{x\in\mathbb{R}^{4}:x\neq0,\ g_M(x,x)=0\}=\{x:x_1^{2}+x_2^{2}+x_3^{2}=x_4^{2}\},
+$$
+the <strong>light cone</strong>, of dimension $3$, with two components, the future cone $x_4&gt;0$ and the past cone $x_4&lt;0$, meeting at the vertex $0$. The null <strong>directions</strong> form the <strong>celestial sphere</strong>
+$$
+\mathcal{N}/\mathbb{R}_{&gt;0}\cong S^{2},
+$$
+the two-sphere of directions of light rays (the projective null cone $\mathcal{N}/\mathbb{R}^{\times}$ is the same $S^{2}$).</p>
+<p><strong>The hyperboloid model of hyperbolic $3$-space.</strong> The set
+$$
+\mathbb{H}^{3}=\{x\in\mathbb{R}^{4}:g_M(x,x)=-1,\ x_4&gt;0\}
+$$
+is the upper sheet of the two-sheeted hyperboloid, a model of hyperbolic $3$-space of curvature $-1$; $\mathrm{SO}^{+}(3,1)$ acts transitively with stabiliser $\mathrm{SO}(3)$, and the induced metric is Riemannian of constant curvature $-1$. The Klein model of hyperbolic $3$-space is the projection from the origin onto $\{x_4=1,\ x_1^{2}+x_2^{2}+x_3^{2}&lt;1\}$.</p>
+<p><strong>The causality.</strong> The nonzero vectors are spacelike ($g_M&gt;0$), timelike ($g_M&lt;0$) or null ($g_M=0$); the timelike vectors split into the future and the past. Under $\mathrm{SO}^{+}(3,1)$ the orbits on $\mathbb{R}^{3,1}\setminus\{0\}$ are five: future timelike, past timelike, spacelike, future null, past null.</p>
+<h2 id="the-comparison">The Comparison</h2>
+<p><strong>Flatness.</strong> Both metrics are flat, with vanishing scalar curvature; they are the flat models of the pseudo-Riemannian geometry of inertias $(4,0)$ and $(3,1)$.</p>
+<p><strong>The level sets.</strong> For the Euclidean metric the level set $g_E=1$ is the compact sphere $S^{3}$; for the Lorentzian metric the level set $g_M=-1$ is the non-compact hyperboloid $\mathbb{H}^{3}$ and the level set $g_M=0$ the light cone.</p>
+<p><strong>The real forms.</strong> $\mathrm{SO}(4)$ and $\mathrm{SO}^{+}(3,1)$ are the compact and the non-compact real forms of $\mathrm{SO}(4,\mathbb{C})$.</p>
+<p><strong>Summary.</strong> On $\mathbb{R}^{4}$ the Euclidean metric of inertia $(4,0)$ has isometry group $\mathbb{R}^{4}\rtimes\mathrm{O}(4)$, rotation group $\mathrm{SO}(4)$ with Lie algebra $\mathfrak{so}(3)\oplus\mathfrak{so}(3)$ and unit sphere $S^{3}$; the Lorentzian metric of inertia $(3,1)$ has isometry group $\mathbb{R}^{4}\rtimes\mathrm{O}(3,1)$, proper orthochronous group $\mathrm{SO}^{+}(3,1)$ with Lie algebra $\mathfrak{so}(3,1)\cong\mathfrak{su}(2)\oplus\mathfrak{sl}(2,\mathbb{C})$, null cone with direction sphere $S^{2}$ and hyperboloid model $\mathbb{H}^{3}$ of hyperbolic $3$-space; both are flat.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

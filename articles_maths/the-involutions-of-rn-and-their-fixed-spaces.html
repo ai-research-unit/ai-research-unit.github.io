@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Involutions of $\mathbb{R}^{n}$ and Their Fixed Spaces — Biquaternion Universe</title>
+  <meta name="description" content="An involution of is an endomorphism with. It splits the space into the fixed subspace and the negated subspace, and it is classified by the two…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-involutions-of-math0-and-their-fixed-spaces"><strong>The Involutions of $\mathbb{R}^{n}$ and Their Fixed Spaces</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>An involution of $\mathbb{R}^{n}$ is an endomorphism $A$ with $A^{2}=I$. It splits the space into the fixed subspace and the negated subspace, and it is classified by the two dimensions. This article treats the splitting, the classification by the pair $(\dim V_+,\dim V_-)$, the space of involutions of a given type, the orthogonal involutions and the cases $n=2,3,4$. The space itself is <em>The n-Dimensional Real Vector Space</em>; the subspaces are <em>The Subspaces of $\mathbb{R}^{n}$</em>; the forms are <em>Bilinear Forms</em>; the complex structures $J^{2}=-I$ are the companion article <em>The Complex Structures on $\mathbb{R}^{2}$</em> and its four-dimensional counterpart.</p>
+<h2 id="the-splitting-of-an-involution">The Splitting of an Involution</h2>
+<p><strong>Definition.</strong> An endomorphism $A\in\operatorname{End}(\mathbb{R}^{n})$ is an <strong>involution</strong> if $A^{2}=I$. It is then invertible with $A^{-1}=A$, and its minimal polynomial divides $x^{2}-1=(x-1)(x+1)$.</p>
+<p><strong>The eigenspaces.</strong> Put $V_+=\ker(A-I)$ and $V_-=\ker(A+I)$; these are the $+1$ and $-1$ eigenspaces. For $x\in\mathbb{R}^{n}$,
+$$
+x=\tfrac12(x+Ax)+\tfrac12(x-Ax),\qquad \tfrac12(x+Ax)\in V_+,\quad \tfrac12(x-Ax)\in V_-,
+$$
+so $\mathbb{R}^{n}=V_+\oplus V_-$ and the decomposition is unique. The fixed space of $A$ is $V_+$, and $V_-$ is the space on which $A$ acts as $-I$.</p>
+<p><strong>The projection.</strong> The map $P=\tfrac12(I+A)$ is the projection onto $V_+$ along $V_-$: it satisfies $P^{2}=P$, $\operatorname{im}P=V_+$, $\ker P=V_-$, and $A=2P-I$. The involutions are in bijection with the idempotents $P$ of $\operatorname{End}(\mathbb{R}^{n})$, and an involution is recovered from the ordered pair of complementary subspaces $(V_+,V_-)$.</p>
+<p><strong>The type.</strong> The <strong>type</strong> of $A$ is the pair $(k,n-k)$ with $k=\dim V_+$. The type determines the rank of $I+A$, which is $k$, and the trace, $\operatorname{tr}A=\dim V_+-\dim V_-=2k-n$. An involution is determined by its fixed space and its negated space, and by neither alone: two involutions with the same $+1$ eigenspace may differ in the choice of the complement.</p>
+<h2 id="classification-and-the-space-of-involutions">Classification and the Space of Involutions</h2>
+<p><strong>Theorem (classification).</strong> Two involutions $A,B\in\operatorname{End}(\mathbb{R}^{n})$ are conjugate under $\mathrm{GL}_n(\mathbb{R})$ if and only if they have the same type: there is $P\in\mathrm{GL}_n(\mathbb{R})$ with $PAP^{-1}=B$ exactly when $\dim\ker(A-I)=\dim\ker(B-I)$.</p>
+<p><em>Proof.</em> Conjugate maps have conjugate eigenspaces, so the type is invariant. Conversely, for $A$ of type $(k,n-k)$ choose bases of $V_+$ and $V_-$; the union is a basis of $\mathbb{R}^{n}$ in which $A$ is $\operatorname{diag}(I_k,-I_{n-k})$. Two involutions of the same type are therefore both conjugate to this diagonal one.</p>
+<p><strong>The space of involutions of type $(k,n-k)$.</strong> The involutions of type $(k,n-k)$ correspond to the ordered pairs $(V_+,V_-)$ of complementary subspaces of dimensions $k$ and $n-k$. Forgetting $V_-$ maps this set onto $\operatorname{Gr}(k,n)$ with fibre the set of complements of $V_+$, an open dense subset of $\operatorname{Gr}(n-k,n)$ of dimension $k(n-k)$; the total space is the homogeneous space
+$$
+\mathrm{GL}_n(\mathbb{R})\big/\bigl(\mathrm{GL}_k(\mathbb{R})\times\mathrm{GL}_{n-k}(\mathbb{R})\bigr),
+$$
+of dimension $2k(n-k)$, and it is connected exactly when $k(n-k)&gt;0$. In particular the only fixed-point-free involution is $-I$, and the only involution with $k=n$ is $I$.</p>
+<p><strong>The orthogonal involutions.</strong> Fix the Euclidean form. An involution with $A^{\mathsf T}=A$ is <strong>orthogonal</strong>, and then $V_-=V_+^{\perp}$ because $A(x)\cdot y=x\cdot A(y)$ gives $V_+\perp V_-$. The orthogonal involutions of type $(k,n-k)$ are therefore parametrised by the single subspace $V_+$, hence by $\operatorname{Gr}(k,n)$; the formula is $A=I-2P_{V_-}=2P_{V_+}-I$, with $P_{V_\pm}$ the orthogonal projections onto $V_\pm$. In the orthogonal group, an orthogonal involution is a reflection when $\dim V_-=1$, a rotation by $\pi$ in the plane $V_-$ when $\dim V_-=2$, and $-I$ when $V_-=\mathbb{R}^{n}$.</p>
+<h2 id="the-low-dimensional-cases">The Low-Dimensional Cases</h2>
+<p><strong>$n=2$.</strong> The types are $(2,0)$: the identity $I$, fixed space the plane; $(0,2)$: the negation $-I$, no fixed vector; $(1,1)$: fixed space a line, negated space a complementary line. The orthogonal involutions of type $(1,1)$ are the reflections in a line, $\det=-1$; the general type-$(1,1)$ involution fixes a line and is $-1$ on a complementary (not necessarily orthogonal) line, and the choice of the complementary line makes the set a 2-dimensional space of pairs of distinct lines.</p>
+<p><strong>$n=3$.</strong> The types are $(3,0)$ ($I$), $(0,3)$ ($-I$), $(2,1)$ (fixed plane, negated line), $(1,2)$ (fixed line, negated plane). The orthogonal involution of type $(2,1)$ is the reflection in a plane, $\det=-1$; the orthogonal involution of type $(1,2)$ is the rotation by $\pi$ about a fixed axis, $\det=+1$.</p>
+<p><strong>$n=4$.</strong> The types are $(4,0)$ ($I$), $(0,4)$ ($-I$), $(3,1)$ (fixed hyperplane; the hyperplane reflection, $\det=-1$), $(1,3)$ (fixed line, negated hyperplane; rotation by $\pi$ about the line), $(2,2)$ (two complementary planes, $+1$ on one and $-1$ on the other). The orthogonal ones are parametrised by $\operatorname{Gr}(k,4)$: $\operatorname{Gr}(1,4)=\mathbb{RP}^{3}$ for $(3,1)$, $\operatorname{Gr}(3,4)=\mathbb{RP}^{3}$ for $(1,3)$, and $\operatorname{Gr}(2,4)$ for $(2,2)$. The elements of order two in $\mathrm{O}(4)$ are the orthogonal involutions; in $\mathrm{SO}(4)$ they are $\operatorname{diag}(I,-I)$ on orthogonal 2-planes, the rotations by $\pi$ in a plane, together with $-I$.</p>
+<p><strong>The complex companion.</strong> The equation $J^{2}=-I$ replaces the polynomial $x^{2}-1$ by $x^{2}+1$, which has no real root; a solution makes $\mathbb{R}^{n}$ a complex vector space and exists only for even $n$ (<em>The Complex Structures on $\mathbb{R}^{2}$</em>, <em>The Complex Structures on $\mathbb{R}^{4}$ and the Quaternionic Triple</em>, <em>The Absence of a Complex Structure on $\mathbb{R}^{3}$</em>).</p>
+<h2 id="the-involutions-and-the-other-structures">The Involutions and the Other Structures</h2>
+<p><strong>The involution and the form.</strong> Relative to a symmetric bilinear form $G$ of inertia $(p,q)$ on $\mathbb{R}^{n}$, a <strong>$G$-orthogonal involution</strong> satisfies $A^{\mathsf T}GA=G$; it splits the form as the orthogonal sum of its restrictions to $V_+$ and $V_-$, of inertias $(p_+,q_+)$ and $(p_-,q_-)$ with $p=p_++p_-$, $q=q_++q_-$. The classification of the orthogonal involutions is then by the two pairs of dimensions, and is the involutive part of the classification of the classical groups (<em>Bilinear Forms</em>, <em>Matrix Groups and Classical Groups</em>).</p>
+<p><strong>The involution and the determinant.</strong> For an involution, $\det A=(-1)^{\dim V_-}$: each $-1$ on $V_-$ contributes a factor $-1$. Thus $\det A=+1$ exactly when $\dim V_-$ is even.</p>
+<p><strong>The involution and the trace.</strong> $\operatorname{tr}A=\dim V_+-\dim V_-=2\dim V_+-n$; the trace determines the type and the type determines the trace.</p>
+<p><strong>Summary.</strong> An involution is an endomorphism with $A^{2}=I$; it gives a splitting $\mathbb{R}^{n}=V_+\oplus V_-$ of eigenspaces, is classified by $(\dim V_+,\dim V_-)$ under $\mathrm{GL}_n(\mathbb{R})$, is parametrised by complementary pairs $(V_+,V_-)$ of subspaces, and, when orthogonal for the Euclidean form, by the single Grassmannian $\operatorname{Gr}(k,n)$. The cases $n=2,3,4$ have $3,4,5$ types.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

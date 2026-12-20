@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>R3 space — Biquaternion Universe</title>
+  <meta name="description" content="The Alternating Forms, the Volume Form and the Cross Product on">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body class="menu">
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="r3-space">R3 space</h1>
+
+
+<h3 id="algebra">Algebra</h3>
+<p><a href="../articles_maths/the-real-vector-space-r3.html">The Real Vector Space $\mathbb{R}^{3}$</a></p>
+<p><a href="../articles_maths/the-subspaces-of-r3.html">The Subspaces of $\mathbb{R}^{3}$</a></p>
+<p><a href="../articles_maths/the-dual-pairing-and-the-adjoint-on-r3.html">The Dual Pairing and the Adjoint on $\mathbb{R}^{3}$</a></p>
+<p><a href="../articles_maths/the-bilinear-and-quadratic-forms-on-r3.html">The Bilinear and Quadratic Forms on $\mathbb{R}^{3}$</a></p>
+<p><a href="../articles_maths/the-alternating-forms-the-volume-form-and-the-cross-product-on-r3.html">The Alternating Forms, the Volume Form and the Cross Product on $\mathbb{R}^{3}$</a></p>
+<p><a href="../articles_maths/the-endomorphisms-of-r3-and-their-canonical-forms.html">The Endomorphisms of $\mathbb{R}^{3}$ and Their Canonical Forms</a></p>
+<p><a href="../articles_maths/the-lie-algebra-so3-and-its-identification-with-r3.html">The Lie Algebra $\mathfrak{so}(3)$ and Its Identification with $\mathbb{R}^{3}$</a></p>
+<p><a href="../articles_maths/the-involutions-of-r3.html">The Involutions of $\mathbb{R}^{3}$</a></p>
+<p><a href="../articles_maths/the-tensor-powers-on-r3.html">The Tensor Powers on $\mathbb{R}^{3}$</a></p>
+<p><a href="../articles_maths/the-exterior-powers-on-r3.html">The Exterior Powers on $\mathbb{R}^{3}$</a></p>
+<p><a href="../articles_maths/the-matrix-groups-on-r3.html">The Matrix Groups on $\mathbb{R}^{3}$</a></p>
+<h3 id="topology">Topology</h3>
+<p><a href="../articles_maths/the-topology-of-r3.html">The Topology of $\mathbb{R}^{3}$</a></p>
+<p><a href="../articles_maths/the-unit-sphere-s2.html">The Unit Sphere $S^{2}$</a></p>
+<p><a href="../articles_maths/the-compactifications-of-r3.html">The Compactifications of $\mathbb{R}^{3}$</a></p>
+<h3 id="analysis">Analysis</h3>
+<p><a href="../articles_maths/fourier-analysis-on-r3.html">Fourier Analysis on $\mathbb{R}^{3}$</a></p>
+<p><a href="../articles_maths/differential-calculus-on-r3.html">Differential Calculus on $\mathbb{R}^{3}$</a></p>
+<h3 id="geometry">Geometry</h3>
+<p><a href="../articles_maths/the-rotations-of-r3-and-the-axis-angle-form.html">The Rotations of $\mathbb{R}^{3}$ and the Axis–Angle Form</a></p>
+<p><a href="../articles_maths/the-euclidean-space-r3.html">The Euclidean Space $\mathbb{R}^{3}$</a></p>
+<p><a href="../articles_maths/the-lorentzian-space-r21.html">The Lorentzian Space $\mathbb{R}^{2,1}$</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

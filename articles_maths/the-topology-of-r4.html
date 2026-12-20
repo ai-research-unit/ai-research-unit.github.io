@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Topology of $\mathbb{R}^{4}$ — Biquaternion Universe</title>
+  <meta name="description" content="The space carries the Euclidean topology of the norm; all norms on it are equivalent. This article treats the norm topology, the basic properties, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-topology-of-math0"><strong>The Topology of $\mathbb{R}^{4}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The space $\mathbb{R}^{4}$ carries the Euclidean topology of the norm; all norms on it are equivalent. This article treats the norm topology, the basic properties, the punctured space and the unit sphere $S^{3}$, and the ends. The space is <em>The Real Vector Space $\mathbb{R}^{4}$</em>; the general theory is <em>The Topology of $\mathbb{R}^{n}$</em>.</p>
+<h2 id="the-norm-topology">The Norm Topology</h2>
+<p><strong>The norm.</strong> $\lVert x\rVert=\sqrt{x_{1}^{2}+x_{2}^{2}+x_{3}^{2}+x_{4}^{2}}$ and $d(x,y)=\lVert x-y\rVert$; the open balls generate the <strong>Euclidean topology</strong>.</p>
+<p><strong>Equivalence of norms.</strong> Every norm on $\mathbb{R}^{4}$ satisfies $c\lVert x\rVert\le\lVert x\rVert'\le C\lVert x\rVert$ (compactness of $S^{3}$), so the topology is canonical and coincides with the product topology of four copies of $\mathbb{R}$.</p>
+<p><strong>Continuity.</strong> Every linear map, every bilinear form, every polynomial is continuous; the topology does not depend on the basis. The space is a $4$-dimensional manifold, orientable, with a canonical orientation from the standard basis.</p>
+<h2 id="basic-properties">Basic Properties</h2>
+<p><strong>Metric properties.</strong> $\mathbb{R}^{4}$ is complete, separable, second countable; <strong>Heine–Borel</strong>: compact iff closed and bounded; the closed unit ball (the $4$-ball $D^{4}$) is compact; the space is not.</p>
+<p><strong>Connectedness and contractibility.</strong> $\mathbb{R}^{4}$ is path-connected and contractible ($H(x,t)=(1-t)x$); all homotopy groups vanish; it is simply connected and $2$-connected.</p>
+<p><strong>Local properties.</strong> Locally compact, locally connected, a $4$-manifold; not compact; the one-point compactification is $S^{4}$ (<em>The Compactifications of $\mathbb{R}^{4}$</em>).</p>
+<h2 id="the-unit-sphere-and-the-complement-of-the-origin">The Unit Sphere and the Complement of the Origin</h2>
+<p><strong>The unit sphere.</strong> $S^{3}=\{x:\lVert x\rVert=1\}$ is compact, connected, a closed $3$-dimensional submanifold; it is simply connected and $2$-connected: $\pi_{1}(S^{3})=\pi_{2}(S^{3})=0$, and $\pi_{3}(S^{3})=\mathbb{Z}$ (Hopf; a generator is the identity map). $S^{3}$ is also a Lie group, the group of unit quaternions (<em>The Unit Sphere $S^{3}$ and the Hopf Fibration $S^{3}\to S^{2}$</em>; the quaternion product belongs to the quaternion category).</p>
+<p><strong>The Hopf fibration.</strong> The map $S^{3}\to S^{2}$ with fibres $S^{1}$ exhibits $S^{3}$ as a circle bundle over $S^{2}$ with Chern class $1$; it is the first Hopf fibration and gives $\pi_{3}(S^{3})=\pi_{3}(S^{2})=\mathbb{Z}$ (<em>The Unit Sphere $S^{3}$ and the Hopf Fibration $S^{3}\to S^{2}$</em>).</p>
+<p><strong>The radial retraction.</strong> $r(x)=x/\lVert x\rVert$ is a deformation retraction of $\mathbb{R}^{4}\setminus\{0\}$ onto $S^{3}$ via $H(x,t)=(1-t)x+t\,x/\lVert x\rVert$; hence
+$$
+\mathbb{R}^{4}\setminus\{0\}\simeq S^{3},\qquad \pi_{1}=\pi_{2}=0,\qquad \pi_{3}=\mathbb{Z},\qquad H_{3}=\mathbb{Z}.
+$$
+The punctured space is simply connected; the class of a $3$-sphere around the origin is the generator of $\pi_{3}$. In contrast with the plane, $\mathbb{R}^{4}\setminus\{0\}$ is $1$-connected and its first nonzero homotopy group is in degree $3$.</p>
+<p><strong>The complement of a point.</strong> For any $a\in\mathbb{R}^{4}$, $\mathbb{R}^{4}\setminus\{a\}\simeq S^{3}$; the punctured space has the homotopy type of $S^{3}$ and is not contractible.</p>
+<h2 id="the-orthogonal-group-and-the-ends">The Orthogonal Group and the Ends</h2>
+<p><strong>The orthogonal group.</strong> $\mathrm{O}(4)$ has dimension $6$ and two components; $\mathrm{SO}(4)\cong(S^{3}\times S^{3})/\{\pm(1,1)\}$ is compact, connected, with $\pi_{1}=\mathbb{Z}/2$ and universal cover $\mathrm{SU}(2)\times\mathrm{SU}(2)\cong S^{3}\times S^{3}$ (<em>The Matrix Groups on $\mathbb{R}^{4}$</em>).</p>
+<p><strong>The ends.</strong> For $k\ge2$ the complement of a large ball is connected; $\mathbb{R}^{4}$ has one end. The closed ball $D^{4}$ is compact and convex with boundary $S^{3}$; the open ball is homeomorphic to $\mathbb{R}^{4}$ by $x\mapsto x/(1-\lVert x\rVert)$.</p>
+<p><strong>The homology.</strong> $H_{0}(\mathbb{R}^{4})=\mathbb{Z}$, $H_{j}=0$ for $j&gt;0$ (contractible); $H_{0}(S^{3})=H_{3}(S^{3})=\mathbb{Z}$; $H_{3}(\mathbb{R}^{4}\setminus\{0\})=\mathbb{Z}$.</p>
+<p><strong>Summary.</strong> $\mathbb{R}^{4}$ with the Euclidean norm is complete, contractible, $2$-connected and locally compact with compact balls; $\mathbb{R}^{4}\setminus\{0\}\simeq S^{3}$ with $\pi_{1}=\pi_{2}=0$, $\pi_{3}=\mathbb{Z}$; the unit sphere $S^{3}$ is the compact simply connected $3$-manifold and Lie group of unit quaternions, with the Hopf fibration $S^{3}\to S^{2}$; the space has one end and compactification $S^{4}$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

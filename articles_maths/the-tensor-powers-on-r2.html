@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Tensor Powers on $\mathbb{R}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="The tensor square has dimension and splits as the symmetric part of dimension and the alternating part of dimension; the tensor algebra is the free…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-tensor-powers-on-math0"><strong>The Tensor Powers on $\mathbb{R}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The tensor square $\mathbb{R}^{2}\otimes\mathbb{R}^{2}$ has dimension $4$ and splits as the symmetric part of dimension $3$ and the alternating part of dimension $1$; the tensor algebra is the free associative algebra on two generators. This article treats the tensor powers, the symmetric and alternating decomposition, the tensor algebra and the identification $\mathbb{R}^{2}\otimes(\mathbb{R}^{2})^{*}\cong\operatorname{End}(\mathbb{R}^{2})$. The space is <em>The Real Vector Space $\mathbb{R}^{2}$</em>; the general theory is <em>Tensor Powers and the Free Algebra</em>.</p>
+<h2 id="the-tensor-square">The Tensor Square</h2>
+<p><strong>Definition.</strong> $\mathbb{R}^{2}\otimes\mathbb{R}^{2}$ is spanned by the symbols $u\otimes v$ with $u,v\in\mathbb{R}^{2}$, bilinear in $(u,v)$; it has dimension $2\cdot2=4$, with basis $e_{i}\otimes e_{j}$ ($i,j=1,2$). Every element is $\sum_{i,j}a_{ij}\,e_{i}\otimes e_{j}$, i.e. a $2\times2$ matrix of coefficients.</p>
+<p><strong>The transposition.</strong> The swap $\tau(u\otimes v)=v\otimes u$ is an involution with $\tau^{2}=I$; at $n=2$ its eigenspaces are
+$$
+\operatorname{Sym}^{2}(\mathbb{R}^{2})=\{w:\tau w=w\},\quad \dim 3,\qquad \Lambda^{2}(\mathbb{R}^{2})=\{w:\tau w=-w\},\quad \dim 1,
+$$
+and $\mathbb{R}^{2}\otimes\mathbb{R}^{2}=\operatorname{Sym}^{2}\oplus\Lambda^{2}$, $4=3+1$ (<em>The Involutions of $\mathbb{R}^{2}$</em>).</p>
+<p><strong>A basis.</strong> Symmetric: $e_{1}\otimes e_{1}$, $e_{2}\otimes e_{2}$, $e_{1}\otimes e_{2}+e_{2}\otimes e_{1}$; alternating: $e_{1}\otimes e_{2}-e_{2}\otimes e_{1}$. For $u=(u_{1},u_{2})$ and $v=(v_{1},v_{2})$,
+$$
+u\otimes v-v\otimes u=\det(u,v)\,\bigl(e_{1}\otimes e_{2}-e_{2}\otimes e_{1}\bigr),
+$$
+so the alternating part is one-dimensional and its nonzero elements are the rank-one decomposable wedges.</p>
+<p><strong>The identifications.</strong> $\mathbb{R}^{2}\otimes\mathbb{R}^{2}\cong M_{2}(\mathbb{R})$ by the coefficients $a_{ij}$; under the map $u\otimes v\mapsto u\,v^{\mathsf T}$ the symmetric tensors correspond to the symmetric matrices and the alternating tensor to the skew matrix $\begin{pmatrix}0&amp;1\\ -1&amp;0\end{pmatrix}$.</p>
+<h2 id="the-higher-tensor-powers-and-the-tensor-algebra">The Higher Tensor Powers and the Tensor Algebra</h2>
+<p><strong>The powers.</strong> $(\mathbb{R}^{2})^{\otimes p}$ has dimension $2^{p}$; basis $e_{i_{1}}\otimes\dots\otimes e_{i_{p}}$. The powers are functorial: $T\in\operatorname{End}(\mathbb{R}^{2})$ gives $T^{\otimes p}$ with $(T^{\otimes p})(u_{1}\otimes\dots\otimes u_{p})=Tu_{1}\otimes\dots\otimes Tu_{p}$.</p>
+<p><strong>The tensor algebra.</strong> $T(\mathbb{R}^{2})=\bigoplus_{p\ge0}(\mathbb{R}^{2})^{\otimes p}=\mathbb{R}\oplus\mathbb{R}^{2}\oplus(\mathbb{R}^{2})^{\otimes2}\oplus\dots$, with the concatenation product; it is graded by $p$, generated by $e_{1},e_{2}$ with no relations: the <strong>free associative unital algebra</strong> on two generators. The dimension in each degree is $2^{p}$, and $T(\mathbb{R}^{2})$ is infinite-dimensional (countably).</p>
+<p><strong>The universal property.</strong> Every linear map $\mathbb{R}^{2}\to A$ into an associative unital algebra $A$ extends uniquely to a unital algebra map $T(\mathbb{R}^{2})\to A$. This is the reason the tensor algebra is the free object.</p>
+<p><strong>The tensor algebra and the endomorphisms.</strong> $\mathbb{R}^{2}\otimes(\mathbb{R}^{2})^{*}\cong\operatorname{End}(\mathbb{R}^{2})\cong M_{2}(\mathbb{R})$ of dimension $4$, via $u\otimes f\mapsto(x\mapsto f(x)u)$; the trace is the contraction $u\otimes f\mapsto f(u)$.</p>
+<h2 id="the-symmetric-and-alternating-quotients">The Symmetric and Alternating Quotients</h2>
+<p><strong>The symmetric powers.</strong> $\operatorname{Sym}^{p}(\mathbb{R}^{2})$ is the quotient of $(\mathbb{R}^{2})^{\otimes p}$ by the transpositions; it has dimension $p+1$ at $n=2$ (the homogeneous polynomials of degree $p$ in two variables), so the symmetric algebra is the polynomial ring $\mathbb{R}[e_{1},e_{2}]$.</p>
+<p><strong>The exterior powers.</strong> $\Lambda^{p}\mathbb{R}^{2}$ has dimension $\binom{2}{p}$: $1,2,1$ for $p=0,1,2$ and $0$ for $p&gt;2$ (<em>The Exterior Powers on $\mathbb{R}^{2}$</em>); the product in the exterior algebra is alternating, so the degree $2$ part is one-dimensional and generated by $e_{1}\wedge e_{2}$.</p>
+<p><strong>Summary.</strong> On $\mathbb{R}^{2}$ the tensor square has dimension $4=3+1$ (symmetric plus alternating), the tensor powers have dimensions $2^{p}$, the tensor algebra is the free associative algebra on two generators, and $\mathbb{R}^{2}\otimes(\mathbb{R}^{2})^{*}\cong M_{2}(\mathbb{R})$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

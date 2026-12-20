@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Non-Semisimple Four-Dimensional Real Algebras — Biquaternion Universe</title>
+  <meta name="description" content="A finite-dimensional associative unital real algebra is semisimple or has a nonzero nilpotent radical. In dimension four the semisimple algebras are the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-non-semisimple-four-dimensional-real-algebras"><strong>The Non-Semisimple Four-Dimensional Real Algebras</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A finite-dimensional associative unital real algebra is semisimple or has a nonzero nilpotent radical. In dimension four the semisimple algebras are the products of matrix algebras over $\mathbb{R}$, $\mathbb{C}$ and $\mathbb{H}$ of total real dimension four ($\mathbb{H}$, $M_2(\mathbb{R})$, $\mathbb{C}\times\mathbb{C}$, $\mathbb{R}^4$, $\mathbb{R}\times\mathbb{R}\times\mathbb{C}$ and similar products); the remaining four-dimensional algebras are the non-semisimple ones, which carry a nilpotent radical. This article lists examples with citations to the algebra categories and makes no count and no classification: the classification belongs to the algebra categories of Part I. The space is <em>The n-Dimensional Real Vector Space</em> at $n=4$; the semisimple four-dimensional companion is <em>The Quaternion and Split-Quaternion Structures on $\mathbb{R}^{4}$</em>; the two-dimensional case is <em>The Three Two-Dimensional Associative Algebra Structures on $\mathbb{R}^{2}$</em>.</p>
+<h2 id="semisimple-and-radical">Semisimple and Radical</h2>
+<p><strong>Definition.</strong> The <strong>Jacobson radical</strong> $J(A)$ of a finite-dimensional associative algebra $A$ is the largest nilpotent two-sided ideal (equivalently the intersection of the maximal left ideals); $A$ is <strong>semisimple</strong> when $J(A)=0$.</p>
+<p><strong>Artin–Wedderburn (cited).</strong> A finite-dimensional semisimple associative real algebra is a finite product of full matrix algebras $M_n(\mathbb{R})$, $M_n(\mathbb{C})$ and $M_n(\mathbb{H})$; the statement is cited to the structure theory of the algebra categories of Part I and is not proved here.</p>
+<p><strong>The radical of the examples.</strong> If $A$ is local, $A/J(A)\cong\mathbb{R}$, and $J(A)$ is the unique maximal ideal; the nontrivial nilpotent elements lie in the radical. The non-semisimple algebras below all have a radical of dimension $1$, $2$ or $3$.</p>
+<h2 id="examples">Examples</h2>
+<p><strong>The truncated polynomial algebra.</strong> $\mathbb{R}[x]/(x^{4})$, of dimension $4$ with basis $1,x,x^{2},x^{3}$ and $x^{4}=0$; commutative and local, with radical $(x)$ of dimension $3$ and nilpotency index $4$; the elements $x,x^{2},x^{3}$ are nilpotent, $x^{2}$ and $x^{3}$ square to $0$. The general $\mathbb{R}[x]/(x^{n})$ lives with the algebra categories of Part I.</p>
+<p><strong>The product of two dual numbers.</strong> $\mathbb{C}^{\mathrm{dln}}\times\mathbb{C}^{\mathrm{dln}}$, of dimension $4$; a product of two local algebras, with radical the pair of the nilradicals (dimension $2$); it has two maximal ideals. The dual numbers are <em>Dual Numbers</em> in Part VI.</p>
+<p><strong>The product of a field and a cubic truncated algebra.</strong> $\mathbb{R}\times\mathbb{R}[x]/(x^{3})$, of dimension $4$, with radical of dimension $2$; and $\mathbb{C}\times\mathbb{C}^{\mathrm{dln}}$, of dimension $4$, with radical of dimension $1$. Both are non-semisimple and not local.</p>
+<p><strong>The radical-square-zero local algebra.</strong> $\mathbb{R}[x,y,z]/(x,y,z)^{2}$, of dimension $4$ with basis $1$ and three square-zero generators; the radical is the $3$-dimensional space $(x,y,z)$ with $J^{2}=0$; the algebra is commutative and local.</p>
+<p><strong>A noncommutative example.</strong> The algebra $\mathbb{R}\langle x,y\rangle/(x^{2},y^{2},yx)$, of dimension $4$ with basis $1,x,y,xy$ and $x^{2}=y^{2}=yx=0$; the radical is $(x,y)$ with $J^{2}=(xy)$ and $J^{3}=0$; it is local and noncommutative since $xy\neq0=yx$. Further noncommutative non-semisimple four-dimensional algebras are treated with the algebra categories of Part I.</p>
+<p><strong>The status of the list.</strong> The list is of examples, not a classification: it makes no count of the non-semisimple four-dimensional real algebras, and every entry is cited to the algebra categories (Part I, and the dual-number and matrix categories of Part VI). The classification of the four-dimensional associative algebras is the work of the algebra categories and is not repeated here.</p>
+<h2 id="what-the-space-uses">What the Space Uses</h2>
+<p><strong>Citation only.</strong> The space $\mathbb{R}^{4}$ carries no product in the R-categories; the algebras listed here are cited structures and are not structures of the space. The semisimple four-dimensional pair $\mathbb{H}$ and $M_2(\mathbb{R})$ is <em>The Quaternion and Split-Quaternion Structures on $\mathbb{R}^{4}$</em>; each example above forwards to the algebra category that owns it.</p>
+<p><strong>Summary.</strong> A finite-dimensional associative real algebra is semisimple (a product of matrix algebras over $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$, Artin–Wedderburn cited) or has a nonzero nilpotent radical; the four-dimensional non-semisimple examples include $\mathbb{R}[x]/(x^{4})$, $\mathbb{C}^{\mathrm{dln}}\times\mathbb{C}^{\mathrm{dln}}$, $\mathbb{R}\times\mathbb{R}[x]/(x^{3})$, $\mathbb{C}\times\mathbb{C}^{\mathrm{dln}}$ and $\mathbb{R}[x,y,z]/(x,y,z)^{2}$; they are listed and cited, with no count and no classification here, and $\mathbb{R}^{4}$ uses none of them as a structure.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

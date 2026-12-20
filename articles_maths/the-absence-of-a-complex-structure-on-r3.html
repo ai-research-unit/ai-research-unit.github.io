@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Absence of a Complex Structure on $\mathbb{R}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="A complex structure on a real vector space is an endomorphism with. Such a makes a complex vector space and forces to be even. In particular carries no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-absence-of-a-complex-structure-on-math0"><strong>The Absence of a Complex Structure on $\mathbb{R}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A complex structure on a real vector space $V$ is an endomorphism $J$ with $J^{2}=-I$. Such a $J$ makes $V$ a complex vector space and forces $\dim_{\mathbb{R}}V$ to be even. In particular $\mathbb{R}^{3}$ carries <strong>no</strong> complex structure. This article states and proves the obstruction, gives the two standard proofs (determinant and real eigenvalue) and records the positive companion: $\mathbb{R}^{2}$ and $\mathbb{R}^{4}$ do carry complex structures. The space is <em>The n-Dimensional Real Vector Space</em> at $n=3$; the complex structures of the even neighbours are <em>The Complex Structures on $\mathbb{R}^{2}$</em> and <em>The Complex Structures on $\mathbb{R}^{4}$ and the Quaternionic Triple</em>.</p>
+<h2 id="the-obstruction">The Obstruction</h2>
+<p><strong>Definition.</strong> A <strong>complex structure</strong> on the real vector space $V$ is a linear map $J:V\to V$ with $J^{2}=-I$.</p>
+<p><strong>Proposition (the complex dimension).</strong> If $V$ admits a complex structure $J$, then $V$ is a complex vector space of dimension $\tfrac12\dim_{\mathbb{R}}V$. Hence $\dim_{\mathbb{R}}V$ is even.</p>
+<p><em>Proof.</em> Define $(a+bi)\cdot v=av+bJv$ for $a+bi\in\mathbb{C}$ and $v\in V$; the vector space axioms follow from $J^{2}=-I$. Multiplication by $i$ is $J$, an invertible real map; a complex basis $v_1,\dots,v_m$ is a real basis $v_1,Jv_1,\dots,v_m,Jv_m$ of $V$, so $\dim_{\mathbb{R}}V=2m$.</p>
+<p><strong>Theorem.</strong> $\mathbb{R}^{3}$ admits no complex structure.</p>
+<p><em>Proof (the determinant).</em> Suppose $J\in\operatorname{End}(\mathbb{R}^{3})$ with $J^{2}=-I$. Taking determinants of $J^{2}=-I_{3}$ gives $(\det J)^{2}=\det(-I_{3})=(-1)^{3}=-1$, impossible in $\mathbb{R}$ since $(\det J)^{2}\ge0$.</p>
+<p><em>Proof (the real eigenvalue).</em> The characteristic polynomial of $J$ has degree $3$, odd, with real coefficients, so it has a real root $\lambda$: there is $v\neq0$ with $Jv=\lambda v$. Then $J^{2}v=\lambda^{2}v$, but $J^{2}v=-v$, so $\lambda^{2}=-1$, impossible over $\mathbb{R}$.</p>
+<p><strong>Remark (the odd-dimensional obstruction).</strong> The same argument shows: every real endomorphism of an odd-dimensional real vector space has a real eigenvalue, and the corresponding eigenspace is invariant; in particular no odd-dimensional real vector space admits a complex structure. More generally, a real vector space of dimension $n$ admits a complex structure if and only if $n$ is even.</p>
+<h2 id="the-even-dimensional-existence">The Even-Dimensional Existence</h2>
+<p><strong>The existence.</strong> If $n=2m$ is even, the block-diagonal matrix
+$$
+J_0\oplus\dots\oplus J_0=\operatorname{diag}\bigl(\begin{pmatrix}0&amp;-1\\1&amp;0\end{pmatrix},\dots,\begin{pmatrix}0&amp;-1\\1&amp;0\end{pmatrix}\bigr)
+$$
+satisfies $J^{2}=-I$: $\mathbb{R}^{2m}$ admits a complex structure.</p>
+<p><strong>$\mathbb{R}^{2}$.</strong> The complex structures form the single orbit $\mathrm{GL}_2(\mathbb{R})/\mathrm{GL}_1(\mathbb{C})$, of dimension $2$ and two components, each a complex line (<em>The Complex Structures on $\mathbb{R}^{2}$</em>).</p>
+<p><strong>$\mathbb{R}^{4}$.</strong> The complex structures form the orbit $\mathrm{GL}_4(\mathbb{R})/\mathrm{GL}_2(\mathbb{C})$, of dimension $8$ and two components; a pair of anticommuting complex structures gives a quaternionic structure (<em>The Complex Structures on $\mathbb{R}^{4}$ and the Quaternionic Triple</em>).</p>
+<h2 id="consequences-for-math61">Consequences for $\mathbb{R}^{3}$</h2>
+<p><strong>No complex coordinates.</strong> $\mathbb{R}^{3}$ cannot be written as $\mathbb{C}^{m}$: $\mathbb{C}^{m}$ has real dimension $2m$ and $2m\neq3$. The complex spaces near the R categories are $\mathbb{C}^{1}$ (real dimension $2$, the plane), $\mathbb{C}^{2}$ (real dimension $4$) and $\mathbb{C}^{4}$ (real dimension $8$, <em>The Space $\mathbb{C}^{4}$</em>), and the complexification of $\mathbb{R}^{3}$ is $\mathbb{C}^{3}$, of real dimension $6$ (<em>Extension of Scalars</em>).</p>
+<p><strong>No invariant splitting.</strong> An odd-dimensional real space has no $J$-invariant splitting into two equal halves: the only decompositions $\mathbb{R}^{3}=U\oplus U'$ that could be swapped by a $J$ would have $\dim U=\dim U'=\tfrac32$, impossible.</p>
+<p><strong>The linear operators.</strong> The endomorphism algebra $\operatorname{End}(\mathbb{R}^{3})\cong M_3(\mathbb{R})$ contains matrices with complex eigenvalues $\pm i$ only in pairs, in a two-dimensional invariant block, and a real eigenvalue in the remaining one-dimensional block: an example is the rotation by $\pi/2$ about an axis, whose matrix has eigenvalues $1,i,-i$. The operator $J$ that would be purely $i,-i$ on the whole space does not exist.</p>
+<p><strong>The spheres and the odd dimension.</strong> An almost complex structure on a manifold is a complex structure on each tangent space, so the dimension must be even. Hence $S^{2}$ (dimension $2$) carries one, given by its area form and the identification $S^{2}\cong\mathbb{CP}^{1}$ (<em>The Unit Sphere $S^{2}$</em>), and $S^{3}$ (dimension $3$) carries none (<em>The Unit Sphere $S^{3}$ and the Hopf Fibration $S^{3}\to S^{2}$</em>).</p>
+<p><strong>Summary.</strong> A complex structure on a real vector space forces the real dimension to be even and makes the space a complex vector space of half the dimension; $\mathbb{R}^{3}$ admits none, by $(\det J)^{2}=-1$ or by the real eigenvalue of an odd-degree real polynomial; $\mathbb{R}^{2}$ and $\mathbb{R}^{4}$ do admit them, and the complexification of $\mathbb{R}^{3}$ is $\mathbb{C}^{3}$ of real dimension $6$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Antilinear Maps on $\mathbb{C}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the conjugate-linear maps: their matrix representation, the relation, the composition rules, the antilinear involutions and their…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-antilinear-maps-on-math0"><strong>The Antilinear Maps on $\mathbb{C}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the conjugate-linear maps $T:\mathbb C^{2}\to\mathbb C^{2}$: their matrix representation, the relation $TJ=-JT$, the composition rules, the antilinear involutions and their fixed subspaces, and the polar decomposition of an antilinear map. The space is <em>The Complex Two-Dimensional Space</em>; the structure $J$ is <em>The Complex Structure $J$ on $\mathbb{C}^{2}$</em>; the endomorphisms are <em>The Endomorphisms of $\mathbb{C}^{2}$</em>. The general theory is <em>Semilinear Maps</em> and <em>Antilinear Operators</em>.</p>
+<p><strong>A map $T:\mathbb C^{2}\to\mathbb C^{2}$ is conjugate-linear when $T(Q+Q')=TQ+TQ'$ and $T(\lambda Q)=\bar\lambda TQ$; equivalently $T$ is real-linear and $TJ=-JT$. Every conjugate-linear map is uniquely $T=C\circ\tau$ with $C$ complex-linear and $\tau$ the coordinate conjugation.</strong></p>
+<h2 id="conjugate-linear-maps-and-their-matrices">Conjugate-Linear Maps and Their Matrices</h2>
+<p><strong>A conjugate-linear map is determined by the images of the basis; its matrix has the same shape as a linear matrix, but the scalar rule uses conjugates.</strong></p>
+<p><strong>Definition.</strong> A map $T:\mathbb C^{2}\to\mathbb C^{2}$ is <strong>conjugate-linear</strong> (antilinear) when it is additive over $\mathbb R$ and $T(\lambda Q)=\bar\lambda T(Q)$ for all $\lambda\in\mathbb C$. Its <strong>matrix</strong> in the standard basis is the matrix $A$ with columns $T(e_{1}),T(e_{2})$.</p>
+<p><strong>Proposition.</strong> Every conjugate-linear map has the form
+$$
+T(Q)=A\bar Q,
+$$
+with $A\in\mathsf M_{2}(\mathbb C)$; the map $A\mapsto(A\bar{\cdot})$ is a real-linear isomorphism from $\mathsf M_{2}(\mathbb C)$ onto the space of conjugate-linear maps, of real dimension $8$. A conjugate-linear map is invertible iff $\det A\neq0$, and then $T^{-1}(W)=\overline{A^{-1}W}$.</p>
+<p><em>Proof.</em> Write $Q=\sum Q_{j}e_{j}$; by conjugate-linearity $T(Q)=\sum \bar Q_{j}T(e_{j})$, which equals $A\bar Q$ with the columns of $A$ the vectors $T(e_{j})$. The formula is linear over $\mathbb R$ in $A$ and bijective, the space $\mathsf M_{2}(\mathbb C)$ has real dimension $8$, and the map is an $\mathbb R$-linear isomorphism. Invertibility is equivalent to $A$ invertible; solving $W=A\bar Q$ gives $\bar Q=A^{-1}W$, so $Q=\overline{A^{-1}W}$.</p>
+<p><strong>Proposition (composition).</strong> The composition of two conjugate-linear maps is complex-linear, and the composition of one conjugate-linear with one complex-linear is conjugate-linear; in matrix terms, writing $T_{A}(Q)=A\bar Q$, one has $T_{A}\circ T_{B}(Q)=A\overline{B\bar Q}=A\bar B Q$.</p>
+<p><em>Proof.</em> Substitute directly: $\overline{B\bar Q}=\bar B Q$.</p>
+<h2 id="involutions-and-fixed-subspaces">Involutions and Fixed Subspaces</h2>
+<p><strong>An antilinear involution is the map $Q\mapsto A\bar Q$ with $A\bar A=I$; its fixed space is a real form of $\mathbb C^{2}$.</strong></p>
+<p><strong>Theorem.</strong> Let $\sigma(Q)=A\bar Q$ be a conjugate-linear map with $\sigma^{2}=I$. Then $A\bar A=I$, and the fixed space $V=\operatorname{Fix}\sigma$ is a real subspace of real dimension $2$ such that $\mathbb C^{2}=V\oplus iV$; conversely every real form of $\mathbb C^{2}$ is the fixed space of a conjugate-linear involution.</p>
+<p><em>Proof.</em> $\sigma^{2}(Q)=A\overline{A\bar Q}=A\bar A Q$, so $\sigma^{2}=I$ iff $A\bar A=I$. If $\sigma(Q)=Q$, then $Q=A\bar Q$; the fixed space is the set of solutions of this real-linear equation. If $Q\in V\cap iV$, then $Q=\sigma Q=\sigma(iQ')=-i\sigma Q'=-iQ'=-Q$, so $Q=0$; hence $V\cap iV=0$ and dimensions give $\mathbb C^{2}=V\oplus iV$. Conversely, given a real form $V$, the decomposition $\mathbb C^{2}=V\oplus iV$ defines the conjugation with fixed space $V$.</p>
+<p><strong>Example.</strong> The coordinate conjugation $\tau(Q)=\bar Q$ corresponds to $A=I$; the map $\sigma(Q)=J\bar Q$ corresponds to $A=J$, and $J\bar J=J(-J)=I$, so it is also an involution.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>A conjugate-linear map has the form $T(Q)=A\bar Q$ with $A\in\mathsf M_{2}(\mathbb C)$; the space of such maps has real dimension $8$, and $T$ is invertible iff $\det A\neq0$.</li>
+<li>Compositions: antilinear followed by antilinear is linear; antilinear composed with linear is antilinear.</li>
+<li>An antilinear involution has the form $Q\mapsto A\bar Q$ with $A\bar A=I$; its fixed space is a real form $V$ with $\mathbb C^{2}=V\oplus iV$, and every real form arises this way.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>, for the carrier.</li>
+<li><a href="the-complex-structure-j-on-c2.html">The Complex Structure $J$ on $\mathbb{C}^{2}$</a>, for $TJ=-JT$.</li>
+<li><a href="the-sesquilinear-forms-on-c2.html">The Sesquilinear Forms on $\mathbb{C}^{2}$</a>, for the forms attached to antilinear maps.</li>
+<li><em>Semilinear Maps</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Self-Dual and Anti-Self-Dual Geometry of $\mathbb{R}^{4}$ — Biquaternion Universe</title>
+  <meta name="description" content="The Hodge star of a metric and an orientation on acts on the -forms with square for the inertias and, and with square for the Lorentzian inertia s and and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-self-dual-and-anti-self-dual-geometry-of-math0"><strong>The Self-Dual and Anti-Self-Dual Geometry of $\mathbb{R}^{4}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The Hodge star of a metric and an orientation on $\mathbb{R}^{4}$ acts on the $2$-forms with square $+1$ for the inertias $(4,0)$ and $(2,2)$, and with square $-1$ for the Lorentzian inertia $(3,1)$s $(4,0)$ and $(2,2)$ and $-1$ for $(3,1)$; where the square is $+1$ it gives the split of $\Lambda^{2}$ into the self-dual and anti-self-dual halves, and the corresponding geometry: the two families of null $2$-planes and the twistor correspondence. This article treats the self-dual and anti-self-dual forms and planes, the geometry at $(4,0)$, $(2,2)$ and the absence of a real split at $(3,1)$, with the twistor reading cited to <em>Twistor Spaces</em>. The space is <em>The n-Dimensional Real Vector Space</em> at $n=4$; the forms are <em>The Alternating Forms, the Hodge Star and the Self-Dual Split on $\mathbb{R}^{4}$</em>; the metrics and the groups are <em>The Euclidean and Lorentzian Metrics on $\mathbb{R}^{4}$</em>; the metric-independent structure is <em>The Exterior Square of $\mathbb{R}^{4}$, the Plücker Form and the Klein Quadric</em>.</p>
+<h2 id="the-hodge-star-and-the-splits">The Hodge Star and the Splits</h2>
+<p><strong>The operator.</strong> The Hodge star of a metric $g$ of inertia $(p,q)$ and a volume form acts on $\Lambda^{2}(\mathbb{R}^{4})^{*}$ and satisfies $\star^{2}=(-1)^{q}$ there; the full computation, the Pfaffian and the real split $3+3$ at $(4,0)$ and $(2,2)$ against the complex structure at $(3,1)$ are in <em>The Alternating Forms, the Hodge Star and the Self-Dual Split on $\mathbb{R}^{4}$</em>. This article takes that split as given and treats the planes it selects.</p>
+<p><strong>The split.</strong> At $(4,0)$ and $(2,2)$ the space $\Lambda^{2}(\mathbb{R}^{4})^{*}$ decomposes into the self-dual and anti-self-dual halves $\Lambda^{2}_{+}\oplus\Lambda^{2}_{-}$ of dimension $3$ each, the eigenspaces of $\star$ with eigenvalues $+1$ and $-1$; at $(3,1)$ the star has square $-1$ and there is no real split, only the complexification.</p>
+<h2 id="the-self-dual-and-anti-self-dual-planes">The Self-Dual and Anti-Self-Dual Planes</h2>
+<p><strong>Definition.</strong> At $(4,0)$, for an oriented $2$-plane $U\subset\mathbb{R}^{4}$ with oriented orthonormal basis $(u,v)$, the $2$-form $u^{*}\wedge v^{*}$ is either self-dual or anti-self-dual; accordingly the plane is <strong>self-dual</strong> ($\star\omega=\omega$) or <strong>anti-self-dual</strong> ($\star\omega=-\omega$). Replacing the orientation of $U$ changes the sign of $\omega$ and swaps the two kinds; the unoriented plane carries the pair.</p>
+<p><strong>The two $S^{2}$'s.</strong> With the Euclidean metric, $\Lambda^{2}_{\pm}$ are Euclidean $3$-spaces of unit forms; the self-dual planes are parametrised by the unit self-dual $2$-forms, a sphere $S^{2}=\mathbb{CP}^{1}$, and the anti-self-dual planes by the second $S^{2}$. The oriented Grassmannian is
+$$
+\widetilde{\operatorname{Gr}}(2,4)\cong S^{2}\times S^{2},
+$$
+with the two factors the self-dual and anti-self-dual planes; the unoriented Grassmannian $\operatorname{Gr}(2,4)$ is the quotient by the simultaneous antipodal map $(x,y)\mapsto(-x,-y)$ (<em>Grassmannians and Stiefel Manifolds</em>).</p>
+<p><strong>The null planes at $(2,2)$ and $(3,1)$.</strong> A $2$-plane is <strong>null</strong> when the metric restricted to it is degenerate. At $(2,2)$ the null $2$-planes are the maximal isotropic planes, the two rulings of the Klein quadric; at $(3,1)$ the null $2$-planes split into the two families of <strong>$\alpha$-planes</strong> and <strong>$\beta$-planes</strong> (the two rulings of the conformal quadric), each parametrised by the celestial sphere $S^{2}$, and exchanged by an orientation-reversing isometry. The real self-dual/anti-self-dual splitting of the $2$-forms does not exist at $(3,1)$, but the two families of null planes do; the twistor space of Minkowski space is the complex projective $3$-space $\mathbb{CP}^{3}$ (<em>Twistor Spaces</em>).</p>
+<h2 id="the-twistor-reading">The Twistor Reading</h2>
+<p><strong>The spin groups.</strong> The conformal group of the metric of signature $(4,0)$ is the Möbius group of the conformal sphere $S^{4}$; the spin groups are $\mathrm{Spin}(4)\cong\mathrm{SU}(2)\times\mathrm{SU}(2)$ (compact) and $\mathrm{Spin}(3,1)\cong\mathrm{SL}(2,\mathbb{C})$; the two factors of $\mathrm{Spin}(4)$ act on the two halves $\Lambda^{2}_{\pm}$.</p>
+<p><strong>The self-dual representation.</strong> Under $\mathfrak{so}(4)\cong\mathfrak{so}(3)\oplus\mathfrak{so}(3)$ the self-dual and anti-self-dual $2$-forms are the two irreducible $3$-dimensional representations; the (anti-)self-dual $2$-forms are the values of the curvature of the instantons, and the twistor construction of the instantons is cited (<em>Twistor Spaces</em>).</p>
+<p><strong>The Weyl tensor at $(3,1)$.</strong> In Lorentzian signature the Weyl curvature is complex; its self-dual and anti-self-dual halves are complex conjugates, since the two $\mathfrak{so}(3)$ factors of the complexification are exchanged by conjugation. This is the geometric content of the absence of a real split at $(3,1)$.</p>
+<h2 id="the-comparison-of-the-signatures">The Comparison of the Signatures</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>signature</th>
+<th>$\star^{2}$ on $\Lambda^{2}$</th>
+<th>split</th>
+<th>geometry</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(4,0)$</td>
+<td>$+1$</td>
+<td>$\Lambda^{2}_{+}\oplus\Lambda^{2}_{-}$, $3+3$</td>
+<td>two $S^{2}$'s of (anti-)self-dual planes; $\widetilde{\operatorname{Gr}}(2,4)=S^{2}\times S^{2}$</td>
+</tr>
+<tr>
+<td>$(2,2)$</td>
+<td>$+1$</td>
+<td>$\Lambda^{2}_{+}\oplus\Lambda^{2}_{-}$, $3+3$</td>
+<td>two rulings of the Klein quadric; the two families of maximal isotropic $2$-planes</td>
+</tr>
+<tr>
+<td>$(3,1)$</td>
+<td>$-1$</td>
+<td>none real; complex $3+3$</td>
+<td>two families of null planes ($\alpha$ and $\beta$); complex twistor geometry</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Summary.</strong> The Hodge star on $\Lambda^{2}$ of a metric and a volume form in dimension $4$ has square $+1$ for $(4,0)$ and $(2,2)$ and $-1$ for $(3,1)$; at $(4,0)$ the split $\Lambda^{2}=\Lambda^{2}_{+}\oplus\Lambda^{2}_{-}$ of dimension $3+3$ gives the self-dual and anti-self-dual planes, with $\widetilde{\operatorname{Gr}}(2,4)=S^{2}\times S^{2}$; at $(2,2)$ the split gives the two families of maximal isotropic $2$-planes, the rulings of the Klein quadric; at $(3,1)$ there is no real split, the two families of null planes remain, and the geometry is the complex twistor geometry cited to <em>Twistor Spaces</em>.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

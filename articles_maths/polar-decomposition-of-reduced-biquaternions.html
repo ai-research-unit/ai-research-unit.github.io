@@ -76,20 +76,20 @@
 <p>This article treats the <strong>polar decomposition</strong> of an invertible reduced biquaternion: the writing</p>
 <p>$$
 \breve Q=\exp(\breve Q_{\log})
-=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}\bigr)\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}}),
+=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}\bigr)\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}}),
 \qquad
-\breve Q_{\log}=\ln\varrho+j\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}},
+\breve Q_{\log}=\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}},
 $$</p>
 <p>with $\varrho&gt;0$ the radius, $\theta_{\mathrm{bst}}$ the boost, $\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ the two phases, and $\ln\varrho$ the logarithmic scale. Equivalently,</p>
 <p>$$
 \breve Q=\breve M_{\mathrm{mod}}\,u,
 \qquad
-\breve M_{\mathrm{mod}}=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}\bigr),
+\breve M_{\mathrm{mod}}=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}\bigr),
 \quad
-u=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}}),
+u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}}),
 $$</p>
 <p>with $\breve M_{\mathrm{mod}}$ the modulus and $u$ the unit factor. The decomposition is the exponential form of the modulus–unit polar decomposition of <em>Modulus–Unit Polar Decomposition of Reduced Biquaternions</em>, which writes every invertible reduced biquaternion as $\breve Q=\breve M_{\mathrm{mod}} u$ with $\breve M_{\mathrm{mod}}$ in the cone $P$ and $u$ in the torus $T^2$.</p>
-<p>The exponential and the logarithm are those of <em>Reduced Biquaternion Elementary Functions</em>: the exponential is a homomorphism onto the group of invertibles, with kernel the rank-two lattice $2\pi i\mathbb{Z}\oplus\pi i(1+j)\mathbb{Z}$, and the logarithm is its multivalued inverse. §<em>The Analytic Setting</em> states them in the form used below, and they are not derived again. What the article owns is the decomposition itself, its existence and uniqueness, the matrix picture and the exponential coordinates.</p>
+<p>The exponential and the logarithm are those of <em>Reduced Biquaternion Elementary Functions</em>: the exponential is a homomorphism onto the group of invertibles, with kernel the rank-two lattice $2\pi i\mathbb{Z}\oplus\pi i(1+i\vec u_{\mathrm r})\mathbb{Z}$, and the logarithm is its multivalued inverse. §<em>The Analytic Setting</em> states them in the form used below, and they are not derived again. What the article owns is the decomposition itself, its existence and uniqueness, the matrix picture and the exponential coordinates.</p>
 <p>The algebra is the product $\mathbb{C}\times\mathbb{C}$ in the two complex components</p>
 <p>$$
 C_+=Q_{\blacktriangle}+Q_{\blacktriangledown},
@@ -108,7 +108,7 @@ $$</p>
 <tbody>
 <tr>
 <td>Algebra</td>
-<td>$\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$, basis $1,i,j,ij$</td>
+<td>$\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$, basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$</td>
 </tr>
 <tr>
 <td>Domain</td>
@@ -116,7 +116,7 @@ $$</p>
 </tr>
 <tr>
 <td>Decomposition</td>
-<td>$\breve Q=\breve M_{\mathrm{mod}}\,u=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}})$</td>
+<td>$\breve Q=\breve M_{\mathrm{mod}}\,u=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$</td>
 </tr>
 <tr>
 <td>Parameters</td>
@@ -124,11 +124,11 @@ $$</p>
 </tr>
 <tr>
 <td>Unit factor</td>
-<td>$u=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}})=Q/\breve M_{\mathrm{mod}}$, in $T^2$</td>
+<td>$u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})=Q/\breve M_{\mathrm{mod}}$, in $T^2$</td>
 </tr>
 <tr>
 <td>Exponent</td>
-<td>$\breve Q_{\log}=\ln\varrho+j\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}$</td>
+<td>$\breve Q_{\log}=\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}$</td>
 </tr>
 <tr>
 <td>Existence</td>
@@ -140,7 +140,7 @@ $$</p>
 </tr>
 <tr>
 <td>Kernel</td>
-<td>$2\pi i\mathbb{Z}\oplus\pi i(1+j)\mathbb{Z}\cong\mathbb{Z}^2$</td>
+<td>$2\pi i\mathbb{Z}\oplus\pi i(1+i\vec u_{\mathrm r})\mathbb{Z}\cong\mathbb{Z}^2$</td>
 </tr>
 <tr>
 <td>Group</td>
@@ -160,9 +160,9 @@ $$</p>
 <h2 id="the-analytic-setting">The Analytic Setting</h2>
 <p>The decomposition rests on the exponential and the logarithm of <em>Reduced Biquaternion Elementary Functions</em>, and on the product structure of the algebra in the two complex components.</p>
 <h3 id="the-exponential-and-the-logarithm">The Exponential and the Logarithm</h3>
-<p>The exponential of $X=X_{\blacktriangle}+jX_{\blacktriangledown}$ is</p>
+<p>The exponential of $X=X_{\blacktriangle}+i\vec u_{\mathrm r}X_{\blacktriangledown}$ is</p>
 <p>$$
-\exp(X)=\exp(X_{\blacktriangle})\bigl(\cosh X_{\blacktriangledown}+j\sinh X_{\blacktriangledown}\bigr),
+\exp(X)=\exp(X_{\blacktriangle})\bigl(\cosh X_{\blacktriangledown}+i\vec u_{\mathrm r}\sinh X_{\blacktriangledown}\bigr),
 $$</p>
 <p>the reduced Euler formula of the algebra. The table collects the properties used below.</p>
 <div class="table-scroll"><table>
@@ -175,7 +175,7 @@ $$</p>
 <tbody>
 <tr>
 <td>Closed form</td>
-<td>$\exp(X_{\blacktriangle}+jX_{\blacktriangledown})=\exp(X_{\blacktriangle})(\cosh X_{\blacktriangledown}+j\sinh X_{\blacktriangledown})$</td>
+<td>$\exp(X_{\blacktriangle}+i\vec u_{\mathrm r}X_{\blacktriangledown})=\exp(X_{\blacktriangle})(\cosh X_{\blacktriangledown}+i\vec u_{\mathrm r}\sinh X_{\blacktriangledown})$</td>
 </tr>
 <tr>
 <td>Image</td>
@@ -183,7 +183,7 @@ $$</p>
 </tr>
 <tr>
 <td>Kernel</td>
-<td>$2\pi i\mathbb{Z}\oplus\pi i(1+j)\mathbb{Z}\cong\mathbb{Z}^2$</td>
+<td>$2\pi i\mathbb{Z}\oplus\pi i(1+i\vec u_{\mathrm r})\mathbb{Z}\cong\mathbb{Z}^2$</td>
 </tr>
 <tr>
 <td>Logarithm</td>
@@ -213,7 +213,7 @@ Q_{\blacktriangle}=\frac{C_++C_-}{2},
 \qquad
 Q_{\blacktriangledown}=\frac{C_+-C_-}{2},
 \qquad
-\breve Q=\frac{C_++C_-}{2}+j\,\frac{C_+-C_-}{2}.
+\breve Q=\frac{C_++C_-}{2}+i\vec u_{\mathrm r}\,\frac{C_+-C_-}{2}.
 $$</p>
 <p>In these coordinates the product is componentwise:</p>
 <p>$$
@@ -221,7 +221,7 @@ $$</p>
 \qquad
 1=(1,1),
 \qquad
-j=(1,-1).
+i\vec u_{\mathrm r}=(1,-1).
 $$</p>
 <p>The reduced norm is the product of the components,</p>
 <p>$$
@@ -239,17 +239,17 @@ $$</p>
 <tbody>
 <tr>
 <td>Element</td>
-<td>$Q_{\blacktriangle}+jQ_{\blacktriangledown}$</td>
-<td>$\tfrac12(C_++C_-)+j\tfrac12(C_+-C_-)$</td>
+<td>$Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$</td>
+<td>$\tfrac12(C_++C_-)+i\vec u_{\mathrm r}\tfrac12(C_+-C_-)$</td>
 </tr>
 <tr>
 <td>Product</td>
-<td>$(Q_{\blacktriangle}+jQ_{\blacktriangledown})(R_{\blacktriangle}+jR_{\blacktriangledown})$</td>
+<td>$(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})(R_{\blacktriangle}+i\vec u_{\mathrm r}R_{\blacktriangledown})$</td>
 <td>$(C_+D_+,C_-D_-)$</td>
 </tr>
 <tr>
 <td>Conjugate</td>
-<td>$\bar Q_{\blacktriangle}+j\bar Q_{\blacktriangledown}$</td>
+<td>$\bar Q_{\blacktriangle}+i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$</td>
 <td>$(\bar C_+,\bar C_-)$</td>
 </tr>
 <tr>
@@ -331,30 +331,30 @@ $$</p>
 <p>$$
 \breve Q=\breve M_{\mathrm{mod}}\,u,
 \qquad
-\breve M_{\mathrm{mod}}=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}\bigr),
+\breve M_{\mathrm{mod}}=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}\bigr),
 \quad
-u=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}}),
+u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}}),
 $$</p>
 <p>with $\varrho&gt;0$, $\theta_{\mathrm{bst}}\in\mathbb{R}$ and $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})\in\mathbb{R}^2$, equivalently the single exponential</p>
 <p>$$
 \breve Q=\exp(\breve Q_{\log}),
 \qquad
-\breve Q_{\log}=\ln\varrho+j\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}.
+\breve Q_{\log}=\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}.
 $$</p>
 <p>The factor $\breve M_{\mathrm{mod}}$ is the <strong>modulus</strong>, $u$ the <strong>unit factor</strong>, $\theta_{\mathrm{bst}}$ the <strong>boost</strong>, $\theta_{\mathrm{pha}}$ and $\theta_{\mathrm{phb}}$ the <strong>phases</strong>, and $\breve Q_{\log}$ the <strong>exponent</strong>.</p>
 <p>The modulus lies in the cone</p>
 <p>$$
-P=\{\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}):\varrho&gt;0,\ \theta_{\mathrm{bst}}\in\mathbb{R}\},
+P=\{\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}):\varrho&gt;0,\ \theta_{\mathrm{bst}}\in\mathbb{R}\},
 $$</p>
 <p>and the unit factor lies in the torus</p>
 <p>$$
-T^2=\{u=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}}):\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}\in\mathbb{R}\}.
+T^2=\{u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}}):\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}\in\mathbb{R}\}.
 $$</p>
 <p>The decomposition is the modulus–unit decomposition with each factor exponentiated.</p>
 <h3 id="the-exponent-and-its-components">The Exponent and Its Components</h3>
 <p>The exponent is</p>
 <p>$$
-\breve Q_{\log}=Q_{\log\blacktriangle}+jQ_{\log\blacktriangledown},
+\breve Q_{\log}=Q_{\log\blacktriangle}+i\vec u_{\mathrm r}Q_{\log\blacktriangledown},
 \qquad
 Q_{\log\blacktriangle}=\ln\varrho+i\theta_{\mathrm{pha}},
 \qquad
@@ -390,32 +390,32 @@ $$</p>
 <td>Boost</td>
 <td>$\theta_{\mathrm{bst}}$</td>
 <td>$\mathbb{R}$</td>
-<td>$\exp(j\theta_{\mathrm{bst}})=\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}$</td>
+<td>$\exp(i\vec u_{\mathrm r}\theta_{\mathrm{bst}})=\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}$</td>
 <td>non-compact, hyperbolic</td>
 </tr>
 <tr>
 <td>Split phase</td>
 <td>$\theta_{\mathrm{phb}}$</td>
 <td>$\mathbb{R}/2\pi\mathbb{Z}$</td>
-<td>$\exp(ij\theta_{\mathrm{phb}})=\cos\theta_{\mathrm{phb}}+ij\sin\theta_{\mathrm{phb}}$</td>
+<td>$\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})=\cos\theta_{\mathrm{phb}}-\vec u_{\mathrm r}\sin\theta_{\mathrm{phb}}$</td>
 <td>compact, period $2\pi$</td>
 </tr>
 </tbody>
 </table></div>
-<p>The two phases are not independent on the torus: the pair $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ is taken modulo the lattice $\Lambda=\langle2\pi(1,0),\pi(1,1)\rangle$, because $\exp(2\pi i)=1$ and $\exp(\pi i(1+j))=(-1)(-1)=1$. The exact kernel is computed in §<em>The Kernel and the Fibre</em>. On the principal diamond the pair is unique.</p>
+<p>The two phases are not independent on the torus: the pair $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ is taken modulo the lattice $\Lambda=\langle2\pi(1,0),\pi(1,1)\rangle$, because $\exp(2\pi i)=1$ and $\exp(\pi i(1+i\vec u_{\mathrm r}))=(-1)(-1)=1$. The exact kernel is computed in §<em>The Kernel and the Fibre</em>. On the principal diamond the pair is unique.</p>
 <h3 id="the-factors">The Factors</h3>
 <p>The modulus is the positive square root of $\breve Q\bar{\breve Q}$ in the cone $P$, and it is exponentiated by the split-complex exponential:</p>
 <p>$$
 \breve M_{\mathrm{mod}}=\sqrt{\breve Q\bar{\breve Q}}
-=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}\bigr)=\exp(\ln\varrho+j\theta_{\mathrm{bst}}),
+=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}\bigr)=\exp(\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}),
 \qquad
-\breve L_{\mathrm{log}}=\ln\varrho+j\theta_{\mathrm{bst}}.
+\breve L_{\mathrm{log}}=\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}.
 $$</p>
 <p>The unit factor is the exponential of the angle:</p>
 <p>$$
-u=\breve M_{\mathrm{mod}}^{-1}\breve Q=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}})=\exp(i\Theta),
+u=\breve M_{\mathrm{mod}}^{-1}\breve Q=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})=\exp(i\Theta),
 \qquad
-i\Theta=i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}.
+i\Theta=i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}.
 $$</p>
 <p>In the components the two factors read</p>
 <p>$$
@@ -441,17 +441,17 @@ $$</p>
 <tbody>
 <tr>
 <td>Modulus</td>
-<td>$\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})$</td>
+<td>$\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})$</td>
 <td>$\varrho_+=\varrho e^{\theta_{\mathrm{bst}}}$, $\varrho_-=\varrho e^{-\theta_{\mathrm{bst}}}$</td>
 <td>cone $P$</td>
-<td>$\ln\varrho+j\theta_{\mathrm{bst}}$</td>
+<td>$\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}$</td>
 </tr>
 <tr>
 <td>Unit factor</td>
-<td>$u=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}})$</td>
+<td>$u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$</td>
 <td>$e^{i\theta_+}$, $e^{i\theta_-}$</td>
 <td>torus $T^2$</td>
-<td>$i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}$</td>
+<td>$i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}$</td>
 </tr>
 <tr>
 <td>Element</td>
@@ -478,30 +478,30 @@ $$</p>
 <p>$$
 \breve Q=\exp(\breve L_{\mathrm{log}}+i\Theta)
 =\breve M_{\mathrm{mod}}\,u
-=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}\bigr)\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}}).
+=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}\bigr)\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}}).
 $$</p>
 <p>In full,</p>
 <p>$$
 
-\boxed{\;\breve Q=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}\bigr)\bigl(\cos\theta_{\mathrm{pha}}+i\sin\theta_{\mathrm{pha}}\bigr)\bigl(\cos\theta_{\mathrm{phb}}+ij\sin\theta_{\mathrm{phb}}\bigr)
+\boxed{\;\breve Q=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}\bigr)\bigl(\cos\theta_{\mathrm{pha}}+i\sin\theta_{\mathrm{pha}}\bigr)\bigl(\cos\theta_{\mathrm{phb}}-\vec u_{\mathrm r}\sin\theta_{\mathrm{phb}}\bigr)
 \;}.
 $$</p>
 <p>The polar word is one exponential, not a product of independent exponentials with an ordering correction. The closed form of the exponential is</p>
 <p>$$
-\exp(X_{\blacktriangle}+jX_{\blacktriangledown})
-=\exp(X_{\blacktriangle})\bigl(\cosh X_{\blacktriangledown}+j\sinh X_{\blacktriangledown}\bigr),
+\exp(X_{\blacktriangle}+i\vec u_{\mathrm r}X_{\blacktriangledown})
+=\exp(X_{\blacktriangle})\bigl(\cosh X_{\blacktriangledown}+i\vec u_{\mathrm r}\sinh X_{\blacktriangledown}\bigr),
 $$</p>
-<p>which is the reduced Euler formula of <em>Reduced Biquaternion Elementary Functions</em>, §<em>The Exponential</em>. It reduces to $\exp(X_{\blacktriangle})$ when $X_{\blacktriangledown}=0$ and to $\cosh X_{\blacktriangledown}+j\sinh X_{\blacktriangledown}$ when $X_{\blacktriangle}=0$.</p>
-<p><strong>Example.</strong> For $\breve Q_{\log}=j\ln2$ the closed form gives</p>
+<p>which is the reduced Euler formula of <em>Reduced Biquaternion Elementary Functions</em>, §<em>The Exponential</em>. It reduces to $\exp(X_{\blacktriangle})$ when $X_{\blacktriangledown}=0$ and to $\cosh X_{\blacktriangledown}+i\vec u_{\mathrm r}\sinh X_{\blacktriangledown}$ when $X_{\blacktriangle}=0$.</p>
+<p><strong>Example.</strong> For $\breve Q_{\log}=i\vec u_{\mathrm r}\ln2$ the closed form gives</p>
 <p>$$
-\exp(j\ln2)=\cosh(\ln2)+j\sinh(\ln2)=\tfrac54+\tfrac34j.
+\exp(i\vec u_{\mathrm r}\ln2)=\cosh(\ln2)+i\vec u_{\mathrm r}\sinh(\ln2)=\tfrac54+\tfrac34i\vec u_{\mathrm r}.
 $$</p>
 <p>In the four coordinates, $\varrho=1$, $\theta_{\mathrm{bst}}=\ln2$ and $\theta_{\mathrm{pha}}=\theta_{\mathrm{phb}}=0$.</p>
 <h2 id="existence-and-uniqueness">Existence and Uniqueness</h2>
 <p><strong>Theorem.</strong> The exponential is a bijection from the <strong>principal domain</strong></p>
 <p>$$
 
-D=\Bigl\{\ln\varrho+j\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}:\varrho&gt;0,\ \theta_{\mathrm{bst}}\in\mathbb{R},\ \lvert\theta_{\mathrm{pha}}\rvert+\lvert\theta_{\mathrm{phb}}\rvert\le\pi\Bigr\}
+D=\Bigl\{\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}:\varrho&gt;0,\ \theta_{\mathrm{bst}}\in\mathbb{R},\ \lvert\theta_{\mathrm{pha}}\rvert+\lvert\theta_{\mathrm{phb}}\rvert\le\pi\Bigr\}
 
 $$</p>
 <p>onto the group of invertibles ${\mathbb{B}_{\mathrm{red}}}^\times$; the boundary of the diamond is taken half-open, so that each pair of angles $(\theta_+,\theta_-)\in(-\pi,\pi]^2$ has exactly one representative.</p>
@@ -527,14 +527,14 @@ $$</p>
 $$</p>
 <p>Therefore</p>
 <p>$$
-\breve Q=\frac{C_++C_-}{2}+j\frac{C_+-C_-}{2}
-=\varrho e^{i\theta_{\mathrm{pha}}}\Bigl(\cosh(\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}})+j\sinh(\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}})\Bigr)
-=\exp(\ln\varrho+j\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}),
+\breve Q=\frac{C_++C_-}{2}+i\vec u_{\mathrm r}\frac{C_+-C_-}{2}
+=\varrho e^{i\theta_{\mathrm{pha}}}\Bigl(\cosh(\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}})+i\vec u_{\mathrm r}\sinh(\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}})\Bigr)
+=\exp(\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}),
 $$</p>
 <p>with the exponent in $D$.</p>
 <p><strong>Uniqueness.</strong> Suppose $\exp\breve Q_{1\log}=\exp\breve Q_{2\log}$ with both exponents in $D$. Then the difference lies in the kernel of the exponential, computed in §<em>The Kernel and the Fibre</em> as</p>
 <p>$$
-\ker\exp=2\pi i\mathbb{Z}\oplus\pi i(1+j)\mathbb{Z}.
+\ker\exp=2\pi i\mathbb{Z}\oplus\pi i(1+i\vec u_{\mathrm r})\mathbb{Z}.
 $$</p>
 <p>In the coordinates $(\ln\varrho,\theta_{\mathrm{bst}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ the kernel acts by</p>
 <p>$$
@@ -574,15 +574,15 @@ $$</p>
 <p>A <strong>logarithm</strong> of an invertible element $\breve Q$ is an element $\breve Q_{\log}$ with $\exp\breve Q_{\log}=\breve Q$. In the components it is</p>
 <p>$$
 \breve Q_{\log}=\frac{\log C_++\log C_-}{2}
-+j\,\frac{\log C_+-\log C_-}{2},
++i\vec u_{\mathrm r}\,\frac{\log C_+-\log C_-}{2},
 $$</p>
 <p>with an independent complex logarithm of each component. This is the <strong>global formula</strong> of <em>Reduced Biquaternion Elementary Functions</em>, §<em>The Logarithm</em>, written in the components. A logarithm exists exactly when both components are nonzero, that is exactly when $\breve Q$ is invertible. The general solution is</p>
 <p>$$
-\breve Q_{\log}=\operatorname{Log}\breve Q+2\pi i k+\pi i(1+j)l,
+\breve Q_{\log}=\operatorname{Log}\breve Q+2\pi i k+\pi i(1+i\vec u_{\mathrm r})l,
 \qquad k,l\in\mathbb{Z},
 $$</p>
 <p>or, in the phases, the principal logarithm plus the lattice $\Lambda$.</p>
-<p><strong>Example.</strong> Take $\breve Q=3+4i+j(1-i)$, so $Q_{\blacktriangle}=3+4i$ and $Q_{\blacktriangledown}=1-i$. Then</p>
+<p><strong>Example.</strong> Take $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$, so $Q_{\blacktriangle}=3+4i$ and $Q_{\blacktriangledown}=1-i$. Then</p>
 <p>$$
 C_+=4+3i,
 \qquad
@@ -596,9 +596,9 @@ $$</p>
 $$</p>
 <p>The principal logarithm is</p>
 <p>$$
-\operatorname{Log}\breve Q=1.6465429+0.9168955\,i-0.0371050\,j-0.2733944\,ij.
+\operatorname{Log}\breve Q=1.6465429+0.9168955\,i-0.0371050\,i\vec u_{\mathrm r}+0.2733944\,\vec u_{\mathrm r}.
 $$</p>
-<p>Exponentiating it back gives $3+4i+j(1-i)$ up to rounding. In the four coordinates, $\ln\varrho=1.6465429$, $\theta_{\mathrm{bst}}=-0.0371050$, $\theta_{\mathrm{pha}}=0.9168955$, $\theta_{\mathrm{phb}}=-0.2733944$.</p>
+<p>Exponentiating it back gives $3+4i+i\vec u_{\mathrm r}(1-i)$ up to rounding. In the four coordinates, $\ln\varrho=1.6465429$, $\theta_{\mathrm{bst}}=-0.0371050$, $\theta_{\mathrm{pha}}=0.9168955$, $\theta_{\mathrm{phb}}=-0.2733944$.</p>
 <h3 id="the-principal-logarithm">The Principal Logarithm</h3>
 <p>The <strong>principal logarithm</strong> is the formula of §<em>The General Logarithm</em> with the principal complex logarithm of each component, that is with the arguments in $(-\pi,\pi]$. In the four coordinates it is</p>
 <p>$$
@@ -626,17 +626,17 @@ $$</p>
 <p>each of real dimension three, and it is discontinuous across them. A branch that continued analytically across a wall would have to continue by a period and would not be single-valued. The walls are the exact analogue of the negative real axis of $\mathbb{C}$; there is one wall for each component.</p>
 <p>The two walls are not the zero divisors. The zero divisors are the two real two-planes $Q_{\blacktriangle}=Q_{\blacktriangledown}$ and $Q_{\blacktriangle}=-Q_{\blacktriangledown}$, on which $C_-=0$ or $C_+=0$; they lie in the closures of the walls. The walls are larger: An invertible element with $C_+=-1$ and $C_-=-2$ lies on both and has a perfectly good logarithm,</p>
 <p>$$
-\operatorname{Log}\breve Q=\frac{\ln2}{2}+i\pi-\frac{\ln2}{2}j,
+\operatorname{Log}\breve Q=\frac{\ln2}{2}+i\pi-\frac{\ln2}{2}i\vec u_{\mathrm r},
 $$</p>
 <p>because both components are negative reals, with principal argument $\pi$.</p>
 <p>No continuous single-valued branch exists on the whole group of invertibles, because the group of invertibles has fundamental group $\mathbb{Z}^2$; the obstruction is the kernel lattice, not a failure of local invertibility. The exponential is a covering map onto the group of invertibles, and the logarithm is its multivalued inverse.</p>
 <h3 id="the-kernel-and-the-fibre">The Kernel and the Fibre</h3>
-<p>The kernel of the exponential is the set of exponents with $\varrho=1$, $\theta_{\mathrm{bst}}=0$ and $u=1$, that is the set of $i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}$ with $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})\in\Lambda$. In the algebra,</p>
+<p>The kernel of the exponential is the set of exponents with $\varrho=1$, $\theta_{\mathrm{bst}}=0$ and $u=1$, that is the set of $i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}$ with $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})\in\Lambda$. In the algebra,</p>
 <p>$$
-\ker\exp=2\pi i\mathbb{Z}\oplus\pi i(1+j)\mathbb{Z}
-=\bigl\{\pi i(k(1+j)+l(1-j)):k,l\in\mathbb{Z}\bigr\}.
+\ker\exp=2\pi i\mathbb{Z}\oplus\pi i(1+i\vec u_{\mathrm r})\mathbb{Z}
+=\bigl\{\pi i(k(1+i\vec u_{\mathrm r})+l(1-i\vec u_{\mathrm r})):k,l\in\mathbb{Z}\bigr\}.
 $$</p>
-<p>It is a rank-two lattice, generated by $2\pi i$ and $\pi i(1+j)$. The scalar period $2\pi i$ and the split period $2\pi ij$ generate only the sublattice of index two in the kernel. The two half-periods $\pi i(1+j)$ and $\pi i(1-j)$ are independent generators.</p>
+<p>It is a rank-two lattice, generated by $2\pi i$ and $\pi i(1+i\vec u_{\mathrm r})$. The scalar period $2\pi i$ and the split period $2\pi -\vec u_{\mathrm r}$ generate only the sublattice of index two in the kernel. The two half-periods $\pi i(1+i\vec u_{\mathrm r})$ and $\pi i(1-i\vec u_{\mathrm r})$ are independent generators.</p>
 <p>The fibre of the exponential over an invertible element $\breve Q$ is</p>
 <p>$$
 \exp^{-1}(\breve Q)=\operatorname{Log}\breve Q+\ker\exp\cong\mathbb{Z}^2.
@@ -666,7 +666,7 @@ $$</p>
 <p>with the two real coordinates $\ln\varrho$ and $\theta_{\mathrm{bst}}$ and the two torus coordinates $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ modulo $\Lambda$. The exponential exhibits the group as the quotient of the additive group $\mathbb{R}^4$ by the kernel lattice,</p>
 <p>$$
 {\mathbb{B}_{\mathrm{red}}}^\times
-\cong\mathbb{R}^4\big/2\pi i\mathbb{Z}\oplus\pi i(1+j)\mathbb{Z}.
+\cong\mathbb{R}^4\big/2\pi i\mathbb{Z}\oplus\pi i(1+i\vec u_{\mathrm r})\mathbb{Z}.
 $$</p>
 <p>The four coordinates obey the following laws.</p>
 <div class="table-scroll"><table>
@@ -701,7 +701,7 @@ $$</p>
 </table></div>
 <h2 id="the-matrix-picture">The Matrix Picture</h2>
 <h3 id="the-matrix-exponential">The Matrix Exponential</h3>
-<p>In the complex basis $\{1,j\}$ the multiplication by $\breve Q_{\log}=Q_{\log\blacktriangle}+jQ_{\log\blacktriangledown}$ is the matrix</p>
+<p>In the complex basis $\{1,i\vec u_{\mathrm r}\}$ the multiplication by $\breve Q_{\log}=Q_{\log\blacktriangle}+i\vec u_{\mathrm r}Q_{\log\blacktriangledown}$ is the matrix</p>
 <p>$$
 M_{\breve Q_{\log}}
 =\begin{pmatrix}Q_{\log\blacktriangle}&amp;Q_{\log\blacktriangledown}\\Q_{\log\blacktriangledown}&amp;Q_{\log\blacktriangle}\end{pmatrix}.
@@ -727,7 +727,7 @@ M_{\breve Q}=\exp M_{\breve Q_{\log}}
 \exp(Q_{\log\blacktriangle})\sinh Q_{\log\blacktriangledown}&amp;\exp(Q_{\log\blacktriangle})\cosh Q_{\log\blacktriangledown}\end{pmatrix}
 =\begin{pmatrix}Q_{\blacktriangle}&amp;Q_{\blacktriangledown}\\Q_{\blacktriangledown}&amp;Q_{\blacktriangle}\end{pmatrix}.
 $$</p>
-<p>In the real basis $\{1,i,j,ij\}$ the same identity is the exponential of a $4\times4$ matrix. Its block structure is two copies of the complex $2\times2$ matrix, and its determinant is $\lvert N\rvert^2$.</p>
+<p>In the real basis $\{1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}\}$ the same identity is the exponential of a $4\times4$ matrix. Its block structure is two copies of the complex $2\times2$ matrix, and its determinant is $\lvert N\rvert^2$.</p>
 <p><strong>Proposition (the derivative).</strong> The derivative of the exponential at $\breve Q_{\log}$ is left multiplication by $\exp\breve Q_{\log}$:</p>
 <p>$$
 
@@ -741,7 +741,7 @@ $$</p>
 =\lvert C_+C_-\rvert^2=\varrho_+^2\varrho_-^2=\varrho^4,
 $$</p>
 <p>and its singular values are $\varrho_+,\varrho_+,\varrho_-,\varrho_-$.</p>
-<p><em>Proof.</em> The derivative follows from $\exp(\breve Q_{\log}+t\breve H)=\exp\breve Q_{\log}\exp(t\breve H)$ and $\exp(t\breve H)=1+t\breve H+O(t^2)$. The matrix of left multiplication by $\breve Q$ has complex determinant $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=C_+C_-$ in the basis $\{1,j\}$, hence real determinant $\lvert C_+C_-\rvert^2$; and $\lvert C_+C_-\rvert=\varrho_+\varrho_-$. The singular values are those of $M_{\breve M_{\mathrm{mod}}}$, namely $\varrho_+$ and $\varrho_-$, each twice.</p>
+<p><em>Proof.</em> The derivative follows from $\exp(\breve Q_{\log}+t\breve H)=\exp\breve Q_{\log}\exp(t\breve H)$ and $\exp(t\breve H)=1+t\breve H+O(t^2)$. The matrix of left multiplication by $\breve Q$ has complex determinant $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=C_+C_-$ in the basis $\{1,i\vec u_{\mathrm r}\}$, hence real determinant $\lvert C_+C_-\rvert^2$; and $\lvert C_+C_-\rvert=\varrho_+\varrho_-$. The singular values are those of $M_{\breve M_{\mathrm{mod}}}$, namely $\varrho_+$ and $\varrho_-$, each twice.</p>
 <p>The exponential is conformal in each component coordinate, and conformal on the whole algebra exactly when $\varrho_+=\varrho_-$, that is when $\theta_{\mathrm{bst}}=0$.</p>
 <h3 id="the-matrix-logarithm-and-the-derivative">The Matrix Logarithm and the Derivative</h3>
 <p>On the principal domain the matrix $M_{\breve Q_{\log}}$ is a logarithm of $M_{\breve Q}$ obtained by applying the principal scalar logarithm to each component: its diagonal entries $\operatorname{Log}C_\pm$ have imaginary parts in $(-\pi,\pi]$, so they are the principal logarithms of the components of $M_{\breve Q}$, and the two matrices are put in diagonal form by the same change of coordinates.</p>
@@ -806,21 +806,21 @@ $$</p>
 <p>$$
 \breve Q_{\log}=\breve L_{\mathrm{log}}+i\Theta,
 \qquad
-\breve L_{\mathrm{log}}=\ln\varrho+j\theta_{\mathrm{bst}}\in\mathbb{R}\{1,j\},
+\breve L_{\mathrm{log}}=\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}\in\mathbb{R}\{1,i\vec u_{\mathrm r}\},
 \qquad
-i\Theta=i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}\in\mathbb{R}\{i,ij\}.
+i\Theta=i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}\in\mathbb{R}\{i,-\vec u_{\mathrm r}\}.
 $$</p>
-<p>The logarithmic scale lies in the plane $\mathbb{R}\{1,j\}$, the angle in the plane $\mathbb{R}\{i,ij\}$, and the two commute. Exponentiating each factor gives</p>
+<p>The logarithmic scale lies in the plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, the angle in the plane $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$, and the two commute. Exponentiating each factor gives</p>
 <p>$$
-\breve M_{\mathrm{mod}}=\exp(\breve L_{\mathrm{log}})=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}),
+\breve M_{\mathrm{mod}}=\exp(\breve L_{\mathrm{log}})=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}),
 \qquad
-u=\exp(i\Theta)=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}}),
+u=\exp(i\Theta)=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}}),
 $$</p>
 <p>and the product is the single exponential $\breve Q=\breve M_{\mathrm{mod}} u$. The modulus is global and algebraic, and no coordinate on the torus is chosen.</p>
 <h3 id="the-rational-chart-form">The Rational-Chart Form</h3>
 <p>The rational-chart form of <em>Rational-Chart Polar Decomposition of Reduced Biquaternions</em> writes the unit factor as</p>
 <p>$$
-u(s_1,s_2)=\frac{c(s_1)+c(s_2)}{2}+j\,\frac{c(s_1)-c(s_2)}{2},
+u(s_1,s_2)=\frac{c(s_1)+c(s_2)}{2}+i\vec u_{\mathrm r}\,\frac{c(s_1)-c(s_2)}{2},
 \qquad
 c(s)=\frac{1-is}{1+is}.
 $$</p>
@@ -905,19 +905,19 @@ $$</p>
 <p>equivalently the real and imaginary parts of the two complex coordinates $Q_{\log\blacktriangle}=\ln\varrho+i\theta_{\mathrm{pha}}$ and $Q_{\log\blacktriangledown}=\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}}$ of the exponent.</p>
 <p>Fixing the scales $\varrho,\theta_{\mathrm{bst}}$ and varying the phases gives the torus</p>
 <p>$$
-T^2=\{\exp(i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}):\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}\in\mathbb{R}\}.
+T^2=\{\exp(i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}):\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}\in\mathbb{R}\}.
 $$</p>
 <p>Fixing the phases and varying the scales gives the cone</p>
 <p>$$
-P=\{\exp(\ln\varrho+j\theta_{\mathrm{bst}}):\ln\varrho\in\mathbb{R},\ \theta_{\mathrm{bst}}\in\mathbb{R}\}
-=\{\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}):\varrho&gt;0,\ \theta_{\mathrm{bst}}\in\mathbb{R}\}.
+P=\{\exp(\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}):\ln\varrho\in\mathbb{R},\ \theta_{\mathrm{bst}}\in\mathbb{R}\}
+=\{\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}):\varrho&gt;0,\ \theta_{\mathrm{bst}}\in\mathbb{R}\}.
 $$</p>
 <p>The product $P\times T^2$ is the group of invertibles, and the exponential is the universal covering</p>
 <p>$$
 \mathbb{R}^2\times\mathbb{R}^2\longrightarrow P\times T^2
 $$</p>
 <p>with deck group $\Lambda\cong\mathbb{Z}^2$.</p>
-<p>The surfaces $\varrho=\mathrm{const}$ and $\theta_{\mathrm{bst}}=\mathrm{const}$ are the surfaces of constant scale; their intersection is the torus of constant modulus. The surfaces $\theta_{\mathrm{pha}}=\mathrm{const}$ and $\theta_{\mathrm{phb}}=\mathrm{const}$ are the surfaces of constant phase; their intersection is the cone $P u$ of constant unit factor, a copy of $P$ rotated by $u$. The exponential maps the plane $\mathbb{R}\{1,j\}$ onto the cone $P$ and the plane $\mathbb{R}\{i,ij\}$ onto the torus $T^2$; each coordinate surface is the product of the image of a coordinate line in one plane with the other factor.</p>
+<p>The surfaces $\varrho=\mathrm{const}$ and $\theta_{\mathrm{bst}}=\mathrm{const}$ are the surfaces of constant scale; their intersection is the torus of constant modulus. The surfaces $\theta_{\mathrm{pha}}=\mathrm{const}$ and $\theta_{\mathrm{phb}}=\mathrm{const}$ are the surfaces of constant phase; their intersection is the cone $P u$ of constant unit factor, a copy of $P$ rotated by $u$. The exponential maps the plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ onto the cone $P$ and the plane $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ onto the torus $T^2$; each coordinate surface is the product of the image of a coordinate line in one plane with the other factor.</p>
 <h3 id="the-jacobian-and-the-volume-element">The Jacobian and the Volume Element</h3>
 <p>In the Cartesian coordinates $(Q_{\blacktriangle},Q_{\blacktriangledown})\in\mathbb{C}^2\cong\mathbb{R}^4$ the Euclidean volume element is</p>
 <p>$$
@@ -944,7 +944,7 @@ $$</p>
 <p>the integral of $\varrho^3$ over the box. Outside the principal domain the same integral counts the image with multiplicity. The formula is exact.</p>
 <h3 id="the-harmonic-reading">The Harmonic Reading</h3>
 <p>The functions $\ln\varrho$ and $\theta_{\mathrm{bst}}$ are harmonic in the component coordinates, being the real parts of the holomorphic functions $\tfrac12(\operatorname{Log}C_+\pm\operatorname{Log}C_-)$ away from the cuts, and the phases $\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ are harmonic on the cut plane, that is on the universal cover on which they are single-valued. The complex coordinates $\operatorname{Log}C_+$ and $\operatorname{Log}C_-$ are the local holomorphic coordinates supplied by the principal logarithm, and the exponential is their inverse.</p>
-<p>The algebra carries two commuting complex structures: the left multiplication by $i$ and the left multiplication by $ij$. Both square to $-1$ and commute, and the two components are the coordinates in which the second is diagonal, with value $+i$ on $C_+$ and $-i$ on $C_-$. The exponential is holomorphic for both structures, because the closed form $\exp(Q_{\log\blacktriangle}+jQ_{\log\blacktriangledown})=\exp(Q_{\log\blacktriangle})(\cosh Q_{\log\blacktriangledown}+j\sinh Q_{\log\blacktriangledown})$ is entire in $Q_{\log\blacktriangle}$ and in $Q_{\log\blacktriangledown}$. The obstruction to a global logarithm is the lattice, not the complex structure.</p>
+<p>The algebra carries two commuting complex structures: the left multiplication by $i$ and the left multiplication by $-\vec u_{\mathrm r}$. Both square to $-1$ and commute, and the two components are the coordinates in which the second is diagonal, with value $+i$ on $C_+$ and $-i$ on $C_-$. The exponential is holomorphic for both structures, because the closed form $\exp(Q_{\log\blacktriangle}+i\vec u_{\mathrm r}Q_{\log\blacktriangledown})=\exp(Q_{\log\blacktriangle})(\cosh Q_{\log\blacktriangledown}+i\vec u_{\mathrm r}\sinh Q_{\log\blacktriangledown})$ is entire in $Q_{\log\blacktriangle}$ and in $Q_{\log\blacktriangledown}$. The obstruction to a global logarithm is the lattice, not the complex structure.</p>
 <h2 id="summary">Summary</h2>
 <h3 id="main-results">Main Results</h3>
 <div class="table-scroll"><table>
@@ -965,7 +965,7 @@ $$</p>
 </tr>
 <tr>
 <td>Decomposition</td>
-<td>$\breve Q=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}})$</td>
+<td>$\breve Q=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$</td>
 </tr>
 <tr>
 <td>Parameters</td>
@@ -973,11 +973,11 @@ $$</p>
 </tr>
 <tr>
 <td>Unit factor</td>
-<td>$u=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}})\in T^2$</td>
+<td>$u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})\in T^2$</td>
 </tr>
 <tr>
 <td>Exponent</td>
-<td>$\breve Q_{\log}=\ln\varrho+j\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}$</td>
+<td>$\breve Q_{\log}=\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}$</td>
 </tr>
 <tr>
 <td>Existence</td>
@@ -989,7 +989,7 @@ $$</p>
 </tr>
 <tr>
 <td>Kernel</td>
-<td>$2\pi i\mathbb{Z}\oplus\pi i(1+j)\mathbb{Z}\cong\mathbb{Z}^2$</td>
+<td>$2\pi i\mathbb{Z}\oplus\pi i(1+i\vec u_{\mathrm r})\mathbb{Z}\cong\mathbb{Z}^2$</td>
 </tr>
 <tr>
 <td>Fibre</td>
@@ -1005,7 +1005,7 @@ $$</p>
 </tr>
 <tr>
 <td>Matrix picture</td>
-<td>block matrix in $\{1,j\}$; $\det d\exp=\varrho^4$</td>
+<td>block matrix in $\{1,i\vec u_{\mathrm r}\}$; $\det d\exp=\varrho^4$</td>
 </tr>
 <tr>
 <td>Coordinates</td>
@@ -1028,7 +1028,7 @@ $$</p>
 <tbody>
 <tr>
 <td>Element</td>
-<td>$\breve Q=\tfrac12(C_++C_-)+j\tfrac12(C_+-C_-)$</td>
+<td>$\breve Q=\tfrac12(C_++C_-)+i\vec u_{\mathrm r}\tfrac12(C_+-C_-)$</td>
 </tr>
 <tr>
 <td>Components</td>
@@ -1036,15 +1036,15 @@ $$</p>
 </tr>
 <tr>
 <td>Exponent</td>
-<td>$\breve Q_{\log}=\ln\varrho+j\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}$</td>
+<td>$\breve Q_{\log}=\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}$</td>
 </tr>
 <tr>
 <td>Modulus</td>
-<td>$\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})$, with $\varrho&gt;0$, $\theta_{\mathrm{bst}}\in\mathbb{R}$</td>
+<td>$\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})$, with $\varrho&gt;0$, $\theta_{\mathrm{bst}}\in\mathbb{R}$</td>
 </tr>
 <tr>
 <td>Unit factor</td>
-<td>$u=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}})$</td>
+<td>$u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$</td>
 </tr>
 <tr>
 <td>Decomposition</td>
@@ -1052,7 +1052,7 @@ $$</p>
 </tr>
 <tr>
 <td>Kernel</td>
-<td>$2\pi i\mathbb{Z}\oplus\pi i(1+j)\mathbb{Z}\cong\mathbb{Z}^2$</td>
+<td>$2\pi i\mathbb{Z}\oplus\pi i(1+i\vec u_{\mathrm r})\mathbb{Z}\cong\mathbb{Z}^2$</td>
 </tr>
 <tr>
 <td>Principal domain</td>
@@ -1068,7 +1068,7 @@ $$</p>
 <p>$$
 \breve Q=\exp(\breve Q_{\log}),
 \qquad
-\breve Q_{\log}=\ln\varrho+j\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}},
+\breve Q_{\log}=\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}},
 $$</p>
 <p>with</p>
 <p>$$
@@ -1087,21 +1087,21 @@ $$</p>
 (\ln\varrho,\ \theta_{\mathrm{pha}},\ \theta_{\mathrm{bst}},\ \theta_{\mathrm{phb}})
 =(q_{\log\blacktriangle},q'_{\log\blacktriangle},q_{\log\blacktriangledown},q'_{\log\blacktriangledown}).
 $$</p>
-<p>The exponent is the sum of the logarithmic scale $\ln\varrho+j\theta_{\mathrm{bst}}$ in the plane $\mathbb{R}\{1,j\}$ and the angle $i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}$ in the plane $\mathbb{R}\{i,ij\}$. The modulus is $\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})$ and the unit factor is $u=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}})$, and the polar word is the single exponential $\breve Q=\breve M_{\mathrm{mod}} u$.</p>
+<p>The exponent is the sum of the logarithmic scale $\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}$ in the plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ and the angle $i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}$ in the plane $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$. The modulus is $\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})$ and the unit factor is $u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$, and the polar word is the single exponential $\breve Q=\breve M_{\mathrm{mod}} u$.</p>
 <p>The exponential is given by the closed form of <em>Reduced Biquaternion Elementary Functions</em>, §<em>The Exponential</em>:</p>
 <p>$$
-\exp(Q_{\log\blacktriangle}+jQ_{\log\blacktriangledown})
-=\exp(Q_{\log\blacktriangle})\bigl(\cosh Q_{\log\blacktriangledown}+j\sinh Q_{\log\blacktriangledown}\bigr),
+\exp(Q_{\log\blacktriangle}+i\vec u_{\mathrm r}Q_{\log\blacktriangledown})
+=\exp(Q_{\log\blacktriangle})\bigl(\cosh Q_{\log\blacktriangledown}+i\vec u_{\mathrm r}\sinh Q_{\log\blacktriangledown}\bigr),
 $$</p>
 <p>and it is a homomorphism. It is surjective onto the group of invertibles and its kernel is the lattice</p>
 <p>$$
-2\pi i\mathbb{Z}\oplus\pi i(1+j)\mathbb{Z}\cong\mathbb{Z}^2,
+2\pi i\mathbb{Z}\oplus\pi i(1+i\vec u_{\mathrm r})\mathbb{Z}\cong\mathbb{Z}^2,
 $$</p>
-<p>generated by $2\pi i$ and $\pi i(1+j)$. The scalar and split periods $2\pi i$ and $2\pi ij$ generate a sublattice of index two. The logarithm exists for every invertible element and is unique only modulo this lattice; the principal diamond is a fundamental domain of area $2\pi^2$, and the exponential is a bijection from the product of the two real lines with the diamond onto the invertibles.</p>
+<p>generated by $2\pi i$ and $\pi i(1+i\vec u_{\mathrm r})$. The scalar and split periods $2\pi i$ and $2\pi -\vec u_{\mathrm r}$ generate a sublattice of index two. The logarithm exists for every invertible element and is unique only modulo this lattice; the principal diamond is a fundamental domain of area $2\pi^2$, and the exponential is a bijection from the product of the two real lines with the diamond onto the invertibles.</p>
 <p>The group law is addition in the exponential coordinates,</p>
 <p>$$
 {\mathbb{B}_{\mathrm{red}}}^\times\cong\mathbb{R}^2\times T^2
-\cong\mathbb{R}^4\big/2\pi i\mathbb{Z}\oplus\pi i(1+j)\mathbb{Z}.
+\cong\mathbb{R}^4\big/2\pi i\mathbb{Z}\oplus\pi i(1+i\vec u_{\mathrm r})\mathbb{Z}.
 $$</p>
 <p>The derivative is left multiplication by $\exp\breve Q_{\log}$; its determinant is $\varrho_+^2\varrho_-^2=\lvert C_+C_-\rvert^2=\varrho^4$, and its singular values are $\varrho_+,\varrho_+,\varrho_-,\varrho_-$. The exponential is conformal in each component coordinate and conformal on the whole algebra exactly when $\theta_{\mathrm{bst}}=0$.</p>
 <h3 id="comparison-with-the-neighbouring-cases">Comparison with the Neighbouring Cases</h3>
@@ -1118,14 +1118,14 @@ $$</p>
 <tbody>
 <tr>
 <td>Algebra</td>
-<td>$\mathbb{R}[j]$, $j^2=1$</td>
+<td>$\mathbb{R}[i\vec u_{\mathrm r}]$, $(i\vec u_{\mathrm r})^2=1$</td>
 <td>$\mathbb{C}\otimes\mathbb{C}$</td>
 <td>$\mathbb{C}\otimes\mathbb{H}$</td>
 </tr>
 <tr>
 <td>Element</td>
-<td>$Q=q+jq'$</td>
-<td>$\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$</td>
+<td>$Q=q+i\vec u_{\mathrm r}q'$</td>
+<td>$\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$</td>
 <td>$\tilde Q=Q_te_t+\vec Q$</td>
 </tr>
 <tr>
@@ -1149,7 +1149,7 @@ $$</p>
 <tr>
 <td>Matrix model</td>
 <td>$2\times2$ real symmetric</td>
-<td>$2\times2$ complex in $\{1,j\}$</td>
+<td>$2\times2$ complex in $\{1,i\vec u_{\mathrm r}\}$</td>
 <td>$2\times2$ complex</td>
 </tr>
 <tr>
@@ -1174,7 +1174,7 @@ $$</p>
 <td>the reduced biquaternion algebra</td>
 </tr>
 <tr>
-<td>$\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$</td>
+<td>$\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$</td>
 <td>the element, with scalar part $Q_{\blacktriangle}$ and split part $Q_{\blacktriangledown}$</td>
 </tr>
 <tr>
@@ -1190,7 +1190,7 @@ $$</p>
 <td>the reduced norm</td>
 </tr>
 <tr>
-<td>$\breve Q_{\log}=Q_{\log\blacktriangle}+jQ_{\log\blacktriangledown}$</td>
+<td>$\breve Q_{\log}=Q_{\log\blacktriangle}+i\vec u_{\mathrm r}Q_{\log\blacktriangledown}$</td>
 <td>the exponent</td>
 </tr>
 <tr>
@@ -1222,31 +1222,31 @@ $$</p>
 <td>the principal diamond</td>
 </tr>
 <tr>
-<td>$\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})$</td>
+<td>$\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})$</td>
 <td>the modulus</td>
 </tr>
 <tr>
-<td>$\breve L_{\mathrm{log}}=\ln\varrho+j\theta_{\mathrm{bst}}$</td>
+<td>$\breve L_{\mathrm{log}}=\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}$</td>
 <td>the logarithm of the modulus</td>
 </tr>
 <tr>
-<td>$u=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}})$</td>
+<td>$u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$</td>
 <td>the unit factor</td>
 </tr>
 <tr>
-<td>$i\Theta=i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}$</td>
+<td>$i\Theta=i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}$</td>
 <td>the angle</td>
 </tr>
 <tr>
-<td>$P=\{\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}):\varrho&gt;0,\ \theta_{\mathrm{bst}}\in\mathbb{R}\}$</td>
+<td>$P=\{\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}):\varrho&gt;0,\ \theta_{\mathrm{bst}}\in\mathbb{R}\}$</td>
 <td>the cone of moduli</td>
 </tr>
 <tr>
-<td>$T^2=\{\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}}):\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}\in\mathbb{R}\}$</td>
+<td>$T^2=\{\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}}):\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}\in\mathbb{R}\}$</td>
 <td>the unit torus</td>
 </tr>
 <tr>
-<td>$\exp(Q_{\log\blacktriangle}+jQ_{\log\blacktriangledown})=\exp(Q_{\log\blacktriangle})(\cosh Q_{\log\blacktriangledown}+j\sinh Q_{\log\blacktriangledown})$</td>
+<td>$\exp(Q_{\log\blacktriangle}+i\vec u_{\mathrm r}Q_{\log\blacktriangledown})=\exp(Q_{\log\blacktriangle})(\cosh Q_{\log\blacktriangledown}+i\vec u_{\mathrm r}\sinh Q_{\log\blacktriangledown})$</td>
 <td>the closed form of the exponential</td>
 </tr>
 <tr>
@@ -1254,7 +1254,7 @@ $$</p>
 <td>the principal logarithm</td>
 </tr>
 <tr>
-<td>$2\pi i\mathbb{Z}\oplus\pi i(1+j)\mathbb{Z}$</td>
+<td>$2\pi i\mathbb{Z}\oplus\pi i(1+i\vec u_{\mathrm r})\mathbb{Z}$</td>
 <td>the kernel of the exponential</td>
 </tr>
 <tr>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Realification of $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="The realification of is the real vector space obtained by forgetting the multiplication by and keeping only multiplication by real scalars. As a set and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-realification-of-math0"><strong>The Realification of $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The realification of $\mathbb{C}^{3}$ is the real vector space obtained by forgetting the multiplication by $i$ and keeping only multiplication by real scalars. As a set and as an abelian group it is the same space; as a vector space it is $\mathbb{R}^{6}$. This article reads the complex space through its realification: it fixes the real basis and the six real coordinates, states what the complex structure adds, separates the complex-linear from the antilinear maps, and computes the real and imaginary parts of the forms and all their inertias.</p>
+<p>The space and the basis are <em>The Complex Three-Dimensional Space</em>; the operator $J$ is <em>The Complex Structure $J$ on $\mathbb{C}^{3}$</em>; the forms are <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$</em>. The general theory of the change of scalars is <em>The Realification and the Effect of the Change of Scalars</em>; this article reads it on $\mathbb{C}^{3}$.</p>
+<h2 id="the-underlying-real-space">The Underlying Real Space</h2>
+<p><strong>The realification is the same set with scalar multiplication by real scalars; it has dimension $6$ over $\mathbb{R}$.</strong></p>
+<p><strong>Definition.</strong> Let $V=\mathbb{C}^{3}$. The <strong>realification</strong> $V_{\mathbb{R}}$ is the abelian group $(V,+)$ with scalar multiplication
+$$
+\mathbb{R}\times V\longrightarrow V,\qquad (a,Q)\longmapsto aQ,
+$$
+where the right side is the complex product by the real number $a$. The complex multiplication is forgotten as a structure and remembered as the operator $J$.</p>
+<p><strong>Proposition (the dimension doubles).</strong> $\dim_{\mathbb{R}}\mathbb{C}^{3}_{\mathbb{R}}=2\cdot3=6$.</p>
+<p><em>Proof.</em> The complex basis $e_x,e_y,e_z$ gives the real basis $e_x,ie_x,e_y,ie_y,e_z,ie_z$; it spans because every complex coefficient splits into real and imaginary parts, and it is independent over $\mathbb{R}$ because a real relation separates into the real and imaginary parts of a complex relation.</p>
+<p>The real basis and coordinates are
+$$
+Q=q_1e_x+q'_1(ie_x)+q_2e_y+q'_2(ie_y)+q_3e_z+q'_3(ie_z),\qquad Q_j=q_j+iq'_j.
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Complex object</th>
+<th>Real object</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the set $\mathbb{C}^{3}$</td>
+<td>the set $\mathbb{R}^{6}$</td>
+</tr>
+<tr>
+<td>addition</td>
+<td>addition</td>
+</tr>
+<tr>
+<td>multiplication by $\lambda\in\mathbb{C}$</td>
+<td>multiplication by $\operatorname{Re}\lambda$ and by $\operatorname{Im}\lambda$ composed with $J$</td>
+</tr>
+<tr>
+<td>the complex basis $e_x,e_y,e_z$</td>
+<td>the real basis $e_x,ie_x,e_y,ie_y,e_z,ie_z$</td>
+</tr>
+<tr>
+<td>$\dim_{\mathbb{C}}=3$</td>
+<td>$\dim_{\mathbb{R}}=6$</td>
+</tr>
+<tr>
+<td>a complex subspace $W$</td>
+<td>a real subspace with $JW=W$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Remark (a real space is not a complex one).</strong> The realification loses exactly the operator $J$. A real space of dimension $6$ is not a complex space until a real-linear $J$ with $J^2=-I$ is chosen; the set of complex structures on $\mathbb{R}^{6}$ is the homogeneous space $\mathrm{GL}_{6}(\mathbb{R})/\mathrm{GL}_{3}(\mathbb{C})$, of real dimension $36-18=18$.</p>
+<h2 id="complex-linear-against-antilinear-maps">Complex-Linear against Antilinear Maps</h2>
+<p><strong>A real-linear map of $\mathbb{C}^{3}$ is complex-linear exactly when it commutes with $J$ and antilinear exactly when it anticommutes with $J$.</strong></p>
+<p><strong>Definition.</strong> Let $T:V\to V$ be real-linear. It is <strong>complex-linear</strong> when $T(\lambda Q)=\lambda T(Q)$ for all $\lambda\in\mathbb{C}$, and <strong>antilinear</strong> when $T(\lambda Q)=\bar\lambda T(Q)$.</p>
+<p><strong>Proposition (the commutation rules).</strong> $T$ is complex-linear exactly when $TJ=JT$, and antilinear exactly when $TJ=-JT$.</p>
+<p><em>Proof.</em> The case $\lambda=i$ of the two conditions is $T(iQ)=iT(Q)$ and $T(iQ)=-iT(Q)$; since $T$ is real-linear, the case $\lambda=i$ implies the general case $\lambda=a+ib$.</p>
+<p><strong>Theorem (the splitting).</strong> Every real-linear $T$ is uniquely
+$$
+T=T_++T_-,\qquad T_+=\tfrac12(T-JTJ),\qquad T_-=\tfrac12(T+JTJ),
+$$
+with $T_+$ complex-linear and $T_-$ antilinear. Hence
+$$
+\operatorname{End}_{\mathbb{R}}(V)=\operatorname{End}_{\mathbb{C}}(V)\oplus\operatorname{Hom}_{\bar{\mathbb{C}}}(V,V),
+$$
+with summands of real dimensions $18$ and $18$.</p>
+<p><em>Proof.</em> $T_++T_-=T$, and $T_+J=JT_+$, $T_-J=-JT_-$ follow from $J^2=-I$. Uniqueness: a map that is both complex-linear and antilinear satisfies $T(iQ)=iT(Q)=-iT(Q)$, hence $T=0$.</p>
+<p><strong>Proposition (the matrix form).</strong> In the standard complex basis every real-linear $T$ is
+$$
+T(Q)=AQ+B\overline{Q},\qquad A,B\in\mathsf{M}_3(\mathbb{C}),
+$$
+where $\overline{Q}=(\overline{Q_1},\overline{Q_2},\overline{Q_3})$. It is complex-linear exactly when $B=0$ and antilinear exactly when $A=0$.</p>
+<p><em>Proof.</em> Real-linearity and the values on the six real basis vectors determine the map; the pair $(A,B)$ collects the coefficients of the complex-linear and conjugate-linear parts. The conditions follow from comparing $T(iQ)=iAQ-iB\bar Q$ with $iT(Q)$ and $-iT(Q)$.</p>
+<h2 id="the-real-and-imaginary-parts-of-the-forms">The Real and Imaginary Parts of the Forms</h2>
+<p><strong>Each complex form realifies to two real forms, its real and imaginary parts, and the inertias are the real data that the complex form alone does not display.</strong></p>
+<p>Write $Q_j=q_j+iq'_j$ and $R_j=r_j+ir'_j$. The forms on $\mathbb{R}^{6}$ are:</p>
+<ul>
+<li>$\operatorname{Re}H=\sum_j(q_jr_j+q'_jr'_j)$, symmetric positive definite, inertia $(6,0)$;</li>
+<li>$\operatorname{Im}H=\sum_j(q_jr'_j-q'_jr_j)$, alternating and nondegenerate, of rank $6$ (the negative of the Kähler form $\Omega$);</li>
+<li>$\operatorname{Re}B=\sum_j(q_jr_j-q'_jr'_j)$, symmetric nondegenerate, inertia $(3,3)$;</li>
+<li>$\operatorname{Im}B=\sum_j(q_jr'_j+q'_jr_j)$, symmetric nondegenerate, inertia $(3,3)$.</li>
+</ul>
+<p><strong>Theorem (the inertias).</strong> In the real basis $e_x,ie_x,e_y,ie_y,e_z,ie_z$ the four forms have the stated matrices and inertias.</p>
+<p><em>Proof.</em> $\operatorname{Re}H$ is the sum of the six squares $q_j^2+{q'_j}^2$, hence the identity matrix of inertia $(6,0)$. $\operatorname{Im}H$ is block diagonal with three copies of $\begin{pmatrix}0&amp;-1\\1&amp;0\end{pmatrix}$, of rank $6$. $\operatorname{Re}B=\sum_j(q_j^2-{q'_j}^2)$ has three positive and three negative coefficients, inertia $(3,3)$. $\operatorname{Im}B$ is block diagonal with three copies of $\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$, each of eigenvalues $\pm1$, again inertia $(3,3)$.</p>
+<p><strong>Remark (no inertia over $\mathbb{C}$).</strong> The Hermitian form has an inertia because its diagonal entries are real; the complex-bilinear and alternating forms have none. The data printed here are the real data of the realification: the inertia $(6,0)$ of $\operatorname{Re}H$, the rank $6$ of the symplectic form $-\operatorname{Im}H$, and the two inertias $(3,3)$ of $\operatorname{Re}B$ and $\operatorname{Im}B$.</p>
+<p><strong>Remark (alternating forms in odd dimension).</strong> An alternating form $\omega\in\Lambda^{2}(\mathbb{C}^{3})^{*}$ is necessarily degenerate, of rank $2$ or $0$; its real and imaginary parts are real alternating forms on $\mathbb{R}^{6}$ of rank $2$ or $0$, and they have no inertia in the symmetric sense.</p>
+<h2 id="the-dictionary">The Dictionary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>complex statement</th>
+<th>real statement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{C}^{3}$</td>
+<td>$\mathbb{R}^{6}$</td>
+</tr>
+<tr>
+<td>$\dim_{\mathbb{C}}=3$</td>
+<td>$\dim_{\mathbb{R}}=6$</td>
+</tr>
+<tr>
+<td>complex-linear $T$</td>
+<td>real-linear $T$ with $TJ=JT$</td>
+</tr>
+<tr>
+<td>antilinear $T$</td>
+<td>real-linear $T$ with $TJ=-JT$</td>
+</tr>
+<tr>
+<td>$H$</td>
+<td>$(\operatorname{Re}H,\operatorname{Im}H)$, of inertia $(6,0)$ and symplectic rank $6$</td>
+</tr>
+<tr>
+<td>$B$</td>
+<td>$(\operatorname{Re}B,\operatorname{Im}B)$, both inertia $(3,3)$</td>
+</tr>
+<tr>
+<td>$\omega\in\Lambda^{2}(\mathbb{C}^{3})^{*}$</td>
+<td>$(\operatorname{Re}\omega,\operatorname{Im}\omega)$, alternating of rank at most $2$</td>
+</tr>
+<tr>
+<td>a complex basis</td>
+<td>a real basis paired as $v_j,iv_j$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\mathbb{C}^{3}$ realifies to $\mathbb{R}^{6}$ with real basis $e_x,ie_x,e_y,ie_y,e_z,ie_z$.</li>
+<li>A real-linear map is complex-linear iff it commutes with $J$ and antilinear iff it anticommutes; $\operatorname{End}_{\mathbb{R}}=\operatorname{End}_{\mathbb{C}}\oplus\operatorname{Hom}_{\bar{\mathbb{C}}}$ of dimensions $36=18+18$.</li>
+<li>The inertias are $\operatorname{Re}H:(6,0)$, $\operatorname{Im}H$ symplectic rank $6$, $\operatorname{Re}B:(3,3)$, $\operatorname{Im}B:(3,3)$.</li>
+<li>Every alternating two-form on $\mathbb{C}^{3}$ is degenerate of rank at most $2$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{C}^{3}_{\mathbb{R}}$</td>
+<td>the realification, $\mathbb{R}^{6}$</td>
+</tr>
+<tr>
+<td>$Q_j=q_j+iq'_j$</td>
+<td>complex coordinates and their real and imaginary parts</td>
+</tr>
+<tr>
+<td>$\operatorname{Re}H,\operatorname{Im}H$</td>
+<td>the real and imaginary parts of the Hermitian form</td>
+</tr>
+<tr>
+<td>$\operatorname{Re}B,\operatorname{Im}B$</td>
+<td>the real and imaginary parts of the bilinear form</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the space and the basis.</li>
+<li><a href="the-complex-structure-j-on-c3.html">The Complex Structure $J$ on $\mathbb{C}^{3}$</a>, for the operator $J$ and the real reading.</li>
+<li><a href="the-realification-and-the-effect-of-the-change-of-scalars.html">The Realification and the Effect of the Change of Scalars</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Bilinear and Quadratic Forms on $\mathbb{R}^{4}$ — Biquaternion Universe</title>
+  <meta name="description" content="A bilinear form on is a matrix ( -dimensional), split as into the symmetric forms and the alternating forms. The nondegenerate symmetric forms have the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-bilinear-and-quadratic-forms-on-math0"><strong>The Bilinear and Quadratic Forms on $\mathbb{R}^{4}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A bilinear form on $\mathbb{R}^{4}$ is a $4\times4$ matrix ($16$-dimensional), split as $10+6$ into the symmetric forms and the alternating forms. The nondegenerate symmetric forms have the five inertias $(4,0)$, $(3,1)$, $(2,2)$, $(1,3)$, $(0,4)$; the alternating forms are the $2$-forms, on which a metric and a volume form define the Hodge star. This article treats the classification at $n=4$, the quadratic forms, the isotropic cones and the alternating forms. The space is <em>The n-Dimensional Real Vector Space</em> at $n=4$; the general theory is <em>Bilinear Forms</em> and <em>Quadratic Forms and Polarisation</em>; the alternating forms are <em>The Alternating Forms, the Hodge Star and the Self-Dual Split on $\mathbb{R}^{4}$</em> and <em>The Exterior Square of $\mathbb{R}^{4}$, the Plücker Form and the Klein Quadric</em>.</p>
+<h2 id="bilinear-forms">Bilinear Forms</h2>
+<p><strong>Definition and dimensions.</strong> A bilinear form $b$ on $\mathbb{R}^{4}$ is a $4\times4$ matrix $B=(b(e_{i},e_{j}))$ with $b(x,y)=x^{T}By$; $\dim\operatorname{Bil}(\mathbb{R}^{4})=16$, with the congruence $B\mapsto P^{T}BP$, and
+$$
+\operatorname{Bil}(\mathbb{R}^{4})=\operatorname{Sym}^{2}(\mathbb{R}^{4})^{*}\oplus\Lambda^{2}(\mathbb{R}^{4})^{*},\qquad 16=10+6.
+$$</p>
+<p><strong>The symmetric forms: inertia.</strong> The nondegenerate symmetric forms on $\mathbb{R}^{4}$ are classified by the inertia $(p,q)$, $p+q=4$:
+$$
+(4,0),\quad (3,1),\quad (2,2),\quad (1,3),\quad (0,4),
+$$
+with the normal forms $\sum_{i=1}^{p}x_{i}^{2}-\sum_{i=p+1}^{4}x_{i}^{2}$; the degenerate cases have rank $3$, $2$, $1$, $0$. The sign of $\det B$ is $(-1)^{q}$: positive for $q$ even ($(4,0)$, $(2,2)$, $(0,4)$), negative for $q$ odd ($(3,1)$, $(1,3)$). The <strong>Lorentzian</strong> case $(3,1)$ and the <strong>hyperbolic</strong> case $(2,2)$ are the two indefinite types of geometry; see <em>The Euclidean Metric on $\mathbb{R}^{4}$</em>, <em>The Lorentzian Metric on $\mathbb{R}^{3,1}$</em> and <em>The Self-Dual and Anti-Self-Dual Geometry of $\mathbb{R}^{4}$</em>.</p>
+<p><strong>The isometry groups.</strong> The positive definite form gives $\mathrm{O}(4)$ (dimension $6$) and $\mathrm{SO}(4)$; the form $(3,1)$ gives $\mathrm{O}(3,1)$ and $\mathrm{SO}(3,1)$; the form $(2,2)$ gives $\mathrm{O}(2,2)$ (<em>Matrix Groups and Classical Groups</em>).</p>
+<p><strong>The alternating forms: the $2$-forms.</strong> $\Lambda^{2}(\mathbb{R}^{4})^{*}$ is $6$-dimensional; a nonzero $2$-form has rank $2$ or $4$. The wedge square $\omega\wedge\omega\in\Lambda^{4}(\mathbb{R}^{4})^{*}$ is a multiple of the volume form, $\omega\wedge\omega=(\operatorname{Pf}\omega)\,\mathrm{vol}$; the form has rank $4$ exactly when the Pfaffian is nonzero, and rank $2$ when it is zero. The Hodge star, the Pfaffian and the self-dual split are in <em>The Alternating Forms, the Hodge Star and the Self-Dual Split on $\mathbb{R}^{4}$</em>.</p>
+<h2 id="quadratic-forms-and-the-isotropic-cone">Quadratic Forms and the Isotropic Cone</h2>
+<p><strong>The quadratic form.</strong> $q(x)=b(x,x)$ for the symmetric part; $\{q=0\}$ is the isotropic cone:
+- $(4,0)$, $(0,4)$: the cone is $\{0\}$;
+- $(3,1)$: $q=-x_{1}^{2}+x_{2}^{2}+x_{3}^{2}+x_{4}^{2}$; the null cone is the cone over $S^{2}$ (<em>The Lorentzian Metric on $\mathbb{R}^{3,1}$</em>);
+- $(2,2)$: $q=x_{1}^{2}+x_{2}^{2}-x_{3}^{2}-x_{4}^{2}$; the null cone is the cone over $S^{1}\times S^{1}$;
+- the degenerate hyperbolic cases of rank $2$, $1$.</p>
+<p><strong>The projective quadric.</strong> In $\mathbb{RP}^{3}$ the isotropic cone gives a quadric surface: empty (definite), an ellipsoid-like quadric (Lorentzian case), or a doubly ruled quadric (hyperbolic case); the quadrics are in <em>Quadratic Forms and Polarisation</em>.</p>
+<p><strong>Summary.</strong> On $\mathbb{R}^{4}$ the bilinear forms split $16=10+6$ into symmetric forms ($10$) and alternating forms ($6$); the symmetric forms are classified by inertia $(4,0)$, $(3,1)$, $(2,2)$, $(1,3)$, $(0,4)$ with the degenerate cases; the quadratic forms have the isotropic cone $\{0\}$ (definite), the null cone over $S^{2}$ ($(3,1)$), the cone over $S^{1}\times S^{1}$ ($(2,2)$), and the degenerate cones.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

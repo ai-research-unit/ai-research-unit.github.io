@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Peirce Carrier as an Algebra — Biquaternion Universe</title>
+  <meta name="description" content="Let be a unital associative algebra over, let be an idempotent, and put. The Peirce carrier is the corner This article proves that is a nonunital…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-peirce-carrier-as-an-algebra"><strong>The Peirce Carrier as an Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Let $A$ be a unital associative algebra over $\mathbb{C}$, let $\Pi_{\mathrm{id}}\in A$ be an idempotent, and put $\Pi'_{\mathrm{id}}=1_A-\Pi_{\mathrm{id}}$. The <strong>Peirce carrier</strong> is the corner
+$$
+C(\Pi_{\mathrm{id}})=A\Pi_{\mathrm{id}}.
+$$
+This article proves that $C(\Pi_{\mathrm{id}})$ is a nonunital associative algebra with right identity $\Pi_{\mathrm{id}}$ and decomposes into its diagonal corner and its companion corner, and it identifies the duo-complex algebra $\mathcal{D}$ with the carrier of a primitive idempotent of $M_2(\mathbb{C})\cong\mathbb{B}$.</p>
+<h2 id="the-carrier-and-its-decomposition">The Carrier and Its Decomposition</h2>
+<p><strong>The carrier is closed under multiplication and has a right identity; the two summands are the diagonal corner and the companion corner.</strong></p>
+<p><strong>Proposition (closure).</strong> The subspace $A\Pi_{\mathrm{id}}$ is closed under multiplication and has right identity $\Pi_{\mathrm{id}}$:
+$$
+(a\Pi_{\mathrm{id}})(b\Pi_{\mathrm{id}})=a(\Pi_{\mathrm{id}}b)\Pi_{\mathrm{id}}\in A\Pi_{\mathrm{id}},
+\qquad
+(a\Pi_{\mathrm{id}})\Pi_{\mathrm{id}}=a\Pi_{\mathrm{id}}.
+$$</p>
+<p><em>Proof.</em> Both identities are associativity and $\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}}$. ∎</p>
+<p><strong>Theorem (the Peirce decomposition).</strong> Every element of $C(\Pi_{\mathrm{id}})$ is written uniquely as
+$$
+x=\Pi_{\mathrm{id}}a\Pi_{\mathrm{id}}+\Pi'_{\mathrm{id}}a\Pi_{\mathrm{id}},
+\qquad a\in A,
+$$
+and therefore
+$$
+C(\Pi_{\mathrm{id}})=A\Pi_{\mathrm{id}}
+=\Pi_{\mathrm{id}}A\Pi_{\mathrm{id}}\oplus\Pi'_{\mathrm{id}}A\Pi_{\mathrm{id}}.
+$$</p>
+<p><em>Proof.</em> Write $a=\Pi_{\mathrm{id}}a+\Pi'_{\mathrm{id}}a$, using $\Pi_{\mathrm{id}}+\Pi'_{\mathrm{id}}=1_A$; multiply on the right by $\Pi_{\mathrm{id}}$ to obtain $a\Pi_{\mathrm{id}}=\Pi_{\mathrm{id}}a\Pi_{\mathrm{id}}+\Pi'_{\mathrm{id}}a\Pi_{\mathrm{id}}$. The two summands lie in the images of the left multiplications by $\Pi_{\mathrm{id}}\Pi_{\mathrm{id}}=\Pi_{\mathrm{id}}$ and $\Pi'_{\mathrm{id}}\Pi_{\mathrm{id}}=0$, respectively; both are in $A\Pi_{\mathrm{id}}$ and the decomposition is an eigen-decomposition under left multiplication by $\Pi_{\mathrm{id}}$, with eigenvalues $1$ and $0$. Hence it is direct. ∎</p>
+<p><strong>The two corners.</strong> The first summand $\Pi_{\mathrm{id}}A\Pi_{\mathrm{id}}$ is a unital subalgebra with unit $\Pi_{\mathrm{id}}$, the <strong>diagonal corner</strong>. The second summand $\Pi'_{\mathrm{id}}A\Pi_{\mathrm{id}}$ is the <strong>companion corner</strong>. Its elements are killed on the left by $\Pi_{\mathrm{id}}$, fixed on the right by $\Pi_{\mathrm{id}}$, and its square is zero:
+$$
+\Pi_{\mathrm{id}}\bigl(\Pi'_{\mathrm{id}}A\Pi_{\mathrm{id}}\bigr)=0,\qquad
+\bigl(\Pi'_{\mathrm{id}}A\Pi_{\mathrm{id}}\bigr)\Pi_{\mathrm{id}}=\Pi'_{\mathrm{id}}A\Pi_{\mathrm{id}},\qquad
+\bigl(\Pi'_{\mathrm{id}}A\Pi_{\mathrm{id}}\bigr)^{2}=0.
+$$</p>
+<p><em>Proof.</em> The three identities follow from $\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}}$, $\Pi_{\mathrm{id}}\Pi'_{\mathrm{id}}=\Pi'_{\mathrm{id}}\Pi_{\mathrm{id}}=0$ and $\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}}$. ∎</p>
+<h2 id="the-right-identity-and-the-nonunital-structure">The Right Identity and the Nonunital Structure</h2>
+<p><strong>The carrier has right identity $\Pi_{\mathrm{id}}$ and no left identity when the companion corner is nonzero.</strong></p>
+<p><strong>Proposition.</strong> The element $\Pi_{\mathrm{id}}$ is a right identity of $C(\Pi_{\mathrm{id}})$. An element $\Pi_{\mathrm{id}}+\Pi'_{\mathrm{id}}a\Pi_{\mathrm{id}}$ with $\Pi'_{\mathrm{id}}a\Pi_{\mathrm{id}}\neq0$ is never a left identity.</p>
+<p><em>Proof.</em> The right identity is the first identity of the preceding proposition. If $x\in C(\Pi_{\mathrm{id}})$ were a left identity, then $x\Pi_{\mathrm{id}}=\Pi_{\mathrm{id}}$; writing $x=\Pi_{\mathrm{id}}a\Pi_{\mathrm{id}}+\Pi'_{\mathrm{id}}a\Pi_{\mathrm{id}}$ gives $x\Pi_{\mathrm{id}}=x$, so $x=\Pi_{\mathrm{id}}$ would follow. But $\Pi_{\mathrm{id}}(\Pi'_{\mathrm{id}}A\Pi_{\mathrm{id}})=0$, so $\Pi_{\mathrm{id}}$ is not a left identity when the companion corner is nonzero. ∎</p>
+<p><strong>Remark.</strong> The right identity of the carrier is the idempotent itself. Adding a companion element to $\Pi_{\mathrm{id}}$ preserves the right identity: $(\Pi_{\mathrm{id}}+n)\Pi_{\mathrm{id}}=\Pi_{\mathrm{id}}+n$ for $n\in\Pi'_{\mathrm{id}}A\Pi_{\mathrm{id}}$. The right identities are not unique when the companion corner is nonzero.</p>
+<h2 id="the-duo-complex-algebra-as-a-carrier">The Duo-Complex Algebra as a Carrier</h2>
+<p><strong>The duo-complex algebra is the carrier of a primitive idempotent of $M_2(\mathbb{C})$.</strong></p>
+<p>Take $A=M_2(\mathbb{C})$ and
+$$
+\Pi_{\mathrm{id}}=E_{11}=\begin{pmatrix}1&amp;0\\0&amp;0\end{pmatrix},
+\qquad
+\Pi'_{\mathrm{id}}=E_{22}=\begin{pmatrix}0&amp;0\\0&amp;1\end{pmatrix}.
+$$
+The carrier $C(\Pi_{\mathrm{id}})=M_2(\mathbb{C})E_{11}$ consists of the matrices whose second column is zero, equivalently the matrices with only the first column possibly nonzero. Its basis is
+$$
+\Pi_{\mathrm{id}}=\begin{pmatrix}1&amp;0\\0&amp;0\end{pmatrix},
+\qquad
+\Pi_{\mathrm{nil}}=\begin{pmatrix}0&amp;0\\1&amp;0\end{pmatrix}=E_{21}.
+$$
+The four relations of $\mathcal{D}$ follow by multiplying the two matrices:
+$$
+\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}},\qquad
+\Pi_{\mathrm{id}}\Pi_{\mathrm{nil}}=0,\qquad
+\Pi_{\mathrm{nil}}\Pi_{\mathrm{id}}=\Pi_{\mathrm{nil}},\qquad
+\Pi_{\mathrm{nil}}^{2}=0.
+$$
+The diagonal corner $\Pi_{\mathrm{id}}A\Pi_{\mathrm{id}}$ is the one-dimensional line $\mathbb{C}\Pi_{\mathrm{id}}$; the companion corner $\Pi'_{\mathrm{id}}A\Pi_{\mathrm{id}}$ is the one-dimensional line $\mathbb{C}\Pi_{\mathrm{nil}}$. Hence
+$$
+C(\Pi_{\mathrm{id}})=\mathbb{C}\Pi_{\mathrm{id}}\oplus\mathbb{C}\Pi_{\mathrm{nil}}=\mathcal{D}.
+$$</p>
+<p><strong>The biquaternion realization.</strong> The algebra $\mathbb{B}=M_2(\mathbb{C})$ is the biquaternion algebra. With the axis idempotent $\tilde\Pi_{\mathrm{id},+}$ and the companion nilpotent $\vec\Pi_{\mathrm{nil},-}\in\tilde\Pi'_{\mathrm{id},-}\mathbb{B}\tilde\Pi_{\mathrm{id},+}$, the carrier $C(\tilde\Pi_{\mathrm{id},+})$ satisfies the same four relations:
+$$
+\tilde\Pi_{\mathrm{id},+}^{2}=\tilde\Pi_{\mathrm{id},+},\qquad
+\tilde\Pi_{\mathrm{id},+}\vec\Pi_{\mathrm{nil},-}=0,\qquad
+\vec\Pi_{\mathrm{nil},-}\tilde\Pi_{\mathrm{id},+}=\vec\Pi_{\mathrm{nil},-},\qquad
+\vec\Pi_{\mathrm{nil},-}^{2}=0.
+$$
+The opposite chirality $\tilde\Pi_{\mathrm{id},-},\vec\Pi_{\mathrm{nil},+}$ gives the same abstract algebra.</p>
+<p><strong>The spinor reading.</strong> The space $C(\tilde\Pi_{\mathrm{id},+})$ is a minimal left ideal of $\mathbb{B}$ when the idempotent is primitive, and it is simultaneously a nonunital associative algebra. The Peirce coordinates $(Q_{\mathrm{id}},Q_{\mathrm{nil}})$ are the coordinates on this carrier; the matrix model is <em>The Unitisation and the Matrix Model of the Duo-Complex Algebra</em>.</p>
+<h2 id="summary">Summary</h2>
+<p>For a unital associative algebra $A$ and an idempotent $\Pi_{\mathrm{id}}$, the Peirce carrier $C(\Pi_{\mathrm{id}})=A\Pi_{\mathrm{id}}$ is an associative algebra with right identity $\Pi_{\mathrm{id}}$ and the decomposition
+$$
+C(\Pi_{\mathrm{id}})=\Pi_{\mathrm{id}}A\Pi_{\mathrm{id}}\oplus\Pi'_{\mathrm{id}}A\Pi_{\mathrm{id}},
+$$
+where the diagonal corner is unital and the companion corner squares to zero and is killed on the left by $\Pi_{\mathrm{id}}$. For $A=M_2(\mathbb{C})$ and $\Pi_{\mathrm{id}}=E_{11}$, the carrier is the two-dimensional algebra of matrices with only the first column nonzero, with basis $\Pi_{\mathrm{id}}=E_{11}$ and $\Pi_{\mathrm{nil}}=E_{21}$, and it is exactly the duo-complex algebra.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Pi_{\mathrm{id}},\Pi'_{\mathrm{id}}$</td>
+<td>complementary idempotents, $\Pi'_{\mathrm{id}}=1_A-\Pi_{\mathrm{id}}$</td>
+</tr>
+<tr>
+<td>$C(\Pi_{\mathrm{id}})=A\Pi_{\mathrm{id}}$</td>
+<td>the Peirce carrier</td>
+</tr>
+<tr>
+<td>$\Pi_{\mathrm{id}}A\Pi_{\mathrm{id}}$</td>
+<td>the diagonal corner, unital with unit $\Pi_{\mathrm{id}}$</td>
+</tr>
+<tr>
+<td>$\Pi'_{\mathrm{id}}A\Pi_{\mathrm{id}}$</td>
+<td>the companion corner, square zero</td>
+</tr>
+<tr>
+<td>$\Pi_{\mathrm{nil}}=E_{21}$</td>
+<td>the companion nilpotent in the matrix realization</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-}$</td>
+<td>the biquaternion idempotent and companion nilpotent</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="duo-complex-numbers.html">Duo-Complex Numbers</a>, the entry article.</li>
+<li><a href="the-unitisation-and-the-matrix-model-of-the-duo-complex-algebra.html">The Unitisation and the Matrix Model of the Duo-Complex Algebra</a>, for the matrix model and the unitisation.</li>
+<li><a href="the-ideals-and-the-nilradical-of-the-duo-complex-algebra.html">The Ideals and the Nilradical of the Duo-Complex Algebra</a>, for the ideal lattice of the carrier.</li>
+<li><a href="the-plain-bilinear-product.html">The Biquaternion Algebra</a>, for the algebra $\mathbb{B}\cong M_2(\mathbb{C})$ whose carrier this is.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

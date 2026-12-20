@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dual of $\mathbb{C}^{3}$ and the Sesquilinear Pairing — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the dual of the complex three-dimensional space, the natural pairing between the space and its dual, the conjugate dual, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dual-of-math0-and-the-sesquilinear-pairing"><strong>The Dual of $\mathbb{C}^{3}$ and the Sesquilinear Pairing</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the dual of the complex three-dimensional space, the natural pairing between the space and its dual, the conjugate dual, the identification of the space with its dual through the Hermitian form, and the transpose and adjoint of an operator.</p>
+<p>The space and the basis are <em>The Complex Three-Dimensional Space</em>; the operator $J$ is <em>The Complex Structure $J$ on $\mathbb{C}^{3}$</em>; the general sesquilinear forms are <em>The Sesquilinear Forms on $\mathbb{C}^{3}$</em>; the operators are <em>The Endomorphisms of $\mathbb{C}^{3}$</em>. The general theory of the dual and the conjugate dual is <em>The Dual Space</em>, <em>The Conjugate Dual</em> and <em>Semilinear Maps</em>.</p>
+<h2 id="the-dual-space">The Dual Space</h2>
+<p><strong>The dual of $\mathbb{C}^{3}$ is the space of complex-linear forms on it; it has complex dimension $3$ and real dimension $6$.</strong></p>
+<p><strong>Definition.</strong> The <strong>dual space</strong> is
+$$
+V^{*}=\operatorname{Hom}_{\mathbb{C}}(V,\mathbb{C}),\qquad V=\mathbb{C}^{3}.
+$$
+The <strong>dual basis</strong> $\ell^{1},\ell^{2},\ell^{3}$ is defined by
+$$
+\ell^{j}(Q)=Q_j,\qquad \ell^{j}(e_k)=\delta^{j}_{k}.
+$$
+Every element of $V^{*}$ is $\sum_j \ell_j\ell^{j}$ with $\ell_j\in\mathbb{C}$.</p>
+<p><strong>Proposition (dimension and basis).</strong> $\dim_{\mathbb{C}}V^{*}=3$ and $\dim_{\mathbb{R}}V^{*}=6$; the dual basis is a complex basis and $\ell^{j},i\ell^{j}$ is a real basis.</p>
+<p><em>Proof.</em> A linear form is determined by its values on a basis, with arbitrary complex values, so the dual basis is a basis of $V^{*}$; the real dimension doubles as for $V$.</p>
+<p><strong>Definition.</strong> The <strong>natural pairing</strong> is
+$$
+\langle\cdot,\cdot\rangle:V^{*}\times V\longrightarrow\mathbb{C},\qquad \langle\ell,Q\rangle=\ell(Q).
+$$
+It is bilinear over $\mathbb{C}$ and nondegenerate in each slot: a form vanishing on all vectors is zero, and a vector annihilated by all forms is zero.</p>
+<p><strong>Proposition (the annihilator).</strong> For a subspace $W\subset V$, the annihilator $W^{\circ}=\{\ell:\ell(W)=0\}$ has dimension $3-\dim W$, and $(W^{\circ})^{\circ}=W$ under $V^{**}=V$.</p>
+<p><em>Proof.</em> This is the dimension formula of <em>The Subspaces of $\mathbb{C}^{3}$</em>.</p>
+<h2 id="the-conjugate-dual-and-the-sesquilinear-pairing">The Conjugate Dual and the Sesquilinear Pairing</h2>
+<p><strong>A sesquilinear pairing pairs the space with its conjugate dual, or equivalently with the dual through a conjugate-linear identification.</strong></p>
+<p><strong>Definition.</strong> The <strong>conjugate vector space</strong> $\overline{V}$ is the same abelian group with the scalar multiplication $\lambda\cdot_{\overline{\mathbb{C}}}Q=\bar\lambda Q$. The <strong>conjugate dual</strong> is
+$$
+\overline{V}^{*}=\operatorname{Hom}_{\mathbb{C}}(\overline{V},\mathbb{C})=\{\text{conjugate-linear forms }V\to\mathbb{C}\}.
+$$</p>
+<p><strong>Proposition (the identification with the dual).</strong> The map $\overline{V}\to V$, $Q\mapsto\bar Q$, is conjugate-linear and identifies $\overline{V}$ with $V$; consequently a conjugate-linear form $\eta$ on $V$ is $\eta=\ell\circ\bar{\cdot}$ for a unique $\ell\in V^{*}$. In basis terms,
+$$
+\eta(Q)=\sum_j \ell_j\overline{Q_j}.
+$$</p>
+<p><em>Proof.</em> The conjugation $\overline{Q}$ conjugates the coordinates and is additive and conjugate-linear. Composing a complex-linear form with the conjugation gives a conjugate-linear form, and every conjugate-linear form arises so.</p>
+<p><strong>Definition.</strong> A <strong>sesquilinear form</strong> on $V$ is a map $S:V\times V\to\mathbb{C}$ linear in the first slot and conjugate-linear in the second:
+$$
+S(\lambda Q_1+\mu Q_2,R)=\lambda S(Q_1,R)+\mu S(Q_2,R),\qquad S(Q,\lambda R_1+\mu R_2)=\bar\lambda S(Q,R_1)+\bar\mu S(Q,R_2).
+$$
+Its <strong>Gram matrix</strong> is $G_{jk}=S(e_j,e_k)$, and
+$$
+S(Q,R)=\sum_{j,k}Q_j G_{jk}\overline{R_k}=Q^{\mathsf T}G\bar R.
+$$</p>
+<p><strong>Remark (sesquilinear against bilinear).</strong> A form that is linear in the second slot and sesquilinear in the first is zero: indeed $S(Q,iR)=-iS(Q,R)$ by sesquilinearity and $S(Q,iR)=iS(Q,R)$ by linearity, hence $S(Q,R)=0$. The sesquilinear pairing and the bilinear pairing are different structures on the same space.</p>
+<h2 id="the-hermitian-identification-and-the-adjoint">The Hermitian Identification and the Adjoint</h2>
+<p><strong>The standard Hermitian form identifies the space with its dual and with its conjugate dual; the adjoint is the transpose with respect to that identification.</strong></p>
+<p><strong>Definition.</strong> The <strong>Hermitian identification</strong> is
+$$
+\flat:V\longrightarrow V^{*},\qquad Q\longmapsto H(\cdot,Q),
+$$
+where $H(R,Q)=\sum_j R_j\overline{Q_j}$. In coordinates, $\flat(Q)=\sum_j\overline{Q_j}\,e^{j}$.</p>
+<p><strong>Proposition (the identification is conjugate-linear and bijective).</strong> The map $\flat$ is conjugate-linear, bijective, and satisfies $\flat(Q)(R)=H(R,Q)$; in coordinates the inverse sends $\ell=\sum\ell_j e^{j}$ to the vector with coordinates $Q_j=\overline{\ell_j}$.</p>
+<p><em>Proof.</em> For fixed $Q$ the expression $R\mapsto H(R,Q)$ is complex-linear in $R$, so $\flat(Q)\in V^{*}$. If $Q$ is multiplied by $\lambda$, then $H(R,\lambda Q)=\bar\lambda H(R,Q)$, so $\flat(\lambda Q)=\bar\lambda\flat(Q)$ and the map is conjugate-linear. Its matrix is the conjugate of the identity, hence it is bijective, and the inverse reads the coordinates as $Q_j=\overline{\ell_j}$.</p>
+<p><strong>Definition.</strong> Let $A:V\to V$ be complex-linear. The <strong>transpose</strong> $A^{\mathsf T}:V^{*}\to V^{*}$ is defined by $A^{\mathsf T}\ell=\ell\circ A$. The <strong>adjoint</strong> $A^{\dagger}:V\to V$ is defined by
+$$
+H(AQ,R)=H(Q,A^{\dagger}R)\qquad\text{for all }Q,R\in V.
+$$</p>
+<p><strong>Proposition (the matrix form).</strong> In the standard complex basis, $A$ has a matrix $M$, the transpose has matrix $M^{\mathsf T}$, and the adjoint has matrix $M^{\dagger}=\overline{M^{\mathsf T}}$.</p>
+<p><em>Proof.</em> $\ell\circ A$ has matrix $M^{\mathsf T}\ell$; for the adjoint, writing $H(Q,R)=Q^{\mathsf T}\bar R$, the identity $(MQ)^{\mathsf T}\bar R=Q^{\mathsf T}\overline{M^{\dagger}R}$ gives $M^{\mathsf T}\bar R=\overline{M^{\dagger}}\,\bar R$ for all $R$, hence $M^{\dagger}=\overline{M^{\mathsf T}}$.</p>
+<p><strong>Remark (the three identifications).</strong> The space $V$ is identified with its dual $V^{*}$ through $H(\cdot,Q)$ by a conjugate-linear map, and with its conjugate dual through $H(Q,\cdot)$ by a complex-linear map; the transpose is the dual map, and the adjoint is the composite of the transpose with the Hermitian identification. In the presence of the bilinear form $B$ instead of $H$, the identification $Q\mapsto B(Q,\cdot)$ is complex-linear and the transpose becomes the $B$-adjoint $M^{\mathsf T}$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$V^{*}$ has dimension $3$ over $\mathbb{C}$ and $6$ over $\mathbb{R}$; the dual basis is $\ell^{1},\ell^{2},\ell^{3}$.</li>
+<li>The annihilator satisfies $\dim W+\dim W^{\circ}=3$.</li>
+<li>The conjugate dual is the space of conjugate-linear forms; a sesquilinear form is linear in the first slot and conjugate-linear in the second, with Gram matrix $G$ and $S(Q,R)=Q^{\mathsf T}G\bar R$.</li>
+<li>The Hermitian form identifies $V$ with $V^{*}$; the adjoint of a matrix is $M^{\dagger}=\overline{M^{\mathsf T}}$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\ell^{j}$</td>
+<td>dual basis, $\ell^{j}(Q)=Q_j$</td>
+</tr>
+<tr>
+<td>$\langle\ell,Q\rangle=\ell(Q)$</td>
+<td>the natural pairing</td>
+</tr>
+<tr>
+<td>$\overline{V}^{*}$</td>
+<td>the conjugate dual</td>
+</tr>
+<tr>
+<td>$G_{jk}=S(e_j,e_k)$</td>
+<td>the Gram matrix of a sesquilinear form</td>
+</tr>
+<tr>
+<td>$A^{\dagger}=\overline{A^{\mathsf T}}$</td>
+<td>the adjoint</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the space and the basis.</li>
+<li><a href="the-sesquilinear-forms-on-c3.html">The Sesquilinear Forms on $\mathbb{C}^{3}$</a>, for the general theory of sesquilinear forms.</li>
+<li><a href="the-adjoint-and-the-spectral-theorem-on-c3.html">The Adjoint and the Spectral Theorem on $\mathbb{C}^{3}$</a>, for the adjoint and the spectral theorem.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

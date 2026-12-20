@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complex Two-Dimensional Space — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the complex vector space as a space: its standard basis, the generic element, its two scalar structures ( and ), the dimensions over…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complex-two-dimensional-space"><strong>The Complex Two-Dimensional Space</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the complex vector space $\mathbb C^{2}$ as a space: its standard basis, the generic element, its two scalar structures ($\mathbb C$ and $\mathbb R$), the dimensions $2$ over $\mathbb C$ and $4$ over $\mathbb R$, the coordinate conjugation, and the absence of a product of two elements. It is the carrier of the category and the source of the vocabulary used by every other C2 article. The spaces with a product are <em>Duo-Complex Numbers</em> and <em>Split-Complex Numbers</em>; the space of dimension three is <em>The Complex Three-Dimensional Space</em>; the general theory is <em>Complex Vector Spaces</em>.</p>
+<p><strong>$\mathbb C^{2}$ is a complex vector space of complex dimension $2$ and real dimension $4$; it has a standard basis of two vectors and an involution conjugate-linear over $\mathbb C$; there is no bilinear product $\mathbb C^{2}\times\mathbb C^{2}\to\mathbb C^{2}$ under consideration in this category.</strong></p>
+<h2 id="the-space-its-basis-and-coordinates">The Space, Its Basis and Coordinates</h2>
+<p><strong>The space has the standard basis $e_{1},e_{2}$ and every element has two complex or four real coordinates.</strong></p>
+<p><strong>Definition.</strong> The <strong>complex two-dimensional space</strong> is
+$$
+\mathbb C^{2}=\{(Q_{1},Q_{2}):Q_{1},Q_{2}\in\mathbb C\},
+$$
+with componentwise addition and scalar multiplication. The <strong>standard basis</strong> is $e_{1}=(1,0)$, $e_{2}=(0,1)$, and the <strong>generic element</strong> is $Q=Q_{1}e_{1}+Q_{2}e_{2}$.</p>
+<p><strong>Proposition (dimensions and real coordinates).</strong> $\dim_{\mathbb C}\mathbb C^{2}=2$ and $\dim_{\mathbb R}\mathbb C^{2}=4$; the multiplication by $i$ is the real-linear map $J(Q)=iQ$. Writing $Q_{j}=x_{j}+iy_{j}$ with $x_{j},y_{j}\in\mathbb R$ gives the real coordinates $(x_{1},y_{1},x_{2},y_{2})$, and $\mathbb C^{2}\cong\mathbb R^{4}$ as a real vector space.</p>
+<p><em>Proof.</em> The basis $e_{1},e_{2}$ has two elements over $\mathbb C$; as a real space the basis $e_{1},ie_{1},e_{2},ie_{2}$ has four elements. The coordinates $x_{j},y_{j}$ are the coefficients in this real basis.</p>
+<p><strong>Definition (coordinate conjugation).</strong> The map $\tau(Q)=(\bar Q_{1},\bar Q_{2})$ is conjugate-linear over $\mathbb C$ and involutive: $\tau^{2}=I$, $\tau(Q+Q')=\tau Q+\tau Q'$, and $\tau(\lambda Q)=\bar\lambda\,\tau Q$. The <strong>real form</strong> is $\mathbb R^{2}=\operatorname{Fix}\tau$.</p>
+<h2 id="the-two-scalar-structures-and-absence-of-a-product">The Two Scalar Structures and Absence of a Product</h2>
+<p><strong>The scalar field acts on the left by complex multiplication; over $\mathbb R$ the same space is $\mathbb R^{4}$.</strong></p>
+<p><strong>Proposition.</strong> The scalar structures are the field $\mathbb C$ acting by $\lambda\cdot Q=(\lambda Q_{1},\lambda Q_{2})$, which is the given complex vector space structure, and the field $\mathbb R$ acting by restriction, which gives the real vector space $\mathbb R^{4}$. The multiplication by $i$ is a real-linear operator with $J^{2}=-I$; the complex scalar multiplication is recovered from $J$ and the real scalar multiplication.</p>
+<p><em>Proof.</em> Associativity and distributivity are componentwise; $J^{2}(Q)=i^{2}Q=-Q$; the identity $\lambda Q=\operatorname{Re}(\lambda)Q+\operatorname{Im}(\lambda)JQ$ recovers complex scalars from real ones and $J$.</p>
+<p><strong>Remark (no product).</strong> No bilinear multiplication $\mathbb C^{2}\times\mathbb C^{2}\to\mathbb C^{2}$ is part of the structure of this category. The products of two elements of a four-real-dimensional vector space are treated in <em>Duo-Complex Numbers</em> (the Peirce-carrier algebra on this carrier), <em>Split-Quaternions</em>, and <em>Quaternions</em>; the product-free space is the source of the vocabulary those algebras use.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\mathbb C^{2}$ has complex dimension $2$ and real dimension $4$, with standard basis $e_{1},e_{2}$ and real coordinates $(x_{1},y_{1},x_{2},y_{2})$.</li>
+<li>The coordinate conjugation $\tau$ is conjugate-linear and involutive, with real form $\mathbb R^{2}$.</li>
+<li>Multiplication by $i$ is the real operator $J$ with $J^{2}=-I$, and it recovers the complex scalar structure from the real one; there is no product on the space in this category.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-structure-j-on-c2.html">The Complex Structure $J$ on $\mathbb{C}^{2}$</a>, for the operator and the real reading.</li>
+<li><a href="the-subspaces-of-c2.html">The Subspaces of $\mathbb{C}^{2}$</a>, for the linear subspaces.</li>
+<li><a href="the-realification-of-c2.html">The Realification of $\mathbb{C}^{2}$</a>, for the real picture.</li>
+<li><em>Complex Vector Spaces</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

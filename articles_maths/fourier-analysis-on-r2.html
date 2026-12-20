@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fourier Analysis on $\mathbb{R}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="On the Fourier transform pairs the coordinates with the frequencies through the scalar product. Because, the transform is the tensor product of two…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="fourier-analysis-on-math0"><strong>Fourier Analysis on $\mathbb{R}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>On $\mathbb{R}^{2}$ the Fourier transform pairs the coordinates $x=(x_{1},x_{2})$ with the frequencies $\xi=(\xi_{1},\xi_{2})$ through the scalar product $x\cdot\xi=x_{1}\xi_{1}+x_{2}\xi_{2}$. Because $\mathbb{R}^{2}=\mathbb{R}\times\mathbb{R}$, the transform is the tensor product of two one-dimensional transforms, and rotations act on it in a simple way. This article treats the transform on $L^{1}$, the Schwartz class, Plancherel's theorem and the radial case. The space is <em>The Real Vector Space $\mathbb{R}^{2}$</em>; the general theory is <em>Fourier Analysis on Euclidean Spaces</em>.</p>
+<h2 id="the-fourier-transform-on-math8">The Fourier Transform on $L^{1}$</h2>
+<p><strong>Definition.</strong> For $f\in L^{1}(\mathbb{R}^{2})$,
+$$
+\widehat{f}(\xi)=\int_{\mathbb{R}^{2}}f(x)\,e^{-2\pi i\,x\cdot\xi}\,dx,\qquad \xi\in\mathbb{R}^{2}.
+$$</p>
+<p><strong>Properties.</strong> $\widehat{f}$ is bounded with $\lVert\widehat{f}\rVert_{\infty}\le\lVert f\rVert_{1}$, continuous, and tends to $0$ at infinity (Riemann–Lebesgue). If $f,g\in L^{1}$ and $h=f*g$ is the convolution, then $\widehat{h}=\widehat{f}\,\widehat{g}$; if $f(x)$ is replaced by $f(-x)$ then $\widehat{f}(\xi)$ is replaced by $\widehat{f}(-\xi)$.</p>
+<p><strong>Linear changes.</strong> For $A\in\mathrm{GL}_{2}(\mathbb{R})$, $\widehat{f\circ A}(\xi)=\lvert\det A\rvert^{-1}\widehat{f}(A^{-\mathsf T}\xi)$; for the dilation $\delta_{a}f(x)=f(ax)$, $\widehat{\delta_{a}f}(\xi)=a^{-2}\widehat{f}(\xi/a)$. In particular the <strong>rotations</strong> $R\in\mathrm{O}(2)$ commute with the transform: $\widehat{f\circ R}=\widehat{f}\circ R$.</p>
+<p><strong>Inversion.</strong> If $f,\widehat{f}\in L^{1}$, then $f(x)=\int\widehat{f}(\xi)e^{2\pi i x\cdot\xi}d\xi$ almost everywhere. The <strong>product formula</strong> $\int f\widehat{g}=\int\widehat{f}g$ holds for $f,g\in L^{1}$.</p>
+<h2 id="the-schwartz-class-and-the-gaussian">The Schwartz Class and the Gaussian</h2>
+<p><strong>The Schwartz class.</strong> $\mathcal{S}(\mathbb{R}^{2})$ is the space of smooth functions all of whose derivatives decay faster than any power of $\lVert x\rVert$. It is stable under $\partial_{x_{i}}$, multiplication by $x_{i}$ and the Fourier transform; $\widehat{\partial_{i}f}(\xi)=2\pi i\xi_{i}\widehat{f}(\xi)$ and $\widehat{x_{i}f}=-(2\pi i)^{-1}\partial_{\xi_{i}}\widehat{f}$.</p>
+<p><strong>The Gaussian.</strong> $g(x)=e^{-\pi\lVert x\rVert^{2}}$ satisfies $\widehat{g}=g$; more generally $\widehat{e^{-\pi a\lVert x\rVert^{2}}}=a^{-1}e^{-\pi\lVert\xi\rVert^{2}/a}$ for $a&gt;0$. The Hermite functions products $h_{m}(x_{1})h_{n}(x_{2})$ (with $h_{m}$ the one-dimensional Hermite functions) form an eigenbasis of the transform on $\mathcal{S}(\mathbb{R}^{2})$, with eigenvalue $(-i)^{m+n}$; the <strong>Hermite expansion</strong> is the spectral decomposition.</p>
+<p><strong>The tensor product.</strong> If $f(x_{1},x_{2})=g(x_{1})h(x_{2})$, then $\widehat{f}(\xi_{1},\xi_{2})=\widehat{g}(\xi_{1})\widehat{h}(\xi_{2})$; since these products are total in $\mathcal{S}(\mathbb{R}^{2})$, the transform on the plane is the tensor square of the one-dimensional transform.</p>
+<h2 id="plancherel-and-the-radial-case">Plancherel and the Radial Case</h2>
+<p><strong>Plancherel.</strong> The transform extends from $\mathcal{S}(\mathbb{R}^{2})$ to a unitary operator on $L^{2}(\mathbb{R}^{2})$:
+$$
+\lVert\widehat{f}\rVert_{2}=\lVert f\rVert_{2},\qquad \int_{\mathbb{R}^{2}}f\,\overline{g}=\int_{\mathbb{R}^{2}}\widehat{f}\,\overline{\widehat{g}},
+$$
+and the inversion formula $f(x)=\int\widehat{f}(\xi)e^{2\pi i x\cdot\xi}d\xi$ holds in $L^{2}$, with $\widehat{\widehat{f}}(x)=f(-x)$. The operator has order $4$ up to the reflection: $\mathcal{F}^{4}=I$.</p>
+<p><strong>The radial functions.</strong> If $f(x)=f_{0}(\lVert x\rVert)$ is radial, then $\widehat{f}$ is radial and
+$$
+\widehat{f}(\xi)=2\pi\int_{0}^{\infty}f_{0}(r)\,J_{0}(2\pi r\lVert\xi\rVert)\,r\,dr,
+$$
+with $J_{0}$ the Bessel function of order $0$; this is the <strong>Hankel transform</strong> of order $0$. Radially, the Fourier transform reduces to a one-variable transform of Bessel type; the Gaussian corresponds to the self-reciprocal radial function.</p>
+<p><strong>The uncertainty and the Laplacian.</strong> The uncertainty principle holds in the form $\lVert x f\rVert_{2}^{2}\,\lVert\xi\widehat{f}\rVert_{2}^{2}\ge(4\pi)^{-2}\lVert f\rVert_{2}^{4}$ per coordinate. Under the transform the Laplacian $\Delta=\partial_{1}^{2}+\partial_{2}^{2}$ becomes multiplication by $-4\pi^{2}\lVert\xi\rVert^{2}$, and the heat equation $\partial_{t}u=\Delta u$ is solved by convolution with the Gaussian kernel $(4\pi t)^{-1}e^{-\lVert x\rVert^{2}/4t}$.</p>
+<p><strong>Summary.</strong> On $\mathbb{R}^{2}$ the Fourier transform is the tensor square of the one-dimensional transform; it maps $L^{1}$ to continuous bounded functions, preserves the Schwartz class and is unitary on $L^{2}$; rotations commute with it and on radial functions it is the Hankel transform with Bessel kernel $J_{0}$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

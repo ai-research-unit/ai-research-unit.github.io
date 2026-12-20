@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Compactifications of $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the two standard compactifications of the complex three-dimensional space: the one-point compactification and the projective…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-compactifications-of-math0"><strong>The Compactifications of $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the two standard compactifications of the complex three-dimensional space: the one-point compactification $\mathbb{C}^{3}\cup\{\infty\}\cong S^{6}$ and the projective compactification $\mathbb{CP}^{3}=\mathbb{C}^{3}\cup\mathbb{CP}^{2}$. It records the cell decompositions, the homology and the Euler characteristics, the line at infinity, and the reason the two compactifications are not homeomorphic.</p>
+<p>The space is <em>The Complex Three-Dimensional Space</em>; the projective space is <em>The Complex Projective Space $\mathbb{CP}^{2}$</em> and <em>The Complex Projective Space $\mathbb{CP}^{3}$</em>; the topology is <em>The Topology of $\mathbb{C}^{3}$</em>. The general theory is <em>Compactification</em> and <em>Cell Decomposition</em>.</p>
+<p><strong>The comparison is the main point.</strong> The one-point compactification adds a single point and is the sphere $S^{6}$, with reduced homology $\tilde H_{k}=0$ for $k&lt;6$ and $\tilde H_{6}=\mathbb{Z}$, Euler characteristic $2$. The projective compactification adds the hyperplane at infinity $\mathbb{CP}^{2}$ and is $\mathbb{CP}^{3}$, whose cells have real dimensions $0,2,4,6$, with integral homology $\mathbb{Z}$ in degrees $0,2,4,6$ and Euler characteristic $4$. Since $H_{2}(S^{6})=0$ while $H_{2}(\mathbb{CP}^{3})=\mathbb{Z}$, the two compactifications are not homeomorphic.</p>
+<h2 id="the-one-point-compactification">The One-Point Compactification</h2>
+<p><strong>The one-point compactification of $\mathbb{C}^{3}$ adds a single point at infinity and is homeomorphic to $S^{6}$.</strong></p>
+<p><strong>Definition.</strong> The <strong>one-point compactification</strong> (Alexandroff compactification) of a locally compact Hausdorff space $X$ is $X^{+}=X\cup\{\infty\}$, with the open sets the open sets of $X$ together with the complements of compact subsets of $X$.</p>
+<p><strong>Theorem (the sphere).</strong> Since $\mathbb{C}^{3}\cong\mathbb{R}^{6}$ is locally compact Hausdorff and noncompact, its one-point compactification is compact Hausdorff and homeomorphic to the six-sphere:
+$$
+\mathbb{C}^{3}\cup\{\infty\}\cong S^{6}.
+$$
+Its reduced homology is $\tilde H_{k}(S^{6};\mathbb{Z})=0$ for $k\neq6$ and $\mathbb{Z}$ for $k=6$; its Euler characteristic is $\chi(S^{6})=2$.</p>
+<p><em>Proof.</em> Stereographic projection from the north pole is a homeomorphism $S^{6}\setminus\{N\}\cong\mathbb{R}^{6}\cong\mathbb{C}^{3}$, and it extends by sending the point at infinity to $N$; the complements of compact subsets of $\mathbb{C}^{3}$ correspond to the neighbourhoods of $N$. The homology and Euler characteristic of $S^{6}$ are the standard ones.</p>
+<p><strong>Remark (the local topology at infinity).</strong> A neighbourhood of $\infty$ in $S^{6}$ is the complement of a closed ball in $\mathbb{C}^{3}$; it is homeomorphic to $D^{6}$ and has boundary a copy of $S^{5}$, which is the unit sphere of <em>The Unit Sphere and the Hopf Fibration on $\mathbb{C}^{3}$</em> after inversion $Q\mapsto Q/\lVert Q\rVert^{2}$.</p>
+<h2 id="the-projective-compactification">The Projective Compactification</h2>
+<p><strong>The projective compactification adds the hyperplane at infinity $\mathbb{CP}^{2}$; the result is $\mathbb{CP}^{3}$, with one cell in each even real dimension $0,2,4,6$.</strong></p>
+<p><strong>Definition.</strong> The <strong>projective compactification</strong> of $\mathbb{C}^{3}$ is
+$$
+\mathbb{CP}^{3}=\mathbb{C}^{3}\cup\mathbb{CP}^{2},\qquad
+\mathbb{CP}^{2}=\{[Q_{0}:Q_{1}:Q_{2}:Q_{3}]:Q_{0}=0\},
+$$
+where $\mathbb{C}^{3}$ is the affine chart $Q_{0}=1$ with coordinates $Q_{1},Q_{2},Q_{3}$, and $\mathbb{CP}^{2}$ is the <strong>hyperplane at infinity</strong>.</p>
+<p><strong>Theorem (the cell decomposition and the homology).</strong> The projective space $\mathbb{CP}^{3}$ has a decomposition into open cells
+$$
+\mathbb{CP}^{3}=\mathbb{C}^{0}\sqcup\mathbb{C}^{1}\sqcup\mathbb{C}^{2}\sqcup\mathbb{C}^{3},
+$$
+of real dimensions $0,2,4,6$, obtained by choosing the last nonzero homogeneous coordinate. Hence
+$$
+H_{k}(\mathbb{CP}^{3};\mathbb{Z})=
+\begin{cases}
+\mathbb{Z},&amp;k=0,2,4,6,\\
+0,&amp;\text{otherwise},
+\end{cases}
+\qquad
+\chi(\mathbb{CP}^{3})=4.
+$$
+There is no torsion. The subvariety at infinity $\mathbb{CP}^{2}$ is a hyperplane, with cells in real dimensions $0,2,4$ and Euler characteristic $3$.</p>
+<p><em>Proof.</em> For $[Q_{0}:Q_{1}:Q_{2}:Q_{3}]\in\mathbb{CP}^{3}$ let $j$ be the largest index with $Q_{j}\neq0$; if $j=0$ the point has $Q_{0}\neq0$ and lies in the affine chart $\mathbb{C}^{3}$, and grouping by $j=1,2,3$ gives the cells $\mathbb{C}^{j}$ after normalising $Q_{j}=1$. Each attaching boundary is a $\mathbb{CP}^{j-1}$, giving the CW structure with one cell in each even dimension. The cellular chain groups are free of rank one in each even degree and zero in odd degree, with zero differential by dimensional parity, so the homology is as displayed; summing $(-1)^{k}$ over the cells gives $1+1+1+1=4$. The hyperplane $Q_{0}=0$ is $\mathbb{CP}^{2}$ with cells of dimensions $0,2,4$.</p>
+<p><strong>Proposition (the complement and the tangent bundle).</strong> The complement of the hyperplane at infinity is the affine chart $\mathbb{CP}^{3}\setminus\mathbb{CP}^{2}\cong\mathbb{C}^{3}$; the Euler sequence reads
+$$
+0\longrightarrow\mathcal{O}\longrightarrow\mathcal{O}(1)^{\oplus4}\longrightarrow T\mathbb{CP}^{3}\longrightarrow0.
+$$</p>
+<p><em>Proof.</em> The affine chart is the set $Q_{0}=1$, which is $\mathbb{C}^{3}$; the Euler sequence on $\mathbb{CP}^{3}$ is the displayed exact sequence, so the total Chern class is $c(T\mathbb{CP}^{3})=(1+h)^{4}$ with $h=c_{1}(\mathcal{O}(1))$.</p>
+<h2 id="non-homeomorphism">Non-Homeomorphism</h2>
+<p><strong>The two compactifications are not homeomorphic; the obstruction is already in the second homology group.</strong></p>
+<p><strong>Proposition (distinct homology).</strong> $H_{2}(S^{6};\mathbb{Z})=0$ while $H_{2}(\mathbb{CP}^{3};\mathbb{Z})=\mathbb{Z}$; also $\chi(S^{6})=2$ while $\chi(\mathbb{CP}^{3})=4$. Hence
+$$
+\mathbb{C}^{3}\cup\{\infty\}\not\cong\mathbb{CP}^{3}.
+$$</p>
+<p><em>Proof.</em> The homology and Euler characteristics were computed above; homology and the Euler characteristic are homeomorphism invariants.</p>
+<p><strong>Remark (the geometric reason).</strong> In the projective compactification the set at infinity is not a point but the complex surface $\mathbb{CP}^{2}$, with complex curves and lines; a sequence $Q_n$ can tend to different points at infinity along different directions, while in the one-point compactification all directions collapse to $\infty$. The projective closure also records the line directions: the lines of $\mathbb{C}^{3}$ compactify to projective lines meeting the hyperplane at infinity in a $\mathbb{CP}^{1}$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The one-point compactification of $\mathbb{C}^{3}$ is $S^{6}$, with homology $\mathbb{Z}$ in degrees $0,6$ and Euler characteristic $2$.</li>
+<li>The projective compactification is $\mathbb{CP}^{3}=\mathbb{C}^{3}\cup\mathbb{CP}^{2}$, with cells of real dimensions $0,2,4,6$, homology $\mathbb{Z}$ in degrees $0,2,4,6$ and Euler characteristic $4$.</li>
+<li>The hyperplane at infinity is $\mathbb{CP}^{2}$, of Euler characteristic $3$; its complement is the affine space $\mathbb{C}^{3}$.</li>
+<li>The two compactifications are not homeomorphic: $H_{2}$ is $0$ for $S^{6}$ and $\mathbb{Z}$ for $\mathbb{CP}^{3}$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{C}^{3}\cup\{\infty\}$</td>
+<td>the one-point compactification, $S^{6}$</td>
+</tr>
+<tr>
+<td>$\mathbb{CP}^{3}$</td>
+<td>the projective compactification, $\mathbb{C}^{3}\cup\mathbb{CP}^{2}$</td>
+</tr>
+<tr>
+<td>$\mathbb{CP}^{2}$</td>
+<td>the hyperplane at infinity</td>
+</tr>
+<tr>
+<td>$\chi$</td>
+<td>the Euler characteristic</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the affine space.</li>
+<li><a href="the-topology-of-c3.html">The Topology of $\mathbb{C}^{3}$</a>, for the unit sphere and the norm.</li>
+<li><a href="the-complex-projective-space-cp3.html">The Complex Projective Space $\mathbb{CP}^{3}$</a>, for the projective space.</li>
+<li><a href="the-complex-projective-space-cp2.html">The Complex Projective Space $\mathbb{CP}^{2}$</a>, for the hyperplane at infinity.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

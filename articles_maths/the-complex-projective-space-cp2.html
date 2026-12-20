@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complex Projective Space $\mathbb{CP}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the complex projective plane: homogeneous coordinates, the three affine charts, the cell decomposition and homology, the tautological…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complex-projective-space-math0"><strong>The Complex Projective Space $\mathbb{CP}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the complex projective plane $\mathbb{CP}^{2}$: homogeneous coordinates, the three affine charts, the cell decomposition and homology, the tautological and hyperplane line bundles, $\mathbb{CP}^{2}$ as the space of complex lines in $\mathbb{C}^{3}$ and as $\operatorname{Gr}(1,3)$, and the Fubini–Study metric and its Kähler form. The space is <em>The Complex Three-Dimensional Space</em>; the sphere and fibration are <em>The Unit Sphere and the Hopf Fibration on $\mathbb{C}^{3}$</em>; the compactification is <em>The Compactifications of $\mathbb{C}^{3}$</em>. The general theory is <em>Projective Geometry</em> and <em>Kähler Manifolds</em>.</p>
+<p><strong>$\mathbb{CP}^{2}$ is the projectivisation of $\mathbb{C}^{3}$: a compact complex surface of complex dimension $2$ and real dimension $4$, with cells in real dimensions $0,2,4$, Euler characteristic $3$, and cohomology ring $\mathbb{Z}[h]/(h^{3})$.</strong></p>
+<h2 id="homogeneous-coordinates-and-charts">Homogeneous Coordinates and Charts</h2>
+<p><strong>Three affine charts $\mathbb{C}^{2}$ cover $\mathbb{CP}^{2}$; the complement of each chart is a projective line $\mathbb{CP}^{1}$.</strong></p>
+<p><strong>Definition.</strong> The <strong>complex projective plane</strong> is
+$$
+\mathbb{CP}^{2}=(\mathbb{C}^{3}\setminus\{0\})/\mathbb{C}^{*}
+=\{[Q_{1}:Q_{2}:Q_{3}]\},
+$$
+where $[Q]=\{\lambda Q:\lambda\in\mathbb{C}^{*}\}$. The <strong>charts</strong> are $U_{j}=\{[Q]:Q_{j}\neq0\}$, $j=1,2,3$.</p>
+<p><strong>Proposition.</strong> Each $U_{j}$ is biholomorphic to $\mathbb{C}^{2}$ by dividing by $Q_{j}$; the complement $H_{j}=\{Q_{j}=0\}$ is a projective line $\mathbb{CP}^{1}$, and the three charts cover $\mathbb{CP}^{2}$.</p>
+<p><em>Proof.</em> On $U_{j}$ the map $[Q]\mapsto Q/Q_{j}$ is well defined, bijective onto $\mathbb{C}^{2}$, holomorphic with holomorphic inverse. The set $H_{j}$ is the projectivisation of a two-dimensional complex subspace of $\mathbb{C}^{3}$, hence $\mathbb{CP}^{1}$.</p>
+<h2 id="cell-decomposition-and-homology">Cell Decomposition and Homology</h2>
+<p><strong>$\mathbb{CP}^{2}$ has one cell in each real dimension $0,2,4$; its integral homology is $\mathbb{Z}$ in degrees $0,2,4$ and zero in odd degrees.</strong></p>
+<p><strong>Theorem (cells and homology).</strong> There is a cell decomposition $\mathbb{CP}^{2}=\mathbb{C}^{0}\sqcup\mathbb{C}^{1}\sqcup\mathbb{C}^{2}$ of real dimensions $0,2,4$; hence
+$$
+H_{k}(\mathbb{CP}^{2};\mathbb{Z})=\begin{cases}\mathbb{Z},&amp;k=0,2,4,\\0,&amp;\text{otherwise},\end{cases}
+\qquad \chi(\mathbb{CP}^{2})=3.
+$$</p>
+<p><em>Proof.</em> Assign to $[Q]$ the largest index $j$ with $Q_{j}\neq0$; normalising $Q_{j}=1$ leaves $j$ free coordinates, giving cells $\mathbb{C}^{j}$, $j=0,1,2$, and a CW structure with one cell in each even dimension. The cellular differential vanishes by parity, giving the homology; the Euler characteristic is $1+1+1=3$.</p>
+<p><strong>Proposition (cohomology ring).</strong> $H^{*}(\mathbb{CP}^{2};\mathbb{Z})=\mathbb{Z}[h]/(h^{3})$ with $\lvert h\rvert=2$, where $h=c_{1}(\mathcal O(1))$ is the hyperplane class; $h\cup h$ generates $H^{4}$ and $h^{3}=0$.</p>
+<p><em>Proof.</em> The cohomology is free of rank one in degrees $0,2,4$ by the cell decomposition; $h$ is the Poincaré dual of a projective line, and two generic lines meet in one point, so $h^{2}=[pt]$; the cube vanishes by dimension.</p>
+<h2 id="line-bundles-hopf-fibration-and-fubinistudy-metric">Line Bundles, Hopf Fibration and Fubini–Study Metric</h2>
+<p><strong>The tautological bundle $\mathcal O(-1)$ and the hyperplane bundle $\mathcal O(1)$ are dual; the Hopf fibration $S^{1}\to S^{5}\to\mathbb{CP}^{2}$ is the unit circle bundle of $\mathcal O(-1)$; the Fubini–Study form represents $h$.</strong></p>
+<p><strong>Proposition (the Hopf fibration).</strong> The space $\mathbb{CP}^{2}$ is the quotient of the unit sphere $S^{5}\subset\mathbb{C}^{3}$ by the free circle action $e^{i\theta}\cdot Q=e^{i\theta}Q$:
+$$
+S^{1}\longrightarrow S^{5}\longrightarrow\mathbb{CP}^{2}.
+$$
+The total space of $\mathcal O(-1)$ is $\{(Q,L):Q\in L\}$ and its unit vectors form $S^{5}$; $c_{1}(\mathcal O(-1))=-h$ and $c_{1}(\mathcal O(1))=h$.</p>
+<p><em>Proof.</em> Two unit vectors span the same line exactly when they differ by a phase, giving the quotient; the unit sphere of the tautological line is as displayed; dual bundles have opposite first Chern classes, and $\mathcal O(1)$ is the dual of $\mathcal O(-1)$ with $c_{1}(\mathcal O(1))=h$.</p>
+<p><strong>Theorem (Fubini–Study metric).</strong> The <strong>Fubini–Study metric</strong> on $\mathbb{CP}^{2}$ is the Kähler metric with Kähler form
+$$
+\omega_{\mathrm{FS}}=\frac{i}{2\pi}\partial\bar\partial\log\lVert Q\rVert^{2}
+$$
+in homogeneous coordinates; $[\omega_{\mathrm{FS}}]=h$, the Ricci curvature is positive, and the holomorphic isometry group is $\mathrm{PU}(3)$.</p>
+<p><em>Proof.</em> The form is well defined because $\partial\bar\partial\log\lvert\lambda\rvert^{2}=0$ for constants $\lambda\neq0$, so it descends to $\mathbb{CP}^{2}$; it is the curvature form of the Hopf bundle normalised so that its integral over a projective line is $1$, giving $[\omega]=h$. Positivity is the positivity of the Hessian of $\log\sum\lvert Q_{j}\rvert^{2}$, and the isometry group is the projective unitary group.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\mathbb{CP}^{2}=(\mathbb{C}^{3}\setminus\{0\})/\mathbb{C}^{*}$, covered by three charts $\mathbb{C}^{2}$, with each complement a line $\mathbb{CP}^{1}$.</li>
+<li>The cell decomposition has cells in real dimensions $0,2,4$; homology $\mathbb{Z}$ in degrees $0,2,4$; Euler characteristic $3$; cohomology ring $\mathbb{Z}[h]/(h^{3})$.</li>
+<li>The Hopf fibration $S^{1}\to S^{5}\to\mathbb{CP}^{2}$ is the unit circle bundle of $\mathcal O(-1)$; $c_{1}(\mathcal O(-1))=-h$, $c_{1}(\mathcal O(1))=h$.</li>
+<li>The Fubini–Study form represents $h$, is positive, and its isometry group is $\mathrm{PU}(3)$.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the space of lines.</li>
+<li><a href="the-unit-sphere-and-the-hopf-fibration-on-c3.html">The Unit Sphere and the Hopf Fibration on $\mathbb{C}^{3}$</a>, for the circle bundle.</li>
+<li><a href="the-grassmannians-of-c3.html">The Grassmannians of $\mathbb{C}^{3}$</a>, for $\mathbb{CP}^{2}=\operatorname{Gr}(1,3)$.</li>
+<li><a href="the-compactifications-of-c3.html">The Compactifications of $\mathbb{C}^{3}$</a>, for the hyperplane at infinity.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

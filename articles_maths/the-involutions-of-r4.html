@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Involutions of $\mathbb{R}^{4}$ — Biquaternion Universe</title>
+  <meta name="description" content="An involution of is an endomorphism with; it splits the space into the and eigenspaces and is classified by their dimensions. At the types are,,, and: the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-involutions-of-math0"><strong>The Involutions of $\mathbb{R}^{4}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>An involution of $\mathbb{R}^{4}$ is an endomorphism $A$ with $A^{2}=I$; it splits the space into the $+1$ and $-1$ eigenspaces and is classified by their dimensions. At $n=4$ the types are $(4,0)$, $(0,4)$, $(3,1)$, $(1,3)$ and $(2,2)$: the first two are $\pm I$, and the orthogonal cases are the hyperplane reflection, the half-turn about a line, and the involution fixing a plane and negating its orthogonal plane. This article treats the splitting, the classification, the spaces of involutions and the orthogonal ones. The space is <em>The Real Vector Space $\mathbb{R}^{4}$</em>; the general theory is <em>The Involutions of $\mathbb{R}^{n}$ and Their Fixed Spaces</em>.</p>
+<h2 id="the-splitting">The Splitting</h2>
+<p><strong>Definition.</strong> $A\in\operatorname{End}(\mathbb{R}^{4})$ is an <strong>involution</strong> if $A^{2}=I$; then $A^{-1}=A$ and the minimal polynomial divides $x^{2}-1$.</p>
+<p><strong>The eigenspaces.</strong> $V_{+}=\ker(A-I)$ and $V_{-}=\ker(A+I)$; for every $x$,
+$$
+x=\tfrac12(x+Ax)+\tfrac12(x-Ax),\qquad \tfrac12(x+Ax)\in V_{+},\quad \tfrac12(x-Ax)\in V_{-},
+$$
+so $\mathbb{R}^{4}=V_{+}\oplus V_{-}$ uniquely; $V_{+}$ is the fixed space, and $A=-I$ on $V_{-}$.</p>
+<p><strong>The type and invariants.</strong> With $k=\dim V_{+}$, the <strong>type</strong> is $(k,4-k)$, and
+$$
+\operatorname{tr}A=2k-4,\qquad \det A=(-1)^{4-k},\qquad \operatorname{rank}(I+A)=k.
+$$
+The trace is $4,2,0,-2,-4$ for the types $(4,0)$, $(3,1)$, $(2,2)$, $(1,3)$, $(0,4)$; the determinant is $+1$ for $(4,0)$, $(2,2)$, $(0,4)$ and $-1$ for $(3,1)$, $(1,3)$. The idempotent $P=\tfrac12(I+A)$ projects onto $V_{+}$ along $V_{-}$ and $A=2P-I$.</p>
+<h2 id="the-types-and-the-classification">The Types and the Classification</h2>
+<p><strong>The five types.</strong>
+- $(4,0)$: $A=I$, fixed space $\mathbb{R}^{4}$;
+- $(0,4)$: $A=-I$, fixed space $\{0\}$ (the central inversion, $\det=+1$);
+- $(3,1)$: fixed hyperplane, negated line; in an adapted basis $\operatorname{diag}(1,1,1,-1)$;
+- $(1,3)$: fixed line, negated hyperplane; adapted basis $\operatorname{diag}(1,-1,-1,-1)$;
+- $(2,2)$: fixed plane, negated plane; adapted basis $\operatorname{diag}(1,1,-1,-1)$.</p>
+<p><strong>The classification.</strong> Two involutions of $\mathbb{R}^{4}$ are conjugate under $\mathrm{GL}_{4}(\mathbb{R})$ exactly when they have the same type. The pairs $(3,1)$ and $(1,3)$ are exchanged by $A\mapsto -A$, and the type $(2,2)$ is self-complementary; all three have determinant differing as above.</p>
+<p><strong>The spaces of the non-central types.</strong> An involution of type $(k,4-k)$ is an ordered pair $(V_{+},V_{-})$ of complementary subspaces of dimensions $k$ and $4-k$, so its space is
+$$
+\mathrm{GL}_{4}(\mathbb{R})/\bigl(\mathrm{GL}_{k}(\mathbb{R})\times\mathrm{GL}_{4-k}(\mathbb{R})\bigr),
+$$
+of dimension $2k(4-k)$: $6$ for $(3,1)$ and $(1,3)$, $8$ for $(2,2)$. Each is connected since $k(4-k)&gt;0$. For $(2,2)$ the data is a pair of complementary planes: a plane $V_{+}$ (the Grassmannian $\operatorname{Gr}(2,4)$ of dimension $4$) and a plane $V_{-}$ transverse to it (the affine plane of dimension $4$), total $8$ (<em>The Subspaces of $\mathbb{R}^{4}$</em>).</p>
+<p><strong>The equation in coordinates.</strong> $A\neq\pm I$ with $A^{2}=I$ is $A=2P-I$ with $P$ an idempotent of rank $k$; the rank-$k$ idempotents are the projections onto a $k$-plane along a complement.</p>
+<h2 id="the-orthogonal-involutions">The Orthogonal Involutions</h2>
+<p><strong>Orthogonal case.</strong> Fix the Euclidean form. An involution is orthogonal iff $A^{\mathsf T}=A$, equivalently $V_{-}=V_{+}^{\perp}$. The orthogonal involutions of $\mathbb{R}^{4}$ are:
+- $I$ of type $(4,0)$, $\det=+1$, and $-I$ of type $(0,4)$, $\det=+1$ (the central inversion, rotation by $\pi$ in every plane);
+- the <strong>reflection in a hyperplane</strong> $H$: type $(3,1)$, $V_{+}=H$, $V_{-}=H^{\perp}$ the normal line, $\det=-1$; parametrised by $H\in\mathbb{RP}^{3}$;
+- the involution fixing a line $L$ and negating $L^{\perp}$: type $(1,3)$, $\det=-1$; parametrised by $L\in\mathbb{RP}^{3}$ (it is the rotation by $\pi$ in the hyperplane $L^{\perp}$, with fixed line $L$);
+- the involution fixing a plane $P$ and negating $P^{\perp}$: type $(2,2)$, $\det=+1$; parametrised by $P\in\operatorname{Gr}(2,4)$ (a rotation by $\pi$ in the plane $P^{\perp}$, with fixed plane $P$).</p>
+<p><strong>The orthogonal list.</strong> So the orthogonal involutions are $\pm I$ and three families parametrised by the projective space or the Grassmannian: the hyperplane reflections (determinant $-1$), the half-turns about a line, with $+1$ on the line and $-1$ on its orthogonal hyperplane (determinant $-1$), and the plane-negating involutions (determinant $+1$). An orthogonal involution of positive determinant with $\dim V_{-}=2$ is an element of $\mathrm{SO}(4)$ of order $2$ (<em>The Matrix Groups on $\mathbb{R}^{4}$</em>).</p>
+<p><strong>The Lorentzian and split cases.</strong> For the Lorentzian form of inertia $(3,1)$, a $G$-orthogonal involution has $V_{-}=V_{+}^{\perp_G}$: the reflection in a hyperplane $H$ with non-null normal line is $(3,1)$-orthogonal; the null line is self-orthogonal so the $(1,3)$ involution with $V_{+}$ a null line has $V_{-}$ the null hyperplane $V_{+}^{\perp}$; for the split form of inertia $(2,2)$ the null planes are totally isotropic and $P=P^{\perp}$, so the involution fixing a null plane negates the other null plane.</p>
+<p><strong>Summary.</strong> The involutions of $\mathbb{R}^{4}$ have types $(4,0)$ ($I$), $(0,4)$ ($-I$), $(3,1)$ (fixed hyperplane, negated line), $(1,3)$ (fixed line, negated hyperplane), $(2,2)$ (complementary planes); the non-central types form connected spaces of dimensions $6,6,8$; the orthogonal involutions are $\pm I$ and the families of hyperplane reflections, half-turns, and plane-negating involutions parametrised by $\mathbb{RP}^{3}$ and $\operatorname{Gr}(2,4)$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

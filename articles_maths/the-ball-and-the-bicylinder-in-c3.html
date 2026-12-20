@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ball and the Bicylinder in $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the ball and the polydisc (tricylinder) in: their automorphism groups and, the fact that they are not biholomorphic, their boundary…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-ball-and-the-bicylinder-in-math0"><strong>The Ball and the Bicylinder in $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the ball $\mathbb{B}^{3}=\{\lVert Q\rVert&lt;1\}$ and the polydisc (tricylinder) $\Delta^{3}=\{\lvert Q_{j}\rvert&lt;1,\ j=1,2,3\}$ in $\mathbb{C}^{3}$: their automorphism groups $\mathrm{PU}(3,1)$ and $(\mathrm{PSL}_{2}(\mathbb{R}))^{3}\rtimes S_{3}$, the fact that they are not biholomorphic, their boundary geometry, their Reinhardt structure, the Bergman kernel, and the Schwarz lemma. The space is <em>The Complex Three-Dimensional Space</em>; the analysis is <em>Analysis on $\mathbb{C}^{3}$</em>; the general theory is <em>Bounded Symmetric Domains</em> and <em>The Bergman Kernel</em>.</p>
+<p><strong>The comparison is the main point.</strong> Both domains are bounded, connected, balanced complete Reinhardt domains. They are not biholomorphic: the automorphism group of $\mathbb{B}^{3}$ is $\mathrm{PU}(3,1)$ of real dimension $15$, while that of $\Delta^{3}$ is $(\mathrm{PSL}_{2}(\mathbb{R}))^{3}\rtimes S_{3}$ of real dimension $9$. The boundary of the ball is the smooth sphere $S^{5}$; the boundary of the polydisc has corners along the distinguished torus $\mathbb{T}^{3}$.</p>
+<h2 id="the-two-domains">The Two Domains</h2>
+<p><strong>The ball is the unit ball of the Hermitian norm and the polydisc is the product of three unit disks.</strong></p>
+<p><strong>Definition.</strong> The <strong>ball</strong> and the <strong>polydisc</strong> are
+$$
+\mathbb{B}^{3}=\{Q\in\mathbb{C}^{3}:\lvert Q_{1}\rvert^{2}+\lvert Q_{2}\rvert^{2}+\lvert Q_{3}\rvert^{2}&lt;1\},
+\qquad
+\Delta^{3}=\{Q\in\mathbb{C}^{3}:\lvert Q_{j}\rvert&lt;1,\ j=1,2,3\}.
+$$
+The <strong>distinguished boundary</strong> of $\Delta^{3}$ is the torus $\mathbb{T}^{3}=\{\lvert Q_{j}\rvert=1,\ j=1,2,3\}$; the <strong>Shilov boundary</strong> of the polydisc is $\mathbb{T}^{3}$ and that of the ball is $S^{5}=\partial\mathbb{B}^{3}$.</p>
+<p><strong>Proposition (symmetries and volumes).</strong> Both domains are bounded, connected, balanced and invariant under the coordinate torus $\mathbb{T}^{3}$; both are complete Reinhardt domains. The ball is invariant under $\mathrm{U}(3)$, the polydisc under independent disk rotations and coordinate permutations. Their volumes are
+$$
+\operatorname{vol}(\mathbb{B}^{3})=\frac{\pi^{3}}{3!}=\frac{\pi^{3}}{6},\qquad
+\operatorname{vol}(\Delta^{3})=\pi^{3}.
+$$</p>
+<p><em>Proof.</em> The defining inequalities show boundedness, connectedness, balancedness and torus invariance; completeness of a Reinhardt domain is the stability under replacing each coordinate by one of smaller modulus, which both inequalities satisfy. The volume of the ball is $\pi^{n}/n!$ for $n=3$, and the volume of $\Delta^{3}$ is the cube of the area $\pi$ of the disk.</p>
+<h2 id="automorphism-groups-and-non-biholomorphism">Automorphism Groups and Non-Biholomorphism</h2>
+<p><strong>The automorphism group of the ball is $\mathrm{PU}(3,1)$ of real dimension $15$; that of the polydisc is $(\mathrm{PSL}_{2}(\mathbb{R}))^{3}\rtimes S_{3}$ of real dimension $9$; hence the domains are not biholomorphic.</strong></p>
+<p><strong>Theorem (the ball).</strong> $\operatorname{Aut}(\mathbb{B}^{3})=\mathrm{PU}(3,1)$; it acts transitively on $\mathbb{B}^{3}$, with stabiliser of the origin $\mathrm{U}(3)$. Hence
+$$
+\dim_{\mathbb{R}}\mathrm{PU}(3,1)=\dim_{\mathbb{R}}\mathbb{B}^{3}+\dim_{\mathbb{R}}\mathrm{U}(3)=6+9=15.
+$$</p>
+<p><em>Proof.</em> The group $\mathrm{U}(3,1)$ acts projectively and transitively on the ball via its identification with the unit ball of the projective action; the stabiliser of $0$ is the linear unitary group, by the Schwarz lemma below. The orbit-stabiliser dimension count gives $15$. The familiar Cayley-type maps
+$$
+Q\longmapsto\frac{a-P_{a}Q-\sqrt{1-\lVert a\rVert^{2}}\,(Q-P_{a}Q)}{1-\langle Q,a\rangle}
+$$
+with $a\in\mathbb{B}^{3}$ and $P_{a}$ the orthogonal projection onto $\mathbb{C}a$ are automorphisms sending $a$ to $0$.</p>
+<p><strong>Theorem (the polydisc).</strong> $\operatorname{Aut}(\Delta^{3})=(\operatorname{Aut}\Delta)^{3}\rtimes S_{3}=(\mathrm{PSL}_{2}(\mathbb{R}))^{3}\rtimes S_{3}$, where each factor acts coordinatewise by a disk automorphism and $S_{3}$ permutes the three coordinates; its real dimension is $3\cdot3=9$.</p>
+<p><em>Proof.</em> $\operatorname{Aut}(\Delta)=\mathrm{PSL}_{2}(\mathbb{R})$ has real dimension $3$. The product of the three automorphism groups acts coordinatewise and the permutation group permutes the factors. Conversely, an automorphism of the polydisc sends the Shilov boundary $\mathbb{T}^{3}$ to itself and the maximum modulus principle forces it to permute the three face structures, so it is of the displayed form; this is the standard Cartan argument for the polydisc.</p>
+<p><strong>Corollary (non-biholomorphism).</strong> There is no biholomorphism $\mathbb{B}^{3}\to\Delta^{3}$: it would conjugate the automorphism groups and hence force their real dimensions to be equal, whereas $15\neq9$.</p>
+<p><em>Proof.</em> The dimension of an automorphism group is a biholomorphic invariant, and the displayed dimensions differ.</p>
+<h2 id="boundary-geometry-and-reinhardt-structure">Boundary Geometry and Reinhardt Structure</h2>
+<p><strong>The boundary of the ball is smooth and strictly pseudoconvex; the boundary of the polydisc has corners at the distinguished torus, and both domains are logarithmically convex.</strong></p>
+<p><strong>Proposition (the boundaries).</strong> $\partial\mathbb{B}^{3}=S^{5}$ is a smooth real hypersurface with strictly positive Levi form; it is the Shilov boundary of the ball. For $\Delta^{3}$, $\partial\Delta^{3}\setminus\mathbb{T}^{3}$ consists of the open faces (products of two disks and one circle), and $\mathbb{T}^{3}$ is the Shilov boundary.</p>
+<p><em>Proof.</em> The boundary of the ball is the level set $\lVert Q\rVert=1$; strict pseudoconvexity is computed in <em>The Unit Sphere and the Hopf Fibration on $\mathbb{C}^{3}$</em>. The boundary of the product of three disks has the product structure; maximum modulus in one variable at a time shows that a continuous function holomorphic in $\Delta^{3}$ attains its maximum on $\mathbb{T}^{3}$, so $\mathbb{T}^{3}$ is the Shilov boundary.</p>
+<p><strong>Proposition (logarithmic convexity).</strong> Both domains are complete Reinhardt and logarithmically convex: the images of $\mathbb{B}^{3}$ and $\Delta^{3}$ under $Q\mapsto(\log\lvert Q_{1}\rvert,\log\lvert Q_{2}\rvert,\log\lvert Q_{3}\rvert)$ are
+$$
+\{t\in\mathbb{R}^{3}:\log(e^{2t_{1}}+e^{2t_{2}}+e^{2t_{3}})&lt;0\}
+\quad\text{and}\quad
+\{t\in\mathbb{R}^{3}:t_{j}&lt;0,\ j=1,2,3\},
+$$
+both convex. Hence the ball and the polydisc are domains of holomorphy.</p>
+<p><em>Proof.</em> The first set is a sublevel set of the convex function $\log\sum e^{2t_{j}}$, the second is an orthant. A complete Reinhardt domain with convex logarithmic image is a domain of holomorphy by the standard theorem of Reinhardt domains.</p>
+<h2 id="bergman-kernel-and-schwarz-lemma">Bergman Kernel and Schwarz Lemma</h2>
+<p><strong>The Bergman kernels are explicit: the ball kernel is $\frac{6}{\pi^{3}}(1-\langle Q,W\rangle)^{-4}$, the polydisc kernel is the product of three disk kernels.</strong></p>
+<p><strong>Theorem (Bergman kernels).</strong> For $Q,W$ in the domains,
+$$
+K_{\mathbb{B}^{3}}(Q,W)=\frac{6}{\pi^{3}}\frac{1}{(1-\langle Q,W\rangle)^{4}},
+\qquad
+K_{\Delta^{3}}(Q,W)=\frac{1}{\pi^{3}}\prod_{j=1}^{3}\frac{1}{(1-Q_{j}\bar W_{j})^{2}}.
+$$</p>
+<p><em>Proof.</em> The general ball formula $K_{\mathbb{B}^{n}}(Q,W)=\frac{n!}{\pi^{n}}(1-\langle Q,W\rangle)^{-(n+1)}$ at $n=3$ gives the coefficient $6/\pi^{3}$ and exponent $4$. The Bergman space of a product is the tensor product of the Bergman spaces of the factors, so the kernel of $\Delta^{3}$ is the product of the three disk kernels $\pi^{-1}(1-\zeta\bar\omega)^{-2}$.</p>
+<p><strong>Theorem (Schwarz lemma on the ball).</strong> If $f:\mathbb{B}^{3}\to\mathbb{B}^{3}$ is holomorphic and $f(0)=0$, then
+$$
+\lVert f(Q)\rVert\le\lVert Q\rVert\qquad(Q\in\mathbb{B}^{3}),
+$$
+and equality at some $Q\neq0$ forces $f(Q)=UQ$ for a unitary $U\in\mathrm{U}(3)$.</p>
+<p><em>Proof.</em> Fix $Q\in\mathbb{B}^{3}$ and a unit vector $u\in\mathbb{C}^{3}$. The function $t\mapsto\langle f(tQ),u\rangle$ is holomorphic on the disk, maps the disk into the disk and vanishes at $0$; the one-variable Schwarz lemma gives $\lvert\langle f(tQ),u\rangle\rvert\le\lvert t\rvert$. Taking $t=1$ and $u$ in the direction of $f(Q)$ gives $\lVert f(Q)\rVert\le\lVert Q\rVert$. Equality at some $Q\neq0$ gives equality in the scalar Schwarz lemma on the line $\mathbb{C}Q$, so $f$ is linear of norm $1$, hence unitary.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\mathbb{B}^{3}$ and $\Delta^{3}$ are bounded complete Reinhardt domains; $\operatorname{vol}(\mathbb{B}^{3})=\pi^{3}/6$, $\operatorname{vol}(\Delta^{3})=\pi^{3}$.</li>
+<li>$\operatorname{Aut}(\mathbb{B}^{3})=\mathrm{PU}(3,1)$ has real dimension $15$; $\operatorname{Aut}(\Delta^{3})=(\mathrm{PSL}_{2}(\mathbb{R}))^{3}\rtimes S_{3}$ has real dimension $9$; the domains are not biholomorphic.</li>
+<li>$\partial\mathbb{B}^{3}=S^{5}$ is smooth and strictly pseudoconvex; $\partial\Delta^{3}$ has corners at the distinguished torus $\mathbb{T}^{3}$, the Shilov boundary.</li>
+<li>$K_{\mathbb{B}^{3}}(Q,W)=\frac{6}{\pi^{3}}(1-\langle Q,W\rangle)^{-4}$; $K_{\Delta^{3}}$ is the product of the three disk kernels; the Schwarz lemma on the ball gives $\lVert f(Q)\rVert\le\lVert Q\rVert$ for $f(0)=0$.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the space and the norm.</li>
+<li><a href="analysis-on-c3.html">Analysis on $\mathbb{C}^{3}$</a>, for holomorphic functions and the Cauchy formula.</li>
+<li><a href="the-unit-sphere-and-the-hopf-fibration-on-c3.html">The Unit Sphere and the Hopf Fibration on $\mathbb{C}^{3}$</a>, for the boundary CR structure of the ball.</li>
+<li><a href="the-complex-projective-space-cp2.html">The Complex Projective Space $\mathbb{CP}^{2}$</a>, for the compactification.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

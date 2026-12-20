@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Tensor Powers on $\mathbb{R}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="The tensor square has dimension and splits as the symmetric part of dimension and the alternating part of dimension; the tensor algebra is the free…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-tensor-powers-on-math0"><strong>The Tensor Powers on $\mathbb{R}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The tensor square $\mathbb{R}^{3}\otimes\mathbb{R}^{3}$ has dimension $9$ and splits as the symmetric part of dimension $6$ and the alternating part of dimension $3$; the tensor algebra is the free associative algebra on three generators. This article treats the tensor powers, the symmetric and alternating decomposition, the tensor algebra and $\mathbb{R}^{3}\otimes(\mathbb{R}^{3})^{*}\cong\operatorname{End}(\mathbb{R}^{3})$. The space is <em>The Real Vector Space $\mathbb{R}^{3}$</em>; the general theory is <em>Tensor Powers and the Free Algebra</em>.</p>
+<h2 id="the-tensor-square">The Tensor Square</h2>
+<p><strong>Definition.</strong> $\mathbb{R}^{3}\otimes\mathbb{R}^{3}$ is spanned by the symbols $u\otimes v$, bilinear; it has dimension $3\cdot3=9$, with basis $e_{i}\otimes e_{j}$ ($1\le i,j\le3$); an element is a $3\times3$ array of coefficients $a_{ij}$.</p>
+<p><strong>The transposition and the split.</strong> The swap $\tau(u\otimes v)=v\otimes u$ is an involution of the $9$-dimensional space; its eigenspaces are
+$$
+\operatorname{Sym}^{2}(\mathbb{R}^{3}),\quad \dim 6,\qquad \Lambda^{2}(\mathbb{R}^{3}),\quad \dim 3,
+$$
+and $\mathbb{R}^{3}\otimes\mathbb{R}^{3}=\operatorname{Sym}^{2}\oplus\Lambda^{2}$, $9=6+3$. The symmetric tensors are the symmetric matrices $\dim\frac{3\cdot4}{2}=6$; the alternating tensors are the skew-symmetric matrices $\dim\frac{3\cdot2}{2}=3$.</p>
+<p><strong>The identification with the endomorphisms.</strong> $\mathbb{R}^{3}\otimes(\mathbb{R}^{3})^{*}\cong\operatorname{End}(\mathbb{R}^{3})=M_{3}(\mathbb{R})$ via $u\otimes f\mapsto(x\mapsto f(x)u)$, dimension $9$; the symmetric tensors are the symmetric endomorphisms and the alternating tensors are $\mathfrak{so}(3)$ (<em>The Lie Algebra $\mathfrak{so}(3)$ and Its Identification with $\mathbb{R}^{3}$</em>).</p>
+<p><strong>The alternating part and the cross product.</strong> $\Lambda^{2}\mathbb{R}^{3}$ is identified with $(\mathbb{R}^{3})^{*}$ by $u\wedge v\mapsto(u\times v)\cdot$ (using the metric and the orientation), and with $\mathbb{R}^{3}$ itself by the star; for $u,v$ the alternating tensor $u\otimes v-v\otimes u$ is, under the identification of $\operatorname{End}$ with $\mathbb{R}^{3}\otimes(\mathbb{R}^{3})^{*}$ given by the metric, the skew operator $x\mapsto u\,b(v,x)-v\,b(u,x)$, which is $-[u\times v]_{\times}$; the alternating part therefore corresponds to the cross product $u\times v$ up to sign, after the identifications (<em>The Alternating Forms, the Volume Form and the Cross Product on $\mathbb{R}^{3}$</em>).</p>
+<h2 id="the-higher-tensor-powers-and-the-tensor-algebra">The Higher Tensor Powers and the Tensor Algebra</h2>
+<p><strong>The powers.</strong> $(\mathbb{R}^{3})^{\otimes p}$ has dimension $3^{p}$; basis $e_{i_{1}}\otimes\dots\otimes e_{i_{p}}$. Functoriality: $T^{\otimes p}$ acts on the $p$-fold tensor power.</p>
+<p><strong>The tensor algebra.</strong> $T(\mathbb{R}^{3})=\bigoplus_{p\ge0}(\mathbb{R}^{3})^{\otimes p}$, with dimension $3^{p}$ in degree $p$; it is the <strong>free associative unital algebra</strong> on the three generators $e_x,e_y,e_z$, with the universal property that every linear map $\mathbb{R}^{3}\to A$ into an associative unital algebra $A$ extends uniquely to a unital algebra map $T(\mathbb{R}^{3})\to A$.</p>
+<p><strong>The tensor algebra of the dual.</strong> $T((\mathbb{R}^{3})^{*})$ is the free algebra on the dual basis $e^x,e^y,e^z$; the pairing between $T(\mathbb{R}^{3})$ and $T((\mathbb{R}^{3})^{*})$ is given by the duality $e^{i}(e_{j})=\delta^{i}_{j}$ degree by degree.</p>
+<p><strong>The contractions.</strong> The evaluation $\mathbb{R}^{3}\otimes(\mathbb{R}^{3})^{*}\to\mathbb{R}$, $u\otimes f\mapsto f(u)$, extends to the contraction maps on tensor powers, and its composition with the identity gives the trace.</p>
+<h2 id="the-symmetric-and-alternating-quotients">The Symmetric and Alternating Quotients</h2>
+<p><strong>The symmetric powers.</strong> $\operatorname{Sym}^{p}(\mathbb{R}^{3})$ has dimension $\binom{p+2}{2}$ (the homogeneous polynomials of degree $p$ in three variables), so the symmetric algebra is the polynomial ring $\mathbb{R}[e_x,e_y,e_z]$.</p>
+<p><strong>The exterior powers.</strong> $\Lambda^{p}\mathbb{R}^{3}$ has dimension $\binom{3}{p}$: $1,3,3,1$ for $p=0,1,2,3$, and $0$ for $p&gt;3$ (<em>The Exterior Powers on $\mathbb{R}^{3}$</em>). The degree-$2$ part is $3$-dimensional, generated by $e_y\wedge e_z$, $e_z\wedge e_x$, $e_x\wedge e_y$, the dual of the space of $2$-forms.</p>
+<p><strong>The degree count.</strong> $\sum_{p}\binom{3}{p}=8=2^{3}=\dim\Lambda(\mathbb{R}^{3})$, while $\dim T(\mathbb{R}^{3})$ is infinite and $\dim\operatorname{Sym}(\mathbb{R}^{3})$ is infinite in the graded sense ($\dim\operatorname{Sym}^{p}=\binom{p+2}{2}$).</p>
+<p><strong>Summary.</strong> On $\mathbb{R}^{3}$ the tensor square has dimension $9=6+3$ (symmetric plus alternating), the tensor powers have dimensions $3^{p}$, the tensor algebra is the free associative algebra on three generators, $\mathbb{R}^{3}\otimes(\mathbb{R}^{3})^{*}\cong M_{3}(\mathbb{R})$, and the alternating part is identified with $\mathbb{R}^{3}$ through the cross product.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

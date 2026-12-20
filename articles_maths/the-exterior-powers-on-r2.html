@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Exterior Powers on $\mathbb{R}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="On the exterior powers have dimensions in degrees: the exterior algebra has dimension, the top part is one-dimensional and spanned by, and the phase is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-exterior-powers-on-math0"><strong>The Exterior Powers on $\mathbb{R}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>On $\mathbb{R}^{2}$ the exterior powers have dimensions $1,2,1$ in degrees $0,1,2$: the exterior algebra has dimension $4$, the top part is one-dimensional and spanned by $e_{1}\wedge e_{2}$, and the phase is the determinant as an oriented area. This article treats the exterior square, the exterior algebra and its relation to the determinant and the dual. The space is <em>The Real Vector Space $\mathbb{R}^{2}$</em>; the general theory is <em>Exterior Powers</em>; the form version is <em>The Alternating Forms, the Determinant and the Oriented Area on $\mathbb{R}^{2}$</em>.</p>
+<h2 id="the-exterior-square">The Exterior Square</h2>
+<p><strong>Definition.</strong> $\Lambda^{2}(\mathbb{R}^{2})$ is the quotient of $\mathbb{R}^{2}\otimes\mathbb{R}^{2}$ by the relations $u\otimes u=0$; equivalently the alternating tensors of the preceding article, $\{w:\tau w=-w\}$ (<em>The Tensor Powers on $\mathbb{R}^{2}$</em>). It has dimension $\binom{2}{2}=1$, with basis $e_{1}\wedge e_{2}$.</p>
+<p><strong>The wedge.</strong> For $u=(u_{1},u_{2}),v=(v_{1},v_{2})$,
+$$
+u\wedge v=\det(u,v)\,e_{1}\wedge e_{2},\qquad \det(u,v)=u_{1}v_{2}-u_{2}v_{1}.
+$$
+So $u\wedge v=0$ exactly when $u$ and $v$ are linearly dependent, and $u\wedge u=0$; the map $(u,v)\mapsto u\wedge v$ is bilinear and alternating.</p>
+<p><strong>The top degree.</strong> $\Lambda^{2}(\mathbb{R}^{2})\cong\mathbb{R}$ after the choice of the basis vector $e_{1}\wedge e_{2}$; the choice of its sign is the choice of an <strong>orientation</strong> of the plane: $u\wedge v$ is positive in the ordered basis $(u,v)$ when the orientation is standard, and the oriented area of the parallelogram spanned by $u,v$ is the coordinate of $u\wedge v$.</p>
+<p><strong>The action of endomorphisms.</strong> For $A\in\operatorname{End}(\mathbb{R}^{2})$, the induced map on $\Lambda^{2}$ is the scalar $\det A$: $(Au)\wedge(Av)=(\det A)(u\wedge v)$. This is the definition of the determinant as the action on the top exterior power, and it shows $\det A\neq0$ iff $A$ is invertible.</p>
+<h2 id="the-exterior-algebra">The Exterior Algebra</h2>
+<p><strong>The degrees.</strong> $\Lambda^{0}\mathbb{R}^{2}=\mathbb{R}$, $\Lambda^{1}\mathbb{R}^{2}=\mathbb{R}^{2}$, $\Lambda^{2}\mathbb{R}^{2}\cong\mathbb{R}$, $\Lambda^{p}\mathbb{R}^{2}=0$ for $p&gt;2$. So
+$$
+\Lambda(\mathbb{R}^{2})=\Lambda^{0}\oplus\Lambda^{1}\oplus\Lambda^{2}=\mathbb{R}\oplus\mathbb{R}^{2}\oplus\mathbb{R},\qquad \dim=1+2+1=4=2^{2}.
+$$</p>
+<p><strong>The product.</strong> The exterior product is given in degrees by $\Lambda^{p}\times\Lambda^{q}\to\Lambda^{p+q}$: $1\cdot w=w$; $u\cdot v=u\wedge v$; a $1$-form times the top class gives $0$ in degree $3&gt;2$. It is associative, graded-commutative ($u\wedge v=-v\wedge u$ for $1$-vectors), and $x^{2}=0$ for every $x\in\Lambda^{1}$.</p>
+<p><strong>The exterior algebra and the dual.</strong> $(\Lambda^{2}(\mathbb{R}^{2}))^{*}\cong\Lambda^{2}(\mathbb{R}^{2})^{*}$ has dimension $1$ and is spanned by $\det$: the alternating $2$-forms are the multiples of the determinant, $c\det$ (<em>The Alternating Forms, the Determinant and the Oriented Area on $\mathbb{R}^{2}$</em>). The identification of $\Lambda^{2}$ and $\Lambda^{2*}$ uses the basis $e^{1}\wedge e^{2}$ dual to $e_{1}\wedge e_{2}$.</p>
+<h2 id="the-exterior-algebra-and-the-other-structures">The Exterior Algebra and the Other Structures</h2>
+<p><strong>The determinant and the area.</strong> Since $\dim\Lambda^{2}=1$, the determinant is the volume form: $\det(u,v)$ is the oriented area of the parallelogram, $|\det(u,v)|$ its area, and the two orientations correspond to the two generators $\pm e_{1}\wedge e_{2}$.</p>
+<p><strong>The rank cases.</strong> For a $2\times2$ matrix $A$: $\operatorname{rank}A=2$ iff $\det A\neq0$ iff $\Lambda^{2}A\neq0$; $\operatorname{rank}A=1$ iff $A=u\otimes f$ for a vector $u$ and a functional $f$, iff $Au$ and $Av$ are dependent for all $u,v$, iff $\Lambda^{2}A=0$.</p>
+<p><strong>The involutions and the determinant.</strong> For an involution $A$, $\det A=(-1)^{\dim V_{-}}$: the identity and $-I$ have $\det=+1$ and preserve the oriented area, while a reflection (type $(1,1)$) has $\det=-1$ and reverses the orientation (<em>The Involutions of $\mathbb{R}^{2}$</em>).</p>
+<p><strong>Summary.</strong> On $\mathbb{R}^{2}$ the exterior algebra has dimension $4$, with $\Lambda^{2}$ one-dimensional spanned by $e_{1}\wedge e_{2}$; $u\wedge v=\det(u,v)e_{1}\wedge e_{2}$; the determinant is the action on $\Lambda^{2}$, and the alternating $2$-forms are the multiples of $\det$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

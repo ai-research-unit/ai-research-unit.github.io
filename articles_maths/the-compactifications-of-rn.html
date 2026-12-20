@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Compactifications of $\mathbb{R}^{n}$ — Biquaternion Universe</title>
+  <meta name="description" content="A compactification of is a compact Hausdorff space containing a dense copy of. This article treats the two standard ones: the one-point compactification…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-compactifications-of-math0"><strong>The Compactifications of $\mathbb{R}^{n}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A compactification of $\mathbb{R}^{n}$ is a compact Hausdorff space containing a dense copy of $\mathbb{R}^{n}$. This article treats the two standard ones: the <strong>one-point compactification</strong>, which is the sphere $S^{n}$, and the <strong>projective compactification</strong>, which is the real projective space $\mathbb{RP}^{n}=\mathbb{R}^{n}\cup\mathbb{RP}^{n-1}$. The topology of the space is <em>The Topology of $\mathbb{R}^{n}$</em>; the sphere $S^{2}$ and $S^{3}$ are in the R categories; the projective space as a manifold is <em>Projective Geometry</em>; the general theory of compactifications is <em>Compactifications</em>.</p>
+<h2 id="the-one-point-compactification">The One-Point Compactification</h2>
+<p><strong>Definition.</strong> For a locally compact Hausdorff space $X$ the <strong>one-point compactification</strong> (Alexandroff compactification) is $X^{+}=X\cup\{\infty\}$ with the open sets of $X$ together with the sets $U\ni\infty$ with $X\setminus U$ compact.</p>
+<p><strong>Proposition (the axioms).</strong> For locally compact non-compact Hausdorff $X$, the space $X^{+}$ is compact and Hausdorff, $X$ is open dense in $X^{+}$, and $X^{+}$ has one more point.</p>
+<p><em>Proof.</em> An open cover of $X^{+}$ contains a neighbourhood $U$ of $\infty$ with $X\setminus U$ compact; finitely many members cover $X\setminus U$; together with $U$ they cover $X^{+}$. For Hausdorff separation of $x\neq\infty$ from $\infty$: take a compact neighbourhood $K$ of $x$; then $X\setminus K$ is a neighbourhood of $\infty$ disjoint from the interior of $K$. Density: a neighbourhood of $\infty$ has compact complement, not all of $X$.</p>
+<p><strong>Theorem (the one-point compactification of $\mathbb{R}^{n}$ is $S^{n}$).</strong> There is a homeomorphism
+$$
+(\mathbb{R}^{n})^{+}\xrightarrow{\ \sim\ }S^{n}\subset\mathbb{R}^{n+1}
+$$
+given by inverse stereographic projection on $\mathbb{R}^{n}$ and sending $\infty$ to the north pole.</p>
+<p><em>Proof.</em> The inverse stereographic projection
+$$
+\sigma^{-1}(u)=\Bigl(\frac{2u}{1+\lVert u\rVert^{2}},\ \frac{\lVert u\rVert^{2}-1}{1+\lVert u\rVert^{2}}\Bigr)\in S^{n}
+$$
+is a homeomorphism $\mathbb{R}^{n}\to S^{n}\setminus\{N\}$ and tends to $N$ as $\lVert u\rVert\to\infty$; extending by $\infty\mapsto N$ gives a continuous bijection from a compact space onto a compact Hausdorff space, hence a homeomorphism.</p>
+<p><strong>Uniqueness.</strong> The one-point compactification is unique up to homeomorphism; a compactification $Y$ of $\mathbb{R}^{n}$ admits a continuous surjection $Y\to(\mathbb{R}^{n})^{+}$ sending $Y\setminus\mathbb{R}^{n}$ to $\infty$.</p>
+<p><strong>The small cases.</strong> $n=0$: a point; $n=1$: $S^{1}$, the circle with $\infty$ joining the two ends of the line; $n=2$: $S^{2}$, the sphere of <em>The Unit Sphere $S^{2}$</em>; $n=3$: $S^{3}$, the sphere of <em>The Unit Sphere $S^{3}$ and the Hopf Fibration $S^{3}\to S^{2}$</em>; $n=4$: $S^{4}$.</p>
+<h2 id="the-projective-compactification">The Projective Compactification</h2>
+<p><strong>Definition.</strong> The <strong>projective compactification</strong> is the real projective space
+$$
+\mathbb{RP}^{n}=\bigl(\mathbb{R}^{n+1}\setminus\{0\}\bigr)/\mathbb{R}^{*}=\mathbb{R}^{n}\cup\mathbb{RP}^{n-1},
+$$
+where the affine chart $x_0\neq0$ is $\mathbb{R}^{n}$ with coordinates $(x_1/x_0,\dots,x_n/x_0)$ and the hyperplane $x_0=0$ is $\mathbb{RP}^{n-1}$, the <strong>hyperplane at infinity</strong>.</p>
+<p><strong>The cell decomposition.</strong> $\mathbb{RP}^{n}=\mathbb{RP}^{n-1}\cup\mathbb{R}^{n}$ inductively, and $\mathbb{R}^{n}=\mathbb{RP}^{n}\setminus\mathbb{RP}^{n-1}$ is a cell of dimension $n$; the cells are the sets of points whose first nonzero coordinate is the $k$-th, $k=0,\dots,n$. So there is one cell in every dimension $0,1,\dots,n$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>space</th>
+<th>cell count</th>
+<th>manifold</th>
+<th>orientable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$S^{n}$</td>
+<td>one 0-cell, one $n$-cell</td>
+<td>yes</td>
+<td>yes for all $n$</td>
+</tr>
+<tr>
+<td>$\mathbb{RP}^{n}$</td>
+<td>one cell each dimension $0,\dots,n$</td>
+<td>yes</td>
+<td>only for $n$ odd</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Homology.</strong> With integer coefficients,
+$$
+H_k(\mathbb{RP}^{n};\mathbb{Z})=
+\begin{cases}
+\mathbb{Z}, &amp; k=0,\\
+\mathbb{Z}/2, &amp; k\ \text{odd},\ 0&lt;k&lt;n,\\
+\mathbb{Z}, &amp; k=n,\ n\ \text{odd},\\
+0, &amp; \text{otherwise}.
+\end{cases}
+$$
+In particular $H_1(\mathbb{RP}^{n};\mathbb{Z})=\mathbb{Z}/2$ for $n\ge2$, and $H_n(\mathbb{RP}^{n};\mathbb{Z})=\mathbb{Z}$ only for odd $n$ (the non-orientability for even $n$). With $\mathbb{Z}/2$ coefficients, $H_k(\mathbb{RP}^{n};\mathbb{Z}/2)=\mathbb{Z}/2$ for $0\le k\le n$.</p>
+<p><strong>The Euler characteristic.</strong> $\chi(\mathbb{RP}^{n})=1$ for even $n$ and $0$ for odd $n$, from the cell decomposition with one cell in each dimension $0,\dots,n$. The characteristic is that of a point in even dimensions and of a circle in odd ones.</p>
+<p><strong>The fundamental group.</strong> $\pi_1(\mathbb{RP}^{n})=\mathbb{Z}/2$ for $n\ge2$, and $\pi_1(\mathbb{RP}^{n})=1$ only for $n=1$, where $\mathbb{RP}^{1}\cong S^{1}$. The universal cover of $\mathbb{RP}^{n}$ is $S^{n}$ with the antipodal action; the cover is twofold.</p>
+<p><strong>The line at infinity.</strong> $\mathbb{RP}^{n-1}$ is the hyperplane at infinity; a line of $\mathbb{R}^{n}$ has one point at infinity, the direction, and the directions are the points of $\mathbb{RP}^{n-1}$. The projective completion of an affine subspace is its projective closure.</p>
+<h2 id="the-two-compactifications-compared">The Two Compactifications Compared</h2>
+<p><strong>Proposition (not homeomorphic for $n\ge2$).</strong> $S^{n}$ and $\mathbb{RP}^{n}$ are not homeomorphic for $n\ge2$.</p>
+<p><em>Proof.</em> $S^{n}$ is simply connected for $n\ge2$, while $\pi_1(\mathbb{RP}^{n})=\mathbb{Z}/2$. Independently, for even $n$, $S^{n}$ is orientable and $\mathbb{RP}^{n}$ is not.</p>
+<p><strong>The exception $n=1$.</strong> Both compactifications are the circle: $S^{1}$ and $\mathbb{RP}^{1}\cong S^{1}$.</p>
+<p><strong>The boundary choice.</strong> $\mathbb{R}^{n}$ carries no boundary at infinity by itself: the sphere $S^{n-1}$ of directions is a radial model, the one-point compactification forgets the direction and the projective one records the line of the direction.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>compactification</th>
+<th>boundary</th>
+<th>dimension of boundary</th>
+<th>cells</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>closed ball $\overline{B^{n}}$</td>
+<td>$S^{n-1}$</td>
+<td>$n-1$</td>
+<td>boundary kept</td>
+</tr>
+<tr>
+<td>one-point $S^{n}$</td>
+<td>one point</td>
+<td>$0$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>projective $\mathbb{RP}^{n}$</td>
+<td>$\mathbb{RP}^{n-1}$</td>
+<td>$n-1$</td>
+<td>$n+1$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The maps between them.</strong> The collapsing map $S^{n}\to\mathbb{RP}^{n}$ identifies antipodal points; the map $S^{n-1}\to S^{n}$ that collapses the boundary of the ball to the point at infinity is the quotient by the boundary. The closed ball $\overline{B^{n}}$ is a compactification with boundary, and the two closed compactifications are its quotients: collapse the boundary to a point ($S^{n}$) or to $\mathbb{RP}^{n-1}$ ($\mathbb{RP}^{n}$).</p>
+<p><strong>The cases $n=2,3,4$.</strong> For $\mathbb{R}^{2}$: $(\mathbb{R}^{2})^{+}=S^{2}$ and $\mathbb{RP}^{2}$ (non-orientable, $\pi_1=\mathbb{Z}/2$, $\chi=1$); for $\mathbb{R}^{3}$: $S^{3}$ and $\mathbb{RP}^{3}$ (orientable, $\pi_1=\mathbb{Z}/2$, $\chi=0$); for $\mathbb{R}^{4}$: $S^{4}$ and $\mathbb{RP}^{4}$. The compactification of $\mathbb{C}^{4}$ is the complex one (<em>The Compactifications of $\mathbb{C}^{4}$</em>), and the present article is its real counterpart.</p>
+<p><strong>Summary.</strong> $\mathbb{R}^{n}$ has the one-point compactification $S^{n}$ (add a point) and the projective compactification $\mathbb{RP}^{n}$ (add the hyperplane $\mathbb{RP}^{n-1}$); the first is simply connected, the second has $\pi_1=\mathbb{Z}/2$, and the two are not homeomorphic for $n\ge2$, coinciding only at $n=1$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

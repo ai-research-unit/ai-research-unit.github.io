@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Alternating Forms, the Hodge Star and the Self-Dual Split on $\mathbb{R}^{4}$ — Biquaternion Universe</title>
+  <meta name="description" content="On the alternating forms have dimensions; the middle degree is six-dimensional. Given a metric and an orientation, the Hodge star acts on the -forms with…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-alternating-forms-the-hodge-star-and-the-self-dual-split-on-math0"><strong>The Alternating Forms, the Hodge Star and the Self-Dual Split on $\mathbb{R}^{4}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>On $\mathbb{R}^{4}$ the alternating forms have dimensions $1,4,6,4,1$; the middle degree $\Lambda^{2}(\mathbb{R}^{4})^{*}$ is six-dimensional. Given a metric and an orientation, the Hodge star acts on the $2$-forms with square $+1$ for the inertias $(4,0)$ and $(2,2)$, splitting $\Lambda^{2}$ into the two three-dimensional halves of the self-dual and anti-self-dual forms; for the Lorentzian inertia $(3,1)$ the square is $-1$ and there is no real split. This article treats $\Lambda^{2}(\mathbb{R}^{4})^{*}$, the Hodge star, the self-dual split, the Pfaffian and the dependence on the metric and the orientation. The space is <em>The n-Dimensional Real Vector Space</em> at $n=4$; the forms are <em>Bilinear Forms</em>; the two- and three-dimensional cases are <em>The Alternating Forms, the Volume Form and the Cross Product on $\mathbb{R}^{3}$</em>; the metric-independent structure is <em>The Exterior Square of $\mathbb{R}^{4}$, the Plücker Form and the Klein Quadric</em>; the geometry is <em>The Self-Dual and Anti-Self-Dual Geometry of $\mathbb{R}^{4}$</em>.</p>
+<h2 id="the-alternating-forms">The Alternating Forms</h2>
+<p><strong>The dimensions.</strong> $\dim\Lambda^{k}(\mathbb{R}^{4})^{*}=\binom{4}{k}$: $1,4,6,4,1$. In the standard coordinates a basis of $\Lambda^{2}$ is $e^t\wedge e^x$, $e^t\wedge e^y$, $e^t\wedge e^z$, $e^x\wedge e^y$, $e^x\wedge e^z$, $e^y\wedge e^z$; the volume form is $\operatorname{vol}=e^t\wedge e^x\wedge e^y\wedge e^z=dt\wedge dx\wedge dy\wedge dz$, and $\Lambda^{3}$ has basis the contractions of $\operatorname{vol}$.</p>
+<p><strong>The pairing on $\Lambda^{2}$.</strong> The wedge product of two $2$-forms is a $4$-form, so $\Lambda^{2}$ is a vector space of dimension $6$ with a symmetric bilinear form
+$$
+\omega\wedge\eta=\bigl(\omega,\eta\bigr)\operatorname{vol},
+$$
+it is symmetric and nondegenerate; the Hodge star below is the operator defined from this pairing together with the metric and the volume form.</p>
+<h2 id="the-hodge-star">The Hodge Star</h2>
+<p><strong>Definition.</strong> Let $g$ be a nondegenerate symmetric bilinear form on $\mathbb{R}^{4}$ (inertia $(p,q)$, $p+q=4$) and $\operatorname{vol}$ a volume form (an orientation and the volume normalisation of $g$). The <strong>Hodge star</strong> $\star:\Lambda^{k}\to\Lambda^{4-k}$ is defined by
+$$
+\alpha\wedge\star\beta=g(\alpha,\beta)\operatorname{vol},\qquad \alpha,\beta\in\Lambda^{k},
+$$
+where $g$ is extended to $\Lambda^{k}$.</p>
+<p><strong>The square.</strong> On $\Lambda^{2}$ the square of the star is
+$$
+\star^{2}=(-1)^{k(n-k)+q}=(-1)^{4+q}=(-1)^{q}\quad\text{on }\Lambda^{2}\ (\text{for }n=4,\ k=2,\ \text{inertia }(p,q)).
+$$
+Thus $\star^{2}=+1$ for $q$ even — in particular for the Euclidean $(4,0)$ and for the split $(2,2)$ — and $\star^{2}=-1$ for the Lorentzian $(3,1)$.</p>
+<p><strong>The involution at $(4,0)$.</strong> For the Euclidean metric $\star^{2}=+1$ on $\Lambda^{2}$, so $\star$ is an involution and $\Lambda^{2}$ splits as the direct sum of its eigenspaces
+$$
+\Lambda^{2}=\Lambda^{2}_{+}\oplus\Lambda^{2}_{-},\qquad \star\alpha=\pm\alpha,\qquad \dim\Lambda^{2}_{\pm}=3,
+$$
+the <strong>self-dual</strong> and <strong>anti-self-dual</strong> $2$-forms. In the standard basis
+$$
+\alpha^{+}=e^t\wedge e^x+e^y\wedge e^z,\quad e^t\wedge e^y+e^z\wedge e^x,\quad e^t\wedge e^z+e^x\wedge e^y
+$$
+are self-dual and the forms with the corresponding minus signs are anti-self-dual.</p>
+<p><strong>Why three and three.</strong> The form $(\omega,\eta)=\omega\wedge\eta/\operatorname{vol}$ is symmetric nondegenerate on $\Lambda^{2}$ (dimension $6$) and the eigenspaces of the involution $\star$ are the two halves, each of dimension $3$; the split is the decomposition of the $6$-dimensional space into two $3$-dimensional subspaces, the $\mathrm{SO}(4)$-invariant decomposition.</p>
+<p><strong>The exceptional isomorphism.</strong> $\mathfrak{so}(4)\cong\mathfrak{so}(3)\oplus\mathfrak{so}(3)$: the two factors act on the two halves $\Lambda^{2}_{\pm}$ by the standard three-dimensional representations, and the self-dual split is the geometric image of this isomorphism (<em>The Exterior Square of $\mathbb{R}^{4}$, the Plücker Form and the Klein Quadric</em>).</p>
+<h2 id="the-lorentzian-and-split-cases">The Lorentzian and Split Cases</h2>
+<p><strong>At $(3,1)$.</strong> For the Lorentzian metric $\star^{2}=-1$, so the star is a complex structure on $\Lambda^{2}$ and there is <strong>no real</strong> splitting into self-dual and anti-self-dual forms; the complexified $\Lambda^{2}\otimes\mathbb{C}$ splits into the $\pm i$-eigenspaces of the star, complex-dimensional $3$ each. This is the Hodge star of the Lorentzian metric of <em>The Euclidean and Lorentzian Metrics on $\mathbb{R}^{4}$</em>.</p>
+<p><strong>At $(2,2)$.</strong> For the split metric of inertia $(2,2)$ the star has $\star^{2}=+1$ and the real split exists again; the two halves are the self-dual and anti-self-dual forms of the split signature, and the geometry is <em>The Self-Dual and Anti-Self-Dual Geometry of $\mathbb{R}^{4}$</em>.</p>
+<p><strong>The dependence on the auxiliary data.</strong> The Hodge star depends on the metric $g$ and the volume form; the decomposition into $\Lambda^{2}_{\pm}$ depends on the conformal class of the metric (the star is invariant under the conformal rescaling of the metric in dimension $4$, when the volume form is rescaled accordingly: $\star$ is conformally invariant on $2$-forms in the middle dimension), and on the orientation. Reversing the orientation replaces $\star$ by $-\star$ and exchanges $\Lambda^{2}_{+}$ and $\Lambda^{2}_{-}$.</p>
+<h2 id="the-pfaffian">The Pfaffian</h2>
+<p><strong>Definition.</strong> For a $2$-form $\omega\in\Lambda^{2}(\mathbb{R}^{4})^{*}$,
+$$
+\omega\wedge\omega=\operatorname{Pf}(\omega)\operatorname{vol},\qquad \operatorname{Pf}(\omega)\in\mathbb{R},
+$$
+the <strong>Pfaffian</strong>; in a basis $\omega=\sum_{i&lt;j}\omega_{ij}e^{i}\wedge e^{j}$, $\operatorname{Pf}(\omega)=\omega_{tx}\omega_{yz}-\omega_{ty}\omega_{xz}+\omega_{tz}\omega_{xy}$.</p>
+<p><strong>The properties.</strong> The Pfaffian is a quadratic form on $\Lambda^{2}$ of inertia $(3,3)$; it is the invariant of the $2$-form under $\mathrm{SL}(4,\mathbb{R})$ and is independent of the metric and the orientation; it is the square root of the determinant of the antisymmetric matrix of $\omega$: $\det(\omega_{ij})=\operatorname{Pf}(\omega)^{2}$. The split of $\Lambda^{2}$ of the previous paragraphs is the metric-and-orientation split; the Pfaffian is the metric-independent structure (<em>The Exterior Square of $\mathbb{R}^{4}$, the Plücker Form and the Klein Quadric</em>).</p>
+<p><strong>Summary.</strong> $\Lambda(\mathbb{R}^{4})^{*}$ has dimensions $1,4,6,4,1$; the Hodge star of a metric and a volume form acts on $\Lambda^{2}$ with square $+1$ for the inertias $(4,0)$ and $(2,2)$ and $-1$ for $(3,1)$; at $(4,0)$ it gives the split $\Lambda^{2}=\Lambda^{2}_{+}\oplus\Lambda^{2}_{-}$ into the self-dual and anti-self-dual $2$-forms of dimension $3$ each, the image of $\mathfrak{so}(4)\cong\mathfrak{so}(3)\oplus\mathfrak{so}(3)$; at $(3,1)$ there is no real split; the Pfaffian $\omega\wedge\omega=\operatorname{Pf}(\omega)\operatorname{vol}$ is the metric-independent quadratic form of inertia $(3,3)$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

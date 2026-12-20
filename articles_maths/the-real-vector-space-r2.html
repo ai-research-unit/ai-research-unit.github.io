@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Real Vector Space $\mathbb{R}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="The plane is the set of ordered pairs of real numbers with coordinatewise addition and scalar multiplication; as a real vector space it has dimension.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-real-vector-space-math0"><strong>The Real Vector Space $\mathbb{R}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The plane $\mathbb{R}^{2}$ is the set of ordered pairs of real numbers with coordinatewise addition and scalar multiplication; as a real vector space it has dimension $2$. This article fixes the space and its linear structure alone: the basis and coordinates, the dual and the pairing, the forms, the endomorphisms, the tensor and exterior powers. No product of two vectors and no complex structure is defined here; the algebra structures on the same set belong to <em>Split-Complex Numbers</em> and <em>Dual Numbers</em>, and the complex structure belongs to Part VII.</p>
+<h2 id="the-space-the-basis-and-the-coordinates">The Space, the Basis and the Coordinates</h2>
+<p><strong>Definition.</strong> $\mathbb{R}^{2}=\{(x_{1},x_{2}):x_{i}\in\mathbb{R}\}$ with
+$$
+(x_{1},x_{2})+(y_{1},y_{2})=(x_{1}+y_{1},x_{2}+y_{2}),\qquad \lambda(x_{1},x_{2})=(\lambda x_{1},\lambda x_{2}).
+$$</p>
+<p><strong>The standard basis.</strong> $e_{1}=(1,0)$, $e_{2}=(0,1)$; every $x\in\mathbb{R}^{2}$ is uniquely $x=x_{1}e_{1}+x_{2}e_{2}$, and $x_{1},x_{2}$ are its coordinates. A basis change is a matrix $P\in\mathrm{GL}_{2}(\mathbb{R})$, and the coordinates transform by $x\mapsto P^{-1}x$.</p>
+<p><strong>Dimension.</strong> $\dim_{\mathbb{R}}\mathbb{R}^{2}=2$: every basis has two elements, and $\mathbb{R}^{2}\cong\mathbb{R}^{m}$ as real vector spaces if and only if $m=2$.</p>
+<p><strong>Linear structure and no product.</strong> $\mathbb{R}^{2}$ is an abelian group under addition and a real vector space of dimension $2$; no bilinear map $\mathbb{R}^{2}\times\mathbb{R}^{2}\to\mathbb{R}^{2}$ is part of the definition. The bilinear maps that are used are derived from forms and from the determinant: the oriented area $(u,v)\mapsto\det(u,v)$ and the wedge $u\wedge v\in\Lambda^{2}\mathbb{R}^{2}$ (<em>The Alternating Forms, the Determinant and the Oriented Area on $\mathbb{R}^{2}$</em>).</p>
+<p><strong>Linear maps.</strong> $\operatorname{End}(\mathbb{R}^{2})=M_{2}(\mathbb{R})$ of dimension $4$; the invertible ones form $\mathrm{GL}_{2}(\mathbb{R})$, with two components cut by the sign of the determinant (<em>The Endomorphisms of $\mathbb{R}^{2}$ and Their Canonical Forms</em>, <em>The Matrix Groups on $\mathbb{R}^{2}$</em>).</p>
+<h2 id="the-dual-the-forms-and-the-endomorphisms">The Dual, the Forms and the Endomorphisms</h2>
+<p><strong>The dual and the pairing.</strong> $(\mathbb{R}^{2})^{*}=\operatorname{Hom}_{\mathbb{R}}(\mathbb{R}^{2},\mathbb{R})$ has the dual basis $e^{1},e^{2}$ with $e^{i}(e_{j})=\delta^{i}_{j}$, and every functional is $x\mapsto a_{1}x_{1}+a_{2}x_{2}$. The evaluation $(f,x)\mapsto f(x)$ is a pairing that needs no form; the identification of $(\mathbb{R}^{2})^{*}$ with $\mathbb{R}^{2}$ through a bilinear form is a choice (<em>The Dual Pairing and the Adjoint on $\mathbb{R}^{2}$</em>).</p>
+<p><strong>The forms.</strong> $\operatorname{Bil}(\mathbb{R}^{2})=M_{2}(\mathbb{R})$ of dimension $4=3+1$: the symmetric forms have dimension $3$ and are classified by the inertia $(2,0)$, $(1,1)$, $(0,2)$ (with the rank-one and zero degenerate cases); the alternating forms have dimension $1$ and are the multiples of $\det$ (<em>The Bilinear and Quadratic Forms on $\mathbb{R}^{2}$</em>, <em>The Alternating Forms, the Determinant and the Oriented Area on $\mathbb{R}^{2}$</em>).</p>
+<p><strong>The endomorphisms.</strong> The characteristic polynomial of $A\in M_{2}(\mathbb{R})$ is $t^{2}-(\operatorname{tr}A)t+\det A$; real roots give invariant lines and a diagonal or Jordan form, a non-real conjugate pair gives a rotation-dilation block with no invariant line (<em>The Endomorphisms of $\mathbb{R}^{2}$ and Their Canonical Forms$</em>).</p>
+<p><strong>The tensor and exterior powers.</strong> $\mathbb{R}^{2}\otimes\mathbb{R}^{2}$ has dimension $4$ and splits as $\operatorname{Sym}^{2}\oplus\Lambda^{2}$ of dimensions $3+1$; $\Lambda^{j}\mathbb{R}^{2}$ has dimensions $1,2,1$ for $j=0,1,2$ (<em>The Tensor Powers on $\mathbb{R}^{2}$</em>, <em>The Exterior Powers on $\mathbb{R}^{2}$</em>).</p>
+<h2 id="the-involutions-the-topology-and-the-geometries">The Involutions, the Topology and the Geometries</h2>
+<p><strong>The involutions.</strong> An endomorphism $A$ with $A^{2}=I$ splits $\mathbb{R}^{2}=V_{+}\oplus V_{-}$; the types are $(2,0)$ ($I$), $(0,2)$ ($-I$) and $(1,1)$ (a splitting of the plane into two complementary lines), the orthogonal $(1,1)$ case being the reflection in a line (<em>The Involutions of $\mathbb{R}^{2}$</em>).</p>
+<p><strong>The complex structure.</strong> An endomorphism $J$ with $J^{2}=-I$ exists on $\mathbb{R}^{2}$, for instance $J(x_{1},x_{2})=(-x_{2},x_{1})$, and makes $\mathbb{R}^{2}$ a complex line; the complex study belongs to Part VII and is not developed in this category.</p>
+<p><strong>The topology and the analysis.</strong> The Euclidean topology of the norm; $\mathbb{R}^{2}$ is complete, contractible and locally compact, with unit sphere $S^{1}$ (<em>The Topology of $\mathbb{R}^{2}$</em>, <em>The Unit Circle $S^{1}$</em>); the one-point compactification is $S^{2}$ and the projective compactification is $\mathbb{RP}^{2}$ (<em>The Compactifications of $\mathbb{R}^{2}$</em>); the Fourier transform and the differential calculus on the plane are <em>Fourier Analysis on $\mathbb{R}^{2}$</em> and <em>Differential Calculus on $\mathbb{R}^{2}$</em>.</p>
+<p><strong>The geometries.</strong> The flat metrics of inertia $(2,0)$ and $(1,1)$ on $\mathbb{R}^{2}$ are <em>The Euclidean Plane</em> and <em>The Lorentzian Plane</em>.</p>
+<p><strong>Summary.</strong> $\mathbb{R}^{2}$ is the real vector space of dimension $2$, with standard basis $e_{1},e_{2}$, dual $(\mathbb{R}^{2})^{*}$ of dimension $2$, bilinear forms of dimension $4=3+1$, endomorphisms $M_{2}(\mathbb{R})$ of dimension $4$ with characteristic polynomial of degree $2$, tensor square of dimension $4=3+1$ and exterior algebra of dimension $4$; no product and no complex structure is developed here.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

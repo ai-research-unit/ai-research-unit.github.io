@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dual Pairing and the Adjoint on $\mathbb{R}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="On the dual has dimension, the evaluation pairing is the canonical bilinear map, and the transpose of an endomorphism is an endomorphism of the dual. Once…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dual-pairing-and-the-adjoint-on-math0"><strong>The Dual Pairing and the Adjoint on $\mathbb{R}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>On $\mathbb{R}^{2}$ the dual $(\mathbb{R}^{2})^{*}$ has dimension $2$, the evaluation pairing is the canonical bilinear map $(\mathbb{R}^{2})^{*}\times\mathbb{R}^{2}\to\mathbb{R}$, and the transpose of an endomorphism is an endomorphism of the dual. Once a nondegenerate bilinear form is fixed, the adjoint $T^{*}$ is defined by $b(Tx,y)=b(x,T^{*}y)$ and is $G^{-1}T^{\mathsf T}G$. This article treats these objects at $n=2$ for the Euclidean form of inertia $(2,0)$ and the hyperbolic form of inertia $(1,1)$. The space is <em>The Real Vector Space $\mathbb{R}^{2}$</em>; the general theory is <em>The Dual Pairing and the Adjoint</em>.</p>
+<h2 id="the-dual-space-and-the-pairing">The Dual Space and the Pairing</h2>
+<p><strong>The dual.</strong> $(\mathbb{R}^{2})^{*}=\operatorname{Hom}_{\mathbb{R}}(\mathbb{R}^{2},\mathbb{R})$, of dimension $2$; a functional is $f(x)=a_{1}x_{1}+a_{2}x_{2}$ for a unique pair $(a_{1},a_{2})$, and the dual basis $e^{1},e^{2}$ satisfies $e^{i}(e_{j})=\delta^{i}_{j}$.</p>
+<p><strong>The pairing.</strong> $(f,x)\mapsto f(x)$ is bilinear and nondegenerate: if $f(x)=0$ for all $x$ then $f=0$, and if $f(x)=0$ for all $f$ then $x=0$. It needs no form and no identification of the dual with the space.</p>
+<p><strong>The matrix form.</strong> In the standard basis a functional is a row vector $(a_{1},a_{2})$ and $f(x)=(a_{1},a_{2})\binom{x_{1}}{x_{2}}$, so the dual is the space of rows and the space is the space of columns. Under a basis change $P$ the dual basis changes by $(P^{\mathsf T})^{-1}$.</p>
+<p><strong>Annihilators.</strong> For a subspace $U\subset\mathbb{R}^{2}$ the annihilator $U^{\circ}=\{f:f|_{U}=0\}$ has dimension $2-\dim U$: a line annihilates a line in the dual plane (the <strong>dual line</strong>), and $\{0\}$ annihilates everything, $\mathbb{R}^{2}$ annihilates only $0$ (<em>The Subspaces of $\mathbb{R}^{2}$</em>).</p>
+<p><strong>The transpose.</strong> For $T\in\operatorname{End}(\mathbb{R}^{2})$ the transpose $T^{\mathsf T}:(\mathbb{R}^{2})^{*}\to(\mathbb{R}^{2})^{*}$ is $f\mapsto f\circ T$; its matrix in the dual basis is the transpose of the matrix of $T$ in the standard basis. The transpose reverses products, $(ST)^{\mathsf T}=T^{\mathsf T}S^{\mathsf T}$, and has the same determinant and characteristic polynomial as $T$.</p>
+<h2 id="the-adjoint-relative-to-a-form">The Adjoint Relative to a Form</h2>
+<p><strong>Definition.</strong> Let $G$ be the matrix of a nondegenerate symmetric bilinear form $b$ (inertia $(2,0)$ or $(1,1)$). The <strong>adjoint</strong> of $T$ relative to $b$ is the unique endomorphism $T^{*}$ with
+$$
+b(Tx,y)=b(x,T^{*}y)\quad\text{for all }x,y\in\mathbb{R}^{2},
+$$
+and in coordinates $T^{*}=G^{-1}T^{\mathsf T}G$.</p>
+<p><strong>The Euclidean case.</strong> $G=I_{2}$: $T^{*}=T^{\mathsf T}$. The self-adjoint endomorphisms are the symmetric $2\times2$ matrices, a space of dimension $3$; the adjoint of a rotation-dilation block $\begin{pmatrix}a&amp;-b\\ b&amp;a\end{pmatrix}$ is its transpose $\begin{pmatrix}a&amp;b\\ -b&amp;a\end{pmatrix}$. A map is orthogonal iff $T^{*}T=I$, i.e. $T^{\mathsf T}T=I$: the group $\mathrm{O}(2)$, the rotations and reflections (<em>The Matrix Groups on $\mathbb{R}^{2}$</em>).</p>
+<p><strong>The hyperbolic case.</strong> $G=\begin{pmatrix}1&amp;0\\ 0&amp;-1\end{pmatrix}$ of inertia $(1,1)$: if $T=\begin{pmatrix}\alpha&amp;\beta\\ \gamma&amp;\delta\end{pmatrix}$ then $T^{*}=\begin{pmatrix}\alpha&amp;-\gamma\\ -\beta&amp;\delta\end{pmatrix}$. The self-adjoint $T$ satisfy $\beta=-\gamma$; the maps with $T^{*}T=I$ form $\mathrm{O}(1,1)$, the hyperbolic rotations and the reflections in the null or non-null directions.</p>
+<p><strong>The symmetric and skew parts.</strong> Every $T$ splits relative to a form as $T=\tfrac12(T+T^{*})+\tfrac12(T-T^{*})$, a $b$-self-adjoint and a $b$-skew part; for the Euclidean form these are the symmetric and the skew-symmetric matrices, the skew part being $a\begin{pmatrix}0&amp;-1\\ 1&amp;0\end{pmatrix}$, the infinitesimal rotations $\mathfrak{so}(2)$ of dimension $1$.</p>
+<h2 id="the-adjoint-the-dual-and-the-lines">The Adjoint, the Dual and the Lines</h2>
+<p><strong>The identification.</strong> The form $b$ gives the isomorphism $\flat:\mathbb{R}^{2}\to(\mathbb{R}^{2})^{*}$, $x\mapsto b(x,\cdot)$; in matrix terms $x\mapsto Gx$ (as a row $x^{\mathsf T}G$). The adjoint $T^{*}$ is the endomorphism making the diagram with $\flat$ commute: $T^{*}=(\flat)^{-1}\circ T^{\mathsf T}\circ\flat$. In the Euclidean case $\flat$ is the identity of columns and rows; in the hyperbolic case it flips the sign of the second coordinate.</p>
+<p><strong>The dual line and the orthogonal complement.</strong> For a line $U$ and the form $G$, the annihilator $U^{\circ}$ is identified through $\flat$ with the $G$-orthogonal complement $U^{\perp}$: the line is the set of $G$-orthogonal vectors to $U$. In the plane, $U^{\perp}$ is a line; it equals $U$ exactly for the null lines of the $(1,1)$ form.</p>
+<p><strong>Examples.</strong> The transpose of a reflection in a line is the reflection in the line (a reflection is symmetric); the transpose of a rotation by $\theta$ is the rotation by $-\theta$; the adjoint of a hyperbolic rotation $\begin{pmatrix}\cosh t&amp;\sinh t\\ \sinh t&amp;\cosh t\end{pmatrix}$ is itself, while the Lorentzian skew maps are the multiples of $\begin{pmatrix}0&amp;1\\ 1&amp;0\end{pmatrix}$.</p>
+<p><strong>Summary.</strong> On $\mathbb{R}^{2}$ the dual has dimension $2$ with the canonical evaluation pairing and the annihilator of a line is a dual line; the transpose is the dual map; relative to a form of inertia $(2,0)$ or $(1,1)$ the adjoint is $T^{*}=G^{-1}T^{\mathsf T}G$, the Euclidean adjoint being the transpose and the hyperbolic adjoint flipping the sign of the off-diagonal entries.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

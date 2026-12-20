@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complex Structure $J$ on $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="The space is a complex vector space, and this article records what its complex scalars do when the same set is read over the real numbers. The operator is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complex-structure-math0-on-math1"><strong>The Complex Structure $J$ on $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The space $\mathbb{C}^{3}$ is a complex vector space, and this article records what its complex scalars do when the same set is read over the real numbers. The operator
+$$
+J(Q)=iQ
+$$
+is multiplication by the scalar imaginary $i$. It is the datum that carries the complex scalars, and it satisfies $J^2=-I$. No product of two elements is used.</p>
+<p>The space is <em>The Complex Three-Dimensional Space</em>; the linear and antilinear maps classified by $J$ are <em>The Antilinear Maps on $\mathbb{C}^{3}$</em> and <em>The Endomorphisms of $\mathbb{C}^{3}$</em>; the real reading is <em>The Realification of $\mathbb{C}^{3}$</em>.</p>
+<h2 id="the-operator-math10">The Operator $J$</h2>
+<p><strong>Definition.</strong> For every $Q\in\mathbb{C}^{3}$, $J(Q)=iQ$.</p>
+<p><strong>Proposition (properties).</strong> The map $J$ is $\mathbb{C}$-linear and $\mathbb{R}$-linear, satisfies $J^2=-I$, and is multiplication by $i$.</p>
+<p><em>Proof.</em> Multiplication by the scalar $i$ commutes with every complex scalar, so $J(\lambda Q)=i\lambda Q=\lambda iQ=\lambda J(Q)$; in particular it is real-linear. Applying it twice gives $J^2(Q)=i^2Q=-Q$.</p>
+<p><strong>In complex coordinates.</strong> $J$ multiplies each coordinate by $i$:
+$$
+J(Q_1,Q_2,Q_3)=(iQ_1,iQ_2,iQ_3).
+$$</p>
+<p><strong>In real coordinates.</strong> Writing $Q_j=q_j+iq'_j$, the operator acts on each coordinate plane by
+$$
+J:(q_j,q'_j)\longmapsto(-q'_j,q_j).
+$$
+In the real basis $e_x,ie_x,e_y,ie_y,e_z,ie_z$, the matrix of $J$ is block diagonal with three copies of $\begin{pmatrix}0&amp;-1\\1&amp;0\end{pmatrix}$.</p>
+<p><strong>The complex structure.</strong> A real-linear operator $J$ with $J^2=-I$ is a complex structure. The complex scalars are recovered from $J$ by $\lambda=q+iq'$ acting as $qI+q'J$.</p>
+<h2 id="linear-and-antilinear-maps">Linear and Antilinear Maps</h2>
+<p><strong>Definition.</strong> Let $T:\mathbb{C}^{3}\to\mathbb{C}^{3}$ be $\mathbb{R}$-linear. It is <strong>$\mathbb{C}$-linear</strong> if $T(\lambda Q)=\lambda T(Q)$ for all $\lambda\in\mathbb{C}$ and all $Q$, and <strong>$\mathbb{C}$-antilinear</strong> if $T(\lambda Q)=\bar\lambda T(Q)$ for all $\lambda$ and $Q$.</p>
+<p><strong>Theorem (commutation with $J$).</strong> A real-linear $T$ is $\mathbb{C}$-linear if and only if $TJ=JT$, and $\mathbb{C}$-antilinear if and only if $TJ=-JT$.</p>
+<p><em>Proof.</em> The case $\lambda=i$ of complex linearity is $T(iQ)=iT(Q)$, that is $TJ=JT$; the case $\lambda=i$ of antilinearity is $T(iQ)=-iT(Q)$, that is $TJ=-JT$. Since $T$ is real-linear, either case extends to all $\lambda=a+ib$ by $T((a+ib)Q)=aT(Q)+bT(iQ)$.</p>
+<p><strong>The two spaces of maps.</strong> The complex-linear endomorphisms form the complex algebra $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{3})\cong\mathsf{M}_3(\mathbb{C})$, of real dimension $18$. The antilinear maps form a complementary real subspace of the same real dimension $18$: every antilinear $T$ is $T=A\circ\bar{\cdot}$ with $A$ complex-linear and $\bar{\cdot}$ the coordinate conjugation. The sum is the whole real endomorphism algebra $\operatorname{End}_{\mathbb{R}}(\mathbb{C}^{3})\cong\mathsf{M}_6(\mathbb{R})$, of real dimension $36$.</p>
+<p><strong>Decomposition.</strong> For any real-linear $T$, put
+$$
+T_{+}=\tfrac12(T-JTJ),\qquad T_{-}=\tfrac12(T+JTJ).
+$$
+Then $T=T_++T_-$, $T_+$ commutes with $J$ and is complex-linear, and $T_-$ anticommutes with $J$ and is antilinear. The decomposition is unique: a map that is both complex-linear and antilinear vanishes.</p>
+<h2 id="the-real-reading-and-the-real-form">The Real Reading and the Real Form</h2>
+<p>Read over $\mathbb{R}$, the space is $\mathbb{R}^{6}$, with the real basis $e_x,ie_x,e_y,ie_y,e_z,ie_z$ and the six real coordinates $q_j,q'_j$. In this reading the scalar multiplication is by real scalars only, and $J$ is part of the data.</p>
+<p>The <strong>real form</strong> is the real subspace
+$$
+V_{\mathbb{R}}=\{q_1e_x+q_2e_y+q_3e_z:q_1,q_2,q_3\in\mathbb{R}\},
+$$
+of real dimension $3$. Its complexification is the whole space. The coordinate conjugation $\bar{\cdot}$ fixes $V_{\mathbb{R}}$ and sends $J$ to $-J$; a complex-linear operator is defined over $\mathbb{R}$ when it commutes with $\bar{\cdot}$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$J(Q)=iQ$ is $\mathbb{C}$-linear and $\mathbb{R}$-linear, and $J^2=-I$.</li>
+<li>A real-linear map is complex-linear exactly when $TJ=JT$ and antilinear exactly when $TJ=-JT$.</li>
+<li>The real endomorphism algebra splits into the complex-linear and antilinear spaces of real dimensions $18$ and $18$.</li>
+<li>Over $\mathbb{R}$ the space has real dimension $6$; its real form has real dimension $3$ and is the fixed set of the coordinate conjugation.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$J(Q)=iQ$</td>
+<td>the complex structure, multiplication by $i$</td>
+</tr>
+<tr>
+<td>$TJ=JT$</td>
+<td>complex lineality of a real-linear map</td>
+</tr>
+<tr>
+<td>$TJ=-JT$</td>
+<td>antilinearity of a real-linear map</td>
+</tr>
+<tr>
+<td>$T_{\pm}=\tfrac12(T\mp JTJ)$</td>
+<td>the complex-linear and antilinear parts</td>
+</tr>
+<tr>
+<td>$\bar{\cdot}$</td>
+<td>the coordinate conjugation</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the space and the basis.</li>
+<li><a href="the-antilinear-maps-on-c3.html">The Antilinear Maps on $\mathbb{C}^{3}$</a>, for the antilinear operators.</li>
+<li><a href="the-realification-of-c3.html">The Realification of $\mathbb{C}^{3}$</a>, for the real reading.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The n-Dimensional Real Vector Space — Biquaternion Universe</title>
+  <meta name="description" content="The space is the set of ordered -tuples of real numbers with coordinatewise addition and scalar multiplication. This article fixes the space and its…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-n-dimensional-real-vector-space"><strong>The n-Dimensional Real Vector Space</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The space $\mathbb{R}^{n}$ is the set of ordered $n$-tuples of real numbers with coordinatewise addition and scalar multiplication. This article fixes the space and its linear structure alone. No product of two elements is defined here, and no algebra structure on the underlying set is developed: the algebras that live on $\mathbb{R}$, $\mathbb{R}^{2}$ and $\mathbb{R}^{4}$ belong to their own categories, and the three real space categories R2 space, R3 space and R4 space cite this article at $n=2,3,4$.</p>
+<h2 id="the-space-and-its-basis">The Space and Its Basis</h2>
+<p><strong>Definition.</strong> For $n\ge1$ the <strong>$n$-dimensional real vector space</strong> is the set
+$$
+\mathbb{R}^{n}=\{(x_1,\dots,x_n):x_i\in\mathbb{R}\},
+$$
+with addition $x+y=(x_1+y_1,\dots,x_n+y_n)$ and scalar multiplication $\lambda x=(\lambda x_1,\dots,\lambda x_n)$.</p>
+<p><strong>The standard basis.</strong> The vectors $e_1,\dots,e_n$, with $e_i$ the $n$-tuple whose $i$-th coordinate is $1$ and the others $0$, form a basis: the $e_i$ span, and $\sum_i \lambda_i e_i=0$ implies $\lambda_i=0$ for each $i$.</p>
+<p><strong>The generic element.</strong> Every $x\in\mathbb{R}^{n}$ is written uniquely as
+$$
+x=\sum_{i=1}^{n}x_i e_i,\qquad x_i\in\mathbb{R}.
+$$
+The numbers $x_i$ are the <strong>coordinates</strong> of $x$ in the standard basis. The map $\mathbb{R}^{n}\to\mathbb{R}^{n}$ that sends $x$ to its coordinate vector is the identity in the standard basis; in any other basis the coordinates are related by the change-of-basis matrix, an element of $\mathrm{GL}_n(\mathbb{R})$ (<em>Linear Maps and Matrices</em>, <em>The General Linear Group</em>).</p>
+<p><strong>Dimension.</strong> $\mathbb{R}^{n}$ has dimension $n$ over $\mathbb{R}$: any basis has $n$ elements, and $\mathbb{R}^{n}\cong\mathbb{R}^{m}$ as real vector spaces if and only if $n=m$. Over $\mathbb{Q}$ the same set is a vector space of infinite dimension (it contains $\mathbb{R}$ itself); the dimension statement is over $\mathbb{R}$ and the scalar field is always named.</p>
+<p><strong>The trivial cases.</strong> $\mathbb{R}^{0}=\{0\}$ is the zero space; $\mathbb{R}^{1}=\mathbb{R}$ is the real line (<em>The Real Numbers</em>). The space $\mathbb{R}^{n}$ for $n=2,3,4$ is the object of the categories R2 space, R3 space and R4 space.</p>
+<h2 id="linear-structure-and-no-product">Linear Structure and No Product</h2>
+<p><strong>Addition and scaling.</strong> $\mathbb{R}^{n}$ is an abelian group under addition, with zero $0$ and inverse $-x$; the scalar multiplication is a group action of $(\mathbb{R},+)$ by group endomorphisms of the additive group, and it distributes over both operations. The eight vector-space axioms are those of <em>Vector Spaces: A General Introduction</em>.</p>
+<p><strong>No multiplication.</strong> No bilinear map $\mathbb{R}^{n}\times\mathbb{R}^{n}\to\mathbb{R}^{n}$ is part of the definition, and no unital associative algebra structure is developed in this article or in the three R categories. The algebras over $\mathbb{R}$ that exist on the same underlying sets are cited to their categories: $\mathbb{R}$ (<em>Real Numbers</em>), $\mathbb{C}$, $\mathbb{C}^{\mathrm{spl}}$, $\mathbb{C}^{\mathrm{dln}}$ on $\mathbb{R}^{2}$ (<em>Complex Numbers</em>, <em>Split-Complex Numbers</em>, <em>Dual Numbers</em>), $\mathbb{H}$ and $\mathbb{H}^{\mathrm{spl}}$ on $\mathbb{R}^{4}$ (<em>Quaternions</em>, <em>Split-Quaternions</em>). Bilinear maps derived from forms, an orientation, a metric or a bracket — the area form, the cross product, the wedge, the Lie bracket — are structure on the space and not algebras in the sense of Part I.</p>
+<p><strong>Subspaces.</strong> A <strong>subspace</strong> is a subset closed under addition and scalar multiplication; the subspaces ordered by inclusion form a lattice under intersection and sum, with $\dim(U+W)+\dim(U\cap W)=\dim U+\dim W$ (<em>The Subspaces of $\mathbb{R}^{n}$</em>).</p>
+<h2 id="the-dual-and-the-pairing">The Dual and the Pairing</h2>
+<p><strong>The dual space.</strong> The <strong>dual</strong> $(\mathbb{R}^{n})^{*}=\operatorname{Hom}_{\mathbb{R}}(\mathbb{R}^{n},\mathbb{R})$ has the dual basis $e^1,\dots,e^n$ with $e^i(e_j)=\delta^i_j$. Every functional is $x\mapsto\sum_i a_i x_i$ for a unique $a\in\mathbb{R}^{n}$, so $(\mathbb{R}^{n})^{*}\cong\mathbb{R}^{n}$.</p>
+<p><strong>The natural pairing.</strong> The evaluation $(f,x)\mapsto f(x)$ is a bilinear map $(\mathbb{R}^{n})^{*}\times\mathbb{R}^{n}\to\mathbb{R}$ that needs no form. The identification of $(\mathbb{R}^{n})^{*}$ with $\mathbb{R}^{n}$ through a bilinear form is a choice made in <em>Bilinear Forms</em>: the Euclidean form gives $a\mapsto a^{\mathsf T}$, and a change of basis transforms the dual basis by the inverse transpose.</p>
+<p><strong>The transpose.</strong> A linear map $T:\mathbb{R}^{n}\to\mathbb{R}^{n}$ has the transpose $T^{\mathsf T}:(\mathbb{R}^{n})^{*}\to(\mathbb{R}^{n})^{*}$, $f\mapsto f\circ T$, with matrix the transpose of that of $T$ in the dual bases. The adjoint $T^{*}$ relative to a form requires the form and is defined in <em>The Adjoint of an Endomorphism</em>.</p>
+<h2 id="forms-groups-topology-analysis">Forms, Groups, Topology, Analysis</h2>
+<p><strong>The forms.</strong> A bilinear form on $\mathbb{R}^{n}$ is a matrix $G\in M_n(\mathbb{R})$; the symmetric ones are classified over $\mathbb{R}$ by their inertia $(p,q)$, $p+q=\operatorname{rank} G$ (<em>Bilinear Forms</em>, <em>Quadratic Forms and Polarisation</em>). The Euclidean form of inertia $(n,0)$ and the Lorentzian forms of inertia $(n-1,1)$ are the two that the three R categories use; the Euclidean form is positive definite.</p>
+<p><strong>The endomorphisms and the classical groups.</strong> $\operatorname{End}_{\mathbb{R}}(\mathbb{R}^{n})\cong M_n(\mathbb{R})$ of dimension $n^{2}$ (<em>Endomorphisms of a Linear Space</em>, <em>The Matrix Algebra $M_n(\mathbb{R})$</em>). The invertible endomorphisms form $\mathrm{GL}_n(\mathbb{R})$, with two components cut by the sign of the determinant; $\mathrm{O}(n)$ and $\mathrm{SO}(n)$ are the subgroups preserving the Euclidean form; $\mathrm{SL}_n(\mathbb{R})$ is the kernel of the determinant and is not defined by a form (<em>Matrix Groups and Classical Groups</em>).</p>
+<p><strong>The tensor and exterior powers.</strong> $\mathbb{R}^{n}\otimes\mathbb{R}^{n}$ has dimension $n^{2}$ and splits as $\operatorname{Sym}^{2}\oplus\Lambda^{2}$ of dimensions $\frac{n(n+1)}{2}$ and $\frac{n(n-1)}{2}$; $\Lambda^{k}\mathbb{R}^{n}$ has dimension $\binom{n}{k}$ (<em>Tensor Powers and the Free Algebra</em>, <em>Exterior Powers</em>).</p>
+<p><strong>Topology.</strong> $\mathbb{R}^{n}$ carries the Euclidean topology of the norm $\lVert x\rVert=\bigl(\sum_i x_i^{2}\bigr)^{1/2}$; all norms on $\mathbb{R}^{n}$ are equivalent, so the topology is canonical. $\mathbb{R}^{n}$ is contractible, complete, locally compact and second countable, with unit sphere $S^{n-1}$ (<em>The Topology of $\mathbb{R}^{n}$</em>).</p>
+<p><strong>Analysis.</strong> Vector-valued functions on intervals, the differential, the inverse and implicit function theorems in $n$ variables, the Laplacian and the Fourier transform are <em>Analysis on Linear Spaces</em> and <em>Fourier Analysis on Euclidean Spaces</em>.</p>
+<h2 id="the-involutions-and-the-complexifications">The Involutions and the Complexifications</h2>
+<p><strong>The involutions.</strong> An endomorphism $A$ with $A^{2}=I$ splits the space as $V=V_+\oplus V_-$ with $V_\pm=\ker(A\mp I)$; the classification by $(\dim V_+,\dim V_-)$ is <em>The Involutions of $\mathbb{R}^{n}$ and Their Fixed Spaces</em>.</p>
+<p><strong>The complex structure.</strong> An endomorphism $J$ with $J^{2}=-I$ exists if and only if $n$ is even, since it makes $\mathbb{R}^{n}$ a complex vector space of dimension $n/2$; for odd $n$ none exists (<em>The Absence of a Complex Structure on $\mathbb{R}^{3}$</em>).</p>
+<p><strong>The complexification.</strong> The complexification is $\mathbb{R}^{n}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}^{n}$, of real dimension $2n$ and complex dimension $n$ (<em>Extension of Scalars</em>). The realification of $\mathbb{C}^{n}$ is $\mathbb{R}^{2n}$; the space $\mathbb{C}^{4}$ as a space belongs to Part VII (<em>The Space $\mathbb{C}^{4}$</em>).</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Tensor Powers on $\mathbb{R}^{4}$ — Biquaternion Universe</title>
+  <meta name="description" content="The tensor square has dimension and splits as the symmetric part of dimension and the alternating part of dimension; the tensor algebra is the free…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-tensor-powers-on-math0"><strong>The Tensor Powers on $\mathbb{R}^{4}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The tensor square $\mathbb{R}^{4}\otimes\mathbb{R}^{4}$ has dimension $16$ and splits as the symmetric part of dimension $10$ and the alternating part of dimension $6$; the tensor algebra is the free associative algebra on four generators; and the tensor square of the dual, the alternating tensors and the endomorphisms are all tied by the metric and the Hodge star. This article treats the tensor powers, the symmetric and alternating decomposition, the tensor algebra and $\mathbb{R}^{4}\otimes(\mathbb{R}^{4})^{*}\cong\operatorname{End}(\mathbb{R}^{4})$. The space is <em>The Real Vector Space $\mathbb{R}^{4}$</em>; the general theory is <em>Tensor Powers and the Free Algebra</em>.</p>
+<h2 id="the-tensor-square">The Tensor Square</h2>
+<p><strong>Definition.</strong> $\mathbb{R}^{4}\otimes\mathbb{R}^{4}$ is spanned by the symbols $u\otimes v$, bilinear; it has dimension $4\cdot4=16$, with basis $e_{i}\otimes e_{j}$ ($1\le i,j\le4$); an element is a $4\times4$ array of coefficients.</p>
+<p><strong>The transposition and the split.</strong> The swap $\tau(u\otimes v)=v\otimes u$ is an involution of the $16$-dimensional space; its eigenspaces are
+$$
+\operatorname{Sym}^{2}(\mathbb{R}^{4}),\quad \dim 10,\qquad \Lambda^{2}(\mathbb{R}^{4}),\quad \dim 6,
+$$
+and $\mathbb{R}^{4}\otimes\mathbb{R}^{4}=\operatorname{Sym}^{2}\oplus\Lambda^{2}$, $16=10+6$. The symmetric tensors are the symmetric $4\times4$ matrices ($\dim\frac{4\cdot5}{2}=10$); the alternating tensors are the skew-symmetric ones ($\dim\frac{4\cdot3}{2}=6$), identified with $\mathfrak{so}(4)$ (<em>The Dual Pairing and the Adjoint on $\mathbb{R}^{4}$</em>).</p>
+<p><strong>The alternating part and the Klein quadric.</strong> A decomposable alternating tensor is $u\wedge v$ with $u,v\in\mathbb{R}^{4}$; the Plücker relation is $\omega\wedge\omega=0$ in $\Lambda^{4}\mathbb{R}^{4}$ (a quadratic condition of signature $(3,3)$), and the decomposable $2$-vectors form the affine cone over the Klein quadric in $\mathbb{P}(\Lambda^{2}\mathbb{R}^{4})=\mathbb{P}^{5}$ (<em>The Exterior Square of $\mathbb{R}^{4}$, the Plücker Form and the Klein Quadric</em>).</p>
+<p><strong>The identification with the endomorphisms.</strong> $\mathbb{R}^{4}\otimes(\mathbb{R}^{4})^{*}\cong\operatorname{End}(\mathbb{R}^{4})=M_{4}(\mathbb{R})$ via $u\otimes f\mapsto(x\mapsto f(x)u)$, dimension $16$; the symmetric tensors correspond to the symmetric endomorphisms ($\dim 10$) and the alternating ones to $\mathfrak{so}(4)$ ($\dim 6$), once a Euclidean form is fixed.</p>
+<h2 id="the-higher-tensor-powers-and-the-tensor-algebra">The Higher Tensor Powers and the Tensor Algebra</h2>
+<p><strong>The powers.</strong> $(\mathbb{R}^{4})^{\otimes p}$ has dimension $4^{p}$; basis $e_{i_{1}}\otimes\dots\otimes e_{i_{p}}$. Functoriality: $T^{\otimes p}$ acts on the $p$-fold power.</p>
+<p><strong>The tensor algebra.</strong> $T(\mathbb{R}^{4})=\bigoplus_{p\ge0}(\mathbb{R}^{4})^{\otimes p}$ with the concatenation product; degree $p$ has dimension $4^{p}$; it is the <strong>free associative unital algebra</strong> on the four generators $e_t,e_x,e_y,e_z$: every linear map $\mathbb{R}^{4}\to A$ into an associative unital algebra $A$ extends uniquely to a unital algebra map $T(\mathbb{R}^{4})\to A$.</p>
+<p><strong>The tensor algebra of the dual.</strong> $T((\mathbb{R}^{4})^{*})$ is the free algebra on the dual basis; the evaluation pairing extends to the pairing between the tensor powers of degree $p$, and the composition of $u\otimes f$ with the identity gives the trace.</p>
+<p><strong>The tensor algebra and the star.</strong> The exterior algebra $\Lambda(\mathbb{R}^{4})$ is the quotient of $T(\mathbb{R}^{4})$ by the relations $x\otimes x=0$; with a metric and a volume form the Hodge star gives an isomorphism $\Lambda^{p}\leftrightarrow\Lambda^{4-p}$ and an operator on $\Lambda^{2}$ whose square is $\pm1$ (<em>The Alternating Forms, the Hodge Star and the Self-Dual Split on $\mathbb{R}^{4}$</em>).</p>
+<h2 id="the-symmetric-and-alternating-quotients">The Symmetric and Alternating Quotients</h2>
+<p><strong>The symmetric powers.</strong> $\operatorname{Sym}^{p}(\mathbb{R}^{4})$ has dimension $\binom{p+3}{3}$ (the homogeneous polynomials of degree $p$ in four variables), so the symmetric algebra is the polynomial ring $\mathbb{R}[e_t,e_x,e_y,e_z]$.</p>
+<p><strong>The exterior powers.</strong> $\Lambda^{p}\mathbb{R}^{4}$ has dimension $\binom{4}{p}$: $1,4,6,4,1$ for $p=0,1,2,3,4$, and $0$ for $p&gt;4$ (<em>The Exterior Powers on $\mathbb{R}^{4}$</em>). The middle part is the $6$-dimensional $\Lambda^{2}$, the degree $3$ part is $4$-dimensional and identified with the dual of $\Lambda^{1}$ by the volume form.</p>
+<p><strong>The degree count.</strong> $\sum_{p}\binom{4}{p}=16=2^{4}=\dim\Lambda(\mathbb{R}^{4})$.</p>
+<p><strong>Summary.</strong> On $\mathbb{R}^{4}$ the tensor square has dimension $16=10+6$ (symmetric plus alternating), the tensor powers have dimensions $4^{p}$, the tensor algebra is the free associative algebra on four generators, $\mathbb{R}^{4}\otimes(\mathbb{R}^{4})^{*}\cong M_{4}(\mathbb{R})$, and the alternating tensors are identified with $\mathfrak{so}(4)$ once a Euclidean form is fixed.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ideals and the Nilradical of the Duo-Complex Algebra — Biquaternion Universe</title>
+  <meta name="description" content="This article classifies the left ideals, the right ideals and the two-sided ideals of the duo-complex algebra, identifies its nilradical and its quotient…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-ideals-and-the-nilradical-of-the-duo-complex-algebra"><strong>The Ideals and the Nilradical of the Duo-Complex Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article classifies the left ideals, the right ideals and the two-sided ideals of the duo-complex algebra $\mathcal{D}$, identifies its nilradical and its quotient, and writes the unique nonzero character.</p>
+<p>Recall that a <strong>left ideal</strong> is a subspace $I$ with $RI\subseteq I$ for every $R\in\mathcal{D}$, a <strong>right ideal</strong> is a subspace $I$ with $IR\subseteq I$, and a <strong>two-sided ideal</strong> is both.</p>
+<h2 id="the-left-ideals">The Left Ideals</h2>
+<p><strong>The left ideals are $0$, the nilradical line and the whole algebra.</strong></p>
+<p><strong>Theorem (left ideals).</strong> The left ideals of $\mathcal{D}$ are
+$$
+0,\qquad \mathbb{C}\Pi_{\mathrm{nil}},\qquad \mathcal{D}.
+$$</p>
+<p><em>Proof.</em> Let $I$ be a left ideal. If $I$ contains an element $Q$ with $Q_{\mathrm{id}}\neq0$, then for every $R\in\mathcal{D}$,
+$$
+RQ=R_{\mathrm{id}}Q_{\mathrm{id}}\Pi_{\mathrm{id}}+R_{\mathrm{nil}}Q_{\mathrm{id}}\Pi_{\mathrm{nil}}
+=Q_{\mathrm{id}}R.
+$$
+Since $I$ is a left ideal, $RQ\in I$ for every $R$; hence $Q_{\mathrm{id}}R\in I$, and dividing by the nonzero scalar $Q_{\mathrm{id}}$ gives $R\in I$. Thus $I=\mathcal{D}$. If every element of $I$ has $Q_{\mathrm{id}}=0$, then $I\subseteq\mathbb{C}\Pi_{\mathrm{nil}}$; the subspaces of this line are $0$ and $\mathbb{C}\Pi_{\mathrm{nil}}$, and both are left ideals because $R\Pi_{\mathrm{nil}}=0$ for every $R$. ∎</p>
+<h2 id="the-right-ideals">The Right Ideals</h2>
+<p><strong>Every complex line is a right ideal; the right ideals are $0$, the lines and the algebra.</strong></p>
+<p><strong>Proposition.</strong> For every $Q\in\mathcal{D}$ and $R\in\mathcal{D}$,
+$$
+QR=R_{\mathrm{id}}Q.
+$$
+Indeed, the product formula gives $QR=Q_{\mathrm{id}}R_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}R_{\mathrm{id}}\Pi_{\mathrm{nil}}=R_{\mathrm{id}}Q$.</p>
+<p><strong>Theorem (right ideals).</strong> The right ideals of $\mathcal{D}$ are
+$$
+0,\qquad \mathbb{C}Q\ (Q\neq0),\qquad \mathcal{D}.
+$$</p>
+<p><em>Proof.</em> If $I$ is a right ideal and contains a nonzero $Q$, then for every $R$, $QR=R_{\mathrm{id}}Q\in\mathbb{C}Q$; varying $R$ with $R_{\mathrm{id}}\neq0$ shows that $\mathbb{C}Q$ is the smallest right ideal containing $Q$, and it is indeed a right ideal. If $I$ contains two linearly independent elements, it contains the whole plane $\mathcal{D}$; otherwise $I$ is a line. ∎</p>
+<h2 id="the-two-sided-ideals-and-the-nilradical">The Two-Sided Ideals and the Nilradical</h2>
+<p><strong>The two-sided ideals are $0$, the nilpotent line and the whole algebra.</strong></p>
+<p><strong>Theorem (two-sided ideals).</strong> The two-sided ideals of $\mathcal{D}$ are
+$$
+0,\qquad \mathbb{C}\Pi_{\mathrm{nil}},\qquad \mathcal{D}.
+$$</p>
+<p><em>Proof.</em> A two-sided ideal is a left ideal, so it is one of the three listed in the left-ideal theorem. The line $\mathbb{C}\Pi_{\mathrm{nil}}$ is a right ideal by the right-ideal theorem; $0$ and $\mathcal{D}$ are two-sided. ∎</p>
+<p><strong>Definition (nilradical).</strong> The <strong>nilradical</strong> of $\mathcal{D}$ is the sum of its nilpotent two-sided ideals. Here it is
+$$
+\mathcal{N}=\mathbb{C}\Pi_{\mathrm{nil}},
+$$
+the set of nilpotent elements; it is the unique proper nonzero two-sided ideal and satisfies $\mathcal{N}^{2}=0$.</p>
+<p><strong>Theorem (the quotient).</strong> The quotient $\mathcal{D}/\mathcal{N}$ is isomorphic to $\mathbb{C}$, and the projection is the character
+$$
+\chi:\mathcal{D}\longrightarrow\mathbb{C},\qquad \chi(Q)=Q_{\mathrm{id}}.
+$$</p>
+<p><em>Proof.</em> The map $\chi$ is bilinear and multiplicative:
+$\chi(Q_1Q_2)=Q_{1\mathrm{id}}Q_{2\mathrm{id}}=\chi(Q_1)\chi(Q_2)$. Its kernel is $\{Q:Q_{\mathrm{id}}=0\}=\mathcal{N}$, and it is surjective because $\chi(\Pi_{\mathrm{id}})=1$. Hence it induces an isomorphism $\mathcal{D}/\mathcal{N}\to\mathbb{C}$. ∎</p>
+<p><strong>Proposition (uniqueness of the character).</strong> The map $\chi$ is the unique nonzero algebra homomorphism $\mathcal{D}\to\mathbb{C}$.</p>
+<p><em>Proof.</em> Any homomorphism $\psi:\mathcal{D}\to\mathbb{C}$ satisfies $\psi(\Pi_{\mathrm{nil}})^{2}=\psi(0)=0$, so $\psi(\Pi_{\mathrm{nil}})=0$; and $\psi(\Pi_{\mathrm{id}})^{2}=\psi(\Pi_{\mathrm{id}})$ gives $\psi(\Pi_{\mathrm{id}})\in\{0,1\}$. If $\psi$ is nonzero, the value is $1$, so $\psi(Q)=Q_{\mathrm{id}}$. ∎</p>
+<p><strong>Corollary (not semisimple).</strong> The algebra is not semisimple, because $\mathcal{N}\neq0$ is a nilpotent two-sided ideal.</p>
+<h2 id="the-ideal-lattice">The Ideal Lattice</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Kind of ideal</th>
+<th>The ideals</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>left</td>
+<td>$0$, $\mathbb{C}\Pi_{\mathrm{nil}}$, $\mathcal{D}$</td>
+</tr>
+<tr>
+<td>right</td>
+<td>$0$, every complex line $\mathbb{C}Q$, $\mathcal{D}$</td>
+</tr>
+<tr>
+<td>two-sided</td>
+<td>$0$, $\mathbb{C}\Pi_{\mathrm{nil}}$, $\mathcal{D}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The left ideals are three, the right ideals are the projective line of lines together with $0$ and the whole plane, and the two-sided ideals are three.</strong> The asymmetry is read from the product formula: left multiplication by an element keeps its idempotent coefficient, right multiplication by an element keeps the element itself on the right.</p>
+<h2 id="summary">Summary</h2>
+<p>The left ideals of $\mathcal{D}$ are $0$, $\mathbb{C}\Pi_{\mathrm{nil}}$ and $\mathcal{D}$; the right ideals are $0$, every complex line and $\mathcal{D}$; the two-sided ideals are $0$, $\mathbb{C}\Pi_{\mathrm{nil}}$ and $\mathcal{D}$. The nilradical is $\mathcal{N}=\mathbb{C}\Pi_{\mathrm{nil}}$, with $\mathcal{N}^{2}=0$. The quotient is $\mathcal{D}/\mathcal{N}\cong\mathbb{C}$ through the unique nonzero character $\chi(Q)=Q_{\mathrm{id}}$, and the algebra is not semisimple.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal{N}=\mathbb{C}\Pi_{\mathrm{nil}}$</td>
+<td>the nilradical, the unique proper nonzero two-sided ideal</td>
+</tr>
+<tr>
+<td>$\chi(Q)=Q_{\mathrm{id}}$</td>
+<td>the unique nonzero character</td>
+</tr>
+<tr>
+<td>$\mathcal{D}/\mathcal{N}\cong\mathbb{C}$</td>
+<td>the quotient</td>
+</tr>
+<tr>
+<td>$QR=R_{\mathrm{id}}Q$</td>
+<td>the product formula read for right ideals</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="duo-complex-numbers.html">Duo-Complex Numbers</a>, the entry article.</li>
+<li><a href="the-algebra-axioms-of-the-duo-complex-algebra.html">The Algebra Axioms of the Duo-Complex Algebra</a>, for the centre and the right identities.</li>
+<li><a href="the-idempotents-the-nilpotents-and-the-zero-divisors-of-the-duo-complex-algebra.html">The Idempotents, the Nilpotents and the Zero Divisors of the Duo-Complex Algebra</a>, for the classes of element.</li>
+<li><a href="the-representations-and-modules-of-the-duo-complex-algebra.html">The Representations and Modules of the Duo-Complex Algebra</a>, for the simple modules.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

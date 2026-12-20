@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Compactifications of $\mathbb{R}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="The plane has two standard compactifications: the one-point compactification, homeomorphic to the sphere, and the projective compactification, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-compactifications-of-math0"><strong>The Compactifications of $\mathbb{R}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The plane has two standard compactifications: the one-point compactification, homeomorphic to the sphere $S^{2}$, and the projective compactification, the projective plane $\mathbb{RP}^{2}$ with a line at infinity. This article treats both, the stereographic projection, the maps between them and the comparison. The space is <em>The Real Vector Space $\mathbb{R}^{2}$</em>; the general theory is <em>The Compactifications of $\mathbb{R}^{n}$</em>.</p>
+<h2 id="the-one-point-compactification">The One-Point Compactification</h2>
+<p><strong>Construction.</strong> Let $\widehat{\mathbb{R}}^{2}=\mathbb{R}^{2}\cup\{\infty\}$. The open sets are the open sets of $\mathbb{R}^{2}$ and the sets $\{\infty\}\cup(\mathbb{R}^{2}\setminus K)$ with $K$ compact in $\mathbb{R}^{2}$. Since $\mathbb{R}^{2}$ is locally compact and Hausdorff, this is a compact Hausdorff topology (the <strong>Alexandroff compactification</strong>), and $\mathbb{R}^{2}$ is an open dense subspace.</p>
+<p><strong>The identification with $S^{2}$.</strong> The <strong>stereographic projection</strong> from the north pole $N=(0,0,1)$ sends $p=(x_{1},x_{2},x_{3})\in S^{2}\setminus\{N\}$ to
+$$
+\sigma(p)=\Bigl(\frac{x_{1}}{1-x_{3}},\ \frac{x_{2}}{1-x_{3}}\Bigr)\in\mathbb{R}^{2},
+$$
+with inverse $x\mapsto\bigl(\frac{2x_{1}}{1+\lVert x\rVert^{2}},\frac{2x_{2}}{1+\lVert x\rVert^{2}},\frac{\lVert x\rVert^{2}-1}{\lVert x\rVert^{2}+1}\bigr)$; it is a homeomorphism $S^{2}\setminus\{N\}\to\mathbb{R}^{2}$ and extends to a homeomorphism $\widehat{\mathbb{R}}^{2}\to S^{2}$ with $\infty\mapsto N$. So
+$$
+\widehat{\mathbb{R}}^{2}=S^{2}.
+$$</p>
+<p><strong>The metric and the behaviour at infinity.</strong> In the chordal metric on $S^{2}$ a sequence $x_{n}$ converges to $\infty$ iff $\lVert x_{n}\rVert\to\infty$; the point $\infty$ is the unique end of the plane. The compactified space is a smooth closed surface, the Riemann sphere of the classical theory.</p>
+<p><strong>The conformal reading.</strong> The stereographic projection is conformal: it sends circles through $N$ to lines and circles not through $N$ to circles. Thus $\mathbb{R}^{2}\cup\{\infty\}$ is the conformal compactification of the Euclidean plane, and the Möbius transformations extend to its conformal (holomorphic) automorphisms.</p>
+<h2 id="the-projective-compactification">The Projective Compactification</h2>
+<p><strong>Construction.</strong> The real projective plane is $\mathbb{RP}^{2}=( \mathbb{R}^{3}\setminus\{0\})/\mathbb{R}^{\times}$, the space of lines through the origin in $\mathbb{R}^{3}$. The <strong>affine chart</strong> $x_{3}\neq0$ identifies with $\mathbb{R}^{2}$ via $(x_{1},x_{2})\mapsto[(x_{1},x_{2},1)]$; the complement is the <strong>line at infinity</strong> $\{x_{3}=0\}/\mathbb{R}^{\times}=\mathbb{RP}^{1}\cong S^{1}$. So
+$$
+\mathbb{RP}^{2}=\mathbb{R}^{2}\cup\mathbb{RP}^{1},
+$$
+with $\mathbb{R}^{2}$ open dense and $\mathbb{RP}^{1}$ the circle at infinity.</p>
+<p><strong>The quotient picture.</strong> $\mathbb{RP}^{2}=S^{2}/\{\pm1\}$: the quotient of the compactification by the antipodal map. The map $S^{2}\to\mathbb{RP}^{2}$ is a twofold covering; $\mathbb{RP}^{2}$ is compact, connected, non-orientable, and $\pi_{1}(\mathbb{RP}^{2})=\mathbb{Z}/2$. It is the quotient of the disk by the antipodal map of the boundary, and it contains a Möbius band (the neighbourhood of the line at infinity).</p>
+<p><strong>The lines and the complement.</strong> In $\mathbb{RP}^{2}$ every two distinct affine lines meet in a point, either in $\mathbb{R}^{2}$ or at infinity; two parallel lines meet in the point of $\mathbb{RP}^{1}$ that they define. The line at infinity is a copy of $S^{1}$: $\mathbb{RP}^{1}$ is the circle of directions of the parallel classes of lines of the plane.</p>
+<p><strong>The relation to the sphere.</strong> The natural map $S^{2}\to\mathbb{RP}^{2}$ restricts to the identity on $\mathbb{R}^{2}$ (in the affine chart) and to the quotient $S^{1}\to\mathbb{RP}^{1}$ at infinity, the antipodal map.</p>
+<h2 id="the-two-compactifications-compared">The Two Compactifications Compared</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>compactification</th>
+<th>added set</th>
+<th>topology</th>
+<th>orientation</th>
+<th>$\pi_{1}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>one-point: $S^{2}$</td>
+<td>one point $\infty$</td>
+<td>compact, Hausdorff</td>
+<td>orientable</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>projective: $\mathbb{RP}^{2}$</td>
+<td>a circle $\mathbb{RP}^{1}$</td>
+<td>compact, Hausdorff</td>
+<td>non-orientable</td>
+<td>$\mathbb{Z}/2$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Differences.</strong> The one-point compactification adds the single end of the plane, while the projective one adds one point for each direction of parallel lines: the two compactifications are not homeomorphic and the maps between them differ. Both contain $\mathbb{R}^{2}$ as an open dense subspace. The one-point compactification is the conformal and stereographic one used in analysis; the projective one is the space of lines through the origin in $\mathbb{R}^{3}$, the classifying space of the projective geometry.</p>
+<p><strong>The Euclidean disc.</strong> A third compactification is the closed disk $D^{2}=\{x:\lVert x\rVert\le1\}$ containing $\mathbb{R}^{2}$ by the homeomorphism $x\mapsto x/(1+\lVert x\rVert)$ onto the open disk; its boundary $S^{1}$ corresponds to the directions at infinity and identifies with the boundary under the radial compactification. It is the compactification used for the Poincaré disk and for the radial analysis of Fourier transforms.</p>
+<p><strong>Summary.</strong> The one-point compactification of $\mathbb{R}^{2}$ is $S^{2}$ (stereographic projection), with a single point at infinity; the projective compactification is $\mathbb{RP}^{2}=\mathbb{R}^{2}\cup\mathbb{RP}^{1}$, with the circle at infinity, non-orientable and with fundamental group $\mathbb{Z}/2$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

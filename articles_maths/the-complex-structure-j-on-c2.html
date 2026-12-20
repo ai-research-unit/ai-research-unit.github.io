@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complex Structure $J$ on $\mathbb{C}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the complex structure of as a real operator: with, the distinction between -linear and conjugate-linear real maps, the real reading of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complex-structure-math0-on-math1"><strong>The Complex Structure $J$ on $\mathbb{C}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the complex structure $J$ of $\mathbb C^{2}$ as a real operator: $J(Q)=iQ$ with $J^{2}=-I$, the distinction between $\mathbb C$-linear and conjugate-linear real maps, the real reading of the space and the real form. The space is <em>The Complex Two-Dimensional Space</em>; the endomorphisms are <em>The Endomorphisms of $\mathbb{C}^{2}$</em>; the general theory is <em>Complex Structures</em> and <em>Almost Complex Structures</em>.</p>
+<p><strong>The operator $J$ is a real-linear map of $\mathbb R^{4}$ with $J^{2}=-I$; it encodes the complex scalar structure. A real-linear map is $\mathbb C$-linear iff it commutes with $J$, and conjugate-linear iff it anticommutes with $J$.</strong></p>
+<h2 id="the-operator-math14">The Operator $J$</h2>
+<p><strong>The map $J(Q)=iQ$ is a real-linear isometry with square $-I$.</strong></p>
+<p><strong>Definition.</strong> On $\mathbb C^{2}$ the <strong>complex structure</strong> is the map $J(Q)=iQ$, i.e. $J(Q_{1},Q_{2})=(iQ_{1},iQ_{2})$.</p>
+<p><strong>Proposition.</strong> $J$ is real-linear, not $\mathbb C$-linear, satisfies $J^{2}=-I_{4}$, is invertible with $J^{-1}=-J$, and preserves the Euclidean metric; it does not preserve the real form $\mathbb R^{2}$ but maps it onto the orthogonal complement $i\mathbb R^{2}$.</p>
+<p><em>Proof.</em> Real linearity is componentwise; $J^{2}Q=i(iQ)=-Q$; $J^{-1}=-J$ follows from $J^{2}=-I$. For $x\in\mathbb R^{2}$, $Jx=ix$ is purely imaginary, so $J$ swaps the real and imaginary parts.</p>
+<p><strong>Definition (the standard complex coordinates).</strong> In the real coordinates $(x_{1},y_{1},x_{2},y_{2})$, $J$ acts by
+$$
+J(x_{1},y_{1},x_{2},y_{2})=(-y_{1},x_{1},-y_{2},x_{2}),
+$$
+and the matrix of $J$ in the real basis $(e_{1},ie_{1},e_{2},ie_{2})$ is block diagonal with two blocks $\begin{pmatrix}0&amp;-1\\1&amp;0\end{pmatrix}$.</p>
+<h2 id="linear-and-antilinear-real-maps">Linear and Antilinear Real Maps</h2>
+<p><strong>A real-linear map is $\mathbb C$-linear exactly when it commutes with $J$ and conjugate-linear exactly when it anticommutes with $J$.</strong></p>
+<p><strong>Theorem.</strong> Let $T:\mathbb C^{2}\to\mathbb C^{2}$ be $\mathbb R$-linear. Then $T$ is $\mathbb C$-linear iff $TJ=JT$, and $T$ is conjugate-linear iff $TJ=-JT$.</p>
+<p><em>Proof.</em> For a $\mathbb C$-linear map, $T(iQ)=iT(Q)$, i.e. $TJ=JT$. Conversely if $TJ=JT$, then $T((a+ib)Q)=aT(Q)+bT(iQ)=aT(Q)+ibT(Q)=(a+ib)T(Q)$. For conjugate-linear maps, $T(iQ)=-iT(Q)$, so $TJ=-JT$, and conversely the same computation gives $T((a+ib)Q)=(a-ib)T(Q)$.</p>
+<p><strong>Corollary (the linear–antilinear decomposition).</strong> Every real-linear map $T$ of $\mathbb C^{2}$ is uniquely a sum $T=T_{+}+T_{-}$ of a $\mathbb C$-linear and a conjugate-linear map, namely
+$$
+T_{+}=\frac12(T-JTJ^{-1}),\qquad T_{-}=\frac12(T+JTJ^{-1}).
+$$</p>
+<p><em>Proof.</em> Compute $T_{\pm}J=\pm JT_{\pm}$; clearly $T=T_{+}+T_{-}$ and the commutation relation forces the decomposition to be unique.</p>
+<h2 id="real-reading-and-real-form">Real Reading and Real Form</h2>
+<p><strong>The real form $\mathbb R^{2}$ is the fixed set of the coordinate conjugation; it is a totally real subspace of $\mathbb C^{2}$, and $\mathbb C^{2}=\mathbb R^{2}\oplus i\mathbb R^{2}$.</strong></p>
+<p><strong>Theorem.</strong> $\mathbb R^{2}=\operatorname{Fix}(\tau)$ where $\tau(Q)=\bar Q$ is a maximal totally real subspace of $\mathbb C^{2}$, of real dimension $2$; $\mathbb C^{2}=\mathbb R^{2}\oplus J\mathbb R^{2}$, and $J\mathbb R^{2}=i\mathbb R^{2}$ is the imaginary subspace.</p>
+<p><em>Proof.</em> $\tau$ has fixed space $\{x:x\in\mathbb R^{2}\}$; if a complex subspace of $\mathbb C^{2}$ is contained in $\mathbb R^{2}$ it is zero, so $\mathbb R^{2}$ is maximal totally real. Every $Q=x+iy$ with $x,y\in\mathbb R^{2}$ decomposes as $x+Jy$; the intersection $\mathbb R^{2}\cap i\mathbb R^{2}$ is $\{0\}$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$J(Q)=iQ$ is real-linear with $J^{2}=-I$ and matrix two copies of $\begin{pmatrix}0&amp;-1\\1&amp;0\end{pmatrix}$ in the real basis.</li>
+<li>A real-linear map is $\mathbb C$-linear iff $TJ=JT$ and conjugate-linear iff $TJ=-JT$; every real-linear map splits uniquely into a linear and an antilinear part.</li>
+<li>The real form $\mathbb R^{2}$ is maximal totally real and $\mathbb C^{2}=\mathbb R^{2}\oplus i\mathbb R^{2}$.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>, for the carrier.</li>
+<li><a href="the-antilinear-maps-on-c2.html">The Antilinear Maps on $\mathbb{C}^{2}$</a>, for the antilinear maps.</li>
+<li><a href="the-realification-of-c2.html">The Realification of $\mathbb{C}^{2}$</a>, for the real reading.</li>
+<li><em>Complex Structures</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

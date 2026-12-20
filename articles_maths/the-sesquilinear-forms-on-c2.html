@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Sesquilinear Forms on $\mathbb{C}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the sesquilinear forms on: their definition in both conventions, their matrices, the Hermitian and skew-Hermitian cases, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-sesquilinear-forms-on-math0"><strong>The Sesquilinear Forms on $\mathbb{C}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the sesquilinear forms on $\mathbb C^{2}$: their definition in both conventions, their matrices, the Hermitian and skew-Hermitian cases, the classification of Hermitian forms by signature, the radical, and the correspondence with complex-linear maps under the Hermitian identification. The space is <em>The Complex Two-Dimensional Space</em>; the Hermitian form is <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{2}$</em>; the dual is <em>The Dual of $\mathbb{C}^{2}$ and the Sesquilinear Pairing</em>. The general theory is <em>Sesquilinear Forms</em> and <em>Hermitian Forms</em>.</p>
+<p><strong>A sesquilinear form on $\mathbb C^{2}$ is linear in one argument and conjugate-linear in the other; it is represented by a $2\times2$ matrix $M$ via $S(U,V)=U^{\mathsf T}M\bar V$. Its Hermitian part is the matrix $(M+M^{*})/2$, and a Hermitian form on $\mathbb C^{2}$ is determined up to congruence by its signature.</strong></p>
+<h2 id="definitions-and-matrices">Definitions and Matrices</h2>
+<p><strong>Sesquilinear forms are linear in the first argument and conjugate-linear in the second; the matrix determines the form and transforms by congruence.</strong></p>
+<p><strong>Definition.</strong> A form $S:\mathbb C^{2}\times\mathbb C^{2}\to\mathbb C$ is <strong>sesquilinear</strong> (linear in the first argument) when it is linear in $U$ and conjugate-linear in $V$; the opposite convention is conjugate-linear in $U$ and linear in $V$. Every sesquilinear form is
+$$
+S(U,V)=U^{\mathsf T}M\bar V
+$$
+for a unique $M\in\mathsf M_{2}(\mathbb C)$.</p>
+<p><strong>Proposition (the matrix and change of basis).</strong> The map $S\mapsto M$ is a complex-linear isomorphism between the sesquilinear forms and $\mathsf M_{2}(\mathbb C)$, of complex dimension $4$; under the change of basis $Q\mapsto BQ$ the transformed matrix is computed as follows: $S(BU,BV)=(BU)^{\mathsf T}M\overline{BV}=U^{\mathsf T}B^{\mathsf T}M\bar B\bar V$, so the new matrix is $B^{\mathsf T}M\bar B$.</p>
+<p><em>Proof.</em> Evaluating on the basis pairs determines the entries: $M_{ij}=S(e_{i},e_{j})$. The change-of-basis formula is the displayed computation.</p>
+<p><strong>Proposition (Hermitian and skew-Hermitian).</strong> $S$ is <strong>Hermitian</strong> when $S(V,U)=\overline{S(U,V)}$, equivalently $M^{*}=M$; it is <strong>skew-Hermitian</strong> when $S(V,U)=-S(U,V)$, equivalently $M^{*}=-M$. Every sesquilinear form has a unique decomposition $S=S_{+}+S_{-}$ into a Hermitian and a skew-Hermitian part, with matrices
+$$
+M_{+}=\frac{M+M^{*}}{2},\qquad M_{-}=\frac{M-M^{*}}{2}.
+$$</p>
+<p><em>Proof.</em> The conditions on $M$ are read off directly: $S(V,U)=V^{\mathsf T}M\bar U$, and taking the conjugate of $S(U,V)=U^{\mathsf T}M\bar V$ gives $\bar U^{\mathsf T}\bar M V$; symmetry forces $M$ Hermitian. The decomposition is linear algebra: the Hermitian and skew-Hermitian matrices are the $\pm1$ eigenspaces of the involution $M\mapsto M^{*}$ on $\mathsf M_{2}(\mathbb C)$, which has real dimension $8$, with each eigenspace of real dimension $4$.</p>
+<h2 id="classification-and-the-radical">Classification and the Radical</h2>
+<p><strong>A Hermitian form is classified by its signature; the radical is the set of vectors orthogonal to all others.</strong></p>
+<p><strong>Definition.</strong> The <strong>radical</strong> of $S$ is $\operatorname{rad}S=\{U:S(U,V)=0\ \forall V\}$; $S$ is <strong>nondegenerate</strong> when $\operatorname{rad}S=\{0\}$.</p>
+<p><strong>Theorem (classification).</strong> A Hermitian form on $\mathbb C^{2}$ is congruent under $\mathrm{GL}_{2}(\mathbb C)$ to
+$$
+\operatorname{diag}(I_{p},-I_{q},0_{2-p-q}),\qquad p,q\ge0,\ p+q\le2.
+$$
+The pair $(p,q)$ is the signature, and the radical has complex dimension $2-p-q$; $S$ is nondegenerate iff $p+q=2$ and positive definite iff $(p,q)=(2,0)$.</p>
+<p><em>Proof.</em> A Hermitian matrix is diagonalisable by a unitary matrix with real eigenvalues; scaling the eigenvectors reduces the nonzero diagonal entries to $1$ for positive eigenvalues and $-1$ for negative ones, and Sylvester's law of inertia makes $p,q$ invariants. The radical is the kernel of the matrix.</p>
+<p><strong>Remark (the correspondence with operators).</strong> By the Hermitian identification of <em>The Dual of $\mathbb{C}^{2}$ and the Sesquilinear Pairing</em>, every sesquilinear form is $S(U,V)=H(LU,V)$ for a unique $L\in\operatorname{End}_{\mathbb C}(\mathbb C^{2})$, and $S$ is Hermitian iff $L=L^{\ast}$; since $H(LU,V)=U^{\mathsf T}L^{\mathsf T}\bar V$, the matrix of $L$ is $M^{\mathsf T}$ in the standard basis.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>A sesquilinear form is $S(U,V)=U^{\mathsf T}M\bar V$ for a unique $M\in\mathsf M_{2}(\mathbb C)$; the space has complex dimension $4$.</li>
+<li>$S$ is Hermitian iff $M^{*}=M$; every form splits uniquely into Hermitian and skew-Hermitian parts with matrices $(M\pm M^{*})/2$.</li>
+<li>A Hermitian form is classified by its signature $(p,q)$ with $p+q\le2$; the radical has dimension $2-p-q$.</li>
+<li>Every sesquilinear form is $H(LU,V)$ for a unique operator $L$, and it is Hermitian iff $L=L^{\ast}$.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>, for the carrier.</li>
+<li><a href="the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c2.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{2}$</a>, for $H$.</li>
+<li><a href="the-dual-of-c2-and-the-sesquilinear-pairing.html">The Dual of $\mathbb{C}^{2}$ and the Sesquilinear Pairing</a>, for the identification.</li>
+<li><em>Sesquilinear Forms</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

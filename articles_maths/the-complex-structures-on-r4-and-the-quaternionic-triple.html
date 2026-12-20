@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Complex Structures on $\mathbb{R}^{4}$ and the Quaternionic Triple — Biquaternion Universe</title>
+  <meta name="description" content="A complex structure on is an endomorphism with; the set of such is a union of two orbits under. Two anticommuting complex structures determine the third…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-complex-structures-on-math0-and-the-quaternionic-triple"><strong>The Complex Structures on $\mathbb{R}^{4}$ and the Quaternionic Triple</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A complex structure on $\mathbb{R}^{4}$ is an endomorphism $J$ with $J^{2}=-I$; the set of such $J$ is a union of two orbits under $\mathrm{GL}_4(\mathbb{R})$. Two anticommuting complex structures $J,K$ determine the third $JK$, and the triple $\{I,J,K,JK\}$ is a <strong>quaternionic structure</strong>: a representation of the quaternions on $\mathbb{R}^{4}$. This article treats the set of complex structures, the quaternionic triple, the quaternionic structure on the space and the identification with $\mathbb{H}$ as a vector space only, citing <em>Quaternions</em> for the algebra product. The space is <em>The n-Dimensional Real Vector Space</em> at $n=4$; the even-dimensional companion is <em>The Complex Structures on $\mathbb{R}^{2}$</em>; the odd-dimensional obstruction is <em>The Absence of a Complex Structure on $\mathbb{R}^{3}$</em>.</p>
+<h2 id="the-complex-structures-on-math14">The Complex Structures on $\mathbb{R}^{4}$</h2>
+<p><strong>Definition.</strong> A <strong>complex structure</strong> on $\mathbb{R}^{4}$ is $J\in\operatorname{End}(\mathbb{R}^{4})$ with $J^{2}=-I$. Such a $J$ makes $\mathbb{R}^{4}$ a complex vector space $\mathbb{C}^{2}$ (of complex dimension $2$), with $(a+bi)\cdot v=av+bJv$.</p>
+<p><strong>The set.</strong> Let $\mathcal{J}_{4}=\{J\in\operatorname{End}(\mathbb{R}^{4}):J^{2}=-I\}$. The group $\mathrm{GL}_4(\mathbb{R})$ acts by conjugation $J\mapsto PJP^{-1}$. The centraliser of $J$ is $\mathrm{GL}_2(\mathbb{C})$ (the complex-linear maps for the complex structure $J$), of dimension $8$; the orbit of $J$ is $\mathrm{GL}_4(\mathbb{R})/\mathrm{GL}_2(\mathbb{C})$, of real dimension $16-8=8$. A complex structure $J$ defines an orientation of $\mathbb{R}^{4}$, the class of a real basis $(v_1,Jv_1,v_2,Jv_2)$; accordingly $\mathcal{J}_{4}$ has <strong>two</strong> $\mathrm{GL}_4(\mathbb{R})$-orbits, each of dimension $8$, the two orientations.</p>
+<p><strong>The orbit theorem.</strong> The group $\mathrm{GL}_4(\mathbb{R})$ acts transitively on each orbit; the two orbits are the complex structures of the two orientations, and an element of $\mathrm{GL}_4(\mathbb{R})$ of negative determinant exchanges them. Thus $\mathcal{J}_{4}\cong\mathrm{GL}_4(\mathbb{R})/\mathrm{GL}_2(\mathbb{C})\times\{\pm1\}$ as a set.</p>
+<p><strong>The relation to $\mathbb{C}^{2}$.</strong> A complex structure $J$ on $\mathbb{R}^{4}$ is the same as a complex vector space structure on $\mathbb{R}^{4}$; the pair $(\mathbb{R}^{4},J)$ is $\mathbb{C}^{2}$ of complex dimension $2$. The space $\mathcal{J}_{4}$ is the space of identifications of $\mathbb{R}^{4}$ with $\mathbb{C}^{2}$ modulo $\mathrm{GL}_2(\mathbb{C})$.</p>
+<p><strong>The complexification.</strong> The complexification of the real space is $\mathbb{C}^{4}$, and the complex structures on $\mathbb{R}^{4}$ are the complex structures on $\mathbb{C}^{4}$ compatible with the real form; the complex space is <em>The Space $\mathbb{C}^{4}$</em>.</p>
+<h2 id="the-quaternionic-triple">The Quaternionic Triple</h2>
+<p><strong>Definition.</strong> A <strong>quaternionic structure</strong> on $\mathbb{R}^{4}$ is a pair $(J,K)$ of endomorphisms with
+$$
+J^{2}=K^{2}=-I,\qquad JK=-KJ,
+$$
+together with the third $JK$, which satisfies $(JK)^{2}=-I$ and anticommutes with $J$ and $K$; equivalently, it is a representation of the algebra of the quaternions on $\mathbb{R}^{4}$.</p>
+<p><strong>The basis $I,J,K$.</strong> Writing $I$ for the identity operator, the four operators
+$$
+I,\ J,\ K,\ JK
+$$
+satisfy the <strong>quaternion relations</strong>
+$$
+I^{2}=I,\qquad J^{2}=K^{2}=(JK)^{2}=-I,\qquad JK=-KJ,
+$$
+and the algebra they span is isomorphic to the quaternions $\mathbb{H}$: the map $a+bi+cj+dk\mapsto aI+bJ+cK+dJK$ is an isomorphism of $\mathbb{R}$-algebras onto its image. The algebra $\mathbb{H}$ is cited to <em>Quaternions</em>, and no product is developed here.</p>
+<p><strong>The triple.</strong> The three complex structures $J,K,JK$ are pairwise anticommuting and each squares to $-I$; they are the <strong>quaternionic triple</strong> of the structure. The quaternionic structure is the representation of $\mathbb{H}$ on $\mathbb{R}^{4}$ by left multiplication, equivalently the identification $\mathbb{R}^{4}\cong\mathbb{H}$ as a left $\mathbb{H}$-module.</p>
+<p><strong>The signs and the choice.</strong> The quaternionic triples on $\mathbb{R}^{4}$ are the images of orthonormal frames in $\mathbb{R}^{3}=\operatorname{Im}\mathbb{H}$: a unit imaginary quaternion $u$ gives the complex structure $L_u$ (left multiplication), and a triple is $(J,K,JK)=(L_i,L_j,L_k)$ up to rotation; the group $\mathrm{SO}(3)$ acts on the triples by conjugation, and the set of triples is $\mathrm{SO}(3)$-homogeneous.</p>
+<h2 id="the-identification-with-math86-as-a-space">The Identification with $\mathbb{H}$ as a Space</h2>
+<p><strong>The space identification.</strong> Choose $J$ and a $\mathbb{C}$-basis $(v_1,v_2)$ of $(\mathbb{R}^{4},J)$; identify $v_1\leftrightarrow 1$, $v_2\leftrightarrow j$, $Jv_1\leftrightarrow i$, $Jv_2\leftrightarrow k$. Then $\mathbb{R}^{4}$ is identified with $\mathbb{H}$ as a real vector space, and $J$ is the left multiplication by $i$. The choice of a quaternionic structure is the same as an identification $\mathbb{R}^{4}\cong\mathbb{H}$ as an $\mathbb{H}$-module, modulo the automorphisms.</p>
+<p><strong>The product is cited, not used.</strong> The identification with $\mathbb{H}$ gives the multiplication of quaternions on $\mathbb{R}^{4}$, the associative unital algebra structure; it is cited to <em>Quaternions</em> and to <em>The Quaternion and Split-Quaternion Structures on $\mathbb{R}^{4}$</em> and is <strong>not</strong> part of the space. What the space uses is the linear algebra: the complex structures, the quaternionic triple and the module structure.</p>
+<p><strong>The space $\mathbb{R}^{4}$ is not $\mathbb{H}$.</strong> As a real vector space $\mathbb{R}^{4}$ carries many quaternionic structures (the group $\mathrm{SO}(3)$ of triples, and the $\mathrm{GL}_4(\mathbb{R})$-orbit); the quaternions $\mathbb{H}$ are one particular choice of product, not a structure of the vector space.</p>
+<h2 id="the-geometry">The Geometry</h2>
+<p><strong>The Euclidean metric.</strong> With the Euclidean form on $\mathbb{R}^{4}$ and a quaternionic structure $(I,J,K)$, the operators $J,K,JK$ are orthogonal, so the triple is an orthonormal frame of the Lie algebra $\mathfrak{so}(4)$: $\mathfrak{so}(4)=\mathfrak{so}(3)\oplus\mathfrak{so}(3)$ with the two factors spanned by the self-dual and anti-self-dual complex structures (<em>The Alternating Forms, the Hodge Star and the Self-Dual Split on $\mathbb{R}^{4}$</em>). The set of orthogonal complex structures of unit norm is the union of two spheres $S^{2}$, the two halves $\Lambda^{2}_{\pm}$.</p>
+<p><strong>The hyperkähler structure.</strong> A quaternionic structure $(I,J,K)$ together with a metric for which the three are orthogonal and parallel is a <strong>hyperkähler structure</strong>; on $\mathbb{R}^{4}$ the Euclidean metric is flat and hyperkähler. The holonomy is contained in $\mathrm{Sp}(1)$, the compact group of the quaternionic structure; the complex structures give the three Kähler forms of the hyperkähler structure.</p>
+<p><strong>Summary.</strong> $\mathcal{J}_{4}=\{J:J^{2}=-I\}$ is the space $\mathrm{GL}_4(\mathbb{R})/\mathrm{GL}_2(\mathbb{C})$ of real dimension $8$ with two components (the two orientations); a pair of anticommuting complex structures gives the quaternionic triple $\{I,J,K,JK\}$ satisfying the quaternion relations, hence a representation of $\mathbb{H}$ on $\mathbb{R}^{4}$ and an identification of $\mathbb{R}^{4}$ with $\mathbb{H}$ as a vector space; the product is cited to <em>Quaternions</em> and not developed; with the Euclidean metric the triple spans the two $\mathfrak{so}(3)$'s of $\mathfrak{so}(4)$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

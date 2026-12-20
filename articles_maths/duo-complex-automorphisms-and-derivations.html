@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duo-Complex Automorphisms and Derivations — Biquaternion Universe</title>
+  <meta name="description" content="This article computes the algebra automorphisms and the derivations of the duo-complex algebra, their group structure, the orbits on, and the inner…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="duo-complex-automorphisms-and-derivations"><strong>Duo-Complex Automorphisms and Derivations</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article computes the algebra automorphisms and the derivations of the duo-complex algebra $\mathcal{D}$, their group structure, the orbits on $\mathcal{D}$, and the inner derivations.</p>
+<h2 id="the-automorphisms">The Automorphisms</h2>
+<p><strong>Every automorphism fixes the character and acts by a shear on the nilpotent coordinate and a nonzero scaling of the nilpotent basis.</strong></p>
+<p><strong>Theorem (the automorphisms).</strong> The algebra automorphisms of $\mathcal{D}$ are exactly the maps
+$$
+\phi_{\lambda,\mu}:\mathcal{D}\longrightarrow\mathcal{D},
+\qquad
+\phi_{\lambda,\mu}(\Pi_{\mathrm{id}})=\Pi_{\mathrm{id}}+\lambda\Pi_{\mathrm{nil}},
+\qquad
+\phi_{\lambda,\mu}(\Pi_{\mathrm{nil}})=\mu\Pi_{\mathrm{nil}},
+$$
+with $\lambda\in\mathbb{C}$ and $\mu\in\mathbb{C}^{\times}$. In coordinates,
+$$
+\phi_{\lambda,\mu}(Q)
+=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+(\lambda Q_{\mathrm{id}}+\mu Q_{\mathrm{nil}})\Pi_{\mathrm{nil}}.
+$$</p>
+<p><em>Proof.</em> Let $\phi$ be an automorphism. The element $\phi(\Pi_{\mathrm{nil}})$ is nilpotent, hence $\mu\Pi_{\mathrm{nil}}$ for some $\mu\in\mathbb{C}$; bijectivity forces $\mu\neq0$. The element $\phi(\Pi_{\mathrm{id}})$ is an idempotent, hence by <em>The Idempotents, the Nilpotents and the Zero Divisors of the Duo-Complex Algebra</em> it is either $0$ or $\Pi_{\mathrm{id}}+\lambda\Pi_{\mathrm{nil}}$; bijectivity excludes $0$. The induced map must preserve the two mixed relations:
+$$
+0=\phi(\Pi_{\mathrm{id}}\Pi_{\mathrm{nil}})=\phi(\Pi_{\mathrm{id}})\phi(\Pi_{\mathrm{nil}}),
+\qquad
+\phi(\Pi_{\mathrm{nil}})=\phi(\Pi_{\mathrm{nil}}\Pi_{\mathrm{id}})=\phi(\Pi_{\mathrm{nil}})\phi(\Pi_{\mathrm{id}}),
+$$
+and these hold for the displayed pairs:
+$$
+(\Pi_{\mathrm{id}}+\lambda\Pi_{\mathrm{nil}})(\mu\Pi_{\mathrm{nil}})=0,\qquad
+(\mu\Pi_{\mathrm{nil}})(\Pi_{\mathrm{id}}+\lambda\Pi_{\mathrm{nil}})=\mu\Pi_{\mathrm{nil}}.
+$$
+Conversely, the displayed formula is linear and preserves the basis relations, hence is an algebra homomorphism; its matrix in the Peirce basis is $\begin{pmatrix}1&amp;0\\ \lambda&amp;\mu\end{pmatrix}$, invertible because $\mu\neq0$. ∎</p>
+<p><strong>Corollary (the character is fixed).</strong> Every automorphism fixes the character:
+$$
+\chi(\phi_{\lambda,\mu}(Q))=Q_{\mathrm{id}}=\chi(Q).
+$$</p>
+<h2 id="the-automorphism-group">The Automorphism Group</h2>
+<p><strong>The automorphism group is the affine group of the line, of complex dimension two.</strong></p>
+<p><strong>Theorem (the group law).</strong> The composition of two automorphisms is
+$$
+\phi_{\lambda,\mu}\circ\phi_{\lambda',\mu'}
+=\phi_{\lambda+\lambda'\mu,\ \mu\mu'}.
+$$
+Thus
+$$
+\operatorname{Aut}(\mathcal{D})
+=\left\{\begin{pmatrix}1&amp;0\\ \lambda&amp;\mu\end{pmatrix}:\lambda\in\mathbb{C},\ \mu\in\mathbb{C}^{\times}\right\}
+\cong\mathbb{C}\rtimes\mathbb{C}^{\times},
+$$
+with $\mathbb{C}^{\times}$ acting on $\mathbb{C}$ by multiplication.</p>
+<p><em>Proof.</em> Apply $\phi_{\lambda,\mu}$ to the images under $\phi_{\lambda',\mu'}$:
+$$
+\Pi_{\mathrm{id}}\longmapsto\Pi_{\mathrm{id}}+\lambda'\Pi_{\mathrm{nil}}
+\longmapsto\Pi_{\mathrm{id}}+\lambda\Pi_{\mathrm{nil}}+\lambda'\mu\Pi_{\mathrm{nil}},
+$$
+and $\Pi_{\mathrm{nil}}\mapsto\mu'\Pi_{\mathrm{nil}}\mapsto\mu\mu'\Pi_{\mathrm{nil}}$. ∎</p>
+<p><strong>The subgroup of shears.</strong> The automorphisms with $\mu=1$ are the <strong>shears</strong> $\Pi_{\mathrm{id}}\mapsto\Pi_{\mathrm{id}}+\lambda\Pi_{\mathrm{nil}}$, $\Pi_{\mathrm{nil}}\mapsto\Pi_{\mathrm{nil}}$; they form the additive group $\mathbb{C}$. The automorphisms with $\lambda=0$ scale the nilpotent basis and form $\mathbb{C}^{\times}$. The shear subgroup is normal, and the quotient is $\mathbb{C}^{\times}$.</p>
+<p><strong>The matrix group.</strong> In the Peirce basis the automorphism is the lower triangular matrix $\begin{pmatrix}1&amp;0\\ \lambda&amp;\mu\end{pmatrix}$; it is the subgroup of $\mathrm{GL}_2(\mathbb{C})$ fixing the line $\mathbb{C}\Pi_{\mathrm{id}}$ and acting as the identity on the quotient $\mathcal{D}/\mathbb{C}\Pi_{\mathrm{nil}}$.</p>
+<h2 id="the-orbits">The Orbits</h2>
+<p><strong>The orbits are the zero, the nonzero nilpotents, and each nonzero fiber of the character.</strong></p>
+<p><strong>Theorem (the orbits).</strong> Let $\phi_{\lambda,\mu}$ act as above.</p>
+<ol>
+<li>The orbit of $0$ is $\{0\}$.</li>
+<li>The orbit of a nonzero nilpotent $Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}$ with $Q_{\mathrm{nil}}\neq0$ is
+$$
+\mathbb{C}^{\times}\Pi_{\mathrm{nil}}=\{c\Pi_{\mathrm{nil}}:c\in\mathbb{C}^{\times}\},
+$$
+the nilradical line minus the origin.</li>
+<li>For $c\in\mathbb{C}^{\times}$ the orbit of any element with $Q_{\mathrm{id}}=c$ is the whole fiber
+$$
+\{c\Pi_{\mathrm{id}}+w\Pi_{\mathrm{nil}}:w\in\mathbb{C}\}.
+$$</li>
+</ol>
+<p><em>Proof.</em> The formulas are $\phi_{\lambda,\mu}(Q)=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+(\lambda Q_{\mathrm{id}}+\mu Q_{\mathrm{nil}})\Pi_{\mathrm{nil}}$. The coefficient $Q_{\mathrm{id}}$ is invariant. If $Q_{\mathrm{id}}=0$, then the second coefficient is multiplied by $\mu\in\mathbb{C}^{\times}$, giving the punctured line for $Q_{\mathrm{nil}}\neq0$ and the origin for $Q=0$. If $Q_{\mathrm{id}}=c\neq0$, then for any target coefficient $w\in\mathbb{C}$ choose $\mu=1$ and $\lambda=(w-Q_{\mathrm{nil}})/c$; this shows transitivity on the fiber. ∎</p>
+<p><strong>The quotient by the orbits</strong> is the character line $\mathbb{C}$, with the origin splitting into $\{0\}$ and $\mathbb{C}^{\times}\Pi_{\mathrm{nil}}$ and the nonzero points remaining as the nonzero fibers.</p>
+<h2 id="the-derivations">The Derivations</h2>
+<p><strong>Every derivation is determined by two complex numbers, and every derivation is inner.</strong></p>
+<p><strong>Definition.</strong> A <strong>derivation</strong> of $\mathcal{D}$ is a $\mathbb{C}$-linear map $\delta:\mathcal{D}\to\mathcal{D}$ satisfying the Leibniz rule
+$$
+\delta(QR)=\delta(Q)R+Q\delta(R).
+$$</p>
+<p><strong>Theorem (the derivations).</strong> Every derivation $\delta$ has the form
+$$
+\delta(\Pi_{\mathrm{id}})=\beta\Pi_{\mathrm{nil}},\qquad
+\delta(\Pi_{\mathrm{nil}})=d\Pi_{\mathrm{nil}},
+\qquad \beta,d\in\mathbb{C}.
+$$
+In coordinates,
+$$
+\delta(Q)=\bigl(\beta Q_{\mathrm{id}}+d Q_{\mathrm{nil}}\bigr)\Pi_{\mathrm{nil}}.
+$$
+Thus $\operatorname{Der}(\mathcal{D})$ has complex dimension $2$.</p>
+<p><em>Proof.</em> Let $\delta(\Pi_{\mathrm{id}})=x_{\mathrm{id}}\Pi_{\mathrm{id}}+x_{\mathrm{nil}}\Pi_{\mathrm{nil}}$ and $\delta(\Pi_{\mathrm{nil}})=y_{\mathrm{id}}\Pi_{\mathrm{id}}+y_{\mathrm{nil}}\Pi_{\mathrm{nil}}$. Apply $\delta$ to $\Pi_{\mathrm{id}}^{2}=\Pi_{\mathrm{id}}$:
+$$
+x_{\mathrm{id}}\Pi_{\mathrm{id}}+x_{\mathrm{nil}}\Pi_{\mathrm{nil}}
+=\delta(\Pi_{\mathrm{id}})\Pi_{\mathrm{id}}+\Pi_{\mathrm{id}}\delta(\Pi_{\mathrm{id}})
+=x+x_{\mathrm{id}}\Pi_{\mathrm{id}}.
+$$
+Comparing coefficients gives $x_{\mathrm{id}}=0$. Apply $\delta$ to $\Pi_{\mathrm{id}}\Pi_{\mathrm{nil}}=0$:
+$$
+0=\delta(\Pi_{\mathrm{id}})\Pi_{\mathrm{nil}}+\Pi_{\mathrm{id}}\delta(\Pi_{\mathrm{nil}})
+=x_{\mathrm{nil}}\Pi_{\mathrm{nil}}\Pi_{\mathrm{nil}}+y_{\mathrm{id}}\Pi_{\mathrm{id}}
+=y_{\mathrm{id}}\Pi_{\mathrm{id}},
+$$
+so $y_{\mathrm{id}}=0$. The remaining relations are then satisfied automatically: $\delta(\Pi_{\mathrm{nil}}\Pi_{\mathrm{id}})=d\Pi_{\mathrm{nil}}=y\Pi_{\mathrm{id}}+\Pi_{\mathrm{nil}}x=y$ since $x$ has no idempotent part, and $\delta(\Pi_{\mathrm{nil}}^{2})=d\Pi_{\mathrm{nil}}^{2}+\Pi_{\mathrm{nil}}d\Pi_{\mathrm{nil}}=0$. Conversely, the displayed formulas define derivations by direct verification. ∎</p>
+<h2 id="the-inner-derivations">The Inner Derivations</h2>
+<p><strong>Every derivation is an inner derivation by an element of the algebra.</strong></p>
+<p><strong>Theorem (inner derivations).</strong> For $R=r_{\mathrm{id}}\Pi_{\mathrm{id}}+r_{\mathrm{nil}}\Pi_{\mathrm{nil}}$, the inner derivation
+$$
+\operatorname{ad}_{R}(Q)=RQ-QR
+$$
+satisfies
+$$
+\operatorname{ad}_{R}(\Pi_{\mathrm{id}})=r_{\mathrm{nil}}\Pi_{\mathrm{nil}},
+\qquad
+\operatorname{ad}_{R}(\Pi_{\mathrm{nil}})=-r_{\mathrm{id}}\Pi_{\mathrm{nil}}.
+$$
+Consequently every derivation is inner, and the map
+$$
+\mathcal{D}\longrightarrow\operatorname{Der}(\mathcal{D}),\qquad R\longmapsto\operatorname{ad}_{R}
+$$
+is an isomorphism of vector spaces.</p>
+<p><em>Proof.</em> Compute:
+$$
+R\Pi_{\mathrm{id}}-\Pi_{\mathrm{id}}R=R-r_{\mathrm{id}}\Pi_{\mathrm{id}}=r_{\mathrm{nil}}\Pi_{\mathrm{nil}},
+$$
+and
+$$
+R\Pi_{\mathrm{nil}}-\Pi_{\mathrm{nil}}R=0-r_{\mathrm{id}}\Pi_{\mathrm{nil}}=-r_{\mathrm{id}}\Pi_{\mathrm{nil}}.
+$$
+Comparing with the form of a derivation gives $\beta=r_{\mathrm{nil}}$ and $d=-r_{\mathrm{id}}$, so every pair $(\beta,d)$ is produced; the map is injective because the centre is zero and surjective by the two displayed formulas. ∎</p>
+<p><strong>Corollary (the Lie algebra of derivations).</strong> The commutator of inner derivations is inner:
+$$
+[\operatorname{ad}_{R},\operatorname{ad}_{S}]=\operatorname{ad}_{[R,S]},
+$$
+and $\operatorname{Der}(\mathcal{D})\cong\mathcal{D}$ as Lie algebras, with bracket
+$$
+[\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}]=-\Pi_{\mathrm{nil}}.
+$$
+This is the two-dimensional nonabelian Lie algebra.</p>
+<h2 id="summary">Summary</h2>
+<p>The automorphisms of $\mathcal{D}$ are
+$$
+\phi_{\lambda,\mu}(\Pi_{\mathrm{id}})=\Pi_{\mathrm{id}}+\lambda\Pi_{\mathrm{nil}},\qquad
+\phi_{\lambda,\mu}(\Pi_{\mathrm{nil}})=\mu\Pi_{\mathrm{nil}},
+\qquad \lambda\in\mathbb{C},\ \mu\in\mathbb{C}^{\times},
+$$
+with composition $\phi_{\lambda,\mu}\circ\phi_{\lambda',\mu'}=\phi_{\lambda+\lambda'\mu,\mu\mu'}$, forming $\mathbb{C}\rtimes\mathbb{C}^{\times}$. The orbits are $\{0\}$, $\mathbb{C}^{\times}\Pi_{\mathrm{nil}}$, and the fibers $\{Q:Q_{\mathrm{id}}=c\}$ for $c\in\mathbb{C}^{\times}$. The derivations are
+$$
+\delta(\Pi_{\mathrm{id}})=\beta\Pi_{\mathrm{nil}},\qquad
+\delta(\Pi_{\mathrm{nil}})=d\Pi_{\mathrm{nil}},
+\qquad \beta,d\in\mathbb{C},
+$$
+and every derivation is inner, with $\operatorname{ad}_{R}(\Pi_{\mathrm{id}})=r_{\mathrm{nil}}\Pi_{\mathrm{nil}}$ and $\operatorname{ad}_{R}(\Pi_{\mathrm{nil}})=-r_{\mathrm{id}}\Pi_{\mathrm{nil}}$. Hence $\operatorname{Der}(\mathcal{D})\cong\mathcal{D}$ as Lie algebras, with $[\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}]=-\Pi_{\mathrm{nil}}$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\phi_{\lambda,\mu}$</td>
+<td>the automorphism fixing $\Pi_{\mathrm{id}}+\lambda\Pi_{\mathrm{nil}}$ and scaling $\Pi_{\mathrm{nil}}\mapsto\mu\Pi_{\mathrm{nil}}$</td>
+</tr>
+<tr>
+<td>$\mathbb{C}\rtimes\mathbb{C}^{\times}$</td>
+<td>the automorphism group, with composition $(\lambda,\mu)(\lambda',\mu')=(\lambda+\lambda'\mu,\mu\mu')$</td>
+</tr>
+<tr>
+<td>$\mathbb{C}^{\times}\Pi_{\mathrm{nil}}$</td>
+<td>orbit of a nonzero nilpotent</td>
+</tr>
+<tr>
+<td>$\delta(\Pi_{\mathrm{id}})=\beta\Pi_{\mathrm{nil}}$, $\delta(\Pi_{\mathrm{nil}})=d\Pi_{\mathrm{nil}}$</td>
+<td>the general derivation</td>
+</tr>
+<tr>
+<td>$\operatorname{ad}_{R}$</td>
+<td>the inner derivation $Q\mapsto RQ-QR$</td>
+</tr>
+<tr>
+<td>$[\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}]=-\Pi_{\mathrm{nil}}$</td>
+<td>the Lie bracket on $\operatorname{Der}(\mathcal{D})\cong\mathcal{D}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="duo-complex-numbers.html">Duo-Complex Numbers</a>, the entry article.</li>
+<li><a href="the-algebra-axioms-of-the-duo-complex-algebra.html">The Algebra Axioms of the Duo-Complex Algebra</a>, for the centre and the identities.</li>
+<li><a href="the-idempotents-the-nilpotents-and-the-zero-divisors-of-the-duo-complex-algebra.html">The Idempotents, the Nilpotents and the Zero Divisors of the Duo-Complex Algebra</a>, for the classification of the idempotents and nilpotents.</li>
+<li><a href="the-operators-of-the-duo-complex-algebra.html">The Operators of the Duo-Complex Algebra</a>, for the commutator.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

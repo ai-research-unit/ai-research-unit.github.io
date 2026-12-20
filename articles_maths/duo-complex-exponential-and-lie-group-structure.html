@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duo-Complex Exponential and Lie Group Structure — Biquaternion Universe</title>
+  <meta name="description" content="The duo-complex algebra has no unit, so the exponential of an element of is taken in the unitisation. This article writes the exponential in the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="duo-complex-exponential-and-lie-group-structure"><strong>Duo-Complex Exponential and Lie Group Structure</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The duo-complex algebra $\mathcal{D}$ has no unit, so the exponential of an element of $\mathcal{D}$ is taken in the unitisation $T_2(\mathbb{C})$. This article writes the exponential in the triangular model, the group of units of the unitisation, the Lie algebra, and the restriction to the algebra.</p>
+<h2 id="the-exponential-in-the-unitisation">The Exponential in the Unitisation</h2>
+<p><strong>The exponential of a lower triangular matrix is read from the two diagonal entries and one divided difference.</strong></p>
+<p><strong>Theorem (the exponential formula).</strong> Let
+$$
+X=\begin{pmatrix}\rho&amp;0\\ \sigma&amp;\tau\end{pmatrix}\in T_2(\mathbb{C}).
+$$
+Then
+$$
+\exp X=\sum_{n=0}^{\infty}\frac{X^{n}}{n!}
+=\begin{pmatrix}e^{\rho}&amp;0\\ \sigma\,\varphi(\rho,\tau)&amp;e^{\tau}\end{pmatrix},
+$$
+where
+$$
+\varphi(\rho,\tau)=\begin{cases}
+\dfrac{e^{\rho}-e^{\tau}}{\rho-\tau},&amp;\rho\neq\tau,\\[6pt]
+e^{\rho},&amp;\rho=\tau.
+\end{cases}
+$$</p>
+<p><em>Proof.</em> The powers are
+$$
+X^{n}=\begin{pmatrix}\rho^{n}&amp;0\\ \sigma\sum_{k=0}^{n-1}\rho^{k}\tau^{n-1-k}&amp;\tau^{n}\end{pmatrix}
+\quad(n\ge1),
+$$
+as one checks by induction. Summing with the factors $1/n!$ gives the two diagonal entries $e^{\rho}$ and $e^{\tau}$ and the off-diagonal entry
+$$
+\sigma\sum_{n\ge1}\frac{1}{n!}\sum_{k=0}^{n-1}\rho^{k}\tau^{n-1-k}.
+$$
+For $\rho\neq\tau$ the inner sum is $(\rho^{n}-\tau^{n})/(\rho-\tau)$, so the series is $(e^{\rho}-e^{\tau})/(\rho-\tau)$; for $\rho=\tau$ it is $n\rho^{n-1}/n!$, summing to $e^{\rho}$. ∎</p>
+<p><strong>The special case $\tau=0$.</strong> For $X$ in the image of $\mathcal{D}$ in the unitisation,
+$$
+X=\begin{pmatrix}Q_{\mathrm{id}}&amp;0\\ Q_{\mathrm{nil}}&amp;0\end{pmatrix},
+$$
+the formula gives
+$$
+\exp X=\begin{pmatrix}e^{Q_{\mathrm{id}}}&amp;0\\ Q_{\mathrm{nil}}\,\varphi(Q_{\mathrm{id}},0)&amp;1\end{pmatrix},
+\qquad
+\varphi(\rho,0)=\begin{cases}\dfrac{e^{\rho}-1}{\rho},&amp;\rho\neq0,\\[4pt]1,&amp;\rho=0.\end{cases}
+$$
+In the basis $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}},1$ this is
+$$
+\exp Q=(e^{Q_{\mathrm{id}}}-1)\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}\varphi(Q_{\mathrm{id}},0)\Pi_{\mathrm{nil}}+1.
+$$
+The map $Q\mapsto\exp Q$ is a holomorphic embedding of $\mathcal{D}$ into the group of units of $T_2(\mathbb{C})$ with image the matrices whose lower-right entry is $1$.</p>
+<p><strong>The components of the exponential.</strong> The first diagonal entry is $e^{Q_{\mathrm{id}}}$ and the second is $1$; the lower-left entry is $Q_{\mathrm{nil}}(e^{Q_{\mathrm{id}}}-1)/Q_{\mathrm{id}}$ when $Q_{\mathrm{id}}\neq0$ and $Q_{\mathrm{nil}}$ when $Q_{\mathrm{id}}=0$.</p>
+<h2 id="the-group-of-units">The Group of Units</h2>
+<p><strong>The group of units of the unitisation is the lower triangular Borel subgroup.</strong></p>
+<p><strong>Theorem (the unit group).</strong> Write $T_2(\mathbb{C})^{\times}$ for the invertible elements of $T_2(\mathbb{C})$. Then
+$$
+T_2(\mathbb{C})^{\times}
+=\left\{\begin{pmatrix}\rho&amp;0\\ \sigma&amp;\tau\end{pmatrix}:\rho,\tau\in\mathbb{C}^{\times},\ \sigma\in\mathbb{C}\right\}.
+$$
+The group law in the coordinates $(\rho,\sigma,\tau)$ is
+$$
+(\rho,\sigma,\tau)(\rho',\sigma',\tau')
+=(\rho\rho',\ \sigma\rho'+\tau\sigma',\ \tau\tau').
+$$</p>
+<p><em>Proof.</em> The determinant is $\rho\tau$, so invertibility is exactly $\rho\neq0$ and $\tau\neq0$. Matrix multiplication gives the group law. ∎</p>
+<p><strong>The structure of the group.</strong> The projection $(\rho,\sigma,\tau)\mapsto(\rho,\tau)$ is a group homomorphism onto $(\mathbb{C}^{\times})^{2}$ with kernel
+$$
+\left\{\begin{pmatrix}1&amp;0\\ \sigma&amp;1\end{pmatrix}:\sigma\in\mathbb{C}\right\}\cong(\mathbb{C},+).
+$$
+Thus $T_2(\mathbb{C})^{\times}$ is an extension of the torus $(\mathbb{C}^{\times})^{2}$ by the additive group $\mathbb{C}$; it is a three-complex-dimensional solvable Lie group, the lower triangular Borel subgroup of $\mathrm{GL}_2(\mathbb{C})$.</p>
+<p><strong>The exponential is surjective onto the unit group.</strong> Every element $M=\begin{pmatrix}\rho_0&amp;0\\ \sigma_0&amp;\tau_0\end{pmatrix}$ with $\rho_0,\tau_0\in\mathbb{C}^{\times}$ and $\sigma_0\in\mathbb{C}$ is $\exp X$ for some $X\in T_2(\mathbb{C})$. Choose logarithms $\rho,\tau$ of $\rho_0,\tau_0$, taking $\rho=\tau$ when $\rho_0=\tau_0$; then $\varphi(\rho,\tau)\neq0$, and
+$$
+X=\begin{pmatrix}\rho&amp;0\\ \sigma_0/\varphi(\rho,\tau)&amp;\tau\end{pmatrix}
+$$
+satisfies $\exp X=M$. The exponential is locally a biholomorphism near the identity, with derivative $d\exp_0=\mathrm{id}$.</p>
+<h2 id="the-lie-algebra">The Lie Algebra</h2>
+<p><strong>The Lie algebra of the unit group is $T_2(\mathbb{C})$ with the commutator.</strong></p>
+<p><strong>Theorem (the Lie algebra).</strong> The Lie algebra of $T_2(\mathbb{C})^{\times}$ is $T_2(\mathbb{C})$ with the bracket
+$$
+[X,Y]=XY-YX.
+$$
+For $X=\begin{pmatrix}\rho&amp;0\\ \sigma&amp;\tau\end{pmatrix}$ and $Y=\begin{pmatrix}\rho'&amp;0\\ \sigma'&amp;\tau'\end{pmatrix}$,
+$$
+[X,Y]
+=\begin{pmatrix}\rho&amp;0\\ \sigma&amp;\tau\end{pmatrix}\begin{pmatrix}\rho'&amp;0\\ \sigma'&amp;\tau'\end{pmatrix}
+-\begin{pmatrix}\rho'&amp;0\\ \sigma'&amp;\tau'\end{pmatrix}\begin{pmatrix}\rho&amp;0\\ \sigma&amp;\tau\end{pmatrix}
+=\begin{pmatrix}0&amp;0\\ \sigma\rho'+\tau\sigma'-\sigma'\rho-\tau'\sigma&amp;0\end{pmatrix}.
+$$</p>
+<p><em>Proof.</em> Direct subtraction of the two lower triangular products. ∎</p>
+<p><strong>The Lie algebra is solvable and non-nilpotent.</strong> The subspace of strictly lower triangular matrices $\mathfrak{n}=\{X:\rho=\tau=0\}$ is a one-dimensional abelian ideal, and the quotient is the abelian algebra $\mathbb{C}^{2}$; the derived algebra is $\mathfrak{n}$ and $\mathfrak{n}$ is central.</p>
+<p><strong>The exponential and the Lie algebra.</strong> The differential of the exponential at the origin is the identity on $T_2(\mathbb{C})$; hence the exponential is a local biholomorphism from a neighbourhood of $0$ onto a neighbourhood of the identity in $T_2(\mathbb{C})^{\times}$.</p>
+<h2 id="the-duo-complex-elements-in-the-lie-group">The Duo-Complex Elements in the Lie Group</h2>
+<p><strong>The image of $\mathcal{D}$ in the unit group is the nilpotent subgroup with diagonal part $(e^{Q_{\mathrm{id}}},1)$.</strong></p>
+<p><strong>Proposition.</strong> The map
+$$
+\Phi:\mathcal{D}\longrightarrow T_2(\mathbb{C})^{\times},\qquad
+Q\longmapsto\exp\begin{pmatrix}Q_{\mathrm{id}}&amp;0\\ Q_{\mathrm{nil}}&amp;0\end{pmatrix}
+$$
+is a holomorphic embedding with image
+$$
+\left\{\begin{pmatrix}\rho&amp;0\\ \sigma&amp;1\end{pmatrix}:\rho\in\mathbb{C}^{\times},\ \sigma\in\mathbb{C}\right\}.
+$$
+It is not a group homomorphism from the additive group of $\mathcal{D}$.</p>
+<p><em>Proof.</em> The matrix has the displayed form with $\rho=e^{Q_{\mathrm{id}}}$ and $\sigma=Q_{\mathrm{nil}}\varphi(Q_{\mathrm{id}},0)$; the map is injective because $Q_{\mathrm{id}}$ is recovered from $\rho$ and $Q_{\mathrm{nil}}$ from $\sigma$ and $\rho$. The exponential of a sum is not the product of exponentials unless the matrices commute, and the matrices $L_Q$ do not all commute; hence $\Phi$ is not additive. ∎</p>
+<p><strong>The subgroup generated by the image.</strong> The image is not a subgroup, but the subgroup it generates is all of $T_2(\mathbb{C})^{\times}$: products of exponentials of $L_Q$ and their inverses give all lower triangular units. The one-parameter subgroups are $t\mapsto\exp(tX)$ for $X\in T_2(\mathbb{C})$.</p>
+<h2 id="the-exponential-of-a-nilpotent">The Exponential of a Nilpotent</h2>
+<p><strong>On the nilradical the exponential is linear.</strong></p>
+<p><strong>Proposition.</strong> If $Q=Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}$ lies in the nilradical, then $Q^{2}=0$ and
+$$
+\exp Q=1+Q.
+$$
+In the unitisation this is the unipotent matrix $\begin{pmatrix}1&amp;0\\ Q_{\mathrm{nil}}&amp;1\end{pmatrix}$.</p>
+<p><em>Proof.</em> The series $\exp Q=1+Q$ terminates because $Q^{2}=0$; the matrix formula gives the same with $\rho=0$, $\sigma=Q_{\mathrm{nil}}$, $\tau=0$, where $\varphi(0,0)=1$. ∎</p>
+<p><strong>The exponential map is therefore the identity to first order on the nilradical, and the nilpotent subgroup generated by $\mathbb{C}\Pi_{\mathrm{nil}}$ is $\{1+\mathbb{C}\Pi_{\mathrm{nil}}\}$.</strong></p>
+<h2 id="summary">Summary</h2>
+<p>In the unitisation $T_2(\mathbb{C})$, for a lower triangular matrix $X=\begin{pmatrix}\rho&amp;0\\ \sigma&amp;\tau\end{pmatrix}$,
+$$
+\exp X=\begin{pmatrix}e^{\rho}&amp;0\\ \sigma\varphi(\rho,\tau)&amp;e^{\tau}\end{pmatrix},
+\qquad
+\varphi(\rho,\tau)=\frac{e^{\rho}-e^{\tau}}{\rho-\tau}\ (\rho\neq\tau),\quad \varphi(\rho,\rho)=e^{\rho}.
+$$
+The group of units is the lower triangular Borel subgroup, of complex dimension three, with Lie algebra $T_2(\mathbb{C})$ and commutator bracket. On the image of $\mathcal{D}$ the exponential is the embedding
+$$
+Q\longmapsto\begin{pmatrix}e^{Q_{\mathrm{id}}}&amp;0\\ Q_{\mathrm{nil}}\varphi(Q_{\mathrm{id}},0)&amp;1\end{pmatrix},
+$$
+and on the nilradical it is $Q\mapsto1+Q$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\varphi(\rho,\tau)$</td>
+<td>the divided difference $(e^{\rho}-e^{\tau})/(\rho-\tau)$, with $\varphi(\rho,\rho)=e^{\rho}$</td>
+</tr>
+<tr>
+<td>$T_2(\mathbb{C})^{\times}$</td>
+<td>the group of invertible lower triangular matrices</td>
+</tr>
+<tr>
+<td>$(\rho,\sigma,\tau)(\rho',\sigma',\tau')=(\rho\rho',\sigma\rho'+\tau\sigma',\tau\tau')$</td>
+<td>the group law</td>
+</tr>
+<tr>
+<td>$[X,Y]=XY-YX$</td>
+<td>the Lie bracket on $T_2(\mathbb{C})$</td>
+</tr>
+<tr>
+<td>$\mathfrak{n}=\{X:\rho=\tau=0\}$</td>
+<td>the one-dimensional abelian ideal</td>
+</tr>
+<tr>
+<td>$\exp Q=1+Q$ for $Q\in\mathbb{C}\Pi_{\mathrm{nil}}$</td>
+<td>the exponential on the nilradical</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="duo-complex-numbers.html">Duo-Complex Numbers</a>, the entry article.</li>
+<li><a href="the-unitisation-and-the-matrix-model-of-the-duo-complex-algebra.html">The Unitisation and the Matrix Model of the Duo-Complex Algebra</a>, for $T_2(\mathbb{C})$.</li>
+<li><a href="duo-complex-analysis.html">Duo-Complex Analysis</a>, for the power-series calculus.</li>
+<li><a href="duo-complex-automorphisms-and-derivations.html">Duo-Complex Automorphisms and Derivations</a>, for the structure group of the algebra.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

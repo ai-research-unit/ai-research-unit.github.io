@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harmonic Analysis on $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats harmonic analysis on the abelian group: the Fourier transform on, convolution, the Paley–Wiener theorem, spherical harmonics on, and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="harmonic-analysis-on-math0"><strong>Harmonic Analysis on $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats harmonic analysis on the abelian group $\mathbb{C}^{3}\cong\mathbb{R}^{6}$: the Fourier transform on $L^{1}(\mathbb{C}^{3})$, convolution, the Paley–Wiener theorem, spherical harmonics on $S^{5}$, and the radial Fourier transform. The space is <em>The Complex Three-Dimensional Space</em>; the topology is <em>The Topology of $\mathbb{C}^{3}$</em>; the analysis is <em>Analysis on $\mathbb{C}^{3}$</em>. The general theory is <em>Harmonic Analysis on $\mathbb{R}^{n}$</em>, <em>The Fourier Transform</em> and <em>The Paley–Wiener Theorem</em>.</p>
+<p><strong>The transform is the six-dimensional real Fourier transform.</strong> As a real vector space $\mathbb{C}^{3}\cong\mathbb{R}^{6}$ with the inner product $\operatorname{Re}H(Q,V)$; the characters are $Q\mapsto e^{2\pi i\operatorname{Re}H(Q,V)}$, and the Laplacian is $\Delta=4\sum_{j}\partial_{Q_{j}}\partial_{\bar Q_{j}}$.</p>
+<h2 id="the-fourier-transform-and-convolution">The Fourier Transform and Convolution</h2>
+<p><strong>The Fourier transform on $\mathbb{C}^{3}$ is the transform on $\mathbb{R}^{6}$ under the identification of coordinates.</strong></p>
+<p><strong>Definition.</strong> For $f\in L^{1}(\mathbb{C}^{3})$,
+$$
+\hat f(V)=\int_{\mathbb{C}^{3}}f(Q)\,e^{-2\pi i\operatorname{Re}H(Q,V)}\,dQ,
+$$
+where $dQ$ is Lebesgue measure on $\mathbb{R}^{6}\cong\mathbb{C}^{3}$.</p>
+<p><strong>Theorem (the basic properties).</strong> $\hat f$ is bounded, continuous and vanishes at infinity; $\widehat{f*g}=\hat f\hat g$ for $f,g\in L^{1}$; if $\hat f\in L^{1}$ then $f(Q)=\int\hat f(V)e^{2\pi i\operatorname{Re}H(Q,V)}\,dV$ at every Lebesgue point; and the Plancherel theorem holds:
+$$
+\int_{\mathbb{C}^{3}}\lvert f(Q)\rvert^{2}\,dQ=\int_{\mathbb{C}^{3}}\lvert\hat f(V)\rvert^{2}\,dV.
+$$</p>
+<p><em>Proof.</em> In the real coordinates $(x_{1},y_{1},x_{2},y_{2},x_{3},y_{3})$ the pairing $\operatorname{Re}H(Q,V)$ is the Euclidean inner product, so these are the standard theorems of Fourier analysis on $\mathbb{R}^{6}$.</p>
+<p><strong>Remark (the complex-linear reading).</strong> The character factorises as
+$$
+e^{2\pi i\operatorname{Re}H(Q,V)}=\prod_{j=1}^{3}e^{\pi i(Q_{j}\bar V_{j}+\bar Q_{j}V_{j})},
+$$
+so the transform is the tensor product of the three two-dimensional real transforms.</p>
+<h2 id="the-paleywiener-theorem">The Paley–Wiener Theorem</h2>
+<p><strong>Entire functions of exponential type are the Fourier transforms of distributions supported in compact sets.</strong></p>
+<p><strong>Theorem (Paley–Wiener).</strong> Let $K\subset\mathbb{C}^{3}$ be compact convex and let $f$ be a distribution supported in $K$. Then $\hat f(V)$ extends to an entire function of $V\in\mathbb{C}^{3}\otimes\mathbb{C}$ of exponential type satisfying
+$$
+\lvert\hat f(V)\rvert\le C(1+\lVert V\rVert)^{N}e^{2\pi h_{K}(\operatorname{Im}V)},
+$$
+where $h_{K}$ is the support function of $K$. Conversely every entire function satisfying such an estimate is the Fourier transform of a distribution supported in $K$.</p>
+<p><em>Proof.</em> For smooth compactly supported $f$, the integral defining $\hat f$ converges uniformly for complex $V$ and $\lvert e^{-2\pi i\operatorname{Re}H(Q,V)}\rvert\le e^{2\pi h_{K}(\operatorname{Im}V)}$, giving the estimate; the converse is the Paley–Wiener theorem in $\mathbb{R}^{6}$.</p>
+<h2 id="spherical-harmonics-and-the-laplacian">Spherical Harmonics and the Laplacian</h2>
+<p><strong>The Laplacian splits into a radial part and the spherical Laplacian; the harmonics of degree $\ell$ on $S^{5}$ have dimension $\binom{\ell+5}{5}-\binom{\ell+3}{5}$.</strong></p>
+<p><strong>Theorem (the polar decomposition).</strong> Writing $Q=r\theta$ with $r=\lVert Q\rVert$ and $\theta\in S^{5}$,
+$$
+\Delta=\frac{\partial^{2}}{\partial r^{2}}+\frac{5}{r}\frac{\partial}{\partial r}+\frac{1}{r^{2}}\Delta_{S^{5}}.
+$$
+The eigenfunctions of $\Delta_{S^{5}}$ are the spherical harmonics of degree $\ell\ge0$, with eigenvalue $-\ell(\ell+4)$; the space $\mathcal H_{\ell}$ of degree-$\ell$ harmonics has dimension
+$$
+\dim\mathcal H_{\ell}=\binom{\ell+5}{5}-\binom{\ell+3}{5}.
+$$</p>
+<p><em>Proof.</em> The polar decomposition of the Laplacian in $\mathbb{R}^{6}$ gives the displayed formula with coefficient $5=r^{-1}(n-1)$; a homogeneous harmonic polynomial of degree $\ell$ restricts to an eigenfunction with eigenvalue $-\ell(\ell+n-2)=-\ell(\ell+4)$, and its dimension is the number of degree-$\ell$ monomials in six variables minus the number of those divisible by $\lVert x\rVert^{2}$.</p>
+<p><strong>Remark (the radial transform).</strong> For a radial $f(Q)=f_{0}(r)$, the Fourier transform depends only on $s=\lVert V\rVert$ and is given by the Hankel transform
+$$
+\hat f(V)=2\pi\int_{0}^{\infty}f_{0}(r)\,J_{2}(2\pi rs)\,r^{5}\,dr,
+$$
+where $J_{2}$ is the Bessel function of order $2$ and the factor $r^{5}$ is the measure of the sphere $S^{5}$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\mathbb{C}^{3}\cong\mathbb{R}^{6}$ with the inner product $\operatorname{Re}H$; the Fourier transform is the six-dimensional transform, with convolution, inversion and Plancherel.</li>
+<li>The Paley–Wiener theorem identifies Fourier transforms of compactly supported distributions with entire functions of exponential type bounded by the support function.</li>
+<li>$\Delta=\partial_{r}^{2}+\frac{5}{r}\partial_{r}+r^{-2}\Delta_{S^{5}}$; spherical harmonics of degree $\ell$ have eigenvalue $-\ell(\ell+4)$ and dimension $\binom{\ell+5}{5}-\binom{\ell+3}{5}$.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the real coordinates.</li>
+<li><a href="analysis-on-c3.html">Analysis on $\mathbb{C}^{3}$</a>, for the Laplacian and holomorphic functions.</li>
+<li><a href="the-unit-sphere-and-the-hopf-fibration-on-c3.html">The Unit Sphere and the Hopf Fibration on $\mathbb{C}^{3}$</a>, for the sphere $S^{5}$.</li>
+<li><em>Harmonic Analysis on $\mathbb{R}^{n}$</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

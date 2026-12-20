@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Topology of $\mathbb{R}^{n}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the topology of: the norm topology, the basic properties of contractibility, connectedness, completeness and local compactness, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-topology-of-math0"><strong>The Topology of $\mathbb{R}^{n}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the topology of $\mathbb{R}^{n}$: the norm topology, the basic properties of contractibility, connectedness, completeness and local compactness, the unit sphere $S^{n-1}$, the complement of the origin, the orthogonal group and the ends. The space itself is <em>The n-Dimensional Real Vector Space</em>; the compactifications are <em>The Compactifications of $\mathbb{R}^{n}$</em>; the general theory of topological vector spaces is <em>Topological Modules and Vector Spaces</em> and <em>Normed and Banach Spaces</em>.</p>
+<h2 id="the-norm-topology">The Norm Topology</h2>
+<p><strong>The Euclidean norm.</strong> For $x=(x_1,\dots,x_n)$,
+$$
+\lVert x\rVert=\Bigl(\sum_{i=1}^{n}x_i^{2}\Bigr)^{1/2},\qquad d(x,y)=\lVert x-y\rVert .
+$$
+The <strong>ball of radius $r$</strong> is $B_r=\{x:\lVert x\rVert&lt;r\}$ and the <strong>sphere of radius $r$</strong> is $S^{n-1}_r=\{x:\lVert x\rVert=r\}$; the unit sphere $S^{n-1}=S^{n-1}_1$ lies in the unit ball $B_1$.</p>
+<p><strong>Equivalence of norms.</strong> All norms on $\mathbb{R}^{n}$ are equivalent: there are constants $c,C&gt;0$ with $c\lVert x\rVert_{\infty}\le\lVert x\rVert\le C\lVert x\rVert_{\infty}$ for $\lVert x\rVert_{\infty}=\max_i|x_i|$. Hence the topology of $\mathbb{R}^{n}$ is independent of the norm, and the same topology is induced by $\lVert\cdot\rVert_{1}$, $\lVert\cdot\rVert_{\infty}$ or any inner-product norm.</p>
+<p><strong>The topology.</strong> The open sets are the unions of balls; the closed sets are the complements. The topology is first countable, separable, metrisable (by $d$ above), paracompact and second countable; the metric is complete (a Cauchy sequence is bounded and has a convergent coordinate subsequence; a Cauchy sequence with a convergent subsequence converges).</p>
+<h2 id="basic-properties">Basic Properties</h2>
+<p><strong>Contractibility.</strong> The homotopy $H(x,t)=(1-t)x$ is a homotopy from the identity of $\mathbb{R}^{n}$ to the constant map at $0$. Hence $\mathbb{R}^{n}$ is <strong>contractible</strong>, so it is connected, path connected and simply connected, and all its homotopy groups vanish: $\pi_k(\mathbb{R}^{n})=0$ for every $k\ge1$.</p>
+<p><strong>Completeness and Baire.</strong> $\mathbb{R}^{n}$ is complete and a Baire space (it has the Baire property: a countable intersection of dense open sets is dense); this is the source of the Banach–Steinhaus, open mapping and closed graph theorems (<em>Normed and Banach Spaces</em>). It is not compact: the closed ball $\overline B_1$ is compact (Heine–Borel), but $\mathbb{R}^{n}$ is unbounded.</p>
+<p><strong>Local compactness and properness.</strong> $\mathbb{R}^{n}$ is locally compact: every point has a compact neighbourhood. The norm is a proper map: the preimage of a compact set is compact; a subset is compact if and only if it is closed and bounded (Heine–Borel). The compact sets are the closed bounded sets.</p>
+<p><strong>Connectedness and the separation properties.</strong> $\mathbb{R}^{n}$ is Hausdorff, normal and paracompact; the complement of a hyperplane has two components, the two open half-spaces $\{f&gt;0\}$ and $\{f&lt;0\}$ for the defining functional $f$. For $n\ge2$ the complement of a subspace of codimension at least $2$ is connected.</p>
+<p><strong>Dimension and the topology.</strong> $\mathbb{R}^{n}$ is homeomorphic to $\mathbb{R}^{m}$ only if $n=m$ (by invariance of domain or by the dimension theory of compact sets). $\mathbb{R}^{n}$ is a topological manifold of dimension $n$, with tangent space at each point canonically $\mathbb{R}^{n}$.</p>
+<h2 id="the-unit-sphere-and-the-complement-of-the-origin">The Unit Sphere and the Complement of the Origin</h2>
+<p><strong>The unit sphere.</strong> $S^{n-1}=\{x\in\mathbb{R}^{n}:\lVert x\rVert=1\}$ is a compact $(n-1)$-dimensional manifold without boundary. The cases: $S^{0}=\{\pm1\}$ is two points; $S^{1}$ is the circle; $S^{2}$ is the sphere of <em>The Unit Sphere $S^{2}$</em>; $S^{3}$ is the sphere of <em>The Unit Sphere $S^{3}$ and the Hopf Fibration $S^{3}\to S^{2}$</em>. $S^{-1}$ is empty (only for $n=0$).</p>
+<p><strong>Radial retraction.</strong> The map $r(x)=x/\lVert x\rVert$ is a retraction of $\mathbb{R}^{n}\setminus\{0\}$ onto $S^{n-1}$, and $H(x,t)=x/\bigl((1-t)\lVert x\rVert+t\bigr)$ is a homotopy from the identity of $\mathbb{R}^{n}\setminus\{0\}$ to the inclusion of $S^{n-1}$ composed with $r$. Hence
+$$
+\mathbb{R}^{n}\setminus\{0\}\simeq S^{n-1},\qquad \mathbb{R}^{n}\cong S^{n-1}\times\mathbb{R}_{&gt;0}.
+$$
+<strong>The fundamental group.</strong> For $n=2$, $\pi_1(\mathbb{R}^{2}\setminus\{0\})=\pi_1(S^{1})=\mathbb{Z}$; for $n\ge3$, $\pi_1(\mathbb{R}^{n}\setminus\{0\})=\pi_1(S^{n-1})=0$. The generator of $\pi_1$ at $n=2$ is the loop $t\mapsto e^{2\pi it}$, the <strong>winding number</strong> (<em>The Double Cover $S^{1}\to\mathbb{RP}^{1}$</em>).</p>
+<p><strong>The higher homology.</strong> $\widetilde H_k(\mathbb{R}^{n}\setminus\{0\})=\widetilde H_k(S^{n-1})$ is $\mathbb{Z}$ for $k=n-1\ge1$ and $0$ otherwise: the complement of the origin has the homology of a sphere $S^{n-1}$.</p>
+<p><strong>The radial structure.</strong> Every $x\neq0$ is written uniquely as $\rho u$ with $\rho=\lVert x\rVert&gt;0$ and $u\in S^{n-1}$; the sphere is a strong deformation retract and the space is a cone over $S^{n-1}$ minus the vertex.</p>
+<h2 id="the-orthogonal-group-and-the-ends">The Orthogonal Group and the Ends</h2>
+<p><strong>The polar decomposition.</strong> Every $A\in\mathrm{GL}_n(\mathbb{R})$ is written uniquely as $A=QP$ with $Q\in\mathrm{O}(n)$ and $P$ symmetric positive definite ($P=(A^{\mathsf T}A)^{1/2}$). The map $A\mapsto Q$ is the deformation retraction of $\mathrm{GL}_n(\mathbb{R})$ onto $\mathrm{O}(n)$: the inclusion $\mathrm{O}(n)\hookrightarrow\mathrm{GL}_n(\mathbb{R})$ is a homotopy equivalence. Hence $\mathrm{GL}_n(\mathbb{R})$ has two contractible components, cut by the sign of the determinant, and $\mathrm{SO}(n)$ is connected.</p>
+<p><strong>The ends.</strong> For $n\ge2$ the space $\mathbb{R}^{n}$ has one end: the complement of a compact set is connected. For $n=1$ it has two ends (the two rays). The one-point compactification adds one point for the one end (<em>The Compactifications of $\mathbb{R}^{n}$</em>).</p>
+<p><strong>The sphere and the compactification.</strong> The one-point compactification of $\mathbb{R}^{n}$ is the sphere $S^{n}$ and the unit sphere $S^{n-1}$ is the equator: $S^{n}=(\mathbb{R}^{n})^{+}$ with $\mathbb{R}^{n}=S^{n}\setminus\{\infty\}$ by inverse stereographic projection.</p>
+<p><strong>Summary.</strong> $\mathbb{R}^{n}$ with the Euclidean topology is a contractible, complete, locally compact, separable metrisable space, locally like $\mathbb{R}^{n}$; the complement of the origin retracts onto the sphere $S^{n-1}$ and has the homology of that sphere; $\mathrm{GL}_n(\mathbb{R})$ retracts onto $\mathrm{O}(n)$ with two components; the space has one end for $n\ge2$ and two for $n=1$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

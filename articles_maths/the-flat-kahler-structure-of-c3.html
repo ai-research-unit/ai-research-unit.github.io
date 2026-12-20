@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Flat Kähler Structure of $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the flat Kähler structure of: the complex structure, the standard Hermitian metric, the Kähler form, the vanishing of the curvature…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-flat-kahler-structure-of-math0"><strong>The Flat Kähler Structure of $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the flat Kähler structure of $\mathbb{C}^{3}$: the complex structure $J$, the standard Hermitian metric, the Kähler form $\Omega=\frac{i}{2}\sum_{j=1}^{3}dQ_{j}\wedge d\bar Q_{j}$, the vanishing of the curvature, and the holomorphic isometry group $\mathbb{C}^{3}\rtimes\mathrm{U}(3)$. The space is <em>The Complex Three-Dimensional Space</em>; the forms are <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$</em>; the group is <em>The Classical Groups of $\mathbb{C}^{3}$</em>. The general theory is <em>Kähler Manifolds</em> and <em>Flat Kähler Manifolds</em>.</p>
+<p><strong>The Euclidean metric of $\mathbb{R}^{6}$ is Kähler for the complex structure $J$, with constant Kähler form; the holomorphic isometry group is $\mathbb{C}^{3}\rtimes\mathrm{U}(3)$, and the curvature vanishes identically.</strong></p>
+<h2 id="complex-structure-metric-and-kahler-form">Complex Structure, Metric and Kähler Form</h2>
+<p><strong>The complex structure $J(Q)=iQ$ is orthogonal for the Euclidean metric, and the associated $2$-form is $\Omega=\frac i2\sum_{j}dQ_{j}\wedge d\bar Q_{j}$.</strong></p>
+<p><strong>Definition.</strong> On $\mathbb{C}^{3}$ let $J(Q)=iQ$, so $J^{2}=-I$. The <strong>Hermitian metric</strong> is $h(U,V)=H(U,V)=\sum_{j=1}^{3}U_{j}\bar V_{j}$, the <strong>Riemannian metric</strong> is $g=\operatorname{Re}H$, and the <strong>Kähler form</strong> is
+$$
+\Omega(U,V)=g(JU,V)=\operatorname{Im}H(U,V)=\frac{i}{2}\sum_{j=1}^{3}dQ_{j}\wedge d\bar Q_{j}.
+$$</p>
+<p><strong>Proposition (the Kähler condition).</strong> $\Omega$ is a nondegenerate real $2$-form of type $(1,1)$ and $d\Omega=0$, because its coefficients are constant. The triple $(J,g,\Omega)$ is a Kähler structure on $\mathbb{C}^{3}$.</p>
+<p><em>Proof.</em> The form is constant in the standard coordinates, hence closed; $\Omega^{3}$ is a nonzero volume form, hence $\Omega$ is nondegenerate; the compatibility $g(JU,JV)=g(U,V)$ holds by the Hermitian property of $H$.</p>
+<h2 id="curvature-and-holomorphic-isometries">Curvature and Holomorphic Isometries</h2>
+<p><strong>The Kähler metric is flat with zero curvature; the holomorphic isometries are the maps $Q\mapsto AQ+b$ with $A\in\mathrm{U}(3)$.</strong></p>
+<p><strong>Theorem (flatness).</strong> $\mathbb{C}^{3}$ has Kähler potential $\varphi(Q)=\frac12\sum_{j}\lvert Q_{j}\rvert^{2}$, with $\Omega=i\partial\bar\partial\varphi$, and its Riemann, Ricci and scalar curvatures vanish identically.</p>
+<p><em>Proof.</em> The metric coefficients in the coordinates $Q_{j}$ are constant, so all derivatives of the metric vanish and the curvature tensors are zero; the potential identity follows by computing $\partial\bar\partial\lvert Q_{j}\rvert^{2}=dQ_{j}\wedge d\bar Q_{j}$.</p>
+<p><strong>Theorem (the holomorphic isometry group).</strong> Every holomorphic isometry of $\mathbb{C}^{3}$ has the form
+$$
+Q\longmapsto AQ+b,\qquad A\in\mathrm{U}(3),\quad b\in\mathbb{C}^{3},
+$$
+and conversely every such map is a holomorphic isometry. Hence
+$$
+\operatorname{Isom}_{\mathrm{hol}}(\mathbb{C}^{3})=\mathbb{C}^{3}\rtimes\mathrm{U}(3),
+$$
+of real dimension $6+9=15$.</p>
+<p><em>Proof.</em> Every isometry of $\mathbb{R}^{6}$ is affine, $Q\mapsto AQ+b$ with $A\in\mathrm{O}(6)$; holomorphy is the condition $TJ=JT$ with $J$ constant, which is equivalent to $A\in\mathrm{U}(3)$; the translation $b$ is arbitrary. Conversely such maps satisfy $T(JQ)=J(TQ)$ and preserve $g$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$J(Q)=iQ$, $g=\operatorname{Re}H$ and $\Omega=\operatorname{Im}H=\frac i2\sum_{j}dQ_{j}\wedge d\bar Q_{j}$ define a Kähler structure on $\mathbb{C}^{3}$.</li>
+<li>$\Omega$ is constant, so $d\Omega=0$ and the curvature vanishes; the Kähler potential is $\varphi=\frac12\lVert Q\rVert^{2}$.</li>
+<li>The holomorphic isometries are the maps $Q\mapsto AQ+b$ with $A\in\mathrm{U}(3)$, forming $\mathbb{C}^{3}\rtimes\mathrm{U}(3)$ of real dimension $15$.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the coordinates and the metric.</li>
+<li><a href="the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c3.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$</a>, for $H$ and $\Omega$.</li>
+<li><a href="the-classical-groups-of-c3.html">The Classical Groups of $\mathbb{C}^{3}$</a>, for $\mathrm{U}(3)$.</li>
+<li><em>Kähler Manifolds</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

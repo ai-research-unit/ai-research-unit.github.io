@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Unit Sphere $S^{3}$ and the Hopf Fibration $S^{3}\to S^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="The unit sphere is a compact connected simply connected three-manifold; it is the group of unit quaternions and the total space of the Hopf fibration.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-unit-sphere-math0-and-the-hopf-fibration-math1"><strong>The Unit Sphere $S^{3}$ and the Hopf Fibration $S^{3}\to S^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The unit sphere $S^{3}=\{z\in\mathbb{C}^{2}:|z_1|^{2}+|z_2|^{2}=1\}\subset\mathbb{R}^{4}$ is a compact connected simply connected three-manifold; it is the group of unit quaternions $\mathrm{Sp}(1)=\mathrm{SU}(2)$ and the total space of the Hopf fibration $S^{1}\to S^{3}\to S^{2}$. This article treats $S^{3}$ as a manifold and a Lie group (citing <em>Quaternions</em> for the product), the Hopf map and its fibre, the bundle structure, the quaternionic Hopf fibration cited, and the topology. The ambient space is <em>The Euclidean and Lorentzian Metrics on $\mathbb{R}^{4}$</em>; the base is <em>The Unit Sphere $S^{2}$</em>; the group actions are <em>The Rotations of $\mathbb{R}^{3}$ and the Axis–Angle Form</em>.</p>
+<h2 id="the-sphere-math9">The Sphere $S^{3}$</h2>
+<p><strong>Definition.</strong> The <strong>unit sphere</strong> in $\mathbb{R}^{4}$ is
+$$
+S^{3}=\{x=(x_1,x_2,x_3,x_4)\in\mathbb{R}^{4}:x_1^{2}+x_2^{2}+x_3^{2}+x_4^{2}=1\};
+$$
+in complex coordinates $z=(z_1,z_2)\in\mathbb{C}^{2}$ it is $\{|z_1|^{2}+|z_2|^{2}=1\}$. It is a compact smooth manifold of dimension $3$ without boundary, embedded in $\mathbb{R}^{4}$ as the boundary of the closed unit ball.</p>
+<p><strong>The charts and the metric.</strong> The <strong>stereographic projection</strong> from a point gives two charts $S^{3}\setminus\{p\}\to\mathbb{R}^{3}$; the round metric of constant curvature $1$ has volume $2\pi^{2}$ and the geodesics are the great circles. The <strong>Hopf coordinates</strong> $(\eta,\xi_1,\xi_2)$ give
+$$
+ds^{2}=d\eta^{2}+\cos^{2}\eta\,d\xi_1^{2}+\sin^{2}\eta\,d\xi_2^{2},\qquad \eta\in[0,\pi/2],
+$$
+the coordinates adapted to the Hopf fibration.</p>
+<p><strong>The Euler characteristic.</strong> $S^{3}=e^{0}\cup e^{3}$, so $\chi(S^{3})=0$ and $S^{3}$ is parallelisable: it has a global frame of three tangent vector fields (the left-invariant fields of the group structure).</p>
+<p><strong>The topology.</strong> $S^{3}$ is simply connected, $\pi_1(S^{3})=0$; $H_0(S^{3};\mathbb{Z})=H_3(S^{3};\mathbb{Z})=\mathbb{Z}$ and $H_1=H_2=0$; $\pi_2(S^{3})=0$, $\pi_3(S^{3})=\mathbb{Z}$ (the degree), and the higher groups are those of the stable stems. By the Poincaré conjecture (the $3$-dimensional cases proved by Perelman, cited), a closed simply connected $3$-manifold is $S^{3}$.</p>
+<p><strong>The antipodal map.</strong> $x\mapsto -x$ is an isometry of degree $(-1)^{4}=-1$, orientation-reversing (the dimension is odd, $3$), and fixed-point free; the quotient is $\mathbb{RP}^{3}$ (<em>The Compactifications of $\mathbb{R}^{n}$</em>).</p>
+<h2 id="the-group-of-unit-quaternions">The Group of Unit Quaternions</h2>
+<p><strong>The group structure.</strong> The unit quaternions $\{q\in\mathbb{H}:|q|=1\}$ are closed under multiplication: they form the group
+$$
+S^{3}=\mathrm{Sp}(1)=\mathrm{SU}(2),
+$$
+of dimension $3$, compact and simply connected; the multiplication and the inverse are smooth, so $S^{3}$ is a Lie group. The quaternion algebra and its multiplication are <em>Quaternions</em>; only the group action on $S^{3}$ (by left/right translation) is used here.</p>
+<p><strong>The action on $\mathbb{R}^{4}$ and on $\mathbb{R}^{3}$.</strong> Left multiplication by $q\in S^{3}$ is an orthogonal map of $\mathbb{R}^{4}\cong\mathbb{H}$; the conjugation $x\mapsto qxq^{-1}$ on $\operatorname{Im}\mathbb{H}\cong\mathbb{R}^{3}$ is a rotation, giving the surjective homomorphism
+$$
+S^{3}=\mathrm{SU}(2)\to\mathrm{SO}(3),\qquad \ker=\{\pm1\},
+$$
+the double cover of <em>The Rotations of $\mathbb{R}^{3}$ and the Axis–Angle Form</em>. The Lie algebra is $\mathfrak{su}(2)\cong\mathfrak{so}(3)$.</p>
+<p><strong>The subgroups.</strong> The circle subgroup $\{e^{it}\}\subset S^{3}$ ($t\in\mathbb{R}$); the stabiliser of a point of $S^{2}$ under the conjugation action is a circle; $S^{3}$ acts transitively on $S^{2}$ with stabiliser $S^{1}$, so $S^{2}\cong S^{3}/S^{1}$.</p>
+<h2 id="the-hopf-fibration">The Hopf Fibration</h2>
+<p><strong>The Hopf map.</strong> Define
+$$
+h:S^{3}\longrightarrow S^{2}\subset\mathbb{R}^{3},\qquad
+h(z_1,z_2)=\bigl(2\operatorname{Re}(z_1\bar z_2),\ 2\operatorname{Im}(z_1\bar z_2),\ |z_1|^{2}-|z_2|^{2}\bigr),
+$$
+equivalently, in quaternion notation, $h(x)=xix^{-1}$ for $x\in S^{3}\subset\mathbb{H}$ (an imaginary unit). The map is well defined and continuous, and $|h(z)|=1$ since $|h(z)|^{2}=(|z_1|^{2}+|z_2|^{2})^{2}=1$.</p>
+<p><strong>Proposition (a fibre bundle with fibre $S^{1}$).</strong> For every point $y\in S^{2}$ the fibre $h^{-1}(y)$ is a circle, and $h$ is a locally trivial bundle with fibre $S^{1}$:
+$$
+S^{1}\to S^{3}\xrightarrow{\ h\ }S^{2}.
+$$</p>
+<p><em>Proof.</em> The map is the quotient by the circle action $\lambda\cdot(z_1,z_2)=(\lambda z_1,\lambda z_2)$ of $\lambda\in S^{1}\subset\mathbb{C}$: $h$ is invariant under the action, and the orbit of every point is the fibre. The action is free (if $\lambda z=z$ with $z\neq0$ then $\lambda=1$) and proper, so the quotient is a manifold and $h$ is a principal $S^{1}$-bundle; via stereographic projection over the two hemispheres the bundle is trivialised by $(z_1,z_2)\mapsto$ (direction, fibre phase).</p>
+<p><strong>The Euler class and the Chern number.</strong> The bundle $S^{3}\to S^{2}$ is the unit sphere bundle of the tautological line bundle over $S^{2}=\mathbb{CP}^{1}$; its Euler class (first Chern class) is the generator of $H^{2}(S^{2};\mathbb{Z})=\mathbb{Z}$, with first Chern number $\pm1$; the Hopf map has Hopf invariant $1$.</p>
+<p><strong>The nontriviality.</strong> The bundle is not trivial: $\pi_1(S^{3})=0$ while $\pi_1(S^{2}\times S^{1})=\mathbb{Z}$, so $S^{3}$ is not homeomorphic to $S^{2}\times S^{1}$; the Hopf fibration is the basic example of a nontrivial principal $S^{1}$-bundle.</p>
+<h2 id="the-quaternionic-and-complex-hopf-fibrations">The Quaternionic and Complex Hopf Fibrations</h2>
+<p><strong>The quaternionic Hopf fibration.</strong> The same construction with $\mathbb{H}$ and $\mathbb{HP}^{1}\cong S^{4}$ gives the fibration $S^{3}\to S^{7}\to S^{4}$, with fibre the unit sphere of $\mathbb{H}$ and total space $S^{7}$; the base is the quaternionic projective line $\mathbb{HP}^{1}=S^{4}$, cited (<em>Quaternions</em>, <em>Projective Spaces over the Division Algebras</em>).</p>
+<p><strong>The family.</strong> With $\mathbb{C}$ (dimension $1$) the Hopf bundle is $S^{1}\to S^{3}\to S^{2}=\mathbb{CP}^{1}$; with $\mathbb{H}$ (dimension $2$) it is $S^{3}\to S^{7}\to S^{4}=\mathbb{HP}^{1}$; the real case $S^{0}\to S^{1}\to S^{1}$ is the double cover of the circle of <em>The Double Cover $S^{1}\to\mathbb{RP}^{1}$</em>; the octonionic case $S^{7}\to S^{15}\to S^{8}=\mathbb{OP}^{1}$ is cited. These are the four Hopf fibrations of the normed division algebras.</p>
+<p><strong>The Euler characteristic.</strong> For any fibration by $S^{1}$ the Euler characteristic is multiplicative: $\chi(S^{3})=\chi(S^{1})\chi(S^{2})=0$, consistent with $\chi(S^{3})=0$.</p>
+<p><strong>Summary.</strong> $S^{3}\subset\mathbb{R}^{4}$ is the compact simply connected parallelisable $3$-manifold with the homology of the $3$-sphere, the unit quaternion group $\mathrm{Sp}(1)=\mathrm{SU}(2)$; it is the total space of the Hopf fibration $S^{1}\to S^{3}\to S^{2}$, the quotient by the diagonal circle action with Hopf invariant $1$; the same construction gives the quaternionic Hopf fibration $S^{3}\to S^{7}\to S^{4}$; $S^{3}$ covers $\mathrm{SO}(3)$ twofold.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

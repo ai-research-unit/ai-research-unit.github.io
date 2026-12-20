@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Adjoint and the Spectral Theorem on $\mathbb{C}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the adjoint of a complex-linear map on relative to the standard Hermitian form, the classes of normal, Hermitian, skew-Hermitian and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-adjoint-and-the-spectral-theorem-on-math0"><strong>The Adjoint and the Spectral Theorem on $\mathbb{C}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the adjoint of a complex-linear map on $\mathbb C^{2}$ relative to the standard Hermitian form, the classes of normal, Hermitian, skew-Hermitian and unitary operators, the spectral theorem, the polar decomposition and the singular values. The space is <em>The Complex Two-Dimensional Space</em>; the forms are <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{2}$</em>; the dual and adjoint are <em>The Dual of $\mathbb{C}^{2}$ and the Sesquilinear Pairing on $\mathbb{C}^{2}$</em>. The general theory is <em>The Spectral Theorem</em> and <em>Matrix Analysis</em>.</p>
+<p><strong>Every normal operator on $\mathbb C^{2}$ is unitarily diagonalisable with eigenvalues on the unit circle (unitary), on the real line (Hermitian) or on the imaginary axis (skew-Hermitian); every invertible operator has a polar decomposition $T=UP$ with $U$ unitary and $P$ positive definite. In dimension two the characteristic polynomial is quadratic, so all eigenvalues are explicit.</strong></p>
+<h2 id="the-adjoint-and-the-classes-of-operators">The Adjoint and the Classes of Operators</h2>
+<p><strong>The adjoint is defined by $H(TQ,R)=H(Q,T^{\ast}R)$; in the standard basis it is the conjugate transpose of the matrix.</strong></p>
+<p><strong>Definition.</strong> For $T\in\operatorname{End}_{\mathbb C}(\mathbb C^{2})$ the <strong>adjoint</strong> $T^{\ast}$ is the unique operator with
+$$
+H(TQ,R)=H(Q,T^{\ast}R)\qquad(Q,R\in\mathbb C^{2}).
+$$
+If $T$ has matrix $A$ in the standard basis, then $T^{\ast}$ has matrix $A^{*}=\overline{A}^{\mathsf T}$. An operator is <strong>Hermitian</strong> if $T^{\ast}=T$, <strong>skew-Hermitian</strong> if $T^{\ast}=-T$, <strong>unitary</strong> if $T^{\ast}T=I$, and <strong>normal</strong> if $T^{\ast}T=TT^{\ast}$.</p>
+<p><strong>Proposition (the classes).</strong> In dimension $2$:
+- $T$ is Hermitian iff its matrix is Hermitian, with real eigenvalues and orthogonal eigenvectors;
+- $T$ is unitary iff $A^{*}A=I_{2}$, i.e. the columns of $A$ are an orthonormal basis;
+- $T$ is normal iff $A$ commutes with $A^{*}$.</p>
+<p><em>Proof.</em> The matrix criterion follows by evaluating $H$ on the standard basis; a Hermitian matrix is diagonalisable by a unitary matrix with real eigenvalues; $A^{*}A=I$ is the column orthonormality condition.</p>
+<h2 id="the-spectral-theorem">The Spectral Theorem</h2>
+<p><strong>Every normal $2\times2$ matrix is unitarily diagonalisable; the eigenvalues solve a quadratic equation.</strong></p>
+<p><strong>Theorem (spectral theorem for normal operators).</strong> Let $T$ be normal on $\mathbb C^{2}$. Then there is an orthonormal basis $u_{1},u_{2}$ of eigenvectors with eigenvalues $\lambda_{1},\lambda_{2}\in\mathbb C$:
+$$
+T=\lambda_{1}u_{1}u_{1}^{\ast}+\lambda_{2}u_{2}u_{2}^{\ast}.
+$$
+The eigenvalues are the roots of the characteristic polynomial $\lambda^{2}-(\operatorname{tr}T)\lambda+\det T=0$; they are real if $T$ is Hermitian, purely imaginary if $T$ is skew-Hermitian, and of modulus $1$ if $T$ is unitary.</p>
+<p><em>Proof.</em> A normal $2\times2$ matrix is unitarily triangularisable (Schur); triangular and normal forces diagonal, hence the orthonormal eigenbasis. The characteristic polynomial is quadratic; the location of the roots follows from $T=T^{\ast}$, $T=-T^{\ast}$ or $T^{\ast}T=I$.</p>
+<p><strong>Corollary (the real and imaginary parts).</strong> Every operator $T$ decomposes uniquely as $T=P+iQ$ with $P,Q$ Hermitian, namely $P=(T+T^{\ast})/2$ and $Q=(T-T^{\ast})/(2i)$; $T$ is normal iff $PQ=QP$.</p>
+<p><em>Proof.</em> $P$ and $Q$ are Hermitian by construction; $T^{\ast}T=TT^{\ast}$ expands to $2i(PQ-QP)=0$.</p>
+<h2 id="polar-decomposition-and-singular-values">Polar Decomposition and Singular Values</h2>
+<p><strong>Every invertible operator is $T=UP$ with $U$ unitary and $P$ positive definite; the singular values are the absolute values of the eigenvalues of $T$.</strong></p>
+<p><strong>Theorem (polar decomposition).</strong> If $T\in\operatorname{End}_{\mathbb C}(\mathbb C^{2})$ is invertible, then $T=UP$ with $U$ unitary and $P=(T^{\ast}T)^{1/2}$ positive definite; the decomposition is unique. The eigenvalues of $P$ are the singular values $\sigma_{1}\ge\sigma_{2}&gt;0$ of $T$.</p>
+<p><em>Proof.</em> $T^{\ast}T$ is positive definite, so it has a positive square root $P$; set $U=TP^{-1}$; then $U^{\ast}U=P^{-1}T^{\ast}TP^{-1}=I$, so $U$ is unitary. Uniqueness follows from $T^{\ast}T=P^{2}$. The singular values are the eigenvalues of $P$ because $P$ is positive.</p>
+<p><strong>Remark (the $2\times2$ formula).</strong> For $A=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}$ the singular values satisfy $\sigma_{1}^{2}+\sigma_{2}^{2}=\lVert A\rVert_{F}^{2}=\lvert a\rvert^{2}+\lvert b\rvert^{2}+\lvert c\rvert^{2}+\lvert d\rvert^{2}$ and $\sigma_{1}\sigma_{2}=\lvert\det A\rvert$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$T^{\ast}$ is defined by $H(TQ,R)=H(Q,T^{\ast}R)$ and has matrix $A^{*}=\overline{A}^{\mathsf T}$; Hermitian, skew-Hermitian, unitary and normal operators are characterised by their matrices.</li>
+<li>Every normal operator on $\mathbb C^{2}$ is unitarily diagonalisable; its eigenvalues are the roots of $\lambda^{2}-(\operatorname{tr}T)\lambda+\det T=0$ and lie on the real line, the imaginary axis or the unit circle according to the class.</li>
+<li>Every invertible operator has a unique polar decomposition $T=UP$ with $U$ unitary and $P&gt;0$; the eigenvalues of $P$ are the singular values.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>, for the carrier.</li>
+<li><a href="the-dual-of-c2-and-the-sesquilinear-pairing.html">The Dual of $\mathbb{C}^{2}$ and the Sesquilinear Pairing</a>, for the adjoint.</li>
+<li><a href="the-singular-value-decomposition-of-the-operators-on-c2.html">The Singular Value Decomposition of the Operators on $\mathbb{C}^{2}$</a>, for the singular values.</li>
+<li><em>The Spectral Theorem</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

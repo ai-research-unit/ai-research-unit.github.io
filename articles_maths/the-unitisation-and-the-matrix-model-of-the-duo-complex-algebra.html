@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Unitisation and the Matrix Model of the Duo-Complex Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The duo-complex algebra has no unit. Adjoining one produces a three-dimensional unital algebra, the lower triangular matrix algebra. Independently, is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-unitisation-and-the-matrix-model-of-the-duo-complex-algebra"><strong>The Unitisation and the Matrix Model of the Duo-Complex Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The duo-complex algebra $\mathcal{D}$ has no unit. Adjoining one produces a three-dimensional unital algebra, the lower triangular matrix algebra $T_2(\mathbb{C})$. Independently, $\mathcal{D}$ is isomorphic to the subalgebra of $M_2(\mathbb{C})$ of matrices whose second column is zero. This article writes both models, the regular representation and the change between them.</p>
+<h2 id="the-unitisation">The Unitisation</h2>
+<p><strong>Adjoining a unit gives the lower triangular $2\times2$ matrices.</strong></p>
+<p><strong>Definition.</strong> The <strong>unitisation</strong> of $\mathcal{D}$ is the vector space $\mathcal{D}\oplus\mathbb{C}$ with unit $1$ and the multiplication
+$$
+(Q+\lambda 1)(R+\mu 1)=QR+\mu Q+\lambda R+\lambda\mu\, 1.
+$$</p>
+<p><strong>Theorem (the triangular form).</strong> The unitisation of $\mathcal{D}$ is isomorphic to the algebra of lower triangular matrices
+$$
+T_2(\mathbb{C})=\left\{\begin{pmatrix}\rho&amp;0\\ \sigma&amp;\tau\end{pmatrix}:\rho,\sigma,\tau\in\mathbb{C}\right\},
+$$
+by
+$$
+\Pi_{\mathrm{id}}\longmapsto\begin{pmatrix}1&amp;0\\0&amp;0\end{pmatrix},\qquad
+\Pi_{\mathrm{nil}}\longmapsto\begin{pmatrix}0&amp;0\\1&amp;0\end{pmatrix},\qquad
+1\longmapsto\begin{pmatrix}1&amp;0\\0&amp;1\end{pmatrix}.
+$$</p>
+<p><em>Proof.</em> The three matrices are linearly independent and satisfy the relations of $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}},1$; the lower triangular matrices have dimension three, so the span is all of $T_2(\mathbb{C})$. ∎</p>
+<p><strong>The upper triangular form.</strong> Swapping the two matrix coordinates conjugates $T_2(\mathbb{C})$ into the usual upper triangular matrices; the swap is the matrix $S=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$ and $M\mapsto SMS^{-1}$. The lower triangular convention is the one that keeps $\Pi_{\mathrm{nil}}=E_{21}$ in companion position.</p>
+<p><strong>The elements of the unitisation.</strong> An element is written
+$$
+Q+\lambda 1,\qquad Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}\Pi_{\mathrm{nil}},
+$$
+and in the triangular model it is the matrix
+$$
+\begin{pmatrix}Q_{\mathrm{id}}+\lambda&amp;0\\ Q_{\mathrm{nil}}&amp;\lambda\end{pmatrix}.
+$$</p>
+<h2 id="the-group-of-units-of-the-unitisation">The Group of Units of the Unitisation</h2>
+<p><strong>An element of $T_2(\mathbb{C})$ is invertible if and only if its two diagonal entries are nonzero.</strong></p>
+<p><strong>Proposition.</strong> The matrix $\begin{pmatrix}\rho&amp;0\\ \sigma&amp;\tau\end{pmatrix}$ is invertible if and only if $\rho\neq0$ and $\tau\neq0$, with inverse
+$$
+\begin{pmatrix}\rho&amp;0\\ \sigma&amp;\tau\end{pmatrix}^{-1}
+=\begin{pmatrix}\rho^{-1}&amp;0\\ -\rho^{-1}\sigma\tau^{-1}&amp;\tau^{-1}\end{pmatrix}.
+$$</p>
+<p><em>Proof.</em> The determinant is $\rho\tau$; the displayed matrix multiplies to the identity. ∎</p>
+<p><strong>The group of units</strong> is therefore
+$$
+T_2(\mathbb{C})^{\times}=\left\{\begin{pmatrix}\rho&amp;0\\ \sigma&amp;\tau\end{pmatrix}:\rho,\tau\in\mathbb{C}^{\times},\ \sigma\in\mathbb{C}\right\},
+$$
+a three-complex-dimensional solvable Lie group, the Borel subgroup of $\mathrm{GL}_2(\mathbb{C})$ for the lower triangular convention. Its Lie algebra is $T_2(\mathbb{C})$ itself, with the commutator bracket. The exponential and the Lie group structure are <em>The Exponential and Lie Group Structure of the Duo-Complex Algebra</em>.</p>
+<h2 id="the-matrix-model">The Matrix Model</h2>
+<p><strong>The algebra itself is the column algebra in $M_2(\mathbb{C})$.</strong></p>
+<p><strong>Theorem (the matrix model).</strong> The map
+$$
+Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}
+\longmapsto
+\begin{pmatrix}Q_{\mathrm{id}}&amp;0\\ Q_{\mathrm{nil}}&amp;0\end{pmatrix}
+$$
+is an injective algebra homomorphism from $\mathcal{D}$ onto the subalgebra of $M_2(\mathbb{C})$ of matrices whose second column is zero (equivalently, whose only possibly nonzero column is the first).</p>
+<p><em>Proof.</em> The two matrices
+$$
+\begin{pmatrix}1&amp;0\\0&amp;0\end{pmatrix},\qquad
+\begin{pmatrix}0&amp;0\\1&amp;0\end{pmatrix}
+$$
+satisfy the defining relations of $\Pi_{\mathrm{id}}$ and $\Pi_{\mathrm{nil}}$, and they are linearly independent; the product of two matrices of the displayed shape is
+$$
+\begin{pmatrix}Q_{\mathrm{id}}&amp;0\\ Q_{\mathrm{nil}}&amp;0\end{pmatrix}
+\begin{pmatrix}R_{\mathrm{id}}&amp;0\\ R_{\mathrm{nil}}&amp;0\end{pmatrix}
+=\begin{pmatrix}Q_{\mathrm{id}}R_{\mathrm{id}}&amp;0\\ Q_{\mathrm{nil}}R_{\mathrm{id}}&amp;0\end{pmatrix},
+$$
+which agrees with the product formula. ∎</p>
+<p><strong>The matrices of the basis elements.</strong> In the matrix model,
+$$
+\Pi_{\mathrm{id}}=E_{11},\qquad \Pi_{\mathrm{nil}}=E_{21},
+$$
+where $E_{jk}$ is the matrix unit. The right identity $\Pi_{\mathrm{id}}+\lambda\Pi_{\mathrm{nil}}$ is
+$$
+\begin{pmatrix}1&amp;0\\ \lambda&amp;0\end{pmatrix}.
+$$</p>
+<h2 id="the-regular-representation">The Regular Representation</h2>
+<p><strong>Left multiplication by $Q$ is a rank-one matrix in the Peirce basis.</strong></p>
+<p><strong>Theorem (the left regular representation).</strong> In the basis $(\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}})$, the left multiplication $L_Q:R\mapsto QR$ has the matrix
+$$
+L_Q=\begin{pmatrix}Q_{\mathrm{id}}&amp;0\\ Q_{\mathrm{nil}}&amp;0\end{pmatrix},
+$$
+and the right multiplication $R_Q:R\mapsto RQ$ has the matrix
+$$
+R_Q=\begin{pmatrix}Q_{\mathrm{id}}&amp;0\\0&amp;Q_{\mathrm{id}}\end{pmatrix}=Q_{\mathrm{id}}I_2.
+$$</p>
+<p><em>Proof.</em> The left multiplication is $L_Q(R)=R_{\mathrm{id}}Q$, so $L_Q(\Pi_{\mathrm{id}})=Q$ and $L_Q(\Pi_{\mathrm{nil}})=0$; the columns are $(Q_{\mathrm{id}},Q_{\mathrm{nil}})$ and $(0,0)$. The right multiplication is $R_Q(R)=RQ=Q_{\mathrm{id}}R$, hence the scalar matrix. ∎</p>
+<p><strong>The two representations agree with the matrix model.</strong> The matrix of $L_Q$ is precisely the matrix assigned to $Q$ in the matrix model; the right regular representation is the scalar action of the character $\chi(Q)=Q_{\mathrm{id}}$.</p>
+<h2 id="the-trace-and-the-determinant-of-the-left-multiplication">The Trace and the Determinant of the Left Multiplication</h2>
+<p><strong>The left multiplication is rank one; its trace is $Q_{\mathrm{id}}$ and its determinant is zero.</strong></p>
+<p><strong>Proposition.</strong> For every $Q\in\mathcal{D}$,
+$$
+\operatorname{tr}L_Q=Q_{\mathrm{id}},\qquad
+\det L_Q=0,\qquad
+\operatorname{rank}L_Q=\begin{cases}1,&amp;Q\neq0,\\0,&amp;Q=0.\end{cases}
+$$
+The characteristic polynomial of $L_Q$ is $t(t-Q_{\mathrm{id}})$.</p>
+<p><em>Proof.</em> The matrix of $L_Q$ is upper triangular with diagonal $Q_{\mathrm{id}},0$; the rank is one for $Q\neq0$ because the first column is $Q$ and the second is zero. ∎</p>
+<h2 id="summary">Summary</h2>
+<p>The unitisation of the duo-complex algebra is the lower triangular matrix algebra $T_2(\mathbb{C})$, into which $\mathcal{D}$ embeds as the matrices with only the first column nonzero. The basis is $\Pi_{\mathrm{id}}\leftrightarrow E_{11}$ and $\Pi_{\mathrm{nil}}\leftrightarrow E_{21}$, and an element $Q+\lambda1$ is the matrix $\begin{pmatrix}Q_{\mathrm{id}}+\lambda&amp;0\\ Q_{\mathrm{nil}}&amp;\lambda\end{pmatrix}$. The group of units of the unitisation is the Borel subgroup of lower triangular invertible matrices, of complex dimension three. The left regular representation is $L_Q=\begin{pmatrix}Q_{\mathrm{id}}&amp;0\\ Q_{\mathrm{nil}}&amp;0\end{pmatrix}$, the right regular representation is $R_Q=Q_{\mathrm{id}}I_2$, and $\operatorname{tr}L_Q=Q_{\mathrm{id}}$, $\det L_Q=0$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$T_2(\mathbb{C})$</td>
+<td>the unitisation, the lower triangular $2\times2$ matrices</td>
+</tr>
+<tr>
+<td>$\Pi_{\mathrm{id}}=E_{11}$, $\Pi_{\mathrm{nil}}=E_{21}$</td>
+<td>the basis in the matrix model</td>
+</tr>
+<tr>
+<td>$Q+\lambda1\mapsto\begin{pmatrix}Q_{\mathrm{id}}+\lambda&amp;0\\ Q_{\mathrm{nil}}&amp;\lambda\end{pmatrix}$</td>
+<td>the element in the unitisation</td>
+</tr>
+<tr>
+<td>$T_2(\mathbb{C})^{\times}$</td>
+<td>the group of units, $\rho,\tau\in\mathbb{C}^{\times}$</td>
+</tr>
+<tr>
+<td>$L_Q=\begin{pmatrix}Q_{\mathrm{id}}&amp;0\\ Q_{\mathrm{nil}}&amp;0\end{pmatrix}$</td>
+<td>the left regular representation</td>
+</tr>
+<tr>
+<td>$R_Q=Q_{\mathrm{id}}I_2$</td>
+<td>the right regular representation</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}L_Q=Q_{\mathrm{id}}$, $\det L_Q=0$</td>
+<td>the invariants of the left multiplication</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="duo-complex-numbers.html">Duo-Complex Numbers</a>, the entry article.</li>
+<li><a href="the-peirce-carrier-as-an-algebra.html">The Peirce Carrier as an Algebra</a>, for the carrier construction.</li>
+<li><a href="the-operators-of-the-duo-complex-algebra.html">The Operators of the Duo-Complex Algebra</a>, for the left and right multiplications.</li>
+<li><a href="m2r-triangular-representation.html">The $M_2(\mathbb{R})$ Triangular Representation</a>, for the triangular matrix algebra of the sibling category.</li>
+<li><a href="duo-complex-exponential-and-lie-group-structure.html">The Exponential and Lie Group Structure of the Duo-Complex Algebra</a>, for the group of units and the exponential.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

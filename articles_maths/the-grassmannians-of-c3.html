@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Grassmannians of $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the Grassmannians of the complex three-dimensional space: the complex Grassmannians for, their identifications and through the dual…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-grassmannians-of-math0"><strong>The Grassmannians of $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the Grassmannians of the complex three-dimensional space: the complex Grassmannians $\operatorname{Gr}(k,3)$ for $k=0,1,2,3$, their identifications $\operatorname{Gr}(1,3)=\mathbb{CP}^{2}$ and $\operatorname{Gr}(2,3)=\mathbb{CP}^{2}$ through the dual, the real Grassmannians, the Schubert cells, the Euler characteristics, and the flag manifold.</p>
+<p>The space is <em>The Complex Three-Dimensional Space</em>; the subspaces are <em>The Subspaces of $\mathbb{C}^{3}$</em>; the projective space is <em>The Complex Projective Space $\mathbb{CP}^{2}$</em>; the exterior square is <em>The Tensor Square of $\mathbb{C}^{3}$</em>. The general theory is <em>Grassmannians</em>, <em>Schubert Varieties</em> and <em>Flag Manifolds</em>.</p>
+<p><strong>The dimensions and the two spaces are the main facts.</strong> The complex Grassmannian $\operatorname{Gr}(k,3)$ has complex dimension $k(3-k)$: $\operatorname{Gr}(1,3)$ and $\operatorname{Gr}(2,3)$ both have complex dimension $2$, real dimension $4$, and both are isomorphic to $\mathbb{CP}^{2}$. The real Grassmannians of $\mathbb{R}^{3}$ are $\operatorname{Gr}(1,\mathbb{R}^{3})=\mathbb{RP}^{2}$ and $\operatorname{Gr}(2,\mathbb{R}^{3})=\mathbb{RP}^{2}$ by orthogonality. The full flag manifold $\mathrm{Fl}(1,2;3)$ has complex dimension $3$ and Euler characteristic $6$.</p>
+<h2 id="the-complex-grassmannians">The Complex Grassmannians</h2>
+<p><strong>$\operatorname{Gr}(k,3)$ is the set of $k$-dimensional complex subspaces of $\mathbb{C}^{3}$; it is a smooth projective variety of complex dimension $k(3-k)$.</strong></p>
+<p><strong>Definition.</strong> For $k=0,1,2,3$, the <strong>complex Grassmannian</strong> is
+$$
+\operatorname{Gr}(k,3)=\{W\subset\mathbb{C}^{3}:\dim_{\mathbb{C}}W=k\}.
+$$</p>
+<p><strong>Theorem (the elementary cases and the dimensions).</strong> The Grassmannians are
+$$
+\operatorname{Gr}(0,3)=\{\{0\}\},\qquad
+\operatorname{Gr}(1,3)=\mathbb{CP}^{2},\qquad
+\operatorname{Gr}(2,3)=\mathbb{CP}^{2},\qquad
+\operatorname{Gr}(3,3)=\{\mathbb{C}^{3}\},
+$$
+with complex dimensions $0,2,2,0$; the formula $k(3-k)$ gives these values.</p>
+<p><em>Proof.</em> $\operatorname{Gr}(0,3)$ and $\operatorname{Gr}(3,3)$ are single points. A one-dimensional subspace of $\mathbb{C}^{3}$ is a complex line, hence a point of $\mathbb{CP}^{2}$, by the definition of projective space. A two-dimensional subspace is a complex hyperplane, which determines a unique one-dimensional subspace of the dual $(\mathbb{C}^{3})^{\ast}$ (its annihilator), giving a bijection $\operatorname{Gr}(2,3)\cong\operatorname{Gr}(1,3)=\mathbb{CP}^{2}$; using the standard Hermitian form, the map $W\mapsto W^{\perp}$ is also a homeomorphism onto $\operatorname{Gr}(1,3)$. The dimension of $\operatorname{Gr}(k,n)$ is $k(n-k)$ over $\mathbb{C}$, since the open chart of matrices of rank $k$ in an adapted block has $k(n-k)$ free entries; for $n=3$ this gives $2$ for $k=1,2$.</p>
+<p><strong>Proposition (the duality).</strong> The map $W\mapsto W^{\circ}=\{\ell\in(\mathbb{C}^{3})^{\ast}:\ell|_W=0\}$ is a bijection $\operatorname{Gr}(k,3)\to\operatorname{Gr}(3-k,3)$; it is a homeomorphism and, with the projective structures, an isomorphism of complex algebraic varieties. The orthogonal complement $W\mapsto W^{\perp}$ relative to $H$ is a homeomorphism with the same source and target.</p>
+<p><em>Proof.</em> The annihilator has dimension $3-k$; the bidual identifies $W^{\circ\circ}=W$, so the map is bijective, and the Plücker coordinates below show it is algebraic of degree $1$. The orthogonal complement is complex-linear in character and yields a continuous inverse $W\mapsto W^{\perp}$.</p>
+<p><strong>Remark (the Plücker embedding).</strong> For $k=1$, the Plücker map sends $[Q]\in\operatorname{Gr}(1,3)$ to the line $\mathbb{C}Q\subset\mathbb{C}^{3}$, already the identity. For $k=2$, the Plücker map sends $W=\mathbb{C}u\oplus\mathbb{C}v$ to the line $\mathbb{C}(u\wedge v)\subset\Lambda^{2}\mathbb{C}^{3}\cong\mathbb{C}^{3}$. This gives the Plücker embedding
+$$
+\operatorname{Gr}(2,3)\hookrightarrow\mathbb{P}(\Lambda^{2}\mathbb{C}^{3})=\mathbb{CP}^{2}.
+$$
+Both sides are irreducible of complex dimension $2$ and the map is a bijection on the open chart of the standard flag, hence an isomorphism; it is the identification $\operatorname{Gr}(2,3)\cong\mathbb{CP}^{2}$ via the annihilator.</p>
+<h2 id="the-real-grassmannians">The Real Grassmannians</h2>
+<p><strong>The real Grassmannians of $\mathbb{R}^{3}$ are the real projective plane in the cases $k=1,2$.</strong></p>
+<p><strong>Definition.</strong> The <strong>real Grassmannian</strong> $\operatorname{Gr}(k,\mathbb{R}^{3})$ is the set of $k$-dimensional real subspaces of $\mathbb{R}^{3}$.</p>
+<p><strong>Proposition.</strong> For $k=1$, $\operatorname{Gr}(1,\mathbb{R}^{3})=\mathbb{RP}^{2}$, the real projective plane, of real dimension $2$, nonorientable, with Euler characteristic $\chi(\mathbb{RP}^{2})=1$. For $k=2$, the orthogonal complement gives a homeomorphism
+$$
+\operatorname{Gr}(2,\mathbb{R}^{3})\cong\operatorname{Gr}(1,\mathbb{R}^{3})=\mathbb{RP}^{2}.
+$$
+The two Grassmannians $\operatorname{Gr}(0,\mathbb{R}^{3})$ and $\operatorname{Gr}(3,\mathbb{R}^{3})$ are single points.</p>
+<p><em>Proof.</em> A real line in $\mathbb{R}^{3}$ is a point of $\mathbb{RP}^{2}$; a real plane has a unique one-dimensional orthogonal complement, giving the bijection for $k=2$. The projective plane is a closed nonorientable surface with one cell in dimensions $0,1,2$, so $\chi=1$.</p>
+<p><strong>Remark (the complex versus the real).</strong> The complex Grassmannian $\operatorname{Gr}(1,3)=\mathbb{CP}^{2}$ has real dimension $4$ and Euler characteristic $3$; the real Grassmannian $\operatorname{Gr}(1,\mathbb{R}^{3})=\mathbb{RP}^{2}$ has real dimension $2$ and Euler characteristic $1$. The real points of $\operatorname{Gr}(k,3)$ form the real Grassmannian, and the complex Grassmannian is the complexification of the real one in the sense of algebraic groups $\mathrm{GL}_{3}(\mathbb{C})$ versus $\mathrm{GL}_{3}(\mathbb{R})$.</p>
+<h2 id="schubert-cells">Schubert Cells</h2>
+<p><strong>The Schubert decomposition of $\operatorname{Gr}(k,3)$ has one cell for each partition inside a $k\times(3-k)$ rectangle; for $k=1,2$ this gives cells in real dimensions $0,2,4$.</strong></p>
+<p><strong>Definition.</strong> Fix the standard flag $0\subset F_{1}\subset F_{2}\subset\mathbb{C}^{3}$ with $F_{1}=\operatorname{span}(e_x)$ and $F_{2}=\operatorname{span}(e_x,e_y)$. For an increasing sequence $a=(1\le a_{1}&lt;\cdots&lt;a_{k}\le3)$, the <strong>Schubert cell</strong> is
+$$
+\Omega_{a}=\{W\in\operatorname{Gr}(k,3):\dim(W\cap F_{j})=\#\{i:a_{i}\le j\}\text{ for }j=1,2,3\},
+$$
+equivalently the set of $W$ whose pivot positions in row echelon form are $a_{1}&lt;\cdots&lt;a_{k}$. Its complex dimension is
+$$
+\sum_{i=1}^{k}(3-k+i-a_{i}).
+$$</p>
+<p><strong>Proposition (the decomposition and the cells).</strong> The Schubert cells partition $\operatorname{Gr}(k,3)$:
+$$
+\operatorname{Gr}(k,3)=\bigsqcup_{a}\Omega_{a},\qquad
+\dim_{\mathbb{C}}\Omega_{a}=\sum_{i=1}^{k}(3-k+i-a_{i}).
+$$
+For $k=1$ the sequences are $a=1,2,3$, with complex dimensions $2,1,0$; for $k=2$ the sequences are $(1,2),(1,3),(2,3)$, with complex dimensions $2,1,0$.</p>
+<p><em>Proof.</em> Put $W$ in reduced row echelon form with pivots in columns $a_{1}&lt;\cdots&lt;a_{k}$. The free entries in the $i$-th row are those to the right of the pivot $a_i$ that lie in non-pivot columns; their number is $(3-a_i)-(k-i)=3-k+i-a_i$. Summing over the $k$ rows gives the dimension. Counting for $k=1$ gives $3-1+1-a_1=3-a_1\in\{2,1,0\}$; for $k=2$ gives $(2-a_1)+(3-a_2)\in\{2,1,0\}$.</p>
+<p><strong>Corollary (the Euler characteristics and the Betti numbers).</strong> The integral homology of $\operatorname{Gr}(k,3)$ is free, with one generator in each real dimension $2\sum_i(3-k+i-a_i)$. For $k=1,2$, the Betti numbers are $1,1,1$ in real degrees $0,2,4$, and
+$$
+\chi(\operatorname{Gr}(k,3))=\binom{3}{k}=3\quad(k=1,2).
+$$
+The number of Schubert cells is $3$.</p>
+<p><em>Proof.</em> The cells are even-dimensional, so the cellular boundary maps vanish and the cellular chain complex has zero differential; the homology has one generator in each cell dimension. For $k=1,2$ there are three cells and the alternating sum is $1+1+1=3$; the number of $k$-element subsets of $\{1,2,3\}$ is $\binom{3}{k}=3$.</p>
+<h2 id="the-flag-manifold">The Flag Manifold</h2>
+<p><strong>The full flag variety $\mathrm{Fl}(1,2;3)$ of pairs $L\subset P\subset\mathbb{C}^{3}$ has complex dimension $3$, six Schubert cells and Euler characteristic $6$.</strong></p>
+<p><strong>Definition.</strong> The <strong>full flag manifold</strong> is
+$$
+\mathrm{Fl}(1,2;3)=\{(L,P):L\subset P\subset\mathbb{C}^{3},\ \dim L=1,\ \dim P=2\},
+$$
+or equivalently the set of flags $0\subset F_{1}\subset F_{2}\subset\mathbb{C}^{3}$ with $\dim F_{i}=i$.</p>
+<p><strong>Theorem (the dimension and the fibration).</strong> The projection $(L,P)\mapsto P$ realizes $\mathrm{Fl}(1,2;3)$ as a fibre bundle over $\operatorname{Gr}(2,3)=\mathbb{CP}^{2}$ with fibre $\operatorname{Gr}(1,2)=\mathbb{CP}^{1}$. Hence
+$$
+\dim_{\mathbb{C}}\mathrm{Fl}(1,2;3)=2+1=3,\qquad \dim_{\mathbb{R}}=6.
+$$
+The projection $(L,P)\mapsto L$ realizes it as a $\mathbb{CP}^{1}$-bundle over $\mathbb{CP}^{2}$ as well.</p>
+<p><em>Proof.</em> For a fixed plane $P$, the possible flags with top plane $P$ are the lines $L\subset P$, forming $\mathbb{CP}^{1}$; the base $\operatorname{Gr}(2,3)$ has complex dimension $2$, so the total complex dimension is $2+1=3$. For a fixed line $L$, the planes containing $L$ correspond to lines in the quotient $\mathbb{C}^{3}/L\cong\mathbb{C}^{2}$, again $\mathbb{CP}^{1}$.</p>
+<p><strong>Proposition (the Schubert cells and the Euler characteristic).</strong> The full flag manifold has $3!=6$ Schubert cells, indexed by the permutations of $\{1,2,3\}$, with complex dimensions equal to the inversion numbers $0,1,1,2,2,3$; hence
+$$
+\chi(\mathrm{Fl}(1,2;3))=6.
+$$
+In real dimensions the cells have dimensions $0,2,2,4,4,6$.</p>
+<p><em>Proof.</em> In a full flag $0\subset F_{1}\subset F_{2}\subset\mathbb{C}^{3}$, the pivots are a permutation of the three columns of the echelon matrix; the free entries of the echelon matrix are counted by the inversions of that permutation. Each permutation occurs once, giving $6$ cells of complex dimensions $0,1,1,2,2,3$. All cells have even real dimension, so the Euler characteristic equals the number of cells, $6$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\operatorname{Gr}(1,3)=\mathbb{CP}^{2}$ and $\operatorname{Gr}(2,3)=\mathbb{CP}^{2}$ by the annihilator and the orthogonal complement; both have complex dimension $2$, real dimension $4$, and Euler characteristic $3$.</li>
+<li>The real Grassmannians of $\mathbb{R}^{3}$ are $\operatorname{Gr}(1,\mathbb{R}^{3})=\operatorname{Gr}(2,\mathbb{R}^{3})=\mathbb{RP}^{2}$, of real dimension $2$ and Euler characteristic $1$.</li>
+<li>The Schubert cells of $\operatorname{Gr}(k,3)$ are indexed by sequences $a$, with complex dimension $\sum_i(3-k+i-a_i)$; for $k=1,2$ there are three cells in real dimensions $0,2,4$, so the homology is free in degrees $0,2,4$.</li>
+<li>$\mathrm{Fl}(1,2;3)$ has complex dimension $3$, six Schubert cells of complex dimensions $0,1,1,2,2,3$, and Euler characteristic $6$; it is a $\mathbb{CP}^{1}$-bundle over $\mathbb{CP}^{2}$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\operatorname{Gr}(k,3)$</td>
+<td>$k$-dimensional complex subspaces of $\mathbb{C}^{3}$</td>
+</tr>
+<tr>
+<td>$\Omega_{a}$</td>
+<td>the Schubert cell with pivot sequence $a$</td>
+</tr>
+<tr>
+<td>$\operatorname{Gr}(k,\mathbb{R}^{3})$</td>
+<td>$k$-dimensional real subspaces of $\mathbb{R}^{3}$</td>
+</tr>
+<tr>
+<td>$\mathrm{Fl}(1,2;3)$</td>
+<td>the full flag manifold of $L\subset P\subset\mathbb{C}^{3}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the space and the subspaces.</li>
+<li><a href="the-subspaces-of-c3.html">The Subspaces of $\mathbb{C}^{3}$</a>, for the lattice of subspaces.</li>
+<li><a href="the-complex-projective-space-cp2.html">The Complex Projective Space $\mathbb{CP}^{2}$</a>, for $\operatorname{Gr}(1,3)$.</li>
+<li><a href="the-tensor-square-of-c3.html">The Tensor Square of $\mathbb{C}^{3}$</a>, for the exterior square and the Plücker map.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Tensor Square of $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the tensor square of the complex three-dimensional space: the space of complex dimension, its decomposition into the symmetric square…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-tensor-square-of-math0"><strong>The Tensor Square of $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the tensor square of the complex three-dimensional space: the space $\mathbb{C}^{3}\otimes_{\mathbb{C}}\mathbb{C}^{3}$ of complex dimension $9$, its decomposition into the symmetric square and the exterior square of dimensions $6$ and $3$, the swap operator, the induced action of $\mathrm{GL}_{3}(\mathbb{C})$, the symmetric pairing induced by the standard bilinear form, and the Veronese embedding.</p>
+<p>The space and the basis are <em>The Complex Three-Dimensional Space</em>; the exterior square is related to <em>The Exterior Algebra and the Cross Product on $\mathbb{C}^{3}$</em>; the projective space is <em>The Complex Projective Space $\mathbb{CP}^{2}$</em>. The general theory of tensor products is <em>The Tensor Product</em> and <em>The Symmetric and Exterior Powers</em>.</p>
+<p><strong>The dimensions are the first data.</strong> The tensor square has complex dimension $3\cdot3=9$. The symmetric square $\operatorname{Sym}^{2}(\mathbb{C}^{3})$ has dimension $\binom{3+1}{2}=6$ and the exterior square $\Lambda^{2}(\mathbb{C}^{3})$ has dimension $\binom{3}{2}=3$, so $9=6+3$. The Veronese map sends a line $[Q]\in\mathbb{CP}^{2}$ to the line $[Q\otimes Q]$ in $\mathbb{P}(\operatorname{Sym}^{2}\mathbb{C}^{3})=\mathbb{CP}^{5}$.</p>
+<h2 id="the-tensor-square">The Tensor Square</h2>
+<p><strong>The tensor square is the complex span of the nine products $e_i\otimes e_j$, with the relations making it bilinear in the two factors.</strong></p>
+<p><strong>Definition.</strong> The <strong>tensor square</strong> is the complex vector space $V\otimes_{\mathbb{C}}V$, where $V=\mathbb{C}^{3}$, spanned by the symbols $Q\otimes R$ subject to
+$$
+(\lambda Q_1+\mu Q_2)\otimes R=\lambda(Q_1\otimes R)+\mu(Q_2\otimes R),\qquad Q\otimes(\lambda R_1+\mu R_2)=\lambda(Q\otimes R_1)+\mu(Q\otimes R_2).
+$$</p>
+<p><strong>Proposition (the basis and the dimension).</strong> The nine tensors $e_i\otimes e_j$, $1\le i,j\le3$, form a complex basis of $V\otimes V$; hence $\dim_{\mathbb{C}}(V\otimes V)=9$. Every tensor is uniquely
+$$
+T=\sum_{i,j=1}^{3}T_{ij}\,e_i\otimes e_j,\qquad T_{ij}\in\mathbb{C}.
+$$</p>
+<p><em>Proof.</em> By bilinearity every $Q\otimes R=(\sum_iQ_ie_i)\otimes(\sum_jR_je_j)=\sum_{i,j}Q_iR_je_i\otimes e_j$, so the nine symbols span. They are independent by the universal property of the tensor product: a linear functional vanishing on all $e_i\otimes e_j$ vanishes on every $Q\otimes R$, hence on the whole space.</p>
+<p><strong>Remark (the tensor square is not the exterior square).</strong> The tensor square is symmetric under the exchange of factors only after imposing a projection; the antisymmetric tensors form a proper subspace $\Lambda^{2}$ of dimension $3$, and the symmetric tensors a subspace $\operatorname{Sym}^{2}$ of dimension $6$.</p>
+<h2 id="the-swap-operator-and-the-two-summands">The Swap Operator and the Two Summands</h2>
+<p><strong>The exchange $\tau(Q\otimes R)=R\otimes Q$ is an involution with eigenspaces $\operatorname{Sym}^{2}$ of dimension $6$ (eigenvalue $+1$) and $\Lambda^{2}$ of dimension $3$ (eigenvalue $-1$).</strong></p>
+<p><strong>Definition.</strong> The <strong>swap operator</strong> $\tau:V\otimes V\to V\otimes V$ is the unique linear map with
+$$
+\tau(Q\otimes R)=R\otimes Q.
+$$
+It satisfies $\tau^2=I$. The <strong>symmetric square</strong> and the <strong>exterior square</strong> are the eigenspaces
+$$
+\operatorname{Sym}^{2}(V)=\{T:\tau T=T\},\qquad \Lambda^{2}(V)=\{T:\tau T=-T\}.
+$$</p>
+<p><strong>Theorem (the decomposition).</strong> The swap is diagonalisable with eigenvalues $+1$ and $-1$, and
+$$
+V\otimes V=\operatorname{Sym}^{2}(V)\oplus\Lambda^{2}(V),\qquad 9=6+3,
+$$
+with projections
+$$
+P_{+}=\tfrac12(I+\tau),\qquad P_{-}=\tfrac12(I-\tau).
+$$</p>
+<p><em>Proof.</em> The minimal polynomial $t^2-1$ has the distinct roots $\pm1$, so $\tau$ is diagonalisable and the projections $\tfrac12(I\pm\tau)$ split the space into the two eigenspaces. In the basis $e_i\otimes e_j$, the eigenvectors are $e_i\otimes e_i$ and $e_i\otimes e_j+e_j\otimes e_i$ ($i&lt;j$), six in number, and $e_i\otimes e_j-e_j\otimes e_i$ ($i&lt;j$), three in number.</p>
+<p><strong>Proposition (the symmetric square).</strong> The symmetric square has basis
+$$
+e_i\otimes e_i\ (1\le i\le3),\qquad e_i\otimes e_j+e_j\otimes e_i\ (1\le i&lt;j\le3),
+$$
+hence dimension $3+3=6$. It is identified with the homogeneous polynomials of degree $2$ in the three coordinates by $e_i\otimes e_j+e_j\otimes e_i\mapsto2Z_iZ_j$ and $e_i\otimes e_i\mapsto Z_i^2$.</p>
+<p><em>Proof.</em> The listed vectors are invariant under $\tau$ and independent, and every invariant tensor is a combination of them. The polynomial correspondence preserves the dimension and the multiplication of variables.</p>
+<p><strong>Proposition (the exterior square).</strong> The exterior square has basis
+$$
+e_i\wedge e_j=e_i\otimes e_j-e_j\otimes e_i,\qquad 1\le i&lt;j\le3,
+$$
+and dimension $\binom{3}{2}=3$. Under the volume form it is identified with $(\mathbb{C}^{3})^{*}$, and through the standard bilinear form with $\mathbb{C}^{3}$.</p>
+<p><em>Proof.</em> The vectors $e_i\wedge e_j$ are anti-invariant, independent, and span the $-1$ eigenspace. The identification by the volume form is the Hodge star of <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$</em>.</p>
+<h2 id="the-induced-action-of-math72">The Induced Action of $\mathrm{GL}_{3}(\mathbb{C})$</h2>
+<p><strong>An invertible operator $A$ acts on the tensor square by $A\cdot(Q\otimes R)=AQ\otimes AR$; the action preserves the two summands and has determinant $(\det A)^6$ on the whole space.</strong></p>
+<p><strong>Definition.</strong> For $A\in\mathrm{GL}_{3}(\mathbb{C})$, the <strong>tensor-square action</strong> is
+$$
+A\otimes A:V\otimes V\longrightarrow V\otimes V,\qquad (A\otimes A)(Q\otimes R)=AQ\otimes AR,
+$$
+extended linearly. It is a group homomorphism $\mathrm{GL}_{3}(\mathbb{C})\to\mathrm{GL}(V\otimes V)$.</p>
+<p><strong>Proposition (the two summands are invariant).</strong> The action commutes with the swap, hence preserves $\operatorname{Sym}^{2}$ and $\Lambda^{2}$; on the basis $e_i\otimes e_j$ its matrix is the Kronecker product $A\otimes A$, of size $9\times9$. The determinants on the summands are
+$$
+\det(A|_{\operatorname{Sym}^{2}})=(\det A)^{4},\qquad \det(A|_{\Lambda^{2}})=(\det A)^{2},
+$$
+and $\det(A\otimes A)=(\det A)^{6}$ on the whole tensor square.</p>
+<p><em>Proof.</em> Since $\tau(A\otimes A)(Q\otimes R)=AR\otimes AQ=(A\otimes A)\tau(Q\otimes R)$, the action commutes with $\tau$. The eigenvalues of $A\otimes A$ are the products $\lambda_i\lambda_j$ with $1\le i,j\le3$. In the symmetric square the products are $\lambda_i^2$ (three) and $\lambda_i\lambda_j$ with $i&lt;j$ (three), giving
+$$
+\lambda_1^2\lambda_2^2\lambda_3^2\cdot\lambda_1\lambda_2\lambda_1\lambda_3\lambda_2\lambda_3=\lambda_1^4\lambda_2^4\lambda_3^4=(\det A)^4;
+$$
+in the exterior square the eigenvalues are $\lambda_i\lambda_j$ with $i&lt;j$, whose product is $(\det A)^2$; and the product over all nine products is $(\det A)^6$.</p>
+<p><strong>Remark (the representation on $\Lambda^{2}$).</strong> The exterior square is three-dimensional and carries the representation $A\mapsto\Lambda^{2}A$; under the identification $\Lambda^{2}V\cong V^{*}$ it is the contragredient representation $(\det A)A^{-\mathsf T}$. In particular $\Lambda^{2}A$ has determinant $(\det A)^2$, and the two representations $\Lambda^{2}V$ and $V^{*}$ are equivalent.</p>
+<h2 id="the-symmetric-pairing">The Symmetric Pairing</h2>
+<p><strong>The standard bilinear form $B$ induces a nondegenerate symmetric pairing on the tensor square, and the two summands are orthogonal for it.</strong></p>
+<p><strong>Definition.</strong> Let $B(Q,R)=\sum_j Q_jR_j$ be the standard symmetric bilinear form on $V$. The <strong>induced pairing</strong> on $V\otimes V$ is
+$$
+B_{2}(Q_1\otimes Q_2,R_1\otimes R_2)=B(Q_1,R_1)B(Q_2,R_2),
+$$
+extended bilinearly. It is symmetric, nondegenerate, with matrix $I_9$ in the basis $e_i\otimes e_j$.</p>
+<p><strong>Proposition (the pairings on the summands).</strong> The pairing $B_2$ restricts to a nondegenerate symmetric form on $\operatorname{Sym}^{2}(V)$ and to a nondegenerate symmetric form on $\Lambda^{2}(V)$; the two summands are orthogonal for $B_2$. In the basis $e_i\wedge e_j$ ($i&lt;j$) the restriction to $\Lambda^{2}(V)$ has the identity matrix of size $3$.</p>
+<p><em>Proof.</em> The swap $\tau$ is $B_2$-self-adjoint, because $B_2(\tau T,\tau S)=B_2(T,S)$; hence the $+1$ and $-1$ eigenspaces are orthogonal. The restriction to the $+1$ eigenspace is nondegenerate because its $B_2$-orthogonal complement is $\Lambda^{2}$, which is complementary. On the exterior basis, $B_2(e_i\wedge e_j,e_k\wedge e_l)=2(\delta_{ik}\delta_{jl}-\delta_{il}\delta_{jk})$, which is the identity matrix in the basis of the three increasing pairs.</p>
+<p><strong>Remark (the volume form).</strong> The exterior square has dimension $3$; the alternating $3$-form on $\mathbb{C}^{3}$ with $\Omega(e_x,e_y,e_z)=1$ is the volume form, and through the exterior algebra it pairs $\Lambda^{1}$ with $\Lambda^{2}$ to the top degree $\Lambda^{3}$. An alternating $2$-form on the three-dimensional space $\Lambda^{2}V$ is necessarily degenerate, so the nondegenerate form carried by $\Lambda^{2}V$ is the symmetric one displayed above.</p>
+<h2 id="the-veronese-embedding">The Veronese Embedding</h2>
+<p><strong>The symmetric square gives the Veronese map $\nu_{2}:\mathbb{CP}^{2}\to\mathbb{CP}^{5}$, $[Q]\mapsto[Q\otimes Q]$, whose image is a smooth surface of degree $4$.</strong></p>
+<p><strong>Definition.</strong> The <strong>Veronese map</strong> is
+$$
+\nu_{2}:\mathbb{CP}^{2}\longrightarrow\mathbb{P}(\operatorname{Sym}^{2}\mathbb{C}^{3})=\mathbb{CP}^{5},\qquad [Q_1:Q_2:Q_3]\longmapsto[Q_1^2:Q_1Q_2:Q_1Q_3:Q_2^2:Q_2Q_3:Q_3^2].
+$$</p>
+<p><strong>Proposition (well defined and injective).</strong> The map $\nu_2$ is well defined and injective; its image is the closed surface defined by the vanishing of all $2\times2$ minors of the symmetric matrix
+$$
+\begin{pmatrix}Z_{11}&amp;Z_{12}&amp;Z_{13}\\ Z_{12}&amp;Z_{22}&amp;Z_{23}\\ Z_{13}&amp;Z_{23}&amp;Z_{33}\end{pmatrix},
+$$
+among them $Z_{12}^2-Z_{11}Z_{22}=0$, $Z_{13}^2-Z_{11}Z_{33}=0$ and $Z_{23}^2-Z_{22}Z_{33}=0$.</p>
+<p><em>Proof.</em> Scaling $Q$ by $\lambda$ scales all six products by $\lambda^2$, so the map is well defined on lines. If $Q\otimes Q$ and $R\otimes R$ are proportional, then the symmetric matrices $QQ^{\mathsf T}$ and $RR^{\mathsf T}$ are proportional; a rank-one symmetric matrix determines its image line, hence $[Q]=[R]$. The vanishing of all $2\times2$ minors expresses that this symmetric matrix has rank at most one, and the rank-one matrices are exactly those proportional to $QQ^{\mathsf T}$.</p>
+<p><strong>Remark (the degree and the Veronese surface).</strong> The image is the Veronese surface of degree $4$; the hyperplane bundle on $\mathbb{CP}^{5}$ pulls back to $\mathcal{O}_{\mathbb{CP}^{2}}(2)$. The image contains no lines, and every smooth conic of $\mathbb{CP}^{2}$ is a hyperplane section of the Veronese surface.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$V\otimes V$ has complex dimension $9$ with basis $e_i\otimes e_j$, and decomposes as $\operatorname{Sym}^{2}\oplus\Lambda^{2}$ of dimensions $6+3$.</li>
+<li>The swap $\tau$ has eigenspaces of dimensions $6$ and $3$; $\Lambda^{2}V\cong V^{*}\cong V$ through the volume form and $B$.</li>
+<li>$A\in\mathrm{GL}_{3}(\mathbb{C})$ acts by $A\otimes A$, preserves the two summands, and has determinants $(\det A)^4$ and $(\det A)^2$ on them.</li>
+<li>The standard $B$ induces a nondegenerate symmetric pairing $B_2$ on the tensor square, restricting nondegenerately to both summands and making them orthogonal.</li>
+<li>The Veronese map $\nu_2:\mathbb{CP}^{2}\to\mathbb{CP}^{5}$ is injective with image the Veronese surface of degree $4$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$V\otimes V$</td>
+<td>the tensor square, $\mathbb{C}^{9}$</td>
+</tr>
+<tr>
+<td>$\tau(Q\otimes R)=R\otimes Q$</td>
+<td>the swap operator</td>
+</tr>
+<tr>
+<td>$\operatorname{Sym}^{2}(V),\Lambda^{2}(V)$</td>
+<td>the eigenspaces of $\tau$ of dimensions $6$ and $3$</td>
+</tr>
+<tr>
+<td>$B_2$</td>
+<td>the induced symmetric pairing on $V\otimes V$</td>
+</tr>
+<tr>
+<td>$\nu_2:\mathbb{CP}^{2}\to\mathbb{CP}^{5}$</td>
+<td>the Veronese embedding</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the space and the basis.</li>
+<li><a href="the-exterior-algebra-and-the-cross-product-on-c3.html">The Exterior Algebra and the Cross Product on $\mathbb{C}^{3}$</a>, for the exterior algebra.</li>
+<li><a href="the-complex-projective-space-cp2.html">The Complex Projective Space $\mathbb{CP}^{2}$</a>, for the projective plane.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

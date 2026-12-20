@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Endomorphisms of $\mathbb{C}^{3}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the complex-linear operators on the complex three-dimensional space: their identification with the matrix algebra, its dimensions, its…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-endomorphisms-of-math0"><strong>The Endomorphisms of $\mathbb{C}^{3}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the complex-linear operators on the complex three-dimensional space: their identification with the matrix algebra $\mathsf{M}_3(\mathbb{C})$, its dimensions, its centre and its simplicity, the group of invertibles and the projective group, the real-linear operators and their splitting into a complex-linear and an antilinear part, and the two centralisers cut out by the complex structure.</p>
+<p>The space and the element are <em>The Complex Three-Dimensional Space</em>; the operator $J$ and the linear–antilinear criterion are <em>The Complex Structure $J$ on $\mathbb{C}^{3}$</em>. The matrix theory of size three belongs to the $M_3(\mathbb{C})$ category and is cited where it is used; the general theory of endomorphism algebras is <em>Endomorphisms of a Linear Space</em>. The antilinear maps are <em>The Antilinear Maps on $\mathbb{C}^{3}$</em>.</p>
+<p><strong>The two facts that organise the article are the dimension count and the commutant.</strong> The complex-linear endomorphisms have complex dimension $9$ and real dimension $18$; the real-linear endomorphisms have real dimension $36$; the operators that commute with $J$ are exactly the complex-linear ones, and the operators that commute with all of them are the complex scalars.</p>
+<h2 id="the-algebra-of-endomorphisms">The Algebra of Endomorphisms</h2>
+<p><strong>The complex-linear endomorphisms of $\mathbb{C}^{3}$ form the algebra $\mathsf{M}_3(\mathbb{C})$, of dimension $9$ over $\mathbb{C}$ and $18$ over $\mathbb{R}$.</strong></p>
+<p><strong>Definition.</strong> The <strong>endomorphism algebra</strong> is
+$$
+\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{3})=\{T:\mathbb{C}^{3}\to\mathbb{C}^{3}:T\text{ complex-linear}\},
+$$
+with the sum, the scalar multiplication and the composition of maps.</p>
+<p><strong>Theorem (the matrix algebra).</strong> After the choice of the complex basis $e_x,e_y,e_z$, the map $T\mapsto M(T)$ sending an operator to its matrix is an isomorphism of $\mathbb{C}$-algebras
+$$
+\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{3})\cong\mathsf{M}_3(\mathbb{C}).
+$$
+The algebra has dimension $3^2=9$ over $\mathbb{C}$ and $18$ over $\mathbb{R}$.</p>
+<p><em>Proof.</em> The matrix of $T$ has entries $M_{jk}$ defined by $T(e_k)=\sum_j M_{jk}e_j$. The map is bijective by the correspondence between linear maps and matrices, it preserves the sum and the scalar product entrywise, and $M(ST)=M(S)M(T)$ by the rule of matrix multiplication. The dimension is the number of entries, $9$ over $\mathbb{C}$.</p>
+<p><strong>Definition.</strong> The <strong>matrix units</strong> are $E_{jk}$, the matrix with $1$ in the entry $(j,k)$ and $0$ elsewhere. They satisfy
+$$
+E_{jk}E_{mn}=\delta_{km}E_{jn},\qquad \sum_{j,k}M_{jk}E_{jk}=M.
+$$</p>
+<p><strong>Proposition (the centre and the simplicity).</strong> The centre of $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{3})$ is the line of scalar operators $\mathbb{C}I$, of real dimension $2$, and the algebra is simple: its only two-sided ideals are $0$ and the whole algebra.</p>
+<p><em>Proof.</em> A matrix commuting with every $E_{jk}$ is scalar: commuting with the diagonal units kills the off-diagonal entries, and commuting with $E_{jk}$ makes all diagonal entries equal. A nonzero two-sided ideal contains a nonzero matrix $M$, hence contains $E_{jj}ME_{kk}=M_{jk}E_{jk}$ for some pair with $M_{jk}\neq0$, hence contains every $E_{mn}$ by multiplying by units on the left and on the right, hence is the whole algebra.</p>
+<p><strong>Proposition (trace, determinant and Cayley–Hamilton).</strong> The trace $\operatorname{tr}T$ and the determinant $\det T$ are defined by the matrix, are independent of the basis, and satisfy
+$$
+\operatorname{tr}(ST)=\operatorname{tr}(TS),\qquad \det(ST)=\det S\,\det T.
+$$
+Every $T$ satisfies the Cayley–Hamilton identity
+$$
+T^3-c_1T^2+c_2T-c_3I=0,
+$$
+where $c_1=\operatorname{tr}T$, $c_2=\tfrac12\bigl((\operatorname{tr}T)^2-\operatorname{tr}(T^2)\bigr)$ and $c_3=\det T$ are the elementary symmetric functions of the eigenvalues.</p>
+<p><em>Proof.</em> The trace and the determinant are invariant under conjugation, hence independent of the basis; multiplicativity and cyclicity are the matrix identities. The characteristic polynomial is $\lambda^3-c_1\lambda^2+c_2\lambda-c_3$, whose coefficients are the elementary symmetric functions of the roots, and Cayley–Hamilton is the identity of that polynomial at $\lambda=T$ (<em>The Matrix Algebra $M_3(\mathbb{C})$</em>).</p>
+<p><strong>Remark (the spectrum).</strong> Over $\mathbb{C}$ every operator has three eigenvalues counted with multiplicity, the roots of the characteristic polynomial. An operator is diagonalisable exactly when its minimal polynomial has simple roots; otherwise it has a Jordan block of size at least two.</p>
+<p><strong>Definition.</strong> The <strong>rank</strong> of $T$ is the dimension of its image; the <strong>nullity</strong> is the dimension of its kernel. The rank–nullity identity is
+$$
+\operatorname{rank}T+\operatorname{nullity}T=3.
+$$</p>
+<h2 id="the-general-linear-group-and-the-projective-group">The General Linear Group and the Projective Group</h2>
+<p><strong>The invertible operators form the open dense group $\mathrm{GL}_3(\mathbb{C})$ of real dimension $18$; the scalar operators act trivially on the projective plane, and the quotient $\mathrm{PGL}_3(\mathbb{C})$ acts faithfully there.</strong></p>
+<p><strong>Definition.</strong> The <strong>general linear group</strong> is $\mathrm{GL}_3(\mathbb{C})=\{T:\det T\neq0\}$, and the <strong>special linear group</strong> is $\mathrm{SL}_3(\mathbb{C})=\{T:\det T=1\}$.</p>
+<p><strong>Proposition (the dimensions).</strong> The group $\mathrm{GL}_3(\mathbb{C})$ is open and dense in $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{3})$ and has real dimension $18$; the subgroup $\mathrm{SL}_3(\mathbb{C})$ is a complex hypersurface of complex dimension $8$ and real dimension $16$.</p>
+<p><em>Proof.</em> The complement of $\mathrm{GL}_3$ is the zero set of the determinant, a polynomial equation, hence closed and of empty interior; the group is nonempty and open. The condition $\det T=1$ is one complex equation on the nine complex entries, hence a complex hypersurface of complex dimension $8$ and real dimension $16$, and it is a subgroup because the determinant is multiplicative.</p>
+<p><strong>Definition.</strong> The <strong>projective general linear group</strong> is $\mathrm{PGL}_3(\mathbb{C})=\mathrm{GL}_3(\mathbb{C})/\mathbb{C}^{\times}$, the quotient by the scalar matrices; the <strong>projective special linear group</strong> is $\mathrm{PSL}_3(\mathbb{C})=\mathrm{SL}_3(\mathbb{C})/\mu_3$, where $\mu_3$ is the group of cube roots of unity.</p>
+<p><strong>Proposition ($\mathrm{PGL}_3=\mathrm{PSL}_3$).</strong> Every class in $\mathrm{PGL}_3(\mathbb{C})$ has a representative of determinant $1$, so the natural map $\mathrm{PSL}_3(\mathbb{C})\to\mathrm{PGL}_3(\mathbb{C})$ is an isomorphism; both groups have real dimension $16$.</p>
+<p><em>Proof.</em> For $A$ with $d=\det A\neq0$, choose $\lambda$ with $\lambda^3d=1$ and replace $A$ by $\lambda A$; the determinant becomes $1$ and the class is unchanged. The kernel is the set of scalars of determinant $1$, that is $\mu_3$. The dimension is $18-2=16$.</p>
+<p><strong>Proposition (the action on the projective plane).</strong> The group $\mathrm{PGL}_3(\mathbb{C})$ acts on
+$$
+\mathbb{CP}^{2}=\bigl(\mathbb{C}^{3}\setminus\{0\}\bigr)/\mathbb{C}^{\times}
+$$
+by $[A]\cdot[Q]=[AQ]$, and the action is faithful and transitive on lines.</p>
+<p><em>Proof.</em> Scalars act trivially, and a matrix acting trivially on all lines is scalar, so the action of the quotient is faithful. It is transitive on lines because any two nonzero vectors are related by an invertible linear map.</p>
+<h2 id="the-real-linear-operators">The Real-Linear Operators</h2>
+<p><strong>The real-linear operators form $\operatorname{End}_{\mathbb{R}}(\mathbb{C}^{3})\cong\mathsf{M}_6(\mathbb{R})$, of real dimension $36$, and split into the complex-linear and antilinear parts of real dimensions $18$ and $18$.</strong></p>
+<p><strong>Theorem (the centraliser and the double centraliser).</strong> For a real-linear operator $T$, the following are equivalent: $T$ is complex-linear; $TJ=JT$; $T$ lies in $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{3})$. The double centraliser of $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{3})$ in $\operatorname{End}_{\mathbb{R}}(\mathbb{C}^{3})$ is $\mathbb{C}I$.</p>
+<p><em>Proof.</em> The equivalence is the commutation criterion of <em>The Complex Structure $J$ on $\mathbb{C}^{3}$</em>. An operator commuting with every complex-linear operator commutes with every $E_{jk}$ and is scalar by the centre computation above.</p>
+<p><strong>Proposition (the splitting).</strong> Every real-linear $T$ is uniquely $T=T_++T_-$ with $T_+=\tfrac12(T-JTJ)$ complex-linear and $T_-=\tfrac12(T+JTJ)$ antilinear; in matrix form $T(Q)=AQ+B\overline{Q}$ with $A,B\in\mathsf{M}_3(\mathbb{C})$.</p>
+<p><em>Proof.</em> This is the splitting of <em>The Realification of $\mathbb{C}^{3}$</em>, read on the operator algebra.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{3})\cong\mathsf{M}_3(\mathbb{C})$ has complex dimension $9$ and real dimension $18$; its centre is $\mathbb{C}I$ and it is simple.</li>
+<li>$\mathrm{GL}_3(\mathbb{C})$ has real dimension $18$, $\mathrm{SL}_3(\mathbb{C})$ has real dimension $16$, and $\mathrm{PGL}_3(\mathbb{C})\cong\mathrm{PSL}_3(\mathbb{C})$ has real dimension $16$.</li>
+<li>$\operatorname{End}_{\mathbb{R}}(\mathbb{C}^{3})\cong\mathsf{M}_6(\mathbb{R})$ has real dimension $36$ and splits as $\operatorname{End}_{\mathbb{C}}\oplus\operatorname{Hom}_{\bar{\mathbb{C}}}$ of dimensions $18+18$.</li>
+<li>The operators commuting with $J$ are the complex-linear ones; the double centraliser is $\mathbb{C}I$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{3})\cong\mathsf{M}_3(\mathbb{C})$</td>
+<td>the complex-linear operators</td>
+</tr>
+<tr>
+<td>$E_{jk}$</td>
+<td>the matrix units</td>
+</tr>
+<tr>
+<td>$\mathrm{GL}_3(\mathbb{C}),\mathrm{SL}_3(\mathbb{C}),\mathrm{PGL}_3(\mathbb{C})$</td>
+<td>the invertible, determinant-one and projective groups</td>
+</tr>
+<tr>
+<td>$\operatorname{End}_{\mathbb{R}}(\mathbb{C}^{3})\cong\mathsf{M}_6(\mathbb{R})$</td>
+<td>the real-linear operators</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>, for the space and the basis.</li>
+<li><a href="the-complex-structure-j-on-c3.html">The Complex Structure $J$ on $\mathbb{C}^{3}$</a>, for the commutation criterion.</li>
+<li><a href="the-antilinear-maps-on-c3.html">The Antilinear Maps on $\mathbb{C}^{3}$</a>, for the antilinear operators.</li>
+<li><a href="the-matrix-algebra-m3c.html">The Matrix Algebra $M_3(\mathbb{C})$</a>, for the matrix theory of size three.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

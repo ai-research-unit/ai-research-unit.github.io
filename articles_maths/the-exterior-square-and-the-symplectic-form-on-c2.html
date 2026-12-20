@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Exterior Square and the Symplectic Form on $\mathbb{C}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="This article treats the exterior square, the exterior algebra, the identification of with the alternating forms, and the symplectic form on. It records…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-exterior-square-and-the-symplectic-form-on-math0"><strong>The Exterior Square and the Symplectic Form on $\mathbb{C}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article treats the exterior square $\Lambda^{2}\mathbb C^{2}$, the exterior algebra $\Lambda^{\ast}\mathbb C^{2}$, the identification of $\Lambda^{2}\mathbb C^{2}$ with the alternating forms, and the symplectic form $\omega=dQ_{1}\wedge dQ_{2}$ on $\mathbb C^{2}$. It records the one-dimensionality of $\Lambda^{2}$, the determinant as the induced action on $\Lambda^{2}$, the symplectic group and the comparison with $\mathbb C^{3}$. The space is <em>The Complex Two-Dimensional Space</em>; the forms are <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{2}$</em>; the groups are <em>The Classical Groups of $\mathbb{C}^{2}$</em>. The general theory is <em>Exterior Algebra</em> and <em>Symplectic Geometry</em>.</p>
+<p><strong>$\Lambda^{2}\mathbb C^{2}$ is one-dimensional, spanned by $e_{1}\wedge e_{2}$; every linear operator acts on it by its determinant. The symplectic form $\omega(U,V)=U_{1}V_{2}-U_{2}V_{1}$ is the unique alternating $2$-form up to scalar, is preserved by $\mathrm{SL}_{2}(\mathbb C)$, and changes sign under multiplication by $i$.</strong></p>
+<h2 id="the-exterior-square-and-the-exterior-algebra">The Exterior Square and the Exterior Algebra</h2>
+<p><strong>The exterior square has dimension $1$ and the exterior algebra has dimensions $1,2,1$.</strong></p>
+<p><strong>Definition.</strong> The <strong>exterior square</strong> is $\Lambda^{2}\mathbb C^{2}=(\mathbb C^{2}\otimes\mathbb C^{2})/\langle v\otimes v\rangle$, spanned by $e_{1}\wedge e_{2}$; the <strong>exterior algebra</strong> is $\Lambda^{\ast}\mathbb C^{2}=\bigoplus_{k=0}^{2}\Lambda^{k}\mathbb C^{2}$, with dimensions $1,2,1$.</p>
+<p><strong>Proposition (basis and determinant).</strong> For $U=U_{1}e_{1}+U_{2}e_{2}$ and $V=V_{1}e_{1}+V_{2}e_{2}$,
+$$
+U\wedge V=(U_{1}V_{2}-U_{2}V_{1})\,e_{1}\wedge e_{2}.
+$$
+For $T\in\operatorname{End}_{\mathbb C}(\mathbb C^{2})$, the induced map $\Lambda^{2}T$ is multiplication by $\det T$; hence the determinant is the scalar by which $T$ acts on the top exterior power.</p>
+<p><em>Proof.</em> Expand by bilinearity and use $e_{1}\wedge e_{1}=e_{2}\wedge e_{2}=0$ and $e_{2}\wedge e_{1}=-e_{1}\wedge e_{2}$. The induced action satisfies $T(e_{1})\wedge T(e_{2})=(\det T)e_{1}\wedge e_{2}$.</p>
+<p><strong>Proposition (duality).</strong> The evaluation pairing $\Lambda^{2}\mathbb C^{2}\times\Lambda^{2}(\mathbb C^{2})^{\ast}\to\mathbb C$ is nondegenerate; the area form $\omega$ corresponds to $e_{1}\wedge e_{2}$ under the identification $\Lambda^{2}(\mathbb C^{2})^{\ast}\cong\mathbb C\,\omega$.</p>
+<p><em>Proof.</em> Both spaces are one-dimensional and $\omega(e_{1},e_{2})=1\neq0$, so the pairing is perfect.</p>
+<h2 id="the-symplectic-form">The Symplectic Form</h2>
+<p><strong>The form $\omega$ is nondegenerate and alternating; its stabiliser is the special linear group.</strong></p>
+<p><strong>Definition.</strong> The <strong>symplectic form</strong> on $\mathbb C^{2}$ is
+$$
+\omega(U,V)=U_{1}V_{2}-U_{2}V_{1}=U^{\mathsf T}J_{0}V,\qquad J_{0}=\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}.
+$$</p>
+<p><strong>Theorem (properties).</strong> $\omega$ is bilinear, alternating ($\omega(U,U)=0$), and nondegenerate. Under $J(Q)=iQ$ it satisfies
+$$
+\omega(JU,V)=i\,\omega(U,V),\qquad \omega(JU,JV)=-\omega(U,V).
+$$
+The group of complex-linear maps preserving $\omega$ is
+$$
+\operatorname{Sp}(\mathbb C^{2})=\{A\in\mathrm{GL}_{2}(\mathbb C):A^{\mathsf T}J_{0}A=J_{0}\}=\mathrm{SL}_{2}(\mathbb C).
+$$</p>
+<p><em>Proof.</em> Alternation and nondegeneracy follow from the matrix $J_{0}$. The scalar identity gives $\omega(iU,V)=i\omega(U,V)$ and $\omega(iU,iV)=i^{2}\omega(U,V)=-\omega(U,V)$. For the stabiliser, $A^{\mathsf T}J_{0}A=(\det A)J_{0}$, so the condition is $\det A=1$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\Lambda^{2}\mathbb C^{2}$ is one-dimensional, spanned by $e_{1}\wedge e_{2}$; $\Lambda^{\ast}\mathbb C^{2}$ has dimensions $1,2,1$, and $\Lambda^{2}T$ is multiplication by $\det T$.</li>
+<li>$\omega(U,V)=U_{1}V_{2}-U_{2}V_{1}$ is the unique alternating $2$-form up to scalar, nondegenerate, with $\omega(JU,V)=i\omega(U,V)$ and $\omega(JU,JV)=-\omega(U,V)$.</li>
+<li>The symplectic group preserving the complex form $\omega$ is $\operatorname{Sp}(\mathbb C^{2})=\mathrm{SL}_{2}(\mathbb C)$.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>, for the carrier.</li>
+<li><a href="the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c2.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{2}$</a>, for the alternating forms.</li>
+<li><a href="the-classical-groups-of-c2.html">The Classical Groups of $\mathbb{C}^{2}$</a>, for $\mathrm{SL}_{2}(\mathbb C)$.</li>
+<li><em>Exterior Algebra</em>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

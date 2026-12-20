@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Alternating Forms, the Determinant and the Oriented Area on $\mathbb{R}^{2}$ — Biquaternion Universe</title>
+  <meta name="description" content="The alternating forms on form the one-dimensional space; the determinant is its basic element, and the determinant of two vectors is the oriented area of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-alternating-forms-the-determinant-and-the-oriented-area-on-math0"><strong>The Alternating Forms, the Determinant and the Oriented Area on $\mathbb{R}^{2}$</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The alternating forms on $\mathbb{R}^{2}$ form the one-dimensional space $\Lambda^{2}(\mathbb{R}^{2})^{*}$; the determinant $(u,v)\mapsto\det(u,v)$ is its basic element, and the determinant of two vectors is the oriented area of the parallelogram they span. This article treats the alternating forms, the determinant, the oriented area and its dependence on the orientation. The space is <em>The n-Dimensional Real Vector Space</em> at $n=2$; the general theory is <em>The Determinant and Alternating Forms</em> and <em>Exterior Powers</em>; the geometry is <em>The Euclidean Plane</em>.</p>
+<h2 id="alternating-forms-and-the-exterior-square">Alternating Forms and the Exterior Square</h2>
+<p><strong>The dimension.</strong> For $\mathbb{R}^{2}$ with basis $(e_{1},e_{2})$ the alternating forms are the multiples $c\,e^{1}\wedge e^{2}$, so $\dim\Lambda^{2}(\mathbb{R}^{2})^{*}=\binom{2}{2}=1$; the alternating forms are exactly the multiples $c\,\det$ of the determinant.</p>
+<p><strong>The pairing.</strong> The wedge product of the duals is the multiplication of determinants:
+$$
+(u^{*}\wedge v^{*})(x,y)=\det(u,v)\bigl(u^{*}(x)v^{*}(y)-u^{*}(y)v^{*}(x)\bigr);
+$$
+the basis form is $e^{1}\wedge e^{2}=\det$, and a $2$-form is $f=f(e_{1},e_{2})\,e^{1}\wedge e^{2}$.</p>
+<p><strong>The exterior square.</strong> $\Lambda^{2}(\mathbb{R}^{2})$ is one-dimensional with basis $e_{1}\wedge e_{2}$; the determinant is the pairing $\Lambda^{2}\times\Lambda^{2}\to\mathbb{R}$ in which $(e_{1}\wedge e_{2})=(1)$ and $\det$ is the volume form. The choice of a volume form on $\mathbb{R}^{2}$ is the choice of a nonzero multiple of $e_{1}\wedge e_{2}$.</p>
+<p><strong>The dependence on the basis.</strong> For the basis $(e'_{1},e'_{2})=(e_{1},e_{2})P$ the matrix of the form is multiplied by $\det P$: the determinant scales by $\det P$; the determinant of an ordered pair of vectors is basis-independent, its value on the standard basis being $1$.</p>
+<h2 id="the-determinant-and-the-oriented-area">The Determinant and the Oriented Area</h2>
+<p><strong>The oriented area.</strong> For $u=(u_{1},u_{2})$ and $v=(v_{1},v_{2})$ the determinant
+$$
+\det(u,v)=u_{1}v_{2}-u_{2}v_{1}
+$$
+is the <strong>oriented area</strong> of the parallelogram spanned by $(u,v)$: its absolute value is the area, and the sign is positive when $(u,v)$ is a positively oriented basis. The triangle with vertices $0,u,v$ has signed area $\tfrac12\det(u,v)$.</p>
+<p><strong>The properties.</strong> $\det$ is bilinear and alternating ($\det(u,u)=0$, $\det(v,u)=-\det(u,v)$); under a linear map $A\in\operatorname{End}(\mathbb{R}^{2})$ the area scales by $\det A$:
+$$
+\det(Au,Av)=(\det A)\det(u,v).
+$$
+This identity is the meaning of the determinant at $n=2$: it is the factor by which $A$ multiplies oriented areas.</p>
+<p><strong>The orientation.</strong> The sign of $\det$ on a basis defines the two orientations of $\mathbb{R}^{2}$; a change of basis of negative determinant reverses the orientation. The area of the parallelogram spanned by a fixed pair of vectors does not depend on the basis; the orientation is what the sign of $\det$ selects.</p>
+<p><strong>The area of a polygon.</strong> For a polygon with successive vertices $p_{1},\dots,p_{m}$ the signed area is
+$$
+\tfrac12\sum_{i=1}^{m}\det(p_{i},p_{i+1}),\qquad p_{m+1}=p_{1},
+$$
+the sum of the oriented areas of the triangles with the origin (<em>Fourier Analysis on Euclidean Spaces</em>, <em>Differential Calculus on Normed Spaces</em>).</p>
+<p><strong>Summary.</strong> $\Lambda^{2}(\mathbb{R}^{2})^{*}$ is one-dimensional, spanned by $\det$; the determinant of two plane vectors is the oriented area of their parallelogram, alternating and bilinear; the determinant of a linear map is the factor by which it multiplies areas; the sign of $\det$ on a basis defines the orientation.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Euclidean Plane — Biquaternion Universe</title>
+  <meta name="description" content="The Euclidean plane is with the positive definite symmetric bilinear form of inertia, the inner product. This article treats the metric, the norm and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-euclidean-plane"><strong>The Euclidean Plane</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The Euclidean plane is $\mathbb{R}^{2}$ with the positive definite symmetric bilinear form of inertia $(2,0)$, the inner product $\langle u,v\rangle=u_1v_1+u_2v_2$. This article treats the metric, the norm and the distance, the isometry group and the classification of its elements, the geodesics and the geometry. The space itself is <em>The n-Dimensional Real Vector Space</em> at $n=2$; the forms are <em>Bilinear Forms</em>; the area form is <em>The Oriented Area Form and the Cross Product on $\mathbb{R}^{2}$</em>; the complex structures are <em>The Complex Structures on $\mathbb{R}^{2}$</em>; the invariant metric is the companion article <em>The Lorentzian Plane</em>; the general geometry is <em>Euclidean Geometry</em>.</p>
+<h2 id="the-metric">The Metric</h2>
+<p><strong>Definition.</strong> The <strong>Euclidean inner product</strong> is $\langle u,v\rangle=u_1v_1+u_2v_2$, a symmetric positive definite bilinear form of inertia $(2,0)$; the <strong>norm</strong> is $\lVert u\rVert=\sqrt{\langle u,u\rangle}$ and the <strong>distance</strong> is $d(u,v)=\lVert u-v\rVert$. The metric is flat (curvature $0$) and complete.</p>
+<p><strong>The coordinates.</strong> In the standard coordinates $(x,y)$ the metric is $g=dx^{2}+dy^{2}$. The <strong>polar coordinates</strong> $(r,\theta)$ have $x=r\cos\theta$, $y=r\sin\theta$, $r&gt;0$, and $g=dr^{2}+r^{2}d\theta^{2}$. The <strong>unit circle</strong> $S^{1}=\{r=1\}$ is the sphere of <em>The Topology of $\mathbb{R}^{n}$</em> at $n=2$.</p>
+<p><strong>The metric linear structure.</strong> The form is a structure on the space and is not a product: no multiplication of vectors is defined. The area form $\omega(u,v)=\det(u,v)$ is the alternating companion of the metric; with the Euclidean form and the orientation, $\omega(u,v)=\langle Ju,v\rangle$ with $J$ the rotation by $\pi/2$ (<em>The Oriented Area Form and the Cross Product on $\mathbb{R}^{2}$</em>, <em>The Complex Structures on $\mathbb{R}^{2}$</em>).</p>
+<h2 id="the-isometry-group">The Isometry Group</h2>
+<p><strong>Definition.</strong> An <strong>isometry</strong> of the Euclidean plane is a map $f:\mathbb{R}^{2}\to\mathbb{R}^{2}$ preserving distances; it is then $f(x)=Ax+b$ with $A\in\mathrm{O}(2)$ and $b\in\mathbb{R}^{2}$. The group is the semidirect product
+$$
+E(2)=\mathbb{R}^{2}\rtimes\mathrm{O}(2),\qquad \dim E(2)=3,
+$$
+with $\mathrm{O}(2)=\{A:A^{\mathsf T}A=I\}$ the orthogonal group of the form; the subgroup of orientation-preserving isometries is $E^{+}(2)=\mathbb{R}^{2}\rtimes\mathrm{SO}(2)$, of index $2$.</p>
+<p><strong>The point group.</strong> $\mathrm{O}(2)$ consists of the rotations $R_\theta$ ($\theta\in\mathbb{R}$, a circle $\mathrm{SO}(2)\cong S^{1}$) and the reflections $r_\theta$ in the lines through the origin, $r_\theta=\operatorname{diag}(1,-1)$ in a suitable rotated basis; $\det R_\theta=1$, $\det r_\theta=-1$. The general isometry is a rotation or a translation composed with such an $A$; the subgroup $\mathrm{O}(2)$ fixes the origin and is the <strong>point group</strong> (<em>The Classical Groups of $\mathbb{R}^{2}$</em>).</p>
+<p><strong>The isometries in the complex notation.</strong> With $\mathbb{R}^{2}=\mathbb{C}$, the orientation-preserving isometries are $z\mapsto \alpha z+\beta$ with $|\alpha|=1$ ($\alpha=e^{i\theta}$); the orientation-reversing ones are $z\mapsto \alpha\bar z+\beta$ with $|\alpha|=1$. The form of the isometry is the Euclidean distance, and the similarity group (allowing dilation) is $z\mapsto \alpha z+\beta$ with $\alpha\neq0$.</p>
+<h2 id="the-classification-of-the-isometries">The Classification of the Isometries</h2>
+<p><strong>Theorem.</strong> An orientation-preserving isometry of the Euclidean plane is a <strong>translation</strong>, a <strong>rotation</strong> about a point, or the identity; an orientation-reversing isometry is a <strong>reflection</strong> in a line or a <strong>glide reflection</strong>.</p>
+<p><em>Proof sketch.</em> Write $f(x)=Ax+b$ with $A\in\mathrm{SO}(2)=R_\theta$. If $\theta=0$, $f$ is the translation $x\mapsto x+b$. If $\theta\neq0$, $A-I$ is invertible and $f$ has the unique fixed point $c=(I-A)^{-1}b$; the translate $x\mapsto x-c$ puts $f$ in the form $y\mapsto Ay$, a rotation about $c$. For $A\in\mathrm{O}(2)\setminus\mathrm{SO}(2)$ the linear part is a reflection $r_\theta$; the fixed set of $f$ is a line if $f$ is a reflection (the component of $b$ along the axis vanishes) and is empty if not, in which case $f$ is the glide reflection $x\mapsto r_\theta x+b$ with a nonzero component along the axis and $f^{2}$ a translation.</p>
+<p><strong>The table of the isometries.</strong> The direct isometries: the identity; a translation (no fixed point, when $b\neq0$ and $\theta=0$); a rotation (one fixed point, angle $\theta\neq0$). The opposite isometries: a reflection (fixed line); a glide reflection (no fixed point, its square a translation).</p>
+<p><strong>The conjugacy.</strong> Two rotations with the same angle are conjugate by a translation; two reflections in lines meeting at an angle $\alpha$ compose to a rotation by $2\alpha$; a reflection and a rotation compose to a reflection.</p>
+<h2 id="the-geodesics-and-the-geometry">The Geodesics and the Geometry</h2>
+<p><strong>The geodesics.</strong> The geodesics of the flat metric are the straight lines $t\mapsto x+tv$; the geodesic distance is the Euclidean distance; the geodesic spheres are the circles. The metric is flat: the Gaussian curvature is $0$, and the parallel postulate holds (<em>Euclidean Geometry</em>).</p>
+<p><strong>The triangles.</strong> The sum of the angles of a triangle is $\pi$; the Pythagorean theorem holds, $\lVert u+v\rVert^{2}=\lVert u\rVert^{2}+\lVert v\rVert^{2}$ for orthogonal $u,v$; the area of the triangle is $\tfrac12|\det(u,v)|$ (<em>The Oriented Area Form and the Cross Product on $\mathbb{R}^{2}$</em>).</p>
+<p><strong>The symmetry.</strong> The group $E(2)$ is the full isometry group; the plane is homogeneous (the translations) and isotropic (the rotations about a point); the stabiliser of a point is $\mathrm{O}(2)$ and the stabiliser of a line is the group generated by the reflection in the line and the translations along it.</p>
+<p><strong>The complex structure.</strong> The rotation $J$ by $\pi/2$ is an isometry and an orthogonal complex structure; the rotations about a point are the one-parameter group $e^{tJ}$; the conformal group of the plane is the larger Möbius group (<em>Conformal Geometry</em>), of which the Euclidean similarities are the affine part.</p>
+<p><strong>Summary.</strong> The Euclidean plane is $\mathbb{R}^{2}$ with the positive definite form of inertia $(2,0)$; its isometry group is $E(2)=\mathbb{R}^{2}\rtimes\mathrm{O}(2)$, generated by translations and the point group $\mathrm{O}(2)$; its isometries are the translations, rotations, reflections and glide reflections; its geodesics are the lines; the curvature is $0$ and the complex structure of the area form is the rotation by $\pi/2$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -106,9 +106,9 @@ A\ast B=\operatorname{Fold}\bigl(\operatorname{circ}(A)\operatorname{Vec}(B)\big
 $$</p>
 <p>The definition is the one of the source, written there with the two complex parts,</p>
 <p>$$
-A\ast B=\operatorname{Fold}\bigl((\operatorname{circ}(A_{1,i})+j\operatorname{circ}(A_{j,k}))\operatorname{Vec}(B)\bigr),
+A\ast B=\operatorname{Fold}\bigl((\operatorname{circ}(A_{1,i})+i\vec u_{\mathrm r}\operatorname{circ}(A_{j,k}))\operatorname{Vec}(B)\bigr),
 $$</p>
-<p>and the two forms agree because $\operatorname{circ}(A)=\operatorname{circ}(A_{1,i})+j\operatorname{circ}(A_{j,k})$. The product is $\mathbb{B}_{\mathrm{red}}$-bilinear: it is linear in each slot over the commutative algebra.</p>
+<p>and the two forms agree because $\operatorname{circ}(A)=\operatorname{circ}(A_{1,i})+i\vec u_{\mathrm r}\operatorname{circ}(A_{j,k})$. The product is $\mathbb{B}_{\mathrm{red}}$-bilinear: it is linear in each slot over the commutative algebra.</p>
 <p><strong>Remark (the product is not commutative).</strong> The algebra of the entries is commutative, but the block circulant matrix is a matrix over that algebra, and matrix multiplication over a commutative ring need not commute. Let $n_1=n_2=n_4=2$, $n_3=2$, and let $A$ and $B$ have only the first frontal slice nonzero:</p>
 <p>$$
 A^{(1)}=\begin{pmatrix}1&amp;0\\0&amp;0\end{pmatrix},\quad A^{(2)}=0,
@@ -159,7 +159,7 @@ $$</p>
 <p>where $\mathbf 1$ is the $n_3\times1$ column of ones. The identity is the transform of the block circulant definition; the factor $1/n_3$ is the inverse transform, not a normalisation of the product.</p>
 <p><strong>Remark (the normalisation).</strong> The source uses the $*$-unitary Fourier matrix with entries $n_3^{-1/2}\omega^{(s-1)(t-1)}$ and carries the factors $\sqrt{n_3}$ in the transform. The product is the same; only the normalisation of the intermediate arrays differs. The convention here is the unnormalised transform, so that $\widehat{A\ast B}^{(k)}=\widehat A^{(k)}\widehat B^{(k)}$ without a scalar factor.</p>
 <h2 id="the-idempotent-reduction">The Idempotent Reduction</h2>
-<p>Write $A=A_{(1)}\Pi_++A_{(2)}\Pi_-$ and $B=B_{(1)}\Pi_++B_{(2)}\Pi_-$, with $\Pi_\pm=\frac12(1\pm j)$ and $\Pi_+\Pi_-=0$, $\Pi_\pm^2=\Pi_\pm$. Since the t-product is $\mathbb{B}_{\mathrm{red}}$-bilinear and the idempotents are orthogonal,</p>
+<p>Write $A=A_{(1)}\Pi_++A_{(2)}\Pi_-$ and $B=B_{(1)}\Pi_++B_{(2)}\Pi_-$, with $\Pi_\pm=\frac12(1\pm i\vec u_{\mathrm r})$ and $\Pi_+\Pi_-=0$, $\Pi_\pm^2=\Pi_\pm$. Since the t-product is $\mathbb{B}_{\mathrm{red}}$-bilinear and the idempotents are orthogonal,</p>
 <p>$$
 A\ast B=(A_{(1)}\ast B_{(1)})\Pi_++(A_{(2)}\ast B_{(2)})\Pi_-,
 $$</p>
