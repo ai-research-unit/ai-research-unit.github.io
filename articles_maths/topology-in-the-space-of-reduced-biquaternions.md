@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The reduced biquaternion algebra is a real four-dimensional vector space, and its **Euclidean topology** is the standard topology of $\mathbb{R}^{4}$ read on the coordinates. This article fixes the norm that produces it, states that the topology it defines is the **only** one compatible with the vector-space structure, records the metric, and records how the topology interacts with the algebra: the four general products are continuous, the three conjugations are isometries, the group of invertibles is open and the zero-divisor set is closed. Of the four algebraic norms only the general tessarine sesquilinear one, $\langle \breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\blacktriangle}\rvert^{2}+\lvert Q_{\blacktriangledown}\rvert^{2}$, is positive definite, so only $\langle\cdot\rangle_{\mathrm{ts}*}$ yields a topological norm; the other three are complex-valued or indefinite and give at best a degenerate quantity. The multiplication has zero divisors and is not a division algebra, and the zero-divisor set is exactly the closed set where the group of invertibles ends.
+The reduced biquaternion algebra is a real four-dimensional vector space, and its **Euclidean topology** is the standard topology of $\mathbb{R}^{4}$ read on the coordinates. This article fixes the norm that produces it, states that the topology it defines is the **only** one compatible with the vector-space structure, records the metric, and records how the topology interacts with the algebra: the four general products are continuous, the three conjugations are isometries, the group of invertibles is open and the zero-divisor set is closed. Of the four algebraic norms only the general tessarine sesquilinear one, $\langle \breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\mathrm{sc}}\rvert^{2}+\lvert Q_{\mathrm{vect}}\rvert^{2}$, is positive definite, so only $\langle\cdot\rangle_{\mathrm{ts}*}$ yields a topological norm; the other three are complex-valued or indefinite and give at best a degenerate quantity. The multiplication has zero divisors and is not a division algebra, and the zero-divisor set is exactly the closed set where the group of invertibles ends.
 
 ## The Euclidean Norm
 
@@ -11,12 +11,12 @@ The reduced biquaternion algebra is a real four-dimensional vector space, and it
 **Theorem (the norm).** The map
 $$
 \boxed{\;
-\lVert \breve Q\rVert=\sqrt{\langle \breve Q\rangle_{\mathrm{ts}*}}=\sqrt{Q_{\blacktriangle}\bar Q_{\blacktriangle}+Q_{\blacktriangledown}\bar Q_{\blacktriangledown}}=\sqrt{q_{\blacktriangle}^{2}+{q'_{\blacktriangle}}^{2}+q_{\blacktriangledown}^{2}+{q'_{\blacktriangledown}}^{2}}
+\lVert \breve Q\rVert=\sqrt{\langle \breve Q\rangle_{\mathrm{ts}*}}=\sqrt{Q_{\mathrm{sc}}\bar Q_{\mathrm{sc}}+Q_{\mathrm{vect}}\bar Q_{\mathrm{vect}}}=\sqrt{q_{\mathrm{sc}}^{2}+{q'_{\mathrm{sc}}}^{2}+q_{\mathrm{vect}}^{2}+{q'_{\mathrm{vect}}}^{2}}
 \;}
 $$
 is a norm on $\mathbb{B}_{\mathrm{red}}$: it is non-negative and vanishes only at $\breve Q=0$, it is homogeneous, $\lVert\lambda \breve Q\rVert=\lvert\lambda\rvert\lVert \breve Q\rVert$ for real $\lambda$, and it satisfies the triangle inequality.
 
-*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}*}=Q_{\blacktriangle}\bar Q_{\blacktriangle}+Q_{\blacktriangledown}\bar Q_{\blacktriangledown}$ is a sum of four squares of real numbers, non-negative and vanishing only when all four vanish, which is $\breve Q=0$; homogeneity is the homogeneity of a square root of a sum of squares under real scaling; and the square root of a positive definite quadratic form is the Euclidean norm of the coordinate quadruple, for which the triangle inequality is the Cauchy–Schwarz inequality.
+*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}*}=Q_{\mathrm{sc}}\bar Q_{\mathrm{sc}}+Q_{\mathrm{vect}}\bar Q_{\mathrm{vect}}$ is a sum of four squares of real numbers, non-negative and vanishing only when all four vanish, which is $\breve Q=0$; homogeneity is the homogeneity of a square root of a sum of squares under real scaling; and the square root of a positive definite quadratic form is the Euclidean norm of the coordinate quadruple, for which the triangle inequality is the Cauchy–Schwarz inequality.
 
 **Corollary (only $\langle\cdot\rangle_{\mathrm{ts}*}$ gives a topological norm).** Of the four algebraic norms, only $\langle\cdot\rangle_{\mathrm{ts}*}$ is positive definite, so only $\langle\cdot\rangle_{\mathrm{ts}*}$ yields a topological norm; the complex-valued $\langle\cdot\rangle$ and $\langle\cdot\rangle_{\mathrm{ts}}$ and the indefinite $\langle\cdot\rangle_{*}$ do not. Their moduli $\lvert B\rvert,\lvert N\rvert,\lvert H\rvert$ are real and non-negative but vanish on non-zero elements, so no square root of them is a norm; the metric question is taken up in *Topology and Metric for Each of the Operations*.
 
@@ -28,7 +28,7 @@ is a norm on $\mathbb{B}_{\mathrm{red}}$: it is non-negative and vanishes only a
 
 **Theorem (equivalence).** Any two norms on $\mathbb{B}_{\mathrm{red}}$ are equivalent: there are constants such that each is bounded by a constant multiple of the other, so they define the same open sets, the same convergent sequences and the same continuous functions.
 
-*Proof.* On a finite-dimensional real vector space every norm is equivalent to the Euclidean one, by the compactness of the unit sphere; the space here is $\mathbb{R}^{4}$ through the coordinates $(q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown})$.
+*Proof.* On a finite-dimensional real vector space every norm is equivalent to the Euclidean one, by the compactness of the unit sphere; the space here is $\mathbb{R}^{4}$ through the coordinates $(q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}})$.
 
 **Corollary (the topology is the standard one).** The topology of $\mathbb{B}_{\mathrm{red}}$ is the standard topology of $\mathbb{R}^{4}$, independent of the norm chosen; it is metrisable, and the metric of $\langle\cdot\rangle_{\mathrm{ts}*}$,
 $$
@@ -38,7 +38,7 @@ d(\breve Q_{1},\breve Q_{2})=\lVert \breve Q_{1}-\breve Q_{2}\rVert=\sqrt{\langl
 $$
 is one of the compatible metrics. The space is complete and locally compact.
 
-*Proof.* The coordinate map $\breve Q\mapsto(q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown})$ is an isomorphism of real vector spaces onto $\mathbb{R}^{4}$, and it is a homeomorphism for the two Euclidean norms; the completeness and the local compactness are those of $\mathbb{R}^{4}$.
+*Proof.* The coordinate map $\breve Q\mapsto(q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}})$ is an isomorphism of real vector spaces onto $\mathbb{R}^{4}$, and it is a homeomorphism for the two Euclidean norms; the completeness and the local compactness are those of $\mathbb{R}^{4}$.
 
 ## The Topology
 
@@ -68,7 +68,7 @@ $$
 $$
 so each is an isometry of $\mathbb{B}_{\mathrm{red}}$ onto itself, and the three form a Klein four-group of isometries.
 
-*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}*}=Q_{\blacktriangle}\bar Q_{\blacktriangle}+Q_{\blacktriangledown}\bar Q_{\blacktriangledown}$; the bar replaces $Q_{\blacktriangle}$ and $Q_{\blacktriangledown}$ by their conjugates, leaving the two moduli; the tessarine sign negates $Q_{\blacktriangledown}$, leaving the two moduli; the star is their composite, so it too preserves them. The metric is $\lVert \breve Q-\breve Q_{2}\rVert$, and each involution is linear or antilinear and preserves the norm, hence the metric; the Klein group is *The Two Involutions and the Group of Involutions*.
+*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}*}=Q_{\mathrm{sc}}\bar Q_{\mathrm{sc}}+Q_{\mathrm{vect}}\bar Q_{\mathrm{vect}}$; the bar replaces $Q_{\mathrm{sc}}$ and $Q_{\mathrm{vect}}$ by their conjugates, leaving the two moduli; the tessarine sign negates $Q_{\mathrm{vect}}$, leaving the two moduli; the star is their composite, so it too preserves them. The metric is $\lVert \breve Q-\breve Q_{2}\rVert$, and each involution is linear or antilinear and preserves the norm, hence the metric; the Klein group is *The Two Involutions and the Group of Involutions*.
 
 **Corollary (the group of invertibles is open and the zero divisors closed).** The group of invertibles ${\mathbb{B}_{\mathrm{red}}}^{\times}$ is open, and its complement, the zero-divisor set, is closed; the zero-divisor set has empty interior, so the group of invertibles is dense.
 
@@ -88,7 +88,7 @@ so each is an isometry of $\mathbb{B}_{\mathrm{red}}$ onto itself, and the three
 
 ## Summary
 
-The reduced biquaternion algebra carries the Euclidean topology of $\mathbb{R}^{4}$ through the norm $\lVert \breve Q\rVert=\sqrt{\langle \breve Q\rangle_{\mathrm{ts}*}}=\sqrt{q_{\blacktriangle}^{2}+{q'_{\blacktriangle}}^{2}+q_{\blacktriangledown}^{2}+{q'_{\blacktriangledown}}^{2}}$, and only the form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is positive definite, so only $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ gives a topological norm. All norms are equivalent, so the topology is unique, metrisable, complete and locally compact; the space is contractible and its one-point compactification is $S^{4}$. The four products are continuous, the three conjugations are isometries forming a Klein four-group, and the group of invertibles is open and dense while the zero-divisor set is closed with empty interior. Each of the four products is continuous and induces the same Euclidean topology; the differences between the products lie in the metric-like quantities, not in the topology. The multiplication **has zero divisors** and is **not a division algebra**, and the zero-divisor set is exactly the boundary of the group of invertibles.
+The reduced biquaternion algebra carries the Euclidean topology of $\mathbb{R}^{4}$ through the norm $\lVert \breve Q\rVert=\sqrt{\langle \breve Q\rangle_{\mathrm{ts}*}}=\sqrt{q_{\mathrm{sc}}^{2}+{q'_{\mathrm{sc}}}^{2}+q_{\mathrm{vect}}^{2}+{q'_{\mathrm{vect}}}^{2}}$, and only the form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is positive definite, so only $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ gives a topological norm. All norms are equivalent, so the topology is unique, metrisable, complete and locally compact; the space is contractible and its one-point compactification is $S^{4}$. The four products are continuous, the three conjugations are isometries forming a Klein four-group, and the group of invertibles is open and dense while the zero-divisor set is closed with empty interior. Each of the four products is continuous and induces the same Euclidean topology; the differences between the products lie in the metric-like quantities, not in the topology. The multiplication **has zero divisors** and is **not a division algebra**, and the zero-divisor set is exactly the boundary of the group of invertibles.
 
 ## Summary of Notation
 

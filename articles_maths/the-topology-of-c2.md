@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article treats the topology of the duo-complex numbers as a real four-dimensional space: the Euclidean topology, the norm as a proper map, the unit ball and the unit sphere, the complement of the origin, and the homotopy type of the general linear group. It is the first of the three topological articles of the category; the compactifications are *The Compactifications of $\mathbb{C}^2$* and the unit sphere read as a bundle is *The Unit Sphere and the Hopf Fibration*.
+This article treats the topology of the complex two-dimensional space as a real four-dimensional space: the Euclidean topology, the norm as a proper map, the unit ball and the unit sphere, the complement of the origin, and the homotopy type of the general linear group. It is the first of the three topological articles of the category; the compactifications are *The Compactifications of $\mathbb{C}^2$* and the unit sphere read as a bundle is *The Unit Sphere and the Hopf Fibration*.
 
 The article treats the space and its subsets only. The complex structure, the three canonical forms and the holomorphic structure are not topological data, and the point of the article is to say exactly what the topology does and does not see. The general theory of the fundamental group and of covering spaces is *The Fundamental Group and Covering Spaces*; the homology is *Simplicial and Singular Homology*; the homotopy groups and the fibrations are *Homotopy Groups and Fibrations*; and the topology of the real space $\mathbb{R}^4$ is *Real Topology*. None of these is restated here.
 
@@ -12,21 +12,21 @@ The article treats the space and its subsets only. The complex structure, the th
 
 **The norm and the distance make $\mathbb{C}^2$ a metric space isometric to $\mathbb{R}^4$, and the topology is the product topology of the four real coordinates.**
 
-**Definition.** The **norm** of $Q=(Q_{\blacktriangle},Q_{\blacktriangledown})$ is
+**Definition.** The **norm** of $Q=(Q_1,Q_2)$ is
 $$
-\lVert Q\rVert=\sqrt{\lvert Q_{\blacktriangle}\rvert^2+\lvert Q_{\blacktriangledown}\rvert^2},
+\lVert Q\rVert=\sqrt{\lvert Q_1\rvert^2+\lvert Q_2\rvert^2},
 $$
-the **distance** is $d(Q_1,Q_2)=\lVert Q_1-Q_2\rVert$, and the **topology** is the metric topology of $d$.
+the **distance** is $d(Q,Q')=\lVert Q-Q'\rVert$, and the **topology** is the metric topology of $d$.
 
 **Proposition (the linear isometry).** The map
 $$
-\digamma_{\mathrm{map}}:\mathbb{C}^2\longrightarrow\mathbb{R}^4,\qquad (Q_{\blacktriangle},Q_{\blacktriangledown})\longmapsto(q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown}),
+\digamma_{\mathrm{map}}:\mathbb{C}^2\longrightarrow\mathbb{R}^4,\qquad (Q_1,Q_2)\longmapsto(q_1,q'_1,q_2,q'_2),
 $$
-with $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$ and $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$, is a linear isometry onto $\mathbb{R}^4$ with the Euclidean norm. Hence the topology of $\mathbb{C}^2$ is the Euclidean topology of $\mathbb{R}^4$, equivalently the product of the two Euclidean topologies of the coordinate planes.
+with $Q_1=q_1+iq'_1$ and $Q_2=q_2+iq'_2$, is a linear isometry onto $\mathbb{R}^4$ with the Euclidean norm. Hence the topology of $\mathbb{C}^2$ is the Euclidean topology of $\mathbb{R}^4$, equivalently the product of the two Euclidean topologies of the coordinate planes.
 
 *Proof.* The map is bijective and real-linear, and
 $$
-\lVert Q\rVert^2=\lvert Q_{\blacktriangle}\rvert^2+\lvert Q_{\blacktriangledown}\rvert^2=q_{\blacktriangle}^2+{q'_{\blacktriangle}}^2+q_{\blacktriangledown}^2+{q'_{\blacktriangledown}}^2=\lVert\digamma_{\mathrm{map}}(Q)\rVert^2.
+\lVert Q\rVert^2=\lvert Q_1\rvert^2+\lvert Q_2\rvert^2=q_1^2+{q'_1}^2+q_2^2+{q'_2}^2=\lVert\digamma_{\mathrm{map}}(Q)\rVert^2.
 $$
 A linear isometry is a homeomorphism, and the Euclidean topology of $\mathbb{R}^4$ is the product topology of the four coordinates.
 
@@ -113,11 +113,11 @@ $$
 
 **Proposition (the open ball is the space).** The map
 $$
-B^4\longrightarrow\mathbb{C}^2,\qquad Q_1\longmapsto\frac{Q_1}{1-\lVert Q_1\rVert},
+B^4\longrightarrow\mathbb{C}^2,\qquad Q\longmapsto\frac{Q}{1-\lVert Q\rVert},
 $$
-is a homeomorphism with inverse $Q_2\mapsto Q_2/(1+\lVert Q_2\rVert)$.
+is a homeomorphism with inverse $Q'\mapsto Q'/(1+\lVert Q'\rVert)$.
 
-*Proof.* For $\lVert Q_1\rVert<1$ the denominator is positive; for $Q_2\in\mathbb{C}^2$, the point $Q_2/(1+\lVert Q_2\rVert)$ has norm $\lVert Q_2\rVert/(1+\lVert Q_2\rVert)<1$. The two formulas are inverse by direct computation, and both are continuous.
+*Proof.* For $\lVert Q\rVert<1$ the denominator is positive; for $Q'\in\mathbb{C}^2$, the point $Q'/(1+\lVert Q'\rVert)$ has norm $\lVert Q'\rVert/(1+\lVert Q'\rVert)<1$. The two formulas are inverse by direct computation, and both are continuous.
 
 **Proposition (the closed ball).** The closed ball $\overline{B}^4$ is compact, contractible and a topological manifold with boundary $S^3$.
 
@@ -286,7 +286,7 @@ The space $\mathbb{C}^2$ is homeomorphic to $\mathbb{R}^4$ and to the quaternion
 
 ## Summary
 
-The set of duo-complex numbers is isometric to $\mathbb{R}^4$ with the Euclidean norm, and its topology is the Euclidean topology of $\mathbb{R}^4$. It is contractible, path-connected and simply connected, with $\pi_n=0$ for all $n\ge1$ and the homology of a point; it is complete, $\sigma$-compact and second countable, and it is not compact. The norm is a proper map, so closed balls are compact and Heine–Borel holds. The open unit ball is homeomorphic to the whole space, the closed unit ball is a compact contractible manifold with boundary $S^3$, and the sphere $S^3$ is compact, connected, simply connected, of homology $\mathbb{Z}$ in degrees $0$ and $3$, and not contractible; there is no retraction of the ball onto its boundary.
+The set of complex two-dimensional space is isometric to $\mathbb{R}^4$ with the Euclidean norm, and its topology is the Euclidean topology of $\mathbb{R}^4$. It is contractible, path-connected and simply connected, with $\pi_n=0$ for all $n\ge1$ and the homology of a point; it is complete, $\sigma$-compact and second countable, and it is not compact. The norm is a proper map, so closed balls are compact and Heine–Borel holds. The open unit ball is homeomorphic to the whole space, the closed unit ball is a compact contractible manifold with boundary $S^3$, and the sphere $S^3$ is compact, connected, simply connected, of homology $\mathbb{Z}$ in degrees $0$ and $3$, and not contractible; there is no retraction of the ball onto its boundary.
 
 The complement of the origin is homeomorphic to $S^3\times(0,\infty)$ and deformation retracts onto $S^3$, so it is simply connected with $\pi_3=\mathbb{Z}$ and $H_3=\mathbb{Z}$; it is not homeomorphic to the whole space. The general linear group $\mathrm{GL}_2(\mathbb{C})$ is an open dense complex Lie group of real dimension $8$; the polar decomposition retracts it onto the compact unitary group $\mathrm{U}(2)\cong\mathrm{SU}(2)\times\mathrm{U}(1)\cong S^3\times S^1$, so it has the homotopy type of $S^1\times S^3$, with $\pi_1=\mathbb{Z}$, $\pi_2=0$ and $\pi_3=\mathbb{Z}$, and it is not simply connected. The special linear group $\mathrm{SL}_2(\mathbb{C})$ retracts onto $\mathrm{SU}(2)\cong S^3$ and is simply connected. The topology sees the underlying real manifold and not the complex structure.
 
@@ -294,8 +294,8 @@ The complement of the origin is homeomorphic to $S^3\times(0,\infty)$ and deform
 
 | Symbol | Meaning |
 |---|---|
-| $\lVert Q\rVert=\sqrt{\lvert Q_{\blacktriangle}\rvert^2+\lvert Q_{\blacktriangledown}\rvert^2}$ | the Euclidean norm |
-| $d(Q_1,Q_2)=\lVert Q_1-Q_2\rVert$ | the distance |
+| $\lVert Q\rVert=\sqrt{\lvert Q_1\rvert^2+\lvert Q_2\rvert^2}$ | the Euclidean norm |
+| $d(Q,Q')=\lVert Q-Q'\rVert$ | the distance |
 | $B^4$ | the open unit ball, homeomorphic to $\mathbb{C}^2$ |
 | $\overline{B}^4$ | the closed unit ball, compact with boundary $S^3$ |
 | $S^3$ | the unit sphere, $\lVert Q\rVert=1$ |

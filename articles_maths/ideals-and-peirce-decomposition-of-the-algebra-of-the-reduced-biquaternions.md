@@ -27,7 +27,7 @@ with the two middle ideals minimal and incomparable. The structure is **semisimp
 
 **Boundaries.** The multiplication and its axioms are *Introduction to the Algebra of the Reduced Biquaternions*; the idempotents and the roots of one are *Square Roots of One and the Idempotents of the Algebra of the Reduced Biquaternions*; the zero divisors and the two lines are *Zero Divisors of the Algebra of the Reduced Biquaternions*; and the group of invertibles is *The Group of Invertibles of the Algebra of the Reduced Biquaternions*. The criterion that makes the ideal theory available — left alternativity, here associativity — is *The Specificities of the Algebra of the Reduced Biquaternions*, above this article. The multiplication operators and the enveloping algebra are *The Multiplication Operators of the Algebra of the Reduced Biquaternions*; the matrix model is *The Algebra in the $2\times2$ Matrix Element Representation of the Reduced Biquaternions*.
 
-**Conventions.** The algebra is $\mathbb{B}_{\mathrm{red}}$ with product $\breve Q_{1}\breve Q_{2}$, basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, and general element $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$, $Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{C}$. The idempotents are $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$, the idempotent coordinates are $Q_\pm=Q_{\blacktriangle}\pm Q_{\blacktriangledown}$, and $\breve Q=Q_+\Pi_++Q_-\Pi_-$. The left-regular model in the basis $1,\vec u_{\mathrm r}$ is written $\digamma_{\mathrm{map}}$, and the Peirce-coordinate model is written $\digamma_{\mathrm{map}}^{\Pi}$. The **standard pair** is $\Pi_+,\Pi_-$, with $\Pi_-=1-\Pi_+$. The involutions are the bar $\bar{\cdot}$, the tessarine sign ${}_{\mathrm{ts}}$, the star ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$ and the flat ${}^{\flat}=-{}^{*}$. The base field is $\mathbb{C}$ unless a statement names $\mathbb{R}$; the notation is that of *Algebra and Element Conventions*.
+**Conventions.** The algebra is $\mathbb{B}_{\mathrm{red}}$ with product $\breve Q_{1}\breve Q_{2}$, basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, and general element $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$, $Q_{\mathrm{sc}},Q_{\mathrm{vect}}\in\mathbb{C}$. The idempotents are $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$, the idempotent coordinates are $Q_\pm=Q_{\mathrm{sc}}\pm Q_{\mathrm{vect}}$, and $\breve Q=Q_+\Pi_++Q_-\Pi_-$. The left-regular model in the basis $1,\vec u_{\mathrm r}$ is written $\digamma_{\mathrm{map}}$, and the Peirce-coordinate model is written $\digamma_{\mathrm{map}}^{\Pi}$. The **standard pair** is $\Pi_+,\Pi_-$, with $\Pi_-=1-\Pi_+$. The involutions are the bar $\bar{\cdot}$, the tessarine sign ${}_{\mathrm{ts}}$, the star ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$ and the flat ${}^{\flat}=-{}^{*}$. The base field is $\mathbb{C}$ unless a statement names $\mathbb{R}$; the notation is that of *Algebra and Element Conventions*.
 
 ## Ideals in an Algebra
 
@@ -258,7 +258,7 @@ In the Peirce-coordinate model the element is the diagonal matrix
 
 $$
 \digamma_{\mathrm{map}}^{\Pi}(\breve Q)=\operatorname{diag}(Q_{+},Q_{-})
-=\begin{pmatrix}Q_{\blacktriangle}+Q_{\blacktriangledown}&0\\0&Q_{\blacktriangle}-Q_{\blacktriangledown}\end{pmatrix}
+=\begin{pmatrix}Q_{\mathrm{sc}}+Q_{\mathrm{vect}}&0\\0&Q_{\mathrm{sc}}-Q_{\mathrm{vect}}\end{pmatrix}
 $$
 
 (*The Algebra in the $2\times2$ Matrix Element Representation of the Reduced Biquaternions*). The Peirce components are the two eigenspaces:
@@ -277,7 +277,7 @@ with $P_{+}+P_{-}=\mathrm I_{2}$ and $P_{+}P_{-}=0$. The off-diagonal Peirce com
 
 **Two matrix models.** The diagonal matrix $\digamma_{\mathrm{map}}^{\Pi}(\breve Q)=\operatorname{diag}(Q_+,Q_-)$ is the **Peirce-coordinate model**: its two entries are the Peirce coordinates, and in this model the two Peirce components are the two matrix units $E_{11}$ and $E_{22}$. The **left-regular model** in the basis $(1,\vec u_{\mathrm r})$ is the full matrix
 $$
-\boxed{\; \digamma_{\mathrm{map}}(\breve Q)=\begin{pmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\Q_{\blacktriangledown}&Q_{\blacktriangle}\end{pmatrix} \;}.
+\boxed{\; \digamma_{\mathrm{map}}(\breve Q)=\begin{pmatrix}Q_{\mathrm{sc}}&Q_{\mathrm{vect}}\\Q_{\mathrm{vect}}&Q_{\mathrm{sc}}\end{pmatrix} \;}.
 $$
 The two are related by the change of basis
 $$
@@ -287,7 +287,7 @@ The columns of $\mathsf{C}$ are the coordinate vectors of $\Pi_+$ and $\Pi_-$ in
 $$
 \digamma_{\mathrm{map}}(\Pi_+)=\frac12\begin{pmatrix}1&1\\1&1\end{pmatrix},\qquad \digamma_{\mathrm{map}}(\Pi_-)=\frac12\begin{pmatrix}1&-1\\-1&1\end{pmatrix}.
 $$
-In the scalar case $Q_{\blacktriangledown}=0$, $\digamma_{\mathrm{map}}(\breve Q)=Q_{\blacktriangle}\mathrm I_2$, every nonzero complex vector is an eigenvector, and every complex basis is an eigenbasis. The eigenbasis is developed in *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*, §*The Eigenbasis*; the two models are developed in *Eigenbasis of a Reduced Biquaternion in Matrix Elements Representations*.
+In the scalar case $Q_{\mathrm{vect}}=0$, $\digamma_{\mathrm{map}}(\breve Q)=Q_{\mathrm{sc}}\mathrm I_2$, every nonzero complex vector is an eigenvector, and every complex basis is an eigenbasis. The eigenbasis is developed in *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*, §*The Eigenbasis*; the two models are developed in *Eigenbasis of a Reduced Biquaternion in Matrix Elements Representations*.
 
 ## The Decomposition into Minimal Ideals
 
@@ -372,14 +372,14 @@ The real algebra has real dimension four, with the real basis $1,i,\vec u_{\math
 | Grading | $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\cdot1\oplus\mathbb{C}\cdot i\vec u_{\mathrm r}$ |
 | Jacobson radical | $0$ |
 
-The general plain algebra $(\mathbb{B}_{\mathrm{red}},\cdot)$ is commutative, so its left, right and two-sided ideals coincide, and it is the direct product $\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$ of two fields, so its ideal lattice is $0\subsetneq\mathbb{C}\Pi_+,\mathbb{C}\Pi_-\subsetneq\mathbb{B}_{\mathrm{red}}$ with the two middle ideals minimal, generated by the idempotents and meeting in $0$. The algebra is Artinian and semisimple, with radical $0$, and it is **not simple** — the point at which it differs from the biquaternion general plain algebra $M_{2}(\mathbb{C})$. Its idempotents are $0,1,\Pi_+,\Pi_-$, and $\{\Pi_+,\Pi_-\}$ is a complete orthogonal family of central idempotents. The Peirce decomposition along a nontrivial idempotent has vanishing off-diagonal spaces $\mathbb{B}_{+-}=\mathbb{B}_{-+}=0$ because the idempotents are central, so it reduces to the central splitting $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$; there is no off-diagonal matrix unit. The Peirce coordinates are the idempotent coordinates $(Q_{+},Q_{-})=(Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown})$, in which the multiplication is componentwise, and the same splitting is the $\mathbb{Z}_{2}$-grading with even part the scalar line $\mathbb{C}\cdot 1$ and odd part the axis line $\mathbb{C}\cdot i\vec u_{\mathrm r}$. The two idempotent lines are the minimal left, right and two-sided ideals and the two simple modules, so the algebra has length two and is its own basic algebra. Over the reals the lattice and the Peirce decomposition are the realification of the complex ones, unchanged.
+The general plain algebra $(\mathbb{B}_{\mathrm{red}},\cdot)$ is commutative, so its left, right and two-sided ideals coincide, and it is the direct product $\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$ of two fields, so its ideal lattice is $0\subsetneq\mathbb{C}\Pi_+,\mathbb{C}\Pi_-\subsetneq\mathbb{B}_{\mathrm{red}}$ with the two middle ideals minimal, generated by the idempotents and meeting in $0$. The algebra is Artinian and semisimple, with radical $0$, and it is **not simple** — the point at which it differs from the biquaternion general plain algebra $M_{2}(\mathbb{C})$. Its idempotents are $0,1,\Pi_+,\Pi_-$, and $\{\Pi_+,\Pi_-\}$ is a complete orthogonal family of central idempotents. The Peirce decomposition along a nontrivial idempotent has vanishing off-diagonal spaces $\mathbb{B}_{+-}=\mathbb{B}_{-+}=0$ because the idempotents are central, so it reduces to the central splitting $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$; there is no off-diagonal matrix unit. The Peirce coordinates are the idempotent coordinates $(Q_{+},Q_{-})=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}},Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$, in which the multiplication is componentwise, and the same splitting is the $\mathbb{Z}_{2}$-grading with even part the scalar line $\mathbb{C}\cdot 1$ and odd part the axis line $\mathbb{C}\cdot i\vec u_{\mathrm r}$. The two idempotent lines are the minimal left, right and two-sided ideals and the two simple modules, so the algebra has length two and is its own basic algebra. Over the reals the lattice and the Peirce decomposition are the realification of the complex ones, unchanged.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{B}_{\mathrm{red}}$ | Reduced biquaternion algebra, $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ |
-| $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | General element, with idempotent coordinates $Q_{\pm}=Q_{\blacktriangle}\pm Q_{\blacktriangledown}$ |
+| $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | General element, with idempotent coordinates $Q_{\pm}=Q_{\mathrm{sc}}\pm Q_{\mathrm{vect}}$ |
 | $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | The two nontrivial central idempotents |
 | $\Pi'=1-\Pi$ | The complement of an idempotent |
 | $\mathbb{B}_{\sigma\tau}=\Pi_\sigma\mathbb{B}_{\mathrm{red}}\Pi_\tau$ | The Peirce spaces of the sign pair, with $\sigma,\tau\in\{+,-\}$ |

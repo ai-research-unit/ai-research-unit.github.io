@@ -2,10 +2,10 @@
 
 ## Introduction
 
-The reduced biquaternion algebra carries, besides its product and its four forms, a cone of positivity that the four real coordinates alone define. An element $\breve Q=q_{\blacktriangle}+iq'_{\blacktriangle}+i\vec u_{\mathrm r}(q_{\blacktriangledown}+iq'_{\blacktriangledown})$ is declared **non-negative** when all four of its coordinates are non-negative, and the set of the non-negative elements is the **coordinatewise cone**
+The reduced biquaternion algebra carries, besides its product and its four forms, a cone of positivity that the four real coordinates alone define. An element $\breve Q=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}+i\vec u_{\mathrm r}(q_{\mathrm{vect}}+iq'_{\mathrm{vect}})$ is declared **non-negative** when all four of its coordinates are non-negative, and the set of the non-negative elements is the **coordinatewise cone**
 
 $$
-\mathcal{C}_{+}=\bigl\{\breve Q=q_{\blacktriangle}+iq'_{\blacktriangle}+i\vec u_{\mathrm r}(q_{\blacktriangledown}+iq'_{\blacktriangledown}):\ q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown}\ge0\bigr\}=\mathbb{R}_{+}^{4},
+\mathcal{C}_{+}=\bigl\{\breve Q=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}+i\vec u_{\mathrm r}(q_{\mathrm{vect}}+iq'_{\mathrm{vect}}):\ q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}}\ge0\bigr\}=\mathbb{R}_{+}^{4},
 $$
 
 the positive orthant of the real four-space read in the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$. The order it defines, $\breve Q_{1}\succeq \breve Q_{2}\iff \breve Q_{1}-\breve Q_{2}\in\mathcal{C}_{+}$, is the **coordinatewise order**, and it is the order the engineering literature uses when it calls a reduced biquaternion matrix *non-negative*: over an algebra of matrices, the requirement is that each of the four coefficient matrices be a real non-negative matrix, which is the entrywise reading of this cone. The cone is fixed once the real basis is fixed, and it is an order structure of the space, not of the product: it is **not** the cone of an involutive algebra, **not** the null cone of the zero divisors, and **not** the forward cone of the split-complex algebra, and the four are kept apart throughout.
@@ -81,7 +81,7 @@ $$
 $$
 is **strictly positive**, all four of its coordinates being $1$, and it is a **zero divisor** of reduced norm $0$; so the interior of $\mathcal{C}_{+}$ meets the null cone.
 
-*Proof.* The product is $1+i+i\vec u_{\mathrm r}-\vec u_{\mathrm r}$ by the multiplication table, with coordinates $(1,1,1,1)$, all strictly positive; and in the idempotent coordinates $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}=(1+i)+(1+i)=2(1+i)$ and $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}=0$, so the element is $Q_{+}\Pi_+$, of vanishing reduced norm $\langle\cdot\rangle_{\mathrm{ts}}=Q_{+}Q_{-}=0$, hence a zero divisor. The element lies in the interior of the cone and on the null cone at once.
+*Proof.* The product is $1+i+i\vec u_{\mathrm r}-\vec u_{\mathrm r}$ by the multiplication table, with coordinates $(1,1,1,1)$, all strictly positive; and in the idempotent coordinates $Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}=(1+i)+(1+i)=2(1+i)$ and $Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}=0$, so the element is $Q_{+}\Pi_+$, of vanishing reduced norm $\langle\cdot\rangle_{\mathrm{ts}}=Q_{+}Q_{-}=0$, hence a zero divisor. The element lies in the interior of the cone and on the null cone at once.
 
 **Remark (the order does not see the zero divisors).** In an ordered algebra the positive cone is meant to be compatible with the product, so that the positive elements have positive products and no interior point is a zero divisor. Here the strictly positive element $(1+i)(1+i\vec u_{\mathrm r})$ is a zero divisor, so **no** multiplicative compatibility can hold, and the coordinatewise order cannot be the order of an ordered algebra. The failure is not a defect of a particular cone: the zero divisors of $\mathbb{B}_{\mathrm{red}}$ are a union of two real planes through the origin, and the orthant of any real basis meets one of them in a set of full dimension.
 
@@ -95,9 +95,9 @@ $$
 $$
 the cone is **self-dual** for $g$ when $\mathcal{C}_{+}^{\ast}=\mathcal{C}_{+}$.
 
-**Theorem (the self-duality for the Euclidean inner product).** The Hermitian form $\langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}*}=Q_{1\blacktriangle}\bar Q_{2\blacktriangle}+Q_{1\blacktriangledown}\bar Q_{2\blacktriangledown}$ of the tessarine sesquilinear product is positive definite, and its real part is the Euclidean product of the coordinate quadruples,
+**Theorem (the self-duality for the Euclidean inner product).** The Hermitian form $\langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}*}=Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}}$ of the tessarine sesquilinear product is positive definite, and its real part is the Euclidean product of the coordinate quadruples,
 $$
-\operatorname{Re}\langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}*}=q_{1\blacktriangle}q_{2\blacktriangle}+q'_{1\blacktriangle}q'_{2\blacktriangle}+q_{1\blacktriangledown}q_{2\blacktriangledown}+q'_{1\blacktriangledown}q'_{2\blacktriangledown}.
+\operatorname{Re}\langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}*}=q_{1\mathrm{sc}}q_{2\mathrm{sc}}+q'_{1\mathrm{sc}}q'_{2\mathrm{sc}}+q_{1\mathrm{vect}}q_{2\mathrm{vect}}+q'_{1\mathrm{vect}}q'_{2\mathrm{vect}}.
 $$
 For the Euclidean inner product $\operatorname{Re}K$ the dual cone is the cone itself,
 $$
@@ -105,7 +105,7 @@ $$
 $$
 so the cone is self-dual, equivalently autopolar.
 
-*Proof.* The quadratic form $\langle \breve Q,\breve Q\rangle_{\mathrm{ts}*}=|Q_{\blacktriangle}|^{2}+|Q_{\blacktriangledown}|^{2}$ is the sum of the four squares of the real coordinates, so $\operatorname{Re}K$ is a positive definite symmetric bilinear form, and it has the identity Gram matrix in the real basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$; its pairing is the Euclidean product of the coordinate quadruples. If $\breve Q_{2}$ is non-negative then $\operatorname{Re}\langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}*}\ge0$ for every non-negative $\breve Q_{1}$, so $\mathcal{C}_{+}\subseteq\mathcal{C}_{+}^{\ast}$. Conversely if some coordinate $w_{k}$ of $\breve Q_{2}$ is negative, testing on the corresponding basis vector $e_{k}\succeq0$ gives $\operatorname{Re}\langle e_{k},\breve Q_{2}\rangle_{\mathrm{ts}*}=w_{k}<0$, so $\breve Q_{2}\notin\mathcal{C}_{+}^{\ast}$; hence $\mathcal{C}_{+}^{\ast}\subseteq\mathcal{C}_{+}$. The autopolarity is the finite-dimensional case of *Positive Definite Forms on an Ordered Space*. The form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ and its real part are distinguished throughout: $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is the Hermitian two-variable form of *The Four Products, Their Forms and Their Algebraic Norms*, of which only the quadratic form $\langle \breve Q\rangle_{\mathrm{ts}*}=|Q_{\blacktriangle}|^{2}+|Q_{\blacktriangledown}|^{2}$ is real-valued on a single element, and $\operatorname{Re}K$ is the inner product that defines the orthogonality of the space.
+*Proof.* The quadratic form $\langle \breve Q,\breve Q\rangle_{\mathrm{ts}*}=|Q_{\mathrm{sc}}|^{2}+|Q_{\mathrm{vect}}|^{2}$ is the sum of the four squares of the real coordinates, so $\operatorname{Re}K$ is a positive definite symmetric bilinear form, and it has the identity Gram matrix in the real basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$; its pairing is the Euclidean product of the coordinate quadruples. If $\breve Q_{2}$ is non-negative then $\operatorname{Re}\langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}*}\ge0$ for every non-negative $\breve Q_{1}$, so $\mathcal{C}_{+}\subseteq\mathcal{C}_{+}^{\ast}$. Conversely if some coordinate $w_{k}$ of $\breve Q_{2}$ is negative, testing on the corresponding basis vector $e_{k}\succeq0$ gives $\operatorname{Re}\langle e_{k},\breve Q_{2}\rangle_{\mathrm{ts}*}=w_{k}<0$, so $\breve Q_{2}\notin\mathcal{C}_{+}^{\ast}$; hence $\mathcal{C}_{+}^{\ast}\subseteq\mathcal{C}_{+}$. The autopolarity is the finite-dimensional case of *Positive Definite Forms on an Ordered Space*. The form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ and its real part are distinguished throughout: $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is the Hermitian two-variable form of *The Four Products, Their Forms and Their Algebraic Norms*, of which only the quadratic form $\langle \breve Q\rangle_{\mathrm{ts}*}=|Q_{\mathrm{sc}}|^{2}+|Q_{\mathrm{vect}}|^{2}$ is real-valued on a single element, and $\operatorname{Re}K$ is the inner product that defines the orthogonality of the space.
 
 **Remark (the other three forms).** The self-duality is a statement about the real part of $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ alone. The form $\langle\cdot,\cdot\rangle_{*}$ is indefinite of inertia $(2,2)$, so its positive set is not a cone; the forms $\langle\cdot,\cdot\rangle$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ are complex-valued, so they define no sign, and their real parts are indefinite quadrics of inertia $(2,2)$ (*The Four Products, Their Forms and Their Algebraic Norms*). The coordinatewise order is therefore attached to the Euclidean inner product and to no other of the four.
 
@@ -117,14 +117,14 @@ u=1+i+i\vec u_{\mathrm r}-\vec u_{\mathrm r}
 $$
 is an order unit, the order interval it defines is the cube
 $$
-[-u,u]=\bigl\{\breve Q:\ \max\bigl(|q_{\blacktriangle}|,|q'_{\blacktriangle}|,|q_{\blacktriangledown}|,|q'_{\blacktriangledown}|\bigr)\le1\bigr\},
+[-u,u]=\bigl\{\breve Q:\ \max\bigl(|q_{\mathrm{sc}}|,|q'_{\mathrm{sc}}|,|q_{\mathrm{vect}}|,|q'_{\mathrm{vect}}|\bigr)\le1\bigr\},
 $$
 and the order-unit norm is the maximum norm of the coordinates,
 $$
-\boxed{\; \lVert \breve Q\rVert_{u}=\inf\{\lambda>0: -\lambda u\preceq \breve Q\preceq\lambda u\}=\max\bigl(|q_{\blacktriangle}|,|q'_{\blacktriangle}|,|q_{\blacktriangledown}|,|q'_{\blacktriangledown}|\bigr) \;}.
+\boxed{\; \lVert \breve Q\rVert_{u}=\inf\{\lambda>0: -\lambda u\preceq \breve Q\preceq\lambda u\}=\max\bigl(|q_{\mathrm{sc}}|,|q'_{\mathrm{sc}}|,|q_{\mathrm{vect}}|,|q'_{\mathrm{vect}}|\bigr) \;}.
 $$
 
-*Proof.* The element $u$ has all four coordinates equal to $1$, and $-\lambda u\preceq \breve Q\preceq\lambda u$ is the four coordinate inequalities $|q_{\blacktriangle}|,|q'_{\blacktriangle}|,|q_{\blacktriangledown}|,|q'_{\blacktriangledown}|\le\lambda$; the least such $\lambda$ is the maximum of the four moduli, which is finite for every $\breve Q$, so $u$ is an order unit and the norm is the displayed maximum. The order interval is the cube of side two. The vocabulary and the norm are those of *Ordered Vector Spaces and the Order Unit*.
+*Proof.* The element $u$ has all four coordinates equal to $1$, and $-\lambda u\preceq \breve Q\preceq\lambda u$ is the four coordinate inequalities $|q_{\mathrm{sc}}|,|q'_{\mathrm{sc}}|,|q_{\mathrm{vect}}|,|q'_{\mathrm{vect}}|\le\lambda$; the least such $\lambda$ is the maximum of the four moduli, which is finite for every $\breve Q$, so $u$ is an order unit and the norm is the displayed maximum. The order interval is the cube of side two. The vocabulary and the norm are those of *Ordered Vector Spaces and the Order Unit*.
 
 **Remark (the cube against the Euclidean ball).** The order-unit norm $\lVert\cdot\rVert_{u}$ and the Euclidean norm $\lVert \breve Q\rVert=\sqrt{\langle \breve Q\rangle_{\mathrm{ts}*}}$ of *The Euclidean Topology of the Reduced Biquaternion Algebra* are two norms on the same space, equivalent as all norms of a finite-dimensional space are; the unit ball of the first is the cube and the unit ball of the second is the round ball, and both are compatible with the order topology of the cone, which is the Euclidean topology.
 
@@ -142,13 +142,13 @@ The statement is that of *The Left and Right Multiplication Operators on an Orde
 $$
 \breve Q\in\mathcal{O}=\{h_{0}+h_{2}i\vec u_{\mathrm r}:\ h_{0},h_{2}\ge0\},
 $$
-that is if and only if $q_{\blacktriangle}\ge0$, $q'_{\blacktriangle}=0$, $q_{\blacktriangledown}\ge0$ and $q'_{\blacktriangledown}=0$; and the same condition characterises the right multiplications, the two coinciding because the algebra is commutative. Equivalently, the matrix of $L_{\breve Q}$ in the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ is entrywise non-negative exactly for those $\breve Q$.
+that is if and only if $q_{\mathrm{sc}}\ge0$, $q'_{\mathrm{sc}}=0$, $q_{\mathrm{vect}}\ge0$ and $q'_{\mathrm{vect}}=0$; and the same condition characterises the right multiplications, the two coinciding because the algebra is commutative. Equivalently, the matrix of $L_{\breve Q}$ in the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ is entrywise non-negative exactly for those $\breve Q$.
 
 *Proof.* The cone is generated by the four basis vectors, so $L_{\breve Q}(\mathcal{C}_{+})\subseteq\mathcal{C}_{+}$ holds if and only if the four images of the basis vectors are non-negative. In the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ the operator has the columns
 $$
-L_{\breve Q}(1)=\breve Q=(q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown}),\qquad L_{\breve Q}(i)=(-q'_{\blacktriangle},q_{\blacktriangle},-q'_{\blacktriangledown} ,q_{\blacktriangledown}),\qquad L_{\breve Q}(i\vec u_{\mathrm r})=(q_{\blacktriangledown},q'_{\blacktriangledown} ,q_{\blacktriangle},q'_{\blacktriangle}),\qquad L_{\breve Q}(-\vec u_{\mathrm r})=(-q'_{\blacktriangledown} ,q_{\blacktriangledown},-q'_{\blacktriangle},q_{\blacktriangle}),
+L_{\breve Q}(1)=\breve Q=(q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}}),\qquad L_{\breve Q}(i)=(-q'_{\mathrm{sc}},q_{\mathrm{sc}},-q'_{\mathrm{vect}} ,q_{\mathrm{vect}}),\qquad L_{\breve Q}(i\vec u_{\mathrm r})=(q_{\mathrm{vect}},q'_{\mathrm{vect}} ,q_{\mathrm{sc}},q'_{\mathrm{sc}}),\qquad L_{\breve Q}(-\vec u_{\mathrm r})=(-q'_{\mathrm{vect}} ,q_{\mathrm{vect}},-q'_{\mathrm{sc}},q_{\mathrm{sc}}),
 $$
-computed from the multiplication table. The four columns are non-negative if and only if $q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown} \ge0$ from the first, $-q'_{\blacktriangle}\ge0$ and $-q'_{\blacktriangledown}\ge0$ from the second, and these together with the first row give $q_{\blacktriangle}\ge0$, $q_{\blacktriangledown}\ge0$, $q'_{\blacktriangle}=0$, $q'_{\blacktriangledown}=0$; the third and the fourth columns are then automatic. The form $\breve Q=h_{0}+h_{2}i\vec u_{\mathrm r}$ with $h_{0}=q_{\blacktriangle}$ and $h_{2}=q_{\blacktriangledown}$ is the same statement. The word *positive* for the operator and for the element is thus attached to two different cones, and the theorem separates them.
+computed from the multiplication table. The four columns are non-negative if and only if $q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}} \ge0$ from the first, $-q'_{\mathrm{sc}}\ge0$ and $-q'_{\mathrm{vect}}\ge0$ from the second, and these together with the first row give $q_{\mathrm{sc}}\ge0$, $q_{\mathrm{vect}}\ge0$, $q'_{\mathrm{sc}}=0$, $q'_{\mathrm{vect}}=0$; the third and the fourth columns are then automatic. The form $\breve Q=h_{0}+h_{2}i\vec u_{\mathrm r}$ with $h_{0}=q_{\mathrm{sc}}$ and $h_{2}=q_{\mathrm{vect}}$ is the same statement. The word *positive* for the operator and for the element is thus attached to two different cones, and the theorem separates them.
 
 **Corollary (the positivity-preserving elements form a proper subcone).** The set $\mathcal{O}$ is a closed convex cone of real dimension two, pointed and simplicial with extreme rays $\mathbb{R}_{+}1$ and $\mathbb{R}_{+}i\vec u_{\mathrm r}$, and it is a **proper** subcone of $\mathcal{C}_{+}$:
 $$
@@ -165,19 +165,19 @@ $$
 
 **In the idempotent coordinates the cone is the image of the orthant under the isomorphism, a simplicial cone with four facets, and on the split-complex plane its trace is not the forward cone of the split-complex algebra.**
 
-**Theorem (the cone in the idempotent coordinates).** Writing $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}=u_1+iu_2$ and $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}=v_1+iv_2$, one has
+**Theorem (the cone in the idempotent coordinates).** Writing $Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}=u_1+iu_2$ and $Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}=v_1+iv_2$, one has
 $$
 \breve Q\in\mathcal{C}_{+}\iff u_1+v_1\ge0,\quad u_2+v_2\ge0,\quad u_1-v_1\ge0,\quad u_2-v_2\ge0,
 $$
 so $\digamma_{\mathrm{map}}(\mathcal{C}_{+})$ is a simplicial cone of $\mathbb{C}\oplus\mathbb{C}$ with the four facets above, and the cone is **not** a coordinatewise orthant in the idempotent coordinates.
 
-*Proof.* The isomorphism reads $Q_{\blacktriangle}=\tfrac12(Q_{+}+Q_{-})$ and $Q_{\blacktriangledown}=\tfrac12(Q_{+}-Q_{-})$, so $q_{\blacktriangle}=\tfrac12(u_1+v_1)$, $q'_{\blacktriangle}=\tfrac12(u_2+v_2)$, $q_{\blacktriangledown}=\tfrac12(u_1-v_1)$ and $q'_{\blacktriangledown}=\tfrac12(u_2-v_2)$; the four non-negativity conditions are the four displayed inequalities. They are four independent real linear inequalities, so the image is a simplicial cone with four facets, and it is not the coordinatewise orthant of $\mathbb{C}^{2}$, which would impose the four separate inequalities $u_1,u_2,v_1,v_2\ge0$.
+*Proof.* The isomorphism reads $Q_{\mathrm{sc}}=\tfrac12(Q_{+}+Q_{-})$ and $Q_{\mathrm{vect}}=\tfrac12(Q_{+}-Q_{-})$, so $q_{\mathrm{sc}}=\tfrac12(u_1+v_1)$, $q'_{\mathrm{sc}}=\tfrac12(u_2+v_2)$, $q_{\mathrm{vect}}=\tfrac12(u_1-v_1)$ and $q'_{\mathrm{vect}}=\tfrac12(u_2-v_2)$; the four non-negativity conditions are the four displayed inequalities. They are four independent real linear inequalities, so the image is a simplicial cone with four facets, and it is not the coordinatewise orthant of $\mathbb{C}^{2}$, which would impose the four separate inequalities $u_1,u_2,v_1,v_2\ge0$.
 
-**Remark (the split-complex plane).** On the plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, on which $q'_{\blacktriangle}=q'_{\blacktriangledown}=0$, the cone is $\{q_{\blacktriangle}\ge0,\ q_{\blacktriangledown}\ge0\}$, and in the idempotent coordinates $u=q_{\blacktriangle}+q_{\blacktriangledown}$, $v=q_{\blacktriangle}-q_{\blacktriangledown}$ it is
+**Remark (the split-complex plane).** On the plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, on which $q'_{\mathrm{sc}}=q'_{\mathrm{vect}}=0$, the cone is $\{q_{\mathrm{sc}}\ge0,\ q_{\mathrm{vect}}\ge0\}$, and in the idempotent coordinates $u=q_{\mathrm{sc}}+q_{\mathrm{vect}}$, $v=q_{\mathrm{sc}}-q_{\mathrm{vect}}$ it is
 $$
-\{q_{\blacktriangle}\ge0,\ q_{\blacktriangledown}\ge0\}=\{u\ge|v|\}.
+\{q_{\mathrm{sc}}\ge0,\ q_{\mathrm{vect}}\ge0\}=\{u\ge|v|\}.
 $$
-The **forward cone** of the split-complex algebra, the image of its squaring map on which a square root exists, is the cone on the two idempotents, $\{q_{\blacktriangle}\ge|q_{\blacktriangledown}|\}=\{u\ge0,\ v\ge0\}$ (*The Classes of Element of the Split-Complex Algebra*). The two cones are different: the coordinatewise cone is the cone on the coordinate axes $1$ and $i\vec u_{\mathrm r}$, the forward cone is the cone on the idempotents $\Pi_+$ and $\Pi_-$, and the coordinatewise cone strictly contains the forward cone. The null cone of the plane is the pair of idempotent rays, and the coordinatewise cone meets it along the first ray alone, in agreement with the general computation of §*The Null Cone Inside the Cone*. The hyperbolic reading of the plane is *Reduced Biquaternions and Hyperbolic Geometry*.
+The **forward cone** of the split-complex algebra, the image of its squaring map on which a square root exists, is the cone on the two idempotents, $\{q_{\mathrm{sc}}\ge|q_{\mathrm{vect}}|\}=\{u\ge0,\ v\ge0\}$ (*The Classes of Element of the Split-Complex Algebra*). The two cones are different: the coordinatewise cone is the cone on the coordinate axes $1$ and $i\vec u_{\mathrm r}$, the forward cone is the cone on the idempotents $\Pi_+$ and $\Pi_-$, and the coordinatewise cone strictly contains the forward cone. The null cone of the plane is the pair of idempotent rays, and the coordinatewise cone meets it along the first ray alone, in agreement with the general computation of §*The Null Cone Inside the Cone*. The hyperbolic reading of the plane is *Reduced Biquaternions and Hyperbolic Geometry*.
 
 **Remark (the two orders of the split-complex companion).** The distinction is not special to the reduced biquaternion algebra: on the split-complex algebra the cone of squares and the coordinatewise cone are likewise different, and the Hermitian form selects a third cone, the Hermitian cone, which for the split-complex algebra is the ray of the non-negative reals. The three notions of positivity — the cone of the form, the cone of the squares and the coordinatewise cone — coincide in the field $\mathbb{C}$ and separate in the split algebras.
 
@@ -202,7 +202,7 @@ The following identities were checked by recomputation on random elements and ma
 - An element $q\Pi_+$ is non-negative exactly when $\operatorname{Re}q\ge0$ and $\operatorname{Im}q\ge0$; the element $q\Pi_-$ is non-negative only for $q=0$; the element $(1+i)(1+i\vec u_{\mathrm r})=2(1+i)\Pi_+$ is strictly positive and of norm $0$.
 - The Euclidean pairing $\langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}*}=\sum_{k}t_{k}w_{k}$ is non-negative on pairs of non-negative elements, and negative on a pair with a negative coordinate, which is the self-duality.
 - The condition $h\mathcal{C}_{+}\subseteq\mathcal{C}_{+}$ holds exactly for the elements of $\mathcal{O}$.
-- On the split-complex plane the coordinatewise cone is $\{q_{\blacktriangle}\ge0,q_{\blacktriangledown}\ge0\}=\{u\ge|v|\}$ in the idempotent coordinates, distinct from the forward cone $\{u\ge0,v\ge0\}$.
+- On the split-complex plane the coordinatewise cone is $\{q_{\mathrm{sc}}\ge0,q_{\mathrm{vect}}\ge0\}=\{u\ge|v|\}$ in the idempotent coordinates, distinct from the forward cone $\{u\ge0,v\ge0\}$.
 
 ## Summary
 
@@ -214,16 +214,16 @@ The cone meets the null cone, and it meets it in the interior: the first idempot
 
 | Symbol | Meaning |
 |---|---|
-| $\mathcal{C}_{+}=\mathbb{R}_{+}^{4}$ | The coordinatewise cone, the set of the non-negative elements $q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown}\ge0$ |
+| $\mathcal{C}_{+}=\mathbb{R}_{+}^{4}$ | The coordinatewise cone, the set of the non-negative elements $q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}}\ge0$ |
 | $\breve Q_{1}\succeq \breve Q_{2}$ | The coordinatewise order, $\breve Q_{1}-\breve Q_{2}\in\mathcal{C}_{+}$ |
 | $\mathcal{N}=\{\breve Q\neq0:\langle \breve Q\rangle_{\mathrm{ts}}=0\}$ | The null cone, the zero divisors of the product |
-| $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})$ | The reduced norm, vanishing on the two idempotent lines |
+| $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$ | The reduced norm, vanishing on the two idempotent lines |
 | $\mathbb{C}^{\times}\Pi_+,\mathbb{C}^{\times}\Pi_-$ | The two idempotent lines, the components of the null cone |
 | $\mathcal{O}=\{h_{0}+h_{2}i\vec u_{\mathrm r}:h_{0},h_{2}\ge0\}$ | The split-complex orthant, the multiplicative core of the cone |
-| $\langle \breve Q\rangle_{\mathrm{ts}*}=q_{\blacktriangle}^{2}+(q'_{\blacktriangle})^{2}+q_{\blacktriangledown}^{2}+(q'_{\blacktriangledown})^{2}$ | The positive definite form, the Euclidean norm and the self-duality |
+| $\langle \breve Q\rangle_{\mathrm{ts}*}=q_{\mathrm{sc}}^{2}+(q'_{\mathrm{sc}})^{2}+q_{\mathrm{vect}}^{2}+(q'_{\mathrm{vect}})^{2}$ | The positive definite form, the Euclidean norm and the self-duality |
 | $u=1+i+i\vec u_{\mathrm r}-\vec u_{\mathrm r}$ | The order unit, whose order interval is the cube |
-| $\lVert \breve Q\rVert_{u}=\max(\lvert q_{\blacktriangle}\rvert,\lvert q'_{\blacktriangle}\rvert,\lvert q_{\blacktriangledown}\rvert,\lvert q'_{\blacktriangledown}\rvert)$ | The order-unit norm, the maximum norm of the coordinates |
-| $\digamma_{\mathrm{map}}(\breve Q)=(Q_{+},Q_{-})=(Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown})$ | The isomorphism with $\mathbb{C}\oplus\mathbb{C}$, in which $\mathcal{C}_{+}$ is simplicial |
+| $\lVert \breve Q\rVert_{u}=\max(\lvert q_{\mathrm{sc}}\rvert,\lvert q'_{\mathrm{sc}}\rvert,\lvert q_{\mathrm{vect}}\rvert,\lvert q'_{\mathrm{vect}}\rvert)$ | The order-unit norm, the maximum norm of the coordinates |
+| $\digamma_{\mathrm{map}}(\breve Q)=(Q_{+},Q_{-})=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}},Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$ | The isomorphism with $\mathbb{C}\oplus\mathbb{C}$, in which $\mathcal{C}_{+}$ is simplicial |
 | $q\Pi_+,\ q\in\mathbb{C}$ | The parametrisation of the intersection $\mathcal{C}_{+}\cap\mathcal{N}$ |
 | $(1+i)(1+i\vec u_{\mathrm r})=2(1+i)\Pi_+$ | The strictly positive zero divisor of the interior |
 

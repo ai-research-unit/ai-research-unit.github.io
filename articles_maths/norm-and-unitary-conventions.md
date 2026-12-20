@@ -58,14 +58,14 @@ $$
 
 defined modulo $2\pi$; the branch is stated where the argument is used, and the principal argument in $(-\pi,\pi]$ is written $\operatorname{Arg}Q_t$. The same letter applies to a complex coefficient of a biquaternion, $\arg Q_\mu$, with $\lvert Q_\mu\rvert$ the modulus above.
 
-**The reduced biquaternions $\mathbb{B}_{\mathrm{red}}$**, $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ with $Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{C}$ and declared axis $\vec u_{\mathrm r}^{2}=-1$; the marks are the bar and the tessarine sign ${}_{\mathrm{ts}}$, and ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$.
+**The reduced biquaternions $\mathbb{B}_{\mathrm{red}}$**, $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ with $Q_{\mathrm{sc}},Q_{\mathrm{vect}}\in\mathbb{C}$ and declared axis $\vec u_{\mathrm r}^{2}=-1$; the marks are the bar and the tessarine sign ${}_{\mathrm{ts}}$, and ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$.
 
 | bracket | form | algebraic norm | value | role |
 |---|---|---|---|---|
-| $\langle\breve Q_1,\breve Q_2\rangle=Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown}$ | plain | $\langle\breve Q\rangle=Q_{\blacktriangle}^2+Q_{\blacktriangledown}^2$ | complex | — |
-| $\langle\breve Q_1,\breve Q_2\rangle_{\mathrm{ts}}=Q_{1\blacktriangle}Q_{2\blacktriangle}-Q_{1\blacktriangledown}Q_{2\blacktriangledown}$ | tessarine | $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2$ | complex | multiplicative; invertibility; zero divisors |
-| $\langle\breve Q_1,\breve Q_2\rangle_{*}=Q_{1\blacktriangle}\bar Q_{2\blacktriangle}-Q_{1\blacktriangledown}\bar Q_{2\blacktriangledown}$ | Hermitian | $\langle\breve Q\rangle_{*}=\lvert Q_{\blacktriangle}\rvert^2-\lvert Q_{\blacktriangledown}\rvert^2$ | real, $(2,2)$ | indefinite |
-| $\langle\breve Q_1,\breve Q_2\rangle_{\mathrm{ts}*}=Q_{1\blacktriangle}\bar Q_{2\blacktriangle}+Q_{1\blacktriangledown}\bar Q_{2\blacktriangledown}$ | tessarine-Hermitian | $\langle\breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\blacktriangle}\rvert^2+\lvert Q_{\blacktriangledown}\rvert^2$ | real, $(4,0)$ | definite; topology |
+| $\langle\breve Q_1,\breve Q_2\rangle=Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}Q_{2\mathrm{vect}}$ | plain | $\langle\breve Q\rangle=Q_{\mathrm{sc}}^2+Q_{\mathrm{vect}}^2$ | complex | — |
+| $\langle\breve Q_1,\breve Q_2\rangle_{\mathrm{ts}}=Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}Q_{2\mathrm{vect}}$ | tessarine | $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2$ | complex | multiplicative; invertibility; zero divisors |
+| $\langle\breve Q_1,\breve Q_2\rangle_{*}=Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}}$ | Hermitian | $\langle\breve Q\rangle_{*}=\lvert Q_{\mathrm{sc}}\rvert^2-\lvert Q_{\mathrm{vect}}\rvert^2$ | real, $(2,2)$ | indefinite |
+| $\langle\breve Q_1,\breve Q_2\rangle_{\mathrm{ts}*}=Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}}$ | tessarine-Hermitian | $\langle\breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\mathrm{sc}}\rvert^2+\lvert Q_{\mathrm{vect}}\rvert^2$ | real, $(4,0)$ | definite; topology |
 
 The tessarine bracket carries the algebra and the tessarine-Hermitian bracket carries the topology. The norm $\langle\breve Q\rangle_{\mathrm{ts}}$ is the **reduced norm** of the layer: multiplicative, vanishing exactly on the zero divisors and at $0$, so $\breve Q$ is invertible if and only if that norm is non-zero, with $\breve Q^{-1}=\breve Q_{\mathrm{ts}}/\langle\breve Q\rangle_{\mathrm{ts}}$. The fourth bracket is definite, so it is not a Krein form. The plain and the tessarine norms are complex-valued.
 
@@ -116,7 +116,7 @@ A unit element carries its own glyph, the **$u$** in the two cases, beside the r
 | $\mathbb{C}$ | $U$ | $\lvert Q\rvert=(Q\bar Q)^{1/2}$, the modulus | $\lvert Q\rvert=1$ | $\mathrm{U}(1)=S^{1}$ |
 | $\mathbb{C}_{\mathrm{spl}}$, split-complex | $U$ | $Q\bar Q=q^{2}-q'{}^{2}$, the split norm | $Q\bar Q=1$ | the unit hyperbola, two branches |
 | $\mathbb{C}_{\mathrm{dln}}$, dual | $U$ | $\langle Q\rangle=q^{2}$ | $q=\pm1$, $q'$ free | the two lines $\pm1+\mathrm{M}$; the identity component is the shear group |
-| $\mathbb{B}_{\mathrm{red}}$, reduced biquaternion | $U$ | $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$ | $\langle\breve Q\rangle_{\mathrm{ts}}=1$ | the reduced-norm quadric |
+| $\mathbb{B}_{\mathrm{red}}$, reduced biquaternion | $U$ | $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$ | $\langle\breve Q\rangle_{\mathrm{ts}}=1$ | the reduced-norm quadric |
 | $\mathbb{H}$, quaternion | $\tilde u$ | $\langle\tilde q\rangle_{\natural}=\tilde q\tilde q^{\natural}$ | $\langle\tilde q\rangle_{\natural}=1$ | $Sp(1)=S^{3}=\mathrm{SU}(2)$ |
 | $\mathbb{H}_{\mathrm{spl}}$, split-quaternion | $\tilde u$ | $\langle\tilde q\rangle_{\natural}$ | $\langle\tilde q\rangle_{\natural}=1$ | $\mathrm{SL}_{2}(\mathbb{R})$, non-compact |
 | $\mathbb{B}$, biquaternion | $\tilde U$ | $\langle\tilde Q\rangle_{\natural}$ and no other | $\langle\tilde Q\rangle_{\natural}=e_t$ | $\mathbb{B}^{\times}_{1}\cong\mathrm{SL}(2,\mathbb{C})$ |

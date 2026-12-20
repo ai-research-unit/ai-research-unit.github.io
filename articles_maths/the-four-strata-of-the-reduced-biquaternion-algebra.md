@@ -6,7 +6,7 @@ The reduced biquaternion algebra
 $$
 \mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}
 $$
-carries two binary conditions. The reduced norm $Q_+Q_-$ is zero or nonzero, and the two eigenvalues $Q_+$ and $Q_-$ are equal or distinct. The conditions are independent, so they cut the algebra into four **strata**. In the idempotent coordinates $Q_\pm=Q_\blacktriangle\pm Q_\blacktriangledown$, with $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$, the strata are
+carries two binary conditions. The reduced norm $Q_+Q_-$ is zero or nonzero, and the two eigenvalues $Q_+$ and $Q_-$ are equal or distinct. The conditions are independent, so they cut the algebra into four **strata**. In the idempotent coordinates $Q_\pm=Q_\mathrm{sc}\pm Q_\mathrm{vect}$, with $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$, the strata are
 $$
 \Sigma_{11}=\{Q_+\neq0,\ Q_-\neq0,\ Q_+\neq Q_-\},\qquad
 \Sigma_{01}=\{Q_+Q_-=0,\ Q_+\neq Q_-\},
@@ -17,7 +17,7 @@ $$
 $$
 The first index is the reduced norm ($1$ regular, $0$ degenerate), and the second is the spectrum ($1$ regular, $0$ degenerate). The article proves that all four are nonempty, describes each, computes its dimension and closure, and shows that no stratum has a defective stratum. The spectral criterion is *Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra*; the comparison of the conditions is *Relations between the Reduced Norm and Spectral Regularity and Degeneracy*.
 
-**Notation.** The element is $\breve Q=Q_\blacktriangle+i\vec u_{\mathrm r}Q_\blacktriangledown$ with $(i\vec u_{\mathrm r})^{2}=+1$, $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$ and $i^{2}=-1$; $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$; $Q_\pm=Q_\blacktriangle\pm Q_\blacktriangledown$; and $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$. The algebra, the unit criterion and the zero divisors are *Reduced Biquaternion Space*, *Norm and Invertibility in the Algebra of the Reduced Biquaternions* and *Zero Divisors of the Algebra of the Reduced Biquaternions*.
+**Notation.** The element is $\breve Q=Q_\mathrm{sc}+i\vec u_{\mathrm r}Q_\mathrm{vect}$ with $(i\vec u_{\mathrm r})^{2}=+1$, $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$ and $i^{2}=-1$; $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$; $Q_\pm=Q_\mathrm{sc}\pm Q_\mathrm{vect}$; and $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$. The algebra, the unit criterion and the zero divisors are *Reduced Biquaternion Space*, *Norm and Invertibility in the Algebra of the Reduced Biquaternions* and *Zero Divisors of the Algebra of the Reduced Biquaternions*.
 
 ## The Definition and the Partition
 
@@ -39,7 +39,7 @@ $$
 | $\Sigma_{10}$ | $(1,1)$ | $1$ |
 | $\Sigma_{00}$ | $(0,0)$ | $0$ |
 
-*Proof.* The element is recovered from $(Q_+,Q_-)$ by $Q_\blacktriangle=\tfrac12(Q_++Q_-)$ and $Q_\blacktriangledown=\tfrac12(Q_+-Q_-)$, and the two conditions are read from the definitions; the table displays the four witnesses.
+*Proof.* The element is recovered from $(Q_+,Q_-)$ by $Q_\mathrm{sc}=\tfrac12(Q_++Q_-)$ and $Q_\mathrm{vect}=\tfrac12(Q_+-Q_-)$, and the two conditions are read from the definitions; the table displays the four witnesses.
 
 ## The stratum $\Sigma_{11}$: The Open Dense Set
 
@@ -75,15 +75,15 @@ the union of the two full lines, which contains the origin $\Sigma_{00}$.
 
 **Theorem (the scalar units).** The stratum $\Sigma_{10}$ is the punctured scalar line
 $$
-\Sigma_{10}=\mathbb{C}^{\times}\cdot1=\{Q_\blacktriangle\neq0,\ Q_\blacktriangledown=0\},
+\Sigma_{10}=\mathbb{C}^{\times}\cdot1=\{Q_\mathrm{sc}\neq0,\ Q_\mathrm{vect}=0\},
 $$
-of complex dimension one and real dimension two, and it is connected. Its elements are invertible with the repeated eigenvalue $Q_\blacktriangle$; the minimal polynomial is $X-Q_\blacktriangle$; the spectral decomposition is the one-term writing $Q_\blacktriangle1$; the eigenspace is all of $\mathbb{B}_{\mathrm{red}}$; and every element is semisimple, not defective. Its closure is the full scalar line
+of complex dimension one and real dimension two, and it is connected. Its elements are invertible with the repeated eigenvalue $Q_\mathrm{sc}$; the minimal polynomial is $X-Q_\mathrm{sc}$; the spectral decomposition is the one-term writing $Q_\mathrm{sc}1$; the eigenspace is all of $\mathbb{B}_{\mathrm{red}}$; and every element is semisimple, not defective. Its closure is the full scalar line
 $$
 \overline{\Sigma_{10}}=\mathbb{C}\cdot1=\{Q_+=Q_-\},
 $$
 which contains the origin $\Sigma_{00}$.
 
-*Proof.* The conditions $Q_+=Q_-$ and $Q_+\neq0$ give $Q_\blacktriangle=Q_+\neq0$ and $Q_\blacktriangledown=0$. Conversely, a nonzero scalar has $Q_+=Q_-=Q_\blacktriangle\neq0$. The reduced norm is $Q_\blacktriangle^{2}\neq0$, so the element is invertible. The spectrum is the singleton $\{Q_\blacktriangle\}$, the characteristic polynomial is $(X-Q_\blacktriangle)^{2}$, and the minimal polynomial is $X-Q_\blacktriangle$, which is squarefree. The eigenspace is the whole algebra because $\breve Q=Q_\blacktriangle1$ acts as the scalar $Q_\blacktriangle$. The closure is the full line, the origin included.
+*Proof.* The conditions $Q_+=Q_-$ and $Q_+\neq0$ give $Q_\mathrm{sc}=Q_+\neq0$ and $Q_\mathrm{vect}=0$. Conversely, a nonzero scalar has $Q_+=Q_-=Q_\mathrm{sc}\neq0$. The reduced norm is $Q_\mathrm{sc}^{2}\neq0$, so the element is invertible. The spectrum is the singleton $\{Q_\mathrm{sc}\}$, the characteristic polynomial is $(X-Q_\mathrm{sc})^{2}$, and the minimal polynomial is $X-Q_\mathrm{sc}$, which is squarefree. The eigenspace is the whole algebra because $\breve Q=Q_\mathrm{sc}1$ acts as the scalar $Q_\mathrm{sc}$. The closure is the full line, the origin included.
 
 **Remark (no Jordan part).** In the biquaternion algebra $\Sigma_{10}$ splits into a scalar line and a Jordan part; here the repeated eigenvalue forces the element to be scalar, so the Jordan part is empty.
 
@@ -91,7 +91,7 @@ which contains the origin $\Sigma_{00}$.
 
 **Theorem (the doubly degenerate point).** The stratum $\Sigma_{00}$ is the singleton $\{0\}$, of complex dimension zero, and it is closed. It is the only element in both zero sets. Its spectrum is $\{0\}$, its characteristic polynomial is $X^{2}$, its minimal polynomial is $X$, its eigenspace is all of $\mathbb{B}_{\mathrm{red}}$, and its spectral decomposition is the one-term writing $0=0\cdot1$. It is the only nilpotent of the algebra, and it lies in the closure of every other stratum.
 
-*Proof.* The conditions $Q_+=Q_-=0$ give $Q_\blacktriangle=0$ and $Q_\blacktriangledown=0$, hence $\breve Q=0$; conversely $0$ satisfies both. The spectrum, the polynomials and the eigenspace are the scalar formulas at $Q_\blacktriangle=0$. If $\breve N^{k}=0$, then $N_+^{k}=0$ and $N_-^{k}=0$ in the field $\mathbb{C}$, so $N_+=N_-=0$; hence $0$ is the only nilpotent. The origin lies in the closure of $\Sigma_{11}$ because $\Sigma_{11}$ is dense, and in the closures of $\Sigma_{01}$ and $\Sigma_{10}$ by the two closure theorems.
+*Proof.* The conditions $Q_+=Q_-=0$ give $Q_\mathrm{sc}=0$ and $Q_\mathrm{vect}=0$, hence $\breve Q=0$; conversely $0$ satisfies both. The spectrum, the polynomials and the eigenspace are the scalar formulas at $Q_\mathrm{sc}=0$. If $\breve N^{k}=0$, then $N_+^{k}=0$ and $N_-^{k}=0$ in the field $\mathbb{C}$, so $N_+=N_-=0$; hence $0$ is the only nilpotent. The origin lies in the closure of $\Sigma_{11}$ because $\Sigma_{11}$ is dense, and in the closures of $\Sigma_{01}$ and $\Sigma_{10}$ by the two closure theorems.
 
 ## Dimensions and Closures
 

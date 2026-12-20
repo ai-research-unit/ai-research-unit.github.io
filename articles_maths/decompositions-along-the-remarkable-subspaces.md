@@ -150,7 +150,7 @@ P_{\mathbb{R}\{1,\vec u_{\mathrm r}\}}\breve Q=2+4(-\vec u_{\mathrm r}),\quad P_
 $$
 while the idempotent decomposition reads
 $$
-Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}=(2+i)+(3+4i)=5+5i,\qquad Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}=(2+i)-(3+4i)=-1-3i,
+Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}=(2+i)+(3+4i)=5+5i,\qquad Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}=(2+i)-(3+4i)=-1-3i,
 $$
 so $\breve Q=(5+5i)\Pi_++(-1-3i)\Pi_-$. The element is invertible because $Q_{+}$ and $Q_{-}$ are nonzero, and the two decompositions display it as four real coordinates and as two complex idempotent coordinates respectively.
 

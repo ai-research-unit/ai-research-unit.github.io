@@ -12,7 +12,7 @@ Every claim is either proved or stated as a definition. Complex analysis is assu
 
 Every numerical value displayed below was recomputed in double precision.
 
-**Notation.** A reduced biquaternion is written $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ with $Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{C}$ and $(i\vec u_{\mathrm r})^{2}=1$. The bar is $\bar{\breve Q}=\bar Q_{\blacktriangle}+i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$, and the norm is $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$.
+**Notation.** A reduced biquaternion is written $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ with $Q_{\mathrm{sc}},Q_{\mathrm{vect}}\in\mathbb{C}$ and $(i\vec u_{\mathrm r})^{2}=1$. The bar is $\bar{\breve Q}=\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$, and the norm is $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$.
 
 ## The Spectral Setting
 
@@ -23,12 +23,12 @@ The spectral data are those of *Eigenvalue Decomposition and Eigenbasis of a Red
 | Quantity | Value |
 |---|---|
 | Spectrum | $\sigma(\breve Q)=\{\lambda_1,\lambda_2\}$ |
-| Eigenvalues | $\lambda_1=Q_+=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $\lambda_2=Q_-=Q_{\blacktriangle}-Q_{\blacktriangledown}$ |
+| Eigenvalues | $\lambda_1=Q_+=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$, $\lambda_2=Q_-=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ |
 | Eigenprojections | $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$, central, primitive, orthogonal, complete |
 | Eigenvalue decomposition | $\breve Q=\lambda_1\Pi_++\lambda_2\Pi_-$ |
 | Characteristic polynomial | $p_{\breve Q}(X)=(X-\lambda_1)(X-\lambda_2)$ |
-| Distinctness | $\lambda_1\neq\lambda_2$ exactly when $Q_{\blacktriangledown}\neq0$ |
-| Norm | $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=\lambda_1\lambda_2$ |
+| Distinctness | $\lambda_1\neq\lambda_2$ exactly when $Q_{\mathrm{vect}}\neq0$ |
+| Norm | $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2=\lambda_1\lambda_2$ |
 | Unit criterion | $\breve Q$ is invertible exactly when $\lambda_1\lambda_2\neq0$ |
 | Polynomial calculus | $f(\breve Q)=f(\lambda_1)\Pi_++f(\lambda_2)\Pi_-$ for every polynomial $f$ |
 | Lattice | $\ker\exp=2\pi i(\mathbb{Z}\Pi_+\oplus\mathbb{Z}\Pi_-)$ |
@@ -38,7 +38,7 @@ $$
 \bigl(Q_+\Pi_++Q_-\Pi_-\bigr)\bigl(Q_{2+}\Pi_++Q_{2-}\Pi_-\bigr)
 =Q_+Q_{2+}\Pi_++Q_-Q_{2-}\Pi_-,
 $$
-and the reduced norm is $\langle\breve Q\rangle_{\mathrm{ts}}=\lambda_1\lambda_2$. The bar is $\bar{\breve Q}=\bar Q_{\blacktriangle}+i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$, and the squared Euclidean norm is $\langle\breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\blacktriangle}\rvert^{2}+\lvert Q_{\blacktriangledown}\rvert^{2}$.
+and the reduced norm is $\langle\breve Q\rangle_{\mathrm{ts}}=\lambda_1\lambda_2$. The bar is $\bar{\breve Q}=\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$, and the squared Euclidean norm is $\langle\breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\mathrm{sc}}\rvert^{2}+\lvert Q_{\mathrm{vect}}\rvert^{2}$.
 
 ### The Regimes
 
@@ -46,9 +46,9 @@ The characteristic polynomial is $(X-\lambda_1)(X-\lambda_2)$, and the algebra h
 
 | Regime | Condition | Consequence for the functions |
 |---|---|---|
-| Distinct, not a zero divisor | $Q_{\blacktriangledown}\neq0$, $\lambda_1\lambda_2\neq0$ | $\log$ is defined on the group of invertibles; the powers and roots read two nonzero eigenvalues |
-| Zero divisor | $Q_{\blacktriangledown}\neq0$, $\lambda_1\lambda_2=0$ | $\exp$ does not reach it, so $\log$ is undefined; a trigonometric or hyperbolic value may be a zero divisor |
-| Scalar | $Q_{\blacktriangledown}=0$ | one eigenvalue; the two-term spectral form is a non-unique refinement |
+| Distinct, not a zero divisor | $Q_{\mathrm{vect}}\neq0$, $\lambda_1\lambda_2\neq0$ | $\log$ is defined on the group of invertibles; the powers and roots read two nonzero eigenvalues |
+| Zero divisor | $Q_{\mathrm{vect}}\neq0$, $\lambda_1\lambda_2=0$ | $\exp$ does not reach it, so $\log$ is undefined; a trigonometric or hyperbolic value may be a zero divisor |
+| Scalar | $Q_{\mathrm{vect}}=0$ | one eigenvalue; the two-term spectral form is a non-unique refinement |
 
 The algebra is **reduced**: if $\breve X^{2}=0$, both eigenvalues of $\breve X$ are zero, hence $\breve X=0$. There is no nilpotent regime, in contrast with the biquaternions. The distinct regime splits into the invertibles and the zero divisors according to whether the norm vanishes, and the scalar regime is the only spectral degeneration. In the scalar regime the two-term spectral form is a non-unique refinement of the one-term decomposition; the functions below are unaffected, because their spectral form is continuous in $\lambda_1,\lambda_2$.
 
@@ -98,10 +98,10 @@ $$
 =\frac{\exp(\lambda_1)+\exp(\lambda_2)}{2}+\frac{\exp(\lambda_1)-\exp(\lambda_2)}{2}i\vec u_{\mathrm r}}.
 $$
 
-Since $\lambda_1+\lambda_2=2Q_{\blacktriangle}$ and $\lambda_1-\lambda_2=2Q_{\blacktriangledown}$, this is the **reduced Euler formula**
+Since $\lambda_1+\lambda_2=2Q_{\mathrm{sc}}$ and $\lambda_1-\lambda_2=2Q_{\mathrm{vect}}$, this is the **reduced Euler formula**
 
 $$
-\exp(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})=\exp(Q_{\blacktriangle})\bigl(\cosh Q_{\blacktriangledown}+i\vec u_{\mathrm r}\sinh Q_{\blacktriangledown}\bigr).
+\exp(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})=\exp(Q_{\mathrm{sc}})\bigl(\cosh Q_{\mathrm{vect}}+i\vec u_{\mathrm r}\sinh Q_{\mathrm{vect}}\bigr).
 $$
 
 It is the bridge between the exponential and the trigonometric and hyperbolic functions. In particular,
@@ -147,7 +147,7 @@ that is $1.25+0.75i\vec u_{\mathrm r}$. This is the point of the future hyperbol
 |---|---|
 | Multiplicativity | $\exp(\breve Q_1+\breve Q_2)=\exp\breve Q_1\,\exp\breve Q_2$ for all $\breve Q_1,\breve Q_2$ |
 | Non-vanishing | $\exp\breve Q$ is invertible for every $\breve Q$ |
-| Norm | $\langle\exp\breve Q\rangle_{\mathrm{ts}}=\exp(2Q_{\blacktriangle})=\exp(\lambda_1+\lambda_2)$ |
+| Norm | $\langle\exp\breve Q\rangle_{\mathrm{ts}}=\exp(2Q_{\mathrm{sc}})=\exp(\lambda_1+\lambda_2)$ |
 | Derivative | $d\exp_{\breve Q}(\breve H)=\exp(\breve Q)\,\breve H$ |
 | Injective | no; the kernel is the period lattice |
 | Periods | the kernel $2\pi i(\mathbb{Z}\Pi_+\oplus\mathbb{Z}\Pi_-)$ |
@@ -167,30 +167,30 @@ where $\log(\lambda_1)$ and $\log(\lambda_2)$ are any complex logarithms of the 
 The element and its logarithm carry two different pairs of complex coordinates, and they must not be mixed. By the coefficient rule of *Algebra and Element Conventions*, a prime marks the imaginary coordinate of a complex coefficient:
 
 $$
-\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown},\qquad
-\breve Q_{\log}=Q_{\log\blacktriangle}+i\vec u_{\mathrm r}Q_{\log\blacktriangledown},
+\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}},\qquad
+\breve Q_{\log}=Q_{\log\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\log\mathrm{vect}},
 $$
 
 $$
-Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle},\quad
-Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown},\qquad
-Q_{\log\blacktriangle}=q_{\log\blacktriangle}+iq'_{\log\blacktriangle},\quad
-Q_{\log\blacktriangledown}=q_{\log\blacktriangledown}+iq'_{\log\blacktriangledown}.
+Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}},\quad
+Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}},\qquad
+Q_{\log\mathrm{sc}}=q_{\log\mathrm{sc}}+iq'_{\log\mathrm{sc}},\quad
+Q_{\log\mathrm{vect}}=q_{\log\mathrm{vect}}+iq'_{\log\mathrm{vect}}.
 $$
 
-The double subscript is a label, not an operation: $q_{\log\blacktriangle}$ is the real part of the scalar coefficient $Q_{\log\blacktriangle}$ of the logarithm, not the logarithm of the coefficient $Q_{\blacktriangle}$.
+The double subscript is a label, not an operation: $q_{\log\mathrm{sc}}$ is the real part of the scalar coefficient $Q_{\log\mathrm{sc}}$ of the logarithm, not the logarithm of the coefficient $Q_{\mathrm{sc}}$.
 
 ### The Scalar Part
 
-Let $\breve Q_{\log}=Q_{\log\blacktriangle}+i\vec u_{\mathrm r}Q_{\log\blacktriangledown}$ be a logarithm of $\breve Q$. Taking reduced norms in $\exp\breve Q_{\log}=\breve Q$ gives
+Let $\breve Q_{\log}=Q_{\log\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\log\mathrm{vect}}$ be a logarithm of $\breve Q$. Taking reduced norms in $\exp\breve Q_{\log}=\breve Q$ gives
 $$
 \langle\breve Q\rangle_{\mathrm{ts}}
 =\langle\exp\breve Q_{\log}\rangle_{\mathrm{ts}}
-=\exp(2Q_{\log\blacktriangle}).
+=\exp(2Q_{\log\mathrm{sc}}).
 $$
 Hence
 $$
-2Q_{\log\blacktriangle}=\operatorname{Log}(\lambda_1\lambda_2)+2\pi i m,
+2Q_{\log\mathrm{sc}}=\operatorname{Log}(\lambda_1\lambda_2)+2\pi i m,
 $$
 so the scalar coefficient is fixed by the norm up to $\pi i$; its imaginary part is fixed modulo $\pi$, and the split coefficient carries the remaining integer.
 
@@ -199,8 +199,8 @@ so the scalar coefficient is fixed by the norm up to $\pi i$; its imaginary part
 In the basis $1,\vec u_{\mathrm r}$ the spectral logarithm is
 
 $$
-Q_{\log\blacktriangle}=\frac{\log(\lambda_1)+\log(\lambda_2)}{2},\qquad
-Q_{\log\blacktriangledown}=\frac{\log(\lambda_1)-\log(\lambda_2)}{2},
+Q_{\log\mathrm{sc}}=\frac{\log(\lambda_1)+\log(\lambda_2)}{2},\qquad
+Q_{\log\mathrm{vect}}=\frac{\log(\lambda_1)-\log(\lambda_2)}{2},
 $$
 
 and therefore
@@ -235,15 +235,15 @@ For the principal branch, taking the real and imaginary parts of the two coeffic
 
 | Component | Name | Value from $\lambda_1,\lambda_2$ | Value in $(\varrho,\theta_{\mathrm{bst}},\alpha,\beta)$ |
 |---|---|---|---|
-| $q_{\log\blacktriangle}$ | logarithmic scale | $\tfrac12\ln\lvert \lambda_1\lambda_2\rvert=\tfrac12\ln\lvert\langle\breve Q\rangle_{\mathrm{ts}}\rvert$ | $\ln\varrho$ |
-| $q'_{\log\blacktriangle}$ | scalar phase | $\tfrac12\bigl(\operatorname{Arg}(\lambda_1)+\operatorname{Arg}(\lambda_2)\bigr)$ | $\alpha$ |
-| $q_{\log\blacktriangledown}$ | boost | $\tfrac12\ln\lvert \lambda_1/\lambda_2\rvert$ | $\theta_{\mathrm{bst}}$ |
-| $q'_{\log\blacktriangledown}$ | split phase | $\tfrac12\bigl(\operatorname{Arg}(\lambda_1)-\operatorname{Arg}(\lambda_2)\bigr)$ | $\beta$ |
+| $q_{\log\mathrm{sc}}$ | logarithmic scale | $\tfrac12\ln\lvert \lambda_1\lambda_2\rvert=\tfrac12\ln\lvert\langle\breve Q\rangle_{\mathrm{ts}}\rvert$ | $\ln\varrho$ |
+| $q'_{\log\mathrm{sc}}$ | scalar phase | $\tfrac12\bigl(\operatorname{Arg}(\lambda_1)+\operatorname{Arg}(\lambda_2)\bigr)$ | $\alpha$ |
+| $q_{\log\mathrm{vect}}$ | boost | $\tfrac12\ln\lvert \lambda_1/\lambda_2\rvert$ | $\theta_{\mathrm{bst}}$ |
+| $q'_{\log\mathrm{vect}}$ | split phase | $\tfrac12\bigl(\operatorname{Arg}(\lambda_1)-\operatorname{Arg}(\lambda_2)\bigr)$ | $\beta$ |
 
 Here $\varrho=\sqrt{\lvert \lambda_1\lambda_2\rvert}=\sqrt{\lvert\langle\breve Q\rangle_{\mathrm{ts}}\rvert}$ and $\operatorname{Arg}$ is the principal argument in $(-\pi,\pi]$. For another branch, the pair $(\alpha,\beta)$ is shifted by a lattice vector. The logarithm is the sum of the four basis terms,
 
 $$
-\breve Q_{\log}=q_{\log\blacktriangle}+i\vec u_{\mathrm r}q_{\log\blacktriangledown}+iq'_{\log\blacktriangle}-\vec u_{\mathrm r}q'_{\log\blacktriangledown}
+\breve Q_{\log}=q_{\log\mathrm{sc}}+i\vec u_{\mathrm r}q_{\log\mathrm{vect}}+iq'_{\log\mathrm{sc}}-\vec u_{\mathrm r}q'_{\log\mathrm{vect}}
 =\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}+i\alpha-\vec u_{\mathrm r}\beta,
 $$
 
@@ -253,9 +253,9 @@ $$
 \breve Q=\exp\breve Q_{\log}=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}\bigr)\bigl(\cos\alpha+i\sin\alpha\bigr)\bigl(\cos\beta-\vec u_{\mathrm r}\sin\beta\bigr).
 $$
 
-The component $q_{\log\blacktriangle}=\ln\varrho$ sets the overall size, $q_{\log\blacktriangledown}=\theta_{\mathrm{bst}}$ the relative scale of the two eigenvalues, and the two primed components are the phases $\alpha$ and $\beta$.
+The component $q_{\log\mathrm{sc}}=\ln\varrho$ sets the overall size, $q_{\log\mathrm{vect}}=\theta_{\mathrm{bst}}$ the relative scale of the two eigenvalues, and the two primed components are the phases $\alpha$ and $\beta$.
 
-**Example.** For $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$ the coefficients are $Q_{\blacktriangle}=3+4i$ and $Q_{\blacktriangledown}=1-i$, so $\lambda_1=4+3i$ and $\lambda_2=2+5i$. The principal complex logarithms are
+**Example.** For $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$ the coefficients are $Q_{\mathrm{sc}}=3+4i$ and $Q_{\mathrm{vect}}=1-i$, so $\lambda_1=4+3i$ and $\lambda_2=2+5i$. The principal complex logarithms are
 
 $$
 \operatorname{Log}(4+3i)=1.6094379+0.6435011\,i,\qquad
@@ -306,11 +306,11 @@ Let $\mu_1,\mu_2$ be the eigenvalues of $\breve Q_{\log}$ and let
 $$
 D=\bigl\{\breve Q_{\log}:\lvert\operatorname{Im}\mu_1\rvert\le\pi,\ \lvert\operatorname{Im}\mu_2\rvert\le\pi\bigr\},
 $$
-with the boundary taken half-open. In the coordinates $(q'_{\log\blacktriangle},q'_{\log\blacktriangledown})$ this is the diamond
+with the boundary taken half-open. In the coordinates $(q'_{\log\mathrm{sc}},q'_{\log\mathrm{vect}})$ this is the diamond
 $$
-\lvert q'_{\log\blacktriangle}+q'_{\log\blacktriangledown}\rvert\le\pi,
+\lvert q'_{\log\mathrm{sc}}+q'_{\log\mathrm{vect}}\rvert\le\pi,
 \qquad
-\lvert q'_{\log\blacktriangle}-q'_{\log\blacktriangledown}\rvert\le\pi.
+\lvert q'_{\log\mathrm{sc}}-q'_{\log\mathrm{vect}}\rvert\le\pi.
 $$
 The exponential maps $D$ bijectively onto the group of invertibles, and $\operatorname{Log}$ is its inverse. The interior maps onto the complement of the two walls, where the principal logarithm is real-analytic.
 
@@ -332,7 +332,7 @@ $$
 
 **Proof.** In the eigenvalue coordinates, $\exp(\operatorname{Log}(\lambda_i))=\lambda_i$ by the complex identity, and the two components reassemble.
 
-**Left inverse, up to the kernel.** For every $\breve Q_{\log}=Q_{\log\blacktriangle}+i\vec u_{\mathrm r}Q_{\log\blacktriangledown}$,
+**Left inverse, up to the kernel.** For every $\breve Q_{\log}=Q_{\log\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\log\mathrm{vect}}$,
 
 $$
 \operatorname{Log}(\exp\breve Q_{\log})=\breve Q_{\log}
@@ -394,10 +394,10 @@ For an invertible element $\breve Q$ and a complex exponent $s$, a **power** is 
 $$
 \breve Q^{s}=\lambda_1^{s}\Pi_++\lambda_2^{s}\Pi_-
 =\exp(s\,\breve Q_{\log})
-=\exp(sQ_{\log\blacktriangle})\bigl(\cosh(sQ_{\log\blacktriangledown})+i\vec u_{\mathrm r}\sinh(sQ_{\log\blacktriangledown})\bigr),
+=\exp(sQ_{\log\mathrm{sc}})\bigl(\cosh(sQ_{\log\mathrm{vect}})+i\vec u_{\mathrm r}\sinh(sQ_{\log\mathrm{vect}})\bigr),
 $$
 
-for a choice of the logarithm $\breve Q_{\log}=Q_{\log\blacktriangle}+i\vec u_{\mathrm r}Q_{\log\blacktriangledown}$. The two eigenvalues of the power are $\lambda_1^{s}$ and $\lambda_2^{s}$, with $\lambda_i^{s}=\exp(s\log(\lambda_i))$ and a branch chosen in each eigenvalue. An element of the algebra is determined by its two eigenvalues, so these two numbers define $\breve Q^{s}$ completely.
+for a choice of the logarithm $\breve Q_{\log}=Q_{\log\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\log\mathrm{vect}}$. The two eigenvalues of the power are $\lambda_1^{s}$ and $\lambda_2^{s}$, with $\lambda_i^{s}=\exp(s\log(\lambda_i))$ and a branch chosen in each eigenvalue. An element of the algebra is determined by its two eigenvalues, so these two numbers define $\breve Q^{s}$ completely.
 
 Because a logarithm is determined modulo the kernel, the set of values is
 
@@ -490,14 +490,14 @@ $$
 
 ### The Closed Forms
 
-The coefficient forms follow from the spectral form and from $\cos(i\vec u_{\mathrm r}Q_{\blacktriangledown})=\cos Q_{\blacktriangledown}$, $\sin(i\vec u_{\mathrm r}Q_{\blacktriangledown})=i\vec u_{\mathrm r}\sin Q_{\blacktriangledown}$.
+The coefficient forms follow from the spectral form and from $\cos(i\vec u_{\mathrm r}Q_{\mathrm{vect}})=\cos Q_{\mathrm{vect}}$, $\sin(i\vec u_{\mathrm r}Q_{\mathrm{vect}})=i\vec u_{\mathrm r}\sin Q_{\mathrm{vect}}$.
 
 | Function | Spectral form | Coefficient form |
 |---|---|---|
-| $\sin\breve Q$ | $\sin(\lambda_1)\Pi_++\sin(\lambda_2)\Pi_-$ | $\sin Q_{\blacktriangle}\cos Q_{\blacktriangledown}+i\vec u_{\mathrm r}\cos Q_{\blacktriangle}\sin Q_{\blacktriangledown}$ |
-| $\cos\breve Q$ | $\cos(\lambda_1)\Pi_++\cos(\lambda_2)\Pi_-$ | $\cos Q_{\blacktriangle}\cos Q_{\blacktriangledown}-i\vec u_{\mathrm r}\sin Q_{\blacktriangle}\sin Q_{\blacktriangledown}$ |
-| $\sinh\breve Q$ | $\sinh(\lambda_1)\Pi_++\sinh(\lambda_2)\Pi_-$ | $\sinh Q_{\blacktriangle}\cosh Q_{\blacktriangledown}+i\vec u_{\mathrm r}\cosh Q_{\blacktriangle}\sinh Q_{\blacktriangledown}$ |
-| $\cosh\breve Q$ | $\cosh(\lambda_1)\Pi_++\cosh(\lambda_2)\Pi_-$ | $\cosh Q_{\blacktriangle}\cosh Q_{\blacktriangledown}+i\vec u_{\mathrm r}\sinh Q_{\blacktriangle}\sinh Q_{\blacktriangledown}$ |
+| $\sin\breve Q$ | $\sin(\lambda_1)\Pi_++\sin(\lambda_2)\Pi_-$ | $\sin Q_{\mathrm{sc}}\cos Q_{\mathrm{vect}}+i\vec u_{\mathrm r}\cos Q_{\mathrm{sc}}\sin Q_{\mathrm{vect}}$ |
+| $\cos\breve Q$ | $\cos(\lambda_1)\Pi_++\cos(\lambda_2)\Pi_-$ | $\cos Q_{\mathrm{sc}}\cos Q_{\mathrm{vect}}-i\vec u_{\mathrm r}\sin Q_{\mathrm{sc}}\sin Q_{\mathrm{vect}}$ |
+| $\sinh\breve Q$ | $\sinh(\lambda_1)\Pi_++\sinh(\lambda_2)\Pi_-$ | $\sinh Q_{\mathrm{sc}}\cosh Q_{\mathrm{vect}}+i\vec u_{\mathrm r}\cosh Q_{\mathrm{sc}}\sinh Q_{\mathrm{vect}}$ |
+| $\cosh\breve Q$ | $\cosh(\lambda_1)\Pi_++\cosh(\lambda_2)\Pi_-$ | $\cosh Q_{\mathrm{sc}}\cosh Q_{\mathrm{vect}}+i\vec u_{\mathrm r}\sinh Q_{\mathrm{sc}}\sinh Q_{\mathrm{vect}}$ |
 
 The four functions are pairs of ordinary complex functions at the eigenvalues. This is why every identity below holds without a commutator correction.
 
@@ -570,10 +570,10 @@ because $(2i\vec u_{\mathrm r})^{2}+1=5$. The two eigenvalues of $\sqrt5+2i\vec 
 
 ### The Complex Line
 
-If the split coefficient vanishes, $\breve Q=Q_{\blacktriangle}$, then both eigenvalues equal $Q_{\blacktriangle}$, that is $\lambda_1=\lambda_2$, and every elementary function reduces to the ordinary complex function:
+If the split coefficient vanishes, $\breve Q=Q_{\mathrm{sc}}$, then both eigenvalues equal $Q_{\mathrm{sc}}$, that is $\lambda_1=\lambda_2$, and every elementary function reduces to the ordinary complex function:
 
 $$
-f(\breve Q)=f(Q_{\blacktriangle}).
+f(\breve Q)=f(Q_{\mathrm{sc}}).
 $$
 
 The reduced biquaternion function therefore restricts to the complex function on the complex line $\mathbb{C}=\mathbb{R}\{1,i\}$. The principal logarithm restricts to the principal complex logarithm, including the value $\operatorname{Log}(-1)=i\pi$ on the negative real axis.
@@ -582,40 +582,40 @@ The full set of logarithms of a scalar is larger: it is $\operatorname{Log}\brev
 
 ### The Split-Complex Plane
 
-If both coefficients are real, the element lies in the split-complex plane $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}\{1,i\vec u_{\mathrm r}\}$; write $\breve Q=q_{\blacktriangle}+i\vec u_{\mathrm r}q_{\blacktriangledown}$ with $q_{\blacktriangle},q_{\blacktriangledown}\in\mathbb{R}$. Then $\lambda_1=q_{\blacktriangle}+q_{\blacktriangledown}$ and $\lambda_2=q_{\blacktriangle}-q_{\blacktriangledown}$ are real. The exponential is
+If both coefficients are real, the element lies in the split-complex plane $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}\{1,i\vec u_{\mathrm r}\}$; write $\breve Q=q_{\mathrm{sc}}+i\vec u_{\mathrm r}q_{\mathrm{vect}}$ with $q_{\mathrm{sc}},q_{\mathrm{vect}}\in\mathbb{R}$. Then $\lambda_1=q_{\mathrm{sc}}+q_{\mathrm{vect}}$ and $\lambda_2=q_{\mathrm{sc}}-q_{\mathrm{vect}}$ are real. The exponential is
 
 $$
-\exp(q_{\blacktriangle}+i\vec u_{\mathrm r}q_{\blacktriangledown})=\exp(q_{\blacktriangle})\bigl(\cosh q_{\blacktriangledown}+i\vec u_{\mathrm r}\sinh q_{\blacktriangledown}\bigr).
+\exp(q_{\mathrm{sc}}+i\vec u_{\mathrm r}q_{\mathrm{vect}})=\exp(q_{\mathrm{sc}})\bigl(\cosh q_{\mathrm{vect}}+i\vec u_{\mathrm r}\sinh q_{\mathrm{vect}}\bigr).
 $$
 
-On the future cone $q_{\blacktriangle}>\lvert q_{\blacktriangledown}\rvert$ both eigenvalues are positive, and the principal logarithm is the split-complex logarithm
+On the future cone $q_{\mathrm{sc}}>\lvert q_{\mathrm{vect}}\rvert$ both eigenvalues are positive, and the principal logarithm is the split-complex logarithm
 
 $$
-\log(q_{\blacktriangle}+i\vec u_{\mathrm r}q_{\blacktriangledown})=\tfrac12\ln(q_{\blacktriangle}^{2}-q_{\blacktriangledown}^{2})+\tfrac12 i\vec u_{\mathrm r}\ln\frac{q_{\blacktriangle}+q_{\blacktriangledown}}{q_{\blacktriangle}-q_{\blacktriangledown}}.
+\log(q_{\mathrm{sc}}+i\vec u_{\mathrm r}q_{\mathrm{vect}})=\tfrac12\ln(q_{\mathrm{sc}}^{2}-q_{\mathrm{vect}}^{2})+\tfrac12 i\vec u_{\mathrm r}\ln\frac{q_{\mathrm{sc}}+q_{\mathrm{vect}}}{q_{\mathrm{sc}}-q_{\mathrm{vect}}}.
 $$
 
 Outside the future cone the reduced biquaternion logarithm still exists as long as the element is invertible, but it is complex-valued and is not the split-complex real logarithm; on the past cone both eigenvalues are negative and the principal logarithm is
 
 $$
-\log(q_{\blacktriangle}+i\vec u_{\mathrm r}q_{\blacktriangledown})=\tfrac12\ln(q_{\blacktriangle}^{2}-q_{\blacktriangledown}^{2})+i\pi+\tfrac12 i\vec u_{\mathrm r}\ln\frac{q_{\blacktriangle}+q_{\blacktriangledown}}{q_{\blacktriangle}-q_{\blacktriangledown}}.
+\log(q_{\mathrm{sc}}+i\vec u_{\mathrm r}q_{\mathrm{vect}})=\tfrac12\ln(q_{\mathrm{sc}}^{2}-q_{\mathrm{vect}}^{2})+i\pi+\tfrac12 i\vec u_{\mathrm r}\ln\frac{q_{\mathrm{sc}}+q_{\mathrm{vect}}}{q_{\mathrm{sc}}-q_{\mathrm{vect}}}.
 $$
 
 The trigonometric functions on the split-complex plane remain trigonometric in both real variables, and the hyperbolic functions remain hyperbolic:
 
 $$
-\cos(q_{\blacktriangle}+i\vec u_{\mathrm r}q_{\blacktriangledown})=\cos q_{\blacktriangle}\cos q_{\blacktriangledown}-i\vec u_{\mathrm r}\sin q_{\blacktriangle}\sin q_{\blacktriangledown},
+\cos(q_{\mathrm{sc}}+i\vec u_{\mathrm r}q_{\mathrm{vect}})=\cos q_{\mathrm{sc}}\cos q_{\mathrm{vect}}-i\vec u_{\mathrm r}\sin q_{\mathrm{sc}}\sin q_{\mathrm{vect}},
 $$
 
 $$
-\sin(q_{\blacktriangle}+i\vec u_{\mathrm r}q_{\blacktriangledown})=\sin q_{\blacktriangle}\cos q_{\blacktriangledown}+i\vec u_{\mathrm r}\cos q_{\blacktriangle}\sin q_{\blacktriangledown},
+\sin(q_{\mathrm{sc}}+i\vec u_{\mathrm r}q_{\mathrm{vect}})=\sin q_{\mathrm{sc}}\cos q_{\mathrm{vect}}+i\vec u_{\mathrm r}\cos q_{\mathrm{sc}}\sin q_{\mathrm{vect}},
 $$
 
 $$
-\cosh(q_{\blacktriangle}+i\vec u_{\mathrm r}q_{\blacktriangledown})=\cosh q_{\blacktriangle}\cosh q_{\blacktriangledown}+i\vec u_{\mathrm r}\sinh q_{\blacktriangle}\sinh q_{\blacktriangledown},
+\cosh(q_{\mathrm{sc}}+i\vec u_{\mathrm r}q_{\mathrm{vect}})=\cosh q_{\mathrm{sc}}\cosh q_{\mathrm{vect}}+i\vec u_{\mathrm r}\sinh q_{\mathrm{sc}}\sinh q_{\mathrm{vect}},
 $$
 
 $$
-\sinh(q_{\blacktriangle}+i\vec u_{\mathrm r}q_{\blacktriangledown})=\sinh q_{\blacktriangle}\cosh q_{\blacktriangledown}+i\vec u_{\mathrm r}\cosh q_{\blacktriangle}\sinh q_{\blacktriangledown}.
+\sinh(q_{\mathrm{sc}}+i\vec u_{\mathrm r}q_{\mathrm{vect}})=\sinh q_{\mathrm{sc}}\cosh q_{\mathrm{vect}}+i\vec u_{\mathrm r}\cosh q_{\mathrm{sc}}\sinh q_{\mathrm{vect}}.
 $$
 
 ### The Relation Between the Two
@@ -626,7 +626,7 @@ $$
 \{(\lambda_1,\lambda_2):\lambda_1=\lambda_2\},
 $$
 
-that is $Q_{\blacktriangledown}=0$, while the split-complex plane is the real pair $Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{R}$, that is $\lambda_1,\lambda_2\in\mathbb{R}$.
+that is $Q_{\mathrm{vect}}=0$, while the split-complex plane is the real pair $Q_{\mathrm{sc}},Q_{\mathrm{vect}}\in\mathbb{R}$, that is $\lambda_1,\lambda_2\in\mathbb{R}$.
 
 The two planes therefore test different degenerations of the same pair of complex functions: the complex line sets the two eigenvalues equal, and the split-complex plane makes them real and independent.
 
@@ -634,7 +634,7 @@ The two planes therefore test different degenerations of the same pair of comple
 
 Every elementary function of a reduced biquaternion variable is a pair of ordinary complex functions of the two eigenvalues $\lambda_1=Q_+$ and $\lambda_2=Q_-$, written in the idempotent basis. The exponential is
 $$
-\exp(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})=\exp(Q_{\blacktriangle})\bigl(\cosh Q_{\blacktriangledown}+i\vec u_{\mathrm r}\sinh Q_{\blacktriangledown}\bigr),
+\exp(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})=\exp(Q_{\mathrm{sc}})\bigl(\cosh Q_{\mathrm{vect}}+i\vec u_{\mathrm r}\sinh Q_{\mathrm{vect}}\bigr),
 $$
 and the functional equation holds for all arguments because the algebra is commutative. Its kernel is the rank-two lattice $2\pi i(\mathbb{Z}\Pi_+\oplus\mathbb{Z}\Pi_-)$, and its image is the whole group of invertibles.
 
@@ -652,10 +652,10 @@ The trigonometric and hyperbolic functions are read at the two eigenvalues. Thei
 | Result | Statement |
 |---|---|
 | Regimes | distinct unit, zero divisor, scalar; the algebra is reduced, so there is no nilpotent regime |
-| Spectrum | $\sigma(\breve Q)=\{\lambda_1,\lambda_2\}=\{Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown}\}$ |
+| Spectrum | $\sigma(\breve Q)=\{\lambda_1,\lambda_2\}=\{Q_{\mathrm{sc}}+Q_{\mathrm{vect}},Q_{\mathrm{sc}}-Q_{\mathrm{vect}}\}$ |
 | Eigenprojections | $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$ |
 | Idempotent Principle | $f(\breve Q)=f(\lambda_1)\Pi_++f(\lambda_2)\Pi_-$ for every complex power series |
-| Exponential | $\exp\breve Q=\exp(\lambda_1)\Pi_++\exp(\lambda_2)\Pi_-=\exp Q_{\blacktriangle}(\cosh Q_{\blacktriangledown}+i\vec u_{\mathrm r}\sinh Q_{\blacktriangledown})$ |
+| Exponential | $\exp\breve Q=\exp(\lambda_1)\Pi_++\exp(\lambda_2)\Pi_-=\exp Q_{\mathrm{sc}}(\cosh Q_{\mathrm{vect}}+i\vec u_{\mathrm r}\sinh Q_{\mathrm{vect}})$ |
 | Kernel and image | $\ker\exp=2\pi i(\mathbb{Z}\Pi_+\oplus\mathbb{Z}\Pi_-)\cong\mathbb{Z}^{2}$; $\operatorname{im}\exp={\mathbb{B}_{\mathrm{red}}}^{\times}$ |
 | Logarithm | $\operatorname{Log}\breve Q=\frac{\operatorname{Log}\lambda_1+\operatorname{Log}\lambda_2}{2}+i\vec u_{\mathrm r}\frac{\operatorname{Log}\lambda_1-\operatorname{Log}\lambda_2}{2}$ on the invertibles |
 | Principal domain | every eigenvalue has imaginary part in $(-\pi,\pi]$; $\exp:D\to{\mathbb{B}_{\mathrm{red}}}^{\times}$ is bijective |
@@ -673,13 +673,13 @@ The trigonometric and hyperbolic functions are read at the two eigenvalues. Thei
 
 | Function | Value | Domain |
 |---|---|---|
-| $\exp\breve Q$ | $\exp(Q_{\blacktriangle})(\cosh Q_{\blacktriangledown}+i\vec u_{\mathrm r}\sinh Q_{\blacktriangledown})$ | all $\breve Q$ |
+| $\exp\breve Q$ | $\exp(Q_{\mathrm{sc}})(\cosh Q_{\mathrm{vect}}+i\vec u_{\mathrm r}\sinh Q_{\mathrm{vect}})$ | all $\breve Q$ |
 | $\operatorname{Log}\breve Q$ | $\frac{\operatorname{Log}\lambda_1+\operatorname{Log}\lambda_2}{2}+i\vec u_{\mathrm r}\frac{\operatorname{Log}\lambda_1-\operatorname{Log}\lambda_2}{2}$ | the invertibles |
 | $\breve Q^{s}$ | $\exp(s\operatorname{Log}\breve Q+s\kappa)$ with $\kappa\in\ker\exp$ | the invertibles, with a branch choice |
-| $\sin\breve Q$ | $\sin Q_{\blacktriangle}\cos Q_{\blacktriangledown}+i\vec u_{\mathrm r}\cos Q_{\blacktriangle}\sin Q_{\blacktriangledown}$ | all $\breve Q$ |
-| $\cos\breve Q$ | $\cos Q_{\blacktriangle}\cos Q_{\blacktriangledown}-i\vec u_{\mathrm r}\sin Q_{\blacktriangle}\sin Q_{\blacktriangledown}$ | all $\breve Q$ |
-| $\sinh\breve Q$ | $\sinh Q_{\blacktriangle}\cosh Q_{\blacktriangledown}+i\vec u_{\mathrm r}\cosh Q_{\blacktriangle}\sinh Q_{\blacktriangledown}$ | all $\breve Q$ |
-| $\cosh\breve Q$ | $\cosh Q_{\blacktriangle}\cosh Q_{\blacktriangledown}+i\vec u_{\mathrm r}\sinh Q_{\blacktriangle}\sinh Q_{\blacktriangledown}$ | all $\breve Q$ |
+| $\sin\breve Q$ | $\sin Q_{\mathrm{sc}}\cos Q_{\mathrm{vect}}+i\vec u_{\mathrm r}\cos Q_{\mathrm{sc}}\sin Q_{\mathrm{vect}}$ | all $\breve Q$ |
+| $\cos\breve Q$ | $\cos Q_{\mathrm{sc}}\cos Q_{\mathrm{vect}}-i\vec u_{\mathrm r}\sin Q_{\mathrm{sc}}\sin Q_{\mathrm{vect}}$ | all $\breve Q$ |
+| $\sinh\breve Q$ | $\sinh Q_{\mathrm{sc}}\cosh Q_{\mathrm{vect}}+i\vec u_{\mathrm r}\cosh Q_{\mathrm{sc}}\sinh Q_{\mathrm{vect}}$ | all $\breve Q$ |
+| $\cosh\breve Q$ | $\cosh Q_{\mathrm{sc}}\cosh Q_{\mathrm{vect}}+i\vec u_{\mathrm r}\sinh Q_{\mathrm{sc}}\sinh Q_{\mathrm{vect}}$ | all $\breve Q$ |
 | $\tan\breve Q$ | $\sin\breve Q/\cos\breve Q$ | $\cos\breve Q$ an invertible element |
 | $\cot\breve Q$ | $\cos\breve Q/\sin\breve Q$ | $\sin\breve Q$ an invertible element |
 | $\tanh\breve Q$ | $\sinh\breve Q/\cosh\breve Q$ | $\cosh\breve Q$ an invertible element |
@@ -695,36 +695,36 @@ The table compares the elementary functions across the three algebras; in the bi
 | Feature | Split-complex | Reduced biquaternion | Biquaternion |
 |---|---|---|---|
 | Algebra | $\mathbb{R}[x]/(x^2-1)\cong\mathbb{R}\times\mathbb{R}$ | $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$ | $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$ |
-| Element | $Q=q+i\vec u_{\mathrm r}q'$ | $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | $\tilde Q=Q_te_t+\vec Q$ |
-| Eigenvalues | $\lambda_\pm=q\pm q'$ | $\lambda_1=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $\lambda_2=Q_{\blacktriangle}-Q_{\blacktriangledown}$ | $\lambda_\pm=Q_t\pm iB$ |
+| Element | $Q=q+i\vec u_{\mathrm r}q'$ | $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | $\tilde Q=Q_te_t+\vec Q$ |
+| Eigenvalues | $\lambda_\pm=q\pm q'$ | $\lambda_1=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$, $\lambda_2=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ | $\lambda_\pm=Q_t\pm iB$ |
 | Spectral calculus | $\digamma_{\mathrm{fun}}(Q)=\digamma_{\mathrm{fun}}(\lambda_+)\Pi_++\digamma_{\mathrm{fun}}(\lambda_-)\Pi_-$ | $f(\breve Q)=f(\lambda_1)\Pi_++f(\lambda_2)\Pi_-$ | $f(\tilde Q)=f(\lambda_+)\tilde\Pi_{\mathrm{id},+}+f(\lambda_-)\tilde\Pi_{\mathrm{id},-}$ if $B\neq0$; truncated if $B=0$ |
-| Exponential | $\exp q(\cosh q'+i\vec u_{\mathrm r}\sinh q')$ | $\exp Q_{\blacktriangle}(\cosh Q_{\blacktriangledown}+i\vec u_{\mathrm r}\sinh Q_{\blacktriangledown})$ | $\exp Q_t(\cos B\,e_t+\sin B\,\vec U)$ if $B\neq0$; $\exp Q_t(e_t+\vec Q)$ if $B=0$ |
+| Exponential | $\exp q(\cosh q'+i\vec u_{\mathrm r}\sinh q')$ | $\exp Q_{\mathrm{sc}}(\cosh Q_{\mathrm{vect}}+i\vec u_{\mathrm r}\sinh Q_{\mathrm{vect}})$ | $\exp Q_t(\cos B\,e_t+\sin B\,\vec U)$ if $B\neq0$; $\exp Q_t(e_t+\vec Q)$ if $B=0$ |
 | Kernel | $\{0\}$ | $2\pi i(\mathbb{Z}\Pi_+\oplus\mathbb{Z}\Pi_-)$ | diagonalisable elements with eigenvalues in $2\pi i\mathbb{Z}$; not a subgroup |
 | Image | $F=\{\lambda_\pm>0\}$ | $\{\lambda_1\lambda_2\neq0\}$ | $\{\langle\tilde Q\rangle_{\natural}\neq0\}$ |
 | Logarithm domain | $q>\lvert q'\rvert$ | $\lambda_1\lambda_2\neq0$ | $\langle\tilde Q\rangle_{\natural}\neq0$ |
 | Logarithm | $\log\lambda_+\Pi_++\log\lambda_-\Pi_-$ | $\log\lambda_1\Pi_++\log\lambda_2\Pi_-$ | $\mu_+\tilde\Pi_{\mathrm{id},+}+\mu_-\tilde\Pi_{\mathrm{id},-}$, $\mu_\pm=\operatorname{Log}\lambda_\pm+2\pi i k_\pm$; Jordan formula if $B=0$ |
 | Powers | $Q^P=\lambda_+^P\Pi_++\lambda_-^P\Pi_-$, $P\in\mathbb{R}$, single-valued | $\breve Q^s=\lambda_1^s\Pi_++\lambda_2^s\Pi_-$, multivalued for non-integer $s$ | $\tilde Q^\alpha=\exp(\alpha\operatorname{Log}\tilde Q)$, multivalued; continuous families on the scalar axis |
 | Square roots | $4$, $2$, $1$ or $0$, by the signs of $\lambda_\pm$ | $4$ for an invertible element, $2$ for a zero divisor, $1$ for $0$ | $4$ for a generic unit, $2$ for a zero divisor or a Jordan unit, none for a nonzero nilpotent, a continuous family in the scalar case |
-| Trigonometric | $\sin q\cos q'+i\vec u_{\mathrm r}\cos q\sin q'$ | $\sin Q_{\blacktriangle}\cos Q_{\blacktriangledown}+i\vec u_{\mathrm r}\cos Q_{\blacktriangle}\sin Q_{\blacktriangledown}$ | $\sin Q_t\cosh B\,e_t+\cos Q_t\sinh B\,\vec U$ |
-| Hyperbolic | $\sinh q\cosh q'+i\vec u_{\mathrm r}\cosh q\sinh q'$ | $\sinh Q_{\blacktriangle}\cosh Q_{\blacktriangledown}+i\vec u_{\mathrm r}\cosh Q_{\blacktriangle}\sinh Q_{\blacktriangledown}$ | $\sinh Q_t\cos B\,e_t+\cosh Q_t\sin B\,\vec U$ |
+| Trigonometric | $\sin q\cos q'+i\vec u_{\mathrm r}\cos q\sin q'$ | $\sin Q_{\mathrm{sc}}\cos Q_{\mathrm{vect}}+i\vec u_{\mathrm r}\cos Q_{\mathrm{sc}}\sin Q_{\mathrm{vect}}$ | $\sin Q_t\cosh B\,e_t+\cos Q_t\sinh B\,\vec U$ |
+| Hyperbolic | $\sinh q\cosh q'+i\vec u_{\mathrm r}\cosh q\sinh q'$ | $\sinh Q_{\mathrm{sc}}\cosh Q_{\mathrm{vect}}+i\vec u_{\mathrm r}\cosh Q_{\mathrm{sc}}\sinh Q_{\mathrm{vect}}$ | $\sinh Q_t\cos B\,e_t+\cosh Q_t\sin B\,\vec U$ |
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{B}_{\mathrm{red}}$ | the reduced biquaternion algebra, basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ with $i^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=+1$, $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$ |
-| $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | an element, $Q_{\blacktriangle}$ scalar part, $Q_{\blacktriangledown}$ split part |
+| $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | an element, $Q_{\mathrm{sc}}$ scalar part, $Q_{\mathrm{vect}}$ split part |
 | $Q_{+}$, $Q_{-}$ | the eigenvalues $\lambda_1=Q_+$, $\lambda_2=Q_-$, read also as idempotent coordinates |
 | $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the central idempotents, $\breve Q=\lambda_1\Pi_++\lambda_2\Pi_-$ |
 | $\lambda_1,\lambda_2$ | the eigenvalues, $\lambda_1=Q_+$, $\lambda_2=Q_-$ |
-| $\bar{\breve Q}=\bar Q_{\blacktriangle}+i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$ | the bar |
-| $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$ | the reduced norm |
-| $\langle\breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\blacktriangle}\rvert^{2}+\lvert Q_{\blacktriangledown}\rvert^{2}$ | the squared Euclidean norm |
-| $\breve Q_{\log}=Q_{\log\blacktriangle}+i\vec u_{\mathrm r}Q_{\log\blacktriangledown}$ | a logarithm, with $Q_{\log\blacktriangle}=q_{\log\blacktriangle}+iq'_{\log\blacktriangle}=\ln\varrho+i\alpha$ and $Q_{\log\blacktriangledown}=q_{\log\blacktriangledown}+iq'_{\log\blacktriangledown}=\theta_{\mathrm{bst}}+i\beta$ |
-| $q_{\log\blacktriangle},q'_{\log\blacktriangle},q_{\log\blacktriangledown},q'_{\log\blacktriangledown}$ | the four real components of the logarithm: $\ln\varrho,\alpha,\theta_{\mathrm{bst}},\beta$ |
-| $\exp\breve Q=\exp(Q_{\blacktriangle})(\cosh Q_{\blacktriangledown}+i\vec u_{\mathrm r}\sinh Q_{\blacktriangledown})$ | the exponential |
+| $\bar{\breve Q}=\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$ | the bar |
+| $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$ | the reduced norm |
+| $\langle\breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\mathrm{sc}}\rvert^{2}+\lvert Q_{\mathrm{vect}}\rvert^{2}$ | the squared Euclidean norm |
+| $\breve Q_{\log}=Q_{\log\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\log\mathrm{vect}}$ | a logarithm, with $Q_{\log\mathrm{sc}}=q_{\log\mathrm{sc}}+iq'_{\log\mathrm{sc}}=\ln\varrho+i\alpha$ and $Q_{\log\mathrm{vect}}=q_{\log\mathrm{vect}}+iq'_{\log\mathrm{vect}}=\theta_{\mathrm{bst}}+i\beta$ |
+| $q_{\log\mathrm{sc}},q'_{\log\mathrm{sc}},q_{\log\mathrm{vect}},q'_{\log\mathrm{vect}}$ | the four real components of the logarithm: $\ln\varrho,\alpha,\theta_{\mathrm{bst}},\beta$ |
+| $\exp\breve Q=\exp(Q_{\mathrm{sc}})(\cosh Q_{\mathrm{vect}}+i\vec u_{\mathrm r}\sinh Q_{\mathrm{vect}})$ | the exponential |
 | $\operatorname{Log}\breve Q$ | the principal logarithm |
-| $D$ | the principal diamond $\lvert\operatorname{Im}Q_{\log\blacktriangle}\rvert+\lvert\operatorname{Im}Q_{\log\blacktriangledown}\rvert\le\pi$ |
+| $D$ | the principal diamond $\lvert\operatorname{Im}Q_{\log\mathrm{sc}}\rvert+\lvert\operatorname{Im}Q_{\log\mathrm{vect}}\rvert\le\pi$ |
 | $2\pi i\mathbb{Z}\oplus\pi i(1+i\vec u_{\mathrm r})\mathbb{Z}$ | the kernel of the exponential |
 | $\mathcal{P}_{\sin}$ | $\pi\mathbb{Z}(1+i\vec u_{\mathrm r})\oplus\pi\mathbb{Z}(1-i\vec u_{\mathrm r})$, the period lattice of $\sin$ and $\cos$ |
 | $\mathcal{P}_{\sinh}$ | $\pi i\mathbb{Z}(1+i\vec u_{\mathrm r})\oplus\pi i\mathbb{Z}(1-i\vec u_{\mathrm r})=\ker\exp$, the period lattice of $\sinh$ and $\cosh$ |

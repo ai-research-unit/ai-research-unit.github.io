@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article treats the iteration of polynomial maps $F:\mathbb C^{2}\to\mathbb C^{2}$: the filled Julia set, the Julia set, the Fatou set, the degree growth and the dynamical degree, the Hénon maps cited to Duo-Complex Numbers, and the exceptional case of polynomial automorphisms. The space is *The Complex Two-Dimensional Space*; the automorphisms are *The Affine and Polynomial Automorphisms of $\mathbb{C}^{2}$*; the Hénon maps are *The Hénon Maps* in Duo-Complex Numbers. The general theory is *Complex Dynamics in Several Variables* and *Polynomial Automorphisms*.
+This article treats the iteration of polynomial maps $F:\mathbb C^{2}\to\mathbb C^{2}$: the filled Julia set, the Julia set, the Fatou set, the degree growth and the dynamical degree, the Hénon maps of $\mathbb{C}^{2}$, and the exceptional case of polynomial automorphisms. The space is *The Complex Two-Dimensional Space*; the automorphisms are *The Affine and Polynomial Automorphisms of $\mathbb{C}^{2}$*; the Hénon maps are *The Hénon Maps*. The general theory is *Complex Dynamics in Several Variables* and *Polynomial Automorphisms*.
 
 **Iteration of a polynomial map in two complex variables produces filled Julia sets; for a Hénon map the degree grows exponentially, while for an elementary automorphism it grows polynomially.**
 

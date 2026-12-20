@@ -18,7 +18,7 @@ This article treats the $(p,q)$-forms and the Dolbeault complex, the $\bar\parti
 
 **Definition.** Let $D\subset\mathbb{C}^2$ be open. A **form of type $(p,q)$** on $D$ is a sum of terms
 $$
-f\,dQ_{I}\wedge d\overline{Q}_{J},\qquad I,J\subseteq\{\blacktriangle,\blacktriangledown\},\quad \lvert I\rvert=p,\ \lvert J\rvert=q,
+f\,dQ_{I}\wedge d\overline{Q}_{J},\qquad I,J\subseteq\{1,2\},\quad \lvert I\rvert=p,\ \lvert J\rvert=q,
 $$
 with $f\in C^\infty(D)$. The space of such forms is $\Omega^{p,q}(D)$, and
 $$
@@ -39,8 +39,8 @@ of dimensions $1,2,2,4,1,1,2,2,1$.
 
 **Definition.** The **Dolbeault operators** are
 $$
-\partial f=\frac{\partial f}{\partial Q_{\blacktriangle}}\,dQ_{\blacktriangle}+\frac{\partial f}{\partial Q_{\blacktriangledown}}\,dQ_{\blacktriangledown},\qquad
-\bar\partial f=\frac{\partial f}{\partial\overline{Q}_{\blacktriangle}}\,d\overline{Q}_{\blacktriangle}+\frac{\partial f}{\partial\overline{Q}_{\blacktriangledown}}\,d\overline{Q}_{\blacktriangledown},
+\partial f=\frac{\partial f}{\partial Q_1}\,dQ_1+\frac{\partial f}{\partial Q_2}\,dQ_2,\qquad
+\bar\partial f=\frac{\partial f}{\partial\overline{Q}_1}\,d\overline{Q}_1+\frac{\partial f}{\partial\overline{Q}_2}\,d\overline{Q}_2,
 $$
 extended to forms by linearity and the Leibniz rule with the sign $(-1)^{p+q}$ for a form of type $(p,q)$.
 
@@ -51,7 +51,7 @@ $$
 
 *Proof.* The bidegree is read on the definition. The squares vanish because the partial derivatives commute and the wedge product of a repeated differential is zero; the last identity is $d^2=0$ for $d=\partial+\bar\partial$, separated by bidegree.
 
-**Remark (the real and the holomorphic reading).** A function is holomorphic exactly when $\bar\partial f=0$, which is the Cauchy–Riemann system of *Analysis on $\mathbb{C}^2$*. **A $(0,1)$-form is the datum of the $\bar\partial$-problem**, and a $(1,0)$-form is the datum of a holomorphic differential; the two are conjugate, and the real forms are the fixed points of the conjugation that exchanges $dQ_{\blacktriangle}$ with $d\overline{Q}_{\blacktriangle}$, and $dQ_{\blacktriangledown}$ with $d\overline{Q}_{\blacktriangledown}$.
+**Remark (the real and the holomorphic reading).** A function is holomorphic exactly when $\bar\partial f=0$, which is the Cauchy–Riemann system of *Analysis on $\mathbb{C}^2$*. **A $(0,1)$-form is the datum of the $\bar\partial$-problem**, and a $(1,0)$-form is the datum of a holomorphic differential; the two are conjugate, and the real forms are the fixed points of the conjugation that exchanges $dQ_1$ with $d\overline{Q}_1$, and $dQ_2$ with $d\overline{Q}_2$.
 
 ## The Dolbeault Complex
 
@@ -86,19 +86,19 @@ the sheaf cohomology of $D$ with coefficients in the sheaf $\Omega^p$ of holomor
 
 **Theorem (the $\bar\partial$-Poincaré lemma).** Let $\Delta(Q_0,r)\subset\mathbb{C}^2$ be a polydisc and let
 $$
-g=g_{\blacktriangle}\,d\overline{Q}_{\blacktriangle}+g_{\blacktriangledown}\,d\overline{Q}_{\blacktriangledown}
+g=g_1\,d\overline{Q}_1+g_2\,d\overline{Q}_2
 $$
 be a $C^\infty$ $(0,1)$-form on $\Delta(a,r)$ with $\bar\partial g=0$. Then there is $u\in C^\infty(\Delta(a,r))$ with $\bar\partial u=g$.
 
 *Proof.* The integrability condition is
 $$
-\frac{\partial g_{\blacktriangledown}}{\partial\overline{Q}_{\blacktriangle}}=\frac{\partial g_{\blacktriangle}}{\partial\overline{Q}_{\blacktriangledown}}.
+\frac{\partial g_2}{\partial\overline{Q}_1}=\frac{\partial g_1}{\partial\overline{Q}_2}.
 $$
-By the one-variable $\bar\partial$-Poincaré lemma on the disc in the $Q_{\blacktriangle}$ direction, with $Q_{\blacktriangledown}$ as a parameter, there is $u_1$ with $\partial u_1/\partial\overline{Q}_{\blacktriangle}=g_{\blacktriangle}$; the solution is given by the Cauchy–Green integral and depends smoothly on the parameter. Then
+By the one-variable $\bar\partial$-Poincaré lemma on the disc in the $Q_1$ direction, with $Q_2$ as a parameter, there is $u_1$ with $\partial u_1/\partial\overline{Q}_1=g_1$; the solution is given by the Cauchy–Green integral and depends smoothly on the parameter. Then
 $$
-\bar\partial u_1-g=\Bigl(\frac{\partial u_1}{\partial\overline{Q}_{\blacktriangledown}}-g_{\blacktriangledown}\Bigr)d\overline{Q}_{\blacktriangledown}=h\,d\overline{Q}_{\blacktriangledown},
+\bar\partial u_1-g=\Bigl(\frac{\partial u_1}{\partial\overline{Q}_2}-g_2\Bigr)d\overline{Q}_2=h\,d\overline{Q}_2,
 $$
-and $h$ is holomorphic in $Q_{\blacktriangle}$, because $\bar\partial(h\,d\overline{Q}_{\blacktriangledown})=0$ and $\bar\partial g=0$ give $\partial h/\partial\overline{Q}_{\blacktriangle}=0$. The one-variable lemma in the $Q_{\blacktriangledown}$ direction, applied with the holomorphic parameter $Q_{\blacktriangle}$, gives $v$ with $\partial v/\partial\overline{Q}_{\blacktriangledown}=h$ and $v$ holomorphic in $Q_{\blacktriangle}$. Then $u=u_1-v$ satisfies $\bar\partial u=g$.
+and $h$ is holomorphic in $Q_1$, because $\bar\partial(h\,d\overline{Q}_2)=0$ and $\bar\partial g=0$ give $\partial h/\partial\overline{Q}_1=0$. The one-variable lemma in the $Q_2$ direction, applied with the holomorphic parameter $Q_1$, gives $v$ with $\partial v/\partial\overline{Q}_2=h$ and $v$ holomorphic in $Q_1$. Then $u=u_1-v$ satisfies $\bar\partial u=g$.
 
 **Corollary (the general bidegree).** On a polydisc, every $\bar\partial$-closed $(p,q)$-form with $q\ge1$ is $\bar\partial$-exact.
 
@@ -113,13 +113,13 @@ and $h$ is holomorphic in $Q_{\blacktriangle}$, because $\bar\partial(h\,d\overl
 **Definition.** For $Q,\varkappa_{\mathrm{crd}}\in\mathbb{C}^2$ with $\varkappa_{\mathrm{crd}}\neq Q$, the **Bochner–Martinelli kernel** is
 $$
 K_{BM}(Q,\varkappa_{\mathrm{crd}})=\frac{1}{(2\pi i)^2}\,
-\frac{(\bar\varkappa_{\mathrm{crd},\blacktriangle}-\bar Q_{\blacktriangle})\,d\bar\varkappa_{\mathrm{crd},\blacktriangledown}-(\bar\varkappa_{\mathrm{crd},\blacktriangledown}-\bar Q_{\blacktriangledown})\,d\bar\varkappa_{\mathrm{crd},\blacktriangle}}{\lVert\varkappa_{\mathrm{crd}}-Q\rVert^4}
-\wedge d\varkappa_{\mathrm{crd},\blacktriangle}\wedge d\varkappa_{\mathrm{crd},\blacktriangledown}.
+\frac{(\bar\varkappa_{\mathrm{crd},1}-\bar Q_1)\,d\bar\varkappa_{\mathrm{crd},2}-(\bar\varkappa_{\mathrm{crd},2}-\bar Q_2)\,d\bar\varkappa_{\mathrm{crd},1}}{\lVert\varkappa_{\mathrm{crd}}-Q\rVert^4}
+\wedge d\varkappa_{\mathrm{crd},1}\wedge d\varkappa_{\mathrm{crd},2}.
 $$
 
 **Proposition (the bidegree and the singularity).** The kernel is a form of type $(2,1)$ in $\varkappa_{\mathrm{crd}}$, of real degree $3$. Near the diagonal $\varkappa_{\mathrm{crd}}=Q$ its numerator vanishes to first order and its denominator is of order $\lVert\varkappa_{\mathrm{crd}}-Q\rVert^4$, so the kernel is of order $\lVert\varkappa_{\mathrm{crd}}-Q\rVert^{-3}$; the angular factor in the numerator has zero mean, so the boundary integral is defined as a Cauchy principal value.
 
-*Proof.* The numerator is a $(0,1)$-form and $d\varkappa_{\mathrm{crd},\blacktriangle}\wedge d\varkappa_{\mathrm{crd},\blacktriangledown}$ is a $(2,0)$-form, so the type is $(2,1)$. The numerator is a sum of terms linear in $\bar\varkappa_{\mathrm{crd},\blacktriangle}-\bar Q_{\blacktriangle}$ and $\bar\varkappa_{\mathrm{crd},\blacktriangledown}-\bar Q_{\blacktriangledown}$, and the denominator is the square of the squared norm; the quotient is of order $\lVert\varkappa_{\mathrm{crd}}-Q\rVert^{-3}$.
+*Proof.* The numerator is a $(0,1)$-form and $d\varkappa_{\mathrm{crd},1}\wedge d\varkappa_{\mathrm{crd},2}$ is a $(2,0)$-form, so the type is $(2,1)$. The numerator is a sum of terms linear in $\bar\varkappa_{\mathrm{crd},1}-\bar Q_1$ and $\bar\varkappa_{\mathrm{crd},2}-\bar Q_2$, and the denominator is the square of the squared norm; the quotient is of order $\lVert\varkappa_{\mathrm{crd}}-Q\rVert^{-3}$.
 
 **Theorem (the one-variable reduction).** For $n=1$ the same formula reduces to the Cauchy kernel,
 $$
@@ -128,7 +128,7 @@ $$
 
 *Proof.* In one variable the numerator is $(\bar\varkappa_{\mathrm{crd}}-\bar z)\,d\varkappa_{\mathrm{crd}}$ and the denominator is $\lvert\varkappa_{\mathrm{crd}}-z\rvert^2=(\varkappa_{\mathrm{crd}}-z)(\bar\varkappa_{\mathrm{crd}}-\bar z)$, so the quotient is $d\varkappa_{\mathrm{crd}}/(\varkappa_{\mathrm{crd}}-z)$ times $1/(2\pi i)$.
 
-**Remark (why the kernel is not holomorphic).** The numerator contains $\bar\varkappa_{\mathrm{crd},\blacktriangle}-\bar Q_{\blacktriangle}$ and $\bar\varkappa_{\mathrm{crd},\blacktriangledown}-\bar Q_{\blacktriangledown}$, so the kernel is not holomorphic in $\varkappa_{\mathrm{crd}}$. **It cannot be replaced by a kernel holomorphic in $\varkappa_{\mathrm{crd}}$ alone**: the boundary of a domain in $\mathbb{C}^2$ has real dimension three, while a holomorphic $2$-form integrates over a real two-dimensional set, so the one-variable contour integral has no direct analogue over the whole boundary. The Bochner–Martinelli kernel is the replacement, and its non-holomorphicity is exactly what allows it to reproduce a function from data on a three-dimensional boundary.
+**Remark (why the kernel is not holomorphic).** The numerator contains $\bar\varkappa_{\mathrm{crd},1}-\bar Q_1$ and $\bar\varkappa_{\mathrm{crd},2}-\bar Q_2$, so the kernel is not holomorphic in $\varkappa_{\mathrm{crd}}$. **It cannot be replaced by a kernel holomorphic in $\varkappa_{\mathrm{crd}}$ alone**: the boundary of a domain in $\mathbb{C}^2$ has real dimension three, while a holomorphic $2$-form integrates over a real two-dimensional set, so the one-variable contour integral has no direct analogue over the whole boundary. The Bochner–Martinelli kernel is the replacement, and its non-holomorphicity is exactly what allows it to reproduce a function from data on a three-dimensional boundary.
 
 ## The Bochner–Martinelli Formula
 
@@ -253,7 +253,7 @@ On a polydisc the $\bar\partial$-Poincaré lemma holds: every $\bar\partial$-clo
 
 ## Further Reading
 
-- [Duo-Complex Numbers](duo-complex-numbers.html), for the space and the coordinates.
+- [The Complex Two-Dimensional Space](the-complex-two-dimensional-space.html), for the space and the coordinates.
 - [Analysis on $\mathbb{C}^2$](analysis-on-c2.html), the earlier article, for the Cauchy–Riemann equations, the polydisc and the Cauchy formula.
 - [The Ball and the Bicylinder in $\mathbb{C}^2$](the-ball-and-the-bicylinder-in-c2.html), the previous article, for the model domains and their boundaries.
 - [Harmonic Analysis on $\mathbb{C}^2$](harmonic-analysis-on-c2.html), the next article, for the Fourier transform and the Laplacian.

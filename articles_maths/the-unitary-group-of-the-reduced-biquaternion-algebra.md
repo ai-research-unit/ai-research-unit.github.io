@@ -2,19 +2,19 @@
 
 ## Introduction
 
-The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ of basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, with idempotent coordinates $(Q_{+},Q_{-})=(Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown})$ and element $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$. Its star ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$ acts by $\breve Q^{*}=\bar Q_{\blacktriangle}-i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$, that is by $(Q_{+},Q_{-})\mapsto(\bar Q_{-},\bar Q_{+})$, and it carries two Hermitian forms: the plain sesquilinear form
+The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ of basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, with idempotent coordinates $(Q_{+},Q_{-})=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}},Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$ and element $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$. Its star ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$ acts by $\breve Q^{*}=\bar Q_{\mathrm{sc}}-i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$, that is by $(Q_{+},Q_{-})\mapsto(\bar Q_{-},\bar Q_{+})$, and it carries two Hermitian forms: the plain sesquilinear form
 
 $$
-\langle \breve Q_{1},\breve Q_{2}\rangle_{*}=\mathrm{Sc}(\breve Q_{1}\breve Q_{2}^{*})=Q_{1\blacktriangle}\bar Q_{2\blacktriangle}-Q_{1\blacktriangledown}\bar Q_{2\blacktriangledown},
+\langle \breve Q_{1},\breve Q_{2}\rangle_{*}=\mathrm{Sc}(\breve Q_{1}\breve Q_{2}^{*})=Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}},
 $$
 
-whose quadratic form is $\langle \breve Q\rangle_{*}=|Q_{\blacktriangle}|^{2}-|Q_{\blacktriangledown}|^{2}$, indefinite of real inertia $(2,2)$, and the tessarine sesquilinear form
+whose quadratic form is $\langle \breve Q\rangle_{*}=|Q_{\mathrm{sc}}|^{2}-|Q_{\mathrm{vect}}|^{2}$, indefinite of real inertia $(2,2)$, and the tessarine sesquilinear form
 
 $$
-\langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}*}=\mathrm{Sc}(\breve Q_{\mathrm{ts},1}\breve Q_{2}^{*})=Q_{1\blacktriangle}\bar Q_{2\blacktriangle}+Q_{1\blacktriangledown}\bar Q_{2\blacktriangledown},
+\langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}*}=\mathrm{Sc}(\breve Q_{\mathrm{ts},1}\breve Q_{2}^{*})=Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}},
 $$
 
-whose quadratic form is $\langle \breve Q\rangle_{\mathrm{ts}*}=|Q_{\blacktriangle}|^{2}+|Q_{\blacktriangledown}|^{2}=\mathrm{Sc}(\breve Q_{\mathrm{ts}}\breve Q^{*})$, positive definite. The **$*$-unitary group** of the algebra is the group of invertibles that leave a Hermitian form invariant; because the algebra is a direct product of two complex lines, that group splits into two circles, and everything the article says about it follows from the coordinates.
+whose quadratic form is $\langle \breve Q\rangle_{\mathrm{ts}*}=|Q_{\mathrm{sc}}|^{2}+|Q_{\mathrm{vect}}|^{2}=\mathrm{Sc}(\breve Q_{\mathrm{ts}}\breve Q^{*})$, positive definite. The **$*$-unitary group** of the algebra is the group of invertibles that leave a Hermitian form invariant; because the algebra is a direct product of two complex lines, that group splits into two circles, and everything the article says about it follows from the coordinates.
 
 The classical $*$-unitary condition reads $P_{\mathrm{ts}}P^{*}=1$, and in the idempotent coordinates it is the pair of unit-modulus conditions $|p|=|q|=1$: the $*$-unitary group of the definite form is the compact torus $\mathbb{T}^{2}$, the maximal compact subgroup of the group of invertibles. The $*$-unitary group of the indefinite form is the complementary graph group $\{p\bar q=1\}\cong\mathbb{C}^{\times}$, non-compact. The two are the compact and the split object of the algebra, they meet in a circle, and the group of invertibles retracts onto both, with different homotopy meaning: onto the torus as the maximal compact subgroup, onto the split group as a projection with non-contractible fibres.
 
@@ -144,7 +144,7 @@ one in each idempotent line, based at the unit $1$; they commute, and every loop
 
 ## Worked Examples
 
-**A $*$-unitary element and a split element.** The element $\Pi_++i\Pi_-$ has $p=1$ and $q=i$, so it is $*$-unitary and its topological norm is $\langle\cdot\rangle_{\mathrm{ts}*}=1$; it is invertible, since $\langle\cdot\rangle_{\mathrm{ts}}=i\neq0$, and it is nevertheless isotropic for the indefinite form, because $Q_{\blacktriangle}=\tfrac12(1+i)$ and $Q_{\blacktriangledown}=\tfrac12(1-i)$ have equal moduli and $\langle\cdot,\cdot\rangle_{*}=0$. The null set of $\langle\cdot\rangle_{*}$ therefore contains units, and is not the set of zero divisors. The element $2\Pi_++\tfrac12\Pi_-$ has $\langle\cdot\rangle_{\mathrm{ts}}=1$, so it is a non-compact versor, with $\langle\cdot\rangle_{\mathrm{ts}*}=\tfrac12(4+\tfrac14)=\tfrac{17}{8}$, and it lies outside the $*$-unitary torus.
+**A $*$-unitary element and a split element.** The element $\Pi_++i\Pi_-$ has $p=1$ and $q=i$, so it is $*$-unitary and its topological norm is $\langle\cdot\rangle_{\mathrm{ts}*}=1$; it is invertible, since $\langle\cdot\rangle_{\mathrm{ts}}=i\neq0$, and it is nevertheless isotropic for the indefinite form, because $Q_{\mathrm{sc}}=\tfrac12(1+i)$ and $Q_{\mathrm{vect}}=\tfrac12(1-i)$ have equal moduli and $\langle\cdot,\cdot\rangle_{*}=0$. The null set of $\langle\cdot\rangle_{*}$ therefore contains units, and is not the set of zero divisors. The element $2\Pi_++\tfrac12\Pi_-$ has $\langle\cdot\rangle_{\mathrm{ts}}=1$, so it is a non-compact versor, with $\langle\cdot\rangle_{\mathrm{ts}*}=\tfrac12(4+\tfrac14)=\tfrac{17}{8}$, and it lies outside the $*$-unitary torus.
 
 **The retraction in coordinates.** The unit $P=(3+4i,\;2i)$ retracts to $(3/5+4i/5,\;i)$, a point of the torus; the deformation path scales the radius of the first coordinate from five to one and the radius of the second from two to one, keeping the arguments.
 
@@ -152,7 +152,7 @@ one in each idempotent line, based at the unit $1$; they commute, and every loop
 
 ## Summary
 
-The reduced biquaternion algebra carries two Hermitian forms with respect to its star. The definite one has quadratic form $\langle\cdot\rangle_{\mathrm{ts}*}=|Q_{\blacktriangle}|^{2}+|Q_{\blacktriangledown}|^{2}=\mathrm{Sc}(P^{*}P)$ and $*$-unitary group $\mathrm{U}(\mathbb{B}_{\mathrm{red}})=\{P:|p|=|q|=1\}\cong\mathbb{T}^{2}$, the compact abelian torus, which is the maximal compact subgroup and the maximal torus of the group of invertibles and the group of multiplicative isometries of $\langle\cdot\rangle_{\mathrm{ts}*}$; the group of invertibles is $\mathbb{T}^{2}\times\mathbb{R}_{>0}^{2}$ through the polar decomposition. The indefinite one has quadratic form $\langle\cdot\rangle_{*}=|Q_{\blacktriangle}|^{2}-|Q_{\blacktriangledown}|^{2}$ and $*$-unitary group $\{p\bar q=1\}\cong\mathbb{C}^{\times}$, a non-compact split group homotopy equivalent to a circle; the two $*$-unitary groups meet in the diagonal circle. The modulus map retracts the group of invertibles onto the torus, so the group of invertibles is homotopy equivalent to $\mathbb{T}^{2}$, with $\pi_{1}=\mathbb{Z}^{2}$ generated by the two idempotent circles, no higher homotopy and universal cover $\mathbb{C}^{2}$; the norm-one group $\{N=1\}\cong\mathbb{C}^{\times}$ retracts onto its compact part, the diagonal circle, with $\pi_{1}=\mathbb{Z}$ and universal cover the exponential of $\mathbb{C}$. The split $*$-unitary group is not a deformation retract but a complementary subgroup. The compact group is the analogue of the $*$-unitary group $\mathrm{U}(2)$ of the biquaternion algebra, with the real dimension lowered from four to two and the fundamental group enlarged from $\mathbb{Z}$ to $\mathbb{Z}^{2}$.
+The reduced biquaternion algebra carries two Hermitian forms with respect to its star. The definite one has quadratic form $\langle\cdot\rangle_{\mathrm{ts}*}=|Q_{\mathrm{sc}}|^{2}+|Q_{\mathrm{vect}}|^{2}=\mathrm{Sc}(P^{*}P)$ and $*$-unitary group $\mathrm{U}(\mathbb{B}_{\mathrm{red}})=\{P:|p|=|q|=1\}\cong\mathbb{T}^{2}$, the compact abelian torus, which is the maximal compact subgroup and the maximal torus of the group of invertibles and the group of multiplicative isometries of $\langle\cdot\rangle_{\mathrm{ts}*}$; the group of invertibles is $\mathbb{T}^{2}\times\mathbb{R}_{>0}^{2}$ through the polar decomposition. The indefinite one has quadratic form $\langle\cdot\rangle_{*}=|Q_{\mathrm{sc}}|^{2}-|Q_{\mathrm{vect}}|^{2}$ and $*$-unitary group $\{p\bar q=1\}\cong\mathbb{C}^{\times}$, a non-compact split group homotopy equivalent to a circle; the two $*$-unitary groups meet in the diagonal circle. The modulus map retracts the group of invertibles onto the torus, so the group of invertibles is homotopy equivalent to $\mathbb{T}^{2}$, with $\pi_{1}=\mathbb{Z}^{2}$ generated by the two idempotent circles, no higher homotopy and universal cover $\mathbb{C}^{2}$; the norm-one group $\{N=1\}\cong\mathbb{C}^{\times}$ retracts onto its compact part, the diagonal circle, with $\pi_{1}=\mathbb{Z}$ and universal cover the exponential of $\mathbb{C}$. The split $*$-unitary group is not a deformation retract but a complementary subgroup. The compact group is the analogue of the $*$-unitary group $\mathrm{U}(2)$ of the biquaternion algebra, with the real dimension lowered from four to two and the fundamental group enlarged from $\mathbb{Z}$ to $\mathbb{Z}^{2}$.
 
 ## Summary of Notation
 
@@ -161,14 +161,14 @@ The reduced biquaternion algebra carries two Hermitian forms with respect to its
 | $\breve Q^{*}=\overline{\breve Q_{\mathrm{ts}}}$ | the star, $(Q_{+},Q_{-})\mapsto(\bar Q_{-},\bar Q_{+})$ |
 | $\langle \breve Q_{1},\breve Q_{2}\rangle_{*}=\mathrm{Sc}(\breve Q_{1}\breve Q_{2}^{*})$ | the plain sesquilinear Hermitian form, quadratic form $\langle\cdot\rangle_{*}$ |
 | $\langle \breve Q_{1},\breve Q_{2}\rangle_{\mathrm{ts}*}=\mathrm{Sc}(\breve Q_{\mathrm{ts},1}\breve Q_{2}^{*})$ | the tessarine sesquilinear Hermitian form, quadratic form $\langle\cdot\rangle_{\mathrm{ts}*}$ |
-| $\langle \breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\blacktriangle}\rvert^{2}+\lvert Q_{\blacktriangledown}\rvert^{2}=\mathrm{Sc}(\breve Q_{\mathrm{ts}}\breve Q^{*})$ | the definite norm, the topological norm |
-| $\langle \breve Q\rangle_{*}=\lvert Q_{\blacktriangle}\rvert^{2}-\lvert Q_{\blacktriangledown}\rvert^{2}$ | the indefinite norm |
+| $\langle \breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\mathrm{sc}}\rvert^{2}+\lvert Q_{\mathrm{vect}}\rvert^{2}=\mathrm{Sc}(\breve Q_{\mathrm{ts}}\breve Q^{*})$ | the definite norm, the topological norm |
+| $\langle \breve Q\rangle_{*}=\lvert Q_{\mathrm{sc}}\rvert^{2}-\lvert Q_{\mathrm{vect}}\rvert^{2}$ | the indefinite norm |
 | $\mathrm{U}(\mathbb{B}_{\mathrm{red}})=\{P_{\mathrm{ts}}P^{*}=1\}$ | the $*$-unitary group of the definite form, $\cong\mathbb{T}^{2}$ |
 | $H=\langle\cdot,\cdot\rangle_{*}$ | the indefinite Hermitian form, the one the group $\mathrm{U}(\mathbb{B}_{\mathrm{red}},H)$ preserves |
 | $\mathrm{U}(\mathbb{B}_{\mathrm{red}},H)=\{p\bar q=1\}$ | the $*$-unitary group of the indefinite form, $\cong\mathbb{C}^{\times}$ |
 | $\mathbb{T}^{2}=\{\lvert p\rvert=\lvert q\rvert=1\}$ | the maximal compact torus of the group of invertibles |
 | ${\mathbb{B}_{\mathrm{red}}}^{\times}=\mathbb{T}^{2}\times\mathbb{R}_{>0}^{2}$ | the polar decomposition of the group of invertibles |
-| $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=Q_{+}Q_{-}$ | the reduced norm, the algebraic norm, distinct from $\langle\cdot\rangle_{\mathrm{ts}*}$ |
+| $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=Q_{+}Q_{-}$ | the reduced norm, the algebraic norm, distinct from $\langle\cdot\rangle_{\mathrm{ts}*}$ |
 
 ## Further Reading
 

@@ -4,7 +4,7 @@
 
 The reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$ is commutative, associative and unital, and it is **not** a division algebra; both facts simplify the spectral theory and separate it from the two non-commutative members of the family. In this article **spectrum** without qualification means the spectrum of the linear map of left multiplication, computed as a complex spectrum by complexifying that real operator; because the algebra is commutative and the coefficients are complex, the intrinsic spectrum with scalars in $\mathbb{C}$ and the operator spectrum agree, and there is no separate quaternionic spectrum as in the split biquaternion case.
 
-The treatment is mathematically honest: every claim is either proved or stated as a definition. The algebra, its idempotents and the decomposition $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ are assumed from *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*; the norm and the invertibility criterion from *Norm and Invertibility in the Algebra of the Reduced Biquaternions*; the elementary functions as needed from *Reduced Biquaternion Elementary Functions*. Throughout $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ with $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$, $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$, the idempotent coordinates are $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$ and $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$, and the multiplication is componentwise.
+The treatment is mathematically honest: every claim is either proved or stated as a definition. The algebra, its idempotents and the decomposition $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ are assumed from *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*; the norm and the invertibility criterion from *Norm and Invertibility in the Algebra of the Reduced Biquaternions*; the elementary functions as needed from *Reduced Biquaternion Elementary Functions*. Throughout $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ with $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$, $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}$, the idempotent coordinates are $Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$ and $Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$, and the multiplication is componentwise.
 
 ## The Spectrum of an Element
 
@@ -24,11 +24,11 @@ $$
 $$
 with the two values counted with multiplicity, where
 $$
-\operatorname{tr}L_{\breve Q}=Q_{+}+Q_{-}=2Q_{\blacktriangle},\qquad \det L_{\breve Q}=\langle \breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}
+\operatorname{tr}L_{\breve Q}=Q_{+}+Q_{-}=2Q_{\mathrm{sc}},\qquad \det L_{\breve Q}=\langle \breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}
 $$
 are the **reduced trace** and the **reduced determinant**. The element is singular exactly when $0\in\sigma(\breve Q)$, that is when $Q_{+}=0$ or $Q_{-}=0$, which is the zero-divisor condition $\langle \breve Q\rangle_{\mathrm{ts}}=0$.
 
-*Proof.* In the basis $1,\vec u_{\mathrm r}$ the matrix of $L_{\breve Q}$ is $\begin{smallmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\ Q_{\blacktriangledown}&Q_{\blacktriangle}\end{smallmatrix}$, whose characteristic polynomial is $(\lambda-Q_{\blacktriangle})^{2}-Q_{\blacktriangledown}^{2}=(\lambda-Q_{\blacktriangle}-Q_{\blacktriangledown})(\lambda-Q_{\blacktriangle}+Q_{\blacktriangledown})=(\lambda-Q_{+})(\lambda-Q_{-})$; the scalar part is $Q_{\blacktriangle}$ and the determinant $Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=\langle \breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}$, and the algebra is commutative, so left and right multiplications coincide.
+*Proof.* In the basis $1,\vec u_{\mathrm r}$ the matrix of $L_{\breve Q}$ is $\begin{smallmatrix}Q_{\mathrm{sc}}&Q_{\mathrm{vect}}\\ Q_{\mathrm{vect}}&Q_{\mathrm{sc}}\end{smallmatrix}$, whose characteristic polynomial is $(\lambda-Q_{\mathrm{sc}})^{2}-Q_{\mathrm{vect}}^{2}=(\lambda-Q_{\mathrm{sc}}-Q_{\mathrm{vect}})(\lambda-Q_{\mathrm{sc}}+Q_{\mathrm{vect}})=(\lambda-Q_{+})(\lambda-Q_{-})$; the scalar part is $Q_{\mathrm{sc}}$ and the determinant $Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=\langle \breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}$, and the algebra is commutative, so left and right multiplications coincide.
 
 **Corollary (the diagonal model).** In the idempotent basis $\Pi_+,\Pi_-$ the operator $L_{\breve Q}$ is diagonal,
 $$
@@ -42,7 +42,7 @@ so the spectrum is read directly on the two coordinates and no triangular or Jor
 
 **Theorem (the two spectra coincide).** For every $\breve Q$, a vector $w$ is a left eigenvector with eigenvalue $\lambda$ if and only if it is a right eigenvector with the same eigenvalue; the left and the right spectra are equal to the spectrum $\sigma(\breve Q)$ of the preceding section.
 
-*Proof.* The algebra is commutative, so $\breve Q w=\lambda w$ and $w\breve Q=\lambda w$ are the same equation; and the right spectrum is the spectrum of right multiplication, whose matrix is the transpose of $\begin{smallmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\ Q_{\blacktriangledown}&Q_{\blacktriangle}\end{smallmatrix}$, with the same characteristic polynomial.
+*Proof.* The algebra is commutative, so $\breve Q w=\lambda w$ and $w\breve Q=\lambda w$ are the same equation; and the right spectrum is the spectrum of right multiplication, whose matrix is the transpose of $\begin{smallmatrix}Q_{\mathrm{sc}}&Q_{\mathrm{vect}}\\ Q_{\mathrm{vect}}&Q_{\mathrm{sc}}\end{smallmatrix}$, with the same characteristic polynomial.
 
 **Corollary (no asymmetry).** The asymmetry between the left and the right spectrum of the split biquaternion algebra, and the split between the left spectrum and the S-spectrum there, do not occur: the reduced biquaternion element has one spectrum, the coordinate pair, and it is the same for the left and the right action.
 
@@ -53,24 +53,24 @@ so the spectrum is read directly on the two coordinates and no triangular or Jor
 **Theorem (the reduced Cayley–Hamilton identity).** Every element satisfies
 $$
 \boxed{\;
-\breve Q^{2}-\operatorname{tr}L_{\breve Q}\,\breve Q+\det L_{\breve Q}\,1=0,\qquad \operatorname{tr}L_{\breve Q}=2Q_{\blacktriangle},\quad \det L_{\breve Q}=\langle \breve Q\rangle_{\mathrm{ts}}
+\breve Q^{2}-\operatorname{tr}L_{\breve Q}\,\breve Q+\det L_{\breve Q}\,1=0,\qquad \operatorname{tr}L_{\breve Q}=2Q_{\mathrm{sc}},\quad \det L_{\breve Q}=\langle \breve Q\rangle_{\mathrm{ts}}
 \;},
 $$
-and the same identity holds for the operator, $L_{\breve Q}^{2}-2Q_{\blacktriangle}\,L_{\breve Q}+\langle \breve Q\rangle_{\mathrm{ts}}\,L_{1}=0$.
+and the same identity holds for the operator, $L_{\breve Q}^{2}-2Q_{\mathrm{sc}}\,L_{\breve Q}+\langle \breve Q\rangle_{\mathrm{ts}}\,L_{1}=0$.
 
 *Proof.* In the idempotent coordinates the left side is $Q_{+}^{2}-(Q_{+}+Q_{-})Q_{+}+Q_{+}Q_{-}$ in the first component and $Q_{-}^{2}-(Q_{+}+Q_{-})Q_{-}+Q_{+}Q_{-}$ in the second, both zero; the operator statement follows by applying the identity to the regular module.
 
 **Theorem (additivity and multiplicativity).** The reduced trace is $\mathbb{C}$-linear and additive, $\operatorname{tr}L_{\breve Q_{1}+\breve Q_{2}}=\operatorname{tr}L_{\breve Q_{1}}+\operatorname{tr}L_{\breve Q_{2}}$; the reduced determinant is multiplicative, $\det L_{\breve Q_{1}\breve Q_{2}}=\det L_{\breve Q_{1}}\det L_{\breve Q_{2}}$; and $\det L_{\breve Q}$ vanishes exactly on the zero-divisor set.
 
-*Proof.* $\operatorname{tr}L_{\breve Q}=2Q_{\blacktriangle}$ is linear in the complex coordinate $Q_{\blacktriangle}$; $\det L_{\breve Q}=\langle \breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}$ is multiplicative, the coordinates multiplying componentwise; and the vanishing of the product is the unit criterion.
+*Proof.* $\operatorname{tr}L_{\breve Q}=2Q_{\mathrm{sc}}$ is linear in the complex coordinate $Q_{\mathrm{sc}}$; $\det L_{\breve Q}=\langle \breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}$ is multiplicative, the coordinates multiplying componentwise; and the vanishing of the product is the unit criterion.
 
 **Corollary (the inverse).** On the complement of the zero-divisor set,
 $$
-\breve Q^{-1}=Q_{+}^{-1}\Pi_++Q_{-}^{-1}\Pi_-=\frac{Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown}}{\langle \breve Q\rangle_{\mathrm{ts}}},
+\breve Q^{-1}=Q_{+}^{-1}\Pi_++Q_{-}^{-1}\Pi_-=\frac{Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}}}{\langle \breve Q\rangle_{\mathrm{ts}}},
 $$
 the second expression being the companion formula in the basis $1,\vec u_{\mathrm r}$.
 
-*Proof.* The coordinate inverse $Q_{+}^{-1}\Pi_++Q_{-}^{-1}\Pi_-$ multiplies $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ to $\Pi_++\Pi_-=1$; and $Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown}=(Q_{\blacktriangle}-Q_{\blacktriangledown})\Pi_++(Q_{\blacktriangle}+Q_{\blacktriangledown})\Pi_-=Q_{-}\Pi_++Q_{+}\Pi_-$, whose product with $Q_{+}^{-1}\Pi_++Q_{-}^{-1}\Pi_-$ is again $1$.
+*Proof.* The coordinate inverse $Q_{+}^{-1}\Pi_++Q_{-}^{-1}\Pi_-$ multiplies $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ to $\Pi_++\Pi_-=1$; and $Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}}=(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})\Pi_++(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})\Pi_-=Q_{-}\Pi_++Q_{+}\Pi_-$, whose product with $Q_{+}^{-1}\Pi_++Q_{-}^{-1}\Pi_-$ is again $1$.
 
 ## Similarity and the Classification
 
@@ -86,9 +86,9 @@ the second expression being the companion formula in the basis $1,\vec u_{\mathr
 
 ## Eigenspaces and Their Dimensions
 
-**Theorem (the eigenspaces).** If $Q_{+}\neq Q_{-}$, the eigenvalue $Q_{+}$ has the one-dimensional eigenspace $\mathbb{C}\Pi_+$ and the eigenvalue $Q_{-}$ the one-dimensional eigenspace $\mathbb{C}\Pi_-$, each of complex dimension one, and the two span the algebra. If $Q_{+}=Q_{-}$, that is if $Q_{\blacktriangledown}=0$ and $\breve Q=Q_{\blacktriangle}\cdot1$, then $\breve Q$ is the scalar $Q_{\blacktriangle}$, the spectrum is the single value $Q_{\blacktriangle}$ with multiplicity two, and the eigenspace is the whole algebra.
+**Theorem (the eigenspaces).** If $Q_{+}\neq Q_{-}$, the eigenvalue $Q_{+}$ has the one-dimensional eigenspace $\mathbb{C}\Pi_+$ and the eigenvalue $Q_{-}$ the one-dimensional eigenspace $\mathbb{C}\Pi_-$, each of complex dimension one, and the two span the algebra. If $Q_{+}=Q_{-}$, that is if $Q_{\mathrm{vect}}=0$ and $\breve Q=Q_{\mathrm{sc}}\cdot1$, then $\breve Q$ is the scalar $Q_{\mathrm{sc}}$, the spectrum is the single value $Q_{\mathrm{sc}}$ with multiplicity two, and the eigenspace is the whole algebra.
 
-*Proof.* $\breve Q\Pi_+=Q_{+}\Pi_+$ and $\breve Q\Pi_-=Q_{-}\Pi_-$, and the two idempotent lines are the coordinate axes; when $Q_{+}=Q_{-}$ the operator $L_{\breve Q}$ is the scalar $Q_{\blacktriangle}$ and every vector is an eigenvector.
+*Proof.* $\breve Q\Pi_+=Q_{+}\Pi_+$ and $\breve Q\Pi_-=Q_{-}\Pi_-$, and the two idempotent lines are the coordinate axes; when $Q_{+}=Q_{-}$ the operator $L_{\breve Q}$ is the scalar $Q_{\mathrm{sc}}$ and every vector is an eigenvector.
 
 **Corollary (the spectral projections).** The spectral projection onto the eigenspace of $Q_{+}$ is $\Pi_+$ and onto that of $Q_{-}$ is $\Pi_-$, and they are the idempotents of the algebra. The **minimal polynomial** of $\breve Q$ is $(\lambda-Q_{+})(\lambda-Q_{-})$ when $Q_{+}\neq Q_{-}$ and $\lambda-Q_{+}$ when $Q_{+}=Q_{-}$, that is the product of the distinct linear factors of the characteristic polynomial.
 
@@ -153,17 +153,17 @@ The biquaternion algebra $\mathbb{B}=M_{2}(\mathbb{C})$ is simple, with a single
 
 ## Summary
 
-The reduced biquaternion element $\breve Q$ has the spectrum $\sigma(\breve Q)=\{Q_{+},Q_{-}\}$, the pair of its idempotent coordinates, which are the eigenvalues of left multiplication in the basis $1,\vec u_{\mathrm r}$ with matrix $\begin{smallmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\ Q_{\blacktriangledown}&Q_{\blacktriangle}\end{smallmatrix}$. Left and right eigenvalues coincide, because the algebra is commutative, and the intrinsic spectrum over $\mathbb{C}$ is the operator spectrum; there is no quaternionic or S-spectrum. The reduced trace $\operatorname{tr}L_{\breve Q}=2Q_{\blacktriangle}=Q_{+}+Q_{-}$ is additive and the reduced determinant $\det L_{\breve Q}=\langle \breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}$ is multiplicative and vanishes exactly on the zero-divisor set, and Cayley–Hamilton reads $\breve Q^{2}-\operatorname{tr}L_{\breve Q}\breve Q+\det L_{\breve Q}1=0$, the minimal polynomial having degree at most two. Similarity changes neither coordinate, so the classes are the ordered pairs $(Q_{+},Q_{-})$; the eigenspaces are the two idempotent lines when $Q_{+}\neq Q_{-}$ and the whole algebra when $\breve Q$ is a scalar; the resolvent is $(\lambda-Q_{+})^{-1}\Pi_++(\lambda-Q_{-})^{-1}\Pi_-$, analytic off the two points and satisfying the resolvent identity; and the spectral radius is $\max(|Q_{+}|,|Q_{-}|)$, equal to the operator norm of left multiplication and vanishing only at $0$, there being no non-zero nilpotent. The exponential is $e^{Q_{+}}\Pi_++e^{Q_{-}}\Pi_-$, its determinant is $e^{\operatorname{tr}L_{\breve Q}}$, and the logarithm exists exactly on the invertibles for a branch choice in each coordinate. Against the biquaternion and split biquaternion theories the finite complex spectrum, the field-valued trace and determinant and the diagonal model replace the S-spectrum, the quaternionic trace and norm functionals and the conjugate-class structure, the whole theory being the pair of the complex one-variable spectral theories of the two coordinates.
+The reduced biquaternion element $\breve Q$ has the spectrum $\sigma(\breve Q)=\{Q_{+},Q_{-}\}$, the pair of its idempotent coordinates, which are the eigenvalues of left multiplication in the basis $1,\vec u_{\mathrm r}$ with matrix $\begin{smallmatrix}Q_{\mathrm{sc}}&Q_{\mathrm{vect}}\\ Q_{\mathrm{vect}}&Q_{\mathrm{sc}}\end{smallmatrix}$. Left and right eigenvalues coincide, because the algebra is commutative, and the intrinsic spectrum over $\mathbb{C}$ is the operator spectrum; there is no quaternionic or S-spectrum. The reduced trace $\operatorname{tr}L_{\breve Q}=2Q_{\mathrm{sc}}=Q_{+}+Q_{-}$ is additive and the reduced determinant $\det L_{\breve Q}=\langle \breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}$ is multiplicative and vanishes exactly on the zero-divisor set, and Cayley–Hamilton reads $\breve Q^{2}-\operatorname{tr}L_{\breve Q}\breve Q+\det L_{\breve Q}1=0$, the minimal polynomial having degree at most two. Similarity changes neither coordinate, so the classes are the ordered pairs $(Q_{+},Q_{-})$; the eigenspaces are the two idempotent lines when $Q_{+}\neq Q_{-}$ and the whole algebra when $\breve Q$ is a scalar; the resolvent is $(\lambda-Q_{+})^{-1}\Pi_++(\lambda-Q_{-})^{-1}\Pi_-$, analytic off the two points and satisfying the resolvent identity; and the spectral radius is $\max(|Q_{+}|,|Q_{-}|)$, equal to the operator norm of left multiplication and vanishing only at $0$, there being no non-zero nilpotent. The exponential is $e^{Q_{+}}\Pi_++e^{Q_{-}}\Pi_-$, its determinant is $e^{\operatorname{tr}L_{\breve Q}}$, and the logarithm exists exactly on the invertibles for a branch choice in each coordinate. Against the biquaternion and split biquaternion theories the finite complex spectrum, the field-valued trace and determinant and the diagonal model replace the S-spectrum, the quaternionic trace and norm functionals and the conjugate-class structure, the whole theory being the pair of the complex one-variable spectral theories of the two coordinates.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $L_{\breve Q}$ | Operator of left multiplication by $\breve Q$ |
-| $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$ | Idempotent coordinates, the eigenvalues |
+| $Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$, $Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ | Idempotent coordinates, the eigenvalues |
 | $\sigma(\breve Q)=\{Q_{+},Q_{-}\}$ | Spectrum |
-| $\operatorname{tr}L_{\breve Q}=2Q_{\blacktriangle}=Q_{+}+Q_{-}$ | Reduced trace |
-| $\det L_{\breve Q}=\langle \breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$ | Reduced determinant |
+| $\operatorname{tr}L_{\breve Q}=2Q_{\mathrm{sc}}=Q_{+}+Q_{-}$ | Reduced trace |
+| $\det L_{\breve Q}=\langle \breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$ | Reduced determinant |
 | $\chi_{\breve Q}(\lambda)=\lambda^{2}-\operatorname{tr}L_{\breve Q}\lambda+\det L_{\breve Q}$ | Characteristic polynomial |
 | $R(\lambda,\breve Q)=(\lambda-Q_{+})^{-1}\Pi_++(\lambda-Q_{-})^{-1}\Pi_-$ | Resolvent |
 | $\rho(\breve Q)=\max(\lvert Q_{+}\rvert,\lvert Q_{-}\rvert)$ | Spectral radius |

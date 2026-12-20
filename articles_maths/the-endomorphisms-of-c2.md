@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article treats the algebra of the operators on the duo-complex numbers: the complex-linear endomorphisms, their identification with the matrix algebra $M_2(\mathbb{C})$, the group of invertibles and the projective quotient, the conjugate-linear maps, and the two centralisers cut out by the complex structure. The algebra is the first non-commutative object of the synthetic part, and it is the algebra whose simple module is the space itself.
+This article treats the algebra of the operators on the complex two-dimensional space: the complex-linear endomorphisms, their identification with the matrix algebra $M_2(\mathbb{C})$, the group of invertibles and the projective quotient, the conjugate-linear maps, and the two centralisers cut out by the complex structure. The algebra is the first non-commutative object of the synthetic part, and it is the algebra whose simple module is the space itself.
 
 The article states the structure of the algebra as an operator algebra on $\mathbb{C}^2$. It does not restate the matrix theory: the product rule, the trace, the determinant, the six subspaces, the centraliser and the double centraliser of a matrix and the Jordan form are the subject of the $M_2(\mathbb{C})$ Model articles of the biquaternion category, cited at each point. The tensor square is *The Tensor Square of $\mathbb{C}^2$*; the classical groups as groups of matrices are *The Classical Groups of $\mathbb{C}^2$*; the general theory of endomorphism algebras is *Endomorphisms of a Linear Space* and *The Endomorphism Algebra of a Module*.
 
@@ -66,7 +66,7 @@ $$
 
 **Proposition (the action on the projective line).** The group $\mathrm{PGL}_2(\mathbb{C})$ acts on $\mathbb{CP}^1$ by
 $$
-\begin{pmatrix}a&b\\c&d\end{pmatrix}\cdot[Q_{\blacktriangle}:Q_{\blacktriangledown}]=[aQ_{\blacktriangle}+bQ_{\blacktriangledown}:cQ_{\blacktriangle}+dQ_{\blacktriangledown}],
+\begin{pmatrix}a&b\\c&d\end{pmatrix}\cdot[Q_1:Q_2]=[aQ_1+bQ_2:cQ_1+dQ_2],
 $$
 the action is faithful and sharply $3$-transitive, and the stabiliser of a point has real dimension $4$.
 
@@ -166,7 +166,7 @@ The conjugate-linear maps form a complex vector space of dimension $4$ and real 
 
 ## Further Reading
 
-- [Duo-Complex Numbers](duo-complex-numbers.html), for the space and the complex structure.
+- [The Complex Two-Dimensional Space](the-complex-two-dimensional-space.html), for the space and the complex structure.
 - [The Realification of $\mathbb{C}^2$](the-realification-of-c2.html), for the splitting of the real endomorphisms and the matrix form $T(Q)=AQ+B\overline{Q}$.
 - [The Singular Value Decomposition of the Operators on $\mathbb{C}^2$](the-singular-value-decomposition-of-the-operators-on-c2.html), the next article, for the SVD of an operator, its weights and its comparison with the biquaternion decomposition.
 - [The Tensor Square of $\mathbb{C}^2$](the-tensor-square-of-c2.html), for $V\otimes V$ and its relation to the endomorphism algebra.

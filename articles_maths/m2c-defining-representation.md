@@ -4,9 +4,9 @@
 
 **The model is shared and the subject is not.** The algebra $M_2(\mathbb{C})$ is the algebra of complex-linear endomorphisms of $\mathbb{C}^2$, and this article is about $\mathbb{C}^2$ and not about the algebra. The article fixes the space, the three structures it carries and the four readings those structures produce: the bilinear cone, the Hermitian cone, the spinor of the Lorentz group and the state space of the two-level carrier. Every invariant of the algebra — its trace, its determinant, its Peirce decomposition, its conjugations — belongs to the biquaternion pair *$M_2(\mathbb{C})$ Pauli Representation*, and is cited here and never recomputed.
 
-**The answer in one line.** The carrier is a complex space of dimension two, so its basis is two vectors and every operator on it is a $2\times2$ matrix. With the reduced biquaternion product $j^{2}=1$ its regular representation is the two matrices $L(1)=I_2$ and $L(j)=\sigma_1$, with the generic member $L(z)=\begin{pmatrix}z_{\blacktriangle}&z_{\blacktriangledown}\\ z_{\blacktriangledown}&z_{\blacktriangle}\end{pmatrix}$, and in the bases $(e_+,e_-)$ and $(1,ij)$ the second generator is $\tfrac12(I_2-\sigma_3)$ and $-J_2$. The ambient space of all operators is $M_2(\mathbb{C})$, of complex dimension four, with the four units $E_{jk}$ as its basis. **Two matrices for the algebra, four units for the ambient space, and the two counts answer two different questions.**
+**The answer in one line.** The carrier is a complex space of dimension two, so its basis is two vectors and every operator on it is a $2\times2$ matrix. The space carries the complex structure $J(u)=iu$ and the Hermitian norm $\lVert u\rVert^{2}=|u_1|^{2}+|u_2|^{2}$; it carries no product in this reading. The ambient space of all operators is $M_2(\mathbb{C})$, of complex dimension four, with the four units $E_{jk}$ as its basis. **Two coordinates for a vector, four units for the operator space, and the two counts answer two different questions.**
 
-**Why one algebra carries three articles.** The duo-complex category is the only one whose matrix model is an algebra another category already owns. The collision is at the level of the model and not of the subject. There, the objects are the frame, the product, the trace, the determinant, the projectors and the norms **of the algebra**; here, they are the two basis vectors, the two generators, the ambient four units, the real structure $J$, the three forms, the lines, the flags and the spinor **of the module**. After that division no section and no object is shared: one pair reads $\mathbb{B}\cong M_2(\mathbb{C})$ as a set of matrices, the other reads $\mathbb{C}^2$ as a space acted on. The name of the pair keeps the algebra in the title because the algebra is what provides the language, and the qualifier *defining* records that the subject is the defining module.
+**Why one matrix algebra carries the module and the algebra articles.** The matrix algebra $M_2(\mathbb{C})$ is the endomorphism algebra of this carrier and is also the biquaternion algebra $\mathbb{B}$ read as matrices. The collision is at the level of the model and not of the subject. In the algebra pair, the objects are the frame, the product, the trace, the determinant, the projectors and the norms **of the algebra**; here, they are the two basis vectors, the four matrix units, the complex structure $J$, the three forms, the lines, the flags and the spinor **of the module**. After that division no section and no object is shared: one pair reads $\mathbb{B}\cong M_2(\mathbb{C})$ as a set of matrices, the other reads $\mathbb{C}^2$ as a space acted on. The name of the pair keeps the algebra in the title because the algebra is what provides the language, and the qualifier *defining* records that the subject is the defining module.
 
 **The three articles of the trio.** This article writes the carriers, the bases and the four readings. Its first companion, *$M_2(\mathbb{C})$ Defining Representation : Products, Forms and Norms*, writes every quantity that involves two objects: the three pairings of two columns, the two pairings of two operators, the determinant as a quadratic form and the four norms. Its second companion, *$M_2(\mathbb{C})$ Defining Representation : Operators*, writes the two-sided family $u\digamma_{\mathrm{map}}^{\mathsf T}$ and its semigroup. **The split is the split of the biquaternion triplet**: one article for the object, one for the pair of objects, one for the family.
 
@@ -21,21 +21,21 @@
 | the spinor | the alternating form $\omega$ and the action of $\mathrm{SL}_2(\mathbb{C})$ | the Weyl spinor and its null vector | complex $2$ |
 | the two-level state model | the definite $H$ and the action of $\mathrm{SU}(2)$ | the state space, the Bloch ball and its sphere | real $3$ |
 
-**Boundaries.** The space, its two scalar structures, the complex structure $J$ and the norm are *Duo-Complex Numbers*; the three forms with their Gram matrices, their isometry groups and their isotropic sets are *The Three Canonical Forms on $\mathbb{C}^2$*; the lattice of subspaces, the dual and the incidence are *The Subspaces of $\mathbb{C}^2$*; the endomorphism algebra, the conjugate-linear maps, $\mathrm{GL}_2(\mathbb{C})$, $\mathrm{PGL}_2(\mathbb{C})$ and the centraliser of $J$ are *The Endomorphisms of $\mathbb{C}^2$*; the Hopf fibration is *The Unit Sphere and the Hopf Fibration*, the Grassmannians are *Grassmannians and Stiefel Manifolds*, and the general theory of holomorphic functions of two variables is *Several Complex Variables*. The operators $L_{u}R_{\digamma_{\mathrm{map}}}$, their composition, their length and their adjoints are the companion article. Nothing of the algebra's own structure theory is repeated: the Peirce frame, the determinant of an element and the four norms are the biquaternion pair.
+**Boundaries.** The space, its two scalar structures, the complex structure $J$ and the norm are *The Complex Two-Dimensional Space*; the three forms with their Gram matrices, their isometry groups and their isotropic sets are *The Three Canonical Forms on $\mathbb{C}^2$*; the lattice of subspaces, the dual and the incidence are *The Subspaces of $\mathbb{C}^2$*; the endomorphism algebra, the conjugate-linear maps, $\mathrm{GL}_2(\mathbb{C})$, $\mathrm{PGL}_2(\mathbb{C})$ and the centraliser of $J$ are *The Endomorphisms of $\mathbb{C}^2$*; the Hopf fibration is *The Unit Sphere and the Hopf Fibration*, the Grassmannians are *Grassmannians and Stiefel Manifolds*, and the general theory of holomorphic functions of two variables is *Several Complex Variables*. The operators $L_{u}R_{\digamma_{\mathrm{map}}}$, their composition, their length and their adjoints are the companion article. Nothing of the algebra's own structure theory is repeated: the Peirce frame, the determinant of an element and the four norms are the biquaternion pair.
 
 **Conventions.** The space is $V=\mathbb{C}^2$ with the complex basis $e_1,e_2$ and the coordinates
 $$
-u=u_{\blacktriangle}e_1+u_{\blacktriangledown}e_2,\qquad u_{\blacktriangle},u_{\blacktriangledown}\in\mathbb{C},
+u=u_1e_1+u_2e_2,\qquad u_1,u_2\in\mathbb{C},
 $$
-written with the triangles of the category (*Duo-Complex Numbers*). The dual space is $V^{*}$ with the dual basis $\epsilon^{1},\epsilon^{2}$ and the row $\digamma_{\mathrm{map}}=\digamma_{\mathrm{map},\blacktriangle}\epsilon^{1}+\digamma_{\mathrm{map},\blacktriangledown}\epsilon^{2}$, so that the pairing is
+written in the standard complex basis (*The Complex Two-Dimensional Space*). The dual space is $V^{*}$ with the dual basis $\epsilon^{1},\epsilon^{2}$ and the row $\digamma_{\mathrm{map}}=\digamma_{\mathrm{map},1}\epsilon^{1}+\digamma_{\mathrm{map},2}\epsilon^{2}$, so that the pairing is
 $$
-\digamma_{\mathrm{map}}(u)=\digamma_{\mathrm{map},\blacktriangle}u_{\blacktriangle}+\digamma_{\mathrm{map},\blacktriangledown}u_{\blacktriangledown},
+\digamma_{\mathrm{map}}(u)=\digamma_{\mathrm{map},1}u_1+\digamma_{\mathrm{map},2}u_2,
 $$
 with **no conjugation**: the duality is complex bilinear. The three forms are
 $$
-H(u,v)=u_{\blacktriangle}\overline{v_{\blacktriangle}}+u_{\blacktriangledown}\overline{v_{\blacktriangledown}},\qquad
-B(u,v)=u_{\blacktriangle}v_{\blacktriangle}+u_{\blacktriangledown}v_{\blacktriangledown},\qquad
-\omega(u,v)=u_{\blacktriangle}v_{\blacktriangledown}-u_{\blacktriangledown}v_{\blacktriangle},
+H(u,v)=u_1\overline{v_1}+u_2\overline{v_2},\qquad
+B(u,v)=u_1v_1+u_2v_2,\qquad
+\omega(u,v)=u_1v_2-u_2v_1,
 $$
 so that $H$ is **linear in the first slot and conjugate-linear in the second**, the convention of the whole corpus and the opposite of the physicists' one. The dagger is $M^{\dagger}=\overline{M}^{\mathsf T}$, the transpose is $M^{\mathsf T}$, and the matrix units are $E_{jk}=e_je_k^{\mathsf T}$. A rank-one operator with a column in the left slot and a row in the right is written
 $$
@@ -46,12 +46,12 @@ $$
 
 **The carrier is a complex space of dimension two, so its basis has two elements and every operator on it is a $2\times2$ matrix.**
 
-**Definition.** The carrier is $V=\mathbb{C}^{2}$, the set of pairs $u=(u_{\blacktriangle},u_{\blacktriangledown})$ of complex numbers, with the basis
+**Definition.** The carrier is $V=\mathbb{C}^{2}$, the set of pairs $u=(u_1,u_2)$ of complex numbers, with the basis
 $$
-e_1=(1,0),\qquad e_2=(0,1),\qquad u=u_{\blacktriangle}e_1+u_{\blacktriangledown}e_2 .
+e_1=(1,0),\qquad e_2=(0,1),\qquad u=u_1e_1+u_2e_2 .
 $$
 
-**Proposition (the carrier has complex dimension two).** The pair $(e_1,e_2)$ is a basis of $V$ over $\mathbb{C}$: every $u$ is $u_{\blacktriangle}e_1+u_{\blacktriangledown}e_2$, and the two coefficients are unique.
+**Proposition (the carrier has complex dimension two).** The pair $(e_1,e_2)$ is a basis of $V$ over $\mathbb{C}$: every $u$ is $u_1e_1+u_2e_2$, and the two coefficients are unique.
 
 *Proof.* The difference of two expressions for $u$ is a relation $\alpha e_1+\beta e_2=0$ with $\alpha,\beta\in\mathbb{C}$, which reads $(\alpha,\beta)=(0,0)$ on the two coordinates, so $\alpha=\beta=0$. ∎
 
@@ -61,96 +61,25 @@ $$
 
 **Every operator is a $2\times2$ matrix, and its two columns are the two images of the two basis vectors.** For $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$,
 $$
-Au=\bigl(au_{\blacktriangle}+bu_{\blacktriangledown},\ cu_{\blacktriangle}+du_{\blacktriangledown}\bigr),
+Au=\bigl(au_1+bu_2,\ cu_1+du_2\bigr),
 \qquad
 Ae_1=(a,c),\qquad Ae_2=(b,d).
 $$
 **Two numbers fix a vector and four fix an operator**, and the reason is the display: the first column is the image of $e_1$ and the second is the image of $e_2$.
 
-## The Two Generators
+## The Complex Structure and the Norm
 
-**A product on the carrier makes it the split algebra $\mathbb{C}[j]/(j^{2}-1)$, and its regular representation is two matrices: the identity and one more, written out below in full in three bases.**
+**The space carries no product; its distinguished structures are the complex structure $J$ and the Hermitian norm, and the products on carriers of this size belong to the algebra categories.**
 
-**The product.** The product that a pair of duo-complex numbers carries is the reduced biquaternion product (*Duo-Complex Numbers*, *Introduction to the Algebra of the Reduced Biquaternions*),
-$$
-(a+jb)(c+jd)=\bigl(ac+bd\bigr)+j\bigl(ad+bc\bigr),\qquad j^{2}=1,
-$$
-so that with $z=z_{\blacktriangle}+jz_{\blacktriangledown}$ the carrier is the commutative algebra $\mathbb{C}[j]/(j^{2}-1)$, of complex dimension two, with the basis $1,j$.
+**Complex structure.** By definition $J(u)=iu$, so on $V$ it is the scalar matrix $J=iI_2$ and $J^{2}=-I_2$ (*The Complex Two-Dimensional Space*). Every complex-linear map commutes with $J$, and conversely; the centraliser of $J$ is all of $M_2(\mathbb{C})$.
 
-**The left matrix, in full.** Left multiplication by $z$ is the map $x\mapsto zx$. Read on the basis $(1,j)$ it is the matrix whose first column is the coordinate column of $z\cdot1=z$ and whose second column is the coordinate column of $z\cdot j=z_{\blacktriangledown}+jz_{\blacktriangle}$,
-$$
-L(z)=
-\begin{pmatrix}
-z_{\blacktriangle}&z_{\blacktriangledown}\\
-z_{\blacktriangledown}&z_{\blacktriangle}
-\end{pmatrix},
-\qquad
-L(z)\bigl(x_{\blacktriangle}+jx_{\blacktriangledown}\bigr)
-=\bigl(z_{\blacktriangle}x_{\blacktriangle}+z_{\blacktriangledown}x_{\blacktriangledown}\bigr)+j\bigl(z_{\blacktriangle}x_{\blacktriangledown}+z_{\blacktriangledown}x_{\blacktriangle}\bigr).
-$$
-**Every entry is a coefficient of the element**, the diagonal carries $z_{\blacktriangle}$ twice and the off-diagonal carries $z_{\blacktriangledown}$ twice; the matrix is the split-complex pattern with complex scalars.
+**No product.** No bilinear multiplication $V\times V\to V$ is part of the structure of the space. The product that makes the carrier a two-dimensional algebra is the duo-complex product of *Duo-Complex Numbers*, with the Peirce basis $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}$; the commutative product $\mathbb{C}[j]/(j^{2}-1)$ belongs to *Reduced Biquaternions*. Neither is assumed here, and the basis of this article is the standard complex basis $e_1,e_2$, not a Peirce basis.
 
-**The two generators.** Setting $z=1$ and $z=j$ in the display,
+**Norm and Hermitian form.** The Hermitian form is
 $$
-L(1)=I_2=\begin{pmatrix}1&0\\0&1\end{pmatrix},\qquad
-L(j)=\sigma_1=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
-L(z)=z_{\blacktriangle}I_2+z_{\blacktriangledown}\sigma_1 .
+H(u,v)=u_1\overline{v_1}+u_2\overline{v_2},
 $$
-**Two matrices generate the whole family**: with complex coefficients they span the plane $\{z_{\blacktriangle}I_2+z_{\blacktriangledown}\sigma_1\}$, of complex dimension two, and this is the whole regular representation.
-
-**The law.** For all $z_1,z_2$,
-$$
-L(z_1z_2)=L(z_1)L(z_2),
-$$
-which is associativity and nothing else: the second column of the left side is the coordinate column of $z_1(z_2 j)$ and the second column of the right side is $z_1$ applied to the coordinate column of $z_2j$. The first column of $L(z)$ recovers $z$, so $z\mapsto L(z)$ is injective, and its image is the two-dimensional subalgebra of $M_2(\mathbb{C})$ spanned by $I_2$ and $\sigma_1$.
-
-**The trace and the determinant are the two invariants of the element.**
-$$
-\operatorname{tr}L(z)=2z_{\blacktriangle},\qquad
-\det L(z)=z_{\blacktriangle}^{2}-z_{\blacktriangledown}^{2}=\bigl(z_{\blacktriangle}-z_{\blacktriangledown}\bigr)\bigl(z_{\blacktriangle}+z_{\blacktriangledown}\bigr),
-$$
-which is the norm of the reduced biquaternion algebra, $N(z)=z_{\blacktriangle}^{2}-z_{\blacktriangledown}^{2}$ (*Introduction to the Algebra of the Reduced Biquaternions*), and not the form $B=z_{\blacktriangle}^{2}+z_{\blacktriangledown}^{2}$ of the carrier. **The determinant vanishes exactly on the two lines $z_{\blacktriangle}=\pm z_{\blacktriangledown}$**, which are the isotropic lines of the split norm.
-
-**The right family.** The product is commutative, so right multiplication on the carrier is left multiplication and
-$$
-R(z)=L(z)=
-\begin{pmatrix}
-z_{\blacktriangle}&z_{\blacktriangledown}\\
-z_{\blacktriangledown}&z_{\blacktriangle}
-\end{pmatrix}.
-$$
-**On the dual the action is by the transpose**, and since the display is symmetric the two matrices there agree with the two above,
-$$
-R^{\mathsf T}(z)=L(z)^{\mathsf T}=L(z),
-$$
-so that left and right are one family at this size. **This is the one place where the duo-complex reading is simpler than the biquaternion one**, where the eight matrices $\{L(e_\mu)\}$ and $\{R(e_\mu)\}$ are two distinct groups and $L(\tilde Q)\neq R(\tilde Q)$ for every noncentral $\tilde Q$ (*The Axis-Free Construction of the Biquaternion Algebra*, §*The Left Multipliers* and §*The Right Family*). The reason is the commutativity, and nothing else.
-
-**The second generator is not unique, and the reason is that the second basis vector is not.** Three bases of the same algebra, each with the generic matrix written out in full:
-
-| Basis | Generic matrix | $\beta$ | $L(\beta)$ | $2L(\beta)-I_2$ |
-|---|---|---|---|---|
-| $1,\ j$ | $\begin{pmatrix}z_{\blacktriangle}&z_{\blacktriangledown}\\ z_{\blacktriangledown}&z_{\blacktriangle}\end{pmatrix}$ | $j$ | $\sigma_1=\begin{pmatrix}0&1\\1&0\end{pmatrix}$ | $\sigma_1$ |
-| $e_+,\ e_-$ | $\begin{pmatrix}z_{\blacktriangle}+z_{\blacktriangledown}&0\\ 0&z_{\blacktriangle}-z_{\blacktriangledown}\end{pmatrix}$ | $e_-$ | $\begin{pmatrix}0&0\\0&1\end{pmatrix}$ | $-\sigma_3$ |
-| $1,\ k$ | $\begin{pmatrix}z_{\blacktriangle}&iz_{\blacktriangledown}\\ -iz_{\blacktriangledown}&z_{\blacktriangle}\end{pmatrix}$ | $k$ | $-J_2=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ | $-J_2$ |
-
-with $\beta$ the second basis vector, the idempotents $e_{\pm}=\tfrac12(1\pm j)$, $e_{\pm}^{2}=e_{\pm}$, $e_+e_-=0$, and the third basis vector $k=ij$, $k^{2}=-1$. **Each row is read in its own basis**, the generic matrix and $L(\beta)$ both; in the basis $(1,j)$ the element $e_-$ has the matrix $\tfrac12(I_2-\sigma_1)$, and in its own basis it has $\tfrac12(I_2-\sigma_3)$.
-
-**The three change matrices**, the columns being the new basis vectors in the old basis,
-$$
-P_{1}=\frac12\begin{pmatrix}1&1\\1&-1\end{pmatrix},\qquad
-P_{2}=\begin{pmatrix}1&0\\0&i\end{pmatrix},\qquad
-L^{\text{new}}=P^{-1}LP,
-$$
-for the passage from $(1,j)$ to $(e_+,e_-)$ and to $(1,k)$ respectively, with
-$$
-P_{1}^{-1}=\begin{pmatrix}1&1\\1&-1\end{pmatrix},\qquad
-P_{2}^{-1}=\begin{pmatrix}1&0\\0&-i\end{pmatrix},\qquad
-P_{1}^{-1}\sigma_1P_{1}=\sigma_3,\qquad
-P_{2}^{-1}(i\sigma_1)P_{2}=-J_2 ,
-$$
-**The identity is $I_2$ in all three bases, and the second generator is $\sigma_1$, $\tfrac12(I_2-\sigma_3)$ or $-J_2=-i\sigma_2$ according to the basis**: the traceless parts are $\sigma_1$, $-\sigma_3$ and $-i\sigma_2$, that is the three Pauli vector matrices up to sign, they are conjugate to one another inside $M_2(\mathbb{C})$, and the choice among them is a choice of basis and not a choice of algebra. **A matrix written without its basis is a matrix of nothing**, and this table is what the sentence means.
-
-**The plane and the rank-one cone.** The members of the plane are $\begin{pmatrix}\alpha&\beta\\ \beta&\alpha\end{pmatrix}$, of determinant $\alpha^{2}-\beta^{2}$, so the plane meets the rank-one locus exactly on the two lines $\alpha=\pm\beta$. **Those are the two isotropic lines of the split form and the two lines of the idempotents $e_+$ and $e_-$**, and the two generators reproduce two of the rank-one directions and not the whole cone.
+linear in the first slot and conjugate-linear in the second, and the norm is $\lVert u\rVert^{2}=H(u,u)=|u_1|^{2}+|u_2|^{2}$ (*The Three Canonical Forms on $\mathbb{C}^2$*). The forms $B$ and $\omega$ are read in the same place; the three together are the subject of §*The Three Structures* below.
 
 ## The Ambient Space and Its Four Units
 
@@ -215,7 +144,7 @@ $$
 \sigma_2=\begin{pmatrix}0&-i\\ i&0\end{pmatrix},\quad
 \sigma_3=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
 $$
-They are Hermitian, $\sigma_k^{2}=\sigma_0$ for $k=1,2,3$, and $\sigma_1\sigma_2=i\sigma_3$, $\sigma_2\sigma_3=i\sigma_1$, $\sigma_3\sigma_1=i\sigma_2$. **A Hermitian operator is a real combination of the four**, which is the Pauli reading of §*The Hermitian Cone and the Light Cone*. **The second generators of the three bases of §*The Two Generators* are $\sigma_1$, $\tfrac12(I_2-\sigma_3)$ and $-J_2=-i\sigma_2$**: the bases above and the two generators of that section are the same object read in two ways, and both are written in the same four matrices.
+They are Hermitian, $\sigma_k^{2}=\sigma_0$ for $k=1,2,3$, and $\sigma_1\sigma_2=i\sigma_3$, $\sigma_2\sigma_3=i\sigma_1$, $\sigma_3\sigma_1=i\sigma_2$. **A Hermitian operator is a real combination of the four**, which is the Pauli reading of §*The Hermitian Cone and the Light Cone*.
 
 **The anti-Hermitian basis.**
 $$
@@ -273,14 +202,14 @@ each of determinant one. It is the basis of *$M_2(\mathbb{C})$ Pauli Representat
 | Form | Map $V\to V^{*}$ | Linearity | Image of $u$ |
 |---|---|---|---|
 | $B$ | $u\mapsto B(u,\cdot)$ | $\mathbb{C}$-linear | the row $u^{\mathsf T}$ |
-| $\omega$ | $u\mapsto \omega(u,\cdot)$ | $\mathbb{C}$-linear | the row $u^{\mathsf T}J_2=(-u_{\blacktriangledown},u_{\blacktriangle})$, with $J_2=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ |
+| $\omega$ | $u\mapsto \omega(u,\cdot)$ | $\mathbb{C}$-linear | the row $u^{\mathsf T}J_2=(-u_2,u_1)$, with $J_2=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ |
 | $H$ | $u\mapsto H(u,\cdot)$ | conjugate-linear | the row $u^{\dagger}$ |
 
 **The three identifications differ, and the differences are the subject.** The first two are complex-linear and the third is not. The first is symmetric, the second alternating, and the rows they produce are $u^{\mathsf T}$ and a quarter turn of it. **A statement about "the dual vector" is incomplete until the form is named**, and the commonest confusion in the readings below is between the row $\bar u^{\mathsf T}$, which is the conjugate of $u$, and the row $u^{\mathsf T}$, which is $u$ itself.
 
 ### The Complex Structure
 
-**Definition.** The **complex structure** is multiplication by $i$, $J(u)=iu$ (*Duo-Complex Numbers*). On $V$ it is the scalar $iI_2$, and
+**Definition.** The **complex structure** is multiplication by $i$, $J(u)=iu$ (*The Complex Two-Dimensional Space*). On $V$ it is the scalar $iI_2$, and
 $$
 J^{2}=-I_2 .
 $$
@@ -323,7 +252,7 @@ so $\omega(Au,Av)=\det(A)\,\omega(u,v)$, and $A$ preserves $\omega$ exactly when
 $$
 \pi_{u}=\frac{uu^{\dagger}}{u^{\dagger}u},
 $$
-where $u^{\dagger}u=\lvert u_{\blacktriangle}\rvert^{2}+\lvert u_{\blacktriangledown}\rvert^{2}$ is the square of the norm.
+where $u^{\dagger}u=\lvert u_1\rvert^{2}+\lvert u_2\rvert^{2}$ is the square of the norm.
 
 **Proposition (the projector characterises the line).** The matrix $\pi_u$ is Hermitian, idempotent, of rank one and of trace one; its image is $\ell$ and its kernel is $\ell^{\perp}$, the orthogonal of $\ell$ for $H$. Conversely every Hermitian idempotent of rank one is $\pi_u$ for a unique line.
 
@@ -333,11 +262,11 @@ where $u^{\dagger}u=\lvert u_{\blacktriangle}\rvert^{2}+\lvert u_{\blacktriangle
 
 ### The Projective Line
 
-**Definition.** The **projective line** is $\mathbb{P}^{1}=(V\setminus\{0\})/\mathbb{C}^{\times}$, the set of lines. A point is written $[u]$, and a line is described in the affine chart $u_{\blacktriangle}\neq0$ by the coordinate
+**Definition.** The **projective line** is $\mathbb{P}^{1}=(V\setminus\{0\})/\mathbb{C}^{\times}$, the set of lines. A point is written $[u]$, and a line is described in the affine chart $u_1\neq0$ by the coordinate
 $$
-\varkappa=\frac{u_{\blacktriangledown}}{u_{\blacktriangle}},
+\varkappa=\frac{u_2}{u_1},
 $$
-with the point at infinity for $u_{\blacktriangle}=0$.
+with the point at infinity for $u_1=0$.
 
 **Proposition (the projective line is a sphere).** $\mathbb{P}^{1}$ is homeomorphic to $S^{2}$, and the homeomorphism is the Hopf map restricted to the unit sphere.
 
@@ -418,9 +347,9 @@ and it is nondegenerate; the cone $\mathcal{C}$ is its isotropic cone.
 
 **The alternating form has no isotropic line and the symmetric form has two, and the two are visible on the cone.**
 
-**Remark (the automatic vanishing of $\omega$).** Because $\omega$ is alternating, $u^{\mathsf T}J_2u=0$ for every $u$. **The identity $u^{\mathsf T}J_2u=0$ is therefore not a condition and defines no subset**: the isotropic lines that cut the cone are those of the symmetric form $B$, and they are the solutions of $u^{\mathsf T}u=u_{\blacktriangle}^{2}+u_{\blacktriangledown}^{2}=0$.
+**Remark (the automatic vanishing of $\omega$).** Because $\omega$ is alternating, $u^{\mathsf T}J_2u=0$ for every $u$. **The identity $u^{\mathsf T}J_2u=0$ is therefore not a condition and defines no subset**: the isotropic lines that cut the cone are those of the symmetric form $B$, and they are the solutions of $u^{\mathsf T}u=u_1^{2}+u_2^{2}=0$.
 
-**Definition.** The **isotropic lines** of $B$ are $\ell_{\pm}=\mathbb{C}(e_1\pm ie_2)$, and they are the only two: $u_{\blacktriangledown}^{2}=-u_{\blacktriangle}^{2}$ forces $u_{\blacktriangledown}=\pm iu_{\blacktriangle}$.
+**Definition.** The **isotropic lines** of $B$ are $\ell_{\pm}=\mathbb{C}(e_1\pm ie_2)$, and they are the only two: $u_2^{2}=-u_1^{2}$ forces $u_2=\pm iu_1$.
 
 **Proposition (the isotropic columns and the transpose square).** For $T=L_{u}R_{\digamma_{\mathrm{map}}}=u\digamma_{\mathrm{map}}^{\mathsf T}$ and $\sigma=u^{\mathsf T}u$,
 $$
@@ -653,7 +582,7 @@ is a fibre bundle with fibre $S^{1}$, and its fibres are the phase circles $u\ma
 
 ## Summary
 
-The carrier of this trio is the module $V=\mathbb{C}^{2}$, of complex dimension two, with the basis $e_1=(1,0)$ and $e_2=(0,1)$. An operator is a $2\times2$ matrix read by its two images $Ae_1=(a,c)$ and $Ae_2=(b,d)$. With the reduced biquaternion product $(a+jb)(c+jd)=(ac+bd)+j(ad+bc)$, $j^{2}=1$, the carrier is the commutative algebra $\mathbb{C}[j]/(j^{2}-1)$, and its regular representation is generated by the two matrices $L(1)=I_2$ and $L(j)=\sigma_1$, with $$L(z)=\begin{pmatrix}z_{\blacktriangle}&z_{\blacktriangledown}\\ z_{\blacktriangledown}&z_{\blacktriangle}\end{pmatrix},\qquad \operatorname{tr}L(z)=2z_{\blacktriangle},\qquad \det L(z)=z_{\blacktriangle}^{2}-z_{\blacktriangledown}^{2}.$$ In the bases $(e_+,e_-)$ and $(1,ij)$ the same family is the diagonal and the rotation form, and the second generator is $\tfrac12(I_2-\sigma_3)$ and $-J_2$; the traceless parts are $\sigma_1$, $-\sigma_3$ and $-i\sigma_2$, the three Pauli vector matrices up to sign, the three Pauli vector matrices. The right family equals the left, because the product is commutative. The two-sided family $\{L_uR_v\}$ is the plane spanned by the two generators, and the plane meets the rank-one cone in the two isotropic lines $\alpha=\pm\beta$. The ambient algebra of all operators has complex dimension four and the basis of the four matrix units $E_{jk}=e_je_k^{\mathsf T}$, with $E_{jk}E_{lm}=\delta_{kl}E_{jm}$, $I_2=E_{11}+E_{22}$ and $4=2\times2$ column-row products $L_{e_j}R_{\epsilon^{k}}$. Five bases of the ambient space are written out — the units, the Pauli basis, the anti-Hermitian basis, the symmetric and antisymmetric pair, and the diagonal-nilpotent pair — with the dictionary between the units and the Pauli matrices written line by line. The article then reads the space through the three canonical forms.
+The carrier of this trio is the module $V=\mathbb{C}^{2}$, of complex dimension two, with the basis $e_1=(1,0)$ and $e_2=(0,1)$, the complex structure $J=iI_2$ and the Hermitian norm $\lVert u\rVert^{2}=|u_1|^{2}+|u_2|^{2}$. An operator is a $2\times2$ matrix read by its two images $Ae_1=(a,c)$ and $Ae_2=(b,d)$; there is no product on $V$ in this reading. The ambient algebra of all operators has complex dimension four and the basis of the four matrix units $E_{jk}=e_je_k^{\mathsf T}$, with $E_{jk}E_{lm}=\delta_{kl}E_{jm}$, $I_2=E_{11}+E_{22}$ and $4=2\times2$ column-row products $L_{e_j}R_{\epsilon^{k}}$. Five bases of the ambient space are written out — the units, the Pauli basis, the anti-Hermitian basis, the symmetric and antisymmetric pair, and the diagonal-nilpotent pair — with the dictionary between the units and the Pauli matrices written line by line. The article then reads the space through the three canonical forms.
 
 A line is a point of $\mathbb{P}^{1}$, a rank-one Hermitian projector $\pi_u=uu^{\dagger}/(u^{\dagger}u)$, and a pure state; the projective line is $S^{2}$; a flag is a line with a ray, that is invertible column, and the flags are $S^{3}$ with the Hopf fibration over the lines. The rank-one operators $u\digamma_{\mathrm{map}}^{\mathsf T}$ form a cone of complex dimension three whose projectivisation is the Segre quadric $\mathbb{P}^{1}\times\mathbb{P}^{1}$, with the determinant as its equation and as a nondegenerate quadratic form; the cone spans the operator space although the identity is not in it. The Hermitian rank-one matrices $uu^{\dagger}$ form a cone of real dimension three which is the fixed locus of the dagger inside the bilinear cone up to a real scale, with $\det=0$ and $\operatorname{tr}=\lVert u\rVert^{2}$, and which the Pauli coordinates identify with the future light cone $t^{2}-\lvert\vec x\rvert^{2}=0$, $t\ge0$. The two cones differ in dimension, in projectivisation and in their rulings, and the collapse of the two rulings to one is the phase quotient.
 
@@ -665,7 +594,7 @@ The space is the defining module of $\mathrm{SL}_2(\mathbb{C})$, the Weyl spinor
 |---|---|
 | $V=\mathbb{C}^{2}$ | the carrier, of complex dimension $2$ |
 | $e_1,e_2$ | the complex basis |
-| $u_{\blacktriangle},u_{\blacktriangledown}$ | the two complex coordinates |
+| $u_1,u_2$ | the two complex coordinates |
 | $V^{*}$, $\digamma_{\mathrm{map}}$ | the dual and the row |
 | $\digamma_{\mathrm{map}}(u)=\digamma_{\mathrm{map}}^{\mathsf T}u$ | the pairing, complex bilinear |
 | $J$, $J_2$ | multiplication by $i$; the alternating matrix $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ |
@@ -677,7 +606,7 @@ The space is the defining module of $\mathrm{SL}_2(\mathbb{C})$, the Weyl spinor
 | $\mathcal{C}_{H}$ | the Hermitian rank-one cone |
 | $\pi_u$ | the projector $uu^{\dagger}/(u^{\dagger}u)$ |
 | $\mathbb{P}^{1}$ | the projective line, the set of complex lines |
-| $\varkappa$ | the affine coordinate $u_{\blacktriangledown}/u_{\blacktriangle}$ |
+| $\varkappa$ | the affine coordinate $u_2/u_1$ |
 | $\sigma_0,\sigma_1,\sigma_2,\sigma_3$ | the Pauli basis of the Hermitian matrices; $\sigma_0=I_2$ |
 | $i\sigma_0,i\sigma_1,i\sigma_2,i\sigma_3$ | the anti-Hermitian basis, of $\mathfrak{u}(2)$ |
 | $t,x,y,z$ | the Pauli coordinates, $t=\tfrac12\operatorname{tr}M$ |
@@ -688,6 +617,6 @@ The space is the defining module of $\mathrm{SL}_2(\mathbb{C})$, the Weyl spinor
 
 ## Further Reading
 
-*Duo-Complex Numbers* fixes the space, its two scalar structures, the complex structure and the norm, and is the entry point of the category. *$M_2(\mathbb{C})$ Defining Representation : Products, Forms and Norms* is the second article of this trio: the three pairings of two columns, their six real forms, the two pairings of two operators, the determinant as a quadratic form and the four norms. *$M_2(\mathbb{C})$ Defining Representation : Operators* is the third: the two-sided family and its semigroup. *The Three Canonical Forms on $\mathbb{C}^2$* proves the properties of $H$, $B$ and $\omega$, their Gram matrices, their isometry groups and their isotropic sets. *Duo-Complex Numbers* fixes the space, its scalar structures, the complex structure and the norm. *The Realification of $\mathbb{C}^2$* is a separate article of the corpus and is not used here: **this trio reads the carrier as a complex space of dimension two and every operator as a $2\times2$ complex matrix**, and no object of the three articles is a matrix of size four or a quadruple of real coordinates.
+*The Complex Two-Dimensional Space* fixes the space, its two scalar structures, the standard complex basis and the complex structure and norm, and is the entry point of the category. *$M_2(\mathbb{C})$ Defining Representation : Products, Forms and Norms* is the second article of this trio: the three pairings of two columns, their six real forms, the two pairings of two operators, the determinant as a quadratic form and the four norms. *$M_2(\mathbb{C})$ Defining Representation : Operators* is the third: the two-sided family and its semigroup. *The Three Canonical Forms on $\mathbb{C}^2$* proves the properties of $H$, $B$ and $\omega$, their Gram matrices, their isometry groups and their isotropic sets. *The Realification of $\mathbb{C}^2$* is a separate article of the corpus and is not used here: **this trio reads the carrier as a complex space of dimension two and every operator as a $2\times2$ complex matrix**, and no object of the three articles is a matrix of size four or a quadruple of real coordinates.
 
-On the algebra side, *$M_2(\mathbb{C})$ Pauli Representation* and its operators companion read $\mathbb{B}\cong M_2(\mathbb{C})$ as a set of matrices, with the frame, the Peirce decomposition, the trace, the determinant, the projectors, the adjugate and the norms. The companion of this article is *$M_2(\mathbb{C})$ Defining Representation : Operators*, which treats $L_{u}R_{\digamma_{\mathrm{map}}}$ as an operator, its composition, its length, its adjoints and the two cones as sets of operators. For the general size, *$M_4(\mathbb{C})$ Pauli Representation* gives the rank criterion and the determinantal variety, of which §*The Bilinear Cone and the Segre Quadric* is the two-dimensional case. For the analysis of the space, *Several Complex Variables* is the general theory and *Analysis on $\mathbb{C}^2$* its two-variable case.
+On the algebra side, *Duo-Complex Numbers* is the two-dimensional nonunital algebra on this carrier, and *Reduced Biquaternions* is the commutative algebra on it. *$M_2(\mathbb{C})$ Pauli Representation* and its operators companion read $\mathbb{B}\cong M_2(\mathbb{C})$ as a set of matrices, with the frame, the Peirce decomposition, the trace, the determinant, the projectors, the adjugate and the norms. The companion of this article is *$M_2(\mathbb{C})$ Defining Representation : Operators*, which treats $L_{u}R_{\digamma_{\mathrm{map}}}$ as an operator, its composition, its length, its adjoints and the two cones as sets of operators. For the general size, *$M_4(\mathbb{C})$ Pauli Representation* gives the rank criterion and the determinantal variety, of which §*The Bilinear Cone and the Segre Quadric* is the two-dimensional case. For the analysis of the space, *Several Complex Variables* is the general theory and *Analysis on $\mathbb{C}^2$* its two-variable case.

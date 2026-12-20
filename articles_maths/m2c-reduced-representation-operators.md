@@ -88,7 +88,7 @@ again inside the family, because the tessarine sign is $\mathbb{C}$-linear and m
 
 So the family is closed under all three adjoints, and the three involutions of the algebra of *The Two Involutions and the Group of Involutions of the Reduced Biquaternions* are exactly the three adjoint operations, the fourth element of the Klein group being the composite. There is no adjoint of the family that leaves it, which is the precise sense in which this category, unlike the dual-number one, is a good category for Hilbert-space methods.
 
-**The self-adjoint, the anti-self-adjoint and the normal members.** For the transpose form every member is self-adjoint and the anti-self-adjoint sector is $\{0\}$. For the Frobenius form the self-adjoint members are those with $\bar{\breve Q}=\breve Q$, that is the plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$; the anti-self-adjoint ones those with $Q_{\blacktriangle},Q_{\blacktriangledown}$ purely imaginary, that is the plane $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$; and every member is normal, because every member is normal as a symmetric matrix, $L_{\breve Q}^{\dagger}L_{\breve Q}=\bar{\mathsf M}\mathsf M=\mathsf M\mathsf M^{\dagger}=L_{\breve Q}L_{\breve Q}^{\dagger}$. So the family is a commutative $*$-algebra of normal operators, the smallest nontrivial one of the block, and it is the reason the spectral theory of the algebra is diagonal.
+**The self-adjoint, the anti-self-adjoint and the normal members.** For the transpose form every member is self-adjoint and the anti-self-adjoint sector is $\{0\}$. For the Frobenius form the self-adjoint members are those with $\bar{\breve Q}=\breve Q$, that is the plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$; the anti-self-adjoint ones those with $Q_{\mathrm{sc}},Q_{\mathrm{vect}}$ purely imaginary, that is the plane $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$; and every member is normal, because every member is normal as a symmetric matrix, $L_{\breve Q}^{\dagger}L_{\breve Q}=\bar{\mathsf M}\mathsf M=\mathsf M\mathsf M^{\dagger}=L_{\breve Q}L_{\breve Q}^{\dagger}$. So the family is a commutative $*$-algebra of normal operators, the smallest nontrivial one of the block, and it is the reason the spectral theory of the algebra is diagonal.
 
 **The isometries.** For the Frobenius form,
 $$
@@ -96,7 +96,7 @@ L_{\breve Q}^{*}L_{\breve Q}=\mathrm I\iff |Q_{+}|=|Q_{-}|=1,
 $$
 so the isometry group of the family is the **two-torus** $T^{2}$, of real dimension two, contained in the group of invertibles $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ as its compact retract. For the transpose form,
 $$
-L_{\breve Q}^{\mathsf T}L_{\breve Q}=\mathrm I\iff Q_{\blacktriangle}Q_{\blacktriangledown}=0,\ Q_{\blacktriangle}^{2}+Q_{\blacktriangledown}^{2}=1,
+L_{\breve Q}^{\mathsf T}L_{\breve Q}=\mathrm I\iff Q_{\mathrm{sc}}Q_{\mathrm{vect}}=0,\ Q_{\mathrm{sc}}^{2}+Q_{\mathrm{vect}}^{2}=1,
 $$
 so the orthogonal group of the family is the **four-group** $\{\pm1,\pm i\vec u_{\mathrm r}\}$, of four elements. The two answers differ by the same amount as the transpose and the adjoint differ, and they are the two extremes of the block: a continuous group for the unitary reading and a finite one for the orthogonal reading.
 
@@ -218,9 +218,9 @@ $$
 $$
 which is the Kronecker product of two matrices of the image. Since each factor is symmetric, the transpose is immaterial, and the display is the honest Kronecker product.
 
-**The invariants.** With $\mathsf M(\breve Q)=\begin{pmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\ Q_{\blacktriangledown}&Q_{\blacktriangle}\end{pmatrix}$ and the same for $\breve P$,
+**The invariants.** With $\mathsf M(\breve Q)=\begin{pmatrix}Q_{\mathrm{sc}}&Q_{\mathrm{vect}}\\ Q_{\mathrm{vect}}&Q_{\mathrm{sc}}\end{pmatrix}$ and the same for $\breve P$,
 $$
-\operatorname{tr}\mathsf K=4Q_{\blacktriangle}P_{\blacktriangle},\qquad \det\mathsf K=\bigl(\langle\breve Q\rangle_{\mathrm{ts}}\langle\breve P\rangle_{\mathrm{ts}}\bigr)^{2},\qquad \operatorname{rank}\mathsf K\in\{0,1,2,4\},
+\operatorname{tr}\mathsf K=4Q_{\mathrm{sc}}P_{\mathrm{sc}},\qquad \det\mathsf K=\bigl(\langle\breve Q\rangle_{\mathrm{ts}}\langle\breve P\rangle_{\mathrm{ts}}\bigr)^{2},\qquad \operatorname{rank}\mathsf K\in\{0,1,2,4\},
 $$
 the trace being the product of the two traces, the determinant the square of the product of the two determinants because the Kronecker product of two $2\times2$ matrices has determinant $\det^{2}\det^{2}$, and the rank the product of the two ranks. The rank $4$ is attained exactly when the two parameters are invertible, the rank $1$ when both are on zero divisors, and the intermediate values $2$ when one is invertible and the other is not: four values, so the second rank of the article is not vacuous.
 
@@ -248,7 +248,7 @@ a two-dimensional subspace of the four-dimensional $M_{2}(\mathbb{C})$. So the d
 
 **The array of the pair.** For the pair $(\breve Q,\breve P)$ the coefficient array is the rank-one matrix
 $$
-c=q\,p^{\mathsf T},\qquad q=(Q_{\blacktriangle},Q_{\blacktriangledown}),\quad p=(P_{\blacktriangle},P_{\blacktriangledown}),
+c=q\,p^{\mathsf T},\qquad q=(Q_{\mathrm{sc}},Q_{\mathrm{vect}}),\quad p=(P_{\mathrm{sc}},P_{\mathrm{vect}}),
 $$
 of rank one unless one of the two parameters vanishes, in which case it is zero. So the coefficient array of a two-sided operator is **always of rank at most one**, its rank is one on the complement of the four pieces of the zero set of the previous section, and the operator rank and the coefficient rank are as unrelated here as they are in the biquaternion category: the coefficient rank is one on the whole family except the zero operator, while the operator rank takes the three values $2,1,0$.
 
@@ -363,7 +363,7 @@ so the bicommutant theorem holds for a reason that has nothing to do with finite
 4. The isometries are the torus $T^{2}$ for the Frobenius form and the four-group $\{\pm1,\pm i\vec u_{\mathrm r}\}$ for the transpose form; every member is normal.
 5. The zero operator is attained by pairs of nonzero parameters, $L_{\Pi_{+}}R_{\Pi_{-}}=0$, the zero set of $\beta$ is a union of four pieces, and the fibre over a nonzero element is a torsor over $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ retracting onto $T^{2}$.
 6. The plain two-sided operator has trivial kernel and four-element fibres, the squaring map is surjective because the algebra is a product of two fields, and the modulus two-sided operator is onto a **quadrant** with the torus $T^{2}$ as fibre, the only cone of operators of the category.
-7. The Kronecker display is $\mathsf M(\breve P)^{\mathsf T}\otimes\mathsf M(\breve Q)$, with trace $4Q_{\blacktriangle}P_{\blacktriangle}$, determinant $(\langle\breve Q\rangle_{\mathrm{ts}}\langle\breve P\rangle_{\mathrm{ts}})^{2}$ and rank in $\{0,1,2,4\}$: the four values are all attained, so the second rank is not vacuous.
+7. The Kronecker display is $\mathsf M(\breve P)^{\mathsf T}\otimes\mathsf M(\breve Q)$, with trace $4Q_{\mathrm{sc}}P_{\mathrm{sc}}$, determinant $(\langle\breve Q\rangle_{\mathrm{ts}}\langle\breve P\rangle_{\mathrm{ts}})^{2}$ and rank in $\{0,1,2,4\}$: the four values are all attained, so the second rank is not vacuous.
 8. The coefficient array in the basis $L_{e_{\mu}}R_{e_{\nu}}$ is defined only modulo a two-dimensional space of relations, $L_{e_1}R_{e_1}=L_{e_2}R_{e_2}$ and $L_{e_1}R_{e_2}=L_{e_2}R_{e_1}$, and the array of a pair is always of rank at most one.
 9. The length is $0$ or $1$ on the family and undefined outside it, because the family is a subspace: the ladder of the biquaternion category collapses, and the collapse is the operator-theoretic content of semisimplicity.
 10. The automorphism group is $\mathbb{Z}_{2}$, realised by the conjugation with $\sigma_{3}$, which is outer in the algebra and inner in the ambient; there is no derivation; the ambient splits into the family, the traceless symmetric line and the anti-Hermitian line, and the frame is an orthogonal change of basis carrying the family to the diagonal subalgebra.

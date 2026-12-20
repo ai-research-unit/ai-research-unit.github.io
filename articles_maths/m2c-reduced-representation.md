@@ -6,19 +6,19 @@
 $$
 \mathbb{B}_{\mathrm{red}}=\mathbb{C}[\vec u_{\mathrm r}]/(\vec u_{\mathrm r}^{2}+1),
 $$
-with $i\vec u_{\mathrm r}$ central, of complex dimension two and real dimension four, and it is isomorphic to $\mathbb{C}\times\mathbb{C}$. Writing $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ with the two entries in $\mathbb{C}$, the left multiplication on the complex basis $(1,\vec u_{\mathrm r})$ is
+with $i\vec u_{\mathrm r}$ central, of complex dimension two and real dimension four, and it is isomorphic to $\mathbb{C}\times\mathbb{C}$. Writing $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ with the two entries in $\mathbb{C}$, the left multiplication on the complex basis $(1,\vec u_{\mathrm r})$ is
 $$
-\mathsf M(\breve Q)=\begin{pmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\ Q_{\blacktriangledown}&Q_{\blacktriangle}\end{pmatrix},
+\mathsf M(\breve Q)=\begin{pmatrix}Q_{\mathrm{sc}}&Q_{\mathrm{vect}}\\ Q_{\mathrm{vect}}&Q_{\mathrm{sc}}\end{pmatrix},
 $$
 a **symmetric** matrix with two equal diagonal entries and two equal off-diagonal entries. The image is two-dimensional over $\mathbb{C}$ inside the four-dimensional $M_{2}(\mathbb{C})$, and four-dimensional over $\mathbb{R}$ inside the eight-dimensional $M_{2}(\mathbb{C})$ read as a real algebra.
 
 **Two frames, one model.** In the idempotent basis $(\Pi_{+},\Pi_{-})$ the same element is the diagonal matrix $\operatorname{diag}(Q_{+},Q_{-})$, with
 $$
-Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown},\qquad Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown},
+Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}},\qquad Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}},
 $$
 the two idempotent coordinates. The two frames are related by one fixed change of basis, the matrix $P$, of determinant $-2$, and the relation is *the same for every element*: this is the matrix form of semisimplicity, and it is what the dual-number category of the block cannot have.
 
-**What the model shows.** The symmetry is the commutativity. The simultaneous diagonalisation is the semisimplicity, and the two diagonal entries are the two eigenvalues, which are the two components under $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$. The determinant of the model is the reduced norm $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=Q_{+}Q_{-}$, the multiplicative algebraic norm of the algebra and its invertibility criterion. The zero divisors are exactly the matrices of the image that drop rank to one, that is the elements with one vanishing idempotent coordinate, and they are **not nilpotent**: the algebra is reduced. The trace is twice the first complex coordinate and not the sum of the two eigenvalues over $\mathbb{C}$, which is a distinction the realification makes visible.
+**What the model shows.** The symmetry is the commutativity. The simultaneous diagonalisation is the semisimplicity, and the two diagonal entries are the two eigenvalues, which are the two components under $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$. The determinant of the model is the reduced norm $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=Q_{+}Q_{-}$, the multiplicative algebraic norm of the algebra and its invertibility criterion. The zero divisors are exactly the matrices of the image that drop rank to one, that is the elements with one vanishing idempotent coordinate, and they are **not nilpotent**: the algebra is reduced. The trace is twice the first complex coordinate and not the sum of the two eigenvalues over $\mathbb{C}$, which is a distinction the realification makes visible.
 
 **The one structural singularity of the category.** The reduced biquaternion algebra is the only algebra of the block that is **semisimple and neither a field nor a full matrix algebra over a division ring**. The complex numbers are a field, the split-complex numbers are a product of two copies of $\mathbb{R}$, the dual numbers are local and not reduced, the quaternion and biquaternion algebras are full matrix algebras, and the split-biquaternions are a product of two quaternion algebras, which is a full matrix algebra over $\mathbb{R}$ in disguise. Here the algebra is a product of two copies of $\mathbb{C}$ and its model is two-dimensional inside a four-dimensional algebra: the model is faithful and not surjective, and the deficit is exactly the two off-diagonal directions of $M_{2}(\mathbb{C})$.
 
@@ -30,11 +30,11 @@ the two idempotent coordinates. The two frames are related by one fixed change o
 
 **The complex basis.** The algebra is a free module of rank two over $\mathbb{C}$ on the basis $1,\vec u_{\mathrm r}$, with $(i\vec u_{\mathrm r})^{2}=1$ and $i\vec u_{\mathrm r}$ central, so the multiplication is
 $$
-(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})(P_{\blacktriangle}+i\vec u_{\mathrm r}P_{\blacktriangledown})=(Q_{\blacktriangle}P_{\blacktriangle}+Q_{\blacktriangledown}P_{\blacktriangledown})+i\vec u_{\mathrm r}(Q_{\blacktriangle}P_{\blacktriangledown}+Q_{\blacktriangledown}P_{\blacktriangle}).
+(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})(P_{\mathrm{sc}}+i\vec u_{\mathrm r}P_{\mathrm{vect}})=(Q_{\mathrm{sc}}P_{\mathrm{sc}}+Q_{\mathrm{vect}}P_{\mathrm{vect}})+i\vec u_{\mathrm r}(Q_{\mathrm{sc}}P_{\mathrm{vect}}+Q_{\mathrm{vect}}P_{\mathrm{sc}}).
 $$
 The real basis is $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, of four elements, and the element is written
 $$
-\breve Q=q_{0}+iq_{1}+i\vec u_{\mathrm r}q_{2}-\vec u_{\mathrm r}q_{3},\qquad Q_{\blacktriangle}=q_{0}+iq_{1},\quad Q_{\blacktriangledown}=q_{2}+iq_{3},
+\breve Q=q_{0}+iq_{1}+i\vec u_{\mathrm r}q_{2}-\vec u_{\mathrm r}q_{3},\qquad Q_{\mathrm{sc}}=q_{0}+iq_{1},\quad Q_{\mathrm{vect}}=q_{2}+iq_{3},
 $$
 with the four coefficients real.
 
@@ -144,7 +144,7 @@ $$
 $$
 \mathsf M(\breve Q)^{n}=\operatorname{diag}(Q_{+}^{n},Q_{-}^{n})=\frac{Q_{+}^{n}+Q_{-}^{n}}{2}\,\mathrm I_{2}+\frac{Q_{+}^{n}-Q_{-}^{n}}{2}\,\sigma_{1},
 $$
-and the second display is the binomial expansion of $(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})^{n}$ with the even and the odd powers of $i\vec u_{\mathrm r}$ collected, $(i\vec u_{\mathrm r})^{2k}=1$ and $(i\vec u_{\mathrm r})^{2k+1}=i\vec u_{\mathrm r}$. The formula has no nilpotent correction term, in contrast with the dual numbers, where the $n$-th power carried the term $nq^{n-1}q'\varepsilon$: the difference is that $(i\vec u_{\mathrm r})^{2}=+1$ and $\varepsilon^{2}=0$.
+and the second display is the binomial expansion of $(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})^{n}$ with the even and the odd powers of $i\vec u_{\mathrm r}$ collected, $(i\vec u_{\mathrm r})^{2k}=1$ and $(i\vec u_{\mathrm r})^{2k+1}=i\vec u_{\mathrm r}$. The formula has no nilpotent correction term, in contrast with the dual numbers, where the $n$-th power carried the term $nq^{n-1}q'\varepsilon$: the difference is that $(i\vec u_{\mathrm r})^{2}=+1$ and $\varepsilon^{2}=0$.
 
 **The functional calculus.** For a polynomial, or an analytic function $f$ on a neighbourhood of the two eigenvalues,
 $$
@@ -168,23 +168,23 @@ the four diagonal matrices $\operatorname{diag}(0,0)$, $\operatorname{diag}(1,1)
 
 **Theorem (the trace).** For every $\breve Q$,
 $$
-\operatorname{tr}\mathsf M(\breve Q)=2Q_{\blacktriangle},\qquad \operatorname{tr}L_{\breve Q}=4q_{0},
+\operatorname{tr}\mathsf M(\breve Q)=2Q_{\mathrm{sc}},\qquad \operatorname{tr}L_{\breve Q}=4q_{0},
 $$
 in the complex and in the real model.
 
-*Proof.* The two diagonal entries of the complex matrix are both $Q_{\blacktriangle}$; the real matrix takes $2q_{0}$ from each of the two diagonal blocks $A_{+}$, and the block $A_{-}$ is off the diagonal, so the total is $4q_{0}$.
+*Proof.* The two diagonal entries of the complex matrix are both $Q_{\mathrm{sc}}$; the real matrix takes $2q_{0}$ from each of the two diagonal blocks $A_{+}$, and the block $A_{-}$ is off the diagonal, so the total is $4q_{0}$.
 
-**Why the two differ by the realification and not by a factor of two alone.** The complex trace is $2Q_{\blacktriangle}$, a complex number, whose real part is $2q_{0}$ and whose imaginary part is $2q_{1}$. The real trace is $4q_{0}$: twice the real part, and nothing about $q_{1}$. So the real trace is the complex trace **plus its conjugate**,
+**Why the two differ by the realification and not by a factor of two alone.** The complex trace is $2Q_{\mathrm{sc}}$, a complex number, whose real part is $2q_{0}$ and whose imaginary part is $2q_{1}$. The real trace is $4q_{0}$: twice the real part, and nothing about $q_{1}$. So the real trace is the complex trace **plus its conjugate**,
 $$
 \operatorname{tr}L_{\breve Q}=\operatorname{tr}\mathsf M(\breve Q)+\overline{\operatorname{tr}\mathsf M(\breve Q)}=4q_{0},
 $$
-which is the general rule for the realification of a complex-linear operator, and it is the same rule that produced the trace $4q_{\blacktriangle}$ in the split-complex and dual categories with a real base field.
+which is the general rule for the realification of a complex-linear operator, and it is the same rule that produced the trace $4q_{\mathrm{sc}}$ in the split-complex and dual categories with a real base field.
 
-**The kernel of the trace.** The trace vanishes exactly when $Q_{\blacktriangle}=0$, that is on the complex line $\mathbb{C}\vec u_{\mathrm r}$, of real dimension two. This is **not** an ideal: the product of two elements of $\mathbb{C}\vec u_{\mathrm r}$ lies in $\mathbb{C}$, so the trace of a product of two traceless elements need not vanish. The traceless subspace is a complement of the scalar line and not a radical, and that is the structural difference from the dual-number category, where the traceless line was the maximal ideal.
+**The kernel of the trace.** The trace vanishes exactly when $Q_{\mathrm{sc}}=0$, that is on the complex line $\mathbb{C}\vec u_{\mathrm r}$, of real dimension two. This is **not** an ideal: the product of two elements of $\mathbb{C}\vec u_{\mathrm r}$ lies in $\mathbb{C}$, so the trace of a product of two traceless elements need not vanish. The traceless subspace is a complement of the scalar line and not a radical, and that is the structural difference from the dual-number category, where the traceless line was the maximal ideal.
 
 **The trace form.** The bilinear form $(\breve Q,\breve P)\mapsto\operatorname{tr}(\mathsf M(\breve Q)\mathsf M(\breve P))$ has
 $$
-\operatorname{tr}\bigl(\mathsf M(\breve Q)\mathsf M(\breve P)\bigr)=2(Q_{\blacktriangle}P_{\blacktriangle}+Q_{\blacktriangledown}P_{\blacktriangledown}),
+\operatorname{tr}\bigl(\mathsf M(\breve Q)\mathsf M(\breve P)\bigr)=2(Q_{\mathrm{sc}}P_{\mathrm{sc}}+Q_{\mathrm{vect}}P_{\mathrm{vect}}),
 $$
 so its Gram matrix in the complex basis $(1,\vec u_{\mathrm r})$ is
 $$
@@ -204,14 +204,14 @@ because the trace of a product of diagonal matrices is the sum of the products o
 
 **Theorem (the determinant of the model).** For every $\breve Q$,
 $$
-\det\mathsf M(\breve Q)=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=Q_{+}Q_{-}=\langle\breve Q\rangle_{\mathrm{ts}},
+\det\mathsf M(\breve Q)=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=Q_{+}Q_{-}=\langle\breve Q\rangle_{\mathrm{ts}},
 $$
 multiplicative, and in the real model
 $$
 \det L_{\breve Q}=|Q_{+}|^{2}|Q_{-}|^{2}=\bigl|\langle\breve Q\rangle_{\mathrm{ts}}\bigr|^{2}.
 $$
 
-*Proof.* The determinant of $\begin{pmatrix}a&b\\ b&a\end{pmatrix}$ is $a^{2}-b^{2}$, and $Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})$. For the real model, $L_{\breve Q}$ is carried by the block swap to $\operatorname{diag}(A_{+}+A_{-},A_{+}-A_{-})$, of determinant $|Q_{+}|^{2}|Q_{-}|^{2}$, since the real $2\times2$ block of the multiplication by a complex number $\omega$ has determinant $|\omega|^{2}$.
+*Proof.* The determinant of $\begin{pmatrix}a&b\\ b&a\end{pmatrix}$ is $a^{2}-b^{2}$, and $Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$. For the real model, $L_{\breve Q}$ is carried by the block swap to $\operatorname{diag}(A_{+}+A_{-},A_{+}-A_{-})$, of determinant $|Q_{+}|^{2}|Q_{-}|^{2}$, since the real $2\times2$ block of the multiplication by a complex number $\omega$ has determinant $|\omega|^{2}$.
 
 **The zero set.** The determinant vanishes exactly when one of the two idempotent coordinates vanishes,
 $$
@@ -253,13 +253,13 @@ and the matrix form is the diagonal matrix in the frame, with the two projectors
 $$
 \Pi_{+}=\frac{\breve Q-Q_{-}}{Q_{+}-Q_{-}},\qquad \Pi_{-}=\frac{\breve Q-Q_{+}}{Q_{-}-Q_{+}}
 $$
-expresses the two projectors as polynomials in $\breve Q$, and it fails exactly when the two eigenvalues coincide, $Q_{+}=Q_{-}$, that is when $Q_{\blacktriangledown}=0$ and the element is a scalar. At that point the denominator vanishes and the two formulas have no limit. The failure is of the **formula** and not of the **object**: the two projectors are constants of the algebra and exist at every element, and the spectral decomposition of a scalar element is the trivial $1=1\cdot\Pi_{+}+1\cdot\Pi_{-}$. The dual-number category is the case where the object itself does not exist, and the comparison is worth stating: here the Lagrange formula degenerates on a line, there it degenerates everywhere, because there is no idempotent at all.
+expresses the two projectors as polynomials in $\breve Q$, and it fails exactly when the two eigenvalues coincide, $Q_{+}=Q_{-}$, that is when $Q_{\mathrm{vect}}=0$ and the element is a scalar. At that point the denominator vanishes and the two formulas have no limit. The failure is of the **formula** and not of the **object**: the two projectors are constants of the algebra and exist at every element, and the spectral decomposition of a scalar element is the trivial $1=1\cdot\Pi_{+}+1\cdot\Pi_{-}$. The dual-number category is the case where the object itself does not exist, and the comparison is worth stating: here the Lagrange formula degenerates on a line, there it degenerates everywhere, because there is no idempotent at all.
 
 **The characteristic polynomial and the minimal polynomial.** The characteristic polynomial of the matrix is
 $$
-\chi(\lambda)=(\lambda-Q_{+})(\lambda-Q_{-})=\lambda^{2}-2Q_{\blacktriangle}\lambda+(Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}),
+\chi(\lambda)=(\lambda-Q_{+})(\lambda-Q_{-})=\lambda^{2}-2Q_{\mathrm{sc}}\lambda+(Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}),
 $$
-whose coefficients are the trace and the determinant. By Cayley–Hamilton the matrix satisfies $\mathsf M(\breve Q)^{2}-2Q_{\blacktriangle}\mathsf M(\breve Q)+\langle\breve Q\rangle_{\mathrm{ts}}\,\mathrm I_{2}=0$, which is the binomial identity of the product section. The minimal polynomial is $\chi$ for every element with $Q_{\blacktriangledown}\neq0$ and the linear polynomial $\lambda-Q_{\blacktriangle}$ for the scalars; so the two eigenvalues are distinct exactly when the element is not scalar, and the element is nonderogatory exactly then. In the dual-number category the minimal polynomial was $(t-q)^{2}$ on the maximal ideal, because the single eigenvalue was repeated and the element was derogatory; here the derogatory locus is a line and not an open set.
+whose coefficients are the trace and the determinant. By Cayley–Hamilton the matrix satisfies $\mathsf M(\breve Q)^{2}-2Q_{\mathrm{sc}}\mathsf M(\breve Q)+\langle\breve Q\rangle_{\mathrm{ts}}\,\mathrm I_{2}=0$, which is the binomial identity of the product section. The minimal polynomial is $\chi$ for every element with $Q_{\mathrm{vect}}\neq0$ and the linear polynomial $\lambda-Q_{\mathrm{sc}}$ for the scalars; so the two eigenvalues are distinct exactly when the element is not scalar, and the element is nonderogatory exactly then. In the dual-number category the minimal polynomial was $(t-q)^{2}$ on the maximal ideal, because the single eigenvalue was repeated and the element was derogatory; here the derogatory locus is a line and not an open set.
 
 **The zero-divisor case.** When one eigenvalue vanishes the rank drops to one, and the matrix is a scaled idempotent:
 $$
@@ -275,9 +275,9 @@ of rank one and kernel the other idempotent line. So the singular members of the
 
 **Theorem (the adjugate).** For every $\breve Q$,
 $$
-\operatorname{adj}\mathsf M(\breve Q)=\begin{pmatrix}Q_{\blacktriangle}&-Q_{\blacktriangledown}\\ -Q_{\blacktriangledown}&Q_{\blacktriangle}\end{pmatrix}=\mathsf M(\breve Q_{\mathrm{ts}}),
+\operatorname{adj}\mathsf M(\breve Q)=\begin{pmatrix}Q_{\mathrm{sc}}&-Q_{\mathrm{vect}}\\ -Q_{\mathrm{vect}}&Q_{\mathrm{sc}}\end{pmatrix}=\mathsf M(\breve Q_{\mathrm{ts}}),
 $$
-where $\breve Q_{\mathrm{ts}}=Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown}$ is the tessarine conjugate. Hence, on the invertibles,
+where $\breve Q_{\mathrm{ts}}=Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ is the tessarine conjugate. Hence, on the invertibles,
 $$
 \mathsf M(\breve Q)^{-1}=\frac{\mathsf M(\breve Q_{\mathrm{ts}})}{\langle\breve Q\rangle_{\mathrm{ts}}}=\mathsf M\!\left(\frac{\breve Q_{\mathrm{ts}}}{\langle\breve Q\rangle_{\mathrm{ts}}}\right)=\mathsf M\bigl(\breve Q^{-1}\bigr).
 $$
@@ -286,7 +286,7 @@ $$
 
 **The reading.** The formula is the algebraic formula $\breve Q^{-1}=\breve Q_{\mathrm{ts}}/\langle\breve Q\rangle_{\mathrm{ts}}$ and it holds at every invertible element. In the idempotent basis it is $\operatorname{diag}(Q_{+}^{-1},Q_{-}^{-1})$ and the adjugate there is $\operatorname{diag}(Q_{-},Q_{+})$, the **swap** of the two entries: the conjugate exchanges the two idempotent coordinates, $\overline{Q}_{+}=Q_{-}$ and $\overline{Q}_{-}=Q_{+}$, which is the matrix form of the fact that the tessarine sign exchanges $\Pi_{+}$ and $\Pi_{-}$.
 
-**The unit criterion.** The matrix is invertible exactly when $Q_{+}\neq0$ and $Q_{-}\neq0$, that is on the complement of the two planes of the determinant; in the coordinates $(1,\vec u_{\mathrm r})$ the criterion is $Q_{\blacktriangle}\neq\pm Q_{\blacktriangledown}$. The group of invertibles is therefore
+**The unit criterion.** The matrix is invertible exactly when $Q_{+}\neq0$ and $Q_{-}\neq0$, that is on the complement of the two planes of the determinant; in the coordinates $(1,\vec u_{\mathrm r})$ the criterion is $Q_{\mathrm{sc}}\neq\pm Q_{\mathrm{vect}}$. The group of invertibles is therefore
 $$
 \mathsf M\bigl({\mathbb{B}_{\mathrm{red}}}^{\times}\bigr)\cong\mathbb{C}^{\times}\times\mathbb{C}^{\times},
 $$
@@ -314,11 +314,11 @@ an identity in the entries, because $J\mathsf M(\breve Q)J=\mathsf M(\breve Q_{\
 
 For the **definite** form the identity fails, and
 $$
-\mathsf M(\breve Q)^{\mathsf T}\mathsf M(\breve Q)=\langle\breve Q\rangle\,\mathrm I_{2}+2Q_{\blacktriangle}Q_{\blacktriangledown}\,\sigma_{1},
+\mathsf M(\breve Q)^{\mathsf T}\mathsf M(\breve Q)=\langle\breve Q\rangle\,\mathrm I_{2}+2Q_{\mathrm{sc}}Q_{\mathrm{vect}}\,\sigma_{1},
 $$
-which is scalar exactly when $Q_{\blacktriangle}Q_{\blacktriangledown}=0$, that is on the union of the two coordinate lines $\mathbb{C}$ and $\mathbb{C}\vec u_{\mathrm r}$ and not at the scalars alone. For the **adjoint** the condition is different again,
+which is scalar exactly when $Q_{\mathrm{sc}}Q_{\mathrm{vect}}=0$, that is on the union of the two coordinate lines $\mathbb{C}$ and $\mathbb{C}\vec u_{\mathrm r}$ and not at the scalars alone. For the **adjoint** the condition is different again,
 $$
-\mathsf M(\breve Q)^{\dagger}\mathsf M(\breve Q)\ \text{is scalar}\iff |Q_{+}|^{2}=|Q_{-}|^{2}\iff \operatorname{Re}\bigl(Q_{\blacktriangle}\bar Q_{\blacktriangledown}\bigr)=0,
+\mathsf M(\breve Q)^{\dagger}\mathsf M(\breve Q)\ \text{is scalar}\iff |Q_{+}|^{2}=|Q_{-}|^{2}\iff \operatorname{Re}\bigl(Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}}\bigr)=0,
 $$
 a real hypersurface of codimension one that contains the two lines.
 
@@ -330,12 +330,12 @@ So the three forms give three conformal loci — everything, two lines, and a hy
 
 | form | definition | Gram matrix on $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ | real inertia | multiplicative |
 |---|---|---|---|---|
-| plain bilinear | $\langle\breve Q\rangle=Q_{\blacktriangle}^{2}+Q_{\blacktriangledown}^{2}$ | $\operatorname{diag}(1,-1,1,-1)$ | $(2,2)$ | no |
-| tessarine bilinear | $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$ | $\operatorname{diag}(1,-1,-1,1)$ | $(2,2)$ | yes |
-| plain sesquilinear | $\langle\breve Q\rangle_{*}=|Q_{\blacktriangle}|^{2}-|Q_{\blacktriangledown}|^{2}$ | $\operatorname{diag}(1,1,-1,-1)$ | $(2,2)$ | no |
-| tessarine sesquilinear | $\langle\breve Q\rangle_{\mathrm{ts}*}=|Q_{\blacktriangle}|^{2}+|Q_{\blacktriangledown}|^{2}$ | $\mathrm I_{4}$ | $(4,0)$ | no |
+| plain bilinear | $\langle\breve Q\rangle=Q_{\mathrm{sc}}^{2}+Q_{\mathrm{vect}}^{2}$ | $\operatorname{diag}(1,-1,1,-1)$ | $(2,2)$ | no |
+| tessarine bilinear | $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$ | $\operatorname{diag}(1,-1,-1,1)$ | $(2,2)$ | yes |
+| plain sesquilinear | $\langle\breve Q\rangle_{*}=|Q_{\mathrm{sc}}|^{2}-|Q_{\mathrm{vect}}|^{2}$ | $\operatorname{diag}(1,1,-1,-1)$ | $(2,2)$ | no |
+| tessarine sesquilinear | $\langle\breve Q\rangle_{\mathrm{ts}*}=|Q_{\mathrm{sc}}|^{2}+|Q_{\mathrm{vect}}|^{2}$ | $\mathrm I_{4}$ | $(4,0)$ | no |
 
-**The determinant is the multiplicative one.** The tessarine bilinear norm is $Q_{+}Q_{-}$, so it is the determinant of the model and the criterion of invertibility, and the algebra has **one** multiplicative norm and not two: the plain norm $Q_{\blacktriangle}^{2}+Q_{\blacktriangledown}^{2}$ is not multiplicative, because the sign $(i\vec u_{\mathrm r})^{2}=+1$ enters the expansion of $Q^{2}$ with the wrong sign. In the commutative categories of the block the determinant is always the multiplicative norm, and the reduced biquaternion case is the one in which the plain norm and the multiplicative norm are different complex-valued quadratic forms.
+**The determinant is the multiplicative one.** The tessarine bilinear norm is $Q_{+}Q_{-}$, so it is the determinant of the model and the criterion of invertibility, and the algebra has **one** multiplicative norm and not two: the plain norm $Q_{\mathrm{sc}}^{2}+Q_{\mathrm{vect}}^{2}$ is not multiplicative, because the sign $(i\vec u_{\mathrm r})^{2}=+1$ enters the expansion of $Q^{2}$ with the wrong sign. In the commutative categories of the block the determinant is always the multiplicative norm, and the reduced biquaternion case is the one in which the plain norm and the multiplicative norm are different complex-valued quadratic forms.
 
 **The positive definite one.** Only $\langle\breve Q\rangle_{\mathrm{ts}*}$ is positive definite, and it is the square of the Euclidean norm of the quadruple $(q_{0},q_{1},q_{2},q_{3})$. In the model it is the Frobenius form,
 $$
@@ -361,8 +361,8 @@ So the four forms are the four slots of a table of two binary choices, the conju
 
 | subspace | algebra condition | matrix condition | real dim |
 |---|---|---|---|
-| the scalar line $\mathbb{C}$ | $Q_{\blacktriangledown}=0$ | $b=c=0$, scalar | $2$ |
-| the axis line $\mathbb{C}\vec u_{\mathrm r}$ | $Q_{\blacktriangle}=0$ | $a=d=0$, multiple of $\sigma_{1}$ | $2$ |
+| the scalar line $\mathbb{C}$ | $Q_{\mathrm{vect}}=0$ | $b=c=0$, scalar | $2$ |
+| the axis line $\mathbb{C}\vec u_{\mathrm r}$ | $Q_{\mathrm{sc}}=0$ | $a=d=0$, multiple of $\sigma_{1}$ | $2$ |
 | the ideal $\mathbb{B}_{\mathrm{red}}\Pi_{+}$ | $Q_{-}=0$ | $\operatorname{diag}(\cdot,0)$ in the frame | $2$ |
 | the ideal $\mathbb{B}_{\mathrm{red}}\Pi_{-}$ | $Q_{+}=0$ | $\operatorname{diag}(0,\cdot)$ in the frame | $2$ |
 | the plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ | $q_{1}=q_{3}=0$ | real matrices of the image | $2$ |
@@ -400,14 +400,14 @@ which is a scalar operator only when the two moduli agree, and which is the oper
 
 ## Summary
 
-1. The model is $\mathsf M(\breve Q)=\begin{pmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\ Q_{\blacktriangledown}&Q_{\blacktriangle}\end{pmatrix}$, symmetric because the algebra is commutative, spanned by $\mathrm I_{2}$ and $\sigma_{1}=\mathsf M(i\vec u_{\mathrm r})$ with $\sigma_{1}^{2}=\mathrm I_{2}$; its image is the commutant of $\sigma_{1}$, a maximal commutative subalgebra of complex dimension two inside the four of $M_{2}(\mathbb{C})$.
+1. The model is $\mathsf M(\breve Q)=\begin{pmatrix}Q_{\mathrm{sc}}&Q_{\mathrm{vect}}\\ Q_{\mathrm{vect}}&Q_{\mathrm{sc}}\end{pmatrix}$, symmetric because the algebra is commutative, spanned by $\mathrm I_{2}$ and $\sigma_{1}=\mathsf M(i\vec u_{\mathrm r})$ with $\sigma_{1}^{2}=\mathrm I_{2}$; its image is the commutant of $\sigma_{1}$, a maximal commutative subalgebra of complex dimension two inside the four of $M_{2}(\mathbb{C})$.
 2. The membership test is the two linear equations $a=d$ and $b=c$ and not a determinantal condition; the image is a subspace and not a cone.
-3. The idempotent frame $(\Pi_{+},\Pi_{-})$ diagonalises every element at once, by the fixed matrix $P$ of determinant $-2$ and $P^{2}=2\,\mathrm I_{2}$, and the diagonal entries are the two idempotent coordinates $Q_{\pm}=Q_{\blacktriangle}\pm Q_{\blacktriangledown}$.
+3. The idempotent frame $(\Pi_{+},\Pi_{-})$ diagonalises every element at once, by the fixed matrix $P$ of determinant $-2$ and $P^{2}=2\,\mathrm I_{2}$, and the diagonal entries are the two idempotent coordinates $Q_{\pm}=Q_{\mathrm{sc}}\pm Q_{\mathrm{vect}}$.
 4. The regular module is completely reducible, the sum of the two simple modules $\mathbb{C}\Pi_{\pm}$, and the Peirce frame exists with two central idempotents and no off-diagonal matrix unit: the exact opposite of the non-split extension of the dual-number category.
-5. The trace is $2Q_{\blacktriangle}$ in the complex model and $4q_{0}$ in the realification, the second being the first plus its conjugate; the trace form is $2\,\mathrm I_{2}$, nondegenerate of real inertia $(2,2)$.
+5. The trace is $2Q_{\mathrm{sc}}$ in the complex model and $4q_{0}$ in the realification, the second being the first plus its conjugate; the trace form is $2\,\mathrm I_{2}$, nondegenerate of real inertia $(2,2)$.
 6. The determinant of the model is the reduced norm $Q_{+}Q_{-}=\langle\breve Q\rangle_{\mathrm{ts}}$, multiplicative, whose zero set is the union of the two transverse planes $Q_{+}=0$ and $Q_{-}=0$; the rank ladder is $2,1,0$, doubled in the realification.
 7. Every element is diagonalisable by the same frame, the eigendecomposition is the Peirce decomposition, and Lagrange's formula degenerates on the scalar line although the projectors themselves exist there: the failure is of the formula and not of the object.
-8. The adjugate is the model of the tessarine conjugate, the inverse is $\mathsf M(\breve Q_{\mathrm{ts}}/\langle\breve Q\rangle_{\mathrm{ts}})$, and the three operations separate because the transpose is the identity on the image while the bar and the star are conjugate-linear; the model is conformal for the indefinite form $J$ at every element, and for the adjoint exactly on the hypersurface $\operatorname{Re}(Q_{\blacktriangle}\bar Q_{\blacktriangledown})=0$.
+8. The adjugate is the model of the tessarine conjugate, the inverse is $\mathsf M(\breve Q_{\mathrm{ts}}/\langle\breve Q\rangle_{\mathrm{ts}})$, and the three operations separate because the transpose is the identity on the image while the bar and the star are conjugate-linear; the model is conformal for the indefinite form $J$ at every element, and for the adjoint exactly on the hypersurface $\operatorname{Re}(Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}})=0$.
 9. The four algebraic norms are the four slots of two binary choices, the multiplicative one is the determinant, and the positive definite one is the Frobenius form $\tfrac12\operatorname{tr}(\mathsf M^{\dagger}\mathsf M)$, which defines the coordinatewise order and the positive quadrant of the frame.
 10. The distinguished subspaces are the scalar line, the axis line, the two ideals, the three fixed planes of the involutions and the union of two planes of the zero divisors; the invertibles form $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ with four contractible components, the idempotents are four points and the nilpotents one.
 
@@ -415,15 +415,15 @@ which is a scalar operator only when the two moduli agree, and which is the oper
 
 | Symbol | Meaning | Article |
 |---|---|---|
-| $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | a reduced biquaternion, $i\vec u_{\mathrm r}$ central with $(i\vec u_{\mathrm r})^{2}=1$ | *Reduced Biquaternion Space* |
+| $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | a reduced biquaternion, $i\vec u_{\mathrm r}$ central with $(i\vec u_{\mathrm r})^{2}=1$ | *Reduced Biquaternion Space* |
 | $\mathsf M(\breve Q)$ | the $2\times2$ complex matrix of the left multiplication | this article |
 | $L_{\breve Q}$ | the $4\times4$ real matrix of the same operator | this article |
 | $\sigma_{1}$ | $\begin{pmatrix}0&1\\ 1&0\end{pmatrix}=\mathsf M(i\vec u_{\mathrm r})$, the involution generating the image | this article |
 | $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the two central idempotents | *The Peirce Basis of the Reduced Biquaternion Algebra* |
-| $Q_{\pm}=Q_{\blacktriangle}\pm Q_{\blacktriangledown}$ | the two idempotent coordinates, the two eigenvalues | this article |
+| $Q_{\pm}=Q_{\mathrm{sc}}\pm Q_{\mathrm{vect}}$ | the two idempotent coordinates, the two eigenvalues | this article |
 | $P=\begin{pmatrix}1&1\\ 1&-1\end{pmatrix}$ | the change to the idempotent basis, $\det P=-2$, $P^{2}=2\,\mathrm I_{2}$ | this article |
 | $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}$ | the reduced norm, the determinant of the model | *Norm and Invertibility in the Algebra of the Reduced Biquaternions* |
-| $\breve Q_{\mathrm{ts}}=Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | the tessarine conjugate, the model of the adjugate | *The Two Involutions and the Group of Involutions of the Reduced Biquaternions* |
+| $\breve Q_{\mathrm{ts}}=Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | the tessarine conjugate, the model of the adjugate | *The Two Involutions and the Group of Involutions of the Reduced Biquaternions* |
 | $\breve Q^{*}$ | the star conjugate, the composite of the bar and the tessarine sign | *The Two Involutions and the Group of Involutions of the Reduced Biquaternions* |
 | $J=\operatorname{diag}(1,-1)$ | the conjugation realising the tessarine sign, $J\mathsf M J=\mathsf M(\breve Q_{\mathrm{ts}})$ | this article |
 | $E_{++},E_{--}$ | the two diagonal matrix units, the projectors in the frame | this article |

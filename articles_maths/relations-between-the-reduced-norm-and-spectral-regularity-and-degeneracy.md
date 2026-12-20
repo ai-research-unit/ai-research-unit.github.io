@@ -8,44 +8,44 @@ The reduced biquaternion algebra
 $$
 \mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}
 $$
-carries two quadratic conditions on an element $\breve Q=Q_\blacktriangle+i\vec u_{\mathrm r}Q_\blacktriangledown$:
+carries two quadratic conditions on an element $\breve Q=Q_\mathrm{sc}+i\vec u_{\mathrm r}Q_\mathrm{vect}$:
 $$
-\nu(\breve Q)=Q_+Q_-=Q_\blacktriangle^{2}-Q_\blacktriangledown^{2},
+\nu(\breve Q)=Q_+Q_-=Q_\mathrm{sc}^{2}-Q_\mathrm{vect}^{2},
 \qquad
-\delta(\breve Q)^{2}=(Q_+-Q_-)^{2}=4Q_\blacktriangledown^{2}.
+\delta(\breve Q)^{2}=(Q_+-Q_-)^{2}=4Q_\mathrm{vect}^{2}.
 $$
 The first is the reduced norm; it is multiplicative, vanishes on the two hyperplanes $Q_+=0$ and $Q_-=0$, whose nonzero points are the zero divisors, and decides invertibility. The second is the square of the eigenvalue difference, the discriminant of the characteristic polynomial; it vanishes on the scalar line $Q_+=Q_-$ and decides whether the two eigenvalues can be told apart. This article compares the two, proves that the conditions are independent, shows that the zero divisors are spectrally regular and that the punctured scalar line is norm-regular and spectrally degenerate, identifies the origin as doubly degenerate, and records the chain of invariants. The spectral criterion is *Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra*; the four combinations are *The four strata of the Reduced Biquaternion Algebra*.
 
-**Notation.** The element is $\breve Q=Q_\blacktriangle+i\vec u_{\mathrm r}Q_\blacktriangledown$ with $(i\vec u_{\mathrm r})^{2}=+1$, $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$ and $i^{2}=-1$; $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$; $Q_\pm=Q_\blacktriangle\pm Q_\blacktriangledown$; and $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$. The reduced norm and the unit criterion are *Norm and Invertibility in the Algebra of the Reduced Biquaternions*; the zero divisors are *Zero Divisors of the Algebra of the Reduced Biquaternions*; the spectrum and the spectral decomposition are *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*.
+**Notation.** The element is $\breve Q=Q_\mathrm{sc}+i\vec u_{\mathrm r}Q_\mathrm{vect}$ with $(i\vec u_{\mathrm r})^{2}=+1$, $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$ and $i^{2}=-1$; $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$; $Q_\pm=Q_\mathrm{sc}\pm Q_\mathrm{vect}$; and $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$. The reduced norm and the unit criterion are *Norm and Invertibility in the Algebra of the Reduced Biquaternions*; the zero divisors are *Zero Divisors of the Algebra of the Reduced Biquaternions*; the spectrum and the spectral decomposition are *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*.
 
 ## The Two Quadratic Invariants
 
 **Definition (reduced norm).** The **reduced norm** is
 $$
-\nu(\breve Q)=Q_+Q_-=(Q_\blacktriangle+Q_\blacktriangledown)(Q_\blacktriangle-Q_\blacktriangledown)=Q_\blacktriangle^{2}-Q_\blacktriangledown^{2}.
+\nu(\breve Q)=Q_+Q_-=(Q_\mathrm{sc}+Q_\mathrm{vect})(Q_\mathrm{sc}-Q_\mathrm{vect})=Q_\mathrm{sc}^{2}-Q_\mathrm{vect}^{2}.
 $$
 
 **Definition (eigenvalue difference and discriminant).** The **eigenvalue difference** is
 $$
-\delta(\breve Q)=Q_+-Q_-=2Q_\blacktriangledown,
+\delta(\breve Q)=Q_+-Q_-=2Q_\mathrm{vect},
 $$
 and the **discriminant** is
 $$
-\Delta(\breve Q)=\delta(\breve Q)^{2}=4Q_\blacktriangledown^{2}.
+\Delta(\breve Q)=\delta(\breve Q)^{2}=4Q_\mathrm{vect}^{2}.
 $$
 
 **Theorem (the algebraic relation).** The two invariants satisfy
 $$
-\Delta=(Q_++Q_-)^{2}-4Q_+Q_-=4Q_\blacktriangle^{2}-4(Q_\blacktriangle^{2}-Q_\blacktriangledown^{2})=4Q_\blacktriangledown^{2}.
+\Delta=(Q_++Q_-)^{2}-4Q_+Q_-=4Q_\mathrm{sc}^{2}-4(Q_\mathrm{sc}^{2}-Q_\mathrm{vect}^{2})=4Q_\mathrm{vect}^{2}.
 $$
 
-*Proof.* Expand $(Q_++Q_-)^{2}-4Q_+Q_-=(Q_+-Q_-)^{2}=\delta^{2}$ and substitute $Q_\pm=Q_\blacktriangle\pm Q_\blacktriangledown$. The last equality is $4Q_\blacktriangle^{2}-4Q_\blacktriangle^{2}+4Q_\blacktriangledown^{2}$.
+*Proof.* Expand $(Q_++Q_-)^{2}-4Q_+Q_-=(Q_+-Q_-)^{2}=\delta^{2}$ and substitute $Q_\pm=Q_\mathrm{sc}\pm Q_\mathrm{vect}$. The last equality is $4Q_\mathrm{sc}^{2}-4Q_\mathrm{sc}^{2}+4Q_\mathrm{vect}^{2}$.
 
 **Proposition (the roles in the characteristic polynomial).** The characteristic polynomial is
 $$
-p_{\breve Q}(X)=X^{2}-(Q_++Q_-)X+Q_+Q_-=X^{2}-2Q_\blacktriangle X+\nu(\breve Q).
+p_{\breve Q}(X)=X^{2}-(Q_++Q_-)X+Q_+Q_-=X^{2}-2Q_\mathrm{sc} X+\nu(\breve Q).
 $$
-Its constant term is the reduced norm, its discriminant is $\Delta(\breve Q)$, and its scalar part is $Q_\blacktriangle=\tfrac12(Q_++Q_-)$. The reduced norm is multiplicative,
+Its constant term is the reduced norm, its discriminant is $\Delta(\breve Q)$, and its scalar part is $Q_\mathrm{sc}=\tfrac12(Q_++Q_-)$. The reduced norm is multiplicative,
 $$
 \nu(\breve Q_1\breve Q_2)=\nu(\breve Q_1)\nu(\breve Q_2),
 $$
@@ -57,7 +57,7 @@ $$
 $$
 The difference is linear in the coordinates, hence additive. For the failure of multiplicativity of $\Delta$, take $\breve Q_1=\Pi_+$ and $\breve Q_2=\Pi_-$: their product is $0$, so $\Delta(\breve Q_1\breve Q_2)=0$, while $\Delta(\Pi_+)=1$ and $\Delta(\Pi_-)=1$, so $\Delta(\breve Q_1)\Delta(\breve Q_2)=1\neq0$. For the failure of additivity, $\Delta(\Pi_++\Pi_-)=\Delta(1)=0$, while $\Delta(\Pi_+)+\Delta(\Pi_-)=2$.
 
-**Remark (the two forms).** In the coordinates $(Q_\blacktriangle,Q_\blacktriangledown)$, the reduced norm is the non-degenerate hyperbolic form $Q_\blacktriangle^{2}-Q_\blacktriangledown^{2}$, of real inertia $(2,2)$. The discriminant is the square $4Q_\blacktriangledown^{2}$ of a linear form, hence degenerate; its zero set is the single line $Q_\blacktriangledown=0$, while the zero set of $\nu$ is the union of the two lines $Q_+=0$ and $Q_-=0$.
+**Remark (the two forms).** In the coordinates $(Q_\mathrm{sc},Q_\mathrm{vect})$, the reduced norm is the non-degenerate hyperbolic form $Q_\mathrm{sc}^{2}-Q_\mathrm{vect}^{2}$, of real inertia $(2,2)$. The discriminant is the square $4Q_\mathrm{vect}^{2}$ of a linear form, hence degenerate; its zero set is the single line $Q_\mathrm{vect}=0$, while the zero set of $\nu$ is the union of the two lines $Q_+=0$ and $Q_-=0$.
 
 ## Independence of the Two Conditions
 
@@ -72,7 +72,7 @@ The difference is linear in the coordinates, hence additive. For the failure of 
 | $\Sigma_{10}$ | $(1,1)$ | $1$ | $1$ | $0$ |
 | $\Sigma_{00}$ | $(0,0)$ | $0$ | $0$ | $0$ |
 
-*Proof.* The element is recovered from $(Q_+,Q_-)$ by $Q_\blacktriangle=\tfrac12(Q_++Q_-)$ and $Q_\blacktriangledown=\tfrac12(Q_+-Q_-)$, so each pair gives the displayed element. The values of $\nu$ and $\delta$ are read from the definitions. Hence neither predicate implies the other, and neither of the two zero sets contains the other.
+*Proof.* The element is recovered from $(Q_+,Q_-)$ by $Q_\mathrm{sc}=\tfrac12(Q_++Q_-)$ and $Q_\mathrm{vect}=\tfrac12(Q_+-Q_-)$, so each pair gives the displayed element. The values of $\nu$ and $\delta$ are read from the definitions. Hence neither predicate implies the other, and neither of the two zero sets contains the other.
 
 **Corollary (the zero sets meet only at the origin).** The norm-zero set and the spectral-degenerate set satisfy
 $$
@@ -101,11 +101,11 @@ If $Q_-=0$, the roles of $\Pi_+$ and $\Pi_-$ are exchanged.
 
 **Theorem (the punctured scalar line is norm-regular and spectrally degenerate).** On the set
 $$
-\mathbb{C}^{\times}\cdot1=\{Q_+=Q_-\neq0\}=\{Q_\blacktriangledown=0,\ Q_\blacktriangle\neq0\},
+\mathbb{C}^{\times}\cdot1=\{Q_+=Q_-\neq0\}=\{Q_\mathrm{vect}=0,\ Q_\mathrm{sc}\neq0\},
 $$
 the reduced norm is $\nu=Q_+^{2}\neq0$, so the element is invertible; the spectrum is the singleton $\{Q_+\}$; the characteristic polynomial is $(X-Q_+)^{2}$; the minimal polynomial is $X-Q_+$; the spectral decomposition is the one-term writing $Q_+1$; and the element is semisimple, not defective.
 
-*Proof.* The identities $Q_+=Q_-$ and $Q_+\neq0$ give $Q_\blacktriangle=Q_+\neq0$ and $Q_\blacktriangledown=0$, hence $\nu=Q_+^{2}\neq0$. The spectrum, the characteristic polynomial and the minimal polynomial are those of the scalar line in *Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra*, §*The Scalar Stratum*. The minimal polynomial is linear, hence squarefree, so the element is semisimple.
+*Proof.* The identities $Q_+=Q_-$ and $Q_+\neq0$ give $Q_\mathrm{sc}=Q_+\neq0$ and $Q_\mathrm{vect}=0$, hence $\nu=Q_+^{2}\neq0$. The spectrum, the characteristic polynomial and the minimal polynomial are those of the scalar line in *Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra*, §*The Scalar Stratum*. The minimal polynomial is linear, hence squarefree, so the element is semisimple.
 
 **Theorem (the origin is doubly degenerate).** At $\breve Q=0$, both conditions degenerate: $\nu(0)=0$ and $\delta(0)=0$. The spectrum is $\{0\}$, the characteristic polynomial is $X^{2}$, the minimal polynomial is $X$, the eigenspace is all of $\mathbb{B}_{\mathrm{red}}$, and the spectral decomposition is the one-term writing $0=0\cdot1$.
 
@@ -160,9 +160,9 @@ with factors $(1,2)$ and $(2,1)$. An element of $\Sigma_{01}$ times an element o
 
 The reduced norm and the eigenvalue difference are the two quadratic invariants:
 $$
-\nu=Q_+Q_-=Q_\blacktriangle^{2}-Q_\blacktriangledown^{2},
+\nu=Q_+Q_-=Q_\mathrm{sc}^{2}-Q_\mathrm{vect}^{2},
 \qquad
-\delta^{2}=(Q_+-Q_-)^{2}=4Q_\blacktriangledown^{2}.
+\delta^{2}=(Q_+-Q_-)^{2}=4Q_\mathrm{vect}^{2}.
 $$
 The first is multiplicative, vanishes on the two hyperplanes $Q_+=0$ and $Q_-=0$, and decides invertibility. The second is the discriminant of the characteristic polynomial, vanishes on the scalar line $Q_+=Q_-$, and decides spectral degeneracy. They are related by $\delta^{2}=(Q_++Q_-)^{2}-4\nu$, so the characteristic polynomial is determined by the trace and the reduced norm.
 
@@ -174,10 +174,10 @@ The chain runs from the element to $(\nu,\delta)$, then to the binary pair $(\nu
 
 | symbol | meaning |
 |---|---|
-| $\nu(\breve Q)=Q_+Q_-=Q_\blacktriangle^{2}-Q_\blacktriangledown^{2}$ | the reduced norm |
-| $\delta(\breve Q)=Q_+-Q_-=2Q_\blacktriangledown$ | the eigenvalue difference |
-| $\Delta(\breve Q)=\delta^{2}=4Q_\blacktriangledown^{2}$ | the discriminant |
-| $Q_++Q_-=2Q_\blacktriangle$ | the trace |
+| $\nu(\breve Q)=Q_+Q_-=Q_\mathrm{sc}^{2}-Q_\mathrm{vect}^{2}$ | the reduced norm |
+| $\delta(\breve Q)=Q_+-Q_-=2Q_\mathrm{vect}$ | the eigenvalue difference |
+| $\Delta(\breve Q)=\delta^{2}=4Q_\mathrm{vect}^{2}$ | the discriminant |
+| $Q_++Q_-=2Q_\mathrm{sc}$ | the trace |
 | $\nu_0,\sigma_0$ | the binary norm and spectral predicates |
 | $\Sigma_{ij}$ | the sector with $\nu_0=i$ and $\sigma_0=j$ |
 | $\{Q_+Q_-=0\}$ | the norm-zero set, the two coordinate hyperplanes |

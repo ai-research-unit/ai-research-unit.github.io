@@ -26,9 +26,9 @@ Sp(2,\mathbb{C})&=\{A\in GL_2(\mathbb{C}):A^{T}\Omega A=\Omega\},
 $$
 where $\Omega=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$.
 
-**Proposition (the defining forms).** The group $U(2)$ is the stabiliser of the Hermitian form $H(Q_1,Q_2)=Q_{1\blacktriangle}\overline{Q_{2\blacktriangle}}+Q_{1\blacktriangledown}\overline{Q_{2\blacktriangledown}}$; the group $O(2,\mathbb{C})$ is the stabiliser of the bilinear form $B(Q_1,Q_2)=Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown}$; the group $Sp(2,\mathbb{C})$ is the stabiliser of the symplectic form $\omega$; and $SL_2(\mathbb{C})$ is the kernel of the determinant.
+**Proposition (the defining forms).** The group $U(2)$ is the stabiliser of the Hermitian form $H(Q,Q')=Q_1\overline{Q'_1}+Q_2\overline{Q'_2}$; the group $O(2,\mathbb{C})$ is the stabiliser of the bilinear form $B(Q,Q')=Q_1Q'_1+Q_2Q'_2$; the group $Sp(2,\mathbb{C})$ is the stabiliser of the symplectic form $\omega$; and $SL_2(\mathbb{C})$ is the kernel of the determinant.
 
-*Proof.* The identities $H(AQ_1,AQ_2)=H(Q_1,Q_2)$, $B(AQ_1,AQ_2)=B(Q_1,Q_2)$ and $\omega(AQ_1,AQ_2)=\omega(Q_1,Q_2)$ are exactly the matrix equations $A^*A=I$, $A^TA=I$ and $A^T\Omega A=\Omega$. The determinant is a homomorphism $GL_2(\mathbb{C})\to\mathbb{C}^*$ with kernel $SL_2(\mathbb{C})$.
+*Proof.* The identities $H(AQ,AQ')=H(Q,Q')$, $B(AQ,AQ')=B(Q,Q')$ and $\omega(AQ,AQ')=\omega(Q,Q')$ are exactly the matrix equations $A^*A=I$, $A^TA=I$ and $A^T\Omega A=\Omega$. The determinant is a homomorphism $GL_2(\mathbb{C})\to\mathbb{C}^*$ with kernel $SL_2(\mathbb{C})$.
 
 **Proposition (the symplectic group is special linear).** In complex dimension two,
 $$
@@ -199,7 +199,7 @@ with $SU(2)\cong S^3$ as the common compact core. The unitary groups act transit
 
 ## Further Reading
 
-- [Duo-Complex Numbers](duo-complex-numbers.html), for the space and the forms.
+- [The Complex Two-Dimensional Space](the-complex-two-dimensional-space.html), for the space and the forms.
 - [The Three Canonical Forms on $\mathbb{C}^2$](the-three-canonical-forms-on-c2.html), for $H$, $B$ and $\omega$ and the groups they define.
 - [The Subspaces of $\mathbb{C}^2$](the-subspaces-of-c2.html), for the lines, the Lagrangian planes and the isotropic lines.
 - [The Endomorphisms of $\mathbb{C}^2$](the-endomorphisms-of-c2.html), for $M_2(\mathbb{C})$, $GL_2$ and $PGL_2$.

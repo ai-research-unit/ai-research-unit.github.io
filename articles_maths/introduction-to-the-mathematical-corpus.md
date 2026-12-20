@@ -47,7 +47,7 @@ Parts I to IV develop the general theory layer by layer. Part VI reverses the di
 
 ### Part VII : Complex Studies
 
-Part VII completes the synthetic traversal with the categories whose coefficient field **is** $\mathbb{C}$: the complex numbers, the duo-complex numbers (the space $\mathbb{C}^2$), the reduced biquaternions, the space $\mathbb{C}^4$, the biquaternions, the complex matrix algebras $M_n(\mathbb{C})$ and $M_2(\mathbb{C})$ to $M_6(\mathbb{C})$, and the structural comparison around the biquaternions. The two synthetic Parts share their method and differ only in the coefficient ring; the complexification of a real system is the passage from Part VI to Part VII.
+Part VII completes the synthetic traversal with the categories whose coefficient field **is** $\mathbb{C}$: the complex numbers, the complex two-dimensional space and the duo-complex algebra on it, the reduced biquaternions, the space $\mathbb{C}^4$, the biquaternions, the complex matrix algebras $M_n(\mathbb{C})$ and $M_2(\mathbb{C})$ to $M_6(\mathbb{C})$, and the structural comparison around the biquaternions. The two synthetic Parts share their method and differ only in the coefficient ring; the complexification of a real system is the passage from Part VI to Part VII.
 
 The sizes of the parts are deliberately not recorded here. Articles are written continuously, so a census that is accurate today is stale tomorrow; the menu is the only authority on what exists and on what is still planned. What is stable is the structure, and the structure is what the rest of this article describes.
 

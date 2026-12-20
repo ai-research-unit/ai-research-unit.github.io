@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article classifies the subspaces of the duo-complex numbers: the complex subspaces, the real subspaces, the subspaces selected by the three canonical forms, and the Grassmannians that parametrise them. It is the place where the forms of the previous article acquire a geometric meaning: the isotropic lines of $B$ and the Lagrangian planes of $\omega$ and $\Omega$ are subspaces, and their classification is the first geometric statement of the category.
+This article classifies the subspaces of the complex two-dimensional space: the complex subspaces, the real subspaces, the subspaces selected by the three canonical forms, and the Grassmannians that parametrise them. It is the place where the forms of the previous article acquire a geometric meaning: the isotropic lines of $B$ and the Lagrangian planes of $\omega$ and $\Omega$ are subspaces, and their classification is the first geometric statement of the category.
 
 The article treats the subspaces as sets and as points of a Grassmannian. It does not treat the topology of the Grassmannians beyond their dimension and their identification, which are *Grassmannians and Stiefel Manifolds* and *Projective Geometry*; it does not treat the group actions, which are *The Classical Groups of $\mathbb{C}^2$*; and it does not treat the projective compactification, which is *The Compactifications of $\mathbb{C}^2$*.
 
@@ -22,11 +22,11 @@ The article treats the subspaces as sets and as points of a Grassmannian. It doe
 $$
 \mathbb{CP}^1=\{L\subset\mathbb{C}^2:\dim_{\mathbb{C}}L=1\}=\bigl(\mathbb{C}^2\setminus\{0\}\bigr)/\mathbb{C}^{\times},
 $$
-with homogeneous coordinates $[Q_{\blacktriangle}:Q_{\blacktriangledown}]$, the class of $(Q_{\blacktriangle},Q_{\blacktriangledown})$. The charts $Q_{\blacktriangledown}\neq0$ and $Q_{\blacktriangle}\neq0$ identify $\mathbb{CP}^1$ with two copies of $\mathbb{C}$, glued by $t\mapsto 1/t$.
+with homogeneous coordinates $[Q_1:Q_2]$, the class of $(Q_1,Q_2)$. The charts $Q_2\neq0$ and $Q_1\neq0$ identify $\mathbb{CP}^1$ with two copies of $\mathbb{C}$, glued by $t\mapsto 1/t$.
 
 **Proposition (the projective line is a sphere).** The space $\mathbb{CP}^1$ is homeomorphic to $S^2$, and its real dimension is $2$.
 
-*Proof.* The chart $Q_{\blacktriangledown}\neq0$ gives $[Q_{\blacktriangle}:Q_{\blacktriangledown}]=[t:1]$ with $t=Q_{\blacktriangle}/Q_{\blacktriangledown}$, and the chart $Q_{\blacktriangle}\neq0$ gives $[1:s]$ with $s=Q_{\blacktriangledown}/Q_{\blacktriangle}=1/t$; the two copies of $\mathbb{C}$ are glued by $t\mapsto 1/t$ on the punctured plane, which is the one-point compactification of $\mathbb{C}$, hence $S^2$. The real dimension is twice the complex dimension, that is $2$.
+*Proof.* The chart $Q_2\neq0$ gives $[Q_1:Q_2]=[t:1]$ with $t=Q_1/Q_2$, and the chart $Q_1\neq0$ gives $[1:s]$ with $s=Q_2/Q_1=1/t$; the two copies of $\mathbb{C}$ are glued by $t\mapsto 1/t$ on the punctured plane, which is the one-point compactification of $\mathbb{C}$, hence $S^2$. The real dimension is twice the complex dimension, that is $2$.
 
 **Proposition (two lines span, two hyperplanes meet).** Two distinct complex lines span $\mathbb{C}^2$; two distinct complex hyperplanes meet only at the origin.
 
@@ -52,7 +52,7 @@ and the **flag variety** $\mathrm{Fl}(1,2;\mathbb{C}^2)$ is the set of such chai
 
 **The dual space has the same dimension, the annihilator reverses the inclusions, and a complex line corresponds to a hyperplane.**
 
-**Definition.** The **dual space** is $V^{*}=\operatorname{Hom}_{\mathbb{C}}(V,\mathbb{C})$, with dual basis $\ell^{1},\ell^{2}$ defined by $\ell^{1}(Q)=Q_{\blacktriangle}$ and $\ell^{2}(Q)=Q_{\blacktriangledown}$. The **annihilator** of a subspace $W$ is
+**Definition.** The **dual space** is $V^{*}=\operatorname{Hom}_{\mathbb{C}}(V,\mathbb{C})$, with dual basis $\ell^{1},\ell^{2}$ defined by $\ell^{1}(Q)=Q_1$ and $\ell^{2}(Q)=Q_2$. The **annihilator** of a subspace $W$ is
 $$
 W^{\circ}=\{\ell\in V^{*}:\ell(w)=0\text{ for all }w\in W\}.
 $$
@@ -113,15 +113,15 @@ The real subspaces are collected below. The two middle rows are the content of t
 
 **Theorem (the cone is two lines).** The set $\{Q:B(Q,Q)=0\}$ is $L_+\cup L_-$, where
 $$
-L_+=\{Q:Q_{\blacktriangle}=iQ_{\blacktriangledown}\},\qquad L_-=\{Q:Q_{\blacktriangle}=-iQ_{\blacktriangledown}\},
+L_+=\{Q:Q_1=iQ_2\},\qquad L_-=\{Q:Q_1=-iQ_2\},
 $$
 and the two lines meet only at the origin.
 
-*Proof.* This is the theorem of *The Three Canonical Forms on $\mathbb{C}^2$*: $B(Q,Q)=(Q_{\blacktriangle}+iQ_{\blacktriangledown})(Q_{\blacktriangle}-iQ_{\blacktriangledown})$ and $\mathbb{C}$ is a domain.
+*Proof.* This is the theorem of *The Three Canonical Forms on $\mathbb{C}^2$*: $B(Q,Q)=(Q_1+iQ_2)(Q_1-iQ_2)$ and $\mathbb{C}$ is a domain.
 
 **Proposition (the real picture).** The complex cone $B=0$ has no point with real coordinates except the origin. Its two components are real $2$-planes, and each meets the unit sphere $S^3$ in a great circle; the two circles are disjoint.
 
-*Proof.* If $Q$ has real coordinates and $B(Q,Q)=0$, then $Q_{\blacktriangle}^2+Q_{\blacktriangledown}^2=0$ with both coordinates real, hence $Q_{\blacktriangle}=Q_{\blacktriangledown}=0$. Each line $L_\pm$ is a real $2$-plane through the origin, and its intersection with $S^3$ is a great circle. The two lines meet only at the origin, so the two circles are disjoint.
+*Proof.* If $Q$ has real coordinates and $B(Q,Q)=0$, then $Q_1^2+Q_2^2=0$ with both coordinates real, hence $Q_1=Q_2=0$. Each line $L_\pm$ is a real $2$-plane through the origin, and its intersection with $S^3$ is a great circle. The two lines meet only at the origin, so the two circles are disjoint.
 
 **Remark (the two circles are linked).** The circles $L_+\cap S^3$ and $L_-\cap S^3$ are two fibres of the Hopf fibration, over the two points $[i:1]$ and $[-i:1]$ of $\mathbb{CP}^1$. **Two distinct fibres of the Hopf fibration have linking number $1$**, so the two circles are linked despite being disjoint (*The Unit Sphere and the Hopf Fibration*).
 
@@ -145,7 +145,7 @@ of $\mathbb{CP}^1$. **The quadric $B=0$ meets the line at infinity in these two 
 
 *Proof.* The complex dimension is $2$, so a Lagrangian complex subspace has complex dimension $1$, and every complex line is isotropic because $\omega$ is alternating and $\mathbb{C}$-bilinear. The classification of the isotropic subspaces is the theorem of *The Three Canonical Forms on $\mathbb{C}^2$*.
 
-**Definition.** The **Kähler form** is $\Omega=-\operatorname{Im}H=dq_{\blacktriangle}\wedge dq'_{\blacktriangle}+dq_{\blacktriangledown}\wedge dq'_{\blacktriangledown}$, a real symplectic form on $\mathbb{R}^4$.
+**Definition.** The **Kähler form** is $\Omega=-\operatorname{Im}H=dq_1\wedge dq'_1+dq_2\wedge dq'_2$, a real symplectic form on $\mathbb{R}^4$.
 
 **Theorem ($\Omega$-Lagrangian planes).** A real $2$-plane $W$ is Lagrangian for $\Omega$ exactly when $\Omega|_{W}=0$; every such plane is totally real; and the set of them is a $3$-parameter family, the homogeneous space $\mathrm{U}(2)/\mathrm{O}(2)$.
 
@@ -195,27 +195,27 @@ The dimensions are collected below. The complex Grassmannian of complex dimensio
 
 The complex subspaces of $\mathbb{C}^2$ are the origin, the complex lines and the whole space; the lines form $\mathbb{CP}^1\cong S^2$, and a flag $0\subset L\subset\mathbb{C}^2$ is determined by its line. The dual space has dimension $2$, the annihilator satisfies $\dim W+\dim W^{\circ}=2$, and it exchanges lines and hyperplanes; there is no canonical isomorphism $V\cong V^{*}$ without a bilinear form.
 
-The real subspaces have dimensions $0$ to $4$. A real $2$-plane is either a complex line or a totally real plane, according as $\dim(W\cap JW)$ is $2$ or $0$; a real $3$-plane always contains a complex line and is never totally real; a real line is always totally real. The isotropic cone of $B$ is the union of the two complex lines $Q_{\blacktriangle}=\pm iQ_{\blacktriangledown}$, which meet only at the origin; its only point with real coordinates is the origin, its two components meet $S^3$ in two linked great circles, and its projectivisation is the two points $[i:1]$ and $[-i:1]$ of $\mathbb{CP}^1$. The Lagrangian subspaces are the complex lines for $\omega$, forming $\mathbb{CP}^1$, and the $\Omega$-Lagrangian planes, the $3$-parameter family $\mathrm{U}(2)/\mathrm{O}(2)$ of totally real planes, for $\Omega$; no plane is Lagrangian for both. The Grassmannians are $\mathrm{Gr}_0$ a point, $\mathrm{Gr}_1=\mathbb{CP}^1$, $\mathrm{Gr}_2$ a point in the complex case, and $\mathbb{RP}^3$, the Klein quadric and $\mathbb{RP}^3$ in the real case.
+The real subspaces have dimensions $0$ to $4$. A real $2$-plane is either a complex line or a totally real plane, according as $\dim(W\cap JW)$ is $2$ or $0$; a real $3$-plane always contains a complex line and is never totally real; a real line is always totally real. The isotropic cone of $B$ is the union of the two complex lines $Q_1=\pm iQ_2$, which meet only at the origin; its only point with real coordinates is the origin, its two components meet $S^3$ in two linked great circles, and its projectivisation is the two points $[i:1]$ and $[-i:1]$ of $\mathbb{CP}^1$. The Lagrangian subspaces are the complex lines for $\omega$, forming $\mathbb{CP}^1$, and the $\Omega$-Lagrangian planes, the $3$-parameter family $\mathrm{U}(2)/\mathrm{O}(2)$ of totally real planes, for $\Omega$; no plane is Lagrangian for both. The Grassmannians are $\mathrm{Gr}_0$ a point, $\mathrm{Gr}_1=\mathbb{CP}^1$, $\mathrm{Gr}_2$ a point in the complex case, and $\mathbb{RP}^3$, the Klein quadric and $\mathbb{RP}^3$ in the real case.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{CP}^1$ | the projective line, the set of complex lines of $\mathbb{C}^2$, homeomorphic to $S^2$ |
-| $[Q_{\blacktriangle}:Q_{\blacktriangledown}]$ | the homogeneous coordinates of a complex line |
+| $[Q_1:Q_2]$ | the homogeneous coordinates of a complex line |
 | $\mathrm{Fl}(1,2;\mathbb{C}^2)$ | the flag variety $\{0\subset L\subset\mathbb{C}^2\}$, identified with $\mathbb{CP}^1$ |
 | $V^{*}$ | the dual space, with dual basis $\ell^{1},\ell^{2}$ |
 | $W^{\circ}$ | the annihilator of $W$, of dimension $2-\dim W$ |
 | $JW$ | the image of $W$ under the complex structure |
 | totally real | $W\cap JW=\{0\}$ |
-| $L_\pm=\{Q:Q_{\blacktriangle}=\pm iQ_{\blacktriangledown}\}$ | the two isotropic lines of $B$ |
-| $\Omega=dq_{\blacktriangle}\wedge dq'_{\blacktriangle}+dq_{\blacktriangledown}\wedge dq'_{\blacktriangledown}$ | the Kähler form |
+| $L_\pm=\{Q:Q_1=\pm iQ_2\}$ | the two isotropic lines of $B$ |
+| $\Omega=dq_1\wedge dq'_1+dq_2\wedge dq'_2$ | the Kähler form |
 | $\mathrm{Gr}_k(F^n)$ | the Grassmannian of $k$-subspaces of $F^n$ |
 | $\Lambda_2=\mathrm{U}(2)/\mathrm{O}(2)$ | the Lagrangian Grassmannian of $\Omega$, of dimension $3$ |
 
 ## Further Reading
 
-- [Duo-Complex Numbers](duo-complex-numbers.html), for the space, the bases and the complex structure.
+- [The Complex Two-Dimensional Space](the-complex-two-dimensional-space.html), for the space, the bases and the complex structure.
 - [The Three Canonical Forms on $\mathbb{C}^2$](the-three-canonical-forms-on-c2.html), for the definitions of $B$, $\omega$ and $\Omega$ and the isotropic and Lagrangian computations.
 - [The Realification of $\mathbb{C}^2$](the-realification-of-c2.html), for the real reading of the subspaces and the map $J$.
 - [The Isotropic Cone of the Bilinear Form on $\mathbb{C}^2$](the-isotropic-cone-of-the-bilinear-form-on-c2.html), for the cone, its real picture and its projective image.

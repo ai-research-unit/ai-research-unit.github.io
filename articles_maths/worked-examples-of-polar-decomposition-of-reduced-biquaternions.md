@@ -4,7 +4,7 @@
 
 This article computes the polar decomposition of eight reduced biquaternions, one after another. It is the computational companion of *Polar Decomposition of Reduced Biquaternions*. The decomposition, its existence and uniqueness in the principal diamond, and the two factors are established there and in *Reduced Biquaternion Elementary Functions*; the proofs are not repeated.
 
-Each case is read from the two complex coordinates $Q_{\blacktriangle}$ and $Q_{\blacktriangledown}$. The modulus, the boost and the two phases are computed from them by the formulas of §*The Method*, and the word is checked against the reconstruction
+Each case is read from the two complex coordinates $Q_{\mathrm{sc}}$ and $Q_{\mathrm{vect}}$. The modulus, the boost and the two phases are computed from them by the formulas of §*The Method*, and the word is checked against the reconstruction
 
 $$
 \breve Q=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}\bigr)\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}}).
@@ -24,12 +24,12 @@ The eight cases cover the generic element, the complex scalar, the two pure phas
 | Zero divisor | $1+i\vec u_{\mathrm r}$ | $C_+C_-=0$, but no polar word |
 
 $$
-C_+=Q_{\blacktriangle}+Q_{\blacktriangledown},
+C_+=Q_{\mathrm{sc}}+Q_{\mathrm{vect}},
 \qquad
-C_-=Q_{\blacktriangle}-Q_{\blacktriangledown}.
+C_-=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}.
 $$
 
-Their product $C_+C_-=Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2$ is written in full throughout. The modulus is $\varrho>0$, the boost is $\theta_{\mathrm{bst}}\in\mathbb{R}$, and the phases $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ are taken in the half-open principal diamond $\lvert\theta_{\mathrm{pha}}\rvert+\lvert\theta_{\mathrm{phb}}\rvert\le\pi$, with the boundary half-open. Errors are Euclidean in the four real coefficients and are computed in double precision; a displayed zero is exact in that precision, and displayed decimals are rounded.
+Their product $C_+C_-=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2$ is written in full throughout. The modulus is $\varrho>0$, the boost is $\theta_{\mathrm{bst}}\in\mathbb{R}$, and the phases $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ are taken in the half-open principal diamond $\lvert\theta_{\mathrm{pha}}\rvert+\lvert\theta_{\mathrm{phb}}\rvert\le\pi$, with the boundary half-open. Errors are Euclidean in the four real coefficients and are computed in double precision; a displayed zero is exact in that precision, and displayed decimals are rounded.
 
 **The plan.** The method is stated once (§*The Method*). The eight cases follow (§*The Eight Cases*), each with its components, its polar data, its two factors and its check. The summary collects the results in two tables and reads the patterns across the cases (§*Summary*). The eigenbasis, the idempotents and the spinors of the same eight cases are collected in *Worked Examples of Polar Decomposition with Eigenbasis of Reduced Biquaternions*.
 
@@ -37,19 +37,19 @@ Their product $C_+C_-=Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2$ is written 
 
 ### The Two Complex Components
 
-For $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ the two coordinates are the complex numbers $Q_{\blacktriangle}$ and $Q_{\blacktriangledown}$. The polar data are read from their sum and difference,
+For $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ the two coordinates are the complex numbers $Q_{\mathrm{sc}}$ and $Q_{\mathrm{vect}}$. The polar data are read from their sum and difference,
 
 $$
-C_+=Q_{\blacktriangle}+Q_{\blacktriangledown},
+C_+=Q_{\mathrm{sc}}+Q_{\mathrm{vect}},
 \qquad
-C_-=Q_{\blacktriangle}-Q_{\blacktriangledown}.
+C_-=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}.
 $$
 
 The modulus and the boost are
 
 $$
 \varrho=\sqrt{\lvert C_+C_-\rvert}
-=\sqrt{\lvert Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2\rvert},
+=\sqrt{\lvert Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2\rvert},
 \qquad
 \theta_{\mathrm{bst}}=\tfrac12\ln\left\lvert\frac{C_+}{C_-}\right\rvert,
 $$
@@ -107,14 +107,14 @@ The factor $\breve M_{\mathrm{mod}}$ carries the two real scales $\varrho e^{\pm
 The matrix of the regular representation,
 
 $$
-\mathsf M(\breve Q)=\begin{pmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\Q_{\blacktriangledown}&Q_{\blacktriangle}\end{pmatrix},
+\mathsf M(\breve Q)=\begin{pmatrix}Q_{\mathrm{sc}}&Q_{\mathrm{vect}}\\Q_{\mathrm{vect}}&Q_{\mathrm{sc}}\end{pmatrix},
 $$
 
-has determinant $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=C_+C_-$. The two scales $\lvert C_+\rvert=\varrho e^{\theta_{\mathrm{bst}}}$ and $\lvert C_-\rvert=\varrho e^{-\theta_{\mathrm{bst}}}$ govern its action, each repeated.
+has determinant $Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2=C_+C_-$. The two scales $\lvert C_+\rvert=\varrho e^{\theta_{\mathrm{bst}}}$ and $\lvert C_-\rvert=\varrho e^{-\theta_{\mathrm{bst}}}$ govern its action, each repeated.
 
 ### The Null Cone
 
-A zero divisor is an element with $C_+C_-=0$, that is $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=0$. One of the two complex components vanishes, the element has the form $\breve Q=Q_{\blacktriangle}(1\pm i\vec u_{\mathrm r})$ with $Q_{\blacktriangle}\neq0$, and no logarithm exists: the modulus vanishes and the boost diverges. The matrix has rank one and determinant zero. Case 8 treats the boundary explicitly.
+A zero divisor is an element with $C_+C_-=0$, that is $Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2=0$. One of the two complex components vanishes, the element has the form $\breve Q=Q_{\mathrm{sc}}(1\pm i\vec u_{\mathrm r})$ with $Q_{\mathrm{sc}}\neq0$, and no logarithm exists: the modulus vanishes and the boost diverges. The matrix has rank one and determinant zero. Case 8 treats the boundary explicitly.
 
 ## The Eight Cases
 
@@ -123,9 +123,9 @@ A zero divisor is an element with $C_+C_-=0$, that is $Q_{\blacktriangle}^2-Q_{\
 **Components.** For $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$,
 
 $$
-Q_{\blacktriangle}=3+4i,
+Q_{\mathrm{sc}}=3+4i,
 \qquad
-Q_{\blacktriangledown}=1-i,
+Q_{\mathrm{vect}}=1-i,
 \qquad
 C_+=4+3i,
 \qquad
@@ -196,9 +196,9 @@ with error $1.3\times10^{-15}$, and $\exp(\operatorname{Log}\breve Q)$ reproduce
 **Components.** For $\breve Q=1+i$,
 
 $$
-Q_{\blacktriangle}=1+i,
+Q_{\mathrm{sc}}=1+i,
 \qquad
-Q_{\blacktriangledown}=0,
+Q_{\mathrm{vect}}=0,
 \qquad
 C_+=C_-=1+i,
 \qquad
@@ -244,9 +244,9 @@ with error $2.2\times10^{-16}$. The matrix has determinant $2i$ and the two scal
 **Components.** For $\breve Q=i$,
 
 $$
-Q_{\blacktriangle}=i,
+Q_{\mathrm{sc}}=i,
 \qquad
-Q_{\blacktriangledown}=0,
+Q_{\mathrm{vect}}=0,
 \qquad
 C_+=C_-=i,
 \qquad
@@ -278,9 +278,9 @@ and $\breve M_{\mathrm{mod}}\,u=i$, with error $6.1\times10^{-17}$. The matrix h
 **Components.** For $\breve Q=-\vec u_{\mathrm r}$,
 
 $$
-Q_{\blacktriangle}=0,
+Q_{\mathrm{sc}}=0,
 \qquad
-Q_{\blacktriangledown}=i,
+Q_{\mathrm{vect}}=i,
 \qquad
 C_+=i,
 \qquad
@@ -318,9 +318,9 @@ and $\breve M_{\mathrm{mod}}\,u=-\vec u_{\mathrm r}$, with error $6.1\times10^{-
 **Components.** For $\breve Q=i\vec u_{\mathrm r}$,
 
 $$
-Q_{\blacktriangle}=0,
+Q_{\mathrm{sc}}=0,
 \qquad
-Q_{\blacktriangledown}=1,
+Q_{\mathrm{vect}}=1,
 \qquad
 C_+=1,
 \qquad
@@ -364,9 +364,9 @@ $$
 the coordinates are
 
 $$
-Q_{\blacktriangle}=\tfrac54,
+Q_{\mathrm{sc}}=\tfrac54,
 \qquad
-Q_{\blacktriangledown}=\tfrac34,
+Q_{\mathrm{vect}}=\tfrac34,
 \qquad
 C_+=2,
 \qquad
@@ -408,9 +408,9 @@ and $\breve M_{\mathrm{mod}}\,u=\tfrac54+\tfrac34i\vec u_{\mathrm r}$, with erro
 **Components.** For $\breve Q=-1$,
 
 $$
-Q_{\blacktriangle}=-1,
+Q_{\mathrm{sc}}=-1,
 \qquad
-Q_{\blacktriangledown}=0,
+Q_{\mathrm{vect}}=0,
 \qquad
 C_+=C_-=-1,
 \qquad
@@ -446,9 +446,9 @@ and $\breve M_{\mathrm{mod}}\,u=-1$, with error $1.2\times10^{-16}$. The matrix 
 **Components.** For $\breve Q=1+i\vec u_{\mathrm r}$,
 
 $$
-Q_{\blacktriangle}=1,
+Q_{\mathrm{sc}}=1,
 \qquad
-Q_{\blacktriangledown}=1,
+Q_{\mathrm{vect}}=1,
 \qquad
 C_+=2,
 \qquad
@@ -507,7 +507,7 @@ As $\delta\to0$, the modulus tends to $0$, the boost diverges, and the larger sc
 
 ### Main Results
 
-| Case | $\breve Q$ | $Q_{\blacktriangle}$ | $Q_{\blacktriangledown}$ | $C_+C_-$ | $\varrho$ | $\theta_{\mathrm{bst}}$ | $\theta_{\mathrm{pha}}$ | $\theta_{\mathrm{phb}}$ |
+| Case | $\breve Q$ | $Q_{\mathrm{sc}}$ | $Q_{\mathrm{vect}}$ | $C_+C_-$ | $\varrho$ | $\theta_{\mathrm{bst}}$ | $\theta_{\mathrm{pha}}$ | $\theta_{\mathrm{phb}}$ |
 |---|---|---|---|---|---|---|---|---|
 | $1$ | $3+4i+i\vec u_{\mathrm r}(1-i)$ | $3+4i$ | $1-i$ | $-7+26i$ | $5.1890099283$ | $-0.0371050013$ | $0.9168955292$ | $-0.2733944204$ |
 | $2$ | $1+i$ | $1+i$ | $0$ | $2i$ | $\sqrt2$ | $0$ | $\pi/4$ | $0$ |
@@ -534,7 +534,7 @@ As $\delta\to0$, the modulus tends to $0$, the boost diverges, and the larger sc
 ### What the Cases Show
 
 - The two complex components determine the polar data. In every invertible the four numbers $\varrho,\theta_{\mathrm{bst}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ are read from $C_+$ and $C_-$ by the formulas of §*The Two Complex Components*, and $\lvert C_+\rvert$ and $\lvert C_-\rvert$ are the two scales.
-- The central rows have $Q_{\blacktriangledown}=0$, hence $C_+=C_-$. The elements $1+i$, $i$ and $-1$ have $\theta_{\mathrm{bst}}=0$ and lie on the torus; the two components coincide and the phases add.
+- The central rows have $Q_{\mathrm{vect}}=0$, hence $C_+=C_-$. The elements $1+i$, $i$ and $-1$ have $\theta_{\mathrm{bst}}=0$ and lie on the torus; the two components coincide and the phases add.
 - The elements $i$ and $-\vec u_{\mathrm r}$ are the two pure phases, with $\theta_{\mathrm{pha}}=\pi/2$ and $\theta_{\mathrm{phb}}=\pi/2$ respectively. Both have $\varrho=1$ and $\theta_{\mathrm{bst}}=0$; the difference is the phase, not the modulus.
 - The elements $i\vec u_{\mathrm r}$ and $-1$ lie on the boundary of the principal diamond. The first has $\theta_{\mathrm{pha}}=\pi/2$, $\theta_{\mathrm{phb}}=-\pi/2$; the second is the corner $(\pi,0)$. The polar data are still unique there, because the boundary is taken half-open.
 - The hyperbolic line $\exp(i\vec u_{\mathrm r}\ln2)$ has both phases zero and the boost $\ln2$. Its two scales are $2$ and $\tfrac12$, the two values of $\lvert C_\pm\rvert$.
@@ -545,17 +545,17 @@ As $\delta\to0$, the modulus tends to $0$, the boost diverges, and the larger sc
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{B}_{\mathrm{red}}$ | the reduced biquaternion algebra, $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ |
-| $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | a reduced biquaternion |
-| $Q_{\blacktriangle},Q_{\blacktriangledown}$ | the two complex coordinates |
-| $C_\pm=Q_{\blacktriangle}\pm Q_{\blacktriangledown}$ | the two complex components |
-| $C_+C_-=Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2$ | the product of the components |
+| $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | a reduced biquaternion |
+| $Q_{\mathrm{sc}},Q_{\mathrm{vect}}$ | the two complex coordinates |
+| $C_\pm=Q_{\mathrm{sc}}\pm Q_{\mathrm{vect}}$ | the two complex components |
+| $C_+C_-=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2$ | the product of the components |
 | $\varrho=\sqrt{\lvert C_+C_-\rvert}$ | the modulus |
 | $\theta_{\mathrm{bst}}$ | the real boost |
 | $\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ | the two phases, in the principal diamond |
 | $\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})$ | the real-hyperbolic factor |
 | $u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$ | the torus factor |
 | $\operatorname{Log}\breve Q=(\ln\varrho+i\theta_{\mathrm{pha}})+i\vec u_{\mathrm r}(\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}})$ | the principal logarithm |
-| $\mathsf M(\breve Q)$ | the block matrix $\begin{pmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\Q_{\blacktriangledown}&Q_{\blacktriangle}\end{pmatrix}$ |
+| $\mathsf M(\breve Q)$ | the block matrix $\begin{pmatrix}Q_{\mathrm{sc}}&Q_{\mathrm{vect}}\\Q_{\mathrm{vect}}&Q_{\mathrm{sc}}\end{pmatrix}$ |
 | $\delta$ | the parameter of the boundary family of case 8 |
 
 ## Further Reading

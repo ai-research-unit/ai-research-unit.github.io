@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ of basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, with element $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$, idempotent coordinates $(Q_{+},Q_{-})=(Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown})$ and the two central idempotents $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$. The quadratic family of the algebra is
+The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ of basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, with element $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$, idempotent coordinates $(Q_{+},Q_{-})=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}},Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$ and the two central idempotents $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$. The quadratic family of the algebra is
 
 $$
 F_{C}(\breve Q)=\breve Q^{2}+C,\qquad C\in\mathbb{B}_{\mathrm{red}},
@@ -102,7 +102,7 @@ so $g$ maps the dynamics of $C$ to the dynamics of $g(C)$; in particular $g$ map
 
 **Corollary (the symmetry group of a real parameter).** A parameter fixed by all three involutions is central and real, $C=c\cdot1$ with $c\in\mathbb{R}$, and then the dynamics is equivariant under the whole group of involutions; a central complex parameter, $C=c\cdot1$ with $c$ non-real, is fixed by the tessarine sign and by no other nontrivial involution.
 
-**Proof.** The fixed set of the coefficient conjugation is the real-coefficient subspace, the fixed set of the tessarine sign is the set of elements with $Q_{\blacktriangledown}=0$, and the fixed set of the star is their intersection; the central elements are the ones with $Q_{\blacktriangledown}=0$, and their bar-fixed part is the real central line.
+**Proof.** The fixed set of the coefficient conjugation is the real-coefficient subspace, the fixed set of the tessarine sign is the set of elements with $Q_{\mathrm{vect}}=0$, and the fixed set of the star is their intersection; the central elements are the ones with $Q_{\mathrm{vect}}=0$, and their bar-fixed part is the real central line.
 
 ## The Critical Set and the Central Parameter
 
@@ -135,7 +135,7 @@ The quadratic map of the reduced biquaternion algebra is $F_{C}(\breve Q)=\breve
 | Symbol | Meaning |
 |---|---|
 | $F_{C}(\breve Q)=\breve Q^{2}+C$ | the quadratic map of the algebra |
-| $(Q_{+},Q_{-})=(Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown})$ | the idempotent coordinates, $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ |
+| $(Q_{+},Q_{-})=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}},Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$ | the idempotent coordinates, $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ |
 | $C=c_{1}\Pi_++c_{2}\Pi_-$ | the parameter in idempotent coordinates |
 | $f_{c}(\omega)=\omega^{2}+c$ | the complex quadratic map |
 | $\mathcal{K}_{C}=K_{c_{1}}\times K_{c_{2}}$ | the filled Julia set, the product of the two complex filled Julia sets |

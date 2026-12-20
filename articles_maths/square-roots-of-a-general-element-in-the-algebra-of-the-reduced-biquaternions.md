@@ -18,9 +18,9 @@ The method needs no norm and no form. It uses the one structural fact the algebr
 
 The four roots are $\pm p\Pi_+\pm q\Pi_-$ with the signs independent, where $p$ and $q$ are fixed square roots of $Q_{+}$ and $Q_{-}$; they are the two opposite pairs $\pm X$ and $\pm X'$, with $X'$ the **conjugate root** $p\Pi_+-q\Pi_-$, and neither pair can be predicted from the other. The three central values of the two companion articles are recovered as the radicands $\breve Q=-1$, $0$ and $+1$.
 
-Throughout, an element is $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ with $Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{C}$, the idempotent coordinates are
+Throughout, an element is $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ with $Q_{\mathrm{sc}},Q_{\mathrm{vect}}\in\mathbb{C}$, the idempotent coordinates are
 $$
-Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown},\qquad Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown},\qquad \breve Q=Q_{+}\Pi_++Q_{-}\Pi_-,\qquad \Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r}),
+Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}},\qquad Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}},\qquad \breve Q=Q_{+}\Pi_++Q_{-}\Pi_-,\qquad \Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r}),
 $$
 and a root is written $X=p\Pi_++q\Pi_-$ with the same letters. The square is the one of the general plain product $\breve Q_{1}\breve Q_{2}$, the multiplication of the algebra.
 
@@ -92,13 +92,13 @@ Writing the complex square roots in the real coordinates displays the four-dimen
 $$
 X=\tfrac12(p_{r}+q_{r})+\tfrac12(p_{i}+q_{i})i+\tfrac12(p_{r}-q_{r})i\vec u_{\mathrm r}+\tfrac12(p_{i}-q_{i})(-\vec u_{\mathrm r}) .
 $$
-The element $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ has $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$ and $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$, so the two complex equations are
+The element $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ has $Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$ and $Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$, so the two complex equations are
 $$
-\boxed{\; p^{2}=Q_{\blacktriangle}+Q_{\blacktriangledown},\qquad q^{2}=Q_{\blacktriangle}-Q_{\blacktriangledown} \;}.
+\boxed{\; p^{2}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}},\qquad q^{2}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}} \;}.
 $$
-The **first** is solved by $p$ a square root of $Q_{\blacktriangle}+Q_{\blacktriangledown}$ and the **second** by $q$ a square root of $Q_{\blacktriangle}-Q_{\blacktriangledown}$; the four roots of the generic case are the four ways of pairing the two signs. The two special rows are read as the two equations $Q_{\blacktriangle}+Q_{\blacktriangledown}=0$ and $Q_{\blacktriangle}-Q_{\blacktriangledown}=0$, which are the two idempotent lines $\mathbb{C}\Pi_-$ and $\mathbb{C}\Pi_+$ of the algebra.
+The **first** is solved by $p$ a square root of $Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$ and the **second** by $q$ a square root of $Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$; the four roots of the generic case are the four ways of pairing the two signs. The two special rows are read as the two equations $Q_{\mathrm{sc}}+Q_{\mathrm{vect}}=0$ and $Q_{\mathrm{sc}}-Q_{\mathrm{vect}}=0$, which are the two idempotent lines $\mathbb{C}\Pi_-$ and $\mathbb{C}\Pi_+$ of the algebra.
 
-**Remark (the two square roots of the norm).** The product $Q_{+}Q_{-}=(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=\langle \breve Q\rangle_{\mathrm{ts}}$ is the norm of *Norm and Invertibility in the Algebra of the Reduced Biquaternions*, and the two equations display its two factors: the norm of the radicand is the product of the norms of the idempotent coordinates, $\langle \breve Q\rangle_{\mathrm{ts}}=p^{2}q^{2}=(pq)^{2}$, and the two lines are exactly where one factor dies.
+**Remark (the two square roots of the norm).** The product $Q_{+}Q_{-}=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=\langle \breve Q\rangle_{\mathrm{ts}}$ is the norm of *Norm and Invertibility in the Algebra of the Reduced Biquaternions*, and the two equations display its two factors: the norm of the radicand is the product of the norms of the idempotent coordinates, $\langle \breve Q\rangle_{\mathrm{ts}}=p^{2}q^{2}=(pq)^{2}$, and the two lines are exactly where one factor dies.
 
 ## The Central Values
 
@@ -146,20 +146,20 @@ and squaring gives $\Pi_++(-1)\Pi_-=i\vec u_{\mathrm r}$. The four roots of $i\v
 
 ## Summary
 
-The square-root problem $X^{2}=\breve Q$ in the multiplication is solved by the idempotent coordinates: with $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ and $X=p\Pi_++q\Pi_-$ the squaring is componentwise, $X^{2}=p^{2}\Pi_++q^{2}\Pi_-$, and the equation is the pair of complex equations $p^{2}=Q_{+}$, $q^{2}=Q_{-}$. Because $\mathbb{C}$ is algebraically closed **every element has a square root**, and the count is read from the position of the radicand: **four** roots when $\breve Q$ lies on neither idempotent line, **two** when it lies on exactly one and is not $0$, and **one** when $\breve Q=0$. In the generic case the roots are $\pm p\Pi_+\pm q\Pi_-$ with the signs independent, forming the two opposite pairs $\pm X$ and $\pm X'$ with $X'=p\Pi_+-q\Pi_-$ the conjugate root. The three central values reproduce the four roots of one of *Square Roots of One and the Idempotents of the Algebra of the Reduced Biquaternions*, the single root of zero of *Square Roots of Zero and the Nilpotents of the Algebra of the Reduced Biquaternions*, and the four roots of $-1$; the norm $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$ is the product $(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})=(pq)^{2}$ of the two idempotent coordinates, and its vanishing set is the union of the two idempotent lines. No radicand is rootless.
+The square-root problem $X^{2}=\breve Q$ in the multiplication is solved by the idempotent coordinates: with $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ and $X=p\Pi_++q\Pi_-$ the squaring is componentwise, $X^{2}=p^{2}\Pi_++q^{2}\Pi_-$, and the equation is the pair of complex equations $p^{2}=Q_{+}$, $q^{2}=Q_{-}$. Because $\mathbb{C}$ is algebraically closed **every element has a square root**, and the count is read from the position of the radicand: **four** roots when $\breve Q$ lies on neither idempotent line, **two** when it lies on exactly one and is not $0$, and **one** when $\breve Q=0$. In the generic case the roots are $\pm p\Pi_+\pm q\Pi_-$ with the signs independent, forming the two opposite pairs $\pm X$ and $\pm X'$ with $X'=p\Pi_+-q\Pi_-$ the conjugate root. The three central values reproduce the four roots of one of *Square Roots of One and the Idempotents of the Algebra of the Reduced Biquaternions*, the single root of zero of *Square Roots of Zero and the Nilpotents of the Algebra of the Reduced Biquaternions*, and the four roots of $-1$; the norm $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$ is the product $(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})=(pq)^{2}$ of the two idempotent coordinates, and its vanishing set is the union of the two idempotent lines. No radicand is rootless.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{B}_{\mathrm{red}}$ | Reduced biquaternion algebra, $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ |
-| $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | The radicand, $Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{C}$ |
+| $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | The radicand, $Q_{\mathrm{sc}},Q_{\mathrm{vect}}\in\mathbb{C}$ |
 | $X=p\Pi_++q\Pi_-$ | A square root, in the idempotent coordinates |
-| $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown},\ Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$ | The idempotent coordinates of $\breve Q$, with $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ |
+| $Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}},\ Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ | The idempotent coordinates of $\breve Q$, with $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ |
 | $p,q$ | Square roots of $Q_{+}$ and $Q_{-}$ |
 | $X'=p\Pi_+-q\Pi_-$ | The conjugate root, the partner of $X$ in the second opposite pair |
 | $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | The two nontrivial idempotents |
-| $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})$ | The norm of the multiplication |
+| $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$ | The norm of the multiplication |
 
 ## Further Reading
 

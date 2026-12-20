@@ -4,7 +4,7 @@
 
 This article records the higher special functions of a reduced biquaternion variable: the Bessel functions, the orthogonal polynomials, the hypergeometric function, the Gamma function and the Zeta function. The structural fact governing all of them is again the idempotent decomposition, and the general principle is stated once and used throughout: a special function defined by a power series with non-zero radius of convergence, or by an integral of a holomorphic kernel, extends to the reduced biquaternion algebra coefficientwise, so that the reduced biquaternion special function is the pair of the ordinary complex special functions of the two idempotent coordinates. Because the algebra is commutative, the functional equations and the recurrence relations of the complex theory hold in the algebra without ordering corrections. The treatment is purely mathematical.
 
-Throughout the element is $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ with $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$, $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$, the idempotent coordinates are $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$, and $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ with $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$. The basis is $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ with $i^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=+1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$.
+Throughout the element is $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ with $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$, $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}$, the idempotent coordinates are $Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$, $Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$, and $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ with $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$. The basis is $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ with $i^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=+1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$.
 
 ## Bessel Functions
 
@@ -151,7 +151,7 @@ The higher special functions of a reduced biquaternion variable are the coeffici
 | $\Gamma(\breve Q)=\Gamma(Q_{+})\Pi_++\Gamma(Q_{-})\Pi_-$ | Gamma function |
 | $\mathrm{B}(\breve Q_{1},\breve Q_{2})$ | Beta function |
 | $\omega=\omega\Pi_++\omega\Pi_-$ | Zeta function |
-| $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$ | Idempotent coordinates |
+| $Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$, $Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ | Idempotent coordinates |
 
 ## Further Reading
 

@@ -36,10 +36,10 @@ Every numerical value displayed below was recomputed in double precision.
 
 ### The Modulus–Unit Form Recalled
 
-For a reduced biquaternion $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ the bar is $\bar{\breve Q}=\bar Q_{\blacktriangle}+i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$, and the product
+For a reduced biquaternion $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ the bar is $\bar{\breve Q}=\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$, and the product
 
 $$
-\breve Q\bar{\breve Q}=\bigl(|Q_{\blacktriangle}|^2+|Q_{\blacktriangledown}|^2\bigr)+2i\vec u_{\mathrm r}\operatorname{Re}(Q_{\blacktriangle}\bar Q_{\blacktriangledown})
+\breve Q\bar{\breve Q}=\bigl(|Q_{\mathrm{sc}}|^2+|Q_{\mathrm{vect}}|^2\bigr)+2i\vec u_{\mathrm r}\operatorname{Re}(Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}})
 $$
 
 lies in the cone $P$ exactly when $\breve Q$ is invertible. The modulus is the positive square root $\breve M_{\mathrm{mod}}=\sqrt{\breve Q\bar{\breve Q}}$ in $P$, an element of $P$ fixed by the bar, and the unit factor is
@@ -204,7 +204,7 @@ $$
 {\mathbb{B}_{\mathrm{red}}}^{\times}\setminus(W_+\cup W_-).
 $$
 
-The zero divisors are excluded twice over: they are the lines $Q_{\blacktriangle}=Q_{\blacktriangledown}$ and $Q_{\blacktriangle}=-Q_{\blacktriangledown}$, and $Q_{\blacktriangle}=Q_{\blacktriangledown}$ lies in $W_-$ while $Q_{\blacktriangle}=-Q_{\blacktriangledown}$ lies in $W_+$. The walls are larger than the zero divisors. An invertible element can have $Q_{+}$ real and negative, for instance $Q_{\blacktriangle}=-3/2$, $Q_{\blacktriangledown}=1/2$, where $Q_{+}=-1$ and $Q_{-}=-2$; such an invertible element lies on both walls and has no chart coordinate, although it has a perfectly good modulus–unit decomposition with unit factor $(-1,-1)$.
+The zero divisors are excluded twice over: they are the lines $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ and $Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}$, and $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ lies in $W_-$ while $Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}$ lies in $W_+$. The walls are larger than the zero divisors. An invertible element can have $Q_{+}$ real and negative, for instance $Q_{\mathrm{sc}}=-3/2$, $Q_{\mathrm{vect}}=1/2$, where $Q_{+}=-1$ and $Q_{-}=-2$; such an invertible element lies on both walls and has no chart coordinate, although it has a perfectly good modulus–unit decomposition with unit factor $(-1,-1)$.
 
 In the formula $s_k=i(u_k-1)/(u_k+1)$ the two exclusions are visible at once: the denominator of the first vanishes at $u_+=-1$, that is $Q_{+}=-\varrho_+$, and the denominator of the second at $u_-=-1$. The numerator and denominator of the second form both vanish at a zero divisor, where one of $\varrho_+,\varrho_-$ is zero and no decomposition of any kind exists.
 
@@ -304,7 +304,7 @@ Every point of the torus avoids at least one of these sets, because a unit compl
 
 The domain of one chart is the complement of the two walls $W_+$ and $W_-$. The wall $W_+$ is the set on which the first circular component is a non-positive real, and $W_-$ the set on which the second is. Each is a real three-dimensional half-space, and their union is the cut.
 
-The cut is not the zero-divisor set, which is the union of the two lines $Q_{\blacktriangle}=Q_{\blacktriangledown}$ and $Q_{\blacktriangle}=-Q_{\blacktriangledown}$: the zero divisors are the part of the walls where $\varrho_+\varrho_-=0$. The cut is the price of the chart, not a singularity of the decomposition.
+The cut is not the zero-divisor set, which is the union of the two lines $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ and $Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}$: the zero divisors are the part of the walls where $\varrho_+\varrho_-=0$. The cut is the price of the chart, not a singularity of the decomposition.
 
 The chart has three properties, and they are the terms of an exchange.
 
@@ -316,10 +316,10 @@ The modulus–unit form is global and uses a square root. The exponential form, 
 
 ## The Matrix Picture
 
-In the complex basis $\{1,i\vec u_{\mathrm r}\}$ the unit $u(s_1,s_2)=u_{\blacktriangle}+i\vec u_{\mathrm r}u_{\blacktriangledown}$ is the block matrix
+In the complex basis $\{1,i\vec u_{\mathrm r}\}$ the unit $u(s_1,s_2)=u_{\mathrm{sc}}+i\vec u_{\mathrm r}u_{\mathrm{vect}}$ is the block matrix
 
 $$
-M_u=\begin{pmatrix}u_{\blacktriangle}&u_{\blacktriangledown}\\u_{\blacktriangledown}&u_{\blacktriangle}\end{pmatrix}
+M_u=\begin{pmatrix}u_{\mathrm{sc}}&u_{\mathrm{vect}}\\u_{\mathrm{vect}}&u_{\mathrm{sc}}\end{pmatrix}
 =\frac12\begin{pmatrix}c(s_1)+c(s_2)&c(s_1)-c(s_2)\\ c(s_1)-c(s_2)&c(s_1)+c(s_2)\end{pmatrix}.
 $$
 
@@ -348,7 +348,7 @@ The matrix lies in $SO(4)$. Its determinant is $\lvert c(s_1)\rvert^2\lvert c(s_
 
 ### A Generic Element
 
-Take $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$, so $Q_{\blacktriangle}=3+4i$ and $Q_{\blacktriangledown}=1-i$. The circular components and scales are
+Take $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$, so $Q_{\mathrm{sc}}=3+4i$ and $Q_{\mathrm{vect}}=1-i$. The circular components and scales are
 
 $$
 Q_{+}=4+3i,\quad \varrho_+=5,\qquad Q_{-}=2+5i,\quad \varrho_-=\sqrt{29}=5.385164807134504.
@@ -479,7 +479,7 @@ In the matrix picture the unit factor is orthogonally conjugate to the block dia
 
 | Symbol | Meaning |
 |---|---|
-| $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | the element, $Q_{\blacktriangle}$ scalar part, $Q_{\blacktriangledown}$ split part |
+| $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | the element, $Q_{\mathrm{sc}}$ scalar part, $Q_{\mathrm{vect}}$ split part |
 | $\breve M_{\mathrm{mod}}\in P$ | the modulus |
 | $u\in T^2$ | the unit factor |
 | $Q_{+}$, $Q_{-}$ | the two circular components |

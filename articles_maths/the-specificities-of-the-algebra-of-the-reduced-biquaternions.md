@@ -118,7 +118,7 @@ Of the eight structures on $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_+\oplus\math
 | $L_{\breve Q}:\breve Q_{2}\mapsto \breve Q \breve Q_{2}$ | the left multiplication of the plain product |
 | $\breve Q_{1}(\breve Q_{1}\breve Q_{2})=(\breve Q_{1}\breve Q_{1})\breve Q_{2}$ | left alternativity, the criterion |
 | $L_{\breve Q}L_{\breve Q}=L_{\breve Q \breve Q}$ | the operator identity, equivalent to the criterion |
-| $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown},\ Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$ | the idempotent coordinates, with $\breve Q_{1}\breve Q_{2}=Q_{1+}Q_{2+}\Pi_++Q_{1-}Q_{2-}\Pi_-$ |
+| $Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}},\ Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ | the idempotent coordinates, with $\breve Q_{1}\breve Q_{2}=Q_{1+}Q_{2+}\Pi_++Q_{1-}Q_{2-}\Pi_-$ |
 | $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$ | the central algebra splitting |
 | $\mathbb{B}_{\sigma\tau}=\{\breve Q:\Pi_\sigma \breve Q\Pi_\tau=\breve Q\}$ | the Peirce spaces, with $\sigma,\tau\in\{+,-\}$ and $\mathbb{B}_{+-}=\mathbb{B}_{-+}=0$ |
 | $\mathrm{ann}(\Pi)$ | the annihilator of an idempotent, the other coordinate line |

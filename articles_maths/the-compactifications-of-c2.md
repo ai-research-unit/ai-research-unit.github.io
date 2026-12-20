@@ -80,7 +80,7 @@ with homogeneous coordinates $[Z_0:Z_1:Z_2]$, the class of $(Z_0,Z_1,Z_2)$.
 
 **Proposition (the affine chart).** The map
 $$
-\mathbb{C}^2\longrightarrow\mathbb{CP}^2,\qquad(Q_{\blacktriangle},Q_{\blacktriangledown})\longmapsto[1:Q_{\blacktriangle}:Q_{\blacktriangledown}]
+\mathbb{C}^2\longrightarrow\mathbb{CP}^2,\qquad(Q_1,Q_2)\longmapsto[1:Q_1:Q_2]
 $$
 is a homeomorphism onto the open set $U_0=\{Z_0\neq0\}$, whose complement is the **line at infinity**
 $$
@@ -100,7 +100,7 @@ Hence $\mathbb{CP}^2=\mathbb{C}^2\sqcup\mathbb{CP}^1$ as a set, with $\mathbb{C}
 
 **Theorem (the attaching map is the Hopf map).** The projective compactification is obtained from the closed ball by attaching its boundary sphere $S^3$ to $\mathbb{CP}^1$ along the Hopf map
 $$
-h:S^3\longrightarrow\mathbb{CP}^1,\qquad h(Q_{\blacktriangle},Q_{\blacktriangledown})=[Q_{\blacktriangle}:Q_{\blacktriangledown}].
+h:S^3\longrightarrow\mathbb{CP}^1,\qquad h(Q_1,Q_2)=[Q_1:Q_2].
 $$
 Equivalently, $\mathbb{CP}^2$ is the quotient of the disjoint union $\overline{B}^4\sqcup\mathbb{CP}^1$ that identifies each boundary point $Q\in S^3$ with $h(Q)$.
 
@@ -176,7 +176,7 @@ The two decompositions are compared below.
 
 Each point $[0:Z_1:Z_2]$ of $L_\infty$ is the complex line $\mathbb{C}(Z_1,Z_2)\subset\mathbb{C}^2$, that is a complex direction. The affine line
 $$
-a Q_{\blacktriangle}+b Q_{\blacktriangledown}=c,\qquad (a,b)\neq(0,0),
+a Q_1+b Q_2=c,\qquad (a,b)\neq(0,0),
 $$
 has closure
 $$
@@ -184,7 +184,7 @@ aZ_1+bZ_2=cZ_0
 $$
 in $\mathbb{CP}^2$, and its point at infinity is $[0:b:-a]$, the direction of the line. Two affine lines are parallel exactly when their points at infinity coincide, so **parallel lines meet at infinity, and every two distinct projective lines meet in exactly one point.**
 
-**Proposition (directions: real against complex).** The set of real rays of $\mathbb{C}^2$ is $S^3$; the set of complex lines is $\mathbb{CP}^1=S^2$; and the map between them is the Hopf map $h(Q)=[Q_{\blacktriangle}:Q_{\blacktriangledown}]$. Its fibre over a complex line is the circle of real rays contained in that line.
+**Proposition (directions: real against complex).** The set of real rays of $\mathbb{C}^2$ is $S^3$; the set of complex lines is $\mathbb{CP}^1=S^2$; and the map between them is the Hopf map $h(Q)=[Q_1:Q_2]$. Its fibre over a complex line is the circle of real rays contained in that line.
 
 *Proof.* A real ray is a point of $S^3$. A complex line is a point of $\mathbb{CP}^1$. The map $h$ sends a real ray to the complex line it spans, and the fibre is the set of real rays in that complex line, a circle.
 
@@ -210,7 +210,7 @@ $$
 $$
 that collapses the line at infinity to the point at infinity. It does not extend to a continuous map $S^4\to\mathbb{CP}^2$.
 
-*Proof.* Define $\pi([1:Q_{\blacktriangle}:Q_{\blacktriangledown}])=(Q_{\blacktriangle},Q_{\blacktriangledown})$ and $\pi([0:Z_1:Z_2])=\infty$. On the affine chart $\pi$ is the identity, hence continuous. At a point of $L_\infty$, a sequence $[1:Q_{\blacktriangle}^n:Q_{\blacktriangledown}^n]$ converging to $[0:Z_1:Z_2]$ has $\lVert(Q_{\blacktriangle}^n,Q_{\blacktriangledown}^n)\rVert\to\infty$, so $\pi$ sends the sequence to $\infty$; hence $\pi$ is continuous. For the second statement, suppose $F:S^4\to\mathbb{CP}^2$ extends the identity. The sequences $(n,0)$ and $(0,n)$ in $\mathbb{C}^2$ both tend to $\infty$ in $S^4$, so
+*Proof.* Define $\pi([1:Q_1:Q_2])=(Q_1,Q_2)$ and $\pi([0:Z_1:Z_2])=\infty$. On the affine chart $\pi$ is the identity, hence continuous. At a point of $L_\infty$, a sequence $[1:Q_1^n:Q_2^n]$ converging to $[0:Z_1:Z_2]$ has $\lVert(Q_1^n,Q_2^n)\rVert\to\infty$, so $\pi$ sends the sequence to $\infty$; hence $\pi$ is continuous. For the second statement, suppose $F:S^4\to\mathbb{CP}^2$ extends the identity. The sequences $(n,0)$ and $(0,n)$ in $\mathbb{C}^2$ both tend to $\infty$ in $S^4$, so
 $$
 F(\infty)=\lim_{n\to\infty}[1:n:0]=[0:1:0],\qquad F(\infty)=\lim_{n\to\infty}[1:0:n]=[0:0:1],
 $$
@@ -257,7 +257,7 @@ The cell decompositions are $\mathbb{CP}^2=e^0\cup e^2\cup e^4$ and $S^4=e^0\cup
 
 ## Further Reading
 
-- [Duo-Complex Numbers](duo-complex-numbers.html), the entry point of the category, for the space, its two scalar structures and the complex structure.
+- [The Complex Two-Dimensional Space](the-complex-two-dimensional-space.html), the entry point of the category, for the space, its two scalar structures and the complex structure.
 - [The Topology of $\mathbb{C}^2$](the-topology-of-c2.html), the previous article, for the space, the ball and the sphere.
 - [The Unit Sphere and the Hopf Fibration](the-unit-sphere-and-the-hopf-fibration.html), the next article, for the Hopf map that attaches the boundary of the projective compactification.
 - [The Subspaces of $\mathbb{C}^2$](the-subspaces-of-c2.html), for the projective line and the complex directions.

@@ -4,7 +4,7 @@
 
 The realification of $\mathbb{C}^2$ is the real vector space $\mathbb{C}^2_{\mathbb{R}}$ obtained by forgetting the multiplication by $i$ and keeping only the multiplication by real scalars. As a set and as an abelian group it is the same space; as a vector space it is $\mathbb{R}^4$. This article reads the complex space through its realification: it fixes the real basis and the real coordinates, states what the complex structure adds, separates the complex-linear from the conjugate-linear maps, and computes the real picture of the three canonical forms. It closes with the dictionary between the complex statements and the real ones.
 
-The article is the bridge between the space of the previous article and the real topology, analysis and geometry that follow. It does not restate the general theory of the change of scalars, which is *The Realification and the Effect of the Change of Scalars*; it reads that theory on the two-dimensional complex space. The forms are defined in *Duo-Complex Numbers* and computed in *The Three Canonical Forms on $\mathbb{C}^2$*; the topology is *The Topology of $\mathbb{C}^2$*.
+The article is the bridge between the space of the previous article and the real topology, analysis and geometry that follow. It does not restate the general theory of the change of scalars, which is *The Realification and the Effect of the Change of Scalars*; it reads that theory on the two-dimensional complex space. The forms are defined in *The Complex Two-Dimensional Space* and computed in *The Three Canonical Forms on $\mathbb{C}^2$*; the topology is *The Topology of $\mathbb{C}^2$*.
 
 **The guiding statement is that the realification loses exactly one datum, the operator $J$, and that every complex notion is a real notion plus a condition of compatibility with $J$.** The article makes that statement precise in the four places where it bears: the dimensions, the maps, the forms and the dictionary.
 
@@ -16,15 +16,15 @@ The article is the bridge between the space of the previous article and the real
 $$
 \mathbb{R}\times V\longrightarrow V,\qquad (a,Q)\longmapsto aQ,
 $$
-where the right side is the complex product of $Q$ by the real number $a$. The complex multiplication is forgotten as a structure and remembered as the operator $J$ of *Duo-Complex Numbers*.
+where the right side is the complex product of $Q$ by the real number $a$. The complex multiplication is forgotten as a structure and remembered as the operator $J$ of *The Complex Two-Dimensional Space*.
 
 **Proposition (the dimension doubles).** For every finite-dimensional complex vector space $V$, $\dim_{\mathbb{R}}V_{\mathbb{R}}=2\dim_{\mathbb{C}}V$. In particular $\dim_{\mathbb{R}}\mathbb{C}^2_{\mathbb{R}}=4$.
 
 *Proof.* A complex basis $v_1,\dots,v_n$ gives the real basis $v_1,iv_1,\dots,v_n,iv_n$: it spans, since every complex coefficient splits into its real and imaginary parts, and it is independent over $\mathbb{R}$, since a real relation separates into the real and imaginary parts of a complex relation. Hence the real dimension is $2n$.
 
-The real basis and the real coordinates are those of *Duo-Complex Numbers*:
+The real basis and the real coordinates are those of *The Complex Two-Dimensional Space*:
 $$
-Q=q_{\blacktriangle}e_1+q'_{\blacktriangle}(ie_1)+q_{\blacktriangledown}e_2+q'_{\blacktriangledown}(ie_2),\qquad Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle},\quad Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}.
+Q=q_1e_1+q'_1(ie_1)+q_2e_2+q'_2(ie_2),\qquad Q_1=q_1+iq'_1,\quad Q_2=q_2+iq'_2.
 $$
 The realification is recorded by the following table.
 
@@ -79,7 +79,7 @@ so $T_-$ is conjugate-linear. Uniqueness follows because a map that is both comp
 $$
 T(Q)=AQ+B\overline{Q},\qquad A,B\in M_2(\mathbb{C}),
 $$
-where $\overline{Q}=(\overline{Q}_{\blacktriangle},\overline{Q}_{\blacktriangledown})$. The map is complex-linear exactly when $B=0$ and conjugate-linear exactly when $A=0$.
+where $\overline{Q}=(\overline{Q}_1,\overline{Q}_2)$. The map is complex-linear exactly when $B=0$ and conjugate-linear exactly when $A=0$.
 
 *Proof.* The expression is real-linear for every pair $A,B$. Conversely, a real-linear map is determined by its values on $e_1,ie_1,e_2,ie_2$, and the four values are the columns of a real $4\times4$ matrix; the pair $(A,B)$ collects the images of $e_1,e_2$ and of $ie_1,ie_2$ in the complex basis, and the two collections determine the map. The conditions follow from $T(iQ)=iAQ-iB\overline{Q}$ compared with $iT(Q)=iAQ+iB\overline{Q}$ and with $-iT(Q)=-iAQ-iB\overline{Q}$.
 
@@ -93,11 +93,11 @@ where $\overline{Q}=(\overline{Q}_{\blacktriangle},\overline{Q}_{\blacktriangled
 
 **Proposition (the Cauchy–Riemann compatibility).** For a $\mathbb{C}$-bilinear $F$,
 $$
-\operatorname{Re}F(JQ_1,Q_2)=-\operatorname{Im}F(Q_1,Q_2),\qquad \operatorname{Im}F(JQ_1,Q_2)=\operatorname{Re}F(Q_1,Q_2),
+\operatorname{Re}F(JQ,Q')=-\operatorname{Im}F(Q,Q'),\qquad \operatorname{Im}F(JQ,Q')=\operatorname{Re}F(Q,Q'),
 $$
 and the same two identities hold with $J$ in the second slot.
 
-*Proof.* $F(JQ_1,Q_2)=F(iQ_1,Q_2)=iF(Q_1,Q_2)$; taking real and imaginary parts gives the two identities. The second slot is the same computation with $F(Q_1,iQ_2)=iF(Q_1,Q_2)$.
+*Proof.* $F(JQ,Q')=F(iQ,Q')=iF(Q,Q')$; taking real and imaginary parts gives the two identities. The second slot is the same computation with $F(Q,iQ')=iF(Q,Q')$.
 
 **Theorem (the inertias).** On the real space $\mathbb{R}^4$:
 
@@ -106,11 +106,11 @@ and the same two identities hold with $J$ in the second slot.
 - $\operatorname{Re}B$ and $\operatorname{Im}B$ are symmetric and nondegenerate, each of inertia $(2,2)$;
 - $\operatorname{Re}\omega$ and $\operatorname{Im}\omega$ are alternating and nondegenerate, each of rank $4$.
 
-*Proof.* In the real basis $e_1,ie_1,e_2,ie_2$, the form $\operatorname{Re}H$ is $q_{\blacktriangle}^2+{q'_{\blacktriangle}}^2+q_{\blacktriangledown}^2+{q'_{\blacktriangledown}}^2$, the identity matrix. The form $\operatorname{Im}H$ is $-(dq_{\blacktriangle}\wedge dq'_{\blacktriangle}+dq_{\blacktriangledown}\wedge dq'_{\blacktriangledown})$, whose matrix is block diagonal with two copies of $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$, of total Pfaffian $1$. The form $\operatorname{Re}B$ is $q_{\blacktriangle}^2-{q'_{\blacktriangle}}^2+q_{\blacktriangledown}^2-{q'_{\blacktriangledown}}^2$, of inertia $(2,2)$; the form $\operatorname{Im}B$ is $2q_{\blacktriangle}q'_{\blacktriangle}+2q_{\blacktriangledown}q'_{\blacktriangledown}$, whose matrix has the two eigenvalues $\pm1$ in each coordinate plane, again of inertia $(2,2)$. The forms $\operatorname{Re}\omega$ and $\operatorname{Im}\omega$ are computed in *The Three Canonical Forms on $\mathbb{C}^2$*, where their Pfaffians are $1$.
+*Proof.* In the real basis $e_1,ie_1,e_2,ie_2$, the form $\operatorname{Re}H$ is $q_1^2+{q'_1}^2+q_2^2+{q'_2}^2$, the identity matrix. The form $\operatorname{Im}H$ is $-(dq_1\wedge dq'_1+dq_2\wedge dq'_2)$, whose matrix is block diagonal with two copies of $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$, of total Pfaffian $1$. The form $\operatorname{Re}B$ is $q_1^2-{q'_1}^2+q_2^2-{q'_2}^2$, of inertia $(2,2)$; the form $\operatorname{Im}B$ is $2q_1q'_1+2q_2q'_2$, whose matrix has the two eigenvalues $\pm1$ in each coordinate plane, again of inertia $(2,2)$. The forms $\operatorname{Re}\omega$ and $\operatorname{Im}\omega$ are computed in *The Three Canonical Forms on $\mathbb{C}^2$*, where their Pfaffians are $1$.
 
 The four real pictures are collected below. The notation $\Omega$ is the Kähler form,
 $$
-\Omega=-\operatorname{Im}H=dq_{\blacktriangle}\wedge dq'_{\blacktriangle}+dq_{\blacktriangledown}\wedge dq'_{\blacktriangledown},
+\Omega=-\operatorname{Im}H=dq_1\wedge dq'_1+dq_2\wedge dq'_2,
 $$
 chosen with the sign that makes it positive on the complex lines.
 
@@ -122,10 +122,10 @@ chosen with the sign that makes it positive on the complex lines.
 
 **Theorem (the Hermitian form is the metric and the Kähler form).** The Hermitian form is recovered from its real part and the complex structure by
 $$
-H(Q_1,Q_2)=g(Q_1,Q_2)-i\Omega(Q_1,Q_2),\qquad g=\operatorname{Re}H,\qquad \Omega(Q_1,Q_2)=g(JQ_1,Q_2).
+H(Q,Q')=g(Q,Q')-i\Omega(Q,Q'),\qquad g=\operatorname{Re}H,\qquad \Omega(Q,Q')=g(JQ,Q').
 $$
 
-*Proof.* The first identity is the definition of the real and imaginary parts. For the second, $g(JQ_1,Q_2)=\operatorname{Re}H(iQ_1,Q_2)=\operatorname{Re}\bigl(iH(Q_1,Q_2)\bigr)=-\operatorname{Im}H(Q_1,Q_2)=\Omega(Q_1,Q_2)$.
+*Proof.* The first identity is the definition of the real and imaginary parts. For the second, $g(JQ,Q')=\operatorname{Re}H(iQ,Q')=\operatorname{Re}\bigl(iH(Q,Q')\bigr)=-\operatorname{Im}H(Q,Q')=\Omega(Q,Q')$.
 
 **Remark (a complex form is two real forms plus a compatibility).** The pair $(\operatorname{Re}F,\operatorname{Im}F)$ is not an arbitrary pair: it satisfies the two Cauchy–Riemann identities above, which say that $\operatorname{Im}F$ is determined by $\operatorname{Re}F$ and $J$. **Conversely, a real bilinear form $G$ determines the complex bilinear form $F=G-iG(J\cdot,\cdot)$ exactly when $G$ is compatible with $J$**, and the compatibility is the symmetry of $F$ in the symmetric case or its alternation in the alternating case. The realification of a complex form is therefore a pair with a constraint, and the constraint is the complex structure again.
 
@@ -174,7 +174,7 @@ The realification of $\mathbb{C}^2$ is the real vector space $\mathbb{R}^4$ obta
 
 A real-linear endomorphism is complex-linear exactly when $TJ=JT$ and conjugate-linear exactly when $TJ=-JT$; every one splits uniquely as $T=T_++T_-$ with $T_\pm=\tfrac12(T\mp JTJ)$, so $\operatorname{End}_{\mathbb{R}}=\operatorname{End}_{\mathbb{C}}\oplus\operatorname{Hom}_{\bar{\mathbb{C}}}$ with dimensions $16=8+8$. In a complex basis every real-linear map is $T(Q)=AQ+B\overline{Q}$, with $B=0$ for the complex-linear maps and $A=0$ for the conjugate-linear ones.
 
-Each complex form realifies to its real and imaginary parts: $\operatorname{Re}H$ is the positive definite metric of inertia $(4,0)$, $\operatorname{Im}H=-\Omega$ is the Kähler form, $\operatorname{Re}B$ and $\operatorname{Im}B$ are symmetric of inertia $(2,2)$, and $\operatorname{Re}\omega$ and $\operatorname{Im}\omega$ are symplectic. The Hermitian form is recovered by $H=g-i\Omega$ with $\Omega(Q_1,Q_2)=g(JQ_1,Q_2)$, and the real traces and determinants are $\operatorname{tr}_{\mathbb{R}}=2\operatorname{Re}\operatorname{tr}_{\mathbb{C}}$ and $\det_{\mathbb{R}}=\lvert\det_{\mathbb{C}}\rvert^2$. The dictionary between the complex and the real statements is mechanical, and the count of real dimensions records a loss of structure rather than a gain of freedom.
+Each complex form realifies to its real and imaginary parts: $\operatorname{Re}H$ is the positive definite metric of inertia $(4,0)$, $\operatorname{Im}H=-\Omega$ is the Kähler form, $\operatorname{Re}B$ and $\operatorname{Im}B$ are symmetric of inertia $(2,2)$, and $\operatorname{Re}\omega$ and $\operatorname{Im}\omega$ are symplectic. The Hermitian form is recovered by $H=g-i\Omega$ with $\Omega(Q,Q')=g(JQ,Q')$, and the real traces and determinants are $\operatorname{tr}_{\mathbb{R}}=2\operatorname{Re}\operatorname{tr}_{\mathbb{C}}$ and $\det_{\mathbb{R}}=\lvert\det_{\mathbb{C}}\rvert^2$. The dictionary between the complex and the real statements is mechanical, and the count of real dimensions records a loss of structure rather than a gain of freedom.
 
 ## Summary of Notation
 
@@ -187,13 +187,13 @@ Each complex form realifies to its real and imaginary parts: $\operatorname{Re}H
 | $\operatorname{Hom}_{\bar{\mathbb{C}}}(V,V)$ | the conjugate-linear endomorphisms, real dimension $8$ |
 | $T_\pm=\tfrac12(T\mp JTJ)$ | the complex-linear and conjugate-linear parts of a real-linear $T$ |
 | $g=\operatorname{Re}H$ | the Euclidean metric, inertia $(4,0)$ |
-| $\Omega=-\operatorname{Im}H$ | the Kähler form, $dq_{\blacktriangle}\wedge dq'_{\blacktriangle}+dq_{\blacktriangledown}\wedge dq'_{\blacktriangledown}$ |
+| $\Omega=-\operatorname{Im}H$ | the Kähler form, $dq_1\wedge dq'_1+dq_2\wedge dq'_2$ |
 | $\omega$ | the holomorphic symplectic form, $\omega\wedge\overline{\omega}=2\Omega^2$ |
 | $\overline{V}$ | the conjugate space, with $\lambda\cdot v=\overline{\lambda}v$ |
 
 ## Further Reading
 
-- [Duo-Complex Numbers](duo-complex-numbers.html), the previous article of this category, for the space, the bases and the complex structure.
+- [The Complex Two-Dimensional Space](the-complex-two-dimensional-space.html), the previous article of this category, for the space, the bases and the complex structure.
 - [The Three Canonical Forms on $\mathbb{C}^2$](the-three-canonical-forms-on-c2.html), below in this category, for the Gram matrices and the computations of the real and imaginary parts.
 - [The Subspaces of $\mathbb{C}^2$](the-subspaces-of-c2.html), below in this category, for the $J$-invariant and the totally real subspaces.
 - [The Endomorphisms of $\mathbb{C}^2$](the-endomorphisms-of-c2.html), below in this category, for the matrix form $T(Q)=AQ+B\overline{Q}$ and the trace and determinant identities.

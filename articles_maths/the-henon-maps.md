@@ -4,13 +4,13 @@
 
 The Hénon family is the simplest family of polynomial automorphisms of $\mathbb{C}^2$ whose dynamics is not affine:
 $$
-H_{a,c}(Q_{\blacktriangle},Q_{\blacktriangledown})=\bigl(Q_{\blacktriangle}^2+c-aQ_{\blacktriangledown},\ Q_{\blacktriangle}\bigr),\qquad a\in\mathbb{C}^{\times},\ c\in\mathbb{C}.
+H_{a,c}(Q_1,Q_2)=\bigl(Q_1^2+c-aQ_2,\ Q_1\bigr),\qquad a\in\mathbb{C}^{\times},\ c\in\mathbb{C}.
 $$
 The map has degree two and constant Jacobian determinant $a$; it is a polynomial automorphism for every $a\neq0$, with inverse
 $$
-H_{a,c}^{-1}(Q_{\blacktriangle},Q_{\blacktriangledown})=\left(Q_{\blacktriangledown},\ \frac{Q_{\blacktriangledown}^2+c-Q_{\blacktriangle}}{a}\right).
+H_{a,c}^{-1}(Q_1,Q_2)=\left(Q_2,\ \frac{Q_2^2+c-Q_1}{a}\right).
 $$
-**The family is the $\mathbb{C}^2$ analogue of the quadratic family $Q_{\blacktriangle}\mapsto Q_{\blacktriangle}^2+c$**: the second coordinate stores the previous value of the first, and the parameter $a$ couples the two coordinates. For $a=0$ the map degenerates to $(Q_{\blacktriangle}^2+c,Q_{\blacktriangle})$, whose dynamics is that of the quadratic map; for $a\neq0$ the coupling makes the map invertible and produces the horseshoe, the fractal Julia sets and the connectedness locus.
+**The family is the $\mathbb{C}^2$ analogue of the quadratic family $Q_1\mapsto Q_1^2+c$**: the second coordinate stores the previous value of the first, and the parameter $a$ couples the two coordinates. For $a=0$ the map degenerates to $(Q_1^2+c,Q_1)$, whose dynamics is that of the quadratic map; for $a\neq0$ the coupling makes the map invertible and produces the horseshoe, the fractal Julia sets and the connectedness locus.
 
 This article treats the family and its inverse, the Jacobian and the two regimes of contraction and expansion, the horseshoe for large $\lvert a\rvert$, the degree growth and the entropy, the Julia sets, the connectedness locus, and the quadratic family as the limit $a\to0$. The polynomial automorphisms are *The Affine and Polynomial Automorphisms of $\mathbb{C}^2$*; the degree and the dynamical degree are the ones of that article; the topology of $\mathbb{C}^2$ is *The Topology of $\mathbb{C}^2$*.
 
@@ -22,19 +22,19 @@ This article treats the family and its inverse, the Jacobian and the two regimes
 
 **Definition.** The **Hénon map** with parameters $a\in\mathbb{C}^{\times}$ and $c\in\mathbb{C}$ is
 $$
-H_{a,c}(Q_{\blacktriangle},Q_{\blacktriangledown})=\bigl(Q_{\blacktriangle}^2+c-aQ_{\blacktriangledown},\ Q_{\blacktriangle}\bigr).
+H_{a,c}(Q_1,Q_2)=\bigl(Q_1^2+c-aQ_2,\ Q_1\bigr).
 $$
 
 **Proposition (the inverse).** The map $H_{a,c}$ is a polynomial automorphism of $\mathbb{C}^2$, and its inverse is
 $$
-H_{a,c}^{-1}(Q_{\blacktriangle},Q_{\blacktriangledown})=\left(Q_{\blacktriangledown},\ \frac{Q_{\blacktriangledown}^2+c-Q_{\blacktriangle}}{a}\right).
+H_{a,c}^{-1}(Q_1,Q_2)=\left(Q_2,\ \frac{Q_2^2+c-Q_1}{a}\right).
 $$
 
-*Proof.* If $(Q'_{\blacktriangle},Q'_{\blacktriangledown})=H(Q_{\blacktriangle},Q_{\blacktriangledown})$, then $Q'_{\blacktriangledown}=Q_{\blacktriangle}$ and $Q'_{\blacktriangle}=Q_{\blacktriangle}^2+c-aQ_{\blacktriangledown}$, so $Q_{\blacktriangledown}=(Q'{}^2_{\blacktriangle}+c-Q'_{\blacktriangledown})/a$. The two maps are polynomial and inverse to each other.
+*Proof.* If $(Q'_1,Q'_2)=H(Q_1,Q_2)$, then $Q'_2=Q_1$ and $Q'_1=Q_1^2+c-aQ_2$, so $Q_2=(Q'{}^2_1+c-Q'_2)/a$. The two maps are polynomial and inverse to each other.
 
 **Proposition (the degree).** The map $H_{a,c}$ has degree $2$, and its inverse has degree $2$. The composition $H_{a,c}^n$ has degree $2^n$.
 
-*Proof.* The first component has degree $2$ and the second degree $1$; the inverse has the same degrees. The degree of a composition is at most the product of the degrees, and for the Hénon map the top-degree term $Q_{\blacktriangle}^2$ is not cancelled by the composition, so the degree doubles at each step.
+*Proof.* The first component has degree $2$ and the second degree $1$; the inverse has the same degrees. The degree of a composition is at most the product of the degrees, and for the Hénon map the top-degree term $Q_1^2$ is not cancelled by the composition, so the degree doubles at each step.
 
 **Remark (the real Hénon map).** For $a,c\in\mathbb{R}$ the map preserves the real locus $\mathbb{R}^2\subset\mathbb{C}^2$, and its restriction is the classical real Hénon map. **The complex Hénon map is the complexification of the real one**, and the real dynamics is the intersection of the complex dynamics with $\mathbb{R}^2$.
 
@@ -46,7 +46,7 @@ $$
 
 **Proposition (the Jacobian).** The complex Jacobian matrix of $H_{a,c}$ is
 $$
-JH_{a,c}(Q_{\blacktriangle},Q_{\blacktriangledown})=\begin{pmatrix}2Q_{\blacktriangle}&-a\\1&0\end{pmatrix},
+JH_{a,c}(Q_1,Q_2)=\begin{pmatrix}2Q_1&-a\\1&0\end{pmatrix},
 $$
 and its determinant is
 $$
@@ -56,9 +56,9 @@ The real Jacobian determinant is $\lvert a\rvert^2$.
 
 *Proof.* The partial derivatives are direct; the determinant of the matrix is $a$. The real Jacobian determinant of a holomorphic map is the square of the modulus of the complex one, by *Analysis on $\mathbb{C}^2$*.
 
-**Proposition (the three regimes).** For $\lvert a\rvert<1$ the map is **dissipative**: it contracts the volume by the factor $\lvert a\rvert^2$ at every point. For $\lvert a\rvert=1$ it is **volume preserving**, and for $a=1$ it preserves the holomorphic symplectic form $dQ_{\blacktriangle}\wedge dQ_{\blacktriangledown}$; for general $\lvert a\rvert=1$ it multiplies the form by the constant $a$. For $\lvert a\rvert>1$ it is **expanding** in volume.
+**Proposition (the three regimes).** For $\lvert a\rvert<1$ the map is **dissipative**: it contracts the volume by the factor $\lvert a\rvert^2$ at every point. For $\lvert a\rvert=1$ it is **volume preserving**, and for $a=1$ it preserves the holomorphic symplectic form $dQ_1\wedge dQ_2$; for general $\lvert a\rvert=1$ it multiplies the form by the constant $a$. For $\lvert a\rvert>1$ it is **expanding** in volume.
 
-*Proof.* The real Jacobian determinant is $\lvert a\rvert^2$, constant; the pullback of the volume form is $\lvert a\rvert^2$ times the volume form. The pullback of $dQ_{\blacktriangle}\wedge dQ_{\blacktriangledown}$ is $\det JH\cdot dQ_{\blacktriangle}\wedge dQ_{\blacktriangledown}=a\,dQ_{\blacktriangle}\wedge dQ_{\blacktriangledown}$, which is the form itself exactly when $a=1$.
+*Proof.* The real Jacobian determinant is $\lvert a\rvert^2$, constant; the pullback of the volume form is $\lvert a\rvert^2$ times the volume form. The pullback of $dQ_1\wedge dQ_2$ is $\det JH\cdot dQ_1\wedge dQ_2=a\,dQ_1\wedge dQ_2$, which is the form itself exactly when $a=1$.
 
 **Remark (the inverse and the regimes).** The inverse has Jacobian determinant $a^{-1}$; **the dissipation of $H$ is the expansion of $H^{-1}$**, and the two directions of time are not symmetric unless $\lvert a\rvert=1$. The stable and unstable manifolds are the curves along which the forward and backward contractions occur.
 
@@ -159,15 +159,15 @@ $$
 
 ## The Quadratic Family as a Limit
 
-**As $a\to0$ the Hénon map degenerates to $(Q_{\blacktriangle}^2+c,Q_{\blacktriangle})$, whose dynamics is the quadratic family; the Hénon family is a deformation of the quadratic family.**
+**As $a\to0$ the Hénon map degenerates to $(Q_1^2+c,Q_1)$, whose dynamics is the quadratic family; the Hénon family is a deformation of the quadratic family.**
 
 **Proposition (the degenerate limit).** For $a=0$ the map
 $$
-H_{0,c}(Q_{\blacktriangle},Q_{\blacktriangledown})=\bigl(Q_{\blacktriangle}^2+c,\ Q_{\blacktriangle}\bigr)
+H_{0,c}(Q_1,Q_2)=\bigl(Q_1^2+c,\ Q_1\bigr)
 $$
-is not invertible, and its dynamics is the quadratic dynamics of $Q_{\blacktriangle}\mapsto Q_{\blacktriangle}^2+c$ on the first coordinate; the second coordinate is the previous value of the first.
+is not invertible, and its dynamics is the quadratic dynamics of $Q_1\mapsto Q_1^2+c$ on the first coordinate; the second coordinate is the previous value of the first.
 
-*Proof.* The first coordinate evolves by $Q_{\blacktriangle,n+1}=Q_{\blacktriangle,n}^2+c$, and the second coordinate is $Q_{\blacktriangle,n-1}$; the map is the suspension of the quadratic map by the shift on the orbit.
+*Proof.* The first coordinate evolves by $Q_{1,n+1}=Q_{1,n}^2+c$, and the second coordinate is $Q_{1,n-1}$; the map is the suspension of the quadratic map by the shift on the orbit.
 
 **Theorem (the limit of the connectedness locus).** As $a\to0$, the connectedness locus $\mathcal{C}_a$ converges to the Mandelbrot set $\mathcal{M}$ of the quadratic family, in the sense of the Hausdorff convergence of the slices and of the currents.
 
@@ -179,7 +179,7 @@ is not invertible, and its dynamics is the quadratic dynamics of $Q_{\blacktrian
 
 ## Summary
 
-The Hénon map $H_{a,c}(Q_{\blacktriangle},Q_{\blacktriangledown})=(Q_{\blacktriangle}^2+c-aQ_{\blacktriangledown},Q_{\blacktriangle})$ is a polynomial automorphism of degree two with constant Jacobian $a$; its inverse is $(Q_{\blacktriangledown},(Q_{\blacktriangledown}^2+c-Q_{\blacktriangle})/a)$. For $\lvert a\rvert<1$ it is dissipative, for $\lvert a\rvert=1$ it is volume preserving, for $a=1$ it preserves the holomorphic symplectic form, and for $\lvert a\rvert>1$ it expands volume. For large $\lvert a\rvert$ it has a hyperbolic horseshoe on a Cantor set, topologically conjugate to the full shift on two symbols, and its Julia set is a Cantor set.
+The Hénon map $H_{a,c}(Q_1,Q_2)=(Q_1^2+c-aQ_2,Q_1)$ is a polynomial automorphism of degree two with constant Jacobian $a$; its inverse is $(Q_2,(Q_2^2+c-Q_1)/a)$. For $\lvert a\rvert<1$ it is dissipative, for $\lvert a\rvert=1$ it is volume preserving, for $a=1$ it preserves the holomorphic symplectic form, and for $\lvert a\rvert>1$ it expands volume. For large $\lvert a\rvert$ it has a hyperbolic horseshoe on a Cantor set, topologically conjugate to the full shift on two symbols, and its Julia set is a Cantor set.
 
 The degree of $H^n$ is $2^n$, the dynamical degree is $2$, and the topological entropy is $\ln 2$; the entropy is realised on the horseshoe and on the equilibrium measure. The filled Julia sets $K^\pm$ are the sets of bounded forward and backward orbits, the Julia sets are their boundaries, and $J=J^+\cap J^-$ is the support of the equilibrium measure $T^+\wedge T^-$. The connectedness locus is the set of parameters with connected Julia set; it is a real four-dimensional subset of the parameter space, its boundary is the bifurcation locus, and it converges to the Mandelbrot set as $a\to0$, where the Hénon map degenerates to the quadratic family.
 
@@ -187,7 +187,7 @@ The degree of $H^n$ is $2^n$, the dynamical degree is $2$, and the topological e
 
 | Symbol | Meaning |
 |---|---|
-| $H_{a,c}(Q_{\blacktriangle},Q_{\blacktriangledown})=(Q_{\blacktriangle}^2+c-aQ_{\blacktriangledown},Q_{\blacktriangle})$ | the Hénon map |
+| $H_{a,c}(Q_1,Q_2)=(Q_1^2+c-aQ_2,Q_1)$ | the Hénon map |
 | $a$ | the Jacobian determinant, the coupling parameter |
 | $c$ | the additive parameter |
 | $K^\pm$ | the filled Julia sets of the forward and backward orbits |
@@ -200,7 +200,7 @@ The degree of $H^n$ is $2^n$, the dynamical degree is $2$, and the topological e
 
 ## Further Reading
 
-- [Duo-Complex Numbers](duo-complex-numbers.html), for the space and the polynomial maps.
+- [The Complex Two-Dimensional Space](the-complex-two-dimensional-space.html), for the space and the polynomial maps.
 - [The Affine and Polynomial Automorphisms of $\mathbb{C}^2$](the-affine-and-polynomial-automorphisms-of-c2.html), the previous article, for the degree, the tame automorphisms and the Jacobian.
 - [The Topology of $\mathbb{C}^2$](the-topology-of-c2.html), for the compactness and the escape to infinity.
 - [The Ball and the Bicylinder in $\mathbb{C}^2$](the-ball-and-the-bicylinder-in-c2.html), for the model domains and the boundary geometry.

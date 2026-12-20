@@ -60,8 +60,8 @@ The case and the tilde of the glyph are fixed first, and the element is written 
 | $\mathbb{C}$ | Complex numbers | $Q = q + iq'$ | $q$, real; $q'$, real | — |
 | $\mathbb{C}_{\mathrm{spl}}$ | Split-complex numbers | $Q = q + jq'$ | $q$, real; $q'$, real | — |
 | $\mathbb{C}_{\mathrm{dln}}$ | Dual numbers | $Q = q + \varepsilon q'$ | $q$, real; $q'$, real | — |
-| $\mathbb{C}^2$ | Duo-complex numbers | $Q = (Q_{\blacktriangle}, Q_{\blacktriangledown})$ | $Q_{\blacktriangle}$, complex; $Q_{\blacktriangledown}$, complex | — |
-| $\mathbb{B}_{\mathrm{red}}$ | Reduced biquaternions | $\breve Q = Q_{\blacktriangle} + i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | $Q_{\blacktriangle}$, complex; $Q_{\blacktriangledown}$, complex | one declared axis $\vec u_{\mathrm r}$ |
+| $\mathbb{C}^2$ | Complex two-dimensional space | $Q = (Q_1, Q_2)$ | $Q_1$, complex; $Q_2$, complex | — |
+| $\mathbb{B}_{\mathrm{red}}$ | Reduced biquaternions | $\breve Q = Q_{\mathrm{sc}} + i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | $Q_{\mathrm{sc}}$, complex; $Q_{\mathrm{vect}}$, complex | one declared axis $\vec u_{\mathrm r}$ |
 | $\mathbb{H}$ | Quaternions | $\tilde q = q_te_t + q_x\vec e_x + q_y\vec e_y + q_z\vec e_z$ | $q_t$, real | $q_x\vec e_x$, $q_y\vec e_y$, $q_z\vec e_z$, real |
 | $\mathbb{H}_{\mathrm{spl}}$ | Split-quaternions | $\tilde q = q_te_t + q_x\vec e_x + q_y\vec e_y + q_z\vec e_z$ | $q_t$, real | $q_x\vec e_x$, $q_y\vec e_y$, $q_z\vec e_z$, real |
 | $\mathbb{B}$ | Biquaternions | $\tilde Q = Q_te_t + Q_x\vec e_x + Q_y\vec e_y + Q_z\vec e_z$ | $Q_t$, complex | $Q_x\vec e_x$, $Q_y\vec e_y$, $Q_z\vec e_z$, complex |
@@ -71,7 +71,7 @@ Under this framework, the **vector part** is the part carried by the three vecto
 
 **The two part columns.** The fourth column gives the scalar part — the $\mathbb{C}$ scalar part in $\mathbb{B}$ and $\mathbb{B}_{\mathrm{red}}$, the split scalar part in $\mathbb{B}_{\mathrm{spl}}$ — and the fifth the vector part, each coefficient with its nature. In $\mathbb{C}$, $\mathbb{C}_{\mathrm{spl}}$, $\mathbb{C}_{\mathrm{dln}}$ and $\mathbb{C}^2$ there is no vector direction, so both coefficients are scalars of the coefficient field and the vector column is empty; in $\mathbb{B}_{\mathrm{red}}$ a single declared axis $\vec u_{\mathrm r}$ is carried, not the full three-direction vector sector.
 
-**The row of $\mathbb{C}^2$ is the one space of the table**: its fourth column records the two complex coordinates of a point, $Q_{\blacktriangle}$ and $Q_{\blacktriangledown}$, each a scalar of the coefficient field, and its fifth column is empty because the space has no vector directions.
+**The row of $\mathbb{C}^2$ is the one space of the table**: its fourth column records the two complex coordinates of a point, $Q_1$ and $Q_2$, each a scalar of the coefficient field, and its fifth column is empty because the space has no vector directions.
 
 **The two coordinates are the coefficients of the two basis vectors**, $e_1$ and $e_2$: the split is by basis vector, neither slot is distinguished, and the entry gives the nature of the two coefficients, which is $\mathbb{C}$, as it does for $\mathbb{B}_{\mathrm{red}}$.
 
@@ -91,7 +91,7 @@ with $\mu$ the label and $e_\mu$ the unit it carries — the arrowless $e_t$ at 
 
 **The second coordinate of a complex element carries a prime**, $Q = q + iq'$, with $j$ in place of $i$ for the split-complex numbers and $\varepsilon$ for the dual numbers; a second and a third complex element are $Q_1 = q_1 + iq'_1$ and $Q_2 = q_2 + iq'_2$.
 
-**The four quaternionic elements carry a tilde**: lower case for the quaternions and the split-quaternions, $\tilde q$, and upper case for the biquaternions and the split-biquaternions, $\tilde Q$. The reduced biquaternion element carries **no tilde but the breve**: its algebra has no quaternionic factor, being the commutative two-parameter system over the complex scalars, and it is written $\breve Q = Q_{\blacktriangle} + i\vec u_{\mathrm r}Q_{\blacktriangledown}$, the ascending triangle for the coefficient of $1$ and the descending triangle for the coefficient of $i\vec u_{\mathrm r}$, with the two complex coordinates $Q_{\blacktriangle} = q_{\blacktriangle} + iq'_{\blacktriangle}$ and $Q_{\blacktriangledown} = q_{\blacktriangledown} + iq'_{\blacktriangledown}$, the declared axis $\vec u_{\mathrm r}$ being the second square root of $-1$, $\vec u_{\mathrm r}^{2}=-1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$, so that the basis is $1, i, \vec u_{\mathrm r}, i\vec u_{\mathrm r}$.
+**The four quaternionic elements carry a tilde**: lower case for the quaternions and the split-quaternions, $\tilde q$, and upper case for the biquaternions and the split-biquaternions, $\tilde Q$. The reduced biquaternion element carries **no tilde but the breve**: its algebra has no quaternionic factor, being the commutative two-parameter system over the complex scalars, and it is written $\breve Q = Q_{\mathrm{sc}} + i\vec u_{\mathrm r}Q_{\mathrm{vect}}$, the subscript $\mathrm{sc}$ for the coefficient of $1$ and the subscript $\mathrm{vect}$ for the coefficient of $i\vec u_{\mathrm r}$, with the two complex coordinates $Q_{\mathrm{sc}} = q_{\mathrm{sc}} + iq'_{\mathrm{sc}}$ and $Q_{\mathrm{vect}} = q_{\mathrm{vect}} + iq'_{\mathrm{vect}}$, the declared axis $\vec u_{\mathrm r}$ being the second square root of $-1$, $\vec u_{\mathrm r}^{2}=-1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$, so that the basis is $1, i, \vec u_{\mathrm r}, i\vec u_{\mathrm r}$.
 
 **The arithmetic systems and the reals carry a letter that is theirs alone**: $\alpha, \beta$ the Booleans, $n, m$ the naturals and the integers, and $q, q_1, q_2$ the rationals and the reals — a letter, no prime, no tilde, no coefficient sector, since these elements are not written as linear combinations. Finally, **the element is a scalar part plus, where the layer has one, a vector part**: the scalar part is carried by the unit — $1$ in the commutative two-parameter systems, $e_t$ in the quaternionic ones — and the vector part, in the quaternionic layers alone, by the remaining basis directions, carrying the arrow, $\vec q$ or $\vec Q$, so that $\tilde Q = Q_te_t + \vec Q$ is written in the coefficients according to the system; in the commutative two-parameter systems the second term is an imaginary, hyperbolic or dual part and not a vector part; in the quaternionic layers the two are the fixed and the anti-fixed spaces of the intrinsic conjugate, and the arithmetic systems, which are not written as linear combinations, have no vector part.
 
@@ -125,35 +125,35 @@ Where the constructions that share a glyph must be told apart — the complex fr
 
 **Information-theory state and measurement conventions.** In the biquaternion information-theory articles the state element is written $\tilde\rho$, with reductions $\tilde\rho_A,\tilde\rho_{AB}$, and its average in an ensemble is $\tilde\rho_{\mathrm{avg}}$; the barred form $\bar\rho$ is not used for the average. We do not use ket–bra conventions: states are positive Hermitian elements, and pure states are rank-one Hermitian idempotents. The state lives in the Hermitian slice $\mathbb{B}_\Psi$ (and in the corresponding tensor-power algebra for registers), not in the spinor module $S=\mathbb{C}^2$: it is a positive Hermitian element $\tilde\rho$ normalised by $2\,\mathrm{Sc}\tilde\rho=1$, and a pure state is a rank-one Hermitian idempotent of that algebra, never a vector or a bracket. A module vector $v\in S$ is only an auxiliary amplitude representative; it is never called the state and is written as a vector, not as a ket. It enters the state through the rank-one image $vv^*/(v^*v)$ in the algebra, which is unchanged by a central phase; a module pairing is written as an ordinary bracket $\langle v,w\rangle$ or $v^*w$, never as a bra–ket. A measurement effect is $\widetilde E_y$ (or $\widetilde E_i$), a POVM is a complete family of such effects, and the idempotent members of a measurement are written $\widetilde\Pi_{\mathrm{id},j}$. A generic element of a channel, instrument or feedback map stays in the Q family, $\tilde Q$, and the channel and instrument maps carry their own calligraphic letters. The pairing is $2\,\mathrm{Sc}$ throughout; the trace belongs to the named matrix image.
 
-### The Points of the Duo-Complex Numbers
+### The Points of the Complex Two-Dimensional Space
 
-**A point of $\mathbb{C}^2$ is written $Q$, and its two coordinates carry the triangles.** In coordinates,
+**A point of $\mathbb{C}^2$ is written $Q$, and its two coordinates are $Q_1,Q_2$.** In coordinates,
 $$
-Q=(Q_{\blacktriangle},Q_{\blacktriangledown}),\qquad Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle},\qquad Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown},
+Q=(Q_1,Q_2),\qquad Q_j=q_j+iq'_j\quad(j=1,2),
 $$
-with the four real parameters $q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown}$, the prime marking the slot that carries the $i$ as in every complex coefficient.
+with the four real parameters $q_1,q'_1,q_2,q'_2$, the prime marking the slot that carries the $i$ as in every complex coefficient.
 
-**The ascending triangle marks the first coordinate and the descending triangle the second**, and the order is part of the notation. The case rule is that of the Q family: the scalar sector is $\mathbb{C}$, larger than the reals, so the glyph is upper case.
-
-**The triangles mark the coordinates and the digits mark the basis.** In the standard basis $e_1,e_2$ the point is
+**The index marks the coordinate and the basis vector.** In the standard basis $e_1,e_2$ the point is
 $$
-Q=Q_{\blacktriangle}e_1+Q_{\blacktriangledown}e_2,
+Q=Q_1e_1+Q_2e_2,
 $$
-so the ascending triangle is the coefficient of $e_1$ and the descending triangle the coefficient of $e_2$. A triangle is never written on a basis vector, and the pair is read in the standard basis unless the article names another.
+so $Q_1$ is the coefficient of $e_1$ and $Q_2$ the coefficient of $e_2$. A coordinate subscript is never written on a basis vector, and the pair is read in the standard basis unless the article names another. The case rule is that of the Q family: the scalar sector is $\mathbb{C}$, larger than the reals, so the glyph is upper case.
 
-**The reduced biquaternion is the same pair with a product.** The points of $\mathbb{C}^2$ and the elements of $\mathbb{B}_{\mathrm{red}}$ are the same set of pairs, and the triangles name the same two slots in the two objects: the ascending triangle is the slot that the space writes $e_1$ and the algebra writes $1$, and the descending triangle the slot that the space writes $e_2$ and the algebra writes $\vec u_{\mathrm r}$, the basis of the algebra over $\mathbb{C}$ being $1,\vec u_{\mathrm r}$.
+**The duo-complex algebra is an algebra on this carrier.** Its element is written
+$$
+Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}\Pi_{\mathrm{nil}},\qquad Q_{\mathrm{id}},Q_{\mathrm{nil}}\in\mathbb{C},
+$$
+with the basis $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}$ of *Duo-Complex Numbers*. Its coefficients use the subscripts $\mathrm{id}$ and $\mathrm{nil}$, not the space coordinates $Q_1,Q_2$ and not triangles. The reduced biquaternion algebra *Reduced Biquaternions* is a different commutative algebra on the same underlying pair; its own coordinate notation is the one of that category.
 
-**The breve is the whole difference.** The element $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ is the point $Q$ together with the multiplication by $i\vec u_{\mathrm r}$, $(i\vec u_{\mathrm r})^2=+1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$; the point carries no product, and no product of two points is written. The dictionary between the two is therefore coefficient by coefficient, and the one capital $Q$ serves both.
-
-**Several points are numbered before the triangle.** Two points are $Q_1=(Q_{1\blacktriangle},Q_{1\blacktriangledown})$ and $Q_2=(Q_{2\blacktriangle},Q_{2\blacktriangledown})$, with $Q_{1\blacktriangle}=q_{1\blacktriangle}+iq'_{1\blacktriangle}$; the number counts the point and the triangle names the slot, as the number counts an element and the letter names a direction.
+**Several points of the space are written with distinct glyphs.** Two points are $Q=(Q_1,Q_2)$ and $P=(P_1,P_2)$, with $Q_j=q_j+iq'_j$ and $P_j=p_j+ip'_j$; the number counts the coordinate, while a second point takes a new glyph. A numbered element of an algebra keeps its number before any word subscript, as in $Q_{1\mathrm{id}}$ and $Q_{2\mathrm{nil}}$.
 
 **The operations are componentwise, and a form takes two points as two arguments.** The sum and the scalar multiple are
 $$
-Q_1+Q_2=(Q_{1\blacktriangle}+Q_{2\blacktriangle},\,Q_{1\blacktriangledown}+Q_{2\blacktriangledown}),\qquad \lambda Q=(\lambda Q_{\blacktriangle},\,\lambda Q_{\blacktriangledown}),
+Q+P=(Q_1+P_1,\,Q_2+P_2),\qquad \lambda Q=(\lambda Q_1,\,\lambda Q_2),
 $$
-and a form on two points is written with two arguments, $H(Q_1,Q_2)$, as *Product and Form Conventions*, §*The Form Convention* requires.
+and a form on two points is written with two arguments, $H(Q,P)$, as *Product and Form Conventions*, §*The Form Convention* requires.
 
-**A point of the space is not written $z$.** The articles of the Duo-Complex Numbers category write a point as $Q$ and do not use $z$ for it, in agreement with *Several Complex Variables*, which writes a point of $\mathbb{C}^n$ as $Q$. The glyph of the point and the glyph of the complex element are the same, and the pair tells them apart: a bare $Q$ with no triangle is the complex number $Q=q+iq'$, and a point is always written as the pair.
+**A point of the space is not written $z$.** The articles of the Space $\mathbb{C}^2$ category write a point as $Q$ and do not use $z$ for it, in agreement with *Several Complex Variables*, which writes a point of $\mathbb{C}^n$ as $Q$. The glyph of the point and the glyph of the complex element are the same, and the coordinates tell them apart: a point of $\mathbb{C}^2$ is written as the pair $(Q_1,Q_2)$, while a complex number is $Q=q+iq'$. The duo-complex algebra uses the same capital $Q$ with basis coefficients $Q_{\mathrm{id}},Q_{\mathrm{nil}}$.
 
 **The word *trace* belongs to a matrix, and a matrix is its only carrier.** The algebra is fixed before any representation is chosen. An element has a scalar part, $\operatorname{Sc}\tilde Q$, and the trace is defined on a matrix alone, where $\operatorname{tr}\mathsf M_2(\tilde Q)=2\operatorname{Sc}\tilde Q$. The corpus writes *trace* only where a matrix carries it, and the sentence names the matrix. An element is not a matrix and is read in $\operatorname{Sc}$; a module carries a pairing and no trace. The element-level reading is $\operatorname{Sc}$, and the name *scalar-free* replaces *traceless* on an element. The *trace form* of the classification articles is the trace form of the matrix image, $\beta(\tilde Q_1,\tilde Q_2)=2\operatorname{Sc}(\tilde Q_1\tilde Q_2)$, and the factor $2$ is the dimension of the image; it cancels in every ratio.
 
@@ -200,7 +200,7 @@ $$
 
 so a pure real quaternion is a vector of $\mathbb{R}^{3}$ and a pure biquaternion an element of a complex vector space of real dimension six.
 
-**The layers $\mathbb{C}$, $\mathbb{C}_{\mathrm{spl}}$, $\mathbb{C}_{\mathrm{dln}}$ have no vector part, and $\mathbb{B}_{\mathrm{red}}$ carries only its one declared axis** rather than a three-direction vector sector, so they have no pure element in the quaternionic sense: their element is a scalar part beside an imaginary, hyperbolic, dual or declared-axis part — in $\mathbb{B}_{\mathrm{red}}$, the axis part $i\vec u_{\mathrm r}Q_{\blacktriangledown}$ — and that second part is not a vector of a three-dimensional sector.
+**The layers $\mathbb{C}$, $\mathbb{C}_{\mathrm{spl}}$, $\mathbb{C}_{\mathrm{dln}}$ have no vector part, and $\mathbb{B}_{\mathrm{red}}$ carries only its one declared axis** rather than a three-direction vector sector, so they have no pure element in the quaternionic sense: their element is a scalar part beside an imaginary, hyperbolic, dual or declared-axis part — in $\mathbb{B}_{\mathrm{red}}$, the axis part $i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ — and that second part is not a vector of a three-dimensional sector.
 
 **The glyph drops the tilde and carries the arrow.** The tilde marks the quaternionic factor of an element that is read with its scalar part beside its vector part; a pure element is read on its vector part alone, so it is written with the arrow and without the tilde, $\vec q$ in the quaternion and split-quaternion layers and $\vec Q$ in the biquaternion and split-biquaternion ones. The case is unchanged, and the arrow is the only mark: the vector part of a named element and a pure element standing by itself are one object, written with the one glyph, so a pure element is never written with a tilde.
 
@@ -229,7 +229,7 @@ Three rules are read off the table.
 
 **The arrowed $\vec S$ is the spin generator and nothing else.** Its components are $\tilde S_k$, and this is its only meaning in the mathematics articles; the Poynting flux of the electromagnetic field also writes $\vec S$, and that second sense is confined to the companion articles, with the role subscript $\vec S_{\mathrm P}$ wherever the two could stand together.
 
-A pure glyph is given from the quaternions to the biquaternions only. The layers with no quaternionic factor carry no full vector subspace, hence no pure element of the quaternionic kind and no arrow: their second term is an imaginary, hyperbolic, dual or declared-axis part carried by one coefficient — real in $\mathbb{C}$, $\mathbb{C}_{\mathrm{spl}}$ and $\mathbb{C}_{\mathrm{dln}}$, complex in $\mathbb{B}_{\mathrm{red}}$ — and written $Q = q + iq'$, with $j$ or $\varepsilon$ in place of $i$, in the two-dimensional layers; in $\mathbb{B}_{\mathrm{red}}$ the second term is the declared-axis part $i\vec u_{\mathrm r}Q_{\blacktriangledown}$.
+A pure glyph is given from the quaternions to the biquaternions only. The layers with no quaternionic factor carry no full vector subspace, hence no pure element of the quaternionic kind and no arrow: their second term is an imaginary, hyperbolic, dual or declared-axis part carried by one coefficient — real in $\mathbb{C}$, $\mathbb{C}_{\mathrm{spl}}$ and $\mathbb{C}_{\mathrm{dln}}$, complex in $\mathbb{B}_{\mathrm{red}}$ — and written $Q = q + iq'$, with $j$ or $\varepsilon$ in place of $i$, in the two-dimensional layers; in $\mathbb{B}_{\mathrm{red}}$ the second term is the declared-axis part $i\vec u_{\mathrm r}Q_{\mathrm{vect}}$.
 
 ### The Quaternion and Antiquaternion Subspaces
 
@@ -278,7 +278,7 @@ The biquaternion algebra carries three involutions — coefficient, natural and 
 | Hermitian conjugation | ${}^{*}$ | The involution of the algebra, $\bar{\cdot}\circ{}^{\natural}$ |
 | Anti-Hermitian conjugation | ${}^{\flat} = -{}^{*}$ | The negative of the star |
 
-Outside the quaternionic layers there is no full vector part; $\mathbb{B}_{\mathrm{red}}$ carries one declared axis. In $\mathbb{C}$, $\mathbb{C}_{\mathrm{spl}}$ and $\mathbb{C}_{\mathrm{dln}}$ the imaginary, hyperbolic and dual units are the coefficient sector itself, conjugated by the bar, so the intrinsic conjugation is the identity and the star is the bar, $*=\bar{\cdot}$. $\mathbb{B}_{\mathrm{red}}$ is commutative and carries only its one declared axis as well, but its second line is not the coefficient sector: the coefficients are complex and the bar leaves $i\vec u_{\mathrm r}$ fixed, so the bar and the identity do not exhaust the involutions, the intrinsic conjugation has no sense and is not written. The intrinsic conjugation of the layer is the **tessarine sign** ${}_{\mathrm{ts}}$, $\breve Q_{\mathrm{ts}}=Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown}$, $\mathbb{C}$-linear and of square one, and the star is its composite with the bar, ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$, $\breve Q^{*}=\bar Q_{\blacktriangle}-i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$.
+Outside the quaternionic layers there is no full vector part; $\mathbb{B}_{\mathrm{red}}$ carries one declared axis. In $\mathbb{C}$, $\mathbb{C}_{\mathrm{spl}}$ and $\mathbb{C}_{\mathrm{dln}}$ the imaginary, hyperbolic and dual units are the coefficient sector itself, conjugated by the bar, so the intrinsic conjugation is the identity and the star is the bar, $*=\bar{\cdot}$. $\mathbb{B}_{\mathrm{red}}$ is commutative and carries only its one declared axis as well, but its second line is not the coefficient sector: the coefficients are complex and the bar leaves $i\vec u_{\mathrm r}$ fixed, so the bar and the identity do not exhaust the involutions, the intrinsic conjugation has no sense and is not written. The intrinsic conjugation of the layer is the **tessarine sign** ${}_{\mathrm{ts}}$, $\breve Q_{\mathrm{ts}}=Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}}$, $\mathbb{C}$-linear and of square one, and the star is its composite with the bar, ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$, $\breve Q^{*}=\bar Q_{\mathrm{sc}}-i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$.
 
 Which of the marks has a sense depends on the system, since a mark degenerates wherever the structure it conjugates is absent. The examples below fix it system by system.
 
@@ -313,7 +313,7 @@ $$
 **The reduced biquaternions $\mathbb{B}_{\mathrm{red}}$.** The coefficients are complex, so the bar has a sense; the layer carries one declared axis rather than a three-direction vector sector, so the quaternion conjugation has no quaternionic sense, and the intrinsic conjugation is the tessarine sign:
 
 $$
-\breve Q_{\mathrm{ts}} = Q_{\blacktriangle} - i\vec u_{\mathrm r}Q_{\blacktriangledown} , \qquad \breve Q^{*} = \overline{\breve Q_{\mathrm{ts}}} = \bar Q_{\blacktriangle} - i\vec u_{\mathrm r}\bar Q_{\blacktriangledown} , \qquad \breve Q_{\mathrm{ts}}\breve Q = Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2} .
+\breve Q_{\mathrm{ts}} = Q_{\mathrm{sc}} - i\vec u_{\mathrm r}Q_{\mathrm{vect}} , \qquad \breve Q^{*} = \overline{\breve Q_{\mathrm{ts}}} = \bar Q_{\mathrm{sc}} - i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}} , \qquad \breve Q_{\mathrm{ts}}\breve Q = Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2} .
 $$
 
 The maps of the layer are the bar, the tessarine sign, the star that is their composite, and the derived anti-Hermitian sign; the intrinsic conjugation is not written on it.
@@ -355,8 +355,9 @@ The glyphs this article fixes. Standard notation that the corpus does not redefi
 | $\mathbb{B}$, $\mathbb{B}_{\mathrm{spl}}$ | The biquaternions $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, and the split-biquaternions |
 | $\mathbb{B}_L$, $\mathsf{M}_{4L}(\tilde Q)$, $\mathsf{M}_{4R}(\tilde Q)$ | The left regular image in $M_4(\mathbb{C})$, and the matrices of left and right multiplication |
 | $Q = q + iq'$ | The generic element of a commutative two-parameter system, with $j$ or $\varepsilon$ in place of $i$; numbered $Q_1,Q_2,\dots$ where several occur |
-| $\breve Q = Q_{\blacktriangle} + i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | The generic element of $\mathbb{B}_{\mathrm{red}}$, breve and no tilde, on $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ with $\vec u_{\mathrm r}^2=-1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$ |
-| $Q = (Q_{\blacktriangle}, Q_{\blacktriangledown})$ | A duo-complex number, a point of $\mathbb{C}^2$, the two triangles naming the two coordinates |
+| $\breve Q = Q_{\mathrm{sc}} + i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | The generic element of $\mathbb{B}_{\mathrm{red}}$, breve and no tilde, on $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ with $\vec u_{\mathrm r}^2=-1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$ |
+| $Q = (Q_1, Q_2)$ | A point of $\mathbb{C}^2$, the complex two-dimensional space, with coordinates $Q_1,Q_2$ |
+| $Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}$ | A duo-complex number, an element of the duo-complex algebra with basis $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}$ |
 | $\tilde q$, $\tilde Q$ | The generic element of the quaternion layer, and of the biquaternion layer |
 | $\vec q$, $\vec Q$ | A pure element of those layers, with no scalar part |
 | $Q_{\log}$ | A logarithm of $Q$, a solution of $\exp(Q_{\log})=Q$, in every layer with its own case |

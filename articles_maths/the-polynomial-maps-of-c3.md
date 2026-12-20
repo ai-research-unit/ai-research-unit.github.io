@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article treats the iteration and dynamics of polynomial maps $F:\mathbb C^{3}\to\mathbb C^{3}$: the degree growth, the filled Julia set and the Julia set, the Fatou set, the Hénon maps of $\mathbb C^{2}$ cited for comparison, and the exceptional behaviour of polynomial automorphisms such as the Nagata automorphism. The space is *The Complex Three-Dimensional Space*; the automorphisms are *The Affine and Polynomial Automorphisms of $\mathbb{C}^{3}$*; the two-dimensional model is *The Polynomial Maps of $\mathbb{C}^{2}$* and *The Hénon Maps* in Duo-Complex Numbers. The general theory is *Complex Dynamics in Several Variables*.
+This article treats the iteration and dynamics of polynomial maps $F:\mathbb C^{3}\to\mathbb C^{3}$: the degree growth, the filled Julia set and the Julia set, the Fatou set, the Hénon maps of $\mathbb C^{2}$ cited for comparison, and the exceptional behaviour of polynomial automorphisms such as the Nagata automorphism. The space is *The Complex Three-Dimensional Space*; the automorphisms are *The Affine and Polynomial Automorphisms of $\mathbb{C}^{3}$*; the two-dimensional model is *The Polynomial Maps of $\mathbb{C}^{2}$* and *The Hénon Maps*. The general theory is *Complex Dynamics in Several Variables*.
 
 **Iteration of a polynomial map in three complex variables produces filled Julia sets; for polynomial automorphisms of $\mathbb C^{3}$ the degree growth is controlled by the dynamical degree, and the Nagata automorphism has degree growth of polynomial type.**
 

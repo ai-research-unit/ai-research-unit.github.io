@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article treats the complex vector space $\mathbb C^{2}$ as a space: its standard basis, the generic element, its two scalar structures ($\mathbb C$ and $\mathbb R$), the dimensions $2$ over $\mathbb C$ and $4$ over $\mathbb R$, the coordinate conjugation, and the absence of a product of two elements. It is the carrier of the category and the source of the vocabulary used by every other C2 article. The spaces with a product are *Duo-Complex Numbers* and *Split-Complex Numbers*; the space of dimension three is *The Complex Three-Dimensional Space*; the general theory is *Complex Vector Spaces*.
+This article treats the complex vector space $\mathbb C^{2}$ as a space: its standard basis, the generic element, its two scalar structures ($\mathbb C$ and $\mathbb R$), the dimensions $2$ over $\mathbb C$ and $4$ over $\mathbb R$, the coordinate conjugation, and the absence of a product of two elements. It is the carrier of the category and the source of the vocabulary used by every other C2 article. The product-free space is the carrier of the algebras *Duo-Complex Numbers* (the nonunital noncommutative duo-complex algebra with basis $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}$) and *Reduced Biquaternions* (the commutative reduced biquaternion algebra); the space of dimension three is *The Complex Three-Dimensional Space*; the general theory is *Complex Vector Spaces*.
 
 **$\mathbb C^{2}$ is a complex vector space of complex dimension $2$ and real dimension $4$; it has a standard basis of two vectors and an involution conjugate-linear over $\mathbb C$; there is no bilinear product $\mathbb C^{2}\times\mathbb C^{2}\to\mathbb C^{2}$ under consideration in this category.**
 
@@ -30,7 +30,7 @@ with componentwise addition and scalar multiplication. The **standard basis** is
 
 *Proof.* Associativity and distributivity are componentwise; $J^{2}(Q)=i^{2}Q=-Q$; the identity $\lambda Q=\operatorname{Re}(\lambda)Q+\operatorname{Im}(\lambda)JQ$ recovers complex scalars from real ones and $J$.
 
-**Remark (no product).** No bilinear multiplication $\mathbb C^{2}\times\mathbb C^{2}\to\mathbb C^{2}$ is part of the structure of this category. The products of two elements of a four-real-dimensional vector space are treated in *Duo-Complex Numbers* (the Peirce-carrier algebra on this carrier), *Split-Quaternions*, and *Quaternions*; the product-free space is the source of the vocabulary those algebras use.
+**Remark (no product).** No bilinear multiplication $\mathbb C^{2}\times\mathbb C^{2}\to\mathbb C^{2}$ is part of the structure of this category. The products of two elements of a four-real-dimensional vector space are treated in *Duo-Complex Numbers* (the Peirce-carrier algebra on this carrier, with basis $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}$), *Split-Quaternions*, and *Quaternions*; the product-free space is the source of the vocabulary those algebras use.
 
 ## Summary
 
@@ -43,4 +43,6 @@ with componentwise addition and scalar multiplication. The **standard basis** is
 - [The Complex Structure $J$ on $\mathbb{C}^{2}$](the-complex-structure-j-on-c2.html), for the operator and the real reading.
 - [The Subspaces of $\mathbb{C}^{2}$](the-subspaces-of-c2.html), for the linear subspaces.
 - [The Realification of $\mathbb{C}^{2}$](the-realification-of-c2.html), for the real picture.
+- [The Three Canonical Forms on $\mathbb{C}^{2}$](the-three-canonical-forms-on-c2.html), for the Hermitian form $H$, the symmetric form $B$ and the alternating form $\omega$ on the space.
+- [Duo-Complex Numbers](duo-complex-numbers.html), for the nonunital algebra on this carrier with basis $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}$.
 - *Complex Vector Spaces*, for the general theory.

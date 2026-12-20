@@ -32,12 +32,12 @@ $$
 [L_{\Pi_-}]=\begin{pmatrix}0&0\\0&1\end{pmatrix}.
 $$
 
-In the standard basis $(1,\vec u_{\mathrm r})$ the first four are $[L_1]=\mathrm I_2$, $[L_{\vec u_{\mathrm r}}]=J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$, $[L_i]=i\mathrm I_2$ and $[L_{i\vec u_{\mathrm r}}]=iJ=\begin{pmatrix}0&-i\\i&0\end{pmatrix}$; the matrix picture $\mathsf M(\breve Q)$ is the matrix in that basis, and the diagonal form below is its conjugate. For $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$,
+In the standard basis $(1,\vec u_{\mathrm r})$ the first four are $[L_1]=\mathrm I_2$, $[L_{\vec u_{\mathrm r}}]=J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$, $[L_i]=i\mathrm I_2$ and $[L_{i\vec u_{\mathrm r}}]=iJ=\begin{pmatrix}0&-i\\i&0\end{pmatrix}$; the matrix picture $\mathsf M(\breve Q)$ is the matrix in that basis, and the diagonal form below is its conjugate. For $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$,
 
 $$
 [L_{\breve Q}]=\begin{pmatrix}C_+&0\\0&C_-\end{pmatrix},
 \qquad
-C_\pm=Q_{\blacktriangle}\pm Q_{\blacktriangledown},
+C_\pm=Q_{\mathrm{sc}}\pm Q_{\mathrm{vect}},
 $$
 
 which is the matrix form of $\breve Q=C_+\Pi_++C_-\Pi_-$.
@@ -176,7 +176,7 @@ the first column $a_1\Pi_+$ is a spinor of the first Peirce copy and the second 
 | $S_\pm=\mathbb{C}\Pi_\pm$ | the two spinor spaces, complex lines |
 | $\zeta_+=A_1\Pi_+$, $\zeta_-=A_2\Pi_-$ | the two spinors |
 | $A_1,A_2\in\mathbb{C}$ | the spinor coordinates |
-| $C_\pm=Q_{\blacktriangle}\pm Q_{\blacktriangledown}$ | the eigenvalues of $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ |
+| $C_\pm=Q_{\mathrm{sc}}\pm Q_{\mathrm{vect}}$ | the eigenvalues of $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ |
 | $[L_{\breve Q}]$ | the matrix of multiplication by $\breve Q$ in the eigenbasis |
 
 ## Further Reading

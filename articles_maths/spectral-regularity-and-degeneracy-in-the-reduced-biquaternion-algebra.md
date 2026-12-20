@@ -8,14 +8,14 @@ $$
 $$
 is commutative, associative and unital, of complex dimension two. An element is
 $$
-\breve Q=Q_\blacktriangle+i\vec u_{\mathrm r}Q_\blacktriangledown,
+\breve Q=Q_\mathrm{sc}+i\vec u_{\mathrm r}Q_\mathrm{vect},
 \qquad (i\vec u_{\mathrm r})^{2}=+1,\qquad i\vec u_{\mathrm r}=\vec u_{\mathrm r}i,\qquad i^{2}=-1,
 $$
-and the idempotents $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$ give the idempotent coordinates $Q_\pm=Q_\blacktriangle\pm Q_\blacktriangledown$ and the decomposition
+and the idempotents $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$ give the idempotent coordinates $Q_\pm=Q_\mathrm{sc}\pm Q_\mathrm{vect}$ and the decomposition
 $$
 \breve Q=Q_+\Pi_+ + Q_-\Pi_-.
 $$
-This article studies the eigenvalue problem of $\breve Q$ and the one condition that decides whether its two eigenvalues can be told apart. The eigenvalues are $Q_+$ and $Q_-$. The element is **spectrally regular** when $Q_+\neq Q_-$ and **spectrally degenerate** when $Q_+=Q_-$; equivalently, regular when $Q_\blacktriangledown\neq0$ and degenerate when $Q_\blacktriangledown=0$. The characteristic polynomial is $(X-Q_+)(X-Q_-)$, of discriminant $(Q_+-Q_-)^2=4Q_\blacktriangledown^2$. The article proves the criterion, computes the characteristic and minimal polynomials, identifies the eigenspaces as the two idempotent lines, proves that every element is semisimple, and explains why the product structure $\mathbb{C}\oplus\mathbb{C}$ removes the defective cone that the biquaternion algebra possesses.
+This article studies the eigenvalue problem of $\breve Q$ and the one condition that decides whether its two eigenvalues can be told apart. The eigenvalues are $Q_+$ and $Q_-$. The element is **spectrally regular** when $Q_+\neq Q_-$ and **spectrally degenerate** when $Q_+=Q_-$; equivalently, regular when $Q_\mathrm{vect}\neq0$ and degenerate when $Q_\mathrm{vect}=0$. The characteristic polynomial is $(X-Q_+)(X-Q_-)$, of discriminant $(Q_+-Q_-)^2=4Q_\mathrm{vect}^2$. The article proves the criterion, computes the characteristic and minimal polynomials, identifies the eigenspaces as the two idempotent lines, proves that every element is semisimple, and explains why the product structure $\mathbb{C}\oplus\mathbb{C}$ removes the defective cone that the biquaternion algebra possesses.
 
 **Notation.** The algebra and its idempotents are *Reduced Biquaternion Space*; the reduced norm $Q_+Q_-$ and the unit criterion are *Norm and Invertibility in the Algebra of the Reduced Biquaternions*; the zero divisors are *Zero Divisors of the Algebra of the Reduced Biquaternions*. The eigenvalue decomposition is *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*; the matrix reading is *Eigenbasis of a Reduced Biquaternion in Matrix Elements Representations*; the computed cases are *Worked Examples of Eigenbasis of a Reduced Biquaternion*; left multiplication is *Reduced Biquaternion Spectral Theory*. The biquaternion comparison is *The Spectrum of a Biquaternion*. The companion articles are *Relations between the Reduced Norm and Spectral Regularity and Degeneracy* and *The four strata of the Reduced Biquaternion Algebra*.
 
@@ -43,11 +43,11 @@ By the criterion of *Norm and Invertibility in the Algebra of the Reduced Biquat
 **Corollary (the characteristic polynomial).** In the basis $(\Pi_+,\Pi_-)$ the left multiplication $L_{\breve Q}$ has matrix $\operatorname{diag}(Q_+,Q_-)$, so
 $$
 p_{\breve Q}(X)=\det(X1-L_{\breve Q})=(X-Q_+)(X-Q_-)
-=X^2-2Q_\blacktriangle X+(Q_\blacktriangle^2-Q_\blacktriangledown^2).
+=X^2-2Q_\mathrm{sc} X+(Q_\mathrm{sc}^2-Q_\mathrm{vect}^2).
 $$
-Its trace is $2Q_\blacktriangle$, its determinant is the reduced norm $Q_+Q_-$, and its discriminant is
+Its trace is $2Q_\mathrm{sc}$, its determinant is the reduced norm $Q_+Q_-$, and its discriminant is
 $$
-\Delta=(Q_+-Q_-)^2=4Q_\blacktriangledown^2.
+\Delta=(Q_+-Q_-)^2=4Q_\mathrm{vect}^2.
 $$
 
 **Theorem (the minimal polynomial).** The minimal polynomial of $\breve Q$ is the squarefree part of the characteristic polynomial:
@@ -78,14 +78,14 @@ so the product $(X-Q_+)(X-Q_-)$ annihilates $\breve Q$ because $\Pi_+\Pi_-=0$. N
 **Theorem (the spectral criterion).** For $\breve Q$, the following are equivalent:
 
 1. $Q_+\neq Q_-$;
-2. $Q_\blacktriangledown\neq0$;
+2. $Q_\mathrm{vect}\neq0$;
 3. the two eigenvalues are distinct;
-4. the discriminant $\Delta=4Q_\blacktriangledown^2$ is nonzero;
+4. the discriminant $\Delta=4Q_\mathrm{vect}^2$ is nonzero;
 5. $\breve Q$ is not a scalar.
 
-The negations are the equivalent conditions $Q_+=Q_-$, $Q_\blacktriangledown=0$, a repeated eigenvalue, a vanishing discriminant, and $\breve Q\in\mathbb{C}\cdot1$.
+The negations are the equivalent conditions $Q_+=Q_-$, $Q_\mathrm{vect}=0$, a repeated eigenvalue, a vanishing discriminant, and $\breve Q\in\mathbb{C}\cdot1$.
 
-*Proof.* The identity $Q_+-Q_-=2Q_\blacktriangledown$ gives (1)$\iff$(2) and (3)$\iff$(4). The eigenvalues are $Q_\pm$ by the spectrum theorem, so (1)$\iff$(3). Finally, $Q_\blacktriangledown=0$ gives $\breve Q=Q_\blacktriangle 1$, and conversely a scalar has $Q_\blacktriangledown=0$; this is (2)$\iff$(5).
+*Proof.* The identity $Q_+-Q_-=2Q_\mathrm{vect}$ gives (1)$\iff$(2) and (3)$\iff$(4). The eigenvalues are $Q_\pm$ by the spectrum theorem, so (1)$\iff$(3). Finally, $Q_\mathrm{vect}=0$ gives $\breve Q=Q_\mathrm{sc} 1$, and conversely a scalar has $Q_\mathrm{vect}=0$; this is (2)$\iff$(5).
 
 **Definition (spectral decomposition).** A **spectral decomposition** of $\breve Q$ is the one-term writing $\breve Q=Q_+1$ when $\breve Q$ is scalar, and otherwise a two-term writing
 $$
@@ -133,25 +133,25 @@ For $\lambda=Q_+$, the equation $\breve Qv=Q_+v$ is $(Q_--Q_+)v_-\Pi_-=0$, hence
 
 **Definition (the scalar line).** The **scalar line** is
 $$
-\mathbb{C}\cdot1=\{Q_\blacktriangle1:Q_\blacktriangle\in\mathbb{C}\}
-=\{Q_\blacktriangledown=0\}
+\mathbb{C}\cdot1=\{Q_\mathrm{sc}1:Q_\mathrm{sc}\in\mathbb{C}\}
+=\{Q_\mathrm{vect}=0\}
 =\{Q_+=Q_-\}.
 $$
 It is a subalgebra isomorphic to $\mathbb{C}$, of complex dimension one and real dimension two. It is the fixed set of the involution $i\vec u_{\mathrm r}\mapsto -i\vec u_{\mathrm r}$.
 
-**Theorem (the scalar stratum is the spectrally degenerate set).** For $\breve Q=Q_\blacktriangle1$,
+**Theorem (the scalar stratum is the spectrally degenerate set).** For $\breve Q=Q_\mathrm{sc}1$,
 $$
-\sigma(\breve Q)=\{Q_\blacktriangle\},\qquad
-p_{\breve Q}(X)=(X-Q_\blacktriangle)^{2},\qquad
-m_{\breve Q}(X)=X-Q_\blacktriangle.
+\sigma(\breve Q)=\{Q_\mathrm{sc}\},\qquad
+p_{\breve Q}(X)=(X-Q_\mathrm{sc})^{2},\qquad
+m_{\breve Q}(X)=X-Q_\mathrm{sc}.
 $$
-The spectral decomposition is the one-term writing $\breve Q=Q_\blacktriangle1$, the eigenspace is all of $\mathbb{B}_{\mathrm{red}}$, and every basis is an eigenbasis. Conversely, every spectrally degenerate element lies on the scalar line.
+The spectral decomposition is the one-term writing $\breve Q=Q_\mathrm{sc}1$, the eigenspace is all of $\mathbb{B}_{\mathrm{red}}$, and every basis is an eigenbasis. Conversely, every spectrally degenerate element lies on the scalar line.
 
-*Proof.* The spectrum, the polynomials and the eigenspace are the formulas of the previous sections at $Q_+=Q_-=Q_\blacktriangle$. The converse is the spectral criterion.
+*Proof.* The spectrum, the polynomials and the eigenspace are the formulas of the previous sections at $Q_+=Q_-=Q_\mathrm{sc}$. The converse is the spectral criterion.
 
 **Remark (the scalar line is not the centre).** The algebra is commutative, so its centre is the whole algebra $\mathbb{B}_{\mathrm{red}}$. The line $\mathbb{C}\cdot1$ is the canonical copy of $\mathbb{C}$ inside the algebra, and the word *central* in *central line* refers to its scalar elements, not to the centre. Every element is central, but only the scalar line is spectrally degenerate.
 
-**Remark (the two-term refinement).** A scalar can also be written $Q_\blacktriangle1=Q_\blacktriangle\Pi_+ +Q_\blacktriangle\Pi_-$, but the coefficients are equal, so this is not a spectral decomposition; it is the idempotent decomposition with a repeated eigenvalue.
+**Remark (the two-term refinement).** A scalar can also be written $Q_\mathrm{sc}1=Q_\mathrm{sc}\Pi_+ +Q_\mathrm{sc}\Pi_-$, but the coefficients are equal, so this is not a spectral decomposition; it is the idempotent decomposition with a repeated eigenvalue.
 
 ## Contrast with the Biquaternion Cone
 
@@ -165,9 +165,9 @@ In the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}
 
 ## Summary
 
-The reduced biquaternion algebra is $\mathbb{C}\oplus\mathbb{C}$, with element $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$. The eigenvalue problem is the pair of coordinates: $\sigma(\breve Q)=\{Q_+,Q_-\}$, because $\breve Q-\lambda1$ is invertible exactly when both $Q_+-\lambda$ and $Q_--\lambda$ are nonzero. The characteristic polynomial is $(X-Q_+)(X-Q_-)$, of discriminant $4Q_\blacktriangledown^2$; the minimal polynomial is its squarefree part, $(X-Q_+)(X-Q_-)$ when $Q_+\neq Q_-$ and $X-Q_+$ when $Q_+=Q_-$. In both cases it is squarefree, so every element is semisimple and there are no defective elements.
+The reduced biquaternion algebra is $\mathbb{C}\oplus\mathbb{C}$, with element $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$. The eigenvalue problem is the pair of coordinates: $\sigma(\breve Q)=\{Q_+,Q_-\}$, because $\breve Q-\lambda1$ is invertible exactly when both $Q_+-\lambda$ and $Q_--\lambda$ are nonzero. The characteristic polynomial is $(X-Q_+)(X-Q_-)$, of discriminant $4Q_\mathrm{vect}^2$; the minimal polynomial is its squarefree part, $(X-Q_+)(X-Q_-)$ when $Q_+\neq Q_-$ and $X-Q_+$ when $Q_+=Q_-$. In both cases it is squarefree, so every element is semisimple and there are no defective elements.
 
-The criterion is $Q_+\neq Q_-$, equivalently $Q_\blacktriangledown\neq0$, equivalently a non-scalar element. Then the eigenspaces are the idempotent lines $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$, each of complex dimension one, and the spectral decomposition is $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$, unique because $\Pi_\pm$ are the only nontrivial idempotents. The spectrally degenerate set is the scalar line $\mathbb{C}\cdot1=\{Q_\blacktriangledown=0\}=\{Q_+=Q_-\}$; on it the spectrum is $\{Q_\blacktriangle\}$, the minimal polynomial is linear, the eigenspace is the whole algebra, and the spectral decomposition is $Q_\blacktriangle1$.
+The criterion is $Q_+\neq Q_-$, equivalently $Q_\mathrm{vect}\neq0$, equivalently a non-scalar element. Then the eigenspaces are the idempotent lines $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$, each of complex dimension one, and the spectral decomposition is $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$, unique because $\Pi_\pm$ are the only nontrivial idempotents. The spectrally degenerate set is the scalar line $\mathbb{C}\cdot1=\{Q_\mathrm{vect}=0\}=\{Q_+=Q_-\}$; on it the spectrum is $\{Q_\mathrm{sc}\}$, the minimal polynomial is linear, the eigenspace is the whole algebra, and the spectral decomposition is $Q_\mathrm{sc}1$.
 
 The biquaternion algebra $M_2(\mathbb{C})$ has a genuine defective cone at $B^{2}=0$ away from the scalar line; the reduced algebra $\mathbb{C}\times\mathbb{C}$ has no nonzero nilpotent, so a repeated eigenvalue forces a scalar, and a scalar is semisimple. The product structure removes the defect. The two conditions and their four combinations are the subjects of the two companion articles.
 
@@ -176,16 +176,16 @@ The biquaternion algebra $M_2(\mathbb{C})$ has a genuine defective cone at $B^{2
 | symbol | meaning |
 |---|---|
 | $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ | the reduced biquaternion algebra |
-| $\breve Q=Q_\blacktriangle+i\vec u_{\mathrm r}Q_\blacktriangledown$ | a general element |
+| $\breve Q=Q_\mathrm{sc}+i\vec u_{\mathrm r}Q_\mathrm{vect}$ | a general element |
 | $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the two complementary idempotents |
-| $Q_\pm=Q_\blacktriangle\pm Q_\blacktriangledown$ | the idempotent coordinates |
+| $Q_\pm=Q_\mathrm{sc}\pm Q_\mathrm{vect}$ | the idempotent coordinates |
 | $\sigma(\breve Q)=\{Q_+,Q_-\}$ | the spectrum |
 | $p_{\breve Q}(X)=(X-Q_+)(X-Q_-)$ | the characteristic polynomial |
 | $m_{\breve Q}(X)$ | the minimal polynomial, the squarefree part of $p_{\breve Q}$ |
-| $\Delta=(Q_+-Q_-)^{2}=4Q_\blacktriangledown^{2}$ | the discriminant |
+| $\Delta=(Q_+-Q_-)^{2}=4Q_\mathrm{vect}^{2}$ | the discriminant |
 | $E_\lambda=\{v:\breve Qv=\lambda v\}$ | the eigenspace |
-| $\mathbb{C}\cdot1=\{Q_\blacktriangledown=0\}=\{Q_+=Q_-\}$ | the scalar line |
-| $Q_+Q_-=Q_\blacktriangle^{2}-Q_\blacktriangledown^{2}$ | the reduced norm |
+| $\mathbb{C}\cdot1=\{Q_\mathrm{vect}=0\}=\{Q_+=Q_-\}$ | the scalar line |
+| $Q_+Q_-=Q_\mathrm{sc}^{2}-Q_\mathrm{vect}^{2}$ | the reduced norm |
 | $\mathcal{S}=\{B^{2}=0\}$ | the biquaternion spectral-degenerate cone |
 
 ## Further Reading

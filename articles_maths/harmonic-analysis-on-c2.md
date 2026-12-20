@@ -14,9 +14,9 @@ This article treats the group structure and the characters, the Fourier transfor
 
 **Proposition (the group).** The additive group $\mathbb{C}^2$ is a locally compact abelian group isomorphic to $\mathbb{R}^4$. The isomorphism is
 $$
-Q=(Q_{\blacktriangle},Q_{\blacktriangledown})\longmapsto(q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown})\in\mathbb{R}^4,
+Q=(Q_1,Q_2)\longmapsto(q_1,q'_1,q_2,q'_2)\in\mathbb{R}^4,
 $$
-with $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$ and $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$, and the Haar measure is Lebesgue measure $dQ=dq_{\blacktriangle}\,dq'_{\blacktriangle}\,dq_{\blacktriangledown}\,dq'_{\blacktriangledown}$.
+with $Q_1=q_1+iq'_1$ and $Q_2=q_2+iq'_2$, and the Haar measure is Lebesgue measure $dQ=dq_1\,dq'_1\,dq_2\,dq'_2$.
 
 *Proof.* The map is an isomorphism of topological groups, and Lebesgue measure is translation invariant and unique up to a positive constant, which is fixed by the identification.
 
@@ -24,7 +24,7 @@ with $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$ and $Q_{\black
 $$
 \chi_\zeta(Q)=e^{2\pi i\operatorname{Re}\langle Q,\zeta\rangle},\qquad \zeta\in\mathbb{C}^2,
 $$
-where $\langle Q,\zeta\rangle=Q_{\blacktriangle}\overline{\zeta_{\blacktriangle}}+Q_{\blacktriangledown}\overline{\zeta_{\blacktriangledown}}$ is the Hermitian form.
+where $\langle Q,\zeta\rangle=Q_1\overline{\zeta_1}+Q_2\overline{\zeta_2}$ is the Hermitian form.
 
 *Proof.* A character of $\mathbb{R}^4$ is $x\mapsto e^{2\pi i x\cdot u}$ for a unique $u\in\mathbb{R}^4$; under the identification, $x\cdot u=\operatorname{Re}\langle Q,\zeta\rangle$ for a unique $\zeta\in\mathbb{C}^2$, because the map $\zeta\mapsto\operatorname{Re}\langle\cdot,\zeta\rangle$ is an isomorphism of real vector spaces.
 
@@ -36,7 +36,7 @@ is a Pontryagin duality pairing.
 
 *Proof.* The characters form a group under pointwise multiplication, and $\chi_\zeta\chi_\eta=\chi_{\zeta+\eta}$; the map is continuous, bijective and open by the identification with $\mathbb{R}^4$.
 
-**Remark (the two pairings).** The Hermitian pairing $\langle Q,\zeta\rangle$ is complex-linear in $Q$ and conjugate-linear in $\zeta$; the **bilinear pairing** $Q\cdot\zeta=Q_{\blacktriangle}\zeta_{\blacktriangle}+Q_{\blacktriangledown}\zeta_{\blacktriangledown}$ is complex-linear in both. **The characters are the exponentials of the real part of either pairing**, and the two readings differ by the complex structure: $\operatorname{Re}\langle Q,\zeta\rangle=\operatorname{Re}(Q\cdot\bar\zeta)$. The holomorphic exponentials of the next sections use the bilinear pairing and are not unitary.
+**Remark (the two pairings).** The Hermitian pairing $\langle Q,\zeta\rangle$ is complex-linear in $Q$ and conjugate-linear in $\zeta$; the **bilinear pairing** $Q\cdot\zeta=Q_1\zeta_1+Q_2\zeta_2$ is complex-linear in both. **The characters are the exponentials of the real part of either pairing**, and the two readings differ by the complex structure: $\operatorname{Re}\langle Q,\zeta\rangle=\operatorname{Re}(Q\cdot\bar\zeta)$. The holomorphic exponentials of the next sections use the bilinear pairing and are not unitary.
 
 ## The Fourier Transform
 
@@ -80,11 +80,11 @@ where $\partial^\alpha$ is the real partial derivative and $\zeta^\alpha$ the co
 
 *Proof.* Each identity is a change of variables, an integration by parts, or a differentiation under the integral sign; the constants come from the $2\pi$ normalization.
 
-**Remark (the complex notation).** In the complex coordinates $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$, $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$ and $\zeta_{\blacktriangle}=u_{\blacktriangle}+iv_{\blacktriangle}$, $\zeta_{\blacktriangledown}=u_{\blacktriangledown}+iv_{\blacktriangledown}$, the pairing is
+**Remark (the complex notation).** In the complex coordinates $Q_1=q_1+iq'_1$, $Q_2=q_2+iq'_2$ and $\zeta_1=u_1+iv_1$, $\zeta_2=u_2+iv_2$, the pairing is
 $$
-\operatorname{Re}\langle Q,\zeta\rangle=q_{\blacktriangle}u_{\blacktriangle}+q'_{\blacktriangle}v_{\blacktriangle}+q_{\blacktriangledown}u_{\blacktriangledown}+q'_{\blacktriangledown}v_{\blacktriangledown},
+\operatorname{Re}\langle Q,\zeta\rangle=q_1u_1+q'_1v_1+q_2u_2+q'_2v_2,
 $$
-so the transform is the four-dimensional transform in the variables $(q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown})$ and $(u_{\blacktriangle},v_{\blacktriangle},u_{\blacktriangledown},v_{\blacktriangledown})$. **The complex structure does not change the transform; it changes the interpretation of the frequencies.** A frequency $\zeta$ parametrizes the real-linear functional $Q\mapsto\operatorname{Re}\langle Q,\zeta\rangle$; the holomorphic transform of the next section uses the complex-linear pairing $Q\cdot\zeta$ instead.
+so the transform is the four-dimensional transform in the variables $(q_1,q'_1,q_2,q'_2)$ and $(u_1,v_1,u_2,v_2)$. **The complex structure does not change the transform; it changes the interpretation of the frequencies.** A frequency $\zeta$ parametrizes the real-linear functional $Q\mapsto\operatorname{Re}\langle Q,\zeta\rangle$; the holomorphic transform of the next section uses the complex-linear pairing $Q\cdot\zeta$ instead.
 
 ## Convolution
 
@@ -92,7 +92,7 @@ so the transform is the four-dimensional transform in the variables $(q_{\blackt
 
 **Definition.** For $f,g\in L^1(\mathbb{C}^2)$,
 $$
-(f*g)(Q)=\int_{\mathbb{C}^2}f(Q-Q_1)g(Q_1)\,dQ_1.
+(f*g)(Q)=\int_{\mathbb{C}^2}f(Q-Q')g(Q')\,dQ'.
 $$
 
 **Theorem (Young and the group algebra).** Convolution is commutative and associative, and
@@ -105,7 +105,7 @@ $$
 \widehat{f*g}=\widehat f\,\widehat g.
 $$
 
-*Proof.* The inequalities are Young's inequality for $\mathbb{R}^4$; the product formula is Fubini's theorem and the character property $\chi_\zeta(Q-Q_1)=\chi_\zeta(Q)\chi_\zeta(-Q_1)$.
+*Proof.* The inequalities are Young's inequality for $\mathbb{R}^4$; the product formula is Fubini's theorem and the character property $\chi_\zeta(Q-Q')=\chi_\zeta(Q)\chi_\zeta(-Q')$.
 
 **Theorem (approximate identities).** Let $\digamma_{\mathrm{map}}\in L^1$ with $\int\digamma_{\mathrm{map}}=1$ and set $\digamma_{\mathrm{map},\epsilon}(Q)=\epsilon^{-4}\digamma_{\mathrm{map}}(Q/\epsilon)$. Then for $f\in L^p$, $1\le p<\infty$,
 $$
@@ -138,7 +138,7 @@ $$
 
 **Theorem (the holomorphic reading on $\mathbb{C}^2$).** Let $f\in L^2(\mathbb{C}^2)$ be supported in the ball $\lVert Q\rVert\le R$. Then the **holomorphic Fourier transform**
 $$
-\mathcal{F}f(\zeta)=\int_{\mathbb{C}^2}f(Q)\,e^{-2\pi i\,Q\cdot\zeta}\,dQ,\qquad Q\cdot\zeta=Q_{\blacktriangle}\zeta_{\blacktriangle}+Q_{\blacktriangledown}\zeta_{\blacktriangledown},
+\mathcal{F}f(\zeta)=\int_{\mathbb{C}^2}f(Q)\,e^{-2\pi i\,Q\cdot\zeta}\,dQ,\qquad Q\cdot\zeta=Q_1\zeta_1+Q_2\zeta_2,
 $$
 is an entire function of $\zeta\in\mathbb{C}^2$ of exponential type $R$:
 $$
@@ -175,7 +175,7 @@ and, equivalently, $f$ is recovered from $Rf$ by differentiating $Rf$ three time
 
 *Proof.* The Fourier inversion formula in polar coordinates $\zeta=\lambda\omega$ gives the first display, with $d\zeta=\lvert\lambda\rvert^{3}d\lambda\,d\omega$; the Fourier slice theorem replaces $\widehat f(\lambda\omega)$ by the one-dimensional transform of $Rf$, and the differentiation in $t$ produces the factor $\lambda^3$.
 
-**Remark (the complex lines).** The Radon transform of $\mathbb{C}^2$ has a second version: integration over the **complex lines**. An affine complex line is $\{Q_0+\lambda Q_1:\lambda\in\mathbb{C}\}$ for $Q_0,Q_1\in\mathbb{C}^2$ with $Q_1\neq0$, and the space of such lines is $\mathbb{CP}^2$ minus the point $[0:0:1]$, a complex surface: the line is $\alpha Q_{\blacktriangle}+\beta Q_{\blacktriangledown}=\gamma$ with $(\alpha,\beta)\neq(0,0)$, and the triple $[\alpha:\beta:\gamma]$ is its class. **The complex-line transform is the analytical counterpart of the real hyperplane transform**, and its inversion uses a Cauchy–Fantappiè kernel rather than a power of the Laplacian; it is the transform behind the Bochner–Martinelli formula of *The $\bar\partial$-Problem and the Bochner–Martinelli Integral on $\mathbb{C}^2$*.
+**Remark (the complex lines).** The Radon transform of $\mathbb{C}^2$ has a second version: integration over the **complex lines**. An affine complex line is $\{Q_0+\lambda Q':\lambda\in\mathbb{C}\}$ for $Q_0,Q'\in\mathbb{C}^2$ with $Q'\neq0$, and the space of such lines is $\mathbb{CP}^2$ minus the point $[0:0:1]$, a complex surface: the line is $\alpha Q_1+\beta Q_2=\gamma$ with $(\alpha,\beta)\neq(0,0)$, and the triple $[\alpha:\beta:\gamma]$ is its class. **The complex-line transform is the analytical counterpart of the real hyperplane transform**, and its inversion uses a Cauchy–Fantappiè kernel rather than a power of the Laplacian; it is the transform behind the Bochner–Martinelli formula of *The $\bar\partial$-Problem and the Bochner–Martinelli Integral on $\mathbb{C}^2$*.
 
 ## Spherical Harmonics
 
@@ -216,15 +216,15 @@ $$
 
 **Definition.** The **Laplacian** on $\mathbb{C}^2$ is
 $$
-\Delta=\frac{\partial^2}{\partial q_{\blacktriangle}^2}+\frac{\partial^2}{\partial q'{}^2_{\blacktriangle}}+\frac{\partial^2}{\partial q_{\blacktriangledown}^2}+\frac{\partial^2}{\partial q'{}^2_{\blacktriangledown}}
-=4\left(\frac{\partial^2}{\partial Q_{\blacktriangle}\partial\overline{Q}_{\blacktriangle}}+\frac{\partial^2}{\partial Q_{\blacktriangledown}\partial\overline{Q}_{\blacktriangledown}}\right).
+\Delta=\frac{\partial^2}{\partial q_1^2}+\frac{\partial^2}{\partial q'{}^2_1}+\frac{\partial^2}{\partial q_2^2}+\frac{\partial^2}{\partial q'{}^2_2}
+=4\left(\frac{\partial^2}{\partial Q_1\partial\overline{Q}_1}+\frac{\partial^2}{\partial Q_2\partial\overline{Q}_2}\right).
 $$
 
 **Proposition (the Fourier multiplier).** For a Schwartz function $f$,
 $$
 \widehat{\Delta f}(\zeta)=-4\pi^2\lVert\zeta\rVert^2\widehat f(\zeta),
 $$
-where $\lVert\zeta\rVert^2=\lvert\zeta_{\blacktriangle}\rvert^2+\lvert\zeta_{\blacktriangledown}\rvert^2$. Hence $\Delta$ is self-adjoint on $L^2$ and its spectrum is $(-\infty,0]$.
+where $\lVert\zeta\rVert^2=\lvert\zeta_1\rvert^2+\lvert\zeta_2\rvert^2$. Hence $\Delta$ is self-adjoint on $L^2$ and its spectrum is $(-\infty,0]$.
 
 *Proof.* The Fourier transform of a real second derivative is $(2\pi i)^2$ times the square of the frequency; summing over the four real coordinates gives the display. The symbol is real and nonpositive, so the operator is self-adjoint with the stated spectrum.
 
@@ -248,7 +248,7 @@ and $u$ is $C^\infty$; harmonic functions are real analytic.
 
 *Proof.* The mean value property is the Euclidean one in four dimensions; the regularity follows from the representation $u=u*\digamma_{\mathrm{map},\epsilon}$ with a radial approximate identity, or from the fundamental solution.
 
-**Remark (harmonic against pluriharmonic).** Every pluriharmonic function is harmonic, because $\Delta=4(\partial^2/\partial Q_{\blacktriangle}\partial\overline{Q}_{\blacktriangle}+\partial^2/\partial Q_{\blacktriangledown}\partial\overline{Q}_{\blacktriangledown})$ is the trace of the Hermitian matrix of the mixed derivatives; **the converse fails**, and $\lvert Q_{\blacktriangle}\rvert^2-\lvert Q_{\blacktriangledown}\rvert^2$ is harmonic but not pluriharmonic. The two notions are the real and the complex readings of the same operator: harmonic functions are the solutions of $\Delta u=0$, and pluriharmonic functions are the real parts of holomorphic functions. The distinction is developed in *Analysis on $\mathbb{C}^2$*.
+**Remark (harmonic against pluriharmonic).** Every pluriharmonic function is harmonic, because $\Delta=4(\partial^2/\partial Q_1\partial\overline{Q}_1+\partial^2/\partial Q_2\partial\overline{Q}_2)$ is the trace of the Hermitian matrix of the mixed derivatives; **the converse fails**, and $\lvert Q_1\rvert^2-\lvert Q_2\rvert^2$ is harmonic but not pluriharmonic. The two notions are the real and the complex readings of the same operator: harmonic functions are the solutions of $\Delta u=0$, and pluriharmonic functions are the real parts of holomorphic functions. The distinction is developed in *Analysis on $\mathbb{C}^2$*.
 
 **Remark (the Kähler Laplacian).** The Laplacian is the Laplacian associated with the **flat Kähler metric** of $\mathbb{C}^2$: the Kähler form is closed and parallel, and $\Delta$ is $4\partial\bar\partial$ acting on functions. **The harmonic analysis of $\mathbb{C}^2$ is therefore the spectral analysis of the flat Kähler Laplacian**, and the spherical harmonics of $S^3$ are its eigenfunctions on the sphere, with the eigenvalues $-k(k+2)$ of the Laplace–Beltrami operator.
 
@@ -262,7 +262,7 @@ The Radon transform integrates over the affine hyperplanes of $\mathbb{R}^4$; th
 
 | Symbol | Meaning |
 |---|---|
-| $Q=(Q_{\blacktriangle},Q_{\blacktriangledown})$, $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$ | the complex and real coordinates of $\mathbb{C}^2\cong\mathbb{R}^4$ |
+| $Q=(Q_1,Q_2)$, $Q_1=q_1+iq'_1$ | the complex and real coordinates of $\mathbb{C}^2\cong\mathbb{R}^4$ |
 | $\chi_\zeta(Q)=e^{2\pi i\operatorname{Re}\langle Q,\zeta\rangle}$ | the unitary character of frequency $\zeta$ |
 | $\widehat f(\zeta)$ | the Fourier transform on the group |
 | $\mathcal{F}f(\zeta)$ | the holomorphic Fourier transform, with the bilinear pairing |
@@ -275,7 +275,7 @@ The Radon transform integrates over the affine hyperplanes of $\mathbb{R}^4$; th
 
 ## Further Reading
 
-- [Duo-Complex Numbers](duo-complex-numbers.html), for the space, the realification and the Hermitian form.
+- [The Complex Two-Dimensional Space](the-complex-two-dimensional-space.html), for the space, the realification and the Hermitian form.
 - [The Realification of $\mathbb{C}^2$](the-realification-of-c2.html), for the identification with $\mathbb{R}^4$ and the complex structure $J$.
 - [The Topology of $\mathbb{C}^2$](the-topology-of-c2.html), for the group structure and the sphere $S^3$.
 - [The Unit Sphere and the Hopf Fibration](the-unit-sphere-and-the-hopf-fibration.html), for the Hopf fibration and the action of $S^1$ on $S^3$.

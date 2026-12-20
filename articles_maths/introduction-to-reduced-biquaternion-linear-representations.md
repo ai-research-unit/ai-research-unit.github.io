@@ -2,7 +2,7 @@
 
 ## Introduction
 
-An **element representation** writes the reduced biquaternion $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ as an object of another kind — a quadruple of real numbers, a pair of complex numbers, a pair of idempotent coordinates, a $2\times2$ matrix, a pair of polar data. This article names the representations of the block and fixes the two structural facts that make the block short. The first is that the algebra is **commutative**, **associative** and **unital**, so its multiplication is the general plain product. The second is that it is **semisimple** and a direct product of two copies of $\mathbb{C}$, so **every representation is a direct sum of copies of the two one-dimensional characters** and no irreducible representation has dimension greater than one. That is the exact opposite of the biquaternion case, where the algebra is simple and carries a single irreducible representation, of complex dimension two.
+An **element representation** writes the reduced biquaternion $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ as an object of another kind — a quadruple of real numbers, a pair of complex numbers, a pair of idempotent coordinates, a $2\times2$ matrix, a pair of polar data. This article names the representations of the block and fixes the two structural facts that make the block short. The first is that the algebra is **commutative**, **associative** and **unital**, so its multiplication is the general plain product. The second is that it is **semisimple** and a direct product of two copies of $\mathbb{C}$, so **every representation is a direct sum of copies of the two one-dimensional characters** and no irreducible representation has dimension greater than one. That is the exact opposite of the biquaternion case, where the algebra is simple and carries a single irreducible representation, of complex dimension two.
 
 ## Representations and Modules
 
@@ -85,7 +85,7 @@ each character with multiplicity one.
 | representation | the element read as | article |
 |---|---|---|
 | idempotent coordinates | the pair $(Q_{+},Q_{-})$ of complex numbers, $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ | *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions* |
-| four-vector | the real quadruple $(q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown})$ and the complex pair $(Q_{\blacktriangle},Q_{\blacktriangledown})$ | *The Four-Vector Element Representation of the Reduced Biquaternions* |
+| four-vector | the real quadruple $(q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}})$ and the complex pair $(Q_{\mathrm{sc}},Q_{\mathrm{vect}})$ | *The Four-Vector Element Representation of the Reduced Biquaternions* |
 | matrix | the $2\times2$ matrix of $L_{\breve Q}$, complex or real | *Introduction to the $2\times2$ Matrix Element Representation of Reduced Biquaternions* |
 | other algebraic | the Clifford and quotient presentations, the block array | *Reduced Biquaternion Other Algebraic Element Representations* |
 | polar | the two polar complex forms of $Q_{+}$ and of $Q_{-}$ | *Modulus–Unit Polar Decomposition of Reduced Biquaternions* |

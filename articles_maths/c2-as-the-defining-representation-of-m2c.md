@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article treats $\mathbb C^{2}$ as the defining representation of the matrix algebra $\mathsf M_{2}(\mathbb C)$: the carrier, its standard basis, the action $A\cdot Q=AQ$, the irreducibility, the commutant, and the comparison with the matrix algebra of the duo-complex numbers. The space is *The Complex Two-Dimensional Space*; the endomorphisms are *The Endomorphisms of $\mathbb{C}^{2}$*; the algebra is treated in *The Matrix Algebra $\mathsf{M}_{2}(\mathbb{C})$*. The general theory is *Representations of Algebras* and *The Defining Representation*.
+This article treats $\mathbb C^{2}$ as the defining representation of the matrix algebra $\mathsf M_{2}(\mathbb C)$: the carrier, its standard basis, the action $A\cdot Q=AQ$, the irreducibility, the commutant, and the comparison with the endomorphism algebra $\mathsf M_{2}(\mathbb C)$. The space is *The Complex Two-Dimensional Space*; the endomorphisms are *The Endomorphisms of $\mathbb{C}^{2}$*; the algebra is treated in *The Matrix Algebra $\mathsf{M}_{2}(\mathbb{C})$*. The general theory is *Representations of Algebras* and *The Defining Representation*.
 
 **The algebra $\mathsf M_{2}(\mathbb C)$ acts on $\mathbb C^{2}$ by matrix multiplication; the defining representation is irreducible over $\mathbb C$, and its commutant is the scalars $\mathbb C I_{2}$.**
 

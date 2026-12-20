@@ -10,11 +10,11 @@ The Euclidean topology of the reduced biquaternion algebra is the topology of th
 
 **Theorem (the isometry).** The map
 $$
-\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}\mapsto(q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown})
+\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}\mapsto(q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}})
 $$
 is an isometry of $\mathbb{B}_{\mathrm{red}}$ with the norm $\lVert\cdot\rVert$ onto $\mathbb{R}^{4}$ with its standard Euclidean norm, and it is an isomorphism of real vector spaces.
 
-*Proof.* $\lVert \breve Q\rVert^{2}=q_{\blacktriangle}^{2}+{q'_{\blacktriangle}}^{2}+q_{\blacktriangledown}^{2}+{q'_{\blacktriangledown}}^{2}$ is the sum of the squares of the four coordinates, which is the square of the standard Euclidean norm of the quadruple; the map is a bijective real-linear map by *The Four-Vector Element Representation of the Reduced Biquaternions*, and it preserves the norm by the display.
+*Proof.* $\lVert \breve Q\rVert^{2}=q_{\mathrm{sc}}^{2}+{q'_{\mathrm{sc}}}^{2}+q_{\mathrm{vect}}^{2}+{q'_{\mathrm{vect}}}^{2}$ is the sum of the squares of the four coordinates, which is the square of the standard Euclidean norm of the quadruple; the map is a bijective real-linear map by *The Four-Vector Element Representation of the Reduced Biquaternions*, and it preserves the norm by the display.
 
 **Corollary (the geometry is the standard one).** Every topological property of the space is the corresponding property of $\mathbb{R}^{4}$: the space is complete, separable, locally compact, second-countable, finite-dimensional and non-compact, and its one-point compactification is $S^{4}$.
 
@@ -78,7 +78,7 @@ $$
 $$
 is open and dense, and it is a topological group: the multiplication and the inversion are continuous.
 
-*Proof.* The group of invertibles is the complement of the closed zero-divisor set, hence open, and the set has empty interior, hence the group of invertibles is dense, by *Topology in the Space of Reduced Biquaternions*. The multiplication is continuous as a product in a topological algebra, and the inversion is continuous because it is given by $\breve Q^{-1}=(Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown})/\langle \breve Q\rangle_{\mathrm{ts}}$ with $\langle \breve Q\rangle_{\mathrm{ts}}$ a continuous non-vanishing function, hence a continuous map.
+*Proof.* The group of invertibles is the complement of the closed zero-divisor set, hence open, and the set has empty interior, hence the group of invertibles is dense, by *Topology in the Space of Reduced Biquaternions*. The multiplication is continuous as a product in a topological algebra, and the inversion is continuous because it is given by $\breve Q^{-1}=(Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}})/\langle \breve Q\rangle_{\mathrm{ts}}$ with $\langle \breve Q\rangle_{\mathrm{ts}}$ a continuous non-vanishing function, hence a continuous map.
 
 **Theorem (the homeomorphism).** The group of invertibles is homeomorphic to
 $$
@@ -128,15 +128,15 @@ $$
 \mathcal Z=\{\langle \breve Q\rangle_{\mathrm{ts}}=0\}=\{Q_{+}=0\}\cup\{Q_{-}=0\}=P_-\cup P_+
 \;},
 $$
-where $P_-=\mathbb{C}\Pi_-$ is the plane $\{Q_{\blacktriangle}+Q_{\blacktriangledown}=0\}$ and $P_+=\mathbb{C}\Pi_+$ is the plane $\{Q_{\blacktriangle}-Q_{\blacktriangledown}=0\}$, each a copy of $\mathbb{C}$, meeting only at the origin.
+where $P_-=\mathbb{C}\Pi_-$ is the plane $\{Q_{\mathrm{sc}}+Q_{\mathrm{vect}}=0\}$ and $P_+=\mathbb{C}\Pi_+$ is the plane $\{Q_{\mathrm{sc}}-Q_{\mathrm{vect}}=0\}$, each a copy of $\mathbb{C}$, meeting only at the origin.
 
-*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}$ and a product of complex numbers vanishes exactly when one factor does; $\{Q_{+}=0\}$ is $\{Q_{\blacktriangle}=-Q_{\blacktriangledown}\}$, the set of $\breve Q=Q_{\blacktriangledown}(1-i\vec u_{\mathrm r})$ for $Q_{\blacktriangledown}\in\mathbb{C}$, a real two-dimensional subspace; similarly $\{Q_{-}=0\}=\{\breve Q=Q_{\blacktriangledown}(1+i\vec u_{\mathrm r})\}$; their intersection is $\{Q_{\blacktriangledown}(1-i\vec u_{\mathrm r})=Q_{\blacktriangledown}(1+i\vec u_{\mathrm r})\}$, which forces $Q_{\blacktriangledown}=0$.
+*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}$ and a product of complex numbers vanishes exactly when one factor does; $\{Q_{+}=0\}$ is $\{Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}\}$, the set of $\breve Q=Q_{\mathrm{vect}}(1-i\vec u_{\mathrm r})$ for $Q_{\mathrm{vect}}\in\mathbb{C}$, a real two-dimensional subspace; similarly $\{Q_{-}=0\}=\{\breve Q=Q_{\mathrm{vect}}(1+i\vec u_{\mathrm r})\}$; their intersection is $\{Q_{\mathrm{vect}}(1-i\vec u_{\mathrm r})=Q_{\mathrm{vect}}(1+i\vec u_{\mathrm r})\}$, which forces $Q_{\mathrm{vect}}=0$.
 
 **Theorem (the topological properties).** The set $\mathcal Z$ is closed, connected, path-connected, of empty interior and of Lebesgue measure zero; it is not compact; it is the boundary of the group of invertibles; and it is not a topological manifold at the origin, where it is a crossing of two planes.
 
 *Proof.* Closed as the vanishing set of the continuous functions $Q_{+},Q_{-}$; connected because the two planes meet at the origin, and path-connected because each point of one plane reaches the origin by a straight line; empty interior and measure zero because each plane is a proper subspace; not compact because a subspace through the origin of positive dimension is unbounded; the boundary because it is the complement and the closure of the group of invertibles, the group of invertibles being dense. At the origin a neighbourhood of $\mathcal Z$ is the union of two planes meeting at that single point, which is not locally Euclidean of a single dimension, so $\mathcal Z$ is not a manifold there.
 
-**Corollary (the difference from the companion).** In the biquaternion algebra the zero-divisor set is an irreducible cone of real dimension three; here it is the union of two planes of real dimension two, the factoring $\langle\cdot\rangle_{\mathrm{ts}}=(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})$ being the idempotent splitting read on the norm, as *The Group of Invertibles of the Algebra of the Reduced Biquaternions* records.
+**Corollary (the difference from the companion).** In the biquaternion algebra the zero-divisor set is an irreducible cone of real dimension three; here it is the union of two planes of real dimension two, the factoring $\langle\cdot\rangle_{\mathrm{ts}}=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$ being the idempotent splitting read on the norm, as *The Group of Invertibles of the Algebra of the Reduced Biquaternions* records.
 
 *Proof.* The complex-valued reduced norm of the reduced algebra factors and its zero set splits; the biquaternion reduced norm is an irreducible quadratic, whose zero set does not split, so its zero-divisor set is an irreducible cone.
 

@@ -4,7 +4,7 @@
 
 This article develops the integral theory of the reduced biquaternion algebra: the integral of an algebra-valued function on a domain, the integration by parts, the divergence theorem and Green's formulas, the fundamental solution of the reduced Cauchy–Riemann operator, the Cauchy integral formula and its consequences, and the residue theory. It follows *Reduced Biquaternion Regular Functions*, where the operator and its regular functions are studied. Because the algebra is **commutative**, no left-versus-right bookkeeping is needed and the vector identities take their ordinary form, against the two non-commutative members of the family. The treatment is purely mathematical.
 
-Throughout the element is $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ with $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$, $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$, the idempotent coordinates are $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$, and $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ with $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$. The squared Euclidean norm is $\langle \breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\blacktriangle}\rvert^{2}+\lvert Q_{\blacktriangledown}\rvert^{2}$, the algebra is identified with $\mathbb{R}^{4}$ by the coordinate isometry $(q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown})$, and the Lebesgue measure of that identification is written $\mathrm{d}\mu$. A reduced-analytic function is $f=G_{1}(Q_{+})\Pi_++G_{2}(Q_{-})\Pi_-$ with $G_{1},G_{2}$ holomorphic.
+Throughout the element is $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ with $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$, $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}$, the idempotent coordinates are $Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$, $Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$, and $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ with $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$. The squared Euclidean norm is $\langle \breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\mathrm{sc}}\rvert^{2}+\lvert Q_{\mathrm{vect}}\rvert^{2}$, the algebra is identified with $\mathbb{R}^{4}$ by the coordinate isometry $(q_{\mathrm{sc}},q'_{\mathrm{sc}},q_{\mathrm{vect}},q'_{\mathrm{vect}})$, and the Lebesgue measure of that identification is written $\mathrm{d}\mu$. A reduced-analytic function is $f=G_{1}(Q_{+})\Pi_++G_{2}(Q_{-})\Pi_-$ with $G_{1},G_{2}$ holomorphic.
 
 ## The Integral of a Reduced-Biquaternion-Valued Function
 
@@ -27,7 +27,7 @@ $$
 $$
 \int_{\Omega}\partial f/\partial x_\nu\,\mathrm{d}\mu=\int_{\partial\Omega}f\,n_{\nu}\,\mathrm{d}S ,
 $$
-the outward normal $n=(n_{q_{\blacktriangle}},n_{q'_{\blacktriangle}},n_{q_{\blacktriangledown}},n_{q'_{\blacktriangledown}})$ and $\mathrm{d}S$ the surface measure. Consequently, for $C^{1}$ functions $f,h$,
+the outward normal $n=(n_{q_{\mathrm{sc}}},n_{q'_{\mathrm{sc}}},n_{q_{\mathrm{vect}}},n_{q'_{\mathrm{vect}}})$ and $\mathrm{d}S$ the surface measure. Consequently, for $C^{1}$ functions $f,h$,
 $$
 \int_{\Omega}(\partial f/\partial x_\nu)\,h\,\mathrm{d}\mu=-\int_{\Omega}f\,(\partial h/\partial x_\nu)\,\mathrm{d}\mu+\int_{\partial\Omega}f\,h\,n_{\nu}\,\mathrm{d}S .
 $$
@@ -40,7 +40,7 @@ $$
 
 ## The Divergence Theorem
 
-**Definition.** For a $C^{1}$ field $f$ the **divergence** is $\operatorname{div}f=\partial/\partial q_{\blacktriangle}f_{q_{\blacktriangle}}+\partial/\partial q'_{\blacktriangle}f_{q'_{\blacktriangle}}+\partial/\partial q_{\blacktriangledown}f_{q_{\blacktriangledown}}+\partial/\partial q'_{\blacktriangledown}f_{q'_{\blacktriangledown}}$ when $f$ is resolved into its four coordinate components, and the **algebra-valued divergence** is
+**Definition.** For a $C^{1}$ field $f$ the **divergence** is $\operatorname{div}f=\partial/\partial q_{\mathrm{sc}}f_{q_{\mathrm{sc}}}+\partial/\partial q'_{\mathrm{sc}}f_{q'_{\mathrm{sc}}}+\partial/\partial q_{\mathrm{vect}}f_{q_{\mathrm{vect}}}+\partial/\partial q'_{\mathrm{vect}}f_{q'_{\mathrm{vect}}}$ when $f$ is resolved into its four coordinate components, and the **algebra-valued divergence** is
 $$
 \operatorname{Div}f=\sum_{\nu=1}^{4}\partial f/\partial x_\nu\,\otimes\,e_{\nu},
 $$

@@ -2,36 +2,36 @@
 
 ## Introduction
 
-The reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$ is commutative, associative and unital. It is four-dimensional over $\mathbb{R}$ and two-dimensional over $\mathbb{C}$, with real basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ and complex basis $1,\vec u_{\mathrm r}$; the multiplication is fixed by $i^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$. This article reads the **eigenvalue decomposition** of a reduced biquaternion $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ in the distinct case $Q_{\blacktriangledown}\neq0$: the writing
+The reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$ is commutative, associative and unital. It is four-dimensional over $\mathbb{R}$ and two-dimensional over $\mathbb{C}$, with real basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ and complex basis $1,\vec u_{\mathrm r}$; the multiplication is fixed by $i^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$. This article reads the **eigenvalue decomposition** of a reduced biquaternion $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ in the distinct case $Q_{\mathrm{vect}}\neq0$: the writing
 
 $$
 \breve Q=\lambda_+\Pi_++\lambda_-\Pi_-,
 \qquad
-\lambda_+=Q_+=Q_{\blacktriangle}+Q_{\blacktriangledown},
+\lambda_+=Q_+=Q_{\mathrm{sc}}+Q_{\mathrm{vect}},
 \quad
-\lambda_-=Q_-=Q_{\blacktriangle}-Q_{\blacktriangledown},
+\lambda_-=Q_-=Q_{\mathrm{sc}}-Q_{\mathrm{vect}},
 $$
 
 Here the coefficients $\lambda_+,\lambda_-$ are the eigenvalues and the idempotents $\Pi_\pm$ are the eigenprojections. The eigenvalues are therefore the idempotent coordinates, and their values are displayed with them throughout. The article is the four-dimensional commutative counterpart of *The Biquaternion Eigenvalue Decomposition* and the complex analogue of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*. The general definition and the existence and uniqueness theorems are those of *The Eigenvalue Decomposition of an Element*. The reduced biquaternion content is threefold: for a non-scalar element the eigenprojections are the standard idempotents $\Pi_\pm$; they are central and independent of the element; and the Peirce decomposition of *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions* relative to either of them is the decomposition of the whole algebra.
 
-**The results.** The spectrum of $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ is $\{Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown}\}$, and in the distinct case $Q_{\blacktriangledown}\neq0$ the two eigenprojections are the standard idempotents $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$. They are central and independent of $\breve Q$, the eigenvalue decomposition is the direct-product decomposition $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$ read on the element, and the Peirce decomposition relative to $\Pi_+$ has two vanishing off-diagonal corners. The polynomial calculus is the componentwise calculus on $\mathbb{C}\times\mathbb{C}$, and the group of invertibles is $\mathbb{C}^\times\times\mathbb{C}^\times$. The idempotents form a complex eigenbasis of the multiplication operator, with eigenvalues $\lambda_+$ and $\lambda_-$. The scalar regime has a repeated eigenvalue, the zero-divisor regime keeps a two-term decomposition with one zero eigenvalue, and there is no nilpotent regime. The two minimal ideals $S_\pm=\mathbb{C}\Pi_\pm$ are the spinor spaces: a spinor is a single complex coefficient on one of them.
+**The results.** The spectrum of $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ is $\{Q_{\mathrm{sc}}+Q_{\mathrm{vect}},Q_{\mathrm{sc}}-Q_{\mathrm{vect}}\}$, and in the distinct case $Q_{\mathrm{vect}}\neq0$ the two eigenprojections are the standard idempotents $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$. They are central and independent of $\breve Q$, the eigenvalue decomposition is the direct-product decomposition $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$ read on the element, and the Peirce decomposition relative to $\Pi_+$ has two vanishing off-diagonal corners. The polynomial calculus is the componentwise calculus on $\mathbb{C}\times\mathbb{C}$, and the group of invertibles is $\mathbb{C}^\times\times\mathbb{C}^\times$. The idempotents form a complex eigenbasis of the multiplication operator, with eigenvalues $\lambda_+$ and $\lambda_-$. The scalar regime has a repeated eigenvalue, the zero-divisor regime keeps a two-term decomposition with one zero eigenvalue, and there is no nilpotent regime. The two minimal ideals $S_\pm=\mathbb{C}\Pi_\pm$ are the spinor spaces: a spinor is a single complex coefficient on one of them.
 
 | Question | Answer |
 |---|---|
 | Algebra | $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$ |
-| Element | $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ |
-| Spectrum | $\sigma(\breve Q)=\{\lambda_+,\lambda_-\}=\{Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown}\}$ |
-| Distinctness | $\lambda_+\neq\lambda_-\iff Q_{\blacktriangledown}\neq0$ |
+| Element | $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ |
+| Spectrum | $\sigma(\breve Q)=\{\lambda_+,\lambda_-\}=\{Q_{\mathrm{sc}}+Q_{\mathrm{vect}},Q_{\mathrm{sc}}-Q_{\mathrm{vect}}\}$ |
+| Distinctness | $\lambda_+\neq\lambda_-\iff Q_{\mathrm{vect}}\neq0$ |
 | Eigenprojections | $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$, independent of $\breve Q$ |
 | Eigenprojections central? | yes |
 | Eigenvalue decomposition | $\breve Q=\lambda_+\Pi_++\lambda_-\Pi_-$ |
 | Peirce decomposition | $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$, with zero off-diagonal corners |
 | Eigenbasis | $(\Pi_+,\Pi_-)$, with eigenvalues $\lambda_+,\lambda_-$ |
-| Matrix model | $M(\breve Q_2)=\operatorname{diag}(A_1,A_2)$; the regular matrix is $\begin{pmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\Q_{\blacktriangledown}&Q_{\blacktriangle}\end{pmatrix}$ |
+| Matrix model | $M(\breve Q_2)=\operatorname{diag}(A_1,A_2)$; the regular matrix is $\begin{pmatrix}Q_{\mathrm{sc}}&Q_{\mathrm{vect}}\\Q_{\mathrm{vect}}&Q_{\mathrm{sc}}\end{pmatrix}$ |
 | Spinor spaces | $S_\pm=\mathbb{C}\Pi_\pm$, two complex lines; one complex spinor coordinate per Peirce copy |
 | Group of invertibles | ${\mathbb{B}_{\mathrm{red}}}^\times\cong\mathbb{C}^\times\times\mathbb{C}^\times$ |
 
-**Conventions.** The notation is fixed in *Algebra and Element Conventions*: the general element is $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$, with $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$ and $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$ complex; the idempotents are $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$; and the idempotent coordinates are $Q_+=Q_{\blacktriangle}+Q_{\blacktriangledown}$ and $Q_-=Q_{\blacktriangle}-Q_{\blacktriangledown}$, so that $\breve Q=Q_+\Pi_++Q_-\Pi_-$. The eigenvalues are $\lambda_+=Q_+$ and $\lambda_-=Q_-$, so that $\breve Q=\lambda_+\Pi_++\lambda_-\Pi_-$. The reduced norm is $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=\lambda_+\lambda_-$. The two spinor spaces are $S_\pm=\mathbb{C}\Pi_\pm$, with complex spinor coordinates $A_1,A_2$, the two diagonal entries of the matrix in the eigenbasis. The base field is $\mathbb{C}$.
+**Conventions.** The notation is fixed in *Algebra and Element Conventions*: the general element is $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$, with $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$ and $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}$ complex; the idempotents are $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$; and the idempotent coordinates are $Q_+=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$ and $Q_-=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$, so that $\breve Q=Q_+\Pi_++Q_-\Pi_-$. The eigenvalues are $\lambda_+=Q_+$ and $\lambda_-=Q_-$, so that $\breve Q=\lambda_+\Pi_++\lambda_-\Pi_-$. The reduced norm is $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=\lambda_+\lambda_-$. The two spinor spaces are $S_\pm=\mathbb{C}\Pi_\pm$, with complex spinor coordinates $A_1,A_2$, the two diagonal entries of the matrix in the eigenbasis. The base field is $\mathbb{C}$.
 
 **Boundaries.** The split-complex case is the subject of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*; the biquaternion case is *The Biquaternion Eigenvalue Decomposition*; the spectral theory is *Reduced Biquaternion Spectral Theory*; the Peirce and ideal theory is *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*; the exponential and the logarithm built on the decomposition are those of *Reduced Biquaternion Elementary Functions*; and the polar forms are those of *Modulus–Unit Polar Decomposition of Reduced Biquaternions* and *Polar Decomposition of Reduced Biquaternions*. The general definition, existence and uniqueness of the eigenvalue decomposition are those of *The Eigenvalue Decomposition of an Element* and are not restated.
 
@@ -41,18 +41,18 @@ Here the coefficients $\lambda_+,\lambda_-$ are the eigenvalues and the idempote
 
 **Notation.** The two eigenvalues are the idempotent coordinates, and their values are
 $$
-\lambda_+=Q_+=Q_{\blacktriangle}+Q_{\blacktriangledown}
-=(q_{\blacktriangle}+q_{\blacktriangledown})+i(q'_{\blacktriangle}+q'_{\blacktriangledown}),
+\lambda_+=Q_+=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}
+=(q_{\mathrm{sc}}+q_{\mathrm{vect}})+i(q'_{\mathrm{sc}}+q'_{\mathrm{vect}}),
 $$
 $$
-\lambda_-=Q_-=Q_{\blacktriangle}-Q_{\blacktriangledown}
-=(q_{\blacktriangle}-q_{\blacktriangledown})+i(q'_{\blacktriangle}-q'_{\blacktriangledown}).
+\lambda_-=Q_-=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}
+=(q_{\mathrm{sc}}-q_{\mathrm{vect}})+i(q'_{\mathrm{sc}}-q'_{\mathrm{vect}}).
 $$
-They are written $\lambda_\pm$ when their values are exhibited, and $Q_\pm$ when they are read as the idempotent coordinates. The test scalar of the definition is written $\mu$, so the letter $\lambda$ is reserved for the two eigenvalues, as in the conventions of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*, §*Introduction*. The pair is the analogue of $\lambda_\pm=Q_t\pm i\sqrt{Q_x^2+Q_y^2+Q_z^2}$ of *The Biquaternion Eigenvalue Decomposition*, with the scalar part $Q_t$ replaced by $Q_{\blacktriangle}$ and the vector-part radical $i\sqrt{Q_x^2+Q_y^2+Q_z^2}$ by $Q_{\blacktriangledown}$.
+They are written $\lambda_\pm$ when their values are exhibited, and $Q_\pm$ when they are read as the idempotent coordinates. The test scalar of the definition is written $\mu$, so the letter $\lambda$ is reserved for the two eigenvalues, as in the conventions of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*, §*Introduction*. The pair is the analogue of $\lambda_\pm=Q_t\pm i\sqrt{Q_x^2+Q_y^2+Q_z^2}$ of *The Biquaternion Eigenvalue Decomposition*, with the scalar part $Q_t$ replaced by $Q_{\mathrm{sc}}$ and the vector-part radical $i\sqrt{Q_x^2+Q_y^2+Q_z^2}$ by $Q_{\mathrm{vect}}$.
 
-**Theorem.** The spectrum of $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ is
+**Theorem.** The spectrum of $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ is
 $$
-\boxed{\; \sigma(\breve Q)=\{\lambda_+,\lambda_-\}=\{Q_+,Q_-\}=\{Q_{\blacktriangle}+Q_{\blacktriangledown},\,Q_{\blacktriangle}-Q_{\blacktriangledown}\} \;}.
+\boxed{\; \sigma(\breve Q)=\{\lambda_+,\lambda_-\}=\{Q_+,Q_-\}=\{Q_{\mathrm{sc}}+Q_{\mathrm{vect}},\,Q_{\mathrm{sc}}-Q_{\mathrm{vect}}\} \;}.
 $$
 
 **Proof.** In the idempotent coordinates,
@@ -69,28 +69,28 @@ p_{\breve Q}(X)=X^{2}-\operatorname{tr}L_{\breve Q}X+\det L_{\breve Q}=(X-\lambd
 $$
 with
 $$
-\operatorname{tr}L_{\breve Q}=\lambda_++\lambda_-=2Q_{\blacktriangle},\qquad
-\det L_{\breve Q}=\lambda_+\lambda_-=\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}.
+\operatorname{tr}L_{\breve Q}=\lambda_++\lambda_-=2Q_{\mathrm{sc}},\qquad
+\det L_{\breve Q}=\lambda_+\lambda_-=\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}.
 $$
 The discriminant is
 $$
-(\lambda_+-\lambda_-)^{2}=(2Q_{\blacktriangledown})^{2}=4Q_{\blacktriangledown}^{2},
+(\lambda_+-\lambda_-)^{2}=(2Q_{\mathrm{vect}})^{2}=4Q_{\mathrm{vect}}^{2},
 $$
-so the eigenvalues are distinct exactly when $Q_{\blacktriangledown}\neq0$, the analogue of $Q_x^2+Q_y^2+Q_z^2\neq0$ in the biquaternion case and of $q'\neq0$ for $Q=q+i\vec u_{\mathrm r}q'$ in the split-complex case.
+so the eigenvalues are distinct exactly when $Q_{\mathrm{vect}}\neq0$, the analogue of $Q_x^2+Q_y^2+Q_z^2\neq0$ in the biquaternion case and of $q'\neq0$ for $Q=q+i\vec u_{\mathrm r}q'$ in the split-complex case.
 
-**Minimal polynomial.** When $Q_{\blacktriangledown}\neq0$, the characteristic polynomial is squarefree and is the minimal polynomial. In the zero-divisor subcase $\lambda_+\lambda_-=0$ with $\breve Q\neq0$ one factor is $X$: the polynomial is $X(X-\lambda_+)$ when $\lambda_-=0$ and $X(X-\lambda_-)$ when $\lambda_+=0$. When $Q_{\blacktriangledown}=0$, the element is the complex scalar $Q_{\blacktriangle}$ and the minimal polynomial is $X-Q_{\blacktriangle}$. In every case the minimal polynomial is squarefree, so every element is semisimple.
+**Minimal polynomial.** When $Q_{\mathrm{vect}}\neq0$, the characteristic polynomial is squarefree and is the minimal polynomial. In the zero-divisor subcase $\lambda_+\lambda_-=0$ with $\breve Q\neq0$ one factor is $X$: the polynomial is $X(X-\lambda_+)$ when $\lambda_-=0$ and $X(X-\lambda_-)$ when $\lambda_+=0$. When $Q_{\mathrm{vect}}=0$, the element is the complex scalar $Q_{\mathrm{sc}}$ and the minimal polynomial is $X-Q_{\mathrm{sc}}$. In every case the minimal polynomial is squarefree, so every element is semisimple.
 
 The data of the spectrum are collected in the table.
 
 | Quantity | Value |
 |---|---|
 | Spectrum | $\sigma(\breve Q)=\{\lambda_+,\lambda_-\}$ |
-| Eigenvalues | $\lambda_+=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $\lambda_-=Q_{\blacktriangle}-Q_{\blacktriangledown}$ |
-| Sum | $\lambda_++\lambda_-=2Q_{\blacktriangle}$ |
-| Product | $\lambda_+\lambda_-=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=\langle\breve Q\rangle_{\mathrm{ts}}$ |
-| Discriminant | $(\lambda_+-\lambda_-)^{2}=4Q_{\blacktriangledown}^{2}$ |
-| Characteristic polynomial | $p_{\breve Q}(X)=X^{2}-2Q_{\blacktriangle}X+\langle\breve Q\rangle_{\mathrm{ts}}=(X-\lambda_+)(X-\lambda_-)$ |
-| Minimal polynomial | $(X-\lambda_+)(X-\lambda_-)$ if $Q_{\blacktriangledown}\neq0$; $X-Q_{\blacktriangle}$ if $Q_{\blacktriangledown}=0$ |
+| Eigenvalues | $\lambda_+=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$, $\lambda_-=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ |
+| Sum | $\lambda_++\lambda_-=2Q_{\mathrm{sc}}$ |
+| Product | $\lambda_+\lambda_-=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=\langle\breve Q\rangle_{\mathrm{ts}}$ |
+| Discriminant | $(\lambda_+-\lambda_-)^{2}=4Q_{\mathrm{vect}}^{2}$ |
+| Characteristic polynomial | $p_{\breve Q}(X)=X^{2}-2Q_{\mathrm{sc}}X+\langle\breve Q\rangle_{\mathrm{ts}}=(X-\lambda_+)(X-\lambda_-)$ |
+| Minimal polynomial | $(X-\lambda_+)(X-\lambda_-)$ if $Q_{\mathrm{vect}}\neq0$; $X-Q_{\mathrm{sc}}$ if $Q_{\mathrm{vect}}=0$ |
 
 ## The Eigenprojections
 
@@ -112,9 +112,9 @@ $$
 $$
 Indeed, since $i\vec u_{\mathrm r}\Pi_+=\Pi_+$ and $i\vec u_{\mathrm r}\Pi_-=-\Pi_-$,
 $$
-\breve Q\Pi_+=(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})\Pi_+=(Q_{\blacktriangle}+Q_{\blacktriangledown})\Pi_+=\lambda_+\Pi_+,
+\breve Q\Pi_+=(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})\Pi_+=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})\Pi_+=\lambda_+\Pi_+,
 $$
-and, with $Q_{\blacktriangle}-Q_{\blacktriangledown}$ in place of $Q_{\blacktriangle}+Q_{\blacktriangledown}$ and $\Pi_-$ in place of $\Pi_+$,
+and, with $Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ in place of $Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$ and $\Pi_-$ in place of $\Pi_+$,
 $$
 \breve Q\Pi_-=\lambda_-\Pi_-.
 $$
@@ -124,10 +124,10 @@ $$
 \boxed{\;
 \Pi_+=\frac{\breve Q-\lambda_-}{\lambda_+-\lambda_-},\qquad
 \Pi_-=\frac{\breve Q-\lambda_+}{\lambda_--\lambda_+},\qquad
-\lambda_+-\lambda_-=2Q_{\blacktriangledown}
+\lambda_+-\lambda_-=2Q_{\mathrm{vect}}
 \;}.
 $$
-The formula applies when $Q_{\blacktriangledown}\neq0$; it exhibits $\Pi_\pm$ as polynomials in $\breve Q$. When $Q_{\blacktriangledown}=0$ the denominator vanishes and the formula does not apply.
+The formula applies when $Q_{\mathrm{vect}}\neq0$; it exhibits $\Pi_\pm$ as polynomials in $\breve Q$. When $Q_{\mathrm{vect}}=0$ the denominator vanishes and the formula does not apply.
 
 **Independence of the element.** The formulae collapse to the fixed idempotents $\Pi_\pm$: the eigenprojections do not depend on $\breve Q$. This is the structural difference from the biquaternion case, where the eigenprojections are the idempotents built from the pure root $\vec{Ζ}=-i\vec Q/\sqrt{Q_x^2+Q_y^2+Q_z^2}$ of the vector part and therefore vary with $\tilde Q$ (*The Biquaternion Eigenvalue Decomposition*, §*The Eigenprojectors*). Here the pair $\Pi_+,\Pi_-$ is fixed for the whole algebra, and the dependence on the element lies in the eigenvalues alone.
 
@@ -135,8 +135,8 @@ The pair is collected in the table.
 
 | Idempotent | Definition | Eigenvalue | Properties |
 |---|---|---|---|
-| $\Pi_+$ | $\tfrac12(1+i\vec u_{\mathrm r})$ | $\lambda_+=Q_{\blacktriangle}+Q_{\blacktriangledown}$ | $\Pi_+^2=\Pi_+$, central, primitive |
-| $\Pi_-$ | $\tfrac12(1-i\vec u_{\mathrm r})$ | $\lambda_-=Q_{\blacktriangle}-Q_{\blacktriangledown}$ | $\Pi_-^2=\Pi_-$, central, primitive |
+| $\Pi_+$ | $\tfrac12(1+i\vec u_{\mathrm r})$ | $\lambda_+=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$ | $\Pi_+^2=\Pi_+$, central, primitive |
+| $\Pi_-$ | $\tfrac12(1-i\vec u_{\mathrm r})$ | $\lambda_-=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ | $\Pi_-^2=\Pi_-$, central, primitive |
 
 The two idempotents are complementary and orthogonal, $\Pi_++\Pi_-=1$ and $\Pi_+\Pi_-=0$.
 
@@ -148,7 +148,7 @@ Summing the two eigenvalue relations,
 
 $$
 \boxed{\ \breve Q=\lambda_+\Pi_++\lambda_-\Pi_-
-=(Q_{\blacktriangle}+Q_{\blacktriangledown})\Pi_++(Q_{\blacktriangle}-Q_{\blacktriangledown})\Pi_-\ }.
+=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})\Pi_++(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})\Pi_-\ }.
 $$
 
 Equivalently, exhibiting the values in the basis $1,\vec u_{\mathrm r}$,
@@ -160,19 +160,19 @@ $$
 +
 \frac{\lambda_+-\lambda_-}{2}i\vec u_{\mathrm r}
 =
-Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}.
+Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}.
 $$
 
 So the decomposition writes $\breve Q$ as a complex linear combination of the two primitive idempotents, with the eigenvalues as coefficients.
 
-This is an eigenvalue decomposition in the sense of *The Eigenvalue Decomposition of an Element*, §*The Eigenvalue Decomposition*: the coefficients $\lambda_+,\lambda_-$ are distinct when $Q_{\blacktriangledown}\neq0$, the idempotents $\Pi_\pm$ are nonzero, orthogonal and complete, and they are the eigenprojections.
+This is an eigenvalue decomposition in the sense of *The Eigenvalue Decomposition of an Element*, §*The Eigenvalue Decomposition*: the coefficients $\lambda_+,\lambda_-$ are distinct when $Q_{\mathrm{vect}}\neq0$, the idempotents $\Pi_\pm$ are nonzero, orthogonal and complete, and they are the eigenprojections.
 
-**Example.** For $\breve Q=2+3i+(1-i)i\vec u_{\mathrm r}$ the coordinates are $Q_{\blacktriangle}=2+3i$ and $Q_{\blacktriangledown}=1-i$, so the eigenvalues are
+**Example.** For $\breve Q=2+3i+(1-i)i\vec u_{\mathrm r}$ the coordinates are $Q_{\mathrm{sc}}=2+3i$ and $Q_{\mathrm{vect}}=1-i$, so the eigenvalues are
 $$
 \lambda_+=(2+3i)+(1-i)=3+2i,\qquad
 \lambda_-=(2+3i)-(1-i)=1+4i,
 $$
-with $\lambda_++\lambda_-=4+6i=2Q_{\blacktriangle}$ and $\lambda_+\lambda_-=-5+14i=\langle\breve Q\rangle_{\mathrm{ts}}$. The decomposition is
+with $\lambda_++\lambda_-=4+6i=2Q_{\mathrm{sc}}$ and $\lambda_+\lambda_-=-5+14i=\langle\breve Q\rangle_{\mathrm{ts}}$. The decomposition is
 $$
 \breve Q=(3+2i)\Pi_++(1+4i)\Pi_-.
 $$
@@ -181,16 +181,16 @@ The data of the decomposition are collected in the table.
 
 | Item | Value |
 |---|---|
-| Element | $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ |
-| Eigenvalues | $\lambda_+=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $\lambda_-=Q_{\blacktriangle}-Q_{\blacktriangledown}$ |
+| Element | $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ |
+| Eigenvalues | $\lambda_+=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$, $\lambda_-=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ |
 | Eigenprojections | $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$ |
 | Decomposition | $\breve Q=\lambda_+\Pi_++\lambda_-\Pi_-$ |
-| Distinctness | $\lambda_+\neq\lambda_-\iff Q_{\blacktriangledown}\neq0$ |
+| Distinctness | $\lambda_+\neq\lambda_-\iff Q_{\mathrm{vect}}\neq0$ |
 | Coordinates | $(\lambda_+,\lambda_-)$ in the basis $(\Pi_+,\Pi_-)$ |
 
 **Uniqueness.** By the uniqueness theorem of *The Eigenvalue Decomposition of an Element*, §*Uniqueness*, an element with distinct eigenvalues has a unique eigenprojection attached to each eigenvalue. Here the two eigenprojections are $\Pi_\pm$, and they are fixed for the whole algebra. The unordered pair $\{\lambda_+,\lambda_-\}$ is the spectrum and is determined by $\breve Q$; the ordered pair is determined once the labelling $\Pi_+,\Pi_-$ is fixed. The only ambiguity is the exchange of the two labels by the tessarine sign $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$, which sends $\Pi_+\leftrightarrow\Pi_-$ and $\lambda_+\leftrightarrow\lambda_-$. There is no continuous family of idempotents and no branch choice.
 
-**Semisimplicity.** Since $\lambda_+\neq\lambda_-$, the minimal polynomial is squarefree and $\breve Q$ is semisimple. The decomposition is the diagonalisation of $\breve Q$ with respect to the central idempotents $\Pi_\pm$. When $\lambda_+=\lambda_-=Q_{\blacktriangle}$, the element is scalar and the spectrum is a single value; the eigenvalue decomposition then has one term, as §*Degenerate Regimes* explains.
+**Semisimplicity.** Since $\lambda_+\neq\lambda_-$, the minimal polynomial is squarefree and $\breve Q$ is semisimple. The decomposition is the diagonalisation of $\breve Q$ with respect to the central idempotents $\Pi_\pm$. When $\lambda_+=\lambda_-=Q_{\mathrm{sc}}$, the element is scalar and the spectrum is a single value; the eigenvalue decomposition then has one term, as §*Degenerate Regimes* explains.
 
 ## The Peirce Decomposition Relative to the Eigenprojection
 
@@ -235,11 +235,11 @@ $$
 $$
 with zero mixed components. The eigenvalue decomposition is therefore the Peirce decomposition read on the element: the element lies in the diagonal part, and its two diagonal Peirce coordinates are its eigenvalues.
 
-For $Q_{\blacktriangledown}\neq0$, *The Centraliser and the Diagonal Peirce Part*, §*The theorem*, identifies the diagonal part with the centraliser of $\breve Q$. Here the diagonal part is the whole algebra, and the centraliser is the whole algebra as well:
+For $Q_{\mathrm{vect}}\neq0$, *The Centraliser and the Diagonal Peirce Part*, §*The theorem*, identifies the diagonal part with the centraliser of $\breve Q$. Here the diagonal part is the whole algebra, and the centraliser is the whole algebra as well:
 $$
 C(\breve Q)=\mathbb{B}_{\mathrm{red}}
 $$
-for every $\breve Q$, because the algebra is commutative. The subalgebra generated by $\breve Q$ is $\mathbb{C}[\breve Q]=\operatorname{span}_{\mathbb{C}}\{1,\breve Q\}$; it equals the whole algebra when $Q_{\blacktriangledown}\neq0$, and it is the scalar line $\mathbb{C}\cdot1$ when $Q_{\blacktriangledown}=0$. This is the commutative shadow of the biquaternion Peirce decomposition: there the idempotents are noncentral, the mixed corners are nonzero, and the diagonal part is only the centraliser $\mathbb{C}[\tilde Q]$ (*Peirce Decompositions of the Biquaternion Algebra*, §*The Peirce Decompositions*).
+for every $\breve Q$, because the algebra is commutative. The subalgebra generated by $\breve Q$ is $\mathbb{C}[\breve Q]=\operatorname{span}_{\mathbb{C}}\{1,\breve Q\}$; it equals the whole algebra when $Q_{\mathrm{vect}}\neq0$, and it is the scalar line $\mathbb{C}\cdot1$ when $Q_{\mathrm{vect}}=0$. This is the commutative shadow of the biquaternion Peirce decomposition: there the idempotents are noncentral, the mixed corners are nonzero, and the diagonal part is only the centraliser $\mathbb{C}[\tilde Q]$ (*Peirce Decompositions of the Biquaternion Algebra*, §*The Peirce Decompositions*).
 
 ## The Eigenbasis
 
@@ -261,15 +261,15 @@ $$
 $$
 is a $\mathbb{C}$-basis of $\mathbb{B}_{\mathrm{red}}$.
 
-**Coordinates.** Expanding a general element $\breve Q_2=Q_{2,\blacktriangle}+i\vec u_{\mathrm r}Q_{2,\blacktriangledown}$ gives
+**Coordinates.** Expanding a general element $\breve Q_2=Q_{2,\mathrm{sc}}+i\vec u_{\mathrm r}Q_{2,\mathrm{vect}}$ gives
 $$
-\breve Q_2=(Q_{2,\blacktriangle}+Q_{2,\blacktriangledown})\Pi_++(Q_{2,\blacktriangle}-Q_{2,\blacktriangledown})\Pi_-,
+\breve Q_2=(Q_{2,\mathrm{sc}}+Q_{2,\mathrm{vect}})\Pi_++(Q_{2,\mathrm{sc}}-Q_{2,\mathrm{vect}})\Pi_-,
 $$
-so the coordinates of $\breve Q_2$ in this basis are $(Q_{2,\blacktriangle}+Q_{2,\blacktriangledown},\,Q_{2,\blacktriangle}-Q_{2,\blacktriangledown})$. For $\breve Q$ itself,
+so the coordinates of $\breve Q_2$ in this basis are $(Q_{2,\mathrm{sc}}+Q_{2,\mathrm{vect}},\,Q_{2,\mathrm{sc}}-Q_{2,\mathrm{vect}})$. For $\breve Q$ itself,
 $$
-\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}
+\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}
 \quad\longleftrightarrow\quad
-(\lambda_+,\lambda_-)=(Q_{\blacktriangle}+Q_{\blacktriangledown},\,Q_{\blacktriangle}-Q_{\blacktriangledown}).
+(\lambda_+,\lambda_-)=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}},\,Q_{\mathrm{sc}}-Q_{\mathrm{vect}}).
 $$
 
 **The coordinates.** The coordinates of $\breve Q_2$ in the eigenbasis are its two idempotent coordinates $(A_1,A_2)$, and the decomposition is the identity $\breve Q_2=A_1\Pi_++A_2\Pi_-$. No further data are carried by the eigenbasis.
@@ -286,20 +286,20 @@ The basis vectors, their coordinates, and their eigenvalues are collected in the
 
 | Basis vector | Coordinates in $(1,\vec u_{\mathrm r})$ | Eigenvalue |
 |---|---|---|
-| $\Pi_+$ | $\tfrac12(1,1)$ | $\lambda_+=Q_{\blacktriangle}+Q_{\blacktriangledown}$ |
-| $\Pi_-$ | $\tfrac12(1,-1)$ | $\lambda_-=Q_{\blacktriangle}-Q_{\blacktriangledown}$ |
+| $\Pi_+$ | $\tfrac12(1,1)$ | $\lambda_+=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$ |
+| $\Pi_-$ | $\tfrac12(1,-1)$ | $\lambda_-=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ |
 
 So $(\Pi_+,\Pi_-)$ is an eigenbasis of $\breve Q$, with eigenvalues $\lambda_+$ and $\lambda_-$.
 
 ### Uniqueness of the Eigenbasis
 
-When $Q_{\blacktriangledown}\neq0$ the eigenvalues are distinct, so the eigenspaces are the two complex lines $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$. Every eigenbasis is then
+When $Q_{\mathrm{vect}}\neq0$ the eigenvalues are distinct, so the eigenspaces are the two complex lines $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$. Every eigenbasis is then
 $$
 (\alpha\Pi_+,\beta\Pi_-),\qquad \alpha,\beta\in\mathbb{C}^{\times},
 $$
 and no other eigenbasis exists. The pair $(\Pi_+,\Pi_-)$ is the normalised choice $\alpha=\beta=1$: the eigenbasis is unique up to the two independent complex scales. Over $\mathbb{R}$ the four vectors $\Pi_+,\Pi_-,i\Pi_+,i\Pi_-$ form a real basis; the complex eigenbasis packages them in pairs, which is the natural choice because the eigenvalues are complex.
 
-When $Q_{\blacktriangledown}=0$ the element is the complex scalar $Q_{\blacktriangle}$, the operator is $L_{\breve Q}=Q_{\blacktriangle}\,\mathrm{id}$, every nonzero vector is an eigenvector, and every complex basis is an eigenbasis. The idempotent basis is then a choice, not a consequence of $\breve Q$.
+When $Q_{\mathrm{vect}}=0$ the element is the complex scalar $Q_{\mathrm{sc}}$, the operator is $L_{\breve Q}=Q_{\mathrm{sc}}\,\mathrm{id}$, every nonzero vector is an eigenvector, and every complex basis is an eigenbasis. The idempotent basis is then a choice, not a consequence of $\breve Q$.
 
 ### The Properties in the Eigenbasis
 
@@ -307,12 +307,12 @@ The decomposition $\breve Q=\lambda_+\Pi_++\lambda_-\Pi_-$ gives every power, ev
 
 | Quantity | In the basis $(1,\vec u_{\mathrm r})$ | In the eigenbasis $(\Pi_+,\Pi_-)$ |
 |---|---|---|
-| Element $\breve Q$ | $Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | $(\lambda_+,\lambda_-)$ |
+| Element $\breve Q$ | $Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | $(\lambda_+,\lambda_-)$ |
 | Power $\breve Q^n$, $n\geq0$ | — | $(\lambda_+^n,\lambda_-^n)$ |
 | Polynomial $f(\breve Q)$ | — | $(f(\lambda_+),f(\lambda_-))$ |
-| Inverse $\breve Q^{-1}$, $Q_{\blacktriangledown}\neq0$ | $\dfrac{\breve Q_{\mathrm{ts}}}{\langle\breve Q\rangle_{\mathrm{ts}}}$ | $(\lambda_+^{-1},\lambda_-^{-1})$ |
-| Reduced norm $\langle\breve Q\rangle_{\mathrm{ts}}$ | $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2$ | $\lambda_+\lambda_-$ |
-| Trace | $2Q_{\blacktriangle}$ | $\lambda_++\lambda_-$ |
+| Inverse $\breve Q^{-1}$, $Q_{\mathrm{vect}}\neq0$ | $\dfrac{\breve Q_{\mathrm{ts}}}{\langle\breve Q\rangle_{\mathrm{ts}}}$ | $(\lambda_+^{-1},\lambda_-^{-1})$ |
+| Reduced norm $\langle\breve Q\rangle_{\mathrm{ts}}$ | $Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2$ | $\lambda_+\lambda_-$ |
+| Trace | $2Q_{\mathrm{sc}}$ | $\lambda_++\lambda_-$ |
 
 The eigenbasis is the basis in which the two Peirce coordinates of $\breve Q$ are the two eigenvalues.
 
@@ -397,7 +397,7 @@ A spinor of the first Peirce copy $A_1\Pi_+$ is the first column $(A_1,0)^{T}$; 
 
 In the basis $(1,\vec u_{\mathrm r})$ the regular representation is
 $$
-[L_{\breve Q}]_{(1,\vec u_{\mathrm r})}=\begin{pmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\Q_{\blacktriangledown}&Q_{\blacktriangle}\end{pmatrix},
+[L_{\breve Q}]_{(1,\vec u_{\mathrm r})}=\begin{pmatrix}Q_{\mathrm{sc}}&Q_{\mathrm{vect}}\\Q_{\mathrm{vect}}&Q_{\mathrm{sc}}\end{pmatrix},
 $$
 and the change of basis to the eigenbasis is
 $$
@@ -471,23 +471,23 @@ The ambiguity is exactly the exchange of the two labels.
 
 The coordinate change to the basis $1,\vec u_{\mathrm r}$ is
 $$
-\breve Q_2=\frac{\mu_++\mu_-}{2}+\frac{\mu_+-\mu_-}{2}i\vec u_{\mathrm r}=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown},
+\breve Q_2=\frac{\mu_++\mu_-}{2}+\frac{\mu_+-\mu_-}{2}i\vec u_{\mathrm r}=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}},
 \qquad
-Q_{\blacktriangle}=\frac{\mu_++\mu_-}{2},
+Q_{\mathrm{sc}}=\frac{\mu_++\mu_-}{2},
 \quad
-Q_{\blacktriangledown}=\frac{\mu_+-\mu_-}{2}.
+Q_{\mathrm{vect}}=\frac{\mu_+-\mu_-}{2}.
 $$
-The map $(\mu_+,\mu_-)\mapsto(Q_{\blacktriangle},Q_{\blacktriangledown})$ is a $\mathbb{C}$-linear isomorphism of $\mathbb{C}^{2}$; the two coordinate systems are the eigenvalue coordinates and the basis coordinates on the same algebra. They are compared in the table.
+The map $(\mu_+,\mu_-)\mapsto(Q_{\mathrm{sc}},Q_{\mathrm{vect}})$ is a $\mathbb{C}$-linear isomorphism of $\mathbb{C}^{2}$; the two coordinate systems are the eigenvalue coordinates and the basis coordinates on the same algebra. They are compared in the table.
 
 | Coordinate system | Coordinates | Element | Eigenvalues |
 |---|---|---|---|
 | Eigenvalue coordinates | $(\mu_+,\mu_-)$ | $\breve Q_2=\mu_+\Pi_++\mu_-\Pi_-$ | $\mu_+,\mu_-$ |
-| Basis coordinates | $(Q_{\blacktriangle},Q_{\blacktriangledown})$ | $\breve Q_2=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | $\lambda_\pm=Q_{\blacktriangle}\pm Q_{\blacktriangledown}$ |
-| Change | $\mu_\pm=Q_{\blacktriangle}\pm Q_{\blacktriangledown}$; $Q_{\blacktriangle}=(\mu_++\mu_-)/2$, $Q_{\blacktriangledown}=(\mu_+-\mu_-)/2$ | — | — |
+| Basis coordinates | $(Q_{\mathrm{sc}},Q_{\mathrm{vect}})$ | $\breve Q_2=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | $\lambda_\pm=Q_{\mathrm{sc}}\pm Q_{\mathrm{vect}}$ |
+| Change | $\mu_\pm=Q_{\mathrm{sc}}\pm Q_{\mathrm{vect}}$; $Q_{\mathrm{sc}}=(\mu_++\mu_-)/2$, $Q_{\mathrm{vect}}=(\mu_+-\mu_-)/2$ | — | — |
 
 ### The Lattice of Eigenvalue Data
 
-If the eigenvalue coordinates are restricted to the Gaussian integers, $\mu_\pm\in\mathbb{Z}[i]$, the basis-coordinate pair $(Q_{\blacktriangle},Q_{\blacktriangledown})$ runs over the lattice
+If the eigenvalue coordinates are restricted to the Gaussian integers, $\mu_\pm\in\mathbb{Z}[i]$, the basis-coordinate pair $(Q_{\mathrm{sc}},Q_{\mathrm{vect}})$ runs over the lattice
 
 $$
 L=\left\{\left(\frac{m}{2},\frac{n}{2}\right):\ m,n\in\mathbb{Z}[i],\ m\equiv n\pmod2\right\},
@@ -496,12 +496,12 @@ $$
 where $m\equiv n\pmod2$ means that $m-n$ is divisible by $2$ in $\mathbb{Z}[i]$. Indeed, for $\mu_\pm\in\mathbb{Z}[i]$ one has
 
 $$
-Q_{\blacktriangle}=\frac{\mu_++\mu_-}{2}=\frac{m}{2},
+Q_{\mathrm{sc}}=\frac{\mu_++\mu_-}{2}=\frac{m}{2},
 \qquad
-Q_{\blacktriangledown}=\frac{\mu_+-\mu_-}{2}=\frac{n}{2},
+Q_{\mathrm{vect}}=\frac{\mu_+-\mu_-}{2}=\frac{n}{2},
 $$
 
-with $m=\mu_++\mu_-$ and $n=\mu_+-\mu_-$. Then $m-n=2\mu_-$, so $m\equiv n\pmod2$; conversely, every pair $(m,n)$ of the same parity comes from the Gaussian integers $\mu_\pm=(m\pm n)/2$. The parity condition reflects the fact that the idempotents mix the $1$ and $i\vec u_{\mathrm r}$ directions: the Gaussian-integral shifts in the eigenvalue coordinates do not map to the rectangular lattice $\mathbb{Z}[i]^2$ in the basis coordinates. For example, $\mu_+=\mu_-=1$ gives $(Q_{\blacktriangle},Q_{\blacktriangledown})=(1,0)$ and $\breve Q=1$, while $\mu_+=2$, $\mu_-=0$ gives $(Q_{\blacktriangle},Q_{\blacktriangledown})=(1,1)$ and $\breve Q=1+i\vec u_{\mathrm r}=2\Pi_+$, a zero divisor.
+with $m=\mu_++\mu_-$ and $n=\mu_+-\mu_-$. Then $m-n=2\mu_-$, so $m\equiv n\pmod2$; conversely, every pair $(m,n)$ of the same parity comes from the Gaussian integers $\mu_\pm=(m\pm n)/2$. The parity condition reflects the fact that the idempotents mix the $1$ and $i\vec u_{\mathrm r}$ directions: the Gaussian-integral shifts in the eigenvalue coordinates do not map to the rectangular lattice $\mathbb{Z}[i]^2$ in the basis coordinates. For example, $\mu_+=\mu_-=1$ gives $(Q_{\mathrm{sc}},Q_{\mathrm{vect}})=(1,0)$ and $\breve Q=1$, while $\mu_+=2$, $\mu_-=0$ gives $(Q_{\mathrm{sc}},Q_{\mathrm{vect}})=(1,1)$ and $\breve Q=1+i\vec u_{\mathrm r}=2\Pi_+$, a zero divisor.
 
 The lattice $L$ is a coordinate lattice, not an intrinsic invariant of $\breve Q$. The exponential kernel is the sublattice $2\pi i\mathbb{Z}^2$ of the eigenvalue coordinates; in the basis coordinates it is
 
@@ -515,7 +515,7 @@ the parity-matched lattice, the analogue of the biquaternion lattice of the same
 
 **On the real plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ the decomposition reduces to the split-complex decomposition.**
 
-Suppose $Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{R}$. Then $\lambda_+=Q_{\blacktriangle}+Q_{\blacktriangledown}$ and $\lambda_-=Q_{\blacktriangle}-Q_{\blacktriangledown}$ are real, and the decomposition is the split-complex decomposition of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number* read in the real plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$. With $q=Q_{\blacktriangle}$ and $q'=Q_{\blacktriangledown}$,
+Suppose $Q_{\mathrm{sc}},Q_{\mathrm{vect}}\in\mathbb{R}$. Then $\lambda_+=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$ and $\lambda_-=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ are real, and the decomposition is the split-complex decomposition of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number* read in the real plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$. With $q=Q_{\mathrm{sc}}$ and $q'=Q_{\mathrm{vect}}$,
 $$
 \lambda_+=q+q',\qquad \lambda_-=q-q',
 \qquad
@@ -525,13 +525,13 @@ The reduced norm is $\langle\breve Q\rangle_{\mathrm{ts}}=q^2-q'{}^2=\lambda_+\l
 
 ## Degenerate Regimes
 
-An eigenvalue decomposition with distinct eigenvalues requires $Q_{\blacktriangledown}\neq0$, equivalently $\lambda_+\neq\lambda_-$. The scalar and zero-divisor cases remain; the Jordan and nilpotent regimes of the biquaternion case are absent, because the algebra is reduced.
+An eigenvalue decomposition with distinct eigenvalues requires $Q_{\mathrm{vect}}\neq0$, equivalently $\lambda_+\neq\lambda_-$. The scalar and zero-divisor cases remain; the Jordan and nilpotent regimes of the biquaternion case are absent, because the algebra is reduced.
 
 | Regime | Condition | Spectrum | Eigenvalue decomposition |
 |---|---|---|---|
-| Distinct | $Q_{\blacktriangledown}\neq0$, $\lambda_+\lambda_-\neq0$ | $\{\lambda_+,\lambda_-\}$ | $\breve Q=\lambda_+\Pi_++\lambda_-\Pi_-$ |
-| Zero divisor | $Q_{\blacktriangledown}\neq0$, $\lambda_+\lambda_-=0$ | $\{2Q_{\blacktriangle},0\}$ | $\breve Q=2Q_{\blacktriangle}\Pi_\sigma$ |
-| Scalar | $Q_{\blacktriangledown}=0$ | $\{Q_{\blacktriangle}\}$ | $\breve Q=Q_{\blacktriangle}\cdot1$ |
+| Distinct | $Q_{\mathrm{vect}}\neq0$, $\lambda_+\lambda_-\neq0$ | $\{\lambda_+,\lambda_-\}$ | $\breve Q=\lambda_+\Pi_++\lambda_-\Pi_-$ |
+| Zero divisor | $Q_{\mathrm{vect}}\neq0$, $\lambda_+\lambda_-=0$ | $\{2Q_{\mathrm{sc}},0\}$ | $\breve Q=2Q_{\mathrm{sc}}\Pi_\sigma$ |
+| Scalar | $Q_{\mathrm{vect}}=0$ | $\{Q_{\mathrm{sc}}\}$ | $\breve Q=Q_{\mathrm{sc}}\cdot1$ |
 | Jordan | absent: the algebra is reduced | — | — |
 | Nilpotent | absent: only $\breve Q=0$ | — | — |
 
@@ -539,20 +539,20 @@ An eigenvalue decomposition with distinct eigenvalues requires $Q_{\blacktriangl
 
 **A scalar element has a repeated eigenvalue, the one-term eigenprojection $1$, and a unique two-term refinement.**
 
-Suppose $Q_{\blacktriangledown}=0$. Then
+Suppose $Q_{\mathrm{vect}}=0$. Then
 $$
-\lambda_+=\lambda_-=Q_+=Q_-=Q_{\blacktriangle},
+\lambda_+=\lambda_-=Q_+=Q_-=Q_{\mathrm{sc}},
 \qquad
-\breve Q=\lambda_+\cdot1=Q_{\blacktriangle}\cdot1,
+\breve Q=\lambda_+\cdot1=Q_{\mathrm{sc}}\cdot1,
 $$
-a complex scalar. The characteristic polynomial is $(X-\lambda_+)^{2}=(X-Q_{\blacktriangle})^{2}$ and the minimal polynomial is $X-\lambda_+=X-Q_{\blacktriangle}$; the element is central and semisimple, with the single eigenvalue $\lambda_+=Q_{\blacktriangle}$ and eigenprojection $1$. In the sense of the general definition the eigenvalue decomposition is the one-term writing
+a complex scalar. The characteristic polynomial is $(X-\lambda_+)^{2}=(X-Q_{\mathrm{sc}})^{2}$ and the minimal polynomial is $X-\lambda_+=X-Q_{\mathrm{sc}}$; the element is central and semisimple, with the single eigenvalue $\lambda_+=Q_{\mathrm{sc}}$ and eigenprojection $1$. In the sense of the general definition the eigenvalue decomposition is the one-term writing
 $$
-\breve Q=\lambda_+\cdot1=Q_{\blacktriangle}\cdot1.
+\breve Q=\lambda_+\cdot1=Q_{\mathrm{sc}}\cdot1.
 $$
 
 A two-term writing with the repeated coefficient is
 $$
-\breve Q=\lambda_+\Pi_++\lambda_-\Pi_-=Q_{\blacktriangle}\Pi_++Q_{\blacktriangle}\Pi_-.
+\breve Q=\lambda_+\Pi_++\lambda_-\Pi_-=Q_{\mathrm{sc}}\Pi_++Q_{\mathrm{sc}}\Pi_-.
 $$
 It is unique, because $\{\Pi_+,\Pi_-\}$ is the only nontrivial complementary pair of idempotents: the idempotents of the algebra are $0,1,\Pi_+,\Pi_-$. This is a difference from the biquaternion scalar regime, where every complete orthogonal pair gives a two-term writing and the pair is not determined by the element; it agrees with the split-complex scalar regime (*Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*, §*The Scalar Regime*).
 
@@ -578,7 +578,7 @@ In either case the eigenvalues are distinct, and the displayed writing is a genu
 
 **There are no nonzero nilpotent elements, so there is no Jordan-block regime.**
 
-The algebra is $\mathbb{C}\times\mathbb{C}$, a product of fields, hence **reduced** (no nonzero nilpotents). If $\breve Q^{2}=0$, then in the idempotent coordinates $\lambda_+^{2}=\lambda_-^{2}=0$, so $\lambda_+=\lambda_-=0$ and $\breve Q=0$. Therefore the nilpotent regime of the biquaternion case has no analogue. Every element is semisimple, and the only failure of distinct eigenvalues is the scalar case $Q_{\blacktriangledown}=0$.
+The algebra is $\mathbb{C}\times\mathbb{C}$, a product of fields, hence **reduced** (no nonzero nilpotents). If $\breve Q^{2}=0$, then in the idempotent coordinates $\lambda_+^{2}=\lambda_-^{2}=0$, so $\lambda_+=\lambda_-=0$ and $\breve Q=0$. Therefore the nilpotent regime of the biquaternion case has no analogue. Every element is semisimple, and the only failure of distinct eigenvalues is the scalar case $Q_{\mathrm{vect}}=0$.
 
 ## Remarks
 
@@ -586,19 +586,19 @@ The algebra is $\mathbb{C}\times\mathbb{C}$, a product of fields, hence **reduce
 
 2. **Centrality and the Peirce decomposition.** The idempotents $\Pi_\pm$ are central, so the Peirce decomposition is a direct sum of two-sided ideals and the off-diagonal components vanish. This is the commutative shadow of the biquaternion Peirce decomposition, and it is structurally identical to the split-complex case with $\mathbb{R}$ replaced by $\mathbb{C}$.
 
-3. **Uniqueness and labelling.** The pair $\{\Pi_+,\Pi_-\}$ is the unique nontrivial complementary pair of idempotents in the algebra. The labels are exchanged by the tessarine sign $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$, which sends $Q_{\blacktriangledown}$ to $-Q_{\blacktriangledown}$ and $\lambda_+\leftrightarrow\lambda_-$. There is no non-discrete family of eigenprojections and no branch ambiguity: the decomposition is a direct-product decomposition.
+3. **Uniqueness and labelling.** The pair $\{\Pi_+,\Pi_-\}$ is the unique nontrivial complementary pair of idempotents in the algebra. The labels are exchanged by the tessarine sign $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$, which sends $Q_{\mathrm{vect}}$ to $-Q_{\mathrm{vect}}$ and $\lambda_+\leftrightarrow\lambda_-$. There is no non-discrete family of eigenprojections and no branch ambiguity: the decomposition is a direct-product decomposition.
 
-4. **Degenerate regimes.** The eigenvalue decomposition with distinct eigenvalues requires $Q_{\blacktriangledown}\neq0$. The scalar regime has a repeated eigenvalue, the eigenprojection $1$, and a unique two-term refinement. The zero-divisor regime has one eigenvalue equal to $0$ and still admits an eigenvalue decomposition. There is no nilpotent regime, because the algebra is reduced.
+4. **Degenerate regimes.** The eigenvalue decomposition with distinct eigenvalues requires $Q_{\mathrm{vect}}\neq0$. The scalar regime has a repeated eigenvalue, the eigenprojection $1$, and a unique two-term refinement. The zero-divisor regime has one eigenvalue equal to $0$ and still admits an eigenvalue decomposition. There is no nilpotent regime, because the algebra is reduced.
 
 ## Summary
 
-For a reduced biquaternion with $Q_{\blacktriangledown}\neq0$, the eigenvalue decomposition is the writing
+For a reduced biquaternion with $Q_{\mathrm{vect}}\neq0$, the eigenvalue decomposition is the writing
 $$
 \breve Q=\lambda_+\Pi_++\lambda_-\Pi_-,
 \qquad
-\lambda_+=Q_+=Q_{\blacktriangle}+Q_{\blacktriangledown},
+\lambda_+=Q_+=Q_{\mathrm{sc}}+Q_{\mathrm{vect}},
 \quad
-\lambda_-=Q_-=Q_{\blacktriangle}-Q_{\blacktriangledown},
+\lambda_-=Q_-=Q_{\mathrm{sc}}-Q_{\mathrm{vect}},
 \qquad
 \Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r}).
 $$
@@ -609,13 +609,13 @@ The eigenvalues are distinct complex numbers, the idempotents are primitive, ort
 | Result | Expression |
 |---|---|
 | Spectrum | $\sigma(\breve Q)=\{\lambda_+,\lambda_-\}=\{Q_+,Q_-\}$ |
-| Characteristic polynomial | $p_{\breve Q}(X)=X^2-2Q_{\blacktriangle}X+\langle\breve Q\rangle_{\mathrm{ts}}=(X-\lambda_+)(X-\lambda_-)$ |
-| Distinctness | $\lambda_+\neq\lambda_-\iff Q_{\blacktriangledown}\neq0$ |
+| Characteristic polynomial | $p_{\breve Q}(X)=X^2-2Q_{\mathrm{sc}}X+\langle\breve Q\rangle_{\mathrm{ts}}=(X-\lambda_+)(X-\lambda_-)$ |
+| Distinctness | $\lambda_+\neq\lambda_-\iff Q_{\mathrm{vect}}\neq0$ |
 | Eigenprojections | $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$ |
-| Eigenvalue decomposition | $\breve Q=\lambda_+\Pi_++\lambda_-\Pi_-=(Q_{\blacktriangle}+Q_{\blacktriangledown})\Pi_++(Q_{\blacktriangle}-Q_{\blacktriangledown})\Pi_-$ |
+| Eigenvalue decomposition | $\breve Q=\lambda_+\Pi_++\lambda_-\Pi_-=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})\Pi_++(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})\Pi_-$ |
 | Peirce decomposition | $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$ |
 | Eigenbasis | $(\Pi_+,\Pi_-)$, with eigenvalues $\lambda_+,\lambda_-$ |
-| Matrix model | $M(\breve Q_2)=\operatorname{diag}(A_1,A_2)$; the regular matrix is $\begin{pmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\Q_{\blacktriangledown}&Q_{\blacktriangle}\end{pmatrix}$ |
+| Matrix model | $M(\breve Q_2)=\operatorname{diag}(A_1,A_2)$; the regular matrix is $\begin{pmatrix}Q_{\mathrm{sc}}&Q_{\mathrm{vect}}\\Q_{\mathrm{vect}}&Q_{\mathrm{sc}}\end{pmatrix}$ |
 | Nilpotents | none; the algebra is reduced, so $N^2=0$ implies $N=0$ |
 | Spinor spaces | $S_\pm=\mathbb{C}\Pi_\pm$, the two minimal ideals; spinors $A_1\Pi_+$ and $A_2\Pi_-$ |
 | Polynomial calculus | $f(\breve Q)=f(\lambda_+)\Pi_++f(\lambda_-)\Pi_-$ |
@@ -627,9 +627,9 @@ The zero-divisor row is a subcase of the distinct row, separated because one eig
 
 | Regime | Condition | Spectrum | Minimal polynomial | Eigenvalue decomposition |
 |---|---|---|---|---|
-| Distinct | $Q_{\blacktriangledown}\neq0$, $\lambda_+\lambda_-\neq0$ | $\{\lambda_+,\lambda_-\}$, distinct | $(X-\lambda_+)(X-\lambda_-)$ | $\breve Q=\lambda_+\Pi_+ + \lambda_-\Pi_-$ |
-| Zero divisor | $Q_{\blacktriangledown}\neq0$, $\lambda_+\lambda_-=0$ | $\{\lambda_\sigma,\lambda_{-\sigma}\}=\{2Q_{\blacktriangle},0\}$ | $X(X-2Q_{\blacktriangle})$ | $\breve Q=2Q_{\blacktriangle}\Pi_\sigma + 0\cdot\Pi_{-\sigma}$ |
-| Scalar | $Q_{\blacktriangledown}=0$ | $\{Q_{\blacktriangle}\}$ | $X-Q_{\blacktriangle}$ | $\breve Q=Q_{\blacktriangle}\cdot1$; refinement $Q_{\blacktriangle}\Pi_+ + Q_{\blacktriangle}\Pi_-$ |
+| Distinct | $Q_{\mathrm{vect}}\neq0$, $\lambda_+\lambda_-\neq0$ | $\{\lambda_+,\lambda_-\}$, distinct | $(X-\lambda_+)(X-\lambda_-)$ | $\breve Q=\lambda_+\Pi_+ + \lambda_-\Pi_-$ |
+| Zero divisor | $Q_{\mathrm{vect}}\neq0$, $\lambda_+\lambda_-=0$ | $\{\lambda_\sigma,\lambda_{-\sigma}\}=\{2Q_{\mathrm{sc}},0\}$ | $X(X-2Q_{\mathrm{sc}})$ | $\breve Q=2Q_{\mathrm{sc}}\Pi_\sigma + 0\cdot\Pi_{-\sigma}$ |
+| Scalar | $Q_{\mathrm{vect}}=0$ | $\{Q_{\mathrm{sc}}\}$ | $X-Q_{\mathrm{sc}}$ | $\breve Q=Q_{\mathrm{sc}}\cdot1$; refinement $Q_{\mathrm{sc}}\Pi_+ + Q_{\mathrm{sc}}\Pi_-$ |
 | Jordan | absent: the algebra is reduced | — | — | — |
 | Nilpotent | absent; only $\breve Q=0$ | — | — | — |
 
@@ -642,9 +642,9 @@ The table compares the decomposition across the three algebras; in the biquatern
 | Feature | Split-complex | Reduced biquaternion | Biquaternion |
 |---|---|---|---|
 | Algebra | $\mathbb{R}[x]/(x^2-1)\cong\mathbb{R}\times\mathbb{R}$ | $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$ | $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, simple |
-| Element | $Q=q+i\vec u_{\mathrm r}q'$ | $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | $\tilde Q=Q_te_t+\vec Q$ |
-| Eigenvalues | $\lambda_\pm=q\pm q'$ | $\lambda_\pm=Q_{\blacktriangle}\pm Q_{\blacktriangledown}$ | $\lambda_\pm=Q_t\pm i\sqrt{Q_x^2+Q_y^2+Q_z^2}$ |
-| Distinctness | $q'\neq0$ | $Q_{\blacktriangledown}\neq0$ | $Q_x^2+Q_y^2+Q_z^2\neq0$ |
+| Element | $Q=q+i\vec u_{\mathrm r}q'$ | $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | $\tilde Q=Q_te_t+\vec Q$ |
+| Eigenvalues | $\lambda_\pm=q\pm q'$ | $\lambda_\pm=Q_{\mathrm{sc}}\pm Q_{\mathrm{vect}}$ | $\lambda_\pm=Q_t\pm i\sqrt{Q_x^2+Q_y^2+Q_z^2}$ |
+| Distinctness | $q'\neq0$ | $Q_{\mathrm{vect}}\neq0$ | $Q_x^2+Q_y^2+Q_z^2\neq0$ |
 | Eigenprojections | $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$ | $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$ | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm\vec{Ζ})$ |
 | Eigenprojections depend on the element? | no | no | yes |
 | Eigenprojections central? | yes | yes | no |
@@ -664,18 +664,18 @@ Read down a column for one algebra and across a row for one concept. The rows do
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ | Reduced biquaternion algebra, dimension $4$ over $\mathbb{R}$, $2$ over $\mathbb{C}$ |
-| $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | General reduced biquaternion, $Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{C}$ |
-| $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$, $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$ | Complex basis coordinates |
-| $\breve Q_{\mathrm{ts}}=Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown}=Q_-\Pi_++Q_+\Pi_-$ | Tessarine conjugate |
-| $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=\lambda_+\lambda_-$ | Reduced norm and determinant |
-| $\operatorname{tr}L_{\breve Q}=2Q_{\blacktriangle}=\lambda_++\lambda_-$ | Reduced trace |
+| $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | General reduced biquaternion, $Q_{\mathrm{sc}},Q_{\mathrm{vect}}\in\mathbb{C}$ |
+| $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$, $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}$ | Complex basis coordinates |
+| $\breve Q_{\mathrm{ts}}=Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}}=Q_-\Pi_++Q_+\Pi_-$ | Tessarine conjugate |
+| $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=\lambda_+\lambda_-$ | Reduced norm and determinant |
+| $\operatorname{tr}L_{\breve Q}=2Q_{\mathrm{sc}}=\lambda_++\lambda_-$ | Reduced trace |
 | $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$ | The two nontrivial central idempotents, the eigenprojections |
-| $Q_\pm=Q_{\blacktriangle}\pm Q_{\blacktriangledown}$ | Idempotent coordinates; equal to $\lambda_\pm$ |
-| $\lambda_\pm=Q_\pm=Q_{\blacktriangle}\pm Q_{\blacktriangledown}$ | The values of the eigenvalues |
+| $Q_\pm=Q_{\mathrm{sc}}\pm Q_{\mathrm{vect}}$ | Idempotent coordinates; equal to $\lambda_\pm$ |
+| $\lambda_\pm=Q_\pm=Q_{\mathrm{sc}}\pm Q_{\mathrm{vect}}$ | The values of the eigenvalues |
 | $\sigma(\breve Q)=\{\lambda_+,\lambda_-\}=\{Q_+,Q_-\}$ | Spectrum |
-| $p_{\breve Q}(X)=X^{2}-2Q_{\blacktriangle}X+\langle \breve Q\rangle_{\mathrm{ts}}$ | Characteristic polynomial, $(X-\lambda_+)(X-\lambda_-)$ |
+| $p_{\breve Q}(X)=X^{2}-2Q_{\mathrm{sc}}X+\langle \breve Q\rangle_{\mathrm{ts}}$ | Characteristic polynomial, $(X-\lambda_+)(X-\lambda_-)$ |
 | $L_{\breve Q}=R_{\breve Q}$ | Multiplication operator $X\mapsto\breve QX$; eigenvalues $\lambda_+,\lambda_-$ in the eigenbasis |
-| $[L_{\breve Q}]_{(1,\vec u_{\mathrm r})}$ | Matrix of $L_{\breve Q}$ in the basis $(1,\vec u_{\mathrm r})$, $\begin{pmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\Q_{\blacktriangledown}&Q_{\blacktriangle}\end{pmatrix}$ |
+| $[L_{\breve Q}]_{(1,\vec u_{\mathrm r})}$ | Matrix of $L_{\breve Q}$ in the basis $(1,\vec u_{\mathrm r})$, $\begin{pmatrix}Q_{\mathrm{sc}}&Q_{\mathrm{vect}}\\Q_{\mathrm{vect}}&Q_{\mathrm{sc}}\end{pmatrix}$ |
 | $[L_{\breve Q}]_{(\Pi_+,\Pi_-)}$ | Diagonal matrix of $L_{\breve Q}$ in the eigenbasis, $\operatorname{diag}(\lambda_+,\lambda_-)$ |
 | $M(\breve Q_2)$ | Peirce matrix of a general element, $\operatorname{diag}(A_1,A_2)$ |
 | $E_{ij}$ | Matrix units of the $2\times2$ model |

@@ -18,12 +18,12 @@ and the comparison is summarised by three statements. **The subalgebras among th
 
 | space | defining equation | basis | real dim | $\mathbb{C}$-linear | norm $\langle\cdot\rangle$ |
 |---|---|---|---|---|---|
-| $\mathbb{C}$ | $\breve Q_{\mathrm{ts}}=\breve Q$ | $1,\ i$ | $2$ | yes | $Q_{\blacktriangle}^{2}$, complex |
-| $\mathbb{C}\vec u_{\mathrm r}$ | $\breve Q_{\mathrm{ts}}=-\breve Q$ | $i\vec u_{\mathrm r},\ -\vec u_{\mathrm r}$ | $2$ | yes | $-Q_{\blacktriangledown}^{2}$, complex |
-| $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ | $\bar{\breve Q}=\breve Q$ | $1,\ i\vec u_{\mathrm r}$ | $2$ | no | $Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$, split |
-| $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ | $\bar{\breve Q}=-\breve Q$ | $i,\ -\vec u_{\mathrm r}$ | $2$ | no | $-(Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2})$, split |
-| $\mathbb{R}\{1,-\vec u_{\mathrm r}\}$ | $\breve Q^{*}=\breve Q$ | $1,\ -\vec u_{\mathrm r}$ | $2$ | no | $Q_{\blacktriangle}^{2}+Q_{\blacktriangledown}^{2}$, positive definite |
-| $\mathbb{R}\{i,i\vec u_{\mathrm r}\}$ | $\breve Q^{*}=-\breve Q$ | $i,\ i\vec u_{\mathrm r}$ | $2$ | no | $-(Q_{\blacktriangle}^{2}+Q_{\blacktriangledown}^{2})$, negative definite |
+| $\mathbb{C}$ | $\breve Q_{\mathrm{ts}}=\breve Q$ | $1,\ i$ | $2$ | yes | $Q_{\mathrm{sc}}^{2}$, complex |
+| $\mathbb{C}\vec u_{\mathrm r}$ | $\breve Q_{\mathrm{ts}}=-\breve Q$ | $i\vec u_{\mathrm r},\ -\vec u_{\mathrm r}$ | $2$ | yes | $-Q_{\mathrm{vect}}^{2}$, complex |
+| $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ | $\bar{\breve Q}=\breve Q$ | $1,\ i\vec u_{\mathrm r}$ | $2$ | no | $Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$, split |
+| $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ | $\bar{\breve Q}=-\breve Q$ | $i,\ -\vec u_{\mathrm r}$ | $2$ | no | $-(Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2})$, split |
+| $\mathbb{R}\{1,-\vec u_{\mathrm r}\}$ | $\breve Q^{*}=\breve Q$ | $1,\ -\vec u_{\mathrm r}$ | $2$ | no | $Q_{\mathrm{sc}}^{2}+Q_{\mathrm{vect}}^{2}$, positive definite |
+| $\mathbb{R}\{i,i\vec u_{\mathrm r}\}$ | $\breve Q^{*}=-\breve Q$ | $i,\ i\vec u_{\mathrm r}$ | $2$ | no | $-(Q_{\mathrm{sc}}^{2}+Q_{\mathrm{vect}}^{2})$, negative definite |
 | $\mathbb{C}\Pi_+$ | $i\vec u_{\mathrm r}\breve Q=\breve Q$ | $\Pi_+,\ i\Pi_+$ | $2$ | yes | $0$ |
 | $\mathbb{C}\Pi_-$ | $i\vec u_{\mathrm r}\breve Q=-\breve Q$ | $\Pi_-,\ i\Pi_-$ | $2$ | yes | $0$ |
 

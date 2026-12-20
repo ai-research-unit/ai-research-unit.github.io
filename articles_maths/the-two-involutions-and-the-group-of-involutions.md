@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The reduced biquaternion algebra carries **two** involutions of the coefficient sector and a group of four maps they generate. The **bar** conjugates the two complex coordinates, $\overline{Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}}=\bar Q_{\blacktriangle}+i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$; the **tessarine sign** negates the second slot, $(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})_{\mathrm{ts}}=Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown}$. Their composite is the **star**, ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$, $(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})^{*}=\bar Q_{\blacktriangle}-i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$; and the negative of the star is the **flat**, ${}^{\flat}=-{}^{*}$. The star and the bar and the tessarine sign generate the **Klein four-group** $\{\mathrm{id},\bar{\cdot},{}_{\mathrm{ts}},{}^{*}\}$, and the flat stands outside it as the reversal of the star.
+The reduced biquaternion algebra carries **two** involutions of the coefficient sector and a group of four maps they generate. The **bar** conjugates the two complex coordinates, $\overline{Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}}=\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$; the **tessarine sign** negates the second slot, $(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})_{\mathrm{ts}}=Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}}$. Their composite is the **star**, ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$, $(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})^{*}=\bar Q_{\mathrm{sc}}-i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$; and the negative of the star is the **flat**, ${}^{\flat}=-{}^{*}$. The star and the bar and the tessarine sign generate the **Klein four-group** $\{\mathrm{id},\bar{\cdot},{}_{\mathrm{ts}},{}^{*}\}$, and the flat stands outside it as the reversal of the star.
 
 The two involutions are what make this layer richer than a single-conjugation algebra. The **tessarine sign** is the **intrinsic conjugate** of the space: it fixes the scalar line $\mathbb{C}$ and negates the axis line $\mathbb{C}\vec u_{\mathrm r}$ (*Algebra and Element Conventions*, §*The Conjugations*). The **bar** is the coefficient conjugation, and it exists because the coefficients are complex; the split-complex numbers $\mathbb{C}_{\mathrm{spl}}$ have no coefficient conjugation, their coefficients being real, and the complex numbers $\mathbb{C}$ have no tessarine sign, so the reduced biquaternions are the first layer carrying the two maps independently. The two are independent, they commute, and their composite is a third involution, the star, which is the one the two sesquilinear products use.
 
@@ -18,7 +18,7 @@ This article fixes the four maps, their fixed and anti-fixed spaces and the grou
 
 **Definition.** The **bar** is the map
 $$
-\overline{Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}}=\bar Q_{\blacktriangle}+i\vec u_{\mathrm r}\bar Q_{\blacktriangledown},\qquad \bar Q_{\blacktriangle}=q_{\blacktriangle}-iq'_{\blacktriangle},\quad \bar Q_{\blacktriangledown}=q_{\blacktriangledown}-iq'_{\blacktriangledown}.
+\overline{Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}}=\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}},\qquad \bar Q_{\mathrm{sc}}=q_{\mathrm{sc}}-iq'_{\mathrm{sc}},\quad \bar Q_{\mathrm{vect}}=q_{\mathrm{vect}}-iq'_{\mathrm{vect}}.
 $$
 
 **Proposition.** The bar is an involution, it is $\mathbb{R}$-linear and $\mathbb{C}$-antilinear, it fixes $1$ and $i\vec u_{\mathrm r}$ and negates $i$ and $-\vec u_{\mathrm r}$:
@@ -26,7 +26,7 @@ $$
 \bar1=1,\qquad \bar i=-i,\qquad \overline{i\vec u_{\mathrm r}}=i\vec u_{\mathrm r},\qquad -\overline{\vec u_{\mathrm r}}=+\vec u_{\mathrm r},\qquad \overline{\bar{\breve Q}}=\breve Q,\qquad \overline{\breve Q_{1}\breve Q_{2}}=\overline{\breve Q_{1}}\,\overline{\breve Q_{2}} .
 $$
 
-*Proof.* Applying the bar twice returns $Q_{\blacktriangle}$ and $Q_{\blacktriangledown}$, so it is an involution; it is real-linear because the complex conjugation is; it is antilinear because $\overline{\lambda Q_{\blacktriangle}}=\bar\lambda\bar Q_{\blacktriangle}$; and on the basis $1=1+0i\vec u_{\mathrm r}$, $i=i+0i\vec u_{\mathrm r}$, $i\vec u_{\mathrm r}=0+1i\vec u_{\mathrm r}$, $-\vec u_{\mathrm r}=i\cdot i\vec u_{\mathrm r}$ it gives $\bar1=1$, $\bar i=-i$, $\overline{i\vec u_{\mathrm r}}=i\vec u_{\mathrm r}$, $-\overline{\vec u_{\mathrm r}}=\bar i\overline{i\vec u_{\mathrm r}}=(-i)i\vec u_{\mathrm r}=+\vec u_{\mathrm r}$. The multiplicativity is the multiplicativity of the complex conjugation on the two coordinates together with the commutativity of the product.
+*Proof.* Applying the bar twice returns $Q_{\mathrm{sc}}$ and $Q_{\mathrm{vect}}$, so it is an involution; it is real-linear because the complex conjugation is; it is antilinear because $\overline{\lambda Q_{\mathrm{sc}}}=\bar\lambda\bar Q_{\mathrm{sc}}$; and on the basis $1=1+0i\vec u_{\mathrm r}$, $i=i+0i\vec u_{\mathrm r}$, $i\vec u_{\mathrm r}=0+1i\vec u_{\mathrm r}$, $-\vec u_{\mathrm r}=i\cdot i\vec u_{\mathrm r}$ it gives $\bar1=1$, $\bar i=-i$, $\overline{i\vec u_{\mathrm r}}=i\vec u_{\mathrm r}$, $-\overline{\vec u_{\mathrm r}}=\bar i\overline{i\vec u_{\mathrm r}}=(-i)i\vec u_{\mathrm r}=+\vec u_{\mathrm r}$. The multiplicativity is the multiplicativity of the complex conjugation on the two coordinates together with the commutativity of the product.
 
 The bar is the involution of the **coefficient sector**. It is the only one of the four maps that has a sense over any complex algebra, and over the split-complex numbers $\mathbb{C}_{\mathrm{spl}}$ the coefficientwise conjugation degenerates to the identity because the coefficients are real.
 
@@ -36,7 +36,7 @@ The bar is the involution of the **coefficient sector**. It is the only one of t
 
 **Definition.** The **tessarine sign** is the map
 $$
-(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})_{\mathrm{ts}}=Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown}.
+(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})_{\mathrm{ts}}=Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}}.
 $$
 
 **Proposition.** The tessarine sign is an involution, it is $\mathbb{C}$-linear, it fixes $1$ and $i$ and negates $i\vec u_{\mathrm r}$ and $-\vec u_{\mathrm r}$:
@@ -44,7 +44,7 @@ $$
 1_{\mathrm{ts}}=1,\qquad i_{\mathrm{ts}}=i,\qquad (i\vec u_{\mathrm r})_{\mathrm{ts}}=-i\vec u_{\mathrm r},\qquad (-\vec u_{\mathrm r})_{\mathrm{ts}}=+\vec u_{\mathrm r},\qquad (\breve Q_{\mathrm{ts}})_{\mathrm{ts}}=\breve Q,\qquad (\breve Q_{1}\breve Q_{2})_{\mathrm{ts}}=\breve Q_{\mathrm{ts},1}\breve Q_{\mathrm{ts},2}.
 $$
 
-*Proof.* Applying the tessarine sign twice returns $Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$, so it is an involution; it is $\mathbb{C}$-linear because $\lambda(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})=(\lambda Q_{\blacktriangle})+(\lambda Q_{\blacktriangledown})i\vec u_{\mathrm r}$ maps to $(\lambda Q_{\blacktriangle})-(\lambda Q_{\blacktriangledown})i\vec u_{\mathrm r}=\lambda(Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown})$; on the basis, $1_{\mathrm{ts}}=1$, $i_{\mathrm{ts}}=i$ (both have vanishing second coordinate), $(i\vec u_{\mathrm r})_{\mathrm{ts}}=-i\vec u_{\mathrm r}$ and $(-\vec u_{\mathrm r})_{\mathrm{ts}}=+\vec u_{\mathrm r}$ (both have vanishing first coordinate). Multiplicativity follows from the commutativity of the product and the sign rule $(i\vec u_{\mathrm r})^{2}=+1$.
+*Proof.* Applying the tessarine sign twice returns $Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$, so it is an involution; it is $\mathbb{C}$-linear because $\lambda(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})=(\lambda Q_{\mathrm{sc}})+(\lambda Q_{\mathrm{vect}})i\vec u_{\mathrm r}$ maps to $(\lambda Q_{\mathrm{sc}})-(\lambda Q_{\mathrm{vect}})i\vec u_{\mathrm r}=\lambda(Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}})$; on the basis, $1_{\mathrm{ts}}=1$, $i_{\mathrm{ts}}=i$ (both have vanishing second coordinate), $(i\vec u_{\mathrm r})_{\mathrm{ts}}=-i\vec u_{\mathrm r}$ and $(-\vec u_{\mathrm r})_{\mathrm{ts}}=+\vec u_{\mathrm r}$ (both have vanishing first coordinate). Multiplicativity follows from the commutativity of the product and the sign rule $(i\vec u_{\mathrm r})^{2}=+1$.
 
 The tessarine sign is the **intrinsic conjugate** of the algebra in the sense of *Algebra and Element Conventions*: it fixes the scalars — its fixed space is the scalar line $\mathbb{C}$ — and negates the vectors — its anti-fixed space is the axis line. It is the map that the engineering literature writes on a reduced biquaternion, and it is the analogue of the quaternion conjugation ${}_{\mathrm{ts}}$ of the biquaternion layer, with the second slot in place of the three vector coordinates.
 
@@ -54,11 +54,11 @@ The tessarine sign is the **intrinsic conjugate** of the algebra in the sense of
 
 **Definition.** The **star** is the composite ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}={}_{\mathrm{ts}}\circ\bar{\cdot}$,
 $$
-(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})^{*}=\bar Q_{\blacktriangle}-i\vec u_{\mathrm r}\bar Q_{\blacktriangledown},
+(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})^{*}=\bar Q_{\mathrm{sc}}-i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}},
 $$
 and the **flat** is its negative, ${}^{\flat}=-{}^{*}$,
 $$
-(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})^{\flat}=-\bar Q_{\blacktriangle}+i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}.
+(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})^{\flat}=-\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}.
 $$
 
 **Proposition.** The star is an involution and is $\mathbb{C}$-antilinear; it fixes $1$ and $-\vec u_{\mathrm r}$ and negates $i$ and $i\vec u_{\mathrm r}$:
@@ -159,7 +159,7 @@ so each is a ring automorphism, the tessarine sign over $\mathbb{C}$ and the bar
 
 ## Summary
 
-The reduced biquaternion algebra carries the **bar** $\overline{Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}}=\bar Q_{\blacktriangle}+i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$, the **tessarine sign** $(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})_{\mathrm{ts}}=Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown}$, the **star** ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$, $(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})^{*}=\bar Q_{\blacktriangle}-i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$, and the **flat** ${}^{\flat}=-{}^{*}$. The bar, the tessarine sign and the star are involutions of the algebra; they commute pairwise; and they form the **Klein four-group** $\{\mathrm{id},\bar{\cdot},{}_{\mathrm{ts}},{}^{*}\}\cong\mathbb{Z}_{2}\times\mathbb{Z}_{2}$, each non-identity member being the composite of the other two, ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$, $\bar{\cdot}={}_{\mathrm{ts}}\circ{}^{*}$ and ${}_{\mathrm{ts}}={}^{*}\circ\bar{\cdot}$. The flat stands outside the group: it is the negative of the star, it exchanges the star's fixed and anti-fixed spaces, it is not multiplicative in the strict sense, $(\breve Q_{1}\breve Q_{2})^{\flat}=-\breve Q_{1}^{\flat}\breve Q_{2}^{\flat}$, and it is the anti-Hermitian conjugation.
+The reduced biquaternion algebra carries the **bar** $\overline{Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}}=\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$, the **tessarine sign** $(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})_{\mathrm{ts}}=Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}}$, the **star** ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$, $(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})^{*}=\bar Q_{\mathrm{sc}}-i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$, and the **flat** ${}^{\flat}=-{}^{*}$. The bar, the tessarine sign and the star are involutions of the algebra; they commute pairwise; and they form the **Klein four-group** $\{\mathrm{id},\bar{\cdot},{}_{\mathrm{ts}},{}^{*}\}\cong\mathbb{Z}_{2}\times\mathbb{Z}_{2}$, each non-identity member being the composite of the other two, ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$, $\bar{\cdot}={}_{\mathrm{ts}}\circ{}^{*}$ and ${}_{\mathrm{ts}}={}^{*}\circ\bar{\cdot}$. The flat stands outside the group: it is the negative of the star, it exchanges the star's fixed and anti-fixed spaces, it is not multiplicative in the strict sense, $(\breve Q_{1}\breve Q_{2})^{\flat}=-\breve Q_{1}^{\flat}\breve Q_{2}^{\flat}$, and it is the anti-Hermitian conjugation.
 
 On the real basis the three involutions act by
 $$
@@ -173,10 +173,10 @@ and their fixed spaces — $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ the real subalg
 
 | Symbol | Meaning |
 |---|---|
-| $\bar{\cdot}$ | the bar, $\overline{Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}}=\bar Q_{\blacktriangle}+i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$, the coefficient conjugation |
-| ${}_{\mathrm{ts}}$ | the tessarine sign, $(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})_{\mathrm{ts}}=Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown}$, the intrinsic conjugate |
-| ${}^{*}$ | the star, $(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})^{*}=\bar Q_{\blacktriangle}-i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$, the composite $\bar{\cdot}\circ{}_{\mathrm{ts}}$ |
-| ${}^{\flat}$ | the flat, ${}^{\flat}=-{}^{*}$, $(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})^{\flat}=-\bar Q_{\blacktriangle}+i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$ |
+| $\bar{\cdot}$ | the bar, $\overline{Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}}=\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$, the coefficient conjugation |
+| ${}_{\mathrm{ts}}$ | the tessarine sign, $(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})_{\mathrm{ts}}=Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}}$, the intrinsic conjugate |
+| ${}^{*}$ | the star, $(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})^{*}=\bar Q_{\mathrm{sc}}-i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$, the composite $\bar{\cdot}\circ{}_{\mathrm{ts}}$ |
+| ${}^{\flat}$ | the flat, ${}^{\flat}=-{}^{*}$, $(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})^{\flat}=-\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$ |
 | $\{\mathrm{id},\bar{\cdot},{}_{\mathrm{ts}},{}^{*}\}$ | the Klein four-group of the involutions |
 | $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ | fixed space of the bar, the real subalgebra |
 | $\mathbb{C}=\mathbb{R}\{1,i\}$ | fixed space of the tessarine sign, the scalar line |

@@ -2,15 +2,15 @@
 
 ## Introduction
 
-The multiplication of the general plain algebra has **zero divisors**, and the article reads them as one object: the **null cone** of the reduced norm $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$. The cone is the set
+The multiplication of the general plain algebra has **zero divisors**, and the article reads them as one object: the **null cone** of the reduced norm $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$. The cone is the set
 $$
-\mathcal{N}=\bigl\{\breve Q\neq0:\langle \breve Q\rangle_{\mathrm{ts}}=0\bigr\}=\bigl\{\breve Q\neq0:Q_{\blacktriangle}^{2}=Q_{\blacktriangledown}^{2}\bigr\}=\mathbb{C}^{\times}\Pi_+\cup\mathbb{C}^{\times}\Pi_-,
+\mathcal{N}=\bigl\{\breve Q\neq0:\langle \breve Q\rangle_{\mathrm{ts}}=0\bigr\}=\bigl\{\breve Q\neq0:Q_{\mathrm{sc}}^{2}=Q_{\mathrm{vect}}^{2}\bigr\}=\mathbb{C}^{\times}\Pi_+\cup\mathbb{C}^{\times}\Pi_-,
 $$
 the union of the two **idempotent lines** with the origin removed, each a complex line of real dimension two. The two lines are the maximal ideals of the algebra; the elements of one annihilate the elements of the other; and the zero divisors of the multiplication are exactly the elements of the cone.
 
 The cone is **degenerate**: the reduced norm factors as the product of two linear forms,
 $$
-\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown}),
+\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})(Q_{\mathrm{sc}}-Q_{\mathrm{vect}}),
 $$
 so its vanishing set is the union of the two lines $Q_{+}=0$ and $Q_{-}=0$ and not an irreducible quadric cone. This is the geometric form of the fact that the algebra is a direct product of two fields: a product of two fields has zero divisors, and its zero divisors are the two factors.
 
@@ -20,11 +20,11 @@ so its vanishing set is the union of the two lines $Q_{+}=0$ and $Q_{-}=0$ and n
 
 ### The Definition and the Equation
 
-**The null cone of the multiplication is the nonzero vanishing set of the reduced norm, and its equation is $Q_{\blacktriangle}^{2}=Q_{\blacktriangledown}^{2}$.**
+**The null cone of the multiplication is the nonzero vanishing set of the reduced norm, and its equation is $Q_{\mathrm{sc}}^{2}=Q_{\mathrm{vect}}^{2}$.**
 
 **Definition.** The **null cone** of the general plain algebra is
 $$
-\mathcal{N}=\bigl\{\breve Q\in\mathbb{B}_{\mathrm{red}}:\breve Q\neq0,\ \langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=0\bigr\}.
+\mathcal{N}=\bigl\{\breve Q\in\mathbb{B}_{\mathrm{red}}:\breve Q\neq0,\ \langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=0\bigr\}.
 $$
 
 **Theorem (the equation).** The null cone is the union of the two complex lines
@@ -33,11 +33,11 @@ $$
 $$
 with $\mathbb{C}^{\times}=\mathbb{C}\setminus\{0\}$.
 
-*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})=Q_{+}Q_{-}=0$ holds iff $Q_{+}=0$ or $Q_{-}=0$, since the complex numbers have no zero divisors. The condition $Q_{+}=0$ is $Q_{\blacktriangledown}=-Q_{\blacktriangle}$, that is $\breve Q=Q_{\blacktriangle}(1-i\vec u_{\mathrm r})=2Q_{\blacktriangle}\Pi_-$ with $Q_{\blacktriangle}\in\mathbb{C}^{\times}$; the condition $Q_{-}=0$ is $Q_{\blacktriangledown}=Q_{\blacktriangle}$, giving $\breve Q=Q_{\blacktriangle}(1+i\vec u_{\mathrm r})=2Q_{\blacktriangle}\Pi_+$ with $Q_{\blacktriangle}\in\mathbb{C}^{\times}$. The two families are the two punctured lines.
+*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})=Q_{+}Q_{-}=0$ holds iff $Q_{+}=0$ or $Q_{-}=0$, since the complex numbers have no zero divisors. The condition $Q_{+}=0$ is $Q_{\mathrm{vect}}=-Q_{\mathrm{sc}}$, that is $\breve Q=Q_{\mathrm{sc}}(1-i\vec u_{\mathrm r})=2Q_{\mathrm{sc}}\Pi_-$ with $Q_{\mathrm{sc}}\in\mathbb{C}^{\times}$; the condition $Q_{-}=0$ is $Q_{\mathrm{vect}}=Q_{\mathrm{sc}}$, giving $\breve Q=Q_{\mathrm{sc}}(1+i\vec u_{\mathrm r})=2Q_{\mathrm{sc}}\Pi_+$ with $Q_{\mathrm{sc}}\in\mathbb{C}^{\times}$. The two families are the two punctured lines.
 
 **Corollary (the zero divisors of the multiplication are the cone).** An element is a zero divisor of the multiplication exactly when it is in the null cone.
 
-*Proof.* If $\breve Q_{1}\neq0$ and $\langle \breve Q_{1}\rangle_{\mathrm{ts}}=0$ then one idempotent coordinate vanishes, so $\breve Q_{1}$ annihilates the idempotent on the other coordinate: $\breve Q_{1}=2Q_{1\blacktriangle}\Pi_+$ gives $\breve Q_{1}\Pi_-=0$ with $\Pi_-\neq0$. Conversely if $\breve Q_{1}$ is a zero divisor, $\breve Q_{1}\breve Q_{2}=0$ with $\breve Q_{2}\neq0$; in the idempotent coordinates the product is componentwise, so one coordinate of $\breve Q_{1}$ vanishes, that is $\langle \breve Q_{1}\rangle_{\mathrm{ts}}=0$. The criterion is *Norm and Invertibility in the Algebra of the Reduced Biquaternions*, where invertibility is $\langle \breve Q\rangle_{\mathrm{ts}}\neq0$.
+*Proof.* If $\breve Q_{1}\neq0$ and $\langle \breve Q_{1}\rangle_{\mathrm{ts}}=0$ then one idempotent coordinate vanishes, so $\breve Q_{1}$ annihilates the idempotent on the other coordinate: $\breve Q_{1}=2Q_{1\mathrm{sc}}\Pi_+$ gives $\breve Q_{1}\Pi_-=0$ with $\Pi_-\neq0$. Conversely if $\breve Q_{1}$ is a zero divisor, $\breve Q_{1}\breve Q_{2}=0$ with $\breve Q_{2}\neq0$; in the idempotent coordinates the product is componentwise, so one coordinate of $\breve Q_{1}$ vanishes, that is $\langle \breve Q_{1}\rangle_{\mathrm{ts}}=0$. The criterion is *Norm and Invertibility in the Algebra of the Reduced Biquaternions*, where invertibility is $\langle \breve Q\rangle_{\mathrm{ts}}\neq0$.
 
 ### The Two Lines
 
@@ -45,12 +45,12 @@ with $\mathbb{C}^{\times}=\mathbb{C}\setminus\{0\}$.
 
 **Theorem (the two lines).** The two components of the cone are
 $$
-\mathbb{C}\Pi_+=\{Q_{\blacktriangle}(1+i\vec u_{\mathrm r}):Q_{\blacktriangle}\in\mathbb{C}\}=\mathbb{R}\{1+i\vec u_{\mathrm r},\;i-\vec u_{\mathrm r}\},\qquad
-\mathbb{C}\Pi_-=\{Q_{\blacktriangle}(1-i\vec u_{\mathrm r}):Q_{\blacktriangle}\in\mathbb{C}\}=\mathbb{R}\{1-i\vec u_{\mathrm r},\;i+\vec u_{\mathrm r}\},
+\mathbb{C}\Pi_+=\{Q_{\mathrm{sc}}(1+i\vec u_{\mathrm r}):Q_{\mathrm{sc}}\in\mathbb{C}\}=\mathbb{R}\{1+i\vec u_{\mathrm r},\;i-\vec u_{\mathrm r}\},\qquad
+\mathbb{C}\Pi_-=\{Q_{\mathrm{sc}}(1-i\vec u_{\mathrm r}):Q_{\mathrm{sc}}\in\mathbb{C}\}=\mathbb{R}\{1-i\vec u_{\mathrm r},\;i+\vec u_{\mathrm r}\},
 $$
 real two-planes through the origin, and they meet only at $0$.
 
-*Proof.* $Q_{\blacktriangle}\Pi_+=\tfrac12 Q_{\blacktriangle}(1+i\vec u_{\mathrm r})=\tfrac12\bigl[q_{\blacktriangle}(1+i\vec u_{\mathrm r})+q^{\prime}_{\blacktriangle}(i-\vec u_{\mathrm r})\bigr]$, so the real span is spanned by $1+i\vec u_{\mathrm r}$ and $i-\vec u_{\mathrm r}$; the same for the second line. If $\lambda\Pi_+=\mu\Pi_-$ with $\lambda,\mu\in\mathbb{C}^{\times}$, then multiplying by $\Pi_+$ gives $\lambda\Pi_+=\mu\Pi_+\Pi_-=0$, so $\lambda=0$, a contradiction; the intersection is therefore the origin.
+*Proof.* $Q_{\mathrm{sc}}\Pi_+=\tfrac12 Q_{\mathrm{sc}}(1+i\vec u_{\mathrm r})=\tfrac12\bigl[q_{\mathrm{sc}}(1+i\vec u_{\mathrm r})+q^{\prime}_{\mathrm{sc}}(i-\vec u_{\mathrm r})\bigr]$, so the real span is spanned by $1+i\vec u_{\mathrm r}$ and $i-\vec u_{\mathrm r}$; the same for the second line. If $\lambda\Pi_+=\mu\Pi_-$ with $\lambda,\mu\in\mathbb{C}^{\times}$, then multiplying by $\Pi_+$ gives $\lambda\Pi_+=\mu\Pi_+\Pi_-=0$, so $\lambda=0$, a contradiction; the intersection is therefore the origin.
 
 **Corollary (the cone is homogeneous and two-component).** If $\breve Q$ is in the cone and $\lambda\in\mathbb{C}^{\times}$, then $\lambda \breve Q$ is in the cone, and it lies on the same line; the cone has two connected components up to the origin, the two lines.
 
@@ -62,7 +62,7 @@ real two-planes through the origin, and they meet only at $0$.
 
 **Theorem (the factorization and the degeneracy).** The reduced norm of the multiplication is the product of the two linear forms
 $$
-\langle \breve Q\rangle_{\mathrm{ts}}=(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})=Q_{+}Q_{-},
+\langle \breve Q\rangle_{\mathrm{ts}}=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})=Q_{+}Q_{-},
 $$
 and the cone is the union of the two hyperplanes $Q_{+}=0$ and $Q_{-}=0$; the quadratic form $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ is **degenerate** on no point but its zero set is **reducible**.
 
@@ -70,7 +70,7 @@ and the cone is the union of the two hyperplanes $Q_{+}=0$ and $Q_{-}=0$; the qu
 
 **Remark (the complex cone against the real cone).** The equation $\langle \breve Q\rangle_{\mathrm{ts}}=0$ is a **complex** equation: writing $\langle \breve Q\rangle_{\mathrm{ts}}=\mathrm{Re}N+i\,\mathrm{Im}N$ with
 $$
-\mathrm{Re}N=q_{\blacktriangle}^{2}-q'{}^{2}_{\blacktriangle}-q_{\blacktriangledown}^{2}+q'{}^{2}_{\blacktriangledown},\qquad \mathrm{Im}N=2(q_{\blacktriangle}q'_{\blacktriangle}-q_{\blacktriangledown}q'_{\blacktriangledown}),
+\mathrm{Re}N=q_{\mathrm{sc}}^{2}-q'{}^{2}_{\mathrm{sc}}-q_{\mathrm{vect}}^{2}+q'{}^{2}_{\mathrm{vect}},\qquad \mathrm{Im}N=2(q_{\mathrm{sc}}q'_{\mathrm{sc}}-q_{\mathrm{vect}}q'_{\mathrm{vect}}),
 $$
 the null cone is the set where **both** vanish, the union of the two complex lines above. The real quadric of the single real equation $\mathrm{Re}N=0$ is a larger cone, of real dimension three, and it is **not** the zero-divisor set. The zero divisors are the complex null cone, and the distinction is the one the corpus keeps between a complex form and its real part.
 
@@ -120,7 +120,7 @@ $$
 $$
 and it is **connected**.
 
-*Proof.* The criterion and the isomorphism are *Norm and Invertibility in the Algebra of the Reduced Biquaternions*; an element is invertible iff $\langle \breve Q\rangle_{\mathrm{ts}}\neq0$ iff it is outside the cone and nonzero. The set $\{N\neq0\}$ is the complement of the union of two real two-planes, and in the idempotent coordinates it is the pair $(Q_{+},Q_{-})$ with $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}\neq0$ and $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}\neq0$, that is $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$, a product of two punctured complex planes; each punctured plane is connected and a product of connected sets is connected.
+*Proof.* The criterion and the isomorphism are *Norm and Invertibility in the Algebra of the Reduced Biquaternions*; an element is invertible iff $\langle \breve Q\rangle_{\mathrm{ts}}\neq0$ iff it is outside the cone and nonzero. The set $\{N\neq0\}$ is the complement of the union of two real two-planes, and in the idempotent coordinates it is the pair $(Q_{+},Q_{-})$ with $Q_{+}=Q_{\mathrm{sc}}+Q_{\mathrm{vect}}\neq0$ and $Q_{-}=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}\neq0$, that is $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$, a product of two punctured complex planes; each punctured plane is connected and a product of connected sets is connected.
 
 **Remark (the algebra is not a division algebra).** The cone is not empty and not the origin; the two lines contain nonzero elements, so the algebra **has zero divisors**, is **not a field** and is **not a division algebra** (*Introduction to the Algebra of the Reduced Biquaternions*). The absence of division is read from the two lines and is the geometric content of the failure of the algebra to be simple.
 
@@ -128,9 +128,9 @@ and it is **connected**.
 
 The zero divisors of the multiplication are the null cone of the reduced norm,
 $$
-\mathcal{N}=\bigl\{\breve Q\neq0:\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=0\bigr\}=\mathbb{C}^{\times}\Pi_+\cup\mathbb{C}^{\times}\Pi_-,
+\mathcal{N}=\bigl\{\breve Q\neq0:\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=0\bigr\}=\mathbb{C}^{\times}\Pi_+\cup\mathbb{C}^{\times}\Pi_-,
 $$
-the union of the two idempotent lines $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$ with the origin removed, each a complex line of real dimension two, each spanned over $\mathbb{R}$ by an idempotent and the imaginary multiple of an idempotent, and the two meeting only at the origin. The cone is **degenerate** and reducible: the reduced norm factors, $\langle \breve Q\rangle_{\mathrm{ts}}=(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})=Q_{+}Q_{-}$, and the cone is the union of the two hyperplanes $Q_{+}=0$ and $Q_{-}=0$, not an irreducible quadric. The zero-divisor set is the **complex** null cone, the set where both $\mathrm{Re}N$ and $\mathrm{Im}N$ vanish; the real quadric $\{\mathrm{Re}N=0\}$ is larger and is not the zero-divisor set.
+the union of the two idempotent lines $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$ with the origin removed, each a complex line of real dimension two, each spanned over $\mathbb{R}$ by an idempotent and the imaginary multiple of an idempotent, and the two meeting only at the origin. The cone is **degenerate** and reducible: the reduced norm factors, $\langle \breve Q\rangle_{\mathrm{ts}}=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})=Q_{+}Q_{-}$, and the cone is the union of the two hyperplanes $Q_{+}=0$ and $Q_{-}=0$, not an irreducible quadric. The zero-divisor set is the **complex** null cone, the set where both $\mathrm{Re}N$ and $\mathrm{Im}N$ vanish; the real quadric $\{\mathrm{Re}N=0\}$ is larger and is not the zero-divisor set.
 
 Each line is closed under multiplication, $(Q_{+}\Pi_+)(Q_{+}'\Pi_+)=(Q_{+}Q_{+}')\Pi_+$ and $(Q_{-}\Pi_-)(Q_{-}'\Pi_-)=(Q_{-}Q_{-}')\Pi_-$, and the product of two elements of different lines vanishes, $(Q_{+}\Pi_+)(Q_{-}\Pi_-)=0$; the two lines are the two **maximal ideals** of the algebra, they are the annihilators of each other, and the algebra is not a field and not a division algebra. The complement of the cone in the nonzero elements is the group of invertibles,
 $$
@@ -143,10 +143,10 @@ and it is connected, the punctured complex planes being connected.
 | Symbol | Meaning |
 |---|---|
 | $\mathcal{N}=\{\breve Q\neq0:\langle \breve Q\rangle_{\mathrm{ts}}=0\}$ | the null cone, the zero-divisor set |
-| $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=Q_{+}Q_{-}$ | the reduced norm, factoring into two linear forms |
+| $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}=Q_{+}Q_{-}$ | the reduced norm, factoring into two linear forms |
 | $\mathbb{C}^{\times}\Pi_+$, $\mathbb{C}^{\times}\Pi_-$ | the two punctured idempotent lines |
 | $Q_{+}=0$, $Q_{-}=0$ | the two hyperplanes of the cone |
-| $\mathrm{Re}N=q_{\blacktriangle}^{2}-q'{}^{2}_{\blacktriangle}-q_{\blacktriangledown}^{2}+q'{}^{2}_{\blacktriangledown}$, $\mathrm{Im}N=2(q_{\blacktriangle}q'_{\blacktriangle}-q_{\blacktriangledown}q'_{\blacktriangledown})$ | the real and imaginary parts of the reduced norm |
+| $\mathrm{Re}N=q_{\mathrm{sc}}^{2}-q'{}^{2}_{\mathrm{sc}}-q_{\mathrm{vect}}^{2}+q'{}^{2}_{\mathrm{vect}}$, $\mathrm{Im}N=2(q_{\mathrm{sc}}q'_{\mathrm{sc}}-q_{\mathrm{vect}}q'_{\mathrm{vect}})$ | the real and imaginary parts of the reduced norm |
 | $\mathbb{C}\Pi_+$, $\mathbb{C}\Pi_-$ | the two maximal ideals |
 | $(Q_{+}\Pi_+)(Q_{-}\Pi_-)=0$ | the mutual annihilation of the two lines |
 | ${\mathbb{B}_{\mathrm{red}}}^{\times}=\{\langle \breve Q\rangle_{\mathrm{ts}}\neq0\}$ | the complement of the cone, the group of invertibles |

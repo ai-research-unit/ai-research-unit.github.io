@@ -4,7 +4,7 @@
 
 This article computes the eigenvalue decomposition and the eigenbasis of eight reduced biquaternions, one after another. The eight elements are those of *Worked Examples of Polar Decomposition of Reduced Biquaternions*, so that the spectral data and the polar data can be read side by side. The decomposition, the eigenprojections and the eigenbasis are those of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*; no definition or proof is repeated.
 
-Each case is read from the two complex coordinates $Q_{\blacktriangle}$ and $Q_{\blacktriangledown}$ of $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$. The eigenvalues, the eigenprojections, the eigenbasis, the matrix of multiplication and its diagonal form are computed from them by the formulas of §*The Method*. The eigenbasis is checked by the two identities
+Each case is read from the two complex coordinates $Q_{\mathrm{sc}}$ and $Q_{\mathrm{vect}}$ of $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$. The eigenvalues, the eigenprojections, the eigenbasis, the matrix of multiplication and its diagonal form are computed from them by the formulas of §*The Method*. The eigenbasis is checked by the two identities
 
 $$
 \breve Q\Pi_+=\lambda_+\Pi_+,
@@ -31,45 +31,45 @@ The eight cases cover the generic element, the complex scalar, the two pure phas
 
 ### The Coordinates and the Spectrum
 
-For $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ the two complex coordinates are
+For $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ the two complex coordinates are
 
 $$
-Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle},
+Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}},
 \qquad
-Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}.
+Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}.
 $$
 
 The two eigenvalues are the idempotent coordinates
 
 $$
-\lambda_+=Q_{\blacktriangle}+Q_{\blacktriangledown},
+\lambda_+=Q_{\mathrm{sc}}+Q_{\mathrm{vect}},
 \qquad
-\lambda_-=Q_{\blacktriangle}-Q_{\blacktriangledown}.
+\lambda_-=Q_{\mathrm{sc}}-Q_{\mathrm{vect}}.
 $$
 
 Their sum and product are
 
 $$
-\lambda_++\lambda_-=2Q_{\blacktriangle},
+\lambda_++\lambda_-=2Q_{\mathrm{sc}},
 \qquad
-\lambda_+\lambda_-=Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2
+\lambda_+\lambda_-=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2
 =\langle\breve Q\rangle_{\mathrm{ts}}.
 $$
 
-The eigenvalues are distinct exactly when $Q_{\blacktriangledown}\neq0$, because
+The eigenvalues are distinct exactly when $Q_{\mathrm{vect}}\neq0$, because
 
 $$
-\lambda_+-\lambda_-=2Q_{\blacktriangledown}.
+\lambda_+-\lambda_-=2Q_{\mathrm{vect}}.
 $$
 
 The characteristic polynomial is
 
 $$
-p_{\breve Q}(X)=X^2-2Q_{\blacktriangle}X+(Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2)
+p_{\breve Q}(X)=X^2-2Q_{\mathrm{sc}}X+(Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2)
 =(X-\lambda_+)(X-\lambda_-),
 $$
 
-with discriminant $4Q_{\blacktriangledown}^2$. The element is invertible exactly when $\lambda_+\lambda_-\neq0$.
+with discriminant $4Q_{\mathrm{vect}}^2$. The element is invertible exactly when $\lambda_+\lambda_-\neq0$.
 
 ### The Eigenprojections
 
@@ -93,7 +93,7 @@ $$
 \Pi_++\Pi_-=1.
 $$
 
-For every $\breve Q$ with $Q_{\blacktriangledown}\neq0$,
+For every $\breve Q$ with $Q_{\mathrm{vect}}\neq0$,
 
 $$
 \breve Q\Pi_+=\lambda_+\Pi_+,
@@ -129,16 +129,16 @@ $$
 \breve Q\Pi_-=\lambda_-\Pi_-.
 $$
 
-A general element $\breve P=P_{\blacktriangle}+i\vec u_{\mathrm r}P_{\blacktriangledown}$ has eigenbasis coordinates
+A general element $\breve P=P_{\mathrm{sc}}+i\vec u_{\mathrm r}P_{\mathrm{vect}}$ has eigenbasis coordinates
 
 $$
-\breve P=(P_{\blacktriangle}+P_{\blacktriangledown})\Pi_++(P_{\blacktriangle}-P_{\blacktriangledown})\Pi_-,
+\breve P=(P_{\mathrm{sc}}+P_{\mathrm{vect}})\Pi_++(P_{\mathrm{sc}}-P_{\mathrm{vect}})\Pi_-,
 $$
 
 so
 
 $$
-\breve P\longleftrightarrow(P_{\blacktriangle}+P_{\blacktriangledown},\,P_{\blacktriangle}-P_{\blacktriangledown}).
+\breve P\longleftrightarrow(P_{\mathrm{sc}}+P_{\mathrm{vect}},\,P_{\mathrm{sc}}-P_{\mathrm{vect}}).
 $$
 
 For $\breve Q$ itself the coordinates are $(\lambda_+,\lambda_-)$. The two spinor spaces are the two complex lines
@@ -151,7 +151,7 @@ $$
 
 and a spinor of the first Peirce copy is $\zeta_+=A_1\Pi_+$, with coordinates $(A_1,0)$, while a spinor of the second Peirce copy is $\zeta_-=A_2\Pi_-$, with coordinates $(0,A_2)$, with $A_1,A_2\in\mathbb{C}$.
 
-When $Q_{\blacktriangledown}\neq0$ the eigenvalues are distinct, and every eigenbasis is
+When $Q_{\mathrm{vect}}\neq0$ the eigenvalues are distinct, and every eigenbasis is
 
 $$
 (\alpha\Pi_+,\beta\Pi_-),
@@ -168,12 +168,12 @@ In the basis $(1,\vec u_{\mathrm r})$ the matrix of multiplication by $\breve Q$
 $$
 \mathsf M(\breve Q)=
 \begin{pmatrix}
-Q_{\blacktriangle}&Q_{\blacktriangledown}\\
-Q_{\blacktriangledown}&Q_{\blacktriangle}
+Q_{\mathrm{sc}}&Q_{\mathrm{vect}}\\
+Q_{\mathrm{vect}}&Q_{\mathrm{sc}}
 \end{pmatrix},
 $$
 
-with trace $2Q_{\blacktriangle}$ and determinant $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=\lambda_+\lambda_-$. The change to the eigenbasis is the same fixed matrix as in the split-complex case:
+with trace $2Q_{\mathrm{sc}}$ and determinant $Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2=\lambda_+\lambda_-$. The change to the eigenbasis is the same fixed matrix as in the split-complex case:
 
 $$
 C=\begin{pmatrix}\tfrac12&\tfrac12\\\tfrac12&-\tfrac12\end{pmatrix},
@@ -205,15 +205,15 @@ $$
 \breve Q^{-1}=\lambda_+^{-1}\Pi_++\lambda_-^{-1}\Pi_-.
 $$
 
-The reduced norm reads $\langle\breve Q\rangle_{\mathrm{ts}}=\lambda_+\lambda_-$ and the trace reads $2Q_{\blacktriangle}=\lambda_++\lambda_-$.
+The reduced norm reads $\langle\breve Q\rangle_{\mathrm{ts}}=\lambda_+\lambda_-$ and the trace reads $2Q_{\mathrm{sc}}=\lambda_++\lambda_-$.
 
 ### The Three Regimes
 
 | Regime | Condition | Spectrum | Eigenbasis |
 |---|---|---|---|
-| Distinct | $Q_{\blacktriangledown}\neq0$ | $\lambda_+\neq\lambda_-$ | $(\Pi_+,\Pi_-)$, unique up to two scales |
-| Scalar | $Q_{\blacktriangledown}=0$ | $\lambda_+=\lambda_-=Q_{\blacktriangle}$ | every basis; $(\Pi_+,\Pi_-)$ is a choice |
-| Zero divisor | $Q_{\blacktriangledown}\neq0$, $Q_{\blacktriangle}^2=Q_{\blacktriangledown}^2$ | $\{2Q_{\blacktriangle},0\}$ | $(\Pi_+,\Pi_-)$ still exists |
+| Distinct | $Q_{\mathrm{vect}}\neq0$ | $\lambda_+\neq\lambda_-$ | $(\Pi_+,\Pi_-)$, unique up to two scales |
+| Scalar | $Q_{\mathrm{vect}}=0$ | $\lambda_+=\lambda_-=Q_{\mathrm{sc}}$ | every basis; $(\Pi_+,\Pi_-)$ is a choice |
+| Zero divisor | $Q_{\mathrm{vect}}\neq0$, $Q_{\mathrm{sc}}^2=Q_{\mathrm{vect}}^2$ | $\{2Q_{\mathrm{sc}},0\}$ | $(\Pi_+,\Pi_-)$ still exists |
 
 The scalar regime is the only one in which the eigenbasis fails to be determined by $\breve Q$. The zero-divisor regime is distinct: the two eigenvalues are different, the eigenbasis exists, but one eigenvalue is zero, so $\breve Q$ is not invertible. Case 8 is this regime.
 
@@ -224,9 +224,9 @@ The scalar regime is the only one in which the eigenbasis fails to be determined
 **Components.** For $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$,
 
 $$
-Q_{\blacktriangle}=3+4i,
+Q_{\mathrm{sc}}=3+4i,
 \qquad
-Q_{\blacktriangledown}=1-i,
+Q_{\mathrm{vect}}=1-i,
 \qquad
 \lambda_+=4+3i,
 \qquad
@@ -265,7 +265,7 @@ C^{-1}\mathsf M(\breve Q)C=
 \end{pmatrix}.
 $$
 
-The trace is $6+8i=2Q_{\blacktriangle}$ and the determinant is $-7+26i=(4+3i)(2+5i)$.
+The trace is $6+8i=2Q_{\mathrm{sc}}$ and the determinant is $-7+26i=(4+3i)(2+5i)$.
 
 **Spinors.** A spinor of the first Peirce copy is $\zeta_+=A_1\Pi_+$ with $A_1\in\mathbb{C}$, and a spinor of the second Peirce copy is $\zeta_-=A_2\Pi_-$ with $A_2\in\mathbb{C}$. A general element is $\breve Q_2=A_1\Pi_++A_2\Pi_-$, with matrix
 $$
@@ -305,9 +305,9 @@ $$
 **Components.** For $\breve Q=1+i$,
 
 $$
-Q_{\blacktriangle}=1+i,
+Q_{\mathrm{sc}}=1+i,
 \qquad
-Q_{\blacktriangledown}=0,
+Q_{\mathrm{vect}}=0,
 \qquad
 \lambda_+=\lambda_-=1+i,
 \qquad
@@ -358,9 +358,9 @@ $$ The two eigenvalues coincide: the two spinor lines carry the same scale, and 
 **Components.** For $\breve Q=i$,
 
 $$
-Q_{\blacktriangle}=i,
+Q_{\mathrm{sc}}=i,
 \qquad
-Q_{\blacktriangledown}=0,
+Q_{\mathrm{vect}}=0,
 \qquad
 \lambda_+=\lambda_-=i,
 \qquad
@@ -411,9 +411,9 @@ $$ The two eigenvalues coincide: the two spinor lines carry the same scale, and 
 **Components.** For $\breve Q=-\vec u_{\mathrm r}$,
 
 $$
-Q_{\blacktriangle}=0,
+Q_{\mathrm{sc}}=0,
 \qquad
-Q_{\blacktriangledown}=i,
+Q_{\mathrm{vect}}=i,
 \qquad
 \lambda_+=i,
 \qquad
@@ -488,9 +488,9 @@ The eigenvalues are the two imaginary units, and the eigenbasis separates them.
 **Components.** For $\breve Q=i\vec u_{\mathrm r}$,
 
 $$
-Q_{\blacktriangle}=0,
+Q_{\mathrm{sc}}=0,
 \qquad
-Q_{\blacktriangledown}=1,
+Q_{\mathrm{vect}}=1,
 \qquad
 \lambda_+=1,
 \qquad
@@ -565,9 +565,9 @@ The eigenbasis is the pair of null lines spanned by $\Pi_+$ and $\Pi_-$.
 **Components.** For $\breve Q=\exp(i\vec u_{\mathrm r}\ln2)=\tfrac54+\tfrac34i\vec u_{\mathrm r}$,
 
 $$
-Q_{\blacktriangle}=\tfrac54,
+Q_{\mathrm{sc}}=\tfrac54,
 \qquad
-Q_{\blacktriangledown}=\tfrac34,
+Q_{\mathrm{vect}}=\tfrac34,
 \qquad
 \lambda_+=2,
 \qquad
@@ -644,9 +644,9 @@ $$
 **Components.** For $\breve Q=-1$,
 
 $$
-Q_{\blacktriangle}=-1,
+Q_{\mathrm{sc}}=-1,
 \qquad
-Q_{\blacktriangledown}=0,
+Q_{\mathrm{vect}}=0,
 \qquad
 \lambda_+=\lambda_-=-1,
 \qquad
@@ -697,9 +697,9 @@ $$ The two eigenvalues coincide: the two spinor lines carry the same scale, and 
 **Components.** For $\breve Q=1+i\vec u_{\mathrm r}$,
 
 $$
-Q_{\blacktriangle}=1,
+Q_{\mathrm{sc}}=1,
 \qquad
-Q_{\blacktriangledown}=1,
+Q_{\mathrm{vect}}=1,
 \qquad
 \lambda_+=2,
 \qquad
@@ -708,7 +708,7 @@ Q_{\blacktriangledown}=1,
 \langle\breve Q\rangle_{\mathrm{ts}}=0.
 $$
 
-**Eigenprojections.** The eigenvalues are distinct, because $Q_{\blacktriangledown}=1\neq0$, and the fixed projectors are the eigenprojections:
+**Eigenprojections.** The eigenvalues are distinct, because $Q_{\mathrm{vect}}=1\neq0$, and the fixed projectors are the eigenprojections:
 
 $$
 \breve Q\Pi_+=2\Pi_+,
@@ -774,7 +774,7 @@ and in particular $\breve Q^2=2\breve Q=2+2i\vec u_{\mathrm r}$. There is no inv
 
 ### Main Results
 
-| Case | $\breve Q$ | $Q_{\blacktriangle}$ | $Q_{\blacktriangledown}$ | $\lambda_+$ | $\lambda_-$ | $\langle\breve Q\rangle_{\mathrm{ts}}$ | Eigenbasis |
+| Case | $\breve Q$ | $Q_{\mathrm{sc}}$ | $Q_{\mathrm{vect}}$ | $\lambda_+$ | $\lambda_-$ | $\langle\breve Q\rangle_{\mathrm{ts}}$ | Eigenbasis |
 |---|---|---|---|---|---|---|---|
 | $1$ | $3+4i+i\vec u_{\mathrm r}(1-i)$ | $3+4i$ | $1-i$ | $4+3i$ | $2+5i$ | $-7+26i$ | yes |
 | $2$ | $1+i$ | $1+i$ | $0$ | $1+i$ | $1+i$ | $2i$ | every basis |
@@ -825,14 +825,14 @@ and in particular $\breve Q^2=2\breve Q=2+2i\vec u_{\mathrm r}$. There is no inv
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{B}_{\mathrm{red}}$ | the reduced biquaternion algebra, $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$ |
-| $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | a reduced biquaternion |
-| $\lambda_\pm=Q_{\blacktriangle}\pm Q_{\blacktriangledown}$ | the two eigenvalues |
+| $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | a reduced biquaternion |
+| $\lambda_\pm=Q_{\mathrm{sc}}\pm Q_{\mathrm{vect}}$ | the two eigenvalues |
 | $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the two eigenprojections |
 | $\mathbb{B}_{\mathrm{red},\sigma\tau}$ | the Peirce corners |
 | $S_\pm=\mathbb{C}\Pi_\pm$ | the two spinor spaces |
 | $\mathsf M(\breve Q)$ | the matrix of multiplication by $\breve Q$ in the basis $(1,\vec u_{\mathrm r})$ |
 | $C$ | the change to the eigenbasis |
-| $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2$ | the reduced norm |
+| $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2$ | the reduced norm |
 
 ## Further Reading
 

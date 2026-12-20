@@ -4,7 +4,7 @@
 
 This article treats the unit sphere $S^3\subset\mathbb{C}^2$ and the map
 $$
-h:S^3\longrightarrow\mathbb{CP}^1,\qquad h(Q)=[Q_{\blacktriangle}:Q_{\blacktriangledown}],
+h:S^3\longrightarrow\mathbb{CP}^1,\qquad h(Q)=[Q_1:Q_2],
 $$
 the **Hopf map**. The map is a fibre bundle with fibre the circle $S^1$, its base is the two-sphere, its total space is the three-sphere, and its class generates $\pi_3(S^2)\cong\mathbb{Z}$. The article computes the bundle, the exact sequence of homotopy groups, the linking number of two fibres, and the identification $S^3\cong\mathrm{SU}(2)$.
 
@@ -18,7 +18,7 @@ The article is the third of the topological articles of the category. The topolo
 
 **Definition.** The **unit sphere** is
 $$
-S^3=\{Q=(Q_{\blacktriangle},Q_{\blacktriangledown})\in\mathbb{C}^2:\lVert Q\rVert=1\}.
+S^3=\{Q=(Q_1,Q_2)\in\mathbb{C}^2:\lVert Q\rVert=1\}.
 $$
 
 **Proposition (the manifold and its invariants).** The sphere $S^3$ is a compact, connected, simply connected smooth manifold of dimension $3$, with
@@ -61,22 +61,22 @@ The invariants are collected below.
 
 **Definition.** The **Hopf map** is
 $$
-h:S^3\longrightarrow\mathbb{CP}^1,\qquad h(Q)=[Q_{\blacktriangle}:Q_{\blacktriangledown}].
+h:S^3\longrightarrow\mathbb{CP}^1,\qquad h(Q)=[Q_1:Q_2].
 $$
 
-The map is well defined because $(Q_{\blacktriangle},Q_{\blacktriangledown})\neq(0,0)$ on $S^3$, and it is smooth because it is the restriction of the smooth quotient map $\mathbb{C}^2\setminus\{0\}\to\mathbb{CP}^1$. The base is homeomorphic to $S^2$ by *The Subspaces of $\mathbb{C}^2$*, and the identification is written
+The map is well defined because $(Q_1,Q_2)\neq(0,0)$ on $S^3$, and it is smooth because it is the restriction of the smooth quotient map $\mathbb{C}^2\setminus\{0\}\to\mathbb{CP}^1$. The base is homeomorphic to $S^2$ by *The Subspaces of $\mathbb{C}^2$*, and the identification is written
 $$
-\mathbb{CP}^1\longrightarrow S^2,\qquad [Q_{\blacktriangle}:Q_{\blacktriangledown}]\longmapsto\frac{Q_{\blacktriangle}}{Q_{\blacktriangledown}}\in\mathbb{C}\cup\{\infty\},
+\mathbb{CP}^1\longrightarrow S^2,\qquad [Q_1:Q_2]\longmapsto\frac{Q_1}{Q_2}\in\mathbb{C}\cup\{\infty\},
 $$
 with the value $\infty$ at $[1:0]$.
 
-**Proposition (the fibres).** For a unit vector $Q=(Q_{\blacktriangle},Q_{\blacktriangledown})\in S^3$, the fibre over $[Q_{\blacktriangle}:Q_{\blacktriangledown}]$ is
+**Proposition (the fibres).** For a unit vector $Q=(Q_1,Q_2)\in S^3$, the fibre over $[Q_1:Q_2]$ is
 $$
-h^{-1}([Q_{\blacktriangle}:Q_{\blacktriangledown}])=\{\lambda Q:\lambda\in\mathbb{C},\ \lvert\lambda\rvert=1\}\cong S^1.
+h^{-1}([Q_1:Q_2])=\{\lambda Q:\lambda\in\mathbb{C},\ \lvert\lambda\rvert=1\}\cong S^1.
 $$
 The fibres are the orbits of the action of $\mathrm{U}(1)$ on $S^3$ by scalar multiplication, and two fibres are either equal or disjoint.
 
-*Proof.* If $h(Q)=[Q_1]$, then $Q=\lambda Q_1$ for some $\lambda\in\mathbb{C}^{\times}$; the condition $\lVert Q\rVert=\lVert Q_1\rVert=1$ gives $\lvert\lambda\rvert=1$. Conversely, every $\lambda Q_1$ with $\lvert\lambda\rvert=1$ lies in $S^3$ and has the same class as $Q_1$. The action is free: $\lambda Q_1=Q_1$ with $Q_1\neq0$ forces $\lambda=1$.
+*Proof.* If $h(Q)=[P]$, then $Q=\lambda P$ for some $\lambda\in\mathbb{C}^{\times}$; the condition $\lVert Q\rVert=\lVert P\rVert=1$ gives $\lvert\lambda\rvert=1$. Conversely, every $\lambda P$ with $\lvert\lambda\rvert=1$ lies in $S^3$ and has the same class as $P$. The action is free: $\lambda P=P$ with $P\neq0$ forces $\lambda=1$.
 
 **Corollary (the quotient).** The map $h$ is the quotient map of the free action of $\mathrm{U}(1)$ on $S^3$, and
 $$
@@ -105,17 +105,17 @@ and these two circles lie in perpendicular complex coordinate planes of $\mathbb
 
 **Theorem (local trivializations).** Over the two standard charts
 $$
-U_2=\{[Q_{\blacktriangle}:Q_{\blacktriangledown}]:Q_{\blacktriangledown}\neq0\},\qquad U_1=\{[Q_{\blacktriangle}:Q_{\blacktriangledown}]:Q_{\blacktriangle}\neq0\},
+U_2=\{[Q_1:Q_2]:Q_2\neq0\},\qquad U_1=\{[Q_1:Q_2]:Q_1\neq0\},
 $$
-the map $h$ is trivial. On $U_2$, with $t=Q_{\blacktriangle}/Q_{\blacktriangledown}$, the map
+the map $h$ is trivial. On $U_2$, with $t=Q_1/Q_2$, the map
 $$
-\digamma_{\mathrm{map},2}:h^{-1}(U_2)\longrightarrow U_2\times S^1,\qquad \digamma_{\mathrm{map},2}(Q)=\left([Q_{\blacktriangle}:Q_{\blacktriangledown}],\frac{Q_{\blacktriangledown}}{\lvert Q_{\blacktriangledown}\rvert}\right),
+\digamma_{\mathrm{map},2}:h^{-1}(U_2)\longrightarrow U_2\times S^1,\qquad \digamma_{\mathrm{map},2}(Q)=\left([Q_1:Q_2],\frac{Q_2}{\lvert Q_2\rvert}\right),
 $$
 is a homeomorphism with inverse
 $$
 (t,\lambda)\longmapsto\frac{\lambda(t,1)}{\sqrt{1+\lvert t\rvert^2}}.
 $$
-On $U_1$, with $s=Q_{\blacktriangledown}/Q_{\blacktriangle}$, the analogous map uses $Q_{\blacktriangle}/\lvert Q_{\blacktriangle}\rvert$. On the overlap, the transition function is
+On $U_1$, with $s=Q_2/Q_1$, the analogous map uses $Q_1/\lvert Q_1\rvert$. On the overlap, the transition function is
 $$
 g_{12}(t)=\frac{t}{\lvert t\rvert}\in\mathrm{U}(1).
 $$
@@ -124,7 +124,7 @@ $$
 
 **Corollary (the structure group).** The Hopf map is a principal $\mathrm{U}(1)$-bundle, with the action
 $$
-(Q_{\blacktriangle},Q_{\blacktriangledown})\cdot\lambda=(\lambda Q_{\blacktriangle},\lambda Q_{\blacktriangledown}),\qquad \lvert\lambda\rvert=1.
+(Q_1,Q_2)\cdot\lambda=(\lambda Q_1,\lambda Q_2),\qquad \lvert\lambda\rvert=1.
 $$
 
 *Proof.* The local trivializations are equivariant for the action, and the action is free and transitive on each fibre.
@@ -225,9 +225,9 @@ have linking number $1$.
 
 *Proof.* The set
 $$
-\Sigma=\{(Q_{\blacktriangle},Q_{\blacktriangledown})\in S^3:\operatorname{Im}Q_{\blacktriangledown}=0,\ \operatorname{Re}Q_{\blacktriangledown}\ge0\}
+\Sigma=\{(Q_1,Q_2)\in S^3:\operatorname{Im}Q_2=0,\ \operatorname{Re}Q_2\ge0\}
 $$
-is a closed disk: it is the graph of $Q_{\blacktriangledown}=\sqrt{1-\lvert Q_{\blacktriangle}\rvert^2}$ over the closed unit disk in the $Q_{\blacktriangle}$-plane. Its boundary is $C_1$. The circle $C_2$ meets $\Sigma$ exactly at the point $(0,1)$: a point of $C_2$ has $Q_{\blacktriangle}=0$ and $Q_{\blacktriangledown}=e^{i\theta}$, and the conditions $\operatorname{Im}Q_{\blacktriangledown}=0$, $\operatorname{Re}Q_{\blacktriangledown}\ge0$ leave $\theta=0$. The intersection is transverse, since the tangent plane of $\Sigma$ at $(0,1)$ is $\{(v,0):v\in\mathbb{C}\}$ and the tangent line of $C_2$ is $\{(0,it):t\in\mathbb{R}\}$, which meet only at $0$. The intersection number is therefore $\pm1$, and with the orientations induced by increasing $\theta$ on both circles it is $+1$.
+is a closed disk: it is the graph of $Q_2=\sqrt{1-\lvert Q_1\rvert^2}$ over the closed unit disk in the $Q_1$-plane. Its boundary is $C_1$. The circle $C_2$ meets $\Sigma$ exactly at the point $(0,1)$: a point of $C_2$ has $Q_1=0$ and $Q_2=e^{i\theta}$, and the conditions $\operatorname{Im}Q_2=0$, $\operatorname{Re}Q_2\ge0$ leave $\theta=0$. The intersection is transverse, since the tangent plane of $\Sigma$ at $(0,1)$ is $\{(v,0):v\in\mathbb{C}\}$ and the tangent line of $C_2$ is $\{(0,it):t\in\mathbb{R}\}$, which meet only at $0$. The intersection number is therefore $\pm1$, and with the orientations induced by increasing $\theta$ on both circles it is $+1$.
 
 **Theorem (any two fibres).** Any two distinct fibres of $h$ have linking number $1$.
 
@@ -289,7 +289,7 @@ The right action is free, its orbits are the fibres of $q\mapsto qiq^{-1}$, and 
 
 ## Summary
 
-The unit sphere $S^3\subset\mathbb{C}^2$ is a compact, connected, simply connected three-manifold, with $H_3=\mathbb{Z}$ and $\pi_3=\mathbb{Z}$. The Hopf map $h(Q)=[Q_{\blacktriangle}:Q_{\blacktriangledown}]$ sends $S^3$ onto $\mathbb{CP}^1\cong S^2$, and its fibre over a point is the circle of unit multiples of a representative, so the fibres are the orbits of the free $\mathrm{U}(1)$ action by scalar multiplication. The map is a principal $\mathrm{U}(1)$-bundle, locally trivial over the two standard charts, with transition function $t/\lvert t\rvert$ of winding number $1$; it is the unit sphere bundle of the tautological line bundle, its first Chern class is a generator, and the bundle is not trivial because $S^3$ is simply connected and $S^2\times S^1$ is not.
+The unit sphere $S^3\subset\mathbb{C}^2$ is a compact, connected, simply connected three-manifold, with $H_3=\mathbb{Z}$ and $\pi_3=\mathbb{Z}$. The Hopf map $h(Q)=[Q_1:Q_2]$ sends $S^3$ onto $\mathbb{CP}^1\cong S^2$, and its fibre over a point is the circle of unit multiples of a representative, so the fibres are the orbits of the free $\mathrm{U}(1)$ action by scalar multiplication. The map is a principal $\mathrm{U}(1)$-bundle, locally trivial over the two standard charts, with transition function $t/\lvert t\rvert$ of winding number $1$; it is the unit sphere bundle of the tautological line bundle, its first Chern class is a generator, and the bundle is not trivial because $S^3$ is simply connected and $S^2\times S^1$ is not.
 
 The exact sequence of the fibration gives $\pi_1(S^2)=0$, $\pi_2(S^2)=\mathbb{Z}$ and $\pi_3(S^2)=\mathbb{Z}$, the last generated by the Hopf map, whose Hopf invariant is $1$. The fibres are linked circles: the standard pair has linking number $1$, and the $\mathrm{GL}_2(\mathbb{C})$ action, which is orientation-preserving and $2$-transitive on the base, carries any pair of distinct fibres to the standard pair. The sphere is the Lie group $\mathrm{SU}(2)$ of unit quaternions, and in that model the Hopf map is $q\mapsto qiq^{-1}$, the quotient of $\mathrm{SU}(2)$ by the diagonal circle.
 
@@ -298,7 +298,7 @@ The exact sequence of the fibration gives $\pi_1(S^2)=0$, $\pi_2(S^2)=\mathbb{Z}
 | Symbol | Meaning |
 |---|---|
 | $S^3=\{Q\in\mathbb{C}^2:\lVert Q\rVert=1\}$ | the unit sphere |
-| $h(Q)=[Q_{\blacktriangle}:Q_{\blacktriangledown}]$ | the Hopf map $S^3\to\mathbb{CP}^1$ |
+| $h(Q)=[Q_1:Q_2]$ | the Hopf map $S^3\to\mathbb{CP}^1$ |
 | $C_1=\{(\lambda,0):\lvert\lambda\rvert=1\}$ | the fibre over $[1:0]$ |
 | $C_2=\{(0,\lambda):\lvert\lambda\rvert=1\}$ | the fibre over $[0:1]$ |
 | $\mathrm{U}(1)$ | the structure group, acting by scalar multiplication |
@@ -309,7 +309,7 @@ The exact sequence of the fibration gives $\pi_1(S^2)=0$, $\pi_2(S^2)=\mathbb{Z}
 
 ## Further Reading
 
-- [Duo-Complex Numbers](duo-complex-numbers.html), the entry point of the category, for the space, its two scalar structures and the complex structure.
+- [The Complex Two-Dimensional Space](the-complex-two-dimensional-space.html), the entry point of the category, for the space, its two scalar structures and the complex structure.
 - [The Topology of $\mathbb{C}^2$](the-topology-of-c2.html), the earlier article, for the sphere as a topological space.
 - [The Compactifications of $\mathbb{C}^2$](the-compactifications-of-c2.html), the previous article, for the Hopf map as the attaching map at infinity.
 - [The Subspaces of $\mathbb{C}^2$](the-subspaces-of-c2.html), for the projective line and the complex directions.

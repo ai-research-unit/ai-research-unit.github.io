@@ -62,10 +62,10 @@ A **root of $+1$** is an element $Ζ\in\mathbb{B}_{\mathrm{red}}$ with $Ζ^{2}=1
 Write the root in the idempotent coordinates,
 
 $$
-Ζ=Ζ_{+}\Pi_{+}+Ζ_{-}\Pi_{-},\qquad Ζ_{\pm}=Ζ_{\blacktriangle}\pmΖ_{\blacktriangledown},
+Ζ=Ζ_{+}\Pi_{+}+Ζ_{-}\Pi_{-},\qquad Ζ_{\pm}=Ζ_{\mathrm{sc}}\pmΖ_{\mathrm{vect}},
 $$
 
-with $Ζ_{\blacktriangle},Ζ_{\blacktriangledown}\in\mathbb{C}$. Because the product is componentwise in the idempotent basis and $\Pi_{\pm}^{2}=\Pi_{\pm}$, $\Pi_{+}\Pi_{-}=0$, the square is
+with $Ζ_{\mathrm{sc}},Ζ_{\mathrm{vect}}\in\mathbb{C}$. Because the product is componentwise in the idempotent basis and $\Pi_{\pm}^{2}=\Pi_{\pm}$, $\Pi_{+}\Pi_{-}=0$, the square is
 
 $$
 Ζ^{2}=Ζ_{+}^{2}\Pi_{+}+Ζ_{-}^{2}\Pi_{-}.
@@ -89,10 +89,10 @@ There is no coupling between the two coordinates: the root problem splits into t
 **Remark (the coordinate form).** In the basis $1,\vec u_{\mathrm r}$ the same equations read
 
 $$
-Ζ_{\blacktriangle}^{2}+Ζ_{\blacktriangledown}^{2}=1,\qquad 2Ζ_{\blacktriangle}Ζ_{\blacktriangledown}=0,
+Ζ_{\mathrm{sc}}^{2}+Ζ_{\mathrm{vect}}^{2}=1,\qquad 2Ζ_{\mathrm{sc}}Ζ_{\mathrm{vect}}=0,
 $$
 
-because $Ζ^{2}=(Ζ_{\blacktriangle}^{2}+Ζ_{\blacktriangledown}^{2})+2Ζ_{\blacktriangle}Ζ_{\blacktriangledown}i\vec u_{\mathrm r}$. Over $\mathbb{C}$ the second equation forces $Ζ_{\blacktriangle}=0$ or $Ζ_{\blacktriangledown}=0$; the first then gives $Ζ_{\blacktriangle}=\pm1$ with $Ζ_{\blacktriangledown}=0$, or $Ζ_{\blacktriangle}=0$ with $Ζ_{\blacktriangledown}=\pm1$. The four solutions are $\pm1$ and $\pm i\vec u_{\mathrm r}$.
+because $Ζ^{2}=(Ζ_{\mathrm{sc}}^{2}+Ζ_{\mathrm{vect}}^{2})+2Ζ_{\mathrm{sc}}Ζ_{\mathrm{vect}}i\vec u_{\mathrm r}$. Over $\mathbb{C}$ the second equation forces $Ζ_{\mathrm{sc}}=0$ or $Ζ_{\mathrm{vect}}=0$; the first then gives $Ζ_{\mathrm{sc}}=\pm1$ with $Ζ_{\mathrm{vect}}=0$, or $Ζ_{\mathrm{sc}}=0$ with $Ζ_{\mathrm{vect}}=\pm1$. The four solutions are $\pm1$ and $\pm i\vec u_{\mathrm r}$.
 
 ### The Trivial Roots
 
@@ -336,7 +336,7 @@ $$
 
 and there are no others.
 
-**Proof.** In the idempotent coordinates the equation is the pair $Q_{+}^{2}=Q_{+}$ and $Q_{-}^{2}=Q_{-}$; a complex number satisfies $z^{2}=z$ if and only if $z=0$ or $z=1$. The four pairs $(Q_{+},Q_{-})$ give, by $Q_{\blacktriangle}=\tfrac12(Q_{+}+Q_{-})$ and $Q_{\blacktriangledown}=\tfrac12(Q_{+}-Q_{-})$,
+**Proof.** In the idempotent coordinates the equation is the pair $Q_{+}^{2}=Q_{+}$ and $Q_{-}^{2}=Q_{-}$; a complex number satisfies $z^{2}=z$ if and only if $z=0$ or $z=1$. The four pairs $(Q_{+},Q_{-})$ give, by $Q_{\mathrm{sc}}=\tfrac12(Q_{+}+Q_{-})$ and $Q_{\mathrm{vect}}=\tfrac12(Q_{+}-Q_{-})$,
 
 $$
 (0,0)\to \Pi=0,\quad (1,1)\to \Pi=1,\quad (1,0)\to \Pi=\Pi_{+},\quad (0,1)\to \Pi=\Pi_{-}.
@@ -437,7 +437,7 @@ The identity $P_{+}+P_{-}=\mathrm{id}$ is the **resolution of the identity**, an
 The decomposition of a general element reads
 
 $$
-\breve Q=P_{+}(\breve Q)+P_{-}(\breve Q)=(Q_{\blacktriangle}+Q_{\blacktriangledown})\Pi_{+}+(Q_{\blacktriangle}-Q_{\blacktriangledown})\Pi_{-},
+\breve Q=P_{+}(\breve Q)+P_{-}(\breve Q)=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})\Pi_{+}+(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})\Pi_{-},
 $$
 
 the idempotent coordinates of *Reduced Biquaternion Space*. The Peirce decomposition of a pair of idempotents, with the four subspaces $\Pi\mathbb{B}_{\mathrm{red}}\Pi$, $\Pi\mathbb{B}_{\mathrm{red}}(1-\Pi)$, $(1-\Pi)\mathbb{B}_{\mathrm{red}}\Pi$ and $(1-\Pi)\mathbb{B}_{\mathrm{red}}(1-\Pi)$, is *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*; here only the two projections and the two lines they carry are read.
@@ -550,7 +550,7 @@ $$
 
 Each root $Ζ$ of $+1$ carries the two idempotents $\Pi_{+}(Ζ)=\tfrac12(1+Ζ)$ and $\Pi_{-}(Ζ)=\tfrac12(1-Ζ)=1-\Pi_{+}(Ζ)$, a complete orthogonal pair whose difference is the root; the **halving map** $H(Ζ)=\tfrac12(1+Ζ)$ is a bijection from the roots of $+1$ onto the idempotents, with inverse $H^{-1}(\Pi)=2\Pi-1$, and the class $\{Ζ,-Ζ\}$ gives the same unordered pair. The four roots give the two unordered pairs $\{0,1\}$ and $\{\Pi_{+},\Pi_{-}\}$.
 
-Each idempotent $\Pi$ carries the projector $P_{\Pi}(\breve Q)=\Pi\breve Q$, with $P_{\Pi}^{2}=P_{\Pi}$, $P_{+}+P_{-}=\mathrm{id}$ and $P_{+}P_{-}=0$; the explicit projections are $P_{+}(\breve Q)=(Q_{\blacktriangle}+Q_{\blacktriangledown})\Pi_{+}$ and $P_{-}(\breve Q)=(Q_{\blacktriangle}-Q_{\blacktriangledown})\Pi_{-}$, and they give the resolution of the identity and the decomposition $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_{+}\oplus\mathbb{C}\Pi_{-}$. The two lines are the two minimal ideals, and the standard pair is central, primitive and complete. The trivial idempotents are Hermitian, fixed by the star, and the non-trivial ones are non-Hermitian, exchanged by it. The non-trivial idempotents are the primitive zero divisors, and every zero divisor is a nonzero complex multiple of one of them. The **tessarine sign** and the **star** both exchange the two non-trivial idempotents, $\Pi_{\mathrm{ts},+}=\Pi_{-}=\Pi_{+}^{*}$ and $\Pi_{\mathrm{ts},-}=\Pi_{+}=\Pi_{-}^{*}$, while only the bar fixes each idempotent, $\overline{\Pi_{+}}=\Pi_{+}$ and $\overline{\Pi_{-}}=\Pi_{-}$.
+Each idempotent $\Pi$ carries the projector $P_{\Pi}(\breve Q)=\Pi\breve Q$, with $P_{\Pi}^{2}=P_{\Pi}$, $P_{+}+P_{-}=\mathrm{id}$ and $P_{+}P_{-}=0$; the explicit projections are $P_{+}(\breve Q)=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})\Pi_{+}$ and $P_{-}(\breve Q)=(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})\Pi_{-}$, and they give the resolution of the identity and the decomposition $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_{+}\oplus\mathbb{C}\Pi_{-}$. The two lines are the two minimal ideals, and the standard pair is central, primitive and complete. The trivial idempotents are Hermitian, fixed by the star, and the non-trivial ones are non-Hermitian, exchanged by it. The non-trivial idempotents are the primitive zero divisors, and every zero divisor is a nonzero complex multiple of one of them. The **tessarine sign** and the **star** both exchange the two non-trivial idempotents, $\Pi_{\mathrm{ts},+}=\Pi_{-}=\Pi_{+}^{*}$ and $\Pi_{\mathrm{ts},-}=\Pi_{+}=\Pi_{-}^{*}$, while only the bar fixes each idempotent, $\overline{\Pi_{+}}=\Pi_{+}$ and $\overline{\Pi_{-}}=\Pi_{-}$.
 
 ## Summary of Notation
 

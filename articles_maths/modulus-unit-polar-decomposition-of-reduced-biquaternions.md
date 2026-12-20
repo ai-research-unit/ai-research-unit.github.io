@@ -32,7 +32,7 @@ $$
 
 taken in the cone $P$, the unit factor being $u=\breve M_{\mathrm{mod}}^{-1}\breve Q$, which satisfies $u\bar u=1$. In the complex algebra the same formulas read $\varrho=\sqrt{Q\bar Q}$ and $u=Q/\varrho$; the difference is that the positive square root now lives in a two-dimensional cone, not in a ray, and that the unit factor runs on a two-torus, not on a circle.
 
-In the coordinates $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ the two circular components are the two complex numbers $Q_{+}$ and $Q_{-}$. The modulus–unit decomposition is therefore a pair of complex modulus–unit decompositions, written in the algebra. This is the source of every difference from the complex case: the modulus is doubled, the phase is doubled, the unit factor is a torus, and the failure set is the union of two real two-planes rather than the origin alone.
+In the coordinates $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ the two circular components are the two complex numbers $Q_{+}$ and $Q_{-}$. The modulus–unit decomposition is therefore a pair of complex modulus–unit decompositions, written in the algebra. This is the source of every difference from the complex case: the modulus is doubled, the phase is doubled, the unit factor is a torus, and the failure set is the union of two real two-planes rather than the origin alone.
 
 The decomposition is the algebraic member of the three polar decompositions of the algebra. The modulus–unit form, treated here, uses the bar, the positive square root and the unit torus, and chooses no coordinate on the torus. The rational-chart form puts the Cayley coordinate on each circle of the torus, and is developed in *Rational-Chart Polar Decomposition of Reduced Biquaternions*. The exponential form puts the Lie-algebra coordinate on the torus, and is developed in *Polar Decomposition of Reduced Biquaternions*.
 
@@ -44,22 +44,22 @@ Every numerical value displayed below was recomputed in double precision.
 
 ### The Norm and the Modulus
 
-Let $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ with $Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{C}$. The **bar** is the involution
+Let $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ with $Q_{\mathrm{sc}},Q_{\mathrm{vect}}\in\mathbb{C}$. The **bar** is the involution
 
 $$
-\overline{Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}}=\bar Q_{\blacktriangle}+i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}.
+\overline{Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}}=\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}.
 $$
 
 It fixes $1$ and $i\vec u_{\mathrm r}$ and negates $i$ and $-\vec u_{\mathrm r}$. The algebra carries two quadratic norms. The **reduced norm** is
 
 $$
-\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=Q_{+}Q_{-},
+\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2=Q_{+}Q_{-},
 $$
 
-complex-valued, multiplicative, and vanishing exactly on the two complex lines $Q_{\blacktriangle}=Q_{\blacktriangledown}$ and $Q_{\blacktriangle}=-Q_{\blacktriangledown}$, that is on the zero divisors. The **squared Euclidean norm** is
+complex-valued, multiplicative, and vanishing exactly on the two complex lines $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ and $Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}$, that is on the zero divisors. The **squared Euclidean norm** is
 
 $$
-\langle\breve Q\rangle_{\mathrm{ts}*}=|Q_{\blacktriangle}|^2+|Q_{\blacktriangledown}|^2,
+\langle\breve Q\rangle_{\mathrm{ts}*}=|Q_{\mathrm{sc}}|^2+|Q_{\mathrm{vect}}|^2,
 $$
 
 real and positive definite. Neither form is the modulus: the first is complex and vanishes on the zero divisors, the second is real but is not multiplicative.
@@ -67,15 +67,15 @@ real and positive definite. Neither form is the modulus: the first is complex an
 The product $\breve Q\bar{\breve Q}$ is computed from the bar:
 
 $$
-\breve Q\bar{\breve Q}=(Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown})(\bar Q_{\blacktriangle}+i\vec u_{\mathrm r}\bar Q_{\blacktriangledown})
-=\bigl(|Q_{\blacktriangle}|^2+|Q_{\blacktriangledown}|^2\bigr)+2i\vec u_{\mathrm r}\operatorname{Re}(Q_{\blacktriangle}\bar Q_{\blacktriangledown})
+\breve Q\bar{\breve Q}=(Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}})(\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}})
+=\bigl(|Q_{\mathrm{sc}}|^2+|Q_{\mathrm{vect}}|^2\bigr)+2i\vec u_{\mathrm r}\operatorname{Re}(Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}})
 =q+i\vec u_{\mathrm r}q',
 $$
 
-with $q=|Q_{\blacktriangle}|^2+|Q_{\blacktriangledown}|^2$ and $q'=2\operatorname{Re}(Q_{\blacktriangle}\bar Q_{\blacktriangledown})$. The key identity is
+with $q=|Q_{\mathrm{sc}}|^2+|Q_{\mathrm{vect}}|^2$ and $q'=2\operatorname{Re}(Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}})$. The key identity is
 
 $$
-q^2-q'{}^2=|Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2|^2=|\langle\breve Q\rangle_{\mathrm{ts}}|^2.
+q^2-q'{}^2=|Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2|^2=|\langle\breve Q\rangle_{\mathrm{ts}}|^2.
 $$
 
 For an invertible element the right side is positive, so $q>|q'|$, and $\breve Q\bar{\breve Q}$ lies in the positive cone
@@ -126,7 +126,7 @@ $$
 (x+y)^2=x^2+y^2+2xy=q+q'=|Q_{+}|^2,
 $$
 
-because $|Q_{+}|^2=|Q_{\blacktriangle}|^2+|Q_{\blacktriangledown}|^2+2\operatorname{Re}(Q_{\blacktriangle}\bar Q_{\blacktriangledown})=q+q'$; and similarly $(x-y)^2=q-q'=|Q_{-}|^2$. Both $x\pm y$ are positive because $x>|y|$, so $\varrho_\pm=|Q_{\pm}|$. The product is $\varrho_+\varrho_-=x^2-y^2=\sqrt{q^2-q'{}^2}$. The parametrisation is the identity $\cosh\theta_{\mathrm{bst}}\pm\sinh\theta_{\mathrm{bst}}=e^{\pm\theta_{\mathrm{bst}}}$ applied to $\varrho_\pm=\varrho e^{\pm\theta_{\mathrm{bst}}}$.
+because $|Q_{+}|^2=|Q_{\mathrm{sc}}|^2+|Q_{\mathrm{vect}}|^2+2\operatorname{Re}(Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}})=q+q'$; and similarly $(x-y)^2=q-q'=|Q_{-}|^2$. Both $x\pm y$ are positive because $x>|y|$, so $\varrho_\pm=|Q_{\pm}|$. The product is $\varrho_+\varrho_-=x^2-y^2=\sqrt{q^2-q'{}^2}$. The parametrisation is the identity $\cosh\theta_{\mathrm{bst}}\pm\sinh\theta_{\mathrm{bst}}=e^{\pm\theta_{\mathrm{bst}}}$ applied to $\varrho_\pm=\varrho e^{\pm\theta_{\mathrm{bst}}}$.
 
 The modulus therefore carries two positive scales, $\varrho_+$ and $\varrho_-$. The reduced norm sees only their product $\varrho_+\varrho_-$, and the Euclidean norm only their sum of squares $\varrho_+^2+\varrho_-^2$; neither form distinguishes the two scales from their interchange, and the pair carries the sign of the boost, which both forms lose. No scalar modulus exists, and the modulus is genuinely two-dimensional.
 
@@ -153,7 +153,7 @@ $$
 
 It is a group under multiplication: if $u\bar u=v\bar v=1$ then $(uv)\overline{(uv)}=uv\bar u\bar v=1$, and the inverse of $u$ is $\bar u$. It is closed and bounded in $\mathbb{B}_{\mathrm{red}}\cong\mathbb{R}^4$, hence compact.
 
-**Proposition (the torus as a product of two circles).** Let $u=u_{\blacktriangle}+i\vec u_{\mathrm r}u_{\blacktriangledown}$. Then
+**Proposition (the torus as a product of two circles).** Let $u=u_{\mathrm{sc}}+i\vec u_{\mathrm r}u_{\mathrm{vect}}$. Then
 
 $$
 u\bar u=1\quad\Longleftrightarrow\quad |u_{+}|=|u_{-}|=1.
@@ -168,22 +168,22 @@ $$
 is a bijection from $T^2$ onto $S^1\times S^1$, with inverse
 
 $$
-u_{\blacktriangle}=\frac{u_{+}+u_{-}}{2},\qquad u_{\blacktriangledown}=\frac{u_{+}-u_{-}}{2},\qquad u_{+}=u_{\blacktriangle}+u_{\blacktriangledown},\quad u_{-}=u_{\blacktriangle}-u_{\blacktriangledown}.
+u_{\mathrm{sc}}=\frac{u_{+}+u_{-}}{2},\qquad u_{\mathrm{vect}}=\frac{u_{+}-u_{-}}{2},\qquad u_{+}=u_{\mathrm{sc}}+u_{\mathrm{vect}},\quad u_{-}=u_{\mathrm{sc}}-u_{\mathrm{vect}}.
 $$
 
-*Proof.* From the computation of $u\bar u$, the condition $u\bar u=1$ is $|u_{\blacktriangle}|^2+|u_{\blacktriangledown}|^2=1$ and $\operatorname{Re}(u_{\blacktriangle}\bar u_{\blacktriangledown})=0$. Then
+*Proof.* From the computation of $u\bar u$, the condition $u\bar u=1$ is $|u_{\mathrm{sc}}|^2+|u_{\mathrm{vect}}|^2=1$ and $\operatorname{Re}(u_{\mathrm{sc}}\bar u_{\mathrm{vect}})=0$. Then
 
 $$
-|u_{\pm}|^2=|u_{\blacktriangle}|^2+|u_{\blacktriangledown}|^2\pm2\operatorname{Re}(u_{\blacktriangle}\bar u_{\blacktriangledown})=1.
+|u_{\pm}|^2=|u_{\mathrm{sc}}|^2+|u_{\mathrm{vect}}|^2\pm2\operatorname{Re}(u_{\mathrm{sc}}\bar u_{\mathrm{vect}})=1.
 $$
 
-Conversely, if $|u_{+}|=|u_{-}|=1$, adding the two squared identities gives $2(|u_{\blacktriangle}|^2+|u_{\blacktriangledown}|^2)=2$ and subtracting gives $4\operatorname{Re}(u_{\blacktriangle}\bar u_{\blacktriangledown})=0$, so $u\bar u=1$. The inverse formula is the linear change $(u_{\blacktriangle},u_{\blacktriangledown})\leftrightarrow(u_{+},u_{-})$.
+Conversely, if $|u_{+}|=|u_{-}|=1$, adding the two squared identities gives $2(|u_{\mathrm{sc}}|^2+|u_{\mathrm{vect}}|^2)=2$ and subtracting gives $4\operatorname{Re}(u_{\mathrm{sc}}\bar u_{\mathrm{vect}})=0$, so $u\bar u=1$. The inverse formula is the linear change $(u_{\mathrm{sc}},u_{\mathrm{vect}})\leftrightarrow(u_{+},u_{-})$.
 
-The torus is therefore the product of the two circles $|u_{+}|=1$ and $|u_{-}|=1$, and it is two-dimensional. In the coordinates $(u_{\blacktriangle},u_{\blacktriangledown})\in\mathbb{C}^2\cong\mathbb{R}^4$ it is described by the single complex equation $u\bar u=1$, that is by the two real equations $|u_{\blacktriangle}|^2+|u_{\blacktriangledown}|^2=1$ and $\operatorname{Re}(u_{\blacktriangle}\bar u_{\blacktriangledown})=0$.
+The torus is therefore the product of the two circles $|u_{+}|=1$ and $|u_{-}|=1$, and it is two-dimensional. In the coordinates $(u_{\mathrm{sc}},u_{\mathrm{vect}})\in\mathbb{C}^2\cong\mathbb{R}^4$ it is described by the single complex equation $u\bar u=1$, that is by the two real equations $|u_{\mathrm{sc}}|^2+|u_{\mathrm{vect}}|^2=1$ and $\operatorname{Re}(u_{\mathrm{sc}}\bar u_{\mathrm{vect}})=0$.
 
-**Proposition (the torus is not a norm-one set).** The reduced-norm-one set $\{\breve Q:\langle\breve Q\rangle_{\mathrm{ts}}=1\}$ is $\{Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=1\}$, a complex quadric of real dimension two, non-compact. The Euclidean unit sphere $S^3=\{\langle\breve Q\rangle_{\mathrm{ts}*}=1\}$ contains the zero divisor $Q_{\blacktriangle}=Q_{\blacktriangledown}=1/\sqrt2$, and is not a group. The unit factor is the bar-unitary torus, neither the reduced-norm-one set nor the Euclidean sphere.
+**Proposition (the torus is not a norm-one set).** The reduced-norm-one set $\{\breve Q:\langle\breve Q\rangle_{\mathrm{ts}}=1\}$ is $\{Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2=1\}$, a complex quadric of real dimension two, non-compact. The Euclidean unit sphere $S^3=\{\langle\breve Q\rangle_{\mathrm{ts}*}=1\}$ contains the zero divisor $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}=1/\sqrt2$, and is not a group. The unit factor is the bar-unitary torus, neither the reduced-norm-one set nor the Euclidean sphere.
 
-*Proof.* The reduced-norm-one set is the level set of a holomorphic function, of real dimension two; it contains the unbounded curve $Q_{\blacktriangle}=\cosh t$, $Q_{\blacktriangledown}=\sinh t$. The point $Q_{\blacktriangle}=Q_{\blacktriangledown}=1/\sqrt2$ lies on $S^3$ and is a zero divisor, since $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=0$. The bar-unitary set is compact and closed under multiplication by the proposition above.
+*Proof.* The reduced-norm-one set is the level set of a holomorphic function, of real dimension two; it contains the unbounded curve $Q_{\mathrm{sc}}=\cosh t$, $Q_{\mathrm{vect}}=\sinh t$. The point $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}=1/\sqrt2$ lies on $S^3$ and is a zero divisor, since $Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2=0$. The bar-unitary set is compact and closed under multiplication by the proposition above.
 
 The three sets coincide only in the complex algebra, where the norm is definite and the unit factor is one circle. Here the reduced norm is complex, the Euclidean norm is not multiplicative, and only the bar-unitary condition gives a compact group.
 
@@ -211,13 +211,13 @@ The pair $(\breve M_{\mathrm{mod}},u)$ is unique. This is a statement about the 
 
 $$
 \boxed{\;
-\{Q_{\blacktriangle}^2=Q_{\blacktriangledown}^2\}=\{Q_{\blacktriangle}=Q_{\blacktriangledown}\}\cup\{Q_{\blacktriangle}=-Q_{\blacktriangledown}\}
+\{Q_{\mathrm{sc}}^2=Q_{\mathrm{vect}}^2\}=\{Q_{\mathrm{sc}}=Q_{\mathrm{vect}}\}\cup\{Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}\}
 \;},
 $$
 
 the union of the two complex lines $\mathbb{C}(1+i\vec u_{\mathrm r})$ and $\mathbb{C}(1-i\vec u_{\mathrm r})$, each of real dimension two. The failure set has real codimension two, as the origin does in $\mathbb{C}$.
 
-*Proof.* The construction uses $\breve M_{\mathrm{mod}}\in P$, which requires $q^2-q'{}^2>0$, that is $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2\neq0$. The vanishing of $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2$ is the vanishing of $Q_{+}Q_{-}$, the two lines named.
+*Proof.* The construction uses $\breve M_{\mathrm{mod}}\in P$, which requires $q^2-q'{}^2>0$, that is $Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2\neq0$. The vanishing of $Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2$ is the vanishing of $Q_{+}Q_{-}$, the two lines named.
 
 ## The Group of Invertibles and the Torus
 
@@ -301,7 +301,7 @@ $$
 
 in it. The sphere is three-dimensional and the torus is two-dimensional; the remaining direction is the difference $|u_{+}|-|u_{-}|$, which the torus sets to zero.
 
-*Proof.* On $T^2$ one has $|u_{+}|=|u_{-}|=1$ and $|u_{\blacktriangle}|^2+|u_{\blacktriangledown}|^2=1$, so $T^2\subset S^3$. Conversely, on $S^3$ one has $|u_{+}|^2+|u_{-}|^2=2(|u_{\blacktriangle}|^2+|u_{\blacktriangledown}|^2)=2$, so the single equation $|u_{+}|=|u_{-}|$ forces both moduli to be $1$, which is the torus. The remaining direction is the difference of the two moduli.
+*Proof.* On $T^2$ one has $|u_{+}|=|u_{-}|=1$ and $|u_{\mathrm{sc}}|^2+|u_{\mathrm{vect}}|^2=1$, so $T^2\subset S^3$. Conversely, on $S^3$ one has $|u_{+}|^2+|u_{-}|^2=2(|u_{\mathrm{sc}}|^2+|u_{\mathrm{vect}}|^2)=2$, so the single equation $|u_{+}|=|u_{-}|$ forces both moduli to be $1$, which is the torus. The remaining direction is the difference of the two moduli.
 
 ### Multiplication, Powers and Roots
 
@@ -350,10 +350,10 @@ The algebra is the direct sum $\mathbb{B}_{\mathrm{red}}=\mathbb{R}\{1,i\vec u_{
 
 ### The Roots of Plus One, Zero and Minus One
 
-Let $\breve R=R_{\blacktriangle}+i\vec u_{\mathrm r}R_{\blacktriangledown}$ with $R_{\blacktriangle},R_{\blacktriangledown}\in\mathbb{C}$. Then
+Let $\breve R=R_{\mathrm{sc}}+i\vec u_{\mathrm r}R_{\mathrm{vect}}$ with $R_{\mathrm{sc}},R_{\mathrm{vect}}\in\mathbb{C}$. Then
 
 $$
-\breve R^2=(R_{\blacktriangle}^2+R_{\blacktriangledown}^2)+2R_{\blacktriangle}R_{\blacktriangledown}\,i\vec u_{\mathrm r}.
+\breve R^2=(R_{\mathrm{sc}}^2+R_{\mathrm{vect}}^2)+2R_{\mathrm{sc}}R_{\mathrm{vect}}\,i\vec u_{\mathrm r}.
 $$
 
 The three scalar equations are solved directly.
@@ -364,7 +364,7 @@ The three scalar equations are solved directly.
 | $\breve R^2=0$ | $0$ | — | $\{1\}$ |
 | $\breve R^2=+1$ | $\pm1,\ \pm i\vec u_{\mathrm r}$ | $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ | $\mathbb{R}_{>0}$ for $\pm1$; the future branch of the hyperbola for $\pm i\vec u_{\mathrm r}$ |
 
-For $\breve R^2=-1$ the equations are $R_{\blacktriangle}^2+R_{\blacktriangledown}^2=-1$ and $R_{\blacktriangle}R_{\blacktriangledown}=0$. If $R_{\blacktriangle}=0$ then $R_{\blacktriangledown}^2=-1$, so $R_{\blacktriangledown}=\pm i$ and $\breve R=\mp \vec u_{\mathrm r}$; if $R_{\blacktriangledown}=0$ then $R_{\blacktriangle}=\pm i$ and $\breve R=\pm i$. The four roots are the two scalar imaginary units and the two $-\vec u_{\mathrm r}$ directions. For $\breve R^2=+1$ the same computation with $R_{\blacktriangle}^2+R_{\blacktriangledown}^2=1$ gives $R_{\blacktriangle}=\pm1$ or $R_{\blacktriangledown}=\pm1$, that is $\breve R=\pm1$ or $\breve R=\pm i\vec u_{\mathrm r}$. For $\breve R^2=0$ the equations $R_{\blacktriangle}^2+R_{\blacktriangledown}^2=0$ and $R_{\blacktriangle}R_{\blacktriangledown}=0$ force $R_{\blacktriangle}=R_{\blacktriangledown}=0$, so the algebra has no nilpotent direction.
+For $\breve R^2=-1$ the equations are $R_{\mathrm{sc}}^2+R_{\mathrm{vect}}^2=-1$ and $R_{\mathrm{sc}}R_{\mathrm{vect}}=0$. If $R_{\mathrm{sc}}=0$ then $R_{\mathrm{vect}}^2=-1$, so $R_{\mathrm{vect}}=\pm i$ and $\breve R=\mp \vec u_{\mathrm r}$; if $R_{\mathrm{vect}}=0$ then $R_{\mathrm{sc}}=\pm i$ and $\breve R=\pm i$. The four roots are the two scalar imaginary units and the two $-\vec u_{\mathrm r}$ directions. For $\breve R^2=+1$ the same computation with $R_{\mathrm{sc}}^2+R_{\mathrm{vect}}^2=1$ gives $R_{\mathrm{sc}}=\pm1$ or $R_{\mathrm{vect}}=\pm1$, that is $\breve R=\pm1$ or $\breve R=\pm i\vec u_{\mathrm r}$. For $\breve R^2=0$ the equations $R_{\mathrm{sc}}^2+R_{\mathrm{vect}}^2=0$ and $R_{\mathrm{sc}}R_{\mathrm{vect}}=0$ force $R_{\mathrm{sc}}=R_{\mathrm{vect}}=0$, so the algebra has no nilpotent direction.
 
 The unit factor uses the roots of $-1$: $\exp(i\theta_{\mathrm{pha}})$ and $\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$ are the two circles. The modulus uses the roots of $+1$: the one-parameter subgroups $\exp(t)$ and $\exp(i\vec u_{\mathrm r}t)$ give the two positive directions of the plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, and their product is the cone $P$. This is the exact doubling of the complex case: the two roots $\pm i$ of $-1$ give one circle there and two circles here, and the two roots $\pm1$ of $+1$ give one ray there and a two-dimensional cone here.
 
@@ -373,12 +373,12 @@ The unit factor uses the roots of $-1$: $\exp(i\theta_{\mathrm{pha}})$ and $\exp
 The algebraic norm of the multiplication is
 
 $$
-\langle\breve Q\rangle=Q_{\blacktriangle}^2+Q_{\blacktriangledown}^2.
+\langle\breve Q\rangle=Q_{\mathrm{sc}}^2+Q_{\mathrm{vect}}^2.
 $$
 
-On the scale plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, for $\breve Q=q_{\blacktriangle}+i\vec u_{\mathrm r}q_{\blacktriangledown}$ with $q_{\blacktriangle},q_{\blacktriangledown}\in\mathbb{R}$, it is $q_{\blacktriangle}^2+q_{\blacktriangledown}^2$, positive definite. On the angle plane $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$, for $\breve Q=iq_{\blacktriangle}-\vec u_{\mathrm r}q_{\blacktriangledown}$, it is $-(q_{\blacktriangle}^2+q_{\blacktriangledown}^2)$, negative definite. The algebraic norm therefore has real inertia $(2,2)$, with $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ the positive plane and $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ the negative plane. This is the form that sees the split of the algebra.
+On the scale plane $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, for $\breve Q=q_{\mathrm{sc}}+i\vec u_{\mathrm r}q_{\mathrm{vect}}$ with $q_{\mathrm{sc}},q_{\mathrm{vect}}\in\mathbb{R}$, it is $q_{\mathrm{sc}}^2+q_{\mathrm{vect}}^2$, positive definite. On the angle plane $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$, for $\breve Q=iq_{\mathrm{sc}}-\vec u_{\mathrm r}q_{\mathrm{vect}}$, it is $-(q_{\mathrm{sc}}^2+q_{\mathrm{vect}}^2)$, negative definite. The algebraic norm therefore has real inertia $(2,2)$, with $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ the positive plane and $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ the negative plane. This is the form that sees the split of the algebra.
 
-The reduced norm behaves differently. On $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ it is $q_{\blacktriangle}^2-q_{\blacktriangledown}^2$, and on $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ it is $q_{\blacktriangledown}^2-q_{\blacktriangle}^2$; it is indefinite on both planes, with null lines $q_{\blacktriangle}=\pm q_{\blacktriangledown}$ in $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, that is $\mathbb{R}(1\pm i\vec u_{\mathrm r})$, and their $i$-rotates $\mathbb{R}i(1\pm i\vec u_{\mathrm r})$ in $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$. These four real lines are the real forms of the two complex zero-divisor lines.
+The reduced norm behaves differently. On $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ it is $q_{\mathrm{sc}}^2-q_{\mathrm{vect}}^2$, and on $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ it is $q_{\mathrm{vect}}^2-q_{\mathrm{sc}}^2$; it is indefinite on both planes, with null lines $q_{\mathrm{sc}}=\pm q_{\mathrm{vect}}$ in $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, that is $\mathbb{R}(1\pm i\vec u_{\mathrm r})$, and their $i$-rotates $\mathbb{R}i(1\pm i\vec u_{\mathrm r})$ in $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$. These four real lines are the real forms of the two complex zero-divisor lines.
 
 **Remark (which form is used where).** The modulus–unit decomposition uses the bar and the positive square root of $\breve Q\bar{\breve Q}$, not the reduced norm and not the algebraic norm. The algebraic norm is recorded here because it is the form whose inertia separates $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ from $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$; it does not decide invertibility, and it is not the norm of the polar decomposition.
 
@@ -386,15 +386,15 @@ The reduced norm behaves differently. On $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ i
 
 ### The Matrix of Multiplication
 
-In the real basis $\{1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}\}$ the left multiplication by $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$, with $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$ and $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$, has the matrix
+In the real basis $\{1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}\}$ the left multiplication by $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$, with $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$ and $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}$, has the matrix
 
 $$
 M_{\breve Q}=
 \begin{pmatrix}
-q_{\blacktriangle}&-q'_{\blacktriangle}&q_{\blacktriangledown}&-q'_{\blacktriangledown}\\
-q'_{\blacktriangle}&q_{\blacktriangle}&q'_{\blacktriangledown}&q_{\blacktriangledown}\\
-q_{\blacktriangledown}&-q'_{\blacktriangledown}&q_{\blacktriangle}&-q'_{\blacktriangle}\\
-q'_{\blacktriangledown}&q_{\blacktriangledown}&q'_{\blacktriangle}&q_{\blacktriangle}
+q_{\mathrm{sc}}&-q'_{\mathrm{sc}}&q_{\mathrm{vect}}&-q'_{\mathrm{vect}}\\
+q'_{\mathrm{sc}}&q_{\mathrm{sc}}&q'_{\mathrm{vect}}&q_{\mathrm{vect}}\\
+q_{\mathrm{vect}}&-q'_{\mathrm{vect}}&q_{\mathrm{sc}}&-q'_{\mathrm{sc}}\\
+q'_{\mathrm{vect}}&q_{\mathrm{vect}}&q'_{\mathrm{sc}}&q_{\mathrm{sc}}
 \end{pmatrix}.
 $$
 
@@ -404,13 +404,13 @@ $$
 M_{\overline{\breve Q}}=M_{\breve Q}^{\mathsf T}.
 $$
 
-This is the matrix form of the identity $\overline{Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}}=\bar Q_{\blacktriangle}+i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$ in the real basis. In the complex basis $\{1,i\vec u_{\mathrm r}\}$ the same matrix is the block matrix
+This is the matrix form of the identity $\overline{Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}}=\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$ in the real basis. In the complex basis $\{1,i\vec u_{\mathrm r}\}$ the same matrix is the block matrix
 
 $$
-M_{\breve Q}=\begin{pmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\Q_{\blacktriangledown}&Q_{\blacktriangle}\end{pmatrix},
+M_{\breve Q}=\begin{pmatrix}Q_{\mathrm{sc}}&Q_{\mathrm{vect}}\\Q_{\mathrm{vect}}&Q_{\mathrm{sc}}\end{pmatrix},
 $$
 
-acting on $(z,w)\in\mathbb{C}^2$ by $z+i\vec u_{\mathrm r}w\mapsto(Q_{\blacktriangle}z+Q_{\blacktriangledown}w)+i\vec u_{\mathrm r}(Q_{\blacktriangledown}z+Q_{\blacktriangle}w)$.
+acting on $(z,w)\in\mathbb{C}^2$ by $z+i\vec u_{\mathrm r}w\mapsto(Q_{\mathrm{sc}}z+Q_{\mathrm{vect}}w)+i\vec u_{\mathrm r}(Q_{\mathrm{vect}}z+Q_{\mathrm{sc}}w)$.
 
 ### The Matrix of a Unit
 
@@ -435,10 +435,10 @@ $$
 M_u^{\mathsf T}M_u=M_{\bar u}M_u=M_{\bar u u}=M_1=I.
 $$
 
-Its determinant is the determinant of the complex matrix $\begin{pmatrix}u_{\blacktriangle}&u_{\blacktriangledown}\\u_{\blacktriangledown}&u_{\blacktriangle}\end{pmatrix}$, which is $u_{\blacktriangle}^2-u_{\blacktriangledown}^2$, read in the real basis:
+Its determinant is the determinant of the complex matrix $\begin{pmatrix}u_{\mathrm{sc}}&u_{\mathrm{vect}}\\u_{\mathrm{vect}}&u_{\mathrm{sc}}\end{pmatrix}$, which is $u_{\mathrm{sc}}^2-u_{\mathrm{vect}}^2$, read in the real basis:
 
 $$
-\det M_u=|u_{\blacktriangle}^2-u_{\blacktriangledown}^2|^2=|u_{+}|^2|u_{-}|^2=1.
+\det M_u=|u_{\mathrm{sc}}^2-u_{\mathrm{vect}}^2|^2=|u_{+}|^2|u_{-}|^2=1.
 $$
 
 Hence $M_u$ lies in the special orthogonal group $SO(4)$. The map $u\mapsto M_u$ is an injective homomorphism, and its image is a maximal torus of $SO(4)$.
@@ -471,7 +471,7 @@ The general polar decomposition of an invertible real $4\times4$ matrix $X$ is $
 
 ### A Generic Element
 
-Take $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$, that is $Q_{\blacktriangle}=3+4i$ and $Q_{\blacktriangledown}=1-i$. Then
+Take $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$, that is $Q_{\mathrm{sc}}=3+4i$ and $Q_{\mathrm{vect}}=1-i$. Then
 
 $$
 Q_{+}=4+3i,\qquad Q_{-}=2+5i,
@@ -486,14 +486,14 @@ $$
 The squared Euclidean norm and the reduced norm are
 
 $$
-q=|Q_{\blacktriangle}|^2+|Q_{\blacktriangledown}|^2=25+2=27,\qquad
-q'=2\operatorname{Re}(Q_{\blacktriangle}\bar Q_{\blacktriangledown})=2\operatorname{Re}\bigl((3+4i)(1+i)\bigr)=-2,
+q=|Q_{\mathrm{sc}}|^2+|Q_{\mathrm{vect}}|^2=25+2=27,\qquad
+q'=2\operatorname{Re}(Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}})=2\operatorname{Re}\bigl((3+4i)(1+i)\bigr)=-2,
 $$
 
 and
 
 $$
-\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=(4+3i)(2+5i)=-7+26i,
+\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2=(4+3i)(2+5i)=-7+26i,
 $$
 
 of modulus $\sqrt{49+676}=\sqrt{725}=\varrho_+\varrho_-$.
@@ -513,7 +513,7 @@ $$
 
 ### The Hyperbolic Line
 
-For $\breve Q=\exp(i\vec u_{\mathrm r}\theta_{\mathrm{bst}})=\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}$ the coefficients are $Q_{\blacktriangle}=\cosh\theta_{\mathrm{bst}}$ and $Q_{\blacktriangledown}=\sinh\theta_{\mathrm{bst}}$, so
+For $\breve Q=\exp(i\vec u_{\mathrm r}\theta_{\mathrm{bst}})=\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}$ the coefficients are $Q_{\mathrm{sc}}=\cosh\theta_{\mathrm{bst}}$ and $Q_{\mathrm{vect}}=\sinh\theta_{\mathrm{bst}}$, so
 
 $$
 Q_{+}=e^{\theta_{\mathrm{bst}}},\qquad Q_{-}=e^{-\theta_{\mathrm{bst}}},\qquad
@@ -536,9 +536,9 @@ which is the boost parameter of the split-complex companion. There is no separat
 
 ### The Zero Divisors
 
-For $\breve Q=1+i\vec u_{\mathrm r}$ the coefficients are $Q_{\blacktriangle}=Q_{\blacktriangledown}=1$, so $Q_{-}=0$ and $\varrho_-=0$: the element lies on the line $Q_{\blacktriangle}=Q_{\blacktriangledown}$ and has no modulus–unit decomposition, because the second scale would have to be positive and it is zero. For $\breve Q=1-i\vec u_{\mathrm r}$ the coefficients are $Q_{\blacktriangle}=1$, $Q_{\blacktriangledown}=-1$, so $Q_{+}=0$ and the decomposition fails in the other scale.
+For $\breve Q=1+i\vec u_{\mathrm r}$ the coefficients are $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}=1$, so $Q_{-}=0$ and $\varrho_-=0$: the element lies on the line $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ and has no modulus–unit decomposition, because the second scale would have to be positive and it is zero. For $\breve Q=1-i\vec u_{\mathrm r}$ the coefficients are $Q_{\mathrm{sc}}=1$, $Q_{\mathrm{vect}}=-1$, so $Q_{+}=0$ and the decomposition fails in the other scale.
 
-The element $i\vec u_{\mathrm r}$ is not a zero divisor: $Q_{\blacktriangle}=0$ and $Q_{\blacktriangledown}=1$, so $Q_{+}=1$ and $Q_{-}=-1$, both of modulus one, and
+The element $i\vec u_{\mathrm r}$ is not a zero divisor: $Q_{\mathrm{sc}}=0$ and $Q_{\mathrm{vect}}=1$, so $Q_{+}=1$ and $Q_{-}=-1$, both of modulus one, and
 
 $$
 i\vec u_{\mathrm r}=1\cdot i\vec u_{\mathrm r}
@@ -581,7 +581,7 @@ The modulus–unit decomposition exists in every algebra of the family, with the
 | $\mathbb{C}$ | $Q=q+iq'$ | $q^2+q'{}^2$, definite | $\sqrt{N}$ | $\mathrm{U}(1)$ | circle, compact and connected |
 | $\mathbb{C}_{\mathrm{spl}}$ | $Q=q+i\vec u_{\mathrm r}q'$ | $q^2-q'{}^2$, indefinite | $\sqrt{\lvert N\rvert}$, $N\neq0$ | $\{N=\pm1\}$ | four branches, non-compact |
 | $\mathbb{H}$ | $\tilde q$ | sum of four squares, definite | $\sqrt{N}$ | $S^3$ | sphere, compact and connected |
-| $\mathbb{B}_{\mathrm{red}}$ | $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2$, complex, multiplicative | the pair $(\varrho_+,\varrho_-)$ | $T^2$ | two-torus, compact and connected |
+| $\mathbb{B}_{\mathrm{red}}$ | $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | $Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2$, complex, multiplicative | the pair $(\varrho_+,\varrho_-)$ | $T^2$ | two-torus, compact and connected |
 
 The reduced biquaternion column is the only one in which the modulus is two-dimensional and the unit set is a product of two circles. The reduced norm is complex, so no scalar modulus exists; the Euclidean norm is real but does not give a group; the bar-unitary condition gives the compact torus. The failure set is the union of two real two-planes, of codimension two, as the origin is in $\mathbb{C}$; the split-complex failure set is the null cone, of codimension one.
 
@@ -593,7 +593,7 @@ $$
 \breve Q=\breve M_{\mathrm{mod}} u,\qquad \breve M_{\mathrm{mod}}=\frac{\varrho_++\varrho_-}{2}+i\vec u_{\mathrm r}\,\frac{\varrho_+-\varrho_-}{2},\qquad u\bar u=1,
 $$
 
-with $\varrho_+=|Q_{+}|>0$ and $\varrho_-=|Q_{-}|>0$. The modulus is the positive square root $\breve M_{\mathrm{mod}}=\sqrt{\breve Q\bar{\breve Q}}$ in the cone $P=\{x+i\vec u_{\mathrm r}y:x>|y|\}$, and the unit factor is $u=\breve M_{\mathrm{mod}}^{-1}\breve Q$ on the torus $T^2=\{u:u\bar u=1\}$. The pair is unique. The decomposition exists exactly on the invertibles and fails exactly on the zero divisors, the union of the two complex lines $Q_{\blacktriangle}=Q_{\blacktriangledown}$ and $Q_{\blacktriangle}=-Q_{\blacktriangledown}$, of real codimension two.
+with $\varrho_+=|Q_{+}|>0$ and $\varrho_-=|Q_{-}|>0$. The modulus is the positive square root $\breve M_{\mathrm{mod}}=\sqrt{\breve Q\bar{\breve Q}}$ in the cone $P=\{x+i\vec u_{\mathrm r}y:x>|y|\}$, and the unit factor is $u=\breve M_{\mathrm{mod}}^{-1}\breve Q$ on the torus $T^2=\{u:u\bar u=1\}$. The pair is unique. The decomposition exists exactly on the invertibles and fails exactly on the zero divisors, the union of the two complex lines $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ and $Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}$, of real codimension two.
 
 The group of invertibles splits as
 
@@ -618,11 +618,11 @@ with positive definite $M_{\breve M_{\mathrm{mod}}}$ with eigenvalues $\varrho_+
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{B}_{\mathrm{red}}$ | the reduced biquaternion algebra, basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ |
-| $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | an element, $Q_{\blacktriangle}$ the scalar part, $Q_{\blacktriangledown}$ the split part |
-| $\bar{\breve Q}=\bar Q_{\blacktriangle}+i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$ | the bar |
+| $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | an element, $Q_{\mathrm{sc}}$ the scalar part, $Q_{\mathrm{vect}}$ the split part |
+| $\bar{\breve Q}=\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$ | the bar |
 | $Q_{+}$, $Q_{-}$ | the two circular components |
-| $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2$ | the reduced norm |
-| $\langle\breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\blacktriangle}\rvert^2+\lvert Q_{\blacktriangledown}\rvert^2$ | the squared Euclidean norm |
+| $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2$ | the reduced norm |
+| $\langle\breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\mathrm{sc}}\rvert^2+\lvert Q_{\mathrm{vect}}\rvert^2$ | the squared Euclidean norm |
 | $P=\{x+i\vec u_{\mathrm r}y:x>\lvert y\rvert\}$ | the positive cone of the modulus |
 | $\breve M_{\mathrm{mod}}=\sqrt{\breve Q\bar{\breve Q}}$ | the modulus, an element of $P$ |
 | $\varrho_+=\lvert Q_{+}\rvert$, $\varrho_-=\lvert Q_{-}\rvert$ | the two scales |

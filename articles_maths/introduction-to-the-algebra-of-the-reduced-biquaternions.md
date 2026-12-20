@@ -4,9 +4,9 @@
 
 This article reads the reduced biquaternion space with its **multiplication** and fixes it as an **algebra**: the definition of the product, the data the algebra carries, the axioms it satisfies and the plan of the block of articles that study it. The multiplication is the general plain bilinear product $\breve Q_{1}\breve Q_{2}$ of *The Four Products, Their Forms and Their Algebraic Norms*, read as the product of the algebra and not as one of four products side by side; the other three general products are not associative and are not the product of the algebra.
 
-The general plain algebra is the **associative** case of the reduced biquaternion layer, and it is the case the rest of the category is built on. It is commutative and unital, with the unit $1$; it is **not** a field and **not** a division algebra, because it has the two idempotent lines as zero divisors; and its invertibility is decided by the reduced norm $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$, which is the algebraic norm of the tessarine bilinear product and the determinant of the multiplication (*Norm and Invertibility in the Algebra of the Reduced Biquaternions*).
+The general plain algebra is the **associative** case of the reduced biquaternion layer, and it is the case the rest of the category is built on. It is commutative and unital, with the unit $1$; it is **not** a field and **not** a division algebra, because it has the two idempotent lines as zero divisors; and its invertibility is decided by the reduced norm $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$, which is the algebraic norm of the tessarine bilinear product and the determinant of the multiplication (*Norm and Invertibility in the Algebra of the Reduced Biquaternions*).
 
-**The results.** The general plain algebra is the commutative unital associative $\mathbb{R}$-algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ with basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ and the multiplication table of *Reduced Biquaternion Space*. Its unit is $1$, its inverse is $\breve Q^{-1}=\langle \breve Q\rangle_{\mathrm{ts}}^{-1}(Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown})$ when $\langle \breve Q\rangle_{\mathrm{ts}}\neq0$, and its zero divisors are the two punctured idempotent lines. The algebra is a direct product of two copies of $\mathbb{C}$, $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$, and its multiplication is componentwise in the idempotent coordinates.
+**The results.** The general plain algebra is the commutative unital associative $\mathbb{R}$-algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ with basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ and the multiplication table of *Reduced Biquaternion Space*. Its unit is $1$, its inverse is $\breve Q^{-1}=\langle \breve Q\rangle_{\mathrm{ts}}^{-1}(Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}})$ when $\langle \breve Q\rangle_{\mathrm{ts}}\neq0$, and its zero divisors are the two punctured idempotent lines. The algebra is a direct product of two copies of $\mathbb{C}$, $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$, and its multiplication is componentwise in the idempotent coordinates.
 
 ## The Algebra
 
@@ -16,7 +16,7 @@ The general plain algebra is the **associative** case of the reduced biquaternio
 
 **Definition.** The **general plain algebra of the reduced biquaternions** is the set $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ with the addition of the space and the **multiplication**
 $$
-(Q_{1\blacktriangle}+i\vec u_{\mathrm r}Q_{1\blacktriangledown})(Q_{2\blacktriangle}+i\vec u_{\mathrm r}Q_{2\blacktriangledown})=(Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown})+(Q_{1\blacktriangle}Q_{2\blacktriangledown}+Q_{1\blacktriangledown}Q_{2\blacktriangle})i\vec u_{\mathrm r},
+(Q_{1\mathrm{sc}}+i\vec u_{\mathrm r}Q_{1\mathrm{vect}})(Q_{2\mathrm{sc}}+i\vec u_{\mathrm r}Q_{2\mathrm{vect}})=(Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}Q_{2\mathrm{vect}})+(Q_{1\mathrm{sc}}Q_{2\mathrm{vect}}+Q_{1\mathrm{vect}}Q_{2\mathrm{sc}})i\vec u_{\mathrm r},
 $$
 extended to the whole space by bilinearity. The product is written by juxtaposition, $\breve Q_{1}\breve Q_{2}$.
 
@@ -29,7 +29,7 @@ The definition is the definition of the algebra of *Reduced Biquaternion Space*;
 **The data of the general plain algebra** are:
 
 - the **space**, the real four-dimensional vector space on $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, equivalently the complex two-dimensional space on $1,\vec u_{\mathrm r}$;
-- the **product**, the bilinear multiplication $(Q_{1\blacktriangle}+i\vec u_{\mathrm r}Q_{1\blacktriangledown})(Q_{2\blacktriangle}+i\vec u_{\mathrm r}Q_{2\blacktriangledown})=(Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown})+(Q_{1\blacktriangle}Q_{2\blacktriangledown}+Q_{1\blacktriangledown}Q_{2\blacktriangle})i\vec u_{\mathrm r}$;
+- the **product**, the bilinear multiplication $(Q_{1\mathrm{sc}}+i\vec u_{\mathrm r}Q_{1\mathrm{vect}})(Q_{2\mathrm{sc}}+i\vec u_{\mathrm r}Q_{2\mathrm{vect}})=(Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}Q_{2\mathrm{vect}})+(Q_{1\mathrm{sc}}Q_{2\mathrm{vect}}+Q_{1\mathrm{vect}}Q_{2\mathrm{sc}})i\vec u_{\mathrm r}$;
 - the **unit**, the element $1$, two-sided and unique;
 - the **scalar system**, the field $\mathbb{R}$ with the compatible complex scalar action of $\mathbb{C}$.
 
@@ -51,16 +51,16 @@ The algebra is therefore an **associative commutative unital $\mathbb{R}$-algebr
 
 ## The Element
 
-**A general element is $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$, with a scalar part $Q_{\blacktriangle}$ and a axis part $i\vec u_{\mathrm r}Q_{\blacktriangledown}$, and its idempotent coordinates $Q_{\blacktriangle}+Q_{\blacktriangledown}$ and $Q_{\blacktriangle}-Q_{\blacktriangledown}$ are the pair that carries the product.**
+**A general element is $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$, with a scalar part $Q_{\mathrm{sc}}$ and a axis part $i\vec u_{\mathrm r}Q_{\mathrm{vect}}$, and its idempotent coordinates $Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$ and $Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ are the pair that carries the product.**
 
-**Definition.** The **$\mathbb{C}$ scalar part** of $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ is $Q_{\blacktriangle}$, the **axis part** is $i\vec u_{\mathrm r}Q_{\blacktriangledown}$, and the **idempotent coordinates** are $Q_{\blacktriangle}+Q_{\blacktriangledown}$ and $Q_{\blacktriangle}-Q_{\blacktriangledown}$,
+**Definition.** The **$\mathbb{C}$ scalar part** of $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ is $Q_{\mathrm{sc}}$, the **axis part** is $i\vec u_{\mathrm r}Q_{\mathrm{vect}}$, and the **idempotent coordinates** are $Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$ and $Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$,
 $$
-\boxed{\; \breve Q=(Q_{\blacktriangle}+Q_{\blacktriangledown})\Pi_++(Q_{\blacktriangle}-Q_{\blacktriangledown})\Pi_-,\qquad \Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r}) \;}.
+\boxed{\; \breve Q=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})\Pi_++(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})\Pi_-,\qquad \Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r}) \;}.
 $$
 
 The algebra carries one declared vector axis rather than the full three-direction vector sector: the two terms are the coefficients of the scalar unit $1$ and of the declared-axis product $i\vec u_{\mathrm r}$, both complex.
 
-**Proposition (the multiplication in the idempotent coordinates).** For $\breve Q_{1}=(Q_{1+},Q_{1-})$ and $\breve Q_{2}=(Q_{2+},Q_{2-})$ in the idempotent coordinates $Q_{1+}=Q_{1\blacktriangle}+Q_{1\blacktriangledown}$, $Q_{1-}=Q_{1\blacktriangle}-Q_{1\blacktriangledown}$ and $Q_{2+}=Q_{2\blacktriangle}+Q_{2\blacktriangledown}$, $Q_{2-}=Q_{2\blacktriangle}-Q_{2\blacktriangledown}$,
+**Proposition (the multiplication in the idempotent coordinates).** For $\breve Q_{1}=(Q_{1+},Q_{1-})$ and $\breve Q_{2}=(Q_{2+},Q_{2-})$ in the idempotent coordinates $Q_{1+}=Q_{1\mathrm{sc}}+Q_{1\mathrm{vect}}$, $Q_{1-}=Q_{1\mathrm{sc}}-Q_{1\mathrm{vect}}$ and $Q_{2+}=Q_{2\mathrm{sc}}+Q_{2\mathrm{vect}}$, $Q_{2-}=Q_{2\mathrm{sc}}-Q_{2\mathrm{vect}}$,
 $$
 \boxed{\; \breve Q_{1}\breve Q_{2}=(Q_{1+}Q_{2+},\;Q_{1-}Q_{2-}) \;},
 $$
@@ -86,7 +86,7 @@ The proposition is the reason every question about the algebra splits into two q
 
 ### The Unit and the Inverse
 
-**The unit is $1$, it is two-sided and unique, and an element is invertible exactly when its reduced norm $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$ is nonzero, with the inverse $\breve Q^{-1}=\langle \breve Q\rangle_{\mathrm{ts}}^{-1}(Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown})$.**
+**The unit is $1$, it is two-sided and unique, and an element is invertible exactly when its reduced norm $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$ is nonzero, with the inverse $\breve Q^{-1}=\langle \breve Q\rangle_{\mathrm{ts}}^{-1}(Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}})$.**
 
 *Proof.* The unit is $1=1+0i\vec u_{\mathrm r}$, and $1\,\breve Q=\breve Q\,1=\breve Q$. Uniqueness: if $e$ is invertible then $e=e1=1$. The criterion $\langle \breve Q\rangle_{\mathrm{ts}}\neq0$ and the inverse are *The Four Products, Their Forms and Their Algebraic Norms*, §*The Multiplicative Norm*, and the full treatment is *Norm and Invertibility in the Algebra of the Reduced Biquaternions*, below this article. In the idempotent coordinates the inverse of $(Q_{+},Q_{-})$ is $(Q_{+}^{-1},Q_{-}^{-1})$, which exists exactly when both coordinates are nonzero, that is when $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}\neq0$.
 
@@ -138,23 +138,23 @@ The table is the plan of the block and not a set of definitions: each row is def
 
 The general plain algebra of the reduced biquaternions is the space $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ with the multiplication
 $$
-(Q_{1\blacktriangle}+i\vec u_{\mathrm r}Q_{1\blacktriangledown})(Q_{2\blacktriangle}+i\vec u_{\mathrm r}Q_{2\blacktriangledown})=(Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown})+(Q_{1\blacktriangle}Q_{2\blacktriangledown}+Q_{1\blacktriangledown}Q_{2\blacktriangle})i\vec u_{\mathrm r},
+(Q_{1\mathrm{sc}}+i\vec u_{\mathrm r}Q_{1\mathrm{vect}})(Q_{2\mathrm{sc}}+i\vec u_{\mathrm r}Q_{2\mathrm{vect}})=(Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}Q_{2\mathrm{vect}})+(Q_{1\mathrm{sc}}Q_{2\mathrm{vect}}+Q_{1\mathrm{vect}}Q_{2\mathrm{sc}})i\vec u_{\mathrm r},
 $$
 the general plain bilinear product read as the product of the algebra. Its data are the space, the product, the unit and the scalar system; it is an associative, commutative, unital $\mathbb{R}$-algebra and $\mathbb{C}$-algebra, with unit $1$ and with the multiplication in the idempotent coordinates componentwise, $\breve Q_{1}\breve Q_{2}=(Q_{1+}Q_{2+},Q_{1-}Q_{2-})$ for $\breve Q_{1}=(Q_{1+},Q_{1-})$ and $\breve Q_{2}=(Q_{2+},Q_{2-})$.
 
-An element is $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ with scalar part $Q_{\blacktriangle}$ and axis part $i\vec u_{\mathrm r}Q_{\blacktriangledown}$; its inverse exists exactly when the reduced norm $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$ is nonzero, and it is $\breve Q^{-1}=\langle \breve Q\rangle_{\mathrm{ts}}^{-1}(Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown})$. The algebra is the direct product $\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$ of two copies of $\mathbb{C}$, its maximal ideals are the two idempotent lines, its only idempotents are $0,1,\Pi_+,\Pi_-$, and it **has zero divisors and is not a field and not a division algebra**. The block of the general plain algebra is the thirteen articles of §*The Plan of the Block*, of which this article is the first.
+An element is $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ with scalar part $Q_{\mathrm{sc}}$ and axis part $i\vec u_{\mathrm r}Q_{\mathrm{vect}}$; its inverse exists exactly when the reduced norm $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$ is nonzero, and it is $\breve Q^{-1}=\langle \breve Q\rangle_{\mathrm{ts}}^{-1}(Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}})$. The algebra is the direct product $\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$ of two copies of $\mathbb{C}$, its maximal ideals are the two idempotent lines, its only idempotents are $0,1,\Pi_+,\Pi_-$, and it **has zero divisors and is not a field and not a division algebra**. The block of the general plain algebra is the thirteen articles of §*The Plan of the Block*, of which this article is the first.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $\breve Q_{1}\breve Q_{2}$ | the multiplication, the general plain bilinear product |
-| $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | a general element, $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$, $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$ |
-| $Q_{\blacktriangle}$, $i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | the scalar part and the axis part |
-| $Q_{\blacktriangle}+Q_{\blacktriangledown}$, $Q_{\blacktriangle}-Q_{\blacktriangledown}$ | the idempotent coordinates of $\breve Q=(Q_{\blacktriangle}+Q_{\blacktriangledown})\Pi_++(Q_{\blacktriangle}-Q_{\blacktriangledown})\Pi_-$ |
+| $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | a general element, $Q_{\mathrm{sc}}=q_{\mathrm{sc}}+iq'_{\mathrm{sc}}$, $Q_{\mathrm{vect}}=q_{\mathrm{vect}}+iq'_{\mathrm{vect}}$ |
+| $Q_{\mathrm{sc}}$, $i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ | the scalar part and the axis part |
+| $Q_{\mathrm{sc}}+Q_{\mathrm{vect}}$, $Q_{\mathrm{sc}}-Q_{\mathrm{vect}}$ | the idempotent coordinates of $\breve Q=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}})\Pi_++(Q_{\mathrm{sc}}-Q_{\mathrm{vect}})\Pi_-$ |
 | $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the two idempotents |
-| $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$ | the reduced norm and the invertibility criterion |
-| $\breve Q^{-1}=\langle \breve Q\rangle_{\mathrm{ts}}^{-1}(Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown})$ | the inverse |
+| $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$ | the reduced norm and the invertibility criterion |
+| $\breve Q^{-1}=\langle \breve Q\rangle_{\mathrm{ts}}^{-1}(Q_{\mathrm{sc}}-i\vec u_{\mathrm r}Q_{\mathrm{vect}})$ | the inverse |
 | $\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$ | the structure of the algebra as a direct product |
 
 ## Further Reading
