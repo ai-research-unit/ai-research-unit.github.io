@@ -77,68 +77,68 @@
 <p>This article treats the Hermitian metric and the Kähler form, the complex structure $J$ and the relation among the Hermitian, bilinear and Kähler forms, the flatness and the vanishing of the curvature, the group of holomorphic isometries, and the Kähler potential. The canonical forms themselves are <em>The Three Canonical Forms on $\mathbb{C}^2$</em>; the realification is <em>The Realification of $\mathbb{C}^2$</em>; the moduli of domains and the negatively curved model are <em>The Ball and the Bicylinder in $\mathbb{C}^2$</em>; the Hénon maps of the last article of the category are polynomial automorphisms that do not preserve the metric.</p>
 <p><strong>The flat Kähler structure is the Euclidean structure of $\mathbb{R}^4$ together with the complex structure $J$.</strong> The metric is the real part of the Hermitian form, the Kähler form is minus its imaginary part, and $J$ is parallel. The holomorphic isometries are the translations and the unitary group, $\mathbb{C}^2\rtimes\mathrm{U}(2)$, and not the unitary group alone.</p>
 <h2 id="the-hermitian-metric-and-the-kahler-form">The Hermitian Metric and the Kähler Form</h2>
-<p><strong>The Hermitian metric is $h=dQ_{\blacktriangle}\otimes d\overline{Q}_{\blacktriangle}+dQ_{\blacktriangledown}\otimes d\overline{Q}_{\blacktriangledown}$; its real part is the Euclidean metric and its imaginary part is minus the Kähler form, a closed and nondegenerate $2$-form.</strong></p>
+<p><strong>The Hermitian metric is $h=dQ_1\otimes d\overline{Q}_1+dQ_2\otimes d\overline{Q}_2$; its real part is the Euclidean metric and its imaginary part is minus the Kähler form, a closed and nondegenerate $2$-form.</strong></p>
 <p><strong>Definition.</strong> The <strong>Hermitian metric</strong> on $\mathbb{C}^2$ is
 $$
-h=dQ_{\blacktriangle}\otimes d\overline{Q}_{\blacktriangle}+dQ_{\blacktriangledown}\otimes d\overline{Q}_{\blacktriangledown},
+h=dQ_1\otimes d\overline{Q}_1+dQ_2\otimes d\overline{Q}_2,
 $$
 and its real and imaginary parts are
 $$
-g=\operatorname{Re}h=dq_{\blacktriangle}^2+dq'{}^2_{\blacktriangle}+dq_{\blacktriangledown}^2+dq'{}^2_{\blacktriangledown},\qquad
-\Omega=-\operatorname{Im}h=\frac{i}{2}\left(dQ_{\blacktriangle}\wedge d\overline{Q}_{\blacktriangle}+dQ_{\blacktriangledown}\wedge d\overline{Q}_{\blacktriangledown}\right).
+g=\operatorname{Re}h=dq_1^2+dq'{}^2_1+dq_2^2+dq'{}^2_2,\qquad
+\Omega=-\operatorname{Im}h=\frac{i}{2}\left(dQ_1\wedge d\overline{Q}_1+dQ_2\wedge d\overline{Q}_2\right).
 $$
 The form $\Omega$ is the <strong>Kähler form</strong> of the flat metric.</p>
 <p><strong>Proposition (the three readings).</strong> The form $g$ is a Riemannian metric of inertia $(4,0)$; the form $\Omega$ is a symplectic form; and
 $$
-\Omega=dq_{\blacktriangle}\wedge dq'_{\blacktriangle}+dq_{\blacktriangledown}\wedge dq'_{\blacktriangledown},
+\Omega=dq_1\wedge dq'_1+dq_2\wedge dq'_2,
 \qquad
 \Omega(X,Y)=g(JX,Y)
 $$
 for real vector fields $X,Y$. In particular $\Omega$ is nondegenerate and $J$ is an isometry of $g$.</p>
-<p><em>Proof.</em> In real coordinates, $\frac{i}{2}dQ_{\blacktriangle}\wedge d\overline{Q}_{\blacktriangle}=dq_{\blacktriangle}\wedge dq'_{\blacktriangle}$, and the same with the descending triangle, so $\Omega$ is the standard symplectic form of $\mathbb{R}^4$. The identity $\Omega(X,Y)=g(JX,Y)$ is checked on the basis: $J\partial/\partial q_{\blacktriangle}=\partial/\partial q'_{\blacktriangle}$, $J\partial/\partial q'_{\blacktriangle}=-\partial/\partial q_{\blacktriangle}$, and $g(\partial/\partial q_{\blacktriangle},\partial/\partial q'_{\blacktriangle})=0$, $g(J\partial/\partial q_{\blacktriangle},\partial/\partial q'_{\blacktriangle})=1$. The metric is positive definite and $g(JX,JY)=g(X,Y)$.</p>
+<p><em>Proof.</em> In real coordinates, $\frac{i}{2}dQ_1\wedge d\overline{Q}_1=dq_1\wedge dq'_1$, and the same with the descending triangle, so $\Omega$ is the standard symplectic form of $\mathbb{R}^4$. The identity $\Omega(X,Y)=g(JX,Y)$ is checked on the basis: $J\partial/\partial q_1=\partial/\partial q'_1$, $J\partial/\partial q'_1=-\partial/\partial q_1$, and $g(\partial/\partial q_1,\partial/\partial q'_1)=0$, $g(J\partial/\partial q_1,\partial/\partial q'_1)=1$. The metric is positive definite and $g(JX,JY)=g(X,Y)$.</p>
 <p><strong>Theorem (the Kähler condition).</strong> The form $\Omega$ is closed, $d\Omega=0$, and the metric is Kähler. The complex structure $J$ is parallel, $\nabla J=0$, for the Levi-Civita connection of $g$.</p>
 <p><em>Proof.</em> The form $\Omega$ has constant coefficients, so $d\Omega=0$. The connection of a flat metric has zero Christoffel symbols in the linear coordinates, so $\nabla J=0$ because $J$ is a constant matrix.</p>
 <p><strong>Remark (the orientation).</strong> The volume form is
 $$
-\frac{\Omega^2}{2!}=dq_{\blacktriangle}\wedge dq'_{\blacktriangle}\wedge dq_{\blacktriangledown}\wedge dq'_{\blacktriangledown},
+\frac{\Omega^2}{2!}=dq_1\wedge dq'_1\wedge dq_2\wedge dq'_2,
 $$
 the Lebesgue volume of $\mathbb{R}^4$. <strong>The Kähler form is the area form of the complex lines</strong>: its restriction to a complex line is the Euclidean area form of that plane, with the orientation given by $J$.</p>
 <h2 id="the-complex-structure-and-the-forms">The Complex Structure and the Forms</h2>
-<p><strong>The Hermitian form $H$, the bilinear form $B$ and the Kähler form $\Omega$ are three readings of the same metric data; $H=g-i\Omega$ on real vectors, and $B$ is $H$ composed with the conjugation of the second variable. The holomorphic symplectic form $\omega=dQ_{\blacktriangle}\wedge dQ_{\blacktriangledown}$ is a fourth form, treated in <em>The Three Canonical Forms on $\mathbb{C}^2$</em>.</strong></p>
+<p><strong>The Hermitian form $H$, the bilinear form $B$ and the Kähler form $\Omega$ are three readings of the same metric data; $H=g-i\Omega$ on real vectors, and $B$ is $H$ composed with the conjugation of the second variable. The holomorphic symplectic form $\omega=dQ_1\wedge dQ_2$ is a fourth form, treated in <em>The Three Canonical Forms on $\mathbb{C}^2$</em>.</strong></p>
 <p><strong>Definition.</strong> On $\mathbb{C}^2$,
 $$
-H(Q_1,Q_2)=Q_{1\blacktriangle}\overline{Q_{2\blacktriangle}}+Q_{1\blacktriangledown}\overline{Q_{2\blacktriangledown}},\qquad
-B(Q_1,Q_2)=Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown},\qquad
+H(Q,Q')=Q_1\overline{Q'_1}+Q_2\overline{Q'_2},\qquad
+B(Q,Q')=Q_1Q'_1+Q_2Q'_2,\qquad
 \Omega(X,Y)=g(JX,Y).
 $$</p>
-<p><strong>Proposition (the relation among the forms).</strong> For real vectors $Q_1,Q_2\in\mathbb{C}^2\cong\mathbb{R}^4$,
+<p><strong>Proposition (the relation among the forms).</strong> For real vectors $Q,Q'\in\mathbb{C}^2\cong\mathbb{R}^4$,
 $$
-H(Q_1,Q_2)=g(Q_1,Q_2)+i\operatorname{Im}H(Q_1,Q_2)=g(Q_1,Q_2)-i\,\Omega(Q_1,Q_2),
+H(Q,Q')=g(Q,Q')+i\operatorname{Im}H(Q,Q')=g(Q,Q')-i\,\Omega(Q,Q'),
 $$
 and
 $$
-B(Q_1,Q_2)=H(Q_1,\overline{Q_2}).
+B(Q,Q')=H(Q,\overline{Q'}).
 $$
 The form $B$ is complex bilinear and symmetric; the form $H$ is Hermitian; the form $\Omega$ is real and alternating.</p>
-<p><em>Proof.</em> The real part of $H$ is $g$ by definition, and the imaginary part is $-\Omega$ by the computation of the previous section. The identity $B(Q_1,Q_2)=H(Q_1,\overline{Q_2})$ is the definition of $B$ and the fact that $\overline{\bar w_k}=w_k$.</p>
+<p><em>Proof.</em> The real part of $H$ is $g$ by definition, and the imaginary part is $-\Omega$ by the computation of the previous section. The identity $B(Q,Q')=H(Q,\overline{Q'})$ is the definition of $B$ and the fact that $\overline{\bar w_k}=w_k$.</p>
 <p><strong>Remark (the inertias).</strong> The real part of $B$ is the symmetric form
 $$
-\operatorname{Re}B(Q_1,Q_2)=q_{\blacktriangle}u_{\blacktriangle}-q'_{\blacktriangle}v_{\blacktriangle}+q_{\blacktriangledown}u_{\blacktriangledown}-q'_{\blacktriangledown}v_{\blacktriangledown},
+\operatorname{Re}B(Q,Q')=q_1u_1-q'_1v_1+q_2u_2-q'_2v_2,
 $$
 of inertia $(2,2)$; the imaginary part is the symmetric form
 $$
-\operatorname{Im}B(Q_1,Q_2)=q_{\blacktriangle}v_{\blacktriangle}+q'_{\blacktriangle}u_{\blacktriangle}+q_{\blacktriangledown}v_{\blacktriangledown}+q'_{\blacktriangledown}u_{\blacktriangledown},
+\operatorname{Im}B(Q,Q')=q_1v_1+q'_1u_1+q_2v_2+q'_2u_2,
 $$
 also of inertia $(2,2)$. <strong>The form $B$ is the complexification of the split-complex norm</strong>, and its isotropic cone is treated in <em>The Isotropic Cone of the Bilinear Form on $\mathbb{C}^2$</em>. The Kähler form $\Omega$ is nondegenerate on every complex line, and its sign is the orientation of the line.</p>
 <p><strong>Remark (the two almost-complex structures).</strong> The complex structure $J$ is compatible with $g$ and with $\Omega$; the form $B$ is $\mathbb{C}$-bilinear and satisfies
 $$
-B(JQ_1,JQ_2)=-B(Q_1,Q_2),
+B(JQ,JQ')=-B(Q,Q'),
 $$
-so it is $J$-anti-invariant. <strong>The three forms $H$, $B$ and $\Omega$ are not independent data</strong>: $g$ and $\Omega$ determine each other through $J$, and $B$ is the holomorphic reading of $H$; the holomorphic symplectic form is $\omega=dQ_{\blacktriangle}\wedge dQ_{\blacktriangledown}$.</p>
+so it is $J$-anti-invariant. <strong>The three forms $H$, $B$ and $\Omega$ are not independent data</strong>: $g$ and $\Omega$ determine each other through $J$, and $B$ is the holomorphic reading of $H$; the holomorphic symplectic form is $\omega=dQ_1\wedge dQ_2$.</p>
 <h2 id="flatness-and-curvature">Flatness and Curvature</h2>
 <p><strong>The metric is flat: the curvature tensor vanishes, the geodesics are the real lines, the exponential map is the identity, and every curvature invariant is zero.</strong></p>
 <p><strong>Theorem (zero curvature).</strong> The Riemann curvature tensor of $g$ vanishes identically, and so do the Ricci tensor, the scalar curvature and the holomorphic sectional curvature. The geodesics are the affine real lines $t\mapsto a+tv$, and the exponential map at every point is the identity in the linear coordinates.</p>
-<p><em>Proof.</em> In the linear coordinates $(q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown})$ the metric has constant coefficients, so the Christoffel symbols vanish, the curvature tensor is zero, and the geodesic equation is $\ddot x=0$. The exponential map is the identity because the geodesics are straight lines.</p>
+<p><em>Proof.</em> In the linear coordinates $(q_1,q'_1,q_2,q'_2)$ the metric has constant coefficients, so the Christoffel symbols vanish, the curvature tensor is zero, and the geodesic equation is $\ddot x=0$. The exponential map is the identity because the geodesics are straight lines.</p>
 <p><strong>Corollary (the model).</strong> Every complete simply connected flat Kähler manifold of complex dimension $2$ is isometric to $\mathbb{C}^2$ with the flat metric.</p>
 <p><em>Proof.</em> A complete simply connected flat Riemannian manifold is isometric to $\mathbb{R}^4$ with the Euclidean metric; a Kähler structure is an orthogonal complex structure, and the orthogonal complex structures on $\mathbb{R}^4$ are all conjugate to the standard one by an orthogonal map.</p>
 <p><strong>Remark (the contrast with the ball).</strong> The ball of <em>The Ball and the Bicylinder in $\mathbb{C}^2$</em> has constant negative holomorphic sectional curvature and a nontrivial curvature tensor; the flat space has zero curvature and a trivial holonomy group. <strong>The two are the extreme cases of the sign of the curvature</strong>, and the compact quotients of the flat space are the complex tori, while the compact quotients of the ball are the compact complex hyperbolic manifolds.</p>
@@ -159,24 +159,24 @@ The group is the semidirect product $\mathbb{C}^2\rtimes\mathrm{U}(2)$, of real 
 <p><strong>The flat Kähler form has the global potential $\digamma_{\mathrm{map}}=\frac12\lVert Q\rVert^2$, and the metric is the Hessian of $\digamma_{\mathrm{map}}$; the canonical bundle is trivial and the space is Calabi–Yau.</strong></p>
 <p><strong>Proposition (the potential).</strong> The function
 $$
-\digamma_{\mathrm{map}}(Q)=\frac12\lVert Q\rVert^2=\frac12\left(\lvert Q_{\blacktriangle}\rvert^2+\lvert Q_{\blacktriangledown}\rvert^2\right)
+\digamma_{\mathrm{map}}(Q)=\frac12\lVert Q\rVert^2=\frac12\left(\lvert Q_1\rvert^2+\lvert Q_2\rvert^2\right)
 $$
 satisfies
 $$
 \Omega=i\,\partial\bar\partial\digamma_{\mathrm{map}}.
 $$
 Conversely, every Kähler potential of the flat form differs from $\digamma_{\mathrm{map}}$ by a pluriharmonic function.</p>
-<p><em>Proof.</em> The mixed second derivatives of $\digamma_{\mathrm{map}}$ are $\partial^2\digamma_{\mathrm{map}}/\partial Q_{\blacktriangle}\partial\overline{Q}_{\blacktriangle}=\partial^2\digamma_{\mathrm{map}}/\partial Q_{\blacktriangledown}\partial\overline{Q}_{\blacktriangledown}=\frac12$ and the mixed ones vanish, so $i\partial\bar\partial\digamma_{\mathrm{map}}=\frac{i}{2}(dQ_{\blacktriangle}\wedge d\overline{Q}_{\blacktriangle}+dQ_{\blacktriangledown}\wedge d\overline{Q}_{\blacktriangledown})=\Omega$. If $\digamma_{\mathrm{map}}'$ is another potential, then $\partial\bar\partial(\digamma_{\mathrm{map}}'-\digamma_{\mathrm{map}})=0$, so $\digamma_{\mathrm{map}}'-\digamma_{\mathrm{map}}$ is pluriharmonic.</p>
+<p><em>Proof.</em> The mixed second derivatives of $\digamma_{\mathrm{map}}$ are $\partial^2\digamma_{\mathrm{map}}/\partial Q_1\partial\overline{Q}_1=\partial^2\digamma_{\mathrm{map}}/\partial Q_2\partial\overline{Q}_2=\frac12$ and the mixed ones vanish, so $i\partial\bar\partial\digamma_{\mathrm{map}}=\frac{i}{2}(dQ_1\wedge d\overline{Q}_1+dQ_2\wedge d\overline{Q}_2)=\Omega$. If $\digamma_{\mathrm{map}}'$ is another potential, then $\partial\bar\partial(\digamma_{\mathrm{map}}'-\digamma_{\mathrm{map}})=0$, so $\digamma_{\mathrm{map}}'-\digamma_{\mathrm{map}}$ is pluriharmonic.</p>
 <p><strong>Proposition (the metric as a Hessian).</strong> In the real coordinates, the metric is the Hessian of $\frac12\lVert Q\rVert^2$, and the Kähler form is the associated $(1,1)$-form. The form $\Omega$ is parallel for the Levi-Civita connection, and the pair $(g,\Omega)$ is a Kähler structure.</p>
 <p><em>Proof.</em> The Hessian of a quadratic form is the constant form itself; the association is the one of the previous proposition.</p>
 <p><strong>Remark (the canonical bundle).</strong> The holomorphic volume form
 $$
-\omega=dQ_{\blacktriangle}\wedge dQ_{\blacktriangledown}
+\omega=dQ_1\wedge dQ_2
 $$
 is parallel and nowhere vanishing, so the canonical bundle of $\mathbb{C}^2$ is trivial. <strong>The flat Kähler metric is Ricci-flat and the space is a (noncompact) Calabi–Yau manifold of complex dimension $2$</strong>; the form $\omega$ is the holomorphic symplectic form of <em>The Three Canonical Forms on $\mathbb{C}^2$</em>, and it is preserved by every holomorphic map with Jacobian determinant $1$.</p>
 <p><strong>Remark (the Fubini–Study comparison).</strong> The projective compactification of <em>The Compactifications of $\mathbb{C}^2$</em> carries the Fubini–Study metric, whose restriction to the affine chart is not the flat metric: the Fubini–Study metric has positive curvature and the flat metric has zero curvature. <strong>The flat metric is the limit of the rescalings of the Fubini–Study metric near a point</strong>, and the two agree to first order at the origin.</p>
 <h2 id="summary">Summary</h2>
-<p>The flat Kähler structure of $\mathbb{C}^2$ is the Euclidean metric $g=dq_{\blacktriangle}^2+dq'{}^2_{\blacktriangle}+dq_{\blacktriangledown}^2+dq'{}^2_{\blacktriangledown}$ together with the complex structure $J$ and the Kähler form $\Omega=\frac{i}{2}(dQ_{\blacktriangle}\wedge d\overline{Q}_{\blacktriangle}+dQ_{\blacktriangledown}\wedge d\overline{Q}_{\blacktriangledown})=dq_{\blacktriangle}\wedge dq'_{\blacktriangle}+dq_{\blacktriangledown}\wedge dq'_{\blacktriangledown}$. The Hermitian form is $H=g-i\Omega$ on real vectors, the bilinear form is $B(Q_1,Q_2)=H(Q_1,\overline{Q_2})$, and $\Omega(X,Y)=g(JX,Y)$. The metric is flat: the curvature tensor, the Ricci tensor, the scalar curvature and the holomorphic sectional curvature vanish, the geodesics are the real lines and the exponential map is the identity.</p>
+<p>The flat Kähler structure of $\mathbb{C}^2$ is the Euclidean metric $g=dq_1^2+dq'{}^2_1+dq_2^2+dq'{}^2_2$ together with the complex structure $J$ and the Kähler form $\Omega=\frac{i}{2}(dQ_1\wedge d\overline{Q}_1+dQ_2\wedge d\overline{Q}_2)=dq_1\wedge dq'_1+dq_2\wedge dq'_2$. The Hermitian form is $H=g-i\Omega$ on real vectors, the bilinear form is $B(Q,Q')=H(Q,\overline{Q'})$, and $\Omega(X,Y)=g(JX,Y)$. The metric is flat: the curvature tensor, the Ricci tensor, the scalar curvature and the holomorphic sectional curvature vanish, the geodesics are the real lines and the exponential map is the identity.</p>
 <p>The holomorphic isometries are the affine maps $Q\mapsto AQ+Q_0$ with $A\in\mathrm{U}(2)$, forming $\mathbb{C}^2\rtimes\mathrm{U}(2)$ of real dimension $8$; the full isometry group is $\mathbb{C}^2\rtimes\mathrm{O}(4)$ of dimension $10$. The Kähler form has the global potential $\frac12\lVert Q\rVert^2$, the canonical bundle is trivial, and the space is a noncompact Calabi–Yau manifold. The flat structure is the zero-curvature model of a Kähler surface, and its compact quotients are the complex tori.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -188,7 +188,7 @@ is parallel and nowhere vanishing, so the canonical bundle of $\mathbb{C}^2$ is 
 </thead>
 <tbody>
 <tr>
-<td>$h=dQ_{\blacktriangle}\otimes d\overline{Q}_{\blacktriangle}+dQ_{\blacktriangledown}\otimes d\overline{Q}_{\blacktriangledown}$</td>
+<td>$h=dQ_1\otimes d\overline{Q}_1+dQ_2\otimes d\overline{Q}_2$</td>
 <td>the Hermitian metric</td>
 </tr>
 <tr>
@@ -196,7 +196,7 @@ is parallel and nowhere vanishing, so the canonical bundle of $\mathbb{C}^2$ is 
 <td>the Euclidean metric of $\mathbb{R}^4$</td>
 </tr>
 <tr>
-<td>$\Omega=-\operatorname{Im}h=\frac{i}{2}(dQ_{\blacktriangle}\wedge d\overline{Q}_{\blacktriangle}+dQ_{\blacktriangledown}\wedge d\overline{Q}_{\blacktriangledown})$</td>
+<td>$\Omega=-\operatorname{Im}h=\frac{i}{2}(dQ_1\wedge d\overline{Q}_1+dQ_2\wedge d\overline{Q}_2)$</td>
 <td>the Kähler form</td>
 </tr>
 <tr>
@@ -204,11 +204,11 @@ is parallel and nowhere vanishing, so the canonical bundle of $\mathbb{C}^2$ is 
 <td>the complex structure, $J^2=-I$</td>
 </tr>
 <tr>
-<td>$H(Q_1,Q_2)=Q_{1\blacktriangle}\overline{Q_{2\blacktriangle}}+Q_{1\blacktriangledown}\overline{Q_{2\blacktriangledown}}$</td>
+<td>$H(Q,Q')=Q_1\overline{Q'_1}+Q_2\overline{Q'_2}$</td>
 <td>the Hermitian form</td>
 </tr>
 <tr>
-<td>$B(Q_1,Q_2)=Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown}$</td>
+<td>$B(Q,Q')=Q_1Q'_1+Q_2Q'_2$</td>
 <td>the complex bilinear form</td>
 </tr>
 <tr>
@@ -216,7 +216,7 @@ is parallel and nowhere vanishing, so the canonical bundle of $\mathbb{C}^2$ is 
 <td>the Kähler potential, $\Omega=i\partial\bar\partial\digamma_{\mathrm{map}}$</td>
 </tr>
 <tr>
-<td>$\omega=dQ_{\blacktriangle}\wedge dQ_{\blacktriangledown}$</td>
+<td>$\omega=dQ_1\wedge dQ_2$</td>
 <td>the holomorphic symplectic form and volume form</td>
 </tr>
 <tr>
@@ -231,7 +231,7 @@ is parallel and nowhere vanishing, so the canonical bundle of $\mathbb{C}^2$ is 
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="duo-complex-numbers.html">Duo-Complex Numbers</a>, for the space and the Hermitian form.</li>
+<li><a href="the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>, for the space and the Hermitian form.</li>
 <li><a href="the-realification-of-c2.html">The Realification of $\mathbb{C}^2$</a>, for the identification with $\mathbb{R}^4$ and the complex structure $J$.</li>
 <li><a href="the-three-canonical-forms-on-c2.html">The Three Canonical Forms on $\mathbb{C}^2$</a>, for $H$, $B$ and the holomorphic symplectic form $\omega$, and their inertias.</li>
 <li><a href="the-subspaces-of-c2.html">The Subspaces of $\mathbb{C}^2$</a>, for the complex lines, the Lagrangian planes and the isotropic lines.</li>

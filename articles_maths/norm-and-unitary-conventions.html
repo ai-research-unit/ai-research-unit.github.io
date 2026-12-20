@@ -152,7 +152,7 @@ $$</p>
 Q_t=\lvert Q_t\rvert\,e^{i\arg Q_t},
 $$</p>
 <p>defined modulo $2\pi$; the branch is stated where the argument is used, and the principal argument in $(-\pi,\pi]$ is written $\operatorname{Arg}Q_t$. The same letter applies to a complex coefficient of a biquaternion, $\arg Q_\mu$, with $\lvert Q_\mu\rvert$ the modulus above.</p>
-<p><strong>The reduced biquaternions $\mathbb{B}_{\mathrm{red}}$</strong>, $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ with $Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{C}$ and declared axis $\vec u_{\mathrm r}^{2}=-1$; the marks are the bar and the tessarine sign ${}_{\mathrm{ts}}$, and ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$.</p>
+<p><strong>The reduced biquaternions $\mathbb{B}_{\mathrm{red}}$</strong>, $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ with $Q_{\mathrm{sc}},Q_{\mathrm{vect}}\in\mathbb{C}$ and declared axis $\vec u_{\mathrm r}^{2}=-1$; the marks are the bar and the tessarine sign ${}_{\mathrm{ts}}$, and ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -165,30 +165,30 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\langle\breve Q_1,\breve Q_2\rangle=Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown}$</td>
+<td>$\langle\breve Q_1,\breve Q_2\rangle=Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}Q_{2\mathrm{vect}}$</td>
 <td>plain</td>
-<td>$\langle\breve Q\rangle=Q_{\blacktriangle}^2+Q_{\blacktriangledown}^2$</td>
+<td>$\langle\breve Q\rangle=Q_{\mathrm{sc}}^2+Q_{\mathrm{vect}}^2$</td>
 <td>complex</td>
 <td>—</td>
 </tr>
 <tr>
-<td>$\langle\breve Q_1,\breve Q_2\rangle_{\mathrm{ts}}=Q_{1\blacktriangle}Q_{2\blacktriangle}-Q_{1\blacktriangledown}Q_{2\blacktriangledown}$</td>
+<td>$\langle\breve Q_1,\breve Q_2\rangle_{\mathrm{ts}}=Q_{1\mathrm{sc}}Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}Q_{2\mathrm{vect}}$</td>
 <td>tessarine</td>
-<td>$\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2$</td>
+<td>$\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^2-Q_{\mathrm{vect}}^2$</td>
 <td>complex</td>
 <td>multiplicative; invertibility; zero divisors</td>
 </tr>
 <tr>
-<td>$\langle\breve Q_1,\breve Q_2\rangle_{*}=Q_{1\blacktriangle}\bar Q_{2\blacktriangle}-Q_{1\blacktriangledown}\bar Q_{2\blacktriangledown}$</td>
+<td>$\langle\breve Q_1,\breve Q_2\rangle_{*}=Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}-Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}}$</td>
 <td>Hermitian</td>
-<td>$\langle\breve Q\rangle_{*}=\lvert Q_{\blacktriangle}\rvert^2-\lvert Q_{\blacktriangledown}\rvert^2$</td>
+<td>$\langle\breve Q\rangle_{*}=\lvert Q_{\mathrm{sc}}\rvert^2-\lvert Q_{\mathrm{vect}}\rvert^2$</td>
 <td>real, $(2,2)$</td>
 <td>indefinite</td>
 </tr>
 <tr>
-<td>$\langle\breve Q_1,\breve Q_2\rangle_{\mathrm{ts}*}=Q_{1\blacktriangle}\bar Q_{2\blacktriangle}+Q_{1\blacktriangledown}\bar Q_{2\blacktriangledown}$</td>
+<td>$\langle\breve Q_1,\breve Q_2\rangle_{\mathrm{ts}*}=Q_{1\mathrm{sc}}\bar Q_{2\mathrm{sc}}+Q_{1\mathrm{vect}}\bar Q_{2\mathrm{vect}}$</td>
 <td>tessarine-Hermitian</td>
-<td>$\langle\breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\blacktriangle}\rvert^2+\lvert Q_{\blacktriangledown}\rvert^2$</td>
+<td>$\langle\breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\mathrm{sc}}\rvert^2+\lvert Q_{\mathrm{vect}}\rvert^2$</td>
 <td>real, $(4,0)$</td>
 <td>definite; topology</td>
 </tr>
@@ -349,7 +349,7 @@ $$</p>
 <tr>
 <td>$\mathbb{B}_{\mathrm{red}}$, reduced biquaternion</td>
 <td>$U$</td>
-<td>$\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$</td>
+<td>$\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$</td>
 <td>$\langle\breve Q\rangle_{\mathrm{ts}}=1$</td>
 <td>the reduced-norm quadric</td>
 </tr>

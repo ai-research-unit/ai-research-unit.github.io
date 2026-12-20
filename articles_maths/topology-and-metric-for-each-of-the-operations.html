@@ -82,7 +82,7 @@ $$
 $$
 where $F(\breve Q)$ is the algebraic norm of the form. The four quantities are $\delta_{B}$, $\delta_{N}$, $\delta_{H}$ and $\delta_{K}$.</p>
 <p><strong>Theorem (the four quantities).</strong> Each $\delta_{F}$ is real, non-negative, symmetric, $\delta_{F}(\breve Q,\breve Q)=0$, and homogeneous in the sense $\delta_{F}(\lambda \breve Q_{1},\lambda \breve Q_{2})=\lvert\lambda\rvert\delta_{F}(\breve Q_{1},\breve Q_{2})$ for real $\lambda$; the four differ in whether they are positive definite and in whether they satisfy the triangle inequality.</p>
-<p><em>Proof.</em> The algebraic norms are $\langle \breve Q\rangle=Q_{\blacktriangle}^{2}+Q_{\blacktriangledown}^{2}$, $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$, $\langle \breve Q\rangle_{*}=\lvert Q_{\blacktriangle}\rvert^{2}-\lvert Q_{\blacktriangledown}\rvert^{2}$ and $\langle \breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\blacktriangle}\rvert^{2}+\lvert Q_{\blacktriangledown}\rvert^{2}$; their moduli are real and non-negative, vanish at $\breve Q_{1}=\breve Q_{2}$ because the form vanishes at the zero difference, are symmetric because the two bilinear forms are symmetric and the two sesquilinear forms are Hermitian, and are homogeneous of degree two in the difference, whence the square root is homogeneous of degree one.</p>
+<p><em>Proof.</em> The algebraic norms are $\langle \breve Q\rangle=Q_{\mathrm{sc}}^{2}+Q_{\mathrm{vect}}^{2}$, $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$, $\langle \breve Q\rangle_{*}=\lvert Q_{\mathrm{sc}}\rvert^{2}-\lvert Q_{\mathrm{vect}}\rvert^{2}$ and $\langle \breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\mathrm{sc}}\rvert^{2}+\lvert Q_{\mathrm{vect}}\rvert^{2}$; their moduli are real and non-negative, vanish at $\breve Q_{1}=\breve Q_{2}$ because the form vanishes at the zero difference, are symmetric because the two bilinear forms are symmetric and the two sesquilinear forms are Hermitian, and are homogeneous of degree two in the difference, whence the square root is homogeneous of degree one.</p>
 <h2 id="the-euclidean-metric">The Euclidean Metric</h2>
 <p><strong>The quantity of $\langle\cdot\rangle_{\mathrm{ts}*}$ is the Euclidean metric.</strong></p>
 <p><strong>Theorem (the metric).</strong> $\delta_{K}(\breve Q_{1},\breve Q_{2})=\lVert \breve Q_{1}-\breve Q_{2}\rVert$ is a metric on $\mathbb{B}_{\mathrm{red}}$: positive definite, symmetric, and satisfying the triangle inequality; it is the metric of <em>The Euclidean Topology of the Reduced Biquaternion Algebra</em>, complete and compatible with the Euclidean topology.</p>
@@ -97,7 +97,7 @@ where $F(\breve Q)$ is the algebraic norm of the form. The four quantities are $
 </ul>
 <p><em>Proof.</em> The vanishing of $\delta_{F}(\breve Q_{1},\breve Q_{2})$ with $\breve Q_{1}\neq \breve Q_{2}$ is the vanishing of $F(\breve Q_{1}-\breve Q_{2})$ at a non-zero element, which is precisely the isotropic set of the form $F$; the sets are those computed in <em>The Forms of the Algebra of the Reduced Biquaternions</em>, and $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ vanishes exactly on the zero divisors of <em>Zero Divisors of the Algebra of the Reduced Biquaternions</em>.</p>
 <p><strong>Theorem (the failure of the triangle inequality).</strong> Each of the three quantities violates the triangle inequality, with a witness on its own null set.</p>
-<p><em>Proof.</em> Take $\breve Q_{3}=0$. For $\delta_{B}$: with $\breve Q_{1}=1-\vec u_{\mathrm r}$ and $\breve Q_{2}=1+\vec u_{\mathrm r}$ one has $\langle \breve Q_{1}\rangle=Q_{\blacktriangle}^{2}+Q_{\blacktriangledown}^{2}=1+i^{2}=0$ and $\langle \breve Q_{2}\rangle=0$, while $\breve Q_{1}-\breve Q_{2}=2(-\vec u_{\mathrm r})$ has $\langle 2(-\vec u_{\mathrm r})\rangle=0+(2i)^{2}=-4$, so $\delta_{B}(\breve Q_{1},\breve Q_{2})=2$ while $\delta_{B}(\breve Q_{1},0)+\delta_{B}(0,\breve Q_{2})=0+0=0$, and the triangle inequality fails. For $\delta_{H}$: with $\breve Q_{1}=1+i\vec u_{\mathrm r}$ and $\breve Q_{2}=1-i\vec u_{\mathrm r}$ one has $\langle \breve Q_{1}\rangle_{*}=1-1=0$ and $\langle \breve Q_{2}\rangle_{*}=0$, while $\breve Q_{1}-\breve Q_{2}=2i\vec u_{\mathrm r}$ has $\langle 2i\vec u_{\mathrm r}\rangle_{*}=0-4=-4$, so $\delta_{H}(\breve Q_{1},\breve Q_{2})=2&gt;0+0$. For $\delta_{N}$: with $\breve Q_{1}=1+i\vec u_{\mathrm r}$ and $\breve Q_{2}=1-i\vec u_{\mathrm r}$ one has $Q_{+}=2,Q_{-}=0$ for $\breve Q_{1}$ and $Q_{+}=0,Q_{-}=2$ for $\breve Q_{2}$, so $\langle \breve Q_{1}\rangle_{\mathrm{ts}}=\langle \breve Q_{2}\rangle_{\mathrm{ts}}=0$, while $\breve Q_{1}-\breve Q_{2}=2i\vec u_{\mathrm r}$ has $\langle 2i\vec u_{\mathrm r}\rangle_{\mathrm{ts}}=0-(2)^{2}=-4$, so $\delta_{N}(\breve Q_{1},\breve Q_{2})=2&gt;0+0$.</p>
+<p><em>Proof.</em> Take $\breve Q_{3}=0$. For $\delta_{B}$: with $\breve Q_{1}=1-\vec u_{\mathrm r}$ and $\breve Q_{2}=1+\vec u_{\mathrm r}$ one has $\langle \breve Q_{1}\rangle=Q_{\mathrm{sc}}^{2}+Q_{\mathrm{vect}}^{2}=1+i^{2}=0$ and $\langle \breve Q_{2}\rangle=0$, while $\breve Q_{1}-\breve Q_{2}=2(-\vec u_{\mathrm r})$ has $\langle 2(-\vec u_{\mathrm r})\rangle=0+(2i)^{2}=-4$, so $\delta_{B}(\breve Q_{1},\breve Q_{2})=2$ while $\delta_{B}(\breve Q_{1},0)+\delta_{B}(0,\breve Q_{2})=0+0=0$, and the triangle inequality fails. For $\delta_{H}$: with $\breve Q_{1}=1+i\vec u_{\mathrm r}$ and $\breve Q_{2}=1-i\vec u_{\mathrm r}$ one has $\langle \breve Q_{1}\rangle_{*}=1-1=0$ and $\langle \breve Q_{2}\rangle_{*}=0$, while $\breve Q_{1}-\breve Q_{2}=2i\vec u_{\mathrm r}$ has $\langle 2i\vec u_{\mathrm r}\rangle_{*}=0-4=-4$, so $\delta_{H}(\breve Q_{1},\breve Q_{2})=2&gt;0+0$. For $\delta_{N}$: with $\breve Q_{1}=1+i\vec u_{\mathrm r}$ and $\breve Q_{2}=1-i\vec u_{\mathrm r}$ one has $Q_{+}=2,Q_{-}=0$ for $\breve Q_{1}$ and $Q_{+}=0,Q_{-}=2$ for $\breve Q_{2}$, so $\langle \breve Q_{1}\rangle_{\mathrm{ts}}=\langle \breve Q_{2}\rangle_{\mathrm{ts}}=0$, while $\breve Q_{1}-\breve Q_{2}=2i\vec u_{\mathrm r}$ has $\langle 2i\vec u_{\mathrm r}\rangle_{\mathrm{ts}}=0-(2)^{2}=-4$, so $\delta_{N}(\breve Q_{1},\breve Q_{2})=2&gt;0+0$.</p>
 <p><strong>Corollary (the failure is exactly the zero divisors and the isotropic sets).</strong> The three quantities fail as metrics precisely on the sets where their forms vanish, and those sets are non-trivial: the zero-divisor set for $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$, the isotropic cone for $\langle\cdot,\cdot\rangle$ and the null quadric for $\langle\cdot,\cdot\rangle_{*}$. The Euclidean quantity $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ has no such set, its form being positive definite, and it is the only one of the four that is a metric.</p>
 <p><em>Proof.</em> A non-negative symmetric homogeneous function vanishing at distinct points or failing the triangle inequality is not a metric; the failures are exhibited on the null sets, and $\langle\cdot\rangle_{\mathrm{ts}*}$ has no null set other than the origin.</p>
 <h2 id="the-isometries-of-each-quantity">The Isometries of Each Quantity</h2>
@@ -109,7 +109,7 @@ $$
 \;}
 $$
 for $F=B,N,H,K$; hence each involution is an isometry of $\mathbb{B}_{\mathrm{red}}$ for each of the four quantities, and the three form a Klein four-group of isometries.</p>
-<p><em>Proof.</em> The tessarine sign negates the second complex coordinate, which leaves $Q_{\blacktriangle}^{2}+Q_{\blacktriangledown}^{2}$, $Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$, $\lvert Q_{\blacktriangle}\rvert^{2}-\lvert Q_{\blacktriangledown}\rvert^{2}$ and $\lvert Q_{\blacktriangle}\rvert^{2}+\lvert Q_{\blacktriangledown}\rvert^{2}$ unchanged; the bar conjugates both coordinates, which conjugates the complex-valued $\langle \breve Q\rangle$ and $\langle \breve Q\rangle_{\mathrm{ts}}$ and leaves the real-valued $\langle \breve Q\rangle_{*}$ and $\langle \breve Q\rangle_{\mathrm{ts}*}$ unchanged; the star is the composite, and the modulus is invariant under conjugation. The group is that of <em>The Two Involutions and the Group of Involutions</em>.</p>
+<p><em>Proof.</em> The tessarine sign negates the second complex coordinate, which leaves $Q_{\mathrm{sc}}^{2}+Q_{\mathrm{vect}}^{2}$, $Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$, $\lvert Q_{\mathrm{sc}}\rvert^{2}-\lvert Q_{\mathrm{vect}}\rvert^{2}$ and $\lvert Q_{\mathrm{sc}}\rvert^{2}+\lvert Q_{\mathrm{vect}}\rvert^{2}$ unchanged; the bar conjugates both coordinates, which conjugates the complex-valued $\langle \breve Q\rangle$ and $\langle \breve Q\rangle_{\mathrm{ts}}$ and leaves the real-valued $\langle \breve Q\rangle_{*}$ and $\langle \breve Q\rangle_{\mathrm{ts}*}$ unchanged; the star is the composite, and the modulus is invariant under conjugation. The group is that of <em>The Two Involutions and the Group of Involutions</em>.</p>
 <h2 id="the-level-sets-of-each-product">The Level Sets of Each Product</h2>
 <p><strong>Each product has a unit set, the level set of its norm at the central value.</strong></p>
 <div class="table-scroll"><table>
@@ -123,7 +123,7 @@ for $F=B,N,H,K$; hence each involution is an isometry of $\mathbb{B}_{\mathrm{re
 <tbody>
 <tr>
 <td>$\langle\cdot,\cdot\rangle$</td>
-<td>$\langle \breve Q\rangle=1$, that is $q_{\blacktriangle}^{2}-{q'_{\blacktriangle}}^{2}+q_{\blacktriangledown}^{2}-{q'_{\blacktriangledown}}^{2}+2i(q_{\blacktriangle}q'_{\blacktriangle}+q_{\blacktriangledown}q'_{\blacktriangledown})=1$</td>
+<td>$\langle \breve Q\rangle=1$, that is $q_{\mathrm{sc}}^{2}-{q'_{\mathrm{sc}}}^{2}+q_{\mathrm{vect}}^{2}-{q'_{\mathrm{vect}}}^{2}+2i(q_{\mathrm{sc}}q'_{\mathrm{sc}}+q_{\mathrm{vect}}q'_{\mathrm{vect}})=1$</td>
 <td>a complex quadric of real dimension two</td>
 </tr>
 <tr>
@@ -133,12 +133,12 @@ for $F=B,N,H,K$; hence each involution is an isometry of $\mathbb{B}_{\mathrm{re
 </tr>
 <tr>
 <td>$\langle\cdot\rangle_{*}$</td>
-<td>$\langle \breve Q\rangle_{*}=1$, that is $q_{\blacktriangle}^{2}+{q'_{\blacktriangle}}^{2}-q_{\blacktriangledown}^{2}-{q'_{\blacktriangledown}}^{2}=1$</td>
+<td>$\langle \breve Q\rangle_{*}=1$, that is $q_{\mathrm{sc}}^{2}+{q'_{\mathrm{sc}}}^{2}-q_{\mathrm{vect}}^{2}-{q'_{\mathrm{vect}}}^{2}=1$</td>
 <td>a one-sheeted hyperboloid of inertia $(2,2)$</td>
 </tr>
 <tr>
 <td>$\langle\cdot\rangle_{\mathrm{ts}*}$</td>
-<td>$\langle \breve Q\rangle_{\mathrm{ts}*}=1$, that is $q_{\blacktriangle}^{2}+{q'_{\blacktriangle}}^{2}+q_{\blacktriangledown}^{2}+{q'_{\blacktriangledown}}^{2}=1$</td>
+<td>$\langle \breve Q\rangle_{\mathrm{ts}*}=1$, that is $q_{\mathrm{sc}}^{2}+{q'_{\mathrm{sc}}}^{2}+q_{\mathrm{vect}}^{2}+{q'_{\mathrm{vect}}}^{2}=1$</td>
 <td>the Euclidean sphere $S^{3}$</td>
 </tr>
 </tbody>
@@ -166,28 +166,28 @@ for $F=B,N,H,K$; hence each involution is an isometry of $\mathbb{B}_{\mathrm{re
 <tbody>
 <tr>
 <td>$\breve Q \breve Q_{2}$</td>
-<td>$\langle \breve Q\rangle=Q_{\blacktriangle}^{2}+Q_{\blacktriangledown}^{2}$</td>
+<td>$\langle \breve Q\rangle=Q_{\mathrm{sc}}^{2}+Q_{\mathrm{vect}}^{2}$</td>
 <td>$\lvert \langle \breve Q_{1}-\breve Q_{2}\rangle\rvert^{1/2}$</td>
 <td>no, degenerate</td>
 <td>complex quadric $\langle \breve Q\rangle=1$</td>
 </tr>
 <tr>
 <td>$\breve Q_{\mathrm{ts}}\breve Q_{2}$</td>
-<td>$\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$</td>
+<td>$\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\mathrm{sc}}^{2}-Q_{\mathrm{vect}}^{2}$</td>
 <td>$\lvert \langle \breve Q_{1}-\breve Q_{2}\rangle_{\mathrm{ts}}\rvert^{1/2}$</td>
 <td>no, degenerate</td>
 <td>hyperboloid $Q_{+}Q_{-}=1$</td>
 </tr>
 <tr>
 <td>$\breve Q \breve Q_{2}^{*}$</td>
-<td>$\langle \breve Q\rangle_{*}=\lvert Q_{\blacktriangle}\rvert^{2}-\lvert Q_{\blacktriangledown}\rvert^{2}$</td>
+<td>$\langle \breve Q\rangle_{*}=\lvert Q_{\mathrm{sc}}\rvert^{2}-\lvert Q_{\mathrm{vect}}\rvert^{2}$</td>
 <td>$\lvert \langle \breve Q_{1}-\breve Q_{2}\rangle_{*}\rvert^{1/2}$</td>
 <td>no, indefinite</td>
 <td>hyperboloid $\langle \breve Q\rangle_{*}=1$</td>
 </tr>
 <tr>
 <td>$\breve Q_{\mathrm{ts}}\breve Q_{2}^{*}$</td>
-<td>$\langle \breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\blacktriangle}\rvert^{2}+\lvert Q_{\blacktriangledown}\rvert^{2}$</td>
+<td>$\langle \breve Q\rangle_{\mathrm{ts}*}=\lvert Q_{\mathrm{sc}}\rvert^{2}+\lvert Q_{\mathrm{vect}}\rvert^{2}$</td>
 <td>$\sqrt{\langle \breve Q_{1}-\breve Q_{2}\rangle_{\mathrm{ts}*}}$</td>
 <td><strong>yes</strong></td>
 <td>sphere $S^{3}$</td>

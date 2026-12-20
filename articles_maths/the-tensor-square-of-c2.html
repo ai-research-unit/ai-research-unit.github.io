@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Tensor Square of $\mathbb{C}^2$ — Biquaternion Universe</title>
-  <meta name="description" content="This article treats the tensor square of the duo-complex numbers. The square has complex dimension, and it decomposes canonically into the symmetric…">
+  <meta name="description" content="This article treats the tensor square of the complex two-dimensional space. The square has complex dimension, and it decomposes canonically into the…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -73,7 +73,7 @@
       <div class="article-body">
         <h1 id="the-tensor-square-of-math0"><strong>The Tensor Square of $\mathbb{C}^2$</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>This article treats the tensor square $V\otimes V$ of the duo-complex numbers. The square has complex dimension $4$, and it decomposes canonically into the symmetric square and the alternating square,
+<p>This article treats the tensor square $V\otimes V$ of the complex two-dimensional space. The square has complex dimension $4$, and it decomposes canonically into the symmetric square and the alternating square,
 $$
 V\otimes V=\operatorname{sym}^2V\oplus\Lambda^2V,\qquad 4=3+1.
 $$
@@ -115,10 +115,10 @@ and a basis of the alternating square is $e_1\wedge e_2=e_1\otimes e_2-e_2\otime
 <p><em>Proof.</em> The three vectors are fixed by $\tau$ and independent. A fixed tensor $\sum_{ij}c_{ij}e_i\otimes e_j$ satisfies $c_{ij}=c_{ji}$, so it is determined by the three coefficients $c_{11},c_{12},c_{22}$.</p>
 <p><strong>Proposition (binary quadratic forms).</strong> After the choice of the basis, the symmetric square is identified with the space of homogeneous polynomials of degree $2$ in two variables,
 $$
-\operatorname{sym}^2V\cong\{aQ_{\blacktriangle}^2+bQ_{\blacktriangle}Q_{\blacktriangledown}+cQ_{\blacktriangledown}^2:a,b,c\in\mathbb{C}\},
+\operatorname{sym}^2V\cong\{aQ_1^2+bQ_1Q_2+cQ_2^2:a,b,c\in\mathbb{C}\},
 $$
 of dimension $3$.</p>
-<p><em>Proof.</em> The identification sends $e_1\odot e_1$, $e_1\odot e_2=e_2\odot e_1$ and $e_2\odot e_2$ to $Q_{\blacktriangle}^2$, $Q_{\blacktriangle}Q_{\blacktriangledown}$ and $Q_{\blacktriangledown}^2$; the three monomials are a basis, and the correspondence is linear and bijective.</p>
+<p><em>Proof.</em> The identification sends $e_1\odot e_1$, $e_1\odot e_2=e_2\odot e_1$ and $e_2\odot e_2$ to $Q_1^2$, $Q_1Q_2$ and $Q_2^2$; the three monomials are a basis, and the correspondence is linear and bijective.</p>
 <p><strong>Definition.</strong> The <strong>Veronese map</strong> is
 $$
 \nu:\mathbb{P}(V)\longrightarrow\mathbb{P}(\operatorname{sym}^2V),\qquad[Q]\longmapsto[Q\odot Q].
@@ -248,7 +248,7 @@ where $\operatorname{sym}^2V$ is irreducible of dimension $3$ and $\Lambda^2V$ i
 </table></div>
 <p><strong>Remark (the spin interpretation).</strong> For $\mathrm{SU}(2)$, the space $V$ is the spinor representation of spin $\tfrac12$, the symmetric square is the spin-$1$ representation of dimension $3$, and the alternating square is the scalar of spin $0$. <strong>The tensor square of a spinor is a vector plus a scalar</strong>, which is the elementary case of the addition of angular momenta; the spin representation is <em>The One-Sided Action and the Spin Representation</em>, and the groups are <em>The Classical Groups of $\mathbb{C}^2$</em>.</p>
 <h2 id="summary">Summary</h2>
-<p>The tensor square $V\otimes V$ has dimension $4$ and decomposes canonically under the swap into the symmetric square of dimension $3$ and the alternating square of dimension $1$: $4=3+1$, or $6+2$ over $\mathbb{R}$. The symmetric square is, after a basis, the space of binary quadratic forms $aQ_{\blacktriangle}^2+bQ_{\blacktriangle}Q_{\blacktriangledown}+cQ_{\blacktriangledown}^2$, with the rank-one elements forming the Veronese conic $b^2-4ac=0$ in $\mathbb{CP}^2$; the alternating square is the line of the determinant, on which $g$ acts by $\det g$, and it has no canonical generator.</p>
+<p>The tensor square $V\otimes V$ has dimension $4$ and decomposes canonically under the swap into the symmetric square of dimension $3$ and the alternating square of dimension $1$: $4=3+1$, or $6+2$ over $\mathbb{R}$. The symmetric square is, after a basis, the space of binary quadratic forms $aQ_1^2+bQ_1Q_2+cQ_2^2$, with the rank-one elements forming the Veronese conic $b^2-4ac=0$ in $\mathbb{CP}^2$; the alternating square is the line of the determinant, on which $g$ acts by $\det g$, and it has no canonical generator.</p>
 <p>The square is canonically the endomorphism algebra only as $V\otimes V^{*}\cong\operatorname{End}(V)$, by $u\otimes\ell\mapsto(Q\mapsto\ell(Q)u)$. A nondegenerate bilinear form $F$ gives an isomorphism $V\otimes V\cong\operatorname{End}(V)$, $u\otimes v\mapsto(Q\mapsto F(v,Q)u)$, and a twisted product $(u\otimes v)(u'\otimes v')=F(v,u')u\otimes v'$ with identity $\sum_{ij}(F^{-1})_{ij}e_i\otimes e_j$; the resulting algebra is $M_2(\mathbb{C})\cong\mathbb{B}$. For $F$ symmetric the two summands correspond to the symmetric and the anti-self-adjoint operators; for $F$ alternating they correspond to $\mathfrak{sp}(2)$ and the scalars. Under $\mathrm{SL}_2(\mathbb{C})$ the square is the sum of the irreducible representation of dimension $3$ and the trivial one, and under $\mathrm{GL}_2(\mathbb{C})$ the second summand is the determinant character.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -307,7 +307,7 @@ where $\operatorname{sym}^2V$ is irreducible of dimension $3$ and $\Lambda^2V$ i
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="duo-complex-numbers.html">Duo-Complex Numbers</a>, for the space and its forms.</li>
+<li><a href="the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>, for the space and its forms.</li>
 <li><a href="the-endomorphisms-of-c2.html">The Endomorphisms of $\mathbb{C}^2$</a>, the previous article, for the algebra $M_2(\mathbb{C})$ and its identification with the biquaternion algebra.</li>
 <li><a href="the-three-canonical-forms-on-c2.html">The Three Canonical Forms on $\mathbb{C}^2$</a>, for the forms $B$ and $\omega$ used in the twisted product.</li>
 <li><a href="the-plain-bilinear-product.html">The Biquaternion Algebra</a>, for the algebra $\mathbb{B}\cong M_2(\mathbb{C})$ and its simple module.</li>

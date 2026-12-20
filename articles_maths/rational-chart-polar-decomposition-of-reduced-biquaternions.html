@@ -93,9 +93,9 @@ $$</p>
 <p>Every numerical value displayed below was recomputed in double precision.</p>
 <h2 id="the-unit-factor-and-its-chart">The Unit Factor and Its Chart</h2>
 <h3 id="the-modulusunit-form-recalled">The Modulus–Unit Form Recalled</h3>
-<p>For a reduced biquaternion $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ the bar is $\bar{\breve Q}=\bar Q_{\blacktriangle}+i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$, and the product</p>
+<p>For a reduced biquaternion $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$ the bar is $\bar{\breve Q}=\bar Q_{\mathrm{sc}}+i\vec u_{\mathrm r}\bar Q_{\mathrm{vect}}$, and the product</p>
 <p>$$
-\breve Q\bar{\breve Q}=\bigl(|Q_{\blacktriangle}|^2+|Q_{\blacktriangledown}|^2\bigr)+2i\vec u_{\mathrm r}\operatorname{Re}(Q_{\blacktriangle}\bar Q_{\blacktriangledown})
+\breve Q\bar{\breve Q}=\bigl(|Q_{\mathrm{sc}}|^2+|Q_{\mathrm{vect}}|^2\bigr)+2i\vec u_{\mathrm r}\operatorname{Re}(Q_{\mathrm{sc}}\bar Q_{\mathrm{vect}})
 $$</p>
 <p>lies in the cone $P$ exactly when $\breve Q$ is invertible. The modulus is the positive square root $\breve M_{\mathrm{mod}}=\sqrt{\breve Q\bar{\breve Q}}$ in $P$, an element of $P$ fixed by the bar, and the unit factor is</p>
 <p>$$
@@ -201,7 +201,7 @@ $$</p>
 <p>$$
 {\mathbb{B}_{\mathrm{red}}}^{\times}\setminus(W_+\cup W_-).
 $$</p>
-<p>The zero divisors are excluded twice over: they are the lines $Q_{\blacktriangle}=Q_{\blacktriangledown}$ and $Q_{\blacktriangle}=-Q_{\blacktriangledown}$, and $Q_{\blacktriangle}=Q_{\blacktriangledown}$ lies in $W_-$ while $Q_{\blacktriangle}=-Q_{\blacktriangledown}$ lies in $W_+$. The walls are larger than the zero divisors. An invertible element can have $Q_{+}$ real and negative, for instance $Q_{\blacktriangle}=-3/2$, $Q_{\blacktriangledown}=1/2$, where $Q_{+}=-1$ and $Q_{-}=-2$; such an invertible element lies on both walls and has no chart coordinate, although it has a perfectly good modulus–unit decomposition with unit factor $(-1,-1)$.</p>
+<p>The zero divisors are excluded twice over: they are the lines $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ and $Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}$, and $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ lies in $W_-$ while $Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}$ lies in $W_+$. The walls are larger than the zero divisors. An invertible element can have $Q_{+}$ real and negative, for instance $Q_{\mathrm{sc}}=-3/2$, $Q_{\mathrm{vect}}=1/2$, where $Q_{+}=-1$ and $Q_{-}=-2$; such an invertible element lies on both walls and has no chart coordinate, although it has a perfectly good modulus–unit decomposition with unit factor $(-1,-1)$.</p>
 <p>In the formula $s_k=i(u_k-1)/(u_k+1)$ the two exclusions are visible at once: the denominator of the first vanishes at $u_+=-1$, that is $Q_{+}=-\varrho_+$, and the denominator of the second at $u_-=-1$. The numerator and denominator of the second form both vanish at a zero divisor, where one of $\varrho_+,\varrho_-$ is zero and no decomposition of any kind exists.</p>
 <h2 id="the-group-law">The Group Law</h2>
 <p>The product of two unit factors is a unit factor, and the coordinates of the product are rational functions of the two pairs of coordinates.</p>
@@ -265,7 +265,7 @@ $$</p>
 <p>Every point of the torus avoids at least one of these sets, because a unit complex number cannot equal both $+1$ and $-1$. The four charts therefore cover the torus. They are the product of the two charts of each circle, and the multiplier $i\vec u_{\mathrm r}$ is what makes the two circles independent.</p>
 <h3 id="the-cut">The Cut</h3>
 <p>The domain of one chart is the complement of the two walls $W_+$ and $W_-$. The wall $W_+$ is the set on which the first circular component is a non-positive real, and $W_-$ the set on which the second is. Each is a real three-dimensional half-space, and their union is the cut.</p>
-<p>The cut is not the zero-divisor set, which is the union of the two lines $Q_{\blacktriangle}=Q_{\blacktriangledown}$ and $Q_{\blacktriangle}=-Q_{\blacktriangledown}$: the zero divisors are the part of the walls where $\varrho_+\varrho_-=0$. The cut is the price of the chart, not a singularity of the decomposition.</p>
+<p>The cut is not the zero-divisor set, which is the union of the two lines $Q_{\mathrm{sc}}=Q_{\mathrm{vect}}$ and $Q_{\mathrm{sc}}=-Q_{\mathrm{vect}}$: the zero divisors are the part of the walls where $\varrho_+\varrho_-=0$. The cut is the price of the chart, not a singularity of the decomposition.</p>
 <p>The chart has three properties, and they are the terms of an exchange.</p>
 <ul>
 <li><strong>It is rational.</strong> Both $c(s)$ and its inverse are ratios of polynomials, and the reconstruction uses field operations alone. No transcendental function and no infinite series occur.</li>
@@ -274,9 +274,9 @@ $$</p>
 </ul>
 <p>The modulus–unit form is global and uses a square root. The exponential form, treated in <em>Polar Decomposition of Reduced Biquaternions</em>, is global and uses a transcendental function. The present form is the one that stays rational, and locality is its price.</p>
 <h2 id="the-matrix-picture">The Matrix Picture</h2>
-<p>In the complex basis $\{1,i\vec u_{\mathrm r}\}$ the unit $u(s_1,s_2)=u_{\blacktriangle}+i\vec u_{\mathrm r}u_{\blacktriangledown}$ is the block matrix</p>
+<p>In the complex basis $\{1,i\vec u_{\mathrm r}\}$ the unit $u(s_1,s_2)=u_{\mathrm{sc}}+i\vec u_{\mathrm r}u_{\mathrm{vect}}$ is the block matrix</p>
 <p>$$
-M_u=\begin{pmatrix}u_{\blacktriangle}&amp;u_{\blacktriangledown}\\u_{\blacktriangledown}&amp;u_{\blacktriangle}\end{pmatrix}
+M_u=\begin{pmatrix}u_{\mathrm{sc}}&amp;u_{\mathrm{vect}}\\u_{\mathrm{vect}}&amp;u_{\mathrm{sc}}\end{pmatrix}
 =\frac12\begin{pmatrix}c(s_1)+c(s_2)&amp;c(s_1)-c(s_2)\\ c(s_1)-c(s_2)&amp;c(s_1)+c(s_2)\end{pmatrix}.
 $$</p>
 <p>The change of basis $(z,w)\mapsto(z+w,z-w)$ diagonalises it:</p>
@@ -295,7 +295,7 @@ $$</p>
 <p>The matrix lies in $SO(4)$. Its determinant is $\lvert c(s_1)\rvert^2\lvert c(s_2)\rvert^2=1$, and its trace is $2\cos\theta_1+2\cos\theta_2$. It is conformal exactly when $\theta_1=\pm\theta_2$, that is when $s_1=\pm s_2$; otherwise it has two distinct rotation angles.</p>
 <h2 id="worked-examples">Worked Examples</h2>
 <h3 id="a-generic-element">A Generic Element</h3>
-<p>Take $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$, so $Q_{\blacktriangle}=3+4i$ and $Q_{\blacktriangledown}=1-i$. The circular components and scales are</p>
+<p>Take $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$, so $Q_{\mathrm{sc}}=3+4i$ and $Q_{\mathrm{vect}}=1-i$. The circular components and scales are</p>
 <p>$$
 Q_{+}=4+3i,\quad \varrho_+=5,\qquad Q_{-}=2+5i,\quad \varrho_-=\sqrt{29}=5.385164807134504.
 $$</p>
@@ -442,8 +442,8 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$</td>
-<td>the element, $Q_{\blacktriangle}$ scalar part, $Q_{\blacktriangledown}$ split part</td>
+<td>$\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$</td>
+<td>the element, $Q_{\mathrm{sc}}$ scalar part, $Q_{\mathrm{vect}}$ split part</td>
 </tr>
 <tr>
 <td>$\breve M_{\mathrm{mod}}\in P$</td>

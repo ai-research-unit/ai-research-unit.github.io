@@ -73,7 +73,7 @@
       <div class="article-body">
         <h1 id="the-reduced-biquaternion-quadratic-map-and-its-julia-sets"><strong>The Reduced Biquaternion Quadratic Map and Its Julia Sets</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ of basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, with element $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$, idempotent coordinates $(Q_{+},Q_{-})=(Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown})$ and the two central idempotents $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$. The quadratic family of the algebra is</p>
+<p>The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ of basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, with element $\breve Q=Q_{\mathrm{sc}}+i\vec u_{\mathrm r}Q_{\mathrm{vect}}$, idempotent coordinates $(Q_{+},Q_{-})=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}},Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$ and the two central idempotents $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$. The quadratic family of the algebra is</p>
 <p>$$
 F_{C}(\breve Q)=\breve Q^{2}+C,\qquad C\in\mathbb{B}_{\mathrm{red}},
 $$</p>
@@ -135,7 +135,7 @@ $$</p>
 <p>so $g$ maps the dynamics of $C$ to the dynamics of $g(C)$; in particular $g$ maps $\mathcal{K}_{C}$ onto $\mathcal{K}_{g(C)}$ and $\mathcal{J}_{C}$ onto $\mathcal{J}_{g(C)}$, and if $g(C)=C$ then $g$ preserves both sets.</p>
 <p><strong>Proof.</strong> Each involution is a real-algebra isomorphism onto its image and an isometry of the topological norm, so it commutes with the squaring and carries the translation by $C$ to the translation by $g(C)$; the statement about the sets follows from the uniqueness of the filled Julia set as the bounded orbit locus.</p>
 <p><strong>Corollary (the symmetry group of a real parameter).</strong> A parameter fixed by all three involutions is central and real, $C=c\cdot1$ with $c\in\mathbb{R}$, and then the dynamics is equivariant under the whole group of involutions; a central complex parameter, $C=c\cdot1$ with $c$ non-real, is fixed by the tessarine sign and by no other nontrivial involution.</p>
-<p><strong>Proof.</strong> The fixed set of the coefficient conjugation is the real-coefficient subspace, the fixed set of the tessarine sign is the set of elements with $Q_{\blacktriangledown}=0$, and the fixed set of the star is their intersection; the central elements are the ones with $Q_{\blacktriangledown}=0$, and their bar-fixed part is the real central line.</p>
+<p><strong>Proof.</strong> The fixed set of the coefficient conjugation is the real-coefficient subspace, the fixed set of the tessarine sign is the set of elements with $Q_{\mathrm{vect}}=0$, and the fixed set of the star is their intersection; the central elements are the ones with $Q_{\mathrm{vect}}=0$, and their bar-fixed part is the real central line.</p>
 <h2 id="the-critical-set-and-the-central-parameter">The Critical Set and the Central Parameter</h2>
 <p><strong>Proposition (the critical orbits).</strong> The critical set is the zero-divisor cone $\mathscr{Z}=\{Q_{+}=0\}\cup\{Q_{-}=0\}$, and the critical orbits are the orbits of its elements; the orbit of the origin is the orbit of the pair $(0,0)$, that is of the pair of the critical points of the two complex maps.</p>
 <p><strong>Proof.</strong> The critical set is the set where the derivative is not invertible, which is the zero-divisor cone by the corollary above, and the origin is the unique point where the derivative vanishes.</p>
@@ -164,7 +164,7 @@ $$</p>
 <td>the quadratic map of the algebra</td>
 </tr>
 <tr>
-<td>$(Q_{+},Q_{-})=(Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown})$</td>
+<td>$(Q_{+},Q_{-})=(Q_{\mathrm{sc}}+Q_{\mathrm{vect}},Q_{\mathrm{sc}}-Q_{\mathrm{vect}})$</td>
 <td>the idempotent coordinates, $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$</td>
 </tr>
 <tr>

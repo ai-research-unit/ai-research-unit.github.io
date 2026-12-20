@@ -86,9 +86,9 @@ $$</p>
 $$
 e_1=\begin{pmatrix}1\\0\end{pmatrix},\qquad e_2=\begin{pmatrix}0\\1\end{pmatrix},
 \qquad
-u=\begin{pmatrix}u_{\blacktriangle}\\ u_{\blacktriangledown}\end{pmatrix},
+u=\begin{pmatrix}u_1\\ u_2\end{pmatrix},
 \qquad
-v=\begin{pmatrix}v_{\blacktriangle}\\ v_{\blacktriangledown}\end{pmatrix},
+v=\begin{pmatrix}v_1\\ v_2\end{pmatrix},
 $$
 and the operator space is $M_2(\mathbb{C})$ with the matrix units $E_{jk}=e_je_k^{\mathsf T}$.</p>
 <p><strong>The order of the article.</strong> The three pairings and their Gram matrices come first (§<em>The Three Pairings and Their Gram Matrices</em>), then the effect of conjugating one argument (§<em>The Pairings with a Conjugated Argument</em>) and the table of what each form sees (§<em>What Each Form Sees</em>). The pairings of two operators follow (§<em>The Pairings of Two Operators</em>), then the determinant as a quadratic form (§<em>The Determinant as a Quadratic Form</em>) and the four norms (§<em>The Four Norms</em>). The last two sections read the column pairings as traces of rank-one operators (§<em>The Factors</em>) and record what the size two buys (§<em>What the Module Size Gives</em>).</p>
@@ -98,14 +98,14 @@ and the operator space is $M_2(\mathbb{C})$ with the matrix units $E_{jk}=e_je_k
 <p><strong>Three pairings, three matrices, and the matrices are the whole content.</strong></p>
 <p><strong>Definition.</strong> The three canonical pairings of two columns are
 $$
-B(u,v)=u^{\mathsf T}v=u_{\blacktriangle}v_{\blacktriangle}+u_{\blacktriangledown}v_{\blacktriangledown},
+B(u,v)=u^{\mathsf T}v=u_1v_1+u_2v_2,
 \qquad
-\omega(u,v)=u^{\mathsf T}J_2v=u_{\blacktriangle}v_{\blacktriangledown}-u_{\blacktriangledown}v_{\blacktriangle},
+\omega(u,v)=u^{\mathsf T}J_2v=u_1v_2-u_2v_1,
 \qquad
 J_2=\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix},
 $$
 $$
-H(u,v)=u^{\mathsf T}\overline{v}=u_{\blacktriangle}\overline{v_{\blacktriangle}}+u_{\blacktriangledown}\overline{v_{\blacktriangledown}} .
+H(u,v)=u^{\mathsf T}\overline{v}=u_1\overline{v_1}+u_2\overline{v_2} .
 $$
 <strong>The first two are complex bilinear, the third is linear in the first slot and conjugate-linear in the second</strong>, which is the convention of the whole corpus.</p>
 <p><strong>Proposition (the Gram matrices).</strong> In the basis $(e_1,e_2)$,
@@ -120,12 +120,12 @@ and each is invertible, of determinant $1$.</p>
 <p><strong>Proposition (the three identifications with the dual).</strong> Each nondegenerate pairing identifies $V$ with $V^{*}$, and the three identifications are
 $$
 u\longmapsto u^{\mathsf T},\qquad
-u\longmapsto u^{\mathsf T}J_2=(-u_{\blacktriangledown},\ u_{\blacktriangle}),\qquad
-u\longmapsto u^{\dagger}=(\overline{u_{\blacktriangle}},\ \overline{u_{\blacktriangledown}}),
+u\longmapsto u^{\mathsf T}J_2=(-u_2,\ u_1),\qquad
+u\longmapsto u^{\dagger}=(\overline{u_1},\ \overline{u_2}),
 $$
 with the values $u^{\mathsf T}v$, $u^{\mathsf T}J_2v$ and $\overline{u^{\dagger}v}$. The first two are $\mathbb{C}$-linear and the third is conjugate-linear; <strong>the second is the first rotated by a quarter turn in the coefficient plane.</strong></p>
-<p><em>Proof.</em> The row $u^{\mathsf T}G$ is the functional $v\mapsto u^{\mathsf T}Gv$; with $G=I_2$ and $G=J_2$ it gives the first two rows. The third is the conjugate of the plain product, $u_{\blacktriangle}\overline{v_{\blacktriangle}}+u_{\blacktriangledown}\overline{v_{\blacktriangledown}}=\overline{u^{\dagger}v}$, and $u\mapsto u^{\dagger}$ is conjugate-linear because it conjugates the coordinates. ∎</p>
-<p><strong>The three matrices are the three ways of reading a $2\times2$ matrix as a form</strong>: $I_2$ twice, once without conjugation and once with it, and $J_2$ once. <strong>The alternating one is the determinant of the pair</strong>, $\omega(u,v)=u_{\blacktriangle}v_{\blacktriangledown}-u_{\blacktriangledown}v_{\blacktriangle}$, the $2\times2$ determinant of the two columns.</p>
+<p><em>Proof.</em> The row $u^{\mathsf T}G$ is the functional $v\mapsto u^{\mathsf T}Gv$; with $G=I_2$ and $G=J_2$ it gives the first two rows. The third is the conjugate of the plain product, $u_1\overline{v_1}+u_2\overline{v_2}=\overline{u^{\dagger}v}$, and $u\mapsto u^{\dagger}$ is conjugate-linear because it conjugates the coordinates. ∎</p>
+<p><strong>The three matrices are the three ways of reading a $2\times2$ matrix as a form</strong>: $I_2$ twice, once without conjugation and once with it, and $J_2$ once. <strong>The alternating one is the determinant of the pair</strong>, $\omega(u,v)=u_1v_2-u_2v_1$, the $2\times2$ determinant of the two columns.</p>
 <h2 id="the-pairings-with-a-conjugated-argument">The Pairings with a Conjugated Argument</h2>
 <p><strong>Conjugating one argument exchanges two of the three pairings up to conjugation, and conjugating both conjugates the value.</strong></p>
 <p><strong>Proposition (the exchange).</strong> For all $u,v$,
@@ -172,7 +172,7 @@ $$</p>
 </tbody>
 </table></div>
 <p><strong>The three groups are not the same group and the three geometries are not the same geometry.</strong> The first is compact, the second is the complex orthogonal group $\mathrm{O}(2,\mathbb{C})$, and the third is the double cover of the Lorentz group. <strong>The same carrier carries a compact geometry, a split geometry and a symplectic geometry, and the three pairings are what separates them.</strong></p>
-<p><strong>The isotropic sets separate the forms without any computation.</strong> $H$ has no isotropic vector but $0$, $B$ has the two lines $u_{\blacktriangle}=\pm iu_{\blacktriangledown}$, and $\omega$ has every line because it is alternating in dimension two. <strong>The Gram matrix sees none of this and the isotropic set sees all of it.</strong></p>
+<p><strong>The isotropic sets separate the forms without any computation.</strong> $H$ has no isotropic vector but $0$, $B$ has the two lines $u_1=\pm iu_2$, and $\omega$ has every line because it is alternating in dimension two. <strong>The Gram matrix sees none of this and the isotropic set sees all of it.</strong></p>
 <h2 id="the-pairings-of-two-operators">The Pairings of Two Operators</h2>
 <p><strong>The operator space has two pairings, one bilinear and one Hermitian, and both are read on the four entries of the matrices.</strong></p>
 <p><strong>Definition.</strong> For $X,Y\in M_2(\mathbb{C})$,
@@ -273,10 +273,10 @@ $$</p>
 <p><strong>Remark (only one is positive).</strong> The Hilbert–Schmidt norm is the only one of the four that is positive definite; the plain norm and the determinant are complex-valued, and the Krein-type form is real and indefinite, taking the value $1$ at $I_2$ and the value $-\tfrac12$ at $E_{12}$. <strong>The four are distinct functions of the four entries, and the table is the whole list.</strong></p>
 <p><strong>The two norms of a column.</strong> For a column $u$ the two invariants are
 $$
-H(u,u)=\lvert u_{\blacktriangle}\rvert^{2}+\lvert u_{\blacktriangledown}\rvert^{2},\qquad
-B(u,u)=u_{\blacktriangle}^{2}+u_{\blacktriangledown}^{2},
+H(u,u)=\lvert u_1\rvert^{2}+\lvert u_2\rvert^{2},\qquad
+B(u,u)=u_1^{2}+u_2^{2},
 $$
-of which the first is definite and the second has the isotropic lines $u_{\blacktriangle}=\pm iu_{\blacktriangledown}$. <strong>The column has two and the operator has four</strong>, and the extra two of the operator are the two off-diagonal invariants.</p>
+of which the first is definite and the second has the isotropic lines $u_1=\pm iu_2$. <strong>The column has two and the operator has four</strong>, and the extra two of the operator are the two off-diagonal invariants.</p>
 <h2 id="the-factors">The Factors</h2>
 <p><strong>The pairings of the columns are the traces of the rank-one operators, and the two levels are one level.</strong></p>
 <p><strong>Proposition (the three pairings as traces).</strong> For all $u,v$,
@@ -377,8 +377,8 @@ $$</p>
 </tbody>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
-<p><em>$M_2(\mathbb{C})$ Defining Representation</em> is the first article of the trio: the two basis vectors, the two generators, the five bases of the operator space and the four readings. <em>$M_2(\mathbb{C})$ Defining Representation : Operators</em> is the third: the two-sided family $u\digamma_{\mathrm{map}}^{\mathsf T}$, its rank and its fibres.</p>
-<p><em>The Three Canonical Forms on $\mathbb{C}^2$</em> proves the properties of $H$, $B$ and $\omega$, their isometry groups and their isotropic sets. <em>Duo-Complex Numbers</em> fixes the space, its two scalar structures, the complex structure and the norm, and is the article of the category that this trio reads through matrices.</p>
+<p><em>$M_2(\mathbb{C})$ Defining Representation</em> is the first article of the trio: the two basis vectors, the four matrix units, the five bases of the operator space and the four readings. <em>$M_2(\mathbb{C})$ Defining Representation : Operators</em> is the third: the two-sided family $u\digamma_{\mathrm{map}}^{\mathsf T}$, its rank and its fibres.</p>
+<p><em>The Three Canonical Forms on $\mathbb{C}^2$</em> proves the properties of $H$, $B$ and $\omega$, their isometry groups and their isotropic sets. <em>The Complex Two-Dimensional Space</em> fixes the space, its two scalar structures, the standard complex basis and the complex structure and norm, and is the article of the category that this trio reads through matrices.</p>
 <p>On the algebra side, <em>$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms</em> carries the same four norms and the same four forms on the algebra $\mathbb{B}\cong M_2(\mathbb{C})$, with the product inside.</p>
 <p>On the general theory, <em>Bilinear Forms</em> and <em>The Sesquilinear Form and the Conjugation</em> carry the Gram matrix and the classification, <em>The Determinant and Alternating Forms</em> carries the determinant as a form, and <em>Product and Form Conventions</em> the glyphs and the conventions of the corpus.</p>
       </div>

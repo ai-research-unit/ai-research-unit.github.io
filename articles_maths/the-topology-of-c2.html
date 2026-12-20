@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Topology of $\mathbb{C}^2$ — Biquaternion Universe</title>
-  <meta name="description" content="This article treats the topology of the duo-complex numbers as a real four-dimensional space: the Euclidean topology, the norm as a proper map, the unit…">
+  <meta name="description" content="This article treats the topology of the complex two-dimensional space as a real four-dimensional space: the Euclidean topology, the norm as a proper map…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -73,24 +73,24 @@
       <div class="article-body">
         <h1 id="the-topology-of-math0"><strong>The Topology of $\mathbb{C}^2$</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>This article treats the topology of the duo-complex numbers as a real four-dimensional space: the Euclidean topology, the norm as a proper map, the unit ball and the unit sphere, the complement of the origin, and the homotopy type of the general linear group. It is the first of the three topological articles of the category; the compactifications are <em>The Compactifications of $\mathbb{C}^2$</em> and the unit sphere read as a bundle is <em>The Unit Sphere and the Hopf Fibration</em>.</p>
+<p>This article treats the topology of the complex two-dimensional space as a real four-dimensional space: the Euclidean topology, the norm as a proper map, the unit ball and the unit sphere, the complement of the origin, and the homotopy type of the general linear group. It is the first of the three topological articles of the category; the compactifications are <em>The Compactifications of $\mathbb{C}^2$</em> and the unit sphere read as a bundle is <em>The Unit Sphere and the Hopf Fibration</em>.</p>
 <p>The article treats the space and its subsets only. The complex structure, the three canonical forms and the holomorphic structure are not topological data, and the point of the article is to say exactly what the topology does and does not see. The general theory of the fundamental group and of covering spaces is <em>The Fundamental Group and Covering Spaces</em>; the homology is <em>Simplicial and Singular Homology</em>; the homotopy groups and the fibrations are <em>Homotopy Groups and Fibrations</em>; and the topology of the real space $\mathbb{R}^4$ is <em>Real Topology</em>. None of these is restated here.</p>
 <p><strong>The topology of $\mathbb{C}^2$ is the topology of $\mathbb{R}^4$.</strong> The complex structure is an extra operator, not part of the topological data of the underlying space. The article makes that statement precise: the space is contractible, the punctured space is homotopy equivalent to the sphere $S^3$, and the general linear group is homotopy equivalent to $S^1\times S^3$.</p>
 <h2 id="the-euclidean-topology">The Euclidean Topology</h2>
 <p><strong>The norm and the distance make $\mathbb{C}^2$ a metric space isometric to $\mathbb{R}^4$, and the topology is the product topology of the four real coordinates.</strong></p>
-<p><strong>Definition.</strong> The <strong>norm</strong> of $Q=(Q_{\blacktriangle},Q_{\blacktriangledown})$ is
+<p><strong>Definition.</strong> The <strong>norm</strong> of $Q=(Q_1,Q_2)$ is
 $$
-\lVert Q\rVert=\sqrt{\lvert Q_{\blacktriangle}\rvert^2+\lvert Q_{\blacktriangledown}\rvert^2},
+\lVert Q\rVert=\sqrt{\lvert Q_1\rvert^2+\lvert Q_2\rvert^2},
 $$
-the <strong>distance</strong> is $d(Q_1,Q_2)=\lVert Q_1-Q_2\rVert$, and the <strong>topology</strong> is the metric topology of $d$.</p>
+the <strong>distance</strong> is $d(Q,Q')=\lVert Q-Q'\rVert$, and the <strong>topology</strong> is the metric topology of $d$.</p>
 <p><strong>Proposition (the linear isometry).</strong> The map
 $$
-\digamma_{\mathrm{map}}:\mathbb{C}^2\longrightarrow\mathbb{R}^4,\qquad (Q_{\blacktriangle},Q_{\blacktriangledown})\longmapsto(q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown}),
+\digamma_{\mathrm{map}}:\mathbb{C}^2\longrightarrow\mathbb{R}^4,\qquad (Q_1,Q_2)\longmapsto(q_1,q'_1,q_2,q'_2),
 $$
-with $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$ and $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$, is a linear isometry onto $\mathbb{R}^4$ with the Euclidean norm. Hence the topology of $\mathbb{C}^2$ is the Euclidean topology of $\mathbb{R}^4$, equivalently the product of the two Euclidean topologies of the coordinate planes.</p>
+with $Q_1=q_1+iq'_1$ and $Q_2=q_2+iq'_2$, is a linear isometry onto $\mathbb{R}^4$ with the Euclidean norm. Hence the topology of $\mathbb{C}^2$ is the Euclidean topology of $\mathbb{R}^4$, equivalently the product of the two Euclidean topologies of the coordinate planes.</p>
 <p><em>Proof.</em> The map is bijective and real-linear, and
 $$
-\lVert Q\rVert^2=\lvert Q_{\blacktriangle}\rvert^2+\lvert Q_{\blacktriangledown}\rvert^2=q_{\blacktriangle}^2+{q'_{\blacktriangle}}^2+q_{\blacktriangledown}^2+{q'_{\blacktriangledown}}^2=\lVert\digamma_{\mathrm{map}}(Q)\rVert^2.
+\lVert Q\rVert^2=\lvert Q_1\rvert^2+\lvert Q_2\rvert^2=q_1^2+{q'_1}^2+q_2^2+{q'_2}^2=\lVert\digamma_{\mathrm{map}}(Q)\rVert^2.
 $$
 A linear isometry is a homeomorphism, and the Euclidean topology of $\mathbb{R}^4$ is the product topology of the four coordinates.</p>
 <p><strong>Proposition (the independence of the norm).</strong> Any two norms on $\mathbb{C}^2$ are equivalent, so the topology does not depend on the choice of the norm.</p>
@@ -194,10 +194,10 @@ B^4=\{Q:\lVert Q\rVert&lt;1\},\qquad \overline{B}^4=\{Q:\lVert Q\rVert\le1\},\qq
 $$</p>
 <p><strong>Proposition (the open ball is the space).</strong> The map
 $$
-B^4\longrightarrow\mathbb{C}^2,\qquad Q_1\longmapsto\frac{Q_1}{1-\lVert Q_1\rVert},
+B^4\longrightarrow\mathbb{C}^2,\qquad Q\longmapsto\frac{Q}{1-\lVert Q\rVert},
 $$
-is a homeomorphism with inverse $Q_2\mapsto Q_2/(1+\lVert Q_2\rVert)$.</p>
-<p><em>Proof.</em> For $\lVert Q_1\rVert&lt;1$ the denominator is positive; for $Q_2\in\mathbb{C}^2$, the point $Q_2/(1+\lVert Q_2\rVert)$ has norm $\lVert Q_2\rVert/(1+\lVert Q_2\rVert)&lt;1$. The two formulas are inverse by direct computation, and both are continuous.</p>
+is a homeomorphism with inverse $Q'\mapsto Q'/(1+\lVert Q'\rVert)$.</p>
+<p><em>Proof.</em> For $\lVert Q\rVert&lt;1$ the denominator is positive; for $Q'\in\mathbb{C}^2$, the point $Q'/(1+\lVert Q'\rVert)$ has norm $\lVert Q'\rVert/(1+\lVert Q'\rVert)&lt;1$. The two formulas are inverse by direct computation, and both are continuous.</p>
 <p><strong>Proposition (the closed ball).</strong> The closed ball $\overline{B}^4$ is compact, contractible and a topological manifold with boundary $S^3$.</p>
 <p><em>Proof.</em> It is closed and bounded, hence compact; it is convex, hence contractible by the straight-line homotopy to the origin; and it is the standard closed ball of $\mathbb{R}^4$, whose boundary is the unit sphere.</p>
 <p><strong>Theorem (the sphere).</strong> The sphere $S^3$ is compact, connected, path-connected and simply connected. Its homology is
@@ -394,7 +394,7 @@ using $\mathrm{SL}_2\simeq S^3$ and $\mathbb{C}^{\times}\simeq S^1$.</p>
 <p><strong>Remark (the topology of the space and the topology of the structure).</strong> The complex structure is visible in the <strong>sheaf of holomorphic functions</strong>, in the <strong>Hermitian metric</strong>, and in the <strong>operator $J$</strong>, but not in the underlying topological space. <strong>Two complex structures on $\mathbb{R}^4$ give the same topological space and different complex geometry.</strong> This is why the topology of $\mathbb{C}^2$ is exhausted by the statements above, and why the analysis and the geometry of the space are separate articles.</p>
 <p><strong>Remark (the compactifications).</strong> The one-point compactification of $\mathbb{C}^2$ is the sphere $S^4$, which admits no complex structure at all; the projective compactification is $\mathbb{CP}^2$, which is a complex manifold. <strong>The choice of compactification is a choice of how much structure is added at infinity</strong>, and it is the subject of the next article. The topology of the space alone does not select either.</p>
 <h2 id="summary">Summary</h2>
-<p>The set of duo-complex numbers is isometric to $\mathbb{R}^4$ with the Euclidean norm, and its topology is the Euclidean topology of $\mathbb{R}^4$. It is contractible, path-connected and simply connected, with $\pi_n=0$ for all $n\ge1$ and the homology of a point; it is complete, $\sigma$-compact and second countable, and it is not compact. The norm is a proper map, so closed balls are compact and Heine–Borel holds. The open unit ball is homeomorphic to the whole space, the closed unit ball is a compact contractible manifold with boundary $S^3$, and the sphere $S^3$ is compact, connected, simply connected, of homology $\mathbb{Z}$ in degrees $0$ and $3$, and not contractible; there is no retraction of the ball onto its boundary.</p>
+<p>The set of complex two-dimensional space is isometric to $\mathbb{R}^4$ with the Euclidean norm, and its topology is the Euclidean topology of $\mathbb{R}^4$. It is contractible, path-connected and simply connected, with $\pi_n=0$ for all $n\ge1$ and the homology of a point; it is complete, $\sigma$-compact and second countable, and it is not compact. The norm is a proper map, so closed balls are compact and Heine–Borel holds. The open unit ball is homeomorphic to the whole space, the closed unit ball is a compact contractible manifold with boundary $S^3$, and the sphere $S^3$ is compact, connected, simply connected, of homology $\mathbb{Z}$ in degrees $0$ and $3$, and not contractible; there is no retraction of the ball onto its boundary.</p>
 <p>The complement of the origin is homeomorphic to $S^3\times(0,\infty)$ and deformation retracts onto $S^3$, so it is simply connected with $\pi_3=\mathbb{Z}$ and $H_3=\mathbb{Z}$; it is not homeomorphic to the whole space. The general linear group $\mathrm{GL}_2(\mathbb{C})$ is an open dense complex Lie group of real dimension $8$; the polar decomposition retracts it onto the compact unitary group $\mathrm{U}(2)\cong\mathrm{SU}(2)\times\mathrm{U}(1)\cong S^3\times S^1$, so it has the homotopy type of $S^1\times S^3$, with $\pi_1=\mathbb{Z}$, $\pi_2=0$ and $\pi_3=\mathbb{Z}$, and it is not simply connected. The special linear group $\mathrm{SL}_2(\mathbb{C})$ retracts onto $\mathrm{SU}(2)\cong S^3$ and is simply connected. The topology sees the underlying real manifold and not the complex structure.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -406,11 +406,11 @@ using $\mathrm{SL}_2\simeq S^3$ and $\mathbb{C}^{\times}\simeq S^1$.</p>
 </thead>
 <tbody>
 <tr>
-<td>$\lVert Q\rVert=\sqrt{\lvert Q_{\blacktriangle}\rvert^2+\lvert Q_{\blacktriangledown}\rvert^2}$</td>
+<td>$\lVert Q\rVert=\sqrt{\lvert Q_1\rvert^2+\lvert Q_2\rvert^2}$</td>
 <td>the Euclidean norm</td>
 </tr>
 <tr>
-<td>$d(Q_1,Q_2)=\lVert Q_1-Q_2\rVert$</td>
+<td>$d(Q,Q')=\lVert Q-Q'\rVert$</td>
 <td>the distance</td>
 </tr>
 <tr>

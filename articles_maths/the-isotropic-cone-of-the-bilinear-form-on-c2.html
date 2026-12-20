@@ -75,15 +75,15 @@
 <h2 id="introduction">Introduction</h2>
 <p>The complex bilinear form
 $$
-B(Q_1,Q_2)=Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown}
+B(Q,Q')=Q_1Q'_1+Q_2Q'_2
 $$
 is symmetric and nondegenerate, and it is indefinite: there are nonzero vectors $Q$ with $B(Q,Q)=0$. The set of those vectors is the <strong>isotropic cone</strong>
 $$
-\mathcal{N}=\{Q\in\mathbb{C}^2:B(Q,Q)=0\}=\{Q:Q_{\blacktriangle}^2+Q_{\blacktriangledown}^2=0\}.
+\mathcal{N}=\{Q\in\mathbb{C}^2:B(Q,Q)=0\}=\{Q:Q_1^2+Q_2^2=0\}.
 $$
 The equation factors over $\mathbb{C}$,
 $$
-Q_{\blacktriangle}^2+Q_{\blacktriangledown}^2=(Q_{\blacktriangle}+iQ_{\blacktriangledown})(Q_{\blacktriangle}-iQ_{\blacktriangledown}),
+Q_1^2+Q_2^2=(Q_1+iQ_2)(Q_1-iQ_2),
 $$
 so the cone is the union of two complex lines. <strong>This is the first place where the complex bilinear form differs sharply from the Hermitian form</strong>: the Hermitian form is definite and has no isotropic vectors, the symplectic form is nondegenerate and has many isotropic subspaces (every complex line is isotropic for it), while $B$ has exactly two isotropic lines.</p>
 <p>This article treats the cone, its two lines, its real picture, its image in $\mathbb{CP}^1$, its Hopf link on $S^3$, and its comparison with the null quadric of the split-complex numbers. The forms are from <em>The Three Canonical Forms on $\mathbb{C}^2$</em>; the subspaces and the Lagrangian lines are from <em>The Subspaces of $\mathbb{C}^2$</em>; the sphere and the Hopf fibration are from <em>The Unit Sphere and the Hopf Fibration</em>; the split-complex numbers are from <em>Split-Complex Numbers</em>.</p>
@@ -92,30 +92,30 @@ so the cone is the union of two complex lines. <strong>This is the first place w
 <p><strong>The form $B$ has inertia $(2,2)$ over the reals, and its complex isotropic cone is the zero set of a reducible quadratic form.</strong></p>
 <p><strong>Definition.</strong> The <strong>complex bilinear form</strong> is
 $$
-B(Q_1,Q_2)=Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown},
+B(Q,Q')=Q_1Q'_1+Q_2Q'_2,
 $$
 and the <strong>isotropic cone</strong> is $\mathcal{N}=\{Q:B(Q,Q)=0\}$.</p>
 <p><strong>Proposition (the inertia).</strong> As a real bilinear form on $\mathbb{C}^2\cong\mathbb{R}^4$, the real part
 $$
-\operatorname{Re}B(Q_1,Q_2)=q_{\blacktriangle}u_{\blacktriangle}-q'_{\blacktriangle}v_{\blacktriangle}+q_{\blacktriangledown}u_{\blacktriangledown}-q'_{\blacktriangledown}v_{\blacktriangledown}
+\operatorname{Re}B(Q,Q')=q_1u_1-q'_1v_1+q_2u_2-q'_2v_2
 $$
 has inertia $(2,2)$, and the imaginary part
 $$
-\operatorname{Im}B(Q_1,Q_2)=q_{\blacktriangle}v_{\blacktriangle}+q'_{\blacktriangle}u_{\blacktriangle}+q_{\blacktriangledown}v_{\blacktriangledown}+q'_{\blacktriangledown}u_{\blacktriangledown}
+\operatorname{Im}B(Q,Q')=q_1v_1+q'_1u_1+q_2v_2+q'_2u_2
 $$
 also has inertia $(2,2)$. The complex form $B$ is nondegenerate, symmetric and $\mathbb{C}$-bilinear.</p>
-<p><em>Proof.</em> In the real coordinates $(q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown})$ the matrix of $\operatorname{Re}B$ is $\operatorname{diag}(1,-1,1,-1)$, of inertia $(2,2)$; the matrix of $\operatorname{Im}B$ is the symmetric matrix with blocks $\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$, whose eigenvalues are $\pm1$. The complex form is nondegenerate because its matrix is the identity.</p>
+<p><em>Proof.</em> In the real coordinates $(q_1,q'_1,q_2,q'_2)$ the matrix of $\operatorname{Re}B$ is $\operatorname{diag}(1,-1,1,-1)$, of inertia $(2,2)$; the matrix of $\operatorname{Im}B$ is the symmetric matrix with blocks $\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$, whose eigenvalues are $\pm1$. The complex form is nondegenerate because its matrix is the identity.</p>
 <p><strong>Proposition (the factorization).</strong> The cone is the union of the two complex lines
 $$
-L_+=\{Q:Q_{\blacktriangle}=iQ_{\blacktriangledown}\},\qquad L_-=\{Q:Q_{\blacktriangle}=-iQ_{\blacktriangledown}\}.
+L_+=\{Q:Q_1=iQ_2\},\qquad L_-=\{Q:Q_1=-iQ_2\}.
 $$
 The two lines are distinct, they meet only at the origin, and $\mathcal{N}=L_+\cup L_-$.</p>
-<p><em>Proof.</em> $Q_{\blacktriangle}^2+Q_{\blacktriangledown}^2=(Q_{\blacktriangle}+iQ_{\blacktriangledown})(Q_{\blacktriangle}-iQ_{\blacktriangledown})$, and $\mathbb{C}[Q_{\blacktriangle},Q_{\blacktriangledown}]$ is an integral domain, so the product vanishes exactly when one factor does. The lines $Q_{\blacktriangle}=iQ_{\blacktriangledown}$ and $Q_{\blacktriangle}=-iQ_{\blacktriangledown}$ are distinct and intersect at the origin.</p>
+<p><em>Proof.</em> $Q_1^2+Q_2^2=(Q_1+iQ_2)(Q_1-iQ_2)$, and $\mathbb{C}[Q_1,Q_2]$ is an integral domain, so the product vanishes exactly when one factor does. The lines $Q_1=iQ_2$ and $Q_1=-iQ_2$ are distinct and intersect at the origin.</p>
 <p><strong>Remark (the cone is singular).</strong> The cone is a complex algebraic hypersurface of degree $2$, and it is singular at the origin: the two lines meet there, and the Zariski tangent space at the origin is the whole of $\mathbb{C}^2$. <strong>The cone is not a complex manifold at the origin</strong>, and the two lines are its two irreducible components.</p>
 <h2 id="the-two-isotropic-lines">The Two Isotropic Lines</h2>
 <p><strong>The two isotropic lines are complex lines, hence real two-planes; each is totally isotropic for $B$ and Lagrangian for the holomorphic symplectic form $\omega$.</strong></p>
-<p><strong>Proposition (the lines are isotropic).</strong> For $Q_1\in L_\pm$ and $Q_2\in L_\pm$, $B(Q_1,Q_2)=0$. Hence each line is totally isotropic for $B$.</p>
-<p><em>Proof.</em> On $L_+$, $Q_{1\blacktriangle}=iQ_{1\blacktriangledown}$ and $Q_{2\blacktriangle}=iQ_{2\blacktriangledown}$, so $B(Q_1,Q_2)=Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown}=(i^2+1)Q_{1\blacktriangledown}Q_{2\blacktriangledown}=0$. The same computation with $Q_{1\blacktriangle}=-iQ_{1\blacktriangledown}$ gives $L_-$.</p>
+<p><strong>Proposition (the lines are isotropic).</strong> For $Q\in L_\pm$ and $Q'\in L_\pm$, $B(Q,Q')=0$. Hence each line is totally isotropic for $B$.</p>
+<p><em>Proof.</em> On $L_+$, $Q_1=iQ_2$ and $Q'_1=iQ'_2$, so $B(Q,Q')=Q_1Q'_1+Q_2Q'_2=(i^2+1)Q_2Q'_2=0$. The same computation with $Q_1=-iQ_2$ gives $L_-$.</p>
 <p><strong>Proposition (the lines are Lagrangian for $\omega$).</strong> Each complex line is Lagrangian for the holomorphic symplectic form $\omega$ of <em>The Three Canonical Forms on $\mathbb{C}^2$</em>: $\omega$ vanishes on it, and its real dimension is half the real dimension of $\mathbb{C}^2$.</p>
 <p><em>Proof.</em> The form $\omega$ is a $(2,0)$-form, and a $(2,0)$-form vanishes on every complex line because the line has only one holomorphic direction. The real dimension of a complex line is $2$, half of the real dimension $4$ of $\mathbb{C}^2$.</p>
 <p><strong>Remark (the contrast with the Hermitian form and with $\omega$).</strong> The Hermitian form $H$ is positive definite, so it has no isotropic vectors; the holomorphic symplectic form $\omega$ has every complex line as an isotropic subspace, and its isotropic vectors are exactly the points of those lines; the bilinear form $B$ has exactly two isotropic lines. <strong>The three forms therefore have three different isotropic geometries</strong>, and the cone of $B$ is the only one that is a proper algebraic subvariety. The Kähler form $\Omega$ of <em>The Flat Kähler Structure of $\mathbb{C}^2$</em> is a fourth object: it has no isotropic vectors, and its Lagrangian planes are the totally real planes, not the complex lines.</p>
@@ -126,7 +126,7 @@ The two lines are distinct, they meet only at the origin, and $\mathcal{N}=L_+\c
 $$
 \mathcal{N}\cap\mathbb{R}^2=\{0\}.
 $$</p>
-<p><em>Proof.</em> For real $Q_{\blacktriangle},Q_{\blacktriangledown}$, the equation $Q_{\blacktriangle}^2+Q_{\blacktriangledown}^2=0$ forces $Q_{\blacktriangle}=Q_{\blacktriangledown}=0$.</p>
+<p><em>Proof.</em> For real $Q_1,Q_2$, the equation $Q_1^2+Q_2^2=0$ forces $Q_1=Q_2=0$.</p>
 <p><strong>Proposition (the real picture).</strong> The complex lines $L_\pm$ are real two-planes in $\mathbb{R}^4$, and
 $$
 \mathcal{N}=L_+\cup L_-
@@ -138,27 +138,27 @@ $$
 \mathcal{N}=\{Q:\operatorname{Re}B(Q,Q)=0\}\cap\{Q:\operatorname{Im}B(Q,Q)=0\}.
 $$</p>
 <p><em>Proof.</em> $B(Q,Q)=0$ exactly when its real and imaginary parts vanish.</p>
-<p><strong>Remark (the real picture of the split-complex cone).</strong> The split-complex numbers have the norm $x^2-y^2$, whose null quadric is the union of the two real lines $x=\pm y$. <strong>The complex cone of $B$ is the complexification of that real quadric</strong>: after the complex change of variable $Q_{\blacktriangledown}\mapsto iQ_{\blacktriangledown}$, the equation $Q_{\blacktriangle}^2+Q_{\blacktriangledown}^2=0$ becomes $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=0$, the complexification of $x^2-y^2=0$. The real picture gains one dimension: the two real lines become two real planes.</p>
-<p><strong>Remark (the cone and the complex structure).</strong> The cone is invariant under $J$, because $B(JQ_1,JQ_2)=-B(Q_1,Q_2)$ and the zero set is unchanged; each of the two lines is $J$-invariant, since it is a complex line. <strong>The cone is therefore a complex subvariety, not merely a real one</strong>, and its real picture is the union of the two $J$-invariant planes.</p>
+<p><strong>Remark (the real picture of the split-complex cone).</strong> The split-complex numbers have the norm $x^2-y^2$, whose null quadric is the union of the two real lines $x=\pm y$. <strong>The complex cone of $B$ is the complexification of that real quadric</strong>: after the complex change of variable $Q_2\mapsto iQ_2$, the equation $Q_1^2+Q_2^2=0$ becomes $Q_1^2-Q_2^2=0$, the complexification of $x^2-y^2=0$. The real picture gains one dimension: the two real lines become two real planes.</p>
+<p><strong>Remark (the cone and the complex structure).</strong> The cone is invariant under $J$, because $B(JQ,JQ')=-B(Q,Q')$ and the zero set is unchanged; each of the two lines is $J$-invariant, since it is a complex line. <strong>The cone is therefore a complex subvariety, not merely a real one</strong>, and its real picture is the union of the two $J$-invariant planes.</p>
 <h2 id="the-projective-image">The Projective Image</h2>
 <p><strong>The image of the cone in $\mathbb{CP}^1$ is the two-point set of the isotropic directions; the projective quadric is reducible and degenerate.</strong></p>
 <p><strong>Proposition (the image).</strong> The projection $\mathbb{C}^2\setminus\{0\}\to\mathbb{CP}^1$ sends the cone to the two points
 $$
 [i:1],\qquad [-i:1].
 $$
-The projective quadric $\{Q_{\blacktriangle}^2+Q_{\blacktriangledown}^2=0\}\subset\mathbb{CP}^1$ is exactly this two-point set.</p>
-<p><em>Proof.</em> A point of $L_+$ is $(iQ_{\blacktriangledown},Q_{\blacktriangledown})$ with $Q_{\blacktriangledown}\neq0$, whose class is $[i:1]$; a point of $L_-$ gives $[-i:1]$. The homogeneous equation $Q_{\blacktriangle}^2+Q_{\blacktriangledown}^2=0$ has the two solutions $[Q_{\blacktriangle}:Q_{\blacktriangledown}]=[\pm i:1]$.</p>
+The projective quadric $\{Q_1^2+Q_2^2=0\}\subset\mathbb{CP}^1$ is exactly this two-point set.</p>
+<p><em>Proof.</em> A point of $L_+$ is $(iQ_2,Q_2)$ with $Q_2\neq0$, whose class is $[i:1]$; a point of $L_-$ gives $[-i:1]$. The homogeneous equation $Q_1^2+Q_2^2=0$ has the two solutions $[Q_1:Q_2]=[\pm i:1]$.</p>
 <p><strong>Remark (the degeneracy).</strong> A nondegenerate conic in $\mathbb{CP}^2$ is a smooth curve of genus zero; <strong>the quadric of $B$ in $\mathbb{CP}^1$ is reducible</strong>, two points, because a binary quadratic form over $\mathbb{C}$ factors into two linear forms. The two points are the two isotropic directions, and in $\mathbb{CP}^1$ they are the whole projective image of the cone.</p>
 <p><strong>Remark (the two points and the two lines).</strong> The correspondence is the projectivization of the two isotropic lines: <strong>the cone is the union of the two lines through the origin over the two points, and its projectivization is the two-point set.</strong> The cone is the simplest example of a reducible projective quadric.</p>
 <h2 id="the-hopf-link">The Hopf Link</h2>
 <p><strong>The intersection of the cone with the unit sphere is a pair of great circles, and the two circles are linked with linking number one: they form the Hopf link.</strong></p>
 <p><strong>Proposition (the intersection with $S^3$).</strong> The intersection $\mathcal{N}\cap S^3$ is the union of the two circles
 $$
-C_+=\{(iQ_{\blacktriangledown},Q_{\blacktriangledown}):\lvert Q_{\blacktriangledown}\rvert=1/\sqrt2\},\qquad
-C_-=\{(-iQ_{\blacktriangledown},Q_{\blacktriangledown}):\lvert Q_{\blacktriangledown}\rvert=1/\sqrt2\}.
+C_+=\{(iQ_2,Q_2):\lvert Q_2\rvert=1/\sqrt2\},\qquad
+C_-=\{(-iQ_2,Q_2):\lvert Q_2\rvert=1/\sqrt2\}.
 $$
 Each circle is a fibre of the Hopf fibration $S^3\to\mathbb{CP}^1=S^2$, over the points $[i:1]$ and $[-i:1]$.</p>
-<p><em>Proof.</em> On $L_+$, a point is $(iQ_{\blacktriangledown},Q_{\blacktriangledown})$; its norm is $\sqrt{2}\lvert Q_{\blacktriangledown}\rvert$, so it lies on $S^3$ exactly when $\lvert Q_{\blacktriangledown}\rvert=1/\sqrt2$. The fibres of the Hopf fibration are the intersections of the complex lines through the origin with $S^3$, and the two lines are the fibres over the two projective points.</p>
+<p><em>Proof.</em> On $L_+$, a point is $(iQ_2,Q_2)$; its norm is $\sqrt{2}\lvert Q_2\rvert$, so it lies on $S^3$ exactly when $\lvert Q_2\rvert=1/\sqrt2$. The fibres of the Hopf fibration are the intersections of the complex lines through the origin with $S^3$, and the two lines are the fibres over the two projective points.</p>
 <p><strong>Theorem (the linking number).</strong> The two circles $C_+$ and $C_-$ have linking number $1$.</p>
 <p><em>Proof.</em> The linking number of two fibres of the Hopf fibration over distinct points of $S^2$ is $1$; this is proved in <em>The Unit Sphere and the Hopf Fibration</em> by projecting one fibre to the other and computing the intersection number, or by the Gauss integral.</p>
 <p><strong>Remark (the cone as a real surface).</strong> The intersection $\mathcal{N}\cap S^3$ is a pair of circles, and the cone itself is the union of the two planes. <strong>The Hopf link is the boundary of the cone at infinity</strong>, and it is the simplest nontrivial link: two circles that cannot be separated without crossing.</p>
@@ -171,14 +171,14 @@ $$
 \begin{aligned}
 \text{real: } &amp; u^2+v^2=0 \quad\text{(only the origin)},\\
 \text{split-complex: } &amp; u^2-y^2=0 \quad\text{(two real lines)},\\
-\text{complex: } &amp; Q_{\blacktriangle}^2+Q_{\blacktriangledown}^2=0 \quad\text{(two complex lines)}.
+\text{complex: } &amp; Q_1^2+Q_2^2=0 \quad\text{(two complex lines)}.
 \end{aligned}
 $$
-The split form is a real form of the complex form under the real structure $Q_{\blacktriangledown}=iy$; the definite form is the real form under $Q_{\blacktriangledown}=v$ real.</p>
-<p><em>Proof.</em> The split-complex numbers have $j^2=1$ and the equation factors as $(u-y)(u+y)=0$; the complex numbers have $i^2=-1$ and the equation factors as $(Q_{\blacktriangle}+iQ_{\blacktriangledown})(Q_{\blacktriangle}-iQ_{\blacktriangledown})=0$. The change $Q_{\blacktriangledown}\mapsto iy$ carries the complex equation to $u^2-y^2=0$.</p>
-<p><strong>Remark (the real forms).</strong> The complex quadratic form $Q_{\blacktriangle}^2+Q_{\blacktriangledown}^2$ has two real forms: the <strong>definite</strong> form $x_1^2+x_2^2$, which has no nonzero isotropic vectors, and the <strong>split</strong> form $x_1^2-y^2$, which has two isotropic lines. <strong>The complex cone is the complexification of the split cone</strong>, and the definite real form sees only the origin.</p>
+The split form is a real form of the complex form under the real structure $Q_2=iy$; the definite form is the real form under $Q_2=v$ real.</p>
+<p><em>Proof.</em> The split-complex numbers have $j^2=1$ and the equation factors as $(u-y)(u+y)=0$; the complex numbers have $i^2=-1$ and the equation factors as $(Q_1+iQ_2)(Q_1-iQ_2)=0$. The change $Q_2\mapsto iy$ carries the complex equation to $u^2-y^2=0$.</p>
+<p><strong>Remark (the real forms).</strong> The complex quadratic form $Q_1^2+Q_2^2$ has two real forms: the <strong>definite</strong> form $x_1^2+x_2^2$, which has no nonzero isotropic vectors, and the <strong>split</strong> form $x_1^2-y^2$, which has two isotropic lines. <strong>The complex cone is the complexification of the split cone</strong>, and the definite real form sees only the origin.</p>
 <h2 id="summary">Summary</h2>
-<p>The complex bilinear form $B(Q_1,Q_2)=Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown}$ has inertia $(2,2)$ over the reals, and its isotropic cone $\mathcal{N}=\{Q_{\blacktriangle}^2+Q_{\blacktriangledown}^2=0\}$ is the union of the two complex lines $Q_{\blacktriangle}=\pm iQ_{\blacktriangledown}$. The lines are totally isotropic for $B$ and Lagrangian for the holomorphic symplectic form $\omega$; the Hermitian form $H$ is definite and has no isotropic vectors, so the three forms have three different isotropic geometries.</p>
+<p>The complex bilinear form $B(Q,Q')=Q_1Q'_1+Q_2Q'_2$ has inertia $(2,2)$ over the reals, and its isotropic cone $\mathcal{N}=\{Q_1^2+Q_2^2=0\}$ is the union of the two complex lines $Q_1=\pm iQ_2$. The lines are totally isotropic for $B$ and Lagrangian for the holomorphic symplectic form $\omega$; the Hermitian form $H$ is definite and has no isotropic vectors, so the three forms have three different isotropic geometries.</p>
 <p>The real locus of the cone is only the origin, but the cone as a real algebraic set is the union of two real two-planes in $\mathbb{R}^4$, and it is the intersection of the null cones of the real and imaginary parts of $B$. Its projective image is the two-point set $\{[i:1],[-i:1]\}\subset\mathbb{CP}^1$. Its intersection with $S^3$ is a pair of great circles, the Hopf fibres over the two points, and they form the Hopf link with linking number one. The cone is the complexification of the split-complex null quadric $x^2-y^2=0$, and its two irreducible components are the two isotropic lines.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -190,11 +190,11 @@ The split form is a real form of the complex form under the real structure $Q_{\
 </thead>
 <tbody>
 <tr>
-<td>$B(Q_1,Q_2)=Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown}$</td>
+<td>$B(Q,Q')=Q_1Q'_1+Q_2Q'_2$</td>
 <td>the complex bilinear form</td>
 </tr>
 <tr>
-<td>$H(Q_1,Q_2)=Q_{1\blacktriangle}\overline{Q_{2\blacktriangle}}+Q_{1\blacktriangledown}\overline{Q_{2\blacktriangledown}}$</td>
+<td>$H(Q,Q')=Q_1\overline{Q'_1}+Q_2\overline{Q'_2}$</td>
 <td>the Hermitian form</td>
 </tr>
 <tr>
@@ -206,7 +206,7 @@ The split form is a real form of the complex form under the real structure $Q_{\
 <td>the isotropic cone</td>
 </tr>
 <tr>
-<td>$L_\pm=\{Q_{\blacktriangle}=\pm iQ_{\blacktriangledown}\}$</td>
+<td>$L_\pm=\{Q_1=\pm iQ_2\}$</td>
 <td>the two isotropic lines</td>
 </tr>
 <tr>
@@ -225,7 +225,7 @@ The split form is a real form of the complex form under the real structure $Q_{\
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="duo-complex-numbers.html">Duo-Complex Numbers</a>, for the space and the Hermitian form.</li>
+<li><a href="the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>, for the space and the Hermitian form.</li>
 <li><a href="the-three-canonical-forms-on-c2.html">The Three Canonical Forms on $\mathbb{C}^2$</a>, for $H$, $B$ and $\omega$ and their inertias.</li>
 <li><a href="the-subspaces-of-c2.html">The Subspaces of $\mathbb{C}^2$</a>, for the complex lines, the Lagrangian lines and the isotropic subspaces.</li>
 <li><a href="the-flat-kahler-structure-of-c2.html">The Flat Kähler Structure of $\mathbb{C}^2$</a>, the previous article, for $g$, $\omega$ and the relation among the forms.</li>

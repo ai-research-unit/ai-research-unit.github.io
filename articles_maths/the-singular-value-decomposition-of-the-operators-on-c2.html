@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Singular Value Decomposition of the Operators on $\mathbb{C}^2$ — Biquaternion Universe</title>
-  <meta name="description" content="The question. An operator on the duo-complex numbers is a complex-linear map. After the choice of the complex basis it is a complex matrix, and the map is…">
+  <meta name="description" content="The question. An operator on the complex two-dimensional space is a complex-linear map. After the choice of the complex basis it is a complex matrix, and…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -73,7 +73,7 @@
       <div class="article-body">
         <h1 id="the-singular-value-decomposition-of-the-operators-on-math0"><strong>The Singular Value Decomposition of the Operators on $\mathbb{C}^2$</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p><strong>The question.</strong> An operator on the duo-complex numbers is a complex-linear map $A:\mathbb{C}^2\to\mathbb{C}^2$. After the choice of the complex basis it is a $2\times2$ complex matrix, and the map is an isomorphism of algebras $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^2)\cong M_2(\mathbb{C})$. The question of this article is the following. <em>What is the shortest way to write an operator as a sum of rank-one operators, and what are the weights of the terms?</em></p>
+<p><strong>The question.</strong> An operator on the complex two-dimensional space is a complex-linear map $A:\mathbb{C}^2\to\mathbb{C}^2$. After the choice of the complex basis it is a $2\times2$ complex matrix, and the map is an isomorphism of algebras $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^2)\cong M_2(\mathbb{C})$. The question of this article is the following. <em>What is the shortest way to write an operator as a sum of rank-one operators, and what are the weights of the terms?</em></p>
 <p><strong>The answer.</strong> Two terms at most, and the weights are the square roots of the eigenvalues of $A^{\dagger}A$:</p>
 <p>$$
 A=U\Sigma V^{\dagger}=\sigma_1u_1v_1^{\dagger}+\sigma_2u_2v_2^{\dagger},
@@ -88,14 +88,14 @@ $$</p>
 <p><strong>The method.</strong> The article proceeds in two stages, and the order matters. The first stage is the Hilbert-space theory: the Hermitian form, the adjoint, the spectral theorem for the positive operator $A^{\dagger}A$, the rank-one decomposition and its operator form. The second stage reads the result: the rank cases, the three identities, the explicit formula in the four entries, the geometry, the non-uniqueness, the truncation, and the place of the atoms in the two cones.</p>
 <p><strong>The letters.</strong> $A$ and $B$ are operators, $A^{\dagger}$ is the adjoint of $A$, and $\mathrm{I}_2$ is the identity. The unitaries of the decomposition are $U$ and $V$, the scale is $\Sigma$ with coordinate projectors $\Pi_i=e_ie_i^{\dagger}$, the weights are $\sigma_1\geq\sigma_2$, and the left and right singular vectors are $u_i$ and $v_i$. The eigenvalues of $A^{\dagger}A$ are $\lambda_1\geq\lambda_2$, so $\lambda_i=\sigma_i^2$. The Hermitian form is $H$, the norm is $\lVert Q\rVert$, and the two norms of an operator are the Frobenius norm $\langle A\rangle_*^{1/2}$ and the operator norm $\lVert A\rVert_{\mathrm{op}}$. The two numbers of the explicit formula are $T$ and $\Delta$. The two cones are $\mathcal{C}$, the bilinear cone of the matrices $u\digamma_{\mathrm{map}}^{\mathsf T}$, and $\mathcal{C}_{H}$, the Hermitian cone of the matrices $uu^{\dagger}$. The biquaternion element is $\tilde Q$ with matrix $\mathsf M_2(\tilde Q)$ and algebraic norm $N(\tilde Q)$, and the reduced biquaternion is $\breve Q$ with the two complex coordinates $Q_+,Q_-$.</p>
 <p><strong>The order of the article.</strong> The operator and its adjoint come first, with the Hilbert–Schmidt form and the classes of Hermitian, unitary and positive operators (§<em>The Operator and the Adjoint</em>). The spectral theorem for $A^{\dagger}A$ is stated and proved, because the article uses it and does not import it (§<em>The Spectral Theorem for $A^{\dagger}A$</em>). The decomposition is stated and proved, with its rank-one form, its computation and its operator form (§<em>The Decomposition</em>). The weights are examined in their own section: the rank cases, the three identities, the explicit formula, a worked example, the geometry, the non-uniqueness and the truncation (§<em>The Weights</em>). The atoms are then placed in the two cones, and the length of an operator is identified with its rank (§<em>The Two Cones and the Length</em>). The comparison with the biquaternion and reduced biquaternion decompositions closes the body (§<em>The Comparison with the Neighbouring Decompositions</em>).</p>
-<p><strong>Boundaries.</strong> The space, the two scalar structures, the complex structure $J$ and the Hermitian form are <em>Duo-Complex Numbers</em>. The algebra of operators, its units, its centre, its trace and its determinant, the conjugate-linear maps and the centraliser of $J$ are <em>The Endomorphisms of $\mathbb{C}^2$</em>. The space as the defining module of $M_2(\mathbb{C})$, the three canonical forms and the two cones as objects of the space are <em>$M_2(\mathbb{C})$ Defining Representation</em>; the rank-one family read as a semigroup, with its composition law, and the side-by-side comparison of the two cones, are its operators companion. <strong>This article takes nothing from either of them</strong>: the bilinear cone and the Hermitian cone are defined in place as the two sets of rank-one matrices that the decomposition produces, and the length is defined and proved here. The general SVD, the polar decomposition and the Eckart–Young theorem are likewise not imported: the article proves what it uses at size two, and it cites the general theory in §<em>Further Reading</em>.</p>
-<p><strong>Conventions.</strong> The space is $V=\mathbb{C}^2$ with the complex basis $e_1,e_2$, and an operator is written $A$ and identified with its matrix in that basis. The Hermitian form is $H(Q_1,Q_2)=Q_{1\blacktriangle}\overline{Q_{2\blacktriangle}}+Q_{1\blacktriangledown}\overline{Q_{2\blacktriangledown}}$, linear in the first slot and conjugate-linear in the second, with norm $\lVert Q\rVert^2=H(Q,Q)$. The adjoint is defined by $H(AQ_1,Q_2)=H(Q_1,A^{\dagger}Q_2)$. The dagger is the conjugate transpose, the transpose is written ${}^{\mathsf T}$, and the entries of $A$ are</p>
+<p><strong>Boundaries.</strong> The space, the two scalar structures, the complex structure $J$ and the Hermitian form are <em>The Complex Two-Dimensional Space</em>. The algebra of operators, its units, its centre, its trace and its determinant, the conjugate-linear maps and the centraliser of $J$ are <em>The Endomorphisms of $\mathbb{C}^2$</em>. The space as the defining module of $M_2(\mathbb{C})$, the three canonical forms and the two cones as objects of the space are <em>$M_2(\mathbb{C})$ Defining Representation</em>; the rank-one family read as a semigroup, with its composition law, and the side-by-side comparison of the two cones, are its operators companion. <strong>This article takes nothing from either of them</strong>: the bilinear cone and the Hermitian cone are defined in place as the two sets of rank-one matrices that the decomposition produces, and the length is defined and proved here. The general SVD, the polar decomposition and the Eckart–Young theorem are likewise not imported: the article proves what it uses at size two, and it cites the general theory in §<em>Further Reading</em>.</p>
+<p><strong>Conventions.</strong> The space is $V=\mathbb{C}^2$ with the complex basis $e_1,e_2$, and an operator is written $A$ and identified with its matrix in that basis. The Hermitian form is $H(Q,Q')=Q_1\overline{Q'_1}+Q_2\overline{Q'_2}$, linear in the first slot and conjugate-linear in the second, with norm $\lVert Q\rVert^2=H(Q,Q)$. The adjoint is defined by $H(AQ,Q')=H(Q,A^{\dagger}Q')$. The dagger is the conjugate transpose, the transpose is written ${}^{\mathsf T}$, and the entries of $A$ are</p>
 <p>$$
 A=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}.
 $$</p>
 <h2 id="the-operator-and-the-adjoint">The Operator and the Adjoint</h2>
 <h3 id="the-operator-as-a-matrix">The Operator as a Matrix</h3>
-<p><strong>Definition.</strong> An <strong>operator</strong> on the duo-complex numbers is a complex-linear map $A:V\to V$. The operators form the algebra $\operatorname{End}_{\mathbb{C}}(V)$ under addition, scalar multiplication and composition, with the identity $\mathrm{I}_2$.</p>
+<p><strong>Definition.</strong> An <strong>operator</strong> on the complex two-dimensional space is a complex-linear map $A:V\to V$. The operators form the algebra $\operatorname{End}_{\mathbb{C}}(V)$ under addition, scalar multiplication and composition, with the identity $\mathrm{I}_2$.</p>
 <p><strong>Proposition (the matrix algebra).</strong> The map sending an operator to its matrix in the basis $e_1,e_2$ is an isomorphism of $\mathbb{C}$-algebras</p>
 <p>$$
 \operatorname{End}_{\mathbb{C}}(V)\cong M_2(\mathbb{C}),
@@ -118,7 +118,7 @@ $$</p>
 $$</p>
 <p><strong>Definition (the adjoint).</strong> The <strong>adjoint</strong> of $A$ is the operator $A^{\dagger}$ defined by</p>
 <p>$$
-H(AQ_1,Q_2)=H(Q_1,A^{\dagger}Q_2)\qquad\text{for all }Q_1,Q_2\in V.
+H(AQ,Q')=H(Q,A^{\dagger}Q')\qquad\text{for all }Q,Q'\in V.
 $$</p>
 <p><strong>Proposition (the adjoint is the conjugate transpose).</strong> In the basis $e_1,e_2$ the matrix of $A^{\dagger}$ is the conjugate transpose of the matrix of $A$, and the operation is involutive and conjugate-linear,</p>
 <p>$$
@@ -128,18 +128,18 @@ $$</p>
 \qquad
 (AB)^{\dagger}=B^{\dagger}A^{\dagger}.
 $$</p>
-<p><em>Proof.</em> Write $H(Q_1,Q_2)=Q_2^{\dagger}Q_1$ in the basis. Then</p>
+<p><em>Proof.</em> Write $H(Q,Q')=Q'^{\dagger}Q$ in the basis. Then</p>
 <p>$$
-H(AQ_1,Q_2)=Q_2^{\dagger}AQ_1=(A^{\dagger}Q_2)^{\dagger}Q_1=H(Q_1,A^{\dagger}Q_2),
+H(AQ,Q')=Q'^{\dagger}AQ=(A^{\dagger}Q')^{\dagger}Q=H(Q,A^{\dagger}Q'),
 $$</p>
 <p>which identifies the matrix of $A^{\dagger}$ as the conjugate transpose. The three rules are the corresponding identities of the conjugate transpose.</p>
 <h3 id="the-hermitian-unitary-and-positive-operators">The Hermitian, Unitary and Positive Operators</h3>
 <p><strong>Definition.</strong> An operator is <strong>Hermitian</strong> when $A^{\dagger}=A$, <strong>unitary</strong> when $A^{\dagger}A=A A^{\dagger}=\mathrm{I}_2$, and <strong>positive semidefinite</strong> when $H(AQ,Q)\geq0$ for every $Q$.</p>
 <p><strong>Proposition (the unitary group).</strong> The unitary operators form the group $\mathrm{U}(2)$ of real dimension $4$, and they are exactly the operators that preserve the Hermitian form,</p>
 <p>$$
-H(AQ_1,AQ_2)=H(Q_1,Q_2)\qquad\text{for all }Q_1,Q_2 .
+H(AQ,AQ')=H(Q,Q')\qquad\text{for all }Q,Q' .
 $$</p>
-<p><em>Proof.</em> If $A^{\dagger}A=\mathrm{I}_2$, then $H(AQ_1,AQ_2)=H(A^{\dagger}AQ_1,Q_2)=H(Q_1,Q_2)$. Conversely, if the form is preserved, then $H((A^{\dagger}A-\mathrm{I}_2)Q_1,Q_2)=0$ for all $Q_1,Q_2$, and the nondegeneracy of $H$ gives $A^{\dagger}A=\mathrm{I}_2$. The four complex entries are constrained by the four real equations of $A^{\dagger}A=\mathrm{I}_2$, and the constraints are independent at the identity.</p>
+<p><em>Proof.</em> If $A^{\dagger}A=\mathrm{I}_2$, then $H(AQ,AQ')=H(A^{\dagger}AQ,Q')=H(Q,Q')$. Conversely, if the form is preserved, then $H((A^{\dagger}A-\mathrm{I}_2)Q,Q')=0$ for all $Q,Q'$, and the nondegeneracy of $H$ gives $A^{\dagger}A=\mathrm{I}_2$. The four complex entries are constrained by the four real equations of $A^{\dagger}A=\mathrm{I}_2$, and the constraints are independent at the identity.</p>
 <p><strong>Proposition (the positive operator $A^{\dagger}A$).</strong> For every operator $A$, the operator $A^{\dagger}A$ is Hermitian and positive semidefinite, and</p>
 <p>$$
 H(A^{\dagger}AQ,Q)=\lVert AQ\rVert^2 .
@@ -498,7 +498,7 @@ $$</p>
 <p>$$
 \lvert Q_+\rvert,\ \lvert Q_+\rvert,\ \lvert Q_-\rvert,\ \lvert Q_-\rvert,
 $$</p>
-<p>each repeated twice, as the regular representation of a complex scalar repeats its modulus twice. <strong>The repetition is the inertia of the block diagonal form, and it is not the repetition of the biquaternion element</strong>, whose two weights are distinct in general. The duo-complex operator is a single $2\times2$ complex block and has no repetition.</p>
+<p>each repeated twice, as the regular representation of a complex scalar repeats its modulus twice. <strong>The repetition is the inertia of the block diagonal form, and it is not the repetition of the biquaternion element</strong>, whose two weights are distinct in general. The operator on $\mathbb{C}^2$ is a single $2\times2$ complex block and has no repetition.</p>
 <h3 id="the-polar-decomposition">The Polar Decomposition</h3>
 <p><strong>The corollary.</strong> Write $A=U\Sigma V^{\dagger}$ and put</p>
 <p>$$
@@ -573,7 +573,7 @@ $$</p>
 <td>the identity operator</td>
 </tr>
 <tr>
-<td>$H(Q_1,Q_2)$</td>
+<td>$H(Q,Q')$</td>
 <td>the Hermitian form, linear in the first slot</td>
 </tr>
 <tr>
@@ -648,7 +648,7 @@ $$</p>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="duo-complex-numbers.html">Duo-Complex Numbers</a>, for the space, the two scalar structures, the complex structure $J$ and the Hermitian form $H$.</li>
+<li><a href="the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>, for the space, the two scalar structures, the complex structure $J$ and the Hermitian form $H$.</li>
 <li><a href="the-endomorphisms-of-c2.html">The Endomorphisms of $\mathbb{C}^2$</a>, for the algebra $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^2)\cong M_2(\mathbb{C})$, its units, its trace and determinant, and the centraliser of $J$.</li>
 <li><a href="m2c-defining-representation.html">$M_2(\mathbb{C})$ Defining Representation</a>, for the space as the defining module, the three canonical forms and the two cones as point sets.</li>
 <li><a href="m2c-defining-representation-products-forms-norms.html">$M_2(\mathbb{C})$ Defining Representation : Products, Forms and Norms</a>, for the pairings of two columns and of two operators, the determinant as a quadratic form and the four norms.</li>
