@@ -1,7 +1,5 @@
 # __The Spin-One Anti-Hermitian Subspace and Invertibility in $M_2(\mathbb{C})$__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
@@ -10,7 +8,7 @@
 
 **Why it is the same statement.** This is the in-depth matrix reading of [The Spin-One Anti-Hermitian Subspace and Invertibility](the-spin-one-anti-hermitian-subspace-and-invertibility.html). The source's norm is $Q_t^2+Q_x^2+Q_y^2+Q_z^2$ on $\mathbb{R}(ie_t)\oplus\mathfrak{k}$; in the display the same space is $\mathbb{R}(i\mathrm I_2)\oplus\mathfrak{su}(2)$ and the norm is $\det A$. The statements are the same statements, and only the writing is new.
 
-**What the article proves.** In this order. That $\det(i\lambda\mathrm I_2+v\cdot E)=|v|^2-\lambda^2$, a real form of inertia $(3,1)$. That the two summands are orthogonal and definite. That the null locus is a cone of real dimension three with two nappes. That the carrier is positive definite, hence Invertible away from the origin. That the norm is invariant under unitary conjugation and constant on the orbits. The comparison with the Hermitian half.
+**What the article proves.** In this order. That $\det(i\lambda\mathrm I_2+v\cdot E)=|v|^2-\lambda^2$, a real form of inertia $(3,1)$. That the two summands are orthogonal and definite. That the null locus is a cone of real dimension three with two nappes. That the carrier is positive definite, hence Invertible ($N=\langle\tilde Q\rangle_{\natural}\neq0$) away from the origin. That the norm is invariant under unitary conjugation and constant on the orbits. The comparison with the Hermitian half.
 
 **What the article does not do.** It does not treat the discriminant on the same space, which is [The Spin-One Anti-Hermitian Subspace and the Radial Split in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-radial-split-in-m2c.html); it does not treat the sectors in full, which is [The Spin-One Anti-Hermitian Subspace and the Invertible and Radial Strata in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-invertible-and-radial-strata-in-m2c.html).
 
@@ -84,7 +82,7 @@ the negative of the value on the skew half at the same coordinates, and the iner
 | plane $\mathbb{C}P$ | $0$ | the whole plane |
 | carrier $\mathfrak{su}(2)$ | $\lvert v\rvert^2$ | $\{0\}$ |
 
-**Where the carrier sits.** Away from the origin it is invertible and, by the companion article, Radial: it lies in $\Sigma_{11}$.
+**Where the carrier sits.** Away from the origin it is invertible and, by the companion article, Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$): it lies in $\Sigma_{11}$.
 
 **The positive carrier.** The carrier is the only one of the three on which the determinant is positive definite. That positivity is why the null cone of the closure is a cone over a sphere and not a pair of lines.
 

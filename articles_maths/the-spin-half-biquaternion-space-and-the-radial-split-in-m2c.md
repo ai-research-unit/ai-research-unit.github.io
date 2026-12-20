@@ -1,16 +1,14 @@
 # __The Spin-Half Biquaternion Space and the Radial Split in $M_2(\mathbb{C})$__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector.
 
-**The question.** The spin-half carrier is a null plane. Is it also Non-Radial, and where inside an ideal do the two eigenvalues coincide?
+**The question.** The spin-half carrier is a null plane. Is it also Non-Radial ($B^2=0$), and where inside an ideal do the two eigenvalues coincide?
 
 **Why it is the same statement.** This is the in-depth matrix reading of [The Spin-Half Biquaternion Space and the Radial Split](the-spin-half-biquaternion-space-and-the-radial-split.html). The source's second predicate is $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$; in the display it is $\Delta=\tau^2-4\det=-4B^2\neq0$, and the carrier is $\mathbb{C}P$. The statements are the same statements, and only the writing is new.
 
-**What the article proves.** In this order. That $B^2(\lambda P)=-\lambda^2/4$, so the plane is Radial away from the origin. That the spectrum of $\lambda P$ is $\{0,\lambda\}$ and that of $P$ is $\{0,1\}$. That every element of an ideal has spectrum $\{0,\tau\}$, that the degenerate elements are those of trace zero, that they form a complex line, and that they are exactly the square-zero elements. The comparison with the centre and the vector part.
+**What the article proves.** In this order. That $B^2(\lambda P)=-\lambda^2/4$, so the plane is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) away from the origin. That the spectrum of $\lambda P$ is $\{0,\lambda\}$ and that of $P$ is $\{0,1\}$. That every element of an ideal has spectrum $\{0,\tau\}$, that the degenerate elements are those of trace zero, that they form a complex line, and that they are exactly the square-zero elements. The comparison with the centre and the vector part.
 
 **What the article does not do.** It does not treat the determinant on the same spaces, which is [The Spin-Half Biquaternion Space and Invertibility in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-invertibility-in-m2c.html); it does not treat the sector table in full, which is [The Spin-Half Biquaternion Space and the Invertible and Radial Strata in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-invertible-and-radial-strata-in-m2c.html).
 

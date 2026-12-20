@@ -1,7 +1,5 @@
 # __The Operators on the Four Strata of $M_n(\mathbb{C})$__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. the operators below are read stratum by stratum.
@@ -128,7 +126,7 @@ The nilpotent witness was checked: for a random rank-one nilpotent $X$ at $n=2,3
 
 **The consequence.** The four strata are nonempty at every $n\ge3$, and at $n=2$ the witnesses are $\operatorname{diag}(1,2)$, $\operatorname{diag}(1,0)$, $\operatorname{diag}(1,1)$ and the nilpotent $E_{12}$.
 
-**The reading.** A reader who assumes that a singular matrix is Non-Radial is wrong at every $n$. The matrices that are both singular and Non-Radial are those with a repeated eigenvalue equal to zero.
+**The reading.** A reader who assumes that a singular matrix is Non-Radial ($B^2=0$) is wrong at every $n$. The matrices that are both singular and Non-Radial are those with a repeated eigenvalue equal to zero.
 
 ## Summary
 

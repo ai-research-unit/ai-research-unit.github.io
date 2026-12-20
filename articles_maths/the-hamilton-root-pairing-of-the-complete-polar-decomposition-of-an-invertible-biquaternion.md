@@ -1,7 +1,5 @@
 # __The Hamilton Root Pairing of the Complete Polar Decomposition of an Invertible Biquaternion__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 Throughout this article $\tilde Q$ lies in the Invertible stratum, so $N\neq0$. Off the wall, $B^2\neq0$, the element lies in $\Sigma_{11}$ and the eigenbasis is available; on the wall, $B^2=0$, it lies in $\Sigma_{10}$ and a Jordan chain replaces the eigenbasis. The body of the article reads the pairing off the wall, and §*On the Wall* carries the same regrouping to $\Sigma_{10}$.

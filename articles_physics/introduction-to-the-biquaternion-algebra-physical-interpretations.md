@@ -3,8 +3,6 @@
 ----> <a href="../articles_physics_simplified/introduction-to-the-biquaternion-algebra-physical-interpretations_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 This category is derived from the Mathematical menu and inherits its order. It takes the two hundred and fifty-seven articles of the *Biquaternions* category in the order the menu gives them, and asks one question of each group: what does this result mean physically, and how many articles does the reading need. The answer is eighty-eight articles in five sections and sixteen subsections: thirty-two in *The Biquaternion Universe and Its Objects*, thirty-two in *The Lorentz Transformation*, six in *The sectors and the carriers*, nine in *Biquaternion Universe Algebra in the Material Sector* and nine in *Biquaternion Universe Algebra in the Informational Sector*. This introduction is entry 1 of the first section and it is the index of the other eighty-seven.

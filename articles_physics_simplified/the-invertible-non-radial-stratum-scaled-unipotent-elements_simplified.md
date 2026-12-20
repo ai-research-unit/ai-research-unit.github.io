@@ -7,8 +7,6 @@
 
 **The potency name.** The stratum is the **scaled unipotent** class: on the scalar line the name is the rest frame, and on the Jordan face it is the exceptional point.
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## The Load-Bearing Ideas
 
 ### 1. The stratum, and the split the predicates cannot see

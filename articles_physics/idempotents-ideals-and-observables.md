@@ -3,8 +3,6 @@
 ----> <a href="../articles_physics_simplified/idempotents-ideals-and-observables_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 This entry reads the third section of the mathematical category: the roots of $+1$ and of $0$, the idempotents, the nilpotents, the two closed subspaces and the corner decomposition. Seven mathematics articles establish those objects.

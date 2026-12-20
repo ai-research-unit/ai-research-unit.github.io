@@ -4,8 +4,6 @@
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 Every element of the biquaternion algebra is exactly one of four things. It is **apotent**, or a non-zero multiple of a non-trivial idempotent, or a non-zero multiple of a unipotent, or it is **square-zero** — nilpotent, the origin included. The four classes are disjoint, and their union is the algebra.

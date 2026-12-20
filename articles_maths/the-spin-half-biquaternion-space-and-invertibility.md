@@ -1,18 +1,16 @@
 # __The Spin-Half Biquaternion Space and Invertibility__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector.
 
 The spin-half carrier is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, and its closures are the two ideals and their sum. This article computes the $N$ norm on all of them, and the answer is the extreme one.
 
-On the plane the norm vanishes identically. Not at one point, not on a line: at every point. The plane is a null plane, and every element of it is Non-Invertible. The same holds for the whole ideal that contains it, since the norm is multiplicative and the idempotent has norm zero. So the carrier of spin one half is the one carrier on which the predicate fails everywhere, and the failure is structural rather than accidental.
+On the plane the norm vanishes identically. Not at one point, not on a line: at every point. The plane is a null plane, and every element of it is Non-Invertible ($N=0$). The same holds for the whole ideal that contains it, since the norm is multiplicative and the idempotent has norm zero. So the carrier of spin one half is the one carrier on which the predicate fails everywhere, and the failure is structural rather than accidental.
 
-The reading on the whole algebra repairs the situation, and the repair is exact. The algebra is the direct sum of the two ideals, each of them null, and the norm of a sum is twice the polar pairing of its two components. So the norm is not lost on the algebra: it becomes a pairing between the two halves. An element is Invertible exactly when its two components pair nontrivially, and no element of a single ideal is Invertible at all.
+The reading on the whole algebra repairs the situation, and the repair is exact. The algebra is the direct sum of the two ideals, each of them null, and the norm of a sum is twice the polar pairing of its two components. So the norm is not lost on the algebra: it becomes a pairing between the two halves. An element is Invertible exactly when its two components pair nontrivially, and no element of a single ideal is Invertible ($N=\langle\tilde Q\rangle_{\natural}\neq0$) at all.
 
-The companion article is *The Spin-Half Biquaternion Space and the Radial Split*, where the second predicate is computed and the answer is the opposite: the plane is Radial away from the origin. The two predicates are independent, and this pair of articles is where the independence is sharpest. The spaces themselves are *Introduction to the Spin-Half Biquaternion Space*. The norm and the predicate are defined in *Relations between the N Norm and the Invertible and Radial Strata*.
+The companion article is *The Spin-Half Biquaternion Space and the Radial Split*, where the second predicate is computed and the answer is the opposite: the plane is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) away from the origin. The two predicates are independent, and this pair of articles is where the independence is sharpest. The spaces themselves are *Introduction to the Spin-Half Biquaternion Space*. The norm and the predicate are defined in *Relations between the N Norm and the Invertible and Radial Strata*.
 
 Nothing below is a statement of physics. The algebra $\mathbb{B}$ is real, of dimension $8$, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t$ the identity and $\vec e_k^{2}=-e_t$, and with $i$ an element commuting with the units and $i^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu$ complex. A unit real axis is written $\vec u_{\mathrm r}$, with $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ an oriented orthonormal pair completing it.
 

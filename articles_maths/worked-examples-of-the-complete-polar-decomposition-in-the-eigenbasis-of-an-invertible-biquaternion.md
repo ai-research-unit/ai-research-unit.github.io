@@ -1,7 +1,5 @@
 # __Worked Examples of the Complete Polar Decomposition in the Eigenbasis of an Invertible Biquaternion__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 This article reads the sixteen numerical cases of *Worked Examples of the Complete Polar Decomposition of an Invertible Biquaternion* through their spectral data. Off the wall the spectral data are an eigenbasis with two distinct eigenvalues. On the wall they are a single eigenvalue and a Jordan chain. The word, its coordinates and its checks are in that article; here the same elements are read the other way, and the two readings are compared case by case.

@@ -1,14 +1,12 @@
 # __The Spin-Half Biquaternion Space and the Radial Split__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector.
 
 The spin-half carrier is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})$, and its closures are the two ideals and their sum. This article computes the second predicate on all of them, and the answer is the opposite of the answer for the norm.
 
-On the plane the norm vanishes everywhere and the two eigenvalues are separated everywhere except at the origin. The plane is a null plane and a Radial plane at the same time. This is the sharpest single statement in the group of articles: it shows that the two predicates are independent, that neither implies the other, and that a carrier can sit at one extreme for one of them and at the other extreme for the other.
+On the plane the norm vanishes everywhere and the two eigenvalues are separated everywhere except at the origin. The plane is a null plane and a Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) plane at the same time. This is the sharpest single statement in the group of articles: it shows that the two predicates are independent, that neither implies the other, and that a carrier can sit at one extreme for one of them and at the other extreme for the other.
 
 The two eigenvalues of an element of the plane are $0$ and $\lambda$, so the spectrum is the pair of the coordinate and zero, and the separation is exactly the nonvanishing of the coordinate. The idempotent itself has spectrum $\{0,1\}$, which is the idempotent relation read as a statement about eigenvalues, and that is where the two values come from.
 
@@ -128,7 +126,7 @@ $$
 
 ## The Three Carriers Compared
 
-| carrier | $B^{2}$ on it | Non-Radial locus in it |
+| carrier | $B^{2}$ on it | Non-Radial ($B^2=0$) locus in it |
 | --- | --- | --- |
 | centre $\mathbb{C}e_t$ | $0$ | the whole centre |
 | plane $\Sigma$ | $-\lambda^{2}/4$ | $\{0\}$ |

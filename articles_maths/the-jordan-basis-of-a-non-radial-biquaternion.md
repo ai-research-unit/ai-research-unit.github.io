@@ -1,7 +1,5 @@
 # __The Jordan Basis of a Non-Radial Biquaternion__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** $\Sigma_{10}$ is the scaled unipotent stratum: $\tilde Q=Q_tu$ with $u=e_t+\vec\Pi_{\mathrm{nil}}$ unipotent, and the Jordan basis below is the basis in which $u$ is a single Jordan block.
@@ -338,7 +336,7 @@ and they are the unique pair with these properties and with $\vec\Pi_{\mathrm{ni
 
 ### The Basis and the Left Action
 
-**Definition (the Jordan basis).** For a Non-Radial $\tilde Q$ with $\vec Q\neq0$, the **Jordan basis** is
+**Definition (the Jordan basis).** For a Non-Radial ($B^2=0$) $\tilde Q$ with $\vec Q\neq0$, the **Jordan basis** is
 
 $$
 \mathcal{J}(\tilde Q)=(\vec\Pi_{\mathrm{nil},-},\ \tilde\Pi_{\mathrm{id},-},\ \tilde\Pi_{\mathrm{id},+},\ \vec\Pi_{\mathrm{nil},+}).

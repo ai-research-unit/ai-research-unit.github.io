@@ -1,7 +1,5 @@
 # __One-Sided Operators on the Non-Invertible Stratum__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** The stratum is the union of two potency names: $\Sigma_{01}$, the scaled idempotents $\tilde Q=2Q_t\tilde\Pi$, and $\Sigma_{00}$, the nilpotents. The operators below are computed on both. Where a scalar multiple of a shape is written, the scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$.
@@ -44,7 +42,7 @@ $$
 \Sigma_{00}=\{N=0,\ B^{2}=0\}:\ \tilde Q=\tilde\pi_{\mathrm{nil}}=\vec A+i\vec B,\quad \lVert\vec A\rVert=\lVert\vec B\rVert=a>0,\quad \vec A\cdot\vec B=0,\quad \tilde\pi_{\mathrm{nil}}^{2}=0 .
 $$
 
-The first is the set of non-zero complex multiples of non-trivial idempotents; the second is the set of non-zero nilpotents, with the origin as its only semisimple element. The word **Non-Invertible** refers to the vanishing of the quaternionic norm, the word **Non-Radial** to the vanishing of $B^{2}$.
+The first is the set of non-zero complex multiples of non-trivial idempotents; the second is the set of non-zero nilpotents, with the origin as its only semisimple element. The word **Non-Invertible ($N=0$)** refers to the vanishing of the quaternionic norm, the word **Non-Radial ($B^2=0$)** to the vanishing of $B^{2}$.
 
 The article is organized as follows. §*The Polar Pair* proves the rank-one singular value decomposition for $\Sigma_{01}$ and the canonical Hermitian pair for $\Sigma_{00}$. §*The One-Sided Operators* computes the composition laws, the rank, the spectrum, the image and the kernel on both strata. §*The Polar Pair, One-Sided* proves the scalar collapse and reads the operator through the pair. §*The Eigenbasis and the Two Slots* gives the diagonal form and the spinorial reading for $\Sigma_{01}$. §*The Exponential* computes the one-parameter group on both strata. §*Worked Examples* treats a Hermitian idempotent, a non-Hermitian idempotent, the standard nilpotent and a complex scalar multiple. The article closes with the summary, the notation and the readings.
 ## The Polar Pair

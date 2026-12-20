@@ -3,8 +3,6 @@
 ----> <a href="../articles_physics_simplified/the-spin-zero-centre-subspace_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
@@ -17,7 +15,7 @@ The second claim is that the action is trivial and that this is the whole conten
 
 The third claim is that the triviality is a statement about one action and not about the subspace. The centre is fixed by the adjoint action of the whole group of invertibles, and it is not preserved by left multiplication: a general element multiplies $e_t$ to a general element, and the left multiples of $e_t$ span six of the eight real dimensions. Even a rotor does it, since $\tilde u e_t=\tilde u$ is a unit quaternion and not central unless $\tilde u=\pm e_t$. So the line is a carrier for the conjugation and not for the multiplication, and this single asymmetry is why a scalar field is not a value of the state action.
 
-The fourth claim is that the norm on the centre separates points and the spectrum does not. The norm is $N(Q_te_t)=Q_t^{2}$, which vanishes only at the origin, so every nonzero central element is invertible and the centre is a copy of the complex field inside the algebra. The second predicate goes the other way: the vector part vanishes identically, so the two eigenvalues coincide, and every element of the centre is Non-Radial. The centre is the extreme case of both predicates and in opposite directions, and it is the only carrier with that property.
+The fourth claim is that the norm on the centre separates points and the spectrum does not. The norm is $N(Q_te_t)=Q_t^{2}$, which vanishes only at the origin, so every nonzero central element is invertible and the centre is a copy of the complex field inside the algebra. The second predicate goes the other way: the vector part vanishes identically, so the two eigenvalues coincide, and every element of the centre is Non-Radial ($B^2=0$). The centre is the extreme case of both predicates and in opposite directions, and it is the only carrier with that property.
 
 The fifth claim is that the closure adds exactly one degree of freedom, and that it is the phase. The line is a real amplitude; the centre is an amplitude and a phase. In the polar form $Q_t=\varrho e^{i\theta_{\mathrm{pha}}}$ the amplitude is the carrier and the angle is the added direction, and the two are the radial and angular coordinates of one complex number. A scalar field therefore has two real degrees of freedom at each event for a structural reason and not by choice.
 

@@ -1,7 +1,5 @@
 # __Two-Sided Operators on the Non-Invertible Stratum__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** The stratum is the union of two potency names: $\Sigma_{01}$, the scaled idempotents $\tilde Q=2Q_t\tilde\Pi$, and $\Sigma_{00}$, the nilpotents. The operators below are computed on both. Where a scalar multiple of a shape is written, the scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$.

@@ -1,7 +1,5 @@
 # __The Polar Decomposition of a Non-Invertible Biquaternion__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** The article works on the null cone, that is on $\Sigma_{01}\cup\Sigma_{00}$: the scaled idempotents, with coefficient $\digamma_{\mathrm{scl}}=2Q_t$, and the nilpotents.

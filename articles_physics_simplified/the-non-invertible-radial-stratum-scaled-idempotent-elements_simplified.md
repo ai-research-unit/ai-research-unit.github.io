@@ -7,8 +7,6 @@
 
 **The potency name.** The stratum is the **scaled idempotent** class: $\tilde Q/(2Q_t)$ is an idempotent, and the scale is $2Q_t$.
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## The Load-Bearing Ideas
 
 ### 1. One predicate decides the other

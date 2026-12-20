@@ -1,12 +1,10 @@
 # __Relations between the Quaternion Norm and the Invertible and Radial Strata__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{11}$ apotent and $\Sigma_{10}$ scaled unipotent. The idempotent name is not asserted, $\Sigma_{01}$ being empty, and the nilpotent name is the trivial one, $\Sigma_{00}=\{0\}$.
 
-Two quadratic conditions single out the spectral behaviour of a quaternion. The first is the quaternion norm $|\tilde q|^2=\tilde q\tilde q^{\natural}=q_t^2+|\vec q|^2$, which is multiplicative and positive definite. The second is the squared length $|\vec q|^2$ of the vector part, which is the discriminant of the eigenvalue problem. This article compares the two forms, proves that they are independent, identifies the sectors they cut in $\mathbb H$, and shows that the real axis minus the origin is precisely the set where norm regularity and Non-Radiality coexist. The origin is the only doubly degenerate point, and the Non-Invertible set is $\{0\}$, which contains no zero divisor.
+Two quadratic conditions single out the spectral behaviour of a quaternion. The first is the quaternion norm $|\tilde q|^2=\tilde q\tilde q^{\natural}=q_t^2+|\vec q|^2$, which is multiplicative and positive definite. The second is the squared length $|\vec q|^2$ of the vector part, which is the discriminant of the eigenvalue problem. This article compares the two forms, proves that they are independent, identifies the sectors they cut in $\mathbb H$, and shows that the real axis minus the origin is precisely the set where norm regularity and Non-Radiality coexist. The origin is the only doubly degenerate point, and the Non-Invertible ($N=0$) set is $\{0\}$, which contains no zero divisor.
 
 The algebra is [Quaternion Algebra](quaternion-algebra.html); the norm and invertibility are [Norm and Invertibility in the Quaternion Algebra](norm-and-invertibility-in-the-quaternion-algebra.html); the spectral criterion is [Radial and Non-Radial Splits in the Quaternion Algebra](radial-and-non-radial-splits-in-the-quaternion-algebra.html); the sectors are [The three strata of the Quaternion Algebra](the-three-strata-of-the-quaternion-algebra.html); the comparison of the eight algebras is [Comparison of the Algebras](comparison-of-the-algebras.html).
 
@@ -72,7 +70,7 @@ consists exactly of the nonzero real quaternions. Every element is Invertible an
 $$\Sigma_{00}=\{\tilde q:|\tilde q|^2=0,\ s^2=0\}=\{0\}$$
 is the unique doubly degenerate point. The origin is the only non-invertible of $\mathbb H$, the only element of the Non-Invertible set, and the only element whose spectrum is $\{0\}$ with $L_0=0$.
 
-*Proof.* Norm degeneracy gives $\tilde q=0$; the origin is real, hence Non-Radial. The spectrum of $L_0$ is $\{0\}$, the characteristic polynomial is $\lambda^4$, and the minimal polynomial is $\lambda$.
+*Proof.* Norm degeneracy gives $\tilde q=0$; the origin is real, hence Non-Radial ($B^2=0$). The spectrum of $L_0$ is $\{0\}$, the characteristic polynomial is $\lambda^4$, and the minimal polynomial is $\lambda$.
 
 **Proposition.** The origin is semisimple: $\mathbb R[0]=\mathbb R$ is a field, and the minimal polynomial $\lambda$ is squarefree. It lies in the closure of both $\Sigma_{11}$ and $\Sigma_{10}$.
 

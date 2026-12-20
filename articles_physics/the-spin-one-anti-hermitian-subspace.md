@@ -3,8 +3,6 @@
 ----> <a href="../articles_physics_simplified/the-spin-one-anti-hermitian-subspace_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the subspace meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
@@ -19,7 +17,7 @@ A rotation preserves it and a boost does not: a boost of rapidity $\theta_{\math
 
 The subspace $\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\mathfrak{k}$ is of real dimension four, it is carried onto itself by the whole group, and the direction that was added is the central generator $ie_t$ and not the identity. The identity $e_t$ lies in the other half. So the closure is not the triple with a label attached: it is the triple with one more generator, and the group needs that generator to close.
 
-The norm is $N(iq'_t+\vec v)=\lvert\vec v\rvert^{2}-{q'_t}^{2}$, a real form with the signs $(3,1)$, positive definite on the carrier and negative definite on the added line. The square of the vector part is $B^{2}=\lvert\vec v\rvert^{2}$, non-negative, so the Non-Radial locus of the sector is the added line alone. One invariant measures the mass and the other measures the motion, both are real numbers, and no other carrier has that.
+The norm is $N(iq'_t+\vec v)=\lvert\vec v\rvert^{2}-{q'_t}^{2}$, a real form with the signs $(3,1)$, positive definite on the carrier and negative definite on the added line. The square of the vector part is $B^{2}=\lvert\vec v\rvert^{2}$, non-negative, so the Non-Radial ($B^2=0$) locus of the sector is the added line alone. One invariant measures the mass and the other measures the motion, both are real numbers, and no other carrier has that.
 
 Every nonzero element of the triple has $N\neq0$ and $B^{2}\neq0$, so the triple without its origin is contained in $\Sigma_{11}$, the region the corpus names mass in motion. The centre is confined to $\Sigma_{10}$ and the plane to $\Sigma_{01}$; the triple is the third and the last of the three, and it completes the sequence in which the two predicates are repaired one at a time.
 
@@ -333,7 +331,7 @@ $$
 B_\Phi\bigl(ia\,e_t+\vec u,\;ib\,e_t+\vec w\bigr)=-ab+\vec u\cdot\vec w ,
 $$
 
-whose restriction to the triple is the $\vec v\cdot\vec w$ of §*The Triple*: the Minkowski form is that object read on the closure. The element is Invertible off the null cone, which is the stated hypothesis of *The Polar Words*.
+whose restriction to the triple is the $\vec v\cdot\vec w$ of §*The Triple*: the Minkowski form is that object read on the closure. The element is Invertible ($N=\langle\tilde Q\rangle_{\natural}\neq0$) off the null cone, which is the stated hypothesis of *The Polar Words*.
 
 The three branches. Write $\vec u_{\mathrm{rap}}=\vec v/\lvert\vec v\rvert$. For $a>0$ and $\lvert\vec v\rvert\neq a$:
 
@@ -403,7 +401,7 @@ $$
 \operatorname{spec}(iq'_t+\vec v)=\bigl\{i(q'_t+\lvert\vec v\rvert),\,i(q'_t-\lvert\vec v\rvert)\bigr\},
 $$
 
-verified to $1.8\times10^{-15}$ over one hundred random elements. Both lie on the imaginary axis and are symmetric about $iq'_t$. On the carrier, with $q'_t=0$, the spectrum is $\{\pm i\lvert\vec v\rvert\}$ and the two eigenvalues are distinct for every nonzero vector, so the carrier is Radial away from the origin.
+verified to $1.8\times10^{-15}$ over one hundred random elements. Both lie on the imaginary axis and are symmetric about $iq'_t$. On the carrier, with $q'_t=0$, the spectrum is $\{\pm i\lvert\vec v\rvert\}$ and the two eigenvalues are distinct for every nonzero vector, so the carrier is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) away from the origin.
 
 Why the spectrum is imaginary. The closure is defined by $X^{*}=-X$, and the two eigenvalues are $Q_t\pm iB$ with $Q_t=iq'_t$ and $B=\lvert\vec v\rvert$. The scalar part supplies the $iq'_t$ and the vector part supplies a real $B$, so both corrections are imaginary. The reality of $\vec v$ is what makes $B$ real; on a general complex element $B$ need not be real and the eigenvalues need not be imaginary.
 

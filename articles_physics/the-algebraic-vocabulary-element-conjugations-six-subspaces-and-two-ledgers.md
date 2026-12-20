@@ -3,8 +3,6 @@
 ----> <a href="../articles_physics_simplified/the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 This entry reads the first section of the mathematical category: the algebra, the element, the four conjugations, the six subspaces, the square, the cone and the roots. Seven mathematics articles establish those objects. This entry states what they establish, once, and then gives the physical readings.

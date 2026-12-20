@@ -1,14 +1,12 @@
 # __The Spin-Zero Centre Subspace and Invertibility__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
 
 The spin-zero carrier is the real line $\mathbb{R}e_t$, and its closure is the centre $\mathbb{C}e_t$. This article computes the $N$ norm on the closure and reads the first of the two predicates off it.
 
-The answer is the extreme one, and it is the opposite of the answer for the spin-half carrier. On the centre the norm is the square of the complex coordinate, so it vanishes at the origin alone. Every nonzero element of the centre is Invertible. The centre is a copy of the complex field inside the algebra, no nonzero element of it is a zero divisor, and the null cone meets it in one point.
+The answer is the extreme one, and it is the opposite of the answer for the spin-half carrier. On the centre the norm is the square of the complex coordinate, so it vanishes at the origin alone. Every nonzero element of the centre is Invertible ($N=\langle\tilde Q\rangle_{\natural}\neq0$). The centre is a copy of the complex field inside the algebra, no nonzero element of it is a zero divisor, and the null cone meets it in one point.
 
 The article then separates two statements that the single formula hides. The complex norm is nondegenerate on the centre, in the sense that only the origin is null. Its real part is not: read as a real quadratic form on the real plane, the real part is indefinite, of inertia $(1,1)$, and it has two isotropic lines. The lines are $\mathbb{R}(e_t+ie_t)$ and $\mathbb{R}(e_t-ie_t)$, and on each of them the complex norm is $\pm2i$ and not zero. A reader who reports from the real part alone that the centre is isotropic has reported a fact about one of the two real forms and not about the norm.
 

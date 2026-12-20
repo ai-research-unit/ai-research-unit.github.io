@@ -3,8 +3,6 @@
 ----> <a href="../articles_physics_simplified/the-n-norm-mass-angle-and-the-cone_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 The question is what a product is allowed to change. The Hermitian norm of the previous entry is the measure that survives the largest group of motions of the algebra: left and right multiplication by the compact group leave it alone, and nothing larger does. The quaternionic norm answers the other question. It is the measure that survives multiplication itself, because it is the only one of the four with a product law,
@@ -275,7 +273,7 @@ The second line is the case the eigenbasis cannot see. The norm is one, so the e
 
 The third line is matter at rest in a boosted frame. The norm is real and negative, the phase is $i$, and the scale is $m$: $\varrho=\sqrt3$ with $N=-3$, so $m=\sqrt3$ and $m=\sqrt3$ in the units of the row. The rapidity is $\operatorname{arccosh}(5/3)$, which is not zero, so the mass is not at rest in this frame. The scale is $m$ no matter what the boost does, and that is the content of the next section.
 
-The last two lines are on the cone. The word does not exist, and the two lines differ in the second invariant: one is Radial and one is not. They are the two sectors of the degenerate case, and they are read in the section after the walls.
+The last two lines are on the cone. The word does not exist, and the two lines differ in the second invariant: one is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) and one is not. They are the two sectors of the degenerate case, and they are read in the section after the walls.
 
 ## The Two Walls
 
@@ -318,7 +316,7 @@ The two cones meet on the nilpotent stratum, and there the element is degenerate
 
 The walls are independent, and the entry uses that independence. An element can be regular in the norm and degenerate in the spectrum, or the reverse, and the table of worked elements contains one of each. The four combinations are the four strata of the category, and the next entry reads them as a partition.
 
-**The words "the massless limit" name the first wall and not the second.** The limit is a limit of the norm to zero, and the family above shows what it does: the element survives, the amplitude survives, the frame loses a rank, and the four-factor word does not exist at the limit. Nothing about the spectrum is involved. An element can be Non-Radial and perfectly massive, as the second line of the table shows.
+**The words "the massless limit" name the first wall and not the second.** The limit is a limit of the norm to zero, and the family above shows what it does: the element survives, the amplitude survives, the frame loses a rank, and the four-factor word does not exist at the limit. Nothing about the spectrum is involved. An element can be Non-Radial ($B^2=0$) and perfectly massive, as the second line of the table shows.
 
 ## The Massless Pair
 

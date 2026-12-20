@@ -3,8 +3,6 @@
 ----> <a href="../articles_physics_simplified/the-dirac-field-in-a-particular-spatial-direction_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **Claim.** The Dirac equation in the biquaternion algebra is one element acting on one element by left multiplication, and it is written before any frame is chosen. What a particular spatial direction adds is not the equation: it is a way of reading the equation, first in the four Hermitian coordinates of the direction, and then in the four elements that the direction and one orientation bit fix. This article states the equation basis-free, then states what the declared direction adds, and keeps the two apart.

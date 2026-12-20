@@ -3,8 +3,6 @@
 ----> <a href="../articles_physics_simplified/the-two-scales-of-the-field-the-proper-density-and-the-euclidean-size_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 The fluid reading calls one number the density and never asks what the field's size is. The polar word writes $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, and every article of the reading reads the scale $\varrho$ as the density, $\rho_{\mathrm{num}}=\varrho^{2}$. The element also has a second number, the Euclidean size $\langle\tilde\Xi\rangle_{*}=\sum_{\imath}\lvert\Xi_{\imath}\rvert^{2}$, which the algebra supplies without a chart and which no article of the reading uses.
@@ -136,7 +134,7 @@ Both columns agree to the seven decimals printed, a residual below $5\times10^{-
 
 ## Transformation Properties
 
-The distinction the words "size" and "density" carry is a distinction under boosts, so the two numbers must be followed through one. Take an Invertible element $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}(c_h+is_h\vec u_{\mathrm b})$ with $c_h=\cosh\frac{\theta_{\mathrm{rap}}}{2}$, $s_h=\sinh\frac{\theta_{\mathrm{rap}}}{2}$, and act on the left by a boost factor of rapidity $\theta_{\mathrm{rap},2}$ about the real unit axis $\vec u_{\mathrm b,2}$,
+The distinction the words "size" and "density" carry is a distinction under boosts, so the two numbers must be followed through one. Take an Invertible ($N=\langle\tilde Q\rangle_{\natural}\neq0$) element $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}(c_h+is_h\vec u_{\mathrm b})$ with $c_h=\cosh\frac{\theta_{\mathrm{rap}}}{2}$, $s_h=\sinh\frac{\theta_{\mathrm{rap}}}{2}$, and act on the left by a boost factor of rapidity $\theta_{\mathrm{rap},2}$ about the real unit axis $\vec u_{\mathrm b,2}$,
 
 $$
 \tilde U_{\mathrm b}(\theta_{\mathrm{rap},2},\vec u_{\mathrm b,2})=\cosh\frac{\theta_{\mathrm{rap},2}}{2}+i\sinh\frac{\theta_{\mathrm{rap},2}}{2}\vec u_{\mathrm b,2} .

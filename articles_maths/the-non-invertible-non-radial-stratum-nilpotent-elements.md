@@ -1,7 +1,5 @@
 # __The Non-Invertible Non-Radial Stratum: Nilpotent Elements__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries many quadratic conditions. Two of them cut the algebra into four strata. The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, vanishes exactly on the non-invertibles; its zero locus is the null cone $\mathcal{N}$. The square $B^2$ of the vector part vanishes exactly when the two eigenvalues of $\tilde Q$ coincide; its zero locus is the non-radial cone $\mathcal S$. Write $\Sigma_{ij}$ for the stratum with $i=1$ if $\langle\tilde Q\rangle_{\natural}\neq0$ and $i=0$ if $\langle\tilde Q\rangle_{\natural}=0$, and $j=1$ if $B^2\neq0$ and $j=0$ if $B^2=0$. This article treats $\Sigma_{00}$, the stratum on which both conditions degenerate; the doubly regular stratum $\Sigma_{11}$ is the stratum on which neither does.
@@ -178,7 +176,7 @@ The origin $\tilde Q=0$ lies in $\Sigma_{00}$ and is its only element that is no
 - It is the apex of the null cone, and it lies on the vertex $\mathbb{C}e_t$ of the spectral cone.
 - It is the only element of the stratum on which both multiplications are the zero map, $L_0=R_0=0$, of rank $0$ and kernel $\mathbb{B}$.
 - It lies in the closure of every other stratum: every stratum is invariant under the scaling $\tilde Q\mapsto\lambda\tilde Q$ for $\lambda\neq0$, so every punctured neighbourhood of $0$ meets all four.
-- It is the only diagonalisable element of the stratum, which is why "Non-Radial" does not coincide with "non-diagonalisable".
+- It is the only diagonalisable element of the stratum, which is why "Non-Radial ($B^2=0$)" does not coincide with "non-diagonalisable".
 - Its spectral decomposition is the one-term writing $0=0\cdot e_t$, with every idempotent commuting with it and the Peirce matrix zero in every Peirce basis; it is the only element of the stratum for which a spectral decomposition exists.
 
 ## Multiplication

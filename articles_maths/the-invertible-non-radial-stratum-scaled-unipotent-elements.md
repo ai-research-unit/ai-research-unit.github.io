@@ -1,7 +1,5 @@
 # __The Invertible Non-Radial Stratum: Scaled Unipotent Elements__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 This is stratum $10$ of the four-stratum arrangement of the two quadratic conditions
@@ -327,7 +325,7 @@ the punctured time axis, with norm $N=-a^2$ on the first and $N=a^2$ on the seco
 | **Invertible Non-Radial** $\Sigma_{10}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2=0$ | $Q_tu$, $u$ unipotent; the scaled unipotents | $\{Q_t\}$, repeated, $Q_t\neq0$ | fails on $\Sigma_{10}^{\mathrm{J}}$, one-term and non-unique on $\Sigma_{10}^{\mathrm{s}}$ | stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$ |
 | **doubly degenerate** $\Sigma_{00}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2=0$ | non-zero nilpotents of index two, plus the origin | $\{0\}$ | fails off the origin | lands in $0$ or $\Sigma_{01}$ |
 
-**The two mixed strata.** $\Sigma_{01}$ and $\Sigma_{10}$ are the independence witnesses: $\Sigma_{01}$ is Non-Invertible with a full eigenbasis, $\Sigma_{10}$ is Invertible with none. Neither cone contains the other, and these are the strata that show it.
+**The two mixed strata.** $\Sigma_{01}$ and $\Sigma_{10}$ are the independence witnesses: $\Sigma_{01}$ is Non-Invertible ($N=0$) with a full eigenbasis, $\Sigma_{10}$ is Invertible ($N=\langle\tilde Q\rangle_{\natural}\neq0$) with none. Neither cone contains the other, and these are the strata that show it.
 
 **Position among the four strata.** Stratum $10$ is the **scaled unipotent stratum**, the **degenerate half of the group of invertibles**, $\mathbb{B}^\times=\Sigma_{10}\sqcup\Sigma_{11}$, and it has two strata: the punctured scalar line $\Sigma_{10}^{\mathrm{s}}$ and the Jordan part $\Sigma_{10}^{\mathrm{J}}$. These are strata of the stratum, not strata of their own: both have $\langle\tilde Q\rangle_{\natural}\neq0$ and $B^2=0$, so no predicate separates them. The split is by the minimal polynomial and is recorded in *Relations between the N Norm and the Invertible and Radial Strata*, §*The Chain of Invariants*.
 

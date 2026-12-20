@@ -3,8 +3,6 @@
 ----> <a href="../articles_physics_simplified/conformal-invariance-and-the-massless-limit-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 A massless relativistic field has a larger symmetry than a massive one. The Poincaré group is enlarged by the dilations and the special conformal transformations into the fifteen-parameter conformal group, and the massless wave equation, the massless Maxwell field, and the two-point function are all invariant under it. The mass term is the one term in the action that is not: it introduces a fixed length scale, and it breaks every one of the five additional symmetries. This article states that symmetry, derives its action on the massless scalar field, identifies the massless limit as the limit in which it holds, and traces the breaking to the trace of the stress–energy tensor. It is the symmetry statement that the action article makes possible and the massless limit of the operator article.

@@ -3,8 +3,6 @@
 ----> <a href="../articles_physics_simplified/the-non-invertible-radial-stratum-scaled-idempotent-elements_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 This entry reads the stratum on which the spectral splitting survives and the norm does not.
@@ -40,7 +38,7 @@ Nothing below is a model of a photon. The stratum is cut on the algebra by two e
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the definition, the five descriptions, the geometry, the idempotent, the annihilators, the corner data, the products and the two cones | [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](../articles_maths/the-non-invertible-radial-stratum-scaled-idempotent-elements.html) |
-| the eigenbasis, the normalisation, the idempotent basis and the spinor reading on the whole Radial part | [The Eigenbasis of a Radial Biquaternion](../articles_maths/the-eigenbasis-of-a-radial-biquaternion.html) |
+| the eigenbasis, the normalisation, the idempotent basis and the spinor reading on the whole Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) part | [The Eigenbasis of a Radial Biquaternion](../articles_maths/the-eigenbasis-of-a-radial-biquaternion.html) |
 | the idempotents, the minimal left ideals and the projective structure | [The Polarized Module of the Biquaternion Algebra](../articles_maths/the-polarized-module-of-the-biquaternion-algebra.html) |
 | the null quadric, its rulings and its projective geometry | [The Null Quadric and Its Projective Geometry](../articles_maths/the-null-quadric-and-its-projective-geometry.html) |
 | the characteristic polynomial, the two eigenvalues and the discriminant | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |

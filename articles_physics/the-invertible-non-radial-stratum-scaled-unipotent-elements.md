@@ -3,8 +3,6 @@
 ----> <a href="../articles_physics_simplified/the-invertible-non-radial-stratum-scaled-unipotent-elements_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 This entry reads the third of the five parts of the tenth section: the stratum on which the norm survives and the spectral splitting does not.
@@ -42,7 +40,7 @@ Nothing below is a model of a particle. The stratum is cut on the algebra by two
 | the characteristic polynomial, the repeated eigenvalue and the discriminant | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the two predicates, the independence of the cones and the chain of invariants | [Relations between the N Norm and the Invertible and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-invertible-and-radial-strata.html) |
 | the corners, the corner rule and the off-diagonal nilpotents | [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) |
-| the modulus, the unit factor and the polar word on the whole Invertible part | [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html) |
+| the modulus, the unit factor and the polar word on the whole Invertible ($N=\langle\tilde Q\rangle_{\natural}\neq0$) part | [The Complete Polar Decomposition of an Invertible Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-invertible-biquaternion.html) |
 | the multiplicative norm, the group of invertibles and the null cone | [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) |
 | the rank of left and right multiplication, the annihilators and the two-sided operator | [The Relations of the Four Products](../articles_maths/the-plain-bilinear-product.html) |
 | the exponential and the logarithm in the degenerate regimes | [Biquaternion Elementary Functions](../articles_maths/biquaternion-elementary-functions.html) |

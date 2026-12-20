@@ -1,7 +1,5 @@
 # __The Spin-Half Biquaternion Space and the Invertible and Radial Strata in $M_2(\mathbb{C})$__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The question.** The spin-half family has three levels: the plane, the ideal it generates, and the sum of the two ideals. Which of the four strata cut by $\det\neq0$ and $\Delta\neq0$ does each level meet?

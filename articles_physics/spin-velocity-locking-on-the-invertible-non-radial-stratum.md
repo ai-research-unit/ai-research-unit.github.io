@@ -3,8 +3,6 @@
 ----> <a href="../articles_physics_simplified/spin-velocity-locking-on-the-invertible-non-radial-stratum_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 On the Non-Radial stratum the fluid's speed is a function of its spin angle, and the function is fixed by the algebra. That is the article's whole result. The stratum is defined by $B^{2}=0$ with $N\neq0$; on it the two axes of the two frames are orthogonal and the two angles satisfy
@@ -14,7 +12,7 @@ $$
 \qquad \varepsilon=\pm1,
 $$
 
-so a field that fixes its spin angle has no freedom left in its rapidity. The velocity is locked to the spin and the lock is not a choice: it is the condition that the element be Non-Radial.
+so a field that fixes its spin angle has no freedom left in its rapidity. The velocity is locked to the spin and the lock is not a choice: it is the condition that the element be Non-Radial ($B^2=0$).
 
 The consequence for the fluid is a one-parameter family of states. A generic element has eight parameters, four of them angles and axes. On the stratum the two angles collapse to one and the two axes are constrained to be orthogonal, so the fluid has a single angle and a single direction to play with besides its scale and phase. Speed, Lorentz factor and helicity are then all functions of that one angle, and the table below is the whole kinematics.
 

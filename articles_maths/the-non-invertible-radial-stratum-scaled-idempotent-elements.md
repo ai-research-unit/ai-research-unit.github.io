@@ -1,7 +1,5 @@
 # __The Non-Invertible Radial Stratum: Scaled Idempotent Elements__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 This is stratum $01$ of the four-stratum arrangement of the two quadratic conditions
@@ -448,7 +446,7 @@ $$
 \mathcal{N}_{\mathrm{np}}=\Sigma_{01}=\{Q_t\neq0,\ N=0\},
 $$
 
-the **pure stratum** of the nilpotents and the **non-pure stratum** of the scaled idempotents. The word *pure* is the scalar part: the nilpotents are the purely vector elements of the cone, the scaled idempotents the ones with a surviving scalar part. On $\mathcal{N}$ the two predicates $Q_t=0$ and $B^2=0$ coincide, so the two strata are the two answers to one question, and the two answers are opposite in spectral type: the pure stratum is Non-Radial, the non-pure stratum Radial. The membership and status table is *Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra*.
+the **pure stratum** of the nilpotents and the **non-pure stratum** of the scaled idempotents. The word *pure* is the scalar part: the nilpotents are the purely vector elements of the cone, the scaled idempotents the ones with a surviving scalar part. On $\mathcal{N}$ the two predicates $Q_t=0$ and $B^2=0$ coincide, so the two strata are the two answers to one question, and the two answers are opposite in spectral type: the pure stratum is Non-Radial ($B^2=0$), the non-pure stratum Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$). The membership and status table is *Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra*.
 
 **Real slices.** On the real quaternion subspace $\mathbb{B}_{H}=\mathbb{H}$, where all four coefficients are real, $N=Q_t^2+Q_x^2+Q_y^2+Q_z^2\ge0$, so $N=0$ forces $\tilde Q=0$ and the stratum is **empty**. It is non-empty on the two indefinite real forms, where the form is the quaternionic norm $\langle\tilde Q\rangle_{\natural}=N$ read on the slice, of signature $(1,3)$ on $\mathbb{B}_{\Psi}$ and $(3,1)$ on $\mathbb{B}_{\Phi}$:
 
@@ -468,7 +466,7 @@ $$
 
 and they are proportional only if $Q_t=0$ or $\vec Q=0$. On $\Sigma_{01}$ one has $Q_t\neq0$ and $\vec Q\neq0$, so the gradients are independent there; but this is not a transversality of the two cones, whose intersection is only $\Sigma_{00}$. The tangency of the two cones is a phenomenon of that boundary, where both gradients become $2(0,\vec Q)$.
 
-**Independence witness.** Every element of the stratum is **Non-Invertible** and **non-invertible**, with **distinct eigenvalues**: $\langle\tilde Q\rangle_{\natural}=0$, so it is a zero divisor of the plain product, while $B^2=-Q_t^2\neq0$, so its two eigenvalues $0$ and $2Q_t$ are separated. The standard example is
+**Independence witness.** Every element of the stratum is **Non-Invertible ($N=0$)** and **non-invertible**, with **distinct eigenvalues**: $\langle\tilde Q\rangle_{\natural}=0$, so it is a zero divisor of the plain product, while $B^2=-Q_t^2\neq0$, so its two eigenvalues $0$ and $2Q_t$ are separated. The standard example is
 
 $$
 \tilde Q=e_t+i\vec e_x,\qquad N=0,\qquad B^2=-1,\qquad \tilde Q^2=2\tilde Q,

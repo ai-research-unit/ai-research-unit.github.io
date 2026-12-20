@@ -1,14 +1,12 @@
 # __The Spin-One Anti-Hermitian Subspace and the Radial Split__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
 
 The spin-one carrier is the vector part $\mathfrak{k}$ and its closure is the anti-Hermitian subspace $\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{k}$. This article computes the second predicate on the closure and on the carrier.
 
-The answer is the mild one, and it is worth stating plainly because the two other carriers are extreme. On the carrier the two eigenvalues are $\pm i\lvert\vec v\rvert$, distinct for every nonzero $\vec v$, so the carrier is Radial at every point except the origin. On the closure the degenerate locus is exactly the extra line $\mathbb{R}(ie_t)$, of real dimension one: an element is degenerate when its vector part vanishes and at no other time. So the closure is degenerate on a line and regular on the complement of it, and the carrier avoids the line altogether.
+The answer is the mild one, and it is worth stating plainly because the two other carriers are extreme. On the carrier the two eigenvalues are $\pm i\lvert\vec v\rvert$, distinct for every nonzero $\vec v$, so the carrier is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) at every point except the origin. On the closure the degenerate locus is exactly the extra line $\mathbb{R}(ie_t)$, of real dimension one: an element is degenerate when its vector part vanishes and at no other time. So the closure is degenerate on a line and regular on the complement of it, and the carrier avoids the line altogether.
 
 The spectrum has a shape of its own here. Both eigenvalues are purely imaginary, and they are symmetric about the point $i\lambda$ on the imaginary axis. That is not a coincidence of the coordinates: the anti-Hermitian condition forces it, and the reason is given below. The carrier, which is anti-Hermitian with a vanishing central part, has the symmetric pair $\pm i\lvert\vec v\rvert$ about the origin.
 
@@ -60,7 +58,7 @@ $$
 
 **Corollary (the spectrum is purely imaginary).** Both eigenvalues lie on the imaginary axis and are symmetric about $i\lambda$.
 
-**Corollary (the closure is Radial off the line).** Every element of the closure with a nonzero vector part is Radial, and every element of the line is Non-Radial.
+**Corollary (the closure is Radial off the line).** Every element of the closure with a nonzero vector part is Radial, and every element of the line is Non-Radial ($B^2=0$).
 
 **Remark (why the spectrum is imaginary).** The condition defining the closure is $X^{*}=-X$, and the star reverses the real part of the scalar coordinate while preserving the reality of the vector part. The two eigenvalues of $X=i\lambda+\vec v$ are then $i\lambda$ plus a correction $iB$ which is also purely imaginary, because $B^{2}=\lvert\vec v\rvert^{2}$ is a non-negative real number and its square root is real. The reality of $\vec v$ is what makes $B$ real; on the complex elements of the algebra $B$ need not be real and the spectrum need not be imaginary.
 
@@ -125,7 +123,7 @@ $$
 
 *Proof.* An element of the closure is Non-Invertible when $\lvert\vec v\rvert^{2}=\lambda^{2}$ and Non-Radial when $\lvert\vec v\rvert^{2}=0$. Both hold only when $\lambda=0$ and $\vec v=0$.
 
-**Remark (the contrast with the plane).** On the spinor plane the opposite happens: every element is Non-Invertible and the non-radial locus is the origin alone, so the two loci coincide in one point of a plane that is entirely in the first of them. On the closure of the vector part the two loci are a cone and a line, and they meet in one point without one containing the other. On the centre they are the whole centre and the origin, and the second is contained in the first.
+**Remark (the contrast with the plane).** On the spinor plane the opposite happens: every element is Non-Invertible ($N=0$) and the non-radial locus is the origin alone, so the two loci coincide in one point of a plane that is entirely in the first of them. On the closure of the vector part the two loci are a cone and a line, and they meet in one point without one containing the other. On the centre they are the whole centre and the origin, and the second is contained in the first.
 
 **Remark (the four combinations inside the closure).** The closure contains elements of three of the four strata. The elements with a nonzero vector part off the null cone are in $\Sigma_{11}$; the elements of the line away from the origin are in $\Sigma_{10}$; the elements of the null cone with a nonzero vector part are in $\Sigma_{01}$; and the origin is the only element of $\Sigma_{00}$. So the closure is a space in which all four strata are represented, which is not true of any of the three carriers.
 

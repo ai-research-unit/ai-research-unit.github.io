@@ -1,14 +1,12 @@
 # __The Spin-One Anti-Hermitian Subspace and Invertibility__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
 
 The spin-one carrier is the vector part $\mathfrak{k}=\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$, and its closure is the anti-Hermitian subspace $\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{k}$. This article computes the $N$ norm on the closure and on the carrier.
 
-The answer is the third of the three possible answers, and it is the one in the middle. On the closure the norm is real and indefinite, of inertia $(3,1)$, and its null locus is a genuine cone of real dimension $3$ with two nappes. On the carrier the same formula restricts to a positive definite form, so the carrier is Invertible away from the origin and the cone touches it only at that point. The extra line $\mathbb{R}(ie_t)$ is negative definite, and the indefiniteness of the closure comes entirely from adding the two pieces together.
+The answer is the third of the three possible answers, and it is the one in the middle. On the closure the norm is real and indefinite, of inertia $(3,1)$, and its null locus is a genuine cone of real dimension $3$ with two nappes. On the carrier the same formula restricts to a positive definite form, so the carrier is Invertible ($N=\langle\tilde Q\rangle_{\natural}\neq0$) away from the origin and the cone touches it only at that point. The extra line $\mathbb{R}(ie_t)$ is negative definite, and the indefiniteness of the closure comes entirely from adding the two pieces together.
 
 Two further results are worth stating at the outset. The splitting of the closure into the negative line and the positive triple is orthogonal for the polar form, so the norm of a sum is the sum of the norms of the parts. And the norm is invariant under the conjugation action of the group, so it is constant on the orbits; it is one of the two numbers that label an orbit, and it does not separate the orbits from one another.
 
@@ -128,7 +126,7 @@ which is the negative of the norm on the closure at the corresponding coordinate
 | spinor plane $\Sigma$ | $0$ | the whole plane |
 | vector part $\mathfrak{k}$ | $\lvert\vec v\rvert^{2}$ | $\{0\}$ |
 
-**Where the carrier sits.** The carrier is Invertible away from the origin and, as the companion article shows, Radial there too, so $\mathfrak{k}$ away from the origin lies in the stratum $\Sigma_{11}$, the sector of the fully regular elements. The centre lies in $\Sigma_{10}$ and the plane in $\Sigma_{01}$.
+**Where the carrier sits.** The carrier is Invertible away from the origin and, as the companion article shows, Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) there too, so $\mathfrak{k}$ away from the origin lies in the stratum $\Sigma_{11}$, the sector of the fully regular elements. The centre lies in $\Sigma_{10}$ and the plane in $\Sigma_{01}$.
 
 **The positive carrier.** Among the three carriers the vector part is the only one on which the norm is positive definite. The centre carries a complex square, whose real part is indefinite; the plane carries zero. The positivity of the vector part is what makes it the natural home of a length, and it is the reason the cone of the closure is a cone over a sphere rather than a pair of lines.
 

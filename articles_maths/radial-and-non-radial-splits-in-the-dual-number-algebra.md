@@ -1,7 +1,5 @@
 # __Radial and Non-Radial Splits in the Dual-Number Algebra__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{10}$ scaled unipotent and $\Sigma_{00}$ nilpotent. The nilpotent name is the literal one and not the trivial one, since $\Sigma_{00}=\mathrm{M}$ is the whole square-zero line; the other two names are not asserted, $\Sigma_{11}$ and $\Sigma_{01}$ being empty.
@@ -112,7 +110,7 @@ $$
 
 **Definition (Radial, Non-Radial).** An element $Q$ is **Radial** if its characteristic polynomial is squarefree, equivalently if it has two distinct eigenvalues in $R$. It is **Non-Radial** if its characteristic polynomial has a repeated root, equivalently if its discriminant vanishes.
 
-**Theorem (every element is Non-Radial).** For every $Q\in\mathbb{C}_{\mathrm{dln},R}$, the characteristic polynomial is $(X-a)^2$, of discriminant zero. Hence every element is Non-Radial, and there is no Radial element.
+**Theorem (every element is Non-Radial).** For every $Q\in\mathbb{C}_{\mathrm{dln},R}$, the characteristic polynomial is $(X-a)^2$, of discriminant zero. Hence every element is Non-Radial ($B^2=0$), and there is no Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) element.
 
 *Proof.* The characteristic polynomial was computed in the preceding section; a square has a repeated root and discriminant zero.
 

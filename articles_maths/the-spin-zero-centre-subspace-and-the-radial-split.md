@@ -1,14 +1,12 @@
 # __The Spin-Zero Centre Subspace and the Radial Split__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
 
 The spin-zero carrier is the real line $\mathbb{R}e_t$ and its closure is the centre $\mathbb{C}e_t$. This article computes the second predicate on the closure: whether the two eigenvalues of an element are separated.
 
-The answer is the extreme one, and it is the opposite of the answer for the spin-half carrier. Every element of the centre has a single eigenvalue of multiplicity two, so the whole centre lies in the non-radial cone and no element of it is Radial. The centre is a copy of the complex field, and a copy of a field is exactly the case in which there is only one eigenvalue to have.
+The answer is the extreme one, and it is the opposite of the answer for the spin-half carrier. Every element of the centre has a single eigenvalue of multiplicity two, so the whole centre lies in the non-radial cone and no element of it is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$). The centre is a copy of the complex field, and a copy of a field is exactly the case in which there is only one eigenvalue to have.
 
 Two qualifications keep the result from being misread, and both are treated below. A double eigenvalue is not a defect of the element: the element satisfies a relation of degree one, so there is nothing to separate, and the multiplicity is the multiplicity of the space and not a failure. And the centre is not the whole of the degenerate cone: the cone contains noncentral elements, and the centre is the part of the cone on which the vector part vanishes.
 
@@ -58,7 +56,7 @@ $$
 
 *Proof.* The vector part of $\lambda e_t$ is zero, so all three of $Q_x,Q_y,Q_z$ vanish and the sum of their squares vanishes.
 
-**Corollary (the centre lies in the degenerate cone).** $\mathbb{C}e_t\subseteq\mathcal S$, and every element of the centre is Non-Radial.
+**Corollary (the centre lies in the degenerate cone).** $\mathbb{C}e_t\subseteq\mathcal S$, and every element of the centre is Non-Radial ($B^2=0$).
 
 **Theorem (the spectrum of an element of the centre).**
 

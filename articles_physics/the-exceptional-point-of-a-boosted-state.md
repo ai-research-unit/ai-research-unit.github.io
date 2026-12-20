@@ -3,8 +3,6 @@
 ----> <a href="../articles_physics_simplified/the-exceptional-point-of-a-boosted-state_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 A state is an element of the informational slice, and a boost acts on it by congruence. The action is not an isometry, and what it does is exact: it rescales the state by a factor that depends on the projection of the Bloch vector on the boost axis, turns the transverse part into a longitudinal one, and drives the state towards the boundary as the rapidity grows.

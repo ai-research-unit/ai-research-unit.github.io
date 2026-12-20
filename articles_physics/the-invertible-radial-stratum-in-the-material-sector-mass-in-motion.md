@@ -3,8 +3,6 @@
 ----> <a href="../articles_physics_simplified/the-invertible-radial-stratum-in-the-material-sector-mass-in-motion_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 The open stratum on the material slice is the cell $\Sigma_{11}$:

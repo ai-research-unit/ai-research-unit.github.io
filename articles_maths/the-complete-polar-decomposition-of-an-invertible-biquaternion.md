@@ -1,7 +1,5 @@
 # __The Complete Polar Decomposition of an Invertible Biquaternion__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** The article works on $\Sigma_{11}\cup\Sigma_{10}$, the apotent and the scaled unipotent stratums, the two on which the element is invertible.

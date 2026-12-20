@@ -4,8 +4,6 @@
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 Two element classes produce the zero divisors of the biquaternion algebra: the non-trivial idempotents and the non-zero nilpotents. They look unrelated, one satisfying $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ and the other $\tilde\Pi_{\mathrm{nil}}^2=0$. This article shows that they are the two strata of one cone and that they are separated by one spectral condition.
@@ -248,7 +246,7 @@ The biquaternion case is the one where the two conditions separate. The comparis
 | $\mathbb{B}$ (over $\mathbb{C}$) | $Q_t^2+B^2$ indefinite | the punctured cone | yes | yes | non-empty |
 | $\mathbb{B}_{\mathrm{spl}}$ | $\lvert Q_+\rvert^2\lvert Q_-\rvert^2$ | a half vanishes | yes | none | empty |
 
-Over $\mathbb{C}$ and $\mathbb{H}$ read over $\mathbb{R}$, the norm is definite, so every non-zero element is a unit. The biquaternion algebra, read over $\mathbb{C}$, has an indefinite complex norm, and both classes appear. The split-biquaternion algebra is $\mathbb{B}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}\cong\mathbb{H}\oplus\mathbb{H}$, the split complex unit $j$ with $j^2=1$, an element $\tilde Q=Q_+\tilde\Pi_{\mathrm{id},1}+Q_-\tilde\Pi_{\mathrm{id},2}$, and the reduced norm $\Delta(\tilde Q)=|Q_+|^2|Q_-|^2$. Its reduced norm is a product, and a vanishing factor forces a whole half to vanish, hence a scalar half and a degenerate spectrum. There the idempotents are Non-Invertible and spectrally *degenerate*, so the stratum $\Sigma_{01}$ is empty. The statement is made with the *reduced* norm $\Delta$ and the *reduced* characteristic polynomial, the two invariants of $\mathbb{H}\oplus\mathbb{H}$ used in *The Reduced Norm and Non-Radiality in the Split-Biquaternion Algebra*, which also proves the emptiness; it is not a statement about the form $Q_t^2+B^2$ on the eight real coordinates, under which a half-vanishing element need not be Non-Invertible. The biquaternion algebra is the case where the norm is a sum, and that is exactly what allows a Non-Invertible Radial idempotent.
+Over $\mathbb{C}$ and $\mathbb{H}$ read over $\mathbb{R}$, the norm is definite, so every non-zero element is a unit. The biquaternion algebra, read over $\mathbb{C}$, has an indefinite complex norm, and both classes appear. The split-biquaternion algebra is $\mathbb{B}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}\cong\mathbb{H}\oplus\mathbb{H}$, the split complex unit $j$ with $j^2=1$, an element $\tilde Q=Q_+\tilde\Pi_{\mathrm{id},1}+Q_-\tilde\Pi_{\mathrm{id},2}$, and the reduced norm $\Delta(\tilde Q)=|Q_+|^2|Q_-|^2$. Its reduced norm is a product, and a vanishing factor forces a whole half to vanish, hence a scalar half and a degenerate spectrum. There the idempotents are Non-Invertible ($N=0$) and spectrally *degenerate*, so the stratum $\Sigma_{01}$ is empty. The statement is made with the *reduced* norm $\Delta$ and the *reduced* characteristic polynomial, the two invariants of $\mathbb{H}\oplus\mathbb{H}$ used in *The Reduced Norm and Non-Radiality in the Split-Biquaternion Algebra*, which also proves the emptiness; it is not a statement about the form $Q_t^2+B^2$ on the eight real coordinates, under which a half-vanishing element need not be Non-Invertible. The biquaternion algebra is the case where the norm is a sum, and that is exactly what allows a Non-Invertible Radial idempotent.
 
 ## The Null Field
 
@@ -332,7 +330,7 @@ The non-trivial idempotent is a rank-one projector, a pure state and a vacuum at
 
 Every non-trivial idempotent and every non-zero nilpotent has $N=Q_t^2+B^2=0$. Each is therefore Non-Invertible, non-invertible, a two-sided zero divisor, and a point of the null cone $\mathcal{N}$.
 
-The two classes are the two strata of the punctured cone. A non-trivial idempotent has $Q_t=\tfrac12$ and $B^2=-\tfrac14$; its spectrum is $\{1,0\}$ and its minimal polynomial is $X(X-1)$; it is Radial and lies in $\Sigma_{01}$. A non-zero nilpotent has $Q_t=0$ and $B^2=0$; its spectrum is $\{0\}$ and its minimal polynomial is $X^2$; it is Non-Radial and lies in $\Sigma_{00}$.
+The two classes are the two strata of the punctured cone. A non-trivial idempotent has $Q_t=\tfrac12$ and $B^2=-\tfrac14$; its spectrum is $\{1,0\}$ and its minimal polynomial is $X(X-1)$; it is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) and lies in $\Sigma_{01}$. A non-zero nilpotent has $Q_t=0$ and $B^2=0$; its spectrum is $\{0\}$ and its minimal polynomial is $X^2$; it is Non-Radial ($B^2=0$) and lies in $\Sigma_{00}$.
 
 The stratum split of the cone is the spectral split: the pure stratum is $\Sigma_{00}$ minus the origin, the non-pure stratum is $\Sigma_{01}$. The two cones $\mathcal{N}$ and $\mathcal{S}$ meet exactly on the square-zero elements, so the nilpotents are the doubly degenerate part and the idempotents the Non-Invertible Radial part.
 

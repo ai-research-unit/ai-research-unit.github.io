@@ -1,7 +1,5 @@
 # __Radial and Non-Radial Splits in the Complex Algebra__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{11}$ apotent and $\Sigma_{10}$ scaled unipotent. The idempotent name is not asserted, $\Sigma_{01}$ being empty, and the nilpotent name is the trivial one, $\Sigma_{00}=\{0\}$.
@@ -153,7 +151,7 @@ but the two coefficients are equal: the terms are not separated by the spectrum 
 
 *Proof.* The discriminant is $-4b^2$ and the eigenvalues are $t\pm ib$; the spectral type is fixed by the vanishing of $b$. The modulus squared is $t^2+b^2$, which changes with $t$ at fixed $b$.
 
-**Example.** The elements $1+i$ and $7+i$ are both Radial, with moduli squared $2$ and $50$; the elements $3$ and $-3$ are both Non-Radial, with moduli squared $9$.
+**Example.** The elements $1+i$ and $7+i$ are both Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$), with moduli squared $2$ and $50$; the elements $3$ and $-3$ are both Non-Radial ($B^2=0$), with moduli squared $9$.
 
 **Corollary (the one-way implication).** If $z$ is Radial then $z$ is modulus-regular. The converse fails: the non-zero real numbers are modulus-regular and Non-Radial.
 

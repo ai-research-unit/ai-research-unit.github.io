@@ -1,12 +1,10 @@
 # __The Spin-Zero Centre Subspace and Invertibility in $M_2(\mathbb{C})$__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
 
-**The question.** On the centre of $M_2(\mathbb{C})$, what is the determinant, where does it vanish, and is the whole centre Invertible?
+**The question.** On the centre of $M_2(\mathbb{C})$, what is the determinant, where does it vanish, and is the whole centre Invertible ($N=\langle\tilde Q\rangle_{\natural}\neq0$)?
 
 **Why it is the same statement.** This is the in-depth matrix reading of [The Spin-Zero Centre Subspace and Invertibility](the-spin-zero-centre-subspace-and-invertibility.html). The source's $N$ norm $Q_t^2+Q_x^2+Q_y^2+Q_z^2$ is $\det A$ under the display, and on a central element $A=\lambda\mathrm I_2$ it is $\lambda^2$. The statements are the same statements, and only the writing is new.
 
@@ -14,7 +12,7 @@
 
 **What the article does not do.** It does not treat Radiality on the centre, which is [The Spin-Zero Centre Subspace and the Radial Split in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-radial-split-in-m2c.html); it does not treat the sectors, which is [The Spin-Zero Centre Subspace and the Invertible and Radial Strata in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-invertible-and-radial-strata-in-m2c.html).
 
-**Conventions.** $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$, so $Q_t=\tfrac12\operatorname{tr}A$ and $N(\tilde Q)=\det A$. The centre is $\mathbb{C}\mathrm I_2$; a central element is written $\lambda\mathrm I_2$ with $\lambda=a+ib$ real $a,b$. The predicate is $\det A\neq0$ for Invertible and $\det A=0$ for Non-Invertible.
+**Conventions.** $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$, so $Q_t=\tfrac12\operatorname{tr}A$ and $N(\tilde Q)=\det A$. The centre is $\mathbb{C}\mathrm I_2$; a central element is written $\lambda\mathrm I_2$ with $\lambda=a+ib$ real $a,b$. The predicate is $\det A\neq0$ for Invertible and $\det A=0$ for Non-Invertible ($N=0$).
 
 **Boundaries.** The subspace and its action are [Introduction to the Spin-Zero Centre Subspace in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-in-m2c.html). The dictionary is [The Pauli Representation : Operators](m2c-pauli-representation-operators.html). The zero theory is [Invertibility and Non-Invertibility in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html).
 

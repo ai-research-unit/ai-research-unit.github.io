@@ -7,8 +7,6 @@
 
 **Symbols:** $N=h_t^{2}-\lvert\vec h\rvert^{2}$, $B^{2}=-\lvert\vec h\rvert^{2}$, $\mathbb{B}_\Psi$ the Hermitian slice, $S_\pm$ the minimal left ideals.
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## The Load-Bearing Ideas
 
 ### 1. Why only the origin

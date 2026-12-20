@@ -3,11 +3,9 @@
 ----> <a href="../articles_physics/spin-velocity-locking-on-the-invertible-non-radial-stratum.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** On the Non-Radial stratum ($B^{2}=0$ with $N\neq0$) the fluid's speed is a function of its spin angle and nothing else — $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon=\pm1$, so a field that fixes its spin angle has no freedom left in its rapidity — and the lock is not a choice but the condition that the element be Non-Radial, its sharpest consequence being that the fully helical state sits at a Lorentz factor of exactly three.
+**Claim.** On the Non-Radial stratum ($B^{2}=0$ with $N\neq0$) the fluid's speed is a function of its spin angle and nothing else — $\cosh(\theta_{\mathrm{rap}}/2)\cos(\theta_{\mathrm{rot}}/2)=\varepsilon=\pm1$, so a field that fixes its spin angle has no freedom left in its rapidity — and the lock is not a choice but the condition that the element be Non-Radial ($B^2=0$), its sharpest consequence being that the fully helical state sits at a Lorentz factor of exactly three.
 
 **The potency name.** The stratum is the **scaled unipotent** class, on its scalar face and on its Jordan face alike.
-
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
 
 ## The Load-Bearing Ideas
 

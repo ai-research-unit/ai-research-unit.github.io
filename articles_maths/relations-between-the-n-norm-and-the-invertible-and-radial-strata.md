@@ -1,7 +1,5 @@
 # __Relations between the N Norm and the Invertible and Radial Strata__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 The biquaternion algebra carries many quadratic conditions on one element; this article compares two of them. The **quaternionic norm** $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, is multiplicative; it vanishes exactly on the non-invertibles, and its zero locus is the **null cone** $\mathcal{N}$. The **square of the vector part** $B^2$ carries no scalar term and is not multiplicative; it vanishes exactly when the two eigenvalues of $\tilde Q$ coincide, and its zero locus is the **non-radial cone** $\mathcal S$. The first condition decides invertibility, the second decides whether the spectrum is separated. The two are studied one at a time in *Invertibility and Non-Invertibility in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*; this article compares them.
@@ -171,7 +169,7 @@ has $B^2=4\neq0$. The cone $\mathcal S$ is a discriminant locus attached to the 
 
 ## The Four Names
 
-The sectors carry two sets of names: the invariant names, *Invertible* or *Non-Invertible* and *Radial* or *Non-Radial*, and the potency names, **nilpotent**, **idempotent**, **unipotent** and **apotent**. The two sets are the same partition read from two sides.
+The sectors carry two sets of names: the invariant names, *Invertible ($N=\langle\tilde Q\rangle_{\natural}\neq0$)* or *Non-Invertible ($N=0$)* and *Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$)* or *Non-Radial ($B^2=0$)*, and the potency names, **nilpotent**, **idempotent**, **unipotent** and **apotent**. The two sets are the same partition read from two sides.
 
 **Definition (potency).** A non-zero complex scalar $\digamma_{\mathrm{ptc}}$ is a **potency** of $\tilde Q$ when $\digamma_{\mathrm{ptc}}\tilde Q$ is nilpotent, idempotent or unipotent. The element is **potent** when it has a potency and **apotent** when it has none.
 

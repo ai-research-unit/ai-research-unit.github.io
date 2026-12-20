@@ -1,7 +1,5 @@
 # __The Three Strata of the Complex Algebra__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 The complex algebra carries two predicates on an element $z$: the **modulus predicate** $M(z)=|z|^2\neq0$, which decides invertibility, and the **spectral predicate** $B(z)=b^2\neq0$, which decides whether the two eigenvalues are distinct. The pair of truth values cuts the algebra into four parts, the **strata** $\Sigma_{ij}$. In $\mathbb{C}$ three of them are non-empty and the fourth is empty:
@@ -57,7 +55,7 @@ $$
 
 *Proof.* $M(i)=1$ and $B(i)=1$; $M(1)=1$ and $B(1)=0$; $M(0)=B(0)=0$. The emptiness of $\Sigma_{01}$ is the theorem.
 
-**Remark (the names).** $\Sigma_{11}$ is the **doubly regular** stratum, $\Sigma_{10}$ is the **modulus-regular, Non-Radial** stratum, and $\Sigma_{00}$ is the **doubly degenerate** stratum. The empty stratum would be the modulus-degenerate, Radial stratum, the combination forbidden by definiteness.
+**Remark (the names).** $\Sigma_{11}$ is the **doubly regular** stratum, $\Sigma_{10}$ is the **modulus-regular, Non-Radial ($B^2=0$)** stratum, and $\Sigma_{00}$ is the **doubly degenerate** stratum. The empty stratum would be the modulus-degenerate, Radial stratum, the combination forbidden by definiteness.
 
 ## The Doubly Regular Stratum
 
@@ -170,7 +168,7 @@ The closures are $\overline{\Sigma_{11}}=\mathbb{C}$, $\overline{\Sigma_{10}}=\m
 | $\Sigma_{ij}$ | the stratum with $M\neq0$ iff $i=1$ and $B\neq0$ iff $j=1$ |
 | $\Sigma_{11}$ | doubly regular: $\mathbb{C}\setminus\mathbb{R}$ |
 | $\Sigma_{10}$ | modulus-regular, Non-Radial: $\mathbb{R}^\times$ |
-| $\Sigma_{01}$ | modulus-degenerate, Radial: empty |
+| $\Sigma_{01}$ | modulus-degenerate, Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$): empty |
 | $\Sigma_{00}$ | doubly degenerate: $\{0\}$ |
 
 ## Further Reading

@@ -1,7 +1,5 @@
 # __The Three Strata of the Split-Biquaternion Algebra__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 Two predicates cut the split-biquaternion algebra $\mathbb{B}_{\mathrm{spl}}\cong\mathbb{H}\oplus\mathbb{H}$ into four strata: the reduced norm $\Delta=|Q_+|^2|Q_-|^2$ is zero or non-zero, and the reduced characteristic polynomial $p_{\tilde Q}=p_+p_-$ has a repeated root or not. The four strata are the **strata** $\Sigma_{ij}$, with $i=1$ for $\Delta\neq0$ and $j=1$ for Radiality. Three of them are non-empty; the fourth, $\Sigma_{01}$, is empty. This article defines the strata, proves that three are non-empty and one is empty, and describes each one with its dimension and closure. The spectral criterion is *[Radial and Non-Radial Splits in the Split-Biquaternion Algebra](radial-and-non-radial-splits-in-the-split-biquaternion-algebra.html)*; the comparison is *[The Reduced Norm and Non-Radiality in the Split-Biquaternion Algebra](the-reduced-norm-and-non-radiality-in-the-split-biquaternion-algebra.html)*.
@@ -55,8 +53,8 @@ $$
 
 *Proof.* Three witnesses and one theorem.
 
-- **$\Sigma_{11}$.** Take $Q_+=\vec e_x$ and $Q_-=2\vec e_z$. Then $\Delta=1\cdot4=4$. The plus spectrum is $\{i,-i\}$ and the minus spectrum is $\{2i,-2i\}$; they are disjoint, so the element is Radial.
-- **$\Sigma_{10}$.** Take $Q_+=1$ and $Q_-=\vec e_z$. Then $\Delta=1$. The plus half is scalar, so $p_+=(\lambda-1)^2$ has the repeated root $1$; the element is Non-Radial.
+- **$\Sigma_{11}$.** Take $Q_+=\vec e_x$ and $Q_-=2\vec e_z$. Then $\Delta=1\cdot4=4$. The plus spectrum is $\{i,-i\}$ and the minus spectrum is $\{2i,-2i\}$; they are disjoint, so the element is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$).
+- **$\Sigma_{10}$.** Take $Q_+=1$ and $Q_-=\vec e_z$. Then $\Delta=1$. The plus half is scalar, so $p_+=(\lambda-1)^2$ has the repeated root $1$; the element is Non-Radial ($B^2=0$).
 - **$\Sigma_{00}$.** Take $Q_+=0$ and $Q_-=1$. Then $\Delta=0$; the element is a zero divisor, hence Non-Radial.
 
 For $\Sigma_{01}$, suppose $\Delta=0$. By the zero criterion, $Q_+=0$ or $Q_-=0$. A zero half is the zero scalar, so $\vec q_+=0$ or $\vec q_-=0$; by the repeated-root criterion, $p_{\tilde Q}$ has a repeated root. Hence no element of $\{\Delta=0\}$ is Radial, and $\Sigma_{01}=\varnothing$.

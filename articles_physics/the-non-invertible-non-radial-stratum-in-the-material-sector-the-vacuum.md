@@ -3,8 +3,6 @@
 ----> <a href="../articles_physics_simplified/the-non-invertible-non-radial-stratum-in-the-material-sector-the-vacuum_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 The cell $\Sigma_{00}$ on the material slice is defined by $N=0$ and $B^{2}=0$. With $\tilde P_{\Phi}=i p_0e_t+\vec p$ and real $p_0,\vec p$,

@@ -1,7 +1,5 @@
 # __Relations between the Modulus and the Invertible and Radial Strata__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{11}$ apotent and $\Sigma_{10}$ scaled unipotent. The idempotent name is not asserted, $\Sigma_{01}$ being empty, and the nilpotent name is the trivial one, $\Sigma_{00}=\{0\}$.
@@ -79,7 +77,7 @@ $$
 
 **Remark (the arcs).** The two open arcs are the connected components of the doubly regular part of the circle, and the spectral condition is constant on each. Degeneration is concentrated at the two real points.
 
-The phrase *the unit circle meets the real axis at $\pm1$* might suggest that the intersection points are doubly regular. They are the opposite: they are the Non-Radial points of the circle.
+The phrase *the unit circle meets the real axis at $\pm1$* might suggest that the intersection points are doubly regular. They are the opposite: they are the Non-Radial ($B^2=0$) points of the circle.
 
 ## The Origin and the Empty Sector
 

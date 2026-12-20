@@ -1,7 +1,5 @@
 # __The Spin-One Anti-Hermitian Subspace and the Radial Split in $M_2(\mathbb{C})$__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
@@ -10,7 +8,7 @@
 
 **Why it is the same statement.** This is the in-depth matrix reading of [The Spin-One Anti-Hermitian Subspace and the Radial Split](the-spin-one-anti-hermitian-subspace-and-the-radial-split.html). The source's predicate is $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$; in the display it is $\Delta=\tau^2-4\det\neq0$, and on the skew space $\Delta=-4|v|^2$. The statements are the same statements, and only the writing is new.
 
-**What the article proves.** In this order. That $B^2(i\lambda\mathrm I_2+v\cdot E)=|v|^2$, so the degenerate locus of the space is the trace line. That the spectrum is the purely imaginary pair $i(\lambda\pm|v|)$. That the carrier is Radial away from the origin. That the degenerate and the singular loci of the space meet only at the origin. That the space meets all four strata while no carrier meets more than one. The comparison with the Hermitian half.
+**What the article proves.** In this order. That $B^2(i\lambda\mathrm I_2+v\cdot E)=|v|^2$, so the degenerate locus of the space is the trace line. That the spectrum is the purely imaginary pair $i(\lambda\pm|v|)$. That the carrier is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) away from the origin. That the degenerate and the singular loci of the space meet only at the origin. That the space meets all four strata while no carrier meets more than one. The comparison with the Hermitian half.
 
 **What the article does not do.** It does not treat the determinant on the same space, which is [The Spin-One Anti-Hermitian Subspace and Invertibility in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-invertibility-in-m2c.html); it does not treat the sectors in full, which is [The Spin-One Anti-Hermitian Subspace and the Invertible and Radial Strata in $M_2(\mathbb{C})$](the-spin-one-anti-hermitian-subspace-and-the-invertible-and-radial-strata-in-m2c.html).
 
@@ -66,7 +64,7 @@ $$
 \{|v|=|\lambda|\}\cap\{v=0\}=\{0\}.
 $$
 
-**The reading.** The singular elements of the skew space are the rank-one skew matrices with a non-zero trace $2i\lambda$; the Non-Radial ones are the multiples of $i\mathrm I_2$. The two families meet only at the origin.
+**The reading.** The singular elements of the skew space are the rank-one skew matrices with a non-zero trace $2i\lambda$; the Non-Radial ($B^2=0$) ones are the multiples of $i\mathrm I_2$. The two families meet only at the origin.
 
 **The contrast with the plane.** On the plane the two loci are the whole plane and the origin, so one contains the other. On the skew space they are a cone and a line, and neither contains the other.
 

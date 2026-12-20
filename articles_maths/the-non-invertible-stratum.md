@@ -1,7 +1,5 @@
 # __The Non-Invertible Stratum__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** The stratum is the union of the scaled idempotent stratum $\Sigma_{01}$ and the nilpotent stratum $\Sigma_{00}$: the two strata are $\tilde Q=2Q_t\tilde\Pi$ and $\tilde Q^{2}=0$.

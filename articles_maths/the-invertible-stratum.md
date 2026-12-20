@@ -1,7 +1,5 @@
 # __The Invertible Stratum__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ is the one multiplicative norm of the biquaternion algebra. Its non-zero set is the **invertible stratum**,
@@ -12,7 +10,7 @@ $$
 
 and it is exactly the group of invertibles of the plain product. This article studies that stratum as a set: its characterisation, its matrix model, its multiplicative and topological structure, and the place of the spectral condition inside it. Its partner is *The Non-Invertible stratum*, the null cone, on which the norm vanishes.
 
-The stratum is defined by one condition, and the spectrum does not split it into two open halves. It is connected. The spectral condition cuts inside it a closed stratum of real codimension two, the Non-Radial units, and leaves its complement, the Radial units, open and dense. The two pieces are the strata $\Sigma_{11}$ and $\Sigma_{10}$ of *The Invertible Radial Stratum: Apotent Elements* and *The Invertible Non-Radial Stratum: Scaled Unipotent Elements*; this article records their place in the stratum and cites their internal study.
+The stratum is defined by one condition, and the spectrum does not split it into two open halves. It is connected. The spectral condition cuts inside it a closed stratum of real codimension two, the Non-Radial ($B^2=0$) units, and leaves its complement, the Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) units, open and dense. The two pieces are the strata $\Sigma_{11}$ and $\Sigma_{10}$ of *The Invertible Radial Stratum: Apotent Elements* and *The Invertible Non-Radial Stratum: Scaled Unipotent Elements*; this article records their place in the stratum and cites their internal study.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, of complex dimension four and real dimension eight, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$ and the Hermitian conjugation is $\tilde Q^{*}=\overline{Q_t}-\overline{\vec Q}$. The **quaternionic norm** is
 

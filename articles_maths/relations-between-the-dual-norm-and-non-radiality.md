@@ -1,7 +1,5 @@
 # __Relations between the Dual Norm and Non-Radiality__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the tetrad collapses here to two members: $\Sigma_{10}$ scaled unipotent and $\Sigma_{00}$ nilpotent. The nilpotent name is the literal one and not the trivial one, since $\Sigma_{00}=\mathrm{M}$ is the whole square-zero line; the other two names are not asserted, $\Sigma_{11}$ and $\Sigma_{01}$ being empty.
@@ -128,7 +126,7 @@ The four elements have the data
 
 *Proof.* The norms are $1,1,0,0$; the minimal polynomials are those of the table; the unit criterion is $a\neq0$; the defect criterion is $b\neq0$.
 
-**Theorem (the only direction of independence).** On the non-zero elements, the norm and the defect are independent only on the Invertible side. Precisely: the combination "Non-Invertible and semisimple" is empty away from the origin, while the combination "Invertible and defective" is the open dense set
+**Theorem (the only direction of independence).** On the non-zero elements, the norm and the defect are independent only on the Invertible ($N=\langle\tilde Q\rangle_{\natural}\neq0$) side. Precisely: the combination "Non-Invertible ($N=0$) and semisimple" is empty away from the origin, while the combination "Invertible and defective" is the open dense set
 
 $$
 D_1=\{a+b\varepsilon : a\neq0,\ b\neq0\}.
@@ -163,7 +161,7 @@ $$
 
 *Proof.* Radiality is impossible by *Radial and Non-Radial Splits in the Dual-Number Algebra*, §*The Theorem: Universal Non-Radiality*; the remaining two sectors are the unit criterion and its complement.
 
-| norm/spectrum | Radial | Non-Radial |
+| norm/spectrum | Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) | Non-Radial ($B^2=0$) |
 |---|---|---|
 | **Invertible** | $\Sigma_{11}=\varnothing$ | $\Sigma_{10}=\{a\neq0\}$ |
 | **Non-Invertible** | $\Sigma_{01}=\varnothing$ | $\Sigma_{00}=\mathrm{M}$ |

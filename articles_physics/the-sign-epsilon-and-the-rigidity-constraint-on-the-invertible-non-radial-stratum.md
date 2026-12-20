@@ -3,8 +3,6 @@
 ----> <a href="../articles_physics_simplified/the-sign-epsilon-and-the-rigidity-constraint-on-the-invertible-non-radial-stratum_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 The sign $\varepsilon$ is a derived number and not a label, and the stratum $\Sigma_{10}$ is exactly the locus where it is $\pm1$. The number is the scalar part of the element of [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html) divided by the modulus of its norm. It is complex in general, it vanishes on a set of its own, and it takes the values $\pm1$ precisely on the Non-Radial stratum. The second statement is a theorem and this article proves it.

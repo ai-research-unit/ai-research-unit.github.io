@@ -3,8 +3,6 @@
 ----> <a href="../articles_physics_simplified/the-non-uniqueness-of-the-spin-half-fluid_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 The word is a section of a map and not the map, and "the spin-half fluid" is three choices made on top of it. The map takes eight parameters to one element. The word chooses the ranges that make the map injective, and it chooses nothing else: every fluid variable is a function of the element and none of the element. That is what makes the reading a re-coordinatisation. What it does not do is fix the fluid, because a fluid also needs a density normalisation, a split of the current into a transport and a bound part, and a transport equation for the spin. The algebra supplies the first two up to a choice and does not supply the third at all.
@@ -129,7 +127,7 @@ so it is complex off the orthogonal locus, it vanishes at a rotor angle of a hal
 
 A reader who expects a branch label is not wrong, and the label has moved. In the standard spinor treatment the sign of the energy is a label of the solution, carried outside the spinor and chosen by the representation. Here the amplitude is positive and the phase's range is a half turn, so the sign has no separate slot: it appears as the sign of the scalar part relative to the modulus, which is $\varepsilon$. The word's ranges are what put it there.
 
-The consequence is that the word cannot be "continued" through $\varepsilon=0$ by a relabelling. A formulation with a signed amplitude would pass through zero and change sign; this one has $\varrho>0$ and the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}$ never vanishes on the Invertible set, so $\varepsilon$ has no zero to cross. The sign changes only on the locus where $\varepsilon$ is complex, and there it is not a sign.
+The consequence is that the word cannot be "continued" through $\varepsilon=0$ by a relabelling. A formulation with a signed amplitude would pass through zero and change sign; this one has $\varrho>0$ and the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}$ never vanishes on the Invertible ($N=\langle\tilde Q\rangle_{\natural}\neq0$) set, so $\varepsilon$ has no zero to cross. The sign changes only on the locus where $\varepsilon$ is complex, and there it is not a sign.
 
 **The article therefore counts three choices and not four.** The density, the split and the subsidiary condition are choices; the sign is derived. That is the whole of the article's answer to the question of how many spin fluids one field admits.
 

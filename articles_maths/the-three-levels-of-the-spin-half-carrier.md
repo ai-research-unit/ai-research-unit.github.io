@@ -1,7 +1,5 @@
 # __The Three Levels of the Spin-Half Carrier__
 
-**Conventions.** *Invertible* means $N=\langle\tilde Q\rangle_{\natural}\neq0$ and *non-invertible* means $N=0$; *radial* means $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and *non-radial* means $B^2=0$.
-
 ## Introduction
 
 **The names.** The plane of this article lies in the scaled idempotent stratum $\Sigma_{01}$: $B^{2}=-\digamma_{\mathrm{scl}}^{2}/4$ on it, and every element of it is a non-zero multiple of a projector.
@@ -170,7 +168,7 @@ With $Q_t=\lambda/2$ the scalar coordinate of the plane element, the second disp
 sum to $2Q_t=\lambda$ and their product is $N=0$, so they are $0$ and $\lambda$; the discriminant identity then reads $\lambda^{2}=-4B^{2}$, whence
 $B^{2}=-\lambda^{2}/4$.
 
-**Theorem (the plane is neither invertible nor of norm one).** Every nonzero element of the plane is a zero divisor, so none is Invertible and none lies in
+**Theorem (the plane is neither invertible nor of norm one).** Every nonzero element of the plane is a zero divisor, so none is Invertible ($N=\langle\tilde Q\rangle_{\natural}\neq0$) and none lies in
 $\Sigma_{11}$ or in $\Sigma_{10}$.
 
 *Proof.* An invertible element has $N\neq0$, and a unit element has $N=1$; the norm of every element of the plane vanishes.
