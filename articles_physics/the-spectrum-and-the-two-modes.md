@@ -23,7 +23,7 @@ The single idea is that the spectrum is two numbers and the element is eight par
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
-| the spectral criterion, eigenvalues and eigenvectors, the characteristic and minimal polynomials, the two cases, the spectral-degenerate cone, the isotropic flag, the similarity classification, the restrictions to the six subspaces | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
+| the spectral criterion, eigenvalues and eigenvectors, the characteristic and minimal polynomials, the two cases, the non-radial cone, the isotropic flag, the similarity classification, the restrictions to the six subspaces | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the centraliser, its three cases, the double centraliser, the uniqueness of the semisimple–nilpotent split | [The Centraliser](../articles_maths/the-centraliser-in-the-biquaternion-algebra.html) |
 | the Jordan–Chevalley decomposition, the four types, the diagonal form, the multiplicative form, the two bases, five worked examples | [The Semisimple–Nilpotent Split](../articles_maths/the-semisimple-nilpotent-split-of-a-biquaternion.html) |
 | the root, the spectral idempotents, the corners, the nilpotent pair, the normalisation, the eigenbasis, the Fourier reading, the four labels, the matrix model, the expansion theorem, the dependence on the line, spinors and the value index | [The Eigenbasis of a Radial Biquaternion](../articles_maths/the-eigenbasis-of-a-radial-biquaternion.html) |
@@ -597,7 +597,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 
 - The spectrum is $\eta_{\pm}=Q_t\pm iB$ with $B^2=Q_x^2+Q_y^2+Q_z^2$, and the discriminant of the characteristic polynomial is $-4B^2$.
 - An eigenvalue is a scalar for which $\tilde Q-\eta e_t$ is not invertible; the criterion needs no module and no matrix.
-- $B^2\neq0$ is equivalent to distinct eigenvalues, semisimplicity and diagonalisability; $B^2=0$ is the spectral-degenerate cone.
+- $B^2\neq0$ is equivalent to distinct eigenvalues, semisimplicity and diagonalisability; $B^2=0$ is the non-radial cone.
 - The characteristic polynomial has two coefficients and the minimal polynomial separates the four types; two pairs of types share a characteristic polynomial.
 - Off the cone the root $\vec Z=-i\vec Q/B$ exists, the spectral idempotents are the Lagrange idempotents, and each eigenspace is a right ideal of complex dimension two.
 - The eigenbasis is one vector in each of the four corners, and both the left and the right actions are diagonal in it.
@@ -622,7 +622,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm
 | $\vec\Pi_{\mathrm{nil},\pm}$ | the two nilpotents of the eigenbasis, in the mixed corners |
 | $\mathcal{B}(\tilde Q)$ | the eigenbasis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},+},\vec\Pi_{\mathrm{nil},-},\tilde\Pi_{\mathrm{id},-})$ |
 | $\mathcal{J}(\tilde Q)$ | the Jordan basis $(\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-},\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-})$ |
-| $\mathcal S=\{B^2=0\}$ | the spectral-degenerate cone |
+| $\mathcal S=\{B^2=0\}$ | the non-radial cone |
 | $\mathcal S_{\mathrm{s}},\mathcal S_{\mathrm{n}},\mathcal S_{\mathrm{u}}$ | the scalar, nilpotent and unipotent strata |
 | $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ | the four strata of $(\langle\cdot\rangle_{\natural},B^2)$ |
 | $C(\tilde Q)$ | the centraliser |

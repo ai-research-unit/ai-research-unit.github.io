@@ -6,7 +6,7 @@
 
 **The names.** In the potency vocabulary of *The Invertible Radial Stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
 
-**The question.** On the centre of $M_2(\mathbb{C})$, are the two eigenvalues of an element distinct, and where does the centre sit in the spectral-degenerate locus?
+**The question.** On the centre of $M_2(\mathbb{C})$, are the two eigenvalues of an element distinct, and where does the centre sit in the non-radial locus?
 
 **Why it is the same statement.** This is the in-depth matrix reading of [The Spin-Zero Centre Subspace and the Radial Split](the-spin-zero-centre-subspace-and-the-radial-split.html). The source's predicate is $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$; under the display $B^2=\det A-\tfrac14(\operatorname{tr}A)^2=-\tfrac14\Delta$, so the predicate is $\Delta\neq0$, distinct eigenvalues. The statements are the same statements, and only the writing is new.
 
@@ -14,7 +14,7 @@
 
 **What the article does not do.** It does not treat the determinant on the centre, which is [The Spin-Zero Centre Subspace and Invertibility in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-invertibility-in-m2c.html); it does not treat the four strata in general, which is [The Spin-Zero Centre Subspace and the Invertible and Radial Strata in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-invertible-and-radial-strata-in-m2c.html).
 
-**Conventions.** $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$, so $Q_t=\tfrac12\operatorname{tr}A$ and $B^2=\det A-\tfrac14(\operatorname{tr}A)^2$. The discriminant is $\Delta=(\operatorname{tr}A)^2-4\det A=-4B^2$. Spectral-regular means $\Delta\neq0$; spectral-degenerate means $\Delta=0$.
+**Conventions.** $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$, so $Q_t=\tfrac12\operatorname{tr}A$ and $B^2=\det A-\tfrac14(\operatorname{tr}A)^2$. The discriminant is $\Delta=(\operatorname{tr}A)^2-4\det A=-4B^2$. Radial means $\Delta\neq0$; non-radial means $\Delta=0$.
 
 **Boundaries.** The carrier is [Introduction to the Spin-Zero Centre Subspace in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-in-m2c.html). The dictionary is [The Pauli Representation : Operators](m2c-pauli-representation-operators.html). The element-level spectrum is [The Spectrum](the-spectrum-of-a-biquaternion.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html).
 
@@ -34,7 +34,7 @@ $$
 $$
 with $\lambda_++\lambda_-=\tau$ and $\lambda_+\lambda_-=\delta$. With $Q_t=\tau/2$ this is the source's $Q_t\pm iB$.
 
-**The predicate.** Spectral-regular is $\Delta\neq0$, two distinct eigenvalues; spectral-degenerate is $\Delta=0$, one eigenvalue repeated. The zero locus is the **spectral-degenerate cone** $\mathcal S=\{\Delta=0\}$.
+**The predicate.** Radial is $\Delta\neq0$, two distinct eigenvalues; non-radial is $\Delta=0$, one eigenvalue repeated. The zero locus is the **non-radial cone** $\mathcal S=\{\Delta=0\}$.
 
 **The two spectra.** The eigenvalues of $A$ are computed from $A$. The weights of a carrier are eigenvalues of the operator of the action and belong to the carrier. The word spectrum alone will not say which is meant.
 
@@ -113,7 +113,7 @@ The degenerate locus $\{\Delta=0\}$ is a complex hypersurface, far larger than t
 | $\tau=\operatorname{tr}A$ | the trace |
 | $\delta=\det A$ | the determinant |
 | $\Delta=\tau^2-4\delta=-4B^2$ | the discriminant |
-| $\mathcal S=\{\Delta=0\}$ | the spectral-degenerate locus |
+| $\mathcal S=\{\Delta=0\}$ | the non-radial locus |
 | $\lambda_\pm=(\tau\pm\sqrt\Delta)/2$ | the two eigenvalues |
 | $\Sigma_{ij}$ | the sector with $\det\neq0$ for $i=1$ and $\Delta\neq0$ for $j=1$ |
 

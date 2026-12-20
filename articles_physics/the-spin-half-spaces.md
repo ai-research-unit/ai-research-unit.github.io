@@ -569,7 +569,7 @@ The two ideals are the two eigenspaces of the chirality operator: they are the e
 | $\bar{\cdot}$, ${}^{*}$ | coefficient conjugation (automorphism) and Hermitian conjugation (antiautomorphism) |
 | $S_{\vec s}=\tfrac12(e_t+i\vec s_{\Psi})$ | a state of the informational sector, $\lvert\vec s_{\Psi}\rvert\le1$ |
 | $m$ | the mass coefficient of the Dirac pair |
-| $\mathcal N$, $\mathcal S$ | the null cone and the spectral-degenerate cone |
+| $\mathcal N$, $\mathcal S$ | the null cone and the non-radial cone |
 | $\tilde\Xi_{\mathrm{sp}}=\tilde\Xi\,\tilde\Pi_{\mathrm{id},+}$ | the field, a point of the first closure |
 | $\varrho$, $\theta_{\mathrm{pha}}$, $X$ | the scale, the phase and the unit spinor of the Hermitian polar word |
 

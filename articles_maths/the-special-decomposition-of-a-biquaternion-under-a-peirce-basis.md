@@ -441,7 +441,7 @@ $$
 \vec{Ζ}_{\mathrm{eig}}=-\frac{i\vec Q}{B},\qquad B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2},
 $$
 
-which is defined only on the spectral-regular locus $B^{2}\ne0$. The element is pure and satisfies $\vec{Ζ}_{\mathrm{eig}}^{2}=e_t$, but it need not be Hermitian; when it is not, it lies outside the class of roots fixed in this article. Its idempotents $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\vec{Ζ}_{\mathrm{eig}})/2$ commute with $\tilde Q$, and the expansion
+which is defined only on the radial locus $B^{2}\ne0$. The element is pure and satisfies $\vec{Ζ}_{\mathrm{eig}}^{2}=e_t$, but it need not be Hermitian; when it is not, it lies outside the class of roots fixed in this article. Its idempotents $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm\vec{Ζ}_{\mathrm{eig}})/2$ commute with $\tilde Q$, and the expansion
 
 $$
 \tilde Q=\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-},\qquad \lambda_\pm=Q_t\pm iB,

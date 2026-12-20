@@ -125,7 +125,7 @@ The sign of the norm does not isolate this sector: $\Sigma_{11}$ also contains e
 
 *Proof.* The conditions give $t^2=b^2$ and $b=0$, hence $t=0$. The spectrum of $0$ is $\{0\}$ and its minimal polynomial is $X$. The definition of a zero divisor excludes $0$.
 
-The origin is $\mathcal{N}\cap\mathcal{S}$, the intersection of the null cone and the spectral-degenerate line. It is doubly degenerate but not a zero divisor.
+The origin is $\mathcal{N}\cap\mathcal{S}$, the intersection of the null cone and the non-radial line. It is doubly degenerate but not a zero divisor.
 
 ## The Chain of Invariants
 
@@ -158,7 +158,7 @@ In the biquaternion algebra, as *[The Spectrum](the-spectrum-of-a-biquaternion.h
 
 **The plane is the only algebra of the table in which the conditions are independent and neither creates a defect.**
 
-| algebra | norm | spectral-degenerate locus | defective elements | $\Sigma_{01}$ non-empty |
+| algebra | norm | non-radial locus | defective elements | $\Sigma_{01}$ non-empty |
 |---|---|---|---|---|
 | $\mathbb{C}$ | $t^2+b^2$, positive definite | real axis | none | no |
 | $\mathbb{C}_{\mathrm{spl}}$ | $t^2-b^2$, indefinite | real axis | none | yes |
@@ -191,7 +191,7 @@ The four combinations are $\Sigma_{11}$, $\Sigma_{01}$, $\Sigma_{10}$ and $\Sigm
 | $p_q(X)=X^2-2tX+q\bar q$ | the characteristic polynomial |
 | $b^2=\operatorname{disc}p_q/4$ | the spectral condition |
 | $\mathcal{N}=\{q\bar q=0\}$ | the null cone, the two null lines |
-| $\mathcal{S}=\{b=0\}$ | the spectral-degenerate line, the real axis |
+| $\mathcal{S}=\{b=0\}$ | the non-radial line, the real axis |
 | $\Sigma_{ij}$ | the sector with norm $i$ and spectrum $j$ |
 | $m_q$ | the minimal polynomial |
 

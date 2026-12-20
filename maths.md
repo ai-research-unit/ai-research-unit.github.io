@@ -5936,7 +5936,7 @@
 #### The Spectral Strata and the N Norm in the Quaternion Algebra
 
 <a href="articles_maths/radial-and-non-radial-splits-in-the-quaternion-algebra.html">Radial and Non-Radial Splits in the Quaternion Algebra</a>
-<!-- the characteristic polynomial $(\lambda-t)^2+|\vec q|^2$ and the eigenvalues $t\pm i|\vec q|$; distinct eigenvalues exactly when $\vec q\neq0$; the spectral-degenerate locus is the real axis; no defective element. -->
+<!-- the characteristic polynomial $(\lambda-t)^2+|\vec q|^2$ and the eigenvalues $t\pm i|\vec q|$; distinct eigenvalues exactly when $\vec q\neq0$; the non-radial locus is the real axis; no defective element. -->
 
 <a href="articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-quaternion.html">Eigenvalue Decomposition and Eigenbasis of a Quaternion</a>
 <!-- the eigenbasis of a non-real quaternion; the centraliser as a copy of $\mathbb{C}$; the diagonal form over $\mathbb{C}$; the scalar case; worked examples. -->
@@ -6183,7 +6183,7 @@
 #### Spectral Algebra with the Split-Quaternion Norm
 
 <a href="articles_maths/radial-and-non-radial-splits-in-the-split-quaternion-algebra.html">Radial and Non-Radial Splits in the Split-Quaternion Algebra</a>
-<!-- the characteristic polynomial $(\lambda-t)^2-S$ with $S=-x^2+y^2+z^2$; the eigenvalues $t\pm\sqrt S$; the spectral-degenerate cone $S=0$; defective non-scalars off the scalar line; the matrix picture and the singular locus. -->
+<!-- the characteristic polynomial $(\lambda-t)^2-S$ with $S=-x^2+y^2+z^2$; the eigenvalues $t\pm\sqrt S$; the non-radial cone $S=0$; defective non-scalars off the scalar line; the matrix picture and the singular locus. -->
 
 <a href="articles_maths/relations-between-the-split-quaternion-norm-and-the-invertible-and-radial-strata.html">Relations between the Split-Quaternion Norm and the Invertible and Radial Strata</a>
 <!-- the norm $t^2-S$ and the discriminant $4S$; their independence; the zero divisors with $t^2=S\neq0$ are Radial; the chain of invariants. -->
@@ -6720,7 +6720,7 @@
 #### Spectral Algebra with the Modulus
 
 <a href="articles_maths/radial-and-non-radial-splits-in-the-complex-algebra.html">Radial and Non-Radial Splits in the Complex Algebra</a>
-<!-- the eigenvalue problem over $\mathbb{C}$; the characteristic polynomial $(\lambda-t)^2+b^2$ and the eigenvalues $t\pm ib$; distinct eigenvalues exactly when $b\neq0$; the spectral-degenerate locus is the real axis; no defective element; the comparison with the modulus. -->
+<!-- the eigenvalue problem over $\mathbb{C}$; the characteristic polynomial $(\lambda-t)^2+b^2$ and the eigenvalues $t\pm ib$; distinct eigenvalues exactly when $b\neq0$; the non-radial locus is the real axis; no defective element; the comparison with the modulus. -->
 
 <a href="articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-complex-number.html">Eigenvalue Decomposition and Eigenbasis of a Complex Number</a>
 <!-- the eigenbasis of $t+bi$ for $b\neq0$; the two complex eigenvectors and the diagonal form; the scalar case $b=0$; the matrix picture; worked examples. -->
@@ -7781,7 +7781,7 @@
 #### The Spectral Strata and the N Norm
 
 <a href="articles_maths/relations-between-the-n-norm-and-the-invertible-and-radial-strata.html">Relations between the N Norm and the Invertible and Radial Strata</a>
-<!-- The biquaternion algebra carries many quadratic conditions on one element; this article compares two of them. The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, is multiplicative; it vanishes exactly on the non-invertibles, and its zero locus is the null cone $\mathcal{N}$. The square of the vector part $B^2$ carries no scalar term and is not multiplicative; it vanishes exactly when the two eigenvalues of $\tilde Q$ coincide, and its zero locus is the spectral-degenerate cone $\mathcal S$. -->
+<!-- The biquaternion algebra carries many quadratic conditions on one element; this article compares two of them. The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, is multiplicative; it vanishes exactly on the non-invertibles, and its zero locus is the null cone $\mathcal{N}$. The square of the vector part $B^2$ carries no scalar term and is not multiplicative; it vanishes exactly when the two eigenvalues of $\tilde Q$ coincide, and its zero locus is the non-radial cone $\mathcal S$. -->
 
 <a href="articles_maths/the-invertible-radial-stratum-apotent-elements.html">The Invertible Radial Stratum: Apotent Elements</a>
 <!-- This is stratum $11$ of the four-stratum arrangement of the two quadratic conditions Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. -->
@@ -7790,10 +7790,10 @@
 <!-- This is stratum $10$ of the four-stratum arrangement of the two quadratic conditions Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. -->
 
 <a href="articles_maths/the-non-invertible-radial-stratum-scaled-idempotent-elements.html">The Non-Invertible Radial Stratum: Scaled Idempotent Elements</a>
-<!-- This is stratum $01$ of the four-stratum arrangement of the two quadratic conditions Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. The null cone is $\mathcal{N}=\{N=0\}$; the spectral-degenerate cone is $\mathcal S=\{B^2=0\}$; Radial means $B^2\neq0$. -->
+<!-- This is stratum $01$ of the four-stratum arrangement of the two quadratic conditions Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. The null cone is $\mathcal{N}=\{N=0\}$; the non-radial cone is $\mathcal S=\{B^2=0\}$; Radial means $B^2\neq0$. -->
 
 <a href="articles_maths/the-non-invertible-non-radial-stratum-nilpotent-elements.html">The Non-Invertible Non-Radial Stratum: Nilpotent Elements</a>
-<!-- The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries many quadratic conditions. Two of them cut the algebra into four strata. The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, vanishes exactly on the non-invertibles; its zero locus is the null cone $\mathcal{N}$. The square $B^2$ of the vector part vanishes exactly when the two eigenvalues of $\tilde Q$ coincide; its zero locus is the spectral-degenerate cone $\mathcal S$. -->
+<!-- The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries many quadratic conditions. Two of them cut the algebra into four strata. The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, vanishes exactly on the non-invertibles; its zero locus is the null cone $\mathcal{N}$. The square $B^2$ of the vector part vanishes exactly when the two eigenvalues of $\tilde Q$ coincide; its zero locus is the non-radial cone $\mathcal S$. -->
 
 <a href="articles_maths/idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html">Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra</a>
 <!-- Two element classes produce the zero divisors of the biquaternion algebra: the non-trivial idempotents and the non-zero nilpotents. They look unrelated, one satisfying $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ and the other $\tilde\Pi_{\mathrm{nil}}^2=0$. This article shows that they are the two strata of one cone and that they are separated by one spectral condition. -->

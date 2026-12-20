@@ -236,7 +236,7 @@ and $\tilde Q=(Q_t+iB)P_++(Q_t-iB)P_-$. Every regular element is uniquely $Q_te_
 | $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ | the biquaternion algebra |
 | $\tilde Q=Q_te_t+\vec Q$ | an element |
 | $B^2=Q_x^2+Q_y^2+Q_z^2$ | the discriminant square |
-| $B\neq0$ | the spectral-regular condition |
+| $B\neq0$ | the radial condition |
 | $\mathcal{S}=\{B=0\}$ | the discriminant cone |
 | $\lambda_\pm=Q_t\pm iB$ | the two distinct eigenvalues |
 | $Z=-i\vec Q/B$ | the pure vector with $Z^2=e_t$ |

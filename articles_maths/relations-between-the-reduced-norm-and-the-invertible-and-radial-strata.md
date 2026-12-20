@@ -74,14 +74,14 @@ The difference is linear in the coordinates, hence additive. For the failure of 
 
 *Proof.* The element is recovered from $(Q_{\mathrm{id},+},Q_{\mathrm{id},-})$ by $Q_\mathrm{sc}=\tfrac12(Q_{\mathrm{id},+}+Q_{\mathrm{id},-})$ and $Q_\mathrm{vect}=\tfrac12(Q_{\mathrm{id},+}-Q_{\mathrm{id},-})$, so each pair gives the displayed element. The values of $\nu$ and $\delta$ are read from the definitions. Hence neither predicate implies the other, and neither of the two zero sets contains the other.
 
-**Corollary (the zero sets meet only at the origin).** The norm-zero set and the spectral-degenerate set satisfy
+**Corollary (the zero sets meet only at the origin).** The norm-zero set and the non-radial set satisfy
 $$
 \{Q_{\mathrm{id},+}Q_{\mathrm{id},-}=0\}\cap\{Q_{\mathrm{id},+}=Q_{\mathrm{id},-}\}=\{0\}.
 $$
 
 *Proof.* If $Q_{\mathrm{id},+}=Q_{\mathrm{id},-}$, then $Q_{\mathrm{id},+}Q_{\mathrm{id},-}=Q_{\mathrm{id},+}^{2}$; it vanishes only when $Q_{\mathrm{id},+}=0$, hence also $Q_{\mathrm{id},-}=0$. The origin lies in both sets.
 
-**Remark (the geometric form of independence).** In idempotent coordinates the norm-zero set is the union of the two coordinate axes and the spectral-degenerate set is the diagonal; the diagonal meets each axis only at the origin. The four strata are the four regions cut by these three lines, and the two conditions are transverse at their only common point.
+**Remark (the geometric form of independence).** In idempotent coordinates the norm-zero set is the union of the two coordinate axes and the non-radial set is the diagonal; the diagonal meets each axis only at the origin. The four strata are the four regions cut by these three lines, and the two conditions are transverse at their only common point.
 
 ## The Zero Divisors Are Radial
 
@@ -181,7 +181,7 @@ The chain runs from the element to $(\nu,\delta)$, then to the binary pair $(\nu
 | $\nu_0,\sigma_0$ | the binary norm and spectral predicates |
 | $\Sigma_{ij}$ | the sector with $\nu_0=i$ and $\sigma_0=j$ |
 | $\{Q_{\mathrm{id},+}Q_{\mathrm{id},-}=0\}$ | the norm-zero set, the two coordinate hyperplanes |
-| $\{Q_{\mathrm{id},+}=Q_{\mathrm{id},-}\}$ | the spectral-degenerate set, the scalar line |
+| $\{Q_{\mathrm{id},+}=Q_{\mathrm{id},-}\}$ | the non-radial set, the scalar line |
 | $\mathbb{C}^{\times}\cdot1$ | the punctured scalar line |
 | $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the two idempotents |
 

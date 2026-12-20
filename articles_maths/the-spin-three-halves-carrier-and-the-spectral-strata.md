@@ -50,7 +50,7 @@ of complex dimensions $0$, $3$ and $4$, with spectrum $(0,0,0,0)$, $(\lambda,\la
 
 *Proof.* A non-zero polynomial does not vanish on an open dense set, and its zero locus in a four-dimensional space is a hypersurface of dimension three.
 
-**The reading.** The generic carrier element is regular, with two distinct values each twice. The two singular strata are the origin and the cone of elements with an isotropic vector part, and the cone is the spectral-degenerate cone of the row of the elements, seen here through the operator.
+**The reading.** The generic carrier element is regular, with two distinct values each twice. The two singular strata are the origin and the cone of elements with an isotropic vector part, and the cone is the non-radial cone of the row of the elements, seen here through the operator.
 
 ## The Discriminant
 
@@ -119,5 +119,5 @@ It is a non-zero scalar plus a square-zero operator, and it is semisimple only w
 - [The Spin-$\tfrac32$ Carrier and the Rank Strata](the-spin-three-halves-carrier-and-the-rank-strata.html), for the coarser invariant and the two values it takes
 - [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html), for the two eigenvalues of an element and their coincidences
 - [The Spin-$\tfrac32$ Carrier and the Minimal Left Ideals](the-spin-three-halves-carrier-and-the-minimal-left-ideals.html), for the ideals that the strata cut
-- [N Regularity and N Degeneracy in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the cone of the degenerate norm
+- [Invertibility and Non-Invertibility in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the cone of the degenerate norm
 - [The Fierz–Kofink Identities and the Classification by the Bilinear Covariants](the-fierz-kofink-identities-and-the-classification-of-the-operators.html), for the five classes of the whole operator space

@@ -194,7 +194,7 @@
 <!-- the polar decomposition of a biquaternion, the two-factor pair and, on the Invertible elements, the complete polar decomposition with its four factors; read as amplitude times frame, the amplitude as the modulus the frame cannot change, the operator-to-state map, and the split of an element into what it is and how it is oriented. -->
 
 <a href="articles_physics_simplified/the-n-norm-mass-angle-and-the-cone_simplified.html">The N Norm: Mass, Angle and the Cone (simplified)</a>
-<!-- Invertibility and Non-Invertibility, the two N sectors, the two polar decompositions, the meaning of N regularity and degeneracy; read as the norm that is the mass squared, the polar word as mass, angle and sign, the quaternion, Hamilton and Cartan pairings as the three splits of one word, the exponential and its boundary, the zero-divisor cone as the massless boundary and the massless limit as a boundary value. -->
+<!-- Invertibility and Non-Invertibility, the two N sectors, the two polar decompositions, the meaning of invertibility and radiality; read as the norm that is the mass squared, the polar word as mass, angle and sign, the quaternion, Hamilton and Cartan pairings as the three splits of one word, the exponential and its boundary, the zero-divisor cone as the massless boundary and the massless limit as a boundary value. -->
 
 #### The two ledgers
 

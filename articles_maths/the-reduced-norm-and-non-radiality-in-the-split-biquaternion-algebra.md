@@ -163,7 +163,7 @@ $$
 \eta=Q_t^2+B^2,\qquad B^2=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-with $Q_\mu\in\mathbb{C}$. It is a **sum**, not a product. The Non-Invertible set is the complex cone $\{Q_t^2+B^2=0\}$, and the spectral-degenerate set is $\{B^2=0\}$. The mixed stratum $\Sigma_{01}$ is non-empty; the witnesses are the Hermitian idempotents.
+with $Q_\mu\in\mathbb{C}$. It is a **sum**, not a product. The Non-Invertible set is the complex cone $\{Q_t^2+B^2=0\}$, and the non-radial set is $\{B^2=0\}$. The mixed stratum $\Sigma_{01}$ is non-empty; the witnesses are the Hermitian idempotents.
 
 Let $\vec u\in\mathbb{R}^3$ with $\vec u\cdot\vec u=1$ and put
 

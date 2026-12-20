@@ -144,7 +144,7 @@ $$
 B^2=Q_x^2+Q_y^2+Q_z^2,\qquad \vec Q^2=-B^2e_t.
 $$
 
-When $B^2=0$ and $\vec Q\neq0$, the vector part is square-zero, so $L_{\vec Q}$ is nilpotent and $Q_te_t+\vec Q$ has minimal polynomial $(X-Q_t)^2$; it is defective. Thus the spectral cone $\{B^2=0\}$ has defect off its scalar line. This is *[The Spectrum](the-spectrum-of-a-biquaternion.html)*, §*The Two Cases* and §*The Degenerate Case: The Spectral-Degenerate Cone*.
+When $B^2=0$ and $\vec Q\neq0$, the vector part is square-zero, so $L_{\vec Q}$ is nilpotent and $Q_te_t+\vec Q$ has minimal polynomial $(X-Q_t)^2$; it is defective. Thus the spectral cone $\{B^2=0\}$ has defect off its scalar line. This is *[The Spectrum](the-spectrum-of-a-biquaternion.html)*, §*The Two Cases* and §*The Degenerate Case: The Non-Radial Cone*.
 
 The split algebra cannot reproduce this phenomenon. Its vector parts have real coefficients, and
 
@@ -179,13 +179,13 @@ of real dimension two.
 
 *Proof.* This is case 1 of the repeated-root theorem. The unit and zero-divisor assertions are the invertibility criterion in the idempotent basis.
 
-The scalar strata are the parts of the spectral-degenerate locus where the repetition happens inside one half. The remaining part is the **meeting locus**
+The scalar strata are the parts of the non-radial locus where the repetition happens inside one half. The remaining part is the **meeting locus**
 
 $$
 \mathcal M=\{\tilde Q:\vec q_+\neq0,\ \vec q_-\neq0,\ t_+=t_-,\ |\vec q_+|=|\vec q_-|\},
 $$
 
-where two non-scalar halves share a spectrum value. The spectral-degenerate locus is the union
+where two non-scalar halves share a spectrum value. The non-radial locus is the union
 
 $$
 \{\text{repeated root}\}=\mathcal S_+\cup\mathcal S_-\cup\mathcal M.

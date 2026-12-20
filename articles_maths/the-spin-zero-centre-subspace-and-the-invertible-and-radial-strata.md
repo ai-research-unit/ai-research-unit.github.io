@@ -45,7 +45,7 @@ $$
 *Proof.* Subtract the second display of the definition from the first; the three vector squares cancel.
 
 **Definition (the two predicates).** An element is **Invertible** when $N(\tilde Q)\neq0$ and **Radial** when $B^{2}(\tilde Q)\neq0$.
-The zero loci are the **null cone** $\mathcal N=\{N=0\}$ and the **spectral-degenerate cone** $\mathcal S=\{B^{2}=0\}$.
+The zero loci are the **null cone** $\mathcal N=\{N=0\}$ and the **non-radial cone** $\mathcal S=\{B^{2}=0\}$.
 
 **Definition (the four strata).** For $i,j\in\{0,1\}$ the stratum $\Sigma_{ij}$ is the set of elements with $N\neq0$ if $i=1$ and $N=0$ if $i=0$,
 and with $B^{2}\neq0$ if $j=1$ and $B^{2}=0$ if $j=0$. The four strata partition $\mathbb{B}$.
@@ -305,7 +305,7 @@ three meet only in the origin of $\Sigma_{00}$.
 | $B^{2}(\tilde Q)=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the square of the vector part, the second predicate |
 | $N-B^{2}=Q_t^{2}$ | the difference of the two conditions |
 | $\mathcal N=\{N=0\}$ | the null cone |
-| $\mathcal S=\{B^{2}=0\}$ | the spectral-degenerate cone |
+| $\mathcal S=\{B^{2}=0\}$ | the non-radial cone |
 | $\Sigma_{ij}$ | the stratum with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
 | $\Sigma_{10}^{\mathrm{s}},\Sigma_{10}^{\mathrm{J}}$ | the scalar and the Jordan strata of $\Sigma_{10}$ |
 | $\mathbb{C}e_t$ | the centre, the closure of the carrier, real dimension $2$ |

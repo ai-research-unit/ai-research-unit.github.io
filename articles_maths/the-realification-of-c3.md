@@ -118,4 +118,4 @@ Write $Q_j=q_j+iq'_j$ and $R_j=r_j+ir'_j$. The forms on $\mathbb{R}^{6}$ are:
 
 - [The Complex Three-Dimensional Space](the-complex-three-dimensional-space.html), for the space and the basis.
 - [The Complex Structure $J$ on $\mathbb{C}^{3}$](the-complex-structure-j-on-c3.html), for the operator $J$ and the real reading.
-- [The Realification and the Effect of the Change of Scalars](the-realification-and-the-effect-of-the-change-of-scalars.html), for the general theory.
+- [The Realification of the Biquaternion Carrier](the-realification-of-the-biquaternion-carrier.html), for the general construction.

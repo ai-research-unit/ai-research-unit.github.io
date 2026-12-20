@@ -10,7 +10,7 @@ $$
 \langle\tilde Q\rangle_{\natural}=Q_t^2+B^2,\qquad B^2=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-the stratum on which the quaternionic norm vanishes and the vector square does not. It is the difference of the null cone and the spectral-degenerate cone,
+the stratum on which the quaternionic norm vanishes and the vector square does not. It is the difference of the null cone and the non-radial cone,
 
 $$
 \Sigma_{01}=\mathcal{N}\setminus\mathcal S,
@@ -18,7 +18,7 @@ $$
 
 and it is one of the two **mixed** strata: the two strata on which the norm problem and the spectral problem give different answers. The vocabulary, the two cones and the naming convention are those of *Invertibility and Non-Invertibility in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*. The opposite corner $\Sigma_{00}$ is treated in *The Non-Invertible Non-Radial Stratum: Nilpotent Elements*.
 
-Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. The null cone is $\mathcal{N}=\{N=0\}$; the spectral-degenerate cone is $\mathcal S=\{B^2=0\}$; **Radial** means $B^2\neq0$.
+Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. The null cone is $\mathcal{N}=\{N=0\}$; the non-radial cone is $\mathcal S=\{B^2=0\}$; **Radial** means $B^2\neq0$.
 
 **The name.** The elements of the stratum are the non-zero complex multiples $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ of the non-trivial idempotents, so the stratum is the *idempotent line*: it contains the idempotents and also their scalings, which satisfy $\tilde Q^2=\digamma_{\mathrm{scl}}\tilde Q$ rather than $\tilde Q^2=\tilde Q$. The name is exact up to one potency. Each element is idempotent at exactly one potency, $\digamma_{\mathrm{ptc}}=1/(2Q_t)$, equivalently at the one coefficient $\digamma_{\mathrm{scl}}=2Q_t$, where it equals its own $\tilde\Pi_{\mathrm{id}}$, and at no other. That is the word of the title: the stratum is the set of **scaled idempotents**, the non-zero complex multiples of the non-trivial idempotents, and the word *non-trivial* is what keeps the scalar multiples of $e_t$, which lie in $\Sigma_{10}$, out of it. The four names of the arrangement are defined and compared in *The Invertible Radial Stratum: Apotent Elements*, §*The Name: Potent and Apotent*.
 
@@ -474,7 +474,7 @@ $$
 \tilde Q=e_t+i\vec e_x,\qquad N=0,\qquad B^2=-1,\qquad \tilde Q^2=2\tilde Q,
 $$
 
-with spectral idempotents $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm i\vec e_x)/2$, spectrum $\{2,0\}$ and Peirce form $2\tilde\Pi_{\mathrm{id},+} + 0\cdot\tilde\Pi_{\mathrm{id},-}$ relative to $\tilde Q$. This is the element that prevents the null cone from being identified with the spectral-degenerate cone.
+with spectral idempotents $\tilde\Pi_{\mathrm{id},\pm}=(e_t\pm i\vec e_x)/2$, spectrum $\{2,0\}$ and Peirce form $2\tilde\Pi_{\mathrm{id},+} + 0\cdot\tilde\Pi_{\mathrm{id},-}$ relative to $\tilde Q$. This is the element that prevents the null cone from being identified with the non-radial cone.
 
 ## Comparison with the Other three strata
 
@@ -697,7 +697,7 @@ A scaled idempotent has scalar part $Q_t=\digamma_{\mathrm{scl}}/2\neq0$, vector
 | $\Sigma_{ij}$ | the stratum with $i=1$ iff $\langle\tilde Q\rangle_{\natural}\neq0$, $j=1$ iff $B^2\neq0$ |
 | $\Sigma_{01}$ | the Non-Invertible Radial Stratum, this article |
 | $\mathcal{N}=\{N=0\}$ | the null cone of the quaternionic norm |
-| $\mathcal S=\{B^2=0\}$ | the spectral-degenerate cone |
+| $\mathcal S=\{B^2=0\}$ | the non-radial cone |
 | $\mathcal{N}_{\mathrm{np}}=\Sigma_{01}$ | the non-pure stratum of the null cone |
 | $\mathbb{B}_{V}$, $\mathbb{B}_{H}$, $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ | the vector subspace, the quaternion subspace, the Hermitian and anti-Hermitian subspaces |
 | $\tilde\Pi_{\mathrm{id}},\tilde\Pi_{\mathrm{id}}'=e_t-\tilde\Pi_{\mathrm{id}}$ | a non-trivial idempotent and its complement |
@@ -720,7 +720,7 @@ A scaled idempotent has scalar part $Q_t=\digamma_{\mathrm{scl}}/2\neq0$, vector
 - [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the construction in full generality, the normalisation, the expansion of an arbitrary biquaternion and the spinor reading.
 - [The Non-Invertible Non-Radial Stratum: Nilpotent Elements](the-non-invertible-non-radial-stratum-nilpotent-elements.html), for the opposite corner $\Sigma_{00}$, the nilpotents and the origin.
 - [Invertibility and Non-Invertibility in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the null cone and its two strata.
-- [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion and the spectral-degenerate cone.
+- [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion and the non-radial cone.
 - [Relations between the N Norm and the Invertible and Radial Strata](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html), for the four strata and the comparison of the two cones.
 - [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the idempotent stratum as a class of zero divisors, with the status table.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce corners and the nilpotents $E_{ij}$.

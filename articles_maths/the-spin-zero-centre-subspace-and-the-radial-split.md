@@ -8,7 +8,7 @@
 
 The spin-zero carrier is the real line $\mathbb{R}e_t$ and its closure is the centre $\mathbb{C}e_t$. This article computes the second predicate on the closure: whether the two eigenvalues of an element are separated.
 
-The answer is the extreme one, and it is the opposite of the answer for the spin-half carrier. Every element of the centre has a single eigenvalue of multiplicity two, so the whole centre lies in the spectral-degenerate cone and no element of it is Radial. The centre is a copy of the complex field, and a copy of a field is exactly the case in which there is only one eigenvalue to have.
+The answer is the extreme one, and it is the opposite of the answer for the spin-half carrier. Every element of the centre has a single eigenvalue of multiplicity two, so the whole centre lies in the non-radial cone and no element of it is Radial. The centre is a copy of the complex field, and a copy of a field is exactly the case in which there is only one eigenvalue to have.
 
 Two qualifications keep the result from being misread, and both are treated below. A double eigenvalue is not a defect of the element: the element satisfies a relation of degree one, so there is nothing to separate, and the multiplicity is the multiplicity of the space and not a failure. And the centre is not the whole of the degenerate cone: the cone contains noncentral elements, and the centre is the part of the cone on which the vector part vanishes.
 
@@ -44,7 +44,7 @@ $$
 \lambda_{+}+\lambda_{-}=2Q_t,\qquad \lambda_{+}\lambda_{-}=N(X).
 $$
 
-**Definition (the predicate).** An element is **Radial** when $B^{2}\neq0$, that is when the two eigenvalues are distinct, and **Non-Radial** when $B^{2}=0$, that is when they coincide. The zero locus is the **spectral-degenerate cone** $\mathcal S=\{B^{2}=0\}$.
+**Definition (the predicate).** An element is **Radial** when $B^{2}\neq0$, that is when the two eigenvalues are distinct, and **Non-Radial** when $B^{2}=0$, that is when they coincide. The zero locus is the **non-radial cone** $\mathcal S=\{B^{2}=0\}$.
 
 **Remark (the two spectra are different objects).** The two eigenvalues of an element are computed from that element. The weights of a carrier, computed elsewhere, are the eigenvalues of the operator of the action and belong to the carrier and not to the element. The two are related but distinct, and the word *spectrum* alone will not say which is meant.
 
@@ -157,8 +157,8 @@ Every element of the centre is Non-Radial: its vector part vanishes, $B^{2}=0$, 
 | $N(\tilde Q)$ | the $N$ norm, complex-valued and multiplicative |
 | $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the square of the vector part |
 | $\lambda_{\pm}=Q_t\pm iB$ | the two eigenvalues of an element |
-| spectral-regular | $B^{2}\neq0$ |
-| $\mathcal S=\{B^{2}=0\}$ | the spectral-degenerate cone |
+| radial | $B^{2}\neq0$ |
+| $\mathcal S=\{B^{2}=0\}$ | the non-radial cone |
 | $\mathbb{C}e_t$ | the centre, the closure of the carrier |
 | $\vec u_{\mathrm r},\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ | a unit real axis and an oriented orthonormal pair completing it |
 | $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ | a degenerate noncentral element, of square zero |

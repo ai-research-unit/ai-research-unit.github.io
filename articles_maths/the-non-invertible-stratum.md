@@ -22,7 +22,7 @@ $$
 \langle\tilde Q\rangle_{\natural}=Q_t^2+B^2,\qquad B^2=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-a complex scalar; it is multiplicative. The **spectral-degenerate cone** is $\mathcal{S}=\{B^2=0\}$. The product is the plain product, with unit $e_t$. A **stratum** is one of the two halves selected by the norm; a **stratum** is one of the four intersections $\Sigma_{ij}$ selected by the norm and the spectrum together. The **pure stratum** is written $\mathcal{N}_{\mathrm{p}}$ and the **non-pure stratum** $\mathcal{N}_{\mathrm{np}}$.
+a complex scalar; it is multiplicative. The **non-radial cone** is $\mathcal{S}=\{B^2=0\}$. The product is the plain product, with unit $e_t$. A **stratum** is one of the two halves selected by the norm; a **stratum** is one of the four intersections $\Sigma_{ij}$ selected by the norm and the spectrum together. The **pure stratum** is written $\mathcal{N}_{\mathrm{p}}$ and the **non-pure stratum** $\mathcal{N}_{\mathrm{np}}$.
 
 ## Definition and Characterisation
 
@@ -413,7 +413,7 @@ $$
 
 *Proof.* The characteristic polynomial is $X^2-2Q_tX+N$, whose roots are $\lambda_\pm$; their product is $\langle\tilde Q\rangle_{\natural}$.
 
-**Remark (what the cone is not).** The cone is neither of the two simpler sets. It is not the spectral-degenerate cone $\mathcal{S}=\{B^2=0\}$, which contains the unit $e_t$; and it is not the hyperplane $\{Q_t=0\}$, which contains the unit $\vec e_x$. It is the single complex equation that ties the two coefficients together, $Q_t^2+B^2=0$.
+**Remark (what the cone is not).** The cone is neither of the two simpler sets. It is not the non-radial cone $\mathcal{S}=\{B^2=0\}$, which contains the unit $e_t$; and it is not the hyperplane $\{Q_t=0\}$, which contains the unit $\vec e_x$. It is the single complex equation that ties the two coefficients together, $Q_t^2+B^2=0$.
 
 ## Comparison with the Invertible stratum
 
@@ -482,7 +482,7 @@ The polar decomposition survives on the cone in degenerate form: the Hermitian f
 | $\mathcal{Z}=\mathcal{N}\setminus\{0\}$ | the zero-divisor set |
 | $\mathcal{N}_{\mathrm{p}}=\{Q_t=0,\ \vec Q^2=0,\ \tilde Q\neq0\}$ | the pure stratum, nilpotents of index two |
 | $\mathcal{N}_{\mathrm{np}}=\{Q_t\neq0\}$ | the non-pure stratum, idempotent multiples |
-| $\mathcal{S}=\{B^2=0\}$ | the spectral-degenerate cone |
+| $\mathcal{S}=\{B^2=0\}$ | the non-radial cone |
 | $\Sigma_{01}=\{N=0,\ B^2\neq0\}$ | the Non-Invertible Radial Stratum |
 | $\Sigma_{00}=\{N=0,\ B^2=0\}$ | the doubly degenerate stratum |
 | $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$ | the idempotent of a non-pure element |

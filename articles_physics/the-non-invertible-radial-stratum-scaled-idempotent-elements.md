@@ -610,7 +610,7 @@ So multiplication and addition behave in opposite ways here. The product of two 
 
 ## Relation to the Two Cones
 
-$\Sigma_{01}=\mathcal N\setminus\mathcal S$: the element lies on the null cone and off the spectral-degenerate cone, so $N=0$ and $B^2\neq0$. It is the light cone minus its apex, and it is the only stratum on which the spectral decomposition exists and the inverse does not.
+$\Sigma_{01}=\mathcal N\setminus\mathcal S$: the element lies on the null cone and off the non-radial cone, so $N=0$ and $B^2\neq0$. It is the light cone minus its apex, and it is the only stratum on which the spectral decomposition exists and the inverse does not.
 
 ## Comparison with the Other three strata
 

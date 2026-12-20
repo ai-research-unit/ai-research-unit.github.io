@@ -46,7 +46,7 @@ The spectral form is conjugation-invariant but not multiplicative: $\vec e_x\vec
 
 *Proof.* If $|\tilde q|^2=c\,s^2$ for every $\tilde q$, evaluation at $\tilde q=1$ gives $1=0$, impossible. The forms are independent: $\tilde q=1$ and $\tilde q=2$ have $s^2=0$ but norms $1$ and $4$, so $s^2$ does not determine the norm; $\tilde q=2$ and $\tilde q=\sqrt3\,e_t+\vec e_x$ both have norm $4$ but $s^2=0$ and $1$, so the norm does not determine $s^2$.
 
-**Corollary (the zero loci are nested, not equal).** The Non-Invertible set is $\{0\}$, the spectral-degenerate set is $\mathbb R$, and
+**Corollary (the zero loci are nested, not equal).** The Non-Invertible set is $\{0\}$, the non-radial set is $\mathbb R$, and
 $$\{0\}\subsetneq\mathbb R.$$
 The only implication between the two degeneracies is norm degeneracy $\Rightarrow$ Non-Radiality; the reverse fails on $\mathbb R^\times$.
 
@@ -125,7 +125,7 @@ The partition, its dimensions and its closures are the subject of [The three str
 
 ## Summary
 
-The quaternion norm $q_t^2+s^2$ and the spectral form $s^2$ are independent quadratic forms: neither is proportional to the other, and neither determines the other. The norm is positive definite with radical $\{0\}$; the spectral form is positive semidefinite of rank three with radical the real axis. Hence the Non-Invertible set is $\{0\}$ and the spectral-degenerate set is $\mathbb R$, with $\{0\}\subsetneq\mathbb R$. The real axis minus the origin is exactly the set of Invertible Non-Radial elements; these are the nonzero real scalars, all units and all semisimple. The origin is the only doubly degenerate point, the only non-invertible and the only element of the Non-Invertible set, which contains no zero divisor.
+The quaternion norm $q_t^2+s^2$ and the spectral form $s^2$ are independent quadratic forms: neither is proportional to the other, and neither determines the other. The norm is positive definite with radical $\{0\}$; the spectral form is positive semidefinite of rank three with radical the real axis. Hence the Non-Invertible set is $\{0\}$ and the non-radial set is $\mathbb R$, with $\{0\}\subsetneq\mathbb R$. The real axis minus the origin is exactly the set of Invertible Non-Radial elements; these are the nonzero real scalars, all units and all semisimple. The origin is the only doubly degenerate point, the only non-invertible and the only element of the Non-Invertible set, which contains no zero divisor.
 
 Among the eight, $\mathbb H$ is the only noncommutative division algebra with both forms positive definite. The stratum $\Sigma_{01}$ is empty for $\mathbb R,\mathbb C,\mathbb{C}_{\mathrm{dln}},\mathbb H$ and nonempty for $\mathbb{C}_{\mathrm{spl}},\mathbb{H}_{\mathrm{spl}},\mathbb B$. The chain
 $$\tilde q=0\iff|\tilde q|^2=0\implies s^2=0\iff\tilde q\in\mathbb R$$

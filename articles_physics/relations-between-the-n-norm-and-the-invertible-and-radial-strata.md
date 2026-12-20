@@ -38,7 +38,7 @@ Nothing below is a model of a particle. The four regimes are cut on the algebra 
 | the two predicates, the four strata, the independence of the two cones, the nilpotent intersection and the tangency, the comparison of the sectors, the chain of invariants, the two decompositions, the two operator loci | [Relations between the N Norm and the Invertible and Radial Strata](../articles_maths/relations-between-the-n-norm-and-the-invertible-and-radial-strata.html) |
 | the product of two unipotent elements, its characteristic polynomial, the criterion, the three regular types, the two computed cases, the image theorem | [The Product of Two Unipotent Elements and Its Spectrum](../articles_maths/the-product-of-two-unipotent-elements-and-its-spectrum.html) |
 | the multiplicative norm, the null cone, its two strata, the norm-one group | [Invertibility and Non-Invertibility in the Biquaternion Algebra](../articles_maths/invertibility-and-non-invertibility-in-the-biquaternion-algebra.html) |
-| the spectral criterion, the characteristic polynomial, the eigenvalues, the spectral-degenerate cone, the similarity classification | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
+| the spectral criterion, the characteristic polynomial, the eigenvalues, the non-radial cone, the similarity classification | [The Spectrum](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the doubly regular sector | [The Invertible Radial Stratum: Apotent Elements](../articles_maths/the-invertible-radial-stratum-apotent-elements.html) |
 | the scalar line and the Jordan part | [The Invertible Non-Radial Stratum: Scaled Unipotent Elements](../articles_maths/the-invertible-non-radial-stratum-scaled-unipotent-elements.html) |
 | the scaled idempotents and the spectrum of a null element | [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](../articles_maths/the-non-invertible-radial-stratum-scaled-idempotent-elements.html) |
@@ -63,7 +63,7 @@ $$
 \Sigma_{00}=\{N=0,\ B^{2}=0\}.
 $$
 
-In cone notation the four classes are the four pieces of the arrangement of two cones. Writing $\mathcal N=\{N=0\}$ for the null cone and $\mathcal S=\{B^{2}=0\}$ for the spectral-degenerate cone,
+In cone notation the four classes are the four pieces of the arrangement of two cones. Writing $\mathcal N=\{N=0\}$ for the null cone and $\mathcal S=\{B^{2}=0\}$ for the non-radial cone,
 
 $$
 \Sigma_{11}=\mathbb B\setminus(\mathcal N\cup\mathcal S),\qquad
@@ -356,7 +356,7 @@ $$
 | --- | --- | --- |
 | $L_{\tilde Q}$ | the null cone | rank $2$ off the origin, $0$ at the origin |
 | $\mathrm{Sd}_{\tilde Q}$ | the null cone | rank $1$ off the origin, $0$ at the origin |
-| $\mathrm{ad}_{\tilde Q}$ | the spectral-degenerate cone | zero on the scalar line, of index $3$ elsewhere |
+| $\mathrm{ad}_{\tilde Q}$ | the non-radial cone | zero on the scalar line, of index $3$ elsewhere |
 
 **The sandwich is singular exactly on the norm cone and the derivation is nilpotent exactly on the discriminant cone.** Each operator therefore measures one predicate and is blind to the other, and the pair of them is a second reading of the partition.
 
@@ -612,7 +612,7 @@ The three statements to carry away are these. The partition is by two independen
 | $p_{\tilde Q}(X)=X^{2}-2Q_tX+N$ | the characteristic polynomial |
 | $\eta_{\pm}=Q_t\pm iB$ | the two eigenvalues, $\eta_{+}\eta_{-}=N$ |
 | $\mathcal N=\{N=0\}$ | the null cone, the wall of invertibility |
-| $\mathcal S=\{B^{2}=0\}$ | the spectral-degenerate cone, the wall of separation |
+| $\mathcal S=\{B^{2}=0\}$ | the non-radial cone, the wall of separation |
 | $\Sigma_{ij}$ | the regime with $N\neq0$ iff $i=1$ and $B^{2}\neq0$ iff $j=1$ |
 | $\Sigma_{\mathrm{s},10}$, $\Sigma_{\mathrm{J},10}$ | the scalar line and the Jordan part |
 | $\vec\Pi_{\mathrm{nil}}$ | a non-zero pure nilpotent, $\vec\Pi_{\mathrm{nil}}^{2}=0$ |

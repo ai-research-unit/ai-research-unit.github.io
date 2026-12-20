@@ -26,7 +26,7 @@ $$
 \lambda_{\pm}=Q_t\pm iB,\qquad B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2},
 $$
 
-with $B$ a fixed square root of $B^{2}$. The sum of the two eigenvalues is $2Q_t$ and the product is $N(X)$. An element is **Radial** when $B^{2}\neq0$ and **Non-Radial** when $B^{2}=0$, and the zero locus is the **spectral-degenerate cone** $\mathcal S=\{B^{2}=0\}$.
+with $B$ a fixed square root of $B^{2}$. The sum of the two eigenvalues is $2Q_t$ and the product is $N(X)$. An element is **Radial** when $B^{2}\neq0$ and **Non-Radial** when $B^{2}=0$, and the zero locus is the **non-radial cone** $\mathcal S=\{B^{2}=0\}$.
 
 ## The Predicate on the Closure
 
@@ -125,7 +125,7 @@ $$
 
 *Proof.* An element of the closure is Non-Invertible when $\lvert\vec v\rvert^{2}=\lambda^{2}$ and Non-Radial when $\lvert\vec v\rvert^{2}=0$. Both hold only when $\lambda=0$ and $\vec v=0$.
 
-**Remark (the contrast with the plane).** On the spinor plane the opposite happens: every element is Non-Invertible and the spectral-degenerate locus is the origin alone, so the two loci coincide in one point of a plane that is entirely in the first of them. On the closure of the vector part the two loci are a cone and a line, and they meet in one point without one containing the other. On the centre they are the whole centre and the origin, and the second is contained in the first.
+**Remark (the contrast with the plane).** On the spinor plane the opposite happens: every element is Non-Invertible and the non-radial locus is the origin alone, so the two loci coincide in one point of a plane that is entirely in the first of them. On the closure of the vector part the two loci are a cone and a line, and they meet in one point without one containing the other. On the centre they are the whole centre and the origin, and the second is contained in the first.
 
 **Remark (the four combinations inside the closure).** The closure contains elements of three of the four strata. The elements with a nonzero vector part off the null cone are in $\Sigma_{11}$; the elements of the line away from the origin are in $\Sigma_{10}$; the elements of the null cone with a nonzero vector part are in $\Sigma_{01}$; and the origin is the only element of $\Sigma_{00}$. So the closure is a space in which all four strata are represented, which is not true of any of the three carriers.
 
@@ -179,8 +179,8 @@ On the anti-Hermitian closure the square of the vector part is $\lvert\vec v\rve
 | $N(\tilde Q)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the $N$ norm |
 | $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the square of the vector part |
 | $\lambda_{\pm}=Q_t\pm iB$ | the two eigenvalues of an element |
-| spectral-regular | $B^{2}\neq0$ |
-| $\mathcal S=\{B^{2}=0\}$ | the spectral-degenerate cone |
+| radial | $B^{2}\neq0$ |
+| $\mathcal S=\{B^{2}=0\}$ | the non-radial cone |
 | $\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{k}$ | the anti-Hermitian subspace, the closure |
 | $\mathfrak{k}$ | the vector part, the carrier |
 | $\lvert\vec v\rvert^{2}=v_x^{2}+v_y^{2}+v_z^{2}$ | the positive definite form on the triple |

@@ -80,7 +80,7 @@ $$
 
 and the spectrum is the single point $\{Q_t\}$: the two roots have merged, so no symmetric function of them can separate them.
 
-**Remark (three readings of one equation).** The equation is **geometric** — the vector part is isotropic, $\vec Q\cdot\vec Q=0$ for the complex dot product of the vector subspace; **algebraic** — the vector part is square-zero, hence nilpotent of index two when it is non-zero; and **spectral** — the discriminant vanishes. The three readings are those of *The Spectrum of a Biquaternion*, §*The Spectral-Degenerate Cone*, where the proofs are given; the stratification is §*The Three Strata* below.
+**Remark (three readings of one equation).** The equation is **geometric** — the vector part is isotropic, $\vec Q\cdot\vec Q=0$ for the complex dot product of the vector subspace; **algebraic** — the vector part is square-zero, hence nilpotent of index two when it is non-zero; and **spectral** — the discriminant vanishes. The three readings are those of *The Spectrum of a Biquaternion*, §*The Non-Radial Cone*, where the proofs are given; the stratification is §*The Three Strata* below.
 
 **Remark (a closed cone, not a subspace).** The sector is a complex cone: it is closed under multiplication by scalars, since $B^2$ is homogeneous of degree two. It is not closed under addition, since $\vec e_x+i\vec e_y$ and $\vec e_x-i\vec e_y$ both lie in it while their sum $2\vec e_x$ does not. It is a proper algebraic subset, of empty interior in $\mathbb{B}$.
 
@@ -211,7 +211,7 @@ Under $\mathsf{M}_2$ of *$M_2(\mathbb{C})$ Pauli Representation* the sector beco
 
 **Proposition (diagonalisability).** An element of the sector is diagonalisable exactly when it lies on the scalar line. Off that line the minimal polynomial is $(X-Q_t)^2$, of degree two, while the characteristic polynomial has the same two roots; the matrix is a single Jordan block.
 
-**Remark (not a determinantal variety).** The null cone is the determinantal variety of rank at most one, so the rank is a complete invariant of it. The spectral-degenerate stratum is not of that kind: it contains matrices of rank two (the invertibles of $\Sigma_{10}$), of rank one (the nilpotents) and of rank zero (the origin). Its defining equation is the discriminant, not a rank condition, and its strata are distinguished by the minimal polynomial and the scalar part rather than by the rank alone.
+**Remark (not a determinantal variety).** The null cone is the determinantal variety of rank at most one, so the rank is a complete invariant of it. The non-radial stratum is not of that kind: it contains matrices of rank two (the invertibles of $\Sigma_{10}$), of rank one (the nilpotents) and of rank zero (the origin). Its defining equation is the discriminant, not a rank condition, and its strata are distinguished by the minimal polynomial and the scalar part rather than by the rank alone.
 
 ## The Frame on the Sector
 

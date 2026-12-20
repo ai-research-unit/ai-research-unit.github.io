@@ -28,7 +28,7 @@ $$
 \lambda_{\pm}=Q_t\pm iB,\qquad B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2},
 $$
 
-with $B$ a fixed square root of $B^{2}$. The element is **Radial** when $B^{2}\neq0$ and **Non-Radial** when $B^{2}=0$. The degenerate locus is the **spectral-degenerate cone** $\mathcal S=\{B^{2}=0\}$.
+with $B$ a fixed square root of $B^{2}$. The element is **Radial** when $B^{2}\neq0$ and **Non-Radial** when $B^{2}=0$. The degenerate locus is the **non-radial cone** $\mathcal S=\{B^{2}=0\}$.
 
 **Remark (the sum and the product).** The two eigenvalues are determined by their sum $2Q_t$ and their product $N(X)$, and the predicate asks whether the product equals the square of half the sum. Two complex numbers with a given sum and product coincide exactly when the product equals the square of half the sum, and that is the condition $B^{2}=0$.
 
@@ -163,8 +163,8 @@ The square of the vector part on the plane is $-\lambda^{2}/4$, so the plane is 
 | $N(\tilde Q)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the $N$ norm |
 | $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the square of the vector part |
 | $\lambda_{\pm}=Q_t\pm iB$ | the two eigenvalues of an element |
-| spectral-regular | $B^{2}\neq0$ |
-| $\mathcal S=\{B^{2}=0\}$ | the spectral-degenerate cone |
+| radial | $B^{2}\neq0$ |
+| $\mathcal S=\{B^{2}=0\}$ | the non-radial cone |
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ | the two idempotents of the axis |
 | $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ | the plane, the carrier |
 | $S_\pm(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the ideals |

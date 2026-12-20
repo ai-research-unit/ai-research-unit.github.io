@@ -195,7 +195,7 @@ The unit is defective exactly when $s\neq0$, that is, exactly when its unipotent
 
 **The dual algebra is the two-dimensional local model of one Jordan block of the biquaternion defect.**
 
-In the biquaternion algebra $\mathbb{B}$, the spectral-degenerate cone is
+In the biquaternion algebra $\mathbb{B}$, the non-radial cone is
 
 $$
 \mathcal S=\{B^2=0\}, \qquad B^2=Q_x^2+Q_y^2+Q_z^2,
@@ -226,7 +226,7 @@ It contains the origin, which is scalar and semisimple, and the non-zero nilpote
 | centre $\mathbb{C}e_t$, scalar stratum $\vec Q=0$ | real axis $R\cdot1$, semisimple stratum $b=0$ |
 | nilpotent stratum $\vec Q\neq0$, $Q_t=0$ | nilpotent stratum $a=0$, $b\neq0$ |
 | unipotent stratum $\vec Q\neq0$, $Q_t\neq0$ | unipotent stratum $a\neq0$, $b\neq0$ |
-| spectral-degenerate cone $\mathcal S$, complex dimension $3$ | defective set $D$, real dimension $2$ |
+| non-radial cone $\mathcal S$, complex dimension $3$ | defective set $D$, real dimension $2$ |
 | eigenspace complex dimension $2$ | eigenspace real dimension $1$ |
 | Jordan type $(2,2)$ | Jordan type $(2)$ |
 | algebra generated: $\mathbb{C}[\vec Q]\cong\mathbb{C}[X]/(X^2)$ | algebra generated: $\mathbb{C}_{\mathrm{dln},R}\cong R[X]/(X^2)$ |
@@ -274,7 +274,7 @@ The polar decomposition $Q=ru\exp(s\varepsilon)$ exposes the defect as the parab
 - [Dual-Numbers Linear Representations](dual-numbers-linear-representations.html), for the regular representation.
 - [Radial and Non-Radial Splits in the Dual-Number Algebra](radial-and-non-radial-splits-in-the-dual-number-algebra.html), for the characteristic polynomial, the minimal polynomial dichotomy and the one-term decomposition.
 - [Relations between the Dual Norm and Non-Radiality](relations-between-the-dual-norm-and-non-radiality.html), for the comparison of the norm and the defect.
-- [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the three strata of the biquaternion spectral-degenerate cone.
+- [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the three strata of the biquaternion non-radial cone.
 - [Nilpotent Elements and the Jordan–Chevalley Decomposition](nilpotent-elements-and-the-jordan-chevalley-decomposition.html), for semisimplicity, defect and the additive decomposition.
 - [Modules over $k[x]$ and the Jordan Form](modules-over-kx-and-the-jordan-form.html), for the structure theorem behind the module picture.
 - Roger A. Horn and Charles R. Johnson, *Matrix Analysis* (2nd edition, Cambridge University Press, 2013), for the Jordan form and the geometric multiplicity.

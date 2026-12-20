@@ -15,7 +15,7 @@ $$
 \Sigma_{11}=\{N\neq0,B^{2}\neq0\},\quad \Sigma_{10}=\{N\neq0,B^{2}=0\},\quad \Sigma_{01}=\{N=0,B^{2}\neq0\},\quad \Sigma_{00}=\{N=0,B^{2}=0\},
 $$
 
-that is, with $\mathcal N=\{N=0\}$ the null cone and $\mathcal S=\{B^{2}=0\}$ the spectral-degenerate cone, $\Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S)$, $\Sigma_{10}=\mathcal S\setminus\mathcal N$, $\Sigma_{01}=\mathcal N\setminus\mathcal S$, $\Sigma_{00}=\mathcal N\cap\mathcal S$. The partition is by truth values, so it is exhaustive by construction; what needs a theorem is that the four truth values are four degeneration patterns of one quadratic, and that the cones are arranged as stated.
+that is, with $\mathcal N=\{N=0\}$ the null cone and $\mathcal S=\{B^{2}=0\}$ the non-radial cone, $\Sigma_{11}=\mathbb{B}\setminus(\mathcal N\cup\mathcal S)$, $\Sigma_{10}=\mathcal S\setminus\mathcal N$, $\Sigma_{01}=\mathcal N\setminus\mathcal S$, $\Sigma_{00}=\mathcal N\cap\mathcal S$. The partition is by truth values, so it is exhaustive by construction; what needs a theorem is that the four truth values are four degeneration patterns of one quadratic, and that the cones are arranged as stated.
 
 | Regime | Conditions | Spectrum | The element | Name |
 |---|---|---|---|---|
@@ -79,7 +79,7 @@ $$
 L_{\tilde Q}(\tilde X)=\tilde Q\tilde X,\qquad \mathrm{Sd}_{\tilde Q}(\tilde X)=\tilde Q\tilde X\tilde Q^{*},\qquad \mathrm{ad}_{\tilde Q}(\tilde X)=\tilde Q\tilde X-\tilde X\tilde Q,
 $$
 
-with $L$ the left multiplication, $\mathrm{Sd}$ the sandwich and $\mathrm{ad}$ the derivation. $L_{\tilde Q}$ is singular exactly on the null cone, of rank $2$ off the origin and $0$ at it; $\mathrm{Sd}_{\tilde Q}$ is singular exactly on the null cone, of rank $1$ off the origin and $0$ at it; $\mathrm{ad}_{\tilde Q}$ is nilpotent exactly on the spectral-degenerate cone, zero on the scalar line and of index $3$ elsewhere. The sandwich is singular exactly on the norm cone and the derivation is nilpotent exactly on the discriminant cone, so each measures one predicate and is blind to the other.
+with $L$ the left multiplication, $\mathrm{Sd}$ the sandwich and $\mathrm{ad}$ the derivation. $L_{\tilde Q}$ is singular exactly on the null cone, of rank $2$ off the origin and $0$ at it; $\mathrm{Sd}_{\tilde Q}$ is singular exactly on the null cone, of rank $1$ off the origin and $0$ at it; $\mathrm{ad}_{\tilde Q}$ is nilpotent exactly on the non-radial cone, zero on the scalar line and of index $3$ elsewhere. The sandwich is singular exactly on the norm cone and the derivation is nilpotent exactly on the discriminant cone, so each measures one predicate and is blind to the other.
 
 ### 6. Two unipotent motions, and the interval that decides their type
 

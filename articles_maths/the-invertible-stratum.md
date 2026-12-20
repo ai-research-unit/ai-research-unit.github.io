@@ -20,7 +20,7 @@ $$
 \langle\tilde Q\rangle_{\natural}=Q_t^2+B^2,\qquad B^2=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-a complex scalar; it is multiplicative and it decides invertibility. Its zero set is the **null cone** $\mathcal{N}$. The **spectral-degenerate cone** is $\mathcal{S}=\{B^2=0\}$. The product is the plain product, with unit $e_t$.
+a complex scalar; it is multiplicative and it decides invertibility. Its zero set is the **null cone** $\mathcal{N}$. The **non-radial cone** is $\mathcal{S}=\{B^2=0\}$. The product is the plain product, with unit $e_t$.
 
 The words are fixed as follows. A **stratum** is one of the two halves selected by the norm, as in the title of this article; a **stratum** is one of the four intersections $\Sigma_{ij}$ selected by the norm and the spectrum together, called a stratum in the spectral articles. The two uses are kept apart here. The **norm-one group** is $\mathbb{B}^{\times}_1=\{N=1\}$, called the **unit factor** in the polar articles; the word *unit* alone means an invertible element, an element of $\mathbb{B}^{\times}$. The two senses are kept apart, as in *Norm and Unitary Conventions*, §*The Unitary Convention*.
 
@@ -324,7 +324,7 @@ The spectrum does not split the stratum into two open halves. The Radial units f
 | $\mathbb{B}^{\times}=\{N\neq0\}$ | the invertible stratum, the group of invertibles |
 | $\mathbb{B}^{\times}_1=\{N=1\}$ | the norm-one group, the unit factor; $SL_2(\mathbb{C})$ |
 | $\mathcal{N}=\{N=0\}$ | the null cone, the non-invertible stratum |
-| $\mathcal{S}=\{B^2=0\}$ | the spectral-degenerate cone |
+| $\mathcal{S}=\{B^2=0\}$ | the non-radial cone |
 | $\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$ | the Radial units |
 | $\Sigma_{10}=\{N\neq0,\ B^2=0\}$ | the Non-Radial units |
 | $\Sigma_{10}^{\mathrm{s}}=\mathbb{C}^{\times}e_t$ | the scalar line |

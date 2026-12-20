@@ -10,7 +10,7 @@ $$
 \langle\tilde Q\rangle_{\natural}=Q_t^2+B^2,\qquad B^2=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-the stratum on which the quaternionic norm does not vanish and the vector square does. It is the difference of the spectral-degenerate cone and the null cone,
+the stratum on which the quaternionic norm does not vanish and the vector square does. It is the difference of the non-radial cone and the null cone,
 
 $$
 \Sigma_{10}=\mathcal S\setminus\mathcal N,
@@ -18,7 +18,7 @@ $$
 
 and it is one of the two **mixed** strata: the two strata on which the norm problem and the spectral problem give different answers. Its partner is $\Sigma_{01}=\mathcal N\setminus\mathcal S$; the two together are the witness that the problems are independent. The vocabulary, the two cones and the naming convention are those of *Invertibility and Non-Invertibility in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*. The opposite corner $\Sigma_{00}$ is treated in *The Non-Invertible Non-Radial Stratum: Nilpotent Elements* and $\Sigma_{01}$ in *The Non-Invertible Radial Stratum: Scaled Idempotent Elements*.
 
-Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. The null cone is $\mathcal N=\{N=0\}$; the spectral-degenerate cone is $\mathcal S=\{B^2=0\}$; **Non-Radial** means $B^2=0$, and it is a statement about the spectrum, not about diagonalisability.
+Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. The null cone is $\mathcal N=\{N=0\}$; the non-radial cone is $\mathcal S=\{B^2=0\}$; **Non-Radial** means $B^2=0$, and it is a statement about the spectrum, not about diagonalisability.
 
 **The name.** The elements of the stratum are $Q_tu$ with $u$ unipotent, $(u-e_t)^2=0$, so the stratum is the *unipotent line* over the punctured scalar line: it contains the unipotents and also their scalings $\digamma_{\mathrm{scl}} u$, which satisfy $(\tilde Q-\digamma_{\mathrm{scl}} e_t)^2=0$ rather than $(\tilde Q-e_t)^2=0$. The name is exact up to one potency. Each element is unipotent at exactly one potency, $\digamma_{\mathrm{ptc}}=1/Q_t$, equivalently at the one coefficient $\digamma_{\mathrm{scl}}=Q_t$, and at no other. That is the word of the title: the stratum is the set of **scaled unipotents**, the non-zero complex multiples of the unipotents, and the trivial unipotent $e_t$ is one of them, at $\digamma_{\mathrm{ptc}}=1$. The stratum contains $e_t$, the trivial unipotent, which is why it is not made of defective elements only. The four names are defined and compared in *The Invertible Radial Stratum: Apotent Elements*, §*The Name: Potent and Apotent*.
 
@@ -306,7 +306,7 @@ $$
 \tilde Q=e_t+\vec e_x+i\vec e_y,\qquad N=1,\qquad B^2=0,\qquad (\tilde Q-e_t)^2=0,
 $$
 
-a single Jordan block with eigenvalue $1$, and the identity $e_t$ itself, a semisimple unit with a repeated eigenvalue and no defect at all. Neither is a zero divisor; both lie on the spectral-degenerate cone. This is the half of the independence proof that the null cone cannot supply.
+a single Jordan block with eigenvalue $1$, and the identity $e_t$ itself, a semisimple unit with a repeated eigenvalue and no defect at all. Neither is a zero divisor; both lie on the non-radial cone. This is the half of the independence proof that the null cone cannot supply.
 
 **Vertex warning.** The singular locus of $\mathcal S$ is the scalar line, and $\Sigma_{10}$ contains all of it except the origin. The scalar part is semisimple. So $\mathcal S$, and this stratum in particular, is **not** the set of non-diagonalisable elements; that set is the union of the Jordan part and the nilpotent stratum. Non-Radiality is the vanishing of the discriminant, not the failure of diagonalisability.
 
@@ -482,7 +482,7 @@ The non-scalar Jordan part of the stratum has $\vec Q\neq0$ and $B^2=0$; it need
 | relation to the cones | $\Sigma_{10}=\mathcal S\setminus\mathcal N$; gradients independent on the Jordan part; singular on the scalar line; intersection and tangency only on $\Sigma_{00}$ |
 | place in the arrangement | the Jordan and scalar strata: units with a repeated eigenvalue |
 
-The stratum is the scaled unipotent stratum. It is the non-zero scalar cone over the unipotent elements, the complement of the nilpotent stratum inside the spectral-degenerate cone, and the degenerate half of the group of invertibles. Its elements are exactly the invertibles whose two eigenvalues are equal: invertibility survives, the spectral separation fails. It contains, in its scalar line, the identity and the whole singular locus of the spectral cone, and it is the sharpest reminder that Non-Radiality and non-diagonalisability are not the same property.
+The stratum is the scaled unipotent stratum. It is the non-zero scalar cone over the unipotent elements, the complement of the nilpotent stratum inside the non-radial cone, and the degenerate half of the group of invertibles. Its elements are exactly the invertibles whose two eigenvalues are equal: invertibility survives, the spectral separation fails. It contains, in its scalar line, the identity and the whole singular locus of the spectral cone, and it is the sharpest reminder that Non-Radiality and non-diagonalisability are not the same property.
 
 **In one line.**
 
@@ -499,7 +499,7 @@ A scaled unipotent is an **invertible** element whose spectrum is a single repea
 | $\Sigma_{ij}$ | the stratum with $i=1$ iff $\langle\tilde Q\rangle_{\natural}\neq0$, $j=1$ iff $B^2\neq0$ |
 | $\Sigma_{10}$ | the Invertible Non-Radial Stratum, this article |
 | $\mathcal N=\{N=0\}$ | the null cone of the quaternionic norm |
-| $\mathcal S=\{B^2=0\}$ | the spectral-degenerate cone |
+| $\mathcal S=\{B^2=0\}$ | the non-radial cone |
 | $\Sigma_{10}^{\mathrm{s}}=\mathbb{C}^\times e_t$ | the scalar line |
 | $\Sigma_{10}^{\mathrm{J}}$ | the Jordan part, $\vec\Pi_{\mathrm{nil}}\neq0$ |
 | $\vec\Pi_{\mathrm{nil}}$ | a pure nilpotent, $\vec\Pi_{\mathrm{nil}}^2=0$ |
@@ -518,7 +518,7 @@ A scaled unipotent is an **invertible** element whose spectrum is a single repea
 - [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](the-non-invertible-radial-stratum-scaled-idempotent-elements.html), for the partner mixed stratum $\Sigma_{01}$, the scaled idempotents.
 - [Invertibility and Non-Invertibility in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the null cone, its two strata and the group of invertibles.
 - [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the stratum as a whole: the equation, the three strata, the geometry and the Jordan basis.
-- [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the discriminant and the spectral-degenerate cone.
+- [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the discriminant and the non-radial cone.
 - [Relations between the N Norm and the Invertible and Radial Strata](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html), for the four strata and the comparison of the two cones.
 - [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the two zero-divisor classes and their status against the norm and the spectrum.
 - [The Product of Two Unipotent Elements and Its Spectrum](the-product-of-two-unipotent-elements-and-its-spectrum.html), for the product law on the Jordan part, its spectrum and the defective locus.

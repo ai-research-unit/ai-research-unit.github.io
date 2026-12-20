@@ -18,7 +18,7 @@ $$
 
 and it is the **generic** stratum: the open dense stratum in which both problems of the arrangement receive the positive answer. The other three strata are the mixed strata $\Sigma_{10}=\mathcal S\setminus\mathcal N$ and $\Sigma_{01}=\mathcal N\setminus\mathcal S$, and the doubly degenerate stratum $\Sigma_{00}=\mathcal N\cap\mathcal S$, treated in *The Invertible Non-Radial Stratum: Scaled Unipotent Elements*, *The Non-Invertible Radial Stratum: Scaled Idempotent Elements* and *The Non-Invertible Non-Radial Stratum: Nilpotent Elements*. The vocabulary, the two cones and the naming convention are those of *Invertibility and Non-Invertibility in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*.
 
-Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. The null cone is $\mathcal N=\{N=0\}$; the spectral-degenerate cone is $\mathcal S=\{B^2=0\}$; **regular** means non-zero: $\langle\tilde Q\rangle_{\natural}\neq0$ for the norm, $B^2\neq0$ for the spectrum.
+Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. The null cone is $\mathcal N=\{N=0\}$; the non-radial cone is $\mathcal S=\{B^2=0\}$; **regular** means non-zero: $\langle\tilde Q\rangle_{\natural}\neq0$ for the norm, $B^2\neq0$ for the spectrum.
 
 ## Definition and Characterisation
 
@@ -192,7 +192,7 @@ $$
 \boxed{\ \Sigma_{11}=\{(Q_t,\vec Q)\in\mathbb{C}\times\mathbb{C}^3:\ Q_t^2+B^2\neq0,\ B^2\neq0\},\qquad B^2=Q_x^2+Q_y^2+Q_z^2,\ }
 $$
 
-the two being the null cone and the spectral-degenerate cone. It is open, dense, connected, of complex dimension $4$ and real dimension $8$, and its complement has real codimension $2$ and measure zero (§*Geometry*).
+the two being the null cone and the non-radial cone. It is open, dense, connected, of complex dimension $4$ and real dimension $8$, and its complement has real codimension $2$ and measure zero (§*Geometry*).
 
 **Remark (not a cone).** The stratum is invariant under every non-zero complex scalar, since both conditions are homogeneous of degree two, but it is **not** a cone: the zero scalar sends every element to $0\notin\Sigma_{11}$, and there are no homogeneous equations whose common zero locus is the stratum — it is the *complement* of two cones, and complements of cones are not cones. It is a union of $\mathbb{C}^\times$-orbits: an open invariant set, not an algebraic cone. The other three strata are cones, with or without their apexes: $\Sigma_{00}$ is a cone through the origin, $\Sigma_{01}$ and $\Sigma_{10}$ are cones with the apex removed. Apotency is the one property of the arrangement that scaling can never produce, which is why its name has no shape.
 
@@ -1339,7 +1339,7 @@ An apotent element is invertible and Radial, semisimple with two distinct non-ze
 | $\Sigma_{10}$ | the Invertible Non-Radial Stratum, the scaled unipotent stratum |
 | $\Sigma_{00}$ | the Non-Invertible Non-Radial Stratum, the nilpotent stratum |
 | $\mathcal N=\{N=0\}$ | the null cone of the quaternionic norm |
-| $\mathcal S=\{B^2=0\}$ | the spectral-degenerate cone |
+| $\mathcal S=\{B^2=0\}$ | the non-radial cone |
 | $\mathbb{B}^\times=\{N\neq0\}$ | the group of invertibles |
 | $\lambda_\pm=Q_t\pm\beta$, $\beta=iB$ | the two eigenvalues |
 | $e_\pm=\tilde\Pi_{\mathrm{id},\pm}$ | the spectral idempotents, unique; the same pair in both notations |
@@ -1359,7 +1359,7 @@ An apotent element is invertible and Radial, semisimple with two distinct non-ze
 - [The Non-Invertible Radial Stratum: Scaled Idempotent Elements](the-non-invertible-radial-stratum-scaled-idempotent-elements.html), for $\Sigma_{01}$, the scaled idempotents.
 - [The Invertible Non-Radial Stratum: Scaled Unipotent Elements](the-invertible-non-radial-stratum-scaled-unipotent-elements.html), for $\Sigma_{10}$, the unipotents and the scalar line.
 - [Invertibility and Non-Invertibility in the Biquaternion Algebra](invertibility-and-non-invertibility-in-the-biquaternion-algebra.html), for the null cone, its strata and the group of invertibles.
-- [The Spectrum](the-spectrum-of-a-biquaternion.html), for the discriminant, the spectral criterion and the spectral-degenerate cone.
+- [The Spectrum](the-spectrum-of-a-biquaternion.html), for the discriminant, the spectral criterion and the non-radial cone.
 - [Relations between the N Norm and the Invertible and Radial Strata](relations-between-the-n-norm-and-the-invertible-and-radial-strata.html), for the four strata and the comparison of the two cones.
 - [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](idempotents-and-nilpotents-as-the-two-strata-of-the-zero-divisor-cone.html), for the two zero-divisor classes of the arrangement, their status table and the spectral split between them.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce corners and the minimal ideals.

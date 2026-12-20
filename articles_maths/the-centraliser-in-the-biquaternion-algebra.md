@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The centraliser of an element is the set of elements that commute with it. In the biquaternion algebra it is small and completely determined: for every non-central element it is the plane spanned by $e_t$ and the element itself, of complex dimension two, and its algebra type changes with the discriminant, $\mathbb{C}\times\mathbb{C}$ off the spectral-degenerate cone and the dual numbers on it. The central element is the single exception, and it lies on that same cone: there the centraliser is the whole algebra.
+The centraliser of an element is the set of elements that commute with it. In the biquaternion algebra it is small and completely determined: for every non-central element it is the plane spanned by $e_t$ and the element itself, of complex dimension two, and its algebra type changes with the discriminant, $\mathbb{C}\times\mathbb{C}$ off the non-radial cone and the dual numbers on it. The central element is the single exception, and it lies on that same cone: there the centraliser is the whole algebra.
 
 The article is the intrinsic half of the element's theory. It gives the centraliser, its type, the double centraliser and the dimension count, and it supplies the uniqueness proof of *The Semisimple–Nilpotent Split of a Biquaternion*: the two parts of the split are polynomials in the element, hence lie in a commutative centraliser, hence commute.
 
@@ -25,7 +25,7 @@ Two elementary facts are used below.
 
 ## The Three Cases
 
-**The order is by the discriminant, and centrality refines the degenerate side.** The first case is $B^2\neq0$, the Radial case. The second and the third are the two halves of $B^2=0$: the central case $\vec Q=0$, and the non-central case $\vec Q\neq0$. The central element is therefore a particular case of the spectral-degenerate cone, the scalar line, not a fourth case beside it. In every case the centraliser contains $\mathbb{C}[\tilde Q]=\operatorname{span}\{e_t,\tilde Q\}$; its dimension is two off the centre and four at the centre, and its type off the centre is decided by the discriminant.
+**The order is by the discriminant, and centrality refines the degenerate side.** The first case is $B^2\neq0$, the Radial case. The second and the third are the two halves of $B^2=0$: the central case $\vec Q=0$, and the non-central case $\vec Q\neq0$. The central element is therefore a particular case of the non-radial cone, the scalar line, not a fourth case beside it. In every case the centraliser contains $\mathbb{C}[\tilde Q]=\operatorname{span}\{e_t,\tilde Q\}$; its dimension is two off the centre and four at the centre, and its type off the centre is decided by the discriminant.
 
 **First case: Radial, $B^2\neq0$.** Then the minimal polynomial of $\tilde Q$ is
 
@@ -41,7 +41,7 @@ $$
 
 of complex dimension two. The isomorphism is the pair of evaluations at the two eigenvalues, $\tilde X\mapsto(\tilde X(\lambda_+),\tilde X(\lambda_-))$.
 
-**Second case: Non-Radial and central, $B^2=0$ and $\vec Q=0$.** The condition $\vec Q=0$ is exactly $\tilde Q=Q_te_t$, with $Q_t$ arbitrary: this is the whole scalar line, the vertex of the spectral-degenerate cone, and it contains the origin. The element is central, so it commutes with everything:
+**Second case: Non-Radial and central, $B^2=0$ and $\vec Q=0$.** The condition $\vec Q=0$ is exactly $\tilde Q=Q_te_t$, with $Q_t$ arbitrary: this is the whole scalar line, the vertex of the non-radial cone, and it contains the origin. The element is central, so it commutes with everything:
 
 $$
 C(\tilde Q)=\mathbb{B},\qquad C(C(\tilde Q))=\mathbb{C}e_t .

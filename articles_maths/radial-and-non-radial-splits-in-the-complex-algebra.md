@@ -186,7 +186,7 @@ Every element of $\mathbb{C}$ is semisimple. The minimal polynomial is $X-t$ on 
 | $\lambda_\pm=t\pm ib$ | the eigenvalues |
 | $\sigma(z)$ | the spectrum |
 | $m_z(X)$ | the minimal polynomial: $X-t$ if $b=0$, $(X-t)^2+b^2$ if $b\neq0$ |
-| $\mathbb{R}$ | the real axis, the spectral-degenerate set |
+| $\mathbb{R}$ | the real axis, the non-radial set |
 | $\Sigma_{11},\Sigma_{10},\Sigma_{00}$ | the spectral strata, defined in *The three strata of the Complex Algebra* |
 
 ## Further Reading

@@ -186,7 +186,7 @@ The biquaternion algebra $M_2(\mathbb{C})$ has a genuine defective cone at $B^{2
 | $E_\lambda=\{v:\breve Qv=\lambda v\}$ | the eigenspace |
 | $\mathbb{C}\cdot1=\{Q_\mathrm{vect}=0\}=\{Q_{\mathrm{id},+}=Q_{\mathrm{id},-}\}$ | the scalar line |
 | $Q_{\mathrm{id},+}Q_{\mathrm{id},-}=Q_\mathrm{sc}^{2}-Q_\mathrm{vect}^{2}$ | the reduced norm |
-| $\mathcal{S}=\{B^{2}=0\}$ | the biquaternion spectral-degenerate cone |
+| $\mathcal{S}=\{B^{2}=0\}$ | the biquaternion non-radial cone |
 
 ## Further Reading
 

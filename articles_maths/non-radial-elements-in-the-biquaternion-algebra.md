@@ -192,7 +192,7 @@ On the scalar line $\vec Q=0$, the minimal polynomial is $X-Q_t$ and the element
 | $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ | the biquaternion algebra |
 | $\tilde Q=Q_te_t+\vec Q$ | an element |
 | $B^2=Q_x^2+Q_y^2+Q_z^2$ | the discriminant square |
-| $B=0$ | the spectral-degenerate condition |
+| $B=0$ | the non-radial condition |
 | $\mathcal{S}=\{B=0\}$ | the discriminant cone |
 | $V=\vec Q$, $V^2=0$ | the square-zero vector part on the cone |
 | $p_{\tilde Q}(X)=(X-Q_t)^2$ | the characteristic polynomial |

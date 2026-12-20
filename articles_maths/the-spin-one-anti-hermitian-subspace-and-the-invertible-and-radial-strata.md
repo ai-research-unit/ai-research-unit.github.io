@@ -48,7 +48,7 @@ $$
 *Proof.* The three vector squares cancel in the subtraction.
 
 **Definition (the two predicates).** An element is **Invertible** when $N(\tilde Q)\neq0$ and **Radial** when $B^{2}(\tilde Q)\neq0$. The
-zero loci are the **null cone** $\mathcal N=\{N=0\}$ and the **spectral-degenerate cone** $\mathcal S=\{B^{2}=0\}$.
+zero loci are the **null cone** $\mathcal N=\{N=0\}$ and the **non-radial cone** $\mathcal S=\{B^{2}=0\}$.
 
 **Definition (the four strata).** For $i,j\in\{0,1\}$ the stratum $\Sigma_{ij}$ is the set of elements with $N\neq0$ if $i=1$ and $N=0$ if $i=0$,
 and with $B^{2}\neq0$ if $j=1$ and $B^{2}=0$ if $j=0$.
@@ -379,7 +379,7 @@ carriers it is the only one that meets all four strata.
 | $N(\tilde Q)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the norm, the first predicate |
 | $B^{2}(\tilde Q)=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the square of the vector part, the second predicate |
 | $N-B^{2}=Q_t^{2}$ | the difference of the two conditions |
-| $\mathcal N$, $\mathcal S$ | the null cone and the spectral-degenerate cone |
+| $\mathcal N$, $\mathcal S$ | the null cone and the non-radial cone |
 | $\Sigma_{ij}$ | the stratum with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
 | $\Sigma_{10}^{\mathrm{s}}$ | the scalar stratum of $\Sigma_{10}$ |
 | $\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$ | the vector part, the carrier, real dimension $3$ |

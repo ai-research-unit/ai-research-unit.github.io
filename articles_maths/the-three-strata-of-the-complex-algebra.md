@@ -109,11 +109,11 @@ $$
 
 *Proof.* This is the theorem of *Radial and Non-Radial Splits in the Complex Algebra*, §*Eigenspaces and Semisimplicity*.
 
-**Corollary (no defective stratum).** The spectral-degenerate set $\Sigma_{10}\cup\Sigma_{00}=\mathbb{R}$ contains no defective element and no non-zero nilpotent element. The partition into strata is not refined by the Jordan type.
+**Corollary (no defective stratum).** The non-radial set $\Sigma_{10}\cup\Sigma_{00}=\mathbb{R}$ contains no defective element and no non-zero nilpotent element. The partition into strata is not refined by the Jordan type.
 
 *Proof.* Every element of the real axis is a scalar $tI$; its minimal polynomial is $X-t$ or $X$, of degree one, hence semisimple. A nilpotent element of a field is zero, so there is no non-zero nilpotent element.
 
-**Remark (the contrast).** In the biquaternion algebra the spectral-degenerate cone splits into three strata, the scalar, the nilpotent and the unipotent, and the last two are defective. The complex case has no such splitting: the spectral-degenerate set is the real axis, all of it is scalar, and all of it is semisimple. This is why the complex algebra has three strata and no defectivity refinement, while the biquaternion algebra has four strata and six strata.
+**Remark (the contrast).** In the biquaternion algebra the non-radial cone splits into three strata, the scalar, the nilpotent and the unipotent, and the last two are defective. The complex case has no such splitting: the non-radial set is the real axis, all of it is scalar, and all of it is semisimple. This is why the complex algebra has three strata and no defectivity refinement, while the biquaternion algebra has four strata and six strata.
 
 ## Closure and Dimension
 
@@ -157,7 +157,7 @@ The two predicates $M\neq0$ and $B\neq0$ cut the complex algebra into four strat
 
 The doubly regular stratum is the complement of the real axis, open and dense, with two connected components, the upper and lower half-planes. Every element is invertible with two distinct eigenvalues and the distinguished eigenbasis $(1,-i),(1,i)$. The stratum $\Sigma_{10}$ is the punctured real axis, two open rays; every element is a real unit, its spectrum is a singleton, its minimal polynomial is $X-t$, and every basis is an eigenbasis. The stratum $\Sigma_{00}$ is the origin, the only non-invertible, the only modulus-degenerate element and the only point at which both predicates fail.
 
-The closures are $\overline{\Sigma_{11}}=\mathbb{C}$, $\overline{\Sigma_{10}}=\mathbb{R}$ and $\overline{\Sigma_{00}}=\{0\}$, and they are ordered by inclusion; the partition is a stratification of dimensions $2$, $1$ and $0$. There is no defective stratum: every element is semisimple, and the spectral-degenerate set, the real axis, consists of scalar semisimple elements. The absence of nilpotent and unipotent strata is the field property of $\mathbb{C}$, and it is the structural difference between this three-stratum case and the four-stratum biquaternion case.
+The closures are $\overline{\Sigma_{11}}=\mathbb{C}$, $\overline{\Sigma_{10}}=\mathbb{R}$ and $\overline{\Sigma_{00}}=\{0\}$, and they are ordered by inclusion; the partition is a stratification of dimensions $2$, $1$ and $0$. There is no defective stratum: every element is semisimple, and the non-radial set, the real axis, consists of scalar semisimple elements. The absence of nilpotent and unipotent strata is the field property of $\mathbb{C}$, and it is the structural difference between this three-stratum case and the four-stratum biquaternion case.
 
 ## Summary of Notation
 

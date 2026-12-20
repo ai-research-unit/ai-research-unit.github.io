@@ -384,7 +384,7 @@ The older articles are not maintained. A factual correction is made to an entry.
 | $\tilde Q=\sum_{\imath} Q_{\imath} e_{\imath}$ | a general element, with complex coefficients $Q_{\imath}$ |
 | $\langle\tilde Q\rangle_{\natural}=\sum_{\imath} Q_{\imath}^{2}$ | the quaternionic norm, the form that carries the interval |
 | $\tilde Q^{*}$ | the Hermitian conjugation, the anti-automorphism of the plain product |
-| $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}$ | the N norm, the form whose vanishing is N degeneracy |
+| $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}$ | the N norm, the form whose vanishing is non-invertibility |
 | $\mathbb{B}_{\Phi}$, $\mathbb{B}_{\Psi}$ | the material and the informational sectors, the anti-Hermitian and the Hermitian halves |
 | $\tilde{Ϛ}_{\Psi}$ | the state element, Hermitian and normalised by $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$ (trace one in the $2\times2$ image) |
 | $\tilde\Pi_{\mathrm{id}}$ | an idempotent; a rank-one Hermitian idempotent is a pure state |

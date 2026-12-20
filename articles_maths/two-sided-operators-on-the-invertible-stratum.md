@@ -475,7 +475,7 @@ The weights add. For the rotor, $\Delta_{\mathrm{rep}}(\tilde u_{\mathrm r})$ ha
 
 For a pure non-central factor the eigenvalue $1$ occurs twice in the list; for the scale the value $\varrho^{2}$ occurs four times, and for the phase the value $1$ occurs four times.
 
-The whole section assumes $B\neq0$. When $B=0$ and $\vec Q\neq0$, $L_{\tilde Q}$ is defective, with two Jordan blocks of size two, the common eigenbasis of $L_{\tilde Q}$ and $R_{\tilde Q^{*}}$ does not exist, and the spectral formula is unavailable; the two-sided operator itself remains defined. This is the degenerate case of *The Spectrum of a Biquaternion*, §*The Degenerate Case: The Spectral-Degenerate Cone*.
+The whole section assumes $B\neq0$. When $B=0$ and $\vec Q\neq0$, $L_{\tilde Q}$ is defective, with two Jordan blocks of size two, the common eigenbasis of $L_{\tilde Q}$ and $R_{\tilde Q^{*}}$ does not exist, and the spectral formula is unavailable; the two-sided operator itself remains defined. This is the degenerate case of *The Spectrum of a Biquaternion*, §*The Degenerate Case: The Non-Radial Cone*.
 
 ### The Doubling Rule
 

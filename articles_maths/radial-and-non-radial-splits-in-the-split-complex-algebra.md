@@ -91,7 +91,7 @@ $$
 
 ## The Spectral Criterion
 
-**Definition (Radial and degenerate).** The element $q$ is **Radial** if $b\neq0$ and **Non-Radial** if $b=0$. The **spectral-degenerate locus** is therefore the real axis
+**Definition (Radial and degenerate).** The element $q$ is **Radial** if $b\neq0$ and **Non-Radial** if $b=0$. The **non-radial locus** is therefore the real axis
 
 $$
 \mathcal{S}=\{q:\ b=0\}=\mathbb{R}.
@@ -206,7 +206,7 @@ The comparison isolates the plane: in $\mathbb{C}$ the eigenvalues leave $\mathb
 | $\lambda_\pm=t\pm b$ | the eigenvalues |
 | $\sigma(q)$ | the spectrum |
 | $E_\lambda=\ker L_{q-\lambda}$ | the eigenspace |
-| $\mathcal{S}=\{b=0\}=\mathbb{R}$ | the spectral-degenerate locus |
+| $\mathcal{S}=\{b=0\}=\mathbb{R}$ | the non-radial locus |
 | $m_q$ | the minimal polynomial of $q$ |
 
 ## Further Reading

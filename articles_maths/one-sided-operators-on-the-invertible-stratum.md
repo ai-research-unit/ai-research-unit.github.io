@@ -220,7 +220,7 @@ $$
 
 The two values are distinct exactly when $B\neq0$. In that case the $\lambda_+$-eigenspace is the two-dimensional right ideal $\tilde\Pi_{\mathrm{id},+}\mathbb{B}$, with basis $(\tilde\Pi_{\mathrm{id},+},\vec\Pi_{\mathrm{nil},-})$, and the $\lambda_-$-eigenspace is $\tilde\Pi_{\mathrm{id},-}\mathbb{B}$, with basis $(\vec\Pi_{\mathrm{nil},+},\tilde\Pi_{\mathrm{id},-})$.
 
-When $B=0$ the construction is unavailable: there is no eigenbasis singled out by $\tilde Q$, the two nilpotents are not defined from $\tilde Q$, and $L_{\tilde Q}$ is not diagonal in any Peirce basis. This is the degenerate case of *The Spectrum of a Biquaternion*, §*The Degenerate Case: The Spectral-Degenerate Cone*.
+When $B=0$ the construction is unavailable: there is no eigenbasis singled out by $\tilde Q$, the two nilpotents are not defined from $\tilde Q$, and $L_{\tilde Q}$ is not diagonal in any Peirce basis. This is the degenerate case of *The Spectrum of a Biquaternion*, §*The Degenerate Case: The Non-Radial Cone*.
 
 ### The Two Chiral Spinor Spaces
 

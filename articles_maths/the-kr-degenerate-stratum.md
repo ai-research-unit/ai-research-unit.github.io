@@ -157,7 +157,7 @@ The line $\mathbb{C}(e_t+i\vec u)$ is the line of the idempotent, and it is a mi
 
 **Corollary (the algebraic status).** Every non-zero point of $\mathcal K_{\mathrm d}$ is a zero divisor, and the origin is neither an invertible element nor a zero divisor. The algebraic norm vanishes identically on $\mathcal K_{\mathrm d}$.
 
-**Remark (not the nilpotent cone).** The doubly null set and the nilpotent cone $\{\tilde Q:\tilde Q^2=0\}$ both have real dimension $4$, and they are different cones: $e_t+i\vec e_x$ is doubly null and its square is $2e_t+2i\vec e_x\neq0$, while a non-zero nilpotent has $Q_t=0$ and therefore is not in $\mathcal K$. Their intersection is the origin. The nilpotent cone is the intersection $\mathcal N\cap\mathcal S$ of the algebraic null cone with the spectral-degenerate cone, and the doubly null set is the intersection $\mathcal N\cap\mathcal K$ of the algebraic null cone with the Krein null set; the two intersections are computed from different second conditions.
+**Remark (not the nilpotent cone).** The doubly null set and the nilpotent cone $\{\tilde Q:\tilde Q^2=0\}$ both have real dimension $4$, and they are different cones: $e_t+i\vec e_x$ is doubly null and its square is $2e_t+2i\vec e_x\neq0$, while a non-zero nilpotent has $Q_t=0$ and therefore is not in $\mathcal K$. Their intersection is the origin. The nilpotent cone is the intersection $\mathcal N\cap\mathcal S$ of the algebraic null cone with the non-radial cone, and the doubly null set is the intersection $\mathcal N\cap\mathcal K$ of the algebraic null cone with the Krein null set; the two intersections are computed from different second conditions.
 
 ## The Isotropic Invertibles
 
@@ -185,7 +185,7 @@ is surjective. On $\mathcal K_{\mathrm d}$ it is identically zero.
 
 **Corollary (the two strata are not separated by the metric).** Both strata lie in the single orbit $\mathcal K\setminus\{0\}$ of $\mathrm{U}(1,3)$; the isometry group moves a point of $\mathcal K_{\mathrm d}$ to a point of $\mathcal K_{\mathrm u}$. The stratum is an invariant of the algebra, not of the form.
 
-**Remark (the spectral locus).** The spectral-degenerate cone $\mathcal S=\{B^2=0\}$ meets $\mathcal K$ in the origin together with a real cone of dimension $5$, contained in $\mathcal K_{\mathrm u}$: in the parametrisation, $B^2(W)=0$ on $S^5$ is a set of real dimension $3$, and $\mathbb{C}^{\times}$ adds two. Every non-zero point of that intersection is invertible. Nothing in the Krein split depends on it, and it is recorded only because the inner derivation $\mathrm{ad}_{\tilde Q}$ is nilpotent exactly on $\mathcal S$.
+**Remark (the spectral locus).** The non-radial cone $\mathcal S=\{B^2=0\}$ meets $\mathcal K$ in the origin together with a real cone of dimension $5$, contained in $\mathcal K_{\mathrm u}$: in the parametrisation, $B^2(W)=0$ on $S^5$ is a set of real dimension $3$, and $\mathbb{C}^{\times}$ adds two. Every non-zero point of that intersection is invertible. Nothing in the Krein split depends on it, and it is recorded only because the inner derivation $\mathrm{ad}_{\tilde Q}$ is nilpotent exactly on $\mathcal S$.
 
 ## Multiplication and Inversion
 

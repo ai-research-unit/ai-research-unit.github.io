@@ -49,7 +49,7 @@ symmetric and complex-bilinear.
 *Proof.* The difference is the subtraction of two sums of squares. The polar form is the usual polarisation of a quadratic form.
 
 **Definition (the two predicates).** An element is **Invertible** when $N(\tilde Q)\neq0$ and **Radial** when $B^{2}(\tilde Q)\neq0$.
-The zero loci are the **null cone** $\mathcal N=\{N=0\}$ and the **spectral-degenerate cone** $\mathcal S=\{B^{2}=0\}$.
+The zero loci are the **null cone** $\mathcal N=\{N=0\}$ and the **non-radial cone** $\mathcal S=\{B^{2}=0\}$.
 
 **Definition (the four strata).** For $i,j\in\{0,1\}$ the stratum $\Sigma_{ij}$ is the set of elements with $N\neq0$ if $i=1$ and $N=0$ if $i=0$,
 and with $B^{2}\neq0$ if $j=1$ and $B^{2}=0$ if $j=0$.
@@ -136,7 +136,7 @@ is the cleanest inhabitant of $\Sigma_{01}$, and the stratum is named for the pa
 *Proof.* The origin is the point $\lambda=0$, where both forms vanish, and it is the only point of the plane where $B^{2}$ vanishes.
 
 **Remark (the plane is null and its apex is the only doubly degenerate point).** The whole plane lies in the null cone, and one point of it lies in
-the spectral-degenerate cone. The two cones meet the plane in a line and in a point, and the point is the origin of the line.
+the non-radial cone. The two cones meet the plane in a line and in a point, and the point is the origin of the line.
 
 **The intersections in one table.**
 
@@ -415,7 +415,7 @@ axis.
 | $N(\tilde Q)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the norm, the first predicate |
 | $B^{2}(\tilde Q)=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the square of the vector part, the second predicate |
 | $B(X,Y)$ | the polar form of the norm, $\tfrac12\bigl(N(X+Y)-N(X)-N(Y)\bigr)$ |
-| $\mathcal N$, $\mathcal S$ | the null cone and the spectral-degenerate cone |
+| $\mathcal N$, $\mathcal S$ | the null cone and the non-radial cone |
 | $\Sigma_{ij}$ | the stratum with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
 | $\vec u_{\mathrm r}$, $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ | a unit real axis and an oriented orthonormal pair completing it |
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec u_{\mathrm r})=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ | the two idempotents of the axis |

@@ -135,5 +135,5 @@ Conventions follow *Algebra and Element Conventions* and *Operator and Calculus 
 - [The Topology of $\mathbb{C}^4$](the-topology-of-c4.html), for the sphere and the ball.
 - [The Compactifications of $\mathbb{C}^4$](the-compactifications-of-c4.html), for the role of the Hopf map in the projective compactification.
 - [The Complex Projective Space $\mathbb{CP}^3$](the-complex-projective-space-cp3.html), for the base of the Hopf map.
-- [The Quaternionic Structure on $\mathbb{C}^4$](the-quaternionic-structure-on-c4.html), for the quaternionic fibration.
+- [Quaternion Geometry](quaternion-geometry.html), for the quaternionic Hopf fibration.
 - [The Unit Sphere and the Hopf Fibration](the-unit-sphere-and-the-hopf-fibration.html), for the dimension-two analogue.

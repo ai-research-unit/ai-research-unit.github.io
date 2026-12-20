@@ -63,7 +63,7 @@ and substituting $N=Q_t^{2}+B^{2}$ gives $4Q_t^{2}-4Q_t^{2}-4B^{2}$.
 **Corollary (the spectral predicate is the coincidence of the eigenvalues).** $B^{2}(\tilde Q)=0$ exactly when the two eigenvalues coincide.
 
 **Definition (the two predicates and the four strata).** An element is **Invertible** when $N(\tilde Q)\neq0$ and **Radial** when
-$B^{2}(\tilde Q)\neq0$. The zero loci are the **null cone** $\mathcal N=\{N=0\}$ and the **spectral-degenerate cone** $\mathcal S=\{B^{2}=0\}$. For
+$B^{2}(\tilde Q)\neq0$. The zero loci are the **null cone** $\mathcal N=\{N=0\}$ and the **non-radial cone** $\mathcal S=\{B^{2}=0\}$. For
 $i,j\in\{0,1\}$ the stratum $\Sigma_{ij}$ is the set of elements with $N\neq0$ if $i=1$, and with $B^{2}\neq0$ if $j=1$.
 
 | sector | conditions | name |
