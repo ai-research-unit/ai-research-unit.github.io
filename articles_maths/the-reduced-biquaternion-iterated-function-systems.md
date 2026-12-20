@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ of basis $1,i,j,ij$, with element $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}=Q_{+}\Pi_++Q_{-}\Pi_-$ in the two central idempotents and with the topological norm $\langle \breve Q\rangle_{\mathrm{ts}*}=|Q_{\blacktriangle}|^{2}+|Q_{\blacktriangledown}|^{2}=\tfrac12(|Q_{+}|^{2}+|Q_{-}|^{2})$. An **iterated function system** of the algebra is a finite family of contractions of the algebra, and the article describes the geometry of those systems.
+The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ of basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, with element $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}=Q_{+}\Pi_++Q_{-}\Pi_-$ in the two central idempotents and with the topological norm $\langle \breve Q\rangle_{\mathrm{ts}*}=|Q_{\blacktriangle}|^{2}+|Q_{\blacktriangledown}|^{2}=\tfrac12(|Q_{+}|^{2}+|Q_{-}|^{2})$. An **iterated function system** of the algebra is a finite family of contractions of the algebra, and the article describes the geometry of those systems.
 
 The algebra forces three simplifications and one structural fact. The simplifications: an affine map of the algebra is a pair of complex affine maps, one on each idempotent coordinate, because the two-sided maps $\breve Q\mapsto P\,\breve Q\,Q+R$ act diagonally and their linear parts are the pair of the two products $pq$ and $p'q'$ of the idempotent coordinates; the operator norm of the left multiplication is the larger of the two moduli, $\lVert L_{\breve Q}\rVert=\max(|Q_{+}|,|Q_{-}|)$, so that the contraction and similarity criteria are read from the two complex multipliers; and the square is invertible in the strongest sense, having four inverse branches generically and no element without a square root. The structural fact: a system of generators acts coordinatewise with the honest single index of the algebra, so the attractor is the matched set of the pairs coded by the same sequence of generators, a graph-like subset of the product of the two coordinate attractors, a picture developed in *The Idempotent Decomposition and the Split Fractal*.
 
@@ -50,9 +50,9 @@ the maximum of the moduli of the two idempotent coordinates; in terms of the top
 
 ## Similarities and the Similarity Dimension
 
-**Proposition (the similarity criterion).** The linear map with multipliers $(\alpha,\beta)$ is a similarity of the algebra exactly when $|\alpha|=|\beta|$, and then its ratio is $|\alpha|$. In particular the left multiplication by $\breve Q$ is a similarity exactly when $|Q_{+}|=|Q_{-}|$, and then its ratio is $|Q_{+}|$; the elements with $|Q_{+}|=|Q_{-}|$ include the central complex scalars and the purely hyperbolic multiples $t\,j$ with $t$ real.
+**Proposition (the similarity criterion).** The linear map with multipliers $(\alpha,\beta)$ is a similarity of the algebra exactly when $|\alpha|=|\beta|$, and then its ratio is $|\alpha|$. In particular the left multiplication by $\breve Q$ is a similarity exactly when $|Q_{+}|=|Q_{-}|$, and then its ratio is $|Q_{+}|$; the elements with $|Q_{+}|=|Q_{-}|$ include the central complex scalars and the purely hyperbolic multiples $t\,i\vec u_{\mathrm r}$ with $t$ real.
 
-**Proof.** A real-linear map of a Euclidean space is a similarity exactly when its two singular values coincide; the map is diagonal in the idempotent coordinates with entries $\alpha,\beta$, so its singular values are $|\alpha|$ and $|\beta|$. For the left multiplication by $\breve Q$ the entries are $Q_{+}$ and $Q_{-}$, and for $\breve Q=t\,j$ with $t$ real the coordinates are $Q_{+}=t$ and $Q_{-}=-t$, of equal modulus.
+**Proof.** A real-linear map of a Euclidean space is a similarity exactly when its two singular values coincide; the map is diagonal in the idempotent coordinates with entries $\alpha,\beta$, so its singular values are $|\alpha|$ and $|\beta|$. For the left multiplication by $\breve Q$ the entries are $Q_{+}$ and $Q_{-}$, and for $\breve Q=t\,i\vec u_{\mathrm r}$ with $t$ real the coordinates are $Q_{+}=t$ and $Q_{-}=-t$, of equal modulus.
 
 **Theorem (the similarity dimension).** Let the system have $m$ generators, each a similarity of the algebra of ratio $r_{i}<1$ with the same ratio in the two coordinates. Then the attractor is a self-similar set, and under the open set condition its Hausdorff dimension is the unique $s$ with
 
@@ -112,7 +112,7 @@ An affine map of the reduced biquaternion algebra is the pair of two complex aff
 
 | Symbol | Meaning |
 |---|---|
-| $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}=Q_{+}\Pi_++Q_{-}\Pi_-$ | the element and its coordinates |
+| $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}=Q_{+}\Pi_++Q_{-}\Pi_-$ | the element and its coordinates |
 | $\langle \breve Q\rangle_{\mathrm{ts}*}=\tfrac12(\lvert Q_{+}\rvert^{2}+\lvert Q_{-}\rvert^{2})$ | the topological norm of the algebra |
 | $P\,\breve Q\,Q=(p\,q\,Q_{+})\Pi_++(p'q'Q_{-})\Pi_-$ | the diagonal two-sided multiplication |
 | $\lVert L_{\breve Q}\rVert=\max(\lvert Q_{+}\rvert,\lvert Q_{-}\rvert)$ | the operator norm |

@@ -46,10 +46,10 @@ $$
 The definition is the one of the source, written there with the two complex parts,
 
 $$
-A\ast B=\operatorname{Fold}\bigl((\operatorname{circ}(A_{1,i})+j\operatorname{circ}(A_{j,k}))\operatorname{Vec}(B)\bigr),
+A\ast B=\operatorname{Fold}\bigl((\operatorname{circ}(A_{1,i})+i\vec u_{\mathrm r}\operatorname{circ}(A_{j,k}))\operatorname{Vec}(B)\bigr),
 $$
 
-and the two forms agree because $\operatorname{circ}(A)=\operatorname{circ}(A_{1,i})+j\operatorname{circ}(A_{j,k})$. The product is $\mathbb{B}_{\mathrm{red}}$-bilinear: it is linear in each slot over the commutative algebra.
+and the two forms agree because $\operatorname{circ}(A)=\operatorname{circ}(A_{1,i})+i\vec u_{\mathrm r}\operatorname{circ}(A_{j,k})$. The product is $\mathbb{B}_{\mathrm{red}}$-bilinear: it is linear in each slot over the commutative algebra.
 
 **Remark (the product is not commutative).** The algebra of the entries is commutative, but the block circulant matrix is a matrix over that algebra, and matrix multiplication over a commutative ring need not commute. Let $n_1=n_2=n_4=2$, $n_3=2$, and let $A$ and $B$ have only the first frontal slice nonzero:
 
@@ -127,7 +127,7 @@ where $\mathbf 1$ is the $n_3\times1$ column of ones. The identity is the transf
 
 ## The Idempotent Reduction
 
-Write $A=A_{(1)}\Pi_++A_{(2)}\Pi_-$ and $B=B_{(1)}\Pi_++B_{(2)}\Pi_-$, with $\Pi_\pm=\frac12(1\pm j)$ and $\Pi_+\Pi_-=0$, $\Pi_\pm^2=\Pi_\pm$. Since the t-product is $\mathbb{B}_{\mathrm{red}}$-bilinear and the idempotents are orthogonal,
+Write $A=A_{(1)}\Pi_++A_{(2)}\Pi_-$ and $B=B_{(1)}\Pi_++B_{(2)}\Pi_-$, with $\Pi_\pm=\frac12(1\pm i\vec u_{\mathrm r})$ and $\Pi_+\Pi_-=0$, $\Pi_\pm^2=\Pi_\pm$. Since the t-product is $\mathbb{B}_{\mathrm{red}}$-bilinear and the idempotents are orthogonal,
 
 $$
 A\ast B=(A_{(1)}\ast B_{(1)})\Pi_++(A_{(2)}\ast B_{(2)})\Pi_-,

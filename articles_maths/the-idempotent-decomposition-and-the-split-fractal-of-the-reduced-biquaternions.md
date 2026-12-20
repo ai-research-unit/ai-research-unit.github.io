@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ of basis $1,i,j,ij$, and its two idempotents $\Pi_{\pm}=\tfrac12(1\pm j)$ satisfy
+The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ of basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, and its two idempotents $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ satisfy
 
 $$
 \Pi_++\Pi_-=1,\qquad \Pi_+\Pi_-=0,\qquad \Pi_+^{2}=\Pi_+,\qquad \Pi_-^{2}=\Pi_-,
@@ -130,7 +130,7 @@ The idempotent decomposition of the reduced biquaternion algebra is a direct sum
 
 | Symbol | Meaning |
 |---|---|
-| $\Pi_{\pm}=\tfrac12(1\pm j)$ | the two central idempotents |
+| $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the two central idempotents |
 | $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$ | the global decomposition |
 | $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ | the element and its idempotent coordinates |
 | $f_{i}(Q_{+},Q_{-})=(f_{i}^{+}(Q_{+}),f_{i}^{-}(Q_{-}))$ | a generator of a system, a pair of complex maps |

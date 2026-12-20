@@ -39,7 +39,7 @@ $$
 
 **An element is invertible exactly when its norm does not vanish, equivalently when neither idempotent coordinate vanishes.**
 
-**Theorem (the criterion).** For $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ the following are equivalent:
+**Theorem (the criterion).** For $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ the following are equivalent:
 
 1. $\breve Q$ is invertible, that is, there is $\breve Q_{2}$ with $\breve Q \breve Q_{2}=\breve Q_{2}\breve Q=1$;
 2. $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}\neq0$;
@@ -47,11 +47,11 @@ $$
 
 When they hold, the inverse is
 $$
-\boxed{\; \breve Q^{-1}=\frac{Q_{\blacktriangle}-jQ_{\blacktriangledown}}{Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}}=\frac{1}{2}\Bigl(\frac{1}{Q_{\blacktriangle}+Q_{\blacktriangledown}}+\frac{1}{Q_{\blacktriangle}-Q_{\blacktriangledown}}\Bigr)+\frac{1}{2}\Bigl(\frac{1}{Q_{\blacktriangle}+Q_{\blacktriangledown}}-\frac{1}{Q_{\blacktriangle}-Q_{\blacktriangledown}}\Bigr)j \;},
+\boxed{\; \breve Q^{-1}=\frac{Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown}}{Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}}=\frac{1}{2}\Bigl(\frac{1}{Q_{\blacktriangle}+Q_{\blacktriangledown}}+\frac{1}{Q_{\blacktriangle}-Q_{\blacktriangledown}}\Bigr)+\frac{1}{2}\Bigl(\frac{1}{Q_{\blacktriangle}+Q_{\blacktriangledown}}-\frac{1}{Q_{\blacktriangle}-Q_{\blacktriangledown}}\Bigr)i\vec u_{\mathrm r} \;},
 $$
 with idempotent coordinates $(Q_{+}^{-1},Q_{-}^{-1})$.
 
-*Proof.* (1)$\Rightarrow$(2): An invertible element is not a zero divisor, and the zero divisors are the elements with $\langle \breve Q\rangle_{\mathrm{ts}}=0$, so $\langle \breve Q\rangle_{\mathrm{ts}}\neq0$. (2)$\Rightarrow$(3): $Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})$, and $\mathbb{C}$ is a field, so the product is nonzero exactly when both factors are. (3)$\Rightarrow$(1): the displayed $\breve Q^{-1}$ has $\breve Q \breve Q^{-1}=1$ by the multiplication rule $\breve Q_{1}\breve Q_{2}=(Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown})+(Q_{1\blacktriangle}Q_{2\blacktriangledown}+Q_{1\blacktriangledown}Q_{2\blacktriangle})j$, since
+*Proof.* (1)$\Rightarrow$(2): An invertible element is not a zero divisor, and the zero divisors are the elements with $\langle \breve Q\rangle_{\mathrm{ts}}=0$, so $\langle \breve Q\rangle_{\mathrm{ts}}\neq0$. (2)$\Rightarrow$(3): $Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})$, and $\mathbb{C}$ is a field, so the product is nonzero exactly when both factors are. (3)$\Rightarrow$(1): the displayed $\breve Q^{-1}$ has $\breve Q \breve Q^{-1}=1$ by the multiplication rule $\breve Q_{1}\breve Q_{2}=(Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown})+(Q_{1\blacktriangle}Q_{2\blacktriangledown}+Q_{1\blacktriangledown}Q_{2\blacktriangle})i\vec u_{\mathrm r}$, since
 $$
 Q_{\blacktriangle}\cdot\frac{Q_{\blacktriangle}}{Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}}+Q_{\blacktriangledown}\cdot\frac{-Q_{\blacktriangledown}}{Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}}=\frac{Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}}{Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}}=1,
 $$
@@ -95,23 +95,23 @@ The contrast with the biquaternion group of invertibles is the point: there the 
 
 ## The Invertibles inside the Remarkable Subspaces
 
-**The invertibles and the zero divisors are distributed over the remarkable subspaces as follows: every nonzero element of the scalar line, the $j$-line, the Hermitian plane and the anti-Hermitian plane is invertible, the two split planes carry the two real zero-divisor lines $\mathbb{R}\Pi_+$, $\mathbb{R}\Pi_-$ beside their units, and every zero divisor of the algebra lies on one of the two idempotent lines.**
+**The invertibles and the zero divisors are distributed over the remarkable subspaces as follows: every nonzero element of the scalar line, the axis line, the Hermitian plane and the anti-Hermitian plane is invertible, the two split planes carry the two real zero-divisor lines $\mathbb{R}\Pi_+$, $\mathbb{R}\Pi_-$ beside their units, and every zero divisor of the algebra lies on one of the two idempotent lines.**
 
 **Theorem (the distribution).** For the remarkable subspaces of *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*:
 
 | subspace | definition | norm $\langle\cdot\rangle_{\mathrm{ts}}$ | elements |
 |---|---|---|---|
 | scalar line $\mathbb{C}$ | $\breve Q=Q_{\blacktriangle}$ ($Q_{\blacktriangledown}=0$) | $Q_{\blacktriangle}^{2}$ | unit iff $Q_{\blacktriangle}\neq0$ |
-| $j$-line $\mathbb{C}j$ | $\breve Q=jQ_{\blacktriangledown}$, $Q_{\blacktriangle}=0$ | $-Q_{\blacktriangledown}^{2}$ | unit iff $Q_{\blacktriangledown}\neq0$ |
-| real subalgebra $\mathbb{R}\{1,j\}$ | $Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{R}$ | $q_{\blacktriangle}^{2}-q_{\blacktriangledown}^{2}$ | unit iff $\lvert q_{\blacktriangle}\rvert\neq\lvert q_{\blacktriangledown}\rvert$ |
-| $i$-multiple $i\mathbb{R}\{1,j\}$ | $\breve Q=i\breve Q_{2}$, $\breve Q_{2}$ real-split | $-(a^{2}-b^{2})$ | unit iff $\lvert a\rvert\neq\lvert b\rvert$ |
-| Hermitian subspace $\mathbb{R}\{1,ij\}$ | $\breve Q=a+bij$, $a,b\in\mathbb{R}$ | $a^{2}+b^{2}$ | unit iff $(a,b)\neq(0,0)$ |
-| anti-Hermitian subspace $\mathbb{R}\{i,j\}$ | $\breve Q=ai+bj$ | $-(a^{2}+b^{2})$ | unit iff $(a,b)\neq(0,0)$ |
+| axis line $\mathbb{C}\vec u_{\mathrm r}$ | $\breve Q=i\vec u_{\mathrm r}Q_{\blacktriangledown}$, $Q_{\blacktriangle}=0$ | $-Q_{\blacktriangledown}^{2}$ | unit iff $Q_{\blacktriangledown}\neq0$ |
+| real subalgebra $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ | $Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{R}$ | $q_{\blacktriangle}^{2}-q_{\blacktriangledown}^{2}$ | unit iff $\lvert q_{\blacktriangle}\rvert\neq\lvert q_{\blacktriangledown}\rvert$ |
+| $i$-multiple $i\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ | $\breve Q=i\breve Q_{2}$, $\breve Q_{2}$ real-split | $-(a^{2}-b^{2})$ | unit iff $\lvert a\rvert\neq\lvert b\rvert$ |
+| Hermitian subspace $\mathbb{R}\{1,-\vec u_{\mathrm r}\}$ | $\breve Q=a+b(-\vec u_{\mathrm r})$, $a,b\in\mathbb{R}$ | $a^{2}+b^{2}$ | unit iff $(a,b)\neq(0,0)$ |
+| anti-Hermitian subspace $\mathbb{R}\{i,i\vec u_{\mathrm r}\}$ | $\breve Q=ai+bi\vec u_{\mathrm r}$ | $-(a^{2}+b^{2})$ | unit iff $(a,b)\neq(0,0)$ |
 | idempotent lines $\mathbb{C}\Pi_+$, $\mathbb{C}\Pi_-$ | $\breve Q=Q_{+}\Pi_+$ or $\breve Q=Q_{-}\Pi_-$ | $0$ | all nonzero elements are zero divisors |
 
-*Proof.* The norm is computed on each subspace from its definition $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$ and the criterion of §*The Invertibility Criterion*. On $\mathbb{C}$ and $\mathbb{C}j$ the norm is $\pm$ the square of the single complex coordinate, nonzero for a nonzero coordinate. On the real subalgebra and its $i$-multiple the norm is $\pm(a^{2}-b^{2})$ with $a,b$ real, vanishing exactly on the two real lines $a=\pm b$. On the Hermitian and anti-Hermitian subspaces the norm is $\pm(a^{2}+b^{2})$ with $a,b$ real, nonzero for every nonzero element. On the idempotent lines the norm is $0$.
+*Proof.* The norm is computed on each subspace from its definition $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$ and the criterion of §*The Invertibility Criterion*. On $\mathbb{C}$ and $\mathbb{C}\vec u_{\mathrm r}$ the norm is $\pm$ the square of the single complex coordinate, nonzero for a nonzero coordinate. On the real subalgebra and its $i$-multiple the norm is $\pm(a^{2}-b^{2})$ with $a,b$ real, vanishing exactly on the two real lines $a=\pm b$. On the Hermitian and anti-Hermitian subspaces the norm is $\pm(a^{2}+b^{2})$ with $a,b$ real, nonzero for every nonzero element. On the idempotent lines the norm is $0$.
 
-**Corollary (the two families of lines).** The two lines of the tessarine sign — the scalar line and the $j$-line — carry an invertible element at every nonzero element, and so do the Hermitian and the anti-Hermitian plane; the two split planes $\mathbb{R}\{1,j\}$ and $\mathbb{R}\{i,ij\}$ are the only remarkable subspaces that carry zero divisors, on the two real lines $\mathbb{R}\Pi_+$, $\mathbb{R}\Pi_-$; and the two lines of the idempotent splitting — $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$ — carry a zero divisor at every nonzero element. The distinction between *unit at every nonzero point* and *zero divisor at every nonzero point* is exactly the distinction between the fixed and anti-fixed spaces of the tessarine sign and the eigenlines of the multiplication by $j$.
+**Corollary (the two families of lines).** The two lines of the tessarine sign — the scalar line and the axis line — carry an invertible element at every nonzero element, and so do the Hermitian and the anti-Hermitian plane; the two split planes $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ and $\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ are the only remarkable subspaces that carry zero divisors, on the two real lines $\mathbb{R}\Pi_+$, $\mathbb{R}\Pi_-$; and the two lines of the idempotent splitting — $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$ — carry a zero divisor at every nonzero element. The distinction between *unit at every nonzero point* and *zero divisor at every nonzero point* is exactly the distinction between the fixed and anti-fixed spaces of the tessarine sign and the eigenlines of the multiplication by $i\vec u_{\mathrm r}$.
 
 ## The Complement in the Other Seven Structures
 
@@ -121,20 +121,20 @@ The seven other structures of *The Four Products, Their Forms and Their Algebrai
 
 ## Summary
 
-The general plain algebra of the reduced biquaternions is the disjoint union of its group of invertibles, its nonzero zero divisors and the single element $0$. An element $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ is invertible exactly when its norm $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$ does not vanish, equivalently when neither idempotent coordinate $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$ vanishes; the inverse is $(Q_{\blacktriangle}-jQ_{\blacktriangledown})/(Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2})$, or $(Q_{+}^{-1},Q_{-}^{-1})$ in the idempotent coordinates. The group of invertibles is the abelian group $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ under the isomorphism $\breve Q\mapsto(Q_{+},Q_{-})$, connected, of complex dimension two, with fundamental group $\mathbb{Z}\times\mathbb{Z}$; the biquaternion group of invertibles $GL(2,\mathbb{C})$ is its non-abelian counterpart. The complement of the group is the null set of the norm, the union of the two idempotent lines $\mathbb{C}\Pi_+\cup\mathbb{C}\Pi_-$; it is the complement of the open dense group of invertibles, is closed and of empty interior, and is therefore the topological boundary of the group; it is a union of two complex lines and not an irreducible cone, because the norm factors as $(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})$. On the remarkable subspaces every nonzero element of the scalar line, the $j$-line, the Hermitian plane and the anti-Hermitian plane is invertible, the two split planes carry the two real zero-divisor lines $\mathbb{R}\Pi_+$, $\mathbb{R}\Pi_-$ beside their units, and every nonzero element of the two idempotent lines is a zero divisor. The closure of the non-vanishing set under the operation is what makes a group, and only the plain product has it.
+The general plain algebra of the reduced biquaternions is the disjoint union of its group of invertibles, its nonzero zero divisors and the single element $0$. An element $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ is invertible exactly when its norm $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$ does not vanish, equivalently when neither idempotent coordinate $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$ vanishes; the inverse is $(Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown})/(Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2})$, or $(Q_{+}^{-1},Q_{-}^{-1})$ in the idempotent coordinates. The group of invertibles is the abelian group $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ under the isomorphism $\breve Q\mapsto(Q_{+},Q_{-})$, connected, of complex dimension two, with fundamental group $\mathbb{Z}\times\mathbb{Z}$; the biquaternion group of invertibles $GL(2,\mathbb{C})$ is its non-abelian counterpart. The complement of the group is the null set of the norm, the union of the two idempotent lines $\mathbb{C}\Pi_+\cup\mathbb{C}\Pi_-$; it is the complement of the open dense group of invertibles, is closed and of empty interior, and is therefore the topological boundary of the group; it is a union of two complex lines and not an irreducible cone, because the norm factors as $(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})$. On the remarkable subspaces every nonzero element of the scalar line, the axis line, the Hermitian plane and the anti-Hermitian plane is invertible, the two split planes carry the two real zero-divisor lines $\mathbb{R}\Pi_+$, $\mathbb{R}\Pi_-$ beside their units, and every nonzero element of the two idempotent lines is a zero divisor. The closure of the non-vanishing set under the operation is what makes a group, and only the plain product has it.
 
 ## Summary of Notation
 
 | symbol | meaning |
 |---|---|
-| $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ | a general element |
+| $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | a general element |
 | $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$ | the algebraic norm of the multiplication |
 | $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown},\ Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$ | the idempotent coordinates |
 | ${\mathbb{B}_{\mathrm{red}}}^{\times}$ | the group of invertibles |
 | $\mathcal N=\{\breve Q\neq0:\langle \breve Q\rangle_{\mathrm{ts}}=0\}=\mathbb{C}^{\times}\Pi_+\cup\mathbb{C}^{\times}\Pi_-$ | the zero-divisor set, the punctured null set |
 | $\mathcal N\cup\{0\}=\mathbb{C}\Pi_+\cup\mathbb{C}\Pi_-$ | the null set, the union of the two idempotent lines |
 | $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ | the group of invertibles, under $\breve Q\mapsto(Q_{+},Q_{-})$ |
-| $\breve Q^{-1}=(Q_{\blacktriangle}-jQ_{\blacktriangledown})/(Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2})$ | the inverse of an invertible element |
+| $\breve Q^{-1}=(Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown})/(Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2})$ | the inverse of an invertible element |
 | $\partial{\mathbb{B}_{\mathrm{red}}}^{\times}=\mathcal N\cup\{0\}$ | the boundary of the group of invertibles |
 | $GL(2,\mathbb{C})$ | the biquaternion group of invertibles, the non-abelian companion |
 

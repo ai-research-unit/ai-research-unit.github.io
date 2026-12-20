@@ -8,7 +8,7 @@ $$
 \breve Q=\breve M_{\mathrm{mod}}\,u,\qquad \breve M_{\mathrm{mod}}\in P,\qquad u\bar u=1,
 $$
 
-with $\breve M_{\mathrm{mod}}$ the modulus in the positive cone $P=\{x+jy:x>|y|\}$ and $u$ the unit factor on the torus $T^2=\{u:u\bar u=1\}$. That article proves the pair unique and treats $u$ as a point of the torus. It chooses no coordinate on the torus: the unit factor is named by the equation $u\bar u=1$, not by a pair of numbers.
+with $\breve M_{\mathrm{mod}}$ the modulus in the positive cone $P=\{x+i\vec u_{\mathrm r}y:x>|y|\}$ and $u$ the unit factor on the torus $T^2=\{u:u\bar u=1\}$. That article proves the pair unique and treats $u$ as a point of the torus. It chooses no coordinate on the torus: the unit factor is named by the equation $u\bar u=1$, not by a pair of numbers.
 
 This article names it. For real numbers $s_1,s_2$ put
 
@@ -19,12 +19,12 @@ $$
 and let $u(s_1,s_2)$ be the unit whose two circular components are $c(s_1)$ and $c(s_2)$:
 
 $$
-u(s_1,s_2)=\frac{c(s_1)+c(s_2)}{2}+j\,\frac{c(s_1)-c(s_2)}{2}.
+u(s_1,s_2)=\frac{c(s_1)+c(s_2)}{2}+i\vec u_{\mathrm r}\,\frac{c(s_1)-c(s_2)}{2}.
 $$
 
 Nothing in the decomposition changes. The modulus is still $\breve M_{\mathrm{mod}}$, the element $u=u(s_1,s_2)$ is still the same unit factor, and the pair $(\breve M_{\mathrm{mod}},u)$ is still unique. The only new object is the pair of real numbers $(s_1,s_2)$, which replaces the point of the torus by a point of the plane.
 
-The chart is rational: $c(s)$ and its inverse are ratios of polynomials, and no transcendental function occurs. The price is locality, and the locality is doubled. As $\lvert s\rvert$ grows the unit $c(s)$ approaches $-1$ without attaining it, so the chart on one circle misses the point $-1$. On the torus the chart misses the union of the two circles on which one circular component equals $-1$. The rational-chart decomposition therefore holds on the complement of two walls and fails on them. Four charts, obtained by multiplying the unit factor by $1,j,-1,-j$, cover the torus.
+The chart is rational: $c(s)$ and its inverse are ratios of polynomials, and no transcendental function occurs. The price is locality, and the locality is doubled. As $\lvert s\rvert$ grows the unit $c(s)$ approaches $-1$ without attaining it, so the chart on one circle misses the point $-1$. On the torus the chart misses the union of the two circles on which one circular component equals $-1$. The rational-chart decomposition therefore holds on the complement of two walls and fails on them. Four charts, obtained by multiplying the unit factor by $1,i\vec u_{\mathrm r},-1,-i\vec u_{\mathrm r}$, cover the torus.
 
 The plan is as follows. The modulus–unit form is recalled (§*The Modulus–Unit Form Recalled*), the chart and its inverse are defined (§*The Chart*, §*The Inverse*), and the chart is proved a bijection (§*The Bijection*). The decomposition is then stated and proved (§*The Rational-Chart Decomposition*), the group law in the coordinates is computed (§*The Group Law*), the covering of the torus and the cost of rationality are described (§*Covering the Torus and the Price of Locality*), and the matrix picture (§*The Matrix Picture*) and worked examples (§*Worked Examples*) close the article.
 
@@ -36,10 +36,10 @@ Every numerical value displayed below was recomputed in double precision.
 
 ### The Modulus–Unit Form Recalled
 
-For a reduced biquaternion $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ the bar is $\bar{\breve Q}=\bar Q_{\blacktriangle}+j\bar Q_{\blacktriangledown}$, and the product
+For a reduced biquaternion $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ the bar is $\bar{\breve Q}=\bar Q_{\blacktriangle}+i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$, and the product
 
 $$
-\breve Q\bar{\breve Q}=\bigl(|Q_{\blacktriangle}|^2+|Q_{\blacktriangledown}|^2\bigr)+2j\operatorname{Re}(Q_{\blacktriangle}\bar Q_{\blacktriangledown})
+\breve Q\bar{\breve Q}=\bigl(|Q_{\blacktriangle}|^2+|Q_{\blacktriangledown}|^2\bigr)+2i\vec u_{\mathrm r}\operatorname{Re}(Q_{\blacktriangle}\bar Q_{\blacktriangledown})
 $$
 
 lies in the cone $P$ exactly when $\breve Q$ is invertible. The modulus is the positive square root $\breve M_{\mathrm{mod}}=\sqrt{\breve Q\bar{\breve Q}}$ in $P$, an element of $P$ fixed by the bar, and the unit factor is
@@ -99,7 +99,7 @@ Geometrically, the line through $-1$ and $c(s)$ meets the imaginary axis at $-is
 **Definition (the torus chart).** For $(s_1,s_2)\in\mathbb{R}^2$ the **torus chart** is the unit $u(s_1,s_2)$ whose circular components are $c(s_1)$ and $c(s_2)$:
 
 $$
-u(s_1,s_2)=\frac{c(s_1)+c(s_2)}{2}+j\,\frac{c(s_1)-c(s_2)}{2}.
+u(s_1,s_2)=\frac{c(s_1)+c(s_2)}{2}+i\vec u_{\mathrm r}\,\frac{c(s_1)-c(s_2)}{2}.
 $$
 
 The definition is consistent because an element of the torus is determined by its two circular components. The element is a unit factor: its components have modulus one, so $u\bar u=1$.
@@ -187,7 +187,7 @@ $$
 The coordinates are those of §*The Inverse*, and the reconstruction is exact:
 
 $$
-\breve Q=\breve M_{\mathrm{mod}}\left(\frac{c(s_1)+c(s_2)}{2}+j\,\frac{c(s_1)-c(s_2)}{2}\right).
+\breve Q=\breve M_{\mathrm{mod}}\left(\frac{c(s_1)+c(s_2)}{2}+i\vec u_{\mathrm r}\,\frac{c(s_1)-c(s_2)}{2}\right).
 $$
 
 ### The Domain
@@ -276,12 +276,12 @@ $$
 
 ### The Four Charts
 
-The two charts $u$ and $-u$ do not suffice. The unit with circular components $(1,-1)$ has its first component equal to $+1$ and its second equal to $-1$: the chart $u$ misses it on the second component and the chart $-u$ misses it on the first. The split unit $j$ has exactly these components, so it is missed by both.
+The two charts $u$ and $-u$ do not suffice. The unit with circular components $(1,-1)$ has its first component equal to $+1$ and its second equal to $-1$: the chart $u$ misses it on the second component and the chart $-u$ misses it on the first. The split unit $i\vec u_{\mathrm r}$ has exactly these components, so it is missed by both.
 
-Multiplying by $j$ flips the second circular component and leaves the first, and multiplying by $-j$ flips the first. The four charts
+Multiplying by $i\vec u_{\mathrm r}$ flips the second circular component and leaves the first, and multiplying by $-i\vec u_{\mathrm r}$ flips the first. The four charts
 
 $$
-u,\qquad ju,\qquad -u,\qquad -ju
+u,\qquad i\vec u_{\mathrm r}u,\qquad -u,\qquad -i\vec u_{\mathrm r}u
 $$
 
 have the coordinate descriptions
@@ -298,7 +298,7 @@ $$
 \{u_+=\varepsilon_1\}\cup\{u_-=\varepsilon_2\},\qquad \varepsilon_1,\varepsilon_2\in\{\pm1\}.
 $$
 
-Every point of the torus avoids at least one of these sets, because a unit complex number cannot equal both $+1$ and $-1$. The four charts therefore cover the torus. They are the product of the two charts of each circle, and the multiplier $j$ is what makes the two circles independent.
+Every point of the torus avoids at least one of these sets, because a unit complex number cannot equal both $+1$ and $-1$. The four charts therefore cover the torus. They are the product of the two charts of each circle, and the multiplier $i\vec u_{\mathrm r}$ is what makes the two circles independent.
 
 ### The Cut
 
@@ -316,7 +316,7 @@ The modulus–unit form is global and uses a square root. The exponential form, 
 
 ## The Matrix Picture
 
-In the complex basis $\{1,j\}$ the unit $u(s_1,s_2)=u_{\blacktriangle}+ju_{\blacktriangledown}$ is the block matrix
+In the complex basis $\{1,i\vec u_{\mathrm r}\}$ the unit $u(s_1,s_2)=u_{\blacktriangle}+i\vec u_{\mathrm r}u_{\blacktriangledown}$ is the block matrix
 
 $$
 M_u=\begin{pmatrix}u_{\blacktriangle}&u_{\blacktriangledown}\\u_{\blacktriangledown}&u_{\blacktriangle}\end{pmatrix}
@@ -348,7 +348,7 @@ The matrix lies in $SO(4)$. Its determinant is $\lvert c(s_1)\rvert^2\lvert c(s_
 
 ### A Generic Element
 
-Take $\breve Q=3+4i+j(1-i)$, so $Q_{\blacktriangle}=3+4i$ and $Q_{\blacktriangledown}=1-i$. The circular components and scales are
+Take $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$, so $Q_{\blacktriangle}=3+4i$ and $Q_{\blacktriangledown}=1-i$. The circular components and scales are
 
 $$
 Q_{+}=4+3i,\quad \varrho_+=5,\qquad Q_{-}=2+5i,\quad \varrho_-=\sqrt{29}=5.385164807134504.
@@ -384,7 +384,7 @@ $$
 The modulus is the one computed in *Modulus–Unit Polar Decomposition of Reduced Biquaternions*,
 
 $$
-\breve M_{\mathrm{mod}}=5.192582403567252-0.192582403567252\,j,
+\breve M_{\mathrm{mod}}=5.192582403567252-0.192582403567252\,i\vec u_{\mathrm r},
 $$
 
 and the reconstruction
@@ -393,7 +393,7 @@ $$
 \breve M_{\mathrm{mod}}\,u(s_1,s_2)
 $$
 
-returns $3+4i+j(1-i)$ with Euclidean error of order $10^{-16}$ in double precision.
+returns $3+4i+i\vec u_{\mathrm r}(1-i)$ with Euclidean error of order $10^{-16}$ in double precision.
 
 ### The Circle Charts
 
@@ -405,13 +405,13 @@ $$
 
 and the decomposition is the complex rational-chart decomposition of the two equal circular components.
 
-The $ij$-circle is the locus $s_2=-s_1$. In terms of the angles, the unit $u=e^{i\theta_{\mathrm{pha}}}e^{ij\theta_{\mathrm{phb}}}$ has circular components $e^{i(\theta_{\mathrm{pha}}+\theta_{\mathrm{phb}})}$ and $e^{i(\theta_{\mathrm{pha}}-\theta_{\mathrm{phb}})}$, so
+The $-\vec u_{\mathrm r}$-circle is the locus $s_2=-s_1$. In terms of the angles, the unit $u=e^{i\theta_{\mathrm{pha}}}e^{-\vec u_{\mathrm r}\theta_{\mathrm{phb}}}$ has circular components $e^{i(\theta_{\mathrm{pha}}+\theta_{\mathrm{phb}})}$ and $e^{i(\theta_{\mathrm{pha}}-\theta_{\mathrm{phb}})}$, so
 
 $$
 s_1=-\tan\frac{\theta_{\mathrm{pha}}+\theta_{\mathrm{phb}}}{2},\qquad s_2=-\tan\frac{\theta_{\mathrm{pha}}-\theta_{\mathrm{phb}}}{2}.
 $$
 
-The scalar circle is $\theta_{\mathrm{phb}}=0$, where $s_1=s_2$; the $ij$-circle is $\theta_{\mathrm{pha}}=0$, where $s_2=-s_1$.
+The scalar circle is $\theta_{\mathrm{phb}}=0$, where $s_1=s_2$; the $-\vec u_{\mathrm r}$-circle is $\theta_{\mathrm{pha}}=0$, where $s_2=-s_1$.
 
 The values of the chart at the small integers are
 
@@ -429,21 +429,21 @@ $$
 
 The first factor is $(3-4i)/5$ and the second is $(-3-4i)/5$, and their product is $-1$. The product unit has $u_+=-1$: it exists, but the first coordinate of the product does not. The formula $s_3=(s_1+t_1)/(1-s_1t_1)$ has a pole at $s_1t_1=1$. The product lies in the chart $-u$, whose first coordinate is $-1/s_3$, and there the value is $0$: the point at infinity of the first chart is the origin of the second.
 
-The unit $j$ has circular components $(1,-1)$: its first coordinate is $s_1=0$, and its second is missing in the chart $u$. In the chart $ju$ the second component is flipped to $+1$, so the second coordinate becomes $-1/s_2=0$, and the point has coordinates $(0,0)$. The unit $-1$ has components $(-1,-1)$ and is missing in the chart $u$; it is covered by $-u$, with coordinates $(0,0)$.
+The unit $i\vec u_{\mathrm r}$ has circular components $(1,-1)$: its first coordinate is $s_1=0$, and its second is missing in the chart $u$. In the chart $i\vec u_{\mathrm r}u$ the second component is flipped to $+1$, so the second coordinate becomes $-1/s_2=0$, and the point has coordinates $(0,0)$. The unit $-1$ has components $(-1,-1)$ and is missing in the chart $u$; it is covered by $-u$, with coordinates $(0,0)$.
 
 ### A Table of Examples
 
 | $\breve Q$ | $u_+$ | $u_-$ | chart | $(s_1,s_2)$ |
 |---|---|---|---|---|
-| $3+4i+j(1-i)$ | $0.8+0.6i$ | $(2+5i)/\sqrt{29}$ | $u$ | $(-1/3,\ -0.6770329614)$ |
+| $3+4i+i\vec u_{\mathrm r}(1-i)$ | $0.8+0.6i$ | $(2+5i)/\sqrt{29}$ | $u$ | $(-1/3,\ -0.6770329614)$ |
 | $1+i$ | $e^{i\pi/4}$ | $e^{i\pi/4}$ | $u$ | $(-\tan(\pi/8),\ -\tan(\pi/8))$ |
 | $i$ | $i$ | $i$ | $u$ | $(-1,\ -1)$ |
-| $ij$ | $i$ | $-i$ | $u$ | $(-1,\ 1)$ |
-| $j$ | $1$ | $-1$ | $ju$ | $(0,\ 0)$ |
+| $-\vec u_{\mathrm r}$ | $i$ | $-i$ | $u$ | $(-1,\ 1)$ |
+| $i\vec u_{\mathrm r}$ | $1$ | $-1$ | $i\vec u_{\mathrm r}u$ | $(0,\ 0)$ |
 | $-1$ | $-1$ | $-1$ | $-u$ | $(0,\ 0)$ |
-| $1+j$ | $2$ | $0$ | — | — |
+| $1+i\vec u_{\mathrm r}$ | $2$ | $0$ | — | — |
 
-The coordinates are read in the chart named. The row $1+i$ is the scalar case: the two coordinates are equal and the decomposition is the complex one. The rows $j$ and $-1$ are outside the chart $u$ and inside another chart, where their coordinates are $(0,0)$ because $ju=1$ and $-(-1)=1$. The row $1+j$ is the zero divisor, where no decomposition exists.
+The coordinates are read in the chart named. The row $1+i$ is the scalar case: the two coordinates are equal and the decomposition is the complex one. The rows $i\vec u_{\mathrm r}$ and $-1$ are outside the chart $u$ and inside another chart, where their coordinates are $(0,0)$ because $i\vec u_{\mathrm r}u=1$ and $-(-1)=1$. The row $1+i\vec u_{\mathrm r}$ is the zero divisor, where no decomposition exists.
 
 ## Summary
 
@@ -451,7 +451,7 @@ Every unit $\breve Q$ with $Q_{+}\notin(-\infty,0]$ and $Q_{-}\notin(-\infty,0]$
 
 $$
 \breve Q=\breve M_{\mathrm{mod}}\,u(s_1,s_2),\qquad
-u(s_1,s_2)=\frac{c(s_1)+c(s_2)}{2}+j\,\frac{c(s_1)-c(s_2)}{2},\qquad
+u(s_1,s_2)=\frac{c(s_1)+c(s_2)}{2}+i\vec u_{\mathrm r}\,\frac{c(s_1)-c(s_2)}{2},\qquad
 c(s)=\frac{1-is}{1+is},
 $$
 
@@ -469,7 +469,7 @@ $$
 u(s_1,s_2)u(t_1,t_2)=u\!\left(\frac{s_1+t_1}{1-s_1t_1},\frac{s_2+t_2}{1-s_2t_2}\right),
 $$
 
-with the identity $(0,0)$ and the inverse $(-s_1,-s_2)$. At a pole the product has a component equal to $-1$, and its coordinate does not exist. The four charts $u$, $ju$, $-u$, $-ju$ cover the torus, and they are the product of the two charts of each circle.
+with the identity $(0,0)$ and the inverse $(-s_1,-s_2)$. At a pole the product has a component equal to $-1$, and its coordinate does not exist. The four charts $u$, $i\vec u_{\mathrm r}u$, $-u$, $-i\vec u_{\mathrm r}u$ cover the torus, and they are the product of the two charts of each circle.
 
 The domain is the complement of the two walls $W_+=\{Q_{+}\in(-\infty,0]\}$ and $W_-=\{Q_{-}\in(-\infty,0]\}$, each of real dimension three. The walls are strictly larger than the zero divisors, which are the part of the walls where $\varrho_+\varrho_-=0$. The chart is rational, local and unbounded; the modulus–unit form is global and algebraic, and the exponential form is global and transcendental.
 
@@ -479,7 +479,7 @@ In the matrix picture the unit factor is orthogonally conjugate to the block dia
 
 | Symbol | Meaning |
 |---|---|
-| $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ | the element, $Q_{\blacktriangle}$ scalar part, $Q_{\blacktriangledown}$ split part |
+| $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | the element, $Q_{\blacktriangle}$ scalar part, $Q_{\blacktriangledown}$ split part |
 | $\breve M_{\mathrm{mod}}\in P$ | the modulus |
 | $u\in T^2$ | the unit factor |
 | $Q_{+}$, $Q_{-}$ | the two circular components |

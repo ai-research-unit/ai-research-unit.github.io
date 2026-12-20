@@ -8,10 +8,10 @@ $$
 $$
 is commutative, associative and unital, of complex dimension two. An element is
 $$
-\breve Q=Q_\blacktriangle+jQ_\blacktriangledown,
-\qquad j^{2}=+1,\qquad ij=ji,\qquad i^{2}=-1,
+\breve Q=Q_\blacktriangle+i\vec u_{\mathrm r}Q_\blacktriangledown,
+\qquad (i\vec u_{\mathrm r})^{2}=+1,\qquad i\vec u_{\mathrm r}=\vec u_{\mathrm r}i,\qquad i^{2}=-1,
 $$
-and the idempotents $\Pi_\pm=\tfrac12(1\pm j)$ give the idempotent coordinates $Q_\pm=Q_\blacktriangle\pm Q_\blacktriangledown$ and the decomposition
+and the idempotents $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$ give the idempotent coordinates $Q_\pm=Q_\blacktriangle\pm Q_\blacktriangledown$ and the decomposition
 $$
 \breve Q=Q_+\Pi_+ + Q_-\Pi_-.
 $$
@@ -137,7 +137,7 @@ $$
 =\{Q_\blacktriangledown=0\}
 =\{Q_+=Q_-\}.
 $$
-It is a subalgebra isomorphic to $\mathbb{C}$, of complex dimension one and real dimension two. It is the fixed set of the involution $j\mapsto -j$.
+It is a subalgebra isomorphic to $\mathbb{C}$, of complex dimension one and real dimension two. It is the fixed set of the involution $i\vec u_{\mathrm r}\mapsto -i\vec u_{\mathrm r}$.
 
 **Theorem (the scalar stratum is the spectrally degenerate set).** For $\breve Q=Q_\blacktriangle1$,
 $$
@@ -176,8 +176,8 @@ The biquaternion algebra $M_2(\mathbb{C})$ has a genuine defective cone at $B^{2
 | symbol | meaning |
 |---|---|
 | $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ | the reduced biquaternion algebra |
-| $\breve Q=Q_\blacktriangle+jQ_\blacktriangledown$ | a general element |
-| $\Pi_\pm=\tfrac12(1\pm j)$ | the two complementary idempotents |
+| $\breve Q=Q_\blacktriangle+i\vec u_{\mathrm r}Q_\blacktriangledown$ | a general element |
+| $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the two complementary idempotents |
 | $Q_\pm=Q_\blacktriangle\pm Q_\blacktriangledown$ | the idempotent coordinates |
 | $\sigma(\breve Q)=\{Q_+,Q_-\}$ | the spectrum |
 | $p_{\breve Q}(X)=(X-Q_+)(X-Q_-)$ | the characteristic polynomial |

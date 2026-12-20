@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ is commutative, associative and unital, of complex dimension $2$, with basis $1,j$ and $j^{2}=+1$. Its two idempotents $\Pi_{\pm}=\tfrac12(1\pm j)$ are complete, orthogonal and central, and the Peirce decomposition relative to them is diagonal: the algebra is the sum of the two lines $\mathbb{C}\Pi_{+}$ and $\mathbb{C}\Pi_{-}$, and the two mixed components vanish.
+The reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ is commutative, associative and unital, of complex dimension $2$, with basis $1,\vec u_{\mathrm r}$ and $(i\vec u_{\mathrm r})^{2}=+1$. Its two idempotents $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ are complete, orthogonal and central, and the Peirce decomposition relative to them is diagonal: the algebra is the sum of the two lines $\mathbb{C}\Pi_{+}$ and $\mathbb{C}\Pi_{-}$, and the two mixed components vanish.
 
 This is the degenerate case of the Peirce construction. The mixed components vanish because the idempotents are central, exactly as in the split-complex algebra. The article states the decomposition, the multiplication table and the root of $1$ that produces the family. The basis and the spinors are *The Peirce Basis of the Reduced Biquaternion Algebra* and *Spinors as Peirce Coordinates in the Reduced Biquaternion Algebra*.
 
@@ -11,13 +11,13 @@ This is the degenerate case of the Peirce construction. The mixed components van
 **The algebra.** Over $\mathbb{C}$,
 
 $$
-\mathbb{B}_{\mathrm{red}}=\mathbb{C}[j]/(j^{2}-1),\qquad j^{2}=1,
+\mathbb{B}_{\mathrm{red}}=\mathbb{C}[\vec u_{\mathrm r}]/(\vec u_{\mathrm r}^{2}+1),\qquad (i\vec u_{\mathrm r})^{2}=1,
 $$
 
-with basis $1,j$ and product determined by $j^{2}=1$. A general element is
+with basis $1,\vec u_{\mathrm r}$ and product determined by $(i\vec u_{\mathrm r})^{2}=1$. A general element is
 
 $$
-\breve Q=u+jv,\qquad u,v\in\mathbb{C}.
+\breve Q=u+i\vec u_{\mathrm r}v,\qquad u,v\in\mathbb{C}.
 $$
 
 The algebra is commutative, associative and unital, with unit $1$. Over $\mathbb{R}$ it has dimension $4$; over $\mathbb{C}$ it has dimension $2$. The scalar field of the Peirce decomposition is $\mathbb{C}$.
@@ -25,7 +25,7 @@ The algebra is commutative, associative and unital, with unit $1$. Over $\mathbb
 **The family.** Set
 
 $$
-\Pi_{+}=\frac{1+j}{2},\qquad \Pi_{-}=\frac{1-j}{2}.
+\Pi_{+}=\frac{1+i\vec u_{\mathrm r}}{2},\qquad \Pi_{-}=\frac{1-i\vec u_{\mathrm r}}{2}.
 $$
 
 Then
@@ -34,7 +34,7 @@ $$
 \Pi_{+}^{2}=\Pi_{+},\qquad \Pi_{-}^{2}=\Pi_{-},\qquad \Pi_{+}\Pi_{-}=0,\qquad \Pi_{+}+\Pi_{-}=1 .
 $$
 
-The family is complete, orthogonal and idempotent. It is central, because $j$ commutes with $i$ and with every element.
+The family is complete, orthogonal and idempotent. It is central, because $i\vec u_{\mathrm r}$ commutes with $i$ and with every element.
 
 **The coordinates in the family.** Every element has the unique expansion
 
@@ -99,9 +99,9 @@ $$
 
 ## The Root of $1$
 
-**Proposition.** The roots of $x^{2}=1$ in $\mathbb{B}_{\mathrm{red}}$ are $1,-1,j,-j$.
+**Proposition.** The roots of $x^{2}=1$ in $\mathbb{B}_{\mathrm{red}}$ are $1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}$.
 
-**Proof.** Write $x=u+jv$ with $u,v\in\mathbb{C}$. Then $x^{2}=u^{2}+v^{2}+2uvj$, so $x^{2}=1$ is equivalent to
+**Proof.** Write $x=u+i\vec u_{\mathrm r}v$ with $u,v\in\mathbb{C}$. Then $x^{2}=u^{2}+v^{2}+2uvi\vec u_{\mathrm r}$, so $x^{2}=1$ is equivalent to
 
 $$
 u^{2}+v^{2}=1,\qquad 2uv=0.
@@ -109,13 +109,13 @@ $$
 
 If $v=0$ then $u=\pm1$; if $u=0$ then $v=\pm1$. These are the four elements listed.
 
-**The family from the root.** The nontrivial roots are $\pm j$, and
+**The family from the root.** The nontrivial roots are $\pm i\vec u_{\mathrm r}$, and
 
 $$
-\Pi_{\pm}=\frac{1\pm j}{2}.
+\Pi_{\pm}=\frac{1\pm i\vec u_{\mathrm r}}{2}.
 $$
 
-The root $j$ attaches $\Pi_{+}$ to $+1$ and $\Pi_{-}$ to $-1$; the root $-j$ exchanges the labels and gives the same unordered family. The family is the spectral family of $j$.
+The root $i\vec u_{\mathrm r}$ attaches $\Pi_{+}$ to $+1$ and $\Pi_{-}$ to $-1$; the root $-i\vec u_{\mathrm r}$ exchanges the labels and gives the same unordered family. The family is the spectral family of $i\vec u_{\mathrm r}$.
 
 **The root is not needed.** The idempotents of $\mathbb{C}\times\mathbb{C}$ are $(0,0)$, $(1,0)$, $(0,1)$ and $(1,1)$, so the nontrivial complete orthogonal pairs are $(\Pi_{+},\Pi_{-})$ and $(\Pi_{-},\Pi_{+})$, the same unordered family. Every nontrivial root of $1$ produces it.
 
@@ -133,10 +133,10 @@ $$
 \Pi_{+}\mathbb{B}_{\mathrm{red}}\Pi_{-}=\Pi_{+}\Pi_{-}\mathbb{B}_{\mathrm{red}}=0.
 $$
 
-The generator $j$ is the difference of the two idempotents:
+The generator $i\vec u_{\mathrm r}$ is the difference of the two idempotents:
 
 $$
-j=\Pi_{+}-\Pi_{-},\qquad \Pi_{\pm}=\frac{1\pm j}{2}.
+i\vec u_{\mathrm r}=\Pi_{+}-\Pi_{-},\qquad \Pi_{\pm}=\frac{1\pm i\vec u_{\mathrm r}}{2}.
 $$
 
 ## What the Decomposition Does Not Give
@@ -145,15 +145,15 @@ The decomposition gives two lines, each spanned by its idempotent, and no mixed 
 
 ## Summary
 
-The reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}[j]/(j^{2}-1)$, of complex dimension $2$, has the complete orthogonal family $\Pi_{\pm}=\tfrac12(1\pm j)$. The idempotents are central, so the Peirce decomposition is diagonal, $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_{+}\oplus\mathbb{C}\Pi_{-}$, with the mixed components zero. The multiplication is componentwise, the algebra is $\mathbb{C}\times\mathbb{C}$, and the nontrivial roots of $1$ are $\pm j$, both giving the same unordered family.
+The reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}[\vec u_{\mathrm r}]/(\vec u_{\mathrm r}^{2}+1)$, of complex dimension $2$, has the complete orthogonal family $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$. The idempotents are central, so the Peirce decomposition is diagonal, $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_{+}\oplus\mathbb{C}\Pi_{-}$, with the mixed components zero. The multiplication is componentwise, the algebra is $\mathbb{C}\times\mathbb{C}$, and the nontrivial roots of $1$ are $\pm i\vec u_{\mathrm r}$, both giving the same unordered family.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\mathbb{B}_{\mathrm{red}}=\mathbb{C}[j]/(j^{2}-1)$ | The reduced biquaternion algebra |
-| $\breve Q=u+jv$ | A general element |
-| $\Pi_{\pm}=\tfrac12(1\pm j)$ | The two idempotents |
+| $\mathbb{B}_{\mathrm{red}}=\mathbb{C}[\vec u_{\mathrm r}]/(\vec u_{\mathrm r}^{2}+1)$ | The reduced biquaternion algebra |
+| $\breve Q=u+i\vec u_{\mathrm r}v$ | A general element |
+| $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | The two idempotents |
 | $\breve Q_{\pm}=u\pm v$ | The idempotent coordinates |
 | $\mathbb{B}_{\sigma\tau}=\Pi_{\sigma}\mathbb{B}_{\mathrm{red}}\Pi_{\tau}$ | A Peirce component |
 

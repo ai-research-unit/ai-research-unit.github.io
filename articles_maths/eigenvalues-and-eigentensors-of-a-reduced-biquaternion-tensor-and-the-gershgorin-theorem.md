@@ -40,9 +40,9 @@ $$
 
 *Proof.* If $X$ has both coordinates nonzero, the two coordinate equations hold with $X_{(i)}\neq0$, so each $\lambda_{(i)}$ is an eigenvalue of $A_{(i)}$. Conversely, given nonzero eigentensors $Y_{1}$ of $A_{(1)}$ and $Y_{2}$ of $A_{(2)}$, the tensor $X=Y_{1}\Pi_++Y_{2}\Pi_-$ has $X_{(1)}=Y_{1}$ and $X_{(2)}=Y_{2}$, both nonzero, and $AX=A_{(1)}Y_{1}\Pi_++A_{(2)}Y_{2}\Pi_-=\lambda_{(1)}Y_{1}\Pi_++\lambda_{(2)}Y_{2}\Pi_-=\lambda X$.
 
-**Remark (the labels of the source).** The source labels its idempotents $e_{1}=\tfrac12(1-j)$ and $e_{2}=\tfrac12(1+j)$, the reverse of $\Pi_+$ and $\Pi_-$. Its display $q=(a+b)e_{1}+(a-b)e_{2}$ gives $a-bj$, so the labels are interchanged in that display; with the labels read the other way, its $B_{1}$, the sum of its two complex tensors, is the $\Pi_+$ coordinate $A_{(1)}$ and its $B_{2}$, their difference, is $A_{(2)}$.
+**Remark (the labels of the source).** The source labels its idempotents $e_{1}=\tfrac12(1-i\vec u_{\mathrm r})$ and $e_{2}=\tfrac12(1+i\vec u_{\mathrm r})$, the reverse of $\Pi_+$ and $\Pi_-$. Its display $q=(a+b)e_{1}+(a-b)e_{2}$ gives $a-bi\vec u_{\mathrm r}$, so the labels are interchanged in that display; with the labels read the other way, its $B_{1}$, the sum of its two complex tensors, is the $\Pi_+$ coordinate $A_{(1)}$ and its $B_{2}$, their difference, is $A_{(2)}$.
 
-**Remark (the hypothesis of the source).** The source states the equivalence for an arbitrary eigentensor, and the "only if" direction then fails when one idempotent coordinate of the eigentensor vanishes: for $A=\mathrm I$ of order two and $\lambda=\Pi_++100\Pi_-$, the tensor $X$ with the entry $\Pi_+$ at the first row and first column and zeros elsewhere has $X_{(2)}=0$ and $AX=\lambda X$; the source writes $X=X_{1}+X_{2}j$, so its second condition would require $X_{1}-X_{2}=X_{(2)}$ to be a nonzero eigentensor of $B_{2}$, and it is the zero tensor; the zero tensor is not an eigentensor, so the condition fails and $\lambda_{(2)}$ is not made an eigenvalue, while the left-hand side holds. The restriction to the eigentensors with both coordinates nonzero is what the equivalence needs.
+**Remark (the hypothesis of the source).** The source states the equivalence for an arbitrary eigentensor, and the "only if" direction then fails when one idempotent coordinate of the eigentensor vanishes: for $A=\mathrm I$ of order two and $\lambda=\Pi_++100\Pi_-$, the tensor $X$ with the entry $\Pi_+$ at the first row and first column and zeros elsewhere has $X_{(2)}=0$ and $AX=\lambda X$; the source writes $X=X_{1}+X_{2}i\vec u_{\mathrm r}$, so its second condition would require $X_{1}-X_{2}=X_{(2)}$ to be a nonzero eigentensor of $B_{2}$, and it is the zero tensor; the zero tensor is not an eigentensor, so the condition fails and $\lambda_{(2)}$ is not made an eigenvalue, while the left-hand side holds. The restriction to the eigentensors with both coordinates nonzero is what the equivalence needs.
 
 **Corollary (the spectrum is nonempty and unbounded).** For positive sizes each coordinate tensor has an eigenvalue, and through each one passes a complex line of eigenvalues of $A$; consequently $\sigma(A)$ is nonempty and unbounded.
 
@@ -123,7 +123,7 @@ A square tensor of order $2m$ acts on the tensors of order $m$ by the Einstein p
 | $\sigma(A)$ | the spectrum, the set of eigenvalues |
 | $A_{(1)},A_{(2)}$ | the two complex coordinate tensors, $A=A_{(1)}\Pi_++A_{(2)}\Pi_-$ |
 | $\lambda_{(1)},\lambda_{(2)}$ | the idempotent coordinates of $\lambda$ |
-| $\Pi_+,\Pi_-$ | the idempotents $\tfrac12(1\pm j)$ |
+| $\Pi_+,\Pi_-$ | the idempotents $\tfrac12(1\pm i\vec u_{\mathrm r})$ |
 | $\mathrm I$ | the unit tensor of the square case, $\mathrm I_{PL}=\delta_{PL}$ |
 | $\langle\lambda\rangle_{\mathrm{ts}}$ | the algebraic norm of an element, $\lambda_{(1)}\lambda_{(2)}$ |
 | $\Gamma(M)$ | the Gershgorin set of a square complex tensor $M$ |

@@ -2,15 +2,15 @@
 
 ## Introduction
 
-The remarkable subspaces of *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace* organise the reduced biquaternion space in three ways, and this article writes the three decompositions and compares them. The first is the **block decomposition along the two involutions**: the bar and the tessarine sign are two commuting involutions, so the real four-dimensional space splits into the **four common eigenspaces**, each a real line, and each labelled by the pair of its eigenvalues under the two involutions. The second is the **decomposition along a single involution**, the **halving** of the space into the fixed and the anti-fixed space of that involution; there are three halvings, those of the bar, the tessarine sign and the star, and each is a grouping of the four blocks two by two. The third is the **decomposition along the idempotents**, the splitting $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$ by the two eigenlines of the multiplication by $j$, and it is the only one of the three that is a decomposition of the **algebra** and not only of the space.
+The remarkable subspaces of *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace* organise the reduced biquaternion space in three ways, and this article writes the three decompositions and compares them. The first is the **block decomposition along the two involutions**: the bar and the tessarine sign are two commuting involutions, so the real four-dimensional space splits into the **four common eigenspaces**, each a real line, and each labelled by the pair of its eigenvalues under the two involutions. The second is the **decomposition along a single involution**, the **halving** of the space into the fixed and the anti-fixed space of that involution; there are three halvings, those of the bar, the tessarine sign and the star, and each is a grouping of the four blocks two by two. The third is the **decomposition along the idempotents**, the splitting $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$ by the two eigenlines of the multiplication by $i\vec u_{\mathrm r}$, and it is the only one of the three that is a decomposition of the **algebra** and not only of the space.
 
 **The results.** The four blocks are the four real lines
 $$
-\mathbb{B}_{\mathrm{red}}=\mathbb{R}\ \oplus\ \mathbb{R}i\ \oplus\ \mathbb{R}j\ \oplus\ \mathbb{R}ij,
+\mathbb{B}_{\mathrm{red}}=\mathbb{R}\ \oplus\ \mathbb{R}i\ \oplus\ \mathbb{R}i\vec u_{\mathrm r}\ \oplus\ \mathbb{R}(-\vec u_{\mathrm r}),
 $$
 the common eigenspaces of the bar and the tessarine sign, the first two being also the eigenspaces of the star with the signs $+$ and $-$. The three halvings are
 $$
-\mathbb{C}\oplus\mathbb{C}j,\qquad \mathbb{R}\{1,j\}\oplus\mathbb{R}\{i,ij\},\qquad \mathbb{R}\{1,ij\}\oplus\mathbb{R}\{i,j\}=\mathbb{B}_{\mathrm{red}},
+\mathbb{C}\oplus\mathbb{C}\vec u_{\mathrm r},\qquad \mathbb{R}\{1,i\vec u_{\mathrm r}\}\oplus\mathbb{R}\{i,-\vec u_{\mathrm r}\},\qquad \mathbb{R}\{1,-\vec u_{\mathrm r}\}\oplus\mathbb{R}\{i,i\vec u_{\mathrm r}\}=\mathbb{B}_{\mathrm{red}},
 $$
 the decompositions of the tessarine sign, the bar and the star; each is the grouping of the four blocks two by two according to the sign of the involution, and each is a **$\mathbb{Z}_{2}$-grading** of the algebra but not a decomposition of it into two subalgebras, because the homogeneous spaces of degree one are not closed under the product. The idempotent decomposition
 $$
@@ -41,11 +41,11 @@ each of real dimension one.
 
 **Theorem (the blocks).** The four blocks are
 $$
-\mathbb{B}_{(+,-)}=\mathbb{R}j,\qquad \mathbb{B}_{(-,+)}=\mathbb{R}i,\qquad \mathbb{B}_{(-,-)}=\mathbb{R}ij,\qquad \mathbb{B}_{(+,+)}=\mathbb{R},
+\mathbb{B}_{(+,-)}=\mathbb{R}i\vec u_{\mathrm r},\qquad \mathbb{B}_{(-,+)}=\mathbb{R}i,\qquad \mathbb{B}_{(-,-)}=\mathbb{R}(-\vec u_{\mathrm r}),\qquad \mathbb{B}_{(+,+)}=\mathbb{R},
 $$
-and the star acts on them with the eigenvalue $\varepsilon_{3}=\varepsilon_{1}\varepsilon_{2}$, so $\mathbb{R}$ and $\mathbb{R}ij$ are star-fixed and $\mathbb{R}i$ and $\mathbb{R}j$ star-negated.
+and the star acts on them with the eigenvalue $\varepsilon_{3}=\varepsilon_{1}\varepsilon_{2}$, so $\mathbb{R}$ and $\mathbb{R}(-\vec u_{\mathrm r})$ are star-fixed and $\mathbb{R}i$ and $\mathbb{R}i\vec u_{\mathrm r}$ star-negated.
 
-*Proof.* The characters of the four lines of *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace* give the labels: $\mathbb{R}$ is $(+,+)$, $\mathbb{R}i$ is $(-,+)$, $\mathbb{R}j$ is $(+,-)$ and $\mathbb{R}ij$ is $(-,-)$. The star eigenvalue is $\varepsilon_{1}\varepsilon_{2}$ because ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$.
+*Proof.* The characters of the four lines of *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace* give the labels: $\mathbb{R}$ is $(+,+)$, $\mathbb{R}i$ is $(-,+)$, $\mathbb{R}i\vec u_{\mathrm r}$ is $(+,-)$ and $\mathbb{R}(-\vec u_{\mathrm r})$ is $(-,-)$. The star eigenvalue is $\varepsilon_{1}\varepsilon_{2}$ because ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$.
 
 **Corollary (the block decomposition is the finest).** The block decomposition is the common refinement of the three halvings: each halving groups the four blocks two by two, and the three halvings are the three pairings
 $$
@@ -61,7 +61,7 @@ for the tessarine sign, the bar and the star respectively.
 
 **Theorem (the halvings).** The three involutions give the three decompositions
 $$
-\boxed{\; \mathbb{B}_{\mathrm{red}}=\mathbb{C}\oplus\mathbb{C}j,\qquad \mathbb{B}_{\mathrm{red}}=\mathbb{R}\{1,j\}\oplus\mathbb{R}\{i,ij\},\qquad \mathbb{B}_{\mathrm{red}}=\mathbb{R}\{1,ij\}\oplus\mathbb{R}\{i,j\} \;},
+\boxed{\; \mathbb{B}_{\mathrm{red}}=\mathbb{C}\oplus\mathbb{C}\vec u_{\mathrm r},\qquad \mathbb{B}_{\mathrm{red}}=\mathbb{R}\{1,i\vec u_{\mathrm r}\}\oplus\mathbb{R}\{i,-\vec u_{\mathrm r}\},\qquad \mathbb{B}_{\mathrm{red}}=\mathbb{R}\{1,-\vec u_{\mathrm r}\}\oplus\mathbb{R}\{i,i\vec u_{\mathrm r}\} \;},
 $$
 of the tessarine sign, the bar and the star, each into a fixed plane and an anti-fixed plane of real dimension two.
 
@@ -77,15 +77,15 @@ $$
 $$
 so the halving is a $\mathbb{Z}_{2}$-grading; the anti-fixed plane is not closed under the product, so the halving is not a decomposition into two subalgebras.
 
-*Proof.* Each plane is the span of two coordinate lines, and the product of two basis elements is, up to sign, a basis element whose character under $\sigma$ is the product of the two characters; the three inclusions are the three products of signs. For the non-closure it is enough to exhibit one anti-fixed product leaving the plane: for the tessarine sign, $(j)^{2}=1\in\mathbb{C}=\mathbb{B}_{+}$ with $j\in\mathbb{C}j=\mathbb{B}_{-}$; for the bar, $(i)^{2}=-1\in\mathbb{R}\{1,j\}=\mathbb{B}_{+}$ with $i\in\mathbb{R}\{i,ij\}$; for the star, $(i)^{2}=-1\in\mathbb{R}\{1,ij\}$ with $i\in\mathbb{R}\{i,j\}$. In each case $\mathbb{B}_{-}$ is not closed.
+*Proof.* Each plane is the span of two coordinate lines, and the product of two basis elements is, up to sign, a basis element whose character under $\sigma$ is the product of the two characters; the three inclusions are the three products of signs. For the non-closure it is enough to exhibit one anti-fixed product leaving the plane: for the tessarine sign, $(i\vec u_{\mathrm r})^{2}=1\in\mathbb{C}=\mathbb{B}_{+}$ with $i\vec u_{\mathrm r}\in\mathbb{C}\vec u_{\mathrm r}=\mathbb{B}_{-}$; for the bar, $(i)^{2}=-1\in\mathbb{R}\{1,i\vec u_{\mathrm r}\}=\mathbb{B}_{+}$ with $i\in\mathbb{R}\{i,-\vec u_{\mathrm r}\}$; for the star, $(i)^{2}=-1\in\mathbb{R}\{1,-\vec u_{\mathrm r}\}$ with $i\in\mathbb{R}\{i,i\vec u_{\mathrm r}\}$. In each case $\mathbb{B}_{-}$ is not closed.
 
-**Corollary (the gradings are the same three).** The $\mathbb{Z}_{2}$-grading of the tessarine sign is the grading $\mathbb{C}\oplus\mathbb{C}j$ of *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*, §*The Decomposition as a Grading*; the gradings of the bar and of the star are the other two, and the three are the three ways of writing the block decomposition as two groups of two blocks.
+**Corollary (the gradings are the same three).** The $\mathbb{Z}_{2}$-grading of the tessarine sign is the grading $\mathbb{C}\oplus\mathbb{C}\vec u_{\mathrm r}$ of *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*, §*The Decomposition as a Grading*; the gradings of the bar and of the star are the other two, and the three are the three ways of writing the block decomposition as two groups of two blocks.
 
 ## The Decomposition Along the Idempotents
 
-**The idempotent decomposition is the splitting into the two eigenlines of the multiplication by $j$, and unlike the halvings it is a decomposition of the algebra.**
+**The idempotent decomposition is the splitting into the two eigenlines of the multiplication by $i\vec u_{\mathrm r}$, and unlike the halvings it is a decomposition of the algebra.**
 
-**Theorem (the idempotent decomposition).** With $\Pi_{\pm}=\tfrac12(1\pm j)$,
+**Theorem (the idempotent decomposition).** With $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$,
 $$
 \boxed{\; \mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-,\qquad \Pi_++\Pi_-=1,\qquad \Pi_+\Pi_-=0,\qquad \Pi_+^{2}=\Pi_+,\ \Pi_-^{2}=\Pi_- \;},
 $$
@@ -93,7 +93,7 @@ and the two summands are the two minimal ideals, the images of the two Peirce pr
 
 *Proof.* The idempotents and their orthogonality and completeness are *Square Roots of One and the Idempotents of the Algebra of the Reduced Biquaternions*; the two lines are the minimal ideals and the Peirce images by *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*.
 
-**Corollary (the diagonal and the coordinate planes).** The idempotent decomposition is the opposite of the block decomposition in a precise sense: the idempotent lines are the **diagonal** planes spanned by $\tfrac12(1+j)$ and $\tfrac12(i+ij)$ and by $\tfrac12(1-j)$ and $\tfrac12(i-ij)$, while the four blocks are the coordinate lines. The idempotent lines are therefore disjoint from the four blocks except at the origin, and the two decompositions are in general position.
+**Corollary (the diagonal and the coordinate planes).** The idempotent decomposition is the opposite of the block decomposition in a precise sense: the idempotent lines are the **diagonal** planes spanned by $\tfrac12(1+i\vec u_{\mathrm r})$ and $\tfrac12(i-\vec u_{\mathrm r})$ and by $\tfrac12(1-i\vec u_{\mathrm r})$ and $\tfrac12(i+\vec u_{\mathrm r})$, while the four blocks are the coordinate lines. The idempotent lines are therefore disjoint from the four blocks except at the origin, and the two decompositions are in general position.
 
 ## The Two Kinds of Decomposition
 
@@ -116,13 +116,13 @@ The idempotent decomposition is a direct product; the three halvings are grading
 
 **Theorem (the projections).** The projections onto the planes of the halvings and the blocks are
 $$
-P_{\mathbb{C}}=\tfrac12(\mathrm{id}+{}_{\mathrm{ts}}),\qquad P_{\mathbb{C}j}=\tfrac12(\mathrm{id}-{}_{\mathrm{ts}}),
+P_{\mathbb{C}}=\tfrac12(\mathrm{id}+{}_{\mathrm{ts}}),\qquad P_{\mathbb{C}\vec u_{\mathrm r}}=\tfrac12(\mathrm{id}-{}_{\mathrm{ts}}),
 $$
 $$
-P_{\mathbb{R}\{1,j\}}=\tfrac12(\mathrm{id}+\bar{\cdot}),\qquad P_{\mathbb{R}\{i,ij\}}=\tfrac12(\mathrm{id}-\bar{\cdot}),
+P_{\mathbb{R}\{1,i\vec u_{\mathrm r}\}}=\tfrac12(\mathrm{id}+\bar{\cdot}),\qquad P_{\mathbb{R}\{i,\vec u_{\mathrm r}\}}=\tfrac12(\mathrm{id}-\bar{\cdot}),
 $$
 $$
-P_{\mathbb{R}\{1,ij\}}=\tfrac12(\mathrm{id}+{}^{*}),\qquad P_{\mathbb{R}\{i,j\}}=\tfrac12(\mathrm{id}-{}^{*}),
+P_{\mathbb{R}\{1,\vec u_{\mathrm r}\}}=\tfrac12(\mathrm{id}+{}^{*}),\qquad P_{\mathbb{R}\{i,i\vec u_{\mathrm r}\}}=\tfrac12(\mathrm{id}-{}^{*}),
 $$
 and the block projections are the four products
 $$
@@ -131,9 +131,9 @@ $$
 
 *Proof.* This is the projection formula of *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*, §*The Fixed and Anti-Fixed Space of an Involution*, and the block projections are the products of the two commuting eigenspace projections for the pair $(\varepsilon_{1},\varepsilon_{2})$.
 
-**Theorem (the change of basis).** The real basis $\{1,i,j,ij\}$ and the real basis $\{\Pi_+,i\Pi_+,\Pi_-,i\Pi_-\}$ are related by
+**Theorem (the change of basis).** The real basis $\{1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}\}$ and the real basis $\{\Pi_+,i\Pi_+,\Pi_-,i\Pi_-\}$ are related by
 $$
-\Pi_+=\tfrac12+\tfrac12 j,\quad i\Pi_+=\tfrac12 i+\tfrac12 ij,\quad \Pi_-=\tfrac12-\tfrac12 j,\quad i\Pi_-=\tfrac12 i-\tfrac12 ij,
+\Pi_+=\tfrac12+\tfrac12 i\vec u_{\mathrm r},\quad i\Pi_+=\tfrac12 i+\tfrac12 -\vec u_{\mathrm r},\quad \Pi_-=\tfrac12-\tfrac12 i\vec u_{\mathrm r},\quad i\Pi_-=\tfrac12 i-\tfrac12 -\vec u_{\mathrm r},
 $$
 a real change of basis of determinant $\tfrac14$, so the idempotent decomposition and the block decomposition are two bases of the same real space and the change between them is invertible.
 
@@ -141,12 +141,12 @@ a real change of basis of determinant $\tfrac14$, so the idempotent decompositio
 
 ## Worked Example
 
-**A generic element in the two decompositions.** For $\breve Q=2+i+3j+4ij$ the four blocks carry the coordinates $2,1,3,4$, and the three halvings read
+**A generic element in the two decompositions.** For $\breve Q=2+i+3i\vec u_{\mathrm r}+4(-\vec u_{\mathrm r})$ the four blocks carry the coordinates $2,1,3,4$, and the three halvings read
 $$
-P_{\mathbb{C}}\breve Q=2+i,\quad P_{\mathbb{C}j}\breve Q=3j+4ij,\qquad P_{\mathbb{R}\{1,j\}}\breve Q=2+3j,\quad P_{\mathbb{R}\{i,ij\}}\breve Q=i+4ij,
+P_{\mathbb{C}}\breve Q=2+i,\quad P_{\mathbb{C}\vec u_{\mathrm r}}\breve Q=3i\vec u_{\mathrm r}+4(-\vec u_{\mathrm r}),\qquad P_{\mathbb{R}\{1,i\vec u_{\mathrm r}\}}\breve Q=2+3i\vec u_{\mathrm r},\quad P_{\mathbb{R}\{i,\vec u_{\mathrm r}\}}\breve Q=i+4(-\vec u_{\mathrm r}),
 $$
 $$
-P_{\mathbb{R}\{1,ij\}}\breve Q=2+4ij,\quad P_{\mathbb{R}\{i,j\}}\breve Q=i+3j,
+P_{\mathbb{R}\{1,\vec u_{\mathrm r}\}}\breve Q=2+4(-\vec u_{\mathrm r}),\quad P_{\mathbb{R}\{i,i\vec u_{\mathrm r}\}}\breve Q=i+3i\vec u_{\mathrm r},
 $$
 while the idempotent decomposition reads
 $$
@@ -156,20 +156,20 @@ so $\breve Q=(5+5i)\Pi_++(-1-3i)\Pi_-$. The element is invertible because $Q_{+}
 
 ## Summary
 
-The reduced biquaternion space decomposes in three ways along its remarkable subspaces. The bar and the tessarine sign are commuting involutions, and their **block decomposition** splits the real space into the four common eigenlines $\mathbb{R}\oplus\mathbb{R}i\oplus\mathbb{R}j\oplus\mathbb{R}ij$, labelled by the two signs $(\varepsilon_{\bar{}},\varepsilon_{\mathrm{ts}})$ with the star reading the product sign. Each involution gives a **halving** into its fixed and anti-fixed plane — the tessarine sign giving $\mathbb{C}\oplus\mathbb{C}j$, the bar giving $\mathbb{R}\{1,j\}\oplus\mathbb{R}\{i,ij\}$ and the star giving $\mathbb{R}\{1,ij\}\oplus\mathbb{R}\{i,j\}$ — and each halving is the grouping of the four blocks two by two. The **idempotent decomposition** splits the algebra into the two eigenlines of the multiplication by $j$, $\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$, and it is a decomposition of the algebra and not only of the space. The distinction is what is closed under the product: each halving is a $\mathbb{Z}_{2}$-grading, with the anti-fixed plane not a subalgebra, whereas the idempotent decomposition is a direct product, with each summand a minimal ideal and the mixed product zero, and its two projections are the algebra homomorphisms onto the two factors of $\mathbb{C}\times\mathbb{C}$. The projections of the halvings and of the blocks are the averaging formulas built on the involutions, $\tfrac12(\mathrm{id}\pm\sigma)$ and $\tfrac14(\mathrm{id}\pm\bar{\cdot})(\mathrm{id}\pm{}_{\mathrm{ts}})$, and the change between the real basis and the idempotent basis is the invertible real matrix of the two idempotents.
+The reduced biquaternion space decomposes in three ways along its remarkable subspaces. The bar and the tessarine sign are commuting involutions, and their **block decomposition** splits the real space into the four common eigenlines $\mathbb{R}\oplus\mathbb{R}i\oplus\mathbb{R}i\vec u_{\mathrm r}\oplus\mathbb{R}(-\vec u_{\mathrm r})$, labelled by the two signs $(\varepsilon_{\bar{}},\varepsilon_{\mathrm{ts}})$ with the star reading the product sign. Each involution gives a **halving** into its fixed and anti-fixed plane — the tessarine sign giving $\mathbb{C}\oplus\mathbb{C}\vec u_{\mathrm r}$, the bar giving $\mathbb{R}\{1,i\vec u_{\mathrm r}\}\oplus\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ and the star giving $\mathbb{R}\{1,-\vec u_{\mathrm r}\}\oplus\mathbb{R}\{i,i\vec u_{\mathrm r}\}$ — and each halving is the grouping of the four blocks two by two. The **idempotent decomposition** splits the algebra into the two eigenlines of the multiplication by $i\vec u_{\mathrm r}$, $\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$, and it is a decomposition of the algebra and not only of the space. The distinction is what is closed under the product: each halving is a $\mathbb{Z}_{2}$-grading, with the anti-fixed plane not a subalgebra, whereas the idempotent decomposition is a direct product, with each summand a minimal ideal and the mixed product zero, and its two projections are the algebra homomorphisms onto the two factors of $\mathbb{C}\times\mathbb{C}$. The projections of the halvings and of the blocks are the averaging formulas built on the involutions, $\tfrac12(\mathrm{id}\pm\sigma)$ and $\tfrac14(\mathrm{id}\pm\bar{\cdot})(\mathrm{id}\pm{}_{\mathrm{ts}})$, and the change between the real basis and the idempotent basis is the invertible real matrix of the two idempotents.
 
 ## Summary of Notation
 
 | symbol | meaning |
 |---|---|
 | $\mathbb{B}_{(\varepsilon_{1},\varepsilon_{2})}$ | a block, the common eigenspace of $(\bar{\cdot},{}_{\mathrm{ts}})$ with those signs |
-| $\mathbb{R},\mathbb{R}i,\mathbb{R}j,\mathbb{R}ij$ | the four blocks |
-| $\mathbb{C}\oplus\mathbb{C}j$ | the halving of the tessarine sign, the grading |
-| $\mathbb{R}\{1,j\}\oplus\mathbb{R}\{i,ij\}$ | the halving of the bar |
-| $\mathbb{R}\{1,ij\}\oplus\mathbb{R}\{i,j\}$ | the halving of the star |
+| $\mathbb{R},\mathbb{R}i,\mathbb{R}i\vec u_{\mathrm r},\mathbb{R}(-\vec u_{\mathrm r})$ | the four blocks |
+| $\mathbb{C}\oplus\mathbb{C}\vec u_{\mathrm r}$ | the halving of the tessarine sign, the grading |
+| $\mathbb{R}\{1,i\vec u_{\mathrm r}\}\oplus\mathbb{R}\{i,-\vec u_{\mathrm r}\}$ | the halving of the bar |
+| $\mathbb{R}\{1,-\vec u_{\mathrm r}\}\oplus\mathbb{R}\{i,i\vec u_{\mathrm r}\}$ | the halving of the star |
 | $\mathbb{C}\Pi_+\oplus\mathbb{C}\Pi_-$ | the idempotent decomposition, a direct product of ideals |
 | $P_{(\varepsilon_{1},\varepsilon_{2})}=\tfrac14(\mathrm{id}+\varepsilon_{1}\bar{\cdot})(\mathrm{id}+\varepsilon_{2}{}_{\mathrm{ts}})$ | the block projection |
-| $\{1,i,j,ij\}\leftrightarrow\{\Pi_+,i\Pi_+,\Pi_-,i\Pi_-\}$ | the change of basis |
+| $\{1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}\}\leftrightarrow\{\Pi_+,i\Pi_+,\Pi_-,i\Pi_-\}$ | the change of basis |
 
 ## Further Reading
 

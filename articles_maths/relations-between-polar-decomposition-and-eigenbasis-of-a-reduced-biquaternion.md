@@ -2,28 +2,28 @@
 
 ## Introduction
 
-A reduced biquaternion carries two decompositions of the same element. The **eigenvalue decomposition** of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion* writes $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ as
+A reduced biquaternion carries two decompositions of the same element. The **eigenvalue decomposition** of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion* writes $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ as
 
 $$
 \breve Q=\lambda_+\Pi_++\lambda_-\Pi_-,
 \qquad
 \lambda_\pm=Q_\pm=Q_{\blacktriangle}\pm Q_{\blacktriangledown},
 \quad
-\Pi_\pm=\tfrac12(1\pm j),
+\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r}),
 $$
 
 with $\lambda_\pm$ the complex eigenvalues and $\Pi_\pm$ the fixed central idempotents. The **polar decomposition** of *Polar Decomposition of Reduced Biquaternions* writes an invertible element $\breve Q$ as
 
 $$
 \breve Q=\exp(\breve Q_{\log})
-=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}\bigr)\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}}),
+=\varrho\bigl(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}\bigr)\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}}),
 \qquad
-\breve Q_{\log}=\ln\varrho+j\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}},
+\breve Q_{\log}=\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}},
 $$
 
 with $\varrho>0$, $\theta_{\mathrm{bst}}\in\mathbb{R}$ and $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ modulo the lattice $\Lambda$. This article states the dictionary between the two writings. It repeats no proof from the three source articles: the spectrum and the idempotents are those of the eigenvalue article, and the exponential, the logarithm and the polar word are those of the elementary and polar articles.
 
-The two decompositions answer different questions. The spectral writing separates $\breve Q$ into its two complex components $\lambda_+=Q_{\blacktriangle}+Q_{\blacktriangledown}$ and $\lambda_-=Q_{\blacktriangle}-Q_{\blacktriangledown}$, with fixed directions $\Pi_\pm$. The polar writing separates it into a modulus $\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})$ and a torus factor $u=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}})$, which carry the two real scales $\varrho_\pm=\varrho e^{\pm\theta_{\mathrm{bst}}}$ and the two phases $\theta_\pm=\theta_{\mathrm{pha}}\pm\theta_{\mathrm{phb}}$. The dictionary is a change of coordinates on the group of invertibles: the two complex numbers $\lambda_\pm$ are replaced by the four real numbers $(\varrho,\theta_{\mathrm{bst}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$, and the product and ratio of the eigenvalues give the sum and difference of the two phases.
+The two decompositions answer different questions. The spectral writing separates $\breve Q$ into its two complex components $\lambda_+=Q_{\blacktriangle}+Q_{\blacktriangledown}$ and $\lambda_-=Q_{\blacktriangle}-Q_{\blacktriangledown}$, with fixed directions $\Pi_\pm$. The polar writing separates it into a modulus $\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})$ and a torus factor $u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$, which carry the two real scales $\varrho_\pm=\varrho e^{\pm\theta_{\mathrm{bst}}}$ and the two phases $\theta_\pm=\theta_{\mathrm{pha}}\pm\theta_{\mathrm{phb}}$. The dictionary is a change of coordinates on the group of invertibles: the two complex numbers $\lambda_\pm$ are replaced by the four real numbers $(\varrho,\theta_{\mathrm{bst}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$, and the product and ratio of the eigenvalues give the sum and difference of the two phases.
 
 **The results.** The eigenvalues are recovered from the polar data by
 
@@ -57,9 +57,9 @@ with $\operatorname{Arg}$ the principal argument in $(-\pi,\pi]$. The first two 
 
 | Question | Answer |
 |---|---|
-| Element | $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ |
+| Element | $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ |
 | Eigenvalues | $\lambda_\pm=Q_{\blacktriangle}\pm Q_{\blacktriangledown}$ |
-| Eigenprojections | $\Pi_\pm=\tfrac12(1\pm j)$, fixed and central |
+| Eigenprojections | $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$, fixed and central |
 | Polar parameters | $\varrho>0$, $\theta_{\mathrm{bst}}\in\mathbb{R}$, $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})\in\mathbb{R}^2/\Lambda$ |
 | Eigenvalues from polar data | $\lambda_\pm=\varrho e^{i\theta_{\mathrm{pha}}}e^{\pm(\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}})}$ |
 | Polar data from eigenvalues | $\varrho=\sqrt{\lvert\lambda_+\lambda_-\rvert}$, $\theta_{\mathrm{bst}}=\tfrac12\ln\lvert\lambda_+/\lambda_-\rvert$ |
@@ -70,13 +70,13 @@ with $\operatorname{Arg}$ the principal argument in $(-\pi,\pi]$. The first two 
 | Ratio | $\lambda_+/\lambda_-=e^{2\theta_{\mathrm{bst}}}e^{2i\theta_{\mathrm{phb}}}$ |
 | Common domain | the invertibles, $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2\neq0$ |
 | Spectral domain | all $\breve Q$; the zero divisors have a spectrum but no polar word |
-| Kernel | $2\pi i\mathbb{Z}\oplus\pi i(1+j)\mathbb{Z}\cong\mathbb{Z}^2$ |
+| Kernel | $2\pi i\mathbb{Z}\oplus\pi i(1+i\vec u_{\mathrm r})\mathbb{Z}\cong\mathbb{Z}^2$ |
 
 ## The Two Decompositions
 
 ### The Eigenvalue Decomposition
 
-For $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$, the spectrum is
+For $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$, the spectrum is
 
 $$
 \sigma(\breve Q)=\{\lambda_+,\lambda_-\}
@@ -89,7 +89,7 @@ $$
 \boxed{\;
 \breve Q=\lambda_+\Pi_++\lambda_-\Pi_-,
 \qquad
-\Pi_\pm=\frac{1\pm j}{2}
+\Pi_\pm=\frac{1\pm i\vec u_{\mathrm r}}{2}
 \;},
 $$
 
@@ -101,7 +101,7 @@ with $\Pi_\pm$ primitive, orthogonal, complete and central. These are the statem
 | Sum | $\lambda_++\lambda_-=2Q_{\blacktriangle}$ |
 | Product | $\lambda_+\lambda_-=Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2$ |
 | Distinctness | $\lambda_+\neq\lambda_-\iff Q_{\blacktriangledown}\neq0$ |
-| Eigenprojections | $\Pi_\pm=\tfrac12(1\pm j)$ |
+| Eigenprojections | $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$ |
 | Decomposition | $\breve Q=\lambda_+\Pi_++\lambda_-\Pi_-$ |
 
 ### The Polar Decomposition
@@ -113,16 +113,16 @@ $$
 \breve Q=\exp(\breve Q_{\log})
 =\breve M_{\mathrm{mod}}\,u,
 \qquad
-\breve Q_{\log}=\ln\varrho+j\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}
+\breve Q_{\log}=\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}
 \;},
 $$
 
 with
 
 $$
-\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}),
+\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}),
 \qquad
-u=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}}),
+u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}}),
 $$
 
 and $\varrho>0$, $\theta_{\mathrm{bst}}\in\mathbb{R}$, $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ in the principal diamond $\lvert\theta_{\mathrm{pha}}\rvert+\lvert\theta_{\mathrm{phb}}\rvert\le\pi$ (boundary half-open). The factor $\breve M_{\mathrm{mod}}$ is the modulus, $u$ the unit factor, $\theta_{\mathrm{bst}}$ the boost, and $\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ the two phases. These are the statements of *Polar Decomposition of Reduced Biquaternions*, §*The Decomposition*, §*Existence and Uniqueness* and §*The Exponential Coordinates*.
@@ -130,12 +130,12 @@ and $\varrho>0$, $\theta_{\mathrm{bst}}\in\mathbb{R}$, $(\theta_{\mathrm{pha}},\
 | Polar item | Value |
 |---|---|
 | Domain | ${\mathbb{B}_{\mathrm{red}}}^\times=\{\breve Q:Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2\neq0\}$ |
-| Decomposition | $\breve Q=\breve M_{\mathrm{mod}}\,u=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}})$ |
-| Modulus | $\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})$, $\varrho>0$ |
-| Unit factor | $u=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}})$ |
+| Decomposition | $\breve Q=\breve M_{\mathrm{mod}}\,u=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$ |
+| Modulus | $\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})$, $\varrho>0$ |
+| Unit factor | $u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$ |
 | Parameters | $\ln\varrho,\theta_{\mathrm{bst}}\in\mathbb{R}$; $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})\in\mathbb{R}^2/\Lambda$ |
 | Principal domain | $\lvert\theta_{\mathrm{pha}}\rvert+\lvert\theta_{\mathrm{phb}}\rvert\le\pi$ |
-| Kernel | $2\pi i\mathbb{Z}\oplus\pi i(1+j)\mathbb{Z}\cong\mathbb{Z}^2$ |
+| Kernel | $2\pi i\mathbb{Z}\oplus\pi i(1+i\vec u_{\mathrm r})\mathbb{Z}\cong\mathbb{Z}^2$ |
 | Fibre of the exponential | $\operatorname{Log}\breve Q+\ker\exp\cong\mathbb{Z}^2$ |
 
 ### The Common Domain
@@ -163,7 +163,7 @@ The spectral domain is strictly larger than the polar domain. The gap is exactly
 
 ### The Eigenvalues from the Polar Parameters
 
-Let $\breve Q=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}})$ be an invertible element. Since $\breve Q\Pi_\pm=\lambda_\pm\Pi_\pm$, $j\Pi_+=\Pi_+$ and $j\Pi_-=-\Pi_-$, the eigenvalue on $\Pi_+$ is the coefficient of $\Pi_+$:
+Let $\breve Q=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$ be an invertible element. Since $\breve Q\Pi_\pm=\lambda_\pm\Pi_\pm$, $i\vec u_{\mathrm r}\Pi_+=\Pi_+$ and $i\vec u_{\mathrm r}\Pi_-=-\Pi_-$, the eigenvalue on $\Pi_+$ is the coefficient of $\Pi_+$:
 
 $$
 \lambda_+=\varrho e^{i\theta_{\mathrm{pha}}}\bigl(\cosh\theta_{\mathrm{bst}}+\sinh\theta_{\mathrm{bst}}\bigr)\bigl(\cos\theta_{\mathrm{phb}}+i\sin\theta_{\mathrm{phb}}\bigr)
@@ -269,9 +269,9 @@ The modulus has eigenvalues $\varrho_\pm$, the unit factor has eigenvalues $e^{i
 | Object | Eigenvalue decomposition | Polar reading |
 |---|---|---|
 | $\breve Q$ | $\lambda_+\Pi_++\lambda_-\Pi_-$ | $\breve M_{\mathrm{mod}}\,u$ |
-| Modulus $\breve M_{\mathrm{mod}}$ | $\varrho_+\Pi_++\varrho_-\Pi_-$ | $\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})$ |
-| Unit factor $u$ | $e^{i\theta_+}\Pi_++e^{i\theta_-}\Pi_-$ | $\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}})$ |
-| Exponent $\breve Q_{\log}$ | $(\ln\varrho_++i\theta_+)\Pi_++(\ln\varrho_-+i\theta_-)\Pi_-$ | $\ln\varrho+j\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}$ |
+| Modulus $\breve M_{\mathrm{mod}}$ | $\varrho_+\Pi_++\varrho_-\Pi_-$ | $\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})$ |
+| Unit factor $u$ | $e^{i\theta_+}\Pi_++e^{i\theta_-}\Pi_-$ | $\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$ |
+| Exponent $\breve Q_{\log}$ | $(\ln\varrho_++i\theta_+)\Pi_++(\ln\varrho_-+i\theta_-)\Pi_-$ | $\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}$ |
 
 The table shows the division of labour: the modulus carries the two scales $\varrho_\pm$, the unit factor carries the two phases $\theta_\pm$, and the exponent carries the two complex logarithms. The idempotents are fixed at every level.
 
@@ -282,24 +282,24 @@ Each factor of the polar word has its own spectral decomposition on the fixed id
 $$
 \varrho=\varrho\Pi_++\varrho\Pi_-,
 \qquad
-\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}=e^{\theta_{\mathrm{bst}}}\Pi_++e^{-\theta_{\mathrm{bst}}}\Pi_-,
+\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}=e^{\theta_{\mathrm{bst}}}\Pi_++e^{-\theta_{\mathrm{bst}}}\Pi_-,
 $$
 
 $$
 e^{i\theta_{\mathrm{pha}}}=e^{i\theta_{\mathrm{pha}}}\Pi_++e^{i\theta_{\mathrm{pha}}}\Pi_-,
 \qquad
-e^{ij\theta_{\mathrm{phb}}}=e^{i\theta_{\mathrm{phb}}}\Pi_++e^{-i\theta_{\mathrm{phb}}}\Pi_-.
+e^{-\vec u_{\mathrm r}\theta_{\mathrm{phb}}}=e^{i\theta_{\mathrm{phb}}}\Pi_++e^{-i\theta_{\mathrm{phb}}}\Pi_-.
 $$
 
 The modulus, the unit factor and the element follow:
 
 $$
-\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})
+\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})
 =\varrho e^{\theta_{\mathrm{bst}}}\Pi_++\varrho e^{-\theta_{\mathrm{bst}}}\Pi_-,
 $$
 
 $$
-u=e^{i\theta_{\mathrm{pha}}}e^{ij\theta_{\mathrm{phb}}}
+u=e^{i\theta_{\mathrm{pha}}}e^{-\vec u_{\mathrm r}\theta_{\mathrm{phb}}}
 =e^{i(\theta_{\mathrm{pha}}+\theta_{\mathrm{phb}})}\Pi_++e^{i(\theta_{\mathrm{pha}}-\theta_{\mathrm{phb}})}\Pi_-,
 \qquad
 \breve Q=\breve M_{\mathrm{mod}} u
@@ -311,11 +311,11 @@ The table collects the seven levels.
 | Factor | Closed form | Spectral decomposition | Eigenvalues |
 |---|---|---|---|
 | Radius | $\varrho$ | $\varrho\Pi_++\varrho\Pi_-$ | $\varrho,\varrho$ |
-| Boost factor | $\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}$ | $e^{\theta_{\mathrm{bst}}}\Pi_++e^{-\theta_{\mathrm{bst}}}\Pi_-$ | $e^{\theta_{\mathrm{bst}}},e^{-\theta_{\mathrm{bst}}}$ |
+| Boost factor | $\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}$ | $e^{\theta_{\mathrm{bst}}}\Pi_++e^{-\theta_{\mathrm{bst}}}\Pi_-$ | $e^{\theta_{\mathrm{bst}}},e^{-\theta_{\mathrm{bst}}}$ |
 | Central phase | $e^{i\theta_{\mathrm{pha}}}$ | $e^{i\theta_{\mathrm{pha}}}\Pi_++e^{i\theta_{\mathrm{pha}}}\Pi_-$ | $e^{i\theta_{\mathrm{pha}}},e^{i\theta_{\mathrm{pha}}}$ |
-| Relative phase | $e^{ij\theta_{\mathrm{phb}}}$ | $e^{i\theta_{\mathrm{phb}}}\Pi_++e^{-i\theta_{\mathrm{phb}}}\Pi_-$ | $e^{i\theta_{\mathrm{phb}}},e^{-i\theta_{\mathrm{phb}}}$ |
-| Modulus | $\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})$ | $\varrho_+\Pi_++\varrho_-\Pi_-$ | $\varrho_\pm=\varrho e^{\pm\theta_{\mathrm{bst}}}$ |
-| Unit factor | $u=e^{i\theta_{\mathrm{pha}}}e^{ij\theta_{\mathrm{phb}}}$ | $e^{i\theta_+}\Pi_++e^{i\theta_-}\Pi_-$ | $e^{i\theta_\pm}$ |
+| Relative phase | $e^{-\vec u_{\mathrm r}\theta_{\mathrm{phb}}}$ | $e^{i\theta_{\mathrm{phb}}}\Pi_++e^{-i\theta_{\mathrm{phb}}}\Pi_-$ | $e^{i\theta_{\mathrm{phb}}},e^{-i\theta_{\mathrm{phb}}}$ |
+| Modulus | $\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})$ | $\varrho_+\Pi_++\varrho_-\Pi_-$ | $\varrho_\pm=\varrho e^{\pm\theta_{\mathrm{bst}}}$ |
+| Unit factor | $u=e^{i\theta_{\mathrm{pha}}}e^{-\vec u_{\mathrm r}\theta_{\mathrm{phb}}}$ | $e^{i\theta_+}\Pi_++e^{i\theta_-}\Pi_-$ | $e^{i\theta_\pm}$ |
 | Element | $\breve Q=\breve M_{\mathrm{mod}} u$ | $\lambda_+\Pi_++\lambda_-\Pi_-$ | $\lambda_\pm=\varrho e^{i\theta_{\mathrm{pha}}}e^{\pm(\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}})}$ |
 
 The central phase has the same eigenvalue on both idempotents; the relative phase is the factor that distinguishes them. This is the reduced-biquaternion analogue of the boost and rotor split: the boost $\theta_{\mathrm{bst}}$ and the relative phase $\theta_{\mathrm{phb}}$ act with opposite signs, while the total phase $\theta_{\mathrm{pha}}$ acts with the same sign.
@@ -325,7 +325,7 @@ The central phase has the same eigenvalue on both idempotents; the relative phas
 The exponent splits as
 
 $$
-\breve Q_{\log}=\ln\varrho+j\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}
+\breve Q_{\log}=\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}
 =(\ln\varrho+\theta_{\mathrm{bst}}+i\theta_+)\Pi_++(\ln\varrho-\theta_{\mathrm{bst}}+i\theta_-)\Pi_-,
 $$
 
@@ -348,7 +348,7 @@ The eigenvalues of the exponent are $\ln\varrho_\pm+i\theta_\pm$, the principal 
 | $\lambda_+/\lambda_-$ | boost and relative phase | $\theta_{\mathrm{bst}}=\tfrac12\ln\lvert\lambda_+/\lambda_-\rvert$, $2\theta_{\mathrm{phb}}=\arg(\lambda_+/\lambda_-)$ | $\theta_{\mathrm{phb}}$ modulo $\pi$ |
 | Individual arguments | the representative | $\theta_\pm=\operatorname{Arg}\lambda_\pm$, $\theta_{\mathrm{pha}}=\tfrac12(\theta_++\theta_-)$, $\theta_{\mathrm{phb}}=\tfrac12(\theta_+-\theta_-)$ | — (the representative is fixed) |
 | $\lambda_\pm$ | the element | $\breve Q=\lambda_+\Pi_++\lambda_-\Pi_-$ | — |
-| $\varrho,\theta_{\mathrm{bst}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ | the element | $\breve Q=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})e^{i\theta_{\mathrm{pha}}}e^{ij\theta_{\mathrm{phb}}}$ | the lattice |
+| $\varrho,\theta_{\mathrm{bst}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ | the element | $\breve Q=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})e^{i\theta_{\mathrm{pha}}}e^{-\vec u_{\mathrm r}\theta_{\mathrm{phb}}}$ | the lattice |
 | $\breve Q_{\log}$ | the element | $\exp(\breve Q_{\log})=\breve Q$ | the kernel lattice |
 
 The product and the ratio determine $\theta_{\mathrm{pha}}$ and $\theta_{\mathrm{phb}}$ only modulo $\pi$; the individual arguments fix the representative in the principal diamond, and then the dictionary is a bijection. There is no continuous free direction once the individual arguments are used: the eigenprojections are fixed, so the four polar parameters are coordinates on the group of invertibles, not a section of a larger word map.
@@ -373,7 +373,7 @@ A nonzero zero divisor has $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=0$ and
 $$
 \breve Q=\lambda_+\Pi_+\quad\text{or}\quad\breve Q=\lambda_-\Pi_-,
 \qquad
-\Pi_\pm=\tfrac12(1\pm j).
+\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r}).
 $$
 
 Its spectrum is distinct, and the eigenvalue decomposition exists. The polar decomposition does not: the boost formula diverges, $\theta_{\mathrm{bst}}=\tfrac12\ln\lvert\lambda_+/\lambda_-\rvert\to\pm\infty$, when one eigenvalue is zero, and the complex logarithm of the zero eigenvalue does not exist. The zero-divisor set is the boundary of the polar domain, not a spectral degeneration.
@@ -394,22 +394,22 @@ The exponential of $\mathbb{B}_{\mathrm{red}}$ has kernel
 
 $$
 \ker\exp=2\pi i(\mathbb{Z}\Pi_+\oplus\mathbb{Z}\Pi_-)
-=2\pi i\mathbb{Z}\oplus\pi i(1+j)\mathbb{Z}\cong\mathbb{Z}^2,
+=2\pi i\mathbb{Z}\oplus\pi i(1+i\vec u_{\mathrm r})\mathbb{Z}\cong\mathbb{Z}^2,
 $$
 
-generated by $2\pi i$ and $\pi i(1+j)$ (*Reduced Biquaternion Elementary Functions*, §*The Kernel and the Image*). In spectral terms, a logarithm is a pair $(\log\lambda_+,\log\lambda_-)$, and adding $2\pi i k$ to the first and $2\pi i l$ to the second gives the same element. In the phases this is
+generated by $2\pi i$ and $\pi i(1+i\vec u_{\mathrm r})$ (*Reduced Biquaternion Elementary Functions*, §*The Kernel and the Image*). In spectral terms, a logarithm is a pair $(\log\lambda_+,\log\lambda_-)$, and adding $2\pi i k$ to the first and $2\pi i l$ to the second gives the same element. In the phases this is
 
 $$
 (\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})\longmapsto\bigl(\theta_{\mathrm{pha}}+\pi(k+l),\ \theta_{\mathrm{phb}}+\pi(k-l)\bigr),
 $$
 
-which is the lattice $\Lambda=\langle(2\pi,0),(\pi,\pi)\rangle$. The scalar period $2\pi i$ shifts $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ by $(2\pi,0)$; the split period $\pi i(1+j)$ shifts it by $(\pi,\pi)$. The period $\pi i(1-j)$ shifts it by $(\pi,-\pi)$ and is the difference of the other two modulo $2\pi$.
+which is the lattice $\Lambda=\langle(2\pi,0),(\pi,\pi)\rangle$. The scalar period $2\pi i$ shifts $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ by $(2\pi,0)$; the split period $\pi i(1+i\vec u_{\mathrm r})$ shifts it by $(\pi,\pi)$. The period $\pi i(1-i\vec u_{\mathrm r})$ shifts it by $(\pi,-\pi)$ and is the difference of the other two modulo $2\pi$.
 
 | Kernel element | Shift in $(\log\lambda_+,\log\lambda_-)$ | Shift in $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ |
 |---|---|---|
 | $2\pi i$ | $(2\pi i,2\pi i)$ | $(2\pi,0)$ |
-| $\pi i(1+j)$ | $(2\pi i,0)$ | $(\pi,\pi)$ |
-| $\pi i(1-j)$ | $(0,2\pi i)$ | $(\pi,-\pi)$ |
+| $\pi i(1+i\vec u_{\mathrm r})$ | $(2\pi i,0)$ | $(\pi,\pi)$ |
+| $\pi i(1-i\vec u_{\mathrm r})$ | $(0,2\pi i)$ | $(\pi,-\pi)$ |
 
 ### The Fibre
 
@@ -423,7 +423,7 @@ In the principal diamond exactly one point of the fibre lies, so the polar data 
 
 | Item | Value |
 |---|---|
-| Kernel | $\mathbb{Z}^2$, generated by $2\pi i$ and $\pi i(1+j)$ |
+| Kernel | $\mathbb{Z}^2$, generated by $2\pi i$ and $\pi i(1+i\vec u_{\mathrm r})$ |
 | Fibre | $\operatorname{Log}\breve Q+\mathbb{Z}^2$ |
 | Fundamental domain | $\lvert\theta_{\mathrm{pha}}\rvert+\lvert\theta_{\mathrm{phb}}\rvert\le\pi$, area $2\pi^2$ |
 | Spectral coordinates of the exponent | $(\log\lambda_+,\log\lambda_-)$ modulo $2\pi i\mathbb{Z}^2$ |
@@ -433,7 +433,7 @@ The table records the exact correspondence: the two integer ambiguities of the s
 
 ## The Matrix Picture
 
-In the complex basis $\{1,j\}$ the left multiplication by $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ is
+In the complex basis $\{1,i\vec u_{\mathrm r}\}$ the left multiplication by $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ is
 
 $$
 \mathsf M(\breve Q)=\begin{pmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\Q_{\blacktriangledown}&Q_{\blacktriangle}\end{pmatrix},
@@ -473,7 +473,7 @@ The full case-by-case computation is in *Worked Examples of Polar Decomposition 
 
 ### A Generic Element
 
-Take $\breve Q=3+4i+j(1-i)$, with $Q_{\blacktriangle}=3+4i$ and $Q_{\blacktriangledown}=1-i$. The eigenvalues are
+Take $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$, with $Q_{\blacktriangle}=3+4i$ and $Q_{\blacktriangledown}=1-i$. The eigenvalues are
 
 $$
 \lambda_+=Q_{\blacktriangle}+Q_{\blacktriangledown}=4+3i,
@@ -508,13 +508,13 @@ The exponent is
 
 $$
 \operatorname{Log}\breve Q=1.6465429137+0.9168955292\,i
--0.0371050013\,j-0.2733944204\,ij,
+-0.0371050013\,i\vec u_{\mathrm r}+0.2733944204\,\vec u_{\mathrm r},
 $$
 
 and the reconstruction is
 
 $$
-\exp(\operatorname{Log}\breve Q)=3+4i+j(1-i),
+\exp(\operatorname{Log}\breve Q)=3+4i+i\vec u_{\mathrm r}(1-i),
 $$
 
 with Euclidean error $1.9\times10^{-15}$. The product and ratio are
@@ -531,37 +531,37 @@ whose modulus and arguments give $\varrho^2=5\sqrt{29}$ and $2\theta_{\mathrm{ph
 
 | $\breve Q$ | $\lambda_+$ | $\lambda_-$ | $\varrho$ | $\theta_{\mathrm{bst}}$ | $\theta_{\mathrm{pha}}$ | $\theta_{\mathrm{phb}}$ |
 |---|---|---|---|---|---|---|
-| $3+4i+j(1-i)$ | $4+3i$ | $2+5i$ | $5.1890099283$ | $-0.0371050013$ | $0.9168955292$ | $-0.2733944204$ |
+| $3+4i+i\vec u_{\mathrm r}(1-i)$ | $4+3i$ | $2+5i$ | $5.1890099283$ | $-0.0371050013$ | $0.9168955292$ | $-0.2733944204$ |
 | $1+i$ | $1+i$ | $1+i$ | $\sqrt2$ | $0$ | $\pi/4$ | $0$ |
 | $i$ | $i$ | $i$ | $1$ | $0$ | $\pi/2$ | $0$ |
-| $ij$ | $i$ | $-i$ | $1$ | $0$ | $0$ | $\pi/2$ |
-| $j$ | $1$ | $-1$ | $1$ | $0$ | $\pi/2$ | $-\pi/2$ |
-| $\exp(j\ln2)$ | $2$ | $1/2$ | $1$ | $\ln2$ | $0$ | $0$ |
+| $-\vec u_{\mathrm r}$ | $i$ | $-i$ | $1$ | $0$ | $0$ | $\pi/2$ |
+| $i\vec u_{\mathrm r}$ | $1$ | $-1$ | $1$ | $0$ | $\pi/2$ | $-\pi/2$ |
+| $\exp(i\vec u_{\mathrm r}\ln2)$ | $2$ | $1/2$ | $1$ | $\ln2$ | $0$ | $0$ |
 | $-1$ | $-1$ | $-1$ | $1$ | $0$ | $\pi$ | $0$ |
 
-The scalar rows $1+i$, $i$ and $-1$ have $Q_{\blacktriangledown}=0$ and repeated eigenvalues; the row $ij$ has $Q_{\blacktriangle}=0$ and $Q_{\blacktriangledown}=i$, so $\lambda_+=i$ and $\lambda_-=-i$ are distinct; the row $j$ has $\lambda_+=1$ and $\lambda_-=-1$. The zero divisor $1+j$ has $\lambda_+=2$, $\lambda_-=0$ and no polar row.
+The scalar rows $1+i$, $i$ and $-1$ have $Q_{\blacktriangledown}=0$ and repeated eigenvalues; the row $-\vec u_{\mathrm r}$ has $Q_{\blacktriangle}=0$ and $Q_{\blacktriangledown}=i$, so $\lambda_+=i$ and $\lambda_-=-i$ are distinct; the row $i\vec u_{\mathrm r}$ has $\lambda_+=1$ and $\lambda_-=-1$. The zero divisor $1+i\vec u_{\mathrm r}$ has $\lambda_+=2$, $\lambda_-=0$ and no polar row.
 
 ### The Hyperbolic Line and the Phases
 
-For $\breve Q=\exp(j\theta_{\mathrm{bst}})=\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}}$ the eigenvalues are $e^{\theta_{\mathrm{bst}}}$ and $e^{-\theta_{\mathrm{bst}}}$, both positive real; the dictionary gives $\varrho=1$, $\theta_{\mathrm{bst}}=\theta_{\mathrm{bst}}$, $\theta_{\mathrm{pha}}=\theta_{\mathrm{phb}}=0$. For $\breve Q=i$ the two eigenvalues are both $i$; the dictionary gives $\varrho=1$, $\theta_{\mathrm{bst}}=0$, $\theta_{\mathrm{pha}}=\pi/2$, $\theta_{\mathrm{phb}}=0$. For $\breve Q=ij$ the eigenvalues are $i$ and $-i$; the dictionary gives $\varrho=1$, $\theta_{\mathrm{bst}}=0$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{phb}}=\pi/2$. For $\breve Q=j$ the eigenvalues are $1$ and $-1$; the dictionary gives $\varrho=1$, $\theta_{\mathrm{bst}}=0$, $\theta_{\mathrm{pha}}=\pi/2$, $\theta_{\mathrm{phb}}=-\pi/2$, on the boundary of the principal diamond. These are the same four cases as in *Worked Examples of Polar Decomposition of Reduced Biquaternions*, cases 3 to 6, read through the spectrum.
+For $\breve Q=\exp(i\vec u_{\mathrm r}\theta_{\mathrm{bst}})=\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}}$ the eigenvalues are $e^{\theta_{\mathrm{bst}}}$ and $e^{-\theta_{\mathrm{bst}}}$, both positive real; the dictionary gives $\varrho=1$, $\theta_{\mathrm{bst}}=\theta_{\mathrm{bst}}$, $\theta_{\mathrm{pha}}=\theta_{\mathrm{phb}}=0$. For $\breve Q=i$ the two eigenvalues are both $i$; the dictionary gives $\varrho=1$, $\theta_{\mathrm{bst}}=0$, $\theta_{\mathrm{pha}}=\pi/2$, $\theta_{\mathrm{phb}}=0$. For $\breve Q=-\vec u_{\mathrm r}$ the eigenvalues are $i$ and $-i$; the dictionary gives $\varrho=1$, $\theta_{\mathrm{bst}}=0$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{phb}}=\pi/2$. For $\breve Q=i\vec u_{\mathrm r}$ the eigenvalues are $1$ and $-1$; the dictionary gives $\varrho=1$, $\theta_{\mathrm{bst}}=0$, $\theta_{\mathrm{pha}}=\pi/2$, $\theta_{\mathrm{phb}}=-\pi/2$, on the boundary of the principal diamond. These are the same four cases as in *Worked Examples of Polar Decomposition of Reduced Biquaternions*, cases 3 to 6, read through the spectrum.
 
 ### The Kernel and the Branch
 
 The element $-1$ has the four corner logarithms
 
 $$
-i\pi,\qquad -i\pi,\qquad i\pi j,\qquad -i\pi j,
+i\pi,\qquad -i\pi,\qquad i\pi i\vec u_{\mathrm r},\qquad -i\pi i\vec u_{\mathrm r},
 $$
 
-with exponents $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})=(\pi,0),(-\pi,0),(0,\pi),(0,-\pi)$, all with exponential $-1$. The differences are generated by the kernel elements $2\pi i$, $\pi i(1+j)$ and $\pi i(1-j)$. In spectral terms, the two eigenvalues of $-1$ are both $-1$, and the four logarithms are the four choices of the argument $\pm\pi$ in each eigenvalue; the principal choice $(\theta_+,\theta_-)=(\pi,\pi)$, that is $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})=(\pi,0)$, gives $i\pi$, and the other three are obtained by adding kernel elements. This is the rank-two non-uniqueness in its simplest form.
+with exponents $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})=(\pi,0),(-\pi,0),(0,\pi),(0,-\pi)$, all with exponential $-1$. The differences are generated by the kernel elements $2\pi i$, $\pi i(1+i\vec u_{\mathrm r})$ and $\pi i(1-i\vec u_{\mathrm r})$. In spectral terms, the two eigenvalues of $-1$ are both $-1$, and the four logarithms are the four choices of the argument $\pm\pi$ in each eigenvalue; the principal choice $(\theta_+,\theta_-)=(\pi,\pi)$, that is $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})=(\pi,0)$, gives $i\pi$, and the other three are obtained by adding kernel elements. This is the rank-two non-uniqueness in its simplest form.
 
 ## Summary
 
-For a reduced biquaternion unit $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$, the eigenvalue decomposition and the polar decomposition are related by
+For a reduced biquaternion unit $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$, the eigenvalue decomposition and the polar decomposition are related by
 
 $$
 \breve Q=\lambda_+\Pi_++\lambda_-\Pi_-
-=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}}),
+=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}}),
 $$
 
 with
@@ -598,7 +598,7 @@ The table collects the formulas in one place.
 | Product | $\lambda_+\lambda_-=Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=\varrho^2e^{2i\theta_{\mathrm{pha}}}$ |
 | Ratio | $\lambda_+/\lambda_-=e^{2\theta_{\mathrm{bst}}}e^{2i\theta_{\mathrm{phb}}}$ |
 | Exponent eigenvalues | $\log\lambda_\pm=\ln\varrho\pm\theta_{\mathrm{bst}}+i(\theta_{\mathrm{pha}}\pm\theta_{\mathrm{phb}})$ |
-| Kernel of $\exp$ | $2\pi i\mathbb{Z}\oplus\pi i(1+j)\mathbb{Z}\cong\mathbb{Z}^2$ |
+| Kernel of $\exp$ | $2\pi i\mathbb{Z}\oplus\pi i(1+i\vec u_{\mathrm r})\mathbb{Z}\cong\mathbb{Z}^2$ |
 | Fibre of $\exp$ | $\operatorname{Log}\breve Q+\mathbb{Z}^2$ |
 | Principal domain | $\lvert\theta_{\mathrm{pha}}\rvert+\lvert\theta_{\mathrm{phb}}\rvert\le\pi$ |
 | Zero divisors | distinct spectrum, no polar decomposition |
@@ -614,7 +614,7 @@ The table compares the three relation articles; in the split-complex column, $\s
 | Eigenprojections | fixed $\Pi_\pm$ | fixed $\Pi_\pm$ | variable $\tilde\Pi_{\mathrm{id},\pm}$ |
 | Polar parameters | $\varrho,\theta_{\mathrm{bst}},\epsilon$ | $\varrho,\theta_{\mathrm{bst}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ | $\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{bst}},\theta_{\mathrm{rot}},\vec u_{\mathrm b},\vec u_{\mathrm r}$ |
 | Eigenvalues from polar data | $\sigma_\pm \varrho e^{\pm\theta_{\mathrm{bst}}}$ | $\varrho e^{i\theta_{\mathrm{pha}}}e^{\pm(\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}})}$ | $\varrho e^{i\theta_{\mathrm{pha}}}\bigl(U_t\pm i(\vec U\cdot\vec U)^{1/2}\bigr)$ |
-| Polar factors from spectrum | $\varrho$, $\epsilon=\sigma_+\Pi_++\sigma_-\Pi_-$, $e^{\theta_{\mathrm{bst}} j}=e^{\theta_{\mathrm{bst}}}\Pi_++e^{-\theta_{\mathrm{bst}}}\Pi_-$ | $\breve M_{\mathrm{mod}}=\varrho_+\Pi_++\varrho_-\Pi_-$, $u=e^{i\theta_+}\Pi_++e^{i\theta_-}\Pi_-$ | $\tilde U=\dfrac{\lambda_+}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},+}+\dfrac{\lambda_-}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},-}$, $\tilde U_{\mathrm b}=(\tilde U\tilde U^*)^{1/2}$, $\tilde u_{\mathrm r}=\tilde U_{\mathrm b}^{-1}\tilde U$ |
+| Polar factors from spectrum | $\varrho$, $\epsilon=\sigma_+\Pi_++\sigma_-\Pi_-$, $e^{\theta_{\mathrm{bst}} i\vec u_{\mathrm r}}=e^{\theta_{\mathrm{bst}}}\Pi_++e^{-\theta_{\mathrm{bst}}}\Pi_-$ | $\breve M_{\mathrm{mod}}=\varrho_+\Pi_++\varrho_-\Pi_-$, $u=e^{i\theta_+}\Pi_++e^{i\theta_-}\Pi_-$ | $\tilde U=\dfrac{\lambda_+}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},+}+\dfrac{\lambda_-}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},-}$, $\tilde U_{\mathrm b}=(\tilde U\tilde U^*)^{1/2}$, $\tilde u_{\mathrm r}=\tilde U_{\mathrm b}^{-1}\tilde U$ |
 | Discrete data | $\epsilon\in(\mathbb{Z}/2)^2$ | lattice $\Lambda$ in $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ | none |
 | Polar domain | $q^2-q'{}^2\neq0$ | $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2\neq0$ | $Q_t^2+Q_x^2+Q_y^2+Q_z^2\neq0$ |
 | Spectral domain | all $Q$ | all $\breve Q$ | $Q_x^2+Q_y^2+Q_z^2\neq0$, or $\vec Q=0$ |
@@ -630,18 +630,18 @@ Read down a column for one algebra and across a row for one concept. The first t
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ | the reduced biquaternion algebra |
-| $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ | a reduced biquaternion |
+| $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | a reduced biquaternion |
 | $\lambda_\pm=Q_{\blacktriangle}\pm Q_{\blacktriangledown}$ | the eigenvalues |
-| $\Pi_\pm=\tfrac12(1\pm j)$ | the fixed central idempotents |
+| $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the fixed central idempotents |
 | $Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2=\lambda_+\lambda_-$ | the reduced product |
 | $\varrho=\sqrt{\lvert Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2\rvert}$ | the radius |
 | $\theta_{\mathrm{bst}}$ | the boost |
 | $\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$ | the two phases |
 | $\Lambda=\langle2\pi(1,0),\pi(1,1)\rangle$ | the lattice of the phases |
 | $\lvert\theta_{\mathrm{pha}}\rvert+\lvert\theta_{\mathrm{phb}}\rvert\le\pi$ | the principal diamond |
-| $\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+j\sinh\theta_{\mathrm{bst}})$ | the modulus |
-| $u=\exp(i\theta_{\mathrm{pha}})\exp(ij\theta_{\mathrm{phb}})$ | the unit factor |
-| $\breve Q_{\log}=\ln\varrho+j\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}+ij\theta_{\mathrm{phb}}$ | the exponent |
+| $\breve M_{\mathrm{mod}}=\varrho(\cosh\theta_{\mathrm{bst}}+i\vec u_{\mathrm r}\sinh\theta_{\mathrm{bst}})$ | the modulus |
+| $u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$ | the unit factor |
+| $\breve Q_{\log}=\ln\varrho+i\vec u_{\mathrm r}\theta_{\mathrm{bst}}+i\theta_{\mathrm{pha}}-\vec u_{\mathrm r}\theta_{\mathrm{phb}}$ | the exponent |
 | $\varrho_\pm=\varrho e^{\pm\theta_{\mathrm{bst}}}$ | the two scales |
 | $\theta_\pm=\theta_{\mathrm{pha}}\pm\theta_{\mathrm{phb}}$ | the two phase arguments |
 | $\operatorname{Arg}$ | the principal argument in $(-\pi,\pi]$ |

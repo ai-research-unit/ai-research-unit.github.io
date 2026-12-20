@@ -13,12 +13,12 @@ The source is Cui-E Yu, Xin Liu, Hui Luo and Yang Zhang, "Reduced biquaternion t
 Let $A_{\mathrm R},A_{\mathrm G},A_{\mathrm B}\in\mathbb{R}^{n_1\times n_2\times n_3}$ be the red, green and blue channels of a video with $n_1\times n_2$ pixels and $n_3$ frames. The **color video tensor** is
 
 $$
-A_{\mathrm C}(m,n,t)=A_{\mathrm R}(m,n,t)i+A_{\mathrm G}(m,n,t)j+A_{\mathrm B}(m,n,t)ij.
+A_{\mathrm C}(m,n,t)=A_{\mathrm R}(m,n,t)i+A_{\mathrm G}(m,n,t)i\vec u_{\mathrm r}+A_{\mathrm B}(m,n,t)(-\vec u_{\mathrm r}).
 $$
 
-The source writes the last term $A_{\mathrm B}k$ with $k=ij$; the basis element is the same. The frame index $t$ is kept apart from the basis symbol $ij$ here.
+The source writes the last term $A_{\mathrm B}k$ with $k=-\vec u_{\mathrm r}$; the basis element is the same. The frame index $t$ is kept apart from the basis symbol $-\vec u_{\mathrm r}$ here.
 
-The frontal slice $A_{\mathrm C}(:,:,t)$ is the $t$-th frame, and each pixel is a pure reduced biquaternion with no real part. In the notation of the branch, $A_{\mathrm C}=A_0+A_1i+A_2j+A_3ij$ with
+The frontal slice $A_{\mathrm C}(:,:,t)$ is the $t$-th frame, and each pixel is a pure reduced biquaternion with no real part. In the notation of the branch, $A_{\mathrm C}=A_0+A_1i+A_2i\vec u_{\mathrm r}+A_3(-\vec u_{\mathrm r})$ with
 
 $$
 A_0=0,\qquad A_1=A_{\mathrm R},\qquad A_2=A_{\mathrm G},\qquad A_3=A_{\mathrm B}.
@@ -41,7 +41,7 @@ A_{\mathrm B}=\operatorname{Im}\frac{A_{(1)}-A_{(2)}}{2}
 \;}.
 $$
 
-**Remark (the real part).** The encoding uses three of the four real coordinates; the fourth, $A_0$, is zero. The t-product and the t-SVD are taken over the full algebra, and a product or an approximation of pure tensors need not be pure: the real part is a residual, not a color channel. **The color reconstruction reads the coefficients of $i,j,ij$ and discards the real part.** The source's model uses the same pure encoding.
+**Remark (the real part).** The encoding uses three of the four real coordinates; the fourth, $A_0$, is zero. The t-product and the t-SVD are taken over the full algebra, and a product or an approximation of pure tensors need not be pure: the real part is a residual, not a color channel. **The color reconstruction reads the coefficients of $i,i\vec u_{\mathrm r},-\vec u_{\mathrm r}$ and discards the real part.** The source's model uses the same pure encoding.
 
 **Remark (the time mode).** The t-product convolves along the third mode circularly. The video is therefore treated as periodic in time. This is the modeling assumption of the t-product, not a property of the video; the first and last frames are coupled by the circular convolution. The source uses the same convention. A non-periodic treatment requires a different transform or a boundary extension, and it is outside this article.
 
@@ -87,7 +87,7 @@ For $n_1=n_2=256$, $n_3=100$ and $k=20$, the two ratios are $6.39$ and $4.79$. T
 
 **The algorithm.**
 
-1. Encode the video as $A_{\mathrm C}=A_{\mathrm R}i+A_{\mathrm G}j+A_{\mathrm B}ij$.
+1. Encode the video as $A_{\mathrm C}=A_{\mathrm R}i+A_{\mathrm G}i\vec u_{\mathrm r}+A_{\mathrm B}(-\vec u_{\mathrm r})$.
 2. Compute the t-SVD by the algorithm of *The Singular Value Decomposition of a Reduced Biquaternion Tensor*: transform the two idempotent coordinates, take the complex SVDs of the transform slices, assemble $U,S,V$, and invert the transform.
 3. Keep the first $k$ diagonal tubes and the corresponding columns.
 4. Reconstruct $A_{\mathrm C,k}$ and decode the three channels.
@@ -184,13 +184,13 @@ For the deblurring, the blur tensor was an invertible element with a cyclic shif
 
 ## Summary
 
-A color video is encoded as $A_{\mathrm C}=A_{\mathrm R}i+A_{\mathrm G}j+A_{\mathrm B}ij$, one frame per frontal slice. The rank-$k$ truncation of its t-SVD compresses the video; the stored factors have $n_3k(n_1+n_2+1)$ reduced biquaternion entries, and the compression ratio is $n_1n_2/[k(n_1+n_2+1)]$ against the encoded tensor and $3n_1n_2/[4k(n_1+n_2+1)]$ against RGB. The reconstruction error is measured by the per-frame PSNR $10\log_{10}(3n_1n_2\lVert C\rVert_\infty^2/\langle C-C_k\rangle_*)$, averaged over the frames. Deblurring solves $H\ast X=B$: the inverse when $H$ is invertible, the pseudoinverse or a Tikhonov solution otherwise, all slicewise in the Fourier domain. The reduced biquaternion algorithms replace the quaternion SVD by two complex SVDs and the quaternion transform by two complex transforms; the asymptotic cost is the same and the constants are smaller. **The compression is optimal for the tubal rank, the deblurring is the tensor-equation solution, and the color video is one reduced biquaternion tensor.**
+A color video is encoded as $A_{\mathrm C}=A_{\mathrm R}i+A_{\mathrm G}i\vec u_{\mathrm r}+A_{\mathrm B}(-\vec u_{\mathrm r})$, one frame per frontal slice. The rank-$k$ truncation of its t-SVD compresses the video; the stored factors have $n_3k(n_1+n_2+1)$ reduced biquaternion entries, and the compression ratio is $n_1n_2/[k(n_1+n_2+1)]$ against the encoded tensor and $3n_1n_2/[4k(n_1+n_2+1)]$ against RGB. The reconstruction error is measured by the per-frame PSNR $10\log_{10}(3n_1n_2\lVert C\rVert_\infty^2/\langle C-C_k\rangle_*)$, averaged over the frames. Deblurring solves $H\ast X=B$: the inverse when $H$ is invertible, the pseudoinverse or a Tikhonov solution otherwise, all slicewise in the Fourier domain. The reduced biquaternion algorithms replace the quaternion SVD by two complex SVDs and the quaternion transform by two complex transforms; the asymptotic cost is the same and the constants are smaller. **The compression is optimal for the tubal rank, the deblurring is the tensor-equation solution, and the color video is one reduced biquaternion tensor.**
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $A_{\mathrm C}=A_{\mathrm R}i+A_{\mathrm G}j+A_{\mathrm B}ij$ | The color video tensor |
+| $A_{\mathrm C}=A_{\mathrm R}i+A_{\mathrm G}i\vec u_{\mathrm r}+A_{\mathrm B}(-\vec u_{\mathrm r})$ | The color video tensor |
 | $A_{\mathrm C,k}$ | The rank-$k$ reconstruction |
 | $U_k,S_k,V_k$ | The truncated t-SVD factors |
 | $\mathrm{PSNR}$ | The peak signal-to-noise ratio |

@@ -8,7 +8,7 @@ The reduced biquaternion algebra
 $$
 \mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}
 $$
-carries two quadratic conditions on an element $\breve Q=Q_\blacktriangle+jQ_\blacktriangledown$:
+carries two quadratic conditions on an element $\breve Q=Q_\blacktriangle+i\vec u_{\mathrm r}Q_\blacktriangledown$:
 $$
 \nu(\breve Q)=Q_+Q_-=Q_\blacktriangle^{2}-Q_\blacktriangledown^{2},
 \qquad
@@ -16,7 +16,7 @@ $$
 $$
 The first is the reduced norm; it is multiplicative, vanishes on the two hyperplanes $Q_+=0$ and $Q_-=0$, whose nonzero points are the zero divisors, and decides invertibility. The second is the square of the eigenvalue difference, the discriminant of the characteristic polynomial; it vanishes on the scalar line $Q_+=Q_-$ and decides whether the two eigenvalues can be told apart. This article compares the two, proves that the conditions are independent, shows that the zero divisors are spectrally regular and that the punctured scalar line is norm-regular and spectrally degenerate, identifies the origin as doubly degenerate, and records the chain of invariants. The spectral criterion is *Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra*; the four combinations are *The four strata of the Reduced Biquaternion Algebra*.
 
-**Notation.** The element is $\breve Q=Q_\blacktriangle+jQ_\blacktriangledown$ with $j^{2}=+1$, $ij=ji$ and $i^{2}=-1$; $\Pi_\pm=\tfrac12(1\pm j)$; $Q_\pm=Q_\blacktriangle\pm Q_\blacktriangledown$; and $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$. The reduced norm and the unit criterion are *Norm and Invertibility in the Algebra of the Reduced Biquaternions*; the zero divisors are *Zero Divisors of the Algebra of the Reduced Biquaternions*; the spectrum and the spectral decomposition are *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*.
+**Notation.** The element is $\breve Q=Q_\blacktriangle+i\vec u_{\mathrm r}Q_\blacktriangledown$ with $(i\vec u_{\mathrm r})^{2}=+1$, $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$ and $i^{2}=-1$; $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$; $Q_\pm=Q_\blacktriangle\pm Q_\blacktriangledown$; and $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$. The reduced norm and the unit criterion are *Norm and Invertibility in the Algebra of the Reduced Biquaternions*; the zero divisors are *Zero Divisors of the Algebra of the Reduced Biquaternions*; the spectrum and the spectral decomposition are *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*.
 
 ## The Two Quadratic Invariants
 
@@ -67,7 +67,7 @@ The difference is linear in the coordinates, hence additive. For the failure of 
 
 | sector | $(Q_+,Q_-)$ | element | $\nu$ | $\delta$ |
 |---|---|---|---|---|
-| $\Sigma_{11}$ | $(1,2)$ | $\tfrac32-\tfrac12 j$ | $2$ | $-1$ |
+| $\Sigma_{11}$ | $(1,2)$ | $\tfrac32-\tfrac12 i\vec u_{\mathrm r}$ | $2$ | $-1$ |
 | $\Sigma_{01}$ | $(0,1)$ | $\Pi_-$ | $0$ | $-1$ |
 | $\Sigma_{10}$ | $(1,1)$ | $1$ | $1$ | $0$ |
 | $\Sigma_{00}$ | $(0,0)$ | $0$ | $0$ | $0$ |
@@ -93,7 +93,7 @@ $$
 $$
 If $Q_-=0$, the roles of $\Pi_+$ and $\Pi_-$ are exchanged.
 
-**Example.** The element $\breve Q=1+j=2\Pi_+$ has $(Q_+,Q_-)=(2,0)$, reduced norm $0$ and spectrum $\{2,0\}$; its spectral decomposition is $2\Pi_+ +0\Pi_-$, so it is a zero divisor and spectrally regular at once.
+**Example.** The element $\breve Q=1+i\vec u_{\mathrm r}=2\Pi_+$ has $(Q_+,Q_-)=(2,0)$, reduced norm $0$ and spectrum $\{2,0\}$; its spectral decomposition is $2\Pi_+ +0\Pi_-$, so it is a zero divisor and spectrally regular at once.
 
 **Remark (the annihilated idempotent).** If $Q_+=0$, the element is $Q_-\Pi_-$ and annihilates $\Pi_+$: $\breve Q\Pi_+=0$. The zero eigenvalue is attached to $\Pi_+$ and the nonzero eigenvalue $Q_-$ to $\Pi_-$: one spectral idempotent is annihilated, but the eigenvalues remain distinct.
 
@@ -152,7 +152,7 @@ of discriminant $\Delta(\breve Q)=\delta(\breve Q)^{2}$. The constant term is th
 
 **Remark (the chain is not multiplicative).** The reduced norm is multiplicative, but the sector is not. The group of invertibles $\Sigma_{11}\cup\Sigma_{10}$ is closed under multiplication. In $\Sigma_{01}$, $\Pi_+^{2}=\Pi_+$ stays in the sector while $\Pi_+\Pi_-=0$ falls in $\Sigma_{00}$. Two elements of $\Sigma_{11}$ can multiply into $\Sigma_{10}$:
 $$
-\left(\tfrac32-\tfrac12 j\right)\left(\tfrac32+\tfrac12 j\right)=2,
+\left(\tfrac32-\tfrac12 i\vec u_{\mathrm r}\right)\left(\tfrac32+\tfrac12 i\vec u_{\mathrm r}\right)=2,
 $$
 with factors $(1,2)$ and $(2,1)$. An element of $\Sigma_{01}$ times an element of $\Sigma_{10}$ stays in $\Sigma_{01}$, because one coordinate remains zero and the other is multiplied by a nonzero scalar.
 
@@ -183,7 +183,7 @@ The chain runs from the element to $(\nu,\delta)$, then to the binary pair $(\nu
 | $\{Q_+Q_-=0\}$ | the norm-zero set, the two coordinate hyperplanes |
 | $\{Q_+=Q_-\}$ | the spectral-degenerate set, the scalar line |
 | $\mathbb{C}^{\times}\cdot1$ | the punctured scalar line |
-| $\Pi_\pm=\tfrac12(1\pm j)$ | the two idempotents |
+| $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the two idempotents |
 
 ## Further Reading
 

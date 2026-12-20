@@ -33,7 +33,7 @@ $$
 $$
 with $\mathbb{C}^{\times}=\mathbb{C}\setminus\{0\}$.
 
-*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})=Q_{+}Q_{-}=0$ holds iff $Q_{+}=0$ or $Q_{-}=0$, since the complex numbers have no zero divisors. The condition $Q_{+}=0$ is $Q_{\blacktriangledown}=-Q_{\blacktriangle}$, that is $\breve Q=Q_{\blacktriangle}(1-j)=2Q_{\blacktriangle}\Pi_-$ with $Q_{\blacktriangle}\in\mathbb{C}^{\times}$; the condition $Q_{-}=0$ is $Q_{\blacktriangledown}=Q_{\blacktriangle}$, giving $\breve Q=Q_{\blacktriangle}(1+j)=2Q_{\blacktriangle}\Pi_+$ with $Q_{\blacktriangle}\in\mathbb{C}^{\times}$. The two families are the two punctured lines.
+*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})=Q_{+}Q_{-}=0$ holds iff $Q_{+}=0$ or $Q_{-}=0$, since the complex numbers have no zero divisors. The condition $Q_{+}=0$ is $Q_{\blacktriangledown}=-Q_{\blacktriangle}$, that is $\breve Q=Q_{\blacktriangle}(1-i\vec u_{\mathrm r})=2Q_{\blacktriangle}\Pi_-$ with $Q_{\blacktriangle}\in\mathbb{C}^{\times}$; the condition $Q_{-}=0$ is $Q_{\blacktriangledown}=Q_{\blacktriangle}$, giving $\breve Q=Q_{\blacktriangle}(1+i\vec u_{\mathrm r})=2Q_{\blacktriangle}\Pi_+$ with $Q_{\blacktriangle}\in\mathbb{C}^{\times}$. The two families are the two punctured lines.
 
 **Corollary (the zero divisors of the multiplication are the cone).** An element is a zero divisor of the multiplication exactly when it is in the null cone.
 
@@ -45,12 +45,12 @@ with $\mathbb{C}^{\times}=\mathbb{C}\setminus\{0\}$.
 
 **Theorem (the two lines).** The two components of the cone are
 $$
-\mathbb{C}\Pi_+=\{Q_{\blacktriangle}(1+j):Q_{\blacktriangle}\in\mathbb{C}\}=\mathbb{R}\{1+j,\;i+ij\},\qquad
-\mathbb{C}\Pi_-=\{Q_{\blacktriangle}(1-j):Q_{\blacktriangle}\in\mathbb{C}\}=\mathbb{R}\{1-j,\;i-ij\},
+\mathbb{C}\Pi_+=\{Q_{\blacktriangle}(1+i\vec u_{\mathrm r}):Q_{\blacktriangle}\in\mathbb{C}\}=\mathbb{R}\{1+i\vec u_{\mathrm r},\;i-\vec u_{\mathrm r}\},\qquad
+\mathbb{C}\Pi_-=\{Q_{\blacktriangle}(1-i\vec u_{\mathrm r}):Q_{\blacktriangle}\in\mathbb{C}\}=\mathbb{R}\{1-i\vec u_{\mathrm r},\;i+\vec u_{\mathrm r}\},
 $$
 real two-planes through the origin, and they meet only at $0$.
 
-*Proof.* $Q_{\blacktriangle}\Pi_+=\tfrac12 Q_{\blacktriangle}(1+j)=\tfrac12\bigl[q_{\blacktriangle}(1+j)+q^{\prime}_{\blacktriangle}(i+ij)\bigr]$, so the real span is spanned by $1+j$ and $i+ij$; the same for the second line. If $\lambda\Pi_+=\mu\Pi_-$ with $\lambda,\mu\in\mathbb{C}^{\times}$, then multiplying by $\Pi_+$ gives $\lambda\Pi_+=\mu\Pi_+\Pi_-=0$, so $\lambda=0$, a contradiction; the intersection is therefore the origin.
+*Proof.* $Q_{\blacktriangle}\Pi_+=\tfrac12 Q_{\blacktriangle}(1+i\vec u_{\mathrm r})=\tfrac12\bigl[q_{\blacktriangle}(1+i\vec u_{\mathrm r})+q^{\prime}_{\blacktriangle}(i-\vec u_{\mathrm r})\bigr]$, so the real span is spanned by $1+i\vec u_{\mathrm r}$ and $i-\vec u_{\mathrm r}$; the same for the second line. If $\lambda\Pi_+=\mu\Pi_-$ with $\lambda,\mu\in\mathbb{C}^{\times}$, then multiplying by $\Pi_+$ gives $\lambda\Pi_+=\mu\Pi_+\Pi_-=0$, so $\lambda=0$, a contradiction; the intersection is therefore the origin.
 
 **Corollary (the cone is homogeneous and two-component).** If $\breve Q$ is in the cone and $\lambda\in\mathbb{C}^{\times}$, then $\lambda \breve Q$ is in the cone, and it lies on the same line; the cone has two connected components up to the origin, the two lines.
 

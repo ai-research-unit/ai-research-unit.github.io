@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ of basis $1,i,j,ij$, with element $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ in the two central idempotents $\Pi_{\pm}=\tfrac12(1\pm j)$, and with the quadratic family $F_{C}(\breve Q)=\breve Q^{2}+C$ whose filled Julia set is the product
+The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ of basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, with element $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ in the two central idempotents $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$, and with the quadratic family $F_{C}(\breve Q)=\breve Q^{2}+C$ whose filled Julia set is the product
 
 $$
 \mathcal{K}_{C}=K_{c_{1}}\times K_{c_{2}},\qquad \mathcal{J}_{C}=\partial\bigl(K_{c_{1}}\times K_{c_{2}}\bigr),
@@ -82,7 +82,7 @@ and the diagonal slice of the Julia set is the corresponding part of the boundar
 
 ## The Real Slice
 
-**Theorem (the real slice).** The slice on the plane $\mathbb{R}\{1,ij\}$ of the elements fixed by the star, which in the idempotent coordinates is $Q_{-}=\bar Q_{+}$, is
+**Theorem (the real slice).** The slice on the plane $\mathbb{R}\{1,-\vec u_{\mathrm r}\}$ of the elements fixed by the star, which in the idempotent coordinates is $Q_{-}=\bar Q_{+}$, is
 
 $$
 \{Q_{-}=\bar Q_{+}\}\cap\mathcal{K}_{C}=\{(\omega,\bar\omega):\omega\in K_{c_{1}}\cap\overline{K_{c_{2}}}\}\cong K_{c_{1}}\cap\overline{K_{c_{2}}}.
@@ -90,7 +90,7 @@ $$
 
 In particular, if the two parameters are conjugate, $c_{2}=\bar c_{1}$, then $K_{c_{2}}=\overline{K_{c_{1}}}$ and the real slice is the complex filled Julia set $K_{c_{1}}$ itself.
 
-**Proof.** The plane $\mathbb{R}\{1,ij\}$ consists of the elements with $Q_{\blacktriangle}$ real and $Q_{\blacktriangledown}$ purely imaginary, and $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$ give $Q_{-}=\bar Q_{+}$ there (while the coefficient-real plane $\{Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{R}\}$ is $\mathbb{R}\{1,j\}$, where $Q_{+}$ and $Q_{-}$ are real and equal only when $Q_{\blacktriangledown}=0$); the product rule then requires $\omega\in K_{c_{1}}$ and $\bar\omega\in K_{c_{2}}$, which is the displayed set; the conjugate of $K_{c}$ is $K_{\bar c}$ because the complex quadratic map commutes with the conjugation.
+**Proof.** The plane $\mathbb{R}\{1,-\vec u_{\mathrm r}\}$ consists of the elements with $Q_{\blacktriangle}$ real and $Q_{\blacktriangledown}$ purely imaginary, and $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$ give $Q_{-}=\bar Q_{+}$ there (while the coefficient-real plane $\{Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{R}\}$ is $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, where $Q_{+}$ and $Q_{-}$ are real and equal only when $Q_{\blacktriangledown}=0$); the product rule then requires $\omega\in K_{c_{1}}$ and $\bar\omega\in K_{c_{2}}$, which is the displayed set; the conjugate of $K_{c}$ is $K_{\bar c}$ because the complex quadratic map commutes with the conjugation.
 
 **Corollary (the real slice of the Julia set).** On the real subspace the Julia set slice is the boundary of $K_{c_{1}}\cap\overline{K_{c_{2}}}$, of real dimension at most one, and for the conjugate parameters it is the complex Julia set $J_{c_{1}}$, of real dimension one.
 

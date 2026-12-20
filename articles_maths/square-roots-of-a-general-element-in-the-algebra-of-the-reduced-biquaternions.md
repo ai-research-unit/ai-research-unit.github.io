@@ -18,9 +18,9 @@ The method needs no norm and no form. It uses the one structural fact the algebr
 
 The four roots are $\pm p\Pi_+\pm q\Pi_-$ with the signs independent, where $p$ and $q$ are fixed square roots of $Q_{+}$ and $Q_{-}$; they are the two opposite pairs $\pm X$ and $\pm X'$, with $X'$ the **conjugate root** $p\Pi_+-q\Pi_-$, and neither pair can be predicted from the other. The three central values of the two companion articles are recovered as the radicands $\breve Q=-1$, $0$ and $+1$.
 
-Throughout, an element is $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ with $Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{C}$, the idempotent coordinates are
+Throughout, an element is $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ with $Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{C}$, the idempotent coordinates are
 $$
-Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown},\qquad Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown},\qquad \breve Q=Q_{+}\Pi_++Q_{-}\Pi_-,\qquad \Pi_{\pm}=\tfrac12(1\pm j),
+Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown},\qquad Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown},\qquad \breve Q=Q_{+}\Pi_++Q_{-}\Pi_-,\qquad \Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r}),
 $$
 and a root is written $X=p\Pi_++q\Pi_-$ with the same letters. The square is the one of the general plain product $\breve Q_{1}\breve Q_{2}$, the multiplication of the algebra.
 
@@ -86,13 +86,13 @@ There is no empty row: **the square-root problem is solvable for every radicand.
 
 ## The Roots in the Real Coordinates
 
-**In the real basis $1,i,j,ij$ the root formulas are polynomial in the two complex square roots, and the count is the one above.**
+**In the real basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ the root formulas are polynomial in the two complex square roots, and the count is the one above.**
 
-Writing the complex square roots in the real coordinates displays the four-dimensional nature of the answer. If $p=p_{r}+ip_{i}$ and $q=q_{r}+iq_{i}$, then the root $X=p\Pi_++q\Pi_-=\tfrac12(p+q)+\tfrac12(p-q)j$ has the four real coordinates
+Writing the complex square roots in the real coordinates displays the four-dimensional nature of the answer. If $p=p_{r}+ip_{i}$ and $q=q_{r}+iq_{i}$, then the root $X=p\Pi_++q\Pi_-=\tfrac12(p+q)+\tfrac12(p-q)i\vec u_{\mathrm r}$ has the four real coordinates
 $$
-X=\tfrac12(p_{r}+q_{r})+\tfrac12(p_{i}+q_{i})i+\tfrac12(p_{r}-q_{r})j+\tfrac12(p_{i}-q_{i})ij .
+X=\tfrac12(p_{r}+q_{r})+\tfrac12(p_{i}+q_{i})i+\tfrac12(p_{r}-q_{r})i\vec u_{\mathrm r}+\tfrac12(p_{i}-q_{i})(-\vec u_{\mathrm r}) .
 $$
-The element $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ has $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$ and $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$, so the two complex equations are
+The element $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ has $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$ and $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$, so the two complex equations are
 $$
 \boxed{\; p^{2}=Q_{\blacktriangle}+Q_{\blacktriangledown},\qquad q^{2}=Q_{\blacktriangle}-Q_{\blacktriangledown} \;}.
 $$
@@ -106,9 +106,9 @@ The **first** is solved by $p$ a square root of $Q_{\blacktriangle}+Q_{\blacktri
 
 **$\breve Q=1$ ($Q_{+}=Q_{-}=1$).** Both coordinates are nonzero, so the row is the four-root one: $p,q\in\{+1,-1\}$ and the roots are
 $$
-X=\Pi_++\Pi_-=1,\qquad X=\Pi_+-\Pi_-=j,\qquad X=-\Pi_++\Pi_-=-j,\qquad X=-\Pi_+-\Pi_-=-1,
+X=\Pi_++\Pi_-=1,\qquad X=\Pi_+-\Pi_-=i\vec u_{\mathrm r},\qquad X=-\Pi_++\Pi_-=-i\vec u_{\mathrm r},\qquad X=-\Pi_+-\Pi_-=-1,
 $$
-namely the four elements $1,-1,j,-j$ of *Square Roots of One and the Idempotents of the Algebra of the Reduced Biquaternions*. The two opposite pairs are $\pm 1$ and $\pm j$.
+namely the four elements $1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}$ of *Square Roots of One and the Idempotents of the Algebra of the Reduced Biquaternions*. The two opposite pairs are $\pm 1$ and $\pm i\vec u_{\mathrm r}$.
 
 **$\breve Q=0$ ($Q_{+}=Q_{-}=0$).** The third case: the only root is $X=0$, which is the statement of *Square Roots of Zero and the Nilpotents of the Algebra of the Reduced Biquaternions* that the multiplication has no nonzero nilpotent.
 
@@ -116,7 +116,7 @@ namely the four elements $1,-1,j,-j$ of *Square Roots of One and the Idempotents
 $$
 X=\pm i\,\Pi_+\pm i\,\Pi_-,
 $$
-that is the four elements $\pm i$ and $\pm ij$, the roots of $-1$ of *Special Element and Peirce Conventions*, §*The Root Convention*; they are the roots of one multiplied by $i$. The example shows that the four-root count is shared by $1$ and $-1$ and that the two sets are the translate of one another by $i$.
+that is the four elements $\pm i$ and $\mp \vec u_{\mathrm r}$, the roots of $-1$ of *Special Element and Peirce Conventions*, §*The Root Convention*; they are the roots of one multiplied by $i$. The example shows that the four-root count is shared by $1$ and $-1$ and that the two sets are the translate of one another by $i$.
 
 The agreement of the three special cases with the direct computations of the companion articles is the check that the general method and those computations are the same computation.
 
@@ -124,11 +124,11 @@ The agreement of the three special cases with the direct computations of the com
 
 The examples are computed from the theorem and verified by squaring.
 
-**A generic element.** For $\breve Q=2+3j$ the idempotent coordinates are $Q_{+}=5$ and $Q_{-}=-1$, both nonzero, so there are four roots. Taking $p=\sqrt5$ and $q=i$,
+**A generic element.** For $\breve Q=2+3i\vec u_{\mathrm r}$ the idempotent coordinates are $Q_{+}=5$ and $Q_{-}=-1$, both nonzero, so there are four roots. Taking $p=\sqrt5$ and $q=i$,
 $$
-X=\sqrt5\,\Pi_++i\,\Pi_-=\frac{\sqrt5+i}{2}+\frac{\sqrt5-i}{2}j,
+X=\sqrt5\,\Pi_++i\,\Pi_-=\frac{\sqrt5+i}{2}+\frac{\sqrt5-i}{2}i\vec u_{\mathrm r},
 $$
-and the four roots are $\pm X$ and $\pm X'$ with $X'=\sqrt5\,\Pi_+-i\,\Pi_-$. Squaring gives $X^{2}=5\Pi_++(-1)\Pi_-=2+3j=\breve Q$, since $Q_{+}\Pi_++Q_{-}\Pi_-=\tfrac12(Q_{+}+Q_{-})+\tfrac12(Q_{+}-Q_{-})j=2+3j$.
+and the four roots are $\pm X$ and $\pm X'$ with $X'=\sqrt5\,\Pi_+-i\,\Pi_-$. Squaring gives $X^{2}=5\Pi_++(-1)\Pi_-=2+3i\vec u_{\mathrm r}=\breve Q$, since $Q_{+}\Pi_++Q_{-}\Pi_-=\tfrac12(Q_{+}+Q_{-})+\tfrac12(Q_{+}-Q_{-})i\vec u_{\mathrm r}=2+3i\vec u_{\mathrm r}$.
 
 **An element of one line.** For $\breve Q=\Pi_+$ the coordinates are $Q_{+}=1$, $Q_{-}=0$; the row is the two-root one, and the roots are
 $$
@@ -138,11 +138,11 @@ which square to $\Pi_+^{2}=\Pi_+$ and $(-\Pi_+)^{2}=\Pi_+$. The element $\Pi_+$ 
 
 **The origin.** For $\breve Q=0$ the only root is $X=0$; this is case 3 and the statement that the multiplication is reduced.
 
-**A root of $-1$ and a root of $j$ beside it.** The element $\breve Q=-1$ has the four roots $\pm i,\pm ij$. The element $\breve Q=j$ has $Q_{+}=1$, $Q_{-}=-1$, both nonzero, so four roots; with $p=1$ and $q=i$,
+**A root of $-1$ and a root of $i\vec u_{\mathrm r}$ beside it.** The element $\breve Q=-1$ has the four roots $\pm i,\mp \vec u_{\mathrm r}$. The element $\breve Q=i\vec u_{\mathrm r}$ has $Q_{+}=1$, $Q_{-}=-1$, both nonzero, so four roots; with $p=1$ and $q=i$,
 $$
-X=\Pi_++i\,\Pi_-=\frac{1+i}{2}+\frac{1-i}{2}j,
+X=\Pi_++i\,\Pi_-=\frac{1+i}{2}+\frac{1-i}{2}i\vec u_{\mathrm r},
 $$
-and squaring gives $\Pi_++(-1)\Pi_-=j$. The four roots of $j$ are $\pm X$ and $\pm X'$, the two opposite pairs the theorem produces.
+and squaring gives $\Pi_++(-1)\Pi_-=i\vec u_{\mathrm r}$. The four roots of $i\vec u_{\mathrm r}$ are $\pm X$ and $\pm X'$, the two opposite pairs the theorem produces.
 
 ## Summary
 
@@ -153,12 +153,12 @@ The square-root problem $X^{2}=\breve Q$ in the multiplication is solved by the 
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{B}_{\mathrm{red}}$ | Reduced biquaternion algebra, $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ |
-| $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ | The radicand, $Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{C}$ |
+| $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | The radicand, $Q_{\blacktriangle},Q_{\blacktriangledown}\in\mathbb{C}$ |
 | $X=p\Pi_++q\Pi_-$ | A square root, in the idempotent coordinates |
 | $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown},\ Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$ | The idempotent coordinates of $\breve Q$, with $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ |
 | $p,q$ | Square roots of $Q_{+}$ and $Q_{-}$ |
 | $X'=p\Pi_+-q\Pi_-$ | The conjugate root, the partner of $X$ in the second opposite pair |
-| $\Pi_{\pm}=\tfrac12(1\pm j)$ | The two nontrivial idempotents |
+| $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | The two nontrivial idempotents |
 | $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})$ | The norm of the multiplication |
 
 ## Further Reading

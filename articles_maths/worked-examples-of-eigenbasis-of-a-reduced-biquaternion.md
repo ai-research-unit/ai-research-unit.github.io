@@ -4,7 +4,7 @@
 
 This article computes the eigenvalue decomposition and the eigenbasis of eight reduced biquaternions, one after another. The eight elements are those of *Worked Examples of Polar Decomposition of Reduced Biquaternions*, so that the spectral data and the polar data can be read side by side. The decomposition, the eigenprojections and the eigenbasis are those of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*; no definition or proof is repeated.
 
-Each case is read from the two complex coordinates $Q_{\blacktriangle}$ and $Q_{\blacktriangledown}$ of $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$. The eigenvalues, the eigenprojections, the eigenbasis, the matrix of multiplication and its diagonal form are computed from them by the formulas of §*The Method*. The eigenbasis is checked by the two identities
+Each case is read from the two complex coordinates $Q_{\blacktriangle}$ and $Q_{\blacktriangledown}$ of $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$. The eigenvalues, the eigenprojections, the eigenbasis, the matrix of multiplication and its diagonal form are computed from them by the formulas of §*The Method*. The eigenbasis is checked by the two identities
 
 $$
 \breve Q\Pi_+=\lambda_+\Pi_+,
@@ -16,14 +16,14 @@ The eight cases cover the generic element, the complex scalar, the two pure phas
 
 | Group | Case | Spectral reading |
 |---|---|---|
-| Generic | $3+4i+j(1-i)$ | $\lambda_+=4+3i$, $\lambda_-=2+5i$ |
+| Generic | $3+4i+i\vec u_{\mathrm r}(1-i)$ | $\lambda_+=4+3i$, $\lambda_-=2+5i$ |
 | Complex scalar | $1+i$ | $\lambda_+= \lambda_-=1+i$ |
 | Central phase | $i$ | $\lambda_+=\lambda_-=i$ |
-| Split phase | $ij$ | $\lambda_+=i$, $\lambda_-=-i$ |
-| Boundary of the diamond | $j$ | $\lambda_+=1$, $\lambda_-=-1$ |
-| Hyperbolic line | $\exp(j\ln2)=\tfrac54+\tfrac34j$ | $\lambda_+=2$, $\lambda_-=\tfrac12$ |
+| Split phase | $-\vec u_{\mathrm r}$ | $\lambda_+=i$, $\lambda_-=-i$ |
+| Boundary of the diamond | $i\vec u_{\mathrm r}$ | $\lambda_+=1$, $\lambda_-=-1$ |
+| Hyperbolic line | $\exp(i\vec u_{\mathrm r}\ln2)=\tfrac54+\tfrac34i\vec u_{\mathrm r}$ | $\lambda_+=2$, $\lambda_-=\tfrac12$ |
 | Central discrete | $-1$ | $\lambda_+=\lambda_-=-1$ |
-| Zero divisor | $1+j$ | $\lambda_+=2$, $\lambda_-=0$ |
+| Zero divisor | $1+i\vec u_{\mathrm r}$ | $\lambda_+=2$, $\lambda_-=0$ |
 
 **The plan.** The method is stated once (§*The Method*). The eight cases follow (§*The Eight Cases*), each with its components, its eigenvalues, its eigenprojections, its eigenbasis and its matrix. The summary collects the results in three tables and reads the patterns across the cases (§*Summary*).
 
@@ -31,7 +31,7 @@ The eight cases cover the generic element, the complex scalar, the two pure phas
 
 ### The Coordinates and the Spectrum
 
-For $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ the two complex coordinates are
+For $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ the two complex coordinates are
 
 $$
 Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle},
@@ -76,9 +76,9 @@ with discriminant $4Q_{\blacktriangledown}^2$. The element is invertible exactly
 The two eigenprojections are the fixed idempotents
 
 $$
-\Pi_+=\frac12(1+j),
+\Pi_+=\frac12(1+i\vec u_{\mathrm r}),
 \qquad
-\Pi_-=\frac12(1-j).
+\Pi_-=\frac12(1-i\vec u_{\mathrm r}).
 $$
 
 They are idempotent, orthogonal and complete:
@@ -129,7 +129,7 @@ $$
 \breve Q\Pi_-=\lambda_-\Pi_-.
 $$
 
-A general element $\breve P=P_{\blacktriangle}+jP_{\blacktriangledown}$ has eigenbasis coordinates
+A general element $\breve P=P_{\blacktriangle}+i\vec u_{\mathrm r}P_{\blacktriangledown}$ has eigenbasis coordinates
 
 $$
 \breve P=(P_{\blacktriangle}+P_{\blacktriangledown})\Pi_++(P_{\blacktriangle}-P_{\blacktriangledown})\Pi_-,
@@ -163,7 +163,7 @@ The pair $(\Pi_+,\Pi_-)$ is the normalised choice $\alpha=\beta=1$.
 
 ### The Matrix Picture
 
-In the basis $(1,j)$ the matrix of multiplication by $\breve Q$ is
+In the basis $(1,\vec u_{\mathrm r})$ the matrix of multiplication by $\breve Q$ is
 
 $$
 \mathsf M(\breve Q)=
@@ -221,7 +221,7 @@ The scalar regime is the only one in which the eigenbasis fails to be determined
 
 ### Case 1: A Generic Element
 
-**Components.** For $\breve Q=3+4i+j(1-i)$,
+**Components.** For $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$,
 
 $$
 Q_{\blacktriangle}=3+4i,
@@ -235,7 +235,7 @@ Q_{\blacktriangledown}=1-i,
 \langle\breve Q\rangle_{\mathrm{ts}}=-7+26i.
 $$
 
-**Eigenprojections.** The projectors are $\Pi_\pm=\tfrac12(1\pm j)$, and
+**Eigenprojections.** The projectors are $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$, and
 
 $$
 \breve Q\Pi_+=(4+3i)\Pi_+,
@@ -281,7 +281,7 @@ the first column is $\zeta_+$ and the second is $\zeta_-$. Multiplication by $\b
 $$
 \mathsf M(\breve Q\breve Q_2)=\begin{pmatrix}\lambda_+&0\\0&\lambda_-\end{pmatrix}\begin{pmatrix}A_1&0\\0&A_2\end{pmatrix},
 $$
-that is $A_1\mapsto\lambda_+A_1$ and $A_2\mapsto\lambda_-A_2$. In the special case $\breve Q=3+4i+j(1-i)$ one has $A_1=\lambda_+=4+3i$ and $A_2=\lambda_-=2+5i$, so
+that is $A_1\mapsto\lambda_+A_1$ and $A_2\mapsto\lambda_-A_2$. In the special case $\breve Q=3+4i+i\vec u_{\mathrm r}(1-i)$ one has $A_1=\lambda_+=4+3i$ and $A_2=\lambda_-=2+5i$, so
 $$
 \mathsf M(\breve Q)=\begin{pmatrix}4+3i&0\\0&2+5i\end{pmatrix}=\begin{pmatrix}4+3i&0\\0&0\end{pmatrix}+\begin{pmatrix}0&0\\0&2+5i\end{pmatrix}.
 $$
@@ -290,14 +290,14 @@ $$
 
 $$
 \breve Q^2=(4+3i)^2\Pi_++(2+5i)^2\Pi_-
-=-7+22i+j(14+2i),
+=-7+22i+i\vec u_{\mathrm r}(14+2i),
 $$
 
 and the inverse is
 
 $$
 \breve Q^{-1}=\frac{\Pi_+}{4+3i}+\frac{\Pi_-}{2+5i}
-=\frac{83-106i+j(33+19i)}{725}.
+=\frac{83-106i+i\vec u_{\mathrm r}(33+19i)}{725}.
 $$
 
 ### Case 2: A Complex Scalar
@@ -408,7 +408,7 @@ $$ The two eigenvalues coincide: the two spinor lines carry the same scale, and 
 
 ### Case 4: The Split Phase
 
-**Components.** For $\breve Q=ij$,
+**Components.** For $\breve Q=-\vec u_{\mathrm r}$,
 
 $$
 Q_{\blacktriangle}=0,
@@ -468,7 +468,7 @@ the first column is $\zeta_+$ and the second is $\zeta_-$. Multiplication by $\b
 $$
 \mathsf M(\breve Q\breve Q_2)=\begin{pmatrix}\lambda_+&0\\0&\lambda_-\end{pmatrix}\begin{pmatrix}A_1&0\\0&A_2\end{pmatrix},
 $$
-that is $A_1\mapsto\lambda_+A_1$ and $A_2\mapsto\lambda_-A_2$. In the special case $\breve Q=ij$ one has $A_1=\lambda_+=i$ and $A_2=\lambda_-=-i$, so
+that is $A_1\mapsto\lambda_+A_1$ and $A_2\mapsto\lambda_-A_2$. In the special case $\breve Q=-\vec u_{\mathrm r}$ one has $A_1=\lambda_+=i$ and $A_2=\lambda_-=-i$, so
 $$
 \mathsf M(\breve Q)=\begin{pmatrix}i&0\\0&-i\end{pmatrix}=\begin{pmatrix}i&0\\0&0\end{pmatrix}+\begin{pmatrix}0&0\\0&-i\end{pmatrix}.
 $$
@@ -478,14 +478,14 @@ $$
 $$
 \breve Q^2=-1,
 \qquad
-\breve Q^{-1}=-\breve Q=-ij.
+\breve Q^{-1}=-\breve Q=+\vec u_{\mathrm r}.
 $$
 
 The eigenvalues are the two imaginary units, and the eigenbasis separates them.
 
 ### Case 5: The Boundary of the Diamond
 
-**Components.** For $\breve Q=j$,
+**Components.** For $\breve Q=i\vec u_{\mathrm r}$,
 
 $$
 Q_{\blacktriangle}=0,
@@ -545,7 +545,7 @@ the first column is $\zeta_+$ and the second is $\zeta_-$. Multiplication by $\b
 $$
 \mathsf M(\breve Q\breve Q_2)=\begin{pmatrix}\lambda_+&0\\0&\lambda_-\end{pmatrix}\begin{pmatrix}A_1&0\\0&A_2\end{pmatrix},
 $$
-that is $A_1\mapsto\lambda_+A_1$ and $A_2\mapsto\lambda_-A_2$. In the special case $\breve Q=j$ one has $A_1=\lambda_+=1$ and $A_2=\lambda_-=-1$, so
+that is $A_1\mapsto\lambda_+A_1$ and $A_2\mapsto\lambda_-A_2$. In the special case $\breve Q=i\vec u_{\mathrm r}$ one has $A_1=\lambda_+=1$ and $A_2=\lambda_-=-1$, so
 $$
 \mathsf M(\breve Q)=\begin{pmatrix}1&0\\0&-1\end{pmatrix}=\begin{pmatrix}1&0\\0&0\end{pmatrix}+\begin{pmatrix}0&0\\0&-1\end{pmatrix}.
 $$
@@ -555,14 +555,14 @@ $$
 $$
 \breve Q^2=\Pi_++\Pi_-=1,
 \qquad
-\breve Q^{-1}=\breve Q=j.
+\breve Q^{-1}=\breve Q=i\vec u_{\mathrm r}.
 $$
 
 The eigenbasis is the pair of null lines spanned by $\Pi_+$ and $\Pi_-$.
 
 ### Case 6: The Hyperbolic Line
 
-**Components.** For $\breve Q=\exp(j\ln2)=\tfrac54+\tfrac34j$,
+**Components.** For $\breve Q=\exp(i\vec u_{\mathrm r}\ln2)=\tfrac54+\tfrac34i\vec u_{\mathrm r}$,
 
 $$
 Q_{\blacktriangle}=\tfrac54,
@@ -622,7 +622,7 @@ the first column is $\zeta_+$ and the second is $\zeta_-$. Multiplication by $\b
 $$
 \mathsf M(\breve Q\breve Q_2)=\begin{pmatrix}\lambda_+&0\\0&\lambda_-\end{pmatrix}\begin{pmatrix}A_1&0\\0&A_2\end{pmatrix},
 $$
-that is $A_1\mapsto\lambda_+A_1$ and $A_2\mapsto\lambda_-A_2$. In the special case $\breve Q=\exp(j\ln2)=\tfrac54+\tfrac34j$ one has $A_1=\lambda_+=2$ and $A_2=\lambda_-=\tfrac12$, so
+that is $A_1\mapsto\lambda_+A_1$ and $A_2\mapsto\lambda_-A_2$. In the special case $\breve Q=\exp(i\vec u_{\mathrm r}\ln2)=\tfrac54+\tfrac34i\vec u_{\mathrm r}$ one has $A_1=\lambda_+=2$ and $A_2=\lambda_-=\tfrac12$, so
 $$
 \mathsf M(\breve Q)=\begin{pmatrix}2&0\\0&\tfrac12\end{pmatrix}=\begin{pmatrix}2&0\\0&0\end{pmatrix}+\begin{pmatrix}0&0\\0&\tfrac12\end{pmatrix}.
 $$
@@ -630,13 +630,13 @@ $$
 **Consequences.** The square is
 
 $$
-\breve Q^2=4\Pi_++\tfrac14\Pi_-=\tfrac{17}{8}+\tfrac{15}{8}j,
+\breve Q^2=4\Pi_++\tfrac14\Pi_-=\tfrac{17}{8}+\tfrac{15}{8}i\vec u_{\mathrm r},
 $$
 
 and the inverse is
 
 $$
-\breve Q^{-1}=\tfrac12\Pi_++2\Pi_-=\tfrac54-\tfrac34j.
+\breve Q^{-1}=\tfrac12\Pi_++2\Pi_-=\tfrac54-\tfrac34i\vec u_{\mathrm r}.
 $$
 
 ### Case 7: The Central Discrete Element
@@ -694,7 +694,7 @@ $$ The two eigenvalues coincide: the two spinor lines carry the same scale, and 
 
 ### Case 8: The Zero Divisor
 
-**Components.** For $\breve Q=1+j$,
+**Components.** For $\breve Q=1+i\vec u_{\mathrm r}$,
 
 $$
 Q_{\blacktriangle}=1,
@@ -756,7 +756,7 @@ the first column is $\zeta_+$ and the second is $\zeta_-$. Multiplication by $\b
 $$
 \mathsf M(\breve Q\breve Q_2)=\begin{pmatrix}\lambda_+&0\\0&\lambda_-\end{pmatrix}\begin{pmatrix}A_1&0\\0&A_2\end{pmatrix},
 $$
-that is $A_1\mapsto\lambda_+A_1$ and $A_2\mapsto\lambda_-A_2$. In the special case $\breve Q=1+j$ one has $A_1=\lambda_+=2$ and $A_2=\lambda_-=0$, so
+that is $A_1\mapsto\lambda_+A_1$ and $A_2\mapsto\lambda_-A_2$. In the special case $\breve Q=1+i\vec u_{\mathrm r}$ one has $A_1=\lambda_+=2$ and $A_2=\lambda_-=0$, so
 $$
 \mathsf M(\breve Q)=\begin{pmatrix}2&0\\0&0\end{pmatrix}=\begin{pmatrix}2&0\\0&0\end{pmatrix}+\begin{pmatrix}0&0\\0&0\end{pmatrix}.
 $$ The second spinor vanishes, its column is zero, and the matrix has rank one.
@@ -768,7 +768,7 @@ $$
 \qquad n\geq1,
 $$
 
-and in particular $\breve Q^2=2\breve Q=2+2j$. There is no inverse. The two spinor spaces read the element exactly: $\breve Q$ acts on $S_+$ by the scalar $2$ and kills $S_-$.
+and in particular $\breve Q^2=2\breve Q=2+2i\vec u_{\mathrm r}$. There is no inverse. The two spinor spaces read the element exactly: $\breve Q$ acts on $S_+$ by the scalar $2$ and kills $S_-$.
 
 ## Summary
 
@@ -776,14 +776,14 @@ and in particular $\breve Q^2=2\breve Q=2+2j$. There is no inverse. The two spin
 
 | Case | $\breve Q$ | $Q_{\blacktriangle}$ | $Q_{\blacktriangledown}$ | $\lambda_+$ | $\lambda_-$ | $\langle\breve Q\rangle_{\mathrm{ts}}$ | Eigenbasis |
 |---|---|---|---|---|---|---|---|
-| $1$ | $3+4i+j(1-i)$ | $3+4i$ | $1-i$ | $4+3i$ | $2+5i$ | $-7+26i$ | yes |
+| $1$ | $3+4i+i\vec u_{\mathrm r}(1-i)$ | $3+4i$ | $1-i$ | $4+3i$ | $2+5i$ | $-7+26i$ | yes |
 | $2$ | $1+i$ | $1+i$ | $0$ | $1+i$ | $1+i$ | $2i$ | every basis |
 | $3$ | $i$ | $i$ | $0$ | $i$ | $i$ | $-1$ | every basis |
-| $4$ | $ij$ | $0$ | $i$ | $i$ | $-i$ | $1$ | yes |
-| $5$ | $j$ | $0$ | $1$ | $1$ | $-1$ | $-1$ | yes |
-| $6$ | $\tfrac54+\tfrac34j$ | $\tfrac54$ | $\tfrac34$ | $2$ | $\tfrac12$ | $1$ | yes |
+| $4$ | $-\vec u_{\mathrm r}$ | $0$ | $i$ | $i$ | $-i$ | $1$ | yes |
+| $5$ | $i\vec u_{\mathrm r}$ | $0$ | $1$ | $1$ | $-1$ | $-1$ | yes |
+| $6$ | $\tfrac54+\tfrac34i\vec u_{\mathrm r}$ | $\tfrac54$ | $\tfrac34$ | $2$ | $\tfrac12$ | $1$ | yes |
 | $7$ | $-1$ | $-1$ | $0$ | $-1$ | $-1$ | $1$ | every basis |
-| $8$ | $1+j$ | $1$ | $1$ | $2$ | $0$ | $0$ | yes |
+| $8$ | $1+i\vec u_{\mathrm r}$ | $1$ | $1$ | $2$ | $0$ | $0$ | yes |
 
 ### The Eigenbasis Table
 
@@ -802,35 +802,35 @@ and in particular $\breve Q^2=2\breve Q=2+2j$. There is no inverse. The two spin
 
 | Case | $\breve Q^2$ | $\breve Q^{-1}$ | $\mathsf M(\breve Q)$ | $\mathrm{tr}\,\mathsf M(\breve Q)$ | $\det$ |
 |---|---|---|---|---|---|
-| $1$ | $-7+22i+j(14+2i)$ | $\dfrac{83-106i+j(33+19i)}{725}$ | $\begin{pmatrix}3+4i&1-i\\1-i&3+4i\end{pmatrix}$ | $6+8i$ | $-7+26i$ |
+| $1$ | $-7+22i+i\vec u_{\mathrm r}(14+2i)$ | $\dfrac{83-106i+i\vec u_{\mathrm r}(33+19i)}{725}$ | $\begin{pmatrix}3+4i&1-i\\1-i&3+4i\end{pmatrix}$ | $6+8i$ | $-7+26i$ |
 | $2$ | $2i$ | $\dfrac{1-i}{2}$ | $(1+i)I_2$ | $2+2i$ | $2i$ |
 | $3$ | $-1$ | $-i$ | $iI_2$ | $2i$ | $-1$ |
-| $4$ | $-1$ | $-ij$ | $\begin{pmatrix}0&i\\i&0\end{pmatrix}$ | $0$ | $1$ |
-| $5$ | $1$ | $j$ | $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ | $0$ | $-1$ |
-| $6$ | $\tfrac{17}{8}+\tfrac{15}{8}j$ | $\tfrac54-\tfrac34j$ | $\begin{pmatrix}\tfrac54&\tfrac34\\\tfrac34&\tfrac54\end{pmatrix}$ | $\tfrac52$ | $1$ |
+| $4$ | $-1$ | $+\vec u_{\mathrm r}$ | $\begin{pmatrix}0&i\\i&0\end{pmatrix}$ | $0$ | $1$ |
+| $5$ | $1$ | $i\vec u_{\mathrm r}$ | $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ | $0$ | $-1$ |
+| $6$ | $\tfrac{17}{8}+\tfrac{15}{8}i\vec u_{\mathrm r}$ | $\tfrac54-\tfrac34i\vec u_{\mathrm r}$ | $\begin{pmatrix}\tfrac54&\tfrac34\\\tfrac34&\tfrac54\end{pmatrix}$ | $\tfrac52$ | $1$ |
 | $7$ | $1$ | $-1$ | $-I_2$ | $-2$ | $1$ |
-| $8$ | $2+2j$ | none | $\begin{pmatrix}1&1\\1&1\end{pmatrix}$ | $2$ | $0$ |
+| $8$ | $2+2i\vec u_{\mathrm r}$ | none | $\begin{pmatrix}1&1\\1&1\end{pmatrix}$ | $2$ | $0$ |
 
 ### What the Cases Show
 
 - Case 1 is the generic element. Its two eigenvalues are distinct complex numbers, and the eigenbasis is the fixed pair $(\Pi_+,\Pi_-)$. The matrix is symmetric in the complex sense, and its two eigenvalues are the diagonal entries of the diagonal form.
 - Cases 2, 3 and 7 are the scalar regime. The two eigenvalues coincide, every complex basis is an eigenbasis, and the idempotent pair is a choice. The spectral data carry only the common scalar.
 - Cases 4 and 5 are the two pure phases. Their eigenvalues are $(\pm i)$ and $(\pm1)$, and both are square roots of $\pm1$, with squares $-1$ and $+1$. The eigenbasis separates the two signs.
-- Case 6 is the hyperbolic line. Its eigenvalues are $2$ and $\tfrac12$, reciprocal to each other, and the element is the exponential of $j\ln2$. The product of the eigenvalues is $1$, so the element is invertible in reduced norm one.
+- Case 6 is the hyperbolic line. Its eigenvalues are $2$ and $\tfrac12$, reciprocal to each other, and the element is the exponential of $i\vec u_{\mathrm r}\ln2$. The product of the eigenvalues is $1$, so the element is invertible in reduced norm one.
 - Case 8 is the zero divisor. The eigenvalues are distinct, the eigenbasis exists, and one eigenvalue is zero. This is the case in which the eigenbasis exists while the polar word of the companion article does not. The element is the projection $2\Pi_+$ onto the first spinor space, with kernel the second.
-- The eigenbasis depends only on $j$, not on $\breve Q$, in every non-scalar case. The element enters only through the two eigenvalues.
+- The eigenbasis depends only on $i\vec u_{\mathrm r}$, not on $\breve Q$, in every non-scalar case. The element enters only through the two eigenvalues.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{B}_{\mathrm{red}}$ | the reduced biquaternion algebra, $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$ |
-| $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ | a reduced biquaternion |
+| $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ | a reduced biquaternion |
 | $\lambda_\pm=Q_{\blacktriangle}\pm Q_{\blacktriangledown}$ | the two eigenvalues |
-| $\Pi_\pm=\tfrac12(1\pm j)$ | the two eigenprojections |
+| $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the two eigenprojections |
 | $\mathbb{B}_{\mathrm{red},\sigma\tau}$ | the Peirce corners |
 | $S_\pm=\mathbb{C}\Pi_\pm$ | the two spinor spaces |
-| $\mathsf M(\breve Q)$ | the matrix of multiplication by $\breve Q$ in the basis $(1,j)$ |
+| $\mathsf M(\breve Q)$ | the matrix of multiplication by $\breve Q$ in the basis $(1,\vec u_{\mathrm r})$ |
 | $C$ | the change to the eigenbasis |
 | $\langle\breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^2-Q_{\blacktriangledown}^2$ | the reduced norm |
 

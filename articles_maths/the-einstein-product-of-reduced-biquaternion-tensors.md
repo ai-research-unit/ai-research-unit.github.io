@@ -110,7 +110,7 @@ The **Einstein product** of an order-$m+n$ tensor and an order-$n+s$ tensor is t
 | $\mathrm{mat}(A)$ | the matricisation, the array read as a matrix in row-major order |
 | $A_{0},A_{1},A_{2},A_{3}$ | the four real coefficient tensors |
 | $A_{(1)},A_{(2)}$ | the two complex coordinate tensors, $A=A_{(1)}\Pi_++A_{(2)}\Pi_-$ |
-| $\Pi_+,\Pi_-$ | the idempotents $\tfrac12(1\pm j)$ |
+| $\Pi_+,\Pi_-$ | the idempotents $\tfrac12(1\pm i\vec u_{\mathrm r})$ |
 | $N=n_{1}\cdots n_{m}$ | the side of the matrix algebra of the square case |
 
 ## Further Reading

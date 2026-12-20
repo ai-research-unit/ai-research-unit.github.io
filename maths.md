@@ -5305,6 +5305,72 @@
 <a href="articles_maths/the-real-quadratic-family-and-its-bifurcations.html">The Real Quadratic Family and Its Bifurcations</a>
 <!-- the family $x\mapsto x^2+c$ on the line, its intervals of stability, the period-doubling cascade and the Feigenbaum constants; the real Mandelbrot set as the intersection of the complex one with the real axis, cited to the complex article of this category; the topological dynamics and the bifurcation theory of Part III read on the arithmetic of the line; the comparison with the complex, the quaternion and the split cases. -->
 
+## R2 space
+
+<!-- the real plane as a real vector space: the dimension-specific articles of the algebra, topology, analysis and geometry of $\mathbb{R}^{2}$; no algebra structure, no complex structure. -->
+
+### Algebra
+
+<a href="articles_maths/the-real-vector-space-r2.html">The Real Vector Space $\mathbb{R}^{2}$</a>
+<!-- $\mathbb{R}^{2}$ of dimension $2$: the standard basis, the coordinates, the dual of dimension $2$, the forms of dimension $4=3+1$, the endomorphisms $M_{2}(\mathbb{R})$ of dimension $4$, the tensor square $4=3+1$, the exterior algebra of dimension $4$. -->
+
+<a href="articles_maths/the-subspaces-of-r2.html">The Subspaces of $\mathbb{R}^{2}$</a>
+<!-- the lattice $\{0\}$, the lines, the plane; the dimension formula; the lines as $\mathbb{RP}^{1}\cong S^{1}$; the dual lattice and the annihilators; the orthogonal complements for inertia $(2,0)$ and $(1,1)$ and the two null lines. -->
+
+<a href="articles_maths/the-dual-pairing-and-the-adjoint-on-r2.html">The Dual Pairing and the Adjoint on $\mathbb{R}^{2}$</a>
+<!-- $(\mathbb{R}^{2})^{*}$ of dimension $2$; the evaluation pairing; the transpose; the adjoint $T^{*}=G^{-1}T^{\mathsf T}G$ for the Euclidean form $I_{2}$ and the hyperbolic form $\operatorname{diag}(1,-1)$; the dual line and the orthogonal complement. -->
+
+<a href="articles_maths/the-bilinear-and-quadratic-forms-on-r2.html">The Bilinear and Quadratic Forms on $\mathbb{R}^{2}$</a>
+<!-- $\operatorname{Bil}(\mathbb{R}^{2})$ of dimension $4=3+1$; the symmetric forms classified by inertia $(2,0)$, $(1,1)$, $(0,2)$; the alternating forms $c\det$; the isotropic lines of the hyperbolic case. -->
+
+<a href="articles_maths/the-alternating-forms-the-determinant-and-the-oriented-area-on-r2.html">The Alternating Forms, the Determinant and the Oriented Area on $\mathbb{R}^{2}$</a>
+<!-- $\Lambda^{2}(\mathbb{R}^{2})^{*}$ one-dimensional, spanned by $\det$; the determinant of two vectors as oriented area; $\det(Au,Av)=(\det A)\det(u,v)$; the two orientations. -->
+
+<a href="articles_maths/the-endomorphisms-of-r2-and-their-canonical-forms.html">The Endomorphisms of $\mathbb{R}^{2}$ and Their Canonical Forms</a>
+<!-- $\operatorname{End}(\mathbb{R}^{2})=M_{2}(\mathbb{R})$ of dimension $4$; $t^{2}-(\operatorname{tr}A)t+\det A$; real roots give invariant lines, a non-real pair gives the rotation-dilation block; the canonical forms; the groups. -->
+
+<a href="articles_maths/the-involutions-of-r2.html">The Involutions of $\mathbb{R}^{2}$</a>
+<!-- the splitting $\mathbb{R}^{2}=V_{+}\oplus V_{-}$; the types $(2,0)$ ($I$), $(0,2)$ ($-I$), $(1,1)$ (a pair of complementary lines); the space of type $(1,1)$ of dimension $2$; the orthogonal involutions: $\pm I$ and the reflections in a line, parametrised by $\mathbb{RP}^{1}$. -->
+
+<a href="articles_maths/the-tensor-powers-on-r2.html">The Tensor Powers on $\mathbb{R}^{2}$</a>
+<!-- the tensor square of dimension $4=\operatorname{Sym}^{2}(3)\oplus\Lambda^{2}(1)$; the tensor powers of dimension $2^{p}$; the tensor algebra as the free associative algebra on two generators; $\mathbb{R}^{2}\otimes(\mathbb{R}^{2})^{*}\cong M_{2}(\mathbb{R})$. -->
+
+<a href="articles_maths/the-exterior-powers-on-r2.html">The Exterior Powers on $\mathbb{R}^{2}$</a>
+<!-- the dimensions $1,2,1$ and the exterior algebra of dimension $4$; $u\wedge v=\det(u,v)e_{1}\wedge e_{2}$; the determinant as the action on $\Lambda^{2}$; the alternating $2$-forms as the multiples of $\det$. -->
+
+<a href="articles_maths/the-matrix-groups-on-r2.html">The Matrix Groups on $\mathbb{R}^{2}$</a>
+<!-- $\mathrm{GL}_{2}(\mathbb{R})$ of dimension $4$ with two components; $\mathrm{SL}_{2}(\mathbb{R})$ of dimension $3$ connected with $\pi_{1}=\mathbb{Z}$; $\mathrm{O}(2)$ with $\mathrm{SO}(2)\cong S^{1}$; $\mathrm{O}(1,1)$ with identity component $\mathrm{SO}^{+}(1,1)\cong\mathbb{R}$; the Lie algebras. -->
+
+### Topology
+
+<a href="articles_maths/the-topology-of-r2.html">The Topology of $\mathbb{R}^{2}$</a>
+<!-- the norm topology and the equivalence of norms; complete, contractible, locally compact; $\mathbb{R}^{2}\setminus\{0\}\simeq S^{1}$ with $\pi_{1}=\mathbb{Z}$ and the winding number; the unit circle; one end. -->
+
+<a href="articles_maths/the-unit-circle-s1.html">The Unit Circle $S^{1}$</a>
+<!-- $S^{1}\subset\mathbb{R}^{2}$: the compact connected $1$-manifold, $\pi_{1}=\mathbb{Z}$, the circle group $\mathrm{SO}(2)$, the universal cover $\mathbb{R}\to S^{1}$, the one-point compactification of $\mathbb{R}$. -->
+
+<a href="articles_maths/the-double-cover-s1-to-rp1.html">The Double Cover $S^{1}\to\mathbb{RP}^{1}$</a>
+<!-- the quotient by the antipodal map, $\mathbb{RP}^{1}\cong S^{1}$, the twofold cover with fibre $S^{0}$. -->
+
+<a href="articles_maths/the-compactifications-of-r2.html">The Compactifications of $\mathbb{R}^{2}$</a>
+<!-- the one-point compactification $\widehat{\mathbb{R}}^{2}=S^{2}$ by stereographic projection; the projective compactification $\mathbb{RP}^{2}=\mathbb{R}^{2}\cup\mathbb{RP}^{1}$ with the circle at infinity, non-orientable, $\pi_{1}=\mathbb{Z}/2$. -->
+
+### Analysis
+
+<a href="articles_maths/fourier-analysis-on-r2.html">Fourier Analysis on $\mathbb{R}^{2}$</a>
+<!-- the transform on $L^{1}(\mathbb{R}^{2})$ and the tensor product of two one-dimensional transforms; the Schwartz class and the Gaussian; Plancherel; the rotations commuting with the transform; the radial Hankel transform with $J_{0}$. -->
+
+<a href="articles_maths/differential-calculus-on-r2.html">Differential Calculus on $\mathbb{R}^{2}$</a>
+<!-- the Fréchet derivative and the $2\times2$ Jacobian; the chain rule; the inverse and implicit function theorems; the Hessian and the critical points; Green\'s theorem; the change of variables and the polar factor $r$. -->
+
+### Geometry
+
+<a href="articles_maths/the-euclidean-plane.html">The Euclidean Plane</a>
+<!-- the flat metric of inertia $(2,0)$; the isometry group $\mathbb{R}^{2}\rtimes\mathrm{O}(2)$; the rotations and the reflections. -->
+
+<a href="articles_maths/the-lorentzian-plane.html">The Lorentzian Plane</a>
+<!-- the metric of inertia $(1,1)$; the two null directions; the hyperbola and the hyperbolic rotations; the causal cones. -->
+
 ## Split-Complex Numbers
 
 ### Algebra
@@ -5356,7 +5422,7 @@
 <!-- the family $\Pi_\pm=\tfrac12(1\pm j)$ of $\mathbb{C}^{\mathrm{spl}}=\mathbb{R}[j]$, $j^2=1$; the idempotents central, so the mixed components vanish; the two lines $\mathbb{R}\Pi_+$ and $\mathbb{R}\Pi_-$ and the componentwise product; the roots $\pm1,\pm j$ and the family from $\pm j$; the product decomposition $\mathbb{C}^{\mathrm{spl}}\cong\mathbb{R}\times\mathbb{R}$; the degenerate case of the general construction. -->
 
 <a href="articles_maths/the-peirce-basis-of-the-split-complex-algebra.html">The Peirce Basis of the Split-Complex Algebra</a>
-<!-- the pair $\{\Pi_+,\Pi_-\}$ as the Peirce basis, forced because the mixed lines are zero; no frame freedom, the replacement $t_\sigma t_\sigma^{-1}$ acting trivially; the coordinates $Q_\pm=q\pm q'$ and the diagonal array; the dimension count $0=0+0$; the automorphism $j\mapsto-j$ swapping the two lines. -->
+<!-- the pair $\{\Pi_+,\Pi_-\}$ as the Peirce basis, forced because the mixed lines are zero; no frame freedom, the replacement $t_\sigma t_\sigma^{-1}$ acting trivially; the coordinates $Q_\pm=q\pm q'$ and the diagonal array; the dimension count $0=0+0$; the automorphism $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$ swapping the two lines. -->
 
 <a href="articles_maths/spinors-as-peirce-coordinates-in-the-split-complex-algebra.html">Spinors as Peirce Coordinates in the Split-Complex Algebra</a>
 <!-- the rows $(Q_+,0)$ and $(0,Q_-)$; a spinor as a single real scalar; no frame freedom because the basis is canonical; no graded split, the two rows being the two factors; no half-angle, the family having no continuous parameter. -->
@@ -5615,6 +5681,144 @@
 
 <a href="articles_maths/the-dual-number-iterated-function-systems.html">The Dual-Number Iterated Function Systems</a>
 <!-- the contractions of the dual-number plane, where the nilpotent direction is contracted at the derivative of the real part of the contraction; the attractors, which are the products of a real self-similar set with the infinitesimal direction and are not fractal in the dual coordinate; the relation to the shears and the parabolic rotations of this category and to the one-dimensional systems of the real category; the comparison of the dual systems with the complex and the split-complex ones. -->
+
+## R3 space
+
+<!-- the real space of dimension three as a real vector space: the dimension-specific articles of the algebra, topology, analysis and geometry of $\mathbb{R}^{3}$; no algebra structure, no complex structure. -->
+
+### Algebra
+
+<a href="articles_maths/the-real-vector-space-r3.html">The Real Vector Space $\mathbb{R}^{3}$</a>
+<!-- $\mathbb{R}^{3}$ of dimension $3$: the standard basis, the coordinates, the dual of dimension $3$, the forms of dimension $9=6+3$, the endomorphisms $M_{3}(\mathbb{R})$ of dimension $9$ with characteristic polynomial of odd degree, the tensor square $9=6+3$, the exterior algebra of dimension $8$. -->
+
+<a href="articles_maths/the-subspaces-of-r3.html">The Subspaces of $\mathbb{R}^{3}$</a>
+<!-- the lattice $\{0\}$, the lines ($\mathbb{RP}^{2}$), the planes ($\mathbb{RP}^{2}$ by duality), $\mathbb{R}^{3}$; two planes meet in a line, two lines can be skew; the annihilators; the orthogonal complement and the null lines of $(2,1)$. -->
+
+<a href="articles_maths/the-dual-pairing-and-the-adjoint-on-r3.html">The Dual Pairing and the Adjoint on $\mathbb{R}^{3}$</a>
+<!-- $(\mathbb{R}^{3})^{*}$ of dimension $3$; the evaluation pairing; the transpose; the adjoint $T^{*}=G^{-1}T^{\mathsf T}G$ for $(3,0)$ and $(2,1)$; the self-adjoint space of dimension $6$ and the skew $\mathfrak{so}(3)$ of dimension $3$; the volume form and the cross product as identifications. -->
+
+<a href="articles_maths/the-bilinear-and-quadratic-forms-on-r3.html">The Bilinear and Quadratic Forms on $\mathbb{R}^{3}$</a>
+<!-- $\operatorname{Bil}(\mathbb{R}^{3})$ of dimension $9=6+3$; the symmetric forms classified by inertia $(3,0)$, $(2,1)$, $(1,2)$, $(0,3)$; the alternating forms identified with the vectors through the volume form; the isotropic cones: $\{0\}$, the null cone, a pair of planes. -->
+
+<a href="articles_maths/the-alternating-forms-the-volume-form-and-the-cross-product-on-r3.html">The Alternating Forms, the Volume Form and the Cross Product on $\mathbb{R}^{3}$</a>
+<!-- $\Lambda^{2}(\mathbb{R}^{3})^{*}$ of dimension $3$; the isomorphism with $\mathbb{R}^{3}$ given by the metric and the orientation; the cross product $u\times v=\star(u\wedge v)$; the triple product and the volume form. -->
+
+<a href="articles_maths/the-endomorphisms-of-r3-and-their-canonical-forms.html">The Endomorphisms of $\mathbb{R}^{3}$ and Their Canonical Forms</a>
+<!-- $\operatorname{End}(\mathbb{R}^{3})=M_{3}(\mathbb{R})$ of dimension $9$; the odd degree of $\chi_{A}$ gives a real eigenvalue and an invariant line; the canonical forms: diagonal, $J_{2}(\lambda)$, $J_{3}(\lambda)$, a rotation-dilation block on a plane plus a real scaling. -->
+
+<a href="articles_maths/the-lie-algebra-so3-and-its-identification-with-r3.html">The Lie Algebra $\mathfrak{so}(3)$ and Its Identification with $\mathbb{R}^{3}$</a>
+<!-- the antisymmetric matrices; the map $v\mapsto[v]_{\times}$; the commutator as the cross product; the Killing form; the eigenvalues $0,\pm i\alpha$. -->
+
+<a href="articles_maths/the-involutions-of-r3.html">The Involutions of $\mathbb{R}^{3}$</a>
+<!-- the splitting; the types $(3,0)$, $(0,3)$, $(2,1)$ (fixed plane, negated line), $(1,2)$ (fixed line, negated plane); the non-central space of dimension $4$; the orthogonal involutions: $\pm I$, the reflections in planes, the half-turns about lines. -->
+
+<a href="articles_maths/the-tensor-powers-on-r3.html">The Tensor Powers on $\mathbb{R}^{3}$</a>
+<!-- the tensor square of dimension $9=\operatorname{Sym}^{2}(6)\oplus\Lambda^{2}(3)$; the tensor powers of dimension $3^{p}$; the tensor algebra as the free associative algebra on three generators; $\mathbb{R}^{3}\otimes(\mathbb{R}^{3})^{*}\cong M_{3}(\mathbb{R})$. -->
+
+<a href="articles_maths/the-exterior-powers-on-r3.html">The Exterior Powers on $\mathbb{R}^{3}$</a>
+<!-- the dimensions $1,3,3,1$ and the exterior algebra of dimension $8$; $\Lambda^{2}\cong\mathbb{R}^{3}$ and the cross product; $u\wedge v\wedge w=\det(u,v,w)e_x\wedge e_y\wedge e_z$; the determinant and the volume form; the star and the differential forms. -->
+
+<a href="articles_maths/the-matrix-groups-on-r3.html">The Matrix Groups on $\mathbb{R}^{3}$</a>
+<!-- $\mathrm{GL}_{3}(\mathbb{R})$ of dimension $9$ with two components; $\mathrm{SL}_{3}(\mathbb{R})$ of dimension $8$ connected; $\mathrm{O}(3)$ with $\mathrm{SO}(3)\cong\mathbb{RP}^{3}$ covered by $\mathrm{SU}(2)\cong S^{3}$; $\mathrm{O}(2,1)$ with identity component $\mathrm{SO}^{+}(2,1)\cong\mathrm{PSL}_{2}(\mathbb{R})$; the Lie algebras. -->
+
+### Topology
+
+<a href="articles_maths/the-topology-of-r3.html">The Topology of $\mathbb{R}^{3}$</a>
+<!-- the norm topology; complete, contractible, simply connected, locally compact; $\mathbb{R}^{3}\setminus\{0\}\simeq S^{2}$ with $\pi_{1}=0$ and $\pi_{2}=\mathbb{Z}$; the unit sphere; one end. -->
+
+<a href="articles_maths/the-unit-sphere-s2.html">The Unit Sphere $S^{2}$</a>
+<!-- $S^{2}\subset\mathbb{R}^{3}$: the compact $2$-manifold, the relation to $\mathrm{SO}(3)\cong\mathbb{RP}^{3}$, the Hopf fibration $S^{3}\to S^{2}$ cited. -->
+
+<a href="articles_maths/the-compactifications-of-r3.html">The Compactifications of $\mathbb{R}^{3}$</a>
+<!-- the one-point compactification $\widehat{\mathbb{R}}^{3}=S^{3}$ by stereographic projection; the projective compactification $\mathbb{RP}^{3}=\mathbb{R}^{3}\cup\mathbb{RP}^{2}$ with the plane at infinity, orientable, $\pi_{1}=\mathbb{Z}/2$, diffeomorphic to $\mathrm{SO}(3)$. -->
+
+### Analysis
+
+<a href="articles_maths/fourier-analysis-on-r3.html">Fourier Analysis on $\mathbb{R}^{3}$</a>
+<!-- the transform on $L^{1}$ and the Laplacian as multiplication by $-4\pi^{2}\lVert\xi\rVert^{2}$; the Schwartz class and Plancherel; the spherical harmonics on $S^{2}$ of dimensions $2l+1$; the radial transform with the sinc kernel. -->
+
+<a href="articles_maths/differential-calculus-on-r3.html">Differential Calculus on $\mathbb{R}^{3}$</a>
+<!-- the Fréchet derivative and the $3\times3$ Jacobian; the inverse and implicit function theorems; the Hessian and the critical points; grad, div, curl and the Laplacian; the divergence theorem and Stokes\'s theorem; spherical coordinates with Jacobian $r^{2}\sin\theta$. -->
+
+### Geometry
+
+<a href="articles_maths/the-rotations-of-r3-and-the-axis-angle-form.html">The Rotations of $\mathbb{R}^{3}$ and the Axis–Angle Form</a>
+<!-- $\mathrm{SO}(3)$ acting on $\mathbb{R}^{3}$; every rotation fixes an axis; the angle; the conjugacy classes and the topology $\mathbb{RP}^{3}$. -->
+
+<a href="articles_maths/the-euclidean-space-r3.html">The Euclidean Space $\mathbb{R}^{3}$</a>
+<!-- the flat metric of inertia $(3,0)$; the isometry group $\mathbb{R}^{3}\rtimes\mathrm{O}(3)$; the rotations and the reflections. -->
+
+<a href="articles_maths/the-lorentzian-space-r21.html">The Lorentzian Space $\mathbb{R}^{2,1}$</a>
+<!-- the metric of inertia $(2,1)$; the null cone; the hyperboloid model and the projective Klein model of the hyperbolic plane; the group $\mathrm{SO}(2,1)$. -->
+
+## R4 space
+
+<!-- the real space of dimension four as a real vector space: the dimension-specific articles of the algebra, topology, analysis and geometry of $\mathbb{R}^{4}$; no algebra structure, no complex or quaternionic structure. -->
+
+### Algebra
+
+<a href="articles_maths/the-real-vector-space-r4.html">The Real Vector Space $\mathbb{R}^{4}$</a>
+<!-- $\mathbb{R}^{4}$ of dimension $4$: the standard basis, the coordinates, the dual of dimension $4$, the forms of dimension $16=10+6$, the endomorphisms $M_{4}(\mathbb{R})$ of dimension $16$, the tensor square $16=10+6$, the exterior algebra of dimension $16$; the Plücker form and the star split cited. -->
+
+<a href="articles_maths/the-subspaces-of-r4.html">The Subspaces of $\mathbb{R}^{4}$</a>
+<!-- the lattice $\{0\}$, the lines ($\mathbb{RP}^{3}$), the planes ($\operatorname{Gr}(2,4)$ of dimension $4$, the Klein quadric in $\mathbb{P}^{5}$), the hyperplanes ($\mathbb{RP}^{3}$), $\mathbb{R}^{4}$; two planes can be disjoint; the orthogonal complements and the isotropic planes of $(3,1)$ and $(2,2)$. -->
+
+<a href="articles_maths/the-dual-pairing-and-the-adjoint-on-r4.html">The Dual Pairing and the Adjoint on $\mathbb{R}^{4}$</a>
+<!-- $(\mathbb{R}^{4})^{*}$ of dimension $4$; the evaluation pairing; the transpose; the adjoint $T^{*}=G^{-1}T^{\mathsf T}G$ for $(4,0)$, $(3,1)$, $(2,2)$; the self-adjoint space of dimension $10$ and the skew $\mathfrak{so}(4)$ of dimension $6$; the skew maps as $2$-forms and the star split. -->
+
+<a href="articles_maths/the-bilinear-and-quadratic-forms-on-r4.html">The Bilinear and Quadratic Forms on $\mathbb{R}^{4}$</a>
+<!-- $\operatorname{Bil}(\mathbb{R}^{4})$ of dimension $16=10+6$; the symmetric forms classified by inertia $(4,0)$, $(3,1)$, $(2,2)$, $(1,3)$, $(0,4)$; the $2$-forms of rank $2$ and $4$ and the Pfaffian; the isotropic cones: $\{0\}$, over $S^{2}$, over $S^{1}\times S^{1}$. -->
+
+<a href="articles_maths/the-exterior-square-of-r4-the-plucker-form-and-the-klein-quadric.html">The Exterior Square of $\mathbb{R}^{4}$, the Plücker Form and the Klein Quadric</a>
+<!-- $\Lambda^{2}\mathbb{R}^{4}$ of dimension $6$; the Plücker quadratic form of signature $(3,3)$, the metric-independent structure; $\operatorname{Gr}(2,4)$ as the Klein quadric in $\mathbb{P}^{5}$; the Lie algebra isomorphism $\mathfrak{so}(4)\cong\mathfrak{so}(3)\oplus\mathfrak{so}(3)$. -->
+
+<a href="articles_maths/the-alternating-forms-the-hodge-star-and-the-self-dual-split-on-r4.html">The Alternating Forms, the Hodge Star and the Self-Dual Split on $\mathbb{R}^{4}$</a>
+<!-- $\Lambda^{2}(\mathbb{R}^{4})^{*}$ of dimension $6$; the Hodge star defined by a metric and a volume form; $\star^{2}=(-1)^{q}$; the real split $3+3$ at $(4,0)$ and $(2,2)$; no real split at $(3,1)$; the Pfaffian. -->
+
+<a href="articles_maths/the-endomorphisms-of-r4-and-their-canonical-forms.html">The Endomorphisms of $\mathbb{R}^{4}$ and Their Canonical Forms</a>
+<!-- $\operatorname{End}(\mathbb{R}^{4})=M_{4}(\mathbb{R})$ of dimension $16$; $\chi_{A}$ of degree $4$; real roots give invariant lines, conjugate pairs give invariant planes with rotation-dilation blocks; the canonical forms; $\mathfrak{so}(4)=\mathfrak{so}(3)\oplus\mathfrak{so}(3)$; the groups. -->
+
+<a href="articles_maths/the-involutions-of-r4.html">The Involutions of $\mathbb{R}^{4}$</a>
+<!-- the splitting; the types $(4,0)$, $(0,4)$, $(3,1)$ (fixed hyperplane, negated line), $(1,3)$ (fixed line, negated hyperplane), $(2,2)$ (complementary planes); the non-central spaces of dimensions $6,6,8$; the orthogonal involutions: $\pm I$, the hyperplane reflections, the half-turns, the plane-negating involutions. -->
+
+<a href="articles_maths/the-tensor-powers-on-r4.html">The Tensor Powers on $\mathbb{R}^{4}$</a>
+<!-- the tensor square of dimension $16=\operatorname{Sym}^{2}(10)\oplus\Lambda^{2}(6)$; the tensor powers of dimension $4^{p}$; the tensor algebra as the free associative algebra on four generators; $\mathbb{R}^{4}\otimes(\mathbb{R}^{4})^{*}\cong M_{4}(\mathbb{R})$; the alternating part and the Klein quadric. -->
+
+<a href="articles_maths/the-exterior-powers-on-r4.html">The Exterior Powers on $\mathbb{R}^{4}$</a>
+<!-- the dimensions $1,4,6,4,1$ and the exterior algebra of dimension $16$; $\Lambda^{2}$ and the Plücker form; the Hodge star, the self-dual split and $\Lambda^{3}\cong\Lambda^{1}$; $u\wedge v\wedge w\wedge z=\det(u,v,w,z)e_t\wedge e_x\wedge e_y\wedge e_z$; the determinant and the volume form. -->
+
+<a href="articles_maths/the-matrix-groups-on-r4.html">The Matrix Groups on $\mathbb{R}^{4}$</a>
+<!-- $\mathrm{GL}_{4}(\mathbb{R})$ of dimension $16$ with two components; $\mathrm{SL}_{4}(\mathbb{R})$ of dimension $15$ connected; $\mathrm{O}(4)$ with $\mathrm{SO}(4)\cong(S^{3}\times S^{3})/\{\pm(1,1)\}$ and $\mathfrak{so}(4)=\mathfrak{so}(3)\oplus\mathfrak{so}(3)$; $\mathrm{O}(3,1)$ with $\mathrm{SO}^{+}(3,1)\cong\mathrm{PSL}_{2}(\mathbb{C})$ covered by $\mathrm{SL}_{2}(\mathbb{C})$; $\mathrm{O}(2,2)$ with $\mathfrak{so}(2,2)\cong\mathfrak{sl}_{2}(\mathbb{R})\oplus\mathfrak{sl}_{2}(\mathbb{R})$. -->
+
+### Topology
+
+<a href="articles_maths/the-topology-of-r4.html">The Topology of $\mathbb{R}^{4}$</a>
+<!-- the norm topology; complete, contractible, $2$-connected, locally compact; $\mathbb{R}^{4}\setminus\{0\}\simeq S^{3}$ with $\pi_{1}=\pi_{2}=0$, $\pi_{3}=\mathbb{Z}$; the unit sphere; the Hopf fibration; one end. -->
+
+<a href="articles_maths/the-unit-sphere-s3-and-the-hopf-fibration-s3-to-s2.html">The Unit Sphere $S^{3}$ and the Hopf Fibration $S^{3}\to S^{2}$</a>
+<!-- $S^{3}\subset\mathbb{R}^{4}$; the Hopf map with fibre $S^{1}$; the Euler class and the non-triviality; the quaternionic and complex Hopf fibrations cited. -->
+
+<a href="articles_maths/the-compactifications-of-r4.html">The Compactifications of $\mathbb{R}^{4}$</a>
+<!-- the one-point compactification $\widehat{\mathbb{R}}^{4}=S^{4}$ by stereographic projection; the projective compactification $\mathbb{RP}^{4}=\mathbb{R}^{4}\cup\mathbb{RP}^{3}$ with the hyperplane at infinity, non-orientable, $\pi_{1}=\mathbb{Z}/2$. -->
+
+### Analysis
+
+<a href="articles_maths/fourier-analysis-on-r4.html">Fourier Analysis on $\mathbb{R}^{4}$</a>
+<!-- the transform on $L^{1}$ and the Laplacian as multiplication by $-4\pi^{2}\lVert\xi\rVert^{2}$; the Schwartz class and Plancherel; the spherical harmonics on $S^{3}$ of dimensions $(l+1)^{2}$; the radial transform with $J_{1}$ and the heat kernel. -->
+
+<a href="articles_maths/differential-calculus-on-r4.html">Differential Calculus on $\mathbb{R}^{4}$</a>
+<!-- the Fréchet derivative and the $4\times4$ Jacobian; the inverse and implicit function theorems; the Hessian and the critical points; the exterior derivative and the Hodge split replacing the curl; the $4$-dimensional Stokes theorem; hyperspherical coordinates with Jacobian $r^{3}\sin^{2}\theta\sin\varphi$. -->
+
+### Geometry
+
+<a href="articles_maths/the-euclidean-metric-on-r4.html">The Euclidean Metric on $\mathbb{R}^{4}$</a>
+<!-- the flat metric of inertia $(4,0)$; the isometry group $\mathbb{R}^{4}\rtimes\mathrm{O}(4)$; the rotation group $\mathrm{SO}(4)$ with Lie algebra $\mathfrak{so}(3)\oplus\mathfrak{so}(3)$ and cover $\mathrm{SU}(2)\times\mathrm{SU}(2)$; the two rotation angles and the isoclinic case. -->
+
+<a href="articles_maths/the-lorentzian-metric-on-r31.html">The Lorentzian Metric on $\mathbb{R}^{3,1}$</a>
+<!-- the metric of inertia $(3,1)$; the null cone over $S^{2}$; the Poincaré group $\mathbb{R}^{3,1}\rtimes\mathrm{O}(3,1)$; $\mathfrak{so}(3,1)\cong\mathfrak{sl}(2,\mathbb{C})$ and its complexification; the spin cover $\mathrm{SL}(2,\mathbb{C})\to\mathrm{SO}^{+}(3,1)$. -->
+
+<a href="articles_maths/the-self-dual-and-anti-self-dual-geometry-of-r4.html">The Self-Dual and Anti-Self-Dual Geometry of $\mathbb{R}^{4}$</a>
+<!-- the planes selected by the star split; the two families of planes and the Grassmannian at $(4,0)$; the null planes at $(2,2)$ and $(3,1)$; the twistor reading cited. -->
 
 ## Quaternions
 
@@ -6623,6 +6827,116 @@
 <a href="articles_maths/iterated-function-systems-in-the-complex-plane.html">Iterated Function Systems in the Complex Plane</a>
 <!-- the iterated function systems of similarities of the plane, their attractors and the open set condition; the Hecke and Kleinian groups as the linear source of the systems, and the limit sets of the Kleinian groups as self-similar sets; the relation to the Schottky and the Apollonian systems and to the Kleinian limit sets of *Riemann Surfaces*; the coding of the attractor by the shift space, which is the complex instance of the general theory of *Fractal Geometry*. -->
 
+## The Space $\mathbb{C}^{2}$
+
+<!-- the complex vector space $\mathbb{C}^2$ of complex dimension two and real dimension four; the category treats the space, its structures, its linear and antilinear maps, its forms, its topology, its analysis and its geometry without a product of two elements. The products of two elements belong to the Duo-Complex Numbers category; this category is the source of the carrier and of the vocabulary those products use. -->
+
+### Algebra
+
+#### The Space and Its Structures
+
+<a href="articles_maths/the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>
+<!-- the complex vector space $\mathbb{C}^{2}$ with basis $e_1,e_2$ and the generic element $Q=Q_1e_1+Q_2e_2$; the two scalar structures and the dimensions $2$ over $\mathbb{C}$ and $4$ over $\mathbb{R}$; the coordinate conjugation; no product. -->
+
+<a href="articles_maths/the-complex-structure-j-on-c2.html">The Complex Structure $J$ on $\mathbb{C}^{2}$</a>
+<!-- $J(Q)=iQ$, $J^2=-I$; a real-linear map is $\mathbb{C}$-linear if and only if $TJ=JT$, and antilinear if and only if $TJ=-JT$; the linear–antilinear decomposition; the real reading and the real form. -->
+
+<a href="articles_maths/the-subspaces-of-c2.html">The Subspaces of $\mathbb{C}^{2}$</a>
+<!-- the complex lines, the plane and the flags; the lattice of subspaces; the real subspaces, the $J$-invariant and totally real subspaces; the intersection with the real form. -->
+
+<a href="articles_maths/the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c2.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{2}$</a>
+<!-- $H$ and $B$ with identity Gram matrices; the one-dimensional space $\Lambda^{2}(\mathbb{C}^{2})^{*}$; the area form and the Pfaffian; the isotropic cone of $B$; the behaviour under $J$. -->
+
+<a href="articles_maths/the-dual-of-c2-and-the-sesquilinear-pairing.html">The Dual of $\mathbb{C}^{2}$ and the Sesquilinear Pairing</a>
+<!-- the dual and the dual basis; the natural pairing; the conjugate dual; the Hermitian identification; the transpose and the adjoint. -->
+
+<a href="articles_maths/the-realification-of-c2.html">The Realification of $\mathbb{C}^{2}$</a>
+<!-- $\mathbb{C}^{2}$ as $\mathbb{R}^{4}$; the restriction of scalars; the recovery of $J$; the inertias of $\operatorname{Re}H$, $\operatorname{Im}H$, $\operatorname{Re}B$, $\operatorname{Im}B$; the real and imaginary parts of the alternating forms; the dictionary. -->
+
+#### Linear Maps and the Endomorphism Algebra
+
+<a href="articles_maths/the-endomorphisms-of-c2.html">The Endomorphisms of $\mathbb{C}^{2}$</a>
+<!-- $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{2})\cong\mathsf{M}_{2}(\mathbb{C})$, complex dimension $4$, real dimension $8$; the basis $E_{ij}$; trace, determinant, characteristic polynomial; $\mathrm{GL}_{2}(\mathbb{C})$, $\mathrm{SL}_{2}(\mathbb{C})$, $\mathrm{PGL}_{2}(\mathbb{C})$; $\operatorname{End}_{\mathbb{R}}(\mathbb{C}^{2})\cong\mathsf{M}_{4}(\mathbb{R})$; the centraliser of $J$ and the double centraliser. -->
+
+<a href="articles_maths/the-antilinear-maps-on-c2.html">The Antilinear Maps on $\mathbb{C}^{2}$</a>
+<!-- $TJ=-JT$; $T=SJ$ with $S$ complex-linear; the real subspace of dimension $8$; $\operatorname{End}_{\mathbb{R}}(\mathbb{C}^{2})=\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{2})\oplus\operatorname{Hom}_{\bar{\mathbb{C}}}$; composition; the conjugate dual. -->
+
+<a href="articles_maths/the-sesquilinear-forms-on-c2.html">The Sesquilinear Forms on $\mathbb{C}^{2}$</a>
+<!-- the forms linear in one slot and conjugate-linear in the other; matrix representation; Hermitian and skew-Hermitian forms; nondegeneracy; the standard form; $\mathrm{U}(2)$; the bijection with endomorphisms through the standard Hermitian form. -->
+
+<a href="articles_maths/the-adjoint-and-the-spectral-theorem-on-c2.html">The Adjoint and the Spectral Theorem on $\mathbb{C}^{2}$</a>
+<!-- the adjoint $A^{\dagger}$ relative to the standard Hermitian form; Hermitian, skew-Hermitian, unitary and normal operators; orthonormal bases; projections. -->
+
+<a href="articles_maths/the-singular-value-decomposition-of-the-operators-on-c2.html">The Singular Value Decomposition of the Operators on $\mathbb{C}^{2}$</a>
+<!-- $A=\sum_i\sigma_i u_i v_i^{\dagger}$ with orthonormal families; the singular values; the unitary orbits; $\lvert A\rvert=\sqrt{A^{\dagger}A}$; the polar decomposition. -->
+
+<a href="articles_maths/the-tensor-square-of-c2.html">The Tensor Square of $\mathbb{C}^{2}$</a>
+<!-- $\mathbb{C}^{2}\otimes_{\mathbb{C}}\mathbb{C}^{2}\cong\mathbb{C}^{4}$; the decomposition $\operatorname{Sym}^{2}\oplus\Lambda^{2}$ of dimensions $3+1$; the induced $\mathrm{GL}_{2}(\mathbb{C})$-action; the symmetric and alternating pairings; the Veronese embedding. -->
+
+<a href="articles_maths/the-exterior-square-and-the-symplectic-form-on-c2.html">The Exterior Square and the Symplectic Form on $\mathbb{C}^{2}$</a>
+<!-- $\Lambda^{2}(\mathbb{C}^{2})$ of dimension $1$; the volume form and the Pfaffian; the unique alternating form up to scalar; the symplectic group $\mathrm{Sp}_{2}(\mathbb{C})=\mathrm{SL}_{2}(\mathbb{C})$; the area form and its relation to $J$. -->
+
+<a href="articles_maths/the-classical-groups-of-c2.html">The Classical Groups of $\mathbb{C}^{2}$</a>
+<!-- $\mathrm{GL}_{2}(\mathbb{C})$, $\mathrm{SL}_{2}(\mathbb{C})$, $\mathrm{U}(2)$, $\mathrm{SU}(2)$, $\mathrm{O}(2,\mathbb{C})$, $\mathrm{Sp}_{2}(\mathbb{C})$; the forms that define them; the dimensions; the inclusions. -->
+
+<a href="articles_maths/the-lie-algebra-of-the-endomorphisms-of-c2.html">The Lie Algebra of the Endomorphisms of $\mathbb{C}^{2}$</a>
+<!-- $\mathfrak{gl}_{2}(\mathbb{C})$, $\mathfrak{sl}_{2}(\mathbb{C})$, $\mathfrak{u}(2)$, $\mathfrak{su}(2)$; the commutator; the trace form. -->
+
+#### Matrix Representations
+
+<a href="articles_maths/c2-as-the-defining-representation-of-m2c.html">$\mathbb{C}^{2}$ as the Defining Representation of $\mathsf{M}_{2}(\mathbb{C})$</a>
+<!-- the carrier, its bases, the action of the algebra, the links to the $M_{2}(\mathbb{C})$ category. -->
+
+### Topology
+
+<a href="articles_maths/the-topology-of-c2.html">The Topology of $\mathbb{C}^{2}$</a>
+<!-- $\mathbb{C}^{2}\cong\mathbb{R}^{4}$; contractibility; the norm as a proper map; the unit sphere $S^{3}$; the complement of the origin; $\mathrm{GL}_{2}(\mathbb{C})\simeq\mathrm{U}(2)$; the fundamental group $\mathbb{Z}$; the homotopy and homology of $\mathrm{U}(2)$. -->
+
+<a href="articles_maths/the-compactifications-of-c2.html">The Compactifications of $\mathbb{C}^{2}$</a>
+<!-- the one-point compactification $S^{4}$ and the projective compactification $\mathbb{CP}^{2}=\mathbb{C}^{2}\cup\mathbb{CP}^{1}$; the cell decomposition, the homology and the Euler characteristic $3$; the line at infinity. -->
+
+<a href="articles_maths/the-unit-sphere-and-the-hopf-fibration.html">The Unit Sphere and the Hopf Fibration</a>
+<!-- $S^{3}\subset\mathbb{C}^{2}$; the Hopf map $S^{3}\to\mathbb{CP}^{1}=S^{2}$ with fibre $S^{1}$; $\pi_{3}(S^{2})=\mathbb{Z}$; the linking of two fibres; $S^{3}\cong\mathrm{SU}(2)$. -->
+
+<a href="articles_maths/the-grassmannians-of-c2.html">The Grassmannians of $\mathbb{C}^{2}$</a>
+<!-- $\operatorname{Gr}(1,2)=\mathbb{CP}^{1}$ and $\operatorname{Gr}(2,2)$; the real Grassmannians; the Schubert cells; the Euler characteristics; the flag manifold. -->
+
+### Analysis
+
+<a href="articles_maths/analysis-on-c2.html">Analysis on $\mathbb{C}^{2}$</a>
+<!-- the Cauchy–Riemann equations in two variables; the Wirtinger operators; the ring $\mathcal{O}(\mathbb{C}^{2})$; the maximum principle and the identity theorem; the iterated Cauchy formula on the polydisc; the link to several complex variables. -->
+
+<a href="articles_maths/the-ball-and-the-bicylinder-in-c2.html">The Ball and the Bicylinder in $\mathbb{C}^{2}$</a>
+<!-- the ball $\mathbb{B}^{2}$ and the polydisc $\Delta^{2}$; the automorphism groups $\mathrm{PU}(2,1)$ and $(\mathrm{PSL}_{2}(\mathbb{R}))^{2}\rtimes S_{2}$; the non-biholomorphism; the boundary geometry; the Reinhardt domains; the Bergman kernel and the Schwarz lemma. -->
+
+<a href="articles_maths/the-dbar-problem-and-the-bochner-martinelli-integral-on-c2.html">The $\bar\partial$-Problem and the Bochner–Martinelli Integral on $\mathbb{C}^{2}$</a>
+<!-- the $(p,q)$-forms, the Dolbeault complex, the $\bar\partial$-Poincaré lemma on the polydisc, the Bochner–Martinelli kernel, the jump formula, the Hartogs extension theorem. -->
+
+<a href="articles_maths/harmonic-analysis-on-c2.html">Harmonic Analysis on $\mathbb{C}^{2}$</a>
+<!-- $\mathbb{C}^{2}\cong\mathbb{R}^{4}$ as a locally compact abelian group; the Fourier transform and convolution; the Paley–Wiener theorem; the spherical harmonics; the Laplacian. -->
+
+### Geometry
+
+<a href="articles_maths/the-flat-kahler-structure-of-c2.html">The Flat Kähler Structure of $\mathbb{C}^{2}$</a>
+<!-- $J$, the Hermitian metric, the Kähler form $\Omega=\frac{i}{2}\sum_\mu dQ_\mu\wedge d\overline{Q}_\mu$; zero curvature; the holomorphic isometries $\mathbb{C}^{2}\rtimes\mathrm{U}(2)$. -->
+
+<a href="articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c2.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{2}$</a>
+<!-- $B(Q)=\sum_\mu Q_\mu^{2}$; the union of two complex lines; its image in $\mathbb{CP}^{1}$, two points; the real picture; the comparison with the null quadric of the split-complex numbers. -->
+
+<a href="articles_maths/the-complex-projective-space-cp1.html">The Complex Projective Space $\mathbb{CP}^{1}$</a>
+<!-- the homogeneous coordinates; the two charts and the cell decomposition; the hyperplane bundle; $\mathbb{CP}^{1}$ as the space of complex lines in $\mathbb{C}^{2}$; the Fubini–Study metric and its Kähler form; $\mathbb{CP}^{1}=S^{2}$ by stereographic projection. -->
+
+<a href="articles_maths/the-affine-and-polynomial-automorphisms-of-c2.html">The Affine and Polynomial Automorphisms of $\mathbb{C}^{2}$</a>
+<!-- the affine group $\mathbb{C}^{2}\rtimes\mathrm{GL}_{2}(\mathbb{C})$; the polynomial automorphisms and the Jacobian; the tame automorphisms and the Jung–van der Kulk theorem; the Nagata automorphism of $\mathbb{C}^{3}$ cited; the Jacobian conjecture. -->
+
+<a href="articles_maths/the-quadrics-of-c2-and-the-segre-embedding.html">The Quadrics of $\mathbb{C}^{2}$ and the Segre Embedding</a>
+<!-- the rank stratification of the bilinear forms; the smooth conic in $\mathbb{CP}^{1}$; the Segre embedding $\mathbb{CP}^{1}\times\mathbb{CP}^{1}\hookrightarrow\mathbb{CP}^{3}$; the Veronese embedding. -->
+
+### Fractal Geometry
+
+<a href="articles_maths/the-polynomial-maps-of-c2.html">The Polynomial Maps of $\mathbb{C}^{2}$</a>
+<!-- the iteration of polynomial maps in two complex variables; the Julia sets; the Hénon maps cited to The Hénon Maps in Duo-Complex Numbers. -->
+
 ## Duo-Complex Numbers
 
 <!-- the vector space $\mathbb{C}^2$ over $\mathbb{C}$ and over $\mathbb{R}$: the set, the two scalar structures, the bases and the two dimensions, the complex structure $J$, the Hermitian form and its norm, the three canonical forms announced, and the distinctions from $\mathbb{C}^2(\Omega)$, $\mathbb{C}^2(X)$ and $\mathbb{CP}^2$. The category is the space itself and not an algebra; it sits between the number systems and the matrix algebras, and $M_2(\mathbb{C})$ acts on it. -->
@@ -6718,7 +7032,7 @@
 #### The Algebra and Its Vector Spaces
 
 <a href="articles_maths/reduced-biquaternion-space.html">Reduced Biquaternion Space</a>
-<!-- the algebra $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C} \cong \mathbb{C}\oplus\mathbb{C}$, the basis $1, i, j, ij$, the defining relations and the two idempotents $\tfrac12(1\pm j)$. -->
+<!-- the algebra $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C} \cong \mathbb{C}\oplus\mathbb{C}$, the basis $1, i, \vec u_{\mathrm r}, i\vec u_{\mathrm r}$, the defining relations and the two idempotents $\tfrac12(1\pm i\vec u_{\mathrm r})$. -->
 
 <a href="articles_maths/reduced-biquaternions-as-a-vector-space-over-r-and-c.html">Reduced Biquaternions as a Vector Space over $\mathbb{R}$ and $\mathbb{C}$</a>
 <!-- the space as a real and as a complex vector space, the change of scalars and the realification. -->
@@ -6730,7 +7044,7 @@
 <!-- the four general products on the coordinates, the forms they carry and the algebraic norms they define; the relations and the comparison between them. -->
 
 <a href="articles_maths/the-non-negative-cone-and-the-coordinatewise-order-of-the-reduced-biquaternions.html">The Non-Negative Cone and the Coordinatewise Order of the Reduced Biquaternions</a>
-<!-- The reduced biquaternion algebra carries, besides its product and its four forms, a cone of positivity that the four real coordinates alone define. An element $\breve Q=q_{\blacktriangle}+iq'_{\blacktriangle}+j(q_{\blacktriangledown}+iq'_{\blacktriangledown})$ is declared non-negative when all four of its coordinates are non-negative, and the set of the non-negative elements is the coordinatewise cone -->
+<!-- The reduced biquaternion algebra carries, besides its product and its four forms, a cone of positivity that the four real coordinates alone define. An element $\breve Q=q_{\blacktriangle}+iq'_{\blacktriangle}+i\vec u_{\mathrm r}(q_{\blacktriangledown}+iq'_{\blacktriangledown})$ is declared non-negative when all four of its coordinates are non-negative, and the set of the non-negative elements is the coordinatewise cone -->
 
 #### The Products and the Classes
 
@@ -6753,10 +7067,10 @@
 <!-- the two minimal ideals and the Peirce decomposition along the two idempotents. -->
 
 <a href="articles_maths/the-peirce-decomposition-of-the-reduced-biquaternion-algebra.html">The Peirce Decomposition of the Reduced Biquaternion Algebra</a>
-<!-- the algebra $\mathbb{B}^{\mathrm{red}}=\mathbb{C}[j]/(j^2-1)$ of complex dimension $2$; the family $\Pi_\pm=\tfrac12(1\pm j)$, central, so the mixed components vanish; the two lines $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$ and the componentwise product; the roots $\pm1,\pm j$; the product decomposition $\mathbb{B}^{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$; the degenerate case of the general construction. -->
+<!-- the algebra $\mathbb{B}^{\mathrm{red}}=\mathbb{C}[\vec u_{\mathrm r}]/(\vec u_{\mathrm r}^2+1)$ of complex dimension $2$; the family $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$, central, so the mixed components vanish; the two lines $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$ and the componentwise product; the roots $\pm1,\pm i\vec u_{\mathrm r}$; the product decomposition $\mathbb{B}^{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$; the degenerate case of the general construction. -->
 
 <a href="articles_maths/the-peirce-basis-of-the-reduced-biquaternion-algebra.html">The Peirce Basis of the Reduced Biquaternion Algebra</a>
-<!-- the pair $\{\Pi_+,\Pi_-\}$ as the Peirce basis, forced because the mixed lines are zero; no frame freedom; the coordinates $\breve Q_\pm=u\pm v$ and the diagonal array; the dimension count $0=0+0$; the automorphism $j\mapsto-j$ swapping the two lines. -->
+<!-- the pair $\{\Pi_+,\Pi_-\}$ as the Peirce basis, forced because the mixed lines are zero; no frame freedom; the coordinates $\breve Q_\pm=u\pm v$ and the diagonal array; the dimension count $0=0+0$; the automorphism $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$ swapping the two lines. -->
 
 <a href="articles_maths/spinors-as-peirce-coordinates-in-the-reduced-biquaternion-algebra.html">Spinors as Peirce Coordinates in the Reduced Biquaternion Algebra</a>
 <!-- the rows $(\breve Q_+,0)$ and $(0,\breve Q_-)$; a spinor as a single complex scalar; no frame freedom because the basis is canonical; no graded split, the two rows being the two factors; no half-angle, the family having no continuous parameter. -->
@@ -6781,7 +7095,7 @@
 #### Algebra with the Reduced Norm
 
 <a href="articles_maths/modulus-unit-polar-decomposition-of-reduced-biquaternions.html">Modulus–Unit Polar Decomposition of Reduced Biquaternions</a>
-<!-- This article treats the modulus–unit polar decomposition of a reduced biquaternion: the writing The decomposition is the polar decomposition of the algebra for the coefficient conjugation. The bar fixes $1$ and $j$ and conjugates the complex coefficients, and the modulus is the unique positive square root -->
+<!-- This article treats the modulus–unit polar decomposition of a reduced biquaternion: the writing The decomposition is the polar decomposition of the algebra for the coefficient conjugation. The bar fixes $1$ and $i\vec u_{\mathrm r}$ and conjugates the complex coefficients, and the modulus is the unique positive square root -->
 
 <a href="articles_maths/rational-chart-polar-decomposition-of-reduced-biquaternions.html">Rational-Chart Polar Decomposition of Reduced Biquaternions</a>
 <!-- The modulus–unit polar decomposition of *Modulus–Unit Polar Decomposition of Reduced Biquaternions* writes every unit as This article names it. For real numbers $s_1,s_2$ put Nothing in the decomposition changes. The modulus is still $\breve M_{\mathrm{mod}}$, the element $u=u(s_1,s_2)$ is still the same unit factor, and the pair $(\breve M_{\mathrm{mod}},u)$ is still unique. The only new object is the pair of real numbers $(s_1,s_2)$, which replaces the point of the torus by a point of the plane. -->
@@ -6885,16 +7199,16 @@
 #### Polar Decomposition of Reduced Biquaternions
 
 <a href="articles_maths/polar-decomposition-of-reduced-biquaternions.html">Polar Decomposition of Reduced Biquaternions</a>
-<!-- This article treats the polar decomposition of an invertible reduced biquaternion: the writing The exponential and the logarithm are those of *Reduced Biquaternion Elementary Functions*: the exponential is a homomorphism onto the group of invertibles, with kernel the rank-two lattice $2\pi i\mathbb{Z}\oplus\pi i(1+j)\mathbb{Z}$, and the logarithm is its multivalued inverse. §*The Analytic Setting* states them in the form used below, and they are not derived again. What the article owns is the decomposition itself, its existence and uniqueness, the matrix picture and the exponential coordinates. -->
+<!-- This article treats the polar decomposition of an invertible reduced biquaternion: the writing The exponential and the logarithm are those of *Reduced Biquaternion Elementary Functions*: the exponential is a homomorphism onto the group of invertibles, with kernel the rank-two lattice $2\pi i\mathbb{Z}\oplus\pi(i-\vec u_{\mathrm r})\mathbb{Z}$, and the logarithm is its multivalued inverse. §*The Analytic Setting* states them in the form used below, and they are not derived again. What the article owns is the decomposition itself, its existence and uniqueness, the matrix picture and the exponential coordinates. -->
 
 <a href="articles_maths/worked-examples-of-polar-decomposition-of-reduced-biquaternions.html">Worked Examples of Polar Decomposition of Reduced Biquaternions</a>
 <!-- This article computes the polar decomposition of eight reduced biquaternions, one after another. It is the computational companion of *Polar Decomposition of Reduced Biquaternions*. The decomposition, its existence and uniqueness in the principal diamond, and the two factors are established there and in *Reduced Biquaternion Elementary Functions*; the proofs are not repeated. -->
 
 <a href="articles_maths/relations-between-polar-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html">Relations between Polar Decomposition and Eigenbasis of a Reduced Biquaternion</a>
-<!-- A reduced biquaternion carries two decompositions of the same element. The eigenvalue decomposition of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion* writes $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ as -->
+<!-- A reduced biquaternion carries two decompositions of the same element. The eigenvalue decomposition of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion* writes $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ as -->
 
 <a href="articles_maths/worked-examples-of-polar-decomposition-with-eigenbasis-of-reduced-biquaternions.html">Worked Examples of Polar Decomposition with Eigenbasis of Reduced Biquaternions</a>
-<!-- the eight reduced biquaternions of the polar worked examples read in the eigenbasis $(\Pi_+,\Pi_-)$: the idempotents $\Pi_\pm=\tfrac12(1\pm j)$, the basis matrices $[L_1]$, $[L_j]$, $[L_i]$, $[L_{ij}]$, $[L_{\Pi_\pm}]$, the two spinors $\xi_+=A_1\Pi_+$ and $\xi_-=A_2\Pi_-$, and the diagonal matrix $\operatorname{diag}(C_+,C_-)$ in each case -->
+<!-- the eight reduced biquaternions of the polar worked examples read in the eigenbasis $(\Pi_+,\Pi_-)$: the idempotents $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$, the basis matrices $[L_1]$, $[L_{\vec u_{\mathrm r}}]$, $[L_i]$, $[L_{i\vec u_{\mathrm r}}]$, $[L_{\Pi_\pm}]$, the two spinors $\xi_+=A_1\Pi_+$ and $\xi_-=A_2\Pi_-$, and the diagonal matrix $\operatorname{diag}(C_+,C_-)$ in each case -->
 
 ### Geometry
 
@@ -6987,6 +7301,116 @@
 
 <a href="articles_maths/color-video-compression-and-deblurring-with-reduced-biquaternion-tensors.html">Color Video Compression and Deblurring with Reduced Biquaternion Tensors</a>
 <!-- A color video is a stack of frames, and a stack of frames is a third-order tensor. Encoding the three color channels as the three imaginary units of a reduced biquaternion puts the whole video into one reduced biquaternion tensor, whose t-SVD compresses it and whose tensor equations deblur it. This article describes the encoding, the compression by the rank-$k$ truncation, the peak signal-to-noise ratio, the deblurring by the tensor equation, and the cost of the algorithms against the quaternion tensor algorithms they improve on. -->
+
+## The Space $\mathbb{C}^{3}$
+
+<!-- the complex vector space $\mathbb{C}^3$ of complex dimension three and real dimension six; the category treats the space, its structures, its linear and antilinear maps, its forms, its topology, its analysis and its geometry without a product of two elements. No algebra category sits on $\mathbb{C}^{3}$; this category is the source of the carrier and of the vocabulary of the products on four-dimensional spaces. -->
+
+### Algebra
+
+#### The Space and Its Structures
+
+<a href="articles_maths/the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>
+<!-- the set $\mathbb{C}^{3}$ with basis $e_x,e_y,e_z$; the generic element $Q=Q_1e_x+Q_2e_y+Q_3e_z$; the two scalar structures and the dimensions $3$ over $\mathbb{C}$ and $6$ over $\mathbb{R}$; the coordinate conjugation; no product. -->
+
+<a href="articles_maths/the-complex-structure-j-on-c3.html">The Complex Structure $J$ on $\mathbb{C}^{3}$</a>
+<!-- $J(v)=iv$, $J^2=-I$; the $\mathbb{C}$-linear and antilinear real maps; the real reading; the real form. -->
+
+<a href="articles_maths/the-subspaces-of-c3.html">The Subspaces of $\mathbb{C}^{3}$</a>
+<!-- the complex lines, planes and hyperplanes, the flags and the lattice of subspaces; the dual; the real subspaces; the $J$-invariant and totally real subspaces; the intersection with the real form; $\operatorname{Gr}(1,3)=\mathbb{CP}^{2}$ and $\operatorname{Gr}(2,3)=\mathbb{CP}^{2}$. -->
+
+<a href="articles_maths/the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c3.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$</a>
+<!-- $H$ and $B$ with identity Gram matrices; the three-dimensional space $\Lambda^{2}(\mathbb{C}^{3})^{*}$; the Hodge star using the volume form, which identifies $\Lambda^{2}(\mathbb{C}^{3})^{*}$ with $(\mathbb{C}^{3})^{*}$ and with $\mathbb{C}^{3}$; no Pfaffian in odd dimension; the isotropic cone of $B$; the behaviour under $J$. -->
+
+<a href="articles_maths/the-dual-of-c3-and-the-sesquilinear-pairing.html">The Dual of $\mathbb{C}^{3}$ and the Sesquilinear Pairing</a>
+<!-- the dual and the dual basis; the natural pairing; the conjugate dual; the Hermitian identification; the transpose and the adjoint. -->
+
+<a href="articles_maths/the-realification-of-c3.html">The Realification of $\mathbb{C}^{3}$</a>
+<!-- $\mathbb{C}^{3}$ as $\mathbb{R}^{6}$; the restriction of scalars; the recovery of $J$; the inertias of $\operatorname{Re}H$, $\operatorname{Im}H$, $\operatorname{Re}B$, $\operatorname{Im}B$; the real and imaginary parts of the alternating forms; the dictionary. -->
+
+#### Linear Maps and the Endomorphism Algebra
+
+<a href="articles_maths/the-endomorphisms-of-c3.html">The Endomorphisms of $\mathbb{C}^{3}$</a>
+<!-- $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{3})\cong\mathsf{M}_{3}(\mathbb{C})$, complex dimension $9$, real dimension $18$; the basis $E_{ij}$; trace, determinant, characteristic polynomial; $\mathrm{GL}_{3}(\mathbb{C})$, $\mathrm{SL}_{3}(\mathbb{C})$, $\mathrm{PGL}_{3}(\mathbb{C})$; $\operatorname{End}_{\mathbb{R}}(\mathbb{C}^{3})\cong\mathsf{M}_{6}(\mathbb{R})$; the centraliser of $J$ and the double centraliser. -->
+
+<a href="articles_maths/the-antilinear-maps-on-c3.html">The Antilinear Maps on $\mathbb{C}^{3}$</a>
+<!-- $TJ=-JT$; $T=SJ$ with $S$ complex-linear; the real subspace of dimension $18$; $\operatorname{End}_{\mathbb{R}}(\mathbb{C}^{3})=\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{3})\oplus\operatorname{Hom}_{\bar{\mathbb{C}}}$; composition; the conjugate dual. -->
+
+<a href="articles_maths/the-sesquilinear-forms-on-c3.html">The Sesquilinear Forms on $\mathbb{C}^{3}$</a>
+<!-- the forms linear in one slot and conjugate-linear in the other; matrix representation; Hermitian and skew-Hermitian forms; nondegeneracy; the standard form; $\mathrm{U}(3)$; the bijection with endomorphisms through the standard Hermitian form. -->
+
+<a href="articles_maths/the-adjoint-and-the-spectral-theorem-on-c3.html">The Adjoint and the Spectral Theorem on $\mathbb{C}^{3}$</a>
+<!-- the adjoint $A^{\dagger}$ relative to the standard Hermitian form; Hermitian, skew-Hermitian, unitary and normal operators; orthonormal bases; projections. -->
+
+<a href="articles_maths/the-singular-value-decomposition-of-the-operators-on-c3.html">The Singular Value Decomposition of the Operators on $\mathbb{C}^{3}$</a>
+<!-- $A=\sum_i\sigma_i u_i v_i^{\dagger}$ with orthonormal families; the singular values; the unitary orbits; $\lvert A\rvert=\sqrt{A^{\dagger}A}$; the polar decomposition. -->
+
+<a href="articles_maths/the-tensor-square-of-c3.html">The Tensor Square of $\mathbb{C}^{3}$</a>
+<!-- $\mathbb{C}^{3}\otimes_{\mathbb{C}}\mathbb{C}^{3}\cong\mathbb{C}^{9}$; the decomposition $\operatorname{Sym}^{2}\oplus\Lambda^{2}$ of dimensions $6+3$; the induced $\mathrm{GL}_{3}(\mathbb{C})$-action; the symmetric and alternating pairings; the Veronese embedding. -->
+
+<a href="articles_maths/the-exterior-algebra-and-the-cross-product-on-c3.html">The Exterior Algebra and the Cross Product on $\mathbb{C}^{3}$</a>
+<!-- $\Lambda^{2}(\mathbb{C}^{3})$ and $\Lambda^{3}(\mathbb{C}^{3})$; the Hodge star; the alternating form and the volume form; the cross product $u\times v$ as the vector representing $u\wedge v$ through the volume form; the determinant as the triple product; the relation to $\mathfrak{so}_{3}(\mathbb{C})\cong\mathfrak{sl}_{2}(\mathbb{C})$. -->
+
+<a href="articles_maths/the-classical-groups-of-c3.html">The Classical Groups of $\mathbb{C}^{3}$</a>
+<!-- $\mathrm{GL}_{3}(\mathbb{C})$, $\mathrm{SL}_{3}(\mathbb{C})$, $\mathrm{U}(3)$, $\mathrm{SU}(3)$, $\mathrm{O}(3,\mathbb{C})$, $\mathrm{SO}(3,\mathbb{C})$; the forms that define them; the dimensions; the inclusions; the absence of a symplectic group in odd dimension. -->
+
+<a href="articles_maths/the-lie-algebra-of-the-endomorphisms-of-c3.html">The Lie Algebra of the Endomorphisms of $\mathbb{C}^{3}$</a>
+<!-- $\mathfrak{gl}_{3}(\mathbb{C})$, $\mathfrak{sl}_{3}(\mathbb{C})$, $\mathfrak{u}(3)$, $\mathfrak{su}(3)$; the commutator; the trace form. -->
+
+#### Matrix Representations
+
+<a href="articles_maths/c3-as-the-defining-representation-of-m3c.html">$\mathbb{C}^{3}$ as the Defining Representation of $\mathsf{M}_{3}(\mathbb{C})$</a>
+<!-- the carrier, its bases, the action of the algebra, the links to the $M_{3}(\mathbb{C})$ category. -->
+
+### Topology
+
+<a href="articles_maths/the-topology-of-c3.html">The Topology of $\mathbb{C}^{3}$</a>
+<!-- $\mathbb{C}^{3}\cong\mathbb{R}^{6}$; contractibility; the norm as a proper map; the unit sphere $S^{5}$; the complement of the origin; $\mathrm{GL}_{3}(\mathbb{C})\simeq\mathrm{U}(3)$; the fundamental group $\mathbb{Z}$; the homotopy and homology of $\mathrm{U}(3)$. -->
+
+<a href="articles_maths/the-compactifications-of-c3.html">The Compactifications of $\mathbb{C}^{3}$</a>
+<!-- the one-point compactification $S^{6}$ and the projective compactification $\mathbb{CP}^{3}=\mathbb{C}^{3}\cup\mathbb{CP}^{2}$; the cell decomposition, the homology and the Euler characteristic $4$; the line at infinity. -->
+
+<a href="articles_maths/the-unit-sphere-and-the-hopf-fibration-on-c3.html">The Unit Sphere and the Hopf Fibration on $\mathbb{C}^{3}$</a>
+<!-- $S^{5}\subset\mathbb{C}^{3}$; the Hopf map $S^{5}\to\mathbb{CP}^{2}$ with fibre $S^{1}$; $\pi_{2}(\mathbb{CP}^{2})=\mathbb{Z}$; the fibration and its linking; the CR structure on $S^{5}$ as the boundary of the ball. -->
+
+<a href="articles_maths/the-grassmannians-of-c3.html">The Grassmannians of $\mathbb{C}^{3}$</a>
+<!-- $\operatorname{Gr}(1,3)=\mathbb{CP}^{2}$ and $\operatorname{Gr}(2,3)=\mathbb{CP}^{2}$ through the dual; the real Grassmannians; the Schubert cells; the Euler characteristics; the flag manifold. -->
+
+### Analysis
+
+<a href="articles_maths/analysis-on-c3.html">Analysis on $\mathbb{C}^{3}$</a>
+<!-- the Cauchy–Riemann equations in three variables; the Wirtinger operators; the ring $\mathcal{O}(\mathbb{C}^{3})$; the maximum principle and the identity theorem; the iterated Cauchy formula on the polydisc; the link to several complex variables. -->
+
+<a href="articles_maths/the-ball-and-the-bicylinder-in-c3.html">The Ball and the Bicylinder in $\mathbb{C}^{3}$</a>
+<!-- the ball $\mathbb{B}^{3}$ and the polydisc $\Delta^{3}$; the automorphism groups $\mathrm{PU}(3,1)$ and $(\mathrm{PSL}_{2}(\mathbb{R}))^{3}\rtimes S_{3}$; the non-biholomorphism; the boundary geometry; the Reinhardt domains; the Bergman kernel and the Schwarz lemma. -->
+
+<a href="articles_maths/the-dbar-problem-and-the-bochner-martinelli-integral-on-c3.html">The $\bar\partial$-Problem and the Bochner–Martinelli Integral on $\mathbb{C}^{3}$</a>
+<!-- the $(p,q)$-forms, the Dolbeault complex, the $\bar\partial$-Poincaré lemma on the polydisc, the Bochner–Martinelli kernel, the jump formula, the Hartogs extension theorem. -->
+
+<a href="articles_maths/harmonic-analysis-on-c3.html">Harmonic Analysis on $\mathbb{C}^{3}$</a>
+<!-- $\mathbb{C}^{3}\cong\mathbb{R}^{6}$ as a locally compact abelian group; the Fourier transform and convolution; the Paley–Wiener theorem; the spherical harmonics; the Laplacian. -->
+
+### Geometry
+
+<a href="articles_maths/the-flat-kahler-structure-of-c3.html">The Flat Kähler Structure of $\mathbb{C}^{3}$</a>
+<!-- $J$, the Hermitian metric, the Kähler form $\Omega=\frac{i}{2}\sum_\mu dQ_\mu\wedge d\overline{Q}_\mu$; zero curvature; the holomorphic isometries $\mathbb{C}^{3}\rtimes\mathrm{U}(3)$. -->
+
+<a href="articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c3.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$</a>
+<!-- $B(Q)=\sum_\mu Q_\mu^{2}$; the quadric cone in $\mathbb{C}^{3}$; its image in $\mathbb{CP}^{2}$, a smooth conic $\mathbb{CP}^{1}$; the real picture; the comparison with the null quadric of the split-complex and split-quaternion algebras. -->
+
+<a href="articles_maths/the-complex-projective-space-cp2.html">The Complex Projective Space $\mathbb{CP}^{2}$</a>
+<!-- the homogeneous coordinates; the charts and the cell decomposition; the hyperplane bundle; $\mathbb{CP}^{2}$ as the space of complex lines in $\mathbb{C}^{3}$; the Fubini–Study metric and its Kähler form. -->
+
+<a href="articles_maths/the-affine-and-polynomial-automorphisms-of-c3.html">The Affine and Polynomial Automorphisms of $\mathbb{C}^{3}$</a>
+<!-- the affine group $\mathbb{C}^{3}\rtimes\mathrm{GL}_{3}(\mathbb{C})$; the polynomial automorphisms and the Jacobian; the tame automorphisms; the Nagata automorphism as the first wild one and the detail of its construction; the Jacobian conjecture. -->
+
+<a href="articles_maths/the-quadrics-of-c3-and-the-segre-embedding.html">The Quadrics of $\mathbb{C}^{3}$ and the Segre Embedding</a>
+<!-- the rank stratification of the bilinear forms; the smooth conic in $\mathbb{CP}^{2}$ as $\mathbb{CP}^{1}$; the Segre embedding $\mathbb{CP}^{1}\times\mathbb{CP}^{1}\hookrightarrow\mathbb{CP}^{3}$; the Veronese embedding. -->
+
+### Fractal Geometry
+
+<a href="articles_maths/the-polynomial-maps-of-c3.html">The Polynomial Maps of $\mathbb{C}^{3}$</a>
+<!-- the iteration of polynomial maps in three complex variables; the Julia sets; the Hénon maps of $\mathbb{C}^{2}$ cited; the Nagata automorphism cited to The Affine and Polynomial Automorphisms of $\mathbb{C}^{3}$. -->
 
 ## The Space $\mathbb{C}^{4}$
 

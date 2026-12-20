@@ -60,7 +60,7 @@ which is the matrix product of the diagonal arrays. The coordinates are the idem
 
 ## The Dimension Count
 
-**The family.** The idempotents of $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$ are $(0,0)$, $(1,0)$, $(0,1)$ and $(1,1)$. The nontrivial complete orthogonal pairs are $(\Pi_{+},\Pi_{-})$ and $(\Pi_{-},\Pi_{+})$, the same unordered family, with the two labelings exchanged by $j\mapsto-j$. The unordered family space is a single point.
+**The family.** The idempotents of $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$ are $(0,0)$, $(1,0)$, $(0,1)$ and $(1,1)$. The nontrivial complete orthogonal pairs are $(\Pi_{+},\Pi_{-})$ and $(\Pi_{-},\Pi_{+})$, the same unordered family, with the two labelings exchanged by $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$. The unordered family space is a single point.
 
 **The frame.** The Peirce basis is unique, so the frame space is a single point.
 
@@ -72,7 +72,7 @@ $$
 0=0+0 .
 $$
 
-The automorphism group of $\mathbb{B}_{\mathrm{red}}$ is $\{1,\varsigma\}$ with $\varsigma(j)=-j$; it has order $2$ and swaps the two lines. It fixes the unordered family and acts on the two labelings. There is no continuous parameter, no torus and no projective family.
+The automorphism group of $\mathbb{B}_{\mathrm{red}}$ is $\{1,\varsigma\}$ with $\varsigma(i\vec u_{\mathrm r})=-i\vec u_{\mathrm r}$; it has order $2$ and swaps the two lines. It fixes the unordered family and acts on the two labelings. There is no continuous parameter, no torus and no projective family.
 
 ## What the Basis Is Not
 
@@ -82,16 +82,16 @@ The basis is not a second decomposition. The lines are the decomposition; the tw
 
 ## Summary
 
-The Peirce basis of the reduced biquaternion algebra is the pair $\{\Pi_{+},\Pi_{-}\}$, and it is unique. Every element is $\breve Q=\breve Q_{+}\Pi_{+}+\breve Q_{-}\Pi_{-}$ with $\breve Q_{\pm}=u\pm v$, the coordinate array is diagonal, and the product is componentwise. The frame group is trivial, the dimension count is $0=0+0$, and the only symmetry is $j\mapsto-j$, which swaps the two lines.
+The Peirce basis of the reduced biquaternion algebra is the pair $\{\Pi_{+},\Pi_{-}\}$, and it is unique. Every element is $\breve Q=\breve Q_{+}\Pi_{+}+\breve Q_{-}\Pi_{-}$ with $\breve Q_{\pm}=u\pm v$, the coordinate array is diagonal, and the product is componentwise. The frame group is trivial, the dimension count is $0=0+0$, and the only symmetry is $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$, which swaps the two lines.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\Pi_{\pm}=\tfrac12(1\pm j)$ | The two idempotents |
+| $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | The two idempotents |
 | $E_{++}=\Pi_{+}$, $E_{--}=\Pi_{-}$ | The Peirce basis |
 | $\breve Q_{\pm}=u\pm v$ | The coordinates |
-| $\varsigma(j)=-j$ | The nontrivial automorphism |
+| $\varsigma(i\vec u_{\mathrm r})=-i\vec u_{\mathrm r}$ | The nontrivial automorphism |
 
 ## Further Reading
 

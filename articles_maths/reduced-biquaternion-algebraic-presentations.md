@@ -20,11 +20,11 @@ the tensor product of the split-complex and the complex Clifford algebras.
 
 **Theorem (the identification).** The map on the generators
 $$
-f\otimes 1\mapsto j,\qquad 1\otimes e\mapsto i,\qquad f\otimes e\mapsto ij
+f\otimes 1\mapsto i\vec u_{\mathrm r},\qquad 1\otimes e\mapsto i,\qquad f\otimes e\mapsto -\vec u_{\mathrm r}
 $$
 extends to an isomorphism of real algebras $\mathbb{B}_{\mathrm{red}}\cong Cl_{1,0}\otimes_{\mathbb{R}}Cl_{0,1}$.
 
-*Proof.* $f\otimes1$ and $1\otimes e$ square to $f^{2}\otimes1=+1$ and $1\otimes e^{2}=-1$, matching $j^{2}=+1$ and $i^{2}=-1$, and they commute because they sit in the two different tensor factors; the tensor product is spanned by $1\otimes1$, $f\otimes1$, $1\otimes e$ and $f\otimes e$, four real dimensions, and so is $\mathbb{B}_{\mathrm{red}}$; the map is an algebra homomorphism on the generators and a bijection on a spanning set, hence an isomorphism.
+*Proof.* $f\otimes1$ and $1\otimes e$ square to $f^{2}\otimes1=+1$ and $1\otimes e^{2}=-1$, matching $(i\vec u_{\mathrm r})^{2}=+1$ and $i^{2}=-1$, and they commute because they sit in the two different tensor factors; the tensor product is spanned by $1\otimes1$, $f\otimes1$, $1\otimes e$ and $f\otimes e$, four real dimensions, and so is $\mathbb{B}_{\mathrm{red}}$; the map is an algebra homomorphism on the generators and a bijection on a spanning set, hence an isomorphism.
 
 **Corollary (the factorisation of the algebra).** $Cl_{1,0}\cong\mathbb{R}[f]/(f^{2}-1)\cong\mathbb{R}\times\mathbb{R}$, split by $f\mapsto(1,-1)$, and $Cl_{0,1}\cong\mathbb{R}[e]/(e^{2}+1)\cong\mathbb{C}$; the tensor product is
 $$
@@ -40,10 +40,10 @@ This is the isomorphism $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\oplus\mathbb{C
 |---|---|---|
 | $1$ | $1\otimes1$ | $+1$ |
 | $i$ | $1\otimes e$ | $-1$ |
-| $j$ | $f\otimes1$ | $+1$ |
-| $ij$ | $f\otimes e$ | $-1$ |
+| $i\vec u_{\mathrm r}$ | $f\otimes1$ | $+1$ |
+| $-\vec u_{\mathrm r}$ | $f\otimes e$ | $-1$ |
 
-The dictionary makes the two complex structures visible: the generator $i$ is definite ($i^{2}=-1$) and the generator $j$ is split ($j^{2}=+1$), and the product $ij$ is again definite, $(ij)^{2}=i^{2}j^{2}=-1$.
+The dictionary makes the two complex structures visible: the generator $i$ is definite ($i^{2}=-1$) and the generator $i\vec u_{\mathrm r}$ is split ($(i\vec u_{\mathrm r})^{2}=+1$), and the product $-\vec u_{\mathrm r}$ is again definite, $\vec u_{\mathrm r}^{2}=i^{2}(i\vec u_{\mathrm r})^{2}=-1$.
 
 ### Why the Identification Is Useful
 
@@ -61,7 +61,7 @@ a map $\mathbb{B}_{\mathrm{red}}\to\mathbb{C}\times\mathbb{C}$.
 
 **Theorem.** $\operatorname{idem}$ is an isomorphism of $\mathbb{C}$-algebras onto $\mathbb{C}\times\mathbb{C}$: it is $\mathbb{C}$-linear, bijective, $\operatorname{idem}(1)=(1,1)$, and $\operatorname{idem}(\breve Q_{1}\breve Q_{2})=(Q_{1+}Q_{2+},\,Q_{1-}Q_{2-})=\operatorname{idem}(\breve Q_{1})\operatorname{idem}(\breve Q_{2})$, where $Q_{i+}$ and $Q_{i-}$ are the two coordinates of $\breve Q_{i}$.
 
-*Proof.* The map is linear; it is bijective because every pair $(Q_{+},Q_{-})$ is the image of $\breve Q=\tfrac12\bigl((Q_{+}+Q_{-})+(Q_{+}-Q_{-})j\bigr)$; and the product is componentwise because the idempotents satisfy $\Pi_+\Pi_-=0$ and $\Pi_\pm^{2}=\Pi_\pm$.
+*Proof.* The map is linear; it is bijective because every pair $(Q_{+},Q_{-})$ is the image of $\breve Q=\tfrac12\bigl((Q_{+}+Q_{-})+(Q_{+}-Q_{-})i\vec u_{\mathrm r}\bigr)$; and the product is componentwise because the idempotents satisfy $\Pi_+\Pi_-=0$ and $\Pi_\pm^{2}=\Pi_\pm$.
 
 **Corollary (the two characters are its coordinates).** The two coordinates of $\operatorname{idem}$ are the two characters $\lambda_+(\breve Q)=Q_{+}$ and $\lambda_-(\breve Q)=Q_{-}$ of *Introduction to Reduced Biquaternion Element Representations*; the idempotent-coordinate representation is the representation in which the algebra is the visible direct product, and every other representation of the block is this one in another alphabet.
 
@@ -75,11 +75,11 @@ a map $\mathbb{B}_{\mathrm{red}}\to\mathbb{C}\times\mathbb{C}$.
 $$
 \mathbb{B}_{\mathrm{red}}\cong\mathbb{R}[x,y]\big/\bigl(x^{2}+1,\ y^{2}-1\bigr),
 $$
-the classes of $x$ and $y$ being $i$ and $j$.
+the classes of $x$ and $y$ being $i$ and $i\vec u_{\mathrm r}$.
 
 **Theorem.** The quotient is a four-dimensional real algebra isomorphic to $\mathbb{B}_{\mathrm{red}}$.
 
-*Proof.* The relations are exactly the defining relations $i^{2}=-1$ and $j^{2}=+1$ of the basis $1,i,j,ij$, and the commutativity of the polynomial ring is $ji=ij$; the classes of $1,x,y,xy$ form a real basis of the quotient, four-dimensional.
+*Proof.* The relations are exactly the defining relations $i^{2}=-1$ and $(i\vec u_{\mathrm r})^{2}=+1$ of the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, and the commutativity of the polynomial ring is $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$; the classes of $1,x,y,xy$ form a real basis of the quotient, four-dimensional.
 
 **Corollary (the factorisation of the quotient).** $x^{2}+1$ is irreducible over $\mathbb{R}$ and $y^{2}-1=(y-1)(y+1)$ splits, so
 $$
@@ -95,19 +95,19 @@ the definite factor giving the field and the split factor giving the two idempot
 
 **The algebra is $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$, and the two complex factors are the two complex structures of the same space.**
 
-**Theorem (the two complex structures and their product).** The real algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ carries two commuting complex structures, the multiplications by $i$ and by $ij$,
+**Theorem (the two complex structures and their product).** The real algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ carries two commuting complex structures, the multiplications by $i$ and by $-\vec u_{\mathrm r}$,
 $$
 \boxed{\;
-J_{1}(\breve Q)=i\breve Q,\qquad J_{2}(\breve Q)=ij\breve Q,\qquad J_{1}^{2}=J_{2}^{2}=-\mathrm{id},\qquad J_{1}J_{2}=J_{2}J_{1}
+J_{1}(\breve Q)=i\breve Q,\qquad J_{2}(\breve Q)=-\vec u_{\mathrm r}\breve Q,\qquad J_{1}^{2}=J_{2}^{2}=-\mathrm{id},\qquad J_{1}J_{2}=J_{2}J_{1}
 \;},
 $$
 each a real-linear map with square $-\mathrm{id}$; their product
 $$
-J_{1}J_{2}=L_{i\cdot ij}=L_{i^{2}j}=L_{-j}
+J_{1}J_{2}=L_{i\cdot(-\vec u_{\mathrm r})}=L_{-i\vec u_{\mathrm r}}
 $$
-is a **real structure**, $(J_{1}J_{2})^{2}=+\mathrm{id}$, the multiplication by $-j$, which is the same kind of map as the multiplication by $j$.
+is a **real structure**, $(J_{1}J_{2})^{2}=+\mathrm{id}$, the multiplication by $-i\vec u_{\mathrm r}$, which is the same kind of map as the multiplication by $i\vec u_{\mathrm r}$.
 
-*Proof.* $i^{2}=-1$ and $(ij)^{2}=i^{2}j^{2}=-1$, so the multiplications by $i$ and by $ij$ square to $-\mathrm{id}$; they commute because the algebra is commutative. The product is the multiplication by $i\cdot ij=i^{2}j=-j$, and $(-j)^{2}=j^{2}=+1$, so the product squares to $+\mathrm{id}$: it is a real structure, not a third complex structure. The complex structures among the signed units are $\pm i$ and $\pm ij$, and the real structures are $\pm j$ and $\pm1$.
+*Proof.* $i^{2}=-1$ and $\vec u_{\mathrm r}^{2}=i^{2}(i\vec u_{\mathrm r})^{2}=-1$, so the multiplications by $i$ and by $-\vec u_{\mathrm r}$ square to $-\mathrm{id}$; they commute because the algebra is commutative. The product is the multiplication by $i\cdot(-\vec u_{\mathrm r})=i^{2}i\vec u_{\mathrm r}=-i\vec u_{\mathrm r}$, and $(i\vec u_{\mathrm r})^{2}=+1$, so the product squares to $+\mathrm{id}$: it is a real structure, not a third complex structure. The complex structures among the signed units are $\pm i$ and $\mp \vec u_{\mathrm r}$, and the real structures are $\pm i\vec u_{\mathrm r}$ and $\pm1$.
 
 **Corollary (the tensor is not a field).** $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ is a product of two fields, not a field: it has zero divisors, and the two factors are the two coordinate copies $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$. This is the algebraic content of the fact that the reduced biquaternions are a split algebra, against the complex numbers, which are a field.
 
@@ -167,10 +167,10 @@ The reduced biquaternions carry three algebraic presentations beside the four-ve
 | Symbol | Meaning |
 |---|---|
 | $Cl_{1,0}$, $Cl_{0,1}$ | the split-complex and the complex Clifford algebras, generated by $f$ and $e$ |
-| $f\otimes1$, $1\otimes e$ | the Clifford generators identified with $j$ and $i$ |
+| $f\otimes1$, $1\otimes e$ | the Clifford generators identified with $i\vec u_{\mathrm r}$ and $i$ |
 | $\operatorname{idem}(\breve Q)=(Q_{+},Q_{-})$ | the idempotent-coordinate representation |
 | $\mathbb{R}[x,y]/(x^{2}+1,y^{2}-1)$ | the quotient presentation |
-| $J_{1},J_{2}$ | the two commuting complex structures, the multiplications by $i$ and by $ij$ |
+| $J_{1},J_{2}$ | the two commuting complex structures, the multiplications by $i$ and by $-\vec u_{\mathrm r}$ |
 | $M^{+},M^{-}$ | the pair of complex matrices of an array |
 
 ## Further Reading

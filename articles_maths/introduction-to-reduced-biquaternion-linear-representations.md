@@ -2,7 +2,7 @@
 
 ## Introduction
 
-An **element representation** writes the reduced biquaternion $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ as an object of another kind — a quadruple of real numbers, a pair of complex numbers, a pair of idempotent coordinates, a $2\times2$ matrix, a pair of polar data. This article names the representations of the block and fixes the two structural facts that make the block short. The first is that the algebra is **commutative**, **associative** and **unital**, so its multiplication is the general plain product. The second is that it is **semisimple** and a direct product of two copies of $\mathbb{C}$, so **every representation is a direct sum of copies of the two one-dimensional characters** and no irreducible representation has dimension greater than one. That is the exact opposite of the biquaternion case, where the algebra is simple and carries a single irreducible representation, of complex dimension two.
+An **element representation** writes the reduced biquaternion $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ as an object of another kind — a quadruple of real numbers, a pair of complex numbers, a pair of idempotent coordinates, a $2\times2$ matrix, a pair of polar data. This article names the representations of the block and fixes the two structural facts that make the block short. The first is that the algebra is **commutative**, **associative** and **unital**, so its multiplication is the general plain product. The second is that it is **semisimple** and a direct product of two copies of $\mathbb{C}$, so **every representation is a direct sum of copies of the two one-dimensional characters** and no irreducible representation has dimension greater than one. That is the exact opposite of the biquaternion case, where the algebra is simple and carries a single irreducible representation, of complex dimension two.
 
 ## Representations and Modules
 
@@ -14,7 +14,7 @@ $$
 $$
 A **(left) module** is a complex vector space $V$ with a multiplication $\mathbb{B}_{\mathrm{red}}\times V\to V$ that is bilinear and satisfies $1\cdot q=q$ and $(\breve Q_{1}\breve Q_{2})\cdot q=\breve Q_{1}\cdot(\breve Q_{2}\cdot q)$; a representation and a module are the same object, the map $\breve Q\cdot q=\rho(\breve Q)q$ passing from one to the other. A subspace $U\subset V$ is a **submodule** when $\breve Q\cdot U\subset U$ for every $\breve Q$. A module is **simple** when it has exactly two submodules, $0$ and $V$; **semisimple** when it is a direct sum of simple ones. The words **irreducible** and **completely reducible** say the same of a representation.
 
-**Definition (the regular representation).** The **regular representation** is $\rho_{\mathrm{reg}}(\breve Q)=L_{\breve Q}$, where $L_{\breve Q}(\breve Q_{2})=\breve Q \breve Q_{2}$, acting on $\mathbb{B}_{\mathrm{red}}$ itself; the space is complex of dimension two on the basis $1,j$ and real of dimension four on the basis $1,i,j,ij$. The operator $L_{\breve Q}$ is read in coordinates in *Operators on the Reduced Biquaternions*.
+**Definition (the regular representation).** The **regular representation** is $\rho_{\mathrm{reg}}(\breve Q)=L_{\breve Q}$, where $L_{\breve Q}(\breve Q_{2})=\breve Q \breve Q_{2}$, acting on $\mathbb{B}_{\mathrm{red}}$ itself; the space is complex of dimension two on the basis $1,\vec u_{\mathrm r}$ and real of dimension four on the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$. The operator $L_{\breve Q}$ is read in coordinates in *Operators on the Reduced Biquaternions*.
 
 **Theorem (the regular representation is faithful).** $L_{\breve Q}=0$ if and only if $\breve Q=0$, so $\rho_{\mathrm{reg}}$ is injective and its image is an algebra isomorphic to $\mathbb{B}_{\mathrm{red}}$,
 $$
@@ -28,7 +28,7 @@ a commutative two-dimensional subalgebra of $\operatorname{End}_{\mathbb{C}}(\ma
 
 **The algebra is a free module over itself and over the two base fields, of ranks two over $\mathbb{C}$ and four over $\mathbb{R}$, and the three readings carry the same module.**
 
-**Theorem (the ground fields).** The left regular module is $\mathbb{B}_{\mathrm{red}}$ acting on itself by left multiplication; over $\mathbb{C}$ it is free of rank two on the basis $1,j$, over $\mathbb{R}$ it is free of rank four on the basis $1,i,j,ij$, and as a module over the algebra itself it is free of rank one. Its composition length is two in every reading, with the same two composition factors, the two simple modules $\lambda_+$ and $\lambda_-$.
+**Theorem (the ground fields).** The left regular module is $\mathbb{B}_{\mathrm{red}}$ acting on itself by left multiplication; over $\mathbb{C}$ it is free of rank two on the basis $1,\vec u_{\mathrm r}$, over $\mathbb{R}$ it is free of rank four on the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, and as a module over the algebra itself it is free of rank one. Its composition length is two in every reading, with the same two composition factors, the two simple modules $\lambda_+$ and $\lambda_-$.
 
 *Proof.* The ranks are the dimensions of the two bases of *Reduced Biquaternions as a Vector Space over $\mathbb{R}$ and $\mathbb{C}$*. The chain
 $$

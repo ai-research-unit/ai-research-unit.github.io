@@ -52,9 +52,9 @@ as $\breve Q_{H}\to0$, the inner sum being a polynomial in $\breve Q_{H}$.
 
 *Proof.* Because the algebra is associative, $(\breve Q+\breve Q_{H})^{n}-\breve Q^{n}=\breve Q_{H}\sum_{k=0}^{n-1}(\breve Q+\breve Q_{H})^{n-1-k}\breve Q^{k}$, so the difference factors on the left or on the right by $\breve Q_{H}$; the algebra is commutative, so the two factorisations coincide; when $\breve Q_{H}$ is invertible the quotient is the inner sum, a polynomial in $\breve Q_{H}$, whose limit as $\breve Q_{H}\to0$ is $\sum_{n}nc_{n}\breve Q^{n-1}=P'(\breve Q)$, independent of the direction of approach.
 
-**Corollary (a non-differentiable function).** The conjugation $\breve Q\mapsto\bar{\breve Q}$ is continuous but not differentiable at the origin: the quotient $\bar{\breve Q_{H}}/\breve Q_{H}$ equals $+1$ for real increments $\breve Q_{H}$ and $-1$ for increments $\breve Q_{H}=ijs$ on the fourth axis, so the limit depends on the direction and does not exist.
+**Corollary (a non-differentiable function).** The conjugation $\breve Q\mapsto\bar{\breve Q}$ is continuous but not differentiable at the origin: the quotient $\bar{\breve Q_{H}}/\breve Q_{H}$ equals $+1$ for real increments $\breve Q_{H}$ and $-1$ for increments $\breve Q_{H}=-\vec u_{\mathrm r}s$ on the fourth axis, so the limit depends on the direction and does not exist.
 
-*Proof.* $\bar{\breve Q_{H}}=\breve Q_{H}$ for real $\breve Q_{H}$, giving quotient $1$; $\overline{ijs}=-ijs$ for the element $ijs$ on the fourth axis, giving quotient $-1$; the two directions give different limits, so no derivative exists.
+*Proof.* $\bar{\breve Q_{H}}=\breve Q_{H}$ for real $\breve Q_{H}$, giving quotient $1$; $\overline{-\vec u_{\mathrm r}s}=+\vec u_{\mathrm r}s$ for the element $-\vec u_{\mathrm r}s$ on the fourth axis, giving quotient $-1$; the two directions give different limits, so no derivative exists.
 
 ## The Reduction to Two Complex Analyses
 
@@ -122,8 +122,8 @@ each component being annihilated by the conjugate derivative of its own coordina
 **Theorem (the reductions).** The restrictions of the reduced biquaternion analysis to the four remarkable subspaces are the analyses of the corresponding algebras:
 
 - on the complex line $\mathbb{R}\{1,i\}$ the analysis is the complex analysis of one variable;
-- on the split line $\mathbb{R}\{1,j\}$ the analysis is the split-complex analysis of one variable;
-- on the plane $\mathbb{R}\{1,ij\}$ the analysis is again the complex analysis, the element $ij$ squaring to $-1$;
+- on the split line $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ the analysis is the split-complex analysis of one variable;
+- on the plane $\mathbb{R}\{1,-\vec u_{\mathrm r}\}$ the analysis is again the complex analysis, the element $-\vec u_{\mathrm r}$ squaring to $-1$;
 - on a subspace containing the two idempotent lines the analysis is the product of the two complex analyses.
 
 *Proof.* Each subspace is a subalgebra or a linear subspace closed under the relevant product, carrying the restriction of the norm; the two-dimensional subalgebras are the complex numbers and the split-complex numbers of the corpus, and the fourth case is the idempotent splitting of §*The Reduction to Two Complex Analyses*.

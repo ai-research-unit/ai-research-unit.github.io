@@ -66,7 +66,7 @@ The three problems are therefore the three values of one parameter, the number $
 
 Each entry of a matrix over $\mathbb{B}_{\mathrm{red}}$ has two idempotent coordinates, and applying the coordinates entrywise splits the matrix.
 
-**Definition.** Write $M=M_{0}+M_{1}i+M_{2}j+M_{3}ij$ with real matrices $M_{0},M_{1},M_{2},M_{3}$. The **idempotent components** of $M$ are the complex matrices
+**Definition.** Write $M=M_{0}+M_{1}i+M_{2}i\vec u_{\mathrm r}+M_{3}(-\vec u_{\mathrm r})$ with real matrices $M_{0},M_{1},M_{2},M_{3}$. The **idempotent components** of $M$ are the complex matrices
 
 $$
 M^{+}=M_{0}+M_{2}+i(M_{1}+M_{3}),\qquad M^{-}=M_{0}-M_{2}+i(M_{1}-M_{3}).
@@ -108,7 +108,7 @@ $$
 
 with matrix norm $K_{\mathrm F}(M)=K_{\mathrm F}(M,M)$. Its real part is a real inner product on ${\mathbb{B}_{\mathrm{red}}}^{m\times n}$, read on the $4mn$ real coefficients.
 
-**Theorem (the metric splits).** Let $M=M_{0}+M_{1}i+M_{2}j+M_{3}ij$. Then
+**Theorem (the metric splits).** Let $M=M_{0}+M_{1}i+M_{2}i\vec u_{\mathrm r}+M_{3}(-\vec u_{\mathrm r})$. Then
 
 $$
 K_{\mathrm F}(M)=\sum_{t=0}^{3}\langle M_{t}\rangle_*=\tfrac12\Bigl(\bigl\langle M^{+}\bigr\rangle_*+\bigl\langle M^{-}\bigr\rangle_*\Bigr),
@@ -212,7 +212,7 @@ $$
 
 For each of the three problems of §*The Three Approximation Problems* the minimum is nondecreasing along the chain.
 
-*Proof.* If $X\in\mathbb{C}^{n\times d}$ then $X^{+}=X^{-}=X$ by the definition of the components and the vanishing of the coefficients of $j$ and $ij$; if $X\in\mathbb{R}^{n\times d}$ then the common component is real. The minimum over a larger set is no larger, since the objective is the same function restricted.
+*Proof.* If $X\in\mathbb{C}^{n\times d}$ then $X^{+}=X^{-}=X$ by the definition of the components and the vanishing of the coefficients of $i\vec u_{\mathrm r}$ and $-\vec u_{\mathrm r}$; if $X\in\mathbb{R}^{n\times d}$ then the common component is real. The minimum over a larger set is no larger, since the objective is the same function restricted.
 
 The effective problem in each case is a complex problem, and the three differ only in the unknown:
 
@@ -252,7 +252,7 @@ The theorem is the reason the real unknown is a classical real problem, and its 
 
 ### The Real Representation
 
-**Definition.** The **real representation** of $M=M_{0}+M_{1}i+M_{2}j+M_{3}ij$ is the real matrix
+**Definition.** The **real representation** of $M=M_{0}+M_{1}i+M_{2}i\vec u_{\mathrm r}+M_{3}(-\vec u_{\mathrm r})$ is the real matrix
 
 $$
 M^{R}=\begin{pmatrix}M_{0}&-M_{1}&M_{2}&-M_{3}\\ M_{1}&M_{0}&M_{3}&M_{2}\\ M_{2}&-M_{3}&M_{0}&-M_{1}\\ M_{3}&M_{2}&M_{1}&M_{0}\end{pmatrix}\in\mathbb{R}^{4m\times 4n}.
@@ -272,13 +272,13 @@ The rank proposition is the source's rank lemma, and the stack theorem is its no
 
 The real representation has a complex counterpart, and the two carry the same multiplication.
 
-**Definition.** The **homogeneous components** of $M=M_{0}+M_{1}i+M_{2}j+M_{3}ij$ are the complex matrices
+**Definition.** The **homogeneous components** of $M=M_{0}+M_{1}i+M_{2}i\vec u_{\mathrm r}+M_{3}(-\vec u_{\mathrm r})$ are the complex matrices
 
 $$
 M^{(0)}=M_{0}+iM_{1},\qquad M^{(1)}=M_{2}+iM_{3},
 $$
 
-so that $M=M^{(0)}+jM^{(1)}$ and $M^{\pm}=M^{(0)}\pm M^{(1)}$, the superscript being the exponent of the hyperbolic unit $j$. The **complex representation** of $M$ is the $2m\times 2n$ complex matrix
+so that $M=M^{(0)}+i\vec u_{\mathrm r}M^{(1)}$ and $M^{\pm}=M^{(0)}\pm M^{(1)}$, the superscript being the exponent of the hyperbolic unit $i\vec u_{\mathrm r}$. The **complex representation** of $M$ is the $2m\times 2n$ complex matrix
 
 $$
 M^{C}=\begin{pmatrix}M^{(0)}&M^{(1)}\\ M^{(1)}&M^{(0)}\end{pmatrix}.
@@ -288,7 +288,7 @@ It is the repeated-block form of *Reduced Biquaternion Other Algebraic Element R
 
 **Theorem (the complex representation is a homomorphism).** $(MN)^{C}=M^{C}N^{C}$.
 
-*Proof.* Writing $M=M^{(0)}+jM^{(1)}$ and $N=N^{(0)}+jN^{(1)}$, the centrality of $j$ and $j^{2}=1$ give $MN=(M^{(0)}N^{(0)}+M^{(1)}N^{(1)})+j(M^{(0)}N^{(1)}+M^{(1)}N^{(0)})$, so the diagonal blocks of $M^{C}N^{C}$ are $M^{(0)}N^{(0)}+M^{(1)}N^{(1)}$ and the off-diagonal blocks are $M^{(0)}N^{(1)}+M^{(1)}N^{(0)}$, which are the blocks of $(MN)^{C}$. Equivalently these are $(MN)^{\pm}=M^{\pm}N^{\pm}$ read on the two signs.
+*Proof.* Writing $M=M^{(0)}+i\vec u_{\mathrm r}M^{(1)}$ and $N=N^{(0)}+i\vec u_{\mathrm r}N^{(1)}$, the centrality of $i\vec u_{\mathrm r}$ and $(i\vec u_{\mathrm r})^{2}=1$ give $MN=(M^{(0)}N^{(0)}+M^{(1)}N^{(1)})+i\vec u_{\mathrm r}(M^{(0)}N^{(1)}+M^{(1)}N^{(0)})$, so the diagonal blocks of $M^{C}N^{C}$ are $M^{(0)}N^{(0)}+M^{(1)}N^{(1)}$ and the off-diagonal blocks are $M^{(0)}N^{(1)}+M^{(1)}N^{(0)}$, which are the blocks of $(MN)^{C}$. Equivalently these are $(MN)^{\pm}=M^{\pm}N^{\pm}$ read on the two signs.
 
 **Corollary (the complex norm).**
 
@@ -384,7 +384,7 @@ The source restricts to a real unknown, and the reduced biquaternion case adds a
 
 **Proposition (invertibility is componentwise).** A square matrix $X\in M_{n}(\mathbb{B}_{\mathrm{red}})$ is invertible if and only if both components $X^{+}$ and $X^{-}$ are nonsingular complex matrices, and then $X^{-1}=(X^{+})^{-1}\Pi_++(X^{-})^{-1}\Pi_-$; otherwise $X$ is a zero divisor of the algebra of matrices. In particular the least squares or total least squares solution of a square unknown can be a zero divisor.
 
-*Proof.* The array isomorphism carries invertibility to invertibility in each factor, and an element of a direct product of rings is invertible exactly when both its entries are; a non-invertible in the finite-dimensional algebra of matrices annihilates a nonzero matrix, so it is a zero divisor. For the example, take $B$ with vanishing $B^{-}$, so that $B=B_{0}(1+j)$ and $B^{-}=0$; then the least squares solution has $X^{-}=(A^{-})_{\mathrm{MP}}B^{-}=0$, so $X=X^{+}\Pi_+$ is annihilated by $\Pi_-$ on either side and is a zero divisor, although the problem is well posed and its residual is finite. For the single element unknown, $n=d=1$, the same example gives a nonzero $X$ with reduced norm $\langle X\rangle_{\mathrm{ts}}=\langle X^{+}\Pi_+\rangle_{\mathrm{ts}}=0$, a nonzero zero divisor of the algebra.
+*Proof.* The array isomorphism carries invertibility to invertibility in each factor, and an element of a direct product of rings is invertible exactly when both its entries are; a non-invertible in the finite-dimensional algebra of matrices annihilates a nonzero matrix, so it is a zero divisor. For the example, take $B$ with vanishing $B^{-}$, so that $B=B_{0}(1+i\vec u_{\mathrm r})$ and $B^{-}=0$; then the least squares solution has $X^{-}=(A^{-})_{\mathrm{MP}}B^{-}=0$, so $X=X^{+}\Pi_+$ is annihilated by $\Pi_-$ on either side and is a zero divisor, although the problem is well posed and its residual is finite. For the single element unknown, $n=d=1$, the same example gives a nonzero $X$ with reduced norm $\langle X\rangle_{\mathrm{ts}}=\langle X^{+}\Pi_+\rangle_{\mathrm{ts}}=0$, a nonzero zero divisor of the algebra.
 
 **Remark (the contrast).** For a scalar unknown over the division algebras $\mathbb{C}$ and $\mathbb{H}$ the solution is either zero or an invertible element, the null set being a single point; the reduced biquaternion solution can be a nonzero zero divisor on the null cone $\langle X\rangle_{\mathrm{ts}}=0$ while the approximation is solvable. For a square matrix unknown, non-invertible solutions occur over the complex field too, a singular matrix being a zero divisor of the matrix ring; what is specific to the reduced biquaternion case is the pair of independently vanishing components, one of which may be zero while the other is not, so that the solution is a zero divisor even when the complex companion problem has a solution of full rank.
 
@@ -418,7 +418,7 @@ The three approximation problems over the reduced biquaternion algebra — least
 | $A_{\mathrm{MP}}$ | The Moore–Penrose inverse for the adjoint $A^{\dagger}$ |
 | $C_{M}$ | The coefficient stack $(M_{0},M_{1},M_{2},M_{3})^{\mathsf T}$ |
 | $M^{R}$ | The $4m\times 4n$ real representation |
-| $M^{(0)},M^{(1)}$ | The two complex homogeneous components of $M$ in $j$, $M_{0}+iM_{1}$ and $M_{2}+iM_{3}$ |
+| $M^{(0)},M^{(1)}$ | The two complex homogeneous components of $M$ in $i\vec u_{\mathrm r}$, $M_{0}+iM_{1}$ and $M_{2}+iM_{3}$ |
 | $M^{C}$ | The $2m\times 2n$ complex representation, the blocks $M^{(0)}$ and $M^{(1)}$ |
 | $s_{k}$ | A singular value of a component of $[A,B]$ or of the reduced block |
 | $V_{12},V_{22}$ | The blocks of the right singular vectors of the augmented matrix |

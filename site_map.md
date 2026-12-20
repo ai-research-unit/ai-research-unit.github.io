@@ -216,9 +216,15 @@
 
 #### [Real Numbers](site_map/maths-real-numbers.html)
 
+#### [R2 space](site_map/maths-r2-space.html)
+
 #### [Split-Complex Numbers](site_map/maths-split-complex-numbers.html)
 
 #### [Dual Numbers](site_map/maths-dual-numbers.html)
+
+#### [R3 space](site_map/maths-r3-space.html)
+
+#### [R4 space](site_map/maths-r4-space.html)
 
 #### [Quaternions](site_map/maths-quaternions.html)
 
@@ -232,9 +238,13 @@
 
 #### [Complex Numbers](site_map/maths-complex-numbers.html)
 
+#### [The Space $\mathbb{C}^{2}$](site_map/maths-the-space-mathbb-c-2.html)
+
 #### [Duo-Complex Numbers](site_map/maths-duo-complex-numbers.html)
 
 #### [Reduced Biquaternions](site_map/maths-reduced-biquaternions.html)
+
+#### [The Space $\mathbb{C}^{3}$](site_map/maths-the-space-mathbb-c-3.html)
 
 #### [The Space $\mathbb{C}^{4}$](site_map/maths-the-space-mathbb-c-4.html)
 

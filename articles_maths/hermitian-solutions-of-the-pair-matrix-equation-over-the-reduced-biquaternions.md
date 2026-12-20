@@ -16,9 +16,9 @@ $$
 
 the square of the Frobenius norm of *Least Squares and Total Least Squares over the Reduced Biquaternions*. The problem is to minimise that residual over $X\in H(n)$, and then, among the minimisers, to take the one of least $\langle X\rangle_*^{1/2}$. The article reads the least squares solutions of the pair in the Hermitian set of the source, the set $H(n)$ of §*The Pair Equation and the Hermitian Set*, and the inverse eigenvalue problem that is its application.
 
-**Hermitian is taken in the source's sense, and the corpus's sense is a different condition.** The corpus calls Hermitian an element fixed by the star, the plane $\mathbb{R}\{1,ij\}$ of *The Group of Invertibles of the Algebra of the Reduced Biquaternions*. The source's set is fixed by the transpose composed with the conjugation negating the three imaginary units, which is not the star, not the bar, not the tessarine sign and not the flat; it is not multiplicative, since it sends $i$ and $j$ to $-i$ and $-j$, whose product is $ij$, while it sends $ij$ to $-ij$. The name is kept because the construction is the source's, and the set is written in blocks throughout, so no glyph is attached to that conjugation.
+**Hermitian is taken in the source's sense, and the corpus's sense is a different condition.** The corpus calls Hermitian an element fixed by the star, the plane $\mathbb{R}\{1,-\vec u_{\mathrm r}\}$ of *The Group of Invertibles of the Algebra of the Reduced Biquaternions*. The source's set is fixed by the transpose composed with the conjugation negating the three imaginary units, which is not the star, not the bar, not the tessarine sign and not the flat; it is not multiplicative, since it sends $i$ and $i\vec u_{\mathrm r}$ to $-i$ and $-i\vec u_{\mathrm r}$, whose product is $-\vec u_{\mathrm r}$, while it sends $-\vec u_{\mathrm r}$ to $+\vec u_{\mathrm r}$. The name is kept because the construction is the source's, and the set is written in blocks throughout, so no glyph is attached to that conjugation.
 
-**The sibling reduction does not apply.** The set $H(n)$ has real dimension $2n^{2}-n$, and it is not closed under multiplication by $i$ or by $j$: $iX$ is Hermitian only when $X_{0}=X_{1}=X_{3}=0$, and $jX$ only when $X_{0}=X_{2}=0$. The set is therefore not a module over the algebra and not an L-structure of entry type in the sense of *Matrix Equations and Structured Solutions over the Reduced Biquaternions*. The idempotent decomposition does not split the problem into two independent complex problems, the two idempotent coordinates are coupled, and the reduction to two independent complex Moore–Penrose solutions is unavailable.
+**The sibling reduction does not apply.** The set $H(n)$ has real dimension $2n^{2}-n$, and it is not closed under multiplication by $i$ or by $i\vec u_{\mathrm r}$: $iX$ is Hermitian only when $X_{0}=X_{1}=X_{3}=0$, and $i\vec u_{\mathrm r}X$ only when $X_{0}=X_{2}=0$. The set is therefore not a module over the algebra and not an L-structure of entry type in the sense of *Matrix Equations and Structured Solutions over the Reduced Biquaternions*. The idempotent decomposition does not split the problem into two independent complex problems, the two idempotent coordinates are coupled, and the reduction to two independent complex Moore–Penrose solutions is unavailable.
 
 **The two devices that replace the reduction are the real representation and the half-vectorisation.** The real representation $M^{R}$ of *Least Squares and Total Least Squares over the Reduced Biquaternions* turns the pair into one real linear system, and the vectorisations $\mathrm{vec}_{S}$ and $\mathrm{vec}_{A}$ of the symmetric and the antisymmetric parts turn the Hermitian constraint into a linear parametrisation with $2n^{2}-n$ coordinates. The source's matrix $J$ passes from the row form of the real representation to its full form, and the matrices $Q$ and $R$ carry the compressed coordinates to the row form and to the four real blocks.
 
@@ -51,14 +51,14 @@ The two equations share the unknown, which is what distinguishes the pair from t
 **Definition.** The **conjugation of the source** is the real-linear map
 
 $$
-a_{0}+a_{1}i+a_{2}j+a_{3}ij\longmapsto a_{0}-a_{1}i-a_{2}j-a_{3}ij .
+a_{0}+a_{1}i+a_{2}i\vec u_{\mathrm r}+a_{3}(-\vec u_{\mathrm r})\longmapsto a_{0}-a_{1}i-a_{2}i\vec u_{\mathrm r}-a_{3}(-\vec u_{\mathrm r}) .
 $$
 
 **Proposition (it is an involution and it is not multiplicative).** The conjugation of the source is an involution of the real vector space and it fixes the scalar block; it is not multiplicative.
 
-*Proof.* Applying it twice returns the element, and it fixes $1$. On the invertibles, $i\mapsto-i$ and $j\mapsto-j$, so the product $ij$ maps to $(-i)(-j)=ij$, while the conjugation sends $ij$ to $-ij$; the two images differ, and the map is not multiplicative.
+*Proof.* Applying it twice returns the element, and it fixes $1$. On the invertibles, $i\mapsto-i$ and $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$, so the product $-\vec u_{\mathrm r}$ maps to $(-i)(-i\vec u_{\mathrm r})=-\vec u_{\mathrm r}$, while the conjugation sends $-\vec u_{\mathrm r}$ to $+\vec u_{\mathrm r}$; the two images differ, and the map is not multiplicative.
 
-The failure is the reason the map is not one of the four involutions of *The Two Involutions and the Group of Involutions of the Reduced Biquaternions*: the bar, the tessarine sign and the star are multiplicative because the algebra is commutative, and this map is outside their Klein group. Its fixed set on elements is the scalar line, not the Hermitian plane $\mathbb{R}\{1,ij\}$ of the corpus, and the map is an involution of the real space and not an automorphism of the algebra.
+The failure is the reason the map is not one of the four involutions of *The Two Involutions and the Group of Involutions of the Reduced Biquaternions*: the bar, the tessarine sign and the star are multiplicative because the algebra is commutative, and this map is outside their Klein group. Its fixed set on elements is the scalar line, not the Hermitian plane $\mathbb{R}\{1,-\vec u_{\mathrm r}\}$ of the corpus, and the map is an involution of the real space and not an automorphism of the algebra.
 
 ### The Hermitian Set
 
@@ -70,7 +70,7 @@ $$
 H(n)=\bigl\{X\in{\mathbb{B}_{\mathrm{red}}}^{n\times n}:\ X_{0}^{\mathsf T}=X_{0},\ X_{1}^{\mathsf T}=-X_{1},\ X_{2}^{\mathsf T}=-X_{2},\ X_{3}^{\mathsf T}=-X_{3}\bigr\},
 $$
 
-where $X=X_{0}+X_{1}i+X_{2}j+X_{3}ij$ with real $X_{t}$.
+where $X=X_{0}+X_{1}i+X_{2}i\vec u_{\mathrm r}+X_{3}(-\vec u_{\mathrm r})$ with real $X_{t}$.
 
 **Proposition (it is a real subspace).** $H(n)$ is a real subspace of ${\mathbb{B}_{\mathrm{red}}}^{n\times n}$ of real dimension $2n^{2}-n$.
 
@@ -82,7 +82,7 @@ The set is the source's $\mathbb{H}\mathbb{Q}^{n\times n}_{R}$. Its name is the 
 
 **In the two complex blocks of the algebra the Hermitian set is the product of the Hermitian and the antisymmetric complex matrices.**
 
-Write $U=X_{0}+iX_{1}$ and $V=X_{2}+iX_{3}$, so that $X=U+Vj$. The conditions of the definition read
+Write $U=X_{0}+iX_{1}$ and $V=X_{2}+iX_{3}$, so that $X=U+Vi\vec u_{\mathrm r}$. The conditions of the definition read
 
 $$
 U^{\mathsf T}=\bar U,\qquad V^{\mathsf T}=-V,
@@ -94,9 +94,9 @@ because $X_{0}^{\mathsf T}=X_{0}$ and $X_{1}^{\mathsf T}=-X_{1}$ are the two con
 |---|---|---|---|
 | $U=X_{0}+iX_{1}$ | $U^{\mathsf T}=\bar U$ | complex Hermitian matrices | $n^{2}$ |
 | $V=X_{2}+iX_{3}$ | $V^{\mathsf T}=-V$ | complex antisymmetric matrices | $n(n-1)$ |
-| $X=U+Vj$ | both | the product of the two | $2n^{2}-n$ |
+| $X=U+Vi\vec u_{\mathrm r}$ | both | the product of the two | $2n^{2}-n$ |
 
-The two conditions are not those of the star applied entrywise and transposed: the star fixes $1$ and $ij$ and negates $i$ and $j$, so it would keep the sign of the $ij$-block and ask $X_{3}$ to be symmetric, while the source's conjugation negates all three imaginary units and asks $X_{3}$ to be antisymmetric. The difference is exactly the sign with which the $ij$-block enters the conjugation. The corpus's matrix adjoint, the bar-transpose of the Conventions, gives a third set, which differs in the $j$-block instead.
+The two conditions are not those of the star applied entrywise and transposed: the star fixes $1$ and $-\vec u_{\mathrm r}$ and negates $i$ and $i\vec u_{\mathrm r}$, so it would keep the sign of the $-\vec u_{\mathrm r}$-block and ask $X_{3}$ to be symmetric, while the source's conjugation negates all three imaginary units and asks $X_{3}$ to be antisymmetric. The difference is exactly the sign with which the $-\vec u_{\mathrm r}$-block enters the conjugation. The corpus's matrix adjoint, the bar-transpose of the Conventions, gives a third set, which differs in the $i\vec u_{\mathrm r}$-block instead.
 
 ## The Half-Vectorisation
 
@@ -278,7 +278,7 @@ The two theorems are the source's Theorem 3.2, with the Moore–Penrose inverse 
 
 **In the idempotent coordinates the Hermitian condition is two equations coupling the two coordinates, not one condition on each.**
 
-**Proposition.** With $q_{1}=U+V$ and $q_{2}=U-V$ the complex idempotent coordinates of $X=U+Vj$, the condition $X\in H(n)$ is equivalent to
+**Proposition.** With $q_{1}=U+V$ and $q_{2}=U-V$ the complex idempotent coordinates of $X=U+Vi\vec u_{\mathrm r}$, the condition $X\in H(n)$ is equivalent to
 
 $$
 q_{1}^{\mathsf T}+q_{1}=q_{2}^{\mathsf T}+q_{2},\qquad q_{1}^{\mathsf T}+q_{2}^{\mathsf T}=\bar q_{1}+\bar q_{2}.
@@ -290,13 +290,13 @@ $$
 
 **The Hermitian set is not a module over the algebra, so the idempotent reduction and the theorem for structures of entry type do not apply to it.**
 
-**Proposition.** $iH(n)\cap H(n)$ is the set of matrices $X=X_{2}j$ with $X_{2}$ antisymmetric, and $jH(n)\cap H(n)$ is the set of matrices $X=X_{1}i+X_{3}ij$ with $X_{1}$ and $X_{3}$ antisymmetric; in particular $iH(n)\not\subset H(n)$ and $jH(n)\not\subset H(n)$.
+**Proposition.** $iH(n)\cap H(n)$ is the set of matrices $X=X_{2}i\vec u_{\mathrm r}$ with $X_{2}$ antisymmetric, and $i\vec u_{\mathrm r}H(n)\cap H(n)$ is the set of matrices $X=X_{1}i+X_{3}(-\vec u_{\mathrm r})$ with $X_{1}$ and $X_{3}$ antisymmetric; in particular $iH(n)\not\subset H(n)$ and $i\vec u_{\mathrm r}H(n)\not\subset H(n)$.
 
-*Proof.* Multiplying $X=X_{0}+X_{1}i+X_{2}j+X_{3}ij$ by $i$ gives $iX=-X_{1}+X_{0}i-X_{3}j+X_{2}ij$. Its blocks must satisfy the conditions of $H(n)$: $-X_{1}$ symmetric forces $X_{1}=0$, because $X_{1}$ is antisymmetric; $X_{0}$ antisymmetric forces $X_{0}=0$, because $X_{0}$ is symmetric; $-X_{3}$ symmetric forces $X_{3}=0$; and $X_{2}$ antisymmetric holds automatically. Multiplying by $j$ gives $jX=X_{2}+X_{3}i+X_{0}j+X_{1}ij$, and the conditions force $X_{2}=0$ and $X_{0}=0$, the conditions on $X_{1}$ and $X_{3}$ holding automatically.
+*Proof.* Multiplying $X=X_{0}+X_{1}i+X_{2}i\vec u_{\mathrm r}+X_{3}(-\vec u_{\mathrm r})$ by $i$ gives $iX=-X_{1}+X_{0}i-X_{3}i\vec u_{\mathrm r}+X_{2}(-\vec u_{\mathrm r})$. Its blocks must satisfy the conditions of $H(n)$: $-X_{1}$ symmetric forces $X_{1}=0$, because $X_{1}$ is antisymmetric; $X_{0}$ antisymmetric forces $X_{0}=0$, because $X_{0}$ is symmetric; $-X_{3}$ symmetric forces $X_{3}=0$; and $X_{2}$ antisymmetric holds automatically. Multiplying by $i\vec u_{\mathrm r}$ gives $i\vec u_{\mathrm r}X=X_{2}+X_{3}i+X_{0}i\vec u_{\mathrm r}+X_{1}(-\vec u_{\mathrm r})$, and the conditions force $X_{2}=0$ and $X_{0}=0$, the conditions on $X_{1}$ and $X_{3}$ holding automatically.
 
 **Corollary.** $H(n)$ is not a $\mathbb{B}_{\mathrm{red}}$-submodule of ${\mathbb{B}_{\mathrm{red}}}^{n\times n}$; in particular it is not of entry type, and the reduction to two independent complex problems is unavailable.
 
-*Proof.* A structure of entry type is the $\mathbb{B}_{\mathrm{red}}$-span of real zero-one matrices, so it is a module, and a module is closed under multiplication by $i$ and by $j$. The set $H(n)$ is not, so it is not of entry type. Its real dimension is $2n^{2}-n$, which is a multiple of four exactly when $n\equiv0\pmod 4$; the dimension alone does not decide the question at $n=4$, where it is $28$, and the module argument decides it for every $n$.
+*Proof.* A structure of entry type is the $\mathbb{B}_{\mathrm{red}}$-span of real zero-one matrices, so it is a module, and a module is closed under multiplication by $i$ and by $i\vec u_{\mathrm r}$. The set $H(n)$ is not, so it is not of entry type. Its real dimension is $2n^{2}-n$, which is a multiple of four exactly when $n\equiv0\pmod 4$; the dimension alone does not decide the question at $n=4$, where it is $28$, and the module argument decides it for every $n$.
 
 The corollary is the reason the source needs the real representation and the half-vectorisation: the reduction through the idempotents is unavailable, and the constraint must be encoded on the real coordinates.
 
@@ -304,7 +304,7 @@ The corollary is the reason the source needs the real representation and the hal
 
 ### The Degenerate Data
 
-**The complex matrices are the reduced biquaternion matrices with vanishing $j$- and $ij$-blocks, and the complex pair is the degenerate case of the construction.**
+**The complex matrices are the reduced biquaternion matrices with vanishing $i\vec u_{\mathrm r}$- and $-\vec u_{\mathrm r}$-blocks, and the complex pair is the degenerate case of the construction.**
 
 **Proposition.** Let $A,C\in\mathbb{C}^{m\times n}$, $B,D\in\mathbb{C}^{n\times s}$ and $E,F\in\mathbb{C}^{m\times s}$, read in $\mathbb{B}_{\mathrm{red}}$ with the second and third blocks of all six matrices vanishing. Then the pair over $\mathbb{B}_{\mathrm{red}}$ has a Hermitian solution in the complex subspace if and only if the complex pair has a Hermitian solution, and the Hermitian unknown is $X=X_{0}+iX_{1}$ with $X_{0}$ symmetric and $X_{1}$ antisymmetric.
 
@@ -380,7 +380,7 @@ The following identities were checked by exact recomputation with rational arith
 - The parametrisation $\mathrm{vec}(X^{R}_{r})=Qz$ and the four vecs $\mathrm{vec}(X_{0}),\mathrm{vec}(X_{1}),\mathrm{vec}(X_{2}),\mathrm{vec}(X_{3})$ equal to $Rz$, on one hundred random Hermitian matrices for $n=2,3$.
 - The recovery: on sixty consistent instances with $\operatorname{rank}(PJQ)=2n^{2}-n=6$, the solution of the reduced system reproduces the prescribed Hermitian $X$ exactly.
 - The weights $R^{\mathsf T}R$: the diagonal is $1$ on the diagonal coordinates of $\mathrm{vec}_{S}$ and $2$ on every other coordinate.
-- The non-closure: on one hundred random Hermitian matrices for $n=2,3$, $iX$ and $jX$ are Hermitian in none of the instances, and the exact intersections $X_{0}=X_{1}=X_{3}=0$ for $i$ and $X_{0}=X_{2}=0$ for $j$ hold in every instance.
+- The non-closure: on one hundred random Hermitian matrices for $n=2,3$, $iX$ and $i\vec u_{\mathrm r}X$ are Hermitian in none of the instances, and the exact intersections $X_{0}=X_{1}=X_{3}=0$ for $i$ and $X_{0}=X_{2}=0$ for $i\vec u_{\mathrm r}$ hold in every instance.
 - The coupled idempotent equations hold on one hundred random Hermitian matrices.
 - The norm selection: on a consistent rank-deficient instance of the pair with $A=C$, $B=D$, $E=F$ and $\operatorname{rank}(PJQ)=4$, the two free directions separate the selections, the source's point having $\langle X\rangle_*=486/25$ against $58/3$ for the Frobenius minimiser.
 
@@ -388,7 +388,7 @@ Two statements are the source's and were not recomputed here: the efficiency com
 
 ## Summary
 
-The pair equation $(AXB,CXD)=(E,F)$ over the reduced biquaternions imposes two equations on one unknown, and the unknown is taken in the Hermitian set $H(n)$ of the source, the set of matrices fixed by the transpose composed with the conjugation negating the three imaginary units. That conjugation is an involution and is not multiplicative, and the set is not the corpus's Hermitian plane, which is the fixed set of the star; in the two complex blocks the set is the product of the Hermitian and the antisymmetric complex matrices, $U^{\mathsf T}=\bar U$ and $V^{\mathsf T}=-V$, of real dimension $2n^{2}-n$. The set is not closed under multiplication by $i$ or by $j$, so it is not a module over the algebra and not a structure of entry type, and the idempotent reduction of the sibling articles does not apply; in the idempotent coordinates the condition is the two coupled equations $q_{1}^{\mathsf T}+q_{1}=q_{2}^{\mathsf T}+q_{2}$ and $q_{1}^{\mathsf T}+q_{2}^{\mathsf T}=\bar q_{1}+\bar q_{2}$. The replacement is the real representation, whose row form carries the product, together with the half-vectorisation of the symmetric and the antisymmetric blocks; the signed selection $J$ passes from the row form to the full real representation, and the block diagonals $Q$ and $R$ carry the compressed coordinates $z$ to the row form and to the four blocks. The residual is then $\|PJQz-t\|^{2}$, the least squares set is the set of Hermitian matrices whose four vecs are $R$ applied to the affine set of least squares solutions, the pair is solvable exactly when the residual of $t$ against the projector of $PJQ$ vanishes, and the solution is unique exactly when $\operatorname{rank}(PJQ)=2n^{2}-n$. The complex field is the degenerate case with two blocks and $n^{2}$ unknowns, and the Hermitian partial inverse eigenvalue problem is the complex case $A=I_{n}$, $C=D=0$, $B=\digamma_{\mathrm{mtx}}$, $E=\digamma_{\mathrm{mtx}}\Lambda$, $F=0$, solvable under the rank condition $\operatorname{rank}(N)=\operatorname{rank}([N,t])$ and not unique in general. The one correction the corpus records is the selection of the least-norm element: the pseudoinverse minimises the coordinate norm, and the Frobenius norm of $X$ is a weighted coordinate norm with the weight $2$ on every coordinate other than the diagonal of $X_{0}$, so the two selections need not coincide when the least squares set is not a point.
+The pair equation $(AXB,CXD)=(E,F)$ over the reduced biquaternions imposes two equations on one unknown, and the unknown is taken in the Hermitian set $H(n)$ of the source, the set of matrices fixed by the transpose composed with the conjugation negating the three imaginary units. That conjugation is an involution and is not multiplicative, and the set is not the corpus's Hermitian plane, which is the fixed set of the star; in the two complex blocks the set is the product of the Hermitian and the antisymmetric complex matrices, $U^{\mathsf T}=\bar U$ and $V^{\mathsf T}=-V$, of real dimension $2n^{2}-n$. The set is not closed under multiplication by $i$ or by $i\vec u_{\mathrm r}$, so it is not a module over the algebra and not a structure of entry type, and the idempotent reduction of the sibling articles does not apply; in the idempotent coordinates the condition is the two coupled equations $q_{1}^{\mathsf T}+q_{1}=q_{2}^{\mathsf T}+q_{2}$ and $q_{1}^{\mathsf T}+q_{2}^{\mathsf T}=\bar q_{1}+\bar q_{2}$. The replacement is the real representation, whose row form carries the product, together with the half-vectorisation of the symmetric and the antisymmetric blocks; the signed selection $J$ passes from the row form to the full real representation, and the block diagonals $Q$ and $R$ carry the compressed coordinates $z$ to the row form and to the four blocks. The residual is then $\|PJQz-t\|^{2}$, the least squares set is the set of Hermitian matrices whose four vecs are $R$ applied to the affine set of least squares solutions, the pair is solvable exactly when the residual of $t$ against the projector of $PJQ$ vanishes, and the solution is unique exactly when $\operatorname{rank}(PJQ)=2n^{2}-n$. The complex field is the degenerate case with two blocks and $n^{2}$ unknowns, and the Hermitian partial inverse eigenvalue problem is the complex case $A=I_{n}$, $C=D=0$, $B=\digamma_{\mathrm{mtx}}$, $E=\digamma_{\mathrm{mtx}}\Lambda$, $F=0$, solvable under the rank condition $\operatorname{rank}(N)=\operatorname{rank}([N,t])$ and not unique in general. The one correction the corpus records is the selection of the least-norm element: the pseudoinverse minimises the coordinate norm, and the Frobenius norm of $X$ is a weighted coordinate norm with the weight $2$ on every coordinate other than the diagonal of $X_{0}$, so the two selections need not coincide when the least squares set is not a point.
 
 ## Summary of Notation
 
@@ -396,7 +396,7 @@ The pair equation $(AXB,CXD)=(E,F)$ over the reduced biquaternions imposes two e
 |---|---|
 | $(AXB,CXD)=(E,F)$ | The pair equation, two equations on one unknown $X$ |
 | $H(n)$ | The Hermitian set of the source, real dimension $2n^{2}-n$ |
-| $U=X_{0}+iX_{1}$, $V=X_{2}+iX_{3}$ | The two complex blocks of $X=U+Vj$ |
+| $U=X_{0}+iX_{1}$, $V=X_{2}+iX_{3}$ | The two complex blocks of $X=U+Vi\vec u_{\mathrm r}$ |
 | $\mathrm{vec}_{S}$, $\mathrm{vec}_{A}$ | The symmetric and the antisymmetric vectorisations |
 | $K_{S}$, $K_{A}$ | The encodings of the two vectorisations, of full column rank |
 | $z$ | The half-vectorisation $(\mathrm{vec}_{S}X_{0},\mathrm{vec}_{A}X_{1},\mathrm{vec}_{A}X_{2},\mathrm{vec}_{A}X_{3})^{\mathsf T}$ |
@@ -423,4 +423,4 @@ The pair equation $(AXB,CXD)=(E,F)$ over the reduced biquaternions imposes two e
 - [Reduced Biquaternion Space](reduced-biquaternion-space.html), for the algebra, the idempotents and the coordinates.
 - [The Two Involutions and the Group of Involutions](the-two-involutions-and-the-group-of-involutions.html), for the bar, the tessarine sign, the star and the flat, and the Klein four-group the source's conjugation is outside of.
 - [The Four Products, Their Forms and Their Algebraic Norms](the-four-products-their-forms-and-their-algebraic-norms.html), for the form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ and the Frobenius norm.
-- [The Group of Invertibles of the Algebra of the Reduced Biquaternions](the-group-of-invertibles-of-the-algebra-of-the-reduced-biquaternions.html), for the Hermitian plane $\mathbb{R}\{1,ij\}$, which is the corpus's Hermitian plane and not the set $H(n)$.
+- [The Group of Invertibles of the Algebra of the Reduced Biquaternions](the-group-of-invertibles-of-the-algebra-of-the-reduced-biquaternions.html), for the Hermitian plane $\mathbb{R}\{1,-\vec u_{\mathrm r}\}$, which is the corpus's Hermitian plane and not the set $H(n)$.

@@ -4,11 +4,11 @@
 
 Non-negative matrix factorization writes a non-negative matrix as a product of two non-negative matrices of lower rank and reads the result as a basis and a coefficient matrix. Over the reduced biquaternions the same construction is available, and it is constrained by the algebra in a way the real and the complex cases are not: the product of two non-negative reduced biquaternion matrices need not be non-negative, so the constraint must be placed on the **structure** of one of the two factors and not on its non-negativity alone. The model of the literature is
 $$
-X\approx WH,\qquad W\in{\mathbb{B}_{\mathrm{red}}}^{m\times l},\quad H\in{\mathbb{B}_{\mathrm{red}}}^{l\times n},\qquad X\succeq0,\quad W\succeq0,\quad H=H_0+H_2j\ \text{with}\ H_0,H_2\ \text{real non-negative},
+X\approx WH,\qquad W\in{\mathbb{B}_{\mathrm{red}}}^{m\times l},\quad H\in{\mathbb{B}_{\mathrm{red}}}^{l\times n},\qquad X\succeq0,\quad W\succeq0,\quad H=H_0+H_2i\vec u_{\mathrm r}\ \text{with}\ H_0,H_2\ \text{real non-negative},
 $$
-where $\succeq0$ means that the four coefficient matrices of the matrix are real non-negative matrices, which is the entrywise reading of the non-negative cone of the algebra, and where the coefficient matrix $H$ is restricted to the elements of the form $h_0+h_2j$ with $h_0,h_2\ge0$. The restriction is exactly what makes the product non-negative, and it is the reason the reduced biquaternion case is more than a doubling of the real one.
+where $\succeq0$ means that the four coefficient matrices of the matrix are real non-negative matrices, which is the entrywise reading of the non-negative cone of the algebra, and where the coefficient matrix $H$ is restricted to the elements of the form $h_0+h_2i\vec u_{\mathrm r}$ with $h_0,h_2\ge0$. The restriction is exactly what makes the product non-negative, and it is the reason the reduced biquaternion case is more than a doubling of the real one.
 
-**The results.** The non-negative matrices form the cone $\mathcal{C}_{+}^{m\times n}$, four real non-negative coefficient matrices read together, and the structured matrices form the smaller cone $\mathcal{O}^{m\times n}$, the orthant of the split-complex subring $\mathbb{R}\{1,j\}$; both are closed convex cones. The **product formula** $WH=(W_0H_0+W_2H_2)+(W_1H_0+W_3H_2)i+(W_0H_2+W_2H_0)j+(W_1H_2+W_3H_0)ij$ shows the **closure**: if $W\succeq0$ and $H$ is structured then $WH\succeq0$, every component of the product being a sum of products of non-negative real matrices; and it shows that the constraint on $H$ cannot be weakened to non-negativity, since $i\cdot i=-1$. The **non-negative reduced biquaternion rank** of $X$, the least $l$ for which an exact factorization exists, is defined and is at most $\min(m,n)$; a factorization with a real basis matrix produces only structured data, so data outside $\mathcal{O}$ forces a basis matrix with a nonzero $i$- or $ij$-component. Under the isomorphism with $\mathbb{C}\oplus\mathbb{C}$ the product becomes the two products $X^{\pm}=W^{\pm}H^{\pm}$ and the objective becomes half the sum of the two complex Frobenius norms, so the reconstruction **decouples** into two complex factorizations; the constraints do **not** decouple, because the two factors descend from the four real matrices $W_0,\dots,W_3$ and the two real matrices $H_0,H_2$, and they read $H^{+}\ge|H^{-}|$ entrywise together with the four sum-and-difference inequalities of $W^{\pm}$. The **graph regularizer** of the graph-regularized model is the Dirichlet energy of the graph applied to the two real coefficient matrices, $R(H)=\operatorname{tr}(H_0LH_0^{\top})+\operatorname{tr}(H_2LH_2^{\top})$, and it splits into the two components and into the two real factorizations. The **alternating projected gradient method** gives a nonincreasing objective and, in the limit, a first-order stationary point.
+**The results.** The non-negative matrices form the cone $\mathcal{C}_{+}^{m\times n}$, four real non-negative coefficient matrices read together, and the structured matrices form the smaller cone $\mathcal{O}^{m\times n}$, the orthant of the split-complex subring $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$; both are closed convex cones. The **product formula** $WH=(W_0H_0+W_2H_2)+(W_1H_0+W_3H_2)i+(W_0H_2+W_2H_0)i\vec u_{\mathrm r}+(W_1H_2+W_3H_0)(-\vec u_{\mathrm r})$ shows the **closure**: if $W\succeq0$ and $H$ is structured then $WH\succeq0$, every component of the product being a sum of products of non-negative real matrices; and it shows that the constraint on $H$ cannot be weakened to non-negativity, since $i\cdot i=-1$. The **non-negative reduced biquaternion rank** of $X$, the least $l$ for which an exact factorization exists, is defined and is at most $\min(m,n)$; a factorization with a real basis matrix produces only structured data, so data outside $\mathcal{O}$ forces a basis matrix with a nonzero $i$- or $-\vec u_{\mathrm r}$-component. Under the isomorphism with $\mathbb{C}\oplus\mathbb{C}$ the product becomes the two products $X^{\pm}=W^{\pm}H^{\pm}$ and the objective becomes half the sum of the two complex Frobenius norms, so the reconstruction **decouples** into two complex factorizations; the constraints do **not** decouple, because the two factors descend from the four real matrices $W_0,\dots,W_3$ and the two real matrices $H_0,H_2$, and they read $H^{+}\ge|H^{-}|$ entrywise together with the four sum-and-difference inequalities of $W^{\pm}$. The **graph regularizer** of the graph-regularized model is the Dirichlet energy of the graph applied to the two real coefficient matrices, $R(H)=\operatorname{tr}(H_0LH_0^{\top})+\operatorname{tr}(H_2LH_2^{\top})$, and it splits into the two components and into the two real factorizations. The **alternating projected gradient method** gives a nonincreasing objective and, in the limit, a first-order stationary point.
 
 ## The Non-Negative Matrices and Their Product
 
@@ -16,26 +16,26 @@ where $\succeq0$ means that the four coefficient matrices of the matrix are real
 
 ### The Two Cones of Matrices
 
-**Definition.** A matrix $M\in{\mathbb{B}_{\mathrm{red}}}^{m\times n}$ is **non-negative** when its four component matrices are entrywise non-negative, $M_\ell\ge0$ for $\ell=0,1,2,3$; the set of them is $\mathcal{C}_{+}^{m\times n}$, the product of the cones $\mathcal{C}_{+}$ over the $mn$ entries. The matrix is **structured** when $M=M_0+M_2j$ with $M_0\ge0$ and $M_2\ge0$ entrywise; the set of them is $\mathcal{O}^{m\times n}$, the product of the orthants $\mathcal{O}$ over the entries.
+**Definition.** A matrix $M\in{\mathbb{B}_{\mathrm{red}}}^{m\times n}$ is **non-negative** when its four component matrices are entrywise non-negative, $M_\ell\ge0$ for $\ell=0,1,2,3$; the set of them is $\mathcal{C}_{+}^{m\times n}$, the product of the cones $\mathcal{C}_{+}$ over the $mn$ entries. The matrix is **structured** when $M=M_0+M_2i\vec u_{\mathrm r}$ with $M_0\ge0$ and $M_2\ge0$ entrywise; the set of them is $\mathcal{O}^{m\times n}$, the product of the orthants $\mathcal{O}$ over the entries.
 
 **Theorem (the two cones).** Both $\mathcal{C}_{+}^{m\times n}$ and $\mathcal{O}^{m\times n}$ are closed convex pointed cones of the real vector space of the matrices, with nonempty interior and with the entrywise order, and
 $$
 \mathcal{O}^{m\times n}\subsetneq\mathcal{C}_{+}^{m\times n}
 $$
-unless $mn=0$. The larger cone $\mathcal{C}_{+}^{m\times n}$ is self-dual for the entrywise Euclidean inner product $\operatorname{Re}K$; the smaller cone $\mathcal{O}^{m\times n}$ is self-dual for $\operatorname{Re}K$ **within the split-complex subspace** $\mathbb{R}\{1,j\}^{m\times n}$ it generates, and it is not self-dual in the ambient space.
+unless $mn=0$. The larger cone $\mathcal{C}_{+}^{m\times n}$ is self-dual for the entrywise Euclidean inner product $\operatorname{Re}K$; the smaller cone $\mathcal{O}^{m\times n}$ is self-dual for $\operatorname{Re}K$ **within the split-complex subspace** $\mathbb{R}\{1,i\vec u_{\mathrm r}\}^{m\times n}$ it generates, and it is not self-dual in the ambient space.
 
 *Proof.* Each is a finite product of the cones $\mathcal{C}_{+}$ and $\mathcal{O}$ of *The Non-Negative Cone and the Coordinatewise Order of the Reduced Biquaternions*, with the product entry and the product inner product. The product of closed convex pointed cones is closed, convex and pointed, and the interior is the product of the interiors. The inclusion is entrywise, and it is proper because the matrix $iI$ is non-negative and not structured. The self-duality of $\mathcal{C}_{+}$ for $\operatorname{Re}K$ is entrywise; for $\mathcal{O}$ the ambient dual is the larger cone $\{W:W_0\ge0,\ W_2\ge0\}$, of dimension $4mn$, so the self-duality holds only in the subspace $\{W_1=W_3=0\}$, where the coordinates $(h_0,h_2)$ repeat the one-element computation.
 
 ### The Product Formula
 
-**Theorem (the product formula).** For $W=W_0+W_1 i+W_2 j+W_3 ij$ and $H=H_0+H_2 j$, the product has the four components
+**Theorem (the product formula).** For $W=W_0+W_1 i+W_2 i\vec u_{\mathrm r}+W_3(-\vec u_{\mathrm r})$ and $H=H_0+H_2 i\vec u_{\mathrm r}$, the product has the four components
 $$
 \boxed{\;
-WH=(W_0H_0+W_2H_2)+(W_1H_0+W_3H_2)\,i+(W_0H_2+W_2H_0)\,j+(W_1H_2+W_3H_0)\,ij
+WH=(W_0H_0+W_2H_2)+(W_1H_0+W_3H_2)\,i+(W_0H_2+W_2H_0)\,i\vec u_{\mathrm r}+(W_1H_2+W_3H_0)(-\vec u_{\mathrm r})
 \;}.
 $$
 
-*Proof.* Multiply the two sums termwise using the table $i^{2}=-1$, $j^{2}=+1$, $ji=ij$ and the commutativity of the algebra. The sixteen products reduce, since $H_1=H_3=0$, to the eight displayed, and the component matrices commute with the scalars $i$ and $j$ because they are real.
+*Proof.* Multiply the two sums termwise using the table $i^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=+1$, $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$ and the commutativity of the algebra. The sixteen products reduce, since $H_1=H_3=0$, to the eight displayed, and the component matrices commute with the scalars $i$ and $i\vec u_{\mathrm r}$ because they are real.
 
 **Theorem (the closure of the product).** If $W\succeq0$ and $H\in\mathcal{O}$, then $WH\succeq0$. More precisely, the four component matrices of the product are
 $$
@@ -51,7 +51,7 @@ $$
 $$
 which is not non-negative.
 
-*Proof.* The reduced biquaternion unit $i$ has square $-1$, so the diagonal matrix $iI$, all of whose four component matrices are the non-negative matrices $I,0,0,0$, has non-negative factors and a negative product. The structured cone removes the $i$- and the $ij$-components of $H$, which is exactly what makes the product non-negative; the constraint is indispensable and not cosmetic.
+*Proof.* The reduced biquaternion unit $i$ has square $-1$, so the diagonal matrix $iI$, all of whose four component matrices are the non-negative matrices $I,0,0,0$, has non-negative factors and a negative product. The structured cone removes the $i$- and the $-\vec u_{\mathrm r}$-components of $H$, which is exactly what makes the product non-negative; the constraint is indispensable and not cosmetic.
 
 **Remark (why the two cones are the two correct ones).** The cone of the elements whose left multiplication carries $\mathcal{C}_{+}$ into itself is $\mathcal{O}$, and it is a proper subcone of $\mathcal{C}_{+}$ (*The Non-Negative Cone and the Coordinatewise Order of the Reduced Biquaternions*). The closure theorem is the entrywise form of that statement over the entries common to the two matrices, and the negative result is the entrywise form of the failure at a single entry.
 
@@ -74,11 +74,11 @@ $$
 
 **Proposition (a real basis forces structured data).** If the basis matrix is real non-negative, $W=W_0\ge0$ with $W_1=W_2=W_3=0$, and $H\in\mathcal{O}$, then $X=WH$ is structured,
 $$
-X=W_0H_0+W_0H_2j\in\mathcal{O}^{m\times n}.
+X=W_0H_0+W_0H_2i\vec u_{\mathrm r}\in\mathcal{O}^{m\times n}.
 $$
 Consequently, if $X\notin\mathcal{O}$ then every exact factorization has a basis matrix that is not real, that is with $W_1\neq0$ or $W_3\neq0$.
 
-*Proof.* With $W_2=W_3=0$ the product formula gives $(WH)_0=W_0H_0$, $(WH)_1=W_1H_0+W_3H_2=0$, $(WH)_2=W_0H_2$ and $(WH)_3=W_1H_2+W_3H_0=0$; so $WH=W_0H_0+W_0H_2j$ with both components non-negative. The contrapositive is the second statement.
+*Proof.* With $W_2=W_3=0$ the product formula gives $(WH)_0=W_0H_0$, $(WH)_1=W_1H_0+W_3H_2=0$, $(WH)_2=W_0H_2$ and $(WH)_3=W_1H_2+W_3H_0=0$; so $WH=W_0H_0+W_0H_2i\vec u_{\mathrm r}$ with both components non-negative. The contrapositive is the second statement.
 
 **Remark (rank against dimension).** The rank is the inner dimension of the cone factorization, and the constraint set is a product of cones and not a linear space, so the rank is not the algebraic rank and is not additive; it is the reduced biquaternion analogue of the non-negative rank of the real theory, and the same three faces appear — the trivial bound, the structured case, and the combinatorial character of the exactness. The reduced biquaternion algebraic rank, by contrast, is the pair of complex ranks of the two idempotent components, since the algebra is the direct product $\mathbb{C}\oplus\mathbb{C}$.
 
@@ -133,7 +133,7 @@ and the quantity is non-negative, vanishing exactly for the constant coefficient
 
 *Proof.* Expand $\lVert s_m-s_n\rVert^{2}=\lVert s_m\rVert^{2}-2\langle s_m,s_n\rangle+\lVert s_n\rVert^{2}$ and collect the terms with the degree and the affinity, which is the displayed identity by the symmetry of $A$; the non-negativity is that $L$ is positive semidefinite, the quadratic form being a sum of squares, and the kernel of $L$ is the space of the rows constant on each component. The identity is that of *Graph Theory*, *The Hodge Laplacian* and *Dirichlet Forms and the Hermitian Dirichlet Principle*.
 
-**Theorem (the regularizer of the reduced biquaternion coefficient matrix).** For a structured coefficient matrix $H=H_0+H_2j$ with columns $h_m=h_{0,m}+h_{2,m}j$, the energy
+**Theorem (the regularizer of the reduced biquaternion coefficient matrix).** For a structured coefficient matrix $H=H_0+H_2i\vec u_{\mathrm r}$ with columns $h_m=h_{0,m}+h_{2,m}i\vec u_{\mathrm r}$, the energy
 $$
 R(H)=\tfrac12\sum_{m,n}A_{mn}\langle h_m-h_n\rangle_*
 $$
@@ -145,7 +145,7 @@ R(H)=\operatorname{tr}(H_0LH_0^{\top})+\operatorname{tr}(H_2LH_2^{\top}).
 $$
 Consequently the regularizer is a sum of two Dirichlet energies, one for each real component matrix of the coefficient, and it is non-negative.
 
-*Proof.* For the difference $h_m-h_n=(h_{0,m}-h_{0,n})+(h_{2,m}-h_{2,n})j$ the four components are $(h_{0,m}-h_{0,n},0,h_{2,m}-h_{2,n},0)$, so the reduced biquaternion Frobenius norm is the sum of the two real norms; applying the graph identity to $H_0$ and to $H_2$ separately gives the second displayed identity, and both terms are non-negative. The source obtains the same expression and observes that the regularizer meets the two nonzero components of $H$.
+*Proof.* For the difference $h_m-h_n=(h_{0,m}-h_{0,n})+(h_{2,m}-h_{2,n})i\vec u_{\mathrm r}$ the four components are $(h_{0,m}-h_{0,n},0,h_{2,m}-h_{2,n},0)$, so the reduced biquaternion Frobenius norm is the sum of the two real norms; applying the graph identity to $H_0$ and to $H_2$ separately gives the second displayed identity, and both terms are non-negative. The source obtains the same expression and observes that the regularizer meets the two nonzero components of $H$.
 
 **Remark (the objective).** The graph-regularized model is
 $$
@@ -182,11 +182,11 @@ and its analogue for $H$, with $\sigma\in(0,1)$. Then each line search terminate
 
 ## Worked Examples
 
-**The product of a non-negative factor and a structured factor.** For $W=iI$ and $H=jI$ the product is $ij\,I$, with components $0,0,0,I$, non-negative: the $j$ of the coefficient and the $i$ of the basis meet in the $ij$-component, and the closure theorem covers it.
+**The product of a non-negative factor and a structured factor.** For $W=iI$ and $H=i\vec u_{\mathrm r}I$ the product is $-\vec u_{\mathrm r}\,I$, with components $0,0,0,I$, non-negative: the $i\vec u_{\mathrm r}$ of the coefficient and the $i$ of the basis meet in the $-\vec u_{\mathrm r}$-component, and the closure theorem covers it.
 
 **The product that leaves the cone.** For $W=iI$ and $H=iI$, both non-negative, the product is $-I$, whose first component is $-I$ and whose remaining components vanish; the product is not non-negative, which is the failure the structured constraint avoids.
 
-**A factorization of a structured matrix.** For $X=X_0+X_2j$ with $X_0,X_2\ge0$, the choice $W=X$ and $H=I$ gives $WH=X$ with $W$ non-negative and $H$ structured of rank $n$; the basis is the data itself and the two components of the product are $X_0$ and $X_2$. The proposition above says the converse: if such an $X$ is factorised with a real basis, the product is again structured.
+**A factorization of a structured matrix.** For $X=X_0+X_2i\vec u_{\mathrm r}$ with $X_0,X_2\ge0$, the choice $W=X$ and $H=I$ gives $WH=X$ with $W$ non-negative and $H$ structured of rank $n$; the basis is the data itself and the two components of the product are $X_0$ and $X_2$. The proposition above says the converse: if such an $X$ is factorised with a real basis, the product is again structured.
 
 **The two components of the objective.** For $W^{\pm}=W_0\pm W_2+i(W_1\pm W_3)$ and $H^{\pm}=H_0\pm H_2$ the identity $(WH)^{\pm}=W^{\pm}H^{\pm}$ gives the two complex products $(W_0H_0+W_2H_2)\pm(W_0H_2+W_2H_0)+i\bigl((W_1H_0+W_3H_2)\pm(W_1H_2+W_3H_0)\bigr)$, which are the two idempotent components of the product formula; the objective is half the sum of the two squared complex errors.
 
@@ -204,7 +204,7 @@ The following identities were checked by recomputation on random non-negative ma
 
 ## Summary
 
-Over the reduced biquaternions the non-negative matrices are the cone $\mathcal{C}_{+}^{m\times n}$ of the four real non-negative component matrices, the structured matrices are the cone $\mathcal{O}^{m\times n}$ of those of the form $M_0+M_2j$ with $M_0,M_2\ge0$, and $\mathcal{O}^{m\times n}$ is a proper subcone of $\mathcal{C}_{+}^{m\times n}$. The **product formula** $WH=(W_0H_0+W_2H_2)+(W_1H_0+W_3H_2)i+(W_0H_2+W_2H_0)j+(W_1H_2+W_3H_0)ij$ gives the **closure**: a non-negative basis times a structured coefficient is non-negative, and the constraint on the coefficient cannot be weakened to non-negativity, since $i^{2}=-1$ leaves the cone. The **non-negative reduced biquaternion rank** is the least inner dimension of an exact factorization; it is at most $\min(m,n)$, and a real basis matrix produces only structured data, so a general data matrix forces a basis with a nonzero $i$- or $ij$-component.
+Over the reduced biquaternions the non-negative matrices are the cone $\mathcal{C}_{+}^{m\times n}$ of the four real non-negative component matrices, the structured matrices are the cone $\mathcal{O}^{m\times n}$ of those of the form $M_0+M_2i\vec u_{\mathrm r}$ with $M_0,M_2\ge0$, and $\mathcal{O}^{m\times n}$ is a proper subcone of $\mathcal{C}_{+}^{m\times n}$. The **product formula** $WH=(W_0H_0+W_2H_2)+(W_1H_0+W_3H_2)i+(W_0H_2+W_2H_0)i\vec u_{\mathrm r}+(W_1H_2+W_3H_0)(-\vec u_{\mathrm r})$ gives the **closure**: a non-negative basis times a structured coefficient is non-negative, and the constraint on the coefficient cannot be weakened to non-negativity, since $i^{2}=-1$ leaves the cone. The **non-negative reduced biquaternion rank** is the least inner dimension of an exact factorization; it is at most $\min(m,n)$, and a real basis matrix produces only structured data, so a general data matrix forces a basis with a nonzero $i$- or $-\vec u_{\mathrm r}$-component.
 
 Under the isomorphism with $\mathbb{C}\oplus\mathbb{C}$ the product becomes $X^{\pm}=W^{\pm}H^{\pm}$ and the objective becomes half the sum of the two complex Frobenius norms, so the reconstruction decouples; the constraints do not, since the two complex factors descend from the four real matrices $W_0,\dots,W_3$ and the two real matrices $H_0,H_2$, and they read as the entrywise band $H^{+}\ge|H^{-}|$ and the four sum-and-difference inequalities of $W^{\pm}$. The graph regularizer is the Dirichlet energy of the graph on the two real coefficient matrices, $R(H)=\operatorname{tr}(H_0LH_0^{\top})+\operatorname{tr}(H_2LH_2^{\top})$, non-negative and split into the two components. The alternating projected gradient method minimises the two blocks in turn, with a backtracking step size and a nonincreasing objective, and any convergent sequence has a first-order stationary limit point.
 
@@ -212,9 +212,9 @@ Under the isomorphism with $\mathbb{C}\oplus\mathbb{C}$ the product becomes $X^{
 
 | Symbol | Meaning |
 |---|---|
-| $M=M_0+M_1 i+M_2 j+M_3 ij$ | A reduced biquaternion matrix with the four real component matrices |
+| $M=M_0+M_1 i+M_2 i\vec u_{\mathrm r}+M_3(-\vec u_{\mathrm r})$ | A reduced biquaternion matrix with the four real component matrices |
 | $M\succeq0$, $\mathcal{C}_{+}^{m\times n}$ | The non-negative matrices, all four component matrices entrywise non-negative |
-| $M\in\mathcal{O}^{m\times n}$ | The structured matrices, $M=M_0+M_2j$ with $M_0,M_2\ge0$; the source's $\mathrm{RB}_{+j}$ |
+| $M\in\mathcal{O}^{m\times n}$ | The structured matrices, $M=M_0+M_2i\vec u_{\mathrm r}$ with $M_0,M_2\ge0$; the non-negative reduced-biquaternion cone (the source writes $\mathrm{RB}_{+}$ in the present basis) |
 | $WH$ | The product, of the components displayed in §*The Product Formula* |
 | $M^{\pm}=M_0\pm M_2+i(M_1\pm M_3)$ | The two idempotent components of a matrix, $\digamma_{\mathrm{map},\pm}(M)$ |
 | $\operatorname{rank}_{+}(X)$ | The non-negative reduced biquaternion rank, the least exact inner dimension |

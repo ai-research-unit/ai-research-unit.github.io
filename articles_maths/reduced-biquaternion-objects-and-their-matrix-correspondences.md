@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ of basis $1,i,j,ij$, with element $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ and idempotent coordinates $(Q_{+},Q_{-})=(Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown})$. The regular representation, developed in *Introduction to the $2\times2$ Matrix Element Representation of Reduced Biquaternions*, sends $\breve Q$ to the matrix of the left multiplication $L_{\breve Q}$ in the basis $1,j$,
+The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ of basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, with element $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ and idempotent coordinates $(Q_{+},Q_{-})=(Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown})$. The regular representation, developed in *Introduction to the $2\times2$ Matrix Element Representation of Reduced Biquaternions*, sends $\breve Q$ to the matrix of the left multiplication $L_{\breve Q}$ in the basis $1,\vec u_{\mathrm r}$,
 
 $$
 \mathsf{M}(\breve Q)=\begin{pmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\ Q_{\blacktriangledown}&Q_{\blacktriangle}\end{pmatrix},
@@ -16,7 +16,7 @@ The article owns the dictionary and the list of objects. The model and the map o
 
 ## The Element and Its Matrix
 
-**Proposition (the matrix of an element).** In the basis $1,j$ the matrix of the left multiplication by $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ is
+**Proposition (the matrix of an element).** In the basis $1,\vec u_{\mathrm r}$ the matrix of the left multiplication by $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ is
 
 $$
 \boxed{\;
@@ -24,7 +24,7 @@ $$
 \;},
 $$
 
-of trace $2Q_{\blacktriangle}$ and determinant $Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$; its eigenvalues are $Q_{\blacktriangle}+Q_{\blacktriangledown}=Q_{+}$ and $Q_{\blacktriangle}-Q_{\blacktriangledown}=Q_{-}$, with eigenvectors $1+j$ and $1-j$; and the change of basis to $(\Pi_+,\Pi_-)$ conjugates it to the diagonal form
+of trace $2Q_{\blacktriangle}$ and determinant $Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$; its eigenvalues are $Q_{\blacktriangle}+Q_{\blacktriangledown}=Q_{+}$ and $Q_{\blacktriangle}-Q_{\blacktriangledown}=Q_{-}$, with eigenvectors $1+i\vec u_{\mathrm r}$ and $1-i\vec u_{\mathrm r}$; and the change of basis to $(\Pi_+,\Pi_-)$ conjugates it to the diagonal form
 
 $$
 \boxed{\;
@@ -32,7 +32,7 @@ $$
 \;}.
 $$
 
-**Proof.** $L_{\breve Q}(1)=\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ and $L_{\breve Q}(j)=\breve Q j=Q_{\blacktriangledown}+Q_{\blacktriangle}j$, giving the two columns; the trace and the determinant are read from the matrix; the eigenvector $1+j$ has $L_{\breve Q}(1+j)=Q_{\blacktriangle}+Q_{\blacktriangledown}+(Q_{\blacktriangle}+Q_{\blacktriangledown})j=Q_{+}(1+j)$, and likewise $1-j$; the change of basis is the involution $\left(\begin{smallmatrix}1&1\\ 1&-1\end{smallmatrix}\right)$ up to the factor $\tfrac12$, and it diagonalises the matrix.
+**Proof.** $L_{\breve Q}(1)=\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ and $L_{\breve Q}(i\vec u_{\mathrm r})=\breve Q i\vec u_{\mathrm r}=Q_{\blacktriangledown}+Q_{\blacktriangle}i\vec u_{\mathrm r}$, giving the two columns; the trace and the determinant are read from the matrix; the eigenvector $1+i\vec u_{\mathrm r}$ has $L_{\breve Q}(1+i\vec u_{\mathrm r})=Q_{\blacktriangle}+Q_{\blacktriangledown}+(Q_{\blacktriangle}+Q_{\blacktriangledown})i\vec u_{\mathrm r}=Q_{+}(1+i\vec u_{\mathrm r})$, and likewise $1-i\vec u_{\mathrm r}$; the change of basis is the involution $\left(\begin{smallmatrix}1&1\\ 1&-1\end{smallmatrix}\right)$ up to the factor $\tfrac12$, and it diagonalises the matrix.
 
 **Corollary (the spectrum is the idempotent pair).** The spectrum of the element, that is of the operator $L_{\breve Q}$, is the pair $\{Q_{+},Q_{-}\}$ of its idempotent coordinates; the reduced norm is the determinant, $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}=\det\mathsf{M}(\breve Q)$; the scalar part is half the trace, $Q_{\blacktriangle}=\tfrac12\operatorname{tr}\mathsf{M}(\breve Q)$; and the spectral radius is $\max(|Q_{+}|,|Q_{-}|)$.
 
@@ -109,13 +109,13 @@ and $\langle \breve Q\rangle_{*}=\operatorname{Re}(Q_{+}\bar Q_{-})$, the real p
 
 ## Summary
 
-The matrix model of the reduced biquaternion algebra sends an element $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ to the two-by-two matrix $\left(\begin{smallmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\ Q_{\blacktriangledown}&Q_{\blacktriangle}\end{smallmatrix}\right)$, and the change of basis to the idempotents conjugates it to the diagonal matrix $\operatorname{diag}(Q_{+},Q_{-})$. The dictionary is then exact: the eigenvalues are the idempotent coordinates, the determinant is the reduced norm, half the trace is the scalar part, half the squared Frobenius norm is the topological norm, the indefinite norm is the real part of the Hermitian pairing of the eigenvalues, the idempotents are the matrix units, the zero divisors are the singular matrices, the invertibles are the invertible diagonal matrices, the norm-one group is their determinant-one part, the $*$-unitary group is the diagonal $*$-unitary group, a maximal torus of $\mathrm{U}(2)$, and the left and the right multiplications coincide because the model is diagonal. The coefficient conjugation, the tessarine sign and the star are the entrywise conjugation, the conjugation by the swap matrix and their composite. The two-sided multipliers span exactly the diagonal endomorphisms, of complex dimension two, where in the biquaternion model they span the whole endomorphism algebra, of complex dimension sixteen; the minimal ideals are one-dimensional and the algebra is a direct product of two fields, which are the two lines visible as the two coordinate lines of the diagonal model.
+The matrix model of the reduced biquaternion algebra sends an element $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ to the two-by-two matrix $\left(\begin{smallmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\ Q_{\blacktriangledown}&Q_{\blacktriangle}\end{smallmatrix}\right)$, and the change of basis to the idempotents conjugates it to the diagonal matrix $\operatorname{diag}(Q_{+},Q_{-})$. The dictionary is then exact: the eigenvalues are the idempotent coordinates, the determinant is the reduced norm, half the trace is the scalar part, half the squared Frobenius norm is the topological norm, the indefinite norm is the real part of the Hermitian pairing of the eigenvalues, the idempotents are the matrix units, the zero divisors are the singular matrices, the invertibles are the invertible diagonal matrices, the norm-one group is their determinant-one part, the $*$-unitary group is the diagonal $*$-unitary group, a maximal torus of $\mathrm{U}(2)$, and the left and the right multiplications coincide because the model is diagonal. The coefficient conjugation, the tessarine sign and the star are the entrywise conjugation, the conjugation by the swap matrix and their composite. The two-sided multipliers span exactly the diagonal endomorphisms, of complex dimension two, where in the biquaternion model they span the whole endomorphism algebra, of complex dimension sixteen; the minimal ideals are one-dimensional and the algebra is a direct product of two fields, which are the two lines visible as the two coordinate lines of the diagonal model.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\mathsf{M}(\breve Q)=\left(\begin{smallmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\ Q_{\blacktriangledown}&Q_{\blacktriangle}\end{smallmatrix}\right)$ | the matrix of the left multiplication in the basis $1,j$ |
+| $\mathsf{M}(\breve Q)=\left(\begin{smallmatrix}Q_{\blacktriangle}&Q_{\blacktriangledown}\\ Q_{\blacktriangledown}&Q_{\blacktriangle}\end{smallmatrix}\right)$ | the matrix of the left multiplication in the basis $1,\vec u_{\mathrm r}$ |
 | $\mathsf{M}_{\mathrm{d}}(\breve Q)=\operatorname{diag}(Q_{+},Q_{-})$ | its diagonal form in the idempotent basis |
 | $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$ | the eigenvalues, the idempotent coordinates |
 | $\det\mathsf{M}_{\mathrm{d}}(\breve Q)=Q_{+}Q_{-}=\langle \breve Q\rangle_{\mathrm{ts}}$ | the reduced norm |

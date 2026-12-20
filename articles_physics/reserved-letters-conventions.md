@@ -53,7 +53,7 @@ The glyph $i$ is the scalar imaginary and nothing else. It is the complex unit o
 
 The letter is never an index, because the index is the dotless $\imath$. The space index is $\imath$, the second one is $\jmath$, and the two are written with the dotless glyphs precisely so that a reader never has to ask whether $i$ in a subscript is the imaginary unit. A summation reads $\sum_{\imath}\varepsilon_{\imath}Q_{\imath}$, never $\sum_{\imath}$.
 
-The imaginary unit of a rotation sits in the exponential. A rotation enters the algebra as $\exp(i\theta)$, so the $i$ is a factor of the exponential and the angle stays real. The same letter carries the complex structure $J=L_{ie_t}$, written at capital size because it is a map and not a number. The split and reduced layers keep their own unit $j^{2}=+1$, and that glyph is never the scalar $i$.
+The imaginary unit of a rotation sits in the exponential. A rotation enters the algebra as $\exp(i\theta)$, so the $i$ is a factor of the exponential and the angle stays real. The same letter carries the complex structure $J=L_{ie_t}$, written at capital size because it is a map and not a number. The split-complex layer keeps its own hyperbolic unit $j^{2}=+1$, the reduced layer uses its declared axis $\vec u_{\mathrm r}$ with $\vec u_{\mathrm r}^{2}=-1$, and neither glyph is ever the scalar $i$.
 
 ### Speed of Light: $c_0$
 

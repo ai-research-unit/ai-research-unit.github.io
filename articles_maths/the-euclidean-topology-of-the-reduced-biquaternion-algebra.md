@@ -10,7 +10,7 @@ The Euclidean topology of the reduced biquaternion algebra is the topology of th
 
 **Theorem (the isometry).** The map
 $$
-\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}\mapsto(q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown})
+\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}\mapsto(q_{\blacktriangle},q'_{\blacktriangle},q_{\blacktriangledown},q'_{\blacktriangledown})
 $$
 is an isometry of $\mathbb{B}_{\mathrm{red}}$ with the norm $\lVert\cdot\rVert$ onto $\mathbb{R}^{4}$ with its standard Euclidean norm, and it is an isomorphism of real vector spaces.
 
@@ -78,7 +78,7 @@ $$
 $$
 is open and dense, and it is a topological group: the multiplication and the inversion are continuous.
 
-*Proof.* The group of invertibles is the complement of the closed zero-divisor set, hence open, and the set has empty interior, hence the group of invertibles is dense, by *Topology in the Space of Reduced Biquaternions*. The multiplication is continuous as a product in a topological algebra, and the inversion is continuous because it is given by $\breve Q^{-1}=(Q_{\blacktriangle}-jQ_{\blacktriangledown})/\langle \breve Q\rangle_{\mathrm{ts}}$ with $\langle \breve Q\rangle_{\mathrm{ts}}$ a continuous non-vanishing function, hence a continuous map.
+*Proof.* The group of invertibles is the complement of the closed zero-divisor set, hence open, and the set has empty interior, hence the group of invertibles is dense, by *Topology in the Space of Reduced Biquaternions*. The multiplication is continuous as a product in a topological algebra, and the inversion is continuous because it is given by $\breve Q^{-1}=(Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown})/\langle \breve Q\rangle_{\mathrm{ts}}$ with $\langle \breve Q\rangle_{\mathrm{ts}}$ a continuous non-vanishing function, hence a continuous map.
 
 **Theorem (the homeomorphism).** The group of invertibles is homeomorphic to
 $$
@@ -104,7 +104,7 @@ a compact three-dimensional manifold without boundary.
 
 **Theorem (the sphere is not closed under the multiplication).** The product of two elements of $S^{3}$ need not be in $S^{3}$; equivalently the norm is not multiplicative, and $S^{3}$ is not a subgroup of the group of invertibles.
 
-*Proof.* $\langle \breve Q_{1}\breve Q_{2}\rangle_{\mathrm{ts}*}=\langle \breve Q_{1}\rangle_{\mathrm{ts}*}\langle \breve Q_{2}\rangle_{\mathrm{ts}*}$ fails: for $\breve Q_{1}=\breve Q_{2}=\tfrac{1}{\sqrt2}(1+j)$ one has $\langle \breve Q\rangle_{\mathrm{ts}*}=\tfrac12(2)=1$ and $\breve Q^{2}=\tfrac12(1+j)^{2}=\tfrac12(2+2j)=1+j$ with $\langle \breve Q^{2}\rangle_{\mathrm{ts}*}=1+1=2\neq1$. So the product of two norm-one elements has norm $\sqrt2$ and is not unit.
+*Proof.* $\langle \breve Q_{1}\breve Q_{2}\rangle_{\mathrm{ts}*}=\langle \breve Q_{1}\rangle_{\mathrm{ts}*}\langle \breve Q_{2}\rangle_{\mathrm{ts}*}$ fails: for $\breve Q_{1}=\breve Q_{2}=\tfrac{1}{\sqrt2}(1+i\vec u_{\mathrm r})$ one has $\langle \breve Q\rangle_{\mathrm{ts}*}=\tfrac12(2)=1$ and $\breve Q^{2}=\tfrac12(1+i\vec u_{\mathrm r})^{2}=\tfrac12(2+2i\vec u_{\mathrm r})=1+i\vec u_{\mathrm r}$ with $\langle \breve Q^{2}\rangle_{\mathrm{ts}*}=1+1=2\neq1$. So the product of two norm-one elements has norm $\sqrt2$ and is not unit.
 
 **Theorem (the zero divisors on the sphere).** The sphere meets the zero-divisor set in the two circles
 $$
@@ -130,7 +130,7 @@ $$
 $$
 where $P_-=\mathbb{C}\Pi_-$ is the plane $\{Q_{\blacktriangle}+Q_{\blacktriangledown}=0\}$ and $P_+=\mathbb{C}\Pi_+$ is the plane $\{Q_{\blacktriangle}-Q_{\blacktriangledown}=0\}$, each a copy of $\mathbb{C}$, meeting only at the origin.
 
-*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}$ and a product of complex numbers vanishes exactly when one factor does; $\{Q_{+}=0\}$ is $\{Q_{\blacktriangle}=-Q_{\blacktriangledown}\}$, the set of $\breve Q=Q_{\blacktriangledown}(1-j)$ for $Q_{\blacktriangledown}\in\mathbb{C}$, a real two-dimensional subspace; similarly $\{Q_{-}=0\}=\{\breve Q=Q_{\blacktriangledown}(1+j)\}$; their intersection is $\{Q_{\blacktriangledown}(1-j)=Q_{\blacktriangledown}(1+j)\}$, which forces $Q_{\blacktriangledown}=0$.
+*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{+}Q_{-}$ and a product of complex numbers vanishes exactly when one factor does; $\{Q_{+}=0\}$ is $\{Q_{\blacktriangle}=-Q_{\blacktriangledown}\}$, the set of $\breve Q=Q_{\blacktriangledown}(1-i\vec u_{\mathrm r})$ for $Q_{\blacktriangledown}\in\mathbb{C}$, a real two-dimensional subspace; similarly $\{Q_{-}=0\}=\{\breve Q=Q_{\blacktriangledown}(1+i\vec u_{\mathrm r})\}$; their intersection is $\{Q_{\blacktriangledown}(1-i\vec u_{\mathrm r})=Q_{\blacktriangledown}(1+i\vec u_{\mathrm r})\}$, which forces $Q_{\blacktriangledown}=0$.
 
 **Theorem (the topological properties).** The set $\mathcal Z$ is closed, connected, path-connected, of empty interior and of Lebesgue measure zero; it is not compact; it is the boundary of the group of invertibles; and it is not a topological manifold at the origin, where it is a crossing of two planes.
 

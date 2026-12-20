@@ -8,7 +8,7 @@ $$
 \mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C},
 $$
 
-of basis $1,i,j,ij$ with $i^{2}=-1$, $j^{2}=+1$ and $ji=ij$, whose two complementary central idempotents are $\Pi_{\pm}=\tfrac12(1\pm j)$. An element is $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ with $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$ and $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$ complex, and it is the pair $(Q_{+},Q_{-})=(Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown})$ of its idempotent coordinates, $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$. An automorphism of the algebra is a bijective linear map preserving the multiplication and the unit; a derivation is a linear map satisfying the Leibniz rule $D(\breve Q_{1}\breve Q_{2})=D(\breve Q_{1})\breve Q_{2}+\breve Q_{1}D(\breve Q_{2})$. Both are structural invariants of the multiplication, and both are decided by one fact: the algebra is a direct product of two copies of the complex field, and it is not simple.
+of basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ with $i^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=+1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$, whose two complementary central idempotents are $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$. An element is $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ with $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$ and $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$ complex, and it is the pair $(Q_{+},Q_{-})=(Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown})$ of its idempotent coordinates, $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$. An automorphism of the algebra is a bijective linear map preserving the multiplication and the unit; a derivation is a linear map satisfying the Leibniz rule $D(\breve Q_{1}\breve Q_{2})=D(\breve Q_{1})\breve Q_{2}+\breve Q_{1}D(\breve Q_{2})$. Both are structural invariants of the multiplication, and both are decided by one fact: the algebra is a direct product of two copies of the complex field, and it is not simple.
 
 The biquaternion algebra exhibits the opposite behaviour, and the contrast organises the article. There the algebra is simple, so every derivation is inner and the automorphisms over $\mathbb{C}$ are the inner ones, a group of complex dimension three; the reduced biquaternion algebra has no nonzero derivation at all, and its automorphism group is finite of order eight. The reduction is the whole content: an automorphism must permute the two primitive idempotents, and then acts on each complex factor by an $\mathbb{R}$-algebra automorphism, of which there are two; a derivation annihilates the idempotents, and then acts on each factor by an $\mathbb{R}$-derivation of $\mathbb{C}$, of which there are none.
 
@@ -22,7 +22,7 @@ The article owns the structure of the automorphism group, its generators in the 
 
 **Proposition (the algebra is the direct product of its factors).** The map $\digamma_{\mathrm{map}}(\breve Q)=(Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown})$ is an isomorphism $\mathbb{B}_{\mathrm{red}}\to\mathbb{C}\oplus\mathbb{C}$ of $\mathbb{R}$-algebras and of $\mathbb{C}$-algebras, the product being componentwise.
 
-**Proof.** $\digamma_{\mathrm{map}}$ is $\mathbb{C}$-linear and bijective, and $\digamma_{\mathrm{map}}(\breve Q_{1}\breve Q_{2})=((Q_{1\blacktriangle}+Q_{1\blacktriangledown})(Q_{2\blacktriangle}+Q_{2\blacktriangledown}),(Q_{1\blacktriangle}-Q_{1\blacktriangledown})(Q_{2\blacktriangle}-Q_{2\blacktriangledown}))=\digamma_{\mathrm{map}}(\breve Q_{1})\digamma_{\mathrm{map}}(\breve Q_{2})$ by the multiplication rule $\breve Q_{1}\breve Q_{2}=(Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown})+(Q_{1\blacktriangle}Q_{2\blacktriangledown}+Q_{1\blacktriangledown}Q_{2\blacktriangle})j$.
+**Proof.** $\digamma_{\mathrm{map}}$ is $\mathbb{C}$-linear and bijective, and $\digamma_{\mathrm{map}}(\breve Q_{1}\breve Q_{2})=((Q_{1\blacktriangle}+Q_{1\blacktriangledown})(Q_{2\blacktriangle}+Q_{2\blacktriangledown}),(Q_{1\blacktriangle}-Q_{1\blacktriangledown})(Q_{2\blacktriangle}-Q_{2\blacktriangledown}))=\digamma_{\mathrm{map}}(\breve Q_{1})\digamma_{\mathrm{map}}(\breve Q_{2})$ by the multiplication rule $\breve Q_{1}\breve Q_{2}=(Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown})+(Q_{1\blacktriangle}Q_{2\blacktriangledown}+Q_{1\blacktriangledown}Q_{2\blacktriangle})i\vec u_{\mathrm r}$.
 
 **Corollary (the factors).** Every element is uniquely $Q_{+}\Pi_++Q_{-}\Pi_-$, the two lines $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$ are the two minimal two-sided ideals, they annihilate each other, and the algebra is semisimple but not simple.
 
@@ -54,18 +54,18 @@ $$
 \;},
 $$
 
-the **idempotent conjugation**, the **tessarine sign** and the **coefficient conjugation**, which in the basis $1,i,j,ij$ act as
+the **idempotent conjugation**, the **tessarine sign** and the **coefficient conjugation**, which in the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ act as
 
 $$
 \boxed{\;
-\tau: i\longmapsto -ij,\; j\longmapsto j,\; ij\longmapsto -i, \qquad
-{}_{\mathrm{ts}}: i\longmapsto i,\; j\longmapsto -j,\; ij\longmapsto -ij
+\tau: i\longmapsto +\vec u_{\mathrm r},\; i\vec u_{\mathrm r}\longmapsto i\vec u_{\mathrm r},\; -\vec u_{\mathrm r}\longmapsto -i, \qquad
+{}_{\mathrm{ts}}: i\longmapsto i,\; i\vec u_{\mathrm r}\longmapsto -i\vec u_{\mathrm r},\; -\vec u_{\mathrm r}\longmapsto +\vec u_{\mathrm r}
 \;},
 $$
 
-and $\bar{\cdot}:i\mapsto-i$, $j\mapsto j$, $ij\mapsto-ij$. The tessarine sign is the exchange of the two factors and the coefficient conjugation is the conjugation on both factors at once; their composite is the star ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$.
+and $\bar{\cdot}:i\mapsto-i$, $i\vec u_{\mathrm r}\mapsto i\vec u_{\mathrm r}$, $-\vec u_{\mathrm r}\mapsto+\vec u_{\mathrm r}$. The tessarine sign is the exchange of the two factors and the coefficient conjugation is the conjugation on both factors at once; their composite is the star ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$.
 
-**Proof.** Reading $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ gives $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$ and $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$, so conjugating $Q_{+}$ alone sends $Q_{\blacktriangle}$ to $\bar Q_{\blacktriangle}$ and $Q_{\blacktriangledown}$ to $Q_{\blacktriangledown}$, that is $i\mapsto-ij$ on the basis, while conjugating both sends $Q_{\blacktriangle}$ and $Q_{\blacktriangledown}$ to their conjugates, that is $i\mapsto-i$; the exchange sends $Q_{\blacktriangledown}$ to $-Q_{\blacktriangledown}$, that is $j\mapsto-j$. Direct substitution into the relations $i^{2}=-1$, $j^{2}=1$, $ji=ij$ verifies that each map preserves them.
+**Proof.** Reading $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ gives $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$ and $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$, so conjugating $Q_{+}$ alone sends $Q_{\blacktriangle}$ to $\bar Q_{\blacktriangle}$ and $Q_{\blacktriangledown}$ to $Q_{\blacktriangledown}$, that is $i\mapsto+\vec u_{\mathrm r}$ on the basis, while conjugating both sends $Q_{\blacktriangle}$ and $Q_{\blacktriangledown}$ to their conjugates, that is $i\mapsto-i$; the exchange sends $Q_{\blacktriangledown}$ to $-Q_{\blacktriangledown}$, that is $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$. Direct substitution into the relations $i^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=1$, $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$ verifies that each map preserves them.
 
 **Proposition (the group of involutions inside).** The three conjugations $\bar{\cdot}$, ${}_{\mathrm{ts}}$ and ${}^{*}$ are automorphisms, they generate the subgroup $\{1,\bar{\cdot},{}_{\mathrm{ts}},{}^{*}\}\cong(\mathbb{Z}/2)^{2}$ of the automorphism group, and the flat ${}^{\flat}=-{}^{*}$ is not an automorphism.
 
@@ -95,20 +95,20 @@ and $\bar{\cdot}:i\mapsto-i$, $j\mapsto j$, $ij\mapsto-ij$. The tessarine sign i
 
 ## Worked Examples
 
-**The eight automorphisms on the basis.** In the ordered basis $(1,i,j,ij)$ the eight maps have the following matrices over $\mathbb{R}$, where a factor $\pm1$ on a basis vector is read off the rules $i\mapsto\pm i$, $j\mapsto\pm j$, $ij\mapsto\pm ij$ with the two signs tied by the product:
+**The eight automorphisms on the basis.** In the ordered basis $(1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r})$ the eight maps have the following matrices over $\mathbb{R}$, where a factor $\pm1$ on a basis vector is read off the rules $i\mapsto\pm i$, $i\vec u_{\mathrm r}\mapsto\pm i\vec u_{\mathrm r}$, $-\vec u_{\mathrm r}\mapsto\mp \vec u_{\mathrm r}$ with the two signs tied by the product:
 
-| automorphism | $1$ | $i$ | $j$ | $ij$ |
+| automorphism | $1$ | $i$ | $i\vec u_{\mathrm r}$ | $-\vec u_{\mathrm r}$ |
 |---|---|---|---|---|
-| identity | $1$ | $i$ | $j$ | $ij$ |
-| $\bar{\cdot}$ (conjugate both factors) | $1$ | $-i$ | $j$ | $-ij$ |
-| ${}_{\mathrm{ts}}$ (exchange the factors) | $1$ | $i$ | $-j$ | $-ij$ |
-| ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$ | $1$ | $-i$ | $-j$ | $ij$ |
-| $\tau$ (conjugate the first factor) | $1$ | $-ij$ | $j$ | $-i$ |
-| $\tau\circ{}_{\mathrm{ts}}$ | $1$ | $-ij$ | $-j$ | $i$ |
-| $\tau\circ\bar{\cdot}$ (conjugate the second factor) | $1$ | $ij$ | $j$ | $i$ |
-| $\tau\circ\bar{\cdot}\circ{}_{\mathrm{ts}}$ | $1$ | $ij$ | $-j$ | $-i$ |
+| identity | $1$ | $i$ | $i\vec u_{\mathrm r}$ | $-\vec u_{\mathrm r}$ |
+| $\bar{\cdot}$ (conjugate both factors) | $1$ | $-i$ | $i\vec u_{\mathrm r}$ | $+\vec u_{\mathrm r}$ |
+| ${}_{\mathrm{ts}}$ (exchange the factors) | $1$ | $i$ | $-i\vec u_{\mathrm r}$ | $+\vec u_{\mathrm r}$ |
+| ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$ | $1$ | $-i$ | $-i\vec u_{\mathrm r}$ | $-\vec u_{\mathrm r}$ |
+| $\tau$ (conjugate the first factor) | $1$ | $+\vec u_{\mathrm r}$ | $i\vec u_{\mathrm r}$ | $-i$ |
+| $\tau\circ{}_{\mathrm{ts}}$ | $1$ | $+\vec u_{\mathrm r}$ | $-i\vec u_{\mathrm r}$ | $i$ |
+| $\tau\circ\bar{\cdot}$ (conjugate the second factor) | $1$ | $-\vec u_{\mathrm r}$ | $i\vec u_{\mathrm r}$ | $i$ |
+| $\tau\circ\bar{\cdot}\circ{}_{\mathrm{ts}}$ | $1$ | $-\vec u_{\mathrm r}$ | $-i\vec u_{\mathrm r}$ | $-i$ |
 
-**The two non-commuting involutions.** The product $\tau\circ{}_{\mathrm{ts}}$ sends $Q_{+}\Pi_++Q_{-}\Pi_-$ to $\bar Q_{-}\Pi_++Q_{+}\Pi_-$, and its square is the conjugation $\bar{\cdot}$ on both coordinates; hence $\tau\circ{}_{\mathrm{ts}}$ has order four while $\tau$ and ${}_{\mathrm{ts}}$ have order two, and the relations are those of the dihedral group. In the basis, $\tau\circ{}_{\mathrm{ts}}$ sends $i$ to $-ij$ and $ij$ to $i$, so on the ordered pair $(i,ij)$ it is the quarter turn $x\,i+y\,ij\mapsto y\,i-x\,ij$.
+**The two non-commuting involutions.** The product $\tau\circ{}_{\mathrm{ts}}$ sends $Q_{+}\Pi_++Q_{-}\Pi_-$ to $\bar Q_{-}\Pi_++Q_{+}\Pi_-$, and its square is the conjugation $\bar{\cdot}$ on both coordinates; hence $\tau\circ{}_{\mathrm{ts}}$ has order four while $\tau$ and ${}_{\mathrm{ts}}$ have order two, and the relations are those of the dihedral group. In the basis, $\tau\circ{}_{\mathrm{ts}}$ sends $i$ to $+\vec u_{\mathrm r}$ and $-\vec u_{\mathrm r}$ to $i$, so on the ordered pair $(i,-\vec u_{\mathrm r})$ it is the quarter turn $x\,i+y\,-\vec u_{\mathrm r}\mapsto y\,i-x\,-\vec u_{\mathrm r}$.
 
 **Verification.** The eight listed maps were checked to be multiplicative by recomputation on random elements of the algebra, and the subgroup they generate was computed and found to have order eight, non-abelian with two elements of order four; the linear system expressing the Leibniz rule for a derivation on the four basis elements, sixteen unknowns against the sixty-four equations, was solved exactly and found to have rank sixteen, so its solution space is $\{0\}$.
 
@@ -120,12 +120,12 @@ The reduced biquaternion algebra is the direct product $\mathbb{C}\Pi_+\oplus\ma
 
 | Symbol | Meaning |
 |---|---|
-| $\Pi_{\pm}=\tfrac12(1\pm j)$ | the two primitive idempotents, the coordinates of the direct product |
+| $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the two primitive idempotents, the coordinates of the direct product |
 | $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ | an element in idempotent coordinates, $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$ |
 | $\bar{\cdot}$ | the coefficient conjugation, the conjugation of both factors |
 | ${}_{\mathrm{ts}}$ | the tessarine sign, the exchange $Q_{+}\leftrightarrow Q_{-}$ of the two factors, $Q_{\blacktriangledown}\mapsto-Q_{\blacktriangledown}$ |
 | ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$ | the star, the conjugation of both coordinates |
-| $\tau$ | the idempotent conjugation $Q_{+}\Pi_++Q_{-}\Pi_-\mapsto\bar Q_{+}\Pi_++Q_{-}\Pi_-$, $i\mapsto-ij$ |
+| $\tau$ | the idempotent conjugation $Q_{+}\Pi_++Q_{-}\Pi_-\mapsto\bar Q_{+}\Pi_++Q_{-}\Pi_-$, $i\mapsto+\vec u_{\mathrm r}$ |
 | $\operatorname{Aut}_{\mathbb{R}}(\mathbb{B}_{\mathrm{red}})$ | the automorphism group over $\mathbb{R}$, dihedral of order eight |
 | $\operatorname{Aut}_{\mathbb{C}}(\mathbb{B}_{\mathrm{red}})$ | the automorphism group over $\mathbb{C}$, of order two, generated by ${}_{\mathrm{ts}}$ |
 | $\operatorname{Der}(\mathbb{B}_{\mathrm{red}})$ | the derivation space, $\{0\}$ over $\mathbb{R}$ and over $\mathbb{C}$ |

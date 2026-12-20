@@ -17,33 +17,33 @@ $$
 with entries $a_{i_1i_2i_3}\in\mathbb{B}_{\mathrm{red}}$. The set of these arrays is written ${\mathbb{B}_{\mathrm{red}}}^{n_1\times n_2\times n_3}$. The **order** is three and is carried by the type; the three **modes** have lengths $n_1,n_2,n_3$. The **horizontal**, **lateral** and **frontal** slices are
 
 $$
-A(i,:,:),\qquad A(:,j,:),\qquad A(:,:,k),
+A(i,:,:),\qquad A(:,i\vec u_{\mathrm r},:),\qquad A(:,:,k),
 $$
 
 and the frontal slice $A(:,:,k)$ is written $A^{(k)}$. A frontal slice is an $n_1\times n_2$ matrix over $\mathbb{B}_{\mathrm{red}}$; the tensor is the stack of its $n_3$ frontal slices.
 
-Each entry has a real four-coordinate form and two complex forms. With the basis $1,i,j,ij$ of *Reduced Biquaternion Space*,
+Each entry has a real four-coordinate form and two complex forms. With the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ of *Reduced Biquaternion Space*,
 
 $$
-a_{i_1i_2i_3}=a_{0,i_1i_2i_3}+a_{1,i_1i_2i_3}i+a_{2,i_1i_2i_3}j+a_{3,i_1i_2i_3}ij,
+a_{i_1i_2i_3}=a_{0,i_1i_2i_3}+a_{1,i_1i_2i_3}i+a_{2,i_1i_2i_3}i\vec u_{\mathrm r}+a_{3,i_1i_2i_3}(-\vec u_{\mathrm r}),
 $$
 
 with real coefficients. Collecting the coefficients gives four real tensors $A_0,A_1,A_2,A_3$ of the same shape,
 
 $$
-A=A_0+A_1i+A_2j+A_3ij.
+A=A_0+A_1i+A_2i\vec u_{\mathrm r}+A_3(-\vec u_{\mathrm r}).
 $$
 
 The split into a complex part and a hyperbolic part is
 
 $$
-A=A_{1,i}+jA_{j,k},\qquad A_{1,i}=A_0+A_1i,\qquad A_{j,k}=A_2+A_3i,
+A=A_{1,i}+i\vec u_{\mathrm r}A_{j,k},\qquad A_{1,i}=A_0+A_1i,\qquad A_{j,k}=A_2+A_3i,
 $$
 
-where $A_{1,i}$ and $A_{j,k}$ are complex tensors. The subscripts $1,i$ and $j,k$ name the units that build the two complex tensors; they are the notation of the source and are kept here. The idempotent form is
+where $A_{1,i}$ and $A_{j,k}$ are complex tensors. The subscripts $1,i$ and $i\vec u_{\mathrm r},k$ name the units that build the two complex tensors; they are the notation of the source and are kept here. The idempotent form is
 
 $$
-A=A_{(1)}\Pi_++A_{(2)}\Pi_-,\qquad \Pi_\pm=\tfrac12(1\pm j),
+A=A_{(1)}\Pi_++A_{(2)}\Pi_-,\qquad \Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r}),
 $$
 
 with
@@ -89,7 +89,7 @@ $$
 
 for $c\in\mathbb{B}_{\mathrm{red}}$. With these operations ${\mathbb{B}_{\mathrm{red}}}^{n_1\times n_2\times n_3}$ is a **free left module of rank $n_1n_2n_3$** over $\mathbb{B}_{\mathrm{red}}$, and also a free right module of the same rank because the algebra is commutative. Its real dimension is $4n_1n_2n_3$; its complex dimension is $2n_1n_2n_3$.
 
-A real basis is given by the arrays $E_{i_1i_2i_3}$, $iE_{i_1i_2i_3}$, $jE_{i_1i_2i_3}$, $ijE_{i_1i_2i_3}$, where $E_{i_1i_2i_3}$ has entry $1$ at $(i_1,i_2,i_3)$ and $0$ elsewhere. A complex basis is given by $E_{i_1i_2i_3}$ and $jE_{i_1i_2i_3}$, because $\mathbb{B}_{\mathrm{red}}$ is two-dimensional over $\mathbb{C}$ with basis $1,j$. The module is finite-dimensional over $\mathbb{R}$ and over $\mathbb{C}$, hence complete in the Frobenius norm below.
+A real basis is given by the arrays $E_{i_1i_2i_3}$, $iE_{i_1i_2i_3}$, $i\vec u_{\mathrm r}E_{i_1i_2i_3}$, $-\vec u_{\mathrm r}E_{i_1i_2i_3}$, where $E_{i_1i_2i_3}$ has entry $1$ at $(i_1,i_2,i_3)$ and $0$ elsewhere. A complex basis is given by $E_{i_1i_2i_3}$ and $i\vec u_{\mathrm r}E_{i_1i_2i_3}$, because $\mathbb{B}_{\mathrm{red}}$ is two-dimensional over $\mathbb{C}$ with basis $1,\vec u_{\mathrm r}$. The module is finite-dimensional over $\mathbb{R}$ and over $\mathbb{C}$, hence complete in the Frobenius norm below.
 
 **Remark (the matrix case).** For $n_3=1$ the tensor is an $n_1\times n_2$ matrix over $\mathbb{B}_{\mathrm{red}}$, and the frontal slice is the matrix itself. For $n_3\ge2$ the tensor is not a matrix: the $n_3$ frontal slices are matrices, and the product later couples them by a circular convolution. **The third mode is a mode of its own**, not a bookkeeping index for a family of matrices.
 
@@ -196,10 +196,10 @@ A third-order reduced biquaternion tensor is an array $A\in{\mathbb{B}_{\mathrm{
 | $\mathbb{B}_{\mathrm{red}}$ | The reduced biquaternions, $\mathbb{C}\otimes_{\mathbb R}\mathbb{C}$ |
 | $A\in{\mathbb{B}_{\mathrm{red}}}^{n_1\times n_2\times n_3}$ | A third-order reduced biquaternion tensor |
 | $A^{(k)}$ | The $k$-th frontal slice $A(:,:,k)$, an $n_1\times n_2$ matrix |
-| $A_0,A_1,A_2,A_3$ | The four real coefficient tensors, $A=A_0+A_1i+A_2j+A_3ij$ |
+| $A_0,A_1,A_2,A_3$ | The four real coefficient tensors, $A=A_0+A_1i+A_2i\vec u_{\mathrm r}+A_3(-\vec u_{\mathrm r})$ |
 | $A_{1,i},A_{j,k}$ | The complex tensors $A_0+A_1i$ and $A_2+A_3i$ |
 | $A_{(1)},A_{(2)}$ | The idempotent coordinates, $A=A_{(1)}\Pi_++A_{(2)}\Pi_-$ |
-| $\Pi_+,\Pi_-$ | The idempotents $\tfrac12(1\pm j)$ |
+| $\Pi_+,\Pi_-$ | The idempotents $\tfrac12(1\pm i\vec u_{\mathrm r})$ |
 | $A^{\mathsf T}$ | The frontal transpose, $(A^{\mathsf T})^{(k)}=(A^{(k)})^{\mathsf T}$ |
 | $A^{\mathsf H}$ | The conjugate transpose, with the slices $2,\dots,n_3$ reversed |
 | $\langle A\rangle_*^{1/2}$ | The Frobenius norm, the Euclidean norm of the real coordinates |

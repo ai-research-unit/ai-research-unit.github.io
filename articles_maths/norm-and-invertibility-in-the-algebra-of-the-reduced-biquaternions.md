@@ -34,15 +34,15 @@ The two arities of the letter are one object: with two arguments the form, with 
 $$
 \langle \breve Q\rangle=q_{\blacktriangle}^{2}-q'{}^{2}_{\blacktriangle}+q_{\blacktriangledown}^{2}-q'{}^{2}_{\blacktriangledown}+2i(q_{\blacktriangle}q'_{\blacktriangle}+q_{\blacktriangledown}q'_{\blacktriangledown}),
 $$
-so $\langle\cdot,\cdot\rangle$ is **complex-valued**, real exactly on the quadric $q_{\blacktriangle}q'_{\blacktriangle}+q_{\blacktriangledown}q'_{\blacktriangledown}=0$, which contains the real subalgebra $\mathbb{R}\{1,j\}$ and its translate $i\mathbb{R}\{1,j\}$; it is **homogeneous of degree two**, $\langle \lambda \breve Q\rangle=\lambda^{2}\langle \breve Q\rangle$ for $\lambda\in\mathbb{C}$, with the form of the same letter as its polarisation, $\langle \breve Q_{1}+\breve Q_{2}\rangle-\langle \breve Q_{1}\rangle-\langle \breve Q_{2}\rangle=2B(\breve Q_{1},\breve Q_{2})$.
+so $\langle\cdot,\cdot\rangle$ is **complex-valued**, real exactly on the quadric $q_{\blacktriangle}q'_{\blacktriangle}+q_{\blacktriangledown}q'_{\blacktriangledown}=0$, which contains the real subalgebra $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ and its translate $i\mathbb{R}\{1,i\vec u_{\mathrm r}\}$; it is **homogeneous of degree two**, $\langle \lambda \breve Q\rangle=\lambda^{2}\langle \breve Q\rangle$ for $\lambda\in\mathbb{C}$, with the form of the same letter as its polarisation, $\langle \breve Q_{1}+\breve Q_{2}\rangle-\langle \breve Q_{1}\rangle-\langle \breve Q_{2}\rangle=2B(\breve Q_{1},\breve Q_{2})$.
 
 *Proof.* $Q_{\blacktriangle}^{2}=(q_{\blacktriangle}^{2}-q'{}^{2}_{\blacktriangle})+2iq_{\blacktriangle}q'_{\blacktriangle}$ and $Q_{\blacktriangledown}^{2}=(q_{\blacktriangledown}^{2}-q'{}^{2}_{\blacktriangledown})+2iq_{\blacktriangledown}q'_{\blacktriangledown}$; adding gives the display. The reality set is where the imaginary part $2(q_{\blacktriangle}q'_{\blacktriangle}+q_{\blacktriangledown}q'_{\blacktriangledown})$ vanishes, the quadric $q_{\blacktriangle}q'_{\blacktriangle}+q_{\blacktriangledown}q'_{\blacktriangledown}=0$ of real dimension three, which contains the two real two-planes named. The homogeneity and the polarisation are the homogeneity and the polarisation of a quadratic form.
 
-**Theorem (the Gram matrix and the inertia).** On the complex basis $1,j$ the Gram matrix of $\langle\cdot,\cdot\rangle$ is $G_{B}=\operatorname{diag}(1,1)$; on the real basis $1,i,j,ij$ it is $\operatorname{diag}(1,-1,1,-1)$; the form is non-degenerate and its real inertia is $(2,2)$; its vanishing set is the **complex quadric** $\{\langle \breve Q\rangle=0\}$.
+**Theorem (the Gram matrix and the inertia).** On the complex basis $1,\vec u_{\mathrm r}$ the Gram matrix of $\langle\cdot,\cdot\rangle$ is $G_{B}=\operatorname{diag}(1,1)$; on the real basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ it is $\operatorname{diag}(1,-1,1,-1)$; the form is non-degenerate and its real inertia is $(2,2)$; its vanishing set is the **complex quadric** $\{\langle \breve Q\rangle=0\}$.
 
-*Proof.* $\langle 1,1\rangle=\langle j,j\rangle=1$ on the complex basis, since $j^{2}=1$; $\langle i,i\rangle=\mathrm{Sc}(i^{2})=-1$ and $\langle ij,ij\rangle=\mathrm{Sc}((ij)^{2})=-1$ on the real basis. The four diagonal entries being nonzero, the form is non-degenerate; two are positive and two negative, so the real inertia is $(2,2)$. The vanishing set is the complex quadric, a complex cone, and it is **not** the zero-divisor cone of the algebra.
+*Proof.* $\langle 1,1\rangle=\langle i\vec u_{\mathrm r},i\vec u_{\mathrm r}\rangle=1$ on the complex basis, since $(i\vec u_{\mathrm r})^{2}=1$; $\langle i,i\rangle=\mathrm{Sc}(i^{2})=-1$ and $\langle -\vec u_{\mathrm r},-\vec u_{\mathrm r}\rangle=\mathrm{Sc}(\vec u_{\mathrm r}^{2})=-1$ on the real basis. The four diagonal entries being nonzero, the form is non-degenerate; two are positive and two negative, so the real inertia is $(2,2)$. The vanishing set is the complex quadric, a complex cone, and it is **not** the zero-divisor cone of the algebra.
 
-**Corollary (the norm of a product of two elements).** $\langle \breve Q\rangle=Q_{\blacktriangle}^{2}+Q_{\blacktriangledown}^{2}$ vanishes exactly on the two complex lines $\mathbb{C}(1+ij)$ and $\mathbb{C}(1-ij)$, whose real forms are the planes $\mathbb{R}\{1+ij,\,i-j\}$ and $\mathbb{R}\{1-ij,\,i+j\}$, and it is not a sign of anything about invertibility; the next section proves the absence.
+**Corollary (the norm of a product of two elements).** $\langle \breve Q\rangle=Q_{\blacktriangle}^{2}+Q_{\blacktriangledown}^{2}$ vanishes exactly on the two complex lines $\mathbb{C}(1-\vec u_{\mathrm r})$ and $\mathbb{C}(1+\vec u_{\mathrm r})$, whose real forms are the planes $\mathbb{R}\{1-\vec u_{\mathrm r},\,i-i\vec u_{\mathrm r}\}$ and $\mathbb{R}\{1+\vec u_{\mathrm r},\,i+i\vec u_{\mathrm r}\}$, and it is not a sign of anything about invertibility; the next section proves the absence.
 
 ## The Algebraic Norm Is Not Multiplicative
 
@@ -69,15 +69,15 @@ The multiplication has zero divisors: $\Pi_+\Pi_-=0$ with $\Pi_+,\Pi_-$ nonzero.
 
 **The invertibility of the multiplication is decided by the reduced norm $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$, the determinant of the multiplication and the algebraic norm of the general tessarine bilinear product; an element is invertible exactly when $\langle \breve Q\rangle_{\mathrm{ts}}\neq0$.**
 
-**Theorem (the criterion).** For $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$,
+**Theorem (the criterion).** For $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$,
 $$
 \boxed{\;
 \breve Q\ \text{is invertible}\iff \langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}\neq0,\qquad
-\breve Q^{-1}=\frac{Q_{\blacktriangle}-jQ_{\blacktriangledown}}{Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}}=\frac{\breve Q_{\mathrm{ts}}}{\langle \breve Q\rangle_{\mathrm{ts}}}
+\breve Q^{-1}=\frac{Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown}}{Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}}=\frac{\breve Q_{\mathrm{ts}}}{\langle \breve Q\rangle_{\mathrm{ts}}}
 \;}.
 $$
 
-*Proof.* In the idempotent coordinates $\breve Q=(Q_{+},Q_{-})$, the multiplication is the componentwise product, so $\breve Q$ is invertible with inverse the pair of the inverses exactly when both coordinates are nonzero, that is when $(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=\langle \breve Q\rangle_{\mathrm{ts}}\neq0$. The inverse is then $((Q_{\blacktriangle}+Q_{\blacktriangledown})^{-1},(Q_{\blacktriangle}-Q_{\blacktriangledown})^{-1})$, which corresponds to the element $\tfrac12\bigl((Q_{\blacktriangle}+Q_{\blacktriangledown})^{-1}+(Q_{\blacktriangle}-Q_{\blacktriangledown})^{-1}\bigr)+\tfrac12\bigl((Q_{\blacktriangle}+Q_{\blacktriangledown})^{-1}-(Q_{\blacktriangle}-Q_{\blacktriangledown})^{-1}\bigr)j=\frac{Q_{\blacktriangle}-jQ_{\blacktriangledown}}{Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}}$, and the verification is $\breve Q(Q_{\blacktriangle}-jQ_{\blacktriangledown})=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$.
+*Proof.* In the idempotent coordinates $\breve Q=(Q_{+},Q_{-})$, the multiplication is the componentwise product, so $\breve Q$ is invertible with inverse the pair of the inverses exactly when both coordinates are nonzero, that is when $(Q_{\blacktriangle}+Q_{\blacktriangledown})(Q_{\blacktriangle}-Q_{\blacktriangledown})=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=\langle \breve Q\rangle_{\mathrm{ts}}\neq0$. The inverse is then $((Q_{\blacktriangle}+Q_{\blacktriangledown})^{-1},(Q_{\blacktriangle}-Q_{\blacktriangledown})^{-1})$, which corresponds to the element $\tfrac12\bigl((Q_{\blacktriangle}+Q_{\blacktriangledown})^{-1}+(Q_{\blacktriangle}-Q_{\blacktriangledown})^{-1}\bigr)+\tfrac12\bigl((Q_{\blacktriangle}+Q_{\blacktriangledown})^{-1}-(Q_{\blacktriangle}-Q_{\blacktriangledown})^{-1}\bigr)i\vec u_{\mathrm r}=\frac{Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown}}{Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}}$, and the verification is $\breve Q(Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown})=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$.
 
 **Theorem (multiplicativity).** The reduced norm is multiplicative under the multiplication,
 $$
@@ -95,7 +95,7 @@ and it is the determinant of the multiplication in the idempotent coordinates.
 
 **Theorem (the group of invertibles).** The group of invertibles is
 $$
-{\mathbb{B}_{\mathrm{red}}}^{\times}=\bigl\{\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}:Q_{\blacktriangle}+Q_{\blacktriangledown}\neq0\ \text{and}\ Q_{\blacktriangle}-Q_{\blacktriangledown}\neq0\bigr\}=\bigl\{\breve Q:\langle \breve Q\rangle_{\mathrm{ts}}\neq0\bigr\},
+{\mathbb{B}_{\mathrm{red}}}^{\times}=\bigl\{\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}:Q_{\blacktriangle}+Q_{\blacktriangledown}\neq0\ \text{and}\ Q_{\blacktriangle}-Q_{\blacktriangledown}\neq0\bigr\}=\bigl\{\breve Q:\langle \breve Q\rangle_{\mathrm{ts}}\neq0\bigr\},
 $$
 and it is isomorphic to $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ by the component map $\digamma_{\mathrm{map}}$.
 
@@ -115,9 +115,9 @@ $$
 \langle \breve Q\rangle\neq0\ \not\Longrightarrow\ \breve Q\ \text{invertible}.
 $$
 
-*Proof.* For the first implication, the element $\breve Q=1+ij$, of coordinates $Q_{\blacktriangle}=1$ and $Q_{\blacktriangledown}=i$, has $\langle \breve Q\rangle=Q_{\blacktriangle}^{2}+Q_{\blacktriangledown}^{2}=1+i^{2}=0$, and it is invertible: $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=1-i^{2}=2\neq0$, with inverse $\breve Q^{-1}=\tfrac12(1-ij)$, since $(1+ij)(1-ij)=1-(ij)^{2}=2$. So an invertible element has vanishing algebraic norm. For the second implication, the element $\breve Q=1+j$ has $\langle \breve Q\rangle=1^{2}+1^{2}=2\neq0$, and it is a zero divisor, $(1+j)(1-j)=1-j^{2}=0$, hence non-invertible while its algebraic norm does not vanish.
+*Proof.* For the first implication, the element $\breve Q=1-\vec u_{\mathrm r}$, of coordinates $Q_{\blacktriangle}=1$ and $Q_{\blacktriangledown}=i$, has $\langle \breve Q\rangle=Q_{\blacktriangle}^{2}+Q_{\blacktriangledown}^{2}=1+i^{2}=0$, and it is invertible: $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}=1-i^{2}=2\neq0$, with inverse $\breve Q^{-1}=\tfrac12(1+\vec u_{\mathrm r})$, since $(1-\vec u_{\mathrm r})(1+\vec u_{\mathrm r})=1-\vec u_{\mathrm r}^{2}=2$. So an invertible element has vanishing algebraic norm. For the second implication, the element $\breve Q=1+i\vec u_{\mathrm r}$ has $\langle \breve Q\rangle=1^{2}+1^{2}=2\neq0$, and it is a zero divisor, $(1+i\vec u_{\mathrm r})(1-i\vec u_{\mathrm r})=1-(i\vec u_{\mathrm r})^{2}=0$, hence non-invertible while its algebraic norm does not vanish.
 
-**Remark (the two witnesses).** The two witnesses are the two halves of the failure. The element $\breve Q=1+ij$ is invertible with vanishing algebraic norm, so the algebraic norm is not necessary for invertibility; the element $\breve Q=1+j$ is non-invertible with non-vanishing algebraic norm, so it is not sufficient either. The vanishing set of $\langle\cdot\rangle$ is the complex quadric and the zero-divisor set is the union of the two idempotent lines; the two curves meet only at the origin, and that is the geometric form of the absence.
+**Remark (the two witnesses).** The two witnesses are the two halves of the failure. The element $\breve Q=1-\vec u_{\mathrm r}$ is invertible with vanishing algebraic norm, so the algebraic norm is not necessary for invertibility; the element $\breve Q=1+i\vec u_{\mathrm r}$ is non-invertible with non-vanishing algebraic norm, so it is not sufficient either. The vanishing set of $\langle\cdot\rangle$ is the complex quadric and the zero-divisor set is the union of the two idempotent lines; the two curves meet only at the origin, and that is the geometric form of the absence.
 
 **Remark (what replaces the criterion).** The multiplication is not left without an invertibility theory: it is associative and unital, the criterion is the reduced norm $\langle \breve Q\rangle_{\mathrm{ts}}\neq0$, every element of the group of invertibles has an inverse, and the zero divisors are characterised in *Zero Divisors of the Algebra of the Reduced Biquaternions*. What the article records is that this theory is **not** read from the algebraic norm of the multiplication, which is the one algebraic norm the multiplication carries; the criterion is carried by a different quadratic form, the reduced norm $\langle\cdot\rangle_{\mathrm{ts}}$.
 
@@ -127,7 +127,7 @@ The general plain bilinear product carries one algebraic norm, the diagonal of i
 $$
 \langle \breve Q\rangle=\mathrm{Sc}\bigl(\breve Q \breve Q\bigr)=Q_{\blacktriangle}^{2}+Q_{\blacktriangledown}^{2},
 $$
-complex-valued, of Gram matrix $\operatorname{diag}(1,1)$ on the complex basis and $\operatorname{diag}(1,-1,1,-1)$ on the real basis, real inertia $(2,2)$, with the complex quadric as its vanishing set; it is **not multiplicative**, the pair $\breve Q_{1}=\Pi_+$, $\breve Q_{2}=\Pi_-$ separating the two sides, $\langle \Pi_+\Pi_-\rangle=0$ against $\langle \Pi_+\rangle\langle \Pi_-\rangle=\tfrac14$, and it **does not decide invertibility**, the unit $\breve Q=1+ij$ having $\langle \breve Q\rangle=0$ and the zero divisor $\breve Q=1+j$ having $\langle \breve Q\rangle=2$. The article records the absence.
+complex-valued, of Gram matrix $\operatorname{diag}(1,1)$ on the complex basis and $\operatorname{diag}(1,-1,1,-1)$ on the real basis, real inertia $(2,2)$, with the complex quadric as its vanishing set; it is **not multiplicative**, the pair $\breve Q_{1}=\Pi_+$, $\breve Q_{2}=\Pi_-$ separating the two sides, $\langle \Pi_+\Pi_-\rangle=0$ against $\langle \Pi_+\rangle\langle \Pi_-\rangle=\tfrac14$, and it **does not decide invertibility**, the unit $\breve Q=1-\vec u_{\mathrm r}$ having $\langle \breve Q\rangle=0$ and the zero divisor $\breve Q=1+i\vec u_{\mathrm r}$ having $\langle \breve Q\rangle=2$. The article records the absence.
 
 The multiplication is associative and unital, with the two-sided unit $1$ and a genuine group of invertibles, and it has zero divisors, $\Pi_+\Pi_-=0$. Its invertibility is decided by the **reduced norm**
 $$
@@ -137,7 +137,7 @@ which is multiplicative, $\langle \breve Q_{1}\breve Q_{2}\rangle_{\mathrm{ts}}=
 $$
 {\mathbb{B}_{\mathrm{red}}}^{\times}=\{\breve Q:\langle \breve Q\rangle_{\mathrm{ts}}\neq0\}\cong\mathbb{C}^{\times}\times\mathbb{C}^{\times},
 $$
-with inverse $\breve Q^{-1}=\langle \breve Q\rangle_{\mathrm{ts}}^{-1}(Q_{\blacktriangle}-jQ_{\blacktriangledown})$. The two forms $\langle\cdot,\cdot\rangle$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ are different bilinear forms on the same space; the algebra's own algebraic norm is $\langle\cdot\rangle$, and the criterion is $\langle\cdot\rangle_{\mathrm{ts}}$.
+with inverse $\breve Q^{-1}=\langle \breve Q\rangle_{\mathrm{ts}}^{-1}(Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown})$. The two forms $\langle\cdot,\cdot\rangle$ and $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ are different bilinear forms on the same space; the algebra's own algebraic norm is $\langle\cdot\rangle$, and the criterion is $\langle\cdot\rangle_{\mathrm{ts}}$.
 
 ## Summary of Notation
 
@@ -146,11 +146,11 @@ with inverse $\breve Q^{-1}=\langle \breve Q\rangle_{\mathrm{ts}}^{-1}(Q_{\black
 | $\langle \breve Q\rangle=Q_{\blacktriangle}^{2}+Q_{\blacktriangledown}^{2}$ | the algebraic norm of the multiplication, complex, not multiplicative |
 | $\langle \breve Q_{1},\breve Q_{2}\rangle=Q_{1\blacktriangle}Q_{2\blacktriangle}+Q_{1\blacktriangledown}Q_{2\blacktriangledown}$ | the general plain bilinear form |
 | $\langle \breve Q\rangle_{\mathrm{ts}}=Q_{\blacktriangle}^{2}-Q_{\blacktriangledown}^{2}$ | the reduced norm, the invertibility criterion, multiplicative |
-| $\breve Q^{-1}=\langle \breve Q\rangle_{\mathrm{ts}}^{-1}(Q_{\blacktriangle}-jQ_{\blacktriangledown})$ | the inverse of an invertible element |
+| $\breve Q^{-1}=\langle \breve Q\rangle_{\mathrm{ts}}^{-1}(Q_{\blacktriangle}-i\vec u_{\mathrm r}Q_{\blacktriangledown})$ | the inverse of an invertible element |
 | ${\mathbb{B}_{\mathrm{red}}}^{\times}\cong\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ | the group of invertibles |
 | $\{B=0\}$ | the complex quadric, the vanishing set of the algebraic norm |
 | $\{N=0\}$ | the two idempotent lines, the zero divisors |
-| $\breve Q=1+ij$ (unit, $\langle \breve Q\rangle=0$), $\breve Q=1+j$ (zero divisor, $\langle \breve Q\rangle=2$) | the two witnesses of the failure of the algebraic norm |
+| $\breve Q=1-\vec u_{\mathrm r}$ (unit, $\langle \breve Q\rangle=0$), $\breve Q=1+i\vec u_{\mathrm r}$ (zero divisor, $\langle \breve Q\rangle=2$) | the two witnesses of the failure of the algebraic norm |
 
 ## Further Reading
 

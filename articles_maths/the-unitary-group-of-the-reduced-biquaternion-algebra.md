@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ of basis $1,i,j,ij$, with idempotent coordinates $(Q_{+},Q_{-})=(Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown})$ and element $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$. Its star ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$ acts by $\breve Q^{*}=\bar Q_{\blacktriangle}-j\bar Q_{\blacktriangledown}$, that is by $(Q_{+},Q_{-})\mapsto(\bar Q_{-},\bar Q_{+})$, and it carries two Hermitian forms: the plain sesquilinear form
+The reduced biquaternion algebra is the commutative algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ of basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, with idempotent coordinates $(Q_{+},Q_{-})=(Q_{\blacktriangle}+Q_{\blacktriangledown},Q_{\blacktriangle}-Q_{\blacktriangledown})$ and element $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$. Its star ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$ acts by $\breve Q^{*}=\bar Q_{\blacktriangle}-i\vec u_{\mathrm r}\bar Q_{\blacktriangledown}$, that is by $(Q_{+},Q_{-})\mapsto(\bar Q_{-},\bar Q_{+})$, and it carries two Hermitian forms: the plain sesquilinear form
 
 $$
 \langle \breve Q_{1},\breve Q_{2}\rangle_{*}=\mathrm{Sc}(\breve Q_{1}\breve Q_{2}^{*})=Q_{1\blacktriangle}\bar Q_{2\blacktriangle}-Q_{1\blacktriangledown}\bar Q_{2\blacktriangledown},
@@ -74,7 +74,7 @@ which is the unit circle of the scalar line $\mathbb{C}=\mathbb{R}\{1,i\}$, the 
 
 **Proof.** The conditions $|p|=|q|=1$ and $q=\bar p^{-1}$ together give $q=p$, because $|p|=1$ makes $\bar p^{-1}=p$; an element of the intersection is therefore the complex scalar element $\breve Q=p$ with $|p|=1$.
 
-**Remark (the naming).** The definite form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is the form of the classical $*$-unitary condition $\breve Q_{\mathrm{ts},1}\breve Q_{1}^{*}=1$, and its $*$-unitary group is the compact torus; the indefinite form $\langle\cdot,\cdot\rangle_{*}$ is the form whose Hermitian pairing with the star is $\mathrm{Sc}(\breve Q_{1}\breve Q_{2}^{*})$, and its $*$-unitary group is the split group. In the biquaternion algebra the two roles fall differently, because there the form $\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ is definite and its $*$-unitary group is the compact $\mathrm{U}(2)$; the difference is a sign in the tessarine sign, which is the sign of the hyperbolic unit $j$.
+**Remark (the naming).** The definite form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is the form of the classical $*$-unitary condition $\breve Q_{\mathrm{ts},1}\breve Q_{1}^{*}=1$, and its $*$-unitary group is the compact torus; the indefinite form $\langle\cdot,\cdot\rangle_{*}$ is the form whose Hermitian pairing with the star is $\mathrm{Sc}(\breve Q_{1}\breve Q_{2}^{*})$, and its $*$-unitary group is the split group. In the biquaternion algebra the two roles fall differently, because there the form $\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ is definite and its $*$-unitary group is the compact $\mathrm{U}(2)$; the difference is a sign in the tessarine sign, which is the sign of the hyperbolic unit $i\vec u_{\mathrm r}$.
 
 ## The Retraction of the Group of Invertibles
 

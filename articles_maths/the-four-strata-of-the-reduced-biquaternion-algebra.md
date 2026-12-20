@@ -17,7 +17,7 @@ $$
 $$
 The first index is the reduced norm ($1$ regular, $0$ degenerate), and the second is the spectrum ($1$ regular, $0$ degenerate). The article proves that all four are nonempty, describes each, computes its dimension and closure, and shows that no stratum has a defective stratum. The spectral criterion is *Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra*; the comparison of the conditions is *Relations between the Reduced Norm and Spectral Regularity and Degeneracy*.
 
-**Notation.** The element is $\breve Q=Q_\blacktriangle+jQ_\blacktriangledown$ with $j^{2}=+1$, $ij=ji$ and $i^{2}=-1$; $\Pi_\pm=\tfrac12(1\pm j)$; $Q_\pm=Q_\blacktriangle\pm Q_\blacktriangledown$; and $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$. The algebra, the unit criterion and the zero divisors are *Reduced Biquaternion Space*, *Norm and Invertibility in the Algebra of the Reduced Biquaternions* and *Zero Divisors of the Algebra of the Reduced Biquaternions*.
+**Notation.** The element is $\breve Q=Q_\blacktriangle+i\vec u_{\mathrm r}Q_\blacktriangledown$ with $(i\vec u_{\mathrm r})^{2}=+1$, $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$ and $i^{2}=-1$; $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$; $Q_\pm=Q_\blacktriangle\pm Q_\blacktriangledown$; and $\breve Q=Q_+\Pi_+ +Q_-\Pi_-$. The algebra, the unit criterion and the zero divisors are *Reduced Biquaternion Space*, *Norm and Invertibility in the Algebra of the Reduced Biquaternions* and *Zero Divisors of the Algebra of the Reduced Biquaternions*.
 
 ## The Definition and the Partition
 
@@ -34,7 +34,7 @@ $$
 
 | stratum | $(Q_+,Q_-)$ | element |
 |---|---|---|
-| $\Sigma_{11}$ | $(1,2)$ | $\tfrac32-\tfrac12 j$ |
+| $\Sigma_{11}$ | $(1,2)$ | $\tfrac32-\tfrac12 i\vec u_{\mathrm r}$ |
 | $\Sigma_{01}$ | $(0,1)$ | $\Pi_-$ |
 | $\Sigma_{10}$ | $(1,1)$ | $1$ |
 | $\Sigma_{00}$ | $(0,0)$ | $0$ |
@@ -51,7 +51,7 @@ It is open and dense, connected, of complex dimension two and real dimension fou
 
 *Proof.* The complement is open. The three lines are closed of real codimension two and empty interior, so the complement is dense and connected, the complement of a closed subset of real codimension at least two in a connected manifold being connected. The complex dimension is two because the algebra has complex dimension two and the removed set has complex dimension one. The elements are invertible because both idempotent coordinates are nonzero, and the eigenvalues are distinct by the second condition. The spectral decomposition and the eigenbasis are those of *Spectral Regularity and Degeneracy in the Reduced Biquaternion Algebra*, §*The Spectral Criterion* and §*The Eigenspaces*.
 
-**Remark (generic but not closed under multiplication).** The complement of $\Sigma_{11}$ is a finite union of complex lines, so $\Sigma_{11}$ is the generic stratum. It is not closed under multiplication: the factors $\tfrac32-\tfrac12 j$ and $\tfrac32+\tfrac12 j$ lie in $\Sigma_{11}$, and their product is the scalar $2$, which lies in $\Sigma_{10}$.
+**Remark (generic but not closed under multiplication).** The complement of $\Sigma_{11}$ is a finite union of complex lines, so $\Sigma_{11}$ is the generic stratum. It is not closed under multiplication: the factors $\tfrac32-\tfrac12 i\vec u_{\mathrm r}$ and $\tfrac32+\tfrac12 i\vec u_{\mathrm r}$ lie in $\Sigma_{11}$, and their product is the scalar $2$, which lies in $\Sigma_{10}$.
 
 ## The stratum $\Sigma_{01}$: The Two Punctured Hyperplanes
 

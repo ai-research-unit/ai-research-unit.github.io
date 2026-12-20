@@ -4,7 +4,7 @@
 
 This article studies the continuous Fourier transform of a reduced biquaternion-valued function. The transform is defined by an algebra-valued kernel built from a root of minus one; because the idempotents commute with every element and the multiplication is commutative, the transform splits into the pair of the ordinary complex Fourier transforms of the two idempotent coordinates. The article records the kernel, the transform pair, the factorization, the convolution theorem, the relation to the differential operators, the vanishing-norm issue and the relation to the discrete transform. The treatment is purely mathematical.
 
-Throughout the element is $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ with $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$, $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$, the idempotent coordinates are $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$, and $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ with $\Pi_{\pm}=\tfrac12(1\pm j)$. The basis is $1,i,j,ij$ with $i^{2}=-1$, $j^{2}=+1$ and $ji=ij$. A signal is a function $f:\mathbb{R}\to\mathbb{B}_{\mathrm{red}}$, and the exponential is that of *Reduced Biquaternion Elementary Functions*.
+Throughout the element is $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ with $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$, $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$, the idempotent coordinates are $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$, and $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ with $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$. The basis is $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ with $i^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=+1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$. A signal is a function $f:\mathbb{R}\to\mathbb{B}_{\mathrm{red}}$, and the exponential is that of *Reduced Biquaternion Elementary Functions*.
 
 ## The Fourier Kernel
 
@@ -13,21 +13,21 @@ $$
 W(t,\omega)=\exp\bigl(-2\pi \rho\,\omega t\bigr),\qquad t,\omega\in\mathbb{R}.
 $$
 
-**Theorem (the roots and the closed form).** The roots of minus one are exactly $\pm i$ and $\pm ij$, the elements with both coordinates in $\{i,-i\}$. For such a $\rho$,
+**Theorem (the roots and the closed form).** The roots of minus one are exactly $\pm i$ and $\mp \vec u_{\mathrm r}$, the elements with both coordinates in $\{i,-i\}$. For such a $\rho$,
 $$
 W(t,\omega)=\cos(2\pi\omega t)-\rho\,\sin(2\pi\omega t),
 $$
-and $W(t,\omega)$ is of norm one, with $\langle W\rangle_{\mathrm{ts}*}=W\bar W=1$ and inverse $W^{-1}=\bar W=\cos(2\pi\omega t)+\rho\sin(2\pi\omega t)$; its multiplicative norm is $\langle W\rangle_{\mathrm{ts}}=1$ when $\rho=\pm ij$ and $\langle W\rangle_{\mathrm{ts}}=e^{-4\pi i\omega t}$ when $\rho=i$.
+and $W(t,\omega)$ is of norm one, with $\langle W\rangle_{\mathrm{ts}*}=W\bar W=1$ and inverse $W^{-1}=\bar W=\cos(2\pi\omega t)+\rho\sin(2\pi\omega t)$; its multiplicative norm is $\langle W\rangle_{\mathrm{ts}}=1$ when $\rho=\mp \vec u_{\mathrm r}$ and $\langle W\rangle_{\mathrm{ts}}=e^{-4\pi i\omega t}$ when $\rho=i$.
 
-*Proof.* An element $\rho=Q_{+}\Pi_++Q_{-}\Pi_-$ has $\rho^{2}=Q_{+}^{2}\Pi_++Q_{-}^{2}\Pi_-$, so $\rho^{2}=-1$ exactly when $Q_{+}^{2}=Q_{-}^{2}=-1$; the kernel has the closed form because $\rho^{2}=-1$ makes the exponential series the two trigonometric series; and $W\bar W=K(W)=\cos^{2}+\sin^{2}=1$, because $\rho\bar\rho=1$ and $\rho+\bar\rho=0$ for the two roots, so the inverse is $\bar W$; the multiplicative norm is $\langle W\rangle_{\mathrm{ts}}=W W_{\mathrm{ts}}$, which is $1$ for $\rho=\pm ij$ and $e^{-4\pi i\omega t}$ for $\rho=i$, the tessarine sign fixing $i$.
+*Proof.* An element $\rho=Q_{+}\Pi_++Q_{-}\Pi_-$ has $\rho^{2}=Q_{+}^{2}\Pi_++Q_{-}^{2}\Pi_-$, so $\rho^{2}=-1$ exactly when $Q_{+}^{2}=Q_{-}^{2}=-1$; the kernel has the closed form because $\rho^{2}=-1$ makes the exponential series the two trigonometric series; and $W\bar W=K(W)=\cos^{2}+\sin^{2}=1$, because $\rho\bar\rho=1$ and $\rho+\bar\rho=0$ for the two roots, so the inverse is $\bar W$; the multiplicative norm is $\langle W\rangle_{\mathrm{ts}}=W W_{\mathrm{ts}}$, which is $1$ for $\rho=\mp \vec u_{\mathrm r}$ and $e^{-4\pi i\omega t}$ for $\rho=i$, the tessarine sign fixing $i$.
 
 **Corollary (the kernel in the two coordinates).** With $\rho$ having coordinates $(w_{1},w_{2})$, both in $\{i,-i\}$, the kernel is
 $$
 W(t,\omega)=e^{-2\pi w_{1}\omega t}\Pi_++e^{-2\pi w_{2}\omega t}\Pi_-,
 $$
-so it is the same complex kernel in the two coordinates when $\rho=\pm i$ and the mutually conjugate kernels when $\rho=\pm ij$; it is invertible in either case.
+so it is the same complex kernel in the two coordinates when $\rho=\pm i$ and the mutually conjugate kernels when $\rho=\mp \vec u_{\mathrm r}$; it is invertible in either case.
 
-*Proof.* The exponential acts coefficientwise and the coordinates of $\rho$ are $w_{1},w_{2}$; for $\rho=i$ both are $i$, and for $\rho=ij$ they are $i$ and $-i$.
+*Proof.* The exponential acts coefficientwise and the coordinates of $\rho$ are $w_{1},w_{2}$; for $\rho=i$ both are $i$, and for $\rho=-\vec u_{\mathrm r}$ they are $i$ and $-i$.
 
 ## The Continuous Transform Pair
 
@@ -148,13 +148,13 @@ in the sense that the sum lies in the closed positive cone of the pairing, for e
 
 ## Summary
 
-The continuous Fourier transform of a reduced biquaternion signal is defined by the kernel $W(t,\omega)=\exp(-2\pi\rho\omega t)$ with $\rho$ a root of minus one, the roots being exactly $\pm i$ and $\pm ij$; the kernel has the closed form $\cos(2\pi\omega t)-\rho\sin(2\pi\omega t)$, is invertible with $\langle W\rangle_{\mathrm{ts}*}=1$, and is the ordinary complex kernel in each idempotent coordinate. The transform pair, the continuity and decay, the inversion and the Plancherel identity hold, the last being the sum of the two coordinate identities, and the transform factorizes into exactly two complex transforms. The convolution theorem holds for integrable signals, and the transform of a product is the convolution of the transforms. The derivative becomes multiplication by $2\pi\rho\omega$; the Euclidean Laplacian becomes the negative of the sum of the squared frequency variables; and the Cauchy–Riemann operator becomes the pair of its two symbols, so the Fourier transform of a regular function is supported in the union of the two characteristic two-planes, a regular function of compact support being zero. The vanishing-norm issue is the failure of deconvolution at the zero-divisor frequencies, and the discrete transform is the periodisation of the continuous one under the Poisson summation in each coordinate. The transform of a finite positive measure is positive definite and the Bochner theorem holds coordinatewise, with the Hermitian pairing of the two factors, unlike the biquaternion case where the definiteness fails. Against the split biquaternion case, where the transform is the pair of the quaternion transforms and the non-commutativity survives in the kernel product, the reduced biquaternion transform is the purely commutative pair of the complex transforms.
+The continuous Fourier transform of a reduced biquaternion signal is defined by the kernel $W(t,\omega)=\exp(-2\pi\rho\omega t)$ with $\rho$ a root of minus one, the roots being exactly $\pm i$ and $\mp \vec u_{\mathrm r}$; the kernel has the closed form $\cos(2\pi\omega t)-\rho\sin(2\pi\omega t)$, is invertible with $\langle W\rangle_{\mathrm{ts}*}=1$, and is the ordinary complex kernel in each idempotent coordinate. The transform pair, the continuity and decay, the inversion and the Plancherel identity hold, the last being the sum of the two coordinate identities, and the transform factorizes into exactly two complex transforms. The convolution theorem holds for integrable signals, and the transform of a product is the convolution of the transforms. The derivative becomes multiplication by $2\pi\rho\omega$; the Euclidean Laplacian becomes the negative of the sum of the squared frequency variables; and the Cauchy–Riemann operator becomes the pair of its two symbols, so the Fourier transform of a regular function is supported in the union of the two characteristic two-planes, a regular function of compact support being zero. The vanishing-norm issue is the failure of deconvolution at the zero-divisor frequencies, and the discrete transform is the periodisation of the continuous one under the Poisson summation in each coordinate. The transform of a finite positive measure is positive definite and the Bochner theorem holds coordinatewise, with the Hermitian pairing of the two factors, unlike the biquaternion case where the definiteness fails. Against the split biquaternion case, where the transform is the pair of the quaternion transforms and the non-commutativity survives in the kernel product, the reduced biquaternion transform is the purely commutative pair of the complex transforms.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\rho$ | Root of minus one, one of $\pm i,\pm ij$ |
+| $\rho$ | Root of minus one, one of $\pm i,\mp \vec u_{\mathrm r}$ |
 | $W(t,\omega)=\exp(-2\pi\rho\omega t)$ | Continuous Fourier kernel |
 | $\hat f(\omega)=\int_{\mathbb{R}}f(t)W(t,\omega)\mathrm{d}t$ | Fourier transform |
 | $f(t)=\int_{\mathbb{R}}\hat f(\omega)\overline{W(t,\omega)}\mathrm{d}\omega$ | Inversion |

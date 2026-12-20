@@ -90,11 +90,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/algebra-and-element-conventions.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/product-and-form-conventions.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/norm-and-pairing-conventions.html</loc>
@@ -118,7 +118,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/index-and-notation-conventions.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/physics-units-and-the-original-planck-units.html</loc>
@@ -130,7 +130,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/reserved-letters-conventions.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/conceptual-conventions.html</loc>
@@ -5450,7 +5450,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/algebra-and-element-conventions_simplified.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/product-and-form-conventions_simplified.html</loc>
@@ -5478,7 +5478,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/index-and-notation-conventions_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/physics-units-and-the-original-planck-units_simplified.html</loc>
@@ -5490,7 +5490,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/reserved-letters-conventions_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/conceptual-conventions_simplified.html</loc>
@@ -10742,15 +10742,15 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/algebra-and-element-conventions.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/product-and-form-conventions.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/norm-and-unitary-conventions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/special-element-and-peirce-conventions.html</loc>
@@ -10774,11 +10774,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/index-and-notation-conventions.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reserved-letters-conventions.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/sets-functions-and-relations.html</loc>
@@ -17073,6 +17073,78 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-real-vector-space-r2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-subspaces-of-r2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-dual-pairing-and-the-adjoint-on-r2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-bilinear-and-quadratic-forms-on-r2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-alternating-forms-the-determinant-and-the-oriented-area-on-r2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-endomorphisms-of-r2-and-their-canonical-forms.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-involutions-of-r2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-tensor-powers-on-r2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-exterior-powers-on-r2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-matrix-groups-on-r2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-topology-of-r2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-unit-circle-s1.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-double-cover-s1-to-rp1.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-compactifications-of-r2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/fourier-analysis-on-r2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/differential-calculus-on-r2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-euclidean-plane.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-lorentzian-plane.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/split-complex-algebra.html</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
@@ -17238,7 +17310,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/split-complex-elementary-functions.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/split-complex-higher-special-functions.html</loc>
@@ -17346,7 +17418,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/m2r-triangular-representation.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/m2r-triangular-representation-operators.html</loc>
@@ -17399,6 +17471,158 @@
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-dual-number-iterated-function-systems.html</loc>
     <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-real-vector-space-r3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-subspaces-of-r3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-dual-pairing-and-the-adjoint-on-r3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-bilinear-and-quadratic-forms-on-r3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-alternating-forms-the-volume-form-and-the-cross-product-on-r3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-endomorphisms-of-r3-and-their-canonical-forms.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-lie-algebra-so3-and-its-identification-with-r3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-involutions-of-r3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-tensor-powers-on-r3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-exterior-powers-on-r3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-matrix-groups-on-r3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-topology-of-r3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-unit-sphere-s2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-compactifications-of-r3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/fourier-analysis-on-r3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/differential-calculus-on-r3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-rotations-of-r3-and-the-axis-angle-form.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-euclidean-space-r3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-lorentzian-space-r21.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-real-vector-space-r4.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-subspaces-of-r4.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-dual-pairing-and-the-adjoint-on-r4.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-bilinear-and-quadratic-forms-on-r4.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-exterior-square-of-r4-the-plucker-form-and-the-klein-quadric.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-alternating-forms-the-hodge-star-and-the-self-dual-split-on-r4.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-endomorphisms-of-r4-and-their-canonical-forms.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-involutions-of-r4.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-tensor-powers-on-r4.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-exterior-powers-on-r4.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-matrix-groups-on-r4.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-topology-of-r4.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-unit-sphere-s3-and-the-hopf-fibration-s3-to-s2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-compactifications-of-r4.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/fourier-analysis-on-r4.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/differential-calculus-on-r4.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-euclidean-metric-on-r4.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-lorentzian-metric-on-r31.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-self-dual-and-anti-self-dual-geometry-of-r4.html</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/quaternion-algebra.html</loc>
@@ -18501,32 +18725,132 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/duo-complex-numbers.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-complex-two-dimensional-space.html</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-realification-of-c2.html</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-three-canonical-forms-on-c2.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-complex-structure-j-on-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-subspaces-of-c2.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-dual-of-c2-and-the-sesquilinear-pairing.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-realification-of-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-endomorphisms-of-c2.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-antilinear-maps-on-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-sesquilinear-forms-on-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-adjoint-and-the-spectral-theorem-on-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-singular-value-decomposition-of-the-operators-on-c2.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-tensor-square-of-c2.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-exterior-square-and-the-symplectic-form-on-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-classical-groups-of-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-lie-algebra-of-the-endomorphisms-of-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/c2-as-the-defining-representation-of-m2c.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-topology-of-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-compactifications-of-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-unit-sphere-and-the-hopf-fibration.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-grassmannians-of-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/analysis-on-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-ball-and-the-bicylinder-in-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-dbar-problem-and-the-bochner-martinelli-integral-on-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/harmonic-analysis-on-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-flat-kahler-structure-of-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-complex-projective-space-cp1.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-affine-and-polynomial-automorphisms-of-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-quadrics-of-c2-and-the-segre-embedding.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-polynomial-maps-of-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/duo-complex-numbers.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-three-canonical-forms-on-c2.html</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-three-forms-on-the-square-of-two-qubits.html</loc>
@@ -18534,379 +18858,455 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/m2c-defining-representation.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/m2c-defining-representation-products-forms-norms.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/m2c-defining-representation-operators.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-topology-of-c2.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-compactifications-of-c2.html</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-unit-sphere-and-the-hopf-fibration.html</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/analysis-on-c2.html</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-ball-and-the-bicylinder-in-c2.html</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-dbar-problem-and-the-bochner-martinelli-integral-on-c2.html</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/harmonic-analysis-on-c2.html</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-flat-kahler-structure-of-c2.html</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c2.html</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-classical-groups-of-c2.html</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-affine-and-polynomial-automorphisms-of-c2.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-henon-maps.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternion-space.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternions-as-a-vector-space-over-r-and-c.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-two-involutions-and-the-group-of-involutions.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-four-products-their-forms-and-their-algebraic-norms.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-non-negative-cone-and-the-coordinatewise-order-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/introduction-to-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-specificities-of-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/square-roots-of-one-and-the-idempotents-of-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/square-roots-of-zero-and-the-nilpotents-of-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/square-roots-of-a-general-element-in-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/ideals-and-peirce-decomposition-of-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-peirce-decomposition-of-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-peirce-basis-of-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/spinors-as-peirce-coordinates-in-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-forms-of-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/norm-and-invertibility-in-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-group-of-invertibles-of-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/zero-divisors-of-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/annihilators-of-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/modulus-unit-polar-decomposition-of-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/rational-chart-polar-decomposition-of-reduced-biquaternions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/spectral-regularity-and-degeneracy-in-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/worked-examples-of-eigenbasis-of-a-reduced-biquaternion.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/relations-between-the-reduced-norm-and-spectral-regularity-and-degeneracy.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-four-strata-of-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/introduction-to-the-remarkable-subspaces.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/decompositions-along-the-remarkable-subspaces.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/comparison-of-the-remarkable-subspaces.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/introduction-to-reduced-biquaternion-linear-representations.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-four-vector-element-representation-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternion-algebraic-presentations.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/m2c-reduced-representation.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/m2c-reduced-representation-operators.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/topology-in-the-space-of-reduced-biquaternions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-euclidean-topology-of-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/topology-and-metric-for-each-of-the-operations.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternion-analysis.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternion-regular-functions.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternion-spectral-theory.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternion-integration.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternion-elementary-functions.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternion-higher-special-functions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternion-lie-group-and-exponential-structure.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternion-discrete-harmonic-analysis.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternion-continuous-harmonic-analysis.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/fueter-theory-for-reduced-biquaternions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/polar-decomposition-of-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/worked-examples-of-polar-decomposition-of-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/relations-between-polar-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/worked-examples-of-polar-decomposition-with-eigenbasis-of-reduced-biquaternions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternion-rotations-and-lorentz-transformations.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternion-automorphisms-and-derivations.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-null-quadric-and-its-projective-geometry.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternion-versors-and-the-orthogonal-group.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-unitary-group-of-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternions-and-hyperbolic-geometry.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternion-objects-and-their-matrix-correspondences.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternion-spin-geometry.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-reduced-biquaternion-quadratic-map-and-its-julia-sets.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-idempotent-decomposition-and-the-split-fractal-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-slices-of-the-reduced-biquaternion-julia-sets.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-reduced-biquaternion-iterated-function-systems.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-reduced-biquaternion-mandelbrot-set-and-the-connectedness-locus.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-hausdorff-dimension-of-the-reduced-biquaternion-julia-sets.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/least-squares-and-total-least-squares-over-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/matrix-equations-and-structured-solutions-over-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/hermitian-solutions-of-the-pair-matrix-equation-over-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/non-negative-matrix-factorization-over-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/reduced-biquaternion-tensors-as-a-vector-space.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-einstein-product-of-reduced-biquaternion-tensors.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-t-product-of-reduced-biquaternion-tensors.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-singular-value-decomposition-of-a-reduced-biquaternion-tensor.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/eigenvalues-and-eigentensors-of-a-reduced-biquaternion-tensor-and-the-gershgorin-theorem.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-moore-penrose-inverse-of-a-reduced-biquaternion-tensor.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/tensor-equations-over-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-rank-of-a-reduced-biquaternion-tensor-and-its-low-rank-approximation.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/zero-divisors-of-the-reduced-biquaternion-tensor-algebra.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/color-video-compression-and-deblurring-with-reduced-biquaternion-tensors.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-complex-three-dimensional-space.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-complex-structure-j-on-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-subspaces-of-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-dual-of-c3-and-the-sesquilinear-pairing.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-realification-of-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-endomorphisms-of-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-antilinear-maps-on-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-sesquilinear-forms-on-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-adjoint-and-the-spectral-theorem-on-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-singular-value-decomposition-of-the-operators-on-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-tensor-square-of-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-exterior-algebra-and-the-cross-product-on-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-classical-groups-of-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-lie-algebra-of-the-endomorphisms-of-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/c3-as-the-defining-representation-of-m3c.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-topology-of-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-compactifications-of-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-unit-sphere-and-the-hopf-fibration-on-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-grassmannians-of-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/analysis-on-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-ball-and-the-bicylinder-in-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-dbar-problem-and-the-bochner-martinelli-integral-on-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/harmonic-analysis-on-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-flat-kahler-structure-of-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-complex-projective-space-cp2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-affine-and-polynomial-automorphisms-of-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-quadrics-of-c3-and-the-segre-embedding.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-polynomial-maps-of-c3.html</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-complex-four-dimensional-space.html</loc>
@@ -19862,7 +20262,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/biquaternion-elementary-functions.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/biquaternion-higher-special-functions.html</loc>
@@ -21642,7 +22042,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-eight-algebras-compared.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/comparison-of-the-algebras.html</loc>
@@ -21650,7 +22050,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/comparison-of-norms-and-invertibility.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/comparison-of-subspaces-and-involutions.html</loc>
@@ -21697,12 +22097,120 @@
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/duo-complex-analysis.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/duo-complex-automorphisms-and-derivations.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/duo-complex-exponential-and-lie-group-structure.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/duo-complex-topology.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-absence-of-a-complex-structure-on-r3.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-algebra-axioms-of-the-duo-complex-algebra.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-associative-bilinear-forms-and-the-dual-of-the-duo-complex-algebra.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-compactifications-of-rn.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-complex-structures-on-r2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-complex-structures-on-r4-and-the-quaternionic-triple.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-duo-complex-quadratic-family-and-its-filled-julia-sets.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-element-and-the-multiplication-of-the-duo-complex-algebra.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-euclidean-and-lorentzian-metrics-on-r4.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-four-algebraic-norms-of-the-biquaternions.html</loc>
     <lastmod>2026-12-19</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-ideals-and-the-nilradical-of-the-duo-complex-algebra.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-idempotents-the-nilpotents-and-the-zero-divisors-of-the-duo-complex-algebra.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-involutions-of-rn-and-their-fixed-spaces.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-n-dimensional-real-vector-space.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-non-semisimple-four-dimensional-real-algebras.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-operators-of-the-duo-complex-algebra.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-peirce-carrier-as-an-algebra.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-quaternion-and-split-quaternion-structures-on-r4.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-representations-and-modules-of-the-duo-complex-algebra.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-subspaces-of-rn.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-three-two-dimensional-associative-algebra-structures-on-r2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-topology-of-rn.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-unitisation-and-the-matrix-model-of-the-duo-complex-algebra.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/worked-examples-in-the-duo-complex-algebra.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit-github-io.onrender.com/maths.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/physics.html</loc>
@@ -21714,6 +22222,6 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/site_map.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
 </urlset>

@@ -44,7 +44,7 @@ A graded split of a column requires two columns of the same row, one for each si
 
 ## No Half-Angle
 
-The family is a single unordered pair, with no continuous parameter: the only nontrivial idempotents are $\Pi_{+}$ and $\Pi_{-}$, and the only symmetry is $j\mapsto-j$. There is no path of families, no torus of rescalings and no lift to a double cover. A half-angle has no place in this layer.
+The family is a single unordered pair, with no continuous parameter: the only nontrivial idempotents are $\Pi_{+}$ and $\Pi_{-}$, and the only symmetry is $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$. There is no path of families, no torus of rescalings and no lift to a double cover. A half-angle has no place in this layer.
 
 ## What a Spinor Is Not
 

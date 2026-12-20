@@ -21,29 +21,29 @@ is a bijection from the roots of $+1$ onto the idempotents, with inverse $H^{-1}
 **The results.** The roots of $+1$ are exactly the four elements
 
 $$
-1,\qquad -1,\qquad j,\qquad -j,
+1,\qquad -1,\qquad i\vec u_{\mathrm r},\qquad -i\vec u_{\mathrm r},
 $$
 
-and there are no others. The two **trivial roots** $\pm1$ give the trivial idempotents $1$ and $0$; the two **non-trivial roots** $\pm j$ give the standard idempotents
+and there are no others. The two **trivial roots** $\pm1$ give the trivial idempotents $1$ and $0$; the two **non-trivial roots** $\pm i\vec u_{\mathrm r}$ give the standard idempotents
 
 $$
-\Pi_{\pm}=\tfrac12(1\pm j).
+\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r}).
 $$
 
-The trivial idempotents are Hermitian, fixed by the star; the standard idempotents are non-Hermitian, exchanged by it. Every idempotent is one of the four $0,1,\Pi_{+},\Pi_{-}$; there are no positive-dimensional families, because the root equation reduces to the two complex equations $Ζ_{+}^{2}=1$ and $Ζ_{-}^{2}=1$, each with two solutions, hence four roots. The roots of $+1$ form the four-element group $(\mathbb{Z}/2\mathbb{Z})^{2}$ under multiplication, and every root is invertible. The roots of $-1$ are the four elements $\pm i$ and $\pm ij$, the roots of $+1$ multiplied by $i$; they are not the roots of $+1$.
+The trivial idempotents are Hermitian, fixed by the star; the standard idempotents are non-Hermitian, exchanged by it. Every idempotent is one of the four $0,1,\Pi_{+},\Pi_{-}$; there are no positive-dimensional families, because the root equation reduces to the two complex equations $Ζ_{+}^{2}=1$ and $Ζ_{-}^{2}=1$, each with two solutions, hence four roots. The roots of $+1$ form the four-element group $(\mathbb{Z}/2\mathbb{Z})^{2}$ under multiplication, and every root is invertible. The roots of $-1$ are the four elements $\pm i$ and $\mp \vec u_{\mathrm r}$, the roots of $+1$ multiplied by $i$; they are not the roots of $+1$.
 
 The following table collects the results at a glance.
 
 | Item | Result | Size |
 |---|---|---|
-| Roots of $+1$ | $1,-1,j,-j$ | four elements |
-| Roots of $-1$ | $i,-i,ij,-ij$ | four elements |
+| Roots of $+1$ | $1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}$ | four elements |
+| Roots of $-1$ | $i,-i,-\vec u_{\mathrm r},+\vec u_{\mathrm r}$ | four elements |
 | Root set | group $(\mathbb{Z}/2\mathbb{Z})^{2}$ | four elements |
 | Idempotents | $0,1,\Pi_{+},\Pi_{-}$ | four elements |
 | Hermitian idempotents | $0,1$, the star fixing them | two elements |
 | Non-Hermitian idempotents | $\Pi_{+},\Pi_{-}$, the star exchanging them | two elements |
 | Halving map | bijection $H(Ζ)=\tfrac12(1+Ζ)$ | two-to-one on unordered pairs |
-| Standard pair | $\Pi_{\pm}=\tfrac12(1\pm j)$, central, primitive, complete and orthogonal | two elements |
+| Standard pair | $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$, central, primitive, complete and orthogonal | two elements |
 | Zero divisors | the non-trivial idempotents and their nonzero complex multiples | two lines |
 | Involutions | the tessarine sign and the star exchange $\Pi_{+}$ and $\Pi_{-}$; the bar fixes both; the flat sends each to the negative of the other | four involutions |
 
@@ -53,7 +53,7 @@ The equations name a product, so the roots and the idempotents are relative to i
 
 ## The Roots of One
 
-**The roots of $+1$ are exactly $\pm1$ and $\pm j$; there are no others.**
+**The roots of $+1$ are exactly $\pm1$ and $\pm i\vec u_{\mathrm r}$; there are no others.**
 
 A **root of $+1$** is an element $Ζ\in\mathbb{B}_{\mathrm{red}}$ with $Ζ^{2}=1$, the square being the one of the general plain bilinear product.
 
@@ -86,13 +86,13 @@ The two equations are collected in the table.
 
 There is no coupling between the two coordinates: the root problem splits into two independent one-dimensional root problems over $\mathbb{C}$, each with the two solutions $\pm1$. The four combinations are the four roots.
 
-**Remark (the coordinate form).** In the basis $1,j$ the same equations read
+**Remark (the coordinate form).** In the basis $1,\vec u_{\mathrm r}$ the same equations read
 
 $$
 Ζ_{\blacktriangle}^{2}+Ζ_{\blacktriangledown}^{2}=1,\qquad 2Ζ_{\blacktriangle}Ζ_{\blacktriangledown}=0,
 $$
 
-because $Ζ^{2}=(Ζ_{\blacktriangle}^{2}+Ζ_{\blacktriangledown}^{2})+2Ζ_{\blacktriangle}Ζ_{\blacktriangledown}j$. Over $\mathbb{C}$ the second equation forces $Ζ_{\blacktriangle}=0$ or $Ζ_{\blacktriangledown}=0$; the first then gives $Ζ_{\blacktriangle}=\pm1$ with $Ζ_{\blacktriangledown}=0$, or $Ζ_{\blacktriangle}=0$ with $Ζ_{\blacktriangledown}=\pm1$. The four solutions are $\pm1$ and $\pm j$.
+because $Ζ^{2}=(Ζ_{\blacktriangle}^{2}+Ζ_{\blacktriangledown}^{2})+2Ζ_{\blacktriangle}Ζ_{\blacktriangledown}i\vec u_{\mathrm r}$. Over $\mathbb{C}$ the second equation forces $Ζ_{\blacktriangle}=0$ or $Ζ_{\blacktriangledown}=0$; the first then gives $Ζ_{\blacktriangle}=\pm1$ with $Ζ_{\blacktriangledown}=0$, or $Ζ_{\blacktriangle}=0$ with $Ζ_{\blacktriangledown}=\pm1$. The four solutions are $\pm1$ and $\pm i\vec u_{\mathrm r}$.
 
 ### The Trivial Roots
 
@@ -102,17 +102,17 @@ $$
 Ζ=+1,\qquad Ζ=-1 .
 $$
 
-They are the roots in the complex line $\mathbb{C}1$, and they are the only roots with vanishing $j$-part. They give the trivial idempotents $1$ and $0$ under the halving map.
+They are the roots in the complex line $\mathbb{C}1$, and they are the only roots with vanishing axis part. They give the trivial idempotents $1$ and $0$ under the halving map.
 
 ### The Non-Trivial Roots
 
 The two **non-trivial roots** are
 
 $$
-Ζ=+j,\qquad Ζ=-j .
+Ζ=+i\vec u_{\mathrm r},\qquad Ζ=-i\vec u_{\mathrm r} .
 $$
 
-They are the roots in the line $j\mathbb{C}$, with vanishing scalar part; they are anti-fixed by the star, $Ζ^{*}=-Ζ$, hence non-Hermitian, while the bar fixes them. They give the standard idempotents $\Pi_{+}$ and $\Pi_{-}$ under the halving map.
+They are the roots in the line $i\vec u_{\mathrm r}\mathbb{C}$, with vanishing scalar part; they are anti-fixed by the star, $Ζ^{*}=-Ζ$, hence non-Hermitian, while the bar fixes them. They give the standard idempotents $\Pi_{+}$ and $\Pi_{-}$ under the halving map.
 
 ### Statement of the Theorem
 
@@ -120,7 +120,7 @@ They are the roots in the line $j\mathbb{C}$, with vanishing scalar part; they a
 
 $$
 \boxed{\;
-1,\qquad -1,\qquad j,\qquad -j
+1,\qquad -1,\qquad i\vec u_{\mathrm r},\qquad -i\vec u_{\mathrm r}
 \;}.
 $$
 
@@ -128,19 +128,19 @@ $$
 
 $$
 Ζ=1\Pi_{+}+1\Pi_{-}=1,\qquad
-Ζ=1\Pi_{+}-1\Pi_{-}=j,\qquad
-Ζ=-1\Pi_{+}+1\Pi_{-}=-j,\qquad
+Ζ=1\Pi_{+}-1\Pi_{-}=i\vec u_{\mathrm r},\qquad
+Ζ=-1\Pi_{+}+1\Pi_{-}=-i\vec u_{\mathrm r},\qquad
 Ζ=-1\Pi_{+}-1\Pi_{-}=-1,
 $$
 
-where the second and third use $2\Pi_{+}-1=j$ and $2\Pi_{-}-1=-j$. There are no others, because the reduction is an equivalence.
+where the second and third use $2\Pi_{+}-1=i\vec u_{\mathrm r}$ and $2\Pi_{-}-1=-i\vec u_{\mathrm r}$. There are no others, because the reduction is an equivalence.
 
 The roots fall into the two following families.
 
 | Family | Form | Real parameters | Size | Position | Fixed by the star? |
 |---|---|---|---|---|---|
 | Trivial roots | $Ζ=\pm1$ | none | two elements | the complex line $\mathbb{C}1$ | yes |
-| Non-trivial roots | $Ζ=\pm j$ | none | two elements | the line $j\mathbb{C}$ | no |
+| Non-trivial roots | $Ζ=\pm i\vec u_{\mathrm r}$ | none | two elements | the line $i\vec u_{\mathrm r}\mathbb{C}$ | no |
 
 ### Verification
 
@@ -149,46 +149,46 @@ The four roots are checked by squaring.
 | Family | Square | Value |
 |---|---|---|
 | Trivial roots | $(\pm1)^{2}$ | $1$ |
-| Non-trivial roots | $(\pm j)^{2}$ | $1$ |
+| Non-trivial roots | $(\pm i\vec u_{\mathrm r})^{2}$ | $1$ |
 
-The verification is the whole computation: the split sign $j^{2}=+1$ is what makes $j$ a root of $+1$ and not a root of $-1$.
+The verification is the whole computation: the split sign $(i\vec u_{\mathrm r})^{2}=+1$ is what makes $i\vec u_{\mathrm r}$ a root of $+1$ and not a root of $-1$.
 
 ### The Roots of Minus One
 
 **Proposition (the roots of $-1$).** The equation $Ζ^{2}=-1$ has the four solutions
 
 $$
-Ζ=+i,\qquad Ζ=-i,\qquad Ζ=+ij,\qquad Ζ=-ij .
+Ζ=+i,\qquad Ζ=-i,\qquad Ζ=-\vec u_{\mathrm r},\qquad Ζ=+\vec u_{\mathrm r} .
 $$
 
 **Proof.** In the idempotent coordinates the equation is $Ζ_{+}^{2}=-1$ and $Ζ_{-}^{2}=-1$, so $Ζ_{+}\in\{+i,-i\}$ and $Ζ_{-}\in\{+i,-i\}$. The four combinations are
 
 $$
-(i,i)=i,\qquad (i,-i)=ij,\qquad (-i,i)=-ij,\qquad (-i,-i)=-i,
+(i,i)=i,\qquad (i,-i)=-\vec u_{\mathrm r},\qquad (-i,i)=+\vec u_{\mathrm r},\qquad (-i,-i)=-i,
 $$
 
-where the second and third use $j=(1,-1)$ and $i=(i,i)$ in the idempotent coordinates, so $ij=(i,-i)$. There are no others.
+where the second and third use $i\vec u_{\mathrm r}=(1,-1)$ and $i=(i,i)$ in the idempotent coordinates, so $-\vec u_{\mathrm r}=(i,-i)$. There are no others.
 
 The result is collected in the table.
 
 | Equation | Solutions | Size | Relation to the roots of $+1$ |
 |---|---|---|---|
-| $Ζ^{2}=-1$ | $i,-i,ij,-ij$ | four elements | $i\{1,-1,j,-j\}$ |
+| $Ζ^{2}=-1$ | $i,-i,-\vec u_{\mathrm r},+\vec u_{\mathrm r}$ | four elements | $i\{1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}\}$ |
 
 The four roots of $-1$ are the roots of $+1$ multiplied by $i$:
 
 $$
-i\{1,-1,j,-j\}=\{i,-i,ij,-ij\},
+i\{1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}\}=\{i,-i,-\vec u_{\mathrm r},+\vec u_{\mathrm r}\},
 $$
 
-and they lie in the real plane $i\mathbb{R}\{1,j\}$ of the algebra. The roots of $+1$ are not the roots of $-1$, and the distinction is stated here because the two families are both four.
+and they lie in the real plane $i\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ of the algebra. The roots of $+1$ are not the roots of $-1$, and the distinction is stated here because the two families are both four.
 
 ### Status of the Roots
 
 **Proposition (the roots form a group).** The set
 
 $$
-\mathcal{R}_{+1}=\{1,-1,j,-j\}
+\mathcal{R}_{+1}=\{1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}\}
 $$
 
 is a subgroup of the group of invertibles of the plain product, isomorphic to $(\mathbb{Z}/2\mathbb{Z})^{2}$.
@@ -199,7 +199,7 @@ is a subgroup of the group of invertibles of the plain product, isomorphic to $(
 
 **Proof.** $Ζ^{2}=1$ reads $ΖΖ=1$, so $Ζ$ is invertible with inverse $Ζ$. An invertible element is not a zero divisor.
 
-**Corollary (the real form).** In the real coordinates the roots are $1=(1,0,0,0)$, $-1=(-1,0,0,0)$, $j=(0,0,1,0)$ and $-j=(0,0,-1,0)$; all four lie in the real subalgebra $\mathbb{R}\{1,j\}$.
+**Corollary (the real form).** In the real coordinates the roots are $1=(1,0,0,0)$, $-1=(-1,0,0,0)$, $i\vec u_{\mathrm r}=(0,0,1,0)$ and $-i\vec u_{\mathrm r}=(0,0,-1,0)$; all four lie in the real subalgebra $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$.
 
 The status of the roots is collected in the table.
 
@@ -209,7 +209,7 @@ The status of the roots is collected in the table.
 | Group? | yes, $(\mathbb{Z}/2\mathbb{Z})^{2}$ |
 | Units? | yes, $Ζ^{-1}=Ζ$ |
 | Zero divisors? | no |
-| Position | all four in the real subalgebra $\mathbb{R}\{1,j\}$ |
+| Position | all four in the real subalgebra $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$ |
 
 ## The Idempotents
 
@@ -259,7 +259,7 @@ are idempotent, complete and orthogonal; the identities are collected in the tab
 
 **Proof.** The idempotence is the two-line computation of the introduction; the sum is $\tfrac12(1+Ζ)+\tfrac12(1-Ζ)=1$; the product is $\tfrac14(1-Ζ^{2})=0$; and the difference is $\tfrac12(1+Ζ)-\tfrac12(1-Ζ)=Ζ$.
 
-**Corollary (the standard pair).** The standard idempotents are the pair of the root $j$: $\Pi_{+}(j)=\Pi_{+}$ and $\Pi_{-}(j)=\Pi_{-}$.
+**Corollary (the standard pair).** The standard idempotents are the pair of the root $i\vec u_{\mathrm r}$: $\Pi_{+}(i\vec u_{\mathrm r})=\Pi_{+}$ and $\Pi_{-}(i\vec u_{\mathrm r})=\Pi_{-}$.
 
 ### The Arithmetic of the Pair
 
@@ -292,24 +292,24 @@ The subalgebra spanned by the pair and the root is therefore the algebra $\mathb
 
 ### The Standard Idempotents
 
-**The algebra carries the standard idempotents $\Pi_{+}=\tfrac12(1+j)$ and $\Pi_{-}=\tfrac12(1-j)$, the two idempotents of the root $j$, with $\Pi_{+}\Pi_{-}=0$ and $\Pi_{+}+\Pi_{-}=1$; each is central and primitive.**
+**The algebra carries the standard idempotents $\Pi_{+}=\tfrac12(1+i\vec u_{\mathrm r})$ and $\Pi_{-}=\tfrac12(1-i\vec u_{\mathrm r})$, the two idempotents of the root $i\vec u_{\mathrm r}$, with $\Pi_{+}\Pi_{-}=0$ and $\Pi_{+}+\Pi_{-}=1$; each is central and primitive.**
 
 Put
 
 $$
-\Pi_{+}=\tfrac12(1+j),\qquad \Pi_{-}=\tfrac12(1-j).
+\Pi_{+}=\tfrac12(1+i\vec u_{\mathrm r}),\qquad \Pi_{-}=\tfrac12(1-i\vec u_{\mathrm r}).
 $$
 
-They are the pair of the root $j$ of $+1$, and they are the two solutions of the idempotent equation that are different from $0$ and $1$. Since $j^{2}=+1$,
+They are the pair of the root $i\vec u_{\mathrm r}$ of $+1$, and they are the two solutions of the idempotent equation that are different from $0$ and $1$. Since $(i\vec u_{\mathrm r})^{2}=+1$,
 
 $$
-\Pi_{+}^{2}=\frac{1+2j+j^{2}}{4}=\frac{2+2j}{4}=\Pi_{+},\qquad \Pi_{-}^{2}=\Pi_{-},
+\Pi_{+}^{2}=\frac{1+2i\vec u_{\mathrm r}+(i\vec u_{\mathrm r})^{2}}{4}=\frac{2+2i\vec u_{\mathrm r}}{4}=\Pi_{+},\qquad \Pi_{-}^{2}=\Pi_{-},
 $$
 
 and
 
 $$
-\Pi_{+}\Pi_{-}=\frac{(1+j)(1-j)}{4}=\frac{1-j^{2}}{4}=0,\qquad \Pi_{+}+\Pi_{-}=1.
+\Pi_{+}\Pi_{-}=\frac{(1+i\vec u_{\mathrm r})(1-i\vec u_{\mathrm r})}{4}=\frac{1-(i\vec u_{\mathrm r})^{2}}{4}=0,\qquad \Pi_{+}+\Pi_{-}=1.
 $$
 
 They are **central**, because the algebra is commutative, and **primitive**, because the corner algebras $\Pi_{\pm}\mathbb{B}_{\mathrm{red}}\Pi_{\pm}=\mathbb{C}\Pi_{\pm}$ are fields, isomorphic to $\mathbb{C}$. The properties of the pair are collected in the table.
@@ -331,7 +331,7 @@ They are **central**, because the algebra is commutative, and **primitive**, bec
 **Theorem (the idempotents).** The solutions of $\Pi^{2}=\Pi$ are
 
 $$
-\boxed{\; \Pi=0,\qquad \Pi=1,\qquad \Pi=\Pi_{+}=\tfrac12(1+j),\qquad \Pi=\Pi_{-}=\tfrac12(1-j) \;},
+\boxed{\; \Pi=0,\qquad \Pi=1,\qquad \Pi=\Pi_{+}=\tfrac12(1+i\vec u_{\mathrm r}),\qquad \Pi=\Pi_{-}=\tfrac12(1-i\vec u_{\mathrm r}) \;},
 $$
 
 and there are no others.
@@ -355,12 +355,12 @@ $$
 restricts to a bijection from the roots of $+1$ onto the idempotents, with
 
 $$
-H(1)=1,\qquad H(-1)=0,\qquad H(j)=\Pi_{+},\qquad H(-j)=\Pi_{-},
+H(1)=1,\qquad H(-1)=0,\qquad H(i\vec u_{\mathrm r})=\Pi_{+},\qquad H(-i\vec u_{\mathrm r})=\Pi_{-},
 $$
 
 and the inverse on the idempotents is $\Pi\mapsto 2\Pi-1$.
 
-**Proof.** The four values are direct: $\tfrac12(1+1)=1$, $\tfrac12(1-1)=0$, $\tfrac12(1+j)=\Pi_{+}$, $\tfrac12(1-j)=\Pi_{-}$. If $Ζ^{2}=1$ then $H(Ζ)^{2}=\tfrac14(1+2Ζ+Ζ^{2})=\tfrac14(2+2Ζ)=H(Ζ)$, so $H$ maps roots of $+1$ into idempotents; if $\Pi^{2}=\Pi$ then $2\Pi-1$ has $(2\Pi-1)^{2}=4\Pi^{2}-4\Pi+1=1$, so $2\Pi-1$ is a root of $+1$; and the two maps are inverse, since $H(2\Pi-1)=\tfrac12(1+2\Pi-1)=\Pi$.
+**Proof.** The four values are direct: $\tfrac12(1+1)=1$, $\tfrac12(1-1)=0$, $\tfrac12(1+i\vec u_{\mathrm r})=\Pi_{+}$, $\tfrac12(1-i\vec u_{\mathrm r})=\Pi_{-}$. If $Ζ^{2}=1$ then $H(Ζ)^{2}=\tfrac14(1+2Ζ+Ζ^{2})=\tfrac14(2+2Ζ)=H(Ζ)$, so $H$ maps roots of $+1$ into idempotents; if $\Pi^{2}=\Pi$ then $2\Pi-1$ has $(2\Pi-1)^{2}=4\Pi^{2}-4\Pi+1=1$, so $2\Pi-1$ is a root of $+1$; and the two maps are inverse, since $H(2\Pi-1)=\tfrac12(1+2\Pi-1)=\Pi$.
 
 **Theorem (the pair map).** The map
 $$
@@ -380,8 +380,8 @@ The pair map is a bijection, so the idempotent classification and the root class
 |---|---|---|---|---|
 | Trivial roots | $1$ | $1$ | $0$ | $\{0,1\}$ |
 | Trivial roots | $-1$ | $0$ | $1$ | $\{0,1\}$ |
-| Non-trivial roots | $j$ | $\Pi_{+}$ | $\Pi_{-}$ | $\{\Pi_{+},\Pi_{-}\}$ |
-| Non-trivial roots | $-j$ | $\Pi_{-}$ | $\Pi_{+}$ | $\{\Pi_{+},\Pi_{-}\}$ |
+| Non-trivial roots | $i\vec u_{\mathrm r}$ | $\Pi_{+}$ | $\Pi_{-}$ | $\{\Pi_{+},\Pi_{-}\}$ |
+| Non-trivial roots | $-i\vec u_{\mathrm r}$ | $\Pi_{-}$ | $\Pi_{+}$ | $\{\Pi_{+},\Pi_{-}\}$ |
 
 The root column is a bijection onto the idempotents; the last column is two-to-one. The root is recovered from the ordered pair as the difference of its members, $Ζ=\Pi_{+}(Ζ)-\Pi_{-}(Ζ)$, and the unordered pair loses the sign of the root and nothing else. The roots of $+1$ and the idempotents meet in the single element $1$, the fixed point of the halving map.
 
@@ -394,9 +394,9 @@ The idempotents fall into the two following families.
 | Family | Form | Real parameters | Size | Position | Fixed by the star? |
 |---|---|---|---|---|---|
 | Trivial idempotents | $0,1$ | none | two elements | the scalar line | yes |
-| Standard idempotents | $\Pi_{\pm}=\tfrac12(1\pm j)$ | none | two elements | the two idempotent lines | no |
+| Standard idempotents | $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | none | two elements | the two idempotent lines | no |
 
-The idempotents form a **finite set of four elements**, not a positive-dimensional family. The reason is visible in the classification: the idempotent equation forces $Q_{+}\in\{0,1\}$ and $Q_{-}\in\{0,1\}$, because each idempotent coordinate is a scalar and the equation $X^{2}=X$ has only the solutions $0$ and $1$; there is no vector part to vary independently. In the four-dimensional biquaternion algebra the non-trivial idempotents form a two-real-parameter Hermitian family and a four-real-parameter non-Hermitian family; here the non-trivial idempotents collapse to the two points $\Pi_{+},\Pi_{-}$. The idempotents are the indicator functions of the subsets of a two-point set under $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\oplus\mathbb{C}$:
+The idempotents form a **finite set of four elements**, not a positive-dimensional family. The reason is visible in the classification: the idempotent equation forces $Q_{+}\in\{0,1\}$ and $Q_{-}\in\{0,1\}$, because each idempotent coordinate is a scalar and the equation $X^{2}=X$ has only the solutions $0$ and $1$; there is only the single declared axis and no full vector sector to vary independently. In the four-dimensional biquaternion algebra the non-trivial idempotents form a two-real-parameter Hermitian family and a four-real-parameter non-Hermitian family; here the non-trivial idempotents collapse to the two points $\Pi_{+},\Pi_{-}$. The idempotents are the indicator functions of the subsets of a two-point set under $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\oplus\mathbb{C}$:
 
 $$
 0\longmapsto(0,0),\qquad \Pi_{+}\longmapsto(1,0),\qquad \Pi_{-}\longmapsto(0,1),\qquad 1\longmapsto(1,1).
@@ -498,7 +498,7 @@ The minimality is proved in *Ideals and Peirce Decomposition of the Algebra of t
 
 **Theorem.** $\Pi_{\mathrm{ts},+}=\Pi_{-}=\Pi_{+}^{*}$, $\Pi_{\mathrm{ts},-}=\Pi_{+}=\Pi_{-}^{*}$, and $\overline{\Pi_{+}}=\Pi_{+}$, $\overline{\Pi_{-}}=\Pi_{-}$; the flat sends each idempotent to the negative of the other, $\Pi_{+}^{\flat}=-\Pi_{-}$ and $\Pi_{-}^{\flat}=-\Pi_{+}$, which is not an idempotent.
 
-**Proof.** $\Pi_{\mathrm{ts},+}=\tfrac12(1+j)_{\mathrm{ts}}=\tfrac12(1-j)=\Pi_{-}$, and $\Pi_{\mathrm{ts},-}=\Pi_{+}$ (*The Two Involutions and the Group of Involutions*); the bar conjugates the coefficients of $\Pi_{\pm}=\tfrac12\pm\tfrac12 j$, which are real, so it fixes each idempotent; the star is $\bar{\cdot}\circ{}_{\mathrm{ts}}$, so $\Pi_{+}^{*}=\overline{\Pi_{\mathrm{ts},+}}=\overline{\Pi_{-}}=\Pi_{-}$ and $\Pi_{-}^{*}=\Pi_{+}$, the star exchanging the two as the tessarine sign does. The flat is $-{}^{*}$, so it sends each idempotent to the negative of the other.
+**Proof.** $\Pi_{\mathrm{ts},+}=\tfrac12(1+i\vec u_{\mathrm r})_{\mathrm{ts}}=\tfrac12(1-i\vec u_{\mathrm r})=\Pi_{-}$, and $\Pi_{\mathrm{ts},-}=\Pi_{+}$ (*The Two Involutions and the Group of Involutions*); the bar conjugates the coefficients of $\Pi_{\pm}=\tfrac12\pm\tfrac12 i\vec u_{\mathrm r}$, which are real, so it fixes each idempotent; the star is $\bar{\cdot}\circ{}_{\mathrm{ts}}$, so $\Pi_{+}^{*}=\overline{\Pi_{\mathrm{ts},+}}=\overline{\Pi_{-}}=\Pi_{-}$ and $\Pi_{-}^{*}=\Pi_{+}$, the star exchanging the two as the tessarine sign does. The flat is $-{}^{*}$, so it sends each idempotent to the negative of the other.
 
 The action of the involutions on the idempotents is collected in the table.
 
@@ -517,8 +517,8 @@ The trivial idempotents $0$ and $1$ are fixed by the bar, the tessarine sign and
 
 | Item | Result |
 |---|---|
-| Roots of $+1$ | $1,-1,j,-j$ |
-| Roots of $-1$ | $i,-i,ij,-ij$ |
+| Roots of $+1$ | $1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}$ |
+| Roots of $-1$ | $i,-i,-\vec u_{\mathrm r},+\vec u_{\mathrm r}$ |
 | Root set | group $(\mathbb{Z}/2\mathbb{Z})^{2}$, every non-identity element of order $2$ |
 | Idempotents | $0,1,\Pi_{+},\Pi_{-}$ |
 | Hermitian idempotents | $0,1$, the star fixing them |
@@ -531,15 +531,15 @@ The trivial idempotents $0$ and $1$ are fixed by the bar, the tessarine sign and
 The roots of $+1$ in the general plain algebra are the four elements
 
 $$
-1,\qquad -1,\qquad j,\qquad -j,
+1,\qquad -1,\qquad i\vec u_{\mathrm r},\qquad -i\vec u_{\mathrm r},
 $$
 
-and they form the group $(\mathbb{Z}/2\mathbb{Z})^{2}$ under multiplication; they all lie in the real subalgebra $\mathbb{R}\{1,j\}$, and every root is invertible. The roots of $-1$ are the four elements $\pm i$ and $\pm ij$, the roots of $+1$ multiplied by $i$.
+and they form the group $(\mathbb{Z}/2\mathbb{Z})^{2}$ under multiplication; they all lie in the real subalgebra $\mathbb{R}\{1,i\vec u_{\mathrm r}\}$, and every root is invertible. The roots of $-1$ are the four elements $\pm i$ and $\mp \vec u_{\mathrm r}$, the roots of $+1$ multiplied by $i$.
 
 The idempotents are the four elements
 
 $$
-0,\qquad 1,\qquad \Pi_{+}=\tfrac12(1+j),\qquad \Pi_{-}=\tfrac12(1-j),
+0,\qquad 1,\qquad \Pi_{+}=\tfrac12(1+i\vec u_{\mathrm r}),\qquad \Pi_{-}=\tfrac12(1-i\vec u_{\mathrm r}),
 $$
 
 and the two non-trivial ones are complementary, orthogonal and zero divisors,
@@ -556,14 +556,14 @@ Each idempotent $\Pi$ carries the projector $P_{\Pi}(\breve Q)=\Pi\breve Q$, wit
 
 | Symbol | Meaning |
 |---|---|
-| $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ | The reduced biquaternion algebra, with basis $1,i,j,ij$ |
+| $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ | The reduced biquaternion algebra, with basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ |
 | ${}^{*}=\bar{\cdot}\circ{}_{\mathrm{ts}}$ | The star, the intrinsic involution |
 | $Ζ$ | A root of $+1$, $Ζ^{2}=1$ |
-| $\mathcal{R}_{+1}=\{1,-1,j,-j\}$ | The four roots of $+1$, a group $(\mathbb{Z}/2\mathbb{Z})^{2}$ |
+| $\mathcal{R}_{+1}=\{1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}\}$ | The four roots of $+1$, a group $(\mathbb{Z}/2\mathbb{Z})^{2}$ |
 | $Ζ_{\pm}$ | The idempotent coordinates of the root $Ζ$ |
 | $\Pi$ | An idempotent, $\Pi^{2}=\Pi$ |
 | Hermitian idempotent | An idempotent fixed by the star, $\Pi^{*}=\Pi$ |
-| $\Pi_{\pm}=\tfrac12(1\pm j)$ | The standard idempotents |
+| $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | The standard idempotents |
 | $\Pi_{\pm}(Ζ)=\tfrac12(1\pmΖ)$ | The two idempotents carried by the root $Ζ$ |
 | $\Pi_{+}(Ζ)+\Pi_{-}(Ζ)=1$, $\Pi_{+}(Ζ)\Pi_{-}(Ζ)=0$ | Completeness and orthogonality of the pair |
 | $Ζ=\Pi_{+}(Ζ)-\Pi_{-}(Ζ)$ | The root as the difference of its pair |

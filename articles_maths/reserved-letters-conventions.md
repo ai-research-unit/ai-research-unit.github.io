@@ -46,7 +46,7 @@ A convention is not a description. Nothing in the algebra forces $\theta$ rather
 
 **The letter is never an index, because the index is the dotless $\imath$.** The space index is $\imath$ and the second one is $\jmath$, written with the dotless glyphs precisely so that a reader never has to ask whether $i$ in a subscript is the imaginary unit. A summation reads $\sum_{\imath}\varepsilon_{\imath}Q_{\imath}$. The corpus still writes $i$ as an index in some five hundred sites, and those are the sites this rule does not describe; the rule is the convention the corpus is brought to.
 
-**The imaginary unit of a rotation sits in the exponential.** A rotation enters the algebra as $\exp(i\theta)$, so the $i$ is a factor of the exponential and the angle stays real. The complex structure is the map $J=L_{ie_t}$, written at capital size because it is a map and not a number. The split and reduced layers keep their own unit $j^{2}=+1$, and that glyph is never the scalar $i$.
+**The imaginary unit of a rotation sits in the exponential.** A rotation enters the algebra as $\exp(i\theta)$, so the $i$ is a factor of the exponential and the angle stays real. The complex structure is the map $J=L_{ie_t}$, written at capital size because it is a map and not a number. The split-complex layer keeps its own hyperbolic unit $j^{2}=+1$, the reduced layer uses its declared axis $\vec u_{\mathrm r}$ with $\vec u_{\mathrm r}^{2}=-1$, and neither glyph is ever the scalar $i$.
 
 ### Sectors: $\Phi$ and $\Psi$
 

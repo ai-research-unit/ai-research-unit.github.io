@@ -4,7 +4,7 @@
 
 This article studies the discrete Fourier transform of a reduced biquaternion-valued signal. The transform is defined by an algebra-valued kernel built from an algebra element whose square is $-1$; because the idempotents commute with every element and the multiplication is commutative, the transform splits into the pair of the ordinary complex discrete transforms of the two idempotent coordinates. The article records the kernel, the transform pair, the factorization, the convolution theorem, the vanishing-norm issue, and the two-dimensional and higher-dimensional transforms. The treatment is purely mathematical.
 
-Throughout the element is $\breve Q=Q_{\blacktriangle}+jQ_{\blacktriangledown}$ with $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$, $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$, the idempotent coordinates are $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$, and $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ with $\Pi_{\pm}=\tfrac12(1\pm j)$. The basis is $1,i,j,ij$ with $i^{2}=-1$, $j^{2}=+1$ and $ji=ij$. A signal of length $N$ is a map $f:\{0,1,\dots,N-1\}\to\mathbb{B}_{\mathrm{red}}$.
+Throughout the element is $\breve Q=Q_{\blacktriangle}+i\vec u_{\mathrm r}Q_{\blacktriangledown}$ with $Q_{\blacktriangle}=q_{\blacktriangle}+iq'_{\blacktriangle}$, $Q_{\blacktriangledown}=q_{\blacktriangledown}+iq'_{\blacktriangledown}$, the idempotent coordinates are $Q_{+}=Q_{\blacktriangle}+Q_{\blacktriangledown}$, $Q_{-}=Q_{\blacktriangle}-Q_{\blacktriangledown}$, and $\breve Q=Q_{+}\Pi_++Q_{-}\Pi_-$ with $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$. The basis is $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ with $i^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=+1$ and $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$. A signal of length $N$ is a map $f:\{0,1,\dots,N-1\}\to\mathbb{B}_{\mathrm{red}}$.
 
 ## The Fourier Kernel
 
@@ -17,12 +17,12 @@ with $\rho$ a root of minus one and the exponential that of *Reduced Biquaternio
 **Theorem (the roots of minus one and the kernel).** The roots of minus one are exactly
 $$
 \boxed{\;
-\pm i,\qquad \pm ij
+i,\quad -i,\quad \vec u_{\mathrm r},\quad -\vec u_{\mathrm r}
 \;},
 $$
-that is the elements with coordinates $Q_{+},Q_{-}\in\{i,-i\}$; the kernel with the choice $\rho=i$ is the complex kernel $W_{N}(n,m)=e^{-2\pi i nm/N}$ read in the algebra, and with $\rho=ij$ it is the same with $ij$ in place of $i$. In either case $W_{N}(n,m)=w_{1}^{nm}\Pi_++w_{2}^{nm}\Pi_-$ with $w_{1},w_{2}$ the two $N$-th roots of unity determined by the chosen root; for the choice $\rho=i$ the two idempotent coordinates of the kernel are equal, while for $\rho=ij$ they are conjugate.
+that is the elements with coordinates $Q_{+},Q_{-}\in\{i,-i\}$; the kernel with the choice $\rho=i$ is the complex kernel $W_{N}(n,m)=e^{-2\pi i nm/N}$ read in the algebra, and with $\rho=-\vec u_{\mathrm r}$ it is the same with $-\vec u_{\mathrm r}$ in place of $i$. In either case $W_{N}(n,m)=w_{1}^{nm}\Pi_++w_{2}^{nm}\Pi_-$ with $w_{1},w_{2}$ the two $N$-th roots of unity determined by the chosen root; for the choice $\rho=i$ the two idempotent coordinates of the kernel are equal, while for $\rho=-\vec u_{\mathrm r}$ they are conjugate.
 
-*Proof.* An element $\rho=Q_{+}\Pi_++Q_{-}\Pi_-$ has $\rho^{2}=Q_{+}^{2}\Pi_++Q_{-}^{2}\Pi_-$, so $\rho^{2}=-1$ exactly when $Q_{+}^{2}=Q_{-}^{2}=-1$, that is $Q_{+},Q_{-}=\pm i$, four elements; the exponential $\exp(-2\pi\rho nm/N)$ acts coefficientwise, $e^{-2\pi Q_{+} nm/N}\Pi_++e^{-2\pi Q_{-} nm/N}\Pi_-$, which is the displayed pair, and the choice $\rho=i$ has $Q_{+}=Q_{-}=i$ while $\rho=ij$ has $Q_{+}=i$, $Q_{-}=-i$.
+*Proof.* An element $\rho=Q_{+}\Pi_++Q_{-}\Pi_-$ has $\rho^{2}=Q_{+}^{2}\Pi_++Q_{-}^{2}\Pi_-$, so $\rho^{2}=-1$ exactly when $Q_{+}^{2}=Q_{-}^{2}=-1$, that is $Q_{+},Q_{-}=\pm i$, four elements; the exponential $\exp(-2\pi\rho nm/N)$ acts coefficientwise, $e^{-2\pi Q_{+} nm/N}\Pi_++e^{-2\pi Q_{-} nm/N}\Pi_-$, which is the displayed pair, and the choice $\rho=i$ has $Q_{+}=Q_{-}=i$ while $\rho=-\vec u_{\mathrm r}$ has $Q_{+}=i$, $Q_{-}=-i$.
 
 ## The Discrete Transform Pair
 
@@ -42,9 +42,9 @@ valid for **every** signal. The two formulas are the ordinary discrete transform
 
 *Proof.* The kernel satisfies the orthogonality $\sum_{m}W_{N}(n,m)W_{N}(r,-m)=N\,\delta_{n,r}$ in each coordinate, because $w_{1}$ and $w_{2}$ are $N$-th roots of unity; the algebra being commutative and the kernel scalar in each coordinate, the sums reassemble in the algebra, and the standard orthogonality gives the inversion. No divisibility condition is needed, the transform matrix being invertible over the algebra as over the complex numbers.
 
-**Corollary (the ambiguity of the root).** The choice of the root $\pm i$ or $\pm ij$ is a choice of sign and of definite direction; choosing the opposite root conjugates the transform, and the property that matters, invertibility, is independent of the choice.
+**Corollary (the ambiguity of the root).** The choice of the root $\pm i$ or $\mp \vec u_{\mathrm r}$ is a choice of sign and of definite direction; choosing the opposite root conjugates the transform, and the property that matters, invertibility, is independent of the choice.
 
-*Proof.* Replacing $\rho$ by $-\rho$ replaces the kernel by its reciprocal, and replacing $i$ by $ij$ exchanges the two idempotent roles in the kernel pair, both invertible operations.
+*Proof.* Replacing $\rho$ by $-\rho$ replaces the kernel by its reciprocal, and replacing $i$ by $-\vec u_{\mathrm r}$ exchanges the two idempotent roles in the kernel pair, both invertible operations.
 
 ## Factorization into Two Complex Fourier Transforms
 
@@ -112,20 +112,20 @@ one kernel factor for each index.
 
 ## Summary
 
-The discrete Fourier transform of a reduced biquaternion signal is defined by the kernel $W_{N}(n,m)=\exp(-2\pi\rho nm/N)$ with $\rho$ a root of minus one, and the roots of minus one are exactly $\pm i$ and $\pm ij$, the definite directions of the algebra. The kernel is constant in the two idempotent coordinates, so the transform splits into the pair of the ordinary complex discrete transforms of the two coordinates, and it factorizes into exactly two complex transforms, four real transforms for a general signal. The transform pair is invertible for every signal, independently of the choice of the root, and the convolution maps to the pointwise product. The vanishing-norm issue is the failure of deconvolution at the frequencies where the transformed sample is a zero divisor; the Euclidean norm is not multiplicative along the transform, and the Parseval identity holds only in the two coordinates. The two-dimensional and the higher-dimensional transforms are separable, invertible and reduce to the pair of the complex ones with the same number of dimensions. Against the split biquaternion case, where the transform is the pair of the quaternion transforms and the non-commutativity survives in the convolution, the reduced biquaternion transform is the purely commutative pair of the complex transforms.
+The discrete Fourier transform of a reduced biquaternion signal is defined by the kernel $W_{N}(n,m)=\exp(-2\pi\rho nm/N)$ with $\rho$ a root of minus one, and the roots of minus one are exactly $\pm i$ and $\mp \vec u_{\mathrm r}$, the definite directions of the algebra. The kernel is constant in the two idempotent coordinates, so the transform splits into the pair of the ordinary complex discrete transforms of the two coordinates, and it factorizes into exactly two complex transforms, four real transforms for a general signal. The transform pair is invertible for every signal, independently of the choice of the root, and the convolution maps to the pointwise product. The vanishing-norm issue is the failure of deconvolution at the frequencies where the transformed sample is a zero divisor; the Euclidean norm is not multiplicative along the transform, and the Parseval identity holds only in the two coordinates. The two-dimensional and the higher-dimensional transforms are separable, invertible and reduce to the pair of the complex ones with the same number of dimensions. Against the split biquaternion case, where the transform is the pair of the quaternion transforms and the non-commutativity survives in the convolution, the reduced biquaternion transform is the purely commutative pair of the complex transforms.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\rho$ | Root of minus one, one of $\pm i,\pm ij$ |
+| $\rho$ | Root of minus one, one of $i,\ -i,\ \vec u_{\mathrm r},\ -\vec u_{\mathrm r}$ |
 | $W_{N}(n,m)=\exp(-2\pi\rho nm/N)$ | Fourier kernel |
 | $(\mathcal F f)(m)=\sum_{n}f(n)W_{N}(n,m)$ | Discrete Fourier transform |
 | $f(n)=\frac{1}{N}\sum_{m}(\mathcal F f)(m)W_{N}(n,-m)$ | Inversion |
 | $f*h$ | Cyclic convolution |
 | $\mathcal F(f*h)=\mathcal F f\,\mathcal F h$ | Convolution theorem |
 | $g_{1},g_{2}$ | The two coordinate signals |
-| $\Pi_{\pm}=\tfrac12(1\pm j)$ | Idempotents |
+| $\Pi_{\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | Idempotents |
 
 ## Further Reading
 
