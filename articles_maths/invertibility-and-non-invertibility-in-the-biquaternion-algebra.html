@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Invertibleity and Non-Invertibility in the Biquaternion Algebra — Biquaternion Universe</title>
+  <title>Invertibility and Non-Invertibility in the Biquaternion Algebra — Biquaternion Universe</title>
   <meta name="description" content="The biquaternion algebra carries one multiplicative norm, the quaternionic norm, the diagonal of the general quaternionic bilinear form. It alone decides…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
@@ -71,7 +71,7 @@
   <div class="page-wrap">
     <main class="article">
       <div class="article-body">
-        <h1 id="invertibility-and-non-invertibility-in-the-biquaternion-algebra"><strong>Invertibleity and Non-Invertibility in the Biquaternion Algebra</strong></h1>
+        <h1 id="invertibility-and-non-invertibility-in-the-biquaternion-algebra"><strong>Invertibility and Non-Invertibility in the Biquaternion Algebra</strong></h1>
 <h2 id="introduction">Introduction</h2>
 <p>The biquaternion algebra carries one multiplicative norm, the quaternionic norm, the diagonal of the general quaternionic bilinear form. It alone decides invertibility. This article defines it, proves its multiplicative law, and separates the elements of $\mathbb{B}$ into the two cases of its value: the <strong>invertible</strong> case of non-zero norm, whose elements are the invertibles of the algebra and form a group, and the <strong>non-invertible</strong> case of zero norm, the null cone. This article is the study of this one norm and of its two cases.</p>
 <p><strong>Notation.</strong> An element is $\tilde Q=Q_t e_t+\vec Q$, its quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$, and the product of the article is the plain product $\tilde Q_2\tilde Q$ of the algebra, which is associative and has the two-sided unit $e_t$. The norm is $\langle\tilde Q\rangle_{\natural}=\sum_\mu Q_\mu^2$. A biquaternion is <strong>invertible</strong> when $\langle\tilde Q\rangle_{\natural}\neq0$ and <strong>non-invertible</strong> when $\langle\tilde Q\rangle_{\natural}=0$, the two terms fixed in <em>The Table of the Four Algebraic Norms</em>, §<em>Regular and Degenerate Biquaternions</em>. The product $\tilde Q_2^{\natural}\tilde Q$ has a left unit and no right unit; it is recorded in one remark in §<em>The Invertible Case</em>, because only the plain product has a group of invertibles.</p>
@@ -134,7 +134,7 @@ $$</p>
 </ol>
 <p><em>Proof.</em> (1)$\Rightarrow$(2): the inverse is $\tilde Q^{\natural}/\langle\tilde Q\rangle_{\natural}$, by the identity of the norm. (2)$\Rightarrow$(3): An invertible element cannot annihilate a non-zero element. (3)$\Rightarrow$(4): if the left translation is not injective, some $\tilde X\neq0$ has $\tilde Q\tilde X=0$, and $\tilde Q$ is a left zero divisor. (4)$\Rightarrow$(1): if $\langle\tilde Q\rangle_{\natural}=0$ then $\tilde Q\tilde Q^{\natural}=0$ with $\tilde Q^{\natural}\neq0$, so the left translation kills $\tilde Q^{\natural}$. The right-hand conditions are treated the same way.</p>
 <p>Equivalently, for $\tilde Q\neq0$, the element is non-invertible exactly when it is a zero divisor; the origin is non-invertible and is neither. The norm therefore decides invertibility in the precise sense that its non-vanishing set is the group of invertibles; and its vanishing set, minus the origin, is the zero-divisor set.</p>
-<h2 id="the-math64-regular-case-the-group-of-invertibles">The invertible case: The Group of Invertibles</h2>
+<h2 id="the-invertible-case-the-group-of-invertibles">The invertible case: The Group of Invertibles</h2>
 <p><strong>Definition.</strong> The <strong>invertible set</strong> is the set of invertible biquaternions,</p>
 <p>$$
 \mathbb{B}^{\times}=\{\tilde Q\in\mathbb{B}:\langle\tilde Q\rangle_{\natural}\neq0\},
@@ -161,7 +161,7 @@ $$</p>
 <p>The origin is the only point of the cone that is not a zero divisor.</p>
 <p><em>Proof.</em> The cone is the zero set of a polynomial, hence closed, and it is a proper algebraic subset, hence of empty interior; its complement is open and dense. The boundary of the group is the intersection of the closures of the group and of its complement, that is the cone.</p>
 <p><strong>Remark (the $\natural$-bilinear product).</strong> For the product $\tilde Q_2^{\natural}\tilde Q$ the element $e_t$ is a left unit and there is no right unit, so no element has a two-sided inverse and there is no group of invertibles. The two one-sided equations with $e_t$ have the common unique solution $\tilde Q/\langle\tilde Q\rangle_{\natural}$ exactly when $\langle\tilde Q\rangle_{\natural}\neq0$. The criterion is unchanged; what is lost is the group, and with it the two-sided inverse $\tilde Q^{\natural}/\langle\tilde Q\rangle_{\natural}$. That is why this article uses the plain product.</p>
-<h2 id="the-math96-degenerate-case-the-origin-together-with-the-zero-divisors">The non-invertible case: the origin together with the zero divisors</h2>
+<h2 id="the-non-invertible-case-the-origin-together-with-the-zero-divisors">The non-invertible case: the origin together with the zero divisors</h2>
 <p><strong>Definition.</strong> Let $\cdot$ be a product on $\mathbb{B}$. A non-zero $\tilde Q$ is a <strong>left zero divisor</strong> of $\cdot$ if $\tilde Q\cdot\tilde X=0$ for some $\tilde X\neq0$, a <strong>right zero divisor</strong> if $\tilde X\cdot\tilde Q=0$ for some $\tilde X\neq0$, and a <strong>zero divisor</strong> if it is one or the other. The element $0$ is not a zero divisor of any product.</p>
 <p>Throughout this section the product is the plain product $\tilde Q_1\tilde Q_2$ of the algebra, which is associative and has the two-sided unit $e_t$; it is the product in which the zero-divisor set is visible as a stratification.</p>
 <p><strong>Theorem (the criterion).</strong> A non-zero $\tilde Q$ is a zero divisor of the plain product exactly when $\langle\tilde Q\rangle_{\natural}=0$.</p>

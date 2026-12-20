@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Spin-Half Biquaternion Space and the Invertible and Radial Strata — Biquaternion Universe</title>
-  <meta name="description" content="The spin-half carrier is the plane, of real dimension. Its two closures are the ideals, of real dimension, and their sum, the algebra, which as a set is…">
+  <meta name="description" content="Conventions. Invertible means and non-invertible means; radial means and non-radial means.">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -87,7 +87,7 @@ $N(X_++X_-)=2B(X_+,X_-)$, so the first index of the stratum is decided by whethe
 $B^{2}$ separately. The two indices therefore come from two different places, which is why the four combinations all occur.</p>
 <p>The predicates, the strata and the strata are defined in <em>Relations between the N Norm and the Invertible and Radial Strata</em>, and the definitions
 are repeated below. The spaces themselves are <em>Introduction to the Spin-Half Biquaternion Space</em>. The two predicates taken one at a time are <em>The
-Spin-Half Biquaternion Space and Invertibility</em> and <em>The Spin-Half Biquaternion Space and the radial split</em>.</p>
+Spin-Half Biquaternion Space and Invertibility</em> and <em>The Spin-Half Biquaternion Space and the Radial Split</em>.</p>
 <p>Nothing below is a statement of physics. The elements are written $X,Y$. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the
 basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the identity, $\vec e_k^{2}=-e_t$ and $\vec e_x\vec e_y=\vec e_z$, with complex coefficients.
 The element $i$ commutes with the units and satisfies $i^{2}=-e_t$. A general element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu$ complex
@@ -105,7 +105,7 @@ B(X,Y)=\tfrac12\bigl(N(X+Y)-N(X)-N(Y)\bigr),
 $$</p>
 <p>symmetric and complex-bilinear.</p>
 <p><em>Proof.</em> The difference is the subtraction of two sums of squares. The polar form is the usual polarisation of a quadratic form.</p>
-<p><strong>Definition (the two predicates).</strong> An element is <strong>Invertible</strong> when $N(\tilde Q)\neq0$ and <strong>radial</strong> when $B^{2}(\tilde Q)\neq0$.
+<p><strong>Definition (the two predicates).</strong> An element is <strong>Invertible</strong> when $N(\tilde Q)\neq0$ and <strong>Radial</strong> when $B^{2}(\tilde Q)\neq0$.
 The zero loci are the <strong>null cone</strong> $\mathcal N=\{N=0\}$ and the <strong>non-radial cone</strong> $\mathcal S=\{B^{2}=0\}$.</p>
 <p><strong>Definition (the four strata).</strong> For $i,j\in\{0,1\}$ the stratum $\Sigma_{ij}$ is the set of elements with $N\neq0$ if $i=1$ and $N=0$ if $i=0$,
 and with $B^{2}\neq0$ if $j=1$ and $B^{2}=0$ if $j=0$.</p>
@@ -126,12 +126,12 @@ and with $B^{2}\neq0$ if $j=1$ and $B^{2}=0$ if $j=0$.</p>
 <tr>
 <td>$\Sigma_{10}$</td>
 <td>$N\neq0$, $B^{2}=0$</td>
-<td>Invertible, non-radial</td>
+<td>Invertible Non-Radial</td>
 </tr>
 <tr>
 <td>$\Sigma_{01}$</td>
 <td>$N=0$, $B^{2}\neq0$</td>
-<td>Non-Invertible, radial</td>
+<td>Non-Invertible Radial</td>
 </tr>
 <tr>
 <td>$\Sigma_{00}$</td>
@@ -161,16 +161,16 @@ B^{2}\bigl(\lambda\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r})\bigr)=-\tfrac14\
 $$</p>
 <p><em>Proof.</em> The coordinates are $Q_t=\tfrac12\lambda$ and $Q_k=\tfrac i2\lambda u_k$, so the sum of the vector squares is $-\tfrac14\lambda^{2}$ times
 the squared length of the axis.</p>
-<h3 id="the-stratum-math77">The stratum $\Sigma_{11}$</h3>
+<h3 id="the-stratum-math81">The stratum $\Sigma_{11}$</h3>
 <p><strong>Theorem.</strong> $\Sigma(\vec u_{\mathrm r})\cap\Sigma_{11}=\varnothing$.</p>
 <p><em>Proof.</em> The stratum requires $N\neq0$ and the norm vanishes on the plane.</p>
-<h3 id="the-stratum-math80">The stratum $\Sigma_{10}$</h3>
+<h3 id="the-stratum-math84">The stratum $\Sigma_{10}$</h3>
 <p><strong>Theorem.</strong> $\Sigma(\vec u_{\mathrm r})\cap\Sigma_{10}=\varnothing$.</p>
 <p><em>Proof.</em> The stratum requires $N\neq0$, and the norm vanishes on the plane. The exclusion is the same one as for $\Sigma_{11}$, read on the other
 index.</p>
 <p><strong>Remark (the two exclusions are one).</strong> The two regular strata differ in the second index and agree in the first, so a subset on which the norm
 vanishes misses both. The plane misses the whole of the regular part of the algebra and none of its degenerate part.</p>
-<h3 id="the-stratum-math84">The stratum $\Sigma_{01}$</h3>
+<h3 id="the-stratum-math88">The stratum $\Sigma_{01}$</h3>
 <p><strong>Theorem.</strong> The intersection with the stratum is the plane minus its origin:</p>
 <p>$$
 \Sigma(\vec u_{\mathrm r})\cap\Sigma_{01}=\{\lambda\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}):\lambda\neq0\}.
@@ -182,7 +182,7 @@ element is a zero divisor with a full eigenbasis.</p>
 <p><strong>Remark (the carrier lies in one stratum).</strong> The punctured plane is contained in a single stratum, and its stratum is the one in which the norm fails
 and the spectrum survives. The claim is not that the plane is special among the planes, since the same holds at every axis; it is that the carrier
 is the cleanest inhabitant of $\Sigma_{01}$, and the stratum is named for the pattern it shows.</p>
-<h3 id="the-stratum-math93">The stratum $\Sigma_{00}$</h3>
+<h3 id="the-stratum-math97">The stratum $\Sigma_{00}$</h3>
 <p><strong>Theorem.</strong> $\Sigma(\vec u_{\mathrm r})\cap\Sigma_{00}=\{0\}$.</p>
 <p><em>Proof.</em> The origin is the point $\lambda=0$, where both forms vanish, and it is the only point of the plane where $B^{2}$ vanishes.</p>
 <p><strong>Remark (the plane is null and its apex is the only doubly degenerate point).</strong> The whole plane lies in the null cone, and one point of it lies in
@@ -241,16 +241,16 @@ eigenvalues have product $N(Y)=0$ and sum $2Q_t(Y)$, so they are $0$ and $2Q_t(Y
 $(\lambda_1-\lambda_2)^{2}=-4B^{2}$ then reads $4Q_t(Y)^{2}=-4B^{2}(Y)$, whence $B^{2}=-Q_t^{2}$.</p>
 <p><strong>Corollary (one number decides the stratum).</strong> Inside an ideal the stratum of an element is decided by the single complex number $Q_t(Y)$: the
 element lies in $\Sigma_{01}$ when $Q_t(Y)\neq0$ and in $\Sigma_{00}$ when $Q_t(Y)=0$.</p>
-<h3 id="the-stratum-math138">The stratum $\Sigma_{11}$</h3>
+<h3 id="the-stratum-math142">The stratum $\Sigma_{11}$</h3>
 <p><strong>Theorem.</strong> $S_+(\vec u_{\mathrm r})\cap\Sigma_{11}=\varnothing$.</p>
 <p><em>Proof.</em> The norm vanishes on the ideal.</p>
-<h3 id="the-stratum-math140">The stratum $\Sigma_{10}$</h3>
+<h3 id="the-stratum-math144">The stratum $\Sigma_{10}$</h3>
 <p><strong>Theorem.</strong> $S_+(\vec u_{\mathrm r})\cap\Sigma_{10}=\varnothing$.</p>
 <p><em>Proof.</em> The norm vanishes on the ideal.</p>
 <p><strong>Remark (the closure repairs invariance and not nullity).</strong> The first closure adds the transverse direction, and it adds it inside the null cone. The
 plane is not invariant under the whole group and the ideal is, so the closure repairs the invariance; it does not repair the norm, and the
 ideal is as null as the plane.</p>
-<h3 id="the-stratum-math142">The stratum $\Sigma_{01}$</h3>
+<h3 id="the-stratum-math146">The stratum $\Sigma_{01}$</h3>
 <p><strong>Theorem.</strong> The intersection is the ideal minus a real plane:</p>
 <p>$$
 S_+(\vec u_{\mathrm r})\cap\Sigma_{01}=\{Y\in S_+(\vec u_{\mathrm r}):Q_t(Y)\neq0\}.
@@ -258,7 +258,7 @@ $$</p>
 <p><em>Proof.</em> On the ideal $N=0$ and $B^{2}=-Q_t^{2}$, so the second index is $1$ exactly when $Q_t\neq0$.</p>
 <p><strong>Corollary (what the stratum adds).</strong> The part of the ideal in $\Sigma_{01}$ is the complement of the complex line $\mathbb{C}\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},+}$,
 which is a real plane, and it is non-empty and open in the ideal.</p>
-<h3 id="the-stratum-math150">The stratum $\Sigma_{00}$</h3>
+<h3 id="the-stratum-math154">The stratum $\Sigma_{00}$</h3>
 <p><strong>Theorem (the degenerate part of the ideal is a real plane).</strong> In the basis above,</p>
 <p>$$
 S_+(\vec u_{\mathrm r})\cap\Sigma_{00}=\mathbb{C}\bigl(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}\bigr),
@@ -327,7 +327,7 @@ $$</p>
 is null.</p>
 <p><strong>Corollary (the two indices come from two places).</strong> The first index is decided by the pairing of the two components and the second by $B^{2}$
 alone. Nothing forces the two decisions to agree, and the four combinations all occur.</p>
-<h3 id="the-stratum-math189">The stratum $\Sigma_{11}$</h3>
+<h3 id="the-stratum-math193">The stratum $\Sigma_{11}$</h3>
 <p><strong>Theorem.</strong> The intersection is the set of elements whose two components pair nontrivially and whose square of the vector part is nonzero:</p>
 <p>$$
 \mathbb{B}\cap\Sigma_{11}=\{X:N(X)\neq0,\ B^{2}(X)\neq0\}=\{X:B(X_+,X_-)\neq0,\ B^{2}(X)\neq0\}.
@@ -336,7 +336,7 @@ $$</p>
 <p><em>Proof.</em> The first equality is the definition of the stratum and the second is the theorem above. The two cones are the zero loci of non-zero
 polynomials in four complex variables, so their union is a complex hypersurface, and its complement is open, dense and of real dimension $8$.</p>
 <p><strong>Witness.</strong> The element $e_t+2\vec e_x$ has $N=1+4=5$ and $B^{2}=4$, so it lies in the stratum.</p>
-<h3 id="the-stratum-math197">The stratum $\Sigma_{10}$</h3>
+<h3 id="the-stratum-math201">The stratum $\Sigma_{10}$</h3>
 <p><strong>Theorem.</strong> The intersection is the set of elements whose components pair and whose square of the vector part vanishes:</p>
 <p>$$
 \mathbb{B}\cap\Sigma_{10}=\{X:B(X_+,X_-)\neq0,\ B^{2}(X)=0\}.
@@ -346,7 +346,7 @@ $$</p>
 coincide, by the criterion of the spectral predicate.</p>
 <p><strong>Witness.</strong> The identity $e_t$ has $N=1$ and $B^{2}=0$, and its components are the two idempotents, which pair to $\tfrac12$. So $e_t=\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}$
 is the simplest element of the stratum, and it is the element on which the first index survives and the second fails.</p>
-<h3 id="the-stratum-math209">The stratum $\Sigma_{01}$</h3>
+<h3 id="the-stratum-math213">The stratum $\Sigma_{01}$</h3>
 <p><strong>Theorem.</strong> The intersection is the null cone with its apex removed:</p>
 <p>$$
 \mathbb{B}\cap\Sigma_{01}=\{X:N(X)=0,\ B^{2}(X)\neq0\}=\{X:B(X_+,X_-)=0,\ B^{2}(X)\neq0\}.
@@ -354,7 +354,7 @@ $$</p>
 <p>It is of real dimension $6$ and it contains the punctured plane and the two ideals minus their degenerate planes.</p>
 <p><em>Proof.</em> The first index is $0$ by the vanishing of the pairing and the second is $1$ by the non-vanishing of $B^{2}$.</p>
 <p><strong>Witness.</strong> The idempotent $\tilde\Pi_{\mathrm{id},+}$ has $N=0$ and $B^{2}=-\tfrac14$, so it lies in the stratum, and it is one of its two pure components.</p>
-<h3 id="the-stratum-math218">The stratum $\Sigma_{00}$</h3>
+<h3 id="the-stratum-math222">The stratum $\Sigma_{00}$</h3>
 <p><strong>Theorem.</strong> The intersection is the nilpotent cone:</p>
 <p>$$
 \mathbb{B}\cap\Sigma_{00}=\{X:X^{2}=0\},
@@ -504,7 +504,7 @@ axis.</p>
 </tr>
 <tr>
 <td>the strata of the plane</td>
-<td>The punctured plane lies in the Non-Invertible radial stratum, and the origin lies in the doubly degenerate stratum. The two strata that need a nonzero norm are met by nothing.</td>
+<td>The punctured plane lies in the Non-Invertible Radial Stratum, and the origin lies in the doubly degenerate stratum. The two strata that need a nonzero norm are met by nothing.</td>
 </tr>
 <tr>
 <td>an ideal</td>
@@ -601,7 +601,7 @@ axis.</p>
 splittings of the algebra.</li>
 <li><a href="the-spin-half-biquaternion-space-and-invertibility.html">The Spin-Half Biquaternion Space and Invertibility</a>, for the nullity of the plane and
 of the ideals, and the pairing of the two halves.</li>
-<li><a href="the-spin-half-biquaternion-space-and-the-radial-split.html">The Spin-Half Biquaternion Space and the radial split</a>, for the spectrum
+<li><a href="the-spin-half-biquaternion-space-and-the-radial-split.html">The Spin-Half Biquaternion Space and the Radial Split</a>, for the spectrum
 $\{0,\lambda\}$ of the plane and the degenerate plane inside an ideal.</li>
 <li><a href="relations-between-the-n-norm-and-the-invertible-and-radial-strata.html">Relations between the N Norm and the Invertible and Radial Strata</a>,
 for the two predicates, the four strata and the strata.</li>

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Spectrum of a Biquaternion — Biquaternion Universe</title>
-  <meta name="description" content="The biquaternion algebra carries many quadratic conditions; this article studies one of them, the square of the vector part,">
+  <meta name="description" content="Conventions. Invertible means and non-invertible means; radial means and non-radial means.">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -83,7 +83,7 @@ $$</p>
 <p>$$
 B^2=Q_x^2+Q_y^2+Q_z^2,\qquad \vec Q^2=-B^2e_t.
 $$</p>
-<p>The number $B$ is a fixed complex square root of $B^2$; the other root only exchanges the two eigenvalues. The companion article <em>Invertibleity and Non-Invertibility in the Biquaternion Algebra</em> studies the zero-divisor set; this article studies $B^2$ and the spectral cases it defines. The matrix realization $\mathsf{M}_2$ of <em>$M_2(\mathbb{C})$ Pauli Representation</em> appears only as a check, through the identity $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$; the criterion is proved without it. The algebra and its conventions are <em>The Plain Bilinear Product</em>; the eigenvalue decomposition, the normality criterion and the spectral theorem are <em>The Biquaternion Eigenvalue Decomposition</em>.</p>
+<p>The number $B$ is a fixed complex square root of $B^2$; the other root only exchanges the two eigenvalues. The companion article <em>Invertibility and Non-Invertibility in the Biquaternion Algebra</em> studies the zero-divisor set; this article studies $B^2$ and the spectral cases it defines. The matrix realization $\mathsf{M}_2$ of <em>$M_2(\mathbb{C})$ Pauli Representation</em> appears only as a check, through the identity $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$; the criterion is proved without it. The algebra and its conventions are <em>The Plain Bilinear Product</em>; the eigenvalue decomposition, the normality criterion and the spectral theorem are <em>The Biquaternion Eigenvalue Decomposition</em>.</p>
 <h2 id="the-spectral-criterion">The Spectral Criterion</h2>
 <p><strong>An eigenvalue is a scalar for which a left ideal is proper, and the criterion turns that definition into a single polynomial equation.</strong></p>
 <p><strong>Definition (eigenvalue).</strong> A scalar $\lambda\in\mathbb{C}$ is an <strong>eigenvalue</strong> of $\tilde Q$ if the left ideal $\mathbb{B}(\tilde Q-\lambda e_t)$ is proper, that is $\mathbb{B}(\tilde Q-\lambda e_t)\neq\mathbb{B}$.</p>
@@ -247,8 +247,8 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The first row is the radial case. The second row is the central part of the non-radial cone, $\vec Q=0$: it is semisimple too, but its semisimplicity comes from the degree-one minimal polynomial, not from distinct roots. The last two rows form the non-central part of the cone, split by the scalar part. The table says what the two-case split does not. The characteristic polynomial cannot separate the scalar case from the Jordan case: both have $(X-Q_t)^2$, and only the minimal polynomial distinguishes them. It also cannot separate the nilpotent case from the origin: both have $X^2$. The two-case split of this article is the coarser reading by $B^2$: the regular case is the non-scalar semisimple row, and the degenerate case contains the scalar, Jordan and nilpotent rows. The classification is the one used in <em>The Semisimple–Nilpotent Split of a Biquaternion</em>.</p>
-<p><strong>Remark (the words).</strong> Unqualified <strong>regular</strong> means <strong>radial</strong>, $B^2\neq0$, and <strong>degenerate</strong> means <strong>non-radial</strong>, $B^2=0$; both words are fixed by the discriminant. Degenerate here does not mean defective: the vertex is semisimple, while the other two strata of the non-radial cone are defective.</p>
+<p>The first row is the Radial case. The second row is the central part of the non-radial cone, $\vec Q=0$: it is semisimple too, but its semisimplicity comes from the degree-one minimal polynomial, not from distinct roots. The last two rows form the non-central part of the cone, split by the scalar part. The table says what the two-case split does not. The characteristic polynomial cannot separate the scalar case from the Jordan case: both have $(X-Q_t)^2$, and only the minimal polynomial distinguishes them. It also cannot separate the nilpotent case from the origin: both have $X^2$. The two-case split of this article is the coarser reading by $B^2$: the regular case is the non-scalar semisimple row, and the degenerate case contains the scalar, Jordan and nilpotent rows. The classification is the one used in <em>The Semisimple–Nilpotent Split of a Biquaternion</em>.</p>
+<p><strong>Remark (the words).</strong> Unqualified <strong>regular</strong> means <strong>Radial</strong>, $B^2\neq0$, and <strong>degenerate</strong> means <strong>Non-Radial</strong>, $B^2=0$; both words are fixed by the discriminant. Degenerate here does not mean defective: the vertex is semisimple, while the other two strata of the non-radial cone are defective.</p>
 <p><strong>Remark (the condition is not multiplicative).</strong> Neither case is stable under the product. Two elements of $B^2=0$ can multiply to an element of $B^2\neq0$: both factors of</p>
 <p>$$
 (\vec e_x+i\vec e_y)(\vec e_x-i\vec e_y)=-2i\vec e_z
@@ -334,7 +334,7 @@ $$</p>
 \tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}^{\natural}=\Bigl(\frac14+B^{2}(\tilde\Pi_{\mathrm{id}})\Bigr)e_t=\Bigl(\frac14-\frac14\Bigr)e_t=0,\qquad
 B^{2}(\tilde\Pi_{\mathrm{id}})=\frac{i^{2}}{4}(\vec u\cdot\vec u)=-\frac14.
 $$</p>
-<p>The spectrum is $\{1,0\}$ and the minimal polynomial is $X(X-1)$, which is squarefree: $\tilde\Pi_{\mathrm{id}}$ is a zero divisor and is radial. The comparison of the null cone and the non-radial cone is <em>Relations between the N Norm and the Invertible and Radial Strata</em>, §<em>Independence of the Two Cones</em>.</p>
+<p>The spectrum is $\{1,0\}$ and the minimal polynomial is $X(X-1)$, which is squarefree: $\tilde\Pi_{\mathrm{id}}$ is a zero divisor and is Radial. The comparison of the null cone and the non-radial cone is <em>Relations between the N Norm and the Invertible and Radial Strata</em>, §<em>Independence of the Two Cones</em>.</p>
 <h3 id="the-isotropic-line-and-the-flag">The Isotropic Line and the Flag</h3>
 <p><strong>A non-isotropic line splits the space; an isotropic line only flags it.</strong></p>
 <p>Let $(\vec X,\vec Y)=X_xY_x+X_yY_y+X_zY_z$ be the symmetric form on the vector subspace, so that $(\vec Q,\vec Q)=B^{2}$. If $B^{2}\neq0$, the line $\mathbb{C}\vec Q$ is non-isotropic and</p>
@@ -409,7 +409,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Corollary.</strong> Every element of the centre is non-radial, and the centre is the only remarkable subspace contained in $\mathcal S$. On the quaternion and anti-Hermitian subspaces $B^2$ is a sum of squares, on the anti-quaternion and Hermitian subspaces it is the negative of a sum of squares; in each case the zero set is the real or the imaginary scalar line. Only on the vector subspace is the condition a genuine cone, the isotropic cone of complex dimension $2$ and real dimension $4$.</p>
+<p><strong>Corollary.</strong> Every element of the centre is Non-Radial, and the centre is the only remarkable subspace contained in $\mathcal S$. On the quaternion and anti-Hermitian subspaces $B^2$ is a sum of squares, on the anti-quaternion and Hermitian subspaces it is the negative of a sum of squares; in each case the zero set is the real or the imaginary scalar line. Only on the vector subspace is the condition a genuine cone, the isotropic cone of complex dimension $2$ and real dimension $4$.</p>
 <p><em>Proof.</em> The values are read from the displayed real bases: on the centre all three vector coefficients vanish; on $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$ the coefficients $Q_k$ are real or purely imaginary; on $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the scalar coefficient is real or purely imaginary and the vector coefficients are purely imaginary or real. Each non-central restriction is a sum of three squares with a sign, so its zero set is the scalar line of the subspace.</p>
 <p><strong>Corollary (the strata on the remarkable subspaces).</strong> The centre and the four real-type subspaces meet only the scalar stratum; the vector subspace meets the scalar stratum at the origin and the nilpotent stratum elsewhere; the unipotent stratum meets none of the remarkable subspaces.</p>
 <p><em>Proof.</em> On the centre and on the four real-type subspaces, $B^2=0$ forces $\vec Q=0$, so the point is scalar. On the vector subspace $Q_t=0$ by construction, so a point of $\mathcal S$ there is the origin or a nilpotent. The unipotent stratum requires $Q_t\neq0$ and $\vec Q\neq0$ together, and no remarkable subspace carries both coordinates.</p>

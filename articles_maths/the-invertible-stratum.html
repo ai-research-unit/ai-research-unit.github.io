@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Invertible Stratum — Biquaternion Universe</title>
-  <meta name="description" content="The quaternionic norm is the one multiplicative norm of the biquaternion algebra. Its non-zero set is the -regular stratum,">
+  <meta name="description" content="Conventions. Invertible means and non-invertible means; radial means and non-radial means.">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -79,7 +79,7 @@
 \mathbb{B}^{\times}=\{\tilde Q\in\mathbb{B}:\langle\tilde Q\rangle_{\natural}\neq0\},
 $$</p>
 <p>and it is exactly the group of invertibles of the plain product. This article studies that stratum as a set: its characterisation, its matrix model, its multiplicative and topological structure, and the place of the spectral condition inside it. Its partner is <em>The Non-Invertible stratum</em>, the null cone, on which the norm vanishes.</p>
-<p>The stratum is defined by one condition, and the spectrum does not split it into two open halves. It is connected. The spectral condition cuts inside it a closed stratum of real codimension two, the non-radial units, and leaves its complement, the radial units, open and dense. The two pieces are the strata $\Sigma_{11}$ and $\Sigma_{10}$ of <em>The Invertible Radial Stratum: Apotent Elements</em> and <em>The Invertible Non-Radial Stratum: Scaled Unipotent Elements</em>; this article records their place in the stratum and cites their internal study.</p>
+<p>The stratum is defined by one condition, and the spectrum does not split it into two open halves. It is connected. The spectral condition cuts inside it a closed stratum of real codimension two, the Non-Radial units, and leaves its complement, the Radial units, open and dense. The two pieces are the strata $\Sigma_{11}$ and $\Sigma_{10}$ of <em>The Invertible Radial Stratum: Apotent Elements</em> and <em>The Invertible Non-Radial Stratum: Scaled Unipotent Elements</em>; this article records their place in the stratum and cites their internal study.</p>
 <p><strong>Conventions.</strong> The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, of complex dimension four and real dimension eight, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$ and the Hermitian conjugation is $\tilde Q^{*}=\overline{Q_t}-\overline{\vec Q}$. The <strong>quaternionic norm</strong> is</p>
 <p>$$
 \langle\tilde Q\rangle_{\natural}=Q_t^2+B^2,\qquad B^2=Q_x^2+Q_y^2+Q_z^2,
@@ -106,7 +106,7 @@ $$</p>
 $$</p>
 <p><strong>Theorem (the group).</strong> $\mathbb{B}^{\times}$ is a group under the plain product.</p>
 <p><em>Proof.</em> Closure is multiplicativity: $\langle\tilde Q_2\tilde Q\rangle_{\natural}=\langle\tilde Q_2\rangle_{\natural}\langle\tilde Q\rangle_{\natural}\neq0$. Associativity is that of the algebra. The unit is $e_t$, of norm one. The inverse is the corollary above.</p>
-<p><strong>Remark (the other products).</strong> For the product $\tilde Q_2^{\natural}\tilde Q$ there is a left unit $e_t$ and no right unit, so there is no group of invertibles. The criterion is unchanged: the one-sided equations with $e_t$ have the common unique solution $\tilde Q/\langle\tilde Q\rangle_{\natural}$ exactly when $\langle\tilde Q\rangle_{\natural}\neq0$. The stratum is therefore a plain-product object; the other products select the same set and lose the group (<em>Invertibleity and Non-Invertibility in the Biquaternion Algebra</em>, §<em>The invertible case: The Group of Invertibles</em>).</p>
+<p><strong>Remark (the other products).</strong> For the product $\tilde Q_2^{\natural}\tilde Q$ there is a left unit $e_t$ and no right unit, so there is no group of invertibles. The criterion is unchanged: the one-sided equations with $e_t$ have the common unique solution $\tilde Q/\langle\tilde Q\rangle_{\natural}$ exactly when $\langle\tilde Q\rangle_{\natural}\neq0$. The stratum is therefore a plain-product object; the other products select the same set and lose the group (<em>Invertibility and Non-Invertibility in the Biquaternion Algebra</em>, §<em>The invertible case: The Group of Invertibles</em>).</p>
 <p><strong>Remark (the name).</strong> In ring theory a regular element is a non-zero-divisor, and the origin qualifies; there the regular elements are $\mathbb{B}^{\times}\cup\{0\}$. The title uses <strong>invertible</strong> in the sense of the norm, so the origin is excluded and the stratum is exactly the group of invertibles. The two readings differ at one point, the apex.</p>
 <h2 id="the-matrix-picture">The Matrix Picture</h2>
 <p><strong>Theorem (the matrix identifications).</strong> The representation $\mathsf{M}_2$ restricts to an isomorphism of complex Lie groups</p>
@@ -262,7 +262,7 @@ $$</p>
 \exp\bigl(\mathbb{C}e_t+\{\vec\Pi_{\mathrm{nil}}:\vec\Pi_{\mathrm{nil}}^2=0\}\bigr)=\Sigma_{10}.
 $$</p>
 <p>Indeed $\exp(a e_t+\vec\Pi_{\mathrm{nil}})=e^a(e_t+\vec\Pi_{\mathrm{nil}})$ for $\vec\Pi_{\mathrm{nil}}^2=0$, and every element of $\Sigma_{10}$ is of that form (<em>Biquaternion Elementary Functions</em>, §<em>The Logarithm</em>).</p>
-<p><strong>Remark (why the split is not a second stratum).</strong> The norm split is multiplicative and inversion-stable, and it is the partition that the group law follows. The spectral split is inversion-stable but not multiplicative: a product of two non-radial units can be radial, and a product of two radial units can be degenerate. It is therefore a stratification of the stratum, not a second partition of the algebra at the same level. The four-stratum grid is the simultaneous refinement, and its two regular strata are the two halves above.</p>
+<p><strong>Remark (why the split is not a second stratum).</strong> The norm split is multiplicative and inversion-stable, and it is the partition that the group law follows. The spectral split is inversion-stable but not multiplicative: a product of two Non-Radial units can be Radial, and a product of two Radial units can be degenerate. It is therefore a stratification of the stratum, not a second partition of the algebra at the same level. The four-stratum grid is the simultaneous refinement, and its two regular strata are the two halves above.</p>
 <h2 id="comparison-with-the-non-invertible-stratum">Comparison with the Non-Invertible stratum</h2>
 <p>The two strata are complementary, and the comparison is the content of the norm partition.</p>
 <div class="table-scroll"><table>
@@ -337,7 +337,7 @@ $$</p>
 <p>The invertible stratum is the non-zero set of the quaternionic norm, $\mathbb{B}^{\times}=\{N\neq0\}$, and it is exactly the group of invertibles of the plain product. Its inverse is $\tilde Q^{\natural}/\langle\tilde Q\rangle_{\natural}$; it is open and dense, of real dimension eight, with boundary the null cone $\mathcal{N}$.</p>
 <p>Under the matrix model it is $GL_2(\mathbb{C})$, the norm is the determinant, and the norm-one group is $SL_2(\mathbb{C})$. The norm is a surjective homomorphism onto $\mathbb{C}^{\times}$, with the determinant sequence $1\to SL_2(\mathbb{C})\to GL_2(\mathbb{C})\to\mathbb{C}^{\times}\to1$; the sequence does not split along the centre, and the multiplication map $\mathbb{C}^{\times}e_t\times SL_2(\mathbb{C})\to\mathbb{B}^{\times}$ is a connected two-to-one covering.</p>
 <p>The stratum is connected and non-compact and retracts onto $\mathrm{U}(2)\cong(S^1\times S^3)/\{\pm e_t\}$; its homotopy groups are $\mathbb{Z},0,\mathbb{Z}$ and its universal cover is $\mathbb{R}\times S^3$. The exponential is onto, and no continuous single-valued logarithm exists on the stratum.</p>
-<p>The spectrum does not split the stratum into two open halves. The radial units form an open dense stratum of real dimension eight, the non-radial units a closed stratum of real dimension six, the union of the scalar line and the Jordan cone. Both strata are inversion-stable, neither is product-stable, and the stratum is connected. The two strata are studied in their own articles; this article owns the stratum that contains them.</p>
+<p>The spectrum does not split the stratum into two open halves. The Radial units form an open dense stratum of real dimension eight, the Non-Radial units a closed stratum of real dimension six, the union of the scalar line and the Jordan cone. Both strata are inversion-stable, neither is product-stable, and the stratum is connected. The two strata are studied in their own articles; this article owns the stratum that contains them.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -389,11 +389,11 @@ $$</p>
 </tr>
 <tr>
 <td>$\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$</td>
-<td>the radial units</td>
+<td>the Radial units</td>
 </tr>
 <tr>
 <td>$\Sigma_{10}=\{N\neq0,\ B^2=0\}$</td>
-<td>the non-radial units</td>
+<td>the Non-Radial units</td>
 </tr>
 <tr>
 <td>$\Sigma_{10}^{\mathrm{s}}=\mathbb{C}^{\times}e_t$</td>
@@ -423,7 +423,7 @@ $$</p>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="invertibility-and-non-invertibility-in-the-biquaternion-algebra.html">Invertibleity and Non-Invertibility in the Biquaternion Algebra</a>, for the norm, the criterion, the inverse formula and the two cases</li>
+<li><a href="invertibility-and-non-invertibility-in-the-biquaternion-algebra.html">Invertibility and Non-Invertibility in the Biquaternion Algebra</a>, for the norm, the criterion, the inverse formula and the two cases</li>
 <li><a href="the-non-invertible-stratum.html">The Non-Invertible stratum</a>, for the partner article and the null cone</li>
 <li><a href="the-complete-polar-decomposition-of-an-invertible-biquaternion.html">The Complete Polar Decomposition of an Invertible Biquaternion</a>, for the modulus, the four factors and the group of invertibles</li>
 <li><a href="the-invertible-radial-stratum-apotent-elements.html">The Invertible Radial Stratum: Apotent Elements</a>, for the open dense stratum</li>

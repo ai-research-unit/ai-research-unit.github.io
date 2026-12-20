@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Non-Invertible Non-Radial Stratum: Nilpotent Elements — Biquaternion Universe</title>
-  <meta name="description" content="The biquaternion algebra carries many quadratic conditions. Two of them cut the algebra into four strata. The quaternionic norm, with, vanishes exactly on…">
+  <meta name="description" content="Conventions. Invertible means and non-invertible means; radial means and non-radial means.">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -76,7 +76,7 @@
 <h2 id="introduction">Introduction</h2>
 <p>The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries many quadratic conditions. Two of them cut the algebra into four strata. The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, vanishes exactly on the non-invertibles; its zero locus is the null cone $\mathcal{N}$. The square $B^2$ of the vector part vanishes exactly when the two eigenvalues of $\tilde Q$ coincide; its zero locus is the non-radial cone $\mathcal S$. Write $\Sigma_{ij}$ for the stratum with $i=1$ if $\langle\tilde Q\rangle_{\natural}\neq0$ and $i=0$ if $\langle\tilde Q\rangle_{\natural}=0$, and $j=1$ if $B^2\neq0$ and $j=0$ if $B^2=0$. This article treats $\Sigma_{00}$, the stratum on which both conditions degenerate; the doubly regular stratum $\Sigma_{11}$ is the stratum on which neither does.</p>
 <p>The stratum is the set-theoretic intersection of the two cones. It has three descriptions, given in §<em>The Stratum and Its Three Descriptions</em>: it is $\{Q_t=0,\ \vec Q^2=0\}$, it is the set of square-zero elements, and it is the pure stratum of the null cone with the origin adjoined. The article then proves that the nilpotent index is two and no higher, computes the geometry (a complex cone of dimension two), parametrises the stratum by $r(\vec u+i\vec u_\perp)$ and identifies every nilpotent as a rotation of the standard one, describes the elements and the special role of the origin, and records the behaviour under multiplication. The last sections compare it with the other three strata and collect the consequences.</p>
-<p><strong>Scope and naming.</strong> The product is the plain product of $\mathbb{B}$; the algebra is $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_k^2=-e_t$; the conjugation is ${}^{\natural}$, and $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$ is central. The null cone is written $\mathcal{N}$ and the non-radial cone $\mathcal S$, as in <em>Invertibleity and Non-Invertibility in the Biquaternion Algebra</em> and <em>The Spectrum of a Biquaternion</em>. A <strong>stratum</strong> is one of the four strata cut out by the two conditions. The word degenerate is qualified by the condition it refers to, so "doubly degenerate" means $\langle\tilde Q\rangle_{\natural}=0$ and $B^2=0$. <strong>The name.</strong> It is literal rather than shorthand: by the first description the stratum <em>is</em> the set of square-zero elements, so every element of it is nilpotent, the origin trivially, and no rescaling is needed to reach the shape. The other three strata are named the same way up to scale, the scaled idempotent stratum being the non-zero multiples of the non-trivial idempotents, the scaled unipotent stratum the multiples of the unipotents, and the apotent stratum their complement; the four names are defined and compared in <em>The Invertible Radial Stratum: Apotent Elements</em>, §<em>The Name: Potent and Apotent</em>. On this stratum the potency is never unique: every non-zero scalar is a potency, $\digamma_{\mathrm{ptc}}\tilde Q$ being square-zero for every $\digamma_{\mathrm{ptc}}\in\mathbb{C}^{\times}$, so the name needs no qualification. Where a multiple of the nilpotent direction is written, the scale is the coefficient $\digamma_{\mathrm{scl}}$.</p>
+<p><strong>Scope and naming.</strong> The product is the plain product of $\mathbb{B}$; the algebra is $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_k^2=-e_t$; the conjugation is ${}^{\natural}$, and $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$ is central. The null cone is written $\mathcal{N}$ and the non-radial cone $\mathcal S$, as in <em>Invertibility and Non-Invertibility in the Biquaternion Algebra</em> and <em>The Spectrum of a Biquaternion</em>. A <strong>stratum</strong> is one of the four strata cut out by the two conditions. The word degenerate is qualified by the condition it refers to, so "doubly degenerate" means $\langle\tilde Q\rangle_{\natural}=0$ and $B^2=0$. <strong>The name.</strong> It is literal rather than shorthand: by the first description the stratum <em>is</em> the set of square-zero elements, so every element of it is nilpotent, the origin trivially, and no rescaling is needed to reach the shape. The other three strata are named the same way up to scale, the scaled idempotent stratum being the non-zero multiples of the non-trivial idempotents, the scaled unipotent stratum the multiples of the unipotents, and the apotent stratum their complement; the four names are defined and compared in <em>The Invertible Radial Stratum: Apotent Elements</em>, §<em>The Name: Potent and Apotent</em>. On this stratum the potency is never unique: every non-zero scalar is a potency, $\digamma_{\mathrm{ptc}}\tilde Q$ being square-zero for every $\digamma_{\mathrm{ptc}}\in\mathbb{C}^{\times}$, so the name needs no qualification. Where a multiple of the nilpotent direction is written, the scale is the coefficient $\digamma_{\mathrm{scl}}$.</p>
 <h2 id="the-stratum-and-its-three-descriptions">The Stratum and Its Three Descriptions</h2>
 <p><strong>Definition.</strong> The stratum is</p>
 <p>$$
@@ -91,7 +91,7 @@ $$</p>
 \tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q
 $$</p>
 <p>separates the central and the vector parts, so $\tilde Q^2=0$ exactly when $Q_t^2=B^2$ and $Q_t\vec Q=0$. If $Q_t\neq0$, the second equation gives $\vec Q=0$, hence $B^2=0$, hence $Q_t^2=0$, a contradiction. Therefore $Q_t=0$, and then $B^2=0$. Conversely, $Q_t=0$ and $B^2=0$ give $\tilde Q^2=-B^2e_t=0$. This proves (ii) $\iff$ (iii). For (i), $\langle\tilde Q\rangle_{\natural}=0$ with $Q_t=0$ gives $B^2=0$; conversely $\langle\tilde Q\rangle_{\natural}=0$ with $B^2=0$ gives $Q_t^2=0$, hence $Q_t=0$.</p>
-<p><strong>Remark (the names of the pieces).</strong> On $\Sigma_{00}\setminus\{0\}$ the three descriptions say: pure, square-zero, nilpotent of index two. This is exactly the <strong>pure stratum</strong> $\mathcal{N}_{\mathrm p}$ of the null cone of <em>Invertibleity and Non-Invertibility in the Biquaternion Algebra</em>, §<em>The degeneracy case: the origin together with the zero divisors</em>. The stratum adds the origin, which is square-zero but is not a nilpotent of index two, since the word is reserved for non-zero elements. The name "nilpotent cone" refers to $\mathcal{N}_{\mathrm p}$; the stratum is that cone with its apex adjoined. Every non-zero element of the stratum is a zero divisor, non-invertible and Non-Invertible; the status table and the comparison with the idempotent stratum are <em>Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra</em>.</p>
+<p><strong>Remark (the names of the pieces).</strong> On $\Sigma_{00}\setminus\{0\}$ the three descriptions say: pure, square-zero, nilpotent of index two. This is exactly the <strong>pure stratum</strong> $\mathcal{N}_{\mathrm p}$ of the null cone of <em>Invertibility and Non-Invertibility in the Biquaternion Algebra</em>, §<em>The degeneracy case: the origin together with the zero divisors</em>. The stratum adds the origin, which is square-zero but is not a nilpotent of index two, since the word is reserved for non-zero elements. The name "nilpotent cone" refers to $\mathcal{N}_{\mathrm p}$; the stratum is that cone with its apex adjoined. Every non-zero element of the stratum is a zero divisor, non-invertible and Non-Invertible; the status table and the comparison with the idempotent stratum are <em>Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra</em>.</p>
 <h2 id="the-index">The Index</h2>
 <p><strong>Proposition (index two, and no higher).</strong> For $\tilde Q\in\mathbb{B}$,</p>
 <p>$$
@@ -118,7 +118,7 @@ $$</p>
 \boxed{\ \tilde Q=r(\vec u+i\vec u_\perp),\qquad r\geq0,\quad \vec u,\ \vec u_\perp\ \text{real unit vectors with}\ \vec u\perp\vec u_\perp\ }
 $$</p>
 <p>the origin occurring at $r=0$. In this normalisation $r$ is the modulus of the coefficient of the nilpotent direction, and the phase of that coefficient is the rotation of the ordered pair $(\vec u,\vec u_\perp)$ within its own plane: $\digamma_{\mathrm{scl}}=re^{i\phi}$ gives $\vec u'=\cos\phi\,\vec u-\sin\phi\,\vec u_\perp$ and $\vec u'_\perp=\sin\phi\,\vec u+\cos\phi\,\vec u_\perp$.</p>
-<p><strong>The count.</strong> Four real parameters: one for $r$, two for the axis $\vec u\in S^2$, and one for the position of $\vec u_\perp$ on the circle $S^1$ perpendicular to $\vec u$. This is the real dimension $4$ of §<em>Geometry</em>, the two parameters lost from $\mathbb{C}^3$ being the two real equations of $B^2=0$. This is the parametrisation of the pure stratum of <em>Invertibleity and Non-Invertibility in the Biquaternion Algebra</em>, §<em>The degeneracy case: the origin together with the zero divisors</em>, with $r=0$ adjoined.</p>
+<p><strong>The count.</strong> Four real parameters: one for $r$, two for the axis $\vec u\in S^2$, and one for the position of $\vec u_\perp$ on the circle $S^1$ perpendicular to $\vec u$. This is the real dimension $4$ of §<em>Geometry</em>, the two parameters lost from $\mathbb{C}^3$ being the two real equations of $B^2=0$. This is the parametrisation of the pure stratum of <em>Invertibility and Non-Invertibility in the Biquaternion Algebra</em>, §<em>The degeneracy case: the origin together with the zero divisors</em>, with $r=0$ adjoined.</p>
 <p><strong>The standard nilpotents at a declared frame.</strong> Fix a real unit axis $\vec u_{\mathrm r}$ and an orthonormal pair $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ perpendicular to it. The two mixed Peirce units of <em>The Peirce Index as a Pair of Weights</em>,</p>
 <p>$$
 \vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm r2}+i\vec u_{\mathrm r3}),
@@ -181,7 +181,7 @@ $$</p>
 <li>It is the apex of the null cone, and it lies on the vertex $\mathbb{C}e_t$ of the spectral cone.</li>
 <li>It is the only element of the stratum on which both multiplications are the zero map, $L_0=R_0=0$, of rank $0$ and kernel $\mathbb{B}$.</li>
 <li>It lies in the closure of every other stratum: every stratum is invariant under the scaling $\tilde Q\mapsto\lambda\tilde Q$ for $\lambda\neq0$, so every punctured neighbourhood of $0$ meets all four.</li>
-<li>It is the only diagonalisable element of the stratum, which is why "non-radial" does not coincide with "non-diagonalisable".</li>
+<li>It is the only diagonalisable element of the stratum, which is why "Non-Radial" does not coincide with "non-diagonalisable".</li>
 <li>Its spectral decomposition is the one-term writing $0=0\cdot e_t$, with every idempotent commuting with it and the Peirce matrix zero in every Peirce basis; it is the only element of the stratum for which a spectral decomposition exists.</li>
 </ul>
 <h2 id="multiplication">Multiplication</h2>
@@ -189,7 +189,7 @@ $$</p>
 <p>$$
 (\vec e_x+i\vec e_y)(\vec e_x-i\vec e_y)=-2e_t-2i\vec e_z,
 $$</p>
-<p>whose vector square is $B^2=(-2i)^2=-4\neq0$. The product lies in the Non-Invertible, radial stratum $\Sigma_{01}$.</p>
+<p>whose vector square is $B^2=(-2i)^2=-4\neq0$. The product lies in the Non-Invertible Radial Stratum $\Sigma_{01}$.</p>
 <p><strong>Theorem (where the products go).</strong> A product of two elements of $\Sigma_{00}$ is either $0$ or lies in $\Sigma_{01}$:</p>
 <p>$$
 \Sigma_{00}\cdot\Sigma_{00}\subseteq\{0\}\cup\Sigma_{01}.
@@ -234,7 +234,7 @@ $$</p>
 <td>stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$</td>
 </tr>
 <tr>
-<td><strong>Non-Invertible, radial</strong> $\Sigma_{01}$</td>
+<td><strong>Non-Invertible Radial</strong> $\Sigma_{01}$</td>
 <td>$\langle\tilde Q\rangle_{\natural}=0$, $B^2\neq0$</td>
 <td>$\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\digamma_{\mathrm{scl}}\neq0$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent; the scaled idempotents</td>
 <td>$\{\digamma_{\mathrm{scl}},0\}$, $\digamma_{\mathrm{scl}}\neq0$</td>
@@ -242,7 +242,7 @@ $$</p>
 <td>stays on $\mathcal N$; lands in $\Sigma_{01}$, $0$ or $\Sigma_{00}\setminus\{0\}$</td>
 </tr>
 <tr>
-<td><strong>Invertible, non-radial</strong> $\Sigma_{10}$</td>
+<td><strong>Invertible Non-Radial</strong> $\Sigma_{10}$</td>
 <td>$\langle\tilde Q\rangle_{\natural}\neq0$, $B^2=0$</td>
 <td>$Q_tu$, $u$ unipotent; the scaled unipotents</td>
 <td>$\{Q_t\}$, repeated, $Q_t\neq0$</td>
@@ -259,7 +259,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>On the two non-radial rows the spectral pair fails, but a canonical Jordan pair, the one selected by the definite Hermitian form, exists off the origin, and the corresponding Jordan basis is constructed in <em>The Jordan Basis of a Non-Radial Biquaternion</em>.</p>
+<p>On the two Non-Radial rows the spectral pair fails, but a canonical Jordan pair, the one selected by the definite Hermitian form, exists off the origin, and the corresponding Jordan basis is constructed in <em>The Jordan Basis of a Non-Radial Biquaternion</em>.</p>
 <p><strong>No stratum is closed under multiplication.</strong> Only the norm dichotomy is: $\mathcal{N}$ is a semigroup and $\mathbb{B}^{\times}$ is a group. The four witnesses are</p>
 <p>$$
 (e_t+\vec e_x)(e_t-\vec e_x)=2e_t\in\Sigma_{10},
@@ -418,7 +418,7 @@ $$</p>
 </tbody>
 </table></div>
 <p>The stratum is the doubly degenerate stratum: the set of square-zero elements, the intersection of the two cones, the locus on which invertibility and spectral separation are both answered in the negative, and the one place where the origin, a semisimple point, sits among the defective ones.</p>
-<p><strong>In one line.</strong> A nilpotent is $\tilde Q=Q_te_t+\vec Q$ with $Q_t=0$ and $\vec Q^2=0$: purely vector, isotropic for $Q_x^2+Q_y^2+Q_z^2$, of index two, norm- and non-radial. It is a zero divisor with $\tilde Q^2=0$, rank-two one-sided multiplications, a plane centraliser holding no non-trivial idempotent, and no eigenbasis. The nilpotents are the pure stratum of the null cone, $\mathcal{N}\cap\mathcal S$ off the origin: a complex cone of complex dimension two, parametrised by $r(\vec u+i\vec u_\perp)$, smooth off the apex and singular there; products of two nilpotents are either $0$ or scaled idempotents of $\Sigma_{01}$, and on a real form only the origin survives.</p>
+<p><strong>In one line.</strong> A nilpotent is $\tilde Q=Q_te_t+\vec Q$ with $Q_t=0$ and $\vec Q^2=0$: purely vector, isotropic for $Q_x^2+Q_y^2+Q_z^2$, of index two, norm- and Non-Radial. It is a zero divisor with $\tilde Q^2=0$, rank-two one-sided multiplications, a plane centraliser holding no non-trivial idempotent, and no eigenbasis. The nilpotents are the pure stratum of the null cone, $\mathcal{N}\cap\mathcal S$ off the origin: a complex cone of complex dimension two, parametrised by $r(\vec u+i\vec u_\perp)$, smooth off the apex and singular there; products of two nilpotents are either $0$ or scaled idempotents of $\Sigma_{01}$, and on a real form only the origin survives.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -488,7 +488,7 @@ $$</p>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="invertibility-and-non-invertibility-in-the-biquaternion-algebra.html">Invertibleity and Non-Invertibility in the Biquaternion Algebra</a>, for the quaternionic norm, the null cone and its pure and non-pure strata.</li>
+<li><a href="invertibility-and-non-invertibility-in-the-biquaternion-algebra.html">Invertibility and Non-Invertibility in the Biquaternion Algebra</a>, for the quaternionic norm, the null cone and its pure and non-pure strata.</li>
 <li><a href="the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>, for the stratum as a whole: the equation, the three strata, the geometry and the Jordan basis.</li>
 <li><a href="the-peirce-index-as-a-pair-of-weights.html">The Peirce Index as a Pair of Weights</a>, for the mixed Peirce units $\vec\Pi_{\mathrm{nil},\pm}=\tfrac12(\pm\vec u_{\mathrm{r}2}+i\vec u_{\mathrm{r}3})$ at a declared axis.</li>
 <li><a href="matrix-representations-conventions.html">Matrix Representations Conventions</a>, for the defining representation $\mathsf M_2$ and the Pauli convention used in the matrix image of the standard nilpotent.</li>

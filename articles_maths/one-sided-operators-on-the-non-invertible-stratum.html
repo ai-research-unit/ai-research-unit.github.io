@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>One-Sided Operators on the Non-Invertible Stratum — Biquaternion Universe</title>
-  <meta name="description" content="The names. The stratum is the union of two potency names:, the scaled idempotents, and, the nilpotents. The operators below are computed on both. Where a…">
+  <meta name="description" content="Conventions. Invertible means and non-invertible means; radial means and non-radial means.">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -86,7 +86,7 @@ $$</p>
 <p>$$
 \tilde Q=\tilde Q_H\tilde Q_0,\qquad \tilde Q_H=\bigl(\tilde Q\tilde Q^{*}\bigr)^{1/2},\qquad \tilde Q_0=\tilde Q_H^{+}\tilde Q,
 $$</p>
-<p>of <em>The Polar Decomposition of a non-invertible Biquaternion</em>. The factor $\tilde Q_H$ is Hermitian positive semidefinite of rank one and $\tilde Q_0$ is a partial isometry. The main result is that the one-sided operator is a scalar multiple of a partial isometry,</p>
+<p>of <em>The Polar Decomposition of a Non-Invertible Biquaternion</em>. The factor $\tilde Q_H$ is Hermitian positive semidefinite of rank one and $\tilde Q_0$ is a partial isometry. The main result is that the one-sided operator is a scalar multiple of a partial isometry,</p>
 <p>$$
 L_{\tilde Q}=2a\,L_{\tilde Q_0},\qquad R_{\tilde Q}=2a\,R_{\tilde Q_0},
 $$</p>
@@ -99,7 +99,7 @@ $$</p>
 <p>$$
 \Sigma_{00}=\{N=0,\ B^{2}=0\}:\ \tilde Q=\tilde\pi_{\mathrm{nil}}=\vec A+i\vec B,\quad \lVert\vec A\rVert=\lVert\vec B\rVert=a&gt;0,\quad \vec A\cdot\vec B=0,\quad \tilde\pi_{\mathrm{nil}}^{2}=0 .
 $$</p>
-<p>The first is the set of non-zero complex multiples of non-trivial idempotents; the second is the set of non-zero nilpotents, with the origin as its only semisimple element. The word <strong>Non-Invertible</strong> refers to the vanishing of the quaternionic norm, the word <strong>non-radial</strong> to the vanishing of $B^{2}$.</p>
+<p>The first is the set of non-zero complex multiples of non-trivial idempotents; the second is the set of non-zero nilpotents, with the origin as its only semisimple element. The word <strong>Non-Invertible</strong> refers to the vanishing of the quaternionic norm, the word <strong>Non-Radial</strong> to the vanishing of $B^{2}$.</p>
 <p>The article is organized as follows. §<em>The Polar Pair</em> proves the rank-one singular value decomposition for $\Sigma_{01}$ and the canonical Hermitian pair for $\Sigma_{00}$. §<em>The One-Sided Operators</em> computes the composition laws, the rank, the spectrum, the image and the kernel on both strata. §<em>The Polar Pair, One-Sided</em> proves the scalar collapse and reads the operator through the pair. §<em>The Eigenbasis and the Two Slots</em> gives the diagonal form and the spinorial reading for $\Sigma_{01}$. §<em>The Exponential</em> computes the one-parameter group on both strata. §<em>Worked Examples</em> treats a Hermitian idempotent, a non-Hermitian idempotent, the standard nilpotent and a complex scalar multiple. The article closes with the summary, the notation and the readings.</p>
 <h2 id="the-polar-pair">The Polar Pair</h2>
 <p>The two strata carry two different polar pairs, and the difference is the eigenvalue at which the positive factor acts. On $\Sigma_{01}$ the pair is a rank-one projection scaled by $2a$ and the partial isometry is a scalar times an idempotent. On $\Sigma_{00}$ the positive factor is $2a\tilde\Pi_{\mathrm{id},+}$ and the partial isometry is itself nilpotent. The common statement is the scalar collapse of §<em>The Polar Pair, One-Sided</em>.</p>
@@ -161,8 +161,8 @@ $$</p>
 =\tilde Q_0 .
 $$</p>
 <p>Finally $\tilde Q_H\tilde Q_0=2aP\tilde Q_0=2a\tilde Q_0=\tilde Q$.</p>
-<p>The pair $(\tilde Q_H,\tilde Q_0)$ is the general pair of <em>The Polar Decomposition of a non-invertible Biquaternion</em>, specialized to the rank-one case. It is not the modulus–unit pair: the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}$ is zero, while $\tilde Q_H$ is a non-zero rank-one element. The number $2a$ is the non-zero singular value of $\tilde Q$; it is not an eigenvalue in general (it coincides with $\digamma_{\mathrm{scl}}$ when $\kappa=1$ and $\digamma_{\mathrm{scl}}&gt;0$).</p>
-<h3 id="the-closed-form-on-math117">The closed form on $\Sigma_{01}$</h3>
+<p>The pair $(\tilde Q_H,\tilde Q_0)$ is the general pair of <em>The Polar Decomposition of a Non-Invertible Biquaternion</em>, specialized to the rank-one case. It is not the modulus–unit pair: the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}$ is zero, while $\tilde Q_H$ is a non-zero rank-one element. The number $2a$ is the non-zero singular value of $\tilde Q$; it is not an eigenvalue in general (it coincides with $\digamma_{\mathrm{scl}}$ when $\kappa=1$ and $\digamma_{\mathrm{scl}}&gt;0$).</p>
+<h3 id="the-closed-form-on-math121">The closed form on $\Sigma_{01}$</h3>
 <p>Let $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}=2Q_t\neq0$ and $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent. Put</p>
 <p>$$
 \tilde{Ζ}=2\tilde\Pi_{\mathrm{id}}-e_t,\qquad
@@ -203,7 +203,7 @@ $$</p>
 <p>$$
 \tilde Q_0^{2}=\frac{Q_t}{a}\,\tilde Q_0 .
 $$</p>
-<p>The scalar $Q_t/a$ is non-zero, so $\tilde Q_0/(Q_t/a)=\tilde\Pi_{\mathrm{id}}$ is an idempotent. This is the algebraic form of the radiality: the normalized element is a scalar times an idempotent, not a nilpotent. The spectral wall is the boundary at which the overlap $v^{\dagger}u$ vanishes; there the normalized element is nilpotent, not a scalar times an idempotent.</p>
+<p>The scalar $Q_t/a$ is non-zero, so $\tilde Q_0/(Q_t/a)=\tilde\Pi_{\mathrm{id}}$ is an idempotent. This is the algebraic form of the Radiality: the normalized element is a scalar times an idempotent, not a nilpotent. The spectral wall is the boundary at which the overlap $v^{\dagger}u$ vanishes; there the normalized element is nilpotent, not a scalar times an idempotent.</p>
 <h3 id="the-canonical-hermitian-pair">The canonical Hermitian pair</h3>
 <p>Let $\tilde\pi_{\mathrm{nil}}=\vec A+i\vec B$ with $\vec A,\vec B$ real, orthogonal and of equal norm $a&gt;0$. The vector</p>
 <p>$$
@@ -280,7 +280,7 @@ u^{\dagger}u=v^{\dagger}v=1,
 \qquad
 u\perp v .
 $$</p>
-<p>The two singular vectors are orthogonal; this is the matrix form of the non-radiality. The polar factors are</p>
+<p>The two singular vectors are orthogonal; this is the matrix form of the Non-Radiality. The polar factors are</p>
 <p>$$
 P=u u^{\dagger}=\tilde\Pi_{\mathrm{id},+},
 \qquad
@@ -900,7 +900,7 @@ $$</p>
 <p>The norm fixes the rank and the spectral condition fixes the defect, on both strata.</p>
 <ul>
 <li>The norm degeneration fixes the rank: on the null cone the one-sided operator has rank two, and its image is a totally isotropic plane, a left ideal for $L$ and a right ideal for $R$.</li>
-<li>The radiality fixes the Jordan type: on $\Sigma_{01}$ the operator is a projection up to scale, not a nilpotent, and its minimal polynomial is squarefree.</li>
+<li>The Radiality fixes the Jordan type: on $\Sigma_{01}$ the operator is a projection up to scale, not a nilpotent, and its minimal polynomial is squarefree.</li>
 <li>The spectral degeneration fixes the Jordan type on $\Sigma_{00}$: the operator is nilpotent with two blocks of size two and minimal polynomial $X^{2}$.</li>
 <li>The polar pair collapses to a scalar times a partial isometry, $L_{\tilde Q}=2aL_{\tilde Q_0}$; the positive factor acts as the scalar $2a$ on the image.</li>
 <li>The non-zero singular value $2a$ is the singular value of the element, repeated twice. The gap between the spectrum and the singular values is the measure of the defect, and it is largest on $\Sigma_{00}$, where the only eigenvalue is zero.</li>
@@ -1023,7 +1023,7 @@ $$</p>
 <ul>
 <li><a href="two-sided-operators-on-the-non-invertible-stratum.html">Two-Sided Operators on the Non-Invertible stratum</a>, for the two-sided operator on the same two strata.</li>
 <li><a href="one-sided-operators-on-the-invertible-stratum.html">One-Sided Operators on the Invertible stratum</a>, §<em>The Exponential of the One-Sided Operator</em>, for the operator exponential off the null cone, where the four-factor word exists.</li>
-<li><a href="the-polar-decomposition-of-a-non-invertible-biquaternion.html">The Polar Decomposition of a non-invertible Biquaternion</a>, for the two-factor polar pair used throughout.</li>
+<li><a href="the-polar-decomposition-of-a-non-invertible-biquaternion.html">The Polar Decomposition of a Non-Invertible Biquaternion</a>, for the two-factor polar pair used throughout.</li>
 <li><a href="introduction-to-the-operators-on-the-four-strata.html">Introduction to the Operators on the four strata</a>, for the three operators, the doubling rule and the table of the four strata.</li>
 <li><a href="the-non-invertible-radial-stratum-scaled-idempotent-elements.html">The Non-Invertible Radial Stratum: Scaled Idempotent Elements</a> and <a href="the-non-invertible-non-radial-stratum-nilpotent-elements.html">The Non-Invertible Non-Radial Stratum: Nilpotent Elements</a>, for the element-level descriptions of $\Sigma_{01}$ and $\Sigma_{00}$.</li>
 </ul>

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Radial and Non-Radial Splits in the Dual-Number Algebra — Biquaternion Universe</title>
-  <meta name="description" content="The names. In the potency vocabulary of The Invertible Radial Stratum: Apotent Elements, the tetrad collapses here to two members: scaled…">
+  <meta name="description" content="Conventions. Invertible means and non-invertible means; radial means and non-radial means.">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -139,10 +139,10 @@ $$</p>
 <p><strong>Remark (the matrix conventions).</strong> The matrix $\begin{pmatrix}a&amp;b\\0&amp;a\end{pmatrix}$ often written for $L_Q$ is the matrix in the reversed basis $(\varepsilon,1)$, the matrix-element representation $\mathsf{M}_2(Q)$ of <em>$M_2(R)$ Triangular Representation</em>, and the matrix of left multiplication in the reversed basis. In the column convention and the basis $(1,\varepsilon)$ it is the transpose $\begin{pmatrix}a&amp;0\\b&amp;a\end{pmatrix}$, the regular representation of <em>Dual-Numbers Linear Representations</em>. The characteristic polynomial, trace, determinant and Jordan type are the same in all readings, since the matrices are similar or transposes.</p>
 <h2 id="the-theorem-universal-non-radiality">The Theorem: Universal Non-Radiality</h2>
 <p><strong>Radiality is the separation of the two roots of the characteristic polynomial; in $\mathbb{C}_{\mathrm{dln},R}$ there are never two roots to separate.</strong></p>
-<p><strong>Definition (radial, non-radial).</strong> An element $Q$ is <strong>radial</strong> if its characteristic polynomial is squarefree, equivalently if it has two distinct eigenvalues in $R$. It is <strong>non-radial</strong> if its characteristic polynomial has a repeated root, equivalently if its discriminant vanishes.</p>
-<p><strong>Theorem (every element is non-radial).</strong> For every $Q\in\mathbb{C}_{\mathrm{dln},R}$, the characteristic polynomial is $(X-a)^2$, of discriminant zero. Hence every element is non-radial, and there is no radial element.</p>
+<p><strong>Definition (Radial, Non-Radial).</strong> An element $Q$ is <strong>Radial</strong> if its characteristic polynomial is squarefree, equivalently if it has two distinct eigenvalues in $R$. It is <strong>Non-Radial</strong> if its characteristic polynomial has a repeated root, equivalently if its discriminant vanishes.</p>
+<p><strong>Theorem (every element is Non-Radial).</strong> For every $Q\in\mathbb{C}_{\mathrm{dln},R}$, the characteristic polynomial is $(X-a)^2$, of discriminant zero. Hence every element is Non-Radial, and there is no Radial element.</p>
 <p><em>Proof.</em> The characteristic polynomial was computed in the preceding section; a square has a repeated root and discriminant zero.</p>
-<p><strong>Definition (the sectors).</strong> For $i,j\in\{0,1\}$, let $\Sigma_{ij}$ be the set of elements with $\langle Q\rangle\neq0$ if $i=1$ and $\langle Q\rangle=0$ if $i=0$, and with $Q$ radial if $j=1$ and non-radial if $j=0$. Thus</p>
+<p><strong>Definition (the sectors).</strong> For $i,j\in\{0,1\}$, let $\Sigma_{ij}$ be the set of elements with $\langle Q\rangle\neq0$ if $i=1$ and $\langle Q\rangle=0$ if $i=0$, and with $Q$ Radial if $j=1$ and Non-Radial if $j=0$. Thus</p>
 <p>$$
 \Sigma_{11} = \{\langle Q\rangle\neq0,\ p_Q \text{ squarefree}\}, \qquad
 \Sigma_{10} = \{\langle Q\rangle\neq0,\ p_Q \text{ not squarefree}\},
@@ -285,10 +285,10 @@ $$</p>
 <p>Here $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[j]$ with $j^2=1$ and norm $a^2-b^2$; $\mathbb{H}$ is the quaternion algebra with norm $q_t^2+\lvert\vec q\rvert^2$; $\mathbb{B}$ is the biquaternion algebra with $B^2=Q_x^2+Q_y^2+Q_z^2$ and spectral polynomial as in <em>The Spectrum of a Biquaternion</em>; and $\mathbb{C}_{\mathrm{dln}}$ is the dual algebra, where $\langle b\varepsilon\rangle = b^2\varepsilon^2 = 0$.</p>
 <p><strong>Theorem (the discriminant is the norm of the pure part).</strong> In each row of the table, the spectral polynomial is $(X-a)^2+\langle\pi\rangle$ and its discriminant is $-4\langle\pi\rangle$.</p>
 <p><em>Proof.</em> The complex and split-complex rows are the ordinary quadratic formulae for the matrices of multiplication by $a+bi$ and $a+bj$. The quaternion row is the spectral polynomial of <em>Quaternion Spectral Theory</em>, and the biquaternion row is that of <em>The Spectrum of a Biquaternion</em>, with pure part $\vec q$ or $\vec Q$ and its norm. The dual row is the characteristic polynomial of the preceding section, with pure part $b\varepsilon$ and norm $\langle b\varepsilon\rangle=b^2\varepsilon^2=0$.</p>
-<p><strong>Corollary (radiality in the five algebras).</strong> In $\mathbb{C}$, $\mathbb{C}_{\mathrm{spl}}$, $\mathbb{H}$ and $\mathbb{B}$ the radial locus is the complement of the vanishing locus of a non-zero quadratic form in the pure part; it is non-empty and, over $\mathbb{R}$ or $\mathbb{C}$, open and dense. In $\mathbb{C}_{\mathrm{dln}}$ the radial locus is empty.</p>
+<p><strong>Corollary (Radiality in the five algebras).</strong> In $\mathbb{C}$, $\mathbb{C}_{\mathrm{spl}}$, $\mathbb{H}$ and $\mathbb{B}$ the radial locus is the complement of the vanishing locus of a non-zero quadratic form in the pure part; it is non-empty and, over $\mathbb{R}$ or $\mathbb{C}$, open and dense. In $\mathbb{C}_{\mathrm{dln}}$ the radial locus is empty.</p>
 <p><em>Proof.</em> The discriminant is $-4\langle\pi\rangle$, and the pure-part norm is a non-zero quadratic form in the first four algebras. A non-zero quadratic form is a non-zero polynomial function, so it takes a non-zero value at some point, and its zero set is closed with empty interior; hence its complement is non-empty, open and dense. In $\mathbb{C}_{\mathrm{dln}}$ the pure part has norm zero, so the discriminant vanishes identically; this is the theorem of §<em>The Theorem: Universal Non-Radiality</em>.</p>
 <h2 id="summary">Summary</h2>
-<p>The dual-number algebra $\mathbb{C}_{\mathrm{dln},R}$ has a single spectral phenomenon: every $Q=a+b\varepsilon$ has $p_Q=(X-a)^2$, discriminant zero, spectrum $\{a\}$, and eigenspace of dimension two when $b=0$ and one when $b\neq0$. Every element is non-radial, so $\Sigma_{11}=\Sigma_{01}=\varnothing$, $\Sigma_{10}=\{a\neq0\}$ and $\Sigma_{00}=\mathrm{M}$.</p>
+<p>The dual-number algebra $\mathbb{C}_{\mathrm{dln},R}$ has a single spectral phenomenon: every $Q=a+b\varepsilon$ has $p_Q=(X-a)^2$, discriminant zero, spectrum $\{a\}$, and eigenspace of dimension two when $b=0$ and one when $b\neq0$. Every element is Non-Radial, so $\Sigma_{11}=\Sigma_{01}=\varnothing$, $\Sigma_{10}=\{a\neq0\}$ and $\Sigma_{00}=\mathrm{M}$.</p>
 <p>Non-Radiality is not defect. The minimal polynomial is $X-a$ on the real axis and $(X-a)^2$ off it, so the real axis is the semisimple stratum and $b\neq0$ is the defective set; the defect is carried by the nilpotent part $b\varepsilon\in\mathrm{M}$, and $\mathrm{M}\setminus\{0\}$ is the subset with eigenvalue zero, not the whole defective set. Off the real axis the operator is $J_2(a)$ in the basis $(\varepsilon,b^{-1})$, the eigenspace is $R\varepsilon$, and there is no eigenbasis. The only idempotents are $0$ and $1$, so the only spectral decomposition is the one-term $Q=a\cdot1$ of the real axis; the additive Jordan–Chevalley decomposition $Q=a\cdot1+b\varepsilon$ always exists but is not spectral.</p>
 <p>The comparison with the neighbouring algebras is the comparison of discriminants: in $\mathbb{C}$, $\mathbb{C}_{\mathrm{spl}}$, $\mathbb{H}$ and $\mathbb{B}$ the spectral polynomial is $(X-a)^2+\langle\pi\rangle$ with discriminant $-4\langle\pi\rangle$, so the radial locus is non-empty; in $\mathbb{C}_{\mathrm{dln}}$ the pure part $b\varepsilon$ has norm zero, the discriminant vanishes identically, and the radial locus is empty.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -338,7 +338,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\operatorname{disc}p_Q=0$</td>
-<td>the discriminant; non-radiality is universal</td>
+<td>the discriminant; Non-Radiality is universal</td>
 </tr>
 <tr>
 <td>$m_Q$</td>
@@ -366,7 +366,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\Sigma_{ij}$</td>
-<td>the norm/spectrum sectors: $i$ for the norm, $j$ for radiality</td>
+<td>the norm/spectrum sectors: $i$ for the norm, $j$ for Radiality</td>
 </tr>
 <tr>
 <td>$\mathsf{M}_2(Q)=\begin{pmatrix}a&amp;b\\0&amp;a\end{pmatrix}$</td>

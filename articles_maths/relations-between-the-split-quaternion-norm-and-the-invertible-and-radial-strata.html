@@ -90,7 +90,7 @@ $$</p>
 <p>The set $\mathcal Z$ is the <strong>zero-divisor cone</strong>: by <em>Split-Quaternion Norm and Invertibility</em>, its non-zero elements are exactly the zero divisors. The set $\mathcal C$ is the <strong>spectral cone</strong>: by <em>Radial and Non-Radial Splits in the Split-Quaternion Algebra</em>, its elements are exactly those with a repeated eigenvalue.</p>
 <p>Both conditions are homogeneous quadratics on $\mathbb R^4$. The form $S$ depends only on the vector part and has inertia $(2,1)$ on $\mathbb R^3$. The form $t^2-S$ depends on $t$ as well and has inertia $(2,2)$ on $\mathbb R^4$.</p>
 <p><strong>Theorem (logical independence).</strong> Neither condition implies the other.</p>
-<p><em>Proof.</em> The element $1+\vec e_y$ has $q\bar q=1-1=0$ and $S=1$, so it is Non-Invertible and radial. The element $1+\vec e_x+\vec e_y$ has $q\bar q=1-0=1$ and $S=-1+1=0$, so it is Invertible and non-radial. Hence $\mathcal Z$ is not contained in $\mathcal C$, and $\mathcal C$ is not contained in $\mathcal Z$.</p>
+<p><em>Proof.</em> The element $1+\vec e_y$ has $q\bar q=1-1=0$ and $S=1$, so it is Non-Invertible and Radial. The element $1+\vec e_x+\vec e_y$ has $q\bar q=1-0=1$ and $S=-1+1=0$, so it is Invertible and Non-Radial. Hence $\mathcal Z$ is not contained in $\mathcal C$, and $\mathcal C$ is not contained in $\mathcal Z$.</p>
 <p><strong>Theorem (algebraic independence).</strong> The two quadratic forms $t^2-S$ and $S$ are algebraically independent in $\mathbb R[t,q_x,q_y,q_z]$.</p>
 <p><em>Proof.</em> Their gradients are</p>
 <p>$$
@@ -120,7 +120,7 @@ $$</p>
 <p><em>Proof.</em> The gradients of $t^2-S$ and $S$ are displayed above. The gradient of $t^2-S$ vanishes only at the origin, so $\mathcal Z$ is smooth off the origin; the gradient of $S$ vanishes exactly when $\vec v=0$, so $\mathcal C$ is smooth off the scalar line and singular along it. Both have dimension $3$. The intersection is one equation $q_x^2=q_y^2+q_z^2$ in $V$, with non-zero gradient off the origin, so it has dimension $2$. On $N_V\setminus\{0\}$ we have $t=0$, and the two gradients are $(0,2q_x,-2q_y,-2q_z)$ and $(0,-2q_x,2q_y,2q_z)$, which are opposite; hence the tangent planes coincide.</p>
 <p>The intersection is not the origin, so the cones are not disjoint. They meet along the whole nilpotent cone, a two-dimensional subset of $\mathbb R^4$. The complement of their union is the open dense set $\Sigma_{11}$ of <em>The four strata of the Split-Quaternion Algebra</em>; the union has empty interior, because it is a finite union of zero sets of non-zero polynomials.</p>
 <h2 id="zero-divisors-with-non-zero-trace">Zero Divisors with Non-Zero Trace</h2>
-<p><strong>Theorem (simple spectrum on the zero-divisor cone).</strong> Let $q=t+\vec v$ with $t^2=S$ and $t\neq0$. Then $q$ is a zero divisor, $q$ is radial, and $q$ is semisimple. Its eigenvalues are $0$ and $2t$, and</p>
+<p><strong>Theorem (simple spectrum on the zero-divisor cone).</strong> Let $q=t+\vec v$ with $t^2=S$ and $t\neq0$. Then $q$ is a zero divisor, $q$ is Radial, and $q$ is semisimple. Its eigenvalues are $0$ and $2t$, and</p>
 <p>$$
 q^2=2tq.
 $$</p>
@@ -129,7 +129,7 @@ $$</p>
 <p>$$
 p_q(\lambda)=(\lambda-t)^2-S=\lambda^2-2t\lambda=\lambda(\lambda-2t),
 $$</p>
-<p>whose roots $0$ and $2t$ are distinct because $t\neq0$. Hence $S=t^2\neq0$, so $q$ is radial. Cayley–Hamilton gives $q^2-2tq+(t^2-S)=0$, that is $q^2=2tq$. Dividing by $2t$ gives $e^2=e$. The element $e$ is non-zero because $q$ is. If $f=1-e$ were zero, then $q=2t$ would be scalar and $S=0$, contradicting $S=t^2\neq0$; so $f$ is non-zero. Finally $ef=e-e^2=0$, and $q=2t e=2t e+0\cdot f$. The decomposition is unique because the eigenvalues are distinct.</p>
+<p>whose roots $0$ and $2t$ are distinct because $t\neq0$. Hence $S=t^2\neq0$, so $q$ is Radial. Cayley–Hamilton gives $q^2-2tq+(t^2-S)=0$, that is $q^2=2tq$. Dividing by $2t$ gives $e^2=e$. The element $e$ is non-zero because $q$ is. If $f=1-e$ were zero, then $q=2t$ would be scalar and $S=0$, contradicting $S=t^2\neq0$; so $f$ is non-zero. Finally $ef=e-e^2=0$, and $q=2t e=2t e+0\cdot f$. The decomposition is unique because the eigenvalues are distinct.</p>
 <p><strong>Example.</strong> For $q=1+\vec e_y$ we have $t=1$, $S=1$, $e=(1+\vec e_y)/2$ and $f=(1-\vec e_y)/2$. The spectrum is $\{0,2\}$, and $q$ is a zero divisor with an eigenbasis. The zero-divisor cone is therefore not contained in the spectral cone, and a zero divisor need not be defective.</p>
 <h2 id="invertibles-on-the-spectral-cone">Invertibles on the Spectral Cone</h2>
 <p><strong>Theorem (invertibles and defect on the spectral cone).</strong> Let $S=0$. Then $q$ is invertible exactly when $t\neq0$. If $t\neq0$ and $\vec v\neq0$, then $q$ is defective: its minimal polynomial is $(\lambda-t)^2$, its characteristic polynomial is $(\lambda-t)^4$, its eigenspace has dimension $2$, and its Jordan type is $(2,2)$. If $t\neq0$ and $\vec v=0$, then $q=t$ is scalar and semisimple, with minimal polynomial $\lambda-t$ and Jordan type $(1,1,1,1)$.</p>
@@ -210,7 +210,7 @@ $$</p>
 <p><em>Proof.</em> This follows from the table.</p>
 <h2 id="summary">Summary</h2>
 <p>The norm $t^2-S$ and the spectral form $S$ are independent: $1+\vec e_y$ has norm $0$ and $S=1$, $1+\vec e_x+\vec e_y$ has norm $1$ and $S=0$, and their gradients are independent at $1+\vec e_y$. Their zero sets are $\mathcal Z$ and $\mathcal C$; their intersection is the nilpotent cone $\{t=0,S=0\}$, not the origin. The cones are distinct, neither contains the other, and they are tangent along the non-zero nilpotents.</p>
-<p>On $\mathcal Z$ with $t\neq0$, the element is semisimple and radial, with eigenvalues $0$ and $2t$ and $q=2t e$, where $e=q/(2t)$ is an idempotent. On $\mathcal C$, an element is invertible exactly when $t\neq0$; an invertible element is defective exactly when $\vec v\neq0$, and the scalar units are semisimple.</p>
+<p>On $\mathcal Z$ with $t\neq0$, the element is semisimple and Radial, with eigenvalues $0$ and $2t$ and $q=2t e$, where $e=q/(2t)$ is an idempotent. On $\mathcal C$, an element is invertible exactly when $t\neq0$; an invertible element is defective exactly when $\vec v\neq0$, and the scalar units are semisimple.</p>
 <p>The norm, the characteristic polynomial and the minimal polynomial form a strict chain of two, four and six types: the norm separates units from zero divisors, the characteristic polynomial separates the four strata, and the minimal polynomial separates the six strata.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
