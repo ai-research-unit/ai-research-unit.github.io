@@ -7437,7 +7437,7 @@
 <!-- the dual and the dual basis; the natural pairing; the conjugate dual; the Hermitian identification; the transpose and the adjoint. -->
 
 <a href="articles_maths/the-realification-of-c4.html">The Realification of $\mathbb{C}^4$</a>
-<!-- $\mathbb{C}^{4}$ as $\mathbb{R}^{8}$; restriction of scalars; recovery of $J$; the four inertias $(8,0)$, $(8,0)$, $(4,4)$, $(4,4)$; the symplectic real and imaginary parts of the alternating forms; the dictionary. -->
+<!-- $\mathbb{C}^{4}$ as $\mathbb{R}^{8}$; restriction of scalars; recovery of $J$; the real and imaginary parts of $H$ and $B$: $\operatorname{Re}H$ of inertia $(8,0)$, $\operatorname{Im}H$ symplectic of rank $8$, and $\operatorname{Re}B$, $\operatorname{Im}B$ both of inertia $(4,4)$; the symplectic real and imaginary parts of the alternating forms; the dictionary. -->
 
 #### Linear Maps and the Endomorphism Algebra
 
@@ -7513,8 +7513,38 @@
 
 #### The Four-Dimensional Complex Space
 
+<a href="articles_maths/the-complex-four-dimensional-space-of-the-biquaternion-carrier.html">The Complex Four-Dimensional Space of the Biquaternion Carrier</a>
+<!-- the biquaternion carrier $\mathbb{C}^{4}$: the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, the scalar $i$, the generic element $\tilde Q$, the scalar--vector split, the three coordinate systems, and the vector-space identification with $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$; no product. -->
+
+<a href="articles_maths/the-complex-structure-j-of-the-biquaternion-carrier.html">The Complex Structure $J$ of the Biquaternion Carrier</a>
+<!-- $J(\tilde Q)=i\tilde Q$, $J^{2}=-I$; the matrix in the paired real basis; the criterion $TJ=JT$ for complex-linear and $TJ=-JT$ for complex-antilinear real maps; the splitting $T_{\pm}=\tfrac12(T\mp JTJ)$; the realification $\mathbb{R}^{8}$ distinguished from the real form $V_{\mathbb{R}}\cong\mathbb{R}^{4}$. -->
+
+<a href="articles_maths/the-four-conjugations-of-the-biquaternion-carrier.html">The Four Conjugations of the Biquaternion Carrier</a>
+<!-- the quaternion conjugation ${}^{\natural}$, the coefficient conjugation $\bar{\cdot}$, the Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ and the anti-Hermitian conjugation $\flat=-{}^{*}$; the sign patterns on the eight real coordinates; linearity and antilinearity; the Klein group $\{\mathrm{id},{}^{\natural},\bar{\cdot},{}^{*}\}$; the three splittings and the orbits. -->
+
+<a href="articles_maths/the-coordinate-systems-of-a-biquaternion-element.html">The Coordinate Systems of a Biquaternion Element</a>
+<!-- the complex, real and quaternionic coordinates of $\tilde Q$; the bases and the scalar systems $\mathbb{C}$, $\mathbb{R}$ and $\mathbb{H}$; the labels $t,x,y,z$ and the two free bits of orientation and scalar sign. -->
+
+<a href="articles_maths/the-distinguished-subspaces-of-the-biquaternion-carrier.html">The Distinguished Subspaces of the Biquaternion Carrier</a>
+<!-- the scalar line $\mathbb{C}e_t$, the vector subspace $\mathbb{C}\vec e_x\oplus\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z$, the totally real span $V_{\mathbb{R}}$ and its $i$-multiple, the quaternion and $i$-quaternion subspaces, and the three splittings; no product, ideal or axis. -->
+
+<a href="articles_maths/the-standard-hermitian-and-bilinear-forms-on-the-biquaternion-carrier.html">The Standard Hermitian and Bilinear Forms on the Biquaternion Carrier</a>
+<!-- the standard Hermitian form $H(\tilde Q,\tilde R)=\sum_\mu Q_\mu\bar R_\mu$ and the standard bilinear form $B_{\mathrm{std}}(\tilde Q,\tilde R)=\sum_\mu Q_\mu R_\mu$; Gram matrices, action of $J$, positivity and isotropy, isometry groups $\mathrm{U}(4)$ and $\mathrm{O}(4,\mathbb{C})$, and a forward pointer to the products; no product. -->
+
+<a href="articles_maths/the-alternating-forms-and-the-exterior-square-of-the-biquaternion-carrier.html">The Alternating Forms and the Exterior Square of the Biquaternion Carrier</a>
+<!-- $\Lambda^{2}(\mathbb{C}^{4})^{*}$ and $\Lambda^{2}\mathbb{C}^{4}$, the identification by $B_{\mathrm{std}}$, the Pfaffian, ranks $0,2,4$, the Klein quadric, the Hodge star and the $3+3$ split; forward pointers to the product brackets; no product. -->
+
+<a href="articles_maths/the-dual-of-the-biquaternion-carrier-and-the-pairings.html">The Dual of the Biquaternion Carrier and the Pairings</a>
+<!-- the dual basis and the natural pairing; the complex-linear identification from $B_{\mathrm{std}}$ and the complex-antilinear identification from $H$ with the conjugate dual; transpose, adjoint and the matrices of sesquilinear forms. -->
+
+<a href="articles_maths/the-realification-of-the-biquaternion-carrier.html">The Realification of the Biquaternion Carrier</a>
+<!-- $\mathbb{C}^{4}_{\mathbb{R}}\cong\mathbb{R}^{8}$, the real basis $e_\mu,ie_\mu$, the matrix of $J$, the linear--antilinear splitting, the real and imaginary parts of the forms and their inertias, and the complex--real dictionary. -->
+
+<a href="articles_maths/the-sesquilinear-forms-on-the-biquaternion-carrier.html">The Sesquilinear Forms on the Biquaternion Carrier</a>
+<!-- the general sesquilinear forms on the carrier: matrix model, change of basis, adjoint form, Hermitian and skew-Hermitian classes, nondegeneracy and radicals, orthogonal complements, inertia, unitary and special unitary groups, and the bijection with endomorphisms through the standard Hermitian form; no product. -->
+
 <a href="articles_maths/the-complex-four-dimensional-space-results-used-in-the-biquaternion-algebra.html">The Complex Four-Dimensional Space: Results Used in the Biquaternion Algebra</a>
-<!-- the space, the coordinates, $J$, the four conjugations, the real reading, the endomorphism and sesquilinear vocabulary, each stated and referenced to its C4 article. -->
+<!-- the summary of the category: the space, the coordinates, $J$, the four conjugations, the real reading, the forms and the dual, each stated and referenced to its C4 article. -->
 
 #### The Four Products, their forms and their halves
 <!-- the halves are the symmetric and antisymmetric decompositions of the four products, treated inside the four product articles and in the general halves articles cited there. -->
