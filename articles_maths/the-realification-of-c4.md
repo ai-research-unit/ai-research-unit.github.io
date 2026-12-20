@@ -20,11 +20,11 @@ where the right side is the complex product of $Q$ by the real number $a$. The c
 
 **Proposition (the dimension doubles).** $\dim_{\mathbb{R}}\mathbb{C}^4_{\mathbb{R}}=2\dim_{\mathbb{C}}\mathbb{C}^4=8$, and the real basis is
 $$
-e_t,\vec e_x,\vec e_y,\vec e_z,ie_t,i\vec e_x,i\vec e_y,i\vec e_z.
+e_t,e_x,e_y,e_z,ie_t,ie_x,ie_y,ie_z.
 $$
 The real coordinates are the eight numbers $q_\mu,q'_\mu$ in
 $$
-\tilde Q=q_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z+q'_t(ie_t)+q'_x(i\vec e_x)+q'_y(i\vec e_y)+q'_z(i\vec e_z),
+\tilde Q=q_te_t+q_xe_x+q_ye_y+q_ze_z+q'_t(ie_t)+q'_x(ie_x)+q'_y(ie_y)+q'_z(ie_z),
 \qquad Q_\mu=q_\mu+iq'_\mu.
 $$
 
@@ -112,7 +112,7 @@ and $\operatorname{Re}H(JQ_1,JQ_2)=\operatorname{Re}H(Q_1,Q_2)$, $\operatorname{
 - $\operatorname{Im}B=\sum_\mu(q_\mu r'_\mu+q'_\mu r_\mu)$ is symmetric and nondegenerate, of inertia $(4,4)$;
 - the Kähler form $\Omega=-\operatorname{Im}H=\sum_\mu dq_\mu\wedge dq'_\mu$ is alternating, nondegenerate and positive on the complex lines.
 
-*Proof.* In the real basis $e_t,\vec e_x,\vec e_y,\vec e_z,ie_t,i\vec e_x,i\vec e_y,i\vec e_z$ the form $\operatorname{Re}H$ is the identity matrix; it is the sum of the eight squares $q_\mu^2+{q'_\mu}^2$, hence of inertia $(8,0)$. The form $\Omega$ is $\sum_\mu dq_\mu\wedge dq'_\mu$; in the paired basis $(e_\mu,ie_\mu)$ its matrix is block diagonal with four copies of $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, of rank $8$. The form $\operatorname{Re}B=\sum_\mu(q_\mu^2-{q'_\mu}^2)$ has four positive and four negative coefficients, inertia $(4,4)$; the form $\operatorname{Im}B=\sum_\mu 2q_\mu q'_\mu$ is block diagonal with four copies of $\begin{pmatrix}0&1\\1&0\end{pmatrix}$, each of eigenvalues $\pm1$, again of inertia $(4,4)$.
+*Proof.* In the real basis $e_t,e_x,e_y,e_z,ie_t,ie_x,ie_y,ie_z$ the form $\operatorname{Re}H$ is the identity matrix; it is the sum of the eight squares $q_\mu^2+{q'_\mu}^2$, hence of inertia $(8,0)$. The form $\Omega$ is $\sum_\mu dq_\mu\wedge dq'_\mu$; in the paired basis $(e_\mu,ie_\mu)$ its matrix is block diagonal with four copies of $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, of rank $8$. The form $\operatorname{Re}B=\sum_\mu(q_\mu^2-{q'_\mu}^2)$ has four positive and four negative coefficients, inertia $(4,4)$; the form $\operatorname{Im}B=\sum_\mu 2q_\mu q'_\mu$ is block diagonal with four copies of $\begin{pmatrix}0&1\\1&0\end{pmatrix}$, each of eigenvalues $\pm1$, again of inertia $(4,4)$.
 
 **Proposition (the alternating forms).** Let $\alpha\in\Lambda^2(\mathbb{C}^4)^{*}$ and write $\alpha=a+ib$ on the real space, with $a=\operatorname{Re}\alpha$ and $b=\operatorname{Im}\alpha$ real alternating $2$-forms on $\mathbb{R}^8$. The real and imaginary parts vanish on the same real vectors as $\alpha$: $\operatorname{rad}a=\operatorname{rad}b=\operatorname{rad}\alpha$. In particular, if $\alpha$ is nondegenerate then $a$ and $b$ are both nondegenerate of rank $8$; if $\alpha$ has complex rank $2$ then $a$ and $b$ have rank at most $4$.
 
@@ -141,7 +141,7 @@ The complex and the real statements are collected below.
 | the set $\mathbb{C}^4$ | the set $\mathbb{R}^8$ |
 | addition | addition |
 | multiplication by $\lambda\in\mathbb{C}$ | multiplication by $\operatorname{Re}\lambda$ and by $\operatorname{Im}\lambda$ composed with $J$ |
-| the complex basis $e_t,\vec e_x,\vec e_y,\vec e_z$ | the real basis $e_t,\vec e_x,\vec e_y,\vec e_z,ie_t,i\vec e_x,i\vec e_y,i\vec e_z$ |
+| the complex basis $e_t,e_x,e_y,e_z$ | the real basis $e_t,e_x,e_y,e_z,ie_t,ie_x,ie_y,ie_z$ |
 | $\dim_{\mathbb{C}}=4$ | $\dim_{\mathbb{R}}=8$ |
 | a complex subspace $W$ | a real subspace $W$ with $JW=W$ |
 | a complex-linear $T$ ($TJ=JT$) | a real-linear map commuting with $J$ |

@@ -18,7 +18,7 @@ $$
 $$
 with the sum, the scalar multiplication and the composition of maps.
 
-**Theorem (the matrix algebra).** After the choice of the complex basis $e_t,\vec e_x,\vec e_y,\vec e_z$, the map $T\mapsto M(T)$ sending an operator to its matrix is an isomorphism of $\mathbb{C}$-algebras
+**Theorem (the matrix algebra).** After the choice of the complex basis $e_t,e_x,e_y,e_z$, the map $T\mapsto M(T)$ sending an operator to its matrix is an isomorphism of $\mathbb{C}$-algebras
 $$
 \operatorname{End}_{\mathbb{C}}(\mathbb{C}^4)\cong\mathsf{M}_4(\mathbb{C}).
 $$

@@ -30,7 +30,7 @@ The inverse sends $T$ to $T\circ c$, since $c^2=\mathrm{id}$.
 
 *Proof.* If $A$ is complex-linear, then $A(c(\lambda Q))=A(\bar\lambda c(Q))=\bar\lambda A(c(Q))$, so $A\circ c$ is antilinear. Conversely, if $T$ is antilinear, then $A=T\circ c$ is complex-linear, because $A(\lambda Q)=T(\bar\lambda c(Q))=\lambda T(c(Q))=\lambda A(Q)$, and $T=A\circ c$. The map $A\mapsto A\circ c$ is complex-linear in $A$ and bijective by the two formulas.
 
-**Remark (the matrix form).** In the complex basis $e_t,\vec e_x,\vec e_y,\vec e_z$, every antilinear map is
+**Remark (the matrix form).** In the complex basis $e_t,e_x,e_y,e_z$, every antilinear map is
 $$
 T(Q)=A\bar Q,\qquad A\in\mathsf{M}_4(\mathbb{C}),
 $$
@@ -86,7 +86,7 @@ $$
 
 **Proposition (the standard real structure).** The coefficient conjugation $c(Q)=\bar Q$ is an antilinear involution whose fixed space is the real span
 $$
-V_{\mathbb{R}}=\operatorname{span}_{\mathbb{R}}\{e_t,\vec e_x,\vec e_y,\vec e_z\},
+V_{\mathbb{R}}=\operatorname{span}_{\mathbb{R}}\{e_t,e_x,e_y,e_z\},
 $$
 of real dimension $4$. Every antilinear involution $\sigma$ has a fixed space of real dimension $4$, and there is a complex basis of $V$ in which $\sigma$ is the coefficient conjugation.
 

@@ -5305,7 +5305,7 @@
 <a href="articles_maths/the-real-quadratic-family-and-its-bifurcations.html">The Real Quadratic Family and Its Bifurcations</a>
 <!-- the family $x\mapsto x^2+c$ on the line, its intervals of stability, the period-doubling cascade and the Feigenbaum constants; the real Mandelbrot set as the intersection of the complex one with the real axis, cited to the complex article of this category; the topological dynamics and the bifurcation theory of Part III read on the arithmetic of the line; the comparison with the complex, the quaternion and the split cases. -->
 
-## $\mathbb{R}^{2}$ space
+## $\mathbb{R}^{2}$ Space
 
 <!-- the real plane as a real vector space: the dimension-specific articles of the algebra, topology, analysis and geometry of $\mathbb{R}^{2}$; no algebra structure, no complex structure. -->
 
@@ -5682,7 +5682,7 @@
 <a href="articles_maths/the-dual-number-iterated-function-systems.html">The Dual-Number Iterated Function Systems</a>
 <!-- the contractions of the dual-number plane, where the nilpotent direction is contracted at the derivative of the real part of the contraction; the attractors, which are the products of a real self-similar set with the infinitesimal direction and are not fractal in the dual coordinate; the relation to the shears and the parabolic rotations of this category and to the one-dimensional systems of the real category; the comparison of the dual systems with the complex and the split-complex ones. -->
 
-## $\mathbb{R}^{3}$ space
+## $\mathbb{R}^{3}$ Space
 
 <!-- the real space of dimension three as a real vector space: the dimension-specific articles of the algebra, topology, analysis and geometry of $\mathbb{R}^{3}$; no algebra structure, no complex structure. -->
 
@@ -5751,7 +5751,7 @@
 <a href="articles_maths/the-lorentzian-space-r21.html">The Lorentzian Space $\mathbb{R}^{2,1}$</a>
 <!-- the metric of inertia $(2,1)$; the null cone; the hyperboloid model and the projective Klein model of the hyperbolic plane; the group $\mathrm{SO}(2,1)$. -->
 
-## $\mathbb{R}^{4}$ space
+## $\mathbb{R}^{4}$ Space
 
 <!-- the real space of dimension four as a real vector space: the dimension-specific articles of the algebra, topology, analysis and geometry of $\mathbb{R}^{4}$; no algebra structure, no complex or quaternionic structure. -->
 
@@ -6827,7 +6827,7 @@
 <a href="articles_maths/iterated-function-systems-in-the-complex-plane.html">Iterated Function Systems in the Complex Plane</a>
 <!-- the iterated function systems of similarities of the plane, their attractors and the open set condition; the Hecke and Kleinian groups as the linear source of the systems, and the limit sets of the Kleinian groups as self-similar sets; the relation to the Schottky and the Apollonian systems and to the Kleinian limit sets of *Riemann Surfaces*; the coding of the attractor by the shift space, which is the complex instance of the general theory of *Fractal Geometry*. -->
 
-## $\mathbb{C}^{2}$ space
+## $\mathbb{C}^{2}$ Space
 
 <!-- the complex vector space $\mathbb{C}^2$ of complex dimension two and real dimension four; this category owns the carrier, its two scalar structures, the bases, the complex structure $J$, the forms, the norm, the topology, the analysis, the geometry and the matrix model; it cites the algebra categories for products on the same carrier. -->
 
@@ -7300,7 +7300,7 @@
 <a href="articles_maths/color-video-compression-and-deblurring-with-reduced-biquaternion-tensors.html">Color Video Compression and Deblurring with Reduced Biquaternion Tensors</a>
 <!-- A color video is a stack of frames, and a stack of frames is a third-order tensor. Encoding the three color channels as the three imaginary units of a reduced biquaternion puts the whole video into one reduced biquaternion tensor, whose t-SVD compresses it and whose tensor equations deblur it. This article describes the encoding, the compression by the rank-$k$ truncation, the peak signal-to-noise ratio, the deblurring by the tensor equation, and the cost of the algorithms against the quaternion tensor algorithms they improve on. -->
 
-## $\mathbb{C}^{3}$ space
+## $\mathbb{C}^{3}$ Space
 
 <!-- the complex vector space $\mathbb{C}^3$ of complex dimension three and real dimension six; the category treats the space, its structures, its linear and antilinear maps, its forms, its topology, its analysis and its geometry without a product of two elements. No algebra category sits on $\mathbb{C}^{3}$; this category is the source of the carrier and of the vocabulary of the products on four-dimensional spaces. -->
 
@@ -7410,7 +7410,7 @@
 <a href="articles_maths/the-polynomial-maps-of-c3.html">The Polynomial Maps of $\mathbb{C}^{3}$</a>
 <!-- the iteration of polynomial maps in three complex variables; the Julia sets; the Hénon maps of $\mathbb{C}^{2}$ cited; the Nagata automorphism cited to The Affine and Polynomial Automorphisms of $\mathbb{C}^{3}$. -->
 
-## $\mathbb{C}^{4}$ space
+## $\mathbb{C}^{4}$ Space
 
 <!-- the complex vector space $\mathbb{C}^4$ of complex dimension four and real dimension eight; the category treats the space, its structures, its linear and antilinear maps, its forms, its topology, its analysis and its geometry without a product of two elements. The products of two elements belong to the Biquaternions category; this category is the source of the carrier and of the vocabulary the products use. -->
 
@@ -7419,7 +7419,7 @@
 #### The Space and Its Structures
 
 <a href="articles_maths/the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>
-<!-- the complex vector space $\mathbb{C}^{4}$ with basis $e_t,\vec e_x,\vec e_y,\vec e_z$ and the scalar imaginary $i$; the generic element $\tilde Q=Q_te_t+\vec Q$ and its real, complex and quaternionic coordinate systems; the eight real coordinates and the four complex ones; the scalar–vector split; the labels of the four directions and the two free bits, the cyclic order of $x,y,z$ and the sign of $i$; no product and no table. -->
+<!-- the complex vector space $\mathbb{C}^{4}$ with basis $e_t,e_x,e_y,e_z$ and the scalar imaginary $i$; the generic element $\tilde Q=Q_te_t+\vec Q$ and its real, complex and quaternionic coordinate systems; the eight real coordinates and the four complex ones; the scalar–vector split; the labels of the four directions and the two free bits, the cyclic order of $x,y,z$ and the sign of $i$; no product and no table. -->
 
 <a href="articles_maths/the-complex-structure-j.html">The Complex Structure $J$</a>
 <!-- the operator $J(\tilde Q)=i\tilde Q$; $J^2=-I$; a real-linear map is $\mathbb{C}$-linear if and only if $TJ=JT$ and $\mathbb{C}$-antilinear if and only if $TJ=-JT$; the linear–antilinear decomposition of a real-linear map; the real reading of the space and its real form. No product is used. -->

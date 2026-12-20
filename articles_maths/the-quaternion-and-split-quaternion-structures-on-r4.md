@@ -35,7 +35,7 @@ the algebra of $2\times2$ real matrices with the usual product; a presentation i
 
 ## What the Space Uses
 
-**Citation only.** Both products are cited, not developed: this article states what the algebras are and where they are treated. The space $\mathbb{R}^{4}$ carries **no** product in `R4 space`: the linear algebra of the space (complex structures, the quaternionic triple, the alternating forms and the Hodge star) is developed in the other articles of the category and uses neither $\mathbb{H}$ nor $\mathbb{H}^{\mathrm{spl}}$.
+**Citation only.** Both products are cited, not developed: this article states what the algebras are and where they are treated. The space $\mathbb{R}^{4}$ carries **no** product in *$\mathbb{R}^{4}$ Space*: the linear algebra of the space (complex structures, the quaternionic triple, the alternating forms and the Hodge star) is developed in the other articles of the category and uses neither $\mathbb{H}$ nor $\mathbb{H}^{\mathrm{spl}}$.
 
 **The bridge.** The quaternionic triple of *The Complex Structures on $\mathbb{R}^{4}$ and the Quaternionic Triple* is the representation of $\mathbb{H}$ on $\mathbb{R}^{4}$ by left multiplication; the algebra product is the multiplication of $\mathbb{H}$ cited above. The identification is of the space with the algebra as a vector space, not a structure of the space.
 

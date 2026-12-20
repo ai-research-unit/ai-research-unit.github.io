@@ -216,15 +216,15 @@
 
 #### [Real Numbers](site_map/maths-real-numbers.html)
 
-#### [$\mathbb{R}^{2}$ space](site_map/maths-mathbb-r-2-space.html)
+#### [$\mathbb{R}^{2}$ Space](site_map/maths-mathbb-r-2-space.html)
 
 #### [Split-Complex Numbers](site_map/maths-split-complex-numbers.html)
 
 #### [Dual Numbers](site_map/maths-dual-numbers.html)
 
-#### [$\mathbb{R}^{3}$ space](site_map/maths-mathbb-r-3-space.html)
+#### [$\mathbb{R}^{3}$ Space](site_map/maths-mathbb-r-3-space.html)
 
-#### [$\mathbb{R}^{4}$ space](site_map/maths-mathbb-r-4-space.html)
+#### [$\mathbb{R}^{4}$ Space](site_map/maths-mathbb-r-4-space.html)
 
 #### [Quaternions](site_map/maths-quaternions.html)
 
@@ -238,15 +238,15 @@
 
 #### [Complex Numbers](site_map/maths-complex-numbers.html)
 
-#### [$\mathbb{C}^{2}$ space](site_map/maths-mathbb-c-2-space.html)
+#### [$\mathbb{C}^{2}$ Space](site_map/maths-mathbb-c-2-space.html)
 
 #### [Duo-Complex Numbers](site_map/maths-duo-complex-numbers.html)
 
 #### [Reduced Biquaternions](site_map/maths-reduced-biquaternions.html)
 
-#### [$\mathbb{C}^{3}$ space](site_map/maths-mathbb-c-3-space.html)
+#### [$\mathbb{C}^{3}$ Space](site_map/maths-mathbb-c-3-space.html)
 
-#### [$\mathbb{C}^{4}$ space](site_map/maths-mathbb-c-4-space.html)
+#### [$\mathbb{C}^{4}$ Space](site_map/maths-mathbb-c-4-space.html)
 
 #### [Biquaternions](site_map/maths-biquaternions.html)
 

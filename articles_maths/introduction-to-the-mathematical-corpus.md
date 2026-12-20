@@ -41,13 +41,13 @@ A catalogue lists examples and non-examples side by side. Beside the objects tha
 
 A catalogue also records a warning where an object is expected and does not appear — $\mathbb{H}$ is a division ring but not a field, $\mathbb{O}$ is a division algebra but not a ring, the orthogonal group is not a group-layer object because it is defined by a form — each with the article in which the object is introduced. Every list is assembled from the introductions and the *Summary of Notation* sections of the articles of Parts I to IV, which is what keeps it true as the corpus grows.
 
-### Part VI : Non-Complex Studies
+### Part VI : Structures with Non-Complex Coefficients
 
-Parts I to IV develop the general theory layer by layer. Part VI reverses the direction and studies one system at a time, taking each system through the whole ladder. It gathers the categories whose coefficient ring is **not** $\mathbb{C}$: the Booleans, the naturals, the integers, the rationals, the reals, the split-complex numbers, the dual numbers, the quaternions, the split-quaternions, the split-biquaternions and the real matrix algebras $M_n(\mathbb{R})$. Its articles take each system through Parts I to IV. The split and degenerate systems are here because their coefficient ring is $\mathbb{R}$ or $\mathbb{C}_{\mathrm{spl}}$, not $\mathbb{C}$.
+Parts I to IV develop the general theory layer by layer. Part VI reverses the direction and studies one system at a time, taking each system through the whole ladder. It gathers the categories whose coefficient ring is **not** $\mathbb{C}$: the Booleans, the naturals, the integers, the rationals, the reals, the real spaces $\mathbb{R}^{2}$, $\mathbb{R}^{3}$ and $\mathbb{R}^{4}$, the split-complex numbers, the dual numbers, the quaternions, the split-quaternions, the split-biquaternions and the real matrix algebras $M_n(\mathbb{R})$. Its articles take each system through Parts I to IV. The split and degenerate systems are here because their coefficient ring is $\mathbb{R}$ or $\mathbb{C}_{\mathrm{spl}}$, not $\mathbb{C}$.
 
-### Part VII : Complex Studies
+### Part VII : Structures with Complex Coefficients
 
-Part VII completes the synthetic traversal with the categories whose coefficient field **is** $\mathbb{C}$: the complex numbers, the complex two-dimensional space and the duo-complex algebra on it, the reduced biquaternions, the space $\mathbb{C}^4$, the biquaternions, the complex matrix algebras $M_n(\mathbb{C})$ and $M_2(\mathbb{C})$ to $M_6(\mathbb{C})$, and the structural comparison around the biquaternions. The two synthetic Parts share their method and differ only in the coefficient ring; the complexification of a real system is the passage from Part VI to Part VII.
+Part VII completes the synthetic traversal with the categories whose coefficient field **is** $\mathbb{C}$: the complex numbers, the complex spaces $\mathbb{C}^{2}$, $\mathbb{C}^{3}$ and $\mathbb{C}^{4}$, the duo-complex algebra on $\mathbb{C}^{2}$, the reduced biquaternions, the biquaternions, the complex matrix algebras $M_n(\mathbb{C})$ and $M_2(\mathbb{C})$ to $M_6(\mathbb{C})$, and the structural comparison around the biquaternions. The two synthetic Parts share their method and differ only in the coefficient ring; the complexification of a real system is the passage from Part VI to Part VII.
 
 The sizes of the parts are deliberately not recorded here. Articles are written continuously, so a census that is accurate today is stale tomorrow; the menu is the only authority on what exists and on what is still planned. What is stable is the structure, and the structure is what the rest of this article describes.
 
@@ -176,7 +176,7 @@ The same object therefore appears at several depths, and that is intended. The q
 
 An important corollary: **an object is not moved merely because a later structure could be placed on it.** The rule applies only when an article actually uses the new structure. The integers are a ring (in *Rings and Fields*) and also, with the discrete distance, a topological group (in *Topology on Groups*) and a locally compact group — but the article on the integers as a ring stays in *Rings and Fields*, because it reasons with the ring structure alone.
 
-**Part V is outside the correspondence.** *Catalogues* is not a layer and carries no new structure: its categories cut across the five slots rather than repeating them, and its articles gather the objects of Parts I to IV into lists without adding to them. It is placed after the four parts, whose objects it lists, and before *Non-Complex Studies* and *Complex Studies*.
+**Part V is outside the correspondence.** *Catalogues* is not a layer and carries no new structure: its categories cut across the five slots rather than repeating them, and its articles gather the objects of Parts I to IV into lists without adding to them. It is placed after the four parts, whose objects it lists, and before *Structures with Non-Complex Coefficients* and *Structures with Complex Coefficients*.
 
 ## The Three Boundaries
 
@@ -293,7 +293,7 @@ For the same reason the *Automorphisms and Derivations* article of a system sits
 The last three parts are not layers, and their tests are different in kind.
 
 - **Part V : Catalogues.** A catalogue introduces no structure and proves no theorem, so its test is not what it may use but what it may do: it names an object and points to the article that introduces it. It may name anything from any part, because naming a structure is not using it.
-- **Parts VI and VII : Non-Complex Studies and Complex Studies.** A system article may use the whole ladder, because it is written once the ladder is complete. Its test is not the layer but the **system**, and the Part is fixed by the coefficient ring: $\mathbb{C}$ in Part VII, anything else in Part VI. It may use any part, but only for the one system it treats.
+- **Parts VI and VII : Structures with Non-Complex Coefficients and Structures with Complex Coefficients.** A system article may use the whole ladder, because it is written once the ladder is complete. Its test is not the layer but the **system**, and the Part is fixed by the coefficient ring: $\mathbb{C}$ in Part VII, anything else in Part VI. It may use any part, but only for the one system it treats.
 
 ### Quick reference
 
@@ -304,8 +304,8 @@ The last three parts are not layers, and their tests are different in kind.
 | the derivative, the smooth structure, a measure or an integral | Part III : Analysis |
 | a chosen distance or form read as an object — its shape, its motions or its figures | Part IV : Geometry |
 | nothing of its own; names and pointers only | Part V : Catalogues |
-| the whole ladder, applied to one system at a time, coefficient ring not $\mathbb{C}$ | Part VI : Non-Complex Studies |
-| the whole ladder, applied to one system at a time, coefficient field $\mathbb{C}$ | Part VII : Complex Studies |
+| the whole ladder, applied to one system at a time, coefficient ring not $\mathbb{C}$ | Part VI : Structures with Non-Complex Coefficients |
+| the whole ladder, applied to one system at a time, coefficient field $\mathbb{C}$ | Part VII : Structures with Complex Coefficients |
 
 ## The Synthetic Progression
 
@@ -393,7 +393,7 @@ Where a physical interpretation exists and is worth stating, it belongs to the b
 
 ## Summary
 
-The mathematical corpus is organised in seven parts. Part I, Algebra, builds the objects — sets, groups, rings and fields, linear spaces, algebras — and carries the **form** and its **algebraic norm**, whose values lie in the ring or the algebra; what it lacks is a **length**, that is a norm selected to take positive real values. Part II, Topology, makes that selection — the **topological norm** — and places the distance it defines on each object of Part I in turn, with *Topology on Linear Spaces* for the norm and *Topology on Algebras with a degree-2 form* for the topological reading of a form, together with the algebraic topology, the sheaves and the algebraic geometry built on its cohomology. Part III, Analysis, uses the derivative and the measure that the distance supplies — the differential calculus, the smooth manifolds and the differential topology, the Lie groups, the integration, the analytic functions, the spectral theory, the differential equations, and the probability and ergodic theory, information theory, dynamical systems and fractal analysis that only a limit can define. Part IV, Geometry, reads the distance as an object rather than as a tool: its shape, its motions, its figures and its settings, its synthesis with analysis in Hodge theory, the index theorem and the geometric flows, and its further subjects Arithmetic Tensor Geometry and Fractal Geometry. Part V, Catalogues, gathers the objects of Parts I to IV into transversal lists, one kind of object per article, naming each object and pointing to the articles that introduce it without introducing or proving anything. Part VI, Non-Complex Studies, and Part VII, Complex Studies, re-traverse the whole ladder one system at a time, the first for the systems whose coefficient ring is not $\mathbb{C}$, the second for the systems over $\mathbb{C}$; the progression runs from the Booleans to the biquaternions.
+The mathematical corpus is organised in seven parts. Part I, Algebra, builds the objects — sets, groups, rings and fields, linear spaces, algebras — and carries the **form** and its **algebraic norm**, whose values lie in the ring or the algebra; what it lacks is a **length**, that is a norm selected to take positive real values. Part II, Topology, makes that selection — the **topological norm** — and places the distance it defines on each object of Part I in turn, with *Topology on Linear Spaces* for the norm and *Topology on Algebras with a degree-2 form* for the topological reading of a form, together with the algebraic topology, the sheaves and the algebraic geometry built on its cohomology. Part III, Analysis, uses the derivative and the measure that the distance supplies — the differential calculus, the smooth manifolds and the differential topology, the Lie groups, the integration, the analytic functions, the spectral theory, the differential equations, and the probability and ergodic theory, information theory, dynamical systems and fractal analysis that only a limit can define. Part IV, Geometry, reads the distance as an object rather than as a tool: its shape, its motions, its figures and its settings, its synthesis with analysis in Hodge theory, the index theorem and the geometric flows, and its further subjects Arithmetic Tensor Geometry and Fractal Geometry. Part V, Catalogues, gathers the objects of Parts I to IV into transversal lists, one kind of object per article, naming each object and pointing to the articles that introduce it without introducing or proving anything. Part VI, Structures with Non-Complex Coefficients, and Part VII, Structures with Complex Coefficients, re-traverse the whole ladder one system at a time, the first for the systems whose coefficient ring is not $\mathbb{C}$, the second for the systems over $\mathbb{C}$; the progression runs from the Booleans to the biquaternions.
 
 Parts I to III share one five-slot spine — Foundations, Groups, Rings and Fields, Linear Spaces, Algebras — and each part adds its own further subjects after them. The spine follows the object ladder, in which each layer adds exactly one structure to the layer above. Geometry is not a layer and adds no structure, but the distance can be placed on the object of every rung, so geometry is read at every rung and its categories follow the same slots in the same order — *Foundations of Geometry*, *Geometry on Groups*, *Geometry on Rings and Fields*, *Geometry on Linear Spaces*, *Geometry on Algebras* — closing with its further subjects, *Geometric Analysis*, *Arithmetic Tensor Geometry* and *Fractal Geometry*.
 
@@ -411,7 +411,7 @@ The corpus is pure mathematics. No article is about an application of mathematic
 
 | Symbol | Meaning |
 |---|---|
-| Part I, II, III, IV, V, VI, VII | Algebra, Topology, Analysis, Geometry, Catalogues, Non-Complex Studies, Complex Studies |
+| Part I, II, III, IV, V, VI, VII | Algebra, Topology, Analysis, Geometry, Catalogues, Structures with Non-Complex Coefficients, Structures with Complex Coefficients |
 | Foundations, Groups, Rings and Fields, Linear Spaces, Algebras, Further subjects | the five-slot spine shared by Parts I to III, and the further subjects each part adds after it |
 | Rule 1 | no part may use a structure it has not yet introduced, and no article may use a concept — an example included — that a later article introduces |
 | Rule 2 | the parts are strictly ordered; algebra is the most fundamental |

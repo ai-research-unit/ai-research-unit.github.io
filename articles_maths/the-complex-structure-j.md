@@ -30,7 +30,7 @@ $$
 J:(q_\mu,q'_\mu)\longmapsto(-q'_\mu,q_\mu).
 $$
 
-In the real basis $e_t,\vec e_x,\vec e_y,\vec e_z,ie_t,i\vec e_x,i\vec e_y,i\vec e_z$, the matrix of $J$ is block diagonal with four copies of the rotation block $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$.
+In the real basis $e_t,e_x,e_y,e_z,ie_t,ie_x,ie_y,ie_z$, the matrix of $J$ is block diagonal with four copies of the rotation block $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$.
 
 **The complex structure.** An operator with $J^{2}=-I$ is a complex structure on the real space. The space carries the one $J$ defined by its scalar imaginary, and the complex scalars are recovered from it, $\lambda=q+iq'$ acting as $qI+q'J$.
 
@@ -54,7 +54,7 @@ Then $T=T_{+}+T_{-}$, $T_{+}$ commutes with $J$ and $T_{-}$ anticommutes with it
 
 ## The Real Reading
 
-The space read over the real numbers is $\mathbb{R}^{8}$, with the real basis $e_t,\vec e_x,\vec e_y,\vec e_z,ie_t,i\vec e_x,i\vec e_y,i\vec e_z$ and the eight real coordinates $q_\mu,q'_\mu$. In this reading:
+The space read over the real numbers is $\mathbb{R}^{8}$, with the real basis $e_t,e_x,e_y,e_z,ie_t,ie_x,ie_y,ie_z$ and the eight real coordinates $q_\mu,q'_\mu$. In this reading:
 
 - the complex scalar multiplication is not part of the data; the scalars are $\mathbb{R}$;
 - the operator $J$ is part of the data, a real-linear operator with $J^{2}=-I$;

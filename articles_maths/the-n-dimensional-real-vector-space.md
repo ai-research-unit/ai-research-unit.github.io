@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The space $\mathbb{R}^{n}$ is the set of ordered $n$-tuples of real numbers with coordinatewise addition and scalar multiplication. This article fixes the space and its linear structure alone. No product of two elements is defined here, and no algebra structure on the underlying set is developed: the algebras that live on $\mathbb{R}$, $\mathbb{R}^{2}$ and $\mathbb{R}^{4}$ belong to their own categories, and the three real space categories R2 space, R3 space and R4 space cite this article at $n=2,3,4$.
+The space $\mathbb{R}^{n}$ is the set of ordered $n$-tuples of real numbers with coordinatewise addition and scalar multiplication. This article fixes the space and its linear structure alone. No product of two elements is defined here, and no algebra structure on the underlying set is developed: the algebras that live on $\mathbb{R}$, $\mathbb{R}^{2}$ and $\mathbb{R}^{4}$ belong to their own categories, and the three real space categories $\mathbb{R}^{2}$ Space, $\mathbb{R}^{3}$ Space and $\mathbb{R}^{4}$ Space cite this article at $n=2,3,4$.
 
 ## The Space and Its Basis
 
@@ -22,7 +22,7 @@ The numbers $x_i$ are the **coordinates** of $x$ in the standard basis. The map 
 
 **Dimension.** $\mathbb{R}^{n}$ has dimension $n$ over $\mathbb{R}$: any basis has $n$ elements, and $\mathbb{R}^{n}\cong\mathbb{R}^{m}$ as real vector spaces if and only if $n=m$. Over $\mathbb{Q}$ the same set is a vector space of infinite dimension (it contains $\mathbb{R}$ itself); the dimension statement is over $\mathbb{R}$ and the scalar field is always named.
 
-**The trivial cases.** $\mathbb{R}^{0}=\{0\}$ is the zero space; $\mathbb{R}^{1}=\mathbb{R}$ is the real line (*The Real Numbers*). The space $\mathbb{R}^{n}$ for $n=2,3,4$ is the object of the categories R2 space, R3 space and R4 space.
+**The trivial cases.** $\mathbb{R}^{0}=\{0\}$ is the zero space; $\mathbb{R}^{1}=\mathbb{R}$ is the real line (*The Real Numbers*). The space $\mathbb{R}^{n}$ for $n=2,3,4$ is the object of the categories $\mathbb{R}^{2}$ Space, $\mathbb{R}^{3}$ Space and $\mathbb{R}^{4}$ Space.
 
 ## Linear Structure and No Product
 
@@ -58,4 +58,4 @@ The numbers $x_i$ are the **coordinates** of $x$ in the standard basis. The map 
 
 **The complex structure.** An endomorphism $J$ with $J^{2}=-I$ exists if and only if $n$ is even, since it makes $\mathbb{R}^{n}$ a complex vector space of dimension $n/2$; for odd $n$ none exists (*The Absence of a Complex Structure on $\mathbb{R}^{3}$*).
 
-**The complexification.** The complexification is $\mathbb{R}^{n}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}^{n}$, of real dimension $2n$ and complex dimension $n$ (*Extension of Scalars*). The realification of $\mathbb{C}^{n}$ is $\mathbb{R}^{2n}$; the space $\mathbb{C}^{4}$ as a space belongs to Part VII (*The Space $\mathbb{C}^{4}$*).
+**The complexification.** The complexification is $\mathbb{R}^{n}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}^{n}$, of real dimension $2n$ and complex dimension $n$ (*Extension of Scalars*). The realification of $\mathbb{C}^{n}$ is $\mathbb{R}^{2n}$; the space $\mathbb{C}^{4}$ as a space belongs to Part VII (*$\mathbb{C}^{4}$ Space*).

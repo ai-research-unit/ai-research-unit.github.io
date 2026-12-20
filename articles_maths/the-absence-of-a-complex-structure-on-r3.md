@@ -34,7 +34,7 @@ satisfies $J^{2}=-I$: $\mathbb{R}^{2m}$ admits a complex structure.
 
 ## Consequences for $\mathbb{R}^{3}$
 
-**No complex coordinates.** $\mathbb{R}^{3}$ cannot be written as $\mathbb{C}^{m}$: $\mathbb{C}^{m}$ has real dimension $2m$ and $2m\neq3$. The complex spaces near the R categories are $\mathbb{C}^{1}$ (real dimension $2$, the plane), $\mathbb{C}^{2}$ (real dimension $4$) and $\mathbb{C}^{4}$ (real dimension $8$, *The Space $\mathbb{C}^{4}$*), and the complexification of $\mathbb{R}^{3}$ is $\mathbb{C}^{3}$, of real dimension $6$ (*Extension of Scalars*).
+**No complex coordinates.** $\mathbb{R}^{3}$ cannot be written as $\mathbb{C}^{m}$: $\mathbb{C}^{m}$ has real dimension $2m$ and $2m\neq3$. The complex spaces near the R categories are $\mathbb{C}^{1}$ (real dimension $2$, the plane), $\mathbb{C}^{2}$ (real dimension $4$) and $\mathbb{C}^{4}$ (real dimension $8$, *$\mathbb{C}^{4}$ Space*), and the complexification of $\mathbb{R}^{3}$ is $\mathbb{C}^{3}$, of real dimension $6$ (*Extension of Scalars*).
 
 **No invariant splitting.** An odd-dimensional real space has no $J$-invariant splitting into two equal halves: the only decompositions $\mathbb{R}^{3}=U\oplus U'$ that could be swapped by a $J$ would have $\dim U=\dim U'=\tfrac32$, impossible.
 

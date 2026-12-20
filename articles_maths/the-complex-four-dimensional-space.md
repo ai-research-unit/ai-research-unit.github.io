@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article fixes the space on which the biquaternion algebra is built, before any product is defined. It is a complex vector space of dimension four, with a basis written $e_t,\vec e_x,\vec e_y,\vec e_z$, and one extra piece of data: the scalar imaginary $i$ is a scalar of the coefficient field. No multiplication of two elements is introduced here, and no table of products is printed.
+This article fixes the space on which the biquaternion algebra is built, before any product is defined. It is a complex vector space of dimension four, with a basis written $e_t,e_x,e_y,e_z$, and one extra piece of data: the scalar imaginary $i$ is a scalar of the coefficient field. No multiplication of two elements is introduced here, and no table of products is printed.
 
 The article reads the space, the generic element $\tilde Q$ and the three coordinate systems in which the element is written. The complex structure read over the real scalars is *The Complex Structure $J$*. The four conjugations and their group are *The Four Conjugations*. The products are the next category, *The Four Products (first approach)*; the first of them turns this space into the biquaternion algebra.
 
@@ -11,13 +11,13 @@ The article reads the space, the generic element $\tilde Q$ and the three coordi
 **Definition.** The space is the complex vector space $\mathbb{C}^{4}$ with basis
 
 $$
-e_t,\qquad \vec e_x,\qquad \vec e_y,\qquad \vec e_z .
+e_t,\qquad e_x,\qquad e_y,\qquad e_z .
 $$
 
 **The generic element.** A generic element is a complex linear combination of the four basis vectors,
 
 $$
-\tilde Q = Q_t e_t + Q_x\vec e_x + Q_y\vec e_y + Q_z\vec e_z = \sum_{\mu\in\{t,x,y,z\}} Q_\mu e_\mu ,
+\tilde Q = Q_t e_t + Q_xe_x + Q_ye_y + Q_ze_z = \sum_{\mu\in\{t,x,y,z\}} Q_\mu e_\mu ,
 \qquad Q_\mu = q_\mu + i q'_\mu \in \mathbb{C},
 $$
 
@@ -27,7 +27,7 @@ with eight real numbers $q_\mu,q'_\mu$. The four coefficients are the complex co
 
 **The central scalar.** The scalar imaginary $i$ is the imaginary unit of the coefficient field, $i^2=-1$. It is a scalar: it multiplies coefficients and never a basis vector. It occurs in no linear relation among the four basis elements.
 
-**The scalar part and the vector part.** The element splits as $\tilde Q=Q_te_t+\vec Q$, with the **scalar part** $Q_te_t$ and the **vector part** $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The split is the coordinate split of the basis into its first vector and its last three. The subspace spanned by $e_t$ is the **scalar line**, and that spanned by $\vec e_x,\vec e_y,\vec e_z$ is the **vector subspace**.
+**The scalar part and the vector part.** The element splits as $\tilde Q=Q_te_t+\vec Q$, with the **scalar part** $Q_te_t$ and the **vector part** $\vec Q=Q_xe_x+Q_ye_y+Q_ze_z$. The split is the coordinate split of the basis into its first vector and its last three. The subspace spanned by $e_t$ is the **scalar line**, and that spanned by $e_x,e_y,e_z$ is the **vector subspace**.
 
 **No product.** The space carries no multiplication yet. The product of two basis elements, the associativity, the unit and all the properties that depend on them belong to *The Plain Bilinear Product*.
 
@@ -39,7 +39,7 @@ $$
 \tilde Q = \sum_{\mu\in\{t,x,y,z\}} Q_\mu e_\mu = Q_t e_t + \vec Q , \qquad Q_\mu = q_\mu + i q'_\mu \in \mathbb{C} ,
 $$
 
-the **scalar part** $Q_t e_t$ and the **vector part** $\vec Q = Q_x \vec e_x + Q_y \vec e_y + Q_z \vec e_z$. The scalar coefficient is $\mathrm{Sc}\,\tilde Q=Q_t$. The four complex coefficients are eight real ones, $q_\mu$ the coefficient of $e_\mu$ and $q'_\mu$ the coefficient of $ie_\mu$.
+the **scalar part** $Q_t e_t$ and the **vector part** $\vec Q = Q_x e_x + Q_y e_y + Q_z e_z$. The scalar coefficient is $\mathrm{Sc}\,\tilde Q=Q_t$. The four complex coefficients are eight real ones, $q_\mu$ the coefficient of $e_\mu$ and $q'_\mu$ the coefficient of $ie_\mu$.
 
 The element is also read as a pair of real quaternions, $\tilde Q = \tilde q + i \tilde q'$, with
 
@@ -56,10 +56,10 @@ The same element is written in three coordinate systems.
 **Real coordinates.** Splitting each complex coefficient as $Q_\mu = q_\mu + iq'_\mu$ with $q_\mu, q'_\mu \in \mathbb{R}$ gives a list of eight real numbers on the real basis:
 
 $$
-\tilde{Q} = q_te_t + q_x\vec e_x + q_y\vec e_y + q_z\vec e_z + q'_t(ie_t) + q'_x(i\vec e_x) + q'_y(i\vec e_y) + q'_z(i\vec e_z).
+\tilde{Q} = q_te_t + q_xe_x + q_ye_y + q_ze_z + q'_t(ie_t) + q'_x(ie_x) + q'_y(ie_y) + q'_z(ie_z).
 $$
 
-**Complex coordinates.** Collecting the eight real numbers into four complex ones gives the developed form, four complex coordinates $(Q_t, Q_x, Q_y, Q_z)$ on the complex basis $\{e_t, \vec e_x, \vec e_y, \vec e_z\}$.
+**Complex coordinates.** Collecting the eight real numbers into four complex ones gives the developed form, four complex coordinates $(Q_t, Q_x, Q_y, Q_z)$ on the complex basis $\{e_t, e_x, e_y, e_z\}$.
 
 **Quaternionic coordinates.** Collecting them by the scalar imaginary instead gives
 
@@ -71,15 +71,15 @@ a real quaternion plus $i$ times another real quaternion. The decomposition is u
 
 | coordinates | basis | count | scalars |
 |---|---|---|---|
-| real | $e_t, \vec e_x, \vec e_y, \vec e_z, ie_t, i\vec e_x, i\vec e_y, i\vec e_z$ | $8$ | $\mathbb{R}$ |
-| complex | $e_t, \vec e_x, \vec e_y, \vec e_z$ | $4$ | $\mathbb{C}$ |
+| real | $e_t, e_x, e_y, e_z, ie_t, ie_x, ie_y, ie_z$ | $8$ | $\mathbb{R}$ |
+| complex | $e_t, e_x, e_y, e_z$ | $4$ | $\mathbb{C}$ |
 | quaternionic | $e_t, ie_t$ | $2$ | $\mathbb{H}$ |
 
 The three rows count the same element against three scalar systems. The first row is the coordinate list of the real reading, developed in *The Complex Structure $J$*; the eight real coordinates and the four complex ones differ only in how the eight real numbers are gathered.
 
 ## The Scalar–Vector Split
 
-The element splits as $\tilde Q=Q_te_t+\vec Q$, with $Q_t\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The scalar part is carried by $e_t$, with scalar coefficient $\mathrm{Sc}\,\tilde Q=Q_t$, and the vector part is $\vec Q$; both the scalar and the vector part are $\mathbb{C}$-linear in $\tilde Q$. The two products of the vector parts, the complex bilinear inner product and the cross product, are part of the plain product and are defined in *The Plain Bilinear Product*.
+The element splits as $\tilde Q=Q_te_t+\vec Q$, with $Q_t\in\mathbb{C}$ and $\vec Q=Q_xe_x+Q_ye_y+Q_ze_z$. The scalar part is carried by $e_t$, with scalar coefficient $\mathrm{Sc}\,\tilde Q=Q_t$, and the vector part is $\vec Q$; both the scalar and the vector part are $\mathbb{C}$-linear in $\tilde Q$. The two products of the vector parts, the complex bilinear inner product and the cross product, are part of the plain product and are defined in *The Plain Bilinear Product*.
 
 ## The Labels and the Two Free Choices
 
@@ -93,7 +93,7 @@ The second is the **sign of the scalar imaginary**, $i$ or $-i$. It is one bit: 
 
 **The status of the two bits.** Both choices are absorbed and neither is a datum of the space. The sign of $i$ is absorbed by an automorphism, the coefficient conjugation, which sends $i$ to $-i$ and fixes the basis. The cyclic order is absorbed only by a reversal of order, an anti-automorphism once a product is present, and it enters the product table and not the space. Until a product is defined, only the sign of $i$ acts on the space, and it acts trivially on the basis.
 
-**The names are labels, not a ranking.** No basis vector is a scalar. In particular $\vec e_z$ is a direction and not the imaginary unit of the coefficients: the only scalar imaginary is $i$.
+**The names are labels, not a ranking.** No basis vector is a scalar. In particular $e_z$ is a direction and not the imaginary unit of the coefficients: the only scalar imaginary is $i$.
 
 ## What the Space Does Not Contain
 
@@ -105,8 +105,8 @@ The second is the **sign of the scalar imaginary**, $i$ or $-i$. It is one bit: 
 
 ## Summary
 
-- The space is $\mathbb{C}^{4}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with complex coordinates $Q_\mu=q_\mu+iq'_\mu$ and real dimension $8$.
-- The scalar imaginary $i$ is central and scalar; the basis splits into the scalar line $\mathbb{C}e_t$ and the vector subspace $\mathbb{C}\vec e_x\oplus\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z$.
+- The space is $\mathbb{C}^{4}$ on the basis $e_t,e_x,e_y,e_z$, with complex coordinates $Q_\mu=q_\mu+iq'_\mu$ and real dimension $8$.
+- The scalar imaginary $i$ is central and scalar; the basis splits into the scalar line $\mathbb{C}e_t$ and the vector subspace $\mathbb{C}e_x\oplus\mathbb{C}e_y\oplus\mathbb{C}e_z$.
 - The element $\tilde Q=Q_te_t+\vec Q$ is also a pair of real quaternions, $\tilde Q=\tilde q+i\tilde q'$, and is written in the real, complex and quaternionic coordinate systems.
 - The data contain two free bits, the cyclic order of the three vector labels and the sign of $i$, and neither is a datum of the space beyond the labels.
 - No product is defined and no table is printed.
@@ -116,12 +116,12 @@ The second is the **sign of the scalar imaginary**, $i$ or $-i$. It is one bit: 
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{C}^{4}$ | the complex four-dimensional space |
-| $e_t,\vec e_x,\vec e_y,\vec e_z$ | the basis; four labels, no product assumed |
+| $e_t,e_x,e_y,e_z$ | the basis; four labels, no product assumed |
 | $\tilde Q=Q_te_t+\vec Q$ | the generic element, its scalar part and vector part |
 | $Q_\mu=q_\mu+iq'_\mu$ | a complex coefficient and its two real parts |
 | $\tilde q,\tilde q'$ | the two real quaternions of $\tilde Q=\tilde q+i\tilde q'$ |
 | $i$ | the scalar imaginary, $i^{2}=-1$, central and scalar |
-| scalar line, vector subspace | $\mathbb{C}e_t$ and $\mathbb{C}\vec e_x\oplus\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z$ |
+| scalar line, vector subspace | $\mathbb{C}e_t$ and $\mathbb{C}e_x\oplus\mathbb{C}e_y\oplus\mathbb{C}e_z$ |
 
 The marks and their case rules are those of *Algebra and Element Conventions*.
 

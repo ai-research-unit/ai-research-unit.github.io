@@ -14,7 +14,7 @@ A complex structure on $\mathbb{R}^{4}$ is an endomorphism $J$ with $J^{2}=-I$; 
 
 **The relation to $\mathbb{C}^{2}$.** A complex structure $J$ on $\mathbb{R}^{4}$ is the same as a complex vector space structure on $\mathbb{R}^{4}$; the pair $(\mathbb{R}^{4},J)$ is $\mathbb{C}^{2}$ of complex dimension $2$. The space $\mathcal{J}_{4}$ is the space of identifications of $\mathbb{R}^{4}$ with $\mathbb{C}^{2}$ modulo $\mathrm{GL}_2(\mathbb{C})$.
 
-**The complexification.** The complexification of the real space is $\mathbb{C}^{4}$, and the complex structures on $\mathbb{R}^{4}$ are the complex structures on $\mathbb{C}^{4}$ compatible with the real form; the complex space is *The Space $\mathbb{C}^{4}$*.
+**The complexification.** The complexification of the real space is $\mathbb{C}^{4}$, and the complex structures on $\mathbb{R}^{4}$ are the complex structures on $\mathbb{C}^{4}$ compatible with the real form; the complex space is *$\mathbb{C}^{4}$ Space*.
 
 ## The Quaternionic Triple
 

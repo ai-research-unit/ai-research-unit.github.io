@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The biquaternion algebra is built on the four-dimensional complex space $\mathbb{C}^4$ with basis $e_t,e_x,e_y,e_z$ and the complex scalar $i$. This article collects, in one place, the results of the category *The Space $\mathbb{C}^{4}$* that the biquaternion articles use. It states them without proof and refers to the C4 articles for the proofs and the developments.
+The biquaternion algebra is built on the four-dimensional complex space $\mathbb{C}^4$ with basis $e_t,e_x,e_y,e_z$ and the complex scalar $i$. This article collects, in one place, the results of the category *$\mathbb{C}^{4}$ Space* that the biquaternion articles use. It states them without proof and refers to the C4 articles for the proofs and the developments.
 
 The space itself is *The Complex Four-Dimensional Space*; the operator is *The Complex Structure $J$*; the four involutions are *The Four Conjugations*; the real reading is *The Realification of $\mathbb{C}^4$*; the endomorphism vocabulary is *The Endomorphisms of $\mathbb{C}^4$*; the forms are *The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$* and *The Sesquilinear Forms on $\mathbb{C}^4$*; the dual is *The Dual of $\mathbb{C}^4$ and the Sesquilinear Pairing*. The products themselves are not defined in this category; they belong to the Biquaternions articles.
 

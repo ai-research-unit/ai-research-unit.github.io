@@ -12,7 +12,7 @@ The space and the element are *The Complex Four-Dimensional Space*; the operator
 
 **The sesquilinear forms have complex dimension $16$, the complex-bilinear forms complex dimension $16$, and the alternating forms complex dimension $6$; the Hermitian forms are a real subspace of the sesquilinear ones of real dimension $16$.**
 
-**Definition.** Let $V=\mathbb{C}^4$ with the basis $e_t,\vec e_x,\vec e_y,\vec e_z$.
+**Definition.** Let $V=\mathbb{C}^4$ with the basis $e_t,e_x,e_y,e_z$.
 
 - A **sesquilinear form** is linear in the first slot and conjugate-linear in the second; the space is $\operatorname{Sesq}(V)$ of complex dimension $16$.
 - A **complex-bilinear form** is complex-linear in each slot; the space is $\operatorname{Bil}(V)$ of complex dimension $16$.
@@ -33,7 +33,7 @@ The space and the element are *The Complex Four-Dimensional Space*; the operator
 $$
 H(Q,R)=\sum_{\mu}Q_\mu\overline{R_\mu}=Q^{\mathsf T}\bar R,
 $$
-with Gram matrix $I_4$ in the basis $e_t,\vec e_x,\vec e_y,\vec e_z$.
+with Gram matrix $I_4$ in the basis $e_t,e_x,e_y,e_z$.
 
 **Proposition (positivity and the norm).** $H(Q,Q)=\sum_\mu\lvert Q_\mu\rvert^2>0$ for $Q\neq0$, so $H$ is positive definite, of inertia $(8,0)$ on the realification. The **norm** is $\lVert Q\rVert=H(Q,Q)^{1/2}$.
 

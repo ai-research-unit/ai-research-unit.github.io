@@ -86,8 +86,8 @@ Each of the three order-two subgroups gives the eigenspace decomposition of the 
 
 | subgroup | fixed space | anti-fixed space | splitting |
 |---|---|---|---|
-| $\{\mathrm{id},{}^{\natural}\}$ | the scalar line $\mathbb{C}e_t$ | the vector subspace $\mathbb{C}\vec e_x\oplus\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z$ | scalar–vector |
-| $\{\mathrm{id},\bar{\cdot}\}$ | the real span of $e_t,\vec e_x,\vec e_y,\vec e_z$ | its $i$-multiple | real–imaginary |
+| $\{\mathrm{id},{}^{\natural}\}$ | the scalar line $\mathbb{C}e_t$ | the vector subspace $\mathbb{C}e_x\oplus\mathbb{C}e_y\oplus\mathbb{C}e_z$ | scalar–vector |
+| $\{\mathrm{id},\bar{\cdot}\}$ | the real span of $e_t,e_x,e_y,e_z$ | its $i$-multiple | real–imaginary |
 | $\{\mathrm{id},{}^{*}\}$ | the Hermitian subspace | the anti-Hermitian subspace | Hermitian |
 
 The fixed spaces of the four maps are the fixed spaces of these three subgroups together with the fixed space of $\flat$, the anti-Hermitian subspace. The three splittings are pairwise distinct, and the intersection of the three fixed spaces is the real scalar line $\mathbb{R}e_t$. The complex dimensions are written where the map is linear; the antilinear maps have real fixed spaces.
