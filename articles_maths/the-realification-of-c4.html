@@ -85,11 +85,11 @@ $$
 where the right side is the complex product of $Q$ by the real number $a$. The complex multiplication is forgotten as a structure and remembered as the operator $J$.</p>
 <p><strong>Proposition (the dimension doubles).</strong> $\dim_{\mathbb{R}}\mathbb{C}^4_{\mathbb{R}}=2\dim_{\mathbb{C}}\mathbb{C}^4=8$, and the real basis is
 $$
-e_t,\vec e_x,\vec e_y,\vec e_z,ie_t,i\vec e_x,i\vec e_y,i\vec e_z.
+e_t,e_x,e_y,e_z,ie_t,ie_x,ie_y,ie_z.
 $$
 The real coordinates are the eight numbers $q_\mu,q'_\mu$ in
 $$
-\tilde Q=q_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z+q'_t(ie_t)+q'_x(i\vec e_x)+q'_y(i\vec e_y)+q'_z(i\vec e_z),
+\tilde Q=q_te_t+q_xe_x+q_ye_y+q_ze_z+q'_t(ie_t)+q'_x(ie_x)+q'_y(ie_y)+q'_z(ie_z),
 \qquad Q_\mu=q_\mu+iq'_\mu.
 $$</p>
 <p><em>Proof.</em> A complex basis $v_1,\dots,v_n$ gives the real basis $v_1,iv_1,\dots,v_n,iv_n$: it spans, since every complex coefficient splits into its real and imaginary parts, and it is independent over $\mathbb{R}$, since a real relation separates into the real and imaginary parts of a complex relation. Hence the real dimension is $2n=8$.</p>
@@ -157,7 +157,7 @@ and $\operatorname{Re}H(JQ_1,JQ_2)=\operatorname{Re}H(Q_1,Q_2)$, $\operatorname{
 <li>$\operatorname{Im}B=\sum_\mu(q_\mu r'_\mu+q'_\mu r_\mu)$ is symmetric and nondegenerate, of inertia $(4,4)$;</li>
 <li>the KÃ¤hler form $\Omega=-\operatorname{Im}H=\sum_\mu dq_\mu\wedge dq'_\mu$ is alternating, nondegenerate and positive on the complex lines.</li>
 </ul>
-<p><em>Proof.</em> In the real basis $e_t,\vec e_x,\vec e_y,\vec e_z,ie_t,i\vec e_x,i\vec e_y,i\vec e_z$ the form $\operatorname{Re}H$ is the identity matrix; it is the sum of the eight squares $q_\mu^2+{q'_\mu}^2$, hence of inertia $(8,0)$. The form $\Omega$ is $\sum_\mu dq_\mu\wedge dq'_\mu$; in the paired basis $(e_\mu,ie_\mu)$ its matrix is block diagonal with four copies of $\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$, of rank $8$. The form $\operatorname{Re}B=\sum_\mu(q_\mu^2-{q'_\mu}^2)$ has four positive and four negative coefficients, inertia $(4,4)$; the form $\operatorname{Im}B=\sum_\mu 2q_\mu q'_\mu$ is block diagonal with four copies of $\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$, each of eigenvalues $\pm1$, again of inertia $(4,4)$.</p>
+<p><em>Proof.</em> In the real basis $e_t,e_x,e_y,e_z,ie_t,ie_x,ie_y,ie_z$ the form $\operatorname{Re}H$ is the identity matrix; it is the sum of the eight squares $q_\mu^2+{q'_\mu}^2$, hence of inertia $(8,0)$. The form $\Omega$ is $\sum_\mu dq_\mu\wedge dq'_\mu$; in the paired basis $(e_\mu,ie_\mu)$ its matrix is block diagonal with four copies of $\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$, of rank $8$. The form $\operatorname{Re}B=\sum_\mu(q_\mu^2-{q'_\mu}^2)$ has four positive and four negative coefficients, inertia $(4,4)$; the form $\operatorname{Im}B=\sum_\mu 2q_\mu q'_\mu$ is block diagonal with four copies of $\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$, each of eigenvalues $\pm1$, again of inertia $(4,4)$.</p>
 <p><strong>Proposition (the alternating forms).</strong> Let $\alpha\in\Lambda^2(\mathbb{C}^4)^{*}$ and write $\alpha=a+ib$ on the real space, with $a=\operatorname{Re}\alpha$ and $b=\operatorname{Im}\alpha$ real alternating $2$-forms on $\mathbb{R}^8$. The real and imaginary parts vanish on the same real vectors as $\alpha$: $\operatorname{rad}a=\operatorname{rad}b=\operatorname{rad}\alpha$. In particular, if $\alpha$ is nondegenerate then $a$ and $b$ are both nondegenerate of rank $8$; if $\alpha$ has complex rank $2$ then $a$ and $b$ have rank at most $4$.</p>
 <p><em>Proof.</em> Suppose $a(v,\cdot)=0$ for a real vector $v$. For every real $w$, using $\alpha(Ju,Jz)=-\alpha(u,z)$ and $J^2=-I$,
 $$
@@ -194,8 +194,8 @@ chosen with the sign that makes it positive on the complex lines. <strong>The KÃ
 <td>multiplication by $\operatorname{Re}\lambda$ and by $\operatorname{Im}\lambda$ composed with $J$</td>
 </tr>
 <tr>
-<td>the complex basis $e_t,\vec e_x,\vec e_y,\vec e_z$</td>
-<td>the real basis $e_t,\vec e_x,\vec e_y,\vec e_z,ie_t,i\vec e_x,i\vec e_y,i\vec e_z$</td>
+<td>the complex basis $e_t,e_x,e_y,e_z$</td>
+<td>the real basis $e_t,e_x,e_y,e_z,ie_t,ie_x,ie_y,ie_z$</td>
 </tr>
 <tr>
 <td>$\dim_{\mathbb{C}}=4$</td>

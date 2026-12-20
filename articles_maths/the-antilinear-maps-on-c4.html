@@ -91,7 +91,7 @@ $$
 $$
 The inverse sends $T$ to $T\circ c$, since $c^2=\mathrm{id}$.</p>
 <p><em>Proof.</em> If $A$ is complex-linear, then $A(c(\lambda Q))=A(\bar\lambda c(Q))=\bar\lambda A(c(Q))$, so $A\circ c$ is antilinear. Conversely, if $T$ is antilinear, then $A=T\circ c$ is complex-linear, because $A(\lambda Q)=T(\bar\lambda c(Q))=\lambda T(c(Q))=\lambda A(Q)$, and $T=A\circ c$. The map $A\mapsto A\circ c$ is complex-linear in $A$ and bijective by the two formulas.</p>
-<p><strong>Remark (the matrix form).</strong> In the complex basis $e_t,\vec e_x,\vec e_y,\vec e_z$, every antilinear map is
+<p><strong>Remark (the matrix form).</strong> In the complex basis $e_t,e_x,e_y,e_z$, every antilinear map is
 $$
 T(Q)=A\bar Q,\qquad A\in\mathsf{M}_4(\mathbb{C}),
 $$
@@ -155,7 +155,7 @@ $$</p>
 <p><strong>Definition.</strong> An <strong>antilinear involution</strong> is an antilinear map $\sigma$ with $\sigma^2=\mathrm{id}$. Its fixed space $V^{\sigma}=\{Q:\sigma(Q)=Q\}$ is a real form of $V$: a real subspace of real dimension $4$ such that $V=V^{\sigma}\oplus iV^{\sigma}$ as a real space.</p>
 <p><strong>Proposition (the standard real structure).</strong> The coefficient conjugation $c(Q)=\bar Q$ is an antilinear involution whose fixed space is the real span
 $$
-V_{\mathbb{R}}=\operatorname{span}_{\mathbb{R}}\{e_t,\vec e_x,\vec e_y,\vec e_z\},
+V_{\mathbb{R}}=\operatorname{span}_{\mathbb{R}}\{e_t,e_x,e_y,e_z\},
 $$
 of real dimension $4$. Every antilinear involution $\sigma$ has a fixed space of real dimension $4$, and there is a complex basis of $V$ in which $\sigma$ is the coefficient conjugation.</p>
 <p><em>Proof.</em> The coefficient conjugation fixes exactly the elements with real coefficients. For a general $\sigma$, the identities $\tfrac12(Q+\sigma Q)+\tfrac12(Q-\sigma Q)$ split $Q$ into the fixed part and the anti-fixed part, and $\sigma$ sends $iQ$ to $-i\sigma Q$, so the fixed space is totally real of real dimension $\dim_{\mathbb{R}}V/2=4$. To put $\sigma$ in standard form, choose a real basis of the fixed space; its $i$-multiples are the images under $\sigma$ of minus themselves, so $\sigma$ acts on the complex coordinates by conjugation. In particular every antilinear involution is conjugate to $c$ by an element of $\mathrm{GL}_4(\mathbb{C})$ of determinant one after scaling.</p>
