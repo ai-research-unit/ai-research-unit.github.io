@@ -39,7 +39,7 @@ $$
 
 
 
-The cone carries the two zero-divisor names of the algebra, and in the potency vocabulary it is the scaled idempotent stratum together with the nilpotent one: an element with $Q_t\neq0$ is $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\digamma_{\mathrm{scl}}=2Q_t$, and one with $Q_t=0$ is nilpotent. The two strata are separated by $Q_t$, which is the scalar part, and the apex belongs to the second. Since the form is isotropic, the algebra is split by it, and the elements of $\mathcal{Z}$ are exactly the **zero divisors**: a nonzero $\tilde{Q}$ has $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural} = 0$ if and only if there is a nonzero $\tilde Q_2$ with $\tilde{Q}\tilde Q_2 = 0$ (or with $\tilde Q_2\tilde{Q} = 0$).
+The cone carries the two zero-divisor names of the algebra, and in the potency vocabulary it is the scaled idempotent stratum together with the nilpotent one: an element with $Q_t\neq0$ is $\alpha\tilde\Pi_{\mathrm{id}}$, $\alpha=2Q_t$, and one with $Q_t=0$ is nilpotent. The two strata are separated by $Q_t$, which is the scalar part, and the apex belongs to the second. Since the form is isotropic, the algebra is split by it, and the elements of $\mathcal{Z}$ are exactly the **zero divisors**: a nonzero $\tilde{Q}$ has $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural} = 0$ if and only if there is a nonzero $\tilde Q_2$ with $\tilde{Q}\tilde Q_2 = 0$ (or with $\tilde Q_2\tilde{Q} = 0$).
 
 On the **real material slice**, writing $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ with $(r'_t,r_x,r_y,r_z)\in\mathbb{R}^4$, the form becomes
 

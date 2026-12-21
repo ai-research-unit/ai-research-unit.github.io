@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** The plane of this article lies in the scaled idempotent stratum $\Sigma_{01}$: $B^{2}=-\digamma_{\mathrm{scl}}^{2}/4$ on it, and every element of it is a non-zero multiple of a projector.
+**The names.** The plane of this article lies in the scaled idempotent stratum $\Sigma_{01}$: $B^{2}=-\alpha^{2}/4$ on it, and every element of it is a non-zero multiple of a projector.
 
 The carrier of spin $\tfrac12$ is read at three levels, and they are the levels of one chain: a plane, the closure of that plane, and the sum of two copies of the closure. The conventions of this section give each level a name, and the article fixes them.
 

@@ -184,11 +184,11 @@ $$
 Then
 
 $$
-uv=\digamma_{\mathrm{scl}}\,\tilde\Pi_{\mathrm{id},-},
+uv=\alpha\,\tilde\Pi_{\mathrm{id},-},
 \qquad
-vu=\digamma_{\mathrm{scl}}\,\tilde\Pi_{\mathrm{id},+},
+vu=\alpha\,\tilde\Pi_{\mathrm{id},+},
 \qquad
-\digamma_{\mathrm{scl}}=(\tilde Q_1,\tilde Q_1)+\frac{(\tilde Q_1,\vec Q)^2}{B^2},
+\alpha=(\tilde Q_1,\tilde Q_1)+\frac{(\tilde Q_1,\vec Q)^2}{B^2},
 $$
 
 and
@@ -197,7 +197,7 @@ $$
 u^2=v^2=0.
 $$
 
-Choose a square root $\alpha$ of $\digamma_{\mathrm{scl}}$ and set
+Choose a square root $\alpha$ of $\alpha$ and set
 
 $$
 \vec\Pi_{\mathrm{nil},+}=\frac{u}{\alpha},
@@ -249,7 +249,7 @@ uv=-\tilde\Pi_{\mathrm{id},-},
 vu=-\tilde\Pi_{\mathrm{id},+}.
 $$
 
-Thus $\digamma_{\mathrm{scl}}=-1$, and the choice $\alpha=i$ gives
+Thus $\alpha=-1$, and the choice $\alpha=i$ gives
 
 $$
 \boxed{\;

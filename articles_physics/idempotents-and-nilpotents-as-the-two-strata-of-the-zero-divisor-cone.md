@@ -16,7 +16,7 @@ $$
 
 so it is Non-Regular, non-invertible, and a two-sided zero divisor; it therefore lies in the null cone $\mathcal{N}=\{N=0\}$. The two classes differ in the vector square. A non-trivial idempotent has $B^2=-\tfrac14\neq0$ and is Radial, with spectrum $\{1,0\}$. A non-zero nilpotent has $B^2=0$ and is Non-Radial, with spectrum $\{0\}$.
 
-The article is a synthesis. It repeats the short proofs that make the membership immediate, collects the status of the two classes in one table, and points to the articles that own each object. It belongs to the spectral-strata group: the spectral condition $B^2\neq0$, the characteristic polynomial and the non-radial cone are *The Spectrum of a Biquaternion*, and the four strata $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ with the two conditions read together are *Relations between the N Norm and the Regular and Radial Strata*. The norm criterion is *Regularity and Non-Regularity in the Biquaternion Algebra*; the idempotents are *The Square Roots of One and the Idempotents of the Biquaternion Algebra*; the nilpotents are *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*; and the cone is *The Non-Regular stratum*. The two classes are also two of the four *potency* names: the four strata are named after the shape an element reaches by rescaling, the nilpotent, the scaled idempotent, the scaled unipotent and, where no rescaling reaches any of the three, the apotent; the definition and the dichotomy are in *The Regular Radial Stratum: Apotent Elements*, §*The Name: Potent and Apotent*. This article treats the two strata that lie in the null cone; the scaled unipotent stratum $\Sigma_{10}$ and the apotent stratum $\Sigma_{11}$ are outside it.
+The article is a synthesis. It repeats the short proofs that make the membership immediate, collects the status of the two classes in one table, and points to the articles that own each object. It belongs to the spectral-strata group: the spectral condition $B^2\neq0$, the characteristic polynomial and the non-radial cone are *The Spectrum of a Biquaternion*, and the four strata $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ with the two conditions read together are *Relations between the N Norm and the Regular and Radial Strata*. The norm criterion is *Regularity and Non-Regularity in the Biquaternion Algebra*; the idempotents are *The Square Roots of One and the Idempotents of the Biquaternion Algebra*; the nilpotents are *The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra*; and the cone is *The Non-Regular stratum*. The two classes are also two of the four *potency* names: the four strata are named after the shape an element reaches by rescaling, the nilpotent, the scaled idempotent, the scaled unipotent and, where no rescaling reaches any of the three, the apotent; the definition and the dichotomy are in *The Potencies of the Four Strata*. This article treats the two strata that lie in the null cone; the scaled unipotent stratum $\Sigma_{10}$ and the apotent stratum $\Sigma_{11}$ are outside it.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$, with $Q_\imath\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$. The **quaternionic norm** is
 
@@ -98,7 +98,7 @@ $$
 \Sigma_{01}=\{N=0,\ B^2\neq0\}.
 $$
 
-Every non-zero complex multiple $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ has $N=0$, $B^2=-\digamma_{\mathrm{scl}}^2/4$, and spectrum $\{\digamma_{\mathrm{scl}},0\}$; it is the general element of $\Sigma_{01}$.
+Every non-zero complex multiple $\alpha\tilde\Pi_{\mathrm{id}}$ has $N=0$, $B^2=-\alpha^2/4$, and spectrum $\{\alpha,0\}$; it is the general element of $\Sigma_{01}$.
 
 **The halving map.** Every non-trivial idempotent is $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+\vec{Ζ})$ with $\vec{Ζ}=2\tilde\Pi_{\mathrm{id}}-e_t$ a pure root of $1$, $\vec{Ζ}^2=e_t$; conversely every pure root of $1$ gives a non-trivial idempotent, so the two classes correspond bijectively. The roots of $e_t$ split in two: written $\tilde{Ζ}=Ζ_te_t+\vec{Ζ}$, the equation $\tilde{Ζ}^2=e_t$ reads $2Ζ_t\vec{Ζ}=0$ and $Ζ_t^2-B^2=1$, so a root is either pure, with $B^2=-1$, or $\pm e_t$. A pure root is a unit of norm $N(\vec{Ζ})=-1$, since $\vec{Ζ}^2=-B^2e_t=e_t$. Halving moves from a unit to a zero divisor: the root is invertible, its halved image is not. The classification of the roots, and with it the classification of the idempotents, is *The Square Roots of One and the Idempotents of the Biquaternion Algebra*.
 
@@ -139,7 +139,7 @@ The classes are collected below. The last two rows are the unit $e_t$ and the or
 | element | $Q_t$ | $B^2$ | $N$ | spectrum | minimal polynomial | in $\mathcal{N}$? | zero divisor? | invertible? | sector |
 |---|---|---|---|---|---|---|---|---|---|
 | non-trivial idempotent $\tilde\Pi_{\mathrm{id}}$ | $\tfrac12$ | $-\tfrac14$ | $0$ | $\{1,0\}$ | $X(X-1)$ | yes | yes | no | $\Sigma_{01}$ |
-| scaled idempotent $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\digamma_{\mathrm{scl}}\neq0$ | $\tfrac{\digamma_{\mathrm{scl}}}{2}$ | $-\tfrac{\digamma_{\mathrm{scl}}^2}{4}$ | $0$ | $\{\digamma_{\mathrm{scl}},0\}$ | $X(X-\digamma_{\mathrm{scl}})$ | yes | yes | no | $\Sigma_{01}$ |
+| scaled idempotent $\alpha\tilde\Pi_{\mathrm{id}}$, $\alpha\neq0$ | $\tfrac{\alpha}{2}$ | $-\tfrac{\alpha^2}{4}$ | $0$ | $\{\alpha,0\}$ | $X(X-\alpha)$ | yes | yes | no | $\Sigma_{01}$ |
 | non-zero nilpotent $\tilde\Pi_{\mathrm{nil}}$ | $0$ | $0$ | $0$ | $\{0\}$ | $X^2$ | yes | yes | no | $\Sigma_{00}$ |
 | unit $e_t$ | $1$ | $0$ | $1$ | $\{1\}$ | $X-1$ | no | no | yes | $\Sigma_{10}$ |
 | origin $0$ | $0$ | $0$ | $0$ | $\{0\}$ | $X$ | yes | no | no | $\Sigma_{00}$ |
@@ -295,12 +295,12 @@ The count is the stratum's dimension in the letters of the field. Six real compo
 The complex scale has two physical readings and both are exact.
 
 $$
-\tilde F=\digamma_{\mathrm{scl}}\,\tilde F_0,\qquad
-\lvert\digamma_{\mathrm{scl}}\rvert\ \text{is the amplitude},\qquad
-\arg\digamma_{\mathrm{scl}}\ \text{is the duality angle}.
+\tilde F=\alpha\,\tilde F_0,\qquad
+\lvert\alpha\rvert\ \text{is the amplitude},\qquad
+\arg\alpha\ \text{is the duality angle}.
 $$
 
-The modulus is the amplitude because the Hermitian norm of the field is proportional to it. For a null field $\lVert\tilde F\rVert^{2}=\lvert\vec E\rvert^{2}+\lvert\vec B\rvert^{2}=2\lvert\vec E\rvert^{2}$, so the modulus and the amplitude differ by the fixed factor $2\epsilon$, written as it stands and not as a root: $\lvert\digamma_{\mathrm{scl}}\rvert^{2}=\lVert\tilde F\rVert^{2}/(2\epsilon)$, because the root of the permittivity is a half power of the base units.
+The modulus is the amplitude because the Hermitian norm of the field is proportional to it. For a null field $\lVert\tilde F\rVert^{2}=\lvert\vec E\rvert^{2}+\lvert\vec B\rvert^{2}=2\lvert\vec E\rvert^{2}$, so the modulus and the amplitude differ by the fixed factor $2\epsilon$, written as it stands and not as a root: $\lvert\alpha\rvert^{2}=\lVert\tilde F\rVert^{2}/(2\epsilon)$, because the root of the permittivity is a half power of the base units.
 
 The phase turns $\vec E$ into $\vec B$ and back.
 

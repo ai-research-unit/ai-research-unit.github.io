@@ -154,7 +154,7 @@ has $B^2=4\neq0$. The cone $\mathcal S$ is a discriminant locus attached to the 
 |---|---|---|---|---|---|
 | $\Sigma_{11}$ | $N\neq0$, $B^2\neq0$ | $\{\lambda_+,\lambda_-\}$, distinct and non-zero | $\lambda_+\tilde\Pi_{\mathrm{id},+}+\lambda_-\tilde\Pi_{\mathrm{id},-}$, both terms non-zero | $\lambda_+\lambda_-\neq0$ | $p_{\tilde Q}$, squarefree |
 | $\Sigma_{10}$ | $N\neq0$, $B^2=0$ | $\{Q_t\}$, $Q_t\neq0$ | $Q_te_t$ on $\Sigma_{10}^{\mathrm{s}}$; $Q_tu$ with $u\neq e_t$ unipotent on $\Sigma_{10}^{\mathrm{J}}$ | $Q_t^2\neq0$ | $X-Q_t$ or $(X-Q_t)^2$ |
-| $\Sigma_{01}$ | $N=0$, $B^2\neq0$ | $\{\digamma_{\mathrm{scl}},0\}$, $\digamma_{\mathrm{scl}}\neq0$ | $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent | $0$ | $p_{\tilde Q}$, squarefree |
+| $\Sigma_{01}$ | $N=0$, $B^2\neq0$ | $\{\alpha,0\}$, $\alpha\neq0$ | $\alpha\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent | $0$ | $p_{\tilde Q}$, squarefree |
 | $\Sigma_{00}$ | $N=0$, $B^2=0$ | $\{0\}$ | $0$ or a non-zero nilpotent of index two | $0$ | $X$ or $X^2$ |
 
 **Remark (the two degenerate rows as element classes).** The row $\Sigma_{01}$ is the set of non-zero complex multiples of non-trivial idempotents; the row $\Sigma_{00}$ is the origin together with the non-zero nilpotents. Both classes are zero divisors, both are non-invertible, and both lie in the null cone. They differ in the spectral condition: $B^2\neq0$ at the idempotents, so they are Radial, and $B^2=0$ at the nilpotents, so they are Non-Radial. *Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra* records the status table.
@@ -171,14 +171,14 @@ has $B^2=4\neq0$. The cone $\mathcal S$ is a discriminant locus attached to the 
 
 The sectors carry two sets of names: the invariant names, *Regular ($N=\langle\tilde Q\rangle_{\natural}\neq0$)* or *Non-Regular ($N=0$)* and *Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$)* or *Non-Radial ($B^2=0$)*, and the potency names, **nilpotent**, **idempotent**, **unipotent** and **apotent**. The two sets are the same partition read from two sides.
 
-**Definition (potency).** A non-zero complex scalar $\digamma_{\mathrm{ptc}}$ is a **potency** of $\tilde Q$ when $\digamma_{\mathrm{ptc}}\tilde Q$ is nilpotent, idempotent or unipotent. The element is **potent** when it has a potency and **apotent** when it has none.
+**Definition (potency).** A non-zero complex scalar $\alpha^{-1}$ is a **potency** of $\tilde Q$ when $\alpha^{-1}\tilde Q$ is nilpotent, idempotent or unipotent. The element is **potent** when it has a potency and **apotent** when it has none.
 
 | sector | conditions | potency name | shape | potency |
 |---|---|---|---|---|
 | $\Sigma_{11}$ | $N\neq0$, $B^2\neq0$ | apotent | none | — |
-| $\Sigma_{10}$ | $N\neq0$, $B^2=0$ | unipotent | $(\tilde Q/Q_t-e_t)^2=0$ | $\digamma_{\mathrm{ptc}}=1/Q_t$, unique |
-| $\Sigma_{01}$ | $N=0$, $B^2\neq0$ | idempotent | $(\tilde Q/(2Q_t))^2=\tilde Q/(2Q_t)$ | $\digamma_{\mathrm{ptc}}=1/(2Q_t)$, unique |
-| $\Sigma_{00}$ | $N=0$, $B^2=0$ | nilpotent | $\tilde Q^2=0$ | every $\digamma_{\mathrm{ptc}}\in\mathbb{C}^\times$ |
+| $\Sigma_{10}$ | $N\neq0$, $B^2=0$ | unipotent | $(\tilde Q/Q_t-e_t)^2=0$ | $\alpha^{-1}=1/Q_t$, unique |
+| $\Sigma_{01}$ | $N=0$, $B^2\neq0$ | idempotent | $(\tilde Q/(2Q_t))^2=\tilde Q/(2Q_t)$ | $\alpha^{-1}=1/(2Q_t)$, unique |
+| $\Sigma_{00}$ | $N=0$, $B^2=0$ | nilpotent | $\tilde Q^2=0$ | every $\alpha^{-1}\in\mathbb{C}^\times$ |
 
 **Theorem (the potency dichotomy).** $\tilde Q$ is apotent if and only if it lies in $\Sigma_{11}$; equivalently
 
@@ -186,7 +186,7 @@ $$
 \mathbb{B}=\underbrace{\mathcal N\cup\mathcal S}_{\text{potent}}\ \sqcup\ \underbrace{\Sigma_{11}}_{\text{apotent}} .
 $$
 
-*Proof.* The identity $\tilde Q^2=2Q_t\tilde Q-Ne_t$ shows that a nilpotent or unipotent multiple forces $B^2=0$, and that an idempotent multiple forces $N=0$ or $B^2=0$; conversely the rescaling $1/Q_t$ on $\Sigma_{10}$ and $1/(2Q_t)$ on $\Sigma_{01}$ produces the shape. The computation is in *The Regular Radial Stratum: Apotent Elements*, §*The Name: Potent and Apotent*.
+*Proof.* The identity $\tilde Q^2=2Q_t\tilde Q-Ne_t$ shows that a nilpotent or unipotent multiple forces $B^2=0$, and that an idempotent multiple forces $N=0$ or $B^2=0$; conversely the rescaling $1/Q_t$ on $\Sigma_{10}$ and $1/(2Q_t)$ on $\Sigma_{01}$ produces the shape. The computation is in *The Potencies of the Four Strata*.
 
 **Remark (the names are exact only up to scale).** $\Sigma_{00}$ is the nilpotent cone entire, so its name is literal. On $\Sigma_{10}$ and $\Sigma_{01}$ the name abbreviates the statement "a non-zero multiple is unipotent, resp. idempotent", and the scale that does it is the normal form already in use in the table above. $\Sigma_{11}$ admits no such scale, and the name records the absence: neither cone is met, the element is invertible with two distinct eigenvalues, and the sector is the apotent one.
 
@@ -337,7 +337,7 @@ The two decompositions follow the two conditions. The eigenbasis follows the dis
 | $\mathcal S=\{B^2=0\}$ | the non-radial cone |
 | $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ | the four strata of the two predicates |
 | $\Sigma_{10}^{\mathrm{s}},\Sigma_{10}^{\mathrm{J}}$ | the scalar and Jordan strata of $\Sigma_{10}$ |
-| potent, apotent | an element is **potent** when some $\digamma_{\mathrm{ptc}}\tilde Q$, $\digamma_{\mathrm{ptc}}\neq0$, is nilpotent, idempotent or unipotent, and **apotent** when none is; the potent set is $\mathcal N\cup\mathcal S$ and the apotent set is $\Sigma_{11}$ |
+| potent, apotent | an element is **potent** when some $\alpha^{-1}\tilde Q$, $\alpha^{-1}\neq0$, is nilpotent, idempotent or unipotent, and **apotent** when none is; the potent set is $\mathcal N\cup\mathcal S$ and the apotent set is $\Sigma_{11}$ |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}},\tilde U$ | the modulus and the unit factor, $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U$ with $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}=\langle\tilde Q\rangle_{\natural}$ and $\langle\tilde U\rangle_{\natural}=1$ |
 | $\vec\Pi_{\mathrm{nil}}$ | a non-zero pure nilpotent, $\vec\Pi_{\mathrm{nil}}^2=0$ |
 | $L_{\tilde Q}(\tilde X)=\tilde Q\tilde X$ | left multiplication; rank $4$ on the invertibles, $2$ on the non-zero null elements, $0$ at the origin |

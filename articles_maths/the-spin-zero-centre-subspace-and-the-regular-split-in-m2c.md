@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
+**The names.** In the potency vocabulary of *The Potencies of the Four Strata*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
 
 **The question.** On the centre of $M_2(\mathbb{C})$, what is the determinant, where does it vanish, and is the whole centre Regular ($N=\langle\tilde Q\rangle_{\natural}\neq0$)?
 

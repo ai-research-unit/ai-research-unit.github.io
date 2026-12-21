@@ -120,7 +120,7 @@ If $Q_t=0$ then $\tilde Q^2=0$ and $B^2=0$. If $\tilde Q^2=0$ and $\tilde Q\neq0
 **Theorem (the non-pure stratum).** Every element of the non-pure stratum is uniquely
 
 $$
-\tilde Q=\digamma_{\mathrm{scl}}\,\tilde\Pi_{\mathrm{id}},\qquad \digamma_{\mathrm{scl}}=2Q_t\neq0,
+\tilde Q=\alpha\,\tilde\Pi_{\mathrm{id}},\qquad \alpha=2Q_t\neq0,
 $$
 
 where $\tilde\Pi_{\mathrm{id}}$ is a non-trivial idempotent, $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$, $\tilde\Pi_{\mathrm{id}}\neq0,e_t$. The idempotent is $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$ and has scalar part $1/2$. The stratum is open and dense in the punctured cone, of complex dimension three and real dimension six.
@@ -146,9 +146,9 @@ $$
 
 are orthogonal idempotents, $\tilde\Pi_{\mathrm{id},+}^2=\tilde\Pi_{\mathrm{id},+}$, $\tilde\Pi_{\mathrm{id},-}^2=\tilde\Pi_{\mathrm{id},-}$, $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=\tilde\Pi_{\mathrm{id},-}\tilde\Pi_{\mathrm{id},+}=0$, and $\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}=e_t$. They map to $\mathrm{diag}(1,0)$ and $\mathrm{diag}(0,1)$ respectively in the matrix model.
 
-**Theorem (the similarity classes).** Under conjugation by $\mathbb{B}^{\times}$, the punctured cone has exactly the following orbits: the pure stratum is one orbit, and for each $\digamma_{\mathrm{scl}}\in\mathbb{C}^{\times}$ the set $\digamma_{\mathrm{scl}}\{\tilde\Pi_{\mathrm{id}}\}$ of non-trivial idempotent multiples is one orbit. The invariant that separates them is the scalar part $Q_t$.
+**Theorem (the similarity classes).** Under conjugation by $\mathbb{B}^{\times}$, the punctured cone has exactly the following orbits: the pure stratum is one orbit, and for each $\alpha\in\mathbb{C}^{\times}$ the set $\alpha\{\tilde\Pi_{\mathrm{id}}\}$ of non-trivial idempotent multiples is one orbit. The invariant that separates them is the scalar part $Q_t$.
 
-*Proof.* Two elements are conjugate exactly when they have the same Jordan form. A non-zero nilpotent of index two in dimension two has the single Jordan form $\begin{pmatrix}0&1\\0&0\end{pmatrix}$. A non-trivial idempotent has eigenvalues $1,0$ and is diagonalisable, so all non-trivial idempotents are conjugate; multiplying by $\digamma_{\mathrm{scl}}$ scales the eigenvalues to $\digamma_{\mathrm{scl}},0$, and the scalar $\digamma_{\mathrm{scl}}$ is preserved by conjugation. The scalar part is $c/2$.
+*Proof.* Two elements are conjugate exactly when they have the same Jordan form. A non-zero nilpotent of index two in dimension two has the single Jordan form $\begin{pmatrix}0&1\\0&0\end{pmatrix}$. A non-trivial idempotent has eigenvalues $1,0$ and is diagonalisable, so all non-trivial idempotents are conjugate; multiplying by $\alpha$ scales the eigenvalues to $\alpha,0$, and the scalar $\alpha$ is preserved by conjugation. The scalar part is $c/2$.
 
 ## Geometry
 
@@ -264,7 +264,7 @@ which is the hyperplane section $\{Q_{t}=0\}$ of the quadric, a conic in the pla
 
 *Proof.* Two non-zero isotropic vectors of a non-degenerate quadratic form are carried one to the other by an isometry, by Witt's theorem; the isometry may be taken of determinant one because a reflection in a non-isotropic vector orthogonal to the target has determinant minus one and fixes the target. The norm is invariant and equal to zero.
 
-**Remark (the two readings of homogeneity).** Under the isometry group the cone is one orbit. Under conjugation by the units it is not: the similarity classes are the pure stratum and the idempotent multiples $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, separated by $Q_t$. The isometry group is much larger than the similarity group, and the two statements are compatible. The first says that the metric structure of the cone carries no invariant beyond the value zero; the second says that the algebraic structure carries the scalar part.
+**Remark (the two readings of homogeneity).** Under the isometry group the cone is one orbit. Under conjugation by the units it is not: the similarity classes are the pure stratum and the idempotent multiples $\alpha\tilde\Pi_{\mathrm{id}}$, separated by $Q_t$. The isometry group is much larger than the similarity group, and the two statements are compatible. The first says that the metric structure of the cone carries no invariant beyond the value zero; the second says that the algebraic structure carries the scalar part.
 
 **Remark (not convex, not pointed).** The null elements $\vec e_x+i\vec e_y$ and $\vec e_x-i\vec e_y$ have the midpoint $\vec e_x$, of norm $1$, so the cone is not convex. It contains the whole complex line through each of its points, so it is not pointed.
 
@@ -460,7 +460,7 @@ It is the determinantal variety of rank at most one. The origin is the apex and 
 
 Every point of the punctured cone is a product $Ξ_{\mathrm{wfn}}\chi$ of a spinor of $S_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id},+}$ and a co-spinor of $S_{+}^{\vee}=\tilde\Pi_{\mathrm{id},+}\mathbb{B}$, the assignment $[Q]\mapsto([Ξ_{\mathrm{wfn}}],[\chi])$ is a bijection $\mathbb{P}(\mathcal{N})\cong\mathbb{P}(S_{+})\times\mathbb{P}(S_{+}^{\vee})$, and the scalar part is the contraction $2Q_t=\varepsilon(\chi,Ξ_{\mathrm{wfn}})$ of the pair. The contraction vanishes, equivalently the spinor line lies in the kernel of the co-spinor, exactly on the pure stratum; the projectivised pure stratum is therefore the incidence variety $\mathrm{Fl}(1,2;\mathbb{C}^{2})$, a conic in $\mathbb{P}^{3}$, and the projectivised non-pure stratum is its complement, the idempotent surface. The two rulings of the quadric are the spinor line and the co-spinor line.
 
-The cone splits into the origin, the pure stratum of nilpotents of index two, and the non-pure stratum of complex multiples of non-trivial idempotents. The three have real dimensions zero, four and six; the non-pure stratum is open and dense in the punctured cone. Under similarity the pure stratum is one orbit and each idempotent multiple family $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ is one orbit, separated by the scalar part $Q_t$.
+The cone splits into the origin, the pure stratum of nilpotents of index two, and the non-pure stratum of complex multiples of non-trivial idempotents. The three have real dimensions zero, four and six; the non-pure stratum is open and dense in the punctured cone. Under similarity the pure stratum is one orbit and each idempotent multiple family $\alpha\tilde\Pi_{\mathrm{id}}$ is one orbit, separated by the scalar part $Q_t$.
 
 On the cone the algebraic split by $Q_t$ and the spectral split by $B^2$ coincide: the pure stratum, with the origin adjoined, is the doubly degenerate stratum $\Sigma_{00}$, and the non-pure stratum is the stratum $\Sigma_{01}$. The cone meets neither $\Sigma_{11}$ nor $\Sigma_{10}$. The norm is the product of the eigenvalues, and the cone is exactly the set on which at least one eigenvalue vanishes.
 

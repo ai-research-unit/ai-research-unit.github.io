@@ -50,7 +50,7 @@ $$
 
 so both mixed elements are nilpotents. The four elements satisfy the multiplication table of the four $2\times2$ matrix units, with $\tilde\Pi_{\mathrm{id},\pm}$ on the diagonal.
 
-**The diagonal is forced.** If a nonzero diagonal element is written $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},s}$, then idempotence gives $\digamma_{\mathrm{scl}}^{2}=\digamma_{\mathrm{scl}}$, hence $\digamma_{\mathrm{scl}}=1$. The diagonal elements of a Peirce basis are therefore the idempotents themselves; they are not a choice.
+**The diagonal is forced.** If a nonzero diagonal element is written $\alpha\tilde\Pi_{\mathrm{id},s}$, then idempotence gives $\alpha^{2}=\alpha$, hence $\alpha=1$. The diagonal elements of a Peirce basis are therefore the idempotents themselves; they are not a choice.
 
 **The mixed elements are a choice.** A nonzero $\vec\Pi_{\mathrm{nil},+}$ can be rescaled, and the product normalization forces the reciprocal rescaling of $\vec\Pi_{\mathrm{nil},-}$. That freedom is the frame group of §*The Indefinite Form*.
 

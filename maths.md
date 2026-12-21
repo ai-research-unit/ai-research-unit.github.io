@@ -7643,8 +7643,14 @@
 <!-- The condition $N=0$, equivalently $Q_t^2+B^2=0$, with the origin and the zero divisors, the pure and non-pure families, their parametrisations, annihilators, dimensions and products, the zero cone, the Hermitian and anti-Hermitian slices, and the matrix readings. -->
 
 #### The Four Strata of Regularity and Radiality
+<a href="articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>
+<!-- The two quadratic conditions $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ and $B^2=Q_x^2+Q_y^2+Q_z^2$, the null and non-radial cones, the partition into the four strata, the geometry of the arrangement, and the relation to potency. -->
+
+<a href="articles_maths/the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>
+<!-- Potency in general: the shapes, the idempotents, the nilpotents, the unipotents, their scaled versions and the apotent elements, and the proof of the potency of each of the four strata. -->
+
 <a href="articles_maths/the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>
-<!-- The Regular Radial Stratum, $\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$: the apotent elements, the name and the potency, coordinate, spectral and root parametrisations, elements and Peirce data, multiplication and inversion, the six subspaces, and the three matrix representations. -->
+<!-- The Regular Radial Stratum, $\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$: the apotent elements, the potency, coordinate, spectral and root parametrisations, elements and Peirce data, multiplication and inversion, the six subspaces, and the three matrix representations. -->
 
 <a href="articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>
 <!-- The Regular Non-Radial Stratum, $\Sigma_{10}=\{N\neq0,\ B^2=0\}$: the scaled unipotents, the scalar line and the Jordan part, parametrisation, Peirce data, multiplication and inversion, the six subspaces, and the three matrix representations. -->
@@ -7949,7 +7955,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 ##### Operators on the four strata
 
 <a href="articles_maths/introduction-to-the-operators-on-the-four-strata.html">Introduction to the Operators on the four strata</a>
-<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. -->
+<!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. -->
 
 <a href="articles_maths/one-sided-operators-on-the-regular-stratum.html">One-Sided Operators on the Regular stratum</a>
 <!-- The two projectors of the algebra. Two endomorphisms of $\mathbb{B}$ are not of the polar family and are worth naming at the start, because they act on every sector: $P_{0}=\tfrac12(\mathrm{id}+\natural)$ and $P_{1}=\tfrac12(\mathrm{id}-\natural)$, with $P_{0}^{2}=P_{0}$, $P_{1}^{2}=P_{1}$, $P_{0}P_{1}=0$ and $P_{0}+P_{1}=\mathrm{id}$. Their images are the centre $\mathbb{C}e_t$ and the complexified vector part $\mathbb{C}\mathfrak{k}$, the two summands of the Clebsch–Gordan series $V_{1/2}\otimes V_{1/2}=V_{1}\oplus V_{0}$ of the algebra. -->
@@ -7958,7 +7964,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- The two projectors of the algebra. Two endomorphisms of $\mathbb{B}$ are not of the polar family and are worth naming at the start, because they act on every sector: $P_{0}=\tfrac12(\mathrm{id}+\natural)$ and $P_{1}=\tfrac12(\mathrm{id}-\natural)$, with $P_{0}^{2}=P_{0}$, $P_{1}^{2}=P_{1}$, $P_{0}P_{1}=0$ and $P_{0}+P_{1}=\mathrm{id}$. Their images are the centre $\mathbb{C}e_t$ and the complexified vector part $\mathbb{C}\mathfrak{k}$, the two summands of the Clebsch–Gordan series $V_{1/2}\otimes V_{1/2}=V_{1}\oplus V_{0}$ of the algebra. -->
 
 <a href="articles_maths/one-sided-operators-on-the-non-regular-stratum.html">One-Sided Operators on the Non-Regular stratum</a>
-<!-- The names. The sector is the union of two potency names: $\Sigma_{01}$, the scaled idempotents $\tilde Q=2Q_t\tilde\Pi$, and $\Sigma_{00}$, the nilpotents. The operators below are computed on both. Where a scalar multiple of a shape is written, the scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$. -->
+<!-- The names. The sector is the union of two potency names: $\Sigma_{01}$, the scaled idempotents $\tilde Q=2Q_t\tilde\Pi$, and $\Sigma_{00}$, the nilpotents. The operators below are computed on both. Where a scalar multiple of a shape is written, the scale is the coefficient $\alpha$ and the reciprocal rescaling is the potency $\alpha^{-1}$. -->
 
 <a href="articles_maths/two-sided-operators-on-the-non-regular-stratum.html">Two-Sided Operators on the Non-Regular stratum</a>
 <!-- the two-sided operator on the null cone: the closed form $\lvert c\rvert^2\mathrm{Sd}_{\tilde\Pi}$, the rank one, the image the null line $\mathbb{C}P$ and the kernel hyperplane, the scalar collapse $\mathrm{Sd}_{\tilde Q}=4a^2\mathrm{Sd}_{\tilde Q_0}$ and the cancellation of the phase; on $\Sigma_{01}$ the spectrum $\{\lvert c\rvert^2,0,0,0\}$ and the ratio $\cos^2\theta$; on $\Sigma_{00}$ the square-zero operator, the single chain $\tilde\Pi_-\mapsto4a^2\tilde\Pi_+\mapsto0$, the Jordan form $J_2(0)\oplus0\oplus0$ and the unipotent Lorentz flow. -->
@@ -7991,7 +7997,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- the $N$ norm on the centre $\mathbb{C}e_t$, $N(\lambda e_t)=\lambda^{2}$, with $\lambda=a+ib$: the square, the null cone meeting the centre at the origin alone, and every nonzero element Regular and invertible with inverse $\lambda^{-1}e_t$; the two real forms $(a^{2}-b^{2})+2iab$ of inertia $(1,1)$ with the two isotropic lines $\mathbb{R}(e_t\pm ie_t)$, on which the norm is $\pm2i$ and not zero; the polar form $\lambda\mu$, complex-bilinear and nondegenerate, so that $B(\lambda e_t,\lambda e_t)=\lambda^{2}$ is not a squared modulus; and the centre against the plane and the vector part, where the norm separates nothing and separates positively. -->
 
 <a href="articles_maths/the-spin-zero-centre-subspace-and-the-radial-split.html">The Spin-Zero Centre Subspace and the Radial Split</a>
-<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone. -->
+<!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone. -->
 
 <a href="articles_maths/the-spin-zero-centre-subspace-and-the-regular-and-radial-strata.html">The Spin-Zero Centre Subspace and the Regular and Radial Strata</a>
 <!-- The spin-zero carrier is the real line $\mathbb{R}e_t$, and its closure is the centre $\mathbb{C}e_t$. This article places the centre in the four strata cut by the two predicates $N\neq0$ and $B^{2}\neq0$. -->
@@ -8002,16 +8008,16 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- The carrier of spin $\tfrac12$ is a plane, of real dimension $2$, and its closure is not one subspace but a family. This article introduces that family: the plane, the two minimal left ideals that contain it, and the algebra that is their sum. -->
 
 <a href="articles_maths/the-three-levels-of-the-spin-half-carrier.html">The Three Levels of the Spin-Half Carrier</a>
-<!-- The names. The plane of this article lies in the scaled idempotent stratum $\Sigma_{01}$: $B^{2}=-\digamma_{\mathrm{scl}}^{2}/4$ on it, and every element of it is a non-zero multiple of a projector. The carrier of spin $\tfrac12$ is read at three levels, and they are the levels of one chain: a plane, the closure of that plane, and the sum of two copies of the closure. The conventions of this section give each level a name, and the article fixes them. -->
+<!-- The names. The plane of this article lies in the scaled idempotent stratum $\Sigma_{01}$: $B^{2}=-\alpha^{2}/4$ on it, and every element of it is a non-zero multiple of a projector. The carrier of spin $\tfrac12$ is read at three levels, and they are the levels of one chain: a plane, the closure of that plane, and the sum of two copies of the closure. The conventions of this section give each level a name, and the article fixes them. -->
 
 <a href="articles_maths/the-fierz-kofink-identities-and-the-classification-by-the-bilinear-covariants.html">The Fierz–Kofink Identities and the Classification by the Bilinear Covariants</a>
 <!-- An element of the algebra carries, besides itself, a collection of tensor components built from it and from the Hermitian form: a scalar, a pseudoscalar, a vector, an axial vector and an antisymmetric tensor. These are the bilinear covariants, sixteen real components in all. They are not independent. They satisfy a system of quadratic relations — the Fierz–Kofink identities, also called the Fierz–Penrose–Kofink or FPK identities — which are the four-dimensional completion of the internal Fierz identity of *Bilinear Operators on the General Plain Sesqualgebra of Biquaternions*. -->
 
 <a href="articles_maths/the-spin-half-biquaternion-space-and-the-regular-split.html">The Spin-Half Biquaternion Space and the Regular Split</a>
-<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
+<!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
 
 <a href="articles_maths/the-spin-half-biquaternion-space-and-the-radial-split.html">The Spin-Half Biquaternion Space and the Radial Split</a>
-<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
+<!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
 
 <a href="articles_maths/the-spin-half-biquaternion-space-and-the-regular-and-radial-strata.html">The Spin-Half Biquaternion Space and the Regular and Radial Strata</a>
 <!-- The first index of the sector is the vanishing or the non-vanishing of the pairing of the two components, and the second is the vanishing or the non-vanishing of $B^{2}$. Neither index refers to the other, and the four combinations are the four strata. -->
@@ -8025,10 +8031,10 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- The carrier of spin $1$ is the vector part of the algebra, of real dimension $3$, and its closure is the anti-Hermitian half, of real dimension $4$. This article introduces both: the triple, the action on it, the three weights, and the reason the closure is the anti-Hermitian half and not the Hermitian one. -->
 
 <a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-split.html">The Spin-One Anti-Hermitian Subspace and the Regular Split</a>
-<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
+<!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
 
 <a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-radial-split.html">The Spin-One Anti-Hermitian Subspace and the Radial Split</a>
-<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
+<!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
 
 <a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata.html">The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata</a>
 <!-- The spin-one carrier is the vector part $\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$, of real dimension $3$, and its closure is the anti-Hermitian space $\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\mathfrak{k}$, of real dimension $4$. This article places both in the four strata cut by the two predicates $N\neq0$ and $B^{2}\neq0$. -->
@@ -9021,7 +9027,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 ##### Operators on the four strata
 
 <a href="articles_maths/introduction-to-the-operators-on-the-four-strata-in-m2c.html">Introduction to the Operators on the four strata in $M_2(\mathbb{C})$</a>
-<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. -->
+<!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. -->
 
 <a href="articles_maths/one-sided-operators-on-the-regular-stratum-in-m2c.html">One-Sided Operators on the Regular stratum in $M_2(\mathbb{C})$</a>
 <!-- On the invertible locus $\det A\neq0$ the two one-sided operators $L_A(Y)=AY$ and $R_A(Y)=YA$ are bijections of $M_2(\mathbb{C})$. What are their arrays, their spectra, their behaviour on the two Hermitian sectors, and their one-parameter groups? -->
@@ -9030,7 +9036,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- On the invertible locus the operator $\mathrm{Sd}_A(Y)=AYA^{\dagger}$ is a bijection of $M_2(\mathbb{C})$. What is its array, what is its spectrum, what does each factor of the polar word do to it, and what is its group of images? -->
 
 <a href="articles_maths/one-sided-operators-on-the-non-regular-stratum-in-m2c.html">One-Sided Operators on the Non-Regular stratum in $M_2(\mathbb{C})$</a>
-<!-- The names. The sector is the union of the scaled idempotents $\Sigma_{01}$ and the nilpotents $\Sigma_{00}$; in the matrix picture they are the rank-one projections at scale and the square-zero matrices. The scale is the coefficient $\digamma_{\mathrm{scl}}$ and the reciprocal rescaling is the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$. -->
+<!-- The names. The sector is the union of the scaled idempotents $\Sigma_{01}$ and the nilpotents $\Sigma_{00}$; in the matrix picture they are the rank-one projections at scale and the square-zero matrices. The scale is the coefficient $\alpha$ and the reciprocal rescaling is the potency $\alpha^{-1}$. -->
 
 <a href="articles_maths/two-sided-operators-on-the-non-regular-stratum-in-m2c.html">Two-Sided Operators on the Non-Regular stratum in $M_2(\mathbb{C})$</a>
 <!-- read in the $2\times2$ display: the two-sided operator on the null cone: the closed form $\lvert c\rvert^2\mathrm{Sd}_{\tilde\Pi}$, the rank one, the image the null line $\mathbb{C}P$ and the kernel hyperplane, the scalar collapse $\mathrm{Sd}_{\tilde Q}=4a^2\mathrm{Sd}_{\tilde Q_0}$ and the cancellation of the phase; on $\Sigma_{01}$ the spectrum $\{\lvert c\rvert^2,0,0,0\}$ and the ratio $\cos^2\theta$; on $\Sigma_{00}$ the square-zero operator, the single chain $\tilde\Pi_-\mapsto4a^2\tilde\Pi_+\mapsto0$, the Jordan form $J_2(0)\oplus0\oplus0$ and the unipotent Lorentz flow. -->
@@ -9058,7 +9064,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- read in the $2\times2$ display: the $N$ norm on the centre $\mathbb{C}e_t$, $N(\lambda e_t)=\lambda^{2}$, with $\lambda=a+ib$: the square, the null cone meeting the centre at the origin alone, and every nonzero element Regular and invertible with inverse $\lambda^{-1}e_t$; the two real forms $(a^{2}-b^{2})+2iab$ of inertia $(1,1)$ with the two isotropic lines $\mathbb{R}(e_t\pm ie_t)$, on which the norm is $\pm2i$ and not zero; the polar form $\lambda\mu$, complex-bilinear and nondegenerate, so that $B(\lambda e_t,\lambda e_t)=\lambda^{2}$ is not a squared modulus; and the centre against the plane and the vector part, where the norm separates nothing and separates positively. -->
 
 <a href="articles_maths/the-spin-zero-centre-subspace-and-the-radial-split-in-m2c.html">The Spin-Zero Centre Subspace and the Radial Split in $M_2(\mathbb{C})$</a>
-<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone. -->
+<!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone. -->
 
 <a href="articles_maths/the-spin-zero-centre-subspace-and-the-regular-and-radial-strata-in-m2c.html">The Spin-Zero Centre Subspace and the Regular and Radial Strata in $M_2(\mathbb{C})$</a>
 <!-- $\mathbb{C}\mathrm I_2\cap\Sigma_{11}=\varnothing$, since $\Delta=0$ at every central matrix, the identity included. The identity of the algebra is not a generic element: it has a double eigenvalue. $\mathbb{C}\mathrm I_2\cap\Sigma_{10}=\mathbb{C}^{\times}\mathrm I_2$. -->
@@ -9075,10 +9081,10 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- An element of the algebra here is a matrix. Which operators of the module does it see, how many real numbers do they produce, which identities do those numbers satisfy, and how many types of element do the identities allow? -->
 
 <a href="articles_maths/the-spin-half-biquaternion-space-and-the-regular-split-in-m2c.html">The Spin-Half Biquaternion Space and the Regular Split in $M_2(\mathbb{C})$</a>
-<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
+<!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
 
 <a href="articles_maths/the-spin-half-biquaternion-space-and-the-radial-split-in-m2c.html">The Spin-Half Biquaternion Space and the Radial Split in $M_2(\mathbb{C})$</a>
-<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
+<!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
 
 <a href="articles_maths/the-spin-half-biquaternion-space-and-the-regular-and-radial-strata-in-m2c.html">The Spin-Half Biquaternion Space and the Regular and Radial Strata in $M_2(\mathbb{C})$</a>
 <!-- The first index is $\det X=2B(X_+,X_-)$ and the second is $\Delta(X)$. Three pairs of witnesses. $P$ and $3\nu$ have the same first index (zero) and different second ($1$ and $0$). $\mathrm I_2$ and $\mathrm I_2+2E_1$ have the same first index (non-zero) and different second ($0$ and $-16$). -->
@@ -9089,7 +9095,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- Which three-dimensional real subspace of $M_2(\mathbb{C})$ is carried onto itself by every unitary conjugation, which four-dimensional space contains it, and why is that space the skew-adjoint half rather than the Hermitian one? -->
 
 <a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-split-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the Regular Split in $M_2(\mathbb{C})$</a>
-<!-- The names. In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
+<!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
 
 <a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-radial-split-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the Radial Split in $M_2(\mathbb{C})$</a>
 <!-- On the skew space the singular locus is $|v|=|\lambda|$ and the degenerate locus is $v=0$: $$ \{|v|=|\lambda|\}\cap\{v=0\}=\{0\}. $$ The reading. The singular elements of the skew space are the rank-one skew matrices with a non-zero trace $2i\lambda$; the Non-Radial ones are the multiples of $i\mathrm I_2$. The two families meet only at the origin. -->

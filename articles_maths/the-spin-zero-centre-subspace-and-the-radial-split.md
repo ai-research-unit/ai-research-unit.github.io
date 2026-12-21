@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
+**The names.** In the potency vocabulary of *The Potencies of the Four Strata*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone.
 
 The spin-zero carrier is the real line $\mathbb{R}e_t$ and its closure is the centre $\mathbb{C}e_t$. This article computes the second predicate on the closure: whether the two eigenvalues of an element are separated.
 

@@ -205,6 +205,8 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Complete Polar Decomposition and Remarkable Subspaces](../articles_maths/the-complete-polar-decomposition-and-remarkable-subspaces.html)
 
 #### The Four Strata of Regularity and Radiality
+- [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html)
+- [The Potencies of the Four Strata](../articles_maths/the-potencies-of-the-four-strata.html)
 - [The Regular Radial Stratum: Apotent Elements](../articles_maths/the-regular-radial-stratum-apotent-elements.html)
 - [The Regular Non-Radial Stratum: Scaled Unipotent Elements](../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html)
 - [The Non-Regular Radial Stratum: Scaled Idempotent Elements](../articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html)

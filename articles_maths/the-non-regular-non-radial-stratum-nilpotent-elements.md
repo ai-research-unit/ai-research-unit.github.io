@@ -2,11 +2,21 @@
 
 ## Introduction
 
-The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries many quadratic conditions. Two of them cut the algebra into four strata. The quaternionic norm $\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$, with $B^2=Q_x^2+Q_y^2+Q_z^2$, vanishes exactly on the non-invertibles; its zero locus is the null cone $\mathcal{N}$. The square $B^2$ of the vector part vanishes exactly when the two eigenvalues of $\tilde Q$ coincide; its zero locus is the non-radial cone $\mathcal S$. Write $\Sigma_{ij}$ for the stratum with $i=1$ if $\langle\tilde Q\rangle_{\natural}\neq0$ and $i=0$ if $\langle\tilde Q\rangle_{\natural}=0$, and $j=1$ if $B^2\neq0$ and $j=0$ if $B^2=0$. This article treats $\Sigma_{00}$, the stratum on which both conditions degenerate; the doubly regular stratum $\Sigma_{11}$ is the stratum on which neither does.
+This article treats the stratum $\Sigma_{00}$, the **non-regular non-radial stratum**: the elements $\tilde Q$ with
 
-The stratum is the set-theoretic intersection of the two cones. It has three descriptions, given in §*The Stratum and Its Three Descriptions*: it is $\{Q_t=0,\ \vec Q^2=0\}$, it is the set of square-zero elements, and it is the pure stratum of the null cone with the origin adjoined. The article then proves that the nilpotent index is two and no higher, computes the geometry (a complex cone of dimension two), parametrises the stratum by $r(\vec u+i\vec u_\perp)$ and identifies every nilpotent as a rotation of the standard one, describes the elements and the special role of the origin, and records the behaviour under multiplication. The last sections compare it with the other three strata and collect the consequences.
+$$
+N=\langle\tilde Q\rangle_{\natural}=0,\qquad B^2=Q_x^2+Q_y^2+Q_z^2=0 .
+$$
 
-**Scope and naming.** The product is the plain product of $\mathbb{B}$; the algebra is $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_k^2=-e_t$; the conjugation is ${}^{\natural}$, and $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$ is central. The null cone is written $\mathcal{N}$ and the non-radial cone $\mathcal S$, as in *Regularity and Non-Regularity in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*. A **stratum** is one of the four strata cut out by the two conditions. The word degenerate is qualified by the condition it refers to, so "doubly degenerate" means $\langle\tilde Q\rangle_{\natural}=0$ and $B^2=0$. **The name.** It is literal rather than shorthand: by the first description the stratum *is* the set of square-zero elements, so every element of it is nilpotent, the origin trivially, and no rescaling is needed to reach the shape. The other three strata are named the same way up to scale, the scaled idempotent stratum being the non-zero multiples of the non-trivial idempotents, the scaled unipotent stratum the multiples of the unipotents, and the apotent stratum their complement; the four names are defined and compared in *The Regular Radial Stratum: Apotent Elements*, §*The Name: Potent and Apotent*. On this stratum the potency is never unique: every non-zero scalar is a potency, $\digamma_{\mathrm{ptc}}\tilde Q$ being square-zero for every $\digamma_{\mathrm{ptc}}\in\mathbb{C}^{\times}$, so the name needs no qualification. Where a multiple of the nilpotent direction is written, the scale is the coefficient $\digamma_{\mathrm{scl}}$.
+It is the intersection of the null cone and the non-radial cone, $\Sigma_{00}=\mathcal N\cap\mathcal S$, and it is the stratum on which both conditions degenerate. The arrangement, the two cones and the partition are *Introduction to the Four Strata of Regularity and Radiality*; the two conditions are *Regularity and Non-Regularity in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*.
+
+The stratum is the set-theoretic intersection of the two cones. It has three descriptions, given in §*The Stratum and Its Three Descriptions*: it is $\{Q_t=0,\ \vec Q^2=0\}$, it is the set of square-zero elements, and it is the pure stratum of the null cone with the origin adjoined. The article then proves that the nilpotent index is two and no higher, computes the geometry (a complex cone of dimension two), parametrises the stratum by $r(\vec u+i\vec u_\perp)$ and identifies every nilpotent as a rotation of the standard one, describes the elements and the special role of the origin, and records the behaviour under multiplication. The last sections collect the consequences.
+
+## Potency
+
+Every element of $\Sigma_{00}$ is **nilpotent**: $\tilde Q^2=0$. The origin is the trivial nilpotent, and every non-zero scalar is a rescaling scalar for every element of the stratum. The general notion of potency, and the proof of the potency of this stratum, are in *The Potencies of the Four Strata*.
+
+**Scope.** The product is the plain product of $\mathbb{B}$; the algebra is $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_k^2=-e_t$; the conjugation is ${}^{\natural}$, and $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$ is central. The null cone is written $\mathcal N$ and the non-radial cone $\mathcal S$. The word degenerate is qualified by the condition it refers to, so "doubly degenerate" means $\langle\tilde Q\rangle_{\natural}=0$ and $B^2=0$. Where a multiple of the nilpotent direction is written, the scale is the coefficient $\alpha$.
 
 ## The Stratum and Its Three Descriptions
 
@@ -76,7 +86,7 @@ $$
 \boxed{\ \tilde Q=r(\vec u+i\vec u_\perp),\qquad r\geq0,\quad \vec u,\ \vec u_\perp\ \text{real unit vectors with}\ \vec u\perp\vec u_\perp\ }
 $$
 
-the origin occurring at $r=0$. In this normalisation $r$ is the modulus of the coefficient of the nilpotent direction, and the phase of that coefficient is the rotation of the ordered pair $(\vec u,\vec u_\perp)$ within its own plane: $\digamma_{\mathrm{scl}}=re^{i\phi}$ gives $\vec u'=\cos\phi\,\vec u-\sin\phi\,\vec u_\perp$ and $\vec u'_\perp=\sin\phi\,\vec u+\cos\phi\,\vec u_\perp$.
+the origin occurring at $r=0$. In this normalisation $r$ is the modulus of the coefficient of the nilpotent direction, and the phase of that coefficient is the rotation of the ordered pair $(\vec u,\vec u_\perp)$ within its own plane: $\alpha=re^{i\phi}$ gives $\vec u'=\cos\phi\,\vec u-\sin\phi\,\vec u_\perp$ and $\vec u'_\perp=\sin\phi\,\vec u+\cos\phi\,\vec u_\perp$.
 
 **The count.** Four real parameters: one for $r$, two for the axis $\vec u\in S^2$, and one for the position of $\vec u_\perp$ on the circle $S^1$ perpendicular to $\vec u$. This is the real dimension $4$ of §*Geometry*, the two parameters lost from $\mathbb{C}^3$ being the two real equations of $B^2=0$. This is the parametrisation of the pure stratum of *Regularity and Non-Regularity in the Biquaternion Algebra*, §*The degeneracy case: the origin together with the zero divisors*, with $r=0$ adjoined.
 
@@ -91,7 +101,7 @@ are nilpotent, $(\vec\Pi_{\mathrm{nil},\pm})^2=0$, because the two cross terms c
 **Every nilpotent is a rotation of the standard one.** A real rotation $g\in SO(3)$ carries the orthonormal pair $(\vec u,\vec u_\perp)$ to $(\vec e_x,\vec e_y)$; extended to $\mathbb{B}$ as the conjugation by the corresponding unit quaternion, it is an algebra automorphism preserving $N$ and $B^2$, and it sends $r(\vec u+i\vec u_\perp)$ to $r(\vec e_x+i\vec e_y)$. Hence
 
 $$
-\boxed{\ \Sigma_{00}=\{0\}\cup\bigl\{\digamma_{\mathrm{scl}}\,g(\vec e_x+i\vec e_y):\ \digamma_{\mathrm{scl}}\in\mathbb{C}^{\times},\ g\in SO(3)\bigr\}\ }
+\boxed{\ \Sigma_{00}=\{0\}\cup\bigl\{\alpha\,g(\vec e_x+i\vec e_y):\ \alpha\in\mathbb{C}^{\times},\ g\in SO(3)\bigr\}\ }
 $$
 
 Modulo the rotation, the stratum is the single ray $\mathbb{R}_{>0}(\vec e_x+i\vec e_y)$; with the scalars restored, it is the cone $\mathbb{C}(\vec e_x+i\vec e_y)$ on one projective point of the conic. The parameter count closes: two real parameters for the complex coefficient and three for the rotation, less the one-dimensional stabiliser of the ray, the rotations in the $(\vec e_x,\vec e_y)$ plane, which act on the ray by the phase of the coefficient; the total is four.
@@ -215,48 +225,11 @@ Both alternatives occur: the square of any element of the stratum is $0$, and th
 
 **The stratum is the intersection.** As point sets, $\Sigma_{00}=\mathcal{N}\cap\mathcal S$; as schemes, the ideal is $(Q_t^2,B^2)$, as computed in §*Geometry*. It is the only stratum contained in both cones.
 
-**The two cones are tangent along the whole stratum.** Their algebraic gradients are
-
-$$
-\nabla N=2(Q_t,\vec Q),\qquad \nabla B^2=2(0,\vec Q),
-$$
-
-and they agree wherever $Q_t=0$, that is, on all of $\Sigma_{00}$. At the origin both vanish. The intersection is therefore nowhere transverse: it is a tangency of the two cones, not a transverse crossing, which is why its dimension is the expected $4-2=2$ while its scheme is non-reduced.
-
 **The unique coincidence of the two degenerations.** $\Sigma_{00}$ is the only stratum on which both questions of the arrangement — can $\tilde Q$ be inverted? can its two eigenvalues be told apart? — receive the negative answer. It is what the two cones have in common beyond their shared apex.
 
-## Comparison with the Other three strata
+## Position
 
-| stratum | conditions | elements | spectrum | Peirce decomposition | product |
-|---|---|---|---|---|---|
-| **doubly regular** $\Sigma_{11}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2\neq0$ | $\lambda_+e_++\lambda_-e_-$, $\lambda_\pm$ distinct and non-zero | $\{\lambda_+,\lambda_-\}$, distinct and non-zero | exists, unique | stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$ |
-| **Non-Regular Radial** $\Sigma_{01}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2\neq0$ | $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\digamma_{\mathrm{scl}}\neq0$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent; the scaled idempotents | $\{\digamma_{\mathrm{scl}},0\}$, $\digamma_{\mathrm{scl}}\neq0$ | exists, unique; one term vanishes | stays on $\mathcal N$; lands in $\Sigma_{01}$, $0$ or $\Sigma_{00}\setminus\{0\}$ |
-| **Regular Non-Radial** $\Sigma_{10}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2=0$ | $Q_tu$, $u$ unipotent; the scaled unipotents | $\{Q_t\}$, repeated, $Q_t\neq0$ | fails on $\Sigma_{10}^{\mathrm{J}}$, one-term and non-unique on $\Sigma_{10}^{\mathrm{s}}$ | stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$ |
-| **doubly degenerate** $\Sigma_{00}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2=0$ | non-zero nilpotents of index two, plus the origin | $\{0\}$ | fails off the origin | lands in $0$ or $\Sigma_{01}$ |
-
-On the two Non-Radial rows the spectral pair fails, but a canonical Jordan pair, the one selected by the definite Hermitian form, exists off the origin, and the corresponding Jordan basis is constructed in *The Jordan Basis of a Non-Radial Biquaternion*.
-
-**No stratum is closed under multiplication.** Only the norm dichotomy is: $\mathcal{N}$ is a semigroup and $\mathbb{B}^{\times}$ is a group. The four witnesses are
-
-$$
-(e_t+\vec e_x)(e_t-\vec e_x)=2e_t\in\Sigma_{10},
-$$
-
-$$
-(e_t+i\vec e_x)(e_t-i\vec e_x)=0\in\Sigma_{00},
-$$
-
-$$
-(e_t+\vec e_x+i\vec e_y)(2e_t+\vec e_x-i\vec e_y)=3\vec e_x+i\vec e_y-2i\vec e_z\in\Sigma_{11},
-$$
-
-$$
-(\vec e_x+i\vec e_y)(\vec e_x-i\vec e_y)=-2e_t-2i\vec e_z\in\Sigma_{01}.
-$$
-
-The first product has norm $4$ and $B^2=0$; the second vanishes because $(e_t+i\vec e_x)(e_t+i\vec e_x)^{\natural}=\langle e_t+i\vec e_x\rangle_{\natural}e_t=0$; the third has norm $4$ and $B^2=4$; the fourth has norm $0$ and $B^2=-4$. So each stratum leaks into another, and the finer spectral split is not multiplicative.
-
-The two mixed strata, $\Sigma_{01}$ and $\Sigma_{10}$, are the witnesses that the two problems are independent: each is degenerate in one respect and non-degenerate in the other. The stratum $\Sigma_{00}$ is the opposite case, where the two answers coincide, both negative, and it is the unique such stratum.
+$\Sigma_{00}$ is the only stratum on which both questions of the arrangement — invertibility and distinctness of the eigenvalues — receive the negative answer. The finer spectral split inside the null cone is by the minimal polynomial and is recorded in *Relations between the N Norm and the Regular and Radial Strata*, §*The Chain of Invariants*.
 
 ## Consequences
 
@@ -313,7 +286,7 @@ The only eigenvalue is $0$; the coefficient $1$ of the nilpotent is a normalisat
 **The standard nilpotent.** The pair $(e,f)$ and the corner vector $\vec X$ are not functions of $\tilde Q$: they are a frame group, and the Peirce form above is the invariant statement. For
 
 $$
-\boxed{\ \tilde Q=\vec\Pi_{\mathrm{nil}}=\digamma_{\mathrm{scl}}(\vec e_x+i\vec e_y),\qquad \digamma_{\mathrm{scl}}\neq0\ }
+\boxed{\ \tilde Q=\vec\Pi_{\mathrm{nil}}=\alpha(\vec e_x+i\vec e_y),\qquad \alpha\neq0\ }
 $$
 
 one choice of frame group is
@@ -343,7 +316,7 @@ the standard nilpotent is
 $$
 \mathsf M_2(\vec e_x+i\vec e_y)=\begin{pmatrix}0&-2i\\0&0\end{pmatrix},
 \qquad
-\mathsf M_2(\tilde Q)=\begin{pmatrix}0&-2i\digamma_{\mathrm{scl}}\\0&0\end{pmatrix}.
+\mathsf M_2(\tilde Q)=\begin{pmatrix}0&-2i\alpha\\0&0\end{pmatrix}.
 $$
 
 It is trace-free and singular, of rank one, and conjugate to $\begin{pmatrix}0&1\\0&0\end{pmatrix}=J_2(0)$; in $\mathsf M_2(\mathbb{C})$ the non-zero nilpotents are exactly the non-zero trace-free singular matrices, since trace zero and determinant zero give the characteristic polynomial $X^2$ and conversely. The product of §*Multiplication* is the matrix product, $\mathsf M_2(\vec e_x+i\vec e_y)\,\mathsf M_2(\vec e_x-i\vec e_y)=\begin{pmatrix}-4&0\\0&0\end{pmatrix}=\mathsf M_2(-2e_t-2i\vec e_z)$.
@@ -514,10 +487,10 @@ $$
 A^2=0
 $$
 
-by Cayley–Hamilton. The characteristic polynomial is $X^2$, the matrix is singular, and its rank is one for $\tilde Q\neq0$ and zero at the origin. In $\mathsf M_2(\mathbb{C})$ the non-zero nilpotents are exactly the non-zero trace-free singular matrices: trace zero and determinant zero give the characteristic polynomial $X^2$, and conversely. Every non-zero $A$ is conjugate to the Jordan block $J_2(0)=\begin{pmatrix}0&1\\0&0\end{pmatrix}$. For the standard nilpotent $\tilde Q=\digamma_{\mathrm{scl}}(\vec e_x+i\vec e_y)$,
+by Cayley–Hamilton. The characteristic polynomial is $X^2$, the matrix is singular, and its rank is one for $\tilde Q\neq0$ and zero at the origin. In $\mathsf M_2(\mathbb{C})$ the non-zero nilpotents are exactly the non-zero trace-free singular matrices: trace zero and determinant zero give the characteristic polynomial $X^2$, and conversely. Every non-zero $A$ is conjugate to the Jordan block $J_2(0)=\begin{pmatrix}0&1\\0&0\end{pmatrix}$. For the standard nilpotent $\tilde Q=\alpha(\vec e_x+i\vec e_y)$,
 
 $$
-A=\begin{pmatrix}0&-2i\digamma_{\mathrm{scl}}\\0&0\end{pmatrix}.
+A=\begin{pmatrix}0&-2i\alpha\\0&0\end{pmatrix}.
 $$
 
 ### The $M_4(\mathbb{C})$ Pauli Representation
@@ -652,7 +625,7 @@ On $\Sigma_{00}$ one has $r_t=r_x=r_y=r_z=0$: both matrices are zero.
 | definition | $\Sigma_{00}=\{N=0,\ B^2=0\}$ |
 | three descriptions | $\tilde Q^2=0$; $Q_t=0$ and $\vec Q^2=0$; the pure stratum with the origin adjoined |
 | index | two on every non-zero element, one at the origin; $\tilde Q^3=0\iff\tilde Q^2=0$ |
-| parametrisation | $\tilde Q=r(\vec u+i\vec u_\perp)$, $r\geq0$, $\vec u\perp\vec u_\perp$ real unit vectors; every nilpotent is $\digamma_{\mathrm{scl}}g(\vec e_x+i\vec e_y)$ with $g\in SO(3)$ |
+| parametrisation | $\tilde Q=r(\vec u+i\vec u_\perp)$, $r\geq0$, $\vec u\perp\vec u_\perp$ real unit vectors; every nilpotent is $\alpha g(\vec e_x+i\vec e_y)$ with $g\in SO(3)$ |
 | geometry | complex cone of complex dimension $2$ and real dimension $4$; smooth off $0$, singular only at $0$ |
 | elements | non-zero nilpotents of index two, plus the origin |
 | annihilators | two distinct planes of dimension $2$ meeting in $\mathbb{C}\tilde Q$, exchanged by the conjugation |
@@ -685,10 +658,13 @@ The stratum is the doubly degenerate stratum: the set of square-zero elements, t
 | $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication |
 | $A(\tilde Q)=\ker L_{\tilde Q}$ | the left annihilator, a right ideal |
 | $B(\tilde Q)=\ker R_{\tilde Q}$ | the right annihilator, a left ideal |
-| $\digamma_{\mathrm{scl}}$; $\digamma_{\mathrm{ptc}}$ | the coefficient of a shape in the element, and the potency $\digamma_{\mathrm{ptc}}=1/\digamma_{\mathrm{scl}}$; on this stratum every non-zero scalar is a potency |
+| $\alpha$; $\alpha^{-1}$ | the coefficient of a shape in the element, and the potency $\alpha^{-1}$; on this stratum every non-zero scalar is a potency |
 | $\nabla N$, $\nabla B^2$ | the algebraic gradients $2(Q_t,\vec Q)$ and $2(0,\vec Q)$ |
 
 ## Further Reading
+
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the two conditions, the two cones and the four strata.
+- [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html), for potency in general and the proof of the potency of each stratum.
 
 - [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for $\Sigma_{11}$, the generic stratum that avoids both cones.
 - [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the stratum $\Sigma_{10}$ and its Jordan part.

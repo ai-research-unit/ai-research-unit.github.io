@@ -604,9 +604,9 @@ with equality exactly when $\vec U$ is real, that is when the element is normal,
 
 So the region contains both a conservative flow and a growing one. The cut is not between timelike and spacelike, and it is not between small and large: it is between the elements that lie in the material sector and the elements that do not. A generic element of the region has complex eigenvalues and a growing norm, and that growth is the algebraic form of a mode that is not a pure oscillation.
 
-## The Name: Potent and Apotent
+## The Potency
 
-The potency name of the stratum is **apotent**: no non-zero multiple of an element of $\Sigma_{11}$ is nilpotent, idempotent or unipotent. Potency is the property of having a non-zero power equal to a scalar multiple of the identity; apotency is its absence, and it is equivalent to both eigenvalues being distinct and non-zero.
+Every element of $\Sigma_{11}$ is **apotent**: no non-zero multiple of it is nilpotent, idempotent or unipotent. This is equivalent to both eigenvalues being distinct and non-zero. Potency in general, and the proof that this stratum is apotent, are in *The Potencies of the Four Strata*.
 
 ## Geometry
 

@@ -49,7 +49,7 @@ $$
 \ker L_{\tilde Q}=\tilde Q\mathbb{B},\qquad \ker R_{\tilde Q}=\mathbb{B}\tilde Q,\qquad \ker L_{\tilde Q}\cap\ker R_{\tilde Q}=\mathbb{C}\tilde Q,\qquad (\ker L_{\tilde Q})^{\natural}=\ker R_{\tilde Q}.
 $$
 
-The origin is scalar, central, semisimple, of rank zero, with minimal polynomial $X$, spectrum $\{0\}$ without defect, both multiplications the zero map, and every idempotent commuting with it — the only element of the stratum admitting a spectral decomposition, the one-term $0=0\cdot e_t$. It lies in the closure of every stratum, because every stratum is invariant under $\tilde Q\mapsto\digamma_{\mathrm{scl}}\tilde Q$ for $\digamma_{\mathrm{scl}}\neq0$, so every punctured neighbourhood of the origin meets all four: the origin is the point at which the four regimes touch.
+The origin is scalar, central, semisimple, of rank zero, with minimal polynomial $X$, spectrum $\{0\}$ without defect, both multiplications the zero map, and every idempotent commuting with it — the only element of the stratum admitting a spectral decomposition, the one-term $0=0\cdot e_t$. It lies in the closure of every stratum, because every stratum is invariant under $\tilde Q\mapsto\alpha\tilde Q$ for $\alpha\neq0$, so every punctured neighbourhood of the origin meets all four: the origin is the point at which the four regimes touch.
 
 ### 4. The flow is a shear, and no nilpotent is an exponential
 
@@ -99,7 +99,7 @@ $$
 
 both directions checked, one hundred constructed null pairs — equal magnitudes and perpendicular halves — giving a vanishing square in all one hundred. The dictionary is a bijection, $\vec E=\operatorname{Im}\tilde F$, $\vec H=-\operatorname{Re}\tilde F$, so nothing is lost and nothing added, and the inverse is the same two lines. A member: $\tilde F=iV(\vec e_x+i\vec e_y)$ with $V>0$ gives $\vec E=V\vec e_x$, $\vec B=V\vec e_y$, perpendicular with $\lvert\vec B\rvert=\lvert\vec E\rvert$, and the square vanishes because $(\vec e_x+i\vec e_y)^{2}=0$.
 
-The count is the stratum's dimension in field letters: six real components of $(\vec E,\vec B)$, two real conditions, four left — the amplitude, the direction of propagation (two angles) and one angle placing the pair inside the transverse plane, $1+2+1$. The complex scale has two exact readings, $\tilde F=\digamma_{\mathrm{scl}}\tilde F_0$: the modulus is the amplitude, since for a null field $\lVert\tilde F\rVert^{2}=\lvert\vec E\rvert^{2}+\lvert\vec B\rvert^{2}=2\lvert\vec E\rvert^{2}$ and $\lvert\digamma_{\mathrm{scl}}\rvert^{2}=\lVert\tilde F\rVert^{2}/(2\epsilon)$, and the argument is the duality angle, turning $\vec E$ into $\vec B$ and back,
+The count is the stratum's dimension in field letters: six real components of $(\vec E,\vec B)$, two real conditions, four left — the amplitude, the direction of propagation (two angles) and one angle placing the pair inside the transverse plane, $1+2+1$. The complex scale has two exact readings, $\tilde F=\alpha\tilde F_0$: the modulus is the amplitude, since for a null field $\lVert\tilde F\rVert^{2}=\lvert\vec E\rvert^{2}+\lvert\vec B\rvert^{2}=2\lvert\vec E\rvert^{2}$ and $\lvert\alpha\rvert^{2}=\lVert\tilde F\rVert^{2}/(2\epsilon)$, and the argument is the duality angle, turning $\vec E$ into $\vec B$ and back,
 
 $$
 \vec E'=\vec E\cos\omicron_{\mathrm{ang}}-\vec B\sin\omicron_{\mathrm{ang}},\qquad \vec B'=\vec B\cos\omicron_{\mathrm{ang}}+\vec E\sin\omicron_{\mathrm{ang}},

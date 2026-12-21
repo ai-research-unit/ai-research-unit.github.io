@@ -63,15 +63,15 @@ In rapidity $\theta_{\mathrm{rap}}$: with $\cosh\theta_{\mathrm{rap}}=(1-\tanh^{
 
 ### 3. The scale attaches once
 
-Let $\tilde X_\Phi=\digamma_{\mathrm{scl}}\tilde V_\Phi$ with $\digamma_{\mathrm{scl}}$ a real scale, the same for every state, and $\tilde X_{\Phi,1}=\digamma_{\mathrm{scl}}\tilde V_{\Phi,1}$; then
+Let $\tilde X_\Phi=\alpha\tilde V_\Phi$ with $\alpha$ a real scale, the same for every state, and $\tilde X_{\Phi,1}=\alpha\tilde V_{\Phi,1}$; then
 
 $$
-\tilde X_\Phi=\digamma_{\mathrm{scl}}\cosh\theta_{\mathrm{rap}}\bigl(i\,e_t+\vec v\bigr),\qquad \langle\tilde X_\Phi\rangle_{\natural}=-\digamma_{\mathrm{scl}}^{2},\qquad \tilde X_\Phi-\tilde X_{\Phi,1}=\digamma_{\mathrm{scl}}\bigl(\tilde V_\Phi-\tilde V_{\Phi,1}\bigr) :
+\tilde X_\Phi=\alpha\cosh\theta_{\mathrm{rap}}\bigl(i\,e_t+\vec v\bigr),\qquad \langle\tilde X_\Phi\rangle_{\natural}=-\alpha^{2},\qquad \tilde X_\Phi-\tilde X_{\Phi,1}=\alpha\bigl(\tilde V_\Phi-\tilde V_{\Phi,1}\bigr) :
 $$
 
 the norm scales as a square and the error as the first power, so the limit transfers by one multiplication and no member of the family needs its own expansion. That is why five elements form one table and not five derivations.
 
-| Element | $\digamma_{\mathrm{scl}}$ | Exact | Order $\tanh^{2}\theta_{\mathrm{rap}}$ | Next term |
+| Element | $\alpha$ | Exact | Order $\tanh^{2}\theta_{\mathrm{rap}}$ | Next term |
 |---|---|---|---|---|
 | $\tilde V_\Phi$ | $1$ | $\cosh\theta_{\mathrm{rap}}(i\,e_t+\vec v)$ | $i\bigl(1+\frac{\tanh^{2}\theta_{\mathrm{rap}}}{2}\bigr)e_t+\vec v$ | $\frac{3}{8}ic\,\tanh^{4}\theta_{\mathrm{rap}}e_t+\frac{\tanh^{2}\theta_{\mathrm{rap}}}{2}\vec v$ |
 | $\tilde P_\Phi$ | $m$ | $iE\,e_t+\vec p$ | $im\bigl(1+\frac{\tanh^{2}\theta_{\mathrm{rap}}}{2}\bigr)e_t+m\vec v$ | $\frac{3}{8}imc\,\tanh^{4}\theta_{\mathrm{rap}}e_t+\frac{\tanh^{2}\theta_{\mathrm{rap}}}{2}m\vec v$ |

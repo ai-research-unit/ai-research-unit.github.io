@@ -78,23 +78,23 @@ The same statement in the rapidity. With $\cosh\theta_{\mathrm{rap}}=(1-\tanh^{2
 
 ## The Scale
 
-One multiplication. Let $\tilde X_{\Phi}=\digamma_{\mathrm{scl}}\tilde V_{\Phi}$, with $\digamma_{\mathrm{scl}}$ real and the same for every state, and $\tilde X_{\Phi,1}=\digamma_{\mathrm{scl}}\tilde V_{\Phi,1}$. Then
+One multiplication. Let $\tilde X_{\Phi}=\alpha\tilde V_{\Phi}$, with $\alpha$ real and the same for every state, and $\tilde X_{\Phi,1}=\alpha\tilde V_{\Phi,1}$. Then
 
 $$
-\tilde X_{\Phi}=\digamma_{\mathrm{scl}}\cosh\theta_{\mathrm{rap}}\left(i\,e_{t}+\vec v\right),
+\tilde X_{\Phi}=\alpha\cosh\theta_{\mathrm{rap}}\left(i\,e_{t}+\vec v\right),
 \qquad
-\langle\tilde X_{\Phi}\rangle_{\natural}=-\digamma_{\mathrm{scl}}^{2},
+\langle\tilde X_{\Phi}\rangle_{\natural}=-\alpha^{2},
 \qquad
-\tilde X_{\Phi}-\tilde X_{\Phi,1}=\digamma_{\mathrm{scl}}\left(\tilde V_{\Phi}-\tilde V_{\Phi,1}\right) .
+\tilde X_{\Phi}-\tilde X_{\Phi,1}=\alpha\left(\tilde V_{\Phi}-\tilde V_{\Phi,1}\right) .
 $$
 
 The norm scales as a square and the error as the first power. **The limit transfers by one multiplication, so no member of the family needs its own expansion.** That is why the five elements below form one table and not five derivations.
 
 ## The Approximations
 
-The table. Every row is $\digamma_{\mathrm{scl}}\cosh\theta_{\mathrm{rap}}\left(i\,e_{t}+\vec v\right)$, truncated by the one rule. The last column is what the truncation drops, and in every row it is the same two pieces: $\frac{3}{8}$ of the temporal slot at order $\tanh^{4}\theta_{\mathrm{rap}}$ and $\frac{1}{2}\tanh^{2}\theta_{\mathrm{rap}}$ of the vector slot.
+The table. Every row is $\alpha\cosh\theta_{\mathrm{rap}}\left(i\,e_{t}+\vec v\right)$, truncated by the one rule. The last column is what the truncation drops, and in every row it is the same two pieces: $\frac{3}{8}$ of the temporal slot at order $\tanh^{4}\theta_{\mathrm{rap}}$ and $\frac{1}{2}\tanh^{2}\theta_{\mathrm{rap}}$ of the vector slot.
 
-| Element | $\digamma_{\mathrm{scl}}$ | Exact | Order $\tanh^{2}\theta_{\mathrm{rap}}$ | Next term |
+| Element | $\alpha$ | Exact | Order $\tanh^{2}\theta_{\mathrm{rap}}$ | Next term |
 |---|---|---|---|---|
 | $\tilde V_{\Phi}$ | $1$ | $\cosh\theta_{\mathrm{rap}}\left(i\,e_{t}+\vec v\right)$ | $i\left(1+\frac{\tanh^{2}\theta_{\mathrm{rap}}}{2}\right)e_{t}+\vec v$ | $\frac{3}{8}i\tanh^{4}\theta_{\mathrm{rap}}e_{t}+\frac{\tanh^{2}\theta_{\mathrm{rap}}}{2}\vec v$ |
 | $\tilde P_{\Phi}$ | $m$ | $iE\,e_{t}+\vec p$ | $im\left(1+\frac{\tanh^{2}\theta_{\mathrm{rap}}}{2}\right)e_{t}+m\vec v$ | $\frac{3}{8}im\tanh^{4}\theta_{\mathrm{rap}}e_{t}+\frac{\tanh^{2}\theta_{\mathrm{rap}}}{2}m\vec v$ |
@@ -179,7 +179,7 @@ The kinematic content of relativistic mechanics is one element and one constrain
 
 The limit is one rule: keep the excess of $\cosh\theta_{\mathrm{rap}}$ to order $\tanh^{2}\theta_{\mathrm{rap}}$ in the temporal slot and drop it in the vector slot. It gives $\tilde V_{\Phi,1}=i\left(1+\frac{\tanh^{2}\theta_{\mathrm{rap}}}{2}\right)e_{t}+\vec v$, with the exact ratios $\frac{\cosh\theta_{\mathrm{rap}}+1}{2\cosh^{2}\theta_{\mathrm{rap}}}=1-\frac{3}{4}\tanh^{2}\theta_{\mathrm{rap}}+\cdots$ in the temporal slot and $\frac{1}{\cosh\theta_{\mathrm{rap}}}=1-\frac{1}{2}\tanh^{2}\theta_{\mathrm{rap}}+\cdots$ in the vector slot.
 
-The scale attaches once. Every element of the family $\tilde X_{\Phi}=\digamma_{\mathrm{scl}}\tilde V_{\Phi}$ is truncated by one multiplication, which gives $E=m+\frac{1}{2}mv^{2}$, $\vec p=m\vec v$, $\mathcal{E}=p^{2}/2m$, and the same three statements in charge density and in the potential of one charge. A wave equation takes one more step, the application of a derivative to the field, and that step is not part of the limit.
+The scale attaches once. Every element of the family $\tilde X_{\Phi}=\alpha\tilde V_{\Phi}$ is truncated by one multiplication, which gives $E=m+\frac{1}{2}mv^{2}$, $\vec p=m\vec v$, $\mathcal{E}=p^{2}/2m$, and the same three statements in charge density and in the potential of one charge. A wave equation takes one more step, the application of a derivative to the field, and that step is not part of the limit.
 
 ## Summary of Notation
 
@@ -193,7 +193,7 @@ The scale attaches once. Every element of the family $\tilde X_{\Phi}=\digamma_{
 | $\cosh\theta_{\mathrm{rap}}-1$ | Excess of the temporal part over its rest value |
 | $\frac{\cosh\theta_{\mathrm{rap}}+1}{2\cosh^{2}\theta_{\mathrm{rap}}}$ | Exact ratio of the truncated to the exact excess, temporal slot |
 | $1/\cosh\theta_{\mathrm{rap}}$ | Exact ratio of the truncated to the exact vector slot |
-| $\tilde X_{\Phi} = \digamma_{\mathrm{scl}}\tilde V_{\Phi}$ | The family; $\digamma_{\mathrm{scl}}$ is the one scale, real and state-independent |
+| $\tilde X_{\Phi} = \alpha\tilde V_{\Phi}$ | The family; $\alpha$ is the one scale, real and state-independent |
 | $E=\cosh\theta_{\mathrm{rap}} m$, $\vec p=\cosh\theta_{\mathrm{rap}} m\vec v$ | Energy and momentum; the components of $\tilde P_{\Phi}=m\tilde V_{\Phi}$ |
 | $\mathcal{E} = E-m = \left(\cosh\theta_{\mathrm{rap}}-1\right)m$ | Excess energy; equal to $\frac{1}{2}mv^{2}$ after truncation |
 | $\rho=\cosh\theta_{\mathrm{rap}}\rho_{0}$, $\vec j=\rho\vec v$ | Charge density and current of $\tilde J_{\Phi}=\rho_{0}\tilde V_{\Phi}$ |

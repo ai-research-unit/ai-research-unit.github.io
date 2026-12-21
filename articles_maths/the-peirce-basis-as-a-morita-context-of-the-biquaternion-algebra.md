@@ -111,7 +111,7 @@ The isomorphism carries the two reduced idempotents $\Pi_{\mathrm{id},\pm}=\tfra
 
 **Remark (the diagonal is the reduced biquaternion algebra, not a field).** The diagonal $D_{\mathrm{diag}}$ has complex dimension two and carries the two nontrivial orthogonal idempotents $\tilde\Pi_{\mathrm{id},+},\tilde\Pi_{\mathrm{id},-}$, so it is not a field and not $\mathbb{C}$. It is the reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$ of *The Peirce Basis of the Reduced Biquaternion Algebra*.
 
-**The diagonal is not a choice.** The diagonal subalgebra is spanned by the two idempotents of the family and is therefore determined by the family. The basis element $\tilde\Pi_{\mathrm{id},\pm}$ itself is forced by idempotence: a nonzero diagonal element is $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},\pm}$ with $\digamma_{\mathrm{scl}}^{2}=\digamma_{\mathrm{scl}}$, hence $\digamma_{\mathrm{scl}}=1$, so the diagonal elements of a Peirce basis are canonical. The choice in a Peirce basis lies only in the two mixed lines.
+**The diagonal is not a choice.** The diagonal subalgebra is spanned by the two idempotents of the family and is therefore determined by the family. The basis element $\tilde\Pi_{\mathrm{id},\pm}$ itself is forced by idempotence: a nonzero diagonal element is $\alpha\tilde\Pi_{\mathrm{id},\pm}$ with $\alpha^{2}=\alpha$, hence $\alpha=1$, so the diagonal elements of a Peirce basis are canonical. The choice in a Peirce basis lies only in the two mixed lines.
 
 ## The Two Carriers Are Duo-Complex Algebras
 

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the mixed stratum $\Sigma_{01}$ is empty here, so the tetrad has three members: apotent $\Sigma_{11}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$, the last with the non-zero nilpotents of the algebra and not with the origin alone. No idempotent name is asserted.
+**The names.** In the potency vocabulary of *The Potencies of the Four Strata*, the mixed stratum $\Sigma_{01}$ is empty here, so the tetrad has three members: apotent $\Sigma_{11}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$, the last with the non-zero nilpotents of the algebra and not with the origin alone. No idempotent name is asserted.
 
 The split-biquaternion algebra $\mathbb{B}_{\mathrm{spl}}\cong\mathbb{H}\oplus\mathbb{H}$ carries two quadratic conditions on one element. The **reduced norm** $\Delta(\tilde Q)=|Q_+|^2|Q_-|^2$ is real, non-negative, multiplicative, and vanishes exactly when a half vanishes. The **component invariants** $|\vec q_\pm|^2$ are the squared lengths of the two vector parts; each vanishes exactly when its half is scalar. The first decides invertibility, the second detects scalar halves. The **spectrum** is regular when the reduced characteristic polynomial has no repeated root.
 

@@ -95,6 +95,10 @@
 <a href="../articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html">Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors</a>
 
 #### The Four Strata of Regularity and Radiality
+<a href="../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>
+
+<a href="../articles_maths/the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>
+
 <a href="../articles_maths/the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>
 
 <a href="../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>

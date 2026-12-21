@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** The article works on the null cone, that is on $\Sigma_{01}\cup\Sigma_{00}$: the scaled idempotents, with coefficient $\digamma_{\mathrm{scl}}=2Q_t$, and the nilpotents.
+**The names.** The article works on the null cone, that is on $\Sigma_{01}\cup\Sigma_{00}$: the scaled idempotents, with coefficient $\alpha=2Q_t$, and the nilpotents.
 
 The general polar decomposition of *The Polar Decomposition of a Biquaternion* writes every biquaternion as
 
@@ -164,7 +164,7 @@ $$
 \Sigma_{01}=\{\langle\tilde Q\rangle_{\natural}=0,\ B^{2}\neq0\},\qquad B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}.
 $$
 
-It is *The Non-Regular Radial Stratum: Scaled Idempotent Elements*. The characteristic polynomial is $X^{2}-2Q_tX$, with the two distinct roots $0$ and $2Q_t\neq0$, and the element has the spectral decomposition $\tilde Q=\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$ with $\digamma_{\mathrm{scl}}\neq0$ and $\tilde\Pi_{\mathrm{id}}$ an idempotent different from $0$ and $e_t$. The idempotent need not be Hermitian. The Hermitian factor is positive semidefinite of rank one, the isometry factor is a partial isometry of rank one, and both are computed by the formulas above.
+It is *The Non-Regular Radial Stratum: Scaled Idempotent Elements*. The characteristic polynomial is $X^{2}-2Q_tX$, with the two distinct roots $0$ and $2Q_t\neq0$, and the element has the spectral decomposition $\tilde Q=\alpha\tilde\Pi_{\mathrm{id}}$ with $\alpha\neq0$ and $\tilde\Pi_{\mathrm{id}}$ an idempotent different from $0$ and $e_t$. The idempotent need not be Hermitian. The Hermitian factor is positive semidefinite of rank one, the isometry factor is a partial isometry of rank one, and both are computed by the formulas above.
 
 ### The stratum $\Sigma_{00}$
 

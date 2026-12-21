@@ -54,7 +54,7 @@ The first row owns everything structural. The remaining rows supply what the ent
 
 The origin is scalar, central, semisimple and of rank zero. Its minimal polynomial is $X$, its spectrum is $\{0\}$ with no defect, both multiplications are the zero map, and every idempotent of the algebra commutes with it. It is the only element of the stratum for which a spectral decomposition exists, and the decomposition is the one-term writing $0=0\cdot e_t$.
 
-It lies in the closure of every stratum. Every stratum is invariant under $\tilde Q\mapsto\digamma_{\mathrm{scl}}\tilde Q$ for $\digamma_{\mathrm{scl}}\neq0$, so every punctured neighbourhood of the origin meets all four. The origin is the point at which the four regimes touch.
+It lies in the closure of every stratum. Every stratum is invariant under $\tilde Q\mapsto\alpha\tilde Q$ for $\alpha\neq0$, so every punctured neighbourhood of the origin meets all four. The origin is the point at which the four regimes touch.
 
 
 ### The Stratum and Its Three Descriptions, in Brief
@@ -383,7 +383,7 @@ The four strata carry the four behaviours of a one-parameter group.
 
 | stratum | flow | type |
 | --- | --- | --- |
-| $\Sigma_{11}$, the apotent stratum, the open stratum | $e^{\theta Q_t}\bigl(\cos(\theta B)e_t+\sin(\theta B)\vec U\bigr)$ | elliptic, with coefficient $\digamma_{\mathrm{scl}}$ |
+| $\Sigma_{11}$, the apotent stratum, the open stratum | $e^{\theta Q_t}\bigl(\cos(\theta B)e_t+\sin(\theta B)\vec U\bigr)$ | elliptic, with coefficient $\alpha$ |
 | $\Sigma_{10}$, the rest frame | a repeated eigenvalue with a defect linear in $\theta$ | parabolic with a scale |
 | $\Sigma_{01}$, the light ray | the same formula, with a root and no defect | elliptic with a scale |
 | $\Sigma_{00}$, the nilpotent | $e_t+\theta\tilde Q$, every eigenvalue $1$ | parabolic, unipotent |
@@ -697,7 +697,7 @@ The boundary. A null field is a value of the field at a point. Whether a field i
 
 ### I.10.ay — The Phase of the Scale Is a Duality Rotation
 
-Read: $\tilde F=\digamma_{\mathrm{scl}}\tilde F_0$ with $\lvert\digamma_{\mathrm{scl}}\rvert$ the amplitude, and $e^{i\omicron_{\mathrm{ang}}}\tilde F$ acting as $\vec E\mapsto\vec E\cos\omicron_{\mathrm{ang}}-\vec B\sin\omicron_{\mathrm{ang}}$, $\vec B\mapsto\vec B\cos\omicron_{\mathrm{ang}}+\vec E\sin\omicron_{\mathrm{ang}}$.
+Read: $\tilde F=\alpha\tilde F_0$ with $\lvert\alpha\rvert$ the amplitude, and $e^{i\omicron_{\mathrm{ang}}}\tilde F$ acting as $\vec E\mapsto\vec E\cos\omicron_{\mathrm{ang}}-\vec B\sin\omicron_{\mathrm{ang}}$, $\vec B\mapsto\vec B\cos\omicron_{\mathrm{ang}}+\vec E\sin\omicron_{\mathrm{ang}}$.
 
 The two real dimensions of the fibre are two classical operations. The modulus scales both halves of the field and the argument rotates one into the other. Neither is a phase in the quantum sense, and neither is a representative: they are the two things one may do to a null field and stay on the stratum.
 
@@ -834,7 +834,7 @@ The four strata are strata of one algebra and not four algebras. The partition i
 | $e_t$ | the identity of the algebra |
 | $\tilde F$, $\vec E$, $\vec H$, $\vec B$ | the field strength, the electric field, the magnetic excitation and the magnetic field, with $\vec B=\mu\vec H$ |
 | $I_1$, $I_2$ | the two classical invariants $\vec E^{2}-\vec B^{2}$ and $\vec E\cdot\vec B$ |
-| $\digamma_{\mathrm{scl}}$ | the complex scale of a null field, modulus the amplitude and argument the duality angle |
+| $\alpha$ | the complex scale of a null field, modulus the amplitude and argument the duality angle |
 
 ## Further Reading
 

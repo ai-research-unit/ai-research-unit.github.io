@@ -2,23 +2,19 @@
 
 ## Introduction
 
-This is stratum $10$ of the four-stratum arrangement of the two quadratic conditions
+This article treats the stratum $\Sigma_{10}$, the **regular non-radial stratum**: the elements $\tilde Q$ with
 
 $$
-\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2,\qquad B^2=Q_x^2+Q_y^2+Q_z^2,
+N=\langle\tilde Q\rangle_{\natural}\neq0,\qquad B^2=Q_x^2+Q_y^2+Q_z^2=0 .
 $$
 
-the stratum on which the quaternionic norm does not vanish and the vector square does. It is the difference of the non-radial cone and the null cone,
+It is the difference of the non-radial cone and the null cone, $\Sigma_{10}=\mathcal S\setminus\mathcal N$, and it is one of the two mixed strata. The arrangement, the two cones and the partition are *Introduction to the Four Strata of Regularity and Radiality*; the two conditions are *Regularity and Non-Regularity in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*.
 
-$$
-\Sigma_{10}=\mathcal S\setminus\mathcal N,
-$$
+Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$ and the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$; the product is the plain product. The null cone is $\mathcal N=\{N=0\}$ and the non-radial cone is $\mathcal S=\{B^2=0\}$.
 
-and it is one of the two **mixed** strata: the two strata on which the norm problem and the spectral problem give different answers. Its partner is $\Sigma_{01}=\mathcal N\setminus\mathcal S$; the two together are the witness that the problems are independent. The vocabulary, the two cones and the naming convention are those of *Regularity and Non-Regularity in the Biquaternion Algebra* and *The Spectrum of a Biquaternion*. The opposite corner $\Sigma_{00}$ is treated in *The Non-Regular Non-Radial Stratum: Nilpotent Elements* and $\Sigma_{01}$ in *The Non-Regular Radial Stratum: Scaled Idempotent Elements*.
+## Potency
 
-Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$; the conjugation is ${}^{\natural}$; the quaternionic norm is $\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q$, central; and the product is the plain product unless stated otherwise. The null cone is $\mathcal N=\{N=0\}$; the non-radial cone is $\mathcal S=\{B^2=0\}$; **Non-Radial** means $B^2=0$, and it is a statement about the spectrum, not about diagonalisability.
-
-**The name.** The elements of the stratum are $Q_tu$ with $u$ unipotent, $(u-e_t)^2=0$, so the stratum is the *unipotent line* over the punctured scalar line: it contains the unipotents and also their scalings $\digamma_{\mathrm{scl}} u$, which satisfy $(\tilde Q-\digamma_{\mathrm{scl}} e_t)^2=0$ rather than $(\tilde Q-e_t)^2=0$. The name is exact up to one potency. Each element is unipotent at exactly one potency, $\digamma_{\mathrm{ptc}}=1/Q_t$, equivalently at the one coefficient $\digamma_{\mathrm{scl}}=Q_t$, and at no other. That is the word of the title: the stratum is the set of **scaled unipotents**, the non-zero complex multiples of the unipotents, and the trivial unipotent $e_t$ is one of them, at $\digamma_{\mathrm{ptc}}=1$. The stratum contains $e_t$, the trivial unipotent, which is why it is not made of defective elements only. The four names are defined and compared in *The Regular Radial Stratum: Apotent Elements*, §*The Name: Potent and Apotent*.
+Every element of $\Sigma_{10}$ is a **scaled unipotent**: it is $\tilde Q=Q_tu$ with $u$ unipotent, $(u-e_t)^2=0$, and $Q_t\neq0$. The stratum contains the unipotents and their non-zero complex multiples, and $e_t$ is the trivial unipotent. The coefficient is $\alpha=Q_t$ and the rescaling scalar is $\alpha^{-1}=1/Q_t$, unique to the element. The general notion of potency, and the proof of the potency of this stratum, are in *The Potencies of the Four Strata*.
 
 ## Definition and Characterisation
 
@@ -85,7 +81,7 @@ $$
 \boxed{\ \tilde Q=Q_te_t+n,\qquad Q_t\in\mathbb{C}^\times,\quad n\in\mathbb{B}_{V},\quad n^2=0.\ }
 $$
 
-The scalar line is the factor $n=0$, namely $\mathbb{C}^\times e_t$, and the defective part is $n\neq0$. The pure nilpotent cone is the cone over a smooth conic in $\mathbb{P}^2$, of complex dimension $2$ and real dimension $4$; the $\mathbb{C}^\times$ factor adds $2$ real dimensions. The count is $2+4=6$, in agreement with the theorem. The coefficient of the unipotent shape is the scalar part itself, $\digamma_{\mathrm{scl}}=Q_t$: the scale is unique, because $\operatorname{Sc}(u)=1$ for every unipotent $u$.
+The scalar line is the factor $n=0$, namely $\mathbb{C}^\times e_t$, and the defective part is $n\neq0$. The pure nilpotent cone is the cone over a smooth conic in $\mathbb{P}^2$, of complex dimension $2$ and real dimension $4$; the $\mathbb{C}^\times$ factor adds $2$ real dimensions. The count is $2+4=6$, in agreement with the theorem. The coefficient of the unipotent shape is the scalar part itself, $\alpha=Q_t$: the scale is unique, because $\operatorname{Sc}(u)=1$ for every unipotent $u$.
 
 **The angular form.** With the nilpotent cone in its parametrisation $n=r(\vec u+i\vec u_\perp)$ of *The Non-Regular Non-Radial Stratum: Nilpotent Elements*, §*Parametrisation*, the stratum reads
 
@@ -152,7 +148,7 @@ $$
 \tilde Q^{-1}=\frac{1}{Q_t}e_t-\frac{1}{Q_t^2}\vec\Pi_{\mathrm{nil}}.
 $$
 
-**The unipotent reading.** Put $u=e_t+\vec\Pi_{\mathrm{nil}}/Q_t$, so that $\tilde Q=\digamma_{\mathrm{scl}}u$ at the coefficient $\digamma_{\mathrm{scl}}=Q_t$. Then $u$ is unipotent, of spectrum $\{1\}$, and
+**The unipotent reading.** Put $u=e_t+\vec\Pi_{\mathrm{nil}}/Q_t$, so that $\tilde Q=\alpha u$ at the coefficient $\alpha=Q_t$. Then $u$ is unipotent, of spectrum $\{1\}$, and
 
 $$
 u^2=e_t+2\frac{\vec\Pi_{\mathrm{nil}}}{Q_t}=2u-e_t,\qquad
@@ -292,21 +288,13 @@ $$
 
 The closure of $\Sigma_{10}$ is $\mathcal S$; the boundary it loses is exactly $\Sigma_{00}$, the nilpotent stratum.
 
-**Transversality, and where it fails.** The gradients are
-
-$$
-\nabla N=2(Q_t,\vec Q),\qquad \nabla B^2=2(0,\vec Q).
-$$
-
-On the Jordan part both gradients are non-zero and they are proportional only if $Q_t=0$; since $Q_t\neq0$ there, the two gradients are independent. The stratum nevertheless lies on $\mathcal S$ and off $\mathcal N$, so it is disjoint from the null cone; the two cones themselves intersect only on $\Sigma_{00}$. On the scalar line $\nabla B^2=0$: the spectral cone is singular there, so transversality is not defined, and the stratum runs along the vertex of $\mathcal S$. The tangency of the two cones is confined to $\Sigma_{00}$, where the two gradients coincide.
-
 **Independence witness.** Every element of the stratum is a **unit with a repeated eigenvalue**. The standard examples are
 
 $$
 \tilde Q=e_t+\vec e_x+i\vec e_y,\qquad N=1,\qquad B^2=0,\qquad (\tilde Q-e_t)^2=0,
 $$
 
-a single Jordan block with eigenvalue $1$, and the identity $e_t$ itself, a semisimple unit with a repeated eigenvalue and no defect at all. Neither is a zero divisor; both lie on the non-radial cone. This is the half of the independence proof that the null cone cannot supply.
+a single Jordan block with eigenvalue $1$, and the identity $e_t$ itself, a semisimple unit with a repeated eigenvalue and no defect at all. Neither is a zero divisor; both lie on the non-radial cone. The general independence of the two conditions is *Introduction to the Four Strata of Regularity and Radiality*.
 
 **Vertex warning.** The singular locus of $\mathcal S$ is the scalar line, and $\Sigma_{10}$ contains all of it except the origin. The scalar part is semisimple. So $\mathcal S$, and this stratum in particular, is **not** the set of non-diagonalisable elements; that set is the union of the Jordan part and the nilpotent stratum. Non-Radiality is the vanishing of the discriminant, not the failure of diagonalisability.
 
@@ -318,18 +306,9 @@ $$
 
 the punctured time axis, with norm $N=-a^2$ on the first and $N=a^2$ on the second; it is non-zero either way, so every point of the intersection is in the stratum. This is the rest frame of the companion reading. The defective part $n\neq0$ is a genuinely complex object, exactly as the non-zero nilpotents are: it needs one real and one imaginary vector component, of equal norm and perpendicular.
 
-## Comparison with the Other three strata
+## Position
 
-| stratum | conditions | elements | spectrum | Peirce decomposition | product |
-|---|---|---|---|---|---|
-| **doubly regular** $\Sigma_{11}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2\neq0$ | $\lambda_+e_++\lambda_-e_-$, $\lambda_\pm$ distinct and non-zero | $\{\lambda_+,\lambda_-\}$, distinct and non-zero | exists, unique | stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$ |
-| **Non-Regular Radial** $\Sigma_{01}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2\neq0$ | $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id}}$, $\digamma_{\mathrm{scl}}\neq0$, $\tilde\Pi_{\mathrm{id}}$ a non-trivial idempotent; the scaled idempotents | $\{\digamma_{\mathrm{scl}},0\}$, $\digamma_{\mathrm{scl}}\neq0$ | exists, unique; one term vanishes | stays on $\mathcal N$; lands in $\Sigma_{01}$, $0$ or $\Sigma_{00}\setminus\{0\}$ |
-| **Regular Non-Radial** $\Sigma_{10}$ | $\langle\tilde Q\rangle_{\natural}\neq0$, $B^2=0$ | $Q_tu$, $u$ unipotent; the scaled unipotents | $\{Q_t\}$, repeated, $Q_t\neq0$ | fails on $\Sigma_{10}^{\mathrm{J}}$, one-term and non-unique on $\Sigma_{10}^{\mathrm{s}}$ | stays in $\mathbb{B}^\times$; lands in $\Sigma_{11}$ or $\Sigma_{10}$ |
-| **doubly degenerate** $\Sigma_{00}$ | $\langle\tilde Q\rangle_{\natural}=0$, $B^2=0$ | non-zero nilpotents of index two, plus the origin | $\{0\}$ | fails off the origin | lands in $0$ or $\Sigma_{01}$ |
-
-**The two mixed strata.** $\Sigma_{01}$ and $\Sigma_{10}$ are the independence witnesses: $\Sigma_{01}$ is Non-Regular ($N=0$) with a full eigenbasis, $\Sigma_{10}$ is Regular ($N=\langle\tilde Q\rangle_{\natural}\neq0$) with none. Neither cone contains the other, and these are the strata that show it.
-
-**Position among the four strata.** Stratum $10$ is the **scaled unipotent stratum**, the **degenerate half of the group of invertibles**, $\mathbb{B}^\times=\Sigma_{10}\sqcup\Sigma_{11}$, and it has two strata: the punctured scalar line $\Sigma_{10}^{\mathrm{s}}$ and the Jordan part $\Sigma_{10}^{\mathrm{J}}$. These are strata of the stratum, not strata of their own: both have $\langle\tilde Q\rangle_{\natural}\neq0$ and $B^2=0$, so no predicate separates them. The split is by the minimal polynomial and is recorded in *Relations between the N Norm and the Regular and Radial Strata*, §*The Chain of Invariants*.
+Stratum $10$ is the **degenerate half of the group of invertibles**, $\mathbb{B}^\times=\Sigma_{10}\sqcup\Sigma_{11}$, and it splits into the punctured scalar line $\Sigma_{10}^{\mathrm{s}}$ and the Jordan part $\Sigma_{10}^{\mathrm{J}}$. The split is by the minimal polynomial and is recorded in *Relations between the N Norm and the Regular and Radial Strata*, §*The Chain of Invariants*.
 
 ## Consequences
 
@@ -389,7 +368,7 @@ $$
 \boxed{\ \tilde Q=Q_te_t+r(\vec e_x+i\vec e_y),\qquad \vec\Pi_{\mathrm{nil}}=r(\vec e_x+i\vec e_y),\qquad r>0\ }
 $$
 
-with $r$ the magnitude of the nilpotent part — not the coefficient $\digamma_{\mathrm{scl}}=Q_t$ of the unipotent shape — one choice of frame group is
+with $r$ the magnitude of the nilpotent part — not the coefficient $\alpha=Q_t$ of the unipotent shape — one choice of frame group is
 
 $$
 \boxed{\ e=\frac12(e_t+i\vec e_z)\ }
@@ -731,7 +710,7 @@ On $\Sigma_{10}$ one has $\vec r=0$ and $r_t\neq0$: both matrices reduce to $ir_
 | minimal polynomial | $(X-Q_t)^2$ on the Jordan part, $X-Q_t$ on the scalar line |
 | invertibility | $\langle\tilde Q\rangle_{\natural}=Q_t^2\neq0$: invertible, never a zero divisor |
 | parametrisation | $\tilde Q=Q_te_t+n$, $Q_t\in\mathbb{C}^\times$, $n^2=0$; $\Sigma_{10}\cong\mathbb{C}^\times\times\mathcal N_{\mathrm{nil}}$; angular form $\tilde Q=Q_te_t+r(\vec u+i\vec u_\perp)$ |
-| coefficient | $\digamma_{\mathrm{scl}}=Q_t$, unique, the scalar part |
+| coefficient | $\alpha=Q_t$, unique, the scalar part |
 | Peirce coordinates | $B^2=\alpha^2+\beta^2+\gamma^2$; the stratum is $\alpha^2+\beta^2+\gamma^2=0$ with $Q_t\neq0$ |
 | subspaces | $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{H}$: $\mathbb{R}^{\times}e_t$; $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{iH}$: $i\mathbb{R}^{\times}e_t$; $\mathbb{B}_{C}$: $\mathbb{C}^{\times}e_t$; $\mathbb{B}_{V}$: empty; the Jordan part avoids all six |
 | matrix models | all matrices are scalar plus a square-zero shift; $A$ has characteristic polynomial $(X-Q_t)^2$, determinant $Q_t^2$, rank $2$; $L_{\mathrm{axf}}$ and $L$ have $(X-Q_t)^4$, determinant $Q_t^4$, rank $4$ |
@@ -751,7 +730,7 @@ $$
 \boxed{\ \Sigma_{10}=\{Q_te_t+n:\ Q_t\in\mathbb{C}^\times,\ n^2=0\}=\mathbb{C}^\times\times\mathcal N_{\mathrm{nil}}=\{Q_te_t+r(\vec u+i\vec u_\perp)\}\ }
 $$
 
-A scaled unipotent is an **invertible** element whose spectrum is a single repeated value $Q_t\neq0$; its vector part is an arbitrary nilpotent, and its coefficient is its scalar part, $\digamma_{\mathrm{scl}}=Q_t$. On a real slice only the punctured time axis survives, $\mathbb{R}^\times e_t$ on $\mathbb{B}_{\Psi}$ and $i\mathbb{R}^\times e_t$ on $\mathbb{B}_{\Phi}$, which is the rest frame of the companion reading.
+A scaled unipotent is an **invertible** element whose spectrum is a single repeated value $Q_t\neq0$; its vector part is an arbitrary nilpotent, and its coefficient is its scalar part, $\alpha=Q_t$. On a real slice only the punctured time axis survives, $\mathbb{R}^\times e_t$ on $\mathbb{B}_{\Psi}$ and $i\mathbb{R}^\times e_t$ on $\mathbb{B}_{\Phi}$, which is the rest frame of the companion reading.
 
 ## Summary of Notation
 
@@ -768,7 +747,7 @@ A scaled unipotent is an **invertible** element whose spectrum is a single repea
 | $r,\vec u,\vec u_\perp$ | the angular form $n=r(\vec u+i\vec u_\perp)$, $r\geq0$, $\vec u\perp\vec u_\perp$ real unit vectors |
 | $X_{kl}$ | the Peirce coordinates at the standard frame, $\tilde Q=X_{11}\tilde\Pi_{\mathrm{id},+}+X_{12}\vec\Pi_{\mathrm{nil},+}+X_{21}\vec\Pi_{\mathrm{nil},-}+X_{22}\tilde\Pi_{\mathrm{id},-}$ |
 | $\alpha,\beta,\gamma$ | the transverse coordinates, $X_{11}=Q_t-i\alpha$, $X_{22}=Q_t+i\alpha$, $X_{12}=\beta-i\gamma$, $X_{21}=-\beta-i\gamma$; $B^2=\alpha^2+\beta^2+\gamma^2$ |
-| $\digamma_{\mathrm{scl}}$ | the coefficient of the unipotent shape, $\digamma_{\mathrm{scl}}=Q_t$ on this stratum |
+| $\alpha$ | the coefficient of the unipotent shape, $\alpha=Q_t$ on this stratum |
 | $u=e_t+\vec\Pi_{\mathrm{nil}}$ | a unipotent element, $(u-e_t)^2=0$ |
 | $Q_t$ | the scalar part, non-zero on the stratum |
 | $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication, both invertible on the stratum |
@@ -777,6 +756,9 @@ A scaled unipotent is an **invertible** element whose spectrum is a single repea
 | $L(\tilde Q)=\mathrm I_2\otimes A$ | the repeated $4\times4$ Pauli left matrix |
 
 ## Further Reading
+
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the two conditions, the two cones and the four strata.
+- [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html), for potency in general and the proof of the potency of each stratum.
 
 - [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for $\Sigma_{11}$, the generic stratum that avoids both cones.
 - [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for $\Sigma_{00}$, the nilpotents and the origin.

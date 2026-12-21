@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the subspace meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
+**The names.** In the potency vocabulary of *The Potencies of the Four Strata*, the subspace meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$.
 
 This entry reads the last of the three carriers: the vector part, the anti-Hermitian space that closes it, and the object a boson carries at each event. The mathematics is one article and its two companions, and its answer is the simplest of the three in one respect and the richest in another. The carrier is the vector part, of real dimension three, and it is not a family: there is one triple, it depends on no axis, and every rotation of the frame is a symmetry of the whole structure. What makes the case rich is that the triple is not closed, and its closure is the half of the algebra that the rest of the corpus calls the material sector.
 

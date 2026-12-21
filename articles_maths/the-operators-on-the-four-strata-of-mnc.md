@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The names.** In the potency vocabulary of *The Regular Radial Stratum: Apotent Elements*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. the operators below are read stratum by stratum.
+**The names.** In the potency vocabulary of *The Potencies of the Four Strata*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. the operators below are read stratum by stratum.
 
 **The question.** The reduced biquaternion algebra splits into four strata by two binary predicates. Which of those strata exist in $M_n(\mathbb{C})$, and which of them need a real norm form to be defined?
 

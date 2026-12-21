@@ -132,9 +132,9 @@ $$
 Preservation of $\langle\cdot\rangle_{\natural}$ therefore requires $\det A\,\overline{\det B} = 1$, and one may normalise both factors to unit determinant; the surviving pairs are $(A,B)\in SL(2,\mathbb{C})\times SL(2,\mathbb{C})$. The kernel of the assignment $(A,B)\mapsto L_{A}R_{B}$ is the set of pairs acting trivially, $L_{A}R_{B} = \mathrm{id}$, which is
 
 $$
-\ker = \{\,(\digamma_{\mathrm{scl}} I_2,\imath I_2) : \digamma_{\mathrm{scl}},\imath\in\mathbb{C}^\times,\ \digamma_{\mathrm{scl}}\bar\imath=1\,\},
+\ker = \{\,(\alpha I_2,\imath I_2) : \alpha,\imath\in\mathbb{C}^\times,\ \alpha\bar\imath=1\,\},
 \qquad
-\digamma_{\mathrm{scl}}^2=\mu^2=1 \ \text{ under the determinant normalization},
+\alpha^2=\mu^2=1 \ \text{ under the determinant normalization},
 \qquad
 \ker = \{\pm(e_t,e_t)\} .
 $$

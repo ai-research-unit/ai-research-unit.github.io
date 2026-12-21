@@ -72,7 +72,7 @@ The swap. The map $\sigma$ that exchanges the two slots is linear, involutive, a
 
 The adjoints. Four adjoints and five families, the fifth being the Krein pair, whose form is the plain sesquilinear form. $(L_{\tilde Q})^{\approx}=R_{\tilde Q}$, $(L_{\tilde Q})^{*}=L_{\tilde Q^{*}}$, $(T_{\tilde Q,\tilde P})^{\approx}=T_{\tilde P,\tilde Q}$, $(T_{\tilde Q,\tilde P})^{*}=T_{\tilde Q^{*},\tilde P^{*}}$.
 
-The sectors. $T_{\tilde Q,k\tilde Q^{*}}$ keeps both sectors exactly for real $\digamma_{\mathrm{scl}}$; a one-sided operator keeps a sector only for a real scalar. The Hermitian pair keeps both for every parameter.
+The sectors. $T_{\tilde Q,k\tilde Q^{*}}$ keeps both sectors exactly for real $\alpha$; a one-sided operator keeps a sector only for a real scalar. The Hermitian pair keeps both for every parameter.
 
 The Hermitian pair. $\mathrm{Hp}_{\tilde Q}=T_{\tilde Q,\tilde Q^{*}}$ is multiplicative, has spectrum $\{\eta_i\bar\eta_j\}$, trace $4\lvert Q_t\rvert^{2}$, determinant $\lvert N\rvert^{4}$, value $H(\tilde Q)$ at the identity, is singular exactly on the cone, and covers the group $CO_{+}(1,3)$ on the invertibles.
 
@@ -110,7 +110,7 @@ The four subsets.
 | $\operatorname{End}_{LR}$ | $\{L_{\tilde Q}R_{\tilde P}\}$ | $7$ effective | a cone, closed under composition |
 | $\operatorname{End}_{LR*}$ | $\{T_{\tilde Q,\tilde Q^{*}}\}$ | $7$ | a cone, the Hermitian pair |
 
-The two one-sided sets are subspaces and the two two-sided sets are not. The two-sided set carries eight complex parameters in two slots and the operator is unchanged under the scaling $(\tilde Q,\tilde P)\mapsto(\digamma_{\mathrm{scl}}\tilde Q,\digamma_{\mathrm{scl}}^{-1}\tilde P)$, which removes one complex parameter and leaves seven.
+The two one-sided sets are subspaces and the two two-sided sets are not. The two-sided set carries eight complex parameters in two slots and the operator is unchanged under the scaling $(\tilde Q,\tilde P)\mapsto(\alpha\tilde Q,\alpha^{-1}\tilde P)$, which removes one complex parameter and leaves seven.
 
 Inclusions and incomparability. Each one-sided family sits inside the two-sided cone, because $L_{\tilde Q}=T_{\tilde Q,e_t}$ and $R_{\tilde P}=T_{e_t,\tilde P}$. The two one-sided families are incomparable: they meet in the scalars and nowhere else, since $L_{\tilde Q}=R_{\tilde Q}$ holds exactly for central $\tilde Q$. The Hermitian cone meets each one-sided family in the closed ray of nonnegative multiples of the identity, and the value there is $\lvert Q_t\rvert^{2}$: the operator $\mathrm{Sd}_{\omega}$ of a central element is $\lvert\omega\rvert^{2}\mathrm{id}$.
 
@@ -175,7 +175,7 @@ $$
 
 where $A$ and $B$ are the $2\times2$ matrices of the two parameters. The ranks of $A$ and $B$ take the values $2$, $1$, $0$, so the product takes the values $4$, $2$, $1$, $0$. A two-sided operator never has rank three, and the reason is arithmetic and not geometric: three is not a product of two numbers from $\{0,1,2\}$.
 
-The scaling orbit. The two parameters are defined up to $(\digamma_{\mathrm{scl}}\tilde Q,\digamma_{\mathrm{scl}}^{-1}\tilde P)$ for a nonzero complex $\digamma_{\mathrm{scl}}$, so the parameter space of the cone is seven complex dimensional. The scaling is the redundancy of the cone, and it is the reason a two-sided operator carries no absolute phase.
+The scaling orbit. The two parameters are defined up to $(\alpha\tilde Q,\alpha^{-1}\tilde P)$ for a nonzero complex $\alpha$, so the parameter space of the cone is seven complex dimensional. The scaling is the redundancy of the cone, and it is the reason a two-sided operator carries no absolute phase.
 
 The doubling. On the central elements the two-sided operator squares the data of the element:
 
@@ -369,7 +369,7 @@ $$
 \mathrm{Sd}_{\tilde Q}=T_{\tilde Q,\tilde Q^{*}},\qquad \tilde X\longmapsto\tilde Q\tilde X\tilde Q^{*}.
 $$
 
-Self-adjointness is four conditions. For a single operator built from two parameters, **the four adjoints give five different matrices and no two of them agree**. The self-adjointness table of the source article separates the parameters: the two bilinear adjoints answer to the parallel conditions $\tilde Q^{\natural}\parallel\tilde Q$, the two sesquilinear ones to a single scalar $\digamma_{\mathrm{scl}}$ with $\tilde Q^{*}=\digamma_{\mathrm{scl}}\tilde Q$. A real mixed parameter such as $e_t+2\vec e_x$ is self-adjoint for none of the four, which is the generic case.
+Self-adjointness is four conditions. For a single operator built from two parameters, **the four adjoints give five different matrices and no two of them agree**. The self-adjointness table of the source article separates the parameters: the two bilinear adjoints answer to the parallel conditions $\tilde Q^{\natural}\parallel\tilde Q$, the two sesquilinear ones to a single scalar $\alpha$ with $\tilde Q^{*}=\alpha\tilde Q$. A real mixed parameter such as $e_t+2\vec e_x$ is self-adjoint for none of the four, which is the generic case.
 
 The sector criterion. The two sectors of the algebra are
 
@@ -378,7 +378,7 @@ $$
 \mathbb{B}_{\Phi}=\mathrm{span}_{\mathbb{R}}\{i e_t,\vec e_x,\vec e_y,\vec e_z\},
 $$
 
-the fixed and the negated spaces of the Hermitian conjugation. Among the five families only the Hermitian pair keeps both sectors in place for every parameter. The one-sided families keep a sector only for a real scalar: $L_{r e_t}$ keeps both, while $L_{\tilde Q}$ for a non-scalar unit moves a Hermitian element out of the Hermitian sector. The two-sided family keeps both exactly for the pairs $T_{\tilde Q,k\tilde Q^{*}}$ with real $\digamma_{\mathrm{scl}}$; a non-real $\digamma_{\mathrm{scl}}$ rotates one sector into the other.
+the fixed and the negated spaces of the Hermitian conjugation. Among the five families only the Hermitian pair keeps both sectors in place for every parameter. The one-sided families keep a sector only for a real scalar: $L_{r e_t}$ keeps both, while $L_{\tilde Q}$ for a non-scalar unit moves a Hermitian element out of the Hermitian sector. The two-sided family keeps both exactly for the pairs $T_{\tilde Q,k\tilde Q^{*}}$ with real $\alpha$; a non-real $\alpha$ rotates one sector into the other.
 
 Why the criterion matters here. Sector stability is what makes an operator readable as a physical operation on a state space. An operator that moves a Hermitian element into the anti-Hermitian sector maps a state to a four-vector, and no amount of renaming makes that a transformation of states. The Hermitian pair is the only family that is a transformation of the state space for every parameter.
 
@@ -443,7 +443,7 @@ The one-sided operators.
 | --- | --- | --- | --- | --- |
 | $\Sigma_{11}$ | $4$ | $\eta_{+},\eta_{-}$, each twice | diagonal | $\mathbb{B}$ |
 | $\Sigma_{10}$ | $4$ | $Q_t$, algebraic multiplicity $4$ | diagonal on the scalar line, $J_2\oplus J_2$ on the Jordan line | $\mathbb{B}$ |
-| $\Sigma_{01}$ | $2$ | $\digamma_{\mathrm{scl}},0$, multiplicities $2,2$ | diagonal | the isotropic plane $\tilde Q\mathbb{B}$ |
+| $\Sigma_{01}$ | $2$ | $\alpha,0$, multiplicities $2,2$ | diagonal | the isotropic plane $\tilde Q\mathbb{B}$ |
 | $\Sigma_{00}$ | $2$ | $0$, algebraic multiplicity $4$ | $J_2(0)\oplus J_2(0)$ | $\mathbb{C}\tilde\pi_{\mathrm{nil}}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ |
 
 The two-sided operators.
@@ -452,7 +452,7 @@ The two-sided operators.
 | --- | --- | --- | --- | --- |
 | $\Sigma_{11}$ | $4$ | $\eta_i\bar\eta_j$ | semisimple | $\mathbb{B}$ |
 | $\Sigma_{10}$ | $4$ | $\lvert Q_t\rvert^{2}$, multiplicity $4$ | diagonal on the scalar line, $J_3\oplus J_1$ on the Jordan line | $\mathbb{B}$ |
-| $\Sigma_{01}$ | $1$ | $\lvert\digamma_{\mathrm{scl}}\rvert^{2},0$ | diagonal | the null line $\mathbb{C}P$ |
+| $\Sigma_{01}$ | $1$ | $\lvert\alpha\rvert^{2},0$ | diagonal | the null line $\mathbb{C}P$ |
 | $\Sigma_{00}$ | $1$ | $0$ | $J_2(0)\oplus0\oplus0$ | the null line $\mathbb{C}\tilde\Pi_{\mathrm{id},+}$ |
 
 **Reading the two tables.** Along a row, the rank drops when the norm vanishes and the Jordan type leaves the semisimple case when the vector part squares to zero. Along a column, the eigenvalues become the four products $\eta_i\bar\eta_j$: the scale survives as its square, the phase cancels, and the pair of eigenvalues of the element becomes a quartet on the regular sectors and a doubled pair on the degenerate ones. The four rows are the four regimes of one action, and the two tables are the whole of the sector theory of the operators.

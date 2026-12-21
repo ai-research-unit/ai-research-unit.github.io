@@ -41,7 +41,7 @@ The glyph $\nu$ carries a wave number and nothing else. The wave number is the n
 
 ### Wavelengths: $\lambda$
 
-The glyph $\lambda$ carries a wavelength and nothing else. It is the reciprocal of the wave number, $\lambda=1/\nu$, written $\lambda_m$, $\lambda_{\Phi}$ and $\lambda_t$ for the three of a particle. The letter never carries an eigenvalue, a coupling, a scale factor or a parameter of a family; those are $\eta$, $\digamma_{\mathrm{qtc}}$, $\digamma_{\mathrm{scl}}$ and $\digamma_{\mathrm{prm}}$.
+The glyph $\lambda$ carries a wavelength and nothing else. It is the reciprocal of the wave number, $\lambda=1/\nu$, written $\lambda_m$, $\lambda_{\Phi}$ and $\lambda_t$ for the three of a particle. The letter never carries an eigenvalue, a coupling, a scale factor or a parameter of a family; those are $\eta$, $\digamma_{\mathrm{qtc}}$, $\alpha$ and $\digamma_{\mathrm{prm}}$.
 
 ### Eigenvalues: $\eta$
 

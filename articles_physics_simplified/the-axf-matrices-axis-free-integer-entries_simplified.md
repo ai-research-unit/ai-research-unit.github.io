@@ -92,7 +92,7 @@ The determinant is one function with three readings: on the material slice it is
 
 | Subspace | Condition on $\tilde Q$ | Condition on $M$ | Real dim. |
 |---|---|---|---|
-| $\mathbb{B}_{C}$ | $\tilde Q^{\natural}=\tilde Q$ | $M=\digamma_{\mathrm{scl}}\mathrm{I}_4$ | $2$ |
+| $\mathbb{B}_{C}$ | $\tilde Q^{\natural}=\tilde Q$ | $M=\alpha\mathrm{I}_4$ | $2$ |
 | $\mathbb{B}_{V}$ | $\tilde Q^{\natural}=-\tilde Q$ | $\operatorname{Tr}M=0$, equivalently $M^{\mathsf T}=-M$ | $6$ |
 | $\mathbb{B}_{H}$ | $\bar{\tilde Q}=\tilde Q$ | $M=\overline M$ | $4$ |
 | $\mathbb{B}_{iH}$ | $\bar{\tilde Q}=-\tilde Q$ | $M=-\overline M$ | $4$ |

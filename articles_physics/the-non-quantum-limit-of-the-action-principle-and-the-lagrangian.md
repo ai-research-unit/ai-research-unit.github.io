@@ -252,7 +252,7 @@ $$
 
 The Hamiltonian is a sum of two biquaternion norms with positive coefficients, one in the momentum and one in the coordinate. Its level sets $H=E$ are ellipsoids in the eight-dimensional real phase space.
 
-**When is the Hamiltonian the energy?** The identification of $H$ with $T+V$ is not automatic, and the condition is one this transcription satisfies by construction. If the kinetic energy is a **homogeneous function of degree two** in the generalized velocities, $T(\digamma_{\mathrm{scl}}\,dq/dt')=\digamma_{\mathrm{scl}}^2T(dq/dt')$, then Euler's theorem on homogeneous functions gives $dq_{\imath}/dt'\partial T/\partial\left(dq_{\imath}/dt'\right)=2T$. When the potential depends on the coordinates alone, $p_{\imath}=\partial T/\partial\left(dq_{\imath}/dt'\right)$, and therefore
+**When is the Hamiltonian the energy?** The identification of $H$ with $T+V$ is not automatic, and the condition is one this transcription satisfies by construction. If the kinetic energy is a **homogeneous function of degree two** in the generalized velocities, $T(\alpha\,dq/dt')=\alpha^2T(dq/dt')$, then Euler's theorem on homogeneous functions gives $dq_{\imath}/dt'\partial T/\partial\left(dq_{\imath}/dt'\right)=2T$. When the potential depends on the coordinates alone, $p_{\imath}=\partial T/\partial\left(dq_{\imath}/dt'\right)$, and therefore
 
 $$
 \mathrm{Sc}\!\left(\tilde p^{\natural}\,d\tilde q/dt'\right)=p_{\imath}\,dq_{\imath}/dt'=2T,\qquad H=2T-(T-V)=T+V ,
@@ -865,7 +865,7 @@ The biquaternion algebra supplies a central-valued action, so the phase is well 
 | $F(\tilde q,r'_t)$, $\mathrm{Lag}_2=\mathrm{Lag}+dF/dt'$ | Arbitrary function and the total-derivative ambiguity of the Lagrangian |
 | $S[\tilde q]=\int \mathrm{Lag}\,dt'$ | Action; ambiguous by the endpoint term $F(t'_2)-F(t'_1)$ |
 | $R=\mathrm{Sc}(p^{\natural}\,dq/dt')-\mathrm{Lag}$ (over the transformed block) | Routhian: the partial Legendre transform, shown in the general case, of which this article uses $s=n$ |
-| $T(\digamma_{\mathrm{scl}}\,d\tilde q/dt')=\digamma_{\mathrm{scl}}^2T(d\tilde q/dt')$ | Homogeneity of the kinetic energy; gives $\mathrm{Sc}(\tilde p^{\natural}d\tilde q/dt')=2T$ and $H=T+V$ |
+| $T(\alpha\,d\tilde q/dt')=\alpha^2T(d\tilde q/dt')$ | Homogeneity of the kinetic energy; gives $\mathrm{Sc}(\tilde p^{\natural}d\tilde q/dt')=2T$ and $H=T+V$ |
 | $\partial H/\partial r'_t=-\partial \mathrm{Lag}/\partial r'_t$ | Explicit time dependence is preserved with reversed sign |
 | $\{Q_{\imath},P_{\jmath}\}=\delta_{\imath\jmath}$ | Canonical-transformation criterion (scalar) |
 | $\partial \mathrm{Lag}/\partial\tilde q=\sum_{\imath} e_{\imath}\partial \mathrm{Lag}/\partial q_{\imath}$ | Quaternion gradient of a central-valued function |
