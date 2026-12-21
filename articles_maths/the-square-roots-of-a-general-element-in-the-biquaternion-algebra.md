@@ -2,12 +2,10 @@
 
 This article has been superseded. The square-root equation $\tilde{Ζ}^2=\tilde Q$ is now treated in:
 
-- [The Root Quadratic of the Squaring Map of the Biquaternion Algebra](the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html) — the non-scalar reduction and the root quadratic.
-- [The Fibre Classification of the Squaring Map of the Biquaternion Algebra](the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html) — the fibres over the four strata and the scalar line.
-- [The Square Roots of a Non-Scalar Regular Radial Element: Four Square Roots](the-square-roots-of-a-non-scalar-regular-radial-element-four-square-roots.html) — the $\Sigma_{11}$ fibre.
-- [The Square Roots of a Scaled Unipotent Non-Radial Element: Two Square Roots](the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html) — the $\Sigma_{10}\cap\{\vec Q\neq0\}$ fibre.
-- [The Square Roots of a Non-Regular Radial Element: Two Square Roots](the-square-roots-of-a-non-regular-radial-element-two-square-roots.html) — the $\Sigma_{01}$ fibre.
-- [The Square Roots of a Nonzero Nilpotent: The Empty Fibre](the-square-roots-of-a-nonzero-nilpotent-the-empty-fibre.html) — the $\Sigma_{00}\setminus\{0\}$ fibre.
-- [The Square Roots of a Nonzero Complex Scalar](the-square-roots-of-a-nonzero-complex-scalar.html) — the scalar-line fibre.
-- [The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra](the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html) — the fibre over $0$.
-- [Potency and Fibre Type in the Biquaternion Algebra](potency-and-fibre-type-in-the-biquaternion-algebra.html) — the synthesis with the potency classification.
+- [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html) — the non-scalar reduction, the root quadratic, the fibre table and the quadratic exchange.
+- [The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra](the-non-scalar-fibres-of-the-squaring-map-in-the-biquaternion-algebra.html) — the four non-scalar strata and their square roots.
+- [The Square Roots of a Complex Scalar in the Biquaternion Algebra](the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html) — the scalar-line fibre, including $q=-1$.
+- [The Square Roots of One and the Idempotents of the Biquaternion Algebra](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html) — the fibre over $+1$ and the halving map to the idempotents.
+- [The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra](the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html) — the fibre over $0$ and the nilpotent cone.
+
+The old slug is kept as a redirect.

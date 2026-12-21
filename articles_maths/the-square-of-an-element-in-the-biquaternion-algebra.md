@@ -2,9 +2,8 @@
 
 This article has been superseded. The material is now in:
 
-- [The Squaring Map of the Biquaternion Algebra](the-squaring-map-of-the-biquaternion-algebra.html) — the map $S(\tilde Q)=\tilde Q^2$, its formula, its image and its basic properties.
+- [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html) — the square formula, its image, the special square equations and the fibre table.
 - [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html) — the spectral quadratic and its discriminant.
-- [The Root Quadratic of the Squaring Map of the Biquaternion Algebra](the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html) — the quadratic of the square-root equation.
-- [The Fibre Classification of the Squaring Map of the Biquaternion Algebra](the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html) — the fibres over the four strata, including the scalar line.
+- [The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra](the-non-scalar-fibres-of-the-squaring-map-in-the-biquaternion-algebra.html) — the four non-scalar fibres.
 
 The old slug is kept as a redirect.

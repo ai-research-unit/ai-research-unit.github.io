@@ -252,7 +252,7 @@ The basis is unique up to the frame group $\mathbb{C}^{\times}$. The non-Hermiti
 
 ## Further Reading
 
-- [The Square Roots of One in the Biquaternion Algebra](the-square-roots-of-one-in-the-biquaternion-algebra.html), for the classification of the roots, the halving map, the hyperbolic normal form and the matrix reading of a root.
+- [The Square Roots of One and the Idempotents of the Biquaternion Algebra](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the classification of the roots, the halving map, the hyperbolic normal form and the matrix reading of a root.
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the definition of a basis, the existence theorem, the axis basis and the frame group.
 - [The Spectral Bases as Peirce Bases](the-spectral-bases-as-peirce-bases.html), for the eigenbasis at the spectral root and the Jordan basis at a chosen adapted root.
 - [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the Peirce basis at the spectral root $\vec{Ζ}=-i\vec Q/B$.

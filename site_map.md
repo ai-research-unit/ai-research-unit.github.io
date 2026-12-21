@@ -250,6 +250,28 @@
 
 #### [Biquaternions](site_map/maths-biquaternions.html)
 
+#### [Split-Quaternions](site_map/maths-split-quaternions.html)
+
+#### [Split-Biquaternions](site_map/maths-split-biquaternions.html)
+
+#### [The Matrix Algebras $M_n(\mathbb{R})$](site_map/maths-the-matrix-algebras-m-n-mathbb-r.html)
+
+### [PART VII : STRUCTURES WITH COMPLEX COEFFICIENTS](maths.html#part-vii-structures-with-complex-coefficients)
+
+#### [Complex Numbers](site_map/maths-complex-numbers.html)
+
+#### [$\mathbb{C}^{2}$ Space](site_map/maths-mathbb-c-2-space.html)
+
+#### [Duo-Complex Numbers](site_map/maths-duo-complex-numbers.html)
+
+#### [Reduced Biquaternions](site_map/maths-reduced-biquaternions.html)
+
+#### [$\mathbb{C}^{3}$ Space](site_map/maths-mathbb-c-3-space.html)
+
+#### [$\mathbb{C}^{4}$ Space](site_map/maths-mathbb-c-4-space.html)
+
+#### [Biquaternions](site_map/maths-biquaternions.html)
+
 #### [The Matrix Algebras $M_n(\mathbb{C})$](site_map/maths-the-matrix-algebras-m-n-mathbb-c.html)
 
 #### [$M_2(\mathbb{C})$](site_map/maths-m-2-mathbb-c.html)

@@ -7663,41 +7663,1817 @@
 
 #### The Squaring Map and Its Fibres in the Biquaternion Algebra
 
-<a href="articles_maths/the-squaring-map-of-the-biquaternion-algebra.html">The Squaring Map of the Biquaternion Algebra</a>
-<!-- The squaring map $S(\tilde Q)=\tilde Q^2$, its coordinate formula, its two parts, its image, the central square, the vanishing square and the fixed-square equation. -->
+<a href="articles_maths/the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html">The Squaring Map and Its Fibres in the Biquaternion Algebra</a>
+<!-- The squaring map $S(\tilde Q)=\tilde Q^2$, its coordinate formula and image, the central, vanishing and fixed-square equations, the root quadratic $4x^2-4Q_tx-B^2=0$, the non-scalar fibre table, the scalar-line exception, and the exchange of constant term and discriminant between the characteristic and root quadratics. -->
 
-<a href="articles_maths/the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html">The Root Quadratic of the Squaring Map of the Biquaternion Algebra</a>
-<!-- The quadratic of the square-root equation, $4x^2-4Q_tx-B^2=0$ in $x=\mathsf Z_t^2$: constant term, discriminant and the degenerations of the fibre. -->
+<a href="articles_maths/the-non-scalar-fibres-of-the-squaring-map-in-the-biquaternion-algebra.html">The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra</a>
+<!-- The fibres over the four non-scalar strata: four roots on $\Sigma_{11}$, two on $\Sigma_{10}\cap\{\vec Q\neq0\}$, two on $\Sigma_{01}$, and the empty fibre on $\Sigma_{00}\setminus\{0\}$, with stratum preservation. -->
 
-<a href="articles_maths/the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html">The Fibre Classification of the Squaring Map of the Biquaternion Algebra</a>
-<!-- The fibres of $S$ over the four strata, the master fibre table, the root-count table, the stratum-preservation theorem and the scalar-line exception. -->
+<a href="articles_maths/the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html">The Square Roots of a Complex Scalar in the Biquaternion Algebra</a>
+<!-- The scalar-line fibre: the two scalar roots, the four-real-parameter pure $\Sigma_{11}$ family, the failure of the reduction, and the case $q=-1$ with its three root families and bijection with the roots of $+1$. -->
 
-<a href="articles_maths/the-square-roots-of-a-non-scalar-regular-radial-element-four-square-roots.html">The Square Roots of a Non-Scalar Regular Radial Element: Four Square Roots</a>
-<!-- The $\Sigma_{11}$ fibre: four roots in two opposite pairs, the formula $x_\pm=(Q_t\pm\sqrt N)/2$, and the proof that the roots remain in the stratum. -->
-
-<a href="articles_maths/the-square-roots-of-a-non-regular-radial-element-two-square-roots.html">The Square Roots of a Non-Regular Radial Element: Two Square Roots</a>
-<!-- The $\Sigma_{01}$ fibre: the double non-zero $x=Q_t/2$, the two roots, and the proof that they remain in the stratum. -->
-
-<a href="articles_maths/the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html">The Square Roots of a Scaled Unipotent Non-Radial Element: Two Square Roots</a>
-<!-- The $\Sigma_{10}\cap\{\vec Q\neq0\}$ fibre: the lost $x=0$, the surviving $x=Q_t$, the two roots, and the exclusion of the scalar line. -->
-
-<a href="articles_maths/the-square-roots-of-a-nonzero-nilpotent-the-empty-fibre.html">The Square Roots of a Nonzero Nilpotent: The Empty Fibre</a>
-<!-- The $\Sigma_{00}\setminus\{0\}$ fibre: the empty square-root set and its proof. -->
-
-<a href="articles_maths/the-square-roots-of-a-nonzero-complex-scalar.html">The Square Roots of a Nonzero Complex Scalar</a>
-<!-- The scalar-line fibre: two scalar roots and the four-real-parameter pure $\Sigma_{11}$ family, and the failure of the reduction. -->
+<a href="articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html">The Square Roots of One and the Idempotents of the Biquaternion Algebra</a>
+<!-- The fibre over $e_t$: the trivial, purely imaginary and non-Hermitian roots, the hyperbolic normal form, the matrix reading, and the halving map to the idempotents. -->
 
 <a href="articles_maths/the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html">The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</a>
 <!-- The fibre over $0$: the whole square-zero cone $\Sigma_{00}$, the root-of-zero reduction, and the non-zero nilpotents. -->
 
-<a href="articles_maths/the-square-roots-of-one-in-the-biquaternion-algebra.html">The Square Roots of One in the Biquaternion Algebra</a>
-<!-- The fibre over $e_t$: the trivial roots, the purely imaginary and non-Hermitian roots, the hyperbolic normal form, and the halving map. -->
+#### The Idempotents, the Ideals and the Peirce Decomposition
 
-<a href="articles_maths/the-square-roots-of-minus-one-in-the-biquaternion-algebra.html">The Square Roots of Minus One in the Biquaternion Algebra</a>
-<!-- The fibre over $-e_t$: the central scalar roots, the real-vector roots, the non-Hermitian roots, and the correspondence with the roots of $+1$. -->
+<a href="articles_maths/ideals-and-simplicity-of-the-quaternion-algebra.html">Ideals and Simplicity of the Quaternion Algebra</a>
+<!-- ideals in a division algebra; the absence of proper one- and two-sided ideals; $\mathbb{H}$ as a central simple algebra over $\mathbb{R}$. -->
 
-<a href="articles_maths/potency-and-fibre-type-in-the-biquaternion-algebra.html">Potency and Fibre Type in the Biquaternion Algebra</a>
-<!-- The synthesis: potency as the spectral/Jordan degeneration type of $S$, fibre type as its square-root degeneration type, and the exact equivalence table. -->
+<a href="articles_maths/the-peirce-decomposition-of-the-quaternion-algebra-and-its-collapse.html">The Peirce Decomposition of the Quaternion Algebra and Its Collapse</a>
+<!-- The Peirce decomposition of a Jordan algebra is written with respect to an idempotent: for $c$ with $c\bullet c=c$, the algebra splits into the eigenspaces of the multiplication operator $L(c)$ for the eigenvalues $1,\tfrac12,0$. In the quaternion algebra the operator $L(c)$ has only the eigenvalues $1$ and $0$, at the two idempotents $e_t$ and $0$, and the decomposition is $\mathbb{H}=\mathbb{H}\oplus0$ or $0\oplus\mathbb{H}$. There is no middle term, no off-diagonal space, and no Peirce basis. -->
+
+#### The Modules in the Quaternion Algebra
+
+<a href="articles_maths/modules-over-the-quaternion-algebra.html">Modules over the Quaternion Algebra</a>
+<!-- the modules over the division algebra $\mathbb{H}$ and the category they form: the regular bimodule; every module free, of a well-defined rank, so that the naive torsion vanishes and the category is semisimple; the submodules as the left, right and two-sided ideals, hence none proper; the endomorphism rings; the standard bimodule. -->
+
+<a href="articles_maths/the-category-of-modules-over-the-quaternion-algebra.html">The Category of Modules over the Quaternion Algebra</a>
+<!-- A representation of $\mathbb{H}$ on a real vector space is the same thing as a left $\mathbb{H}$-module, and the modules of a division algebra are the simplest modules there are: every one of them is free, there is exactly one simple module, and the length of the regular module is one. The category is generated by a single object of real dimension four, and its Grothendieck group is $\mathbb{Z}$. -->
+
+#### The Forms and the Quaternion Norm
+
+<a href="articles_maths/norm-and-invertibility-in-the-quaternion-algebra.html">Norm and Invertibility in the Quaternion Algebra</a>
+<!-- the quaternion norm $N(\tilde q)=\tilde q\,\tilde q^{\natural}$ and its multiplicativity; the positive definiteness and the absence of zero divisors; the invertibility criterion $q\neq0$, the division property; the group of invertibles, a positive scale and a unit sphere; the three-way classification. -->
+
+<a href="articles_maths/zero-divisors-of-the-quaternion-algebra.html">Zero Divisors of the Quaternion Algebra</a>
+<!-- This article studies the zero divisors of the quaternion algebra $\mathbb{H}$. It follows *Norm and Invertibility in the Quaternion Algebra*, above this article in this category, which established the criterion for invertibility and the three-way classification of the elements of $\mathbb{H}$, and it opens the element theory of the block:… -->
+
+<a href="articles_maths/annihilators-of-the-quaternion-algebra.html">Annihilators of the Quaternion Algebra</a>
+<!-- The zero divisor of a product is a property of one element alone: it says that *some* nonzero partner exists that the element kills. The annihilator says *which* partners those are, and it is the finer object. It is the set of elements killed by a fixed element, -->
+
+<a href="articles_maths/association-and-the-transpose-on-the-quaternion-algebra.html">Association and the Transpose on the Quaternion Algebra</a>
+<!-- the transpose and adjoint calculus for the plain form $\mathrm{Sc}(pq)$: the association functional and the operator it defines; the algebra identities for the left and right multiplications; the matrix formula for the transpose; the identity against the quaternion adjoint. -->
+
+#### Algebra with the N Norm
+
+<a href="articles_maths/modulus-unit-polar-decomposition-of-quaternions.html">Modulus–Unit Polar Decomposition of Quaternions</a>
+<!-- This article treats the modulus–unit polar decomposition of a quaternion: the writing The decomposition is the four-dimensional definite case of the polar decomposition of the algebras of the family. Every algebra of the family splits an invertible element into a scale and a unit factor, and the differences between the algebras lie in the unit factor: a finite set in $\mathbb{R}$, a circle in $\mathbb{C}$, a sphere in $\mathbb{H}$, a level set of an indefinite form in the split cases. The complex case is the base case because the norm is definite and the group of invertibles is abelian. -->
+
+<a href="articles_maths/rational-chart-polar-decomposition-of-quaternions.html">Rational-Chart Polar Decomposition of Quaternions</a>
+<!-- The modulus–unit polar decomposition of *Modulus–Unit Polar Decomposition of Quaternions* writes every nonzero quaternion as This article names it. For a pure quaternion $\vec v = v_x\vec e_x+v_y\vec e_y+v_z\vec e_z$ put -->
+
+#### Algebra with the P Norm
+
+<a href="articles_maths/the-p-norm-partition-of-the-quaternion-algebra.html">The P-Norm Partition of the Quaternion Algebra</a>
+<!-- The algebra is that of Norm and Invertibility in the Quaternion Algebra, and the form is the one of Quaternion Metrics, where it appears as the member $g=e_t$ of the one-parameter family $\mathrm{Sc}(g\tilde xg\tilde x)$. The sectors it cuts are the subject of the four following articles. -->
+
+<a href="articles_maths/the-p-regular-stratum-of-the-quaternion-algebra.html">The P-regular stratum of the Quaternion Algebra</a>
+<!-- the non-null half $\{P\neq0\}$: its two connected components, the positive one and the negative one, of real dimension four, open and dense, and the description of each by the sign of $q_t^2-|\vec q|^2$; the hyperbolic reading of each; the level set $P=\pm1$ as a two-sheeted and a one-sheeted hyperboloid and the group acting on it; the intersection with the group of invertibles, which is the whole sector; the intersection with the spectral strata; the retraction onto the level sets; and the comparison with the Regular stratum, which is the complement of a single point where this is the complement of a cone. -->
+
+<a href="articles_maths/the-p-degenerate-stratum-of-the-quaternion-algebra.html">The P-degenerate stratum of the Quaternion Algebra</a>
+<!-- The null set of the plain algebraic norm, The article proves the dimension and the smoothness, exhibits the ruling and the parametrisation, computes the quaternion norm on the cone, and separates the two readings of the same set: as the sector between the two open halves, and as the zero level set of an indefinite form, whose induced metric is degenerate along the rulings. -->
+
+<a href="articles_maths/the-p-level-sets-and-the-hyperbolic-structure-of-the-quaternion-algebra.html">The P Level Sets and the Hyperbolic Structure of the Quaternion Algebra</a>
+<!-- the level sets $\{P=c\}$: the one-sheeted hyperboloid for $c<0$, the two-sheeted one for $c>0$ and the cone at $c=0$, each of real dimension three with its one or two components; the form induced on a level set and the metric it carries; the action of the isometry group of $P$ on the level sets, transitive on each component; the geodesics and the hyperbolic distance read on the positive sheet; the comparison with the spheres of the quaternion norm and with the level sets of the Krein form in the biquaternion block; and the reading of the exponential, which transports each level set along its geodesics. -->
+
+#### The Spectral Strata and the N Norm in the Quaternion Algebra
+
+<a href="articles_maths/radial-and-non-radial-splits-in-the-quaternion-algebra.html">Radial and Non-Radial Splits in the Quaternion Algebra</a>
+<!-- the characteristic polynomial $(\lambda-t)^2+|\vec q|^2$ and the eigenvalues $t\pm i|\vec q|$; distinct eigenvalues exactly when $\vec q\neq0$; the non-radial locus is the real axis; no defective element. -->
+
+<a href="articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-quaternion.html">Eigenvalue Decomposition and Eigenbasis of a Quaternion</a>
+<!-- the eigenbasis of a non-real quaternion; the centraliser as a copy of $\mathbb{C}$; the diagonal form over $\mathbb{C}$; the scalar case; worked examples. -->
+
+<a href="articles_maths/relations-between-the-quaternion-norm-and-the-regular-and-radial-strata.html">Relations between the Quaternion Norm and the Regular and Radial Strata</a>
+<!-- the norm $t^2+|\vec q|^2$ and the discriminant $-4|\vec q|^2$; their independence; the real axis minus the origin; the origin as the only doubly degenerate point; the absence of a nonzero Non-Regular set. -->
+
+<a href="articles_maths/the-three-strata-of-the-quaternion-algebra.html">The three strata of the Quaternion Algebra</a>
+<!-- the sectors cut by the two conditions; the non-real quaternions; the real axis minus the origin; the origin; the absence of a Non-Regular nonzero sector and of a defective stratum. -->
+
+#### Remarkable Subspaces
+
+<a href="articles_maths/introduction-to-the-remarkable-subspaces-of-the-quaternions.html">Introduction to the Remarkable Subspaces of the Quaternions</a>
+<!-- the three involutions; the scalar subspace $\mathbb{R}_{\mathbb{H}}$ and the vector subspace $\operatorname{Im}\mathbb{H}$; basis and dimension; the subalgebra structure of the scalar line and the failure of closure of the vector subspace, with the product $-\mathbf{p}\cdot\mathbf{q}+\mathbf{p}\times\mathbf{q}$; the norm on each. -->
+
+<a href="articles_maths/decompositions-along-the-remarkable-subspaces-of-the-quaternions.html">Decompositions Along the Remarkable Subspaces of the Quaternions</a>
+<!-- The involutions of the quaternion algebra cut $\mathbb{H}$ into three additive decompositions, and the product adds a fourth, multiplicative one. This article states all four: the scalar–vector decomposition $\mathbb{H}=\mathbb{R}_{\mathbb{H}}\oplus\mathrm{Vect}(\mathbb{H})$ of dimensions $1+3$, cut by the quaternion sign; the axis decomposition $\mathbb{H}=\mathbb{C}_\nu\oplus\nu^\perp$ of dimensions $2+2$ along a unit imaginary quaternion $\nu$, cut by the inner involution;… -->
+
+<a href="articles_maths/comparison-of-the-remarkable-subspaces-of-the-quaternions.html">Comparison of the Remarkable Subspaces of the Quaternions</a>
+<!-- the reference article of the group: the two subspaces, their intersection $\{0\}$ and their sum $\mathbb{H}$; the sign pattern of the conjugation on each; the axis lines of the inner involutions and the fixed plane of each; and the reason the scalar line and the vector space are the whole list. -->
+
+#### Element Representations
+
+<a href="articles_maths/quaternion-linear-representations.html">Quaternion Linear Representations</a>
+<!-- representations of $\mathbb{H}$ and their classification; $\mathbb{H}$ as a simple algebra; the representation ring; indecomposable representations; the dual representation; tensor products; the category of representations. -->
+
+<a href="articles_maths/quaternion-four-vector-element-representation.html">Quaternion Four-Vector Element Representation</a>
+<!-- the quaternion read as its four real coordinates; the column and the dual row vector; multiplication in components and the cross product term; the three involutions in coordinates; the scalar and vector subspaces; the norm with four positive signs. -->
+
+<a href="articles_maths/quaternion-other-algebraic-element-representations.html">Quaternion Other Algebraic Element Representations</a>
+<!-- the role of choices. -->
+
+#### Matrix Representations
+
+<a href="articles_maths/m2c-h-pauli-representation.html">$M_2(\mathbb{C})_{\mathbb{H}}$ Pauli Representation</a>
+<!-- The model. The quaternion algebra embeds in the $2\times2$ complex matrices as the four-real-dimensional subspace Why the complex field is unavoidable. There is no faithful $2\times2$ real model. A faithful real representation of degree two would embed a four-dimensional algebra into a four-dimensional algebra and hence be an isomorphism, and $M_2(\mathbb{R})$ has zero divisors while $\mathbb{H}$ does not. -->
+
+<a href="articles_maths/m4r-h-l-axis-free-representation.html">$M_4(\mathbb{R})_{\mathbb{H}_L}$ Axis-Free Representation</a>
+<!-- The model. The quaternion algebra acts on itself by left multiplication, and in the basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$ that action is a $4\times4$ real matrix. The map The two models are one representation. The regular model is the realification of the Pauli model: the image $\mathsf{M}_2(\mathbb{H})\subset M_2(\mathbb{C})$ is a four-real-dimensional space of complex-linear maps, and forgetting the complex structure turns each of them into a $4\times4$ real matrix, which is exactly $\mathsf{M}_4(\tilde q)$. Two consequences follow and they are the spine of the article. -->
+
+#### Operators
+
+<a href="articles_maths/the-enveloping-operator-algebra-of-the-quaternion-algebra-and-the-bi-module-structure.html">The Enveloping Operator Algebra of the Quaternion Algebra and the Bi-module Structure</a>
+<!-- the enveloping algebra $\mathbb{H}^{\mathrm e}=\mathbb{H}\otimes_\mathbb{R}\mathbb{H}^{\mathrm{opp}}$ and the two-sided action; its identification with the real-linear endomorphisms; the Conway operator basis $e_n[\,]e_m$, the composition rule and the one-sided operators as the edge rows; the left and right multiplications as two commuting copies; the two-sided operators as the elementary tensors; the regular bimodule as a module over the enveloping algebra; and the comparison with the complex case. -->
+
+<a href="articles_maths/two-sided-operators-on-the-quaternion-algebra.html">Two-Sided Operators on the Quaternion Algebra</a>
+<!-- the products $L_aR_b(q)=aqb$ of a left and a right multiplication; composition, the adjoint that swaps the parameters, and the criteria of form-preservation and multiplicativity of the family, with no norm entering. -->
+
+<a href="articles_maths/one-sided-operators-on-the-quaternion-algebra.html">One-Sided Operators on the Quaternion Algebra</a>
+<!-- the left and the right multiplications $L_a(q)=aq$ and $R_b(q)=qb$, their composition laws and their adjoints; the association that swaps the two families; the self-adjoint sector as the centre; the anti-Hermitian sector; and the one-sided automorphisms of the form. -->
+
+<a href="articles_maths/the-pin-and-spin-groups-of-the-quaternion-algebra.html">The Pin and Spin Groups of the Quaternion Algebra</a>
+<!-- the pin and spin groups of the plain form: the quadratic form $\mathrm{Sc}(q^2)$ is not multiplicative, so the shells are not groups and there is no pin group inside the algebra; what exists is the group of invertibles acting by inner automorphisms, the two cosets $\pm\mathrm{Ad}_q$, the kernel of the action and its normalised section; the reflections; and the relation to the versors of *Quaternion Rotations and Reflections*. -->
+
+##### Matrix Operator Representations
+
+<a href="articles_maths/m2c-h-pauli-representation-operators.html">$M_2(\mathbb{C})_{\mathbb{H}}$ Pauli Representation : Operators</a>
+<!-- Two sizes. The model of the previous article is a $2\times2$ complex map; its carrier is the quaternion algebra, of real dimension four; the operators of the carrier are therefore $4\times4$ real matrices, and the ambient is -->
+
+<a href="articles_maths/m4r-h-l-axis-free-representation-operators.html">$M_4(\mathbb{R})_{\mathbb{H}_L}$ Axis-Free Representation : Operators</a>
+<!-- The same operators, a second reading. The carrier of this article is the quaternion algebra, of real dimension four, and the ambient is What is genuinely new. One thing, and it is structural. The coefficient array of an operator and the matrix of the operator are both $4\times4$ real arrays in this frame, because the carrier and the ambient are both four-dimensional over $\mathbb{R}$. -->
+
+### Topology
+
+#### Introduction to Topology on the Quaternions
+
+<a href="articles_maths/introduction-to-topology-on-the-quaternions.html">Introduction to Topology on the Quaternions</a>
+<!-- the four-dimensional space and its topology as the base of a ladder; the objects $\mathbb{H}$ has and has not, a contractible algebra, the unit sphere $S^3$, the punctured space and the group of invertibles; the map of the topological articles of the chapter. -->
+
+#### Topology of the Quaternion Algebra
+
+<a href="articles_maths/quaternion-topology.html">Quaternion Topology</a>
+<!-- the topology of $\mathbb{H}$ as $\mathbb{R}^4$; contractibility; the unit sphere $S^3$; the group of invertibles homotopy equivalent to $S^3$ with $\pi_1=\mathbb{Z}/2$ and $\pi_3=\mathbb{Z}$; the double cover of the rotation group. -->
+
+<a href="articles_maths/the-quaternion-group-of-invertibles-as-a-topological-group.html">The Quaternion Group of Invertibles as a Topological Group</a>
+<!-- the group of invertibles as a topological group; its homeomorphism with $\mathbb{R}_{>0}\times S^3$; the compact subgroup of the unit quaternions; the connectedness; the exponential map as a homeomorphism onto its image. -->
+
+<a href="articles_maths/quaternion-orders-and-finite-groups-of-invertibles.html">Quaternion Orders and Finite Groups of Invertibles</a>
+<!-- the orders in the quaternion algebra; the finite subgroups of the unit sphere and their classification, the cyclic, the binary dihedral, the binary tetrahedral, the binary octahedral and the binary icosahedral groups; the element orders of the two groups of invertibles; the McKay correspondence; the complex order $\mathbb{Z}[i]\otimes_{\mathbb{Z}}\mathcal L'$ and its infinite group of invertibles, generated along a nilpotent direction. -->
+
+#### Metrics of the Quaternion Algebra
+
+<a href="articles_maths/quaternion-metrics.html">Quaternion Metrics</a>
+<!-- the form $Q_g(\tilde x)=\mathrm{Sc}(g\tilde xg\tilde x)$ of a nonzero quaternion $g$; the identity $Q_g=\omega\circ L_g$ with the Minkowski form $\omega(\tilde x)=\mathrm{Sc}(\tilde x^2)$ and left multiplication $L_g$; the isometry of every such form to $\omega$, hence the inertia $(1,3)$ and the isometry group a conjugate of $O(1,3)$; the closed Gram matrix and its determinant $-N(g)^4$; the dependence on $g$ up to sign and scale and the parameter space $\mathbb{R}P^3$; the null cone. -->
+
+#### The Topology of the P-Null Cone
+
+<a href="articles_maths/the-topology-of-the-p-null-cone-of-the-quaternion-algebra.html">The Topology of the P-Null Cone of the Quaternion Algebra</a>
+<!-- the topology of the null set $\{P=0\}$: the cone minus the apex homeomorphic to $S^2\times\mathbb{R}_{>0}$, with the two rulings read as the two signs of the scale; the homotopy type, contractible where the apex is kept and $S^2$ where it is removed; the link at the apex, a pair of circles; the complement of the cone, two open components; the trace of the topology on the unit sphere, a pair of circles and the Hopf fibration that joins them; the comparison with the empty zero-divisor set of $\mathbb{H}$ and with the topology of the biquaternion zero-divisor cone; and the reason the cone is the only non-trivial singular locus the algebra carries. -->
+
+### Analysis
+
+<a href="articles_maths/quaternion-analysis.html">Quaternion Analysis</a>
+<!-- the quaternion space; limits and continuity; quaternion differentiability and why the naive derivative is ambiguous; the correct notion of monogenic function; integration; power series; singularities; the Cauchy–Riemann operator; comparison with complex analysis. -->
+
+<a href="articles_maths/quaternion-regular-functions.html">Quaternion Regular Functions</a>
+<!-- Quaternion analysis, in the sense of one complex variable generalised to four real variables, is built on a first-order operator and the class of functions it annihilates. This article defines that operator and its conjugate, states the system of equations that regularity imposes, proves the harmonicity of regular functions through the factorization of the Laplacian, records the examples that generated the classical theory, and gives the Cauchy integral formula that holds on the quaternion algebra. -->
+
+<a href="articles_maths/blochs-theorem-and-the-bloch-constant-for-monogenic-functions.html">Bloch's Theorem and the Bloch Constant for Monogenic Functions</a>
+<!-- Bloch's theorem of geometric function theory for monogenic functions of the reduced quaternions; the classical theorem and the Bloch constant, with $1/12$ and the sharper elementary $3/2-\sqrt2$; the maximum modulus function and the normalisation by the hypercomplex derivative; the derivative and primitive estimates of Estermann type; the auxiliary function and the location of its unique maximum; the local normalisation and Estermann's global argument; the constant $\frac1{120}-\frac{31096}{20511149}\sqrt3$ and its value, with the correction that the announced bound $1/150$ is false and $1/180$ is the safe one; the comparison with the classical and the several-variable cases. -->
+
+<a href="articles_maths/bohrs-phenomenon-for-monogenic-functions.html">Bohr's Phenomenon for Monogenic Functions</a>
+<!-- Bohr's theorem states that the Taylor series of a holomorphic function of the unit disk bounded by one is majorised by its value at the origin on a disk of radius $1/3$, and that $1/3$ cannot be enlarged. It is one of the few one-variable statements whose several-variable analogues are still an active subject, and it has an analogue in the three-dimensional quaternionic theory of the reduced quaternions, in which the Taylor series is replaced by the expansion of a monogenic function in the orthonormal system of the Riesz system. -->
+
+<a href="articles_maths/quaternion-spectral-theory.html">Quaternion Spectral Theory</a>
+<!-- the spectrum of a quaternion; left and right eigenvalues and the sphere of eigenvalues; the Cayley-Hamilton theorem and the trace and determinant functionals; similarity classes and the eigenvalue dichotomy; eigenspaces and their dimensions; the resolvent and the spectral radius; the S-spectrum and the quaternionic spectral theorem. -->
+
+<a href="articles_maths/fueter-theory-for-quaternions.html">Fueter Theory for Quaternions</a>
+<!-- the Fueter operator; Fueter-regular functions; the Debye-type reformulation of the regularity system; harmonicity and the mean value property; the Fueter construction from holomorphic functions; the axial and slice approach; the power series. -->
+
+<a href="articles_maths/quaternion-integration.html">Quaternion Integration</a>
+<!-- the quaternion integral on a domain in $\mathbb{H}$; the Cauchy–Riemann operator and its conjugate, and the left and right regular functions; the Cauchy integral formula for regular functions and its two-sided version; the Stokes and divergence theorems on the quaternionic domain; the fundamental solution of the operator; the relation to the general hypercomplex integration. -->
+
+<a href="articles_maths/quaternion-exponential-and-lie-group-structure.html">Quaternion Exponential and Lie Group Structure</a>
+<!-- $\mathbb{H}$ as a Lie algebra; the exponential and its closed form; the group of invertibles as a positive scale times the unit sphere; the compact subgroup of unit quaternions, with the versor and the hyperbolic versor and the one-parameter group that subsumes them; the exponential parametrisation; the relation to the rotations and reflections of the geometry slot. -->
+
+<a href="articles_maths/quaternion-special-functions.html">Quaternion Special Functions</a>
+<!-- the quaternion exponential and logarithm, with the multi-valued logarithm and its principal branch; the root expansion and the limits of the $n$-th roots and their means; trigonometric and hyperbolic functions, their moduli, zeros and inequalities, and the inverse trigonometric and hyperbolic functions; the Gamma and Beta functions; the error function; the Airy and Bessel functions; the hypergeometric function; the Lambert W function; monogenic special functions; the structure principle. -->
+
+<a href="articles_maths/quaternion-harmonic-analysis.html">Quaternion Harmonic Analysis</a>
+<!-- $\mathbb{H}$ as a locally compact abelian group; the quaternion Fourier transform, in the four-dimensional form with one unit and in the two-dimensional form with one unit per variable; the transform of a measure and positive definiteness; convolution; distributions; the Hilbert transform; maximal functions; the Calderón–Zygmund theory; the Mellin, Radon and wavelet transforms; the structure principle. -->
+
+<a href="articles_maths/the-generalised-hamilton-rodrigues-calculus.html">The Generalised Hamilton–Rodrigues Calculus</a>
+<!-- Quaternion analysis has two classical notions of differentiability, and both are too restrictive for the calculus of a quaternion-valued function that is not already a function of one complex direction. The difference quotient of the naive definition exists only for affine functions, and the Cauchy–Riemann–Fueter condition admits only the regular functions; neither class contains $\tilde q\mapsto\tilde q^2$, and neither is closed under the operations by which an estimation is carried out. -->
+
+<a href="articles_maths/quaternion-augmented-statistics.html">Quaternion Augmented Statistics</a>
+<!-- A quaternion-valued random variable has four real components, and its second-order theory can be written in four ways at once: once for the identity and once for each of the three involutions about the coordinate axes of the quaternion algebra. Written that way the second-order forms are quaternion valued, and the four of them together carry exactly the information of the sixteen real second-order forms of the components; the passage between the two descriptions is an invertible sign transform of Hadamard type. -->
+
+#### Polar Decomposition of Quaternions
+
+<a href="articles_maths/polar-decomposition-of-quaternions.html">Polar Decomposition of Quaternions</a>
+<!-- This article treats the polar decomposition of a nonzero quaternion: the writing The decomposition is the exponential form of the modulus–unit polar decomposition of *Modulus–Unit Polar Decomposition of Quaternions*, which writes every nonzero quaternion as -->
+
+<a href="articles_maths/the-axis-pairing-of-the-polar-decomposition-of-a-quaternion.html">The Axis Pairing of the Polar Decomposition of a Quaternion</a>
+<!-- The polar word of a quaternion is $\tilde q=\varrho\tilde u_{\mathrm r}$, a positive scale and a versor. The axis pairing reads the same word with the exponent transported onto a named axis: for a unit pure quaternion $\nu$, the element is written -->
+
+#### Worked Examples of Polar Decomposition of Quaternions
+
+<a href="articles_maths/worked-examples-of-polar-decomposition-of-quaternions.html">Worked Examples of Polar Decomposition of Quaternions</a>
+<!-- This article computes the polar decomposition of eight quaternions, one after another. It is the computational companion of *Polar Decomposition of Quaternions*. The decomposition, its existence and uniqueness, the logarithm and the matrix picture are established there and in *Quaternion Special Functions*; the proofs are not repeated. The layout follows *Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion*: a method section, eight cases, a boundary family, and summary tables. The differences are forced by the algebra. -->
+
+### Geometry
+
+<a href="articles_maths/quaternion-rotations-and-reflections.html">Quaternion Rotations and Reflections</a>
+<!-- This article describes the orthogonal group of three-dimensional Euclidean space as it is realised by the invertibles of the quaternion algebra $\mathbb{H}$. The starting point is the group $Sp(1)$ of unit quaternions and the identification of its adjoint action on the imaginary quaternions with the rotation group $SO(3)$; the endpoint is the full orthogonal group $O(3)$ and, more generally, the two-sided action of $Sp(1)\times Sp(1)$ on $\mathbb{H}$ that exhausts $SO(4)$. -->
+
+<a href="articles_maths/four-dimensional-rotations.html">Four-Dimensional Rotations</a>
+<!-- The rotations of $\mathbb{H}\cong\mathbb{R}^4$ about the origin form the group $SO(4)$, and they are classified by a pair of angles rather than by a single angle. In three dimensions a rotation has an axis, that is a fixed line, and one angle; in four dimensions a rotation fixes no line in general, and its normal form is a pair of planar rotations in two completely orthogonal planes. -->
+
+<a href="articles_maths/quaternion-involutions-and-projections.html">Quaternion Involutions and Projections</a>
+<!-- The quaternion algebra carries a family of order-two maps that the corpus has met in several places and never collected: the three coordinate maps of *Quaternion Augmented Statistics*, the half-turn example of *Quaternion Automorphisms and Derivations*, and the three conjugations that *Worked Examples in the Quaternion Algebra* and *The Scalar and Vector Subspaces of $\mathbb{H}$* call the involutions of the algebra. This article collects them. -->
+
+<a href="articles_maths/quaternion-automorphisms-and-derivations.html">Quaternion Automorphisms and Derivations</a>
+<!-- the automorphisms of $\mathbb{H}$ over $\mathbb{R}$ as the inner automorphisms, and the identification of their group with the rotation group of the vector subspace; the derivations and their identification with the vector subspace under the bracket; the Lie algebra statement. -->
+
+<a href="articles_maths/the-quaternion-versors-and-the-unitary-group.html">The Quaternion Versors and the Unitary Group</a>
+<!-- the unit quaternions as Hamilton's versors and their identification with $SU(2)$ and with $\mathrm{Sp}(1)$; the unit sphere $S^3$ as a Lie group and the two-sided action; the double covers $S^3\to SO(3)$ and $S^3\times S^3\to SO(4)$, cited to *Quaternion Rotations and Reflections* and *Four-Dimensional Rotations*; the unitary group of the algebra read from the two forms, the compact versor group of the definite form and the indefinite group of the other; the relation to the unitary group $\mathrm{U}(2)$ of the matrix model and to the real form fixed by the conjugation; the maximal torus and the Weyl group; and the place of the versors among the groups the algebra defines. -->
+
+<a href="articles_maths/the-p-isometry-group-and-its-cartan-decomposition.html">The P Isometry Group and Its Cartan Decomposition</a>
+<!-- The isometry group of the plain form $\langle\tilde q_1,\tilde q_2\rangle_P=\mathrm{Sc}(\tilde q_1\tilde q_2)$ is the orthogonal group of a form of inertia $(1,3)$, that is $O(1,3)$. It has four components, its maximal compact subgroup is the group of the rotations of the vector subspace, and its Lie algebra splits as $\mathfrak{so}(3)\oplus\mathfrak{p}$, the rotations and the boosts, with the bracket of two boosts a rotation. -->
+
+<a href="articles_maths/quaternion-geometry.html">Quaternion Geometry</a>
+<!-- quaternion geometry and its properties; the relation to the quaternion algebra and to the quaternion rotations and reflections of this system; the relation to the quaternionic geometry of Part IV. -->
+
+<a href="articles_maths/riemannian-quaternions.html">Riemannian Quaternions</a>
+<!-- the Riemannian quaternion, a quaternion read in a scaled and possibly dynamic frame $\hat\imath_\mu=\imath_\mu e_\mu$; the parity weights $1,\frac13,\frac13,\frac13$ of the components; the interval $\mathrm{Sc}(\mathrm dA^2)$ as the diagonal metric whose coefficients are the four squared frame elements, with the source's normalisation $\hat\imath_0^2=f$, $\hat\imath_k^2=-1/f$ and the inertia $(1,3)$; the Leibniz split of a differential into a coefficient part and a frame part, and the non-canonicity of the split that the source calls the general equivalence principle; the rope $\mathrm{Vect}(\mathrm dA^2)$, nonzero exactly when the displacement has both a temporal and a spatial part. -->
+
+#### Spin Geometry
+
+<a href="articles_maths/the-spin-carriers-of-the-quaternion-algebra.html">The Spin Carriers of the Quaternion Algebra</a>
+<!-- A carrier, in the sense of this corpus, is a minimal left ideal of an algebra, the space on which the algebra acts by left multiplication and which no proper submodule of the algebra cuts. In the biquaternion block the carriers exist and they are the two spinor spaces $S_+(\vec u)$ and $S_-(\vec u)$ of a root of $-e_t$, the images of the two idempotents $\tfrac12(1\pm\vec u)$. In the quaternion algebra there is no such space at all, and the reason is the division property: every non-zero left ideal is the whole algebra. -->
+
+#### Fractal Geometry
+
+<a href="articles_maths/the-quaternion-quadratic-map-and-its-julia-sets.html">The Quaternion Quadratic Map and Its Julia Sets</a>
+<!-- the iteration of $q\mapsto q^2+c$ in the quaternions, where the multiplication is associative but not commutative; the Julia set as the boundary of the set of the points whose orbit stays bounded, a compact set of the four-dimensional space; the invariance of the Julia set under the quaternion conjugation and the rotations, the sphere of the imaginary units being the symmetry group; the relation to the complex Julia sets, of which the quaternionic ones are the rotational hulls. -->
+
+<a href="articles_maths/the-quaternion-mandelbrot-set.html">The Quaternion Mandelbrot Set</a>
+<!-- the connectedness locus of the quaternion quadratic family, the parameters whose critical orbit stays bounded; the theorem that the quaternionic locus is determined by the complex one, the critical slice being the complex plane, so that the quaternion Mandelbrot set is the rotational hull of the complex Mandelbrot set; the escape-time algorithm in four dimensions and the slicing by the complex subalgebras; the comparison with the complex and the octonion loci. -->
+
+<a href="articles_maths/the-slices-of-the-quaternion-julia-sets.html">The Slices of the Quaternion Julia Sets</a>
+<!-- the slicing of a quaternion Julia set by a plane through the origin, either the complex slice or the plane spanned by the invariant directions; the theorem that the Julia set is the rotational hull of a suitable slice, so that the four-dimensional set is recovered from a two-dimensional one; the visualisation by the slices and the escape-time colouring; the dependence of the slice and of the picture on the choice of the plane, which is the standing warning of the article. -->
+
+<a href="articles_maths/the-escape-radius-and-the-greens-function-for-quaternions.html">The Escape Radius and the Green's Function for Quaternions</a>
+<!-- the escape radius of the quaternion quadratic map, valid because the norm is multiplicative on the normed algebra; the Green's function as the limit of the normalised logarithmic potential of the iterates, harmonic off the filled Julia set; the subharmonicity of the potential in the four-dimensional sense and the comparison with the complex case; the use of the function in the dimension theory and in the estimate of the rounding of the slices. -->
+
+<a href="articles_maths/the-dimension-of-the-quaternion-julia-sets.html">The Dimension of the Quaternion Julia Sets</a>
+<!-- the dimension of a quaternion Julia set, equal to the dimension of its two-dimensional slice plus the dimension of the symmetry orbit, which is the difference between the three-dimensional and the two-dimensional rotational hulls; the bounds and the cases of equality; the comparison with the complex dimension of the slice and with the Hausdorff dimension of the quaternionic limit sets of the Kleinian groups; the dimension itself is defined in *Fractal Geometry* of Part IV. -->
+
+<a href="articles_maths/the-quaternion-iterated-function-systems.html">The Quaternion Iterated Function Systems</a>
+<!-- the iterated function systems of the quaternions and their attractors; the quaternion similarities and the group they form, and the limit sets of the Kleinian groups in the quaternion setting; the Sierpinski gasket and the Apollonian sphere packing as the three-dimensional examples produced by an associative system; the relation to the Schottky groups and to the limit sets of *Riemann Surfaces*; the comparison with the complex and the quaternion quadratic families. -->
+
+## Split-Quaternions
+
+### Algebra
+
+#### The Algebra and Its Vector Spaces
+
+<a href="articles_maths/split-quaternion-algebra.html">Split-Quaternion Algebra</a>
+<!-- $\mathbb{H}^{\mathrm{spl}}$ on $\mathbb{R}^4$; the generators with $e_1^2=-1$ and $e_2^2=e_3^2=+1$, anticommuting and with $e_1e_2=e_3$; the identification $\mathbb{H}^{\mathrm{spl}}\cong\mathrm{Cl}_{1,1}\cong M_2(\mathbb{R})$ and the matrix model; the conjugations and their fixed-point subspaces; the idempotents $\frac12(1\pm e_2)$ and the split-complex and vector subspaces; the Lie algebra structure; comparison with $\mathbb{H}$ and with $\mathbb{B}^{\mathrm{spl}}$. The determinant form of inertia $(2,2)$ is a form and a distance and belongs to *Split-Quaternion Norm and Invertibility*. -->
+
+<a href="articles_maths/worked-examples-in-the-split-quaternion-algebra.html">Worked Examples in the Split-Quaternion Algebra</a>
+<!-- the computed case: the basis products and the matrix model; the three involutions and their eigenspaces; the idempotents and the two minimal left ideals; explicit zero-divisor pairs; the unit criterion on the determinant. The norm and determinant criterion and the Lorentz action are a form and a motion and belong to *Split-Quaternion Norm and Invertibility* and *Split-Quaternion Rotations and the Lorentz Group*. -->
+
+<a href="articles_maths/split-quaternion-scalar-and-vector-subspaces.html">Split-Quaternion Scalar and Vector Subspaces</a>
+<!-- the scalar subspace and the vector subspace; basis and dimension; the failure of closure of the vector subspace and its Lie algebra structure; the norm restricted to the vector subspace, of Minkowski inertia; the relation to the Lorentz group of the geometry slot; the matrix image of the vector subspace as the traceless matrices. The analysis on the vector subspace: the operators acting on the vector coordinates and their integration, and the isotropic cone that carries the zero divisors of the subspace. -->
+
+<a href="articles_maths/split-quaternion-split-complex-subspaces.html">Split-Quaternion Split-Complex Subspaces</a>
+<!-- the two copies of the split complex algebra, and the planes they span; the idempotents of the algebra as the idempotents of the first; the zero divisors they carry; the module structure over the split complex algebra with a twisted multiplication; the comparison with the subspaces of $\mathbb{B}$. The analysis on the split-complex subspaces: the operators restricted to them and the functions that the idempotent decomposition reduces to the split complex case; the zero divisors they carry. -->
+
+<a href="articles_maths/split-quaternion-subspaces-and-the-involutions.html">Split-Quaternion Subspaces and the Involutions</a>
+<!-- the conjugation and the two further involutions, the principal involution and the reversal; the common eigenspaces and the finest decomposition into lines and planes; the eigenspaces of each involution taken separately; the reason one plane does not split; the analysis on the Hermitian and the anti-Hermitian subspaces and the domains of the operators. -->
+
+<a href="articles_maths/split-quaternion-relations-between-subspaces.html">Split-Quaternion Relations Between Subspaces</a>
+<!-- the decompositions of the algebra and the remarkable subspaces at a glance, with defining conditions, bases, dimensions, closure properties and norms; the block decomposition; the tables of the intersections and the sums; the involutions as sign patterns; the action of the product and the commutator on each subspace; the relation to the corresponding article for $\mathbb{B}$. The comparison of the subspaces, the relation between them and the summary of the operators. -->
+
+<a href="articles_maths/split-quaternion-involution-lattice.html">Split-Quaternion Involution Lattice</a>
+<!-- the three involutions, their antilinearity and their antiautomorphism properties; the composition rules; the group they generate and its composition table; the fixed and anti-fixed spaces and the reduction of the labelled spaces; the lattice over the coordinate blocks; the orbits and the orbit stabiliser count; the relation to the involution lattice of $\mathbb{B}$. -->
+
+#### The Products and the Classes
+
+<a href="articles_maths/split-quaternion-idempotents-and-projections.html">Split-Quaternion Idempotents and Projections</a>
+<!-- the idempotents $\tfrac{1}{2}(1\pm e_2)$, non-central and summing to $1$ with product zero; the direct sum of the two minimal left ideals, which is not an algebra decomposition; orthogonality and completeness; the idempotents as projections; the relation to the split complex subalgebras; comparison with the biquaternion idempotent theory, where the idempotents are central. -->
+
+<a href="articles_maths/split-quaternion-ideals-and-peirce-decomposition.html">Split-Quaternion Ideals and Peirce Decomposition</a>
+<!-- ideals in a non-simple algebra; the two-sided ideals and the identification of the algebra with the $2\times2$ real matrix algebra; the minimal left and right ideals and the two idempotents; the Peirce decomposition; the matrix units; the contrast with $\mathbb{H}$, which has no proper ideals, and with $\mathbb{B}$. -->
+
+<a href="articles_maths/split-quaternion-roots-of-minus-one.html">Split-Quaternion Roots of Minus One</a>
+<!-- the classification of the solutions of $\xi^2=-1$; their identification with the complex structures of $\mathbb{R}^2$; the root set as a single conjugacy class and as a homogeneous space; the relation to the idempotents and to the zero divisors; comparison with the quaternion and biquaternion cases. -->
+
+<a href="articles_maths/split-quaternion-zero-divisors.html">Split-Quaternion Zero Divisors</a>
+<!-- definition and criterion; the zero divisor set as the null cone; the rank-one matrices and the isotropic lines; the structure of the two families; the existence of nonzero nilpotents, in contrast with $\mathbb{H}$ and with $\mathbb{B}^{\mathrm{spl}}$; the distribution of the zero divisors. The determinant form is a form and a distance and belongs to *Split-Quaternion Norm and Invertibility*. -->
+
+#### The Forms and the Split-Quaternion Norm
+
+<a href="articles_maths/split-quaternion-norm-and-invertibility.html">Split-Quaternion Norm and Invertibility</a>
+<!-- the split-quaternion norm and the determinant form of inertia $(2,2)$; isotropy; the invertibility criterion $\det\neq0$; the group of invertibles and its relation to $GL_2(\mathbb{R})$; the three-way classification of the elements; the distribution of the invertible elements; comparison with the quaternion and split-biquaternion cases. -->
+
+#### Algebra with the Split-Quaternion Norm
+
+<a href="articles_maths/split-quaternion-polar-decomposition.html">Split-Quaternion Polar Decomposition</a>
+<!-- the polar decomposition of the split quaternion algebra, the indefinite case of the series, in which a boost slot appears; the two regimes of the norm and the modulus determined by the sign, $\sqrt{|N|}$; the two-component group of invertibles and the unique rotor; the boost and hyperbolic rotation factors and their domain, which excludes the zero divisors; the reflection form and the determinant-reading of its sign; the logarithm and the exponential form; the zero divisor cone, where the modulus vanishes and the rotor is not determined. -->
+
+#### Spectral Algebra with the Split-Quaternion Norm
+
+<a href="articles_maths/radial-and-non-radial-splits-in-the-split-quaternion-algebra.html">Radial and Non-Radial Splits in the Split-Quaternion Algebra</a>
+<!-- the characteristic polynomial $(\lambda-t)^2-S$ with $S=-x^2+y^2+z^2$; the eigenvalues $t\pm\sqrt S$; the non-radial cone $S=0$; defective non-scalars off the scalar line; the matrix picture and the singular locus. -->
+
+<a href="articles_maths/relations-between-the-split-quaternion-norm-and-the-regular-and-radial-strata.html">Relations between the Split-Quaternion Norm and the Regular and Radial Strata</a>
+<!-- the norm $t^2-S$ and the discriminant $4S$; their independence; the zero divisors with $t^2=S\neq0$ are Radial; the chain of invariants. -->
+
+<a href="articles_maths/the-four-strata-of-the-split-quaternion-algebra.html">The four strata of the Split-Quaternion Algebra</a>
+<!-- the four strata cut by the norm and the spectrum; the defective part of the spectral cone; the units on the norm cone; the absence of a globally valid eigenbasis. -->
+
+#### Element Representations
+
+<a href="articles_maths/split-quaternion-linear-representations.html">Split-Quaternion Linear Representations</a>
+<!-- the representations of $\mathbb{H}^{\mathrm{spl}}\cong M_2(\mathbb{R})$ and their classification; semisimplicity and the irreducible representations; the representation ring; the relation to the representations of the Lie algebra $\mathfrak{sl}_2(\mathbb{R})$; the double cover of the Lorentz group of inertia $(2,1)$; comparison with the quaternion case. -->
+
+<a href="articles_maths/split-quaternion-four-vector-element-representation.html">Split-Quaternion Four-Vector Element Representation</a>
+<!-- the split quaternion read as its four real coordinates; the column and the dual row vector; multiplication in components; the three involutions in coordinates; the scalar and vector subspaces; the norm with its signs; the analogue of the four-vector representation of $\mathbb{B}$. -->
+
+<a href="articles_maths/split-quaternion-other-algebraic-element-representations.html">Split-Quaternion Other Algebraic Element Representations</a>
+<!-- the realizations with no dedicated article: the identification of the algebra with a Clifford algebra, the Clifford module structure, and the relation to the split complex and matrix models; the relation to the representations of $\mathbb{B}$; the role of choices. -->
+
+#### Matrix Representations
+
+<a href="articles_maths/m2r-standard-representation.html">$M_2(\mathbb{R})$ Standard Representation</a>
+<!-- the defining isomorphism $\mathbb{H}^{\mathrm{spl}}\cong M_2(\mathbb{R})$, unique up to conjugacy; the left and right matrices as $M\otimes I$ and $I\otimes M^{\mathsf T}$; the product and the Peirce corners as matrix units; the trace as twice the scalar part and the determinant as the norm of inertia $(2,2)$; the spectral projectors and the trichotomy by the discriminant; the adjugate as the conjugation and the transpose as the reversal; the four forms; the subspaces as matrix conditions; the minimal left ideals as the lines of $\mathbb{R}^2$ and the Möbius action of $\mathrm{PGL}_2(\mathbb{R})$. -->
+
+<a href="articles_maths/m2r-standard-representation-operators.html">$M_2(\mathbb{R})$ Standard Representation : Operators</a>
+<!-- the one-sided operators and their adjoints for the trace and the Frobenius forms; the two-sided operator $X\mapsto AXB$, its determinant $\det(A)^2\det(B)^2\ge0$ and its rank $\operatorname{rank}A\cdot\operatorname{rank}B$; the composition as $M_2\times M_2^{\mathrm{opp}}$ and the conjugations as $\mathrm{PGL}_2(\mathbb{R})$; the Kronecker display and the coefficient matrix; the cone of single products as the Segre cone of dimension seven; the length as the coefficient rank with strata $0,7,12,15,16$; the independence of the operator rank and the length. -->
+
+### Topology
+
+<a href="articles_maths/split-quaternion-topology.html">Split-Quaternion Topology</a>
+<!-- the topology of the algebra as $\mathbb{R}^4$; contractibility; the group of invertibles and its components; the null cone, the link it carries and the two families of isotropic lines; comparison with the topology of $\mathbb{B}$. -->
+
+### Analysis
+
+<a href="articles_maths/split-quaternion-analysis.html">Split-Quaternion Analysis</a>
+<!-- the metric structure of $\mathbb{H}^{\mathrm{spl}}$; limits and continuity; the problem of differentiability and why the naive derivative is ambiguous; the one-variable and several-variable cases; the differential operators and the role of the zero divisors; power series; singularities. -->
+
+<a href="articles_maths/split-quaternion-regular-functions.html">Split-Quaternion Regular Functions</a>
+<!-- the Cauchy-Riemann operator on the split quaternions and its conjugate; regularity and the system of equations; the role of the zero divisors and the failure of the analogy where they intervene; the harmonicity where it survives; the relation to the biquaternion regular functions and to the Clifford analysis of Part III. -->
+
+<a href="articles_maths/split-quaternion-spectral-theory.html">Split-Quaternion Spectral Theory</a>
+<!-- the spectrum of a split quaternion; left and right eigenvalues and the eigenvalue dichotomy; the Cayley-Hamilton theorem and the trace and determinant functionals; the eigenspaces and their dimensions; the resolvent and the spectral radius; the relation to the biquaternion spectral theory and to the matrix model. -->
+
+<a href="articles_maths/fueter-theory-for-split-quaternions.html">Fueter Theory for Split-Quaternions</a>
+<!-- the Fueter operator in the split inertia; the Fueter-regular functions; the axial and slice approach and the obstruction by the zero divisors; the power series; the relation to the quaternion and biquaternion Fueter theories. -->
+
+<a href="articles_maths/split-quaternion-integration.html">Split-Quaternion Integration</a>
+<!-- the integral of a split-quaternion-valued function on a domain in $\mathbb{H}^{\mathrm{spl}}$; integration by parts; the divergence theorem; Green's formulas; the fundamental solution; the Cauchy integral formula and its consequences; comparison with the quaternion and split-biquaternion cases. -->
+
+<a href="articles_maths/split-quaternion-exponential-and-lie-group-structure.html">Split-Quaternion Exponential and Lie Group Structure</a>
+<!-- the algebra as a Lie algebra; the exponential and its closed form; the group of invertibles; the norm-one group and its identification with the special linear group; the hyperbolic and elliptic subgroups from the indefinite form, named as the hyperbolic versors and their elliptic counterparts; the exponential parametrisation; comparison with the biquaternion case. -->
+
+<a href="articles_maths/split-quaternion-elementary-functions.html">Split-Quaternion Elementary Functions</a>
+<!-- the exponential; trigonometric and hyperbolic functions; the logarithm; power functions; the roots of unity and the periodicity; the relations to the quaternion and split complex cases; non-commutativity and the one-variable case; the summary of the identities. -->
+
+<a href="articles_maths/split-quaternion-higher-special-functions.html">Split-Quaternion Higher Special Functions</a>
+<!-- Bessel functions; orthogonal polynomials; the hypergeometric function; the Gamma function; the special functions that arise from the matrix model; the special functions from the analysis; the general principle. -->
+
+<a href="articles_maths/split-quaternion-harmonic-analysis.html">Split-Quaternion Harmonic Analysis</a>
+<!-- $\mathbb{H}^{\mathrm{spl}}$ as a locally compact abelian group; the split-quaternion Fourier transform; convolution; the convolution theorem; the vanishing-determinant issue and its effect on inversion; distributions; the relation to the matrix model and to the quaternion and split-biquaternion transforms. -->
+
+### Geometry
+
+<a href="articles_maths/split-quaternion-null-quadric-and-projective-geometry.html">Split-Quaternion Null Quadric and Projective Geometry</a>
+<!-- the null cone and the two families of isotropic lines; the Segre embedding and the projective null quadric; the rank-one description; the relation to the projective geometry of $\mathbb{B}$ and to the Lorentzian geometry of Part IV. The determinant form and its polarisation are a form and a distance and belong to *Split-Quaternion Norm and Invertibility*. -->
+
+<a href="articles_maths/split-quaternion-rotations-and-the-lorentz-group.html">Split-Quaternion Rotations and the Lorentz Group</a>
+<!-- the unit split-quaternions, their two components and the group $\mathrm{SL}_2(\mathbb{R})$; the adjoint action on the vector subspace and the double cover $\mathrm{SL}_2(\mathbb{R})\to\mathrm{SO}^+(2,1)$; the three-dimensional Lorentz group of inertia $(2,1)$; hyperbolic rotations and the trichotomy of timelike, lightlike and spacelike elements; comparison with the quaternion and split-biquaternion cases. -->
+
+<a href="articles_maths/split-quaternion-automorphisms-and-derivations.html">Split-Quaternion Automorphisms and Derivations</a>
+<!-- the automorphisms of the algebra over $\mathbb{R}$ as the inner automorphisms of the matrix model; the derivations and their identification with the traceless matrices under the bracket; the outer automorphisms; the contrast with the biquaternion case; the Lie algebra statement. -->
+
+<a href="articles_maths/split-quaternions-and-hyperbolic-geometry.html">Split-Quaternions and Hyperbolic Geometry</a>
+<!-- the model of the hyperbolic plane on the split-quaternions; the unit condition and the two-sheeted structure; the upper half-plane and the disc as matrix models; the relation to the split-quaternion rotations and the Lorentz group of this system and to the hyperbolic geometry of Part IV. -->
+
+<a href="articles_maths/split-quaternion-geometry.html">Split-Quaternion Geometry</a>
+<!-- split-quaternion geometry and its properties; the two quadratic forms and the geometry each determines; the relation to the split-quaternion algebra and to the split-quaternion rotations and the Lorentz group of this system; the relation to the Lorentzian geometry of Part IV. -->
+
+#### Fractal Geometry
+
+<a href="articles_maths/the-split-quaternion-quadratic-family-and-its-julia-sets.html">The Split-Quaternion Quadratic Family and Its Julia Sets</a>
+<!-- the iteration of $q\mapsto q^2+c$ in the split quaternions, where the norm is indefinite and the zero divisors are the null cone; the Julia set defined off the null cone and the failure of a single escape radius, so the escape is tested on the quadratic form and not on the norm; the invariance group, which is $SO(2,2)$ rather than the rotation group of the sphere; the comparison with the quaternion case, where the definite norm controls the escape. -->
+
+<a href="articles_maths/the-split-quaternion-mandelbrot-set.html">The Split-Quaternion Mandelbrot Set</a>
+<!-- the connectedness locus of the split-quaternion quadratic family; the reduction of the locus to the complex and the split-complex slices, so that the connectedness locus is a union over the null cone of lower-dimensional loci rather than a rotational hull; the escape-time algorithm with the indefinite form and the regions the null cone removes; the comparison with the quaternion locus of the neighbouring category. -->
+
+<a href="articles_maths/the-limit-sets-of-the-hyperbolic-lattices.html">The Limit Sets of the Hyperbolic Lattices</a>
+<!-- the limit sets of the discrete groups of isometries of the hyperbolic three-space realised in the split quaternions, where the unit sphere is a hyperboloid; the limit set as a fractal on the sphere at infinity in the hyperbolic metric, its dimension and its measure; the comparison of the limit set of a lattice with the Apollonian gasket of the hyperbolic geometry of Part IV, and the role of the Lorentz group of *Split-Quaternion Rotations and the Lorentz Group*; the group theory is *Kleinian and Fuchsian Groups*'s and is cited. -->
+
+<a href="articles_maths/the-split-quaternion-iterated-function-systems.html">The Split-Quaternion Iterated Function Systems</a>
+<!-- the contractions of the split quaternions and the self-similar sets they produce in the indefinite metric; the hyperbolic Cantor sets and the hyperbolic gaskets, and the failure of the open set condition in the null cone; the relation to the limit sets of the hyperbolic lattices and to the hyperbolic geometry of this category; the comparison with the quaternion and the split-complex systems. -->
+
+## Split-Biquaternions
+
+### Algebra
+
+#### The Algebra and Its Vector Spaces
+
+<a href="articles_maths/split-biquaternion-algebra.html">Split-Biquaternion Algebra</a>
+<!-- $\mathbb{B}^{\mathrm{spl}}$, the coquaternions; the four fixed-point subspaces; the quaternion, idempotent and Hermitian decompositions; the Lie algebra structure. The quadratic form and the inner product are a form and a distance and belong to *Split-Biquaternion Norm and Invertibility*. -->
+
+<a href="articles_maths/complex-split-biquaternions-and-the-clifford-algebra-cl3.html">Complex Split Biquaternions and the Clifford Algebra Cl(3)</a>
+<!-- The split biquaternion algebra $\mathbb{B}_{\mathrm{spl}} = \mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}$ is the Clifford algebra of three generators of square $-1$. Its three anticommuting generators are the elements $j \vec e_x, j \vec e_y, j \vec e_z$, where $\vec e_x, \vec e_y, \vec e_z$ are the quaternion units and $j$ is the central split unit of $\mathbb{C}_{\mathrm{spl}}$ with $j^2 = +1$; the product of the three is $-j$, the central split unit again. This article studies the complexification of that algebra, -->
+
+<a href="articles_maths/worked-examples-in-the-split-biquaternion-algebra.html">Worked Examples in the Split-Biquaternion Algebra</a>
+<!-- the computed case: the basis products; the four involutions and their fixed-point subspaces; the idempotents and the two minimal left ideals; explicit zero-divisor pairs; the four conjugations acting on a concrete element; the two quaternion halves realised. The norm criterion is a form and a distance and belongs to *Split-Biquaternion Norm and Invertibility*. -->
+
+<a href="articles_maths/split-biquaternion-split-complex-subspace.html">Split-Biquaternion Split-Complex Subspace</a>
+<!-- the fixed space of quaternion conjugation; the centre, a copy of the split complex algebra; basis and dimension; the subalgebra structure, commutativity and the split complex field; the idempotents and the zero divisors; the four involutions on the centre; the intersections with the other subspaces. The analysis on the split complex subspace: the functions on it, the partial derivatives, the differential operators and their integration, against the complex subspace of the biquaternion algebra. -->
+
+<a href="articles_maths/split-biquaternion-quaternion-subspace.html">Split-Biquaternion Quaternion Subspace</a>
+<!-- the fixed space of split complex conjugation; the real form, a copy of the real quaternion algebra; basis and dimension; the subalgebra and division property; the positive definite norm; the sphere of roots of minus one; the commutator; the four involutions; the intersections. The analysis on the quaternion subspace: the functions and the operators on it, against the quaternion subspace of the biquaternion algebra. -->
+
+<a href="articles_maths/split-biquaternion-hermitian-subspace.html">Split-Biquaternion Hermitian Subspace</a>
+<!-- the fixed space of Hermitian conjugation; basis and dimension; the failure of closure; the symmetrized product and the Jordan structure; the norm and its inertia; the isotropic cone, the zero divisors and the absence of nilpotents; the idempotents; the four involutions; the intersections. The analysis on the Hermitian subspace: the functions and the operators on it, against the Hermitian subspace of the biquaternion algebra. -->
+
+<a href="articles_maths/split-biquaternion-anti-hermitian-subspace.html">Split-Biquaternion Anti-Hermitian Subspace</a>
+<!-- the fixed space of the anti-Hermitian conjugation; basis and dimension; the failure of closure; the symmetrized product landing in the Hermitian subspace; the Lie algebra structure under the commutator; the norm and its inertia; the isotropic cone and the zero divisors; the roots of minus one; the four involutions; the intersections. The analysis on the anti-Hermitian subspace: the functions and the operators on it, against the anti-Hermitian subspace of the biquaternion algebra. -->
+
+<a href="articles_maths/split-biquaternion-relations-between-subspaces.html">Split-Biquaternion Relations Between Subspaces</a>
+<!-- the decompositions; the four distinguished subspaces at a glance with their defining conditions, bases, dimensions, closure properties and norms; the coordinate blocks and the block decomposition of each subspace; the tables of the intersections and the sums; the four involutions as sign patterns; the behaviour of the product, the commutator and the symmetrized product; the reduction from the remarkable subspaces of $\mathbb{B}$ to the four here and the reason. The comparison of the four subspaces, the relation between them, the idempotent decomposition and the summary of the operators. -->
+
+<a href="articles_maths/split-biquaternion-involution-lattice.html">Split-Biquaternion Involution Lattice</a>
+<!-- the four conjugations, their antilinearity and their antiautomorphism properties; the composition rules; the Klein four group and its composition table; the fixed and anti-fixed spaces and the labelled spaces reducing to four; the lattice over the coordinate blocks; the orbits of the group and the orbit stabiliser count; the comparison with the involution lattice of $\mathbb{B}$, where the reduction is to six. -->
+
+#### The Products and the Classes
+
+<a href="articles_maths/split-biquaternion-idempotents-and-projections.html">Split-Biquaternion Idempotents and Projections</a>
+<!-- the idempotents of the split biquaternion algebra and the direct sum decompositions they carry; orthogonal, complete and primitive idempotents and the primitivity criterion; the two idempotents of the split complex centre and their role; the idempotents as projections; the failure of the central idempotent theory of $\mathbb{B}$ and the reason; the minimal left ideals. -->
+
+<a href="articles_maths/split-biquaternion-ideals-and-peirce-decomposition.html">Split-Biquaternion Ideals and Peirce Decomposition</a>
+<!-- ideals in the split biquaternion algebra; the two-sided ideals and the decomposition of the algebra into its two quaternion halves; the minimal left and right ideals and the idempotents; the Peirce decomposition; the matrix units; the contrast with the simplicity of $\mathbb{B}$. -->
+
+<a href="articles_maths/split-biquaternion-roots-of-minus-one.html">Split-Biquaternion Roots of Minus One</a>
+<!-- the classification of the solutions of $\xi^2=-1$; the relation to the idempotents and to the zero divisors; the structure of the root set; comparison with the biquaternion case. The statement that the root set is a manifold needs the derivative and is in Analysis. -->
+
+<a href="articles_maths/split-biquaternion-zero-divisors.html">Split-Biquaternion Zero Divisors</a>
+<!-- definition and criterion; the two families of zero divisors; their structure; comparison with the split complex and biquaternion cases; the distribution of the zero divisors; the zero divisor set as a variety. The reduced norm, the criterion by its vanishing and the inverse need a distance and are in *Split-Biquaternion Norm and Invertibility*. -->
+
+#### The Forms and the Reduced Norm
+
+<a href="articles_maths/split-biquaternion-norm-and-invertibility.html">Split-Biquaternion Norm and Invertibility</a>
+<!-- the norm; the Hermitian form; the Euclidean norm; the invertibility criterion; the group of invertibles; the three-way classification; the distribution of the invertible elements. -->
+
+#### Algebra with the Reduced Norm
+
+<a href="articles_maths/split-biquaternion-polar-decomposition.html">Split-Biquaternion Polar Decomposition</a>
+<!-- This article is about the polar decomposition in the split-biquaternion algebra $\mathbb{B}_{\mathrm{spl}} = \mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}$, where $\mathbb{C}_{\mathrm{spl}}$ is the split complex algebra. The result is that every split biquaternion is a modulus times a rotor, -->
+
+#### Spectral Algebra with the Reduced Norm
+
+<a href="articles_maths/radial-and-non-radial-splits-in-the-split-biquaternion-algebra.html">Radial and Non-Radial Splits in the Split-Biquaternion Algebra</a>
+<!-- the componentwise characteristic polynomial $p_+p_-$ with $p_\pm=(\lambda-t_\pm)^2+|\vec q_\pm|^2$; a repeated root exactly when one half is scalar or the two spectra meet; every element semisimple; the comparison with the biquaternion cone. -->
+
+<a href="articles_maths/the-reduced-norm-and-non-radiality-in-the-split-biquaternion-algebra.html">The Reduced Norm and Non-Radiality in the Split-Biquaternion Algebra</a>
+<!-- the reduced norm $|Q_+|^2|Q_-|^2$ and the component spectra; a reduced-Non-Regular element has a scalar zero half, hence is Non-Radial; the absence of the mixed sector; the chain of invariants. -->
+
+<a href="articles_maths/the-three-strata-of-the-split-biquaternion-algebra.html">The three strata of the Split-Biquaternion Algebra</a>
+<!-- the three nonempty sectors; the reduced-Regular and Radial stratum; the reduced-Regular and Non-Radial stratum; the reduced-Non-Regular and Non-Radial stratum; the empty fourth sector and its cause. -->
+
+#### Element Representations
+
+<a href="articles_maths/split-biquaternion-linear-representations.html">Split-Biquaternion Linear Representations</a>
+<!-- the algebra and its ground fields; real and split complex representations; the lemma of Schur and intertwiners; the group of invertibles; finite-dimensional representations; the defining representation and its two halves; tensor products; the relation to the representation theory of $\mathbb{B}$. -->
+
+<a href="articles_maths/split-biquaternion-four-vector-element-representation.html">Split-Biquaternion Four-Vector Element Representation</a>
+<!-- the split biquaternion read as its four split complex coefficients; the column and the dual row vector; multiplication in components; the four conjugations in coordinates; the four distinguished subspaces; the norm with its signs; the analogue of the four-vector representation of $\mathbb{B}$. -->
+
+#### Matrix Representations
+
+<a href="articles_maths/m2h-diagonal-representation.html">$M_2(\mathbb{H})$ Diagonal Representation</a>
+<!-- The split-biquaternion algebra is a product of two quaternion algebras, so its faithful model is the diagonal subalgebra of $M_{2}(\mathbb{H})$, and the absence of off-diagonal entries is the whole content of the category. -->
+
+<a href="articles_maths/m2h-diagonal-representation-operators.html">$M_2(\mathbb{H})$ Diagonal Representation : Operators</a>
+<!-- The split biquaternion algebra has one operator family and not two: the left and the right multiplications are two commuting copies of the same diagonal pattern, and the two-sided operators form the product of two quaternionic cones inside the block diagonal part of the ambient. -->
+
+### Topology
+
+<a href="articles_maths/split-biquaternion-topology.html">Split-Biquaternion Topology</a>
+<!-- the topology of the algebra as $\mathbb{R}^8$; contractibility; the unit sphere $S^7$; the null cone and the link it carries; the structure of the group of invertibles and its homotopy; comparison with the topology of $\mathbb{B}$. -->
+
+### Analysis
+
+<a href="articles_maths/split-biquaternion-analysis.html">Split-Biquaternion Analysis</a>
+<!-- the metric structure of $\mathbb{B}^{\mathrm{spl}}$; limits and continuity; the problem of differentiability; the general four-dimensional subspace; the differential operators; the role of the zero divisors; the relation to Fueter and Clifford analysis. -->
+
+<a href="articles_maths/split-biquaternion-regular-functions.html">Split-Biquaternion Regular Functions</a>
+<!-- the Cauchy-Riemann operator on the split biquaternions and its conjugate; regularity and the system of equations; harmonicity and the factorization of the Laplacian; the role of the zero divisors; the relation to the biquaternion regular functions and to the Clifford analysis of Part III. -->
+
+<a href="articles_maths/split-biquaternion-spectral-theory.html">Split-Biquaternion Spectral Theory</a>
+<!-- the spectrum of an element of the split biquaternion algebra; left and right eigenvalues; the Cayley-Hamilton theorem and the trace and determinant functionals; the eigenspaces and their dimensions; the resolvent and the spectral radius; the relation to the biquaternion spectral theory and to the two halves. -->
+
+<a href="articles_maths/fueter-theory-for-split-biquaternions.html">Fueter Theory for Split-Biquaternions</a>
+<!-- the Fueter operator in the split biquaternion setting; the Fueter-regular functions; harmonicity and the mean value property; the axial and slice approach; the power series; the relation to the biquaternion and split quaternion Fueter theories. -->
+
+<a href="articles_maths/split-biquaternion-integration.html">Split-Biquaternion Integration</a>
+<!-- the integral of a split-biquaternion-valued function; integration by parts; the divergence theorem; Green's formulas; the fundamental solution; the Cauchy integral formula and its consequences; the residue theory; the role of the zero divisors; the relation to complex, quaternionic and split complex analysis. -->
+
+<a href="articles_maths/split-biquaternion-exponential-and-lie-group-structure.html">Split-Biquaternion Exponential and Lie Group Structure</a>
+<!-- the algebra as a Lie algebra and its two halves; the exponential and its closed form; the group of invertibles and the norm-one group; the hyperbolic and elliptic subgroups; the exponential parametrisation; comparison with the biquaternion case. -->
+
+<a href="articles_maths/split-biquaternion-elementary-functions.html">Split-Biquaternion Elementary Functions</a>
+<!-- the exponential; trigonometric and hyperbolic functions; the logarithm; power functions; relations to the quaternion and split complex cases; non-commutativity and the one-variable case; the summary of formulas; comparison with the biquaternion case. -->
+
+<a href="articles_maths/split-biquaternion-higher-special-functions.html">Split-Biquaternion Higher Special Functions</a>
+<!-- Bessel functions; orthogonal polynomials; the hypergeometric function; the Gamma function; the zeta function; the special functions from the analysis; the general principle. -->
+
+<a href="articles_maths/split-biquaternion-discrete-harmonic-analysis.html">Split-Biquaternion Discrete Harmonic Analysis</a>
+<!-- the Fourier kernel; the discrete transform pair; factorization into complex Fourier transforms; the convolution theorem; the vanishing-norm issue; the two-dimensional transform; higher-dimensional transforms. -->
+
+<a href="articles_maths/split-biquaternion-continuous-harmonic-analysis.html">Split-Biquaternion Continuous Harmonic Analysis</a>
+<!-- the Fourier kernel; the continuous transform pair; factorization into quaternion and complex Fourier transforms; the convolution theorem; the relation to the differential operators; the vanishing-norm issue; the relation to the discrete transform. -->
+
+### Geometry
+
+<a href="articles_maths/split-biquaternion-null-quadric-and-projective-geometry.html">Split-Biquaternion Null Quadric and Projective Geometry</a>
+<!-- the null cone and the rank-one description; the Segre embedding and the projective null quadric; the relation to the projective geometry of $\mathbb{B}$ and to the Lorentzian geometry of Part IV. The split biquaternion norm and its polarisation are a form and a distance and belong to *Split-Biquaternion Norm and Invertibility*. -->
+
+<a href="articles_maths/split-biquaternion-rotations-and-the-lorentz-group.html">Split-Biquaternion Rotations and the Lorentz Group</a>
+<!-- the split biquaternions as the algebra of the Lorentz groups $SO(3,1)$ and $SO(2,2)$; the unit sphere as a hyperboloid of one sheet on which the induced form is Lorentzian, and its two rulings; the three types of one-parameter subgroup, elliptic, hyperbolic and parabolic, and their fixed points on the null cone; the realisation of the hyperbolic and the elliptic one-parameter subgroups, and the separation of the two because the form is indefinite; the relation to the split-complex hyperbolic rotations and to the biquaternion treatment; the comparison with the quaternion sphere $S^3$, and how the zero divisors and the non-compactness replace the compact case. -->
+
+<a href="articles_maths/split-biquaternion-automorphisms-and-derivations.html">Split-Biquaternion Automorphisms and Derivations</a>
+<!-- the automorphisms of the algebra over $\mathbb{R}$ and over the split complex algebra; the derivations; the inner and outer automorphisms; the contrast with the biquaternion case, where the automorphism group is the projective Lorentz group; the Lie algebra statement. -->
+
+<a href="articles_maths/split-biquaternions-and-hyperbolic-geometry.html">Split-Biquaternions and Hyperbolic Geometry</a>
+<!-- the model of hyperbolic three-space on the split-biquaternions of unit norm; the relation to the split-biquaternion rotations and the Lorentz group of this system and to the hyperbolic geometry of Part IV. -->
+
+<a href="articles_maths/split-biquaternion-geometry.html">Split-Biquaternion Geometry</a>
+<!-- split-biquaternion geometry and its properties; the relation to the split-biquaternion algebra and to the split-biquaternion rotations and the Lorentz group of this system; the relation to the Lorentzian geometry of Part IV. -->
+
+#### Fractal Geometry
+
+<a href="articles_maths/the-split-biquaternion-quadratic-family.html">The Split-Biquaternion Quadratic Family</a>
+<!-- the iteration of $z\mapsto z^2+c$ in the split-biquaternion algebra; the two inequivalent readings of the square and the failure of a single escape radius in the indefinite metric; the comparison with the biquaternion case, whose dynamics is read through the matrix model while the split case decomposes along its own idempotents; the statement that this family is the least developed of the eight and that the article records the open questions. -->
+
+<a href="articles_maths/the-split-biquaternion-julia-sets.html">The Split-Biquaternion Julia Sets</a>
+<!-- the Fatou and the Julia sets of a split-biquaternion polynomial, defined off the null cone; the reduction by the idempotents to a pair of iterations in the Clifford algebra of the split biquaternions, and the two-dimensional pictures each produces; the slices and the standing warning that the picture depends on the slice; the comparison with the biquaternion Julia sets of the neighbouring category. -->
+
+<a href="articles_maths/the-clifford-decomposition-of-the-split-biquaternion-fractals.html">The Clifford Decomposition of the Split-Biquaternion Fractals</a>
+<!-- the realisation of the split biquaternions as a Clifford algebra and the splitting into two copies it gives; the decomposition of a split-biquaternion fractal into the two Clifford components and the reconstruction of the whole from them; the volume element and the grading it defines, and the two fractals the two signs produce; the relation to *Complex Split Biquaternions and the Clifford Algebra $Cl(3)$* and to the split bioctonions of the octonion category. -->
+
+<a href="articles_maths/the-split-biquaternion-iterated-function-systems.html">The Split-Biquaternion Iterated Function Systems</a>
+<!-- the contractions of the split-biquaternion algebra in the indefinite metric and the self-similar sets they produce; the systems compatible with the Clifford splitting, whose attractors are the union of two Clifford attractors; the failure of the open set condition at the null cone and the self-similar sets that meet it; the comparison with the biquaternion and the split-quaternion systems. -->
+
+<div id="matrix-algebras-r"></div>
+
+## The Matrix Algebras $M_n(\mathbb{R})$
+
+<!-- the real matrices before the complex ones: the same spine, over the base field where the involution does not produce a positive definite form and where the antisymmetric half is a Lie algebra. Two things exist here and nowhere over $\mathbb{C}$: exactly two conjugacy classes of involutions of the first kind, the transpose and the symplectic, whose fixed spaces have the same dimension $n(n+1)/2$ but one is a Jordan algebra and the other a Lie algebra; and a spectrum that is not contained in the base field, so the Jordan form carries rotation blocks and $\mathrm{GL}_n(\mathbb{R})$ has two components. The trace form is indefinite, of inertia $(n(n+1)/2,\,n(n-1)/2)$, so no form of this algebra is both invariant and definite. The entries marked NEW are planned and not yet written; each becomes an anchor line with its own comment when the article exists. -->
+
+### Algebra
+
+#### The Algebra
+
+<a href="articles_maths/the-matrix-algebra-mnr.html">The Matrix Algebra $M_n(\mathbb{R})$</a>
+<!-- the algebra $M_n(\mathbb{R})$, the matrix units and the product rule, the trace and the determinant; the centre $\mathbb{R}I$ and the simplicity; the real dimension $n^{2}$; the two connected components of the group of invertibles, cut by the sign of the determinant; the trace form of inertia $(n(n+1)/2,\,n(n-1)/2)$ and the absence of a definite invariant form; the case $n=2$ with $M_2(\mathbb{R})\cong\mathbb{C}$ as a real algebra. -->
+
+<a href="articles_maths/the-split-real-form-mnr-inside-mnc.html">The Split Real Form: $M_n(\mathbb{R})$ inside $M_n(\mathbb{C})$</a>
+<!-- the real matrices as the fixed set of entrywise conjugation and the complex algebra as their complexification; the doubled real dimension and the unchanged rank; the conjugation-stable spectrum and the real Jordan blocks; the two real forms, the split $M_n(\mathbb{R})$ and the quaternionic $M_{n/2}(\mathbb{H})$, told apart by their idempotents; the real part of the Hermitian form and its orthogonal real and imaginary subspaces; the split-quaternion and quaternion pair at $n=2$. -->
+
+<a href="articles_maths/the-element-rank-trace-determinant-characteristic-polynomial-over-r.html">The Element: Rank, Trace, Determinant, Characteristic Polynomial over $\mathbb{R}$</a>
+<!-- the rank as the dimension of the image and the strata of dimension $r(2n-r)$ with codimension $(n-r)^{2}$; the trace as the only invariant linear functional and the determinant with the sign that cuts the group of invertibles; the real characteristic polynomial, its two coefficients and the elementary symmetric functions; real roots giving invariant lines and conjugate pairs giving invariant planes with rotation blocks; Cayley–Hamilton over $\mathbb{R}$; the nilpotents of type $(2,1)$ and $(3)$ at $n=3$, which share $t^{3}$ and differ in rank. -->
+
+<a href="articles_maths/the-elementary-symmetric-functions-and-the-real-characteristic-polynomial.html">The Elementary Symmetric Functions and the Real Characteristic Polynomial</a>
+<!-- the sum of the principal $k\times k$ minors and its identification with the elementary symmetric functions of the eigenvalues; the expansion $\det(\mathrm{I}+tA)=\sum_ke_kt^{k}$ proved by the Leibniz rule, and its rescaled form as the characteristic polynomial; the invariance across $AB$ and $BA$; Newton identities and the power sums; the reality of the coefficients and the negative determinant that forces a negative real eigenvalue; the invariant ring of degrees summing to $n(n+1)/2$; Jacobi formula and $\det e^{A}=e^{\operatorname{tr}A}$. -->
+
+<a href="articles_maths/the-minimal-polynomial-over-r-and-the-real-jordan-form.html">The Minimal Polynomial over $\mathbb{R}$ and the Real Jordan Form</a>
+<!-- the annihilator and its monic generator, of degree at most $n$ by Cayley–Hamilton; the roots of the minimal and the characteristic polynomial and the exponents as the largest block sizes; the irreducible factors over $\mathbb{R}$ as linear or quadratic; the real Jordan form as blocks $J_d(\lambda)$ and rotation blocks $R_d(a,b)$, with uniqueness; the centraliser as the sum of squares of the conjugate partition; the companion matrix and the rational canonical form. -->
+
+<a href="articles_maths/the-ideals-the-centre-and-the-simplicity-of-mnr.html">The Ideals, the Centre and the Simplicity of $M_n(\mathbb{R})$</a>
+<!-- the two-sided ideals as only $0$ and the algebra, proved from the matrix units; the centre $\mathbb{R}\mathrm{I}$ and the central simplicity; the right ideals as images into a subspace and the left ideals as kernels containing one; the minimal ideals as the rows and the columns; every automorphism inner and every derivation inner, with $\dim\operatorname{Der}=n^{2}-1$; the contrast with the triangular algebra and its radical. -->
+
+#### Involutions, Flags, and the Decompositions
+
+<a href="articles_maths/the-involutions-of-the-first-kind-transpose-and-symplectic.html">The Involutions of the First Kind: Transpose and Symplectic</a>
+<!-- the definition of an involution of the first kind and its description by a nondegenerate form; the symmetric and the alternating case, giving the transpose type and the symplectic type $\sigma_J(X)=-JX^{\mathsf T}J^{-1}$ for even $n$; the fixed spaces of dimension $n(n+1)/2$ and $n(n-1)/2$; the sign in the product rule, which makes one fixed space a Jordan algebra and the other a Lie algebra; the trace form definite on one and indefinite on the other; the inertia that complexification destroys. -->
+
+<a href="articles_maths/the-two-halves-symmetric-and-antisymmetric.html">The Two Halves: Symmetric and Antisymmetric</a>
+<!-- the $+1$ and $-1$ eigenspaces of the transpose, $\operatorname{Sym}_n$ and $\operatorname{Skew}_n$, of dimensions $n(n+1)/2$ and $n(n-1)/2$; the anticommutator closed on the symmetric half and the commutator closed on the antisymmetric half; the failure of either half to be closed under the product, since $SS\nsubseteq S$ and $SK\nsubseteq K$; the two halves as a jordan algebra and a lie algebra, and the involution that exchanges the two readings. -->
+
+<a href="articles_maths/the-two-classes-compared-sym-n-and-sp-n-have-the-same-dimension.html">The Two Classes Compared: $\operatorname{Sym}_n$ and $\mathfrak{sp}_n$ Have the Same Dimension</a>
+<!-- the transpose and the symplectic map $\sigma(X)=-JX^{\mathsf T}J^{-1}$ as two involutions of the first kind fixing spaces of the same dimension $n(n+1)/2$; the fixed spaces measured at dimensions $3,10,21$ for $n=2,4,6$; the bracket closed on the symplectic space in $100$ of $100$ random pairs and on $\operatorname{Sym}_n$ in $0$ of $100$; the jordan algebra against the lie algebra, the theorem that no linear isomorphism carries one product to the other, and the inertia refinement that separates the orthogonal classes over $\mathbb{R}$ alone. -->
+
+<a href="articles_maths/the-fine-decomposition-against-the-diagonal-over-r.html">The Fine Decomposition against the Diagonal over $\mathbb{R}$</a>
+<!-- the diagonal subalgebra and the coordinate lines cutting $M_n(\mathbb{R})$ into $n$ diagonal pieces and $n(n-1)$ off-diagonal ones of dimension one; the multiplication rule $E_{ij}E_{kl}=\delta_{jk}E_{il}$ read on the coordinate units; the comparison with the symmetric and antisymmetric split, which is coarser and groups the pieces in pairs; the dimensions $n$ against $n(n-1)$ and the two ranks read on the cut. -->
+
+<a href="articles_maths/the-two-halves-as-orthogonal-complements-for-the-trace-form.html">The Two Halves as Orthogonal Complements for the Trace Form</a>
+<!-- the trace form as nondegenerate of inertia $(n(n+1)/2,n(n-1)/2)$, positive definite on $\operatorname{Sym}_n$ and negative definite on $\operatorname{Skew}_n$, with the two halves mutually orthogonal; the proof that the orthogonal complement of each half is the other; the duality this induces between the halves and its consequence for the projections $\pi_{\pm}$, measured as $(3,1),(6,3),(10,6)$ at $n=2,3,4$. -->
+
+<a href="articles_maths/the-triangular-decomposition-h-n-plus-n-minus-of-mnr.html">The Triangular Decomposition $h\oplus n_+\oplus n_-$ of $M_n(\mathbb{R})$</a>
+<!-- the split of $M_n(\mathbb{R})$ into the diagonal $h$, the strictly upper part $n_+$ and the strictly lower part $n_-$, of dimensions $n$, $n(n-1)/2$ and $n(n-1)/2$ summing to $n^{2}$; the bracket rules $[h,n_+]\subseteq n_+$, $[n_+,n_+]\subseteq n_+$ and $[n_+,n_-]\subseteq h$; the two nilpotent subalgebras and the borel $h\oplus n_+$ of dimension $n(n+1)/2$; the orthogonality of the pieces for the trace form, which holds for $n_+$ against $n_-$ only. -->
+
+<a href="articles_maths/utn-as-the-complement-of-the-antisymmetric-part.html">$UT_n$ as the Complement of the Antisymmetric Part</a>
+<!-- the upper triangular algebra as a complement of $\operatorname{Skew}_n$ of dimension $n(n+1)/2$, the same as $\operatorname{Sym}_n$; the direct sum $M_n(\mathbb{R})=UT_n\oplus\operatorname{Skew}_n$ and the projection onto $UT_n$ along the antisymmetric part; the comparison of the two complements, one a subalgebra and one not, with equal dimension and different products; the failure of $UT_n$ to be orthogonal to $\operatorname{Skew}_n$ for the trace form, and what that failure measures. -->
+
+<a href="articles_maths/symmetric-pairs-and-cartan-pairs-the-reductivity-criterion-over-r.html">Symmetric Pairs and Cartan Pairs: the Reductivity Criterion over $\mathbb{R}$</a>
+<!-- an involution of a lie algebra splitting it into a fixed part and an anti-fixed part with the bracket rules $[\mathfrak{k},\mathfrak{k}]\subseteq\mathfrak{k}$, $[\mathfrak{k},\mathfrak{p}]\subseteq\mathfrak{p}$ and $[\mathfrak{p},\mathfrak{p}]\subseteq\mathfrak{k}$; the involution $\theta(X)=-X^{\mathsf T}$ of $\mathfrak{gl}_n(\mathbb{R})$ giving $\mathfrak{k}=\mathfrak{so}(n)$ and $\mathfrak{p}=\operatorname{Sym}_n$; the reductivity criterion read on the trace form, with the dimensions $n(n-1)/2$ and $n(n+1)/2$; the two other real pairs, $\mathfrak{sl}_n(\mathbb{R})$ and the split form. -->
+
+#### The Product on the Two Halves
+
+<a href="articles_maths/the-symmetric-and-antisymmetric-parts-of-a-product.html">The Symmetric and Antisymmetric Parts of a Product</a>
+<!-- the two formulas for the halves of a product $AB$ with $A=S+K$ and $B=S'+K'$; the four contributions to the symmetric part and the four to the antisymmetric part, with brackets and anticommutators exchanged; the trace identity $\operatorname{tr}(AB)=\operatorname{tr}(SS')+\operatorname{tr}(KK')$; the commutation of the projections with the product only for commuting factors, verified on random elements at $n=2,3,4,6$. -->
+
+<a href="articles_maths/the-four-multiplication-tables-ss-sk-ks-kk-over-r.html">The Four Multiplication Tables over $\mathbb{R}$: $SS$, $SK$, $KS$, $KK$</a>
+<!-- the four products of the two halves, $SS'$, $SK$, $KS$ and $KK'$, each split into a symmetric and an antisymmetric part; in $SS'$ the symmetric part is the anticommutator and the antisymmetric part the commutator, and in $KK'$ the same two formulas with $K^{2}=-KK^{\mathsf T}$ symmetric and negative semidefinite in $300$ of $300$ samples; in the mixed product the bracket appears in the symmetric half; the trace form seeing only the like pairings, positive on $S$ and negative on $K$; and the failure of all three tables to stay inside a half, with $K\cdot K$ an equality only from $n=3$. -->
+
+<a href="articles_maths/the-jordan-algebra-sym-n-r.html">The Jordan Algebra $\operatorname{Sym}_n(\mathbb{R})$</a>
+<!-- the symmetric half with $X\circ Y=\tfrac12(XY+YX)$ as a unital commutative algebra of dimension $n(n+1)/2$; the jordan identity, verified on $300$ pairs, and the failure of associativity with an explicit triple at $n=2$; the squares as the positive semidefinite cone, so the algebra is formally real; the trace form as an associative form, so left multiplications are self-adjoint; the idempotents as orthogonal projections and the peirce dimensions; the determinant as the generic norm, not multiplicative for $\circ$; the automorphisms as orthogonal conjugations and the derivations as brackets by antisymmetric matrices. -->
+
+<a href="articles_maths/the-lie-algebra-skew-n-and-so-n-over-r.html">The Lie Algebra $\operatorname{Skew}_n\cong\mathfrak{so}(n)$ over $\mathbb{R}$</a>
+<!-- the antisymmetric half under the commutator as the lie algebra of $\mathrm{O}(n)$ and $\mathrm{SO}(n)$; the closure, the jacobi identity and the bracket as the derivative of the conjugation; the dimension $n(n-1)/2$, the basis $E_{ij}-E_{ji}$ and the structure constants; the derived algebra equal to the whole algebra for $n\ge3$ and zero at $n=2$, and the vanishing centre; the killing form $(n-2)\operatorname{tr}(XY)$ with eigenvalues $-2(n-2)$, so the algebra is compact; the cases $n=2$, $n=3$ with the cross product and $n=4$ with $\mathfrak{so}(3)\oplus\mathfrak{so}(3)$; the exponential onto $\mathrm{SO}(n)$. -->
+
+<a href="articles_maths/the-derivation-commutator-and-its-anti-self-adjointness-for-the-trace-form-over-r.html">The Derivation $X\mapsto[A,X]$ and Its Anti-Self-Adjointness for the Trace Form over $\mathbb{R}$</a>
+<!-- the maps $D_A(X)=[A,X]$, the leibniz rule and the fact that every derivation of $M_n(\mathbb{R})$ is inner, so that the derivation algebra is $\mathfrak{sl}_n(\mathbb{R})$ of dimension $n^{2}-1$ with kernel $\mathbb{R}\mathrm{I}$; the anti-self-adjointness of every derivation for the trace form, which holds for no other nondegenerate form; the hilbert–schmidt criterion, where the sum vanishes exactly when $A+A^{\mathsf T}$ is a scalar and the difference exactly when $A-A^{\mathsf T}$ is one; the two halves acting on each other, the antisymmetric half differentiating the jordan algebra and the symmetric half the lie algebra; and the exponential of a derivation as the conjugation by $e^{A}$. -->
+
+<a href="articles_maths/the-antisymmetric-part-inside-utn-the-radical-as-the-commutator-over-r.html">The Antisymmetric Part inside $UT_n$: the Radical as the Commutator over $\mathbb{R}$</a>
+<!-- the vanishing of $UT_n\cap\operatorname{Skew}_n$, so that $M_n=UT_n\oplus\operatorname{Skew}_n$ and the antisymmetric part of an upper triangular matrix is never triangular; the projection $\pi_-$ onto the antisymmetric half as onto with kernel $h$; the trace form on $UT_n$ as depending only on the diagonal, of rank $n$ and radical $n_+$ of dimension $n(n-1)/2$; the theorem that this radical is the commutator subalgebra $[UT_n,UT_n]$, an ideal and nilpotent of index $n$; the derived series with $\dim n_+^{(2)}=(n-1)(n-2)/2$ and length $\lceil\log_2n\rceil$; and the two complementary splittings of $M_n$ compared. -->
+
+<a href="articles_maths/utn-as-a-linear-model-of-sym-n-same-space-wrong-product-over-r.html">$UT_n$ as a Linear Model of $\operatorname{Sym}_n$ over $\mathbb{R}$: Same Space, Wrong Product</a>
+<!-- The symmetrisation map carries $UT_n$ isomorphically onto $\operatorname{Sym}_n$ as a vector space, both of dimension $n(n+1)/2$, but it carries the associative product of the triangular algebra to nothing resembling the Jordan product, and no linear isomorphism can do better, because $UT_n$ has nonzero nilpotent elements and $\operatorname{Sym}_n$ has none. -->
+
+#### The Forms
+
+<a href="articles_maths/the-trace-form-and-its-indefinite-inertia.html">The Trace Form and Its Indefinite Inertia</a>
+<!-- the form $\operatorname{tr}(XY)$ as symmetric and nondegenerate, with inertia $\bigl(n(n+1)/2,\,n(n-1)/2\bigr)$ measured as $(3,1),(6,3),(10,6),(15,10)$ at $n=2,3,4,5$; the two halves as the positive and negative definite parts; invariance under conjugation and the induced adjoint anti-invariance; the isotropic cone and the absence of any definite invariant form on $M_n(\mathbb{R})$, with the contrast to $\operatorname{tr}(A^{*}B)$ over $\mathbb{C}$. -->
+
+<a href="articles_maths/the-hilbert-schmidt-form-definite-but-not-invariant.html">The Hilbert–Schmidt Form: Definite but Not Invariant</a>
+<!-- the form $\operatorname{tr}(X^{\mathsf T}Y)$ as a positive definite inner product making $M_n(\mathbb{R})$ euclidean of dimension $n^{2}$; the failure of invariance, with the ratio $\langle AX,AY\rangle/\langle X,Y\rangle$ constant only for orthogonal $A$; the adjoint of left multiplication computed for it, $X\mapsto A^{\mathsf T}X$; the representation-theoretic reading: the definite form is invariant under $\mathrm{O}(n)$ and not under the algebra. -->
+
+<a href="articles_maths/the-killing-form-its-radical-and-the-centre-of-gl-n-r.html">The Killing Form, Its Radical and the Centre of $\mathfrak{gl}_n(\mathbb{R})$</a>
+<!-- the killing form $\operatorname{K}(X,Y)=2n\operatorname{tr}(XY)-2\operatorname{tr}(X)\operatorname{tr}(Y)$ of $\mathfrak{gl}_n(\mathbb{R})$; its radical equal to the centre $\mathbb{R}\mathrm{I}$ and its restriction to $\mathfrak{sl}_n(\mathbb{R})$ equal to $2n$ times the trace form, of inertia $\bigl(n(n+1)/2-1,\,n(n-1)/2\bigr)$ measured as $(2,1),(5,3),(9,6)$ at $n=2,3,4$; the killing form on $\mathfrak{so}(n)$, negative definite with eigenvalues $-2,-2,-2$ at $n=3$ and $-4$ six times at $n=4$, and vanishing at $n=2$. -->
+
+<a href="articles_maths/the-four-forms-and-their-algebraic-norms-over-r.html">The Four Forms and Their Algebraic Norms over $\mathbb{R}$</a>
+<!-- the trace form, the hilbert–schmidt form, the killing form and the determinant as the four canonical objects on $M_n(\mathbb{R})$; which of them are quadratic, which invariant, and which multiplicative; the algebraic norms attached to each and the failure of all but the determinant to be multiplicative; the comparison with the complex case, where the hermitian form is both definite and invariant. -->
+
+#### The Idempotents and the Peirce Decomposition
+
+<a href="articles_maths/lagrange-idempotents-of-a-real-matrix-with-simple-real-spectrum.html">Lagrange Idempotents of a Real Matrix with Simple Real Spectrum</a>
+<!-- the $n$ canonical idempotents $P_k=\prod_{l\ne k}(A-\lambda_l\mathrm{I})/(\lambda_k-\lambda_l)$ of a real matrix with $n$ distinct real eigenvalues; the identities $P_kP_l=\delta_{kl}P_k$, $\sum_kP_k=\mathrm{I}$ and $A=\sum_k\lambda_kP_k$; the idempotents as the spectral projections and their lagrange interpolation reading; the failure of the construction at a repeated or a nonreal eigenvalue, and the two-conjugate-pair replacement. -->
+
+<a href="articles_maths/the-peirce-decomposition-in-n-dimensions-over-r.html">The Peirce Decomposition in $n$ Dimensions over $\mathbb{R}$</a>
+<!-- a frame of $n$ orthogonal idempotents cutting $M_n(\mathbb{R})$ into the $n^{2}$ corners $A_{kl}=P_kM_n(\mathbb{R})P_l$ of dimension $r_kr_l$; the multiplication rule $A_{kl}A_{lm}\subseteq A_{km}$ with $A_{kl}A_{mn}=0$ for $l\ne m$; the diagonal corners as the endomorphism algebras $M_{r_k}(\mathbb{R})$ and the off-diagonal ones as the homomorphism spaces; the abstract peirce identities verified on random elements. -->
+
+<a href="articles_maths/the-peirce-basis-and-the-corners-over-r.html">The Peirce Basis and the Corners over $\mathbb{R}$</a>
+<!-- a real frame cutting $M_n(\mathbb{R})$ into $n^{2}$ corners that multiply by the matrix-unit table; the matrix units $E_{kl}$ of a frame, their product rule and the dimension $r_kr_l$ of each corner; the residual frame group, conjugation by an invertible real matrix, and the dimension $n^{2}-n$ of the frame variety; the systems of matrix units of the real algebra and the reconstruction of the algebra from one of them. -->
+
+<a href="articles_maths/the-peirce-decomposition-of-sym-n-r-as-a-jordan-algebra.html">The Peirce Decomposition of $\operatorname{Sym}_n(\mathbb{R})$ as a Jordan Algebra</a>
+<!-- a real orthogonal projection $E$ cutting $\operatorname{Sym}_n$ into three peirce spaces of dimensions $r(r+1)/2$, $r(n-r)$ and $(n-r)(n-r+1)/2$, summing to $n(n+1)/2$; the jordan product $\tfrac12(XY+YX)$ and its peirce rules $V_{ii}\circ V_{ii}\subseteq V_{ii}$, $V_{ii}\circ V_{ij}\subseteq V_{ij}$ and $V_{ij}\circ V_{ij}\subseteq V_{ii}+V_{jj}$; the formally real structure and the cone as the set of squares; the case $r=1$ written explicitly. -->
+
+<a href="articles_maths/the-peirce-decomposition-and-the-two-halves-over-r.html">The Peirce Decomposition and the Two Halves over $\mathbb{R}$</a>
+<!-- the transpose sending the corner $A_{kl}$ onto $A_{lk}$, so each corner pair splits into a symmetric and an antisymmetric part of equal dimension; the grading of the two halves of $M_n(\mathbb{R})$ by the frame; the corners as the graded pieces and the two projections $\pi_{\pm}$ read on each pair; the conservation of the dimension count $n(n+1)/2$ and $n(n-1)/2$. -->
+
+<a href="articles_maths/spinors-as-peirce-coordinates-over-the-reals.html">Spinors as Peirce Coordinates over the Reals</a>
+<!-- the off-diagonal peirce coordinates of a real matrix as maps between the lines of a frame; the case $n=2$ where the two off-diagonal coordinates are a pair of real numbers exchanged by the transpose; the action of the frame group on the pair and the two invariants; the comparison with the complex case, where the pair is a spinor and its conjugate, and the limit of the real reading. -->
+
+<a href="articles_maths/the-peirce-decomposition-and-the-corner-recursion-of-mnr.html">The Peirce Decomposition and the Corner Recursion of $M_n(\mathbb{R})$</a>
+<!-- one real idempotent of rank $r$ cutting $M_n(\mathbb{R})$ into four corners of dimensions $r^{2}$, $r(n-r)$, $(n-r)r$ and $(n-r)^{2}$; the recursion that the corner algebra contains $M_r(\mathbb{R})$ and $M_{n-r}(\mathbb{R})$ with two bimodules between them; the peirce rules $x_{ij}x_{kl}=\delta_{jk}x_{il}$ for $i,j,k,l\in\{1,2\}$; the descent to $r=1$ and the recovery of the full frame by iteration, with the dimension count verified. -->
+
+<a href="articles_maths/the-frame-the-simple-nilpotents-and-the-real-frame-group-of-mnr.html">The Frame, the Simple Nilpotents and the Real Frame Group of $M_n(\mathbb{R})$</a>
+<!-- a complete real frame carrying $N=\sum_kc_kE_{k,k+1}$ with all $c_k\ne0$, the simple nilpotents, whose coefficients live in $n-1$ copies of $\mathbb{R}^{\times}$; the frame group of the frame, the diagonal rescalings and the space of frames with $2^{n-1}$ components; the relations $NE_{k,k+1}=0$ and $E_{k,k+1}N$ between the nilpotent and the idempotents; the canonical form of the pair and the checks at $n=3,4$. -->
+
+#### The Spectrum
+
+<a href="articles_maths/the-real-spectrum-real-roots-and-conjugate-pairs.html">The Real Spectrum: Real Roots and Conjugate Pairs</a>
+<!-- the spectrum of a real matrix as stable under conjugation, a union of $r$ real points and $s$ conjugate pairs with $r+2s=n$; the consequences for the trace, the determinant and the sign of the discriminant; the generalised eigenspaces of a conjugate pair and the real invariant subspaces they span; the counts at $n=2,3$ and the failure of the count to determine the spectrum. -->
+
+<a href="articles_maths/the-discriminant-and-the-spectral-strata-of-a-real-matrix.html">The Discriminant and the Spectral Strata of a Real Matrix</a>
+<!-- the discriminant of the characteristic polynomial as one real polynomial in the entries whose zero set is exactly the matrices with a repeated eigenvalue; the stratification of the complement by the number of real roots; the sign of the discriminant as constant on each connected region and its jump across the wall; the strata at $n=2$ and $n=3$ and the two types of collision, real and complex. -->
+
+<a href="articles_maths/the-real-jordan-form-and-the-rotation-blocks.html">The Real Jordan Form and the Rotation Blocks</a>
+<!-- the real jordan form with one block per conjugate pair, built from the matrix of multiplication by $a+bi$ on $\mathbb{C}=\mathbb{R}^{2}$ with the identity in the superdiagonal position; the block $C(a,b)=\begin{pmatrix}a&-b\\ b&a\end{pmatrix}$ and its $2\times2$ jordan copies; the uniqueness of the form up to order and the size of the blocks; the verification that the block form is a rotation composed with a dilation and that its square reproduces the complex jordan block. -->
+
+<a href="articles_maths/normal-matrices-over-r-and-the-orthogonal-spectral-theorem.html">Normal Matrices over $\mathbb{R}$ and the Orthogonal Spectral Theorem</a>
+<!-- normality, $AA^{\mathsf T}=A^{\mathsf T}A$, as the exact condition for orthogonal block diagonalisation with $2\times2$ rotation blocks for the conjugate pairs; the proof by the invariant subspaces of $A$ and $A^{\mathsf T}$; the three special cases, symmetric, antisymmetric and orthogonal, as the three ways of choosing the blocks; the dimension count of the normal variety and the failure of normality for a general real matrix. -->
+
+<a href="articles_maths/the-spectral-theorem-the-symmetric-case.html">The Spectral Theorem: the Symmetric Case</a>
+<!-- every real symmetric matrix as $S=Q\Lambda Q^{\mathsf T}$ with $Q$ orthogonal and $\Lambda$ real diagonal, with an orthonormal basis of real eigenvectors; the proof by the real schur form, where symmetry forces every rotation block to be a scalar; the variational reading through the rayleigh quotient and the min-max characterisation; the spectral projections and the peirce idempotents of the symmetric algebra. -->
+
+<a href="articles_maths/the-spectral-theorem-the-antisymmetric-case-and-the-purely-imaginary-spectrum.html">The Spectral Theorem: the Antisymmetric Case and the Purely Imaginary Spectrum</a>
+<!-- every real antisymmetric matrix as a direct sum of planar rotations together with zeros, with a purely imaginary spectrum; the parity argument forcing a zero block at odd $n$; the canonical form $Q\,\mathrm{diag}(0,\dots,0,\theta_1J,\dots,\theta_mJ)\,Q^{\mathsf T}$ and the angles defined up to order and sign; the pfaffian at even $n$ and the determinant as a square. -->
+
+#### The Exponential, the Rotor and the Polar Decomposition
+
+<a href="articles_maths/the-exponential-of-a-real-matrix-and-its-image.html">The Exponential of a Real Matrix and Its Image</a>
+<!-- the exponential series as convergent everywhere with image inside the component of positive determinant; the strictness of the containment, with a positive-determinant matrix that is not an exponential; the criterion $\det e^{X}=e^{\operatorname{tr}X}$ and the two obstructions, the sign of the determinant and the negative real eigenvalue; the image described block by block through the real jordan form. -->
+
+<a href="articles_maths/the-two-components-of-glnr-and-the-failure-of-the-exponential.html">The Two Components of $\mathrm{GL}_n(\mathbb{R})$ and the Failure of the Exponential</a>
+<!-- the group of invertibles as having exactly two components cut by the sign of the determinant; the failure of surjectivity onto the positive component, with $A=\begin{pmatrix}-1&1\\ 0&-1\end{pmatrix}$ of determinant $1$ and no real logarithm, since $X$ commutes with $e^{X}$ forces $X=a\mathrm{I}+bN$ and then $e^{a}=-1$; the criterion for a real logarithm and the correction by a product of two exponentials. -->
+
+<a href="articles_maths/the-exponential-of-the-antisymmetric-part-one-parameter-rotations.html">The Exponential of the Antisymmetric Part: One-Parameter Rotations</a>
+<!-- the exponential of an antisymmetric matrix as a rotation and every rotation as such an exponential; the non-injectivity with angles defined modulo $2\pi$ and the rotation by $\pi$ having two preimages; the planar block $e^{\theta J_2}$ and the assembly of the blocks; the one-parameter subgroups $t\mapsto e^{tK}$ and the periodicity of their images. -->
+
+<a href="articles_maths/the-rotor-as-a-square-root-of-a-rotation-spin-n-to-so-n.html">The Rotor as a Square Root of a Rotation: $\mathrm{Spin}(n)\to\mathrm{SO}(n)$</a>
+<!-- a rotation as the sandwich $X\mapsto RXR^{-1}$ of a rotor by itself, with the rotor defined only up to sign; the even part of the clifford algebra and its two-to-one cover of $\mathrm{SO}(n)$, with kernel $\{1,-1\}$; the cases $n=2$ as unit complex numbers and $n=3$ as unit quaternions; the square root of a rotation and the absence of a continuous choice of square root around a full turn, which is the fundamental group. -->
+
+<a href="articles_maths/rotors-acting-on-the-bivector-space-the-adjoint-action.html">Rotors Acting on the Bivector Space: the Adjoint Action</a>
+<!-- a rotor acting on the antisymmetric half by conjugation, with the half as the bivector space of dimension $\binom{n}{2}$; the orthogonality of the conjugation for the trace form restricted to the half and the weights given by sums and differences of the rotation angles; the case $n=3$ where the half is three-dimensional and the action is the adjoint action of $\mathrm{SO}(3)$; the decomposition into planes and the invariant two-forms. -->
+
+<a href="articles_maths/simple-and-non-simple-rotations-one-angle-at-n-le-3-floor-n-2-planes-at-n-ge-4.html">Simple and Non-Simple Rotations: One Angle at $n\le3$, $\lfloor n/2\rfloor$ Planes at $n\ge4$</a>
+<!-- a rotation as simple when it turns one plane and fixes the orthogonal complement; every rotation simple at $n=2$ and $n=3$ and up to $\lfloor n/2\rfloor$ independent planes from $n=4$; the block form with the angles and the explicit non-simple example at $n=4$; the product of two simple rotations and the isoclinic case where the two angles agree; the parameter count $n(n-1)/2$ against the number of angles. -->
+
+<a href="articles_maths/the-rotor-leaves-mnr-for-cl-n.html">The Rotor Leaves $M_n(\mathbb{R})$ for $Cl(n)$: The Even Subalgebra at Dimension $2^{n-1}$</a>
+<!-- the rotor as an element of a clifford algebra rather than of $M_n(\mathbb{R})$ from the dimension where the even subalgebra outgrows $n^{2}$; the sandwich $X\mapsto RX\widetilde{R}$ landing back in $\mathbb{R}^{n}$ while $R$ itself ceases to be an $n\times n$ matrix; the dimensions of $Cl(n)$ and of its even part against $n^{2}$; the cases $n\le6$, where the rotor is a matrix, and the failure from $n=7$. -->
+
+<a href="articles_maths/the-exponential-of-the-symmetric-part-stretches-and-the-positive-cone.html">The Exponential of the Symmetric Part: Stretches and the Positive Cone</a>
+<!-- the exponential carrying $\operatorname{Sym}_n$ bijectively onto the positive definite cone, by the spectral theorem and the uniqueness of the real logarithm; the diffeomorphism between a linear space and an open convex cone, both of dimension $n(n+1)/2$; the inverse given by the logarithm series and the spectral formula; the monotonicity and the failure of the map to preserve the trace-form metric. -->
+
+<a href="articles_maths/the-polar-decomposition-from-the-two-halves-and-the-sign-of-the-determinant.html">The Polar Decomposition from the Two Halves and the Sign of the Determinant</a>
+<!-- every invertible real matrix as $A=QP$ with $Q$ orthogonal and $P$ positive definite, in exactly one way; the stretch read from the symmetric half and the rotation from what remains; the sign of the determinant carried entirely by $Q$; the uniqueness proof through $A^{\mathsf T}A$ and the continuity of the square root. -->
+
+<a href="articles_maths/the-cartan-decomposition-of-glnr.html">The Cartan Decomposition of $\mathrm{GL}_n(\mathbb{R})$</a>
+<!-- the group as $\mathrm{O}(n)\exp(\operatorname{Sym}_n)$ with the product a diffeomorphism; the polar decomposition read as a statement about a group, a compact subgroup and a linear subspace; the two factors as the eigenspaces of the involution $\Theta(A)=(A^{\mathsf T})^{-1}$; the dimensions $n(n-1)/2$ and $n(n+1)/2$ and the uniqueness of the decomposition. -->
+
+#### The Operators on the Matrix Space
+
+<a href="articles_maths/end-mnr-as-an-algebra-the-regular-representation.html">$\operatorname{End}(M_n(\mathbb{R}))$ as an Algebra: the Regular Representation</a>
+<!-- the operator algebra of dimension $n^{4}$ and its two commuting copies of $M_n(\mathbb{R})$, the left and the right multiplications; the intersection being the scalars and the sum having dimension $2n^{2}-1$; the products of the two copies generating the whole algebra, with the double centraliser theorem stated for this case; the matrix units of the operator algebra. -->
+
+<a href="articles_maths/the-one-sided-operators-over-r.html">The One-Sided Operators over $\mathbb{R}$</a>
+<!-- the operator $X\mapsto AX$ with rank $n$ times the rank of $A$, spectrum equal to that of $A$ repeated $n$ times and adjoint the left multiplication by $A^{\mathsf T}$; the right multiplication and the mirror statements; the two copies of $M_n(\mathbb{R})$ inside the operator algebra and their intersection; the determinant and the trace of the operator as powers of those of $A$. -->
+
+<a href="articles_maths/the-two-sided-operators-and-the-real-segre-cone.html">The Two-Sided Operators and the Real Segre Cone</a>
+<!-- the operator $X\mapsto AXB$ as linear in $X$ and bilinear in the pair, with the set of all such operators a cone of dimension $2n^{2}-1$ inside the $n^{4}$-dimensional space; the three rules, the product $T_{A,B}T_{C,D}=T_{AC,DB}$, the rank $\operatorname{rank}T_{A,B}=(\operatorname{rank}A)(\operatorname{rank}B)$ and the rank-one part as the cone over the real segre variety; the cone as neither a subspace nor convex. -->
+
+<a href="articles_maths/the-length-and-the-two-ranks-over-r.html">The Length and the Two Ranks over $\mathbb{R}$</a>
+<!-- the length of an operator as the least number of two-sided operators summing to it, equal to a rank in the matrix-unit basis; the two ranks of an operator, the rank of the map on $\mathbb{R}^{n^{2}}$ and the length, as the ranks of two matrices differing by a partial transposition; the inequality $\text{length}\ge\operatorname{rank}/n^{2}$ and the examples where equality holds; the measurement at $n=2,3$ on random operators. -->
+
+<a href="articles_maths/the-adjoints-and-the-polar-decomposition-of-an-operator-over-r.html">The Adjoints and the Polar Decomposition of an Operator over $\mathbb{R}$</a>
+<!-- the hilbert–schmidt form on the operator space and the adjoint it defines, with $T_{A,B}^{*}=T_{A^{\mathsf T},B^{\mathsf T}}$; the two different adjoints given by the hilbert–schmidt form and by the trace form, and the invariance of the second; the polar decomposition of an operator through its two factors; the positive operator $T^{*}T$ and the square root of an operator. -->
+
+<a href="articles_maths/the-symmetric-and-antisymmetric-parts-of-the-operator-space-over-r.html">The Symmetric and Antisymmetric Parts of the Operator Space over $\mathbb{R}$</a>
+<!-- the operator space as a matrix algebra of degree $n^{2}$, cut by its own transpose into halves of dimensions $n^{2}(n^{2}+1)/2$ and $n^{2}(n^{2}-1)/2$; the second half as the lie algebra of $\mathrm{O}(n^{2})$; the cut as the hilbert–schmidt adjoint of the preceding article and as the ordinary transpose on this space; the left multiplication and the derivations inside the two halves, and the second involution that exchanges them. -->
+
+### Topology
+
+<a href="articles_maths/the-topology-of-mnr-and-the-sign-of-the-determinant.html">The Topology of $M_n(\mathbb{R})$ and the Sign of the Determinant</a>
+<!-- $M_n(\mathbb{R})$ as a contractible euclidean space of dimension $n^{2}$, with all its topology in the complement of the singular set; the group of invertibles as open and dense with exactly two components cut by the sign of the determinant; the retraction onto $\mathrm{O}(n)$ and the two signs as the two components; the fundamental group $\mathbb{Z}$ at $n=2$ and $\mathbb{Z}/2$ from $n\ge3$; the sign as the only obstruction to a path between invertible matrices. -->
+
+<a href="articles_maths/the-two-halves-and-their-topology-over-r.html">The Two Halves and Their Topology over $\mathbb{R}$</a>
+<!-- both halves as contractible, so the topology sits in their rank strata and in the intersections with the group of invertibles; $\operatorname{Sym}_n$ and $\operatorname{Skew}_n$ as euclidean spaces of dimension $n(n+1)/2$ and $n(n-1)/2$; the positive definite cone inside the symmetric half and the strata of fixed rank, of dimension $r(n-r)+r(r+1)/2$; the antisymmetric case, where the rank is even and the strata are the orbit types; the determinant on the two halves and the symmetrisation map. -->
+
+<a href="articles_maths/the-space-of-idempotents-and-the-real-flag-varieties.html">The Space of Idempotents and the Real Flag Varieties</a>
+<!-- the idempotents of rank $r$ as projections onto $r$-planes, forming a manifold of dimension $2r(n-r)$ that fibres over the Grassmannian of dimension $r(n-r)$ with Levi stabiliser $\mathrm{GL}_r\times\mathrm{GL}_{n-r}$; the frames as complete flags, $\mathrm{GL}_n(\mathbb{R})/B$ of dimension $n(n-1)/2$; the connectedness of the flag variety and of the Grassmannian despite the two components of the group; the $n!$ Schubert cells $\Omega_w$ of dimension $\ell(w)$; the Peirce decomposition as flag coordinates with $A_{kl}=\operatorname{Hom}(V_l,V_k)$ and the product rule as composition. -->
+
+<a href="articles_maths/the-homotopy-of-glnr-and-of-so-n.html">The Homotopy of $\mathrm{GL}_n(\mathbb{R})$ and of $\mathrm{SO}(n)$</a>
+<!-- the polar decomposition as a strong deformation retraction of $\mathrm{GL}_n(\mathbb{R})$ onto $\mathrm{O}(n)$, so the two components are each homotopy equivalent to $\mathrm{SO}(n)$; the fibrations $\mathrm{SO}(n)\to S^{n-1}$ with fibre $\mathrm{SO}(n-1)$ and the resulting $\pi_1=\mathbb{Z}/2$ for $n\ge3$ against $\pi_1=\mathbb{Z}$ at $n=2$, with $\pi_2=0$ and a table of $\pi_3$; the models $\mathrm{SO}(3)=\mathbb{RP}^{3}$ and $\mathrm{SO}(4)=(S^{3}\times S^{3})/(\mathbb{Z}/2)$; the stable range and Bott periodicity of period eight. -->
+
+### Analysis
+
+<a href="articles_maths/the-analysis-on-mnr.html">The Analysis on $M_n(\mathbb{R})$</a>
+<!-- the Hilbert–Schmidt and operator norms, their equivalence and the Banach algebra inequality; the determinant as a polynomial with Jacobi derivative and the inverse as an analytic map with derivative $-X^{-1}HX^{-1}$; the exponential series, its local diffeomorphism property at $0$ and the logarithm of radius one; the dexp series and $\det e^{X}=e^{\operatorname{tr}X}$; the analytic functional calculus with real coefficients and the local square root exactly where no two eigenvalues sum to zero. -->
+
+<a href="articles_maths/the-exponential-and-the-lie-group-structure-of-glnr.html">The Exponential and the Lie Group Structure of $\mathrm{GL}_n(\mathbb{R})$</a>
+<!-- the group as an open subset of the algebra, a Lie group of dimension $n^{2}$ with a single chart; the bracket as the second-order defect $e^{tX}e^{sY}e^{-tX}e^{-sY}=\mathrm{I}+ts[X,Y]+\cdots$; the one-parameter subgroups as exactly $t\mapsto e^{tX}$; the Baker–Campbell–Hausdorff series and the failure of $e^{X}e^{Y}=e^{X+Y}$ at $n=2$ with the entry $2$ against $\cosh1$; a dimension table for $\mathrm{SL}_n$, $\mathrm{O}(n)$, $\mathrm{SO}(n)$ and $UT_n$; the failure of the exponential to be global, and every element of the identity component as a product of at most two exponentials. -->
+
+<a href="articles_maths/the-positive-cone-and-its-boundary-over-r.html">The Positive Cone and Its Boundary over $\mathbb{R}$</a>
+<!-- the open cone of positive definite matrices as a convex cone that is a single congruence orbit, $\mathrm{GL}_n(\mathbb{R})/\mathrm{O}(n)$ of dimension $n(n+1)/2$; the closure as the positive semidefinite cone with the rank strata of dimension $r(n-r)+r(r+1)/2$; the faces $F_U$ indexed by subspaces and the extreme rays $vv^{\mathsf T}$ forming the Veronese variety; the self-duality for the trace form, proved by $X=A^{\mathsf T}A$; the cone as a symmetric cone of rank $n$ and as the cone of squares of the Jordan algebra $\operatorname{Sym}_n$, with the determinant as its characteristic function. -->
+
+<a href="articles_maths/the-two-halves-and-the-analysis-smooth-structures-and-the-exponential-over-r.html">The Two Halves and the Analysis over $\mathbb{R}$: Smooth Structures and the Exponential</a>
+<!-- the two halves as embedded submanifolds of dimensions $n(n+1)/2$ and $n(n-1)/2$ given by the smooth complementary projections $\pi_{\pm}$ that split the tangent bundle; the dexp series preserving each half, with the parity argument that $\operatorname{ad}_S$ exchanges them; the exponential a diffeomorphism on the symmetric half and a surjective local diffeomorphism that is not injective on the antisymmetric half; the explicit $n=2$ failure of $e^{S}e^{K}=e^{S+K}$ with entry difference $0.7628$; the Cartan involution of the group whose derivative at the identity is $-X^{\mathsf T}$. -->
+
+### Geometry
+
+<a href="articles_maths/the-geometry-of-the-two-halves-and-the-riemannian-reading.html">The Geometry of the Two Halves and the Riemannian Reading</a>
+<!-- the trace form as a pseudo-Riemannian metric of inertia $(n(n+1)/2,\,n(n-1)/2)$ with the two halves as its orthogonal definite parts, flat and totally geodesic; the distinction between the flat exponential and the matrix exponential, with $\sqrt{1.54}\approx1.241$ against $2.2798$; the bi-invariant metric of the same inertia, its geodesics $t\mapsto e^{tX}$ through the identity and its left-invariant null cone; the curvature tensor $R(X,Y)Z=-\tfrac14[[X,Y],Z]$, the sectional curvature $\tfrac14\langle[X,Y],[X,Y]\rangle$ and the value $-0.125$ on an orthonormal plane of $\mathfrak{so}(3)$. -->
+
+<a href="articles_maths/the-symmetric-space-glnr-on-and-its-complex-twin.html">The Symmetric Space $\mathrm{GL}_n(\mathbb{R})/\mathrm{O}(n)$ and Its Complex Twin</a>
+<!-- the quotient as the positive definite cone by $A\mapsto A^{\mathsf T}A$, of dimension $n(n+1)/2$, with the invariant metric $\operatorname{tr}(P^{-1}HP^{-1}H)$; its symmetric structure under $P\mapsto P^{-1}$, its noncompact type and its exponential equal to the matrix exponential; the curvature $\tfrac14\operatorname{tr}([X,Y]^{2})\le0$, zero exactly on commuting planes; the flats as the diagonal matrices, the rank $n$, the Weyl group $S_n$ and the distance $\bigl(\sum_k(\log\lambda_k)^{2}\bigr)^{1/2}$; the complex twin of real dimension $n^{2}$ with the same rank, the split real form and the flag variety as Furstenberg boundary. -->
+
+<a href="articles_maths/the-cone-of-positive-semidefinite-matrices-over-r.html">The Cone of Positive Semidefinite Matrices over $\mathbb{R}$</a>
+<!-- the cone of positive semidefinite matrices in $\operatorname{Sym}_n$ as closed, convex, pointed and full-dimensional, described by quadratic forms, by principal minors and by sums of squares $A^{\mathsf T}A$; the Löwner order and its incomparable pairs; the base as a disk of radius $1/2$ at $n=2$ with extreme circle $X(\theta)$ and a five-dimensional body at $n=3$; the extreme rays $vv^{\mathsf T}$ parametrised by $\mathbb{RP}^{n-1}$ and the non-polyhedrality; self-duality, automorphism group $\mathrm{GL}_n(\mathbb{R})/\{\pm\mathrm{I}\}$ and the boundary stratified by rank with a conical singularity below the top stratum. -->
+
+<a href="articles_maths/coda-mnr-the-split-form-and-the-passage-to-mnc.html">Coda: $M_n(\mathbb{R})$, the Split Form, and the Passage to $M_n(\mathbb{C})$</a>
+<!-- the three phenomena that exist only over $\mathbb{R}$: the two involution classes with fixed spaces $\operatorname{Sym}_n$ and $\mathfrak{sp}_n$ of equal dimension, the spectrum leaving the base field, and the indefinite trace form with no definite invariant companion; $M_n(\mathbb{R})$ as the split real form with diagonal Cartan of dimension $n$ and $M_m(\mathbb{H})$ as the other form for even $n$; a real-against-complex dictionary; what complexification does to the halves, the cone, the exponential and the two components; and the closing statement of the series. -->
+
+## PART VII : STRUCTURES WITH COMPLEX COEFFICIENTS
+
+## Complex Numbers
+
+### Algebra
+
+#### The Algebra and Its Vector Spaces
+
+<a href="articles_maths/the-complex-numbers.html">The Complex Numbers ($\mathbb{C}$)</a>
+<!-- $\mathbb{C}=\mathbb{R}[i]/(i^2+1)$, the fundamental theorem of algebra, algebraic closure of $\mathbb{R}$, conjugation, non-orderability, $\mathbb{C}\cong Cl_{0,1}$. -->
+
+<a href="articles_maths/galois-theory-of-c-over-r.html">Galois Theory of ℂ/ℝ</a>
+<!-- the degree-two extension; normality and separability; the Galois group $\mathbb{Z}/2\mathbb{Z}$ generated by conjugation; the fundamental theorem in this case; real closed fields and the Artin–Schreier characterization; the fundamental theorem of algebra and its equivalent formulations; ordering and model-theoretic consequences; the automorphism group of $\mathbb{C}$. -->
+
+<a href="articles_maths/worked-examples-in-the-complex-algebra.html">Worked Examples in the Complex Algebra</a>
+<!-- the computed case: the two involutions and their fixed-point subspaces exhibited on concrete elements; the matrix model of an element; the Galois action on a worked element. The norm criterion is a form and a distance and belongs to *Complex Norm and Invertibility*. -->
+
+<a href="articles_maths/the-group-of-involutions-and-the-two-subspaces-of-the-complex-space.html">The Group of Involutions and the Two Subspaces of the Complex Space</a>
+<!-- the involution group of the complex algebra: the two $\mathbb{R}$-linear involutions, the identity and the conjugation, forming $V_2$; the sign table of the two; the four fixed and anti-fixed spaces, the two trivial ones of the identity and the real line and the imaginary line of the conjugation; the single content-bearing decomposition $\mathbb{C}=\mathbb{R}\oplus i\mathbb{R}$; the one non-zero intersection among the pairs of one kind, the real line; and why the count is forced, the algebra being commutative and its only proper involution the one that generates the Galois group. -->
+
+#### The Products and the Classes
+
+<a href="articles_maths/complex-algebra.html">Complex Algebra</a>
+<!-- $\mathbb{C}=\mathbb{R}[x]/(x^2+1)$; the two fixed-point subspaces; the complex and conjugate decompositions; non-orderability. The quadratic form and the inner product are a form and a distance and belong to *Complex Norm and Invertibility*. -->
+
+<a href="articles_maths/the-two-products-of-the-complex-space.html">The Two Products of the Complex Space</a>
+<!-- The complex space carries two products: the multiplication of the field, $Q_1Q_2$, and the same multiplication with the second argument conjugated, $Q_1\bar Q_2$. The field has one nontrivial involution, the bar, so a product read off the field is fixed by where the bar sits: it may sit on no argument, which gives the plain product, or on an argument, which gives a sesquilinear one. -->
+
+<a href="articles_maths/the-ternary-product-and-the-associator-of-the-complex-space.html">The Ternary Product and the Associator of the Complex Space</a>
+<!-- the ternary product $\{A,B,C\}=A\bar BC$ forced by the failure of associativity of $A\bar C$, although the plain product is associative; the outer and Hermitian symmetries; the contractions to the two binary products; the Jordan triple identity, which holds because the algebra is commutative; the algebraic $J^{*}$-structure, which names no binary product; the associator $[A,B,C]=A\bar B(\bar C-C)$, confined to the sesquilinear shape and vanishing exactly when the third slot is real; and the reason the identity holds and the associator stays confined, the commutativity of the field. -->
+
+<a href="articles_maths/the-classes-of-element-of-the-complex-algebra.html">The Classes of Element of the Complex Algebra</a>
+<!-- The complex field is the one-dimensional complex algebra, and this article reads on it the general classes of element: the zero divisors, the annihilators, the idempotents, the nilpotents, the roots, the ideals and the modules. The answer is short and it is the answer of a field. Most of these classes are empty or two-point on $\mathbb{C}$, and the work of the article is to say which, to prove it, and to account for the collapse. -->
+
+<a href="articles_maths/the-specificities-of-the-complex-algebra.html">The Specificities of the Complex Algebra</a>
+<!-- the properties that single out the general plain algebra of the complex numbers: it is a field, hence commutative, associative, without zero divisors, without nilpotents and without nontrivial idempotents; it is algebraically closed and complete; and it is the only commutative non-ordered finite-dimensional real division algebra; the consequences for the classes of element, the emptiness of the zero-divisor, idempotent and nilpotent classes, and the identity of the field with the group of invertibles of its definite form. -->
+
+<a href="articles_maths/the-scalar-extension-of-the-complex-numbers-and-its-two-idempotents.html">The Scalar Extension of the Complex Numbers and Its Two Idempotents</a>
+<!-- The scalar extension of the complex field by itself is the tensor product $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$, taken over the reals, with four real dimensions. It is not a field. It is the product $\mathbb{C}\oplus\mathbb{C}$ of two copies of the field, and the two copies are visible inside the tensor as two elements $u$ and $v$ that multiply to zero and add to the tensor unit. -->
+
+<a href="articles_maths/the-two-forms-and-the-two-algebraic-norms-of-the-complex-space.html">The Two Forms and the Two Algebraic Norms of the Complex Space</a>
+<!-- the two forms the two products carry, $P(Q_1,Q_2)=Q_1Q_2$ and $H(Q_1,Q_2)=Q_1\bar Q_2$, one for each product and no third; $P$ symmetric and isotropic of realified inertia $(1,1)$, with no positive cone and no order; $H$ conjugate-symmetric, positive definite and multiplicative, of inertia $(2,0)$; the two algebraic norms $A^{2}$ and $A\bar A$, the second the only one real, definite and multiplicative; the two forms on the real and on the imaginary line, where they coincide and are opposite; and the one function $H$ that is at once a form, a norm and a square. -->
+
+<a href="articles_maths/the-positivity-and-the-ray-of-squares-of-the-complex-space.html">The Positivity and the Ray of Squares of the Complex Space</a>
+<!-- the positivity of the Hermitian side: $H\ge0$ with equality only at the origin; the cone of Hermitian squares, which is the ray of the non-negative reals and not a cone with interior, against the real line of Hermitian squares and the double cone of $H$-positive elements of $\mathbb{C}^{\mathrm{spl}}$; the order it defines, total on the ray and complete; the algebra as the Hilbert algebra of rank one; the Cauchy-Schwarz inequality and the case of equality, the proportionality by a real ray; the unitary group $U(1)$; and the Witt group of the Hermitian forms, which is $\mathbb{Z}$. -->
+
+#### The Forms and the Modulus
+
+<a href="articles_maths/complex-norm-and-invertibility.html">Complex Norm and Invertibility</a>
+<!-- the norm $N(z)=z\bar z=|z|^2$ and its multiplicativity; the invertibility criterion $z\neq0$; the group of invertibles $\mathbb{C}^\times$, a positive scale and a phase; the three-way classification of the elements. -->
+
+#### Algebra with the Modulus
+
+<a href="articles_maths/modulus-unit-polar-decomposition-of-complex-numbers.html">Modulus–Unit Polar Decomposition of Complex Numbers</a>
+<!-- This article treats the modulus–unit polar decomposition of a complex number: the writing The decomposition is the two-dimensional definite case of the polar decomposition of the algebras of the family. Every algebra of the family splits an element of nonzero norm into a scale and a unit factor, and the differences between the algebras lie in the unit factor: a finite set in $\mathbb{R}$, a circle in $\mathbb{C}$, a sphere in $\mathbb{H}$, a level set of an indefinite form in the split cases. The complex case is the base case because the norm is definite. -->
+
+<a href="articles_maths/rational-chart-polar-decomposition-of-complex-numbers.html">Rational-Chart Polar Decomposition of Complex Numbers</a>
+<!-- The modulus–unit polar decomposition of *Modulus–Unit Polar Decomposition of Complex Numbers* writes every nonzero complex number as This article names it. For a real number $s$ put Nothing in the decomposition changes. The number $\varrho$ is still the modulus, the element $u = u(s)$ is still the same unit factor, and the pair $(\varrho,u)$ is still unique. The only new object is the real number $s$, which replaces the point of the circle by a coordinate on a line. -->
+
+#### Spectral Algebra with the Modulus
+
+<a href="articles_maths/radial-and-non-radial-splits-in-the-complex-algebra.html">Radial and Non-Radial Splits in the Complex Algebra</a>
+<!-- the eigenvalue problem over $\mathbb{C}$; the characteristic polynomial $(\lambda-t)^2+b^2$ and the eigenvalues $t\pm ib$; distinct eigenvalues exactly when $b\neq0$; the non-radial locus is the real axis; no defective element; the comparison with the modulus. -->
+
+<a href="articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-complex-number.html">Eigenvalue Decomposition and Eigenbasis of a Complex Number</a>
+<!-- the eigenbasis of $t+bi$ for $b\neq0$; the two complex eigenvectors and the diagonal form; the scalar case $b=0$; the matrix picture; worked examples. -->
+
+<a href="articles_maths/relations-between-the-modulus-and-the-regular-and-radial-strata.html">Relations between the Modulus and the Regular and Radial Strata</a>
+<!-- the two invariants $|z|^2$ and $b^2$; their independence; the unit circle meeting the real axis at $\pm1$; the origin as the only doubly degenerate point; the place of the relation in the chain of invariants. -->
+
+<a href="articles_maths/the-three-strata-of-the-complex-algebra.html">The three strata of the Complex Algebra</a>
+<!-- the sectors cut by the two conditions; the modulus-regular and Radial stratum; the real axis minus the origin, modulus-regular and Non-Radial; the origin; the absence of a nonzero modulus-degenerate stratum. -->
+
+#### Element Representations
+
+<a href="articles_maths/complex-linear-representations.html">Complex Linear Representations</a>
+<!-- representations of $\mathbb{C}$ and their classification; the representation ring; the dual representation; tensor products; homomorphisms; comparison with the split complex case. -->
+
+<a href="articles_maths/complex-two-component-element-representation.html">Complex Two-Component Element Representation</a>
+<!-- the complex number read as its two real coordinates; the column and the dual row vector; multiplication in components and the rotation matrix; the conjugation in coordinates; the two fixed-point subspaces; the norm with its two signs. -->
+
+#### Matrix Representations
+
+<a href="articles_maths/m2r-cayley-representation.html">$M_2(\mathbb{R})$ Cayley Representation</a>
+<!-- The model. The complex numbers are two-dimensional over $\mathbb{R}$, and left multiplication by $Q$ is an $\mathbb{R}$-linear map of a two-dimensional space. Its matrix in the basis $(1,i)$ is the Cayley matrix -->
+
+<a href="articles_maths/m2r-cayley-representation-operators.html">$M_2(\mathbb{R})$ Cayley Representation : Operators</a>
+<!-- The same operator layer, at its smallest. The carrier is $\mathbb{C}$, of real dimension two, and the ambient is The four objects of the general theory, and what becomes of them. Three of the four collapse and the fourth survives in a form that shows the phenomenon without any of the machinery. This article is therefore the place where the definitions of the operator layer are seen to be necessary: what disappears here is not the theory but the room it needs. -->
+
+#### The Modules
+
+<a href="articles_maths/the-hermitian-modules-and-the-unitary-witt-group-over-the-complex-algebra.html">The Hermitian Modules and the Unitary Witt Group over the Complex Algebra</a>
+<!-- A Hermitian module over the complex algebra is a complex vector space with a Hermitian form. Every module over a field is free, so the module is classified by its rank; the forms of the positive cone are then classified by the rank alone, since every definite form of rank $n$ is congruent to the identity matrix. Beyond the positive cone the invariant is the inertia, and the classes modulo the hyperbolic forms form the unitary Witt group, which is $\mathbb{Z}$. -->
+
+#### Operators
+
+<a href="articles_maths/the-enveloping-operator-algebra-and-the-collapse-of-the-two-sided-action-on-the-complex-algebra.html">The Enveloping Operator Algebra and the Collapse of the Two-Sided Action on the Complex Algebra</a>
+<!-- An algebra acts on itself from the left and from the right, and the algebra in which the pair of actions lives is the enveloping algebra $\mathbb{C}^{\mathrm{e}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$. It has real dimension four and it is the product $\mathbb{C}\oplus\mathbb{C}$. Its action on the carrier $\mathbb{C}$ collapses: the two-sided operator $\sum_iB_iXC_i$ equals the multiplication by the single element $\sum_iB_iC_i$. -->
+
+### Topology
+
+#### Topology of the Complex Numbers
+
+<a href="articles_maths/complex-topology.html">Complex Topology</a>
+<!-- the topology of $\mathbb{C}$ as $\mathbb{R}^2$; contractibility; the unit circle $S^1$; the group of invertibles $\mathbb{C}^\times$ homotopy equivalent to $S^1$ with $\pi_1=\mathbb{Z}$; the punctured plane. -->
+
+#### Metrics of the Complex Numbers
+
+<a href="articles_maths/the-two-metrics-of-the-complex-numbers.html">The Two Metrics of the Complex Numbers</a>
+<!-- the two metrics of the complex numbers, the distances the two forms of *Complex Norm and Invertibility* induce: the Euclidean metric of the definite Hermitian form $H$, whose squared distance is $\lvert A-C\rvert^{2}$, and the split metric of the realified bilinear form $B$, of inertia $(1,1)$, with its null cone and the group of maps retaining the form; the comparison of the two, the one complex space carrying a definite and an indefinite distance at once. The forms are *Complex Norm and Invertibility*; the definite norm, its multiplicativity and the group of invertibles are *Complex Norm and Invertibility*. -->
+
+### Analysis
+
+#### Analysis of the Complex Numbers
+
+<a href="articles_maths/complex-analysis.html">Complex Analysis</a>
+<!-- the complex plane; limits and continuity; complex differentiability; conformal maps; integration; series representations; singularities; applications of the residue theorem. -->
+
+<a href="articles_maths/several-complex-variables.html">Several Complex Variables</a>
+<!-- holomorphic functions of several variables; domains of holomorphy; the Hartogs phenomenon; pseudoconvexity; the relation to the complex analysis of this system and to the complex manifolds of Part IV. -->
+
+<a href="articles_maths/complex-integration.html">Complex Integration</a>
+<!-- the complex integral and its construction from the Riemann sum; the Cauchy integral theorem and formula, and the hypotheses they need; the residue theorem and the computation of residues; the argument principle; analytic continuation along a path; the relation to measure-theoretic integration and to the general hypercomplex integration. -->
+
+<a href="articles_maths/complex-special-functions.html">Complex Special Functions</a>
+<!-- the complex exponential and logarithm; trigonometric and hyperbolic functions; the Gamma function; the Riemann zeta function; the incomplete Gamma and Beta functions; the error function; orthogonal polynomials; the Bessel and Airy functions; the hypergeometric function; elliptic integrals and elliptic functions; the Lambert W function. -->
+
+<a href="articles_maths/complex-harmonic-analysis.html">Complex Harmonic Analysis</a>
+<!-- $\mathbb{C}$ as a locally compact abelian group; the Fourier transform on $\mathbb{C}$; convolution; the Paley–Wiener theorem; the Cauchy–Riemann operator and harmonic analysis; holomorphic functions; the Mellin, Radon and wavelet transforms. -->
+
+<a href="articles_maths/complex-exponential-and-lie-group-structure.html">Complex Exponential and Lie Group Structure</a>
+<!-- $\mathbb{C}$ as the abelian Lie algebra $\mathbb{R}^2$; the exponential, its series and its closed form; the group of invertibles $\mathbb{C}^\times$ as $\mathbb{R}_{>0}\times U(1)$ and its connectedness; the exponential parametrisation; the one-parameter subgroups and the identification with $SO(2)$. -->
+
+#### Polar Decomposition of Complex Numbers
+
+<a href="articles_maths/polar-decomposition-of-complex-numbers.html">Polar Decomposition of Complex Numbers</a>
+<!-- This article treats the polar decomposition of a nonzero complex number: the writing The decomposition is the exponential form of the modulus–unit polar decomposition of *Modulus–Unit Polar Decomposition of Complex Numbers*, which writes every nonzero complex number as -->
+
+### Geometry
+
+<a href="articles_maths/rotations-and-reflections-in-the-complex-plane.html">Rotations and Reflections in the Complex Plane</a>
+<!-- the unit complex numbers $U(1)=\{z:|z|=1\}$ and the identification with $SO(2)$; a plane rotation is multiplication by a unit, $z\mapsto uz$; why the two-sided form degenerates in a commutative algebra and multiplication is the natural action; reflections $z\mapsto u\bar{z}$ and their fixed lines; the composition of two reflections is a rotation; the reflection–rotation decomposition and $O(2)=U(1)\rtimes\mathbb{Z}_2$; the exponential $e^{i\theta}$ and the angle. -->
+
+<a href="articles_maths/complex-automorphisms-and-derivations.html">Complex Automorphisms and Derivations</a>
+<!-- the automorphisms of $\mathbb{C}$ over $\mathbb{R}$ and the two-element group they form, the identity and complex conjugation; the vanishing derivation space $\operatorname{Der}\mathbb{C}=0$; the automorphisms over $\mathbb{C}$; the relation to the Galois theory of $\mathbb{C}/\mathbb{R}$. -->
+
+<a href="articles_maths/the-versors-and-the-orthogonal-group-of-the-complex-numbers.html">The Versors and the Orthogonal Group of the Complex Numbers</a>
+<!-- the versors of the complex numbers and the group they form: the units of norm one, the circle, and its identity with the group of linear maps preserving the definite form, that is with the rotation group of the plane; the two-to-one cover of the circle by itself given by the square, which is the spin structure of the one-dimensional definite space; and the place of the group among the pin and spin groups of the algebra. The form that defines it is *Complex Norm and Invertibility*. -->
+
+#### Fractal Geometry
+
+<a href="articles_maths/the-julia-sets-of-a-complex-polynomial.html">The Julia Sets of a Complex Polynomial</a>
+<!-- the iteration of a polynomial of degree at least two, the normal family of its iterates and the partition of the sphere into the Fatou set and the Julia set; the Julia set as the closure of the repelling periodic points and as the boundary of every Fatou component; the self-similarity of the Julia set, the existence of a measurable invariant measure with the dimension of the set, and the cases of a parabolic and a hyperbolic polynomial; the dynamics of the map is Part III's and is cited to *Topological Dynamics* and *Smooth Dynamical Systems*. -->
+
+<a href="articles_maths/the-mandelbrot-set-and-the-quadratic-family.html">The Mandelbrot Set and the Quadratic Family</a>
+<!-- the quadratic family $z\mapsto z^2+c$ and the Mandelbrot set as the locus of the parameters whose critical orbit stays bounded; the equivalence of the boundedness of the critical orbit with the connectedness of the Julia set, and the escape-time algorithm it gives; the cardioid and the period bulbs, the hyperbolic components and their classification by the multiplier at the attracting cycle; the antenna and the boundary, whose dimension and local connectivity are the standing questions. -->
+
+<a href="articles_maths/the-fatou-components-and-the-classification-of-the-dynamics.html">The Fatou Components and the Classification of the Dynamics</a>
+<!-- the periodic Fatou components and the classification of a rational map by the dynamics on them, into the attracting, the parabolic, the Siegel-disc and the Herman-ring cases; the classification of the components of a polynomial by the Bottcher and the Leau–Fatou–Julia–Ritt theorems; the basin of attraction and its boundary; the statement and the use of the no-wandering-domains theorem; the connection with the holomorphic dynamics of the other algebras of this Part, where the corresponding classification is open. -->
+
+<a href="articles_maths/the-escape-radius-and-the-greens-function.html">The Escape Radius and the Green's Function</a>
+<!-- the escape radius as the bound beyond which the orbit of a polynomial diverges, and the escape-time function it defines; the Green's function as the limit of the normalised logarithmic potential of the iterates, harmonic off the filled Julia set and zero on it; the binomial expansion of the iterates and the asymptotic development it gives; the Green's function as the equilibrium potential of the filled Julia set in the logarithmic potential theory of Part III, and its use in the dimension theory of the next article. -->
+
+<a href="articles_maths/the-hausdorff-dimension-of-the-julia-sets.html">The Hausdorff Dimension of the Julia Sets</a>
+<!-- the dimension of the Julia set for the polynomial and the rational cases, and the theorems that bound it by the dimension of the measure; the Bowen formula and the pressure equation that compute the dimension of a conformal repeller; the real analyticity of the dimension in the parameter and the Ruelle and Bowen–Ruelle results; the cases of the boundary of the Mandelbrot set and of the Siegel discs, which are the open ones; the dimension itself is defined in *Fractal Geometry* of Part IV. -->
+
+<a href="articles_maths/iterated-function-systems-in-the-complex-plane.html">Iterated Function Systems in the Complex Plane</a>
+<!-- the iterated function systems of similarities of the plane, their attractors and the open set condition; the Hecke and Kleinian groups as the linear source of the systems, and the limit sets of the Kleinian groups as self-similar sets; the relation to the Schottky and the Apollonian systems and to the Kleinian limit sets of *Riemann Surfaces*; the coding of the attractor by the shift space, which is the complex instance of the general theory of *Fractal Geometry*. -->
+
+## $\mathbb{C}^{2}$ Space
+
+<!-- the complex vector space $\mathbb{C}^2$ of complex dimension two and real dimension four; this category owns the carrier, its two scalar structures, the bases, the complex structure $J$, the forms, the norm, the topology, the analysis, the geometry and the matrix model; it cites the algebra categories for products on the same carrier. -->
+
+### Algebra
+
+#### The Space and Its Structures
+
+<a href="articles_maths/the-complex-two-dimensional-space.html">The Complex Two-Dimensional Space</a>
+<!-- the complex vector space $\mathbb{C}^{2}$ with basis $e_1,e_2$ and the generic element $Q=Q_1e_1+Q_2e_2$; the two scalar structures and the dimensions $2$ over $\mathbb{C}$ and $4$ over $\mathbb{R}$; the coordinate conjugation; no product. -->
+
+<a href="articles_maths/the-three-canonical-forms-on-c2.html">The Three Canonical Forms on $\mathbb{C}^2$</a>
+<!-- the Hermitian form $H$, the complex bilinear form $B$ and the holomorphic symplectic form $\omega$; the Gram matrices; symmetry and alternation; the isotropic cone of $B$ and the Lagrangian lines of $\omega$; the real and imaginary parts of each; and the distinction between $\operatorname{Im}H$, whose negative is the Kähler form and which is $J$-invariant, and $\omega$, which is holomorphic and $J$-anti-invariant. -->
+
+<a href="articles_maths/the-complex-structure-j-on-c2.html">The Complex Structure $J$ on $\mathbb{C}^{2}$</a>
+<!-- $J(Q)=iQ$, $J^2=-I$; a real-linear map is $\mathbb{C}$-linear if and only if $TJ=JT$, and antilinear if and only if $TJ=-JT$; the linear–antilinear decomposition; the real reading and the real form. -->
+
+<a href="articles_maths/the-subspaces-of-c2.html">The Subspaces of $\mathbb{C}^{2}$</a>
+<!-- the complex lines, the plane and the flags; the lattice of subspaces; the real subspaces, the $J$-invariant and totally real subspaces; the intersection with the real form. -->
+
+<a href="articles_maths/the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c2.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{2}$</a>
+<!-- $H$ and $B$ with identity Gram matrices; the one-dimensional space $\Lambda^{2}(\mathbb{C}^{2})^{*}$; the area form and the Pfaffian; the isotropic cone of $B$; the behaviour under $J$. -->
+
+<a href="articles_maths/the-dual-of-c2-and-the-sesquilinear-pairing.html">The Dual of $\mathbb{C}^{2}$ and the Sesquilinear Pairing</a>
+<!-- the dual and the dual basis; the natural pairing; the conjugate dual; the Hermitian identification; the transpose and the adjoint. -->
+
+<a href="articles_maths/the-realification-of-c2.html">The Realification of $\mathbb{C}^{2}$</a>
+<!-- $\mathbb{C}^{2}$ as $\mathbb{R}^{4}$; the restriction of scalars; the recovery of $J$; the inertias of $\operatorname{Re}H$, $\operatorname{Im}H$, $\operatorname{Re}B$, $\operatorname{Im}B$; the real and imaginary parts of the alternating forms; the dictionary. -->
+
+#### Linear Maps and the Endomorphism Algebra
+
+<a href="articles_maths/the-endomorphisms-of-c2.html">The Endomorphisms of $\mathbb{C}^{2}$</a>
+<!-- $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{2})\cong\mathsf{M}_{2}(\mathbb{C})$, complex dimension $4$, real dimension $8$; the basis $E_{ij}$; trace, determinant, characteristic polynomial; $\mathrm{GL}_{2}(\mathbb{C})$, $\mathrm{SL}_{2}(\mathbb{C})$, $\mathrm{PGL}_{2}(\mathbb{C})$; $\operatorname{End}_{\mathbb{R}}(\mathbb{C}^{2})\cong\mathsf{M}_{4}(\mathbb{R})$; the centraliser of $J$ and the double centraliser. -->
+
+<a href="articles_maths/the-antilinear-maps-on-c2.html">The Antilinear Maps on $\mathbb{C}^{2}$</a>
+<!-- $TJ=-JT$; $T=SJ$ with $S$ complex-linear; the real subspace of dimension $8$; $\operatorname{End}_{\mathbb{R}}(\mathbb{C}^{2})=\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{2})\oplus\operatorname{Hom}_{\bar{\mathbb{C}}}$; composition; the conjugate dual. -->
+
+<a href="articles_maths/the-sesquilinear-forms-on-c2.html">The Sesquilinear Forms on $\mathbb{C}^{2}$</a>
+<!-- the forms linear in one slot and conjugate-linear in the other; matrix representation; Hermitian and skew-Hermitian forms; nondegeneracy; the standard form; $\mathrm{U}(2)$; the bijection with endomorphisms through the standard Hermitian form. -->
+
+<a href="articles_maths/the-adjoint-and-the-spectral-theorem-on-c2.html">The Adjoint and the Spectral Theorem on $\mathbb{C}^{2}$</a>
+<!-- the adjoint $A^{\dagger}$ relative to the standard Hermitian form; Hermitian, skew-Hermitian, unitary and normal operators; orthonormal bases; projections. -->
+
+<a href="articles_maths/the-singular-value-decomposition-of-the-operators-on-c2.html">The Singular Value Decomposition of the Operators on $\mathbb{C}^{2}$</a>
+<!-- $A=\sum_i\sigma_i u_i v_i^{\dagger}$ with orthonormal families; the singular values; the unitary orbits; $\lvert A\rvert=\sqrt{A^{\dagger}A}$; the polar decomposition. -->
+
+<a href="articles_maths/the-tensor-square-of-c2.html">The Tensor Square of $\mathbb{C}^{2}$</a>
+<!-- $\mathbb{C}^{2}\otimes_{\mathbb{C}}\mathbb{C}^{2}\cong\mathbb{C}^{4}$; the decomposition $\operatorname{Sym}^{2}\oplus\Lambda^{2}$ of dimensions $3+1$; the induced $\mathrm{GL}_{2}(\mathbb{C})$-action; the symmetric and alternating pairings; the Veronese embedding. -->
+
+<a href="articles_maths/the-three-forms-on-the-square-of-two-qubits.html">The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Factor Concurrence</a>
+<!-- the nine pairings of $\varepsilon$, $\omega$, $h$ on the two factors and their types; $\omega\otimes\omega$ symmetric because an alternating form flips sign twice; the invariant forms two diagonally and one under the local group; $\det c=\omega(\text{col}_1,\text{col}_2)$ and the table of four states with $C=2\lvert\det c\rvert$; why one form supplies both the singlet and the concurrence. -->
+
+<a href="articles_maths/the-exterior-square-and-the-symplectic-form-on-c2.html">The Exterior Square and the Symplectic Form on $\mathbb{C}^{2}$</a>
+<!-- $\Lambda^{2}(\mathbb{C}^{2})$ of dimension $1$; the volume form and the Pfaffian; the unique alternating form up to scalar; the symplectic group $\mathrm{Sp}_{2}(\mathbb{C})=\mathrm{SL}_{2}(\mathbb{C})$; the area form and its relation to $J$. -->
+
+<a href="articles_maths/the-classical-groups-of-c2.html">The Classical Groups of $\mathbb{C}^{2}$</a>
+<!-- $\mathrm{GL}_{2}(\mathbb{C})$, $\mathrm{SL}_{2}(\mathbb{C})$, $\mathrm{U}(2)$, $\mathrm{SU}(2)$, $\mathrm{O}(2,\mathbb{C})$, $\mathrm{Sp}_{2}(\mathbb{C})$; the forms that define them; the dimensions; the inclusions. -->
+
+<a href="articles_maths/the-lie-algebra-of-the-endomorphisms-of-c2.html">The Lie Algebra of the Endomorphisms of $\mathbb{C}^{2}$</a>
+<!-- $\mathfrak{gl}_{2}(\mathbb{C})$, $\mathfrak{sl}_{2}(\mathbb{C})$, $\mathfrak{u}(2)$, $\mathfrak{su}(2)$; the commutator; the trace form. -->
+
+#### Matrix Representations
+
+<a href="articles_maths/c2-as-the-defining-representation-of-m2c.html">$\mathbb{C}^{2}$ as the Defining Representation of $\mathsf{M}_{2}(\mathbb{C})$</a>
+<!-- the carrier, its bases, the action of the algebra, the links to the $M_{2}(\mathbb{C})$ category. -->
+
+<a href="articles_maths/m2c-defining-representation.html">$M_2(\mathbb{C})$ Defining Representation</a>
+<!-- the shared matrix model and the space $\mathbb{C}^2$ as its carrier; the two basis vectors, the four matrix units, the five bases of the operator space, the three forms, the lines and flags, the spinor and the two-level state model; the four readings of the module. -->
+
+<a href="articles_maths/m2c-defining-representation-products-forms-norms.html">$M_2(\mathbb{C})$ Defining Representation : Products, Forms and Norms</a>
+<!-- the pairings of two columns and of two operators, their Gram matrices and the four norms of an operator; the determinant as a quadratic form; the coefficient array in the matrix-unit basis. -->
+
+<a href="articles_maths/m2c-defining-representation-operators.html">$M_2(\mathbb{C})$ Defining Representation : Operators</a>
+<!-- the two-sided rank-one family $u\digamma_{\mathrm{map}}^{\mathsf T}$ on the module; its composition, powers, length and adjoints; the bilinear and Hermitian cones as sets of operators; the semigroup with zero and without identity. -->
+
+### Topology
+
+<a href="articles_maths/the-topology-of-c2.html">The Topology of $\mathbb{C}^{2}$</a>
+<!-- $\mathbb{C}^{2}\cong\mathbb{R}^{4}$; contractibility; the norm as a proper map; the unit sphere $S^{3}$; the complement of the origin; $\mathrm{GL}_{2}(\mathbb{C})\simeq\mathrm{U}(2)$; the fundamental group $\mathbb{Z}$; the homotopy and homology of $\mathrm{U}(2)$. -->
+
+<a href="articles_maths/the-compactifications-of-c2.html">The Compactifications of $\mathbb{C}^{2}$</a>
+<!-- the one-point compactification $S^{4}$ and the projective compactification $\mathbb{CP}^{2}=\mathbb{C}^{2}\cup\mathbb{CP}^{1}$; the cell decomposition, the homology and the Euler characteristic $3$; the line at infinity. -->
+
+<a href="articles_maths/the-unit-sphere-and-the-hopf-fibration.html">The Unit Sphere and the Hopf Fibration</a>
+<!-- $S^{3}\subset\mathbb{C}^{2}$; the Hopf map $S^{3}\to\mathbb{CP}^{1}=S^{2}$ with fibre $S^{1}$; $\pi_{3}(S^{2})=\mathbb{Z}$; the linking of two fibres; $S^{3}\cong\mathrm{SU}(2)$. -->
+
+<a href="articles_maths/the-grassmannians-of-c2.html">The Grassmannians of $\mathbb{C}^{2}$</a>
+<!-- $\operatorname{Gr}(1,2)=\mathbb{CP}^{1}$ and $\operatorname{Gr}(2,2)$; the real Grassmannians; the Schubert cells; the Euler characteristics; the flag manifold. -->
+
+### Analysis
+
+<a href="articles_maths/analysis-on-c2.html">Analysis on $\mathbb{C}^{2}$</a>
+<!-- the Cauchy–Riemann equations in two variables; the Wirtinger operators; the ring $\mathcal{O}(\mathbb{C}^{2})$; the maximum principle and the identity theorem; the iterated Cauchy formula on the polydisc; the link to several complex variables. -->
+
+<a href="articles_maths/the-ball-and-the-bicylinder-in-c2.html">The Ball and the Bicylinder in $\mathbb{C}^{2}$</a>
+<!-- the ball $\mathbb{B}^{2}$ and the polydisc $\Delta^{2}$; the automorphism groups $\mathrm{PU}(2,1)$ and $(\mathrm{PSL}_{2}(\mathbb{R}))^{2}\rtimes S_{2}$; the non-biholomorphism; the boundary geometry; the Reinhardt domains; the Bergman kernel and the Schwarz lemma. -->
+
+<a href="articles_maths/the-dbar-problem-and-the-bochner-martinelli-integral-on-c2.html">The $\bar\partial$-Problem and the Bochner–Martinelli Integral on $\mathbb{C}^{2}$</a>
+<!-- the $(p,q)$-forms, the Dolbeault complex, the $\bar\partial$-Poincaré lemma on the polydisc, the Bochner–Martinelli kernel, the jump formula, the Hartogs extension theorem. -->
+
+<a href="articles_maths/harmonic-analysis-on-c2.html">Harmonic Analysis on $\mathbb{C}^{2}$</a>
+<!-- $\mathbb{C}^{2}\cong\mathbb{R}^{4}$ as a locally compact abelian group; the Fourier transform and convolution; the Paley–Wiener theorem; the spherical harmonics; the Laplacian. -->
+
+### Geometry
+
+<a href="articles_maths/the-flat-kahler-structure-of-c2.html">The Flat Kähler Structure of $\mathbb{C}^{2}$</a>
+<!-- $J$, the Hermitian metric, the Kähler form $\Omega=\frac{i}{2}\sum_\mu dQ_\mu\wedge d\overline{Q}_\mu$; zero curvature; the holomorphic isometries $\mathbb{C}^{2}\rtimes\mathrm{U}(2)$. -->
+
+<a href="articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c2.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{2}$</a>
+<!-- $B(Q)=\sum_\mu Q_\mu^{2}$; the union of two complex lines; its image in $\mathbb{CP}^{1}$, two points; the real picture; the comparison with the null quadric of the split-complex numbers. -->
+
+<a href="articles_maths/the-complex-projective-space-cp1.html">The Complex Projective Space $\mathbb{CP}^{1}$</a>
+<!-- the homogeneous coordinates; the two charts and the cell decomposition; the hyperplane bundle; $\mathbb{CP}^{1}$ as the space of complex lines in $\mathbb{C}^{2}$; the Fubini–Study metric and its Kähler form; $\mathbb{CP}^{1}=S^{2}$ by stereographic projection. -->
+
+<a href="articles_maths/the-affine-and-polynomial-automorphisms-of-c2.html">The Affine and Polynomial Automorphisms of $\mathbb{C}^{2}$</a>
+<!-- the affine group $\mathbb{C}^{2}\rtimes\mathrm{GL}_{2}(\mathbb{C})$; the polynomial automorphisms and the Jacobian; the tame automorphisms and the Jung–van der Kulk theorem; the Nagata automorphism of $\mathbb{C}^{3}$ cited; the Jacobian conjecture. -->
+
+<a href="articles_maths/the-quadrics-of-c2-and-the-segre-embedding.html">The Quadrics of $\mathbb{C}^{2}$ and the Segre Embedding</a>
+<!-- the rank stratification of the bilinear forms; the smooth conic in $\mathbb{CP}^{1}$; the Segre embedding $\mathbb{CP}^{1}\times\mathbb{CP}^{1}\hookrightarrow\mathbb{CP}^{3}$; the Veronese embedding. -->
+
+### Fractal Geometry
+
+<a href="articles_maths/the-polynomial-maps-of-c2.html">The Polynomial Maps of $\mathbb{C}^{2}$</a>
+<!-- the iteration of polynomial maps in two complex variables; the Julia sets; the Hénon maps cited to The Hénon Maps. -->
+<a href="articles_maths/the-henon-maps.html">The Hénon Maps</a>
+<!-- the family $(Q_1,Q_2)\mapsto(Q_1^2+c-aQ_2,Q_1)$; the Jacobian $a$ and the resulting contraction; the horseshoe for large $\lvert a\rvert$; the degree growth; the connectedness locus; and the Julia sets; the $\mathbb{C}^2$ analogue of the quadratic family. -->
+
+
+## Duo-Complex Numbers
+
+<!-- the duo-complex algebra $\mathcal{D}=\mathbb{C}\Pi_{\mathrm{id}}\oplus\mathbb{C}\Pi_{\mathrm{nil}}$ on the carrier $\mathbb{C}^{2}$: the nonunital noncommutative product, the Peirce-carrier basis $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}$, the ideals and nilradical, the classes of elements, the unitisation and matrix model, the representations and operators, the topology, analysis, exponential and Lie-group structure, automorphisms and derivations, and the quadratic family; worked examples and associative forms. -->
+
+### Algebra
+
+#### The Algebra and Its Basis
+
+<a href="articles_maths/duo-complex-numbers.html">Duo-Complex Numbers</a>
+<!-- the duo-complex algebra $\mathcal{D}$ with basis $\Pi_{\mathrm{id}},\Pi_{\mathrm{nil}}$ and relations $\Pi_{\mathrm{id}}^2=\Pi_{\mathrm{id}}$, $\Pi_{\mathrm{id}}\Pi_{\mathrm{nil}}=0$, $\Pi_{\mathrm{nil}}\Pi_{\mathrm{id}}=\Pi_{\mathrm{nil}}$, $\Pi_{\mathrm{nil}}^2=0$; the element $Q=Q_{\mathrm{id}}\Pi_{\mathrm{id}}+Q_{\mathrm{nil}}\Pi_{\mathrm{nil}}$, the product formula, the subspaces $0$, the lines and the plane, and the place of the category in Part VII. -->
+
+<a href="articles_maths/the-element-and-the-multiplication-of-the-duo-complex-algebra.html">The Element and the Multiplication of the Duo-Complex Algebra</a>
+<!-- the coefficients $Q_{\mathrm{id}},Q_{\mathrm{nil}}$; the powers $Q^n=Q_{\mathrm{id}}^{n-1}Q$ and $Q^2=Q_{\mathrm{id}}Q$; the multiplication table; $Q_1Q_2=Q_{1\mathrm{id}}Q_{2\mathrm{id}}\Pi_{\mathrm{id}}+Q_{1\mathrm{nil}}Q_{2\mathrm{id}}\Pi_{\mathrm{nil}}$; the vanishing of $Q\Pi_{\mathrm{nil}}$. -->
+
+<a href="articles_maths/the-algebra-axioms-of-the-duo-complex-algebra.html">The Algebra Axioms of the Duo-Complex Algebra</a>
+<!-- bilinearity, associativity and noncommutativity; no left identity and no two-sided unit; the right identities $\Pi_{\mathrm{id}}+\mathbb{C}\Pi_{\mathrm{nil}}$; centre zero; not semisimple. -->
+
+<a href="articles_maths/the-peirce-carrier-as-an-algebra.html">The Peirce Carrier as an Algebra</a>
+<!-- the Peirce carrier $C(\Pi_{\mathrm{id}})=A\Pi_{\mathrm{id}}=\Pi_{\mathrm{id}}A\Pi_{\mathrm{id}}\oplus\Pi'_{\mathrm{id}}A\Pi_{\mathrm{id}}$; the companion corner; the identification with $\mathbb{C}\Pi_{\mathrm{id}}\oplus\mathbb{C}\Pi_{\mathrm{nil}}$; the biquaternion realization and the spinor reading. -->
+
+#### The Ideals, the Classes and the Matrix Model
+
+<a href="articles_maths/the-ideals-and-the-nilradical-of-the-duo-complex-algebra.html">The Ideals and the Nilradical of the Duo-Complex Algebra</a>
+<!-- the left, right and two-sided ideals; the nilradical $\mathbb{C}\Pi_{\mathrm{nil}}$, the quotient $\mathcal{D}/\mathbb{C}\Pi_{\mathrm{nil}}\cong\mathbb{C}$, and the unique nonzero character. -->
+
+<a href="articles_maths/the-idempotents-the-nilpotents-and-the-zero-divisors-of-the-duo-complex-algebra.html">The Idempotents, the Nilpotents and the Zero Divisors of the Duo-Complex Algebra</a>
+<!-- the idempotents, the nilpotents and the square roots of an element; the left and right zero divisors and the annihilators. -->
+
+<a href="articles_maths/the-unitisation-and-the-matrix-model-of-the-duo-complex-algebra.html">The Unitisation and the Matrix Model of the Duo-Complex Algebra</a>
+<!-- adjoining a unit gives $T_2(\mathbb{C})$; the lower- and upper-triangular forms; the matrix model with only the first column nonzero; the regular representation. -->
+
+<a href="articles_maths/the-representations-and-modules-of-the-duo-complex-algebra.html">The Representations and Modules of the Duo-Complex Algebra</a>
+<!-- a representation as an idempotent $P$ and a nilpotent $N$ with $PN=0$, $NP=N$, equivalently $V=U\oplus W$ and a map $U\to W$; the indecomposables; the two-component element representation. -->
+
+<a href="articles_maths/the-operators-of-the-duo-complex-algebra.html">The Operators of the Duo-Complex Algebra</a>
+<!-- $L_Q$ and $R_Q$, with $R_Q=Q_{\mathrm{id}}\mathrm{Id}$ and $L_Q(R)=R_{\mathrm{id}}Q$; the matrices in the Peirce basis; the eigenvalues $Q_{\mathrm{id}},0$; the enveloping operator algebra. -->
+
+#### Worked Examples and Forms
+
+<a href="articles_maths/worked-examples-in-the-duo-complex-algebra.html">Worked Examples in the Duo-Complex Algebra</a>
+<!-- explicit products, powers, idempotents, nilpotents, ideals and annihilators in coordinates. -->
+
+<a href="articles_maths/the-associative-bilinear-forms-and-the-dual-of-the-duo-complex-algebra.html">The Associative Bilinear Forms and the Dual of the Duo-Complex Algebra</a>
+<!-- the associative forms $\langle Q_1Q_2,Q_3\rangle=\langle Q_1,Q_2Q_3\rangle$, of dimension $2$; the dual and the transpose of the multiplications. -->
+
+### Topology
+
+<a href="articles_maths/duo-complex-topology.html">Duo-Complex Topology</a>
+<!-- the Euclidean topology inherited from $\mathbb{C}^2$; continuity of the multiplication; the nilradical line, the open stratum $Q_{\mathrm{id}}\neq0$ and the right-identity line with their closures. -->
+
+### Analysis
+
+<a href="articles_maths/duo-complex-analysis.html">Duo-Complex Analysis</a>
+<!-- functions of $Q$; since $Q^n=Q_{\mathrm{id}}^{n-1}Q$, a function with $f(0)=0$ acts as $f(Q)=(f(Q_{\mathrm{id}})/Q_{\mathrm{id}})Q$; the derivative and differential, integration and elementary functions. -->
+
+<a href="articles_maths/duo-complex-exponential-and-lie-group-structure.html">Duo-Complex Exponential and Lie Group Structure</a>
+<!-- the exponential in the unitisation $T_2(\mathbb{C})$; the group of invertibles of $T_2(\mathbb{C})$ and its Lie algebra; the nilpotent exponential. -->
+
+### Geometry
+
+<a href="articles_maths/duo-complex-automorphisms-and-derivations.html">Duo-Complex Automorphisms and Derivations</a>
+<!-- $\Pi_{\mathrm{id}}\mapsto\Pi_{\mathrm{id}}+\lambda\Pi_{\mathrm{nil}}$, $\Pi_{\mathrm{nil}}\mapsto d\Pi_{\mathrm{nil}}$ with $(\mathbb{C},+)\rtimes\mathbb{C}^{\times}$; the orbits, the strata by $Q_{\mathrm{id}}$ and the shears; the inner derivations $\delta(\Pi_{\mathrm{id}})=b\Pi_{\mathrm{nil}}$, $\delta(\Pi_{\mathrm{nil}})=d\Pi_{\mathrm{nil}}$. -->
+
+#### Fractal Geometry
+
+<a href="articles_maths/the-duo-complex-quadratic-family-and-its-filled-julia-sets.html">The Duo-Complex Quadratic Family and Its Filled Julia Sets</a>
+<!-- $f_C(Q)=Q^2+C$ in coordinates: $Q_{\mathrm{id}}\mapsto Q_{\mathrm{id}}^2+C_{\mathrm{id}}$ and $Q_{\mathrm{nil}}\mapsto Q_{\mathrm{id}}Q_{\mathrm{nil}}+C_{\mathrm{nil}}$; the skew product over the classical quadratic map; the filled and Julia sets; infinitesimal dynamics of the nilpotent direction. -->
+
+## Reduced Biquaternions
+
+### Algebra
+
+#### The Algebra and Its Vector Spaces
+
+<a href="articles_maths/reduced-biquaternion-space.html">Reduced Biquaternion Space</a>
+<!-- the algebra $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C} \cong \mathbb{C}\oplus\mathbb{C}$, the basis $1, i, \vec u_{\mathrm r}, i\vec u_{\mathrm r}$, the defining relations and the two idempotents $\tfrac12(1\pm i\vec u_{\mathrm r})$. -->
+
+<a href="articles_maths/reduced-biquaternions-as-a-vector-space-over-r-and-c.html">Reduced Biquaternions as a Vector Space over $\mathbb{R}$ and $\mathbb{C}$</a>
+<!-- the space as a real and as a complex vector space, the change of scalars and the realification. -->
+
+<a href="articles_maths/the-two-involutions-and-the-group-of-involutions.html">The Two Involutions and the Group of Involutions</a>
+<!-- the tessarine conjugation and the coefficient conjugation, their fixed spaces and the group they generate. -->
+
+<a href="articles_maths/the-four-products-their-forms-and-their-algebraic-norms.html">The Four Products, Their Forms and Their Algebraic Norms</a>
+<!-- the four general products on the coordinates, the forms they carry and the algebraic norms they define; the relations and the comparison between them. -->
+
+<a href="articles_maths/the-non-negative-cone-and-the-coordinatewise-order-of-the-reduced-biquaternions.html">The Non-Negative Cone and the Coordinatewise Order of the Reduced Biquaternions</a>
+<!-- The reduced biquaternion algebra carries, besides its product and its four forms, a cone of positivity that the four real coordinates alone define. An element $\breve Q=q_t+iq'_t+\vec u_{\mathrm r}(q_r+iq'_r)$ is declared non-negative when all four of its coordinates are non-negative, and the set of the non-negative elements is the coordinatewise cone -->
+
+#### The Products and the Classes
+
+<a href="articles_maths/introduction-to-the-algebra-of-the-reduced-biquaternions.html">Introduction to the Algebra of the Reduced Biquaternions</a>
+<!-- the definition, the data and the plan. -->
+
+<a href="articles_maths/the-specificities-of-the-algebra-of-the-reduced-biquaternions.html">The Specificities of the Algebra of the Reduced Biquaternions</a>
+<!-- what the structure adds to the shared theory and what it shares with the others. -->
+
+<a href="articles_maths/square-roots-of-one-and-the-idempotents-of-the-algebra-of-the-reduced-biquaternions.html">Square Roots of One and the Idempotents of the Algebra of the Reduced Biquaternions</a>
+<!-- the roots of $1$, the idempotents and the projections they carry. -->
+
+<a href="articles_maths/square-roots-of-zero-and-the-nilpotents-of-the-algebra-of-the-reduced-biquaternions.html">Square Roots of Zero and the Nilpotents of the Algebra of the Reduced Biquaternions</a>
+<!-- the roots of $0$ and the nilpotents, product by product. -->
+
+<a href="articles_maths/square-roots-of-a-general-element-in-the-algebra-of-the-reduced-biquaternions.html">Square Roots of a General Element in the Algebra of the Reduced Biquaternions</a>
+<!-- the roots of a general element, with the existence and the count. -->
+
+<a href="articles_maths/ideals-and-peirce-decomposition-of-the-algebra-of-the-reduced-biquaternions.html">Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions</a>
+<!-- the two minimal ideals and the Peirce decomposition along the two idempotents. -->
+
+<a href="articles_maths/the-peirce-decomposition-of-the-reduced-biquaternion-algebra.html">The Peirce Decomposition of the Reduced Biquaternion Algebra</a>
+<!-- the algebra $\mathbb{B}^{\mathrm{red}}=\mathbb{C}[\vec u_{\mathrm r}]/(\vec u_{\mathrm r}^2+1)$ of complex dimension $2$; the family $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$, central, so the mixed components vanish; the two lines $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$ and the componentwise product; the roots $\pm1,\pm i\vec u_{\mathrm r}$; the product decomposition $\mathbb{B}^{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$; the degenerate case of the general construction. -->
+
+<a href="articles_maths/the-peirce-basis-of-the-reduced-biquaternion-algebra.html">The Peirce Basis of the Reduced Biquaternion Algebra</a>
+<!-- the pair $\{\Pi_+,\Pi_-\}$ as the Peirce basis, forced because the mixed lines are zero; no frame freedom; the coordinates $\breve Q_\pm=u\pm v$ and the diagonal array; the dimension count $0=0+0$; the automorphism $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$ swapping the two lines. -->
+
+<a href="articles_maths/spinors-as-peirce-coordinates-in-the-reduced-biquaternion-algebra.html">Spinors as Peirce Coordinates in the Reduced Biquaternion Algebra</a>
+<!-- the rows $(\breve Q_+,0)$ and $(0,\breve Q_-)$; a spinor as a single complex scalar; no frame freedom because the basis is canonical; no graded split, the two rows being the two factors; no half-angle, the family having no continuous parameter. -->
+
+#### The Forms and the Reduced Norm
+
+<a href="articles_maths/the-forms-of-the-algebra-of-the-reduced-biquaternions.html">The Forms of the Algebra of the Reduced Biquaternions</a>
+<!-- the bilinear and sesquilinear forms the structure carries. -->
+
+<a href="articles_maths/norm-and-invertibility-in-the-algebra-of-the-reduced-biquaternions.html">Norm and Invertibility in the Algebra of the Reduced Biquaternions</a>
+<!-- the algebraic norm, the invertibility criterion and the group of invertibles. -->
+
+<a href="articles_maths/the-group-of-invertibles-of-the-algebra-of-the-reduced-biquaternions.html">The Group of Invertibles of the Algebra of the Reduced Biquaternions</a>
+<!-- the group of invertibles and the complement of the zero-divisor cone. -->
+
+<a href="articles_maths/zero-divisors-of-the-algebra-of-the-reduced-biquaternions.html">Zero Divisors of the Algebra of the Reduced Biquaternions</a>
+<!-- the zero divisors, the null cone and its structure. -->
+
+<a href="articles_maths/annihilators-of-the-algebra-of-the-reduced-biquaternions.html">Annihilators of the Algebra of the Reduced Biquaternions</a>
+<!-- the annihilators of an element and the two-sided annihilator of the structure. -->
+
+#### Algebra with the Reduced Norm
+
+<a href="articles_maths/modulus-unit-polar-decomposition-of-reduced-biquaternions.html">Modulus–Unit Polar Decomposition of Reduced Biquaternions</a>
+<!-- This article treats the modulus–unit polar decomposition of a reduced biquaternion: the writing The decomposition is the polar decomposition of the algebra for the coefficient conjugation. The bar fixes $1$ and $i\vec u_{\mathrm r}$ and conjugates the complex coefficients, and the modulus is the unique positive square root -->
+
+<a href="articles_maths/rational-chart-polar-decomposition-of-reduced-biquaternions.html">Rational-Chart Polar Decomposition of Reduced Biquaternions</a>
+<!-- The modulus–unit polar decomposition of *Modulus–Unit Polar Decomposition of Reduced Biquaternions* writes every unit as This article names it. For real numbers $s_1,s_2$ put Nothing in the decomposition changes. The modulus is still $\breve M_{\mathrm{mod}}$, the element $u=u(s_1,s_2)$ is still the same unit factor, and the pair $(\breve M_{\mathrm{mod}},u)$ is still unique. The only new object is the pair of real numbers $(s_1,s_2)$, which replaces the point of the torus by a point of the plane. -->
+
+#### Spectral Algebra with the Reduced Norm
+
+<a href="articles_maths/radial-and-non-radial-splits-in-the-reduced-biquaternion-algebra.html">Radial and Non-Radial Splits in the Reduced Biquaternion Algebra</a>
+<!-- the eigenvalues $Q_+$ and $Q_-$ in idempotent coordinates; repeated eigenvalues exactly when $Q_+=Q_-$; every element semisimple; the absence of a defective set; the comparison with the biquaternion cone. -->
+
+<a href="articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html">Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion</a>
+<!-- the eigenvalue decomposition along the two fixed central idempotents, with the spectrum, the eigenprojections, the Peirce reading, the eigenbasis $(\Pi_+,\Pi_-)$ with the matrix of $L_{\breve Q}$ diagonal, the two spinor spaces as the two columns, the matrix reading in *Eigenbasis of a Reduced Biquaternion in Matrix Elements Representations*, and the degenerate regimes. -->
+
+<a href="articles_maths/worked-examples-of-eigenbasis-of-a-reduced-biquaternion.html">Worked Examples of Eigenbasis of a Reduced Biquaternion</a>
+<!-- This article computes the eigenvalue decomposition and the eigenbasis of eight reduced biquaternions, one after another. The eight elements are those of *Worked Examples of Polar Decomposition of Reduced Biquaternions*, so that the spectral data and the polar data can be read side by side. The decomposition, the eigenprojections and the eigenbasis are those of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*; no definition or proof is repeated. -->
+
+<a href="articles_maths/relations-between-the-reduced-norm-and-the-regular-and-radial-strata.html">Relations between the Reduced Norm and the Regular and Radial Strata</a>
+<!-- the reduced norm $Q_+Q_-$ and the discriminant $(Q_+-Q_-)^2$; their independence; the zero divisors $Q_+=0$ or $Q_-=0$ are Radial; the central line as the Regular and Non-Radial set. -->
+
+<a href="articles_maths/the-four-strata-of-the-reduced-biquaternion-algebra.html">The four strata of the Reduced Biquaternion Algebra</a>
+<!-- the four strata in idempotent coordinates; all four nonempty; the two punctured hyperplanes, the central line and the origin; the absence of a defective stratum. -->
+
+#### Remarkable Subspaces
+
+<a href="articles_maths/introduction-to-the-remarkable-subspaces.html">Introduction to the Remarkable Subspaces</a>
+<!-- the centre, the vector subspace, the Hermitian and the anti-Hermitian subspaces and the idempotent lines. -->
+
+<a href="articles_maths/decompositions-along-the-remarkable-subspaces.html">Decompositions Along the Remarkable Subspaces</a>
+<!-- the block decomposition along the two involutions and the decomposition along the idempotents. -->
+
+<a href="articles_maths/comparison-of-the-remarkable-subspaces.html">Comparison of the Remarkable Subspaces</a>
+<!-- the subspaces at a glance, with defining conditions, bases, dimensions and closure. -->
+
+#### Element Representations
+
+<a href="articles_maths/introduction-to-reduced-biquaternion-linear-representations.html">Introduction to Reduced Biquaternion Linear Representations</a>
+<!-- the representations of an element and how they are read. -->
+
+<a href="articles_maths/the-four-vector-element-representation-of-the-reduced-biquaternions.html">The Four-Vector Element Representation of the Reduced Biquaternions</a>
+<!-- the element as a quadruple of real numbers and as a pair of complex numbers. -->
+
+<a href="articles_maths/reduced-biquaternion-algebraic-presentations.html">Reduced Biquaternion Algebraic Presentations</a>
+<!-- the remaining representations and their comparison. -->
+
+#### Matrix Representations
+
+<a href="articles_maths/m2c-reduced-representation.html">$M_2(\mathbb{C})$ Reduced Representation</a>
+<!-- The model is the matrix of the multiplication, and it is symmetric because the algebra is commutative. The reduced biquaternion algebra is Two frames, one model. In the idempotent basis $(\Pi_{+},\Pi_{-})$ the same element is the diagonal matrix $\operatorname{diag}(Q_{+},Q_{-})$, with -->
+
+<a href="articles_maths/m2c-reduced-representation-operators.html">$M_2(\mathbb{C})$ Reduced Representation : Operators</a>
+<!-- The carrier is a commutative semisimple algebra of complex dimension two, and every operator of the pair is a single multiplication, so the whole operator theory of this category is the theory of a two-dimensional subspace of a four-dimensional ambient. -->
+
+### Topology
+
+#### Introduction to Topology on the Reduced Biquaternions
+
+<a href="articles_maths/topology-in-the-space-of-reduced-biquaternions.html">Topology in the Space of Reduced Biquaternions</a>
+<!-- the topology of the space and its relation to the four general products. -->
+
+#### Topology of the Reduced Biquaternion Algebra
+
+<a href="articles_maths/the-euclidean-topology-of-the-reduced-biquaternion-algebra.html">The Euclidean Topology of the Reduced Biquaternion Algebra</a>
+<!-- the Euclidean topology, the group of invertibles as a topological group and the topology of the zero-divisor cone. -->
+
+#### Metrics of the Reduced Biquaternion Algebra
+
+<a href="articles_maths/topology-and-metric-for-each-of-the-operations.html">Topology and Metric for Each of the Operations</a>
+<!-- the topology and the metric attached to each of the four general products. -->
+
+### Analysis
+
+<a href="articles_maths/reduced-biquaternion-analysis.html">Reduced Biquaternion Analysis</a>
+<!-- the analysis on the space and the part the two idempotent factors play. -->
+
+<a href="articles_maths/reduced-biquaternion-regular-functions.html">Reduced Biquaternion Regular Functions</a>
+<!-- regular functions and the Cauchy-Riemann system of the algebra. -->
+
+<a href="articles_maths/reduced-biquaternion-spectral-theory.html">Reduced Biquaternion Spectral Theory</a>
+<!-- spectral theory for the operators on the algebra. -->
+
+<a href="articles_maths/reduced-biquaternion-integration.html">Reduced Biquaternion Integration</a>
+<!-- integration and the integral theorems. -->
+
+<a href="articles_maths/reduced-biquaternion-elementary-functions.html">Reduced Biquaternion Elementary Functions</a>
+<!-- This article defines the elementary functions of a reduced biquaternion variable: the exponential, the logarithm, the powers and roots, and the trigonometric and hyperbolic functions. Each function is defined once, its basic properties are recorded, and its value is read on the two eigenvalues. -->
+
+<a href="articles_maths/reduced-biquaternion-higher-special-functions.html">Reduced Biquaternion Higher Special Functions</a>
+<!-- the higher special functions over the algebra. -->
+
+<a href="articles_maths/reduced-biquaternion-lie-group-and-exponential-structure.html">Reduced Biquaternion Lie Group and Exponential Structure</a>
+<!-- the exponential and the Lie group structure of the group of invertibles. -->
+
+<a href="articles_maths/reduced-biquaternion-discrete-harmonic-analysis.html">Reduced Biquaternion Discrete Harmonic Analysis</a>
+<!-- the discrete reduced biquaternion Fourier transform and the idempotent reduction. -->
+
+<a href="articles_maths/reduced-biquaternion-continuous-harmonic-analysis.html">Reduced Biquaternion Continuous Harmonic Analysis</a>
+<!-- the continuous transform, the convolution theorem and the Bochner theorem. -->
+
+<a href="articles_maths/fueter-theory-for-reduced-biquaternions.html">Fueter Theory for Reduced Biquaternions</a>
+<!-- the Fueter theory on the algebra. -->
+
+#### Polar Decomposition of Reduced Biquaternions
+
+<a href="articles_maths/polar-decomposition-of-reduced-biquaternions.html">Polar Decomposition of Reduced Biquaternions</a>
+<!-- This article treats the polar decomposition of an invertible reduced biquaternion: the writing The exponential and the logarithm are those of *Reduced Biquaternion Elementary Functions*: the exponential is a homomorphism onto the group of invertibles, with kernel the rank-two lattice $2\pi i\mathbb{Z}\oplus\pi(i-\vec u_{\mathrm r})\mathbb{Z}$, and the logarithm is its multivalued inverse. §*The Analytic Setting* states them in the form used below, and they are not derived again. What the article owns is the decomposition itself, its existence and uniqueness, the matrix picture and the exponential coordinates. -->
+
+<a href="articles_maths/worked-examples-of-polar-decomposition-of-reduced-biquaternions.html">Worked Examples of Polar Decomposition of Reduced Biquaternions</a>
+<!-- This article computes the polar decomposition of eight reduced biquaternions, one after another. It is the computational companion of *Polar Decomposition of Reduced Biquaternions*. The decomposition, its existence and uniqueness in the principal diamond, and the two factors are established there and in *Reduced Biquaternion Elementary Functions*; the proofs are not repeated. -->
+
+<a href="articles_maths/relations-between-polar-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html">Relations between Polar Decomposition and Eigenbasis of a Reduced Biquaternion</a>
+<!-- A reduced biquaternion carries two decompositions of the same element. The eigenvalue decomposition of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion* writes $\breve Q=Q_t+Q_r\vec u_{\mathrm r}$ as -->
+
+<a href="articles_maths/worked-examples-of-polar-decomposition-with-eigenbasis-of-reduced-biquaternions.html">Worked Examples of Polar Decomposition with Eigenbasis of Reduced Biquaternions</a>
+<!-- the eight reduced biquaternions of the polar worked examples read in the eigenbasis $(\Pi_+,\Pi_-)$: the idempotents $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$, the basis matrices $[L_1]$, $[L_{\vec u_{\mathrm r}}]$, $[L_i]$, $[L_{i\vec u_{\mathrm r}}]$, $[L_{\Pi_\pm}]$, the two spinors $\xi_+=A_1\Pi_+$ and $\xi_-=A_2\Pi_-$, and the diagonal matrix $\operatorname{diag}(C_+,C_-)$ in each case -->
+
+### Geometry
+
+<a href="articles_maths/reduced-biquaternion-rotations-and-lorentz-transformations.html">Reduced Biquaternion Rotations and Lorentz Transformations</a>
+<!-- the elliptic and the hyperbolic rotation the two factors carry. -->
+
+<a href="articles_maths/reduced-biquaternion-automorphisms-and-derivations.html">Reduced Biquaternion Automorphisms and Derivations</a>
+<!-- the automorphisms and the derivations of the algebra. -->
+
+<a href="articles_maths/the-null-quadric-and-its-projective-geometry.html">The Null Quadric and Its Projective Geometry</a>
+<!-- the null quadric of the norm and its projective geometry. -->
+
+<a href="articles_maths/reduced-biquaternion-versors-and-the-orthogonal-group.html">Reduced Biquaternion Versors and the Orthogonal Group</a>
+<!-- the versors and the orthogonal group of the bilinear form. -->
+
+<a href="articles_maths/the-unitary-group-of-the-reduced-biquaternion-algebra.html">The Unitary Group of the Reduced Biquaternion Algebra</a>
+<!-- the unitary group of the Hermitian form and its decomposition. -->
+
+<a href="articles_maths/reduced-biquaternions-and-hyperbolic-geometry.html">Reduced Biquaternions and Hyperbolic Geometry</a>
+<!-- the hyperbolic geometry the indefinite form carries. -->
+
+<a href="articles_maths/reduced-biquaternion-objects-and-their-matrix-correspondences.html">Reduced Biquaternion Objects and Their Matrix Correspondences</a>
+<!-- the objects of the geometry and their matrix correspondences. -->
+
+<a href="articles_maths/reduced-biquaternion-spin-geometry.html">Reduced Biquaternion Spin Geometry</a>
+<!-- the spin geometry of the algebra. -->
+
+#### Fractal Geometry
+
+<a href="articles_maths/the-reduced-biquaternion-quadratic-map-and-its-julia-sets.html">The Reduced Biquaternion Quadratic Map and Its Julia Sets</a>
+<!-- the quadratic family and its Julia sets. -->
+
+<a href="articles_maths/the-idempotent-decomposition-and-the-split-fractal-of-the-reduced-biquaternions.html">The Idempotent Decomposition and the Split Fractal of the Reduced Biquaternions</a>
+<!-- the reduction of the dynamics to the two complex factors. -->
+
+<a href="articles_maths/the-slices-of-the-reduced-biquaternion-julia-sets.html">The Slices of the Reduced Biquaternion Julia Sets</a>
+<!-- the slices of the Julia sets and their comparison. -->
+
+<a href="articles_maths/the-reduced-biquaternion-iterated-function-systems.html">The Reduced Biquaternion Iterated Function Systems</a>
+<!-- the contractions and the self-similar sets they produce. -->
+
+<a href="articles_maths/the-reduced-biquaternion-mandelbrot-set-and-the-connectedness-locus.html">The Reduced Biquaternion Mandelbrot Set and the Connectedness Locus</a>
+<!-- the connectedness locus and the effect of the zero divisors. -->
+
+<a href="articles_maths/the-hausdorff-dimension-of-the-reduced-biquaternion-julia-sets.html">The Hausdorff Dimension of the Reduced Biquaternion Julia Sets</a>
+<!-- the Hausdorff dimension of the Julia sets. -->
+
+### Applications
+
+<a href="articles_maths/least-squares-and-total-least-squares-over-the-reduced-biquaternions.html">Least Squares and Total Least Squares over the Reduced Biquaternions</a>
+<!-- The approximation of an inconsistent linear system by a solvable one is the least squares problem, and its two refinements are the total least squares problem, in which the data matrix as well as the right-hand side is allowed to be wrong, and the mixed problem, in which only some of the columns of the data matrix are wrong. This article reads the three problems over the reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$, where the system is -->
+
+<a href="articles_maths/matrix-equations-and-structured-solutions-over-the-reduced-biquaternions.html">Matrix Equations and Structured Solutions over the Reduced Biquaternions</a>
+<!-- The linear matrix equation over the reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ is The algebra is commutative, and this is what makes the constrained problem linear. The classical vec identity $\mathrm{vec}(AXB)=(B^{\mathsf T}\otimes A)\mathrm{vec}(X)$ holds over $\mathbb{B}_{\mathrm{red}}$ unchanged, because the coefficients of the algebra commute, so a linear condition on the entries of an unknown is carried into the coefficient matrix by the Kronecker product:… -->
+
+<a href="articles_maths/hermitian-solutions-of-the-pair-matrix-equation-over-the-reduced-biquaternions.html">Hermitian Solutions of the Pair Matrix Equation over the Reduced Biquaternions</a>
+<!-- The pair equation over the reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ is Hermitian is taken in the source's sense, and the corpus's sense is a different condition. The corpus calls Hermitian an element fixed by the star, the plane $\mathbb{R}\{1,ij\}$ of *The Group of Invertibles of the Algebra of the Reduced Biquaternions*. -->
+
+<a href="articles_maths/non-negative-matrix-factorization-over-the-reduced-biquaternions.html">Non-Negative Matrix Factorization over the Reduced Biquaternions</a>
+<!-- Non-negative matrix factorization writes a non-negative matrix as a product of two non-negative matrices of lower rank and reads the result as a basis and a coefficient matrix. Over the reduced biquaternions the same construction is available, and it is constrained by the algebra in a way the real and the complex cases are not: the product of two non-negative reduced biquaternion matrices need not be non-negative, so the constraint must be placed on the structure of one of the two factors and not on its non-negativity alone. The model of the literature is -->
+
+#### Tensors
+
+<a href="articles_maths/reduced-biquaternion-tensors-as-a-vector-space.html">Reduced Biquaternion Tensors as a Vector Space</a>
+<!-- A reduced biquaternion tensor is a rectangular array of reduced biquaternions indexed by three modes. This article fixes the set of such arrays, its slices, its four real coefficient tensors, its two complex readings, its module structure, its transpose and conjugate transpose, and its norms. It is the first article of the tensor branch: no product of tensors is defined here. -->
+
+<a href="articles_maths/the-einstein-product-of-reduced-biquaternion-tensors.html">The Einstein Product of Reduced Biquaternion Tensors</a>
+<!-- A tensor over the reduced biquaternion algebra is an array $A$ of elements of $\mathbb{B}_{\mathrm{red}}$ indexed by several modes, and a product of two tensors is a rule that sums one set of indices of the first against one set of the second. The Einstein product sums the trailing indices of the first tensor against the leading indices of the second, pair by pair, each pair over the same range. It is the Einstein summation convention read as an operation on arrays. -->
+
+<a href="articles_maths/the-t-product-of-reduced-biquaternion-tensors.html">The t-Product of Reduced Biquaternion Tensors</a>
+<!-- The t-product is a product of third-order tensors that keeps the order at three. It contracts the second mode of the first tensor against the first mode of the second, as the matrix product does, and couples the third mode by a circular convolution. This article defines the product by its block circulant matrix, gives its equivalent form under the discrete Fourier transform along the third mode, proves the algebraic laws, identifies the identity and the inverse, and fixes the conjugate transpose that makes the product an adjoint operation. -->
+
+<a href="articles_maths/the-singular-value-decomposition-of-a-reduced-biquaternion-tensor.html">The Singular Value Decomposition of a Reduced Biquaternion Tensor</a>
+<!-- Every matrix has a singular value decomposition, and every third-order tensor has one under the t-product. This article proves the existence of the decomposition $A=U\ast S\ast V^{\mathsf H}$ for a reduced biquaternion tensor, gives the algorithm that computes it from the two complex idempotent coordinates, and records the norm identity that makes the decomposition useful for approximation. The middle factor $S$ is f-diagonal, and the two outer factors are $*$-unitary under the t-product. -->
+
+<a href="articles_maths/eigenvalues-and-eigentensors-of-a-reduced-biquaternion-tensor-and-the-gershgorin-theorem.html">Eigenvalues and Eigentensors of a Reduced Biquaternion Tensor and the Gershgorin Theorem</a>
+<!-- A square tensor of even order acts on the tensors of half its order by the Einstein product of *The Einstein Product of Reduced Biquaternion Tensors*, and an eigentensor $X$ with eigenvalue $\lambda$ satisfies $AX=\lambda X$. The eigenvalue is written on the right as well as on the left, because the algebra is commutative; there is no separate left spectrum as in the quaternion case. But the algebra has zero divisors, and an eigentensor may lie in a single idempotent coordinate of the algebra; the other coordinate of the eigenvalue is then free. -->
+
+<a href="articles_maths/the-moore-penrose-inverse-of-a-reduced-biquaternion-tensor.html">The Moore-Penrose Inverse of a Reduced Biquaternion Tensor</a>
+<!-- The Moore-Penrose inverse of a matrix is the unique matrix satisfying the four Penrose equations. This article defines the same four equations for a reduced biquaternion tensor under the t-product, proves that their solution exists and is unique, computes it from the t-SVD, and records its main properties. The inverse is written $A^\dagger$; the dagger here is the Moore-Penrose inverse of a tensor, not the adjoint of an operator. -->
+
+<a href="articles_maths/tensor-equations-over-the-reduced-biquaternions.html">Tensor Equations over the Reduced Biquaternions</a>
+<!-- This article solves the tensor equation $A\ast X=B$ over the reduced biquaternions. It gives the solvability criterion, the general solution, the Hermitian solution, the least-squares solutions and the minimum-norm least-squares solution, and it treats the right-handed equation $X\ast A=B$. Every statement reduces to the pair of complex tensor equations carried by the two idempotent coordinates. -->
+
+<a href="articles_maths/the-rank-of-a-reduced-biquaternion-tensor-and-its-low-rank-approximation.html">The Rank of a Reduced Biquaternion Tensor and its Low-Rank Approximation</a>
+<!-- the rank of a tensor read on its decomposition of *The Singular Value Decomposition of a Reduced Biquaternion Tensor*, the tubal rank $\mathrm{rank}_{\mathrm{t}}(A)=\#\{i:\lVert S(i,i,:)\rVert_{\mathrm{F}}>0\}$; its equality with the largest rank among the frontal slices of the transform; the truncation to the leading indices and the best rank-$k$ approximation $A_{k}$; the error of the approximation and its minimality over the tensors of that rank; and the comparison with the rank of the matrix case and with the tensor ring decomposition. The matrix approximation it extends is *Least Squares and Total Least Squares over the Reduced Biquaternions*. -->
+
+<a href="articles_maths/zero-divisors-of-the-reduced-biquaternion-tensor-algebra.html">Zero Divisors of the Reduced Biquaternion Tensor Algebra</a>
+<!-- The square reduced biquaternion tensors of a fixed shape form a finite-dimensional algebra under the t-product. This article identifies its units, its zero divisors, and the left and right annihilators of an element. The answer is read on the Fourier transform: a tensor is invertible exactly when every transform slice is an invertible matrix, and a nonzero tensor is a zero divisor exactly when some transform slice is singular in one of the two idempotent coordinates. The article also defines the t-determinant and the t-algebraic norm that decide invertibility. -->
+
+<a href="articles_maths/color-video-compression-and-deblurring-with-reduced-biquaternion-tensors.html">Color Video Compression and Deblurring with Reduced Biquaternion Tensors</a>
+<!-- A color video is a stack of frames, and a stack of frames is a third-order tensor. Encoding the three color channels as the three imaginary units of a reduced biquaternion puts the whole video into one reduced biquaternion tensor, whose t-SVD compresses it and whose tensor equations deblur it. This article describes the encoding, the compression by the rank-$k$ truncation, the peak signal-to-noise ratio, the deblurring by the tensor equation, and the cost of the algorithms against the quaternion tensor algorithms they improve on. -->
+
+## $\mathbb{C}^{3}$ Space
+
+<!-- the complex vector space $\mathbb{C}^3$ of complex dimension three and real dimension six; the category treats the space, its structures, its linear and antilinear maps, its forms, its topology, its analysis and its geometry without a product of two elements. No algebra category sits on $\mathbb{C}^{3}$; this category is the source of the carrier and of the vocabulary of the products on four-dimensional spaces. -->
+
+### Algebra
+
+#### The Space and Its Structures
+
+<a href="articles_maths/the-complex-three-dimensional-space.html">The Complex Three-Dimensional Space</a>
+<!-- the set $\mathbb{C}^{3}$ with basis $e_x,e_y,e_z$; the generic element $Q=Q_1e_x+Q_2e_y+Q_3e_z$; the two scalar structures and the dimensions $3$ over $\mathbb{C}$ and $6$ over $\mathbb{R}$; the coordinate conjugation; no product. -->
+
+<a href="articles_maths/the-complex-structure-j-on-c3.html">The Complex Structure $J$ on $\mathbb{C}^{3}$</a>
+<!-- $J(v)=iv$, $J^2=-I$; the $\mathbb{C}$-linear and antilinear real maps; the real reading; the real form. -->
+
+<a href="articles_maths/the-subspaces-of-c3.html">The Subspaces of $\mathbb{C}^{3}$</a>
+<!-- the complex lines, planes and hyperplanes, the flags and the lattice of subspaces; the dual; the real subspaces; the $J$-invariant and totally real subspaces; the intersection with the real form; $\operatorname{Gr}(1,3)=\mathbb{CP}^{2}$ and $\operatorname{Gr}(2,3)=\mathbb{CP}^{2}$. -->
+
+<a href="articles_maths/the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c3.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$</a>
+<!-- $H$ and $B$ with identity Gram matrices; the three-dimensional space $\Lambda^{2}(\mathbb{C}^{3})^{*}$; the Hodge star using the volume form, which identifies $\Lambda^{2}(\mathbb{C}^{3})^{*}$ with $(\mathbb{C}^{3})^{*}$ and with $\mathbb{C}^{3}$; no Pfaffian in odd dimension; the isotropic cone of $B$; the behaviour under $J$. -->
+
+<a href="articles_maths/the-dual-of-c3-and-the-sesquilinear-pairing.html">The Dual of $\mathbb{C}^{3}$ and the Sesquilinear Pairing</a>
+<!-- the dual and the dual basis; the natural pairing; the conjugate dual; the Hermitian identification; the transpose and the adjoint. -->
+
+<a href="articles_maths/the-realification-of-c3.html">The Realification of $\mathbb{C}^{3}$</a>
+<!-- $\mathbb{C}^{3}$ as $\mathbb{R}^{6}$; the restriction of scalars; the recovery of $J$; the inertias of $\operatorname{Re}H$, $\operatorname{Im}H$, $\operatorname{Re}B$, $\operatorname{Im}B$; the real and imaginary parts of the alternating forms; the dictionary. -->
+
+#### Linear Maps and the Endomorphism Algebra
+
+<a href="articles_maths/the-endomorphisms-of-c3.html">The Endomorphisms of $\mathbb{C}^{3}$</a>
+<!-- $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{3})\cong\mathsf{M}_{3}(\mathbb{C})$, complex dimension $9$, real dimension $18$; the basis $E_{ij}$; trace, determinant, characteristic polynomial; $\mathrm{GL}_{3}(\mathbb{C})$, $\mathrm{SL}_{3}(\mathbb{C})$, $\mathrm{PGL}_{3}(\mathbb{C})$; $\operatorname{End}_{\mathbb{R}}(\mathbb{C}^{3})\cong\mathsf{M}_{6}(\mathbb{R})$; the centraliser of $J$ and the double centraliser. -->
+
+<a href="articles_maths/the-antilinear-maps-on-c3.html">The Antilinear Maps on $\mathbb{C}^{3}$</a>
+<!-- $TJ=-JT$; $T=SJ$ with $S$ complex-linear; the real subspace of dimension $18$; $\operatorname{End}_{\mathbb{R}}(\mathbb{C}^{3})=\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{3})\oplus\operatorname{Hom}_{\bar{\mathbb{C}}}$; composition; the conjugate dual. -->
+
+<a href="articles_maths/the-sesquilinear-forms-on-c3.html">The Sesquilinear Forms on $\mathbb{C}^{3}$</a>
+<!-- the forms linear in one slot and conjugate-linear in the other; matrix representation; Hermitian and skew-Hermitian forms; nondegeneracy; the standard form; $\mathrm{U}(3)$; the bijection with endomorphisms through the standard Hermitian form. -->
+
+<a href="articles_maths/the-adjoint-and-the-spectral-theorem-on-c3.html">The Adjoint and the Spectral Theorem on $\mathbb{C}^{3}$</a>
+<!-- the adjoint $A^{\dagger}$ relative to the standard Hermitian form; Hermitian, skew-Hermitian, unitary and normal operators; orthonormal bases; projections. -->
+
+<a href="articles_maths/the-singular-value-decomposition-of-the-operators-on-c3.html">The Singular Value Decomposition of the Operators on $\mathbb{C}^{3}$</a>
+<!-- $A=\sum_i\sigma_i u_i v_i^{\dagger}$ with orthonormal families; the singular values; the unitary orbits; $\lvert A\rvert=\sqrt{A^{\dagger}A}$; the polar decomposition. -->
+
+<a href="articles_maths/the-tensor-square-of-c3.html">The Tensor Square of $\mathbb{C}^{3}$</a>
+<!-- $\mathbb{C}^{3}\otimes_{\mathbb{C}}\mathbb{C}^{3}\cong\mathbb{C}^{9}$; the decomposition $\operatorname{Sym}^{2}\oplus\Lambda^{2}$ of dimensions $6+3$; the induced $\mathrm{GL}_{3}(\mathbb{C})$-action; the symmetric and alternating pairings; the Veronese embedding. -->
+
+<a href="articles_maths/the-exterior-algebra-and-the-cross-product-on-c3.html">The Exterior Algebra and the Cross Product on $\mathbb{C}^{3}$</a>
+<!-- $\Lambda^{2}(\mathbb{C}^{3})$ and $\Lambda^{3}(\mathbb{C}^{3})$; the Hodge star; the alternating form and the volume form; the cross product $u\times v$ as the vector representing $u\wedge v$ through the volume form; the determinant as the triple product; the relation to $\mathfrak{so}_{3}(\mathbb{C})\cong\mathfrak{sl}_{2}(\mathbb{C})$. -->
+
+<a href="articles_maths/the-classical-groups-of-c3.html">The Classical Groups of $\mathbb{C}^{3}$</a>
+<!-- $\mathrm{GL}_{3}(\mathbb{C})$, $\mathrm{SL}_{3}(\mathbb{C})$, $\mathrm{U}(3)$, $\mathrm{SU}(3)$, $\mathrm{O}(3,\mathbb{C})$, $\mathrm{SO}(3,\mathbb{C})$; the forms that define them; the dimensions; the inclusions; the absence of a symplectic group in odd dimension. -->
+
+<a href="articles_maths/the-lie-algebra-of-the-endomorphisms-of-c3.html">The Lie Algebra of the Endomorphisms of $\mathbb{C}^{3}$</a>
+<!-- $\mathfrak{gl}_{3}(\mathbb{C})$, $\mathfrak{sl}_{3}(\mathbb{C})$, $\mathfrak{u}(3)$, $\mathfrak{su}(3)$; the commutator; the trace form. -->
+
+#### Matrix Representations
+
+<a href="articles_maths/c3-as-the-defining-representation-of-m3c.html">$\mathbb{C}^{3}$ as the Defining Representation of $\mathsf{M}_{3}(\mathbb{C})$</a>
+<!-- the carrier, its bases, the action of the algebra, the links to the $M_{3}(\mathbb{C})$ category. -->
+
+### Topology
+
+<a href="articles_maths/the-topology-of-c3.html">The Topology of $\mathbb{C}^{3}$</a>
+<!-- $\mathbb{C}^{3}\cong\mathbb{R}^{6}$; contractibility; the norm as a proper map; the unit sphere $S^{5}$; the complement of the origin; $\mathrm{GL}_{3}(\mathbb{C})\simeq\mathrm{U}(3)$; the fundamental group $\mathbb{Z}$; the homotopy and homology of $\mathrm{U}(3)$. -->
+
+<a href="articles_maths/the-compactifications-of-c3.html">The Compactifications of $\mathbb{C}^{3}$</a>
+<!-- the one-point compactification $S^{6}$ and the projective compactification $\mathbb{CP}^{3}=\mathbb{C}^{3}\cup\mathbb{CP}^{2}$; the cell decomposition, the homology and the Euler characteristic $4$; the line at infinity. -->
+
+<a href="articles_maths/the-unit-sphere-and-the-hopf-fibration-on-c3.html">The Unit Sphere and the Hopf Fibration on $\mathbb{C}^{3}$</a>
+<!-- $S^{5}\subset\mathbb{C}^{3}$; the Hopf map $S^{5}\to\mathbb{CP}^{2}$ with fibre $S^{1}$; $\pi_{2}(\mathbb{CP}^{2})=\mathbb{Z}$; the fibration and its linking; the CR structure on $S^{5}$ as the boundary of the ball. -->
+
+<a href="articles_maths/the-grassmannians-of-c3.html">The Grassmannians of $\mathbb{C}^{3}$</a>
+<!-- $\operatorname{Gr}(1,3)=\mathbb{CP}^{2}$ and $\operatorname{Gr}(2,3)=\mathbb{CP}^{2}$ through the dual; the real Grassmannians; the Schubert cells; the Euler characteristics; the flag manifold. -->
+
+### Analysis
+
+<a href="articles_maths/analysis-on-c3.html">Analysis on $\mathbb{C}^{3}$</a>
+<!-- the Cauchy–Riemann equations in three variables; the Wirtinger operators; the ring $\mathcal{O}(\mathbb{C}^{3})$; the maximum principle and the identity theorem; the iterated Cauchy formula on the polydisc; the link to several complex variables. -->
+
+<a href="articles_maths/the-ball-and-the-bicylinder-in-c3.html">The Ball and the Bicylinder in $\mathbb{C}^{3}$</a>
+<!-- the ball $\mathbb{B}^{3}$ and the polydisc $\Delta^{3}$; the automorphism groups $\mathrm{PU}(3,1)$ and $(\mathrm{PSL}_{2}(\mathbb{R}))^{3}\rtimes S_{3}$; the non-biholomorphism; the boundary geometry; the Reinhardt domains; the Bergman kernel and the Schwarz lemma. -->
+
+<a href="articles_maths/the-dbar-problem-and-the-bochner-martinelli-integral-on-c3.html">The $\bar\partial$-Problem and the Bochner–Martinelli Integral on $\mathbb{C}^{3}$</a>
+<!-- the $(p,q)$-forms, the Dolbeault complex, the $\bar\partial$-Poincaré lemma on the polydisc, the Bochner–Martinelli kernel, the jump formula, the Hartogs extension theorem. -->
+
+<a href="articles_maths/harmonic-analysis-on-c3.html">Harmonic Analysis on $\mathbb{C}^{3}$</a>
+<!-- $\mathbb{C}^{3}\cong\mathbb{R}^{6}$ as a locally compact abelian group; the Fourier transform and convolution; the Paley–Wiener theorem; the spherical harmonics; the Laplacian. -->
+
+### Geometry
+
+<a href="articles_maths/the-flat-kahler-structure-of-c3.html">The Flat Kähler Structure of $\mathbb{C}^{3}$</a>
+<!-- $J$, the Hermitian metric, the Kähler form $\Omega=\frac{i}{2}\sum_\mu dQ_\mu\wedge d\overline{Q}_\mu$; zero curvature; the holomorphic isometries $\mathbb{C}^{3}\rtimes\mathrm{U}(3)$. -->
+
+<a href="articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c3.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$</a>
+<!-- $B(Q)=\sum_\mu Q_\mu^{2}$; the quadric cone in $\mathbb{C}^{3}$; its image in $\mathbb{CP}^{2}$, a smooth conic $\mathbb{CP}^{1}$; the real picture; the comparison with the null quadric of the split-complex and split-quaternion algebras. -->
+
+<a href="articles_maths/the-biquaternion-discriminant-and-the-bilinear-form-on-c3.html">The Biquaternion Discriminant and the Bilinear Form on $\mathbb{C}^{3}$</a>
+<!-- the vector subspace of the biquaternion algebra identified with $\mathbb{C}^{3}$; the discriminant square $B^2$ as the diagonal of the standard bilinear form; the discriminant cone as the isotropic cone; Radial and Non-Radial as complement and cone; the real and imaginary parts; the sign under $J$ and the contrast with the Hermitian form. -->
+
+<a href="articles_maths/the-complex-projective-space-cp2.html">The Complex Projective Space $\mathbb{CP}^{2}$</a>
+<!-- the homogeneous coordinates; the charts and the cell decomposition; the hyperplane bundle; $\mathbb{CP}^{2}$ as the space of complex lines in $\mathbb{C}^{3}$; the Fubini–Study metric and its Kähler form. -->
+
+<a href="articles_maths/the-affine-and-polynomial-automorphisms-of-c3.html">The Affine and Polynomial Automorphisms of $\mathbb{C}^{3}$</a>
+<!-- the affine group $\mathbb{C}^{3}\rtimes\mathrm{GL}_{3}(\mathbb{C})$; the polynomial automorphisms and the Jacobian; the tame automorphisms; the Nagata automorphism as the first wild one and the detail of its construction; the Jacobian conjecture. -->
+
+<a href="articles_maths/the-quadrics-of-c3-and-the-segre-embedding.html">The Quadrics of $\mathbb{C}^{3}$ and the Segre Embedding</a>
+<!-- the rank stratification of the bilinear forms; the smooth conic in $\mathbb{CP}^{2}$ as $\mathbb{CP}^{1}$; the Segre embedding $\mathbb{CP}^{1}\times\mathbb{CP}^{1}\hookrightarrow\mathbb{CP}^{3}$; the Veronese embedding. -->
+
+### Fractal Geometry
+
+<a href="articles_maths/the-polynomial-maps-of-c3.html">The Polynomial Maps of $\mathbb{C}^{3}$</a>
+<!-- the iteration of polynomial maps in three complex variables; the Julia sets; the Hénon maps of $\mathbb{C}^{2}$ cited; the Nagata automorphism cited to The Affine and Polynomial Automorphisms of $\mathbb{C}^{3}$. -->
+
+## $\mathbb{C}^{4}$ Space
+
+<!-- the complex vector space $\mathbb{C}^4$ of complex dimension four and real dimension eight; the category treats the space, its structures, its linear and antilinear maps, its forms, its topology, its analysis and its geometry without a product of two elements. The products of two elements belong to the Biquaternions category; this category is the source of the carrier and of the vocabulary the products use. -->
+
+### Algebra
+
+#### The Space and Its Structures
+
+<a href="articles_maths/the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>
+<!-- the complex vector space $\mathbb{C}^{4}$ with basis $e_t,e_x,e_y,e_z$ and the scalar imaginary $i$; the generic element $\tilde Q=Q_te_t+\vec Q$ and its real, complex and quaternionic coordinate systems; the eight real coordinates and the four complex ones; the scalar–vector split; the labels of the four directions and the two free bits, the cyclic order of $x,y,z$ and the sign of $i$; no product and no table. -->
+
+<a href="articles_maths/the-complex-structure-j.html">The Complex Structure $J$</a>
+<!-- the operator $J(\tilde Q)=i\tilde Q$; $J^2=-I$; a real-linear map is $\mathbb{C}$-linear if and only if $TJ=JT$ and $\mathbb{C}$-antilinear if and only if $TJ=-JT$; the linear–antilinear decomposition of a real-linear map; the real reading of the space and its real form. No product is used. -->
+
+<a href="articles_maths/the-four-conjugations.html">The Four Conjugations</a>
+<!-- the four maps ${}^{\natural}$, $\bar{\cdot}$, ${}^{*}=\bar{\cdot}\circ{}^{\natural}$, $\flat=-{}^{*}$; their sign patterns on the eight real coordinates; the linear or antilinear class of each; the involutions and their composites; the Klein four-group $V_4$, its Cayley table, its three subgroups and the three splittings; the orbits; the anti-Hermitian conjugation outside the group. No product is used. -->
+
+<a href="articles_maths/the-subspaces-of-c4.html">The Subspaces of $\mathbb{C}^4$</a>
+<!-- the complex lines, hyperplanes, flags and the lattice of subspaces; the real subspaces; the $J$-invariant and totally real subspaces; the intersection with the real form. -->
+
+<a href="articles_maths/the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c4.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</a>
+<!-- $H$ and $B$ with identity Gram matrices; the six-dimensional space $\Lambda^{2}(\mathbb{C}^{4})^{*}$; the Hodge star and the $3+3$ split; the Pfaffian; the three pairings; the isotropic sets; the behaviour under $J$. -->
+
+<a href="articles_maths/the-dual-of-c4-and-the-sesquilinear-pairing.html">The Dual of $\mathbb{C}^4$ and the Sesquilinear Pairing</a>
+<!-- the dual and the dual basis; the natural pairing; the conjugate dual; the Hermitian identification; the transpose and the adjoint. -->
+
+<a href="articles_maths/the-realification-of-c4.html">The Realification of $\mathbb{C}^4$</a>
+<!-- $\mathbb{C}^{4}$ as $\mathbb{R}^{8}$; restriction of scalars; recovery of $J$; the real and imaginary parts of $H$ and $B$: $\operatorname{Re}H$ of inertia $(8,0)$, $\operatorname{Im}H$ symplectic of rank $8$, and $\operatorname{Re}B$, $\operatorname{Im}B$ both of inertia $(4,4)$; the symplectic real and imaginary parts of the alternating forms; the dictionary. -->
+
+#### Linear Maps and the Endomorphism Algebra
+
+<a href="articles_maths/the-endomorphisms-of-c4.html">The Endomorphisms of $\mathbb{C}^4$</a>
+<!-- $\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{4})\cong\mathsf{M}_{4}(\mathbb{C})$, complex dimension $16$, real dimension $32$; the basis $E_{ij}$; trace, determinant, characteristic polynomial; $\mathrm{GL}_{4}(\mathbb{C})$, $\mathrm{SL}_{4}(\mathbb{C})$, $\mathrm{PGL}_{4}(\mathbb{C})$; $\operatorname{End}_{\mathbb{R}}(\mathbb{C}^{4})\cong\mathsf{M}_{8}(\mathbb{R})$; the centraliser of $J$ and the double centraliser. -->
+
+<a href="articles_maths/the-antilinear-maps-on-c4.html">The Antilinear Maps on $\mathbb{C}^{4}$</a>
+<!-- $TJ=-JT$; $T=SJ$ with $S$ complex-linear; the real subspace of dimension $32$; $\operatorname{End}_{\mathbb{R}}(\mathbb{C}^{4})=\operatorname{End}_{\mathbb{C}}(\mathbb{C}^{4})\oplus\operatorname{Hom}_{\bar{\mathbb{C}}}$; composition with linear maps; the conjugate dual. -->
+
+<a href="articles_maths/the-sesquilinear-forms-on-c4.html">The Sesquilinear Forms on $\mathbb{C}^{4}$</a>
+<!-- the forms linear in one slot and conjugate-linear in the other; matrix representation; Hermitian and skew-Hermitian forms; nondegeneracy; the standard form; $\mathrm{U}(4)$; the bijection with endomorphisms through the standard Hermitian form. -->
+
+<a href="articles_maths/the-adjoint-and-the-spectral-theorem-on-c4.html">The Adjoint and the Spectral Theorem on $\mathbb{C}^{4}$</a>
+<!-- the adjoint $A^{\dagger}$ relative to the standard Hermitian form; Hermitian, skew-Hermitian, unitary and normal operators; orthonormal bases; projections. -->
+
+<a href="articles_maths/the-singular-value-decomposition-of-the-operators-on-c4.html">The Singular Value Decomposition of the Operators on $\mathbb{C}^{4}$</a>
+<!-- $A=\sum_i\sigma_i u_i v_i^{\dagger}$ with orthonormal families; the singular values; the unitary orbits; $\lvert A\rvert=\sqrt{A^{\dagger}A}$; the polar decomposition. -->
+
+<a href="articles_maths/the-tensor-square-of-c4.html">The Tensor Square of $\mathbb{C}^{4}$</a>
+<!-- $\mathbb{C}^{4}\otimes_{\mathbb{C}}\mathbb{C}^{4}\cong\mathbb{C}^{16}$; the decomposition $\operatorname{Sym}^{2}\oplus\Lambda^{2}$ of dimensions $10+6$; the induced $\mathrm{GL}_{4}(\mathbb{C})$-action; the symmetric and alternating pairings; the Veronese embedding. -->
+
+<a href="articles_maths/the-exterior-square-the-splitting-and-the-klein-quadric-of-c4.html">The Exterior Square, the Splitting and the Klein Quadric of $\mathbb{C}^{4}$</a>
+<!-- $\Lambda^{2}\mathbb{C}^{4}$ of dimension $6$; the Hodge star and the split $3+3$; the Pfaffian; $\operatorname{Gr}(2,4)$ as the Klein quadric in $\mathbb{P}^{5}$; $\mathfrak{so}_{4}(\mathbb{C})\cong\mathfrak{sl}_{2}(\mathbb{C})\oplus\mathfrak{sl}_{2}(\mathbb{C})$. -->
+
+<a href="articles_maths/the-classical-groups-of-c4.html">The Classical Groups of $\mathbb{C}^{4}$</a>
+<!-- $\mathrm{GL}_{4}(\mathbb{C})$, $\mathrm{SL}_{4}(\mathbb{C})$, $\mathrm{U}(4)$, $\mathrm{SU}(4)$, $\mathrm{O}(4,\mathbb{C})$, $\mathrm{SO}(4,\mathbb{C})$, $\mathrm{Sp}_{4}(\mathbb{C})$; the forms that define them; the dimensions; the inclusions. -->
+
+### Topology
+
+<a href="articles_maths/the-topology-of-c4.html">The Topology of $\mathbb{C}^{4}$</a>
+<!-- $\mathbb{C}^{4}\cong\mathbb{R}^{8}$; contractibility; the norm as a proper map; the unit sphere $S^{7}$; the complement of the origin; $\mathrm{GL}_{4}(\mathbb{C})\simeq\mathrm{U}(4)$; the fundamental group $\mathbb{Z}$; the homotopy and homology of $\mathrm{U}(4)$. -->
+
+<a href="articles_maths/the-compactifications-of-c4.html">The Compactifications of $\mathbb{C}^{4}$</a>
+<!-- the one-point compactification $S^{8}$ and the projective compactification $\mathbb{CP}^{4}=\mathbb{C}^{4}\cup\mathbb{CP}^{3}$; the cell decomposition, the homology and the Euler characteristic $5$; the line at infinity. -->
+
+<a href="articles_maths/the-unit-sphere-and-the-hopf-fibration-on-c4.html">The Unit Sphere and the Hopf Fibration on $\mathbb{C}^{4}$</a>
+<!-- $S^{7}\subset\mathbb{C}^{4}$; the Hopf map $S^{7}\to\mathbb{CP}^{3}$ with fibre $S^{1}$; $\pi_{2}(\mathbb{CP}^{3})=\mathbb{Z}$; the quaternionic Hopf fibration $S^{3}\to S^{7}\to S^{4}$; the CR structure on $S^{7}$. -->
+
+<a href="articles_maths/the-grassmannians-of-c4.html">The Grassmannians of $\mathbb{C}^{4}$</a>
+<!-- $\operatorname{Gr}(k,4)$ for $k=1,2,3$; $\operatorname{Gr}(1,4)=\mathbb{CP}^{3}$; the Klein quadric $\operatorname{Gr}(2,4)$; the real Grassmannians; the Schubert cells; the Euler characteristics. -->
+
+### Analysis
+
+<a href="articles_maths/analysis-on-c4.html">Analysis on $\mathbb{C}^{4}$</a>
+<!-- the Cauchy–Riemann equations in four variables; the Wirtinger operators; the ring $\mathcal{O}(\mathbb{C}^{4})$; the maximum principle and the identity theorem; the iterated Cauchy formula on the polydisc; Hartogs extension. -->
+
+<a href="articles_maths/the-ball-and-the-bicylinder-in-c4.html">The Ball and the Bicylinder in $\mathbb{C}^{4}$</a>
+<!-- the ball $\mathbb{B}^{4}$ and the polydisc $\Delta^{4}$; the automorphism groups $\mathrm{PU}(4,1)$ and $(\mathrm{PSL}_{2}(\mathbb{R}))^{4}\rtimes S_{4}$; the non-biholomorphism; the boundary geometry; the Reinhardt domains; the Bergman kernel and the Schwarz lemma. -->
+
+<a href="articles_maths/the-dbar-problem-and-the-bochner-martinelli-integral-on-c4.html">The $\bar\partial$-Problem and the Bochner–Martinelli Integral on $\mathbb{C}^{4}$</a>
+<!-- the $(p,q)$-forms, the Dolbeault complex, the $\bar\partial$-Poincaré lemma on the polydisc, the Bochner–Martinelli kernel, the jump formula, the Hartogs extension theorem. -->
+
+<a href="articles_maths/harmonic-analysis-on-c4.html">Harmonic Analysis on $\mathbb{C}^{4}$</a>
+<!-- $\mathbb{C}^{4}\cong\mathbb{R}^{8}$ as a locally compact abelian group; the Fourier transform and convolution; the Paley–Wiener theorem; the spherical harmonics; the Laplacian. -->
+
+### Geometry
+
+<a href="articles_maths/the-flat-kahler-structure-of-c4.html">The Flat Kähler Structure of $\mathbb{C}^{4}$</a>
+<!-- $J$, the Hermitian metric, the Kähler form $\Omega=\frac{i}{2}\sum_\mu dQ_\mu\wedge d\overline{Q}_\mu$; zero curvature; the holomorphic isometries $\mathbb{C}^{4}\rtimes\mathrm{U}(4)$. -->
+
+<a href="articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c4.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{4}$</a>
+<!-- $B(Q)=\sum_\mu Q_\mu^{2}$; the quadric in $\mathbb{CP}^{3}$; the real picture; the comparison with the null quadric of the split-quaternions. -->
+
+<a href="articles_maths/the-complex-projective-space-cp3.html">The Complex Projective Space $\mathbb{CP}^{3}$</a>
+<!-- the homogeneous coordinates; the charts and the cell decomposition; the hyperplane bundle; $\mathbb{CP}^{3}$ as the space of complex lines in $\mathbb{C}^{4}$; the Fubini–Study metric and its Kähler form; the twistor fibration. -->
+
+<a href="articles_maths/the-affine-and-polynomial-automorphisms-of-c4.html">The Affine and Polynomial Automorphisms of $\mathbb{C}^{4}$</a>
+<!-- the affine group $\mathbb{C}^{4}\rtimes\mathrm{GL}_{4}(\mathbb{C})$; the polynomial automorphisms and the Jacobian; the tame and wild automorphisms; the Nagata automorphism; the Jacobian conjecture. -->
+
+## Biquaternions
+
+### Algebra
+
+#### The Four-Dimensional Complex Space
+
+<a href="articles_maths/the-complex-four-dimensional-space-of-the-biquaternion-carrier.html">The Complex Four-Dimensional Space of the Biquaternion Carrier</a>
+<!-- the biquaternion carrier $\mathbb{C}^{4}$: the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, the scalar $i$, the generic element $\tilde Q$, the scalar--vector split, the three coordinate systems, and the vector-space identification with $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$; no product. -->
+
+<a href="articles_maths/the-complex-structure-j-of-the-biquaternion-carrier.html">The Complex Structure $J$ of the Biquaternion Carrier</a>
+<!-- $J(\tilde Q)=i\tilde Q$, $J^{2}=-I$; the matrix in the paired real basis; the criterion $TJ=JT$ for complex-linear and $TJ=-JT$ for complex-antilinear real maps; the splitting $T_{\pm}=\tfrac12(T\mp JTJ)$; the realification $\mathbb{R}^{8}$ distinguished from the real form $V_{\mathbb{R}}\cong\mathbb{R}^{4}$. -->
+
+<a href="articles_maths/the-four-conjugations-of-the-biquaternion-carrier.html">The Four Conjugations of the Biquaternion Carrier</a>
+<!-- the quaternion conjugation ${}^{\natural}$, the coefficient conjugation $\bar{\cdot}$, the Hermitian conjugation ${}^{*}=\bar{\cdot}\circ{}^{\natural}$ and the anti-Hermitian conjugation $\flat=-{}^{*}$; the sign patterns on the eight real coordinates; linearity and antilinearity; the Klein group $\{\mathrm{id},{}^{\natural},\bar{\cdot},{}^{*}\}$; the three splittings and the orbits. -->
+
+<a href="articles_maths/the-coordinate-systems-of-a-biquaternion-element.html">The Coordinate Systems of a Biquaternion Element</a>
+<!-- the complex, real and quaternionic coordinates of $\tilde Q$; the bases and the scalar systems $\mathbb{C}$, $\mathbb{R}$ and $\mathbb{H}$; the labels $t,x,y,z$ and the two free bits of orientation and scalar sign. -->
+
+<a href="articles_maths/the-distinguished-subspaces-of-the-biquaternion-carrier.html">The Distinguished Subspaces of the Biquaternion Carrier</a>
+<!-- the scalar line $\mathbb{C}e_t$, the vector subspace $\mathbb{C}\vec e_x\oplus\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z$, the totally real span $V_{\mathbb{R}}$ and its $i$-multiple, the quaternion and $i$-quaternion subspaces, and the three splittings; no product, ideal or axis. -->
+
+<a href="articles_maths/the-standard-hermitian-and-bilinear-forms-on-the-biquaternion-carrier.html">The Standard Hermitian and Bilinear Forms on the Biquaternion Carrier</a>
+<!-- the standard Hermitian form $H(\tilde Q,\tilde R)=\sum_\mu Q_\mu\bar R_\mu$ and the standard bilinear form $B_{\mathrm{std}}(\tilde Q,\tilde R)=\sum_\mu Q_\mu R_\mu$; Gram matrices, action of $J$, positivity and isotropy, isometry groups $\mathrm{U}(4)$ and $\mathrm{O}(4,\mathbb{C})$, and a forward pointer to the products; no product. -->
+
+<a href="articles_maths/the-alternating-forms-and-the-exterior-square-of-the-biquaternion-carrier.html">The Alternating Forms and the Exterior Square of the Biquaternion Carrier</a>
+<!-- $\Lambda^{2}(\mathbb{C}^{4})^{*}$ and $\Lambda^{2}\mathbb{C}^{4}$, the identification by $B_{\mathrm{std}}$, the Pfaffian, ranks $0,2,4$, the Klein quadric, the Hodge star and the $3+3$ split; forward pointers to the product brackets; no product. -->
+
+<a href="articles_maths/the-dual-of-the-biquaternion-carrier-and-the-pairings.html">The Dual of the Biquaternion Carrier and the Pairings</a>
+<!-- the dual basis and the natural pairing; the complex-linear identification from $B_{\mathrm{std}}$ and the complex-antilinear identification from $H$ with the conjugate dual; transpose, adjoint and the matrices of sesquilinear forms. -->
+
+<a href="articles_maths/the-realification-of-the-biquaternion-carrier.html">The Realification of the Biquaternion Carrier</a>
+<!-- $\mathbb{C}^{4}_{\mathbb{R}}\cong\mathbb{R}^{8}$, the real basis $e_\mu,ie_\mu$, the matrix of $J$, the linear--antilinear splitting, the real and imaginary parts of the forms and their inertias, and the complex--real dictionary. -->
+
+<a href="articles_maths/the-sesquilinear-forms-on-the-biquaternion-carrier.html">The Sesquilinear Forms on the Biquaternion Carrier</a>
+<!-- the general sesquilinear forms on the carrier: matrix model, change of basis, adjoint form, Hermitian and skew-Hermitian classes, nondegeneracy and radicals, orthogonal complements, inertia, unitary and special unitary groups, and the bijection with endomorphisms through the standard Hermitian form; no product. -->
+
+<a href="articles_maths/the-complex-four-dimensional-space-results-used-in-the-biquaternion-algebra.html">The Complex Four-Dimensional Space: Results Used in the Biquaternion Algebra</a>
+<!-- the summary of the category: the space, the coordinates, $J$, the four conjugations, the real reading, the forms and the dual, each stated and referenced to its C4 article. -->
+
+#### The Four Products, their forms and their halves
+<!-- the halves are the symmetric and antisymmetric decompositions of the four products, treated inside the four product articles and in the general halves articles cited there. -->
+<a href="articles_maths/introduction-to-the-products-their-forms-and-their-halves.html">Introduction to the Products, Their Forms and Their Halves</a>
+<!-- the general product $\mathrm{Product}(\tilde Q_1,\tilde Q_2)$: the scalar–vector decomposition of the value into the scalar part, which is the form of the product, and the vector part; the exchange of the arguments, with the coefficientwise conjugation of the value in the sesquilinear case, and its two projections onto the symmetric and antisymmetric halves; no particular product. -->
+
+<a href="articles_maths/the-plain-bilinear-product.html">The Plain Bilinear Product</a>
+<!-- the plain product $\tilde Q_1\tilde Q_2$: the rule on the basis, the sixteen-entry table and the scalar–vector form; associativity, the unit and the algebra axioms; $\mathbb{B}\cong\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$; the two-generator presentation; the halves, the Jordan and Lie structures, the JB-algebra and the plain form. -->
+
+<a href="articles_maths/the-quaternionic-bilinear-product.html">The Quaternionic Bilinear Product</a>
+<!-- the product $\tilde Q_1^{\natural}\tilde Q_2$, the plain product with ${}^{\natural}$ in the first slot; the sixteen-entry table with the three vector rows negated; the scalar–vector form; $\mathbb{C}$-bilinear, left unit, not associative. -->
+
+<a href="articles_maths/the-plain-sesquilinear-product.html">The Plain Sesquilinear Product</a>
+<!-- the product $\tilde Q_1\tilde Q_2^{*}$, the plain product with ${}^{*}$ in the second slot; the sixteen-entry table with the three vector columns negated; the scalar–vector form; $\mathbb{C}$-linear in the first argument and conjugate-linear in the second; right unit, not associative. -->
+
+<a href="articles_maths/the-quaternionic-sesquilinear-product.html">The Quaternionic Sesquilinear Product</a>
+<!-- the product $\tilde Q_1^{\natural}\tilde Q_2^{*}$, the plain product with ${}^{\natural}$ in the first slot and ${}^{*}$ in the second; the sixteen-entry table with the three vector rows and the three vector columns negated; the scalar–vector form; no unit. -->
+
+<a href="articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>
+<!-- the four products compared, their four symmetrisations and four brackets; the four forms are the scalar parts of the four general products, $\langle\tilde Q_1,\tilde Q_2\rangle=\mathrm{Sc}(K_1(\tilde Q_1)K_2(\tilde Q_2))$ with $K_1$ the identity or ${}^{\natural}$ and $K_2$ the identity or ${}^{*}$; their coordinates, Gram matrices, inertias, null sets, isometry groups and the two slots. The algebraic norms are in the category *Algebraic Norms of the Biquaternions*. -->
+
+#### The Biquaternion Algebra Built with the Plain Bilinear Product
+
+<a href="articles_maths/the-axis-free-construction-of-the-biquaternion-algebra.html">The Axis-Free Construction of the Biquaternion Algebra</a>
+<!-- The biquaternion algebra is fixed by the same four units as the quaternion algebra, one central imaginary $i$, and the same ten statements on the units, read with complex coefficients. The three vector units enter the data in the same way, the scalar $i$ is central and names no direction, and the construction therefore names no axis. -->
+
+<a href="articles_maths/the-cayley-dickson-construction-of-the-biquaternion-algebra.html">The Cayley–Dickson Construction of the Biquaternion Algebra</a>
+<!-- A note on the order of the corpus. This article is not the preferred construction of the algebra, and it is kept for the questions only it can answer. It reads the ladder in three layers, and two of the three spend a vector unit on a field: the first rung makes $\vec e_z$ the imaginary unit of $\mathbb{C}$, the second makes $\vec e_x$ the adjoined unit and computes $\vec e_y=\vec e_z\vec e_x$, and the third adds the central scalar $i$ to a construction that already carries a direction. -->
+
+#### Matrix Representations
+
+<a href="articles_maths/families-of-matrix-representations.html">Families of Matrix Representations</a>
+<!-- The subject. A matrix of a biquaternion needs two choices. The first is a frame, that is a basis of the algebra. The second is a side, left or right, that is the reading of $\tilde X\mapsto\tilde Q\tilde X$ or of $\tilde X\mapsto\tilde X\tilde Q$. Every frame gives two families of arrays, one for each side, and the families of different frames are not independent. The laws of the algebra force exact relations between them, and each relation is carried by a matrix. -->
+
+<a href="articles_maths/m4c-axis-free-representation.html">$M_4(\mathbb{C})$ Axis-Free Representation</a>
+<!-- Let $\mathcal{F}$ be a basis of $\mathbb{B}$ in which all sixteen matrices of the four units are signed permutations. Then, after a relabelling of the indices, $$ f_t=\pm e_t,\qquad f_k=\pm e_{\sigma(k)}\quad(k=x,y,z),\qquad \sigma\in S_3 . $$ So such a basis is the axis-free basis up to a permutation of the three vector directions and a sign change of each basis element. -->
+
+<a href="articles_maths/m2c-pauli-representation.html">$M_2(\mathbb{C})$ Pauli Representation</a>
+<!-- The $2\times2$ Pauli representation. The four Pauli matrices $\mathrm I_2,-i\sigma_1,-i\sigma_2,-i\sigma_3$ are the images of the four units $e_t,\vec e_x,\vec e_y,\vec e_z$, and the constatation is that they obey the multiplication table of the biquaternion algebra: the linear map so defined satisfies $\mathsf M_2(\tilde Q_1\tilde Q_2)=\mathsf M_2(\tilde Q_1)\mathsf M_2(\tilde Q_2)$, and since the four images are a basis of $M_2(\mathbb{C})$, it is an isomorphism $\mathbb{B}\cong M_2(\mathbb{C})$. The left and right actions, the stitch as the transpose, the trace $2Q_t$, the determinant $\langle\tilde Q\rangle_{\natural}$, the eigenvalues $Q_t\pm iB$, the spectral projectors, the adjugate and the four norms follow. -->
+
+<a href="articles_maths/m4c-pauli-representation.html">$M_4(\mathbb{C})$ Pauli Representation</a>
+<!-- The $4\times4$ version of the Pauli representation: the left and right regular matrices of a biquaternion built from the $2\times2$ Pauli image $A=\mathsf M_2(\tilde Q)$ by the regular representation on the matrix-unit basis of $M_2(\mathbb{C})$. The left matrix is $L(\tilde Q)=\mathrm I_2\otimes A$ and the right matrix is $R(\tilde Q)=A^{\mathsf T}\otimes\mathrm I_2$. The tensor display, the pure swap carrying one matrix to the other, the switch to the axis-free basis and the invariants follow. The products, the coefficient matrix and the length are the subject of its companion, *$M_4(\mathbb{C})$ Pauli Representation : Operators*. -->
+
+#### Subspaces of the Biquaternion Algebra
+
+<a href="articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html">The Hermitian Subspace and the Anti-Hermitian Subspace</a>
+<!-- The Hermitian and anti-Hermitian subspaces of the biquaternion algebra, their defining conditions and bases, the complementary decomposition and the coordinate blocks, with the particular matrix forms in the axis-free, compressed Pauli 2x2 and Pauli 4x4 representations. -->
+
+<a href="articles_maths/the-centre-subspace-and-the-vector-subspace.html">The Centre Subspace and the Vector Subspace</a>
+<!-- The centre and the vector subspace of the biquaternion algebra, the scalar-vector decomposition, the coordinate blocks and the Clifford grades, with the matrix forms in the three representations. -->
+
+<a href="articles_maths/the-quaternion-subspace-and-the-anti-quaternion-subspace.html">The Quaternion Subspace and the Anti-Quaternion Subspace</a>
+<!-- The quaternion and anti-quaternion subspaces of the biquaternion algebra, the real-imaginary decomposition, their coordinate blocks and the basis of each, and the matrix shapes in the three representations. -->
+
+<a href="articles_maths/relations-between-the-subspaces-of-the-biquaternion-algebra.html">Relations Between the Subspaces of the Biquaternion Algebra</a>
+<!-- The three decompositions of the six remarkable subspaces; the four real coordinate blocks $A_1,A_2,B_1,B_2$ as common intersections; each subspace as the sum of one scalar and one vector block; the full intersection and sum tables, with the dimension features, and the involutions on the subspaces. No product is used. -->
+
+#### Algebraic Norms of the Biquaternions
+
+<a href="articles_maths/the-algebraic-norm-of-the-plain-bilinear-product.html">The Algebraic Norm of the Plain Bilinear Product</a>
+<!-- the plain algebraic norm of the plain bilinear product: $\langle\tilde Q\rangle=\mathrm{Sc}(\tilde Q^2)=\sum_\mu\varepsilon_\mu Q_\mu^2$; Gram $\mathrm E$, inertia $(4,4)$, complex cone, not multiplicative. -->
+
+<a href="articles_maths/the-algebraic-norm-of-the-quaternionic-bilinear-product.html">The Algebraic Norm of the Quaternionic Bilinear Product</a>
+<!-- the quaternionic algebraic norm of the quaternionic bilinear product: $\langle\tilde Q\rangle_{\natural}=\sum_\mu Q_\mu^2$; the multiplicative reduced norm, the invertibility criterion, and the zero-divisor cone. -->
+
+<a href="articles_maths/the-algebraic-norm-of-the-plain-sesquilinear-product.html">The Algebraic Norm of the Plain Sesquilinear Product</a>
+<!-- the Hermitian algebraic norm of the plain sesquilinear product: $\langle\tilde Q\rangle_{*}=\sum_\mu\lvert Q_\mu\rvert^2$; positive definite, the square of the Euclidean norm, not multiplicative. -->
+
+<a href="articles_maths/the-algebraic-norm-of-the-quaternionic-sesquilinear-product.html">The Algebraic Norm of the Quaternionic Sesquilinear Product</a>
+<!-- the Krein algebraic norm of the quaternionic sesquilinear product: $\langle\tilde Q\rangle_{\natural*}=\sum_\mu\varepsilon_\mu\lvert Q_\mu\rvert^2$; indefinite, the Krein cone, isometry group $\mathrm{U}(1,3)$. -->
+
+<a href="articles_maths/the-table-of-the-four-algebraic-norms.html">The Table of the Four Algebraic Norms</a>
+<!-- the table and comparison of the four algebraic norms: the four letters and coordinate expressions, the Gram matrices, the inertias, the null sets, the fields of values, the separation of multiplicativity and definiteness, and the Hurwitz comparison. -->
+
+#### Radiality in the Biquaternion Algebra
+<a href="articles_maths/the-discriminant-b-of-the-biquaternion-algebra.html">The Discriminant $B$ of the Biquaternion Algebra</a>
+<!-- The scalar $B$ whose square is $Q_x^2+Q_y^2+Q_z^2$, with its coordinate and vector forms, the identity $\vec Q^2=-B^2e_t$, the zero set and its parametrisation, the restrictions to the six remarkable subspaces, and the readings in the Pauli representations. -->
+
+<a href="articles_maths/radial-elements-in-the-biquaternion-algebra.html">Radial Elements in the Biquaternion Algebra</a>
+<!-- The condition $B\neq0$, equivalently $Q_x^2+Q_y^2+Q_z^2\neq0$, equivalently the vector part is non-zero with non-zero square, the complement of the discriminant cone, the parametrisation $Q_te_t+B\vec\zeta$ with $\zeta_x^2+\zeta_y^2+\zeta_z^2=1$, the six remarkable subspaces, and the matrix readings. -->
+
+<a href="articles_maths/non-radial-elements-in-the-biquaternion-algebra.html">Non-Radial Elements in the Biquaternion Algebra</a>
+<!-- The condition $B=0$, equivalently $Q_x^2+Q_y^2+Q_z^2=0$, equivalently the vector part has square zero, the discriminant cone, the scalar line and the non-scalar null cone, the six remarkable subspaces, and the matrix readings. -->
+
+#### Regularity in the Biquaternion Algebra
+<a href="articles_maths/the-scalar-n-and-the-annihilators-in-the-biquaternion-algebra.html">The Scalar $N$ and the Annihilators in the Biquaternion Algebra</a>
+<!-- The scalar $N=Q_t^2+B^2=Q_t^2+Q_x^2+Q_y^2+Q_z^2$, its identity $\tilde Q\tilde Q^{\natural}=\tilde Q^{\natural}\tilde Q=Ne_t$, its multiplicativity and scaling, its zero cone, the right and left annihilators, their explicit bases in all cases, their dimensions $0$ or $2$, the two-sided annihilator, and the relation between the two one-sided annihilators. -->
+
+<a href="articles_maths/regular-elements-in-the-biquaternion-algebra.html">Regular Elements in the Biquaternion Algebra</a>
+<!-- The condition $N\neq0$, equivalently $Q_t^2+B^2\neq0$, with the invertibility criterion, the inverse $\tilde Q^{-1}=\tilde Q^{\natural}/N$, the group of invertibles, products and sums, the Hermitian and anti-Hermitian slices, and the readings in the matrix representations. -->
+
+<a href="articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html">Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors</a>
+<!-- The condition $N=0$, equivalently $Q_t^2+B^2=0$, with the origin and the zero divisors, the pure and non-pure families, their parametrisations, annihilators, dimensions and products, the zero cone, the Hermitian and anti-Hermitian slices, and the matrix readings. -->
+
+#### The Four Strata of Regularity and Radiality
+<a href="articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>
+<!-- The two quadratic conditions $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ and $B^2=Q_x^2+Q_y^2+Q_z^2$, the null and non-radial cones, the partition into the four strata, and the geometry of the arrangement. -->
+
+<a href="articles_maths/the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>
+<!-- Potency in general: the shapes, the idempotents, the nilpotents, the unipotents, their scaled versions and the apotent elements, and the proof of the potency of each of the four strata. -->
+
+<a href="articles_maths/the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>
+<!-- The Regular Radial Stratum, $\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$: the apotent elements, the potency, coordinate, spectral and root parametrisations, elements and Peirce data, multiplication and inversion, the six subspaces, and the three matrix representations. -->
+
+<a href="articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>
+<!-- The Regular Non-Radial Stratum, $\Sigma_{10}=\{N\neq0,\ B^2=0\}$: the scaled unipotents, the scalar and non-scalar elements, parametrisation, Peirce data, multiplication and inversion, the six subspaces, and the three matrix representations. -->
+
+<a href="articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>
+<!-- The Non-Regular Radial Stratum, $\Sigma_{01}=\{N=0,\ B^2\neq0\}$: the scaled idempotents, the idempotent line, parametrisation, elements and Peirce data, multiplication, the six subspaces, and the three matrix representations. -->
+
+<a href="articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>
+<!-- The Non-Regular Non-Radial Stratum, $\Sigma_{00}=\{N=0,\ B^2=0\}$: the nilpotent elements, the index, parametrisation, elements and Peirce data, the origin, multiplication, the six subspaces, and the three matrix representations. -->
+
+#### The Squaring Map and Its Fibres in the Biquaternion Algebra
+
+<a href="articles_maths/the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html">The Squaring Map and Its Fibres in the Biquaternion Algebra</a>
+<!-- The squaring map $S(\tilde Q)=\tilde Q^2$, its coordinate formula and image, the central, vanishing and fixed-square equations, the root quadratic $4x^2-4Q_tx-B^2=0$, the non-scalar fibre table, the scalar-line exception, and the exchange of constant term and discriminant between the characteristic and root quadratics. -->
+
+<a href="articles_maths/the-non-scalar-fibres-of-the-squaring-map-in-the-biquaternion-algebra.html">The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra</a>
+<!-- The fibres over the four non-scalar strata: four roots on $\Sigma_{11}$, two on $\Sigma_{10}\cap\{\vec Q\neq0\}$, two on $\Sigma_{01}$, and the empty fibre on $\Sigma_{00}\setminus\{0\}$, with stratum preservation. -->
+
+<a href="articles_maths/the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html">The Square Roots of a Complex Scalar in the Biquaternion Algebra</a>
+<!-- The scalar-line fibre: the two scalar roots, the four-real-parameter pure $\Sigma_{11}$ family, the failure of the reduction, and the case $q=-1$ with its three root families and bijection with the roots of $+1$. -->
+
+<a href="articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html">The Square Roots of One and the Idempotents of the Biquaternion Algebra</a>
+<!-- The fibre over $e_t$: the trivial, purely imaginary and non-Hermitian roots, the hyperbolic normal form, the matrix reading, and the halving map to the idempotents. -->
+
+<a href="articles_maths/the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html">The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</a>
+<!-- The fibre over $0$: the whole square-zero cone $\Sigma_{00}$, the root-of-zero reduction, and the non-zero nilpotents. -->
 
 #### The Idempotents, the Ideals and the Peirce Decomposition
 
@@ -7734,31 +9510,31 @@
 #### The Biquaternion Spectral Theory
 
 <a href="articles_maths/the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>
-<!-- The spectral quadratic $p_{\tilde Q}(X)=X^2-2Q_tX+N$: the constant term $N$, the discriminant $-4B^2$, the eigenvalues $Q_t\pm iB$, and the four strata as the four degeneration patterns of the quadratic; the entry point of the spectral category. -->
+<!-- The spectral quadratic $p_{\tilde Q}(X)=X^2-2Q_tX+N$: the constant term $N$, the discriminant $-4B^2$, the eigenvalues $Q_t\pm iB$, and the discriminant as the radiality condition; the entry point of the spectral category. -->
 
 <a href="articles_maths/the-spectrum-of-a-biquaternion.html">The Spectrum of a Biquaternion</a>
-<!-- The spectral criterion, the operator form, the four strata and their eigenvalues, the minimal polynomials, the spectral decomposition, the similarity classification and the Radial/Non-Radial grouping; no adapted basis is discussed here. -->
+<!-- The spectral criterion, the operator form, radiality and its two cases, the minimal polynomials, the spectral decomposition, the similarity classification and the Radial/Non-Radial grouping; no adapted basis is discussed here. -->
 
 <a href="articles_maths/the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion Algebra</a>
-<!-- The centraliser $C(\tilde Q)$ on the four strata: all of $\mathbb{B}$ at the centre, $\mathbb{C}\times\mathbb{C}$ on the Radial pair, the dual numbers on the non-central Non-Radial elements; the double centraliser and the uniqueness of the semisimple–nilpotent split. -->
+<!-- The centraliser $C(\tilde Q)$ by radiality: all of $\mathbb{B}$ at the centre, $\mathbb{C}\times\mathbb{C}$ on the Radial set, the dual numbers on the non-central Non-Radial cone; the double centraliser and the uniqueness of the semisimple–nilpotent split. -->
 
 <a href="articles_maths/the-semisimple-nilpotent-split-of-a-biquaternion.html">The Semisimple–Nilpotent Split of a Biquaternion</a>
-<!-- The unique split $\tilde Q=\tilde Q_s+\vec Q_{\mathrm{nil}}$ on the four strata: the four minimal-polynomial patterns, the corner form of the split, the multiplicative form for invertibles, and the failure of the multiplicative form on the Non-Regular strata. -->
+<!-- The unique split $\tilde Q=\tilde Q_s+\vec Q_{\mathrm{nil}}$ by radiality: the minimal-polynomial patterns, the corner form of the split, the multiplicative form for invertibles, and the failure of the multiplicative form on the Non-Radial cone. -->
 
 <a href="articles_maths/the-spectral-bases-as-peirce-bases.html">The Spectral Bases as Peirce Bases</a>
 <!-- The relation between the two spectral bases and Peirce theory: every complete orthogonal pair comes from a root of one; the eigenbasis is the Peirce basis of the spectral root $\vec{Ζ}=-i\vec Q/B$ and the Jordan basis is the Peirce basis of a chosen adapted root; the Peirce matrix is diagonal in the Radial case and $J_2(Q_t)$ in the Non-Radial case; the Peirce frame group and the failure at the central elements. -->
 
 <a href="articles_maths/the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>
-<!-- The Radial construction on $\Sigma_{11}\cup\Sigma_{01}$: the root $\vec{Ζ}=-i\vec Q/B$, the spectral idempotents, the spectral corners, the nilpotent pair, the normalisation, the eigenbasis, the expansion of every biquaternion, the frame attached to the direction, the spinors and the corner index. -->
+<!-- The Radial construction on the Radial set $\{B^2\neq0\}$: the root $\vec{Ζ}=-i\vec Q/B$, the spectral idempotents, the spectral corners, the nilpotent pair, the normalisation, the eigenbasis, the expansion of every biquaternion, the frame attached to the direction, the spinors and the corner index. -->
 
 <a href="articles_maths/the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>
-<!-- The Non-Radial construction on $\Sigma_{10}\cup\Sigma_{00}$: the cone $\mathcal S=\{B^2=0\}$, the conditions $\vec Q=0$ and $\vec Q\neq0$ inside the two strata, the isotropic flag, the adapted and canonical frames, the two mixed generators, the Jordan basis, the expansion of every biquaternion, the spinors and the truncated exponential. -->
+<!-- The Non-Radial construction on the Non-Radial cone $\mathcal S=\{B^2=0\}$: the conditions $\vec Q=0$ and $\vec Q\neq0$ on the cone, the isotropic flag, the adapted and canonical frames, the two mixed generators, the Jordan basis, the expansion of every biquaternion, the spinors and the truncated exponential. -->
 
 <a href="articles_maths/worked-examples-of-an-eigenbasis-of-a-biquaternion.html">Worked Examples of an Eigenbasis of a Biquaternion</a>
-<!-- Radial worked examples: five in $\Sigma_{11}$ and one scaled idempotent in $\Sigma_{01}$, computing the spectrum, the eigenprojections, the corner nilpotents, the eigenbasis, the spinors and the $2\times2$ matrix; companion to the Jordan-basis examples. -->
+<!-- Radial worked examples: five with two non-zero eigenvalues and one with a zero eigenvalue, computing the spectrum, the eigenprojections, the corner nilpotents, the eigenbasis, the spinors and the $2\times2$ matrix; companion to the Jordan-basis examples. -->
 
 <a href="articles_maths/worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion.html">Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</a>
-<!-- Non-Radial worked examples on $\Sigma_{10}$ and $\Sigma_{00}$: scaled unipotent elements with $\vec Q\neq0$, a non-zero nilpotent of $\Sigma_{00}$, and the central boundary cases $\vec Q=0$ in $\Sigma_{10}$ and the origin, computing the adapted frame, the Jordan basis, the $2\times2$ model, the spinors, the powers and the truncated exponential. -->
+<!-- Non-Radial worked examples on the Non-Radial cone: scaled unipotent elements with $\vec Q\neq0$, a non-zero nilpotent, and the central boundary cases $\vec Q=0$ with $Q_t\neq0$ and the origin, computing the adapted frame, the Jordan basis, the $2\times2$ model, the spinors, the powers and the truncated exponential. -->
 
 #### The Modules in the Biquaternion Algebra
 

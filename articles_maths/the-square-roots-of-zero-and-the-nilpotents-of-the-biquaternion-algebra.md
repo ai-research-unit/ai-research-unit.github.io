@@ -6,7 +6,7 @@ This article computes the square roots of the origin in the biquaternion algebra
 
 The calculation has a simple shape. Writing a root in scalar and vector parts splits $\tilde{Ζ}^2=0$ into a vector equation and a scalar equation. The vector equation says that the product of the scalar part with the vector part is zero, so either the root is a scalar or it is pure. In the scalar case the scalar equation forces the root to be zero. In the pure case it requires the complex square of the vector part to vanish, which is one complex equation in three complex unknowns. Its solution set is a cone of complex dimension two, or real dimension four, and its non-zero elements are exactly the nilpotents of the algebra.
 
-The article records the square-zero criterion, derives the null cone in real coordinates, and identifies the non-zero roots with the non-zero nilpotents. The fibre over $0$ is the whole cone $\Sigma_{00}$; every other point of $\Sigma_{00}$ has empty fibre, as shown in *The Square Roots of a Nonzero Nilpotent: The Empty Fibre*. The squaring map itself is *The Squaring Map of the Biquaternion Algebra*, and the stratum is *The Non-Regular Non-Radial Stratum: Nilpotent Elements*.
+The article records the square-zero criterion, derives the null cone in real coordinates, and identifies the non-zero roots with the non-zero nilpotents. The fibre over $0$ is the whole cone $\Sigma_{00}$; every other point of $\Sigma_{00}$ has empty fibre, as shown in *The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra*. The squaring map itself is *The Squaring Map and Its Fibres in the Biquaternion Algebra*, and the stratum is *The Non-Regular Non-Radial Stratum: Nilpotent Elements*.
 
 ## The Equation for a Root of Zero
 
@@ -151,12 +151,10 @@ The non-zero roots are exactly the nilpotents, the non-zero square-zero elements
 
 ## Further Reading
 
-- [The Square Roots of One in the Biquaternion Algebra](the-square-roots-of-one-in-the-biquaternion-algebra.html), for the fibre over $+1$.
-- [The Square Roots of Minus One in the Biquaternion Algebra](the-square-roots-of-minus-one-in-the-biquaternion-algebra.html), for the fibre over $-1$.
-- [The Square Roots of a Nonzero Complex Scalar](the-square-roots-of-a-nonzero-complex-scalar.html), for the scalar-line fibre of which $q=0$ is one value.
-- [The Square Roots of a Nonzero Nilpotent: The Empty Fibre](the-square-roots-of-a-nonzero-nilpotent-the-empty-fibre.html), for the non-zero nilpotents as radicands.
+- [The Square Roots of One and the Idempotents of the Biquaternion Algebra](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the fibre over $+1$.
+- [The Square Roots of a Complex Scalar in the Biquaternion Algebra](the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html), for the scalar-line fibre of which $q=0$ is one value, including $q=-1$.
+- [The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra](the-non-scalar-fibres-of-the-squaring-map-in-the-biquaternion-algebra.html), for the non-zero nilpotents as radicands.
 - [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for the stratum as a class.
 - [The Idempotents of the Biquaternion Algebra](the-idempotents-of-the-biquaternion-algebra.html), for the non-trivial solutions of $p^2=p$.
-- [The Fibre Classification of the Squaring Map of the Biquaternion Algebra](the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html), for the four-row fibre table.
-- [The Root Quadratic of the Squaring Map of the Biquaternion Algebra](the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html), for the quadratic of the square-root equation.
+- [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html), for the four-row fibre table and the root quadratic.
 - [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html), for the spectral quadratic.

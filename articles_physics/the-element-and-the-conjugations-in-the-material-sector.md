@@ -34,7 +34,7 @@ The algebra carries four maps that permute the coordinates: the identity, the qu
 | the six remarkable subspaces, the four coordinate blocks and the three decompositions | [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
 | the restriction of the general products, forms and norms to the six subspaces | [Remarkable Subspaces and the Four General Products, Forms and Norms](../articles_maths/remarkable-subspaces-and-the-four-general-products-forms-and-norms.html) |
 | the multiplicative norm and the criterion for invertibility | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
-| the square of an element, its nilpotent and idempotent strata | [The Squaring Map of the Biquaternion Algebra](../articles_maths/the-squaring-map-of-the-biquaternion-algebra.html) |
+| the square of an element, its nilpotent and idempotent strata | [The Squaring Map and Its Fibres in the Biquaternion Algebra](../articles_maths/the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html) |
 
 ## The Slice as a Real Form
 

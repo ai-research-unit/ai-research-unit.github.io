@@ -497,7 +497,7 @@ The anti-quaternion subspace has no nonzero zero divisor. Every nonzero anti-qua
 - [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html), for the cone $N=0$ and the zero divisors.
 - [The Discriminant $B$ of the Biquaternion Algebra](the-discriminant-b-of-the-biquaternion-algebra.html), for $B$ and $B^2$.
 - [The Four Conjugations](the-four-conjugations.html), for the notation and the conjugations.
-- [The Squaring Map of the Biquaternion Algebra](the-squaring-map-of-the-biquaternion-algebra.html), for the square and the special square equations.
+- [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html), for the square and the special square equations.
 - [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html), for the two real forms on which $N$ has signatures $(1,3)$ and $(3,1)$.
 - [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), for the scalar line and the vector subspace.
 - [The Quaternion Subspace and the Anti-Quaternion Subspace](the-quaternion-subspace-and-the-anti-quaternion-subspace.html), for the definite forms on the real and imaginary quaternion subspaces.

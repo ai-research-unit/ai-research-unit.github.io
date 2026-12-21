@@ -109,29 +109,15 @@
 
 #### The Squaring Map and Its Fibres in the Biquaternion Algebra
 
-<a href="../articles_maths/the-squaring-map-of-the-biquaternion-algebra.html">The Squaring Map of the Biquaternion Algebra</a>
+<a href="../articles_maths/the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html">The Squaring Map and Its Fibres in the Biquaternion Algebra</a>
 
-<a href="../articles_maths/the-root-quadratic-of-the-squaring-map-of-the-biquaternion-algebra.html">The Root Quadratic of the Squaring Map of the Biquaternion Algebra</a>
+<a href="../articles_maths/the-non-scalar-fibres-of-the-squaring-map-in-the-biquaternion-algebra.html">The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra</a>
 
-<a href="../articles_maths/the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html">The Fibre Classification of the Squaring Map of the Biquaternion Algebra</a>
+<a href="../articles_maths/the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html">The Square Roots of a Complex Scalar in the Biquaternion Algebra</a>
 
-<a href="../articles_maths/the-square-roots-of-a-non-scalar-regular-radial-element-four-square-roots.html">The Square Roots of a Non-Scalar Regular Radial Element: Four Square Roots</a>
-
-<a href="../articles_maths/the-square-roots-of-a-non-regular-radial-element-two-square-roots.html">The Square Roots of a Non-Regular Radial Element: Two Square Roots</a>
-
-<a href="../articles_maths/the-square-roots-of-a-jordan-regular-non-radial-element-two-square-roots.html">The Square Roots of a Scaled Unipotent Non-Radial Element: Two Square Roots</a>
-
-<a href="../articles_maths/the-square-roots-of-a-nonzero-nilpotent-the-empty-fibre.html">The Square Roots of a Nonzero Nilpotent: The Empty Fibre</a>
-
-<a href="../articles_maths/the-square-roots-of-a-nonzero-complex-scalar.html">The Square Roots of a Nonzero Complex Scalar</a>
+<a href="../articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html">The Square Roots of One and the Idempotents of the Biquaternion Algebra</a>
 
 <a href="../articles_maths/the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html">The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</a>
-
-<a href="../articles_maths/the-square-roots-of-one-in-the-biquaternion-algebra.html">The Square Roots of One in the Biquaternion Algebra</a>
-
-<a href="../articles_maths/the-square-roots-of-minus-one-in-the-biquaternion-algebra.html">The Square Roots of Minus One in the Biquaternion Algebra</a>
-
-<a href="../articles_maths/potency-and-fibre-type-in-the-biquaternion-algebra.html">Potency and Fibre Type in the Biquaternion Algebra</a>
 
 #### The Idempotents, the Ideals and the Peirce Decomposition
 

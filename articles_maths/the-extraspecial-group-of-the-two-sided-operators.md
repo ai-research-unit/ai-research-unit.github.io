@@ -99,5 +99,5 @@ $$
 
 - [The One-Sided Operators](the-one-sided-operators-of-the-biquaternion-algebra.html), for the continuous group of the units.
 - [The Operators of the Peirce Decomposition](the-operators-of-the-peirce-decomposition.html), for the blocks on which the group acts.
-- [The Square Roots of One in the Biquaternion Algebra](the-square-roots-of-one-in-the-biquaternion-algebra.html), for the sign units.
+- [The Square Roots of One and the Idempotents of the Biquaternion Algebra](the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html), for the sign units.
 - [The Adjoint Action, the Orbits and the Flag Variety](the-adjoint-action-the-orbits-and-the-flag-variety.html), for the continuous orbits.

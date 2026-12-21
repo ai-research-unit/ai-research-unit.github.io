@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The Non-Radial branch is the pair $\mathcal S=\{B^2=0\}=\Sigma_{10}\cup\Sigma_{00}$. On the elements with $\vec Q\neq0$ the Jordan basis below is the basis in which the element is a single Jordan block $J_2(Q_t)$; in $\Sigma_{00}$ this is the non-zero nilpotents with $Q_t=0$. The central elements with $\vec Q=0$ in $\Sigma_{10}$ and the origin in $\Sigma_{00}$ have every basis and select none: no Jordan basis is constructed there. On $\vec Q\neq0$ the flag replaces the root, the frame is chosen, and the Jordan form does not depend on the choice. In the Peirce reading of *The Spectral Bases as Peirce Bases*, the frame is a complete orthogonal pair with $\vec Q\in\mathbb B_{+-}$, equivalently a root $\tilde\zeta$ of $+1$ with $\tilde\zeta\vec Q=\vec Q$ and $\vec Q\tilde\zeta=-\vec Q$; the Jordan basis is the Peirce basis of that pair in the normalisation $\vec\Pi_{\mathrm{nil},+-}=\vec Q$.
+The Non-Radial cone is $\mathcal S=\{B^2=0\}$. On the elements with $\vec Q\neq0$ the Jordan basis below is the basis in which the element is a single Jordan block $J_2(Q_t)$; when $Q_t=0$ these are the non-zero nilpotents. The central elements with $\vec Q=0$ (including the origin) have every basis and select none: no Jordan basis is constructed there. On $\vec Q\neq0$ the flag replaces the root, the frame is chosen, and the Jordan form does not depend on the choice. In the Peirce reading of *The Spectral Bases as Peirce Bases*, the frame is a complete orthogonal pair with $\vec Q\in\mathbb B_{+-}$, equivalently a root $\tilde\zeta$ of $+1$ with $\tilde\zeta\vec Q=\vec Q$ and $\vec Q\tilde\zeta=-\vec Q$; the Jordan basis is the Peirce basis of that pair in the normalisation $\vec\Pi_{\mathrm{nil},+-}=\vec Q$.
 
 The biquaternion algebra carries many quadratic conditions. Two of them organise this article. The first is the determinant $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$, whose zero set is the null cone. The second is the square of the vector part,
 
@@ -10,10 +10,10 @@ $$
 B^2=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-whose zero set is the **Non-Radial pair**
+whose zero set is the **Non-Radial cone**
 
 $$
-\mathcal S=\{B^2=0\}=\Sigma_{10}\cup\Sigma_{00}.
+\mathcal S=\{B^2=0\}.
 $$
 
 This article studies that sector and the spectral basis it carries. On the complement $B^2\neq0$ the two eigenvalues are distinct, and *The Eigenbasis of a Radial Biquaternion* builds an eigenbasis. On $\mathcal S$ they coincide; on its defective part no eigenbasis exists, because the eigenspace has complex dimension two and four eigenvectors cannot be found. The root $\vec{Ζ}=-i\vec Q/B$ of the Radial construction diverges at $B=0$, and the two spectral idempotents have no limit.
@@ -24,29 +24,23 @@ $$
 \mathcal{J}(\tilde Q)=(\vec\Pi_{\mathrm{nil},+-},\ \tilde\Pi_{\mathrm{id},--},\ \tilde\Pi_{\mathrm{id},++},\ \vec\Pi_{\mathrm{nil},-+}),
 $$
 
-listed chain by chain, is then a basis of the algebra, a **Jordan basis**, in which left multiplication by $\tilde Q$ is $\operatorname{diag}(J_2(Q_t),J_2(Q_t))$ and right multiplication is the same two blocks with the other pairing. Every biquaternion has a unique expansion in it, and the coordinate model sends $\tilde Q$ to the single block $J_2(Q_t)$. The construction is the repeated-eigenvalue twin of the eigenbasis: it covers the defective parts of the two Non-Regular strata at once, and it does not depend on the scalar part.
+listed chain by chain, is then a basis of the algebra, a **Jordan basis**, in which left multiplication by $\tilde Q$ is $\operatorname{diag}(J_2(Q_t),J_2(Q_t))$ and right multiplication is the same two blocks with the other pairing. Every biquaternion has a unique expansion in it, and the coordinate model sends $\tilde Q$ to the single block $J_2(Q_t)$. The construction is the repeated-eigenvalue twin of the eigenbasis: it covers the defective parts of the Non-Radial cone at once, and it does not depend on the scalar part.
 
-The Non-Radial pair is the union of the two strata of the four-stratum arrangement,
+The Non-Radial cone is the discriminant set $B^2=0$. Its halves $Q_t\neq0$ and $Q_t=0$ are the invertible half and the nilpotent half (with the origin). This article treats what the two halves have in common: the equation, the conditions inside the cone, the geometry, the matrix form, the construction of the Jordan basis, the multiplicative behaviour, and the way the Non-Radial cone sits inside the algebra. The Radial set is the subject of *The Eigenbasis of a Radial Biquaternion*, and the worked companion of this article is *Worked Examples of the Jordan Basis of a Non-Radial Biquaternion*.
 
-$$
-\mathcal S=\Sigma_{10}\sqcup\Sigma_{00},
-$$
+**A repeated eigenvalue is not by itself a defect.** The two eigenvalues coincide, but that does not say the element is a zero divisor or that it fails to be diagonalisable. Two warnings fix the reading. The central line $\mathbb C e_t$ lies on the cone, and its points are central, hence semisimple; the origin is diagonalisable as well. The defective elements are those with $\vec Q\neq0$, a proper subset of the Non-Radial cone. Conversely, an element off the cone can be a zero divisor: the Hermitian idempotent $\tfrac12(e_t+i\vec u)$ with $\vec u\cdot\vec u=1$ has $B^2=-\tfrac14$ and $\det\mathsf{M}_2(\tilde Q)=0$. Non-Radiality and the zero-divisor condition are independent.
 
-and each stratum has its own article: *The Regular Non-Radial Stratum: Scaled Unipotent Elements* for $\Sigma_{10}$ and *The Non-Regular Non-Radial Stratum: Nilpotent Elements* for $\Sigma_{00}$. Those articles compute the frame data, the generators and the comparison with the other strata. This article treats what the two Non-Radial strata have in common: the equation, the conditions inside the strata, the geometry, the matrix form, the construction of the Jordan basis, the multiplicative behaviour, and the way the Non-Radial pair sits inside the four-stratum partition. The Radial branch is *The Eigenbasis of a Radial Biquaternion*, and the worked companion of this article is *Worked Examples of the Jordan Basis of a Non-Radial Biquaternion*.
-
-**A repeated eigenvalue is not by itself a defect.** The two eigenvalues coincide, but that does not say the element is a zero divisor or that it fails to be diagonalisable. Two warnings fix the reading. The central line $\mathbb C e_t$ lies in the pair, and its points are central, hence semisimple; the origin is diagonalisable as well. The defective elements are those with $\vec Q\neq0$, a proper subset of the Non-Radial pair. Conversely, an element outside the pair can be a zero divisor: the Hermitian idempotent $\tfrac12(e_t+i\vec u)$ with $\vec u\cdot\vec u=1$ has $B^2=-\tfrac14$ and $\det\mathsf{M}_2(\tilde Q)=0$. Non-Radiality and the zero-divisor condition are independent.
-
-**Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, of complex dimension four and real dimension eight, with $\vec e_x\vec e_y=\vec e_z$, $\vec e_x^2=\vec e_y^2=\vec e_z^2=-e_t$, and central scalar imaginary $i$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$ and the Hermitian conjugation is $\tilde Q^{*}=\overline{Q_t}-\overline{\vec Q}$; the product is the plain product, with unit $e_t$. The **determinant** is $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$. A **spectral sector** is one of the two groups $B^2\neq0$ or $B^2=0$; a **stratum** is one of the four intersections $\Sigma_{ij}$, with $i=1$ for $\det\mathsf{M}_2(\tilde Q)\neq0$ and $i=0$ for $\det\mathsf{M}_2(\tilde Q)=0$, and $j=1$ for $B^2\neq0$ and $j=0$ for $B^2=0$.
+**Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, of complex dimension four and real dimension eight, with $\vec e_x\vec e_y=\vec e_z$, $\vec e_x^2=\vec e_y^2=\vec e_z^2=-e_t$, and central scalar imaginary $i$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu\in\mathbb{C}$ and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$ and the Hermitian conjugation is $\tilde Q^{*}=\overline{Q_t}-\overline{\vec Q}$; the product is the plain product, with unit $e_t$. The **determinant** is $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$. A **spectral sector** is one of the two sets $B^2\neq0$ (Radial) or $B^2=0$ (Non-Radial); the conjugate invariant is the determinant $\det\mathsf{M}_2(\tilde Q)$.
 
 ## Definition and Characterisation
 
-**Definition.** The **Non-Radial pair** is
+**Definition.** The **Non-Radial cone** is
 
 $$
 \mathcal S=\{\tilde Q\in\mathbb{B}:B^2=0\}=\{\tilde Q\in\mathbb{B}:\vec Q^2=0\},
 $$
 
-the zero set of the square of the vector part. Its complement $\mathbb{B}\setminus\mathcal S=\{B^2\neq0\}$ is the **Radial pair** $\Sigma_{11}\cup\Sigma_{01}$.
+the zero set of the square of the vector part. Its complement $\mathbb{B}\setminus\mathcal S=\{B^2\neq0\}$ is the **Radial set**.
 
 **Theorem (five descriptions).** For $\tilde Q\in\mathbb{B}$ the following are equivalent:
 
@@ -76,7 +70,7 @@ $$
 
 and the spectrum is the single point $\{Q_t\}$: the two roots have merged, so no symmetric function of them can separate them.
 
-**Remark (three readings of one equation).** The equation is **geometric** — the vector part is isotropic, $\vec Q\cdot\vec Q=0$ for the complex dot product of the vector subspace; **algebraic** — the vector part is square-zero, hence nilpotent of index two when it is non-zero; and **spectral** — the discriminant vanishes. The three readings are those of *The Spectrum of a Biquaternion*, §*The Non-Radial Cone*, where the proofs are given; the conditions inside the strata are §*The Conditions inside the Non-Radial Strata* below.
+**Remark (three readings of one equation).** The equation is **geometric** — the vector part is isotropic, $\vec Q\cdot\vec Q=0$ for the complex dot product of the vector subspace; **algebraic** — the vector part is square-zero, hence nilpotent of index two when it is non-zero; and **spectral** — the discriminant vanishes. The three readings are those of *The Spectrum of a Biquaternion*, §*The Non-Radial Cone*, where the proofs are given; the conditions inside the cone are §*The Conditions inside the Non-Radial Cone* below.
 
 **Remark (a closed cone, not a subspace).** The sector is a complex cone: it is closed under multiplication by scalars, since $B^2$ is homogeneous of degree two. It is not closed under addition, since $\vec e_x+i\vec e_y$ and $\vec e_x-i\vec e_y$ both lie in it while their sum $2\vec e_x$ does not. It is a proper algebraic subset, of empty interior in $\mathbb{B}$.
 
@@ -95,15 +89,15 @@ $$
 **Corollary (the sector splits by the scalar part).** The scalar part cuts $\mathcal S$ into exactly two halves,
 
 $$
-\Sigma_{10}=\mathcal S\setminus\mathcal N=\{Q_t\neq0\},\qquad
-\Sigma_{00}=\mathcal S\cap\mathcal N=\{Q_t=0\},
+\mathcal S\setminus\mathcal N=\{Q_t\neq0\},\qquad
+\mathcal S\cap\mathcal N=\{Q_t=0\},
 $$
 
 and on the sector the three conditions "$\det\mathsf{M}_2(\tilde Q)\neq0$", "$Q_t\neq0$" and "$\tilde Q$ is invertible with repeated eigenvalue" are equivalent.
 
-*Proof.* By the theorem, $\det\mathsf{M}_2(\tilde Q)=Q_t^2$. A complex square vanishes exactly when its argument does. The last equivalence is the criterion of *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors*, which identifies $\det\mathsf{M}_2(\tilde Q)\neq0$ with invertibility. ∎
+*Proof.* By the theorem, $\det\mathsf{M}_2(\tilde Q)=Q_t^2$. A complex square vanishes exactly when its argument does. The last equivalence is the invertibility criterion: $\tilde Q$ is invertible exactly when $\langle\tilde Q\rangle_{\natural}=\det\mathsf{M}_2(\tilde Q)\neq0$. ∎
 
-**Corollary (both kinds of element).** The sector contains units and zero divisors. Its unit half is $\Sigma_{10}$; its zero-divisor half is $\Sigma_{00}\setminus\{0\}$, the non-zero nilpotent elements. Hence Non-Radiality is not a form of non-invertibility: every element of $\Sigma_{10}$ is invertible, with inverse
+**Corollary (both kinds of element).** The sector contains units and zero divisors. Its unit half is $\{Q_t\neq0\}$; its zero-divisor half is $\{Q_t=0\}\setminus\{0\}$, the non-zero nilpotent elements. Hence Non-Radiality is not a form of non-invertibility: every element with $Q_t\neq0$ on the cone is invertible, with inverse
 
 $$
 \tilde Q^{-1}=Q_t^{-1}\left(e_t-\frac{\vec Q}{Q_t}\right).
@@ -111,37 +105,37 @@ $$
 
 **Remark (the determinant as the squared eigenvalue).** The determinant is the product of the eigenvalues. On the sector the two eigenvalues are equal to $Q_t$, so the product is $Q_t^2$; the identity of the theorem is the spectral reading of that product, not a new constraint.
 
-## The Conditions inside the Non-Radial Strata
+## The Conditions inside the Non-Radial Cone
 
 **Definition (the conditions).** On $\mathcal S=\{B^2=0\}$ the conditions $\vec Q=0$ and $Q_t=0$ give four cases:
-- $\vec Q=0$, $Q_t\neq0$: central elements in $\Sigma_{10}$;
-- $\vec Q\neq0$, $Q_t\neq0$: defective elements in $\Sigma_{10}$;
-- $\vec Q=0$, $Q_t=0$: the origin in $\Sigma_{00}$;
-- $\vec Q\neq0$, $Q_t=0$: defective elements in $\Sigma_{00}$.
+- $\vec Q=0$, $Q_t\neq0$: central elements with $Q_t\neq0$;
+- $\vec Q\neq0$, $Q_t\neq0$: defective elements with $Q_t\neq0$;
+- $\vec Q=0$, $Q_t=0$: the origin;
+- $\vec Q\neq0$, $Q_t=0$: defective elements with $Q_t=0$.
 
-The condition $\vec Q=0$ gives the central elements (the vertex $\mathbb{C}e_t$); $\vec Q\neq0$ gives the defective elements. These are conditions inside the two strata $\Sigma_{10}$ and $\Sigma_{00}$, not additional strata.
+The condition $\vec Q=0$ gives the central elements (the vertex $\mathbb{C}e_t$); $\vec Q\neq0$ gives the defective elements. These are conditions inside the Non-Radial cone, not additional sets.
 
 **Theorem (the cases are exhaustive).** Every element of $\mathcal S$ satisfies exactly one of these four conditions.
 
-*Proof.* Either $\vec Q=0$ or $\vec Q\neq0$; in the second case either $Q_t=0$ or $Q_t\neq0$, and $Q_t$ determines the stratum $\Sigma_{10}$ or $\Sigma_{00}$. ∎
+*Proof.* Either $\vec Q=0$ or $\vec Q\neq0$; in the second case either $Q_t=0$ or $Q_t\neq0$, and $Q_t$ separates the invertible half $Q_t\neq0$ from the nilpotent half $Q_t=0$. ∎
 
 **Theorem (the normal forms).** The four cases have the following normal forms and invariants; $m_{\tilde Q}$ is the minimal polynomial and $L_{\tilde Q}$ is left multiplication.
 
-| condition | stratum | normal form | $m_{\tilde Q}$ | $\operatorname{rank}L_{\tilde Q}$ | centraliser | $\det\mathsf{M}_2$ |
+| condition | normal form | $m_{\tilde Q}$ | $\operatorname{rank}L_{\tilde Q}$ | centraliser | $\det\mathsf{M}_2$ |
 |---|---|---|---|---|---|---|
-| $\vec Q=0$, $Q_t\neq0$ | $\Sigma_{10}$ | $Q_te_t$ | $X-Q_t$ | $4$ | $\mathbb{B}$ | $Q_t^2$ |
-| $\vec Q\neq0$, $Q_t\neq0$ | $\Sigma_{10}$ | $Q_t(e_t+\vec Q_{\mathrm{nil}})$, $\vec Q_{\mathrm{nil}}=\vec Q/Q_t$ | $(X-Q_t)^2$ | $4$ | $\mathbb{C}[\vec Q]$ | $Q_t^2$ |
-| $\vec Q=0$, $Q_t=0$ | $\Sigma_{00}$ | $0$ | $X$ | $0$ | $\mathbb{B}$ | $0$ |
-| $\vec Q\neq0$, $Q_t=0$ | $\Sigma_{00}$ | $\vec Q$, with $\vec Q^2=0$ | $X^2$ | $2$ | $\mathbb{C}[\vec Q]$ | $0$ |
+| $\vec Q=0$, $Q_t\neq0$ | $Q_te_t$ | $X-Q_t$ | $4$ | $\mathbb{B}$ | $Q_t^2$ |
+| $\vec Q\neq0$, $Q_t\neq0$ | $Q_t(e_t+\vec Q_{\mathrm{nil}})$, $\vec Q_{\mathrm{nil}}=\vec Q/Q_t$ | $(X-Q_t)^2$ | $4$ | $\mathbb{C}[\vec Q]$ | $Q_t^2$ |
+| $\vec Q=0$, $Q_t=0$ | $0$ | $X$ | $0$ | $\mathbb{B}$ | $0$ |
+| $\vec Q\neq0$, $Q_t=0$ | $\vec Q$, with $\vec Q^2=0$ | $X^2$ | $2$ | $\mathbb{C}[\vec Q]$ | $0$ |
 
 *Proof.* If $\vec Q=0$ the element is central, with the stated minimal polynomial, and left multiplication is $Q_t\,\mathrm{id}$, of rank $4$, or zero at the origin. If $\vec Q\neq0$ then $\vec Q^2=0$, so $\tilde Q-Q_te_t$ is non-zero with square zero; the minimal polynomial is $(X-Q_t)^2$ and the centraliser is that of $\vec Q$, the dual numbers $\mathbb{C}[\vec Q]=\{ae_t+b\vec Q\}$, of complex dimension two. If $Q_t=0$ the element is a non-zero square-zero element, with minimal polynomial $X^2$; if $Q_t\neq0$, $u=e_t+\vec Q_{\mathrm{nil}}$ is unipotent, so $\tilde Q=Q_tu$ is invertible with inverse $Q_t^{-1}(e_t-\vec Q_{\mathrm{nil}})$. Left multiplication by a non-zero square-zero element has image contained in its kernel, and both spaces have complex dimension two, so the rank is two; on the invertibles the rank is four. ∎
 
 **Corollary (the spectral behaviour).** The spectral data are collected in the table.
 
-| condition | stratum | spectrum | spectral decomposition | eigenspace | eigenbasis | Jordan basis |
+| condition | spectrum | spectral decomposition | eigenspace | eigenbasis | Jordan basis |
 |---|---|---|---|---|---|---|
-| $\vec Q=0$ | $\Sigma_{10}$ if $Q_t\neq0$, $\Sigma_{00}$ if $Q_t=0$ | $\{Q_t\}$ | one term, unique | $\mathbb{B}$, of dimension $4$ | every basis | every basis, four blocks $J_1(Q_t)$ |
-| $\vec Q\neq0$ | $\Sigma_{10}$ if $Q_t\neq0$, $\Sigma_{00}$ if $Q_t=0$ | $\{Q_t\}$ | none | $\ker L_{\vec Q}$, of dimension $2$ | none | chosen, two blocks $J_2(Q_t)$ |
+| $\vec Q=0$ | $\{Q_t\}$ | one term, unique | $\mathbb{B}$, of dimension $4$ | every basis | every basis, four blocks $J_1(Q_t)$ |
+| $\vec Q\neq0$ | $\{Q_t\}$ | none | $\ker L_{\vec Q}$, of dimension $2$ | none | chosen, two blocks $J_2(Q_t)$ |
 
 *Proof.* A two-term spectral decomposition needs two non-trivial orthogonal idempotents commuting with $\tilde Q$. On the defective condition $\vec Q\neq0$ the centraliser is the dual numbers, whose only solutions of $p^2=p$ are $0$ and $e_t$ and which has no potency idempotent; on the central condition $\vec Q=0$ the element is central, and the canonical one-term writing is the only decomposition. The eigenspace is $\ker L_{\tilde Q}=\ker L_{\vec Q}$, which is all of $\mathbb{B}$ when $\vec Q=0$ and has dimension two when $\vec Q\neq0$, by the rank computation of the preceding theorem. The Jordan column is the construction of §*The Jordan Basis* on the defective condition, and the trivial case when $\vec Q=0$. ∎
 
@@ -149,11 +143,11 @@ The condition $\vec Q=0$ gives the central elements (the vertex $\mathbb{C}e_t$)
 
 *Proof.* The scalar part is invariant under every automorphism, since automorphisms fix the centre. When $\vec Q=0$ the element is central, so its orbit is a point. When $\vec Q\neq0$ and $Q_t\neq0$, $\tilde Q=Q_t(e_t+\vec Q_{\mathrm{nil}})$ with $\vec Q_{\mathrm{nil}}^2=0$ and $\vec Q_{\mathrm{nil}}\neq0$; the group $\mathrm{PGL}_2(\mathbb{C})$ acts transitively on the non-zero square-zero elements, by the matrix picture below, so all such elements with the same $Q_t$ are conjugate. The same argument applies with $Q_t=0$; the origin is fixed. ∎
 
-**Remark (conditions and the two Non-Radial strata).** The determinant split and the condition split do not agree on the non-radial cone. The condition $\vec Q=0$ straddles the two strata: the origin lies in $\Sigma_{00}$, while every other central element $Q_te_t$, $Q_t\neq0$, lies in $\Sigma_{10}$. The defective condition with $Q_t\neq0$ is exactly $\Sigma_{10}\setminus\mathbb{C}^\times e_t$, and the defective condition with $Q_t=0$ is exactly $\Sigma_{00}\setminus\{0\}$. Thus
+**Remark (the conditions and the determinant split).** The determinant split ($Q_t\neq0$ against $Q_t=0$) and the condition split ($\vec Q=0$ against $\vec Q\neq0$) do not agree on the Non-Radial cone. The condition $\vec Q=0$ meets both halves: the origin has $Q_t=0$, while every other central element $Q_te_t$, $Q_t\neq0$, has $Q_t\neq0$. The defective condition with $Q_t\neq0$ is $\{Q_t\neq0\}\setminus\mathbb{C}^\times e_t$, and the defective condition with $Q_t=0$ is $\{Q_t=0\}\setminus\{0\}$. Thus
 
 $$
-\Sigma_{10}=\mathbb{C}^\times e_t\sqcup\{\vec Q\neq0,\ Q_t\neq0\},\qquad
-\Sigma_{00}=\{0\}\sqcup\{\vec Q\neq0,\ Q_t=0\}.
+\{Q_t\neq0\}=\mathbb{C}^\times e_t\sqcup\{\vec Q\neq0,\ Q_t\neq0\},\qquad
+\{Q_t=0\}=\{0\}\sqcup\{\vec Q\neq0,\ Q_t=0\}.
 $$
 
 ## Geometry
@@ -174,9 +168,9 @@ $$
 
 which vanishes exactly when $\vec Q=0$. Off the central line the gradient is non-zero, and the sector is a smooth hypersurface; on the line the cone is $\mathbb{C}e_t\times C$ with $C$ singular at its apex, and the product is singular along the whole line. ∎
 
-**Proposition (connectedness).** The sector is connected and path-connected. So are its two halves $\Sigma_{10}$ and $\Sigma_{00}$.
+**Proposition (connectedness).** The sector is connected and path-connected. So are its two halves $\{Q_t\neq0\}$ and $\{Q_t=0\}$.
 
-*Proof.* The isotropic cone $C$ of $\mathbb{C}^3$ is the affine cone over the smooth conic $Q_x^2+Q_y^2+Q_z^2=0$ of $\mathbb{P}^2$, which is isomorphic to $\mathbb{P}^1$; a cone over a connected projective variety, with the apex adjoined, is connected and path-connected. A product of connected sets is connected, and $\Sigma_{10}=\{Q_t\neq0\}\times C$ and $\Sigma_{00}=\{0\}\times C$ are connected for the same reason. ∎
+*Proof.* The isotropic cone $C$ of $\mathbb{C}^3$ is the affine cone over the smooth conic $Q_x^2+Q_y^2+Q_z^2=0$ of $\mathbb{P}^2$, which is isomorphic to $\mathbb{P}^1$; a cone over a connected projective variety, with the apex adjoined, is connected and path-connected. A product of connected sets is connected, and $\{Q_t\neq0\}\times C$ and $\{0\}\times C$ are connected for the same reason. ∎
 
 **The isotropic line and the flag.** Let $(\vec X,\vec Y)=X_xY_x+X_yY_y+X_zY_z$ be the symmetric form of the vector subspace, so that $(\vec Q,\vec Q)=B^2$. Off the sector the line $\mathbb{C}\vec Q$ is non-isotropic and $\mathbb{C}^3=\mathbb{C}\vec Q\oplus\vec Q^{\perp}$ is a direct sum of non-degenerate summands. On the sector, for $\vec Q\neq0$, the line is isotropic and $\vec Q\in\vec Q^{\perp}$, so $\mathbb{C}\vec Q+\vec Q^{\perp}=\vec Q^{\perp}$ and the sum is not direct. No complement of the line is determined by $\vec Q$: the canonical objects are the line, the plane $\vec Q^{\perp}$ that contains it, and the flag
 
@@ -196,16 +190,16 @@ A Jordan basis of $L_{\vec Q}$ needs two vectors outside the kernel whose images
 
 Under $\mathsf{M}_2$ of *$M_2(\mathbb{C})$ Pauli Representation* the sector becomes the set of matrices whose two eigenvalues coincide. The characteristic polynomial is $(X-Q_t)^2$, the trace is $2Q_t$ and the determinant is $Q_t^2$. The Jordan form is determined by the minimal polynomial:
 
-| condition | stratum | $\mathsf{M}_2(\tilde Q)$ | Jordan form | rank |
+| condition | $\mathsf{M}_2(\tilde Q)$ | Jordan form | rank |
 |---|---|---|---|---|
-| $\vec Q=0$, $Q_t\neq0$ | $\Sigma_{10}$ | $Q_t\mathrm{I}_2$ | $Q_t\mathrm{I}_2$ | $2$ |
-| $\vec Q\neq0$, $Q_t\neq0$ | $\Sigma_{10}$ | $Q_t(\mathrm{I}_2+N)$, $N^2=0$, $N\neq0$ | $J_2(Q_t)$ | $2$ |
-| $\vec Q=0$, $Q_t=0$ | $\Sigma_{00}$ | $0$ | $0$ | $0$ |
-| $\vec Q\neq0$, $Q_t=0$ | $\Sigma_{00}$ | a non-zero matrix of square zero | $J_2(0)$ | $1$ |
+| $\vec Q=0$, $Q_t\neq0$ | $Q_t\mathrm{I}_2$ | $Q_t\mathrm{I}_2$ | $2$ |
+| $\vec Q\neq0$, $Q_t\neq0$ | $Q_t(\mathrm{I}_2+N)$, $N^2=0$, $N\neq0$ | $J_2(Q_t)$ | $2$ |
+| $\vec Q=0$, $Q_t=0$ | $0$ | $0$ | $0$ |
+| $\vec Q\neq0$, $Q_t=0$ | a non-zero matrix of square zero | $J_2(0)$ | $1$ |
 
 **Proposition (diagonalisability).** An element of the non-radial cone is diagonalisable exactly when $\vec Q=0$. Off that line the minimal polynomial is $(X-Q_t)^2$, of degree two, while the characteristic polynomial has the same two roots; the matrix is a single Jordan block.
 
-**Remark (not a determinantal variety).** The null cone is the determinantal variety of rank at most one, so the rank is a complete invariant of it. The Non-Radial pair is not of that kind: it contains matrices of rank two (the invertibles of $\Sigma_{10}$), of rank one (the nilpotents) and of rank zero (the origin). Its defining equation is the discriminant, not a rank condition, and its conditions are distinguished by the minimal polynomial and the scalar part rather than by the rank alone.
+**Remark (not a determinantal variety).** The null cone is the determinantal variety of rank at most one, so the rank is a complete invariant of it. The Non-Radial cone is not of that kind: it contains matrices of rank two (the invertibles with $Q_t\neq0$), of rank one (the nilpotents) and of rank zero (the origin). Its defining equation is the discriminant, not a rank condition, and its conditions are distinguished by the minimal polynomial and the scalar part rather than by the rank alone.
 
 ## The Frame on the Sector
 
@@ -548,7 +542,7 @@ $$
 
 *Proof.* The line $\mathbb{C}\vec Q$ and the chosen complement are unchanged, so the idempotents are unchanged. The generator $\vec\Pi_{\mathrm{nil},+-}=\vec Q$ scales by $\lambda$, and the relation $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$ forces $\vec\Pi_{\mathrm{nil},-+}$ to scale by $\lambda^{-1}$. ∎
 
-**Remark (comparison with the eigenbasis).** The eigenbasis of the Radial pair is attached to the direction $[\vec Q]\in\mathbb{P}^2$; the eigenvalues move affinely with the element and the basis does not move. Here the idempotents are attached to the direction, and the two chain vectors are not: the chain carries the scale of the vector part. The price of the normal form $J_2$ is that its superdiagonal entry one is a scale, and that scale is the scale of $\vec Q$.
+**Remark (comparison with the eigenbasis).** The eigenbasis of the Radial set is attached to the direction $[\vec Q]\in\mathbb{P}^2$; the eigenvalues move affinely with the element and the basis does not move. Here the idempotents are attached to the direction, and the two chain vectors are not: the chain carries the scale of the vector part. The price of the normal form $J_2$ is that its superdiagonal entry one is a scale, and that scale is the scale of $\vec Q$.
 
 **Proposition (equivariance).** Let $S\in\mathbb{B}^\times$ with $S^*=S^{-1}$. Then
 
@@ -602,7 +596,7 @@ The four labels are collected in the table.
 
 **The sector is a cone, but it is not a subalgebra.**
 
-**Proposition (scalars and inverses).** The sector is closed under multiplication by complex scalars. Its unit half $\Sigma_{10}$ is closed under inversion, with the inverse of the corollary of §*The Norm inside the Sector*, and the inverse of a unipotent is unipotent.
+**Proposition (scalars and inverses).** The sector is closed under multiplication by complex scalars. Its unit half $\{Q_t\neq0\}$ is closed under inversion, with the inverse of the corollary of §*The Norm inside the Sector*, and the inverse of a unipotent is unipotent.
 
 *Proof.* $B^2(\lambda\tilde Q)=\lambda^2B^2(\tilde Q)$, so the cone is closed under scalar multiplication. For $\tilde Q=Q_t(e_t+\vec Q_{\mathrm{nil}})$ with $Q_t\neq0$ and $\vec Q_{\mathrm{nil}}^2=0$, the inverse is $Q_t^{-1}(e_t-\vec Q_{\mathrm{nil}})$, whose vector part $-\vec Q_{\mathrm{nil}}$ is again square-zero and whose scalar part is non-zero. ∎
 
@@ -614,15 +608,15 @@ $$
 u_1=e_t+\vec e_x+i\vec e_y,\qquad u_2=e_t+\vec e_x+i\vec e_z .
 $$
 
-Both lie in $\Sigma_{10}$: their vector parts $\vec e_x+i\vec e_y$ and $\vec e_x+i\vec e_z$ are square-zero, and their scalar parts are $1$. Their product is computed from the multiplication table as
+Both lie on the cone with $Q_t=1\neq0$: their vector parts $\vec e_x+i\vec e_y$ and $\vec e_x+i\vec e_z$ are square-zero, and their scalar parts are $1$. Their product is computed from the multiplication table as
 
 $$
 u_1u_2=e_t+\bigl(2\vec e_x+i\vec e_y+i\vec e_z\bigr)+\bigl(-e_t-\vec e_x-i\vec e_y-i\vec e_z\bigr)=\vec e_x,
 $$
 
-which has $B^2=1$ and $\det\mathsf{M}_2(\tilde Q)=1$: it lies in the Regular Radial stratum $\Sigma_{11}$, outside the sector. ∎
+which has $B^2=1$ and $\det\mathsf{M}_2(\tilde Q)=1$: it lies off the cone, outside the sector. ∎
 
-**Remark (the unit half is not a group).** The product of two unipotents need not be unipotent, as the proposition shows. The unit half $\Sigma_{10}$ is therefore a union of similarity orbits closed under inversion, not a subgroup of $\mathbb{B}^\times$. The central line minus the origin is a subgroup, and the elements with $\vec Q\neq0$ and $Q_t\neq0$ form a single orbit for each scalar part, but the two conditions do not compose within the sector.
+**Remark (the unit half is not a group).** The product of two unipotents need not be unipotent, as the proposition shows. The unit half $\{Q_t\neq0\}$ is therefore a union of similarity orbits closed under inversion, not a subgroup of $\mathbb{B}^\times$. The central line minus the origin is a subgroup, and the elements with $\vec Q\neq0$ and $Q_t\neq0$ form a single orbit for each scalar part, but the two conditions do not compose within the sector.
 
 **Proposition (the truncated exponential).** Let $\tilde Q=Q_te_t+\vec Q$ with $\vec Q^2=0$. Then, for every complex $\theta$,
 
@@ -632,35 +626,37 @@ $$
 
 *Proof.* The scalar part commutes with $\vec Q$ and $\vec Q^2=0$, so the exponential series truncates after the linear term. ∎
 
-**Corollary (the exponential lands in the unit half).** For every $\tilde Q\in\mathcal S$ and every $\theta$, the exponential $e^{\theta\tilde Q}$ lies in $\Sigma_{10}$. In particular the exponential of a nilpotent is the unipotent $e_t+\theta\vec Q$, and the exponential of the origin is $e_t$.
+**Corollary (the exponential lands in the unit half).** For every $\tilde Q\in\mathcal S$ and every $\theta$, the exponential $e^{\theta\tilde Q}$ lies on the cone with $Q_t\neq0$. In particular the exponential of a nilpotent is the unipotent $e_t+\theta\vec Q$, and the exponential of the origin is $e_t$.
 
 *Proof.* The vector part of $e^{\theta\tilde Q}$ is $e^{\theta Q_t}\theta\vec Q$, whose square is zero; its scalar part is $e^{\theta Q_t}$, which is never zero. ∎
 
 **Remark (no oscillation).** On the sector the exponential is polynomial in $\theta$: there is no frequency and no periodic term. The root-parametrised form $e^{\theta Q_t}(\cos(B\theta)e_t+\sin(B\theta)\rho)$ of the Radial sector does not extend to $B=0$ as a formula in $\rho$, because the root $\rho=\vec Q/B$ does not exist; the entire form in $B$ does extend, and its value is the truncated expression above.
 
-## Relation to the Radial Pair
+## Relation to the Radial Set
 
-The Radial pair is the complement $\mathbb{B}\setminus\mathcal S=\{B^2\neq0\}$. It is open and dense, and consists of the two strata
+The Radial set is the complement $\mathbb{B}\setminus\mathcal S=\{B^2\neq0\}$. It is open and dense, and consists of the two cases
 
 $$
-\Sigma_{11}=\{\det\mathsf{M}_2(\tilde Q)\neq0,\ B^2\neq0\},\qquad
-\Sigma_{01}=\{\det\mathsf{M}_2(\tilde Q)=0,\ B^2\neq0\}.
+\{\det\mathsf{M}_2(\tilde Q)\neq0,\ B^2\neq0\},\qquad
+\{\det\mathsf{M}_2(\tilde Q)=0,\ B^2\neq0\},
 $$
 
-On the Radial pair the eigenvalues are distinct, the discriminant is non-zero, the root $\vec{Ζ}=-i\vec Q/B$ exists, and the eigenbasis of *The Eigenbasis of a Radial Biquaternion* is constructed. The root and the eigenbasis do not cross the boundary; the defective part of the Non-Radial pair has the Jordan basis instead, selected by an adapted frame. The two constructions are separated by the single equation $B^2=0$, and the passage from one to the other is the collapse of the two eigenvalues. In the Peirce reading they are the same construction at two different complete orthogonal pairs: the eigenbasis is the Peirce basis of the spectral root $\vec{Ζ}$, the Jordan basis is the Peirce basis of a chosen adapted root (see *The Spectral Bases as Peirce Bases*).
+according as neither eigenvalue or one eigenvalue is zero.
+
+On the Radial set the eigenvalues are distinct, the discriminant is non-zero, the root $\vec{Ζ}=-i\vec Q/B$ exists, and the eigenbasis of *The Eigenbasis of a Radial Biquaternion* is constructed. The root and the eigenbasis do not cross the boundary; the defective part of the Non-Radial cone has the Jordan basis instead, selected by an adapted frame. The two constructions are separated by the single equation $B^2=0$, and the passage from one to the other is the collapse of the two eigenvalues. In the Peirce reading they are the same construction at two different complete orthogonal pairs: the eigenbasis is the Peirce basis of the spectral root $\vec{Ζ}$, the Jordan basis is the Peirce basis of a chosen adapted root (see *The Spectral Bases as Peirce Bases*).
 
 The Radial article reads its basis in a root-adapted Fourier form. There is no such reading here: the Fourier form needs the pure root $\rho=i\vec{Ζ}$ with $\rho^2=-1$, and the isotropic vector part is nilpotent. The counterpart is the truncated exponential, $e^{\theta\tilde Q}=e^{\theta Q_t}(e_t+\theta\vec Q)$, of §*Multiplication, Inversion, and the Exponential*.
 
-The four strata are collected in the table.
+The two sets and the determinant are collected in the table.
 
-| stratum | $\det\mathsf{M}_2$ | $B^2$ | complex dimension | description |
+| set | $\det\mathsf{M}_2$ | $B^2$ | complex dimension | description |
 |---|---|---|---|---|
-| $\Sigma_{11}$ | $\neq0$ | $\neq0$ | $4$ | the generic unit, with distinct non-zero eigenvalues |
-| $\Sigma_{10}$ | $\neq0$ | $=0$ | $3$ | the unit of the Non-Radial pair: $\mathbb{C}^\times e_t$ and the elements with $\vec Q\neq0$ |
-| $\Sigma_{01}$ | $=0$ | $\neq0$ | $3$ | the zero divisor with distinct eigenvalues, one of them zero |
-| $\Sigma_{00}$ | $=0$ | $=0$ | $2$ | the nilpotents, with the origin |
+| Radial | $\neq0$ | $\neq0$ | $4$ | the generic unit, with distinct non-zero eigenvalues |
+| Non-Radial, $Q_t\neq0$ | $\neq0$ | $=0$ | $3$ | the unit of the Non-Radial cone: $\mathbb{C}^\times e_t$ and the elements with $\vec Q\neq0$ |
+| Radial | $=0$ | $\neq0$ | $3$ | the zero divisor with distinct eigenvalues, one of them zero |
+| Non-Radial, $Q_t=0$ | $=0$ | $=0$ | $2$ | the nilpotents, with the origin |
 
-**Remark (density and boundary).** The non-radial cone is closed with empty interior, so every point of it is a limit of points of the Radial pair; it is the boundary of the open set on which the eigenbasis exists. The two conditions are independent, and the strata $\Sigma_{10}$ and $\Sigma_{01}$ are the witnesses: each is a non-empty open part of one cone on which the other condition is non-zero. The comparison of the two cones is *Introduction to the Four Strata of Regularity and Radiality*.
+**Remark (density and boundary).** The non-radial cone is closed with empty interior, so every point of it is a limit of points of the Radial set; it is the boundary of the open set on which the eigenbasis exists. The two conditions are independent: the sets $\{B^2\neq0,\ \det\mathsf{M}_2\neq0\}$ and $\{B^2\neq0,\ \det\mathsf{M}_2=0\}$ are non-empty open parts of $\{B^2\neq0\}$.
 
 ## Consequences
 
@@ -668,12 +664,12 @@ The four strata are collected in the table.
 - **No eigenbasis off the central line.** The eigenspace has complex dimension two, the minimal polynomial is $(X-Q_t)^2$, and the isotropic line admits no canonical complement. Only the central line is diagonalisable, and there every basis is admissible and none is selected.
 - **A flag survives, and a complement is chosen.** The canonical objects are the line $\mathbb{C}\vec Q$, the plane $\vec Q^{\perp}$, the kernel–image space $\ker L_{\vec Q}=\operatorname{im}L_{\vec Q}$, and the two flags they form. A complement of the line inside the kernel is not canonical; an adapted frame supplies one.
 - **A Jordan basis replaces the eigenbasis.** An adapted frame supplies two idempotents and two generators, and the quadruple $\mathcal{J}(\tilde Q)$ is determined by the frame. In it the left and the right actions are each two Jordan blocks $J_2(Q_t)$, with different pairings, and every biquaternion has a unique expansion.
-- **The truncated exponential survives.** On the sector the exponential is polynomial, $e^{\theta\tilde Q}=e^{\theta Q_t}(e_t+\theta\vec Q)$, and it maps the whole sector into its unit half $\Sigma_{10}$.
-- **The determinant is the square of the eigenvalue.** On the Non-Radial pair $\det\mathsf{M}_2(\tilde Q)=Q_t^2$, so the determinant restricted to the sector is the partition by the scalar part, and the sector is split into an invertible element half and a zero-divisor half by one complex number.
-- **Non-Radiality is not non-invertibility.** $\Sigma_{10}$ consists of invertibles; the central line is semisimple; only the non-scalar part is defective. The sector is the discriminant locus, not the zero-divisor set and not the set of non-diagonalisable elements.
+- **The truncated exponential survives.** On the sector the exponential is polynomial, $e^{\theta\tilde Q}=e^{\theta Q_t}(e_t+\theta\vec Q)$, and it maps the whole sector into its unit half $\{Q_t\neq0\}$.
+- **The determinant is the square of the eigenvalue.** On the Non-Radial cone $\det\mathsf{M}_2(\tilde Q)=Q_t^2$, so the determinant restricted to the sector is the partition by the scalar part, and the sector is split into an invertible element half and a zero-divisor half by one complex number.
+- **Non-Radiality is not non-invertibility.** The elements with $Q_t\neq0$ consist of invertibles; the central line is semisimple; only the non-scalar part is defective. The sector is the discriminant locus, not the zero-divisor set and not the set of non-diagonalisable elements.
 - **The sector is not a subalgebra.** It is a cone closed under scalars and, on its unit half, under inversion; it is closed under neither addition nor multiplication, and the exponential of a nilpotent is a unipotent outside the zero-divisor half.
 
-## The Two Stratum Articles as Specialisations
+## The Corner Matrix in the Two Cases
 
 **The corner construction needs a complete orthogonal pair and nothing else. The two companion articles obtain the pair from one element, and the corner matrix of that element records the difference.**
 
@@ -685,7 +681,7 @@ $$
 
 are a basis of $\mathbb{B}$, unique up to the reciprocal rescaling $(\mu,\mu^{-1})$ of the two mixed generators. For $\tilde Q_2\in\mathbb{B}$, let $\mathsf M_{\tilde Q_{\mathrm{id}}}(\tilde Q_2)=(p_{ij})$ be its corner matrix in this basis, so that $\tilde Q_2=p_{11}\tilde\Pi_{\mathrm{id},++}+p_{12}\vec\Pi_{\mathrm{nil},+-}+p_{21}\vec\Pi_{\mathrm{nil},-+}+p_{22}\tilde\Pi_{\mathrm{id},--}$. For the standard pair $\mathsf M_{\tilde Q_{\mathrm{id}}}$ is the model $\mathsf M_2$ of §*The corner Coordinates and the Matrix Model*.
 
-Both stratum articles use a basis of this shape. They differ only in the pair, and the pair is visible in the matrix of the element. Write $\tilde Q=Q_te_t+\vec Q$ with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, and put $B^2=Q_x^2+Q_y^2+Q_z^2$. Write $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ for the two minimal left ideals, and split the four basis vectors into the couples $\mathcal{C}_+=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+})$ and $\mathcal{C}_-=(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$.
+Both constructions use a basis of this shape. They differ only in the pair, and the pair is visible in the matrix of the element. Write $\tilde Q=Q_te_t+\vec Q$ with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, and put $B^2=Q_x^2+Q_y^2+Q_z^2$. Write $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ for the two minimal left ideals, and split the four basis vectors into the couples $\mathcal{C}_+=(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+})$ and $\mathcal{C}_-=(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$.
 
 | | general corner | Radial, $B^2\neq0$ | Non-Radial, $B^2=0$, $\vec Q\neq0$ |
 |---|---|---|---|
@@ -710,15 +706,15 @@ Here $\lambda_\pm=Q_t\pm iB$ are the two eigenvalues, $J_2(Q_t)=\begin{pmatrix}Q
 
 ## Summary
 
-The Non-Radial pair $\mathcal S=\Sigma_{10}\cup\Sigma_{00}$ is the set $\{B^2=0\}$ on which the two eigenvalues of a biquaternion coincide. It is a complex cone of complex dimension three and real dimension six, the product of the central line and the isotropic cone of the vector subspace, singular exactly along the central line and smooth off it. It is connected, closed, of empty interior, and it is the boundary of the open set on which the eigenbasis exists; it is also the domain of the Jordan basis.
+The Non-Radial cone $\mathcal S$ is the set $\{B^2=0\}$ on which the two eigenvalues of a biquaternion coincide. It is a complex cone of complex dimension three and real dimension six, the product of the central line and the isotropic cone of the vector subspace, singular exactly along the central line and smooth off it. It is connected, closed, of empty interior, and it is the boundary of the open set on which the eigenbasis exists; it is also the domain of the Jordan basis.
 
-The determinant restricted to the Non-Radial pair is the square of the scalar part, $\det\mathsf{M}_2(\tilde Q)=Q_t^2$. This one identity separates $\Sigma_{10}=\{Q_t\neq0\}$ from $\Sigma_{00}=\{Q_t=0\}$, and it shows that Non-Radiality and the zero-divisor condition are independent: the elements with $\vec Q\neq0$ and $Q_t\neq0$ are invertibles with a repeated eigenvalue, while the idempotent $\tfrac12(e_t+i\vec u)$ is a zero divisor with distinct eigenvalues.
+The determinant restricted to the Non-Radial cone is the square of the scalar part, $\det\mathsf{M}_2(\tilde Q)=Q_t^2$. This one identity separates the half $Q_t\neq0$ from the half $Q_t=0$, and it shows that Non-Radiality and the zero-divisor condition are independent: the elements with $\vec Q\neq0$ and $Q_t\neq0$ are invertibles with a repeated eigenvalue, while the idempotent $\tfrac12(e_t+i\vec u)$ is a zero divisor with distinct eigenvalues.
 
-On the Non-Radial pair the condition $\vec Q=0$ is central and semisimple; the condition $\vec Q\neq0$, $Q_t=0$ is the single similarity class of $J_2(0)$; the condition $\vec Q\neq0$, $Q_t\neq0$ is, for each scalar part, the single similarity class of $J_2(Q_t)$. Under the defective condition $\vec Q\neq0$ the minimal polynomial is $(X-Q_t)^2$, the eigenspace has dimension two, and there is no spectral decomposition and no eigenbasis. An adapted frame supplies a pair of idempotents and a pair of generators, and the quadruple $\mathcal{J}(\tilde Q)$ is a Jordan basis: the left and the right actions are each two blocks $J_2(Q_t)$, with different pairings, the four vectors are the matrix units of the coordinate model, and every biquaternion has a unique expansion. The exponential truncates, and the sector is closed under neither addition nor multiplication.
+On the Non-Radial cone the condition $\vec Q=0$ is central and semisimple; the condition $\vec Q\neq0$, $Q_t=0$ is the single similarity class of $J_2(0)$; the condition $\vec Q\neq0$, $Q_t\neq0$ is, for each scalar part, the single similarity class of $J_2(Q_t)$. Under the defective condition $\vec Q\neq0$ the minimal polynomial is $(X-Q_t)^2$, the eigenspace has dimension two, and there is no spectral decomposition and no eigenbasis. An adapted frame supplies a pair of idempotents and a pair of generators, and the quadruple $\mathcal{J}(\tilde Q)$ is a Jordan basis: the left and the right actions are each two blocks $J_2(Q_t)$, with different pairings, the four vectors are the matrix units of the coordinate model, and every biquaternion has a unique expansion. The exponential truncates, and the sector is closed under neither addition nor multiplication.
 
 The two constructions are compared in the table.
 
-| | Radial pair, $B^2\neq0$ | Non-Radial pair, $B^2=0$, $\vec Q\neq0$ |
+| | Radial set, $B^2\neq0$ | Non-Radial cone, $B^2=0$, $\vec Q\neq0$ |
 |---|---|---|
 | root | $\vec{Ζ}=-i\vec Q/B$, with $\vec{Ζ}^2=e_t$ | none |
 | idempotents | $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+\vec{Ζ}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-\vec{Ζ})$ | the canonical pair of §*The Canonical Frame* |
@@ -739,12 +735,11 @@ The Jordan basis is not the limit of the eigenbasis. The spectral idempotents di
 | $\tilde Q=Q_te_t+\vec Q$ | an element and its scalar–vector split |
 | $B^2=Q_x^2+Q_y^2+Q_z^2$ | the square of the vector part |
 | $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$ | the determinant of the image |
-| $\mathcal S=\{B^2=0\}$ | the Non-Radial pair |
-| $\mathbb{B}\setminus\mathcal S=\{B^2\neq0\}$ | the Radial pair |
+| $\mathcal S=\{B^2=0\}$ | the Non-Radial cone |
+| $\mathbb{B}\setminus\mathcal S=\{B^2\neq0\}$ | the Radial set |
 | $\mathcal N=\{\det\mathsf{M}_2(\tilde Q)=0\}$ | the null cone, the zero-divisor set |
-| $\Sigma_{ij}$ | the stratum with $\det\mathsf{M}_2(\tilde Q)\neq0$ for $i=1$ and $B^2\neq0$ for $j=1$ |
-| $\Sigma_{10}=\{Q_t\neq0\}$ | the unit half of the Non-Radial pair |
-| $\Sigma_{00}=\{Q_t=0\}$ | the zero-divisor half of the Non-Radial pair |
+| $\{Q_t\neq0\}$ | the unit half of the Non-Radial cone |
+| $\{Q_t=0\}$ | the zero-divisor half of the Non-Radial cone |
 | $\vec Q=0$ | the central elements, the vertex |
 | $p_{\tilde Q}(X)=(X-Q_t)^2$ | the characteristic polynomial on the sector |
 | $\mathsf{M}_2(\tilde Q)$ | the $2\times2$ matrix model, with $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$ |
@@ -758,19 +753,14 @@ The Jordan basis is not the limit of the eigenbasis. The spectral idempotents di
 
 ## Further Reading
 
-- [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html), for the quadratic, its roots and the four strata
-- [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the cone, the conditions inside the strata and the similarity classification
+- [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html), for the quadratic, its roots and radiality
+- [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the cone, the conditions inside the cone and the similarity classification
 - [The Spectral Bases as Peirce Bases](the-spectral-bases-as-peirce-bases.html), for the Jordan basis as the Peirce basis of a chosen adapted pair, and the comparison with the eigenbasis
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the Peirce basis, the frame group and the matrix-unit reading
-- [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the complementary Radial pair, the eigenbasis construction and the matrix reading
-- [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the Regular Non-Radial stratum, with the frame data and the limits of the eigenbasis on the Non-Radial pair
-- [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for the Non-Regular Non-Radial stratum, with the same frame data
+- [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the complementary Radial set, the eigenbasis construction and the matrix reading
 - [Relations between the Complete Polar Decomposition and Eigenbasis of a Regular Biquaternion](relations-between-the-complete-polar-decomposition-and-eigenbasis-of-a-regular-biquaternion.html), for the chain as the limit of a rescaled eigenbasis
 - [Worked Examples of an Eigenbasis of a Biquaternion](worked-examples-of-an-eigenbasis-of-a-biquaternion.html), for the six Radial cases in coordinates
 - [Worked Examples of the Jordan Basis of a Non-Radial Biquaternion](worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion.html), for the explicit Jordan-basis constructions in coordinates
-- [One-Sided Operators on the Regular stratum](one-sided-operators-on-the-regular-stratum.html), for the defective operator on the two-sided module
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the four strata, the two halves of the norm partition and the independence of the two cones
-- [The Polar Decomposition of a Non-Regular Biquaternion](the-polar-decomposition-of-a-non-regular-biquaternion.html), for the vanishing modulus and the partial isometry
 - [The Biquaternion Algebra](the-plain-bilinear-product.html), for the algebra, its coordinates and its conjugations
 - [The $M_4(\mathbb{C})$ Axis-Free Representation](m4c-axis-free-representation.html), for the matrix model, the determinant and the trace
 - [Biquaternion Elementary Functions](biquaternion-elementary-functions.html), for the exponential and its truncated form

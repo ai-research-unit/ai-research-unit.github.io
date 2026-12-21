@@ -19,9 +19,9 @@ The single idea is that one element carries two ledgers. The eight real coordina
 | the general element, the three coordinate writings, the scalar–vector split, the four conjugations, the real form, the central complex structure | [The Four Conjugations](../articles_maths/the-four-conjugations.html) |
 | the two conjugations, the Klein four-group, the three splittings, the orbits, the sign-twisted adjoint | [The Four Conjugations](../articles_maths/the-four-conjugations.html) |
 | the six remarkable subspaces, the four coordinate blocks, the three decompositions, and why there are exactly three | [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
-| the square, its two parts, the central square, the square-zero elements, the isotropic cone | [The Squaring Map of the Biquaternion Algebra](../articles_maths/the-squaring-map-of-the-biquaternion-algebra.html) |
+| the square, its two parts, the central square, the square-zero elements, the isotropic cone | [The Squaring Map and Its Fibres in the Biquaternion Algebra](../articles_maths/the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html) |
 | the two annihilators, the zero divisors, the invertibles and the criterion that separates them | [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html) |
-| the reduction of the root problem, the classification of roots, the three central values | [The Fibre Classification of the Squaring Map of the Biquaternion Algebra](../articles_maths/the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html) |
+| the reduction of the root problem, the classification of roots, the three central values | [The Squaring Map and Its Fibres in the Biquaternion Algebra](../articles_maths/the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html) |
 
 The algebra comes first, then the element that inhabits it, then the maps that cut it, then the pieces the maps produce, then the two operations that are read: the square and the root.
 

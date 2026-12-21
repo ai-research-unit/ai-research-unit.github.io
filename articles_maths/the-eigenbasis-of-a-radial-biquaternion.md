@@ -10,7 +10,7 @@ $$
 \mathcal{B}(\tilde Q)=(\tilde\Pi_{\mathrm{id},++},\ \vec\Pi_{\mathrm{nil},+-},\ \vec\Pi_{\mathrm{nil},-+},\ \tilde\Pi_{\mathrm{id},--})
 $$
 
-is unique. The construction uses only $B^2\neq0$, so it covers the whole Radial pair $\Sigma_{11}\cup\Sigma_{01}$; on $\Sigma_{01}$ one eigenvalue is zero and the basis still exists.
+is unique. The construction uses only $B^2\neq0$, so it covers the whole Radial set $\{B^2\neq0\}$; when one eigenvalue is zero the basis still exists.
 
 The pair is fixed by a **normalisation**, a rule that selects one representative of each orbit of the reciprocal rescaling. Two rules are used in this article. **The chart** is the transverse-vector construction with a fixed auxiliary vector; it is the rule of the displayed formulas, of the worked example and of every table. **The frame choice** is the antisymmetric part of the sesquilinear square,
 
@@ -40,7 +40,7 @@ The number $B$ is a fixed complex square root of $B^2$; the other root exchanges
 
 ### The Radial Sector
 
-The condition $B^2\neq0$ defines the Radial pair $\Sigma_{11}\cup\Sigma_{01}$, the complement of the non-radial cone $\mathcal S$. On it the two eigenvalues are distinct, the minimal polynomial is squarefree, and the spectral decomposition exists. Whether an eigenvalue vanishes is irrelevant to the construction: on $\Sigma_{01}$ one eigenvalue is zero and the formulas below treat both strata together.
+The condition $B^2\neq0$ defines the Radial set, the complement of the non-radial cone $\mathcal S$. On it the two eigenvalues are distinct, the minimal polynomial is squarefree, and the spectral decomposition exists. Whether an eigenvalue vanishes is irrelevant to the construction: when one eigenvalue is zero the formulas below apply unchanged.
 
 On $B^2=0$ the element is $Q_te_t+\vec Q$ with $\vec Q^2=0$. For $\vec Q\neq0$ its minimal polynomial is $(X-Q_t)^2$, so $L_{\tilde Q}$ has a two-dimensional eigenspace and no eigenbasis; on the scalar line $\vec Q=0$, $L_{\tilde Q}$ is scalar, so every basis is admissible and none is selected. At the origin the same holds. The construction below therefore covers exactly $B^2\neq0$.
 
@@ -644,7 +644,7 @@ The closed-form normalisation is not exactly equivariant, because the auxiliary 
 
 ### The Boundary
 
-The basis is defined on $\{B^2\neq0\}$ and stops on the non-radial cone $\mathcal S=\{B^2=0\}$. The Non-Radial pair belongs to *The Jordan Basis of a Non-Radial Biquaternion*; the central elements of $\Sigma_{10}$ and the origin of $\Sigma_{00}$ admit every basis and select none, and on $\Sigma_{01}$ the construction still works with one eigenvalue zero. The frame choice of §*The Frame Choice from the Antisymmetric Part* stops earlier, on the normal locus inside $\{B^2\neq0\}$. On the cone the two eigenvalues coalesce, the root $\vec{Ζ}=-i\vec Q/B$ is undefined, and the two spectral idempotents have no limit independent of the path: a sequence of radial elements converging to a point of the cone produces idempotents whose limit depends on the path. The cone splits by the conditions $\vec Q=0$ and $Q_t=0$, and each condition has canonical data of its own.
+The basis is defined on $\{B^2\neq0\}$ and stops on the non-radial cone $\mathcal S=\{B^2=0\}$. The Non-Radial cone belongs to *The Jordan Basis of a Non-Radial Biquaternion*; the central elements ($\vec Q=0$) admit every basis and select none, and when one eigenvalue is zero the construction still works. The frame choice of §*The Frame Choice from the Antisymmetric Part* stops earlier, on the normal locus inside $\{B^2\neq0\}$. On the cone the two eigenvalues coalesce, the root $\vec{Ζ}=-i\vec Q/B$ is undefined, and the two spectral idempotents have no limit independent of the path: a sequence of radial elements converging to a point of the cone produces idempotents whose limit depends on the path. The cone splits by the conditions $\vec Q=0$ and $Q_t=0$, and each condition has canonical data of its own.
 
 **The central condition $\vec Q=0$.** Then $\tilde Q=Q_te_t$ and $L_{\tilde Q}=Q_t\mathrm{id}$; every basis is admissible and none is selected, and the one-term writing $\tilde Q=Q_te_t$ is canonical. No refinement is canonical: every idempotent commutes with $\tilde Q$, so every complete pair $(e,f)$ gives the trivial corner form
 
@@ -704,7 +704,7 @@ $$
 0\subset\mathbb{C}\vec Q\subset\ker R_{\vec Q}\subset\mathbb{B},
 $$
 
-not a second basis. Choosing the complement to $\mathbb{C}\vec Q$ in $\ker L_{\vec Q}$ fixes $e$, and then $f=e_t-e$ fixes the complement in $\ker R_{\vec Q}$; the affine family $e_b=e+b\vec Q$ is the freedom of that single choice. The scale of $\vec X$ is a second freedom. The eigenbasis of the Radial pair is replaced, on the defective part of the Non-Radial pair, by a Jordan basis; a canonical choice of the complement removes both freedoms and selects one quadruple, constructed in *The Jordan Basis of a Non-Radial Biquaternion*.
+not a second basis. Choosing the complement to $\mathbb{C}\vec Q$ in $\ker L_{\vec Q}$ fixes $e$, and then $f=e_t-e$ fixes the complement in $\ker R_{\vec Q}$; the affine family $e_b=e+b\vec Q$ is the freedom of that single choice. The scale of $\vec X$ is a second freedom. The eigenbasis of the Radial set is replaced, on the defective part of the Non-Radial cone, by a Jordan basis; a canonical choice of the complement removes both freedoms and selects one quadruple, constructed in *The Jordan Basis of a Non-Radial Biquaternion*.
 
 ## Spinors and the Corner Index
 
@@ -914,21 +914,16 @@ The construction of the basis fails exactly on the non-radial cone, and the fail
 
 ## Further Reading
 
-- [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html), for the quadratic, its roots and the four strata.
+- [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html), for the quadratic, its roots and radiality.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral criterion, the two eigenvalues, the cone and the existence of the eigenbasis.
-- [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for the stratum $\Sigma_{11}$, the spectral corners and the spinor spaces.
-- [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the stratum $\Sigma_{01}$, the scaled idempotents and the same eigenbasis with a zero eigenvalue.
-- [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the central elements and the elements with $\vec Q\neq0$, where the construction stops.
-- [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for the nilpotents and the origin.
 - [The Spectral Bases as Peirce Bases](the-spectral-bases-as-peirce-bases.html), for the identification of the eigenbasis as the Peirce basis of the spectral root and the comparison with the Jordan basis.
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the Peirce basis, the frame group and the matrix-unit reading.
-- [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the Non-Radial pair as a whole: the equation, the conditions inside the two strata, the geometry and the Jordan basis.
+- [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), for the Non-Radial cone as a whole: the equation, the conditions inside it, the geometry and the Jordan basis.
 - [$M_2(\mathbb{C})$ Defining Representation](m2c-defining-representation.html), for the fixed model $\mathsf M_2$ used in the displays and for its four basis images.
 - [Worked Examples of an Eigenbasis of a Biquaternion](worked-examples-of-an-eigenbasis-of-a-biquaternion.html), for computed eigenbases of the standard elements.
 - [Worked Examples of the Jordan Basis of a Non-Radial Biquaternion](worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion.html), for the Non-Radial companion in the Jordan basis.
 - [Symmetric and Antisymmetric Decomposition of the Four General Products](the-plain-bilinear-product.html), for the codes $\tilde Q_1\wedge_{*}\tilde Q_2$ and $\tilde Q_1\wedge_{\natural*}\tilde Q_2$ and the values of the two sesquilinear antisymmetric parts at the diagonal.
 - [The Three Levels of the Spin-Half Carrier](the-three-levels-of-the-spin-half-carrier.html), for the two definitions used here, the pair as a multiplicity, and the right multiplier whose axis doubles.
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the four strata and the comparison of the two cones.
 - [Relations between the Biquaternion Exponential and the Fourier Kernel](relations-between-the-biquaternion-exponential-and-the-fourier-kernel.html), for the eigenbasis read in a root-adapted Fourier basis and the transverse cuts of the two decompositions.
 - [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html), for the spectral decomposition in the wider theory.
 - Roger A. Horn and Charles R. Johnson, *Matrix Analysis* (2nd edition, Cambridge University Press, 2013), for the spectral projectors, the plain pairing and the matrix models.

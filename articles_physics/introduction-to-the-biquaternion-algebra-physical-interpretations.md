@@ -122,9 +122,9 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html)
 - [The Four Conjugations](../articles_maths/the-four-conjugations.html)
 - [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html)
-- [The Squaring Map of the Biquaternion Algebra](../articles_maths/the-squaring-map-of-the-biquaternion-algebra.html)
+- [The Squaring Map and Its Fibres in the Biquaternion Algebra](../articles_maths/the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html)
 - [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html)
-- [The Fibre Classification of the Squaring Map of the Biquaternion Algebra](../articles_maths/the-fibre-classification-of-the-squaring-map-of-the-biquaternion-algebra.html)
+- [The Squaring Map and Its Fibres in the Biquaternion Algebra](../articles_maths/the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html)
 
 #### Matrix Representations
 
@@ -136,7 +136,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 #### The Idempotents, the Ideals and the Decomposition
 
 - [The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html)
-- [The Square Roots of One in the Biquaternion Algebra](../articles_maths/the-square-roots-of-one-in-the-biquaternion-algebra.html)
+- [The Square Roots of One and the Idempotents of the Biquaternion Algebra](../articles_maths/the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html)
 - [The Idempotents of the Biquaternion Algebra](../articles_maths/the-idempotents-of-the-biquaternion-algebra.html)
 - [The Minimal Left Ideals of the Biquaternion Algebra](../articles_maths/the-minimal-left-ideals-of-the-biquaternion-algebra.html)
 - [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html)
