@@ -88,8 +88,8 @@ $$</p>
 <li>$C(\tilde Q)$ is a subalgebra: the sum and the product of two elements that commute with $\tilde Q$ commute with $\tilde Q$.</li>
 <li>$\mathbb{C}[\tilde Q]=\operatorname{span}\{e_t,\tilde Q\}\subseteq C(\tilde Q)$, with equality exactly when the two spaces have the same dimension.</li>
 </ul>
-<h2 id="the-centraliser-on-the-four-strata">The Centraliser on the Four Strata</h2>
-<p><strong>The table has four rows and the four strata are its rows.</strong> On $\Sigma_{11}$ and $\Sigma_{01}$ the discriminant is non-zero and the centraliser is $\mathbb{C}\times\mathbb{C}$; on the whole of $\Sigma_{10}$ and $\Sigma_{00}$ the discriminant vanishes and the centraliser is the algebra at the centre and the dual numbers elsewhere. In every case the centraliser contains $\mathbb{C}[\tilde Q]=\operatorname{span}\{e_t,\tilde Q\}$; its dimension is two off the centre and four at the centre, and its type off the centre is decided by the discriminant.</p>
+<h2 id="the-centraliser-by-radiality">The Centraliser by Radiality</h2>
+<p><strong>The table has three rows: Radial, Non-Radial non-central, and central.</strong> On the Radial set $B^2\neq0$ the discriminant is non-zero and the centraliser is $\mathbb{C}\times\mathbb{C}$; on the Non-Radial cone $B^2=0$ the centraliser is the algebra at the centre $\vec Q=0$ and the dual numbers elsewhere. In every case the centraliser contains $\mathbb{C}[\tilde Q]=\operatorname{span}\{e_t,\tilde Q\}$; its dimension is two off the centre and four at the centre, and its type off the centre is decided by the discriminant.</p>
 <p><strong>First case: Radial, $B^2\neq0$.</strong> Then the minimal polynomial of $\tilde Q$ is</p>
 <p>$$
 p_{\tilde Q}(X)=(X-Q_t)^2+B^2,
@@ -109,11 +109,11 @@ $$</p>
 C(\tilde Q)=\mathbb{C}[\tilde Q]\cong\mathbb{C}[X]/((X-Q_t)^2)\cong\mathbb{C}[\varepsilon]/(\varepsilon^2),
 $$</p>
 <p>the <strong>dual numbers</strong>, of complex dimension two. The isomorphism sends $\varepsilon$ to $\vec Q_{\mathrm{nil}}=\tilde Q-Q_te_t$.</p>
-<p>The four strata are exhaustive: $\Sigma_{11}$ and $\Sigma_{01}$ have $B^2\neq0$, and the two halves of $\Sigma_{10}$ and of $\Sigma_{00}$ are the conditions $\vec Q=0$ (central) and $\vec Q\neq0$ (non-central). In every non-central case the centraliser is two-dimensional, and the type is decided by the discriminant: $\mathbb{C}\times\mathbb{C}$ off the cone, the dual numbers on it. The central case is the whole algebra.</p>
+<p>The radiality condition and the central condition are exhaustive: $B^2\neq0$ is the Radial set, and on the Non-Radial cone $B^2=0$ the conditions $\vec Q=0$ (central) and $\vec Q\neq0$ (non-central) split the cone. In every non-central case the centraliser is two-dimensional, and the type is decided by the discriminant: $\mathbb{C}\times\mathbb{C}$ off the cone, the dual numbers on it. The central case is the whole algebra.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>stratum</th>
+<th>case</th>
 <th>element</th>
 <th>$C(\tilde Q)$</th>
 <th>type</th>
@@ -122,32 +122,25 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\Sigma_{11}$</td>
+<td>Radial, $B^2\neq0$</td>
 <td>non-central</td>
 <td>$\mathbb{C}[\tilde Q]$</td>
 <td>$\mathbb{C}\times\mathbb{C}$</td>
 <td>$2$</td>
 </tr>
 <tr>
-<td>$\Sigma_{01}$</td>
-<td>non-central</td>
+<td>Non-Radial, $B^2=0$</td>
+<td>$\vec Q=0$: $Q_te_t$</td>
+<td>$\mathbb{B}$</td>
+<td>the algebra</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>Non-Radial, $B^2=0$</td>
+<td>$\vec Q\neq0$: $Q_te_t+\vec N$</td>
 <td>$\mathbb{C}[\tilde Q]$</td>
-<td>$\mathbb{C}\times\mathbb{C}$</td>
+<td>dual numbers</td>
 <td>$2$</td>
-</tr>
-<tr>
-<td>$\Sigma_{10}$</td>
-<td>$\vec Q=0$: $Q_te_t$; $\vec Q\neq0$: $Q_te_t+\vec N$</td>
-<td>$\mathbb{B}$; $\mathbb{C}[\tilde Q]$</td>
-<td>the algebra; dual numbers</td>
-<td>$4$; $2$</td>
-</tr>
-<tr>
-<td>$\Sigma_{00}$</td>
-<td>$\vec Q=0$: the origin; $\vec Q\neq0$: $\vec N$</td>
-<td>$\mathbb{B}$; $\mathbb{C}[\tilde Q]$</td>
-<td>the algebra; dual numbers</td>
-<td>$4$; $2$</td>
 </tr>
 </tbody>
 </table></div>
@@ -167,7 +160,7 @@ $$</p>
 <li>$B^2\neq0$: $\tilde Q$ is semisimple already, so $\tilde Q_s=\tilde Q$ and $\vec Q_{\mathrm{nil}}=0$.</li>
 <li>$B^2=0$: $\tilde Q=Q_te_t+\vec Q$ with $\vec Q^2=0$, so $\tilde Q_s=Q_te_t$ and $\vec Q_{\mathrm{nil}}=\vec Q$. This covers both halves of the cone; at the centre $\vec Q=0$ and the nilpotent part vanishes.</li>
 </ul>
-<p>The split is read on the four strata: the potency names are apotent on $\Sigma_{11}$, scaled unipotent on $\Sigma_{10}$, scaled idempotent on $\Sigma_{01}$, and nilpotent on $\Sigma_{00}$; the central conditions $\vec Q=0$ in $\Sigma_{10}$ and at the origin in $\Sigma_{00}$ have $\tilde Q_s=\tilde Q$ and vanishing nilpotent part. <em>Semisimple</em> is the property $\tilde Q_s=\tilde Q$, not a stratum label. The split, with the corner pattern, is stated in <em>The Semisimple–Nilpotent Split of a Biquaternion</em>.</p>
+<p>The split is read on the radiality: on the Radial set $\tilde Q_s=\tilde Q$ and the nilpotent part vanishes; on the Non-Radial cone $\tilde Q_s=Q_te_t$ and $\vec Q_{\mathrm{nil}}=\vec Q$. At the central elements ($\vec Q=0$) the element is scalar and $\tilde Q_s=\tilde Q$. <em>Semisimple</em> is the property $\tilde Q_s=\tilde Q$, not a label of a set. The split, with the corner pattern, is stated in <em>The Semisimple–Nilpotent Split of a Biquaternion</em>.</p>
 <h2 id="summary">Summary</h2>
 <ul>
 <li>$C(\tilde Q)=\{\tilde X:\tilde X\tilde Q=\tilde Q\tilde X\}$ is a unital subalgebra containing $\tilde Q$.</li>
@@ -202,10 +195,10 @@ $$</p>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>, for the characteristic quadratic and the four strata.</li>
+<li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>, for the characteristic quadratic and radiality.</li>
 <li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum</a>, for the discriminant and the two eigenvalues.</li>
 <li><a href="the-semisimple-nilpotent-split-of-a-biquaternion.html">The Semisimple–Nilpotent Split</a>, for the decomposition.</li>
-<li><a href="the-spectral-bases-as-peirce-bases.html">The Spectral Bases as Peirce Bases</a>, for the centraliser as the diagonal Peirce part on the Radial pair and the dual-number algebra on the defective part.</li>
+<li><a href="the-spectral-bases-as-peirce-bases.html">The Spectral Bases as Peirce Bases</a>, for the centraliser as the diagonal Peirce part on the Radial set and the dual-number algebra on the defective part.</li>
 <li><a href="the-peirce-basis-of-the-biquaternion-algebra.html">The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</a>, for the Peirce basis and the corner rule.</li>
 </ul>
       </div>

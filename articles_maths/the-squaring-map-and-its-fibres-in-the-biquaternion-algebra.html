@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Squaring Map and Its Fibres in the Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The squaring map is the first non-linear operation of the biquaternion algebra. This article derives its coordinate formula, then reads from that formula…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-squaring-map-and-its-fibres-in-the-biquaternion-algebra"><strong>The Squaring Map and Its Fibres in the Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The squaring map $S(\tilde Q)=\tilde Q^2$ is the first non-linear operation of the biquaternion algebra. This article derives its coordinate formula, then reads from that formula the image of $S$, the three special square equations, the square-root equation, and the classification of the fibres of $S$ over the four strata of regularity and radiality.</p>
+<p>For a non-scalar radicand $\tilde Q=Q_te_t+\vec Q$ the equation $\tilde{Ζ}^2=\tilde Q$ reduces to a single quadratic in the square of the scalar part of a root,</p>
+<p>$$
+r_{\tilde Q}(x)=4x^2-4Q_tx-B^2,
+$$</p>
+<p>with constant term $-B^2$ and discriminant $16N$. The characteristic quadratic</p>
+<p>$$
+p_{\tilde Q}(X)=X^2-2Q_tX+N
+$$</p>
+<p>has constant term $N$ and discriminant $-4B^2$. The two invariants $N$ and $B^2$ therefore exchange roles between the two polynomials, and this exchange is the reason the four potency classes and the four non-scalar fibre types match.</p>
+<p>The article collects the strata, the fibre theorem and the quadratic duality in one place. The characteristic quadratic is <em>The Characteristic Quadratic of the Biquaternion Algebra</em>; the strata are <em>Introduction to the Four Strata of Regularity and Radiality</em>; the potency vocabulary is <em>The Potencies of the Four Strata</em>. The detailed fibre computations and examples are <em>The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra</em>, <em>The Square Roots of a Complex Scalar in the Biquaternion Algebra</em>, <em>The Square Roots of One and the Idempotents of the Biquaternion Algebra</em>, and <em>The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</em>.</p>
+<h2 id="conventions">Conventions</h2>
+<p>Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ has basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ central and idempotent, $\vec e_x^2=\vec e_y^2=\vec e_z^2=-e_t$, and $\vec e_x\vec e_y=\vec e_z$ cyclically. Write</p>
+<p>$$
+\tilde Q=Q_te_t+\vec Q,\qquad
+\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z,\qquad Q_\mu\in\mathbb{C}.
+$$</p>
+<p>Put</p>
+<p>$$
+B^2=(\vec Q,\vec Q)=Q_x^2+Q_y^2+Q_z^2,
+\qquad
+N=Q_t^2+B^2=\langle\tilde Q\rangle_{\natural}.
+$$</p>
+<p>The quaternionic conjugation is ${}^{\natural}$, so $\tilde Q^{\natural}=Q_te_t-\vec Q$ and $\tilde Q^{\natural}\tilde Q=Ne_t$. The four strata are</p>
+<p>$$
+\Sigma_{11}=\{N\neq0,\ B^2\neq0\},\quad
+\Sigma_{10}=\{N\neq0,\ B^2=0\},\quad
+\Sigma_{01}=\{N=0,\ B^2\neq0\},\quad
+\Sigma_{00}=\{N=0,\ B^2=0\}.
+$$</p>
+<p>The scalar line is $\{Q_te_t:Q_t\neq0\}=\Sigma_{10}\cap\{\vec Q=0\}$; $\Sigma_{10}\cap\{\vec Q\neq0\}$ is its non-scalar part. A candidate root is written $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$, and $x=\mathsf Z_t^2$.</p>
+<h2 id="the-squaring-map">The Squaring Map</h2>
+<p><strong>Definition.</strong> The squaring map is</p>
+<p>$$
+S:\mathbb{B}\longrightarrow\mathbb{B},\qquad S(\tilde Q)=\tilde Q^2,
+$$</p>
+<p>the square being taken in the plain bilinear product of the algebra.</p>
+<p><strong>Elementary properties.</strong> The map is even, $S(-\tilde Q)=S(\tilde Q)$, so it is not injective. It is not surjective either: the image omits the non-zero nilpotents, by §<em>The Image of the Squaring Map</em> below.</p>
+<h2 id="the-square-formula">The Square Formula</h2>
+<p><strong>The pure square.</strong> For $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, the cross terms cancel in $\vec Q^2$ because $\vec e_x\vec e_y=-\vec e_y\vec e_x$ cyclically, and</p>
+<p>$$
+\vec Q^2=-(Q_x^2+Q_y^2+Q_z^2)e_t=-B^2e_t.
+$$</p>
+<p>The quantity $B^2$ is single-valued; the complex length $B=\sqrt{B^2}$ is defined only up to sign, and the article uses only $B^2$.</p>
+<p><strong>The square of a general element.</strong> Expanding $\tilde Q^2=(Q_te_t+\vec Q)^2$, with $e_t$ central and idempotent, gives</p>
+<p>$$
+\tilde Q^2=\bigl(Q_t^2-B^2\bigr)e_t+2Q_t\vec Q.
+$$</p>
+<p>The scalar part is $Q_t^2-B^2$ and the vector part is $2Q_t\vec Q$. Every condition below sets one or both of these coordinates to a prescribed value.</p>
+<h2 id="the-image-of-the-squaring-map">The Image of the Squaring Map</h2>
+<p><strong>Theorem.</strong> The image of $S$ is</p>
+<p>$$
+S(\mathbb{B})=\mathbb{B}\setminus\bigl(\Sigma_{00}\setminus\{0\}\bigr)
+=\Sigma_{11}\sqcup\Sigma_{01}\sqcup\Sigma_{10}\sqcup\{0\}.
+$$</p>
+<p><em>Proof.</em> 1. <strong>The fibre over $0$.</strong> By the square formula, $S(\tilde Q)=0$ if and only if $Q_t\vec Q=0$ and $Q_t^2=B^2$. If $Q_t=0$, these reduce to $B^2=0$. If $Q_t\neq0$, then $\vec Q=0$, hence $B^2=0$ and $Q_t^2=0$, impossible. Thus $S^{-1}(0)=\{Q_t=0,\ B^2=0\}=\Sigma_{00}$.</p>
+<ol>
+<li>
+<p><strong>No non-zero element of $\Sigma_{00}$ is a square.</strong> Suppose $\tilde Q=\tilde{Ζ}^2$ and $\tilde Q^2=0$. Then $\tilde{Ζ}^4=0$. Under $\mathbb{B}\cong M_2(\mathbb{C})$, a $2\times2$ matrix with fourth power zero is nilpotent, and a nilpotent $2\times2$ matrix has square zero. Applied to $\mathsf M_2(\tilde{Ζ})$, this gives $\tilde{Ζ}^2=0$ and $\tilde Q=0$.</p>
+</li>
+<li>
+<p><strong>Every remaining element is a square.</strong> The origin has root $0$; a non-zero scalar $qe_t$ has root $\sqrt q\,e_t$; and every non-scalar element of $\Sigma_{11}$, $\Sigma_{01}$ and $\Sigma_{10}$ has a root by the fibre table of §<em>The Four Non-Scalar Fibres</em>. ∎</p>
+</li>
+</ol>
+<p><strong>Warning.</strong> The map is not stratum-preserving in the direction element $\mapsto$ square. A pure radial element has $Q_t=0$ and $B^2\neq0$, hence $\tilde Q^2=-B^2e_t$ is a non-zero scalar in $\Sigma_{10}\cap\{\vec Q=0\}$. However, every non-scalar root of a non-scalar radicand lies in the stratum of its square, by the proposition of §<em>The Four Non-Scalar Fibres</em>.</p>
+<h2 id="the-conditions-read-from-the-formula">The Conditions Read from the Formula</h2>
+<h3 id="the-central-square">The central square</h3>
+<p><strong>Question.</strong> For which elements $\tilde Q$ is $\tilde Q^2$ central, that is, an element of $\mathbb{C}e_t$?</p>
+<p>The vector part $2Q_t\vec Q$ vanishes if and only if $Q_t=0$ or $\vec Q=0$. Hence</p>
+<p>$$
+\tilde Q^2\in\mathbb{C}e_t
+\iff Q_t=0\ \text{or}\ \vec Q=0.
+$$</p>
+<p>If $Q_t=0$ (pure elements), $\tilde Q^2=-B^2e_t$; if $\vec Q=0$ (central elements), $\tilde Q^2=Q_t^2e_t$. The two families overlap at the origin.</p>
+<p>The condition $B^2=0$ is weaker than $\vec Q=0$: for instance $\vec Q=\vec e_x+i\vec e_y$ has $B^2=0$ and $\vec Q\neq0$. If also $Q_t\neq0$, then $2Q_t\vec Q\neq0$ and the square is not central.</p>
+<h3 id="the-vanishing-square">The vanishing square</h3>
+<p><strong>Question.</strong> For which elements $\tilde Q$ is $\tilde Q^2=0$?</p>
+<p>The square vanishes if and only if $Q_t^2-B^2=0$ and $2Q_t\vec Q=0$. If $Q_t\neq0$, the second equation forces $\vec Q=0$, then $B^2=0$ and $Q_t^2=0$, impossible. Thus $Q_t=0$, and the first equation gives $B^2=0$. Conversely, $Q_t=0$ and $B^2=0$ give $\tilde Q^2=0$. Therefore</p>
+<p>$$
+\tilde Q^2=0
+\iff Q_t=0\ \text{and}\ B^2=0,
+$$</p>
+<p>and the square-zero locus is exactly $\Sigma_{00}$.</p>
+<h3 id="the-square-that-equals-the-element">The square that equals the element</h3>
+<p><strong>Question.</strong> For which elements $\tilde Q$ is $\tilde Q^2=\tilde Q$?</p>
+<p>Equating scalar and vector coordinates gives</p>
+<p>$$
+2Q_t\vec Q=\vec Q,\qquad Q_t^2-B^2=Q_t.
+$$</p>
+<p>If $\vec Q=0$, the first equation is automatic and the second gives $Q_t(Q_t-1)=0$: $\tilde Q\in\{0,e_t\}$. If $\vec Q\neq0$, the first equation gives $2Q_t-1=0$, so $Q_t=\tfrac12$, and the second gives $B^2=-1/4$. Therefore</p>
+<p>$$
+\tilde Q^2=\tilde Q
+\iff
+\tilde Q\in\{0,e_t\}
+\quad\text{or}\quad
+\Bigl(Q_t=\tfrac12,\ B^2=-\tfrac14\Bigr).
+$$</p>
+<p>In the second family, writing $\vec Q=\tfrac12\vec u$ with $(\vec u,\vec u)=-1$ gives $\tilde Q=\tfrac12(e_t+\vec u)$. These are the non-trivial idempotents of <em>The Idempotents of the Biquaternion Algebra</em>, equivalently the halves $\tfrac12(e_t+\tilde{Ζ})$ of the non-trivial roots $\tilde{Ζ}^2=e_t$ of <em>The Square Roots of One and the Idempotents of the Biquaternion Algebra</em>.</p>
+<h3 id="the-geometry-of-the-locus-math125">The geometry of the locus $B^2=0$</h3>
+<p>Writing $\vec Q=\vec q+i\vec q'$ with $\vec q,\vec q'\in\mathbb{R}^3$ gives</p>
+<p>$$
+B^2=(\vec q,\vec q)-(\vec q',\vec q')+2i(\vec q,\vec q'),
+$$</p>
+<p>so $B^2=0$ is the pair of real equations</p>
+<p>$$
+(\vec q,\vec q)=(\vec q',\vec q'),\qquad (\vec q,\vec q')=0.
+$$</p>
+<p>The locus is a real four-dimensional cone, parametrised by $\vec Q=r(\vec u+i\vec v)$ with $r\ge0$ and $\vec u,\vec v$ orthonormal in $\mathbb{R}^3$. Intersecting it with $Q_t=0$ gives the pure square-zero elements of $\Sigma_{00}$.</p>
+<h2 id="the-square-root-equation-and-the-root-quadratic">The Square-Root Equation and the Root Quadratic</h2>
+<p>Let $\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$. The square formula applied to $\tilde{Ζ}$ and the identity $\tilde{Ζ}^2=\tilde Q$ give</p>
+<p>$$
+2\mathsf Z_t\vec{\mathsf Z}=\vec Q,
+\qquad
+\mathsf Z_t^2-(\vec{\mathsf Z},\vec{\mathsf Z})=Q_t.
+$$</p>
+<p><strong>The non-scalar reduction.</strong> Assume $\vec Q\neq0$. Then the vector equation forces $\mathsf Z_t\neq0$, and</p>
+<p>$$
+\vec{\mathsf Z}=\frac{\vec Q}{2\mathsf Z_t}.
+$$</p>
+<p>Substitution into the scalar equation gives $\mathsf Z_t^2-B^2/(4\mathsf Z_t^2)=Q_t$. With $x=\mathsf Z_t^2$, this is the root quadratic</p>
+<p>$$
+r_{\tilde Q}(x)=4x^2-4Q_tx-B^2=0.
+$$</p>
+<p>Its constant term is $-B^2$, its discriminant is $16N$, its two solutions have sum $Q_t$ and product $-B^2/4$, and for $N\neq0$ they are</p>
+<p>$$
+x_\pm=\frac{Q_t\pm\sqrt N}{2}.
+$$</p>
+<p>When $N=0$ the double solution is $x=Q_t/2$.</p>
+<p><strong>Admissibility and roots.</strong> A solution $x$ contributes a root only when $x\neq0$. Each admissible $x$ has two square roots $\mathsf Z_t=\pm\sqrt x$, and each fixes $\vec{\mathsf Z}=\vec Q/(2\mathsf Z_t)$; the two choices give the opposite pair</p>
+<p>$$
+\pm\left(\sqrt x\,e_t+\frac{\vec Q}{2\sqrt x}\right).
+$$</p>
+<p>Thus the fibre of a non-scalar radicand is finite, and its cardinality is twice the number of distinct non-zero solutions of $r_{\tilde Q}$.</p>
+<h2 id="the-four-non-scalar-fibres">The Four Non-Scalar Fibres</h2>
+<p><strong>Theorem (the non-scalar fibre table).</strong> Let $\tilde Q=Q_te_t+\vec Q$ with $\vec Q\neq0$. Then the fibre $S^{-1}(\tilde Q)$ is:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Stratum of $\tilde Q$</th>
+<th>Condition</th>
+<th>Admissible solutions of $r_{\tilde Q}$</th>
+<th>Fibre</th>
+<th>Size</th>
+<th>Potency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>$N\neq0$, $B^2\neq0$</td>
+<td>$x_+$ and $x_-$ distinct and non-zero</td>
+<td>two opposite pairs $\pm\bigl(\sqrt{x_\pm}\,e_t+\vec Q/(2\sqrt{x_\pm})\bigr)$</td>
+<td>$4$</td>
+<td>apotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}\cap\{\vec Q\neq0\}$</td>
+<td>$N\neq0$, $B^2=0$, $\vec Q\neq0$</td>
+<td>$x=Q_t\neq0$ only; $x=0$ is excluded</td>
+<td>one pair $\pm\bigl(\sqrt{Q_t}\,e_t+\vec Q/(2\sqrt{Q_t})\bigr)$</td>
+<td>$2$</td>
+<td>scaled unipotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>$N=0$, $B^2\neq0$</td>
+<td>$x=Q_t/2$ double and non-zero</td>
+<td>one pair $\pm\bigl(\sqrt{Q_t/2}\,e_t+\vec Q/(2\sqrt{Q_t/2})\bigr)$</td>
+<td>$2$</td>
+<td>scaled idempotent</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}\setminus\{0\}$</td>
+<td>$N=0$, $B^2=0$, $\tilde Q\neq0$</td>
+<td>only $x=0$, excluded</td>
+<td>$\varnothing$</td>
+<td>$0$</td>
+<td>nilpotent</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Proof.</em> The discriminant $16N$ controls whether the two solutions coincide, and the constant term $-B^2$ controls whether $x=0$ is a solution. Since $\vec Q\neq0$ forces $\mathsf Z_t\neq0$, the solution $x=0$ never contributes a root.</p>
+<ul>
+<li>If $N\neq0$ and $B^2\neq0$, the two solutions are distinct, and their product $-B^2/4$ is non-zero, so both are admissible: four roots.</li>
+<li>If $N\neq0$ and $B^2=0$, the solutions are $x=0$ and $x=Q_t$; the first is excluded, and $Q_t^2=N\neq0$, so the second is admissible: two roots.</li>
+<li>If $N=0$ and $B^2\neq0$, the double solution is $x=Q_t/2$; from $Q_t^2=-B^2\neq0$ it is non-zero: two roots.</li>
+<li>If $N=0$ and $B^2=0$, then $Q_t^2=N-B^2=0$ and the quadratic is $4x^2=0$; its only solution is $x=0$, so there is no root. ∎</li>
+</ul>
+<p><strong>Witnesses.</strong> The four rows are realised by $e_t+\vec e_x\in\Sigma_{11}$, $e_t+\vec e_x+i\vec e_y\in\Sigma_{10}\cap\{\vec Q\neq0\}$, $e_t+i\vec e_x\in\Sigma_{01}$, and $\vec e_x+i\vec e_y\in\Sigma_{00}\setminus\{0\}$.</p>
+<p><strong>Proposition (the root stays in the stratum).</strong> For a non-scalar $\tilde Q$ and a root $\tilde{Ζ}$,</p>
+<p>$$
+N(\tilde{Ζ})^2=N(\tilde Q),\qquad B^2(\tilde Q)=4\mathsf Z_t^2\,B^2(\tilde{Ζ}).
+$$</p>
+<p>Since $\mathsf Z_t\neq0$, the predicates $N\neq0$ and $B^2\neq0$ agree for $\tilde Q$ and $\tilde{Ζ}$. Every non-scalar root lies in the same stratum as its square.</p>
+<p><em>Proof.</em> The quaternionic norm is multiplicative, so $N(\tilde Q)=N(\tilde{Ζ}^2)=N(\tilde{Ζ})^2$. The vector part of $\tilde Q$ is $2\mathsf Z_t\vec{\mathsf Z}$, and a scalar factor multiplies the vector square by its square, so $B^2(\tilde Q)=4\mathsf Z_t^2 B^2(\tilde{Ζ})$. ∎</p>
+<p><strong>Corollary.</strong> The map $S$ sends each of $\Sigma_{11}$, $\Sigma_{10}\cap\{\vec Q\neq0\}$ and $\Sigma_{01}$ into itself, and sends $\Sigma_{00}\setminus\{0\}$ to $\{0\}$.</p>
+<h2 id="the-scalar-line">The Scalar Line</h2>
+<p>The reduction divides by $\vec Q$ and fails at $\vec Q=0$. Let $\tilde Q=qe_t$.</p>
+<p>If $q\neq0$, the vector equation $2\mathsf Z_t\vec{\mathsf Z}=0$ gives $\vec{\mathsf Z}=0$ or $\mathsf Z_t=0$. The scalar case gives $\mathsf Z_t^2=q$, hence the two scalar roots $\pm\sqrt q\,e_t$, lying in $\Sigma_{10}\cap\{\vec Q=0\}$. The pure case gives $\tilde{Ζ}=\vec{\mathsf Z}$ with $(\vec{\mathsf Z},\vec{\mathsf Z})=-q$, a four-real-parameter family lying in $\Sigma_{11}$, since $N(\tilde{Ζ})=B^2(\tilde{Ζ})=-q\neq0$. So the fibre is positive-dimensional and mixes the strata. The root quadratic $r_{\tilde Q}(x)=4x(x-q)$ has the single admissible solution $x=q$, which sees the scalar pair and misses the pure family.</p>
+<p>If $q=0$, the equation is $\tilde{Ζ}^2=0$ and the fibre is the whole square-zero cone $\Sigma_{00}$, the origin together with the non-zero nilpotents. The scalar line is not a fifth stratum: its non-zero part is $\Sigma_{10}\cap\{\vec Q=0\}$, and $0$ is a point of $\Sigma_{00}$.</p>
+<h2 id="potency-and-the-two-quadratics">Potency and the Two Quadratics</h2>
+<p>For the same radicand $\tilde Q$ the characteristic quadratic and the root quadratic are</p>
+<p>$$
+p_{\tilde Q}(X)=X^2-2Q_tX+N,\qquad
+r_{\tilde Q}(x)=4x^2-4Q_tx-B^2.
+$$</p>
+<p>The characteristic quadratic has constant term $N$ and discriminant $-4B^2$: its constant term tests regularity, its discriminant tests radiality. The root quadratic has constant term $-B^2$ and discriminant $16N$: its constant term tests radiality, its discriminant tests regularity. The invariants $N$ and $B^2$ have exchanged positions, and the four sign patterns give both the four potency classes and the four non-scalar fibre types:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Stratum</th>
+<th>Potency</th>
+<th>Solutions of $r_{\tilde Q}$</th>
+<th>Fibre of $S$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>apotent</td>
+<td>two distinct non-zero</td>
+<td>four roots</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}\cap\{\vec Q\neq0\}$</td>
+<td>scaled unipotent</td>
+<td>$x=0$ excluded, $x=Q_t\neq0$ remains</td>
+<td>two roots</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>scaled idempotent</td>
+<td>one double non-zero $x=Q_t/2$</td>
+<td>two roots</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}\setminus\{0\}$</td>
+<td>nilpotent</td>
+<td>only $x=0$, excluded</td>
+<td>empty</td>
+</tr>
+</tbody>
+</table></div>
+<p>The correspondence fails only on the scalar line: over $qe_t$ with $q\neq0$ the fibre is infinite and crosses strata, and over $0$ the fibre is the entire cone $\Sigma_{00}$ while every other nilpotent has empty fibre. The potency names are those of <em>The Potencies of the Four Strata</em>. The equality of the two classifications off the scalar line is the statement of the constant–discriminant exchange above.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\tilde Q^2=(Q_t^2-B^2)e_t+2Q_t\vec Q$, with $B^2=(\vec Q,\vec Q)$ and $\vec Q^2=-B^2e_t$.</li>
+<li>The image of $S$ is $\mathbb{B}\setminus(\Sigma_{00}\setminus\{0\})$; the fibre over $0$ is $\Sigma_{00}$.</li>
+<li>$\tilde Q^2$ is central if and only if $Q_t=0$ or $\vec Q=0$; $\tilde Q^2=0$ if and only if $Q_t=0$ and $B^2=0$; $\tilde Q^2=\tilde Q$ if and only if $\tilde Q\in\{0,e_t\}$ or $\tilde Q=\tfrac12(e_t+\vec u)$ with $(\vec u,\vec u)=-1$.</li>
+<li>For $\vec Q\neq0$, the root equation reduces to $r_{\tilde Q}(x)=4x^2-4Q_tx-B^2=0$ in $x=\mathsf Z_t^2$, with constant term $-B^2$ and discriminant $16N$; each non-zero solution gives an opposite pair of roots.</li>
+<li>The non-scalar fibres have $4$, $2$, $2$, $0$ roots on $\Sigma_{11}$, $\Sigma_{10}\cap\{\vec Q\neq0\}$, $\Sigma_{01}$, $\Sigma_{00}\setminus\{0\}$; every non-scalar root stays in the stratum of its square.</li>
+<li>On the scalar line, $qe_t$ with $q\neq0$ has two scalar roots and a four-real-parameter pure family in $\Sigma_{11}$; the origin has the whole cone $\Sigma_{00}$.</li>
+<li>The characteristic quadratic $p_{\tilde Q}$ and the root quadratic $r_{\tilde Q}$ exchange the constant term and discriminant, so potency and non-scalar fibre type are two readings of the same pair $(N,B^2)$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$</td>
+<td>Biquaternion algebra</td>
+</tr>
+<tr>
+<td>$\tilde Q=Q_te_t+\vec Q$</td>
+<td>Element; radicand of the square-root equation</td>
+</tr>
+<tr>
+<td>$B^2=Q_x^2+Q_y^2+Q_z^2=(\vec Q,\vec Q)$</td>
+<td>Square of the vector part; constant term of $r_{\tilde Q}$ is $-B^2$</td>
+</tr>
+<tr>
+<td>$N=Q_t^2+B^2=\langle\tilde Q\rangle_{\natural}$</td>
+<td>Quaternionic norm; discriminant of $r_{\tilde Q}$ is $16N$</td>
+</tr>
+<tr>
+<td>$S(\tilde Q)=\tilde Q^2$</td>
+<td>Squaring map</td>
+</tr>
+<tr>
+<td>$\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$</td>
+<td>The four strata</td>
+</tr>
+<tr>
+<td>$\tilde{Ζ}=\mathsf Z_te_t+\vec{\mathsf Z}$</td>
+<td>A square root of $\tilde Q$</td>
+</tr>
+<tr>
+<td>$x=\mathsf Z_t^2$</td>
+<td>Root-quadratic variable</td>
+</tr>
+<tr>
+<td>$r_{\tilde Q}(x)=4x^2-4Q_tx-B^2$</td>
+<td>Root quadratic</td>
+</tr>
+<tr>
+<td>$p_{\tilde Q}(X)=X^2-2Q_tX+N$</td>
+<td>Characteristic quadratic</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>, for the eigenvalues, the constant term and the discriminant of $p_{\tilde Q}$.</li>
+<li><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>, for the two cones and the four strata.</li>
+<li><a href="the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>, for the potency vocabulary and the classification of the four strata.</li>
+<li><a href="the-non-scalar-fibres-of-the-squaring-map-in-the-biquaternion-algebra.html">The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra</a>, for the four non-scalar fibre computations and their worked examples.</li>
+<li><a href="the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html">The Square Roots of a Complex Scalar in the Biquaternion Algebra</a>, for the scalar-line fibre, including $q=-1$.</li>
+<li><a href="the-square-roots-of-one-and-the-idempotents-of-the-biquaternion-algebra.html">The Square Roots of One and the Idempotents of the Biquaternion Algebra</a>, for the fibre over $+1$ and the halving map.</li>
+<li><a href="the-square-roots-of-zero-and-the-nilpotents-of-the-biquaternion-algebra.html">The Square Roots of Zero and the Nilpotents of the Biquaternion Algebra</a>, for the fibre over $0$ and the nilpotent cone.</li>
+<li><a href="the-idempotents-of-the-biquaternion-algebra.html">The Idempotents of the Biquaternion Algebra</a>, for the non-trivial solutions of $\tilde Q^2=\tilde Q$.</li>
+<li><a href="the-plain-bilinear-product.html">The Plain Bilinear Product</a>, for the product and the basis.</li>
+<li><a href="the-complex-four-dimensional-space.html">The Complex Four-Dimensional Space</a>, for the coordinate split.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

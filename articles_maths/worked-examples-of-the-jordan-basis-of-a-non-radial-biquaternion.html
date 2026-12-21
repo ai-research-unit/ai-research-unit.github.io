@@ -73,14 +73,14 @@
       <div class="article-body">
         <h1 id="worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion"><strong>Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>This article computes the canonical frame, the Jordan basis, the left and right actions, the spinors and the $2\times2$ matrices of five biquaternions on the non-radial cone $B^2=0$, one after another. It is the companion of <em>Worked Examples of an Eigenbasis of a Biquaternion</em>, which treats the Radial pair $B^2\neq0$. On the non-radial cone the two eigenvalues coincide, there is no eigenbasis, and the Jordan basis of <em>The Jordan Basis of a Non-Radial Biquaternion</em> replaces it.</p>
-<p>The five cases cover three elements in $\Sigma_{10}$ — the central element $e_t$ and two scaled unipotents — and two elements in $\Sigma_{00}$ — a non-zero nilpotent and the origin. The boundary is explicit: for a central element, $\vec Q=0$, no Jordan basis is attached to the element, and every basis is admissible. The boundary is a condition inside $\Sigma_{10}$ and $\Sigma_{00}$, not a stratum.</p>
-<p>The coordinates, the frame, the Jordan basis, the actions and the matrix model are those of <em>The Jordan Basis of a Non-Radial Biquaternion</em>; the spectrum and the four strata are <em>The Spectrum of a Biquaternion</em> and <em>The Characteristic Quadratic of the Biquaternion Algebra</em>. No definition or proof is repeated. In the Peirce reading of <em>The Spectral Bases as Peirce Bases</em>, each computed Jordan basis is the Peirce basis of the chosen adapted pair, in the normalisation $\vec\Pi_{\mathrm{nil},+-}=\vec Q$.</p>
+<p>This article computes the canonical frame, the Jordan basis, the left and right actions, the spinors and the $2\times2$ matrices of five biquaternions on the non-radial cone $B^2=0$, one after another. It is the companion of <em>Worked Examples of an Eigenbasis of a Biquaternion</em>, which treats the Radial set $B^2\neq0$. On the non-radial cone the two eigenvalues coincide, there is no eigenbasis, and the Jordan basis of <em>The Jordan Basis of a Non-Radial Biquaternion</em> replaces it.</p>
+<p>The five cases cover three elements with $Q_t\neq0$ — the central element $e_t$ and two elements with $\vec Q\neq0$ — and two elements with $Q_t=0$ — a non-zero nilpotent and the origin. The boundary is explicit: for a central element, $\vec Q=0$, no Jordan basis is attached to the element, and every basis is admissible. The conditions $\vec Q=0$ and $Q_t=0$ are conditions inside the Non-Radial cone, not separate sets.</p>
+<p>The coordinates, the frame, the Jordan basis, the actions and the matrix model are those of <em>The Jordan Basis of a Non-Radial Biquaternion</em>; the spectrum and radiality are <em>The Spectrum of a Biquaternion</em> and <em>The Characteristic Quadratic of the Biquaternion Algebra</em>. No definition or proof is repeated. In the Peirce reading of <em>The Spectral Bases as Peirce Bases</em>, each computed Jordan basis is the Peirce basis of the chosen adapted pair, in the normalisation $\vec\Pi_{\mathrm{nil},+-}=\vec Q$.</p>
 <p><strong>Conventions.</strong> Write $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. Put $B^2=Q_x^2+Q_y^2+Q_z^2$ and $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$. The Hermitian conjugation is ${}^{*}$, with $\vec e_k^*=-\vec e_k$; the positive form on the vector part is $\langle\vec Q\rangle_*=\sum_k\lvert Q_k\rvert^2&gt;0$ for $\vec Q\neq0$.</p>
 <h2 id="the-method">The Method</h2>
 <h3 id="the-cone-and-the-two-conditions">The Cone and the Two Conditions</h3>
 <p>On the non-radial cone $B^2=0$ the characteristic quadratic is $(X-Q_t)^2$, its discriminant vanishes, and the minimal polynomial is $X-Q_t$ when $\vec Q=0$ and $(X-Q_t)^2$ when $\vec Q\neq0$. For $\vec Q\neq0$, write $\vec Q=\vec Q_{\mathrm{nil}}$ and $\tilde Q=Q_te_t+\vec Q_{\mathrm{nil}}$ with $\vec Q_{\mathrm{nil}}^2=0$; the element is nilpotent when $Q_t=0$ and scaled unipotent ($Q_t\neq0$) otherwise.</p>
-<p>The element is invertible exactly when $N=Q_t^2\neq0$. On $\Sigma_{10}$ one has $Q_t\neq0$; on $\Sigma_{00}$ one has $Q_t=0$.</p>
+<p>The element is invertible exactly when $N=Q_t^2\neq0$. On the Non-Radial cone one has $Q_t\neq0$ for the invertibles and $Q_t=0$ for the zero divisors.</p>
 <h3 id="the-canonical-frame">The Canonical Frame</h3>
 <p>For $\vec Q\neq0$ put</p>
 <p>$$
@@ -129,7 +129,7 @@ e^{\theta\tilde Q}=e^{\theta Q_t}\left(e_t+\theta\vec Q\right).
 $$</p>
 <p>For a central element, $\vec Q=0$, the minimal polynomial is $X-Q_t$, the matrix of left multiplication is $Q_t\,\mathrm{id}$, every basis is admissible, and no Jordan basis is attached to the element: the support idempotents are undefined because $\langle\vec Q\rangle_*=0$.</p>
 <h2 id="the-five-cases">The Five Cases</h2>
-<h3 id="case-1-the-central-element-math57-in-math58">Case 1: The Central Element $e_t$ in $\Sigma_{10}$</h3>
+<h3 id="case-1-the-central-element-math56">Case 1: The Central Element $e_t$</h3>
 <p><strong>Coordinates.</strong></p>
 <p>$$
 Q_t=1,
@@ -176,7 +176,7 @@ $$</p>
 \qquad
 \langle\vec Q\rangle_*=\frac12+1+\frac12=2.
 $$</p>
-<p>The element is a scaled unipotent in $\Sigma_{10}$: $Q_t=1\neq0$ and $\vec Q\neq0$.</p>
+<p>The element lies on the Non-Radial cone with $Q_t=1\neq0$ and $\vec Q\neq0$.</p>
 <p><strong>The canonical frame.</strong> With $\vec Q^*=\frac{i}{\sqrt2}\vec e_x-\vec e_y+\frac{i}{\sqrt2}\vec e_z$,</p>
 <p>$$
 \tilde\Pi_{\mathrm{id},++}=\frac12\left(e_t+\frac{i}{\sqrt2}(\vec e_x-\vec e_z)\right),\qquad
@@ -266,7 +266,7 @@ $$</p>
 e^{\theta\tilde Q}=e^{\theta(1+i)}(e_t+\theta\vec Q).
 $$</p>
 <p>The vector part is null, but $N=2i\neq0$: the element is invertible. A null vector part is not a null element.</p>
-<h3 id="case-4-a-non-zero-nilpotent-in-math112">Case 4: A Non-Zero Nilpotent in $\Sigma_{00}$</h3>
+<h3 id="case-4-a-non-zero-nilpotent">Case 4: A Non-Zero Nilpotent</h3>
 <p><strong>Coordinates.</strong></p>
 <p>$$
 \tilde Q=\vec e_x+i\vec e_y,
@@ -309,7 +309,7 @@ $$</p>
 \det=0.
 $$</p>
 <p><strong>Consequences.</strong> $\tilde Q^2=0$, so $\tilde Q^n=0$ for $n\ge2$, and $e^{\theta\tilde Q}=e_t+\theta\vec Q$. The element is a non-zero nilpotent of index two.</p>
-<h3 id="case-5-the-origin-the-nilpotent-boundary-in-math130">Case 5: The Origin, the Nilpotent Boundary in $\Sigma_{00}$</h3>
+<h3 id="case-5-the-origin-the-nilpotent-boundary">Case 5: The Origin, the Nilpotent Boundary</h3>
 <p><strong>Coordinates.</strong></p>
 <p>$$
 Q_t=Q_x=Q_y=Q_z=0,
@@ -337,7 +337,7 @@ $$</p>
 <th>$Q_t$</th>
 <th>$\vec Q$</th>
 <th>$N$</th>
-<th>Stratum</th>
+<th>Condition</th>
 <th>Jordan basis</th>
 </tr>
 </thead>
@@ -348,7 +348,7 @@ $$</p>
 <td>$1$</td>
 <td>$0$</td>
 <td>$1$</td>
-<td>$\Sigma_{10}$</td>
+<td>$Q_t\neq0$</td>
 <td>none: every basis</td>
 </tr>
 <tr>
@@ -357,7 +357,7 @@ $$</p>
 <td>$1$</td>
 <td>$\frac{i}{\sqrt2}\vec e_x+\vec e_y+\frac{i}{\sqrt2}\vec e_z$</td>
 <td>$1$</td>
-<td>$\Sigma_{10}$</td>
+<td>$Q_t\neq0$</td>
 <td>yes</td>
 </tr>
 <tr>
@@ -366,7 +366,7 @@ $$</p>
 <td>$1+i$</td>
 <td>$\vec e_x+i\vec e_y$</td>
 <td>$2i$</td>
-<td>$\Sigma_{10}$</td>
+<td>$Q_t\neq0$</td>
 <td>yes</td>
 </tr>
 <tr>
@@ -375,7 +375,7 @@ $$</p>
 <td>$0$</td>
 <td>$\vec e_x+i\vec e_y$</td>
 <td>$0$</td>
-<td>$\Sigma_{00}$</td>
+<td>$Q_t=0$</td>
 <td>yes</td>
 </tr>
 <tr>
@@ -384,7 +384,7 @@ $$</p>
 <td>$0$</td>
 <td>$0$</td>
 <td>$0$</td>
-<td>$\Sigma_{00}$</td>
+<td>$Q_t=0$</td>
 <td>none: every basis</td>
 </tr>
 </tbody>
@@ -484,11 +484,11 @@ $$</p>
 </table></div>
 <h3 id="what-the-cases-show">What the Cases Show</h3>
 <ul>
-<li>Cases 2 and 3 are the two non-central halves of $\Sigma_{10}$: both are scaled unipotents with a real and a complex scalar part, and both have the canonical frame and the Jordan basis with $J_2(Q_t)$.</li>
+<li>Cases 2 and 3 have $Q_t\neq0$ and $\vec Q\neq0$: both have a real and a complex scalar part, and both have the canonical frame and the Jordan basis with $J_2(Q_t)$.</li>
 <li>Cases 2 and 3 have different frames although the same construction applies: the frame depends on the vector part $\vec Q$, not on $Q_t$.</li>
-<li>Case 4 is the non-central half of $\Sigma_{00}$: the same frame as Case 3 (same $\vec Q$), with $J_2(0)$ and the truncated exponential $e_t+\theta\vec Q$.</li>
+<li>Case 4 has $Q_t=0$ and $\vec Q\neq0$: the same frame as Case 3 (same $\vec Q$), with $J_2(0)$ and the truncated exponential $e_t+\theta\vec Q$.</li>
 <li>Cases 1 and 5 are the boundary: a central element has $\vec Q=0$, no Jordan basis, every basis admissible, and the matrix $Q_t\,\mathrm{id}$ and $0_2$.</li>
-<li>The invertibility is read from $Q_t$: Cases 1 to 3 lie in $\Sigma_{10}$ and are invertible, Cases 4 and 5 lie in $\Sigma_{00}$ and are not.</li>
+<li>The invertibility is read from $Q_t$: Cases 1 to 3 have $Q_t\neq0$ and are invertible, Cases 4 and 5 have $Q_t=0$ and are not.</li>
 <li>Every computed Jordan basis is a Peirce basis of the chosen adapted pair, with the normalisation $\vec\Pi_{\mathrm{nil},+-}=\vec Q$; a frame rescaling changes the Peirce generators but not the Jordan form.</li>
 </ul>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -556,16 +556,13 @@ $$</p>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>, for the quadratic, its roots and the four strata.</li>
-<li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum of a Biquaternion</a>, for the spectral criterion, the four minimal polynomials and the two spectral groups.</li>
+<li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>, for the quadratic, its roots and radiality.</li>
+<li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum of a Biquaternion</a>, for the spectral criterion, the minimal polynomials and the radiality dichotomy.</li>
 <li><a href="the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>, for the construction that replaces the Jordan basis off the cone.</li>
 <li><a href="the-spectral-bases-as-peirce-bases.html">The Spectral Bases as Peirce Bases</a>, for the Jordan basis as the Peirce basis of a chosen adapted pair and the comparison with the eigenbasis.</li>
 <li><a href="the-peirce-basis-of-the-biquaternion-algebra.html">The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</a>, for the Peirce basis and the matrix-unit reading.</li>
 <li><a href="the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>, for the frame, the Jordan basis, the actions, the expansion and the exponential.</li>
 <li><a href="worked-examples-of-an-eigenbasis-of-a-biquaternion.html">Worked Examples of an Eigenbasis of a Biquaternion</a>, for the six-case Radial companion.</li>
-<li><a href="the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>, for the stratum $\Sigma_{10}$.</li>
-<li><a href="the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>, for the stratum $\Sigma_{00}$.</li>
-<li><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>, for the two cones and the four strata.</li>
 <li><a href="nilpotent-elements-and-the-jordan-chevalley-decomposition.html">Nilpotent Elements and the Jordan–Chevalley Decomposition</a>, for the general Jordan–Chevalley theorem.</li>
 <li><a href="biquaternion-elementary-functions.html">Biquaternion Elementary Functions</a>, for the exponential and the logarithm.</li>
 <li><a href="algebra-and-element-conventions.html">Conventions in Mathematics</a>, for the notation used throughout.</li>

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Worked Examples of an Eigenbasis of a Biquaternion — Biquaternion Universe</title>
-  <meta name="description" content="This article computes the eigenvalue decomposition, the eigenbasis, the nilpotents and the spinors of six biquaternions, one after another: five in and…">
+  <meta name="description" content="This article computes the eigenvalue decomposition, the eigenbasis, the nilpotents and the spinors of six biquaternions, one after another, all Radial (…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -73,7 +73,7 @@
       <div class="article-body">
         <h1 id="worked-examples-of-an-eigenbasis-of-a-biquaternion"><strong>Worked Examples of an Eigenbasis of a Biquaternion</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>This article computes the eigenvalue decomposition, the eigenbasis, the nilpotents and the spinors of six biquaternions, one after another: five in $\Sigma_{11}$ and one in $\Sigma_{01}$. The five $\Sigma_{11}$ elements are among those of <em>Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion</em>, so that the spectral data and the polar data can be read side by side. The Non-Radial elements have no eigenbasis and are in <em>Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</em>. The decomposition and the eigenprojections are those of <em>The Biquaternion Eigenvalue Decomposition</em>, §<em>The Eigenprojectors</em>; the existence of the eigenbasis is proved in <em>The Spectrum of a Biquaternion</em>; its construction and the nilpotents are those of <em>The Eigenbasis of a Radial Biquaternion</em>, §<em>The Corners and the Nilpotents</em> and §<em>The Eigenbasis</em>; no definition or proof is repeated. In the Peirce reading of <em>The Spectral Bases as Peirce Bases</em>, each computed eigenbasis is a normalised Peirce basis of the spectral pair.</p>
+<p>This article computes the eigenvalue decomposition, the eigenbasis, the nilpotents and the spinors of six biquaternions, one after another, all Radial ($B^2\neq0$): five with two non-zero eigenvalues and one with a zero eigenvalue. The five with two non-zero eigenvalues are among those of <em>Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion</em>, so that the spectral data and the polar data can be read side by side. The Non-Radial elements have no eigenbasis and are in <em>Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</em>. The decomposition and the eigenprojections are those of <em>The Biquaternion Eigenvalue Decomposition</em>, §<em>The Eigenprojectors</em>; the existence of the eigenbasis is proved in <em>The Spectrum of a Biquaternion</em>; its construction and the nilpotents are those of <em>The Eigenbasis of a Radial Biquaternion</em>, §<em>The Corners and the Nilpotents</em> and §<em>The Eigenbasis</em>; no definition or proof is repeated. In the Peirce reading of <em>The Spectral Bases as Peirce Bases</em>, each computed eigenbasis is a normalised Peirce basis of the spectral pair.</p>
 <p>Each case is read from the four complex coordinates $Q_t,Q_x,Q_y,Q_z$ of $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. Write</p>
 <p>$$
 B^2=Q_x^2+Q_y^2+Q_z^2,
@@ -90,50 +90,50 @@ $$</p>
 \qquad
 \tilde Q\tilde\Pi_{\mathrm{id},--}=\lambda_-\tilde\Pi_{\mathrm{id},--}.
 $$</p>
-<p>The six cases cover five elements in $\Sigma_{11}$ and one in $\Sigma_{01}$; every case has $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and therefore an eigenbasis. In the tables, <em>apotent</em> names $\Sigma_{11}$ and <em>scaled idempotent</em> names $\Sigma_{01}$. In the eigenbasis a general element is $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},++}+Q_{2,12}\vec\Pi_{\mathrm{nil},+-}+Q_{2,21}\vec\Pi_{\mathrm{nil},-+}+Q_{2,22}\tilde\Pi_{\mathrm{id},--}$, with the matrix $\begin{pmatrix}Q_{2,11}&amp;Q_{2,12}\\Q_{2,21}&amp;Q_{2,22}\end{pmatrix}$; its two columns are the two spinors.</p>
+<p>The six cases cover five radial elements with two non-zero eigenvalues and one with a zero eigenvalue; every case has $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$ and therefore an eigenbasis. In the eigenbasis a general element is $\tilde Q_2=Q_{2,11}\tilde\Pi_{\mathrm{id},++}+Q_{2,12}\vec\Pi_{\mathrm{nil},+-}+Q_{2,21}\vec\Pi_{\mathrm{nil},-+}+Q_{2,22}\tilde\Pi_{\mathrm{id},--}$, with the matrix $\begin{pmatrix}Q_{2,11}&amp;Q_{2,12}\\Q_{2,21}&amp;Q_{2,22}\end{pmatrix}$; its two columns are the two spinors.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>Stratum</th>
+<th>Reading</th>
 <th>Case</th>
 <th>Spectral reading</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>$\Sigma_{11}$, vector part along $\vec e_x$</td>
+<td>Radial, vector part along $\vec e_x$</td>
 <td>$\vec e_x$</td>
 <td>$B=1$, $\lambda_\pm=\pm i$</td>
 </tr>
 <tr>
-<td>$\Sigma_{11}$, same direction</td>
+<td>Radial, same direction</td>
 <td>$\frac{1}{\sqrt2}(e_t+\vec e_x)$</td>
 <td>$B=\frac{1}{\sqrt2}$, $\lambda_\pm=\frac{1\pm i}{\sqrt2}$</td>
 </tr>
 <tr>
-<td>$\Sigma_{11}$, real eigenvalues</td>
+<td>Radial, real eigenvalues</td>
 <td>$\sqrt2\,e_t+i\vec e_x$</td>
 <td>$B=i$, $\lambda_+=\sqrt2-1$, $\lambda_-=\sqrt2+1$</td>
 </tr>
 <tr>
-<td>$\Sigma_{11}$, same direction</td>
+<td>Radial, same direction</td>
 <td>$\bigl(1-\frac{i}{\sqrt2}\bigr)e_t+\bigl(1+\frac{i}{\sqrt2}\bigr)\vec e_x$</td>
 <td>$B=1+\frac{i}{\sqrt2}$, $\lambda_+=a(1+i)$, $\lambda_-=b(1-i)$</td>
 </tr>
 <tr>
-<td>$\Sigma_{11}$, generic direction</td>
+<td>Radial, generic direction</td>
 <td>$\bigl(1-\frac{i}{2}\bigr)e_t+\frac{1+i}{\sqrt2}\vec e_x+\frac{1}{\sqrt2}\vec e_y+\frac{i}{2}\vec e_z$</td>
 <td>$B=\sqrt{\frac14+i}$, $\lambda_\pm=1-\frac{i}{2}\pm iB$</td>
 </tr>
 <tr>
-<td>Scaled idempotent, $\Sigma_{01}$</td>
+<td>Radial, one zero eigenvalue</td>
 <td>$e_t+i\vec e_x$</td>
 <td>$B=i$, $\lambda_+=0$, $\lambda_-=2$</td>
 </tr>
 </tbody>
 </table></div>
 <p>Here $a=1-\frac{1}{\sqrt2}$ and $b=1+\frac{1}{\sqrt2}$.</p>
-<p><strong>The plan.</strong> The method is stated once (§<em>The Method</em>). The six cases follow (§<em>The Six Cases</em>), each with its coordinates, its spectrum, its eigenprojections, its nilpotents, its eigenbasis and its matrix. The summary collects the results in three tables and reads the patterns across the cases (§<em>Summary</em>). The Non-Radial pair and the scalar line are in <em>Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</em>.</p>
+<p><strong>The plan.</strong> The method is stated once (§<em>The Method</em>). The six cases follow (§<em>The Six Cases</em>), each with its coordinates, its spectrum, its eigenprojections, its nilpotents, its eigenbasis and its matrix. The summary collects the results in three tables and reads the patterns across the cases (§<em>Summary</em>). The Non-Radial cone and the scalar line are in <em>Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</em>.</p>
 <h2 id="the-method">The Method</h2>
 <h3 id="the-coordinates-and-the-spectrum">The Coordinates and the Spectrum</h3>
 <p>For $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ the four complex coordinates are $Q_t,Q_x,Q_y,Q_z$, and the vector part is $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ with square</p>
@@ -337,7 +337,7 @@ $$</p>
 $$</p>
 <p>On $S_+$ the eigenbasis is $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+})$, with eigenvalues $\lambda_+$ and $\lambda_-$; on $S_-$ it is $(\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--})$, with eigenvalues $\lambda_+$ and $\lambda_-$. Each is an eigenbasis with distinct eigenvalues, because $B\neq0$.</p>
 <p>The spaces $S_\pm$ are the spinor spaces, the spinor carriers and here the minimal left ideals. They are not the eigenspaces of $L_{\tilde Q}$: the $\lambda_+$-eigenspace is the right ideal $\tilde\Pi_{\mathrm{id},++}\mathbb{B}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\vec\Pi_{\mathrm{nil},+-}$, and the $\lambda_-$-eigenspace is $\tilde\Pi_{\mathrm{id},--}\mathbb{B}=\mathbb{C}\vec\Pi_{\mathrm{nil},-+}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--}$. The spaces $S_\pm$ are the eigenspaces of right multiplication $R_{\tilde Q}$. This basis is an eigenbasis of $L_{\tilde Q}$; on each $S_\pm$, $L_{\tilde Q}$ carries both eigenvalues, while $R_{\tilde Q}$ is scalar. The side of the multiplication is the whole difference. The labels first and second are fixed by the convention $\tilde\Pi_{\mathrm{id},++}=(e_t+\vec{Ζ})/2$; replacing $B$ by $-B$ exchanges them.</p>
-<h3 id="spinors-and-the-math140-model">Spinors and the $2\times2$ Model</h3>
+<h3 id="spinors-and-the-math128-model">Spinors and the $2\times2$ Model</h3>
 <p>A spinor of the first spinor copy is an element of $S_+$,</p>
 <p>$$
 \zeta_+=Q_{2,11}\tilde\Pi_{\mathrm{id},++}+Q_{2,21}\vec\Pi_{\mathrm{nil},-+},
@@ -432,32 +432,12 @@ $$</p>
 \qquad
 \mathsf M_2(\tilde Q)=\lambda_+\rho_++\lambda_-\rho_-.
 $$</p>
-<h3 id="the-two-radial-strata">The Two Radial Strata</h3>
-<div class="table-scroll"><table>
-<thead>
-<tr>
-<th>stratum</th>
-<th>condition</th>
-<th>spectrum</th>
-<th>eigenbasis</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>$\Sigma_{11}$</td>
-<td>$N\neq0$</td>
-<td>$\lambda_+\neq\lambda_-$, both non-zero</td>
-<td>the corner eigenbasis; unique up to the reciprocal rescaling of $\vec\Pi_{\mathrm{nil},-+},\quad \vec\Pi_{\mathrm{nil},+-}$ and the exchange from $B\mapsto-B$</td>
-</tr>
-<tr>
-<td>$\Sigma_{01}$</td>
-<td>$N=0$</td>
-<td>$\lambda_+\neq\lambda_-$, one of them zero</td>
-<td>the same corner eigenbasis; the element is a zero divisor</td>
-</tr>
-</tbody>
-</table></div>
-<p>The Non-Radial pair $B^2=0$ has no eigenbasis: its two mixed cases and the boundary are <em>Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</em>.</p>
+<h3 id="the-radial-set">The Radial Set</h3>
+<p>| condition | spectrum | eigenbasis |
+|---|---|---|---|
+| two non-zero eigenvalues | $\lambda_+\neq\lambda_-$, both non-zero | the corner eigenbasis; unique up to the reciprocal rescaling of $\vec\Pi_{\mathrm{nil},-+},\quad \vec\Pi_{\mathrm{nil},+-}$ and the exchange from $B\mapsto-B$ |
+| one zero eigenvalue | $\lambda_+\neq\lambda_-$, one of them zero | the same corner eigenbasis; the element is a zero divisor |</p>
+<p>The Non-Radial cone $B^2=0$ has no eigenbasis: its two mixed cases and the boundary are <em>Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</em>.</p>
 <h2 id="the-six-cases">The Six Cases</h2>
 <h3 id="case-1-a-pure-vector-of-the-unit-sphere">Case 1: A Pure Vector of the Unit Sphere</h3>
 <p><strong>Coordinates.</strong> For $\tilde Q=\vec e_x$,</p>
@@ -1132,7 +1112,7 @@ $$</p>
 <th>$\lambda_+$</th>
 <th>$\lambda_-$</th>
 <th>$\langle\tilde Q\rangle_{\natural}$</th>
-<th>Stratum</th>
+<th>Reading</th>
 <th>Eigenbasis</th>
 </tr>
 </thead>
@@ -1144,7 +1124,7 @@ $$</p>
 <td>$i$</td>
 <td>$-i$</td>
 <td>$1$</td>
-<td>$\Sigma_{11}$</td>
+<td>both non-zero</td>
 <td>yes</td>
 </tr>
 <tr>
@@ -1154,7 +1134,7 @@ $$</p>
 <td>$\frac{1+i}{\sqrt2}$</td>
 <td>$\frac{1-i}{\sqrt2}$</td>
 <td>$1$</td>
-<td>$\Sigma_{11}$</td>
+<td>both non-zero</td>
 <td>yes</td>
 </tr>
 <tr>
@@ -1164,7 +1144,7 @@ $$</p>
 <td>$\sqrt2-1$</td>
 <td>$\sqrt2+1$</td>
 <td>$1$</td>
-<td>$\Sigma_{11}$</td>
+<td>both non-zero</td>
 <td>yes</td>
 </tr>
 <tr>
@@ -1174,7 +1154,7 @@ $$</p>
 <td>$a(1+i)$</td>
 <td>$b(1-i)$</td>
 <td>$1$</td>
-<td>$\Sigma_{11}$</td>
+<td>both non-zero</td>
 <td>yes</td>
 </tr>
 <tr>
@@ -1184,7 +1164,7 @@ $$</p>
 <td>$1-\frac{i}{2}+iB$</td>
 <td>$1-\frac{i}{2}-iB$</td>
 <td>$1$</td>
-<td>$\Sigma_{11}$</td>
+<td>both non-zero</td>
 <td>yes</td>
 </tr>
 <tr>
@@ -1194,7 +1174,7 @@ $$</p>
 <td>$0$</td>
 <td>$2$</td>
 <td>$0$</td>
-<td>$\Sigma_{01}$</td>
+<td>one zero</td>
 <td>yes</td>
 </tr>
 </tbody>
@@ -1250,7 +1230,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>For the Non-Radial pair $B^2=0$ there is no eigenbasis attached to the element; those cases are in <em>Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</em>.</p>
+<p>For the Non-Radial cone $B^2=0$ there is no eigenbasis attached to the element; those cases are in <em>Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</em>.</p>
 <h3 id="the-matrices">The Matrices</h3>
 <div class="table-scroll"><table>
 <thead>
@@ -1305,7 +1285,7 @@ $$</p>
 <li>Cases 1 to 4 have the same vector direction $\vec e_x$. They therefore have the same root $\vec{Ζ}=-i\vec e_x$, the same eigenprojections $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$, and the same nilpotents $\vec\Pi_{\mathrm{nil},-+},\quad \vec\Pi_{\mathrm{nil},+-}$. Only the two eigenvalues change. The eigenbasis is attached to the direction of the vector part, not to its magnitude or to the scalar part.</li>
 <li>Case 3 has $B=i$ and real eigenvalues. The root need not be real for the spectrum to be real. The sign of the root exchanges the two eigenvalues and the two projectors.</li>
 <li>Case 5 is the generic direction. The nilpotents are not aligned with the axes, and they are computed from the transverse-vector construction. The symmetric closed form of <em>The Eigenbasis of a Radial Biquaternion</em>, §<em>The Transverse-Vector Construction</em>, gives an admissible pair up to the reciprocal rescaling when the direction is off the exceptional cone; the transverse-vector construction is the one used here.</li>
-<li>Case 6 is the $\Sigma_{01}$ example. The eigenvalues are distinct, so the eigenbasis exists, but the norm is zero: one diagonal corner carries the eigenvalue zero, the element is a zero divisor, and $\tilde Q^2=2\tilde Q$. An eigenbasis does not imply invertibility.</li>
+<li>Case 6 is the radial example with a zero eigenvalue. The eigenvalues are distinct, so the eigenbasis exists, but the norm is zero: one diagonal corner carries the eigenvalue zero, the element is a zero divisor, and $\tilde Q^2=2\tilde Q$. An eigenbasis does not imply invertibility.</li>
 <li>In the distinct regime the eigenvalues repeat twice in the four-dimensional eigenbasis, and they are distinct on each two-dimensional spinor space. The $2\times2$ model records the two values once, one for each column.</li>
 <li>Every computed eigenbasis is a normalised Peirce basis of the spectral pair of its element; the four vectors multiply as the matrix units of <em>The Spectral Bases as Peirce Bases</em>.</li>
 </ul>
@@ -1382,18 +1362,15 @@ $$</p>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>, for the quadratic, its roots and the four strata.</li>
+<li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>, for the quadratic, its roots and radiality.</li>
 <li><a href="the-biquaternion-eigenvalue-decomposition.html">The Biquaternion Eigenvalue Decomposition</a>, §<em>The Eigenprojectors</em>, for the eigenvalue decomposition and the eigenprojections.</li>
 <li><a href="the-spectrum-of-a-biquaternion.html">The Spectrum</a>, for the spectral criterion, the two eigenvalues and the existence of the eigenbasis.</li>
 <li><a href="the-spectral-bases-as-peirce-bases.html">The Spectral Bases as Peirce Bases</a>, for the eigenbasis as a normalised Peirce basis and the comparison with the Jordan basis.</li>
 <li><a href="the-peirce-basis-of-the-biquaternion-algebra.html">The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra</a>, for the Peirce basis and the matrix-unit reading.</li>
 <li><a href="the-eigenbasis-of-a-radial-biquaternion.html">The Eigenbasis of a Radial Biquaternion</a>, for the construction of the eigenbasis, the nilpotent pair and the normalisation.</li>
-<li><a href="the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>, for the generic stratum $\Sigma_{11}$, the spectral corners and the spinor spaces.</li>
-<li><a href="the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>, for the scalar line and the non-scalar part, where the construction stops.</li>
-<li><em>Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion</em>, for the same $\Sigma_{11}$ elements read through the polar word.</li>
+<li><em>Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion</em>, for the same radial elements read through the polar word.</li>
 <li><em>Worked Examples of Polar Decomposition with Eigenbasis of Biquaternions</em>, for the same cases read in the eigenbasis, with the nilpotents and the spinors.</li>
-<li><a href="worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion.html">Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</a>, for the Non-Radial pair $\Sigma_{10}\cup\Sigma_{00}$ computed in the Jordan basis.</li>
-<li><a href="the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>, for the stratum $\Sigma_{00}$.</li>
+<li><a href="worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion.html">Worked Examples of the Jordan Basis of a Non-Radial Biquaternion</a>, for the Non-Radial cone computed in the Jordan basis.</li>
 <li><a href="worked-examples-of-eigenbasis-of-a-split-complex-number.html">Worked Examples of Eigenbasis of a Split-Complex Number</a>, for the two-dimensional commutative companion.</li>
 <li><a href="worked-examples-of-eigenbasis-of-a-reduced-biquaternion.html">Worked Examples of Eigenbasis of a Reduced Biquaternion</a>, for the four-dimensional commutative companion.</li>
 <li><a href="biquaternion-elementary-functions.html">Biquaternion Elementary Functions</a>, for the exponential and the logarithm built on the decomposition.</li>
