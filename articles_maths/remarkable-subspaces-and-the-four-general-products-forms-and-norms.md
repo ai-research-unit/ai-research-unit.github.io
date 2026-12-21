@@ -230,8 +230,8 @@ The values are these, in the coordinates of each subspace.
 | $\mathbb{B}_{V}$ | $\vec P$ | $-\sum_kP_k^{2}$ | $\sum_k\lvert P_k\rvert^{2}$ | $\sum_kP_k^{2}$ | $-\sum_k\lvert P_k\rvert^{2}$ |
 | $\mathbb{B}_{H}$ | $h$ | $h_t^{2}-\lvert\vec h\rvert^{2}$ | $\lvert h\rvert^{2}$ | $\lvert h\rvert^{2}$ | $h_t^{2}-\lvert\vec h\rvert^{2}$ |
 | $\mathbb{B}_{iH}$ | $ih$ | $-h_t^{2}+\lvert\vec h\rvert^{2}$ | $\lvert h\rvert^{2}$ | $-\lvert h\rvert^{2}$ | $h_t^{2}-\lvert\vec h\rvert^{2}$ |
-| $\mathbb{B}_{\Psi}$ | $a_te_t+i\vec p$ | $a_t^{2}+\lvert\vec p\rvert^{2}$ | $a_t^{2}+\lvert\vec p\rvert^{2}$ | $a_t^{2}-\lvert\vec p\rvert^{2}$ | $a_t^{2}-\lvert\vec p\rvert^{2}$ |
-| $\mathbb{B}_{\Phi}$ | $ib_te_t+\vec q$ | $-b_t^{2}-\lvert\vec q\rvert^{2}$ | $b_t^{2}+\lvert\vec q\rvert^{2}$ | $-b_t^{2}+\lvert\vec q\rvert^{2}$ | $b_t^{2}-\lvert\vec q\rvert^{2}$ |
+| $\mathbb{B}_{\Psi}$ | $q_te_t+i\vec q'$ | $q_t^{2}+\lvert\vec q'\rvert^{2}$ | $q_t^{2}+\lvert\vec q'\rvert^{2}$ | $q_t^{2}-\lvert\vec q'\rvert^{2}$ | $q_t^{2}-\lvert\vec q'\rvert^{2}$ |
+| $\mathbb{B}_{\Phi}$ | $iq'_te_t+\vec q$ | $-q_t'^{2}-\lvert\vec q\rvert^{2}$ | $q_t'^{2}+\lvert\vec q\rvert^{2}$ | $-q_t'^{2}+\lvert\vec q\rvert^{2}$ | $q_t'^{2}-\lvert\vec q\rvert^{2}$ |
 
 The inertias are these.
 
@@ -585,22 +585,22 @@ with inertias $(3,1)$, $(4,0)$, $(0,4)$ and $(1,3)$ in that order. The bilinear 
 
 **The Hermitian subspace is a Jordan algebra but not a Lie algebra.** Under $\bullet_{\mathrm{pl}}$ and $\bullet_{*}$, which coincide there, it is $H_{2}(\mathbb{C})=J(\mathbb{B})$, and it is **no Lie algebra** for any of the four brackets.
 
-A Hermitian element is $a_te_t+i\vec p$ with $a_t\in\mathbb{R}$ and $\vec p$ a real vector. The subspace is the fixed set of the Hermitian conjugation ${}^{*}$, has real dimension four, and in the blocks is $A_1\oplus B_2$. It is the mirror of the vector subspace — there the antisymmetric half is the richer, here the symmetric half — and it is the first subspace of the list that is a Jordan algebra but not a Lie algebra.
+A Hermitian element is $\tilde Q=q_te_t+i\vec q'$ with $q_t\in\mathbb{R}$ and $\vec q'$ a real vector. The subspace is the fixed set of the Hermitian conjugation ${}^{*}$, has real dimension four, and in the blocks is $A_1\oplus B_2$. It is the mirror of the vector subspace — there the antisymmetric half is the richer, here the symmetric half — and it is the first subspace of the list that is a Jordan algebra but not a Lie algebra.
 
 ### The Four General Products
 
 **None of the four keeps the Hermitian subspace inside itself.** The product of two Hermitian elements,
 
 $$
-(a_te_t+i\vec p)(c_te_t+i\vec q)=\bigl(a_tc_t+(\vec p,\vec q)\bigr)e_t-\vec p\times\vec q+i(a_t\vec q+c_t\vec p),
+(q_{1t}e_t+i\vec q'_1)(q_{2t}e_t+i\vec q'_2)=\bigl(q_{1t}q_{2t}+(\vec q'_1,\vec q'_2)\bigr)e_t-\vec q'_1\times\vec q'_2+i(q_{1t}\vec q'_2+q_{2t}\vec q'_1),
 $$
 
-has a real scalar part and a vector part that runs over the whole complex vector subspace, and the middle term $-\vec p\times\vec q$ is a real pure vector, which no Hermitian element has: the witness is $(i\vec e_x)(i\vec e_y)=-\vec e_z$. The four products come in two pairs on the subspace, $f_{\mathrm{pl}}=f_{\mathrm{pl}*}$ and $f_{\natural}=f_{\natural*}$, and each of the four **spans $\mathbb{R}e_t\oplus\mathbb{B}_{V}$**, of real dimension seven. It is the failure of the interior term that does the work: the Hermitian subspace has no real vector part, and that is precisely what the product of two of its elements supplies.
+has a real scalar part and a vector part that runs over the whole complex vector subspace, and the middle term $-\vec q'_1\times\vec q'_2$ is a real pure vector, which no Hermitian element has: the witness is $(i\vec e_x)(i\vec e_y)=-\vec e_z$. The four products come in two pairs on the subspace, $f_{\mathrm{pl}}=f_{\mathrm{pl}*}$ and $f_{\natural}=f_{\natural*}$, and each of the four **spans $\mathbb{R}e_t\oplus\mathbb{B}_{V}$**, of real dimension seven. It is the failure of the interior term that does the work: the Hermitian subspace has no real vector part, and that is precisely what the product of two of its elements supplies.
 
 **The symmetrisation.** This is the operation that stays. **All four symmetrisations keep the Hermitian subspace inside itself**, the special feature of this subspace: the cross-product term is antisymmetric and cancels, and the Hermitian conjugation fixes a Hermitian element, so the general plain bilinear and the general plain sesquilinear symmetrisations agree:
 
 $$
-(a_te_t+i\vec p)\bullet_{\mathrm{pl}}(c_te_t+i\vec q)=(a_te_t+i\vec p)\bullet_{*}(c_te_t+i\vec q)=\bigl(a_tc_t+(\vec p,\vec q)\bigr)e_t+i(a_t\vec q+c_t\vec p).
+(q_{1t}e_t+i\vec q'_1)\bullet_{\mathrm{pl}}(q_{2t}e_t+i\vec q'_2)=(q_{1t}e_t+i\vec q'_1)\bullet_{*}(q_{2t}e_t+i\vec q'_2)=\bigl(q_{1t}q_{2t}+(\vec q'_1,\vec q'_2)\bigr)e_t+i(q_{1t}\vec q'_2+q_{2t}\vec q'_1).
 $$
 
 This is the **Jordan product**, and
@@ -612,7 +612,7 @@ $$
 is the Hermitian Jordan algebra of degree two, with two orthogonal idempotents and Peirce dimensions $1+2+1$ (*Symmetric and Antisymmetric Decomposition of the Four General Products*). The two quaternionic symmetrisations also stay inside but are central,
 
 $$
-(a_te_t+i\vec p)\bullet(c_te_t+i\vec q)=(a_te_t+i\vec p)\bullet_{\natural*}(c_te_t+i\vec q)=\bigl(a_tc_t-(\vec p,\vec q)\bigr)e_t,
+(q_{1t}e_t+i\vec q'_1)\bullet(q_{2t}e_t+i\vec q'_2)=(q_{1t}e_t+i\vec q'_1)\bullet_{\natural*}(q_{2t}e_t+i\vec q'_2)=\bigl(q_{1t}q_{2t}-(\vec q'_1,\vec q'_2)\bigr)e_t,
 $$
 
 and give **no Jordan algebra**, the identity failing at $x=i\vec e_x$, where $x\bullet x=e_t$ and the two sides of $(x\bullet x)\bullet(x\bullet x)=x\bullet\bigl(x\bullet(x\bullet x)\bigr)$ are $e_t$ and $0$. The Hermitian subspace is therefore a **Jordan algebra for the general plain bilinear product and for the general plain sesquilinear product**, which coincide there, and for neither of the two quaternionic products.
@@ -633,8 +633,8 @@ The commutator of two Hermitian elements is twice the cross product of their two
 On the Hermitian subspace the four forms collapse to two, the plain with the Hermitian and the quaternionic with the Krein:
 
 $$
-\langle\tilde Q_1,\tilde Q_2\rangle=\langle\tilde Q_1,\tilde Q_2\rangle_{*}=a_tc_t+(\vec p,\vec q),\qquad
-\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}=a_tc_t-(\vec p,\vec q).
+\langle\tilde Q_1,\tilde Q_2\rangle=\langle\tilde Q_1,\tilde Q_2\rangle_{*}=q_{1t}q_{2t}+(\vec q'_1,\vec q'_2),\qquad
+\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}=q_{1t}q_{2t}-(\vec q'_1,\vec q'_2).
 $$
 
 They are the **Euclidean form** of inertia $(4,0)$ and the **Minkowski form** of inertia $(1,3)$. The collapse pairs each bilinear form with the sesquilinear form of the same family, the plain with the Hermitian and the quaternionic with the Krein; on the other subspaces the pairing is crossed or carries a sign. The reason is that on the Hermitian subspace the star of the second slot acts as the identity, since the coefficients are already real in the scalar slot and purely imaginary in the vector slots. All four are real-valued, so the imaginary part vanishes identically, and the Gram matrices are $\mathrm I_4$ for the plain and the Hermitian forms and $\operatorname{diag}(1,-1,-1,-1)$ for the quaternionic and the Krein forms, both of full rank. The null sets are the origin of the Euclidean pair, the plain and the Hermitian forms, and the null cone of the Minkowski pair, the quaternionic and the Krein forms, of real dimension three.
@@ -644,8 +644,8 @@ They are the **Euclidean form** of inertia $(4,0)$ and the **Minkowski form** of
 The four norms are
 
 $$
-\langle\tilde Q\rangle=\langle\tilde Q\rangle_{*}=a_t^{2}+(\vec p,\vec p),\qquad
-\langle\tilde Q\rangle_{\natural}=\langle\tilde Q\rangle_{\natural*}=a_t^{2}-(\vec p,\vec p),
+\langle\tilde Q\rangle=\langle\tilde Q\rangle_{*}=q_t^{2}+(\vec q',\vec q'),\qquad
+\langle\tilde Q\rangle_{\natural}=\langle\tilde Q\rangle_{\natural*}=q_t^{2}-(\vec q',\vec q'),
 $$
 
 of inertias $(4,0)$ and $(1,3)$ respectively. The Euclidean pair is positive definite and the Minkowski pair indefinite. These are the two classical forms of the Jordan algebra $H_{2}(\mathbb{C})$: the Euclidean norm and the Minkowski norm, and the two coincide with the corresponding forms on the subspace.
@@ -654,14 +654,14 @@ of inertias $(4,0)$ and $(1,3)$ respectively. The Euclidean pair is positive def
 
 **The anti-Hermitian subspace is a Lie algebra but not a Jordan algebra.** Under $[\cdot,\cdot]$ and $[\cdot,\cdot]_{*}$, the latter the negative of the former, it is $\mathfrak{u}(2)\cong\mathbb{R}(ie_t)\oplus B_1$, and it is **no Jordan algebra** for any of the four symmetrisations.
 
-An anti-Hermitian element is $ib_te_t+\vec q$ with $b_t\in\mathbb{R}$ and $\vec q$ a real vector. It is the anti-fixed set of ${}^{*}$, has real dimension four, and in the blocks is $A_2\oplus B_1$. It is the image of the Hermitian subspace under multiplication by $ie_t$, and it is the **material sector** of the physical interpretation.
+An anti-Hermitian element is $\tilde Q=iq'_te_t+\vec q$ with $q'_t\in\mathbb{R}$ and $\vec q$ a real vector. It is the anti-fixed set of ${}^{*}$, has real dimension four, and in the blocks is $A_2\oplus B_1$. It is the image of the Hermitian subspace under multiplication by $ie_t$, and it is the **material sector** of the physical interpretation.
 
 ### The Four General Products
 
 **None of the four keeps the anti-Hermitian subspace inside itself.** The product of two anti-Hermitian elements,
 
 $$
-(ib_te_t+\vec q)(id_te_t+\vec r)=\bigl(-b_td_t-(\vec q,\vec r)\bigr)e_t+\vec q\times\vec r+i(b_t\vec r+d_t\vec q),
+(iq'_{1t}e_t+\vec q_1)(iq'_{2t}e_t+\vec q_2)=\bigl(-q'_{1t}q'_{2t}-(\vec q_1,\vec q_2)\bigr)e_t+\vec q_1\times\vec q_2+i(q'_{1t}\vec q_2+q'_{2t}\vec q_1),
 $$
 
 has a real scalar part and a vector part that runs over the whole complex vector subspace, and it is the real scalar part that leaves the subspace: the witness is $(ie_t)(ie_t)=-e_t$, whereas an anti-Hermitian element has a purely imaginary scalar part. Each of the four **spans $\mathbb{R}e_t\oplus\mathbb{B}_{V}$**, of real dimension seven, and the subspace is closed under no product.
@@ -669,14 +669,14 @@ has a real scalar part and a vector part that runs over the whole complex vector
 **The symmetrisation.** **No symmetrisation keeps the anti-Hermitian subspace inside itself.** The general plain bilinear symmetrisation is Hermitian-valued,
 
 $$
-(ib_te_t+\vec q)\bullet_{\mathrm{pl}}(id_te_t+\vec r)=\bigl(-b_td_t-(\vec q,\vec r)\bigr)e_t+i(b_t\vec r+d_t\vec q)\in\mathbb{B}_{\Psi},
+(iq'_{1t}e_t+\vec q_1)\bullet_{\mathrm{pl}}(iq'_{2t}e_t+\vec q_2)=\bigl(-q'_{1t}q'_{2t}-(\vec q_1,\vec q_2)\bigr)e_t+i(q'_{1t}\vec q_2+q'_{2t}\vec q_1)\in\mathbb{B}_{\Psi},
 $$
 
 with a real scalar part and an imaginary vector part, and the general plain sesquilinear symmetrisation is its negative, since ${}^{*}$ negates an anti-Hermitian element. The two quaternionic symmetrisations are central, and are the negative of each other:
 
 $$
-(ib_te_t+\vec q)\bullet(id_te_t+\vec r)=\bigl(-b_td_t+(\vec q,\vec r)\bigr)e_t,\qquad
-(ib_te_t+\vec q)\bullet_{\natural*}(id_te_t+\vec r)=\bigl(b_td_t-(\vec q,\vec r)\bigr)e_t.
+(iq'_{1t}e_t+\vec q_1)\bullet(iq'_{2t}e_t+\vec q_2)=\bigl(-q'_{1t}q'_{2t}+(\vec q_1,\vec q_2)\bigr)e_t,\qquad
+(iq'_{1t}e_t+\vec q_1)\bullet_{\natural*}(iq'_{2t}e_t+\vec q_2)=\bigl(q'_{1t}q'_{2t}-(\vec q_1,\vec q_2)\bigr)e_t.
 $$
 
 The anti-Hermitian subspace is therefore a **Jordan algebra for none** of the four products, and the symmetrised product of two anti-Hermitian elements is never anti-Hermitian. This is the sign reversal that separates the two sectors: multiplication by the central imaginary exchanges $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, but it does not carry the symmetrisation of one to the symmetrisation of the other, and only $\mathbb{B}_{\Psi}$ is closed under it.
@@ -707,27 +707,27 @@ with the witness $[ie_t,\vec e_x]_{\natural}=2i\vec e_x\notin\mathbb{B}_{\Phi}$.
 On the anti-Hermitian subspace the four forms are four distinct functions:
 
 $$
-\langle\tilde Q_1,\tilde Q_2\rangle=-b_td_t-(\vec q,\vec r),\qquad
-\langle\tilde Q_1,\tilde Q_2\rangle_{*}=b_td_t+(\vec q,\vec r),
+\langle\tilde Q_1,\tilde Q_2\rangle=-q'_{1t}q'_{2t}-(\vec q_1,\vec q_2),\qquad
+\langle\tilde Q_1,\tilde Q_2\rangle_{*}=q'_{1t}q'_{2t}+(\vec q_1,\vec q_2),
 $$
 $$
-\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=-b_td_t+(\vec q,\vec r),\qquad
-\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}=b_td_t-(\vec q,\vec r),
+\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=-q'_{1t}q'_{2t}+(\vec q_1,\vec q_2),\qquad
+\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}=q'_{1t}q'_{2t}-(\vec q_1,\vec q_2),
 $$
 
 with the two sign relations $\langle\cdot,\cdot\rangle=-\langle\cdot,\cdot\rangle_{\natural*}$ and $\langle\cdot,\cdot\rangle_{\natural}=-\langle\cdot,\cdot\rangle_{*}$. The inertias are $(0,4)$ for the plain form, $(4,0)$ for the Hermitian, $(3,1)$ for the quaternionic and $(1,3)$ for the Krein, and the Gram matrices are $-\mathrm I_4$, $\mathrm I_4$, $\operatorname{diag}(-1,1,1,1)$ and $\operatorname{diag}(1,-1,-1,-1)$, all of full rank. All four are real-valued, so the imaginary part vanishes identically. The null sets are the origins of the plain and the Hermitian forms and the null cones of the quaternionic and the Krein forms, of real dimension three.
 
-**This is the material sector.** The four forms here are the two sesquilinear ones with their signs, $\langle\cdot,\cdot\rangle_{*}=b_t^{2}+(\vec q,\vec q)$ the **Euclidean square** of inertia $(4,0)$ and $\langle\cdot,\cdot\rangle_{\natural*}=b_t^{2}-(\vec q,\vec q)$ of inertia $(1,3)$, against the two bilinear ones $\langle\cdot,\cdot\rangle=-\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\natural}=-\langle\cdot,\cdot\rangle_{\natural*}$. The interval of the corpus is the general quaternionic bilinear norm $\langle\cdot\rangle_{\natural}=-b_t^{2}+(\vec q,\vec q)$, of inertia $(3,1)$, and its negative is the Krein form; the pair of the material interpretation is the interval against the Euclidean square, and the null cone of the quaternionic norm against the definite Hermitian form. These are exactly the columns of the Hermitian and the quaternionic forms of the table above.
+**This is the material sector.** The four forms here are the two sesquilinear ones with their signs, $\langle\cdot,\cdot\rangle_{*}=q'_t^{2}+(\vec q,\vec q)$ the **Euclidean square** of inertia $(4,0)$ and $\langle\cdot,\cdot\rangle_{\natural*}=q'_t^{2}-(\vec q,\vec q)$ of inertia $(1,3)$, against the two bilinear ones $\langle\cdot,\cdot\rangle=-\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\natural}=-\langle\cdot,\cdot\rangle_{\natural*}$. The interval of the corpus is the general quaternionic bilinear norm $\langle\cdot\rangle_{\natural}=-q'_t^{2}+(\vec q,\vec q)$, of inertia $(3,1)$, and its negative is the Krein form; the pair of the material interpretation is the interval against the Euclidean square, and the null cone of the quaternionic norm against the definite Hermitian form. These are exactly the columns of the Hermitian and the quaternionic forms of the table above.
 
 ### The Four Algebraic Norms
 
 The four norms are
 
 $$
-\langle\tilde Q\rangle=-b_t^{2}-(\vec q,\vec q),\qquad
-\langle\tilde Q\rangle_{*}=b_t^{2}+(\vec q,\vec q),\qquad
-\langle\tilde Q\rangle_{\natural}=-b_t^{2}+(\vec q,\vec q),\qquad
-\langle\tilde Q\rangle_{\natural*}=b_t^{2}-(\vec q,\vec q),
+\langle\tilde Q\rangle=-q'_t^{2}-(\vec q,\vec q),\qquad
+\langle\tilde Q\rangle_{*}=q'_t^{2}+(\vec q,\vec q),\qquad
+\langle\tilde Q\rangle_{\natural}=-q'_t^{2}+(\vec q,\vec q),\qquad
+\langle\tilde Q\rangle_{\natural*}=q'_t^{2}-(\vec q,\vec q),
 $$
 
 with inertias $(0,4)$, $(4,0)$, $(3,1)$ and $(1,3)$ in that order. The two bilinear norms are the negatives of those on the Hermitian subspace and the two sesquilinear ones agree with it: $\langle\cdot\rangle=-\langle\cdot\rangle_{*}$, $\langle\cdot\rangle_{\natural}=-\langle\cdot\rangle_{\natural*}$, while $\langle\cdot\rangle_{*}$ and $\langle\cdot\rangle_{\natural*}$ are unchanged. The Hermitian norm is positive definite, the plain norm negative definite, and the other two indefinite. The four values are the four norms of the material sector: the interval $\langle\cdot\rangle_{\natural}$, the Euclidean square $\langle\cdot\rangle_{*}$, and their negatives $\langle\cdot\rangle_{\natural*}$ and $\langle\cdot\rangle$.

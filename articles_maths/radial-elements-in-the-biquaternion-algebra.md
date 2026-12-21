@@ -164,21 +164,21 @@ The regular condition $B\neq0$ is read on each of the six remarkable subspaces, 
 An element of $\mathbb{B}_{\Psi}$ is
 
 $$
-\tilde Q=Q_te_t+i\vec a,\qquad Q_t\in\mathbb{R},\quad \vec a\in\mathbb{R}^3 .
+\tilde Q=q_te_t+i\vec q',\qquad q_t\in\mathbb{R},\quad \vec q'\in\mathbb{R}^3 .
 $$
 
-Its discriminant square is $B^2=-\lVert\vec a\rVert^2$, which is real and non-positive. Hence it is Radial exactly when $\vec a\neq0$, that is exactly when $\tilde Q$ is not a real scalar. Choosing $B=i\lVert\vec a\rVert$, the spectrum is
+Its discriminant square is $B^2=-\lVert\vec q'\rVert^2$, which is real and non-positive. Hence it is Radial exactly when $\vec q'\neq0$, that is exactly when $\tilde Q$ is not a real scalar. Choosing $B=i\lVert\vec q'\rVert$, the spectrum is
 
 $$
-\lambda_\pm=Q_t\pm\lVert\vec a\rVert,
+\lambda_\pm=q_t\pm\lVert\vec q'\rVert,
 $$
 
 a pair of distinct real numbers. Thus the regular Hermitian elements are the non-scalar Hermitian elements, and their two eigenvalues are real and distinct. The regular set meets $\mathbb{B}_{\Psi}$ in $\mathbb{B}_{\Psi}\setminus\mathbb{R}e_t$.
 
-For the branch $B=i\lVert\vec a\rVert$ the spectral projectors are
+For the branch $B=i\lVert\vec q'\rVert$ the spectral projectors are
 
 $$
-Z=-\frac{i\vec a}{\lVert\vec a\rVert},\qquad
+Z=-\frac{i\vec q'}{\lVert\vec q'\rVert},\qquad
 P_\pm=\frac{e_t\pm Z}{2}\in\mathbb{B}_{\Psi},
 $$
 
@@ -189,18 +189,18 @@ and choosing the other branch replaces $Z$ by $-Z$ and interchanges the two labe
 An element of $\mathbb{B}_{\Phi}$ is
 
 $$
-\tilde Q=ire_t+\vec b,\qquad r\in\mathbb{R},\quad \vec b\in\mathbb{R}^3 .
+\tilde Q=iq'_te_t+\vec q,\qquad q'_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3 .
 $$
 
-Its discriminant square is $B^2=\lVert\vec b\rVert^2$, a real non-negative number, so it is Radial exactly when $\vec b\neq0$, again exactly when $\tilde Q$ is not a scalar element of its real form. Choosing $B=\lVert\vec b\rVert$, the spectrum is
+Its discriminant square is $B^2=\lVert\vec q\rVert^2$, a real non-negative number, so it is Radial exactly when $\vec q\neq0$, again exactly when $\tilde Q$ is not a scalar element of its real form. Choosing $B=\lVert\vec q\rVert$, the spectrum is
 
 $$
-\lambda_\pm=i(r\pm\lVert\vec b\rVert),
+\lambda_\pm=i(q'_t\pm\lVert\vec q\rVert),
 $$
 
 a pair of distinct purely imaginary numbers. Thus the regular anti-Hermitian elements are the non-scalar anti-Hermitian elements, and their two eigenvalues are purely imaginary and distinct. The regular set meets $\mathbb{B}_{\Phi}$ in $\mathbb{B}_{\Phi}\setminus i\mathbb{R}e_t$.
 
-With the same branch, $Z=-i\vec b/\lVert\vec b\rVert$ satisfies $Z^2=e_t$ and the projectors $P_\pm=(e_t\pm Z)/2$ are the spectral projectors of $\tilde Q$; they lie in the Hermitian subspace $\mathbb{B}_{\Psi}$, as the spectral idempotents of an anti-Hermitian element do. Choosing the other branch replaces $Z$ by $-Z$ and interchanges the labels.
+With the same branch, $Z=-i\vec q/\lVert\vec q\rVert$ satisfies $Z^2=e_t$ and the projectors $P_\pm=(e_t\pm Z)/2$ are the spectral projectors of $\tilde Q$; they lie in the Hermitian subspace $\mathbb{B}_{\Psi}$, as the spectral idempotents of an anti-Hermitian element do. Choosing the other branch replaces $Z$ by $-Z$ and interchanges the labels.
 
 ### The Centre Subspace
 

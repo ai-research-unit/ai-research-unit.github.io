@@ -40,25 +40,25 @@ which is a right ideal of $\mathbb{B}$.
 2. $\tilde Q-\lambda e_t$ is not invertible of the plain product;
 3. $(\lambda-Q_t)^2+B^2=0$.
 
-*Proof.* Write $a=\tilde Q-\lambda e_t=a_te_t+\vec a$, with $a_t=Q_t-\lambda$ and $\vec a=\vec Q$.
+*Proof.* Write $\tilde Q-\lambda e_t=(Q_t-\lambda)e_t+\vec Q$.
 
-*(1)$\iff$(2).* If $a$ is invertible then $\mathbb{B}a=\mathbb{B}$, so the left ideal is not proper. Conversely, if $\mathbb{B}a=\mathbb{B}$ then $e_t=xa$ for some $x$. Left multiplication by $a$ is injective, since $ay=0$ gives $y=xay=0$. In finite dimension an injective endomorphism is bijective, so there is $b$ with $ab=e_t$. Then $a(ba-e_t)=0$, hence $ba=e_t$ by injectivity, and $b$ is a two-sided inverse.
+*(1)$\iff$(2).* If $\tilde Q-\lambda e_t$ is invertible then $\mathbb{B}(\tilde Q-\lambda e_t)=\mathbb{B}$, so the left ideal is not proper. Conversely, if $\mathbb{B}(\tilde Q-\lambda e_t)=\mathbb{B}$ then $e_t=x(\tilde Q-\lambda e_t)$ for some $x$. Left multiplication by $\tilde Q-\lambda e_t$ is injective, since $(\tilde Q-\lambda e_t)y=0$ gives $y=x(\tilde Q-\lambda e_t)y=0$. In finite dimension an injective endomorphism is bijective, so there is $z$ with $(\tilde Q-\lambda e_t)z=e_t$. Then $(\tilde Q-\lambda e_t)(z(\tilde Q-\lambda e_t)-e_t)=0$, hence $z(\tilde Q-\lambda e_t)=e_t$ by injectivity, and $z$ is a two-sided inverse.
 
 *(2)$\iff$(3).* The conjugate product is
 
 $$
-aa^{\natural}=a_t^2-\vec a^2=(a_t^2+B^2)e_t=((\lambda-Q_t)^2+B^2)e_t .
+(\tilde Q-\lambda e_t)(\tilde Q-\lambda e_t)^{\natural}=(Q_t-\lambda)^2-\vec Q^2=((Q_t-\lambda)^2+B^2)e_t=((\lambda-Q_t)^2+B^2)e_t .
 $$
 
-If the scalar is non-zero, then $a^{-1}=a^{\natural}/(a_t^2+B^2)$, so $a$ is invertible. If the scalar is zero, then $aa^{\natural}=0$; for $a\neq0$ this exhibits $a$ as a zero divisor, since $a^{\natural}\neq0$, and $a=0$ is not invertible. So $a$ is invertible exactly when the scalar is non-zero.
+If the scalar is non-zero, then $(\tilde Q-\lambda e_t)^{-1}=(\tilde Q-\lambda e_t)^{\natural}/((Q_t-\lambda)^2+B^2)$, so $\tilde Q-\lambda e_t$ is invertible. If the scalar is zero, then $(\tilde Q-\lambda e_t)(\tilde Q-\lambda e_t)^{\natural}=0$; for $\tilde Q-\lambda e_t\neq0$ this exhibits it as a zero divisor, since its conjugate is non-zero, and $0$ is not invertible. So $\tilde Q-\lambda e_t$ is invertible exactly when the scalar is non-zero.
 
-**Remark (the determinant in the model).** Under $\mathsf{M}_2$ the element $a=a_te_t+\vec a$ is
+**Remark (the determinant in the model).** Under $\mathsf{M}_2$ the element $\tilde Q-\lambda e_t=(Q_t-\lambda)e_t+\vec Q$ is
 
 $$
-\mathsf{M}_2(a)=\begin{pmatrix} a_t-ia_z & -ia_x-a_y\\ -ia_x+a_y & a_t+ia_z\end{pmatrix},
+\mathsf{M}_2(\tilde Q-\lambda e_t)=\begin{pmatrix} Q_t-\lambda-iQ_z & -iQ_x-Q_y\\ -iQ_x+Q_y & Q_t-\lambda+iQ_z\end{pmatrix},
 $$
 
-whose determinant is $a_t^2+a_x^2+a_y^2+a_z^2$, the same scalar as above. The determinant is therefore a reading of $(\lambda-Q_t)^2+B^2$ in the model, not the proof of the criterion; the criterion holds without the model.
+whose determinant is $(Q_t-\lambda)^2+Q_x^2+Q_y^2+Q_z^2$, the same scalar as above. The determinant is therefore a reading of $(\lambda-Q_t)^2+B^2$ in the model, not the proof of the criterion; the criterion holds without the model.
 
 **Corollary (the characteristic polynomial).** For every scalar $X$,
 

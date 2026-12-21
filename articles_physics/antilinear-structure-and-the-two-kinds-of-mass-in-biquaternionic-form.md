@@ -24,7 +24,7 @@ The article is organised as follows. A section fixes what antilinear means in th
 The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with quaternion basis $e_t = 1, \vec e_x, \vec e_y, \vec e_z$, $\vec e_{\imath}^2 = -e_t$, and a scalar imaginary $i$ commuting with every invertible element, $i^2 = -1$. That relation is used all through the article: every sign produced by two imaginary factors is $i^2 = -1$ read once. An element is a sum with complex coefficients,
 
 $$
-\tilde{Q} = (a_0 + i b_0)e_t + (a_1 + i b_1)\vec e_x + (a_2 + i b_2)\vec e_y + (a_3 + i b_3)\vec e_z , \qquad a_{\imath}, b_{\imath} \in \mathbb{R},
+\tilde{Q} = (q_t + i q'_t)e_t + (q_x + i q'_x)\vec e_x + (q_y + i q'_y)\vec e_y + (q_z + i q'_z)\vec e_z , \qquad q_{\mu}, q'_{\mu} \in \mathbb{R},
 $$
 
 so $\mathbb{B}$ has real dimension $8$ and complex dimension $4$.
@@ -34,7 +34,7 @@ Two involutions generate the rest.
 **Quaternion conjugation** reverses the vector part and fixes the centre:
 
 $$
-\tilde{Q}^{\natural} = (a_0 + ib_0)e_t - (a_1 + ib_1)\vec e_x - (a_2 + ib_2)\vec e_y - (a_3 + ib_3)\vec e_z .
+\tilde{Q}^{\natural} = (q_t + iq'_t)e_t - (q_x + iq'_x)\vec e_x - (q_y + iq'_y)\vec e_y - (q_z + iq'_z)\vec e_z .
 $$
 
 It is $\mathbb{C}$-**linear**, because it fixes $i$, and it is an anti-automorphism, $(\tilde{Q}_2\tilde{Q}_1)^{\natural} = \tilde{Q}_1^{\natural}\,\tilde{Q}_2^{\natural}$.
@@ -42,7 +42,7 @@ It is $\mathbb{C}$-**linear**, because it fixes $i$, and it is an anti-automorph
 **Complex conjugation** negates the scalar imaginary and fixes the units:
 
 $$
-\bar{\tilde{Q}} = (a_0 - ib_0)e_t + (a_1 - ib_1)\vec e_x + (a_2 - ib_2)\vec e_y + (a_3 - ib_3)\vec e_z .
+\bar{\tilde{Q}} = (q_t - iq'_t)e_t + (q_x - iq'_x)\vec e_x + (q_y - iq'_y)\vec e_y + (q_z - iq'_z)\vec e_z .
 $$
 
 It is $\mathbb{C}$-**antilinear**, $\overline{\alpha\tilde{Q}} = \bar{\alpha}\,\bar{\tilde{Q}}$ for every $\alpha\in\mathbb{C}$, and it is an automorphism, $\overline{(\tilde{Q}_2\tilde{Q}_1)} = \bar{\tilde{Q}_2}\,\bar{\tilde{Q}_1}$.
@@ -63,7 +63,7 @@ Both are anti-automorphisms; the second carries a sign, $(\tilde{Q}_2\tilde{Q}_1
 | $\tilde{Q}^{*} = \overline{\tilde{Q}^{\natural}}$ | $e_t \mapsto e_t$, $\vec e_{\imath} \mapsto -\vec e_{\imath}$, $i \mapsto -i$ | antilinear | anti-automorphism | $\mathbb{B}_{\Psi}$, real dim $4$ |
 | $\tilde{Q}^{\flat} = -\tilde{Q}^{*}$ | $e_t \mapsto -e_t$, $\vec e_{\imath} \mapsto \vec e_{\imath}$, $i \mapsto i$ | antilinear | anti-automorphism with twist | $\mathbb{B}_{\Phi}$, real dim $4$ |
 
-The last row is the one the rest of the article uses, and its entry on the generators needs reading with care: the minus in $\flat=-{}^{*}$ cancels the signs that ${}^{*}$ puts on the spatial units and on $i$, so on the invertibles $\flat$ does nothing but negate the real one. On an element it negates the real scalar part and the imaginary vector parts, and keeps the real vector part and the imaginary scalar part, so its fixed space is the $a_{\imath}\vec e_{\imath} + ib_0e_t$ of the material sector — a real spatial vector and an imaginary scalar, the shape of the four-potential.
+The last row is the one the rest of the article uses, and its entry on the generators needs reading with care: the minus in $\flat=-{}^{*}$ cancels the signs that ${}^{*}$ puts on the spatial units and on $i$, so on the invertibles $\flat$ does nothing but negate the real one. On an element it negates the real scalar part and the imaginary vector parts, and keeps the real vector part and the imaginary scalar part, so its fixed space is the $q_{\imath}\vec e_{\imath} + iq'_te_t$ of the material sector — a real spatial vector and an imaginary scalar, the shape of the four-potential.
 
 Four involutions, four distinct fixed spaces, of real dimensions $2, 4, 4, 4$. The two sectors of the framework are the last two rows, and they are the fixed spaces of *antilinear* maps. The real-quaternion sector $\mathbb{B}_{H}$ is the fixed space of the other antilinear involution, and the centre is the fixed space of the one linear involution. The last two rows are the only pair that is not independent: they differ by the central sign alone, $\flat=-{}^{*}$, and that sign is exactly what moves the fixed space from $\mathbb{B}_{\Psi}$ to $\mathbb{B}_{\Phi}$. The first two rows are different maps, acting differently on the generators. The fixed spaces, not the signs, are what the framework builds on.
 
@@ -394,12 +394,12 @@ The algebra's real structure is retained, and the companion articles use the ant
 
 **The $\mathbb{B}_{\Psi}/\mathbb{B}_{\Phi}$ split itself.** The material and informational sectors are the fixed spaces of $\flat$ and ${}^{*}$, and the framework's identification of $\mathbb{B}_{\Phi}$ with material space is the statement that the field is anti-Hermitian. The sign convention by which $\flat$ acts as $+$ on $\mathbb{B}_{\Phi}$ and $-$ on $\mathbb{B}_{\Psi}$ *is* the convention that makes $\mathbb{B}_{\Phi}$ the material sector; the two are one convention seen twice.
 
-**Bilinear pairings and the trace.** The invariant pairings of the series are built on $\flat$, and the reason is a one-line computation with the real part of the scalar part $\mathrm{Sc}$ — the coefficient of $e_t$, whose real part is what the form takes. For $\tilde{Q}=\sum_{\imath}(a_{\imath}+ib_{\imath})e_{\imath}$ and $\tilde{P}_{\Phi}=\sum_{\imath}(a'_{\imath}+ib'_{\imath})e_{\imath}$,
+**Bilinear pairings and the trace.** The invariant pairings of the series are built on $\flat$, and the reason is a one-line computation with the real part of the scalar part $\mathrm{Sc}$ — the coefficient of $e_t$, whose real part is what the form takes. For $\tilde{Q}=\sum_{\imath}(q_{\imath}+iq'_{\imath})e_{\imath}$ and $\tilde{P}_{\Phi}=\sum_{\imath}(p_{\imath}+ip'_{\imath})e_{\imath}$,
 
 $$
-\mathrm{Re}\,\mathrm{Sc}\big(\tilde{Q}^{*}\tilde{P}_{\Phi}\big)=\sum_{\imath}\big(a_{\imath} a'_{\imath}+b_{\imath} b'_{\imath}\big),
+\mathrm{Re}\,\mathrm{Sc}\big(\tilde{Q}^{*}\tilde{P}_{\Phi}\big)=\sum_{\imath}\big(q_{\imath} p_{\imath}+q'_{\imath} p'_{\imath}\big),
 \qquad
-\mathrm{Re}\,\mathrm{Sc}\big(\tilde{Q}^{\flat}\tilde{P}_{\Phi}\big)=-\mathrm{Re}\,\mathrm{Sc}\big(\tilde{Q}^{*}\tilde{P}_{\Phi}\big)=-\sum_{\imath}\big(a_{\imath} a'_{\imath}+b_{\imath} b'_{\imath}\big),
+\mathrm{Re}\,\mathrm{Sc}\big(\tilde{Q}^{\flat}\tilde{P}_{\Phi}\big)=-\mathrm{Re}\,\mathrm{Sc}\big(\tilde{Q}^{*}\tilde{P}_{\Phi}\big)=-\sum_{\imath}\big(q_{\imath} p_{\imath}+q'_{\imath} p'_{\imath}\big),
 $$
 
 so the $\flat$ pairing is the negative of the Euclidean inner product of $\mathbb{R}^8$ and the ${}^{*}$ pairing is the inner product itself. The plus sign in the first line is $i^2=-1$ read once: it is the scalar part of $(-i)(i)=+1$ in $\tilde Q{}^{*}\tilde P_{\Phi}$, the one place where the two imaginary factors meet, and $\flat$ reverses it in the second line. So $-\mathrm{Re}\,\mathrm{Sc}\big(\tilde{Q}^{\flat}\tilde{P}_{\Phi}\big)$ is a positive-definite inner product on the algebra, and the choice between $\flat$ and ${}^{*}$ is the choice of which sign is called positive — that is, of which sector is the material one. The linear involution gives no form at all: $\mathrm{Re}\,\mathrm{Sc}\big(\tilde{Q}^{\natural}\tilde{Q}\big)$ is not proportional to $|\tilde{Q}|^2$.

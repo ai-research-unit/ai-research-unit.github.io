@@ -13,7 +13,7 @@ The next section fixes the two values of the field and the action that carries o
 
 ## The field, the two values and the action
 
-**The algebra.** $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ has the basis $e_t,\vec e_x,\vec e_y,\vec e_z$ over $\mathbb{C}$, with $e_t$ the identity, $\vec e_{\imath}^2=-e_t$, $\vec e_j\vec e_{\imath}=\epsilon_{j\imath l}\vec e_l$ for distinct indices, and $i$ central with $i^2=-1$. A squared three-vector is the Euclidean square, $\vec p^2=p_1^2+p_2^2+p_3^2$. An element is written $\tilde Q=a_te_t+a_1\vec e_x+a_2\vec e_y+a_3\vec e_z$, with $\mathrm{Sc}\,\tilde Q=a_t$ and $2\,\mathrm{Sc}\,\tilde Q=2a_t$, and the coefficient bar conjugates the four coefficients and leaves the invertibles alone (*Algebra and Element Conventions*, §*The Conjugations*).
+**The algebra.** $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ has the basis $e_t,\vec e_x,\vec e_y,\vec e_z$ over $\mathbb{C}$, with $e_t$ the identity, $\vec e_{\imath}^2=-e_t$, $\vec e_j\vec e_{\imath}=\epsilon_{j\imath l}\vec e_l$ for distinct indices, and $i$ central with $i^2=-1$. A squared three-vector is the Euclidean square, $\vec p^2=p_1^2+p_2^2+p_3^2$. An element is written $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$, with $\mathrm{Sc}\,\tilde Q=Q_t$ and $2\,\mathrm{Sc}\,\tilde Q=2Q_t$, and the coefficient bar conjugates the four coefficients and leaves the invertibles alone (*Algebra and Element Conventions*, §*The Conjugations*).
 
 **The two values of the field.** The field carries a letter, and the letter names one of two components. An element of value minus one is written $\tilde Q_L$, an element of value plus one is written $\tilde Q_R$; each value is of two complex dimensions, every element is one part of each value, and only the zero element carries both. Three facts about the letters are used below, and no fourth. A product takes the letter of its right factor. A left multiplication keeps the letter. A right multiplication by $\vec e_t$ or by $\vec e_z$ keeps the letter, and a right multiplication by $\vec e_x$ or by $\vec e_y$ exchanges the two values. The last is a property of the four units and not of an element, and it is what lets an action built of right multiplications carry an element of one value into the other. No symbol is introduced for the letter, and no formula is written for it: the article writes $\tilde{Ξ}_{L}$ and $\tilde{Ξ}_{R}$ and uses the three facts.
 
@@ -319,7 +319,7 @@ on one element. The coefficient $1/2m$ of the spin term is the one that $\vec\mu
 | $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ | Biquaternion algebra |
 | $e_t=1,\ \vec e_x,\ \vec e_y,\ \vec e_z$ | Quaternion basis, $\vec e_{\imath}^2=-e_t$, $\vec e_j\vec e_{\imath}=\epsilon_{j\imath l}\vec e_l$ |
 | $i$ | Scalar imaginary, central, $i^2=-1$ |
-| $\tilde Q=a_te_t+\vec a$ | General element; $\mathrm{Sc}\,\tilde Q=a_t$, $2\,\mathrm{Sc}\,\tilde Q=2a_t$ |
+| $\tilde Q=Q_te_t+\vec Q$ | General element; $\mathrm{Sc}\,\tilde Q=Q_t$, $2\,\mathrm{Sc}\,\tilde Q=2Q_t$ |
 | coefficient bar | Conjugates the four coefficients, leaves the invertibles |
 | $\tilde Q^{*}$ | $\overline{\tilde Q^{\natural}}$, the Hermitian conjugate |
 | $\mathbb{B}_{\Phi},\ \mathbb{B}_{\Psi}$ | Material (anti-Hermitian) and informational (Hermitian) sectors |

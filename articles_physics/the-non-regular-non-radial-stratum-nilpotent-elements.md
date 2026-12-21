@@ -604,7 +604,7 @@ $$
 \text{weights }+\tfrac12\ \text{and}\ -\tfrac12,\ \text{each twice},
 $$
 
-and a nilpotent is a weight vector only in a special case. The weights are read along the declared axis, and the condition $i\vec u_{\mathrm r}\tilde Q=\tilde Q$ holds exactly for $\tilde Q=\vec a+i\vec u_{\mathrm r}\vec a$ with $\vec a\perp\vec u_{\mathrm r}$, a two-real-parameter family. A general nilpotent is a sum of both weights, as $\vec e_x+i\vec e_y$ is, and its weight string is not a spin label.
+and a nilpotent is a weight vector only in a special case. The weights are read along the declared axis, and the condition $i\vec u_{\mathrm r}\tilde Q=\tilde Q$ holds exactly for $\tilde Q=\vec q+i\vec u_{\mathrm r}\vec q$ with $\vec q\perp\vec u_{\mathrm r}$, a two-real-parameter family. A general nilpotent is a sum of both weights, as $\vec e_x+i\vec e_y$ is, and its weight string is not a spin label.
 
 The rotation group acts transitively on the non-zero nilpotents. The stratum is a single orbit once the complex scale is allowed, so no rotation-invariant label separates two of its points: the invariant data are nullity and the scale, and the scale is free because the stratum is a cone.
 

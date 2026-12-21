@@ -107,8 +107,8 @@ Thus $Q$ lies on the isotropic cone if and only if $P$ and $R$ have equal Euclid
 
 **The two slices.** In the biquaternion algebra:
 
-- on the anti-Hermitian subspace $\tilde Q=ire_t+\vec b$ with $\vec b\in\mathbb{R}^{3}$, the vector part is $\vec b$, so $B^2=\lVert\vec b\rVert^2\ge0$, vanishing only on the imaginary scalar line;
-- on the Hermitian subspace $\tilde Q=Q_te_t+i\vec a$ with $Q_t\in\mathbb{R}$ and $\vec a\in\mathbb{R}^{3}$, the vector part is $i\vec a$, so $B^2=-\lVert\vec a\rVert^2\le0$, vanishing only on the real scalar line.
+- on the anti-Hermitian subspace $\tilde Q=iq'_te_t+\vec q$ with $\vec q\in\mathbb{R}^{3}$, the vector part is $\vec q$, so $B^2=\lVert\vec q\rVert^2\ge0$, vanishing only on the imaginary scalar line;
+- on the Hermitian subspace $\tilde Q=q_te_t+i\vec q'$ with $q_t\in\mathbb{R}$ and $\vec q'\in\mathbb{R}^{3}$, the vector part is $i\vec q'$, so $B^2=-\lVert\vec q'\rVert^2\le0$, vanishing only on the real scalar line.
 
 This is the restriction statement of *The Discriminant $B$ of the Biquaternion Algebra* read in the coordinates of $\mathbb{C}^{3}$.
 

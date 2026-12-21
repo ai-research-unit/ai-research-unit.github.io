@@ -346,10 +346,10 @@ Stability belongs to the two-sided operator and not to multiplication: a nonzero
 
 ### The Anti-Hermitian Half as Four-Vectors
 
-An element of $\mathbb{B}_{\Phi}$ is written $\tilde Q_-=ia\,e_t+\vec b$ with $a\in\mathbb{R}$ and $\vec b\in\mathbb{R}^{3}$. Its norm is the Lorentzian form
+An element of $\mathbb{B}_{\Phi}$ is written $\tilde Q_-=iq'_t\,e_t+\vec q$ with $q'_t\in\mathbb{R}$ and $\vec q\in\mathbb{R}^{3}$; write $a=q'_t$ and $\vec b=\vec q$ for its components. Its norm is the Lorentzian form
 
 $$
-\langle\tilde Q_-\rangle_{\natural}=-a^{2}+\lvert\vec b\rvert^{2},
+\langle\tilde Q_-\rangle_{\natural}=-q_t'^{2}+\lvert\vec q\rvert^{2},
 $$
 
 of inertia $(3,1)$, with polarisation $g_-=-aa'+\vec b\cdot\vec b'$ and matrix $G_-=\operatorname{diag}(-1,1,1,1)$.
@@ -382,10 +382,10 @@ with $B_-$ the $4\times4$ boost matrix and $\mathsf R$ the Rodrigues matrix. The
 
 ### The Hermitian Half as a Congruence
 
-An element of $\mathbb{B}_{\Psi}$ is written $\tilde Q_+=a\,e_t+i\vec b$, and its norm is
+An element of $\mathbb{B}_{\Psi}$ is written $\tilde Q_+=q_t\,e_t+i\vec q'$ with $q_t\in\mathbb{R}$ and $\vec q'\in\mathbb{R}^{3}$; write $a=q_t$ and $\vec b=\vec q'$ for its components. Its norm is
 
 $$
-\langle\tilde Q_+\rangle_{\natural}=a^{2}-\lvert\vec b\rvert^{2},
+\langle\tilde Q_+\rangle_{\natural}=q_t^{2}-\lvert\vec q'\rvert^{2},
 $$
 
 with $G_+=\operatorname{diag}(1,-1,-1,-1)=-G_-$. The two-sided operator is a congruence of the Hermitian matrix image by the invertible matrix $\mathsf M_2(\tilde Q)$. Sylvester's law of inertia applies: rank, inertia and causal type are preserved. The determinant scales,

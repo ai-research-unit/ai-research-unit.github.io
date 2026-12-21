@@ -60,10 +60,10 @@ $$
 \langle \tilde Q_2, \tilde{Q}_1\rangle := \mathrm{Sc}\!\left(\tilde Q_2\tilde{Q}_1^{\natural}\right).
 $$
 
-For elements of $\mathbb{B}_{\Phi}$ this is **real**: writing $\tilde Q_2 = i\alpha\,e_t + \vec a$ and $\tilde{Q}_1 = i\beta\,e_t + \vec b$ with real $\alpha, \beta$ and real $\vec a, \vec b$, one has
+For elements of $\mathbb{B}_{\Phi}$ this is **real**: writing $\tilde Q_2 = iq'_{2t}\,e_t + \vec q_2$ and $\tilde{Q}_1 = iq'_{1t}\,e_t + \vec q_1$ with real $q'_{1t}, q'_{2t}$ and real $\vec q_1, \vec q_2$, one has
 
 $$
-\langle \tilde Q_2,\tilde{Q}_1\rangle = (i\alpha)(i\beta) + \vec a\cdot\vec b = -\alpha\beta + \vec a\cdot\vec b.
+\langle \tilde Q_2,\tilde{Q}_1\rangle = (iq'_{2t})(iq'_{1t}) + \vec q_2\cdot\vec q_1 = -q'_{2t}q'_{1t} + \vec q_2\cdot\vec q_1.
 $$
 
 The pairing is symmetric, bilinear, and non-degenerate, and it reproduces the biquaternion norm on the diagonal:

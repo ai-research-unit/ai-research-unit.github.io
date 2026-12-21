@@ -138,56 +138,56 @@ where each summand has $N=1$ and the sum has $N=0$. Thus $\mathbb{B}^{\times}$ i
 An element of $\mathbb{B}_{\Psi}$ is
 
 $$
-\tilde Q=q_te_t+i\vec a,\qquad q_t\in\mathbb{R},\quad \vec a\in\mathbb{R}^3 .
+\tilde Q=q_te_t+i\vec q',\qquad q_t\in\mathbb{R},\quad \vec q'\in\mathbb{R}^3 .
 $$
 
 Its scalar is
 
 $$
-N(\tilde Q)=q_t^2-|\vec a|^2,
+N(\tilde Q)=q_t^2-|\vec q'|^2,
 $$
 
-because $B^2=-|\vec a|^2$. Hence $\tilde Q$ is Regular exactly when
+because $B^2=-|\vec q'|^2$. Hence $\tilde Q$ is Regular exactly when
 
 $$
-q_t^2\neq|\vec a|^2 .
+q_t^2\neq|\vec q'|^2 .
 $$
 
-The two signs give the two real regions $q_t^2>|\vec a|^2$ and $q_t^2<|\vec a|^2$. The inverse is
+The two signs give the two real regions $q_t^2>|\vec q'|^2$ and $q_t^2<|\vec q'|^2$. The inverse is
 
 $$
-\tilde Q^{-1}=\frac{q_te_t-i\vec a}{q_t^2-|\vec a|^2},
+\tilde Q^{-1}=\frac{q_te_t-i\vec q'}{q_t^2-|\vec q'|^2},
 $$
 
-which is Hermitian because the denominator is real and the vector coefficient is purely imaginary. The Non-Regular Hermitian elements satisfy $q_t=\pm|\vec a|$, the two real null cones.
+which is Hermitian because the denominator is real and the vector coefficient is purely imaginary. The Non-Regular Hermitian elements satisfy $q_t=\pm|\vec q'|$, the two real null cones.
 
 ### The Anti-Hermitian Subspace
 
 An element of $\mathbb{B}_{\Phi}$ is
 
 $$
-\tilde Q=ir_te_t+\vec b,\qquad r_t\in\mathbb{R},\quad \vec b\in\mathbb{R}^3 .
+\tilde Q=iq'_te_t+\vec q,\qquad q'_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3 .
 $$
 
 Its scalar is
 
 $$
-N(\tilde Q)=|\vec b|^2-r_t^2,
+N(\tilde Q)=|\vec q|^2-q'_t^2,
 $$
 
-because $B^2=|\vec b|^2$. Hence $\tilde Q$ is Regular exactly when
+because $B^2=|\vec q|^2$. Hence $\tilde Q$ is Regular exactly when
 
 $$
-|\vec b|^2\neq r_t^2 .
+|\vec q|^2\neq q'_t^2 .
 $$
 
 The inverse is
 
 $$
-\tilde Q^{-1}=\frac{ir_te_t-\vec b}{|\vec b|^2-r_t^2},
+\tilde Q^{-1}=\frac{iq'_te_t-\vec q}{|\vec q|^2-q'_t^2},
 $$
 
-which is anti-Hermitian because the denominator is real and the scalar coefficient is purely imaginary. The Non-Regular anti-Hermitian elements satisfy $|\vec b|=\pm r_t$, the same two real null cones read in the anti-Hermitian subspace.
+which is anti-Hermitian because the denominator is real and the scalar coefficient is purely imaginary. The Non-Regular anti-Hermitian elements satisfy $|\vec q|=\pm q'_t$, the same two real null cones read in the anti-Hermitian subspace.
 
 In both real forms the Regular set is the complement of the null cone; it is not all non-scalar elements.
 
@@ -228,7 +228,7 @@ $$
 =\frac{Q_te_t-\vec Q}{Q_t^2+B^2}=\frac{2Q_te_t-\tilde Q}{N(\tilde Q)} .
 $$
 
-The Regular set $\mathbb{B}^{\times}=\{N\neq0\}$ is the group of invertible elements; the origin $N(0)=0$ is not in it and is not invertible. It is open and dense, with boundary the zero cone $\mathcal N=\{N=0\}$, which is the set of non-invertible elements. Products of Regular elements are Regular, but sums need not be. On the Hermitian subspace the condition is $q_t^2\neq|\vec a|^2$; on the anti-Hermitian subspace it is $|\vec b|^2\neq r_t^2$.
+The Regular set $\mathbb{B}^{\times}=\{N\neq0\}$ is the group of invertible elements; the origin $N(0)=0$ is not in it and is not invertible. It is open and dense, with boundary the zero cone $\mathcal N=\{N=0\}$, which is the set of non-invertible elements. Products of Regular elements are Regular, but sums need not be. On the Hermitian subspace the condition is $q_t^2\neq|\vec q'|^2$; on the anti-Hermitian subspace it is $|\vec q|^2\neq q'_t^2$.
 
 ## Summary of Notation
 

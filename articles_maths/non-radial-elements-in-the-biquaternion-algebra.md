@@ -138,34 +138,34 @@ The degenerate condition $B=0$ is read on each of the six remarkable subspaces, 
 An element of $\mathbb{B}_{\Psi}$ is
 
 $$
-\tilde Q=Q_te_t+i\vec a,\qquad Q_t\in\mathbb{R},\quad \vec a\in\mathbb{R}^3 .
+\tilde Q=q_te_t+i\vec q',\qquad q_t\in\mathbb{R},\quad \vec q'\in\mathbb{R}^3 .
 $$
 
-Its discriminant square is $B^2=-\lVert\vec a\rVert^2$. Since the right side is minus a sum of squares of real numbers, $B=0$ if and only if $\vec a=0$. Hence
+Its discriminant square is $B^2=-\lVert\vec q'\rVert^2$. Since the right side is minus a sum of squares of real numbers, $B=0$ if and only if $\vec q'=0$. Hence
 
 $$
 B(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_{\Psi})
 \iff \tilde Q\in\mathbb{R}e_t .
 $$
 
-The degenerate elements of the Hermitian subspace are therefore the real scalars. They are semisimple and have the single real eigenvalue $Q_t$. The defective cone meets $\mathbb{B}_{\Psi}$ in no point: every non-radial Hermitian element has vanishing vector part.
+The degenerate elements of the Hermitian subspace are therefore the real scalars. They are semisimple and have the single real eigenvalue $q_t$. The defective cone meets $\mathbb{B}_{\Psi}$ in no point: every non-radial Hermitian element has vanishing vector part.
 
 ### The Anti-Hermitian Subspace
 
 An element of $\mathbb{B}_{\Phi}$ is
 
 $$
-\tilde Q=ire_t+\vec b,\qquad r\in\mathbb{R},\quad \vec b\in\mathbb{R}^3 .
+\tilde Q=iq'_te_t+\vec q,\qquad q'_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3 .
 $$
 
-Its discriminant square is $B^2=\lVert\vec b\rVert^2$, a sum of squares of real numbers, so $B=0$ if and only if $\vec b=0$. Hence
+Its discriminant square is $B^2=\lVert\vec q\rVert^2$, a sum of squares of real numbers, so $B=0$ if and only if $\vec q=0$. Hence
 
 $$
 B(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_{\Phi})
 \iff \tilde Q\in i\mathbb{R}e_t .
 $$
 
-The degenerate elements of the anti-Hermitian subspace are therefore the imaginary scalars. They are semisimple and have the single purely imaginary eigenvalue $ir$. Again the defective cone meets this subspace in no point: every non-radial anti-Hermitian element is scalar.
+The degenerate elements of the anti-Hermitian subspace are therefore the imaginary scalars. They are semisimple and have the single purely imaginary eigenvalue $iq'_t$. Again the defective cone meets this subspace in no point: every non-radial anti-Hermitian element is scalar.
 
 ### The Centre Subspace
 

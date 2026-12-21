@@ -44,7 +44,7 @@ $$
 \mathbb{B}_{\Psi}\cup\mathbb{B}_{\Phi}=\{\tilde Q:\tilde Q^{*}=\pm\tilde Q\}.
 $$
 
-On $\mathbb{B}_{\Phi}$ an element is $\tilde Q_-=ia\,e_t+\vec b$ with $a\in\mathbb{R}$ and $\vec b$ a real vector; on $\mathbb{B}_{\Psi}$ an element is $\tilde Q_+=a\,e_t+i\vec b$ with the same real data. The two strata are exchanged by multiplication by $i$, which is central.
+On $\mathbb{B}_{\Phi}$ an element is $\tilde Q_-=iq'_t\,e_t+\vec q$ with $q'_t\in\mathbb{R}$ and $\vec q$ a real vector; on $\mathbb{B}_{\Psi}$ an element is $\tilde Q_+=q_t\,e_t+i\vec q'$ with $q_t\in\mathbb{R}$ and $\vec q'$ a real vector. The two strata are exchanged by multiplication by $i$, which is central.
 
 The **norm** of the polar series is the complex number
 

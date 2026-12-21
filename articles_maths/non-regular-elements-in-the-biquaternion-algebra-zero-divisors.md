@@ -179,44 +179,44 @@ so $\tilde Q_1\tilde Q_2$ is annihilated on the left by the non-zero $\tilde Q_3
 An element of $\mathbb{B}_{\Psi}$ is
 
 $$
-\tilde Q=q_te_t+i\vec a,\qquad q_t\in\mathbb{R},\quad \vec a\in\mathbb{R}^3 .
+\tilde Q=q_te_t+i\vec q',\qquad q_t\in\mathbb{R},\quad \vec q'\in\mathbb{R}^3 .
 $$
 
-Since $B^2=-|\vec a|^2$, its scalar is
+Since $B^2=-|\vec q'|^2$, its scalar is
 
 $$
-N(\tilde Q)=q_t^2-|\vec a|^2 .
+N(\tilde Q)=q_t^2-|\vec q'|^2 .
 $$
 
 A non-zero Hermitian element is Non-Regular exactly when
 
 $$
-q_t^2=|\vec a|^2,\qquad(q_t,\vec a)\neq(0,0).
+q_t^2=|\vec q'|^2,\qquad(q_t,\vec q')\neq(0,0).
 $$
 
-This is the real null cone of the Hermitian subspace. If $q_t=0$ the equation forces $\vec a=0$, so the pure family meets the Hermitian subspace only at the origin; every non-zero degenerate Hermitian element is non-pure. On this cone the two annihilators are the distinct planes of the non-pure family, and the two-sided annihilator is the line $\mathbb{C}\tilde Q^{\natural}$.
+This is the real null cone of the Hermitian subspace. If $q_t=0$ the equation forces $\vec q'=0$, so the pure family meets the Hermitian subspace only at the origin; every non-zero degenerate Hermitian element is non-pure. On this cone the two annihilators are the distinct planes of the non-pure family, and the two-sided annihilator is the line $\mathbb{C}\tilde Q^{\natural}$.
 
 ### The Anti-Hermitian Subspace
 
 An element of $\mathbb{B}_{\Phi}$ is
 
 $$
-\tilde Q=ir_te_t+\vec b,\qquad r_t\in\mathbb{R},\quad \vec b\in\mathbb{R}^3 .
+\tilde Q=iq'_te_t+\vec q,\qquad q'_t\in\mathbb{R},\quad \vec q\in\mathbb{R}^3 .
 $$
 
-Since $B^2=|\vec b|^2$, its scalar is
+Since $B^2=|\vec q|^2$, its scalar is
 
 $$
-N(\tilde Q)=|\vec b|^2-r_t^2 .
+N(\tilde Q)=|\vec q|^2-q'_t^2 .
 $$
 
 A non-zero anti-Hermitian element is Non-Regular exactly when
 
 $$
-|\vec b|^2=r_t^2,\qquad(r_t,\vec b)\neq(0,0).
+|\vec q|^2=q'_t^2,\qquad(q'_t,\vec q)\neq(0,0).
 $$
 
-This is the real null cone of the anti-Hermitian subspace. If $r_t=0$ the equation forces $\vec b=0$, so again the pure family meets the anti-Hermitian subspace only at the origin. Every non-zero degenerate anti-Hermitian element is non-pure, and its common annihilator line is $\mathbb{C}\tilde Q^{\natural}$.
+This is the real null cone of the anti-Hermitian subspace. If $q'_t=0$ the equation forces $\vec q=0$, so again the pure family meets the anti-Hermitian subspace only at the origin. Every non-zero degenerate anti-Hermitian element is non-pure, and its common annihilator line is $\mathbb{C}\tilde Q^{\natural}$.
 
 **The vector and centre subspaces.** In the vector subspace $Q_t=0$, the degenerate condition is $B^2=0$, so the degenerate set is the isotropic cone with the origin, and every non-zero point is pure. In the centre subspace $\vec Q=0$, the scalar is $N=Q_t^2$, so the only degenerate element is the origin.
 
@@ -255,7 +255,7 @@ The origin is Non-Regular and non-invertible, and is not a zero divisor. Every n
 - the **pure family** $Q_t=0$, $B^2=0$, $\vec Q\neq0$, with $\tilde Q^2=0$, annihilator intersection $\mathbb{C}\tilde Q$, complex dimension $2$;
 - the **non-pure family** $Q_t\neq0$, $B^2=-Q_t^2$, with $\tilde Q^2=2Q_t\tilde Q$, normal form $Q_t(e_t+\vec w)$ with $\vec w^2=e_t$, annihilator intersection $\mathbb{C}\tilde Q^{\natural}$, complex dimension $3$ in the cone and open there.
 
-The full zero cone has complex dimension $3$ and real dimension $6$, is smooth away from the origin, and is stable under products and non-zero scalar multiples. On the Hermitian subspace the degenerate condition is $q_t^2=|\vec a|^2$; on the anti-Hermitian subspace it is $|\vec b|^2=r_t^2$.
+The full zero cone has complex dimension $3$ and real dimension $6$, is smooth away from the origin, and is stable under products and non-zero scalar multiples. On the Hermitian subspace the degenerate condition is $q_t^2=|\vec q'|^2$; on the anti-Hermitian subspace it is $|\vec q|^2=q'_t^2$.
 
 ## Summary of Notation
 

@@ -128,7 +128,7 @@ the Hermitian and anti-Hermitian subspaces of inertias $(1,3)$ and $(3,1)$ (*Rem
 
 **Proposition (the Lorentzian link).** On $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the cone cuts the three-dimensional null cone of the slice, whose link in $S^{7}_{E}$ is $S^{2}\sqcup S^{2}$, one sphere per nappe.
 
-*Proof.* On $\mathbb{B}_{\Psi}$ write $\tilde Q=a e_t+i\vec p$ with $a\in\mathbb{R}$ and $\vec p\in\mathbb{R}^{3}$. Then $N=a^{2}-\lvert\vec p\rvert^{2}$, so the null cone is $a=\pm\lvert\vec p\rvert$; intersecting it with the unit sphere $a^{2}+\lvert\vec p\rvert^{2}=1$ gives $a=\pm1/\sqrt2$ and $\lvert\vec p\rvert=1/\sqrt2$, that is two copies of $S^{2}$. The slice $\mathbb{B}_{\Phi}$ is the image of $\mathbb{B}_{\Psi}$ under multiplication by $i$, and the argument is the same.
+*Proof.* On $\mathbb{B}_{\Psi}$ write $\tilde Q=q_te_t+i\vec q'$ with $q_t\in\mathbb{R}$ and $\vec q'\in\mathbb{R}^{3}$. Then $N=q_t^{2}-\lvert\vec q'\rvert^{2}$, so the null cone is $q_t=\pm\lvert\vec q'\rvert$; intersecting it with the unit sphere $q_t^{2}+\lvert\vec q'\rvert^{2}=1$ gives $q_t=\pm1/\sqrt2$ and $\lvert\vec q'\rvert=1/\sqrt2$, that is two copies of $S^{2}$. The slice $\mathbb{B}_{\Phi}$ is the image of $\mathbb{B}_{\Psi}$ under multiplication by $i$, and the argument is the same.
 
 **Proposition (the sphere of real roots of $-1$).** The unit sphere of $P_+$ is
 
